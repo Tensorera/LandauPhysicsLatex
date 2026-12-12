@@ -1,0 +1,41 @@
+\archiveproblems{习题}
+
+% Source PDF p. 290
+1. 设液体深度为 \(h\), 求其表面上的表面张力重力波的频率对波数的依赖关系.
+
+\noindent \textbf{解：}把
+\begin{equation*}\archiveformula{\varphi = A \cos (k x - \omega t) \cosh k (z + h)}\end{equation*}
+
+(见 \hyperref[sec:12]{\S~12} 习题 1) 代入条件 \eqref{eq:62.1}, 我们得到
+\begin{equation*}\archiveformula{\omega^{2} = \left(g k + \frac{\alpha k^{3}}{\rho}\right) \tanh k h.}\end{equation*}
+
+当 \(kh \gg 1\) 时, 我们又回到公式 \eqref{eq:62.2}, 而对于长波 \((kh \ll 1)\) 则有
+\begin{equation*}\archiveformula{\omega^{2} = g h k^{2} + \frac{\alpha h k^{4}}{\rho}.}\end{equation*}
+
+% Source PDF p. 291
+2. 求表面张力波的阻尼系数.
+
+\noindent \textbf{解:} 把 \eqref{eq:62.3} 代入 \eqref{eq:25.5}, 我们得到
+\begin{equation*}\archiveformula{\gamma = \frac{2 \eta k^{2}}{\rho} = \frac{2 \eta \omega^{4 / 3}}{\rho^{1 / 3} \alpha^{2 / 3}}.}\end{equation*}
+
+3. 求重力场中沿水平方向的切向间断面在考虑表面张力时的稳定性条件, 假设间断面两侧的流体不同 (开尔文, 1871).
+
+\noindent \textbf{解:} 设 U 为上层流体相对于下层流体的速度. 我们在基本流动上叠加沿水平坐标轴的周期性扰动, 并寻求以下形式的速度势:
+\begin{equation*}\archiveformula{\text{ \text{在下层流体中} } \quad \varphi = A \mathrm{e}^{k z} \cos (k x - \omega t),}\end{equation*}
+\begin{equation*}\archiveformula{\text{ \text{在上层流体中} } \quad \varphi^{\prime} = A^{\prime} \mathrm{e}^{- k z}   \cos {(k x - \omega t)} + U x.}\end{equation*}
+
+对于下层流体，在间断面上有
+\begin{equation*}\archiveformula{v_{z} = \frac{\partial \varphi}{\partial z} = \frac{\partial \zeta}{\partial t}}\end{equation*}
+
+(\(ζ\) 是间断面的竖直坐标); 对于上层流体, 在间断面上有
+\begin{equation*}\archiveformula{v_{z}^{\prime} = \frac{\partial \varphi^{\prime}}{\partial z} = U \frac{\partial \zeta}{\partial x} + \frac{\partial \zeta}{\partial t}.}\end{equation*}
+
+两种流体内的压强在间断面上相等的条件具有以下形式：
+\begin{equation*}\archiveformula{\rho \frac{\partial \varphi}{\partial t} + \rho g \zeta - \alpha \frac{\partial^{2} \zeta}{\partial x^{2}} = \rho^{\prime} \frac{\partial \varphi^{\prime}}{\partial t} + \rho^{\prime} g \zeta + \frac{\rho^{\prime}}{2} (v^{\prime 2} - U^{2})}\end{equation*}
+
+(在展开表达式 \({v'}^2 - U^2\) 时只要保留 \(A'\) 的一阶项即可). 我们寻求形如 \(\zeta = a\sin (kx - \omega t)\) 的位移 \(\zeta\). 把 \(\varphi, \varphi', \zeta\) 代入 \(z = 0\) 时的上述三个条件, 我们得到三个方程, 由此消去 \(a, A, A'\) 后求出
+\begin{equation*}\archiveformula{\omega = \frac{k \rho^{\prime} U}{\rho + \rho^{\prime}} \pm \left[ \frac{k g (\rho - \rho^{\prime})}{\rho + \rho^{\prime}} - \frac{k^{2} \rho \rho^{\prime} U^{2}}{(\rho + \rho^{\prime})^{2}} + \frac{\alpha k^{3}}{\rho + \rho^{\prime}} \right]^{1 / 2}.}\end{equation*}
+为了使这个表达式对于所有的 \(k\) 都是实数, 必须成立条件
+\begin{equation*}\archiveformula{U^{4} \leqslant \frac{4 \alpha g (\rho - \rho^{\prime}) (\rho + \rho^{\prime})^{2}}{\rho^{2} \rho^{\prime 2}}.}\end{equation*}
+
+否则存在虚部为正的复数 \(\omega\) ，运动是不稳定的。

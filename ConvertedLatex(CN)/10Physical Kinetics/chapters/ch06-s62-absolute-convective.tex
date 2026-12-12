@@ -1,0 +1,94 @@
+\setcounter{section}{61}\section{绝对不稳定性与对流不稳定性}\label{sec:62}
+
+% Source PDF p. 263
+如果色散关系具有 \(\omega\) 上半平面的根，意味着平面波形式的一个很小初始微扰将增长，即相对于这种微扰系统是不稳定的。然而实际上，任何初始微扰都是在空间具有有限广延的“波包”，而平面波仅是其个别傅里叶分量。随着时间的推移, 最后波包“扩展开”, 而(在不稳定系统中)其振幅增大. 同时它像任何波包那样在空间移动. 这里有两种可能性.
+
+% Source PDF p. 264
+一种情况下,不管波包的运动,微扰在空间任一点都无限制增大.这称为绝对不稳定性.另一种情况下,波包运动如此迅速,使得当 \(t\to\infty\) 时在空间任何固定点微扰都趋于零,这称为对流不稳定性.
+
+我们必须立即强调,这个差异是相对的;因为不稳定性的性质总是相对于某一个特殊参考系予以定义,而在不同参考系中这个性质可能会改变:一个不稳定性,在某个参考系中是对流性的,在“随波包一起”运动的参考系中变成绝对的,而一个绝对不稳定性在充分快地“离开”波包的参考系中会变成对流不稳定性.
+
+然而, 这种状况并不意味着两种类型不稳定性之间的差异没有任何物理意义. 在实际问题中, 总有一个实验上从尤参考系, 不稳定性是相对于该参考系予以讨论的. 容许认为一个物理系统为无限广延的, 并不排除它实际上具有(例如器壁这样的) 边界的事实, 这种边界构成“实验室参考系”. 而且, 系统的实际有界性可能导致这样的结果, 在对流不稳定性中微扰在波包被(例如管中液体流动)“带出”系统边界之外前一般可能来不及发展.
+
+下面所阐述的理论, 它导致建立区别两种类型不稳定性的判据, 是很一般的理论\footnote{这种判据是由斯图罗克(P. A. Sturrock(1958))建立的. 下面给出的表述应归于布里格斯(R. J. Briggs(1964)), 我们在 \hyperref[sec:62]{\S~62}—\hyperref[sec:64]{\S~64} 中主要将仿效他的分析.}. 问题可以是关于任何均匀和 (哪怕在一个方向 (x 轴方向)) 无限的系统. 因此这里我们将不具体规定介质和其中微扰的性质, 将后者用某个 \(\psi(t, r)\) 表示. 并且仅考虑一维波包的情况. 如果问题是关于三维系统, 这意味着所考虑的微扰具有形式为
+\begin{equation*}\archiveformula{\psi (t, r) = \psi (t, x) e^{i (k_{y} y + k_{z} z)},}\end{equation*}
+其中 \(k_{y}\) 和 \(k_{z}\) 是给定的.
+
+让我们将 \(\psi(t, x)\) 表达成相对于时间从 \(t = 0\) (微扰出现的瞬间) 至 \(t = \infty\) 的单侧傅里叶展开。这种展开的傅里叶分量将用 \(\varphi(\omega, x)\) 表示：
+\begin{equation*}\archiveformula{\varphi (\omega , x) = \int_{0}^{\infty} \psi (t, x) \mathrm{e}^{\mathrm{i} \omega t} \mathrm{d} t.}\tag{62.1}\label{eq:62.1}\end{equation*}
+
+我们以后必须考虑当 \(t \to \infty\) 时增长的微扰。我们将假设（例如事实上发生的）这个增长不比按某种指数增长 \(\exp(\sigma_0 t)\) 进行得更快。于是积分\eqref{eq:62.1}可以通过认为 \(\omega\) 是具有 \(\operatorname{Im} \omega = \sigma > \sigma_0\) 的复量而使之收敛。在这个区域， \(\varphi(\omega, x)\) 作为复变量 \(\omega\) 的函数没有任何奇点。然而，在 \(\operatorname{Im} \omega < \sigma_0\) 的区域， \(\varphi(\omega, x)\) 要当作解析延拓来处理，当然，它在这个区域有奇点。
+
+对于函数 \(\psi(t,x)\) ，通过其傅里叶换式的反演表达式是
+% Source PDF p. 265
+\begin{equation*}\archiveformula{\psi (t, x) = \int_{- \infty + i \sigma}^{\infty + i \sigma} e^{- i \omega t} \varphi (\omega , x) \frac{d \omega}{2 \pi},}\tag{62.2}\label{eq:62.2}\end{equation*}
+其中 \(\sigma > \sigma_0\) ，因此\eqref{eq:62.2}中的积分围道（我们将称之为 \(\omega\) 围道）从 \(\omega\) 上半平面中函数 \(\varphi(\omega, x)\) 的所有奇点上面通过。
+
+函数 \(\varphi (\omega,x)\) 同样也能相对于坐标 \(x\) 展成傅里叶积分
+\begin{equation*}\archiveformula{\varphi (\omega , x) = \int_{- \infty}^{\infty} \psi_{\omega k}^{(+)} \mathrm{e}^{\mathrm{i} k x} \frac{\mathrm{d} k}{2 \pi}}\tag{62.3}\label{eq:62.3}\end{equation*}
+
+(为简洁起见,省略 \(k_{x}\) 中的下标).
+
+函数 \(\psi_{\omega k}^{(+)}\) 在每个特定情况下是通过求解所涉及系统的线性化“运动方程”而获得并具有形式：
+\begin{equation*}\archiveformula{\psi_{\omega k}^{(+)} = \frac{g_{\omega k}}{\Delta (\omega , k)},}\tag{62.4}\label{eq:62.4}\end{equation*}
+其中 \(g_{\omega k}\) 由初始微扰确定，而函数 \(\Delta (\omega,k)\) 是等离体本身的特征（例如，对于等离体来说，动理方程起“运动方程”的角色， \(\Delta (\omega,k)\) 结果证明是等离体的纵向电容率，而 \(g_{\omega k}\) 则通过公式\eqref{eq:34.12}借助于初始微扰的傅里叶分量予以表达）.
+
+我们将认为 \(g_{\omega k}\) 为复变量 \(\omega\) 和 \(k\) 的函数，对于这些变量的有限值没有任何奇点，即， \(g_{\omega k}\) 是它们的整函数\footnote{为此，在任何情况下必须使初始波包在空间充分快地(比 \(\exp (-a|x|)\) 快地)减小.}。因此， \(\psi_{\omega k}^{(+)}\) 的所有奇点都是因子 \(1 / \Delta (\omega, k)\) 的奇点。方程
+\begin{equation*}\archiveformula{\Delta (\omega , k) = 0}\tag{62.5}\label{eq:62.5}\end{equation*}
+是系统的色散关系. 它的根 \(\omega(k)\) 确定具有波数 \(k\) 的给定(实)值的振荡频率. 如我们在 \hyperref[sec:34]{\S~34} 中曾经看到的, 正是这些频率确定具有给定 \(k\) 值的微扰的傅里叶分量随时间变化 (当 \(t \to \infty\) 时) 的渐近形式:
+\begin{equation*}\archiveformula{\psi_{k} (t) \simeq \mathrm{e}^{- \mathrm{i} \omega (k) t} = \mathrm{e}^{- \mathrm{i} \omega^{\prime} (k) t + \omega^{\prime \prime} (k) t}.}\end{equation*}
+
+若由此出发,则寻求空间给定点微扰变化的渐近形式会要求研究积分
+\begin{equation*}\archiveformula{\psi (t, x) \simeq \int \mathrm{e}^{- \mathrm{i} \omega^{\prime} (k) t} \mathrm{e}^{\omega^{\prime \prime} (k) t} \mathrm{e}^{\mathrm{i} k x} \mathrm{d} k.}\tag{62.6}\label{eq:62.6}\end{equation*}
+
+存在不稳定性情况下，当 \(k\) 值的某个范围有 \(\omega''(k) > 0\) 时，被积表达式中的一个因子当 \(t \to \infty\) 时无限制地增大，而另外一个则渐渐变成迅速振荡的函数。这些相反趋势使得难以估计这个积分。
+
+作为替代, 在实现对 \(\omega\) 的积分之前, 让我们回到关于表达式 \(\psi(t, x)\) 的形式 \eqref{eq:62.2}. 我们将 \(\omega\) 围道向下移动直至它“挂附于” \(\psi(\omega, x)\) 的第一个（最高的, 即具有最大 \(\omega''\) 的）奇点; 令这个点在 \(\omega = \omega_c\) (将变得很清楚的是 \(\omega_c\) 不依赖于 \(x\) ). 显然, 积分的渐近值由该点邻域确定, 因此
+
+% Source PDF p. 266
+(c)
+\begin{equation*}\archiveformula{\psi (t, x) \propto \mathrm{e}^{- \mathrm{i} \omega_{\mathrm{c}} t} = \exp (- \mathrm{i} \omega_{\mathrm{c}}^{\prime} t + \omega_{\mathrm{c}}^{\prime \prime} t).}\tag{62.7}\label{eq:62.7}\end{equation*}
+
+如果 \(\omega_{\mathrm{c}}^{\prime \prime} > 0\) ，微扰在任何固定点 \(x\) 都增大，即不稳定性是绝对的，但如果 \(\omega_{\mathrm{c}}^{\prime \prime} < 0\) ，微扰在一个固定点趋于零，即不稳定性是对流性的．因此所寻求的判据归结为 \(\omega_{\mathrm{c}}\) 的确定.函数 \(\varphi (\omega,x)\) 由积分\eqref{eq:62.3}给出，其中用\eqref{eq:62.4}的 \(\psi_{\omega k}^{(+)}\) ：
+\begin{equation*}\archiveformula{\varphi (\omega , x) = \int_{- \infty}^{\infty} \frac{g_{\omega k}}{\Delta (\omega , k)} \mathrm{e}^{\mathrm{i} k x} \frac{\mathrm{d} k}{2 \pi}.}\tag{62.8}\label{eq:62.8}\end{equation*}
+
+因假设 \(g_{\omega k}\) 为 \(k\) 的整函数，则被积表达式（作为复变量 \(k\) 的函数）的奇异性位于 \(1 / \Delta (\omega,k)\) 的奇点处；这些通常是极点，即方程\eqref{eq:62.5}的根 \(k(\omega)\)
+
+设对 \(\omega\) 的某个值 ( \(\omega\) 围道上的一点), 具有充分大的正虚部 \(\omega'' = \sigma\), 令奇点位于\hyperref[fig:22]{图22}所示的 \(k\) 平面内: 一些在上半平面而另一些在下半平面. 设\eqref{eq:62.8}中相对于 \(k\) 的积分围道 (我们称之为 \(k\) 围道) 沿实轴通过. 我们现在逐渐减小 \(\omega''\) 来修正 \(\omega\). 奇点 (在 \(k\) 平面) 移动而对某些 \(\omega\) 值可能达到实轴\footnote{对于不稳定介质的情况,奇点必须达到 k 的实轴而 \(\omega'' > 0\), 至少对 \(\omega'\) 值的某个范围. 因为肯定有 \(\Delta(\omega, k) = 0\) 的根对实 k 使得 \(\omega'' > 0\).}. 这些 \(\omega\) 值还不是函数 \(\varphi(\omega, k)\) 的奇点: 通过下列方式来移动 \(k\) 围道以便从已经越过实轴的奇点邻域去除它是没有任何妨碍的, 如图22b中所示. 然而, 如果两个移动奇点接近到一起并将积分围道被紧夹于两者之间, 从而消除了将这个围道从其邻域去除的可能性 (图22c).
+
+\archiveimage{0.211}{p0266-2129.jpg}
+
+\archiveimage{0.251}{p0266-2130.jpg}
+
+\phantomsection\label{fig:22}\archiveimage{0.239}{p0266-2131.jpg}\archivecaption{\hyperref[fig:22]{图22}}
+
+因此确定不稳定性性质的 \(\omega\) 的值, 是从那些值中这样选取的, 使得色散关系的两个根 \(k(\omega)\) 碰到一起. 同时唯一要考虑的是使得两个根从 \(k\) 围道的相反的两边逼近这样的情况; 换句话说, 当 \(\omega'' \to 0\) 时这些根必须位于实轴两对边. 顺便提一句, 注意到 \(\omega_{\mathrm{c}}\) 的值必须不依赖于 \(x\), 因为它们是由函数 \(1 / \Delta(\omega, k)\) 的性质唯一确定的.
+
+当方程的两个单根重合时,形成一个二重根,在其附近色散关系是
+\begin{equation*}\archiveformula{\Delta (\omega , k) \approx (\omega - \omega_{\mathrm{c}}) \left(\frac{\partial \Delta}{\partial \omega}\right)_{\mathrm{c}} + \frac{1}{2} (k - k_{\mathrm{c}})^{2} \left(\frac{\partial^{2} \Delta}{\partial k^{2}}\right)_{\mathrm{c}} = 0,}\tag{62.9}\label{eq:62.9}\end{equation*}
+
+% Source PDF p. 267
+因此 \(k - k_{\mathrm{c}} \propto \pm (\omega - \omega_{\mathrm{c}})^{1/2}\)\footnote{在某些情况下可能有更大数目的根重合，形成高阶多重根。然而，这类情况一般仅对系统参量的特殊值才出现，因为它们对点 \(\omega_{\mathrm{c}}, k_{\mathrm{c}}\) 强加附加限制：在 \(\Delta(\omega, k)\) 的展开中，除 \((\partial \Delta / \partial k)\) 。之外的某些其它系数必须为零。}. 注意到在点 \(\omega = \omega_{\mathrm{c}}\) ，函数 \(\omega(k)\) 满足条件
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \omega}{\mathrm{d} k} = 0,}\tag{62.10}\label{eq:62.10}\end{equation*}
+即， \(\omega_{c}\) 是解析函数 \(\omega(k)\) 的鞍点.
+
+在点 \(k = k_{\mathrm{c}}\) 的邻域取的积分\eqref{eq:62.8}，准确到相差一个恒定因子，具有形式为
+\begin{equation*}\archiveformula{\varphi (\omega , x) \propto \frac{\mathrm{e}^{\mathrm{i} (k_{\mathrm{c}} x)}}{\sqrt{\omega - \omega_{\mathrm{c}}}};}\tag{62.11}\label{eq:62.11}\end{equation*}
+
+因此函数 \(\varphi(\omega, x)\) 在 \(\omega = \omega_{\mathrm{c}}\) 具有平方根极点．积分\eqref{eq:62.2}，现在在点 \(\omega = \omega_{\mathrm{c}}\) 邻域求积，作为 \(t\) 和 \(x\) 的函数具有下列形式：
+\begin{equation*}\archiveformula{\psi (t, x) \propto \frac{1}{\sqrt{t}} \mathrm{e}^{- \mathrm{i} (\omega_{\mathrm{c}} t - k_{\mathrm{c}} x)}}\tag{62.12}\label{eq:62.12}\end{equation*}
+
+(因为这个渐近表达式是对 \(t \to \infty\) 和对固定 x 推导出来的, 它仅当 \(\left| k_{c} x \right| << \left| \omega_{c} t \right|\) 时才有效).
+
+虽然色散关系的根的重叠是函数 \(\varphi(\omega, x)\) 的奇点的主要来源（并且正是它通常确定不稳定性的性质），还可提及另一类型奇点，它出现在这样一个频率，对此频率色散关系的根 \(|k| \to \infty\)\footnote{这种根导致函数 \(\varphi(\omega, x)\) 的本性奇点. 例如, 若 \(|k| \to \infty\), 按 \(k^{-n} = C(\omega - \omega_c)\), 奇点邻域对积分 \eqref{eq:62.8} 的贡献是}。然而，这样的频率 \(\omega_{\mathrm{c}}\) 的虚部实际上总是负的，因而显然不能导致绝对不稳定性（如果 \(\omega_{\mathrm{c}}''\) 为正，所考虑系统相对于无限小波长的振荡会是不稳定的）。后面我们将碰到这种情况（见\eqref{eq:63.10})。
+
+如早已强调过的,在一个参考系(实验室参考系)是对流不稳定性,在另一参考系中可能是绝对不稳定性. 让我们寻求参考系的速率 V, 在此参考系中不稳定性是绝对的并且具有最大增长率.
+
+从实验室参考系变换到以速率 \(V\) 运动的参考系可通过在所有公式中作变换 \(\omega \to \omega - kV\) 而实现。如我们上面看到的，值 \(\omega_{\mathrm{c}}\) 对应于当在 \(\omega\) 围道上 \(\omega''\) 减小时， \(k\) 平面中函数 \(1 / \Delta(\omega, k)\) 的两个极点重叠的瞬间，而这些极点必须从实轴的相反两侧逼近，以致其中一个必须首先穿过该轴。令 \(\omega''_{\max}\) 表示对于实 \(k\) 时 \(\omega''\) 的最大值（不依赖于 \(V!\) ）。因为 \(\omega''_{\mathrm{c}}(k, V)\) 显然小于极点穿过实轴时 \(\omega''\) 的值，对于所有 \(V\) 我们就有 \(\omega''_{\mathrm{c}}(k,\allowbreak V) \lesssim \omega''_{\max}\) 。这意味着如果极点在实轴上 \(\omega''(k)\) 的最大处重叠，就达到 \(\omega''_{\mathrm{c}}\) 的最高值。在 \eqref{eq:62.10} 中用 \(\omega(k) - kV\) 代替 \(\omega(k)\) ，并分离方程的实部和虚部（对实 \(k\) ），我们求得两个方程
+
+\archivenote{\(\varphi (\omega,x)\propto \exp \left\{\frac{\mathrm{i}x}{[C(\omega - \omega_{\mathrm{c}})]^{1 / n}}\right\}.\)}
+% Source PDF p. 268
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \omega^{\prime \prime}}{\mathrm{d} k} = 0,}\tag{62.13}\label{eq:62.13}\end{equation*}
+\begin{equation*}\archiveformula{V = \frac{\mathrm{d} \omega^{\prime}}{\mathrm{d} k}.}\tag{62.14}\label{eq:62.14}\end{equation*}
+
+因此不稳定性的最大增长率由作为实 \(k\) 的函数的 \(\omega''(k)\) 的最大值给出。参考系的速率，在此参考系中这种不稳定性出现，由导数 \(\mathrm{d}\omega'/\mathrm{d}k\) 的相应值确定。 \(V\) 的这个值自然地可采用来定义对流不稳定性介质中波包的群速。

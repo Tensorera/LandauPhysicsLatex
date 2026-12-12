@@ -1,0 +1,65 @@
+\section*{勒让德多项式}\phantomsection\addcontentsline{toc}{section}{勒让德多项式}
+
+% Source PDF p. 608
+勒让德多项式 \(\mathbf{P}_l(\cos \theta)\) 由下式定义：
+\begin{equation*}\archiveformula{\mathrm{P}_{l} (\cos \theta) = \frac{1}{2^{l} l !} \frac{\mathrm{d}^{l}}{(\mathrm{d} \cos \theta)^{l}} (\cos^{2} \theta - 1)^{l}}\tag{c.1}\label{eq:c.1}\end{equation*}
+
+满足下列微分方程
+\begin{equation*}\archiveformula{\frac{1}{\sin \theta} \frac{\mathrm{d}}{\mathrm{d} \theta} \left(\sin \theta \frac{\mathrm{dP}_{l}}{\mathrm{d} \theta}\right) + l (l + 1) \mathrm{P}_{l} = 0.}\tag{c.2}\label{eq:c.2}\end{equation*}
+
+连带勒让德多项式由下式定义：
+\begin{equation*}\archiveformula{\mathrm{P}_{l}^{m} (\cos \theta) = \sin^{m} \theta \frac{\mathrm{d}^{m} \mathrm{P}_{l} (\cos \theta)}{(\mathrm{d} \cos \theta)^{m}} = \frac{1}{2^{l} l !} \sin^{m} \theta \frac{\mathrm{d}^{l - m}}{(\mathrm{d} \cos \theta)^{l - m}} (\cos^{2} \theta - 1)^{l},}\tag{c.3}\label{eq:c.3}\end{equation*}
+或者,等价地定义为
+\begin{equation*}\archiveformula{\mathrm{P}_{l}^{m} (\cos \theta) = (- 1)^{m} \frac{(l + m) !}{(l - m) ! 2^{l} l !} \sin^{- m} \theta \frac{\mathrm{d}^{l - m}}{(\mathrm{d} \cos \theta)^{l - m}} (\cos^{2} \theta - 1)^{l}.}\tag{c.4}\label{eq:c.4}\end{equation*}
+其中 \(m=0,1,\cdots,l\) ，连带多项式满足下列方程
+\begin{equation*}\archiveformula{\frac{1}{\sin \theta} \frac{\mathrm{d}}{\mathrm{d} \theta} (\sin \theta \frac{\mathrm{dP}_{l}^{m}}{\mathrm{d} \theta}) + [ l (l + 1) - \frac{m^{2}}{\sin^{2} \theta} ] \mathrm{P}_{l}^{m} = 0.}\tag{c.5}\label{eq:c.5}\end{equation*}
+
+勒让德多项式的归一化积分式为
+\begin{equation*}\archiveformula{\int_{- 1}^{1} \left[ P_{l} (\mu) \right]^{2} d \mu}\end{equation*}
+
+\((\mu = \cos \theta)\). 把 (c.1) 代入上式, 并进行 \(l\) 次分部积分后, 得
+\begin{equation*}\archiveformula{\frac{(- 1)^{l}}{2^{2 l} (l !)^{2}} \int_{- 1}^{1} (\mu^{2} - 1)^{l} \frac{\mathrm{d}^{2 l}}{\mathrm{d} \mu^{2 l}} (\mu^{2} - 1)^{l} \mathrm{d} \mu = \frac{(2 l) !}{2^{2 l} (l !)^{2}} \int_{- 1}^{1} (1 - \mu^{2})^{l} \mathrm{d} \mu .}\end{equation*}
+
+作变换 \(u = \frac{1}{2} (1 - \mu)\) ，使该积分变成欧拉B积分，结果为
+\begin{equation*}\archiveformula{\int_{- 1}^{1} \left[ \mathrm{P}_{l} (\mu) \right]^{2} \mathrm{d} \mu = \frac{2}{2 l + 1}.}\tag{c.6}\label{eq:c.6}\end{equation*}
+
+同理,容易证明 l 值不同的 \(\mathrm{P}_{l}(\mu)\) 函数是彼此正交的.
+
+\begin{equation*}\archiveformula{\int_{- 1}^{1} \mathrm{P}_{l} (\mu) \mathrm{P}_{l^{\prime}} (\mu) \mathrm{d} \mu = 0, \quad l \neq l^{\prime}}\tag{c.7}\label{eq:c.7}\end{equation*}
+
+连带勒让德多项式的归一化积分可用类似方法算出. 把 \(\left[\mathrm{P}_l^m (\mu)\right]^2\) 写成 (c.3) 和 (c.4) 式的乘积, 作 \(l - m\) 次分部积分; 结果得
+\begin{equation*}\archiveformula{\int_{- 1}^{1} \left[ P_{l}^{m} (\mu) \right]^{2} d \mu = \frac{2}{2 l + 1} \frac{(l + m) !}{(l - m) !}.}\tag{c.8}\label{eq:c.8}\end{equation*}
+
+\archivenote{① 球谐函数的理论已有许多论述极佳的数学文献. 为参考计, 我们在这里仅给出一些主要的关系式, 不准备系统讨论这种函数的理论.}
+
+% Source PDF p. 609
+容易证明 \(l\) 不同 \((m\) 相同) 的 \(\mathbf{P}_l^m\) 函数彼此正交：
+\begin{equation*}\archiveformula{\int_{- 1}^{1} \mathrm{P}_{l}^{m} (\mu) \mathrm{P}_{l^{\prime}}^{m} (\mu) \mathrm{d} \mu = 0, l \neq l^{\prime}}\tag{c.9}\label{eq:c.9}\end{equation*}
+
+三个勒让德函数的乘积的积分计算, 见 \hyperref[sec:107]{\S~107}.
+
+下列加法定理对勒让德多项式成立. 设 \(\gamma\) 为球角 \(\theta, \varphi\) 和 \(\theta', \varphi'\) 所决定的两个空间方向的夹角: \(\cos \gamma = \cos \theta \cos \theta' + \sin \theta \sin \theta' \cos (\varphi - \varphi')\), 则有
+\begin{equation*}\archiveformula{\begin{array}{l} \mathrm{P}_{l} (\cos \gamma) = \mathrm{P}_{l} (\cos \theta) \mathrm{P}_{l} (\cos \theta^{\prime}) + \\ \quad + \sum_{m = 1}^{l} 2 \frac{(l - m) !}{(l + m) !} \mathrm{P}_{l}^{m} (\cos \theta) \mathrm{P}_{l}^{m} (\cos \theta^{\prime}) \cos m (\varphi - \varphi^{\prime}) \end{array}}\tag{c.10}\label{eq:c.10}\end{equation*}
+
+这个定理也可用\eqref{eq:28.7}定义的球谐函数表成
+\begin{equation*}\archiveformula{\mathrm{P}_{l} (\boldsymbol{n} \cdot \boldsymbol{n}^{\prime}) = \frac{4 \pi}{2 l + 1} \sum_{m = - l}^{l} \mathrm{Y}_{l m}^{*} (\boldsymbol{n}^{\prime}) \mathrm{Y}_{l m} (\boldsymbol{n}).}\tag{c.11}\label{eq:c.11}\end{equation*}
+
+\(\pmb{n}\) 和 \(\pmb{n}^{\prime}\) 是两个单位矢量. \(\mathrm{Y}_{lm}(\pmb{n})\) 的宗量是 \(\pmb{n}\) 相对于某一固定坐标系的球角.
+
+如果(c.10)式乘以 \(\mathbf{P}_l(\cos \theta)\) 并对 \(\mathrm{d}\sigma = \sin \theta \mathrm{d}\theta \mathrm{d}\varphi\) 积分. 式右所有含有 \(\cos m(\varphi - \varphi')\) 因子的各项对 \(\varphi\) 积分后等于零; 应用(c.6)和(c.7), 我们得
+\begin{equation*}\archiveformula{\int \mathrm{P}_{l} (\cos \gamma) \mathrm{P}_{l^{\prime}} (\cos \theta) \mathrm{d} o = \delta_{l l^{\prime}} \frac{4 \pi}{2 l + 1} \mathrm{P}_{l} (\cos \theta^{\prime}).}\end{equation*}
+
+此式可写成下列对称形式，
+\begin{equation*}\archiveformula{\int \mathrm{P}_{l} \left(\boldsymbol{n}_{1} \cdot \boldsymbol{n}_{2}\right) \mathrm{P}_{l^{\prime}} \left(\boldsymbol{n}_{1} \cdot \boldsymbol{n}_{3}\right) \mathrm{d} o_{1} = \delta_{l l^{\prime}} \frac{4 \pi}{2 l + 1} \mathrm{P}_{l} \left(\boldsymbol{n}_{2} \cdot \boldsymbol{n}_{3}\right),}\tag{c.12}\label{eq:c.12}\end{equation*}
+其中 \(n_{1}, n_{2}, n_{3}\) 是三个单位矢量，积分是对 \(n_{1}\) 的方向而言的.
+
+最后,我们给出前几个归一化的 \(Y_{lm}\) 球函数:
+\begin{equation*}\archiveformula{\mathrm{Y}_{00} = \frac{1}{\sqrt{4 \pi}},}\end{equation*}
+\begin{equation*}\archiveformula{\mathrm{Y}_{1, \pm 1} = \mp \mathrm{i} \sqrt{\frac{3}{8 \pi}} \sin \theta \mathrm{e}^{\pm \mathrm{i} \varphi},}\end{equation*}
+\begin{equation*}\archiveformula{\mathrm{Y}_{10} = \mathrm{i} \sqrt{\frac{3}{4 \pi}} \cos \theta ,}\end{equation*}
+\begin{equation*}\archiveformula{\mathrm{Y}_{2, \pm 1} = \pm \sqrt{\frac{15}{8 \pi}} \cos \theta \sin \theta \mathrm{e}^{\pm \mathrm{i} \varphi},}\end{equation*}
+\begin{equation*}\archiveformula{\mathrm{Y}_{20} = \sqrt{\frac{5}{16 \pi}} (1 - 3 \cos^{2} \theta),}\end{equation*}
+\begin{equation*}\archiveformula{\mathrm{Y}_{2, \pm 2} = - \sqrt{\frac{15}{32 \pi}} \sin^{2} \theta \mathrm{e}^{\pm 2 \mathrm{i} \varphi},}\end{equation*}
+\begin{equation*}\archiveformula{\mathrm{Y}_{30} = - \mathrm{i} \sqrt{\frac{7}{16 \pi}} \cos \theta (5 \cos^{2} \theta - 3),}\end{equation*}
+\begin{equation*}\archiveformula{\mathrm{Y}_{3, \pm 1} = \pm \mathrm{i} \sqrt{\frac{21}{64 \pi}} \sin \theta (5 \cos^{2} \theta - 1) \mathrm{e}^{\pm \mathrm{i} \varphi},}\end{equation*}
+\begin{equation*}\archiveformula{\mathrm{Y}_{3, \pm 2} = - \mathrm{i} \sqrt{\frac{105}{32 \pi}} \cos \theta \sin^{2} \theta \mathrm{e}^{\pm 2 \mathrm{i} \varphi}, \quad \mathrm{Y}_{3, \pm 3} = \pm \mathrm{i} \sqrt{\frac{35}{64 \pi}} \sin^{3} \theta \mathrm{e}^{\pm 3 \mathrm{i} \varphi}.}\end{equation*}

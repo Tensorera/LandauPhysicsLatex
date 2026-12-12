@@ -1,0 +1,144 @@
+## 题面
+
+> [中文第 3 卷 · §131 · 第 3 题 · 原书 PDF 第 507 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch17-ex-s131-problems.tex) / [英文第 3 卷 · §131 · 第 3 题 · 原书 PDF 第 558 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch17-ex-s131-problems.tex)
+
+求电子在磁场中的小角度散射截面。磁场沿圆柱轴向，局限在半径为 $a$ 的柱形区域内，沿轴向平移不变。电子束垂直于圆柱轴入射。（Y. Aharonov、D. Bohm，1959）
+
+## 解答
+
+### 解题思路
+
+小角度散射主要取决于离轴较远的电子波。先用柱外矢势求出从圆柱两侧通过的电子波的相位差，再把下游波前沿横向作傅里叶变换，求各散射角上的振幅。
+
+### 磁通量造成的相位差
+
+取圆柱轴为 $y$ 轴，入射方向为 $+z$，于是横向散射发生在 $xz$ 平面内，所求截面是沿圆柱轴每单位长度的截面。设入射波数为 $k$，以 $e$ 表示电子的带符号电荷，采用包含 $e/c$ 的高斯单位制。记穿过横截面的有向磁通量为 $\Phi$。在 $r=\sqrt{x^2+z^2}>a$ 的柱外，可取矢势
+
+$$
+\boldsymbol A=\frac{\Phi}{2\pi}\nabla\varphi,
+\qquad
+\oint \boldsymbol A\cdot\mathrm d\boldsymbol l=\Phi,
+$$
+
+其中 $\varphi$ 是 $xz$ 平面内的极角，绕轴一周增加 $2\pi$。柱外磁场为零，矢势在不绕轴的区域内可由局部规范变换消去。相应地，自由入射波乘上规范相位后成为
+
+$$
+\psi(x,z)=e^{ikz}\exp\!\left(\frac{ie\Phi}{2\pi\hbar c}\varphi\right).
+$$
+
+取上游方向的极角为零，把极角的分支切口放在下游 $+z$ 半轴。电子波从两侧绕过圆柱后，在 $z\gg |x|$ 时，$x>0$ 和 $x<0$ 两侧的极角分别趋于 $-\pi$ 和 $+\pi$。设 $\eta=e\Phi/(2\hbar c)$。略去穿过磁场区域所对应的宽度约为 $a$ 的过渡带，得到下游波前
+
+$$
+\psi\simeq e^{ikz}F(x),
+\qquad
+F(x)=
+\begin{cases}
+e^{-i\eta},&x>0,\\
+e^{i\eta},&x<0.
+\end{cases}
+$$
+
+这里的相位跃变是小角度近似中的波前模型。令 $q=k\sin\theta\simeq k\theta$ 为带符号的横向波数转移，则傅里叶积分中的相关横向尺度约为 $1/|q|$。条件 $|q|a\ll1$ 允许把过渡带压缩成一步跳变。
+
+### 散射振幅与截面
+
+用二维小角度散射公式，对 $q\ne0$ 有
+
+$$
+f(\theta)=\frac{1}{i}\sqrt{\frac{k}{2\pi}}
+\int_{-\infty}^{\infty}e^{-iqx}F(x)\,\mathrm dx.
+$$
+
+减去入射平面波对应的常量只会改变严格前向的 $\delta(q)$ 项。为计算两个半轴上的积分，乘上横向收敛因子 $e^{-\lambda|x|}$，最后取 $\lambda\to0^+$。于是
+
+$$
+\begin{aligned}
+f(\theta)
+&=\frac{1}{i}\sqrt{\frac{k}{2\pi}}
+\lim_{\lambda\to0^+}
+\left(\frac{e^{-i\eta}}{\lambda+iq}
++\frac{e^{i\eta}}{\lambda-iq}\right)\\
+&=\frac{i}{q}\sqrt{\frac{2k}{\pi}}\sin\eta .
+\end{aligned}
+$$
+
+因此在 $0<|\theta|\ll1$、$ka|\theta|\ll1$ 时，截面的前向主项为
+
+$$
+\boxed{\frac{\mathrm d\sigma}{\mathrm d\theta}
+=\frac{2}{\pi k}\sin^2\!\left(\frac{e\Phi}{2\hbar c}\right)
+\frac{1}{\theta^2}.}
+$$
+
+它的量纲是长度，符合二维散射截面的定义。在弱磁通量极限 $|e\Phi|\ll\hbar c$ 下，
+
+$$
+\frac{\mathrm d\sigma}{\mathrm d\theta}
+\simeq \frac{e^2\Phi^2}{2\pi k\hbar^2c^2\theta^2}.
+$$
+
+前向主项对磁通量的周期为 $2\pi\hbar c/|e|$。只要正弦因子非零，积分 $\int\mathrm d\theta/\theta^2$ 就在前向发散。磁通量为该周期的整数倍时，相位跃变消失，这一发散项也随之消失。对有限半径且电子可以穿过的磁场区，此时剩余的散射还取决于区内的磁场分布。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. Let the magnetic field be along the y-axis, which is also the axis of the cylindrical region, and let the direction of incidence of the electrons be taken as the z-axis. Then the scattering is independent of the coordinate y, and we can consider a two-dimensional problem in the xx-plane.
+
+Outside the cylindrical region, the field H = 0, but the vector potential is not zero:
+
+$$
+\mathbf {A} = (\Phi / 2 \pi) \nabla \phi ,\tag{1}
+$$
+
+where $\phi$ is the polar angle in the xz-plane and $\Phi$ the magnetic flux; for, integrating over the area of a circle (with radius r > a) in this plane, we have
+
+$$
+\int H \mathrm{d} x \mathrm{d} z = \oint \mathbf {A}. \mathrm{d} l = [ \Phi \phi / 2 \pi ] _ {0} ^ {2 \pi} = \Phi .
+$$
+
+The potential (1) changes the phase of the electron wave function (plane wave); according to (111.9), we have
+
+$$
+\psi = e ^ {i k z} \exp (i e \Phi \phi / 2 \pi \hbar c).\tag{2}
+$$
+
+Considering the region $z \gg |x|$ , we can also neglect the dependence of $\psi$ on $x$ on either side of the $z$ -axis, obtaining†
+
+$$
+\left.\begin{array}{r l} \psi = e^{ikz} F(x), & F(x) = \exp(-ie\Phi/(2\hbar c)),\quad x > 0, \\ & \phantom{F(x)} = \exp(ie\Phi/(2\hbar c)),\quad x < 0. \end{array}\right\}
+$$
+
+(3)
+
+The "two-dimensional" scattering amplitude is calculated from formula (131.7a). For $q \neq 0$ we have
+
+$$
+f = \frac {1}{i} \sqrt {\frac {k}{2 \pi}} \left\{\exp \left(- \frac {i e \Phi}{2 \hbar c}\right) \int_ {0} ^ {\infty} e ^ {- i \varphi} d x + \text { complex   conjugate } \right\}.
+$$
+
+The integral is calculated by including a factor $e^{-\lambda x}$ and then taking the limit $\lambda \to 0$ . The result is
+
+$$
+f = \frac {i}{q} \sqrt {\frac {2 k}{\pi}} \sin \frac {e \Phi}{2 \hbar c}.
+$$
+
+Hence the scattering cross-section is
+
+$$
+\mathrm{d} \sigma = | f | ^ {2} \mathrm{d} \theta = \frac {2}{\pi k} \sin^ {2} \frac {\epsilon \Phi}{2 \hbar c}. \mathrm{d} \theta / \theta^ {2}.\tag{4}
+$$
+
+For $e\Phi/\hbar c \ll 1$ , we obtain
+
+$$
+\mathrm{d} \sigma = \frac {e ^ {2} \Phi^ {2}}{2 \pi k h ^ {2} c ^ {2}} \frac {\mathrm{d} \theta}{\theta^ {2}},
+$$
+
+which corresponds to the case where perturbation theory is applicable.
+
+Note the periodic dependence of the cross-section (4) on the magnetic field strength, and the divergence of the total cross-section when $\theta\to0$ , although the field is concentrated in a finite region of space. These are both specifically quantum effects.
+
+[Source: Quantum Mechanics, §131, Problem 3, English PDF pp. 558–559.]
+
+---

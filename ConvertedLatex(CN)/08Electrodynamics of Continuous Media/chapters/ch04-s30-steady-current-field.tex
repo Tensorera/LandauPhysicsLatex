@@ -1,0 +1,110 @@
+\setcounter{section}{29}\section{恒定电流的磁场}\label{sec:30}
+
+% Source PDF p. 155
+如果导体内有不为零的总电流流过, 则导体内的平均电流密度可以表示为求和的形式
+\begin{equation*}\archiveformula{\overline{{\rho \boldsymbol{v}}} = c \operatorname{rot} \boldsymbol{M} + \boldsymbol{j}.}\end{equation*}
+% Source PDF p. 156
+与介质磁化强度有关的第一项对总电流没有贡献, 因此通过导体横截面转移的总电荷只取决于第二项的积分 \(\int j \cdot \mathrm{d}f\). 量 \(j\) 称为传导电流密度\footnote{量 \(\text{crot } M\) 有时称为分子电流密度. 但是, 这一名称并不完全符合于导体内电荷运动的实际物理图像. 例如在金属内, 对磁化强度有贡献的不但有在原子内运动的电子, 也有传导电子.}. \hyperref[sec:21]{\S~21} 内的所有讨论都是指这种电流而言; 特别是单位时间在单位体积内所耗散的能量等于 \(E \cdot j\).
+
+电流 \(j\) 在导体体积内的分布由 \hyperref[sec:21]{\S~21} 内的方程得出, 这些方程内没有包含电流 \(j\) 所产生的磁场 (在忽略场对金属导电性的影响的条件下). 因此, 确定电流的磁场的问题必须通过给定电流分布来解决. 这种场方程和 \hyperref[sec:29]{\S~29} 内所得到的场方程不同的地方, 是存在一项 \(\frac{4\pi}{c} j\) 代替了原来 \eqref{eq:29.7} 式右端的零:
+\begin{equation*}\archiveformula{\operatorname{div} \boldsymbol{B} = 0,}\tag{30.1}\label{eq:30.1}\end{equation*}
+\begin{equation*}\archiveformula{\operatorname{rot} \pmb {H} = \frac{4 \pi}{c} \pmb {j}.}\tag{30.2}\label{eq:30.2}\end{equation*}
+
+传导电流密度 j 与电场强度成正比, 是一个不会趋于无穷大的有限量, 特别是在两种介质分界面上. 因此, \eqref{eq:30.2} 式右端的项并不影响 H 的切向分量为连续的边界条件.
+
+为了方便求解方程 \eqref{eq:30.1} 和 \eqref{eq:30.2}, 引入矢势 A, 即令
+\begin{equation*}\archiveformula{\boldsymbol{B} = \operatorname{rot} \boldsymbol{A},}\tag{30.3}\label{eq:30.3}\end{equation*}
+
+结果方程 \eqref{eq:30.1} 恒被满足. 等式 \eqref{eq:30.3} 还不足以唯一单值地决定矢势, 因为可以在其上再任意添加一个 \(\operatorname{grad} f\) 形式的矢量而不会破坏 \eqref{eq:30.3} 式. 由于这种非单值性, 可以对 \(A\) 加一个附加条件, 为此我们选择
+\begin{equation*}\archiveformula{\operatorname{div} \boldsymbol{A} = 0.}\tag{30.4}\label{eq:30.4}\end{equation*}
+
+把 \eqref{eq:30.3} 式代入 \eqref{eq:30.2} 式内, 就得到 \(\mathbf{A}\) 的方程. 在 \(B = \mu H\) 的线性关系下, 我们有
+\begin{equation*}\archiveformula{\operatorname{rot} \left(\frac{1}{\mu} \operatorname{rot} \boldsymbol{A}\right) = \frac{4 \pi}{c} \boldsymbol{j}.}\tag{30.5}\label{eq:30.5}\end{equation*}
+
+具有这一形式的方程对任何介质都适用, 无论是均匀介质还是非均匀介质.
+
+在均匀介质内, \(\mu =\) 常数, 又因为 \(\operatorname{rot} \operatorname{rot} \mathbf{A} = \operatorname{grad} \operatorname{div} \mathbf{A} - \Delta \mathbf{A} = -\Delta \mathbf{A}\), 因此方程 \eqref{eq:30.5} 的形式变为
+\begin{equation*}\archiveformula{\Delta A = - \frac{4 \pi}{c} \mu j.}\tag{30.6}\label{eq:30.6}\end{equation*}
+
+% Source PDF p. 157
+如果需要处理两种或更多的互相接触的不同介质, 每一介质有自己的磁导率 \(\mu\), 则在每一种均匀介质内, 普遍方程 \eqref{eq:30.5} 变成 \eqref{eq:30.6} 的形式, 褒它们的分界面上, 必须满足矢量 \((1 / \mu)\) rot \(A\) 的切向分量为连续的条件. 此外, 矢量 \(A\) 本身的切向分量也必须为连续的, 因为它们的跃变表明磁感应强度 \(B\) 在边界上变成无穷大.
+
+若介质在一个方向上 (我们取它为 \(z\) 轴方向) 均匀且无限, 而且产生磁场的电流也处处指向 \(z\) 轴方向, 而电流密度 \(j_{z} = j\) 只是 \(x, y\) 的函数, 则对于确定这种介质内的磁场的平面问题, 场方程可大为简化. 我们自然可以假设 (将由结果证实) 这种场的矢势也指向 \(z\) 轴: \(A_{z} = A(x, y)\) (条件 \eqref{eq:30.4} 这时自动满足), 而磁场相应地处处与 \(xy\) 平面平行. 用 \(\pmb{k}\) 表示 \(z\) 轴上的单位矢量, 于是有
+\begin{equation*}\archiveformula{\begin{array}{c} \operatorname{rot} \boldsymbol{A} = \operatorname{rot} A \boldsymbol{k} = \operatorname{grad} A \times \boldsymbol{k}, \\ \operatorname{rot} \left(\frac{1}{\mu} \operatorname{rot} \boldsymbol{A}\right) = \operatorname{rot} \left(\frac{\nabla A}{\mu} \times \boldsymbol{k}\right) = - \boldsymbol{k} \operatorname{div} \frac{\nabla A}{\mu}. \end{array}}\end{equation*}
+
+因此, 方程 \eqref{eq:30.5} 变成
+\begin{equation*}\archiveformula{\operatorname{div} \frac{\operatorname{grad} A}{\mu} = - \frac{4 \pi}{c} j (x, y),}\tag{30.7}\label{eq:30.7}\end{equation*}
+即我们实际上得到一个关于标量 \(A(x,y)\) 的方程. 如果介质是块状均匀的, 则\eqref{eq:30.7}式归结为
+\begin{equation*}\archiveformula{\Delta A = - \frac{4 \pi}{c} \mu j (x, y)}\tag{30.8}\label{eq:30.8}\end{equation*}
+
+且边界条件是 A 和 \(\frac{1}{\mu}\frac{\partial A}{\partial n}\) 在分界面上连续 ①.
+
+如果电流分布对 \(z\) 轴是对称的: \(j_{z} = j(r)\) ( \(r\) 是至 \(z\) 轴的距离), 则磁场可以非常简单地求出. 显然, 在这种情况下, 磁力线为 \(r =\) 常数的一族圆. 磁场的绝对值直接由下式得出:
+\begin{equation*}\archiveformula{\oint \boldsymbol{H} \cdot \mathrm{d} \boldsymbol{l} = \frac{4 \pi}{c} \int \boldsymbol{j} \cdot \mathrm{d} \boldsymbol{f},}\tag{30.9}\label{eq:30.9}\end{equation*}
+
+这个方程是 \eqref{eq:30.2} 式的积分形式. 因此
+\begin{equation*}\archiveformula{H (r) = \frac{2 J (r)}{c r},}\tag{30.10}\label{eq:30.10}\end{equation*}
+
+① 我们注意到, 求平面静磁场问题相当于求电介质内密度为 \(\rho_{ex}\) 的外电荷所产生电场的平面静电学问题. 后一问题要求解方程
+\begin{equation*}\archiveformula{\operatorname{div} (\varepsilon \operatorname{grad} \varphi) = - 4 \pi \rho_{\mathrm{ex}}}\end{equation*}
+
+\archivenote{\((\varphi\) 为电势), 它与 \eqref{eq:30.7} 式不同只是分别用 \(\varphi,\allowbreak \rho_{\mathrm{ex}},\allowbreak 1 / \varepsilon\) 代替了 \(A, j / c, \mu, A\) 和 \(\varphi\) 的边界条件也相同. 但是按照 \(\varphi\) 或 \(A\) 分别求 \(E\) 或 \(B\) 时就会发生差别. 矢量 \(E = -\operatorname{grad} \varphi\) 和 \(B = \operatorname{rot} A\) 的绝对值在每一点相同, 但方向互相垂直.}
+
+% Source PDF p. 158
+式中 \(J(r)\) 是流过 r = 常数的圆内的总电流.
+
+当圆电流分布为轴对称, 也即是在柱面坐标 \(r, \varphi, z\) 内电流分布形式为
+\begin{equation*}\archiveformula{j_{r} = j_{z} = 0, \quad j_{\varphi} = j (r, z)}\end{equation*}
+
+时, 矢量方程 \eqref{eq:30.5} 也可以化成标量方程. 我们现在来寻求形式为 \(A_{r} = A_{z} = 0, A_{\varphi} = A(r, z)\) 的矢势. 这时磁感应强度 \(\pmb{B} = \operatorname{rot} \pmb{A}\) 的分量为
+\begin{equation*}\archiveformula{B_{r} = - \frac{\partial A}{\partial z}, \quad B_{z} = \frac{1}{r} \frac{\partial}{\partial r} (r A), \quad B_{\varphi} = 0,}\end{equation*}
+而方程 \eqref{eq:30.2} 的 \(\varphi\) 分量给出
+\begin{equation*}\archiveformula{\frac{\partial}{\partial z} \left(\frac{1}{\mu} \frac{\partial A}{\partial z}\right) + \frac{\partial}{\partial r} \left\{\frac{1}{\mu r} \frac{\partial}{\partial r} (r A) \right\} = - \frac{4 \pi}{c} j (r, z).}\tag{30.11}\label{eq:30.11}\end{equation*}
+
+在介质的磁性质可以忽略 (也即是可以处处令 \(\mu = 1\) ) 的重要情况下, 电流的磁场方程可以在普遍形式下解出. 这时全空间内的矢势方程为
+\begin{equation*}\archiveformula{\Delta A = - \frac{4 \pi}{c} j}\end{equation*}
+
+且在不同介质分界面上 (包括有电流流过的导体分界面) 没有加上任何附加条件. 这个方程的在无穷远处趋于零的解为
+\begin{equation*}\archiveformula{\pmb {A} = \frac{1}{c} \int \frac{\pmb {j}}{R} \mathrm{d} V,}\tag{30.12}\label{eq:30.12}\end{equation*}
+式中 \(R\) 是从我们寻求 \(\pmb{A}\) 的点 (观测点) 至体积元 \(\mathrm{d}V\) 的距离 (参见本教程第二卷 §43). 把算符 rot 作用到这个式子上时, 应该记住, 被积式中的 \(\frac{j}{R}\) 必须对观测点坐标求微商 ( \(j\) 与观测点坐标无关), 于是
+\begin{equation*}\archiveformula{\operatorname{rot} \frac{\boldsymbol{j}}{R} = \operatorname{grad} \frac{1}{R} \times \boldsymbol{j} = - \frac{1}{R^{3}} (\boldsymbol{R} \times \boldsymbol{j}),}\end{equation*}
+式中径矢 R 的方向从 dV 指向观察点. 因此
+\begin{equation*}\archiveformula{\pmb {B} = \pmb {H} = \frac{1}{c} \int \frac{\pmb {j} \times \pmb {R}}{R^{3}} \mathrm{d} V.}\tag{30.13}\label{eq:30.13}\end{equation*}
+
+如果电流流过的导体足够细 (细导线), 且我们感兴趣的只是导体周围的磁场, 则导体厚度可以忽略不计. 以后我们将不止一次地研究这种所谓的线电流. 在此情况下, 对导体体积的积分就可以代之以对线电流回路的积分. 这就是说, 可从体电流公式得到线电流公式, 只要在体电流公式内作如下代换:
+\begin{equation*}\archiveformula{\boldsymbol{j} \mathrm{d} V \rightarrow J \mathrm{d} \boldsymbol{l},}\end{equation*}
+% Source PDF p. 159
+式中 J 是流过导体的总电流. 例如, 从公式 \eqref{eq:30.12} 和 \eqref{eq:30.13} 我们得到
+\begin{equation*}\archiveformula{\pmb {A} = \frac{J}{c} \oint \frac{\mathrm{d} \pmb {l}}{R}, \quad \pmb {H} = \frac{J}{c} \oint \frac{\mathrm{d} \pmb {l} \times \pmb {R}}{R^{3}}.}\tag{30.14}\label{eq:30.14}\end{equation*}
+
+第二个公式表达的就是毕奥-萨伐尔定律.
+
+线电流磁场的这种简单公式甚至与 \(\mu = 1\) 的要求无关. 因为我们已忽略了导体的厚度, 因此对它的表面不必加上任何边界条件, 而导体材料的磁性质一般并不重要 (它们甚至可以是铁磁性的). 因此, 对于导体周围介质内的场, 方程 \eqref{eq:30.6} 式的解为
+\begin{equation*}\archiveformula{\boldsymbol{A} = \frac{\mu J}{c} \int \frac{\mathrm{d} \boldsymbol{l}}{R}, \quad \boldsymbol{B} = \frac{\mu J}{c} \int \frac{\mathrm{d} \boldsymbol{l} \times \boldsymbol{R}}{R^{3}}}\tag{30.15}\label{eq:30.15}\end{equation*}
+
+这个解当介质的磁化率为任何值时都适用. 于是, 介质的存在只是使磁感应强度改变为原来的 \(\mu\) 倍, 而磁场强度 \(H = \frac{B}{\mu}\) 则一般不发生变化.
+
+求线电流磁场的问题也可以作为势论问题来解决。由于我们忽略了导体的体积，因此实际上所求的是没有电流的整个空间内的场（除开一条奇导线——线电流之外）。而当电流不存在时，静磁场具有满足均匀介质内拉普拉斯方程的标势。但是，磁场势和电场势之间存在重大差别。电场势永远是单值函数，这是因为在整个空间内（包括电荷所在处）， \(\operatorname{rot} E = 0\) 。因而绕任何封闭回路一周的电势变化（即 \(E\) 沿这回路的环量）等于零。但磁场绕包围线电流的回路一周的环量并不为零，而等于 \(\frac{4\pi J}{c}\) 。所以绕线电流一周后，磁场势即改变这样一个量，也即是说，磁场势是多值函数。
+
+如果电流系统集中在空间的一有限区域内 (在介质和导体内, \(\mu = 1\) ), 则在离它很远处, 磁场的矢势的形式为
+\begin{equation*}\archiveformula{\boldsymbol{A} = \frac{\boldsymbol{\mathcal{M}} \times \boldsymbol{R}}{R^{3}},}\tag{30.16}\label{eq:30.16}\end{equation*}
+其中
+\begin{equation*}\archiveformula{\mathcal{M} = \frac{1}{2 c} \int \boldsymbol{r} \times \boldsymbol{j} \mathrm{d} V}\tag{30.17}\label{eq:30.17}\end{equation*}
+为该系统的总磁矩\footnote{参阅本教程第二卷 §44. 那里的推导以明显的方式使用了电流是单个带电粒子运动的结果这一概念. 当然这种推导是非常普遍的, 但利用纯粹的宏观方法也可以得到 \eqref{eq:30.16} 式 (见本节习题 4).}.
+
+对于线电流, 这个表达式的形式变为
+\begin{equation*}\archiveformula{\boldsymbol{\mathcal{M}} = \frac{J}{2 c} \oint \boldsymbol{r} \times \mathrm{d} \boldsymbol{l}}\end{equation*}
+% Source PDF p. 160
+而且可以把它变换为对电流回路所包围表面的面积分. 乘积 \(\mathrm{d}\pmb{f} = \frac{1}{2}\pmb{r} \times \mathrm{d}\pmb{l}\) 的绝对值等于由矢量 \(\pmb{r}\) 和 \(\mathrm{d}\pmb{l}\) 所构成的三角形面积元的面积. 但矢量积分 \(\int \mathrm{d}\pmb{f}\) 与究竟沿哪一个 (回路所包围的) 表面进行积分无关. 于是, 闭合线电流的磁矩等于
+\begin{equation*}\archiveformula{\boldsymbol{\mathcal{M}} = \frac{J}{c} \int \mathrm{d} \boldsymbol{f}.}\tag{30.18}\label{eq:30.18}\end{equation*}
+
+特别是, 对于平面闭合线电流, 磁矩就等于 \(\frac{JS}{c}\), 其中 \(S\) 是电流所包围的那部分平面的面积.
+
+在本节即将结束时我们研究一下导体内的能流问题. 导体内 (以焦耳热形式) 所耗散的能量是由电磁场的能量吸取的. 在稳定状态下, 表示能量守恒定律的 “连续性方程” 为
+\begin{equation*}\archiveformula{- \operatorname{div} \boldsymbol{S} = \boldsymbol{j} \cdot \boldsymbol{E},}\tag{30.19}\label{eq:30.19}\end{equation*}
+其中 S 为能流密度. 在导体内, 能流密度的表达式为
+\begin{equation*}\archiveformula{\pmb {S} = \frac{c}{4 \pi} \pmb {E} \times \pmb {H},}\tag{30.20}\label{eq:30.20}\end{equation*}
+
+这个表达式在形式上和真空中场的坡印亭矢量表达式相同. 通过直接验算容易确认这点: 利用方程 \(\operatorname{rot} E = 0\) 和 \eqref{eq:30.2} 式计算 \(\operatorname{div} S\), 就可得到 \eqref{eq:30.19} 式.
+
+如果考虑到 \(E_{t}\) 和 \(H_{t}\) 的连续性和 \eqref{eq:30.20} 式在导体外的真空内也是正确的, 则独立于上面的推导, 从导体表面上 S 的法向分量连续这个显然的条件, 也可单值地得到 \eqref{eq:30.20} 式.

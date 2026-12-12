@@ -1,0 +1,72 @@
+\setcounter{section}{9}\section{定态}\label{sec:10}
+
+% Source PDF p. 37
+封闭系统(或处于恒定外场中的系统)的哈密顿量不可能显含时间. 这是因
+
+其中的
+
+\archivenote{① 经典力学中, 如果量 f 是该系统的广义坐标 \(q_{i}\) 和广义动量 \(p_{i}\) 的函数, 则 f 的时间全微商为}
+
+\archivenote{\(\frac{\mathrm{d}f}{\mathrm{d}t} = \frac{\partial f}{\partial t} + \sum_{i}\left(\frac{\partial f}{\partial q_i}\dot{q}_i + \frac{\partial f}{\partial p_i}\dot{p}_i\right)\).}
+
+\archivenote{把哈密顿方程 \(\dot{q}_i = \partial H / \partial p_i\) 和 \(\dot{p}_i = -\partial H / \partial q_i\) 代入上式，可得}
+
+\archivenote{\(\frac{\mathrm{d}f}{\mathrm{d}t} = \frac{\partial f}{\partial t} + [H,\allowbreak f]\)}
+
+\archivenote{\([H,\allowbreak f] \equiv \sum_{i} \left( \frac{\partial f}{\partial q_i} \frac{\partial H}{\partial p_i} - \frac{\partial f}{\partial p_i} \frac{\partial H}{\partial q_i} \right)\)}
+
+\archivenote{称为 \(f\) 和 \(H\) 两量的泊松括号（参考第一卷，《力学》，§42）。此式和\eqref{eq:9.2}式比较，我们看到，当算符 \(\mathrm{i}(\hat{H}\hat{f}-\hat{f}\hat{H})\) 过渡到经典力学极限情形时，第一级近似应当等于零，第二级近似（相对于 \(\hbar\) ）就是 \(\hbar[H, f]\) 。这个结论对任意两个量 \(f\) 和 \(g\) 来讲都是正确的；即算符 \(\mathrm{i}(\hat{f}\hat{g}-\hat{g}\hat{f})\) 趋向于经典极限量 \(\hbar[f, g]\) ，而 \([f, g]\) 为下列泊松括号：}
+
+\archivenote{\([f,g] \equiv \sum_{i} \left( \frac{\partial g}{\partial q_i} \frac{\partial f}{\partial p_i} - \frac{\partial g}{\partial p_i} \frac{\partial f}{\partial q_i} \right)\)}
+
+\archivenote{我们总可以把 \(\hat{g}\) 形式地想象为某一系统的哈密顿量，根据这个事实即得上式.}
+
+% Source PDF p. 38
+为对这样的系统来讲,所有时间都是等价的.另一方面,由于任一算符和它自己当然是对易的,我们就得到这样一个结论,对不在可变外场中的一个系统来讲,它的哈密顿函数是一个守恒量.大家知道,守恒的哈密顿函数称为能量.量子力学中能量守恒定律的意义就在于,如果所给态的能量具有定值,则此值将不随时间变化.
+
+能量为定值的态称为该系统的定态. 描述定态的波函数 \(\Psi_{n}\) 是哈密顿算符的本征函数, 满足方程 \(\hat{H} \Psi_{n} = E_{n} \Psi_{n}\). 其中的 \(E_{n}\) 为能量的本征值. 对函数 \(\Psi_{n}\) 讲来波动方程\eqref{eq:8.1}成为
+\begin{equation*}\archiveformula{\mathrm{i} \hbar \frac{\partial \Psi_{n}}{\partial t} = \hat{H} \Psi_{n} = E_{n} \Psi_{n}.}\end{equation*}
+
+此式可对时间直接积分,并得
+\begin{equation*}\archiveformula{\Psi_{n} = \mathrm{e}^{- (i / \hbar) E_{n} t} \psi_{n} (q),}\tag{10.1}\label{eq:10.1}\end{equation*}
+式中 \(\psi_{n}\) 仅为坐标的函数. 上式确定了定态波函数对时间的依赖关系.
+
+我们用小写的 \(\psi\) 代表不包含时间因子的定态波函数. 这种函数以及它的能量本征值是由下列方程确定的：
+\begin{equation*}\archiveformula{\hat{H} \psi = E \psi .}\tag{10.2}\label{eq:10.2}\end{equation*}
+
+能量为最小允许值的定态称为该系统的基态.
+
+任一波函数 \(\Psi\) 按定态波函数展开后, 呈以下的形式:
+\begin{equation*}\archiveformula{\Psi = \sum_{n} a_{n} \mathrm{e}^{- (i / \hbar) E_{n} t} \psi_{n} (q).}\tag{10.3}\label{eq:10.3}\end{equation*}
+和通常一样,展开式系数的各个模量平方 \(\left|a_{n}\right|^{2}\) 确定了该系统具有各种能量值的概率.
+
+一个定态中的坐标概率分布由模量平方 \(|\Psi_n|^2 = |\psi_n|^2\) 所确定；我们看到它和时间无关.同理可知任一物理量 \(f\) （其算符不显含时间）在定态中的平均值也不随时间变化：
+\begin{equation*}\archiveformula{\bar{f} = \int \Psi_{n}^{*} \hat{f} \Psi_{n} \mathrm{d} q = \int \psi_{n}^{*} \hat{f} \psi_{n} \mathrm{d} q.}\end{equation*}
+
+前面已经讲过,任一守恒物理量的算符与哈密顿量相对易.这就是说,任一守恒物理量可以和能量同时测量.
+
+在一个系统的各种不同定态中,有些定态可能具有相同的能量值(相同的能级),但有不同的其它物理量值.被几个不同的定态所对应的那个能级称为有简并的能级.从物理上讲来,存在着简并能级的可能性与下列事实有关,即能量本身一般讲来还不足以构成物理量的一个完全集合.
+
+如果有两个守恒的物理量 \(f\) 和 \(g\), 它们的算符并不对易, 那么该系统的诸能级一般讲来是简并的. 譬如, 设 \(\psi\) 为某一定态波函数, 该态中除能量外量 \(f\) 也具有定值. 我们很易断定函数 \(\hat{g}\psi\) 并不等同于函数 \(\psi\) (常因子除外); 否则该态中的量 \(g\) 也将具有定值, 这是不可能的, 因为 \(f\) 和 \(g\) 不能同时测量. 另一方面, 函数 \(\hat{g}\psi\) 又是哈密顿量的一个本征函数, 并且和 \(\psi\) 对应于同一能量值 \(E\):
+% Source PDF p. 39
+\begin{equation*}\archiveformula{\hat{H} (\hat{g} \psi) = \hat{g} \hat{H} \psi = E (\hat{g} \psi).}\end{equation*}
+由此可见,这个时候有不止一个本征函数对应于同一能量值 E,也就是说该能级是简并的.
+
+属于同一简并能级的各种不同波函数加以任意的线性组合后,显然仍为该能级的一个本征函数.换句话说,一个简并能级的一套本征函数的选择方式不是唯一的.任意选出的属于同一简并能级的一套本征函数,一般讲来并不相互正交.但把它们加以适当的线性组合后,总可以组合成为一套正交的(且为归一化的)本征函数.\footnote{并且存在着无限多种组合方法,因为在 n 个函数的线性变换中有 \(n^{2}\) 个独立的变换系数,而 n 个函数的正交归一化条件只有 \(\frac{1}{2}n(n+1)\) 个;也就是小于 \(n^{2}\) 个.}
+
+对简并能级的一套本征函数所作的上述论断,当然不仅对能量的本征函数而言是正确的,而且对任一算符的一套本征函数而言也是正确的.对所论的算符讲来,只有属于不同本征值的那些本征函数,才是自动正交的;属于同一简并本征值的那些本征函数,一般讲来并不相互正交.
+
+如果系统的哈密顿量等于两个(或更多个)部分之和. \(\hat{H} = \hat{H}_1 + \hat{H}_2\) ，其中的一个部分只含坐标组 \(q_{1}\) ，而另一部分只含坐标组 \(q_{2}\) ，那么，算符 \(\hat{H}\) 的本征函数就能写成算符 \(\hat{H}_1\) 和算符 \(\hat{H}_2\) 的本征函数的乘积，能量的本征值也就等于这两个算符的本征值之和.
+
+能量的本征值谱既可以是离散谱, 也可以是连续谱. 离散谱中的定态总是对应于该系统的有限运动, 也就是对应于这样一种运动, 该系统以及它的任一部分都不会跑到无穷远处. 这是因为对离散谱的本征函数讲来, \(\int |\Psi|^2\mathrm{d}q\) 对整个空间的积分是有限的. 这当然就意味着, 模量平方 \(|\Psi|^2\) 的数值很快地衰减, 并在无穷远处变成零. 换句话说, 坐标值为无穷大的概率等于零; 亦即该系统在作有限运动, 或者说该系统处于束缚态中.
+
+对连续谱的波函数讲来， \(\int |\Psi|^2\mathrm{d}q\) 是发散的.此时波函数的模量平方 \(|\Psi |^2\) 并不直接决定各种坐标值的概率，它只能看作是和这种概率成正比的一个量.积分 \(\int |\Psi |^2\mathrm{d}q\) 的发散原因总是由于 \(|\Psi |^2\) 在无穷远处不等于零（或者不是够快地趋于零)所引起的. 因此可以断定, 在一个任意大而有限的封闭面外的空间区域, 积分 \(\int |\Psi|^2\mathrm{d}q\) 总是发散的. 这就意味着处于该态中的系统 (或其某一部分) 位于无穷远处. 对于一个由连续谱的各种定态波函数叠加而成的波函数讲来, 积分 \(\int |\Psi|^2\mathrm{d}q\) 可能是收敛的, 此时该系统处于一个有限的空间范围内. 可是这个有限空间范围将随着时间无限制地扩张, 终于使该系统运动到无穷远处.
+
+% Source PDF p. 40
+这一点可以根据下面的讨论看出. 连续谱本征函数的叠加形式为
+\begin{equation*}\archiveformula{\Psi = \int a_{E} \mathrm{e}^{- (i / \hbar) E t} \psi_{E} (q) \mathrm{d} E.}\end{equation*}
+
+\(\Psi\) 的模量平方可以表成以下的重积分形式：
+\begin{equation*}\archiveformula{| \Psi |^{2} = \iint a_{E} a_{E^{\prime}}^{*} \mathrm{e}^{(\mathrm{i} / \hbar) (E^{\prime} - E) t} \psi_{E} (q) \psi_{E^{\prime}}^{*} (q) \mathrm{d} E \mathrm{d} E^{\prime}.}\end{equation*}
+
+这个式子如果对某一时间间隔 \(T\) 求平均值，再让 \(T\) 趋向无穷，则振荡因子 \(\mathbf{e}^{(i / \hbar)(E' - E)t}\) 的平均值趋于零，从而整个积分趋于零。这就是说，该系统处于位形空间任一指定点的概率 \(|\Psi|^2\) 的时间平均值趋于零；但是这种结果只有对发生于无限空间中的运动才有可能成立①。可见连续谱中的定态对应于系统的无限运动。

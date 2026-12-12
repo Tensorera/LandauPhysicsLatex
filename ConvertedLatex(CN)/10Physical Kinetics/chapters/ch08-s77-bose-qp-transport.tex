@@ -1,0 +1,71 @@
+\setcounter{section}{76}\section{玻色液体中准粒子的动理方程}\label{sec:77}
+
+% Source PDF p. 313
+如果玻色超流体中准粒子的平均自由程远小于问题的特征尺度,液体的运动由朗道的双速流体力学方程描述(见第六卷,第十六章).这些方程中的耗散项包括几个动理系数(热导率和四个黏性系数).这些系数的计算要求对各种散射过程进行细致讨论,过程的多样性是由于存在两类准粒子(声子和旋子).实际上,在液氦中,由于初始部分声子谱的不稳定性,情况变得进一步复杂化.这里将不讨论这类问题.
+
+当温度降低时, 准粒子的平均自由程增加(即使仅由于准粒子的数密度减少). 因此, 在充分低温度下, 很容易有准粒子系统本质上的非平衡性. 在这些条件下, 双速流体力学方程不适用. 况且温度和正常速度 \(v_n\) 的概念(它们只能通过准粒子的平衡分布来定义)一般也失去意义; 同时, 将液体密度分成超流部分和正常部分的划分,也与 \(v_{n}\) 一道失去意义.然而,总密度 \(\rho\) 和超流速度 \(v_{s}\) 仍保持其意义,在这个方面它们本质上是力学变量.于是,描述超流体的完备方程组,现在必须由关于准粒子分布函数 \(n(t,r,p)\) 的动理方程,关于密度 \(\rho\) 的连续性方程,以及关于超流速度 \(v_{s}\) 的方程一起组成.
+
+% Source PDF p. 314
+动理方程具有通常形式\footnote{当然, 假设准经典条件是满足的: 在准粒子波长 \(\hbar / p\) 量级的距离上, 所有量仅略微变化.}
+\begin{equation*}\archiveformula{\frac{\partial n}{\partial t} + \frac{\partial n}{\partial r} \cdot \frac{\partial \tilde{\varepsilon}}{\partial p} - \frac{\partial n}{\partial p} \cdot \frac{\partial \tilde{\varepsilon}}{\partial r} = C (n),}\tag{77.1}\label{eq:77.1}\end{equation*}
+其中 \(\tilde{\varepsilon}\) 是准粒子能量，依赖于超流速度 \(\pmb{v}_{\bullet}\) 作为参量，符号 \(\varepsilon\) 保留给静止流体中准粒子的能量. \(\varepsilon\) 和 \(\tilde{\varepsilon}\) 之间的关系可建立如下.
+
+根据定义, \(\varepsilon(p)\) 是在使 \(\pmb{v}_{s}=0\) 的参考系 \(\mathbf{K}_{0}\) 中准粒子的色散关系. 换句话说, 在只有一种准粒子存在的情况下, 液体的能量 (以 \(T=0\) 时的能量为基准) 是 \(\varepsilon(p)\), 而其动量等于准粒子的动量 \(\pmb{p}\). 我们作一伽利略变换, 变换到静止参考系 \(\mathbf{K}\), 其中超流速度是 \(\pmb{v}_{s}\). 在这个参考系, 质量为 \(M\) 的液体的能量和动量是
+\begin{equation*}\archiveformula{E = \varepsilon (p) + \boldsymbol{p} \cdot \boldsymbol{v}_{\mathrm{s}} + \frac{M \boldsymbol{v}_{\mathrm{s}}^{2}}{2}, \quad \boldsymbol{P} = \boldsymbol{p} + M \boldsymbol{v}_{\mathrm{s}}.}\tag{77.2}\label{eq:77.2}\end{equation*}
+由此可见，超流体运动的液体中，一个准粒子的能量是
+\begin{equation*}\archiveformula{\widetilde {\varepsilon} (\boldsymbol{p}) = \varepsilon (p) + \boldsymbol{p} \cdot \boldsymbol{v}_{\mathrm{s}}}\tag{77.3}\label{eq:77.3}\end{equation*}
+
+(比较推导超流条件的论据(第九卷, §23)).
+
+因此，动理方程中出现的导数是\footnote{严格地说，公式\eqref{eq:77.2}是对均匀超流体流动 \((\pmb{v}_{\mathrm{s}} = \mathrm{const})\) 推导出来的。在不均匀流动中，能量可能含有 \(\pmb{v}_{\mathrm{s}}\) 的空间导数的项。然而，如果假设 \(\pmb{v}_{\mathrm{s}}\) 缓慢变化，在动理方程中这些项会导致高阶小量的校正。}
+\begin{equation*}\archiveformula{\left. \begin{array}{c} \frac{\partial \widetilde {\varepsilon}}{\partial \boldsymbol{p}} = \frac{\partial \varepsilon}{\partial \boldsymbol{p}} + \boldsymbol{v}_{\mathrm{s}}, \\ \frac{\partial \widetilde {\varepsilon}}{\partial \boldsymbol{r}} = \frac{\partial \varepsilon}{\partial \boldsymbol{r}} + \frac{\partial}{\partial \boldsymbol{r}} (\boldsymbol{p} \cdot \boldsymbol{v}_{\mathrm{s}}) = \frac{\partial \varepsilon}{\partial \rho} \nabla \rho + (\boldsymbol{p} \cdot \nabla) \boldsymbol{v}_{\mathrm{s}}. \end{array} \right\}}\tag{77.4}\label{eq:77.4}\end{equation*}
+
+在第二个方程中,我们曾应用能量 \(\varepsilon\) 靠可变密度 \(\rho\) 而依赖于坐标这样的事实;以及(在变换 \(p \cdot v_{s}\) 的导数时)超流总是有势流的事实:
+\begin{equation*}\archiveformula{\nabla \times \boldsymbol{v}_{\mathrm{s}} = 0.}\tag{77.5}\label{eq:77.5}\end{equation*}
+
+对于密度的连续性方程是
+\begin{equation*}\archiveformula{\frac{\partial \rho}{\partial t} + \nabla \cdot \boldsymbol{i} = 0,}\tag{77.6}\label{eq:77.6}\end{equation*}
+其中 i 根据定义是流体每单位体积的动量. 关于 i 的表达式可由\eqref{eq:77.2}第二个
+
+% Source PDF p. 315
+公式通过对单位体积中所有准粒子求和而直接求得：
+\begin{equation*}\archiveformula{\boldsymbol{i} = \rho \boldsymbol{v}_{\mathrm{s}} + \langle \boldsymbol{p} \rangle .}\tag{77.7}\label{eq:77.7}\end{equation*}
+这里和本节其余部分,角括号表示对动量分布的积分:
+\begin{equation*}\archiveformula{\langle \dots \rangle = \int \dots n \frac{\mathrm{d}^{3} p}{(2 \pi \hbar)^{3}}.}\end{equation*}
+
+还要推导对于超流速度的方程.为此,我们从由下式
+\begin{equation*}\archiveformula{\frac{\partial i_{\alpha}}{\partial t} + \frac{\partial \Pi_{\alpha \beta}}{\partial x_{\beta}} = 0}\tag{77.8}\label{eq:77.8}\end{equation*}
+
+所表达的动量守恒定律出发,其中 i 由公式\eqref{eq:77.7}给出,而 \(\Pi_{\alpha\beta}\) 是动量流张量.令 \(\Pi_{\alpha\beta}^{0}\) 为参考系 \(K_{0}\) 中这个张量的值.变换至参考系 K 给出\footnote{对 \(\Pi_{\alpha \beta}\) 的伽利略变换公式，通过下列方式很容易求得：考虑粒子的一个经典系统，对此有 \(\Pi_{\alpha \beta} = \sum p_{\alpha}v_{\beta} = \sum mv_{\alpha}v_{\beta}\) ，其中 \(\sum\) 是对单位体积中所有粒子求和.}
+\begin{equation*}\archiveformula{\begin{array}{r l}\Pi_{\alpha \beta}&= \Pi_{\alpha \beta}^{(0)} + \rho v_{s \alpha} v_{s \beta} + v_{s \alpha} i_{\beta}^{(0)} + v_{s \beta} i_{\alpha}^{(0)} =\\&= \Pi_{\alpha \beta}^{(0)} + \rho v_{s \alpha} v_{s \beta} + v_{s \alpha} \left<   p_{\beta} \right> + v_{s \beta} \left<   p_{\alpha} \right>\end{array}}\tag{77.9}\label{eq:77.9}\end{equation*}
+
+\((i^{(0)} = \langle p\rangle\) 是参考系 \(\mathbf{K}_0\) 中液体每单位体积的动量). 这个确定张量 \(\Pi_{\alpha \beta}\) 对速度 \(v_{s}\) 的依存关系.
+
+为了对方程\eqref{eq:77.8}作进一步的变换,我们回到动理方程\eqref{eq:77.1},用 \(p_{\alpha}\) 乘它,并对 \(\mathrm{d}^{3}p/(2\pi\hbar)^{3}\) 积分.由于准粒子的总动量在碰撞中是守恒的,方程右边变为零.左边的积分严格如\eqref{eq:74.10}的推导中那样进行变换,给出
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \left\langle p_{\alpha} \right\rangle + \frac{\partial}{\partial x_{\beta}} \left\langle p_{\alpha} \frac{\partial \tilde{\varepsilon}}{\partial p_{\beta}} \right\rangle + \left\langle \frac{\partial \tilde{\varepsilon}}{\partial x_{\alpha}} \right\rangle = 0.}\tag{77.10}\label{eq:77.10}\end{equation*}
+
+现在我们将对于 i 和 \(\Pi_{\alpha\beta}\) 的表达式\eqref{eq:77.7}和\eqref{eq:77.9}代入\eqref{eq:77.8}，然后通过\eqref{eq:77.6}和\eqref{eq:77.10}消去 \(\partial\rho/\partial t\) 和 \(\partial\langle p\rangle/\partial t\). 结果得到
+\begin{equation*}\archiveformula{\frac{\partial v_{s \alpha}}{\partial t} + \frac{\partial}{\partial x_{\alpha}} \frac{v_{s}^{2}}{2} + \frac{1}{\rho} \frac{\partial \Pi_{\alpha \beta}^{(0)}}{\partial x_{\beta}} - \frac{1}{\rho} \left\langle \frac{\partial \varepsilon}{\partial \rho} \right\rangle \frac{\partial \rho}{\partial x_{\alpha}} - \frac{1}{\rho} \frac{\partial}{\partial x_{\beta}} \left\langle p_{\alpha} \frac{\partial \varepsilon}{\partial p_{\beta}} \right\rangle = 0.}\end{equation*}
+
+由条件 \(\nabla \times \pmb{v}_{\mathrm{s}} = 0\) （第二项中早已应用过）得出最后三项的求和必须是某个函数的梯度. 而且，没有准粒子时，张量 \(\Pi_{\alpha \beta}^{(0)}\) 必须等于 \(P_{0}\delta_{\alpha \beta}\) ，其中 \(P_{0}(\rho)\) 是 \(T = 0\) 时液体的压强. 由这些条件得出 \(\Pi_{\alpha \beta}^{(0)}\) 的唯一可能形式为
+\begin{equation*}\archiveformula{\Pi_{\alpha \beta}^{(0)} = \left\langle p_{\alpha} \frac{\partial \varepsilon}{\partial p_{\beta}} \right\rangle + \delta_{\alpha \beta} \left[ P_{0} + \rho \left\langle \frac{\partial \varepsilon}{\partial \rho} \right\rangle \right].}\tag{77.11}\label{eq:77.11}\end{equation*}
+
+对于 \(v_{s}\) 的方程现在变成
+\begin{equation*}\archiveformula{\frac{\partial v_{s}}{\partial t} + \nabla \left[ \frac{v_{s}^{2}}{2} + \frac{\mu_{0}}{m} + \left\langle \frac{\partial \varepsilon}{\partial \rho} \right\rangle \right] = 0,}\tag{77.12}\label{eq:77.12}\end{equation*}
+% Source PDF p. 316
+其中 \(\mu_{0}\) 是液体（在 T=0 时）的化学势，由热力学公式 \(d\mu_{0}=mdP_{0}/\rho\) 与压强 \(P_{0}\) 相联系（其中 m 是液体粒子的质量， \(m/\rho\) 是分子体积）.
+
+方程\eqref{eq:77.1}，\eqref{eq:77.6}和\eqref{eq:77.12}形成对非平衡态情况下超流体描述的完备方程组（И. М. Халатников, 1952）.
+
+为完备起见,让我们也考虑能量守恒定律.这个由
+\begin{equation*}\archiveformula{\frac{\partial E}{\partial t} + \nabla \cdot \boldsymbol{q} = 0}\tag{77.13}\label{eq:77.13}\end{equation*}
+
+表达,其中 q 是液体中的能流密度.根据\eqref{eq:77.2}
+\begin{equation*}\archiveformula{E = E_{0} (\rho) + \langle \varepsilon \rangle + \boldsymbol{v}_{\mathrm{s}} \cdot \langle \boldsymbol{p} \rangle + \frac{\rho v_{\mathrm{s}}^{2}}{2},}\tag{77.14}\label{eq:77.14}\end{equation*}
+其中 \(E_0(\rho)\) 是 \(T = 0\) 时的能量，由热力学关系式 \(\mathrm{d}E_0 = \mu_0\mathrm{d}\rho /m\) 与化学势相联系.通过将表达式\eqref{eq:77.14}对时间求导数并应用对各个量的已知方程，可以求得能流密度.略去计算，我们将给出最后结果：
+\begin{equation*}\archiveformula{\boldsymbol{q} = \left(\langle \boldsymbol{p} \rangle + \rho \boldsymbol{v}_{\mathrm{s}}\right) \left[ \frac{\mu_{0}}{m} + \left\langle \frac{\partial \varepsilon}{\partial \rho} \right\rangle + \frac{v_{\mathrm{s}}^{2}}{2} \right] + \left\langle (\varepsilon + \boldsymbol{p} \cdot \boldsymbol{v}_{\mathrm{s}}) \left(\frac{\partial \varepsilon}{\partial \boldsymbol{p}} + \boldsymbol{v}_{\mathrm{s}}\right) \right\rangle .}\tag{77.15}\label{eq:77.15}\end{equation*}
+
+在“准粒子气体”整体为静止（即，正常速度 \(v_{n}=0\) ）的参考系中，平衡准粒子分布函数是具有表达式\eqref{eq:77.3}给出的准粒子能量 \(\tilde{\varepsilon}\) 的寻常玻色分布。在正常速度不为零的参考系中的分布，通过用 \(\tilde{\varepsilon}-p\cdot v_{n}\) 代替 \(\tilde{\varepsilon}\) 而获得。因此，当两种运动都存在时准粒子的平衡分布是
+\begin{equation*}\archiveformula{n (\boldsymbol{p}) = \left[ \exp \frac{\varepsilon + \left(\boldsymbol{v}_{\mathrm{s}} - \boldsymbol{v}_{\mathrm{n}}\right) \cdot \boldsymbol{p}}{T} - 1 \right]^{- 1}.}\tag{77.16}\label{eq:77.16}\end{equation*}
+
+通过将所得上述各方程对这个分布求平均,可以推导出双速流体力学方程(在这个近似下没有耗散项),但是我们这里将不作此推导.

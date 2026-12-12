@@ -1,0 +1,86 @@
+## 题面
+
+> [中文第 5 卷 · §112 · 第 1 题 · 原书 PDF 第 318 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch12-ex-s112-problems.tex) / [英文第 5 卷 · §112 · 第 1 题 · 原书 PDF 第 361 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch12-ex-s112-problems.tex)
+
+以体积 $V$ 和温度 $T$ 为独立热力学变量，求内能 $E$ 的均方涨落 $\langle(\Delta E)^2\rangle$。采用平衡态附近的小涨落近似，粒子数固定，取 $k_{\mathrm B}=1$。
+
+## 解答
+
+### 解题思路
+
+先用热力学基本关系将内能的一阶涨落写成 $\Delta V$ 和 $\Delta T$ 的线性组合。再把平衡涨落的高斯分布也写成这两个变量的形式，便可求出各项对均方涨落的贡献。
+
+### 求体积和温度的涨落矩
+
+以下各系数均取平衡值，热力学偏导均在粒子数固定时计算。设 $S$ 为熵，$P$ 为压强。对与大热库和压强库接触的系统，库的熵变到所需阶数为 $-(\Delta E+P\Delta V)/T$，这里的 $P,T$ 是库的平衡压强和温度。用 $\mathrm dE=T\,\mathrm dS-P\,\mathrm dV$ 在平衡点将 $E(S,V)$ 展开到二阶，总熵变中的一次项相消，涨落概率与下式成正比
+
+$$
+\exp\left[-\frac{\Delta T\,\Delta S-\Delta P\,\Delta V}{2T}\right].
+$$
+
+由自由能的微分 $\mathrm d(E-TS)=-S\,\mathrm dT-P\,\mathrm dV$ 得到麦克斯韦关系 $(\partial S/\partial V)_T=(\partial P/\partial T)_V$。令 $C_V=(\partial E/\partial T)_V=T(\partial S/\partial T)_V$，则
+
+$$
+\begin{aligned}
+\Delta S &= \frac{C_V}{T}\Delta T
++\left(\frac{\partial P}{\partial T}\right)_V\Delta V,\\
+\Delta P &= \left(\frac{\partial P}{\partial T}\right)_V\Delta T
++\left(\frac{\partial P}{\partial V}\right)_T\Delta V.
+\end{aligned}
+$$
+
+因此指数中的交叉项相消，概率密度分解成 $\Delta V$ 和 $\Delta T$ 的两个一维高斯因子
+
+$$
+\exp\left[-\frac{C_V}{2T^2}(\Delta T)^2
++\frac{1}{2T}\left(\frac{\partial P}{\partial V}\right)_T(\Delta V)^2\right].
+$$
+
+从高斯系数读出
+
+$$
+\langle(\Delta T)^2\rangle=\frac{T^2}{C_V},\qquad
+\langle(\Delta V)^2\rangle=-T\left(\frac{\partial V}{\partial P}\right)_T,\qquad
+\langle\Delta T\,\Delta V\rangle=0.
+$$
+
+### 将内能的一阶涨落平方取平均
+
+在 $\mathrm dE=T\,\mathrm dS-P\,\mathrm dV$ 中代入上面的熵涨落，有
+
+$$
+\Delta E=
+\left[T\left(\frac{\partial P}{\partial T}\right)_V-P\right]\Delta V
++C_V\Delta T.
+$$
+
+平方取平均时，交叉项因 $\langle\Delta T\,\Delta V\rangle=0$ 而消失。代入两个方差得
+
+$$
+\boxed{
+\langle(\Delta E)^2\rangle
+=-T\left(\frac{\partial V}{\partial P}\right)_T
+\left[T\left(\frac{\partial P}{\partial T}\right)_V-P\right]^2
++C_VT^2.
+}
+$$
+
+稳定状态下 $(\partial V/\partial P)_T<0$，所以体积涨落项为非负。对理想气体，定容时 $P\propto T$，方括号为零，结果化为 $\langle(\Delta E)^2\rangle=C_VT^2$，与其内能仅随温度变化相符。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. We have
+
+$$
+\Delta E = \left(\frac {\partial E}{\partial V}\right) _ {T} \Delta V + \left(\frac {\partial E}{\partial T}\right) _ {V} \Delta T = \left[ T \left(\frac {\partial P}{\partial T}\right) _ {V} - P \right] \Delta V + C _ {v} \Delta T.
+$$
+
+Squaring and averaging, we obtain
+
+$$
+\left\langle (\Delta E) ^ {2} \right\rangle = - \left[ T \left(\frac {\partial P}{\partial T}\right) _ {V} - P \right] ^ {2} T \left(\frac {\partial V}{\partial P}\right) _ {T} + C _ {v} T ^ {2}.
+$$
+
+---

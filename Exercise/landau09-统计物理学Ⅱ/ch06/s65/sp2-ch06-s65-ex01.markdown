@@ -1,0 +1,104 @@
+## 题面
+
+> [中文第 9 卷 · §65 · 第 1 题 · 原书 PDF 第 266 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch06-ex-s65-problems.tex) / [英文第 9 卷 · §65 · 第 1 题 · 原书 PDF 第 283 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch06-ex-s65-problems.tex)
+
+确定金属中长波声子因被电子吸收而产生的衰减。长波条件为 $k\ll p_{\mathrm F}$，其中 $k$ 是声子动量的大小，$p_{\mathrm F}$ 是电子的费米动量。中间推导取 $\hbar=1$，最终结果恢复 $\hbar$。
+
+## 解答
+
+### 解题思路
+
+声子被吸收时，费米面附近的电子跃迁并留下一个空穴。先找出哪些电子运动方向能同时满足能量和动量守恒，再用这些跃迁给声子逆格林函数带来的虚部确定衰减率。
+
+### 费米面附近的电子响应
+
+取 $\omega>0$。记 $\rho$ 为金属的质量密度，$w$ 为式（64.8）所用归一化下的电子—声子耦合参数，$v_{\mathrm F}$ 为计入电子与短波声子相互作用之后的费米速度，$Z'$ 为相应电子格林函数的准粒子权重。采用题中所用的球形费米面近似，并取低温下尖锐的费米面。声子逆格林函数的修正来自两个电子格林函数的乘积，电子自旋给出因子 $2$。
+
+记 $\xi_{\boldsymbol p}$ 为电子能量相对于费米能的偏差，$n_{\boldsymbol p}=\Theta(-\xi_{\boldsymbol p})$ 为零温占据数。取电子格林函数的准粒子极点，对电子频率积分并取推迟响应后，得到
+
+$$
+\delta D^{-1}(\omega,\boldsymbol k)
+=-\frac{2 Z'^2w^2}{\rho^2}
+\int\frac{d^3p}{(2\pi)^3}
+\frac{n_{\boldsymbol p-\boldsymbol k}-n_{\boldsymbol p}}
+{\omega-\xi_{\boldsymbol p}+\xi_{\boldsymbol p-\boldsymbol k}+i0}.
+$$
+
+令 $\mu=\cos\theta$，其中 $\theta$ 是 $\boldsymbol p$ 与 $\boldsymbol k$ 的夹角。长波条件下，
+
+$$
+\xi_{\boldsymbol p}-\xi_{\boldsymbol p-\boldsymbol k}\simeq v_{\mathrm F}k\mu,
+\qquad
+n_{\boldsymbol p-\boldsymbol k}-n_{\boldsymbol p}
+\simeq v_{\mathrm F}k\mu\,\delta(\xi_{\boldsymbol p}).
+$$
+
+使用 $\delta(\xi_{\boldsymbol p})=\delta(p-p_{\mathrm F})/v_{\mathrm F}$ 完成径向积分，再对方位角积分，得到
+
+$$
+\delta D^{-1}
+=-\frac{Z'^2w^2p_{\mathrm F}^2 k}{2\pi^2\rho^2}
+\int_{-1}^1\frac{\mu\,d\mu}{\omega-v_{\mathrm F}k\mu+i0}.
+$$
+
+由 $\operatorname{Im}(x+i0)^{-1}=-\pi\delta(x)$，极点 $\mu_0=\omega/(v_{\mathrm F}k)$ 在积分区间内时，
+
+$$
+\operatorname{Im}\delta D^{-1}
+=\frac{Z'^2w^2p_{\mathrm F}^2k}{2\pi\rho^2}
+\frac{\mu_0}{v_{\mathrm F}k}
+=\frac{Z'^2w^2p_{\mathrm F}^2\omega}{2\pi\rho^2v_{\mathrm F}^2 k}.
+$$
+
+在声学支 $\omega\simeq uk$ 上，$u$ 是声速。通常金属中 $u<v_{\mathrm F}$，所以满足跃迁条件的夹角确实存在。若 $\omega>v_{\mathrm F}k$，上述长波准粒子吸收过程在这一近似下没有贡献。
+
+### 从复频率求衰减
+
+在这里的归一化下，自由声子的逆格林函数为 $[D^{(0)}]^{-1}=(\omega^2-u^2k^2)/\rho$，推迟处方取在正频率极点。令 $\omega=uk+\delta\omega$，将极点条件 $[D^{(0)}]^{-1}+\delta D^{-1}=0$ 展开到一阶，
+
+$$
+\frac{2uk}{\rho}\,\delta\omega+\delta D^{-1}(uk,\boldsymbol k)=0.
+$$
+
+因此逆格林函数的正虚部给出频率的负虚部。吸收引起的相对衰减系数 $\alpha=-\operatorname{Im}\omega/\operatorname{Re}\omega$，在相空间测度中恢复 $\hbar^{-3}$ 后为
+
+$$
+\boxed{\alpha=\frac{Z'^2w^2p_{\mathrm F}^2}
+{4\pi\hbar^3\rho u v_{\mathrm F}^2}}.
+$$
+
+用通常单位下的声子波数 $q=k/\hbar$ 和角频率 $\Omega$ 表示，略去实部的速度修正，有 $\Omega\simeq uq(1-i\alpha)$。振幅按 $e^{-\alpha uqt}$ 衰减，声子占据数的衰减率为 $2\alpha uq$。
+
+对固定密度和电子参数作质量数量级估计时，离子质量 $M$ 给出 $\rho\propto M$、$u\propto M^{-1/2}$，所以 $\alpha\propto M^{-1/2}$。若耦合和弹性刚度取通常的电子尺度，数量级为 $\alpha\sim\sqrt{m/M}$，其中 $m$ 是电子质量尺度。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The correction to the Green's function of the phonons is given, according to (64.8), by
+
+$$
+\begin{array}{c} i \delta D ^ {- 1} (K) = - (2 w ^ {2} / \varrho^ {2}) \int G ^ {(0)} (P) G ^ {(0)} (P - K) d ^ {4} P / (2 \pi) ^ {4}, \\ P = (p _ {0}, \mathfrak {p}), \quad K = (\omega , \mathbf {k}). \end{array}
+$$
+
+In the $G$ functions, however, we must also include corrections due to the interaction of electrons with short-wavelength photons. According to the discussion in the text, these changes simply replace $G^{(0)}$ by a function $G$ that differs from (65.3) only in that the velocity $v_{\theta}^{(0)}$ is changed to $v_{p}$ , and the renormalization constant $Z$ to another one $Z'$ . For small $K$ , formula (17.10) may be used for the product $G^{(0)}(P)G^{(0)}(P - K)$ . The integration over $dp_{p}dp$ reduces to the removal of the delta functions, after which there remains the integration over $d\cos \theta$ (where $\theta$ is the angle between p and k):
+
+$$
+\delta D ^ {- 1} (\omega , k) = - \frac {Z ^ {\prime 2} w ^ {2} p _ {F} ^ {2} k}{2 \pi^ {2} \varrho^ {2}} \int_ {- 1} ^ {1} \frac {\cos \theta d \cos \theta}{\omega - v _ {F} k \cos \theta + i 0}
+$$
+
+(we take $\omega > 0$ ). The pole at $\cos \theta = \omega / kv_F$ is within the range of integration (since $v_F > u$ ), and the imaginary part of the integral is
+
+$$
+\mathrm{im} \delta D ^ {- 1} = Z ^ {\prime 2} w ^ {2} p _ {F} ^ {2} \omega / 2 \pi \varrho^ {2} v _ {F} ^ {2} k.
+$$
+
+The phonon dispersion relation is found from the equation $[D^{(0)}]^{-1} + \delta D^{-1} = 0$ , whence (in ordinary units)
+
+$$
+\omega = u k (1 - i \alpha), \quad \alpha = Z ^ {\prime 2} w ^ {2} p _ {F} ^ {2} / 4 \pi \hbar^ {3} \varrho u v _ {F} ^ {2};
+$$
+
+the correction to the real part of $\omega$ is not of interest here. The product $\varrho u\propto\sqrt{M}$ ; hence, as a rough estimate, $\alpha\sim\sqrt{(m/M)}$ , i.e. the decay is always small.
+
+---

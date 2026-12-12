@@ -1,0 +1,126 @@
+\setcounter{section}{6}\section{宏观系统的格林函数}\label{sec:7}
+
+% Source PDF p. 37
+上一节所用的方法显得烦琐，在微扰论的高级近似中实际上已不再适用。由于在实际的物理问题中，粒子之间的相互作用绝不是微弱的，因而这种方法的缺陷就更加突出。于是，为了阐明宏观系统的各种普遍性质，需要研究微扰论级数的无穷项的集合。有一种类似量子场论中所采用的数学技术可以克服这类困难。
+
+这种数学工具的具体形式与需要运用它的宏观系统的性质有重要关系。本章的以下几节，将阐述绝对零度时费米液体的数学工具的发展\footnote{В. М. Галицкий 和 А. Б. Мигал(1958) 系统地建立了这种数学工具.}。在这里讲述的目的，不仅在于把方法实际应用到给定的客体上，而且也要表明这个工具大体是怎样建立的。
+
+作为这个工具的原始资料, 是二次量子化的 \(\psi\) 算符, 它们的性质在量子力学中已经讲过 (见第三卷 §64, \hyperref[sec:65]{\S~65}). 现在我们要用到作为时间显函数的海森伯绘景中的算符. 所以, 将阐述这种绘景中 \(\psi\) 算符的某些性质.
+
+我们研究由自旋为 \(1 / 2\) 的粒子所构成的系统。根据这种情况，应给 \(\psi\) 算符加上表明自旋投影值的下标。此下标取遍 \(\pm 1 / 2\) 。按以前的做法，我们将用希腊字母表示自旋下标，而列出两个重复下标表示求和。
+
+根据一般规则(见第三卷§13)，海森伯绘景中的任何物理量算符 \(\hat{f}(t)\) ，都可以按照如下形式用(薛定谔绘景中)与时间无关的该物理量算符 \(\hat{f}\) 表示出来\footnote{为了把公式写得简单,我们将广泛地采用量子常数 \(\hbar = 1\) 的单位制(因此动量具有 \(\mathrm{cm}^{-1}\) 的量纲,而能量具有 \(\mathbf{s}^{-1}\) 的量纲). 要从这种单位制变到通常的单位制,公式中所有动量 \(p\) 和能量 \(E\) 都应代之以 \(p / \hbar\) 和 \(E / \hbar\). 在这一章里就特别要采用这种单位.}：
+% Source PDF p. 38
+\begin{equation*}\archiveformula{\hat{f} (t) = \mathrm{e}^{\mathrm{i} \hat{H} t} \hat{f} \mathrm{e}^{- \mathrm{i} \hat{H} t}}\end{equation*}
+式中 \(\hat{H}\) 为系统的哈密顿量.
+
+但是,此处将对这个定义作些适当的修改. 因为,在不给定系统的粒子数 N 而给定化学势 \(\mu\) 的情况,用量子统计学研究系统的状态比较方便. 这时,系统处于 T=0 时的基态可定义为算符 \(\hat{H}'\) 具有最小本征值的状态.
+
+\begin{equation*}\archiveformula{\hat{H}^{\prime} = \hat{H} - \mu \hat{N}}\tag{7.1}\label{eq:7.1}\end{equation*}
+
+(而不是给定 N 的那种 \(\hat{H}\) ). 实际上, 系统(当给定 \(\mu\) 值时)处于能量为 \(E_{n}\) 和粒子数为 \(N_{n}\) 的状态的概率是:
+\begin{equation*}\archiveformula{w \propto \exp \left(- \frac{E_{n} - \mu N_{n}}{T}\right) = \exp \left(- \frac{E_{n}^{\prime}}{T}\right)}\end{equation*}
+
+[见第五卷(35.1)式];这里 \(E_{n}^{\prime}\) 为算符 \(\hat{H}^{\prime}\) 的本征值,我们看到,当T=0时,只是 \(E_{n}^{\prime}\) 为最小值的状态\footnote{如同 \(\hat{H}\) 一样，我们将称算 \(\hat{H}'\) 为哈密顿量.}.
+
+所以，可用公式
+\begin{equation*}\archiveformula{\begin{array}{l} \hat{\Psi}_{\alpha} (t, \boldsymbol{r}) = \mathrm{e}^{\mathrm{i} \hat{H}^{\prime} t} \hat{\psi}_{\alpha} (\boldsymbol{r}) \mathrm{e}^{- \mathrm{i} \hat{H}^{\prime} t}, \\ \hat{\Psi}_{\alpha}^{+} (t, \boldsymbol{r}) = \mathrm{e}^{\mathrm{i} \hat{H}^{\prime} t} \hat{\psi}_{\alpha}^{+} (\boldsymbol{r}) \mathrm{e}^{- \mathrm{i} \hat{H}^{\prime} t} \end{array}}\tag{7.2}\label{eq:7.2}\end{equation*}
+
+来定义海森伯绘景中的 \(\psi\) 算符. 我们将用大写字母 \(\hat{\Psi}\) 来表征海森伯绘景中的 \(\psi\) 算符, 而用小写字母 \(\hat{\psi}\) 表征薛定谔绘景中的 \(\psi\) 算符.
+
+薛定谔绘景中的 \(\psi\) 算符满足熟知的对易规则。而对于取不同时刻 \(t\) 和 \(t'\) 的海森伯算符的对易子，却不能以普遍形式算出来。但是当 \(t = t'\) 时，海森伯算符的对易规则与薛定谔算符的对易规则是相同的。例如，根据规则
+\begin{equation*}\archiveformula{\hat{\psi}_{\alpha} (\boldsymbol{r}) \hat{\psi}_{\beta}^{+} (\boldsymbol{r}^{\prime}) + \hat{\psi}_{\beta}^{+} (\boldsymbol{r}^{\prime}) \hat{\psi}_{\alpha} (\boldsymbol{r}) = \delta_{\alpha \beta} \delta(\boldsymbol{r} - \boldsymbol{r}^{\prime}),}\end{equation*}
+
+可以得到类似的规则：
+\begin{equation*}\archiveformula{\begin{array}{r l} & {\hat{\Psi}_{\alpha} (t, \boldsymbol{r}) \hat{\Psi}_{\beta}^{+} (t, \boldsymbol{r}^{\prime}) + \hat{\Psi}_{\beta}^{+} (t, \boldsymbol{r}^{\prime}) \hat{\Psi}_{\alpha} (t, \boldsymbol{r}) =} \\ & {= \mathrm{e}^{\mathrm{i} \hat{H^{\prime}} t} (\hat{\psi}_{\alpha} (\boldsymbol{r}) \hat{\psi}_{\beta}^{+} (\boldsymbol{r}^{\prime}) + \hat{\psi}_{\beta}^{+} (\boldsymbol{r}^{\prime}) \hat{\psi}_{\alpha} (\boldsymbol{r})) \mathrm{e}^{- \mathrm{i} \hat{H^{\prime}} t} =} \\ & {= \delta_{\alpha \beta} \delta(\boldsymbol{r} - \boldsymbol{r}^{\prime}),} \end{array}}\tag{7.3}\label{eq:7.3}\end{equation*}
+所以：
+\begin{equation*}\archiveformula{\begin{array}{l} \hat{\Psi}_{\alpha} (t, \boldsymbol{r}) \hat{\Psi}_{\beta} (t, \boldsymbol{r}^{\prime}) + \hat{\Psi}_{\beta} (t, \boldsymbol{r}^{\prime}) \hat{\Psi}_{\alpha} (t, \boldsymbol{r}) = 0, \\ \hat{\Psi}_{\alpha}^{+} (t, \boldsymbol{r}^{\prime}) \hat{\Psi}_{\beta}^{+} (t, \boldsymbol{r}^{\prime}) + \hat{\Psi}_{\beta}^{+} (t, \boldsymbol{r}^{\prime}) \hat{\Psi}_{\alpha}^{+} (t, \boldsymbol{r}^{\prime}) = 0, \end{array}}\tag{7.4}\label{eq:7.4}\end{equation*}
+
+% Source PDF p. 39
+将定义式\eqref{eq:7.2}对时间取微商,我们求得海森伯算符满足的方程:
+\begin{equation*}\archiveformula{- \mathrm{i} \frac{\partial}{\partial t} \hat{\Psi}_{\alpha} (t, \boldsymbol{r}) = \hat{H}^{\prime} \hat{\Psi}_{\alpha} (t, \boldsymbol{r}) - \hat{\Psi}_{\alpha} (t, \boldsymbol{r}) \hat{H}^{\prime}}\tag{7.5}\label{eq:7.5}\end{equation*}
+
+[见第三卷(13.7)式].
+
+对于任何守恒量算符(即同哈密顿量可对易的算符), 海森伯绘景和薛定谔绘景是等同的. 例如, 哈密顿量本身、粒子数算符(当然粒子数也是守恒量)都是这类算符. 这些算符用薛定谔算符或用海森伯算符表达都一样. 于是, 粒子数算符
+\begin{equation*}\archiveformula{\hat{N} = \int \hat{\psi}_{\alpha}^{+} (\boldsymbol{r}) \hat{\psi}_{\alpha} (\boldsymbol{r}) \mathrm{d}^{3} x = \int \hat{\Psi}_{\alpha}^{+} (t, \boldsymbol{r}) \hat{\Psi}_{\alpha} (t, \boldsymbol{r}) \mathrm{d}^{3} x.}\tag{7.6}\label{eq:7.6}\end{equation*}
+
+相互作用粒子系统的哈密顿量为
+\begin{equation*}\archiveformula{\hat{H}^{\prime} = \hat{H}^{\prime (0)} + \hat{V}^{\prime (1)} + \hat{V}^{\prime (2)} + \dots ,}\end{equation*}
+\begin{equation*}\archiveformula{\hat{H}^{\prime (0)} = - \frac{1}{2 m} \int \hat{\Psi}_{\alpha}^{+} (t, r) \Delta \hat{\Psi}_{\alpha} (t, r) \mathrm{d}^{3} x - \mu \hat{N},}\end{equation*}
+\begin{equation*}\archiveformula{\hat{V}^{(1)} = \int \hat{\Psi}_{\alpha}^{+} (t, r) U^{(1)} (r) \hat{\Psi}_{\alpha} (t, r) d^{3} x,}\tag{7.7}\label{eq:7.7}\end{equation*}
+\begin{equation*}\archiveformula{\hat{V}^{(2)} = \frac{1}{2} \int \hat{\Psi}_{\beta}^{+} (t, r^{\prime}) \hat{\Psi}_{\alpha}^{+} (t, r^{\prime}) U^{(2)} (r - r^{\prime}) \hat{\Psi}_{\alpha} (t, r^{\prime}) \hat{\Psi}_{\beta} (t, r) d^{3} x d^{3} x^{\prime}.}\end{equation*}
+这里 \(\hat{H}^{(0)}\) 为自由粒子系统的哈密顿量； \(\hat{V}^{(1)}\) 为自由粒子与外场 \(U^{(1)}(r)\) 相互作用算符； \(\hat{V}^{(2)}\) 是粒子对的相互作用算符，其中 \(U^{(2)}(\boldsymbol{r} - \boldsymbol{r}')\) 是两个粒子的相互作用能；省略的各项是三重及三重以上的相互作用[见第三卷(64.25)式].为简单起见，假定所有的相互作用都与粒子的自旋无关.
+
+\eqref{eq:7.5}式中 \(\hat{H}'\) 与 \(\hat{\Psi}_{\alpha}\) 的对易子, 可以用规则 (7.3-7.4) 算出; 其间出现的 \(\delta\) 函数被积分消除了. 结果得到了如下形式的关于 \(\hat{\Psi}_{\alpha}(t, r)\) 的“薛定谔方程”:
+\begin{equation*}\archiveformula{\begin{array}{l} \mathrm{i} \frac{\partial}{\partial t} \hat{\Psi}_{\alpha} (t, r) = \left(- \frac{1}{2 m} \Delta - \mu + U^{(1)} (r)\right) \hat{\Psi}_{\alpha} (t, r) + \\ + \int \hat{\Psi}_{\beta}^{+} (t, r^{\prime}) U^{(2)} (r - r^{\prime}) \hat{\Psi}_{\beta} (t, r^{\prime}) \mathrm{d}^{3} x^{\prime} \cdot \hat{\Psi}_{\alpha} (t, r) + \dots . \end{array}}\tag{7.8}\label{eq:7.8}\end{equation*}
+
+在所讲述的方法中,宏观系统的格林函数概念起着基本作用. 它由下式定义\footnote{这个定义类似于量子电动力学中精确的格林函数(传播子)的定义(见第四卷 §103, §105).}:
+\begin{equation*}\archiveformula{G_{\alpha \beta} (X_{1}, X_{2}) = - \mathrm{i} \left\langle T \hat{\Psi}_{\alpha} (X_{1}) \hat{\Psi}_{\beta}^{+} (X_{2}) \right\rangle .}\tag{7.9}\label{eq:7.9}\end{equation*}
+为简略起见,今后用 X 表征时刻 t 和点的径矢 r 的总体. 角括号 \(\langle\cdots\rangle\) 表征按系统基态的平均值(代替较烦琐的对角矩阵元记号 \(\langle0|\cdots|0\rangle\) ). 记号 T 是编时乘积的标志: T 后的算符应按时间 \(t_{1}, t_{2}\) 增长的次序从右向左排列. 同时, 在费米子的情况下, 置换一对 \(\psi\) 算符应随之改变乘积的符号(与原先书写乘积时的排列相比较). 用显形式表达, 即为
+% Source PDF p. 40
+\begin{equation*}\archiveformula{G_{\alpha \beta} (X_{1}, X_{2}) = \left\{ \begin{array}{l l} - \mathrm{i} \big \langle \hat{\Psi}_{\alpha} (X_{1}) \hat{\Psi}_{\beta}^{+} (X_{2}) \big \rangle , & t_{1} > t_{2}; \\ \mathrm{i} \big \langle \hat{\Psi}_{\beta}^{+} (X_{2}) \hat{\Psi}_{\alpha} (X_{1}) \big \rangle , & t_{1} <   t_{2}. \end{array} \right.}\tag{7.10}\label{eq:7.10}\end{equation*}
+
+现在我们来指出格林函数某些明显的性质。如果系统不是铁磁的，也不处于外场中，则格林函数的自旋关系归结为单位矩阵：
+\begin{equation*}\archiveformula{G_{\alpha \beta} (X_{1}, X_{2}) = \delta_{\alpha \beta} G (X_{1}, X_{2})}\tag{7.11}\label{eq:7.11}\end{equation*}
+
+(任何其他形式的依赖关系均需标出空间中的选定方向——自旋量子化的 z 轴)\footnote{这个说法需要解释. 自旋分量 \(\hat{\Psi}_{\alpha}\) 是一阶逆变旋量（在这个意义上说，若采用带有上标 \(\alpha\) 的记号 \(\hat{\Psi}^{\alpha}\) 更为合适）. 而分量 \(\hat{\Psi}_{\beta}^{+}\) 是协变旋量. 所以 \(G_{\alpha \beta}\) 是二阶混合旋量. 二阶单位混合旋量就是 \(\delta_{\alpha \beta}\).}. 由于时间的均匀性,时刻 \(t_{1}\) 和 \(t_{2}\) 仅以差的形式 \(t = t_{1} - t_{2}\) 出现在格林函数中. 此外,如果宏观系统在空间是均匀的,那么两点的坐标也仅以差的形式 \(r = r_{1} - r_{2}\) 出现在格林函数中. 换言之,在这种情况下
+\begin{equation*}\archiveformula{G_{\alpha \beta} (X_{1}, X_{2}) = \delta_{\alpha \beta} G (X), \quad X = X_{1} - X_{2}.}\tag{7.12}\label{eq:7.12}\end{equation*}
+
+我们强调一下, 微观均匀性的意思是: 假定物体不仅本身的(宏观)平均密度是均匀的, 而且物体的粒子在空间不同的(微观)位置的概率密度也是均匀的. 这种物体正是液体和气体(但不是固态晶体). 由于它们是各向同性的, 所以 \(G(t,\allowbreak \boldsymbol{r}) = G(t, -\boldsymbol{r})\). 说到这里我们再一次强调, 这时函数 \(G(t, \boldsymbol{r})\), 按其本身的定义绝不是 \(t\) 的偶函数. 就这个意义上说, \(t_1\) 和 \(t_2\) 在差 \(t = t_1 - t_2\) 中的次序是很重要的.
+
+系统中粒子坐标的密度矩阵,定义为平均值:
+\begin{equation*}\archiveformula{\rho_{\alpha \beta} (\boldsymbol{r}_{1}, \boldsymbol{r}_{2}) = \frac{1}{N} \left\langle \hat{\Psi}_{\beta}^{+} (t, \boldsymbol{r}_{2}) \hat{\Psi}_{\alpha} (t, \boldsymbol{r}_{1}) \right\rangle .}\tag{7.13}\label{eq:7.13}\end{equation*}
+
+知道了这个矩阵, 就能求出关于单个粒子的任何量的平均值. 实际上, 令 \(\hat{F}_{\alpha \beta}\) 为某个“单粒子”算符, 即形为
+\begin{equation*}\archiveformula{\hat{F}_{\alpha \beta} = \sum_{a} \hat{f}_{\alpha \beta}^{(a)}}\tag{7.14}\label{eq:7.14}\end{equation*}
+的算符, 式中 \(\hat{f}_{\alpha\beta}^{(a)}\) 是只作用在一个 (第 a 个) 粒子的坐标和自旋的算符, 而求和是遍及系统的全部粒子. 用二次量子化的工具可以把这个算符 (在海森伯绘景中) 写成
+\begin{equation*}\archiveformula{\hat{F}_{\alpha \beta} (t) = \int \hat{\Psi}_{\alpha}^{+} (t, r) \hat{f}_{\beta \gamma} \hat{\Psi}_{\gamma} (t, r) d^{3} x}\tag{7.15}\label{eq:7.15}\end{equation*}
+
+[见第三卷(64.23)式]. 由此可见, \(F\) 的平均值可用密度矩阵的术语表示成如下形式:
+% Source PDF p. 41
+\begin{equation*}\archiveformula{\langle F \rangle = N \langle f \rangle = N \int[ \hat{f}_{\alpha \beta}^{(1)} \rho_{\beta \alpha} (\boldsymbol{r}_{1}, \boldsymbol{r}_{2}) ]_{r_{2} = r_{1}} \mathrm{d}^{3} x_{1}}\tag{7.16}\label{eq:7.16}\end{equation*}
+式中 \(\hat{f}_{\alpha \beta}^{(1)}\) 为作用在坐标 \(r_1\) 的算符（应当在算符作用之后，而在积分之前取 \(r_2 = r_1\) ）.
+
+根据\eqref{eq:7.10}式,密度矩阵可用格林函数表达为
+\begin{equation*}\archiveformula{\rho_{\alpha \beta} (\boldsymbol{r}_{1}, \boldsymbol{r}_{2}) = - \frac{\mathrm{i}}{N} G_{\alpha \beta} (t_{1}, \boldsymbol{r}_{1}; t_{1} + 0, \boldsymbol{r}_{2}).}\tag{7.17}\label{eq:7.17}\end{equation*}
+
+今后凡取 \(t_1 + 0\) 形的函数宗量记号，均指宗量有从大于方面趋于 \(t_1\) 值的极限。取这个极限可以保证 \(\psi\) 算符的正确次序，它与\eqref{eq:7.13}式乘积中算符的次序相同。
+
+对于微观均匀系统, 密度矩阵只依赖于差 \(r = r_{1} - r_{2}\), 当与自旋无关时, \(\rho_{\alpha\beta} = \delta_{\alpha\beta}\rho\), 并且
+\begin{equation*}\archiveformula{\rho (\boldsymbol{r}) = - \frac{\mathrm{i}}{N} G (t = - 0, \boldsymbol{r}).}\tag{7.18}\label{eq:7.18}\end{equation*}
+这里，根据\eqref{eq:7.12}式，引用函数 \(G(X_{1} - X_{2})\equiv G(X)\) 代替 \(G_{\alpha \beta}(X_1,X_2)\) 当 \(\pmb{r}_1 = \pmb{r}_2\) 时，并按自旋变量取迹之后，\eqref{eq:7.13}式中的算符的乘积变成 \(\hat{\Psi}_{\alpha}^{+}\hat{\Psi}_{\alpha}\) （系统中粒子数密度算符）。所以，物体的平均密度
+\begin{equation*}\archiveformula{\frac{N}{V} = 2 N \rho (0) = - 2 \mathrm{i} G (t = - 0, r = 0)}\tag{7.19}\label{eq:7.19}\end{equation*}
+
+(t 从小于方面趋于零). 这个等式把 T=0 时的化学势 \(\mu(G\) 同 \(\mu\) 的关系是将后者作为参量)与粒子数密度 N/V 联系起来了.
+
+函数 \(\rho(\boldsymbol{r}_{1},\boldsymbol{r}_{2})\) 的傅里叶展开, 确定了粒子按动量的分布\footnote{我们提醒一下，(见第三卷 §14)，单粒子的密度矩阵是如下的积分：}
+\begin{equation*}\archiveformula{\begin{array}{r l} N (\boldsymbol{p}) & = N \int \rho (\boldsymbol{r}_{1}, \boldsymbol{r}_{2}) \mathrm{e}^{- \mathrm{i} p \cdot (r_{1} - r_{2})} \mathrm{d}^{3} (x_{1} - x_{2}) = \\ & = - \mathrm{i} \int G (t, \boldsymbol{r}) \Bigg |_{t = - 0} \mathrm{e}^{- \mathrm{i} p \cdot r} \mathrm{d}^{3} x. \end{array}}\tag{7.20}\label{eq:7.20}\end{equation*}
+
+这就是单位体积内具有一定的自旋投影值并且动量在 \(\mathrm{d}^3 p / (2\pi)^3\) 区间内的粒子数。我们强调，这里所说的是真实粒子，而不是准粒子（后者在所讲述的工具中还没有出现！）。这里引用记号 \(N(p)\) 以区别于准粒子的分布函数 \(n(p)\) 。
+
+今后,我们通常要和动量表象中的格林函数打交道,它定义为函数 \(G(t,r)\)
+
+\archivenote{因而得到密度矩阵与粒子按动量分布的关系.}
+
+\archivenote{\(\rho (\pmb {r}_1,\pmb {r}_2) = \int \Psi^* (\pmb {r}_2,q)\Psi (\pmb {r}_1,q)\mathrm{d}q,\)}
+
+\archivenote{\(\int \left|\int \Psi (\boldsymbol{r},q)\mathrm{e}^{\mathrm{i}\boldsymbol{p}\cdot \boldsymbol{r}}\mathrm{d}^{3}\boldsymbol{x}\right|^{2}\mathrm{d}\boldsymbol{q},\)}
+
+\archivenote{式中 \(\Psi(r, q)\) 为整个系统的波函数，其中 \(r\) 表示一个粒子的径矢，而 \(q\) 为其余所有粒子的坐标的总合，因此是对 \(q\) 积分。密度矩阵的博里叶分量与下式相同：}
+
+% Source PDF p. 42
+按 t 和 r 的傅里叶展开的分量：
+\begin{equation*}\archiveformula{G (t, \boldsymbol{r}) = \int G (\omega , \boldsymbol{p}) \mathrm{e}^{\mathrm{i} (\boldsymbol{p} \cdot \boldsymbol{r} - \omega t)} \frac{\mathrm{d} \omega \mathrm{d}^{3} p}{(2 \pi)^{4}},}\tag{7.21}\label{eq:7.21}\end{equation*}
+\begin{equation*}\archiveformula{G (\omega , \boldsymbol{p}) = \int G (t, \boldsymbol{r}) \mathrm{e}^{- \mathrm{i} (\boldsymbol{p} \cdot \boldsymbol{r} - \omega t)} \mathrm{d} t \mathrm{d}^{3} x.}\tag{7.22}\label{eq:7.22}\end{equation*}
+
+粒子按动量的分布,是通过这个函数并由公式
+\begin{equation*}\archiveformula{N (\boldsymbol{p}) = - \mathrm{i} \lim_{t \rightarrow - 0} \int_{- \infty}^{\infty} G (\omega , \boldsymbol{p}) \mathrm{e}^{- \mathrm{i} \omega t} \frac{\mathrm{d} \omega}{2 \pi}}\tag{7.23}\label{eq:7.23}\end{equation*}
+
+表达．这个公式是将\eqref{eq:7.21}式代入\eqref{eq:7.20}式得到的．它的归一化表成公式：
+\begin{equation*}\archiveformula{- 2 \mathrm{i} \lim_{t \rightarrow - 0} \int G (\omega , p) \mathrm{e}^{- \mathrm{i} \omega t} \frac{\mathrm{d} \omega \mathrm{d}^{3} p}{(2 \pi)^{4}} = \frac{N}{V},}\tag{7.24}\label{eq:7.24}\end{equation*}
+
+这就是在动量表象表述的条件\eqref{eq:7.19}. 因此, 分布 \(N(\pmb{p})\) 自然正确地归一为:
+\begin{equation*}\archiveformula{2 \int N (\boldsymbol{p}) \frac{\mathrm{d}^{3} p}{(2 \pi)^{3}} = \frac{N}{V}.}\end{equation*}
+
+我们指出，(7.23—7.24)式的积分所取的极限等价于复变量 \(\omega\) 平面内的一定绕行规则。因为有 \(t < 0\) 的因子 \(\mathrm{e}^{-\mathrm{i}\omega t}\) 存在，便能用 \(\omega\) 上半平面内无限远的半圆周来封闭积分路线（实轴），于是积分便由函数 \(G(\omega, p)\) 在这个半平面内的诸极点的留数所决定。

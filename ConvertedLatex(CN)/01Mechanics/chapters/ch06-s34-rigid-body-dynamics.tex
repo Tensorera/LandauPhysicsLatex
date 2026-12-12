@@ -1,0 +1,78 @@
+\setcounter{section}{33}\section{刚体运动方程}\label{sec:34}
+
+% Source PDF p. 124
+由于一般情况下刚体有6个自由度,因此总计应该有6个独立的方程.这些方程可以写成刚体的动量和角动量这两个矢量对时间的导数形式.
+
+得到第一个矢量方程只需将刚体中每个质点的方程 \(\dot{\pmb{p}} = \pmb{f}\) 求和，其中 \(\pmb{p}\) 是质点的动量， \(\pmb{f}\) 是作用在质点上的力。引入刚体的总动量：
+\begin{equation*}\archiveformula{\boldsymbol{P} = \sum \boldsymbol{p} = \mu \boldsymbol{V}}\end{equation*}
+和作用在刚体上总的力 \(\sum f = F\) ，可得
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \boldsymbol{P}}{\mathrm{d} t} = \boldsymbol{F}.}\tag{34.1}\label{eq:34.1}\end{equation*}
+
+尽管我们定义 F 为作用在每个质点上的所有力 f 之和, 包括刚体的质点之间相互作用力, 但事实上 F 中仅包含外力. 刚体内部所有质点之间的作用力必须相互抵消, 事实上, 当没有外力时刚体的动量应该守恒, 就像所有封闭系统一样, 即应该有 F = 0.
+
+如果 U 为刚体在外场中的势能, 则力 F 可以用势能对刚体质心坐标的导数确定:
+\begin{equation*}\archiveformula{\boldsymbol{F} = - \frac{\partial U}{\partial \boldsymbol{R}}.}\tag{34.2}\label{eq:34.2}\end{equation*}
+
+事实上, 当刚体平移 \(\delta R\) 时, 刚体的每个质点的径矢 \(\tau\) 也产生同样的变化, 所以势能变化为
+\begin{equation*}\archiveformula{\delta U = \sum \frac{\partial U}{\partial \boldsymbol{\tau}} \cdot \delta \boldsymbol{\tau} = \delta \boldsymbol{R} \cdot \sum \frac{\partial U}{\partial \boldsymbol{\tau}} = - \delta \boldsymbol{R} \cdot \sum \boldsymbol{f} = - \boldsymbol{F} \cdot \delta \boldsymbol{R}.}\end{equation*}
+
+注意到,方程\eqref{eq:34.1}也可由对质心坐标的拉格朗日方程:
+\begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} \frac{\partial L}{\partial \mathbf{V}} = \frac{\partial L}{\partial \mathbf{R}}}\end{equation*}
+
+得到,其中拉格朗日函数为\eqref{eq:32.4},对此有
+\begin{equation*}\archiveformula{\frac{\partial L}{\partial \mathbf{V}} = \mu \mathbf{V} = \mathbf{P}, \quad \frac{\partial L}{\partial \mathbf{R}} = - \frac{\partial U}{\partial \mathbf{R}} = \mathbf{F}.}\end{equation*}
+
+% Source PDF p. 125
+下面推导角动量 M 对时间导数确定的第二个运动方程. 为了简化推导, 我们选择固定(惯性)参考系, 使得在所考虑的瞬间, 刚体质心相对于该参考系静止.
+
+我们有
+\begin{equation*}\archiveformula{\dot{\pmb {M}} = \frac{\mathrm{d}}{\mathrm{d} t} \sum \pmb {r} \times \pmb {p} = \sum \dot{\pmb {r}} \times \pmb {p} + \sum \pmb {r} \times \dot{\pmb {p}}.}\end{equation*}
+
+对于我们所选的参考系 \((\mathbf{V} = 0)\) ，在给定时刻 \(\dot{\pmb{r}}\) 与速度 \(\pmb{v} = \dot{\pmb{\tau}}\) 相等.由于矢量 \(\pmb{v}\) 和 \(\pmb {p} = m\pmb{v}\) 方向相同，故 \(\dot{\pmb{r}}\times \pmb {p} = 0.\) 将 \(\dot{\pmb{p}}\) 替换为 \(\pmb{f}\) ，最后可得
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \pmb {M}}{\mathrm{d} t} = \pmb {K},}\tag{34.3}\label{eq:34.3}\end{equation*}
+其中
+\begin{equation*}\archiveformula{\boldsymbol{K} = \sum \boldsymbol{r} \times \boldsymbol{f}.}\tag{34.4}\label{eq:34.4}\end{equation*}
+
+由于角动量 M 是相对质心定义的(参见 \hyperref[sec:33]{\S~33} 的开头部分)，在从一个惯性参考系变换到另一个惯性参考系时保持不变. 由 R=0 从公式\eqref{eq:9.5}来看这是显然的. 由此可知, 根据伽利略相对性原理, 这里在特定参考系下得到的公式\eqref{eq:34.3}, 对所有惯性参考系都成立.
+
+矢量 \(r \times f\) 称为 f 的力矩, 因此 K 是总力矩, 即作用在刚体上的所有的力产生的力矩之和. 正如总力 F 一样, 在和\eqref{eq:34.4}中实际上只需计及外力的力矩, 根据角动量守恒定律, 封闭系统的所有内力的力矩之和必须等于零.
+
+力矩像角动量一样,一般依赖于坐标原点(相对于其定义力矩)的选择.在\eqref{eq:34.3}和\eqref{eq:34.4}中力矩和角动量是相对刚体质心定义的.
+
+当坐标原点平移 \(a\) 时，刚体中每一个质点的新径矢 \(\pmb{r}'\) 与老径矢 \(\pmb{r}\) 的关系为 \(\pmb{r} = \pmb{r}' + \pmb{a}\). 所以
+\begin{equation*}\archiveformula{\boldsymbol{K} = \sum \boldsymbol{r} \times \boldsymbol{f} = \sum \boldsymbol{r}^{\prime} \times \boldsymbol{f} + \sum \boldsymbol{a} \times \boldsymbol{f}}\end{equation*}
+或者
+\begin{equation*}\archiveformula{\boldsymbol{K} = \boldsymbol{K}^{\prime} + \boldsymbol{a} \times \boldsymbol{F}.}\tag{34.5}\label{eq:34.5}\end{equation*}
+
+特别是,由此可见,如果总力 F=0(这时称力偶作用在刚体上),则力矩之值不依赖于坐标原点的选择.
+
+方程\eqref{eq:34.3}可以看作对于“转动坐标”的拉格朗日方程
+\begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} \frac{\partial L}{\partial \pmb {\Omega}} = \frac{\partial L}{\partial \pmb {\varphi}}.}\end{equation*}
+
+事实上,将拉格朗日函数\eqref{eq:32.4}对矢量 \(\Omega\) 的分量求导可得
+\begin{equation*}\archiveformula{\frac{\partial L}{\partial \Omega_{i}} = I_{i k} \Omega_{k} = M_{i}.}\end{equation*}
+
+当刚体转动无穷小角度 \(\delta \varphi\) 时，势能改变量为
+\begin{equation*}\archiveformula{\delta U = - \sum f \cdot \delta \tau = - \sum f \cdot (\delta \varphi \times r) = - \delta \varphi \cdot \sum r \times f = - K \cdot \delta \varphi ,}\end{equation*}
+% Source PDF p. 126
+由此可得
+\begin{equation*}\archiveformula{\pmb {K} = - \frac{\partial U}{\partial \pmb {\varphi}},}\tag{34.6}\label{eq:34.6}\end{equation*}
+
+因此有
+\begin{equation*}\archiveformula{\frac{\partial L}{\partial \boldsymbol{\varphi}} = - \frac{\partial U}{\partial \boldsymbol{\varphi}} = \boldsymbol{K}.}\end{equation*}
+
+假设矢量 F 和 K 相互垂直. 这种情况下总可以找到矢量 a, 使得公式 \eqref{eq:34.5} 中 \(K'\) 等于零, 进而
+\begin{equation*}\archiveformula{\boldsymbol{K} = \boldsymbol{a} \times \boldsymbol{F}.}\tag{34.7}\label{eq:34.7}\end{equation*}
+
+\(a\) 的选择不是唯一的, 给它加上任何平行于 \(F\) 的矢量, 都不会改变等式\eqref{eq:34.7}, 因此条件 \(K' = 0\) 不是给出动坐标系中的一个点, 而是一条直线. 于是, 在 \(K \perp F\) 情况下, 所有作用力的效果可以归结为沿着给定直线作用的一个力 \(F\) 的效果.
+
+均匀力场就属于这种情况,作用在质点上的力为 f = eE, 其中 E 是刻画力场的常矢量, e 刻画质点相对于给定力场的性质 ①. 在这种情况下有
+\begin{equation*}\archiveformula{\boldsymbol{F} = \boldsymbol{E} \sum e, \quad \boldsymbol{K} = \sum e \boldsymbol{r} \times \boldsymbol{E}.}\end{equation*}
+
+假设 \(\sum e\neq 0\) ，引入径矢
+\begin{equation*}\archiveformula{\boldsymbol{r}_{0} = \frac{\sum e \boldsymbol{r}}{\sum e}.}\tag{34.8}\label{eq:34.8}\end{equation*}
+
+总的力矩可以简单表示为：
+\begin{equation*}\archiveformula{\boldsymbol{K} = \boldsymbol{r}_{0} \times \boldsymbol{F}.}\tag{34.9}\label{eq:34.9}\end{equation*}
+
+于是,当刚体在均匀力场中运动时,力场的效果归结为作用在径矢为\eqref{eq:34.8}的点上的一个单一力 F 的作用.这个点的位置完全由刚体自身的性质决定,例如,在重力场中该点就是刚体的质心.

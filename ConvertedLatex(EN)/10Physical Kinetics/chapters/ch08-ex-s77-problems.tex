@@ -1,0 +1,30 @@
+\archiveproblems{Problem}
+
+% Source PDF p. 336
+Determine the sound absorption coefficient in a Bose liquid at frequencies \(\omega\gg\nu\), where \(\nu\) is the quasi-particle collision frequency. The temperature is assumed so low that almost all the quasi-particles are phonons (A. F. Andreev and I. M. Khalatnikov 1963).
+
+\noindent \textbf{SOLUTION.} Under the conditions stated, we can neglect the collision integral in \eqref{eq:77.1}. We put \(\rho = \rho_0 + \delta \rho\), \(n = n_0 + \delta n\) (where \(\delta p\) and \(\delta n\) are small corrections to the equilibrium density of the liquid and the equilibrium phonon distribution function), and linearize equations \eqref{eq:77.1}, \eqref{eq:77.6} and \eqref{eq:77.12} with respect to the small quantities \(\delta p\), \(\delta n\) and \(v_c\). Assuming all these proportional to \(\exp(-i\omega t + ik.x)\), we find
+\begin{equation*}\archiveformula{(\mathbf{k} \cdot \mathbf{v} - \omega) \delta n = \frac{\partial n}{\partial \epsilon} \mathbf{v} \cdot \mathbf{k} \left(\frac{\partial \epsilon}{\partial \rho} \delta \rho + p \cdot \mathbf{v},\right),}\tag{1}\end{equation*}
+\begin{equation*}\archiveformula{\omega \delta p - {\bf k} \cdot {\bf v}, \rho = \int{\bf k} \cdot p   \delta n   d^{3} p / (2 \pi \hbar)^{3}}\tag{2}\end{equation*}
+\begin{equation*}\archiveformula{\omega \mathbf{v}_{1} - \mathbf{k} u_{0}^{2} \delta \rho / \rho = \mathbf{k} \int \left\{n (\partial^{2} \epsilon / \partial \rho^{2}) \delta \rho + (\partial \epsilon / \partial \rho) \delta n \right\} d^{3} p / (2 \pi \hbar)^{3}.}\tag{3}\end{equation*}
+
+Here we have used the thermodynamic relations
+\begin{equation*}\archiveformula{d (\mu_{0} / m) = d P_{0} / \rho = u_{0}^{2} d \rho / \rho ,}\end{equation*}
+where \(u_{0}\) is the speed of sound at \(T = 0\): the subscript 0 to \(\rho\) and \(n\) is omitted here and henceforward. Since the number of phonons is small at temperatures near zero, the expressions on the right of equations (1)-(3) are small corrections. Omitting them altogether, we have from (2) and (3)
+\begin{equation*}\archiveformula{\omega = u_{0} k, \quad \mathbf{v}_{1} \sim u_{0} (\delta p / p) \mathbf{k} / k.}\tag{4}\end{equation*}
+
+% Source PDF p. 337
+In the next approximation we substitute these on the right of (1):
+\begin{equation*}\archiveformula{\delta n = \frac{\partial n}{\partial \epsilon} \frac{v \cos \theta}{v \cos \theta - \omega / k} \left(\frac{\partial \epsilon}{\partial \rho} + \frac{\rho u_{0}}{\rho} \cos \theta\right) \delta \rho ,}\tag{5}\end{equation*}
+where \(\theta\) is the angle between p and k. The phonon dispersion relation is written
+\begin{equation*}\archiveformula{\epsilon (p) = u_{0} p (1 + \alpha p^{2}), \quad v = \partial \epsilon / \partial p = u_{0} (1 + 3 \alpha p^{2}),}\end{equation*}
+including the next term after the linear one in the expansion; for liquid helium at ordinary pressures, \(\alpha > 0\), which means that the phonons are unstable with respect to spontaneous decay.
+
+The presence of a "resonance" denominator in (5) leads (see below) to a large logarithmic factor in the integration. We use only logarithmic accuracy and neglect on the right of (3) the term in \(\delta p\), which does not have such a denominator. Then, eliminating v, from (2) and (3), we finally arrive at the dispersion relation
+\begin{equation*}\archiveformula{\frac{\omega^{2}}{k^{2}} - u_{0}^{2} = A \frac{u_{0}^{2}}{\rho} \int \frac{p^{2}}{\cos \theta - 1 + 3 \alpha p^{2} - i 0} \frac{\partial n}{\partial \epsilon} \frac{d^{4} p}{(2 \pi \hbar)^{3}},}\tag{6}\end{equation*}
+where
+\begin{equation*}\archiveformula{A = \left(1 + \frac{\rho}{u_{0}} \frac{d u_{0}}{d \rho}\right)^{2}.}\end{equation*}
+
+The imaginary part of the integral with respect to \(\cos \theta\) is determined by passing round the pole (which is in the range of integration \(\alpha >0\) ). The real part is calculated with logarithmic accuracy by cutting off the integration at the lower limit \(1 - \cos \theta \sim \alpha p^2\sim \alpha T^2 / 1m^2\) and at the upper limit \(1 - \cos \theta \sim 1\). The left-hand side of equation (6) is written as \(2u_{d} / 8u - u_{d}\gamma (\omega)\), where \(\gamma\) is the absorption coefficient and \(\delta u\) the correction to the speed of output ( \(u = u_{d} + \delta u\) ). Calculation of the integral gives
+\begin{equation*}\archiveformula{\delta u = (3 \rho_{u} u_{0} A / 4 \rho) \log (u_{0}^{2} / \alpha T^{2}), \quad \gamma = 3 \pi \omega \rho_{u} A / 4 \rho ,}\tag{7}\end{equation*}
+where \(\mu_{\mathrm{e}} = 2\pi^{2}T^{4} / 45h^{3}u_{0}\) is the phonon part of the normal density of the liquid. The frequency and temperature dependences of \(\gamma\) are, of course, the same as those found in \hyperref[sec:73]{\S~73}.

@@ -1,0 +1,59 @@
+## 题面
+
+> [中文第 5 卷 · §112 · 第 8 题 · 原书 PDF 第 319 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch12-ex-s112-problems.tex) / [英文第 5 卷 · §112 · 第 8 题 · 原书 PDF 第 362 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch12-ex-s112-problems.tex)
+
+一根绷紧的弦两端固定，平直时长度为 $l$，张力为 $F$。在温度为 $T$ 的经典热平衡下，求弦上各点横向位移的均方涨落。取 $k_{\mathrm B}=1$。
+
+## 解答
+
+### 解题思路
+
+先固定待考察点的横向位移，求弦在这个约束下怎样变形最省功。将该形状增加的弦长展开到位移的二次项，就能求出这点的涨落方差。
+
+### 固定位移时的弦形与最小功
+
+取一端为 $x=0$，另一端为 $x=l$，考察平衡位置在 $0<x<l$ 的一点，记它的一个横向位移分量为 $y$。在给定 $y$ 时，从两固定端到 $(x,y)$ 各取一条直线段，弦的总长度最短。小形变下，弦长的增量乘以平衡张力 $F$，即给出所需功的最低阶。于是
+
+$$
+\begin{aligned}
+R_{\min}(y)
+&\simeq F\bigl(\sqrt{x^2+y^2}-x\bigr)
++F\bigl(\sqrt{(l-x)^2+y^2}-(l-x)\bigr)\\
+&\simeq \frac{Fy^2}{2}
+\left(\frac1x+\frac1{l-x}\right).
+\end{aligned}
+$$
+
+第二段的水平跨度是 $l-x$，所以根号中的对应项是 $(l-x)^2$。展开要求两段的斜率都小。
+
+### 位移方差
+
+在二次近似下，任意满足约束的弦形都可写成上述折线加上一个在两端及 $x$ 处为零的附加形变。折线在每一段上的斜率为常数，因此它与附加形变在二次形变能中的交叉项等于常斜率乘以附加位移的端点差，恰好为零。对附加形变求热平均只产生一个与 $y$ 无关的因子，所以 $y$ 的边缘分布正比于 $\exp[-R_{\min}(y)/T]$。
+
+分布关于 $y=0$ 对称，方差等于 $T$ 除以二次型的刚度：
+
+$$
+\boxed{\langle y^2(x)\rangle
+=\frac{T}{F\left(\dfrac1x+\dfrac1{l-x}\right)}
+=\frac{T}{Fl}\,x(l-x).}
+$$
+
+固定端的方差为零，弦中点的方差最大，等于 $Tl/(4F)$。结果对应一个横向分量。若弦可在两个等价的横向方向上振动，横向位移矢量的均方模为此值的两倍。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. Let $l$ be the length of the string, and $F$ its tension. Let us take a point at a distance $x$ from one end of the string, and let $y$ be its transverse displacement. To determine $(y^2)$ , we must consider the equilibrium form of the string when the displacement $y$ of the point $x$ is given; this consists of two straight segments from the fixed ends of the string to the point $x, y$ . The work done in such a deformation of the string is
+
+$$
+R _ {\min} = F \left[ \sqrt {(x ^ {2} + y ^ {2}) - x} \right] + F \left[ \sqrt {\{(l - x) ^ {2} + y ^ {2} \}} - (l - x) \right] \cong \frac {1}{2} F y ^ {2} \left(\frac {1}{x} + \frac {1}{l - x}\right).
+$$
+
+Thus the mean square is
+
+$$
+\langle y ^ {2} \rangle = (T / F l) x (l - x).
+$$
+
+---

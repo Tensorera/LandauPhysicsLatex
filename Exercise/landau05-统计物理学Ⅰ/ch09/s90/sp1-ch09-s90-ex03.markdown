@@ -1,0 +1,74 @@
+## 题面
+
+> [中文第 5 卷 · §90 · 第 3 题 · 原书 PDF 第 255 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch09-ex-s90-problems.tex) / [英文第 5 卷 · §90 · 第 3 题 · 原书 PDF 第 291 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch09-ex-s90-problems.tex)
+
+求两种溶质同时存在时，各自饱和蒸气压的改变之间的关系。对每种溶质，都在相同温度和相同的该溶质液相浓度下，比较它单独溶解与两种溶质同时溶解的情形。沿用上一题的稀溶液近似，蒸气按理想气体处理。
+
+## 解答
+
+### 解题思路
+
+在相同的液相浓度下加入另一种溶质，原溶质化学势的首项变化是交叉作用项。液相与蒸气中的化学势必须相等，所以这一变化直接给出该溶质平衡蒸气分压的对数变化。
+
+### 比较两种溶质的平衡蒸气分压
+
+取 $k_{\mathrm B}=1$，设 $c_i=n_i/N$ 为第 $i$ 种溶质的液相浓度。记 $P_i$ 为它单独溶解时的平衡蒸气分压，$P_i'$ 为两种溶质同时存在时的平衡蒸气分压。理想混合蒸气中，组分 $i$ 的化学势可写为 $\chi_i(T)+T\ln(P_i/P_*)$，其中 $P_*$ 是固定的参考压强。
+
+在相同液相压强下比较，或者在稀薄蒸气的压强差对液相化学势的影响可忽略时，液相中的 $\psi_i$ 和 $\beta_{ij}$ 可按同一 $P,T$ 取值。对组分 $i$，设 $j$ 是另一组分。混合前后的气液平衡式分别为
+
+$$
+\begin{aligned}
+\chi_i(T)+T\ln(P_i/P_*)&=T\ln c_i+\psi_i+\beta_{ii}c_i,\\
+\chi_i(T)+T\ln(P_i'/P_*)&=T\ln c_i+\psi_i+\beta_{ii}c_i+\beta_{12}c_j.
+\end{aligned}
+$$
+
+两式相减，对两个组分分别得到
+
+$$
+T\ln\frac{P_1'}{P_1}=\beta_{12}c_2,
+\qquad
+T\ln\frac{P_2'}{P_2}=\beta_{12}c_1.
+$$
+
+令 $\delta P_i=P_i'-P_i$。当 $|\delta P_i|/P_i\ll1$ 时，$\ln(P_i'/P_i)\simeq\delta P_i/P_i$，因此
+
+$$
+\boxed{c_1\frac{\delta P_1}{P_1}\simeq c_2\frac{\delta P_2}{P_2}}.
+$$
+
+有非零变化时，两个相对改变量之比为 $c_2:c_1$。两者同号，符号由 $\beta_{12}$ 决定。$\beta_{12}=0$ 时，两种蒸气分压在所保留的阶次均无变化。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The saturated vapour pressures above solutions of each substance separately are given by the equilibrium conditions
+
+$$
+\begin{array}{l} T \log P _ {1} + \chi_ {1} (T) = T \log c _ {1} + \psi_ {1} + c _ {1} \beta_ {1 1}, \\ T \log P _ {2} + \chi_ {2} (T) = T \log c _ {2} + \psi_ {2} + c _ {2} \beta_ {2 2}; \end{array}
+$$
+
+the expressions on the left-hand side are the chemical potentials of the two substances in the vapour. The pressures $P_{1}^{\prime}$ and $P_{2}^{\prime}$ above the solution of both solutes are given by
+
+$$
+T \log P _ {1} ^ {\prime} + \chi_ {1} = T \log c _ {1} + \psi_ {1} + c _ {1} \beta_ {1 1} + c _ {2} \beta_ {1 2},
+$$
+
+$$
+T \log P _ {2} ^ {\prime} + \chi_ {2} = T \log c _ {2} + \psi_ {2} + c _ {2} \beta_ {2 2} + c _ {1} \beta_ {1 2}.
+$$
+
+Hence, if the changes $\delta P_{1} = P_{1}^{\prime} - P_{1}$ and $\delta P_{2}$ are small, we have
+
+$$
+T \delta P _ {1} / P _ {1} = c _ {2} \beta_ {1 2}, \quad T \delta P _ {2} / P _ {2} = c _ {1} \beta_ {1 2}.
+$$
+
+and the required relation
+
+$$
+\frac {\delta P _ {1}}{P _ {1}} \bigg / \frac {\delta P _ {2}}{P _ {2}} = \frac {c _ {2}}{c _ {1}}.
+$$
+
+---

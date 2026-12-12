@@ -1,0 +1,75 @@
+\setcounter{section}{59}\section{磁场内晶格中电子状态的对称性}\label{sec:60}
+
+% Source PDF p. 244
+本节我们研究磁场中布洛赫电子的波函数平移对称的普遍性质,这一讨论是精确的,它不涉及任何近似(例如弱场条件或准经典条件).
+
+施加均匀磁场并不改变系统的物理平移对称性:在空间它仍保持周期性.但是,也有独特情况:此时电子哈密顿量\eqref{eq:56.2}失去自己的对称性.原因是哈密顿量中包含的不是恒定的场强H,而是与坐标有关且不具周期性的矢势 \(A(r)\).
+
+哈密顿量失去不变性自然使波函数在平移时的变换规律变得复杂起来. 对于均匀场的矢势我们选择规范：
+\begin{equation*}\archiveformula{\boldsymbol{A} = \frac{1}{2} \boldsymbol{H} \times \boldsymbol{r}.}\tag{60.1}\label{eq:60.1}\end{equation*}
+
+且令 \(\psi (\pmb {r})\) 是哈密顿量 \(\hat{H} (\pmb {r})\) 的某个本征函数.在平移 \(r\to r + a\) 时（ \(\pmb{a}\) 是晶格的某一周期）这个函数变为 \(\psi (\pmb {r} + \pmb{a})\) ，但是，它已经是哈密顿量 \(\hat{H} (\pmb {r} + \pmb{a})\) 的本征函数[而 \(\hat{H} (\pmb {r} + \pmb{a})\) 不同于 \(\hat{H} (\pmb {r})]\).因为矢势已经进行了代换：
+\begin{equation*}\archiveformula{\boldsymbol{A} (\boldsymbol{r}) \rightarrow \boldsymbol{A} (\boldsymbol{r} + \boldsymbol{a}) = \boldsymbol{A} (\boldsymbol{r}) + \frac{1}{2} \boldsymbol{H} \times \boldsymbol{a}.}\end{equation*}
+为了找到待求的变换规律,需要回到原来的哈密顿量.进行规范变换
+\begin{equation*}\archiveformula{\boldsymbol{A} \rightarrow \boldsymbol{A} + \nabla f, \quad f = - \frac{1}{2} (\boldsymbol{H} \times \boldsymbol{a}) \cdot \boldsymbol{r}}\end{equation*}
+即可达到.这时,波函数根据\eqref{eq:56.4}式来变换
+\begin{equation*}\archiveformula{\psi \rightarrow \psi \exp (\mathrm{i} e f / \hbar c).}\end{equation*}
+
+所有这些操作的结果都表示成 \(\hat{T}_a\psi (\pmb {r})\) ，于是得到
+% Source PDF p. 245
+\begin{equation*}\archiveformula{\hat{T}_{a} \psi (\boldsymbol{r}) = \psi (\boldsymbol{r} + \boldsymbol{a}) \exp \left[ \frac{\mathrm{i}}{2} \boldsymbol{r} \cdot (\boldsymbol{h} \times \boldsymbol{a}) \right],}\tag{60.2}\label{eq:60.2}\end{equation*}
+其中 \(h = |e|H/\hbar c\) ，而 \(\hat{T}_{a}\) 称为磁平移算符。如果 \(\psi(\boldsymbol{r})\) 是薛定谔方程 \(\hat{H}(\boldsymbol{r})\psi = \varepsilon\psi\) 的解，那么\eqref{eq:60.2}式也是这个方程对于同一个能量 \(\varepsilon\) 的解(R. Peierls, 1933)。
+
+由定义\eqref{eq:60.2}容易得出结论：
+\begin{equation*}\archiveformula{\begin{array}{c} \hat{T}_{a} \hat{T}_{a^{\prime}} = \hat{T}_{a + a^{\prime}} \omega (\boldsymbol{a}, \boldsymbol{a}^{\prime}), \\ \omega (\boldsymbol{a}, \boldsymbol{a}^{\prime}) = \exp \left[ - \frac{\mathrm{i}}{2} \boldsymbol{h} \cdot (\boldsymbol{a} \times \boldsymbol{a}^{\prime}) \right] \end{array}}\tag{60.3}\label{eq:60.3}\end{equation*}
+
+交换 a 和 \(a'\) 时，因子 \(\omega(a, a')\) 的幂指数改变符号；因此，一般说来，算符 \(\hat{T}_{a}\) 和 \(\hat{T}_{a'}\) 不可对易：
+\begin{equation*}\archiveformula{\hat{T}_{a} \hat{T}_{a^{\prime}} = \hat{T}_{a^{\prime}} \hat{T}_{a} \exp \left[ - \mathrm{i} h \cdot (a \times a^{\prime}) \right].}\tag{60.4}\label{eq:60.4}\end{equation*}
+
+于是，两个算符 \(\hat{T}_a\) 和 \(\hat{T}_{a'}\) 的乘积一般说来与算符 \(\hat{T}_{a + a'}\) 相差一个相因子。按照数学术语这意味着：算符 \(\hat{T}_a\) 所实现的并非平移群的通常表示，而是投影表示，这些表示的基是磁场中布洛赫电子的定态波函数\footnote{关于群投影表示, 我们在第五卷 §134 中已经遇到过. 我们记得, 算符 \(\hat{G}\) 所实现的表示本来就称为群 \(G\) 的投影表示. 算符 \(\hat{G}\) 之间的关系与群 \(G\) 相应元素之间的关系只在精确到相差一个相因子的意义下才是一致的: 如果 \(G_{1}G_{2}=G_{3}\), 则对于算符有 \(\hat{G}_{1}\hat{G}_{2}=\omega_{12}\hat{G}_{3}\), 这里只要求 \(\omega_{12}\) 的模必须等于 1.}。于是，能级的分类应该按照平移群的不可约投影表示来进行，就像无场时按照此群的不可约的通常表示进行分类一样。
+
+与此相关, 我们记得, 平移群是阿贝尔群 (它全部元素都是可对易的), 因此, 它所有的不可约的通常表示都是一维的. 每个这种表示的基函数 \(\psi\) 在平移时仅需乘以某一相因子, 并且对于相继两次的平移, 这个因子应该等于每次单独平移的因子之积. 这就是说
+\begin{equation*}\archiveformula{\hat{T}_{a} \psi = \mathrm{e}^{\mathrm{i} k \cdot a} \psi ,}\end{equation*}
+其中 k 是常矢量；这个矢量（电子的准动量）是给不可约表示分类的参量。
+
+当磁场满足条件
+\begin{equation*}\archiveformula{\boldsymbol{h} = 4 \pi \frac{p \boldsymbol{a}_{3}}{q v},}\tag{60.5}\label{eq:60.5}\end{equation*}
+
+时, 可以对平移群的不可约投影表示进行完全分类 (E. Brown, 1964; J. Zak, 1964). 其中 \(p\) 和 \(q\) 是两个互为素数的任意整数; \(\pmb{a}_{3}\) 是晶格三个任选基周期 \(\pmb{a}_{1}\), \(\pmb{a}_{2}, \pmb{a}_{3}\) 中之一; \(v = (\pmb{a}_{1} \times \pmb{a}_{2}) \cdot \pmb{a}_{3}\) 是晶格原胞的体积. 换言之, 磁场必须顺着晶格周期的某一方向, 而 \(h\nu/4\pi a_{3}\) 必须是有理数. 等式 \eqref{eq:60.5} 乘以 \(\pmb{a}_{1} \times \pmb{a}_{2}\), 并可将此
+
+% Source PDF p. 246
+条件表成下列形式
+\begin{equation*}\archiveformula{\boldsymbol{h} \cdot (\boldsymbol{a}_{1} \times \boldsymbol{a}_{2}) = 4 \pi p / q.}\tag{60.6}\label{eq:60.6}\end{equation*}
+为了给平移群的不可约投影表示分类,重要的是从这个群中能分离出子群(称它为磁子群),对于这个子群,不再是投影表示,而是通常表示.在遵守条件\eqref{eq:60.6}的情况下,形如
+\begin{equation*}\archiveformula{\boldsymbol{a}_{m} = n_{1} \boldsymbol{a}_{1} + n_{2} q \boldsymbol{a}_{2} + n_{3} \boldsymbol{a}_{3}}\tag{60.7}\label{eq:60.7}\end{equation*}
+
+具有整系数 \(n_1, n_2, n_3\) 的平移集合便是这样的子群. 事实上, 当矢量 \(\pmb{h}\) 顺着 \(\pmb{a}_3\) 方向且满足条件\eqref{eq:60.6}时, 对于所有这类平移, \eqref{eq:60.3}式的指数因子变为零或者是 \(2\pi\) 的整数倍, 于是所有的因子 \(\omega(a, a') = 1^{①}\). 平移\eqref{eq:60.7}的集合形成基周期为 \(\pmb{a}_1, q\pmb{a}_2, \pmb{a}_3\) 的格子(称为磁格子). 于是, 磁倒格子相应地有周期 \(\pmb{b}_1, \pmb{b}_2 / q, \pmb{b}_3\), 其中 \(\pmb{b}_1, \pmb{b}_2, \pmb{b}_3\) 是倒格子的基周期. 磁子群不可约的通常表示如同整个的平移群一样是一维的; 它们用波矢量(准动量) \(\pmb{K}\) 表征, 波矢量所有非等价值都包含在磁倒格子的一个原胞中.
+
+令 \(\psi^{(1)}\) 是准动量为 \(k^{(1)}\equiv K\) 的一个这样表示中的基函数.对于该函数
+\begin{equation*}\archiveformula{\hat{T}_{a_{m}} \psi^{(1)} (\boldsymbol{r}) = \mathrm{e}^{\mathrm{i} k^{(1)} \cdot a_{m}} \psi^{(1)} (\boldsymbol{r}).}\tag{60.8}\label{eq:60.8}\end{equation*}
+
+在以周期 \(a_{2}\) 平移（不包括在磁子群中）时，我们由 \(\psi^{(1)}\) 获得具有别的准动量的函数 \(\psi^{(2)}\). 为了确定这个准动量，我们利用 \eqref{eq:60.4} 式和 \eqref{eq:60.8} 式可以写出
+\begin{equation*}\archiveformula{\begin{array}{r l} \hat{T}_{a_{m}} \psi^{(2)} & = \hat{T}_{a_{m}} \hat{T}_{a_{2}} \psi^{(1)} (\boldsymbol{r}) = \exp (- \mathrm{i} \boldsymbol{h} \cdot [ \boldsymbol{a}_{m} \times \boldsymbol{a}_{2} ]) \hat{T}_{a_{2}} \hat{T}_{a_{m}} \psi^{(1)} (\boldsymbol{r}) = \\ & = \exp \{- \mathrm{i} \boldsymbol{a}_{m} \cdot [ \boldsymbol{a}_{2} \times \boldsymbol{h} ] + \mathrm{i} \boldsymbol{a}_{m} \cdot \boldsymbol{k}^{(1)} \} \hat{T}_{a_{2}} \psi^{(1)} (\boldsymbol{r}) \end{array}}\end{equation*}
+或者最后写成
+
+其中
+\begin{equation*}\archiveformula{\begin{array}{l} \hat{T}_{\boldsymbol{a}_{m}} \psi^{(2)} (\boldsymbol{r}) = \mathrm{e}^{\mathrm{i} \boldsymbol{k}^{(2)} \cdot \boldsymbol{a}_{m}} \psi^{(2)} (\boldsymbol{r}), \\ \boldsymbol{k}^{(2)} = \boldsymbol{k}^{(1)} - \boldsymbol{a}_{2} \times \boldsymbol{h} = \boldsymbol{K} - 2 \frac{p}{q} \boldsymbol{b}_{1} \end{array}}\end{equation*}
+
+(在最后的等式中代入\eqref{eq:60.5}式并引入倒格子周期 \(2\pi a_{2}\times a_{3}/v=b_{1}\) ). 其次应该区分 q 为奇数值和偶数值的两种情况\footnote{在 \(q = 1\) 时，磁子群同完全平移群一致。于是，如果 \(\pmb{h}\) 是 \(4\pi a_{3} / v\) 的整数倍，则平移群不可约投影表示同不可约的通常表示一致，而且电子态的分类与不存在场时的也一致。}.
+
+令 \(q\) 为奇数. 再重复进行 \(q - 2\) 次平移 \(\pmb{a}_2\), 我们共获得 \(q\) 个不同的函数, 它们的准动量分别为
+\begin{equation*}\archiveformula{\boldsymbol{k}^{(1)} = \boldsymbol{K}, \quad \boldsymbol{k}^{(2)} = \boldsymbol{K} - 2 \frac{p}{q} \boldsymbol{b}_{1}, \dots , \boldsymbol{k}^{(q)} = \boldsymbol{K} - 2 \frac{p (q - 1)}{q} \boldsymbol{b}_{1},}\tag{60.9}\label{eq:60.9}\end{equation*}
+
+\archivenote{① 一般说来，磁子群的选择不是唯一的；可以选择形如 \(a_{m} = n_{1}q_{1}a_{1} + n_{2}q_{2}a_{2} + n_{3}a_{3}\) 的任意的平移集合来替代\eqref{eq:60.7}式，其中 \(q_{1}, q_{2}\) 是满足 \(q_{1}q_{2} = q\) 的整数.}
+
+% Source PDF p. 247
+减去矢量 \(b_{1}\) 的适当的整数倍, 这些准动量值按顺序变成下列各值:
+\begin{equation*}\archiveformula{\pmb {k} = \pmb {K}, \quad \pmb {K} + \frac{1}{q} \pmb {b}_{1}, \quad \pmb {K} + \frac{2}{q} \pmb {b}_{1}, \quad \dots , \quad \pmb {K} + \frac{q - 1}{q} \pmb {b}_{1},}\tag{60.10}\label{eq:60.10}\end{equation*}
+
+这 q 个函数可实现平移群的 q 维不可约投影表示. 当 K 取遍边长分别为 \(b_{1}/q\), \(b_{2}/q\), \(b_{3}\) 的原胞中所有数值(此时, 准动量 \(k^{(1)}\), \(k^{(2)}\), …取遍边长分别为 \(b_{1}\), \(b_{2}/q\), \(b_{3}\) 的原胞中的值)时, 我们得到所有的非等价表示.
+
+现在, 令 \(q\) 为偶数. 这时, 在序列 \eqref{eq:60.9} 中第 \((q / 2 + 1)\) 个值就等于 \(\pmb{K} - p\pmb{b}_1\). 此值与 \(\pmb{K}\) 的差别只是倒格子周期 \(\pmb{b}_1\) 的整数倍. 换句话说, 共有 \(q / 2\) 个非等价的 \(\pmb{k}\) 值; 它们是以 \(q / 2\) 代换 \(q\) 而由 \eqref{eq:60.10} 式给出的. 因此, 在这种情况下不可约表示是 \(q / 2\) 维的, 并且 \(\pmb{K}\) 取遍以 \(2\pmb{b}_1 / q, \pmb{b}_2 / q, \pmb{b}_3\) 为边长的原胞中之值.
+
+这些结果允许我们在施加磁场时[满足\eqref{eq:60.5}式的条件]对晶格中的电子能谱变化的特征作出下述结论:在无磁场时,能谱由离散的能带组成,每个能带的能量 \(\varepsilon(k)\) 是准动量的函数,准动量取遍倒格子原胞中的所有值.在施加磁场时,每条能带分裂为q个次能带,每个次能带的所有能级在q为奇数时都有q重简并,在q为偶数时都有q/2重简并.次能带的能量可以表示为矢量K的函数 \(\varepsilon(K)\),K所取的值为一个倒格胞的 \(1/q^{2}\) (在奇数q时)或 \(2/q^{2}\) (在偶数q时).
+
+上述景象对于磁场的大小和方向在一定意义上是极为敏感的. 事实上, 不论怎样靠近能使\eqref{eq:60.5}式得到满足(对某一定的 \(p, q\) ) 的 \(\pmb{H}\) 值, 总存在满足同一条件但 \(q\) 却大得多的情况下的场强值. 因此可以用尽量少改变场强的方法, 来使次能带的数目变得尽量多. 但应当强调, 这决不意味在所观察的物理性质中也有这样的不稳定性. 这些物理性质主要不取决于具体的晶带结构, 而取决于状态数按很小但有限的能量间隔内的分布; 当场的变化不大时, 这种分布也变化不大. 因为强烈变化的并不是状态能量, 而是状态的分类. 后者的变化是由准动量的定义域的改变所引起的.

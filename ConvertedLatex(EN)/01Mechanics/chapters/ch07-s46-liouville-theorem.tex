@@ -1,0 +1,31 @@
+\setcounter{section}{45}\section{Liouville’s theorem}\label{sec:46}
+
+% Source PDF p. 173
+For the geometrical interpretation of mechanical phenomena, use is often made of phase space. This is a space of 2s dimensions, whose co-ordinate axes correspond to the s generalised co-ordinates and s momenta of the system concerned. Each point in phase space corresponds to a definite state of the system. When the system moves, the point representing it describes a curve called the phase path.
+
+The product of differentials \(d\Gamma = dq_{1} \ldots dq_{d}p_{1} \ldots dp_{s}\) may be regarded as an element of volume in phase space. Let us now consider the integral \(\int d\Gamma\) taken over some region of phase space, and representing the volume of that region. We shall show that this integral is invariant with respect to canonical transformations; that is, if the variables p, q are replaced by P, Q by a canonical transformation, then the volumes of the corresponding regions of the spaces of p, q and P, Q are equal:
+\begin{equation*}\archiveformula{\int \dots \int \mathrm{d} q_{1} \dots \mathrm{d} q_{s} \mathrm{d} p_{1} \dots \mathrm{d} p_{s} = \int \dots \int \mathrm{d} Q_{1} \dots \mathrm{d} Q_{s} \mathrm{d} P_{1} \dots \mathrm{d} P_{s}.}\tag{46.1}\label{eq:46.1}\end{equation*}
+
+The transformation of variables in a multiple integral is effected by the formula \(\int \ldots \int \mathrm{d}Q_{1}\ldots \mathrm{d}Q_{s}\mathrm{d}P_{1}\ldots \mathrm{d}P_{s} = \int \ldots \int D\mathrm{d}q_{1}\ldots \mathrm{d}q_{s}\mathrm{d}p_{1}\ldots \mathrm{d}p_{s},\) where
+\begin{equation*}\archiveformula{D = \frac{\partial(Q_{1} , \dots , Q_{s} , P_{1} , \dots , P_{s})}{\partial(q_{1} , \dots , q_{s} , p_{1} , \dots , p_{s})}}\tag{46.2}\label{eq:46.2}\end{equation*}
+is the Jacobian of the transformation. The proof of \eqref{eq:46.1} therefore amounts to proving that the Jacobian of every canonical transformation is unity:
+\begin{equation*}\archiveformula{D = 1.}\tag{46.3}\label{eq:46.3}\end{equation*}
+
+We shall use a well-known property of Jacobians whereby they can be treated somewhat like fractions. "Dividing numerator and denominator" by \(\partial(q_1,\allowbreak \ldots,\allowbreak q_s,\allowbreak P_1,\allowbreak \ldots,\allowbreak P_s)\), we obtain
+\begin{equation*}\archiveformula{D = \frac{\partial(Q_{1} , \dots , Q_{s} , P_{1} , \dots , P_{s})}{\partial(q_{1} , \dots , q_{s} , P_{1} , \dots , P_{s})} / \frac{\partial(q_{1} , \dots , q_{s} , p_{1} , \dots , p_{s})}{\partial(q_{1} , \dots , q_{s} , P_{1} , \dots , P_{s})}.}\end{equation*}
+
+Another property of Jacobians is that, when the same quantities appear in both the partial differentials, the Jacobian reduces to one in fewer variables,
+% Source PDF p. 174
+in which these repeated quantities are regarded as constant in carrying out the differentiations. Hence
+\begin{equation*}\archiveformula{D = \left\{\frac{\partial(Q_{1} , \dots , Q_{s})}{\partial(q_{1} , \dots , q_{s})} \right\}_{P = \text{ constant }} / \left\{\frac{\partial(p_{1} , \dots , p_{s})}{\partial(P_{1} , \dots , P_{s})} \right\}_{q = \text{ constant }}.}\tag{46.4}\label{eq:46.4}\end{equation*}
+
+The Jacobian in the numerator is, by definition, a determinant of order \(s\) whose element in the \(i\) th row and \(k\) th column is \(\partial Q_i / \partial q_k\). Representing the canonical transformation in terms of the generating function \(\Phi(q, P)\) as in \eqref{eq:45.8}, we have \(\partial Q_i / \partial q_k = 2\partial \Phi / \partial q_k\partial P_i\). In the same way we find that the \(ik\) -element of the determinant in the denominator of \eqref{eq:46.4} is \(\partial \Phi / \partial qk\partial P_k\). This means that the two determinants differ only by the interchange of rows and columns; they are therefore equal, so that the ratio \eqref{eq:46.4} is equal to unity. This completes the proof.
+
+Let us now suppose that each point in the region of phase space considered moves in the course of time in accordance with the equations of motion of the mechanical system. The region as a whole therefore moves also, but its volume remains unchanged:
+\begin{equation*}\archiveformula{\int \mathrm{d} \Gamma = \text{ constant }.}\tag{46.5}\label{eq:46.5}\end{equation*}
+
+This result, known as Liouville's theorem, follows at once from the invariance of the volume in phase space under canonical transformations and from the fact that the change in \(p\) and \(q\) during the motion may, as we showed at the end of \hyperref[sec:45]{\S~45}, be regarded as a canonical transformation.
+
+In an entirely similar manner the integrals
+\begin{equation*}\archiveformula{\iint \sum_{i} \mathrm{d} q_{i} \mathrm{d} p_{i}, \qquad \iiint \iint \sum_{i \neq k} \mathrm{d} q_{i} \mathrm{d} p_{i} \mathrm{d} q_{k} \mathrm{d} p_{k}, \ldots ,}\end{equation*}
+in which the integration is over manifolds of two, four, etc. dimensions in phase space, may be shown to be invariant.

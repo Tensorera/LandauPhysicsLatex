@@ -1,0 +1,106 @@
+## 题面
+
+> [中文第 3 卷 · §132 · 第 1 题 · 原书 PDF 第 511 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch17-ex-s132-problems.tex) / [英文第 3 卷 · §132 · 第 1 题 · 原书 PDF 第 563 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch17-ex-s132-problems.tex)
+
+求质量为 $m$ 的慢粒子在深度为 $U_0>0$、半径为 $a$ 的球形方势阱中的散射截面。阱内 $U=-U_0$，阱外 $U=0$。
+
+## 解答
+
+### 解题思路
+
+当入射波长远大于阱的半径时，通常由 $s$ 波主导。分别求阱内外的径向波函数，在边界匹配以确定相移，再由相移求截面。
+
+### 匹配阱内外的径向解
+
+定义入射波数 $k=\sqrt{2mE}/\hbar$、阱深参数 $\kappa=\sqrt{2mU_0}/\hbar$ 和阱内波数 $K=\sqrt{k^2+\kappa^2}$。设 $s$ 波的径向函数为 $R_0$，约化径向函数 $\chi=rR_0$ 满足
+
+$$
+\chi''+\frac{2m}{\hbar^2}(E-U)\chi=0.
+$$
+
+原点处 $R_0$ 有限，故 $\chi(0)=0$。阱外用相移 $\delta_0$ 表示解，得到
+
+$$
+\chi_{\rm in}=A\sin Kr,\qquad
+\chi_{\rm out}=B\sin(kr+\delta_0).
+$$
+
+有限的势能跳变要求 $\chi$ 和 $\chi'$ 都在 $r=a$ 连续。因此
+
+$$
+K\cot Ka=k\cot(ka+\delta_0).
+$$
+
+若匹配点恰为波函数的节点，可直接使用 $\chi$ 和 $\chi'$ 的连续条件，或取上式的极限。
+
+### 低能截面与阈值共振
+
+在 $ka\ll1$、$k\ll\kappa$ 且远离零能共振时，可取 $K\simeq\kappa$，并选取模 $\pi$ 意义下趋于零的相移。展开匹配式得
+
+$$
+ka+\delta_0\simeq\frac{k}{\kappa}\tan(\kappa a),
+\qquad
+\delta_0\simeq k\left(\frac{\tan(\kappa a)}{\kappa}-a\right).
+$$
+
+$s$ 波振幅为 $f_0=e^{i\delta_0}\sin\delta_0/k$。它在低能极限与散射角无关，因而
+
+$$
+\boxed{f(0)=\frac{\tan(\kappa a)-\kappa a}{\kappa},
+\qquad
+\sigma\simeq4\pi\left(\frac{\tan(\kappa a)}{\kappa}-a\right)^2.}
+$$
+
+浅阱满足 $\kappa a\ll1$。由 $\tan x=x+x^3/3+O(x^5)$ 得 $f(0)\simeq \kappa^2a^3/3$，所以
+
+$$
+\sigma\simeq\frac{4\pi a^2}{9}(\kappa a)^4,
+$$
+
+与一级玻恩近似一致。
+
+当 $\kappa a$ 接近 $(j+\tfrac12)\pi$，其中 $j=0,1,\ldots$，$s$ 波能级接近束缚态阈值。在给定的非零 $k$ 下，若 $|\delta_0|$ 已经不可视作小量，应使用完整的匹配式和 $\sigma_0=4\pi\sin^2\delta_0/k^2$。恰在阈值处，$k\cot\delta_0=O(k^2)$，于是 $k\to0$ 时 $\sigma_0\simeq4\pi/k^2$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The wave number of the particle is assumed to satisfy the conditions $ka \ll 1$ and $k \ll \kappa$ , where $\kappa = \sqrt{(2mU_0) / \hbar}$ . We are interested only in the phase $\delta_0$ . Hence we put $l = 0$ in equation (132.1), and obtain for the function $\chi(r) = rR_0(r)$ the equation
+
+$$
+\chi^ {\prime \prime} + \kappa^ {2} \chi = 0 \text {   for   } r <   a.
+$$
+
+The solution which vanishes at r = 0 ( $\chi/r$ must be finite at r = 0) is
+
+$$
+\chi = A \sin \kappa r \quad (r <   a).
+$$
+
+For $r > a$ , the function $\chi$ satisfies the equation $\chi'' + k^2\chi = 0$ (i.e. equation (132.4) with $l = 0$ ), whence
+
+$$
+\chi = B \sin (k r + \delta_ {0}) \quad (r > a).
+$$
+
+From the continuity of $\chi^{\prime}/\chi$ at r = a, we obtain the equation
+
+$$
+\kappa \cot \kappa a = k \cot (k a + \delta_ {0}) \approx k / (k a + \delta_ {0}),
+$$
+
+from which we determine $\delta_{0}$ . As a result, we have for the scattering amplitude $\ddagger$
+
+$$
+f = \frac {\tan \kappa a - \kappa a}{\kappa}.
+$$
+
+For $\kappa a \ll 1$ (i.e. $U_0 \ll \hbar^2 / ma^2$ ) this formula gives $\sigma = (4\pi a^2 / 9)(\kappa a)^4$ , in accordance with the result of the Born approximation (see §126, Problem 1).
+
+Original footnotes
+
+$^{1}$ This formula becomes inapplicable if the width and depth of the well are such that $\kappa\alpha$ is close to an odd multiple of $\frac{1}{2}\pi$ . For such values of $\kappa\alpha$ the discrete spectrum of negative energy levels includes one which is close to zero (see §33, Problem 1), and the scattering is described by formulae which we shall derive in the next section.
+
+[Source: Quantum Mechanics, §132, Problem 1, English PDF p. 563.]
+
+---

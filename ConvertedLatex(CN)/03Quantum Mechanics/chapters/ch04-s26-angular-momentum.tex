@@ -1,0 +1,102 @@
+\setcounter{section}{25}\section{角动量}\label{sec:26}
+
+% Source PDF p. 89
+\hyperref[sec:15]{\S~15} 中推导动量守恒定律的时候,我们利用了多粒子封闭系统的空间均匀性.除了这种均匀性以外,空间还具有各向同性:所有的空间方向都是等价的.因此当整个系统绕任意轴转过任意角以后,该封闭系统的哈密顿量不会改变.这一条件,只要对任意的无限小旋转而言能够满足,就足够了.
+
+令 \(\delta\varphi\) 为无限小旋转矢量, 它的长度等于转角 \(\delta\varphi\), 它的方向沿着转轴. 粒子的径矢量 \(r_{a}\) 经过这种旋转后的改变量 \(\delta r_{a}\) 等于
+\begin{equation*}\archiveformula{\delta \boldsymbol{r}_{a} = \delta \boldsymbol{\varphi} \times \boldsymbol{r}_{a}}\end{equation*}
+
+于是，一个任意函数 \(\psi(\boldsymbol{r}_{1},\boldsymbol{r}_{2},\cdots)\) 就被变换成下列函数：
+\begin{equation*}\archiveformula{\begin{array}{r l} \psi (\boldsymbol{r}_{1} + \delta \boldsymbol{r}_{1}, \boldsymbol{r}_{2} + \delta \boldsymbol{r}_{2}, \dots) & = \psi (\boldsymbol{r}_{1}, \boldsymbol{r}_{2}, \dots) + \sum_{a} \delta \boldsymbol{r}_{a} \cdot \nabla_{a} \psi = \\ & = \psi (\boldsymbol{r}_{1}, \boldsymbol{r}_{2}, \dots) + \sum_{a} \delta \varphi \times \boldsymbol{r}_{a} \cdot \nabla_{a} \psi = \\ & = (1 + \delta \varphi \cdot \sum_{a} \boldsymbol{r}_{a} \times \nabla_{a}) \psi (\boldsymbol{r}_{1}, \boldsymbol{r}_{2}, \dots). \end{array}}\end{equation*}
+其中的表式
+\begin{equation*}\archiveformula{1 + \delta \varphi \cdot \sum_{a} r_{a} \times \nabla_{a}}\end{equation*}
+
+可以看作“无限小旋转”算符. 无限小旋转不改变系统的哈密顿量这一事实, 可以用“旋转算符”与 \(\hat{H}\) 算符的可对易性来表述 (见 \hyperref[sec:15]{\S~15}). 由于单位算符与任意算符都对易, 而 \(\delta \varphi\) 是一个恒矢量, 这个可对易条件就可以化成
+\begin{equation*}\archiveformula{\left(\sum_{a} \boldsymbol{r}_{a} \times \nabla_{a}\right) \hat{H} - \hat{H} \left(\sum_{a} \boldsymbol{r}_{a} \times \nabla_{a}\right) = 0,}\tag{26.1}\label{eq:26.1}\end{equation*}
+
+这个式子表述了某种守恒律.
+
+一个封闭系统由于空间各向同性而导致的守恒量,就是该系统的角动量(见《力学》§9). 因此算符 \(\sum r_{a} \times \nabla_{a}\) 除了一个常因子外必须正好对应于该系统的总角动量, 而求和式中的每一项 \(r_{a} \times \nabla_{a}\) 对应于一个个别粒子的角动量.
+
+% Source PDF p. 90
+这个比例系数应该等于 \(-\mathrm{i}\hbar\) ；因为这样一来，单粒子的角动量表式变成 \(-\mathrm{i}\hbar r \times \nabla = r \times \hat{p}\) ，正好对应于经典表式 \(r \times p\) 。今后，我们总是用 \(\hbar\) 作为角动量的量度单位。这样定义的单粒子角动量算符，我们用 \(\hat{l}\) 表示之，整个系统的角动量算符，则用 \(\hat{L}\) 表示之。因而单粒子角动量的算符可表为
+\begin{equation*}\archiveformula{\hbar \hat{\pmb {l}} = \pmb {r} \times \hat{\pmb {p}} = - \mathrm{i} \hbar \pmb {r} \times \nabla}\tag{26.2}\label{eq:26.2}\end{equation*}
+
+其分量式： \(\hbar \hat{l}_z = y\hat{p}_z - z\hat{p}_y,\hbar \hat{l}_y = z\hat{p}_x - x\hat{p}_z,\hbar \hat{l}_z = x\hat{p}_y - y\hat{p}_x\)
+
+处于外场中的一个系统的角动量一般讲来是不守恒的. 但如该场具有某种对称性, 则角动量仍有守恒的可能. 例如, 在一有心力场中的系统, 自力心引出的各个空间方向都是等价的, 故相对于力心而言的角动量将是守恒的. 同理, 在具有轴对称性的外场中, 沿该对称轴的角动量分量将是守恒的. 所有这些在经典力学中成立的守恒律, 在量子力学中也同样成立.
+
+对角动量不守恒的系统来讲, 定态中没有确定的角动量值. 在这样的情形下, 我们感兴趣的往往是角动量在所给定态中的平均值. 很容易证明, 在任一非简并的定态中, 角动量的平均值等于零. 因为, 当时间反号后能量保持不变, 由于所给能级只有一个定态, 故 \(t\) 变成 \(-t\) 后, 该系统的态必将保持不变. 这就意味着所有各量的平均值特别是角动量的平均值也将保持不变. 但是当时间变号时, 角动量也要随之变号, 我们就有 \(\overline{L} = -\overline{L}\), 从而得 \(\overline{L} = 0\). 如果从平均值的数学定义出发, 把 \(\overline{L}\) 看作 \(\psi^{*}\hat{L}\psi\) 的积分, 也能得到同样的结论. 非简并态的波函数都是实函数 (见 \hyperref[sec:18]{\S~18} 末尾). 故下列表式是一个纯虚量:
+\begin{equation*}\archiveformula{\overline{{{L}}} = - \mathrm{i} \hbar \int \psi \left(\sum_{a} r_{a} \times \nabla_{a}\right) \psi \mathrm{d} q,}\end{equation*}
+
+可是 \(\overline{L}\) 必须是实量,显然有 \(\overline{L}=0\).
+
+现在来推导角动量算符和坐标算符以及和动量算符的各种对易关系. 借助于\eqref{eq:16.2}式, 我们很易求得
+\begin{equation*}\archiveformula{\left. \begin{array}{l l} [ \hat{l}_{x}, x ] = 0, & [ \hat{l}_{x}, y ] = \mathrm{i} z, \\ {}[ \hat{l}_{y}, y ] = 0, & [ \hat{l}_{y}, z ] = \mathrm{i} x, \\ {}[ \hat{l}_{z}, z ] = 0, & [ \hat{l}_{z}, x ] = \mathrm{i} y, \end{array} \quad [ \hat{l}_{x}, z ] = - \mathrm{i} y, \right\}}\tag{26.3}\label{eq:26.3}\end{equation*}
+
+例如
+\begin{equation*}\archiveformula{\hat{l}_{x} y - y \hat{l}_{x} = (1 / \hbar) (y \hat{p}_{z} - z \hat{p}_{y}) y - y (y \hat{p}_{z} - z \hat{p}_{y}) (1 / \hbar) =}\end{equation*}
+% Source PDF p. 91
+\begin{equation*}\archiveformula{= - (z / \hbar) [ \hat{p}_{y}, y ] = \mathrm{i} z.}\end{equation*}
+
+\eqref{eq:26.3}诸式可以并写成下列张量形式
+\begin{equation*}\archiveformula{\left[ \hat{l}_{i}, x_{k} \right] = \mathrm{i} e_{i k l} x_{l},}\tag{26.4}\label{eq:26.4}\end{equation*}
+其中的 \(e_{ikl}\) 是一个三秩反对称单位张量\footnote{三秩反对称单位张量 \(e_{ikl}\) （也称为单位轴张量）的定义为分量 \(e_{123} = 1\) 且对三个下标全部反对称的一个张量。它的27个分量中，显然只有6个分量不等于零，这6个分量的下标 \(i, k, l\) 等于1,2,3的某种置换。如果可以从1,2,3出发对调偶数次以后得到置换 \(i, k, l\) ，则该分量等于+1，如果这种对调次数为奇数，则该分量等于-1，显然有}，而 \(l\) 是一个叠标，它在同一项中出现两次，即表示对该下标求和.
+
+同样,容易证明,角动量算符和动量算符之间也满足完全类似的对易关系式:
+\begin{equation*}\archiveformula{[ \hat{l}_{i}, \hat{p}_{k} ] = \mathbf{i} e_{i k l} \hat{p}_{l}.}\tag{26.5}\label{eq:26.5}\end{equation*}
+
+利用这些公式,容易求出 \(\hat{l}_{x},\hat{l}_{y},\hat{l}_{z}\) 算符间的对易关系.例如
+\begin{equation*}\archiveformula{\begin{array}{r l} \hbar (\hat{l}_{x} \hat{l}_{y} - \hat{l}_{y} \hat{l}_{z}) & = \hat{l}_{x} (z \hat{p}_{x} - x \hat{p}_{z}) - (z \hat{p}_{x} - x \hat{p}_{z}) \hat{l}_{x} = \\ & = (\hat{l}_{x} z - z \hat{l}_{x}) \hat{p}_{x} - x (\hat{l}_{x} \hat{p}_{z} - \hat{p}_{z} \hat{l}_{x}) = \\ & = - \mathrm{i} y \hat{p}_{x} + \mathrm{i} x \hat{p}_{y} = \mathrm{i} \hbar \hat{l}_{z}. \end{array}}\end{equation*}
+由此有
+\begin{equation*}\archiveformula{[ \hat{l}_{y}, \hat{l}_{z} ] = \mathrm{i} \hat{l}_{x}, [ \hat{l}_{z}, \hat{l}_{x} ] = \mathrm{i} \hat{l}_{y}, [ \hat{l}_{x}, \hat{l}_{y} ] = \mathrm{i} \hat{l}_{z}.}\tag{26.6}\label{eq:26.6}\end{equation*}
+或
+\begin{equation*}\archiveformula{[ \hat{l}_{i}, \hat{l}_{k} ] = \mathrm{i} e_{i k l} \hat{l}_{l}.}\tag{26.7}\label{eq:26.7}\end{equation*}
+
+系统的总角动量算符 \(\hat{L}_x, \hat{L}_y, \hat{L}_z\) 之间也满足同样的关系式. 这是因为不同粒子的角动量算符是彼此对易的, 例如
+\begin{equation*}\archiveformula{\sum_{a} \hat{l}_{a y} \sum_{a} \hat{l}_{a z} - \sum_{a} \hat{l}_{a z} \sum_{a} \hat{l}_{a y} = \sum_{a} (\hat{l}_{a y} \hat{l}_{a z} - \hat{l}_{a z} \hat{l}_{a y}) = i \sum_{a} \hat{l}_{a x}.}\end{equation*}
+故
+\begin{equation*}\archiveformula{\left[ \hat{L}_{y}, \hat{L}_{z} \right] = \mathrm{i} \hat{L}_{x}, \quad \left[ \hat{L}_{z}, \hat{L}_{x} \right] = \mathrm{i} \hat{L}_{y}, \quad \left[ \hat{L}_{x}, \hat{L}_{y} \right] = \mathrm{i} \hat{L}_{z}.}\tag{26.8}\label{eq:26.8}\end{equation*}
+
+\eqref{eq:26.8}式表明角动量的三个分量不能同时具有定值(除非这三个分量同时等于零,见后).从这一点来讲,角动量和动量具有基本的区别,动量的三个分量是可以同时具有定值的.
+
+从 \(\hat{L}_x, \hat{L}_y, \hat{L}_z\) 等算符出发，我们可以组成角动量矢量的模量平方算符，并用 \(\hat{L}^2\)
+
+\archivenote{\(e_{ikl}e_{ikm} = 2\delta_{lm},\allowbreak e_{ikl}e_{ikl} = 6\)}
+
+\archivenote{\(C_i = e_{ikl}A_kB_l.\)}
+
+\archivenote{两个矢量 A, B 的矢积 \(A \times B = C\) 的分量可以通过 \(e_{ikl}\) 张量表为}
+
+% Source PDF p. 92
+表示之：
+\begin{equation*}\archiveformula{\hat{\boldsymbol{L}}^{2} = \hat{\boldsymbol{L}}_{x}^{2} + \hat{\boldsymbol{L}}_{y}^{2} + \hat{\boldsymbol{L}}_{z}^{2}.}\tag{26.9}\label{eq:26.9}\end{equation*}
+
+这个算符和 \(\hat{L}_x, \hat{L}_y, \hat{L}_z\) 等算符分别对易：
+\begin{equation*}\archiveformula{[ \hat{L}^{2}, \hat{L}_{x} ] = 0, [ \hat{L}^{2}, \hat{L}_{y} ] = 0, [ \hat{L}^{2}, \hat{L}_{z} ] = 0.}\tag{26.10}\label{eq:26.10}\end{equation*}
+
+例如,应用\eqref{eq:26.8}式,我们有
+\begin{equation*}\archiveformula{\begin{array}{r l} \left[ \hat{L}_{x}^{2}, \hat{L}_{z} \right] & = \hat{L}_{x} \left[ \hat{L}_{x}, \hat{L}_{z} \right] + \left[ \hat{L}_{x}, \hat{L}_{z} \right] \hat{L}_{x} = \\ & = - \mathrm{i} \left(\hat{L}_{x} \hat{L}_{y} + \hat{L}_{y} \hat{L}_{x}\right), \\ \left[ \hat{L}_{y}^{2}, \hat{L}_{z} \right] & = \mathrm{i} \left(\hat{L}_{x} \hat{L}_{y} + \hat{L}_{y} \hat{L}_{x}\right), \\ \left[ \hat{L}_{z}^{2}, \hat{L}_{z} \right] & = 0. \end{array}}\end{equation*}
+
+以上三式相加, 可得 \([\hat{L}^2, \hat{L}_z] = 0\). 从物理上来讲, \eqref{eq:26.10} 式表明了角动量的平方 (即其绝对值) 可以和它的一个分量同时具有定值.
+
+为方便计,通常用下列复组合量代替 \(\hat{L}_{x}\) 和 \(\hat{L}_{y}\) 算符:
+\begin{equation*}\archiveformula{\hat{L}_{+} = \hat{L}_{x} + \mathrm{i} \hat{L}_{y}, \quad \hat{L}_{-} = \hat{L}_{x} - \mathrm{i} \hat{L}_{y}.}\tag{26.11}\label{eq:26.11}\end{equation*}
+
+应用\eqref{eq:26.8}式进行直接计算后,很易证明下列对易关系:
+\begin{equation*}\archiveformula{[ \hat{L}_{+}, \hat{L}_{-} ] = 2 \hat{L}_{z}, [ \hat{L}_{z}, \hat{L}_{+} ] = \hat{L}_{+}, [ \hat{L}_{z}, \hat{L}_{-} ] = - \hat{L}_{-}}\tag{26.12}\label{eq:26.12}\end{equation*}
+
+不难验证
+\begin{equation*}\archiveformula{\hat{L}^{2} = \hat{L}_{+} \hat{L}_{-} + \hat{L}_{z}^{2} - \hat{L}_{z} = \hat{L}_{-} \hat{L}_{+} + \hat{L}_{z}^{2} + \hat{L}_{z}.}\tag{26.13}\label{eq:26.13}\end{equation*}
+
+最后,我们来写出常用的单粒子角动量算符在球坐标中的表达式.按照通常方式引进球坐标
+\begin{equation*}\archiveformula{x = r \sin \theta \cos \varphi , \quad y = r \sin \theta \sin \varphi , \quad z = r \cos \theta ,}\end{equation*}
+
+经过简单计算后,可得下列表式:
+\begin{equation*}\archiveformula{\hat{l}_{z} = - \mathrm{i} \frac{\partial}{\partial \varphi},}\tag{26.14}\label{eq:26.14}\end{equation*}
+\begin{equation*}\archiveformula{\hat{l}_{\pm} = \mathrm{e}^{\pm \mathrm{i} \varphi} \left(\pm \frac{\partial}{\partial \theta} + \mathrm{icot} \theta \frac{\partial}{\partial \varphi}\right).}\tag{26.15}\label{eq:26.15}\end{equation*}
+
+代入\eqref{eq:26.13}式中,得下列形式的单粒子角动量平方算符:
+\begin{equation*}\archiveformula{\hat{\boldsymbol{l}}^{2} = - \left[ \frac{1}{\sin^{2} \theta} \frac{\partial^{2}}{\partial \varphi^{2}} + \frac{1}{\sin \theta} \frac{\partial}{\partial \theta} (\sin \theta \frac{\partial}{\partial \theta}) \right].}\tag{26.16}\label{eq:26.16}\end{equation*}
+
+要注意的是,上式除了一个相乘因子外就是拉普拉斯算符的角部.

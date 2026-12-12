@@ -1,0 +1,60 @@
+## 题面
+
+> [中文第 5 卷 · §39 · 第 4 题 · 原书 PDF 第 117 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s39-problems.tex) / [英文第 5 卷 · §39 · 第 4 题 · 原书 PDF 第 135 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s39-problems.tex)
+
+求一个分子在单位时间内与其余分子发生碰撞的平均次数。把分子视为半径为 $r$ 的刚球。
+
+## 解答
+
+### 解题思路
+
+把两个刚球的接触条件化为相对运动中的碰撞截面。再用截面乘以平均相对速率与分子数密度，就可得到一个指定分子的平均碰撞频率。
+
+### 刚球的碰撞截面
+
+设气体稀薄并处于热平衡，使两次碰撞之间可以按自由飞行处理，碰撞前两分子的速度可视为独立。两球接触时球心相距 $2r$，因此在相对运动中，碰撞参数小于 $2r$ 的轨迹都会导致碰撞。有效截面为
+
+$$
+\sigma=\pi(2r)^2=4\pi r^2.
+$$
+
+设两分子的相对速率为 $g=|\mathbf v_1-\mathbf v_2|$。在时间 $\mathrm dt$ 内，相对轨迹对应的碰撞圆柱体积为 $\sigma g\,\mathrm dt$。在宏观气体中，其余分子的数密度取 $N/V$，所以指定分子的平均碰撞频率为
+
+$$
+\nu=\frac NV\,\sigma\langle g\rangle.
+$$
+
+### 平均相对速率与碰撞频率
+
+设分子质量为 $m$，温度 $T$ 取能量单位。两个独立的麦克斯韦速度在每一方向上的分量方差均为 $T/m$，因此相对速度的每个分量的方差为 $2T/m$。相对速度有一个以 $\mu=m/2$ 为质量参数的麦克斯韦分布。写 $a=\mu/(2T)$，对其速率分布求平均，
+
+$$
+\langle g\rangle
+=4\pi\left(\frac{\mu}{2\pi T}\right)^{3/2}
+\int_0^\infty g^3e^{-ag^2}\,\mathrm dg
+=\sqrt{\frac{8T}{\pi\mu}}
+=4\sqrt{\frac{T}{\pi m}},
+$$
+
+其中径向积分等于 $1/(2a^2)$。代入截面，并在稀薄极限下使用 $P=(N/V)T$，得
+
+$$
+\boxed{
+\nu=16r^2\frac NV\sqrt{\frac{\pi T}{m}}
+=16r^2P\sqrt{\frac{\pi}{mT}}.
+}
+$$
+
+这里统计的是指定分子参加碰撞的频率，每次碰撞都计一次。若统计整个气体的碰撞次数，同一碰撞涉及两个分子，故总频率为 $N\nu/2$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The cross-section for collisions between molecules is then $\sigma = \pi(2r)^{2} = 4\pi r^{2}$ (since a collision occurs whenever two molecules pass at a distance less than 2r). Substitution in (39.5) gives
+
+$$
+v = 1 6 r ^ {2} \sqrt {\frac {\pi T}{m}} \frac {N}{V} = 1 6 r ^ {2} \sqrt {\frac {\pi}{m T}} P.
+$$
+
+---

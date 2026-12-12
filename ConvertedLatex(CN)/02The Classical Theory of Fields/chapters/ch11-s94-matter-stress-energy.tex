@@ -1,0 +1,84 @@
+\setcounter{section}{93}\section{能量动量张量}\label{sec:94}
+
+% Source PDF p. 314
+在 \hyperref[sec:32]{\S~32} 中, 我们已经求出一个普遍法则来计算任何物理体系的能量动量张量, 这个物理体系的作用量为四维空间内的积分 \eqref{eq:32.1} 所决定. 在曲线坐
+
+\archivenote{① 但是，必须着重指出，我们说过的一切，并不影响从最小作用量原理求场方程的过程（\hyperref[sec:95]{\S~95}）。这些方程可以从下面的要求来得到，即作用量必须是一个极值（就是它的一阶变分为零），而不一定是极小值。因此，在求场方程时，我们能够使 \(g_{ik}\) 全部分量的变分都是独立的。}
+
+% Source PDF p. 315
+标中，这个积分应当写成：
+\begin{equation*}\archiveformula{S = \frac{1}{c} \int A \sqrt{- g} \mathrm{d} \Omega}\tag{94.1}\label{eq:94.1}\end{equation*}
+
+（在伽利略坐标中 \(g = -1\) ，则 \(S\) 回到 \(\frac{1}{c}\int \Lambda \mathrm{d}V\mathrm{d}t)\).积分应该在整个三维空间和在两个给定时刻内进行，就是说积分应该在两个超曲面之间的四维空间的无限区域内进行.
+
+如在 \hyperref[sec:32]{\S~32} 中已经指出的，从公式 \eqref{eq:32.5} 计算出来的能量动量张量一般来说不是对称的，而它应该是对称的。为了使之对称化，必须将有 \(\frac{\partial}{\partial x^l}\psi_{ikl}\) 形式的适当项加到表达式 \eqref{eq:32.5} 上，并且 \(\psi_{ikl} = -\psi_{ilk}\) 。
+
+现在我们要提出另一个计算能量动量张量的方法，这个新方法有个优点，就是它立即导出对称的表达式.
+
+在\eqref{eq:94.1}中，我们进行了从坐标 \(x^i\) 到坐标 \(x^{\prime i} = x^{i} + \xi^{i}\) 的变换，此处 \(\xi^i\) 是一些小量。在这个变换下， \(g^{ik}\) 是按照下面的公式变换的：
+\begin{equation*}\archiveformula{\begin{array}{r l} & g^{\prime i k} (x^{l}) = g^{l m} (x^{l}) \frac{\partial x^{\prime i}}{\partial x^{l}} \frac{\partial x^{\prime k}}{\partial x^{m}} = g^{l m} \left(\delta_{l}^{i} + \frac{\partial \xi^{i}}{\partial x^{l}}\right) \left(\delta_{m}^{k} + \frac{\partial \xi^{k}}{\partial x^{m}}\right) \approx \\ & \qquad \approx g^{i k} (x^{l}) + g^{i m} \frac{\partial \xi^{k}}{\partial x^{m}} + g^{k l} \frac{\partial \xi^{i}}{\partial x^{l}}. \end{array}}\end{equation*}
+
+张量 \(g^{\prime ik}\) 在这里是 \(x^{l}\) 的函数，而张量 \(g^{ik}\) 则是原来坐标 \(x^{l}\) 的函数。为了将所有的项化为同样一些变量的函数，我们将 \(g^{\prime ik}(x^{l} + \xi^{l})\) 展开为 \(\xi^{l}\) 的幂级数。此外，略去 \(\xi^{l}\) 的高次项，在所有含 \(\xi^{l}\) 的项中用 \(g^{ik}\) 代替 \(g^{\prime ik}\) 。于是，我们求得
+\begin{equation*}\archiveformula{g^{\prime i k} (x^{l}) = g^{i k} (x^{l}) - \xi^{l} \frac{\partial g^{i k}}{\partial x^{l}} + g^{i l} \frac{\partial \xi^{k}}{\partial x^{l}} + g^{k l} \frac{\partial \xi^{i}}{\partial x^{l}}.}\end{equation*}
+
+直接演算不难验证，右边的后三项可以写为 \(\xi^i\) 的逆变导数之和 \(\xi^{i;k} + \xi^{k;i}\). 因此，我们最后得到 \(g^{ik}\) 的变换式如下：
+\begin{equation*}\archiveformula{g^{\prime i k} = g^{i k} + \delta g^{i k}, \quad \delta g^{i k} = \xi^{i; k} + \xi^{k; i}.}\tag{94.2}\label{eq:94.2}\end{equation*}
+
+对于协变分量我们有：
+\begin{equation*}\archiveformula{g_{i k}^{\prime} = g_{i k} + \delta g_{i k}, \quad \delta g_{i k} = - \xi_{i; k} - \xi_{k; i}}\tag{94.3}\label{eq:94.3}\end{equation*}
+
+（由此可知，条件 \(g_{il}^{\prime}g^{\prime kl} = \delta_{i}^{k}\) 在一阶小量的精度上是得到满足的）\footnote{我们指出，方程}.
+
+\begin{equation*}\archiveformula{\xi^{i; k} + \xi^{k; i} = 0}\end{equation*}
+
+\archivenote{确定了那些不改变度规的无穷小坐标变换. 在文献中它们经常被称做基灵方程.}
+
+% Source PDF p. 316
+既然作用量 S 是一个标量，那么，在坐标变换时它不改变。另一方面，作用量在坐标变换时的变化 \(\delta S\) 可以写成下面的形式。和在 \hyperref[sec:32]{\S~32} 中一样，设 q 为决定一个物理体系的量，该物理体系的作用量为 S。在坐标变换下，这些量 q 改变 \(\delta q\) 。但是，在计算 \(\delta S\) 时，我们不必写出与 q 的变化有关的项。根据这个物理体系的“运动方程”，所有这些项全相等并互相抵消，这是因为运动方程正是根据 S 对 q 的变分等于零得到的。因此，只须写出与 \(g_{ik}\) 的变化相关联的项就足够了。利用高斯定理，并且在积分限上令 \(\delta g^{ik} = 0\) ，我们便求得下面形式的 \(\delta S^{①}\) ：
+\begin{equation*}\archiveformula{\begin{array}{l} \delta S = \frac{1}{c} \int \left\{\frac{\partial \sqrt{- g} \Lambda}{\partial g^{i k}} \delta g^{i k} + \frac{\partial \sqrt{- g} \Lambda}{\partial \frac{\partial g^{i k}}{\partial x^{l}}} \delta \frac{\partial g^{i k}}{\partial x^{l}} \right\} d \Omega = \\ = \frac{1}{c} \int \left\{\frac{\partial \sqrt{- g} \Lambda}{\partial g^{i k}} - \frac{\partial}{\partial x^{l}} \frac{\partial \sqrt{- g} \Lambda}{\partial \frac{\partial g^{i k}}{\partial x^{l}}} \right\} \delta g^{i k} d \Omega . \end{array}}\end{equation*}
+
+现在，我们引入下面的符号：
+\begin{equation*}\archiveformula{\frac{1}{2} \sqrt{- g} T_{i k} = \frac{\partial \sqrt{- g} \Lambda}{\partial g^{i k}} - \frac{\partial}{\partial x^{l}} \frac{\partial \sqrt{- g} \Lambda}{\partial \frac{\partial g^{i k}}{\partial x^{l}}};}\tag{94.4}\label{eq:94.4}\end{equation*}
+
+这时， \(\delta S\) 将取如下的形式\footnote{要注意，在我们所考虑的情形中，十个量 \(\delta g_{ik}\) 并不是独立的，因为它们是坐标变换的结果，而坐标只有四个。因此从 \(\delta S = 0\) ，不能推断 \(T_{ik} = 0!\)}：
+\begin{equation*}\archiveformula{\delta S = \frac{1}{2 c} \int T_{i k} \delta g^{i k} \sqrt{- g} \mathrm{d} \Omega = - \frac{1}{2 c} \int T^{i k} \delta g_{i k} \sqrt{- g} \mathrm{d} \Omega}\tag{94.5}\label{eq:94.5}\end{equation*}
+
+(注意 \(g^{ik}\delta g_{lk} = -g_{lk}\delta g^{ik}\) ，因此 \(T^{ik}\delta g_{ik} = -T_{ik}\delta g^{ik}\) ). 将 \(\delta g^{ik}\) 的表达式 \eqref{eq:94.2} 代入，利用张量 \(T_{ik}\) 的对称性，则我们有
+\begin{equation*}\archiveformula{\delta S = \frac{1}{2 c} \int T_{i k} (\xi^{i; k} + \xi^{k; i}) \sqrt{- g} \mathrm{d} \Omega = \frac{1}{c} \int T_{i k} \xi^{i; k} \sqrt{- g} \mathrm{d} \Omega .}\end{equation*}
+
+再将此式作如下变换：
+\begin{equation*}\archiveformula{\delta S = \frac{1}{c} \int(T_{i}^{k} \xi^{i})_{; k} \sqrt{- g} \mathrm{d} \Omega - \int \frac{1}{c} T_{i; k}^{k} \xi^{i} \sqrt{- g} \mathrm{d} \Omega .}\tag{94.6}\label{eq:94.6}\end{equation*}
+
+① 必须着重指出，我们在此所介绍的对称张量 \(g^{ik}\) 的分量的导数的表示法，在某种意义上有符号的特性。就是说，导数 \(\partial F / \partial g^{ik}\) （ \(F\) 是 \(g^{ik}\) 的某一个函数）实质上只有在 \(dF = (\partial F / \partial g^{ik})\mathrm{d}g^{ik}\) 式中才有意义。但是在求和式 \((\partial F / \partial g^{ik})\mathrm{d}g^{ik}\) 中，微分 \(\mathrm{d}g^{ik}\) 的 \(i \neq k\) 的项出现两次。因此，对于 \(i \neq k\) 的任一确定的分量 \(g^{ik}\) ，在求 \(F\) 的具体表达式对它的微分时，所得到的量应该两倍于用 \(\partial F / \partial g^{ik}\) 所表示的量。当我们遇到有对 \(g^{ik}\) 求导的公式，且指标 \(i, k\) 有一定的值时，必须注意到这个注释。
+
+% Source PDF p. 317
+利用\eqref{eq:86.9}，第一个积分可以写成
+\begin{equation*}\archiveformula{\frac{1}{c} \int \frac{\partial}{\partial x^{k}} (\sqrt{- g} T_{i}^{k} \xi^{i}) \mathrm{d} \Omega ,}\end{equation*}
+
+并可变换为在一个超曲面上的积分. 既然在积分的两个限上, \(\xi^i\) 为零, 那么, 这个积分就应当为 0. 因此, 令 \(\delta S\) 等于零, 我们就有
+\begin{equation*}\archiveformula{\delta S = - \frac{1}{c} \int T_{i; k}^{k} \xi^{i} \sqrt{- g} \mathrm{d} \Omega = 0.}\end{equation*}
+
+根据 \(\xi^i\) 的任意性，可以得出结论：
+\begin{equation*}\archiveformula{T_{i; k}^{k} = 0.}\tag{94.7}\label{eq:94.7}\end{equation*}
+
+将此式与在伽俐略坐标系中的有效的方程\eqref{eq:32.4} \(\partial T_{ik} / \partial x^k = 0\) 相比较，我们看出，用\eqref{eq:94.4}式定义的张量 \(T_{ik}\) 应当与能量动量张量是一个东西——至少也是准确到一个常数因子。不难验证这个因子等于1，例如，按照公式\eqref{eq:94.4}对电磁场情形
+\begin{equation*}\archiveformula{\Lambda = - \frac{1}{16 \pi} F_{i k} F^{i k} = - \frac{1}{16 \pi} F_{i k} F_{l m} g^{i l} g^{k m}}\end{equation*}
+
+进行计算.
+
+因此，根据\eqref{eq:94.4}式，将函数 \(\Lambda\) 对度规张量的分量（和它们的导数）微分，我们就能够计算出能量动量张量。这时，获得的张量 \(T_{ik}\) 显然是对称的。用公式\eqref{eq:94.4}计算能量动量张量，不仅在引力场存在时是便利的，而且在引力场不存在时也是如此。对于后一种情形，度规张量没有独立的意义，形式地过渡到曲线坐标是作为计算 \(T_{ik}\) 的一个中间步骤来进行的。
+
+电磁场的能量动量张量的表达式\eqref{eq:33.1}在曲线坐标中应当写成下面的形式：
+\begin{equation*}\archiveformula{T_{i k} = \frac{1}{4 \pi} \left(- F_{i l} F_{k}^{l} + \frac{1}{4} F_{l m} F^{l m} g_{i k}\right).}\tag{94.8}\label{eq:94.8}\end{equation*}
+
+对于宏观物体，能量动量张量等于（对比\eqref{eq:35.2}）：
+\begin{equation*}\archiveformula{T_{i k} = (p + \varepsilon) u_{i} u_{k} - p g_{i k}.}\tag{94.9}\label{eq:94.9}\end{equation*}
+
+我们指出， \(T_{00}\) 这个量永为正\footnote{事实上，我们有 \(T_{00} = \varepsilon u_0^2 + p(u_0^2 - g_{00})\) 。第一项永为正。在第二项中，我们写出} ：
+\begin{equation*}\archiveformula{T_{00} \geqslant 0}\tag{94.10}\label{eq:94.10}\end{equation*}
+
+(混合分量 \(T_{0}^{0}\) 一般说来没有确定的正负号).
+
+\archivenote{\(u_0 = g_{00}u^0 +g_{0\alpha}u^\alpha = \frac{g_{00}\mathrm{d}x^0 + g_{0\alpha}\mathrm{d}x^\alpha}{\mathrm{d}s},\)}
+
+\archivenote{经过简单变换以后，得到 \(g_{00}p(\mathrm{d}l / \mathrm{d}s)^2\) 的 \(\mathrm{d}l\) 是空间距离元\eqref{eq:84.6}；由此可以清楚地看出 \(T_{00}\) 的第二项也为正.对于张量\eqref{eq:94.8}也可以同样确认.}

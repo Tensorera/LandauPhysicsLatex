@@ -1,0 +1,103 @@
+## 题面
+
+> [中文第 3 卷 · §127 · 第 2 题 · 原书 PDF 第 491 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch17-ex-s127-problems.tex) / [英文第 3 卷 · §127 · 第 2 题 · 原书 PDF 第 539 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch17-ex-s127-problems.tex)
+
+在经典散射角 $\theta(\rho)$ 的一个极值附近，求准经典散射的角分布。这里 $\rho=l/k$ 为碰撞参量，$l$ 为分波指标，$k$ 为入射波数。
+
+## 解答
+
+### 解题思路
+
+极值附近，同一散射角对应的两个经典碰撞参量会合并，散射振幅中相应的两个驻相点也随之合并。此时相位的二次项消失，保留三次项就能用一个艾里函数同时描述极值两侧的角分布。
+
+### 从偏转函数得到三次相位
+
+设极值出现在 $l=l_0$，$\theta_0=\theta(l_0)$，并考虑 $l_0\gg1$、$0<\theta_0<\pi$ 的非退化极值。选取满足 $\theta(l)=2\,\mathrm d\delta_l/\mathrm dl$ 的相位分支，记
+
+$$
+x=l-l_0,\qquad \theta'=\theta-\theta_0,\qquad
+\alpha=\frac12\left.\frac{\mathrm d^2\theta}{\mathrm dl^2}\right|_{l_0}.
+$$
+
+则 $\theta(l)\simeq\theta_0+\alpha x^2$，其中极大值对应 $\alpha<0$，极小值对应 $\alpha>0$。对偏转函数积分，得到
+
+$$
+2\delta_l\simeq 2\delta_{l_0}+\theta_0 x+\frac{\alpha x^3}{3}.
+$$
+
+分波振幅为
+
+$$
+f(\theta)=\frac{1}{2ik}\sum_l(2l+1)(e^{2i\delta_l}-1)P_l(\cos\theta).
+$$
+
+使用大 $l$ 的渐近式
+
+$$
+P_l(\cos\theta)\simeq
+\sqrt{\frac{2}{\pi(l+1/2)\sin\theta}}\,
+\cos\big[(l+1/2)\theta-\pi/4\big].
+$$
+
+余弦中的一个指数与 $e^{2i\delta_l}$ 相乘，给出可在 $l_0$ 附近驻相的相位 $2\delta_l-(l+1/2)\theta$。略去与 $x$ 无关的相位，缓变因子取在 $l_0,\theta_0$，于是该极值产生的振幅满足
+
+$$
+|f_{\mathrm{ext}}(\theta)|\simeq
+\frac1k\sqrt{\frac{l_0}{2\pi\sin\theta_0}}
+\left|\int_{-\infty}^{\infty}
+\exp\!\left[i\left(\frac{\alpha x^3}{3}-\theta'x\right)\right]\mathrm dx\right|.
+$$
+
+这一近似要求 $|x|\sim|\alpha|^{-1/3}$ 的区域包含许多分波，并且在这个区域内，沿 $l$ 变化的振幅因子和相位的高阶项可以忽略。$\theta_0$ 也须离 $0$ 和 $\pi$ 足够远，以便使用上述勒让德多项式渐近式。
+
+### 化成艾里函数并判定极值两侧
+
+令 $t=\operatorname{sgn}(\alpha)|\alpha|^{1/3}x$，并定义艾里函数的自变量
+
+$$
+\zeta=-\frac{\operatorname{sgn}(\alpha)\theta'}{|\alpha|^{1/3}}.
+$$
+
+由振荡积分 $\int_{-\infty}^{\infty}e^{i(t^3/3+\zeta t)}\,\mathrm dt=2\pi\operatorname{Ai}(\zeta)$，可将上一式中的积分写为 $2\pi|\alpha|^{-1/3}\operatorname{Ai}(\zeta)$。再用轴对称立体角元 $\mathrm d\Omega=2\pi\sin\theta\,\mathrm d\theta$，在缓变因子中取 $\theta\simeq\theta_0$，得到极值附近的角分布
+
+$$
+\boxed{\displaystyle
+\frac{\mathrm d\sigma_{\mathrm{ext}}}{\mathrm d\theta}
+\simeq\frac{4\pi^2 l_0}{k^2|\alpha|^{2/3}}\,
+\operatorname{Ai}^2\!\left(
+-\frac{\operatorname{sgn}(\alpha)(\theta-\theta_0)}{|\alpha|^{1/3}}
+\right).
+}
+$$
+
+若用记号 $\Phi(\zeta)=\sqrt{\pi}\operatorname{Ai}(\zeta)$，则前因子写为 $4\pi l_0/(k^2|\alpha|^{2/3})$，乘以 $\Phi^2(\zeta)$。
+
+经典允许侧由驻相条件 $\alpha x^2=\theta'$ 确定，因而极大值的允许侧是 $\theta'<0$，极小值的允许侧是 $\theta'>0$。这一侧 $\zeta<0$，角分布振荡，振荡包络随离开极值而衰减。另一侧 $\zeta>0$，截面逐渐指数衰减。中文原解把后者误称为经典允许区。靠近极值的主峰出现在 $\zeta\simeq-1.019$，也就是 $\operatorname{sgn}(\alpha)\theta'/|\alpha|^{1/3}\simeq1.02$，此处 $\Phi^2\simeq0.90$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The presence of an extremum of $\theta(l)$ for some $l = l_{0}$ implies, according to (127.3), that the phase $\delta_l$ near this point has the form
+
+$$
+2 \delta_ {l} \approx 2 \delta_ {l _ {*}} + \theta_ {0} l ^ {\prime} + \frac {1}{3} \alpha l ^ {3},
+$$
+
+where $\theta_0 = \theta(l_0), l' = l = l_0$ ; here we again take the particular case of the lower sign in (127.3). The constant $\alpha$ is negative and positive respectively for a maximum or minimum of the function $\theta(l)$ . For the scattering amplitude we have instead of (127.6)
+
+$$
+| f (\theta) | = \frac {1}{k} \left(\frac {I _ {0}}{2 \pi \sin \theta_ {0}}\right) ^ {1 / 2} \int_ {- \infty} ^ {\infty} \exp \left\{i (- l ^ {*} \theta^ {\prime} + \frac {1}{2} x l ^ {* 3}) \right\} d l ^ {\prime}.
+$$
+
+where $\theta' = \theta - \theta_0$ . Expressing the integral in terms of the Airy function by means of (b.3), we finally have for the scattering cross-section†
+
+$$
+\mathrm{d} \sigma = \frac {4 \pi l _ {0}}{\alpha^ {2 / 3} k ^ {2}} \Phi^ {2} \left(- \frac {\theta^ {\prime}}{x ^ {1 / 3}}\right) \mathrm{d} \theta^ {\prime}
+$$
+
+The differential cross-section $d\sigma/d\theta'$ decreases with increasing distance into the classically inaccessible region of scattering ( $\theta' > 0$ for $\alpha < 0$ , or $\theta' < 0$ for $\alpha > 0$ ); on the other side of the point $\theta' > 0$ , it oscillates between zero and a gradually decreasing amplitude. Its maximum value occurs for $\theta'\alpha^{-113} = 1.02$ , where $\Phi^{2} = 0.90$ .
+
+[Source: Quantum Mechanics, §127, Problem 2, English PDF pp. 539–540.]
+
+---

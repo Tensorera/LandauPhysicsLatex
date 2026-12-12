@@ -1,0 +1,42 @@
+\archiveproblems{习题}
+
+% Source PDF p. 252
+1. 试求氦原子和类氦离子(具有两个电子以及电荷为 Z 的原子核)基态能量的近似值, 把电子间的相互作用当作微扰.
+
+\noindent \textbf{解:} 基态离子中的两个电子都处于 s 态. 未受微扰能量值等于类氢离子基态能量的两倍(因为有两个电子):
+\begin{equation*}\archiveformula{E^{(0)} = 2 (- Z^{2} / 2) = - Z^{2},}\end{equation*}
+
+电子的相互作用能量对下列波函数(两个 l=0 的氢原子波函数的乘积)求平均:
+\begin{equation*}\archiveformula{\psi = \psi_{1} (r_{1}) \psi_{2} (r_{2}) = \frac{Z^{3}}{\pi} \mathrm{e}^{- Z (r_{1} + r_{2})},}\tag{1}\end{equation*}
+即得一级近似的修正值. 积分式
+\begin{equation*}\archiveformula{E^{(1)} = \iint \psi^{2} \frac{1}{r_{12}} \mathrm{d} V_{1} \mathrm{d} V_{2}}\end{equation*}
+
+可按下式简单地算出：
+\begin{equation*}\archiveformula{E^{(1)} = 2 \int_{0}^{\infty} \mathrm{d} V_{2} \rho_{2} \frac{1}{r_{2}} \int_{0}^{r_{2}} \rho_{1} \mathrm{d} V_{1}, \quad \mathrm{d} V_{1} = 4 \pi r_{1}^{2} \mathrm{d} r_{1},}\end{equation*}
+
+\archivenote{① D. R. Hartree, 1928.}
+
+% Source PDF p. 253
+\begin{equation*}\archiveformula{\mathrm{d} V_{2} = 4 \pi r_{2}^{2} \mathrm{d} r_{2},}\end{equation*}
+
+此式是电荷分布 \(\rho_{2} = |\psi_{2}|^{2}\) 在球对称分布的 \(\rho_{1} = |\psi_{1}|^{2}\) 场中的能量； \(\mathrm{d}V_{2}\) 的被积函数是电荷 \(\rho_{2}(r_{2})\) 在 \(r_{1} < r_{2}\) 的球形场中的能量，积分式前的因子2考虑了 \(r_{1} > r_{2}\) 位形的贡献。由上式得 \(E^{(1)} = 5Z / 8\) ，最后有
+\begin{equation*}\archiveformula{E = E^{(0)} + E^{(1)} = - Z^{2} + \frac{5}{8} Z.}\end{equation*}
+
+对氦原子 \((Z=2)\) ，上式给出-E=11/4=2.75；氦原子基态能量的实际值为-E=2.90 原子单位=78.9 eV.
+
+2. 用变分法求解上题, 把波函数近似地表成两个带有有效核电荷的氢原子波函数的乘积.
+
+\noindent \textbf{解:}我们来计算下列积分式:
+\begin{equation*}\archiveformula{\iint \psi \hat{H} \psi \mathrm{d} V_{1} \mathrm{d} V_{2}, \quad \hat{H} = - \frac{1}{2} (\nabla_{1}^{2} + \nabla_{2}^{2}) - \frac{Z}{r_{1}} - \frac{Z}{r_{2}} + \frac{1}{r_{12}},}\end{equation*}
+其中的 \(\psi\) 取上题(1)式的形状，并把(1)式中的 \(Z\) 改成有效电荷 \(Z_{\mathrm{eff}} \cdot \psi^2 / r_{12}\) 的积分可按例题1的方法算出；由于薛定谔方程
+\begin{equation*}\archiveformula{\left(- \frac{1}{2} \nabla_{1}^{2} - \frac{Z_{\text{ eff }}}{r_{1}}\right) \psi_{1} = - \frac{1}{2} Z_{\text{ eff }}^{2} \psi_{1},}\end{equation*}
+
+\(\psi \nabla_{1}^{2}\psi\) 的积分就可化成 \(\psi^{2}/r_{1}\) 的积分. 结果得
+\begin{equation*}\archiveformula{\iint \psi \hat{H} \psi \mathrm{d} V_{1} \mathrm{d} V_{2} = Z_{\mathrm{eff}}^{2} - 2 Z Z_{\mathrm{eff}} + \frac{5}{8} Z_{\mathrm{eff}}}\end{equation*}
+
+作为 \(Z_{\mathrm{eff}}\) 的函数，这个表式当 \(Z_{\mathrm{eff}} = Z - \frac{5}{16}\) 时具有极小值.它所对应的能量值为
+\begin{equation*}\archiveformula{E = - \left(Z - \frac{5}{16}\right)^{2},}\end{equation*}
+
+对氨原子,上式给出 -E=2.85.
+
+要注意的是,具有以上 \(Z_{eff}\) 值的波函数(1),不但对具有(1)式形状的所有函数讲来是最佳的,而且对只依赖于 \(r_{1} + r_{2}\) 的各种函数讲来也是最佳的.

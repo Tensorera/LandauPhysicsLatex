@@ -1,0 +1,75 @@
+## 题面
+
+> [中文第 3 卷 · §118 · 第 2 题 · 原书 PDF 第 458 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch16-ex-s118-problems.tex) / [英文第 3 卷 · §118 · 第 2 题 · 原书 PDF 第 503 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch16-ex-s118-problems.tex)
+
+三个核子处在同一单粒子壳层中，每个核子的角动量为 $j=\tfrac32$，主量子数相同。求这个三核子系统的各种可能态，给出总角动量 $J$ 和总同位旋 $T$。
+
+## 解答
+
+### 解题思路
+
+先按泡利原理选出三个不同的单核子态，并按总投影 $(M_J,T_\zeta)$ 计数。每个 $(J,T)$ 多重态在允许的每一组投影上各贡献一个态，因此可以用相邻投影处的计数之差提取多重态。
+
+### 按总投影计数
+
+每个单核子态由 $(m_j,\tau_\zeta)$ 指定，其中 $m_j=\tfrac32,\tfrac12,-\tfrac12,-\tfrac32$，质子取 $\tau_\zeta=+\tfrac12$，中子取 $\tau_\zeta=-\tfrac12$。共有八个单核子态，从中任选三个不同的态组成一个反对称基态。记具有指定投影的基态数为 $N(M_J,T_\zeta)$。整体翻转角动量投影或同位旋投影都保持计数，所以只需列出两个投影均为正的情形。
+
+当 $T_\zeta=\tfrac32$ 时，三个核子都是质子。从四个不同的 $m_j$ 中选三个，总投影等于未选投影的相反数，因此正的 $M_J$ 只有 $\tfrac32,\tfrac12$，各出现一次。
+
+当 $T_\zeta=\tfrac12$ 时，有两个质子和一个中子。两个质子的不同投影之和为 $-2,-1,0,1,2$，相应的选法数为 $1,1,2,1,1$。再加上中子的四种投影即可计数。例如 $M_J=\tfrac32$ 时，质子对的投影和可为 $0,1,2$，分别允许中子取 $\tfrac32,\tfrac12,-\tfrac12$，所以共有 $2+1+1=4$ 种。完整计数为
+
+| $M_J$ | $N(M_J,\tfrac32)$ | $N(M_J,\tfrac12)$ |
+|:---:|:---:|:---:|
+| $\tfrac72$ | 0 | 1 |
+| $\tfrac52$ | 0 | 2 |
+| $\tfrac32$ | 1 | 4 |
+| $\tfrac12$ | 1 | 5 |
+
+### 提取 $(J,T)$ 多重态
+
+一个 $(J,T)$ 多重态在 $-J\le M_J\le J$ 和 $-T\le T_\zeta\le T$ 的每组允许投影上各贡献一个态。因此，$N(J,T)-N(J+1,T)$ 先选出总角动量恰为 $J$ 的贡献，再沿同位旋方向作差，得到 $(J,T)$ 的重数
+
+$$
+n(J,T)=N(J,T)-N(J+1,T)-N(J,T+1)+N(J+1,T+1).
+$$
+
+例如 $n(\tfrac32,\tfrac12)=4-2-1+0=1$。逐项代入上表，得到以下五个多重态，各出现一次。
+
+$$
+\boxed{
+(J,T)=
+\left(\tfrac72,\tfrac12\right),\
+\left(\tfrac52,\tfrac12\right),\
+\left(\tfrac32,\tfrac32\right),\
+\left(\tfrac32,\tfrac12\right),\
+\left(\tfrac12,\tfrac12\right).
+}
+$$
+
+它们的简并度之和为 $16+12+16+8+4=56$，与 $\binom83=56$ 个反对称基态一致。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. We proceed as in §67 when finding the possible states of a system of equivalent electrons. Each nucleon can be in one of eight states with the following pairs of values of $(m_{f},\tau_{\xi})$ :
+
+$$
+\begin{array}{l} (3 / 2, 1 / 2), (1 / 2, 1 / 2), (- 1 / 2, 1 ^ {\prime} 2), (- 3 2, 1 / 2), \\ (3 / 2, - 1 / 2), (1 / 2, - 1 / 2), (- 1 / 2, - 1 2), (- 3 ^ {\prime} 2, - 1. 2). \end{array}
+$$
+
+Combining these states in groups of three different ones, we find the following pairs of values of $(M_{J}, T_{\zeta})$ . for the system of three nucleons:
+
+$$
+(7 / 2, 1 / 2), 2 (5 / 2, 1 / 2), (3; 2, 3 / 2), 4 (3; 2, 1, 2). (1 / 2, 3, 2), 5 (1 ^ {\prime} 2, 1 ^ {\prime} 2).
+$$
+
+(The number before the parenthesis indicates the number of such states; states with negative values of $M_{j}$ and $T_{\zeta}$ need not be written out.) These correspond to states of the system with the following values of $(J,T)$ :
+
+$$
+(7 / 2, 1, \overline {{2}}), (5 / 2, 1, \overline {{2}}), (3 \cdot 2, 3 / 2), (3 ^ {\prime} 2, 1 / 2), (1 / 2, 1 2).
+$$
+
+[Source: Quantum Mechanics, §118, Problem 2, English PDF pp. 503–504.]
+
+---

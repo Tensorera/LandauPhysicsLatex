@@ -1,0 +1,87 @@
+\setcounter{section}{8}\section{Symmetry of the kinetic coefficients}\label{sec:9}
+
+% Source PDF p. 35
+The thermal conductivity and the viscosity are among the quantities which govern relaxation processes in systems slightly departing from equilibrium. These kinetic coefficients satisfy Onsager's symmetry principle, which may be established in a general form without discussing specific mechanisms of relaxation. However, in a specific calculation of kinetic coefficients from the transport equations, the symmetry principle does not yield any extra conditions to be imposed on the solution of the equations. In such a calculation the requirements of the principle are necessarily satisfied. It is useful to see how this occurs.
+
+\archivenote{It must be emphasized that these gases are being treated in the approximation with respect to the gaseousness parameter \(Nd^3\) which corresponds to the Boltzmann equation (and in which \(\eta\) is independent of the density). In higher approximations (the subsequent terms in the "virial expansion"; see \hyperref[sec:18]{\S~18}), a non-zero viscosity \(\zeta\) does appear. Another important point is the quadratic dependence of the particle energy on the momentum; in a relativistic "monatomic" gas, the second viscosity is not zero (although it vanishes in another limiting case, the ultra-relativistic case; see the Problem).}
+
+\archivenote{To avoid misunderstandings, it may be mentioned that in a relativistic gas the pressure gradient makes a contribution to the thermal-conduction energy flux; see FM, §126.}
+
+% Source PDF p. 36
+In the general formulation of Onsager's principle (see SP 1, §120), there appears a set of quantities \(x_{a}\) which describe the deviation of the system from equilibrium, and a set of quantities "thermodynamically conjugate" to these, \(X_{a} = -\delta S / \partial x_{a}\) (where \(S\) is the entropy of the system). The relaxation process of a system slightly departing from equilibrium is described by equations which determine the rates of change of the \(x_{a}\) as linear functions of the \(X_{a}\):
+\begin{equation*}\archiveformula{\dot{x}_{a} = - \sum_{b} \gamma_{a b} X_{b},}\tag{9.1}\label{eq:9.1}\end{equation*}
+where the \(\gamma_{ab}\) are the kinetic coefficients. According to Onsager's principle, if \(x_{a}\) and \(x_{b}\) behave in the same way under time reversal, then
+\begin{equation*}\archiveformula{\gamma_{a b} = \gamma_{b a}.}\tag{9.2}\label{eq:9.2}\end{equation*}
+
+The rate of change of the entropy is given by the quadratic form
+\begin{equation*}\archiveformula{\dot{S} = - \sum_{a} X_{a} \dot{x}_{a} = \sum_{a, b} \gamma_{a b} X_{a} X_{b}.}\tag{9.3}\label{eq:9.3}\end{equation*}
+
+The first of these expressions is often convenient for establishing the correspondence between the \(\dot{x}_{a}\) and the \(X_{a}\).
+
+For thermal conductivity, we take as the rates \(\dot{x}_a\) the components \(q_a'\) of the dissipative heat flux vector (at any given point in the medium); the suffix \(a\) is then the same as the vector suffix \(\alpha\). The corresponding quantities \(X_a\) are the derivatives \(T^2\delta T/\delta x_a\); cf. SP 2, §88. Equations \eqref{eq:9.1} correspond to \(q_a' = -\kappa_{\text{eff}}\partial T/\delta x_b\), so that the kinetic coefficients \(\gamma_{\text{eff}}\) are the quantities \(T^2\kappa_{\text{eff}}\). According to Onsager's principle, we should have \(\kappa_{\text{eff}} = \kappa_{\text{fb}}\).
+
+Similarly, for the viscosity, we take as the \(\dot{x}_{a}\) the components \(\sigma_{\alpha\beta}^{\prime}\) of the viscous momentum flux tensor; the corresponding \(X_{a}\) are \(-V_{\alpha\beta}/T\) (the suffix \(a\) here answering to the pair of tensor suffixes \(\alpha\beta\) ). Equations \eqref{eq:9.1} correspond to \(\sigma_{\alpha\beta}^{\prime}=\eta_{\alpha\beta y}V_{y b}\), and the kinetic coefficients are \(T\eta_{\alpha\beta y b}\). According to Onsager's principle, we must have \(\eta_{\alpha\beta y b}=\eta_{y k\alpha\beta}\).
+
+In the problems of thermal conduction and viscosity of gases, considered in §\hyperref[sec:7]{\S~7} and 8, the symmetry of the tensors \(\kappa_{aq}\) and \(\eta_{aq\gamma\delta}\) was a necessary consequence of the isotropy of the medium, independent of the solution of the transport equation. We shall show, however, that it would also follow from this solution, independently of the isotropy of the gas.
+
+The procedure for problems of thermal conduction and viscosity in a slightly inhomogeneous gas was to seek the correction to the equilibrium distribution function in the form
+\begin{equation*}\archiveformula{\chi = \sum_{a} g_{a} (\Gamma) X_{a},}\tag{9.4}\label{eq:9.4}\end{equation*}
+% Source PDF p. 37
+obtaining for the functions \(g_{a}\) equations of the form
+\begin{equation*}\archiveformula{L_{a} = I (g_{a}).}\tag{9.5}\label{eq:9.5}\end{equation*}
+
+The quantities \(L_{u}\) are components of the vector
+\begin{equation*}\archiveformula{T [ \epsilon (\Gamma) - c_{p} T ] v_{a}}\end{equation*}
+for thermal conduction, or the tensor
+\begin{equation*}\archiveformula{- T \left[ m v_{\alpha} v_{\beta} - \frac{\epsilon (\Gamma)}{c_{s}} \delta_{n \beta} \right]}\end{equation*}
+for viscosity; cf. \eqref{eq:6.19}. The solutions of equations \eqref{eq:9.5} must satisfy the further conditions
+\begin{equation*}\archiveformula{\int f_{0} g_{a} d \Gamma = 0, \quad \int f_{0} g_{a} \epsilon d \Gamma = 0, \quad \int f_{0} g_{a} p d \Gamma = 0.}\end{equation*}
+
+With these conditions, the kinetic coefficients \(\gamma_{ab}\) can be written as the integrals
+\begin{equation*}\archiveformula{T^{2} \gamma_{a b} = - \int f_{0} L_{a} g_{b} d \Gamma .}\tag{9.6}\label{eq:9.6}\end{equation*}
+
+The proof of the symmetry \(\gamma_{ab} = \gamma_{ba}\) thus reduces to that of the equation
+\begin{equation*}\archiveformula{\int f_{0} L_{a} g_{b} d \Gamma = \int f_{0} L_{- b} g_{a} d \Gamma .}\tag{9.7}\label{eq:9.7}\end{equation*}
+
+It is based on the property that the linearized operator \(I\) is "self-conjugate", which may be arrived at as follows.
+
+Let us consider the integral
+\begin{equation*}\archiveformula{\int f_{0} \varphi I (\psi) d \Gamma = \int f_{0} f_{01} w^{\prime} \varphi \left(\psi^{\prime} + \psi_{1}^{\prime} - \psi - \psi_{1}\right) d^{4} \Gamma ,}\end{equation*}
+where \(\psi(\Gamma)\) and \(\varphi(\Gamma)\) are any two functions of the variables \(\Gamma\). Since the integration is over all the variables \(\Gamma, \Gamma_1, \Gamma', \Gamma_1'\), we can rename these in any way (as was done in \hyperref[sec:4]{\S~4}) without affecting the value of the integral. We make the change \(\Gamma,\allowbreak \Gamma' \leftrightarrow \Gamma_1,\allowbreak \Gamma_1'\), and then in each of the two resulting forms the further change \(\Gamma,\allowbreak \Gamma_1 \leftrightarrow \Gamma',\allowbreak \Gamma_1'\). The sum of all four expressions gives
+\begin{equation*}\archiveformula{\int f_{0} \varphi I (\psi) d \Gamma = \frac{1}{4} \int f_{0} f_{01} [ w^{\prime} (\varphi + \varphi_{1}) - w (\varphi^{\prime} + \varphi_{1}^{\prime}) ] [ (\psi^{\prime} + \psi_{1}^{\prime}) - (\psi + \psi_{1}) ] d^{4} \Gamma ;}\tag{9.8}\label{eq:9.8}\end{equation*}
+the notation \(w\) and \(w'\) is as in \eqref{eq:3.5}. Let us now consider a similar integral in which \(\psi(\Gamma)\) and \(\varphi(\Gamma)\) are replaced by \(\varphi(\Gamma^T)\) and \(\psi(\Gamma^T)\) respectively (without changing \(w\) )
+% Source PDF p. 38
+and \(w'\) ). With the change \(\Gamma^r,\allowbreak \Gamma_1^T,\allowbreak \ldots \to \Gamma,\allowbreak \Gamma_1,\allowbreak \ldots\) in this integral, and the principle of detailed balancing \eqref{eq:2.3}, we have
+\begin{equation*}\archiveformula{\begin{array}{c} {\int f_{0} \psi^{T} I (\varphi^{T}) d \Gamma} \\ {= \frac{1}{4} \int f_{0} f_{01} [ w (\psi + \psi_{1}) - w^{\prime} (\psi^{\prime} + \psi_{1}^{\prime}) ] [ (\varphi^{\prime} + \varphi_{1}^{\prime}) - (\varphi + \varphi_{1}) ] d^{4} \Gamma ,} \end{array}}\tag{9.9}\label{eq:9.9}\end{equation*}
+where the equation \(f_{0}(\Gamma^{r}) = f_{0}(\Gamma)\) has also been used. Expanding the square brackets in \eqref{eq:9.8} and \eqref{eq:9.9}, and comparing corresponding terms, we see that the two integrals are equal. In making the comparison, it is necessary to take account of the unitarity relation \eqref{eq:2.9}, which gives, for example,
+\begin{equation*}\archiveformula{\int f_{0} f_{01} w (\psi + \psi_{1}) (\varphi + \varphi_{1}) d^{4} \Gamma = \int f_{0} f_{01} w^{\prime} (\psi + \psi_{1}) (\varphi + \varphi_{1}) d^{4} \Gamma ;}\end{equation*}
+the relation \eqref{eq:2.9} is applied here to the integration over the variables \(\Gamma'\) and \(\Gamma_{1}'\), on which only \(w\) and \(w'\) depend in the integrand.
+
+Thus we reach the equation
+\begin{equation*}\archiveformula{\int f_{0} \varphi I (\psi) d \Gamma = \int f_{0} \psi^{T} I (\varphi^{T}) d \Gamma .}\tag{9.10}\label{eq:9.10}\end{equation*}
+
+If the principle of detailed balancing is valid in its simple form \eqref{eq:2.8}, \(w = w'\), then \eqref{eq:9.10} reduces to a literal self-conjugacy of the operator \(I\):
+\begin{equation*}\archiveformula{\int f_{0} \varphi I (\psi) d \Gamma = \int f_{0} \psi I (\varphi) d \Gamma ,}\tag{9.11}\label{eq:9.11}\end{equation*}
+where both integrals contain functions \(\varphi\) and \(\psi\) of the same variables \(\Gamma\); this is immediately evident when \(w = w'\), from the expression \eqref{eq:9.8}.
+
+Returning to the kinetic coefficients, we make in the first integral \eqref{eq:9.7} the change \(\Gamma \to \Gamma^T\), and note that
+\begin{equation*}\archiveformula{L_{a} (\Gamma^{T}) = \pm L_{a} (\Gamma),}\tag{9.12}\label{eq:9.12}\end{equation*}
+the upper and lower signs relating to viscosity and thermal conduction respectively. We now use the relations \eqref{eq:9.5} and \eqref{eq:9.10}. In the latter, we can integrate over \(\Gamma^T\) in place of \(\Gamma\); this clearly does not affect the value of the integral. We have
+\begin{equation*}\archiveformula{\begin{array}{r l} \int f_{0} g_{b} L_{a} d \Gamma & = \pm \int f_{0} g_{b}^{T} I (g_{a}) d \Gamma^{T} \\ & = \pm \int f_{0} g_{a}^{T} I (g_{b}) d \Gamma^{T} \\ & = \pm \int f_{0} g_{a}^{T} L_{b} (\Gamma) d \Gamma^{T}. \end{array}}\end{equation*}
+
+% Source PDF p. 39
+Now, changing \(\Gamma^T\to \Gamma\) on the right-hand side, and using \eqref{eq:9.12}, we have the required result \eqref{eq:9.7}.
+
+The kinetic coefficients must also satisfy conditions which follow from the law of increase of entropy; in particular, the “diagonal” coefficients \(\gamma_{oo}\) must be positive. Since the transport equation guarantees the increase of entropy, these conditions are of course necessarily satisfied when the kinetic coefficients are calculated from that equation.
+
+The increase of entropy is expressed by the inequality
+\begin{equation*}\archiveformula{- \int \log f C (f) d \Gamma > 0;}\end{equation*}
+see \hyperref[sec:4]{\S~4}. Substituting
+\begin{equation*}\archiveformula{f = f_{0} (1 + \chi / T), \quad C (f) = (f_{0} / T) I (\chi),}\end{equation*}
+we have
+\begin{equation*}\archiveformula{- \int \log f_{0} C (f) d \Gamma - \frac{1}{T} \int f_{0} \log (1 + \chi / T) I (\chi) d \Gamma > 0.}\end{equation*}
+
+The first integral is identically zero; in the second integral, since \(\chi\) is small, \(\log (1 + \chi /T)\approx \chi /T\), and so we find
+\begin{equation*}\archiveformula{- \int f_{0} \chi I (\chi) d \Gamma > 0.}\tag{9.13}\label{eq:9.13}\end{equation*}
+
+This inequality ensures the necessary properties of the kinetic coefficients. In particular, when \(\chi = g_{a}\) it expresses the fact that \(\gamma_{aa}\) is positive.

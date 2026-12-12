@@ -1,0 +1,173 @@
+## 题面
+
+> [中文第 3 卷 · §151 · 第 2 题 · 原书 PDF 第 595 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch18-ex-s151-problems.tex) / [英文第 3 卷 · §151 · 第 2 题 · 原书 PDF 第 657 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch18-ex-s151-problems.tex)
+
+用式（151.3）研究慢中子对正氢和仲氢分子的散射。考虑电子基态的 $\mathrm H_2$，求保持分子核自旋类型和改变核自旋类型的跃迁截面，以及长波极限下的弹性散射截面。（J. Schwinger 和 E. Teller，1937）
+
+## 解答
+
+### 解题思路
+
+交换两个质子会同时使相对坐标 $\boldsymbol r$ 变号，并交换两颗质子的自旋。把两核的散射振幅写成关于 $\boldsymbol r$ 的偶、奇两部分，就能用转动波函数的奇偶性选出各通道，再计算相应的自旋平均。
+
+### 两核振幅与交换对称性
+
+用 $\hat{\boldsymbol s}$ 表示中子自旋，用 $\hat{\boldsymbol i}_1$、$\hat{\boldsymbol i}_2$ 表示两个质子的自旋，均以 $\hbar$ 为单位。记 $f^+$ 和 $f^-$ 为中子与单个质子在总自旋为 $1$ 和 $0$ 时的低能散射振幅。由于 $\hat{\boldsymbol s}\cdot\hat{\boldsymbol i}_a$ 在这两个通道的本征值分别为 $1/4$ 和 $-3/4$，单核振幅可写成 $a+b\hat{\boldsymbol s}\cdot\hat{\boldsymbol i}_a$，其中
+
+$$
+a=\frac{3f^++f^-}{4},
+\qquad b=f^+-f^-.
+$$
+
+记两核相对于质心的位置为 $\pm\boldsymbol r/2$，$\boldsymbol q$ 为转移波矢，并定义 $x=\boldsymbol q\cdot\boldsymbol r/2$。设 $|0\rangle$ 为制备的初始振转态，$|n\rangle$ 为指定的末态，由转动量子数 $K$、其投影 $M_K$ 和振动量子数 $v$ 标记。这里的 $0$ 只是初态标签。由式（151.3）得到的自旋算符为
+
+$$
+\hat A_n=
+\left\langle n\left|
+(a+b\hat{\boldsymbol s}\cdot\hat{\boldsymbol i}_1)e^{-\mathrm ix}
++(a+b\hat{\boldsymbol s}\cdot\hat{\boldsymbol i}_2)e^{\mathrm ix}
+\right|0\right\rangle .
+$$
+
+取中子与质子质量相等，记为 $M$。中子与分子的约化质量为 $2M/3$，中子与单个质子的约化质量为 $M/2$，故
+
+$$
+\mathrm d\sigma_n=\frac{16}{9}\frac{p'}p\,
+\overline{\hat A_n^\dagger\hat A_n}\,\mathrm d\Omega .
+$$
+
+$p,p'$ 是初、末相对动量的大小，$\mathrm d\Omega$ 是散射立体角元。横线表示对无极化入射中子及给定初始核自旋多重态平均，算符乘积包含对末态自旋的求和。
+
+定义总核自旋 $\hat{\boldsymbol I}=\hat{\boldsymbol i}_1+\hat{\boldsymbol i}_2$ 和自旋差 $\hat{\boldsymbol D}=\hat{\boldsymbol i}_1-\hat{\boldsymbol i}_2$。展开指数函数得到
+
+$$
+\hat A_n=
+(2a+b\hat{\boldsymbol s}\cdot\hat{\boldsymbol I})\langle n|\cos x|0\rangle
+-\mathrm i b\,\hat{\boldsymbol s}\cdot\hat{\boldsymbol D}\,
+\langle n|\sin x|0\rangle .
+$$
+
+交换两个质子时，振转波函数乘以 $(-1)^K$。在电子基态中，两个质子的总波函数须在交换下反对称。核自旋单态 $I=0$ 反对称，故仲氢的 $K$ 为偶数。核自旋三重态 $I=1$ 对称，故正氢的 $K$ 为奇数。
+
+### 同奇偶转动态之间的跃迁
+
+当初、末 $K$ 奇偶性相同时，奇函数 $\sin x$ 的矩阵元为零。总自旋算符 $\hat{\boldsymbol I}$ 保持 $I$，所以这部分给出正氢到正氢和仲氢到仲氢的散射。
+
+交叉项在中子自旋平均时消失。由 $\overline{\hat s_\mu\hat s_\nu}=\delta_{\mu\nu}/4$ 得
+
+$$
+\overline{|2a+b\hat{\boldsymbol s}\cdot\hat{\boldsymbol I}|^2}
+=4|a|^2+\frac14|b|^2 I(I+1).
+$$
+
+代入 $a,b$，有
+
+$$
+\boxed{
+\mathrm d\sigma_{n,\ I\to I}=
+\frac49\frac{p'}p|\langle n|\cos x|0\rangle|^2
+\left[|3f^++f^-|^2+I(I+1)|f^+-f^-|^2\right]\mathrm d\Omega .
+}
+$$
+
+两份材料的同奇偶跃迁公式中，自旋相关项误写成了振幅之和。该项来自 $|b|^2$，因此应为振幅之差的模平方。若 $f^+=f^-$，单核振幅与自旋无关，这一项也确实应当消失。
+
+### 异奇偶转动态之间的跃迁
+
+当初、末 $K$ 奇偶性相反时，偶函数 $\cos x$ 的矩阵元为零。$\hat{\boldsymbol D}$ 在交换两核时变号，因而只连接交换对称性相反的核自旋态，即 $I=1$ 和 $I=0$。将末态自旋分量全部求和后，可用 $\hat{\boldsymbol s}\cdot\hat{\boldsymbol D}$ 的平方求平均。对中子自旋平均后，
+
+$$
+\begin{aligned}
+\overline{(\hat{\boldsymbol s}\cdot\hat{\boldsymbol D})^2}
+&=\frac14\left\langle\hat{\boldsymbol D}^{\,2}\right\rangle_I\\
+&=\frac14\left\langle
+2\hat{\boldsymbol i}_1^{\,2}+2\hat{\boldsymbol i}_2^{\,2}
+-\hat{\boldsymbol I}^{\,2}\right\rangle_I
+=\frac14[3-I(I+1)].
+\end{aligned}
+$$
+
+这里用到了两颗质子的自旋平方均为 $3/4$。因此
+
+$$
+\boxed{
+\mathrm d\sigma_{n,\ I\to 1-I}=
+\frac49\frac{p'}p[3-I(I+1)]\,
+|\langle n|\sin x|0\rangle|^2 |f^+-f^-|^2\,\mathrm d\Omega .
+}
+$$
+
+方括号内的系数在正氢转为仲氢时为 $1$，在仲氢转为正氢时为 $3$。每个通道还须满足能量守恒。若分子内能增加 $\Delta E>0$，入射相对动能必须超过 $\Delta E$ 才有非零出射动量。
+
+### 长波极限下的弹性散射
+
+当实际转移波矢满足 $qr\ll1$ 时，取 $\cos x\simeq1$、$\sin x\simeq0$。在这一阶，$\langle n|1|0\rangle=\delta_{n0}$，只有空间态保持不变的通道留下。取弹性散射的 $p'=p$，得
+
+$$
+\boxed{
+\mathrm d\sigma_e=\frac49
+\left[|3f^++f^-|^2+I(I+1)|f^+-f^-|^2\right]\mathrm d\Omega .
+}
+$$
+
+仲氢的 $I(I+1)$ 为 $0$，正氢为 $2$。这里“只有弹性散射”指 $qr$ 展开的零阶。较高阶的 $\sin x$ 可产生正仲转换。尤其对于可释放转动能的正氢到仲氢跃迁，入射波矢趋于零时，出射波矢仍可有限，因此长波近似要用该通道的实际 $q$ 判断。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. Before the matrix elements of the spin operators are taken, the expression (151.3) for the scattering by a hydrogen molecule is
+
+$$
+\begin{array}{r l} & {\mathrm{d} \sigma_ {n} = \frac {1 6}{9} \frac {p ^ {\prime}}{p} | a \langle n | e ^ {- i q \cdot x / 2} + e ^ {i q \cdot x / 2} | 0 \rangle ] +} \\ & {\quad + b \hat {\mathbf {s}} \cdot \langle n | \hat {\mathbf {l}} _ {1} e ^ {- i q \cdot x / 2} + \hat {\mathbf {l}} _ {2} e ^ {i q \cdot x / 2} | 0 \rangle | ^ {2} \mathrm{d} o,} \\ & {\quad a = \frac {1}{4} (3 f ^ {*} + f ^ {-}), \quad b = f ^ {-} - f ^ {-},} \end{array}\tag{1}
+$$
+
+±τ/2 being the radius vectors of the two nuclei in the molecule relative to their centre of mass. The rotational and vibrational states of the molecule are defined by the quantum numbers K, M, $K$ , $V$ (which are together represented by $n$ in (1)). In the electron ground state of the H $_{4}$ molecule, even values of $K$ are possible only for a total nuclear spin $I = 0$ (parahydrogen), and odd values of $K$ only for $I = 1$ (orthohydrogen) (see §86). We must therefore distinguish between the two nuclei with the same parity, and also differ from the same parity, which are possible only for unchanged $I$ (ortho-ortho and para-para transitions), (2) transitions between states with values of $K$ of different parity, which are possible only when $I$ changes (ortho-para and para-ortho transitions). In the first case we have
+
+$$
+\langle n | e ^ {- i \mathbf {q} \cdot \mathbf {r} / 2} | 0 \rangle = \langle n | e ^ {i \mathbf {q} \cdot \mathbf {r} / 2} | 0 \rangle = \langle n | \cos \frac {1}{2} \mathbf {q} \cdot \mathbf {r} | 0 \rangle ;
+$$
+
+it should be remembered that the rotational wave function is multiplied by $(-1)^{K}$ when the sign of $\mathbf{r}$ is changed. The spin operator in (1) then becomes $2a + b\hat{s},\hat{\mathbf{l}}$ , where $\hat{\mathbf{l}} = \hat{\mathbf{l}}_{1} + \hat{\mathbf{l}}_{2}$ . This operator is diagonal with respect to $I$ , in accordance with the above discussion. The square $(2a + b\hat{s}.\hat{\mathbf{l}})^{2}$ is averaged, as in Problem 1, giving
+
+$$
+4 a ^ {2} + \frac {1}{4} b ^ {2} I (I + 1)
+$$
+
+The result is
+
+$$
+\mathrm{d} \sigma_ {n} = \frac {4}{9} \frac {p ^ {\prime}}{p} | \langle n | \cos \frac {1}{2} \mathbf {q} \cdot \mathbf {r} | 0 \rangle | ^ {2} [ (3 f ^ {-} + f ^ {-}) ^ {2} + I (I + 1) (f ^ {+} + f ^ {-}) ^ {2} ] \mathrm{d} o\tag{2}
+$$
+
+In the second case
+
+$$
+\langle n | e ^ {i \mathbf {q} \cdot \mathbf {r} / 2} | 0 \rangle = - \langle n | e ^ {- i \mathbf {q} \cdot \mathbf {r} / 2} | 0 \rangle = i \langle n | \sin \frac {1}{2} \mathbf {q}, \mathbf {r} | 0 \rangle ,
+$$
+
+and the spin operator in (1) becomes $\hat{\mathbf{a}}_{\mathrm{s}}(\hat{\mathbf{i}}_{1}-\hat{\mathbf{i}}_{2})$ ; it has only matrix elements which are non-diagonal with respect to $I$ . The squared moduli of these elements, summed over all possible values of the component of the total spin $\mathbf{I}'$ in the final state, are calculated as the mean values (diagonal elements) of the square $[\mathbf{s}(\mathbf{i}_1 - \mathbf{i}_2)]^2$ (see the first footnote to §140):
+
+$$
+\begin{array}{r l} \overline {{[ \mathbf {s} . (\mathbf {i} _ {1} - \mathbf {i} _ {2}) ] ^ {2}}} & = \frac {1}{3} \dot {\mathbf {s}} (\overline {{\mathbf {i} _ {1} - \mathbf {i} _ {2}}}) ^ {2} \\ & = \frac {1}{4} (2 \mathbf {i} _ {1} ^ {2} + 2 \mathbf {i} _ {2} ^ {2} - \mathbf {I} ^ {2}) \\ & = \frac {1}{4} [ 3 - I (I + 1) ]. \end{array}
+$$
+
+The result is
+
+$$
+\mathrm{d} \sigma_ {n} = (1) (3) \frac {4}{9} \frac {p ^ {\prime}}{p} | \langle n | \sin \frac {1}{2} q \cdot r | 0 \rangle | ^ {2} (f ^ {*} - f ^ {-}) ^ {2} \mathrm{d} o,\tag{3}
+$$
+
+where the coefficient 1 appears for ortho-para transitions and the coefficient 3 for para-ortho transitions.
+
+If the neutrons are so slow that their wavelength is large even compared with the size of the molecule, then we can put $\cos(\frac{1}{2}q.r)=1$ , $\sin(\frac{1}{2}q.r)=0$ in the matrix elements in (2)
+
+and (3), so that they are all zero except the diagonal element 00; in these conditions, of course, only elastic scattering is possible. The elastic scattering cross-section in this case is
+
+$$
+\mathrm{d} \sigma_ {t} = \frac {4}{9} [ (3 f ^ {*} + f ^ {-}) ^ {2} + I (I + 1) (f ^ {*} - f ^ {-}) ^ {2} ] \mathrm{d} o.
+$$
+
+[Source: Quantum Mechanics, §151, Problem 2, English PDF pp. 657–658.]
+
+---

@@ -1,0 +1,89 @@
+\setcounter{section}{9}\section{动理方程的近似解}\label{sec:10}
+
+% Source PDF p. 41
+由于分子(尤其是多原子分子)相互作用定律(它确定碰撞积分中的函数w)的复杂性,对于具体气体来说,实际上甚至不能以严格形式写出其玻尔兹曼方程.而且,即使在作出关于分子相互作用性质的某些简单假设的条件下,由于动理方程数学结构的复杂性,一般不可能以严格解析形式进行求解;甚至连线性化方程也属于此情况.因此,关于求玻尔兹曼方程近似解的相当有效方法,在气体动理学理论中具有特殊意义.这里将应用于单原子气体的这种方法的原理阐述如下(S.Chapman,1916).
+
+我们首先考虑热传导问题．对于单原子气体，分子热容 \(c_{p} = 5 / 2\) ，线性化方程\eqref{eq:7.3}变成
+\begin{equation*}\archiveformula{- \boldsymbol{v} \left(\frac{5}{2} - \beta v^{2}\right) = I (\boldsymbol{g}),}\tag{10.1}\label{eq:10.1}\end{equation*}
+其中 \(\beta = m/(2T)\); 线性积分算符 \(I(\mathbf{g})\) 由
+\begin{equation*}\archiveformula{I (\boldsymbol{g}) = \iint v_{\mathrm{r}} f_{01} \left(\boldsymbol{g}^{\prime} + \boldsymbol{g}_{1}^{\prime} - \boldsymbol{g} - \boldsymbol{g}_{1}\right) \mathrm{d}^{3} p_{1} \mathrm{d} \sigma}\tag{10.2}\label{eq:10.2}\end{equation*}
+
+定义,相当于碰撞积分\eqref{eq:3.9},而平衡分布函数是\footnote{分布函数到处被认为定义于动量空间. 然而, 这并不妨碍为了方便起见把它用速度 \(\pmb{v} = \pmb{p} / m\) 来表达.}
+\begin{equation*}\archiveformula{f_{0} (\boldsymbol{v}) = \frac{N \beta^{3 / 2}}{m^{3} \pi^{3 / 2}} \mathrm{e}^{- \beta v^{2}}.}\tag{10.3}\label{eq:10.3}\end{equation*}
+
+近似求解方程\eqref{eq:10.1}的一种有效方法是以将所求函数用互相正交函数的完备组进行展开为基础的,索宁多项式作为正交函数可能具有特殊优点(D. Burnett,1935). 索宁多项式由下列公式\footnote{它们与广义拉盖尔多项式仅相差归一化和附标的编号：}
+\begin{equation*}\archiveformula{\mathrm{S}_{r}^{s} (x) = \frac{1}{s !} \mathrm{e}^{x} x^{- r} \frac{\mathrm{d}^{s}}{\mathrm{d} x^{s}} \mathrm{e}^{- x} x^{r + s}}\tag{10.4}\label{eq:10.4}\end{equation*}
+
+定义, 其中 r 是任何数, s 是正整数或零. 特别是,
+\begin{equation*}\archiveformula{\mathrm{S}_{r}^{0} = 1, \quad \mathrm{S}_{r}^{1} (x) = r + 1 - x.}\tag{10.5}\label{eq:10.5}\end{equation*}
+
+\archivenote{\(S_{r}^{s}(x)=\frac{(-1)^{r}}{(r+s)!}L_{r+s}^{r}(x).\)}
+
+% Source PDF p. 42
+对于给定 r 和不同 s, 这些多项式的正交性质是
+\begin{equation*}\archiveformula{\int_{0}^{\infty} \mathrm{e}^{- x} x^{r} \mathrm{S}_{r}^{s} (x) \mathrm{S}_{r}^{s^{\prime}} (x) \mathrm{d} x = \frac{\Gamma (r + s + 1)}{s !} \delta_{s s^{\prime}}.}\tag{10.6}\label{eq:10.6}\end{equation*}
+
+我们将寻求\eqref{eq:10.1}的解为展开式
+\begin{equation*}\archiveformula{\boldsymbol{g} (\boldsymbol{v}) = \frac{\beta}{N} \boldsymbol{v} \sum_{s = 1}^{\infty} A_{s} \mathrm{S}_{3 / 2}^{s} (\beta v^{2}).}\tag{10.7}\label{eq:10.7}\end{equation*}
+
+通过略去 \(s = 0\) 的项, 我们自动满足\eqref{eq:7.4}的积分为零的条件, 因为具有 \(s = 0\) 和 \(s \neq 0\) 的多项式是正交的. \eqref{eq:10.1} 左边括号中的表达式是多项式 \(\mathrm{S}_{3/2}^{1}(\beta v^{2})\), 因此这个方程变成
+\begin{equation*}\archiveformula{- \boldsymbol{v} \mathrm{S}_{3 / 2}^{1} (\beta v^{2}) = \frac{\beta}{N} \sum_{s = 1}^{\infty} A_{s} I (\boldsymbol{v} \mathrm{S}_{3 / 2}^{s}).}\tag{10.8}\label{eq:10.8}\end{equation*}
+
+以 \(\pmb{v}f_{0}(v)\mathrm{S}_{3/2}^{l}(\beta v^{2})\) 对两边进行标乘并对 \(d^{3}p\) 积分，我们得到一组代数方程
+\begin{equation*}\archiveformula{\sum_{s = 1}^{\infty} a_{l s} A_{s} = \frac{15}{4} \delta_{l 1}, \quad l = 1, 2, \dots ,}\tag{10.9}\label{eq:10.9}\end{equation*}
+其中
+\begin{equation*}\archiveformula{a_{l s} = - \frac{\beta^{2}}{N^{2}} \int f_{0} \boldsymbol{v} \cdot \mathrm{S}_{3 / 2}^{l} I (\boldsymbol{v} \mathrm{S}_{3 / 2}^{s}) \mathrm{d}^{3} p = \frac{\beta^{2}}{4 N^{2}} \left\{\boldsymbol{v} \mathrm{S}_{3 / 2}^{l}, \boldsymbol{v} \mathrm{S}_{3 / 2}^{s} \right\},}\tag{10.10}\label{eq:10.10}\end{equation*}
+这里采用了下列记号：
+\begin{equation*}\archiveformula{\begin{array}{r l} \{F, G \} & = \int f_{0} (v) f_{0} (v_{1}) | \boldsymbol{v} - \boldsymbol{v}_{1} | \Delta (F) \Delta (G) \mathrm{d}^{3} p \mathrm{d}^{3} p_{1} \mathrm{d} \sigma , \\ \Delta (F) & = F (\boldsymbol{v}^{\prime}) + F (\boldsymbol{v}_{1}^{\prime}) - F (\boldsymbol{v}) - F (\boldsymbol{v}_{1}). \end{array}}\tag{10.11}\label{eq:10.11}\end{equation*}
+
+\eqref{eq:10.9}中没有 \(l = 0\) 的方程，因为，由于动量守恒： \(\Delta (\pmb {v}\mathrm{S}_{3 / 2}^{0}) = \Delta (\pmb {v}) = 0\) ，而有 \(a_{0s} = 0\).热导率可通过将\eqref{eq:10.7}代入积分\eqref{eq:7.7}而予以计算．条件\eqref{eq:7.4}表明这个积分（具有 \(\varepsilon = \frac{1}{2} mv^2\) )可以写成下列形式
+\begin{equation*}\archiveformula{\kappa = - \frac{1}{3} \int f_{0} \mathrm{S}_{3 / 2}^{1} (\beta v^{2}) \boldsymbol{v} \cdot \boldsymbol{g} \mathrm{d}^{3} p,}\end{equation*}
+
+结果是
+\begin{equation*}\archiveformula{\kappa = \frac{5}{4} A_{1}.}\tag{10.12}\label{eq:10.12}\end{equation*}
+
+方程组\eqref{eq:10.9}右边和表达式\eqref{eq:10.12}的简单性,显示出用索宁多项式进行展开的优点.
+
+对于黏度的计算是完全类似的．我们寻求\eqref{eq:8.6}的下列形式的解：
+\begin{equation*}\archiveformula{g_{\alpha \beta} = - \frac{\beta^{2}}{N^{2}} \left(v_{\alpha} v_{\beta} - \frac{1}{3} v^{2} \delta_{\alpha \beta}\right) \sum_{s = 0}^{\infty} B_{s} S_{5 / 2}^{s} (\beta v^{2}).}\tag{10.13}\label{eq:10.13}\end{equation*}
+
+代入\eqref{eq:8.6}并乘以
+% Source PDF p. 43
+\begin{equation*}\archiveformula{f_{0} (v) \mathrm{S}_{5 / 2}^{l} (\beta v^{2}) \left(v_{\alpha} v_{\beta} - \frac{1}{3} v^{2} \delta_{\alpha \beta}\right),}\end{equation*}
+和对 \(\mathrm{d}^3 p\) 积分导致方程组
+\begin{equation*}\archiveformula{\sum_{s = 0}^{\infty} b_{l s} B_{s} = 5 \delta_{l 0}, \quad l = 0, 1, 2, \dots ,}\tag{10.14}\label{eq:10.14}\end{equation*}
+其中
+\begin{equation*}\archiveformula{b_{l s} = \frac{\beta^{2}}{N^{2}} \left\{\left(v_{\alpha} v_{\beta} - \frac{v^{2}}{3} \delta_{\alpha \beta}\right) S_{5 / 2}^{l}, \left(v_{\alpha} v_{\beta} - \frac{v^{2}}{3} \delta_{\alpha \beta}\right) S_{5 / 2}^{s} \right\}.}\tag{10.15}\label{eq:10.15}\end{equation*}
+
+由\eqref{eq:8.9}求得黏度为
+\begin{equation*}\archiveformula{\eta = \frac{1}{4} m B_{0}.}\tag{10.16}\label{eq:10.16}\end{equation*}
+
+通过仅保留展开式\eqref{eq:10.7}或\eqref{eq:10.13}中开头几项,即通过人为地使方程组终止,无穷方程组\eqref{eq:10.9}或\eqref{eq:10.14}可以近似求解.当项数增加时,近似异常迅速地收敛:一般,仅仅保留一项给出 \(\kappa\) 或 \(\eta\) 的值达到1\%\textbackslash{}\textasciitilde{}2\%的精确度\footnote{然而, 在扩散问题中, 尤其是热扩散问题中, 收敛性稍微差些.}.
+
+我们将证明,对于单原子气体的线性化动理方程,利用上述方法的近似解,给出动理系数值肯定小于由方程的严格解会得出的值.
+
+动理方程可以写成符号形式
+\begin{equation*}\archiveformula{I (g) = L,}\tag{10.17}\label{eq:10.17}\end{equation*}
+其中函数 \(g\) 和 \(L\) 在热传导问题中是矢量，而在黏性问题中是二阶张量。相应的动理系数由函数 \(g\) 作为正比于积分
+\begin{equation*}\archiveformula{- \int f_{0} g I (g) \mathrm{d}^{3} p}\tag{10.18}\label{eq:10.18}\end{equation*}
+的一个量确定, 见 \hyperref[sec:9]{\S~9}. 然而, 近似函数 \(g\) 满足的不是方程 \eqref{eq:10.17} 本身, 而仅是积分关系
+\begin{equation*}\archiveformula{\int f_{0} g I (g) \mathrm{d}^{3} p = \int f_{0} L g \mathrm{d}^{3} p,}\tag{10.19}\label{eq:10.19}\end{equation*}
+
+根据确定 g 的展开式中系数的方式就很显然.
+
+上面所作陈述由“变分原理”立即可以得到证实。根据变分原理，\eqref{eq:10.17}的解在满足条件\eqref{eq:10.19}的函数类内给出泛函\eqref{eq:10.18}的一个极大。这个原理的有效性通过考虑积分
+\begin{equation*}\archiveformula{- \int f_{0} (g - \varphi) I (g - \varphi) \mathrm{d}^{3} p}\end{equation*}
+
+容易证明, 其中 \(g\) 是 \eqref{eq:10.17} 的解, 而 \(\varphi\) 是只需满足条件 \eqref{eq:10.19} 的任何试探函数. 根据算符 \(I\) 的一般性质 \eqref{eq:9.13}, 这个积分是正的. 展开括号, 我们写出
+% Source PDF p. 44
+\begin{equation*}\archiveformula{- \int f_{0} \left\{g I (g) + \varphi I (\varphi) - \varphi I (g) - g I (\varphi) \right\} \mathrm{d}^{3} p.}\end{equation*}
+
+因为对于单原子气体,细致平衡原理以形式\eqref{eq:2.8}成立,算符 I 具有自共轭性质\eqref{eq:9.11}.①因此,括号中最后两项的积分相等.于是代入 \(I(g)=L\) 给出:
+\begin{equation*}\archiveformula{\begin{array}{r l} & - \int f_{0} \left\{g I (g) + \varphi I (\varphi) - 2 \varphi I (g) \right\} \mathrm{d}^{3} p = \\ & = - \int f_{0} \left\{g I (g) + \varphi I (\varphi) - 2 L \varphi \right\} \mathrm{d}^{3} p > 0. \end{array}}\end{equation*}
+
+最后,利用\eqref{eq:10.19}变换最后一项的积分,我们求得
+\begin{equation*}\archiveformula{- \int f_{0} g I (g) \mathrm{d}^{3} p > - \int f_{0} \varphi I (\varphi) \mathrm{d}^{3} p,}\end{equation*}
+
+这正是所要证明的.
+
+有一个情况虽然没有任何直接物理意义,但具有形式上的重要性,这就是按照 \(U = \alpha / r^4\) 规律相互作用着的粒子组成的气体. ②③ 这种情况具有下列性质,对于这种粒子的(由经典力学所确定的)碰撞截面反比于相对速率 \(v_r\),所以碰撞积分中出现的乘积 \(v_r \mathrm{d}\sigma\) 仅依赖于散射角 \(\theta\) 而不依赖于 \(v_r\). 该性质容易用量纲论据予以证明. 实际上,截面仅依赖于三个参量,即常量 \(\alpha\),粒子质量 \(m\) 和速度 \(v_r\). 从这些参量我们不能构成任何量纲为1的组合,而仅仅一个具有面积量纲的组合 \(v_r^{-1} (\alpha / m)^{1/2}\),因此它必然正比于截面. 截面的这个性质极大地简化了碰撞积分的结构,使得寻求对热传导和黏性问题的线性化动理方程的严格解成为可能. 结果发现,这些解正好是展开式\eqref{eq:10.7}和\eqref{eq:10.13}中的首项. ④

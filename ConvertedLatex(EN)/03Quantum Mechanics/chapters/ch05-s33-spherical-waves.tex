@@ -1,0 +1,106 @@
+\setcounter{section}{32}\section{Spherical waves}\label{sec:33}
+
+% Source PDF p. 119
+The plane wave
+\begin{equation*}\archiveformula{\psi_{\mathbf{p}} = \text{ constant } \times e^{(i / \hbar) \mathbf{p} \cdot \mathbf{r}}}\end{equation*}
+describes a stationary state in which a free particle has a definite momentum p (and energy \(E = p^{2}/2m\) ). Let us now consider stationary states of a free particle in which it has a definite value, not only of the energy, but also of the absolute value and component of the angular momentum. Instead of the
+% Source PDF p. 120
+energy, it is convenient to introduce the wave number
+\begin{equation*}\archiveformula{k = p / \hbar = \sqrt{(2 m E) / \hbar}.}\tag{33.1}\label{eq:33.1}\end{equation*}
+
+The wave function of a state with angular momentum l and projection thereof m has the form
+\begin{equation*}\archiveformula{\psi_{k l m} = R_{k l} (r) Y_{l m} (\theta , \phi),}\tag{33.2}\label{eq:33.2}\end{equation*}
+where the radial function is determined by the equation
+\begin{equation*}\archiveformula{R_{k l}^{\prime \prime} + \frac{2}{r} R_{k l}^{\prime} + \left[ k^{2} - \frac{l (l + 1)}{r^{2}} \right] R_{k l} = 0}\tag{33.3}\label{eq:33.3}\end{equation*}
+
+(equation \eqref{eq:32.8} with \(U(r) \equiv 0\) ). The wave functions \(\psi_{klm}\) for the continuous (with respect to k) spectrum satisfy the conditions of normalization and orthogonality:
+\begin{equation*}\archiveformula{\int \psi_{k^{\prime} l^{\prime} m^{\prime}} * \psi_{k l m} d V = \delta_{l l^{\prime}} \delta_{m m^{\prime}} \delta \left(\frac{k^{\prime} - k}{2 \pi}\right).}\end{equation*}
+
+The orthogonality for different \(l, l'\) and \(m, m'\) is ensured by the angular functions. The radial functions must be normalized by the condition
+\begin{equation*}\archiveformula{\int_{0}^{\infty} r^{2} R_{k \cdot l} R_{k l} \mathrm{d} r = \delta \left(\frac{k^{\prime} - k}{2 \pi}\right) = 2 \pi \delta(k^{\prime} - k).}\tag{33.4}\label{eq:33.4}\end{equation*}
+
+If we normalize the wave functions, not on the “ \(k/2\pi\) scale”, but on the “energy scale”, i.e. by the condition
+\begin{equation*}\archiveformula{\int_{0}^{\infty} r^{2} R_{E l} R_{E l} \mathrm{d} r = \delta(E^{\prime} - E),}\end{equation*}
+then, by the general formula \eqref{eq:5.14}, we have
+\begin{equation*}\archiveformula{R_{E l} = R_{k l} \sqrt{(1 / 2 \pi)} \sqrt{(\mathrm{d} k / \mathrm{d} E)} = (1 / \hbar) \sqrt{(m / 2 \pi k)} R_{k l}.}\tag{33.5}\label{eq:33.5}\end{equation*}
+
+For \(l = 0\), equation \eqref{eq:33.3} can be written
+\begin{equation*}\archiveformula{\frac{\mathrm{d}^{2} (r R_{k 0})}{\mathrm{d} r^{2}} + k^{2} r R_{k 0} = 0;}\end{equation*}
+its solution finite for \(r = 0\) and normalized by the condition \eqref{eq:33.4} is (cf. \eqref{eq:21.9})
+\begin{equation*}\archiveformula{R_{k 0} = \frac{2 \sin k r}{r}.}\tag{33.6}\label{eq:33.6}\end{equation*}
+
+To solve equation \eqref{eq:33.3} with \(l \neq 0\), we make the substitution
+\begin{equation*}\archiveformula{R_{k l} = r_{\chi_{k l}}^{l}.}\tag{33.7}\label{eq:33.7}\end{equation*}
+
+For \(\chi_{kl}\) we have the equation
+\begin{equation*}\archiveformula{\chi_{k l}^{\prime \prime} + 2 (l + 1) \chi_{k l}^{\prime} / r + k^{2} \chi_{k l} = 0.}\end{equation*}
+
+% Source PDF p. 121
+If we differentiate this equation with respect to r, we obtain
+\begin{equation*}\archiveformula{\chi_{k l}^{\prime \prime \prime} + \frac{2 (l + 1)}{r} \chi_{k l}^{\prime \prime} + \left[ k^{2} - \frac{2 (l + 1)}{r^{2}} \right] \chi_{k l}^{\prime} = 0.}\end{equation*}
+
+By the substitution \(\chi_{k,l'} = r\chi_{k,l+1}\) it becomes
+\begin{equation*}\archiveformula{\chi_{k, l + 1}^{\prime \prime} + \frac{2 (l + 2)}{r} \chi_{k, l + 1}^{\prime} + k^{2} \chi_{k, l + 1} = 0,}\end{equation*}
+which is in fact the equation satisfied by \(\chi_{k,l+1}\). Thus the successive functions \(\chi_{kl}\) are related by
+\begin{equation*}\archiveformula{\chi_{k, l + 1} = \chi_{k l}^{\prime} / r,}\tag{33.8}\label{eq:33.8}\end{equation*}
+and hence
+\begin{equation*}\archiveformula{\chi_{k l} = \left(\frac{1}{r} \frac{\mathrm{d}}{\mathrm{d} r}\right)^{l} \chi_{k 0},}\end{equation*}
+where \(\chi_{k0}=R_{k0}\) is determined by formula \eqref{eq:33.6} (this expression can, of course, be multiplied by an arbitrary constant).
+
+Thus we finally have the following expression for the radial functions in the free motion of a particle:
+\begin{equation*}\archiveformula{R_{k l} = (- 1)^{l} \frac{2 r^{l}}{k^{l}} \left(\frac{1}{r} \frac{\mathrm{d}}{\mathrm{d} r}\right)^{l} \frac{\sin k r}{r}}\tag{33.9}\label{eq:33.9}\end{equation*}
+
+(the factor \(k^{-l}\) is introduced for normalization purposes—see below—and the factor \((-1)^{l}\) for convenience). The functions \eqref{eq:33.9} can be expressed in terms of Bessel functions of half-integral order, in the form
+\begin{equation*}\archiveformula{R_{k l} = \sqrt{(2 \pi k / r)} J_{l + 1 / 2} (k r) = 2 k j_{l} (k r);}\tag{33.10}\label{eq:33.10}\end{equation*}
+the functions
+\begin{equation*}\archiveformula{j_{l} (x) = \sqrt{(\pi / 2 x)} J_{l + 1 / 2} (x)}\tag{33.11}\label{eq:33.11}\end{equation*}
+are called spherical Bessel functions.\footnote{The first few of these are}
+
+To obtain an asymptotic expression for the radial function \eqref{eq:33.9} at large distances, we notice that the term which decreases least rapidly as \(r \to \infty\) is obtained by differentiating the sine \(l\) times. Since each differentiation \(-\mathrm{d} / \mathrm{d}r\) of the sine adds \(-\frac{1}{2}\pi\) to its argument, we have the following asymptotic expression:
+\begin{equation*}\archiveformula{R_{k l} \approx \frac{2 \sin (k r - \frac{1}{2} l \pi)}{r}.}\tag{33.12}\label{eq:33.12}\end{equation*}
+\begin{equation*}\archiveformula{J_{0} = \frac{\sin x}{x}, \quad J_{1} = \frac{\sin x}{x^{2}} - \frac{\cos x}{x}, \quad J_{2} = \left(\frac{3}{x^{3}} - \frac{1}{x}\right) \sin x - \frac{3 \cos x}{x^{2}}.}\end{equation*}
+
+\archivenote{Functions defined as \(x\) times these are also sometimes used}
+
+% Source PDF p. 122
+The normalization of the functions \(R_{kl}\) can be effected by means of their asymptotic expressions, as was explained in \hyperref[sec:21]{\S~21}. Comparing the asymptotic formula \eqref{eq:33.12} with the normalized function \(R_{k0}\) \eqref{eq:33.6}, we see that the functions \(R_{kl}\), with the coefficient used in \eqref{eq:33.9}, are in fact normalized as they should be.
+
+Near the origin (r small) we have, expanding \(\sin kr\) in series and retaining only the term containing the lowest power of r after the differentiation,\footnote{The symbol!! denotes the product of all integers of the same parity up to and including the number in question.}
+\begin{equation*}\archiveformula{\left(\frac{1}{r} \frac{\mathrm{d}}{\mathrm{d} r}\right)^{l} \frac{\sin k r}{r}}\end{equation*}
+\begin{equation*}\archiveformula{\approx (- 1)^{l} \left(\frac{1}{r} \frac{\mathrm{d}}{\mathrm{d} r}\right)^{l} \frac{k^{2 l + 1} r^{2 l}}{(2 l + 1) !}}\end{equation*}
+\begin{equation*}\archiveformula{= (- 1)^{l} k^{2 l + 1} / (2 l + 1)!!.}\end{equation*}
+
+Thus the functions \(R_{kl}\) near the origin have the form
+\begin{equation*}\archiveformula{R_{k l} = \frac{2 k^{l + 1}}{(2 l + 1) ! !} r^{l},}\tag{33.13}\label{eq:33.13}\end{equation*}
+in agreement with the general result \eqref{eq:32.15}.
+
+In some problems (of scattering theory) it is necessary to consider wave functions which do not satisfy the usual conditions of finiteness, but correspond to a flux of particles from or to the centre. The wave function which describes such a flux of particles with angular momentum \(l = 0\) is obtained by taking, instead of the "stationary spherical wave" \eqref{eq:33.6}, a solution in the form of an outgoing spherical wave \(R_{k0}\) or an ongoing spherical wave \(R_{k0}\), with
+\begin{equation*}\archiveformula{R_{k 0}^{\pm} = (A / r) e^{\pm i k r}.}\tag{33.14}\label{eq:33.14}\end{equation*}
+
+In the general case of an angular momentum \(l\) which is not zero, we obtain a solution of equation \eqref{eq:33.3} in the form
+\begin{equation*}\archiveformula{R_{k l}^{\pm} = (- 1)^{l} A \frac{r^{l}}{k^{l}} \left(\frac{1}{r} \frac{\mathrm{d}}{\mathrm{d} r}\right)^{l} \frac{e^{\pm i k r}}{r}.}\tag{33.15}\label{eq:33.15}\end{equation*}
+
+These functions can be expressed in terms of Hankel functions:
+\begin{equation*}\archiveformula{R_{k l}^{\pm} = \pm i A \sqrt{(k \pi / 2 r)} H_{l + 1 / 2}^{(1, 2)} (k r),}\tag{33.16}\label{eq:33.16}\end{equation*}
+of the first and second kinds for the signs + and - respectively.
+
+% Source PDF p. 123
+\begin{equation*}\archiveformula{S p h e r i c a l w a v e s}\end{equation*}
+
+The asymptotic expression for these functions is
+\begin{equation*}\archiveformula{R_{k l}^{\pm} \approx A e^{\pm i (k r - l \pi / 2)} / r.}\tag{33.17}\label{eq:33.17}\end{equation*}
+
+Near the origin, it has the form
+\begin{equation*}\archiveformula{R_{k l}^{\pm} \approx A \frac{(2 l - 1) ! !}{k^{l}} r^{- l - 1}.}\tag{33.18}\label{eq:33.18}\end{equation*}
+
+We normalize these functions so that they correspond to the emission (or absorption) of one particle per unit time. To do so, we notice that, at large distances, the spherical wave can be regarded as plane in any small interval, and the current density in it is \(j = v\psi^{\bullet}\), where \(v = k\hbar / m\) is the velocity of a particle. The normalization is determined by the condition \(\frac{1}{2} j \, df = 1\), where the integration is carried out over a spherical surface of large radius \(r\), i.e. \(\int j r^{2} \, \mathrm{d}o = 1\), where do is an element of solid angle. If the angular functions are normalized as before, the coefficient \(A\) in the radial function must be put equal to
+\begin{equation*}\archiveformula{A = 1 / \sqrt{v} = \sqrt{(m / k \hbar)}.}\tag{33.19}\label{eq:33.19}\end{equation*}
+
+An asymptotic expression similar to \eqref{eq:33.12} holds, not only for the radial part of the wave function of free motion, but also for motion (with positive energy) in any field which falls off sufficiently rapidly with distance.\footnote{As we shall show in \hyperref[sec:124]{\S~124}, the field must decrease more rapidly than 1/r.} At large distances we can neglect both the field and the centrifugal energy in Schrödinger's equation, and there remains the approximate equation
+\begin{equation*}\archiveformula{\frac{1}{r} \frac{\mathrm{d}^{2} (r R_{k l})}{\mathrm{d} r^{2}} + k^{2} R_{k l} = 0.}\end{equation*}
+
+The general solution of this equation is
+\begin{equation*}\archiveformula{R_{k l} \approx \frac{2 \sin (k r - \frac{1}{2} l \pi + \delta_{l})}{r},}\tag{33.20}\label{eq:33.20}\end{equation*}
+where \(\delta_{l}\) is a constant, called the phase shift, and the common factor is chosen in accordance with the normalization of the wave function on the “ \(k/2\pi\) scale”. \(^\ddagger\) The constant phase shift \(\delta_{l}\) is determined by the boundary condition ( \(R_{kl}\) is finite as \(r \to 0\) ); to do this, the exact Schrödinger’s equation must be solved, and \(\delta_{l}\) cannot be calculated in a general form. The phase shifts \(\delta_{l}\) are, of course, functions of both \(l\) and \(k\), and are an important property of the eigenfunctions of the continuous spectrum.
+
+\archivenote{\(\dagger\) The term \(-\frac{1}{2}l\pi\) in the argument of the sine is added so that \(\delta_{l}=0\) when the field is absent. Since the sign of the wave function as a whole is not significant, the phase shifts \(\delta_{l}\) are determined to within \(n\pi\) (not \(2n\pi\) ). Their values may therefore always be chosen in the range between 0 and \(\pi\).}

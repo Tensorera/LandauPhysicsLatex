@@ -1,0 +1,44 @@
+\archiveproblems{Problems}
+
+% Source PDF p. 378
+\noindent \textbf{PROBLEM 1.} Find the correlation function \(v(r)\) in a Bose liquid at distances \(r \gtrsim \hbar u / T\) and temperatures \(T \ll T_{\lambda}\).
+
+\noindent \textbf{SOLUTION.} The required correlation function is determined by the form factor for \(k \sim 1/r \lesssim T/\hbar u \ll 1/a\), for which the liquid has a phonon energy spectrum. When \(T \neq 0\), \(\sigma(\omega, k)\) contains a term in \(\delta(\omega + ku)\) corresponding to phonon absorption, as well as one in \(\delta(\omega - ku)\) corresponding to phonon emission. The coefficients in these terms can be found from \eqref{eq:86.14} and \eqref{eq:87.3}:
+\begin{equation*}\archiveformula{\sigma (\omega , k) = \frac{\pi \hbar k}{m u} [ 1 - e^{- \hbar k u / T} ]^{- 1} \left\{\delta(\omega - k u) + e^{- \hbar k u / T} \delta(\omega + k u) \right\}.}\tag{1}\end{equation*}
+
+Integration of this expression gives
+\begin{equation*}\archiveformula{\sigma (k) = \frac{\hbar k}{2 m u} \coth \frac{\hbar k u}{2 T}}\tag{2}\end{equation*}
+and hence
+\begin{equation*}\archiveformula{\begin{array}{l} \nu (r) = \int e^{i k. r} \sigma (k) \frac{d^{3} k}{(2 \pi)^{3}} \\ = \frac{\hbar}{8 \pi^{2} i m u r} \int_{- \infty}^{\infty} e^{i k r} k^{2} \coth \frac{\hbar k u}{2 T} d k. \end{array}}\end{equation*}
+
+By completing the contour of integration with respect to \(k\) by an infinite semicircle in the upper half-plane of complex \(k\), we reduce the integral to a sum of residues at the poles (which lie on the imaginary axis). For \(r \gg \hbar u / T\), the main contribution to the integral comes from the residue at the pole \(\hbar ku / 2T = i\pi\):
+\begin{equation*}\archiveformula{\nu (r) = - \frac{2 \pi T^{3}}{m u^{4} \hbar^{2} r} \exp \left(- \frac{2 \pi T r}{\hbar u}\right).}\tag{3}\end{equation*}
+
+With the condition \(aT / \hbar u \ll 1\), the characteristic decay length for the function \(v(r)\) is much greater than the interatomic distances over which effects decay that are due to the direct interaction between atoms. In formula (3), \(\hbar\) is essentially involved, and the correlation described by this formula is therefore a quantum effect. In the derivation, the contribution from the van der Waals forces has been neglected. It follows from the results of \hyperref[sec:83]{\S~83} that this contribution has a power-law form and predominates at sufficiently large distances. The distances at which (3) is replaced by \eqref{eq:83.16} depend on the specific relation between the coefficients, but a range of applicability of formula (3) always exists at sufficiently low temperatures, since at the limit of this range with \(r \sim \hbar u / T\), according to (3) \(v \propto T^4\), and according to \eqref{eq:83.16} \(v \propto T^7\).
+
+\noindent \textbf{PROBLEM 2.} Find the limiting form (at large distances) of the correlation function for the fluctuations of the condensate wave function in a Bose superfluid (P. C. Hohenberg and P. C. Martin 1965).
+
+\noindent \textbf{SOLUTION.} In the long-wave limit, the strongest fluctuations are those of the condensate wave function \(\Phi\), since they involve only the relatively small energy of the macroscopic superfluid motion. The corresponding contribution to the total thermodynamic potential \(\Omega\) of the liquid (in a volume \(V\) with given \(T\) and \(\mu\) ) is
+\begin{equation*}\archiveformula{\delta \Omega = \int \frac{1}{2} \varrho_{s} \mathbf{v}_{s}^{2} d V = \frac{\hbar^{2} \varrho_{s}}{2 m^{2}} \int(\nabla \Phi)^{2} d V.}\end{equation*}
+
+Expressing \(\delta \Phi\) as a Fourier series,
+\begin{equation*}\archiveformula{\delta \Phi = \sum_{\mathbf{k}} \delta \Phi_{\mathbf{k}} e^{i \mathbf{k}. \mathbf{r}}, \quad \delta \Phi_{- \mathbf{k}} = \delta \Phi_{\mathbf{k}}^{*},}\end{equation*}
+% Source PDF p. 379
+we obtain
+\begin{equation*}\archiveformula{\delta \Omega = \frac{\hbar^{2}}{2 m^{2}} \varrho_{s} V \sum_{\mathbf{k}} k^{2} | \delta \Phi_{\mathbf{k}} |^{2}}\end{equation*}
+and hence the mean square fluctuations
+\begin{equation*}\archiveformula{\langle | \delta \Phi_{k} |^{2} \rangle = T m^{2} / V \hbar^{2} \varrho_{s} k^{2};}\tag{4}\end{equation*}
+the calculations are exactly similar to those in Part 1, § 146. The contribution of these fluctuations to the one-time correlation function
+\begin{equation*}\archiveformula{G (r) = \langle \delta \Xi (0)   \delta \Xi (\mathbf{r}) \rangle}\end{equation*}
+is
+\begin{equation*}\archiveformula{G (r) \approx n_{0} \langle \delta \Phi (0)   \delta \Phi (\mathbf{r}) \rangle = T n_{0} m^{2} / 4 \pi \hbar^{2} \varrho_{s} r.}\end{equation*}
+
+Thus \(G(r)\) decreases by a power law at large distances. The contribution from fluctuations of the condensate density \(n_{0}\) decreases exponentially there. The two contributions are comparable at \(r \sim r_{c}\); at distances \(r \ll r_{c}\), they jointly follow (at temperatures near the \(\lambda\) -point) the law
+\begin{equation*}\archiveformula{G (r) \propto r^{- (1 + \xi)},}\tag{6}\end{equation*}
+where \(\zeta\) is the appropriate critical index. The correlation radius \(r_{c}\) may be defined as the distance at which the asymptotic form (5) is replaced by (6):
+\begin{equation*}\archiveformula{r_{c}^{\zeta} \propto \varrho_{s} / n_{0}.}\end{equation*}
+
+With the critical indices \(\beta\) and \(\nu\), which describe the temperature dependence of \(n_{0}\) and \(r_{e}\) according to \eqref{eq:28.1} and \eqref{eq:28.3}, we find that
+\begin{equation*}\archiveformula{\varrho_{s} \propto (T_{\lambda} - T)^{2 \beta - \nu \zeta}.}\end{equation*}
+
+With the known relations between the critical indices \(\alpha, \beta, \nu, \zeta\) (see Part 1, §§ 148, 149), we can easily see that this result agrees with \eqref{eq:28.4}.

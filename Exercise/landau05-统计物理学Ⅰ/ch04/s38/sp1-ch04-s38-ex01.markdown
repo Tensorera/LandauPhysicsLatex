@@ -1,0 +1,57 @@
+## 题面
+
+> [中文第 5 卷 · §38 · 第 1 题 · 原书 PDF 第 114 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s38-problems.tex) / [英文第 5 卷 · §38 · 第 1 题 · 原书 PDF 第 133 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s38-problems.tex)
+
+一个半径为 $R$、长度为 $l$ 的圆柱形容器以角速度 $\Omega$ 绕自身的轴转动。容器内共有 $N$ 个气体分子。求气体达到平衡后的密度分布。
+
+## 解答
+
+### 解题思路
+
+在随容器转动的参考系中，气体处于平衡，离心力可以用一个随半径变化的势能表示。先用玻尔兹曼因子求数密度的径向依赖，再对整个圆柱积分，使分子总数等于 $N$。
+
+### 离心势与数密度归一化
+
+设 $m$ 为分子质量，$r$ 为到轴线的距离，温度 $T$ 取能量单位，即 $k_B=1$。在共转系中，离心力沿径向向外，大小为 $m\Omega^2r$。取轴线处势能为零，由 $-\mathrm du/\mathrm dr=m\Omega^2r$ 得
+
+$$
+u(r)=-\frac12m\Omega^2r^2.
+$$
+
+对本节所讨论的经典理想气体，数密度满足 $n(r)=A\exp[-u(r)/T]$。令 $\alpha=m\Omega^2/(2T)$，圆柱内半径在 $r$ 与 $r+\mathrm dr$ 之间的体积为 $2\pi l r\,\mathrm dr$，所以
+
+$$
+N=2\pi l A\int_0^R r\,e^{\alpha r^2}\,\mathrm dr
+=\frac{\pi l A}{\alpha}\bigl(e^{\alpha R^2}-1\bigr).
+$$
+
+解出 $A$ 后得到
+
+$$
+\boxed{
+n(r)=\frac{Nm\Omega^2}{2\pi Tl}
+\frac{\exp\!\bigl(m\Omega^2r^2/(2T)\bigr)}
+{\exp\!\bigl(m\Omega^2R^2/(2T)\bigr)-1},
+\qquad 0\le r\le R.
+}
+$$
+
+质量密度为 $\rho(r)=mn(r)$。分母来自积分的上限 $R$，英文材料末式中的 $r$ 应为 $R$。当 $\Omega\to0$ 时，$e^{\alpha R^2}-1\sim\alpha R^2$，数密度回到均匀值 $N/(\pi R^2l)$。当 $\Omega\ne0$ 时，数密度随 $r$ 增大。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. It has been mentioned in § 34 that the rotation of a body as a whole is equivalent to the presence of an external field with potential energy $-\frac{1}{2}m\Omega^{2}r^{2}$ (where r is the distance from the axis of rotation). The gas density is therefore
+
+$$
+n (r) = A e ^ {m \Omega^ {2} r ^ {2} / 2 T}.
+$$
+
+Normalisation gives
+
+$$
+n (r) = \frac {N m \Omega^ {2} e ^ {m \Omega^ {2} r ^ {2} / 2 T}}{2 \pi T l (e ^ {m \Omega^ {2} r ^ {2} / 2 T} - 1)}.
+$$
+
+---

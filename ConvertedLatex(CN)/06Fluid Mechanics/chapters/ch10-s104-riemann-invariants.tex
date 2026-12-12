@@ -1,0 +1,79 @@
+\setcounter{section}{103}\section{黎曼不变量}\label{sec:104}
+
+% Source PDF p. 461
+一般而言, 任意的小扰动会沿 \(xt\) 平面上从给定点出发的全部三条特征线 \((C_{+}, C_{-}, C_{0})\) 传播. 但是, 任意扰动都可以分解为若干部分, 使每一部分只沿一条特征线传播.
+
+首先考虑等熵气流. 我们写出连续性方程和欧拉方程:
+\begin{equation*}\archiveformula{\frac{\partial p}{\partial t} + v \frac{\partial p}{\partial x} + \rho c^{2} \frac{\partial v}{\partial x} = 0,}\end{equation*}
+\begin{equation*}\archiveformula{\frac{\partial v}{\partial t} + v \frac{\partial v}{\partial x} + \frac{1}{\rho} \frac{\partial p}{\partial x} = 0,}\end{equation*}
+
+在连续性方程中已经按照
+\begin{equation*}\archiveformula{\frac{\partial \rho}{\partial t} = \left(\frac{\partial \rho}{\partial p}\right)_{s} \frac{\partial p}{\partial t} = \frac{1}{c^{2}} \frac{\partial p}{\partial t}, \quad \frac{\partial \rho}{\partial x} = \frac{1}{c^{2}} \frac{\partial p}{\partial x}}\end{equation*}
+
+把密度的导数代换为压强的导数. 第一个方程除以 \(\pm \rho c\) 并与第二个方程相加, 得到
+\begin{equation*}\archiveformula{\frac{\partial v}{\partial t} \pm \frac{1}{\rho c} \frac{\partial p}{\partial t} + \left(\frac{\partial v}{\partial x} \pm \frac{1}{\rho c} \frac{\partial p}{\partial x}\right) (v \pm c) = 0.}\tag{104.1}\label{eq:104.1}\end{equation*}
+
+然后, 我们引入量
+\begin{equation*}\archiveformula{J_{+} = v + \int \frac{\mathrm{d} p}{\rho c}, \quad J_{-} = v - \int \frac{\mathrm{d} p}{\rho c},}\tag{104.2}\label{eq:104.2}\end{equation*}
+
+作为新的未知函数, 这些量称为黎曼不变量. 我们还记得, 在等熵流中, \(\rho\) 和 \(c\) 都是 \(p\) 的确定函数, 所以这里的积分也有确定的意义. 对于多方气体,
+\begin{equation*}\archiveformula{J_{+} = v + \frac{2}{\gamma - 1} c, \quad J_{-} = v - \frac{2}{\gamma - 1} c.}\tag{104.3}\label{eq:104.3}\end{equation*}
+
+引入这些量后, 运动方程变为以下简单形式:
+\begin{equation*}\archiveformula{\left[ \frac{\partial}{\partial t} + (v + c) \frac{\partial}{\partial x} \right] J_{+} = 0, \quad \left[ \frac{\partial}{\partial t} + (v - c) \frac{\partial}{\partial x} \right] J_{-} = 0.}\tag{104.4}\label{eq:104.4}\end{equation*}
+
+作用于 \(J_{+}\) 和 \(J_{-}\) 的微分算子恰好是在 \(xt\) 平面上沿特征线 \(C_{+}\) 和 \(C_{-}\) 的微分算子. 我们于是看出, 量 \(J_{+}\) 和 \(J_{-}\) 分别沿各自的特征线 \(C_{+}\) 和 \(C_{-}\) 保持不变. 也可以说, 量 \(J_{+}\) 的小扰动只沿特征线 \(C_{+}\) 传播, 而 \(J_{-}\) 的小扰动只沿特征线 \(C_{-}\) 传播.
+
+在非等熵流的一般情形下，方程 \eqref{eq:104.1} 不能写为 \eqref{eq:104.4} 的形式，因为 \(\mathrm{dp} / \rho c\) 不是全微分。但是，这些方程仍然可以把只沿某一族特征线传播的扰动分开. 这样的扰动具有 \(\delta v \pm \delta p / \rho c\) 的形式, 其中 \(\delta v\) 和 \(\delta p\) 是速度和压强的任意的小扰动. 这些扰动的传播可由线性方程描述:
+% Source PDF p. 462
+\begin{equation*}\archiveformula{\left[ \frac{\partial}{\partial t} + (v \pm c) \frac{\partial}{\partial x} \right] \left(\delta v \pm \frac{\delta p}{\rho c}\right) = 0.}\tag{104.5}\label{eq:104.5}\end{equation*}
+为了得到描述小扰动的封闭的运动方程组, 再补充绝热方程
+\begin{equation*}\archiveformula{\left[ \frac{\partial}{\partial t} + v \frac{\partial}{\partial x} \right] \delta s = 0,}\tag{104.6}\label{eq:104.6}\end{equation*}
+
+它表示扰动量 \(\delta s\) 沿特征线 \(C_0\) 传播. 任意一个小扰动总可以分解为上述三种互相独立的部分.
+
+与公式 \eqref{eq:101.4} 相比即可看出, 黎曼不变量 \eqref{eq:104.2} 就是简单波中在整个流动区域内始终保持不变的量: 在向右传播的简单波中, \(J_{-}\) 保持不变, 而在向左传播的简单波中, \(J_{+}\) 保持不变. 从数学观点来看, 这是简单波的基本性质. 特别地, 由此可以得出前一节所述的性质: 一族特征线是直线. 例如, 设简单波向右传播. 每一条特征线 \(C_{+}\) 有一个保持不变的 \(J_{+}\) 值, 此外, 量 \(J_{-}\) 在整个区域内处处相同, 所以在特征线 \(C_{+}\) 上也保持不变. 但既然 \(J_{+}\) 和 \(J_{-}\) 这两个量都保持不变, 所以 \(v\) 和 \(p\) (以及其余所有的量) 也是不变的. 特征线 \(C_{+}\) 的这个性质直接表明它们是直线, 这个结果在 \hyperref[sec:103]{\S~103} 中已经得到.
+
+如果 \(xt\) 平面上两个相邻区域中的流动是由运动方程的两个不同的解析解描述的, 则这两个区域之间的分界线是一条特征线. 其实, 这条分界线是某些量的导数的间断线, 即某个弱间断, 它必然与某一条特征线重合.
+
+简单波的下述性质在一维等熵流理论中至关重要: 在与均匀流 \(v = \text{const}\),
+
+\(p = \mathrm{const})\) 区域相邻的区域中, 流动一定是简单波.
+
+很容易证明这个结论. 在 \(xt\) 平面上, 设我们所关心的 1 区与右面的均匀流区域 2 相邻 (\hyperref[fig:88]{图 88}). 显然, 两个不变量 \(J_{+}\) 和 \(J_{-}\) 在 2 区中都是常量, 这两族特征线都是直线. 这两个区域之间的分界线是一条特征线 \(C_{+}\), 并且一个区域中的特征线 \(C_{+}\) 不会进入另一个区域. 但是, 特征线 \(C_{-}\) 可以从一个区域连续地进入另一个区域, 这一族
+
+1. 简单波
+
+\phantomsection\label{fig:88}\archiveimage{0.404}{p0462-2655.jpg}\archivecaption{\hyperref[fig:88]{图88}}
+
+特征线从2区带着不变的 \(J_{-}\) 值进入1区, 并完全覆盖后者. 因此, \(J_{-}\) 在整个1区中都是常量, 这里的流动因而是简单波.
+
+某些确定的量沿特征线保持不变, 这种性质有助于我们说明如何提出流体动力学方程组初始条件和边界条件的一般问题. 在各种具体的物理问题中,选取这些条件通常不会引起疑问, 它们直接取决于一些物理上的考虑. 然而在更复杂的问题中, 基于特征线一般性质的一些数学上的考虑也有好处.
+
+% Source PDF p. 463
+为明确起见, 我们来讨论一维等熵气流. 从纯数学观点来看, 气体动力学问题通常归结为: 已知 \(xt\) 平面上两条给定曲线 (\hyperref[fig:89]{图89}(a)中的 \(OA\) 和 \(OB\) ) 上的边界条件, 需要确定这两条曲线之间区域内的两个未知函数 (例如 \(v\) 和 \(p\) ). 问题是, 在这些曲线上应当给出多少个量的值. 因为从每一条曲线上的每一点都可以引出两条特征线 \(C_{+}\) 和 \(C_{-}\), 所以该曲线相对于这些特征线方向 (在
+
+\phantomsection\label{fig:89}\archiveimage{0.372}{p0463-2662.jpg}\archivecaption{\hyperref[fig:89]{图89}}
+
+\archiveimage{0.190}{p0463-2663.jpg}
+
+\hyperref[fig:89]{图 89} 中由箭头表示)\footnote{在 \(xt\) 平面上, 从给定点引出的特征线指向 \(t\) 增加的方向.} 的位置变得非常重要。可能出现两种情形：两条特征线或者位于该曲线的同一侧，或者分别位于它的两侧。在\hyperref[fig:89]{图 89}(a) 中，曲线 OA 属于第一种情形，OB 属于第二种情形。显然，为了在区域 AOB 中完全确定未知函数，
+
+应当在曲线 \(OA\) 上给出两个量 (例如不变量 \(J_{+}\) 和 \(J_{-}\) ) 的值, 而在曲线 \(OB\) 上只需给出一个量的值. 其实, 第二个量的值将由相应特征线族从曲线 \(OA\) “传递”到曲线 \(OB\), 所以不能任意给定\footnote{我们举出一个实例来具体说明这种情形：活塞沿无穷长管道向里或向外运动时形成的气流。这里讨论的问题是，在 \(xt\) 平面上两条曲线之间的区域内求解气体动力学方程，这两条曲线分别是 \(x\) 轴的右半部分和表示活塞运动的曲线 \(x = X(t)\) (\hyperref[fig:86]{图86}, 87). 在第一条曲线上给定两个量的值（给定初始条件：当 \(t = 0\) 时 \(v = 0, p = p_0\) ），而在第二条曲线上只需给定一个量的值（给定 \(v = u\) ，其中 \(u(t)\) 为活塞的速度）。}. 类似地, \hyperref[fig:89]{图 89}(b), (c) 分别给出两条曲线上各给出一个量或两个量的情形.
+
+还应当指出, 如果边界曲线与任何一条特征线重合, 在这条曲线上就根本不能任意给出两个独立量的值, 因为它们的值满足一个条件——相应的黎曼不变量为常数.
+
+在非等熵流的一般情形下，可以采用类似方法讨论如何给出边界条件的问题.
+
+我们在上面讨论的一维流动的特征线都是 \(xt\) 平面上的曲线. 但是, 也可以在用来描述流动的其他任何两个变量的平面上定义特征线. 例如, 可以考虑 \(vc\) 平面上的特征线. 对于等熵流, 这些特征线的方程可由带有任意常量的等式 \(J_{+} = \mathrm{const}\), \(J_{-} = \mathrm{const}\) 给出 (我们将把这些特征线记为 \(\Gamma_{+}\) 和 \(\Gamma_{-}\) ). 于是, 根据 \eqref{eq:104.3}, 这些特征线在多方气体的情形下是两族平行直线 (\hyperref[fig:90]{图 90}).
+
+% Source PDF p. 464
+值得指出的是, 这些特征线完全取决于所给运动介质 (气体) 的性质, 而与运动方程组的具体的解无关. 这是因为, 以 \(v, c\) 为自变量的等熵流方程 (见
+
+下一节) 是一个二阶线性偏微分方程, 其系数只依赖于自变量.
+
+xt 平面上的特征线和 vc 平面上的特征线彼此对应，这种对应关系可由运动方程组的给定解给出，但根本不必是一一对应的。例如，一个给定的简单波在 vc 平面上只对应一条特征线，即该简单波在 xt 平面上的所有特征线都对应这一条特征线。于是，
+
+\phantomsection\label{fig:90}\archiveimage{0.395}{p0464-2681.jpg}\archivecaption{\hyperref[fig:90]{图90}}
+
+对于向右传播的行波, 它是特征线 \(\Gamma_{-}\) 中的一条, 并且特征线 \(C_{-}\) 对应整条特征线 \(\Gamma_{-}\), 而特征线 \(C_{+}\) 对应特征线 \(\Gamma_{-}\) 上的单独一些点.

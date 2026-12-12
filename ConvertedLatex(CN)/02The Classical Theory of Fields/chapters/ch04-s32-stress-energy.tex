@@ -1,0 +1,104 @@
+\setcounter{section}{31}\section{能量动量张量}\label{sec:32}
+
+% Source PDF p. 99
+在上一节中我们已经求出电磁场能量的表达式. 现在我们来求出这个式子及场的动量的四维形式. 为简便起见, 我们现在只考虑无电荷的电磁场. 为了以后的应用 (对于引力场的应用), 也为了简化计算, 我们在一般形式下进行推导, 而不将体系的具体类型特殊化.
+
+我们考虑一个任意体系，它的作用量积分为
+\begin{equation*}\archiveformula{S = \int \Lambda \left(q, \frac{\partial q}{\partial x^{i}}\right) \mathrm{d} V \mathrm{d} t = \frac{1}{c} \int \Lambda \mathrm{d} \Omega ,}\tag{32.1}\label{eq:32.1}\end{equation*}
+其中 \(\Lambda\) 是一些量 \(q\) （用来描写这个体系的状态）和它们对坐标及时间的一阶导数的某个函数（对于电磁场而言，四维势的分量就是量 \(q\) ）；为简便起见，这里我们只写了一个 \(q\) 。我们应注意，空间积分 \(\int \Lambda \mathrm{d}V\) 是这个体系的拉格朗日量，所以 \(\Lambda\) 可以认为是拉格朗日量的“密度”。体系的封闭性的数学表示是 \(\Lambda\) 与 \(x^i\) 不存在任何明显关系，这同封闭力学体系的拉格朗日量不显含时间相似。
+
+按照最小作用量原理，运动方程（假如我们研究某种场，它就是场方程）可以通过变分 \(S\) 来得到. 我们有（为简便起见，我们用符号 \(q_{i} \equiv \partial q / \partial x^{i}\) ）
+\begin{equation*}\archiveformula{\begin{array}{r l} \delta S & = \frac{1}{c} \int \left(\frac{\partial \Lambda}{\partial q} \delta q + \frac{\partial \Lambda}{\partial q_{, i}} \delta q_{, i}\right) \mathrm{d} \Omega = \\ & = \frac{1}{c} \int \left[ \frac{\partial \Lambda}{\partial q} \delta q + \frac{\partial}{\partial x^{i}} \left(\frac{\partial \Lambda}{\partial q_{, i}} \delta q\right) - \delta q \frac{\partial}{\partial x^{i}} \frac{\partial \Lambda}{\partial q_{, i}} \right] \mathrm{d} \Omega = 0. \end{array}}\end{equation*}
+
+被积函数内的第二项经过用高斯定理变换后，在整个空间内取积分将等于零，如是我们就得到下面的“运动方程”：
+\begin{equation*}\archiveformula{\frac{\partial}{\partial x^{i}} \frac{\partial \Lambda}{\partial q_{, i}} - \frac{\partial \Lambda}{\partial q} = 0}\tag{32.2}\label{eq:32.2}\end{equation*}
+
+(当然应当理解为遍历重复的指标 i 求和).
+
+其余的推导与在力学中推导能量守恒定律的过程相似. 亦即写出
+\begin{equation*}\archiveformula{\frac{\partial \Lambda}{\partial x^{i}} = \frac{\partial \Lambda}{\partial q} \frac{\partial q}{\partial x^{i}} + \frac{\partial \Lambda}{\partial q_{, k}} \frac{\partial q_{, k}}{\partial x^{i}}.}\end{equation*}
+
+将\eqref{eq:32.2}式代入，并注意 \(q_{,k,i} = q_{,i,k}\) ，我们便得到
+\begin{equation*}\archiveformula{\frac{\partial \Lambda}{\partial x^{i}} = \frac{\partial}{\partial x^{k}} \left(\frac{\partial \Lambda}{\partial q_{, k}}\right) q_{, i} + \frac{\partial \Lambda}{\partial q_{, k}} \frac{\partial q_{, i}}{\partial x^{k}} = \frac{\partial}{\partial x^{k}} \left(q_{, i} \frac{\partial \Lambda}{\partial q_{, k}}\right).}\end{equation*}
+
+另一方面，我们可以写
+\begin{equation*}\archiveformula{\frac{\partial \Lambda}{\partial x^{i}} = \delta_{i}^{k} \frac{\partial \Lambda}{\partial x^{k}},}\end{equation*}
+% Source PDF p. 100
+所以，引入符号
+\begin{equation*}\archiveformula{T_{i}^{k} = q_{, i} \frac{\partial \Lambda}{\partial q_{, k}} - \delta_{i}^{k} \Lambda ,}\tag{32.3}\label{eq:32.3}\end{equation*}
+
+我们可以将上面的关系式写成
+\begin{equation*}\archiveformula{\frac{\partial T_{i}^{k}}{\partial x^{k}} = 0.}\tag{32.4}\label{eq:32.4}\end{equation*}
+
+我们应注意，假如不是一个而有几个量 \(q^{(l)}\) ，那么，代替\eqref{eq:32.3}我们可以写
+\begin{equation*}\archiveformula{T_{i}^{k} = \sum_{l} q_{, i}^{(l)} \frac{\partial \Lambda}{\partial q_{, k}^{(l)}} - \delta_{i}^{k} \Lambda .}\tag{32.5}\label{eq:32.5}\end{equation*}
+
+但是在 \hyperref[sec:29]{\S~29} 中我们已经看出，方程 \(\partial A^k / \partial x^k = 0\) ，亦即一个矢量的四维散度等于零，就相当于说这个矢量在超曲面（这个超曲面包括整个三维空间）上的积分 \(\int A^k \mathrm{d}S_k\) 守恒。显然类似的结果对于张量的散度也是成立的。方程 \eqref{eq:32.4} 就相当于说，矢量
+\begin{equation*}\archiveformula{P^{i} = \mathrm{const} \cdot \int T^{i k} \mathrm{d} S_{k}}\end{equation*}
+是守恒的.
+
+这个矢量必定与体系的四维动量矢量相同. 我们这样来选择积分号前面的常数, 使矢量 \(P^i\) 的时间分量 \(P^0\) 按照前面的定义等于这个体系的能量乘以 \(1 / c\). 为此, 我们要注意, 如果积分在超平面 \(x^0 = \mathrm{const}\) 上进行, 就有:
+\begin{equation*}\archiveformula{P^{0} = \mathrm{const} \cdot \int T^{0 k} \mathrm{d} S_{k} = \mathrm{const} \cdot \int T^{00} \mathrm{d} V,}\end{equation*}
+
+另一方面，按照\eqref{eq:32.3}式，
+\begin{equation*}\archiveformula{T^{00} = \dot{q} \frac{\partial \Lambda}{\partial \dot{q}} - \Lambda}\end{equation*}
+
+（其中 \(\dot{q} \equiv \partial q / \partial t\) ）。将这个量同通常联系能量与拉格朗日量的公式作比较，可知它应当被认为是体系的能量密度。因此 \(\int T^{00}\mathrm{d}V\) 就是体系的总能量。所以我们应当令 \(\mathrm{const} = 1 / c\) ，最后我们得到体系的四维动量表达式
+\begin{equation*}\archiveformula{P^{i} = \frac{1}{c} \int T^{i k} \mathrm{d} S_{k}.}\tag{32.6}\label{eq:32.6}\end{equation*}
+
+张量 \(T^{ik}\) 称为体系的能量动量张量.
+
+必须指出，张量 \(T^{ik}\) 的定义实质上不是唯一的。事实上，如果 \(T^{ik}\) 由方程(32.3）定义，那么任何其他形如
+\begin{equation*}\archiveformula{T^{i k} + \frac{\partial}{\partial x^{l}} \psi^{i k l}, \quad \psi^{i k l} = - \psi^{i l k}}\tag{32.7}\label{eq:32.7}\end{equation*}
+% Source PDF p. 101
+的张量也将满足方程\eqref{eq:32.4}，因为张量 \(\psi^{ikl}\) 对于指标 \(k, l\) 的反对称性，我们恒有 \(\partial^2\psi^{ikl} / \partial x^k\partial x^l = 0\) 。体系的四维总动量在这种情况下一般不改变，因为按照\eqref{eq:6.17}我们可以写出
+\begin{equation*}\archiveformula{\int \frac{\partial \psi^{i k l}}{\partial x^{l}} \mathrm{d} S_{k} = \frac{1}{2} \int \left(\mathrm{d} S_{k} \frac{\partial \psi^{i k l}}{\partial x^{l}} - \mathrm{d} S_{l} \frac{\partial \psi^{i k l}}{\partial x^{k}}\right) = \frac{1}{2} \oint \psi^{i k l} \mathrm{d} f_{k l}^{*},}\end{equation*}
+
+此处，等式左边的积分遍及一超曲面，而右边积分应遍及“包围”此超曲面的（普通）曲面。这个曲面在三维空间中显然是在无穷远处，而因为场或粒子在无穷远处都不存在，所以这个积分为零。因此体系的四维动量是唯一决定了的量。
+
+为了唯一地确定张量 \(T^{ik}\) ，我们可以利用这样一个条件，即体系的四维角动量张量（见 \hyperref[sec:14]{\S~14}）可借助于下式用四维动量来表示：
+\begin{equation*}\archiveformula{M^{i k} = \int(x^{i} \mathrm{d} P^{k} - x^{k} \mathrm{d} P^{i}) = \frac{1}{c} \int(x^{i} T^{k l} - x^{k} T^{i l}) \mathrm{d} S_{l},}\tag{32.8}\label{eq:32.8}\end{equation*}
+
+就是说，体系的角动量“密度”可按普通公式以动量的“密度”表示之.
+
+很容易确定能量动量张量应当满足些什么条件，才能做到这一点。如我们已经知道的，角动量守恒定律可以用 \(M^{ik}\) 的积分号内表达式的散度等于零来表示。因此
+\begin{equation*}\archiveformula{\frac{\partial}{\partial x^{l}} (x^{i} T^{k l} - x^{k} T^{i l}) = 0.}\tag{32.9}\label{eq:32.9}\end{equation*}
+
+注意到 \(\partial x^{i} / \partial x^{l} = \delta_{l}^{i}\) ，而 \(\partial T^{kl} / \partial x^l = 0\) ，我们可由此得到
+\begin{equation*}\archiveformula{\delta_{l}^{i} T^{k l} - \delta_{l}^{k} T^{i l} = T^{k i} - T^{i k} = 0,}\end{equation*}
+或
+\begin{equation*}\archiveformula{T^{i k} = T^{k i},}\tag{32.10}\label{eq:32.10}\end{equation*}
+即能量动量张量必须是对称的.
+
+我们要注意，一般地说，用公式\eqref{eq:32.5}定义的 \(T^{ik}\) 并不是对称的，但是加上了带合适 \(\psi^{ikl}\) 的变换\eqref{eq:32.7}以后，就可使它变为一个对称张量。以后（\hyperref[sec:94]{\S~94}）我们可以看出，有一个直接的方法去求得对称张量 \(T^{ik}\) 。
+
+上面已经说过，假如我们将\eqref{eq:32.6}的积分在超平面 \(x^0 = \mathrm{const}\) 上进行，那么， \(P^i\) 就取下面的形式：
+\begin{equation*}\archiveformula{P^{i} = \frac{1}{c} \int T^{i 0} \mathrm{d} V,}\tag{32.11}\label{eq:32.11}\end{equation*}
+
+此处的积分遍及整个（三维）空间. 既然 \(P^i\) 的空间分量构成体系的三维动量矢量而且时间分量是它的能量乘以 \(1 / c\), 那么分量为
+\begin{equation*}\archiveformula{\frac{1}{c} T^{10}, \quad \frac{1}{c} T^{20}, \quad \frac{1}{c} T^{30}}\end{equation*}
+% Source PDF p. 102
+的矢量可以称为动量密度，而量
+\begin{equation*}\archiveformula{W = T^{00}}\end{equation*}
+则称为能量密度.
+
+为了明白 \(T^{ik}\) 其余分量的意义，我们将守恒方程\eqref{eq:32.4}分成空间和时间部分：
+\begin{equation*}\archiveformula{\frac{1}{c} \frac{\partial T^{00}}{\partial t} + \frac{\partial T^{0 \alpha}}{\partial x^{\alpha}} = 0, \quad \frac{1}{c} \frac{\partial T^{\alpha 0}}{\partial t} + \frac{\partial T^{\alpha \beta}}{\partial x^{\beta}} = 0.}\tag{32.12}\label{eq:32.12}\end{equation*}
+
+我们将这两个方程在空间的一个体积内 \(V\) 积分. 从第一个方程得到
+\begin{equation*}\archiveformula{\frac{1}{c} \frac{\partial}{\partial t} \int T^{00} \mathrm{d} V + \int \frac{\partial T^{0 \alpha}}{\partial x^{\alpha}} \mathrm{d} V = 0,}\end{equation*}
+
+用高斯定理变换第二个积分，则得
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \int T^{00} \mathrm{d} V = - c \oint T^{0 \alpha} \mathrm{d} f_{\alpha},}\tag{32.13}\label{eq:32.13}\end{equation*}
+
+此式右边的积分应该在包围体积 V 的曲面上取 \((\mathrm{d}f_{x},\allowbreak \mathrm{d}f_{y},\allowbreak \mathrm{d}f_{z})\) 是面元 df 的三维矢量的分量）。左边的式子是体积 V 中所含的能量随时间的改变率；因此，右边的式子显然是穿过体积 V 的边界面的能量，而带分量
+\begin{equation*}\archiveformula{c T^{01}, \quad c T^{02}, \quad c T^{03}}\end{equation*}
+的矢量 S 则是能流密度——单位时间内穿过单位面积的能量. 因此, 我们得到如下重要结论, 即由量 \(T^{ik}\) 的张量特性表示的相对论不变性要求, 自动导致了能流和动量密度之间的确定关系: 能流密度等于动量密度乘以 \(c^{2}\).
+
+从\eqref{eq:32.12}的第二个方程，我们可同样地求得
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \int \frac{1}{c} T^{\alpha_{0}} \mathrm{d} V = - \oint T^{\alpha \beta} \mathrm{d} f_{\beta}.}\tag{32.14}\label{eq:32.14}\end{equation*}
+
+式子的左边是体系在单位时间中体积 \(V\) 内的动量变化，所以 \(\oint T^{\alpha \beta}\mathrm{d}f_{\beta}\) 就是在单位时间内从体积 \(V\) 穿出来的动量，而能量动量张量的 \(T^{\alpha \beta}\) 分量构成三维动量流密度张量；我们记之为 \(-\sigma_{\alpha \beta}\) ，这里 \(\sigma_{\alpha \beta}\) 称为应力张量。能流密度是一个矢量；因为动量流本身是一个矢量，所以动量流密度必须是一个张量（这个张量的分量 \(T^{\alpha \beta}\) 是在单位时间内穿过垂直于 \(x^{\beta}\) 轴的单位面积的动量的 \(\alpha\) 分量）。
+
+我们用下式来指明能量动量张量每个分量的意义：
+\begin{equation*}\archiveformula{T^{i k} = \left( \begin{array}{c c c c} W & S_{x} / c & S_{y} / c & S_{z} / c \\ S_{x} / c & - \sigma_{x x} & - \sigma_{x y} & - \sigma_{x z} \\ S_{y} / c & - \sigma_{y x} & - \sigma_{y y} & - \sigma_{y z} \\ S_{z} / c & - \sigma_{z x} & - \sigma_{z y} & - \sigma_{z z} \end{array} \right).}\tag{32.15}\label{eq:32.15}\end{equation*}

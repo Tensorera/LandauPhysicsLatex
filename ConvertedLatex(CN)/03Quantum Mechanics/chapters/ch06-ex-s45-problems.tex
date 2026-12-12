@@ -1,0 +1,38 @@
+\archiveproblems{习题}
+
+% Source PDF p. 163
+1. 试求一维浅势阱中的能级. 假定它已满足\eqref{eq:45.4}式, 并且积分 \(\int_{-\infty}^{\infty} U \mathrm{d}x\) 是收敛的.
+
+\noindent \textbf{解:}我们先假定能级 \(|E|<<|U|\) ，这个假定将被以后的结果所证实。那么，在下列薛定谔方程的右边
+\begin{equation*}\archiveformula{\frac{\mathrm{d}^{2} \psi}{\mathrm{d} x^{2}} = \frac{2 m}{\hbar^{2}} [ U (x) - E ] \psi ,}\end{equation*}
+
+我们可以略去势阱范围内的 E，并把 \(\psi\) 看作常数，不失其普遍性，可令 \(\psi\) 等于 1：
+\begin{equation*}\archiveformula{\frac{\mathrm{d}^{2} \psi}{\mathrm{d} x^{2}} = \frac{2 m}{\hbar^{2}} U.}\end{equation*}
+
+此式对 \(\mathrm{dx}\) 积分，积分限为 \(\pm x_{1}\) 两点，并且 \(a <   <   x_{1} <   <   1 / \kappa\) ，其中的 \(a\) 为势阱宽度，而 \(\kappa = \sqrt{2m|E|} /\hbar.\) 由于 \(U(x)\) 的积分是收敛的，式右的积分可延伸到从-\(∞\)到+\(∞\)的整个值域：
+\begin{equation*}\archiveformula{\left. \frac{\mathrm{d} \psi}{\mathrm{d} x} \right|_{- x_{1}}^{x_{1}} = \frac{2 m}{\hbar^{2}} \int_{- \infty}^{\infty} U \mathrm{d} x.}\tag{1}\end{equation*}
+
+在远离势阱处，波函数呈 \(\psi = e^{\pm kx}\) 的形式.把它代入(1)式，我们得
+\begin{equation*}\archiveformula{- 2 \kappa = \frac{2 m}{\hbar^{2}} \int_{- \infty}^{\infty} U \mathrm{d} x}\end{equation*}
+或
+\begin{equation*}\archiveformula{\mid E \mid = \frac{m}{2 \hbar^{2}} \left[ \int_{- \infty}^{\infty} U \mathrm{d} x \right]^{2}.}\end{equation*}
+由此可见，能级是一个很小的量，比阱深还高一个数量级（二级小量），与假设相符.
+
+2. 求二维浅势阱 \(U = U(r)\) 中的能级（ \(r\) 为平面中的极坐标）；假定积分 \(\int_0^\infty rU\mathrm{d}r\) 是收敛的。
+
+\noindent \textbf{解:}和上题一样做法,我们得到阱内的方程为
+\begin{equation*}\archiveformula{\frac{1}{r} \frac{\mathrm{d}}{\mathrm{d} r} \left(r \frac{\mathrm{d} \psi}{\mathrm{d} r}\right) = \frac{2 m}{\hbar^{2}} U.}\end{equation*}
+
+此式对 \(r\) 从0到 \(r_1\) 积分（其中的 \(a \ll r_1 \ll 1 / \kappa\) ），结果得
+\begin{equation*}\archiveformula{\left. \frac{\mathrm{d} \psi}{\mathrm{d} r} \right|_{r = r_{1}} = \frac{2 m}{\hbar^{2} r_{1}} \int_{0}^{\infty} r U (r) \mathrm{d} r.}\tag{1}\end{equation*}
+
+在远离势阱处,两维自由运动的方程为
+% Source PDF p. 164
+\begin{equation*}\archiveformula{\frac{1}{r} \frac{\mathrm{d}}{\mathrm{d} r} \left(r \frac{\mathrm{d} \psi}{\mathrm{d} r}\right) + \frac{2 m}{\hbar^{2}} E \psi = 0,}\end{equation*}
+
+它有(无穷远处为零的)解 \(\psi =\) 常数 \(\times \mathrm{H}_0^{(1)}(\mathrm{i}\kappa r)\) ；当这个函数的宗量值很小时， \(\mathrm{H}_0^{(1)}\) 中的首项与 \(\ln \kappa r\) 成正比。记住这一点，我们在 \(r\sim a\) 处，把阱内外的 \(\psi\) 的对数导数等同起来[阱内的 \(\psi\) 对数导数等于(1)式的右边]，得
+\begin{equation*}\archiveformula{\frac{1}{a \ln \kappa a} \approx \frac{2 m}{\hbar^{2} a} \int_{0}^{\infty} U (r) r \mathrm{d} r,}\end{equation*}
+由此得
+\begin{equation*}\archiveformula{\left| E \right| \sim \frac{\hbar^{2}}{m a^{2}} \exp \left\{- \frac{\hbar^{2}}{m} \left| \int_{0}^{\infty} U r \mathrm{d} r \right|^{- 1} \right\}.}\end{equation*}
+
+我们看到,能级比阱深(指数式地)小得很多.

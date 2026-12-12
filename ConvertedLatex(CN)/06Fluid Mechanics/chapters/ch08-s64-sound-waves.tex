@@ -1,0 +1,114 @@
+\setcounter{section}{63}\section{声波}\label{sec:64}
+
+% Source PDF p. 295
+我们开始研究可压缩流体的运动, 首先研究流体中的微小振动. 可压缩流体中的小振幅振动称为声波. 在声波中, 在流体的每一点交替发生压缩和膨胀.
+
+在声波中, 因为振动很小, 所以速度 \(\pmb{v}\) 也很小, 在欧拉方程中就可以忽略 \((\pmb{v} \cdot \nabla) \pmb{v}\) 这一项. 基于同样的原因, 流体中的密度和压强的相对变化也很小. 我们将把变量 \(p\) 和 \(\rho\) 写为以下形式:
+\begin{equation*}\archiveformula{p = p_{0} + p^{\prime}, \quad \rho = \rho_{0} + \rho^{\prime},}\tag{64.1}\label{eq:64.1}\end{equation*}
+式中 \(\rho_0\) 和 \(p_0\) 是流体的平衡密度和平衡压强, 它们处处相同, 而 \(\rho'\) 和 \(p'\) 是声波中的密度变化和压强变化 ( \(\rho' \ll \rho_0\), \(p' \ll p_0\) ).
+
+把 \eqref{eq:64.1} 代入连续性方程
+\begin{equation*}\archiveformula{\frac{\partial \rho}{\partial t} + \operatorname{div} (\rho \boldsymbol{v}) = 0}\end{equation*}
+
+并忽略二阶小量 (此时应认为 \(\rho', p', v\) 是一阶小量), 其形式变为
+\begin{equation*}\archiveformula{\frac{\partial \rho^{\prime}}{\partial t} + \rho_{0} \operatorname{div} \boldsymbol{v} = 0.}\tag{64.2}\label{eq:64.2}\end{equation*}
+
+欧拉方程
+\begin{equation*}\archiveformula{\frac{\partial \boldsymbol{v}}{\partial t} + (\boldsymbol{v} \cdot \nabla) \boldsymbol{v} = - \frac{\nabla p}{\rho}}\end{equation*}
+
+在同样的近似下化为方程
+\begin{equation*}\archiveformula{\frac{\partial \boldsymbol{v}}{\partial t} + \frac{\nabla p^{\prime}}{\rho_{0}} = 0.}\tag{64.3}\label{eq:64.3}\end{equation*}
+
+% Source PDF p. 296
+线性化的运动方程 \eqref{eq:64.2} 和 \eqref{eq:64.3} 适用于声波传播的条件是: 声波中流体点的速度与声速相比是小量, 即 \(v \ll c\). 要想得到这个条件, 可以考虑诸如 \(\rho' \ll \rho_0\) 的要求 (参看下面的公式 \eqref{eq:64.12}).
+
+方程组 \eqref{eq:64.2} 和 \eqref{eq:64.3} 含有未知函数 \(\pmb{v}, p'\) 和 \(\rho'\). 为了消去其中一个未知函数, 我们注意到, 正如理想流体中的任何其他运动一样, 理想流体中的声波是绝热运动. 所以, 压强的微小变化 \(p'\) 和密度的微小变化 \(p'\) 之间的关系为
+\begin{equation*}\archiveformula{p^{\prime} = \left(\frac{\partial p}{\partial \rho_{0}}\right)_{s} \rho^{\prime}.}\tag{64.4}\label{eq:64.4}\end{equation*}
+
+利用这个方程, 在方程 \eqref{eq:64.2} 中把 \(\rho'\) 代换为 \(p'\), 得到
+\begin{equation*}\archiveformula{\frac{\partial p^{\prime}}{\partial t} + \rho_{0} \left(\frac{\partial p}{\partial \rho_{0}}\right)_{s} \operatorname{div} \boldsymbol{v} = 0.}\tag{64.5}\label{eq:64.5}\end{equation*}
+
+含未知量 v 和 \(p'\) 的两个方程 \eqref{eq:64.3} 和 \eqref{eq:64.5} 完全描述了声波.
+
+为了把所有未知量用其中一个未知量表示出来, 方便的做法是按照
+\begin{equation*}\archiveformula{\boldsymbol{v} = \operatorname{grad} \varphi}\end{equation*}
+
+引入速度势. 从方程 \eqref{eq:64.3} 得到 \(p'\) 与 \(\varphi\) 之间的关系式 (为简便起见, 这里和下面将省略 \(p_0\) 和 \(\rho_0\) 的下标)
+\begin{equation*}\archiveformula{p^{\prime} = - \rho \frac{\partial \varphi}{\partial t}.}\tag{64.6}\label{eq:64.6}\end{equation*}
+
+然后从 \eqref{eq:64.5} 得到速度势 \(\varphi\) 所应满足的方程
+\begin{equation*}\archiveformula{\frac{\partial^{2} \varphi}{\partial t^{2}} - c^{2} \Delta \varphi = 0,}\tag{64.7}\label{eq:64.7}\end{equation*}
+其中引入了记号
+\begin{equation*}\archiveformula{c = \sqrt{\left(\frac{\partial p}{\partial \rho}\right)_{s}}.}\tag{64.8}\label{eq:64.8}\end{equation*}
+
+形如 \eqref{eq:64.7} 的方程称为波动方程. 取 \eqref{eq:64.7} 的梯度, 我们得到, 速度 \(\pmb{v}\) 的三个分量都满足同样的方程. 取 \eqref{eq:64.7} 对时间的导数, 我们得到, 压强变化 \(p'\) 也满足波动方程 (所以 \(\rho'\) 也是如此).
+
+考虑这样的声波, 其中所有的量只依赖于一个坐标, 例如 \(x\). 换言之, \(yz\) 平面内的流动是均匀的. 这样的波称为平面波. 波动方程 \eqref{eq:64.7} 化为
+\begin{equation*}\archiveformula{\frac{\partial^{2} \varphi}{\partial x^{2}} - \frac{1}{c^{2}} \frac{\partial^{2} \varphi}{\partial t^{2}} = 0.}\tag{64.9}\label{eq:64.9}\end{equation*}
+为了求解这个方程, 我们引入新变量
+\begin{equation*}\archiveformula{\xi = x - c t, \quad \eta = x + c t}\end{equation*}
+
+% Source PDF p. 297
+来代替 \(x, t\). 容易证明, 在这些变量下, 方程 \eqref{eq:64.9} 的形式变为
+\begin{equation*}\archiveformula{\frac{\partial^{2} \varphi}{\partial \eta \partial \xi} = 0.}\end{equation*}
+
+对 \(\xi\) 积分, 由此求出
+\begin{equation*}\archiveformula{\frac{\partial \varphi}{\partial \eta} = F (\eta),}\end{equation*}
+其中 \(F(\eta)\) 是任意的函数. 再次积分, 得到 \(\varphi = f_{1}(\xi) + f_{2}(\eta)\), 其中 \(f_{1}\) 和 \(f_{2}\) 是任意的函数. 因此,
+\begin{equation*}\archiveformula{\varphi = f_{1} (x - c t) + f_{2} (x + c t).}\tag{64.10}\label{eq:64.10}\end{equation*}
+
+用同样形式的函数还可以描述平面波中的其余各量 \((p', \rho', v)\) 的分布.
+
+为明确起见, 我们来讨论密度. 例如, 设 \(f_{2} = 0\), 则 \(\rho' = f_{1}(x - ct)\). 我们来解释这个解的意义, 它是很明显的. 在每一个平面 \(x = \mathrm{const}\) 内, 密度随时间而变化; 在每一个给定的时刻, 密度对于不同的 \(x\) 是不同的. 显然, 对于满足关系式 \(x - ct = \mathrm{const}\) 即
+\begin{equation*}\archiveformula{x = \mathrm{const} + c t}\end{equation*}
+的坐标 \(x\) 和时刻 \(t\), 密度是相同的. 这表明, 如果流体密度在某一时刻 \(t = 0\) 在某一点具有某一确定值, 则经过一段时间 \(t\) 以后, 在与原先那一点沿 \(x\) 轴相距 \(ct\) 的位置, 密度具有同样的值 (对于声波中的其余各量也有同样的情况). 我们可以说, 流动情况以速度 \(c\) 沿 \(x\) 轴在介质中传播, 传播速度 \(c\) 称为声速.
+
+于是, \(f_{1}(x - ct)\) 表示向 \(\pmb{x}\) 轴正方向传播的所谓平面行波. 显然, \(f_{2}(x + ct)\) 表示向相反方向 \((x\) 轴负方向) 传播的波.
+
+在平面波中, 速度 \(\pmb{v} = \operatorname{grad}\varphi\) 的三个分量中只有 \(v_{x} = \partial \varphi / \partial x\) 不为零. 因此, 声波中的流体速度指向声波的传播方向. 由于这个原因, 我们说流体中的声波是纵波.
+
+在平面行波中, 速度 \(v_{x} = v\) 与压强变化 \(p'\) 以及密度变化 \(\rho'\) 之间有简单的关系. 写出 \(\varphi = f(x - ct)\), 我们有
+\begin{equation*}\archiveformula{\begin{array}{c} {v = \frac{\partial \varphi}{\partial x} = f^{\prime} (x - c t),} \\ {p^{\prime} = - \rho \frac{\partial \varphi}{\partial t} = \rho c f^{\prime} (x - c t).} \end{array}}\end{equation*}
+
+对比这些表达式, 我们得到
+\begin{equation*}\archiveformula{v = \frac{p^{\prime}}{\rho c}.}\tag{64.11}\label{eq:64.11}\end{equation*}
+
+根据 \eqref{eq:64.4}, 把 \(p' = c^2 \rho'\) 代入此式, 就得到速度与密度变化之间的关系:
+\begin{equation*}\archiveformula{v = \frac{c \rho^{\prime}}{\rho}.}\tag{64.12}\label{eq:64.12}\end{equation*}
+
+% Source PDF p. 298
+再指出声波中的速度与温度变化之间的关系. 我们有 \(T' = (\partial T / \partial p)_s p'\), 再应用熟知的热力学公式
+\begin{equation*}\archiveformula{\left(\frac{\partial T}{\partial p}\right)_{s} = \frac{T}{c_{p}} \left(\frac{\partial V}{\partial T}\right)_{p}}\end{equation*}
+和公式 \eqref{eq:64.11}, 就得到
+\begin{equation*}\archiveformula{T^{\prime} = \frac{c \beta T}{c_{p}} v,}\tag{64.13}\label{eq:64.13}\end{equation*}
+其中
+\begin{equation*}\archiveformula{\beta = \frac{1}{V} \left(\frac{\partial V}{\partial T}\right)_{p}}\end{equation*}
+是定压体膨胀系数.
+
+公式 \eqref{eq:64.8} 是根据流体的绝热压缩系数来确定声速的. 绝热压缩系数与等温压缩系数的关系可由熟知的热力学公式给出:
+\begin{equation*}\archiveformula{\left(\frac{\partial p}{\partial \rho}\right)_{s} = \frac{c_{p}}{c_{v}} \left(\frac{\partial p}{\partial \rho}\right)_{T}.}\tag{64.14}\label{eq:64.14}\end{equation*}
+
+我们来计算 (热力学意义上的) 理想气体中的声速. 理想气体的状态方程是
+\begin{equation*}\archiveformula{p V = \frac{p}{\rho} = \frac{R T}{\mu},}\end{equation*}
+其中 R 是气体常量, \(\mu\) 是摩尔质量. 对于声速, 我们得到表达式
+\begin{equation*}\archiveformula{c = \sqrt{\frac{\gamma R T}{\mu}},}\tag{64.15}\label{eq:64.15}\end{equation*}
+式中 \(\gamma = c_p / c_v\) 。因为 \(\gamma\) 对温度的依赖性通常较弱，所以可以认为气体中的声速与温度的平方根成正比\footnote{注意以下事实颇有益处：气体中的声速与分子的平均热运动速度具有同样的量级.}。当温度给定时，它与气体的压强无关\footnote{形如 \(c^2 = p / \rho\) 的气体声速公式最初是由牛顿在 1687 年得到的。拉普拉斯后来指出，在这个公式中必须补充因子 \(\gamma\) 。}。
+
+有一种特别重要的情形是单色波, 这时所有的量都是时间的简单周期函数 (简谐函数). 把这样的函数写为复数表达式的实部的形式通常更为方便 (见 \hyperref[sec:24]{\S~24} 的开始). 例如, 对于速度势, 我们写出
+\begin{equation*}\archiveformula{\varphi = \operatorname{Re} [ \varphi_{0} (x, y, z) \mathrm{e}^{- \mathrm{i} \omega t} ],}\tag{64.16}\label{eq:64.16}\end{equation*}
+式中 \(\omega\) 是波的频率. 把 \eqref{eq:64.16} 代入 \eqref{eq:64.7}, 即可得到函数 \(\varphi_0\) 所满足的方程:
+\begin{equation*}\archiveformula{\Delta \varphi_{0} + \frac{\omega^{2}}{c^{2}} \varphi_{0} = 0.}\tag{64.17}\label{eq:64.17}\end{equation*}
+
+% Source PDF p. 299
+考虑向 \(x\) 轴正方向传播的平面单色行波. 在这样的波中, 所有的量都只是 \(x - ct\) 的函数, 所以速度势的形式为
+\begin{equation*}\archiveformula{\varphi = \operatorname{Re} \left\{A \exp \left[ - \mathrm{i} \omega \left(t - \frac{x}{c}\right) \right] \right\},}\tag{64.18}\label{eq:64.18}\end{equation*}
+式中 \(A\) 为常量, 称为复振幅. 利用实的常量 \(a\) 和 \(\alpha\) 把它写为 \(A = a\mathrm{e}^{\mathrm{i}\alpha}\) 的形式, 则有
+\begin{equation*}\archiveformula{\varphi = a \cos \left(\frac{\omega x}{c} - \omega t + \alpha\right).}\tag{64.19}\label{eq:64.19}\end{equation*}
+
+常量 \(a\) 称为波的振幅, 余弦函数的自变量称为波的相位. 我们用 \(\pmb{n}\) 表示波传播方向上的单位矢量. 矢量
+\begin{equation*}\archiveformula{\boldsymbol{k} = \frac{\omega}{c} \boldsymbol{n} = \frac{2 \pi}{\lambda} \boldsymbol{n}}\tag{64.20}\label{eq:64.20}\end{equation*}
+
+称为波矢 (其大小经常称为波数). 利用此记号, 表达式 \eqref{eq:64.18} 可以写为以下形式:
+\begin{equation*}\archiveformula{\varphi = \operatorname{Re} \left[ A \mathrm{e}^{\mathrm{i} (\boldsymbol{k} \cdot \boldsymbol{r} - \omega t)} \right].}\tag{64.21}\label{eq:64.21}\end{equation*}
+
+单色波的作用极为重要, 因为任何波都可以表示为具有各种波矢和频率的平面单色波的叠加. 波的这种展开式不是别的, 正好就是傅里叶级数或傅里叶积分 (这样的分解也称为谱分解), 而展开式中单独的各项称为波的单色分量或傅里叶分量.

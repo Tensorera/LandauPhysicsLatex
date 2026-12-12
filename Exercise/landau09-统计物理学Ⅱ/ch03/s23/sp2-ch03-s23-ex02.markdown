@@ -1,0 +1,98 @@
+## 题面
+
+> [中文第 9 卷 · §23 · 第 2 题 · 原书 PDF 第 97 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch03-ex-s23-problems.tex) / [英文第 9 卷 · §23 · 第 2 题 · 原书 PDF 第 104 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch03-ex-s23-problems.tex)
+
+已知杂质粒子在静止超流液体中的色散律为 $\varepsilon_{\mathrm{杂}}^{(0)}(p)$。求液体以均匀速度 $\boldsymbol v$ 运动时，杂质粒子在观察系中的色散律 $\varepsilon_{\mathrm{杂}}(\boldsymbol p)$（J. Bardeen、G. Baym、D. Pines，1967）。
+
+## 解答
+
+### 解题思路
+
+把杂质能量和动量定义为加入一个杂质前后整个系统的能量差和动量差。对这两个状态分别作伽利略变换再相减，质量差就是杂质原子的质量，由此确定色散律的动量平移和能量修正。
+
+### 对加入杂质前后的状态作变换
+
+设零温下未加杂质时液体质量为 $M$，杂质原子的质量为 $m$。在液体原来静止的参考系中，以未加杂质的液体为能量基准，加入杂质后的能量和动量分别为 $\varepsilon_{\mathrm{杂}}^{(0)}(p_0)$ 和 $\boldsymbol p_0$，其中 $p_0=|\boldsymbol p_0|$。
+
+对于质量为 $\mathcal M$ 的系统，从静止液体参考系变换到液体以 $\boldsymbol v$ 运动的参考系，总能量和总动量按下式变换
+
+$$
+E=E_0+\boldsymbol v\cdot\boldsymbol P_0+\frac12\mathcal M v^2,
+\qquad
+\boldsymbol P=\boldsymbol P_0+\mathcal M\boldsymbol v.
+$$
+
+未加杂质时，变换后的能量和动量为 $Mv^2/2$ 和 $M\boldsymbol v$。加入杂质后，总质量为 $M+m$，因此分别减去未加杂质时的值，得到
+
+$$
+\begin{aligned}
+\varepsilon_{\mathrm{杂}}
+&=\varepsilon_{\mathrm{杂}}^{(0)}(p_0)
++\boldsymbol p_0\cdot\boldsymbol v+\frac12 mv^2,\\
+\boldsymbol p&=\boldsymbol p_0+m\boldsymbol v.
+\end{aligned}
+$$
+
+用观察系中的 $\boldsymbol p$ 消去 $\boldsymbol p_0$，即得
+
+$$
+\boxed{
+\varepsilon_{\mathrm{杂}}(\boldsymbol p)
+=\varepsilon_{\mathrm{杂}}^{(0)}\bigl(|\boldsymbol p-m\boldsymbol v|\bigr)
++\boldsymbol p\cdot\boldsymbol v-\frac12 mv^2
+}.
+$$
+
+### 小流速下的抛物线色散
+
+若静止液体中的低动量谱取为 $\varepsilon_{\mathrm{杂}}^{(0)}(p)=p^2/(2m_{\mathrm{杂}}^*)$，其中 $m_{\mathrm{杂}}^*$ 为杂质的有效质量，则
+
+$$
+\frac{|\boldsymbol p-m\boldsymbol v|^2}{2m_{\mathrm{杂}}^*}
+=\frac{p^2}{2m_{\mathrm{杂}}^*}
+-\frac{m}{m_{\mathrm{杂}}^*}\boldsymbol p\cdot\boldsymbol v
++\frac{m^2v^2}{2m_{\mathrm{杂}}^*}.
+$$
+
+保留流速的一次项，有
+
+$$
+\boxed{
+\varepsilon_{\mathrm{杂}}(\boldsymbol p)
+=\frac{p^2}{2m_{\mathrm{杂}}^*}
++\left(1-\frac{m}{m_{\mathrm{杂}}^*}\right)
+\boldsymbol p\cdot\boldsymbol v+O(v^2)
+}.
+$$
+
+若杂质完全不与液体耦合，静止谱就是自由粒子谱。将 $m_{\mathrm{杂}}^*=m$ 代入完整变换式，各含 $\boldsymbol v$ 的项恰好抵消。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. After the addition to the liquid at rest (T = 0) of an impurity atom with mass m and momentum $p_{0}$ , the energy and momentum of the liquid, in the coordinate system in which it was originally at rest, are $E_{0} = \varepsilon_{\mathrm{imp}}^{(0)}(p_{0})$ , $P_{0} = p_{0}$ . In coordinates such that the liquid is moving with velocity v, we have from (23.1)
+
+$$
+E = \varepsilon_ {\mathrm{imp}} ^ {(0)} (p _ {0}) + \mathbf {p} _ {0} \cdot \mathbf {v} + \frac {1}{2} (M + m) v ^ {2}, \quad \mathbf {P} = \mathbf {p} _ {0} + (M + m) \mathbf {v}.
+$$
+
+Hence we see that the changes of energy and momentum of the moving liquid when an impurity atom is added to it are
+
+$$
+\varepsilon_ {\mathrm{imp}} = \varepsilon_ {\mathrm{imp}} ^ {(0)} (p _ {0}) + \mathbf {p} _ {0} \cdot \mathbf {v} + \frac {1}{2} m v ^ {2}, \quad \mathbf {p} = \mathbf {p} _ {0} + m \mathbf {v}.
+$$
+
+Expressing $\varepsilon_{imp}$ in terms of p, we find
+
+$$
+\varepsilon_ {\mathrm{imp}} (\mathbf {p}) = \varepsilon_ {\mathrm{imp}} ^ {(0)} (\mathbf {p} - m \mathbf {v}) + \mathbf {p} \cdot \mathbf {v} - \frac {1}{2} m v ^ {2}.
+$$
+
+For small v, as far as the first-order terms, with a spectrum $\varepsilon_{\mathrm{imp}}^{(0)}(p)$ of the form (23.9), we have
+
+$$
+\varepsilon_ {\mathrm{imp}} (\mathbf {p}) = \frac {p ^ {2}}{2 m _ {\mathrm{imp}} ^ {*}} + \mathbf {v} \cdot \mathbf {p} \left(1 - \frac {m}{m _ {\mathrm{imp}} ^ {*}}\right).
+$$
+
+---

@@ -1,0 +1,79 @@
+## 题面
+
+> [中文第 9 卷 · §72 · 第 1 题 · 原书 PDF 第 294 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch07-ex-s72-problems.tex) / [英文第 9 卷 · §72 · 第 1 题 · 原书 PDF 第 314 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch07-ex-s72-problems.tex)
+
+设系统由式 (72.1) 的交换自旋哈密顿量描述。求高温 $T\gg J$ 时热容量的磁性部分的首项，其中 $J$ 表示交换能的尺度。系统含 $N$ 个自旋量子数为 $S$ 的等价格点，温度用能量单位表示。
+
+## 解答
+
+### 解题思路
+
+高温时可从各格点自旋独立且各取向等权的系综出发。热容量的首项由交换能的方差给出，而在计算方差时，只有两次选到同一条交换键的项能通过各格点的自旋迹。
+
+### 高温展开与交换能方差
+
+以无量纲自旋算符 $\hat{\boldsymbol S}_m$ 写出交换哈密顿量
+
+$$
+\hat{\mathcal H}=-\frac12\sum_{m\ne n}
+J_{mn}\,\hat{\boldsymbol S}_m\cdot\hat{\boldsymbol S}_n,
+\qquad J_{mn}=J_{nm}.
+$$
+
+求和遍及有序格点对，因子 $1/2$ 保证每条交换键只计一次。记 $\overline{X}=(2S+1)^{-N}\operatorname{Tr}X$ 为无限温度的平均。单个自旋分量的迹为零，所以 $\overline{\mathcal H}=0$。展开配分函数的对数，自由能前两项为
+
+$$
+F=-NT\ln(2S+1)-\frac{\overline{\mathcal H^2}}{2T}+O(T^{-2}).
+$$
+
+因此总热容量的磁性部分为 $C_{\rm mag}=-T\partial_T^2 F=\overline{\mathcal H^2}/T^2+O(T^{-3})$。
+
+由旋转对称性和 $\hat{\boldsymbol S}^2=S(S+1)$，
+
+$$
+\overline{S_{mi}S_{mj}}=\frac{S(S+1)}{3}\delta_{ij}.
+$$
+
+展开 $\overline{\mathcal H^2}$ 时，两条键只要不重合，就至少有一个格点只出现一次，取迹后该项为零。对第一条有序键 $(m,n)$，第二条键有 $(m,n)$ 和 $(n,m)$ 两种写法。因此
+
+$$
+\begin{aligned}
+\overline{\mathcal H^2}
+&=\frac{2}{4}\sum_{m\ne n}J_{mn}^2
+\sum_{i,j=x,y,z}\overline{S_{mi}S_{mj}}\,
+\overline{S_{ni}S_{nj}}\\
+&=\frac{S^2(S+1)^2}{6}\sum_{m\ne n}J_{mn}^2.
+\end{aligned}
+$$
+
+对于平移等价的格点，记 $J_{\boldsymbol q}$ 为相对位移 $\boldsymbol q$ 所对应的交换积分。对每个起始格点求同一遍位移和，得到
+
+$$
+C_{\rm mag}
+=\frac{N S^2(S+1)^2}{6T^2}
+\sum_{\boldsymbol q\ne\boldsymbol 0}J_{\boldsymbol q}^2+O(T^{-3}).
+$$
+
+位移和包括互为反向的位移。首项非负，且在高温极限按 $T^{-2}$ 衰减。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The first term in the expansion of the specific heat in powers of $1/T$ comes from the term $-E^{\overline{2}}/2T$ in the free energy (72.16). Averaging by the same method the square of the
+
+Hamiltonian (72.1), we get
+
+$$
+\begin{array}{r l} \overline {{{E ^ {2}}}} & = \frac {1}{4}. 2 \sum_ {\mathbf {m} \neq \mathbf {n}} J _ {\mathrm{mn}} ^ {2} \overline {{{S _ {\mathrm{mf}} S _ {\mathrm{mk}}}}} \overline {{{S _ {\mathrm{nk}} S _ {\mathrm{nk}}}}} \\ & = 3. \frac {S ^ {2} (S + 1) ^ {2}}{9}. \frac {1}{2} N _ {\mathbf {q}} \sum_ {\mathbf {q} \neq \mathbf {0}} J _ {\mathbf {q}} ^ {2}, \end{array}
+$$
+
+since $\overline{S_{\rho}S_{k}} = \frac{1}{3} S(S + 1)\delta_{\alpha}$ . The specific heat is then
+
+$$
+C _ {\mathrm{mag}} = \frac {N S ^ {2} (S + 1) ^ {2}}{6 T ^ {2}} \sum_ {\mathbf {q} \neq \mathbf {0}} J _ {\mathbf {q}} ^ {2},
+$$
+
+in agreement with Part 1, (73.4).
+
+---

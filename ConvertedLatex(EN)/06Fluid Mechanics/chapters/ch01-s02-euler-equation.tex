@@ -1,0 +1,74 @@
+\setcounter{section}{1}\section{Euler’s equation}\label{sec:2}
+
+% Source PDF p. 14
+Let us consider some volume in the fluid. The total force acting on this volume is equal to the integral
+\begin{equation*}\archiveformula{- \oint p d f}\end{equation*}
+of the pressure, taken over the surface bounding the volume. Transforming it to a volume integral, we have
+\begin{equation*}\archiveformula{- \oint p d f = - \int \operatorname{grad} p d V.}\end{equation*}
+
+Hence we see that the fluid surrounding any volume element dV exerts on that element a force -dV grad p. In other words, we can say that a force -grad p acts on unit volume of the fluid.
+
+We can now write down the equation of motion of a volume element in the fluid by equating the force -grad p to the product of the mass per unit volume ( \(\rho\) ) and the acceleration dv/dt:
+\begin{equation*}\archiveformula{\rho \mathrm{d} \mathbf{v} / \mathrm{d} t = - \operatorname{grad} p.}\tag{2.1}\label{eq:2.1}\end{equation*}
+
+% Source PDF p. 15
+The derivative dv/dt which appears here denotes not the rate of change of the fluid velocity at a fixed point in space, but the rate of change of the velocity of a given fluid particle as it moves about in space. This derivative has to be expressed in terms of quantities referring to points fixed in space. To do so, we notice that the change dv in the velocity of the given fluid particle during the time dt is composed of two parts, namely the change during dt in the velocity at a point fixed in space, and the difference between the velocities (at the same instant) at two points dr apart, where dr is the distance moved by the given fluid particle during the time dt. The first part is \((\partial\mathbf{v}/\partial t)\mathrm{dt}\), where the derivative \(\partial v/\partial t\) is taken for constant x, y, z, i.e. at the given point in space. The second part is
+\begin{equation*}\archiveformula{\mathrm{d} x \frac{\partial \mathbf{v}}{\partial x} + \mathrm{d} y \frac{\partial \mathbf{v}}{\partial y} + \mathrm{d} z \frac{\partial \mathbf{v}}{\partial z} = (\mathrm{d} \mathbf{r} \cdot \mathbf{g r a d}) \mathbf{v}.}\end{equation*}
+
+Thus
+\begin{equation*}\archiveformula{\mathbf{d} \mathbf{v} = (\partial \mathbf{v} / \partial t) \mathbf{d} t + (\mathbf{d r} \cdot \mathbf{g r a d}) \mathbf{v},}\end{equation*}
+or, dividing both sides by dt,\footnote{The derivative d/dt thus defined is called the substantial time derivative, to emphasize its connection with the moving substance.}
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \mathbf{v}}{\mathrm{d} t} = \frac{\partial \mathbf{v}}{\partial t} + (\mathbf{v} \cdot \mathbf{g r a d}) \mathbf{v}.}\tag{2.2}\label{eq:2.2}\end{equation*}
+
+Substituting this in \eqref{eq:2.1}, we find
+\begin{equation*}\archiveformula{\frac{\partial \mathbf{v}}{\partial t} + (\mathbf{v} \cdot \mathbf{g r a d}) \mathbf{v} = - \frac{1}{\rho} \mathbf{g r a d} p.}\tag{2.3}\label{eq:2.3}\end{equation*}
+
+This is the required equation of motion of the fluid; it was first obtained by L. Euler in 1755. It is called Euler's equation and is one of the fundamental equations of fluid dynamics.
+
+If the fluid is in a gravitational field, an additional force \(\rho g\), where g is the acceleration due to gravity, acts on any unit volume. This force must be added to the right-hand side of equation \eqref{eq:2.1}, so that equation \eqref{eq:2.3} takes the form
+\begin{equation*}\archiveformula{\frac{\partial \mathbf{v}}{\partial t} + (\mathbf{v} \cdot \mathbf{g r a d}) \mathbf{v} = - \frac{\mathbf{g r a d} p}{\rho} + \mathbf{g}.}\tag{2.4}\label{eq:2.4}\end{equation*}
+
+In deriving the equations of motion we have taken no account of processes of energy dissipation, which may occur in a moving fluid in consequence of internal friction (viscosity) in the fluid and heat exchange between different parts of it. The whole of the discussion in this and subsequent sections of this chapter therefore holds good only for motions of fluids in which thermal conductivity and viscosity are unimportant; such fluids are said to be ideal.
+
+The absence of heat exchange between different parts of the fluid (and also, of course, between the fluid and bodies adjoining it) means that the motion is adiabatic throughout the fluid. Thus the motion of an ideal fluid must necessarily be supposed adiabatic.
+
+In adiabatic motion the entropy of any particle of fluid remains constant as that particle moves about in space. Denoting by s the entropy per unit mass, we can express the condition for adiabatic motion as
+\begin{equation*}\archiveformula{\mathrm{d} s / \mathrm{d} t = 0,}\tag{2.5}\label{eq:2.5}\end{equation*}
+% Source PDF p. 16
+where the total derivative with respect to time denotes, as in \eqref{eq:2.1}, the rate of change of entropy for a given fluid particle as it moves about. This condition can also be written
+\begin{equation*}\archiveformula{\partial s / \partial t + \mathbf{v} \cdot \mathbf{g r a d} s = 0.}\tag{2.6}\label{eq:2.6}\end{equation*}
+
+This is the general equation describing adiabatic motion of an ideal fluid. Using \eqref{eq:1.2}, we can write it as an “equation of continuity” for entropy:
+\begin{equation*}\archiveformula{\partial(\rho s) / \partial t + \operatorname{div} (\rho s \mathbf{v}) = 0.}\tag{2.7}\label{eq:2.7}\end{equation*}
+
+The product \(\rho\) sv is the entropy flux density.
+
+The adiabatic equation usually takes a much simpler form. If, as usually happens, the entropy is constant throughout the volume of the fluid at some initial instant, it retains everywhere the same constant value at all times and for any subsequent motion of the fluid. In this case we can write the adiabatic equation simply as
+\begin{equation*}\archiveformula{s = \text{ constant },}\tag{2.8}\label{eq:2.8}\end{equation*}
+and we shall usually do so in what follows. Such a motion is said to be isentropic.
+
+We may use the fact that the motion is isentropic to put the equation of motion \eqref{eq:2.3} in a somewhat different form. To do so, we employ the familiar thermodynamic relation
+\begin{equation*}\archiveformula{\mathrm{d} w = T \mathrm{d} s + V \mathrm{d} p,}\end{equation*}
+where w is the heat function per unit mass of fluid (enthalpy), \(V = 1/\rho\) is the specific volume, and T is the temperature. Since s = constant, we have simply
+\begin{equation*}\archiveformula{\mathrm{d} w = V \mathrm{d} p = \mathrm{d} p / \rho ,}\end{equation*}
+and so \((\operatorname{grad} p) / \rho = \operatorname{grad} w\). Equation \eqref{eq:2.3} can therefore be written in the form
+\begin{equation*}\archiveformula{\partial \mathbf{v} / \partial t + (\mathbf{v} \cdot \mathbf{g r a d}) \mathbf{v} = - \mathbf{g r a d} w.}\tag{2.9}\label{eq:2.9}\end{equation*}
+
+It is useful to notice one further form of Euler's equation, in which it involves only the velocity. Using a formula well known in vector analysis,
+\begin{equation*}\archiveformula{\frac{1}{2} \operatorname{grad} v^{2} = \mathbf{v} \times \operatorname{curl} \mathbf{v} + (\mathbf{v} \cdot \operatorname{grad}) \mathbf{v},}\end{equation*}
+we can write \eqref{eq:2.9} in the form
+\begin{equation*}\archiveformula{\partial \mathbf{v} / \partial t - \mathbf{v} \times \operatorname{curl} \mathbf{v} = - \operatorname{grad} (w + \frac{1}{2} v^{2}).}\tag{2.10}\label{eq:2.10}\end{equation*}
+
+If we take the curl of both sides of this equation, we obtain
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} (\mathbf{c u r l v}) = \mathbf{c u r l} (\mathbf{v} \times \mathbf{c u r l v}),}\tag{2.11}\label{eq:2.11}\end{equation*}
+which involves only the velocity.
+
+The equations of motion have to be supplemented by the boundary conditions that must be satisfied at the surfaces bounding the fluid. For an ideal fluid, the boundary condition is simply that the fluid cannot penetrate a solid surface. This means that the component of the fluid velocity normal to the bounding surface must vanish if that surface is at rest:
+\begin{equation*}\archiveformula{v_{n} = 0.}\tag{2.12}\label{eq:2.12}\end{equation*}
+
+In the general case of a moving surface, \(v_{n}\) must be equal to the corresponding component of the velocity of the surface.
+
+% Source PDF p. 17
+At a boundary between two immiscible fluids, the condition is that the pressure and the velocity component normal to the surface of separation must be the same for the two fluids, and each of these velocity components must be equal to the corresponding component of the velocity of the surface.
+
+As has been said at the beginning of \hyperref[sec:1]{\S~1}, the state of a moving fluid is determined by five quantities: the three components of the velocity v and, for example, the pressure p and the density \(\rho\). Accordingly, a complete system of equations of fluid dynamics should be five in number. For an ideal fluid these are Euler's equations, the equation of continuity, and the adiabatic equation.

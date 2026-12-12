@@ -1,0 +1,54 @@
+\archiveproblems{Problems}
+
+% Source PDF p. 375
+\noindent \textbf{PROBLEM 1.} Determine the mean square of the Fourier component (with small wave numbers: \(k \ll p_F / \hbar\) ) of the density fluctuations in a Fermi gas at \(T = 0\).
+
+\noindent \textbf{SOLUTION.} The integrand in \eqref{eq:117.9} is non-zero (and equal to unity) only at points where \(\overline{n}_{p}=1\), \(n_{p+nk}=0\), i.e. at points in a sphere of radius \(p_{F}\) and also not in a similar sphere whose centre is shifted by \(\hbar k\). A calculation of the volume of this region when \(\hbar k\ll p_{F}\) gives
+\begin{equation*}\archiveformula{\begin{array}{r l} \left\langle | \varDelta n_{k} |^{2} \right\rangle & = \pi g k p_{F}^{2} / (2 \pi)^{3} \hbar^{2} V \\ & = 3 k \hbar \bar{n} / 4 p_{F} V. \end{array}}\end{equation*}
+
+\noindent \textbf{PROBLEM 2.} Determine the correlation function for a Fermi gas at temperatures small compared with the degeneracy temperature.
+
+% Source PDF p. 376
+\noindent \textbf{SOLUTION.} In the integral in \eqref{eq:117.8} we put \(\mu \cong \varepsilon_{F} = p_{F}^{2}/2m\) and transform it as follows:
+\begin{equation*}\archiveformula{I = \int_{0}^{\infty} \frac{p \sin (p r / \hbar) \mathrm{d} p}{e^{(s - s_{F}) / T} + 1} = - \hbar \frac{\partial}{\partial r} \int_{0}^{\infty} \frac{\cos (p r / \hbar) \mathrm{d} p}{e^{(s - s_{F}) T} + 1}.}\end{equation*}
+
+Integration by parts is followed by a change to the variable \(x = p_{F}(p - p_{F}) / mT\). Since T is small, the integrand decreases rapidly with increasing \(|x|\), and the integral over x can therefore be extended from \(-\infty\) to \(\infty\):
+\begin{equation*}\archiveformula{\begin{array}{l} I = - \hbar^{2} \frac{\partial}{\partial r} \frac{1}{r} \int_{- \infty}^{\infty} \sin \left(\frac{p_{F} r}{\hbar} + \lambda x r\right) \frac{\mathrm{d} x}{(e^{x} + 1) (e^{- x} + 1)} \\ = - \hbar^{2} \frac{\partial}{\partial r} \left\{\frac{\sin p_{F} r / \hbar}{r} \int_{- \infty}^{\infty} e^{i \lambda r x} \frac{\mathrm{d} x}{(e^{x} + 1) (e^{- x} + 1)} \right\}, \end{array}}\end{equation*}
+where \(\lambda = mT/\hbar p_{F}\). The resulting integral is transformed by the substitution \(1/(e^{x}+1) = u\) into Euler's beta integral, giving
+\begin{equation*}\archiveformula{I = \hbar^{2} \frac{\partial}{\partial r} \left\{\frac{\pi \lambda}{\sinh \pi \lambda r} \sin \frac{p_{F} r}{\hbar} \right\}.}\end{equation*}
+
+For distances \(r \gg \hbar / p_F\), averaging the rapidly varying squared cosine, we have finally
+\begin{equation*}\archiveformula{\nu (r) = - \frac{3 (m T)^{2}}{4 \hbar p_{F}^{3} r^{2}} \sinh^{- 2} \left(\frac{\pi m T r}{\hbar p_{F}}\right)^{2}.}\end{equation*}
+
+As \(T \to 0\), this becomes \eqref{eq:117.11}. In the asymptotic region, where \(p_{F}r/\hbar\) is large compared with \(\varepsilon_{F}/T\) as well as with unity, we find
+\begin{equation*}\archiveformula{\nu (r) = - \frac{3 (m T)^{2}}{\hbar p_{F}^{3} r^{2}} \exp \left(- \frac{2 \pi m T r}{\hbar p_{F}}\right).}\end{equation*}
+
+\noindent \textbf{PROBLEM 3.} Determine the correlation function for a Bose gas at large distances \((r \gg \hbar / \sqrt{(mT)})\) for temperatures above the point \(T_0\) at which Bose-Einstein condensation begins, but close to this point.
+
+\noindent \textbf{SOLUTION.} Near the point \(T_0\), the chemical potential \(|\mu|\) is small (see \hyperref[sec:62]{\S~62}, Problem). The integral in \eqref{eq:117.7}, which we denote by \(I\), is then determined by small values of \(p: \varepsilon / T \sim p^2 / mT \sim |\mu| / T \ll 1\). Hence, expanding the integrand in powers of \(\varepsilon\) and \(\mu\), we find†
+\begin{equation*}\archiveformula{I \cong T \int \frac{e^{i p \cdot r / \hbar}}{p^{2} / 2 m + | \mu |} \frac{\mathrm{d}^{3} p}{(2 \pi \hbar)^{3}} = \frac{m T}{2 \pi \hbar^{2} r} \exp \left\{- r \frac{(2 m | \mu |)^{1 / 2}}{\hbar} \right\}.}\end{equation*}
+
+† A Fourier transformation formula is used:
+\begin{equation*}\archiveformula{\int \frac{e^{- \kappa r}}{r} e^{- i \mathbf{k} \cdot \mathbf{r}} d V = \frac{4 \pi}{x^{2} + k^{2}}, \quad \int \frac{e^{i \mathbf{k} \cdot \mathbf{r}}}{x^{2} + k^{2}} \frac{d^{3} k}{(2 \pi)^{3}} = \frac{e^{- \kappa r}}{4 \pi r}.}\end{equation*}
+
+This is most simply derived by noticing that the function \(\phi = e^{-\kappa r / r}\) satisfies
+
+% Source PDF p. 377
+Finally
+\begin{equation*}\archiveformula{\nu (r) = \frac{g m^{2} T^{2}}{4 \pi^{2} \hbar \hbar^{4} r^{2}} \exp \left\{- r \frac{2 (2 m | \mu |)^{1 / 2}}{\hbar} \right\}.}\end{equation*}
+
+\noindent \textbf{PROBLEM 4.} Determine the correlation function for a Bose gas with \(T < T_0\).
+
+\noindent \textbf{SOLUTION.} For \(T \prec T_0\), a finite fraction of the number of particles ( \(N_{s=0}\) ) is in states with \(\mathbf{p} = 0\) (the condensate). Returning to the expression \eqref{eq:117.4}, we must first (before changing from summation to integration) separate the terms with \(\mathbf{p}\) or \(\mathbf{p}' = 0\), noting that the number of particles in each quantum state with \(\mathbf{p} = 0\) is \(n_{\mathbf{p}=0} = N_{s=0}/g\). The sum is then transformed as in the text, and instead of \eqref{eq:117.7} we find
+\begin{equation*}\archiveformula{\nu (r) = \frac{2 n_{0}}{\bar{n}} I + \frac{g}{\bar{n}} I^{2}, \quad I = \int e^{i p \cdot r / \hbar} \overline{{n_{p}}} \frac{\mathrm{d}^{3} p}{(2 \pi \hbar)^{3}},}\end{equation*}
+where \(n_{0}=N_{s=0}/g;\overline{n}\) is given by the Bose distribution formula with \(\mu=0\):
+\begin{equation*}\archiveformula{\overline{{{n}}} = [ e^{s / T} - 1 ]^{- 1}.}\end{equation*}
+
+At distances \(r \gg \hbar / \sqrt(mT)\), the integral \(I = mT / 2\pi \hbar^2 r\) (from Problem 3 with \(\mu = 0\) ), so that
+\begin{equation*}\archiveformula{\nu (r) = \frac{m T n_{0}}{\pi \bar{n} \hbar^{2} r} + \frac{g m^{2} T^{2}}{4 \pi^{2} \bar{n} \hbar^{4} r^{2}};}\end{equation*}
+the second term may be neglected if \(T\) is not too close to \(T_0\) (and so \(n_0\) is not too small). In the opposite case, at distances \(r \ll \hbar / \sqrt(mT)\), the integral
+\begin{equation*}\archiveformula{I \cong \int \overline{{{n_{p}}}} \frac{\mathrm{d}^{3} p}{(2 \pi \hbar)^{3}} = \frac{\bar{n} - n_{0}}{g},}\end{equation*}
+so that
+\begin{equation*}\archiveformula{v (r) \cong v (0) = (\bar{n}^{2} - n_{0}^{2}) / g \bar{n}.}\end{equation*}
+
+Note that the integral \(\int v \, \mathrm{d}V\) for a Bose gas diverges if \(T < T_0\), and the calculation from \eqref{eq:116.5} would therefore lead to an infinite value of the fluctuation of the number of particles, in accordance with the comment in \hyperref[sec:113]{\S~113}.

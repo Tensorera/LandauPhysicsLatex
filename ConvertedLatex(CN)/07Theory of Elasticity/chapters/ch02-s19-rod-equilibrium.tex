@@ -1,0 +1,61 @@
+\setcounter{section}{18}\section{杆的平衡方程}\label{sec:19}
+
+% Source PDF p. 93
+我们现在可以来推导弯曲杆的平衡方程. 还是研究用两个无限接近的截面截取的任意一个无限小杆元, 并计算作用在它上面的总力. 我们用 \(F\) 表示作用在杆横截面上的内应力\footnote{这里用 F 标记力不会与自由能相混淆，在以下的 \hyperref[sec:19]{\S~19}—\hyperref[sec:21]{\S~21} 我们将不会用到自由能.}, 该力矢量的分量等于 \(\sigma_{i\zeta}\) 遍及截面的积分:
+\begin{equation*}\archiveformula{F_{i} = \int \sigma_{i \zeta} \mathrm{d} f.}\tag{19.1}\label{eq:19.1}\end{equation*}
+
+如果把两个无限接近的截面作为所截取杆元的端面，则在上端面作用的力为 \(F + dF\) ，而在下端面作用的力为 -F，它们的和是微分 dF。其次，设 K 是作用在单位长度杆上的外力，于是在杆元 dl 上作用的外力为 Kdl。因而，作用于该杆元上所有力的合力为 \(dF + Kdl\) 。平衡时这个力必须等于零。这样我们就得到：
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \pmb {F}}{\mathrm{d} l} = - \pmb {K}.}\tag{19.2}\label{eq:19.2}\end{equation*}
+
+第二个方程可由施加于该杆元的总力矩为零的平衡条件得到. 设 \(M\) 是作用在杆横截面面积上的内应力的力矩, 这个力矩是相对于横截面内某个点 (坐标原点) 所取的, 其分量由公式\eqref{eq:18.6}确定. 现在我们来计算相对于杆元上端面某点(我们称它为 O 点)所取的施加在所给杆元上的合力矩. 这时, 上端面的内应力产生的力矩为 \(M + dM\). 杆元下端面上的内应力对 O 点的力矩, 由该应力对下端面内的坐标原点 ( \(O'\) 点) 的力矩 -M 和作用在下端面上的力 -F 对 O 点的力矩相加得到, 后一个力矩等于 \((-dl) \times (-dF)\), 其中 dl 是从 \(O'\) 到 O 的杆元矢量. 而外力 K 的力矩是高阶小量. 于是, 作用在杆元上的总力矩为 \(dM + dl \times F\). 平衡时它必须等于零, 即
+% Source PDF p. 94
+\begin{equation*}\archiveformula{\mathrm{d} \pmb {M} + \mathrm{d} \pmb {l} \times \pmb {F} = 0.}\end{equation*}
+
+将该等式除以 \(\mathrm{d}l\) ，并注意到 \(\mathrm{d}l / \mathrm{d}l = t, t\) 为（可作为曲线看待的）杆的单位切矢量，我们得到如下方程：
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \boldsymbol{M}}{\mathrm{d} l} = \boldsymbol{F} \times \boldsymbol{t}.}\tag{19.3}\label{eq:19.3}\end{equation*}
+
+方程\eqref{eq:19.2}和\eqref{eq:19.3}是杆在任意形式弯曲下的完备平衡方程组.
+
+如果作用在杆上的外力是通常所说的集中力,亦即外力仅仅作用在杆的个别孤立点上,则在施力点之间的杆段上,平衡方程将大大简化.由\eqref{eq:19.2},当K=0时,我们有
+\begin{equation*}\archiveformula{\boldsymbol{F} = \text{ const },}\tag{19.4}\label{eq:19.4}\end{equation*}
+即沿施力点之间的任一杆段,内应力都是常值.这些常值由作用在点1与点2上的两个力之差 \(F_{2}-F_{1}\) 来确定,即
+\begin{equation*}\archiveformula{\boldsymbol{F}_{2} - \boldsymbol{F}_{1} = - \sum \boldsymbol{K},}\tag{19.5}\label{eq:19.5}\end{equation*}
+式中的求和是对作用在点1与点2之间的杆段上的所有外力进行的.注意，在差 \(F_{2}-F_{1}\) 中点2离开杆长(即弧长l)的起算点比点1更远.这一点在确定等式\eqref{eq:19.5}的符号时很重要.特别是，如果在杆上总共只有一个集中力f作用在杆的自由端，则F沿着整个杆长是常值，并等于f.
+
+第二个平衡方程\eqref{eq:19.3}也简化了. 将式中的 t 写为 \(t = dl/dl = dr/dl\) (其中 r 是从某给定点到杆上任意点的径矢) 并积分, 由于 F 是常值, 我们得到
+\begin{equation*}\archiveformula{\boldsymbol{M} = \boldsymbol{F} \times \boldsymbol{r} + \text{ const. }}\tag{19.6}\label{eq:19.6}\end{equation*}
+
+如果连集中力也不存在,杆的弯曲仅由施加其上的集中力矩(即集中力偶)产生,则在杆的整个长度上 F = const; 在集中力偶的作用点上 M 发生跃变,跃变值等于力偶矩.
+
+下面,我们来研究弯曲杆两端的边界条件问题.这里可能存在各种不同的情形.
+
+如果杆端不可能发生任何位移(不论是纵向的还是横向的), 同时也不能有方向(亦即杆端的切线方向)的改变, 则称为固定端(见\hyperref[fig:4]{图4}(a)). 在这种情形下, 边界条件归结为给定杆端的坐标(位移)和给定单位切矢量 t(转角). 在固定点处由支座给杆端的反作用力和反作用力矩要由方程解的结果确定.
+
+% Source PDF p. 95
+相反的情形是杆的自由端. 在这种情形下, 杆端的坐标和方向都是任意的, 边界条件是在杆端上的力 \(F\) 和力矩 \(M\) 必须为零\footnote{如果在自由端施加集中力 \(f\) ，则边界条件将不再是 \(F = 0\) ，而是 \(F = f\).}.
+
+如果杆端是球铰固定,则它不能发生任何位移,但其方向并未给定.作用在这种可以自由转动端上的力矩应当为零.
+
+最后,如果杆支承在支座的某个点上(\hyperref[fig:4]{图4}(b)),则它可以沿此点滑动,但不能发生横向位移.对这种情形,t的方向和支点沿杆长的位置都未给定.因杆可以自由转动,在支点上的力矩必须等于零,而在这点上的力F必须垂直于杆,否则力的纵向分量会引起杆在支点上的进一步滑动.
+
+不难用类似的方法建立杆在其它固定方式时的边界条件. 除上述的几个典型例子之外, 我们不再讨论这个问题.
+
+上一节开始就已经指出, 即使没有对杆外加任何扭矩, 一般来说任意截面杆的大挠度弯曲也会同时伴随有扭转. 但杆在其主平面内的弯曲是个例外. 杆作这种弯曲时不会产生扭转. 如果没有外加扭矩, 圆截面杆无论作什么样的弯曲都不会伴随有扭转发生. 其理由可以说明如下: 扭转是由矢量 \(\pmb{\Omega}\) 的分量 \(\Omega_{\zeta} = \pmb{\Omega} \cdot t\) 确定的. 我们来计算它对杆长的导数. 注意到 \(\Omega_{\zeta} = M_{\zeta} / C\), 我们可以写出
+\begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} l} (\boldsymbol{M} \cdot \boldsymbol{t}) = C \frac{\mathrm{d} \Omega_{\zeta}}{\mathrm{d} l} = \frac{\mathrm{d} \boldsymbol{M}}{\mathrm{d} l} \cdot \boldsymbol{t} + \boldsymbol{M} \cdot \frac{\mathrm{d} \boldsymbol{t}}{\mathrm{d} l}.}\end{equation*}
+
+将式\eqref{eq:19.3}代入上式后,式中第一项化为零,于是
+\begin{equation*}\archiveformula{C \frac{\mathrm{d} \Omega_{\zeta}}{\mathrm{d} l} = M \cdot \frac{\mathrm{d} t}{\mathrm{d} l}.}\end{equation*}
+
+对于圆截面杆, \(I_{1}=I_{2}\equiv I\),因此根据式\eqref{eq:18.3}和\eqref{eq:18.6}可将M写为
+\begin{equation*}\archiveformula{\boldsymbol{M} = E I t \times \frac{\mathrm{d} t}{\mathrm{d} l} + t C \Omega_{\zeta}.}\tag{19.7}\label{eq:19.7}\end{equation*}
+
+将 M 乘以 dt/dl 后，上式右端两项皆得零，于是 \(d\Omega_{\zeta}/dl=0\) ，由此
+\begin{equation*}\archiveformula{\Omega_{\zeta} = \text{ const },}\tag{19.8}\label{eq:19.8}\end{equation*}
+
+亦即沿杆长的扭转角为常数. 如果在杆端部没有作用扭矩, 则在端部 \(\Omega_{\xi}\) 等于零, 因此在杆的整个长度上都没有发生扭转.
+
+于是对于圆截面杆的纯弯曲,可以写出
+\begin{equation*}\archiveformula{\boldsymbol{M} = E I \boldsymbol{t} \times \frac{\mathrm{d} \boldsymbol{t}}{\mathrm{d} l} = E I \frac{\mathrm{d} \boldsymbol{r}}{\mathrm{d} l} \times \frac{\mathrm{d}^{2} \boldsymbol{r}}{\mathrm{d} l^{2}}.}\tag{19.9}\label{eq:19.9}\end{equation*}
+
+将此表达式代入式\eqref{eq:19.3}，导出具有以下形式的圆截面杆的纯弯曲方程：
+\begin{equation*}\archiveformula{E I \frac{\mathrm{d} \boldsymbol{r}}{\mathrm{d} l} \times \frac{\mathrm{d}^{3} \boldsymbol{r}}{\mathrm{d} l^{3}} = \boldsymbol{F} \times \frac{\mathrm{d} \boldsymbol{r}}{\mathrm{d} l}.}\tag{19.10}\label{eq:19.10}\end{equation*}

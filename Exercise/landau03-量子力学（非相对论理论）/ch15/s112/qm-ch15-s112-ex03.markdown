@@ -1,0 +1,157 @@
+## 题面
+
+> [中文第 3 卷 · §112 · 第 3 题 · 原书 PDF 第 432 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch15-ex-s112-problems.tex) / [英文第 3 卷 · §112 · 第 3 题 · 原书 PDF 第 476 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch15-ex-s112-problems.tex)
+
+求强均匀磁场中氢原子的能级，设磁长度 $a_H$ 远小于玻尔半径 $a_B$。（R. J. Elliott、R. Loudon，1960）
+
+取质子静止，磁场沿 $z$ 轴，采用高斯单位制。记 $e>0$ 为元电荷，$m$ 为电子质量，$a_B=\hbar^2/(me^2)$，$\omega_H=eH/(mc)$，$a_H=\sqrt{\hbar/(m\omega_H)}$。求最低朗道能级上的纵向束缚谱，先取轴向轨道角动量为零的通道。
+
+## 解答
+
+### 解题思路
+
+先把库仑势对最低朗道波函数取平均，得到在 $|z|\lesssim a_H$ 有限、在 $|z|\gg a_H$ 恢复库仑形式的有效势。偶宇称基态在原点非零，中间距离的库仑尾会产生对数增强。激发态则要把半轴上的衰减库仑解与原点附近的宇称条件匹配。
+
+### 有效的一维库仑势
+
+横向朗道间隔为 $\hbar\omega_H=\hbar^2/(ma_H^2)$。在尺度 $a_H$ 上，典型库仑矩阵元为 $e^2/a_H$，两者之比为 $a_H/a_B\ll1$，故可先将横向运动投影到最低朗道能级。零轴向轨道角动量通道中的方程为
+
+$$
+-\frac{\hbar^2}{2m}\chi''+\overline U(z)\chi=\varepsilon\chi,
+\qquad
+\varepsilon=E-\frac{\hbar\omega_H}{2},
+$$
+
+$$
+\overline U(z)=-\frac{e^2}{a_H^2}\int_0^\infty
+\frac{e^{-\rho^2/(2a_H^2)}\rho\,d\rho}{\sqrt{z^2+\rho^2}}.
+$$
+
+在原点直接积分给出 $\overline U(0)=-\sqrt{\pi/2}\,e^2/a_H$。在 $|z|\gg a_H$ 时，展开分母并利用横向归一化条件，得到
+
+$$
+\overline U(z)=-\frac{e^2}{|z|}
+\left[1+O\!\left(\frac{a_H^2}{z^2}\right)\right].
+$$
+
+### 偶宇称基态与对数束缚能
+
+基态无节点，可取为正的偶函数。有效势随 $|z|$ 单调上升，基态从 $z=0$ 向外衰减。令 $\varepsilon_0=-\hbar^2\kappa^2/(2m)$。在一维格林函数方程中取 $z=0$，利用有效势和波函数的偶性，得
+
+$$
+\kappa=\frac{2m}{\hbar^2}\int_0^\infty
+e^{-\kappa z}|\overline U(z)|\,\frac{\chi(z)}{\chi(0)}\,dz.
+$$
+
+由于积分核为正，并且其对 $z$ 的导数绝对值至多为核的 $\kappa$ 倍，故 $|\chi'|\leq\kappa\chi$。结合 $\chi(z)\leq\chi(0)$，得到 $e^{-\kappa z}\leq\chi(z)/\chi(0)\leq1$。因此积分夹在分别以 $e^{-2\kappa z}$ 和 $e^{-\kappa z}$ 为权重的两个势积分之间。又因 $\varepsilon_0\geq\overline U(0)$，有 $\kappa a_H=O(\sqrt{a_H/a_B})$ 或更小。
+
+两个积分的对数都来自 $a_H\ll z\ll1/\kappa$，这一区间内 $|\overline U(z)|\simeq e^2/z$。内区 $z\lesssim a_H$ 的积分以及外区的指数截止各只给出 $O(e^2)$ 的贡献。因此
+
+$$
+\kappa a_B=2\ln\frac{1}{\kappa a_H}+O(1).
+$$
+
+令 $\mathcal L=\ln(a_B/a_H)$。把右边写成 $2\mathcal L-2\ln(\kappa a_B)+O(1)$，解得 $\kappa a_B=2\mathcal L-2\ln\mathcal L+O(1)$。保留主对数便得到
+
+$$
+\boxed{
+\varepsilon_0\simeq
+-\frac{2me^4}{\hbar^2}\ln^2\frac{a_B}{a_H}
+=-\frac{me^4}{2\hbar^2}
+\ln^2\!\frac{\hbar^3H}{m^2ce^3}
+}.
+$$
+
+基态的纵向尺度约为 $a_B/(2\mathcal L)$，远大于 $a_H$。中文材料中关于波函数只延伸到 $a_H$ 的说法与这一尺度及后续对数积分不符。用 $a_B$ 估计上限可以重现主对数，实际截止尺度约为 $1/\kappa$，两种取法在对数中相差 $O(\ln\mathcal L)$。因此该式要求 $\mathcal L\gg1$，其精度也不足以确定对数宗量中的常数因子。所得 $|\varepsilon_0|/(\hbar\omega_H)$ 为 $2(a_H/a_B)^2\mathcal L^2$ 的量级，与朗道投影相容。
+
+### 激发态与近似宇称双重简并
+
+在 $z>0$ 的外区用 $\overline U(z)\simeq-e^2/z$，并令 $\chi(z)=z\varphi(z)$。由于 $\chi''/z=z^{-2}(z^2\varphi')'$，外区方程为
+
+$$
+-\frac{\hbar^2}{2m}\frac{1}{z^2}\frac{d}{dz}
+\left(z^2\frac{d\varphi}{dz}\right)
+-\frac{e^2}{z}\varphi=\varepsilon\varphi.
+$$
+
+这是三维库仑问题的 $s$ 波径向方程。奇宇称态满足 $\chi(0)=0$，在 $a_H/a_B\to0$ 时与正则的径向解相接。若写 $\varphi=e^{-\kappa z}f(2\kappa z)$，令 $x=2\kappa z$，则
+
+$$
+x f''+(2-x)f'+\left(\frac{1}{\kappa a_B}-1\right)f=0.
+$$
+
+要求原点正则且无穷远衰减，级数须截断为 $n-1$ 次多项式，即 $1/(\kappa a_B)=n$，其中 $n=1,2,\ldots$。
+
+偶宇称态在真实有效势中满足 $\chi'(0)=0$。为看出它如何趋近同一组能量，取匹配点 $a_H\ll z_0\ll a_B/\mathcal L^2$。对 $\varepsilon$ 为原子能量量级的激发态，内区的 $\chi$ 在到达 $z_0$ 前几乎不变。积分纵向方程，得
+
+$$
+\frac{\chi'(z_0)}{\chi(z_0)}
+=-\frac{2}{a_B}\ln\frac{z_0}{a_H}+O(a_B^{-1}).
+$$
+
+把外区衰减解按库仑方程延伸到小 $z$，其展开为
+
+$$
+\chi(z)=C\left[1-\frac{2z}{a_B}\ln\frac{z}{a_B}\right]+Dz+o(z).
+$$
+
+对数项的系数由方程中的 $-e^2 C/z$ 决定。在 $z_0$ 匹配波函数和导数后，两式中含 $\ln z_0$ 的部分相消，留下
+
+$$
+\frac{D}{C}=-\frac{2}{a_B}\mathcal L+O(a_B^{-1}).
+$$
+
+所以在 $\mathcal L\to\infty$ 时，偶宇称激发态的外区解也趋近 $C=0$ 的正则解。对每个固定的 $n$，这些正则库仑本征值是简单根，偶宇称能量的相对偏移为 $1/\mathcal L$ 的量级。于是激发能级的主阶结果为
+
+$$
+\boxed{
+\varepsilon_{n,\mathrm{odd}}\simeq
+\varepsilon_{n,\mathrm{even}}\simeq
+-\frac{me^4}{2\hbar^2 n^2},
+\qquad n=1,2,\ldots
+}.
+$$
+
+这里的双重简并指同一轴向轨道角动量通道中的奇、偶宇称对。有限 $a_H$ 时，两者满足不同的内区边界条件，能量随之分开。乘入其他固定轴向轨道角动量的最低朗道波函数，也得到相同的主对数基态公式和主阶库仑激发谱，内区匹配与次阶能移则依赖该角动量。零轴向轨道角动量通道的平均库仑势最深，给出最低能量。轨道总能量为 $E=\hbar\omega_H/2+\varepsilon$，若计入自旋，再加相应的自旋塞曼能。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. With the condition stated, $\hbar\omega_{H}\gg me^{4}/\hbar^{2}$ , the influence of the Coulomb field of the nucleus on the motion of the electron in the plane transverse to H may be regarded as a small perturbation. We thus return to the situation considered in Problem 2, and equation (3) may be used, with
+
+$$
+\bar {U} (z) = - e ^ {2} \int_ {0} ^ {\infty} \frac {R _ {0 0} ^ {2} (\rho) \rho}{\sqrt {(\rho^ {2} + z ^ {2})}} d \rho .\tag{7}
+$$
+
+By writing the radial function $R_{00}$ in this expression, we take only the energy levels of the longitudinal motion, pertaining to the zero Landau level ( $\frac{1}{2}\hbar\omega_H$ ) of the transverse motion.
+
+The ground-state wave function $\chi_{0}(z)$ extends to a distance $|z|\leq a_{B}$ and varies slowly over this distance (without zeros, so that it does not vanish at $z = 0$ ). Hence the ground level satisfies the conditions used in §45, Problem 1, and we can use formula (6), which is based on the solution of that problem. The logarithmically divergent integral is "cut off" at an upper limit of distance $|z|\sim a_{B}$ and at a lower limit $|z|\sim a_{H}$ (where $|z|\sim \rho$ and it is not permissible to replace $\sqrt{(\rho^2 + z^2)}$ by $|z|$ in (7)). The result is
+
+$$
+\begin{array}{r l} \epsilon_ {0} = & - \frac {2 m e ^ {4}}{\hbar^ {2}} \log^ {2} \frac {a _ {B}}{a _ {H}} \\ = & - \frac {m e ^ {4}}{2 \hbar^ {2}} \log^ {2} \frac {\hbar^ {3} H}{m ^ {2} c | e | ^ {3}}. \end{array}\tag{8}
+$$
+
+This formula has what is called logarithmic accuracy. The assumption made is that not only the ratio $a_B / a_H$ but also its logarithm is large. A numerical factor in the argument of the logarithm remains undetermined.
+
+The excited states of the discrete spectrum are obtained as solutions of Schrödinger's equation (3) with the field $\tilde{U}(z)\approx-\epsilon^{2}/z$ (obtained from (7) with $z\sim a_{B}\gg\rho$ ). But this equation
+
+can be brought, by the substitution $\chi = z\phi(z)$ , to the form
+
+$$
+- \frac {\hbar^ {2}}{2 m} \frac {1}{z ^ {2}} \frac {\mathrm{d}}{\mathrm{d} z} \left(z ^ {2} \frac {\mathrm{d} \phi}{\mathrm{d} z}\right) - \frac {e ^ {2} \phi}{z} = e \phi ,\tag{9}
+$$
+
+which is the same as the equation for the radial wave functions of s states in the three-dimensional Coulomb problem. The required levels are therefore given by (36.10):
+
+$$
+\epsilon_ {n} = - m e ^ {4 / 2 h ^ {2} n ^ {2}},\tag{10}
+$$
+
+with $n = 1, 2, 3, \ldots$ . This expression too has only logarithmic accuracy; the next correction term would be small in comparison with the principal term, but only in the ratio $1 / \log (a_B / a_H)$ .
+
+Equation (9) gives the wave function only for z>0. It can be continued into the region z<0 as $\chi(-z)=\chi(z)$ or as $\chi(-z)=-\chi(z)$ . Accordingly, in this approximation the levels (10) are doubly degenerate. This degeneracy is, however, removed in higher approximations with respect to $a_{H}/a_{B}$ .
+
+[Source: Quantum Mechanics, §112, Problem 3, English PDF pp. 476–477.]
+
+---

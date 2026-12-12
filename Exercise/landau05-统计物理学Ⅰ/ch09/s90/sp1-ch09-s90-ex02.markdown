@@ -1,0 +1,92 @@
+## 题面
+
+> [中文第 5 卷 · §90 · 第 2 题 · 原书 PDF 第 255 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch09-ex-s90-problems.tex) / [英文第 5 卷 · §90 · 第 2 题 · 原书 PDF 第 291 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch09-ex-s90-problems.tex)
+
+两种物质同时溶解在同一种溶剂中，求它们的溶解度相对于各自单独溶解时的改变有何关系。溶解度是饱和溶液的浓度，假设它足够小，可以使用稀溶液理论。
+
+## 解答
+
+### 解题思路
+
+分别写出两种溶质单独饱和与共同饱和时的平衡式，再对同一种溶质的两式作差。纯溶质的化学势会消去，而液相中两种溶质的相互作用由同一个交叉系数决定。
+
+### 从饱和平衡求两种溶解度的变化
+
+在相同的温度 $T$ 和压强 $P$ 下比较，取 $k_{\mathrm B}=1$。设 $N$ 为溶剂分子数，$n_i$ 为第 $i$ 种溶质的分子数，$c_i=n_i/N$。吉布斯自由能中与两种溶质相互作用有关的项是 $\beta_{12}n_1n_2/N$，其中 $\beta_{12}$ 为交叉作用系数。分别对 $n_1$ 和 $n_2$ 求偏导，得到液相化学势
+
+$$
+\begin{aligned}
+\mu_1'&=T\ln c_1+\psi_1+\beta_{11}c_1+\beta_{12}c_2,\\
+\mu_2'&=T\ln c_2+\psi_2+\beta_{22}c_2+\beta_{12}c_1.
+\end{aligned}
+$$
+
+这里 $\psi_i$ 是化学势中与浓度无关的部分，$\beta_{ii}$ 描述同种溶质的相互作用。设溶质 $i$ 单独饱和时的浓度为 $c_{0i}$，两种溶质共同饱和时的浓度为 $c_{0i}'$。共同饱和时，溶液分别与两种纯溶质相平衡。对同一溶质，单独饱和与共同饱和时的液相化学势都等于该纯溶质相的化学势。令 $\delta c_{0i}=c_{0i}'-c_{0i}$，将两个平衡式相减，得到
+
+$$
+\begin{aligned}
+0&=T\ln\!\left(1+\frac{\delta c_{01}}{c_{01}}\right)
++\beta_{11}\delta c_{01}
++\beta_{12}(c_{02}+\delta c_{02}),\\
+0&=T\ln\!\left(1+\frac{\delta c_{02}}{c_{02}}\right)
++\beta_{22}\delta c_{02}
++\beta_{12}(c_{01}+\delta c_{01}).
+\end{aligned}
+$$
+
+在稀溶液展开的最低非零阶，$\beta_{ij}c_{0j}/T$ 很小。把对数展开到一阶，得到 $\delta c_{01}/c_{01}$ 为 $c_{02}$ 阶，$\delta c_{02}/c_{02}$ 为 $c_{01}$ 阶。右端与 $\delta c_{0i}$ 成正比的相互作用修正因此多含一个小浓度因子。保留首项得
+
+$$
+T\frac{\delta c_{01}}{c_{01}}\simeq-\beta_{12}c_{02},
+\qquad
+T\frac{\delta c_{02}}{c_{02}}\simeq-\beta_{12}c_{01}.
+$$
+
+所以按同一浓度定义，两种溶解度的改变量在这一阶相等，共同的首项为
+
+$$
+\boxed{\delta c_{01}\simeq\delta c_{02}
+\simeq-\frac{\beta_{12}}{T}c_{01}c_{02}}.
+$$
+
+$\beta_{12}>0$ 时两种溶解度都降低，$\beta_{12}<0$ 时都升高。两者的相对改变量分别与另一种溶质的单独溶解度成正比。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The interaction between the two solutes is taken into account by the quadratic term (proportional to $n_{1}n_{2}$ ) in the thermodynamic potential (87.3). The chemical potentials of the solutes are
+
+$$
+\mu_ {1} ^ {\prime} = \partial \Phi / \partial n _ {1} = T \log c _ {1} + \psi_ {1} + c _ {1} \beta_ {1 1} + c _ {2} \beta_ {1 2}
+$$
+
+and similarly for $\mu_2'$ (the concentrations are $c_{1} = n_{1} / N$ , $c_{2} = n_{2} / N$ ). The solubilities $c_{01}$ and $c_{02}$ of each substance in the absence of the other are given by t c equilibrium conditions.
+
+$$
+\begin{array}{l} \mu_ {0 1} ^ {\prime} = T \log c _ {0 1} + \psi_ {1} + c _ {0 1} \beta_ {1 1}, \\ \mu_ {0 2} ^ {\prime} = T \log c _ {0 2} + \psi_ {2} + c _ {0 2} \beta_ {2 2}, \end{array}\tag{i}
+$$
+
+where $\mu_{01}^{\prime}$ and $\mu_{02}^{\prime}$ are the chemical potentials of the pure solutes. The joint solubilities $c_{01}^{\prime}$ and $c_{02}^{\prime}$ are given by
+
+$$
+\begin{array}{l} \mu_ {0 1} ^ {\prime} = T \log c _ {0 1} ^ {\prime} + \psi_ {1} + c _ {0 1} ^ {\prime} \beta_ {1 1} + c _ {0 2} ^ {\prime} \beta_ {1 2}, \\ \mu_ {0 2} ^ {\prime} = T \log c _ {0 2} ^ {\prime} + \psi_ {2} + c _ {0 2} ^ {\prime} \beta_ {2 2} + c _ {0 1} ^ {\prime} \beta_ {1 2}. \end{array}\tag{2}
+$$
+
+Subtracting (1) from (2) term by term, and using the relative smallness of the changes in the solubilities $(\delta c_{01} = c_{01}' - c_{01} \ll c_{01}, \delta c_{02} \ll c_{02})$ , we find
+
+$$
+T \delta c _ {0 1} / c _ {0 1} = - c _ {0 2} \beta_ {1 2}, \quad T \delta c _ {0 2} / c _ {0 2} = - c _ {0 1} \beta_ {1 2}.
+$$
+
+Hence
+
+$$
+\delta c _ {0 1} = \delta c _ {0 2},
+$$
+
+i.e. the changes in the solubilities of the two substances are equal.
+
+$^{\dagger}$ The solubility is the concentration of a saturated solution. It is assumed that this concentration is still so small that the formulae of the theory of weak solutions are applicable.
+
+---

@@ -1,0 +1,95 @@
+\setcounter{section}{61}\section{表面张力波}\label{sec:62}
+
+% Source PDF p. 287
+无论是在重力的作用下, 还是在表面张力的作用下, 液体的表面都趋于达到其平衡形状. 在 \hyperref[sec:12]{\S~12} 中研究液体表面波的时候, 我们没有考虑表面张力. 我们在下面将看到, 表面张力对小波长重力波有很重要的影响.
+
+与 \hyperref[sec:12]{\S~12} 一样, 我们假设振幅远小于波长. 对于速度势, 我们仍旧有方程
+\begin{equation*}\archiveformula{\Delta \varphi = 0.}\end{equation*}
+
+但是, 液体表面上的条件现在有所不同: 表面两侧的压强差不再像 \hyperref[sec:12]{\S~12} 中那样假设为零, 而是应当由拉普拉斯公式 \eqref{eq:61.3} 给出.
+
+我们用 \(\zeta\) 表示液体表面上的点的 \(z\) 坐标. 因为 \(\zeta\) 很小, 所以可以利用表达式 \eqref{eq:61.11}, 并把拉普拉斯公式写为以下形式:
+\begin{equation*}\archiveformula{p - p_{0} = - \alpha \left(\frac{\partial^{2} \zeta}{\partial x^{2}} + \frac{\partial^{2} \zeta}{\partial y^{2}}\right),}\end{equation*}
+其中 p 是表面附近的液体压强, \(p_{0}\) 是恒定的外部压强. 根据 \eqref{eq:12.2},
+\begin{equation*}\archiveformula{p = - \rho g \zeta - \rho \frac{\partial \varphi}{\partial t},}\end{equation*}
+
+把它代入上面的公式, 求出
+\begin{equation*}\archiveformula{\rho g \zeta + \rho \frac{\partial \varphi}{\partial t} - \alpha \left(\frac{\partial^{2} \zeta}{\partial x^{2}} + \frac{\partial^{2} \zeta}{\partial y^{2}}\right) = 0}\end{equation*}
+
+(按照如 \hyperref[sec:12]{\S~12} 所述的同样理由, 如果用相应方式定义 \(\varphi\), 就可以消去常量 \(p_0\) ). 对 \(t\) 求导, 并用 \(\partial \varphi / \partial z\) 代替 \(\partial \zeta / \partial t\), 我们得到势函数 \(\varphi\) 的边界条件
+\begin{equation*}\archiveformula{\left[ \rho g \frac{\partial \varphi}{\partial z} + \rho \frac{\partial^{2} \varphi}{\partial t^{2}} - \alpha \frac{\partial}{\partial z} \left(\frac{\partial^{2} \varphi}{\partial x^{2}} + \frac{\partial^{2} \varphi}{\partial y^{2}}\right) \right]_{z = 0} = 0.}\tag{62.1}\label{eq:62.1}\end{equation*}
+
+我们来研究沿 \(x\) 轴传播的平面波. 同 \hyperref[sec:12]{\S~12} 一样, 我们得到形如
+\begin{equation*}\archiveformula{\varphi = A \mathrm{e}^{k z} \cos (k x - \omega t)}\end{equation*}
+的解. 现在可以从边界条件 \eqref{eq:62.1} 确定 \(k\) 与 \(\omega\) 之间的关系, 其形式为
+\begin{equation*}\archiveformula{\omega^{2} = g k + \frac{\alpha}{\rho} k^{3}}\tag{62.2}\label{eq:62.2}\end{equation*}
+
+% Source PDF p. 288
+(W. 汤姆孙, 1871).
+
+我们看出, 当波长很大并满足条件 \(k \ll (\rho g / \alpha)^{1/2}\) 即
+\begin{equation*}\archiveformula{k \ll \frac{1}{a}}\end{equation*}
+
+(a 是毛细常量) 时可以忽略表面张力的影响, 这样的波是纯重力波. 反之, 在短波情况下可以忽略重力场的影响, 于是
+\begin{equation*}\archiveformula{\omega^{2} = \frac{\alpha}{\rho} k^{3}.}\tag{62.3}\label{eq:62.3}\end{equation*}
+
+这样的波称为表面张力波, 中间情形的波称为表面张力重力波.
+
+我们再来确定不可压缩球形液滴在表面张力作用下的本征振动. 振动使液滴形状偏离球形. 像通常一样, 我们假设振幅很小.
+
+首先确定当表面稍微偏离球面时其主曲率半径的倒数之和 \(1 / R_{1} + 1 / R_{2}\). 我们在这里的做法类似于推导公式 \eqref{eq:61.11} 时的做法. 众所周知, 在球面坐标 \(r, \theta, \varphi\) 下\footnote{在本节以下部分, \(\varphi\) 表示球面坐标中的一个方位角, 而 \(\psi\) 表示速度势.} 由函数 \(r = r(\theta, \varphi)\) 描述的表面, 其面积等于积分
+\begin{equation*}\archiveformula{f = \int_{0}^{2 \pi} \int_{0}^{\pi} \sqrt{r^{2} + \left(\frac{\partial r}{\partial \theta}\right)^{2} + \frac{1}{\sin^{2} \theta} \left(\frac{\partial r}{\partial \varphi}\right)^{2}} r \sin \theta \mathrm{d} \theta \mathrm{d} \varphi .}\tag{62.4}\label{eq:62.4}\end{equation*}
+
+球面由方程 \(r = \mathrm{const} \equiv R\) 描述 (R 是球半径), 而与球面相近的表面由方程 \(r = R + \zeta\) 描述, 其中 \(\zeta\) 是小量. 把它代入 \eqref{eq:62.4}, 我们近似地有
+\begin{equation*}\archiveformula{f = \int_{0}^{2 \pi} \int_{0}^{\pi} \left\{(R + \zeta)^{2} + \frac{1}{2} \left[ \left(\frac{\partial \zeta}{\partial \theta}\right)^{2} + \frac{1}{\sin^{2} \theta} \left(\frac{\partial \zeta}{\partial \varphi}\right)^{2} \right] \right\} \sin \theta d \theta d \varphi .}\end{equation*}
+
+我们来计算当 \(\zeta\) 变化时面积的变分 \(\delta f\):
+\begin{equation*}\archiveformula{\delta f = \int_{0}^{2 \pi} \int_{0}^{\pi} \left[ 2 (R + \zeta) \delta \zeta + \frac{\partial \zeta}{\partial \theta} \frac{\partial \delta \zeta}{\partial \theta} + \frac{1}{\sin^{2} \theta} \frac{\partial \zeta}{\partial \varphi} \frac{\partial \delta \zeta}{\partial \varphi} \right] \sin \theta \mathrm{d} \theta \mathrm{d} \varphi .}\end{equation*}
+
+把第二项对 \(\theta\) 进行分部积分, 第三项对 \(\varphi\) 进行分部积分, 我们得到
+\begin{equation*}\archiveformula{\delta f = \int_{0}^{2 \pi} \int_{0}^{\pi} \left[ 2 (R + \zeta) - \frac{1}{\sin \theta} \frac{\partial}{\partial \theta} \left(\sin \theta \frac{\partial \zeta}{\partial \theta}\right) - \frac{1}{\sin^{2} \theta} \frac{\partial^{2} \zeta}{\partial \varphi^{2}} \right] \delta \zeta \sin \theta d \theta d \varphi .}\end{equation*}
+
+如果把方括号内的表达式先除以再乘以 \(R(R + 2\zeta)\), 则根据 \eqref{eq:61.2}, 在积分号之后的表达式中,
+\begin{equation*}\archiveformula{\delta \zeta \mathrm{d} f \approx \delta \zeta R (R + 2 \zeta) \sin \theta \mathrm{d} \theta \mathrm{d} \varphi}\end{equation*}
+% Source PDF p. 289
+的系数恰恰就是待求的曲率半径倒数之和. 因此, 精确到 \(\zeta\) 的一次方项, 我们得到
+\begin{equation*}\archiveformula{\frac{1}{R_{1}} + \frac{1}{R_{2}} = \frac{2}{R} - \frac{2 \zeta}{R^{2}} - \frac{1}{R^{2}} \left[ \frac{1}{\sin^{2} \theta} \frac{\partial^{2} \zeta}{\partial \varphi^{2}} + \frac{1}{\sin \theta} \frac{\partial}{\partial \theta} (\sin \theta \frac{\partial \zeta}{\partial \theta}) \right].}\tag{62.5}\label{eq:62.5}\end{equation*}
+
+第一项对应精确的球面, 即 \(R_{1} = R_{2} = R\).
+
+速度势 \(\psi\) 满足拉普拉斯方程 \(\Delta\psi=0\) ，并且在 r=R 处有以下形式的边界条件 (类似于平面表面的情形):
+\begin{equation*}\archiveformula{\rho \frac{\partial \psi}{\partial t} + \alpha \left\{\frac{2}{R} - \frac{2 \zeta}{R^{2}} - \frac{1}{R^{2}} \left[ \frac{1}{\sin \theta} \frac{\partial}{\partial \theta} \left(\sin \theta \frac{\partial \zeta}{\partial \theta}\right) + \frac{1}{\sin^{2} \theta} \frac{\partial^{2} \zeta}{\partial \varphi^{2}} \right] \right\} + p_{0} = 0.}\end{equation*}
+
+在这个条件中仍然可以略去常量 \(2\alpha / R + p_0\) ；对时间求导，并把
+\begin{equation*}\archiveformula{\frac{\partial \zeta}{\partial t} = v_{r} = \frac{\partial \psi}{\partial r}}\end{equation*}
+
+代入其中, 最后求出关于 \(\psi\) 的边界条件, 其形式为
+\begin{equation*}\archiveformula{\rho \frac{\partial^{2} \psi}{\partial t^{2}} \Bigg |_{r = R} - \frac{\alpha}{R^{2}} \left\{2 \frac{\partial \psi}{\partial r} + \frac{\partial}{\partial r} \left[ \frac{1}{\sin \theta} \frac{\partial}{\partial \theta} (\sin \theta \frac{\partial \psi}{\partial \theta}) + \frac{1}{\sin^{2} \theta} \frac{\partial^{2} \psi}{\partial \varphi^{2}} \right] \right\}_{r = R} = 0.}\tag{62.6}\label{eq:62.6}\end{equation*}
+
+我们寻求驻波形式的解:
+\begin{equation*}\archiveformula{\psi = \mathrm{e}^{- \mathrm{i} \omega t} f (r, \theta , \varphi),}\end{equation*}
+其中函数 \(f\) 满足拉普拉斯方程 \(\Delta f = 0\). 众所周知, 拉普拉斯方程的任何一个解都可以表示为所谓体积球调和函数
+\begin{equation*}\archiveformula{r^{l} \mathrm{Y}_{l m} (\theta , \varphi)}\end{equation*}
+的线性组合, 其中 \(Y_{lm}(\theta, \varphi)\) 是拉普拉斯球谐函数, 即
+\begin{equation*}\archiveformula{\mathrm{Y}_{l m} (\theta , \varphi) = \mathrm{P}_{l}^{m} (\cos \theta) \mathrm{e}^{\mathrm{i} m \varphi}}\end{equation*}
+这里
+\begin{equation*}\archiveformula{\mathrm{P}_{l}^{m} (\cos \theta) = \sin^{m} \theta \frac{\mathrm{d}^{m} \mathrm{P}_{l} (\cos \theta)}{\mathrm{d} (\cos \theta)^{m}}}\end{equation*}
+是连带勒让德函数 \((\mathrm{P}_{l}(\cos\theta)\) 是 l 阶勒让德多项式). 我们知道, l 取所有非负整数值, 而 m 在 l 给定时取值 \(0, \pm1, \pm2, \cdots, \pm l\).
+
+因此, 对于上述问题, 我们所寻求的特解具有以下形式:
+\begin{equation*}\archiveformula{\psi = A \mathrm{e}^{- \mathrm{i} \omega t} r^{l} \mathrm{P}_{l}^{m} (\cos \theta) \mathrm{e}^{\mathrm{i} m \varphi}.}\tag{62.7}\label{eq:62.7}\end{equation*}
+
+% Source PDF p. 290
+频率 \(\omega\) 满足边界条件 \eqref{eq:62.6}, 由此确定 \(\omega\). 把表达式 \eqref{eq:62.7} 代入上述方程, 并利用球谐函数 \(\mathbf{Y}_{lm}\) 满足方程
+\begin{equation*}\archiveformula{\frac{1}{\sin \theta} \frac{\partial}{\partial \theta} \left(\sin \theta \frac{\partial \mathbf{Y}_{l m}}{\partial \theta}\right) + \frac{1}{\sin^{2} \theta} \frac{\partial^{2} \mathbf{Y}_{l m}}{\partial \varphi^{2}} + l (l + 1) \mathbf{Y}_{l m} = 0}\end{equation*}
+的性质, 我们求出 (略去公共因子 \(\psi\) )
+\begin{equation*}\archiveformula{\rho \omega^{2} + \frac{l \alpha}{R^{3}} [ 2 - l (l + 1) ] = 0,}\end{equation*}
+所以
+\begin{equation*}\archiveformula{\omega^{2} = \frac{\alpha}{\rho R^{3}} l (l - 1) (l + 2)}\tag{62.8}\label{eq:62.8}\end{equation*}
+
+(瑞利, 1879).
+
+这个公式给出球形液滴在表面张力作用下振动的本征频率. 我们看到, 这些频率只依赖于数 \(l\), 而不依赖于 \(m\). 对于给定的 \(l\), 有 \(2l + 1\) 个不同的函数 \eqref{eq:62.7} 与它相对应. 因此, \eqref{eq:62.8} 中的每一个频率都对应 \(2l + 1\) 个不同的本征振动. 具有同样频率的几个独立的本征振动称为简并振动. 在当前情况下, 我们有 \(2l + 1\) 重简并.
+
+当 \(l = 0\) 和 \(l = 1\) 时, 表达式 \eqref{eq:62.8} 等于零. 值 \(l = 0\) 对应液滴的径向振动, 即球对称振动. 在不可压缩流体中, 这样的振动显然是不可能的. 当 \(l = 1\) 时, 运动是液滴的整体平动. 液滴振动的最小可能频率对应 \(l = 2\) 并且等于
+\begin{equation*}\archiveformula{\omega_{\mathrm{min}} = \sqrt{\frac{8 \alpha}{\rho R^{3}}}.}\tag{62.9}\label{eq:62.9}\end{equation*}

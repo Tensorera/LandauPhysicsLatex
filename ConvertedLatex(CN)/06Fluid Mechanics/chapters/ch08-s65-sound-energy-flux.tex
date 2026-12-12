@@ -1,0 +1,111 @@
+\setcounter{section}{64}\section{声波的能量和动量}\label{sec:65}
+
+% Source PDF p. 301
+我们来推导声波能量表达式. 按照一般公式, 流体的体积能为 \(\rho \varepsilon + \rho v^2 / 2\). 如果把 \(\rho = \rho_0 + \rho'\), \(\varepsilon = \varepsilon_0 + \varepsilon'\) 代入此式, 这里带撇号的字母表示相应各量相对于它们在流体静止时的取值的偏离, 则因为 \(\rho' v^2 / 2\) 是三阶小量, 所以在精确到二阶项时得到
+\begin{equation*}\archiveformula{\rho_{0} \varepsilon_{0} + \rho^{\prime} \frac{\partial(\rho \varepsilon)}{\partial \rho_{0}} + \frac{1}{2} \rho^{\prime 2} \frac{\partial^{2} (\rho \varepsilon)}{\partial \rho_{0}^{2}} + \frac{1}{2} \rho_{0} v^{2}.}\end{equation*}
+
+导数是在等熵条件下计算的, 因为声波是绝热过程. 根据热力学关系式
+\begin{equation*}\archiveformula{\mathrm{d} \varepsilon = T \mathrm{d} s - p \mathrm{d} V = T \mathrm{d} s + \frac{p}{\rho^{2}} \mathrm{d} \rho ,}\end{equation*}
+
+我们有
+\begin{equation*}\archiveformula{\left[ \frac{\partial(\rho \varepsilon)}{\partial \rho} \right]_{s} = \varepsilon + \frac{p}{\rho} = w,}\end{equation*}
+
+二阶导数为
+\begin{equation*}\archiveformula{\left[ \frac{\partial^{2} (\rho \varepsilon)}{\partial \rho^{2}} \right]_{s} = \left(\frac{\partial w}{\partial \rho}\right)_{s} = \left(\frac{\partial w}{\partial p}\right)_{s} \left(\frac{\partial p}{\partial \rho}\right)_{s} = \frac{c^{2}}{\rho}.}\end{equation*}
+
+因此, 流体的体积能等于
+\begin{equation*}\archiveformula{\rho_{0} \varepsilon_{0} + w_{0} \rho^{\prime} + \frac{c^{2}}{2 \rho_{0}} \rho^{\prime 2} + \rho_{0} \frac{v^{2}}{2}.}\end{equation*}
+
+这个表达式中的第一项 \((\rho_0\varepsilon_0)\) 是静止流体的体积能, 与声波无关. 至于第二项 \((w_0\rho')\), 这是在每一个具有单位体积的给定区域中仅仅因为流体质量变化而引起的能量变化. 如果把体积能在流体所占整个区域上积分, 则在所得总能量中没有这一项, 因为流体的总质量保持不变, \(\int \rho' \mathrm{d}V = 0\). 于是, 因为存在声波而引起的流体总能量的变化等于积分
+\begin{equation*}\archiveformula{\int \left(\frac{\rho_{0} v^{2}}{2} + \frac{c^{2} \rho^{\prime 2}}{2 \rho_{0}}\right) \mathrm{d} V.}\end{equation*}
+
+% Source PDF p. 302
+被积函数可视为声能密度 E:
+\begin{equation*}\archiveformula{E = \frac{\rho_{0} v^{2}}{2} + \frac{c^{2} \rho^{\prime 2}}{2 \rho_{0}}.}\tag{65.1}\label{eq:65.1}\end{equation*}
+
+这个表达式在平面行波的情况下可以简化. 在这样的声波中, \(\rho' = \rho_0 v / c\), 所以 \eqref{eq:65.1} 中的两项相等, 于是
+\begin{equation*}\archiveformula{E = \rho_{0} v^{2}.}\tag{65.2}\label{eq:65.2}\end{equation*}
+
+这个关系式对任意声波并不成立. 在一般情况下, 对总声能 (对时间) 的平均值可以写出一个类似的公式, 它直接得自力学中一个已有的普遍定理: 小振动系统的平均总势能等于其平均总动能. 因为平均总动能此时等于 \(\int \rho_0 \overline{v^2} \mathrm{d}V / 2\), 所以我们求出平均总声能为
+\begin{equation*}\archiveformula{\int \overline{{{E}}} \mathrm{d} V = \int \rho_{0} \overline{{{v^{2}}}} \mathrm{d} V.}\tag{65.3}\label{eq:65.3}\end{equation*}
+
+接下来考虑流体中的某个区域, 其中有声波在传播, 我们来确定通过该区域的封闭边界面的能流. 根据 \eqref{eq:6.3}, 流体中的能流密度等于 \(\rho v(w + v^2 / 2)\). 在所考虑的情况下可以忽略带有 \(v^2\) 的项, 因为它是三阶小量, 于是声波中的能流密度是 \(\rho w w\). 把 \(w = w_0 + w'\) 代入其中, 我们有
+\begin{equation*}\archiveformula{\rho w \pmb {v} = w_{0} \rho \pmb {v} + \rho w^{\prime} \pmb {v}.}\end{equation*}
+
+对于焓的微小变化, 有
+\begin{equation*}\archiveformula{w^{\prime} = \left(\frac{\partial w}{\partial p}\right)_{s} p^{\prime} = \frac{p^{\prime}}{\rho},}\end{equation*}
+所以 \(\rho w v = w_{0} \rho v + p' v\). 通过上述曲面的总能流等于积分
+\begin{equation*}\archiveformula{\oint \left(w_{0} \rho \boldsymbol{v} + p^{\prime} \boldsymbol{v}\right) \cdot \mathrm{d} \boldsymbol{f}.}\end{equation*}
+
+这个表达式中的第一项是只与给定区域中流体质量的变化有关的能流. 不过, 我们已经不考虑能密度中 \(w_0\rho'\) 这一项 (它对无穷大区域积分的结果为零). 所以, 为了让能流密度由 \eqref{eq:65.1} 给出, 应当略去此项, 于是总能流简化为
+\begin{equation*}\archiveformula{\oint p^{\prime} \boldsymbol{v} \cdot \mathrm{d} \boldsymbol{f}.}\end{equation*}
+
+我们看到, 矢量
+\begin{equation*}\archiveformula{\boldsymbol{q} = p^{\prime} \boldsymbol{v}}\tag{65.4}\label{eq:65.4}\end{equation*}
+
+% Source PDF p. 303
+起声能流密度的作用. 容易验证, 成立关系式
+\begin{equation*}\archiveformula{\frac{\partial E}{\partial t} + \operatorname{div} (p^{\prime} \boldsymbol{v}) = 0.}\tag{65.5}\label{eq:65.5}\end{equation*}
+
+其实, 这是理所当然的, 因为它表示能量定恒定律, 而矢量 \eqref{eq:65.4} 恰好起能流密度的作用.
+
+在 (从左向右的) 平面行波中, 压强变化与速度的关系为 \(p' = c\rho_0v\), 其中速度 \(v \equiv v_x\) 的符号可为正或负. 引入声波传播方向上的单位矢量 \(\pmb{n}\), 得到
+\begin{equation*}\archiveformula{\pmb {q} = c \rho_{0} v^{2} \pmb {n} = c E \pmb {n}.}\tag{65.6}\label{eq:65.6}\end{equation*}
+
+因此, 在平面声波中, 能流密度等于能量密度乘以声速, 这自然是意料之中的结果.
+
+现在考虑这样的声波, 它在每一个给定时刻都占据空间中的一个有限区域 (该区域处处都不以固壁为边界)——波包. 我们来确定声波中流体的总动量. 单位体积流体的动量等于质量流密度 \(j = \rho v\). 把 \(\rho = \rho_0 + \rho'\) 代入此式, 有 \(j = \rho_0 v + \rho' v\). 密度变化与压强变化的关系是 \(\rho' = p'/c^2\). 所以, 利用 \eqref{eq:65.4} 得到
+\begin{equation*}\archiveformula{\boldsymbol{j} = \rho_{0} \boldsymbol{v} + \frac{\boldsymbol{q}}{c^{2}}.}\tag{65.7}\label{eq:65.7}\end{equation*}
+
+如果黏性在所研究的现象中无关紧要, 就可以认为声波中的运动是有势的, 从而写出 \(\pmb{v} = \nabla \varphi\) (我们强调, 这个结论与 \hyperref[sec:64]{\S~64} 中推导线性运动方程时的那些近似假设无关, 因为满足 \(\operatorname{rot} \pmb{v} = 0\) 的解是欧拉方程的精确解). 所以, 我们有
+\begin{equation*}\archiveformula{\boldsymbol{j} = \rho_{0} \nabla \varphi + \frac{\boldsymbol{q}}{c^{2}}.}\end{equation*}
+
+声波的总动量等于声波所占全部区域上的积分 \(\int j\mathrm{d}V\).但 \(\nabla \varphi\) 的积分可以变换为曲面积分：
+\begin{equation*}\archiveformula{\int \nabla \varphi \mathrm{d} V = \oint \varphi \mathrm{d} \boldsymbol{f},}\end{equation*}
+而在声波包所占区域之外 \(\varphi = 0\) ，所以上述积分为零。因此，声波包的总动量等于
+\begin{equation*}\archiveformula{\int j \mathrm{d} V = \frac{1}{c^{2}} \int q \mathrm{d} V.}\tag{65.8}\label{eq:65.8}\end{equation*}
+
+这个量一般而言绝对不等于零. 但非零的总动量表明, 存在物质的输运. 我们得出结论: 声波包的传播伴随着流体中的物质输运. 这是一个二阶效应, 因为 \(q\) 是二阶量.
+
+% Source PDF p. 304
+最后, 我们来研究横截面有限的无穷长空间区域中的声场 (有限口径波列), 并计算压强变化 \(p'\) 在这个区域中的平均值. 一阶近似对应着通常的线性运动方程, 此时 \(p'\) 是一个周期变号函数, 其平均值为零. 但是, 这个结果在更高阶近似下可能不再成立. 如果只精确到二阶小量, 就可以通过从线性声学方程计算出的量来表示 \(\overline{p'}\), 这样就不必直接求解由于考虑高阶项而得到的非线性运动方程.
+
+这里所研究的声场具有以下特点: 速度势 \(\varphi\) 在声场中不同点的取值之差当这些点之间距离无限增大时仍然是有限的 (空间中给定点的 \(\varphi\) 在不同时刻的取值之差也是有限的). 其实, 此差值由积分
+\begin{equation*}\archiveformula{\varphi_{2} - \varphi_{1} = \int_{1}^{2} \boldsymbol{v} \cdot \mathrm{d} \boldsymbol{l}}\end{equation*}
+
+给出, 并且可以沿点 1 和点 2 之间的任何路径进行积分. 如果注意到, 这时可以沿波列长度方向在波列之外选取路径, 速度势的上述性质就是显然的\footnote{为了得到 \eqref{eq:65.8}, 在本质上也使用了类似的方法, 这时认为在波包之外的远处总有 \(\varphi = 0\).}.
+
+根据这个特点, 我们取伯努利方程
+\begin{equation*}\archiveformula{w + \frac{v^{2}}{2} + \frac{\partial \varphi}{\partial t} = \mathrm{const}}\end{equation*}
+的时间平均值. 导数 \(\partial \varphi / \partial t\) 的平均值为零\footnote{按照平均值的一般定义, 对于某函数 \(f(t)\) 的导数的平均值, 我们有}. 再写出 \(w = w_0 + w'\), 并把 \(w_0\) 列入常量 const, 就得到 \(\overline{w'} + \overline{v^2} / 2 = \mathrm{const}\). 因为 const 在整个空间中处处相同, 且 \(w'\) 和 \(v\) 在波列之外的远处等于零, 所以这个常量必定为零, 于是
+\begin{equation*}\archiveformula{\overline{{{w^{\prime}}}} + \frac{\overline{{{v^{2}}}}}{2} = 0.}\tag{65.9}\label{eq:65.9}\end{equation*}
+
+然后按 \(p'\) 的幂展开 \(w'\), 精确到二阶项, 有
+\begin{equation*}\archiveformula{w^{\prime} = \left(\frac{\partial w}{\partial p}\right)_{s} p^{\prime} + \frac{1}{2} \left(\frac{\partial^{2} w}{\partial p^{2}}\right)_{s} p^{\prime 2},}\end{equation*}
+
+又因为 \((\partial w / \partial p)_s = 1 / \rho\) ，所以
+\begin{equation*}\archiveformula{w^{\prime} = \frac{p^{\prime}}{\rho_{0}} - \frac{p^{\prime 2}}{2 \rho_{0}^{2}} \left(\frac{\partial \rho}{\partial p}\right)_{s} = \frac{p^{\prime}}{\rho_{0}} - \frac{p^{\prime 2}}{2 c^{2} \rho_{0}^{2}}.}\end{equation*}
+
+\archivenote{\(\frac{\overline{\mathrm{d}f}}{\mathrm{d}t} = \frac{1}{T}\int_{-T / 2}^{T / 2}\frac{\mathrm{d}f}{\mathrm{d}t}\mathrm{d}t = \frac{1}{T}\left[f\left(\frac{T}{2}\right) - f\left(-\frac{T}{2}\right)\right].\)}
+
+\archivenote{如果 \(f(t)\) 对于所有的 \(t\) 都是有限的, 则当取平均值的区间扩大时 (当 \(T\) 增加时), 此平均值趋于零.}
+
+% Source PDF p. 305
+把它代入 \eqref{eq:65.9}, 得
+\begin{equation*}\archiveformula{\overline{{{p^{\prime}}}} = - \frac{\rho_{0} \overline{{{v^{2}}}}}{2} + \frac{\overline{{{p^{\prime 2}}}}}{2 \rho_{0} c^{2}} = - \frac{\rho_{0} \overline{{{v^{2}}}}}{2} + \frac{c^{2} \overline{{{\rho^{\prime 2}}}}}{2 \rho_{0}},}\tag{65.10}\label{eq:65.10}\end{equation*}
+
+这就是所求的平均压强. 右边的表达式是二阶小量. 为了计算该表达式, 应当求解线性化的运动方程, 以便得到 \(\rho'\) 和 \(v\). 对于平均密度, 我们有
+\begin{equation*}\archiveformula{\overline{{{{\rho^{\prime}}}}} = \left(\frac{\partial \rho}{\partial p}\right)_{s} \overline{{{{p^{\prime}}}}} + \frac{1}{2} \left(\frac{\partial^{2} \rho}{\partial p^{2}}\right)_{s} \overline{{{{p^{\prime 2}}}}}.}\tag{65.11}\label{eq:65.11}\end{equation*}
+
+波列具有有限的横截面积, 它不能表示为严格的平面波. 不过, 如果横截面尺寸远大于声波波长, 声波就非常接近平面波. 在平面行波中 \(v = c\rho' / \rho_0\), 于是 \(\overline{v^2} = c^2\overline{{p'}^2} / \rho_0^2\), 表达式 \eqref{eq:65.10} 变为零, 即压强的平均变化是高于二阶的效应. 密度的平均变化
+\begin{equation*}\archiveformula{\overline{{\rho^{\prime}}} = \frac{1}{2} \left(\frac{\partial^{2} \rho}{\partial p^{2}}\right)_{s} \overline{{p^{\prime 2}}}}\end{equation*}
+
+并不为零 ①. 对于(上述意义下的)平面行波中动量流密度张量的平均值, 在同样的近似下有
+\begin{equation*}\archiveformula{\overline{{{p^{\prime}}}} + \overline{{{\rho v_{i} v_{k}}}} = \overline{{{p^{\prime}}}} + \rho_{0} \overline{{{v_{i} v_{k}}}}.}\end{equation*}
+
+第一项等于零, 而在第二项中可以引入声波传播方向上的单位矢量 \(\pmb{n}\) (与 \(\pmb{v}\) 的方向相同或相反). 利用公式 \eqref{eq:65.2}, 对于动量流密度就有
+\begin{equation*}\archiveformula{\overline{{{\Pi}}}_{i k} = \overline{{{E}}} n_{i} n_{k}.}\tag{65.12}\label{eq:65.12}\end{equation*}
+
+如果声波沿 \(x\) 轴传播, 则只有分量 \(\overline{\Pi}_{xx} = \overline{E}\) 不为零. 因此, 在这种近似下, 平均动量流只有 \(x\) 分量, 并且它在 \(x\) 轴方向上传播.
+
+关于上面最后一段中的全部内容, 我们再一次强调, 这里讨论的是具有有限横截面的波列. 这些结果在严格意义上对平面波是不成立的 (例如, \(\overline{p'}\) 在二阶近似下即可不为零, 见 \hyperref[sec:101]{\S~101} 习题 4). 在形式上这是因为, 对于严格意义上的平面波 (无法从侧面包围), 关于速度势 \(\varphi\) 在全部空间中 (或者在所有时间内) 都取有限值的结论一般而言并不成立. 而从物理上讲, 这样的区别在于, (对于具有有限横截面的波列) 可能出现的横向运动导致平均压强趋于均匀.

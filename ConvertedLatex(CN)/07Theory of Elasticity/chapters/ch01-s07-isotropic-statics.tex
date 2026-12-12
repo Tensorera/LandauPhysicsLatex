@@ -1,0 +1,68 @@
+\setcounter{section}{6}\section{各向同性物体的平衡方程}\label{sec:7}
+
+% Source PDF p. 30
+现在来推导各向同性固体的平衡方程. 为此, 我们将应力张量表达式\eqref{eq:5.11}代入一般方程\eqref{eq:2.8}:
+\begin{equation*}\archiveformula{\frac{\partial \sigma_{i k}}{\partial x_{k}} + \rho g_{i} = 0.}\end{equation*}
+
+我们有
+\begin{equation*}\archiveformula{\frac{\partial \sigma_{i k}}{\partial x_{k}} = \frac{E \sigma}{(1 + \sigma) (1 - 2 \sigma)} \frac{\partial u_{l l}}{\partial x_{i}} + \frac{E}{1 + \sigma} \frac{\partial u_{i k}}{\partial x_{k}},}\end{equation*}
+
+再将 \(u_{ik} = \frac{1}{2}\left(\frac{\partial u_i}{\partial x_k} +\frac{\partial u_k}{\partial x_i}\right)\) 代入上式，即得到如下形式的平衡方程：
+\begin{equation*}\archiveformula{\frac{E}{2 (1 + \sigma)} \frac{\partial^{2} u_{i}}{\partial x_{k}^{2}} + \frac{E}{2 (1 + \sigma) (1 - 2 \sigma)} \frac{\partial^{2} u_{l}}{\partial x_{i} \partial x_{l}} + \rho g_{i} = 0.}\tag{7.1}\label{eq:7.1}\end{equation*}
+
+\archivenote{① 要由\eqref{eq:6.5}与\eqref{eq:6.6}导出这个关系,我们还需应用热力学公式 \(C_{p}-C_{v}=T\alpha^{2}K\).}
+
+% Source PDF p. 31
+可以很方便地将这些方程改写为矢量形式. 在以上方程使用的符号中, \(\partial^2 u_i / \partial x_k^2\) 是矢量 \(\Delta u\) 的分量, 而 \(\partial u_l / \partial x_l \equiv \nabla \cdot u\). 这样一来, 平衡方程可表示为
+\begin{equation*}\archiveformula{\Delta \boldsymbol{u} + \frac{1}{1 - 2 \sigma} \nabla \nabla \cdot \boldsymbol{u} = - \rho g \frac{2 (1 + \sigma)}{E}.}\tag{7.2}\label{eq:7.2}\end{equation*}
+
+有时,利用熟知的矢量分析公式
+\begin{equation*}\archiveformula{\nabla \nabla \cdot \boldsymbol{u} = \Delta \boldsymbol{u} + \nabla \times \nabla \times \boldsymbol{u}}\end{equation*}
+
+将这个方程写为某种其它形式更为方便. 此时式\eqref{eq:7.2}可变为形式:
+\begin{equation*}\archiveformula{\nabla \nabla \cdot \boldsymbol{u} - \frac{1 - 2 \sigma}{2 (1 - \sigma)} \nabla \times \nabla \times \boldsymbol{u} = - \rho g \frac{(1 + \sigma) (1 - 2 \sigma)}{E (1 - \sigma)}.}\tag{7.3}\label{eq:7.3}\end{equation*}
+
+我们这里写出在均匀重力场中的平衡方程, 是考虑到在弹性理论中, 重力是最常见的体积力(简称体力). 当存在别的体力时, 方程式右端的矢量 \(\rho g\) 可以用相应的别的体力代替.
+
+最为重要的情况是形变并非由体力而是由作用于物体表面的力而引起的.在这种情况下,平衡方程是
+\begin{equation*}\archiveformula{(1 - 2 \sigma) \Delta u + \nabla \nabla \cdot u = 0,}\tag{7.4}\label{eq:7.4}\end{equation*}
+或者是其另一种形式
+\begin{equation*}\archiveformula{2 (1 - \sigma) \nabla \nabla \cdot \boldsymbol{u} - (1 - 2 \sigma) \nabla \times \nabla \times \boldsymbol{u} = 0.}\tag{7.5}\label{eq:7.5}\end{equation*}
+
+外力只能通过边界条件引入方程的解中.
+
+应用算子 \(\nabla\) 于方程\eqref{eq:7.4}，并注意 \(\nabla \cdot \nabla = \Delta\) ，则得
+\begin{equation*}\archiveformula{\Delta \nabla \cdot \boldsymbol{u} = 0,}\tag{7.6}\label{eq:7.6}\end{equation*}
+即 \(\nabla \cdot \pmb{u}\) （形变时确定体积变化的量）是调和函数.应用拉普拉斯算子 \(\Delta\) 于方程\eqref{eq:7.4}，即得到
+\begin{equation*}\archiveformula{\Delta \Delta u = 0,}\tag{7.7}\label{eq:7.7}\end{equation*}
+
+亦即在平衡时,位移矢量满足双调和方程.这些结果在均匀重力场内依然成立(因为在进行微分运算时,方程\eqref{eq:7.2}的右端项消失).不过,在外加体力沿物体变化的一般情形下,这些结果便不再成立了.
+
+位移矢量满足双调和方程这一事实, 当然并不意味着平衡方程(在没有体积力时)的通解是任意双调和函数矢量. 应当记住, 函数 \(\boldsymbol{u}(x,y,z)\) 实际上还必须满足更低阶的微分方程\eqref{eq:7.4}. 同时, 平衡方程的通解可以通过任意双调和矢量的导数表示(参见习题10).
+
+如果物体非均匀受热,则在平衡方程中必须增加附加项,在应力张量中必须计入 \(-K\alpha(T-T_{0})\delta_{ik}\) 这一项(见\eqref{eq:6.2}式).相应地,在 \(\partial\sigma_{ik}/\partial x_{k}\) 中出现下面一项:
+\begin{equation*}\archiveformula{- K \alpha \frac{\partial T}{\partial x_{i}} = - \frac{E \alpha}{3 (1 - 2 \sigma)} \frac{\partial T}{\partial x_{i}}.}\end{equation*}
+
+% Source PDF p. 32
+最后,我们得到如下形式的平衡方程:
+\begin{equation*}\archiveformula{\frac{3 (1 - \sigma)}{1 + \sigma} \nabla \nabla \cdot \boldsymbol{u} - \frac{3 (1 - 2 \sigma)}{2 (1 + \sigma)} \nabla \times \nabla \times \boldsymbol{u} = \alpha \nabla T.}\tag{7.8}\label{eq:7.8}\end{equation*}
+
+现在来考虑平面应变的特殊情形. 这时, 在整个物体内, 位移矢量的一个分量等于零 \((u_{z} = 0)\), 而 \(u_{x}, u_{y}\) 仅与 \(x, y\) 有关. 同时, 应变张量的分量 \(u_{zz}, u_{xz}, u_{yz}\) 恒等于零, 应力张量的分量 \(\sigma_{xz}, \sigma_{yz}\) 也同时为零 (但纵向应力 \(\sigma_{zz}\) 不为零, 为保证物体沿 \(z\) 轴方向的长度不变必须有纵向应力存在).
+
+因为所有的量都与坐标 z 无关, 所以 (无体力时的) 平衡方程 \(\partial\sigma_{ik}/\partial x_{k}=0\), 在所讨论的情形中归结为以下两个方程:
+\begin{equation*}\archiveformula{\frac{\partial \sigma_{x x}}{\partial x} + \frac{\partial \sigma_{x y}}{\partial y} = 0, \quad \frac{\partial \sigma_{y x}}{\partial x} + \frac{\partial \sigma_{y y}}{\partial y} = 0.}\tag{7.9}\label{eq:7.9}\end{equation*}
+
+能满足上述方程的函数 \(\sigma_{xx}, \sigma_{xy}, \sigma_{yy}\) 的最一般形式是
+\begin{equation*}\archiveformula{\sigma_{x x} = \frac{\partial^{2} \chi}{\partial y^{2}}, \quad \sigma_{x y} = - \frac{\partial^{2} \chi}{\partial x \partial y}, \quad \sigma_{y y} = \frac{\partial^{2} \chi}{\partial x^{2}},}\tag{7.10}\label{eq:7.10}\end{equation*}
+式中的 \(\chi\) 是 \(x\) 与 \(y\) 的任意函数. 不难求出这个函数所应满足的方程. 这样的方程肯定存在, 因为实际上这三个量 \(\sigma_{xx}, \sigma_{xy}, \sigma_{yy}\) 总可以通过两个量 \(u_x, u_y\) 来表示, 因此这三个量并不相互独立. 借助于公式\eqref{eq:5.13}, 对于平面应变我们求得
+\begin{equation*}\archiveformula{\sigma_{x x} + \sigma_{y y} = \frac{E}{(1 + \sigma) (1 - 2 \sigma)} \left(u_{x x} + u_{y y}\right).}\end{equation*}
+
+但是
+\begin{equation*}\archiveformula{\sigma_{x x} = \sigma_{y y} = \Delta \chi , \quad u_{x x} + u_{y y} = \frac{\partial u_{x}}{\partial x} + \frac{\partial u_{y}}{\partial y} \equiv \nabla \cdot \boldsymbol{u},}\end{equation*}
+而根据公式\eqref{eq:7.6}， \(\nabla \cdot \pmb{u}\) 是调和函数，这样我们就可以断定，函数 \(\chi\) 满足如下方程：
+\begin{equation*}\archiveformula{\Delta \Delta \chi = 0,}\tag{7.11}\label{eq:7.11}\end{equation*}
+
+亦即 \(\chi\) 是双调和函数. 函数 \(\chi\) 称为应力函数. 在平面问题求解并找到函数 \(\chi\) 之后, 纵向应力 \(\sigma_{zz}\) 即可直接按如下公式求出:
+\begin{equation*}\archiveformula{\sigma_{z z} = \frac{\sigma E}{(1 + \sigma) (1 - 2 \sigma)} \left(u_{x x} + u_{y y}\right) = \sigma \left(\sigma_{x x} + \sigma_{y y}\right),}\end{equation*}
+或
+\begin{equation*}\archiveformula{\sigma_{z z} = \sigma \Delta \chi .}\tag{7.12}\label{eq:7.12}\end{equation*}

@@ -1,0 +1,69 @@
+\setcounter{section}{20}\section{福克尔-普朗克方程}\label{sec:21}
+
+% Source PDF p. 95
+相当大一类动理现象是由这样一些过程构成的,这类过程的每次基元事件中(分布函数所依赖的)物理量的平均改变量远小于其特征值.这类过程的弛豫时间远大于构成其微观机理的各基元事件的时间;在这个意义上,它们可称为慢过程.
+
+一个典型例子是轻气体中小量搀质重气体的动量弛豫问题,认为轻气体本身处于平衡.由于重粒子的浓度低,可以忽略它们之间的相互碰撞,而仅考虑重粒子与基质(轻)气体粒子的碰撞.然而,当一个重粒子与轻粒子碰撞时,重粒子的动量仅经受比较小的改变.
+
+为明确起见,我们将讨论的正是这个例子,并推导这种情况下杂质粒子的动量分布函数 \(f(t,p)\) 所满足的动理方程.
+
+令 \(w(\pmb {p},\pmb {q})\mathrm{d}^3 q\) 表示与轻粒子碰撞的基元事件中每单位时间内重粒子的动量变化为 \(\pmb {p}\rightarrow \pmb {p} - \pmb{q}\) 的概率.于是对函数 \(f(t,p)\) 的动理方程是
+\begin{equation*}\archiveformula{\frac{\partial f (t , \boldsymbol{p})}{\partial t} = \int \left\{w (\boldsymbol{p} + \boldsymbol{q}, \boldsymbol{q}) f (t, \boldsymbol{p} + \boldsymbol{q}) - w (\boldsymbol{p}, \boldsymbol{q}) f (t, \boldsymbol{p}) \right\} d^{3} q,}\tag{21.1}\label{eq:21.1}\end{equation*}
+其中右边是单位时间内进入和离开一给定动量空间体元 \(\mathrm{d}^3 p\) 的粒子数之间的差值. 根据所用假设, 函数 \(w(p, q)\) 随 \(q\) 的增加而迅速减小, 因而积分中起最重要作用的 \(q\) 值是比粒子的平均动量要小得多的那些值. 这种情况允许在被积表达式中使用下列展开式:
+\begin{equation*}\archiveformula{\begin{array}{l} w (\boldsymbol{p} + \boldsymbol{q}, \boldsymbol{q}) f (t, \boldsymbol{p} + \boldsymbol{q}) \approx w (\boldsymbol{p}, \boldsymbol{q}) f (t, \boldsymbol{p}) + \\ \quad + \boldsymbol{q} \cdot \frac{\partial}{\partial \boldsymbol{p}} w (\boldsymbol{p}, \boldsymbol{q}) f (t, \boldsymbol{p}) + \frac{1}{2} q_{\alpha} q_{\beta} \frac{\partial^{2}}{\partial p_{\alpha} \partial p_{\beta}} w (\boldsymbol{p}, \boldsymbol{q}) f (t, \boldsymbol{q}). \end{array}}\end{equation*}
+
+于是动理方程变成
+\begin{equation*}\archiveformula{\frac{\partial f}{\partial t} = \frac{\partial}{\partial p_{\alpha}} \left\{\widetilde {A}_{\alpha} f + \frac{\partial}{\partial p_{\beta}} (B_{\alpha \beta} f) \right\},}\tag{21.2}\label{eq:21.2}\end{equation*}
+% Source PDF p. 96
+其中
+\begin{equation*}\archiveformula{\widetilde {A}_{\alpha} = \int q_{\alpha} w (\boldsymbol{p}, \boldsymbol{q}) \mathrm{d}^{3} q, \quad B_{\alpha \beta} = \frac{1}{2} \int q_{\alpha} q_{\beta} w (\boldsymbol{p}, \boldsymbol{q}) \mathrm{d}^{3} q.}\tag{21.3}\label{eq:21.3}\end{equation*}
+
+因而动理方程(从一个积分微分方程)现在变成一个微分方程.为了更清楚地显示其意义,可将物理量 \(\widetilde{A}_{\alpha}\) 和 \(B_{\alpha\beta}\) 用符号形式写出如下:
+\begin{equation*}\archiveformula{\widetilde {A}_{\alpha} = \frac{\sum q_{\alpha}}{\delta t}, \quad B_{\alpha \beta} = \frac{\sum q_{\alpha} q_{\beta}}{2 \delta t},}\tag{21.4}\label{eq:21.4}\end{equation*}
+其中求和是对时间 \(\delta t\) 内发生的大量碰撞进行的.
+
+\eqref{eq:21.2}右边的表达式是矢量 s 在动量空间中的散度 \(-\partial s_{\alpha}/\partial p_{\alpha}\) 的形式, 这里 \(s_{\alpha}\) 定义为:
+\begin{equation*}\archiveformula{\begin{array}{r l} s_{\alpha} = - \widetilde {A}_{\alpha} f - \frac{\partial}{\partial p_{\beta}} (B_{\alpha \beta} f) = - A_{\alpha} f - B_{\alpha \beta} \frac{\partial f}{\partial p_{\beta}}, \\ A_{\alpha} = \widetilde {A}_{\alpha} + \frac{\partial B_{\alpha \beta}}{\partial p_{\beta}}. \end{array}}\tag{21.5}\label{eq:21.5}\end{equation*}
+
+换言之, 方程\eqref{eq:21.2}具有, 应该说, 动量空间中的连续性方程的形式, 从而在过程中自动保持粒子数守恒. 矢量 s 是动量空间中的粒子流密度.
+
+按照公式\eqref{eq:21.4}，动理方程中的系数可利用碰撞的平均特征来表达，在这个意义上，它们的计算是纯力学问题。然而事实上，并不需要分别计算 \(A_{\alpha}\) 和 \(B_{\alpha\beta}\) ；利用统计平衡时粒子流应为零的条件，它们中的一个可以通过另一个来相互表达。在目前这个例子中，平衡分布函数是
+\begin{equation*}\archiveformula{f = \text{ const } \cdot \exp \left(- \frac{\boldsymbol{p}^{2}}{2 M T}\right),}\end{equation*}
+其中 \(M\) 是重气体粒子的质量, 而 \(T\) 是主要气体 (轻气体) 的温度. 将这个表达式代入方程 \(s = 0\) 中给出
+\begin{equation*}\archiveformula{M T A_{\alpha} = B_{\alpha \beta} p_{\beta}.}\tag{21.6}\label{eq:21.6}\end{equation*}
+
+因而动理方程变成下列形式：
+\begin{equation*}\archiveformula{\frac{\partial f (t , \boldsymbol{p})}{\partial t} = \frac{\partial}{\partial p_{\alpha}} \left[ B_{\alpha \beta} \left(\frac{p_{\beta}}{M T} f + \frac{\partial f}{\partial p_{\beta}}\right) \right].}\tag{21.7}\label{eq:21.7}\end{equation*}
+
+我们注意到, 碰撞积分展开式开头两项中的系数具有相同数量级; 原因是对于\eqref{eq:21.4}中的可变号量 \(q_{\alpha}\), 其一次幂的平均要比二次表达式的平均, 涉及更大程度的相消. 展开式的后面各项全比开头两项小.
+
+与系数 \(B_{\alpha \beta}\) 能有依存关系的唯一矢量是重粒子的动量 \(\pmb{p}\). 如果这些重粒子的速度 \(p / M\) 平均来说远小于轻粒子的速度, 就可以认为重粒子在碰撞中是不动的; 在这个近似下, \(B_{\alpha \beta}\) 不依赖于 \(\pmb{p}\). 从而张量 \(B_{\alpha \beta}\) 归结为一个常标量 \(B\):
+\begin{equation*}\archiveformula{B_{\alpha \beta} = B \delta_{\alpha \beta}, \quad B = \frac{1}{6} \int q^{2} w (0, \boldsymbol{q}) \mathrm{d}^{3} q,}\tag{21.8}\label{eq:21.8}\end{equation*}
+% Source PDF p. 97
+而方程\eqref{eq:21.7}具有下列形式：
+\begin{equation*}\archiveformula{\frac{\partial f}{\partial t} = B \frac{\partial}{\partial \boldsymbol{p}} \cdot \left(\frac{\boldsymbol{p}}{M T} f + \frac{\partial f}{\partial \boldsymbol{p}}\right).}\tag{21.9}\label{eq:21.9}\end{equation*}
+
+注意到方程\eqref{eq:21.7}与外场中的扩散方程之间具有形式上的相似性,由形式\eqref{eq:21.9}来看尤其明显.扩散方程具有形式:
+\begin{equation*}\archiveformula{\frac{\partial c}{\partial t} = \nabla \cdot (D \nabla c - b c \boldsymbol{F}),}\end{equation*}
+其中 \(c\) 是杂质浓度, \(\pmb{F}\) 是外场对杂质粒子所施加的力, \(D\) 是扩散系数, 而 \(b\) 是迁移率. 可以认为方程\eqref{eq:21.9}所描述的过程是动量空间中的扩散, \(B\) 起扩散系数的作用; \eqref{eq:21.9}右边两项中系数之间的关系类似于扩散系数与迁移率之间熟知的爱因斯坦关系 \(D = bT\) (见第六卷, §59).
+
+\eqref{eq:21.2}形式的动理方程,其中的系数通过\eqref{eq:21.4}用基元事件的平均特性来确定,称为福克尔-普朗克方程(A. D. Fokker, 1914; M. Planck, 1917). 变量 \(p_{\alpha}\) 作为粒子动量的特定性质在所阐述的推导中没有起什么作用.
+
+因此, 显然的是, 对于其它变量的分布函数 f, 相同形式的方程也是适用的, 只要满足作为该推导基础的条件: 基元事件中该量的变化相对很小, 以及表达这些事件中引起函数 f 变化的积分算符相对于 f 的线性性质.
+
+作为另一个例子,让我们再叙及轻气体在重气体中形成少量杂质的情况.在与重粒子碰撞中,轻粒子的动量在方向上有很大改变而在绝对值上仅有很小改变.
+
+虽然在这些条件下,对于杂质气体粒子的分布函数就动量矢量 p 而论,方程 \eqref{eq:21.7} 已不适用,但是对于分布函数仅就绝对值 p 而论,可以建立起一个类似方程.如果分布函数如前所述那样是相对于动量空间体元 \(d^{3}p\) 取的(所以具有动量绝对值 p 在范围 dp 内的粒子数是 \(f(t,p)4\pi p^{2}dp\) ),于是,对与 dp 有关的函数 \(4\pi p^{2}f\) 来说,将有福克尔-普朗克方程:
+\begin{equation*}\archiveformula{\frac{\partial \left(f p^{2}\right)}{\partial t} = \frac{\partial}{\partial p} \left\{f p^{2} A + B \frac{\partial}{\partial p} \left(f p^{2}\right) \right\},}\end{equation*}
+或
+\begin{equation*}\archiveformula{\frac{\partial f}{\partial t} = \frac{1}{p^{2}} \frac{\partial}{\partial p} p^{2} \left\{f A + \frac{B}{p^{2}} \frac{\partial}{\partial p} (f p^{2}) \right\},}\tag{21.10}\label{eq:21.10}\end{equation*}
+其中
+\begin{equation*}\archiveformula{B = \frac{1}{2} \frac{\sum(\delta p)^{2}}{\delta t}.}\tag{21.11}\label{eq:21.11}\end{equation*}
+
+花括号中表达式是动量空间中的径向流 s. 对于平衡分布
+\begin{equation*}\archiveformula{f = \mathrm{const} \cdot \mathrm{e}^{- p^{2} / (2 m T)}}\end{equation*}
+
+(其中 m 是轻粒子的质量, 而 T 是主要气体(重气体)的温度)的情形, 径向流 s 应该化为零. 这个条件给出 A 和 B 之间的关系, 而动理方程\eqref{eq:21.10}因此具有下列形式:
+% Source PDF p. 98
+\begin{equation*}\archiveformula{\frac{\partial f}{\partial t} = - \frac{1}{p^{2}} \frac{\partial(p^{2} s)}{\partial p},}\end{equation*}
+\begin{equation*}\archiveformula{s = - B \left(\frac{p}{m T} f + \frac{\partial f}{\partial p}\right).}\tag{21.12}\label{eq:21.12}\end{equation*}

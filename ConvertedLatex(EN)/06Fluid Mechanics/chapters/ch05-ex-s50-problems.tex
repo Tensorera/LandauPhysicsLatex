@@ -1,0 +1,33 @@
+\archiveproblems{Problems}
+
+% Source PDF p. 211
+\noindent \textbf{PROBLEM 1.} Heat sources with the strength \eqref{eq:50.11} are distributed in a layer of material bounded by two parallel planes, which are kept at a constant temperature. Find the condition for a steady temperature distribution to be possible (D. A. Frank-Kamenetski 1939).\footnote{† The corresponding values for a spherical region (with radius \(l\) ) are \(\lambda_{\mathrm{cr}} = 3\cdot 32\), \(\tau_{0,\mathrm{cr}} = 1\cdot 47\), and for an infinite cylinder \(\lambda_{\mathrm{cr}} = 2\cdot 00\), \(\tau_{0,\mathrm{cr}} = 1\cdot 36\).}
+
+\noindent \textbf{SOLUTION.} The equation for steady heat conduction is here
+\begin{equation*}\archiveformula{\kappa \mathrm{d}^{2} T / \mathrm{d} x^{2} = - Q_{0} e^{\alpha (T - T_{0})},}\end{equation*}
+with the boundary conditions \(T = T_0\) for \(x = 0\) and \(x = 2l\) (2l being the thickness of the layer). We introduce the dimensionless variables \(\tau = \alpha(T - T_0)\) and \(\xi = x / l\). Then
+\begin{equation*}\archiveformula{\tau^{\prime \prime} + \lambda e^{\tau} = 0, \quad \lambda = Q_{0} \alpha l^{2} / \kappa .}\end{equation*}
+
+Integrating this equation once (after multiplying by \(2\tau'\) ), we find
+\begin{equation*}\archiveformula{\tau^{\prime 2} = 2 \lambda (e^{\tau_{0}} - e^{\tau}),}\end{equation*}
+where \(\tau_{0}\) is a constant, which is evidently the maximum value of \(\tau\); by symmetry, this value must be attained halfway through the layer, i.e. for \(\xi = 1\). Hence a second integration, with the condition \(\tau = 0\) for \(\xi = 0\), gives
+\begin{equation*}\archiveformula{\frac{1}{\sqrt{(2 \lambda)}} \int_{0}^{\tau_{0}} \frac{\mathrm{d} \tau}{\sqrt{(e^{\tau_{0}} - e^{\tau})}} = \int_{0}^{1} \mathrm{d} \xi = 1.}\end{equation*}
+
+Effecting the integration, we have
+\begin{equation*}\archiveformula{e^{- \frac{1}{2} \tau_{0}} \cosh^{- 1} e^{\frac{1}{2} \tau_{0}} = \sqrt{(\frac{1}{2} \lambda)}.}\tag{1}\end{equation*}
+
+The function \(\lambda(\tau_0)\) determined by this equation has a maximum \(\lambda = \lambda_{\mathrm{cr}}\) for a definite value \(\tau_0 = \tau_{0,\mathrm{cr}}\); if \(\lambda > \lambda_{\mathrm{cr}}\), there is no solution satisfying the boundary conditions. The numerical values are \(\lambda_{\mathrm{cr}} = 0.88\), \(\tau_{0,\mathrm{cr}} = 1.2.\dagger\dagger\)
+
+\noindent \textbf{PROBLEM 2.} A sphere is immersed in a fluid at rest, in which a constant temperature gradient is maintained. Determine the resulting steady temperature distribution in the fluid and the sphere.
+
+\noindent \textbf{SOLUTION.} The temperature distribution satisfies the equation \(\triangle T = 0\) in all space, with the boundary conditions
+\begin{equation*}\archiveformula{T_{1} = T_{2}, \quad \kappa_{1} \partial T_{1} / \partial r = \kappa_{2} \partial T_{2} / \partial r}\end{equation*}
+for \(r = R\) (where \(R\) is the radius of the sphere; quantities with the suffixes 1 and 2 refer to the sphere and the fluid respectively), and \(\mathbf{grad}T = \mathbf{A}\) at infinity, where \(\mathbf{A}\) is the given temperature gradient. By the symmetry of the problem, \(\mathbf{A}\) is the only vector which can determine the required solution. Such solutions of Laplace's equation are constant \(\times \mathbf{A} \cdot \mathbf{r}\) and constant \(\times \mathbf{A} \cdot \mathbf{grad}(1/r)\). Noticing also that the solution must remain finite at the centre of the sphere, we seek the temperatures \(T_{1}\) and \(T_{2}\) in the forms
+\begin{equation*}\archiveformula{T_{1} = c_{1} \mathbf{A} \cdot \mathbf{r}, \quad T_{2} = c_{2} \mathbf{A} \cdot \mathbf{r} / r^{3} + \mathbf{A} \cdot \mathbf{r}.}\end{equation*}
+
+The constants \(c_{1}\) and \(c_{2}\) are determined from the conditions for r = R, the result being
+\begin{equation*}\archiveformula{T_{1} = \frac{3 \kappa_{2}}{\kappa_{1} + 2 \kappa_{2}} - \mathbf{A} \cdot \mathbf{r}, \quad T_{2} = \left[ 1 + \frac{\kappa_{2} - \kappa_{1}}{\kappa_{1} + 2 \kappa_{2}} \left(\frac{R}{r}\right)^{3} \right] \mathbf{A} \cdot \mathbf{r}.}\end{equation*}
+
+\archivenote{† A more detailed discussion of related topics is given by Frank-Kamenetskii in Diffusion and Heat Transfer in Chemical Kinetics, New York 1969.}
+
+\archivenote{\(\ddagger\) Only the smaller of the two roots of equation (1) for \(\lambda < \lambda_{\text{cr}}\) corresponds to a stable temperature distribution.}

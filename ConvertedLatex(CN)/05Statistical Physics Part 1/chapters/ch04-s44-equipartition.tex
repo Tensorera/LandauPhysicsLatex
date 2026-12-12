@@ -1,0 +1,43 @@
+\setcounter{section}{43}\section{能量均分定理}\label{sec:44}
+
+% Source PDF p. 129
+在考虑到各种量子效应来详细计算气体的热力学量以前,先从纯经典统计学的观点来研究一下这个问题是有益处的.以后我们将看到:在怎样的情形下以及在怎样的程度上这样得到的结果可以应用于实际气体.
+
+分子是由原子构成的系统, 原子在一定的平衡位置附近作微小的振动, 这些位置相应于它们的相互作用势能的极小. 这里的相互作用势能形为
+\begin{equation*}\archiveformula{u = \varepsilon_{0} + \sum_{i, k = 1}^{r_{\mathrm{vib}}} a_{i k} q_{i} q_{k},}\end{equation*}
+式中 \(\varepsilon_{0}\) 是所有的原子都处于平衡位置时的相互作用势能；各 q 是表征原子对平衡位置偏离程度的坐标，第二项是这些坐标的二次函数。在这个函数中坐标的数目 \(r_{vib}\) 是分子振动的自由度的数目。
+
+自由度的数目可以由分子中的原子数 \(n\) 来决定. 就是说, \(n\) 个原子的分子总共有 \(3n\) 个自由度. 其中三个对应于分子整体的平动, 三个对应于分子整体的转动. 如果全部原子都位于一条直线上 (特别是, 在双原子分子的情形), 则转动自由度总共为 2. 由此可见, \(n\) 个原子的非直线型分子总共有 \(3n - 6\) 个振动自由度, 而直线型分子有 \(3n - 5\) 个振动自由度. 当然, 在 \(n = 1\) 时, 根本就没有振动自由度, 因为原子的三个自由度全部相应于分子的平动了.
+
+分子的总能量 \(\varepsilon\) 是势能与动能之和. 动能是所有动量的二次函数, 动量的数目等于分子的自由度总数 \(3n\). 因此能量 \(\varepsilon\) 具有形式 \(\varepsilon = \varepsilon_0 + f_{\mathbb{I}}(p,\allowbreak q)\), 其中 \(f_{\mathbb{I}}(p, q)\) 是动量和坐标的二次函数; 这个函数中的自变量的总数为 \(l = 6n - 6\) (对于非直线型分子) 或 \(l = 6n - 5\) (对于直线型分子); 在单原子气体的情形中, \(l = 3\), 因为能量的表达式中根本不出现坐标.
+
+把能量的这个表达式代入公式\eqref{eq:41.5}，我们有：
+\begin{equation*}\archiveformula{F = - N T \ln \frac{\mathrm{e} \cdot \mathrm{e}^{- \frac{\varepsilon_{0}}{T}}}{N} \int \mathrm{e}^{- \frac{f_{\Pi} (p , q)}{T}} \mathrm{d} \tau .}\end{equation*}
+为了确定上式中的积分对温度的依赖关系,我们对函数 \(f_{\parallel}(p,q)\) 所依赖的所有l个自变量作 \(p=p'\sqrt{T},q=q'\sqrt{T}\) 的变换.由于这个函数是二次式,所以有:
+\begin{equation*}\archiveformula{f_{\mathbb{I}} (p, q) = T f_{\mathbb{I}} \left(p^{\prime}, q^{\prime}\right),}\end{equation*}
+
+因而在被积式的指数中的 \(T\) 被消去了. 包含在 \(\mathrm{d}\tau\) 中的这些自变量的微分经过变换后给出一个 \(T^{1/2}\) 的因子, 它可以提到积分号外面来. 对各振动坐标 \(q\) 进行积分所遍及的坐标值范围应该相当于原子的振动保持在分子内部的范围. 但是, 因为被积函数随着 \(q\) 的增加而很快地减小, 所以积分可扩展到从 \(-\infty\) 到 \(+\infty\) 的整个区域, 就像对所有的动量值进行积分时那样. 于是, 我们所作的变量代换并不改变积分的上下限,因而整个积分是一个与温度无关的常数.对分子质心坐标进行积分所给出的结果就是气体所占据的体积 V,考虑到这一点,结果我们就得到自由能的表达式为
+% Source PDF p. 130
+\begin{equation*}\archiveformula{F = - N T \ln \frac{A V e^{- \frac{\varepsilon_{0}}{T}} T^{\frac{l}{2}}}{N}}\end{equation*}
+
+(式中 A 是常数). 把对数展开, 我们就得到与热容为常数情形下的 \eqref{eq:43.1} 式同一类型的表达式, 在这里常数热容等于
+\begin{equation*}\archiveformula{c_{v} = \frac{l}{2}.}\tag{44.1}\label{eq:44.1}\end{equation*}
+
+相应地，热容 \(c_{p} = c_{v} + 1\) 等于
+\begin{equation*}\archiveformula{c_{p} = \frac{l + 2}{2}.}\tag{44.2}\label{eq:44.2}\end{equation*}
+
+因此,我们看到纯粹经典的理想气体应该具有常数热容.同时公式\eqref{eq:44.1}使我们找到下述法则:分子能量 \(\varepsilon(p,q)\) 中的每一个变量在气体的热容 \(c_{v}\) 中都占有相等的一份 \(\frac{1}{2}\) (在通常单位下取 \(\frac{k}{2}\) ),也就是说每一个变量在气体的能量中都占有相等的一份 \(\frac{T}{2}\).这个法则称为能量均分定理.
+
+对于平动和转动的自由度来说, 能量 \(\varepsilon(p,q)\) 中只包含与它们对应的动量, 注意到这一点, 我们可以说, 这两类自由度中的每一个自由度对热容的贡献等于 \(\frac{1}{2}\). 对于每一个振动自由度来说, 能量 \(\varepsilon(p,q)\) 中包含有两个变量 (坐标和动量), 因而每一个振动自由度对热容的贡献等于 1.
+
+对于我们在这里所讨论的模型, 很容易在普遍形式下求得气体分子按能量的分布. 为了方便起见, 我们现在假定: 分子的能量是从 \(\varepsilon_0\) 开始算起的, 也就是说, 在 \(\varepsilon(p, q)\) 的表达式中把这个常数去掉. 我们来考虑分子相空间中这样一个体积: 其中的点所对应的能量值 \(\varepsilon(p, q)\) 小于和等于某个给定值 \(\varepsilon\). 换句话说, 我们来确定 \(\tau(\varepsilon) = \int \mathrm{d}\tau\) 的积分, 这积分所遍及的区域为 \(\varepsilon(p, q) \leqslant \varepsilon\). 根据上面所述, \(\varepsilon(p, q)\) 是 \(l\) 个变量的二次函数. 能量 \(\varepsilon(p, q)\) 依赖于 \(l\) 个变量 \(p, q\), 现在我们引入 \(l\) 个新变量 \(p' = \frac{p}{\sqrt{\varepsilon}}\), \(q' = \frac{q}{\sqrt{\varepsilon}}\) 来代替这 \(l\) 个变量. 于是条件 \(\varepsilon(p, q) \leqslant \varepsilon\) 变换为
+\begin{equation*}\archiveformula{\varepsilon (p^{\prime}, q^{\prime}) \leqslant 1,}\end{equation*}
+而 \(\int \mathrm{d}\tau\) 变为 \(\varepsilon^{\frac{l}{2}}\int \mathrm{d}\tau '\).积分 \(\int \mathrm{d}\tau^{\prime}\) 显然与 \(\varepsilon\) 无关，因此， \(\tau =\) 常数· \(\varepsilon^{\frac{l}{2}}\).由此得出
+% Source PDF p. 131
+\begin{equation*}\archiveformula{\mathrm{d} \tau (\varepsilon) = \text{\text{常数}} \cdot \varepsilon^{\frac{l}{2} - 1} \mathrm{d} \varepsilon ,}\end{equation*}
+
+以及按能量的概率分布为
+\begin{equation*}\archiveformula{\mathrm{d} w_{\varepsilon} = A \mathrm{e}^{- \frac{\varepsilon}{T}} \varepsilon^{\frac{l}{2} - 1} \mathrm{d} \varepsilon .}\end{equation*}
+
+由归一化条件确定 A, 我们就求出:
+\begin{equation*}\archiveformula{\mathrm{d} w_{\varepsilon} = \frac{1}{T^{\frac{l}{2}} \Gamma \left(\frac{l}{2}\right)} \mathrm{e}^{- \frac{\varepsilon}{T}} \varepsilon^{\frac{l}{2} - 1} \mathrm{d} \varepsilon .}\tag{44.3}\label{eq:44.3}\end{equation*}

@@ -1,0 +1,83 @@
+## 题面
+
+> [中文第 3 卷 · §119 · 第 3 题 · 原书 PDF 第 464 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch16-ex-s119-problems.tex) / [英文第 3 卷 · §119 · 第 3 题 · 原书 PDF 第 510 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch16-ex-s119-problems.tex)
+
+求具有椭球对称性的偶–偶核以基态本征组态建立的转动能级中，最初几个角动量所对应的能量。中文题面中的“旋转椭球”也可指严格轴对称的椭球，而所给能级计数采用三轴椭球的 $D_2$ 对称性。分别写出这两种对称性下的结果。
+
+## 解答
+
+### 解题思路
+
+偶–偶核基态的本征波函数在绕三条主轴各转 $\pi$ 时均不变。先用这一条件筛选允许的转动波函数，再在这些波函数张成的空间内对角化转动哈密顿量。
+
+### 三轴椭球的允许转动态
+
+设主轴转动惯量为 $\mathcal I_1,\mathcal I_2,\mathcal I_3$，并定义 $A=\hbar^2/(2\mathcal I_1)$、$B=\hbar^2/(2\mathcal I_2)$、$C=\hbar^2/(2\mathcal I_3)$。以 $J=0$ 的能量为零，转动哈密顿量为
+
+$$
+\hat H_{\rm rot}=A\hat J_1^2+B\hat J_2^2+C\hat J_3^2,
+$$
+
+其中 $\hat J_a$ 以 $\hbar$ 为单位。固定实验室投影 $M$，用 $|J,K\rangle$ 表示第三主轴投影为 $K$ 的角动量态。绕第三轴旋转 $\pi$ 给出因子 $(-1)^K$，所以只保留偶数 $K$。绕第二轴旋转 $\pi$ 将 $|J,K\rangle$ 变为 $(-1)^{J-K}|J,-K\rangle$，因此对每个正的偶数 $K$，允许的组合为
+
+$$
+\frac{|J,K\rangle+(-1)^J|J,-K\rangle}{\sqrt2}.
+$$
+
+$K=0$ 只在偶数 $J$ 时允许。绕另一条主轴的转动可由上述两个转动生成。因此偶数 $J$ 有 $J/2+1$ 个能级，奇数 $J$ 有 $(J-1)/2$ 个能级，每个能级还具有实验室投影 $M$ 的简并。于是 $J=0$ 有一个能级，$J=1$ 无允许态，接着 $J=2$ 有两个能级，$J=3$ 有一个。
+
+### $J=2$ 和 $J=3$ 的能量
+
+将哈密顿量改写为
+
+$$
+\hat H_{\rm rot}
+=\frac{A+B}{2}\bigl(\hat{\boldsymbol J}^{\,2}-\hat J_3^2\bigr)
+ +C\hat J_3^2+\frac{A-B}{4}(\hat J_+^2+\hat J_-^2),
+\qquad
+\hat J_\pm=\hat J_1\pm\mathrm i\hat J_2 .
+$$
+
+最后一项连接相差 $2$ 的 $K$。在 $J=2$ 的基底 $|2,0\rangle$、$(|2,2\rangle+|2,-2\rangle)/\sqrt2$ 中，从 $K=0$ 到任一 $K=\pm2$ 的二次升降矩阵元为 $\sqrt{6\cdot4}=\sqrt{24}$，所以
+
+$$
+H_{J=2}=
+\begin{pmatrix}
+3(A+B)&\sqrt3(A-B)\\
+\sqrt3(A-B)&A+B+4C
+\end{pmatrix}.
+$$
+
+对角化得到
+
+$$
+\boxed{E_{2,\pm}=2(A+B+C)
+\pm 2\sqrt{A^2+B^2+C^2-AB-BC-CA}.}
+$$
+
+对 $J=3$，唯一允许态为 $(|3,2\rangle-|3,-2\rangle)/\sqrt2$。二次升降项通往 $K=0$ 的两个振幅相消，$K=\pm4$ 又超出了 $J=3$ 的范围，因此
+
+$$
+\boxed{E_3=\frac{A+B}{2}(12-4)+4C=4(A+B+C).}
+$$
+
+### 严格轴对称的基态转动带
+
+如果“旋转椭球”指轴对称的核形状，并且取绕对称轴任意转角都不变的偶–偶核基态本征组态，则连续轴对称性要求 $K=0$。核轴反向的对称性仍要求 $J$ 为偶数。此时垂直核轴的转动惯量均为 $\mathcal I_\perp$，所以
+
+$$
+E_J=\frac{\hbar^2}{2\mathcal I_\perp}J(J+1),
+\qquad J=0,2,4,6,\ldots
+$$
+
+前四项的能量依次为 $\hbar^2/(2\mathcal I_\perp)$ 的 $0,6,20,42$ 倍。三轴模型中仅令 $A=B$ 会使 $K$ 成为好量子数，而严格轴对称基态带的连续对称性还会筛去 $K\ne0$ 的态。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The ground state of an even-even nucleus corresponds to the most symmetrical wave function of the "fixed" nucleus, i.e. the function whose symmetry corresponds to the representation $A$ of the group $D_{2}$ . There are therefore altogether $\frac{1}{2}J+1$ (for even $J$ ) or $\frac{1}{2}(J-1)$ (for odd $J$ ) different levels for a given value of $J$ . For $J=2$ they are given by formula (7) in §103, Problem 3, and for $J=3$ by formula (8) in §103, Problem 4.
+
+[Source: Quantum Mechanics, §119, Problem 3, English PDF p. 510.]
+
+---

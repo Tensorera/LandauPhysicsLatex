@@ -1,0 +1,61 @@
+\setcounter{section}{50}\section{Accuracy of conservation of the adiabatic invariant}\label{sec:51}
+
+% Source PDF p. 186
+The equation of motion in the form \eqref{eq:50.10} allows a further proof that the action variable is an adiabatic invariant.
+
+The function \(S_0(q, I; \lambda)\) is not a single-valued function of \(q\): when the co-ordinate returns to its original value, \(S_0\) increases by an integral multiple of \(2\pi I\). The derivative \eqref{eq:50.9}, however, is single-valued, since the differentiation is at constant \(I\) and the increments of \(S_0\) disappear. The function \(\Lambda\), like any single-valued function, is a periodic function when expressed in terms of the angle variable \(w\). The mean value, over the period, of the derivative \(\partial \Lambda / \partial w\) of a periodic function is zero. Hence, on averaging \eqref{eq:50.10} and taking \(\dot{\lambda}\) outside the mean value (when \(\lambda\) varies only slowly), we have
+\begin{equation*}\archiveformula{\overline{\dot{I}} = - \left(\overline{\partial \Lambda / \partial w}\right)_{I} \dot{\lambda} = 0,}\tag{51.1}\label{eq:51.1}\end{equation*}
+as was to be proved.
+
+The equations of motion \eqref{eq:50.10} and \eqref{eq:50.11} enable us to consider the
+% Source PDF p. 187
+accuracy with which the adiabatic invariant is conserved. The question may be stated as follows: let the parameter \(\lambda(t)\) tend to constant limits \(\lambda_{-}\) and \(\lambda_{+}\) as \(t \to -\infty\) and \(t \to +\infty\); given the initial ( \(t \to -\infty\) ) value \(I_{-}\) of the adiabatic invariant, find the change in it, \(\Delta I = I_{+} - I_{-}\) as \(t \to +\infty\).
+
+From \eqref{eq:50.10},
+\begin{equation*}\archiveformula{\Delta I = - \int_{- \infty}^{\infty} \frac{\partial \Lambda}{\partial w} \dot{\lambda} \mathrm{d} t.}\tag{51.2}\label{eq:51.2}\end{equation*}
+
+As shown above, \(\Lambda\) is a periodic function of \(w\), with period \(2\pi\); let us expand it as a Fourier series
+\begin{equation*}\archiveformula{\varLambda = \sum_{l = - \infty}^{\infty} e^{i l w} \varLambda_{l}.}\tag{51.3}\label{eq:51.3}\end{equation*}
+
+Since \(\Lambda\) is real, the expansion coefficients are such that \(\Lambda_{-l} = \Lambda_l^*\). Hence
+\begin{equation*}\archiveformula{\begin{array}{l} \frac{\partial \Lambda}{\partial w} = \sum_{l = - \infty}^{\infty} i l e^{i l w} \Lambda_{l} \\ = 2 \operatorname{re} \sum_{l = 1}^{\infty} i l e^{i l w} \Lambda_{l}. \end{array}}\tag{51.4}\label{eq:51.4}\end{equation*}
+
+When \(\lambda\) is sufficiently small, \(\dot{w}\) is positive (its sign being the same as that of \(\omega\); see \eqref{eq:50.11}), i.e. w is a monotonic function of the time t. When we change from integration over t to integration over w in \eqref{eq:51.2}, the limits are unaltered:
+\begin{equation*}\archiveformula{\Delta I = - \int_{- \infty}^{\infty} \frac{\partial \Lambda}{\partial w} \frac{\mathrm{d} \lambda}{\mathrm{d} t} \frac{\mathrm{d} t}{\mathrm{d} w} \mathrm{d} w.}\tag{51.5}\label{eq:51.5}\end{equation*}
+
+Substituting \eqref{eq:51.4}, we can transform the integral by formally treating w as a complex variable. We assume that the integrand has no singularities for real w, and displace the path of integration off the real axis into the upper half-plane of this complex variable. The contour is then “caught up” at the singularities of the integrand, and forms loops round them, as shown schematically in \hyperref[fig:56]{Fig. 56}. Let \(w_{0}\) be the singularity nearest the real axis, i.e.
+
+\phantomsection\label{fig:56}\archiveimage{0.371}{p0187-2820.jpg}\archivecaption{\hyperref[fig:56]{Fig. 56}}
+
+% Source PDF p. 188
+the one with the smallest (positive) imaginary part. The principal contribution to the integral \eqref{eq:51.5} comes from the neighbourhood of this point, and each term in the series \eqref{eq:51.4} gives a contribution containing a factor \(\exp(-l\mathrm{im}w_0)\). Again retaining only the term with the negative exponent of smallest magnitude (i.e. the term with \(l = 1\) ), we find†
+\begin{equation*}\archiveformula{\Delta I \sim \exp (- \mathrm{im} w_{0}).}\tag{51.6}\label{eq:51.6}\end{equation*}
+
+Let \(t_0\) be the (complex) “instant” corresponding to the singularity \(w_0\): \(w(t_0) = w_0\). In general, \(|t_0|\) has the same order of magnitude as the characteristic time \(\tau\) of variation of the parameters of the system. The order of magnitude of the exponent in \eqref{eq:51.6} is
+\begin{equation*}\archiveformula{\mathrm{im} w_{0} \sim \omega \tau \sim \tau / T.}\tag{51.7}\label{eq:51.7}\end{equation*}
+
+Since we assume that \(\tau \gg T\), this exponent is large. Thus the difference \(I_{+} - I_{-}\) decreases exponentially as the rate of variation of the parameters of the system decreases.
+
+To determine \(w_{0}\) in the first approximation with respect to \(T/\tau\) (i.e. retaining only the term \(\sim(T/\tau)^{-1}\) in the exponent), we can omit from \eqref{eq:50.11} the small term in \(\dot{\lambda}\):
+\begin{equation*}\archiveformula{\mathrm{d} w / \mathrm{d} t = \omega (I, \lambda (t)),}\tag{51.8}\label{eq:51.8}\end{equation*}
+and the argument \(I\) of the function \(\omega(I, \lambda)\) is taken to have a constant value, say \(I_{-}\). Then
+\begin{equation*}\archiveformula{w_{0} = \int^{t_{0}} \omega (I, \lambda (t)) \mathrm{d} t;}\tag{51.9}\label{eq:51.9}\end{equation*}
+the lower limit may be taken as any real value of \(t\), since it does not affect the required imaginary part of \(w_0\).
+
+The integral \eqref{eq:51.5} with \(w\) from \eqref{eq:51.8} (and with one term from the series \eqref{eq:51.4} as \(\partial \Lambda / \partial w\) ) becomes
+\begin{equation*}\archiveformula{\Delta I \sim \mathrm{re} \int i e^{i w} \frac{\dot{\lambda} \mathrm{d} w}{\omega (I , \lambda)}.}\tag{51.10}\label{eq:51.10}\end{equation*}
+
+Hence we see that the singularities that are in question as regards the nearest to the real axis are the singularities (poles and branch points) of the functions
+
+\archivenote{In special cases it may happen that the expansion \eqref{eq:51.4} does not include a term with \(l = 1\) (see, for example, Problem 1 at the end of this section); in every case, we must take the term with the lowest value of \(l\) present in the series.}
+
+\archivenote{\((\lambda_{+} = \lambda_{-})\)}
+
+\archivenote{If the slowness of variation of the parameter \(\lambda\) is expressed by its depending on \(t\) only through a ratio \(\xi = t / \tau\) with \(\tau\) large, then \(t_0 = \tau \xi_0\), where \(\xi_0\) is a singularity of \(\lambda(\xi)\) that is independent of \(\tau\).}
+
+\archivenote{\(\parallel\) Note that, if the initial and final values of \(\lambda(t)\) are the same ( \(\lambda_{+} = \lambda_{-}\) ), then not only the difference \(\Delta I\) but also the difference \(\Delta E = E_{+} - E_{-}\) of the final and initial energies are exponentially small; from \eqref{eq:49.9}, \(\Delta E = \omega \Delta I\) in that case.}
+
+\archivenote{§ A more detailed proof of these statements, and a calculation of the coefficient of the exponential in \eqref{eq:51.6}, is given by A. A. Slutskin, Soviet Physics JETP 18, 676, 1964.}
+
+% Source PDF p. 189
+\(\lambda(t)\) and \(1/\omega(t)\). Here it should be remembered that the conclusion that \(\Delta I\) is exponentially small depends on the hypothesis that these functions have no real singularities.

@@ -1,0 +1,42 @@
+\setcounter{section}{23}\section{均匀场中的运动}\label{sec:24}
+
+% Source PDF p. 81
+考虑一个粒子在一均匀外场中运动. 取外场方向为 \(x\) 轴方向, 令 \(\pmb{F}\) 为粒子在该场中所受的力; 对强度为 \(E\) 的电场而言, 此力 \(F = eE, e\) 为粒子的电荷.
+
+均匀场中的粒子势能呈 \(U = -Fx +\) 常数的形式；选常数使得 \(x = 0\) 时 \(U = 0\) 则有 \(U = -Fx.\) 这个问题的薛定谔方程为
+\begin{equation*}\archiveformula{\frac{\mathrm{d}^{2} \psi}{\mathrm{d} x^{2}} + \frac{2 m}{\hbar^{2}} (E + F x) \psi = 0.}\tag{24.1}\label{eq:24.1}\end{equation*}
+
+由于 \(x \to -\infty\) 时 \(U\) 趋向 \(+\infty, x \to +\infty\) 时 \(U \to -\infty\) ，各能级显然组成连续谱，能量 \(E\) 的值域占有从 \(-\infty\) 直到 \(+\infty\) 的整个区域。其中没有一个本征值是简并的，所对应的运动向 \(x = -\infty\) 方向为有限，向 \(x \to +\infty\) 方向为无限。
+
+我们引入下列量纲为1的变量来代替原来的坐标变量 \(x\)
+\begin{equation*}\archiveformula{\xi = \left(x + \frac{E}{F}\right) \left(\frac{2 m F}{\hbar^{2}}\right)^{1 / 3}.}\tag{24.2}\label{eq:24.2}\end{equation*}
+则\eqref{eq:24.1}式呈以下形式：
+\begin{equation*}\archiveformula{\psi^{\prime \prime} + \xi \psi = 0.}\tag{24.3}\label{eq:24.3}\end{equation*}
+
+此式不含能量参量. 因此, 如能求出一个解满足有限性等必需条件, 则立刻得到任意能量值的本征函数.
+
+\eqref{eq:24.3}式中对所有 \(x\) 都取有限值的解呈下列形式（见数学附录 §b）：
+\begin{equation*}\archiveformula{\psi (\xi) = A \Phi (- \xi),}\tag{24.4}\label{eq:24.4}\end{equation*}
+% Source PDF p. 82
+其中
+\begin{equation*}\archiveformula{\Phi (\xi) = \frac{1}{\sqrt{\pi}} \int_{0}^{+ \infty} \cos \left(\frac{1}{3} u^{3} + u \xi\right) d u}\end{equation*}
+
+称为艾里函数, \(A\) 为归一化因子,将在下面确定之.
+
+当 \(\xi \to -\infty\) 时， \(\psi(\xi)\) 函数按指数规律趋于零。 \(\xi\) 为很大的负值时， \(\psi(\xi)\) 的渐近式为[见(b.4)式]：
+\begin{equation*}\archiveformula{\psi (\xi) \approx \frac{A}{2 | \xi |^{1 / 4}} \exp \left[ - \frac{2}{3} | \xi |^{3 / 2} \right].}\tag{24.5}\label{eq:24.5}\end{equation*}
+
+当 \(\xi\) 为很大正值时， \(\psi(\xi)\) 的渐近式为[见(b.5)式①]
+\begin{equation*}\archiveformula{\psi (\xi) = A \xi^{- \frac{1}{4}} \sin \left(\frac{2}{3} \xi^{3 / 2} + \frac{1}{4} \pi\right).}\tag{24.6}\label{eq:24.6}\end{equation*}
+
+根据连续谱波函数的一般归一化法则\eqref{eq:5.4}式,我们可以把\eqref{eq:24.4}式化成一个函数,它归一化成能量的 \(\delta\) 函数.即
+\begin{equation*}\archiveformula{\int_{- \infty}^{\infty} \psi (\xi) \psi (\xi^{\prime}) \mathrm{d} x = \delta(E^{\prime} - E).}\tag{24.7}\label{eq:24.7}\end{equation*}
+
+\hyperref[sec:21]{\S~21} 中曾经给出过一个简单方法,利用波函数的渐近式求出归一化系数.应用这个方法,我们首先把\eqref{eq:24.6}式写成两个行波之和
+\begin{equation*}\archiveformula{\begin{array}{r l} \psi (\xi) & \approx \frac{1}{2} A \xi^{- \frac{1}{4}} \exp \left(\mathrm{i} \left[ \frac{2}{3} \xi^{3 / 2} - \frac{1}{4} \pi \right]\right) + \\ & + \frac{1}{2} A \xi^{- \frac{1}{4}} \exp \left(- \mathrm{i} \left[ \frac{2}{3} \xi^{3 / 2} - \frac{1}{4} \pi \right]\right). \end{array}}\end{equation*}
+
+由以上两项分别算出的概率流密度等于
+\begin{equation*}\archiveformula{v \left(\frac{A}{2 \xi^{1 / 4}}\right)^{2} = \sqrt{\frac{2 (E + F x)}{m}} \left(\frac{A}{2 \xi^{1 / 4}}\right)^{2} = A^{2} \frac{(2 \hbar F)^{1 / 3}}{4 m^{2 / 3}}.}\end{equation*}
+
+令上式等于 \(1 / 2\pi \hbar\) ，得到
+\begin{equation*}\archiveformula{A = \frac{(2 m)^{1 / 3}}{\pi^{1 / 2} F^{1 / 6} \hbar^{2 / 3}}.}\tag{24.8}\label{eq:24.8}\end{equation*}

@@ -1,0 +1,88 @@
+## 题面
+
+> [中文第 5 卷 · §117 · 第 3 题 · 原书 PDF 第 331 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch12-ex-s117-problems.tex) / [英文第 5 卷 · §117 · 第 3 题 · 原书 PDF 第 376 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch12-ex-s117-problems.tex)
+
+设 $T_0$ 为三维理想玻色气体开始发生玻色–爱因斯坦凝聚的温度。在 $T$ 略高于 $T_0$ 时，求大距离 $r\gg\hbar/\sqrt{mT}$ 下的密度关联函数，其中 $m$ 为粒子质量，取 $k_{\mathrm B}=1$。此时化学势 $\mu<0$ 且 $|\mu|\ll T$。可利用 $e^{-\kappa r}/r$ 的三维傅里叶变换，其对应的格林函数方程为 $(\nabla^2-\kappa^2)e^{-\kappa r}/r=-4\pi\delta^{(3)}(\mathbf r)$。
+
+## 解答
+
+### 解题思路
+
+大距离关联主要来自低动量粒子，而接近凝聚时，低动量态的占据数可近似为 $T/(p^2/2m+|\mu|)$。先求这个表达式的傅里叶变换，再取平方得到密度关联。
+
+### 低动量分布的傅里叶变换
+
+设 $\bar n$ 为平均粒子数密度，$g$ 为内态简并度。去掉局域的自关联项后，理想玻色气体的交换项取正号。对于 $r>0$，
+
+$$
+\nu(r)=\frac g{\bar n}|I(r)|^2,
+\qquad
+I(r)=\int e^{i\mathbf p\cdot\mathbf r/\hbar}
+\frac1{e^{(p^2/2m+|\mu|)/T}-1}
+\frac{\mathrm d^3p}{(2\pi\hbar)^3}.
+$$
+
+当 $r\gg\hbar/\sqrt{mT}$ 时，热动量尺度上的变换因相位振荡而受到抑制。由于 $|\mu|\ll T$，领先的长程项来自玻色分布的小动量部分。对指数展开，取
+
+$$
+\frac1{e^{(p^2/2m+|\mu|)/T}-1}
+\simeq\frac{T}{p^2/(2m)+|\mu|}.
+$$
+
+令 $\mathbf k=\mathbf p/\hbar$，$\kappa=\sqrt{2m|\mu|}/\hbar$。则
+
+$$
+I(r)\simeq \frac{2mT}{\hbar^2}
+\int\frac{e^{i\mathbf k\cdot\mathbf r}}{k^2+\kappa^2}
+\frac{\mathrm d^3k}{(2\pi)^3}.
+$$
+
+为求这个积分，注意 $\phi(r)=e^{-\kappa r}/r$ 在 $r>0$ 满足 $(\nabla^2-\kappa^2)\phi=0$。原点附近 $\phi\sim1/r$，穿过包围原点的小球面的梯度通量趋于 $-4\pi$，故分布意义下 $(\nabla^2-\kappa^2)\phi=-4\pi\delta^{(3)}(\mathbf r)$。对方程作傅里叶变换，拉普拉斯算符给出 $-k^2$，于是
+
+$$
+\int\frac{e^{i\mathbf k\cdot\mathbf r}}{k^2+\kappa^2}
+\frac{\mathrm d^3k}{(2\pi)^3}
+=\frac{e^{-\kappa r}}{4\pi r},
+\qquad
+I(r)\simeq \frac{mT}{2\pi\hbar^2r}\,e^{-\kappa r}.
+$$
+
+### 密度关联及其衰减长度
+
+将 $I(r)$ 代回去掉自关联后的密度关联，得到
+
+$$
+\boxed{
+\nu(r)\simeq
+\frac{g m^2T^2}{4\pi^2\bar n\,\hbar^4r^2}
+\exp\!\left(-\frac{2r\sqrt{2m|\mu|}}{\hbar}\right).
+}
+$$
+
+密度关联的指数衰减长度为 $1/(2\kappa)$。从上方趋近 $T_0$ 时，$\mu\to0^-$，衰减长度发散，此时大距离关联趋于正的 $1/r^2$ 尾部。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. Near the point $T_0$ , the chemical potential $|\mu|$ is small (see § 62, Problem). The integral in (117.7), which we denote by $I$ , is then determined by small values of $p: \varepsilon / T \sim p^2 / mT \sim |\mu| / T \ll 1$ . Hence, expanding the integrand in powers of $\varepsilon$ and $\mu$ , we find†
+
+$$
+I \cong T \int \frac {e ^ {i p \cdot r / \hbar}}{p ^ {2} / 2 m + | \mu |} \frac {\mathrm{d} ^ {3} p}{(2 \pi \hbar) ^ {3}} = \frac {m T}{2 \pi \hbar^ {2} r} \exp \left\{- r \frac {(2 m | \mu |) ^ {1 / 2}}{\hbar} \right\}.
+$$
+
+$^{\dagger}$ A Fourier transformation formula is used:
+
+$$
+\int \frac {e ^ {- \kappa r}}{r} e ^ {- i \mathbf {k} \cdot \mathbf {r}} d V = \frac {4 \pi}{x ^ {2} + k ^ {2}}, \quad \int \frac {e ^ {i \mathbf {k} \cdot \mathbf {r}}}{x ^ {2} + k ^ {2}} \frac {d ^ {3} k}{(2 \pi) ^ {3}} = \frac {e ^ {- \kappa r}}{4 \pi r}.
+$$
+
+This is most simply derived by noticing that the function $\phi = e^{-\kappa r / r}$ satisfies
+
+Finally
+
+$$
+\nu (r) = \frac {g m ^ {2} T ^ {2}}{4 \pi^ {2} \hbar \hbar^ {4} r ^ {2}} \exp \left\{- r \frac {2 (2 m | \mu |) ^ {1 / 2}}{\hbar} \right\}.
+$$
+
+---

@@ -1,0 +1,97 @@
+## 题面
+
+> [中文第 9 卷 · §49 · 第 1 题 · 原书 PDF 第 204 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch05-ex-s49-problems.tex) / [英文第 9 卷 · §49 · 第 1 题 · 原书 PDF 第 214 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch05-ex-s49-problems.tex)
+
+一块厚度为 $d$ 的薄膜处于垂直于膜面的弱磁场 $\mathfrak H$ 中，且 $d\ll\xi(T)$，其中 $\xi(T)$ 为相干长度。求在 $T>T_c$、$T-T_c\ll T_c$ 时薄膜的总磁矩。采用高斯单位制，温度以能量为单位。
+
+## 解答
+
+### 解题思路
+
+磁矩由涨落自由能对外场的导数给出，因此要算出自由能中与 $\mathfrak H^2$ 成正比的部分。薄膜的厚度方向只需保留最低模，面内运动则按朗道能级求和，再减去零场的连续谱积分。
+
+### 薄膜的涨落能谱
+
+取膜面为 $xy$ 平面，以 $z$ 为法向。设 $m$ 为电子质量，$|e|$ 为电子电荷量的绝对值，$c$ 为光速，$S$ 为膜面积。二次金兹堡–朗道自由能中，每个复涨落模的系数为 $a+E$，其中 $a=\alpha(T-T_c)>0$，而 $E$ 是算符
+
+$$
+\frac{1}{4m}
+\left(-\mathrm i\hbar\nabla-\frac{2|e|}{c}\mathbf A\right)^2
+$$
+
+的本征值。电荷符号的选择不影响这里的能谱。对允许序参量沿厚度取常数的膜面边界条件，零场的最低横向模有 $p_z=0$。第一个非零横向模的能量量级为 $\hbar^2/(md^2)$，而 $a$ 的量级为 $\hbar^2/(m\xi^2)$。因此 $d\ll\xi$ 时，最低横向模给出临界附近的主导贡献。
+
+取 $\mathfrak H>0$，忽略膜的侧边缘效应。最低横向模的面内能级和每级简并度为
+
+$$
+E_n=\left(n+\frac12\right)\eta,
+\qquad
+\eta=\frac{\hbar|e|\mathfrak H}{mc},
+\qquad
+g=\frac{|e|\mathfrak H S}{\pi\hbar c},
+\qquad n=0,1,2,\ldots .
+$$
+
+这里朗道间隔 $\eta$ 对应电荷量 $2|e|$、质量 $2m$ 的涨落模。每个朗道能级每穿过一个磁通量子 $2\pi\hbar c/(2|e|)$ 就有一个态，由此得到 $g$。
+
+### 从自由能求磁矩
+
+一个复高斯模对自由能的贡献为 $T\ln(a+E)$，其中与磁场无关的归一化常数可以略去。取 $f(E)=\ln[(a+E)/E_{\rm ref}]$，其中 $E_{\rm ref}$ 为固定的参考能量。由于 $g/\eta$ 等于零场的面内态密度，场致自由能变化可写成
+
+$$
+\Delta F
+=
+T\,\frac{g}{\eta}
+\left[
+\eta\sum_{n=0}^{\infty} f\!\left(\left(n+\frac12\right)\eta\right)
+-\int_0^\infty f(E)\,\mathrm dE
+\right].
+$$
+
+求和与积分采用相同的高能正则化。弱场条件为 $\eta\ll a$。在每个宽为 $\eta$ 的区间内，以中点 $E_n$ 展开 $f$，区间积分与中点近似之差的首项为 $\eta^3 f''(E_n)/24$。对各区间相加，方括号内的首项就是
+
+$$
+-\frac{\eta^2}{24}\int_0^\infty f''(E)\,\mathrm dE
+=\frac{\eta^2}{24}f'(0)
+=\frac{\eta^2}{24a}.
+$$
+
+代入 $g$ 和 $\eta$，并在平滑的温度因子中取 $T\simeq T_c$，得
+
+$$
+\Delta F\simeq
+S\frac{e^2T_c\mathfrak H^2}{24\pi mc^2a}.
+$$
+
+沿外场方向的总磁矩分量为
+
+$$
+\boxed{
+M=-\frac{\partial\Delta F}{\partial\mathfrak H}
+\simeq
+-S\frac{e^2T_c\mathfrak H}
+{12\pi mc^2\alpha(T-T_c)}.
+}
+$$
+
+负号表示磁矩反向于外场。薄膜的线性磁响应按 $(T-T_c)^{-1}$ 增强。无界三维样品还要对连续的 $p_z$ 积分，临界因子变为 $\int\mathrm dp_z/(a+p_z^2/(4m))\propto a^{-1/2}$，所以其线性磁响应的发散较弱。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The finite thickness of the film makes the quantum number $p_{s}$ in (49.4) discrete; for a thin film, we must take in (49.7) only the value $p_{s} = 0$ ; even the first non-zero value $p_{s} \sim \hbar / d$ , so that $E \sim \hbar^{2} / md^{2} \gg \hbar^{2} / m\xi^{2} \sim a$ . The number of eigenfunctions with given $n$ and any possible $p_{x}$ ) is $2|e| \S S / 2\pi \hbar c$ , where $S$ is the area of the film; hence the summation over $q$ in (49.7) is to be taken as $(\S S / \pi h c) \sum$ . Applying Poisson's formula to the sum, we get
+
+$$
+\Delta F = S \frac {e ^ {2} T _ {e} \tilde {\Omega} ^ {2}}{2 4 \pi m c ^ {2} a}.
+$$
+
+The magnetic moment of the film is
+
+$$
+M = - \partial \Delta F / \partial \mathfrak {H} = - S \frac {e ^ {2} T _ {e} \mathfrak {H}}{1 2 \pi m c ^ {2} \alpha (T - T _ {e})}.
+$$
+
+It should be noted that this increases faster, as $T \rightarrow T_{e}$ , than for an infinite metal.
+
+---

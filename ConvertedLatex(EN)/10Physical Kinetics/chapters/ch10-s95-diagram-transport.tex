@@ -1,0 +1,87 @@
+\setcounter{section}{94}\section{The transport equation in the diagram technique}\label{sec:95}
+
+% Source PDF p. 417
+We shall use a simple example to show how the passage is made from equations of the type \eqref{eq:94.16}, \eqref{eq:94.17} to the ordinary quasi-classical transport equation. Let us consider a slightly non-ideal Fermi gas at temperatures \(T \sim \epsilon_{F}\), assuming the quasi-classicality conditions to be satisfied: the time intervals \(\tau\) and distances L over which all quantities vary significantly satisfy the inequalities
+\begin{equation*}\archiveformula{\tau \epsilon_{F} \gg 1, L p_{F} \gg 1;}\tag{95.1}\label{eq:95.1}\end{equation*}
+cf. \hyperref[sec:40]{\S~40}. Although no new result is obtained in this case, of course, the analysis has some instructive features that will be useful in more complicated cases.
+
+The quantized transport equation must determine the one-particle density matrix \(\rho(t,\mathbf{r}_{1},\mathbf{r}_{2})\).† To go to the quasi-classical case, it is appropriate to use the mixed
+
+†As in \hyperref[sec:40]{\S~40}, we assume that the electron distribution is independent of the spin, and omit the spin factor \(\delta_{\alpha,\alpha}\), from \(\rho\).
+
+% Source PDF p. 418
+coordinate-momentum representation, taking a Fourier expansion with respect to \(\xi = r_1 - r_2\) but retaining the coordinate dependence on \(r = \frac{1}{2}(r_1 + r_2)\). Here \(r_1 = r + \frac{1}{2}\xi\), \(r_2 = r - \frac{1}{2}\xi\), so that the Fourier transform is
+\begin{equation*}\archiveformula{\frac{1}{\mathcal{N}} n (t, \mathbf{r}, p) = \int e^{- i p \cdot \xi} \rho (t, \mathbf{r} + \frac{1}{2} \xi , \mathbf{r} - \frac{1}{2} \xi) d^{3} \xi .}\tag{95.2}\label{eq:95.2}\end{equation*}
+
+The inverse transform is
+\begin{equation*}\archiveformula{\rho (t, \mathbf{r}_{1}, \mathbf{r}_{2}) = \frac{1}{N} \int e^{i p \cdot \alpha_{1} - r_{2} t} n (t, \frac{1}{2} (\mathbf{r}_{1} + \mathbf{r}_{2}), p) \frac{d^{3} p}{(2 \pi)^{4}}.}\tag{95.3}\label{eq:95.3}\end{equation*}
+
+The integration of \(n(t, r, p)\) with respect to the coordinates gives the particle momentum distribution function, as is seen from the expression for this integral in terms of the original density matrix:
+\begin{equation*}\archiveformula{N_{p} = \int n (t, \mathbf{r}, p) d^{3} x = \mathcal{N} \int e^{- i p \cdot (t r_{1} - r_{2})} \rho (t, \mathbf{r}_{1}, \mathbf{r}_{2}) d^{3} x_{1} d^{3} x_{2}.}\tag{95.4}\label{eq:95.4}\end{equation*}
+
+The integration with respect to momenta gives the coordinate distribution, i.e. the spatial number density of particles, as we again see from the expression in terms of the density matrix:
+\begin{equation*}\archiveformula{N (t, \mathbf{r}) = \int n (t, \mathbf{r}, \mathbf{p}) d^{3} p = \dot{N} \rho (t, \mathbf{r}, \mathbf{r}).}\tag{95.5}\label{eq:95.5}\end{equation*}
+
+The function \(n(t, \mathbf{r}, \mathbf{p})\) itself, in the general quantum case, cannot be regarded as the coordinate and momentum distribution function simultaneously; this would contradict the fundamental principles of quantum mechanics, and in any case the function \(n(t, \mathbf{r}, \mathbf{p})\) defined by \eqref{eq:95.2} is in general not even positive.
+
+The function \(n(t, \mathbf{r}, \mathbf{p})\) does, however, have the literal sense of a distribution function in the quasi-classical approximation. To see this, let us consider the operator of some physical quantity pertaining to an individual particle and depending on \(\mathbf{r}\) and \(\mathbf{p}\): \(f = f(\mathbf{r},\allowbreak \hat{\mathbf{p}}) = f(\mathbf{r}, -i\nabla)\). By definition of the density matrix, the mean value of \(f\) is
+\begin{equation*}\archiveformula{\bar{f} = \int[ \hat{f}_{1} \rho (t, \mathbf{r}_{1}, \mathbf{r}_{2}) ]_{\mathbf{r}_{1} - \mathbf{r}_{2} * r} d^{3} x,}\end{equation*}
+where \(\hat{f}_{1}\) acts on the variable \(r_{1}\). We substitute \(\rho\) in the form \eqref{eq:95.3}, and use the fact that with the conditions \eqref{eq:95.1} n is a more slowly varying function of \(r_{1}\) than the factor \(\exp(ip \cdot r_{1})\). It is therefore sufficient to differentiate only the latter, which amounts to the change \(-i\nabla_{i} \rightarrow p\). The expression for \(\bar{f}\) then becomes
+\begin{equation*}\archiveformula{\bar{f} = \frac{1}{\mathcal{N}} \int f (\mathbf{r}, p) n (t, \mathbf{r}, p) d^{3} x \frac{d^{3} p}{(2 \pi)^{3}}.}\tag{95.6}\label{eq:95.6}\end{equation*}
+
+†We shall take the particular case where all the operators \(\nabla\) are to the right of \(r\). In the quasi-classical approximation, this is not an important point.
+
+% Source PDF p. 419
+which (since \(f\) is arbitrary) corresponds exactly to the definition of the classical distribution function.
+
+We will now obtain the equations for the Green's function \(G^{**}(X_1, X_2)\) which is, by \eqref{eq:92.5}, most closely related to the density matrix. We use for this function the "four-dimensional" mixed representation
+\begin{equation*}\archiveformula{G^{- 4} (X, P) = \int e^{i P \Xi} G^{- 4} (X + \frac{1}{2} \Xi , X - \frac{1}{2} \Xi) d^{4} \Xi ,}\tag{95.7}\label{eq:95.7}\end{equation*}
+where \(P = (\omega, \mathbf{p})\), \(X = (t, \mathbf{r})\), \(\Xi = (\xi_0, \xi)\), \(t = \frac{1}{2}(t_1 + t_2)\), \(\xi_0 = t_1 - t_2\). Then
+\begin{equation*}\archiveformula{n (t, \mathbf{r}, \mathbf{p}) = - i \int G^{- +} (X, P) d \omega / 2 \pi ;}\tag{95.8}\label{eq:95.8}\end{equation*}
+the integration over \(d\omega/2\pi\) is equivalent to putting \(t_{1}=t_{2}\).
+
+After these preliminary definitions, let us derive the transport equation. We take the \(-+\) component of equations \eqref{eq:94.6} and \eqref{eq:94.7}, and subtract term by term:
+\begin{equation*}\archiveformula{(\hat{G}_{02}^{- 1 *} - \hat{G}_{01}^{- 1}) G_{12}^{- +} = - \int(\Sigma_{13}^{- - } G_{32}^{- +} + \Sigma_{13}^{- +} G_{32}^{+ +} + G_{13}^{- +} \Sigma_{32}^{+ +} + G_{13}^{- - } \Sigma_{32}^{- +}) d^{4} X_{3}.}\tag{95.9}\label{eq:95.9}\end{equation*}
+
+The operator acting on the function \(G_{12}^{-4}\) on the left is
+\begin{equation*}\archiveformula{\begin{array}{r l} \hat{G}_{02}^{- 1 *} - \hat{G}_{01}^{- 1} & = - i \left(\frac{\partial}{\partial t_{1}} + \frac{\partial}{\partial t_{2}}\right) - \frac{1}{2 m} (\triangle_{1} - \triangle_{2}) \\ & = - i \left(\frac{\partial}{\partial t} - \frac{i}{m} \nabla_{r}, \nabla_{\xi}\right). \end{array}}\end{equation*}
+
+We now take Fourier components \eqref{eq:95.7} on each side of \eqref{eq:95.9} and put \(t_1 = t_2\) (or, equivalently, integrate over \(d\omega / 2\pi\) ). Using \eqref{eq:95.8}, we find that the left-hand side of \eqref{eq:95.9} becomes
+\begin{equation*}\archiveformula{\frac{\partial n}{\partial t} + \frac{\mathbf{p}}{m} \cdot \frac{\partial n}{\partial \mathbf{r}},}\end{equation*}
+which is the required form of the left-hand side of the transport equation for the distribution function \(n(t, \mathbf{r}, \mathbf{p})\). The right-hand side of \eqref{eq:95.9}, after Fourier transformation, must therefore give the collision integral \(C(n)\).
+
+The change to Fourier components on the right-hand side must take account of the quasi-classicality conditions. The integral in \eqref{eq:95.9} is a sum of terms of the form
+\begin{equation*}\archiveformula{\int \Sigma (X_{1}, X_{3}) G (X_{3}, X_{2}) d^{4} X_{3}.}\end{equation*}
+
+We express the factors \(\Sigma\) and G as functions of the differences and averages of the “4-coordinates”:
+\begin{equation*}\archiveformula{\int \Sigma (X_{1} - X_{3}, \frac{1}{2} (X_{1} + X_{3})) G (X_{3} - X_{2}, \frac{1}{2} (X_{3} + X_{2})) d^{4} X_{3}.}\end{equation*}
+
+% Source PDF p. 420
+In the change to Fourier components with respect to the first arguments, the important ranges are \(|r_{1}-r_{3}|\), \(|r_{3}-r_{2}\sim1/p\) for the coordinate differences, and \(|t_{1}-t_{1}|\), \(|t_{3}-t_{2}\sim1/\epsilon\) for the time differences. According to the conditions \eqref{eq:95.1}, \(\Sigma\) and G as functions of their second arguments vary only slightly in these ranges. We can therefore approximately replace those arguments by \(X=\frac{1}{2}(X_{1}+X_{2})\):
+\begin{equation*}\archiveformula{+ - \underbrace {X_{1}}_{2} \quad \int \Sigma (X_{1} - X_{3}, X) G (X_{3} - X_{2}, X) d^{4} X_{3},}\end{equation*}
+and can then take the Fourier representation for a given value of \(X\). The right-hand side of \eqref{eq:95.9} then becomes
+\begin{equation*}\archiveformula{\begin{array}{l} C (n) = - \int \left\{\Sigma^{- +} (G^{- +} + G^{+ +}) + (\Sigma^{- -} + \Sigma^{+ +}) G^{- +} \right\} d \omega / 2 \pi \\ = \int \left\{- \Sigma^{- +} G^{+ -} + \Sigma^{+ -} G^{- +} \right\} d \omega / 2 \pi , \end{array}}\tag{95.10}\label{eq:95.10}\end{equation*}
+where all the functions in the integrand have the same arguments \((X, P) \equiv (t, r; \omega, p)\); in the second expression, we have used the relations \eqref{eq:92.7} and \eqref{eq:94.15}.
+
+\((t, r; \omega, p)\); in the second expression, we have used the relations \eqref{eq:92.7} and \eqref{eq:94.15}. Let us apply formula \eqref{eq:95.10} to the model of an almost ideal Fermi gas discussed previously (SP 2, §\hyperref[sec:6]{\S~6} and 21). As there, we shall arbitrarily suppose that the potential \(U(r_1 - r_2)\) of the interaction between particles satisfies the condition for perturbation theory to be applicable; in the change to the real interaction (which does not satisfy this condition) it is sufficient to express the result in terms of the scattering amplitude.
+
+Having in view the determination of the collision integral in the first non-vanishing approximation of perturbation theory with regard to the particle interaction, we may suppose that the exact \(G\) functions in \eqref{eq:95.10} are related to the distribution function \(n\) by the same formulae \eqref{eq:92.20}, \eqref{eq:92.21} as in an ideal gas; this implies the neglect of small corrections, due to the interaction, in the gas particle energy \(\epsilon = p^7 / 2m\). The expressions \eqref{eq:92.20} and \eqref{eq:92.21} relate, strictly speaking, to the homogeneous steady state of the gas, but, in the quasi-classical case, because of the slow variation of \(n\) with coordinates and time, we can use the same expressions with \(n_p\) regarded as a function \(n(t, r, p)\), with \(t\) and \(r\) as parameters. The integration with respect to \(\omega\) removes the delta functions, leaving
+\begin{equation*}\archiveformula{\begin{array}{c} C (n) = i \Sigma^{- +} (\epsilon - \mu , \mathbf{p}; t, \mathbf{r}) [ 1 - n (t, \mathbf{r}, \mathbf{p}) ] \\ + i \Sigma^{+ -} (\epsilon - \mu , \mathbf{p}; t, \mathbf{r}) n (t, \mathbf{r}, \mathbf{p}). \end{array}}\tag{95.11}\label{eq:95.11}\end{equation*}
+
+It is clear from the form of this expression that the first term describes the “gain” of particles, possible only when \(1 - n \neq 0\); the second describes the “loss”, which is proportional to n. It remains to calculate the self-energy functions \(\Sigma^{-+}\) and \(\Sigma^{+}\)
+
+\archivenote{†This approximation enables us to neglect the remaining components of \eqref{eq:94.6}, i.e. to regard them as satisfied identically in the relevant approximation.}
+
+% Source PDF p. 421
+The first non-vanhshing contribution to these comes from the second-order diagrams (cf. (94.9)); for example,
+
+\archiveimage{0.862}{p0421-1747.jpg}
+
+(95.12)
+where \(P_{1}^{\prime} = P + P_{1} - P^{\prime}\). When \(U\) is replaced by \(U_{0}\) (see below), the contributions to \(\Sigma\) from these two diagrams are related by \(\Sigma_{u} = -2\Sigma_{u}\) (the minus sign comes from the closed loop in diagram (a), and the factor 2 from the spin summation in that loop; compare the analogous calculations in SP 2, §21). Expanding diagram (b) in analytical form, we find
+\begin{equation*}\archiveformula{i \Sigma^{- 4} (P) = \int G^{- 4} (P^{\prime}) G^{+ -} (P_{1}) G^{- 4} (P_{1}^{\prime}) U^{2} (\mathbf{p}_{1} - \mathbf{p}^{\prime}) d^{4} P_{1} d^{4} P^{\prime} / (2 \pi)^{8}.}\end{equation*}
+
+In a degenerate gas, the particle wavelength ( \(\sim1/p\) ) is necessarily large in comparison with the range of the interaction forces, because of the condition for the gas to be rarefied (see SP 2, §6); this enables us to replace \(U(\mathbf{p}_{1}-\mathbf{p}^{\prime})\) by its value for \(p_{1}-p^{\prime}=0\):
+\begin{equation*}\archiveformula{U_{0} \equiv \int U (r) d^{3} x.}\end{equation*}
+
+Substituting the expressions \eqref{eq:92.20} and \eqref{eq:92.21} for \(G^{-+}\) and \(G^{++}\), and eliminating the two delta functions by integration with respect to the “time” components of the 4-vectors \(P_{1}\) and \(P'\), we see that the first term in \eqref{eq:95.11} in fact coincides with the “gain” term in the collision integral \eqref{eq:74.5} ( \(w = 2\pi U_{0}^{2}\) ). The calculation of \(\Sigma^{+-}\) is similar, and the second term in \eqref{eq:95.11} coincides with the “loss” term in the same collision integral.

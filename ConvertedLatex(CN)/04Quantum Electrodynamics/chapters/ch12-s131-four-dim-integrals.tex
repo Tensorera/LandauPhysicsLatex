@@ -1,0 +1,95 @@
+\setcounter{section}{130}\section{对四维区域积分的计算}\label{sec:131}
+
+% Source PDF p. 589
+现在, 我们将给出在辐射修正理论产生的积分计算中一些有用的规则和公式.
+
+与费曼图对应的积分的典型形式为
+\begin{equation*}\archiveformula{\int \frac{f (k) \mathrm{d}^{4} k}{a_{1} a_{2} \cdots a_{n}},}\tag{131.1}\label{eq:131.1}\end{equation*}
+其中 \(a_{1}, a_{2}, \cdots\) 为四维矢量 k 的二次多项式, \(f(k)\) 为某个 \(n'\) 次的多项式, 积分是对整个四维 k 空间进行的.
+
+计算这种积分的一个方便方法是由费曼(1949)提出的, 这个方法是基于在辅助变量 \(\xi_{1}, \xi_{2}, \cdots\) 的积分前, 先对被积函数进行一个变换或参量化:
+\begin{equation*}\archiveformula{\frac{1}{a_{1} a_{2} \cdots a_{n}} = (n - 1)! \int_{0}^{1} \mathrm{d} \xi_{1} \dots \int_{0}^{1} \mathrm{d} \xi_{n} \frac{\delta(\xi_{1} + \xi_{2} + \cdots + \xi_{n} - 1)}{(a_{1} \xi_{1} + a_{2} \xi_{2} + \cdots + a_{n} \xi_{n})^{n}}.}\tag{131.2}\label{eq:131.2}\end{equation*}
+
+这个变换将分母中 n 个不同的二次式变换成为单个二次多项式的 n 次方.
+
+通过对 \(d\xi_{n}\) 的积分消去 \(\delta\) 函数, 并采用如下定义的新变量
+\begin{equation*}\archiveformula{\begin{array}{c} \xi_{1} = x_{n - 1}, \quad \xi_{2} = x_{n - 2} - x_{n - 1}, \dots , \quad \xi_{n - 1} = x_{1} - x_{2}, \\ \xi_{1} + \xi_{2} + \dots + \xi_{n - 1} = x_{1}, \end{array}}\end{equation*}
+
+我们得到一个与 \eqref{eq:131.2} 式等价的公式
+\begin{equation*}\archiveformula{\begin{array}{r} \frac{1}{a_{1} a_{2} \cdots a_{n}} = (n - 1)! \int_{0}^{1} \mathrm{d} x_{1} \int_{0}^{x_{1}} \mathrm{d} x_{2} \dots \\ \int_{0}^{x_{n - 2}} \mathrm{d} x_{n - 1} \frac{1}{[ a_{1} x_{n - 1} + a_{2} (x_{n - 2} - x_{n - 1}) + \cdots + a_{n} (1 - x_{1}) ]^{n}}. \end{array}}\tag{131.3}\label{eq:131.3}\end{equation*}
+
+% Source PDF p. 590
+当 \(n = 2\) 时, 此公式变成
+\begin{equation*}\archiveformula{\frac{1}{a_{1} a_{2}} = \int_{0}^{1} \frac{\mathrm{d} x}{[ a_{1} x + a_{2} (1 - x) ]^{2}}}\tag{131.4}\label{eq:131.4}\end{equation*}
+
+此式不难证实. 对任何 \(n\) 值, 公式可用归纳法证明: 在 \eqref{eq:131.3} 式中对 \(\mathrm{dx}_{n-1}\) 积分, 我们在右边得到同样形式的两个 \((n-2)\) 重积分之差. 假设公式对此成立, 我们有
+\begin{equation*}\archiveformula{{\frac{1}{a_{1} - a_{2}}} \left[ {\frac{1}{a_{2} a_{3} \cdots a_{n}}} - {\frac{1}{a_{1} a_{3} \cdots a_{n}}} \right],}\end{equation*}
+
+此式等于 \eqref{eq:131.3} 式的左边.
+
+通过将 \eqref{eq:131.3} 对 \(a_1, a_2\) 等微商, 我们可以推出类似的公式, 可用于分母包含任何超过一次多项式的积分的参量化.
+
+发散积分可通过由其它类似形式的积分作减除来正规化. 为确定这个差, 先将被积函数之差 (其中每一个已经用 \eqref{eq:131.2} 作了变换) 作如下变换可能是方便的:
+\begin{equation*}\archiveformula{\frac{1}{a^{n}} - \frac{1}{b^{n}} = - \int_{0}^{1} \frac{n (a - b) \mathrm{d} z}{[ (a - b) z + b ]^{n + 1}}.}\tag{131.5}\label{eq:131.5}\end{equation*}
+
+在应用 \eqref{eq:131.3} 式后, \eqref{eq:131.1} 式的四维积分变成
+\begin{equation*}\archiveformula{\int \frac{f (k) \mathrm{d}^{4} k}{[ (k - l)^{2} - \alpha^{2} ]^{n}},}\tag{131.6}\label{eq:131.6}\end{equation*}
+其中 l 为一个四维矢量, 而 \(\alpha^{2}\) 为一标量, 二者都依赖于参量 \(x_{1}, \cdots, x_{n-1}\); 标量 \(\alpha^{2}\) 将假设为正的.
+
+如果积分 \eqref{eq:131.6} 收敛, 我们可以作变量变换 \(k - l \to k\) (原点移动), 它给出 (以不同的函数 \(f(k)\) )
+\begin{equation*}\archiveformula{\int \frac{f (k) \mathrm{d}^{4} k}{(k^{2} - \alpha^{2})^{n}},}\tag{131.7}\label{eq:131.7}\end{equation*}
+
+现在分母只包含平方 \(k^2\) 。分子中我们只需要考虑标量函数 \(f = F(k^2)\): 对任何其它形式分子的积分,
+\begin{equation*}\archiveformula{\int \frac{k^{\mu} F (k^{2}) \mathrm{d}^{4} k}{(k^{2} - \alpha^{2})^{n}} = 0,}\tag{131.8}\label{eq:131.8}\end{equation*}
+\begin{equation*}\archiveformula{\int \frac{k^{\mu} k^{\nu} F (k^{2}) \mathrm{d}^{4} k}{(k^{2} - \alpha^{2})^{n}} = \frac{1}{4} g^{\mu \nu} \int \frac{k^{2} F (k^{2}) \mathrm{d}^{4} k}{(k^{2} - \alpha^{2})^{n}},}\tag{131.9}\label{eq:131.9}\end{equation*}
+\begin{equation*}\archiveformula{\int \frac{k^{\mu} k^{\nu} k^{\rho} k^{\sigma} F (k^{2}) \mathrm{d}^{4} k}{(k^{2} - \alpha^{2})^{n}} = \frac{1}{24} (g^{\mu \nu} g^{\rho \sigma} + g^{\mu \rho} g^{\nu \sigma} + g^{\mu \sigma} g^{\nu \rho}) \int \frac{(k^{2})^{2} F (k^{2}) \mathrm{d}^{4} k}{(k^{2} - \alpha^{2})^{n}}}\tag{131.10}\label{eq:131.10}\end{equation*}
+
+等等, 这可由积分对 \(k\) 的所有方向的对称性明显得出.
+
+% Source PDF p. 591
+在原始的积分 \eqref{eq:131.1} 中, 分母中的每个因子 \(a_1, a_2, \cdots\) (作为 \(k_0\) 的函数) 有两个零点, 它们按照普遍规则 (\hyperref[sec:75]{\S~75}) 应该在对 \(\mathrm{d}k_0\) 的积分中避免. 在变换到 \eqref{eq:131.7} 式后, 被积函数的 \(2n\) 个简单极点用两个 \(n\) 阶极点代替, 它们按照同样规则应于避免 (\hyperref[fig:25]{图 25} 中的路径 \(C\) ). 通过按箭头所示移动积分回路, 可以转换到 \(k_0\) 平面的虚轴 (路径 \(C'\) ). 于是变量 \(k_0\) 由 \(\mathrm{i}k_0'\) 代替, \(k_0'\) 为实的. 于是, \(\pmb{k}\) 也写成 \(\pmb{k}'\), 我们有
+\begin{equation*}\archiveformula{k^{2} = k_{0}^{2} - \boldsymbol{k}^{2} \rightarrow - (k_{0}^{\prime 2} + \boldsymbol{k}^{\prime 2}) = - k^{\prime 2},}\tag{131.11}\label{eq:131.11}\end{equation*}
+其中 \(k'\) 为一个欧氏度规的四维矢量; 并且
+\begin{equation*}\archiveformula{\mathrm{d}^{4} k \rightarrow \mathrm{id}^{4} k^{\prime} = \mathrm{i} k^{\prime 2} \mathrm{d} \frac{k^{\prime 2}}{2} \mathrm{d} \Omega ,}\end{equation*}
+其中 \(\mathrm{d}\Omega\) 为四维立体角元. 对 \(\mathrm{d}\Omega\) 的积分给出 \(2\pi^2\) (见第二卷, §111), 因此
+\begin{equation*}\archiveformula{\mathrm{d}^{4} k \rightarrow \mathrm{i} \pi^{2} k^{\prime 2} \mathrm{d} (k^{\prime 2}).}\tag{131.12}\label{eq:131.12}\end{equation*}
+
+\phantomsection\label{fig:25}\archiveimage{0.325}{p0591-2020.jpg}\archivecaption{\hyperref[fig:25]{图25}}
+
+取 \({k'}^2 = z\) ，我们最后有
+\begin{equation*}\archiveformula{\int \frac{F (k^{2}) \mathrm{d}^{4} k}{(k^{2} - \alpha^{2})^{n}} = (- 1)^{n} \mathrm{i} \pi^{2} \int_{0}^{\infty} \frac{F (- z) z \mathrm{d} z}{(z + \alpha^{2})^{n}}.}\tag{131.13}\label{eq:131.13}\end{equation*}
+
+特别是，
+\begin{equation*}\archiveformula{\int \frac{\mathrm{d}^{4} k}{(k^{2} - \alpha^{2})^{n}} = \frac{(- 1)^{n} \mathrm{i} \pi^{2}}{\alpha^{2 (n - 2)} (n - 1) (n - 2)}.}\tag{131.14}\label{eq:131.14}\end{equation*}
+
+积分 \eqref{eq:131.7} 的对数发散部分可以分出来为
+\begin{equation*}\archiveformula{\int \frac{\mathrm{d}^{4} k}{[ (k - l)^{2} - \alpha^{2} ]^{2}}.}\tag{131.15}\label{eq:131.15}\end{equation*}
+
+不难看出, 在这类积分中我们可用 \(k + l\) 代替 \(k\): 其差为
+\begin{equation*}\archiveformula{\int \left\{\frac{1}{[ (k - l)^{2} - \alpha^{2} ]^{2}} - \frac{1}{(k^{2} - \alpha^{2})^{2}} \right\} \mathrm{d}^{4} k}\end{equation*}
+
+% Source PDF p. 592
+这是一个收敛的积分, 所以变换 \(k \to k + l\) 在此积分中肯定是允许的. 在这样做时还改变 \(k\) 的符号, 我们得到大小相同符号相反的两个量, 因此它必定为零.
+
+一个线性发散的积分必定有如下形式
+\begin{equation*}\archiveformula{\int \frac{k^{\mu} \mathrm{d}^{4} k}{[ (k - l)^{2} - \alpha^{2} ]^{2}},}\tag{131.16}\label{eq:131.16}\end{equation*}
+
+但是, 事实上这样的积分只是对数发散的: 当 \(k \to \infty\) 时, 积分渐近地趋近于 \(k^{\mu} / (k^{2})^{2}\) 并在对所有方向平均后给出零. 然而, 原点的改变给积分 \eqref{eq:131.16} 加上一个常数. 这可以对无穷小改变 \(k \to k + \delta l\) 证明, 通过计算差
+\begin{equation*}\archiveformula{\Delta^{\mu} = \int \left\{\frac{k^{\mu}}{[ (k - \delta l)^{2} - \alpha^{2} ]^{2}} - \frac{k^{\mu} + \delta l^{\mu}}{(k^{2} - \alpha^{2})^{2}} \right\} \mathrm{d}^{4} k.}\tag{131.17}\label{eq:131.17}\end{equation*}
+
+到 \(\delta l\) 的第一级，
+\begin{equation*}\archiveformula{\Delta^{\mu} = \int \left\{\frac{4 k^{\mu} (k \delta l)}{(k^{2} - \alpha^{2})^{3}} - \frac{\delta l^{\mu}}{(k^{2} - \alpha^{2})^{2}} \right\} d^{4} k.}\end{equation*}
+
+在头一项中, 对方向的平均使其分子用 \(k^2 \delta l^\mu\) 代替 (参见 \eqref{eq:131.9}), 并因此\footnote{更繁的计算也可以得到有限 \(l\) 的同样结果.}
+\begin{equation*}\archiveformula{\Delta^{\mu} = \alpha^{2} \delta l^{\mu} \int \frac{\mathrm{d}^{4} k}{(k^{2} - \alpha^{2})^{3}} = - \frac{\mathrm{i} \pi^{2}}{2} \delta l^{\mu}.}\tag{131.18}\label{eq:131.18}\end{equation*}
+
+在辐射修正的最后表示中, 还经常出现一个用如下积分定义的超越函数
+\begin{equation*}\archiveformula{F (\xi) = \int_{0}^{\xi} \frac{\ln (1 + x)}{x} \mathrm{d} x}\tag{131.19}\label{eq:131.19}\end{equation*}
+
+有时将此函数称为 Spence 函数. 它的一些性质 (为引用方便在此列出) 如下
+\begin{equation*}\archiveformula{F (\xi) + F \left(\frac{1}{\xi}\right) = \frac{\pi^{2}}{6} + \frac{1}{2} \ln^{2} \xi ,}\tag{131.20}\label{eq:131.20}\end{equation*}
+\begin{equation*}\archiveformula{F (- \xi) + F (- 1 + \xi) = - \frac{\pi^{2}}{6} + \ln \xi \ln (1 - \xi),}\tag{131.21}\label{eq:131.21}\end{equation*}
+\begin{equation*}\archiveformula{F (1) = \frac{\pi^{2}}{12}, \quad F (- 1) = - \frac{\pi^{2}}{6}.}\tag{131.22}\label{eq:131.22}\end{equation*}
+
+对小 \(\xi\) 的展开为
+\begin{equation*}\archiveformula{F (\xi) = \xi - \frac{\xi^{2}}{4} + \frac{\xi^{3}}{9} - \frac{\xi^{4}}{16} + \dots}\tag{131.23}\label{eq:131.23}\end{equation*}

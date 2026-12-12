@@ -1,0 +1,94 @@
+## 题面
+
+> [中文第 5 卷 · §162 · 第 1 题 · 原书 PDF 第 476 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch15-ex-s162-problems.tex) / [英文第 5 卷 · §162 · 第 1 题 · 原书 PDF 第 554 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch15-ex-s162-problems.tex)
+
+求液体在固体表面上的成核概率。设液核从亚稳蒸气中形成，固体表面平坦，已知从液体一侧量得的接触角 $\theta$，且 $\theta\ne0$。
+
+## 解答
+
+### 解题思路
+
+把液核看作球缺，形成液核既要新建液–气界面，也会用固–液界面替换一部分固–气界面。先用接触角把这两项合并，再加上液相形成所降低的体积自由能，求出热涨落必须越过的势垒。
+
+### 球缺的体积与界面功
+
+设球面的曲率半径为 $r$，接触圆半径为 $r\sin\theta$，球缺高度为 $H=r(1-\cos\theta)$。因此液核体积为
+
+$$
+V=\pi H^2\left(r-\frac H3\right)
+=\frac{\pi r^3}{3}F(\theta),
+\qquad
+F(\theta)=(1-\cos\theta)^2(2+\cos\theta).
+$$
+
+英文材料中的体积含 $r^2$，量纲是面积。用球缺高度计算可确定正确因子为 $\pi r^3/3$。
+
+球面面积为 $2\pi r^2(1-\cos\theta)$，底面积为 $\pi r^2\sin^2\theta$。设 $\alpha$ 为液–气表面张力，$\sigma_{\mathrm{sv}}$、$\sigma_{\mathrm{sl}}$ 分别为固–气和固–液界面张力。杨氏关系给出 $\sigma_{\mathrm{sv}}-\sigma_{\mathrm{sl}}=\alpha\cos\theta$，于是界面功为
+
+$$
+\begin{aligned}
+\Delta\Omega_s
+&=2\pi r^2\alpha(1-\cos\theta)
++\pi r^2\sin^2\theta\,(\sigma_{\mathrm{sl}}-\sigma_{\mathrm{sv}})\\
+&=\pi r^2\alpha F(\theta).
+\end{aligned}
+$$
+
+若把它写成同体积球形液核的界面功，令 $4\pi R^3/3=V$ 及 $4\pi R^2\alpha_{\mathrm{eff}}=\Delta\Omega_s$，便得到
+
+$$
+\alpha_{\mathrm{eff}}
+=\alpha\left(\frac{F(\theta)}4\right)^{1/3}
+=\alpha\left(\frac{1-\cos\theta}{2}\right)^{2/3}
+(2+\cos\theta)^{1/3}.
+$$
+
+### 临界液核和成核概率
+
+设在蒸气给定的温度与化学势下，液相相对于亚稳蒸气的单位体积热力学势降低量为 $\Delta\omega>0$。在毛细近似下，可逆成核功为
+
+$$
+R_{\min}(r)=\Delta\Omega_s-\Delta\omega V
+=\pi F(\theta)\left(\alpha r^2-\frac{\Delta\omega}{3}r^3\right).
+$$
+
+对 $r$ 求导可知，其非零极大值对应临界曲率半径 $r_c=2\alpha/\Delta\omega$。代入得
+
+$$
+R_*=\frac{4\pi F(\theta)\alpha^3}{3(\Delta\omega)^2}
+=\frac{F(\theta)}4\,\frac{16\pi\alpha^3}{3(\Delta\omega)^2}.
+$$
+
+故热涨落越过势垒的成核概率，在指数精度下为
+
+$$
+\boxed{
+\mathcal P\propto
+\exp\left[
+-\frac{16\pi\alpha^3}{3k_{\mathrm B}T(\Delta\omega)^2}
+\frac{(1-\cos\theta)^2(2+\cos\theta)}{4}
+\right]
+}.
+$$
+
+当 $\theta=\pi$ 时，几何因子等于 $1$，恢复蒸气中球形液核的均匀成核结果。接触角变小时，几何因子随之减小，固体表面使成核势垒降低。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The nucleus will have the shape of a segment of a sphere with base radius $r \sin \theta$ , $r$ being the radius of the sphere. Its volume is $V = \frac{1}{8} \pi r^2 (1 - \cos \theta)^2 (2 + \cos \theta)$ , and the surface areas of the curved part and the base are respectively $2\pi r^2 (1 - \cos \theta)$ and $\pi r^2 \sin^2 \theta$ . Using the relation (161.1) for the angle of contact, we find that the change in $\Omega_s$ on formation of the nucleus is
+
+$$
+\alpha \cdot 2 \pi r ^ {2} (1 - \cos \theta) - \alpha \cos \theta \cdot \pi r ^ {2} \sin^ {2} \theta = \alpha \pi r ^ {2} (1 - \cos \theta) ^ {2} (2 + \cos \theta),
+$$
+
+where $\alpha$ is the surface-tension coefficient between the liquid and the vapour. This change in $\Omega_{s}$ is the same as would occur in the formation, in the vapour, of a spherical nucleus of volume V and surface tension
+
+$$
+\alpha_ {\mathrm{eff}} = \alpha \left(\frac {1 - \cos \theta}{2}\right) ^ {2 / 3} (2 + \cos \theta) ^ {1 / 3}.
+$$
+
+Accordingly, the required formulae for the formation of nuclei are obtained from those derived in the text on replacing $\alpha$ by $\alpha_{eff}$ .
+
+---

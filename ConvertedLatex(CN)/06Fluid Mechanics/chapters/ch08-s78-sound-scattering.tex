@@ -1,0 +1,42 @@
+\setcounter{section}{77}\section{声音散射}\label{sec:78}
+
+% Source PDF p. 352
+如果在声波的传播路径上存在任何物体, 就会发生人们所说的声音散射: 除了入射波, 还会出现附加的波 (散射波), 这种波从散射物体发出并向所有方向传播. 在传播路径上存在物体, 仅此就已经导致声波散射. 此外, 在入射波的影响下, 物体本身也会运动, 这种运动同样也会导致物体的某种附加声辐射, 这也是一种散射. 不过, 如果物体的密度远大于声音传播介质的密度, 且物体的压缩率很小, 则与物体运动有关的散射仅仅是一种很小的修正, 主要的散射还是因为物体存在而产生的. 我们在下面将忽略这种修正, 所以将认为散射物体是静止的.
+
+假设声音的波长 \(\lambda\) 远大于物体的尺寸 \(l\), 这样就可以应用公式 \eqref{eq:74.8} 和 \eqref{eq:74.11} 来计算散射波\footnote{同时还要求物体的尺寸远大于声波中流体点的振幅，否则流动一般就不是势流了.}. 这时, 我们把散射波看做由物体辐射的声波, 其差别仅仅在于, 现在所研究的不是物体在流体中的运动, 而是流体相对于物体的运动. 这两个问题显然是等价的.
+
+% Source PDF p. 353
+对于由物体辐射的声波, 我们已经得到速度势的表达式
+\begin{equation*}\archiveformula{\varphi = - \frac{\dot{V}}{4 \pi r} - \frac{\dot{\boldsymbol{A}} \cdot \boldsymbol{r}}{c r^{2}},}\end{equation*}
+式中 \(V\) 是物体的体积. 现在, 物体本身的体积保持不变, 所以 \(\dot{V}\) 不应理解为物体体积的变化率, 而应理解为假如该物体根本不存在时, 单位时间内流入物体所占区域 (用 \(V_0\) 表示此区域) 的流体总量 (体积). 其实, 当物体存在时, 这些流体就不能流入物体所占区域, 而这等价于, 总量相同的流体从区域 \(V_0\) 中流出来. 我们在前面看到, 在 \(\varphi\) 的第一项中, \(1/4\pi r\) 的系数应当正好等于单位时间内从坐标原点流出的流体总量. 容易求出这些流体的体积. 在体积与物体体积相等的区域中, 流体质量在单位时间内的变化等于 \(V_0\dot{\rho}\), 其中函数 \(\dot{\rho}\) 给出入射声波中流体密度对时间的变化率 (因为波长远大于物体的尺寸, 所以可以认为, 密度 \(\rho\) 在物体尺寸量级的距离上是不变的; 因此, 我们可以把区域 \(V_0\) 中流体质量的变化率简单地写为 \(V_0\dot{\rho}\) 的形式, 其中 \(\dot{\rho}\) 在整个区域 \(V_0\) 中处处相同). 质量变化率 \(V_0\dot{\rho}\) 所对应的体积变化率显然是 \(V_0\dot{\rho}/\rho\). 因此, 在 \(\varphi\) 的表达式中, 应当用量 \(V_0\dot{\rho}/\rho\) 来替换 \(\dot{V}\). 在平面入射波中, 密度变化 \(\rho'\) 与速度的关系为 \(\rho' = \rho v/c\), 所以 \(\dot{\rho} = \dot{\rho}' = \rho\dot{v}/c\), 于是可以用 \(V_0\dot{v}/c\) 来替换 \(V_0\dot{\rho}/\rho\).
+
+至于矢量 A, 则当物体在流体中运动时, 它可由公式 \eqref{eq:11.5}, \eqref{eq:11.6} 确定:
+\begin{equation*}\archiveformula{4 \pi \rho A_{i} = m_{i k} u_{k} + \rho V_{0} u_{i}.}\end{equation*}
+
+现在, 我们应当把物体速度 \(\pmb{u}\) 替换为入射波中带有负号的流体速度 \(\pmb{v}\) (指假如物体完全不存在时物体所在位置上的流体速度). 于是,
+\begin{equation*}\archiveformula{A_{i} = - \frac{1}{4 \pi \rho} m_{i k} v_{k} - \frac{V_{0}}{4 \pi} v_{i}.}\tag{78.1}\label{eq:78.1}\end{equation*}
+
+最后, 我们得到散射波的速度势:
+\begin{equation*}\archiveformula{\varphi_{\mathrm{sc}} = - \frac{V_{0} \dot{v}}{4 \pi c r} - \frac{\dot{\mathbf{A}} \cdot \mathbf{r}}{c r^{2}},}\tag{78.2}\label{eq:78.2}\end{equation*}
+而矢量 A 由公式 \eqref{eq:78.1} 确定. 对于散射波中的速度分布, 由此得到
+\begin{equation*}\archiveformula{\boldsymbol{v}_{\mathrm{sc}} = \frac{V_{0} \ddot{v} \boldsymbol{n}}{4 \pi r c^{2}} + \frac{\boldsymbol{n} (\boldsymbol{n} \cdot \ddot{\boldsymbol{A}})}{r c^{2}}}\tag{78.3}\label{eq:78.3}\end{equation*}
+
+(见 \hyperref[sec:74]{\S~74}; n 为散射方向上的单位矢量).
+
+在给定的立体角微元 do 中，单位时间内的平均散射能量可由能流确定，它等于 \(c\rho\overline{v_{sc}^{2}}r^{2}do\) 。取此表达式在所有方向上的积分，即可得到散射总强度 \(I_{sc}\) 。在积分时要计算 \eqref{eq:78.3} 中两项乘积的二倍，该乘积正比于散射方向与入射波传播方向之间夹角的余弦，因而等于零。于是，积分后剩下（与 \eqref{eq:74.10} 和 \eqref{eq:74.13}
+
+% Source PDF p. 354
+进行对比):
+\begin{equation*}\archiveformula{I_{\mathrm{sc}} = \frac{V_{0}^{2} \rho}{4 \pi c^{3}} \overline{{\ddot{v}^{2}}} + \frac{4 \pi \rho}{3 c^{3}} \overline{{\ddot{\boldsymbol{A}}^{2}}}.}\tag{78.4}\label{eq:78.4}\end{equation*}
+
+通常用有效截面 (简称截面) \(\mathrm{d}\sigma\) 来表征散射, 它被定义为给定立体角微元中的 (时间) 平均散射能量与入射波平均能流密度之比. 总有效截面 \(\sigma\) 等于 \(\mathrm{d}\sigma\) 在所有散射方向上的积分, 即散射总强度与入射波能流密度之比. 截面显然具有面积的量纲.
+
+入射波的平均能流密度是 \(c\rho \overline{v^2}\) 。所以, 散射截面的微分等于以下比值:
+\begin{equation*}\archiveformula{\mathrm{d} \sigma = \frac{\overline{{\boldsymbol{v}_{\mathrm{sc}}^{2}}}}{\overline{{\boldsymbol{v}^{2}}}} r^{2} \mathrm{d} o.}\tag{78.5}\label{eq:78.5}\end{equation*}
+
+总截面等于
+\begin{equation*}\archiveformula{\sigma = \frac{V_{0}^{2}}{4 \pi c^{4}} \frac{\overline{{\ddot{\boldsymbol{v}}^{2}}}}{\overline{{\boldsymbol{v}^{2}}}} + \frac{4 \pi}{3 c^{4}} \frac{\overline{{\ddot{\boldsymbol{A}}^{2}}}}{\overline{{\boldsymbol{v}^{2}}}}.}\tag{78.6}\label{eq:78.6}\end{equation*}
+
+对于单色入射波, 速度对时间的二阶导数的方均值正比于频率的四次幂. 因此, 如果一个物体的尺寸远小于声波波长, 则它对声波的散射截面正比于频率的四次幂.
+
+最后, 我们简单讨论一下相反的极限情况, 这时散射声波的波长远小于物体尺寸. 在这种情况下, 除了极微小角度上的散射, 所有的散射都归结为物体表面上的简单反射. 散射总截面的相应部分显然等于该物体被垂直于入射波方向的平面所截而得到的面积 \(S\). 微小 (量级为 \(\lambda / l\) ) 角度上的散射则是物体边缘的衍射. 这里不打算阐述这种现象的理论, 它完全类似于光的衍射 (见第二卷 §60, \hyperref[sec:61]{\S~61}). 我们仅仅指出, 按照巴比涅原理, 声衍射总强度等于声反射总强度. 所以, 散射截面的衍射部分也等于 \(S\), 总截面从而等于 \(2S\).

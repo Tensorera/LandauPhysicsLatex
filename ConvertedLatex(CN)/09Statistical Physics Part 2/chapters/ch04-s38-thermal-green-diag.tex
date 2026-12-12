@@ -1,0 +1,66 @@
+\setcounter{section}{37}\section{温度格林函数的图技术}\label{sec:38}
+
+% Source PDF p. 155
+建立计算温度格林函数 \(\mathcal{G}\) 的图技术同在 \hyperref[sec:12]{\S~12}, \hyperref[sec:13]{\S~13} 中对时间格林函数 \(G\) 的处理方法是类似的. 松原 \(\psi\) 算符的定义 \eqref{eq:37.1} 与海森伯算符的定义之区别, 只不过是在形式上将 it 换成 \(\tau\), 这一事实允许在许多方面利用直接类比法.
+
+首先我们引入“相互作用绘景”中的松原算符，这些算符与\eqref{eq:37.1}式的区别，是把精确的哈密顿量 \(\hat{H}^{\prime}\) 换成自由粒子的哈密顿量 \(\hat{H}_{0}^{\prime}\) ：
+\begin{equation*}\archiveformula{\hat{\Psi}_{0 \alpha}^{\mathrm{M}} (\tau , \boldsymbol{r}) = \exp (\tau \hat{H}_{0}^{\prime}) \hat{\psi}_{\alpha} (\boldsymbol{r}) \exp (- \tau \hat{H}_{0}^{\prime}).}\tag{38.1}\label{eq:38.1}\end{equation*}
+
+算符 \(\hat{\Psi}_{0\alpha}^{\mathrm{M}}\) 和 \(\hat{\Psi}^{\mathrm{M}}\) 之间的关系是由松原 \(S\) 矩阵来实现的，它的建立类似于\eqref{eq:12.8}式：
+\begin{equation*}\archiveformula{\hat{\sigma} \left(\tau_{2}, \tau_{1}\right) = T_{\tau} \exp \left\{- \int_{\tau_{1}}^{\tau_{2}} \hat{V}_{0} (\tau) \mathrm{d} \tau \right\},}\tag{38.2}\label{eq:38.2}\end{equation*}
+式中
+\begin{equation*}\archiveformula{\hat{V}_{0} (\tau) = \exp (\tau \hat{H}_{0}^{\prime}) \hat{V} \exp (- \tau \hat{H}_{0}^{\prime})}\tag{38.3}\label{eq:38.3}\end{equation*}
+是相互作用绘景中的相互作用算符. 但是, 以前在 \hyperref[sec:12]{\S~12} 中, \(\hat{\Psi}\) 和 \(\hat{\Psi}_0\) 之间的联系是在 \(t = -\infty\) 时“加入”相互作用的初始条件下建立起来的, 而现在 \(\hat{\Psi}^{\mathrm{M}}\) 和 \(\hat{\Psi}_0^{\mathrm{M}}\) 当 \(\tau = 0\) 时相重合应起着“初始条件”的作用. 相应地, 代替 \eqref{eq:12.11} 式可写成:
+\begin{equation*}\archiveformula{\hat{\Psi}_{\alpha}^{M} (\tau) = \hat{\sigma}^{- 1} (\tau , 0) \hat{\Psi}_{0 \alpha}^{M} (\tau) \hat{\sigma} (\tau , 0).}\tag{38.4}\label{eq:38.4}\end{equation*}
+
+把此式代入格林函数的定义\eqref{eq:37.3}中；为明确起见，取 \(\tau_{1} > \tau_{2}\) ，我们有：
+\begin{equation*}\archiveformula{= - \operatorname{Tr} \left\{\hat{w} \hat{\sigma}^{- 1} \left(\tau_{1}, 0\right) \hat{\Psi}_{0 \alpha}^{\mathrm{M}} \left(\tau_{1}\right) \hat{\sigma} \left(\tau_{1}, 0\right) \hat{\sigma}^{- 1} \left(\tau_{2}, 0\right) \hat{\overline{{{\Psi}}}}_{0 \beta}^{\mathrm{M}} \left(\tau_{2}\right) \hat{\sigma} \left(\tau_{2}, 0\right) \right\}}\end{equation*}
+
+（为简单起见，没有写出宗量 \(r_{1},r_{2}\) ）.注意，当 \(\tau_{1}>\tau_{2}>\tau_{3}\) 时，
+\begin{equation*}\archiveformula{\begin{array}{l} \hat{\sigma} (\tau_{1}, \tau_{3}) = \hat{\sigma} (\tau_{1}, \tau_{2}) \hat{\sigma} (\tau_{2}, \tau_{3}), \\ \hat{\sigma} (\tau_{2}, \tau_{1}) \hat{\sigma}^{- 1} (\tau_{3}, \tau_{1}) = \hat{\sigma} (\tau_{2}, \tau_{3}), \end{array}}\end{equation*}
+
+我们把上式重新写成如下形式：
+\begin{equation*}\archiveformula{\begin{array}{r l} \mathcal{G}_{\alpha \beta} (\tau_{1}, \tau_{2}) & = - \mathrm{Tr} \left\{\hat{w} \hat{\sigma}^{- 1} \left(\frac{1}{T}, 0\right) \times \right. \\ & \quad \times \left[ \hat{\sigma} \left(\frac{1}{T}, \tau_{1}\right) \hat{\Psi}_{0 \alpha}^{\mathrm{M}} (\tau_{1}) \hat{\sigma} (\tau_{1}, \tau_{2}) \hat{\overline{{\Psi}}}_{0 \beta}^{\mathrm{M}} (\tau_{2}) \hat{\sigma} (\tau_{2}, 0) \right] \Bigg \}, \end{array}}\end{equation*}
+
+方括号中的各因子是从右至左按增大次序排列的. 因此可以写成:
+\begin{equation*}\archiveformula{\mathcal{G}_{\alpha \beta} (\tau_{1}, \tau_{2}) = - \operatorname{Tr} \left\{\hat{w} \hat{\sigma}^{- 1} \left[ T_{\tau} \hat{\Psi}_{0 \alpha}^{\mathrm{M}} (\tau_{1}) \hat{\overline{{{\Psi}}}_{0 \beta}^{\mathrm{M}}} (\tau_{2}) \hat{\sigma} \right] \right\},}\tag{38.5}\label{eq:38.5}\end{equation*}
+% Source PDF p. 156
+其中
+\begin{equation*}\archiveformula{\hat{\sigma} \equiv \hat{\sigma} \left(\frac{1}{T}, 0\right).}\end{equation*}
+
+不难验证:写成这种形式的表达式当 \(\tau_{1}<\tau_{2}\) 时仍然成立.
+
+不同于\eqref{eq:12.12}式的是:在\eqref{eq:38.5}式中包含多余的(吉布斯)因子,除此之外,仍按相互作用粒子系统的各态进行平均.下面我们证明,这两个差异将“相互抵消”,因而可回复到完全类似于\eqref{eq:12.14}的形式.为此,我们利用公式
+\begin{equation*}\archiveformula{\mathrm{e}^{- \tau \hat{H}^{\prime}} = \mathrm{e}^{- \tau \hat{H}_{0}^{\prime}} \hat{\sigma} (\tau , 0),}\tag{38.6}\label{eq:38.6}\end{equation*}
+
+此式是把\eqref{eq:38.1}式代入\eqref{eq:38.4}式,随后将得到的表达式同 \(\hat{\Psi}^{M}\) 的定义\eqref{eq:37.1}作比较而得出的.借助于上式,在\eqref{eq:38.5}式中作如下代换:
+\begin{equation*}\archiveformula{\mathrm{e}^{- \hat{H}^{\prime} / T} \hat{\sigma}^{- 1} \left(\frac{1}{T}, 0\right) = \mathrm{e}^{- \hat{H}_{0}^{\prime} / T}.}\end{equation*}
+
+把因子 \(e^{\Omega/T}\) 从记号 Tr 下提出来, 再把它从分子移到分母上, 并表示成:
+\begin{equation*}\archiveformula{\mathrm{e}^{- \Omega / T} = \operatorname{Tr} \mathrm{e}^{- \hat{H}^{\prime} / T} = \operatorname{Tr} \mathrm{e}^{- \hat{H}_{0} / T} \hat{\sigma} \left(\frac{1}{T}, 0\right)}\end{equation*}
+
+末了, 以 \(\exp (\Omega_0 / T)\) (这里 \(\Omega_0\) 是在同样的 \(\mu, T, V\) 值时理想气体的热力学势) 乘分子和分母, 我们最终得到:
+\begin{equation*}\archiveformula{\mathcal{G}_{\alpha \beta} (\tau_{1}, \tau_{2}) = - \frac{1}{\langle \hat{\sigma} \rangle_{0}} \left\langle T_{\tau} \hat{\Psi}_{0 \alpha}^{\mathrm{M}} (\tau_{1}) \hat{\overline{{{\Psi}}}}_{0 \beta}^{\mathrm{M}} (\tau_{2}) \hat{\sigma} \right\rangle_{0}.}\tag{38.7}\label{eq:38.7}\end{equation*}
+这里,按无相互作用粒子系统的各态进行平均:
+\begin{equation*}\archiveformula{\langle \dots \rangle_{0} = \operatorname{Tr} \left\{\hat{w}_{0} \dots \right\}}\end{equation*}
+
+显然这个结果与\eqref{eq:12.14}式相似.
+
+为了变到微扰论的图, 同 \hyperref[sec:13]{\S~13} 中的作法一样, 我们将表达式\eqref{eq:38.7}按相互作用算符 \(\hat{V}_0(\tau)\) 的幂展开. 对于粒子间呈现成对相互作用的系统来说, 这个算符与\eqref{eq:13.2}式的区别只是把海森伯算符 \(\hat{\Psi}_0\), \(\hat{\Psi}_0^+\) 换成了松原算符 \(\hat{\Psi}^{\mathrm{M}}\), \(\hat{\overline{\Psi}}^{\mathrm{M}}\). \(\psi\) 算符乘积的平均值重新按维克定理展开 (即用所有可能的方式来选取算符的成对收缩); 用 \hyperref[sec:13]{\S~13} 中的同样的讨论, 可以证明在这种情况下这个定理是适用于宏观极限的.
+
+因此, 现在产生的图技术规则与 \hyperref[sec:13]{\S~13} 中所得到的, 对于 \(T = 0\) 时的图技术规则完全类似. 图表示法也丝毫不差地保持原样. 只不过图的解析读法规则有一点儿改变.
+
+在坐标表象中, 每一条由点 2 进入点 1 的实线都相当于一个因子 \(-\mathcal{G}_{\alpha \beta}^{(0)}(\tau_1,\allowbreak r_1; \tau_2,\allowbreak r_2)\) (带有负号). 每一条连接点 1 和点 2 的虚线对应于一个因子 \(-U(r_1 - r_2) \delta(\tau_1 - \tau_2)\). 图的各内点的一切变量 \(\tau, r\), 要在整个空间对 \(d^3 x\) 积分,并在由0到1/T的界限内对 \(d\tau\) 积分.
+
+% Source PDF p. 157
+为了变到动量表象,需要把所有的函数 \(\mathcal{G}^{(0)}\) 展成\eqref{eq:37.7}式的形式.对全部内变量 r 求积分之后,在图的每个顶点都出现一个表征动量守恒定律( \(\sum p=0\) )的 \(\delta\) 函数.此外,在每个顶点上还出现如下形式的积分:
+\begin{equation*}\archiveformula{T \int_{0}^{1 / T} \exp \left\{- \mathrm{i} \tau \left(\zeta_{s 1} + \zeta_{s 2} + \zeta_{s 3}\right) \right\} \mathrm{d} \tau .}\end{equation*}
+
+这个积分[考虑到(37.8)式]只当 \(\sum \zeta_s = 0\) 时才不为零，并且在这种情况下等于1.因此，在每个顶点上也遵从离散频率守恒定律.现在每条实线与因子 \(-\mathcal{G}_{\alpha \beta}^{(0)}(\zeta_s,p)\) 相对应（但自身封闭的实线重新对应于因子 \(n^{(0)}(\mu,T)\) ——理想气体在 \(\mu,T\) 一定时的密度).每一条虚线相应于因子- \(U(\pmb {q})\).所有顶点上的守恒定律都考虑到之后，对余下的全部不确定的动量和频率作如下形式的积分并求和：
+\begin{equation*}\archiveformula{T \sum_{s = - \infty}^{\infty} \int \frac{\mathrm{d}^{3} p}{(2 \pi)^{3}} \dots}\end{equation*}
+
+公共系数(包含在 \(-G_{\alpha\beta}\) 中的图均带此系数)，在费米系统情况下等于 \((-1)^{L}\) ，这里L是图中闭合实线的圈数。在玻色系统情况下，此系数等于1。
+
+当然, 在这种图技术中(像在 \(T = 0\) 时的图技术一样)也可以进行部分求和以及引入名种图“单元”. 比如说, 可以定义顶角部分, 它是通过双粒子格林函数表达出来的. 这个顶角部分是以类似于\eqref{eq:15.14}式的戴森方程与函数 \(\mathcal{G}\) 联系起来的. 我们不必写出这些公式, 因为这些公式的推导完全类似于 \(T = 0\) 时图技术的情形.
+
+当变到 \(T = 0\) 的情况时，在松原图中对 \(s\) 的求和变为对 \(\zeta\) 的积分，因而松原图技术就变为与第二章所讲的普通图技术非常类似的技术。但不同的是，当 \(\zeta\) 为实数时松原函数与相应的虚半轴上 \(G^{R}\) 和 \(G^{A}\) 的值相同[见(37.11—37.12)式]。为过渡到 \(T = 0\) 时通常的图技术，还需要把积分围道一直转到与 \(\omega\) 的实轴相重合。

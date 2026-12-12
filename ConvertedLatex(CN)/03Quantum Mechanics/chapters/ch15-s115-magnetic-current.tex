@@ -1,0 +1,48 @@
+\setcounter{section}{114}\section{磁场中的流密度}\label{sec:115}
+
+% Source PDF p. 442
+现在来推导在磁场中运动的带电粒子的流密度的量子力学表达式.
+
+我们从下式出发\footnote{本节中的 j 代表电流密度, 亦即粒子的通量密度乘以粒子电荷 e.}：
+\begin{equation*}\archiveformula{\delta H = - \frac{1}{c} \int \boldsymbol{j} \cdot \delta \boldsymbol{A} d V,}\tag{115.1}\label{eq:115.1}\end{equation*}
+
+此式确定了矢势变化时具有空间电荷分布的哈密顿函数的变化\footnote{磁场中一个电荷的拉格朗日函数中含有一项 \(\frac{e}{c} v \cdot A\) ，如果电荷具有空间分布，则此项为 \(\frac{1}{c} \int j \cdot A \, \mathrm{d}V\).}.量子力学中此式必须应用于带电粒子哈密顿量的平均值：
+\begin{equation*}\archiveformula{\overline{{{H}}} = \int \Psi^{*} \left[ \frac{1}{2 m} \left(\hat{\boldsymbol{p}} - \frac{e}{c} \boldsymbol{A}\right)^{2} - \frac{\mu}{s} \boldsymbol{H} \hat{\boldsymbol{s}} \right] \Psi \mathrm{d} V.}\tag{115.2}\label{eq:115.2}\end{equation*}
+
+对上式进行变分,并注意 \(\delta H = \text{curl} \delta A\), 得
+\begin{equation*}\archiveformula{\begin{array}{r l} \delta \overline{{H}} & = \int \Psi^{*} \left[ - \frac{e}{2 m c} (\hat{\boldsymbol{p}} \cdot \delta \boldsymbol{A} + \delta \boldsymbol{A} \cdot \hat{\boldsymbol{p}}) + \frac{e^{2}}{m c^{2}} \boldsymbol{A} \cdot \delta \boldsymbol{A} \right] \Psi \mathrm{d} V - \\ & - \frac{\mu}{s} \int \operatorname{curl} \delta \boldsymbol{A} \cdot \Psi^{*} \hat{\boldsymbol{s}} \Psi \mathrm{d} V. \end{array}}\tag{115.3}\label{eq:115.3}\end{equation*}
+
+\(p \cdot \delta A\) 项可用分部积分变成
+\begin{equation*}\archiveformula{\int \Psi^{*} \hat{\boldsymbol{p}} \cdot \delta A \Psi \mathrm{d} V = - \mathrm{i} \hbar \int \Psi^{*} \nabla (\delta A \cdot \Psi) \mathrm{d} V = \mathrm{i} \hbar \int \delta A \cdot \Psi \nabla \Psi^{*} \mathrm{d} V}\end{equation*}
+
+(无穷远处的面积分照例等于零). 利用矢量分析中熟知的公式
+\begin{equation*}\archiveformula{\boldsymbol{a} \cdot \operatorname{curl} \boldsymbol{b} = - \operatorname{div} (\boldsymbol{a} \times \boldsymbol{b}) + \boldsymbol{b} \cdot \operatorname{curl} \boldsymbol{a},}\end{equation*}
+
+对\eqref{eq:115.3}中的最后一项进行分部积分.div项的积分等于零,故得
+\begin{equation*}\archiveformula{\int \symbf{\Psi}^{*} \boldsymbol{s} \symbf{\Psi} \cdot \operatorname{curl} \delta \boldsymbol{A} \mathrm{d} V = \int \delta \boldsymbol{A} \cdot \operatorname{curl} (\symbf{\Psi}^{*} \hat{\boldsymbol{s}} \symbf{\Psi}) \mathrm{d} V,}\end{equation*}
+
+最后结果为
+\begin{equation*}\archiveformula{\delta \overline{{{H}}} = - \frac{\mathrm{i} e \hbar}{2 m c} \int \delta A \cdot (\Psi \nabla \Psi^{*} - \Psi^{*} \nabla \Psi) \mathrm{d} V + \frac{e^{2}}{m c^{2}} \int A \cdot \delta A \Psi \Psi^{*} \mathrm{d} V -}\end{equation*}
+\archivenote{而哈密顿函数的无限小变化等于拉氏函数的无限小变化再取一个负号(见《力学》, §40).}
+
+\archivenote{\(\delta L = \frac{1}{c}\int j\cdot \delta A\mathrm{d}V,\)}
+
+\archivenote{当 \(\pmb{A}\) 变化时拉氏函数的改变为}
+% Source PDF p. 443
+\begin{equation*}\archiveformula{- \frac{\mu}{s} \int \delta A \cdot \operatorname{curl} (\Psi^{*} \hat{s} \Psi) d V.}\end{equation*}
+
+将此式和\eqref{eq:115.1}比较,即得下列流密度表式:
+\begin{equation*}\archiveformula{\boldsymbol{j} = \frac{\mathrm{i} e \hbar}{2 m} \left[ (\nabla \Psi^{*}) \Psi - \Psi^{*} \nabla \Psi \right] - \frac{e^{2}}{m c} A \Psi^{*} \Psi + \frac{\mu}{s} c \operatorname{curl} \left(\Psi^{*} \hat{s} \Psi\right)}\tag{115.4}\label{eq:115.4}\end{equation*}
+
+要强调的是, 这个表式中虽然显含矢势, 但 j 还是单值的. 这可通过直接计算加以验证, 只要记得矢势按\eqref{eq:111.8}变换的同时波函数应按\eqref{eq:111.9}式变换.
+
+也很易验证，流\eqref{eq:115.4}和电荷密度 \(\rho = e|\Psi|^2\) 确实满足下列连续性方程
+\begin{equation*}\archiveformula{\frac{\partial \rho}{\partial t} + \operatorname{div} j = 0.}\end{equation*}
+
+\eqref{eq:115.4}式最后一项给出了粒子磁矩对流密度的贡献. 这就是ccurl m, 其中
+\begin{equation*}\archiveformula{\boldsymbol{m} = \frac{\mu}{s} \Psi^{*} \hat{s} \Psi = \Psi^{*} \hat{\mu} \Psi ,}\tag{115.5}\label{eq:115.5}\end{equation*}
+
+这是磁矩的空间密度.
+
+\eqref{eq:115.4}式是流的平均值. 它可看作流密度算符 \(\hat{\pmb{j}}\) 的对角矩阵元. 这个算符可用二次量子化形式最简单地写出来, 即把\eqref{eq:115.4}中的 \(\pmb{\Psi}\) 和 \(\pmb{\Psi}^{*}\) 改成算符 \(\hat{\pmb{\Psi}}\) 和 \(\hat{\pmb{\Psi}}^{+}\) (根据一般规则, 每项中的 \(\pmb{\Psi}^{+}\) 应写在 \(\pmb{\Psi}\) 的左边). 这个符号的非对角矩阵元也能求出:
+\begin{equation*}\archiveformula{\begin{array}{r l} \boldsymbol{j}_{n m} & = \frac{\mathrm{i} e \hbar}{2 m} \left[ (\nabla \Psi_{n}^{*}) \Psi_{m} - \Psi_{n}^{*} \nabla \Psi_{m} \right] - \frac{e^{2}}{m c} A \Psi_{n}^{*} \Psi_{m} + \\ & + \frac{\mu}{s} c \operatorname{curl} \left(\Psi_{n}^{*} \hat{s} \Psi_{m}\right). \end{array}}\tag{115.6}\label{eq:115.6}\end{equation*}

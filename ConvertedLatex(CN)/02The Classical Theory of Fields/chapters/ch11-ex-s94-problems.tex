@@ -1,0 +1,46 @@
+\archiveproblems{习题}
+
+% Source PDF p. 318
+考察将二阶对称张量化为正则形式的可能的种类.
+
+\noindent \textbf{解：}将对称张量 \(A_{ik}\) 化到主轴上意味着找到那些“本征矢量” \(n^i\) ，对它们有
+\begin{equation*}\archiveformula{A_{i k} n^{k} = \lambda n_{i}.}\tag{1}\end{equation*}
+
+对应的主值（或本征值） \(\lambda\) 为下面四次方程的根
+\begin{equation*}\archiveformula{\left| A_{i k} - \lambda g_{i k} \right| = 0,}\tag{2}\end{equation*}
+
+并且是该张量的不变量. 数值 \(\lambda\) 和对应于它们的本征矢量可以是复的. (张量 \(A_{ik}\) 本身的分量自然可以假定是实的.)
+
+由方程（1）出发采用通常的方法可以容易地证明，对应于两个不同主值 \(\lambda^{(1)}\) 和 \(\lambda^{(2)}\) 的两个矢量 \(n_i^{(1)}\) 和 \(n_i^{(2)}\) 相互正交：
+\begin{equation*}\archiveformula{n_{i}^{(1)} n^{(2) i} = 0.}\tag{3}\end{equation*}
+
+特别地，如果方程（2）具有复共轭的根 \(\lambda\) 和 \(\lambda^{*}\) ，它们对应于复共轭的矢量 \(n_i\) 和 \(n_i^*\) ，那么必须有
+\begin{equation*}\archiveformula{n_{i} n^{i *} = 0.}\tag{4}\end{equation*}
+
+张量 \(A_{ik}\) 通过下面的公式由自己的主值和相应的本征矢量来表示.
+
+\begin{equation*}\archiveformula{A_{i k} = \sum \lambda \frac{n_{i} n_{k}}{n_{l} n^{l}}}\tag{5}\end{equation*}
+
+(只要任何一个 \(n_{l}n^{l}\) 不等于零——参见下文).
+
+根据方程（2）的根的特征，能够出现下面三种不同的情况.
+
+I. \(\lambda\) 全部的四个主值都是实数. 在这种情况下矢量 \(n^i\) 同样是实的, 而由于它们都是相互正交的, 那么它们之中的三个应该具有类空方向, 而剩余的一个具有类时方向 (它们可以按照条件 \(n_l n^l = -1\) 和 \(n_l n^l = 1\) 进行归一化). 沿着这些矢量选取坐标轴的方向, 我们把张量化为如下形式
+\begin{equation*}\archiveformula{A_{i k} = \left( \begin{array}{c c c c} \lambda^{(0)} & 0 & 0 & 0 \\ 0 & - \lambda^{(1)} & 0 & 0 \\ 0 & 0 & - \lambda^{(2)} & 0 \\ 0 & 0 & 0 & - \lambda^{(3)} \end{array} \right).}\tag{6}\end{equation*}
+
+Ⅱ. 方程（2）具有两个实根 \((\lambda^{(2)}, \lambda^{(3)})\) 和两个复共轭根 \((\lambda' \pm i\lambda'')\) 。我们把对应于最后两个根的复共轭矢量 \(n_i, n_i^*\) 写成 \(a_i \pm ib_i\) 的形式；由于它们仅精确到任意的复数因子，那么就可以按照条件 \(n_i n^i = n_i^* n^{i*} = 1\) 对其进行归一化. 同样考虑到 (4)，我们求得针对实矢量 \(a_i, b_i\) 的条件：
+% Source PDF p. 319
+\begin{equation*}\archiveformula{a_{i} a^{i} + b_{i} b^{i} = 0, \quad a_{i} b^{i} = 0, \quad a_{i} a^{i} - b_{i} b^{i} = 1,}\end{equation*}
+由此 \(a_{i}a^{i} = 1 / 2, b_{i}b^{i} = -1 / 2\) ，就是说这些矢量的其中之一具有类时方向，而另一个具有类空方向\footnote{由于矢量中仅有一个应该具有类时方向，方程（2）不能具有两对复共轭根.}。沿矢量 \(a^{i}, b^{i}, n^{(2)i}, n^{(3)i}\) 选取坐标轴，我们将张量化为（按照（5））如下形式
+\begin{equation*}\archiveformula{A_{i k} = \left( \begin{array}{c c c c} \lambda^{\prime} & \lambda^{\prime \prime} & 0 & 0 \\ \lambda^{\prime \prime} & - \lambda^{\prime} & 0 & 0 \\ 0 & 0 & - \lambda^{(2)} & 0 \\ 0 & 0 & 0 & - \lambda^{(3)} \end{array} \right).}\tag{7}\end{equation*}
+
+Ⅲ. 如果矢量 \(n^i\) 的其中之一的平方为零 \((n_l n^l = 0)\) ，那么这个矢量不能选做坐标轴的方向。然而可以从平面 \(x^0 x^\alpha\) 中选取其中之一，使得矢量 \(n^i\) 平放在其中。设这个平面为 \(x^0 x^1\) 。那么从 \(n_l n^l = 0\) 可以得出 \(n^0 = n^1\) ，并且从方程（1）我们有
+\begin{equation*}\archiveformula{A_{00} + A_{01} = \lambda , \quad A_{10} + A_{11} = - \lambda ,}\end{equation*}
+由此
+\begin{equation*}\archiveformula{A_{00} = \lambda + \mu , \quad A_{11} = - \lambda + \mu , \quad A_{01} = - \mu ,}\end{equation*}
+其中 \(\mu\) 并非不变量，在平面 \(x^0 x^1\) 中旋转时会发生改变；它的值通过适当的旋转总是可以化为实数。按照其他两个矢量 \(n^{(2)i}, n^{(3)i}\) 选取坐标轴 \(x^2, x^3\) ，将张量化为：
+\begin{equation*}\archiveformula{A_{i k} = \left( \begin{array}{c c c c} \lambda + \mu & - \mu & 0 & 0 \\ - \mu & - \lambda + \mu & 0 & 0 \\ 0 & 0 & - \lambda^{(2)} & 0 \\ 0 & 0 & 0 & - \dot{\lambda}^{(3)} \end{array} \right).}\tag{8}\end{equation*}
+
+这种情形相应于方程（2）的两个根 \((\lambda^{(0)},\lambda^{(1)})\) 相等.
+
+我们指出，对于低于光速运动的物质，物理的能量动量张量 \(T_{ik}\) 只有第一种情况能够成立；这是由于永远应该存在这样的参考系，在其中物质的能流，即分量 \(T_{\alpha 0}\) 等于零。对于电磁波的能量动量张量，则带有 \(\lambda = \lambda^{(2)} = \lambda^{(3)} = 0\) （参考 \hyperref[sec:33]{\S~33} 的脚注）的第三种情况成立；可以证明，假如不是这样，会存在这样的参考系，其中能流会超过能量密度与光速 c 的乘积。

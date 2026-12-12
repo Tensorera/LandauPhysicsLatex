@@ -1,0 +1,84 @@
+\archiveproblems{Problems}
+
+% Source PDF p. 238
+\noindent \textbf{PROBLEM 1.} Find the dispersion relation for one-dimensional motion of an electron in the periodic field shown in Fig. 10 (R. de L. Kronig and W. G. Penney 1930).
+
+\archiveimage{0.332}{p0238-1334.jpg}
+
+\noindent \textbf{SOLUTION.} The wave function in the well region I (0 < x < a) is of the form
+\begin{equation*}\archiveformula{\psi = c_{1} e^{i \varkappa_{1} x} + c_{2} e^{- i \varkappa_{1} x}, \quad \varkappa_{1} = \sqrt{(2 m \varepsilon)} / \hbar ,}\tag{1}\end{equation*}
+and in the barrier region II \((-b < x < 0)\)
+\begin{equation*}\archiveformula{\psi = c_{3} e^{i \varkappa_{2} x} + c_{4} e^{- i \varkappa_{2} x}, \quad \varkappa_{2} = \sqrt{[ 2 m (\varepsilon - U_{0}) / \hbar ]}.}\tag{2}\end{equation*}
+
+† When the spin-orbit interaction is taken into account, the spin projection operator does not commute with the Hamiltonian; the spin projection is therefore not conserved, and the spin states cannot, strictly speaking, be characterized by this number.
+
+% Source PDF p. 239
+In the next barrier region III, the wave function can differ from (2) only by the phase factor \(e^{ik(a+b)}\), \(a+b\) being the period of the field:
+\begin{equation*}\archiveformula{\psi = e^{i k (a + b)} \left(c_{3} e^{i x_{2} (x - a - b)} + c_{4} e^{- i x_{2} (x - a - b)}\right).}\tag{3}\end{equation*}
+
+The conditions of continuity of \(\psi\) and \(\psi'\) at \(x=0\) and \(x=a\) give four equations for \(c_{1},\ldots,c_{4}\); the condition for these equations to be compatible leads to the dispersion relation
+\begin{equation*}\archiveformula{\cos k (a + b) = \cos x_{1} a. \cos x_{2} b - \frac{1}{2} \left(\frac{x_{2}}{x_{1}} + \frac{x_{1}}{x_{2}}\right) \sin x_{1} a. \sin x_{2} b,}\tag{4}\end{equation*}
+which implicitly determines the required relation \(\varepsilon(k)\). For \(\varepsilon < U_0, \varkappa_2\) is imaginary, and the equation must then be written
+\begin{equation*}\archiveformula{\cos k (a + b) = \cos x_{1} a \cosh | x_{2} b | + \frac{1}{2} \left(\frac{| x_{2} |}{x_{1}} - \frac{x_{1}}{| x_{2} |}\right) \sin x_{1} a \sinh | x_{2} b |.}\tag{5}\end{equation*}
+
+If we take in (5) the limit \(U_0 \to \infty, b \to 0\) with \(U_0b = \text{constant} \equiv Pa\), we obtain the dispersion relation
+\begin{equation*}\archiveformula{\cos k a = \cos x_{1} a + \frac{P m a^{2}}{\hbar^{2}} \frac{\sin x_{1} a}{x_{1} a}.}\tag{6}\end{equation*}
+
+This solves the problem of energy levels in a periodic field composed of delta-function peaks:
+\begin{equation*}\archiveformula{U (x) = a P \sum_{n} \delta(x - a n).}\end{equation*}
+
+\hyperref[fig:11]{Figure 11} shows a graphical plot of the distribution of roots of equation (6). The right-hand side is represented as a function of \(\kappa_{1}a\); when it takes values between \(\pm1\), the roots of the equation take values in the ranges shown by the thick segments of the horizontal axis.
+
+\phantomsection\label{fig:11}\archiveimage{0.685}{p0239-1353.jpg}\archivecaption{\hyperref[fig:11]{Fig. 11}.}
+
+\noindent \textbf{PROBLEM 2.} Find the dispersion relation for one-dimensional motion of a particle in a weak periodic field \(U(x)\).
+
+\noindent \textbf{SOLUTION.} Regarding the field as a small perturbation, we start from the zero-order approximation, in which the particle is in free motion described by a plane wave
+\begin{equation*}\archiveformula{\psi^{(0)} (x) = (N a)^{- 1 / 2} e^{i k x}}\end{equation*}
+
+(with normalization to one particle in the length \(Na\), where \(a\) is the period of the field); the particle energy \(\varepsilon^{(0)} = \hbar^2 k^2 / 2m\). We write the periodic function \(U(x)\) as a Fourier series:
+\begin{equation*}\archiveformula{U (x) = \sum_{n = - \infty}^{\infty} U_{n} e^{2 \pi i n x / a}.}\end{equation*}
+
+The matrix elements of this field with respect to the plane waves are zero except for transitions between states with wave numbers k and \(k' = k + 2\pi n/a\); for these, they are \(U_{k'k} = U_n\).
+
+In first-order perturbation theory, the correction to the energy is given by the diagonal matrix element \(\varepsilon^{(1)} = U_{kk} = U_{0}\), a constant independent of k, which merely shifts the origin of energy. An exception occurs, however, for the energy levels near \(k = \pi n / a\) ( \(n = \pm 1, \pm 2, \ldots\) ). At these points, \(k\) differs only in sign from \(k' = k - 2\pi n / a\), so that the energies \(\varepsilon^{i\omega}(k)\) and \(\varepsilon^{i\omega}(k')\) are equal. Near these values, therefore, the matrix elements are non-zero for transitions between states with similar energies, and to find the correction we must use perturbation theory as applied to the case of close eigenvalues (see QM, §79). The answer is given by QM (79.4), according to which we have in the present case
+% Source PDF p. 240
+\begin{equation*}\archiveformula{\begin{array}{r l} \varepsilon_{n} (k) & = \frac{1}{2} [ \varepsilon^{(0)} (k) + \varepsilon^{(0)} (k - K_{n}) \pm \\ & \pm \{\frac{1}{4} [ \varepsilon^{(0)} (k) - \varepsilon^{(0)} (k - K_{n}) ]^{2} + | U_{n} |^{2} \}^{1 / 2}, \end{array}}\end{equation*}
+where \(K_{n} = 2\pi n / a\), and the additive constant \(U_{0}\) is omitted; the choice of the sign of the square root is determined that, far from the value \(k = \pm \frac{1}{2} K_{m}\), the function \(\varepsilon(k)\) becomes \(\varepsilon^{(a)}(k)\): the signs \(\pm\) and \(-\) refer respectively to the ranges \(|k| > |\frac{1}{2} K_{n}|\) and \(|k| < |\frac{1}{2} K_{m}|\). At the points \(k = \pm \frac{1}{2} K_{n}\) themselves, the function \(\varepsilon(k)\) has a discontinuity of \(2|U_{n}|\). In Fig. 12a the energy \(\varepsilon(k)\) is shown as a function of the variable \(k\), which runs from \(-\infty\) to \(\infty\). If \(k\), the quasi-momentum, is restricted to the range between \(\pm \pi / a\), we have Fig. 12b, which shows the first two energy bands.
+
+\archiveimage{0.306}{p0240-1367.jpg}
+
+\phantomsection\label{fig:12}\archiveimage{0.220}{p0240-1368.jpg}\archivecaption{\hyperref[fig:12]{Fig. 12}.}
+
+It should be noted that the bands in \hyperref[fig:12]{Fig. 12}, as in \hyperref[fig:11]{Fig. 11}, do not overlap. This is a general property of one-dimensional motion in a periodic field. Each energy level is doubly degenerate (with respect to the sign of \(k\) ), and no higher degree of degeneracy is possible in one-dimensional motion. Moreover, in the one-dimensional case the limits of each band, the minimum and maximum values of \(e(K)\), correspond to \(k = 0\) and \(k = \pi / a\). This is because the wave functions corresponding to energies in the forbidden range are multiplied by some real factor upon displacement through the period \(a\), and therefore increase without limit at infinity. The wave functions in the allowed energy ranges are multiplied by \(e^{ik\alpha}\) upon such a displacement. At the boundary between the allowed and forbidden ranges, this factor must consequently be a quantity both real and of unit modulus, whence it follows that \(ka = 0\) or \(\pi\).
+
+\noindent \textbf{PROBLEM 3.} Find the dispersion relation for a particle in a one-dimensional periodic field consisting of a sequence of symmetrical potential wells satisfying the condition of quasi-classicality (so that the probability that the particle penetrates the barrier between the wells is small).
+
+\noindent \textbf{SOLUTION.} This is similar to the solution of the problem of level-splitting in a double well (QM §50, Problem 3). Let \(\psi_0(x)\) be the normalized wave function describing the motion (with a certain energy \(\varepsilon_0\), \hyperref[fig:13]{Fig. 13}) in one of the wells, i.e. decaying exponentially beyond the limits of this well on either side; it may be either an odd or an even function of x. The correct wave function in the zero-order approximation for the motion of a particle in a periodic field is the sum
+
+\phantomsection\label{fig:13}\archiveimage{0.394}{p0240-1372.jpg}\archivecaption{\hyperref[fig:13]{Fig. 13}.}
+
+% Source PDF p. 241
+\begin{equation*}\archiveformula{\psi_{k} (x) = C \sum_{n = - \infty}^{\infty} e^{i k a n} \psi_{0} (x - a n),}\tag{1}\end{equation*}
+where C is a normalization constant; the displacement \(x \to x + a\) multiplies this function by \(e^{ika}\), as it should.
+
+Schrödinger's equations are
+\begin{equation*}\archiveformula{\begin{array}{l} \psi_{k}^{\prime \prime} + (2 m / \hbar^{2}) [ e (k) - U (x) ] \psi_{k} = 0, \\ \psi_{0}^{\prime \prime} + (2 m / \hbar^{2}) [ \varepsilon_{0} - U (x) ] \psi_{0} = 0; \end{array}}\end{equation*}
+we multiply the former by \(\psi_0\), the latter by \(\psi_k\), subtract corresponding terms, and integrate with respect to \(x\) from \(-\frac{1}{2} a\) to \(\frac{1}{2} a\) (\hyperref[fig:13]{Fig. 13}). Since the products \(\psi_0(x)\psi_0(x - an)\) with \(n \neq 0\) are everywhere negligible, we have
+\begin{equation*}\archiveformula{\int_{- \sigma / 2}^{\sigma / 2} \psi_{k} (x)   \psi_{0} (x)   d x \approx C.}\end{equation*}
+
+The result is
+\begin{equation*}\archiveformula{\varepsilon (k) - \varepsilon (0) = (\hbar^{2} / 2 m C) [ \psi_{0}^{\prime} \psi_{k} - \psi_{0} \psi_{k}^{\prime} ]_{- a / 2}^{a / 2}.}\end{equation*}
+
+At \(x = \frac{1}{2} a\), only the terms with \(n = 0\) and 1 need be retained in the sum (1); \(\psi_0(-\frac{1}{2} a) = \pm \psi_0(\frac{1}{2} a)\), according as the function \(\psi_0(x)\) is even or odd:
+\begin{equation*}\archiveformula{\begin{array}{c} \psi_{k} (\frac{1}{2} a) = C \psi_{0} (\frac{1}{2} a) (1 \pm e^{i k a}), \\ \psi_{k}^{\prime} (\frac{1}{2} a) = C \psi_{0}^{\prime} (\frac{1}{2} a) (1 \mp e^{i k a}); \end{array}}\end{equation*}
+similarly, when \(x = -\frac{1}{2} a\), only the terms with \(n = 0\) and \(-1\) need be retained. The result is
+\begin{equation*}\archiveformula{\varepsilon (k) - \varepsilon_{0} = \pm (2 \hbar^{2} / m) \psi_{0} (\frac{1}{2} a) \psi_{0}^{\prime} (\frac{1}{2} a) \cos k a.}\end{equation*}
+
+Here we must substitute
+\begin{equation*}\archiveformula{\begin{array}{c} \psi_{0} (\frac{1}{2} a) = \left[ \frac{m \omega}{2 \pi p (\frac{1}{2} a)} \right]^{1 / 2} \exp \left[ - \frac{1}{\hbar} \int_{x_{0}}^{a / 2} | p (x) | d x \right], \\ \psi_{0}^{\prime} (\frac{1}{2} a) = \frac{p (\frac{1}{2} a)}{\hbar} \psi_{0} (\frac{1}{2} a), \end{array}}\end{equation*}
+where \(\omega\) is the classical frequency of oscillations of the particle in the well, and \(x_{0}\) is the turning point, corresponding to the energy \(\varepsilon_{0}\). The final result is
+\begin{equation*}\archiveformula{\varepsilon (k) - \varepsilon_{0} = \pm (\hbar \omega / \pi) \sqrt{D} \cos k a,}\end{equation*}
+\begin{equation*}\archiveformula{D = \exp \left[ - \frac{4}{\hbar} \int_{x_{0}}^{a / 2} | p (x) | d x \right].}\end{equation*}
+
+Thus each energy level \(\varepsilon_{0}\) for the motion of a particle in an isolated well is broadened into a band with small width \(2\hbar\omega\sqrt{D/\pi}\), dependent on the transmission coefficient of the potential barrier between the two wells.

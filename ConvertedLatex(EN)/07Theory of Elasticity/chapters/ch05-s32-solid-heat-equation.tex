@@ -1,0 +1,42 @@
+\setcounter{section}{31}\section{The equation of thermal conduction in solids}\label{sec:32}
+
+% Source PDF p. 160
+NON-UNIFORM heating of a solid does not cause convection as it generally does in fluids. Hence the transfer of heat is effected in solids by thermal conduction alone. The processes of thermal conduction in solids are therefore described by somewhat simpler equations than those for fluids, where they are complicated by convection.
+
+The equation of thermal conduction in a solid can be derived immediately from the law of conservation of energy in the form of an “equation of continuity for heat”. The amount of heat absorbed per unit time in unit volume of the body is \(T\partial S/\partial t\), where S is the entropy per unit volume. This must be put equal to -div q, where q is the heat flux density. This flux can almost always be written as \(-\kappa\) grad T, i.e. it is proportional to the temperature gradient ( \(\kappa\) being the thermal conductivity). Thus
+\begin{equation*}\archiveformula{T \partial S / \partial t = \operatorname{div} (\kappa \operatorname{grad} T).}\tag{32.1}\label{eq:32.1}\end{equation*}
+
+According to formula \eqref{eq:6.4}, the entropy can be written as
+\begin{equation*}\archiveformula{S = S_{0} (T) + K \alpha u_{i i},}\end{equation*}
+where \(\alpha\) is the thermal expansion coefficient and \(S_{0}\) the entropy in the undeformed state. We shall suppose that, as usually happens, the temperature differences in the body are so small that quantities such as \(\kappa\), \(\alpha\), etc. may be regarded as constants. Then equation \eqref{eq:32.1}, after substitution of the above expression for S, becomes
+\begin{equation*}\archiveformula{T \frac{\partial S_{0}}{\partial t} + \alpha K T \frac{\partial u_{i i}}{\partial t} = \kappa \triangle T.}\end{equation*}
+
+According to a well-known formula of thermodynamics, we have
+\begin{equation*}\archiveformula{C_{p} - C_{v} = K \alpha^{2} T,}\end{equation*}
+whence
+\begin{equation*}\archiveformula{\alpha K T = (C_{p} - C_{v}) / \alpha .}\end{equation*}
+
+The time derivative of \(S_{0}\) can be written as \((\partial S_{0}/\partial T)\cdot(\partial T/\partial t)\), where the derivative \(\partial S_{0}/\partial T\) is taken for \(u_{ii}\equiv div u=0\), i.e. at constant volume, and therefore is equal to \(C_{v}/T\).
+
+% Source PDF p. 161
+The resulting equation of thermal conduction is
+\begin{equation*}\archiveformula{C_{v} \frac{\partial T}{\partial t} + \frac{C_{p} - C_{v}}{\alpha} \frac{\partial}{\partial t} \operatorname{div} \mathbf{u} = \kappa \triangle T.}\tag{32.2}\label{eq:32.2}\end{equation*}
+
+In order to obtain a complete system of equations, it is necessary to add an equation describing the deformation of a non-uniformly heated body. This is the equilibrium equation \eqref{eq:7.8}:
+\begin{equation*}\archiveformula{2 (1 - \sigma) \operatorname{grad} \operatorname{div} \mathbf{u} - (1 - 2 \sigma) \operatorname{curl} \operatorname{curl} \mathbf{u} = \frac{2}{3} \alpha (1 + \sigma) \operatorname{grad} T.}\tag{32.3}\label{eq:32.3}\end{equation*}
+
+From equation \eqref{eq:32.3} we can in principle determine the deformation of the body for any given temperature distribution. Substituting the expression for div u thus obtained in equation \eqref{eq:32.2}, we derive an equation giving the temperature distribution, in which the only unknown function is \(T(x, y, z, t)\).
+
+For example, let us consider thermal conduction in an infinite solid in which the temperature distribution satisfies only one condition: at infinity, the temperature tends to a constant value \(T_0\), and there is no deformation. In such a case equation \eqref{eq:32.3} leads to the following relation between div u and T (see \hyperref[sec:7]{\S~7}, Problem 8):
+\begin{equation*}\archiveformula{\operatorname{div} \mathbf{u} = \frac{1 + \sigma}{3 (1 - \sigma)} \alpha (T - T_{0}).}\end{equation*}
+
+Substituting this expression in \eqref{eq:32.2}, we obtain
+\begin{equation*}\archiveformula{\frac{(1 + \sigma) C_{p} + 2 (1 - 2 \sigma) C_{v}}{3 (1 - \sigma)} \frac{\partial T}{\partial t} = \kappa \triangle T,}\tag{32.4}\label{eq:32.4}\end{equation*}
+which is the ordinary equation of thermal conduction.
+
+An equation of this type also describes the temperature distribution along a thin straight rod, if one (or both) of its ends is free. The temperature may be assumed constant over any transverse cross-section, so that \(T\) is a function only of the co-ordinate \(x\) along the rod and of the time. The thermal expansion of such a rod causes a change in its length, but no departure from straightness and no internal stresses. Hence it is clear that the derivative \(\partial S / \partial t\) in the general equation \eqref{eq:32.1} must be taken at constant pressure and, since \((\partial S / \partial t)_p = C_p / T\), the temperature distribution will satisfy the one-dimensional thermal conduction equation \(C_p\partial T / \partial t = \kappa \partial^2 T / \partial x^2\).
+
+It should be mentioned, however, that the temperature distribution in a solid can in practice always be determined, with sufficient accuracy, by a simple thermal conduction equation. The reason is that the second term on the left-hand side of equation \eqref{eq:32.2} is a correction of order \((C_{p}-C_{v})/C_{v}\) relative to the first term. In solids, however, the difference between the two specific heats is usually very small, and if it is neglected the equation of thermal conduction in solids can always be written
+\begin{equation*}\archiveformula{\partial T / \partial t = \chi \Delta T,}\tag{32.5}\label{eq:32.5}\end{equation*}
+% Source PDF p. 162
+where \(\chi\) is the thermometric conductivity, defined as the ratio of the thermal conductivity \(\kappa\) to some mean specific heat per unit volume C.

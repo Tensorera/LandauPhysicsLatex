@@ -1,0 +1,123 @@
+## 题面
+
+> [中文第 9 卷 · §45 · 第 1 题 · 原书 PDF 第 185 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch05-ex-s45-problems.tex) / [英文第 9 卷 · §45 · 第 1 题 · 原书 PDF 第 193 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch05-ex-s45-problems.tex)
+
+有一块厚度为 $d$ 的平面超导膜，其中 $d\ll\xi,\delta$，$\xi$ 为相干长度，$\delta$ 为零场穿透深度。求平行于膜面的磁场破坏超导性时的临界值。采用高斯单位制。（V. L. 金兹堡和 L. D. 朗道，1950 年。）
+
+提示：§47 的习题讨论超导小球的相应问题。
+
+## 解答
+
+### 解题思路
+
+由于薄膜很薄，磁场几乎均匀地穿过薄膜，序参量的振幅也近似均匀。取在膜中面为零的矢势，把金兹堡–朗道方程沿厚度平均，求出轨道动能何时抵消凝聚的二次项。
+
+### 膜厚平均与临界场
+
+取膜中面为 $xz$ 平面，外场 $\boldsymbol{\mathfrak H}=\mathfrak H\hat{\boldsymbol x}$。记 $e>0$ 为元电荷，$m$ 为电子质量。金兹堡–朗道方程为
+
+$$
+\frac{1}{4m}\left(-\mathrm i\hbar\nabla-\frac{2e}{c}\boldsymbol A\right)^2\psi
+-|a|\psi+b|\psi|^2\psi=0,
+$$
+
+其中 $a<0$、$b>0$。电荷符号取相反约定也给出同样的临界场。定义 $\psi_0^2=|a|/b$ 和 $\xi^2=\hbar^2/(4m|a|)$。零场凝聚能与伦敦电流分别给出
+
+$$
+\frac{H_{\mathrm c}^2}{8\pi}=\frac{|a|^2}{2b},
+\qquad
+\delta^2=\frac{mc^2}{8\pi e^2\psi_0^2},
+\qquad
+H_{\mathrm c}^2\delta^2=\frac{mc^2|a|}{2e^2},
+$$
+
+其中 $H_{\mathrm c}$ 是同温度下体材料的热力学临界场。
+
+由 $d\ll\delta$，可在领先阶取 $B_x\simeq\mathfrak H$ 和 $A_z(y)\simeq\mathfrak H y$。在无外加输运电流的对称状态中，这一规范允许取 $\psi=\psi(y)$ 为实函数。这样，平行膜面的轨道动能由 $A_z^2$ 给出，方程化为
+
+$$
+-\frac{\hbar^2}{4m}\psi''(y)
++\frac{e^2\mathfrak H^2y^2}{mc^2}\psi(y)
+-|a|\psi(y)+b\psi(y)^3=0.
+$$
+
+膜表面无垂直超流，且 $A_y=0$，故 $\psi'(\pm d/2)=0$。虽然 $d\ll\xi$ 使振幅接近常数，仍须先保留 $\psi''$ 再平均。其厚度积分恰由边界条件消去
+
+$$
+\frac1d\int_{-d/2}^{d/2}\psi''(y)\,\mathrm dy
+=\frac{\psi'(d/2)-\psi'(-d/2)}{d}=0.
+$$
+
+记领先阶均匀振幅为 $\bar\psi$，利用 $\overline{y^2}=d^2/12$，在超导分支上得到
+
+$$
+\frac{e^2\mathfrak H^2d^2}{12mc^2}-|a|+b|\bar\psi|^2\simeq 0.
+$$
+
+这里使用的是含矢势的协变梯度。在这一规范下删去 $A_z$ 就会丢掉决定临界场的轨道动能。代入体材料参数，得到
+
+$$
+\frac{|\bar\psi|^2}{\psi_0^2}
+\simeq 1-\frac{1}{24}
+\left(\frac{\mathfrak H d}{H_{\mathrm c}\delta}\right)^2.
+$$
+
+因此平行临界场为
+
+$$
+\boxed{H_{\mathrm c}^{f}\simeq\sqrt{24}\,H_{\mathrm c}\frac{\delta}{d}}.
+$$
+
+在所取薄膜极限下，屏蔽对四次项的相对修正为 $d^2/\delta^2$ 量级，领先阶四次系数仍为正。随着外场 $\mathfrak H$ 增至 $H_{\mathrm c}^{f}$，振幅连续降至零，故为二级相变。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. We take the median plane of the film as the $xz$ -plane, with the $x$ -axis in the direction of the field. In equation (45.13) for the field $B \equiv B_x(y)$ (which varies along the $y$ -axis normal to the film), we can take $\psi = \text{constant}$ . Then the first term in the expression (45.14) for the current is zero, and taking the curl of (45.13) gives $B'' = \theta^2 B / \delta^2$ , where $\theta = \psi / \psi_0$ , $\psi_0^2 = |a| / b$ . The solution of this equation, symmetrical in $y$ , is
+
+‡ See §47 for the corresponding problem of a small sphere.
+
+$$
+B (y) = \mathfrak {H} \frac {\cosh {(y \theta / \delta)}}{\cosh {(d \theta / 2 \delta)}} \approx \mathfrak {H} \left[ 1 + \frac {y ^ {2} - (\frac {1}{2} d) ^ {2}}{2 \delta^ {2}} - \theta^ {2} \right],
+$$
+
+where $\mathfrak{H}$ is the external field. This corresponds to the current distribution
+
+$$
+j = j _ {z} = - c B ^ {\prime} / 4 \pi \approx - c \theta^ {2} \mathfrak {S} y / 4 \pi \delta^ {2}.
+$$
+
+In equation (45.12), however, we cannot completely neglect the dependence of $\psi$ on $y$ : the small derivative $\partial^2\psi/\partial y^2$ is here multiplied by $\hbar^2/m|a| \sim \xi^2$ , and thus acquires the large (from the condition $d \ll \xi$ ) coefficient ( $\xi/d$ )². We can neglect the potential $A = A_4(y)$ in this equation, which here leads to terms of a higher order of smallness in $d/\xi$ . In order to avoid the need to consider the dependence of $\psi$ on $y$ , we average equation (45.12) over the film thickness; the derivatives with respect to $y$ then disappear, because of the boundary condition $\partial\psi/\partial y = 0$ at the surface of the film. Noting also that
+
+$$
+- \frac {\partial^ {2} \psi}{\partial z ^ {2}} \approx \left(\frac {m j}{| e | \hbar | \psi | ^ {2}}\right) ^ {2} \psi
+$$
+
+because of the $z$ -dependence of the phase of $\psi$ (and the relation between its gradient and the current), we find, after cancelling $\psi$ ,
+
+$$
+\frac {m \overline {{{j ^ {2}}}}}{4 e ^ {2} | \psi | ^ {4}} - | a | + b | \psi | ^ {2} = 0,
+$$
+
+where
+
+$$
+\overline {{{{j ^ {2}}}}} = \frac {1}{d} \int_ {- d / 2} ^ {d / 2} j ^ {2} d y = \frac {c ^ {2} d ^ {2} \theta^ {4} \xi^ {2}}{3 (8 \pi) ^ {2} \delta^ {4}}.
+$$
+
+Using also (45.9) and (45.16), we arrive at the equation
+
+$$
+\frac {1}{2 4} \int \left(\frac {\xi d}{H _ {e} \delta}\right) ^ {2} = 1 - \frac {| \psi | ^ {2}}{\psi_ {0} ^ {2}},
+$$
+
+which determines $\psi$ for a film in a magnetic field. The critical field $H_{e}^{f}$ for the film is that for which $\psi = 0$ . It is related to the critical field $H_{e}$ for a bulk superconductor by
+
+$$
+H _ {o} ^ {f} = \sqrt {(2 4)} H _ {o} \delta / d.
+$$
+
+In the conditions considered, the removal of superconductivity by the field takes place through a phase transition of the second kind: $\psi$ tends to zero continuously as $\delta$ increases. This is entirely reasonable, since for $d \ll \delta$ the field actually penetrates into the superconducting film and there is no cause for a transition of the first kind, which would consist in a sudden penetration of the field into the body.
+
+---

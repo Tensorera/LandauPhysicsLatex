@@ -1,0 +1,51 @@
+\setcounter{section}{31}\section{磁体的总自由能}\label{sec:32}
+
+% Source PDF p. 166
+在 \hyperref[sec:11]{\S~11} 中我们得到了电场内介电体的总自由能 \(\mathcal{F}\) 的表达式. 这个量的热力学性质之一, 是当产生电场的场源 (电荷) 不变时, 该量的变化决定了电场对物体所做的功. 在磁场内自由能 \(\widetilde{\mathcal{F}}\) 起着类似的作用, 因为在磁场的源 (电流) 给定时, 自由能的变化给出对物体所做的功.
+
+下面的推导过程和 \hyperref[sec:11]{\S~11} 中的推导完全类似. 我们定义 “总” 自由能 \(\widetilde{F}\) 为
+\begin{equation*}\archiveformula{\widetilde {\mathcal{F}} = \int \left(\widetilde {F} + \frac{\mathfrak{H}^{2}}{8 \pi}\right) \mathrm{d} V,}\tag{32.1}\label{eq:32.1}\end{equation*}
+式中 \(\mathfrak{H}\) 为磁化介质不存在时场源所产生的磁场. 括号中的“+”号(代替\eqref{eq:11.1}式的“-”号)与对于真空内的磁场 \(\widetilde{\mathcal{F}}\) 的值为
+\begin{equation*}\archiveformula{- \int \frac{\mathfrak{H}^{2}}{8 \pi} \mathrm{d} V}\end{equation*}
+
+(见 \eqref{eq:31.7}) 有关. \eqref{eq:32.1} 式的积分对整个空间进行, 包括带有产生磁场的电流的导体的体积在内\footnote{在 \hyperref[sec:11]{\S~11} 内, 我们曾假定 \eqref{eq:11.1} 的积分是对整个空间进行的, 其中不包括产生场的带电导体的体积. 在那里可以这样做是因为在带电导体内不存在电场, 但在有电流流过的导体内存在磁场, 因此计算总自由能时不能把它除去不考虑.}.
+
+我们来计算磁场发生无穷小变化时 \(\widetilde{\mathcal{F}}\) 的变化 (在给定温度下且不破坏介质的热力学平衡). 因为 \(\delta \widetilde{F} = -\frac{1}{4\pi} B \cdot \delta H\), 故我们有
+\begin{equation*}\archiveformula{\begin{array}{r l} & {\delta \widetilde {\mathcal{F}} = - \int(\boldsymbol{B} \cdot \delta \boldsymbol{H} - \mathfrak{H} \cdot \delta \mathfrak{H}) \mathrm{d} V / 4 \pi} \\ & {\qquad = - \int(\boldsymbol{H} - \mathfrak{H}). \delta \mathfrak{H} \mathrm{d} V / 4 \pi - \int \boldsymbol{B} \cdot (\delta \boldsymbol{H} - \delta \mathfrak{H}) \mathrm{d} V / 4 \pi - \int(\boldsymbol{B} - \boldsymbol{H}) \cdot \delta \mathfrak{H} \mathrm{d} V / 4 \pi .} \end{array}}\tag{32.2}\label{eq:32.2}\end{equation*}
+
+% Source PDF p. 167
+引进场 \(\mathfrak{H}\) 的矢势 \(\mathfrak{U}\), 在上式右端第一项内, 我们写出
+\begin{equation*}\archiveformula{\begin{array}{r l} & {\left(\boldsymbol{H} - \mathfrak{H}\right) \cdot \delta \mathfrak{H} = \left(\boldsymbol{H} - \mathfrak{H}\right) \cdot \mathrm{rot} \delta \mathfrak{U}} \\ & {\qquad = \mathrm{div} [ \delta \mathfrak{U} \times (\boldsymbol{H} - \mathfrak{H}) ] + \delta \mathfrak{U} \cdot \mathrm{rot} (\boldsymbol{H} - \mathfrak{H}).} \end{array}}\end{equation*}
+
+但是按照定义, 场 \(\pmb{H}\) 和 \(\mathfrak{H}\) 是由同一些电流 \(\pmb{j}\) 所产生的, 这些电流在导体体积内的分布与其所产生的场无关 (参见 \hyperref[sec:30]{\S~30}), 亦即与周围空间内是否存在磁体无关. 因此, \(\pmb{H}\) 和 \(\mathfrak{H}\) 满足同样的方程
+\begin{equation*}\archiveformula{\operatorname{rot} \boldsymbol{H} = \frac{4 \pi}{c} \boldsymbol{j}, \quad \operatorname{rot} \mathfrak{H} = \frac{4 \pi}{c} \boldsymbol{j},}\end{equation*}
+
+于是 \(\operatorname{rot}(\pmb{H} - \mathfrak{H}) = 0\). 把 \(\operatorname{div}[\delta \mathfrak{U} \times (\pmb{H} - \mathfrak{H})]\) 的积分变换为对无穷远表面的积分后结果为零.
+
+由类似方式可以证明，\eqref{eq:32.2}式右端第二项也等于零，因此
+\begin{equation*}\archiveformula{\delta \widetilde {\mathcal{F}} = - \frac{1}{4 \pi} \int(\boldsymbol{B} - \boldsymbol{H}) \cdot \delta \mathfrak{H} d V = - \int \boldsymbol{M} \cdot \delta \mathfrak{H} d V.}\tag{32.3}\label{eq:32.3}\end{equation*}
+
+因此, 我们得到了与电场情况下 \(\delta \mathcal{F}\) 表达式 \eqref{eq:11.3} 类似的 \(\delta \widetilde{\mathcal{F}}\) 的表达式. 特别是在均匀外磁场 \(\mathfrak{H}\) 内, 我们得到与 \eqref{eq:11.5} 式类似的 \(\mathrm{d} \widetilde{\mathcal{F}}\) 的表达式:
+\begin{equation*}\archiveformula{\mathrm{d} \widetilde {\mathcal{F}} = - \mathcal{S} \mathrm{d} T - \boldsymbol{\mathcal{M}} \cdot \mathrm{d} \boldsymbol{\mathfrak{H}},}\tag{32.4}\label{eq:32.4}\end{equation*}
+式中 M 为物体的总磁矩.
+
+在这里我们不再重复后续计算, 而是根据与 \hyperref[sec:11]{\S~11} 中公式的类比写出以下公式. 在 \(B = \mu H\) 的线性关系下, 我们有
+\begin{equation*}\archiveformula{\widetilde {\mathcal{F}} - \mathcal{F}_{0} (V, T) = - \int \frac{1}{2} \boldsymbol{\mathfrak{H}} \cdot \boldsymbol{M} \mathrm{d} V.}\tag{32.5}\label{eq:32.5}\end{equation*}
+
+特别是在均匀外场内，
+\begin{equation*}\archiveformula{\widetilde {\mathcal{F}} - \mathcal{F}_{0} (V, T) = - \frac{1}{2} \mathfrak{H} \cdot \mathcal{M}.}\tag{32.6}\label{eq:32.6}\end{equation*}
+
+在 B 和 H 为任意关系的普遍情况下, 我们可以利用下面公式计算 \(\widetilde{F}\):
+\begin{equation*}\archiveformula{\begin{array}{c} \widetilde {\mathcal{F}} = \int \left(\widetilde {F} + \frac{\boldsymbol{H} \cdot \boldsymbol{B}}{8 \pi} - \frac{1}{2} \boldsymbol{M} \cdot \boldsymbol{\mathfrak{H}}\right) \mathrm{d} V \\ = \int \left(F - \frac{\boldsymbol{H} \cdot \boldsymbol{B}}{8 \pi} - \frac{1}{2} \boldsymbol{M} \cdot \boldsymbol{\mathfrak{H}}\right) \mathrm{d} V, \end{array}}\tag{32.7}\label{eq:32.7}\end{equation*}
+与对于介电体的公式 \eqref{eq:11.12} 类似.
+
+% Source PDF p. 168
+\hyperref[sec:11]{\S~11} 内曾给出了介电体极化率很小情况的简化公式. 由于上面提到大多数物体的磁化率都很小, 因此类似情况对磁场来说显得特别重要. 这时我们有
+\begin{equation*}\archiveformula{\widetilde {\mathcal{F}} - \mathcal{F}_{0} = - \frac{\chi}{2} \int \mathfrak{H}^{2} \mathrm{d} V.}\tag{32.8}\label{eq:32.8}\end{equation*}
+
+对磁场而言, 也可得到与 \hyperref[sec:14]{\S~14} 类似的结果. 这指的是磁导率 \(\mu\) 发生无穷小变化时所引起的磁体热力学量的变化: 这时假定场源不变. 由上面所述已经清楚, 代替 \(\mathcal{F}\) (在 \hyperref[sec:14]{\S~14} 内) 的变化, 我们现在必须研究 \(\widetilde{\mathcal{F}}\) 的变化. 我们这里不去重复类似于 \eqref{eq:14.1} 式的推导过程, 它所导致的结果为
+\begin{equation*}\archiveformula{\delta \widetilde {\mathcal{F}} = - \int \delta \mu \frac{H^{2}}{8 \pi} \mathrm{d} V.}\tag{32.9}\label{eq:32.9}\end{equation*}
+
+在 \hyperref[sec:14]{\S~14} 内曾根据类似于 \eqref{eq:32.5} 式的 \eqref{eq:11.7} 式作出结论: 物质的电极化率为正. 但是在磁场情况下却不能作出这样的推论, 且磁化率可以为正, 也可以为负. 这一重大差别的原因在于磁场内运动电荷系统的哈密顿量不但 (如在电场情况一样) 包含场的线性项, 也包含场的平方项. 因此, 按照 \eqref{eq:14.2} 式利用微扰论求磁场内物体的自由能变化时, 不但二次近似项有贡献, 一次近似项也有贡献. 这时对变化的正负号不能给出任何一般性的结论; 在顺磁体内它取正值, 而在抗磁体内则取负值.
+
+在 \hyperref[sec:14]{\S~14} 内曾对物体在电场内的运动方向作出结论. 从 \eqref{eq:32.9} 式也可以得出类似结论. 但是由于 \(\mu\) 可以大于 1, 也可以小于 1, 因此物体在磁场内的运动方向不是普适的. 例如在准均匀场内, 顺磁体 ( \(\mu > 1\) ) 向磁场强度增加方向移动, 而抗磁体 ( \(\mu < 1\) ) 则向 \(H\) 减小方向移动.

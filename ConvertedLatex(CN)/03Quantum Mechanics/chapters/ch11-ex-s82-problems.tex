@@ -1,0 +1,27 @@
+\archiveproblems{习题}
+
+% Source PDF p. 309
+把双原子分子中的电子运动和核运动分离开来,试确定这种近似的准确程度.
+
+\noindent \textbf{解:} 分子总哈密顿量可写成 \(\hat{H} = \hat{T}_{r} + \hat{H}_{el}\) ，其中 \(\hat{T}_{r} = \hat{p}^{2} / 2M\) 是原子核相对运动的动能算符 ( \(\hat{p} = -i\hbar\partial/\partial r; r\) 是连结原子核的径矢；M 是折合质量). 哈密顿量 \(\hat{H}_{el}\) 中包括电子的动能算符、电子之间以及电子与原子核之间的库仑势能和原子核之间的库仑能\footnote{哈密顿量 \(\hat{H}\) 取的是分子质心为静止的坐标系 \((P_{\mathrm{n}} + P_{\mathrm{e}} = 0,\allowbreak P_{\mathrm{ll}}\) 是两个核的总动量， \(P_{\mathrm{e}}\) 是电子总动量). 其中没有包含质心动能 \(P_{\mathrm{n}}^{2} / 2(M_{1} + M_{2}) = P_{\mathrm{ll}} / 2(M_{1} + M_{2})\). 与电子动能相比，这一项确实很小，比例为 \(m / M\).}. 设薛定谔方程
+\begin{equation*}\archiveformula{\hat{H} \psi = (\hat{T}_{\mathrm{r}} + \hat{H}_{\mathrm{el}}) \psi = E \psi}\tag{1}\end{equation*}
+
+之解的形式为
+\begin{equation*}\archiveformula{\psi = \sum_{m}^{\prime} \chi_{m} (\boldsymbol{r}) \varphi_{m} (q, r)}\tag{2}\end{equation*}
+其中的函数组 \(\varphi_{m}(q,r)\) 是下列方程的正交归一化解：
+\begin{equation*}\archiveformula{\hat{H}_{\mathrm{el}} \varphi_{m} (q, r) = U_{m} (r) \varphi_{m} (q, r).}\tag{3}\end{equation*}
+
+\(q\) 代表电子坐标全体； \(U_{m}(r)\) 是哈密顿量 \(\hat{H}_{\mathrm{el}}\) 的本征值，它依赖于参量 \(r\).把(2)代入(1)，乘以 \(\varphi_n^* (q,r)\) 并对 \(q\) 积分，得
+\begin{equation*}\archiveformula{\left[ \frac{\hat{p}^{2}}{2 M} + V_{n n}^{\prime \prime} + U_{n} (r) - E \right] \chi_{n} (\boldsymbol{r}) = - \sum_{m}^{\prime} \left(\hat{V}_{n m}^{\prime} + V_{n m}^{\prime \prime}\right) \chi_{m} (\boldsymbol{r}),}\tag{4}\end{equation*}
+其中
+\begin{equation*}\archiveformula{\hat{V}_{n m}^{\prime} = \frac{1}{M} \boldsymbol{p}_{n m} \cdot \hat{\boldsymbol{p}}, \quad V_{n m}^{\prime \prime} = \frac{1}{2 M} (\boldsymbol{p}^{2})_{n m}.}\end{equation*}
+而 \(\pmb{p}_{nm} = \int \varphi_n^*\hat{\pmb{p}}\varphi_m\mathrm{d}q, (\pmb{p})_{nm}^2\) 是对电子波函数而言的矩阵元，对角元 \(\pmb{p}_{nn}\) 由于对称性而等于零.
+
+电子波函数 \(\varphi_{n}\) 只是在原子尺度内变化显著，它们对 \(\pmb{r}\) 的微商不会引进大的 \(M / m\) 参量（ \(m\) 为电子质量）。因而 \(V_{nn}^{\prime \prime}\) 与 \(U_{n}(r)\) 相比小 \(m / M\) 倍，可以略去。如果把(4)式右边看作一个小的微扰，则零级近似波函数 \(\chi_{n}(r)\) 为下式之解：
+\begin{equation*}\archiveformula{\left[ \frac{\hat{p}^{2}}{2 M} + U_{n} (r) \right] \chi_{n v} = E_{n v} \chi_{n v}.}\tag{5}\end{equation*}
+
+上式描述 \(U_{n}(r)\) 场中的核运动 \((v\) 是这种运动的量子数). 微扰论的适用条件是
+% Source PDF p. 310
+\begin{equation*}\archiveformula{\left| \langle n v^{\prime} \mid \hat{V}_{n m}^{\prime} + V_{n m}^{\prime \prime} \mid m v \rangle \right| <   <   \left| E_{n v^{\prime}} - E_{m v} \right|.}\end{equation*}
+
+不等式的右边是不同电子谱项的能量差, 此量对小的 \(m / M\) 参量而言为零级. 式左边含有核波函数的矩阵元. \(V_{nm}^{\prime \prime}\) 中含有 \(m / M\) 因子, 它确是很小. 在 \(\hat{V}_{nm}^{\prime}\) 的矩阵元中, 算符 \(\hat{p}\) 作用于 \(\chi_{mv}\) 函数, 使它乘上了一个核动量的数量级的量. 如果原子核作小振动, 其动量 \(\sim \sqrt{M\hbar\omega_e}\); 由于频率 \(\omega_e\) 和 \(\sqrt{M}\) 成反比, 矩阵元 \(\langle nv'|\hat{V}_{nm}'|mv\rangle\) 为 \((m / M)^{3/4}\) 数量级.

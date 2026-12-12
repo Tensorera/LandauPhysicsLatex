@@ -1,0 +1,104 @@
+## 题面
+
+> [中文第 3 卷 · §103 · 第 5 题 · 原书 PDF 第 394 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch13-ex-s103-problems.tex) / [英文第 3 卷 · §103 · 第 5 题 · 原书 PDF 第 434 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch13-ex-s103-problems.tex)
+
+同第 2 题，取 $J=3$。在角动量体轴投影基底中计算非对称刚性陀螺的哈密顿量矩阵元，并求其转动能级。设主轴 $\xi,\eta,\zeta$ 的转动惯量分别为 $I_A,I_B,I_C$，记 $a=1/I_A$、$b=1/I_B$、$c=1/I_C$。
+
+## 解答
+
+### 解题思路
+
+$J=3$ 的七个基矢可以同时按 $k$ 的奇偶性和 $k\leftrightarrow-k$ 的正负组合分块。偶 $k$ 的反对称组合单独给出一个能级，另外三组各含两个基矢，可借助主轴置换核对三对能级之间的关系。
+
+### 构造四个对称块
+
+固定 $M$，令 $s=a+b$、$d=a-b$。用第 2 题的 $D_k=\langle k|\hat H|k\rangle$ 和 $V_k=\langle k+2|\hat H|k\rangle$，代入 $J(J+1)=12$ 得
+
+$$
+\begin{aligned}
+D_0/\hbar^2&=3s,&
+D_1/\hbar^2&=\frac{11}{4}s+\frac12c,&
+D_2/\hbar^2&=2s+2c,&
+D_3/\hbar^2&=\frac34s+\frac92c,\\
+V_{-1}/\hbar^2&=\frac32d,&
+V_0/\hbar^2&=\frac{\sqrt{30}}4d,&
+V_1/\hbar^2&=\frac{\sqrt{15}}4d.
+\end{aligned}
+$$
+
+其余矩阵元由 $D_{-k}=D_k$、$V_{-k-2}=V_k$、厄米性和选择定则给出。组合态 $|k,\pm\rangle=(|k\rangle\pm|-k\rangle)/\sqrt2$ 在 $C_{2\xi}$ 下的符号为 $\pm(-1)^J$，在 $C_{2\zeta}$ 下为 $(-1)^k$。因 $J=3$，$|2,-\rangle$ 在两个操作下均为偶，属于 $A$ 型，直接给出
+
+$$
+E_A=D_2=2\hbar^2(a+b+c).
+$$
+
+$B_1$ 型的基底为 $|0,+\rangle,|2,+\rangle$。题附材料所引的式 (6) 是第 4 题在这组基底下写出的二阶行列式，矩阵元在这里取 $J=3$ 的值。由 $\langle 2,+|\hat H|0,+\rangle=\sqrt2\,V_0$ 得
+
+$$
+\frac{\hat H_{B_1}}{\hbar^2}
+=\begin{pmatrix}
+3s & \frac{\sqrt{15}}2d\\
+\frac{\sqrt{15}}2d & 2s+2c
+\end{pmatrix}.
+$$
+
+两组奇 $k$ 基底为 $|1,+\rangle,|3,+\rangle$ 和 $|1,-\rangle,|3,-\rangle$，分别属于 $B_2$ 和 $B_3$ 型。对角元是 $D_1\pm V_{-1}$ 和 $D_3$，同号组合之间的耦合为 $V_1$，所以
+
+$$
+\frac{\hat H_{B_2,B_3}}{\hbar^2}
+=\begin{pmatrix}
+\frac{11}{4}s+\frac12c\ \pm\frac32d & \frac{\sqrt{15}}4d\\
+\frac{\sqrt{15}}4d & \frac34s+\frac92c
+\end{pmatrix},
+$$
+
+其中上号对应 $B_2$，下号对应 $B_3$。
+
+### 求出七个能量本征值
+
+$B_1$ 块的平均对角元为 $\frac52s+c$，半差为 $\frac12s-c$。能级偏离平均值的平方除以 $\hbar^4$，等于半差的平方加上非对角元的平方，即
+
+$$
+\left(\frac{s}{2}-c\right)^2+\frac{15}{4}d^2
+=4(a-b)^2+c^2+ab-ac-bc.
+$$
+
+$B_1$ 在绕 $\zeta$ 轴转过 $\pi$ 时为偶，$B_2$ 和 $B_3$ 的对应轴分别为 $\eta$ 和 $\xi$。交换主轴时，哈密顿量中的惯量参数也随轴一起交换，所以分别用 $b$ 和 $a$ 代替 $B_1$ 公式中单独出现的 $c$，得到另外两块的根。三对能级为
+
+$$
+\begin{aligned}
+E_{B_1,\pm}
+&=\hbar^2\left[
+\tfrac52(a+b)+c\pm\sqrt{4(a-b)^2+c^2+ab-ac-bc}\right],\\
+E_{B_2,\pm}
+&=\hbar^2\left[
+\tfrac52(a+c)+b\pm\sqrt{4(a-c)^2+b^2+ac-ab-bc}\right],\\
+E_{B_3,\pm}
+&=\hbar^2\left[
+\tfrac52(b+c)+a\pm\sqrt{4(b-c)^2+a^2+bc-ab-ac}\right].
+\end{aligned}
+$$
+
+对于任一二阶块，若其除以 $\hbar^2$ 后的左上元为 $u$、非对角元为 $v$，则能量为 $E$ 的本征态系数向量正比于 $(v,E/\hbar^2-u)$。连同 $A$ 型单态，固定 $M$ 时共有七个本征态。取 $a=b=c$，所有能量都趋于 $6\hbar^2a$，等于 $\hbar^2aJ(J+1)/2$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The secular equation, of the seventh degree, falls into one linear equation and three quadratic. The linear equation gives
+
+$$
+E _ {1} = \langle 2 - | H | 2 - \rangle = 2 h ^ {2} (a + b + c),\tag{8}
+$$
+
+a level of the type A. One of the quadratic equations is equation (6) of Problem 3, with a different value of J. Its roots are
+
+$$
+E _ {2, 3} = \frac {5 h ^ {2}}{2} (a + b) + h ^ {2} c \pm h ^ {2} [ 4 (a - b) ^ {2} + c ^ {2} + a b - a c - b c ] ^ {1 / 2}.\tag{9}
+$$
+
+levels of the type $B_{1}$ . The remaining levels are obtained from these by permuting a, b and c.
+
+[Source: Quantum Mechanics, §103, Problem 5, English PDF p. 434.]
+
+---

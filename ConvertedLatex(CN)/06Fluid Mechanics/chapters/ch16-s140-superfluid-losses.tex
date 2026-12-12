@@ -1,0 +1,38 @@
+\setcounter{section}{139}\section{超流体中的耗散过程}\label{sec:140}
+
+% Source PDF p. 600
+为了考虑耗散过程, 应当在超流体动力学方程中引入一些附加项, 它们是速度和温度对空间坐标的导数的线性函数 (就像在普通的流体动力学中那样). 从熵增原理和关于动理系数对称性的昂萨格原理所要求的条件出发, 即可唯一地确定这些附加项的形式 (И.М.哈拉特尼科夫, 1952).
+
+与前面一样, \(\rho\) 和 \(j\) 是单位体积流体的质量和动量. 连续性方程的形式 \eqref{eq:139.3} 保持不变, 而在方程 \eqref{eq:139.4}, \eqref{eq:139.6}, \eqref{eq:139.7} 中应当引入附加项, 我们把这些附加项写在方程的右边:
+\begin{equation*}\archiveformula{\frac{\partial j_{i}}{\partial t} + \frac{\partial \Pi_{i k}}{\partial x_{k}} = - \frac{\partial \Pi_{i k}^{\prime}}{\partial x_{k}},}\tag{140.1}\label{eq:140.1}\end{equation*}
+\begin{equation*}\archiveformula{\frac{\partial \boldsymbol{v}_{\mathrm{s}}}{\partial t} + \nabla \left(\frac{v_{\mathrm{s}}^{2}}{2} + \mu\right) = - \nabla \varphi^{\prime},}\tag{140.2}\label{eq:140.2}\end{equation*}
+\begin{equation*}\archiveformula{\frac{\partial E}{\partial t} + \operatorname{div} Q = - \operatorname{div} Q^{\prime}.}\tag{140.3}\label{eq:140.3}\end{equation*}
+
+熵方程现在不具有守恒方程 \eqref{eq:139.5} 的形式, 并且在确定量 \(\Pi'\), \(\varphi'\), \(Q'\) 的形式时应当保证熵是增加的. 为此, 我们利用 \eqref{eq:139.9} 表示导数 \(\partial E_0 / \partial t\) 并把它代入能量守恒方程 \eqref{eq:140.3}, 然后借助于 \eqref{eq:139.3}, \eqref{eq:140.1}, \eqref{eq:140.2} 消去 \(\rho\), \(j\), \(v_s\) 的导数. 我们这时认为, \(Q\) 和 \(\Pi\) 已经由已知的表达式 \eqref{eq:139.11}, \eqref{eq:139.12} 给出. 于是, 除了与熵和耗散量 \(\Pi'\), \(Q'\), \(\varphi'\) 有关的那些项, 其余各项均已消去. 结果得到方程
+\begin{equation*}\archiveformula{\begin{array}{r l} T \left[ \frac{\partial(\rho s)}{\partial t} + \operatorname{div} (\rho s \boldsymbol{v}_{\mathrm{n}}) \right] & = - \operatorname{div} (\boldsymbol{Q}^{\prime} + \rho_{\mathrm{s}} \boldsymbol{w} \varphi^{\prime} - \boldsymbol{\Pi}^{\prime} \cdot \boldsymbol{v}_{\mathrm{n}}) \\ & + \varphi^{\prime} \operatorname{div} (\rho_{\mathrm{s}} \boldsymbol{w}) - \Pi_{i k}^{\prime} \frac{\partial v_{\mathrm{ni}}}{\partial x_{k}} \end{array}}\tag{140.4}\label{eq:140.4}\end{equation*}
+
+(这里再次引入 \(w = v_{n} - v_{s}\) ).
+
+\archivenote{① 关于混合流体动力学方程的完整推导，见专著：Халатников И. М. Теория сверхтекучести. Москва: Наука, 1971. 第十三章. 这些方程在非常低的温度下不再适用，这时与杂质原子有关的元激发出现量子简并.}
+
+% Source PDF p. 601
+量 \(\pmb{\Pi}^{\prime},\pmb{Q}^{\prime},\varphi^{\prime}\) 对梯度的线性函数表达式具有以下形式，即可保证熵是增加的\footnote{这里还考虑了一个条件: 流体的正常部分的整体转动 \((\pmb{v}_{\mathbf{n}} = \pmb{\Omega} \times \pmb{r})\) 不应导致耗散 (见 \hyperref[sec:15]{\S~15}).}：
+\begin{equation*}\archiveformula{\varPi_{i k}^{\prime} = - \eta \left(\frac{\partial v_{\mathrm{ni}}}{\partial x_{k}} + \frac{\partial v_{\mathrm{nk}}}{\partial x_{i}} - \frac{2}{3} \delta_{i k} \operatorname{div} \boldsymbol{v}_{\mathrm{n}}\right) - \delta_{i k} \zeta_{1} \operatorname{div} (\rho_{\mathrm{s}} \boldsymbol{w}) - \delta_{i k} \zeta_{2} \operatorname{div} \boldsymbol{v}_{\mathrm{n}},}\tag{140.5}\label{eq:140.5}\end{equation*}
+\begin{equation*}\archiveformula{\varphi^{\prime} = \zeta_{3} \operatorname{div} (\rho_{\mathrm{s}} \pmb {w}) + \zeta_{4} \operatorname{div} \pmb {v}_{\mathrm{n}},}\tag{140.6}\label{eq:140.6}\end{equation*}
+\begin{equation*}\archiveformula{\boldsymbol{Q}^{\prime} = - \varphi^{\prime} \rho_{\mathrm{s}} \boldsymbol{w} + \boldsymbol{\Pi}^{\prime} \cdot \boldsymbol{v}_{\mathrm{n}} - \varkappa \nabla T}\tag{140.7}\label{eq:140.7}\end{equation*}
+
+(在 \(\Pi_{ik}^{\prime}\) 中分离出了 \(\pmb{v}_{\mathbf{n}}\) 的导数的某种组合, 使它的迹为零, 这类似于普通流体动力学中的做法). 根据昂萨格原理, 这时应有
+\begin{equation*}\archiveformula{\zeta_{1} = \zeta_{4},}\tag{140.8}\label{eq:140.8}\end{equation*}
+所以一共还有五个独立的动理系数\footnote{我们不再完整地进行相应讨论 (例如, 这完全类似于 \hyperref[sec:59]{\S~59} 中的内容). 只是要注意, \(\zeta_{1}\) 是 \(\Pi'\) 中 \(\operatorname{div}(\rho_{s}w)\) 的系数, 而 \(\Pi'\) 中的这一项乘以 \(\operatorname{div}v_{n}\) 后就出现在方程 \eqref{eq:140.4} 的右边. 相反, \(\zeta_{4}\) 是 \(\varphi'\) 中 \(\operatorname{div}v_{n}\) 的系数, 这一项乘以 \(\operatorname{div}(\rho_{s}w)\) 后也出现在 \eqref{eq:140.4} 的右边.}.
+
+最后, 把表达式 \eqref{eq:140.5}—\eqref{eq:140.7} 代入方程 \eqref{eq:140.4}, 经过简单变换就把它化为以下形式:
+\begin{equation*}\archiveformula{T \left[ \frac{\partial(\rho s)}{\partial t} + \mathrm{div} \left(\rho s \pmb {v}_{\mathrm{n}} - \frac{\pmb {\mathscr{x}}}{T} \nabla T\right) \right] = R,}\tag{140.9}\label{eq:140.9}\end{equation*}
+其中
+\begin{equation*}\archiveformula{\begin{array}{r l} & {R = \frac{\eta}{2} \left(\frac{\partial v_{\mathrm{ni}}}{\partial x_{k}} + \frac{\partial v_{\mathrm{nk}}}{\partial x_{i}} - \frac{2}{3} \delta_{i k} \operatorname{div} \pmb {v}_{\mathrm{n}}\right)^{2} + 2 \zeta_{1} \operatorname{div} \pmb {v}_{\mathrm{n}} \operatorname{div} (\rho_{\mathrm{s}} \pmb {w})} \\ & {\qquad + \zeta_{2} (\operatorname{div} \pmb {v}_{\mathrm{n}})^{2} + \zeta_{3} [ \operatorname{div} (\rho_{\mathrm{s}} \pmb {w}) ]^{2} + \frac{\varkappa}{T} (\nabla T)^{2}.} \end{array}}\tag{140.10}\label{eq:140.10}\end{equation*}
+
+这个方程类似于普通流体动力学中的一般传热方程 \eqref{eq:49.5}\footnote{在 \hyperref[sec:49]{\S~49} 最后关于如何定义弱非平衡热力学状态的熵的全部讨论在这里仍然适用.}. 因为方程的右边确定流体的熵增加率，所以它应当是严格大于零的量．由此可知，所有系数 \(\eta,\allowbreak \zeta_{1},\allowbreak \zeta_{2},\allowbreak \zeta_{3},\allowbreak \varkappa\) 均为正，并且 \(\zeta_{1}^{2} \leqslant \zeta_{2} \zeta_{3}\) ．系数 \(\eta\) 是与正常流动有关的“第一黏度”，类似于普通流体的黏度，而系数 \(\varkappa\) 在形式上类似于普通流体的热导率．现在有三个“第二黏度” \((\zeta_{1}, \zeta_{2}, \zeta_{3})\) ，而在普通的流体动力学中只有一个．
+
+不过, 关于上述结果, 还必须作出以下说明. 在流体中耗散掉的能量相对于参考系的伽利略变换自然是不变量, 速度的导数当然也满足这个要求, 但在超流体中, 速度差 \(w = v_{\mathrm{n}} - v_{\mathrm{s}}\) 也满足伽利略不变性. 所以, 超流体中的耗散流也可以不仅与热力学量的梯度和速度的梯度有关, 而且与 \(w\) 本身有关.
+
+% Source PDF p. 602
+在 \hyperref[sec:139]{\S~139} 中已经指出, 实际上应当把该速度差看做小量, 所以表达式 \eqref{eq:140.5}, \eqref{eq:140.6} 并没有包含原则上可能出现的全部的项, 而只包含了其中最大的一些项①.

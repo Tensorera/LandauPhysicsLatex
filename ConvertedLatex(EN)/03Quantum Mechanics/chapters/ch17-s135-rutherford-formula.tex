@@ -1,0 +1,69 @@
+\setcounter{section}{134}\section{Rutherford’s formula}\label{sec:135}
+
+% Source PDF p. 578
+Scattering in a Coulomb field is of interest from the point of view of physical applications. It is also of interest in that, for this case, the quantum-mechanical collision problem can be solved exactly.
+
+When there is a direction (in this case, the direction of incidence of the particle) which can be distinguished from the remainder, Schrödinger's equation in the Coulomb field is conveniently solved in parabolic coordinates \(\xi\), \(\eta\), \(\phi\) (\hyperref[sec:37]{\S~37}). The problem of the scattering of a particle in a central field is axially symmetric. Hence the wave function \(\psi\) is independent of the angle \(\phi\). We write the particular solution of Schrödinger's equation \eqref{eq:37.6} in the form
+\begin{equation*}\archiveformula{\psi = f_{1} (\xi) f_{2} (\eta);}\tag{135.1}\label{eq:135.1}\end{equation*}
+% Source PDF p. 579
+this is \eqref{eq:37.7} with m = 0. Accordingly, after separating the variables, we obtain\footnote{In this section we use Coulomb units (see \hyperref[sec:36]{\S~36}).} equations \eqref{eq:37.8} with m = 0:
+\begin{equation*}\archiveformula{\left. \begin{array}{l} \frac{\mathrm{d}}{\mathrm{d} \xi} \bigg(\xi \frac{\mathrm{d} f_{1}}{\mathrm{d} \xi} \bigg) + (\frac{1}{2} k^{2} \xi - \beta_{1}) f_{1} = 0, \\ \frac{\mathrm{d}}{\mathrm{d} \eta} \bigg(\eta \frac{\mathrm{d} f_{2}}{\mathrm{d} \eta} \bigg) + (\frac{1}{2} k^{2} \eta - \beta_{2}) f_{2} = 0, \quad \beta_{1} + \beta_{2} = 1. \end{array} \right\}}\tag{135.2}\label{eq:135.2}\end{equation*}
+
+The energy of the particle scattered is, of course, positive; we have put \(E = \frac{1}{2}k^{2}\). The signs in equations \eqref{eq:135.2} are for the case of a repulsive field; exactly the same final result is obtained for the scattering cross-section in an attractive field.
+
+We have to find that solution of Schrödinger's equation which, for negative z and large r, has the form of a plane wave:
+\begin{equation*}\archiveformula{\psi \sim e^{i k z} \quad \text{ for } - \infty <   z <   0, \quad r \rightarrow \infty ,}\end{equation*}
+corresponding to a particle incident in the positive direction of the z-axis. We shall see from what follows that the condition imposed can be satisfied by a single particular integral \eqref{eq:135.1}; a sum of integrals with various values of \(\beta_{1}, \beta_{2}\) is not needed.
+
+In parabolic coordinates, this condition takes the form
+\begin{equation*}\archiveformula{\psi \sim e^{i k (\xi - \eta) / 2} \quad \text{ for } \eta \to \infty \text{ and   all } \xi .}\end{equation*}
+
+This can be satisfied only if
+\begin{equation*}\archiveformula{f_{1} (\xi) = e^{4 k \xi / 2}}\tag{135.3}\label{eq:135.3}\end{equation*}
+and \(f_{2}(\eta)\) is subject to the condition
+\begin{equation*}\archiveformula{f_{2} (\eta) \sim e^{- i k \eta / 2} \quad \text{ for } \eta \to \infty .}\tag{135.4}\label{eq:135.4}\end{equation*}
+
+Substituting \eqref{eq:135.3} in the first of equations \eqref{eq:135.2}, we see that this function does in fact satisfy the equation, provided that the constant \(\beta_{1} = \frac{1}{2} ik\). The second equation \eqref{eq:135.2}, with \(\beta_{2} = 1 - \beta_{1}\), then takes the form
+\begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} \eta} \bigg(\eta \frac{\mathrm{d} f_{2}}{\mathrm{d} \eta} \bigg) + (\frac{1}{4} k^{2} \eta - 1 + \frac{1}{2} i k) f_{2} = 0.}\end{equation*}
+
+Let us seek its solution in the form
+\begin{equation*}\archiveformula{f_{2} (\eta) = e^{- i k \eta / 2} w (\eta),}\tag{135.5}\label{eq:135.5}\end{equation*}
+where the function \(w(\eta)\) tends to a constant as \(\eta \to \infty\). For \(w(\eta)\) we have the equation
+\begin{equation*}\archiveformula{\eta w^{\prime \prime} + (1 - i k \eta) w^{\prime} - w = 0,}\tag{135.6}\label{eq:135.6}\end{equation*}
+% Source PDF p. 580
+which, by introducing the new variable \(\eta_{1} = ik\eta\), can be reduced to the equation for a confluent hypergeometric function with parameters \(\alpha = -i / k\), \(\gamma = 1\). We have to choose that solution of equation \eqref{eq:135.6} which, on being multiplied by \(f_{1}(\xi)\), contains only an outgoing (i.e. scattered) and not an ingoing spherical wave. This solution is the function
+\begin{equation*}\archiveformula{w = \text{ constant } \times F (- i / k, 1, i k \eta).}\end{equation*}
+
+Thus, on assembling the expressions obtained, we find the following exact solution of Schrödinger's equation, describing the scattering:
+\begin{equation*}\archiveformula{\psi = e^{- \pi / 2 k} \Gamma (1 + i / k) e^{i k (\xi - \eta) / 2} F (- i / k, 1, i k \eta).}\tag{135.7}\label{eq:135.7}\end{equation*}
+
+We have chosen the normalization constant in \(\psi\) such that the incident plane wave has unit amplitude (see below).
+
+In order to separate the incident and scattered waves in this function, we must consider its form at large distances from the scattering centre. Using the first two terms of the asymptotic expansion (formula (d.14)) for the confluent hypergeometric function, we have for large \(\eta\)
+\begin{equation*}\archiveformula{\begin{array}{r l} & F (- i / k, 1, i k \eta) \approx \frac{(- i k \eta)^{i / k}}{\Gamma (1 + i / k)} \bigg(1 + \frac{1}{i k^{3} \eta} \bigg) + \frac{(i k \eta)^{- i / k}}{\Gamma (- i / k)} \frac{e^{i k \eta}}{i k \eta} \\ & \qquad = \frac{e^{\pi / 2 k}}{\Gamma (1 + i / k)} \bigg(1 + \frac{1}{i k^{3} \eta} \bigg) e^{i (k) \log (k \eta)} - \frac{(i / k) e^{\pi / 2 k}}{\Gamma (1 - i / k)} \frac{e^{i k \eta}}{i k \eta} e^{- i (k) \log (k \eta)}. \end{array}}\end{equation*}
+
+Substituting this in \eqref{eq:135.7} and changing to spherical polar coordinates \((\xi-\eta=2z,\eta=r-z=r(1-\cos\theta))\), we have the following final asymptotic expression for the wave function:
+\begin{equation*}\archiveformula{\psi = \left[ 1 + \frac{1}{i k^{3} r (1 - \cos \theta)} \right] e^{i k z + (t / k) \log (k r - k r \cos \theta)} + \frac{f (\theta)}{r} e^{i k r - (t / k) \log (2 k r)},}\tag{135.8}\label{eq:135.8}\end{equation*}
+where
+\begin{equation*}\archiveformula{f (\theta) = - \frac{1}{2 k^{2} \sin^{2} \frac{1}{2} \theta} e^{- (2 i / k) \log \sin \theta / 2} \frac{\Gamma (1 + i / k)}{\Gamma (1 - i / k)}.}\tag{135.9}\label{eq:135.9}\end{equation*}
+
+The first term in \eqref{eq:135.8} represents the incident wave. We see that, in consequence of the slow decrease of the Coulomb field, the plane wave is distorted even at large distances from the centre, as is shown by the presence of the logarithmic term in the phase and of the 1,r term in the amplitude.† The distorting logarithmic term in the phase is found also in the scattered
+
+\archivenote{The origin of this distortion may be elucidated classically. If we consider a family of classical Coulomb hyperbolic paths with the same direction of incidence (parallel to the \(z\) -axis), the equation of the surface normal to them at large distances from the scattering centre \((z \to -\infty)\) is easily shown to tend to \(z + k^{-2} \log h(r - z) = \text{constant}\), not \(z = \text{constant}\). This is the surface of constant phase of the incident wave in \eqref{eq:135.8}.}
+
+% Source PDF p. 581
+spherical wave given by the second term in \eqref{eq:135.8}. These differences from the usual asymptotic form of the wave function \eqref{eq:123.3} are unimportant, however, since they give a correction to the current density which tends to zero as \(r \rightarrow \infty\).
+
+Thus we obtain for the scattering cross-section \(d\sigma = |f(\theta)|^{2}\) do the formula
+\begin{equation*}\archiveformula{\mathrm{d} \sigma = \mathrm{do} / 4 k^{4} \sin^{4} \frac{1}{2} \theta ,}\end{equation*}
+or, in ordinary units,
+\begin{equation*}\archiveformula{\mathrm{d} \sigma = (\alpha / 2 m v^{2})^{2} \mathrm{do} / \sin^{4} \frac{1}{2} \theta ,}\tag{135.10}\label{eq:135.10}\end{equation*}
+where the velocity v of the particle = kħ/m. This is the familiar Rutherford's formula given by classical mechanics. Thus, for scattering in a Coulomb field, quantum and classical mechanics give the same result (N. Mott, and W. Gordon, 1928). Born's formula \eqref{eq:126.12} naturally leads to the same expression \eqref{eq:135.10} also.
+
+We shall give for reference the expression for the scattering amplitude \eqref{eq:135.9}, written as a sum of spherical harmonics. This is obtained by substituting in \eqref{eq:124.5} the phases from \eqref{eq:36.28}, i.e.\footnote{The value of \(\delta_{l,\text{Coul}}\) in this formula differs from the true (divergent) Coulomb phase by a quantity which is the same for all \(l\).}
+\begin{equation*}\archiveformula{\exp (2 i \delta_{l, \text{   Coul }}) = \Gamma (l + 1 + i / k) / \Gamma (l + 1 - i / k).}\tag{135.11}\label{eq:135.11}\end{equation*}
+
+Thus we find
+\begin{equation*}\archiveformula{f (\theta) = \frac{1}{2 i k} \sum_{l} (2 l + 1) \frac{\Gamma (l + 1 + i / k)}{\Gamma (l + 1 - i / k)} P_{l} (\cos \theta).}\tag{135.12}\label{eq:135.12}\end{equation*}
+
+The signs in the scattering amplitude \eqref{eq:135.9} correspond to a repulsive field. In an attractive Coulomb field, formula \eqref{eq:135.9} is replaced by the complex conjugate expression. \(f(\theta)\) then becomes infinite at the poles of the function \(\Gamma(1 - i/k)\), i.e. at points where the argument of the gamma function is a negative integer or zero (when im \(k > 0\) and the function \(r/\delta\) decreases at infinity). The corresponding energy values are \(\frac{1}{2} k^2 = -1/2n^2\) ( \(n = 1,\allowbreak 2,\allowbreak 3,\allowbreak \ldots\) ), and coincide with the discrete energy levels in the Coulomb field (cf. \hyperref[sec:128]{\S~128}).

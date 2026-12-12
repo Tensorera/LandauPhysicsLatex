@@ -1,0 +1,57 @@
+## 题面
+
+> [中文第 5 卷 · §82 · 第 2 题 · 原书 PDF 第 241 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch08-ex-s82-problems.tex) / [英文第 5 卷 · §82 · 第 2 题 · 原书 PDF 第 275 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch08-ex-s82-problems.tex)
+
+求蒸气始终与液体处于平衡时，蒸气体积随温度的变化，即沿液体与饱和蒸气的平衡曲线求蒸气的体积变化率。沿用上一题的理想蒸气近似，体积按每个蒸气粒子计。
+
+## 解答
+
+### 解题思路
+
+把理想蒸气的体积写成 $T/P_{\mathrm s}(T)$。升温会直接增大体积，同时也会提高饱和压强并压缩蒸气，用克拉珀龙方程即可比较这两项。
+
+### 饱和蒸气体积的温度导数
+
+取 $k_{\mathrm B}=1$。设 $v_{\mathrm g}$、$v_{\mathrm l}$ 分别为蒸气和液体的每粒子体积，$q>0$ 为每粒子的汽化潜热。沿饱和曲线对 $v_{\mathrm g}=T/P_{\mathrm s}$ 求导，并代入克拉珀龙方程，得到
+
+$$
+\begin{aligned}
+\frac{\mathrm dv_{\mathrm g}}{\mathrm dT}
+&=\frac{1}{P_{\mathrm s}}
+-\frac{T}{P_{\mathrm s}^{2}}\frac{\mathrm dP_{\mathrm s}}{\mathrm dT}\\
+&=\frac{1}{P_{\mathrm s}}
+\left(1-\frac{q}{T}\frac{v_{\mathrm g}}{v_{\mathrm g}-v_{\mathrm l}}\right),
+\qquad
+\frac{\mathrm dP_{\mathrm s}}{\mathrm dT}
+=\frac{q}{T(v_{\mathrm g}-v_{\mathrm l})}.
+\end{aligned}
+$$
+
+若 $v_{\mathrm l}\ll v_{\mathrm g}$，则
+
+$$
+\boxed{\frac{\mathrm dv_{\mathrm g}}{\mathrm dT}
+\simeq \frac{1}{P_{\mathrm s}}\left(1-\frac{q}{T}\right)}.
+$$
+
+在 $q/T>1$ 的低温范围内，饱和压强升高造成的压缩超过升温本身造成的膨胀，因而蒸气的每粒子体积随温度升高而减小。若考虑容器内蒸气相的总体积 $V_{\mathrm g}=N_{\mathrm g}v_{\mathrm g}$，还需知道蒸气粒子数 $N_{\mathrm g}$ 随温度的变化。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. We have to determine the derivative dv/dT along the equilibrium curve:
+
+$$
+\frac {\mathrm{d} v}{\mathrm{d} T} = \left(\frac {\partial v}{\partial T}\right) _ {P} + \left(\frac {\partial v}{\partial P}\right) _ {T} \frac {\mathrm{d} P}{\mathrm{d} T}.
+$$
+
+Substituting from (82.3), and v = T/P, we find
+
+$$
+\frac {\mathrm{d} v}{\mathrm{d} T} = \frac {1}{P} \left(1 - \frac {q}{T}\right).
+$$
+
+At low temperatures $dv/dT < 0$ , i.e. the vapour volume decreases with increasing temperature in the process considered.
+
+---

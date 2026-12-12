@@ -1,0 +1,57 @@
+\setcounter{section}{20}\section{热力学不等式}\label{sec:21}
+
+% Source PDF p. 68
+从熵的极大值条件得到热平衡条件以后,直到目前,我们只考虑了熵的一阶导数.因为要求熵对能量和体积的导数为零,作为平衡条件我们得到了(\hyperref[sec:9]{\S~9},\hyperref[sec:12]{\S~12})物体所有各部分的温度和压强应该相等的条件.然而,一阶导数等于零仅仅是极值的必要条件,并不保证熵就一定取极大值.众所周知,阐明极大值的充分条件,就需要研究函数的二阶导数.
+
+然而, 不直接从闭合系统的熵为极大值的条件出发, 而是从与它等效的另一个条件出发, 研究这个问题更为方便\footnote{至于熵对宏观运动动量的依赖关系,则无论关于一阶导数的条件,或者关于二阶导数的条件,我们都已经研究过了(\hyperref[sec:10]{\S~10}),其结果是求出了物体内部不存在宏观运动的要求以及温度必须大于零的要求.}. 从所考虑的物体中分出某个微小的 (然而是宏观的) 部分. 相对于这一小部分, 物体的其余部分可以看成是外部的介质. 这时, 正如我们在上一节所见到的, 能够断言, 在平衡时,
+\begin{equation*}\archiveformula{E - T_{0} S + P_{0} V}\end{equation*}
+
+这个量有个极小值，式中 E, S, V 是物体的该小部分的能量、熵和体积；而 \(T_{0}, P_{0}\) 是介质的温度和压强，即物体的其余部分的温度和压强。显然， \(T_{0}\) 和 \(P_{0}\) 同时也是我们正研究的这一部分在平衡状态下的温度和压强。
+
+因此,对平衡状态有任何微小的偏离时, \(E-T_{0}S+P_{0}V\) 这个量的改变应该是正的,即
+\begin{equation*}\archiveformula{\delta E - T_{0} \delta S + P_{0} \delta V > 0.}\tag{21.1}\label{eq:21.1}\end{equation*}
+
+换句话说,为使物体的这一小部分从平衡状态变到任何邻近态所必须耗费的最小功应该是正的.
+
+热力学量与其平衡值的偏差前的系数,以后都指的是平衡值,与此相应,把零角标也略去.
+
+把 \(\delta E\) 展开为级数(把 E 看成是 S 和 V 的函数), 精确到二次项, 我们得到
+\begin{equation*}\archiveformula{\delta E = \frac{\partial E}{\partial S} \delta S + \frac{\partial E}{\partial V} \delta V + \frac{1}{2} \left(\frac{\partial^{2} E}{\partial S^{2}} \delta S^{2} + 2 \frac{\partial^{2} E}{\partial S \partial V} \delta S \delta V + \frac{\partial^{2} E}{\partial V^{2}} \delta V^{2}\right).}\end{equation*}
+
+% Source PDF p. 69
+但是 \(\frac{\partial E}{\partial S} = T,\allowbreak \frac{\partial E}{\partial V} = -P\) ，因此这里的一次项等于 \(T\delta S - P\delta V\) ，而且在把 \(\delta E\) 代入 \eqref{eq:21.1} 式时，一次项就消去了。这样，我们得到条件
+\begin{equation*}\archiveformula{\frac{\partial^{2} E}{\partial S^{2}} \delta S^{2} + 2 \frac{\partial^{2} E}{\partial S \partial V} \delta S \delta V + \frac{\partial^{2} E}{\partial V^{2}} \delta V^{2} > 0.}\tag{21.2}\label{eq:21.2}\end{equation*}
+
+众所周知,为使这个不等式对于任意的 \(\delta S\) 和 \(\delta V\) 都成立,必须满足下列两个条件\footnote{在\eqref{eq:21.4}中取等号的特殊情况,将在以后的\hyperref[sec:152]{\S~152}中考虑.}:
+\begin{equation*}\archiveformula{\frac{\partial^{2} E}{\partial S^{2}} > 0,}\tag{21.3}\label{eq:21.3}\end{equation*}
+\begin{equation*}\archiveformula{\frac{\partial^{2} E}{\partial S^{2}} \frac{\partial^{2} E}{\partial V^{2}} - \left(\frac{\partial^{2} E}{\partial S \partial V}\right)^{2} > 0.}\tag{21.4}\label{eq:21.4}\end{equation*}
+
+因为
+\begin{equation*}\archiveformula{\frac{\partial^{2} E}{\partial S^{2}} = \left(\frac{\partial T}{\partial S}\right)_{v} = \frac{T}{C_{v}},}\end{equation*}
+所以条件\eqref{eq:21.3}取 \(\frac{T}{C_{v}}>0\) 的形式,或
+\begin{equation*}\archiveformula{C_{v} > 0,}\tag{21.5}\label{eq:21.5}\end{equation*}
+即定容热容总是正的.
+
+条件\eqref{eq:21.4}可以写成雅可比行列式形式
+\begin{equation*}\archiveformula{\frac{\partial \left[ \left(\frac{\partial E}{\partial S}\right)_{v} , \left(\frac{\partial E}{\partial V}\right)_{s} \right]}{\partial(S , V)} = - \frac{\partial(T , P)}{\partial(S , V)} > 0.}\end{equation*}
+
+变换到以 \(T\) 和 \(V\) 为自变量.有
+\begin{equation*}\archiveformula{\frac{\partial(T , P)}{\partial(S , V)} = \frac{\frac{\partial(T , P)}{\partial(T , V)}}{\frac{\partial(S , V)}{\partial(T , V)}} = \frac{\left(\frac{\partial P}{\partial V}\right)_{T}}{\left(\frac{\partial S}{\partial T}\right)_{V}} = \frac{T}{C_{v}} \left(\frac{\partial P}{\partial V}\right)_{T} <   0.}\end{equation*}
+
+因为 \(C_v > 0\) ，上式相当于条件
+\begin{equation*}\archiveformula{\left(\frac{\partial P}{\partial V}\right)_{T} <   0,}\tag{21.6}\label{eq:21.6}\end{equation*}
+即在温度不变的条件下,体积的增加总是伴随着压强的减小.
+
+条件\eqref{eq:21.5}和\eqref{eq:21.6}称为热力学不等式. 不满足这两个条件的状态是不稳定的, 因而在自然界中不可能存在.
+
+在 \hyperref[sec:16]{\S~16} 中已经指出, 由于不等式\eqref{eq:21.6}和公式\eqref{eq:16.10}总有 \(C_p > C_v\). 因此由\eqref{eq:21.5}式, 可得出结论, 总有
+% Source PDF p. 70
+\begin{equation*}\archiveformula{C_{p} > 0.}\tag{21.7}\label{eq:21.7}\end{equation*}
+
+\(C_{v}\) 和 \(C_{p}\) 是正的，意味着在体积不变的条件下能量是随温度单调增长的函数，而在压强不变的条件下焓也是随温度单调增长的函数。至于熵则无论在体积不变的条件下还是在压强不变的条件下，都随温度单调增长。
+
+条件\eqref{eq:21.5}，\eqref{eq:21.6}是对物体中任何一个微小的部分推导出来的，因为在平衡状态下所有各部分的温度和压强彼此都相等，当然这些条件也适用于整个物体。这里我们假定物体是均匀的（至今也只考虑这样的物体）。我们着重指出，满足条件\eqref{eq:21.5}，\eqref{eq:21.6}正好与物体的均匀性有关。例如，可以考虑这样的物体，其粒子是靠万有引力维系在一起的；显然，这样的物体是不均匀的，它将沿着指向中心的方向逐渐变得稠密。物体的热容整体也可以小于零，即物体可以随着能量的减小而变热。值得指出，这与物体每一小部分的热容大于零的结论并不矛盾，因为在这种条件下，整个物体的能量并不等于它的各部分的能量之和——这些部分之间还存在着万有引力相互作用产生的附加能量。
+
+我们推导出来的不等式是平衡条件. 但是满足这些条件并不足以使得平衡是完全稳定的.
+
+的确, 可以存在这样的状态, 当无限小地偏离该状态时, 熵减小, 因此物体接着就返回到初态; 当产生某一有限偏离时, 熵有可能比初态更大. 在这种有限偏离的情况下, 物体并不返回到初态, 相反地, 会趋向于转变到某个其它的平衡态, 这个状态所对应的熵的极大值比最初状态中熵的极大值还要大. 相应于这种可能性, 在平衡状态中, 需要区别所谓亚稳态和稳定态. 如果物体处于亚稳态, 则在偏离足够大时, 物体可能不返回初态. 虽然亚稳态在一定限度内是稳定的, 但是物体迟早终究要从该状态转变到另一个稳定的状态中. 后者对应于所有可能的极大熵中的最大者; 离开这种状态的物体迟早会返回到这个状态.

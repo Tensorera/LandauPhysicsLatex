@@ -1,0 +1,144 @@
+## 题面
+
+> [中文第 3 卷 · §118 · 第 3 题 · 原书 PDF 第 458 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch16-ex-s118-problems.tex) / [英文第 3 卷 · §118 · 第 3 题 · 原书 PDF 第 504 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch16-ex-s118-problems.tex)
+
+两个中子和一个质子都处在主量子数 $n$ 相同的 $p_{3/2}$ 态。计及同位旋不变性，求这一组态的基态磁矩。$^{7}\mathrm{Li}$ 的三个价核子在闭合的 $(1s_{1/2})^4$ 壳层外具有这一组态。
+
+## 解答
+
+### 解题思路
+
+按本节的壳层模型取基态的 $J=\tfrac32$、$T=\tfrac12$，在 $M_J=J$ 的子空间中列出所有允许的反对称基态。用 $\hat J_+$ 和 $\hat T_-$ 选出同时具有指定 $J$ 和 $T$ 的波函数，再按各基态的权重求磁矩。
+
+### 构造最大角动量投影的基态波函数
+
+同位旋约定为质子取 $\tau_\zeta=\tfrac12$，中子取 $\tau_\zeta=-\tfrac12$。因此 $T_\zeta=-\tfrac12$，本题按壳层模型的基态规则取最小同位旋 $T=|T_\zeta|=\tfrac12$，并采用基态指派 $J=\tfrac32$。这项角动量指派是计算磁矩的物理输入，上一题的计数只确定允许的多重态。
+
+记 $p_m,n_m$ 为 $j=\tfrac32$、$m_j=m$ 的质子和中子单粒子态，用 $\wedge$ 表示按所列顺序组成的归一化反对称乘积。要求三个投影之和为 $M_J=\tfrac32$，且两个中子的单粒子态不同，得到四个正交基态
+
+$$
+\begin{aligned}
+|A\rangle&=p_{3/2}\wedge n_{3/2}\wedge n_{-3/2},\\
+|B\rangle&=p_{3/2}\wedge n_{1/2}\wedge n_{-1/2},\\
+|C\rangle&=n_{3/2}\wedge p_{1/2}\wedge n_{-1/2},\\
+|D\rangle&=n_{3/2}\wedge n_{1/2}\wedge p_{-1/2}.
+\end{aligned}
+$$
+
+令 $|\Psi\rangle=a|A\rangle+b|B\rangle+c|C\rangle+d|D\rangle$。所求态满足 $T_\zeta=-T$ 和 $M_J=J$，故 $\hat T_-|\Psi\rangle=\hat J_+|\Psi\rangle=0$。$\hat T_-$ 将质子变成同一 $m_j$ 的中子，并湮灭中子态。它作用于 $|A\rangle$ 时产生两个相同的 $n_{3/2}$，乘积为零。其余三项都变成同一个有序乘积 $n_{3/2}\wedge n_{1/2}\wedge n_{-1/2}$，故
+
+$$
+b+c+d=0.
+$$
+
+角动量升算符以 $\hbar$ 为单位。对 $m=-\tfrac32,-\tfrac12,\tfrac12,\tfrac32$，单核子升算符的系数依次为 $\sqrt3,2,\sqrt3,0$，且不改变核子种类。逐个提升反对称乘积中的单粒子态，得
+
+$$
+\begin{aligned}
+\hat J_+|\Psi\rangle
+={}&\sqrt3(a+b-c)\,
+   p_{3/2}\wedge n_{3/2}\wedge n_{-1/2}\\
+&+2(c-d)\,
+   n_{3/2}\wedge p_{1/2}\wedge n_{1/2}.
+\end{aligned}
+$$
+
+例如，$|C\rangle$ 中的 $p_{1/2}$ 升为 $p_{3/2}$ 后，须与前面的 $n_{3/2}$ 交换位置以排成第一项的顺序，故贡献为 $-\sqrt3c$。两个结果态正交，于是 $a+b-c=0$、$c=d$。联立 $b+c+d=0$ 得 $b=-2c$、$a=3c$。归一化给出 $15|c|^2=1$，取整体相位使 $c$ 为正，有
+
+$$
+|\Psi\rangle=\frac{3|A\rangle-2|B\rangle+|C\rangle+|D\rangle}{\sqrt{15}}.
+$$
+
+### 计算磁矩
+
+在固定的 $p_{3/2}$ 单粒子空间内，质子或中子在态 $m$ 中的磁矩投影为 $\mu_p m/j$ 或 $\mu_n m/j$，其中 $\mu_p,\mu_n$ 是各自在 $m=j$ 时的磁矩。磁矩的 $z$ 分量保持单核子的 $m$ 和电荷，因此它在这四个反对称基态之间没有非对角元。逐项相加得
+
+| 基态 | 质子投影 $m_p$ | 两个中子投影之和 | 磁矩投影 |
+|:---:|:---:|:---:|:---:|
+| $A$ | $\tfrac32$ | $0$ | $\mu_p$ |
+| $B$ | $\tfrac32$ | $0$ | $\mu_p$ |
+| $C$ | $\tfrac12$ | $1$ | $\tfrac13\mu_p+\tfrac23\mu_n$ |
+| $D$ | $-\tfrac12$ | $2$ | $-\tfrac13\mu_p+\tfrac43\mu_n$ |
+
+乘以相应的概率 $9/15,4/15,1/15,1/15$，得到
+
+$$
+\boxed{\mu=\langle\Psi|\hat\mu_z|\Psi\rangle
+=\frac{13\mu_p+2\mu_n}{15}.}
+$$
+
+所附 OCR 中，$A$ 态权重的正确值是 $9/15$，$D$ 态的中子系数由 $2/(\tfrac32)$ 确定为 $4/3$。在 $p_{3/2}$ 的最大投影态，$m_l=1$、$m_s=\tfrac12$。以核磁子 $\mu_N$ 为单位，质子轨道和自旋分别贡献 $1$ 和 $2.79$，中子只有自旋贡献 $-1.91$。代入 $\mu_p=3.79\,\mu_N$、$\mu_n=-1.91\,\mu_N$，得
+
+$$
+\boxed{\mu\simeq 3.03\,\mu_N.}
+$$
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The ground state of such a configuration has $J = 3/2$ , and from the rule given in the text its isotopic spin has the minimum possible value $T = |T_{\zeta}| = \frac{1}{2}$ .
+
+Let us determine the wave function of the system corresponding to the greatest possible value $M_J = 3/2$ . This value can occur (when Pauli's principle for two like nucleons is applied) for the following sets of values of $m_j$ for the nucleons $p, n, n$ respectively:
+
+$$
+(3 / 2, 3 / 2, - 3 / 2), (3 / 2, 1 / 2, - 1 / 2), (1 / 2, 3 / 2, - 1 / 2), (- 1 / 2, 3 / 2, 1 / 2).
+$$
+
+Hence the required wave function $\psi_{TT}^{JM_j}$ is a linear combination of the form
+
+$$
+\begin{array}{r l} \Psi_ {1 / 2, - 1 / 2} ^ {3, 2, 3} & = a [ \psi_ {1 / 2} ^ {3 / 2} \psi_ {- 1 / 2} ^ {3 / 2} \psi_ {- 1 / 2} ^ {- 3 / 2} ] + b [ \psi_ {1 / 2} ^ {3 / 2} \psi_ {- 1 / 2} ^ {1 / 2} \psi_ {- 1 / 2} ^ {- 1 / 2} ] + \\ & \quad + c [ \psi_ {- 1 / 2} ^ {3, 2} \psi_ {1 / 2} ^ {1 / 2} \psi_ {- 1 / 2} ^ {- 1 / 2} ] + d [ \psi_ {- 1 / 2} ^ {3 / 2} \psi_ {- 1 / 2} ^ {1 / 2} \psi_ {1 / 2} ^ {- 1 / 2} ], \end{array}\tag{1}
+$$
+
+where [...] denotes the normalized antisymmetrized product (i.e. a determinant of the form (61.5)) of the wave functions $\psi_{\tau_r}^{m_j}$ of the individual nucleons.
+
+The function (1) must vanish under the action of the operators
+
+$$
+\hat {T} _ {-} = \sum_ {i = 1} ^ {3} \hat {\tau} _ {-} ^ {(i)} \quad \text { and } \quad \hat {J} _ {+} = \sum_ {i = 1} ^ {3} \hat {j} _ {+} ^ {(i)};
+$$
+
+see §67, Problem. The operators $\tilde{\pi}^{(1)}$ convert the proton function of the ith nucleon to the neutron function, and the latter to zero. It is therefore easily seen that the operator $\tilde{T}$ -reduces the first term in (1) to a determinant with two identical rows, i.e. to zero, while the determinants in the three remaining terms become equal; thus we have the condition $b + c + d = 0$ .
+
+Next, for a single nucleon with $j = 3/2$ and various values of $m_j$ we have, according to (27.12),
+
+$$
+\hat {j} _ {+} \psi^ {3 / 2} = 0, \quad \hat {j} _ {+} \psi^ {1 / 2} = \sqrt {3} \psi^ {3 / 2}, \quad \hat {j} _ {+} \psi^ {- 1 / 2} = 2 \psi^ {1 / 2}, \quad \hat {j} _ {+} \psi^ {- 3 / 2} = \sqrt {3} \psi^ {- 1 / 2}.
+$$
+
+Hence we see that the action of the operator $\hat{J}_{+}$ on the function (1) gives
+
+$$
+\begin{array}{r} \hat {J} _ {\star} \Psi_ {1 / 2, - 1} ^ {3 / 2, 3; 2} = \sqrt {3 (a + b - c) [ \psi_ {1 / 2} ^ {3} \psi_ {- 1 / 2} ^ {3 ; 2} \psi_ {- 1 / 2} ^ {- 1 ; 2} ]} + \\ + 2 (c - d) [ \psi_ {- 1 / 2} ^ {3 / 2} \psi_ {1 / 2} ^ {1; 2} \psi_ {- 1 / 2} ^ {1; 2} ]; \end{array}
+$$
+
+the change in sign of some terms is due to interchanging the rows of the determinant. The conditions for this expression to vanish are
+
+$$
+a + b - c = 0, \quad c - d = 0.
+$$
+
+Together with the normalization condition for the function (1), these relations give
+
+$$
+a = 3, \sqrt {1 5}, \quad b = - 2; \sqrt {1 5}, \quad c = d = 1 / \sqrt {1 5}.
+$$
+
+Since the mean value of the magnetic moment component of the proton (or neutron) in a state with given $m_j$ is $\mu_p m_{j,j}$ (or $\mu_n m_j(j)$ ), we find that the mean value of the angular
+
+momentum of the system calculated by means of the wave function (1) is
+
+$$
+\begin{array}{r} \mu = \bar {\mu} _ {t} = \frac {9}{1 5} \mu_ {p} + \frac {+}{1 5} \mu_ {p} + \frac {1}{1 5} (\frac {1}{3} \mu_ {p} + \frac {2}{3} \mu_ {n}) + \\ + \frac {1}{1 5} (- \frac {1}{3} \mu_ {p} + \frac {+}{3} \mu_ {n}) = \frac {1}{1 5} (1 3 \mu_ {p} + 2 \mu_ {n}). \end{array}
+$$
+
+From formulae (118.12), (118.13) it follows that, for a nucleon in the $p_{3/2}$ state, $\mu_n = -1\cdot 91$ and $\mu_p = 3\cdot 79$ . Thus $\mu = 3\cdot 03$ .
+
+Original footnotes
+
+† The nucleus Li $^{7}$ has this configuration (outside the closed shell (1s $_{1/2}$ ) $^{4}$ ).
+
+[Source: Quantum Mechanics, §118, Problem 3, English PDF pp. 504–505.]
+
+---

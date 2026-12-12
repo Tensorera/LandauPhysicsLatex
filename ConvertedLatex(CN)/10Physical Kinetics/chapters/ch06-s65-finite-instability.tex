@@ -1,0 +1,43 @@
+\setcounter{section}{64}\section{有限系统中的不稳定性}\label{sec:65}
+
+% Source PDF p. 275
+\hyperref[sec:61]{\S~61}—\hyperref[sec:63]{\S~63} 中所阐述的整个理论是与至少一个方向 (x 轴方向) 为无限的均匀介质相联系的。应用到现实有界系统，这意味着忽略波从边界反射的效应；换句话说，这种理论限定时间为微扰沿系统长度传播所需时间量级。
+
+现在让我们考虑相反情况下的稳定性问题,这时系统的有限性是重要的,而其本征振荡谱由终端处的边界条件予以确定(同时,我们将仍然仅限于研究一维情况,系统在 x 方向的长度将用 L 表示).有限系统的频谱是离散的,如果哪怕其中一个本征频率具有正虚部,系统是不稳定的.绝对不稳定性与对流不稳定性之间的区别,在这个情况下没有任何意义.
+
+因此,关于阐明有限系统的稳定性或不稳定性的问题,与寻求其(复)本征频谱的问题是等效的.对于具有虽然有限但充分大尺度L的系统,使得 \(\left|Imk\right|\cdot L>>1\),确定这些频率的色散关系,可以一般形式建立起来(A.\(Γ\).Куликовский,1966).
+
+令 \(k(\omega)\) 为对无限介质色散关系的解. 我们再次将这个多值函数的分支如\hyperref[sec:63]{\S~63} 中所定义的那样分成两类, \(k_{+}(\omega)\) 和 \(k_{-}(\omega)\). 可以认为有限系统的本征振荡是由两边界所反射的行波叠加的结果(在无吸收和放大的介质中, 它们会是寻常驻波). 反射一般伴随着属于频谱不同分支的波的互相转变. 因此, 给定频率的行波是所有分支的叠加. 然而, 远离边界处, 每个波的主要贡献仅来自叠加中的一项. 例如, 在从左边界 \(x = 0\) 沿正 \(x\) 方向传播的波中 (\hyperref[fig:26]{图 26}), 远离该边界的渐近表达式是
+
+% Source PDF p. 276
+\phantomsection\label{fig:26}\archiveimage{0.371}{p0276-2294.jpg}\archivecaption{\hyperref[fig:26]{图26}}
+
+\begin{equation*}\archiveformula{\psi \simeq a \exp \left\{\mathrm{i} \left[ k_{+} (\omega) x - \omega t \right] \right\},}\tag{65.1}\label{eq:65.1}\end{equation*}
+而且作为 \(k_{+}(\omega)\) 必须取为这类中 \(\operatorname{Im} k_{+}(\omega)\) （对给定实 \(\omega\) ）具有其代数最小值的分支\footnote{这就是, 如果所有 \(\operatorname{Im} k_{+}(\omega) > 0\) 则为最小正值, 而如果有 \(\operatorname{Im} k_{+}(\omega) < 0\) 的分支, 则为 (绝对值) 最大负值. 在第一种情况, \eqref{eq:65.1} 是 (随 \(x\) 增加) 最不快阻尼波; 在第二种情况, 它是最快放大波.}.
+
+从右边界 \((x = L)\) 反射后，波向左传播，在离该边界充分大距离处具有渐近形式
+\begin{equation*}\archiveformula{\psi \simeq R_{2} a \exp \left\{\mathrm{i} k_{+} (\omega) L \right\} \exp \left\{\mathrm{i} \left[ k_{-} (\omega) (x - L) - \omega t \right] \right\},}\tag{65.2}\label{eq:65.2}\end{equation*}
+其中 \(k_{-}(\omega)\) 是这类中 \(\operatorname{Im} k_{-}(\omega)\) 具有其代数最大值的分支。系数 \(R_{2}\) 依赖于在特定边界处的波转变律。
+
+最后,第二次反射后,这时在左边界,我们又有向右传播的波:
+\begin{equation*}\archiveformula{\psi \simeq R_{1} R_{2} a \mathrm{e}^{\mathrm{i} (k_{+} - k_{-}) L} \mathrm{e}^{\mathrm{i} (k_{+} x - \omega t)}.}\tag{65.3}\label{eq:65.3}\end{equation*}
+
+因为 \(\psi(t,x)\) 是单值的，\eqref{eq:65.3} 必须与 \eqref{eq:65.1} 重合，因此
+\begin{equation*}\archiveformula{R_{1} R_{2} \exp \left\{\mathrm{i} \left[ k_{+} (\omega) - k_{-} (\omega) \right] L \right\} = 1.}\tag{65.4}\label{eq:65.4}\end{equation*}
+
+这个确定有限系统的频谱 \(\omega\) ，即是其色散关系。
+
+对这个方程的两边取模,我们有
+\begin{equation*}\archiveformula{\left| R_{1} R_{2} \right| \exp \{- \operatorname{Im} (k_{+} - k_{-}) L \} = 1.}\tag{65.5}\label{eq:65.5}\end{equation*}
+
+% Source PDF p. 277
+当 \(L \to \infty\) 时，指数因子趋于零或无穷（视 \(\operatorname{Im}(k_{+} - k_{-})\) 的正负号而定）。因此，对充分长的系统，仅当
+\begin{equation*}\archiveformula{\operatorname{Im} \left[ k_{+} (\omega) - k_{-} (\omega) \right] = 0}\tag{65.6}\label{eq:65.6}\end{equation*}
+
+时, 方程\eqref{eq:65.5}才有可能成立. 因此, 在这个情况, 色散关系归结为仅依赖于介质本身的性质而不依赖于其边界条件的具体特点的一种形式. 方程\eqref{eq:65.6}定义 \(\omega\) 平面中的某一条曲线, 离散本征频率 (对大 \(L\) ) 相互很密切地位于其上. 如果曲线甚至部分地位于上半平面, 系统是不稳定的. 因为这个不稳定性是由系统整体性质所决定, 它被称为整体不稳定性.
+
+关于有限系统的整体不稳定性与无限介质的不稳定性之间的关系还可作出一些评注。首先，容易看出存在整体不稳定性情况下，无限系统肯定是不稳定的，因为存在使 \(\operatorname{Im}\omega(k) > 0\) 的实值 \(k\) 。的确，根据函数 \(k_{+}(\omega)\) 和 \(k_{-}(\omega)\) 的定义， \(\operatorname{Im}\omega \to \infty\) 时它们的值位于 \(k\) 的不同半平面。条件\eqref{eq:65.6}意味着，随着 \(\operatorname{Im}\omega\) 的减小，点 \(k_{+}(\omega)\) 和 \(k_{-}(\omega)\) 可能进入相同半平面，而且（在整体不稳定性的情况下）还是当 \(\operatorname{Im}\omega > 0\) 时这样发生的。因此，这些点中至少有一个甚至更早地（即，显然当 \(\operatorname{Im}\omega > 0\) 时）穿过实轴；这就是所需要的。
+
+然而,相反的论证仅对无限介质的绝对(非对流性)不稳定性才正确:绝对不稳定性的存在足以引起有限系统中的整体不稳定性.的确,绝对不稳定性的条件是当 \(\mathrm{Im}\omega>0\) 时函数 \(k(\omega)\) 存在分支点,并且重叠分支属于 \(k_{+}\) 和 \(k_{-}\) 类.在这种点,条件\eqref{eq:65.6}显然也是满足的.
+
+一个对流不稳定介质,当存在边界时可以或者是稳定的,或者是不稳定的.

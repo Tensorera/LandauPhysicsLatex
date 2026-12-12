@@ -1,0 +1,56 @@
+\setcounter{section}{42}\section{Transitions in the continuous spectrum}\label{sec:43}
+
+% Source PDF p. 168
+One of the most important applications of perturbation theory is to calculate the probability of a transition in the continuous spectrum under the action of a constant (time-independent) perturbation. We have already mentioned that the states of the continuous spectrum are almost always degenerate. Having chosen in some manner the set of unperturbed wave functions corresponding to some given energy level, we can put the problem as follows. It is known that, at the initial instant, the system is in one of these states; it is required to determine the probability of the transition to another state with the same energy. For transitions from the initial state i to states between \(\nu_{f}\) and \(\nu_{f} + dr_{f}\) we have at once from \eqref{eq:42.5} (putting \(\omega = 0\) and changing the notation)
+\begin{equation*}\archiveformula{\mathrm{d} w_{f i} = (2 \pi / \hbar) | V_{f i} |^{2} \delta(E_{f} - E_{i}) \mathrm{d} \nu_{f},}\tag{43.1}\label{eq:43.1}\end{equation*}
+
+This expression is, as we should expect, zero except for \(E_{f} = E_{i}\): under the action of a constant perturbation, transitions occur only between states with the same energy. It must be noticed that, for transitions from states of the continuous spectrum, the quantity \(d\omega_{f}\) cannot be regarded directly as the transition probability; it is not even of the right dimensions (1/time). Formula \eqref{eq:43.1} represents the number of transitions per unit time, and its dimensions depend on the chosen method of normalization of the wave functions of the continuous spectrum.\footnote{The phenomena comprised within the theory here discussed include, for example, various types of collision; the system in its initial and final states is a set of free particles and the perturbation is the interaction between them. With appropriate normalization of the wave functions, \eqref{eq:43.1} may then be the collision cross-section (see \hyperref[sec:126]{\S~126}).}
+
+Let us calculate the perturbed wave function, which before the action of the perturbation is the same as the original unperturbed function \(\psi_{t}^{(0)}\). Using the method given at the end of \hyperref[sec:42]{\S~42}, we can regard the perturbation as being adiabatically applied according to \(e^{it}\) with \(\lambda \to 0\). From \eqref{eq:42.7}, putting \(\omega = 0\) and changing the notation, we have
+\begin{equation*}\archiveformula{a_{f i}^{(1)} = V_{f i} \frac{\exp \{(i / \hbar) (E_{f} - E_{i}) t + \lambda t \}}{E_{i} - E_{f} + i \lambda}.}\tag{43.2}\label{eq:43.2}\end{equation*}
+
+The perturbed wave function is
+\begin{equation*}\archiveformula{\Psi_{i} = \Psi_{i}^{(0)} + \int a_{f i}^{(1)} \Psi_{f}^{(0)} \mathrm{d} \nu_{f},}\end{equation*}
+where the integration is extended over the whole of the continuous spectrum.‡ Substitution of \eqref{eq:43.2} gives
+\begin{equation*}\archiveformula{\Psi_{i} = \left[ \psi_{i}^{(0)} + \int V_{f i} \psi_{f}^{(0)} \frac{\mathrm{d} \nu_{f}}{E_{i} - E_{f} + i 0} \right] \exp \left(- \frac{i}{\hbar} E_{i} t\right).}\tag{43.3}\label{eq:43.3}\end{equation*}
+
+\archivenote{If there is also a discrete spectrum, then we must add to the integral in this formula (and subsequent ones) the appropriate sum over the states of the discrete spectrum.}
+
+% Source PDF p. 169
+In the limit as \(\lambda \to 0\), the factor \(e^{i\lambda}\) becomes unity. The term \(+i0\), denoting the limit of \(i\lambda\) as \(\lambda\) tends to zero from positive values, determines a manner of integration with respect to the variable \(E_{f}\) ( \(dE_{f}\) occurs as a factor in \(dv_{f}\) together with the differentials of other quantities which describe the states of the continuous spectrum). Without the term \(i\lambda\), the integrand in \eqref{eq:43.3} would have a pole at \(E_{f} = E_{i}\), near which the integral would diverge. The term \(i\lambda\) moves this pole into the upper half-plane of the complex variable \(E_{f}\). After the limit \(\lambda \to 0\) is taken, the pole returns to the real axis, but we know that the path of integration must pass beneath it:
+
+\archiveimage{0.439}{p0169-0156.jpg}
+
+(43.4)
+
+The time factor in \eqref{eq:43.3} shows that this function belongs, as it should, to the same energy \(E_{i}\) as the original unperturbed function. In other words, the function
+\begin{equation*}\archiveformula{\psi_{i} = \psi_{i}^{(0)} + \int \frac{V_{f i}}{E_{i} - E_{f} + i 0} \psi_{f}^{(0)} d \nu_{f}}\end{equation*}
+satisfies Schrödinger's equation
+\begin{equation*}\archiveformula{(\hat{H}_{0} + \hat{V}) \psi_{i} = E_{i} \psi_{i}.}\end{equation*}
+
+It is therefore natural that the expression obtained should correspond exactly to \eqref{eq:38.8}.\footnote{With this formula, the way in which the integral is to be taken can be found from the condition that the asymptotic expression for \(\psi_{i}\) at large distances should contain only an outgoing (and not an ingoing) wave (see \hyperref[sec:136]{\S~136}).}
+
+The calculations given above correspond to the first approximation of perturbation theory. It is not difficult to calculate the second approximation as well. To do this, we must derive the formula for the next approximation to \(\Psi_{i}\); this is easily effected by using the method of \hyperref[sec:38]{\S~38} (now that we know the method of dealing with the "divergent" integrals) A simple calculation gives the formula
+\begin{equation*}\archiveformula{\begin{array}{r l} \Psi_{i} & = \left\{\psi_{i}^{(0)} + \int \left[ V_{f i} + \int \frac{V_{f v} V_{v i}}{E_{i} - E_{v} + i 0} \mathrm{d} \nu \right] \times \right. \\ & \left. \times \frac{\psi_{f}^{(0)} \mathrm{d} \nu_{f}}{E_{i} - E_{f} + i 0} \right\} e^{- (i / \hbar) E_{i} t}. \end{array}}\tag{43.5}\label{eq:43.5}\end{equation*}
+
+Comparing this expression with formula \eqref{eq:43.3}, we can write down the corresponding formula for the probability (or, more precisely, the number)
+
+\archivenote{OM3-F*}
+% Source PDF p. 170
+of transitions, by direct analogy with \eqref{eq:43.1}:
+\begin{equation*}\archiveformula{\mathrm{d} w_{f i} = \frac{2 \pi}{\hbar} V_{f i} + \int \frac{V_{f , v} V_{v i}}{E_{i} - E_{v} + i 0} \mathrm{d} \nu^{. 2} \delta(E_{i} - E_{f}) \mathrm{d} \nu_{f}.}\tag{43.6}\label{eq:43.6}\end{equation*}
+
+It may happen that the matrix element \(V_{fi}\) for the transition considered vanishes. The effect is then zero in the first approximation, and \eqref{eq:43.6} becomes
+\begin{equation*}\archiveformula{\mathrm{d} w_{f i} = \frac{2 \pi}{\hbar} \int \frac{V_{f v} V_{v i}}{E_{i} - E_{v}} \mathrm{d} \nu^{\prime 2} \delta(E_{f} - E_{i}) \mathrm{d} \nu_{f}.}\tag{43.7}\label{eq:43.7}\end{equation*}
+
+In applications of this formula, the point \(E_{v} = E_{i}\) is not usually a pole of the integrand; the manner of integrating with respect to \(E_{v}\) is then unimportant, and the integral can be taken along the real axis.
+
+The states \(\nu\) for which \(V_{i}\), and \(V_{ii}\) are not zero are usually called intermediate states for the transition \(i\rightarrow f\). Intuitively, we may say that this transition takes place as if in two steps \(i\rightarrow v\) and \(\nu \rightarrow f\) (but such a description must not be taken literally, of course). It may happen that the transition \(i\rightarrow f\) can take place not through one but only through several successive intermediate states. Formula \eqref{eq:43.7} can be at once generalized to such cases. For example, if two intermediate states are needed, we have
+\begin{equation*}\archiveformula{\mathrm{d} w_{f i} = \frac{2 \pi}{\hbar} \left| \int \frac{V_{f v^{\prime}} V_{v^{\prime} v} V_{v i}}{(E_{i} - E_{v^{\prime}}) (E_{i} - E_{v})} \mathrm{d}\nu\,\mathrm{d}\nu^{\prime}\right|^2 \delta(E_f-E_i)\,\mathrm{d}\nu_f.}\tag{43.8}\label{eq:43.8}\end{equation*}
+
+Lastly, to clarify the mathematical significance of the integrals taken along a path of the form (43.4), we shall prove the formula
+\begin{equation*}\archiveformula{\int \frac{f (x) \mathrm{d} x}{x - a - i 0} = P \int \frac{f (x) \mathrm{d} x}{x - a} + i \pi f (a),}\tag{43.9}\label{eq:43.9}\end{equation*}
+where the integration is along a segment of the real axis including the point \(x = a\). If we pass round the pole \(x = a\) along a semicircle of radius \(\rho\), we find that the whole integral is equal to the sum of the integrals along the real axis from the lower limit to \(a - \rho\) and from \(a + \rho\) to the upper limit, together with \(i\pi\) times the residue of the integrand at the pole. In the limit \(\rho \to 0\), the integrals along the real axis make the integral along the complete segment, taken as a principal value (denoted by \(P\) ), and the result is \eqref{eq:43.9}, which may also be symbolically written
+\begin{equation*}\archiveformula{\frac{1}{x - a - i 0} = P \frac{1}{x - a} + i \pi \delta(x - a);}\tag{43.10}\label{eq:43.10}\end{equation*}
+
+P here denotes the taking of the principal value when integrating the function \(f(x)/(x-a)\).

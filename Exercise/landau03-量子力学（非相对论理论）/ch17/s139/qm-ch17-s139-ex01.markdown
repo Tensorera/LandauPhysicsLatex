@@ -1,0 +1,129 @@
+## 题面
+
+> [中文第 3 卷 · §139 · 第 1 题 · 原书 PDF 第 542 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch17-ex-s139-problems.tex) / [英文第 3 卷 · §139 · 第 1 题 · 原书 PDF 第 597 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch17-ex-s139-problems.tex)
+
+计算快电子对基态氢原子的弹性散射截面。采用原子单位，在快电子的直接玻恩近似中求微分截面、总截面和输运截面。
+
+## 解答
+
+### 解题思路
+
+弹性散射时氢原子留在基态，直接玻恩振幅由质子库仑场和基态电子云的平均库仑场共同决定。先把电子密度变换到动量空间，再用动量转移 $q$ 代替散射角，便可分别做总截面和输运截面的积分。
+
+### 原子形状因子与微分截面
+
+采用原子单位 $\hbar=m_e=|e|=1$，长度单位为玻尔半径。按本题的快电子近似，取质子固定，计算直接的一阶玻恩振幅。氢原子基态波函数和电子数密度为
+
+$$
+\psi_{1s}(r)=\frac{e^{-r}}{\sqrt{\pi}},\qquad
+n(r)=\frac{e^{-2r}}{\pi}.
+$$
+
+设入射电子速度为 $v$、散射角为 $\vartheta$。在弹性散射中，动量转移的大小为 $q=2v\sin(\vartheta/2)$。把傅里叶变换的极轴取在 $\boldsymbol q$ 方向，便有
+
+$$
+F(q)=\int n(r)e^{-i\boldsymbol q\cdot\boldsymbol r}\,\mathrm d^3r
+=\frac{4}{q}\int_0^\infty r e^{-2r}\sin(qr)\,\mathrm dr.
+$$
+
+所需积分是 $1/(2-iq)^2$ 的虚部，等于 $4q/(4+q^2)^2$，因此
+
+$$
+F(q)=\frac{16}{(4+q^2)^2}
+=\frac{1}{(1+q^2/4)^2}.
+$$
+
+英文对照中 $q^2/2$ 的系数与该径向积分及其后的截面公式不符，积分给出的是 $q^2/4$。基态电子云对入射电子的排斥与质子对入射电子的吸引分别给出 $4\pi F(q)/q^2$ 和 $-4\pi/q^2$ 的势能傅里叶分量。因此直接玻恩振幅为
+
+$$
+f_{\mathrm B}(q)=\frac{2[1-F(q)]}{q^2}
+=\frac{2(8+q^2)}{(4+q^2)^2},
+$$
+
+从而
+
+$$
+\boxed{\frac{\mathrm d\sigma}{\mathrm d\Omega}
+=\frac{4(8+q^2)^2}{(4+q^2)^4}},
+\qquad q=2v\sin\frac{\vartheta}{2}.
+$$
+
+$F(0)=1$，所以中性氢原子的直接振幅在前向散射时是有限的。
+
+### 总截面
+
+由 $q^2=2v^2(1-\cos\vartheta)$，方位角积分后有 $\mathrm d\Omega=2\pi q\,\mathrm dq/v^2$。令 $u=4+q^2$，则
+
+$$
+\sigma=\frac{4\pi}{v^2}
+\int_4^{4+4v^2}
+\left(\frac1{u^2}+\frac8{u^3}+\frac{16}{u^4}\right)\,\mathrm du.
+$$
+
+快电子满足 $v\gg1$。把积分上限延至无穷远只引入 $O(v^{-4})$ 的截面修正，因此在直接玻恩近似内
+
+$$
+\sigma=\frac{4\pi}{v^2}\left(\frac14+\frac14+\frac1{12}\right)
++O(v^{-4})
+=\boxed{\frac{7\pi}{3v^2}+O(v^{-4})}.
+$$
+
+### 输运截面
+
+每次散射造成的纵向动量损失给出权重 $1-\cos\vartheta=q^2/(2v^2)$。用同一变量 $u$，得
+
+$$
+\sigma_{\mathrm{tr}}
+=\int(1-\cos\vartheta)\,\mathrm d\sigma
+=\frac{2\pi}{v^4}\int_4^{4+4v^2}
+\left(\frac1u+\frac4{u^2}-\frac{16}{u^3}-\frac{64}{u^4}\right)\,\mathrm du.
+$$
+
+首项的积分为 $\ln(1+v^2)$，须保留实际积分上限。其余三项的上限可延至无穷远，合计给出 $1-1/2-1/3=1/6$。故
+
+$$
+\boxed{\sigma_{\mathrm{tr}}
+=\frac{4\pi}{v^4}\left(\ln v+\frac1{12}+O(v^{-2})\right)}.
+$$
+
+两个积分截面均以玻尔半径的平方为单位，式中的 $v$ 以原子速度单位计。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The wave function of the normal state of the hydrogen atom is (in atomic units) $\psi = \pi^{-1/2}e^{-r}$ , so that $n = e^{-2r}/\pi$ . The integration over angles in (139.3) is effected as in the derivation of formula (126.12); we have
+
+$$
+F = \frac {4 \pi}{q} \int_ {0} ^ {\infty} n (r) \sin q r. r d r = \frac {1}{(1 + \frac {1}{2} q ^ {2}) ^ {2}}.
+$$
+
+Substituting in (139.4), we obtain
+
+$$
+\mathrm{d} \sigma = \frac {4 (8 + q ^ {2}) ^ {2}}{(4 + q ^ {2}) ^ {4}} \mathrm{d} o,
+$$
+
+where $q = 2v \sin \frac{1}{2}\vartheta$ . The total cross-section is calculated by putting $\mathrm{d}o = 2\pi \sin \vartheta \, \mathrm{d}\vartheta = (2\pi / v^2)q \, \mathrm{d}q$ and integrating over $q$ from 0 to $2v$ ; since $v$ is assumed large and the integral converges, the upper limit may be replaced by infinity. The result is
+
+$$
+\sigma = 7 \pi / 3 v ^ {2}.
+$$
+
+The transport cross-section is calculated as
+
+$$
+\sigma_ {u} = \frac {1}{2 v ^ {2}} \int q ^ {2} d \sigma .
+$$
+
+Changing the variable of integration by putting $u = 4 + q^2$ , and taking the upper limit as infinity everywhere except in the term $du / u$ , we obtain
+
+$$
+\sigma_ {t r} = \frac {4 \pi}{v ^ {4}} (\log v + \frac {1}{1 2}),
+$$
+
+in accordance with (139.8).
+
+[Source: Quantum Mechanics, §139, Problem 1, English PDF p. 597.]
+
+---

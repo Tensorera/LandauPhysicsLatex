@@ -1,0 +1,121 @@
+\archiveproblems{Problems}
+
+% Source PDF p. 309
+\noindent \textbf{PROBLEM 1.} Determine the probability (per unit time) of the ionization of a hydrogen atom (in the ground state) in an electric field such that \(\mathcal{E} \ll 1\) (in ordinary units, \(\mathcal{E} \ll m^{\sharp}|e|^5 / \hbar^{\sharp}\) ).
+
+\noindent \textbf{SOLUTION.} In parabolic coordinates there is a potential barrier "along the \(\eta\) coordinate" (\hyperref[fig:26]{Fig. 26}); the "extraction" of the electron from the atom in the direction \(z \to -\infty\) corresponds to its passage into the region of large \(\eta\). To determine the ionization probability, it is necessary to investigate the form of the wave function for large \(\eta\) (and small \(\xi\); we shall see below that small values of \(\xi\) are the important ones in the integral which determines the total probability current for the emerging electron). The wave function of the electron in the normal state (in the absence of the field) is
+\begin{equation*}\archiveformula{\psi = e^{- i \xi + \eta / 2} / \sqrt{\pi}.}\tag{1}\end{equation*}
+
+When the field is present, the dependence of \(\psi\) on \(\xi\) in the region in which we are interested can be regarded as being the same as in (1), while to determine its dependence on \(\eta\) we have the equation
+\begin{equation*}\archiveformula{\frac{\partial^{4} \chi}{\partial \eta^{2}} + \left[ - \frac{1}{4} + \frac{1}{2 \eta} + \frac{1}{4 \eta^{2}} + \frac{1}{4} \mathcal{E} \eta \right] \chi = 0,}\tag{2}\end{equation*}
+where \(\chi = \sqrt{\eta}\psi\) (the second equation \eqref{eq:77.11} with \(E = -\frac{1}{2},\allowbreak m = 0,\allowbreak \beta_{2} = \frac{1}{2}\) ). Let \(\eta_0\) be some value of \(\eta\) (within the barrier) such that \(1 \leqslant \eta_0 \leqslant 1/\mathcal{E}\). For \(\eta \geq \eta_0\), the wave function is quasi-classical. Since, on the other hand, equation (2) has the form of the one-dimensional Schrödinger's equation, we can use formulae \eqref{eq:50.2}. Using as the boundary condition that \(\psi\) must become the wave function (1) at \(\eta = \eta_0\), we obtain in the region outside the barrier the expression
+\begin{equation*}\archiveformula{x = \left(\frac{\eta_{0} | p_{0} |}{\pi p}\right)^{1 / 2} \exp \left(\frac{\xi + \eta_{0}}{2} + i \int_{v_{*}}^{v_{*}} p d \eta + \frac{1}{4} i \pi\right),}\end{equation*}
+where
+\begin{equation*}\archiveformula{p (\eta) = \sqrt{\left[ - \frac{1}{4} + \frac{1}{2 \eta} + \frac{1}{4 \eta^{2}} + \frac{1}{4} \mathcal{E} \eta \right]}.}\end{equation*}
+
+We shall be interested only in the square \(|\chi|^2\). Hence the imaginary part of the exponent is unimportant. Denoting by \(\eta_1\) the root of the equation \(p(\eta) = 0\), we have
+\begin{equation*}\archiveformula{| x |^{2} = \frac{\eta_{0}}{\pi} \frac{| p_{0} |}{p} e^{- \xi} \exp [ - 2 \int_{n_{*}}^{n_{1}} | p | d \eta - \eta_{0} ].}\tag{3}\end{equation*}
+
+\archivenote{However, the series given by perturbation theory for the Stark splitting of the levels cannot be convergent in the strict sense, but is merely an asymptotic series: after a certain point in the series (which becomes later as the perturbation is reduced in magnitude) the terms increase, not decrease}
+
+\archivenote{‡ In this problem we use atomic units.}
+
+% Source PDF p. 310
+In the coefficient of the exponential we put for \(\eta \gg 1\)
+\begin{equation*}\archiveformula{| p_{0} | \approx \frac{1}{2}, p \approx \frac{1}{2} \sqrt{\delta \eta - 1};}\end{equation*}
+in the exponent we must keep also the next term of the expansion of \(p(\eta)\):
+\begin{equation*}\archiveformula{| x |^{2} = \frac{\eta_{0}}{\pi \sqrt{(\mathcal{E} \eta - 1)}} e^{- t} \exp \left[ - \int_{n_{0}}^{n_{1}} \sqrt{(1 - \mathcal{E} \eta)} d \eta + \int_{n_{0}}^{n_{1}} \frac{d \eta}{\eta \sqrt{(1 - \mathcal{E} \eta)}} - \eta_{0} \right],}\end{equation*}
+where \(\eta_{1} \approx 1 / \mathcal{E}\). Effecting the integration and neglecting \(\eta_{0}\mathcal{E}\) compared with 1 wherever possible, we obtain
+\begin{equation*}\archiveformula{| x |^{2} = \frac{4}{\pi \mathcal{E}} e^{- 2 / 3 \mathcal{E}} \frac{e^{- t}}{\sqrt{(\mathcal{E} \eta - 1)}}.}\tag{4}\end{equation*}
+
+The total probability current through a plane perpendicular to the z-axis (i.e. the required ionization probability w) is
+\begin{equation*}\archiveformula{w = \int_{0}^{\infty} | \psi |^{2} v_{z} 2 \pi \rho d \rho ,}\end{equation*}
+where \(\rho\) is the cylindrical radius in this plane. For large \(\eta\) (and small \(\xi\) ) we can put
+\begin{equation*}\archiveformula{\mathrm{d} \rho = \mathrm{d} \sqrt{(\xi \eta)} \approx \frac{1}{2} \sqrt{(\eta / \xi)} \mathrm{d} \xi .}\end{equation*}
+
+Substituting also for the velocity of the electron
+\begin{equation*}\archiveformula{v_{z} \approx \sqrt{[ 2 (- \frac{1}{2} + \frac{1}{2} \mathcal{E} \eta) ]} = \sqrt{(\mathcal{E} \eta - 1)},}\end{equation*}
+we have
+\begin{equation*}\archiveformula{w = \int_{0}^{\infty} | \chi |^{2} \pi \sqrt{(\mathcal{E} \eta - 1)} d \xi ,}\end{equation*}
+that is, finally,
+\begin{equation*}\archiveformula{w = (4 / \mathcal{E}) e^{- t / 2 \mathcal{S}},}\tag{5}\end{equation*}
+or, in ordinary units,
+\begin{equation*}\archiveformula{w = (4 m^{3} | e |^{9} / \mathcal{E} \hbar^{7}) \exp (- 2 m^{2} | e |^{5} / 3 \mathcal{E} \hbar^{4}).}\end{equation*}
+
+\noindent \textbf{PROBLEM 2.} Find the probability that an electron will be removed by an electric field from a potential well with short-range forces, in which the electron is in a bound \(s\) state. The electric field is assumed weak, in the sense that \(|e|\mathcal{E}\ll h^{1}\kappa^{2} / m\), where \(\kappa = \sqrt{(2m|E|) / h}\), \(E\) is the binding energy of the electron in the well and \(m\) is the electron mass (Yu. N. Demkov and G. F. Drukarev 1964).
+
+\noindent \textbf{SOLUTION.} As in Problem 1, for a weak electric field, large distances from the centre ( \(\kappa r \gg 1\) ) are important. At these distances the wave function of the bound state of the electron in the well (without the field E) has the asymptotic form
+\begin{equation*}\archiveformula{\psi = \frac{A \sqrt{\kappa}}{r} e^{- \pi r},}\end{equation*}
+where \(A\) is a dimensionless constant depending on the specific form of the well. In parabolic coordinates we have \(r = \frac{1}{2} (\xi + \eta)\), and in the region \(\eta \gg \xi\) the wave function has the form
+\begin{equation*}\archiveformula{\psi \approx \frac{2 A \sqrt{\kappa}}{\eta} \exp [ - \frac{1}{2} \kappa (\xi + \eta) ].}\tag{6}\end{equation*}
+
+\archivenote{† For example, if the radius \(a\) of the well is so small that \(a\kappa \leqslant 1\), then \(A = 1/\sqrt{(2\pi)}\); see \hyperref[sec:133]{\S~133}.}
+
+% Source PDF p. 311
+In the rest of this solution the units of mass, length and time will be \(m\), \(1 / \kappa\) and \(m / \hbar \kappa^2\) respectively.
+
+The function (6) is a product of functions of \(\xi\) and \(\eta\). In the presence of an electric field, the dependence of \(\psi\) on \(\xi\) may be taken to be the same as in (6) (cf. Problem 1). To determine its dependence on \(\eta\), we use Schrödinger's equation in parabolic coordinates. Unlike the case of the Coulomb field, the rapid decrease of the field of the well has the result that this field may be neglected at the large distances important in the problem. The separation of variables in Schrödinger's equation then gives again the equations \eqref{eq:77.11}, in which we must put \(E = -\frac{1}{2}\), \(m = 0\), and the separation parameters now satisfy the condition
+\begin{equation*}\archiveformula{\beta_{1} + \beta_{2} = 0.}\end{equation*}
+
+The parameter \(\beta_{1}\) must be taken as \(\frac{1}{2}\) (so that the dependence \(\psi \sim e^{-\xi / 2}\) satisfies the first equation \eqref{eq:77.11}—approximately for small \(\xi \mathcal{E}\) ); then \(\beta_{2} = -\frac{1}{2}\), and the equation for \(\psi\) as a function of \(\eta\) is
+\begin{equation*}\archiveformula{\frac{\partial^{2} \chi}{\partial \eta^{2}} + \bigg(- \frac{1}{4} - \frac{1}{2 \eta} + \frac{1}{4 \eta^{2}} + \frac{1}{4} \delta \eta \bigg) \chi = 0, \quad \chi = \psi \sqrt{\eta}.}\end{equation*}
+
+Solving this in the same way as (2), we have in place of (3)
+\begin{equation*}\archiveformula{| x |^{2} = \frac{4 A^{2} | p_{0} |}{\eta_{0} p} e^{- \xi} \exp (- 2 \int_{\eta_{0}}^{\eta_{0}} | p | d \eta - \eta_{0}),}\end{equation*}
+with
+\begin{equation*}\archiveformula{p (\eta) = \sqrt{\left[ - \frac{1}{4} - \frac{1}{2 \eta} + \frac{1}{4 \eta^{2}} + \frac{1}{4} \mathcal{E} \eta \right]}.}\end{equation*}
+
+Next, instead of (4) we find
+\begin{equation*}\archiveformula{| \chi |^{2} = \frac{A^{2} \delta}{\sqrt{(\delta \eta - 1)}} \exp \left(- \xi - \frac{2}{3 \delta}\right),}\end{equation*}
+and finally, instead of (5),
+\begin{equation*}\archiveformula{w = \pi A^{2} \mathcal{E} \exp (- 2; 3 \mathcal{E}),}\end{equation*}
+or in ordinary units,
+\begin{equation*}\archiveformula{w = \frac{\pi | e | \delta A^{2}}{\hbar \kappa} \exp \left(- \frac{2 \hbar^{2} \kappa^{3}}{3 m | e | \delta}\right).}\end{equation*}
+
+\noindent \textbf{PROBLEM 3.} Find with exponential accuracy the probability that an electron will be removed from a potential well by a uniform variable electric field \(\mathcal{E} = \mathcal{E}_0\cos \omega t\); it is assumed that the field frequency and amplitude satisfy the conditions
+\begin{equation*}\archiveformula{h \omega \ll E^{1}, \quad e | \mathcal{E}_{0} \ll h^{2} \kappa^{3^{\prime}} m,}\end{equation*}
+where \(\kappa = \sqrt{(2m|E|)/\hbar}\), and \(|E|\) is the binding energy of the electron in the well (L. V. Keldysh 1964).\footnote{This may refer, for example, to the ionization of a singly charged negative ion by an intense light-wave; here the potential well is created by the interaction of the electron with the neutral remainder of the atom. The condition \(\hbar\omega\ll|E|\) then ensures that the field of the electromagnetic wave may be treated classically.}
+
+\noindent \textbf{SOLUTION.} With the conditions stated, the removal probability \(w\) is exponentially small. To calculate just the exponent (not the coefficient of the exponential), it is sufficient to regard the motion as one-dimensional in the direction of the field (the \(z\) -axis).
+
+It will be convenient to describe the electric field by a vector (not scalar) potential,
+
+% Source PDF p. 312
+\(A_{z} = A = -(c\mathcal{E}_{0}\omega)\sin \omega t.\) Then the Hamiltonian of the electron in the region outside the well is
+\begin{equation*}\archiveformula{\hat{H} = \frac{1}{2 m} \left(- i \hbar \frac{\hat{c}}{\hat{c} z} + \frac{| e | \delta_{0}}{\omega} \sin \omega t\right)^{2};}\end{equation*}
+see \eqref{eq:111.3}. It does not contain z. With the dimensionless variables and parameters
+\begin{equation*}\archiveformula{\tau = \frac{h \kappa^{2}}{2 m} t, \quad \eta = 2 \kappa z, \quad \Omega = \frac{2 m \omega}{h \kappa^{2}} = \frac{h \omega}{| E |}, \quad F = \frac{| e | m \delta_{0}}{h^{2} \kappa^{3}},}\end{equation*}
+we can write Schrödinger's equation in the form
+\begin{equation*}\archiveformula{\frac{1}{4} i \frac{\partial \Psi}{\partial t} = - \left(\frac{\hat{c}}{\hat{c} \eta} + \frac{i F}{\Omega} \sin \Omega \tau\right)^{2} \Psi .}\end{equation*}
+
+The boundary condition is that the solution \(\Psi(\eta, \tau)\) with \(\eta \to 0\) should be the same as the electron wave function in the well (with energy \(E = -|E|\) ), unperturbed by the wave:
+\begin{equation*}\archiveformula{\Psi \rightarrow e^{i t} \quad \text{ as } \quad \eta \rightarrow 0.}\tag{7}\end{equation*}
+
+Since the problem is quasi-classical, we seek the solution (with exponential accuracy) in the form \(\Psi = \exp(iS)\), where \(S(\eta, \tau)\) is the classical action. Since the Hamiltonian is independent of the coordinate \(\eta\), the generalized momentum \(p_{\eta} = p\) is conserved along the classical path, so that
+\begin{equation*}\archiveformula{S = - \int_{t_{*}}^{t} H (p, \tau^{\prime}) \mathrm{d} \tau^{\prime} + \eta p + A, \quad H (p, \tau) = 4 \left(p + \frac{F}{\Omega} \sin \Omega \tau\right)^{2},}\tag{8}\end{equation*}
+where \(A\) and \(\tau_0\) are constants. From the significance of the action as a function of the coordinates (see Mechanics, §43), we must take \(p\) as the value which brings the path to the specified point \(\eta\) at time \(\tau\), i.e. regard \(p\) as a function of \(\eta\) and \(\tau\) determined by the equation of motion \(\partial S/\partial p = \text{constant}\):
+\begin{equation*}\archiveformula{\eta = \int_{t_{0}}^{t} \frac{\partial H (p , \tau^{\prime})}{\partial p} d \tau^{\prime};}\tag{9}\end{equation*}
+the constant is chosen so that \(\eta = 0\) for \(\tau = \tau_0\). Formulae (8) and (9) give the action as a function of the two constants \(\tau_0\) and \(A\). In order to obtain a solution satisfying the condition (1) we must (as in finding the general integral of the Hamilton-Jacobi equation; see the footnote in Mechanics, §47) regard \(A\) as a function of \(\tau_0\), and \(\tau_0\) as a function of coordinate and time defined by
+\begin{equation*}\archiveformula{\partial S / \partial \tau_{0} = 0.}\tag{10}\end{equation*}
+
+It is evident that \(A(\tau_0) = \tau_0\); then, for \(\eta = 0\) and \(\tau = \tau_0\), we have \(S = \tau_0\), i.e. \(S = \tau\) in accordance with the condition (7). Equation (10) then becomes
+\begin{equation*}\archiveformula{H (p, \tau_{0}) + 1 = 0.}\tag{11}\end{equation*}
+
+Equations (9) and (11) together determine the functions \(\tau_0(\eta, \tau)\) and \(p(\eta, \tau)\), and hence (after substitution in (8)) the wave function \(\Psi(\eta, \tau)\).
+
+The required probability \(w\) is proportional to the current density along the \(z\) -axis. In the classically accessible region, this is \(t_{z}|\hat{u}|^{2}\). The coordinate value at which this region begins is given by the point where in \(S\) ceases to increase. At that point \((\partial \operatorname{im} S / \partial n)_{\tau} = 0\), and since \(\partial S / \partial v = p\), im \(p = 0\); from (9) and (11) it then follows that re \(p = 0\) also. From this condition we find the value of \(\tau_{e_0}\), and substituting \(p = 0\) in (11) gives
+\begin{equation*}\archiveformula{\frac{4 F^{2}}{\Omega^{2}} \sin^{2} \Omega \tau_{0} = - 1,}\end{equation*}
+% Source PDF p. 313
+whence
+\begin{equation*}\archiveformula{\Omega \tau_{0} = i \sinh^{- 1} \gamma , \quad \gamma = \frac{\Omega}{2 F} = \frac{\sqrt{(2 m | E |) \omega}}{| e | \mathcal{E}_{0}};}\end{equation*}
+the fact that the "time" \(\tau_0\) is imaginary corresponds to the classical impossibility of the process. Finally
+\begin{equation*}\archiveformula{w \sim \exp \left\{- 2 \mathrm{im} \left[ \int_{t}^{t_{0}} \frac{4 F^{2}}{\Omega^{2}} \sin^{2} \Omega r^{\prime} \mathrm{d} r^{\prime} + \tau_{0} \right] \right\},}\end{equation*}
+and \(\tau\) may be taken to have any real value; the imaginary part of the integral is unaffected. Calculation of the integral gives
+\begin{equation*}\archiveformula{w \sim \exp \left\{- \frac{2 | E |}{h \omega} f (\gamma) \right\}, \quad f (\gamma) = \left(1 + \frac{1}{2 \gamma^{2}}\right) \sinh^{- 1} \gamma - \frac{\sqrt{(1 + \gamma^{2})}}{2 \gamma}.}\tag{12}\end{equation*}
+
+The limiting forms of the function \(f(\gamma)\) are
+\begin{equation*}\archiveformula{\begin{array}{r l} f (\gamma) \approx \frac{2}{3} \gamma & \text{   for   } \quad \gamma \ll 1, \\ \approx \log 2 \gamma - \frac{1}{2} & \text{   for   } \quad \gamma \gg 1. \end{array}}\end{equation*}
+
+The limiting value of \(w\) as \(\gamma \to 0\) corresponds to the probability of removal of the particle from the potential well by a constant field.
+
+Formula (12) is applicable if the exponent is large. For this we must in any case have \(\hbar \omega \ll |E|\).

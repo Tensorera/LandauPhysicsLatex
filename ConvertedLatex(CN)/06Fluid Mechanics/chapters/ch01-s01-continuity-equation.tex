@@ -1,0 +1,42 @@
+\setcounter{section}{0}\section{连续性方程}\label{sec:1}
+
+% Source PDF p. 14
+对液体和气体运动的研究就是流体动力学的内容. 流体动力学所研究的现象具有宏观性质, 所以在流体动力学中可以把流体\footnote{原文使用的单词 жидкость 是“液体”而不是“流体”(见下一条脚注)，而且在这类俄文文献中并不使用表示“流体”的单词 флюид (即英文中的 fluid). 本版按中文习惯用流体来泛指液体或气体，除非必须明确加以区分. ——译者}\footnote{为简洁起见, 我们在这里和下文中只提到液体, 其含义其实既包括液体, 也包括气体.}看做连续介质. 这意味着, 可以认为任何流体微元仍然是足够大的, 以至于其中还包含着数目极多的分子. 因此, 当我们说到无穷小的体微元时, 总是指“物理上”无穷小的体微元, 换言之, 它与所考虑的物体体积相比足够小, 但与分子间距离相比却足够大. 在流体动力学中, 对“流体微团”、“流体点”之类的术语都应当这样理解. 例如, 在论及某流体点的位移时, 我们并不是指个别分子的位移, 而是指包含大量分子的流体微元整体的位移, 尽管在流体动力学中仍把后者看做一个点.
+
+在数学上可以利用一些函数来描述运动流体的状态，它们给出流体的速度分布 \(\boldsymbol{v}=\boldsymbol{v}(x,y,z,t)\) 和任何两个热力学量的分布，例如压强分布 \(p(x,y,z,t)\) 和密度分布 \(\rho(x,y,z,t)\) 。众所周知，根据任意两个热力学量的值和物质的状态方程即可确定所有的热力学量。因此，只要给定五个量：速度 v 的三个分量、压强 p 和密度 \(\rho\) ，就可以把运动流体的状态完全确定下来。
+
+所有这些量一般是坐标 \(x, y, z\) 和时间 \(t\) 的函数. 我们强调, \(\pmb{v}(x, y, z, t)\) 是在时刻 \(t\) 在空间的任何给定点 \(x, y, z\) 的流体速度, 换言之, 它是空间固定点的流体速度, 而不是随时间在空间中移动的特定流体微元的速度. 这一说明同样
+
+% Source PDF p. 15
+适用于量 \(\rho\) 和 \(p\).
+
+我们来推导一些基本的流体动力学方程. 首先推导表示质量守恒定律的方程.
+
+考虑空间的某个区域 \(V_{0}\), 位于该区域内的流体具有质量 \(\int \rho \mathrm{d}V\), 式中 \(\rho\) 是流体密度, 积分运算是对区域 \(V_{0}\) 进行的. 单位时间内流过区域表面微元 \(\mathrm{df}\) 的流体的质量是 \(\rho v \cdot \mathrm{df}\), 其中矢量 \(\mathrm{df}\) 指向表面微元的法线方向, 其大小等于表面微元的面积. 我们规定 \(\mathrm{df}\) 指向外法线方向. 于是, 如果流体流出该区域, 则 \(\rho v \cdot \mathrm{df}\) 为正; 如果流体流入该区域, 则该表达式为负. 因此, 单位时间内流出区域 \(V_{0}\) 的流体总质量是
+\begin{equation*}\archiveformula{\oint \rho \boldsymbol{v} \cdot \mathrm{d} \boldsymbol{f},}\end{equation*}
+式中的积分运算是对该区域的整个封闭表面进行的.
+
+另一方面, 区域 \(V_{0}\) 中流体质量的减少可以写为以下形式:
+\begin{equation*}\archiveformula{- \frac{\partial}{\partial t} \int \rho \mathrm{d} V.}\end{equation*}
+
+让两个表达式相等, 得
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \int \rho \mathrm{d} V = - \oint \rho \boldsymbol{v} \cdot \mathrm{d} \boldsymbol{f}.}\tag{1.1}\label{eq:1.1}\end{equation*}
+
+把曲面积分变换为体积分:
+\begin{equation*}\archiveformula{\oint \rho \boldsymbol{v} \cdot \mathrm{d} \boldsymbol{f} = \int \operatorname{div} \rho \boldsymbol{v} \mathrm{d} V,}\end{equation*}
+
+于是
+\begin{equation*}\archiveformula{\int \left(\frac{\partial \rho}{\partial t} + \operatorname{div} \rho \boldsymbol{v}\right) \mathrm{d} V = 0.}\end{equation*}
+
+因为这个等式应当对任何区域都成立, 所以被积函数应当为零, 即
+\begin{equation*}\archiveformula{\frac{\partial \rho}{\partial t} + \operatorname{div} \rho \boldsymbol{v} = 0.}\tag{1.2}\label{eq:1.2}\end{equation*}
+
+这就是所谓的连续性方程.
+
+展开表达式 \(\operatorname{div} \rho \pmb{v}\), 也可以把 \eqref{eq:1.2} 写为
+\begin{equation*}\archiveformula{\frac{\partial \rho}{\partial t} + \rho \operatorname{div} \boldsymbol{v} + \boldsymbol{v} \cdot \operatorname{grad} \rho = 0.}\tag{1.3}\label{eq:1.3}\end{equation*}
+
+矢量
+\begin{equation*}\archiveformula{\boldsymbol{j} = \rho \boldsymbol{v}}\end{equation*}
+
+称为质量流密度\footnote{简称质量流. 下文中的能流密度、动量流密度等量有时也这样简称. ——译者} ，其方向与流动方向一致，而大小等于单位时间内流过与速度垂直的单位面积的流体质量.

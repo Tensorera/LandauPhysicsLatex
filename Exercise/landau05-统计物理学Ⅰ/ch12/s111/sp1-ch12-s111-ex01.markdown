@@ -1,0 +1,92 @@
+## 题面
+
+> [中文第 5 卷 · §111 · 第 1 题 · 原书 PDF 第 313 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch12-ex-s111-problems.tex) / [英文第 5 卷 · §111 · 第 1 题 · 原书 PDF 第 356 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch12-ex-s111-problems.tex)
+
+设 $x_1,\ldots,x_n$ 是服从式（111.2）所给零均值高斯分布的涨落量，$\alpha_i$ 为常数。求平均值 $\langle\exp(\alpha_i x_i)\rangle$，其中重复指标表示求和。
+
+## 解答
+
+### 解题思路
+
+将 $\exp(\alpha_i x_i)$ 乘入高斯概率密度，只会在指数中增加一个线性项。配方后，高斯积分的中心发生平移，归一化积分的数值保持相同，只留下配方时产生的常数因子。
+
+### 配方并计算平均值
+
+用列向量 $x$ 和 $\alpha$ 表示各分量，以 $\beta$ 表示实对称正定矩阵。式（111.2）的概率密度为 $A\exp(-x^{\mathsf T}\beta x/2)$，其中 $A$ 由归一化确定。因此所求积分是
+
+$$
+\left\langle e^{\alpha^{\mathsf T}x}\right\rangle
+=A\int_{\mathbb R^n}
+\exp\left(\alpha^{\mathsf T}x-\frac12x^{\mathsf T}\beta x\right)
+\,\mathrm d^nx.
+$$
+
+英文材料的积分行将线性项和二次项系数分别写成了 $x_i x_i$ 和 $1/(2i)$。由待平均的指数函数和高斯密度可直接确定，它们应为 $\alpha_i x_i$ 和 $1/2$。
+
+由于 $\beta$ 可逆且对称，配方给出
+
+$$
+\alpha^{\mathsf T}x-\frac12x^{\mathsf T}\beta x
+=-\frac12(x-\beta^{-1}\alpha)^{\mathsf T}
+\beta(x-\beta^{-1}\alpha)
++\frac12\alpha^{\mathsf T}\beta^{-1}\alpha.
+$$
+
+将积分变量换成 $y=x-\beta^{-1}\alpha$，积分域仍是整个 $\mathbb R^n$，且平移的雅可比为 $1$。带有归一化因子 $A$ 的高斯积分等于 $1$，于是
+
+$$
+\left\langle e^{\alpha^{\mathsf T}x}\right\rangle
+=\exp\left(\frac12\alpha^{\mathsf T}\beta^{-1}\alpha\right).
+$$
+
+### 写成涨落协方差的形式
+
+在 $\alpha=0$ 处对上式求二阶偏导。积分形式给出 $\langle x_i x_k\rangle$，指数形式给出 $(\beta^{-1})_{ik}$，因此
+
+$$
+\langle x_i x_k\rangle
+=\left.
+\frac{\partial^2}{\partial\alpha_i\,\partial\alpha_k}
+\left\langle e^{\alpha^{\mathsf T}x}\right\rangle
+\right|_{\alpha=0}
+=(\beta^{-1})_{ik}.
+$$
+
+最终结果为
+
+$$
+\boxed{
+\left\langle\exp(\alpha_i x_i)\right\rangle
+=\exp\left(\frac12\alpha_i\alpha_k\langle x_i x_k\rangle\right).
+}
+$$
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. We have to calculate the integral
+
+$$
+\left\langle \exp \left(\alpha_ {i} x _ {i}\right) \right\rangle = A \int \exp \left(x _ {i} x _ {i} - \frac {1}{2 i} \beta_ {i k} x _ {i} x _ {k}\right) d x _ {1} \dots d x _ {n}.
+$$
+
+By the transformation (111.3) the exponent in the integrand becomes
+
+$$
+\begin{array}{r l} \alpha_ {l} x _ {l} - \frac {1}{2} \beta_ {l k} x _ {l} x _ {k} & = \alpha_ {l} a _ {l k} x _ {k} ^ {\prime} - \frac {1}{2} x _ {k} ^ {\prime} x _ {k} ^ {\prime} \\ & = - \frac {1}{2} (x _ {k} ^ {\prime} - \alpha_ {l} a _ {l k}) ^ {2} + \frac {1}{2} \alpha_ {l} a _ {l k} \alpha_ {l} a _ {l k}, \end{array}
+$$
+
+and the integration then gives
+
+$$
+\left\langle \exp \left(\alpha_ {l} x _ {l}\right) \right\rangle = \exp \left(\frac {1}{2} \alpha_ {l} \alpha_ {l} a _ {l k} a _ {l k}\right).
+$$
+
+According to (111.4), $a_{ik} = a^{-\frac{1}{km}} \beta^{-\frac{1}{ml}}$ and so $a_{ik}a_{lk} = \beta^{-\frac{1}{li}}$ . Thus, using (111.9), we have finally
+
+$$
+\left\langle \exp \left(\alpha_ {i} x _ {i}\right) \right\rangle = \exp \left(\frac {1}{2} \alpha_ {i} \alpha_ {k} \left\langle x _ {i} x _ {k} \right\rangle\right).
+$$
+
+---

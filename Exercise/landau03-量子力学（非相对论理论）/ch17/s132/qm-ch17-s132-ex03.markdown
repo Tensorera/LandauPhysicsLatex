@@ -1,0 +1,120 @@
+## 题面
+
+> [中文第 3 卷 · §132 · 第 3 题 · 原书 PDF 第 512 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch17-ex-s132-problems.tex) / [英文第 3 卷 · §132 · 第 3 题 · 原书 PDF 第 564 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch17-ex-s132-problems.tex)
+
+求质量为 $m$ 的低能粒子在中心势 $U(r)=\alpha/r^n$ 中的散射截面，其中 $\alpha>0$、$n>3$。
+
+## 解答
+
+### 解题思路
+
+$n>3$ 时，零能 $s$ 波在远处趋于一条直线，由其截距和斜率的比值即可得到散射长度。把径向坐标换成与 $r^{-(n-2)/2}$ 成正比的变量，可求出既满足原点条件、又便于在远处展开的精确零能解。
+
+### 化为修正贝塞尔方程
+
+令 $\chi=rR_0$、$\gamma=\sqrt{2m\alpha}/\hbar$，零能 $s$ 波方程为
+
+$$
+\chi''-\frac{\gamma^2}{r^n}\chi=0.
+$$
+
+定义 $b=(n-2)/2$、$p=1/(n-2)$，并作变换
+
+$$
+x=\frac{\gamma}{b}r^{-b},\qquad \chi=\sqrt r\,\varphi(x).
+$$
+
+利用 $\mathrm dx/\mathrm dr=-bx/r$，可得
+
+$$
+\chi''=r^{-3/2}\left(b^2x^2\varphi''+b^2x\varphi'-\tfrac14\varphi\right),
+\qquad
+\frac{\gamma^2}{r^n}\chi=r^{-3/2}b^2x^2\varphi,
+$$
+
+其中 $\varphi$ 的撇号表示对 $x$ 求导。代入得到
+
+$$
+x^2\varphi''+x\varphi'-(x^2+p^2)\varphi=0.
+$$
+
+这是 $p$ 阶修正贝塞尔方程。原点 $r\to0$ 对应 $x\to\infty$，斥力势中的正则解应当衰减，因此取 $\chi\propto\sqrt r\,K_p(x)$。另一支 $I_p(x)$ 在 $x\to\infty$ 时指数增长。
+
+### 远距展开与截面
+
+令 $L=(\gamma/(n-2))^{2/(n-2)}$，则 $L$ 有长度量纲。远距匹配要求 $x\ll1$ 且 $kr\ll1$，即在 $kL\ll1$ 时取 $L\ll r\ll1/k$。直接写 $\gamma\ll r$ 会造成量纲错误，因为 $\gamma$ 的量纲是长度的 $(n-2)/2$ 次幂。
+
+由于 $0<p<1$，利用小宗量展开
+
+$$
+K_p(x)=\tfrac12\Gamma(p)(x/2)^{-p}\bigl[1+O(x^2)\bigr]
++\tfrac12\Gamma(-p)(x/2)^p\bigl[1+O(x^2)\bigr].
+$$
+
+代入 $x/2=(\gamma/(n-2))r^{-(n-2)/2}$ 后，乘上 $\sqrt r$ 的第一项正比于 $r$，第二项为常数，余项随 $r\to\infty$ 消失。若写成 $\chi\propto c_1r+c_2+o(1)$，则
+
+$$
+\frac{c_2}{c_1}
+=\left(\frac{\gamma}{n-2}\right)^{2p}\frac{\Gamma(-p)}{\Gamma(p)}
+=-L\frac{\Gamma(1-p)}{\Gamma(1+p)}.
+$$
+
+零能外解正比于 $r-a_s$，故 $f(0)=-a_s=c_2/c_1$。在低能极限，高分波的贡献趋于零，总截面为
+
+$$
+\boxed{
+\sigma\simeq 4\pi L^2
+\left[
+\frac{\Gamma\!\left(\frac{n-3}{n-2}\right)}
+     {\Gamma\!\left(\frac{n-1}{n-2}\right)}
+\right]^2,
+\qquad
+L=\left(\frac{\sqrt{2m\alpha}}{(n-2)\hbar}\right)^{2/(n-2)}.
+}
+$$
+
+例如 $n=4$ 时两个伽马函数之比为 $2$，故 $a_s=\gamma$，$\sigma\to4\pi\gamma^2$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. Equation (132.1) with l = 0 is
+
+$$
+\chi^ {*} - \gamma^ {2} \chi / r ^ {n} = 0, \quad \gamma = \nu (2 m x) / \hbar .
+$$
+
+By the substitutions
+
+$$
+\chi = \phi \sqrt {r}, \qquad r = [ 2 \gamma_ {l} (n - 2) x ] ^ {2 / (n - 3)}
+$$
+
+it can be brought to the form
+
+$$
+\frac {\mathrm{d} ^ {2} \phi}{\mathrm{d} x ^ {2}} + \frac {1}{x} \frac {\mathrm{d} \phi}{\mathrm{d} x} - \left(1 + \frac {1}{(n - 2) ^ {2} x ^ {2}}\right) \phi = 0,
+$$
+
+i.e. Bessel's equation of order $1/(n-2)$ , with imaginary argument $ix$ . The solution which vanishes at $r=0$ (i.e. $x=\infty$ ) is, apart from a constant factor,
+
+$$
+\chi = \sqrt {r} H _ {1 / (n - 2)} ^ {(1)} (2 i \gamma r ^ {- (n - 2) / 2} / (n - 2)).
+$$
+
+Using the well-known formulae
+
+$$
+\begin{array}{r} H _ {p} ^ {(1)} (z) = i [ e ^ {- i p s} J _ {p} (z) - J _ {- p} (z) ] / \sin p \pi , \\ J _ {p} (z) \approx z ^ {p} / 2 ^ {p} \Gamma (p + 1) \qquad (z \ll 1), \end{array}
+$$
+
+we obtain for the function $\chi$ at large distances ( $\gamma \ll r \ll 1/k$ ) the expression $\chi = \text{constant} \times (c_1 r + c_2)$ , and from the ratio $c_2/c_1$ we find the scattering amplitude
+
+$$
+f = - \left(\frac {\gamma}{n - 2}\right) ^ {2 / (n - 2)} \frac {\Gamma [ (n - 3) / (n - 2) ]}{\Gamma [ (n - 1) / (n - 2) ]}.
+$$
+
+[Source: Quantum Mechanics, §132, Problem 3, English PDF p. 564.]
+
+---

@@ -1,0 +1,117 @@
+## 题面
+
+> [中文第 5 卷 · §52 · 第 4 题 · 原书 PDF 第 153 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s52-problems.tex) / [英文第 5 卷 · §52 · 第 4 题 · 原书 PDF 第 174 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s52-problems.tex)
+
+求一氧化氮（NO）气体的磁化率。分子的电子基态项为 ${}^{2}\Pi$，即轨道角动量沿分子轴的投影大小为 $\Lambda=1$，电子总自旋为 $S=\tfrac12$。二重态两分量的能量间距 $\Delta$ 与温度 $T$ 相当。采用洪特 $a$ 型耦合及经典转动近似。取轴向轨道投影为 $+1$ 时，下分量的轴向自旋投影为 $\Sigma=-\tfrac12$，上分量为 $\Sigma=+\tfrac12$。能隙对应的温度为 $180\,\mathrm K$，即 $\Delta/k_{\mathrm B}=180\,\mathrm K$。推导中取 $k_{\mathrm B}=1$。
+
+提示：计算自旋跃迁矩阵元时，可用 $\hat{\mathbf S}=\boldsymbol{\sigma}/2$，并取泡利矩阵的量子化轴 $\zeta$ 沿分子轴。本题由 J. H. Van Vleck 于 1928 年提出。
+
+## 解答
+
+### 解题思路
+
+温度与能隙相当，两个分量须按各自的玻尔兹曼权重计入。上分量有轴向永久磁矩；外场垂直于分子轴的分量还会混合两个自旋态，须另求由此产生的二阶能移。
+
+### 永久磁矩的贡献
+
+记下、上分量为 $|-\rangle,|+\rangle$，取能量为 $0,\Delta$。令 $q=e^{-\Delta/T}$，两分量有相同的统计权重，归一化热布居分别为
+
+$$
+p_-=\frac{1}{1+q},\qquad p_+=\frac{q}{1+q}.
+$$
+
+取外场 $H$ 沿 $z$ 轴，$\mathbf n$ 为分子轴单位向量，$\theta$ 为 $\mathbf n$ 与 $z$ 轴的夹角。记 $\beta$ 为玻尔磁子。有轴向投影 $\Lambda,\Sigma$ 的电子态，其磁矩沿 $z$ 的对角矩阵元为 $-\beta(\Lambda+2\Sigma)\cos\theta$。因此
+
+$$
+m_{--}=0,\qquad m_{++}=-2\beta\cos\theta.
+$$
+
+若计入轴向投影同时反号的伴随态，其磁矩平方相同。零场取向均匀，$\overline{\cos^2\theta}=1/3$，于是热布居和取向变化给出的贡献为
+
+$$
+\chi_{\mathrm{diag}}
+=\frac{1}{T}\bigl(p_-\overline{|m_{--}|^2}+p_+\overline{|m_{++}|^2}\bigr)
+=\frac{4\beta^2}{3T}\frac{q}{1+q}.
+$$
+
+### 自旋混合的贡献与总磁化率
+
+两个分量在所取的一对态中有相同的轨道部分和正交的自旋部分。$\hat L_z$ 只作用于轨道部分，其跃迁矩阵元正比于 $\langle +\tfrac12|-\tfrac12\rangle=0$。因此英文材料中说轨道矩阵元非零的那一句应改为零。
+
+取分子坐标系的 $\zeta$ 轴沿 $\mathbf n$，选 $\xi$ 轴使实验室的 $z$ 方向可写为 $\hat{\mathbf z}=\cos\theta\,\hat{\boldsymbol\zeta}-\sin\theta\,\hat{\boldsymbol\xi}$。在 $\Sigma=+\tfrac12,-\tfrac12$ 的基底中，
+
+$$
+2\hat S_z=\sigma_\zeta\cos\theta-\sigma_\xi\sin\theta,\qquad
+\sigma_\zeta=\begin{pmatrix}1&0\\0&-1\end{pmatrix},
+\qquad
+\sigma_\xi=\begin{pmatrix}0&1\\1&0\end{pmatrix}.
+$$
+
+中文脚注的对角矩阵应标为 $\sigma_\zeta$，英文材料所说的实验室自旋分量应为 $2\hat S_z$。由上式得到 $\langle +|2\hat S_z|-\rangle=-\sin\theta$，所以 $|m_{+-}|^2=\beta^2\sin^2\theta$。磁场扰动 $-H\hat m_z$ 使下、上分量的二阶能移分别为 $-H^2|m_{+-}|^2/\Delta$ 和 $+H^2|m_{+-}|^2/\Delta$。磁化率是自由能对 $H$ 的负二阶导数，因此用零场布居平均这两个能移，并用 $\overline{\sin^2\theta}=2/3$，得到
+
+$$
+\chi_{\mathrm{mix}}
+=\frac{2}{\Delta}(p_--p_+)\overline{|m_{+-}|^2}
+=\frac{4\beta^2}{3\Delta}\frac{1-q}{1+q}.
+$$
+
+忽略其他电子项及显式二次磁场项后，两项相加给出每个 NO 分子的磁化率
+
+$$
+\boxed{
+\chi=
+\frac{4\beta^2}{3T}\frac{e^{-\Delta/T}}{1+e^{-\Delta/T}}
++\frac{4\beta^2}{3\Delta}\frac{1-e^{-\Delta/T}}{1+e^{-\Delta/T}}
+=\frac{\beta^2}{3T}
+\frac{4[1-e^{-x}(1-x)]}{x(1+e^{-x})},
+\qquad x=\frac{\Delta}{T}.
+}
+$$
+
+当 $\Delta/T\gg1$ 且转动仍可作经典处理时，上分量的永久磁矩贡献受到指数抑制，剩下 $\chi\simeq4\beta^2/(3\Delta)$。当 $\Delta/T\ll1$ 时，两项各趋于 $2\beta^2/(3T)$，总系数与 $\Lambda^2+4S(S+1)=4$ 一致。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. Here, in the averaging in (52.6), we have to take account of both components of the doublet level with different Boltzmann factors. The diagonal matrix elements of the magnetic moment for the two states $|\varLambda\Sigma\rangle$ are
+
+$$
+\begin{array}{l} \langle 1, - \frac {1}{2} | L + 2 S | 1, - \frac {1}{2} \rangle = 1 n - 2 \cdot \frac {1}{2} n = 0, \\ \langle 1, \frac {1}{2} | L + 2 S | 1, \frac {1}{2} \rangle = 2 n. \end{array}
+$$
+
+Hence
+
+$$
+\overline {{{A ^ {2}}}} = \frac {4 \beta^ {2}}{3} \frac {e ^ {- \Delta / T}}{1 + e ^ {- \Delta / T}}.
+$$
+
+The operator $\hat{L}$ has non-zero matrix elements for transitions between these two states, since $\Sigma$ changes in the transition but not $\Lambda$ . The non-diagonal matrix elements of the operator $2\hat{S}_x$ are
+
+$$
+\langle 1, \frac {1}{2} | 2 S _ {z} | 1, - \frac {1}{2} \rangle = \langle 1, - \frac {1}{2} | 2 S _ {z} | 1, \frac {1}{2} \rangle = - 1 \cdot \sin \theta ,
+$$
+
+where $\theta$ is the angle between $n$ and the $z$ -axis. $^{\ddagger}$ According to (52.5) (where we again neglect the second term),
+
+$$
+\bar {B} = \frac {2 \beta^ {2}}{\Delta} \cdot \frac {2}{3} \frac {1 - e ^ {- \Delta / T}}{1 + e ^ {- \Delta / T}},
+$$
+
+the factor $\frac{2}{3}$ coming from the averaging of $\sin^{2}\theta$ . The complete expression for the susceptibility becomes
+
+$$
+\chi = \frac {\beta^ {2}}{3 T} f (\Delta / T), \quad f (x) = \frac {4 [ 1 - e ^ {- x} (1 - x) ]}{x (1 + e ^ {- x})}.
+$$
+
+$^{\dagger}$ It is $180^{\circ}$ . The lower and upper doublet components correspond to axial spin components $\Sigma = -\frac{1}{2}$ and $+\frac{1}{2}$ respectively. The term is case a.
+
+$^{\ddagger}$ The operator $S = \frac{1}{2}\sigma$ , where $\sigma$ represents the Pauli matrices with quantisation along the axis of the molecule, i.e.
+
+$$
+\sigma_ {\zeta} = \left( \begin{array}{c c} 1 & 0 \\ 0 & - 1 \end{array} \right)
+$$
+
+if the coordinates are $\xi, \eta, \zeta$ with the $\zeta$ -axis along $\mathbf{n}$ .
+
+---

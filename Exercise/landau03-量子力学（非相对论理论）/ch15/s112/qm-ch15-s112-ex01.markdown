@@ -1,0 +1,195 @@
+## 题面
+
+> [中文第 3 卷 · §112 · 第 1 题 · 原书 PDF 第 430 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch15-ex-s112-problems.tex) / [英文第 3 卷 · §112 · 第 1 题 · 原书 PDF 第 474 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch15-ex-s112-problems.tex)
+
+求电子在均匀磁场中的定态波函数，要求电子沿磁场方向的动量和轨道角动量都具有确定值。采用高斯单位制，电子电荷为 $e=-|e|$，质量记为 $M$。略去自旋与磁场的耦合。
+
+## 解答
+
+### 解题思路
+
+取对称规范，使哈密顿量同时具有沿磁场的平移对称性和绕磁场的转动对称性，便可先确定 $z$ 与 $\varphi$ 方向的波函数。剩下的径向方程在原点须正则，在无穷远须平方可积，这两个条件一起确定能量和径向波函数。
+
+### 分离轴向和角向变量
+
+取 $\mathbf H=H\hat{\mathbf z}$，$H>0$。在柱坐标 $(\rho,\varphi,z)$ 中选
+
+$$
+A_\varphi=\frac{H\rho}{2},\qquad A_\rho=A_z=0,\qquad
+\omega_H=\frac{|e|H}{Mc}.
+$$
+
+由最小耦合 $\hat{\mathcal H}=(\hat{\mathbf p}-e\mathbf A/c)^2/(2M)$ 得
+
+$$
+\hat{\mathcal H}
+=-\frac{\hbar^2}{2M}\nabla^2
++\frac{\omega_H}{2}\hat L_z
++\frac{M\omega_H^2\rho^2}{8},
+\qquad \hat L_z=-i\hbar\partial_\varphi .
+$$
+
+交叉项的正号来自电子的负电荷。这里的角动量是对称规范中的正则轨道角动量，即绕 $z$ 轴转动的生成元。轴向动量因 $A_z=0$ 同时也是轴向机械动量。取轴向动量本征值为 $p_z$、角动量本征值为 $\hbar m$，其中 $m\in\mathbb Z$ 保证方位角方向的单值性。采用 $\delta(p_z-p_z')$ 归一化的轴向平面波，可写成
+
+$$
+\psi(\rho,\varphi,z)
+=\frac{e^{im\varphi}}{\sqrt{2\pi}}\,
+ \frac{e^{ip_z z/\hbar}}{\sqrt{2\pi\hbar}}\,
+ R(\rho).
+$$
+
+代入定态薛定谔方程得
+
+$$
+\frac{\hbar^2}{2M}
+\left(R''+\frac{R'}{\rho}-\frac{m^2}{\rho^2}R\right)
++\left(E-\frac{p_z^2}{2M}
+-\frac{\hbar\omega_Hm}{2}
+-\frac{M\omega_H^2\rho^2}{8}\right)R=0.
+$$
+
+### 径向方程与能量量子化
+
+定义磁长 $a_H=\sqrt{\hbar/(M\omega_H)}$、无量纲变量 $\xi=\rho^2/(2a_H^2)$ 及参数
+
+$$
+\beta=\frac{E-p_z^2/(2M)}{\hbar\omega_H}-\frac m2.
+$$
+
+由于 $d/d\rho=(\rho/a_H^2)d/d\xi$，径向方程变成
+
+$$
+\xi \frac{d^2R}{d\xi^2}+\frac{dR}{d\xi}
++\left(-\frac{\xi}{4}+\beta-\frac{m^2}{4\xi}\right)R=0.
+$$
+
+在原点，指标方程给出幂次 $\pm |m|/2$，正则性选取正号。$m=0$ 时的第二解在原点按 $\log\xi$ 发散，也由正则性排除。在无穷远，平方可积的解须取衰减的指数因子 $e^{-\xi/2}$。记 $s=|m|$，代入 $R=e^{-\xi/2}\xi^{s/2}w(\xi)$ 得
+
+$$
+\xi w''+(s+1-\xi)w'
++\left(\beta-\frac{s+1}{2}\right)w=0.
+$$
+
+在原点正则的 $w$ 与合流超几何函数 ${}_1F_1((s+1)/2-\beta;\,s+1;\,\xi)$ 成正比。通常该函数在正实轴无穷远含 $e^\xi$ 增长项，乘回 $e^{-\xi/2}$ 后仍发散。只有当第一个参数为非正整数 $-n_\rho$ 时，级数截断为多项式而消除增长项。因此
+
+$$
+E_{n_\rho m p_z}
+=\frac{p_z^2}{2M}
++\hbar\omega_H\left(n_\rho+\frac{|m|+m}{2}+\frac12\right),
+\qquad n_\rho=0,1,2,\ldots .
+$$
+
+横向朗道量子数为 $n_\rho+\max(m,0)$。特别是 $m\le0$ 时，固定 $n_\rho$ 的能量与 $m$ 无关，这也核对了由电子电荷决定的 $m$ 项符号。
+
+### 归一化的波函数
+
+$\rho\,d\rho=a_H^2\,d\xi$。用广义拉盖尔多项式 $L_n^{(s)}$ 表示截断的超几何函数，
+
+$$
+{}_1F_1(-n;\,s+1;\,\xi)
+=\frac{n!\,s!}{(n+s)!}\,L_n^{(s)}(\xi).
+$$
+
+利用拉盖尔多项式的平方范数
+
+$$
+\int_0^\infty e^{-\xi}\xi^s
+\bigl(L_n^{(s)}(\xi)\bigr)^2\,d\xi
+=\frac{(n+s)!}{n!},
+$$
+
+得到满足 $\int_0^\infty |R_{n_\rho m}|^2\rho\,d\rho=1$ 的径向函数
+
+$$
+R_{n_\rho m}(\rho)
+=\frac{1}{a_H}\sqrt{\frac{n_\rho!}{(n_\rho+|m|)!}}\,
+e^{-\xi/2}\xi^{|m|/2}L_{n_\rho}^{(|m|)}(\xi),
+\qquad
+\xi=\frac{\rho^2}{2a_H^2}.
+$$
+
+乘上前面的角向和轴向因子，即得所求的定态空间波函数。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. In cylindrical polar coordinates $\rho, \phi, z$ with the $z$ -axis, on the direction of the field, the vector potential has components $A_{\phi} = \frac{1}{2} H\rho$ , $A_{z} = A_{p} = 0$ , and Schrödinger's equation is
+
+$$
+- \frac {\hbar^ {2}}{2 M} \left[ \frac {1}{\rho} \frac {\partial}{\partial \rho} \left(\rho \frac {\partial \psi}{\partial \rho}\right) + \frac {\partial^ {2} \psi}{\partial z ^ {2}} + \frac {1}{\rho^ {2}} \frac {\partial^ {2} \psi}{\partial \phi^ {2}} \right] - \frac {1}{2} i \hbar \omega_ {H} \frac {\partial \psi}{\partial \phi} + \frac {1}{\star} U \omega_ {H} ^ {2} \rho^ {2} \psi = E \psi\tag{1}
+$$
+
+We seek a solution in the form
+
+$$
+\psi = \frac {1}{\sqrt {(2 \pi)}} R (\rho) e ^ {i m \phi} e ^ {i p _ {z} z / \hbar},
+$$
+
+obtaining for the radial function the equation
+
+$$
+\frac {\hbar^ {2}}{2 M} \bigg (R ^ {\prime \prime} + \frac {R ^ {\prime}}{\rho} - \frac {m ^ {2} R}{\rho^ {2}} \bigg) + \bigg [ E - \frac {p _ {z} ^ {2}}{2 M} - \frac {1}{8} M \omega_ {H} ^ {2} \rho^ {2} - \frac {1}{2} h \omega_ {H} m \bigg ] R = 0.
+$$
+
+† For, in classical motion in a circle of radius $cmv_{t}/eH$ (where $v_{t}$ is the projection of the velocity on the xy-plane; see Fields, §21), we have
+
+$$
+y _ {0} = - c p _ {z} / e H = - c m v _ {z} / e H + y.
+$$
+
+It is evident from this that $y_0$ is the $y$ coordinate of the centre of the circle. The other coordinate is
+
+$$
+x _ {0} = c m v _ {y} / e H + x = c p _ {y} / e H + x.
+$$
+
+Defining a new independent variable $\xi = (M\omega_H / 2\hbar)\rho^2$ , we can write this equation in the form
+
+$$
+\xi R ^ {\prime \prime} + R ^ {\prime} + \left(- \frac {1}{4} \xi + \beta - \frac {m ^ {2}}{4 \xi}\right) R = 0,
+$$
+
+$$
+\beta = \frac {1}{h \omega_ {H}} \left(E - \frac {p _ {z} ^ {2}}{2 M}\right) - \frac {1}{2} m.
+$$
+
+As $\xi \to \infty$ the required function behaves as $e^{-i\xi}$ , and for $\xi \to 0$ as $\xi^{[m] / 2}$ . Accordingly we seek a solution in the form
+
+$$
+R (\xi) = e ^ {- \xi^ {\prime 2}} \xi^ {1 m ^ {\prime \prime} 2} w (\xi);
+$$
+
+the equation for $w(\xi)$ is satisfied by the confluent hypergeometric function
+
+$$
+w = F \{- (\beta - \frac {1}{2} | m | - \frac {1}{2}), | m | + 1, \xi \}.
+$$
+
+If the wave function is everywhere finite, the quantity $\beta - \frac{1}{2} |m| - \frac{1}{2}$ must be a non-negative integer $n_{\rho}$ . The energy levels are then given by the formula
+
+$$
+E = \hbar \omega_ {H} (n _ {\rho} + \frac {1}{2} | m | + \frac {1}{2} m + \frac {1}{2}) + \frac {p z ^ {2}}{2 M},
+$$
+
+which is equivalent to (112.7). The corresponding radial wave functions are
+
+$$
+\begin{array}{r l} {R _ {n \rho m} (\rho) = \frac {1}{a _ {H} ^ {1 - 1 m !} | m | !} \bigg [ \frac {(| m | + n _ {\rho}) !}{2 ^ {1 m !} n _ {\rho} !} \bigg ] ^ {1 / 2} \exp \bigg (- \frac {\rho^ {2}}{4 a _ {H} ^ {2}} \bigg) \rho^ {1 m!} \times} & \\ {\times F (- n _ {\rho}, | m | + 1, \rho^ {2} 2 a _ {H} ^ {- 2}),} & \end{array}\tag{2}
+$$
+
+where $a_{H} = \sqrt{(\hbar / M\omega_{H})}$ ; these are normalized by the condition
+
+$$
+\int_ {0} ^ {\infty} R ^ {2} \rho d \rho = 1.
+$$
+
+The hypergeometric function is here a generalized Laguerre polynomial.
+
+Original footnotes
+
+$\dagger$ The electron charge is written as $e = -|e|$ , and the electron mass is denoted by $M$ to distinguish it from the angular momentum $m$ . The spin term is unimportant in this problem, and is omitted.
+
+[Source: Quantum Mechanics, §112, Problem 1, English PDF pp. 474–475.]
+
+---

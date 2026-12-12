@@ -1,0 +1,116 @@
+## 题面
+
+> [中文第 5 卷 · §102 · 第 1 题 · 原书 PDF 第 285 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch10-ex-s102-problems.tex) / [英文第 5 卷 · §102 · 第 1 题 · 原书 PDF 第 326 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch10-ex-s102-problems.tex)
+
+双原子气体的每个分子由两个相同的原子组成，分子在基态没有自旋和轨道角动量。求该气体在高温下的离解度。
+
+## 解答
+
+### 解题思路
+
+先用离解度表示原子和分子的分压，再由化学平衡条件求分压之比 $P_2/P_1^2$。计算这一比值时，要把分子的转动和振动纳入配分函数，并计入两个相同原子带来的转动对称因子。
+
+### 离解度与分压的关系
+
+反应为 $A_2\rightleftharpoons 2A$。用下标 $1$ 和 $2$ 分别标记原子和分子，粒子数分别为 $N_1$ 和 $N_2$。若全部原子都结合成分子，分子数为 $N_0=N_2+N_1/2$。于是离解度及两组分的粒子数为
+
+$$
+\alpha=\frac{N_1}{2N_0},\qquad
+N_1=2\alpha N_0,\qquad N_2=(1-\alpha)N_0.
+$$
+
+在经典理想混合气体近似下，总压强为 $P$，分压为 $P_i=PN_i/(N_1+N_2)$。定义平衡常数 $K_P(T)=P_2/P_1^2$，则
+
+$$
+K_P(T)=\frac{N_2(N_1+N_2)}{PN_1^2}
+=\frac{(1-\alpha)(1+\alpha)}{4P\alpha^2}.
+$$
+
+解出离解度，
+
+$$
+\boxed{\alpha=\frac{1}{\sqrt{1+4PK_P(T)}}}.
+$$
+
+### 由高温配分函数求平衡常数
+
+取 $k_{\mathrm B}=1$。设原子质量为 $m$，原子和分子的基态能量分别为 $\varepsilon_{01}$ 和 $\varepsilon_{02}$，离解能为 $\varepsilon_0=2\varepsilon_{01}-\varepsilon_{02}>0$。用 $f_i(T)$ 表示单位体积的单粒子配分函数，能量以各自的基态为零。由经典理想气体的自由能求得化学势
+
+$$
+\mu_i=\varepsilon_{0i}+T\ln\frac{P_i}{T f_i(T)}.
+$$
+
+设 $g_1$ 为热可及的原子基态多重态的统计权重。若温度足以覆盖基态项的精细结构分裂，而更高电子项的布居仍可忽略，则 $g_1=(2S+1)(2L+1)$，其中 $S$ 和 $L$ 是原子的自旋和轨道角动量量子数。原子的配分函数只有平动因子与该统计权重，
+
+$$
+f_1(T)=g_1\left(\frac{mT}{2\pi\hbar^2}\right)^{3/2}.
+$$
+
+设 $I$ 为分子绕垂直于分子轴的轴的转动惯量，$\omega$ 为振动角频率。分子质量为 $2m$，电子基态的简并因子取 $1$。在转动和振动均可取高温极限、分子仍可用刚性转子和谐振子描述的温区，
+
+$$
+f_2(T)\simeq
+\left(\frac{2mT}{2\pi\hbar^2}\right)^{3/2}
+\frac{IT}{\hbar^2}
+\frac{T}{\hbar\omega}.
+$$
+
+其中转动因子来自异核刚性转子的高温值 $2IT/\hbar^2$ 除以同核分子的对称数 $2$。交换两端的相同原子给出同一分子取向。振动能从振动基态起计，其配分因子 $1/(1-\exp[-\hbar\omega/T])$ 在 $T\gg\hbar\omega$ 时约为 $T/(\hbar\omega)$。这里的转动和振动因子分别贡献一个 $T$，与每粒子定压比热 $c_{p1}=5/2$、$c_{p2}=9/2$ 相符。
+
+化学平衡要求 $\mu_2=2\mu_1$。代入两组分的化学势并整理，得到
+
+$$
+\ln\!\left(\frac{P_2}{P_1^2}\frac{Tf_1(T)^2}{f_2(T)}\right)
+=\frac{\varepsilon_0}{T},
+\qquad
+K_P(T)=\frac{f_2(T)}{Tf_1(T)^2}
+\exp\!\left(\frac{\varepsilon_0}{T}\right).
+$$
+
+最后把 $f_1$ 和 $f_2$ 代入，得
+
+$$
+\boxed{K_P(T)\simeq
+\frac{8\pi^{3/2}I}{g_1^2\omega m^{3/2}\sqrt T}
+\exp\!\left(\frac{\varepsilon_0}{T}\right)}.
+$$
+
+此式与上面的 $\alpha$ 公式共同给出离解度。$K_P$ 具有压强倒数的量纲。离解能取正时，降低温度会增大指数因子，使分子更占优势。在给定温度下，降低总压强则增大离解度。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The reaction has the form $A_{2}=2A$ . In these Problems, we shall use the suffixes 1 and 2 to denote quantities relating respectively to the atomic (A)
+
+and molecular $(\mathrm{A}_{2})$ components of the mixture. The degree of dissociation is defined as the ratio $\alpha = N_{1}/2N_{0}$ of the number $\frac{1}{2}N_{1}$ of dissociated molecules to the total number of molecules (that would exist in a non-dissociating gas) $N_{0} = N_{2} + \frac{1}{2}N_{1}$ . In accordance with the law of mass action (102.3), we have
+
+$$
+\frac {P _ {2}}{P _ {1} ^ {2}} = \frac {N _ {2} (N _ {1} + N _ {2})}{P N _ {1} ^ {2}} = \frac {1 - \alpha^ {2}}{4 \alpha^ {2} P} = K _ {P} (T),\tag{1}
+$$
+
+whence
+
+$$
+\alpha = [ 1 + 4 P K _ {P} (T) ] ^ {- 1 / 2}.
+$$
+
+The equilibrium constant $K_{P}$ is found by substituting in (102.6) the specific heats $c_{p1} = \frac{5}{2}$ , $c_{p2} = \frac{9}{2}$ and the chemical constants
+
+$$
+\zeta_ {1} = \log \left[ g _ {1} (m / 2 \pi \hbar^ {2}) ^ {3 / 2} \right], \quad \zeta_ {2} = \log \left[ (I / \hbar^ {6} \omega) (m / \pi) ^ {3 / 2} \right]
+$$
+
+(see (45.4), (46.4), (49.8)), where m is the mass of the atom A, and $g_{1}$ the statistical weight of the ground state of the atom A; at sufficiently high temperatures $g_{1} = (2S + 1)(2L + 1)$ , where S and L are the spin and orbital angular momentum of the atom. $^{\dagger}$
+
+The result is
+
+$$
+K _ {P} (T) = \frac {8 I \pi^ {3 / 2}}{g _ {1} ^ {2} \omega m ^ {3 / 2} T ^ {1 / 2}} e ^ {z _ {0} / T},\tag{2}
+$$
+
+where $\varepsilon = 2\varepsilon_{01} - \varepsilon_{02}$ is the dissociation energy of the molecule.
+
+$^{\dagger}$ See the footnote to § 104.
+
+---

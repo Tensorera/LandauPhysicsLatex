@@ -1,0 +1,48 @@
+\setcounter{section}{12}\section{板的纵向形变}\label{sec:13}
+
+% Source PDF p. 65
+纵向形变是薄板形变的一种特殊形式,形变发生在板平面内,没有弯曲伴随.现在我们来推导描述这种形变的平衡方程.
+
+如果板足够薄,则沿着板厚度的形变可以认为是均匀的.这时应变张量只是 \(x\) 和 \(y\) 的函数(取板平面为 \(xy\) 平面)而与 \(z\) 无关.板的纵向形变通常由作用在板边缘上的力或由板平面内作用的体力引起.此时在板的两个表面上的边界条件为: \(\sigma_{ik}n_k = 0\).又由于法向矢量与 \(z\) 轴方向相同,故有 \(\sigma_{iz} = 0\),即
+\begin{equation*}\archiveformula{\sigma_{x z} = \sigma_{y z} = \sigma_{z z} = 0.}\end{equation*}
+
+应当指出，在以下的近似理论中，即使拉伸外力直接作用于板的表面上，上述条件仍然有效，这是因为这些力与板内的纵向应力 \((\sigma_{xx}, \sigma_{yy}, \sigma_{xy})\) 相比全部都是小量。由于 \(\sigma_{xz}, \sigma_{yz}, \sigma_{zz}\) 在边界上等于零，故在整个板的小厚度上，它们也将是小量。因此我们可以近似地认为在板的整个体积内这些量都等于零。
+
+令表达式\eqref{eq:11.2}等于零,得到如下关系:
+% Source PDF p. 66
+\begin{equation*}\archiveformula{u_{z z} = - \frac{\sigma}{1 - \sigma} (u_{x x} + u_{y y}), u_{x z} = u_{y z} = 0.}\tag{13.1}\label{eq:13.1}\end{equation*}
+
+将它们代入一般公式\eqref{eq:5.13}，即得应力张量中异于零的分量为
+\begin{equation*}\archiveformula{\left. \begin{array}{l} \sigma_{x x} = \frac{E}{1 - \sigma^{2}} \left(u_{x x} + \sigma u_{y y}\right), \\ \sigma_{y y} = \frac{E}{1 - \sigma^{2}} \left(u_{y y} + \sigma u_{x x}\right), \\ \sigma_{x y} = \frac{E}{1 + \sigma} u_{x y}. \end{array} \right\}}\tag{13.2}\label{eq:13.2}\end{equation*}
+
+应当注意,借助于形式代换
+\begin{equation*}\archiveformula{E \rightarrow \frac{E}{1 - \sigma^{2}}, \quad \sigma \rightarrow \frac{\sigma}{1 - \sigma},}\tag{13.3}\label{eq:13.3}\end{equation*}
+
+上述表达式即转换为平面形变时(公式\eqref{eq:5.13}中令 \(u_{zz}=0\) )确定应力 \(\sigma_{xx},\sigma_{xy}\) ， \(\sigma_{yy}\) 和形变 \(u_{xx},u_{yy},u_{zz}\) 之间关系的表达式.
+
+通过这种方式把位移 \(u_{z}\) 完全消去后，我们可简单地把板视为无厚度的二维介质(弹性平面)来研究，或者说，位移矢量 \(\pmb{u}\) 是只有两个分量 \(u_{x}\) 和 \(u_{y}\) 的二维矢量.如果 \(P_{x}\) 和 \(P_{y}\) 是作用于板的单位面积上的体积力的分量，则一般平衡方程为
+\begin{equation*}\archiveformula{\begin{array}{r l} & h \left(\frac{\partial \sigma_{x x}}{\partial x} + \frac{\partial \sigma_{x y}}{\partial y}\right) + P_{x} = 0, \\ & h \left(\frac{\partial \sigma_{y x}}{\partial x} + \frac{\partial \sigma_{y y}}{\partial y}\right) + P_{y} = 0. \end{array}}\end{equation*}
+
+将表达式\eqref{eq:13.2}代入上式,即得到如下形式的平衡方程:
+\begin{equation*}\archiveformula{\left. \begin{array}{l} E h \left[ \frac{1}{1 - \sigma^{2}} \frac{\partial^{2} u_{x}}{\partial x^{2}} + \frac{1}{2 (1 + \sigma)} \frac{\partial^{2} u_{x}}{\partial y^{2}} + \frac{1}{2 (1 - \sigma)} \frac{\partial^{2} u_{y}}{\partial x \partial y} \right] + P_{x} = 0, \\ E h \left[ \frac{1}{1 - \sigma^{2}} \frac{\partial^{2} u_{y}}{\partial y^{2}} + \frac{1}{2 (1 + \sigma)} \frac{\partial^{2} u_{y}}{\partial x^{2}} + \frac{1}{2 (1 - \sigma)} \frac{\partial^{2} u_{x}}{\partial x \partial y} \right] + P_{y} = 0. \end{array} \right\}}\tag{13.4}\label{eq:13.4}\end{equation*}
+
+这组方程可以写为二维矢量形式：
+\begin{equation*}\archiveformula{\nabla \nabla \cdot \boldsymbol{u} - \frac{1 - \sigma}{2} \nabla \times \nabla \times \boldsymbol{u} = - P \frac{1 - \sigma^{2}}{E h},}\tag{13.5}\label{eq:13.5}\end{equation*}
+式中所有的矢量算子都应理解为二维算子.
+
+特别是,不存在体力时平衡方程为
+\begin{equation*}\archiveformula{\nabla \nabla \cdot \boldsymbol{u} - \frac{1 - \sigma}{2} \nabla \times \nabla \times \boldsymbol{u} = 0.}\tag{13.6}\label{eq:13.6}\end{equation*}
+
+% Source PDF p. 67
+上述方程与沿 \(z\) 轴方向无限的物体的平面形变平衡方程 (\hyperref[sec:7]{\S~7})①的区别, 仅仅在于系数值不同 (按 \eqref{eq:13.3} 式代换). 像对平面形变一样, 这里也可引入由如下关系定义的应力函数:
+\begin{equation*}\archiveformula{\sigma_{x x} = \frac{\partial^{2} \chi}{\partial y^{2}}, \quad \sigma_{x y} = - \frac{\partial^{2} \chi}{\partial x \partial y}, \quad \sigma_{y y} = \frac{\partial^{2} \chi}{\partial x^{2}},}\tag{13.7}\label{eq:13.7}\end{equation*}
+
+它们自动满足如下形式的平衡方程：
+\begin{equation*}\archiveformula{\frac{\partial \sigma_{x x}}{\partial x} + \frac{\partial \sigma_{x y}}{\partial y} = 0, \quad \frac{\partial \sigma_{y x}}{\partial x} + \frac{\partial \sigma_{y y}}{\partial y} = 0.}\end{equation*}
+
+应力函数如前一样满足双调和方程,这是因为对于 \(\Delta\chi\) 有关系式:
+\begin{equation*}\archiveformula{\Delta \chi = \sigma_{x x} + \sigma_{y y} = \frac{E}{1 - \sigma} (u_{x x} + u_{y y}) = \frac{E}{1 - \sigma} \nabla \cdot \boldsymbol{u}.}\end{equation*}
+
+它与已有的平面形变关系式的区别只是式中的系数不同.
+
+在此我们要指出以下事实：当板受作用于边缘的已知力产生形变时，板内的应力分布与材料的弹性常量无关。实际上，弹性常量既没有包含在应力函数满足的双调和方程中，也没有包含在由应力函数确定应力分量 \(\sigma_{ik}\) 的公式\eqref{eq:13.7}中（因此也没有包含在板边缘的边界条件中）。

@@ -1,0 +1,128 @@
+\setcounter{section}{38}\section{层流边界层}\label{sec:39}
+
+% Source PDF p. 188
+我们已经不止一次提到一个事实: 很大的雷诺数等价于很小的黏度, 所以在这样的雷诺数下可以把流体看做理想流体. 然而, 这样的近似无论如何都不适用于固壁附近的流动. 对于理想流体, 边界条件只要求速度在被绕流物体表面的法向分量为零, 切向分量一般还是有限的. 但是对于真实的黏性流体, 速度在固壁上应当为零.
+
+由此可以得出结论: 在大雷诺数的情形下, 速度仅在紧贴壁面的很薄一层流体内才几乎完全降低到零. 这一层流体称为边界层, 它的特点是其中存在相当大的速度梯度. 边界层中的流动既可以是层流, 也可以是湍流. 我们在这里将研究层流边界层的性质. 当然, 边界层的界限并不明显, 从边界层中的层流流动到边界层之外的基本流动是连续过渡的.
+
+边界层内速度的下降终究是由黏性造成的, 即使 Re 很大, 也不能忽略黏性. 这在数学上表现为, 边界层内的速度梯度很大, 因而即使 \(\nu\) 很小, 运动方程中包含速度对坐标的导数的黏性项仍然很大\footnote{层流边界层理论的思想和基本方程是由普朗特提出的 (L. 普朗特, 1904).}.
+
+我们来推导层流边界层内的流体运动方程. 为了推导过程简单, 考虑物体的一部分表面是平面的情况并研究流体绕这部分表面的二维流动. 取该平面为 \(xz\) 平面, \(x\) 轴指向绕流方向. 速度分布与坐标 \(z\) 无关, 并且速度的 \(z\) 分量为零.
+
+% Source PDF p. 189
+在分量形式下, 我们把精确的纳维-斯托克斯方程和连续性方程写为
+\begin{equation*}\archiveformula{v_{x} \frac{\partial v_{x}}{\partial x} + v_{y} \frac{\partial v_{x}}{\partial y} = - \frac{1}{\rho} \frac{\partial p}{\partial x} + \nu \left(\frac{\partial^{2} v_{x}}{\partial x^{2}} + \frac{\partial^{2} v_{x}}{\partial y^{2}}\right),}\tag{39.1}\label{eq:39.1}\end{equation*}
+\begin{equation*}\archiveformula{v_{x} \frac{\partial v_{y}}{\partial x} + v_{y} \frac{\partial v_{y}}{\partial y} = - \frac{1}{\rho} \frac{\partial p}{\partial y} + \nu \left(\frac{\partial^{2} v_{y}}{\partial x^{2}} + \frac{\partial^{2} v_{y}}{\partial y^{2}}\right),}\tag{39.2}\label{eq:39.2}\end{equation*}
+\begin{equation*}\archiveformula{\frac{\partial v_{x}}{\partial x} + \frac{\partial v_{y}}{\partial y} = 0,}\tag{39.3}\label{eq:39.3}\end{equation*}
+这里假设流动是定常的, 所以没有写出对时间的导数.
+
+因为边界层很薄, 所以边界层内的流动显然大致平行于被绕流物体的表面, 即速度分量 \(v_{y}\) 远小于 \(v_{x}\) (这从连续性方程已经可以直接看出).
+
+速度沿 \(y\) 轴方向迅速变化——它在边界层厚度 \(\delta\) 量级的距离上发生显著变化。但是在 \(x\) 轴方向上，速度则缓慢变化，仅在本问题特征长度（例如物体的尺寸） \(l\) 量级的距离上才有显著变化。所以，速度对 \(y\) 的导数远大于它对 \(x\) 的导数。由此可知，在方程 \eqref{eq:39.1} 中可以忽略导数 \(\partial^2 v_x / \partial x^2\) ，因为它远小于 \(\partial^2 v_x / \partial y^2\) 。再对比方程 \eqref{eq:39.1} 和 \eqref{eq:39.2}，我们看出导数 \(\partial p / \partial y\) 远小于 \(\partial p / \partial x\) （其比值的量级为 \(v_y / v_x\) ）。在所考虑的近似下可以简单地取
+\begin{equation*}\archiveformula{\frac{\partial p}{\partial y} = 0,}\tag{39.4}\label{eq:39.4}\end{equation*}
+即认为在边界层内没有横向压强梯度. 换言之, 边界层内的压强等于基本流动中的压强 \(p(x)\), 所以在求解边界层问题时, 它是 \(x\) 的给定函数. 现在就可以把方程 \eqref{eq:39.1} 中的 \(\partial p / \partial x\) 写为 \(\mathrm{dp}(x) / \mathrm{dx}\), 这个导数还可以通过基本流动的速度 \(U(x)\) 表示出来. 因为边界层外部为势流, 所以伯努利方程 \(p + \rho U^2 / 2 = \text{const}\) 成立, 从而
+\begin{equation*}\archiveformula{\frac{1}{\rho} \frac{\mathrm{d} p}{\mathrm{d} x} = - U \frac{\mathrm{d} U}{\mathrm{d} x}.}\end{equation*}
+
+于是, 我们得到层流边界层的运动方程组——普朗特方程
+\begin{equation*}\archiveformula{v_{x} \frac{\partial v_{x}}{\partial x} + v_{y} \frac{\partial v_{x}}{\partial y} - \nu \frac{\partial^{2} v_{x}}{\partial y^{2}} = - \frac{1}{\rho} \frac{\mathrm{d} p}{\mathrm{d} x} = U \frac{\mathrm{d} U}{\mathrm{d} x},}\tag{39.5}\label{eq:39.5}\end{equation*}
+\begin{equation*}\archiveformula{\frac{\partial v_{x}}{\partial x} + \frac{\partial v_{y}}{\partial y} = 0.}\tag{39.6}\label{eq:39.6}\end{equation*}
+
+这些方程的边界条件要求速度在固壁处为零:
+\begin{equation*}\archiveformula{\text{ \text{在} } y = 0 \text{ \text{处} } v_{x} = v_{y} = 0.}\tag{39.7}\label{eq:39.7}\end{equation*}
+
+在远离固壁处, 纵向速度应当渐近地趋于基本流动的速度:
+\begin{equation*}\archiveformula{\text{ \text{当} } y \to \infty \text{ \text{时} } v_{x} = U (x)}\tag{39.8}\label{eq:39.8}\end{equation*}
+
+% Source PDF p. 190
+(不需要单独提出 \(v_{y}\) 在无穷远处的条件).
+
+可以很容易地证明, (对沿平面固壁的流动导出的) 方程 \eqref{eq:39.5}, \eqref{eq:39.6} 在二维绕流的更一般情况下 (即具有任意横截面的无限长柱体的横向绕流) 仍然有效. 这时, \(x\) 是从物体横截面边界上某点开始计算的沿该边界的长度, \(y\) 是离开物体表面的距离 (沿法线方向).
+
+设 \(U_{0}\) 是该问题的特征速度 (例如流向物体的来流在无穷远处的速度). 我们引入无量纲变量 \(x', y', v_x', v_y'\) 来代替坐标 \(x, y\) 和速度 \(v_x, v_y\), 相关定义为
+\begin{equation*}\archiveformula{x = l x^{\prime}, \quad y = \frac{l y^{\prime}}{\sqrt{R}}, \quad v_{x} = U_{0} v_{x}^{\prime}, \quad v_{y} = \frac{U_{0} v_{y}^{\prime}}{\sqrt{R e}}}\tag{39.9}\label{eq:39.9}\end{equation*}
+
+(并且相应地令 \(U = U_0U'\) ), 其中 \(Re = U_0l / \nu\). 于是, 方程 \eqref{eq:39.5}, \eqref{eq:39.6} 化为以下形式:
+\begin{equation*}\archiveformula{v_{x}^{\prime} \frac{\partial v_{x}^{\prime}}{\partial x^{\prime}} + v_{y}^{\prime} \frac{\partial v_{x}^{\prime}}{\partial y^{\prime}} - \frac{\partial^{2} v_{x}^{\prime}}{\partial y^{\prime 2}} = U^{\prime} \frac{\mathrm{d} U^{\prime}}{\mathrm{d} x^{\prime}}, \quad \frac{\partial v_{x}^{\prime}}{\partial x^{\prime}} + \frac{\partial v_{y}^{\prime}}{\partial y^{\prime}} = 0.}\tag{39.10}\label{eq:39.10}\end{equation*}
+
+这些方程 (以及它们的边界条件) 不包含黏度, 这表明它们的解与雷诺数无关. 因此, 我们得到一个重要结论: 当雷诺数变化时, 边界层内的整个流动图像仅仅经历了相似变换, 并且纵向距离和纵向速度保持不变, 而横向距离和横向速度反比于 \(\sqrt{Re}\) 变化.
+
+接下来还可以断定, 通过求解方程 \eqref{eq:39.10} 得到的无量纲速度 \(v_x', v_y'\) 既然与 \(Re\) 无关, 其量级必定为 1. 因此, 由公式 \eqref{eq:39.9} 可知
+\begin{equation*}\archiveformula{v_{y} \sim \frac{U_{0}}{\sqrt{R e}},}\tag{39.11}\label{eq:39.11}\end{equation*}
+即横向速度与纵向速度的比值反比于 \(\sqrt{Re}\). 对于边界层厚度 \(\delta\) 也可以得到这样的结果: 在无量纲坐标 \(x', y'\) 下, 厚度 \(\delta' \sim 1\), 而在实际坐标 \(x, y\) 下则有
+\begin{equation*}\archiveformula{\delta \sim \frac{l}{\sqrt{R e}}.}\tag{39.12}\label{eq:39.12}\end{equation*}
+
+我们把边界层方程应用于半无穷大平板的平面绕流 (H. 布拉修斯, 1908). 设平板与 \(x > 0\) 的 \(xz\) 半平面重合 (于是直线 \(x = 0\) 是平板的前缘). 在这种情况下, 基本流动的速度是常量: \(U = \text{const}\). 方程 \eqref{eq:39.5}, \eqref{eq:39.6} 化为
+\begin{equation*}\archiveformula{v_{x} \frac{\partial v_{x}}{\partial x} + v_{y} \frac{\partial v_{x}}{\partial y} = \nu \frac{\partial^{2} v_{x}}{\partial y^{2}}, \quad \frac{\partial v_{x}}{\partial x} + \frac{\partial v_{y}}{\partial y} = 0.}\tag{39.13}\label{eq:39.13}\end{equation*}
+
+我们已经看到, 在普朗特方程的解中, 量 \(v_{x} / U\) 和 \(v_{y}\sqrt{l / U\nu}\) 只能是 \(x' = x / l\) 和 \(y' = y\sqrt{U / l\nu}\) 的函数. 但是, 在半无穷大平板问题中没有任何特征长度参量 \(l\), 所以 \(v_{x} / U\) 只能依赖于 \(x'\) 和 \(y'\) 的某个不包含 \(l\) 的组合. 这样的组合是
+% Source PDF p. 191
+\begin{equation*}\archiveformula{\frac{y^{\prime}}{\sqrt{x^{\prime}}} = y \sqrt{\frac{U}{\nu x}}.}\end{equation*}
+
+至于 \(v_{y}\), 这里的乘积 \(v_{y}^{\prime}\sqrt{x^{\prime}}\) 应当是 \(y^{\prime} / \sqrt{x^{\prime}}\) 的函数.
+
+连续性方程给出了 \(v_{x}\) 与 \(v_{y}\) 之间的关系. 为了直接考虑这个关系, 我们按照定义 \eqref{eq:10.9} 引入流函数 \(\psi\):
+\begin{equation*}\archiveformula{v_{x} = \frac{\partial \psi}{\partial y}, \quad v_{y} = - \frac{\partial \psi}{\partial x}.}\tag{39.14}\label{eq:39.14}\end{equation*}
+与函数 \(v_{x}(x, y)\) 和 \(v_{y}(x, y)\) 的上述性质相对应的流函数具有以下形式:
+\begin{equation*}\archiveformula{\psi = \sqrt{x \nu U} f (\xi), \quad \xi = y \sqrt{\frac{U}{\nu x}}.}\tag{39.15}\label{eq:39.15}\end{equation*}
+
+于是，
+\begin{equation*}\archiveformula{v_{x} = U f^{\prime} (\xi), \quad v_{y} = \frac{1}{2} \sqrt{\frac{\nu U}{x}} (\xi f^{\prime} - f).}\tag{39.16}\label{eq:39.16}\end{equation*}
+即使没有求出函数 \(f\) 的定量表达式, 也可以得到一个重要结论. 纵向速度 \(v_{x}\) 在边界层中的分布是表征边界层内流动的基本量 (因为 \(v_{y}\) 很小). 纵向速度的值从平板表面上的 0 增加到 \(U\) 的一个确定分数, 后者对应着 \(\xi\) 的一个确定值. 所以可以断定, 被绕流平板上的边界层具有量级为
+\begin{equation*}\archiveformula{\delta \sim \sqrt{\frac{\nu x}{U}}}\tag{39.17}\label{eq:39.17}\end{equation*}
+的厚度 (边界层厚度被定义为 \(v_{x} / U\) 达到接近1的某个确定值时的 \(y\) 值). 因此, 边界层厚度逐渐增加, 它与到平板前缘的距离的平方根成正比.
+
+把 \eqref{eq:39.16} 代入 \eqref{eq:39.13} 中的第一个方程, 我们得到函数 \(f(\xi)\) 的方程:
+\begin{equation*}\archiveformula{f f^{\prime \prime} + 2 f^{\prime \prime \prime} = 0.}\tag{39.18}\label{eq:39.18}\end{equation*}
+
+边界条件 \eqref{eq:39.7}, \eqref{eq:39.8} 写为以下形式:
+\begin{equation*}\archiveformula{f (0) = f^{\prime} (0) = 0, \quad f^{\prime} (\infty) = 1}\tag{39.19}\label{eq:39.19}\end{equation*}
+
+(速度分布显然相对于平面 \(y = 0\) 对称, 所以考虑 \(y > 0\) 的一侧即可). 应当采用数值方法求解方程 \eqref{eq:39.18}. \hyperref[fig:27]{图27}给出这样得到的函数 \(f'(\xi)\). 我们看到, \(f'(\xi)\) 非常快地趋于它的极限值1. 对于很小的 \(\xi\), 函数 \(f(\xi)\) 本身的极限形式为
+\begin{equation*}\archiveformula{f (\xi) = \frac{1}{2} \alpha \xi^{2} + O (\xi^{5}), \quad \alpha = 0. 332.}\tag{39.20}\label{eq:39.20}\end{equation*}
+
+% Source PDF p. 192
+\phantomsection\label{fig:27}\archiveimage{0.527}{p0192-0546.jpg}\archivecaption{\hyperref[fig:27]{图27}}
+
+利用方程 \eqref{eq:39.18} 容易确认, 这个展开式不可能包含带有 \(\xi^3\) 和 \(\xi^4\) 的项. 当 \(\xi\) 很大时, 该函数的极限形式为
+\begin{equation*}\archiveformula{f (\xi) = \xi - \beta , \quad \beta = 1. 72,}\tag{39.21}\label{eq:39.21}\end{equation*}
+
+并且可以证明, 这个表达式的误差是指数衰减的.
+
+单位面积平板表面上的摩擦力等于
+\begin{equation*}\archiveformula{\sigma_{x y} = \eta \left. \frac{\partial v_{x}}{\partial y} \right|_{y = 0} = \eta \left(\frac{U^{3}}{x \nu}\right)^{1 / 2} f^{\prime \prime} (0),}\end{equation*}
+即
+\begin{equation*}\archiveformula{\sigma_{x y} = 0. 332 \sqrt{\frac{\eta \rho U^{3}}{x}}.}\tag{39.22}\label{eq:39.22}\end{equation*}
+
+如果平板长度为 \(l\) (沿 \(\pmb{x}\) 轴), 则单位宽度 (沿平板边缘) 平板上的总摩擦力等于
+\begin{equation*}\archiveformula{F = 2 \int_{0}^{l} \sigma_{x y} \mathrm{d} x = 1. 328 \sqrt{\eta \rho l U^{3}}}\tag{39.23}\label{eq:39.23}\end{equation*}
+
+(因为平板有两面, 所以出现因子 2)\footnote{边界层近似不能用于平板前缘附近, 那里 \(\delta \gtrsim x\). 不过, 这对于总摩擦力 \(F\) 的计算是无关紧要的, 因为相应积分在积分下限上收敛很快.}. 我们注意到, 摩擦力正比于来流速度的 3/2 次幂. 公式 \eqref{eq:39.23} 当然仅仅适用于足够长的平板, 这时雷诺数 Re = Ul/\(ν\) 才是足够大的. 通常引入阻力因子来代替阻力, 这是一个无量纲的比值
+\begin{equation*}\archiveformula{C = \frac{F}{2 l \cdot \rho U^{2} / 2}.}\tag{39.24}\label{eq:39.24}\end{equation*}
+
+对于平板的层流绕流, 按照 \eqref{eq:39.23}, 该因子反比于雷诺数的平方根:
+\begin{equation*}\archiveformula{C = 1. 328 R e^{- 1 / 2}.}\tag{39.25}\label{eq:39.25}\end{equation*}
+% Source PDF p. 193
+为了精确表征边界层的厚度, 可以引入一个被称为位移厚度的量 \(\delta^{*}\), 其定义为
+\begin{equation*}\archiveformula{U \delta^{*} = \int_{0}^{\infty} (U - v_{x}) \mathrm{d} y.}\tag{39.26}\label{eq:39.26}\end{equation*}
+
+把 \eqref{eq:39.16} 中的 \(v_{x}\) 代入此式, 我们有
+\begin{equation*}\archiveformula{\delta^{*} = \sqrt{\frac{x \nu}{U}} \int_{0}^{\infty} (1 - f^{\prime}) d \xi = \sqrt{\frac{x \nu}{U}} [ \xi - f (\xi) ]_{\xi \rightarrow \infty},}\end{equation*}
+
+再利用极限表达式 \eqref{eq:39.21} 则有
+\begin{equation*}\archiveformula{\delta^{*} = \beta \sqrt{\frac{x \nu}{U}} = 1. 72 \sqrt{\frac{x \nu}{U}}.}\tag{39.27}\label{eq:39.27}\end{equation*}
+
+定义式 \eqref{eq:39.26} 的右侧是与速度为 \(U\) 的均匀流相比时边界层中流量的“亏损”，所以可以说， \(\delta^{*}\) 是来流由于在平板边界层中减速而被向外排挤的距离。与此相关的一个情况是，边界层中的横向速度 \(v_{y}\) 在 \(y \to \infty\) 时并不趋于零，而是趋于一个有限值：
+\begin{equation*}\archiveformula{v_{y} = \frac{1}{2} \sqrt{\frac{\nu U}{x}} [ \xi f^{\prime} - f ]_{\xi \rightarrow \infty} = \frac{\beta}{2} \sqrt{\frac{\nu U}{x}} = 0. 86 \sqrt{\frac{\nu U}{x}}.}\tag{39.28}\label{eq:39.28}\end{equation*}
+
+上面得到的定量公式当然只适用于平板绕流的情况. 但是, 一些定性结果 (例如 \eqref{eq:39.11}, \eqref{eq:39.12}) 对于任意形状物体绕流的情况也成立, 这时应把 \(l\) 理解为物体在流动方向上的尺寸.
+
+我们再对两种情况的边界层作一些特别的说明. 如果一个 (半径很大的) 平面圆盘绕垂直于自身平面的轴旋转, 则为了估计边界层厚度, 应当把 \eqref{eq:39.17} 中的 \(U\) 替换为 \(\Omega x\) ( \(\Omega\) 是旋转角速度). 于是求出
+\begin{equation*}\archiveformula{\delta \sim \sqrt{\frac{\nu}{\Omega}}.}\tag{39.29}\label{eq:39.29}\end{equation*}
+
+我们看出, 可以认为边界层厚度在圆盘表面上处处相同 (与在 \hyperref[sec:23]{\S~23} 中得到的这个问题的精确解一致). 至于圆盘所受的摩擦力矩, 利用边界层方程进行计算当然会给出公式 \eqref{eq:23.4}, 因为这是一个完全精确的公式, 从而适用于任何 \(Re\) 下的层流.
+
+最后, 我们来考虑管道入口附近的层流边界层问题. 流体在进入管道时通常具有在整个横截面上几乎均匀的速度分布, 速度仅在边界层内才会降低. 随着流动的发展, 在距离入口越远的地方, 开始受到阻滞的流体层就越接近轴线. 因为流量必须保持不变, 所以流动的中心部分 (这里仍然具有几乎均匀的速度分布) 在半径不断缩小的同时会不断加速, 直到渐近地形成泊肃叶速度分布为止. 因此, 泊肃叶速度分布只能出现在足够远离管道入口的位置. 容易确定这样的所谓入口段的长度 \(l\) 的量级. 其实, 在到入口的距离为 \(l\) 处, 边界层厚度和管道半径 \(a\) 具有同样的量级, 所以边界层仿佛充满了整个横截面. 在 \eqref{eq:39.17} 中令 \(x \sim l\) 和 \(\delta \sim a\), 我们就得到
+% Source PDF p. 194
+\begin{equation*}\archiveformula{l \sim \frac{a^{2} U}{\nu} \sim a R e.}\tag{39.30}\label{eq:39.30}\end{equation*}
+
+因此, 入口段的长度正比于雷诺数①.

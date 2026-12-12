@@ -1,0 +1,93 @@
+## 题面
+
+> [中文第 5 卷 · §147 · 第 1 题 · 原书 PDF 第 429 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch14-ex-s147-problems.tex) / [英文第 5 卷 · §147 · 第 1 题 · 原书 PDF 第 500 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch14-ex-s147-problems.tex)
+
+在朗道理论的适用范围内，求热容的一阶涨落修正。（А. П. Леванюк，1963 年）
+
+## 解答
+
+### 解题思路
+
+取无外场的对称相，把各独立傅里叶模式视为高斯涨落，先求它们对热力学势的贡献。对温度求两次导数后，临界附近最强的项来自长波模式，可用它与朗道热容跃变的大小比较来判断近似何时适用。
+
+### 高斯涨落对热力学势的贡献
+
+取 $k_{\mathrm B}=1$。在固定压强下令 $t=T-T_c>0$，并用 $\alpha t\,\eta^2+b\eta^4+g|\nabla\eta|^2$ 表示朗道势密度中与序参量有关的项，其中 $\alpha,b,g>0$。对称相的平衡序参量为零，一阶涨落修正只需在高斯积分中保留二次项。记
+
+$$
+M_k=\alpha t+gk^2.
+$$
+
+实序参量满足 $\eta_{-\mathbf k}=\eta_{\mathbf k}^*$，每一对 $\pm\mathbf k$ 只包含一个独立复振幅。把振幅归一化为使该对模式的能量为 $M_k(x_{\mathbf k}^2+y_{\mathbf k}^2)$，其积分为
+
+$$
+\int_{\mathbb R^2} \mathrm dx_{\mathbf k}\,\mathrm dy_{\mathbf k}\,
+e^{-M_k(x_{\mathbf k}^2+y_{\mathbf k}^2)/T}
+=\frac{\pi T}{M_k}.
+$$
+
+不同的振幅归一化会在对数中带入体积因子。这个因子与 $M_k$ 无关，对下述临界奇异项没有影响。在热力学极限下，取体积为 $V$、长波理论的波数截断为 $k_0$，涨落势为
+
+$$
+\delta\Phi
+=T\sum_{\mathbf k\ \text{取半空间}}^{k<k_0}
+\ln\frac{M_k}{\pi T}
+=\frac{TV}{4\pi^2}\int_0^{k_0}k^2
+\ln\frac{M_k}{\pi T}\,\mathrm dk.
+$$
+
+半空间的球壳立体角为 $2\pi$，故积分前的系数是 $V/(4\pi^2)$。在一阶修正中，定压势的涨落项可用未受涨落修正的平衡体积来计算。体积的平滑温度变化只影响较弱的项。
+
+### 热容修正与朗道近似的适用条件
+
+用 $\delta C_p=-T(\partial^2\delta\Phi/\partial T^2)_P$。最强的奇异项来自对 $\ln M_k$ 连求两次导数，两处平滑的温度因子都可取为 $T_c$。此项主要来自 $k$ 与 $\sqrt{\alpha t/g}$ 同量级的区域。当 $\sqrt{\alpha t/g}\ll k_0$ 时，可将积分上限延至无穷远来提取其首项。于是
+
+$$
+\begin{aligned}
+\delta C_p
+&\simeq \frac{T_c^2V\alpha^2}{4\pi^2}
+\int_0^\infty\frac{k^2\,\mathrm dk}{(\alpha t+gk^2)^2}\\
+&=\frac{T_c^2V\alpha^{3/2}}{4\pi^2 g^{3/2}\sqrt t}
+\int_0^\infty\frac{u^2\,\mathrm du}{(1+u^2)^2}\\
+&=\boxed{\frac{T_c^2V\alpha^{3/2}}{16\pi g^{3/2}\sqrt t}}.
+\end{aligned}
+$$
+
+第二行用了 $k=\sqrt{\alpha t/g}\,u$。令 $u=\tan\vartheta$，无量纲积分化为 $\int_0^{\pi/2}\sin^2\vartheta\,\mathrm d\vartheta=\pi/4$。因此对称相中的一阶奇异修正为正。
+
+在有序一侧，均匀朗道势的极小值比对称态低 $V\alpha^2t^2/(4b)$，由此得到朗道热容跃变的大小 $\Delta C_p^{\mathrm L}=T_cV\alpha^2/(2b)$。要求涨落修正远小于这个跃变，便有
+
+$$
+\frac{\delta C_p}{\Delta C_p^{\mathrm L}}
+=\frac{T_cb}{8\pi g^{3/2}\sqrt{\alpha t}}\ll1,
+\qquad
+\boxed{\alpha t\gg\frac{T_c^2b^2}{64\pi^2g^3}}.
+$$
+
+所给中、英文材料在此分别写成 $64$ 和 $32$。采用这里的二次项 $\alpha t\,\eta^2$、四次项 $b\eta^4$ 以及对称相的高斯修正，直接比较得到的是 $64$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The calculation will be given for the symmetrical phase in the absence of a field. In the first approximation, the effective Hamiltonian is (147.7). A calculation of the integral over states from (147.5) gives
+
+$$
+\begin{array}{r l} \Omega - \Omega_ {0} & = - T _ {c} \sum_ {k <   k _ {0}} \log \frac {\pi T}{V (\alpha t + g k ^ {2})} \\ & = T _ {c} V \int_ {0} ^ {k _ {0}} \log \frac {V (\alpha t + g k ^ {2})}{\pi T} \cdot \frac {2 \pi k ^ {2} \mathrm{d} k}{(2 \pi) ^ {3}}; \end{array}
+$$
+
+the integration is over half of k-space, since $\eta_{k}$ and $\eta_{-k}$ are not independent. Being the small correction in the potential $\Omega$ , this expression also gives the correction to the potential $\Phi$ . A twofold differentiation of this expression with respect to t gives the correction to the specific heat:
+
+$$
+C _ {p} - C _ {p 0} = \frac {T _ {c} ^ {2} V \alpha^ {2}}{4 \pi^ {2}} \int_ {0} ^ {\infty} \frac {k ^ {2} \mathrm{d} k}{(\alpha t + g k ^ {2}) ^ {2}} = \frac {T _ {c} ^ {2} V \alpha^ {3 / 2}}{1 6 \pi g ^ {3 / 2}} \cdot \frac {1}{\sqrt {t}}.\tag{1}
+$$
+
+If this correction is to be small compared with the specific heat discontinuity (143.8), we again obtain the condition (146.15) for the Landau theory to be applicable, in the form
+
+$$
+\alpha \mid t \mid \gg T _ {c} ^ {2} b ^ {2} / 3 2 \pi^ {2} g ^ {3}.\tag{2}
+$$
+
+The large numerical factor in the denominator on the right-hand side should be noted.
+
+---

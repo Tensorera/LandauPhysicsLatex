@@ -1,0 +1,86 @@
+\setcounter{section}{115}\section{恰普雷金方程（定常二维可压缩气流的一般问题）}\label{sec:116}
+
+% Source PDF p. 509
+在研究了定常简单波之后, 现在考虑任意定常平面势流的一般问题. 在讨论势流的时候, 我们认为流动是等熵的, 而且没有激波.
+
+结果表明, 通过引入新的自变量, 所提问题能够化为仅仅求解一个线性偏微分方程的问题 (C.A. 恰普雷金, 1902). 速度分量 \(v_{x}, v_{y}\) 就是这样的自变量 (这个变换经常称为速度图变换, 变量 \(v_{x}, v_{y}\) 的平面这时称为速度平面, 而 \(xy\) 平面称为物理平面).
+
+对于势流, 可以立刻写出欧拉方程的一个首次积分, 即伯努利方程
+\begin{equation*}\archiveformula{w + \frac{v^{2}}{2} = w_{0},}\tag{116.1}\label{eq:116.1}\end{equation*}
+
+它可以取代欧拉方程. 连续性方程的形式为
+\begin{equation*}\archiveformula{\frac{\partial}{\partial x} (\rho v_{x}) + \frac{\partial}{\partial y} (\rho v_{y}) = 0.}\tag{116.2}\label{eq:116.2}\end{equation*}
+
+对于速度势 \(\varphi\) 的微分, 有
+\begin{equation*}\archiveformula{\mathrm{d} \varphi = v_{x} \mathrm{d} x + v_{y} \mathrm{d} y.}\end{equation*}
+
+利用勒让德变换从自变量 \(x, y\) 变换到自变量 \(v_x, v_y\), 从而写出
+\begin{equation*}\archiveformula{\mathrm{d} \varphi = \mathrm{d} (x v_{x}) - x \mathrm{d} v_{x} + \mathrm{d} (y v_{y}) - y \mathrm{d} v_{y}.}\end{equation*}
+
+引入函数
+\begin{equation*}\archiveformula{\Phi = - \varphi + x v_{x} + y v_{y},}\tag{116.3}\label{eq:116.3}\end{equation*}
+
+得到
+\begin{equation*}\archiveformula{\mathrm{d} \Phi = x \mathrm{d} v_{x} + y \mathrm{d} v_{y},}\end{equation*}
+这里把 \(\Phi\) 看做 \(v_{x}\) 和 \(v_{y}\) 的函数. 所以有
+\begin{equation*}\archiveformula{x = \frac{\partial \Phi}{\partial v_{x}}, \quad y = \frac{\partial \Phi}{\partial v_{y}}.}\tag{116.4}\label{eq:116.4}\end{equation*}
+
+但是, 更为方便的做法是不使用速度的笛卡儿分量, 而使用速度的大小 \(v\) 和它与 \(x\) 轴的夹角 \(\theta\):
+\begin{equation*}\archiveformula{v_{x} = v \cos \theta , \quad v_{y} = v \sin \theta .}\tag{116.5}\label{eq:116.5}\end{equation*}
+
+对导数作相应交换, 容易得到用来取代 \eqref{eq:116.4} 的以下关系式:
+\begin{equation*}\archiveformula{x = \cos \theta \frac{\partial \Phi}{\partial v} - \frac{\sin \theta}{v} \frac{\partial \Phi}{\partial \theta}, \quad y = \sin \theta \frac{\partial \Phi}{\partial v} + \frac{\cos \theta}{v} \frac{\partial \Phi}{\partial \theta}.}\tag{116.6}\label{eq:116.6}\end{equation*}
+
+% Source PDF p. 510
+势函数 \(\varphi\) 与函数 \(\Phi\) 的关系由一个简单的公式给出:
+\begin{equation*}\archiveformula{\varphi = - \Phi + v \frac{\partial \Phi}{\partial v}.}\tag{116.7}\label{eq:116.7}\end{equation*}
+
+最后, 为了得到用来确定函数 \(\Phi(v, \theta)\) 的方程, 应当用新的自变量表示连续性方程 \eqref{eq:116.2}. 把导数写为雅可比行列式的形式:
+\begin{equation*}\archiveformula{\frac{\partial(\rho v_{x} , y)}{\partial(x , y)} - \frac{\partial(\rho v_{y} , x)}{\partial(x , y)} = 0,}\end{equation*}
+
+再乘以 \(\partial(x,y) / \partial(v,\theta)\) ，并把\eqref{eq:116.5}中 \(v_{x},v_{y}\) 的表达式代入，我们有
+\begin{equation*}\archiveformula{\frac{\partial(\rho \cos \theta , y)}{\partial(v , \theta)} - \frac{\partial(\rho v \sin \theta , x)}{\partial(v , \theta)} = 0.}\end{equation*}
+
+在展开这些雅可比行列式的时候, 应当把 \(x, y\) 的表达式 \eqref{eq:116.6} 代入. 此外, 因为熵 \(s\) 是给定的常量, 所以只要把密度表示为 \(s\) 和 \(w\) 的函数, 并把 \(w\) 的表达式 \(w = w_0 - v^2 / 2\) 代入, 我们就求出, 密度可以写为速度 \(v\) 这一个量的函数: \(\rho = \rho(v)\). 因此, 经过所有这些简单变换之后, 我们得到以下方程:
+\begin{equation*}\archiveformula{\frac{\mathrm{d} (\rho v)}{\mathrm{d} v} \left(\frac{\partial \Phi}{\partial v} + \frac{1}{v} \frac{\partial^{2} \Phi}{\partial \theta^{2}}\right) + \rho v \frac{\partial^{2} \Phi}{\partial v^{2}} = 0.}\end{equation*}
+
+根据 \eqref{eq:83.5}, 有
+\begin{equation*}\archiveformula{\frac{\mathrm{d} (\rho v)}{\mathrm{d} v} = \rho \left(1 - \frac{v^{2}}{c^{2}}\right),}\end{equation*}
+
+于是最后得到函数 \(\Phi(v, \theta)\) 的恰普雷金方程:
+\begin{equation*}\archiveformula{\frac{\partial^{2} \Phi}{\partial \theta^{2}} + \frac{v^{2}}{1 - v^{2} / c^{2}} \frac{\partial^{2} \Phi}{\partial v^{2}} + v \frac{\partial \Phi}{\partial v} = 0.}\tag{116.8}\label{eq:116.8}\end{equation*}
+这里的声速是速度的给定函数, \(c = c(v)\), 它由气体的状态方程和伯努利方程确定.
+
+方程 \eqref{eq:116.8} 与关系式 \eqref{eq:116.6} 代替了运动方程. 于是, 求解非线性运动方程的问题化为求解函数 \(\Phi(v, \theta)\) 的线性方程的问题. 当然, 这个方程的边界条件变成非线性的, 这些条件如下: 在被绕流物体表面上, 气体的速度是切向的. 我们用参数方程 \(X = X(\theta), Y = Y(\theta)\) 表示物体表面 (就像前一节那样), 并用 \(X, Y\) 替换 \eqref{eq:116.6} 中的 \(x, y\), 从而得到两个方程, 它们对于全部 \(\theta\) 值都是成立的, 但这并非对任何函数 \(\Phi(v, \theta)\) 都是可能的. 边界条件恰恰要求这两个方程对于所有的 \(\theta\) 都是相容的, 即其中一个方程应当能够从另一个方程直接推导出来.
+
+% Source PDF p. 511
+不过, 满足边界条件还不足以保证所得到的恰普雷金方程的解适用于物理平面上整个流动区域内的实际流动. 还必须满足以下要求: 雅可比行列式
+\begin{equation*}\archiveformula{\Delta = \frac{\partial(x , y)}{\partial(\theta , v)}}\end{equation*}
+
+在通过零点时必须不改变符号 (组成雅可比行列式的所有四个导数都为零的平凡情形是例外). 容易看出, 如果这个条件遭到破坏, 则当通过 \(xy\) 平面上由方程 \(\Delta = 0\) 确定的曲线 (称为极限曲线) 时, 这个解一般成为复数解\footnote{以 \(\Delta\) 趋于无穷大的方式通过零点是允许的. 如果在某条曲线上 \(1 / \Delta = 0\), 则这仅仅导致 \(xy\) 平面和 \(v\theta\) 平面之间的关系不再是一一对应的, 即在 \(xy\) 平面上环绕一周, 在 \(v\theta\) 平面上就要环绕两周或三周.}. 其实, 设曲线 \(v = v_0(\theta)\) 上有 \(\Delta = 0\), 并且 \((\partial y / \partial \theta)_v \neq 0\), 则有
+\begin{equation*}\archiveformula{- \Delta \left(\frac{\partial \theta}{\partial y}\right)_{v} = \frac{\partial(x , y)}{\partial(v , \theta)} \frac{\partial(v , \theta)}{\partial(v , y)} = \frac{\partial(x , y)}{\partial(v , y)} = \left(\frac{\partial x}{\partial v}\right)_{y} = 0.}\end{equation*}
+由此可见, 在极限曲线附近, \(v\) 对 \(x\) 的函数关系 (当 \(y\) 给定时) 由以下形式的方程给出:
+\begin{equation*}\archiveformula{x - x_{0} = \frac{1}{2} \bigg(\frac{\partial^{2} x}{\partial v^{2}} \bigg)_{y} (v - v_{0})^{2},}\end{equation*}
+而在极限曲线的一侧, v 变为复数\footnote{即使 \((\partial^2 x / \partial v^2)_y\) 与 \(\Delta\) 同时变为零, 但只要导数 \((\partial x / \partial v)_y\) 在 \(v = v_0\) 处仍然改变符号, 即差值 \(x - x_0\) 正比于 \(v - v_0\) 的更高偶次幂, 则这个结果显然还是正确的.}.
+
+容易看出, 极限曲线只能出现在超声速流动区域中. 利用关系式 \eqref{eq:116.6} 和方程 \eqref{eq:116.8} 直接计算, 得到
+\begin{equation*}\archiveformula{\Delta = \frac{1}{v} \left[ \left(\frac{\partial^{2} \Phi}{\partial \theta \partial v} - \frac{1}{v} \frac{\partial \Phi}{\partial \theta}\right)^{2} + \frac{v^{2}}{1 - v^{2} / c^{2}} \left(\frac{\partial^{2} \Phi}{\partial v^{2}}\right)^{2} \right].}\tag{116.9}\label{eq:116.9}\end{equation*}
+
+显然, 当 \(v \leqslant c\) 时总有 \(\Delta > 0\), 仅当 \(v > c\) 时 \(\Delta\) 才可能在通过零点时改变符号.
+
+在恰普雷金方程的解中出现极限曲线的事实表明, 在所给的具体条件下, 在整个区域内不可能出现处处连续的流动, 从而必然出现激波. 但必须强调, 这些激波的位置与极限曲线的位置根本不同.
+
+我们在前一节中讨论了定常二维超声速流的一种特殊情形 (简单波), 其特征在于, 速度的大小只是速度方向的函数: \(v = v(\theta)\). 从恰普雷金方程无法得到这个解, 因为 \(1 / \Delta \equiv 0\), 而在向速度平面变换时需要用雅可比行列式 \(\Delta\) 乘运动方程 (连续性方程), 于是这个解就丢失了. 这类似于非定常一维流动理论中的情况. 在 \hyperref[sec:105]{\S~105} 中关于简单波与方程 \eqref{eq:105.2} 的通解之间关系的说明, 也完全适用于定常简单波与恰普雷金方程的通解之间的关系.
+
+% Source PDF p. 512
+对于亚声速流, 雅可比行列式 \(\Delta\) 为正, 据此可以建立速度沿流动方向发生偏转的特定规律 (A. A. 尼科利斯基, \(Γ\). \(Ι\). 塔加诺夫, 1946). 我们有恒等式
+\begin{equation*}\archiveformula{\frac{1}{\Delta} \equiv \frac{\partial(\theta , v)}{\partial(x , y)} = \frac{\partial(\theta , v)}{\partial(x , v)} \frac{\partial(x , v)}{\partial(x , y)},}\end{equation*}
+即
+\begin{equation*}\archiveformula{\frac{1}{\Delta} = \left(\frac{\partial \theta}{\partial x}\right)_{v} \left(\frac{\partial v}{\partial y}\right)_{x}.}\tag{116.10}\label{eq:116.10}\end{equation*}
+
+在亚声速流中 \(\Delta > 0\) ，由此看出导数 \((\partial \theta / \partial x)_v\) 和 \((\partial v / \partial y)_x\) 的符号相同。这个结论具有简单的几何意义：如果沿曲线 \(v = \mathrm{const} \equiv v_0\) 移动，使区域 \(v < v_0\) 位于右侧，则角 \(\theta\) 单调递增，即速度矢量总是沿逆时针方向偏转。特别地，这个结果也适用于从亚声速流向超声速流的过渡线，沿过渡线有 \(v = c = c_*\) 。
+
+最后, 对于多方气体, 只要给出 \(c\) 对 \(\pmb{v}\) 的显式表达式, 即可写出相应的恰普雷金方程:
+\begin{equation*}\archiveformula{\frac{\partial^{2} \Phi}{\partial \theta^{2}} + v^{2} \frac{1 - \frac{\gamma - 1}{\gamma + 1} \frac{v^{2}}{c_{*}^{2}}}{1 - \frac{v^{2}}{c_{*}^{2}}} \frac{\partial^{2} \Phi}{\partial v^{2}} + v \frac{\partial \Phi}{\partial v} = 0.}\tag{116.11}\label{eq:116.11}\end{equation*}
+
+这个方程具有一类可以通过超几何函数表示的特解 ①.

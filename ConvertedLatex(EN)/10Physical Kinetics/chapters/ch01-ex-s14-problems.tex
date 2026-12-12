@@ -1,0 +1,65 @@
+\archiveproblems{Problems}
+
+% Source PDF p. 63
+\noindent \textbf{PROBLEM 1.} Two vessels containing a gas at different temperatures \(T_{1}\) and \(T_{2}\) are connected by a long tube. As a result of thermal slip, a pressure difference is established between the gases in the two vessels (the thermo-mechanical effect). Determine this difference.
+
+\noindent \textbf{SOLUTION.} The boundary condition at the surface of the tube for Poiseuille flow under the influence of the pressure and temperature gradients, with allowance for thermal slip, is \(v = \mu \, dT/dx\) at r = R (where R is the tube radius and the x-axis is along the length of the tube). We find in the usual way (see FM, §17) the velocity distribution over the tube cross-section:
+\begin{equation*}\archiveformula{e = - \frac{1}{4 \eta} \frac{d P}{d x} (R^{2} - r^{2}) + \mu \frac{d T}{d x}.}\end{equation*}
+
+The mass of gas flowing through a cross-section of the tube per unit time is
+\begin{equation*}\archiveformula{Q = - \frac{\rho \pi R^{4}}{8 \eta} \frac{d P}{d x} + \rho \mu \pi R^{2} \frac{d T}{d x},}\tag{1}\end{equation*}
+where \(\rho\) is the gas density. In mechanical equilibrium \(Q = 0\), whence
+\begin{equation*}\archiveformula{\frac{d P}{d x} = \frac{8 \eta \mu}{R^{2}} \frac{d T}{d x}.}\end{equation*}
+
+Integration over the whole length of the tube gives the pressure difference:
+\begin{equation*}\archiveformula{\mathrm{P}_{2} - \mathrm{P}_{1} = (8 \eta \mu / R^{2}) (T_{2} - T_{1})}\end{equation*}
+
+(if \(T_{2} - T_{1}\) is fairly small, \(\eta\) and \(\mu\) may be taken as constants). An estimate of the order of magnitude of the effect by means of \eqref{eq:14.13} and \eqref{eq:8.11} gives
+\begin{equation*}\archiveformula{\delta \mathrm{P} / \mathrm{P} \sim (l^{2} / R^{2}) \delta T / T.}\end{equation*}
+
+% Source PDF p. 64
+The velocity distribution over the tube cross-section when Q = 0 is
+\begin{equation*}\archiveformula{v = \mu \left(\frac{2 r^{2}}{R^{2}} - 1\right) \frac{d T}{d x}.}\end{equation*}
+
+The gas flows along the walls in the direction of the temperature gradient (v > 0), and near the axis of the tube it flows in the opposite direction (v < 0).
+
+\noindent \textbf{PROBLEM 2.} Two tubes of length L and different radii ( \(R_{1}<R_{2}\) ) are joined at their ends; the junctions are maintained at different temperatures ( \(T_{2}>T_{1}\) ), the difference being small. As a result of thermal slip, a circulatory motion of gas is established in the tubes. Find the total gas flow through the tube cross-sections.
+
+\noindent \textbf{SOLUTION.} Dividing (1) in Problem 1 by \(R^2\) and integrating along a closed contour formed by the two tubes, we have
+\begin{equation*}\archiveformula{Q = \frac{\rho \mu \pi}{L} (T_{2} - T_{1}) (R_{2}^{2} - R_{1}^{2}) \frac{R_{1}^{2} R_{2}^{2}}{R_{2}^{4} + R_{1}^{4}}.}\end{equation*}
+
+The flow takes place in the direction shown in \hyperref[fig:2]{Fig. 2}.
+
+\phantomsection\label{fig:2}\archiveimage{0.238}{p0064-1061.jpg}\archivecaption{FIG. 2.}
+
+\noindent \textbf{PROBLEM 3.} Determine the force F acting on a sphere of radius R immersed in a gas where a constant temperature gradient \(\nabla T = A\) is maintained.
+
+\noindent \textbf{SOLUTION.} The temperature distribution within the sphere is given by
+\begin{equation*}\archiveformula{T = \frac{3 \kappa_{2}}{\kappa_{1} + 2 \kappa_{2}} A r \cos \theta ,}\end{equation*}
+where \(\kappa_{1}\) and \(\kappa_{2}\) are the thermal conductivities of the sphere and the gas; r and \(\theta\) are spherical polar coordinates with the origin at the centre of the sphere and the polar axis along A (see FM, §50, Problem 2). Hence we find for the temperature gradient along the surface of the sphere
+\begin{equation*}\archiveformula{\frac{1}{R} \frac{\partial T}{\partial \theta} = - \frac{3 \kappa_{2}}{\kappa_{1} + 2 \kappa_{2}} A \sin \theta .}\end{equation*}
+
+The laminar flow of the gas resulting from the thermal slip is determined only by the one vector A. The corresponding solution of the Navier-Stokes equation may therefore be sought in the same form as in the problem of liquid flow past a sphere moving in it (see FM, §20):
+\begin{equation*}\archiveformula{\mathbf{v} = - a \frac{\Lambda + n (\Lambda , n)}{r} + b \frac{3 n (\Lambda , n) - \Lambda}{r},}\end{equation*}
+where \(n = r / r\); the additive constant in \(v\) is omitted, since we must have \(v = 0\) as \(r \to x\). The constants \(a\) and \(b\) are found from the conditions
+\begin{equation*}\archiveformula{\tau_{r} = 0, \quad v_{\theta} = (\mu / R) \partial T / \partial \theta \quad \text{ at } \quad r = R;}\end{equation*}
+% Source PDF p. 65
+their values are
+\begin{equation*}\archiveformula{a = b / R^{2} = - 3 \kappa_{2} R \mu / 2 (\kappa_{1} + 2 \kappa_{2}).}\end{equation*}
+
+The force on the sphere is
+\begin{equation*}\archiveformula{\mathbf{F} = 8 \pi a \eta \mathrm{A}: - 12 \pi \eta \mu R \kappa_{2} \nabla T / (\kappa_{1} + 2 \kappa_{2}).}\end{equation*}
+
+For the surface effects considered in these Problems to be in fact small compared with the volume effects, the temperature must vary only slightly over the radius of the tube in Problems 1 and 2, and over the radius of the sphere in Problem 3.
+
+\noindent \textbf{PROBLEM 4.} Two vessels joined by a long tube contain gas at the same temperature and at pressures \(P_{1}\) and \(P_{2}\). Determine the heat flux between the vessels which accompanies Poiseuille flow in the tube (the mechano-caloric effect).
+
+\noindent \textbf{SOLUTION.} According to \eqref{eq:14.14} and \eqref{eq:14.16}, the heat flux along the walls of the tube is
+\begin{equation*}\archiveformula{q^{\prime} = 2 \pi R q_{\text{ out }}^{\prime} = 2 \pi R T \eta \mu d V / d r.}\end{equation*}
+
+From the condition of mechanical equilibrium of the liquid in a steady flow, we have
+\begin{equation*}\archiveformula{2 \pi R \eta d V / d r = \pi R^{2} d P / d x = \pi R^{2} (P; - P_{1}) / L.}\end{equation*}
+
+Hence, finally.
+
+\begin{equation*}\archiveformula{q^{\prime} = \pi R^{2} T_{\mu} (P_{2} - P_{1}) / L.}\end{equation*}

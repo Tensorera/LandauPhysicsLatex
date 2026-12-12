@@ -1,0 +1,110 @@
+## 题面
+
+> [中文第 5 卷 · §126 · 第 1 题 · 原书 PDF 第 361 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch12-ex-s126-problems.tex) / [英文第 5 卷 · §126 · 第 1 题 · 原书 PDF 第 414 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch12-ex-s126-problems.tex)
+
+设广义响应率满足 $\alpha(\infty)=0$，求 $\omega\to\infty$ 时 $\alpha(\omega)$ 的渐近行为。广义力 $f(t)$ 通过微扰项 $-f(t)\hat x$ 与厄米算符 $\hat x$ 耦合，采用因果响应的傅里叶约定 $\alpha(\omega)=\int_0^\infty e^{i\omega t}\alpha(t)\,\mathrm dt$。
+
+## 解答
+
+### 解题思路
+
+高频因子使积分中的长时间贡献相互抵消，所以先在 $t=0$ 附近展开响应核。等时的 $[\hat x,\hat x]$ 为零，第一项要看 $[\dot{\hat x},\hat x]$ 的平均值，再用色散关系把这个系数与耗散谱的矩联系起来。
+
+### 短时对易子与高频首项
+
+因果响应的算符表达式为
+
+$$
+\alpha(\omega)=\frac{i}{\hbar}\int_0^\infty
+e^{i(\omega+i0^+)t}
+\left\langle[\hat x(t),\hat x(0)]\right\rangle\,\mathrm dt,
+$$
+
+其中平均值取于未受扰动的平衡态。令 $\hat x=\hat x(0)$，$\dot{\hat x}=(\mathrm d\hat x(t)/\mathrm dt)_{t=0}$。海森堡算符的短时展开给出
+
+$$
+\hat x(t)=\hat x+t\dot{\hat x}+O(t^2),
+\qquad
+\left\langle[\hat x(t),\hat x]\right\rangle
+=t\left\langle[\dot{\hat x},\hat x]\right\rangle+O(t^2).
+$$
+
+展开的一次项含有时间导数。对积分加上收敛因子 $e^{-\eta t}$，可得
+
+$$
+\int_0^\infty t e^{i\omega t-\eta t}\,\mathrm dt
+=\frac1{(\eta-i\omega)^2}
+\xrightarrow{\eta\to0^+}-\frac1{\omega^2}
+\qquad(\omega\ne0).
+$$
+
+在响应核足够光滑和衰减、可作短时渐近展开的条件下，若该对易子平均值非零，便有
+
+$$
+\boxed{
+\alpha(\omega)\simeq-\frac{i}{\hbar\omega^2}
+\left\langle[\dot{\hat x},\hat x]\right\rangle.
+}
+$$
+
+若平均值为零，$\omega^{-2}$ 项消失，首个非零项须由更高阶短时导数决定。由于 $\hat x$ 与 $\dot{\hat x}$ 都是厄米算符，它们的对易子是反厄米的，平均值为纯虚数。因此上式右侧为实数，给出响应率实部的领先项。以质量为 $m$ 的粒子坐标为例，$\dot{\hat x}=\hat p/m$ 时有 $[\dot{\hat x},\hat x]=-i\hbar/m$，从而 $\alpha(\omega)\simeq-1/(m\omega^2)$。
+
+### 耗散谱的一阶矩求和规则
+
+写 $\alpha(\omega)=\alpha'(\omega)+i\alpha''(\omega)$。因果响应满足色散关系，实时间响应核的实性使 $\alpha''(-\xi)=-\alpha''(\xi)$。将正、负频率合并，并取 $\alpha(\infty)=0$，得到
+
+$$
+\alpha'(\omega)=\frac2\pi\,\mathcal P\!\int_0^\infty
+\frac{\xi\,\alpha''(\xi)}{\xi^2-\omega^2}\,\mathrm d\xi,
+$$
+
+其中 $\mathcal P$ 表示柯西主值。为避开实轴上的主值点，可在正虚轴 $\omega=i\Omega$ 上比较渐近系数。若频谱的一阶矩收敛，则
+
+$$
+\lim_{\Omega\to\infty}\Omega^2\alpha(i\Omega)
+=\lim_{\Omega\to\infty}\frac2\pi\int_0^\infty
+\frac{\Omega^2}{\xi^2+\Omega^2}\,\xi\alpha''(\xi)\,\mathrm d\xi
+=\frac2\pi\int_0^\infty\xi\alpha''(\xi)\,\mathrm d\xi.
+$$
+
+另一方面，在算符表达式中取 $\omega=i\Omega$ 后，一次项的时间积分是 $\int_0^\infty t e^{-\Omega t}\,\mathrm dt=1/\Omega^2$。两式比较即得
+
+$$
+\boxed{
+\int_0^\infty \omega\,\alpha''(\omega)\,\mathrm d\omega
+=\frac{i\pi}{2\hbar}
+\left\langle[\dot{\hat x},\hat x]\right\rangle.
+}
+$$
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. When $\omega \to \infty$ , small values of $t$ are important in (126.8). Putting $\hat{x}(t) \cong \hat{x}(0) + t\hat{x}(0)$ , we find
+
+$$
+\alpha (\omega) \cong \frac {i}{\hbar} \left\langle \dot {x} \dot {x} - \dot {x} \dot {x} \right\rangle \int_ {0} ^ {\infty} t e ^ {i \omega t} d t,
+$$
+
+the uniform argument t = 0 of the operators being omitted. The integral is calculated by differentiating (126.7) with respect to $\omega$ , and gives
+
+$$
+\alpha (\omega) \cong - \frac {i}{\hbar \omega^ {2}} \langle \dot {x} \dot {x} - \dot {x} \dot {x} \rangle ;\tag{1}
+$$
+
+this formula is valid if the mean value of the commutator is other than zero.
+
+The expression (1), being an even function of $\omega$ , is real, so that it is the asymptotic form of $\alpha'(\omega)$ . From (123.15) we have with $\omega \to \infty$
+
+$$
+\alpha^ {\prime} (\omega) \cong - \frac {2}{\pi \omega^ {2}} \int_ {0} ^ {\infty} \xi \alpha^ {\prime \prime} (\xi) d \xi ,
+$$
+
+using the fact that $\alpha''(\xi)$ is odd. Comparison with (1) gives the following "sum rule" for $\alpha''(\omega)$ ;
+
+$$
+\int_ {0} ^ {\infty} \omega x ^ {\prime \prime} (\omega) d \omega = \frac {i \pi}{2 \hbar} \langle \dot {x} \dot {x} - \dot {x} \dot {x} \rangle .\tag{2}
+$$
+
+---

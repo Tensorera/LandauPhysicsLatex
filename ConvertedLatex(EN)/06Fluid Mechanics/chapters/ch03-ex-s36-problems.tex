@@ -1,0 +1,38 @@
+\archiveproblems{Problems}
+
+% Source PDF p. 163
+\noindent \textbf{PROBLEM 1.} Determine the mean flow in the jet outside the turbulent region.
+
+\noindent \textbf{SOLUTION.} We take spherical polar coordinates \(r, \theta, \phi\), with the polar axis along the axis of the jet, and the origin at its point of emergence. Because the jet is axially symmetrical, the component \(u_{\phi}\) of the mean velocity is zero, while \(u_{u}\) and \(u_{r}\) are functions only of \(r\) and \(\theta\). The same arguments as were used in the problem of the laminar jet (\hyperref[sec:23]{\S~23}) show that \(u_{0}\) and \(u_{r}\) must have the forms \(u_{0} = f(\theta)/r\), \(u_{r} = F(\theta)/r\). Outside the turbulent region we have potential flow, i.e. curl \(u = 0\), so that \(\partial u_r/\partial \theta - \partial(ru_0)/\partial r = 0\). But \(ru_{\theta}\) is independent of \(r\), so that \(\partial u_r/\partial \theta = (1/r)dF/d\theta = 0\), whence \(F = constant = -b\), say, or
+\begin{equation*}\archiveformula{u_{r} = - b / r.}\tag{1}\end{equation*}
+
+From the equation of continuity,
+\begin{equation*}\archiveformula{\frac{1}{r^{2}} \frac{\partial}{\partial r} (r^{2} u_{r}) + \frac{1}{r \sin \theta} \frac{\partial}{\partial \theta} (u_{\theta} \sin \theta) = 0,}\end{equation*}
+we then obtain
+\begin{equation*}\archiveformula{f = \frac{\text{ constant } - b \cos \theta}{\sin \theta}.}\end{equation*}
+
+The constant of integration must be -b if the velocity is not infinite for \(\theta = \pi\) (it does not matter that f is infinite for \(\theta = 0\), since the solution in question refers only to the space outside the turbulent region, whereas \(\theta = 0\) lies inside that region). Thus
+\begin{equation*}\archiveformula{u_{\theta} = - \frac{b (1 + \cos \theta)}{r \sin \theta} = - \frac{b}{r} \cot \frac{1}{2} \theta .}\tag{2}\end{equation*}
+
+The component of the velocity in the direction of the jet \((u_{x})\) and its absolute magnitude are
+\begin{equation*}\archiveformula{u_{x} = \frac{b}{r} = \frac{b \cos \theta}{x}, \quad u = \frac{b}{r \sin \frac{1}{2} \theta}.}\tag{3}\end{equation*}
+
+The constant b can be related to the constant \(B = \beta Q_{0}/a\) in \eqref{eq:36.5}. Let us consider a segment of the cone formed by the turbulent region, bounded by two infinitely close cross-sections of the cone. The mass of fluid entering this segment per unit time is \(dQ = -2\pi r\rho \sin \alpha \cdot u_{0} dr = 2\pi b\rho (1 + \cos \alpha) dr\), while from formula \eqref{eq:36.5} we have \(dQ = B dx = B \cos \alpha dr\). Comparing the two expressions, we obtain
+\begin{equation*}\archiveformula{b = \frac{B \cos \alpha}{2 \pi \rho (1 + \cos \alpha)}.}\tag{4}\end{equation*}
+
+At the boundary of the turbulent region, the velocity u is directed into this region, making an angle \(\frac{1}{2}(\pi-\alpha)\) with the positive direction of the x-axis.
+
+\archivenote{\(v_{turb}=l^{2}|\partial u_{x}/\partial y|,\)}
+
+\archivenote{† In order to make more detailed calculations for various kinds of turbulent flow, it is customary to employ certain “semi-empirical” theories, based on assumptions concerning the dependence of the turbulent viscosity coefficient on the gradient of the mean velocity. For example, in Prandtl’s theory it is assumed that (for plane flow)}
+\archivenote{where the dependence of \(l\) (called the mixing length) on the coordinates is chosen in accordance with the results of similarity arguments; for instance, in free turbulent jets we put \(l = cx\), \(c\) being an empirical constant. Such theories usually give good agreement with experiment, and are therefore useful for interpolatory calculations. However, it is not possible to give universal values to the empirical constants which characterize each theory; for example, the value of the ratio of the mixing length \(l\) to the transverse dimension of the turbulent region has to be chosen differently in various particular cases. It should also be mentioned that good agreement with experimental results can be obtained with various expressions for the turbulent viscosity.}
+
+% Source PDF p. 164
+Let us compare the mean velocity \(\bar{u}_x\) inside the turbulent region (defined as \(\bar{u}_x = Q / \pi \rho R^2 = B / \pi \rho x\tan^2\alpha\) ) with the velocity \((u_x)_{\mathrm{pot}}\) at the boundary of the region. Taking the first equation (3) with \(\theta = \alpha\), we find
+\begin{equation*}\archiveformula{(u_{x})_{\mathrm{pot}} / \bar{u}_{x} = \frac{1}{2} (1 - \cos \alpha).}\end{equation*}
+
+For \(\alpha = 12^{\circ}\), this ratio is 0-011, i.e. the velocity at the boundary of the turbulent region is small compared with the mean velocity inside the region.
+
+\noindent \textbf{PROBLEM 2.} Determine the law of variation of size and velocity in a submerged turbulent jet issuing from an infinitely long thin slit.
+
+\noindent \textbf{SOLUTION.} By the same reasoning as for the axial jet, we conclude that the turbulent region is bounded by two planes intersecting along the slit, i.e. the half-width of the jet is \(Y = x \tan \alpha\). The momentum flux in the jet (per unit length of the slit) is of the order of \(\rho u^2 Y\). The dependence of the mean velocity \(u\) on \(x\) is therefore given by \(u \sim \text{constant} / \sqrt{x}\). The discharge through a cross-section of the turbulent region is \(Q \sim \rho u Y\), whence \(Q = \text{constant} \times \sqrt{x}\). The local Reynolds number \(R = uY / v\) increases in the same way with \(x\). The experimental data give a value \(2\alpha \cong 25^\circ\) for the angle of a plane jet, about the same as for a circular jet.

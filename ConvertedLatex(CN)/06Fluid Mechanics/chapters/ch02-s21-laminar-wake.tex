@@ -1,0 +1,146 @@
+\setcounter{section}{20}\section{层流尾迹}\label{sec:21}
+
+% Source PDF p. 90
+在黏性流体绕固体的定常流动中, 物体后面较远处的流动具有一些特征, 并且可以在一般形式下研究这些特征, 而不涉及物体的形状.
+
+我们用 U 表示恒定的来流速度 (取 U 方向为 x 轴, 原点位于被绕流物体内部某处), 并把每一点的实际流速写为 \(U + v\) 的形式, v 在无穷远处等于零.
+
+可以发现, 在物体后面较远处, \(\pmb{v}\) 仅在 \(x\) 轴附近相对较窄的范围内才显著不等于零. 这个区域称为层流尾迹\footnote{以便区别于湍流尾迹, 见 \hyperref[sec:37]{\S~37}.}, 流入此区域的流体点所在的流线均从距离物体相对不远的地方绕过. 于是, 尾迹中的流动有很大的涡量. 其实, 在黏性流体绕固体的流动中, 涡量恰恰来自固体表面\footnote{在 \hyperref[sec:9]{\S~9} 中已经指出, 关于沿固体表面上的流线成立等式 \(\operatorname{rot} v = 0\) 的结论并不成立.}. 这是很容易理解的, 因为在理想流体的有势绕流中, 在物体表面上只有流体的法向速度等于零, 而切向速度 \(\pmb{v}_{\mathrm{t}}\) 不等于零. 与此同时, 真实流体在边界上的黏附条件要求 \(\pmb{v}_{\mathrm{t}}\) 也等于零. 假如保持有势绕流的流动方式, 这就会导致 \(\pmb{v}_{\mathrm{t}}\) 的有限突跃——出现涡面. 在黏性的影响下, 突跃消失, 而涡量进入流体内部, 并通过对流输运到尾迹区.
+
+对于距离物体足够远的那些流线, 黏性的影响在整条流线上都很微弱, 所以速度的旋度在这些流线上始终基本为零 (因为在无穷远的来流中速度的旋度为零), 就像在理想流体中那样. 因此, 在尾迹之外远离物体的地方, 可以认为处处都是势流.
+
+% Source PDF p. 91
+我们来推导一些公式, 以便把尾迹中的流动性质与被绕流物体上的作用力联系起来.
+
+通过包围被绕流物体的任何一个封闭曲面的流体总动量流，等于动量流密度张量沿该曲面的积分：
+\begin{equation*}\archiveformula{\oint \Pi_{i k} \mathrm{d} f_{k}.}\end{equation*}
+
+张量分量 \(\Pi_{ik}\) 等于
+\begin{equation*}\archiveformula{\Pi_{i k} = p \delta_{i k} + \rho (U_{i} + v_{i}) (U_{k} + v_{k}).}\end{equation*}
+
+把压强写为 \(p = p_0 + p'\) 的形式， \(p_0\) 是无穷远处的压强。常数项 \(p_0 \delta_{ik} + \rho U_i U_k\) 的积分为零，因为封闭曲面上的矢量积分 \(\oint \mathrm{d}\boldsymbol{f} = 0\) 。积分 \(\oint \rho v_k \mathrm{d}f_k\) 也为零，因为所讨论区域中的流体总量保持不变，通过其表面的总流量应为零。最后，远离物体处的速度 \(\boldsymbol{v}\) 远小于 \(\boldsymbol{U}\) 。因此，如果所讨论的曲面离物体足够远，则与 \(\rho U_k v_i\) 相比，在曲面上可以忽略 \(\Pi_{ik}\) 中的项 \(\rho v_i v_k\) 。于是，总动量流等于积分
+\begin{equation*}\archiveformula{\oint \left(p^{\prime} \delta_{i k} + \rho U_{k} v_{i}\right) d f_{k}.}\end{equation*}
+
+现在, 我们取两个无穷大平面 \(x = \text{const}\) 之间的流动区域作为所讨论的区域, 这两个平面分别位于远离物体的前方和后方. 在计算总动量流时, 无穷远处“侧面”上的积分为零 (因为在无穷远处 \(p' = 0\), \(\pmb{v} = 0\) ), 所以只要取两个横向平面上的积分即可. 这样求出的动量流显然是从前方平面流入的总动量流与从后方平面流出的总动量流之差, 而这个差值就是单位时间内从流体传递给物体的动量, 即作用在被绕流物体上的力 \(\pmb{F}\).
+
+因此, 力 \(\pmb{F}\) 的分量等于下列差值:
+\begin{equation*}\archiveformula{\begin{array}{l} F_{x} = \left(\int_{x = x_{2}} - \int_{x = x_{1}}\right) (p^{\prime} + \rho U v_{x}) \mathrm{d} y \mathrm{d} z, \\ F_{y} = \left(\int_{x = x_{2}} - \int_{x = x_{1}}\right) \rho U v_{y} \mathrm{d} y \mathrm{d} z, \\ F_{z} = \left(\int_{x = x_{2}} - \int_{x = x_{1}}\right) \rho U v_{z} \mathrm{d} y \mathrm{d} z, \end{array}}\end{equation*}
+
+积分域是无穷大平面 \(x = x_{1}\) (在物体后方很远处) 和 \(x = x_{2}\) (在物体前方很远处). 我们先来研究第一个分量.
+
+% Source PDF p. 92
+尾迹以外是势流, 所以伯努利方程成立:
+\begin{equation*}\archiveformula{p + \frac{\rho}{2} (\boldsymbol{U} + \boldsymbol{v})^{2} = \mathrm{const} \equiv p_{0} + \frac{\rho}{2} U^{2},}\end{equation*}
+或者, 忽略远小于 \(\rho U \cdot v\) 的项 \(\rho v^2 / 2\),
+\begin{equation*}\archiveformula{p^{\prime} = - \rho U v_{x}.}\end{equation*}
+
+我们看到, 在这样的近似下, \(F_{x}\) 中的被积表达式在尾迹以外处处为零. 换言之, 平面 \(x = x_{2}\) (它位于物体前方且根本不与尾迹相交) 上的积分为零, 而物体后方平面 \(x = x_{1}\) 上的积分只要在相应尾迹横截面上进行即可. 但在尾迹之内, 压强变化 \(p'\) 的量级为 \(\rho v^{2}\), 这远小于 \(\rho U v_{x}\). 于是, 我们得到最后的结果: 物体在绕流方向上所受的阻力等于
+\begin{equation*}\archiveformula{F_{x} = - \rho U \int v_{x} \mathrm{d} y \mathrm{d} z.}\tag{21.1}\label{eq:21.1}\end{equation*}
+
+积分域是物体后方远处尾迹的横截面. 尾迹内的速度 \(v_{x}\) 显然是负的, 因为这里的流动慢于不存在物体时的流动. 我们注意到, \eqref{eq:21.1} 中的积分给出了通过尾迹横截面的流量, 而它小于不存在物体时的相应流量.
+
+现在研究能够让物体作横向运动的力 (分量为 \(F_{y}, F_{z}\) ). 这个力称为升力. 对于尾迹以外的势流, 可以写出 \(v_{y} = \partial \varphi / \partial y\), \(v_{z} = \partial \varphi / \partial z\). 平面 \(x = x_{2}\) 位于尾迹之外, 该平面上的积分为零:
+\begin{equation*}\archiveformula{\int v_{y} \mathrm{d} y \mathrm{d} z = \int \frac{\partial \varphi}{\partial y} \mathrm{d} y \mathrm{d} z = 0, \quad \int \frac{\partial \varphi}{\partial z} \mathrm{d} y \mathrm{d} z = 0,}\end{equation*}
+
+因为在无穷远处 \(\varphi = 0\) 。这样就得到升力的表达式
+\begin{equation*}\archiveformula{F_{y} = - \rho U \int v_{y} \mathrm{d} y \mathrm{d} z, \quad F_{z} = - \rho U \int v_{z} \mathrm{d} y \mathrm{d} z.}\tag{21.2}\label{eq:21.2}\end{equation*}
+
+在这些公式中, 实际上也是只在尾迹横截面上取积分即可. 如果被绕流物体有一条对称轴 (不必完全轴对称), 且流动是沿这条轴的方向进行的, 则绕物体的流动也有对称轴. 在这种情况下, 升力显然为零.
+
+我们再来研究尾迹中的流动. 对纳维-斯托克斯方程中各项量级的估计表明, 在距离物体为 \(r\) 处, 只要满足条件 \(rU / \nu \gg 1\), 一般而言就可以忽略 \(\nu \Delta v\) 这一项 (对比条件 \eqref{eq:20.16} 的推导). 这就是可以把 (尾迹以外的) 流动当做势流的距离. 但在尾迹内部, 即使在这样的距离上也不能忽略此项, 因为横向导数 \(\partial^2 v / \partial y^2\), \(\partial^2 v / \partial z^2\) 远大于纵向导数 \(\partial^2 v / \partial x^2\).
+
+设 \(Y\) 是尾迹宽度的量级, 即速度 \(\pmb{v}\) 显著减小处到 \(\pmb{x}\) 轴的距离的量级. 于是, 对于纳维-斯托克斯方程中各项的量级, 我们有
+\begin{equation*}\archiveformula{(\pmb {v} \cdot \nabla) \pmb {v} \sim U \frac{\partial v}{\partial x} \sim \frac{U v}{x}, \quad \nu \Delta \pmb {v} \sim \nu \frac{\partial^{2} v}{\partial y^{2}} \sim \frac{\nu v}{Y^{2}}.}\end{equation*}
+
+% Source PDF p. 93
+对比这些量, 得到
+\begin{equation*}\archiveformula{Y = \left(\frac{\nu x}{U}\right)^{1 / 2}.}\tag{21.3}\label{eq:21.3}\end{equation*}
+
+根据 \(Ux / \nu \gg 1\) 的假设, 这个量确实远小于 \(x\). 因此, 层流尾迹的宽度正比于到物体距离的平方根.
+
+为了确定尾迹中速度下降的规律, 我们回到公式 \eqref{eq:21.1}. 在此公式中, 积分域面积的量级为 \(Y^{2}\), 所以对该积分的估计给出 \(F_{x} \sim \rho U v Y^{2}\). 再利用关系式 \eqref{eq:21.3}, 即得所求规律:
+\begin{equation*}\archiveformula{v \sim \frac{F_{x}}{\rho \nu x}.}\tag{21.4}\label{eq:21.4}\end{equation*}
+
+既然层流尾迹在远离被绕流物体处的定性特性已经解释清楚, 我们来推导一些定量公式, 以便描述尾迹内外的流动图像.
+
+尾迹以内的流动. 在远离物体的地方, 在定常流的纳维-斯托克斯方程
+\begin{equation*}\archiveformula{(\boldsymbol{v} \cdot \nabla) \boldsymbol{v} = - \nabla \frac{p}{\rho} + \nu \Delta \boldsymbol{v}}\tag{21.5}\label{eq:21.5}\end{equation*}
+
+中应用奥森近似——把 \((\pmb{v} \cdot \nabla) \pmb{v}\) 这一项替换为 \((\pmb{U} \cdot \nabla) \pmb{v}\) (对比 \eqref{eq:20.17}). 此外，在尾迹以内, \(\Delta \pmb{v}\) 中对纵向坐标 \(x\) 的导数与对横向坐标的导数相比可以忽略不计. 于是, 我们将从方程
+\begin{equation*}\archiveformula{U \frac{\partial \boldsymbol{v}}{\partial x} = - \nabla \frac{p}{\rho} + \nu \left(\frac{\partial^{2} \boldsymbol{v}}{\partial y^{2}} + \frac{\partial^{2} \boldsymbol{v}}{\partial z^{2}}\right)}\tag{21.6}\label{eq:21.6}\end{equation*}
+
+出发来研究问题.
+
+我们来寻求形如 \(v = v_{1} + v_{2}\) 的解, 其中 \(v_{1}\) 是方程
+\begin{equation*}\archiveformula{U \frac{\partial \boldsymbol{v}_{1}}{\partial x} = \nu \left(\frac{\partial^{2} \boldsymbol{v}_{1}}{\partial y^{2}} + \frac{\partial^{2} \boldsymbol{v}_{1}}{\partial z^{2}}\right)}\tag{21.7}\label{eq:21.7}\end{equation*}
+的解. 量 \(v_{2}\) 与原方程中 \(-\nabla(p/\rho)\) 这一项有关, 于是可以用某个标量的梯度 \(\nabla\Phi\) 的形式来求它\footnote{本节此后均用 \(\Phi\) 表示速度势，以便区别于球面坐标系中的方位角 \(\varphi\).}. 因为在远离物体处, 对 \(x\) 的导数远小于对 \(y\) 和 \(z\) 的导数, 所以在同样的近似下应当忽略项 \(\partial\Phi/\partial x\), 即应当认为 \(v_{x}=v_{1x}\). 因此, 对于 \(v_{x}\), 我们有方程
+\begin{equation*}\archiveformula{U \frac{\partial v_{x}}{\partial x} = \nu \left(\frac{\partial^{2} v_{x}}{\partial y^{2}} + \frac{\partial^{2} v_{x}}{\partial z^{2}}\right).}\tag{21.8}\label{eq:21.8}\end{equation*}
+
+这个方程在形式上与二维热传导方程相同，并且 \(x / U\) 起时间的作用，运动黏度 \(\nu\) 起温导率的作用。如果要求方程的解随 \(y\) 和 \(z\) 的增大而减小（当 \(x\) 给定时), 并且当 \(x \to 0\) 时能够让尾迹的宽度无穷小 (在所用近似下, 认为物体尺寸量级的距离是小量), 则这样的解为 (对比 \hyperref[sec:51]{\S~51})
+% Source PDF p. 94
+\begin{equation*}\archiveformula{v_{x} = - \frac{F_{x}}{4 \pi \rho \nu x} \exp \left[ - \frac{U (y^{2} + z^{2})}{4 \nu x} \right].}\tag{21.9}\label{eq:21.9}\end{equation*}
+
+公式中的系数已经利用公式 \eqref{eq:21.1} 通过阻力表示出来, 并且由于 \eqref{eq:21.1} 中的积分迅速收敛, 积分域可以扩展至整个 \(yz\) 平面. 如果引入以 \(x\) 轴为极轴的球面坐标 \(r\), \(\theta\), \(\varphi\) 来取代笛卡儿坐标, 则极角值 \(\theta \ll 1\) 对应尾迹区域 \((\sqrt{y^2 + z^2} \ll x)\). 公式 \eqref{eq:21.9} 在这些坐标下具有以下形式:
+\begin{equation*}\archiveformula{v_{x} = - \frac{F_{x}}{4 \pi \rho \nu r} \exp \left(- \frac{U r \theta^{2}}{4 \nu}\right).}\tag{21.10}\label{eq:21.10}\end{equation*}
+
+被我们忽略的项 \(\partial \Phi / \partial x\) ( \(\Phi\) 由下面的公式 \eqref{eq:21.12} 给出) 在 \(v_x\) 中应给出 \(\theta\) 量级的小附加项.
+
+\(v_{1y}\) 和 \(v_{1z}\) 也应当具有与 \eqref{eq:21.9} 相同的形式 (但系数不同). 取升力方向为 y 轴方向 (于是 \(F_{z}=0\) ), 并注意到在无穷远处 \(\Phi=0\), 则根据 \eqref{eq:21.2} 有
+\begin{equation*}\archiveformula{\begin{array}{r l} \int v_{y} \mathrm{d} y \mathrm{d} z & = \int \left(v_{1 y} + \frac{\partial \Phi}{\partial y}\right) \mathrm{d} y \mathrm{d} z = \int v_{1 y} \mathrm{d} y \mathrm{d} z = - \frac{F_{y}}{\rho U}, \\ & \int v_{1 z} \mathrm{d} y \mathrm{d} z = 0. \end{array}}\end{equation*}
+所以, 在 \eqref{eq:21.9} 中把 \(F_{x}\) 改为 \(F_{y}\), 显然就得到 \(v_{1y}\), 而 \(v_{1z} = 0\). 于是, 我们求出
+\begin{equation*}\archiveformula{v_{y} = - \frac{F_{y}}{4 \pi \rho \nu x} \exp \left[ - \frac{U (y^{2} + z^{2})}{4 \nu x} \right] + \frac{\partial \Phi}{\partial y}, v_{z} = \frac{\partial \Phi}{\partial z}.}\tag{21.11}\label{eq:21.11}\end{equation*}
+为了确定函数 \(\Phi\), 我们作以下运算. 在连续性方程中忽略纵向导数 \(\partial v_x / \partial x\):
+\begin{equation*}\archiveformula{\operatorname{div} \boldsymbol{v} \approx \frac{\partial v_{y}}{\partial y} + \frac{\partial v_{z}}{\partial z} = \left(\frac{\partial^{2}}{\partial y^{2}} + \frac{\partial^{2}}{\partial z^{2}}\right) \Phi + \frac{\partial v_{1 y}}{\partial y} = 0.}\end{equation*}
+
+对 \(x\) 求导并利用 \(v_{1y}\) 的方程 \eqref{eq:21.7}, 我们得到
+\begin{equation*}\archiveformula{\left(\frac{\partial^{2}}{\partial y^{2}} + \frac{\partial^{2}}{\partial z^{2}}\right) \frac{\partial \Phi}{\partial x} = - \frac{\partial}{\partial y} \left(\frac{\partial v_{1 y}}{\partial x}\right) = - \frac{\nu}{U} \left(\frac{\partial^{2}}{\partial y^{2}} + \frac{\partial^{2}}{\partial z^{2}}\right) \frac{\partial v_{1 y}}{\partial y},}\end{equation*}
+
+从而
+\begin{equation*}\archiveformula{\frac{\partial \Phi}{\partial x} = - \frac{\nu}{U} \frac{\partial v_{1 y}}{\partial y}.}\end{equation*}
+
+最后, 把 \(v_{1y}\) 的表达式 (\eqref{eq:21.11} 中的第一式) 代入此式, 并对 \(x\) 积分, 最终求出
+\begin{equation*}\archiveformula{\Phi = - \frac{F_{y}}{2 \pi \rho U} \frac{y}{y^{2} + z^{2}} \left\{\exp \left[ - \frac{U (y^{2} + z^{2})}{4 \nu x} \right] - 1 \right\}}\tag{21.12}\label{eq:21.12}\end{equation*}
+
+% Source PDF p. 95
+(积分常数已经这样选择, 使 \(\Phi\) 在 \(y = z = 0\) 时保持有限值). 在球面坐标下 (方位角 \(\varphi\) 从 \(xy\) 平面算起)
+\begin{equation*}\archiveformula{\Phi = - \frac{F_{y}}{2 \pi \rho U} \frac{\cos \varphi}{r \theta} \left[ \exp \left(- \frac{U r \theta^{2}}{4 \nu}\right) - 1 \right].}\tag{21.13}\label{eq:21.13}\end{equation*}
+
+由 \eqref{eq:21.11}—\eqref{eq:21.13} 可见, \(v_y\) 和 \(v_z\) 不同于 \(v_x\) 的地方是, 它们不但含有随着 \(\theta\) 的增加而按指数规律减小的项 (当 \(r\) 给定时), 而且含有随着到尾迹的轴的距离增加而以慢得多的速度减小的项 (如同 \(1/\theta^2\) ).
+
+如果没有升力, 尾迹中的流动就是轴对称的, 并且 \(\Phi \equiv 0^{①}\).
+
+尾迹以外的流动. 可以认为尾迹以外的流动是势流. 我们只关心速度势 \(\Phi\) 中在远处随距离的增加而减小得最慢的那些项, 所以对于拉普拉斯方程
+\begin{equation*}\archiveformula{\Delta \Phi = \frac{1}{r^{2}} \frac{\partial}{\partial r} \left(r^{2} \frac{\partial \Phi}{\partial r}\right) + \frac{1}{r^{2} \sin \theta} \frac{\partial}{\partial \theta} \left(\sin \theta \frac{\partial \Phi}{\partial \theta}\right) + \frac{1}{r^{2} \sin^{2} \theta} \frac{\partial^{2} \Phi}{\partial \varphi^{2}} = 0,}\end{equation*}
+
+寻求具有以下两项之和形式的解即可:
+\begin{equation*}\archiveformula{\Phi = \frac{a}{r} + \frac{\cos \varphi}{r} f (\theta).}\tag{21.14}\label{eq:21.14}\end{equation*}
+这里的第一项具有球对称性并且与力 \(F_{x}\) 有关, 而第二项关于 \(xy\) 平面对称并且与力 \(F_{y}\) 有关.
+
+对于函数 \(f(\theta)\), 我们得到方程
+\begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} \theta} \left(\sin \theta \frac{\mathrm{d} f}{\mathrm{d} \theta}\right) - \frac{f}{\sin \theta} = 0.}\end{equation*}
+
+这个方程在 \(\theta \to \pi\) 时有界的解是
+\begin{equation*}\archiveformula{f = b \cot \frac{\theta}{2}.}\tag{21.15}\label{eq:21.15}\end{equation*}
+
+利用与尾迹以内的解相匹配的条件即可确定系数 \(b\). 其实, 公式 \eqref{eq:21.13} 适用于区域 \(\theta \ll 1\), 解 \eqref{eq:21.14} 适用于区域 \(\theta \gg (\nu / Ur)^{1/2}\). 在这些区域的重叠部分 \((\nu / Ur)^{1/2} \ll \theta \ll 1\), \eqref{eq:21.13} 化为
+\begin{equation*}\archiveformula{\Phi = \frac{F_{y}}{2 \pi \rho U} \frac{\cos \varphi}{r \theta},}\end{equation*}
+而 \eqref{eq:21.14} 中的第二项化为 \(2b\cos \varphi / r\theta\) 。对比这两个表达式, 我们求出, 应取
+\begin{equation*}\archiveformula{b = \frac{F_{y}}{4 \pi \rho U}.}\end{equation*}
+
+\archivenote{① 例如, 被绕流球体之后的尾迹是轴对称的. 因此我们指出, 所得公式 (以及下面的公式 \eqref{eq:21.16}) 与低雷诺数绕流的速度分布 \eqref{eq:20.24} 一致. 在这种情况下, 所有上述流动图像都会移动非常大的距离 \(r \gg l / R\) ( \(l\) 是物体的尺寸).}
+
+% Source PDF p. 96
+为了确定 \eqref{eq:21.14} 中的系数 \(a\), 我们注意到, 通过半径 \(r\) 很大的球面 \(S\) (以及通过任何封闭曲面) 的总流量应当等于零. 但通过该球面与尾迹相交部分 \(S_0\) 流入的流量是
+\begin{equation*}\archiveformula{- \int_{S_{0}} v_{x} \mathrm{d} y \mathrm{d} z = \frac{F_{x}}{\rho U},}\end{equation*}
+所以通过球面其余部分流出的流量应当与此相同, 即应有
+\begin{equation*}\archiveformula{\int_{S - S_{0}} \boldsymbol{v} \cdot \mathrm{d} \boldsymbol{f} = \frac{\boldsymbol{F}_{x}}{\rho U}.}\end{equation*}
+
+由于 \(S_{0}\) 远小于 S, 所以可以把这个条件改为
+\begin{equation*}\archiveformula{\int_{S} \pmb {v} \cdot \mathrm{d} \pmb {f} = \int_{S} \nabla \Phi \cdot \mathrm{d} \pmb {f} = - 4 \pi a = \frac{F_{x}}{\rho U},}\tag{21.16}\label{eq:21.16}\end{equation*}
+
+从而求出
+\begin{equation*}\archiveformula{a = - \frac{F_{x}}{4 \pi \rho U}.}\end{equation*}
+
+于是, 把上述所有结果综合在一起, 我们得到速度势的以下公式:
+\begin{equation*}\archiveformula{\Phi = \frac{1}{4 \pi \rho U r} \left(- F_{x} + F_{y} \cos \varphi \cot \frac{\theta}{2}\right).}\tag{21.17}\label{eq:21.17}\end{equation*}
+由此即可确定远离物体处尾迹以外整个区域中的流动. 随着距离 \(r\) 的增加, 速度势按 \(1 / r\) 减小. 相应地, 速度按 \(1 / r^2\) 减小. 如果没有升力, 则尾迹以外的流动具有轴对称性.

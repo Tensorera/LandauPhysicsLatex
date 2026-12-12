@@ -1,0 +1,43 @@
+## 题面
+
+> [中文第 5 卷 · §112 · 第 3 题 · 原书 PDF 第 318 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch12-ex-s112-problems.tex) / [英文第 5 卷 · §112 · 第 3 题 · 原书 PDF 第 362 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch12-ex-s112-problems.tex)
+
+以体积 $V$ 和温度 $T$ 为独立热力学变量，求温度涨落与压强涨落的相关量 $\langle\Delta T\,\Delta P\rangle$。粒子数固定，取 $k_{\mathrm B}=1$。
+
+## 解答
+
+### 解题思路
+
+压强可以因体积变化而波动，也可以因温度变化而波动。先将 $\Delta P$ 按这两个变量展开，再利用高斯近似下温度和体积的协方差为零。
+
+### 展开压强涨落并取平均
+
+各偏导取平衡值。由状态方程 $P=P(V,T)$，
+
+$$
+\Delta P=\left(\frac{\partial P}{\partial V}\right)_T\Delta V
++\left(\frac{\partial P}{\partial T}\right)_V\Delta T.
+$$
+
+在 $(V,T)$ 下，平衡小涨落的高斯分布中没有 $\Delta V\,\Delta T$ 交叉项，因此 $\langle\Delta T\,\Delta V\rangle=0$。温度方差为 $\langle(\Delta T)^2\rangle=T^2/C_V$，其中 $C_V$ 为定容热容。将上式乘以 $\Delta T$ 后取平均，得到
+
+$$
+\begin{aligned}
+\langle\Delta T\,\Delta P\rangle
+&=\left(\frac{\partial P}{\partial V}\right)_T
+\langle\Delta T\,\Delta V\rangle
++\left(\frac{\partial P}{\partial T}\right)_V
+\langle(\Delta T)^2\rangle\\
+&=\boxed{\frac{T^2}{C_V}\left(\frac{\partial P}{\partial T}\right)_V}.
+\end{aligned}
+$$
+
+中文材料把结果中的偏导写成了 $(\partial P/\partial V)_V$，这会要求在固定 $V$ 的同时改变 $V$。此处的贡献来自压强对温度涨落的线性响应，因此应为定容温度导数，与英文式一致。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. $\langle \Delta T\Delta P\rangle = (T^2 /C_v)(\partial P / \partial T)_V.$
+
+---

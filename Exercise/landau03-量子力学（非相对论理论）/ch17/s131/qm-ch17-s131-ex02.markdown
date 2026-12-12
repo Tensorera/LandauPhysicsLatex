@@ -1,0 +1,131 @@
+## 题面
+
+> [中文第 3 卷 · §131 · 第 2 题 · 原书 PDF 第 506 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch17-ex-s131-problems.tex) / [英文第 3 卷 · §131 · 第 2 题 · 原书 PDF 第 557 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch17-ex-s131-problems.tex)
+
+同上一题，用高能散射近似求高斯有心势
+
+$$
+U(r)=U_0 e^{-r^2/a^2}
+$$
+
+中的总散射截面。这里 $a>0$，粒子质量为 $m$，入射波数为 $k$，势强度满足 $|U_0|\ll\hbar^2 k^2/m$。
+
+## 解答
+
+### 解题思路
+
+沿入射方向积分后，高斯势给出的路径相位仍是碰撞参量的高斯函数。以相位的绝对值为积分变量，可把光学定理给出的总截面化成一个单变量积分，并分别求相位很小和很大时的极限。
+
+### 将截面写成相位积分
+
+设 $v=\hbar k/m$，$\rho$ 为碰撞参量。在 $ka\gg1$ 的高能直线路径近似下，
+
+$$
+\begin{aligned}
+\int_{-\infty}^\infty U\big(\sqrt{\rho^2+z^2}\big)\,\mathrm dz
+&=U_0e^{-\rho^2/a^2}\int_{-\infty}^\infty e^{-z^2/a^2}\,\mathrm dz
+=\sqrt{\pi}\,aU_0e^{-\rho^2/a^2},\\
+\varphi(\rho)&=-\sqrt{\pi}\,\nu e^{-\rho^2/a^2},
+\qquad \nu=\frac{U_0a}{\hbar v}.
+\end{aligned}
+$$
+
+前向振幅为 $f(0)=(k/i)\int_0^\infty[e^{i\varphi(\rho)}-1]\rho\,\mathrm d\rho$。由光学定理，
+
+$$
+\sigma=4\pi\int_0^\infty[1-\cos\varphi(\rho)]\rho\,\mathrm d\rho .
+$$
+
+令 $A=\sqrt{\pi}|\nu|$、$u=A e^{-\rho^2/a^2}$，则 $\rho\,\mathrm d\rho=-a^2\,\mathrm du/(2u)$，从而
+
+$$
+\boxed{\displaystyle
+\sigma=2\pi a^2\int_0^A\frac{1-\cos u}{u}\,\mathrm du .
+}
+$$
+
+这个表达式也给出 $U_0=0$ 时截面为零，且对 $U_0$ 的正负号对称。
+
+### 求玻恩极限
+
+当 $|\nu|\ll1$ 时，$(1-\cos u)/u=u/2+O(u^3)$，故
+
+$$
+\sigma=2\pi a^2\left[\frac{A^2}{4}+O(A^4)\right]
+=\frac{\pi^2}{2}a^2\nu^2+O(a^2\nu^4).
+$$
+
+中英文原解在这一行都少了一个因子 $\pi$。该因子来自积分上限的平方 $A^2=\pi\nu^2$。代入 $\nu=mU_0a/(\hbar^2k)$，所得首项正是 §126 第2题在 $ka\gg1$ 时的玻恩截面。
+
+### 求强相位极限
+
+记 $I(A)=\int_0^A(1-\cos u)\,\mathrm du/u$，将它写成
+
+$$
+I(A)=\int_0^A\frac{1-e^{-u}}{u}\,\mathrm du
++\int_0^A\frac{e^{-u}-\cos u}{u}\,\mathrm du.
+$$
+
+第一项分部积分得到
+
+$$
+(1-e^{-A})\ln A-\int_0^A e^{-u}\ln u\,\mathrm du
+=\ln A+\gamma_{\mathrm E}+o(1),
+$$
+
+其中 $\gamma_{\mathrm E}=-\Gamma'(1)$ 为欧拉常数。第二项在 $A\to\infty$ 时趋于零。为求这个极限，可先将 $\cos u$ 换成 $e^{-\lambda u}\cos u$，用指数积分恒等式计算
+
+$$
+\int_0^\infty\frac{e^{-u}-e^{-\lambda u}\cos u}{u}\,\mathrm du
+=\operatorname{Re}\ln(\lambda-i)
+=\frac12\ln(1+\lambda^2).
+$$
+
+这里 $\lambda>0$。原余弦积分的无穷远尾项由分部积分可估计为 $O(A^{-1})$，对带阻尼的尾项也可作同样的估计，因此令 $\lambda\to0^+$ 给出所需的零极限。于是当 $|\nu|\gg1$ 时，
+
+$$
+\boxed{\displaystyle
+\sigma=2\pi a^2\left[\ln\big(\sqrt{\pi}|\nu|\big)
++\gamma_{\mathrm E}+O(|\nu|^{-1})\right].
+}
+$$
+
+若把常数并入对数，其自变量是 $\sqrt{\pi}|\nu|e^{\gamma_{\mathrm E}}$，欧拉常数的指数因子在平方根之外。对数增长来自相位为一量级的半径 $\rho$ 随 $|\nu|$ 增大，其平方约为 $a^2\ln(\sqrt{\pi}|\nu|)$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. In this case
+
+$$
+\int_ {- \infty} ^ {\infty} U   \mathrm{d} z = a \sqrt {\pi} U _ {0} \exp (- \rho^ {2} / a ^ {2}).
+$$
+
+Substituting in (131.7) and making an obvious change of variable in the integral, we obtain for the scattering amplitude at zero angle
+
+$$
+f (0) = - \frac {1}{2} i k a ^ {2} \int_ {0} ^ {\sqrt {n}} \left(e ^ {- i u} - 1\right) d u / u,
+$$
+
+where again $\nu = U_0a / \hbar v$ . Hence the total cross-section is
+
+$$
+\sigma = 2 \pi a ^ {2} \int_ {0} ^ {\sqrt {x}} (1 - \cos u) d u / u.
+$$
+
+For $\nu \ll 1$ the integrand is $\frac{1}{2} u$ and the cross-section $c = \frac{1}{2}\pi a^2\nu^2$ , in accordance with the result of §126, Problem 2 (for $ka \gg 1$ ). For $\nu \gg 1$ , we write the integrand as $(1 - e^{-\lambda u}\cos u)/u$ with a small parameter $\lambda$ , which afterwards is made to tend to zero. Integration by parts then gives
+
+$$
+\begin{array}{r l} \int_ {0} ^ {\nu \sqrt {\pi}} (1 - \cos u) \mathrm{d} u / u & \approx \log (\nu \sqrt {\pi}) - \int_ {0} ^ {\infty} \log u \sin u \mathrm{d} u \\ & = \log (\nu \sqrt {\pi}) + C, \end{array}
+$$
+
+where $C$ is Euler's constant Thus
+
+$$
+\sigma = 2 \pi a ^ {2} \log (\nu \sqrt {\pi e ^ {C}}) \text {   for   } \nu \gg 1.
+$$
+
+[Source: Quantum Mechanics, §131, Problem 2, English PDF pp. 557–558.]
+
+---

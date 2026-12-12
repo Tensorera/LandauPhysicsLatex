@@ -1,0 +1,79 @@
+\archiveproblems{Problems}
+
+% Source PDF p. 199
+\noindent \textbf{PROBLEM 1.} In the Born case with improved logarithmic accuracy, calculate the imaginary part of the permittivity of a singly charged \((z = 1)\) equilibrium \((T_{i} = T_{e})\) plasma for frequencies \(\omega \gg v_{n}\).
+
+% Source PDF p. 200
+\noindent \textbf{SOLUTION.} In calculating \(\epsilon^{\prime \prime}\) when \(\omega \gg \nu\), we need consider only \(\epsilon\) collisions, as explained in connection with the derivation of \eqref{eq:44.8}. Since the collision integral \eqref{eq:46.7} differs from the usual Boltzmann integral only by the factor \(|\epsilon|^{-2}\) in front of \(d\sigma_{\mathrm{Ru}}\), the required \(\epsilon^{\prime \prime}\) can be calculated by means of the same formula \eqref{eq:44.8}:
+\begin{equation*}\archiveformula{\epsilon^{n} (\omega) = \frac{4 \pi e^{2} N_{a} N_{e}}{3 T \omega^{3}} (v_{e}^{3} (\sigma_{t})_{t})_{e},}\tag{1}\end{equation*}
+where \((\ldots)\), and \((\ldots)\), denote averaging over the equilibrium distribution of electron velocities \(v_{i}\) and ion velocities \(v_{i}\) respectively. The only difference from the calculations in \hyperref[sec:44]{\S~44} is that \(\sigma_{i}\) is now defined as
+\begin{equation*}\archiveformula{\sigma_{t} = \int(1 - \cos \chi) | \epsilon (\mathbf{q}, \mathbf{v}_{i} / \hbar , q / \hbar) |^{- 2} d \sigma_{\text{loc}},}\tag{2}\end{equation*}
+and that \(\sigma_{i}\) has to be averaged over the ion velocities (which of course are not negligible here); in the argument \(\omega = q\cdot V / h\) of the function \(\epsilon\), the velocity of the centre of mass of the electron and the ion has been replaced, as an approximation, by the velocity of the ion. The Rutherford cross-section is written as
+\begin{equation*}\archiveformula{d \sigma_{\mathrm{Rm}} = \frac{(z e^{2})^{2} m^{2}}{4 p_{e}^{4}} \cdot \frac{2 \pi \sin \chi d \chi}{\sin^{4} \frac{1}{2} \chi} = \frac{8 \pi (z e^{2})^{2} m^{2}}{p_{e}^{2} q^{3}} d q,}\tag{3}\end{equation*}
+where
+\begin{equation*}\archiveformula{q = 2 p_{e} \sin \frac{1}{2} \chi , \quad 1 - \cos \chi = q^{2} / 2 p_{e}^{2}, \quad 0 \leq q \leq 2 p_{e}.}\end{equation*}
+and \(p_{e}=mv_{e}\) is the electron momentum.
+
+The function \(\epsilon (\omega,q / \hbar) - 1\) is determined by \eqref{eq:31.11}, and consists of electronic and ionic parts. Since its argument in (2) \(\hbar \omega = q\cdot v_{t}\ll qv_{t}\), the electronic part may be taken with \(\omega = 0\). Then
+\begin{equation*}\archiveformula{\epsilon (q. v_{i} / \hbar , q / \hbar) - 1 = (\hbar^{2} / q^{2} a_{e}^{2}) [ 2 + F (v_{u i} / \sqrt{2 v_{n}}) ],}\tag{4}\end{equation*}
+where \(\alpha_{0}\) is the component of \(v_{i}\) along q, and we have used the fact that \(a_{i}=a_{e}\) if z=1. Substitution of (3) and (4) in (2) and an obvious change of variables gives
+\begin{equation*}\archiveformula{(\sigma)_{i} = \frac{2 \sqrt{\pi} e^{4}}{p_{e}^{4}} \int_{0}^{4 \pi e^{2} a_{e}^{2 i n t}} \int_{0}^{\infty} \frac{\zeta e^{- \xi^{2}} d \xi d \zeta}{[ \zeta + 2 + F^{\prime} (\xi) ]^{2} + [ F^{\prime \prime} (\xi) ]^{2}},}\end{equation*}
+where \(F = F' + iF''\). The integration-over \(d\ell\) is elementary; in substituting the limits, we must note that \(h^2 / p_r^2 a_e^2 \leqslant 1\), and reject all terms \(-h^2 / p_r^2 a_e^2\) and those of higher orders. The result is
+\begin{equation*}\archiveformula{(\sigma_{i})_{i} = (4 \pi e^{4} / m^{2} v_{e}^{4}) [ \log (2 m v_{e} a_{e} / \hbar + A) ],}\tag{5}\end{equation*}
+where
+\begin{equation*}\archiveformula{A = \frac{1}{\sqrt{\pi}} \int_{0}^{\pi} e^{- t^{2}} \left\{\frac{2 + F^{\prime}}{F^{\prime \prime}} \left[ \tan^{- 1} \frac{2 + F^{\prime}}{F^{\prime \prime}} - \frac{1}{2} \pi \right] - \frac{1}{2} \log [ (2 + F^{\prime})^{2} + F^{\prime 2} ] \right\} d \xi .}\end{equation*}
+
+Here we have used the fact that \(F'\) and \(F^n\) are respectively even and odd functions. A numerical calculation gives \(A = -0.69\).
+
+The averaging in (1) is carried out by means of the formulae
+\begin{equation*}\archiveformula{\begin{array}{l} (v^{- 1}) = (2 m / \pi T)^{1 / 2}, \\ \left\langle \frac{\log v}{v} \right\rangle = \left(\frac{m}{2 \pi T}\right)^{1 / 2} \left[ \log \frac{2 T}{m} - C \right], \end{array}}\end{equation*}
+
+C being Euler's constant. The final result is
+\begin{equation*}\archiveformula{\begin{array}{r l} \epsilon^{n} = & \frac{4 \sqrt{(2 \pi)}}{3} \frac{\epsilon^{4} N_{e}}{T^{3 / 2} m^{1 / 2}} \frac{\Omega_{e}^{2}}{\omega^{3}} L_{B}, L_{B} = \log \frac{\alpha_{B} (m T)^{1 / 2} a_{e}}{\hbar}, \\ & \log \alpha_{B} = \frac{1}{2} \log 2 - \frac{1}{2} C + A = \log 1. 06 \end{array}}\tag{6}\end{equation*}
+
+(V. I. Perel' and G. M. Éliashberg 1961).
+
+\noindent \textbf{PROBLEM 2.} The same as Problem 1, but in the quasi-classical case.
+
+% Source PDF p. 201
+\noindent \textbf{SOLUTION.} From \eqref{eq:46.23} the expression for \(\sigma_{t}\) in the quasi-classical case is found by subtracting \(\log(\gamma e^{2}/kt)\) from the logarithm in (5):
+\begin{equation*}\archiveformula{\left(\sigma_{r}\right)_{t} = \frac{2 \pi e^{4}}{m^{2} v_{e}^{2}} \left[ \log \frac{2 m v_{e}^{2} a_{e}}{\gamma e^{2}} + A \right].}\tag{7}\end{equation*}
+
+For \(\epsilon^{\prime}\). \(\lambda e\) get formula (6), with the logarithm \(L_{B}\) replaced by
+\begin{equation*}\archiveformula{L_{c l} = \log (\Gamma a_{e} \alpha_{c l} / e^{2}), \quad \log \alpha_{c l} = 2 \log 2 - 2 C + A = \log 0. 63.}\tag{8}\end{equation*}
+
+\noindent \textbf{PROBLEM 3.} Determine with improved logarithmic accuracy the rate of energy transfer from electrons to ions in a singly charged (z = 1) plasma, assuming the temperature difference between the electrons and the ions to be small ( \(\delta T = T_{e} - T_{i} \leqslant T_{e}\) ).†
+
+\noindent \textbf{SOLUTION} Since the ratio \(m / M\) is small (and therefore so is the energy transfer per event), it is clear from the start that the equation for the electron distribution function reduces to one of the Fokker-Planck type. It is (see \hyperref[sec:21]{\S~21})
+\begin{equation*}\archiveformula{\frac{\partial f_{r}}{\partial t} = \frac{1}{p_{r}} \frac{\partial}{\partial p_{r}} \left\{p_{r}^{2} B (p_{r}) \left[ \frac{\partial f_{r}}{\partial p_{r}} + \frac{v_{r}}{T_{r}} f_{r} \right] \right\}.}\end{equation*}
+
+We multiply by \(p_r^2 / 2m\) and integrate over \(4\pi_r^2 dp_r\). After integrating by parts, we find as the rate of change of the electron energy
+\begin{equation*}\archiveformula{\frac{d E_{e}}{d t} = - \int B v_{e} \left[ \frac{\partial f_{e}}{\partial p_{e}} + \frac{v_{e}}{T_{i}} f_{e} \right] d^{3} p_{e}.}\end{equation*}
+
+Assuming the electron distribution function Maxwellian, and the temperature difference small, we have
+\begin{equation*}\archiveformula{\begin{array}{r l} \frac{d E_{e}}{d t} & = \left(\frac{1}{T_{e}} - \frac{1}{T_{i}}\right) \int B v_{e}^{2} f_{e} d^{3} p_{e} \\ & = - (\delta T / T^{2}) N_{e} (B v_{e}^{2}) e. \end{array}}\tag{9}\end{equation*}
+
+The coefficient \(B\), as in \eqref{eq:21.11}, is expressed in terms of the mean square of the change in the electron momentum in a collision with an ion:
+\begin{equation*}\archiveformula{B = \frac{\Sigma (\Delta p_{r})^{2}}{2 \delta 1} = \frac{1}{2} N_{r} v_{r} \int((\Delta p_{r})^{2})_{t} d \sigma .}\tag{10}\end{equation*}
+
+The value of \(\Delta p_{e}\) is given by \eqref{eq:46.5}:
+\begin{equation*}\archiveformula{\Delta p_{e} = - \mathbf{V}, \mathrm{q} / \mathrm{r}_{e} = - \mathbf{v}, \mathrm{q} / v_{e} = v_{\mathrm{eq}} q / v_{e}.}\end{equation*}
+
+Substituting in (10) and thence in (9), and using the relation between \(q\) and the scattering angle \(\chi\) from Problem 1, we get
+\begin{equation*}\archiveformula{d E_{e} / d \mathbf{l} = - (\delta T / T^{2}) N m^{2} (\varepsilon_{e}^{3} (v_{\mathrm{eq}}^{2} \sigma_{t})_{t}), (N_{t} = N_{e} \equiv N).}\tag{11}\end{equation*}
+
+Formula (11) is exactly analogous to (1) in Problem 1, and the subsequent calculations are therefore practically identical. In the Born case,
+\begin{equation*}\archiveformula{(v_{u}^{2} \sigma_{t})_{1} = \frac{4 \pi e^{2} T}{m^{2} M v_{e}^{2}} \left[ \log \frac{2 m v_{e} a_{e}}{\hbar} + A_{1} \right],}\end{equation*}
+where \(A_{1}\) is an integral which differs from \(A\) in Problem 1 by having an additional factor \(2\xi^{2}\) in the integrand, a numerical calculation gives \(A_{1} = -0.52\). The averaging over electron velocities is as in Problem 1. The final result is
+\begin{equation*}\archiveformula{\frac{d E_{s}}{d t} = - \frac{4 \sqrt{(2 \pi m) N^{2} e^{2}}}{M T^{1 / 2}} L_{B} \delta T, \quad L_{B} = \log (\beta_{B} (m T)^{1 / 2} a_{s} / \hbar),}\tag{12}\end{equation*}
+
+\archivenote{\(^{†}\) This problem was discussed by R. R. Ramazashvili, A. A. Rukhadze and V. P. Silin (1962).}
+
+% Source PDF p. 202
+where
+\begin{equation*}\archiveformula{\log \beta_{B} = \frac{1}{2} \log 2 - \frac{1}{2} C + A_{1} = \log 1. 26.}\end{equation*}
+
+Similarly, in the quasi-classical case, we obtain an expression in the same form (12) but with \(L_{B}\) replaced by
+\begin{equation*}\archiveformula{L_{i 1} = \log (T a_{i} \beta_{i 1} / e^{2}), \quad \log \beta_{i 1} = 2 \log 2 - 2 C + A_{1} = \log 0. 75.}\tag{13}\end{equation*}
+
+Formulae (12) and (13) refine the results of \hyperref[sec:42]{\S~42} by determining (for the case of a small temperature difference) the numerical factor in the argument of the logarithm in \eqref{eq:42.6}.

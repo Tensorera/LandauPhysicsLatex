@@ -1,0 +1,71 @@
+## 题面
+
+> [中文第 3 卷 · §148 · 第 1 题 · 原书 PDF 第 585 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch18-ex-s148-problems.tex) / [英文第 3 卷 · §148 · 第 1 题 · 原书 PDF 第 645 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch18-ex-s148-problems.tex)
+
+采用原子单位。求快电子被基态氢原子非弹性散射的角分布，散射角 $\vartheta$ 满足 $v^{-2}\ll\vartheta\ll1$，其中 $v$ 是入射电子的速度。
+
+## 解答
+
+### 解题思路
+
+对每个末态，直接玻恩振幅都含有同一个算符 $e^{i\mathbf q\cdot\mathbf r}$。在给定角区可用共同的动量转移 $q\simeq v\vartheta$，从而以完备性对全部末态求和，再扣去基态到基态的弹性项。
+
+### 对非弹性末态求和
+
+设 $\mathbf k,\mathbf k'$ 分别为初级电子散射前后的波矢，$\mathbf q=\mathbf k-\mathbf k'$，$q=|\mathbf q|$。在原子单位下 $k=v$。对与初态正交的氢原子末态 $|f\rangle$，电子与质子相互作用产生的原子矩阵元正比于 $\langle f|0\rangle=0$。电子与电子相互作用的傅里叶因子为 $4\pi/q^2$，故直接玻恩近似给出
+
+$$
+\frac{\mathrm d\sigma_f}{\mathrm d\Omega}
+=\frac{4}{q^4}\frac{k'}{k}
+\left|\langle f|e^{i\mathbf q\cdot\mathbf r}|0\rangle\right|^2.
+$$
+
+能量转移为 $\omega$ 时，动量转移包含约为 $\omega/v$ 的纵向贡献。对原子能量尺度上的跃迁，$\vartheta\gg v^{-2}$ 使这项远小于 $v\vartheta$。若 $v\vartheta\gg1$，主导的离化强度对应于 $\omega$ 约为 $q^2/2$，此时 $q\ll v$ 也保证 $\omega/v\ll q$。在所求的近似下，可取 $q\simeq v\vartheta$ 及 $k'/k\simeq1$。
+
+对束缚态和连续态共同使用完备关系，有
+
+$$
+\sum_{f\ne0}
+\left|\langle f|e^{i\mathbf q\cdot\mathbf r}|0\rangle\right|^2
+=
+\langle0|e^{-i\mathbf q\cdot\mathbf r}e^{i\mathbf q\cdot\mathbf r}|0\rangle
+-|F(q)|^2
+=1-|F(q)|^2,
+$$
+
+其中 $F(q)=\langle0|e^{i\mathbf q\cdot\mathbf r}|0\rangle$ 为基态形状因子。
+
+### 计算氢原子的形状因子
+
+基态密度为 $|\psi_0(\mathbf r)|^2=e^{-2r}/\pi$。取极轴沿 $\mathbf q$，得
+
+$$
+F(q)=4\int_0^\infty r^2 e^{-2r}\frac{\sin(qr)}{qr}\,\mathrm dr
+=\frac{4}{q}\operatorname{Im}\frac{1}{(2-iq)^2}
+=\frac{1}{(1+q^2/4)^2}.
+$$
+
+所以在指定角区内，计入激发和电离的非弹性角分布为
+
+$$
+\boxed{
+\frac{\mathrm d\sigma_{\mathrm{inel}}}{\mathrm d\Omega}
+\simeq
+\frac{4}{v^4\vartheta^4}
+\left[1-\frac{1}{(1+v^2\vartheta^2/4)^4}\right]
+}.
+$$
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. For the hydrogen atom, the third term in the braces in (148.23) vanishes, while the atomic form factor $F(q)$ has been calculated in §139, Problem. Substituting, we find
+
+$$
+\mathrm{d} \sigma_ {r} = \frac {4}{v ^ {4} 9 ^ {4}} \frac {(1 + v ^ {2} 9 ^ {2} / 4) ^ {4} - 1}{(1 + v ^ {2} 9 ^ {2} / 4) ^ {4}} \mathrm{d} o
+$$
+
+[Source: Quantum Mechanics, §148, Problem 1, English PDF p. 645.]
+
+---

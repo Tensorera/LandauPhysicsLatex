@@ -1,0 +1,57 @@
+\archiveproblems{习题}
+
+% Source PDF p. 181
+1. 求射流中湍流区之外的平均速度.
+
+\noindent \textbf{解:} 取球面坐标 \(r, \theta, \varphi\), 极轴沿射流轴线, 坐标原点位于细管出口. 因为射流是轴对称的, 所以平均速度的分量 \(u_{\varphi}\) 为零, 而 \(u_{\theta}\) 和 \(u_{r}\) 只是 \(r\) 和 \(\theta\) 的函数. 按照层流射流问题中的方法 (\hyperref[sec:23]{\S~23}), 同样的讨论表明, \(u_{r}\) 和 \(u_{\theta}\) 的形式应当是
+\begin{equation*}\archiveformula{u_{r} = \frac{F (\theta)}{r}, \quad u_{\theta} = \frac{f (\theta)}{r}.}\end{equation*}
+
+湍流区以外的流动是势流, 即 \(\operatorname{rot} u = 0\), 所以
+\begin{equation*}\archiveformula{\frac{\partial u_{r}}{\partial \theta} - \frac{\partial}{\partial r} (r u_{\theta}) = 0.}\end{equation*}
+
+但是 \(ru_{\theta}\) 与 \(\pmb{r}\) 无关，所以
+\begin{equation*}\archiveformula{\frac{\partial u_{r}}{\partial \theta} = \frac{1}{r} \frac{\mathrm{d} F}{\mathrm{d} \theta} = 0,}\end{equation*}
+
+从而 \(F = \mathrm{const} \equiv -b\), 即
+\begin{equation*}\archiveformula{u_{r} = - \frac{b}{r}.}\tag{1}\end{equation*}
+
+现在，从连续性方程
+\begin{equation*}\archiveformula{\frac{1}{r^{2}} \frac{\partial}{\partial r} (r^{2} u_{\tau}) + \frac{1}{r \sin \theta} \frac{\partial}{\partial \theta} (u_{\theta} \sin \theta) = 0}\end{equation*}
+
+得到
+\begin{equation*}\archiveformula{f = \frac{\operatorname{const} - b \cos \theta}{\sin \theta}.}\end{equation*}
+为了让速度在 \(\theta = \pi\) 时不等于无穷大, 应当取积分常数为 \(-b\) (至于 \(f\) 在 \(\theta = 0\) 时等于无穷大, 这是无关紧要的, 因为这里所讨论的解只涉及湍流区之外的空间, 而方向 \(\theta = 0\) 位于湍流区之内). 因此,
+\begin{equation*}\archiveformula{u_{\theta} = - \frac{b (1 + \cos \theta)}{r \sin \theta} = - \frac{b}{r} \cot \frac{\theta}{2}.}\tag{2}\end{equation*}
+
+速度在射流方向上的投影 \((u_{x})\) 和速度的大小等于
+\begin{equation*}\archiveformula{u_{x} = \frac{b}{r} = \frac{b \cos \theta}{x}, \quad u = \frac{b}{r \sin (\theta / 2)}.}\tag{3}\end{equation*}
+
+\archivenote{① 为了更细致地计算各种湍流, 通常采用各种“半经验”理论, 其基础是关于湍流黏度对平均速度梯度的依赖关系的一些确定的假设. 例如, 在普朗特理论中假设 (对于平面流动) \(\nu_{\mathrm{turb}} = l^2 |\partial u_x / \partial y|\), 并且 \(l\) (称为“混合长度”) 对坐标的依赖关系是利用相似方法来选取的; 对于自由湍流射流, 则可取 \(l = cx\), 式中 \(c\) 是一个经验常数. 这些理论公式通常很好地符合实验, 所以作为良好的插值计算格式很有实用价值. 然而, 这时不可能给出半经验理论中诸多经验常数的普适值. 例如, 混合长度 \(l\) 与湍流区横向尺寸之比, 在不同的具体情形下必须有不同的选择. 还应指出, 从湍流黏度的不同表达式出发, 也能够得到与实验相符的结果.}
+
+% Source PDF p. 182
+可以把常量 \(b\) 与公式 \eqref{eq:36.5} 中的常量 \(B = \beta Q_0 / a\) 联系起来. 考虑锥形湍流区位于无限接近的两个横截面之间的部分. 单位时间内流入这部分湍流区的流体质量为
+\begin{equation*}\archiveformula{\mathrm{d} Q = - 2 \pi r \rho u_{\theta} \sin \alpha \mathrm{d} r = 2 \pi b \rho (1 + \cos \alpha) \mathrm{d} r,}\end{equation*}
+而根据公式 \eqref{eq:36.5} 则有 \(\mathrm{d}Q = B\mathrm{d}x = B\cos \alpha \mathrm{d}r\) 。比较这两个表达式, 得到
+\begin{equation*}\archiveformula{b = \frac{B \cos \alpha}{2 \pi \rho (1 + \cos \alpha)}.}\tag{4}\end{equation*}
+
+在湍流区的边界上, 速度 \(\pmb{u}\) 指向湍流区的内部, 它与 \(x\) 轴正方向的夹角为 \((\pi - \alpha)/2\). 我们来比较湍流区内部的平均速度
+\begin{equation*}\archiveformula{\overline{{{u}}}_{x} = \frac{Q}{\pi \rho R^{2}} = \frac{B}{\pi \rho x \tan^{2} \alpha}}\end{equation*}
+和湍流区边界上的速度 \((u_x)_{\mathrm{pot}}\) 取(3)中的第一个公式并令 \(\theta = \alpha\) ，得到
+\begin{equation*}\archiveformula{\frac{(u_{x})_{\mathrm{pot}}}{\overline{{{u}}}_{x}} = \frac{1 - \cos \alpha}{2}.}\end{equation*}
+
+当 \(\alpha = 12^{\circ}\) 时，该比值为0.011，即湍流区边界上的速度远小于湍流区内部的平均速度
+
+2. 求从无穷长窄缝中喷出的浸没湍流射流的尺寸变化和速度变化的规律.
+
+\noindent \textbf{解:} 根据与轴对称射流同样的理由, 我们断定湍流区以两个平面为界, 这两个平面沿窄缝相交, 即射流的半宽度为
+\begin{equation*}\archiveformula{Y = x \tan \alpha .}\end{equation*}
+
+单位长度窄缝所对应的射流中的动量流的量级为 \(\rho u^2 Y\) ，由此得到平均速度 \(u\) 对 \(x\) 的依赖关系
+\begin{equation*}\archiveformula{u \sim \frac{\text{ const }}{\sqrt{x}}.}\end{equation*}
+
+通过射流湍流区横截面的流量 \(Q \sim \rho u Y\) ，所以
+\begin{equation*}\archiveformula{Q = \mathrm{const} \cdot \sqrt{x}.}\end{equation*}
+
+局部雷诺数 \(Re = uY / \nu\) 按照这样的规律随 \(x\) 的增加而增加.
+
+平面射流张角的经验值与轴对称射流的情况大致相同 \((2\alpha\approx25^{\circ})\).

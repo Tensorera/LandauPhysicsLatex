@@ -1,0 +1,42 @@
+\setcounter{section}{22}\section{晶体中的弹性波}\label{sec:23}
+
+% Source PDF p. 120
+弹性波在各向异性介质中(亦即在晶体中)传播所遵从的规律远比其在各向同性物体中传播时复杂.为了研究这样的波,我们应返回到一般的运动方程
+\begin{equation*}\archiveformula{\rho \ddot{u}_{i} = \frac{\partial \sigma_{i k}}{\partial x_{k}},}\end{equation*}
+
+并利用关于 \(\sigma_{ik}\) 的一般表达式\eqref{eq:10.3}，即
+\begin{equation*}\archiveformula{\sigma_{i k} = \lambda_{i k l m} u_{l m}.}\end{equation*}
+
+按照 \hyperref[sec:22]{\S~22} 节开头所说, 式中 \(\lambda_{iklm}\) 所有的分量都是指绝热的弹性模量.
+
+将 \(\sigma_{ik}\) 代入运动方程, 即得到
+\begin{equation*}\archiveformula{\begin{array}{r l} \rho \ddot{u}_{i} = & \lambda_{i k l m} \frac{\partial u_{l m}}{\partial x_{k}} = \frac{\lambda_{i k l m}}{2} \frac{\partial}{\partial x_{k}} \left(\frac{\partial u_{l}}{\partial x_{m}} + \frac{\partial u_{m}}{\partial x_{l}}\right) = \\ & = \frac{1}{2} \lambda_{i k l m} \frac{\partial^{2} u_{l}}{\partial x_{k} \partial x_{m}} + \frac{1}{2} \lambda_{i k l m} \frac{\partial^{2} u_{m}}{\partial x_{k} \partial x_{l}}. \end{array}}\end{equation*}
+
+由于张量 \(\lambda_{iklm}\) 关于指标 \(l\) 和 \(m\) 是对称的，故交换第二项的求和指标 \(l\) 和 \(m\) 后，我们就发现第一项和第二项完全相同.于是我们得到运动方程：
+\begin{equation*}\archiveformula{\rho \ddot{u}_{i} = \lambda_{i k l m} \frac{\partial^{2} u_{m}}{\partial x_{k} \partial x_{l}}.}\tag{23.1}\label{eq:23.1}\end{equation*}
+
+现在来研究晶体中的单色弹性波. 为此, 我们应寻求运动方程形式为
+\begin{equation*}\archiveformula{u_{i} = u_{0 i} \mathrm{e}^{\mathrm{i} (\boldsymbol{k} \cdot \boldsymbol{r} - \omega t)}}\end{equation*}
+
+\((u_{0i}\) 是常数)的解, 而波矢量 \(\pmb{k}\) 与频率 \(\omega\) 之间的关系, 要由所写出的函数实际满足方程\eqref{eq:23.1}来确定. 将 \(u_{i}\) 对时间求导数即是以 \(-\mathrm{i}\omega\) 乘原式, 而对 \(x_{k}\) 求导数即是以 \(\mathrm{i}k_{k}\) 乘原式. 因此, 代入后的方程\eqref{eq:23.1}变为
+\begin{equation*}\archiveformula{\rho \omega^{2} u_{i} = \lambda_{i k l m} k_{k} k_{l} u_{m}.}\end{equation*}
+
+记 \(u_{i} = \delta_{im}u_{m}\) ，将上面的等式改写为
+\begin{equation*}\archiveformula{\left(\rho \omega^{2} \delta_{i m} - \lambda_{i k l m} k_{k} k_{l}\right) u_{m} = 0.}\tag{23.2}\label{eq:23.2}\end{equation*}
+
+这是关于未知量 \(u_{x}, u_{y}, u_{z}\) 的三个一次齐次方程组. 众所周知, 这种方程组只有当其系数行列式等于零时, 即方程
+\begin{equation*}\archiveformula{\left| \lambda_{i k l m} k_{k} k_{l} - \rho \omega^{2} \delta_{i m} \right| = 0}\tag{23.3}\label{eq:23.3}\end{equation*}
+
+成立时有非零解.
+
+这些方程确定了频率与波矢的关系,这种关系通常称为波的色散关系,确定它的方程称为色散方程.方程\eqref{eq:23.3}是关于 \(\omega^{2}\) 的三次方程,一般来说,它有三个不同的根 \(\omega^{2}=\omega_{j}^{2}(k)\),即色散关系的三个分支.将其中的每一个根依次代回到方程\eqref{eq:23.2}并求解,即得到这些波的位移矢量u的方向,即通常所说的偏振方向(自然,由于方程自身的齐次性,矢量 u 的绝对值不能由方程\eqref{eq:23.2}确定,仍然是任意的) ①.具有同一个波矢 k 的三个波的偏振方向相互垂直.这一重要结果,也可以由把方程\eqref{eq:23.3}看作是确定二阶对称张量 \(\lambda_{iklm}k_{k}k_{l}\) ② 的主值方程而直接得到,因而方程\eqref{eq:23.2}也就确定了这一张量的主方向.众所周知,主方向是相互垂直的.但一般来说,相对于 k 的方向而言,这些方向之中的任何一个既不是纯纵向的,也不是纯横向的.
+
+% Source PDF p. 121
+波的传播速度(它的群速度)由下面的导数给出:
+\begin{equation*}\archiveformula{\boldsymbol{U} = \frac{\partial \omega}{\partial \boldsymbol{k}}}\tag{23.4}\label{eq:23.4}\end{equation*}
+
+(参见本教程第六卷 §67). 在各向同性介质中, \(\omega(k)\) 与绝对值 \(k\) 成正比关系, 因此该速度的方向与波矢量的方向一致. 而在晶体中并非如此, 一般来说, 波的传播方向与波矢 \(k\) 的方向并不一致, 只对某些特殊方向 (晶体的对称轴方向) 矢量 \(k\) 和 \(U\) 才是共线的.
+
+由色散方程\eqref{eq:23.3}可见,在晶体中 \(\omega\) 是矢量 k 的分量的一次齐次函数(如果引入比值 \(\omega/k\) 作为未知量,则方程的系数与 k 无关).因此,速度 U 是 \(k_{x}, k_{y}, k_{z}\) 的零次齐次函数.换句话说,波的传播速度是其传播方向的函数,与频率无关.
+
+如果我们在 \(\pmb{k}\) 空间（亦即在 \(k_{x}, k_{y}, k_{z}\) 坐标中）对于色散关系中的任一分支构造一个频率等值面 \(\omega(\pmb{k}) = \mathrm{const}\) ，则矢量\eqref{eq:23.4}的方向与等值面的法线方向重合。很明显，如果等值面处处都是凸的，则 \(\pmb{U}\) 和 \(\pmb{k}\) 的方向之间的关系是单值的：每一个 \(\pmb{k}\) 的方向对应一个确定的 \(\pmb{U}\) 方向，反之亦然。如果频率的等值面并非处处都凸，则这个关系变为非单值关系：每一个 \(\pmb{k}\) 的方向依旧对应（给定色散关系分支上的）一个 \(\pmb{U}\) 方向，但一个给定的 \(\pmb{U}\) 方向却可能有几个不同的 \(\pmb{k}\) 方向与之对应。

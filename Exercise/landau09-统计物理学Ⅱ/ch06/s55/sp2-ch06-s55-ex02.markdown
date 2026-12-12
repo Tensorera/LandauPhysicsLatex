@@ -1,0 +1,132 @@
+## 题面
+
+> [中文第 9 卷 · §55 · 第 2 题 · 原书 PDF 第 227 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch06-ex-s55-problems.tex) / [英文第 9 卷 · §55 · 第 2 题 · 原书 PDF 第 239 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch06-ex-s55-problems.tex)
+
+求粒子在弱一维周期势 $U(x)$ 中运动的色散关系。设势的周期为 $a$。
+
+## 解答
+
+### 解题思路
+
+先用平面波展开，找出周期势能把哪些自由粒子态耦合起来。一般波数处只需求对角矩阵元，而在两条自由粒子色散曲线相交的地方，要同时保留两条近简并的平面波，求一个二阶矩阵的本征值。
+
+### 周期势的矩阵元与非简并区
+
+在长度 $Na$ 上采用周期边界条件。质量为 $m$ 的粒子的自由本征态与能量为
+
+$$
+\psi_k^{(0)}(x)=\frac{e^{\mathrm ikx}}{\sqrt{Na}},
+\qquad
+\varepsilon^{(0)}(k)=\frac{\hbar^2k^2}{2m}.
+$$
+
+将实周期势展开为
+
+$$
+U(x)=\sum_{n\in\mathbb Z}U_n e^{\mathrm iK_nx},
+\qquad
+K_n=\frac{2\pi n}{a},
+\qquad
+U_{-n}=U_n^*.
+$$
+
+矩阵元的积分给出
+
+$$
+\langle k'|U|k\rangle
+=
+\sum_{n\in\mathbb Z}\frac{U_n}{Na}
+\int_0^{Na}e^{\mathrm i(k+K_n-k')x}\,\mathrm dx
+=
+\sum_{n\in\mathbb Z}U_n\,\delta_{k',\,k+K_n}.
+$$
+
+因此，周期势只耦合相差倒格矢的平面波。当 $k$ 远离与这些耦合态的能量交点时，一级能量修正为 $\langle k|U|k\rangle=U_0$，它只移动能量零点。以下从能量中减去 $U_0$。
+
+### 布拉格点附近的色散与能隙
+
+对 $n\ne0$，当 $k=K_n/2$ 时，$k-K_n=-k$，两个被周期势耦合的态恰好等能。在附近的波数范围内，只要这两态与其余耦合态的能量间隔远大于相应的势矩阵元，就可在基底 $\{|k\rangle,|k-K_n\rangle\}$ 中对角化
+
+$$
+\begin{pmatrix}
+\varepsilon^{(0)}(k) & U_n\\
+U_n^* & \varepsilon^{(0)}(k-K_n)
+\end{pmatrix}.
+$$
+
+本征方程为
+
+$$
+\bigl(\varepsilon-\varepsilon^{(0)}(k)\bigr)
+\bigl(\varepsilon-\varepsilon^{(0)}(k-K_n)\bigr)
+=|U_n|^2,
+$$
+
+从而得到交点附近的两支色散
+
+$$
+\boxed{
+\varepsilon_\pm(k)=
+\frac{\varepsilon^{(0)}(k)+\varepsilon^{(0)}(k-K_n)}{2}
+\pm
+\sqrt{
+\frac{\bigl(\varepsilon^{(0)}(k)-\varepsilon^{(0)}(k-K_n)\bigr)^2}{4}
++|U_n|^2
+}.
+}
+$$
+
+在交点处，两支的能量差为 $2|U_n|$。若 $U_n=0$，这一阶的能隙为零，是否开隙需由更高阶的耦合决定。离开交点后，当两态的自由能量差远大于 $|U_n|$，两支分别趋向两条自由粒子色散。具体地，
+
+$$
+\varepsilon^{(0)}(k)-\varepsilon^{(0)}(k-K_n)
+=\frac{\hbar^2K_n}{m}\left(k-\frac{K_n}{2}\right).
+$$
+
+所以在交点附近沿自由态 $|k\rangle$ 的标记选支时，$|k|>|K_n|/2$ 的一侧取上支，$|k|<|K_n|/2$ 的一侧取下支。图 12(a) 的扩展波数表示中，所谓能量的跳跃来自这样的换支，两条本征值分支各自连续。把相差倒格矢的波数折回第一布里渊区 $-\pi/a\le k\le\pi/a$，便得到图 12(b) 的表示。前两条带在区边界的一级能隙为 $2|U_1|$。
+
+### 一维能带的边缘与简并度
+
+对任意实的一维周期势，薛定谔方程在一个周期上的传递矩阵 $\mathcal T(\varepsilon)$ 为实矩阵，且由朗斯基行列式守恒可知 $\det\mathcal T=1$。记 $D(\varepsilon)=\tfrac12\operatorname{tr}\mathcal T(\varepsilon)$，则
+
+$$
+D(\varepsilon)=\cos(ka).
+$$
+
+在 $|D|<1$ 的允许区间内，两个布洛赫因子为 $e^{\pm\mathrm ika}$。给定能量只对应这一对互为反号的约化波数，各有一个独立的布洛赫解，所以能带内部彼此不重叠，且同一能量在带内为二重简并。在 $|D|>1$ 的禁带内，两个因子是互为倒数的实数，非零解无法在两个无穷远方向都保持有界。
+
+能带与禁带的交界满足 $D=\pm1$，所以布洛赫因子为 $\pm1$，带边出现在 $k=0$ 或 $k=\pi/a$（模 $2\pi/a$）。开隙处的带边通常只有一个独立的周期解或反周期解。若能隙闭合，相邻能带可以在带边相接，此时也可有两个独立解。二阶薛定谔方程的解空间至多为二维，因此简并度不会超过二。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. Regarding the field as a small perturbation, we start from the zero-order approximation, in which the particle is in free motion described by a plane wave
+
+$$
+\psi^ {(0)} (x) = (N a) ^ {- 1 / 2} e ^ {i k x}
+$$
+
+(with normalization to one particle in the length $Na$ , where $a$ is the period of the field); the particle energy $\varepsilon^{(0)} = \hbar^2 k^2 / 2m$ . We write the periodic function $U(x)$ as a Fourier series:
+
+$$
+U (x) = \sum_ {n = - \infty} ^ {\infty} U _ {n} e ^ {2 \pi i n x / a}.
+$$
+
+The matrix elements of this field with respect to the plane waves are zero except for transitions between states with wave numbers k and $k' = k + 2\pi n/a$ ; for these, they are $U_{k'k} = U_n$ .
+
+In first-order perturbation theory, the correction to the energy is given by the diagonal matrix element $\varepsilon^{(1)} = U_{kk} = U_{0}$ , a constant independent of k, which merely shifts the origin of energy. An exception occurs, however, for the energy levels near $k = \pi n / a$ ( $n = \pm 1, \pm 2, \ldots$ ). At these points, $k$ differs only in sign from $k' = k - 2\pi n / a$ , so that the energies $\varepsilon^{i\omega}(k)$ and $\varepsilon^{i\omega}(k')$ are equal. Near these values, therefore, the matrix elements are non-zero for transitions between states with similar energies, and to find the correction we must use perturbation theory as applied to the case of close eigenvalues (see QM, §79). The answer is given by QM (79.4), according to which we have in the present case
+
+$$
+\begin{array}{r l} \varepsilon_ {n} (k) & = \frac {1}{2} [ \varepsilon^ {(0)} (k) + \varepsilon^ {(0)} (k - K _ {n}) \pm \\ & \pm \{\frac {1}{4} [ \varepsilon^ {(0)} (k) - \varepsilon^ {(0)} (k - K _ {n}) ] ^ {2} + | U _ {n} | ^ {2} \} ^ {1 / 2}, \end{array}
+$$
+
+where $K_{n} = 2\pi n / a$ , and the additive constant $U_{0}$ is omitted; the choice of the sign of the square root is determined that, far from the value $k = \pm \frac{1}{2} K_{m}$ , the function $\varepsilon(k)$ becomes $\varepsilon^{(a)}(k)$ : the signs $\pm$ and $-$ refer respectively to the ranges $|k| > |\frac{1}{2} K_{n}|$ and $|k| < |\frac{1}{2} K_{m}|$ . At the points $k = \pm \frac{1}{2} K_{n}$ themselves, the function $\varepsilon(k)$ has a discontinuity of $2|U_{n}|$ . In Fig. 12a the energy $\varepsilon(k)$ is shown as a function of the variable $k$ , which runs from $-\infty$ to $\infty$ . If $k$ , the quasi-momentum, is restricted to the range between $\pm \pi / a$ , we have Fig. 12b, which shows the first two energy bands.
+
+![Figure](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/images/p0240-1367.jpg)
+
+![Fig. 12.](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/images/p0240-1368.jpg)
+
+It should be noted that the bands in Fig. 12, as in Fig. 11, do not overlap. This is a general property of one-dimensional motion in a periodic field. Each energy level is doubly degenerate (with respect to the sign of $k$ ), and no higher degree of degeneracy is possible in one-dimensional motion. Moreover, in the one-dimensional case the limits of each band, the minimum and maximum values of $e(K)$ , correspond to $k = 0$ and $k = \pi / a$ . This is because the wave functions corresponding to energies in the forbidden range are multiplied by some real factor upon displacement through the period $a$ , and therefore increase without limit at infinity. The wave functions in the allowed energy ranges are multiplied by $e^{ik\alpha}$ upon such a displacement. At the boundary between the allowed and forbidden ranges, this factor must consequently be a quantity both real and of unit modulus, whence it follows that $ka = 0$ or $\pi$ .
+
+---

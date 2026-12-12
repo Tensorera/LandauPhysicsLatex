@@ -1,0 +1,38 @@
+\setcounter{section}{50}\section{静电场的傅里叶分解}\label{sec:51}
+
+% Source PDF p. 153
+电荷所产生的场在形式上也可以分解为平面波（即展开为傅里叶积分）. 然而这种展开，在本质上与电磁波在真空中的展开是不同的. 实际上，电荷所产生的场并不满足齐次的波动方程，因而这个展开式的每一项也不满足这个方程. 由此可以断定，电荷产生的场所能展开的平面波，并不满足 \(k^2 = \omega^2 / c^2\) 这个关系，而这个关系对于单色平面波却是有效的.
+
+就特例言之, 如果我们形式地将静电场表为平面波的叠加, 这些波的“频率”显然为零, 因为所考虑的场与时间无关; 波矢量本身当然不为零.
+
+现在我们来考虑处在坐标原点的点电荷 \(e\) 所产生的场. 该场的势 \(\varphi\) 为如下方程所决定（见 \hyperref[sec:36]{\S~36}）
+\begin{equation*}\archiveformula{\Delta \varphi = - 4 \pi e \delta(\boldsymbol{r}).}\tag{51.1}\label{eq:51.1}\end{equation*}
+
+我们将 \(\varphi\) 展开为傅里叶积分，即我们把它表为形式：
+\begin{equation*}\archiveformula{\varphi = \int_{- \infty}^{+ \infty} \mathrm{e}^{\mathrm{i} k \cdot r} \varphi_{k} \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}}, \quad \mathrm{d}^{3} k = \mathrm{d} k_{x} \mathrm{d} k_{y} \mathrm{d} k_{z}.}\tag{51.2}\label{eq:51.2}\end{equation*}
+式中
+\begin{equation*}\archiveformula{\varphi_{\boldsymbol{k}} = \int \varphi (\boldsymbol{r}) \mathrm{e}^{- \mathrm{i} \boldsymbol{k} \cdot \boldsymbol{r}} \mathrm{d} V.}\end{equation*}
+
+将拉普拉斯算符应用到\eqref{eq:51.2}的两边，我们得到
+\begin{equation*}\archiveformula{\Delta \varphi = - \int_{- \infty}^{+ \infty} k^{2} \mathrm{e}^{\mathrm{i} k \cdot r} \varphi_{k} \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}},}\end{equation*}
+% Source PDF p. 154
+所以， \(\Delta \varphi\) 的表达式的傅里叶分量是
+\begin{equation*}\archiveformula{(\Delta \varphi)_{\boldsymbol{k}} = - k^{2} \varphi_{\boldsymbol{k}}.}\end{equation*}
+
+另一方面，我们取方程\eqref{eq:51.1}两边的傅里叶分量，就可以求得 \((\Delta \varphi)_k\)
+\begin{equation*}\archiveformula{(\Delta \varphi)_{\boldsymbol{k}} = - \int 4 \pi e \delta(\boldsymbol{r}) \mathrm{e}^{- \mathrm{i} \boldsymbol{k} \cdot \boldsymbol{r}} \mathrm{d} V = - 4 \pi e.}\end{equation*}
+
+比较 \((\Delta \varphi)_k\) 的以上两个式子，得
+\begin{equation*}\archiveformula{\varphi_{k} = \frac{4 \pi e}{k^{2}}.}\tag{51.3}\label{eq:51.3}\end{equation*}
+
+这个公式解决了所提出的问题.
+
+像对势 \(\varphi\) 一样，我们也可以展开场
+\begin{equation*}\archiveformula{\boldsymbol{E} = \int_{- \infty}^{+ \infty} \boldsymbol{E}_{\boldsymbol{k}} \mathrm{e}^{\mathrm{i} \boldsymbol{k} \cdot \boldsymbol{r}} \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}}.}\tag{51.4}\label{eq:51.4}\end{equation*}
+
+利用（51，2），我们得到
+\begin{equation*}\archiveformula{\boldsymbol{E} = - \operatorname{grad} \int_{- \infty}^{+ \infty} \varphi_{\boldsymbol{k}} \mathrm{e}^{\mathrm{i} \boldsymbol{k} \cdot \boldsymbol{r}} \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}} = - \int \mathrm{i} \boldsymbol{k} \varphi_{\boldsymbol{k}} \mathrm{e}^{\mathrm{i} \boldsymbol{k} \cdot \boldsymbol{r}} \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}}.}\end{equation*}
+
+同\eqref{eq:51.4}相比较，得
+\begin{equation*}\archiveformula{\boldsymbol{E}_{\boldsymbol{k}} = - \mathrm{i} \boldsymbol{k} \varphi_{\boldsymbol{k}} = - \mathrm{i} \frac{4 \pi e \boldsymbol{k}}{k^{2}}.}\tag{51.5}\label{eq:51.5}\end{equation*}
+由此可见，库仑场可以分解的波的场沿着波矢量方向。因此，这些波可以称为纵波。

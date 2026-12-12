@@ -1,0 +1,57 @@
+\archiveproblems{习题}
+
+% Source PDF p. 138
+\noindent \textbf{习题1} 试求陀螺绕惯量主轴 \(x_{3}\) (或 \(x_{1}\) ) 附近轴的自由转动.
+
+\noindent \textbf{解:} 设 \(x_{3}\) 轴靠近 M 的方向. 那么分量 \(M_{1}\) 和 \(M_{2}\) 是小量, 而 \(M_{3} \approx M\) (精确到一阶小量). 在相同的精度下, 欧拉方程\eqref{eq:36.5}的前两个可写为
+\begin{equation*}\archiveformula{\frac{\mathrm{d} M_{1}}{\mathrm{d} t} = \left(1 - \frac{I_{3}}{I_{2}}\right) \Omega_{0} M_{2}, \quad \frac{\mathrm{d} M_{2}}{\mathrm{d} t} = \left(\frac{I_{3}}{I_{1}} - 1\right) \Omega_{0} M_{1},}\end{equation*}
+这里我们引入了记号 \(\Omega_0 = M / I_3\). 我们来求 \(M_1, M_2\) 的正比于 \(\mathrm{e}^{\mathrm{i}\omega t}\) 的解，对于频率 \(\omega\) 可得
+\begin{equation*}\archiveformula{\omega = \Omega_{0} \sqrt{\left(\frac{I_{3}}{I_{1}} - 1\right) \left(\frac{I_{3}}{I_{2}} - 1\right)}.}\tag{1}\end{equation*}
+
+对于 \(M_{1}, M_{2}\), 我们有
+\begin{equation*}\archiveformula{M_{1} = M a \sqrt{\frac{I_{3}}{I_{2}} - 1} \cos \omega t, \quad M_{2} = M a \sqrt{\frac{I_{3}}{I_{1}} - 1} \sin \omega t,}\tag{2}\end{equation*}
+其中 \(a\) 是任意的小常数. 矢量 \(\pmb{M}\) 相对陀螺的运动由这些公式确定, 在\hyperref[fig:51]{图51}中矢量 \(\pmb{M}\) 的端点(以频率 \(\omega\) ) 绕着 \(x_{3}\) 轴上的极点画出小椭圆.
+
+为了确定陀螺在空间中的绝对运动,我们来求其欧拉角.在现在的情况下, \(x_{3}\) 轴和Z轴(沿M的方向)之间的夹角 \(\theta\) 是小量,根据公式\eqref{eq:37.14}有
+\begin{equation*}\archiveformula{\tan \psi = \frac{M_{1}}{M_{2}}, \quad \theta^{2} \approx 2 (1 - \cos \theta) = 2 \left(1 - \frac{M_{3}}{M}\right) \approx \frac{M_{1}^{2} + M_{2}^{2}}{M^{2}},}\end{equation*}
+
+将(2)代入,得
+\begin{equation*}\archiveformula{\begin{array}{c} \tan \psi = \sqrt{\frac{I_{1} (I_{3} - I_{2})}{I_{2} (I_{3} - I_{1})}} \cot \omega t, \\ \theta^{2} = a^{2} \bigg[ \left(\frac{I_{3}}{I_{2}} - 1\right) \cos^{2} \omega t + \left(\frac{I_{3}}{I_{1}} - 1\right) \sin^{2} \omega t \bigg ]. \end{array}}\tag{3}\end{equation*}
+为了计算角 \(\varphi\) ，我们注意到，根据\eqref{eq:35.1}中的第3个方程，当 \(\theta \ll 1\) 时有
+\begin{equation*}\archiveformula{\Omega_{0} \approx \Omega_{3} \approx \dot{\psi} + \dot{\varphi}.}\end{equation*}
+所以
+% Source PDF p. 139
+\begin{equation*}\archiveformula{\varphi = \Omega_{0} t - \psi}\end{equation*}
+
+(略去了任意积分常数).
+
+如果直接观察陀螺3个惯性主轴方向的变化(沿着这些轴的单位矢量为 \(n_{1},n_{2},n_{3}\) ),可以获得陀螺运动性质的更清晰的理解.矢量 \(n_{1}\) 和 \(n_{2}\) 在平面XY内以频率 \(\Omega_{0}\) 匀速转动,同时以频率 \(\omega\) 沿着横向作微振动,这些振动由这两个单位矢量的Z方向分量确定,对这些分量有
+\begin{equation*}\archiveformula{n_{1 Z} \approx \frac{M_{1}}{M} = a \sqrt{\frac{I_{3}}{I_{2}} - 1} \cos \omega t,}\end{equation*}
+\begin{equation*}\archiveformula{n_{2 Z} \approx \frac{M_{2}}{M} = a \sqrt{\frac{I_{3}}{I_{1}} - 1} \sin \omega t.}\end{equation*}
+
+在相同的精度下,对于矢量 \(n_{3}\) 有
+\begin{equation*}\archiveformula{n_{3 X} \approx \theta \sin \varphi , \quad n_{3 Y} \approx - \theta \cos \varphi , \quad n_{3 Z} \approx 1}\end{equation*}
+
+\((n_{3}\) 的方向相对 \(X, Y, Z\) 轴的极角和方位角等于 \(\theta\) 和 \(\varphi - \pi / 2\), 参见第 \hyperref[sec:35]{\S~35} 的脚注). 进而有 (利用公式\eqref{eq:37.13}):
+\begin{equation*}\archiveformula{\begin{array}{r l} n_{3 X} & = \theta \sin (\Omega_{0} t - \psi) = \theta \sin \Omega_{0} t \cos \psi - \theta \cos \Omega_{0} t \sin \psi \\ & = \frac{M_{2}}{M} \sin \Omega_{0} t - \frac{M_{1}}{M} \cos \Omega_{0} t \\ & = a \sqrt{\frac{I_{3}}{I_{1}} - 1} \sin \Omega_{0} t \sin \omega t - a \sqrt{\frac{I_{3}}{I_{2}} - 1} \cos \Omega_{0} t \cos \omega t, \end{array}}\end{equation*}
+或者最后得
+\begin{equation*}\archiveformula{\begin{array}{c} n_{3 X} = - \frac{a}{2} \left(\sqrt{\frac{I_{3}}{I_{1}} - 1} + \sqrt{\frac{I_{3}}{I_{2}} - 1}\right) \cos [ (\Omega_{0} + \omega) t ] + \\ \frac{a}{2} \left(\sqrt{\frac{I_{3}}{I_{1}} - 1} - \sqrt{\frac{I_{3}}{I_{2}} - 1}\right) \cos [ (\Omega_{0} - \omega) t ]. \end{array}}\end{equation*}
+
+类似地，
+\begin{equation*}\archiveformula{\begin{array}{l} n_{3 Y} = - \frac{a}{2} \left(\sqrt{\frac{I_{3}}{I_{1}} - 1} + \sqrt{\frac{I_{3}}{I_{2}} - 1}\right) \sin [ (\Omega_{0} + \omega) t ] + \\ \frac{a}{2} \left(\sqrt{\frac{I_{3}}{I_{1}} - 1} - \sqrt{\frac{I_{3}}{I_{2}} - 1}\right) \sin [ (\Omega_{0} - \omega) t ]. \end{array}}\end{equation*}
+由此可知，矢量 \(n_3\) 的运动是以频率 \((\Omega_0 \pm \omega)\) 绕 \(Z\) 轴的两个转动的叠加.
+
+\noindent \textbf{习题2} 试求 \(M^2 = 2EI_2\) 情况下陀螺的自由转动.
+
+\noindent \textbf{解:} 在\hyperref[fig:51]{图 51} 上, 这种情况相应于矢量 M 的端点沿着过 \(x_{2}\) 轴上极点的曲线运动.
+
+方程\eqref{eq:37.7}和\eqref{eq:37.8}变为如下形式：
+% Source PDF p. 140
+\begin{equation*}\archiveformula{\frac{\mathrm{d} s}{\mathrm{d} \tau} = 1 - s^{2}, \quad \tau = t \sqrt{\frac{(I_{2} - I_{1}) (I_{3} - I_{2})}{I_{1} I_{3}}} \Omega_{0}, \quad s = \frac{\Omega_{2}}{\Omega_{0}},}\end{equation*}
+其中引入了记号 \(\Omega_0 = M / I_2 = 2E / M\).积分这个方程，然后利用公式\eqref{eq:37.6}，可得
+\begin{equation*}\archiveformula{\begin{array}{l} \Omega_{1} = \Omega_{0} \sqrt{\frac{I_{2} (I_{3} - I_{2})}{I_{1} (I_{3} - I_{1})}} \frac{1}{\cosh \tau}, \\ \Omega_{2} = \Omega_{0} \tanh \tau , \end{array}}\tag{1}\end{equation*}
+\begin{equation*}\archiveformula{\Omega_{3} = \Omega_{0} \sqrt{\frac{I_{2} (I_{2} - I_{1})}{I_{3} (I_{3} - I_{1})}} \frac{1}{\cosh \tau}.}\end{equation*}
+为了确定陀螺的绝对运动,我们引入欧拉角,定义 \(\theta\) 为 Z 轴 (M 的方向)与陀螺惯量主轴 \(x_{2}\) (不是正文中的 \(x_{3}\) ) 之间的夹角.在给出矢量 \(\Omega\) 的分量与欧拉角关系的公式 \eqref{eq:37.14} 和 \eqref{eq:37.16} 中,将下标循环置换 \(123 \rightarrow 312\). 然后将 (1) 式代入这些公式,可得
+\begin{equation*}\archiveformula{\cos \theta = \tanh \tau , \quad \varphi = \Omega_{0} t + \text{ const }, \quad \tan \psi = \sqrt{\frac{I_{3} (I_{2} - I_{1})}{I_{1} (I_{3} - I_{2})}}.}\end{equation*}
+
+由所得公式可知, 当 \(t \to \infty\) 时, 矢量 \(\Omega\) 渐近地趋于 \(x_{2}\) 轴, 同时 \(x_{2}\) 轴渐近地趋于固定轴 Z.

@@ -1,0 +1,118 @@
+\setcounter{section}{7}\section{依格林函数确定能谱}\label{sec:8}
+
+% Source PDF p. 42
+就微观均匀系统来说,对于具有一定能量和动量值的定态,容易求出海森伯 \(\psi\) 算符的矩阵元与时间和坐标的关系.
+
+我们用通常的指数因子给出与时间的关系：
+\begin{equation*}\archiveformula{\langle n | \hat{\Psi}_{\alpha} (t, r) | m \rangle = e^{i \omega_{n m} t} \langle n | \hat{\psi}_{\alpha} (r) | m \rangle .}\tag{8.1}\label{eq:8.1}\end{equation*}
+
+但是，由于海森伯 \(\psi\) 算符是利用哈密顿量 \(\hat{H}'\) 定义的，所以
+\begin{equation*}\archiveformula{\omega_{n m} = E_{n}^{\prime} - E_{m}^{\prime} = E_{n} - E_{m} - \mu (N_{n} - N_{m}).}\end{equation*}
+
+根据 \(\psi\) 算符的一般性质, 算符 \(\hat{\Psi}\) 使系统中的粒子数减少 1 (而 \(\hat{\Psi}^{+}\) 使粒子数增加 1). 所以, 在矩阵元 \eqref{eq:8.1} 中 \(N_{n}=N_{m}-1\), 因此,
+\begin{equation*}\archiveformula{\omega_{n m} = E_{n} (N) - E_{m} (N + 1) + \mu ,}\tag{8.2}\label{eq:8.2}\end{equation*}
+这里,处于相应态中的粒子数是以宗量形式表示的.
+
+为了求出对坐标的依赖关系,我们指出:由于系统的均匀性,当相对于系统移动任一距离 r 时,它的 \(\psi\) 算符的矩阵元不会改变.但是,这并不意味矩阵元根本与坐标无关.因为 \(\psi_{nm}(r)\) 与在一个给定的 r=0 点的值 \(\psi_{nm}(0)\) 的区别涉及两个原因:一是与相对于系统本身移动的距离 r 有关;其次与观察点向空间另一处的位移有关,这时也改变波函数的相位.为了消除波函数位相的这个变化,我们把系统移动一矢量 -r, 也就是把平移算符
+% Source PDF p. 43
+\begin{equation*}\archiveformula{\hat{T} (- r) = \mathrm{e}^{- \mathrm{i} r \cdot \hat{p}}}\end{equation*}
+
+作用到系统的波函数上[式中 \(\hat{P}\) 为系统的总动量算符；见第三卷(15.13)式].经这些运算之后，观察点又回到起始的空间位置，但仍然相对于系统移动了矢量 \(\pmb{r}\).矩阵元对于这种变换的不变性，可用下列等式表达：
+\begin{equation*}\archiveformula{\langle n | \hat{\psi}_{\alpha} (0) | m \rangle = \langle n | e^{i r \cdot P} \hat{\psi}_{\alpha} (\boldsymbol{r}) e^{- i r \cdot P} | m \rangle .}\tag{8.3}\label{eq:8.3}\end{equation*}
+
+如果系统处于 n 和 m 态上具有确定的动量 \(P_{n}\) 和 \(P_{m}\) ，那么
+\begin{equation*}\archiveformula{\left\langle n \mid \hat{\psi}_{\alpha} (0) \mid m \right\rangle = \mathrm{e}^{\mathrm{i} k_{n m} \cdot r} \left\langle n \mid \hat{\psi}_{\alpha} (\boldsymbol{r}) \mid m \right\rangle ,}\end{equation*}
+
+因而，
+\begin{equation*}\archiveformula{\begin{array}{r l} \langle n | \hat{\Psi}_{\alpha} (t, r) | m \rangle & = e^{i (\omega_{m n} t - k_{n m} \cdot r)} \langle n | \hat{\psi}_{\alpha} (0) | m \rangle , \\ \langle n | \hat{\Psi}_{\alpha}^{*} (t, r) | m \rangle & = \langle m | \hat{\Psi}_{\alpha} (t, r) | n \rangle^{*}, \end{array}}\tag{8.4}\label{eq:8.4}\end{equation*}
+式中 \(k_{nm}=P_{n}-P_{m}\).
+
+用这些公式可以得到格林函数在动量空间的重要展开式,它使格林函数的物理意义更明显了.
+
+由于函数 \(G(t, \pmb{r})\) 的“不连续”定义，在计算 \(G(\omega, \pmb{p})\) 时应把\eqref{eq:7.22}式中对 \(\mathrm{d}t\) 的积分分为由 \(-\infty\) 到0和由0到 \(\infty\) 两个积分。在第二个积分里（即 \(t = t_1 - t_2 > 0\) 时），根据矩阵乘法规则将定义\eqref{eq:7.10}展开，我们有：
+\begin{equation*}\archiveformula{G (t, r) = \frac{1}{2} G_{\alpha \alpha} = - \frac{\mathrm{i}}{2} \sum_{m} \left\langle 0 \mid \hat{\Psi}_{\alpha} \left(X_{1}\right) \mid m \right\rangle \left\langle m \mid \hat{\Psi}_{\alpha}^{+} \left(X_{2}\right) \mid 0 \right\rangle}\end{equation*}
+
+(按系统的全部量子态求和). 将\eqref{eq:8.4}式代入此式, 并注意到在基态时 \(P_{0}=0\), 我们求得:
+\begin{equation*}\archiveformula{G (t, \boldsymbol{r}) = - \frac{\mathrm{i}}{2} \sum_{m} | \langle 0 | \hat{\psi}_{\alpha} (0) | m \rangle |^{2} \mathrm{e}^{\mathrm{i} (\omega_{0 m} t + P_{m} \cdot r)},}\tag{8.5}\label{eq:8.5}\end{equation*}
+式中 \(\omega_{0m}=E_{0}(N)-E_{n}(N+1)+\mu.\)
+
+在\eqref{eq:7.22}式中[其中 \(G(t,r)\) 由\eqref{eq:8.5}式确定]对空间取积分, 可以在求和式的每一项中得到 \(\delta\) 函数 \(\delta(p-P_m)\). 而对 \(\mathrm{d}t(t>0)\) 积分时, 为了保证收敛, 需给 \(\omega\) 增添一个无限小的正虚部, 即以 \(\omega+i0\) 代替 \(\omega^{①}\). 于是得到:
+\begin{equation*}\archiveformula{\iint_{0}^{\infty} G (t, \boldsymbol{r}) \mathrm{e}^{\mathrm{i} (\omega t - p \cdot r)} \mathrm{d}^{3} x \mathrm{d} t = \frac{(2 \pi)^{3}}{2} \sum_{m} | \langle 0 | \hat{\psi}_{\alpha} (0) | m \rangle |^{2} \frac{\delta(\boldsymbol{p} - \boldsymbol{P}_{m})}{\omega + \omega_{0 m} + \mathrm{i} 0}.}\end{equation*}
+
+同样,可以算出对 dt 由 \(-\infty\) 到 0 的积分. 当 t<0 时,代替\eqref{eq:8.5}式,有
+\begin{equation*}\archiveformula{G (t, r) = \frac{\mathrm{i}}{2} \sum_{m} | \langle m | \psi_{\alpha} (0) | 0 \rangle |^{2} \mathrm{e}^{\mathrm{i} (\omega_{m_{0} t - P_{m} \cdot r})},}\tag{8.6}\label{eq:8.6}\end{equation*}
+
+\archivenote{① 这种手续类似于量子电动力学中计算格林函数的方法(对照第四卷§75).}
+
+% Source PDF p. 44
+式中 \(\omega_{m0} = E_m(N - 1) - E_0(N) + \mu\) 。现在算出由 \(-\infty\) 到 0 的积分，并将两个积分加在一起，可得：
+\begin{equation*}\archiveformula{\begin{array}{r l} G (\omega , \boldsymbol{p}) & = \frac{(2 \pi)^{3}}{2} \sum_{m} \left\{\frac{A_{m} \delta(\boldsymbol{p} - \boldsymbol{P}_{m})}{\omega + \mu + E_{0} (N) - E_{m} (N + 1) + \mathrm{i} 0} + \right. \\ & \left. + \frac{B_{m} \delta(\boldsymbol{p} + \boldsymbol{P}_{m})}{\omega + \mu + E_{m} (N - 1) - E_{0} (N) - \mathrm{i} 0} \right\}, \end{array}}\tag{8.7}\label{eq:8.7}\end{equation*}
+式中的记号
+\begin{equation*}\archiveformula{A_{m} = \left| \langle 0 | \hat{\psi}_{\alpha} (0) | m \rangle \right|^{2}, \quad B_{m} = \left| \langle m | \hat{\psi}_{\alpha} (0) | 0 \rangle \right|^{2}.}\tag{8.8}\label{eq:8.8}\end{equation*}
+
+这就是所求的展开式\footnote{量子场论中类似的展开式,称为 Källen-Lehmann 公式(对照第四卷 §104, §111).}.
+
+我们引入激发能的记号：
+\begin{equation*}\archiveformula{\varepsilon_{m}^{(+)} = E_{m} (N + 1) - E_{0} (N), \quad \varepsilon_{m}^{(-)} = E_{0} (N) - E_{m} (N - 1).}\tag{8.9}\label{eq:8.9}\end{equation*}
+
+它们由一定粒子数的系统的激发能级与多一个或少一个粒子系统的基态能级之差来确定．上标（+）和（-）表示这些能量：
+\begin{equation*}\archiveformula{\varepsilon_{m}^{(+)} > \mu , \quad \varepsilon_{m}^{(-)} <   \mu .}\tag{8.10}\label{eq:8.10}\end{equation*}
+
+实际上，只要注意到 \(E_0(N + 1) - E_0(N)\approx \partial E_0 / \partial N = \mu (T = 0\) 时的化学势），就可以写出，例如：
+\begin{equation*}\archiveformula{\begin{array}{r l} \varepsilon_{m}^{(+)} & = E_{m} (N + 1) - E_{0} (N + 1) + E_{0} (N + 1) - E_{0} (N) \approx \\ & \approx [ E_{m} (N + 1) - E_{0} (N + 1) ] + \mu . \end{array}}\end{equation*}
+
+但根据基态的定义,方括号(其中两个能量都属于粒子数相同的系统)中的差是正的,因而得出 \(\varepsilon_{m}^{(+)} > \mu\). 以后我们还要研究定义\eqref{eq:8.9}的意义.
+
+在求和式(作为 \(\omega\) 的函数)各项的分母中,用添加 \(\pm i0\) 来表示各该项极点的移动,这等价于按下列规则\footnote{对照第三卷(43.10)式. 记号 \(P\) 表示当将形如 \(f(x) / (x + \mathrm{i}0)\) 的表达式取积分时, 该积分应理解为主值的意义:}出现的 \(\delta\) 函数型的虚部:
+\begin{equation*}\archiveformula{\frac{1}{x \pm \mathrm{i} 0} = P \frac{1}{x} \mp \mathrm{i} \pi \delta(x),}\tag{8.11}\label{eq:8.11}\end{equation*}
+
+把这个规则应用到\eqref{eq:8.7}式,我们便求出格林函数的实部:
+\begin{equation*}\archiveformula{\operatorname{Re} G (\omega , \boldsymbol{p}) = 4 \pi^{3} \sum_{m} P \left[ \frac{A_{m} \delta(\boldsymbol{p} - \boldsymbol{P}_{m})}{\omega + \mu - \varepsilon_{m}^{(+)}} + \frac{B_{m} \delta(\boldsymbol{p} + \boldsymbol{P}_{m})}{\omega + \mu - \varepsilon_{m}^{(-)}} \right]}\tag{8.12}\label{eq:8.12}\end{equation*}
+
+以及它的虚部(这里应考虑到所有的差 \(\varepsilon_{m}^{(+)} - \mu > 0\) ，而所有的差 \(\varepsilon_{m}^{(-)} - \mu < 0\) )：
+
+\archivenote{\(\int_{-\infty}^{\infty}\frac{f(x)}{x\pm i0}\mathrm{d}x = \int_{-\infty}^{\infty}\frac{f(x)}{x}\mathrm{d}x\mp i\pi f(0)\)}
+
+\archivenote{第二项是从上边(或从下边)沿半圆周环绕极点 \(x = -\mathrm{i}0\) (或 \(x = \mathrm{i}0\) ) 时产生的.}
+
+% Source PDF p. 45
+\begin{equation*}\archiveformula{\mathrm{Im} G (\omega , \pmb {p}) = \left\{ \begin{array}{l l} - 4 \pi^{4} \sum_{m} A_{m} \delta(\pmb {p} - \pmb {P}_{m}) \delta(\omega + \mu - \varepsilon_{m}^{(+)}), \text{\text{当}} \omega > 0; \\ 4 \pi^{4} \sum_{m} B_{m} \delta(\pmb {p} + \pmb {P}_{m}) \delta(\omega + \mu - \varepsilon_{m}^{(-)}), \text{\text{当}} \omega <  . 0. \end{array} \right.}\tag{8.13}\label{eq:8.13}\end{equation*}
+由此可见，总有
+\begin{equation*}\archiveformula{\operatorname{sign} \operatorname{Im} G (\omega , p) = - \operatorname{sign} \omega .}\tag{8.14}\label{eq:8.14}\end{equation*}
+
+现在我们也要指出当 \(\omega \to \infty\) 时函数 \(G(\omega, p)\) 的渐近行为。根据\eqref{eq:8.7}式有
+\begin{equation*}\archiveformula{G (\omega , \boldsymbol{p}) \approx \frac{4 \pi^{3}}{\omega} \sum_{m} [ A_{m} \delta(\boldsymbol{p} - \boldsymbol{P}_{m}) + B_{m} \delta(\boldsymbol{p} + \boldsymbol{P}_{m}) ].}\end{equation*}
+
+容易证明, \(1/\omega\) 的系数等于按 \(r_{1}-r_{2}\) 展开
+\begin{equation*}\archiveformula{\frac{1}{2} \left\{\hat{\Psi}_{\alpha} (t, \boldsymbol{r}_{1}) \hat{\Psi}_{\alpha}^{+} (t, \boldsymbol{r}_{2}) + \hat{\Psi}_{\alpha}^{+} (t, \boldsymbol{r}_{2}) \hat{\Psi}_{\alpha} (t, \boldsymbol{r}_{1}) \right\} = \delta(\boldsymbol{r}_{1} - \boldsymbol{r}_{2})}\end{equation*}
+的傅里叶分量,即等于1. 因此
+\begin{equation*}\archiveformula{G (\omega , p) \to 1 / \omega , \quad \text{ \text{当} } | \omega | \to \infty .}\tag{8.15}\label{eq:8.15}\end{equation*}
+
+动量表象中的格林函数的主要性质是: 它的各极点只能位于 \(\omega = \varepsilon_{m} - \mu\) 的各点上, 这里 \(\varepsilon_{m}\) 是用上述方法确定的系统的离散激发能. 其中每一个能量都对应于系统一定的动量值 \(P_{m}\), 这表明格林函数的每一个极点项中都存在相应的 \(\delta\) 函数.
+
+然而这里使我们感兴趣的是宏观物体的格林函数。就是说，当给定有限的比值 \(N / V\) 时，要研究体积 \(V\) 和粒子数 \(N\) 都趋于无穷大时的极限情况。在该极限情况下，系统能级间的距离趋于零，这时函数 \(G(\omega, p)\) 的极点将汇合在一起，并只能断定：在系统激发能可能值的连续谱区域内取值 \(\omega + \mu\) 时，该函数才有虚部。但是有些激发例外，在这些激发中宏观系统的总动量 \(p\) 可以只用具有确定色散规则 \(\varepsilon(p)\) 的一个准粒子来描述（注意系统处于基态时 \(p = 0\) ）；这些能量值对应于格林函数的各孤立极点。
+
+如果动量 p 是由若干个准粒子的动量组成的, 则系统的能量就不能由 p 单值地确定, 因为系统给定的动量可由诸准粒子的动量以不同的方式组成, 并且这些准粒子的总能量取遍一系列的连续值; 而对所有这些状态求积分便消除极点.
+
+所以，准粒子的色散律[В. Л. Бонч - Бруевич, 1955]决定于方程
+\begin{equation*}\archiveformula{G^{- 1} (\varepsilon - \mu , p) = 0.}\tag{8.16}\label{eq:8.16}\end{equation*}
+
+我们着重指出,按照\eqref{eq:8.9}式求激发能的方法,正好相当于朗道理论中准粒子能量的定义.事实上,能量差 \(\varepsilon^{(+)}\) 是给系统增加一个粒子时能量的变化;我们把所有这种变化都归属为一个准粒子,就可根据\eqref{eq:1.3}式求出 \(\varepsilon\). 同样, \(\varepsilon_{m}^{(-)}\) 是从体系中取出一个粒子时能量的变化,因此 \(\varepsilon_{m}^{(-)}\) 是被取出的准粒子能量.所以自然是 \(\varepsilon_{m}^{(-)}<\mu\) ，因为在朗道理论中，准粒子只能从费米球内部被去掉①.
+
+% Source PDF p. 46
+由于所有列入展开式\eqref{eq:8.7}中的激发态,都是从基态上增添或去掉一个粒子 \(\left(\text{\text{具有}}\frac{1}{2}\text{\text{自旋}}\right)\) 而得到的,显然,对于费米子系统,格林函数的极点只能确定费米型的元激发谱.玻色支怎样确定,将在下面的\hyperref[sec:18]{\S~18}中论述.
+
+借助具有 \(\varepsilon\) 与 \(p\) 的一定关系的准粒子概念来描写宏观体系的能谱，只是一种近似的描写，它的精确度随 \(|\varepsilon - \mu|\) 的增大而下降。对独立的准粒子图像的偏离，是格林函数的极点在复数域内移动时出现的，这时 \(\varepsilon(p)\) 变成复的。根据量子力学的一般规则（见第三卷 §134），复能级表示系统激发态的寿命 \(\tau\) 是有限的 \((\tau \sim 1 / |\operatorname{Im} \varepsilon|)\) 。数值 \(\operatorname{Im} \varepsilon\) 本身，是描述准粒子能量值的“弥散”程度（能级宽度）的。当然这种解释仅在虚部充分小即 \(|\operatorname{Im} \varepsilon| << |\varepsilon - \mu|\) 的条件下才有意义。在 \hyperref[sec:1]{\S~1} 中曾说过，这个条件实际上对于系统的弱激发态成立，因为 \(|\operatorname{Im} \varepsilon| \propto 1 / \tau \propto (p - p_{\mathrm{F}})^2\) ，同时 \(\operatorname{Re}(\varepsilon - \mu) \propto |p - p_{\mathrm{F}}|\) 。
+
+Im \(\varepsilon\) 所需的正负号, 由格林函数虚部的符号规定来保证. 其实, 这个函数在自己的极点附近具有如下形式:
+\begin{equation*}\archiveformula{G (\omega , p) \approx \frac{Z}{\omega + \mu - \varepsilon (p)},}\tag{8.17}\label{eq:8.17}\end{equation*}
+
+并且常数 \(Z > 0\) ，这是由展开式\eqref{eq:8.7}中系数 \(A_{m}, B_{m}\) 的正定性得出的；与量子电动力学一样， \(Z\) 通常叫做重整化常数。格林函数的虚部为
+\begin{equation*}\archiveformula{\operatorname{Im} G \approx \frac{Z \operatorname{Im} \varepsilon}{| \omega + \mu - \varepsilon |^{2}}.}\end{equation*}
+
+注意,该表达式与数值 \(\omega\approx\varepsilon-\mu\) 有关,把它的符号与规则\eqref{eq:8.14}作对比,便得出
+\begin{equation*}\archiveformula{\begin{array}{l l} {\mathrm{Im} \varepsilon <   0} & {\text{\text{当}} \mathrm{Re} \varepsilon > \mu ,} \\ {\mathrm{Im} \varepsilon > 0} & {\text{\text{当}} \mathrm{Re} \varepsilon <   \mu .} \end{array}}\tag{8.18}\label{eq:8.18}\end{equation*}
+
+实际本应如此,因为在\eqref{eq:8.9}式中的 \(\varepsilon_{m}^{(+)}\) 和 \(\varepsilon_{m}^{(-)}\) 两种情况下,Im \(\varepsilon\) 的这种符号相应于给激发态能量 \(E_{m}\) 补加一个正确的负虚部.
+
+关于格林函数的解析性质,我们在\hyperref[sec:36]{\S~36}中还要讨论,那里,一开始便对任意温度的一般情况来研究这个问题.

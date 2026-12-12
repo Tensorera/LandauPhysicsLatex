@@ -1,0 +1,64 @@
+## 题面
+
+> [中文第 5 卷 · §76 · 第 1 题 · 原书 PDF 第 222 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch07-ex-s76-problems.tex) / [英文第 5 卷 · §76 · 第 1 题 · 原书 PDF 第 253 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch07-ex-s76-problems.tex)
+
+求由范德瓦尔斯状态方程
+
+$$
+P=\frac{NT}{V-Nb}-\frac{N^2a}{V^2}
+$$
+
+描述的非理想气体的定压热容与定容热容之差 $C_p-C_v$。这里 $N$ 是粒子数，$V$ 是总体积，$a,b$ 是范德瓦尔斯常数，$C_p,C_v$ 均为整个气体的热容。采用 $k_{\mathrm B}=1$ 的单位制。
+
+## 解答
+
+### 解题思路
+
+两种热容的差别来自定压加热时气体还会改变体积。用麦克斯韦关系把熵对体积的变化改写为压强对温度的变化，就能直接利用状态方程求解。
+
+### 将热容差化为压强的偏导数
+
+以下偏导数均在 $N$ 固定时计算。由 $C_p=T(\partial S/\partial T)_P$、$C_v=T(\partial S/\partial T)_V$ 和链式法则，
+
+$$
+C_p-C_v
+=T\left(\frac{\partial S}{\partial V}\right)_T
+  \left(\frac{\partial V}{\partial T}\right)_P.
+$$
+
+由自由能微分 $\mathrm dF=-S\,\mathrm dT-P\,\mathrm dV$ 得到麦克斯韦关系 $(\partial S/\partial V)_T=(\partial P/\partial T)_V$。再令 $\mathrm dP=0$ 求出 $(\partial V/\partial T)_P$，得到
+
+$$
+C_p-C_v
+=-T\frac{\bigl[(\partial P/\partial T)_V\bigr]^2}
+         {(\partial P/\partial V)_T}.
+$$
+
+代入范德瓦尔斯方程的两个偏导数，
+
+$$
+\left(\frac{\partial P}{\partial T}\right)_V=\frac{N}{V-Nb},
+\qquad
+\left(\frac{\partial P}{\partial V}\right)_T
+=-\frac{NT}{(V-Nb)^2}+\frac{2N^2a}{V^3},
+$$
+
+可得
+
+$$
+C_p-C_v=\frac{N}{1-\dfrac{2Na(V-Nb)^2}{TV^3}}.
+$$
+
+在机械稳定的单相区域，$(\partial P/\partial V)_T<0$，所以 $C_p-C_v>0$。取理想气体极限 $a,b\to0$，得到 $C_p-C_v=N$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. Using formula (16.10) and van der Waals' equation, we find
+
+$$
+C _ {p} - C _ {v} = \frac {N}{1 - 2 N a (V - N b) ^ {2} / T V ^ {3}}.
+$$
+
+---

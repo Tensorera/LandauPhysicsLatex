@@ -1,0 +1,64 @@
+\setcounter{section}{7}\section{气体中的黏性}\label{sec:8}
+
+% Source PDF p. 35
+气体的黏度\footnote{黏度,亦称黏性系数.——译者注.}可以类似于求热导率那样通过动理方程来计算。唯一差别是产生对平衡的偏差的原因不是温度梯度，而是气流在宏观运动速度 \(V\) 方面的不均匀性。这里再次假设问题的特征尺度 \(L >> l\) 。
+
+众所周知,存在两类黏性,相应系数通常用 \(\eta\) 和 \(\zeta\) 来表示. 它们被定义为黏性应力张量 \(\sigma'_{\alpha\beta}\) 中的系数, \(\sigma'_{\alpha\beta}\) 形成动量流密度张量的一部分:
+\begin{equation*}\archiveformula{\Pi_{\alpha \beta} = P \delta_{\alpha \beta} + \rho V_{\alpha} V_{\beta} - \sigma^{\prime}_{\alpha \beta},}\tag{8.1}\label{eq:8.1}\end{equation*}
+\begin{equation*}\archiveformula{\sigma_{\alpha \beta}^{\prime} = 2 \eta \left(V_{\alpha \beta} - \frac{1}{3} \delta_{\alpha \beta} \nabla \cdot V\right) + \zeta \delta_{\alpha \beta} \nabla \cdot V,}\tag{8.2}\label{eq:8.2}\end{equation*}
+其中 \(V_{\alpha \beta}\) 由\eqref{eq:6.12}定义（见第六卷，§15）。在不可压缩流体中，仅出现黏度 \(\eta\) 。“第二黏度” \(\zeta\) 在 \(\nabla \cdot V \neq 0\) 的运动中出现。方便的是分别计算这两个系数。
+
+从一般动理方程\eqref{eq:6.19}中省略温度梯度项,我们可以写出
+\begin{equation*}\archiveformula{m v_{\alpha} v_{\beta} \left(V_{\alpha \beta} - \frac{1}{3} \delta_{\alpha \beta} \nabla \cdot V\right) + \left(\frac{m v^{2}}{3} - \frac{\varepsilon (\Gamma)}{c_{v}}\right) \nabla \cdot V = I (\chi),}\tag{8.3}\label{eq:8.3}\end{equation*}
+其中在左边已将含有第一黏度和第二黏度的项分开。在计算第一黏度时，我们必须假设 \(\nabla \cdot V = 0\) 。所得到的方程可以恒等地重新写成
+\begin{equation*}\archiveformula{m \left(v_{\alpha} v_{\beta} - \frac{1}{3} \delta_{\alpha \beta} v^{2}\right) V_{\alpha \beta} = I (\chi),}\tag{8.4}\label{eq:8.4}\end{equation*}
+其中左边两个张量因子具有零迹.
+
+现在来求这个方程的下列形式的解：
+\begin{equation*}\archiveformula{\chi = g_{\alpha \beta} V_{\alpha \beta},}\tag{8.5}\label{eq:8.5}\end{equation*}
+其中 \(g_{\alpha \beta}(\Gamma)\) 是一对称张量；因为迹 \(V_{\alpha \alpha} = 0\) ，通过对 \(g_{\alpha \beta}\) 加上含 \(\delta_{\alpha \beta}\) 的项总可以保证 \(g_{\alpha \alpha} = 0\) 而不改变 \(\chi\) 。关于 \(g_{\alpha \beta}\) 的方程是
+\begin{equation*}\archiveformula{m \left(v_{\alpha} v_{\beta} - \frac{1}{3} \delta_{\alpha \beta} v^{2}\right) = I (g_{\alpha \beta}).}\tag{8.6}\label{eq:8.6}\end{equation*}
+
+补充条件\eqref{eq:6.3}必然自动满足.
+
+动量流作为积分\eqref{eq:5.8}由分布函数计算．所需求的动量流部分，即黏性应力张量是
+\begin{equation*}\archiveformula{\sigma_{\alpha \beta}^{\prime} = - \frac{m}{T} \int v_{\alpha} v_{\beta} f_{0} \chi \mathrm{d} \Gamma = \eta_{\alpha \beta \gamma \delta} V_{\gamma \delta},}\tag{8.7}\label{eq:8.7}\end{equation*}
+\begin{equation*}\archiveformula{\eta_{\alpha \beta \gamma \delta} = - \frac{m}{T} \int f_{0} v_{\alpha} v_{\beta} g_{\gamma \delta} \mathrm{d} \Gamma .}\tag{8.8}\label{eq:8.8}\end{equation*}
+
+量 \(\eta_{\alpha \beta \gamma \delta}\) 形成一个四阶张量，对下标对 \(\alpha, \beta\) 和 \(\gamma, \delta\) 为对称，而 \(\gamma, \delta\) 对的缩并给出零．由于气体是各向同性的，这个张量只能用单位张量 \(\delta_{\alpha \beta}\) 来表达．满足这些条件的表达式是
+% Source PDF p. 36
+\begin{equation*}\archiveformula{\eta_{\alpha \beta \gamma \delta} = \eta \left[ \delta_{\alpha \gamma} \delta_{\beta \delta} + \delta_{\alpha \delta} \delta_{\beta \gamma} - \frac{2}{3} \delta_{\alpha \beta} \delta_{\gamma \delta} \right].}\end{equation*}
+
+于是 \(\sigma'_{\alpha\beta} = 2\eta V_{\alpha\beta}\) ，所以 \(\eta\) 是所需求的标量黏度。它通过将张量按下标对 \(\alpha, \gamma\) 和 \(\beta, \delta\) 的缩并来确定：
+\begin{equation*}\archiveformula{\eta = - \frac{m}{10 T} \int v_{\alpha} v_{\beta} g_{\alpha \beta} f_{0} \mathrm{d} \Gamma .}\tag{8.9}\label{eq:8.9}\end{equation*}
+
+在单原子气体中， \(g_{\alpha\beta}\) 仅是矢量 v 的函数。具有零迹的这种对称张量，其一般形式是
+\begin{equation*}\archiveformula{g_{\alpha \beta} = \left(v_{\alpha} v_{\beta} - \frac{1}{3} \delta_{\alpha \beta} v^{2}\right) g (v),}\tag{8.10}\label{eq:8.10}\end{equation*}
+
+带有单一标量函数 \(g(v)\) 。在多原子气体中，张量 \(g_{\alpha \beta}\) 由许多变量，包括两个矢量 \(\pmb{v}\) 和 \(\pmb{M}\) 组成。不存在立体异构性的情况下， \(g_{\alpha \beta}\) 可以仅包括真张量项，在立体异构性气体中，赝张量项也是可能的。
+
+黏度的一个估计,类似关于热导率估计\eqref{eq:7.10},给出气体动理学理论中熟知的初级公式
+\begin{equation*}\archiveformula{\eta \sim m \bar{v} N l;}\tag{8.11}\label{eq:8.11}\end{equation*}
+
+见对 36 页的脚注②. 我们发现, 温度传导率和运动黏度原来具有相同量级:
+\begin{equation*}\archiveformula{\kappa / (N c_{p}) \sim \eta / (N m) \sim \bar{v} l.}\tag{8.12}\label{eq:8.12}\end{equation*}
+
+在\eqref{eq:8.11}中令 \(l\sim1/N\sigma\) 和 \(\bar{v}\sim(T/m)^{1/2}\) ，我们得到
+\begin{equation*}\archiveformula{\eta \sim \sqrt{m T} / \sigma .}\tag{8.13}\label{eq:8.13}\end{equation*}
+
+\hyperref[sec:7]{\S~7} 中关于 \(κ\) 对压强和温度的依存关系的描述也完全适用于黏度 \(η\) 的情况.
+
+为了计算第二黏度,我们必须选择动理方程\eqref{eq:8.3}左边第二项不为零的情况:
+\begin{equation*}\archiveformula{\left(\frac{m v^{2}}{3} - \frac{\varepsilon (\Gamma)}{c_{v}}\right) \nabla \cdot \boldsymbol{V} = I (\chi).}\tag{8.14}\label{eq:8.14}\end{equation*}
+
+我们将寻求下列形式的解：
+\begin{equation*}\archiveformula{\chi = g \nabla \cdot V,}\tag{8.15}\label{eq:8.15}\end{equation*}
+
+对于函数 \(g\) 得到下列方程：
+\begin{equation*}\archiveformula{\frac{m v^{2}}{3} - \frac{\varepsilon (\Gamma)}{c_{v}} = I (g).}\tag{8.16}\label{eq:8.16}\end{equation*}
+
+计算应力张量并与表达式 \(\zeta\delta_{\alpha\beta}\nabla\cdot V\) 比较,给出第二黏度为
+\begin{equation*}\archiveformula{\zeta = - \frac{m}{3 T} \int v^{2} g f_{0} \mathrm{d} \Gamma .}\tag{8.17}\label{eq:8.17}\end{equation*}
+
+% Source PDF p. 37
+在单原子气体中， \(\varepsilon(\Gamma) = \frac{1}{2} mv^2,\allowbreak c_v = 3/2\) ，从而\eqref{eq:8.16}左边为零。由方程 \(I(g) = 0\) ，于是表明 \(g = 0\) ，从而 \(\zeta = 0\) 。因此，我们得出结论：单原子气体的第二黏度为零。①

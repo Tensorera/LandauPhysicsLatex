@@ -1,0 +1,115 @@
+## 题面
+
+> [中文第 3 卷 · §117 · 第 2 题 · 原书 PDF 第 451 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch16-ex-s117-problems.tex) / [英文第 3 卷 · §117 · 第 2 题 · 原书 PDF 第 496 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch16-ex-s117-problems.tex)
+
+假定核力中没有张量力，其余各型力的作用半径相等。求核力的饱和条件。
+
+## 解答
+
+### 解题思路
+
+把一个平均核子对的相互作用能写成四个 $(S,T)$ 通道势能的概率加权和。分别计算完全极化、无极化和质子与中子反向极化的配对概率，再要求这些平均能量为正。
+
+### 平均核子对的五个条件
+
+令 $U_{ST}$ 表示去掉张量项后，第 1 题所得的通道势能，或在相同空间权重下得到的通道平均值。本题的饱和判据要求高密度下平均核子对的相互作用有净排斥。以下采用大体系的统计配对近似，按单核子的自旋与质子、中子组成计算通道概率。在这个近似中，若 $w_{ST}$ 为通道概率，则要求 $\overline U=\sum_{S,T}w_{ST}U_{ST}>0$。
+
+1. **自旋和同位旋都完全极化。** 例如所有核子都是质子，且自旋平行。每对核子都具有 $S=T=1$，故
+   $$
+   U_{11}>0.
+   \tag{1}
+   $$
+
+2. **同位旋完全极化，自旋无极化。** 每对核子都有 $T=1$。对独立抽取的两个无极化自旋，四个自旋态等权，其中一个是单重态，三个是三重态，故
+   $$
+   \frac14U_{01}+\frac34U_{11}>0.
+   \tag{2}
+   $$
+
+3. **自旋完全极化，同位旋无极化。** 每对核子都有 $S=1$。按等比例的质子、中子独立配对，两个同位旋的四个态等权，其中一个属于 $T=0$，三个属于 $T=1$，故
+   $$
+   \frac14U_{10}+\frac34U_{11}>0.
+   \tag{3}
+   $$
+
+4. **自旋和同位旋都无极化，且两者独立。** 两个单重态概率均为 $1/4$，两个三重态概率均为 $3/4$。将自旋与同位旋的概率相乘，得到
+   $$
+   \frac1{16}U_{00}+\frac3{16}(U_{01}+U_{10})+\frac9{16}U_{11}>0.
+   \tag{4}
+   $$
+
+5. **质子和中子各占一半，两类核子的自旋各自平行、彼此反平行。** 同类对的概率为 $1/2$，全部属于 $(1,1)$。异类对的概率也为 $1/2$，其中反向自旋的乘积态是 $S=0$ 和 $S=1$ 的等权叠加，$pn$ 同位旋乘积态是 $T=0$ 和 $T=1$ 的等权叠加。因此异类对给每个通道各贡献 $1/8$，而 $(1,1)$ 通道的总概率是 $1/2+1/8=5/8$，故
+   $$
+   \frac18(U_{00}+U_{01}+U_{10})+\frac58U_{11}>0.
+   \tag{5}
+   $$
+
+### 为什么五个条件覆盖这个配对模型
+
+允许质子和中子有任意比例和自旋极化。设两类核子的比例为 $p,q$，其中 $p+q=1$，自旋极化向量为 $\boldsymbol a,\boldsymbol b$，长度至多为 1。假定单核子态是质子、中子的统计混合，两个核子独立抽取。定义
+
+$$
+D=2pq,\qquad R=p^2|\boldsymbol a|^2+q^2|\boldsymbol b|^2,\qquad
+C=2pq\,\boldsymbol a\cdot\boldsymbol b.
+$$
+
+令 $P_s,P_\tau$ 分别交换两个核子的自旋和同位旋，交换本征值 $-1$ 对应单重态，$+1$ 对应三重态。对极化向量为 $\boldsymbol a,\boldsymbol b$ 的一对自旋，自旋交换算符的平均值为 $(1+\boldsymbol a\cdot\boldsymbol b)/2$，这来自 $P_s=\tfrac12(\mathbf 1+\boldsymbol\sigma_1\cdot\boldsymbol\sigma_2)$。对质子、中子组成取平均，得到
+
+$$
+\langle P_s\rangle=\frac{1+R+C}{2},\qquad
+\langle P_\tau\rangle=1-D,\qquad
+\langle P_sP_\tau\rangle=\frac{1-D+R}{2}.
+$$
+
+最后一式中，只有同类对对同位旋交换有非零期望。这三个期望连同归一化决定四个通道的概率，因为 $(1\pm P_s)(1\pm P_\tau)/4$ 正是通道投影算符。令 $x=\max(0,R-D)$，可将一般配对的通道概率写成上述五组概率的加权和，权重依次为
+
+$$
+x,\qquad 1-2D-x,\qquad R+C-x,\qquad
+2(D-R+x),\qquad R-C-x .
+$$
+
+将五种极端情形的交换期望按这些权重相加，就得到上面的三个期望。由 $R\le 1-D$ 和 $|C|\le\min(R,D)$，可知各权重非负且总和为 1。因此，任意这类配对的平均能量也是式 (1)–(5) 左端的加权平均，五个不等式共同给出该模型的饱和条件。
+
+英文 OCR 在式 (2)、(4)、(5) 前的若干概率叙述与公式不一致，以上权重由单重态、三重态和同类、异类配对直接给出。这里的无极化配对权重依赖统计近似。比如有限的 $A$ 核子系统若具有严格的总自旋 $S_{\text{核}}=0$，由 $\hat{\boldsymbol S}_{\text{核}}^2$ 展开可得均匀抽取一对核子的自旋内积平均值为 $-3/[4(A-1)]$，于是单重态概率为 $A/[4(A-1)]$，仅在大 $A$ 时趋于 $1/4$。总自旋和总同位旋的定值也无法单独确定两种配对通道的联合概率。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. Let us consider some extreme cases (between which lie all other possible cases) for the state of a system of A nucleons, and write down the conditions for the interaction energy of an "average" pair of nucleons in this system to be positive.
+
+Let the total spin and the isotopic spin of the nucleus have the greatest possible values: $S_{\mathrm{nuc}} = T_{\mathrm{nuc}} = \frac{1}{2} A$ (when all the particles in the system are protons with their spins parallel). Then for each pair of nucleons we have $S = T = 1$ , and the condition is
+
+$$
+U _ {1 1} > 0.\tag{1}
+$$
+
+Next, let $T_{\text{Buc}} = \frac{1}{2} A$ , $S_{\text{Buc}} = 0$ . Then for each pair of nucleons $T = 1$ , and the mean value of $s_z$ for an individual nucleon is zero. The latter result means that the nucleon can have $s_z = \frac{1}{2}$ and $s_z = -\frac{1}{2}$ with equal probability; under these conditions the probabilities that a pair of nucleons are in states with $S = 0$ or 1 are respectively $\frac{1}{2}$ and $\frac{1}{2}$ (being proportional to the number $2S + 1$ of possible values of $S_z$ ). The condition for the mean energy of the pair to be positive is therefore
+
+$$
+\frac {1}{4} U _ {0 1} + \frac {3}{4} U _ {1 1} > 0.\tag{2}
+$$
+
+Similarly, a discussion of the state with $T_{nuc} = 0$ , $S_{nuc} = \frac{1}{2}A$ gives the condition
+
+$$
+\frac {1}{4} U _ {1 0} + \frac {3}{4} U _ {1 1} > 0.\tag{3}
+$$
+
+In a state with $T_{\mathrm{nuc}} = S_{\mathrm{nuc}} = 0$ , the probability for a pair of nucleons to have $S = T = 1$ is $\frac{1}{4} \cdot \frac{3}{4}$ , that for $T = 1$ , $S = 0$ is $\frac{3}{4} \cdot \frac{1}{4}$ , and so on. Hence we find the condition
+
+$$
+\frac {9}{1 6} U _ {1 1} + \frac {3}{1 6} (U _ {1 0} + U _ {0 1}) + \frac {1}{1 6} U _ {0 0} > 0.\tag{4}
+$$
+
+Finally, let the system consist of $\frac{1}{2}A$ protons and $\frac{1}{4}A$ neurons, with the spins of all the protons in one direction and the spins of all the neurons in the other direction. An individual nucleon can with equal probability by p or n, i.e. have $\tau_{E} = \frac{1}{2}$ or $\tau_{E} = -\frac{1}{2}$ ; the probability for a pair of nucleons to have T = 0 is $\frac{1}{2}$ . Here one of the pair of nucleons is p and the other n, and hence $S_{T} = 0$ . This value of $S_{T}$ can occur with equal probability from states with T = 0 and 1. Consequently the probabilities for the pair to be in the states with T = S = 0 and T = 0, S = 1 are each $\frac{1}{2}$ , $\frac{1}{2} = \frac{1}{2}$ . The probability of the state with T = 1, S = 0 is the same, and the remaining $\frac{1}{2}$ relates to the state with T = S = 1. Thus we have the condition
+
+$$
+\frac {1}{8} (U _ {0 0} + U _ {0 1} + U _ {1 0}) + \frac {5}{8} U _ {1 1} > 0.\tag{5}
+$$
+
+The inequalities (1)-(5) form the required set of conditions for the saturation of nuclear forces.
+
+[Source: Quantum Mechanics, §117, Problem 2, English PDF p. 496.]
+
+---

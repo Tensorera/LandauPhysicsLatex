@@ -1,0 +1,70 @@
+## 题面
+
+> [中文第 5 卷 · §29 · 第 5 题 · 原书 PDF 第 89 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch03-ex-s29-problems.tex) / [英文第 5 卷 · §29 · 第 5 题 · 原书 PDF 第 104 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch03-ex-s29-problems.tex)
+
+在经典热平衡下，把内振动可忽略的分子视为刚体，求其转动角速度在惯量主轴上的分量的联合概率分布。取 $k_{\mathrm B}=1$。
+
+## 解答
+
+### 解题思路
+
+刚体的转动能在主轴角动量分量中是三个平方项之和，可先写出三个高斯因子的乘积。再用 $M_i=I_i\Omega_i$ 换元，并计入测度的雅可比因子。
+
+### 归一化角动量分布
+
+设刚体有三个正的主转动惯量 $I_1,I_2,I_3$。用 $M_i$ 和 $\Omega_i$ 分别表示沿第 $i$ 根主轴的角动量和角速度，则
+
+$$
+M_i=I_i\Omega_i,\qquad
+\varepsilon_{\mathrm{rot}}
+=\frac12\sum_{i=1}^3\frac{M_i^2}{I_i}
+=\frac12\sum_{i=1}^3 I_i\Omega_i^2.
+$$
+
+在给定取向下，主轴角动量分量与描述取向的正则动量之间是线性变换，其雅可比只依赖取向。因此就这三个分量而言，经典吉布斯权重相对于 $\mathrm dM_1\,\mathrm dM_2\,\mathrm dM_3$ 正比于 $e^{-\varepsilon_{\mathrm{rot}}/T}$。各取向对应的归一化分布相同，积分消去取向后仍得到同一分布。由每一项的高斯积分 $\int_{-\infty}^{\infty}e^{-M_i^2/(2I_iT)}\,\mathrm dM_i=\sqrt{2\pi I_iT}$，得到
+
+$$
+\mathrm dw_{\mathbf M}
+=\prod_{i=1}^3\left[
+\frac{e^{-M_i^2/(2I_iT)}}{\sqrt{2\pi I_iT}}\,\mathrm dM_i
+\right].
+$$
+
+### 换成角速度分量
+
+因为 $\mathrm dM_i=I_i\,\mathrm d\Omega_i$，换元给出
+
+$$
+\boxed{
+\mathrm dw_{\boldsymbol\Omega}
+=\frac{\sqrt{I_1I_2I_3}}{(2\pi T)^{3/2}}
+\exp\!\left(-\frac{1}{2T}\sum_{i=1}^3 I_i\Omega_i^2\right)
+\,\mathrm d\Omega_1\,\mathrm d\Omega_2\,\mathrm d\Omega_3.
+}
+$$
+
+三个主轴分量独立，均值为零，方差分别为 $T/I_i$。对于理想线性分子，绕分子轴的转动惯量为零，经典刚性转子的分布只包含垂直于分子轴的两个独立高斯分量。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. Just as for translational motion, we can write the probability distribution for the rotation of each molecule separately (in classical statistics). The kinetic energy of rotation of a molecule regarded as a rigid body (which is permissible, owing to the smallness of the atomic vibrations within the molecule) is
+
+$$
+\varepsilon_ {\text { rot }} = \frac {1}{2} (I _ {1} \Omega_ {1} ^ {2} + I _ {2} \Omega_ {2} ^ {2} + I _ {3} \Omega_ {3} ^ {2}) = \frac {1}{2} \left(\frac {M _ {1} ^ {2}}{I _ {1}} + \frac {M _ {2} ^ {2}}{I _ {2}} + \frac {M _ {3} ^ {2}}{I _ {3}}\right),
+$$
+
+where $I_{1}, I_{2}, I_{3}$ are the principal moments of inertia, $\Omega_{1}, \Omega_{2}, \Omega_{3}$ are the components of the angular velocity along the principal axes of inertia, and $M_{1} = I_{1}\Omega_{1}, M_{2} = I_{2}\Omega_{2}, M_{3} = I_{3}\Omega_{3}$ are the components of the angular momentum, which act as generalised momenta with respect to the velocities $\Omega_{1}, \Omega_{2}, \Omega_{3}$ . The normalised probability distribution for the angular-momentum components is
+
+$$
+d w _ {\mathbf {M}} = (2 \pi T) ^ {- 3 / 2} (I _ {1} I _ {2} I _ {3}) ^ {- 1 / 2} \exp \left[ - \frac {1}{2 T} \left(\frac {M _ {1} ^ {2}}{I _ {1}} + \frac {M _ {2} ^ {2}}{I _ {2}} + \frac {M _ {3} ^ {2}}{I _ {3}}\right) \right] d M _ {1} d M _ {2} d M _ {3}
+$$
+
+and for the angular velocity
+
+$$
+\mathrm{d} w _ {\Omega} = (2 \pi T) ^ {- 3 / 2} (I _ {1} I _ {2} I _ {3}) ^ {1 / 2} \exp \left[ - \frac {1}{2 T} (I _ {1} \Omega_ {1} ^ {2} + I _ {2} \Omega_ {2} ^ {2} + I _ {3} \Omega_ {3} ^ {2}) \right] \mathrm{d} \Omega_ {1} \mathrm{d} \Omega_ {2} \mathrm{d} \Omega_ {3}.
+$$
+
+---

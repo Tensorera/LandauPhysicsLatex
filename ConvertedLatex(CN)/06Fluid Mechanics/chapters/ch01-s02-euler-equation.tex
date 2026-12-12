@@ -1,0 +1,83 @@
+\setcounter{section}{1}\section{欧拉方程}\label{sec:2}
+
+% Source PDF p. 16
+设想从流体中划分出某个区域, 它是由流体组成的. 作用在这部分流体上的合力等于该区域边界上的积分\footnote{简单而言, 作用于流体的力可以分为质量力和面力 (关于表面张力, 见第七章). 质量力通常是按质量分布的长程力 (如万有引力), 质量力密度指单位质量流体所受的质量力. 面力是按面积分布的力 (如与流体表面相接触的物质对该表面上的流体的作用力), 单位面积上的面力称为应力. 在理想流体的情况下, 面微元 df 上的面力 (从矢量 df 所指的那一侧物质作用在该面微元上的力) 为 -pdf. 这里之所以有负号, 是因为该面力通常表现为压力. 此处只考虑面力. ——译者}
+\begin{equation*}\archiveformula{- \oint p d f.}\end{equation*}
+
+把它变换为体积分, 有
+\begin{equation*}\archiveformula{- \oint p \mathrm{d} \boldsymbol{f} = - \int \operatorname{grad} p \mathrm{d} V.}\end{equation*}
+由此可见, 任何流体微元 \(\mathrm{d}V\) 都受到周围流体对它的作用力 \(-\mathrm{d}V \operatorname{grad} p\). 换言之, 单位体积流体上的作用力等于 \(-\operatorname{grad} p\).
+
+现在, 让作用力 \(-\mathrm{grad}p\) 等于流体的体积质量 \(\rho\) 与流体加速度 \(\mathrm{d}v / \mathrm{d}t\) 的乘积, 我们就可以写出流体微元的运动方程
+\begin{equation*}\archiveformula{\rho \frac{\mathrm{d} \boldsymbol{v}}{\mathrm{d} t} = - \operatorname{grad} p.}\tag{2.1}\label{eq:2.1}\end{equation*}
+这里的导数 \(\mathrm{d}\pmb{v} / \mathrm{d}t\) 并不代表空间固定点的流体速度变化，而是代表一个在空间中运动的给定的流体微元的速度变化。应当用一些与空间固定点相关的量来表示这个导数。为此，我们指出，一个给定的流体微元在 \(\mathrm{d}t\) 时间内的速度变化 \(\mathrm{d}\pmb{v}\) 由两部分组成：一部分是该空间固定点的流体速度在 \(\mathrm{d}t\) 时间内的变化，另一部分是(在同一瞬间)相距 \(\mathrm{d}\pmb{r}\) 的两点的流体速度之差，这里的 \(\mathrm{d}\pmb{r}\) 是给定流体微元在 \(\mathrm{d}t\) 时间内的位移。前者等于
+\begin{equation*}\archiveformula{\frac{\partial \boldsymbol{v}}{\partial t} \mathrm{d} t,}\end{equation*}
+这里的偏导数 \(\partial v / \partial t\) 是在 \(x, y, z\) 不变时计算的，即在空间给定点上计算的。速度变化的第二部分等于
+\begin{equation*}\archiveformula{\mathrm{d} x \frac{\partial \boldsymbol{v}}{\partial x} + \mathrm{d} y \frac{\partial \boldsymbol{v}}{\partial y} + \mathrm{d} z \frac{\partial \boldsymbol{v}}{\partial z} = (\mathrm{d} \boldsymbol{r} \cdot \nabla) \boldsymbol{v}.}\end{equation*}
+
+于是，
+\begin{equation*}\archiveformula{\mathrm{d} \boldsymbol{v} = \frac{\partial \boldsymbol{v}}{\partial t} \mathrm{d} t + (\mathrm{d} \boldsymbol{r} \cdot \nabla) \boldsymbol{v},}\end{equation*}
+% Source PDF p. 17
+或者, 两边都除以 \(\mathrm{d}t^{①}\),
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \pmb {v}}{\mathrm{d} t} = \frac{\partial \pmb {v}}{\partial t} + (\pmb {v} \cdot \nabla) \pmb {v}.}\tag{2.2}\label{eq:2.2}\end{equation*}
+
+把此关系式代入 \eqref{eq:2.1}, 得到
+\begin{equation*}\archiveformula{\frac{\partial \boldsymbol{v}}{\partial t} + (\boldsymbol{v} \cdot \nabla) \boldsymbol{v} = - \frac{1}{\rho} \operatorname{grad} p.}\tag{2.3}\label{eq:2.3}\end{equation*}
+
+这就是我们希望求出的流体运动方程, 它是由 L. 欧拉在 1755 年首先得到的. 这个方程称为欧拉方程, 是基本的流体动力学方程之一.
+
+如果流体处于重力场中, 则单位体积的任何流体还受到力 \(\rho g\) 的作用, 其中 \(g\) 是重力加速度. 这个力应当加在方程 \eqref{eq:2.1} 的右侧, 方程 \eqref{eq:2.3} 的形式从而变为
+\begin{equation*}\archiveformula{\frac{\partial \pmb {v}}{\partial t} + (\pmb {v} \cdot \nabla) \pmb {v} = - \frac{1}{\rho} \operatorname{grad} p + \pmb {g}.}\tag{2.4}\label{eq:2.4}\end{equation*}
+
+在运动流体中可能存在能量耗散过程, 这是由流体的内摩擦 (黏性) 和流体不同部分之间的热交换引起的. 然而, 在推导上述运动方程时, 我们完全没有考虑这样的耗散过程. 所以, 本章这一节和以后几节的全部论述, 只适用于热传导过程和黏性过程都无关紧要的流体运动. 讨论这样的运动就相当于讨论理想流体的运动.
+
+流体各部分之间 (当然, 还包括流体与相邻物体之间) 没有热交换, 这意味着运动是绝热的, 并且任何一部分流体的运动都是绝热的. 因此, 必须把理想流体的运动看做绝热运动.
+
+当流体在空间中作绝热运动时，每一部分流体的熵在运动过程中都保持不变. 如果用字母 \(s\) 表示单位质量流体的熵 (质量熵), 我们就可以用方程
+\begin{equation*}\archiveformula{{\frac{\mathrm{d} s}{\mathrm{d} t}} = 0}\tag{2.5}\label{eq:2.5}\end{equation*}
+
+来表述绝热运动条件. 在这个方程中, 就像 \eqref{eq:2.1} 那样, 对时间的全导数\footnote{即物质导数. ——译者}表示给定的一部分流体的熵变化率. 该导数也可以写为
+\begin{equation*}\archiveformula{\frac{\partial \boldsymbol{s}}{\partial t} + \boldsymbol{v} \cdot \nabla \boldsymbol{s} = 0.}\tag{2.6}\label{eq:2.6}\end{equation*}
+
+这是表述理想流体绝热运动条件的一般方程．利用\eqref{eq:1.2}，可以把它写为熵的“连续性方程”：
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} (\rho s) + \operatorname{div} (\rho s \pmb {v}) = 0.}\tag{2.7}\label{eq:2.7}\end{equation*}
+
+\archivenote{① 为了强调这样定义的导数 \(d / dt\) 与物质运动的联系, 我们称之为物质导数.}
+
+% Source PDF p. 18
+乘积 \(\rho sv\) 是熵流密度.
+
+绝热方程经常具有简单得多的形式. 就像经常遇到的那样, 如果流体的质量熵在某个初始时刻处处相同, 则在此后的流动中, 质量熵仍然处处相同并且不随时间变化. 因此, 这时可以把绝热方程简单地写为
+\begin{equation*}\archiveformula{s = \text{ const }.}\tag{2.8}\label{eq:2.8}\end{equation*}
+
+我们以后通常使用这种形式的绝热方程. 这样的流动称为等熵流.
+
+利用等熵流条件, 可以把运动方程 \eqref{eq:2.3} 写为略微不同的形式. 为此, 我们运用熟悉的热力学关系式
+\begin{equation*}\archiveformula{\mathrm{d} w = T \mathrm{d} s + V \mathrm{d} p,}\end{equation*}
+式中 \(w\) 是流体的质量焓, \(V = 1 / \rho\) 是质量体积, \(T\) 是温度. 因为 \(s = \mathrm{const}\), 所以
+\begin{equation*}\archiveformula{\mathrm{d} w = V \mathrm{d} p = \frac{1}{\rho} \mathrm{d} p,}\end{equation*}
+
+从而
+\begin{equation*}\archiveformula{\frac{1}{\rho} \nabla p = \nabla w.}\end{equation*}
+
+因此, 可以把方程 \eqref{eq:2.3} 写为以下形式:
+\begin{equation*}\archiveformula{\frac{\partial \boldsymbol{v}}{\partial t} + (\boldsymbol{v} \cdot \nabla) \boldsymbol{v} = - \operatorname{grad} w.}\tag{2.9}\label{eq:2.9}\end{equation*}
+
+值得注意的是, 欧拉方程还有一种形式, 其中只包含速度. 应用矢量分析中的已有公式
+\begin{equation*}\archiveformula{\frac{1}{2} \operatorname{grad} v^{2} = \boldsymbol{v} \times \operatorname{rot} \boldsymbol{v} + (\boldsymbol{v} \cdot \nabla) \boldsymbol{v},}\end{equation*}
+
+可以把 \eqref{eq:2.9} 写为
+\begin{equation*}\archiveformula{\frac{\partial \boldsymbol{v}}{\partial t} - \boldsymbol{v} \times \operatorname{rot} \boldsymbol{v} = - \operatorname{grad} \left(w + \frac{v^{2}}{2}\right).}\tag{2.10}\label{eq:2.10}\end{equation*}
+
+在这个方程两侧取旋度, 就得到只包含速度的方程
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \operatorname{rot} \boldsymbol{v} = \operatorname{rot} (\boldsymbol{v} \times \operatorname{rot} \boldsymbol{v}).}\tag{2.11}\label{eq:2.11}\end{equation*}
+
+有了运动方程, 还应当补充在流体界面上必须成立的一些边界条件. 对于理想流体, 边界条件应当表述出流体不能穿透固体壁面的事实. 这意味着, 固体壁面上的流体法向速度分量应当等于零:
+\begin{equation*}\archiveformula{v_{n} = 0}\tag{2.12}\label{eq:2.12}\end{equation*}
+
+(在运动壁面的一般情形下, \(v_{n}\) 应当等于壁面速度的相应分量).
+
+% Source PDF p. 19
+在两种互不混合的流体之间的边界上应当成立两个边界条件，其一是两种流体的压强在分界面上相等①, 其二是两种流体在分界面上的法向速度分量相等 (并且该法向速度分量等于分界面本身的法向移动速度).
+
+正如在 \hyperref[sec:1]{\S~1} 一开始就指出的, 运动流体的状态取决于五个量: 速度 v 的三个分量以及诸如压强 p 和密度 \(\rho\) 的两个热力学量. 因此, 封闭的流体动力学方程组应当包括五个方程. 对于理想流体, 这些方程就是欧拉方程、连续性方程和绝热方程.

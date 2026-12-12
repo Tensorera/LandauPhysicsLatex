@@ -1,0 +1,87 @@
+\setcounter{section}{11}\section{The equation of equilibrium for a plate}\label{sec:12}
+
+% Source PDF p. 56
+The equation of equilibrium for a plate can be derived from the condition that its free energy is a minimum. To do so, we must calculate the variation of the expression \eqref{eq:11.6}.
+
+We divide the integral in \eqref{eq:11.6} into two, and vary the two parts separately. The first integral can be written in the form \(\int(\triangle \zeta)^2\mathrm{d}f\), where \(\mathrm{d}f = \mathrm{d}x\mathrm{d}y\) is a surface element and \(\triangle \equiv \partial^2 /\partial x^2 +\partial^2 /\partial y^2\) is here (and in §\hyperref[sec:13]{\S~13}, 14) the two-dimensional Laplacian. Varying this integral, we have
+\begin{equation*}\archiveformula{\begin{array}{r l} \delta \frac{1}{2} \int(\triangle \zeta)^{2} \mathrm{d} f & = \int \triangle \zeta \triangle \delta \zeta \mathrm{d} f \\ & = \int \triangle \zeta \operatorname{div} \mathbf{g r a d} \delta \zeta \mathrm{d} f \\ & = \int \operatorname{div} (\triangle \zeta \mathbf{g r a d} \delta \zeta) \mathrm{d} f - \int \mathbf{g r a d} \delta \zeta \cdot \mathbf{g r a d} \triangle \zeta \mathrm{d} f. \end{array}}\end{equation*}
+
+All the vector operators, of course, relate to the two-dimensional co-ordinate system \((x, y)\). The first integral on the right can be transformed into an integral along a closed contour enclosing the plate:\footnote{The transformation formula for two-dimensional integrals is exactly analogous to the one for three dimensions. The volume element dV is replaced by the surface element df (a scalar), and the surface element df is replaced by a contour element dl multiplied by the vector n along the outward normal to the contour. The integral over df is converted into one over dl by replacing the operator \(df\partial/\partial x_{i}\) by \(n_{i}\) dl. For instance, if \(\phi\) is a scalar, we have \(\int grad \phi df = \oint \phi n dl\).}
+\begin{equation*}\archiveformula{\begin{array}{r l} \int \mathrm{div} (\triangle \zeta \mathbf{g r a d} \delta \zeta) \mathrm{d} f & = \oint \triangle \zeta (\mathbf{n} \cdot \mathbf{g r a d} \delta \zeta) \mathrm{d} l \\ & = \oint \triangle \zeta \frac{\partial \delta \zeta}{\partial n} \mathrm{d} l, \end{array}}\end{equation*}
+\archivenote{where \(\partial/\partial n\) denotes differentiation along the outward normal to the contour.}
+
+% Source PDF p. 57
+In the second integral we use the same transformation to obtain
+\begin{equation*}\archiveformula{\begin{array}{r l} \int \mathbf{g r a d} \delta \zeta \cdot \mathbf{g r a d} \triangle \zeta \mathrm{d} f & = \int \operatorname{div} (\delta \zeta \mathbf{g r a d} \triangle \zeta) \mathrm{d} f - \int \delta \zeta \triangle^{2} \zeta \mathrm{d} f \\ & = \oint \delta \zeta (\mathbf{n} \cdot \mathbf{g r a d} \triangle \zeta) \mathrm{d} l - \int \delta \zeta \triangle^{2} \zeta \mathrm{d} f \\ & = \oint \delta \zeta \frac{\partial \triangle \zeta}{\partial n} \mathrm{d} l - \int \delta \zeta \triangle^{2} \zeta \mathrm{d} f. \end{array}}\end{equation*}
+
+Substituting these results, we find that
+\begin{equation*}\archiveformula{\delta \frac{1}{2} \int(\triangle \zeta)^{2} d f = \int \delta \zeta \triangle^{2} \zeta d f - \oint \delta \zeta \frac{\partial \triangle \zeta}{\partial n} d l + \oint \triangle \zeta \frac{\partial \delta \zeta}{\partial n} d l.}\tag{12.1}\label{eq:12.1}\end{equation*}
+
+The transformation of the variation of the second integral in \eqref{eq:11.6} is somewhat more lengthy. This transformation is conveniently effected in
+
+\archiveimage{0.225}{p0057-0927.jpg}
+
+components, and not in vector form. We have
+\begin{equation*}\archiveformula{\begin{array}{c} \delta \int \left\{\left(\frac{\partial^{2} \zeta}{\partial x \partial y}\right)^{2} - \frac{\partial^{2} \zeta}{\partial x^{2}} \frac{\partial^{2} \zeta}{\partial y^{2}} \right\} d f \\ = \int \left\{2 \frac{\partial^{2} \zeta}{\partial x \partial y} \frac{\partial^{2} \delta \zeta}{\partial x \partial y} - \frac{\partial^{2} \zeta}{\partial x^{2}} \frac{\partial^{2} \delta \zeta}{\partial y^{2}} - \frac{\partial^{2} \delta \zeta}{\partial x^{2}} \frac{\partial^{2} \zeta}{\partial y^{2}} \right\} d f. \end{array}}\end{equation*}
+
+The integrand can be written
+\begin{equation*}\archiveformula{\frac{\partial}{\partial x} \left(\frac{\partial \delta \zeta}{\partial y} \frac{\partial^{2} \zeta}{\partial x \partial y} - \frac{\partial \delta \zeta}{\partial x} \frac{\partial^{2} \zeta}{\partial y^{2}}\right) + \frac{\partial}{\partial y} \left(\frac{\partial \delta \zeta}{\partial x} \frac{\partial^{2} \zeta}{\partial x \partial y} - \frac{\partial \delta \zeta}{\partial y} \frac{\partial^{2} \zeta}{\partial x^{2}}\right),}\end{equation*}
+i.e. as the (two-dimensional) divergence of a certain vector. The variation can therefore be written as a contour integral:
+\begin{equation*}\archiveformula{\begin{array}{l} \delta \int \left\{\left(\frac{\partial^{2} \zeta}{\partial x \partial y}\right)^{2} - \frac{\partial^{2} \zeta}{\partial x^{2}} \frac{\partial^{2} \zeta}{\partial y^{2}} \right\} d f = \oint d l \sin \theta \left\{\frac{\partial \delta \zeta}{\partial x} \frac{\partial^{2} \zeta}{\partial x \partial y} - \frac{\partial \delta \zeta}{\partial y} \frac{\partial^{2} \zeta}{\partial x^{2}} \right\} + \\ + \oint d l \cos \theta \left\{\frac{\partial \delta \zeta}{\partial y} \frac{\partial^{2} \zeta}{\partial x \partial y} - \frac{\partial \delta \zeta}{\partial x} \frac{\partial^{2} \zeta}{\partial y^{2}} \right\}, \end{array}}\tag{12.2}\label{eq:12.2}\end{equation*}
+where \(\theta\) is the angle between the \(x\) -axis and the normal to the contour (Fig. 3).
+
+% Source PDF p. 58
+The derivatives of \(\delta\zeta\) with respect to \(x\) and \(y\) are expressed in terms of its derivatives along the normal \(\mathbf{n}\) and the tangent \(\mathbf{l}\) to the contour:
+\begin{equation*}\archiveformula{\frac{\partial}{\partial x} = \cos \theta \frac{\partial}{\partial n} - \sin \theta \frac{\partial}{\partial l},}\end{equation*}
+\begin{equation*}\archiveformula{\frac{\partial}{\partial y} = \sin \theta \frac{\partial}{\partial n} + \cos \theta \frac{\partial}{\partial l}.}\end{equation*}
+
+Then formula \eqref{eq:12.2} becomes
+\begin{equation*}\archiveformula{\begin{array}{c} \delta \int \left\{\left(\frac{\partial^{2} \zeta}{\partial x \partial y}\right)^{2} - \frac{\partial^{2} \zeta}{\partial x^{2}} \frac{\partial^{2} \zeta}{\partial y^{2}} \right\} \mathrm{d} f \\ = \oint \mathrm{d} l \frac{\partial \delta \zeta}{\partial n} \left\{2 \sin \theta \cos \theta \frac{\partial^{2} \zeta}{\partial x \partial y} - \sin^{2} \theta \frac{\partial^{2} \zeta}{\partial x^{2}} - \cos^{2} \theta \frac{\partial^{2} \zeta}{\partial y^{2}} \right\} + \\ + \oint \mathrm{d} l \frac{\partial \delta \zeta}{\partial l} \left\{\sin \theta \cos \theta \left(\frac{\partial^{2} \zeta}{\partial y^{2}} - \frac{\partial^{2} \zeta}{\partial x^{2}}\right) + (\cos^{2} \theta - \sin^{2} \theta) \frac{\partial^{2} \zeta}{\partial x \partial y} \right\}. \end{array}}\end{equation*}
+
+The second integral may be integrated by parts. Since it is taken along a closed contour, the limits of integration are the same point, and we have simply
+\begin{equation*}\archiveformula{- \oint d l \delta \zeta \frac{\partial}{\partial l} \left\{\sin \theta \cos \theta \left(\frac{\partial^{2} \zeta}{\partial y^{2}} - \frac{\partial^{2} \zeta}{\partial x^{2}}\right) + (\cos^{2} \theta - \sin^{2} \theta) \frac{\partial^{2} \zeta}{\partial x \partial y} \right\}.}\end{equation*}
+
+Collecting all the above expressions and multiplying by the coefficients shown in formula \eqref{eq:11.6}, we obtain the following final expression for the variation of the free energy:
+\begin{equation*}\archiveformula{\begin{array}{c} \delta F_{\mathrm{pl}} = \frac{E h^{3}}{12 (1 - \sigma^{2})} \left(\int \triangle^{2} \zeta \delta \zeta \mathrm{d} f - \right. \\ - \oint \delta \zeta \mathrm{d} l \left[ \frac{\partial \triangle \zeta}{\partial n} + (1 - \sigma) \frac{\partial}{\partial l} \left\{\sin \theta \cos \theta \left(\frac{\partial^{2} \zeta}{\partial y^{2}} - \frac{\partial^{2} \zeta}{\partial x^{2}}\right) + \right. \right. \\ \left. + (\cos^{2} \theta - \sin^{2} \theta) \frac{\partial^{2} \zeta}{\partial x \partial y}\right) ] + \\ + \oint \frac{\partial \delta \zeta}{\partial n} \mathrm{d} l \left\{\triangle \zeta + (1 - \sigma) \left(2 \sin \theta \cos \theta \frac{\partial^{2} \zeta}{\partial x \partial y} - \right. \right. \\ \left. - \sin^{2} \theta \frac{\partial^{2} \zeta}{\partial x^{2}} - \cos^{2} \theta \frac{\partial^{2} \zeta}{\partial y^{2}}\right) \Bigg) ]. \end{array}}\tag{12.3}\label{eq:12.3}\end{equation*}
+
+In order to derive from this the equation of equilibrium for the plate, we must equate to zero the sum of the variation \(\delta F\) and the variation \(\delta U\) of the potential energy of the plate due to the external forces acting on it. This latter variation is minus the work done by the external forces in deforming the plate. Let P be the external force acting on the plate, per unit area† and normal to the surface. Then the work done by the external forces when the points on the plate are displaced a distance \(\delta\zeta\) is \(\int P\delta\zeta df\). Thus the condition for the total free energy of the plate to be a minimum is
+% Source PDF p. 59
+\begin{equation*}\archiveformula{\delta F_{\mathrm{pl}} - \int P \delta \zeta \mathrm{d} f = 0.}\tag{12.4}\label{eq:12.4}\end{equation*}
+
+On the left-hand side of this equation we have both surface and contour integrals. The surface integral is
+\begin{equation*}\archiveformula{\int \left\{\frac{E h^{3}}{12 (1 - \sigma^{2})} \triangle^{2} \zeta - P \right\} \delta \zeta d f.}\end{equation*}
+
+The variation \(\delta\zeta\) in this integral is arbitrary. The integral can therefore vanish only if the coefficient of \(\delta\zeta\) is zero, i.e.
+
+\begin{equation*}\archiveformula{\frac{E h^{3}}{12 (1 - \sigma^{2})} \triangle^{2} \zeta - P = 0.}\tag{12.5}\label{eq:12.5}\end{equation*}
+
+This is the equation of equilibrium for a plate bent by external forces acting on it\footnote{The coefficient \(D = Eh^{3}/12(1 - \sigma^{2})\) in this equation is called the flexural rigidity or cylindrical rigidity of the plate.}.
+
+The boundary conditions for this equation are obtained by equating to zero the contour integrals in \eqref{eq:12.3}. Here various particular cases have to be considered. Let us suppose that part of the edge of the plate is free, i.e. no external forces act on it. Then the variations \(\delta\zeta\) and \(\delta\partial\zeta/\partial n\) on this part of the edge are arbitrary, and their coefficients in the contour integrals must be zero. This gives the equations
+\begin{equation*}\archiveformula{- \frac{\partial \triangle \zeta}{\partial n} + (1 - \sigma) \frac{\partial}{\partial l} \left\{\cos \theta \sin \theta \left(\frac{\partial^{2} \zeta}{\partial x^{2}} - \frac{\partial^{2} \zeta}{\partial y^{2}}\right) + \right.}\end{equation*}
+\begin{equation*}\archiveformula{\left. + (\sin^{2} \theta - \cos^{2} \theta) \frac{\partial^{2} \zeta}{\partial x \partial y} \right\} = 0,}\tag{12.6}\label{eq:12.6}\end{equation*}
+\begin{equation*}\archiveformula{\triangle \zeta + (1 - \sigma) \left\{2 \sin \theta \cos \theta \frac{\partial^{2} \zeta}{\partial x \partial y} - \sin^{2} \theta \frac{\partial^{2} \zeta}{\partial x^{2}} - \cos^{2} \theta \frac{\partial^{2} \zeta}{\partial y^{2}} \right\} = 0,}\tag{12.7}\label{eq:12.7}\end{equation*}
+which must hold at all free points on the edge of the plate.
+
+The boundary conditions \eqref{eq:12.6} and \eqref{eq:12.7} are very complex. Considerable simplifications occur when the edge of the plate is clamped or supported. If it is clamped (Fig. 4a), no vertical displacement is possible, and moreover no bending is possible at the edge. The angle through which a given part of the edge turns from its initial position is (for small displacements \(\zeta\) ) the derivative \(\partial\zeta/\partial n\). Thus the variations \(\delta\zeta\) and \(\delta\partial\zeta/\partial n\) must be zero at clamped edges, so that the contour integrals in \eqref{eq:12.3} are zero identically. The boundary conditions have in this case the simple form
+
+\archivenote{† The force P may be the result of body forces (e.g. the force of gravity), and is then equal to the integral of the body force over the thickness of the plate.}
+
+% Source PDF p. 60
+\begin{equation*}\archiveformula{\zeta = 0, \quad \partial \zeta / \partial n = 0.}\tag{12.8}\label{eq:12.8}\end{equation*}
+
+The first of these expresses the fact that the edge of the plate undergoes no vertical displacement in the deformation, and the second that it remains horizontal.
+
+\archiveimage{0.190}{p0060-0973.jpg}
+
+\phantomsection\label{fig:4}\archiveimage{0.190}{p0060-0974.jpg}\archivecaption{\hyperref[fig:4]{Fig. 4}}
+
+It is easy to determine the reaction forces on a plate at a point where it is clamped. These are equal and opposite to the forces exerted by the plate on its support. As we know from mechanics, the force in any direction is equal to the space derivative, in that direction, of the energy. In particular, the force exerted by the plate on its support is given by minus the derivative of the energy with respect to the displacement \(\zeta\) of the edge of the plate, and the reaction force by this derivative itself. The derivative in question, however, is just the coefficient of \(\delta\zeta\) in the second integral in \eqref{eq:12.3}. Thus the reaction force per unit length is equal to the expression on the left of equation \eqref{eq:12.6} (which, of course, is not now zero), multiplied by \(Eh^{3}/12(1-\sigma^{2})\).
+
+Similarly, the moment of the reaction forces is given by the expression on the left of equation \eqref{eq:12.7}, multiplied by the same factor. This follows at once from the result of mechanics that the moment of the force is equal to the derivative of the energy with respect to the angle through which the body turns. This angle is \(\partial\zeta/\partial n\), so that the corresponding moment is given by the coefficient of \(\partial\delta\zeta/\partial n\) in the third integral in \eqref{eq:12.3}. Both these expressions (that for the force and that for the moment) can be very much simplified by virtue of the conditions \eqref{eq:12.8}. Since \(\zeta\) and \(\partial\zeta/\partial n\) are zero everywhere on the edge of the plate, their tangential derivatives of all orders are zero also. Using this and converting the derivatives with respect to x and y in \eqref{eq:12.6} and \eqref{eq:12.7} into those in the directions of n and l, we obtain the following simple expressions for the reaction force F and the reaction moment M:
+\begin{equation*}\archiveformula{F = - \frac{E h^{3}}{12 (1 - \sigma^{2})} \left[ \frac{\partial^{3} \zeta}{\partial n^{3}} + \frac{\mathrm{d} \theta}{\mathrm{d} l} \frac{\partial^{2} \zeta}{\partial n^{2}} \right],}\tag{12.9}\label{eq:12.9}\end{equation*}
+\begin{equation*}\archiveformula{M = \frac{E h^{3}}{12 (1 - \sigma^{2})} \frac{\partial^{2} \zeta}{\partial n^{2}}.}\tag{12.10}\label{eq:12.10}\end{equation*}
+
+% Source PDF p. 61
+Another important case is that where the plate is supported (Fig. 4b), i.e. the edge rests on a fixed support, but is not clamped to it. In this case there is again no vertical displacement at the edge of the plate (i.e. on the line where it rests on the support), but its direction can vary. Accordingly, we have in \eqref{eq:12.3} \(\delta\zeta=0\) in the contour integral, but \(\partial\delta\zeta/\partial n\neq0\). Hence only the condition \eqref{eq:12.7} remains valid, and not \eqref{eq:12.6}. The expression on the left of \eqref{eq:12.6} gives as before the reaction force at the points where the plate is supported; the moment of this force is zero in equilibrium. The boundary condition \eqref{eq:12.7} can be simplified by converting to the derivatives in the direction of n and l and using the fact that, since \(\zeta=0\) everywhere on the edge, the derivatives \(\partial\zeta/\partial l\) and \(\partial^{2}\zeta/\partial l^{2}\) are also zero. We then have the boundary conditions in the form
+\begin{equation*}\archiveformula{\zeta = 0, \quad \frac{\partial^{2} \zeta}{\partial n^{2}} + \sigma \frac{\mathrm{d} \theta}{\mathrm{d} l} \frac{\partial \zeta}{\partial n} = 0.}\tag{12.11}\label{eq:12.11}\end{equation*}

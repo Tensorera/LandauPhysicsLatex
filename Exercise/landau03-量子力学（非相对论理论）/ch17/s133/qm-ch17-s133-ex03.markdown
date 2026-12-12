@@ -1,0 +1,103 @@
+## 题面
+
+> [中文第 3 卷 · §133 · 第 3 题 · 原书 PDF 第 521 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch17-ex-s133-problems.tex) / [英文第 3 卷 · §133 · 第 3 题 · 原书 PDF 第 572 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch17-ex-s133-problems.tex)
+
+半径为 $a$、深度为 $U_0$ 的球形方势阱只含一个离散能级，且该能级接近零能。求散射长度 $\alpha$ 和有效力程 $r_0$。
+
+## 解答
+
+### 解题思路
+
+先在阱边匹配内外径向波函数的对数导数，保留阱内波数对入射能量的依赖。将匹配式改写为 $k\cot\delta_0$ 后，常数项给出散射长度，$k^2$ 项给出有效力程。
+
+### 确定阱深并匹配相位
+
+设粒子质量为 $m$，阱内 $U=-U_0$，阱外 $U=0$，入射能量 $E=\hbar^2 k^2/(2m)$。正则的 $s$ 波约化径向解在阱内正比于 $\sin Kr$，阱外正比于 $\sin(kr+\delta_0)$，其中 $K=\sqrt{2m(U_0+E)}/\hbar$。匹配 $\chi$ 和 $\chi'$ 得
+
+$$
+k\cot(ka+\delta_0)=K\cot(Ka).
+$$
+
+第一个束缚态刚到零能时，阱外约化径向解为常数，故阱内解在 $a$ 处的导数为零。第一个满足条件的阱深对应 $Ka=\pi/2$。题设的浅束缚态要求阱深略高于这个值，可写成
+
+$$
+U_0=\frac{\pi^2\hbar^2}{8ma^2}(1+\Delta),
+\qquad 0<\Delta\ll1.
+$$
+
+### 展开 $k\cot\delta_0$
+
+记 $y=ka$、$p=Ka$、$G=p\cot p$、$H=y\cot y$，并令 $X=ak\cot\delta_0$。由余切加法公式，
+
+$$
+G=\frac{XH-y^2}{X+H},
+\qquad X=\frac{y^2+GH}{H-G}.
+$$
+
+阈值附近 $p^2=\pi^2(1+\Delta)/4+y^2$，所以
+
+$$
+p=\frac{\pi}{2}+\frac{\pi}{4}\Delta+\frac{y^2}{\pi}
++O(\Delta^2,\Delta y^2,y^4).
+$$
+
+利用 $\cot(\pi/2+\eta)=-\eta+O(\eta^3)$，得到
+
+$$
+G=-\frac{\pi^2}{8}\Delta-\frac{y^2}{2}
++O(\Delta^2,\Delta y^2,y^4),\qquad
+H=1-\frac{y^2}{3}+O(y^4).
+$$
+
+由于 $X$ 的分子从 $\Delta$ 和 $y^2$ 阶开始，分母在这一阶可取 $1$。于是
+
+$$
+k\cot\delta_0=-\frac{\pi^2}{8a}\Delta+\frac{a}{2}k^2
++O\!\left(\frac{\Delta^2+\Delta(ka)^2+(ka)^4}{a}\right).
+$$
+
+与 $k\cot\delta_0=-1/\alpha+r_0k^2/2+O(k^4)$ 比较，得
+
+$$
+\boxed{\alpha=\frac{8a}{\pi^2\Delta}\,[1+O(\Delta)],
+\qquad r_0=a+O(a\Delta)}.
+$$
+
+### 用束缚态能量检验
+
+设离散能级为 $E_1<0$。阱外束缚态按 $e^{-\kappa_0r}$ 衰减，其中 $\kappa_0=\sqrt{2m|E_1|}/\hbar$，量纲为长度的倒数。将阱内波数改为 $K_b=\sqrt{2m(U_0-|E_1|)}/\hbar$，边界条件给出 $K_b\cot(K_ba)=-\kappa_0$。在上述 $G$ 的展开中代入 $y^2=-(\kappa_0 a)^2$，可得
+
+$$
+\kappa_0 a=\frac{\pi^2}{8}\Delta-\frac{(\kappa_0 a)^2}{2}
++O\bigl(\Delta^2,\Delta(\kappa_0 a)^2,(\kappa_0 a)^4\bigr).
+$$
+
+因此在所取的首阶精度下，$\kappa_0\simeq\pi^2\Delta/(8a)\simeq1/\alpha$。当束缚态趋于零能时，$\alpha$ 从正侧发散，而 $r_0$ 趋于 $a$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. We proceed as in §132, Problem 1, except that in the region within the well we do not neglect the particle energy $E = h^2 k^2 / 2m$ in comparison with $U_0$ . The equation to determine the phase $\delta_0$ is found to be
+
+$$
+k \cot (\delta_ {0} + a k) = K \cot a K, K = \frac {1}{\hbar} \sqrt {[ 2 m (U _ {0} + E) ]}.
+$$
+
+In order that the well should contain only one level, close to zero, it is necessary that
+
+$$
+U _ {0} = (\pi^ {2} \hbar^ {2} / 8 m a ^ {2}) (1 + \Delta)
+$$
+
+with $\Delta \ll 1$ ; see §33, Problem 1. Expanding the above equation in powers of $ka$ and $\Delta$ , we find that
+
+$$
+k \cot \delta_ {0} \approx - \frac {\pi^ {2}}{8 a} \Delta + \frac {1}{2} a k ^ {2},
+$$
+
+whence $\alpha = 1 / \kappa_0 = 8a / \pi^2\Delta, r_0 = a$ . The value of $\kappa_0$ coincides, as it should, with that of $\sqrt{(2m|E_1|) / h}$ , where $E_1$ is the energy of the level in the well; see §33, Problem 1.
+
+[Source: Quantum Mechanics, §133, Problem 3, English PDF p. 572.]
+
+---

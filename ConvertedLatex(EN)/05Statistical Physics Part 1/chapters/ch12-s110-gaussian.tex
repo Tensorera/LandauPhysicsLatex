@@ -1,0 +1,45 @@
+\setcounter{section}{109}\section{The Gaussian distribution}\label{sec:110}
+
+% Source PDF p. 351
+IT HAS already been stressed several times that the physical quantities which describe a macroscopic body in equilibrium are, almost always, very nearly equal to their mean values. Nevertheless, deviations from the mean values, though small, do occur (quantities are said to fluctuate), and the problem arises of finding the probability distribution of these deviations.
+
+Let us consider some closed system, and let x be some physical quantity describing the system as a whole or some part of it (in the former case x must not, of course, be a quantity which is strictly constant for a closed system, such as its energy). In what follows it will be convenient to suppose that the mean value \(\bar{x}\) has already been subtracted from x, and so we shall everywhere assume that \(\bar{x} = 0\).
+
+The discussion in \hyperref[sec:7]{\S~7} has shown that, if the entropy of a system is formally regarded as a function of the exact values of the energies of the subsystems, the function \(e^S\) will give the probability distribution for these energies (formula \eqref{eq:7.17}). It is easy to see, however, that the discussion made no use of any specific properties of the energy. Similar arguments will therefore show that the probability for a quantity \(x\) to have a value in the interval from \(x\) to \(x + dx\) is proportional to \(e^{\Sigma(x)}\), where \(S(x)\) is the entropy formally regarded as a function of the exact value of \(x\). Denoting this probability by \(w(x)dx\), we have\footnote{This formula was first applied to the study of fluctuations by A. Einstein (1907).}
+\begin{equation*}\archiveformula{w (x) = \text{ constant } \times e^{S (x)}.}\tag{110.1}\label{eq:110.1}\end{equation*}
+
+Before proceeding to examine the consequences of this formula, let us consider its range of applicability. All the arguments leading to formula \eqref{eq:110.1} tacitly assume that the quantity x behaves classically. \(^{1}\) We must therefore find a condition which ensures that quantum effects are negligible.
+
+\archivenote{‡ This does not mean, of course, that the whole system must be a classical one. Variables other than x pertaining to the system may have quantum behaviour.}
+
+% Source PDF p. 352
+As we know from quantum mechanics, the relation \(\Delta E\Delta x\sim\hbar x\) exists between the quantum uncertainties of energy and of some quantity \(x,\dot{x}\) being the classical rate of change of \(x\) (see Quantum Mechanics, § 16).
+
+Let \(\tau\) be a time\footnote{The time \(\tau\) need not be the same as the relaxation time for equilibrium to be reached with respect to x, and may be less than this time if x approaches \(\bar{x}\) in an oscillatory manner. For example, if we consider the variation of pressure in a small region of the body (with linear dimensions \(\sim a\) ), \(\tau\) will be of the order of the period of acoustic vibrations with wavelength \(\lambda \sim a\), i.e. \(\tau \sim a/c\), where c is the velocity of sound.} expressing the rate of change of the quantity \(x\) which is considered here and which has a non-equilibrium value; then \(\dot{x} \sim x/\tau\), and so \(\Delta E \Delta x \sim \hbar x/\tau\). It is clear that the quantity \(x\) may be said to have a definite value only if its quantum uncertainty is small: \(\Delta x \ll x\), whence \(\Delta E \gg \hbar/\tau\). Thus the quantum uncertainty of energy must be large in comparison with \(\hbar/\tau\). The entropy of the system will then have uncertainty \(\Delta S \gg \hbar/\tau T\).
+
+If formula \eqref{eq:110.1} is to be meaningful, it is clearly necessary for the uncertainty of entropy to be small compared with unity:
+\begin{equation*}\archiveformula{T \gg \hbar / \tau , \quad \tau \gg \hbar / T.}\tag{110.2}\label{eq:110.2}\end{equation*}
+
+This is the required condition. When the temperature is too low or when the quantity x varies too rapidly ( \(\tau\) is too small) the fluctuations cannot be treated thermodynamically, and the purely quantum fluctuations become of major importance.
+
+Let us now return to formula \eqref{eq:110.1}. The entropy S has a maximum for \(x = \bar{x} = 0\). Hence \(\partial S/\partial x = 0\) and \(\partial^{2}S/\partial x^{2} < 0\) for x = 0. In fluctuations the quantity x is very small. Expanding \(S(x)\) in powers of x and retaining only terms of up to the second order, we obtain
+\begin{equation*}\archiveformula{S (x) = S (0) - \frac{1}{2} \beta x^{2},}\tag{110.3}\label{eq:110.3}\end{equation*}
+where \(\beta\) is a positive constant. Substitution in \eqref{eq:110.1} gives the probability distribution in the form
+\begin{equation*}\archiveformula{w (x) \mathrm{d} x = A e^{- \frac{1}{2} \beta x^{2}} \mathrm{d} x.}\end{equation*}
+
+The normalisation constant A is given by the condition \(\int w(x) \, dx = 1\); although the expression for \(w(x)\) is valid for small x, the integrand decreases so rapidly with increasing \(|x|\) that the range of integration may be extended from \(-\infty\) to \(\infty\). The integration gives \(A = \sqrt{(\beta/2\pi)}\).
+
+Thus the probability distribution of the various values of the fluctuation \(x\) is given by the formula
+\begin{equation*}\archiveformula{w (x) \mathrm{d} x = \sqrt{(\beta / 2 \pi)} e^{- \frac{1}{2} \beta x^{2}} \mathrm{d} x.}\tag{110.4}\label{eq:110.4}\end{equation*}
+
+% Source PDF p. 353
+Such a distribution is called a Gaussian distribution. It has a maximum when x = 0 and decreases rapidly and symmetrically as \(|x|\) increases on either side of the maximum.
+
+The mean square fluctuation is
+\begin{equation*}\archiveformula{\langle x^{2} \rangle = \int_{- \infty}^{\infty} x^{2} w (x) d x = \frac{1}{\beta}.}\tag{110.5}\label{eq:110.5}\end{equation*}
+
+Thus we can write the Gaussian distribution in the form
+\begin{equation*}\archiveformula{w (x) \mathrm{d} x = \frac{1}{\sqrt{(2 \pi \langle x^{2} \rangle)}} \exp \left(- \frac{x^{2}}{2 \langle x^{2} \rangle}\right) \mathrm{d} x.}\tag{110.6}\label{eq:110.6}\end{equation*}
+
+As we should expect, the smaller \(\langle x^{2}\rangle\), the sharper is the maximum of \(w(x)\). Knowing the mean square \(\langle x^{2}\rangle\), we can find the corresponding quantity for any function \(\phi(x)\). Since x is small, we have †
+\begin{equation*}\archiveformula{\langle (\Delta \phi)^{2} \rangle = [ (\mathrm{d} \phi / \mathrm{d} x)^{2} ]_{x = 0} \langle x^{2} \rangle .}\tag{110.7}\label{eq:110.7}\end{equation*}

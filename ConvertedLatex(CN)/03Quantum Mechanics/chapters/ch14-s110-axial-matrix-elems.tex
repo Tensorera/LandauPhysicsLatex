@@ -1,0 +1,47 @@
+\setcounter{section}{109}\section{轴对称系统的矩阵元}\label{sec:110}
+
+% Source PDF p. 423
+属于对称陀螺型系统的物理量矩阵元的计算基础, 是三个 D 函数连乘积的一个积分表式.
+
+为了导出它,我们回到展开式\eqref{eq:106.11}:
+\begin{equation*}\archiveformula{\psi_{j_{1} m_{1}} \psi_{j_{2} m_{2}} = \sum_{j} \left\langle j m \mid m_{1} m_{2} \right\rangle \psi_{j m}, \quad m = m_{1} + m_{2},}\end{equation*}
+
+上式两边作坐标的有限转动变换. 每个函数 \(\psi\) 按 \eqref{eq:58.7} 式变换后, 就有
+\begin{equation*}\archiveformula{\sum_{m_{1}^{\prime} m_{2}^{\prime}} D_{m_{1}^{\prime} m_{1}}^{(j_{1})} D_{m_{2}^{\prime} m_{2}}^{(j_{2})} \psi_{j_{1} m_{1}^{\prime}} \psi_{j_{2} m_{2}^{\prime}} = \sum_{j} \sum_{m} \langle j m | m_{1} m_{2} \rangle D_{m^{\prime} m}^{(j)} \psi_{j m^{\prime}}.}\end{equation*}
+
+现在把式右的 \(\psi_{jm'}\) 表成展开式\eqref{eq:106.9}并分别比较乘积 \(\psi_{j_1m_1},\psi_{j_2m_2}\) 前的系数，得到关系式
+\begin{equation*}\archiveformula{D_{m^{\prime} 1 m_{1}}^{(j_{1})} (\omega) D_{m_{2} m_{2}}^{(j_{2})} (\omega) = \sum_{j} \left\langle m_{1}^{\prime} m_{2}^{\prime} | j m^{\prime} \right\rangle D_{m^{\prime} m}^{(j)} (\omega) \left\langle m_{1} m_{2} | j m \right\rangle}\tag{110.1}\label{eq:110.1}\end{equation*}
+其中的 \(m = m_{1} + m_{2},\allowbreak m' = m'_{1} + m'_{2},\allowbreak \omega\) 代表三个欧拉角 \(\alpha, \beta, \gamma\). 用 \(3j\) 符号表出，上式成为
+\begin{equation*}\archiveformula{\begin{array}{l} D_{m^{\prime}_{1}, m_{1}}^{(j_{1})} (\omega) D_{m^{\prime}_{2} m_{2}}^{(j_{2})} (\omega) = \\ = \sum_{j} (2 j + 1) \left( \begin{array}{c c c} j_{1} & j_{2} & j \\ m_{1}^{\prime} & m_{2}^{\prime} & - m^{\prime} \end{array} \right) \left( \begin{array}{c c c} j_{1} & j_{2} & j \\ m_{1} & m_{2} & - m \end{array} \right) D_{- m^{\prime}, - m}^{(j) *} (\omega), \end{array}}\tag{110.2}\label{eq:110.2}\end{equation*}
+其中还用到 D 函数的性质\eqref{eq:58.19}.
+
+\eqref{eq:110.2}式两边乘以 \(D_{-m', - m}^{(j)}(\omega)\) 并用正交式\eqref{eq:58.20}对 \(\omega\) 积分后，得
+\begin{equation*}\archiveformula{\begin{array}{l} \int D_{m^{\prime} 1 m_{1}}^{(j_{1})} (\omega) D_{m^{\prime} 2 m_{2}}^{(j_{2})} (\omega) D_{m^{\prime} 3 m_{3}}^{(j_{3})} (\omega) \frac{\mathrm{d} \omega}{8 \pi^{2}} = \\ = \left( \begin{array}{c c c} j_{1} & j_{2} & j_{3} \\ m_{1}^{\prime} & m_{2}^{\prime} & m_{3}^{\prime} \end{array} \right) \left( \begin{array}{c c c} j_{1} & j_{2} & j_{3} \\ m_{1} & m_{2} & m_{3} \end{array} \right), \end{array}}\tag{110.3}\label{eq:110.3}\end{equation*}
+% Source PDF p. 424
+式中的指标已按显然方式重新命名,使得结果更呈对称.这就是欲求的公式\footnote{对整数值 \(j_{1} = l_{1}, j_{2} = l_{2}\) 和 \(j_{3} = l_{3}\) ，以及 \(m^{\prime}_{1} = m^{\prime}_{2} = m^{\prime}_{3} = 0\) ，函数 \(D_{0m}^{(l)}\) 按\eqref{eq:58.25}化成球谐函数，\eqref{eq:110.3}给出了三个球谐函数的连乘积的积分表式\eqref{eq:107.14}.}.
+
+令 \(f_{kq'}\) 为属于陀螺的一个 k 秩球张量，在固定于陀螺的坐标系 \(x', y', z' = \xi\) ， \(\eta, \zeta\) 中（ \(\zeta\) 沿陀螺轴）：例如电多极矩张量或磁多极矩张量。令 \(f_{kq}\) 为这个张量在定坐标系 x, y, z 中的分量，两者的关系由有限转动矩阵给出：
+\begin{equation*}\archiveformula{f_{k q} = \sum_{q^{\prime}} D_{q^{\prime} q}^{(k)} (\omega) f_{k q^{\prime}}.}\tag{110.4}\label{eq:110.4}\end{equation*}
+
+描写整个系统转动的波函数,它与 D 函数的差别仅在于归一化:
+\begin{equation*}\archiveformula{\psi_{j m \mu} = \mathrm{i}^{j} \sqrt{\frac{2 j + 1}{8 \pi^{2}}} D_{\mu m}^{(j)} (\omega),}\tag{110.5}\label{eq:110.5}\end{equation*}
+式中 \(j\) 是系统的总角动量， \(m\) 是沿固定 \(z\) 轴的分量， \(\mu\) 是沿陀螺轴的分量；相因子是这样选定的，使得 \(j\) 为整数并且 \(\mu = 0\) 时，函数\eqref{eq:110.5}变成自由角动量的本征函数（参考\eqref{eq:103.8}式），计算张量\eqref{eq:110.4}相对于这套函数而言的矩阵元时，可用\eqref{eq:110.3}式，并用\eqref{eq:58.19}表出 \(D\) 函数的复共轭，我们得
+\begin{equation*}\archiveformula{\begin{array}{r l} \langle j^{\prime} \mu^{\prime} m^{\prime} | f_{k q} | j \mu m \rangle & = i^{j - j^{\prime}} (- 1)^{\mu^{\prime} - m^{\prime}} \sqrt{(2 j + 1) (2 j^{\prime} + 1)} \\ & \times \left( \begin{array}{c c c} j^{\prime} & k & j \\ - \mu^{\prime} & q^{\prime} & \mu \end{array} \right) \left( \begin{array}{c c c} j^{\prime} & k & j \\ - m^{\prime} & q & m \end{array} \right) \langle \mu^{\prime} | f_{k q^{\prime}} | \mu \rangle ; \end{array}}\tag{110.6}\label{eq:110.6}\end{equation*}
+其中 \(q' = \mu' - \mu, q = m' - m.\)
+
+此式给出了所提问题的解,它表出了矩阵元与角动量 \(j, j'\) 及其分量 \(m, m'\) 的关系. 与量子数 \(\mu, \mu'\) 的关系当然是不确定的, 它们的值与系统的“内”态有关, “内”矩阵元 \(\langle \mu' | f_{kq'} | \mu \rangle\) 就是取的内态.
+
+矩阵元\eqref{eq:110.6}与 \(m, m'\) 的关系, 当然和总角动量为给定的任一系统中的情况相同. 按\eqref{eq:107.6}, 利用约化矩阵元把这个依赖因子分离出去以后, 得约化矩阵元的下列表式:
+\begin{equation*}\archiveformula{\begin{array}{r l} \left\langle j^{\prime} \mu^{\prime} \| f_{k} \| j \mu \right\rangle & = i^{j - j^{\prime} - k} (- 1)^{j_{\max} - \mu^{\prime}} \sqrt{(2 j + 1) (2 j^{\prime} + 1)} \times \\ & \times \left( \begin{array}{c c c} j^{\prime} & k & j \\ - \mu^{\prime} & q^{\prime} & \mu \end{array} \right) \left\langle \mu^{\prime} | f_{k q} | \mu \right\rangle \end{array}}\tag{110.7}\label{eq:110.7}\end{equation*}
+
+对于一个给定的 \(m\) ，矩阵元\eqref{eq:110.6}的模量平方对 \(m'\) （以及对 \(q = m' - m\) ）求和后与 \(m\) 值无关，按一般规则\eqref{eq:107.11}它等于
+\begin{equation*}\archiveformula{\begin{array}{l} \sum_{q, m^{\prime}} | \langle j^{\prime} \mu^{\prime} m^{\prime} | f_{k q} | j \mu m \rangle |^{2} = \frac{1}{2 j + 1} | \langle j^{\prime} \mu^{\prime} \| f_{k} \| j \mu \rangle |^{2} = \\ = (2 j^{\prime} + 1) \left( \begin{array}{c c c} i^{\prime} & k & j \\ - \mu^{\prime} & q^{\prime} & \mu \end{array} \right)^{2} | \langle \mu^{\prime} | f_{k q^{\prime}} | \mu \rangle |^{2}. \end{array}}\tag{110.8}\label{eq:110.8}\end{equation*}
+% Source PDF p. 425
+x,y,z 坐标系中的约化矩阵元\eqref{eq:110.7}的厄米关系\eqref{eq:107.9}，是和 \(\xi,\eta,\zeta\) 系中的矩阵元关系\eqref{eq:107.8}
+\begin{equation*}\archiveformula{\left\langle \mu^{\prime} \mid f_{k q^{\prime}} \mid \mu \right\rangle = (- 1)^{k - q} \left\langle \mu \mid f_{k, - q^{\prime}} \mid \mu^{\prime} \right\rangle^{*}}\end{equation*}
+
+一致的,这是我们预料到的.
+
+这个轴对称系统的转动和一个双原子分子(或共轴核)一样, 只用定义轴线方向的两个角 \((\alpha \equiv \varphi,\allowbreak \beta \equiv \theta)\) 来描写. 这种情形下的转动波函数与\eqref{eq:110.5}式的差别就在于缺少一个因子 \(e^{i\mu \gamma} / \sqrt{2\pi}\), 可参考 \hyperref[sec:82]{\S~82} 中第二个附注. 可是, 这个差别并不影响矩阵元: 由于函数 \(D_{m'm}^{(j)}(\alpha, \beta, \gamma)\) 与 \(\gamma\) 的关系可用因子 \(e^{im'\gamma}\) 表出, \eqref{eq:110.3}式可以写成
+\begin{equation*}\archiveformula{\begin{array}{r l} \delta_{m^{\prime} 0} & \int D_{m^{\prime} 1 m_{1}}^{(j_{1})} (\alpha , \beta , 0) D_{m^{\prime} 2 m_{2}}^{(j_{2})} (\alpha , \beta , 0) D_{m^{\prime} 3 m_{3}}^{(j_{3})} (\alpha , \beta , 0) \frac{\sin \alpha \mathrm{d} \alpha \mathrm{d} \beta}{4 \pi} = \\ & = \left( \begin{array}{c c c} j_{1} & j_{2} & j_{3} \\ m_{1} & m_{2} & m_{3} \end{array} \right) \left( \begin{array}{c c c} j_{1} & j_{2} & j_{3} \\ m_{1}^{\prime} & m_{2}^{\prime} & m_{3}^{\prime} \end{array} \right), \end{array}}\end{equation*}
+其中 \(m' = m_{1}' + m_{2}' + m_{3}'\) ，这个积分的计算结果并没有变。角动量轴分量的选择定则仍和以前 \((\mu' - \mu = q')\) 一样，来自电子波函数的正交性（由于分子对 \(\zeta\) 轴的对称性）。\eqref{eq:110.6} 和 \eqref{eq:110.7} 式中的 \(\langle \mu' | f_{kq'} | \mu \rangle\) 现在必须理解成为对静止核的电子态而言的矩阵元。

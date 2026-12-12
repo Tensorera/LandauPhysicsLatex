@@ -1,0 +1,55 @@
+\section*{§b. The Airy function}\phantomsection\addcontentsline{toc}{section}{§b. The Airy function}
+
+% Source PDF p. 668
+The equation
+\begin{equation*}\archiveformula{y^{\prime \prime} - x y = 0}\tag{b.1}\label{eq:b.1}\end{equation*}
+is of Laplace's type (see §a). Following the general method, we form the functions
+\begin{equation*}\archiveformula{P = t^{2}, \quad Q = - 1, \quad Z = - e^{- t^{3} / 3}, \quad V = e^{z t - t^{3} / 3},}\end{equation*}
+so that the solution can be represented in the form
+\begin{equation*}\archiveformula{y (x) = \text{ constant } \times \int_{C} e^{x t - t^{3 / 3}}   \mathrm{d} t.}\tag{b.2}\label{eq:b.2}\end{equation*}
+
+The path of integration C must be chosen so that the function V vanishes at both ends of it. These ends must therefore go to infinity in the regions of the complex plane of t in which re \(t^{3} > 0\) (the shaded regions in \hyperref[fig:54]{Fig. 54}).
+
+\phantomsection\label{fig:54}\archiveimage{0.451}{p0668-0532.jpg}\archivecaption{\hyperref[fig:54]{Fig. 54}}
+
+A solution finite for all \(x\) is obtained by taking the path \(C\) as shown in the figure. It can be displaced in any manner provided that the ends of it go to infinity in the same two shaded sectors (I and III in \hyperref[fig:54]{Fig. 54}). We notice that, by taking a path which lay in sectors III and II (say), we should obtain a solution which becomes infinite as \(x \to \infty\).
+
+Deforming the path C so that it goes along the imaginary axis, we obtain the function (b.2) in the form (substituting t = iu)
+\begin{equation*}\archiveformula{\Phi (x) = \frac{1}{\sqrt{\pi}} \int_{0}^{\infty} \cos (u x + \frac{1}{3} u^{3}) d u.}\tag{b.3}\label{eq:b.3}\end{equation*}
+
+% Source PDF p. 669
+The constant in (b.2) has been put equal to \(-i/2\sqrt{\pi}\), and we have denoted the function thus obtained by \(\Phi(x)\); it is called the Airy function.\footnote{We follow the definition proposed by V. A. Fok; see G. D. Yakovleva, Tablitsy funktisii Etri (Tables of Airy Functions), Nauka, Moscow, 1969. The function \(\Phi(x)\) is one of two defined by Fok, who denotes it by \(V(x)\). In the literature, another definition of the Airy function is also found, which differs from (b.3) by a constant factor: \(\mathrm{Ai}(x) = \Phi(x)/\sqrt{n}\).}
+
+The asymptotic expression for \(\Phi(x)\) for large values of \(x\) is obtained by calculating the integral (b.2) by the saddle-point method. For \(x > 0\), the exponent in the integrand has an extremum for \(t = \pm \sqrt{x}\), and the "direction of steepest descent" of the integrand is parallel to the imaginary axis. Accordingly, to obtain the asymptotic expression for large positive \(x\), we expand the exponent in powers of \(t + \sqrt{x}\) and integrate along the line \(C_1\) (\hyperref[fig:54]{Fig. 54}), which is parallel to the imaginary axis; the distance \(OA = \sqrt{x}\). Making the substitution \(t = -\sqrt{x} + u\), we have
+\begin{equation*}\archiveformula{\Phi (x) \approx \frac{1}{2} \sqrt{\pi} \int_{- \infty}^{\infty} e^{- (2 / 3) x^{2 / 3} - u^{2} \sqrt{x}} d u,}\end{equation*}
+whence
+\begin{equation*}\archiveformula{\Phi (x) \approx \frac{1}{2} x^{- 1 / 4} e^{- (2 / 3) x^{2 / 2}}.}\tag{b.4}\label{eq:b.4}\end{equation*}
+
+Thus, for large positive \(x\), the function \(\Phi(x)\) diminishes exponentially.
+
+To obtain the asymptotic expression for large negative values of \(x\), we notice that, for \(x < 0\), the exponent has an extremum for \(t = i\sqrt{|x|}\) and \(t = -i\sqrt{|x|}\), and the direction of steepest descent at these points is along lines at angles \(-1\pi\) and \(3\pi\) respectively to the real axis. Taking as the path of integration the broken line \(C_3\) (the distance \(OB = \sqrt{|x|}\) ), we have, after some simple transformations,
+\begin{equation*}\archiveformula{\Phi (x) = | x |^{- 1 / 4} \sin (\frac{2}{3} | x |^{3 / 2} + \frac{1}{4} \pi).}\tag{b.5}\label{eq:b.5}\end{equation*}
+
+Thus, in the region of large negative \(x\), the function \(\Phi(x)\) is oscillatory. We may mention that the first (and highest) maximum of the function \(\Phi(x)\) is \(\Phi(-1\cdot 02) = 0\cdot 95\).
+
+The Airy function can be expressed in terms of Bessel functions of order \(\frac{1}{3}\). The equation (b.1), as can easily be seen, has the solution
+\begin{equation*}\archiveformula{\sqrt{x} Z_{1 / 3} (\frac{2}{3} x^{3 / 2}),}\end{equation*}
+where \(Z_{1/3}(x)\) is any solution of Bessel's equation of order \(\frac{1}{3}\). The solution which is the same as (b.3) is
+\begin{equation*}\archiveformula{\left. \begin{array}{r l} \Phi (x) & = \frac{1}{3} \sqrt{(\pi x)} [ I_{- 1 / 3} (\frac{2}{3} x^{3 / 2}) - I_{1 / 3} (\frac{2}{3} x^{3 / 2}) ] \\ & \equiv \sqrt{(x / 3 \pi)} K_{1 / 3} (\frac{2}{3} x^{3 / 2}) \text{for} x > 0, \\ \Phi (x) & = \frac{1}{3} \sqrt{(\pi | x |)} [ J_{- 1 / 3} (\frac{2}{3} | x |^{3 / 2}) + J_{1 / 3} (\frac{2}{3} | x |^{3 / 2}) ] \text{for} x <   0, \end{array} \right\}}\tag{b.6}\label{eq:b.6}\end{equation*}
+where
+\begin{equation*}\archiveformula{I_{\nu} (x) = i^{- \nu} J_{\nu} (i x), K_{\nu} (x) = \frac{\pi}{2 \sin \nu \pi} [ I_{- \nu} (x) - I_{\nu} (x) ].}\end{equation*}
+
+% Source PDF p. 670
+Using the recurrence relations
+\begin{equation*}\archiveformula{K_{\nu - 1} (x) - K_{\nu + 1} (x) = - \frac{2 \nu}{x} K_{\nu} (x),}\end{equation*}
+\begin{equation*}\archiveformula{2 K_{\nu}^{\prime} (x) = - K_{\nu - 1} (x) - K_{\nu + 1} (x),}\end{equation*}
+we easily find for the derivative of the Airy function
+\begin{equation*}\archiveformula{\Phi^{\prime} (x) = - \frac{x}{\sqrt{(3 \pi)}} K_{2 / 3} (\frac{2}{3} x^{3 / 2}) \text{   for   } x > 0.}\tag{b.7}\label{eq:b.7}\end{equation*}
+
+When x = 0,
+\begin{equation*}\archiveformula{\Phi (0) = \frac{\sqrt{\pi}}{3^{2 / 3} \Gamma (\frac{2}{3})} = 0. 629,}\end{equation*}
+\begin{equation*}\archiveformula{\Phi^{\prime} (0) = - \frac{3^{1 / 6} \Gamma (\frac{2}{3})}{2 \sqrt{\pi}} = - 0. 459.}\end{equation*}
+
+\hyperref[fig:55]{Figure 55} shows a graph of the Airy function.
+
+\phantomsection\label{fig:55}\archiveimage{0.708}{p0670-0570.jpg}\archivecaption{\hyperref[fig:55]{Fig. 55}}

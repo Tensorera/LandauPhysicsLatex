@@ -1,0 +1,63 @@
+\archiveproblems{Problem}
+
+% Source PDF p. 160
+Determine the distribution of the light intensity in the neighborhood of the point where the ray is tangent to the caustic.
+
+\noindent \textbf{Solution:} To solve the problem, we use formula \eqref{eq:59.2}, taking the integral in it over any wave surface which is sufficiently far from the point of tangency of the ray to the caustic. In \hyperref[fig:10]{Fig. 10}, ab is a section of this wave surface, and \(a'b'\) is a section of the caustic; \(a'b'\) is the evolute of the curve
+
+\phantomsection\label{fig:10}\archiveimage{0.377}{p0160-3214.jpg}\archivecaption{FIG. 10.}
+
+% Source PDF p. 161
+ab. We are interested in the intensity distribution in the neighborhood of the point O where the ray QO is tangent to the caustic; we assume the length D of the segment QO of the ray to be large. We denote by x the distance from the point O along the normal to the caustic, and assume positive values x for points on the normal in the direction of the center of curvature.
+
+The integrand in \eqref{eq:59.2} is a function of the distance R from the arbitrary point \(Q'\) on the wave surface to the point P. From a well-known property of the evolute, the sum of the length of the segment \(Q'O'\) of the tangent at the point \(O'\) and the length of the arc \(OO'\) is equal to the length QO of the tangent at the point O. For points O and \(O'\) which are near to each other we have \(OO' = \theta\varrho\) ( \(\varrho\) is the radius of curvature of the caustic at the point O). Therefore the length \(Q'O' = D - \theta\varrho\). The distance \(Q'O\) (along a straight line) is approximately (the angle \(\theta\) is assumed to be small)
+\begin{equation*}\archiveformula{Q^{\prime} O \cong Q^{\prime} O^{\prime} + \varrho \sin \theta = D - \theta \varrho + \varrho \sin \theta \cong D - \varrho \frac{\theta^{3}}{6}.}\end{equation*}
+
+Finally, the distance \(R = Q'P\) is equal to \(R \cong Q'O - x\sin \theta \cong Q'O - x\theta\), that is,
+\begin{equation*}\archiveformula{R \cong D - x \theta - \frac{1}{6} \varrho \theta^{3}.}\end{equation*}
+
+Substituting this expression in \eqref{eq:59.2}, we obtain
+\begin{equation*}\archiveformula{u_{p} \sim \int_{- \infty}^{+ \infty} e^{- i k x \theta - i \frac{k Q}{6} \theta^{3}} d \theta = 2 \int_{0}^{\infty} \cos \left(k x \theta + \frac{k Q}{6} \theta^{3}\right) d \theta}\end{equation*}
+
+(the slowly varying factor \(1 / D\) in the integrand is unimportant compared with the exponential factor, so we assume it constant). Introducing the new integration variable \(\xi = (k\varrho /2)^{1 / 3}\theta\), we get
+\begin{equation*}\archiveformula{u_{p} \sim \Phi \left(x \left(\frac{2 k^{2}}{\varrho}\right)^{1 / 3}\right),}\end{equation*}
+where \(\Phi(t)\) is the Airy function.†
+
+For the intensity \(I \sim |u_p|^2\), we write:
+\begin{equation*}\archiveformula{I = 2 A \left(\frac{2 k^{2}}{\varrho}\right)^{1 / 6} \Phi^{2} \left(x \left(\frac{\overline{{{{2 k^{2}}}}}}{\varrho}\right)^{1 / 3}\right)}\end{equation*}
+
+(concerning the choice of the constant factor, cf. below).
+
+For large positive values of x, we have from this the asymptotic formula
+\begin{equation*}\archiveformula{I \approx \frac{A}{2 \sqrt{x}} \exp \left\{- \frac{4 x^{3 / 2}}{3} \sqrt{\frac{2 k^{2}}{\varrho}} \right\},}\end{equation*}
+
+† The Airy function \(\Phi(t)\) is defined as
+\begin{equation*}\archiveformula{\Phi (t) = \frac{1}{\sqrt{\pi}} \int_{0}^{\infty} \cos \left(\frac{\xi^{3}}{3} + \xi t\right) d \xi .}\tag{1}\end{equation*}
+
+(see Quantum Mechanics, Mathematical Appendices, § b). For large positive values of the argument, the asymptotic expression for \(\Phi(t)\) is
+\begin{equation*}\archiveformula{\Phi (t) \approx \frac{1}{2 t^{1 / 4}} \exp \left(- \frac{2}{3} t^{3 / 2}\right),}\tag{2}\end{equation*}
+that is, \(\Phi(t)\) goes exponentially to zero. For large negative values of \(t\), the function \(\Phi(t)\) oscillates with decreasing amplitude according to the law:
+\begin{equation*}\archiveformula{\Phi (t) \approx \frac{1}{(- t)^{1 / 4}} \sin \left(\frac{2}{3} (- t)^{3 / 2} + \frac{\pi}{4}\right).}\tag{3}\end{equation*}
+
+The Airy function is related to the MacDonald function (modified Hankel function) of order 1/3:
+\begin{equation*}\archiveformula{\Phi (t) = \sqrt{t / 3 \pi} K_{1 / 3} (\frac{2}{3} t^{3 / 2}).}\tag{4}\end{equation*}
+
+Formula (2) corresponds to the asymptotic expansion of \(K_{\nu}(t)\):
+\begin{equation*}\archiveformula{K_{v} (t) \approx \sqrt{\frac{\pi}{2 t}} e^{- t}.}\end{equation*}
+
+C.T.F.
+
+% Source PDF p. 162
+that is, the intensity drops exponentially (shadow region). For large negative values of \(x\), we have
+\begin{equation*}\archiveformula{I \approx \frac{2 A}{\sqrt{- x}} \sin^{2} \left\{\frac{2 (- x)^{3 / 2}}{3} \sqrt{\frac{2 k^{2}}{\varrho}} + \frac{\pi}{4} \right\},}\end{equation*}
+that is, the intensity oscillates rapidly; its average value over these oscillations is
+\begin{equation*}\archiveformula{\bar{I} = \frac{A}{\sqrt{- x}}.}\end{equation*}
+
+From this meaning of the constant A is clear—it is the intensity far from the caustic which would be obtained from geometrical optics neglecting diffraction effects.
+
+The function \(\Phi(t)\) attains its largest value, 0.949, for t = -1.02; correspondingly, the maximum intensity is reached at \(x(2k^{2}/\varrho)^{1/3} = -1.02\), where
+\begin{equation*}\archiveformula{I = 2. 03 A k^{1 / 3} \varrho^{- 1 / 6}.}\end{equation*}
+
+At the point where the ray is tangent to the caustic \((x = 0)\), we have \(I = 0.89\,Ak^{1/3}\,q^{-1/6}\) [since \(\Phi(0) = 0.629\) ].
+
+Thus near the caustic the intensity is proportional to \(k^{1/3}\), that is, to \(\lambda^{-1/3} (\lambda\) is the wavelength). For \(\lambda \to 0\), the intensity goes to infinity, as it should (see \hyperref[sec:54]{\S~54}).

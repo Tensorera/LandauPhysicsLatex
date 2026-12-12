@@ -1,0 +1,26 @@
+\setcounter{section}{8}\section{算符对时间的微商}\label{sec:9}
+
+% Source PDF p. 36
+量子力学中物理量的时间微商概念,不能按经典力学的方式来定义.因为经典力学的微商定义中考虑了一个量在两个相邻的不同时刻所具有的数值.但在量子力学中,一个量在某一时刻具有定值,它在随后各时刻一般讲来并不具有定值;这一点已经在\hyperref[sec:1]{\S~1}中详细讨论过.
+
+因此量子力学中的时间微商概念必须给予另外的定义. 我们自然地把物理量 \(f\) 的微商 \(\dot{f}\) 定义成这样一个量, 这个量的平均值等于平均值 \(\bar{f}\) 的时间微商. 即定义为:
+\begin{equation*}\archiveformula{\dot{\bar{f}} = \dot{\bar{f}}.}\tag{9.1}\label{eq:9.1}\end{equation*}
+
+从这个定义出发, 不难获得对应于 \(\dot{f}\) 的量子力学算符 \(\dot{\hat{f}}\) 的表式. 由于 \(\bar{f} = \int \Psi^{*} \hat{f} \Psi \mathrm{d}q\), 故
+\begin{equation*}\archiveformula{\begin{array}{r l} \dot{\bar{f}} & = \dot{\bar{f}} = \frac{\mathrm{d}}{\mathrm{d} t} \int \Psi^{*} \hat{f} \Psi \mathrm{d} q = \int \Psi^{*} \frac{\partial \hat{f}}{\partial t} \Psi \mathrm{d} q + \\ & + \int \frac{\partial \Psi^{*}}{\partial t} \hat{f} \Psi \mathrm{d} q + \int \Psi^{*} \hat{f} \frac{\partial \Psi}{\partial t} \mathrm{d} q. \end{array}}\end{equation*}
+其中的 \(\frac{\partial\hat{f}}{\partial t}\) 是对算符 \(\hat{f}\) 进行时间偏微商后所得的算符，因为 \(\hat{f}\) 可能依赖于参量 \(t\) 把 \(\frac{\partial\Psi}{\partial t}\) 和 \(\frac{\partial\Psi^{*}}{\partial t}\) 按\eqref{eq:8.1}的表式代入上式，可得
+\begin{equation*}\archiveformula{\bar{\dot{f}} = \int \Psi^{*} \frac{\partial \hat{f}}{\partial t} \Psi \mathrm{d} q + \frac{\mathrm{i}}{\hbar} \int(\hat{H}^{*} \Psi^{*}) \hat{f} \Psi \mathrm{d} q - \frac{\mathrm{i}}{\hbar} \int \Psi^{*} \hat{f} (\hat{H} \Psi) \mathrm{d} q.}\end{equation*}
+
+由于算符 \(\hat{H}\) 是厄米的，因而
+% Source PDF p. 37
+\begin{equation*}\archiveformula{\int \left(\hat{H}^{*} \Psi^{*}\right) (\hat{f} \Psi) d q = \int(\hat{f} \Psi) \left(\hat{H}^{*} \Psi^{*}\right) d q = \int \Psi^{*} \hat{H} \hat{f} \Psi d q;}\end{equation*}
+
+因此有
+\begin{equation*}\archiveformula{\dot{\bar{f}} = \int \Psi^{*} \left(\frac{\partial \hat{f}}{\partial t} + \frac{\mathrm{i}}{\hbar} \hat{H} \hat{f} - \frac{\mathrm{i}}{\hbar} \hat{f} \hat{H}\right) \Psi \mathrm{d} q.}\end{equation*}
+
+另一方面，由于按平均值定义有 \(\hat{f} = \int \Psi^{*}\hat{\dot{f}}\Psi \mathrm{d}q\) ，故知被积函数中圆括号内的表式就是欲求的算符 \(\hat{\dot{f}}\) ①：
+\begin{equation*}\archiveformula{\hat{\dot{f}} = \frac{\partial \hat{f}}{\partial t} + \frac{\mathrm{i}}{\hbar} (\hat{H} \hat{f} - \hat{f} \hat{H}).}\tag{9.2}\label{eq:9.2}\end{equation*}
+
+要注意的是,如果算符 \(\hat{f}\) 不显含时间,那么, \(\dot{f}\) 除开一个常因子 \(i / \hbar\) 外,就等于算符 \(\hat{f}\) 和哈密顿量的对易式.
+
+有一类十分重要的物理量, 它的算符不显含时间, 且和哈密顿量相对易, 从而有 \(\hat{f} = 0\). 这样的量称为守恒量. 由于 \(\bar{f} = \dot{\bar{f}} = 0\), 即 \(\bar{f}\) 是一个常量. 换句话说, 该量的平均值不随时间变化. 这里我们还可断定, 如果所给态中的 \(f\) 具有定值 (即波函数为算符 \(\hat{f}\) 的一个本征函数), 则在所有的随后时刻 \(f\) 仍具 (同一) 定值.

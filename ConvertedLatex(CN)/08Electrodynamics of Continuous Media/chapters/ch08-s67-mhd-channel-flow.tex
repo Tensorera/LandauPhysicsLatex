@@ -1,0 +1,43 @@
+\setcounter{section}{66}\section{平行平面之间的磁流体动力学流}\label{sec:67}
+
+% Source PDF p. 304
+黏性导电介质磁流体动力学运动最有教益的例子是两个平行固体平面之间的定常流动, 其中在垂直于平面的方向上施加有均匀磁场 \(\mathfrak{H}\) (J. 哈特曼, 1937). 这个运动是普通流体动力学中泊肃叶流的最简单的类比.
+
+人们自然会假定流体速度的方向处处相同 (我们取它沿 \(x\) 方向); 这一速度只依赖于垂直于固体平面方向的坐标 \(z\). 因流体运动而产生的纵向磁场 \(H_{x}\) 也有同样的性质. 而压强 \(P\) 还依赖于 \(x\), 因为在运动方向存在支持定常流的压强梯度. 方程 \(\operatorname{div} \boldsymbol{v} = 0\) 恒满足, 而由方程 \(\operatorname{div} \boldsymbol{H} = 0\) 得出 \(H_{z} = \operatorname{const} = \mathfrak{H}\). 方程 \eqref{eq:66.9} 的 \(z\) 分量表明以下两项之和
+\begin{equation*}\archiveformula{P + \frac{H_{x}^{2}}{8 \pi}}\end{equation*}
+
+仅为 \(x\) 的函数. 但由于 \(H_{x}\) 并不依赖于 \(x\), 故压强梯度 \(\mathrm{d}P / \mathrm{d}x\) 只可能是 \(x\) 的函数, 实际上 (由于沿 \(x\) 轴的均匀性) 它等于一个常量 \(-\Delta P / l\) ( \(\Delta P\) 为在长度 \(l\) 上的压强降).
+
+进而, 方程 \eqref{eq:66.8}—\eqref{eq:66.9} 的 \(x\) 分量给出:
+\begin{equation*}\archiveformula{\mathfrak{H} \frac{\mathrm{d} v}{\mathrm{d} z} + \frac{c^{2}}{4 \pi \sigma} \frac{\mathrm{d}^{2} H_{x}}{\mathrm{d} z^{2}} = 0,}\tag{67.1}\label{eq:67.1}\end{equation*}
+\begin{equation*}\archiveformula{\eta \frac{\mathrm{d}^{2} v}{\mathrm{d} z^{2}} + \frac{\mathfrak{H}}{4 \pi} \frac{\mathrm{d} H_{x}}{\mathrm{d} z} = \mathrm{const} \equiv - \frac{\Delta P}{l}.}\tag{67.2}\label{eq:67.2}\end{equation*}
+
+固体表面的边界条件要求黏性流体的速度等于零, 也要求磁场强度切向分量连续:
+\begin{equation*}\archiveformula{v = 0, \quad H_{x} = 0 \quad (\text{\text{当}} z = \pm a \text{\text{时}})}\end{equation*}
+其中 \(2a\) 为两固体平面间的距离, 平面 \(z = 0\) 处于两固体平面正中间. 方程\eqref{eq:67.1}—\eqref{eq:67.2}的满足这些条件的解为
+\begin{equation*}\archiveformula{\begin{array}{c} v = v_{0} \frac{\cosh (a / \delta) - \cosh (z / \delta)}{\cosh (a / \delta) - 1}, \quad \delta = \frac{c}{\mathfrak{H}} \sqrt{\frac{\eta}{\sigma}}, \\ H_{x} = - v_{0} \frac{4 \pi}{c} \sqrt{\sigma \eta} \frac{(z / a) \sinh (a / \delta) - \sinh (z / \delta)}{\cosh (a / \delta) - 1}. \end{array}}\tag{67.3}\label{eq:67.3}\end{equation*}
+
+恒定不变的 \(v_{0}\) 是流体在中间平面 \(z = 0\) 上的速度. 将 \eqref{eq:67.3} 式代入 \eqref{eq:67.2} 式后, 可得到它与压强梯度的关系. 按横截面平均的流体速度为
+\begin{equation*}\archiveformula{\overline{{v}} = \frac{1}{2 a} \int_{- a}^{a} v \mathrm{d} z = \frac{\Delta P}{l} \frac{a \delta}{\eta} \left(\coth \frac{a}{\delta} - \frac{\delta}{a}\right).}\tag{67.4}\label{eq:67.4}\end{equation*}
+
+% Source PDF p. 305
+物理量
+\begin{equation*}\archiveformula{G = \frac{a}{\delta} = \frac{a \mathfrak{H}}{c} \sqrt{\frac{\sigma}{\eta}}}\tag{67.5}\label{eq:67.5}\end{equation*}
+
+可以作为比较磁场与黏性对流动影响程度的判据 (这个量被称为哈特曼数 (Hartmann number). \(G \ll 1\) 时, 有
+\begin{equation*}\archiveformula{v = v_{0} \left(1 - \frac{z^{2}}{a^{2}}\right), \quad \overline{{v}} = \frac{\Delta P}{l} \frac{a^{2}}{3 \eta},}\tag{67.6}\label{eq:67.6}\end{equation*}
+
+也就是通常的泊肃叶流. 但如果 \(G \gg 1\), 则有
+\begin{equation*}\archiveformula{v = v_{0} \left[ 1 - \exp \left(- \frac{a - | z |}{\delta}\right) \right], \quad \bar{v} = \frac{\Delta P}{l} \frac{a c}{\mathfrak{H} \sqrt{\sigma \eta}}.}\tag{67.7}\label{eq:67.7}\end{equation*}
+
+磁场的增大使得在截面上大部分区域的速度剖面更为平缓, 从而减小了平均运动速度 (在给定压强梯度下); 主要的速度下降发生在靠近固体平面厚度 \(\sim \delta\) 的层内.
+
+流体运动导致 \(y\) 轴方向出现电场. 由于运动的定常性, \(\operatorname{rot} E = 0\), 从而 \(E_y = \mathrm{const}\). 流体中的电流密度为
+\begin{equation*}\archiveformula{j_{y} = \sigma \left(E_{y} - \frac{v}{c} \mathfrak{H}\right).}\end{equation*}
+
+但通过流体横截面的总电流必须为零; 实际上, 由于有 \(j_y = (c/4\pi)(\text{rot } H)_y\), 故而
+\begin{equation*}\archiveformula{\int_{- a}^{a} j_{y} \mathrm{d} z = \frac{c}{4 \pi} \int_{- a}^{a} \frac{\partial H_{x}}{\partial z} \mathrm{d} z = \frac{c}{4 \pi} [ H_{x} (a) - H_{x} (- a) ] \simeq 0.}\end{equation*}
+所以, 我们有
+\begin{equation*}\archiveformula{\int_{- a}^{a} j_{y} \mathrm{d} z = 2 a \sigma E_{y} - \frac{\sigma}{c} \mathfrak{H} \int_{- a}^{a} v \mathrm{d} z = 0,}\end{equation*}
+由此得到
+\begin{equation*}\archiveformula{E_{y} = \frac{\overline{{v}}}{c} \mathfrak{H}.}\tag{67.8}\label{eq:67.8}\end{equation*}

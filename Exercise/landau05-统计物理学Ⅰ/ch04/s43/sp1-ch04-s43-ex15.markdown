@@ -1,0 +1,40 @@
+## 题面
+
+> [中文第 5 卷 · §43 · 第 15 题 · 原书 PDF 第 128 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s43-problems.tex) / [英文第 5 卷 · §43 · 第 15 题 · 原书 PDF 第 147 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s43-problems.tex)
+
+一定量的理想气体在恒定体积下，从温度 $T$ 冷却到周围介质的温度 $T_0$，其中 $T>T_0$。求这一过程中可取得的最大功。
+
+## 解答
+
+### 解题思路
+
+气体的体积固定，可以把每一小段降温释放的热量送入一台以介质为冷源的可逆热机。热源温度随着气体冷却而下降，因而要用气体的瞬时温度计算效率，再把各段输出功相加。
+
+### 对降温过程中可取得的功积分
+
+设气体含 $N$ 个粒子，每粒子的定容热容为常数 $c_v$。当气体从瞬时温度 $\theta$ 降低 $\mathrm d\theta<0$ 时，其内能减少 $-Nc_v\,\mathrm d\theta$。由于气体体积恒定，这就是它向热机放出的热量。以温度 $T_0$ 的介质为冷源，可逆热机的效率为 $1-T_0/\theta$，因此
+$$
+\mathrm dR_{\max}
+=-Nc_v\left(1-\frac{T_0}{\theta}\right)\mathrm d\theta.
+$$
+每一小段冷却都取可逆极限，整个过程就达到最大功。积分得到
+$$
+\boxed{
+R_{\max}
+=Nc_v\int_{T_0}^{T}\left(1-\frac{T_0}{\theta}\right)\mathrm d\theta
+=Nc_v(T-T_0)+Nc_vT_0\ln\frac{T_0}{T}.
+}
+$$
+对数项为负，其绝对值 $Nc_vT_0\ln(T/T_0)$ 是可逆过程中必须排给介质的热量。当 $T$ 趋于 $T_0$ 时，积分区间和热机效率同时趋于零，最大功也趋于零。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. From the general formula (20.3),
+
+$$
+R _ {\max} = N c _ {v} (T - T _ {0}) + N c _ {v} T _ {0} \log (T _ {0} / T).
+$$
+
+---

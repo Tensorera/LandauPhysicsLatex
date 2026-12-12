@@ -1,0 +1,77 @@
+\setcounter{section}{11}\section{相互作用绘景中的ψ算符}\label{sec:12}
+
+% Source PDF p. 50
+相互作用粒子系统的格林函数, 当然不能以一般的形式计算出来. 但是有一种数学方法(类似于量子场论中的图技术)可以按粒子相互作用能的幂级数形式将它算出来. 并且级数的每一项都通过自由粒子系统的格林函数和相互作用算符表达出来.
+
+除了算符的海森伯绘景之外,我们还引入另一种绘景,在这种绘景里算符与时间的关系不决定于系统的真实哈密顿量
+\begin{equation*}\archiveformula{\hat{H}^{\prime} = \hat{H}^{(0)} + \hat{V} = \hat{H}^{(0)} - \mu \hat{N} + \hat{V}}\end{equation*}
+
+( \(\hat{V}\) 是相互作用算符),而决定于自由粒子的哈密顿量 \(\hat{H}^{\prime(0)}\):
+\begin{equation*}\archiveformula{\hat{\Psi}_{0} (t, \boldsymbol{r}) = \exp (\mathrm{i} \hat{H}^{(0)} t) \hat{\psi} (\boldsymbol{r}) \exp (- \mathrm{i} \hat{H}^{(0)} t).}\tag{12.1}\label{eq:12.1}\end{equation*}
+
+% Source PDF p. 51
+我们将用下标0来标记该绘景(即所谓相互作用绘景)中的算符和波函数,以示区别.如将格林函数通过算符 \(\hat{\Psi}_{0}\) (代替海森伯算符 \(\hat{\Psi}\) )表达出来,我们便做到了用 \(G^{0}\) 和 \(\hat{V}\) 表达G这一目的的第一步.
+
+在这一节里,我们用记号 \(\Phi(\text{\text{或} } \varphi)\) 代表“占有数空间”中的波函数(以区别于坐标波函数 \(\hat{\Psi}\) 或 \(\psi\) );二次量子化算符就作用在这些波函数上.令 \(\varphi\) 为薛定谔绘景中的波函数,它与时间的关系决定于波动方程
+\begin{equation*}\archiveformula{\mathrm{i} \frac{\partial \varphi}{\partial t} = (\hat{H}^{(0)} + \hat{V}) \varphi .}\tag{12.2}\label{eq:12.2}\end{equation*}
+
+在海森伯绘景中,所有时间关系都转到算符上,而系统的波函数则与时间无关: \(\Phi=\) 常数. 在相互作用绘景中,波函数 \(\Phi_{0}\) 依赖于时间,但这种依赖关系只与系统中粒子的相互作用有关,并决定于方程
+\begin{equation*}\archiveformula{\mathrm{i} \frac{\partial}{\partial t} \Phi_{0} (t) = \hat{V}_{0} (t) \Phi_{0} (t)}\tag{12.3}\label{eq:12.3}\end{equation*}
+式中
+\begin{equation*}\archiveformula{\hat{V}_{0} = \exp (\mathrm{i} \hat{H}^{\prime (0)} t) \hat{V} \exp (- \mathrm{i} \hat{H}^{(0)} t).}\tag{12.4}\label{eq:12.4}\end{equation*}
+
+它是这个绘景中的相互作用算符[简单地把 \(\hat{\Psi}\) 换成 \(\hat{\Psi}_0\) 便使(7.6—7.7)形式的算符过渡到这个绘景中].注意，只要根据\eqref{eq:12.1}式变换算符，即相应于按照
+\begin{equation*}\archiveformula{\Phi_{0} = \exp (\mathrm{i} \hat{H}^{\prime (0)} t) \varphi ,}\tag{12.5}\label{eq:12.5}\end{equation*}
+
+变换波函数(见第三卷§12)，便不难得到方程\eqref{eq:12.3}. [考虑到\eqref{eq:12.2}式，并对上式取微商则得方程\eqref{eq:12.3}\footnote{方程\eqref{eq:12.3}与第四卷的方程\eqref{eq:73.5}是相同的,在下面求解方程的过程中还将重复第四卷§73的叙述.}].
+
+基于方程\eqref{eq:12.3}，函数 \(\Phi_{0}(t)\) 在两个无限接近时刻的值由下列等式相联系：
+\begin{equation*}\archiveformula{\Phi_{0} (t + \delta t) = [ 1 - \mathrm{i} \delta t \cdot \hat{V}_{0} (t) ] \Phi_{0} (t) = \exp \{- \mathrm{i} \delta t \cdot \hat{V}_{0} (t) \} \Phi_{0} (t).}\end{equation*}
+
+相应地， \(\Phi_{0}\) 在任一时刻 t 的值可以通过某一初始时刻 \(t_{0}(t_{0}<t)\) 的值表达成
+\begin{equation*}\archiveformula{\Phi_{0} (t) = \hat{S} (t, t_{0}) \Phi_{0} (t_{0}),}\tag{12.6}\label{eq:12.6}\end{equation*}
+式中
+\begin{equation*}\archiveformula{\hat{S} (t, t_{0}) = \prod_{t_{i} = t_{0}}^{t} \exp \{- \mathrm{i} \delta t \cdot \hat{V}_{0} (t_{i}) \}.}\tag{12.7}\label{eq:12.7}\end{equation*}
+
+并且, 此乘积中诸因子显然是按时间 \(t_i\) 增长的次序从右向左排列的; 对 \(t_0\) 和 \(t\) 之间一切无限小区间 \(\delta t\) 的乘积是有极限的. 如果 \(V_0(t)\) 是普通的函数, 则这个极限将简单地归结为
+% Source PDF p. 52
+\begin{equation*}\archiveformula{\exp \Bigl \{- \mathrm{i} \int_{t_{0}}^{t} V_{0} (t) \mathrm{d} t \Bigr \}.}\end{equation*}
+
+但这种归结要根据不同时刻因子的可对易性,后者指的是:由\eqref{eq:12.7}式中的乘积过渡到指数中的求和.对于算符 \(\hat{V}_{0}(t)\) ，则没有这种对易性，因而不可能归结为通常的积分.代替积分式可以把\eqref{eq:12.7}式写成符号形式：
+\begin{equation*}\archiveformula{\hat{S} (t, t_{0}) = T \exp \left\{- \mathrm{i} \int_{t_{0}}^{t} \hat{V}_{0} (t) \mathrm{d} t \right\}.}\tag{12.8}\label{eq:12.8}\end{equation*}
+这里 T 是与\eqref{eq:12.7}式相同顺序中因子的编时排列符号, 即由右向左表示时间增长的顺序.
+
+算符 \(\hat{S}\) 是么正的 \((\hat{S}^{-1} = \hat{S}^{+})\) ，并具有明显的性质：
+\begin{equation*}\archiveformula{\begin{array}{c} \hat{S} (t_{3}, t_{2}) \hat{S} (t_{2}, t_{1}) = \hat{S} (t_{3}, t_{1}), \\ \hat{S}^{- 1} (t_{2}, t_{1}) \hat{S}^{- 1} (t_{3}, t_{2}) = \hat{S}^{- 1} (t_{3}, t_{1}). \end{array}}\tag{12.9}\label{eq:12.9}\end{equation*}
+为了简化以下的讨论,我们作一个纯形式上的假定(不反映在最后结果中),即相互作用 \(\hat{V}_{0}(t)\) 从时刻 \(t = -\infty\) 到有限的时间浸渐地“引入”,并在 \(t = +\infty\) 时又浸渐地“除去”.这样,当 \(t \to -\infty\) 到引入相互作用之前,波函数 \(\Phi_{0}(t)\) 与海森伯波函数 \(\Phi\) 是一致的.在\eqref{eq:12.6}式中,令 \(t_{0} = -\infty\),可得
+\begin{equation*}\archiveformula{\Phi_{0} (t) = \hat{S} (t, - \infty) \Phi .}\tag{12.10}\label{eq:12.10}\end{equation*}
+
+因此,建立了两个绘景波函数之间的关系,我们也就确定了算符的变换规律,其中包括 \(\psi\) 算符的变换规律:
+\begin{equation*}\archiveformula{\hat{\Psi} = \hat{S}^{- 1} (t, - \infty) \hat{\Psi}_{0} \hat{S} (t, - \infty).}\tag{12.11}\label{eq:12.11}\end{equation*}
+
+由于 \(\hat{S}\) 的么正性，所以算符 \(\hat{\Psi}^{+}\) 也按同样规律变换.
+
+现在我们把格林函数用相互作用绘景的 \(\psi\) 算符表达出来\footnote{这个推导重复了第四卷 §103 中的讨论.}. 令 \(t_1 > t_2\), 于是
+\begin{equation*}\archiveformula{\begin{array}{r l} & {G_{\alpha \beta} (X_{1}, X_{2}) = - \mathrm{i} \big \langle \hat{\Psi}_{\alpha} (t_{1}) \hat{\Psi}_{\beta}^{+} (t_{2}) \big \rangle =} \\ & {= - \mathrm{i} \big \langle \hat{S}^{- 1} (t_{1}, - \infty) \hat{\Psi}_{0 \alpha} (t_{1}) \hat{S} (t_{1} - \infty) \hat{S}^{- 1} (t_{2}, - \infty) \times} \\ & {\quad \times \hat{\Psi}_{0 \beta}^{+} (t_{2}) \hat{S} (t_{2}, - \infty) \big \rangle .} \end{array}}\end{equation*}
+
+根据\eqref{eq:12.9}式,我们有
+\begin{equation*}\archiveformula{\begin{array}{r l} & {\hat{S} (t_{1}, - \infty) \hat{S}^{- 1} (t_{2}, - \infty) = \hat{S} (t_{1}, t_{2}) \hat{S} (t_{2}, - \infty) \hat{S}^{- 1} (t_{2}, - \infty) =} \\ & {\qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad = \hat{S} (t_{1}, t_{2}),} \\ & {\hat{S}^{- 1} (t_{1}, - \infty) = \hat{S}^{- 1} (t_{1}, - \infty) \hat{S}^{- 1} (\infty , t_{1}) \hat{S} (\infty , t_{1}) =} \\ & {\qquad \qquad \qquad \qquad \qquad \qquad = \hat{S}^{- 1} (\infty , - \infty) \hat{S} (\infty , t_{1}).} \end{array}}\end{equation*}
+
+% Source PDF p. 53
+将它们代入前一个表达式,则得
+\begin{equation*}\archiveformula{G_{\alpha \beta} (X_{1}, X_{2}) = - \mathrm{i} \left\langle \hat{S}^{- 1} (\infty , - \infty) \hat{S} (\infty , t_{1}) \hat{\Psi}_{0 \alpha} (t_{1}) \hat{S} (t_{1}, t_{2}) \hat{\Psi}_{0 \beta}^{+} (t_{2}) \hat{S} (t_{2}, - \infty) \right\rangle .}\end{equation*}
+
+把算符 \(\hat{S}\) 理解为\eqref{eq:12.7}式的乘积时, 我们看到, 平均值表达式中从第二个因子起的所有因子都是按由 \(t = -\infty\) 到 \(t = \infty\) 的编时顺序从右向左排列的. 因此可以写成
+\begin{equation*}\archiveformula{G_{\alpha \beta} (X_{1}, X_{2}) = - \mathrm{i} \left\langle \hat{S}^{- 1} T [ \hat{\Psi}_{0 \alpha} (t_{1}) \hat{\Psi}_{0 \beta}^{+} (t_{2}) \hat{S} ] \right\rangle .}\tag{12.12}\label{eq:12.12}\end{equation*}
+式中的记号
+\begin{equation*}\archiveformula{\hat{S} = \hat{S} (\infty , - \infty) = T \exp \left\{- i \int_{- \infty}^{\infty} \hat{V}_{0} (t) d t \right\}.}\tag{12.13}\label{eq:12.13}\end{equation*}
+
+当 \(t_1 < t_2\) 时，计算方法与上述算法的区别只在于记号的不同，(12.12—12.13)式的最后结果，对任意的 \(t_1, t_2\) 都是正确的.
+
+以上所作的变换与系统在什么状态上进行平均是无关的。但是，如果对基态进行平均[如\eqref{eq:12.12}]，变换还可以继续推广。对此我们指出，浸渐引入或浸渐除去相互作用，如同任何浸渐微扰一样都不能引起量子系统发生能量改变的跃迁（见第三卷§41）。因此，处于非简并态（基态也是这样的态）的系统，仍旧留在原来状态。换言之，算符 \(\hat{S}\) 作用在波函数 \(\Phi = \Phi_0(-\infty)\) 上，归结为对 \(\Phi\) 乘以（对状态无关紧要的）一个相因子——算符 \(\hat{S}\) 在基态的平均值： \(\hat{S}\Phi = \langle \hat{S} \rangle \Phi\) 恰好 \(\Phi^* \hat{S}^{-1} = \langle S \rangle \Phi^*\) 也是如此。这样，我们最终得到了通过相互作用绘景的算符所表达的如下格林函数公式①：
+\begin{equation*}\archiveformula{\mathrm{i} G_{\alpha \beta} (X_{1}, X_{2}) = \frac{1}{\langle \hat{S} \rangle} \left\langle T [ \hat{\Psi}_{0 \alpha} (X_{1}) \hat{\Psi}_{0 \beta}^{+} (X_{2}) \hat{S} ] \right\rangle .}\tag{12.14}\label{eq:12.14}\end{equation*}
+
+按这个绘景的意义，\eqref{eq:12.14}式是对自由粒子系统的基态进行平均的。事实上，算符 \(\hat{\Psi}_0\) 的性质与无相互作用时海森伯算符 \(\hat{\Psi}\) 的性质相同。而海森伯波函数 \(\Phi\) 与时间无关，因此它与 \(t = -\infty\) （这时不存在相互作用）时的自身值相合。所以，例如
+\begin{equation*}\archiveformula{\left\langle T \hat{\Psi}_{0 \alpha} (X_{1}) \hat{\Psi}_{0 \beta}^{+} (X_{2}) \right\rangle = \mathrm{i} G_{\alpha \beta}^{(0)} (X_{1}, X_{2})}\tag{12.15}\label{eq:12.15}\end{equation*}
+
+就是无相互作用粒子系统的格林函数.

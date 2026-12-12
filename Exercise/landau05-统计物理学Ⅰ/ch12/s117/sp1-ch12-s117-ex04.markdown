@@ -1,0 +1,103 @@
+## 题面
+
+> [中文第 5 卷 · §117 · 第 4 题 · 原书 PDF 第 331 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch12-ex-s117-problems.tex) / [英文第 5 卷 · §117 · 第 4 题 · 原书 PDF 第 377 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch12-ex-s117-problems.tex)
+
+求三维均匀理想玻色气体在 $T<T_0$ 时的密度关联函数，其中 $T_0$ 为玻色–爱因斯坦凝聚温度，取 $k_{\mathrm B}=1$。凝聚态的动量为零，热激发粒子服从化学势为零的玻色分布。将动量求和化为积分以前，先分离零动量项。大距离下可利用低动量分布在 $\mu=0$ 时的傅里叶变换。
+
+## 解答
+
+### 解题思路
+
+凝聚态的占据数与体积同阶，化为连续动量积分时必须单独保留。把密度关联分成凝聚粒子与热粒子的交叉项以及纯热粒子项，就能看出长程的 $1/r$ 尾部来自哪里。
+
+### 分离零动量态与热激发态
+
+设 $N_0$ 为凝聚粒子总数，$n_0=N_0/V$ 为**总凝聚粒子数密度**，$\bar n=N/V$ 为总粒子数密度，$g$ 为内态简并度。若凝聚粒子均分在 $g$ 个零动量态中，每态的占据数为 $N_0/g$，每个内态对单粒子密度矩阵的凝聚贡献为 $n_0/g$。给定材料将每态的占据数与关联公式中的 $n_0$ 混写，公式中与 $\bar n$ 相减的 $n_0$ 必须是总凝聚密度。
+
+以下取均匀热力学极限下总粒子数固定的气体，考察去掉自关联的函数 $\nu(r)$。对每个内态，非零动量粒子的单粒子密度矩阵为
+
+$$
+I(r)=\int e^{i\mathbf p\cdot\mathbf r/\hbar}
+\frac{1}{e^{p^2/(2mT)}-1}
+\frac{\mathrm d^3p}{(2\pi\hbar)^3}.
+$$
+
+密度关联的非零波矢部分来自把粒子从一个动量态转移到另一个动量态的项。两个动量均非零时，热粒子的交换贡献为 $g|I(r)|^2$。只含一个零动量指标时，每个内态有两种放置零动量指标的方式，交叉项相加为 $2n_0 I(r)$，其中已利用各向同性使 $I(r)$ 为实数。两个动量均为零的项只涉及空间均匀的密度，固定总粒子数时均匀密度分量没有涨落。因此
+
+$$
+\boxed{\nu(r)=\frac{2n_0}{\bar n}I(r)+\frac g{\bar n}I(r)^2.}
+$$
+
+### 大距离与小距离极限
+
+当 $r\gg\hbar/\sqrt{mT}$ 时，长程项由低动量分布 $1/(e^{p^2/(2mT)}-1)\simeq 2mT/p^2$ 给出。利用 $\int e^{i\mathbf k\cdot\mathbf r} k^{-2}\,\mathrm d^3k/(2\pi)^3=1/(4\pi r)$，有
+
+$$
+I(r)\simeq\frac{mT}{2\pi\hbar^2r}.
+$$
+
+代入得到
+
+$$
+\boxed{
+\nu(r)\simeq
+\frac{mT n_0}{\pi\bar n\,\hbar^2r}
++\frac{g m^2T^2}{4\pi^2\bar n\,\hbar^4r^2}.
+}
+$$
+
+第二项分母中的 $\pi^2$ 来自 $I(r)^2$。对任意固定的 $0<T<T_0$，只要距离足够大，含 $n_0$ 的 $1/r$ 项就占主导。越接近 $T_0$，$n_0$ 越小，要看到该项占主导就需要越大的距离。具体地，两项相等时 $r=g mT/(4\pi\hbar^2n_0)$，前提是该距离已落在大距离近似的范围。
+
+当 $r\ll\hbar/\sqrt{mT}$ 时，可在热粒子主要占据的动量范围内将傅里叶因子近似为一。于是 $I(r)\simeq I(0)=(\bar n-n_0)/g$。代回得
+
+$$
+\boxed{
+\nu(r)\simeq\nu(0)
+=\frac{2n_0(\bar n-n_0)+(\bar n-n_0)^2}{g\bar n}
+=\frac{\bar n^2-n_0^2}{g\bar n}.
+}
+$$
+
+这里的 $\nu(0)$ 是平滑关联在原点的极限，密度自关联的 $\delta^{(3)}(\mathbf r)$ 项另计。
+
+### 关联积分与粒子数涨落
+
+对 $0<T<T_0$，$1/r$ 尾部在三维空间中的积分随积分半径 $R$ 按 $R^2$ 增长，因为体积元为 $4\pi r^2\,\mathrm dr$。因此 $\int\nu(r)\,\mathrm d^3r$ 在无限均匀系统中发散，相应的粒子数涨落与体积之比在大子体积极限中没有有限值。若先取有限的封闭系统，再考察整个系统的粒子数，其方差由固定总粒子数的条件给出，等于零。两种结果对应不同的观测范围与极限次序。若采用允许凝聚总粒子数发生宏观涨落的系综，空间均匀的涨落贡献也须另行计入。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. For $T \prec T_0$ , a finite fraction of the number of particles ( $N_{s=0}$ ) is in states with $\mathbf{p} = 0$ (the condensate). Returning to the expression (117.4), we must first (before changing from summation to integration) separate the terms with $\mathbf{p}$ or $\mathbf{p}' = 0$ , noting that the number of particles in each quantum state with $\mathbf{p} = 0$ is $n_{\mathbf{p}=0} = N_{s=0}/g$ . The sum is then transformed as in the text, and instead of (117.7) we find
+
+$$
+\nu (r) = \frac {2 n _ {0}}{\bar {n}} I + \frac {g}{\bar {n}} I ^ {2}, \quad I = \int e ^ {i p \cdot r / \hbar} \overline {{n _ {p}}} \frac {\mathrm{d} ^ {3} p}{(2 \pi \hbar) ^ {3}},
+$$
+
+where $n_{0}=N_{s=0}/g;\overline{n}$ is given by the Bose distribution formula with $\mu=0$ :
+
+$$
+\overline {{{n}}} = [ e ^ {s / T} - 1 ] ^ {- 1}.
+$$
+
+At distances $r \gg \hbar / \sqrt(mT)$ , the integral $I = mT / 2\pi \hbar^2 r$ (from Problem 3 with $\mu = 0$ ), so that
+
+$$
+\nu (r) = \frac {m T n _ {0}}{\pi \bar {n} \hbar^ {2} r} + \frac {g m ^ {2} T ^ {2}}{4 \pi^ {2} \bar {n} \hbar^ {4} r ^ {2}};
+$$
+
+the second term may be neglected if $T$ is not too close to $T_0$ (and so $n_0$ is not too small). In the opposite case, at distances $r \ll \hbar / \sqrt(mT)$ , the integral
+
+$$
+I \cong \int \overline {{{n _ {p}}}} \frac {\mathrm{d} ^ {3} p}{(2 \pi \hbar) ^ {3}} = \frac {\bar {n} - n _ {0}}{g},
+$$
+
+so that
+
+$$
+v (r) \cong v (0) = (\bar {n} ^ {2} - n _ {0} ^ {2}) / g \bar {n}.
+$$
+
+Note that the integral $\int v \, \mathrm{d}V$ for a Bose gas diverges if $T < T_0$ , and the calculation from (116.5) would therefore lead to an infinite value of the fluctuation of the number of particles, in accordance with the comment in § 113.
+
+---

@@ -1,0 +1,74 @@
+\setcounter{section}{41}\section{对数型速度剖面}\label{sec:42}
+
+% Source PDF p. 205
+考虑沿无穷大平板的平面湍流 (我们所说的平面湍流当然是指对时间平均的流动)\footnote{在 \hyperref[sec:42]{\S~42}—\hyperref[sec:44]{\S~44} 中叙述的结果属于 T. von 卡门 (1930) 和 L. 普朗特 (1932).}. 取流动方向为 x 轴方向, 平板所在平面为 xz 平面, 于是 y 是到平板表面的距离. 平均速度沿 y 轴和 z 轴的分量都为零: \(v_{x} = u, v_{y} = v_{z} = 0\). 不存在压强梯度, 所有的量只依赖于 y.
+
+我们用字母 \(\sigma\) 表示作用于单位面积平板表面的摩擦力 (它显然指向 x 轴方向). 量 \(\sigma\) 其实就是由流体传递给平板表面的动量流, 同时也是指向 y 轴负方向的恒定动量流 (更准确地说是该动量流的 x 分量), 并给出由距离表面较远的流体层连续传递给较近流体层的动量值\footnote{原文如此. 参阅公式 \eqref{eq:15.14}. ——译者}.
+
+该动量流的存在当然是因为平均速度 \(u\) 沿 \(y\) 方向有梯度. 假如流体处处都以同样的速度运动, 在流体中就不会有这样的动量流. 也可以用相反的方式提出问题: 给定某个确定的 \(\sigma\) 值, 需要求出: 密度为 \(\rho\) 的流体应当如何运动才能使动量流为 \(\sigma\)? 意思是, 需要获得非常大雷诺数下的渐近规律, 但仍然假设流体的黏度 \(\nu\) 不直接出现在这些规律中 (不过, 黏度 \(\nu\) 在小距离 \(y\) 上就变得重要起来, 见下文).
+
+因此, 在到平板的任何距离上, 速度梯度 \(\mathrm{du} / \mathrm{dy}\) 的值应当不仅取决于常参量 \(\rho, \sigma\), 当然还取决于距离 \(y\) 本身. 从 \(\rho, \sigma\) 和 \(y\) 能够组成的具有所需量纲的唯一组合是 \((\sigma / \rho)^{1/2} / y\). 所以应当有
+\begin{equation*}\archiveformula{\frac{\mathrm{d} u}{\mathrm{d} y} = \frac{v_{*}}{\varkappa y},}\tag{42.1}\label{eq:42.1}\end{equation*}
+这里为进一步讨论方便而引入了量 \(v_{*}\) (具有速度量纲), 其定义为
+\begin{equation*}\archiveformula{\sigma = \rho v_{*}^{2},}\tag{42.2}\label{eq:42.2}\end{equation*}
+而 \(\varkappa\) 是一个常数 (卡门常数). \(\varkappa\) 的值无法用理论方法计算, 必须通过实验来确定. 它等于\footnote{该常数值 (以及公式 \eqref{eq:42.8} 中的另一个常数值, 见下) 得自管道和矩形截面槽道壁面附近以及平板边界层中的速度分布的测量结果.}
+\begin{equation*}\archiveformula{\varkappa = 0. 4.}\tag{42.3}\label{eq:42.3}\end{equation*}
+
+求关系式 \eqref{eq:42.1} 的积分, 我们得到
+\begin{equation*}\archiveformula{u = \frac{v_{*}}{\varkappa} (\ln y + c),}\tag{42.4}\label{eq:42.4}\end{equation*}
+% Source PDF p. 206
+其中 \(c\) 是积分常数. 我们不能应用平板表面上通常的边界条件去确定这个常数: 在 \(y = 0\) 处, \eqref{eq:42.4} 中的第一项变为无穷大. 原因在于, 这里写出的表达式其实并不适用于非常接近表面的地方, 因为当 \(y\) 非常小时, 黏性的影响变得极为重要, 从而不能忽略黏性. 无穷远条件也不存在: 在 \(y = \infty\) 处, 表达式 \eqref{eq:42.4} 也变为无穷大. 这是因为, 在我们所提出的理想化条件下, 平板表面是无穷大的, 其影响从而也延伸到无穷远处.
+
+在确定常数 \(c\) 之前, 我们预先指出所研究流动的下述重要特性: 与通常情形不同, 它没有能够用来确定湍流尺度的任何特征长度. 所以, 湍流的基本尺度取决于距离 \(y\) 本身: 在距离平板为 \(y\) 处的湍流基本尺度具有量级 \(y\). 至于湍流的速度涨落, 其量级为 \(v_{*}\). 这也可以直接得自量纲方法, 因为 \(v_{*}\) 是唯一能够从现有的量 \(\sigma, \rho, y\) 组成的具有速度量纲的量. 我们强调, 当平均速度随 \(y\) 一起减小的时候, 速度涨落的量级却在所有距离上都是相同的. 这个结果与速度涨落的量级取决于平均速度变化 \(\Delta u\) 这个一般法则是一致的 (\hyperref[sec:33]{\S~33}). 在所研究的情况下, 不存在可以用来确定平均速度变化的特征长度 \(l\), 现在应当把 \(\Delta u\) 合理地规定为 \(u\) 在距离 \(y\) 处发生相当于其本身量级的变化时的相应变化值. 但是, 当 \(y\) 发生这样的变化时, 速度 \(u\) 的变化值根据 \eqref{eq:42.4} 正好具有量级 \(v_{*}\).
+
+在距离平板足够近的地方, 流体的黏性开始起作用. 我们用 \(y_0\) 表示相应距离的量级. 可以按照以下方法确定 \(y_0\). 在这些距离上, 湍流尺度的量级为 \(y_0\), 速度的量级为 \(v_*\). 所以, \(y_0\) 量级距离上的流动由雷诺数 \(Re \sim y_0 v_*/\nu\) 表征. 当 \(Re \sim 1\) 时, 黏性开始起作用. 由此求出
+\begin{equation*}\archiveformula{y_{0} \sim \frac{\nu}{v_{*}},}\tag{42.5}\label{eq:42.5}\end{equation*}
+
+这就确定了我们所关心的距离.
+
+在 \(y \ll y_0\) 的距离上, 流动取决于通常的黏性摩擦. 这里的速度分布可以直接得自通常的黏性摩擦力公式
+\begin{equation*}\archiveformula{\sigma = \rho \nu \frac{\mathrm{d} u}{\mathrm{d} y},}\end{equation*}
+所以
+\begin{equation*}\archiveformula{u = \frac{\sigma}{\rho \nu} y = \frac{v_{*}^{2}}{\nu} y.}\tag{42.6}\label{eq:42.6}\end{equation*}
+
+因此, 在紧贴平板的流体薄层中, 平均速度按照线性规律变化. 速度在整个这一层流体中都很小, 它从平板表面上的零值变化到 \(y \sim y_0\) 处量级为 \(v_*\) 的值. 这一层流体称为黏性底层. 在黏性底层和流动的其他部分之间当然没有任何明显的边界, 在这个意义上, 黏性底层是一个定性的概念. 我们强调, 黏性底
+
+% Source PDF p. 207
+层中的流动也是湍流 ①.
+
+此后我们将不再关注黏性底层中的流动, 仅在选取 \eqref{eq:42.4} 中的积分常数时才考虑黏性底层的存在: 应使 \(y \sim y_0\) 距离上的速度 \(u \sim v_*\). 为此应取 \(c = -\ln y_0\), 于是
+\begin{equation*}\archiveformula{u = \frac{v^{*}}{\varkappa} \ln \frac{y v_{*}}{\nu}.}\tag{42.7}\label{eq:42.7}\end{equation*}
+
+这个公式确定了湍流沿平板流动的速度分布 (对于有限的 \(y\) ). 这种分布称为对数型速度剖面\footnote{对数型速度剖面的上述简单推导是由 Л. Д. 朗道 (1944) 给出的.}.
+
+在公式 \eqref{eq:42.7} 中, 对数的自变量其实还应当包含某个因子. 在上面的写法中, 这个公式仅仅具有人们所说的对数精度. 这意味着, 可以假设对数的自变量足够大, 使得对数本身也很大. 在 \eqref{eq:42.7} 的对数的自变量中引入一个因子等价于在上述表达式中加上形如 \(\mathrm{const} \cdot v_{*}\) 的一项, 其中 const 是量级为 1 的数; 在对数近似下可以忽略这一项, 因为对数项相对很大. 但是, 在这个公式以及下面的公式中, 对数的自变量其实不是非常大, 所以对数近似的精度不高. 如果在对数的自变量中引入一个经验因子, 或者等价地让对数项加上一个经验常数, 就可以提高这些公式的精度. 例如, 一个更精确的速度剖面公式具有以下形式:
+\begin{equation*}\archiveformula{u = v_{*} \left(2. 5 \ln \frac{y v_{*}}{\nu} + 5. 1\right) = 2. 5 v_{*} \ln \frac{y v_{*}}{0 . 13 \nu}.}\tag{42.8}\label{eq:42.8}\end{equation*}
+
+我们指出, \eqref{eq:42.6} 和 \eqref{eq:42.8} 这两个公式的形式为
+\begin{equation*}\archiveformula{u = v_{*} f (\xi), \quad \xi = \frac{y v_{*}}{\nu},}\tag{42.9}\label{eq:42.9}\end{equation*}
+其中 \(f(\xi)\) 是一个普适函数. 这直接得自以下事实: 函数 \(\xi\) 是唯一能够从现有的参量 \(\rho, \sigma, \nu\) 和变量 \(y\) 组成的无量纲组合. 因此, 这种依赖关系在到平板的所有距离上都应当成立, 在公式 \eqref{eq:42.6} 和 \eqref{eq:42.8} 的适用区域之间的过渡区中也成立. \hyperref[fig:31]{图 31} 给出函数 \(f(\xi)\) 在半对数 (以 10 为底) 尺度下的图像. 实线 1 和 2 分别对应公式 \eqref{eq:42.6} 和 \eqref{eq:42.8}, 虚线是过渡区 (大约从 \(\xi \approx 5\) 到 \(\xi \approx 30\) ) 中的经验关系.
+
+容易确定所研究的湍流中的能量耗散率. 量 \(\sigma\) 是动量流密度张量的分量 \(\Pi_{xy}\) 的平均值. 在黏性底层之外可以忽略黏性项, 所以 \(\Pi_{xy} = \rho v_x v_y\). 引入速度涨落 \(v'\) ，并且注意到平均速度指向 x 轴方向，我们有 \(v_{x} = u + v_{x}'\) ， \(v_{y} = v_{y}'\) 。于是①
+
+\archivenote{① 在这个意义上, 有时仍在使用的“层流底层”的名称是不妥当的. 它与层流的相似之处仅仅在于, 上述平均速度分布规律与同等条件下的层流真实速度分布规律相同. 黏性底层中的运动涨落表现出与众不同的特性, 至今还未获得恰当的理论解释.}
+
+% Source PDF p. 208
+\phantomsection\label{fig:31}\archiveimage{0.559}{p0208-0815.jpg}\archivecaption{\hyperref[fig:31]{图31}}
+
+\begin{equation*}\archiveformula{\sigma = \rho \langle v_{x} v_{y} \rangle = \rho \langle v_{x}^{\prime} v_{y}^{\prime} \rangle + \rho u \langle v_{y}^{\prime} \rangle = \rho \langle v_{x}^{\prime} v_{y}^{\prime} \rangle .}\tag{42.10}\label{eq:42.10}\end{equation*}
+
+其次, \(y\) 方向上的能流密度等于 \((p + \rho v^2 / 2)v_y\) (这里也忽略了黏性项). 我们写出 \(v^2 = (u + v_x')^2 + v_{y'}^2 + v_{z'}^2\) 并对整个表达式取平均, 就得到
+\begin{equation*}\archiveformula{\langle p^{\prime} v_{y}^{\prime} \rangle + \frac{\rho}{2} \langle v_{x}^{\prime 2} v_{y}^{\prime} + v_{y}^{\prime 3} + v_{z}^{\prime 2} v_{y}^{\prime} \rangle + \rho u \langle v_{x}^{\prime} v_{y}^{\prime} \rangle .}\end{equation*}
+这里只要保留最后一项即可. 其实, 速度涨落的量级是 \(v_{*}\), 所以 (在对数精度下) 远小于 \(u\). 至于压强, 其湍流涨落 \(p' \sim \rho v_{x}^{2}\), 所以在同等精度下也可以忽略上述表达式中的第一项. 因此, 对于平均能流密度, 我们求出:
+\begin{equation*}\archiveformula{\langle q \rangle = \rho u \langle v_{x}^{\prime} v_{y}^{\prime} \rangle = u \sigma .}\tag{42.11}\label{eq:42.11}\end{equation*}
+
+当趋近平板表面时, 该能流减小, 这恰好与能量耗散有关. 导数 \(\mathrm{d}\langle q\rangle/\mathrm{d}y\) 给出单位体积流体中的能量耗散率, 再除以 \(\rho\) 就得到单位质量流体中的能量耗散率:
+\begin{equation*}\archiveformula{\varepsilon = \frac{v_{*}^{3}}{\varkappa y} = \frac{1}{\varkappa y} \left(\frac{\sigma}{\rho}\right)^{3 / 2}.}\tag{42.12}\label{eq:42.12}\end{equation*}
+
+\archivenote{① 湍流涨落所输运的动量流密度张量称为雷诺应力张量，这个概念是由雷诺引入的 (O. 雷诺, 1895).}
+
+% Source PDF p. 209
+到目前为止, 我们一直假设平板表面是足够光滑的. 对于粗糙表面, 可以略微改变上述公式. 可以选取粗糙表面上诸多小突起的高度量级来度量粗糙度, 我们把它记为 \(d\). 量 \(d\) 和层流底层厚度 \(y_0\) 的相对大小才是重要的. 如果厚度 \(y_0\) 远大于 \(d\), 则粗糙度根本无关紧要. 对于足够光滑的平板都这样认为. 如果 \(y_0\) 和 \(d\) 具有同样的量级, 则无法写出任何一般公式.
+
+在粗糙度很大的相反极限情况下 \((d \gg y_0)\), 我们又可以建立某些一般关系式. 这时显然谈不上黏性底层. 绕粗糙面上诸多小突起的流动是湍流, 表征这种流动的量是 \(\rho, \sigma, d\), 而黏度 \(\nu\) 就像通常那样不应直接出现在这里. 这种流动的速度具有 \(v_*\) 的量级, 这是现有的唯一具有速度量纲的量. 因此我们看到, 在绕粗糙表面的流动中, 速度在 \(y \sim d\) 的距离上就已经变得很小 ( \(\sim v_*\) ), 而不是像绕光滑表面的流动那样在 \(y \sim y_0\) 的距离才变得很小. 由此显然可知, 在 \eqref{eq:42.7} 中把 \(\nu / v_*\) 改为 \(d\), 就可以得到现在的速度分布公式
+\begin{equation*}\archiveformula{u = \frac{v_{*}}{\varkappa} \ln \frac{y}{d}.}\tag{42.13}\label{eq:42.13}\end{equation*}

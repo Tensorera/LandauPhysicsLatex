@@ -1,0 +1,96 @@
+## 题面
+
+> [中文第 9 卷 · §23 · 第 1 题 · 原书 PDF 第 96 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch03-ex-s23-problems.tex) / [英文第 9 卷 · §23 · 第 1 题 · 原书 PDF 第 103 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch03-ex-s23-problems.tex)
+
+求液氦在绝对零度附近表面张力系数 $\alpha$ 随温度变化的渐近规律（K. R. Atkins，1953）。
+
+## 解答
+
+### 解题思路
+
+表面张力等于单位面积的表面自由能。低温下，液态 $^4\mathrm{He}$ 自由表面的软模是毛细波，把它们看作二维玻色振子，再用毛细波色散律把波矢积分换成频率积分，即可得到温度幂次和系数。
+
+### 确定毛细波色散律
+
+取平坦而足够深的液面，采用忽略重力和上方气体惯性的毛细波近似。设 $\rho$ 为液体质量密度，$\eta$ 为液面高度扰动。波数为 $k$ 的振动在液面下约 $1/k$ 的深度内带动流体。具体地，取液体位于 $z<0$，不可压缩势流的速度势振幅为 $\phi(z)=\phi_0 e^{kz}$。液面随流体运动给出 $\partial_t\eta=k\phi_0$，而毛细压强和线性化的流体方程给出
+
+$$
+\delta p=\alpha k^2\eta=-\rho\,\partial_t\phi_0.
+$$
+
+消去 $\phi_0$，得到 $\partial_t^2\eta=-(\alpha k^3/\rho)\eta$，即
+
+$$
+\omega^2(k)=\frac{\alpha}{\rho}k^3.
+$$
+
+求最低阶温度修正时，可将色散律中的 $\alpha$ 取为零温值 $\alpha_0=\alpha(0)$，并使用零温密度。
+
+### 计算表面自由能的低温修正
+
+采用 $k_{\mathrm B}=1$ 的单位，因而 $T$ 具有能量量纲。一个频率为 $\omega$ 的振子贡献的热自由能是 $T\ln(1-e^{-\hbar\omega/T})$，零点贡献已计入 $\alpha_0$。每单位表面积的波矢态数为 $\mathrm d^2k/(2\pi)^2$，所以毛细波给出
+
+$$
+\alpha(T)-\alpha_0
+=\frac{T}{2\pi}\int_0^\infty k\,\mathrm dk\,
+\ln\bigl(1-e^{-\hbar\omega(k)/T}\bigr).
+$$
+
+热激发主要来自 $\hbar\omega$ 与 $T$ 同量级或更小的长波。将低频色散延伸至积分上限 $\infty$ 时，高频部分被玻尔兹曼因子指数压低。以 $\mathrm d(k^2/2)=k\,\mathrm dk$ 分部积分，边界项在 $k\to0$ 时按 $k^2\ln k$ 消失，在大 $k$ 端也消失，于是
+
+$$
+\alpha(T)-\alpha_0
+=-\frac{\hbar}{4\pi}\int_0^\infty
+\frac{k^2\,\mathrm d\omega}{e^{\hbar\omega/T}-1}.
+$$
+
+代入 $k^2=(\rho/\alpha_0)^{2/3}\omega^{4/3}$，再令 $x=\hbar\omega/T$。将 $(e^x-1)^{-1}$ 展为 $\sum_{j=1}^\infty e^{-jx}$ 后逐项积分，有
+
+$$
+\int_0^\infty\frac{x^{4/3}}{e^x-1}\,\mathrm dx
+=\Gamma\!\left(\frac73\right)\sum_{j=1}^\infty j^{-7/3}
+=\Gamma\!\left(\frac73\right)\zeta\!\left(\frac73\right).
+$$
+
+因此
+
+$$
+\boxed{
+\alpha(T)=\alpha_0
+-\frac{\Gamma(7/3)\zeta(7/3)}{4\pi}
+\frac{\rho^{2/3}T^{7/3}}{\hbar^{4/3}\alpha_0^{2/3}}
++o(T^{7/3})
+}.
+$$
+
+无量纲系数约为 $0.13$。温度用开尔文表示时，式中的 $T^{7/3}$ 应写为 $(k_{\mathrm B}T)^{7/3}$。毛细波增加了表面熵，所以表面张力随温度升高而降低。
+
+这一渐近式适用于可把全部质量视为超流质量的低温液态 $^4\mathrm{He}$，并要求主要被热激发的波数落在深液毛细波区。如果保留重力，足够小的波数下色散会改变。英文附注讨论的是正常费米液体态的 $^3\mathrm{He}$，其中低温黏度增大，这里采用的无黏流体动力学毛细波模型不再适用。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The coefficient $\alpha$ is the free energy per unit area of the liquid surface; see Part 1, (154.6). It is calculated from Part 1, (64.1), in which the frequencies $\omega_{s}$ now relate to surface vibrations. In the two-dimensional case, the change from summation to integration (over the wave vectors of the vibrations) is effected by including a factor $d^{2}k/(2\pi)^{2}$ or $2\pi k dk/(2\pi)^{2}$ . Integration by parts gives
+
+$$
+\begin{array}{l} \alpha = \alpha_ {0} + T \int \log (1 - e ^ {- \hbar \omega / T}) k d k / 2 \pi \\ = \alpha_ {0} - \frac {\hbar}{4 \pi} \int \frac {k ^ {2} d \omega}{e ^ {\hbar \omega / T} - 1}, \end{array}
+$$
+
+where $\alpha_{0}$ is the surface tension at T = 0. At sufficiently low temperatures, only vibrations with low frequencies (i.e. long wavelengths) are important. Such vibrations are hydrodynamic capillary waves, for which $\omega^{2} = \alpha k^{3}/\varrho \approx \alpha_{0} k^{3}/\varrho$ (where $\varrho$ is the density of the liquid). Hence
+
+$$
+\alpha = \alpha_ {0} - \frac {\hbar}{4 \pi} \left(\frac {\varrho}{\alpha_ {0}}\right) ^ {2 / 3} \int_ {0} ^ {\infty} \frac {\omega^ {4 / 3} d \omega}{e ^ {\hbar \omega / T} - 1};
+$$
+
+since the integral converges rapidly, the upper limit may be replaced by infinity. The calculation of the integral (see the note in Part 1, §58) gives
+
+$$
+\begin{array}{r l} \alpha & = \alpha_ {0} - \frac {T ^ {7 / 3} \varrho^ {2 / 3}}{4 \pi \hbar^ {4 / 3} \alpha_ {0} ^ {2 / 3}} \Gamma (7 / 3) \zeta (7 / 3) \\ & = \alpha_ {0} - 0. 1 3 T ^ {7 / 3} \varrho^ {2 / 3} / \hbar^ {4 / 3} \alpha_ {0} ^ {2 / 3}. \end{array}
+$$
+
+This applies to liquid He $^{4}$ at temperatures so low that the whole mass of the liquid may be regarded as superfluid. $^{\dagger}$
+
+$^{\dagger}$ In a Fermi liquid (liquid He $^{3}$ ) capillary waves of the type considered (like volume waves of ordinary sound) do not exist, since the viscosity increases without limit as $T \rightarrow 0$ .
+
+---

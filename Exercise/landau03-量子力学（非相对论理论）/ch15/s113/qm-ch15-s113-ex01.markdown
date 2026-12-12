@@ -1,0 +1,161 @@
+## 题面
+
+> [中文第 3 卷 · §113 · 第 1 题 · 原书 PDF 第 437 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch15-ex-s113-problems.tex) / [英文第 3 卷 · §113 · 第 1 题 · 原书 PDF 第 482 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch15-ex-s113-problems.tex)
+
+求自旋量子数 $S=\tfrac12$ 的原子谱项在帕邢–巴克效应中的分裂。
+
+## 解答
+
+### 解题思路
+
+外磁场和自旋–轨道相互作用分别在不同的基底中对角化，但都保持总磁量子数 $M=M_L+M_S$。按 $M$ 分块后，每块至多有两个态，因此可以直接求出能量，并从同一表达式取弱场和强场极限。
+
+### 固定总磁量子数的矩阵
+
+角动量算符以 $\hbar$ 为单位。取 $\mathbf H$ 沿 $z$ 轴，记 $b=\mu_{\mathrm B}H$，其中 $\mu_{\mathrm B}=e\hbar/(2mc)$ 为玻尔磁子。对给定的 $L$ 和 $S=\tfrac12$，假定磁场及自旋–轨道作用远小于与其他谱项的间隔，在该谱项内同时保留
+
+$$
+\hat V=A\hat{\mathbf L}\cdot\hat{\mathbf S}
++b(\hat L_z+2\hat S_z).
+$$
+
+若谱项内还有与 $X^2$ 成正比的项，其中 $X=\hat{\mathbf L}\cdot\hat{\mathbf S}$，则对 $S=\tfrac12$ 有 $X^2=L(L+1)/4-X/2$。因此它只会改变谱项的共同能量和常数 $A$。
+
+轴向投影守恒，因为
+
+$$
+\hat{\mathbf L}\cdot\hat{\mathbf S}
+=\hat L_z\hat S_z+
+\frac12(\hat L_+\hat S_-+\hat L_-\hat S_+).
+$$
+
+对于 $M=\pm(L+\tfrac12)$，各只有一个乘积态 $|\pm L,\pm\tfrac12\rangle$，两处符号同取。升降算符项在这些态上为零，所以相对于未分裂谱项的能移为
+
+$$
+\lambda=\frac{AL}{2}\pm b(L+1).
+$$
+
+对于 $|M|\leq L-\tfrac12$，取基底
+
+$$
+|1\rangle=|M-\tfrac12,\tfrac12\rangle,\qquad
+|2\rangle=|M+\tfrac12,-\tfrac12\rangle.
+$$
+
+对角的自旋–轨道矩阵元为 $AM_LM_S$。从 $|1\rangle$ 到 $|2\rangle$ 的跃迁由 $\hat L_+\hat S_-$ 给出，自旋降算符的矩阵元为 $1$，轨道升算符的矩阵元为 $\sqrt{(L+\tfrac12)^2-M^2}$。故
+
+$$
+V_M=
+\left(bM-\frac A4\right)\mathbb I+
+\frac12
+\begin{pmatrix}
+b+AM & A\sqrt{(L+\tfrac12)^2-M^2}\\
+A\sqrt{(L+\tfrac12)^2-M^2} & -b-AM
+\end{pmatrix}.
+$$
+
+### 能级及零场参考点
+
+令 $\delta=A(L+\tfrac12)$ 为 $J=L+\tfrac12$ 与 $J=L-\tfrac12$ 两个零场能量之差，允许它带符号。由 $\hat{\mathbf L}\cdot\hat{\mathbf S}=(\hat{\mathbf J}^2-\hat{\mathbf L}^2-\hat{\mathbf S}^2)/2$，两者相对于未分裂谱项的能移分别为 $AL/2$、$-A(L+1)/2$。当 $L>0$ 时，以较低的零场能级为零点，即减去 $-A/4-|\delta|/2$。
+
+对二阶矩阵求本征值，根号内的平方和化为 $(b+AM)^2+A^2[(L+\tfrac12)^2-M^2]=b^2+2bAM+\delta^2$。因此
+
+$$
+\boxed{
+E_M^\pm=\frac{|\delta|}{2}+bM
+\pm\frac12\sqrt{b^2+2bAM+\delta^2},
+\qquad |M|\leq L-\tfrac12
+}.
+$$
+
+两个端点的能量为
+
+$$
+\boxed{
+E_{M=\pm(L+\tfrac12)}
+=\frac{|\delta|+\delta}{2}\pm b(L+1)
+}.
+$$
+
+通常所写的 $\varepsilon=A(L+\tfrac12)$ 是把 $A>0$ 的情形作为约定，此时 $\delta=\varepsilon>0$，两个端点在零场都属于上支。若 $L=0$，零场只有 $J=\tfrac12$ 一个能级，自旋–轨道作用为零，以该能级为零点直接得到 $E=\pm b$。
+
+### 弱场与帕邢–巴克极限
+
+以 $A>0$ 为例，在 $b/\varepsilon\ll1$ 时展开根号到 $b$ 的一阶，得到
+
+$$
+E_M^+\simeq\varepsilon+bM\frac{2(L+1)}{2L+1},
+\qquad
+E_M^-\simeq bM\frac{2L}{2L+1}.
+$$
+
+两支分别对应 $J=L+\tfrac12$ 和 $J=L-\tfrac12$ 的线性塞曼分裂。线性展开要求 $b/\varepsilon\ll1$，材料中的小于一不足以保证高阶项可忽略。
+
+在 $b\gg|\delta|$ 时，根号展开为 $b+AM+O(\delta^2/b)$，因此一般有
+
+$$
+\boxed{
+E_M^\pm\simeq b\left(M\pm\frac12\right)
++\frac{|\delta|}{2}\pm\frac{AM}{2}
+}.
+$$
+
+这里两支分别趋于 $M_S=\pm\tfrac12$ 的乘积态。第一项就是 $b(M_L+2M_S)$，剩余常数和 $M$ 相关项来自对角自旋–轨道能 $AM_LM_S$ 与零场参考点。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The magnetic field and the spin-orbit interaction have to be taken into account simultaneously by perturbation theory, i.e. the perturbation operator is†
+
+$$
+\hat {V} = A \hat {\mathbf {L}} \cdot \hat {\mathbf {S}} + \mu_ {B} (\hat {L} _ {z} + 2 \hat {S} _ {z}) H.
+$$
+
+As the initial wave functions for the zero-order approximation, we take functions corresponding to states with definite values of $L$ , $S = \frac{1}{2}$ , $M_L$ , $M_S$ ( $L$ given; $M_L = -L, \ldots, L$ ; $M_S = \pm \frac{1}{2}$ ). In the perturbed states, only the sum $M \equiv M_J = M_L + M_S$ is conserved ( $\hat{V}$ commutes with $\hat{J}_s$ ), so that we can ascribe definite values of $M$ to the components of the split term.
+
+The values $M = \pm (L + \frac{1}{2})$ can occur in only one way each: with $|M_M M_S| = |L_\frac{1}{2} \rangle$ and $|L - L_{\frac{1}{2}} \rangle$ . Hence the corrections to the energy of the states with these $M$ are simply equal to the diagonal matrix elements $\langle M_M M_S | P|M_M M_S$ ; with the indicated values of $|M_M M_S \rangle$ . The remaining values of $M$ can occur in two ways each: $|M - L_{\frac{1}{2}} \rangle$ and $|M + L_{\frac{1}{2}} - L_{\frac{1}{2}} \rangle$ . Here two different values of the energy correspond to each $M$ ; they are determined from the secular equation formed from the matrix elements for transitions between these two states. The matrix elements of L. S are calculated by directly multiplying the matrices $\langle M_L | L|M_L^2 \rangle$ and $\langle M_S | S|M_S^2 \rangle$ , and are
+
+$$
+\langle M _ {L} M _ {S} | \mathbf {L}, \mathbf {S} M _ {L} M _ {S} \rangle = M _ {L} M _ {S},
+$$
+
+$$
+\begin{array}{r l r} {\langle M + \frac {1}{2}, - \frac {1}{2} | \mathbf {L}. \mathbf {S} | M - \frac {1}{2}, \frac {1}{2} \rangle = \langle M - \frac {1}{2}, \frac {1}{2} | \mathbf {L}. \mathbf {S} | M + \frac {1}{2}, - \frac {1}{2} \rangle} & & \\ & & {= \frac {1}{2} \sqrt [ 4 ]{\langle L + M + \frac {1}{2} \rangle \langle L - M + \frac {1}{2} \rangle} ].} \end{array}
+$$
+
+In the absence of a magnetic field, the term is a doublet, the distance between the components being $\epsilon = A(L + \frac{1}{2})$ ; see (72.6). We take the lower of these levels as the origin of energy. Then the final formulae for the levels in the magnetic field are
+
+$$
+E = \epsilon \pm \mu_ {B} H (L + 1) \text {   for   } M = \pm (L + \frac {1}{2}),
+$$
+
+$$
+E ^ {\pm} = \frac {1}{2} \epsilon + \mu_ {B} H M \pm \sqrt [ 3 ]{[ 4 (\epsilon^ {2} + \mu_ {B} ^ {2} H ^ {2}) + \mu_ {B} H M \epsilon (2 L + 1) ]},
+$$
+
+$$
+M = L - \frac {1}{2}, \dots , - L + \frac {1}{2}.
+$$
+
+For $\mu_B H / \epsilon \ll 1$ we have
+
+$$
+E ^ {+} = \epsilon + \mu_ {B} H M 2 (L + 1) / (2 L + 1), E ^ {-} = \mu_ {B} H M. 2 L ^ {\prime} (2 L + 1).
+$$
+
+in accordance with formulae (113.6), (113.7) (in which we must put $S = \frac{1}{2}$ , $J = L \pm \frac{1}{2}$ ). For $\mu_B H / \epsilon \gg 1$ we have
+
+$$
+E ^ {\pm} = \mu_ {B} H (. M \pm \frac {1}{2}) + \frac {1}{2} \epsilon \pm \frac {M \epsilon}{2 L + 1},
+$$
+
+in accordance with (113.14).
+
+Original footnotes
+
+† We do not include in $\hat{V}$ the term proportional to $(\hat{\mathbf{L}}\cdot \hat{\mathbf{S}})^2$ (the spin-spin interaction). It must be borne in mind, however, that, for a spin $S = \frac{1}{2}$ , the expression $(\hat{\mathbf{L}}\cdot \hat{\mathbf{S}})^2$ reduces by virtue of the properties of the Pauli matrices (see §55) to $\hat{\mathbf{L}}\cdot \hat{\mathbf{S}}$ , and is therefore included in the formula as written here.
+
+[Source: Quantum Mechanics, §113, Problem 1, English PDF pp. 482–483.]
+
+---

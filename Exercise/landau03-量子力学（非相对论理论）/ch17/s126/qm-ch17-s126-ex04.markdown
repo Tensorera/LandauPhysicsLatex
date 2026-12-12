@@ -1,0 +1,94 @@
+## 题面
+
+> [中文第 3 卷 · §126 · 第 4 题 · 原书 PDF 第 486 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch17-ex-s126-problems.tex) / [英文第 3 卷 · §126 · 第 4 题 · 原书 PDF 第 534 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch17-ex-s126-problems.tex)
+
+求粒子在有心势 $U(r)$ 中散射时，各分波在玻恩近似下的相移 $\delta_l$。
+
+## 解答
+
+### 解题思路
+
+相移体现在径向波函数的远处振荡中。把有势和自由的径向方程交叉相乘再相减，可以把远处的相位差写成一个含 $U(r)$ 的积分。在一阶近似下，积分中的波函数可以用自由解代替。
+
+### 从径向方程得到相移
+
+设 $m$ 为粒子质量，$k=\sqrt{2mE}/\hbar$ 为波数，$l=0,1,2,\ldots$ 为轨道角动量量子数。固定 $l$，把径向波函数乘以 $r$，分别记为 $\chi=rR_l$ 和 $\chi^{(0)}=rR_l^{(0)}$。两者满足
+
+$$
+\begin{aligned}
+\chi''+\left[k^2-\frac{l(l+1)}{r^2}-\frac{2m}{\hbar^2}U(r)\right]\chi&=0,\\
+(\chi^{(0)})''+\left[k^2-\frac{l(l+1)}{r^2}\right]\chi^{(0)}&=0.
+\end{aligned}
+$$
+
+第一式乘 $\chi^{(0)}$，第二式乘 $\chi$，相减得到
+
+$$
+\frac{\mathrm d}{\mathrm dr}
+\left[\chi'\chi^{(0)}-\chi(\chi^{(0)})'\right]
+=\frac{2m}{\hbar^2}U(r)\chi(r)\chi^{(0)}(r).
+$$
+
+取原点处的正则解，括号中的朗斯基量在原点为零。将两解归一化为相同的远处振幅，令 $x=kr-l\pi/2$，则 $\chi^{(0)}\sim\sin x$，$\chi\sim\sin(x+\delta_l)$。从原点积分到无穷远，左端为
+
+$$
+k\left[\cos(x+\delta_l)\sin x-\sin(x+\delta_l)\cos x\right]
+=-k\sin\delta_l.
+$$
+
+因此右端的被积函数含有乘积 $U\chi\chi^{(0)}$。在一阶玻恩近似下，其中已有一个因子 $U$，故可置 $\chi=\chi^{(0)}$，并取 $\sin\delta_l\simeq\delta_l$。
+
+### 代入自由径向解
+
+在上述归一化下，自由解为
+
+$$
+\chi^{(0)}(r)=kr\,j_l(kr)
+=\sqrt{\frac{\pi kr}{2}}\,J_{l+1/2}(kr),
+$$
+
+其中 $j_l$ 和 $J_{l+1/2}$ 分别为球贝塞尔函数和普通贝塞尔函数。代入即得
+
+$$
+\boxed{\displaystyle
+\delta_l^{\mathrm{Born}}
+=-\frac{\pi m}{\hbar^2}
+\int_0^\infty U(r)J_{l+1/2}^2(kr)\,r\,\mathrm dr
+=-\frac{2mk}{\hbar^2}
+\int_0^\infty U(r)j_l^2(kr)\,r^2\,\mathrm dr .
+}
+$$
+
+对于满足普通短程散射边界条件、且上述积分收敛的势，处处吸引的势 $U\leq 0$ 给出非负的一阶相移，处处排斥的势给出非正的一阶相移。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. For the radial wave function $\chi = rR$ for motion in the field $U(r)$ , and for the function $\chi^{(0)}$ for free motion, we have the equations (see (32.10))
+
+$$
+\chi^ {\prime \prime} + \left[ k ^ {2} - \frac {l (l + 1)}{r ^ {2}} - \frac {2 m}{\hbar^ {2}} U \right] \chi = 0,
+$$
+
+$$
+\chi^ {(0) ^ {n}} + \left[ k ^ {2} - \frac {l (l + 1)}{r ^ {2}} \right] \chi^ {(0)} = 0.
+$$
+
+Multiplying the first equation by $\chi^{(0)}$ , the second by $\chi$ , and subtracting, followed by integration with respect to r (using the boundary condition $\chi = 0$ at r = 0), we obtain
+
+$$
+\chi^ {\prime} (r) \chi^ {(0)} (r) - \chi (r) \chi^ {(0) ^ {\prime}} (r) = \frac {2 m}{\hbar^ {2}} \int_ {0} ^ {r} U _ {X} \chi^ {(0)} d r.
+$$
+
+Regarding U as a perturbation, we can put $\chi\approx\chi^{(0)}$ on the right-hand side. For $r\to\infty$ the asymptotic expressions (33.12), (33.20) can be used on the left-hand side, while in the integral we substitute the exact expression (33.10). The result is
+
+$$
+\sin \delta_ {1} \approx \delta_ {l} = - \frac {\pi m}{\hbar^ {2}} \int_ {0} ^ {\infty} U (r) [ J _ {1 + 1 / 2} (k r) ] ^ {2} r d r.
+$$
+
+This formula could also be derived by a direct expansion of the Born scattering amplitude (126.4) in Legendre polynomials in accordance with (123.11) (for small $\delta_{l}$ ).
+
+[Source: Quantum Mechanics, §126, Problem 4, English PDF p. 534.]
+
+---

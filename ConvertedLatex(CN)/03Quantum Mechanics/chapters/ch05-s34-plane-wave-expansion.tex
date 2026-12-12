@@ -1,0 +1,49 @@
+\setcounter{section}{33}\section{平面波的分解}\label{sec:34}
+
+% Source PDF p. 116
+考虑一个自由粒子, 沿 \(z\) 轴的正方向以给定的动量值 \(p = k\hbar\) 运动. 这种粒子的波函数呈以下形式:
+\begin{equation*}\archiveformula{\psi = \text{ \text{常数} } \times e^{i k z}.}\end{equation*}
+
+我们来把这个函数按自由运动的角动量本征函数 \(\psi_{klm}\) 展开. 由于所考虑的态中能量具有定值 \(k^2\hbar^2 /2m\) ，显然，欲求的展开式中只能出现具有上述 \(k\) 值的各种函数.此外，由于 \(\mathbf{e}^{\mathrm{i}kz}\) 函数对 \(z\) 轴具有轴对称性，它的展开式中只能包含与 \(\varphi\) 角无关的函数，即 \(m = 0\) 的各种函数.因此一定有
+
+\archivenote{② 注意角动量 \(l\) 值不同的能级相互简并；见 \hyperref[sec:36]{\S~36} 末段的附注.}
+
+\archivenote{① 换句话说, 这就是把 \(n\) 个相同的球分配到三个匣子里有多少种不同的分配方法的总数.}
+
+% Source PDF p. 117
+\begin{equation*}\archiveformula{\mathrm{e}^{\mathrm{i} k z} = \sum_{l = 0}^{\infty} a_{l} \psi_{k l 0} = \sum_{l = 0}^{\infty} a_{l} R_{k l} \mathrm{Y}_{l 0}}\end{equation*}
+其中的 \(a_{l}\) 是一些常数. 把\eqref{eq:28.8}和\eqref{eq:33.9}式的 \(\mathrm{Y}_{l0}\) 和 \(R_{kl}\) 函数代入上式, 我们得
+\begin{equation*}\archiveformula{\mathrm{e}^{\mathrm{i} k z} = \sum_{l = 0}^{\infty} C_{l} \mathrm{P}_{l} (\cos \theta) \left(\frac{r}{k}\right)^{l} \left(\frac{1}{r} \frac{\mathrm{d}}{\mathrm{d} r}\right)^{l} \frac{\sin k r}{k r}, (z = r \cos \theta).}\end{equation*}
+其中的 \(C_l\) 是另一些常数. 上式两边都展成 \(r\) 的幂级数后, 再比较 \((r\cos \theta)^n\) 前面的系数, 就可以把这些常数求出来. 对上式的右边讲来, \((r\cos \theta)^n\) 只包含在第 \(n\) 个求和项中; 因为 \(l > n\) 时, 径函数的展式是从 \(r\) 的更高幂次开始的, 而当 \(l < n\) 时, \(\mathrm{P}_l(\cos \theta)\) 多项式中只含 \(\cos \theta\) 的较低次幂. \(\mathrm{P}_l(\cos \theta)\) 中 \(\cos^l\theta\) 一项的系数为 \((2l)! / 2^l (l!)^2[\) 见(c.1)式]. 再用\eqref{eq:33.13}式, 可得上式右边展开式中的欲求项为
+\begin{equation*}\archiveformula{(- 1)^{l} C_{l} \frac{(2 l) ! (k r \cos \theta)^{l}}{2^{l} (l !)^{2} (2 l + 1) ! !}}\end{equation*}
+
+上式左边(在 \(e^{ikrcos\theta}\) 的展开式中)的对应项为
+\begin{equation*}\archiveformula{\frac{(\mathrm{i} k r \cos \theta)^{l}}{l !}.}\end{equation*}
+
+以上两项相等,我们求得 \(C_{l}=(-i)^{l}(2l+1)\). 因此最后求得的展开式为
+\begin{equation*}\archiveformula{\mathrm{e}^{\mathrm{i} k z} = \sum_{l = 0}^{\infty} (- \mathrm{i})^{l} (2 l + 1) \mathrm{P}_{l} (\cos \theta) \left(\frac{r}{k}\right)^{l} \left(\frac{1}{r} \frac{\mathrm{d}}{\mathrm{d} r}\right)^{l} \frac{\sin k r}{k r}.}\tag{34.1}\label{eq:34.1}\end{equation*}
+
+此式在远距离处呈下列渐近形式：
+\begin{equation*}\archiveformula{\mathrm{e}^{\mathrm{i} k z} \approx \frac{1}{k r} \sum_{l = 0}^{\infty} \mathrm{i}^{l} (2 l + 1) \mathrm{P}_{l} (\cos \theta) \sin \left(k r - \frac{1}{2} l \pi\right).}\tag{34.2}\label{eq:34.2}\end{equation*}
+
+在\eqref{eq:34.1}式中，z轴是选定在沿着平面波波矢k的方向的。这个表式可以写成更一般的形式，使它与坐标轴的选取无关。为此必须应用球谐函数相加定理[见(c.11)]，用k方向和r方向（两者的夹角为 \(\theta\) ）的球谐函数表出多项式 \(P_{l}(\cos\theta)\) 。结果为
+\begin{equation*}\archiveformula{\mathrm{e}^{\mathrm{i} \boldsymbol{k} \cdot \boldsymbol{r}} = 4 \pi \sum_{l = 0}^{\infty} \sum_{m = - l}^{l} \mathrm{i}^{l} \mathrm{j}_{l} (k r) \mathrm{Y}_{l m}^{*} \left(\frac{\boldsymbol{k}}{k}\right) \mathrm{Y}_{l m} \left(\frac{\boldsymbol{r}}{r}\right).}\tag{34.3}\label{eq:34.3}\end{equation*}
+
+\(j_{l}(kr)\) 函数 [由 \eqref{eq:33.11} 式定义] 只依赖于乘积 kr，使得上式明显地对称于矢量 k 和 r；两个球谐函数中，不论哪个取复共轭都毫无关系.
+
+我们把 \(e^{ikz}\) 归一化成概率流密度等于 1 的波函数, 使它对应于这样一股粒子流, 该粒子流平行于 z 轴, 每单位时间内有一个粒子穿过一个单位面积. 这样的归一化波函数为
+% Source PDF p. 118
+\begin{equation*}\archiveformula{\psi = \frac{1}{\sqrt{v}} \mathrm{e}^{\mathrm{i} k z} = \sqrt{\frac{m}{k \hbar}} \mathrm{e}^{\mathrm{i} k z},}\tag{34.4}\label{eq:34.4}\end{equation*}
+其中 \(v\) 为该粒子的速度；见\eqref{eq:19.7}.\eqref{eq:34.1}式两边各乘 \(\sqrt{m / k\hbar}\) 并在式右引进归一化的 \(\psi_{klm}^{\pm} = R_{kl}^{\pm}(r)\mathrm{Y}_{lm}(\theta,\varphi)\) 函数后，我们得
+\begin{equation*}\archiveformula{\psi = \sum_{l = 0}^{\infty} \sqrt{\pi (2 l + 1)} \frac{1}{i k} \left(\psi_{k l 0}^{+} - \psi_{k l 0}^{-}\right).}\end{equation*}
+
+按照一般规则, 这个展开式中 \(\psi_{kl0}^{-}\) (或 \(\psi_{kl0}^{+}\) ) 前面的系数的模量平方值, 等于汇于原点 (或从原点发出) 的粒子流中一个粒子具有角动量 \(l\) (相对于原点) 的概率. 由于波函数 \(v^{-\frac{1}{2}} e^{ikx}\) 相当于流密度为 1 的粒子流, 这个“概率”就具有面积的量纲; 它可以直观地解释成角动量为 \(l\) 的粒子所应通过的那个“截面” (在 \(xy\) 平面内) 的面积. 用 \(\sigma_{l}\) 代表这个量, 我们有
+\begin{equation*}\archiveformula{\sigma_{l} = \frac{\pi}{k^{2}} (2 l + 1).}\tag{34.5}\label{eq:34.5}\end{equation*}
+
+\(l\) 值很大时，在 \(\Delta l\) 区间内（此时有 \(1 \ll \Delta l \ll l\) ）的截面之和等于
+\begin{equation*}\archiveformula{\sum_{\Delta l} \sigma_{l} \approx \frac{\pi}{k^{2}} 2 l \Delta l = 2 \pi \frac{l \hbar^{2}}{p^{2}} \Delta l.}\end{equation*}
+
+把角动量的经典表式 \(\hbar l = \rho p\) 代入 ( \(\rho\) 称为碰撞参量)，上式变成
+\begin{equation*}\archiveformula{2 \pi \rho \Delta \rho ,}\end{equation*}
+
+就与经典结果相一致. 这样的结果并不是偶然的; 以后将看到, \(l\) 值很大时, 运动是准经典的 (见 \hyperref[sec:49]{\S~49}).

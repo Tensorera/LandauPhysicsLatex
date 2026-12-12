@@ -1,0 +1,68 @@
+\archiveproblems{Problems}
+
+% Source PDF p. 65
+\noindent \textbf{PROBLEM 1.} Determine the flow in a pipe of annular cross-section, the internal and external radii being \(R_{1}, R_{2}\). SOLUTION. Determining the constants \(a\) and \(b\) in the general solution \eqref{eq:17.8} from the conditions that \(v = 0\) for \(r = R_{1}\) and \(r = R_{2}\), we find
+\begin{equation*}\archiveformula{v = \frac{\Delta p}{4 \eta l} \left[ R_{2}^{2} - r^{2} + \frac{R_{2}^{2} - R_{1}^{2}}{\log (R_{2} / R_{1})} \log \frac{r}{R_{2}} \right].}\end{equation*}
+
+The discharge is
+\begin{equation*}\archiveformula{Q = \frac{\pi \Delta p}{8 v l} \left[ R_{2}^{4} - R_{1}^{4} - \frac{(R_{2}^{2} - R_{1}^{2})^{2}}{\log (R_{2} / R_{1})} \right].}\end{equation*}
+
+\noindent \textbf{PROBLEM 2.} The same as Problem 1, but for a pipe of elliptical cross-section.
+
+\noindent \textbf{SOLUTION.} We seek a solution of equation \eqref{eq:17.7} in the form \(v = Ay^{2} + Bz^{2} + C\). The constants A, B, C are determined from the requirement that this expression must satisfy the boundary condition v = 0 on the circumference of the ellipse (i.e. \(Ay^{2} + Bz^{2} + C = 0\) must be the same as the equation \(y^{2}/a^{2} + z^{2}/b^{2} = 1\), where a and b are the semi-axes of the ellipse). The result is
+\begin{equation*}\archiveformula{v = \frac{\Delta p}{2 \eta l} \frac{a^{2} b^{2}}{a^{2} + b^{2}} \left(1 - \frac{y^{2}}{a^{2}} - \frac{z^{2}}{b^{2}}\right).}\end{equation*}
+
+\archivenote{Parallel viscous flow between fixed walls is often called Poiseuille flow in the literature; equation \eqref{eq:17.4} relates to two-dimensional Poiseuille flow.}
+
+\archivenote{† The dependence of \(Q\) on \(\Delta p\) and \(R\) given by this formula was established empirically by G. Hagen (1839) and J. L. M. Poiseuille (1840) and theoretically justified by G. G. Stokes (1845).}
+
+% Source PDF p. 66
+The discharge is
+\begin{equation*}\archiveformula{Q = \frac{\pi \Delta p}{4 v l} \frac{a^{3} b^{3}}{a^{2} + b^{2}}.}\end{equation*}
+
+\noindent \textbf{PROBLEM 3.} The same as Problem 1, but for a pipe whose cross-section is an equilateral triangle with side \(a\).
+
+\noindent \textbf{SOLUTION.} The solution of equation \eqref{eq:17.7} which vanishes on the bounding triangle is
+\begin{equation*}\archiveformula{v = \frac{\Delta p}{l} \frac{2}{\sqrt{3 a \eta}} h_{1} h_{2} h_{3},}\end{equation*}
+where \(h_1, h_2, h_3\) are the lengths of the perpendiculars from a given point in the triangle to its three sides. For each of the expressions \(\triangle h_1, \triangle h_2, \triangle h_3\) (where \(\triangle = \partial^2 / \partial z^2 + \partial^2 / \partial y^2\) ) is zero; this is seen at once from the fact that each of the perpendiculars \(h_1, h_2, h_3\) may be taken as the axis of \(y\) or \(z\), and the result of applying the Laplacian to a coordinate is zero. We therefore have
+\begin{equation*}\archiveformula{\triangle \left(h_{1} h_{2} h_{3}\right) = 2 (h_{1} \operatorname{grad} h_{2} \cdot \operatorname{grad} h_{3} + h_{2} \operatorname{grad} h_{3} \cdot \operatorname{grad} h_{1} + h_{3} \operatorname{grad} h_{1} \cdot \operatorname{grad} h_{2})}\end{equation*}
+
+But \(\operatorname{grad} h_1 = \mathbf{n}_1\), \(\operatorname{grad} h_2 = \mathbf{n}_2\), \(\operatorname{grad} h_3 = \mathbf{n}_3\), where \(\mathbf{n}_1, \mathbf{n}_2, \mathbf{n}_3\) are unit vectors along the perpendiculars \(h_1, h_2, h_3\). Any two of \(\mathbf{n}_1, \mathbf{n}_2, \mathbf{n}_3\) are at an angle \(2\pi/3\), so that \(\operatorname{grad} h_1 \cdot \operatorname{grad} h_2 = \mathbf{n}_1 \cdot \mathbf{n}_2 = \cos(2\pi/3) = -\frac{1}{2}\), and so on. We thus obtain the relation
+\begin{equation*}\archiveformula{\triangle \left(h_{1} h_{2} h_{3}\right) = - \left(h_{1} + h_{2} + h_{3}\right) = - \frac{1}{2} \sqrt{3} a,}\end{equation*}
+and we see that equation \eqref{eq:17.7} is satisfied. The discharge is
+\begin{equation*}\archiveformula{Q = \frac{\sqrt{3} a^{4} \Delta p}{320 v l}.}\end{equation*}
+
+\noindent \textbf{PROBLEM 4.} A cylinder with radius \(R_{1}\) moves parallel to its axis with velocity \(u\) inside a coaxial cylinder with radius \(R_{2}\). Determine the motion of a fluid occupying the space between the cylinders.
+
+\noindent \textbf{SOLUTION.} We take cylindrical polar coordinates, with the z-axis along the axis of the cylinders. The velocity is everywhere along the z-axis and depends only on r (as does the pressure): \(v_{z} = v(r)\). We obtain for v the equation
+\begin{equation*}\archiveformula{\triangle v = \frac{1}{r} \frac{\mathrm{d}}{\mathrm{d} r} \left(r \frac{\mathrm{d} v}{\mathrm{d} r}\right) = 0;}\end{equation*}
+the term \((\mathbf{v} \cdot \mathbf{grad})\mathbf{v} = v \partial v / \partial z\) vanishes identically. Using the boundary conditions \(v = u\) for \(r = R_1\) and \(v = 0\) for \(r = R_2\), we find
+\begin{equation*}\archiveformula{v = u \frac{\log (r / R_{2})}{\log (R_{1} / R_{2})}.}\end{equation*}
+
+The frictional force per unit length of either cylinder is \(2\pi\eta u/\log(R_{2}/R_{1})\).
+
+\noindent \textbf{PROBLEM 5.} A layer of fluid with thickness h is bounded above by a free surface and below by a fixed plane inclined at an angle \(\alpha\) to the horizontal. Determine the flow due to gravity.
+
+\noindent \textbf{SOLUTION.} We take the fixed plane as the \(xy\) -plane, with the \(x\) -axis in the direction of flow (\hyperref[fig:6]{Fig. 6}). We seek a solution depending only on \(z\). The Navier-Stokes equations with \(v_x = v(z)\) in a gravitational field are
+\begin{equation*}\archiveformula{\eta \frac{\mathrm{d}^{2} v}{\mathrm{d} z^{2}} + \rho g \sin \alpha = 0, \quad \frac{\mathrm{d} p}{\mathrm{d} z} + \rho g \cos \alpha = 0.}\end{equation*}
+
+\phantomsection\label{fig:6}\archiveimage{0.265}{p0066-1254.jpg}\archivecaption{FIG. 6}
+
+% Source PDF p. 67
+At the free surface \((z = h)\) we must have \(\sigma_{xz} = \eta \mathrm{d}v / \mathrm{d}z = 0\), \(\sigma_{zz} = -p = -p_0\) ( \(p_0\) being the atmospheric pressure). For \(z = 0\) we must have \(v = 0\). The solution satisfying these conditions is
+\begin{equation*}\archiveformula{p = p_{0} + \rho g (h - z) \cos \alpha , \quad v = \frac{\rho g \sin \alpha}{2 \eta} z (2 h - z).}\end{equation*}
+
+The discharge, per unit length in the y-direction, is
+\begin{equation*}\archiveformula{Q = \rho \int_{0}^{h} v \mathrm{d} z = \frac{\rho g h^{3} \sin \alpha}{3 v}.}\end{equation*}
+
+\noindent \textbf{PROBLEM 6.} Determine the way in which the pressure falls along a tube of circular cross-section in which a viscous perfect gas is flowing isothermally (bearing in mind that the dynamic viscosity \(\eta\) of a perfect gas is independent of the pressure).
+
+\noindent \textbf{SOLUTION.} Over any short section of the pipe the gas may be supposed incompressible, provided that the pressure gradient is not too great, and we can therefore use formula \eqref{eq:17.10}, according to which
+\begin{equation*}\archiveformula{- \frac{\mathrm{d} p}{\mathrm{d} x} = \frac{8 \eta Q}{\pi \rho R^{4}}.}\end{equation*}
+
+Over greater distances, however, \(\rho\) varies, and the pressure is not a linear function of x. According to the equation of state, the gas density \(\rho = mp/T\), where m is the mass of a molecule, so that
+\begin{equation*}\archiveformula{- \frac{\mathrm{d} p}{\mathrm{d} x} = \frac{8 \eta Q T}{\pi m R^{4}} \cdot \frac{1}{p}}\end{equation*}
+
+(The discharge \(Q\) of the gas through the tube is obviously the same, whether or not the gas is incompressible.) From this we find
+\begin{equation*}\archiveformula{p_{2}^{2} - p_{1}^{2} = \frac{16 \eta Q T}{\pi m R^{4}} l,}\end{equation*}
+where \(p_2, p_1\) are the pressures at the ends of a section of the tube with length \(l\).

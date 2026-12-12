@@ -1,0 +1,59 @@
+## 题面
+
+> [中文第 5 卷 · §52 · 第 2 题 · 原书 PDF 第 152 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s52-problems.tex) / [英文第 5 卷 · §52 · 第 2 题 · 原书 PDF 第 174 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s52-problems.tex)
+
+当双原子分子的电子基态精细结构间距远大于温度 $T$ 时，求双原子气体的磁化率。温度用能量单位表示。
+
+提示：通常温度下，多重态的间距比转动能级的间距大得多，这里分子项属于洪特 $a$ 型耦合。关于 $a$ 型耦合，参看第三卷第 83 节。
+
+## 解答
+
+### 解题思路
+
+只需给基态多重态的最低分量赋予显著的热布居。在 $a$ 型耦合下，这一分量的永久磁矩沿分子轴，因此可以先求它沿外场的投影，再对经典转动的分子轴取向作平均。
+
+### 轴向磁矩与取向平均
+
+设 $\mathbf n$ 是分子轴的单位向量，$\Lambda$ 和 $\Sigma$ 是最低分量中电子轨道角动量和电子自旋沿 $\mathbf n$ 的投影，均以 $\hbar$ 为单位。记 $\beta$ 为玻尔磁子。具有确定轴向投影的电子态绕分子轴具有轴对称性，角动量的横向分量平均为零，故永久磁矩为
+
+$$
+\mathbf m=-\beta(\Lambda+2\Sigma)\mathbf n.
+$$
+
+若存在轴向投影同时反号的伴随态，其磁矩反向，磁矩平方相同。令弱磁场 $H$ 沿 $z$ 轴，则 $m_z=-\beta(\Lambda+2\Sigma)n_z$，取向的塞曼能为 $-Hm_z$。在转动能级间距远小于 $T$ 的经典转动条件下，零场取向均匀。将玻尔兹曼权重展开为 $1+Hm_z/T+O(H^2)$，利用 $\langle m_z\rangle_0=0$，可得
+
+$$
+\chi=\left.\frac{\partial\langle m_z\rangle_H}{\partial H}\right|_{H=0}
+=\frac{\langle m_z^2\rangle_0}{T},
+\qquad
+\langle n_z^2\rangle_0
+=\frac12\int_{-1}^{1}u^2\,du=\frac13,
+$$
+
+其中 $u=n_z$。因此每个分子的居里顺磁主项为
+
+$$
+\boxed{\chi\simeq\frac{\beta^2}{3T}(\Lambda+2\Sigma)^2.}
+$$
+
+英文末式中的 $A$ 应读作 $\Lambda$。若 $\Lambda+2\Sigma=0$，最低分量的取向响应为零。此时，若求完整磁化率，能隙分母抑制的虚跃迁项和本题近似略去的二次磁场项仍可能贡献。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. In this case it is sufficient to consider only the ground level of the molecule, i.e. the lowest component of the ground-state multiplet. The mean value of the magnetic moment of the molecule in a state where the projections of the orbital angular momentum and the spin on the axis of the molecule are $\Lambda$ and $\Sigma$ is
+
+$$
+\langle \Lambda \Sigma | \mathfrak {m} | \Lambda \Sigma \rangle = - \beta \mathfrak {n} (\Lambda + 2 \Sigma),
+$$
+
+where n is the unit vector along the axis of the molecule. For classical rotation, $\overline{n_{z}^{2}} = \frac{1}{3}$ , and the magnetic susceptibility is
+
+$$
+\chi = \frac {\beta^ {2}}{3 T} (A + 2 \Sigma) ^ {2}.
+$$
+
+$^{\dagger}$ At ordinary temperatures the multiplet spacings are certainly large in comparison with the rotational structure of the levels, so that the molecular term belongs to case a coupling (see Quantum Mechanics, § 83).
+
+---

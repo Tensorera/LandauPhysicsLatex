@@ -1,0 +1,35 @@
+\archiveproblems{习题}
+
+% Source PDF p. 180
+\noindent \textbf{习题1} 设简谐振子的频率按规律
+\begin{equation*}\archiveformula{\omega^{2} = \omega_{0}^{2} \frac{1 + a \mathrm{e}^{\alpha t}}{1 + \mathrm{e}^{\alpha t}}}\end{equation*}
+
+从 \(t = -\infty\) 时的值 \(\omega_{-} = \omega_{0}\) 到 \(t = \infty\) 时的值 \(\omega_{+} = \sqrt{a}\omega_{0}(a > 0,\allowbreak \alpha \ll \omega_{0})\) 缓慢变化，试估算 \(\Delta I\) 的量级\footnote{振子的简谐性反映在振动频率不依赖于能量.}.
+
+\noindent \textbf{解:} 将频率 \(\omega\) 自身取为参数 \(\lambda\), 有
+\begin{equation*}\archiveformula{\frac{\dot{\lambda}}{\omega} = \frac{\alpha}{2} \left(\frac{a}{\mathrm{e}^{- \alpha t} + a} - \frac{1}{\mathrm{e}^{- \alpha t} + 1}\right).}\end{equation*}
+
+\archivenote{① 如果参数 \(\lambda\) 变化的缓慢性仅可通过比值 \(\xi = t / \tau\) 表示为对时间 \(t\) 的依赖关系，其中 \(\tau\) 很大，则 \(t_0 = \tau \xi_0\) ，其中 \(\xi_0\) 是函数 \(\lambda (\xi)\) 不依赖于 \(\tau\) 的奇点.}
+
+\archivenote{② 应该注意,如果函数 \(\lambda(t)\) 的初值和终值相等 \((\lambda_{-}=\lambda_{+})\), 则不仅差 \(\Delta I\) 是指数小量, 而且能量的终值和初值之差 \(\Delta E=E_{+}-E_{-}\) 也是指数小量, 根据公式\eqref{eq:49.9}, 在这种情况下 \(\Delta E=\omega\Delta I\).}
+
+\archivenote{③ 这些论点的更详细的证明以及\eqref{eq:51.6}中指数的系数的计算可参见论文: Слуцкин А. А. // ЖЭТФ. - 1963. - Т.45. - С.978. Slutskin A A. Motion of a one-dimensional nonlinear oscillator under adiabatic conditions. Soviet Physics JETP, 1964, 18:676.}
+
+% Source PDF p. 181
+当 \(\mathrm{e}^{-\alpha t} = -1\) 和 \(\mathrm{e}^{-\alpha t} = -a\) 时，这个函数有极点.计算积分 \(\int \omega \mathrm{d}t\) ，我们发现 \(\operatorname{Im}\omega_0\) 的最小值来自于极点之一 \(\alpha t_0 = -\ln (-a)\) ，且为
+\begin{equation*}\archiveformula{\operatorname{Im} w_{0} = \left\{ \begin{array}{l l} \omega_{0} \pi / \alpha & (a > 1), \\ \omega_{0} \pi \sqrt{a} / \alpha & (a <   1). \end{array} \right.}\end{equation*}
+
+对于简谐振子, \(\Lambda \sim \sin 2w\) (参见 \hyperref[sec:50]{\S~50} 的习题), 所以级数\eqref{eq:51.3}约化为两项 \((l = \pm 2)\). 因此, 对简谐振子
+\begin{equation*}\archiveformula{\Delta I \sim \exp (- 2 \operatorname{Im} w_{0}).}\end{equation*}
+
+\noindent \textbf{习题2} 质点在势阱中振动. 试求在摩擦力 \(f_{\mathrm{fr}} = -\alpha \dot{x}\) 作用下能量变化规律, 其中系数 \(\alpha\) 很小, \(x\) 为笛卡儿坐标.
+
+\noindent \textbf{解:} 按振动周期平均方程\eqref{eq:25.13}, 在一阶近似中忽略阻尼. 有
+\begin{equation*}\archiveformula{\frac{\overline{{\mathrm{d} E}}}{\mathrm{d} t} = - \overline{{\alpha \dot{x}^{2}}} = - \frac{\alpha}{T} \int_{0}^{T} \dot{x}^{2} \mathrm{d} t = - \frac{\alpha}{T} \oint \dot{x}^{2} \mathrm{d} t = - \frac{2 \pi \alpha}{m T} I (\overline{{E}}),}\end{equation*}
+其中 \(I(E)\) 是浸渐不变量， \(m\) 是质点的质量。根据\eqref{eq:49.8}，用 \(I\) 表示振动周期 \(T\) ，求得
+\begin{equation*}\archiveformula{\frac{\mathrm{d} I}{\mathrm{d} \overline{{{E}}}} \frac{\mathrm{d} \overline{{{E}}}}{\mathrm{d} t} = - \frac{\alpha}{m} I.}\end{equation*}
+
+积分得
+\begin{equation*}\archiveformula{I (\overline{{{{E}}}}) = I (E_{0}) \exp \left(- \frac{\alpha}{m} t\right).}\end{equation*}
+
+这个公式隐含地确定了 \(\overline{E}(t)\). 对于简谐振子, 这个公式变为 \eqref{eq:25.5}. 这个解在 \(\alpha T / m \ll 1\) 的条件下成立.

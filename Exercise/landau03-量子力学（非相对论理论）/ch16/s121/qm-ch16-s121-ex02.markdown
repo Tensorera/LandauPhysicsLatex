@@ -1,0 +1,76 @@
+## 题面
+
+> [中文第 3 卷 · §121 · 第 2 题 · 原书 PDF 第 469 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch16-ex-s121-problems.tex) / [英文第 3 卷 · §121 · 第 2 题 · 原书 PDF 第 515 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch16-ex-s121-problems.tex)
+
+求原子能级超精细结构各分量在弱磁场中的塞曼分裂。外场所引起的分裂远小于不同超精细分量之间的能量间隔（S. A. Goudsmit、R. F. Bacher，1930）。
+
+## 解答
+
+### 解题思路
+
+弱场下可在固定 $F$ 的超精细多重态内计算一阶位移。电子塞曼项与 $\hat J_z$ 成正比，所以先由角动量合成求出 $\hat{\boldsymbol J}$ 在 $\hat{\boldsymbol F}$ 方向上的投影。
+
+### 电子磁矩给出的一阶分裂
+
+取外磁场 $H$ 沿实验室 $z$ 轴。令 $J$ 为电子系统的总角动量量子数，$I$ 为核自旋量子数，$\hat{\boldsymbol F}=\hat{\boldsymbol J}+\hat{\boldsymbol I}$，各角动量算符以 $\hbar$ 为单位。对给定的电子能级，电子塞曼算符为
+
+$$
+\hat H_Z^{(e)}=\mu_{\rm B}g_J H\hat J_z ,
+$$
+
+其中 $g_J$ 是该电子能级的朗德因子。固定 $F>0$ 时，$\hat{\boldsymbol J}$ 的投影与 $\hat{\boldsymbol F}$ 成比例，而
+
+$$
+\hat{\boldsymbol J}\cdot\hat{\boldsymbol F}
+=\frac{\hat{\boldsymbol F}^{\,2}+\hat{\boldsymbol J}^{\,2}-\hat{\boldsymbol I}^{\,2}}2 .
+$$
+
+因此在 $|F,M_F\rangle$ 中有
+
+$$
+\langle\hat J_z\rangle
+=M_F\,\frac{F(F+1)+J(J+1)-I(I+1)}{2F(F+1)}.
+$$
+
+按题给解答保留电子磁矩的贡献，得到
+
+$$
+\boxed{\Delta E_{F,M_F}=\mu_{\rm B}g_F HM_F,\qquad
+g_F=g_J\frac{F(F+1)+J(J+1)-I(I+1)}{2F(F+1)}.}
+$$
+
+$M_F$ 从 $-F$ 到 $F$ 每次增加 $1$，相邻磁分量的带符号间距为 $\mu_{\rm B}g_F H$。$F=0$ 时只有 $M_F=0$，矢量算符的对角矩阵元为零，故无一阶位移。
+
+### 计入核磁矩的直接塞曼作用
+
+若同时保留核磁矩与外场的耦合，则对 $I>0$ 还要加入 $-(\mu/I)H\hat I_z$，其中 $\mu$ 是带符号的核磁矩。由 $\hat I_z=\hat F_z-\hat J_z$，对 $F>0$ 得
+
+$$
+\Delta E_{F,M_F}
+=HM_F\left[
+\mu_{\rm B}g_F-\frac{\mu}{I}
+\frac{F(F+1)+I(I+1)-J(J+1)}{2F(F+1)}
+\right].
+$$
+
+$F=0$ 时核磁矩的直接作用也没有一阶位移。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. In formula (113.4) (the field being assumed so weak that the splitting which it causes is small in comparison with the hyperfine structure intervals), the averaging must be effected not only with respect to the electron state but also with respect to the directions of the nuclear spin. From the first averaging we get $\Delta E = \mu ngJ_{2}H$ , with the same $g_{j}$ (113.7). The second averaging gives, analogously to (113.5).
+
+$$
+J _ {z} = (\mathbf {J}. \mathbf {F}) M _ {F} / \mathbf {F} ^ {2}.
+$$
+
+Thus we have finally
+
+$$
+\Delta E = \mu_ {B} g _ {F} H. M _ {F}, \quad g _ {F} = g _ {J} \frac {F (F + 1) + J (J + 1) - i (i + 1)}{2 F (F + 1)}.
+$$
+
+[Source: Quantum Mechanics, §121, Problem 2, English PDF p. 515.]
+
+---

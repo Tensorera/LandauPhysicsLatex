@@ -1,0 +1,100 @@
+\setcounter{section}{60}\section{拉普拉斯公式}\label{sec:61}
+
+% Source PDF p. 280
+在这一章里, 我们研究两种连续介质分界面附近发生的现象 (其实, 相互接触的两种介质当然是由一个很薄的过渡层隔开的, 但是因为过渡层厚度极小, 所以可以把它看做一个曲面).
+
+如果分界面是弯曲的, 则两种介质中的压强在分界面附近有所不同. 为了确定这种压强差 (称为表面压强), 我们在考虑分界面性质的情况下写出两种介质相互处于热力学平衡态的条件.
+
+设分界面发生了无穷小位移. 我们从发生移动前的分界面上每一点引出法线, 并用 \(\delta \zeta\) 表示该法线与移动前的分界面和移动后的分界面的交点之间线段的长度. 于是, 这两个曲面之间的体微元的体积是 \(\delta \zeta \mathrm{d}f\), 其中 \(\mathrm{d}f\) 是面微元的面积. 设 \(p_1\) 和 \(p_2\) 是第一种介质和第二种介质内的压强, 并且, 比如说, 如果分界面向第二种介质移动, 就认为 \(\delta \zeta\) 是正的. 于是, 为了实现上述体积变化, 应当做功
+\begin{equation*}\archiveformula{\int \left(- p_{1} + p_{2}\right) \delta \zeta d f.}\end{equation*}
+
+再加上与分界面本身的面积变化有关的功, 即可得到分界面发生位移所需的总功 \(\delta R\). 众所周知, 这部分功与分界面面积的变化 \(\delta f\) 成正比并等于 \(\alpha \delta f\), 其中 \(\alpha\) 是表面张力系数. 于是, 总功等于
+\begin{equation*}\archiveformula{\delta R = - \int(p_{1} - p_{2}) \delta \zeta \mathrm{d} f + \alpha \delta f}\tag{61.1}\label{eq:61.1}\end{equation*}
+
+我们知道, 热力学平衡的条件是 \(\delta R\) 为零.
+
+进而, 设 \(R_{1}\) 和 \(R_{2}\) 是分界面在给定点的主曲率半径. 如果 \(R_{1}\) 和 \(R_{2}\) 指向第一种介质内部, 我们就认为它们是正的. 于是, 当分界面发生无穷小位移后, 分界面与其主截面交线的长度微元 \(\mathrm{d}l_{1}\) 和 \(\mathrm{d}l_{2}\) 的增量分别等于 \((\delta \zeta / R_{1})\mathrm{d}l_{1}\) 和 \((\delta \zeta / R_{2})\mathrm{d}l_{2}\) (应当把 \(\mathrm{d}l_{1}\) 和 \(\mathrm{d}l_{2}\) 看做以 \(R_{1}\) 和 \(R_{2}\) 为半径的圆弧微元). 所以, 面微元面积 \(\mathrm{d}f = \mathrm{d}l_{1}\mathrm{d}l_{2}\) 在发生位移之后等于
+% Source PDF p. 281
+\begin{equation*}\archiveformula{\mathrm{d} l_{1} \left(1 + \frac{\delta \zeta}{R_{1}}\right) \mathrm{d} l_{2} \left(1 + \frac{\delta \zeta}{R_{2}}\right) \approx \mathrm{d} l_{1} \mathrm{d} l_{2} \left(1 + \frac{\delta \zeta}{R_{1}} + \frac{\delta \zeta}{R_{2}}\right),}\end{equation*}
+即其变化为
+\begin{equation*}\archiveformula{\delta \zeta \mathrm{d} f \left(\frac{1}{R_{1}} + \frac{1}{R_{2}}\right).}\end{equation*}
+由此可见，分界面面积的总变化为
+\begin{equation*}\archiveformula{\delta f = \int \delta \zeta \left(\frac{1}{R_{1}} + \frac{1}{R_{2}}\right) d f.}\tag{61.2}\label{eq:61.2}\end{equation*}
+
+把所得表达式代入 \eqref{eq:61.1} 并让它等于零, 我们得到形式为
+\begin{equation*}\archiveformula{\int \delta \zeta \left[ (p_{1} - p_{2}) - \alpha \left(\frac{1}{R_{1}} + \frac{1}{R_{2}}\right) \right] \mathrm{d} f = 0}\end{equation*}
+的平衡条件. 对于分界面的任意无穷小位移, 即对于任意的 \(\delta \zeta\), 这个条件都应当成立. 所以, 积分号之后方括号内的表达式必须恒等于零, 即
+\begin{equation*}\archiveformula{p_{1} - p_{2} = \alpha \left(\frac{1}{R_{1}} + \frac{1}{R_{2}}\right).}\tag{61.3}\label{eq:61.3}\end{equation*}
+
+这就是确定表面压强的公式 (拉普拉斯公式)\footnote{上述推导过程与第五卷 §156 所给推导过程的本质区别仅仅在于, 这里考虑的分界面具有任意的形状, 而不只是球面形状.}. 我们看到, 如果 \(R_{1}\) 和 \(R_{2}\) 为正, 则 \(p_{1} > p_{2}\). 这表明, 在这两种介质中, 如果分界面一侧的介质凸向另一种介质, 则前者的压强更大. 如果 \(R_{1} = R_{2} = \infty\), 即如果分界面是平的, 则两种介质中的压强理所当然是相同的.
+
+我们用公式 \eqref{eq:61.3} 来研究两种互相接触的介质的力学平衡. 假设分界面和介质本身都不受任何外力的作用, 则每一种介质中的压强都保持不变. 利用公式 \eqref{eq:61.3}, 我们于是可以把平衡条件写为
+\begin{equation*}\archiveformula{\frac{1}{R_{1}} + \frac{1}{R_{2}} = \mathrm{const}}\tag{61.4}\label{eq:61.4}\end{equation*}
+的形式. 因此, 主曲率半径倒数之和沿整个自由分界面应当保持不变. 如果整个分界面都是自由的, 则条件 \eqref{eq:61.4} 表明它必定是球面 (例如小液滴的表面,重力对小液滴的影响可以忽略不计). 如果分界面具有任何一条起支撑作用的曲线 (例如固体框架上的液膜), 其形状就比较复杂了.
+
+% Source PDF p. 282
+当条件 \eqref{eq:61.4} 用于支撑在固体框架上的液膜的平衡时, 右边的常量应当为零. 其实, 两项之和 \(1 / R_{1} + 1 / R_{2}\) 在液膜的整个自由面上应当处处相同, 与此同时, 它在液膜的两面应当具有相反的符号, 因为这两面具有不同的凹凸性, 其曲率半径大小相等而符号相反. 由此可知, 液膜的平衡条件是
+\begin{equation*}\archiveformula{\frac{1}{R_{1}} + \frac{1}{R_{2}} = 0.}\tag{61.5}\label{eq:61.5}\end{equation*}
+
+现在研究重力场中介质表面的平衡条件. 为简单起见, 我们假设第二种介质是大气, 其压强在所研究介质尺寸的距离上可以当做常量. 我们认为第一种介质本身是不可压缩的液体. 于是有 \(p_2 = \text{const}\), 而根据 \eqref{eq:3.2}, 液体中的压强为 \(p_1 = \text{const} - \rho gz\) ( \(z\) 坐标轴竖直向上). 于是, 平衡条件的形式变为
+\begin{equation*}\archiveformula{\frac{1}{R_{1}} + \frac{1}{R_{2}} + \frac{g \rho}{\alpha} z = \mathrm{const.}}\tag{61.6}\label{eq:61.6}\end{equation*}
+
+此外应当指出, 为了确定具体情况下液体表面的平衡形状, 方便的做法不是使用形式为 \eqref{eq:61.6} 的平衡条件, 而是直接求解使总自由能为极小值的变分问题. 液体的内部自由能只依赖于体积, 而不依赖于表面形状. 与表面形状有关的量, 一是表面自由能
+\begin{equation*}\archiveformula{\int \alpha \mathrm{d} f,}\end{equation*}
+
+二是外力场 (重力场) 中的能量
+\begin{equation*}\archiveformula{g \rho \int z \mathrm{d} V.}\end{equation*}
+
+因此, 平衡条件可写为以下形式:
+\begin{equation*}\archiveformula{\alpha \int \mathrm{d} f + g \rho \int z \mathrm{d} V = \min.}\tag{61.7}\label{eq:61.7}\end{equation*}
+
+应当在附加条件
+\begin{equation*}\archiveformula{\int \mathrm{d} V = \text{ const }}\tag{61.8}\label{eq:61.8}\end{equation*}
+
+下求上述极小值, 这个条件表示液体的总体积保持不变.
+
+在平衡条件 \eqref{eq:61.6}, \eqref{eq:61.7} 中, 常量 \(\alpha, \rho, g\) 仅仅以比值 \(\alpha / g\rho\) 的形式出现. 这个比值具有长度平方的量纲. 长度
+\begin{equation*}\archiveformula{a = \sqrt{\frac{2 \alpha}{g \rho}}}\tag{61.9}\label{eq:61.9}\end{equation*}
+
+% Source PDF p. 283
+称为毛细常量\footnote{例如, 对于水 \((20^{\circ}\mathrm{C})\), \(a = 0.39~\mathrm{cm}\).}. 液体的表面形状只取决于这个量. 如果毛细常量很大 (与介质尺寸相比), 则在确定表面形状时可以忽略重力.
+
+为了从条件 \eqref{eq:61.4} 或 \eqref{eq:61.6} 确定表面的形状, 应当有根据曲面形状计算曲率半径的公式. 这些公式来自微分几何, 但在一般情况下具有相当复杂的形式. 它们在曲面仅仅稍微偏离平面时可大为简化. 我们在这里直接推导相应的近似公式, 而不使用微分几何的一般公式.
+
+设 \(z = \zeta(x, y)\) 是曲面的方程. 我们假设 \(\zeta\) 处处都很小, 即曲面稍微偏离平面 \(z = 0\). 众所周知, 曲面的面积 \(f\) 由积分
+\begin{equation*}\archiveformula{f = \int \sqrt{1 + \left(\frac{\partial \zeta}{\partial x}\right)^{2} + \left(\frac{\partial \zeta}{\partial y}\right)^{2}} d x d y}\end{equation*}
+
+给出, 而当 \(\zeta\) 很小时, 该积分近似等于
+\begin{equation*}\archiveformula{f = \int \left[ 1 + \frac{1}{2} \left(\frac{\partial \zeta}{\partial x}\right)^{2} + \frac{1}{2} \left(\frac{\partial \zeta}{\partial y}\right)^{2} \right] d x d y.}\tag{61.10}\label{eq:61.10}\end{equation*}
+
+我们来计算变分 \(\delta f\):
+\begin{equation*}\archiveformula{\delta f = \int \left[ \frac{\partial \zeta}{\partial x} \frac{\partial \delta \zeta}{\partial x} + \frac{\partial \zeta}{\partial y} \frac{\partial \delta \zeta}{\partial y} \right] d x d y.}\end{equation*}
+
+分部积分后求出
+\begin{equation*}\archiveformula{\delta f = - \int \left(\frac{\partial^{2} \zeta}{\partial x^{2}} + \frac{\partial^{2} \zeta}{\partial y^{2}}\right) \delta \zeta d x d y.}\end{equation*}
+
+把这个表达式与 \eqref{eq:61.2} 进行对比, 我们得到
+\begin{equation*}\archiveformula{\frac{1}{R_{1}} + \frac{1}{R_{2}} = - \left(\frac{\partial^{2} \zeta}{\partial x^{2}} + \frac{\partial^{2} \zeta}{\partial y^{2}}\right).}\tag{61.11}\label{eq:61.11}\end{equation*}
+
+这就是所需要的公式, 它给出稍微弯曲曲面的主曲率半径倒数之和.
+
+当互相接触的三种介质处于平衡时, 其分界面所满足的条件是: 作用于三种介质公共接触线的三个表面张力的合力为零. 这个条件表明, 这些分界面应当以一定的角度 (称为接触角) 相交, 这些角度取决于各表面张力值.
+
+最后, 在考虑表面张力的情况下, 我们来研究在两种运动流体分界面上应当成立的边界条件的问题. 如果不考虑表面张力, 则在两种流体的分界面上有
+\begin{equation*}\archiveformula{n_{k} (\sigma_{i k}^{(2)} - \sigma_{i k}^{(1)}) = 0,}\end{equation*}
+
+这表示作用在两种流体表面上的摩擦力相等. 当考虑表面张力时, 应当在这个
+
+% Source PDF p. 284
+条件的右边补充一个力, 其大小由拉普拉斯公式给出, 而方向与法线一致:
+\begin{equation*}\archiveformula{n_{k} \sigma_{i k}^{(2)} - n_{k} \sigma_{i k}^{(1)} = \alpha \left(\frac{1}{R_{1}} + \frac{1}{R_{2}}\right) n_{i}.}\tag{61.12}\label{eq:61.12}\end{equation*}
+
+还可以把这个方程写为另一种形式:
+\begin{equation*}\archiveformula{(p_{1} - p_{2}) n_{i} = (\sigma_{i k}^{\prime (1)} - \sigma_{i k}^{\prime (2)}) n_{k} + \alpha \left(\frac{1}{R_{1}} + \frac{1}{R_{2}}\right) n_{i}.}\tag{61.13}\label{eq:61.13}\end{equation*}
+
+如果可以认为两种流体都是理想的, 则黏性应力 \(\sigma_{ik}^{\prime}\) 为零, 我们又得到简单的方程 \eqref{eq:61.3}.
+
+但是, 条件 \eqref{eq:61.13} 仍然不是最一般的. 其实, 表面张力系数 \(\alpha\) 可以沿表面变化 (例如, 由温度非均匀分布所致). 于是, 除了法向力 (在表面是平面的情况下为零), 在表面上还出现某个附加的切向力. 就像在压强不均匀时会出现体积力 \(-\nabla p\) (作用于单位体积流体) 一样, 这里在单位面积分界面上会出现切向力 \(f_{t} = \nabla \alpha\). 我们之所以在梯度之前取正号而不像力 \(-\nabla p\) 那样取负号, 是因为表面张力倾向于使表面面积减小, 而压力倾向于使体积增大①. 在等式 \eqref{eq:61.13} 的右边补充这个力, 我们得到边界条件
+\begin{equation*}\archiveformula{\left[ p_{1} - p_{2} - \alpha \left(\frac{1}{R_{1}} + \frac{1}{R_{2}}\right) \right] n_{i} = (\sigma_{i k}^{\prime (1)} - \sigma_{i k}^{\prime (2)}) n_{k} + \frac{\partial \alpha}{\partial x_{i}}}\tag{61.14}\label{eq:61.14}\end{equation*}
+
+(单位法向矢量 \(\pmb{n}\) 指向第一种介质). 我们指出, 这个条件只能用于黏性流体. 其实, 在理想流体中 \(\sigma_{ik}^{\prime} = 0\), 于是等式 \eqref{eq:61.14} 的左边是沿法向的矢量, 右边是沿分界面切向的矢量, 而这不可能成立 (当然, 两边都为零的平凡情形除外).

@@ -1,0 +1,140 @@
+## 题面
+
+> [中文第 9 卷 · §82 · 第 1 题 · 原书 PDF 第 337 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch08-ex-s82-problems.tex) / [英文第 9 卷 · §82 · 第 1 题 · 原书 PDF 第 356 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch08-ex-s82-problems.tex)
+
+求一个原子与平面金属壁在“大”距离上的相互作用规律。
+
+## 解答
+
+### 解题思路
+
+先用稀薄原子气体占据壁外的一个半空间。两半空间之间的压力对气体密度的一阶项来自单个原子与壁的作用，对间隙宽度求导就能把半空间的作用能还原为单个原子的势能。
+
+### 求金属壁与稀薄半空间之间的压力
+
+“大”距离指迟滞区，原子到壁的距离 $L$ 大到使主要参与作用的虚频 $\xi\sim c/L$ 落在原子极化率的静态区。以下取零温，或取热修正可忽略的距离范围。用 $\alpha_2$ 表示原子的静态电极化率，采用高斯单位制。金属壁在所求的长距离极限下按理想反射体处理。
+
+设壁在 $z\leq0$，原子数密度为 $n$ 的稀薄介质在 $z\geq l$。其静态介电常数为 $\varepsilon_{20}=1+\Delta$，其中
+
+$$
+\Delta=4\pi n\alpha_2+O(n^2).
+$$
+
+设 $\xi$ 为虚频，$k_\parallel$ 为平行于壁的波数，$\kappa=\sqrt{k_\parallel^2+\xi^2/c^2}$，并用无量纲变量 $p=c\kappa/\xi$。对静态介电常数为 $\varepsilon$、磁导率为 $1$ 的介质，令 $s=\sqrt{p^2+\varepsilon-1}$。从真空间隙一侧入射的两个反射系数为
+
+$$
+R_{\mathrm{TM}}=\frac{\varepsilon p-s}{\varepsilon p+s},
+\qquad
+R_{\mathrm{TE}}=\frac{p-s}{p+s}.
+$$
+
+稀薄半空间有 $s_2=p+\Delta/(2p)+O(\Delta^2)$，故
+
+$$
+R_{2,\mathrm{TM}}
+=\Delta\left(\frac12-\frac{1}{4p^2}\right)+O(\Delta^2),
+\qquad
+R_{2,\mathrm{TE}}=-\frac{\Delta}{4p^2}+O(\Delta^2).
+$$
+
+金属一侧取 $R_{1,\mathrm{TM}}=1$、$R_{1,\mathrm{TE}}=-1$，两个反射系数乘积的和为 $\Delta/2+O(\Delta^2)$。
+
+零温平行半空间压力公式展开到 $\Delta$ 的一阶后，吸引压力的大小为
+
+$$
+F(l)=\frac{\hbar}{2\pi^2}
+\int_0^\infty d\xi\int_0^\infty k_\parallel\,dk_\parallel\,
+\kappa e^{-2\kappa l}
+\sum_{\lambda=\mathrm{TM},\mathrm{TE}}R_{1,\lambda}R_{2,\lambda}.
+$$
+
+固定 $\xi$ 时有 $k_\parallel\,dk_\parallel=\kappa\,d\kappa$。交换 $\xi$ 与 $\kappa$ 的积分次序后，固定 $\kappa$ 时有 $\xi=c\kappa/p$，积分范围变为 $1\le p<\infty$。再令 $x=2\kappa l$，得到
+
+$$
+F(l)=\frac{\hbar c\Delta}{32\pi^2l^4}
+\int_0^\infty x^3e^{-x}\,dx
+\int_1^\infty\frac{dp}{2p^2}
+=\frac{3\hbar c\Delta}{32\pi^2l^4}.
+$$
+
+这里两个积分分别为 $6$ 和 $1/2$。
+
+### 还原单原子的势能和力
+
+设 $U(L)$ 是单个原子在距壁 $L$ 处的势能，以无穷远为零。稀薄半空间的相互作用能除以面积后为 $\mathcal E(l)=n\int_l^\infty U(L)\,dL$，保留到 $n$ 的一阶。吸引压力的大小为 $d\mathcal E/dl=-nU(l)$。因此
+
+$$
+\boxed{
+U(L)=-\frac{3\hbar c\,\alpha_2}{8\pi L^4},
+\qquad
+F_L=-\frac{dU}{dL}
+=-\frac{3\hbar c\,\alpha_2}{2\pi L^5}.
+}
+$$
+
+$F_L$ 沿距离 $L$ 增大的方向取正，因此负号表示原子受力指向金属壁。高斯单位制中 $\alpha_2$ 的量纲为体积，$\hbar c\,\alpha_2/L^4$ 的量纲为能量。对整个稀薄半空间积分还可得到 $\mathcal E(l)=-n\hbar c\,\alpha_2/(8\pi l^3)$。英文对照中的 $l^{-2}$ 与该积分及其给出的 $l^{-4}$ 压力均不相符。
+
+### 推广到介电壁
+
+若壁的静态介电常数为 $\varepsilon_{10}$，在压力积分中保留壁的两个反射系数。定义
+
+$$
+I(\varepsilon_{10})=\int_1^\infty\frac{dp}{p^2}
+\left[
+\left(\frac12-\frac{1}{4p^2}\right)R_{1,\mathrm{TM}}
+-\frac{1}{4p^2}R_{1,\mathrm{TE}}
+\right],
+\qquad
+\phi(\varepsilon_{10})
+=2\frac{\varepsilon_{10}+1}{\varepsilon_{10}-1}I(\varepsilon_{10}).
+$$
+
+原子半空间的两个一阶反射系数给出积分中的两个权重。代入压力并用 $U=-F/n$，得
+
+$$
+U(L)=-\frac{3\hbar c\,\alpha_2}{8\pi L^4}
+\frac{\varepsilon_{10}-1}{\varepsilon_{10}+1}
+\phi(\varepsilon_{10}).
+$$
+
+$\phi$ 即图18所示的无量纲函数。令 $\eta=\varepsilon_{10}-1$，把壁的反射系数也展开到一阶，有
+
+$$
+\lim_{\eta\to0}\frac{I(1+\eta)}{\eta}
+=\int_1^\infty\frac{dp}{p^2}
+\left[
+\left(\frac12-\frac{1}{4p^2}\right)^2
++\frac{1}{16p^4}
+\right]
+=\frac{23}{120}.
+$$
+
+故 $\phi(1^+)=23/30$。在金属极限下 $I\to1/2$、$\phi\to1$，恢复上面的金属壁结果。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The interaction of an individual atom with a condensed body can be found by considering only one of the bodies (labelled 2, say) as a rarefied medium. Regarding $\varepsilon_{20}-1$ as small and putting $\varepsilon_{10}=\infty$ , we obtain from (82.4)
+
+$$
+F = \frac {\hbar c (\varepsilon_ {2 0} - 1)}{3 2 \pi^ {2} l ^ {4}} \int_ {0} ^ {\infty} x ^ {3} e ^ {- x} d x \int_ {1} ^ {\infty} \frac {d p}{2 p ^ {2}} = \frac {3 \hbar c (\varepsilon_ {2 0} - 1)}{3 2 \pi^ {2} l ^ {4}}.\tag{1}
+$$
+
+If the atom-wall interaction energy is $U = -aL^{-4}$ (where L is the distance from the atom to the wall), the energy of interaction of atoms in a half-space separated from the wall by a gap l is $U_{tot} = -an/3l^{2}$ , and the force $F = dU_{tot}/dl = an/l^{4}$ . Thus the value found for F corresponds to the attraction of an individual atom to the wall with the energy
+
+$$
+U (L) = - 3 \alpha_ {2} \hbar c / 8 \pi L ^ {4}\tag{2}
+$$
+
+(H. B. G. Casimir and D. Polder 1948).
+
+For the interaction of an atom with an insulating wall, the same method gives
+
+$$
+U (L) = - \frac {3 \hbar c \alpha_ {2}}{8 \pi L ^ {4}} \frac {\varepsilon_ {1 0} - 1}{\varepsilon_ {1 0} + 1} \phi_ {e t} (\varepsilon_ {1 0})
+$$
+
+with the function $\phi_{af}$ shown graphically in Fig. 18. As $\varepsilon_{10} \to 1$ this function tends to the value $23/30 = 0.77$ , corresponding to (82.8).
+
+---

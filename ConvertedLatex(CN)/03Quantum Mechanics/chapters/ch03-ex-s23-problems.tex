@@ -1,0 +1,128 @@
+\archiveproblems{习题}
+
+% Source PDF p. 77
+1. 试求振子的各种动量值的概率分布.
+
+\noindent \textbf{解:} 在振子情形下, 不采用把定态波函数展开成动量本征函数组的方法, 而直接从动量表象中的薛定谔方程出发比较来得简单. 把\eqref{eq:15.12}式的坐标算符 \(\hat{x} = i\hbar(d/dp)\) 代入\eqref{eq:23.1}式, 可得“p 表象”中的哈密顿量:
+\begin{equation*}\archiveformula{\hat{H} = \frac{p^{2}}{2 m} - \frac{m \omega^{2} \hbar^{2}}{2} \frac{\mathrm{d}^{2}}{\mathrm{d} p^{2}}}\end{equation*}
+
+\(p\) 表象中的波函数 \(a(p)\) 所满足的薛定谔方程 \(\hat{H} a(p) = Ea(p)\) 为
+\begin{equation*}\archiveformula{\frac{\mathrm{d}^{2} a (p)}{\mathrm{d} p^{2}} + \frac{2}{m \omega^{2} \hbar^{2}} \left(E - \frac{p^{2}}{2 m}\right) a (p) = 0.}\end{equation*}
+
+这个方程正好和\eqref{eq:23.6}式具有相同的形式,故其解可以参照\eqref{eq:23.12}式立即写出来,由此得出欲求的概率分布为
+\begin{equation*}\archiveformula{\left| a_{n} (p) \right|^{2} \frac{\mathrm{d} p}{2 \pi \hbar} = \frac{1}{2^{n} n ! \sqrt{\pi m \omega \hbar}} \mathrm{e}^{- p^{2 / m \omega}} H_{n}^{2} \left(\frac{p}{\sqrt{m \omega \hbar}}\right) \mathrm{d} p}\end{equation*}
+
+2. 试用不确定度关系式\eqref{eq:16.7}，求振子能量可能值的下限.
+
+\noindent \textbf{解：}由于 \(\overline{x^2} = \bar{x}^2 + (\delta x)^2,\allowbreak \overline{p^2} = \bar{p}^2 + (\delta p)^2\) ，\eqref{eq:16.7}给出振子能量平均值
+% Source PDF p. 78
+\begin{equation*}\archiveformula{\overline{{{E}}} = \frac{m \omega^{2}}{2} \overline{{{x^{2}}}} + \frac{\overline{{{p^{2}}}}}{2 m} \geqslant \frac{m \omega^{2}}{2} (\delta x)^{2} + \frac{1}{2 m} (\delta p)^{2} \geqslant \frac{m \omega^{2} \hbar^{2}}{8 (\delta p)^{2}} + \frac{1}{2 m} (\delta p)^{2},}\end{equation*}
+
+求出上式的极小值(看作 \(\delta p\) 的函数), 即得能量平均值的下限, 故对能量的所有可能值, 有
+\begin{equation*}\archiveformula{E \geqslant \frac{1}{2} \hbar \omega .}\end{equation*}
+
+3. 求线性振子的状态波函数, 这些态的测不准关系具有极小值, 即波包中的坐标和动量标准偏差具有关系式 \(\delta p\delta x = \frac{1}{2}\hbar\) (E. 薛定谔, 1926)\footnote{这些态称为相干态.}.
+
+\noindent \textbf{解:}所求的波函数应具下列形式:
+\begin{equation*}\archiveformula{\Psi (x, t) = \frac{1}{(2 \pi)^{1 / 4} (\delta x)^{1 / 2}} \exp \left\{\frac{\mathrm{i} \bar{p} x}{\hbar} - \frac{(x - \bar{x})^{2}}{4 (\delta x)^{2}} - \mathrm{i} \phi (t) \right\},}\tag{1}\end{equation*}
+式中任一时刻的坐标依赖关系与\eqref{eq:16.8}式一致， \(\bar{x} = \bar{x}(t)\) 和 \(\bar{p} = \bar{p}(t) = m\dot{\bar{x}}(t)\) 是坐标和动量的平均值；根据\eqref{eq:19.3}式，对线性振子来讲 \(\left(U = \frac{1}{2} m\omega^2 x^2\right)\) ，我们有 \(\hat{\dot{p}} = -m\omega^2 x\) ，故其平均值 \(\dot{\bar{p}} = -m\omega^2 \bar{x}\) ，或
+\begin{equation*}\archiveformula{\ddot{\bar{x}} + \omega^{2} \bar{x} = 0.}\tag{2}\end{equation*}
+
+亦即 \(\bar{x}(t)\) 函数满足经典运动方程.(1)式中的常数因子应由以下的归一化条件确定：
+\begin{equation*}\archiveformula{\int_{- \infty}^{\infty} | \Psi |^{2} \mathrm{d} x = 1;}\end{equation*}
+
+除了这个因子外, \(\Psi\) 中还可含有一个相位因子,其相位 \(\phi(t)\) 与时间有关.为求未知常数 \(\delta x\) 和未知函数 \(\phi(t)\),可把(1)式代入下列波动方程
+\begin{equation*}\archiveformula{- \frac{\hbar^{2}}{2 m} \frac{\partial^{2} \Psi}{\partial x^{2}} + \frac{1}{2} m \omega^{2} x^{2} \Psi = \mathrm{i} \hbar \frac{\partial \Psi}{\partial t}.}\end{equation*}
+
+代入后利用(2)式,得
+\begin{equation*}\archiveformula{\left(\frac{1}{2} x^{2} - x \bar{x}\right) \left(\frac{m^{2} \omega^{2}}{\hbar^{2}} - \frac{1}{4 (\delta x)^{4}}\right) + \left[ \frac{m^{2} \dot{\bar{x}}^{2}}{2 \hbar^{2}} - \frac{\bar{x}^{2}}{8 (\delta x)^{4}} + \frac{1}{4 (\delta x)^{2}} - \frac{m}{\hbar} \dot{\phi} (t) \right] = 0,}\end{equation*}
+
+从而得 \((\delta x)^2 = \hbar / 2m\omega\) 及
+\begin{equation*}\archiveformula{\dot{\phi} = \frac{m}{2 \hbar} (\dot{\bar{x}}^{2} - \omega^{2} \bar{x}^{2}) + \frac{1}{2} \omega ,}\end{equation*}
+\begin{equation*}\archiveformula{\phi = \frac{1}{2 \hbar} \bar{p} \bar{x} + \frac{1}{2} \omega t.}\end{equation*}
+
+% Source PDF p. 79
+因此最后得
+\begin{equation*}\archiveformula{\Psi (x, t) = \left(\frac{m \omega}{\pi \hbar}\right)^{1 / 4} \exp \left\{\frac{\mathrm{i} \bar{p} x}{\hbar} - \frac{m \omega (x - \bar{x})^{2}}{2 \hbar} \right\} \cdot \exp \left\{- \frac{1}{2} \mathrm{i} \omega t - \frac{\mathrm{i} \bar{p} \bar{x}}{2 \hbar} \right\}}\tag{3}\end{equation*}
+
+当 \(\bar{x}=0\) 和 \(\bar{p}=0\) 时，上式变成 \(\psi_{0}(x)\mathrm{e}^{-\mathrm{i}\omega t/2}\) ，即振子的基态波函数.
+
+相干态中振子的平均能量为
+\begin{equation*}\archiveformula{\begin{array}{r l} \overline{{{E}}} & = \frac{\overline{{{p^{2}}}}}{2 m} + \frac{1}{2} m \omega^{2} \overline{{{x^{2}}}} = \\ & = \frac{\bar{p}^{2}}{2 m} + \frac{1}{2} m \omega^{2} \bar{x}^{2} + \frac{1}{2} \hbar \omega \equiv \hbar \omega (\bar{n} + \frac{1}{2}) \end{array}}\tag{4}\end{equation*}
+
+\(\bar{n}\) 为该态中量子 \(\hbar \omega\) 的平均“数”. 由此可知, 相干态完全是由满足经典方程(2)的 \(\bar{x}(t)\) 函数确定的. 这个函数的一般形式可用下式给出:
+\begin{equation*}\archiveformula{\frac{m \omega \bar{x} + \mathrm{i} \bar{p}}{\sqrt{2 m \hbar \omega}} = a \mathrm{e}^{- \mathrm{i} \omega t}, | a |^{2} = \bar{n}}\tag{5}\end{equation*}
+
+函数(3)可按振子的定态波函数展开：
+\begin{equation*}\archiveformula{\begin{array}{r l} \symbf{\Psi} & = \sum_{n = 0}^{\infty} a_{n} \symbf{\Psi}_{n}, \\ \symbf{\Psi}_{n} (x, t) & = \psi_{n} (x) \exp \left\{- \mathrm{i} \left(n + \frac{1}{2}\right) \omega t \right\}, \end{array}}\end{equation*}
+式中的展开系数为(参考\hyperref[sec:41]{\S~41},题1)
+\begin{equation*}\archiveformula{a_{n} = \int_{- \infty}^{\infty} \Psi_{n}^{*} \Psi \mathrm{d} x.}\tag{6}\end{equation*}
+
+从而得振子处于第 \(n\) 个定态的概率
+\begin{equation*}\archiveformula{w_{n} = \left| a_{n} \right|^{2} = \mathrm{e}^{- \bar{n}} \frac{\bar{n}^{n}}{n !}.}\tag{7}\end{equation*}
+
+这是泊松分布.
+
+4. 一个粒子在下列势场中运动(图 3)
+\begin{equation*}\archiveformula{U (x) = A \left(e^{- 2 \alpha x} - 2 e^{- \alpha x}\right)}\end{equation*}
+
+试求其能级(P. M. Morse).
+
+\archiveimage{0.373}{p0079-1340.jpg}\archivecaption{图3}
+
+\noindent \textbf{解:} 正能量本征值呈连续谱(且其能级无简并), 而负能量本征值呈离散谱.
+
+薛定谔方程为
+\begin{equation*}\archiveformula{\frac{\mathrm{d}^{2} \psi}{\mathrm{d} x^{2}} + \frac{2 m}{\hbar^{2}} (E - A \mathrm{e}^{- 2 \alpha x} + 2 A \mathrm{e}^{- \alpha x}) \psi = 0,}\end{equation*}
+
+引进一个新变量
+\begin{equation*}\archiveformula{\xi = \frac{2 \sqrt{2 m A}}{\alpha \hbar} \mathrm{e}^{- \alpha x}}\end{equation*}
+
+% Source PDF p. 80
+(其值从0到 \(+\infty\) ),并令(我们考虑离散谱,故E<0)
+\begin{equation*}\archiveformula{s = \frac{\sqrt{- 2 m E}}{\alpha \hbar}, \quad n = \frac{\sqrt{2 m A}}{\alpha \hbar} - \left(s + \frac{1}{2}\right),}\tag{1}\end{equation*}
+则薛定谔方程呈以下形式：
+\begin{equation*}\archiveformula{\psi^{\prime \prime} + \frac{1}{\xi} \psi^{\prime} + \left(- \frac{1}{4} + \frac{n + s + \frac{1}{2}}{\xi} - \frac{s^{2}}{\xi^{2}}\right) \psi = 0.}\end{equation*}
+
+当 \(\xi \to \infty\) 时，函数 \(\psi\) 的渐近行为和 \(e^{\pm \frac{1}{2}\xi}\) 一样，而当 \(\xi \to 0\) 时， \(\psi\) 和 \(\xi^{\pm s}\) 成正比。考虑到波函数的有限性，我们所选的解当 \(\xi \to \infty\) 时必须像 \(e^{-\frac{1}{2}\xi}\) 那样，而当 \(\xi \to 0\) 时必须像 \(\xi^s\) 那样。因而作下列变换：
+\begin{equation*}\archiveformula{\symbf{\Psi} = \mathrm{e}^{- \xi / 2} \symbf{\xi}^{s} w (\symbf{\xi})}\end{equation*}
+可得下列 \(w\) 的方程式
+\begin{equation*}\archiveformula{\xi w^{\prime \prime} + (2 s + 1 - \xi) w^{\prime} + n w = 0,}\tag{2}\end{equation*}
+
+求解 \(w\) 时, 要求 \(w\) 当 \(\xi \to 0\) 时为有限, \(\xi \to \infty\) 时 \(w\) 不能比 \(\xi\) 的任一有限次幂更快地趋向无穷大. (2) 式是一个合流超几何函数的方程式 (见数学附录 §d);
+\begin{equation*}\archiveformula{w = F (- n, 2 s + 1, \xi).}\end{equation*}
+
+\(n\) 为非负整数时即得满足所需条件的解(此时 \(F\) 函数变成一个多项式). 按定义 (1), 由此得出的能级值为
+\begin{equation*}\archiveformula{- E_{n} = A \left[ 1 - \frac{\alpha \hbar}{\sqrt{2 m A}} \left(n + \frac{1}{2}\right) \right]^{2},}\end{equation*}
+其中的 \(n\) 为正整数, \(n\) 的数值可以从零开始一直到满足 \(\frac{1}{\alpha \hbar} \sqrt{2mA} > n + \frac{1}{2}\) 的最大整数值为止 (因按定义参量 \(s\) 是正的), 因此离散谱中只包含有限多个能级. 如果 \(\sqrt{2mA} / \alpha \hbar < \frac{1}{2}\), 离散谱就根本不存在.
+
+5. 上题中 \(U = -U_{0} / \cosh^{2}\alpha x\) （见\hyperref[fig:4]{图4}）.
+
+\noindent \textbf{解:} 正能量本征值呈连续谱, 负能量本征值呈离散谱; 我们只考虑后一种情况. 薛定谔方程为
+
+\archiveimage{0.324}{p0080-1363.jpg}
+
+\begin{equation*}\archiveformula{\frac{\mathrm{d}^{2} \psi}{\mathrm{d} x^{2}} + \frac{2 m}{\hbar^{2}} \left(E + \frac{U_{0}}{\cosh^{2} \alpha x}\right) \psi = 0.}\end{equation*}
+
+把变量换成 \(\xi = \tanh \alpha x\) ，并令
+
+\hyperref[fig:4]{图4}
+\begin{equation*}\archiveformula{\varepsilon = \frac{\sqrt{- 2 m E}}{\alpha \hbar}, \quad \frac{2 m U_{0}}{\alpha^{2} \hbar^{2}} = s (s + 1), \quad s = \frac{1}{2} \left(- 1 + \sqrt{1 + \frac{8 m U_{0}}{\alpha^{2} \hbar^{2}}}\right),}\end{equation*}
+可得
+% Source PDF p. 81
+\begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} \xi} \left[ (1 - \xi^{2}) \frac{\mathrm{d} \psi}{\mathrm{d} \xi} \right] + \left[ s (s + 1) - \frac{\varepsilon^{2}}{1 - \xi^{2}} \right] \psi = 0.}\end{equation*}
+
+这是缔合勒让德函数的方程. 如令
+\begin{equation*}\archiveformula{\psi = (1 - \xi^{2})^{\varepsilon / 2} w (\xi),}\end{equation*}
+
+并把变量暂时改成 \(u = \frac{1}{2} (1 - \xi)\) ，则上式可变为下列超几何方程：
+\begin{equation*}\archiveformula{u (1 - u) w^{\prime \prime} + (\varepsilon + 1) (1 - 2 u) w^{\prime} - (\varepsilon - s) (\varepsilon + s + 1) w = 0.}\end{equation*}
+
+\(\xi = 1\) （即 \(x = \infty\) ）时取有限值的解为
+\begin{equation*}\archiveformula{\psi = (1 - \xi^{2})^{\varepsilon / 2} F [ \varepsilon - s, \varepsilon + s + 1, \varepsilon + 1, (1 - \xi) / 2 ].}\end{equation*}
+为了使 \(\psi\) 当 \(\xi = -1\) (即 \(x = -\infty\) ) 时保持有限, 必须有 \(\varepsilon - s = -n\), 而 n = 0, 1, 2, …; 此时 F 是一个 n 次多项式, \(\xi = -1\) 时 F 为有限.
+
+因此能级由条件 \(s - \varepsilon = n\) 所确定，得出
+\begin{equation*}\archiveformula{E_{n} = - \frac{\hbar^{2} \alpha^{2}}{8 m} \left[ - (1 + 2 n) + \sqrt{1 + \frac{8 m U_{0}}{\alpha^{2} \hbar^{2}}} \right]^{2}.}\end{equation*}
+
+根据 \(\varepsilon > 0\) 即 \(n < s\) 的条件可知, 能级总数为有限.

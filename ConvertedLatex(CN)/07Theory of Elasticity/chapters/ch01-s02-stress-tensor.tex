@@ -1,0 +1,100 @@
+\setcounter{section}{1}\section{应力张量}\label{sec:2}
+
+% Source PDF p. 17
+在未形变的物体中, 分子的分布处于热平衡状态. 这时物体各部分之间处于力学平衡. 这就是说, 从物体内分离出一个体元, 那么物体其余部分作用在这个体元上的所有力的合力等于零.
+
+当发生形变时, 分子的分布将会改变, 从而物体将不再处于原来所处的平衡状态. 于是就产生了使物体回复平衡状态的力. 形变时产生的这些内力称为内应力. 如果物体没有形变, 则其中就没有内应力.
+
+内应力是由分子力引起的, 即物体内分子间相互作用引起的. 对于弹性理论来说, 分子力具有极小的作用半径是十分重要的. 分子力的影响范围在产生该力的分子附近仅能达到分子间距离的数量级. 但作为宏观理论的弹性理论, 只考虑远较分子之间距离为大的距离. 因此, 在弹性理论中应当认为分子力的“作用半径”等于零. 也可以说, 在弹性理论中, 引起内应力的力是从任何一点出发仅能影响其邻近点的“近距作用”力. 因此, 作用在物体任何部分上的来自其相邻部分的力, 仅作用在这部分物体的表面上.
+
+此处有必要附加一条补充说明: 当物体形变伴随有宏观电场出现时, 上面的论断就不再适用了. 这些物体(热电体和压电体)将在本教程第八卷中研究.
+
+从物体上分离出某一块体积,并考虑作用在其上的合力.一方面,这个合力
+
+% Source PDF p. 18
+可以表示为体积分
+\begin{equation*}\archiveformula{\int \boldsymbol{F} \mathrm{d} V,}\end{equation*}
+这里 F 是作用在物体的单位体积上的力 \(^{*}\). 另一方面, 被考虑体积本身的不同部分的相互作用不会产生非零的合力, 因为根据牛顿第三定律, 作用力与反作用力在求和时相互抵消. 因此所求的作用在给定体积上的合力, 可以仅看作是这块体积周围的物体作用在其上的力之和. 但如上所述, 这些力是通过体积表面作用于体积的, 因此这一合力可以表为作用于该体积的每一面元上的力的总和, 亦即表示为沿该体积表面的某一积分.
+
+于是,对于物体的任一块体积,其内应力合力的三个分量中的每一个 \(\int F_{i}\mathrm{d}V\) 都可以变换为沿该体积表面的积分.由矢量分析知,在任一体积上作标量的积分时,如果这个标量是某一矢量的散度,体积分就可以变换为面积分.我们现在遇到的是矢量的积分而不是标量的积分.因而矢量 \(F_{i}\) 应当是某个二阶张量的散度,即 \(F_{i}\) 应具有形式\footnote{面元矢量 \(\mathrm{df}\) 沿闭曲面的外法线方向. 闭曲面上的积分变换为体积分时, 用算子 \(\mathrm{d}V \cdot \partial / \partial x_{i}\) 取代 \(\mathrm{df}_i\).}
+\begin{equation*}\archiveformula{F_{i} = \frac{\partial \sigma_{i k}}{\partial x_{k}}.}\tag{2.1}\label{eq:2.1}\end{equation*}
+
+这样,作用在某个体积上的力,可以写为如下包围该体积的闭曲面上积分的形式:\footnote{严格地讲, 确定作用在形变后物体的体积上的合力时, 积分不应当按原来的坐标 \(x_{i}\), 而应当按形变后的点的坐标 \(x_{i}^{\prime}\) 进行. 同样, 导数 \eqref{eq:2.1} 应当对 \(x_{i}^{\prime}\) 来取. 但由于是小应变, 对 \(x_{i}\) 和对 \(x_{i}^{\prime}\) 的导数之间相差高阶小量, 因此所有求导都可以对坐标 \(x_{i}\) 进行.}
+\begin{equation*}\archiveformula{\int F_{i} \mathrm{d} V = \int \frac{\partial \sigma_{i k}}{\partial x_{k}} \mathrm{d} V = \oint \sigma_{i k} \mathrm{d} f_{k}.}\tag{2.2}\label{eq:2.2}\end{equation*}
+
+张量 \(\sigma_{ik}\) 称为应力张量. 从\eqref{eq:2.2}可以看出, \(\sigma_{ik} \mathrm{d} f_k\) 是作用于面元 \(\mathrm{d} f\) 上的力的第 \(i\) 个分量. 在平面 \(xy, yz, zx\) 上选定面元就可以看到, 应力张量分量 \(\sigma_{ik}\) 是作用在垂直于 \(x_k\) 轴的单位面积上的力的第 \(i\) 个分量. 这样, 在垂直于 \(x\) 轴的单位面积上, 作用有与它垂直 (指向 \(x\) 轴的方向) 的力 \(\sigma_{xx}\) 和 (指向 \(y\) 轴和 \(z\) 轴的) 切向力 \(\sigma_{yx}\) 和 \(\sigma_{zx}\).
+
+这里有必要对力 \(\sigma_{ik}\mathrm{d}f_k\) 的符号加以说明.在\eqref{eq:2.2}中沿表面的积分是由物体的其余部分作用于该表面围定的体积上的力.反之，由该体积作用于其周围部分表面的力具有相反的符号.因此，比方说，内应力作用到物体全部表面上的力是
+
+\archivenote{* 在连续介质力学中,力主要分为体积力(按照体积分布的力)和面力(按照面积分布的力),并且封闭曲面上的面力可以通过场论公式化为体积力的形式.作者在本书中没有特意区分源自面力的体积力和其它的体积力,这为理解本书相关内容带来一定困难.此处的体积分仅指源自面力的体积力.——译者注}
+% Source PDF p. 19
+\begin{equation*}\archiveformula{- \oint \sigma_{i k} \mathrm{d} f_{k},}\end{equation*}
+这里积分遍历物体的表面,而 df 指向外法线方向.
+
+我们来确定作用于物体某部分的力所产生的矩. 我们知道, 力 \(\pmb{F}\) 的矩可以写成二阶反对称张量, 其分量为 \(F_{i}x_{k} - F_{k}x_{i}\), 这里 \(x_{i}\) 是力的作用点的坐标\footnote{力 \(\pmb{F}\) 的矩由矢量积 \(F \times r\) 来确定. 两个矢量的矢量积是二阶反对称张量, 其分量已在正文里写出.}. 因此, 作用于体元 \(\mathrm{d}V\) 的力矩为 \((F_{i}x_{k} - F_{k}x_{i})\mathrm{d}V\), 而作用在整个体积上的力矩是
+\begin{equation*}\archiveformula{M_{i k} = \int(F_{i} x_{k} - F_{k} x_{i}) \mathrm{d} V.}\end{equation*}
+
+如同作用于任何体积的合力一样,这些力矩也应表示为沿体积表面的积分.把 \(F_{i}\) 的表达式\eqref{eq:2.1}代入,就得到
+\begin{equation*}\archiveformula{M_{i k} = \int \left(\frac{\partial \sigma_{i l}}{\partial x_{l}} x_{k} - \frac{\partial \sigma_{k l}}{\partial x_{l}} x_{i}\right) d V = \int \frac{\partial \left(\sigma_{i l} x_{k} - \sigma_{k l} x_{i}\right)}{\partial x_{l}} d V - \int \left(\sigma_{i l} \frac{\partial x_{k}}{\partial x_{l}} - \sigma_{k l} \frac{\partial x_{i}}{\partial x_{l}}\right) d V.}\end{equation*}
+
+注意在上式右端第二项中，导数 \(\frac{\partial x_k}{\partial x_l}\) 是单位张量 \(\delta_{kl}\) ；而第一项中积分号下的部分是某一张量的散度，故这一积分可变换为面积分；结果得到
+\begin{equation*}\archiveformula{M_{i k} = \oint (\sigma_{i l} x_{k} - \sigma_{k l} x_{i}) \mathrm{d} f_{l} + \int(\sigma_{k i} - \sigma_{i k}) \mathrm{d} V.}\tag{2.3}\label{eq:2.3}\end{equation*}
+
+只有在应力张量为对称张量，即
+\begin{equation*}\archiveformula{\sigma_{i k} = \sigma_{k i}}\tag{2.4}\label{eq:2.4}\end{equation*}
+
+时, 张量 \(M_{ik}\) 才能够用面积分表出. 因为这时体积分项消失了 (关于\eqref{eq:2.4}这一重要的结果的论证, 我们在本节末还要讨论). 作用于物体的某个体积上的力矩于是就可以写成如下简单的形式:
+\begin{equation*}\archiveformula{M_{i k} = \int \left(F_{i} x_{k} - F_{k} x_{i}\right) \mathrm{d} V = \oint \left(\sigma_{i l} x_{k} - \sigma_{k l} x_{i}\right) \mathrm{d} f_{l}.}\tag{2.5}\label{eq:2.5}\end{equation*}
+
+在物体各向均匀受压时,应力张量很容易写出.这时,作用于物体每一单位表面积上的压力,即压强的大小是相同的,且压强指向物体表面的内法线方向.如果把这个压强记为 p,则作用在面元 \(df_{i}\) 上的力为 \(-pdf_{i}\).另一方面,这个力可以通过应力张量表示,应具有 \(\sigma_{ik}df_{k}\) 的形式.把 \(-pdf_{i}\) 写为 \(-p\delta_{ik}df_{k}\) 的形式,可以看出,在各向均匀受压时,应力张量具有如下形式:
+\begin{equation*}\archiveformula{\sigma_{i k} = - p \delta_{i k}.}\tag{2.6}\label{eq:2.6}\end{equation*}
+
+这个应力张量所有不等于零的分量都等于压强.
+
+在任意形变的一般情形下,应力张量的非对角分量也不等于零.就是说,在物体内的每一面元上,不仅作用有垂直于面元的力,还有与面元相切的使平行面元彼此错开的“剪切”应力.
+
+% Source PDF p. 20
+当物体处于平衡时,在物体每一个体元上内应力必须相互抵消,即必须有 \(F_{i}=0\).这样,形变后物体的平衡方程具有如下形式:
+\begin{equation*}\archiveformula{\frac{\partial \sigma_{i k}}{\partial x_{k}} = 0.}\tag{2.7}\label{eq:2.7}\end{equation*}
+
+如果物体处于重力场中,则作用在物体单位体积上的内应力与重力 \(\rho g\) 之和 \(F + \rho g\) 应等于零( \(\rho\) 是密度\footnote{严格地说,物体形变时其密度是会改变的.但在小形变情形计入这种改变只会得到高阶小量,故这种改变不重要.} ), g 是重力加速度矢量, 其方向竖直向下; 在这种情形下, 平衡方程的形式为:
+\begin{equation*}\archiveformula{\frac{\partial \sigma_{i k}}{\partial x_{k}} + \rho g_{i} = 0.}\tag{2.8}\label{eq:2.8}\end{equation*}
+
+至于直接施加于物体表面的外力(通常,它们也是引起物体形变的根源),它们将出现在平衡方程的边界条件中.令P为作用于物体表面单位面积上的外力,于是作用在面元df上的外力是Pdf.平衡时,外力必须与作用在同一面元上的内应力 \(-\sigma_{ik}df_{k}\) 相抵消.于是应当有
+\begin{equation*}\archiveformula{P_{i} \mathrm{d} f - \sigma_{i k} \mathrm{d} f_{k} = 0.}\end{equation*}
+
+把 \(\mathrm{df}_k\) 写为 \(\mathrm{df}_k = n_k\mathrm{df}\) 的形式，这里 \(\pmb{n}\) 是指向表面外法线的单位矢量，由此得
+\begin{equation*}\archiveformula{\sigma_{i k} n_{k} = P_{i}.}\tag{2.9}\label{eq:2.9}\end{equation*}
+
+此即为处于平衡的物体表面应当满足的条件.
+
+我们现在引进一个确定形变物体中应力张量平均值的公式. 为此, 将方程 \eqref{eq:2.7} 乘以 \(x_{k}\) 并对物体整个体积求积分, 便得:
+\begin{equation*}\archiveformula{\int \frac{\partial \sigma_{i l}}{\partial x_{l}} x_{k} \mathrm{d} V = \int \frac{\partial(\sigma_{i l} x_{k})}{\partial x_{l}} \mathrm{d} V - \int \sigma_{i l} \frac{\partial x_{k}}{\partial x_{l}} \mathrm{d} V = 0.}\end{equation*}
+
+把第一个等号右端第一项变换为沿物体表面的积分；第二项的积分中注意 \(\frac{\partial x_k}{\partial x_l} = \delta_{kl}\) ，由此得
+\begin{equation*}\archiveformula{\oint \sigma_{i l} x_{k} \mathrm{d} f_{l} - \int \sigma_{i k} \mathrm{d} V = 0.}\end{equation*}
+
+将式\eqref{eq:2.9}代入上式第一个积分中,即得
+\begin{equation*}\archiveformula{\oint P_{i} x_{k} \mathrm{d} f = \int \sigma_{i k} \mathrm{d} V = V \overline{{{{\sigma}}}}_{i k},}\end{equation*}
+这里 \(V\) 是物体的体积，而 \(\overline{\sigma}_{ik}\) 是在整个物体上应力张量的平均值. 利用关系式 \(\sigma_{ik} = \sigma_{ki}\) ，可以把这个式子写成对称的形式：
+\begin{equation*}\archiveformula{\overline{{{{\sigma}}}}_{i k} = \frac{1}{2 V} \oint (P_{i} x_{k} + P_{k} x_{i}) \mathrm{d} f.}\tag{2.10}\label{eq:2.10}\end{equation*}
+
+于是,应力张量的平均值可以直接由作用于物体的外力来确定,而无需先去求
+
+% Source PDF p. 21
+解平衡方程.
+
+现在让我们返回前面已经作过的对应力张量对称性的证明上来, 这个证明需要进一步准确化. 那里所提的物理条件, 即张量 \(M_{ik}\) 可以只由面积分来表达, 不仅当张量 \(\sigma_{ik}\) 的反对称部分 (即式\eqref{eq:2.3} 中在体积分内的表达式) 为零时能满足, 而且当它们是某一散度, 即
+\begin{equation*}\archiveformula{\sigma_{i k} - \sigma_{k i} = 2 \frac{\partial}{\partial x_{l}} \varphi_{i k l}, \quad \varphi_{i k l} = - \varphi_{k i l}}\tag{2.11}\label{eq:2.11}\end{equation*}
+
+时也能满足. 这里 \(\varphi_{ikl}\) 是对前两个指标为反对称的任意张量. 在这种情形下, 这一张量被表示为导数项 \(\partial u_i / \partial x_k\), 并且相应地, 应力张量中出现了位移矢量的高阶导数项. 我们在这里所讨论的弹性理论中, 所有这些项都应当被看作高阶小量而略去.
+
+然而,原则上重要的是,即使在这些项不略去,应力张量也可以化为对称形式①.问题在于这个张量的定义\eqref{eq:2.1}并不唯一,而允许其它的变换形式
+\begin{equation*}\archiveformula{\tilde{\sigma}_{i k} - \sigma_{i k} = \frac{\partial}{\partial x_{l}} \chi_{i k l}, \quad \chi_{i k l} = - \chi_{i l k},}\tag{2.12}\label{eq:2.12}\end{equation*}
+这里 \(\chi_{ikl}\) 是按后两个角标为反对称的任意张量；显然，用以确定力 \(F\) 的导数 \(\partial \sigma_{ik} / \partial x_k\) 和 \(\partial \tilde{\sigma}_{ik} / \partial x_k\) 是恒等的.如果 \(\sigma_{ik}\) 的反对称部分具有式\eqref{eq:2.11}的形式，则非对称的 \(\sigma_{ik}\) 可以经过这种形式的变换化为对称形式.对称张量具有形式
+\begin{equation*}\archiveformula{\tilde{\sigma}_{i k} = \frac{1}{2} \left(\sigma_{i k} + \sigma_{k i}\right) + \frac{\partial}{\partial x_{l}} \left(\varphi_{i l k} + \varphi_{k l i}\right).}\tag{2.13}\label{eq:2.13}\end{equation*}
+
+实际上，由张量
+\begin{equation*}\archiveformula{\chi_{i k l} = \varphi_{k l i} + \varphi_{i l k} - \varphi_{i k l}}\end{equation*}
+
+容易确认,差 \(\tilde{\sigma}_{ik}-\sigma_{ik}\) 具有式\eqref{eq:2.12}的形式(P.C.Martin,O.Parodi,P.S.Pershan,1972).

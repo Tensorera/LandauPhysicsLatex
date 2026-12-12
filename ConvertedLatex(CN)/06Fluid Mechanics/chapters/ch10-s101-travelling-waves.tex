@@ -1,0 +1,105 @@
+\setcounter{section}{100}\section{一维行波}\label{sec:101}
+
+% Source PDF p. 444
+在 \hyperref[sec:64]{\S~64} 中讨论声波时假设振幅很小, 所以运动方程是线性的, 很容易求解. 例如, \(x \pm ct\) 的函数是这些方程的解 (平面波), 对应于波形不变并以速度 \(c\) 传播的行波 (波形指密度、速度等各种物理量沿波的传播方向的分布). 因为这种波中的速度 \(v\), 密度 \(\rho\) 和压强 \(p\) (以及其余各量) 都是同一个组合 \(x \pm ct\) 的函数, 所以它们可以彼此表示为不显含坐标和时间的函数 (例如 \(p = p(\rho)\), \(v = v(p)\) 等).
+
+如果振幅是任意的, 不再是小量, 这些简单关系就不成立了. 但是研究表明, 在平面波情况下可以求出精确的运动方程的通解, 它推广了适用于小振幅波的近似方程的解 \(f(x \pm ct)\). 为了寻求这种解, 我们将要求在任意振幅波的一般情况下, 速度和密度彼此之间有函数关系.
+
+在没有激波时, 流动是绝热的. 如果气体在某个初始时刻是均匀的 (特别地, 此时 \(s = \text{const}\) ), 则在此之后一直有 \(s = \text{const}\). 下面将这样假设, 于是压强只是密度的函数.
+
+在沿 \(x\) 轴传播的平面声波中, 所有的量都只依赖于 \(x\) 和 \(t\), 而对于速度有 \(v_{x} = v\), \(v_{y} = v_{z} = 0\). 连续性方程为
+\begin{equation*}\archiveformula{\frac{\partial \rho}{\partial t} + \frac{\partial(\rho v)}{\partial x} = 0,}\end{equation*}
+
+欧拉方程为
+\begin{equation*}\archiveformula{\frac{\partial v}{\partial t} + v \frac{\partial v}{\partial x} + \frac{1}{\rho} \frac{\partial p}{\partial x} = 0.}\end{equation*}
+
+因为 v 可以表示为 \(\rho\) 的函数, 我们把这些方程写为以下形式:
+\begin{equation*}\archiveformula{\frac{\partial \rho}{\partial t} + \frac{\mathrm{d} (\rho v)}{\mathrm{d} \rho} \frac{\partial \rho}{\partial x} = 0,}\tag{101.1}\label{eq:101.1}\end{equation*}
+\begin{equation*}\archiveformula{\frac{\partial v}{\partial t} + \left(v + \frac{1}{\rho} \frac{\mathrm{d} p}{\mathrm{d} v}\right) \frac{\partial v}{\partial x} = 0.}\tag{101.2}\label{eq:101.2}\end{equation*}
+
+% Source PDF p. 445
+注意到
+\begin{equation*}\archiveformula{\frac{\partial \rho / \partial t}{\partial \rho / \partial x} = - \left(\frac{\partial x}{\partial t}\right)_{\rho},}\end{equation*}
+
+从 \eqref{eq:101.1} 得到
+\begin{equation*}\archiveformula{\left(\frac{\partial x}{\partial t}\right)_{\rho} = \frac{\mathrm{d} (\rho v)}{\mathrm{d} \rho} = v + \rho \frac{\mathrm{d} v}{\mathrm{d} \rho}.}\end{equation*}
+
+从 \eqref{eq:101.2} 类似地得到
+\begin{equation*}\archiveformula{\left(\frac{\partial x}{\partial t}\right)_{v} = v + \frac{1}{\rho} \frac{\partial p}{\partial v}.}\tag{101.3}\label{eq:101.3}\end{equation*}
+
+但因为 \(\rho\) 的值唯一地确定 \(v\) 的值, 所以在 \(\rho\) 为常数时求导和在 \(v\) 为常数时求导并无区别, 即
+\begin{equation*}\archiveformula{\left(\frac{\partial x}{\partial t}\right)_{\rho} = \left(\frac{\partial x}{\partial t}\right)_{v},}\end{equation*}
+
+于是
+\begin{equation*}\archiveformula{\rho \frac{\mathrm{d} v}{\mathrm{d} \rho} = \frac{1}{\rho} \frac{\mathrm{d} p}{\mathrm{d} v} = \frac{c^{2}}{\rho} \frac{\mathrm{d} \rho}{\mathrm{d} v}.}\end{equation*}
+
+因此，
+\begin{equation*}\archiveformula{\frac{\mathrm{d} v}{\mathrm{d} \rho} = \pm \frac{c}{\rho},}\end{equation*}
+
+从而
+\begin{equation*}\archiveformula{v = \pm \int{\frac{c}{\rho}} \mathrm{d} \rho = \pm \int{\frac{\mathrm{d} p}{\rho c}}.}\tag{101.4}\label{eq:101.4}\end{equation*}
+
+这就给出声波中速度与密度或压强之间的一般关系式\footnote{在小振幅波中有 \(\rho = \rho_0 + \rho'\) ，于是 \eqref{eq:101.4} 在一级近似下给出 \(v = c_0\rho' / \rho_0\) (其中 \(c_{0} = c(\rho_{0})\) )，即通常的公式 \eqref{eq:64.12}.}.
+
+其次, 联立 \eqref{eq:101.3} 和 \eqref{eq:101.4}, 我们写出
+\begin{equation*}\archiveformula{\left(\frac{\partial x}{\partial t}\right)_{v} = v \pm c (v),}\end{equation*}
+或者在积分后写出
+\begin{equation*}\archiveformula{x = t [ v \pm c (v) ] + f (v),}\tag{101.5}\label{eq:101.5}\end{equation*}
+其中 \(f(v)\) 是速度的任意函数, 而 \(c(v)\) 由等式 \eqref{eq:101.4} 确定.
+
+公式 \eqref{eq:101.4}, \eqref{eq:101.5} 就是待求的通解 (最初由 B. 黎曼 (1860) 得到), 这些公式用隐函数方式给出速度 (以及其余各量) 对 \(x\) 和 \(t\) 的函数关系, 即每个时刻的波形. 对于每个确定的 \(v\) 值, 我们有 \(x = at + b\), 即速度具有确定值的点在空间中作等速运动. 在这种意义上, 所得的解是行波. \eqref{eq:101.5} 中的两个符号对应于向 x 轴的正方向和负方向 (相对于气体) 传播的波.
+
+% Source PDF p. 446
+由解 \eqref{eq:101.4}, \eqref{eq:101.5} 描述的流动经常称为简单波, 我们以后将采用这个术语. 在 \hyperref[sec:99]{\S~99} 中研究过的自相似流动是简单波的特殊情形, 它相当于在 \eqref{eq:101.5} 中取函数 \(f(v)\) 为零.
+
+对于多方气体中的简单波, 我们用显函数方式写出上述关系式. 为明确起见, 我们认为在简单波中存在 \(v = 0\) 的点, 这样的情形在各种具体问题中很常见. 因为公式 \eqref{eq:101.4} 与 \eqref{eq:99.6} 相同, 所以类似于公式 \eqref{eq:99.4}—\eqref{eq:99.16} 有
+\begin{equation*}\archiveformula{c = c_{0} \pm \frac{1}{2} (\gamma - 1) v,}\tag{101.6}\label{eq:101.6}\end{equation*}
+\begin{equation*}\archiveformula{\rho = \rho_{0} \left(1 \pm \frac{\gamma - 1}{2} \frac{v}{c_{0}}\right)^{2 / (\gamma - 1)}, \quad p = p_{0} \left(1 \pm \frac{\gamma - 1}{2} \frac{v}{c_{0}}\right)^{2 \gamma / (\gamma - 1)}.}\tag{101.7}\label{eq:101.7}\end{equation*}
+
+把 \eqref{eq:101.6} 代入 \eqref{eq:101.5}, 得到
+\begin{equation*}\archiveformula{x = t \left(\pm c_{0} + \frac{\gamma + 1}{2} v\right) + f (v).}\tag{101.8}\label{eq:101.8}\end{equation*}
+
+有时把这个解写为以下形式更为方便:
+\begin{equation*}\archiveformula{v = F \left[ x - \left(\pm c_{0} + \frac{\gamma + 1}{2} v\right) t \right],}\tag{101.9}\label{eq:101.9}\end{equation*}
+其中 F 仍是任意函数.
+
+从公式 \eqref{eq:101.6}, \eqref{eq:101.7} 可以再次看出 (同 \hyperref[sec:99]{\S~99} 一样), 当速度方向与简单波传播方向 (相对于气体本身) 相反时, 速度的大小是有限的. 对于沿 \(x\) 轴正方向传播的简单波, 我们有
+\begin{equation*}\archiveformula{- v \leqslant \frac{2 c_{0}}{\gamma - 1}.}\tag{101.10}\label{eq:101.10}\end{equation*}
+
+由公式 \eqref{eq:101.4}, \eqref{eq:101.5} 描述的行波与小振幅极限下的行波有重要区别. 波形上的点以速度
+\begin{equation*}\archiveformula{\boldsymbol{u} = \boldsymbol{v} \pm \boldsymbol{c}}\tag{101.11}\label{eq:101.11}\end{equation*}
+
+移动, 可以把它直观地看做两种运动叠加的结果: 扰动以声速相对于气体传播, 而气体本身以速度 \(v\) 运动. 速度 \(u\) 现在是密度的函数, 所以对波形的不同点是不同的. 于是, 在任意振幅平面波的一般情形中并不存在一个确定的处处相同的波速. 既然波形不同点的速度各不相同, 其形状就会随时间而变化.
+
+考虑向 \(x\) 轴正方向传播的波, 这时 \(u = v + c\). 在 \hyperref[sec:99]{\S~99} 中计算过 \(v + c\) 对密度的导数 (见 \eqref{eq:99.10}), 我们已经看到 \(\mathrm{d}u / \mathrm{d}\rho > 0\). 因此, 波形上给定点的密度越大, 其传播速度就越大. 如果用 \(c_0\) 表示密度等于平衡密度 \(\rho_0\) 时的声速, 则在受到压缩的点有 \(\rho > \rho_0\) 和 \(c > c_0\), 而在发生膨胀的点正好相反, \(\rho < \rho_0\), \(c < c_0\).
+
+% Source PDF p. 447
+波形上各点的速度差异导致波形随时间变化：受到压缩的点向前移动更多，而发生膨胀的点落后（\hyperref[fig:80]{图80}(b)）。最后，波形可以变化到这样的程度，以致于曲线 \(\rho(x)\) （当 \(t\) 给定时）不再是单值的，某个 \(x\) 对应三个不同的 \(\rho\) 值（\hyperref[fig:80]{图80}(c)中的虚线）\footnote{波形的这种变化常常称为波形的破碎.}。这种情形在物理上当然是不可能的。其实，在 \(\rho\) 的多值处会形成间断面，于是 \(\rho\) 仍然处处是单值函数（只有间断面本身是例外），波形具有如
+
+\phantomsection\label{fig:80}\archiveimage{0.342}{p0447-2342.jpg}\archivecaption{\hyperref[fig:80]{图80}}
+
+\hyperref[fig:80]{图 80}(c) 中实线所示的形状. 因此, 在每一个波长上都会形成间断面.
+
+这里所讨论的波在间断面形成以后就不再是简单波了。一个显然的原因是，波在这些间断面上发生反射，从而不再是单向行波。所以，关于各量之间存在单值依赖关系的假设一般而言不再成立，而这个假设是整个推理的基础。
+
+如 \hyperref[sec:85]{\S~85} 所述, 间断 (激波) 导致能量耗散, 所以间断的形成导致波的显著衰减, 这从\hyperref[fig:80]{图 80} 直接就可以看出. 当间断形成时, 波形的最高部分仿佛被截掉了. 随着时间的推移和波形的弯曲, 其高度越来越小. 波形振幅的这种降低过程意味着波的逐渐衰减.
+
+从以上讨论显然可以看出，在任何一个简单波中，如果存在密度沿波的传播方向减小的
+
+区域, 则最终一定会形成间断. 不出现间断的唯一情形是: 密度沿简单波的传播方向处处都是单调增加的 (例如, 当活塞沿充满气体的无限长管道向外运动时, 就会形成这样的波, 见本节习题).
+
+尽管简单波在间断形成之后不再适用, 但是可以用解析方法确定间断形成的时间和位置. 我们已经看到, 从数学上讲, 间断之所以产生, 是因为当时间大于某个确定的值 \(t_0\) 时, 简单波中的量 \(p, \rho, v\) 都变为 \(x\) 的多值函数 (对于给定的 \(t\) ), 而这些函数在 \(t < t_0\) 时是单值的. 时间 \(t_0\) 就是间断形成的时间. 以 \(v\) 对 \(x\) 的函数关系为例, 仅用几何方法显然即可看出, 该函数曲线在时刻 \(t_0\) 应当在某一点 \(x = x_0\) 变为竖直的, 然后正好在这个点附近会出现函数的多值性. 这在解析上意味着导数 \((\partial v / \partial x)_t\) 变为无穷大, 即 \((\partial x / \partial v)_t\) 变为零. 同样显而易见的是, 曲线 \(v = v(x)\) 在时刻 \(t_0\) 必须位于竖直切线的两边, 否则函数 \(v(x)\) 在这个时刻就已经变为多值函数了. 换言之, 点 \(x = x_0\) 应当不是函数 \(v(x)\) 的极值点, 而是它的拐点, 所以二阶导数 \((\partial^2 x / \partial v^2)_t\) 也应当为零. 因此, 激波形成的位置和时间可以通过联立求解两个方程来确定:
+% Source PDF p. 448
+\begin{equation*}\archiveformula{\left(\frac{\partial x}{\partial v}\right)_{t} = 0, \quad \left(\frac{\partial^{2} x}{\partial v^{2}}\right)_{t} = 0.}\tag{101.12}\label{eq:101.12}\end{equation*}
+
+对于多方气体, 这些方程是
+\begin{equation*}\archiveformula{t = - \frac{2}{\gamma + 1} f^{\prime} (v), \quad f^{\prime \prime} (v) = 0,}\tag{101.13}\label{eq:101.13}\end{equation*}
+其中 \(f(v)\) 是通解 \eqref{eq:101.8} 中的函数.
+
+如果简单波以静止气体为界, 并且激波正好是在该边界上形成的, 就需要修正这些条件. 在这种情形下, 曲线 \(v = v(x)\) 在间断出现时也必须变为竖直的, 即导数 \((\partial x / \partial v)_t\) 必须为零. 但是, 二阶导数不一定变为零. 这里的第二个条件是速度在静止气体边界上为零, 因而有条件
+\begin{equation*}\archiveformula{\left(\frac{\partial x}{\partial v}\right)_{t} \Big |_{v = 0} = 0.}\end{equation*}
+
+据此即可求出间断面形成时间和位置的显式表达式. 求表达式 \eqref{eq:101.5} 的导数, 得到
+\begin{equation*}\archiveformula{t = - \frac{f^{\prime} (0)}{\alpha_{0}}, \quad x = \pm c_{0} t + f (0),}\tag{101.14}\label{eq:101.14}\end{equation*}
+其中 \(\alpha_0\) 是由公式 \eqref{eq:102.2} 定义的量 \(\alpha\) 在 \(v = 0\) 时的值. 对于多方气体,
+\begin{equation*}\archiveformula{t = - \frac{2 f^{\prime} (0)}{\gamma + 1}.}\tag{101.15}\label{eq:101.15}\end{equation*}

@@ -1,0 +1,62 @@
+\setcounter{section}{0}\section{The strain tensor}\label{sec:1}
+
+% Source PDF p. 11
+THE mechanics of solid bodies, regarded as continuous media, forms the content of the theory of elasticity.\footnote{The basic equations of elasticity theory were established in the 1820's by CAUCHY and by POISSON. ‡ In accordance with the usual rule, we omit the sign of summation over vector and tensor suffixes. Summation over the values 1, 2, 3 is understood with respect to all suffixes which appear twice in a given term.}
+
+Under the action of applied forces, solid bodies exhibit deformation to some extent, i.e. they change in shape and volume. The deformation of a body is described mathematically in the following way. The position of any point in the body is defined by its radius vector \(\mathbf{r}\) (with components \(x_{1} = x\), \(x_{2} = y\), \(x_{3} = z\) ) in some co-ordinate system. When the body is deformed, every point in it is in general displaced. Let us consider some particular point; let its radius vector before the deformation be \(\mathbf{r}\), and after the deformation have a different value \(\mathbf{r}'\) (with components \(x'_{i}\) ). The displacement of this point due to the deformation is then given by the vector \(\mathbf{r}' - \mathbf{r}\), which we shall denote by \(\mathbf{u}\):
+\begin{equation*}\archiveformula{u_{i} = x_{i}^{\prime} - x_{i}.}\tag{1.1}\label{eq:1.1}\end{equation*}
+
+The vector \(\mathbf{u}\) is called the displacement vector. The co-ordinates \(x'_{i}\) of the displaced point are, of course, functions of the co-ordinates \(x_{i}\) of the point before displacement. The displacement vector \(u_{i}\) is therefore also a function of the co-ordinates \(x_{i}\). If the vector \(\mathbf{u}\) is given as a function of \(x_{i}\), the deformation of the body is entirely determined.
+
+When a body is deformed, the distances between its points change. Let us consider two points very close together. If the radius vector joining them before the deformation is \(dx_{i}\), the radius vector joining the same two points in the deformed body is \(dx'_{i} = dx_{i} + du_{i}\). The distance between the points is \(dl = \sqrt{(dx_{1}^{2} + dx_{2}^{2} + dx_{3}^{2})}\) before the deformation, and \(dl' = \sqrt{(d{x'}_{1}^{2} + d{x'}_{2}^{2} + d{x'}_{3}^{2})}\) after it. Using the general summation rule,‡ we can write \(dl^{2} = dx_{i}^{2}\), \((dl')^{2} = (dx'_{i})^{2} = (dx_{i} + du_{i})^{2}\). Substituting \(du_{i} = (\partial u_{i}/\partial x_{k})dx_{k}\), we can write
+\begin{equation*}\archiveformula{\mathrm{d} l^{\prime 2} = \mathrm{d} l^{2} + 2 \frac{\partial u_{i}}{\partial x_{k}} \mathrm{d} x_{i} \mathrm{d} x_{k} + \frac{\partial u_{i}}{\partial x_{k}} \frac{\partial u_{i}}{\partial x_{l}} \mathrm{d} x_{k} \mathrm{d} x_{l}.}\end{equation*}
+
+Since the summation is taken over both suffixes i and k in the second term on the right, we can put \((\partial u_{i}/\partial x_{k})\mathrm{d}x_{i}\mathrm{d}x_{k} = (\partial u_{k}/\partial x_{i})\mathrm{d}x_{i}\mathrm{d}x_{k}\). In the third term, we interchange the suffixes \(i\) and \(l\). Then \(\mathrm{d}{l'}^2\) takes the final form
+
+\archivenote{1*}
+% Source PDF p. 12
+\begin{equation*}\archiveformula{\mathrm{d} l^{\prime 2} = \mathrm{d} l^{2} + 2 u_{i k} \mathrm{d} x_{i} \mathrm{d} x_{k},}\tag{1.2}\label{eq:1.2}\end{equation*}
+where the tensor \(u_{ik}\) is defined as
+\begin{equation*}\archiveformula{u_{i k} = \frac{1}{2} \left(\frac{\partial u_{i}}{\partial x_{k}} + \frac{\partial u_{k}}{\partial x_{i}} + \frac{\partial u_{l}}{\partial x_{i}} \frac{\partial u_{l}}{\partial x_{k}}\right).}\tag{1.3}\label{eq:1.3}\end{equation*}
+
+These expressions give the change in an element of length when the body is deformed.
+
+The tensor \(u_{ik}\) is called the strain tensor. We see from its definition that it is symmetrical, i.e.
+
+\begin{equation*}\archiveformula{u_{i k} = u_{k i}.}\tag{1.4}\label{eq:1.4}\end{equation*}
+
+This result has been obtained by writing the term \(2(\partial u_{i}/\partial x_{k})dx_{i}dx_{k}\) in \(d{l'}^{2}\) in the explicitly symmetrical form
+\begin{equation*}\archiveformula{\left(\frac{\partial u_{i}}{\partial x_{k}} + \frac{\partial u_{k}}{\partial x_{i}}\right) d x_{i} d x_{k}.}\end{equation*}
+
+Like any symmetrical tensor, \(u_{ik}\) can be diagonalised at any given point. This means that, at any given point, we can choose co-ordinate axes (the principal axes of the tensor) in such a way that only the diagonal components \(u_{11}, u_{22}, u_{33}\) of the tensor \(u_{ik}\) are different from zero. These components, the principal values of the strain tensor, will be denoted by \(u^{(1)}, u^{(2)}, u^{(3)}\). It should be remembered, of course, that, if the tensor \(u_{ik}\) is diagonalised at any point in the body, it will not in general be diagonal at any other point.
+
+If the strain tensor is diagonalised at a given point, the element of length \eqref{eq:1.2} near it becomes
+\begin{equation*}\archiveformula{\begin{array}{c} \mathrm{d} l^{\prime 2} = (\delta_{i k} + 2 u_{i k}) \mathrm{d} x_{i} \mathrm{d} x_{k} \\ = (1 + 2 u^{(1)}) \mathrm{d} x_{1}^{2} + (1 + 2 u^{(2)}) \mathrm{d} x_{2}^{2} + (1 + 2 u^{(3)}) \mathrm{d} x_{3}^{2}. \end{array}}\end{equation*}
+
+We see that the expression is the sum of three independent terms. This means that the strain in any volume element may be regarded as composed of independent strains in three mutually perpendicular directions, namely those of the principal axes of the strain tensor. Each of these strains is a simple extension (or compression) in the corresponding direction: the length \(dx_{1}\) along the first principal axis becomes \(dx'_{1} = \sqrt{(1 + 2u^{(1)})} dx_{1}\), and similarly for the other two axes. The quantity \(\sqrt{(1 + 2u^{(i)})} - 1\) is consequently equal to the relative extension \((\mathrm{d}x'_{i} - \mathrm{d}x_{i})/\mathrm{d}x_{i}\) along the ith principal axis.
+
+In almost all cases occurring in practice, the strains are small. This means that the change in any distance in the body is small compared with the distance itself. In other words, the relative extensions are small compared with unity. In what follows we shall suppose that all strains are small.
+
+If a body is subjected to a small deformation, all the components of the strain tensor are small, since they give, as we have seen, the relative changes in lengths in the body. The displacement vector \(u_{i}\), however, may sometimes be large, even for small strains. For example, let us consider a long thin rod. Even for a large deflection, in which the ends of the rod move a considerable distance, the extensions and compressions in the rod itself will be small.
+
+% Source PDF p. 13
+Except in such special cases,\footnote{Which include, besides deformations of thin rods, those of thin plates to form cylindrical surfaces.} the displacement vector for a small deformation is itself small. For it is evident that a three-dimensional body (i.e. one whose dimension in no direction is small) cannot be deformed in such a way that parts of it move a considerable distance without the occurrence of considerable extensions and compressions in the body.
+
+Thin rods will be discussed in Chapter II. In other cases \(u_{i}\) is small for small deformations, and we can therefore neglect the last term in the general expression \eqref{eq:1.3}, as being of the second order of smallness. Thus, for small deformations, the strain tensor is given by
+\begin{equation*}\archiveformula{u_{i k} = \frac{1}{2} \left(\frac{\partial u_{i}}{\partial x_{k}} + \frac{\partial u_{k}}{\partial x_{i}}\right).}\tag{1.5}\label{eq:1.5}\end{equation*}
+
+The relative extensions of the elements of length along the principal axes of the strain tensor (at a given point) are, to within higher-order quantities, \(\sqrt{(1+2u^{(i)})}-1\approx u^{(i)}\), i.e. they are the principal values of the tensor \(u_{ik}\).
+
+Let us consider an infinitesimal volume element dV, and find its volume \(dV'\) after the deformation. To do so, we take the principal axes of the strain tensor, at the point considered, as the co-ordinate axes. Then the elements of length \(dx_{1}\), \(dx_{2}\), \(dx_{3}\) along these axes become, after the deformation, \(dx'_{1} = (1 + u^{(1)}) \, dx_{1}\), etc. The volume dV is the product \(dx_{1} \, dx_{2} \, dx_{3}\), while \(dV'\) is \(dx'_{1} \, dx'_{2} \, dx'_{3}\). Thus \(dV' = dV(1 + u^{(1)})(1 + u^{(2)})(1 + u^{(3)})\). Neglecting higher-order terms, we therefore have \(dV' = dV(1 + u^{(1)} + u^{(2)} + u^{(3)})\). The sum \(u^{(1)} + u^{(2)} + u^{(3)}\) of the principal values of a tensor is well known to be invariant, and is equal to the sum of the diagonal components \(u_{ii} = u_{11} + u_{22} + u_{33}\) in any co-ordinate system. Thus
+\begin{equation*}\archiveformula{\mathrm{d} V^{\prime} = \mathrm{d} V (1 + u_{i i}).}\tag{1.6}\label{eq:1.6}\end{equation*}
+
+We see that the sum of the diagonal components of the strain tensor is the relative volume change \((\mathrm{d}V' - \mathrm{d}V) / \mathrm{d}V\).
+
+It is often convenient to use the components of the strain tensor in spherical or cylindrical co-ordinates. We give here, for reference, the corresponding formulae, which express the components in terms of the derivatives of the components of the displacement vector in the same co-ordinates. In spherical co-ordinates r, \(\theta\), \(\phi\), we have
+\begin{equation*}\archiveformula{u_{r r} = \frac{\partial u_{r}}{\partial r}, \quad u_{\theta \theta} = \frac{1}{r} \frac{\partial u_{\theta}}{\partial \theta} + \frac{u_{r}}{r}, \quad u_{\phi \phi} = \frac{1}{r \sin \theta} \frac{\partial u_{\phi}}{\partial \phi} + \frac{u_{\theta}}{r} \cot \theta + \frac{u_{r}}{r},}\end{equation*}
+\begin{equation*}\archiveformula{2 u_{\theta \phi} = \frac{1}{r} \left(\frac{\partial u_{\phi}}{\partial \theta} - u_{\phi} \cot \theta\right) + \frac{1}{r \sin \theta} \frac{\partial u_{\theta}}{\partial \phi}, \quad 2 u_{r \theta} = \frac{\partial u_{\theta}}{\partial r} - \frac{u_{\theta}}{r} + \frac{1}{r} \frac{\partial u_{r}}{\partial \theta},}\tag{1.7}\label{eq:1.7}\end{equation*}
+\begin{equation*}\archiveformula{2 u_{\phi r} = \frac{1}{r \sin \theta} \frac{\partial u_{r}}{\partial \phi} + \frac{\partial u_{\phi}}{\partial r} - \frac{u_{\phi}}{r}.}\end{equation*}
+
+% Source PDF p. 14
+In cylindrical co-ordinates r, \(\phi\), z,
+\begin{equation*}\archiveformula{\begin{array}{c} u_{r r} = \frac{\partial u_{r}}{\partial r}, \quad u_{\phi \phi} = \frac{1}{r} \frac{\partial u_{\phi}}{\partial \phi} + \frac{u_{r}}{r}, \quad u_{z z} = \frac{\partial u_{z}}{\partial z}, \\ 2 u_{\phi z} = \frac{1}{r} \frac{\partial u_{z}}{\partial \phi} + \frac{\partial u_{\phi}}{\partial z}, \quad 2 u_{r z} = \frac{\partial u_{r}}{\partial z} + \frac{\partial u_{z}}{\partial r}, \\ 2 u_{r \phi} = \frac{\partial u_{\phi}}{\partial r} - \frac{u_{\phi}}{r} + \frac{1}{r} \frac{\partial u_{r}}{\partial \phi}. \end{array}}\tag{1.8}\label{eq:1.8}\end{equation*}

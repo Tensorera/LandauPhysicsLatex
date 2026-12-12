@@ -1,0 +1,55 @@
+\archiveproblems{电子热导率}
+
+% Source PDF p. 245
+等离体中的热流由电子和离子两部分贡献组成;让我们首先考虑前者. 电子对热流的贡献按下列积分
+\begin{equation*}\archiveformula{\boldsymbol{q}_{\mathrm{e}} = \frac{m}{2} \int v^{2} \boldsymbol{v} \delta f_{\mathrm{e}} \mathrm{d}^{3} p}\tag{59.19}\label{eq:59.19}\end{equation*}
+
+计算. 相对于 \(1 / \omega_{Be}\) 的一级近似下, 将\eqref{eq:59.5}代入给出
+\begin{equation*}\archiveformula{\boldsymbol{q}_{\mathrm{e}}^{(1)} = - \frac{m}{2 \omega_{B \mathrm{e}}} \left(\left[ \boldsymbol{b} \times \nabla_{\perp} \right] \cdot \langle \boldsymbol{v}) \boldsymbol{v} v^{2} \right\rangle N_{\mathrm{e}} = - \frac{m}{6 \omega_{B \mathrm{e}}} \left[ \boldsymbol{b} \times \nabla_{\perp} \right] N_{\mathrm{e}} \left\langle v^{4} \right\rangle ,}\end{equation*}
+由此
+\begin{equation*}\archiveformula{\boldsymbol{q}_{\mathrm{e}}^{(1)} = - \frac{5 c}{2 e B} [ \boldsymbol{b} \times \nabla_{\perp} ] P_{\mathrm{e}} T = - \frac{w_{\mathrm{e}}}{e} \boldsymbol{j}^{(1)} - \frac{5 c P_{\mathrm{e}}}{2 e B} [ \boldsymbol{b} \times \nabla_{\perp} T ],}\tag{59.20}\label{eq:59.20}\end{equation*}
+其中 \(w_{e} = 5T / 2\) 是每个电子的焓．与\eqref{eq:58.14}中系数 \(\mathcal{L}\) 的定义比较表明
+\begin{equation*}\archiveformula{\mathcal{L}_{\mathrm{e}} = - \frac{5 c N_{\mathrm{e}} T}{2 e B^{2}}.}\tag{59.21}\label{eq:59.21}\end{equation*}
+
+在高一级近似, 积分\eqref{eq:59.19}要用分布函数\eqref{eq:59.11}来计算. 然而, ei 和 ee 碰撞都对热流有贡献. 对于前者, 我们再次应用\eqref{eq:59.11}和\eqref{eq:59.12}, 得到
+\begin{equation*}\archiveformula{\boldsymbol{q}_{\mathrm{e}}^{(\mathrm{ei})} = - \frac{m N_{\mathrm{e}}}{6 \omega_{B \mathrm{e}}^{2}} \nabla_{\perp} \left\langle v^{4} \nu_{\mathrm{ei}} (v) \right\rangle ,}\end{equation*}
+由此
+\begin{equation*}\archiveformula{\boldsymbol{q}_{\mathrm{e}}^{(\mathrm{ei})} = - \frac{4 \sqrt{2 \pi}}{3} \frac{z e^{4} N_{\mathrm{e}} L_{\mathrm{e}}}{m^{3 / 2} \omega_{\mathrm{Be}}^{2}} \nabla_{\perp} \frac{P_{\mathrm{e}}}{\sqrt{T}},}\tag{59.22}\label{eq:59.22}\end{equation*}
+
+然而,为了由此求得热导率 \(\kappa_{\perp}\) 的相应部分,我们还必须考虑到条件 \(j=j^{(1)}+j^{(2)}=0\),因为按\eqref{eq:58.14}, \(\kappa_{\perp}\) 是用没有电流情况下的热流来定义的.用\eqref{eq:59.7}和\eqref{eq:59.13},我们发现这个条件意味着压强和温度梯度之间的下列关系:
+\begin{equation*}\archiveformula{\frac{c}{B} (\boldsymbol{b} \times \nabla_{\perp} P_{\mathrm{e}}) = \frac{e N_{\mathrm{e}} \nu_{\mathrm{ei}}}{\sqrt{2 \pi} m \omega_{B \mathrm{e}}^{2}} \nabla_{\perp} T}\end{equation*}
+
+(在计算中,我们处处忽略高于 \(1/\omega_{Be}\) 二阶的项).应用这个关系来计算和式 \(q_{e}^{(1)}+q_{e}^{(ei)}\),我们求得
+\begin{equation*}\archiveformula{\kappa_{\perp e}^{(e i)} = \frac{13}{6 \sqrt{2 \pi}} \frac{N_{e} T \nu_{e i}}{m \omega_{B e}^{2}}.}\tag{59.23}\label{eq:59.23}\end{equation*}
+
+这个公式具有简单物理意义．热导率在数量级上必须是 \(\kappa_{\perp} \sim C_e D_\perp\) ，其中 \(C_e \sim N_e\) 是单位体积电子的热容，而 \(D_\perp\) 是横越磁场的电子扩散系数．后者又可估计为 \(\langle (\Delta x)^2\rangle /\delta t\) ，其中 \(\langle (\Delta x)^2\rangle\) 是时间 \(\delta t\) 内的方均位移．在磁场中，横向位移仅归因于碰撞，而电子移动距离 \(\sim r_{Be}\) 因此 \(D_{\perp}\sim \nu_{\mathrm{ei}}r_{Be}^{2}\) ，这导致\eqref{eq:59.23}.
+
+% Source PDF p. 246
+现在让我们讨论来自 ee 碰撞的贡献. 这里的计算更加繁冗费力, 我们将仅叙述其概要.
+
+在方程\eqref{eq:59.11}中,现在 I 要理解为线性化朗道碰撞积分:
+\begin{equation*}\archiveformula{I_{e e} (\delta f_{e}) = - \nabla_{p} \cdot \boldsymbol{s}^{(e e)},}\end{equation*}
+其中
+\begin{equation*}\archiveformula{s_{\alpha}^{(e e)} = 2 \pi e^{4} L_{e} \int \frac{w^{2} \delta_{\alpha \beta} - w_{\alpha} w_{\beta}}{w^{3}} \times}\tag{59.24}\label{eq:59.24}\end{equation*}
+\begin{equation*}\archiveformula{\times \left\{f_{0 e} \frac{\partial \delta f_{e}^{\prime}}{\partial p_{\beta}^{\prime}} + \delta f_{e} \frac{\partial f_{0 e}^{\prime}}{\partial p_{\beta}^{\prime}} - f_{0 e}^{\prime} \frac{\partial \delta f_{e}}{\partial p_{\beta}} - \delta f_{e}^{\prime} \frac{\partial f_{0 e}}{\partial p_{\beta}} \right\} d^{3} p^{\prime},}\end{equation*}
+而 \(w = v - v'\). 用这个分布函数, 积分\eqref{eq:59.19}经过分部积分后变成
+\begin{equation*}\archiveformula{\boldsymbol{q}_{\mathrm{e}}^{(\mathrm{ee})} = \frac{1}{2 \omega_{B \mathrm{e}}^{2}} \int \left\{\boldsymbol{v}^{2} \boldsymbol{s}^{(\mathrm{ee})} + 2 \boldsymbol{v} (\boldsymbol{v} \cdot \boldsymbol{s}^{(\mathrm{ee})}) \right\} \mathrm{d}^{3} p.}\tag{59.25}\label{eq:59.25}\end{equation*}
+
+这个公式中的系数要写成使得\eqref{eq:59.24}中 \(\delta f_{\mathrm{e}}\) 现在应理解为函数 \((\pmb {v}\cdot \nabla_{\perp})f_{0\mathrm{e}}\) ，同时求导 \(\nabla_{\perp}\) 只须应用于麦克斯韦分布 \(f_{0\mathrm{e}}\) 的指数函数中的温度 \(T\) ：
+\begin{equation*}\archiveformula{(\boldsymbol{v} \cdot \nabla_{\perp}) f_{0 \mathrm{e}} \rightarrow f_{0 \mathrm{e}} \frac{m v^{2}}{2 T^{2}} (\boldsymbol{v} \cdot \nabla_{\perp} T);}\end{equation*}
+而来自对指数函数前系数的求导的项相消掉了\footnote{根据 \hyperref[sec:6]{\S~6} 中特别提到的一般性质, 这是显然的: 对形式为 \(vf_{0}\) 的函数, 同类粒子的碰撞积分为零.}.
+
+经过简单但是冗长的计算后, 将积分 \eqref{eq:59.25} 变成 = \(\kappa_{\perp e}^{(ee)} \cdot \nabla_{\perp} T\) 形式, 其中\footnote{这里并不出现压强梯度,因而无需利用条件 j=0 来消去它.}
+\begin{equation*}\archiveformula{\kappa_{\perp e}^{(e e)} = \frac{\pi L_{e} e^{4}}{3 T^{2} \omega_{B e}^{2}} \int \left\{w V^{2} + \frac{(w \cdot V)^{2}}{w} + \dots \right\} f_{0 e} (p) f_{0 e} \left(p^{\prime}\right) d^{3} p d^{3} p^{\prime},}\end{equation*}
+
+\(w = v - v', V = (v + v') / 2\) ，而括号中的…代表含 \(w \cdot V\) 奇幂的项，它们积分后变为零。注意到
+\begin{equation*}\archiveformula{f_{0 \mathrm{e}} (p) f_{0 \mathrm{e}} (p^{\prime}) \propto \exp \left(- \frac{m V^{2}}{T} - \frac{m w^{2}}{4 T}\right),}\end{equation*}
+
+并完成对 \(\mathrm{d}^3 p\mathrm{d}^3 p'\) 的积分，最后我们有
+\begin{equation*}\archiveformula{\kappa_{\perp e}^{(e e)} = \frac{2}{3 \sqrt{\pi}} \frac{N_{e} T \nu_{e e}}{m \omega_{B e}^{2}},}\tag{59.26}\label{eq:59.26}\end{equation*}
+其中
+\begin{equation*}\archiveformula{\nu_{\mathrm{ee}} = \frac{4 \pi e^{4} N_{e} L_{e}}{m^{1 / 2} T^{3 / 2}}.}\tag{59.27}\label{eq:59.27}\end{equation*}
+
+% Source PDF p. 247
+因此对横向热导率的电子总贡献是
+\begin{equation*}\archiveformula{\kappa_{\perp e} = \frac{2 N_{e} T \nu_{e e}}{3 \sqrt{\pi} m \omega_{B e}^{2}} \left(1 + \frac{13}{4} z\right).}\tag{59.28}\label{eq:59.28}\end{equation*}

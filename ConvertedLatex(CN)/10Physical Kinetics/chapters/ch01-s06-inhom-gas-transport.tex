@@ -1,0 +1,98 @@
+\setcounter{section}{5}\section{微弱不均匀气体的动理方程}\label{sec:6}
+
+% Source PDF p. 28
+为了考虑到微弱不均匀气体中的耗散过程(热传导和黏性), 我们必须(超出上节所讨论过的近似而)求助于高一级近似. 我们不再认为气体每个区域中的分布函数就是局域平衡分布 \(f_{0}\) 而认为是f, 并设f对 \(f_{0}\) 有微小偏差, 且令
+\begin{equation*}\archiveformula{f = f_{0} + \delta f, \quad \delta f = - \frac{\partial f_{0}}{\partial \varepsilon} \chi (\Gamma) = \frac{1}{T} f_{0} \chi ,}\tag{6.1}\label{eq:6.1}\end{equation*}
+% Source PDF p. 29
+其中 \(\delta f\) 是一个小校正 \((\delta f << f_0)\) 。上述表达形式是适当的，从其中可分出因子 \(-\partial f_0 / \partial \varepsilon\) ；对于玻尔兹曼分布，这个导数与 \(f_0\) 本身仅相差一个因数 \(1/T\) 。校正 \(\delta f\) 原则上必须通过求解关于校正的线性化方程而确定\footnote{动理方程的这个求解方法应归于恩斯库格(D. Enskog(1917)).}。
+
+函数 \(\chi\) 不仅必须满足动理方程本身，而且还必须满足某些附加条件。原因是： \(f_0\) 是相应于气体的粒子数密度，能量密度和动量密度（有关体积元中）为给定值的平衡分布函数，即，相应于积分
+\begin{equation*}\archiveformula{\int f_{0} \mathrm{d} \Gamma , \quad \int \varepsilon f_{0} \mathrm{d} \Gamma , \quad \int p f_{0} \mathrm{d} \Gamma}\tag{6.2}\label{eq:6.2}\end{equation*}
+为给定值的平衡分布函数．非平衡分布函数\eqref{eq:6.1}必须对这些量给出相同值，即，用 \(f\) 和 \(f_{0}\) 时，积分值必须相同．因此，函数 \(\chi\) 必须满足条件
+\begin{equation*}\archiveformula{\int f_{0} \chi \mathrm{d} \Gamma = 0, \quad \int f_{0} \chi \varepsilon \mathrm{d} \Gamma = 0, \quad \int f_{0} \chi p \mathrm{d} \Gamma = 0.}\tag{6.3}\label{eq:6.3}\end{equation*}
+
+必须强调指出，在非平衡气体中，即使温度的概念，仅当对积分\eqref{eq:6.2}赋予特定值时，才变成明确的。仅当气体作为整体处于完全平衡时，这个概念才变得完全严格，为了在非平衡气体中定义温度需要有补充条件，它或许是这些值的具体规定。
+
+让我们首先变换动理方程\eqref{eq:3.8}中的碰撞积分。当将函数\eqref{eq:6.1}代入时，不含小校正 \(\chi\) 的项相消，因为平衡分布使碰撞积分为零。一级项给出
+\begin{equation*}\archiveformula{C (f) = \frac{f_{0}}{T} I (\chi),}\tag{6.4}\label{eq:6.4}\end{equation*}
+其中 \(I(\chi)\) 表示线性积分算符：
+\begin{equation*}\archiveformula{I (\chi) = \int w^{\prime} f_{01} \left(\chi^{\prime} + \chi_{1}^{\prime} - \chi - \chi_{1}\right) d \Gamma_{1} d \Gamma^{\prime} d \Gamma_{1}^{\prime}.}\tag{6.5}\label{eq:6.5}\end{equation*}
+这里我们应用了方程 \(f_{0}f_{01}=f'_{0}f'_{01}\) ；因子 \(f_{0}\) 可以放到积分号外面，因为这里没有对d\(Γ\)的积分.
+
+我们注意到,对于以下函数:
+\begin{equation*}\archiveformula{\chi = \text{ const }, \quad \chi = \text{ const } \cdot \varepsilon , \quad \chi = p \cdot \delta V,}\tag{6.6}\label{eq:6.6}\end{equation*}
+
+积分\eqref{eq:6.5}恒为零,其中 \(\delta V\) 是恒定矢量;对于第二和第三个函数,这个结果是从每次碰撞中能量和动量守恒得出的. 函数\eqref{eq:6.6}不依赖于时间和坐标,所以也满足动理方程本身.
+
+这些解的来源是简单的。动理方程对于具有任何(恒定)粒子密度和温度的平衡分布函数是恒等地得到满足的。因此，对于当密度改变 \(\delta N\) 引起的小校正
+% Source PDF p. 30
+\begin{equation*}\archiveformula{\delta f = \frac{\partial f_{0}}{\partial N} \delta N = f_{0} \frac{\delta N}{N},}\end{equation*}
+
+方程也必然得到满足,这给出\eqref{eq:6.6}的第一个解. 类似地,对于当温度 T 改变一恒定小量 \(\delta T\) 所引起的增量
+\begin{equation*}\archiveformula{\delta f = \frac{\partial f_{0}}{\partial T} \delta T,}\end{equation*}
+
+方程也必然得到满足。导数 \(\partial f_0 / \partial T\) 由 \(\mathrm{const} \times f_0\) （对 \(f_0\) 中归一化因数求导引起的）的一项和正比于 \(\varepsilon f_0\) 的一项构成；这给出\eqref{eq:6.6}的第二个解。第三个解表达伽利略相对性原理；平衡分布函数必须满足任何其它惯性参考系中的动理方程。当我们变换到相对于原参考系以恒定小速度 \(\delta V\) 运动的参考系时，分子的速度 \(\pmb{v}\) 变成 \(\pmb{v} + \delta V\) ，因此分布函数得到增量
+\begin{equation*}\archiveformula{\delta f = \frac{\partial f_{0}}{\partial \boldsymbol{v}} \cdot \delta \boldsymbol{V} = - \frac{f_{0}}{T} \boldsymbol{p} \cdot \delta \boldsymbol{V},}\end{equation*}
+
+相应于\eqref{eq:6.6}的第三个解．通过应用\eqref{eq:6.3}的三个条件排除了\eqref{eq:6.6}这样的“寄生”解.
+
+我们将对动理方程的左边以一般方式进行变换,使它适用于热传导和黏性这两种情况. 这就是我们容许气体中出现宏观性质的梯度,包括宏观速度 V 的梯度.
+
+静止气体 \((V = 0)\) 中的平衡分布函数是玻尔兹曼分布，我们写成
+\begin{equation*}\archiveformula{f_{0} = \exp \left(\frac{\mu - \varepsilon (\Gamma)}{T}\right),}\tag{6.7}\label{eq:6.7}\end{equation*}
+其中 \(\mu\) 是气体的化学势. 如在 \hyperref[sec:5]{\S~5} 中早已注意到的, 运动气体中的分布与 \eqref{eq:6.7} 仅相差速度的伽利略变换. 为了明确地写出这个函数, 我们从分子的总能 \(\varepsilon(\Gamma)\) 中分出其平动的动能:
+\begin{equation*}\archiveformula{\varepsilon (\Gamma) = \frac{m v^{2}}{2} + \varepsilon_{\mathrm{int}};}\tag{6.8}\label{eq:6.8}\end{equation*}
+
+内部运动能 \(\varepsilon_{int}\) 包括分子的转动能和振动能. 用 v - V 代替 v, 我们求得运动气体中的玻尔兹曼分布为
+\begin{equation*}\archiveformula{f_{0} = \exp \left(\frac{\mu - \varepsilon_{\text{ int }}}{T}\right) \exp \left(- \frac{m (\boldsymbol{v} - \boldsymbol{V})^{2}}{2 T}\right).}\tag{6.9}\label{eq:6.9}\end{equation*}
+
+在微弱不均匀气体中,由于通过气体时(和时间进程中)其宏观性质:速度 V, 温度 T 和压强 P(以及化学势 \(\mu\) ) 的变化, \(f_{0}\) 依赖于坐标和时间. 因为假设这些量的梯度很小,(在这样的近似下) 动理方程左边的 f 用 \(f_{0}\) 代替就足够了.
+
+注意到我们真正感兴趣的动理系数并不依赖于速度 V，从而计算可以稍微简化。因此只要考虑气体中任何一点就够了，所以我们可选择 V 为零（当然，其
+
+% Source PDF p. 31
+导数不为零)的点.
+
+将表达式\eqref{eq:6.9}对时间求导数,然后令 V=0,我们得到
+\begin{equation*}\archiveformula{\frac{T}{f_{0}} \frac{\partial f_{0}}{\partial t} = \left[ \left(\frac{\partial \mu}{\partial T}\right)_{P} - \frac{\mu - \varepsilon (\Gamma)}{T} \right] \frac{\partial T}{\partial t} + \left(\frac{\partial \mu}{\partial P}\right)_{T} \frac{\partial P}{\partial t} + m \boldsymbol{v} \cdot \frac{\partial V}{\partial t}.}\end{equation*}
+
+利用熟知的热力学公式，
+\begin{equation*}\archiveformula{\left(\frac{\partial \mu}{\partial T}\right)_{P} = - s, \quad \left(\frac{\partial \mu}{\partial P}\right)_{T} = \frac{1}{N}, \quad \mu = w - T s,}\end{equation*}
+其中 w, s 和 1/N 是每个气体粒子的焓、熵和体积，因此
+\begin{equation*}\archiveformula{\frac{T}{f_{0}} \frac{\partial f_{0}}{\partial t} = \frac{\varepsilon (\Gamma) - w}{T} \frac{\partial T}{\partial t} + \frac{1}{N} \frac{\partial P}{\partial t} + m \boldsymbol{v} \cdot \frac{\partial V}{\partial t}.}\tag{6.10}\label{eq:6.10}\end{equation*}
+
+类似地\footnote{公式中下标 \(\alpha, \beta, \cdots\) 取值 1, 2, 3，分别对应于矢量和张量沿 x, y, z 轴的分量。当一个希腊字母下标在任何一项中出现两次时，总是理解为对所有 1, 2, 3 的值求和。这种下标有时称为傀标。——译者注。}，
+\begin{equation*}\archiveformula{\frac{T}{f_{0}} \boldsymbol{v} \cdot \nabla f_{0} = \frac{\varepsilon (\Gamma) - w}{T} \boldsymbol{v} \cdot \nabla T + \frac{1}{N} \boldsymbol{v} \cdot \nabla P + m v_{\alpha} v_{\beta} V_{\alpha \beta},}\tag{6.11}\label{eq:6.11}\end{equation*}
+其中为简洁起见,引进
+\begin{equation*}\archiveformula{V_{\alpha \beta} = \frac{1}{2} \left(\frac{\partial V_{\alpha}}{\partial x_{\beta}} + \frac{\partial V_{\beta}}{\partial x_{\alpha}}\right), \quad V_{\alpha \alpha} = \nabla \cdot \boldsymbol{V};}\tag{6.12}\label{eq:6.12}\end{equation*}
+
+在\eqref{eq:6.11}最后一项中,我们曾作了恒等替换
+\begin{equation*}\archiveformula{v_{\alpha} v_{\beta} \frac{\partial V_{\beta}}{\partial x_{\alpha}} = v_{\alpha} v_{\beta} V_{\alpha \beta}.}\end{equation*}
+
+动理方程的左边可通过将表达式\eqref{eq:6.10}和\eqref{eq:6.11}相加而求得。同时，宏观量对时间的所有导数都可通过理想(无黏性和不传热)介质的方程用其空间梯度来表达；这里把耗散项包括在内会导致高阶小量。在 \(V = 0\) 的点，欧拉方程给出
+\begin{equation*}\archiveformula{\frac{\partial \boldsymbol{V}}{\partial t} = - \frac{1}{\rho} \nabla P = - \frac{1}{N m} \nabla P.}\tag{6.13}\label{eq:6.13}\end{equation*}
+
+在同一点，连续性方程给出 \(\partial N / \partial t = -N\nabla \cdot V\) ，或者
+\begin{equation*}\archiveformula{\frac{1}{N} \frac{\partial N}{\partial t} = \frac{1}{P} \frac{\partial P}{\partial t} - \frac{1}{T} \frac{\partial T}{\partial t} = - \nabla \cdot V,}\tag{6.14}\label{eq:6.14}\end{equation*}
+这里用了理想气体的物态方程 \(N = P / T\) 。最后，由熵守恒方程 \(\partial s / \partial t + V \cdot \nabla s = 0\) ，给出 \(\partial s / \partial t = 0\) ，或者
+\begin{equation*}\archiveformula{\frac{c_{e}}{T} \frac{\partial T}{\partial t} - \frac{1}{P} \frac{\partial P}{\partial t} = 0,}\tag{6.15}\label{eq:6.15}\end{equation*}
+其中用了热力学公式
+% Source PDF p. 32
+\begin{equation*}\archiveformula{\left(\frac{\partial s}{\partial T}\right)_{P} = \frac{c_{p}}{T}, \quad \left(\frac{\partial s}{\partial P}\right)_{T} = - \frac{1}{P},}\end{equation*}
+这里 \(c_{p}\) 为每个分子的热容量，第二个公式与理想气体有关．方程(6.14）和\eqref{eq:6.15}给出
+\begin{equation*}\archiveformula{\frac{1}{T} \frac{\partial T}{\partial t} = - \frac{1}{c_{v}} \nabla \cdot \boldsymbol{V}, \quad \frac{1}{P} \frac{\partial P}{\partial t} = - \frac{c_{p}}{c_{v}} \nabla \cdot \boldsymbol{V}}\tag{6.16}\label{eq:6.16}\end{equation*}
+
+(因为对于理想气体 \(c_{p}-c_{v}=1\) ).
+
+通过简易计算即可得到
+\begin{equation*}\archiveformula{\begin{array}{r l} \frac{\partial f_{0}}{\partial t} + \boldsymbol{v} & \cdot \nabla f_{0} = \frac{f_{0}}{T} \left\{\frac{\varepsilon (\Gamma) - w}{T} \boldsymbol{v} \cdot \nabla T + \right. \\ & \left. + m v_{\alpha} v_{\beta} V_{\alpha \beta} + \frac{w - T c_{p} - \varepsilon (\Gamma)}{c_{v}} \nabla \cdot V \right\}. \end{array}}\tag{6.17}\label{eq:6.17}\end{equation*}
+
+必须着重指出,关于热力学量对温度的依赖关系,迄今没有作任何特定假设;仅仅应用过理想气体的一般物态方程.对于分子具有经典转动而振动未激发的气体的情况,热容量不依赖于温度,而焓是①
+\begin{equation*}\archiveformula{\boldsymbol{w} = c_{p} \boldsymbol{T}.}\tag{6.18}\label{eq:6.18}\end{equation*}
+
+于是\eqref{eq:6.17}中最后一项可以简化;令\eqref{eq:6.17}与\eqref{eq:6.4}相等,我们写出动理方程的最后形式为
+\begin{equation*}\archiveformula{\frac{\varepsilon (\Gamma) - c_{p} T}{T} \boldsymbol{v} \cdot \nabla T + \left[ m v_{\alpha} v_{\beta} - \delta_{\alpha \beta} \frac{\varepsilon (\Gamma)}{c_{v}} \right] V_{\alpha \beta} = I (\chi).}\tag{6.19}\label{eq:6.19}\end{equation*}
+
+在以下两节中,将就热传导和黏性问题而对这个方程作进一步研究.
+
+根据熵增加原理，(不存在温度和速度梯度的情况下)压强梯度并不导致耗散过程(比较第六卷，§49). 在动理方程中，这个条件必然是满足的，如\eqref{eq:6.19}左边不存在压强梯度所显示的.

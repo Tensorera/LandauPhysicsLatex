@@ -1,0 +1,50 @@
+\setcounter{section}{61}\section{Capacitance in a quasi-steady current circuit}\label{sec:62}
+
+% Source PDF p. 228
+A variable current, unlike a steady one, can flow in an open circuit as well as in a closed one. Let us consider a linear circuit whose ends are connected to the plates of a capacitor, which are at a small distance apart. When a variable current flows in the circuit, the capacitor plates will be periodically charged and discharged, thereby acting as sources and sinks of current in the open circuit.
+
+Since the distance between the capacitor plates is small, the magnetic energy of the current can again be taken as \(LJ^{2}/2e^{2}\), where L is the self-inductance of the closed circuit which would be obtained by joining the capacitor plates by a short piece of wire.\footnote{In the present section we neglect the skin effect.} The only change in equation \eqref{eq:61.4} is then to add to the voltage drop RJ across the resistance the potential difference e/C between the capacitor plates, where C is the capacitance and \(\pm e(t)\) the charges on the plates. We obtain
+\begin{equation*}\archiveformula{\mathcal{E} = R J + \frac{1}{c^{2}} L \frac{\mathrm{d} J}{\mathrm{d} t} + \frac{e}{C}.}\end{equation*}
+
+The current \(J\) is equal to the rate of decrease and increase of the charges on the two plates: \(J = \mathrm{d}e / \mathrm{d}t\). Expressing \(J\) in terms of \(e\), we have
+\begin{equation*}\archiveformula{\frac{1}{c^{2}} L \frac{\mathrm{d}^{2} e}{\mathrm{d} t^{2}} + R \frac{\mathrm{d} e}{\mathrm{d} t} + \frac{e}{C} = \mathcal{E}.}\tag{62.1}\label{eq:62.1}\end{equation*}
+
+This is the required equation for a variable current in a circuit with a capacitance. If \(\mathcal{E}\) is a periodic function of time having frequency \(\omega\), then equation \eqref{eq:62.1} reduces to an algebraic relation between \(\mathcal{E}\) and the charge \(e\), or between \(\mathcal{E}\) and the current \(J = -i\omega e\). We have, in fact, \(JZ = \mathcal{E}\), where the impedance \(Z\) is defined by
+\begin{equation*}\archiveformula{Z = R - i \left(\frac{\omega L}{c^{2}} - \frac{1}{\omega C}\right).}\tag{62.2}\label{eq:62.2}\end{equation*}
+
+\archivenote{\(\dagger\) Strictly speaking, these formulae are invalid for very small \(t\), when the high-frequency terms in the Fourier expansions of the functions are important and so equation \eqref{eq:61.4} cannot be used. During this short interval of time, however, the current \(J\) cannot change significantly, and so formula \eqref{eq:61.19} gives the current at subsequent times with sufficient accuracy.}
+
+% Source PDF p. 229
+Taking real parts in the relation \(J = \mathcal{E}/Z\), we obtain
+\begin{equation*}\archiveformula{\left. \begin{array}{l} J (t) = \frac{\mathcal{E}_{0} \cos (\omega t - \phi)}{\sqrt{\left[ R^{2} + \left(\frac{\omega L}{c^{2}} - \frac{1}{\omega C}\right)^{2} \right]}}, \\ \tan \phi = \left(\frac{\omega L}{c^{2}} - \frac{1}{\omega C}\right) \frac{1}{R}, \end{array} \right\}}\tag{62.3}\label{eq:62.3}\end{equation*}
+which give the current in a circuit to which an external e.m.f. \(\mathcal{E} = \mathcal{E}_0\cos \omega t\) is applied. If \(\mathcal{E} = 0\), the current in the circuit consists of free electric oscillations. The (complex) frequency of these oscillations is given by \(Z = 0\), whence
+\begin{equation*}\archiveformula{\omega = - i \frac{R c^{2}}{2 L} \pm \sqrt{\left[ \frac{c^{2}}{L C} - \left(\frac{R c^{2}}{2 L}\right)^{2} \right]}.}\tag{62.4}\label{eq:62.4}\end{equation*}
+
+We may have either periodic oscillations damped with decrement \(Rc^2 / 2L\) or an aperiodically damped discharge, depending on the sign of the radicand. In the limit as \(R \to 0\) we have undamped oscillations whose frequency is given by Thomson's formula:
+\begin{equation*}\archiveformula{\omega = c / \sqrt{(L C)}}\tag{62.5}\label{eq:62.5}\end{equation*}
+
+(W. Thomson, 1853).
+
+Equation \eqref{eq:62.1} can be immediately generalized to a system of several inductively coupled circuits containing capacitors. The current \(J_{a}\) in the \(a\) th circuit is related to the charges \(\pm e_{a}\) on the corresponding capacitor by \(J_{a} = \mathrm{de}_{a} / \mathrm{dt}\), and equation \eqref{eq:62.1} is replaced by the set of equations
+\begin{equation*}\archiveformula{\sum_{b} \frac{1}{c^{2}} L_{a b} \frac{\mathrm{d}^{2} e_{b}}{\mathrm{d} t^{2}} + R_{a} \frac{\mathrm{d} e_{a}}{\mathrm{d} t} + \frac{e_{a}}{C_{a}} = \mathcal{E}_{a}.}\tag{62.6}\label{eq:62.6}\end{equation*}
+
+For periodic (monochromatic) currents, these give the algebraic equations
+\begin{equation*}\archiveformula{\sum_{b} Z_{a b} J_{b} = \mathcal{E}_{a},}\tag{62.7}\label{eq:62.7}\end{equation*}
+the matrix elements \(Z_{ab}\) being given by the formulae
+\begin{equation*}\archiveformula{Z_{a b} = \delta_{a b} \left(R_{a} + \frac{i}{\omega C_{a}}\right) - \frac{i \omega}{c^{2}} L_{a b}.}\tag{62.8}\label{eq:62.8}\end{equation*}
+
+The eigenfrequencies of the current system are given by the condition of compatibility of equations \eqref{eq:62.7} when \(\mathcal{E}_a = 0\), i.e. by the condition
+\begin{equation*}\archiveformula{\det | Z_{a b} | = 0.}\tag{62.9}\label{eq:62.9}\end{equation*}
+
+If the resistances R are not zero, all the "frequencies" have a non-zero imaginary part, and the electric oscillations are therefore damped.
+
+\archivenote{It should be noticed that equations \eqref{eq:62.6} are formally identical with the mechanical equations of motion of a system with several degrees of freedom which executes small clamped oscillations. The generalized coordinates are represented by the charges \(e_a\), and}
+% Source PDF p. 230
+the generalized velocities by the currents \(J_{a} = de_{a}/dt\). The Lagrangian of the system is
+\begin{equation*}\archiveformula{\mathcal{L} = \sum_{a, b} \frac{1}{2 c^{2}} L_{a b} \dot{e}_{a} \dot{e}_{b} - \sum_{a} \frac{e_{a}^{2}}{2 C_{a}} + \sum_{a} e_{a} \mathcal{E}_{a}.}\tag{62.10}\label{eq:62.10}\end{equation*}
+
+The kinetic and potential energies of the mechanical system are represented by the magnetic and electric energies of the current system, and the quantities \(\mathcal{E}_a\) correspond to the externally applied forces which cause the forced oscillations of the system. The quantities \(R_{a}\) appear in the dissipative function
+\begin{equation*}\archiveformula{\mathcal{R} = \sum_{a} \frac{1}{2} R_{a} \dot{e_{a}}^{2}.}\tag{62.11}\label{eq:62.11}\end{equation*}
+
+Equations \eqref{eq:62.6} are the analogues of Lagrange's equations
+\begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} \frac{\partial \mathcal{L}}{\partial \dot{e}_{a}} - \frac{\partial \mathcal{L}}{\partial e_{a}} = - \frac{\partial \mathcal{R}}{\partial \dot{e}_{a}}.}\tag{62.12}\label{eq:62.12}\end{equation*}

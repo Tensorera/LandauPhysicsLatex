@@ -1,0 +1,40 @@
+## 题面
+
+> [中文第 5 卷 · §112 · 第 7 题 · 原书 PDF 第 318 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch12-ex-s112-problems.tex) / [英文第 5 卷 · §112 · 第 7 题 · 原书 PDF 第 362 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch12-ex-s112-problems.tex)
+
+求一竖直悬挂的数学摆偏离竖直向下平衡位置的偏角的均方涨落。摆与温度为 $T$ 的热浴处于经典热平衡，温度以能量为单位，即取 $k_{\mathrm B}=1$。
+
+## 解答
+
+### 解题思路
+
+先由偏角算出摆锤升高的距离，从而求出把摆从平衡位置移到该偏角所需的功。小偏角下，这个功是偏角的二次函数，因而可以直接读出高斯分布的方差。
+
+### 重力势能与偏角方差
+
+设摆长为 $l$，摆锤质量为 $m$，重力加速度为 $g$，有符号的偏角为 $\varphi$。摆锤升高 $l(1-\cos\varphi)$，所以最小功等于重力势能的增量：
+
+$$
+R_{\min}(\varphi)
+=mgl(1-\cos\varphi)
+=\frac12 mgl\,\varphi^2+O(mgl\,\varphi^4).
+$$
+
+经典平衡分布的角度权重正比于 $\exp[-R_{\min}(\varphi)/T]$。当 $T\ll mgl$ 时，主要权重集中在 $|\varphi|\ll 1$，可以采用二次近似。分布关于 $\varphi=0$ 对称，故 $\langle\varphi\rangle=0$。把二次项的系数与高斯权重 $\exp[-\varphi^2/(2\sigma^2)]$ 比较，得到
+
+$$
+\boxed{\langle(\Delta\varphi)^2\rangle=\langle\varphi^2\rangle
+\simeq \frac{T}{mgl}.}
+$$
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. Let $l$ be the length of the pendulum, $m$ its mass, and $\phi$ the angle of deviation from the vertical. The work $R_{\min}$ is here just the mechanical work done against gravity in the deviation of the pendulum; for small $\phi$ , $R_{\min} = \frac{1}{2} mg \cdot l \phi^2$ . Hence
+
+$$
+\langle \phi^ {2} \rangle = T / m g l.
+$$
+
+---

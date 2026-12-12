@@ -1,0 +1,53 @@
+## 题面
+
+> [中文第 5 卷 · §91 · 第 2 题 · 原书 PDF 第 258 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch09-ex-s91-problems.tex) / [英文第 5 卷 · §91 · 第 2 题 · 原书 PDF 第 294 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch09-ex-s91-problems.tex)
+
+在给定温度和压强下，从浓度为 $c_1$ 的稀溶液中分离出一部分纯溶剂，使剩余溶液的浓度达到 $c_2>c_1$。设浓缩后溶液仍处于稀溶液适用范围，且溶质始终留在溶液中。求所需的最小功。
+
+## 解答
+
+### 解题思路
+
+溶质分子数在浓缩过程中保持不变，因此可以从目标浓度反推出剩余溶剂的分子数。计算末态的自由能时，把剩余溶液和分出的纯溶剂都计入，最小输入功就等于整个系统的自由能增量。
+
+### 计算分离前后的自由能
+
+取 $k_{\mathrm B}=1$。设初始溶剂分子数为 $N$，溶质分子数为 $n=Nc_1$。分离后，剩余溶剂的分子数为
+
+$$
+N_{\mathrm f}=\frac{n}{c_2}=N\frac{c_1}{c_2},
+\qquad
+N-N_{\mathrm f}=N\left(1-\frac{c_1}{c_2}\right).
+$$
+
+记纯溶剂的化学势为 $\mu_0$，溶质化学势中与浓度无关的部分为 $\psi$。由稀溶液的吉布斯自由能公式，
+
+$$
+\begin{aligned}
+\Phi_{\mathrm i}&=N\mu_0+n\psi+nT(\ln c_1-1),\\
+\Phi_{\mathrm f}&=N_{\mathrm f}\mu_0+n\psi+nT(\ln c_2-1)
++(N-N_{\mathrm f})\mu_0\\
+&=N\mu_0+n\psi+nT(\ln c_2-1).
+\end{aligned}
+$$
+
+分出的纯溶剂和溶液中的溶剂合计仍为 $N$ 个分子，故两态中的 $N\mu_0$ 项抵消。恒温恒压下，可逆分离所需的非体积功等于吉布斯自由能的增量，
+
+$$
+\boxed{R_{\min}=\Phi_{\mathrm f}-\Phi_{\mathrm i}
+=Nc_1T\ln\frac{c_2}{c_1}}.
+$$
+
+由于 $c_2>c_1$，输入功为正，并在 $c_2\to c_1$ 时趋于零。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. Before the removal, the thermodynamic potential of the solution was $\Phi_{1}=N\mu_{0}+Nc_{1}T\log(c_{1}/e)+Nc_{1}\psi$ (the number of solute molecules was $Nc_{1}$ , where $N$ was the original number of solvent molecules). In order to raise the concentration of the solution to $c_{2}$ , we must remove from it $N(1-c_{1}/c_{2})$ solvent molecules. The sum of the thermodynamic potentials of the remaining solution and the solvent removed gives $\Phi_{2}=N\mu_{0}+Nc_{1}T\log(c_{2}/e)+Nc_{1}\psi$ . The minimum work is
+
+$$
+R _ {\min} = \Phi_ {2} - \Phi_ {1} = N c _ {1} T \log (c _ {2} / c _ {1}).
+$$
+
+---

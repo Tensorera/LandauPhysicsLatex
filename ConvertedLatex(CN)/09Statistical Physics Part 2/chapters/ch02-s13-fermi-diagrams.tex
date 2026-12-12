@@ -1,0 +1,189 @@
+\setcounter{section}{12}\section{费米系统的图技术}\label{sec:13}
+
+% Source PDF p. 53
+\eqref{eq:12.14}型的符号表达式的意义,在于有可能容易写出按 \(\hat{V}\) 的幂展开的数
+
+\archivenote{① 应当指出，\eqref{eq:12.14}式中关于符号有一个约定：虽然符号 \(T\) 在公式中出现两次（一是以显形式，二是包含在 \(\hat{S}\) 的定义中），但实际上乘积中所有因子都应按统一的编时顺序排列.}
+
+% Source PDF p. 54
+列之各项. 例如
+\begin{equation*}\archiveformula{\begin{array}{l} \langle T \hat{\Psi}_{0 \alpha} (X) \hat{\Psi}_{0 \beta}^{+} (X^{\prime}) \hat{S} \rangle = \\ = \sum_{n = 0}^{\infty} \frac{(- i)^{n}}{n !} \int_{- \infty}^{\infty} d t_{1} \dots \int_{- \infty}^{\infty} d t_{n} \langle T \hat{\Psi}_{0 \alpha} (X) \hat{\Psi}_{0 \beta}^{+} (X^{\prime}) V_{0} (t_{1}) \dots \hat{V}_{0} (t_{n}) \rangle . \end{array}}\tag{13.1}\label{eq:13.1}\end{equation*}
+而 \(\langle \hat{S} \rangle\) 的表达式不同于上式的地方，仅在于 \(T\) 乘积记号后没有因子 \(\hat{\Psi}_{0\alpha} \hat{\Psi}_{0\beta}^{+}\) 。我们已经指出过，相互作用绘景中的算符 \(\hat{V}_0(t)\) 是将\eqref{eq:7.7}式中所有的 \(\hat{\Psi}\) 换成 \(\hat{\Psi}_0\) 而得出的。因此，计算\eqref{eq:13.1}展开式数列的各个项，归结为计算自由粒子不同数量的 \(\psi\) 算符的 \(T\) 乘积对基态的平均值。
+
+这些计算, 在很大程度上是借助图技术规则而自动进行的, 不过这些规则与被研究的物理系统的性质有重要关系. 这一节所叙述的图技术是关于非超流费米系统的. 其中假定相互作用是粒子成对式的, 并与自旋无关. 相应的相互作用算符为:
+\begin{equation*}\archiveformula{\hat{V}_{0} (t) = \frac{1}{2} \int \hat{\Psi}_{0 \gamma}^{+} (t, \boldsymbol{r}_{1}) \hat{\Psi}_{0 \delta}^{+} (t, \boldsymbol{r}_{2}) U (\boldsymbol{r}_{1} - \boldsymbol{r}_{2}) \hat{\Psi}_{0 \delta} (t, \boldsymbol{r}_{2}) \hat{\Psi}_{0 \gamma} (t, \boldsymbol{r}_{1}) d^{3} x_{1} d^{3} x_{2}.}\tag{13.2}\label{eq:13.2}\end{equation*}
+式中 \(U(\boldsymbol{r}_{1}-\boldsymbol{r}_{2})\) 为两个粒子的相互作用能 [我们省略了 \(\hat{V}\) 和 \(\hat{U}\) 的上标(2)].
+
+借助维克定理可以算出 \(\psi\) 算符乘积的平均值,该定理的内容是\footnote{为了不中断叙述,我们把这个定理的证明放在本节之末.}:
+
+任意数目成对算符 \(\hat{\Psi}\) 跟 \(\hat{\Psi}^{+}\) 乘积的平均值, 等于这些算符一切可能的成对平均值 (收缩) 乘积之和. 每一对算符的先后次序与原始乘积中的一致. 求和式中每一项的符号决定于因子 \((-1)^{P}\), 这里 \(P\) 是算符的置换次数, 进行这些置换是使所有被平均的算符都并排在邻接的位置上.
+
+只有包含一个算符 \(\hat{\Psi}\) 和一个算符 \(\hat{\Psi}^{+}\) 的收缩才不为零，因为在对角矩阵元中，一切被算符 \(\hat{\Psi}\) 消灭的粒子应重新被算符 \(\hat{\Psi}^{+}\) 产生。由此可见，在一些 \(\psi\) 算符的乘积中如果只包含相同数目的算符 \(\hat{\Psi}\) 和 \(\hat{\Psi}^{+}\) ，该乘积的平均值才能不等于零。
+
+将维克定理应用于 \(T\) 乘积的平均值, 则该平均值就能通过成对的 \(T\) 乘积的平均值 [根据\eqref{eq:12.15}式, 即通过自由粒子格林函数] 表达出来. 下面计算相互作用粒子系统格林函数的一级修正.
+
+我们预先指出,按照维克定理将公式\eqref{eq:12.14}分子中的表达式展开时,例如会出现如下形式的一些项:
+\begin{equation*}\archiveformula{\left\langle T \hat{\Psi}_{0 \alpha} (X_{1}) \hat{\Psi}_{0 \beta}^{+} (X_{2}) \right\rangle \left\langle \hat{S} \right\rangle = \mathrm{i} G_{\alpha \beta}^{(0)} (X_{1}, X_{2}) \left\langle \hat{S} \right\rangle}\tag{13.3}\label{eq:13.3}\end{equation*}
+
+% Source PDF p. 55
+在这些项中，一对（相对于 \(\hat{S}\) ）的“外部” \(\psi\) 算符之间是收缩的，而 \(\langle \hat{S} \rangle\) 的表达式（它的展开式的每一项中）只含“内部”算符之间的收缩。因子 \(\langle \hat{S} \rangle\) 可被\eqref{eq:12.14}式中的分母完全约去，因此所有这些项简便地给出了“无微扰的”格林函数 \(iG_{\alpha \beta}^{(0)}\) 。
+
+在\eqref{eq:13.1}式中保留展开式的前两项,将\eqref{eq:13.2}式代入并变换变量,我们得到
+\begin{equation*}\archiveformula{\mathrm{i} G_{\alpha \beta} (X_{1}, X_{2}) \approx \mathrm{i} G_{\alpha \beta}^{(0)} + \mathrm{i} G_{\alpha \beta}^{(1)}.}\end{equation*}
+式中
+\begin{equation*}\archiveformula{\begin{array}{l} \mathrm{i} G_{\alpha \beta}^{(1)} = - \frac{\mathrm{i}}{2} \big \langle T \hat{\Psi}_{0 \alpha} (X_{1}) \hat{\Psi}_{0 \beta}^{+} (X_{2}) \times \\ \times \int_{- \infty}^{\infty} \mathrm{d} t \mathrm{d}^{3} x_{3} \mathrm{d}^{3} x_{4} \hat{\Psi}_{0 \gamma}^{+} (t, r_{3}) \hat{\Psi}_{0 \delta}^{+} (t, r_{4}) U (r_{3} - r_{4}) \hat{\Psi}_{0 \delta} (t, r_{4}) \hat{\Psi}_{0 \gamma} (t, r_{3}) \big \rangle . \end{array}}\end{equation*}
+为了把公式写得更紧凑一些,我们引入记号
+\begin{equation*}\archiveformula{U (X_{1} - X_{2}) = U (\boldsymbol{r}_{1} - \boldsymbol{r}_{2}) \delta(t_{1} - t_{2}),}\tag{13.4}\label{eq:13.4}\end{equation*}
+
+于是\footnote{此后,为了简化特别烦琐的表达式的书写,我们约定略去 \(\hat{\Psi}_{0}\) 的下标,而用数字下标 1,2,…,来标记宗量数值 X 和自旋下标的总体:}
+\begin{equation*}\archiveformula{\mathrm{i} G_{12}^{(1)} = - \frac{\mathrm{i}}{2} \int \left\langle T \hat{\Psi}_{1} \hat{\Psi}_{2}^{+} \hat{\Psi}_{3}^{+} \hat{\Psi}_{4}^{+} \hat{\Psi}_{4} \hat{\Psi}_{3} \right\rangle U_{34} \mathrm{d}^{4} X_{3} \mathrm{d}^{4} X_{4},}\end{equation*}
+式中 \(d^{4}X = dtd^{3}x.\)
+
+为了按照维克定理求平均,我们分别写出算符,并画出所有需要收缩的方式:
+\begin{equation*}\archiveformula{\begin{array}{r l}\langle \Psi_{1} \Psi_{2}^{+} \Psi_{3}^{+} \Psi_{4}^{+} \Psi_{4} \Psi_{3} \rangle&\rightarrow \overbrace {\Psi_{1} \Psi_{2}^{+} \Psi_{3}^{+} \Psi_{4}^{+} \Psi_{4}} + \overbrace {\Psi_{1} \Psi_{2}^{+} \Psi_{3}^{+} \Psi_{4}^{+}} +\\&+ \underbrace {\Psi_{1} \Psi_{2}^{+} \Psi_{3}^{+} \Psi_{4}^{+} \Psi_{4}}_{\text{ }} + \underbrace {\Psi_{1} \Psi_{2}^{+} \Psi_{3}^{+} \Psi_{4}^{+}}_{\text{ }} + \underbrace {\Psi_{1} \Psi_{2}^{+} \Psi_{3}^{+} \Psi_{4}}_{\text{ }}.\end{array}}\end{equation*}
+
+根据上边所述，含 \(\Psi_{1}\Psi_{2}^{+}\) 收缩的各项已被略去。成对收缩的（用弧线联结的）算符应置换到彼此邻接的位置。例如，所写出的第一项表示下列乘积：
+\begin{equation*}\archiveformula{\left\langle T \hat{\Psi}_{1} \hat{\Psi}_{3}^{+} \right\rangle \left\langle T \hat{\Psi}_{2}^{+} \hat{\Psi}_{4} \right\rangle \left\langle T \hat{\Psi}_{4}^{+} \hat{\Psi}_{3} \right\rangle ,}\end{equation*}
+而最后一项表示
+\begin{equation*}\archiveformula{- \left\langle T \hat{\Psi}_{1} \hat{\Psi}_{4}^{+} \right\rangle \left\langle T \hat{\Psi}_{2}^{+} \hat{\Psi}_{4} \right\rangle \left\langle T \hat{\Psi}_{3}^{+} \hat{\Psi}_{3} \right\rangle .}\end{equation*}
+
+不同宗量 \(\psi\) 算符的收缩, 可根据下列式子代换:
+
+\archivenote{\(G_{12} \equiv G_{\alpha \beta}(X_1, X_2)\), \(U_{12} \equiv U(X_1 - X_2)\).}
+
+\archivenote{\(\hat{\Psi}_{1} \equiv \hat{\Psi}_{\alpha}(X_{1}),\allowbreak \quad \hat{\Psi}_{2} \equiv \hat{\Psi}_{\beta}(X_{2}),\allowbreak \cdots\)}
+% Source PDF p. 56
+\begin{equation*}\archiveformula{\widehat {\Psi_{1} \Psi_{3}^{+}} \equiv \langle   T \hat{\Psi}_{1}   \hat{\Psi}_{3}^{+}   \rangle = \mathrm{i} G_{13}^{0}  ,   \widehat {\Psi_{2}^{+} \Psi_{4}} = -   \mathrm{i} G_{24}^{0}  , \text{\text{等等}}.}\end{equation*}
+
+相同宗量 \(\psi\) 算符的收缩,乃是理想气体中粒子数的空间密度(用 \(n^{(0)}\) 标记),该密度可理解为化学势的函数\footnote{这些收缩总是出自于同一个相互作用算符 \(\hat{V}\) 中的 \(\psi\) 算符. 因此, 在这些项中 \(\hat{\Psi}^{+}\) 总是排在 \(\hat{\Psi}\) 的左边.}:
+\begin{equation*}\archiveformula{\langle \hat{\Psi}^{+} \hat{\Psi} \rangle = n^{(0)} (\mu) = \frac{(2 m \mu)^{3 / 2}}{3 \pi^{2}},}\tag{13.5}\label{eq:13.5}\end{equation*}
+所以可得
+\begin{equation*}\archiveformula{\begin{array}{l} \mathrm{i} G_{12}^{(1)} = \frac{1}{2} \int \mathrm{d}^{4} X_{3} \mathrm{d}^{4} X_{4} \cdot U_{34} [ - G_{13}^{(0)} G_{34}^{(0)} G_{42}^{(0)} - G_{14}^{(0)} G_{43}^{(0)} G_{32}^{(0)} + \\ \quad + \mathrm{i} n^{(0)} G_{13}^{(0)} G_{32}^{(0)} + \mathrm{i} n^{(0)} G_{14}^{(0)} G_{42}^{(0)} ], \end{array}}\end{equation*}
+
+这四项两两相等, 它们的区别仅在于积分变量 \(X_{3}\) 和 \(X_{4}\) 的记号不同. 因之因子 1/2 消失, 所以格林函数的一级修正只包含两项:
+\begin{equation*}\archiveformula{\mathrm{i} G_{12}^{(1)} = \int U_{34} \left[ \mathrm{i} n^{(0)} G_{14}^{(0)} G_{42}^{(0)} - G_{13}^{(0)} G_{34}^{(0)} G_{42}^{(0)} \right] \mathrm{d}^{4} X_{3} \mathrm{d}^{4} X_{4}.}\tag{13.6}\label{eq:13.6}\end{equation*}
+
+借助如下的费曼图可以用图解法方便地表示出这些项的结构：
+
+\archiveimage{0.466}{p0056-0962.jpg}
+
+(13.7)
+
+在这些图中，实线 \(4 \leftarrow 2\) 表示收缩 \(\Psi_4\Psi_2^+\) （即函数 \(\mathrm{i}G_{42}^{(0)}\) ）；数字表示变量 \(X_4\) 和 \(X_2\) 的号码，收缩的算符与这些变量有关，而箭头的方向与收缩中从 \(\hat{\Psi}^+\) 到 \(\hat{\Psi}\) 的方向一致。依赖于相同变量的两个算符的收缩 \(\widehat{\Psi^+\Psi}\) （即粒子数密度 \(n^{(0)}\) ），相应地用“自身封闭的”实线圈图表示。虚线3---4表示因子 \(U_{34}\) 。图形的各内点（线的交点），是指按它们标记的所有变量取积分。图形“外端点”标记的变量（ \(X_1\) 和 \(X_2\) ）仍是自由的。
+
+例如,由\eqref{eq:13.3}式得出的各一级项,将用被分解为两个独立部分——直线段 \(\left(\mathrm{i}G_{\alpha\beta}^{(0)}\right)\) 和实线封闭圈图表示:
+
+\archiveimage{0.190}{p0056-0966.jpg}
+
+仔细考虑算符的收缩方式和相应的图形结构,就能了解普遍规则的来历,因为在微扰论的一切级中,\eqref{eq:12.14}式中因子 \(\langle S\rangle^{-1}\) 的作用归结为:只需考虑有两个外线的“相连”图形,这些图形不包含“不相连的”无外线的圈图.后者与图形的其它部分均不相连(既无实线相连也无虚线相连)(对照量子电动力学中类似的情况——第四卷 § 100).
+
+% Source PDF p. 57
+在\eqref{eq:13.6}式中消去系数 \(1 / 2\) 反映了一个通则:无须考虑出现在\eqref{eq:13.1}展开式中各 \(n\) 级项的因子 \(1 / n!\),也无须考虑来自\eqref{eq:13.2}式中系数 \(1 / 2\) 的因子 \(2^{-n}\).的确, \(n\) 级图形每个都包含着 \(n\) 条虚线 \(i - - - k\). 消去因子 \(1 / n!\) 是由于叠加了不同的项,这些项是沿所有 \(n\) 条虚线置换一对指标 \(i, k\) 而得到的. 消去因子 \(2^{-n}\) 是由于在每一条线两端点之间都有 \(i, k\) 的置换.
+
+现在我们来说明在动量表象(不是坐标表象)中计算格林函数时既定的图技术规则,这在物理学最为有用.
+
+借助傅里叶展开式(7.21—7.22)可以实现向动量表象的过渡,我们将展开式写成“4维”形式\footnote{为了叙述和表达的方便,我们利用了4维的术语,再强调一次,这里它与相对论不变性无任何关系!}
+\begin{equation*}\archiveformula{G (X) = \int G (P) \mathrm{e}^{- \mathrm{i} P X} \frac{\mathrm{d}^{4} P}{(2 \pi)^{4}}, \quad G (P) = \int G (X) \mathrm{e}^{\mathrm{i} P X} \mathrm{d}^{4} X,}\tag{13.8}\label{eq:13.8}\end{equation*}
+式中“4维动量” \(P = (\omega, \pmb{p})\), \(PX = \omega t - \pmb{p} \cdot \pmb{r}\). 用类似的方法同样可以把相互作用势展开成：
+\begin{equation*}\archiveformula{U (X) = \delta(t) U (\boldsymbol{r}) = \int U (Q) \mathrm{e}^{- \mathrm{i} Q X} \frac{\mathrm{d}^{4} Q}{(2 \pi)^{4}}}\tag{13.9}\label{eq:13.9}\end{equation*}
+其中 \(Q = (q_0, q)\); 而且 \(U(Q)\) 与三维展开式的分量一致:
+\begin{equation*}\archiveformula{U (Q) \equiv U (\boldsymbol{q}) = \int U (\boldsymbol{r}) \mathrm{e}^{- \mathrm{i} \boldsymbol{q} \cdot \boldsymbol{r}} \mathrm{d}^{3} x.}\tag{13.10}\label{eq:13.10}\end{equation*}
+
+由于 \(U(\boldsymbol{r})\) 是偶函数, 显然 \(U(-\boldsymbol{q}) = U(\boldsymbol{q})\).
+
+我们对一级修正 \(G_{12}^{(1)} \equiv G_{\alpha \beta}^{(1)}(X_1 - X_2)\) 进行这种展开。为此，给等式\eqref{eq:13.6}乘以 \(\exp [\mathrm{i}P(X_1 - X_2)]\) 并将该式对 \(\mathrm{d}^4 (X_1 - X_2)\) 积分。
+
+在第一项内写出
+\begin{equation*}\archiveformula{\mathrm{e}^{\mathrm{i} P (X_{1} - X_{2})} = \mathrm{e}^{\mathrm{i} P (X_{1} - X_{3})} \mathrm{e}^{\mathrm{i} P (X_{3} - X_{2})}.}\end{equation*}
+
+变换积分变量,于是得到
+\begin{equation*}\archiveformula{\begin{array}{l} \mathrm{i} n^{(0)} \int G_{\alpha \gamma}^{(0)} (X_{1} - X_{3}) \mathrm{e}^{\mathrm{i} P (X_{1} - X_{3})} \mathrm{d}^{4} (X_{1} - X_{3}) \times \\ \times \int G_{\gamma \beta}^{(0)} (X_{3} - X_{2}) \mathrm{e}^{\mathrm{i} P (X_{3} - X_{2})} \mathrm{d}^{4} (X_{3} - X_{2}) \int U (X_{3} - X_{4}) \mathrm{d}^{4} (X_{3} - X_{4}). \end{array}}\end{equation*}
+
+前两个积分给出 \(G_{\alpha \gamma}^{(0)}(P)G_{\gamma \beta}^{(0)}(P)\) ，第三积分等于 \(U(0) = \int U(\pmb {r})\mathrm{d}^3 x\) ，即 \(U(\pmb {q})\) 在 \(\pmb {q} = 0\) 的值.
+
+采用类似的方法,在第二项内写出
+% Source PDF p. 58
+\begin{equation*}\archiveformula{\mathrm{e}^{\mathrm{i} P (X_{1} - X_{2})} = \mathrm{e}^{\mathrm{i} P (X_{1} - X_{3})} \mathrm{e}^{\mathrm{i} P (X_{3} - X_{4})} \mathrm{e}^{\mathrm{i} P (X_{4} - X_{2})}.}\end{equation*}
+
+转为对 \(X_{1} - X_{3}, X_{3} - X_{4}, X_{4} - X_{2}\) 的积分之后，可得
+\begin{equation*}\archiveformula{- G_{\alpha \gamma}^{(0)} (P) \int G_{\gamma \delta}^{(0)} (X) U (X) \mathrm{e}^{\mathrm{i} P X} \mathrm{d}^{4} X \cdot G_{\alpha \beta}^{(0)} (P).}\end{equation*}
+
+其余的积分,利用两个函数乘积的傅里叶分量公式,通过函数 \(G_{\gamma\delta}^{(0)}\) 和 U 的傅里叶分量表达出来\footnote{为了证明这个公式,需要将傅里叶展开形式的函数 \(f(X)\) 和 \(g(X)\) 代入该公式的左边:}:
+\begin{equation*}\archiveformula{\int f (X) g (X) \mathrm{e}^{\mathrm{i} P X} \mathrm{d}^{4} X = \int f (P_{1}) g (P - P_{1}) \frac{\mathrm{d}^{4} P_{1}}{(2 \pi)^{4}}.}\tag{13.11}\label{eq:13.11}\end{equation*}
+
+因此，对于动量表象中格林函数的一级修正，我们最后求得：
+\begin{equation*}\archiveformula{\begin{array}{l} \mathrm{i} G_{\alpha \beta}^{(1)} (P) = \mathrm{i} n^{(0)} U (0) G_{\alpha \gamma}^{(0)} (P) G_{\gamma \beta}^{(0)} (P) - \\ - \int G_{\alpha \gamma}^{(0)} (P) G_{\gamma \delta}^{(0)} (P_{1}) G_{\delta \beta}^{(0)} (P) U (\boldsymbol{p} - \boldsymbol{p}_{1}) \frac{\mathrm{d}^{4} P_{1}}{(2 \pi)^{4}}. \end{array}}\tag{13.12}\label{eq:13.12}\end{equation*}
+
+\eqref{eq:13.12}式中右方每一项都对应于确定的费曼图,则表达式\eqref{eq:13.12}可写成如下形式:
+
+\archiveimage{0.597}{p0058-1002.jpg}
+
+(13.13)
+
+各线的交点称作图形的顶点．每个图形都有2n个顶点，此处n为微扰论的级．在每个顶点上都汇聚两条实线和一条虚线．每条实线在箭头指示的方向上描述“4维动量” \(P\) （并且，沿诸实线的每一连续序列，箭头的方向不变）．每条虚线是用来标记4维动量 \(Q\) 的，而且对于这些线，箭头可以约定取任何（任意）方向\footnote{4维矢量 \(Q = (q_0, q)\) 的“时间”分量，一般说来不等于零，但函数 \(U(Q)\) 根据定义\eqref{eq:13.10}与 \(q_0\) 是无关的，虚线方向的约定，与偶函数 \(U(-Q) = U(Q)\) 有关.}．在图形的顶点上满足“4维动量守恒定律”：顶点的入射线的4维动量之和等于出射线的4维动量之和．顶点也标出确定的自旋下标 \(\alpha\) ，每个图形都有两条外线(入射线和出射线), 外线的4维动量是待求的格林函数 \(G_{\alpha \beta}(P)\) 的宗量; 出射和入射的外线同时也标记该函数的自旋下标 \(\alpha\) 和 \(\beta\). 图形其余的线称作内线.
+
+\archivenote{\(\int f(X)g(X)\mathrm{e}^{\mathrm{i}PX}\mathrm{d}^4 X = \int f(P_1)g(P_2)\mathrm{e}^{\mathrm{i}(P - P_1 - P_2)X}\mathrm{d}^4 X\frac{\mathrm{d}^4P_1\mathrm{d}^4P_2}{(2\pi)^4},\)}
+
+\archivenote{\(\int \mathrm{e}^{\mathrm{i}P X}\mathrm{d}^{4}X = (2\pi)^{4}\delta^{(4)}(P),\)}
+
+\archivenote{按下列公式对 \(\mathrm{d}^4 X\) 求积分：}
+
+\archivenote{其中“4维” \(\delta^{(4)}\) 函数定义为“4-矢量” \(P\) 各分量的 \(\delta\) 函数之积。出现的因子 \(\delta^{(4)}(P - P_1 - P_2)\) 被对 \(\mathrm{d}^4 P_2\) 的积分消掉，于是我们得出了\eqref{eq:13.11}式的右边部分。}
+
+% Source PDF p. 59
+相应于每个图形的各项,其解析表述法可按下列规则进行:
+
+1）顶点 \(\alpha\) 和 \(\beta\) 之间的每条实线对应于因子 \(\mathrm{i}G_{\alpha \beta}^{(0)}(P)\) ，每条虚线对应于因子 \(-\mathrm{i}U(Q)\) 。具有一个顶点的封闭圈图相当于因子 \(n^{(0)}(\mu)\) 。
+
+2）在每个顶点上满足4维动量守恒定律．将内线中其余不确定的4维动量对 \(\mathrm{d}^4 P / (2\pi)^4\) 进行积分．在每个顶点上对一对自旋哑下标（从相邻接的 \(G^{(0)}\) 因子中各取一个)进行求和.
+
+3） \(\mathrm{i}G_{\alpha \beta}\) 图的公共因子等于 \((-1)^L\) ，这里 \(L\) 是图形中含有多于一个顶点的实线封闭圈图的数目.
+
+最后一个规则的来由如下所述. 顶点数 \(k > 1\) 的封闭圈图, 来源于如下形式的 \(\psi\) 算符的收缩:
+\begin{equation*}\archiveformula{\widehat {\Psi_{1}^{+} \Psi_{1} \Psi_{2}^{+}} \widehat {\Psi_{2} \cdots \Psi_{k}^{+}} \Psi_{k}}\end{equation*}
+这里所有收缩分别等于 \(\mathrm{i}G_{12}^{(0)},\cdots,\mathrm{i}G_{k-1,k}\) ，而最后一个收缩等于 \(-\mathrm{i}G_{k1}^{(0)}\) 。至于一个顶点的圈图，它们的正确符号在按规则 1) 引入 \(n^{(0)}\) 时已考虑到了。
+
+作为实例,我们汇总画出确定格林函数二级修正的图形:
+
+\archiveimage{0.359}{p0059-1032.jpg}\archivecaption{(a)}
+
+\archiveimage{0.359}{p0059-1033.jpg}
+
+\archiveimage{0.219}{p0059-1034.jpg}\archivecaption{(c)}
+
+\archiveimage{0.276}{p0059-1035.jpg}\archivecaption{(b) (d)}
+
+\archiveimage{0.190}{p0059-1036.jpg}\archivecaption{(e)}
+
+\archiveimage{0.190}{p0059-1037.jpg}
+
+\archiveimage{0.209}{p0059-1038.jpg}\archivecaption{(g)}
+
+\archiveimage{0.361}{p0059-1039.jpg}
+
+(13.14)
+
+\archiveimage{0.280}{p0059-1041.jpg}\archivecaption{(h) (i)}
+
+\archiveimage{0.285}{p0059-1042.jpg}
+
+% Source PDF p. 60
+最后,我们再来讨论维克定理,并给出它适于“宏观极限”(即当系统密度一定时 \(V \to \infty\), 或当系统密度一定时 \(N \to \infty\) ) 的证明, 这在统计物理学的应用上恰恰是重要的.
+
+例如,我们研究下列形式的四个 \(\psi\) 算符乘积的平均值:
+\begin{equation*}\archiveformula{\left\langle \hat{\Psi}_{01} \hat{\Psi}_{02} \hat{\Psi}_{03}^{+} \hat{\Psi}_{04}^{+} \right\rangle = \frac{1}{V^{2}} \sum_{p_{1} \dots p_{4}} \left\langle \hat{a}_{p_{1}} \hat{a}_{p_{2}} \hat{a}_{p_{3}}^{+} \hat{a}_{p_{4}}^{+} \right\rangle \exp (\dots)}\tag{13.15}\label{eq:13.15}\end{equation*}
+
+[各 \(\psi\) 算符表为\eqref{eq:9.3}的形式；我们没写出显然的但又烦琐的指数函数标记].在这个求和式中，只有含动量值相同且数目相同的算符 \(\hat{a}_p\) 和 \(\hat{a}_p^+\) 的项才不为零.其中有些项，动量成对地相等，如 \(p_1 = p_4\) 和 \(p_2 = p_3\).这些项相应于成对的收缩：
+\begin{equation*}\archiveformula{\underbrace {\Psi_{01} \Psi_{02} \Psi_{03}^{+} \Psi_{04}^{+}}}\end{equation*}
+
+并以如下形状的求和式来表达：
+\begin{equation*}\archiveformula{\frac{1}{V^{2}} \sum_{\boldsymbol{p}_{1} \boldsymbol{p}_{2}} \left\langle \hat{a}_{\boldsymbol{p}_{1}} \hat{a}_{\boldsymbol{p}_{1}}^{+} \right\rangle \left\langle \hat{a}_{\boldsymbol{p}_{2}} \hat{a}_{\boldsymbol{p}_{2}}^{+} \right\rangle \exp (\dots)}\end{equation*}
+
+在极限 \(V \to \infty\) 时，对 \(\pmb{p}_1\) 和 \(\pmb{p}_2\) 的求和可代之以对 \(V^2\mathrm{d}^3 p_1\mathrm{d}^3 p_2 / (2\pi)^6\) 的积分，这时消去了体积 \(V\) ，而使表达式仍保持有限。在\eqref{eq:13.15}的求和式中， \(\pmb{p}_1 = \pmb{p}_2 = \pmb{p}_3 = \pmb{p}_4\) 的各项也不为零；这些项构成了下列形式之和：
+\begin{equation*}\archiveformula{\frac{1}{V^{2}} \sum_{p} \left\langle \hat{a}_{p} \hat{a}_{p} \hat{a}_{p}^{+} \hat{a}_{p}^{+} \right\rangle \exp (\dots)}\end{equation*}
+
+但是, 将求和变为积分之后还剩下一个因子 \(1 / V\), 于是在极限 \(V \to \infty\) 时表达式变成零.
+
+显然, 这个结果具有普遍性: 在极限 \(V \to \infty\) 时, \(\psi\) 算符乘积的平均中只有成对收缩的结果才不变为零.
+
+我们指出,在上述证明中实际上并没有真正对基态进行平均,因此这个证明在对系统的任何量子态求平均时仍是正确的①.

@@ -1,0 +1,103 @@
+\setcounter{section}{16}\section{The transport equation including three-particle collisions}\label{sec:17}
+
+% Source PDF p. 81
+To find the first correction terms to the Boltzmann equation, we must go back to the points in \hyperref[sec:16]{\S~16} where terms were neglected, and increase the accuracy of the calculations by one further order of magnitude relative to the gaseousness parameter. First of all, terms containing the triple correlation \(f^{(3)}\) were omitted in \eqref{eq:16.9}, and three-atom collisions were thereby left out of consideration. Moreover, in converting the collision integral \eqref{eq:16.12} to the final form \eqref{eq:16.16}, we neglected the variation of the distribution function over distances \(-d\) and times \(\sim d / i\); the pair collisions were thereby regarded as "local" events occurring at a single point. We must now take both these corrections into account: three-particle collisions, and the "non-localness" of pair collisions.
+
+In the first approximation, the sequence of equations was terminated at the second equation, which relates \(f^{(2)}\) and \(f^{(3)}\). In the second approximation, we must go to the third equation, which relates \(f^{(3)}\) and \(f^{(4)}\), omitting the \(f^{(4)}\) terms in the same way as the \(f^{(3)}\) terms were omitted in \eqref{eq:16.9} in the first approximation. The equation then becomes
+\begin{equation*}\archiveformula{d f^{(3)} (t, \tau_{1}, \tau_{2}, \tau_{3}) / d t = 0,}\tag{17.1}\label{eq:17.1}\end{equation*}
+corresponding to the earlier equation \eqref{eq:16.10} for \(f^{(2)}\); the variables \(\tau_{1}, \tau_{2}, \tau_{3}\) in \eqref{eq:17.1} are assumed to vary with time according to the equations of motion in the three-body problem; a pair interaction between particles is again assumed. † With the statistical independence of the particles before the collision, the solution of \eqref{eq:17.1} is
+\begin{equation*}\archiveformula{f^{(3)} (t, \tau_{1}, \tau_{2}, \tau_{3}) = f^{(1)} (t_{0}, \tau_{10}) f^{(1)} (t_{0}, \tau_{20}) f^{(1)} (t_{0}, \tau_{30}).}\tag{17.2}\label{eq:17.2}\end{equation*}
+
+The quantities \(t_0, \tau_{e0} (a = 1,2,3)\) here have the same sense as in \eqref{eq:16.11}; \(\tau_{e0} = \tau_{e0}(t,\allowbreak t_0,\allowbreak \tau_1,\allowbreak \tau_2,\allowbreak \tau_3)\) are the values of the coordinates and momenta which the particles must have at the instant \(t_0\) in order to reach the specified points \(\tau_1, \tau_2, \tau_3\) in phase space at the instant \(t\). The only difference from \eqref{eq:16.11} is that \(\tau_{e0} = (\mathbf{r}_{e0},\allowbreak \mathbf{p}_{e0})\) are now the initial coordinates and momenta in a three-body problem, which will be supposed solved in principle.†
+
+\archivenote{In contrast to the first approximation (cf. the first footnote to \hyperref[sec:16]{\S~16}), this assumption now places some limitations on the generality of the treatment, since in three-body collisions there could be an effect of three-body interactions, i.e. terms of the form \(U(r_{2} - r_{1}, r_{3} - r_{1})\) in the Hamiltonian, which do not reduce to pair interactions.}
+
+% Source PDF p. 82
+To write down and transform the subsequent formulae, it is convenient to define an operator \(\hat{S}_{123}\) whose effect on a function of the variables \(\tau_{1}, \tau_{2}, \tau_{3}\) (pertaining to the three particles in the three-body problem) is to change these variables according to
+\begin{equation*}\archiveformula{\left.\begin{array}{l}\mathbf{r}_{a} \rightarrow \bar{\mathbf{r}}_{a} = \mathbf{r}_{a 0} + (\mathrm{p}_{a 0} / m) (t - t_{0}),\\\mathbf{p}_{a} \rightarrow \bar{\mathbf{p}}_{a} = \mathbf{p}_{a 0}.\end{array}\right\}}\tag{17.3}\label{eq:17.3}\end{equation*}
+
+Similarly, the operator \(\tilde{S}_{2}\) will make this change in functions of the variables \(\tau_{1}\) and \(\tau_{2}\) which pertain to the two particles in the two-body problem. An important property of the transformation \eqref{eq:17.3} is that for times \(t - t_{0}e/d\bar{v}\) it is no longer time-dependent; for such \(t - t_{0}\), the particles are far apart and move freely with constant velocities \(v_{e0} = p_{e0}/m\), the values of the \(r_{e0}\) vary with time as constant \(v_{e0}(t - t_{0})\), and the time dependence in \eqref{eq:17.3} disappears. Moreover, if there were no interaction between the particles, the transformation \eqref{eq:17.3} would reduce to an identity: in motion that is free at all times, the right-hand sides are identically equal to the left-hand sides. For the same reason, if one of the particles, say particle 1, does not interact with particles 2 and 3, then \(\tilde{S}_{123}\) and \(\tilde{S}_{23}\); the operators \(S_{12}\) and \(S_{13}\) then reduce to unity. It is therefore evident that the operator
+\begin{equation*}\archiveformula{\hat{G}_{123} = \hat{S}_{123} - \hat{S}_{12} - \hat{S}_{13} - \hat{S}_{23} + 2}\tag{17.4}\label{eq:17.4}\end{equation*}
+is zero if any one of the three particles does not interact with the other two, i.e. this operator separates from the functions the part that is due to the interaction of all three particles (whereas the three-body problem also includes, as particular cases, pair interactions, with the third particle in free motion).
+
+With the operator \(\hat{S}_{123}\), \eqref{eq:17.2} becomes
+\begin{equation*}\archiveformula{f^{(3)} (t, \tau_{1}, \tau_{2}, \tau_{3}) = \hat{S}_{123} \bar{f}^{(1)} (t, t_{0}, \tau_{1}) \tilde{f}^{(1)} (t, t_{0}, \tau_{2}) \tilde{f}^{(1)} (t, t_{0}, \tau_{3}),}\tag{17.5}\label{eq:17.5}\end{equation*}
+where
+\begin{equation*}\archiveformula{\tilde{f}^{(1)} (t, t_{0}, \tau) = f^{(1)} (t_{0}, \mathbf{r} - \mathbf{p} (t - t_{0}) / m, \mathbf{p});}\tag{17.6}\label{eq:17.6}\end{equation*}
+the shift of the argument r in \(f^{(1)}\) compensates that due to the operator \(\hat{S}_{123}\).
+
+The two-particle distribution \(f^{(2)}\) is obtained by integrating the function \(f^{(3)}\) with respect to the variables \(\tau_{3}\), and integration with respect to \(\tau_{2}\) and \(\tau_{3}\) gives the distribution function \(f^{(1)}\):
+\begin{equation*}\archiveformula{f^{(2)} (t, \tau_{1}, \tau_{2}) = \int f^{(3)} (t, \tau_{1}, \tau_{2}, \tau_{3}) d \tau_{3},}\tag{17.7}\label{eq:17.7}\end{equation*}
+\begin{equation*}\archiveformula{f^{(1)} (t, \tau_{1}) = \int f^{(3)} (t, \tau_{1}, \tau_{2}, \tau_{3}) d \tau_{2} d \tau_{3}.}\tag{17.8}\label{eq:17.8}\end{equation*}
+
+In practice, of course, an analytical solution of the three-body problem can be given only in a few cases such as that of hard spheres.
+
+% Source PDF p. 83
+The object of the subsequent calculation is to eliminate \(\tilde{f}^{(1)}\) from these two equations, with \(f^{(3)}\) from \eqref{eq:17.5}, and so express \(f^{(2)}\) with the necessary accuracy in terms of \(f^{(1)}\). Then, substituting this expression in \eqref{eq:16.7}, which is itself exact, we arrive at the transport equation sought.
+
+To carry out this programme, we first of all transform the integral \eqref{eq:17.8}, expressing the operator \(\hat{S}_{123}\) in \eqref{eq:17.5} in terms of \(\hat{G}_{123}\) by \eqref{eq:17.4}. With the equations
+\begin{equation*}\archiveformula{\begin{array}{l} \int \tilde{f}^{(1)} (t, t_{0}, \tau) d \tau = \int f^{(1)} (t_{0}, \tau) d \tau = 1, \\ \int \hat{S}_{12} \tilde{f}^{(1)} (t, t_{0}, \tau_{1}) \tilde{f}^{(1)} (t, t_{0}, \tau_{2}) d \tau_{1} d \tau_{2} = 1, \end{array}}\end{equation*}
+which are obvious from the conservation of the total number of molecules, we obtain
+\begin{equation*}\archiveformula{\begin{array}{r l} & f^{(1)} (t, \tau_{1}) = \tilde{f}^{(1)} (t, t_{0}, \tau_{1}) + 2 \int \{(\hat{S}_{12} - 1) \tilde{f}^{(1)} (t, t_{0}, \tau_{1}) \tilde{f}^{(1)} (t, t_{0}, \tau_{2}) \} d \tau_{2} \\ & \qquad + \int \{\hat{G}_{123} \tilde{f}^{(1)} (t, t_{0}, \tau_{1}) \tilde{f}^{(1)} (t, t_{0}, \tau_{2}) \tilde{f}^{(1)} (t, t_{0}, \tau_{3}) \} d \tau_{2} d \tau_{3}. \end{array}}\tag{17.9}\label{eq:17.9}\end{equation*}
+
+This equation can be solved for \(\tilde{f}^{(1)}\) by successive approximation, bearing in mind that \(\tilde{S}_{12}=1\) is of the first order of smallness, and \(\tilde{G}_{123}\) of the second order; compare the estimate of the right-hand side of \eqref{eq:16.9}. In the zero-order approximation, \(\tilde{f}^{(1)}(t,t_{0},\tau_{1})=f^{(1)}(t,\tau_{1})\). In the next two approximations,
+\begin{equation*}\archiveformula{\begin{array}{r l} & {\tilde{f}^{(1)} (t, t_{0}, \tau_{1}) = f^{(1)} (t, \tau_{1}) - 2 \int \{(\hat{S}_{12} - 1) f^{(1)} (t, \tau_{1}) f^{(1)} (t, \tau_{2}) \} d \tau_{2}} \\ & {\qquad - \int \{\hat{G}_{123} - 4 (\hat{S}_{12} - 1) (\hat{S}_{13} + \hat{S}_{23} - 2) f^{(1)} (t, \tau_{1}) f^{(1)} (t, \tau_{2}) f^{(1)} (t, \tau_{3}) \} d \tau_{2} d \tau_{3}.} \end{array}}\end{equation*}
+
+It now remains to substitute this expression in \eqref{eq:17.5} and then in \eqref{eq:17.7}, retaining only the terms that are not above the second order of smallness, \(\sim (\hat{S}_{12} - 1)^2\) or \(\sim \hat{G}_{123}\). The final result is
+\begin{equation*}\archiveformula{f^{(2)} (t, \tau_{1}, \tau_{2}) = \hat{S}_{12} f^{(1)} (t, \tau_{1}) f^{(1)} (t, \tau_{2}) + \int \{\hat{R}_{121} f^{(1)} (t, \tau_{1}) f^{(1)} (t, \tau_{2}) f^{(1)} (t, \tau_{3}) \} d \tau_{3},}\tag{17.10}\label{eq:17.10}\end{equation*}
+where
+\begin{equation*}\archiveformula{\hat{R}_{123} = \hat{S}_{123} - \hat{S}_{12} \hat{S}_{13} - \hat{S}_{12} \hat{S}_{23} + \hat{S}_{12}.}\tag{17.11}\label{eq:17.11}\end{equation*}
+
+It should be emphasized that the order of the S operators in their products is significant. The operator \(\hat{S}_{12}\hat{S}_{3}\), for example, first changes the variables \(\tau_{1},\allowbreak \tau_{2},\allowbreak \tau_{3} \rightarrow \tau_{1},\allowbreak \hat{\tau}_{2}(\tau_{2},\allowbreak \tau_{3}),\allowbreak \hat{\tau}_{3}(\tau_{3},\allowbreak \tau_{3})\), the functions \(\hat{\tau}_{2}, (\tau_{3}, \tau_{3})\) being determined from the equations of motion of the interacting particles 2 and 3; the variables \(\tau_{1}, \tau_{2}, \tau_{3}\) are then subjected to the transformation \(\tau_{1},\allowbreak \tau_{2},\allowbreak \tau_{3} \rightarrow \hat{\tau}_{1}(\tau_{1},\allowbreak \tau_{2}),\allowbreak \hat{\tau}_{2}(\tau_{1},\allowbreak \tau_{2})\), \(\tau_{3}\) where now the functions \(\hat{\tau}_{1,2}e(\tau_{1}, \tau_{2})\) are determined by the problem of the motion of a pair of interacting particles I and 2.
+
+% Source PDF p. 84
+Next, substituting \eqref{eq:17.10} in \eqref{eq:16.7} and changing everywhere from the functions \(f^{(i)}\) to \(f = \mathcal{N}f^{(i)}\), we have the transport equation in the form†
+\begin{equation*}\archiveformula{\frac{\partial f (t , \tau_{1})}{\partial t} + \mathbf{v}_{1} \cdot \frac{\partial f (t , \tau_{1})}{\partial \mathbf{r}_{1}} = C^{(2)} (f) + C^{(3)} (f),}\tag{17.12}\label{eq:17.12}\end{equation*}
+where
+\begin{equation*}\archiveformula{C^{(2)} (f (t, \tau_{1})) = \int \frac{\partial U_{12}}{\partial \mathbf{r}_{1}} \cdot \frac{\partial}{\partial \mathbf{p}_{1}} \left\{\hat{S}_{12} f (t, \tau_{1}) f (t, \tau_{2}) \right\} d \tau_{2},}\tag{17.13}\label{eq:17.13}\end{equation*}
+\begin{equation*}\archiveformula{C^{(3)} (f (t, \tau_{1})) = \frac{1}{\mathcal{N}} \int \frac{\partial U_{12}}{\partial \mathbf{r}_{1}} \cdot \frac{\partial}{\partial \mathbf{p}_{1}} \left\{\hat{R}_{123} f (t, \tau_{1}) f (t, \tau_{2}) f (t, \tau_{3}) \right\} d \tau_{2} d \tau_{3}.}\tag{17.14}\label{eq:17.14}\end{equation*}
+
+The first of these is the pair collision integral, and the second is the three-body collision integral. Let us consider their structure in more detail.
+
+In both integrals, the integrands involve functions \(f\) taken at different points in space. In the pair collision integral, the effect of this "non-localness" is to be separated as a correction to the ordinary (Boltzmann) integral. To do so, we expand the functions \(f\), which vary only slowly (over distances \(-d\) ), in powers of \(\mathbf{r}_2 - \mathbf{r}_1\).
+
+Since these functions in the integrand are preceded by the operator \(\hat{S}_{12}\), let us first consider the quantities \(\hat{S}_{12}\mathbf{r}_1\) and \(\hat{S}_{12}\mathbf{r}_2\) into which that operator transforms the variables \(\mathbf{r}_1\) and \(\mathbf{r}_2\). The centre of mass \(\frac{1}{2} (\mathbf{r}_1 + \mathbf{r}_2)\) of the two particles moves uniformly in the two-body problem; the operator \(\hat{S}_{12}\) therefore leaves this sum unchanged. We can thus write
+\begin{equation*}\archiveformula{\begin{array}{r l} \hat{S}_{12} \mathbf{r}_{1} & = \hat{S}_{12} (\frac{1}{2} (\mathbf{r}_{1} + \mathbf{r}_{2}) + \frac{1}{2} (\mathbf{r}_{1} - \mathbf{r}_{2})) \\ & = \mathbf{r}_{1} + \frac{1}{2} (\mathbf{r}_{2} - \mathbf{r}_{1}) - \frac{1}{2} \hat{S}_{12} (\mathbf{r}_{2} - \mathbf{r}_{1}), \\ \hat{S}_{12} \mathbf{r}_{2} & = \mathbf{r}_{1} + \frac{1}{2} (\mathbf{r}_{2} - \mathbf{r}_{1}) + \frac{1}{2} \hat{S}_{12} (\mathbf{r}_{2} - \mathbf{r}_{1}). \end{array}}\end{equation*}
+
+Now, expanding the functions
+\begin{equation*}\archiveformula{\begin{array}{l} \hat{S}_{12} f (t, \mathbf{r}_{1}, \mathbf{p}_{1}) = f (t, \hat{S}_{12} \mathbf{r}_{1}, \mathbf{p}_{10}), \\ \hat{S}_{12} f (t, \mathbf{r}_{2}, \mathbf{p}_{2}) = f (t, \hat{S}_{12} \mathbf{r}_{2}, \mathbf{p}_{20}) \end{array}}\end{equation*}
+in powers of \(r_{2}-r_{1}\) as far as the first-order terms, we obtain
+\begin{equation*}\archiveformula{C^{(2)} (f) = C_{0}^{(2)} (f) + C_{1}^{(2)} (f),}\tag{17.15}\label{eq:17.15}\end{equation*}
+where
+\begin{equation*}\archiveformula{C_{0}^{(2)} (f (t, \mathbf{r}_{1}, p_{1})) = \int \frac{\partial U_{12}}{\partial \mathbf{r}_{1}} \cdot \frac{\partial}{\partial p_{1}} \{f (t, \mathbf{r}_{1}, p_{10}) f (t, \mathbf{r}_{2}, p_{20}) \} d \tau_{2},}\tag{17.16}\label{eq:17.16}\end{equation*}
+\begin{equation*}\archiveformula{\begin{array}{l} C_{1}^{(2)} (f (t, \mathbf{r}_{1}, p_{1})) = \frac{1}{2} \int \frac{\partial U_{12}}{\partial \mathbf{r}_{1}} \cdot \frac{\partial}{\partial p_{1}} \left\{(\mathbf{r}_{2} - \mathbf{r}_{1}) \cdot \frac{\partial}{\partial \mathbf{r}_{1}} f (t, \mathbf{r}_{1}, p_{10}) f (t, \mathbf{r}_{2}, p_{20}) \right. \\ \left. + \left[ f (t, \mathbf{r}_{1}, p_{10}) \frac{\partial}{\partial \mathbf{r}_{1}} f (t, \mathbf{r}_{1}, p_{20}) - f (t, \mathbf{r}_{1}, p_{20}) \frac{\partial}{\partial \mathbf{r}_{1}} f (t, \mathbf{r}_{1}, p_{10}) \right] \cdot \hat{S}_{12} (\mathbf{r}_{2} - \mathbf{r}_{1}) \right\} d \tau_{2}; \end{array}}\tag{17.17}\label{eq:17.17}\end{equation*}
+the differentiation with respect to \(r_{1}\) is taken at constant \(p_{10}\) or \(p_{20}\).
+
+\archivenote{\(^{†}\) The way to derive the correction terms to the Boltzmann equation was pointed out by N. N. Bogolyubov (1946). These terms were first brought to their final form by M. S. Green (1956).}
+
+% Source PDF p. 85
+The integral \eqref{eq:17.16} is the same as \eqref{eq:16.12};† it has been shown in \hyperref[sec:16]{\S~16} how this integral is reducible to the ordinary Boltzmann form by carrying out one of the three integrations with respect to spatial coordinates.
+
+Let us now consider the three-body collision integral \eqref{eq:17.14}. To include “non-localness” in this integral would be to go beyond the assumed accuracy, since the integral itself is a small correction. Hence, in the arguments of the three functions f, all the radius vectors \(r_{1}, r_{2}, r_{3}\) are to be taken as the same \(r_{1}\), and moreover we must assume that the operator \(\hat{R}_{123}\) does not act on these variables at all:
+\begin{equation*}\archiveformula{C^{\mathrm{th}} (f (t, \mathbf{r}_{1}, \mathbf{p}_{1})) = \frac{1}{\mathcal{N}} \int \frac{\partial U_{12}}{\partial \mathbf{r}_{1}} \cdot \frac{\partial}{\partial \mathbf{p}_{1}} \left\{\hat{R}_{123} f (t, \mathbf{r}_{1}, \mathbf{p}_{1}) f (t, \mathbf{r}_{1}, \mathbf{p}_{2}) f (t, \mathbf{r}_{1}, \mathbf{p}_{3}) \right\} d \tau_{2} d \tau_{3}.}\tag{17.18}\label{eq:17.18}\end{equation*}
+
+Let us next examine in somewhat more detail the structure of the operator \(\hat{R}_{123}\), in order to elucidate the nature of the collision processes covered by the integral \eqref{eq:17.18}.
+
+First of all, the operator \(\hat{R}_{123}\), like \(\hat{G}_{123}\) in \eqref{eq:17.4}, is zero if any one of the three particles does not interact with the others. However, the processes for which \(\hat{R}_{123} \neq 0\) include not only three-body collisions in the literal sense, but also combinations of several pair collisions.
+
+In genuine three-body collisions, three particles come simultaneously into the "sphere of interaction", as shown diagrammatically in Fig. 5a. But the operator \(R_{123}\) is also different from zero for "three-body interactions" which consist of three successive pair collisions, one pair colliding twice; Fig. 5b shows diagrammatically an example of such a process, for which \(S_{11} = 1\), so that \(R_{123} - S_{123} - S_{12}S_{2}\). Moreover, the operator \(R_{123}\) also takes account of cases where one (or more) of the three collisions is "imaginary", i.e. occurs only if the influence of one of the real collisions on the path of the particles is ignored. An example is shown in Fig. 5c, where the collision 1–3 would occur only if the path of particle 3 were unaffected by its collision with particle 2;† for this process, \(\hat{S}_{123} = \hat{S}_{12}\hat{S}_{23}\) but \(\hat{S}_{13} \neq 1\), so that \(\hat{R}_{123} = -\hat{S}_{12}\hat{S}_{13} + \hat{S}_{12}\).
+
+\archiveimage{0.206}{p0085-1430.jpg}\archivecaption{(a)}
+
+\phantomsection\label{fig:5}\archiveimage{0.234}{p0085-1431.jpg}\archivecaption{(b) \hyperref[fig:5]{Fig. 5}.}
+
+\archiveimage{0.241}{p0085-1432.jpg}\archivecaption{(c)}
+
+\archivenote{\(t_{0}\) differs in that \(t_{0}\) is replaced by \(t\) in the arguments of the functions \(f\), but the right-hand equation \eqref{eq:16.13} is then still valid, since the dependences on \(r_{1}, r_{2}, p_{1}, p_{2}\) enter only through \(p_{10}\) and \(p_{20}\), which are integrals of the motion.}
+
+\archivenote{It should be stressed, to avoid misunderstanding, that these simplifications do not imply that the integrand no longer depends on \(\mathbf{r}_2\) and \(\mathbf{r}_1\); a dependence on these variables still occurs through the \(S\) operators, which transform the momenta \(\mathbf{p}_0\) into functions \(\tilde{\mathbf{p}}_0(\mathbf{r}_1,\mathbf{r}_2,\mathbf{r}_3,\mathbf{p}_1,\mathbf{p}_2,\mathbf{p}_3)\).}
+
+\archivenote{§The operator \(\hat{R}_{123}\), unlike \(G_{123}\), is zero for a sequence of two collisions. For instance, in a process consisting of collisions 2–3 and 1–2, we should have \(\hat{S}_{123} = \hat{S}_{12}\hat{S}_{23},\allowbreak \hat{S}_{13} = 1\), and so \(R_{123} = 0\).}
+
+% Source PDF p. 86
+In the same kind of way as the integral \(C_{0}^{(2)}\) was transformed in \hyperref[sec:16]{\S~16}, one of the six integrations with respect to coordinates in the three-body collision integral can be carried out; the interaction potential \(U_{12}\) then no longer appears explicitly in the formulae.‡

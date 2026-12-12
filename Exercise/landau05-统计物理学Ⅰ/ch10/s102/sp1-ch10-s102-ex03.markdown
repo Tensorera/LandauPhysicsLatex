@@ -1,0 +1,46 @@
+## 题面
+
+> [中文第 5 卷 · §102 · 第 3 题 · 原书 PDF 第 286 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch10-ex-s102-problems.tex) / [英文第 5 卷 · §102 · 第 3 题 · 原书 PDF 第 328 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch10-ex-s102-problems.tex)
+
+氢以 $\mathrm H$ 原子的形式溶解在金属中。求平衡时金属中氢的浓度随金属上方 $\mathrm{H}_2$ 气体压强的变化关系。
+
+## 解答
+
+### 解题思路
+
+一个气相氢分子对应两个溶解氢原子，因此平衡条件要把一个分子的化学势与两个原子的化学势相等。理想气体的化学势含有压强的对数，稀溶液中氢原子的化学势则含有浓度的对数。
+
+### 用化学势平衡求浓度
+
+设 $P$ 为气相中 $\mathrm H_2$ 的压强，$c$ 为金属中溶解氢原子的浓度。取 $k_{\mathrm B}=1$。对理想气体和稀溶液，分别写成
+
+$$
+\mu_{\mathrm{H}_2}=\chi(T)+T\ln\frac{P}{P_*},
+\qquad
+\mu_{\mathrm H}=\psi(T,P)+T\ln\frac{c}{c_*},
+$$
+
+其中 $P_*$ 和 $c_*$ 是固定的参考压强和浓度。每有一个 $\mathrm H_2$ 分子从气相消失，就有两个 $\mathrm H$ 原子进入金属，因此平衡时 $\mu_{\mathrm{H}_2}=2\mu_{\mathrm H}$。代入可得
+
+$$
+2\ln\frac{c}{c_*}
+=\ln\frac{P}{P_*}+\frac{\chi(T)-2\psi(T,P)}{T}.
+$$
+
+在给定温度下，若 $\psi$ 随压强的变化可以忽略，则指数因子与 $P$ 无关，于是
+
+$$
+\boxed{
+c=c_*\exp\left(\frac{\chi(T)-2\psi(T)}{2T}\right)
+\sqrt{\frac{P}{P_*}}
+\ \propto\ \sqrt P .
+}
+$$
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. Regarding the process as a chemical reaction $H_{2}=2H$ , we can write the equilibrium condition as $\mu_{H_{2}}=2\mu_{H}$ ; $\mu_{H_{2}}$ is written as the chemical potential of an ideal gas, $\mu_{H_{2}}=T\log P+\chi(T)$ , and $\mu_{H}$ as that of the solute in a solution, $\mu_{H}=T\log c+\psi$ . Since $\psi$ depends only slightly on the pressure (cf. § 90), we find $c=\text{constant}\times\sqrt{P}$ .
+
+---

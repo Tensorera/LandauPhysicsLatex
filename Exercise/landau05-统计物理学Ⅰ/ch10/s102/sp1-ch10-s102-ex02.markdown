@@ -1,0 +1,119 @@
+## 题面
+
+> [中文第 5 卷 · §102 · 第 2 题 · 原书 PDF 第 286 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch10-ex-s102-problems.tex) / [英文第 5 卷 · §102 · 第 2 题 · 原书 PDF 第 327 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch10-ex-s102-problems.tex)
+
+求上一题中可离解双原子气体在化学平衡下的定压热容。气体处于高温区，每个分子由两个相同的原子组成，分子在基态没有自旋和轨道角动量。原子和分子的基态能量分别为 $\varepsilon_{01}$ 和 $\varepsilon_{02}$，分子的离解能为 $\varepsilon_0=2\varepsilon_{01}-\varepsilon_{02}$。取 $k_{\mathrm B}=1$。
+
+## 解答
+
+### 解题思路
+
+定压升温时，原子和分子各自的焓会增加，平衡组成也会改变。先把总焓写成温度和离解度的函数，再用质量作用定律求定压升温时离解度的变化率。
+
+### 将总焓写成离解度的函数
+
+设 $N_0$ 是全部原子都结合成分子时的分子数，$\alpha$ 是离解度。原子数和分子数分别为 $N_1=2N_0\alpha$ 和 $N_2=N_0(1-\alpha)$。沿用上一题的理想气体近似，并采用分子的转动和振动均已进入经典极限、电子激发可忽略的温区。单个原子的平动内能是 $3T/2$，加上每个粒子贡献的 $PV/N=T$，得到单原子焓 $h_1=\varepsilon_{01}+5T/2$。单个分子还具有两个转动自由度和一个振动模，分别贡献 $T$ 和 $T$，因此 $h_2=\varepsilon_{02}+9T/2$。
+
+总焓 $H=E+PV$ 为
+
+$$
+\begin{aligned}
+H &= N_1h_1+N_2h_2 \\
+  &= N_0\left[\varepsilon_{02}+\alpha\varepsilon_0
+    +\frac{9+\alpha}{2}T\right].
+\end{aligned}
+$$
+
+固定总原子数 $2N_0$，沿化学平衡状态求定压导数，得到
+
+$$
+C_P=\left(\frac{\partial H}{\partial T}\right)_{P,N_0}
+=N_0\left[\frac{9+\alpha}{2}
++\left(\varepsilon_0+\frac{T}{2}\right)
+\left(\frac{\partial\alpha}{\partial T}\right)_{P,N_0}\right].
+$$
+
+### 用质量作用定律求离解度的导数
+
+设 $P_1$ 和 $P_2$ 分别为原子和分子的分压。总粒子数为 $N_0(1+\alpha)$，所以
+
+$$
+P_1=\frac{2\alpha}{1+\alpha}P,\qquad
+P_2=\frac{1-\alpha}{1+\alpha}P.
+$$
+
+中文材料把第一式左端写成了 $P$。由分压等于总压乘以粒子数分数可知，左端应为 $P_1$。按上一题的约定，平衡常数为
+
+$$
+K_P(T)=\frac{P_2}{P_1^2}
+=\frac{1-\alpha^2}{4P\alpha^2}
+\propto T^{-1/2}\exp\left(\frac{\varepsilon_0}{T}\right).
+$$
+
+在 $P$ 固定时，对等式两边取对数求导，得
+
+$$
+-\frac{2}{\alpha(1-\alpha^2)}
+\left(\frac{\partial\alpha}{\partial T}\right)_{P,N_0}
+=\frac{\mathrm d\ln K_P}{\mathrm dT}
+=-\frac{1}{T}\left(\frac{\varepsilon_0}{T}+\frac12\right).
+$$
+
+因此
+
+$$
+\left(\frac{\partial\alpha}{\partial T}\right)_{P,N_0}
+=\frac{\alpha(1-\alpha^2)}{2T}
+\left(\frac{\varepsilon_0}{T}+\frac12\right).
+$$
+
+英文材料在这一步的末式中出现了 $(1-\alpha)^2$。分压比含有 $1-\alpha^2$，对其求导得到的因子是上式的 $1-\alpha^2$。
+
+### 代入并检验极限
+
+$$
+\boxed{
+C_P=\frac{N_0}{2}
+\left[9+\alpha+
+\alpha(1-\alpha^2)\left(\frac{\varepsilon_0}{T}+\frac12\right)^2
+\right].
+}
+$$
+
+离解度随温度变化所产生的热容项非负，因为在定压下，每离解一个分子，气体的焓增加 $2h_1-h_2=\varepsilon_0+T/2$。在该模型的纯分子和纯原子极限，组成变化项消失，前者给出 $9N_0/2$，后者给出 $5N_0$，分别对应 $N_0$ 个双原子分子和 $2N_0$ 个原子的定压热容。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The entropy of the gas may be calculated as the sum
+
+$$
+\begin{array}{l} S = N _ {1} \left(c _ {p 1} + \frac {\varepsilon_ {0 1} - \mu_ {1}}{T}\right) + N _ {2} \left(c _ {p 2} + \frac {\varepsilon_ {0 2} - \mu_ {2}}{T}\right) \\ = N _ {1} \left(c _ {p 1} + \frac {\varepsilon_ {0 1}}{T}\right) + N _ {2} \left(c _ {p 2} + \frac {\varepsilon_ {0 2}}{T}\right) - (N _ {1} + 2 N _ {2}) \frac {\mu_ {1}}{T}; \end{array}
+$$
+
+the entropy of each component is expressed in terms of its chemical potential according to (43.6) and (43.3), and the equilibrium equation $\mu_{2}=2\mu_{1}$ is used. Expressing $N_{1}$ and $N_{2}$ in terms of $N_{0}$ and $\alpha$ , writing the chemical potential as
+
+$$
+\mu_ {1} = \varepsilon_ {0 1} + T \log P _ {1} - c _ {p 1} T \log T - \zeta_ {1} T, \quad P _ {1} = 2 \alpha P / (1 + \alpha),
+$$
+
+and substituting the values of $c_{p1}$ and $c_{p2}$ , we obtain
+
+$$
+S = N _ {0} \left[ - \frac {1 - \alpha}{T} \varepsilon_ {0} + 5 \log T + \frac {1}{2} \alpha - 2 \log \frac {\alpha}{1 + \alpha} + \text { constant } \right],\tag{3}
+$$
+
+where the dissociation energy $\varepsilon_{0}$ is again used, and the constant represents the temperature-independent terms, which do not influence the required specific heat $C_p = T(\partial S / \partial T)_P$ . From (1) we calculate the derivative
+
+$$
+\begin{array}{r l} \left(\frac {\partial \alpha}{\partial T}\right) _ {P} & = - \frac {1}{2} (1 - \alpha^ {2}) \alpha \frac {\mathrm{d} \log K _ {P}}{\mathrm{d} T} \\ & = \frac {(1 - \alpha) ^ {2} \alpha}{2 T} \left(\frac {\varepsilon_ {0}}{T} + \frac {1}{2}\right), \end{array}
+$$
+
+with $K_{P}$ from (2). Now differentiating the entropy (3), we have finally
+
+$$
+C _ {P} = \frac {1}{2} N _ {0} \left[ 9 + \alpha + \alpha (1 - \alpha^ {2}) \left(\frac {\varepsilon_ {0}}{T} + \frac {1}{2}\right) ^ {2} \right].
+$$
+
+---

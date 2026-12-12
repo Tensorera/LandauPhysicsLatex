@@ -1,0 +1,73 @@
+\setcounter{section}{49}\section{约瑟夫森效应}\label{sec:50}
+
+% Source PDF p. 204
+我们来研究被电介质薄层隔开的两块超导体. 对于电子来说, 这个薄层乃是一个势垒, 如果这个层足够薄, 就存在电子借助于量子隧道效应穿透势垒的有限概率. 即使势垒透射系数很小, 只要不等于零就具有原则性的意义: 这时两块超导体成为一个统一系统, 因而可用统一的凝聚体波函数来描述. 这种情形引起的效应, 是约瑟夫森 (B. D. Josephson, 1962) 首先预言的.
+
+系统凝聚体波函数的统一,其意思是指:在无外加电势差的情况下,通过两块超导体之间的结,可以有超导电流流过.和在各超导体内一样,电流密度由凝聚体波函数的相位梯度来确定,可见,流过结的超导电流密度j与结两边的相位\(\Phi_{2}\) 和 \(\Phi_{1}\) 的差值有关①. 因为 \(\Phi_{2} - \Phi_{1}\) 的各差值都相差 \(2\pi\) 的整数倍时, 物理上它们是相等的, 显然函数
+% Source PDF p. 205
+\begin{equation*}\archiveformula{j = j \left(\Phi_{21}\right), \quad \Phi_{21} = \Phi_{2} - \Phi_{1}}\tag{50.1}\label{eq:50.1}\end{equation*}
+
+应该是以 \(2\pi\) 为周期的周期函数. 时间反演的运算将改变电流密度 \(j\) 的符号, 同时也改变相位 \(\Phi_{21}\) 的符号 (因为各波函数可换成自己的复共轭函数). 这就是说, 函数 \eqref{eq:50.1} 必定是奇函数并当 \(\Phi_{21} = 0\) 时变成零. 当然, \(j(\Phi_{21})\) 作为有界函数, 它有自己的极大值和极小值, 当相位差改变时函数也在这两个值之间改变, 由于是奇函数, 这二值的绝对值是相同的; 我们用 \(\pm j_m\) 表示它们.
+
+应当注意,写出\eqref{eq:50.1}式的前提是在结内要忽略电流的固有磁场对电流的影响.否则,就应以规范不变的表达式
+\begin{equation*}\archiveformula{\Phi_{2} - \Phi_{1} - \frac{2 e}{\hbar c} \int_{1}^{2} A_{x} \mathrm{d} x}\end{equation*}
+
+来代换差值 \(\Phi_{21}\). 由于电介质层的厚度非常小, 连续函数 \(A_x(x)\) 在这里的积分容易满足可被忽略的条件 (势 \(A_x\) 在结两边的值可以认为相同).
+
+在整个温度范围内, 函数 \(j(\Phi_{21})\) 的形式, 只能根据微观理论来确定. 这里我们仅限于在金兹堡－朗道理论的适用范围内, 作唯象的研究.
+
+假如电子完全不能通过结,那么每一块超导体的波函数 \(\psi\) 在结自己的端面上都应满足边界条件\eqref{eq:45.15}:
+\begin{equation*}\archiveformula{\begin{array}{l} \frac{\partial \psi_{1}}{\partial x} - \frac{2 \mathrm{i} e}{\hbar c} A_{x} \psi_{1} = 0, \\ \frac{\partial \psi_{2}}{\partial x} - \frac{2 \mathrm{i} e}{\hbar c} A_{x} \psi_{2} = 0. \end{array}}\end{equation*}
+
+势垒的有限透射率和结的边界上 \(\psi\) 值的有限性，将导致在这两个条件的右边出现不等于零的、与结另一边的 \(\psi\) 值有关的表达式.由于在相变点 \(T_{\circ}\) 附近 \(\psi\) 很小，因而在这些函数中可限于取 \(\psi\) 的线性项，即写成
+\begin{equation*}\archiveformula{\frac{\partial \psi_{1}}{\partial x} - \frac{2 \mathrm{i} e}{\hbar c} A_{x} \psi_{1} = \frac{\psi_{2}}{\lambda}, \quad \frac{\partial \psi_{2}}{\partial x} - \frac{2 \mathrm{i} e}{\hbar c} A_{x} \psi_{2} = \frac{\psi_{1}}{\lambda}.}\tag{50.2}\label{eq:50.2}\end{equation*}
+
+系数 \(1 / \lambda\) 与势垒的透射率成比例. 等式\eqref{eq:50.2}应当满足对时间反演对称的要求: 两个等式应当在作 \(\psi \to \psi^{*}, A \to -A\) 的变换时仍旧成立; 从而得出, 常数 \(\lambda\) 是实数[这时, 把等式\eqref{eq:50.2}作上述变换, 两等式便直接与各自的复共轭式一致].
+
+把公式\eqref{eq:45.14}应用于结的任何一边(譬如说,1边),即可确定通过结的超导电流值和函数 \(\psi\) 的相位差之间的关系:
+
+\archivenote{① 为了使通过结的超导电流具有可观测到的值，电介质层的厚度实际上应当非常小： \(\sim 10^{-7}\mathrm{cm}\) 。这样的距离甚至小于超导体中最小的特征参数长度——相干长度 \(\xi_0\) 。就此意义来说，电介质层应当看作是无限薄的层，而层内相位的行为，在理论上根本还未出现。}
+
+% Source PDF p. 206
+\begin{equation*}\archiveformula{j = - \frac{\mathrm{i} e \hbar}{2 m} \left(\psi_{1}^{*} \frac{\partial \psi_{1}}{\partial x} - \psi_{1} \frac{\partial \psi_{1}^{*}}{\partial x}\right) - \frac{2 e^{2}}{m c} A_{x} \psi_{1}^{*} \psi_{1}}\end{equation*}
+
+将边界条件\eqref{eq:50.2}中的 \(\frac{\partial\psi_{1}}{\partial x}\) 代入上式,便得:
+\begin{equation*}\archiveformula{j = - \frac{\mathrm{i} e \hbar}{2 m \lambda} \left(\psi_{1}^{*} \psi_{2} - \psi_{1} \psi_{2}^{*}\right).}\end{equation*}
+
+对于两块同样金属间的结来说, \(\psi_{1}\) 和 \(\psi_{2}\) 这两个量仅仅是相位不同而已;于是,我们求得电流密度:
+\begin{equation*}\archiveformula{j = j_{m} \sin \Phi_{21}, \quad j_{m} = \frac{e \hbar}{m \lambda} | \psi |^{2}.}\tag{50.3}\label{eq:50.3}\end{equation*}
+
+当接近于相变点时， \(|\psi|^2\) 和 \(T_{\mathrm{c}} - T\) 一样趋于零；因此，通过结的最大电流密度也按同样规律趋于零\footnote{基于 BCS 模型的微观理论证明: 在任何温度下, j 和 \(\Phi_{21}\) 之间都有 \eqref{eq:50.3} 式这种关系. 该理论可以将 \(j_{m}\) 同处于正常态的两块金属之间接触区的电阻联系起来. 关于这一理论的讲述, 可以从下书中查到: И. О. Кулик, И. К. Янсон 著超导隧道结构中的约瑟夫森效应. 莫斯科: 科学出版社, 1970. 英译本: I. О. Kulik, I. К. Yanson. The Josephson Effect in Superconductive Tunneling Structures. Israel Program for Scientific Translations, Jerusalem, 1972.}.
+
+现在让外电源给隧道结加上一定的电势差,即在结内有了电场 E. 这里我们用一个标势(这里用 V 表示)来描述这个电场: \(E = -\nabla V\). 这个场对通过结的超导电流的影响,根据规范不变性的要求就能解释明白.
+
+在无电场 \((V=0)\) 的情况下,波函数的相位与时间无关: \(\partial\Phi/\partial t=0^{②}\).为了把这个等式推广到有电场的情形,我们指出:普遍的关系式对于标势的规范变换
+\begin{equation*}\archiveformula{V \rightarrow V - \frac{1}{c} \frac{\partial \chi (t)}{\partial t}}\tag{50.4}\label{eq:50.4}\end{equation*}
+
+应当是不变的,这里并未涉及到矢势(假定它与时间无关).这里恰好和导出变换\eqref{eq:44.3},\eqref{eq:44.6}时的做法一样,我们发现:和 \(V\) 变换的同时,波函数的相位应按
+\begin{equation*}\archiveformula{\Phi \rightarrow \Phi + \frac{2 e}{\hbar c} \chi (t)}\tag{50.5}\label{eq:50.5}\end{equation*}
+
+进行变换. 因而显然, 关系式
+\begin{equation*}\archiveformula{\frac{\partial \Phi}{\partial t} + \frac{2 e}{\hbar} V = 0}\tag{50.6}\label{eq:50.6}\end{equation*}
+是规范不变的, 当 V=0 时, 此式变成 \(\frac{\partial\Phi}{\partial t}=0\).
+
+\archivenote{② 我们提醒一下(比较112页上的注解)，因为系统的哈密顿量 \(H\) 换成 \(H' = \hat{H} - \mu \hat{N}\) ，时间因子 \(\exp(-2i\mu t / \hbar)\) 便从波函数中消失.}
+
+% Source PDF p. 207
+在电场与时间无关的情况下,将等式\eqref{eq:50.6}积分,得:
+\begin{equation*}\archiveformula{\Phi = \Phi^{(0)} - \frac{2 e}{\hbar} V t,}\end{equation*}
+式中 \(\Phi^{(0)}\) 与时间无关. 所以, 如果给结加上恒定的电势差 \(V_{21}\), 则结上的相位差
+\begin{equation*}\archiveformula{\Phi_{21} = \Phi_{21}^{(0)} - \frac{2 e}{\hbar} V_{21} t.}\end{equation*}
+
+将此式代入\eqref{eq:50.3}式,我们求得通过结的超导电流
+\begin{equation*}\archiveformula{j = j_{m} \sin \left(\Phi_{21}^{(0)} - \frac{2 e}{\hbar} V_{21} t\right).}\tag{50.7}\label{eq:50.7}\end{equation*}
+
+我们得出一个极好的结果:给隧道结加上恒定的电势差,便能出现频率为
+\begin{equation*}\archiveformula{\omega_{j} = \frac{2}{\hbar} | e V_{21} |}\tag{50.8}\label{eq:50.8}\end{equation*}
+的交变超导电流.
+
+在结内消耗的功率由乘积 \(jV_{21}\) 给出，它对时间的平均值等于零，也就是说外电源不存在惯常的能量支出——无能量耗散的超导电流本应如此。但是应当强调，当存在外电动势时，也有一定的伴有能量耗散的正常电流 \((V_{21}\) 小时很弱）流经结。
+
+因为 j 对 \(\Phi_{21}\) 具有周期性依赖关系，以及 \(\Phi_{21}\) 对时间具有线性依赖关系，从这一事实就可以得出通过结的超导电流以频率\eqref{eq:50.8}作周期性变化的结论；这个结论与对电势差大小的任何假设均无关系。但具体的公式\eqref{eq:50.7}，只在频率 \(\omega_{j}\) 小于超导性特征频率 \(\Delta/\hbar\) ，即在
+\begin{equation*}\archiveformula{\hbar \omega_{j} = 2 | e V | <   <   \Delta (T)}\end{equation*}
+的条件下才成立.

@@ -1,0 +1,127 @@
+## 题面
+
+> [中文第 3 卷 · §113 · 第 4 题 · 原书 PDF 第 439 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch15-ex-s113-problems.tex) / [英文第 3 卷 · §113 · 第 4 题 · 原书 PDF 第 484 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch15-ex-s113-problems.tex)
+
+一个抗磁性原子处于外磁场中。求外磁场在原子中心处引起的感生磁场。取原子为 $L=S=0$ 的球对称态，求外磁场的一阶效应，采用高斯单位制。
+
+## 解答
+
+### 解题思路
+
+线性塞曼算符作用在 $L=S=0$ 的原子态上为零，因此一阶感生电流来自速度算符中的矢势项。将该电流代入毕奥–萨伐尔定律，球对称的角积分会把结果化成电子壳层在原点的电势。
+
+### 线性磁场下的感生电流
+
+记电子电荷为 $-e$，其中 $e>0$，电子质量为 $m$。对于均匀外场 $\mathbf H$，取
+
+$$
+\mathbf A(\mathbf r)=\frac12\mathbf H\times\mathbf r.
+$$
+
+总线性塞曼项正比于 $\mathbf H\cdot(\hat{\mathbf L}+2\hat{\mathbf S})$。它湮灭未受扰动的 $L=S=0$ 态，所以一阶波函数改正为零。但最小耦合给出的单电子速度算符为
+
+$$
+\hat{\mathbf v}=\frac1m\left(\hat{\mathbf p}+\frac{e}{c}\mathbf A\right).
+$$
+
+因此，记 $\rho(r)$ 为电子数密度，速度的附加项乘以电荷密度 $-e\rho(r)$，得到
+
+$$
+\mathbf j'(\mathbf r)
+=-\frac{e^2}{mc}\rho(r)\,\mathbf A(\mathbf r)
+=-\frac{e^2}{2mc}\rho(r)\,\mathbf H\times\mathbf r.
+$$
+
+附加速度也可写成 $\boldsymbol\omega_{\mathrm L}\times\mathbf r$，其中 $\boldsymbol\omega_{\mathrm L}=e\mathbf H/(2mc)$ 是电子壳层的拉莫尔进动角速度。
+
+### 原子中心的磁场
+
+毕奥–萨伐尔定律中，从源点 $\mathbf r$ 指向原点的位移为 $-\mathbf r$，于是
+
+$$
+\mathbf H_{\rm ind}(0)
+=-\frac1c\int
+\frac{\mathbf j'(\mathbf r)\times\mathbf r}{r^3}\,dV.
+$$
+
+代入电流，并用 $(\mathbf H\times\mathbf r)\times\mathbf r =\mathbf r(\mathbf H\cdot\mathbf r)-r^2\mathbf H$，得到
+
+$$
+\mathbf H_{\rm ind}(0)
+=\frac{e^2}{2mc^2}\int\frac{\rho(r)}{r^3}
+\big[\mathbf r(\mathbf H\cdot\mathbf r)-r^2\mathbf H\big]\,dV.
+$$
+
+对固定 $r$ 的方向取平均，$\langle r_i r_j\rangle=r^2\delta_{ij}/3$，所以方括号的平均值为 $-2r^2\mathbf H/3$。故
+
+$$
+\mathbf H_{\rm ind}(0)
+=-\frac{e^2}{3mc^2}\mathbf H\int\frac{\rho(r)}r\,dV,
+\qquad
+\int\frac{\rho(r)}r\,dV=4\pi\int_0^\infty r\rho(r)\,dr.
+$$
+
+这里的三维积分测度为 $dV$，化为径向积分后带有上式中的 $4\pi r$。电子壳层在中心处产生的电势为 $\varphi_e(0)=-e\int \rho(r)\,dV/r$，因此
+
+$$
+\boxed{
+\mathbf H_{\rm ind}(0)=\frac{e\,\varphi_e(0)}{3mc^2}\mathbf H
+}.
+$$
+
+由于 $\varphi_e(0)<0$，中心处的感生磁场与外磁场反向。
+
+### 托马斯–费米估计
+
+在托马斯–费米模型中，设核电荷为 $Ze$，总电势写为 $\varphi(r)=Ze\,f(r/b)/r$，其中 $b\simeq0.8853a_B Z^{-1/3}$，$a_B=\hbar^2/(me^2)$。中性原子的托马斯–费米函数满足 $f(0)=1$，其数值解给出 $f'(0)\simeq-1.588$。从总电势中减去核的 $Ze/r$，再取 $r\to0$，得到
+
+$$
+\varphi_e(0)=\frac{Ze}{b}f'(0)
+\simeq-1.80\,Z^{4/3}\frac{me^3}{\hbar^2}.
+$$
+
+代入中心磁场公式，得
+
+$$
+\boxed{
+\mathbf H_{\rm ind}(0)\simeq
+-0.60\left(\frac{e^2}{\hbar c}\right)^2 Z^{4/3}\mathbf H
+\simeq-3.2\times10^{-5}Z^{4/3}\mathbf H
+}.
+$$
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. For $S = L = 0$ the Hamiltonian contains no perturbation linear in the field, and so the wave function of the atom involves no correction of the first order with respect to the magnetic field. The change $j'$ in the electron current in the atom induced by the external magnetic field is due (again in the first approximation with respect to $H$ ) only to the addition of the term $(|e| / mc)\mathbf{A}$ to the electron velocity operator. We therefore have†
+
+$$
+\mathbf {j} = - \rho (e ^ {2} m c) \mathbf {A} = - \rho (e ^ {2} 2 m c) \mathbf {H} \times \mathbf {r},\tag{1}
+$$
+
+where $\rho$ is the electron density in the atom. The magnetic field produced at the centre of the atom by this additional current is
+
+$$
+\mathrm{H} _ {\text { und }} = - \frac {1}{c} \int \frac {\mathrm{j} ^ {\prime} \times \mathrm{r}}{r ^ {3}} \mathrm{d} \mathrm{J} ^ {\prime}
+$$
+
+cf. (121.8). Substituting (1) and averaging in the integrand over the directions of r, we obtain
+
+$$
+\begin{array}{r l} \mathrm{H} _ {\text {ind}} & = - \frac {e ^ {2}}{3 m c ^ {2}} \mathrm{H} \int \frac {\rho}{r} \mathrm{d} V \\ & = \frac {e}{3 m c ^ {2}} \phi_ {e} (0) \mathrm{H}, \end{array}\tag{2}
+$$
+
+where $\phi_{\epsilon}(0)$ is the potential of the field at the centre of the atom due to its electron envelope. In the Thomas-Fermi model $\phi_{\epsilon}(0) = -1\cdot 80Z^{4/3}me^{3}/\hbar^{2}$ (see (70.8)), so that
+
+$$
+\begin{array}{r} \mathbf {H _ {\mathrm{Ind}}} = - 0. 6 0 (e ^ {2} / \hbar c) ^ {2} Z ^ {4 / 3} \mathbf {H} \\ = - 3. 2 \times 1 0 ^ {- 5} Z ^ {4 / 3} \mathbf {H}, \end{array}
+$$
+
+Original footnotes
+
+† This expression corresponds to the Larmor precession of the electron envelope of the atom round the direction of the external magnetic field; see Fields, §45.
+
+[Source: Quantum Mechanics, §113, Problem 4, English PDF p. 484.]
+
+---

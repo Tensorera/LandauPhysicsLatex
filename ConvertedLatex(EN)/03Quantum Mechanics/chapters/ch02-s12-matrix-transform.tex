@@ -1,0 +1,63 @@
+\setcounter{section}{11}\section{Transformation of matrices}\label{sec:12}
+
+% Source PDF p. 49
+The matrix elements of a given physical quantity can be defined with respect to various sets of wave functions, for example the wave functions of stationary states described by various sets of physical quantities, or the wave functions of stationary states of the same system in various external fields. The problem therefore arises of the transformation of matrices from one representation to another.
+
+Let \(\psi_n(q)\) and \(\psi_n'(q)\) ( \(n = 1, 2, \ldots\) ) be two complete sets of orthonormal functions, related by some linear transformation:
+\begin{equation*}\archiveformula{\psi_{n}^{\prime} = \sum_{m} S_{m n} \psi_{m},}\tag{12.1}\label{eq:12.1}\end{equation*}
+which is simply an expansion of the function \(\psi_{n}^{\prime}\) in terms of the complete set of functions \(\psi_{n}\). This transformation may be conventionally written in the operator form
+\begin{equation*}\archiveformula{\psi_{n}^{\prime} = \hat{S} \psi_{n}.}\tag{12.2}\label{eq:12.2}\end{equation*}
+
+The operator \(\hat{S}\) must satisfy a certain condition in order that the functions \(\psi_{n'}\) should be orthonormal if the functions \(\psi_{n}\) are. Substituting \eqref{eq:12.2} in the condition
+\begin{equation*}\archiveformula{\int \psi_{m}^{\prime *} \psi_{n}^{\prime} d q = \delta_{m n},}\end{equation*}
+and using the definition of the transposed operator \eqref{eq:3.14}, we have
+\begin{equation*}\archiveformula{\int(\hat{S} \psi_{n}) \hat{S}^{*} \psi_{m}^{*} \mathrm{d} q = \int \psi_{m}^{*} \tilde{\hat{S}}^{*} \hat{S} \psi_{n} \mathrm{d} q = \delta_{m n}.}\end{equation*}
+
+If these equations hold for all \(m\) and \(n\), we must have \(\tilde{S}^{\bullet}\hat{S}=1\), or
+\begin{equation*}\archiveformula{\tilde{S}^{*} \equiv \hat{S}^{+} = \hat{S}^{- 1},}\tag{12.3}\label{eq:12.3}\end{equation*}
+% Source PDF p. 50
+i.e. the inverse operator is equal to the Hermitian conjugate operator. Operators having this property are said to be unitary. Owing to this property, the transformation \(\psi_{n} = S^{-1}\psi_{n}^{\prime}\) inverse to \eqref{eq:12.1} is given by
+\begin{equation*}\archiveformula{\psi_{n} = \sum_{m} S_{n m^{*}} \psi_{m^{\prime}}.}\tag{12.4}\label{eq:12.4}\end{equation*}
+
+Writing the equations \(\hat{S}^{+}S = 1\) and \(\hat{S}\hat{S}^{\pm} = 1\) in matrix form, we obtain the following forms of the unitarity condition:
+\begin{equation*}\archiveformula{\sum_{l} S_{l m} * S_{l n} = \delta_{m n},}\tag{12.5}\label{eq:12.5}\end{equation*}
+\begin{equation*}\archiveformula{\sum_{l} S_{m l^{*}} S_{n l} = \delta_{m n}.}\tag{12.6}\label{eq:12.6}\end{equation*}
+
+Let us now consider some physical quantity \(f\) and write down its matrix elements in the "new" representation, i.e. with respect to the functions \(\psi_n'\). These are given by the integrals
+\begin{equation*}\archiveformula{\begin{array}{r l} \int \psi_{m} * \hat{f} \psi_{n}^{\prime} \mathrm{d} q & = \int(\hat{S} * \psi_{m} *) (\hat{f} \hat{S} \psi_{n}) \mathrm{d} q \\ & = \int \psi_{m} * \hat{\tilde{S}} * \hat{f} \hat{S} \psi_{n} \mathrm{d} q \\ & = \int \psi_{m} * \hat{S}^{- 1} \hat{f} \hat{S} \psi_{n} \mathrm{d} q. \end{array}}\end{equation*}
+
+Hence we see that the matrix of the operator \(\hat{f}\) in the new representation is equal to the matrix of the operator
+\begin{equation*}\archiveformula{\hat{f}^{\prime} = \hat{S}^{- 1} \hat{f} \hat{S}}\tag{12.7}\label{eq:12.7}\end{equation*}
+in the old representation.†
+
+The sum of the diagonal elements of a matrix is called the trace or spur† of the matrix and denoted by tr j:
+\begin{equation*}\archiveformula{\operatorname{tr} f = \sum_{n} f_{n n}.}\tag{12.8}\label{eq:12.8}\end{equation*}
+
+It may be noted first of all that the trace of a product of two matrices is independent of the order of multiplication:
+\begin{equation*}\archiveformula{\operatorname{tr} (f g) = \operatorname{tr} (g f),}\tag{12.9}\label{eq:12.9}\end{equation*}
+
+\archivenote{† If \(\{f, g\} = -ihc\) is the commutation rule for two operators \(f\) and \(g\), the transformation \eqref{eq:12.7} gives \(\{f', g'\} = -ihc'\), i.e. the rule is unchanged. We have shown in the footnote in \hyperref[sec:9]{\S~9} that \(\dot{\epsilon}\) is the quantum analogue of the classical Poisson bracket \([f, g]\). In classical mechanics, however, the Poisson brackets are invariant under canonical transformations of the variables (generalized coordinates and momenta); see Mechanics, §45. In thus sense we can say that unitary transformations in quant. in mechanics play a role analogous to that of canonical transformations in classical mechanics.}
+
+\archivenote{\(\dagger\) From the German word Spur. The no on sp f is also used. The trace can be defined, of course, only if the sum over n is conver.}
+
+% Source PDF p. 51
+since the rule of matrix multiplication gives
+\begin{equation*}\archiveformula{\operatorname{tr} (f g) = \sum_{n} \sum_{k} f_{n k} g_{k n} = \sum_{k} \sum_{n} g_{k n} f_{n k} = \operatorname{tr} (g f).}\end{equation*}
+
+Similarly we can easily see that, for a product of several matrices, the trace is unaffected by a cyclic permutation of the factors; for example,
+\begin{equation*}\archiveformula{\operatorname{tr} (f g h) = \operatorname{tr} (h f g) = \operatorname{tr} (g h f).}\tag{12.10}\label{eq:12.10}\end{equation*}
+
+An important property of the trace is that it does not depend on the choice of the set of functions with respect to which the matrix elements are defined, since
+\begin{equation*}\archiveformula{(\operatorname{tr} f)^{\prime} = \operatorname{tr} (S^{- 1} f S) = \operatorname{tr} (S S^{- 1} f) = \operatorname{tr} f.}\tag{12.11}\label{eq:12.11}\end{equation*}
+
+A unitary transformation leaves unchanged the sum of the squared moduli of the functions that are transformed: from \eqref{eq:12.6} we have
+\begin{equation*}\archiveformula{\sum_{i} | \psi_{i}^{\prime} |^{2} = \sum_{k, l, i} S_{k i} \psi_{k} S_{l i}^{*} \psi_{l}^{*} = \sum_{k, l} \psi_{k} \psi_{l}^{*} \delta_{k l} = \sum_{k} | \psi_{k} |^{2}.}\tag{12.12}\label{eq:12.12}\end{equation*}
+
+Any unitary operator may be written-as
+\begin{equation*}\archiveformula{\hat{S} = e^{i \hat{R}},}\tag{12.13}\label{eq:12.13}\end{equation*}
+where \(\hat{R}\) is an Hermitian operator: since \(\hat{R}^{+} = \hat{R}\), we have
+\begin{equation*}\archiveformula{\hat{S}^{+} = e^{- i \hat{R}^{+}} = e^{- i \hat{R}} = \hat{S}^{- 1}.}\end{equation*}
+
+The expansion
+\begin{equation*}\archiveformula{\hat{f}^{\prime} = \hat{S}^{- 1} \hat{f} \hat{S} = \hat{f} + \{\hat{f}, i \hat{R} \} + \frac{1}{2} \{\{\hat{f}, i \hat{R} \}, i \hat{R} \} + \dots}\tag{12.14}\label{eq:12.14}\end{equation*}
+is easily verified by a direct expansion of the factors \(\exp (\pm i\hat{R})\) in powers of \(\hat{R}\). This expansion may be useful when \(\hat{R}\) is proportional to a small parameter, so that \eqref{eq:12.14} becomes an expansion in powers of the parameter.

@@ -1,0 +1,85 @@
+\setcounter{section}{79}\section{The field energy in dispersive media}\label{sec:80}
+
+% Source PDF p. 286
+The formula
+\begin{equation*}\archiveformula{\mathbf{S} = c \mathbf{E} \times \mathbf{H} / 4 \pi}\tag{80.1}\label{eq:80.1}\end{equation*}
+for the energy flux density remains valid in variable electromagnetic fields, even if dispersion is present. This is evident from the arguments given at the end of \hyperref[sec:30]{\S~30}: on account of the continuity of the tangential components of E and H, formula \eqref{eq:80.1} follows from the condition that the normal component of S be continuous at the boundary of the body and the validity of the same formula in the vacuum outside the body.
+
+The rate of change of the energy in unit volume of the body is div S. Using Maxwell's equations, we can write this expression as
+\begin{equation*}\archiveformula{- \operatorname{div} \mathbf{S} = \frac{1}{4 \pi} \left(\mathbf{E} \cdot \frac{\partial \mathbf{D}}{\partial t} + \mathbf{H} \cdot \frac{\partial \mathbf{B}}{\partial t}\right);}\tag{80.2}\label{eq:80.2}\end{equation*}
+see \eqref{eq:75.15}. In a dielectric medium without dispersion, when \(\varepsilon\) and \(\mu\) are real constants, this quantity can be regarded as the rate of change of the electromagnetic energy
+\begin{equation*}\archiveformula{U = (\varepsilon \mathbf{E}^{2} + \mu \mathbf{H}^{2}) / 8 \pi ,}\tag{80.3}\label{eq:80.3}\end{equation*}
+which has an exact thermodynamic significance: it is the difference between the internal energy per unit volume with and without the field, the density and entropy remaining unchanged.
+
+In the presence of dispersion, no such simple interpretation is possible. Moreover, in the general case of arbitrary dispersion, the electromagnetic energy cannot be rationally defined as a thermodynamic quantity. This is because the presence of dispersion in general signifies a dissipation of energy, i.e. a dispersive medium is also an absorbing medium.
+
+To determine this dissipation, let us consider a monochromatic electromagnetic field. By averaging with respect to time the expression \eqref{eq:80.2}, we find the steady inflow of energy per unit time and volume from the external sources which maintain the field. Since the amplitude of the field is assumed constant, all of this energy goes to compensate the dissipation. Under the conditions stated, therefore, the time average of \eqref{eq:80.2} is the mean quantity \(Q\) of heat evolved per unit time and volume.
+
+% Source PDF p. 287
+Since the expression \eqref{eq:80.2} is quadratic in the fields, all quantities must be written in real form. If, as is convenient for a monochromatic field, we take E and H to be complex, then in \eqref{eq:80.2} we must substitute for E and \(\partial D/\partial t\) respectively \(\frac{1}{2}(E+E^{*})\) and \(\frac{1}{2}(-i\omega\varepsilon E+i\omega\varepsilon^{*}E^{*})\), and similarly for H and \(\partial B/\partial t\). On averaging with respect to time, the products \(E\cdot E\) and \(E^{*}\cdot E^{*}\), which contain factors \(e^{\mp2\omega t}\), give zero, leaving
+\begin{equation*}\archiveformula{Q = \frac{i \omega}{16 \pi} [ (\varepsilon^{*} - \varepsilon) \mathbf{E} \cdot \mathbf{E}^{*} + (\mu^{*} - \mu) \mathbf{H} \cdot \mathbf{H}^{*} ] = \frac{\omega}{8 \pi} (\varepsilon^{\prime \prime} | \mathbf{E} |^{2} + \mu^{\prime \prime} | \mathbf{H} |^{2}).}\tag{80.4}\label{eq:80.4}\end{equation*}
+
+This expression can also be written
+\begin{equation*}\archiveformula{Q = \omega (\varepsilon^{\prime \prime} \overline{{\mathbf{E}^{2}}} + \mu^{\prime \prime} \overline{{\mathbf{H}^{2}}}) / 4 \pi ,}\tag{80.5}\label{eq:80.5}\end{equation*}
+where E and H are the real fields, and the bar denotes an average with respect to time; cf. the last footnote to \hyperref[sec:59]{\S~59}.
+
+It is easy to derive also a formula for the energy dissipation in a non-monochromatic field which tends sufficiently rapidly to zero as \(t \to \pm \infty\). In this case it is appropriate to consider the dissipation not per unit time but over the whole duration of the existence of the field.
+
+Expanding the field \(\mathbb{E}(t)\) as a Fourier integral, we write
+\begin{equation*}\archiveformula{\mathbf{E} (t) = \int_{- \infty}^{\infty} \mathbf{E}_{\omega} e^{- i \omega t} \mathrm{d} \omega / 2 \pi ,}\end{equation*}
+\begin{equation*}\archiveformula{\frac{\partial \mathbf{D} (t)}{\partial t} = - i \int_{- \infty}^{\infty} \omega \varepsilon (\omega) \mathbf{E}_{\omega} e^{- i \omega t} d \omega / 2 \pi ,}\end{equation*}
+with \(\mathbf{E}_{-\omega} = \mathbf{E}_{\omega}^{*}\). Writing the products of these quantities as a double integral and then integrating with respect to time, we have
+\begin{equation*}\archiveformula{\frac{1}{4 \pi} \int_{- \infty}^{\infty} \mathbf{E} \cdot \frac{\partial \mathbf{D}}{\partial t} = - \frac{i}{4 \pi} \int_{- \infty}^{\infty} \omega \varepsilon (\omega) \mathbf{E}_{\omega} \cdot \mathbf{E}_{\omega^{\prime}} e^{- i (\omega + \omega^{\prime}) t} \frac{\mathrm{d} \omega \mathrm{d} \omega^{\prime}}{(2 \pi)^{2}} \mathrm{d} t.}\end{equation*}
+
+The integration with respect to \(t\) is effected by means of the formula
+\begin{equation*}\archiveformula{\int_{- \infty}^{\infty} e^{- \nu (\omega + \omega^{\prime}) t} \mathrm{d} t = 2 \pi \delta(\omega + \omega^{\prime}),}\end{equation*}
+and the delta function is then eliminated by the integration over \(\omega'\). The result is
+\begin{equation*}\archiveformula{- \frac{i}{4 \pi} \int_{- \infty}^{\infty} \omega \varepsilon (\omega) | \mathbf{E}_{\omega} |^{2} \frac{\mathrm{d} \omega}{2 \pi}.}\end{equation*}
+
+% Source PDF p. 288
+On substituting \(\varepsilon = \varepsilon' + i\varepsilon''\), the term in \(\varepsilon'(\omega)\) vanishes in the integration, since the integrand is an odd function of \(\omega\). With a similar expression for the magnetic field, we have finally
+\begin{equation*}\archiveformula{\int_{- \infty}^{\infty} Q \mathrm{d} t = \frac{1}{4 \pi} \int_{- \infty}^{\infty} \omega \left[ \varepsilon^{\prime \prime} (\omega) | \mathbf{E}_{\omega} |^{2} + \mu^{\prime \prime} (\omega) | \mathbf{H}_{\omega} |^{2} \right] \frac{\mathrm{d} \omega}{2 \pi};}\tag{80.6}\label{eq:80.6}\end{equation*}
+the integral from \(-\infty\) to \(\infty\) can be replaced by twice the integral from 0 to \(\infty\).
+
+These formulae show that the absorption (dissipation) of energy is determined by the imaginary parts of \(\varepsilon\) and \(\mu\). The two terms in \eqref{eq:80.5} are called the electric and magnetic losses respectively. On account of the law of increase of entropy, the sign of these losses is determinate: the dissipation of energy is accompanied by the evolution of heat, i.e. \(Q > 0\). It therefore follows that the imaginary parts of \(\varepsilon\) and \(\mu\) are always positive:
+\begin{equation*}\archiveformula{\varepsilon^{\prime \prime} > 0, \mu^{\prime \prime} > 0}\tag{80.7}\label{eq:80.7}\end{equation*}
+for all substances and at all (positive) frequencies.\footnote{This statement applies to bodies which, in the absence of the variable field, are in thermodynamic equilibrium; we assume this condition to hold. If the body is not in thermal equilibrium, then Q may in principle be negative. The second law of thermodynamics requires only a net increase in entropy as a result of the effects of the variable electromagnetic field and of the absence of thermodynamic equilibrium, the latter effect being independent of the presence of the field. An example of such a body is one in which all the atoms have been excited artificially (i.e. not by spontaneous thermal excitation, but by an external “pumping” field).} The signs of the real parts of \(ε\) and \(μ\) for \(ω\) \(≠\) 0 are subject to no physical restriction.
+
+Any non-steady process in an actual body is to some extent thermodynamically irreversible. The electric and magnetic losses in a variable electromagnetic field therefore always occur to some extent, however slight. That is, the functions \(\varepsilon''(\omega)\) and \(\mu''(\omega)\) are not exactly zero for any frequency other than zero. We shall see in §\hyperref[sec:81]{\S~81} that this statement is of fundamental importance, although it does not exclude the possibility of only very small losses in certain frequency ranges. Such ranges, in which \(\varepsilon''\) and \(\mu''\) are very small in comparison with \(\varepsilon'\) and \(\mu'\), are called transparency ranges. It is possible to neglect the absorption in these ranges and to introduce the concept of the internal energy of the body in the electromagnetic field, in the same sense as in a static field. To determine this quantity, it is not sufficient to consider a purely monochromatic field, since the strict periodicity results in no steady accumulation of electromagnetic energy. Let us therefore consider a field whose components have frequencies in a narrow range about some mean value \(\omega_0\). The field strengths can be written
+\begin{equation*}\archiveformula{\mathbf{E} = \mathbf{E}_{0} (t) e^{- i \omega_{0} t}, \qquad \mathbf{H} = \mathbf{H}_{0} (t) e^{- i \omega_{0} t},}\tag{80.8}\label{eq:80.8}\end{equation*}
+where \(E_{0}(t)\) and \(H_{0}(t)\) are functions of time which vary only slowly in comparison with the factor \(e^{-i\omega_{0}t}\). The real parts of these expressions are to be substituted on the right-hand side of \eqref{eq:80.2}, and we then average with respect to time over the period \(2\pi/\omega_{0}\), which is small compared with the time of variation of the factors \(E_{0}\) and \(H_{0}\).
+
+The first term in \eqref{eq:80.2}, with E written in complex form, is
+\begin{equation*}\archiveformula{\frac{1}{2} (\mathbf{E} + \mathbf{E}^{*}) \cdot \frac{1}{2} (\dot{\mathbf{D}} + \dot{\mathbf{D}}^{*}) / 4 \pi ,}\end{equation*}
+and similarly for the second term. The products \(\mathbf{E} \cdot \dot{\mathbf{D}}\) and \(\mathbf{E}^{*} \cdot \dot{\mathbf{D}}^{*}\) vanish when averaged
+% Source PDF p. 289
+over time, and can therefore be ignored, leaving
+\begin{equation*}\archiveformula{\frac{1}{16 \pi} \left(\mathbf{E} \cdot \frac{\partial \mathbf{D}^{*}}{\partial t} + \mathbf{E}^{*} \cdot \frac{\partial \mathbf{D}}{\partial t}\right).}\tag{80.9}\label{eq:80.9}\end{equation*}
+
+We write the derivative \(\partial \mathbf{D} / \partial t\) as \(f\mathbf{E}\), where \(\hat{f}\) is the operator \(\partial \varepsilon /\partial t\), and ascertain the effect of this operator on a function of the form \eqref{eq:80.8}. If \(\mathbf{E}_0\) were a constant, we should have simply \(\hat{f}\mathbf{E} = f(\omega)\mathbf{E}\), where \(f(\omega) = -i\omega \varepsilon (\omega)\). We expand the function \(\mathbf{E}_0(t)\) as a series of Fourier components \(\mathbf{E}_{0\alpha}e^{-i\alpha t}\), with constant \(\mathbf{E}_{0\alpha}\). Since \(\mathbf{E}_0(t)\) varies only slowly, this series will include only components with \(\alpha \ll \omega_0\). We can therefore put
+\begin{equation*}\archiveformula{\begin{array}{r l r} & & {\hat{f} \mathbf{E}_{0 \alpha} e^{- i (\omega_{0} + \alpha) t} = f (\alpha + \omega_{0}) \mathbf{E}_{0 \alpha} e^{- i (\omega_{0} + \alpha) t}} \\ & & {\cong f (\omega_{0}) \mathbf{E}_{0 \alpha} e^{- i (\omega_{0} + \alpha) t} + \alpha \frac{\mathrm{d} f (\omega_{0})}{\mathrm{d} \omega_{0}} \mathbf{E}_{0 \alpha} e^{- i (\omega_{0} + \alpha) t}.} \end{array}}\end{equation*}
+
+Summing the Fourier components, we have
+\begin{equation*}\archiveformula{\hat{f} \mathbf{E}_{0} (t) e^{- i \omega_{0} t} = f (\omega_{0}) \mathbf{E}_{0} e^{- i \omega_{0} t} + i \frac{\mathrm{d} f (\omega_{0})}{\mathrm{d} \omega_{0}} \frac{\partial \mathbf{E}_{0}}{\partial t} e^{- i \omega_{0} t}.}\end{equation*}
+
+Omitting henceforward the suffix 0 to \(\omega\), we thus obtain
+\begin{equation*}\archiveformula{\frac{\partial \mathbf{D}}{\partial t} = - i \omega \varepsilon (\omega) \mathbf{E} + \frac{\mathrm{d} (\omega \varepsilon)}{\mathrm{d} \omega} \frac{\partial \mathbf{E}_{0}}{\partial t} e^{- i \omega t}.}\tag{80.10}\label{eq:80.10}\end{equation*}
+
+Substituting this expression in \eqref{eq:80.9} and neglecting the imaginary part of \(\varepsilon (\omega)\) gives
+\begin{equation*}\archiveformula{\frac{1}{16 \pi} \frac{\mathrm{d} (\omega \varepsilon)}{\mathrm{d} \omega} \left(\mathbf{E}_{0}^{*} \cdot \frac{\partial \mathbf{E}_{0}}{\partial t} + \mathbf{E}_{0} \cdot \frac{\partial \mathbf{E}_{0}^{*}}{\partial t}\right) = \frac{1}{16 \pi} \frac{\mathrm{d} (\omega \varepsilon)}{\mathrm{d} \omega} \frac{\partial}{\partial t} (\mathbf{E} \cdot \mathbf{E}^{*}),}\end{equation*}
+since \(\mathbf{E} \cdot \mathbf{E}^{*} = \mathbf{E}_{0} \cdot \mathbf{E}_{0}^{*}\). Adding a similar expression involving the magnetic field, we conclude that the steady rate of change of the energy in unit volume is given by \(\mathrm{d}\overline{U}/\mathrm{dt}\), where
+\begin{equation*}\archiveformula{\overline{{{U}}} = \frac{1}{16 \pi} \left[ \frac{\mathrm{d} (\omega \varepsilon)}{\mathrm{d} \omega} \mathbf{E} \cdot \mathbf{E}^{*} + \frac{\mathrm{d} (\omega \mu)}{\mathrm{d} \omega} \mathbf{H} \cdot \mathbf{H}^{*} \right].}\tag{80.11}\label{eq:80.11}\end{equation*}
+
+In terms of the real fields \(\mathbf{E}\) and \(\mathbf{H}\) this expression can be written
+\begin{equation*}\archiveformula{\bar{U} = \frac{1}{8 \pi} \left[ \frac{\mathrm{d} (\omega \varepsilon)}{\mathrm{d} \omega} \overline{{E^{2}}} + \frac{\mathrm{d} (\omega \mu)}{\mathrm{d} \omega} \overline{{H^{2}}} \right]}\tag{80.12}\label{eq:80.12}\end{equation*}
+
+L. Brillouin, 1921).
+
+This is the required result: \(\overline{U}\) is the mean value of the electromagnetic part of the internal energy per unit volume of a transparent medium. If there is no dispersion, \(\varepsilon\) and \(\mu\) are constants, and \eqref{eq:80.12} becomes the mean value of \eqref{eq:80.3}, as it should.
+
+If the external supply of electromagnetic energy to the body is cut off, the absorption which is always present (even though very small) ultimately converts the energy \(\overline{U}\) entirely into heat. Since, by the law of increase of entropy, there must be evolution and not absorption of heat, we must have \(\overline{U} > 0\). It therefore follows, by \eqref{eq:80.11}, that the inequalities
+\begin{equation*}\archiveformula{\mathrm{d} (\omega \varepsilon) / \mathrm{d} \omega > 0, \quad \mathrm{d} (\omega \mu) / \mathrm{d} \omega > 0}\tag{80.13}\label{eq:80.13}\end{equation*}
+% Source PDF p. 290
+must hold. In reality, these conditions are necessarily fulfilled, by virtue of more stringent inequalities always satisfied by the functions \(\varepsilon (\omega)\) and \(\mu (\omega)\) in transparency ranges (see the footnote to \hyperref[sec:84]{\S~84}).
+
+It should be emphasized once more that the expression \eqref{eq:80.12} has been derived in the first approximation with respect to the frequencies \(\alpha\) with which the amplitude \(\mathbf{E}_0(t)\) varies. It is therefore valid only for fields whose amplitude varies sufficiently slowly with time. This comment applies also to the calculation of the stress tensor in \hyperref[sec:81]{\S~81}.

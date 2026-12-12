@@ -1,0 +1,51 @@
+\setcounter{section}{68}\section{自洽场}\label{sec:69}
+
+% Source PDF p. 250
+含有一个以上电子的原子,它的薛定谔方程无法作解析解.因此,计算原子能级及其定态波函数的各种近似方法具有重要意义.其中最重要的方法就是所谓自洽场法.这个方法的基本思想,就是把原子中的每个电子都看作是在原子核及其余电子所构成的“自洽场”中运动.
+
+我们以氦原子为例,并且只限于讨论两个电子都处于 s 态时的谱项 (n 可以相同或者不同); 此时整个原子也将处于 S 态. 令 \(\psi_{1}(r_{1})\) 和 \(\psi_{2}(r_{2})\) 为两个电子的波函数; 在 s 态中, 它们只能是电子到原子核的距离 \(r_{1}, r_{2}\) 的函数. 整个原子的波函数 \(\psi(r_{1}, r_{2})\) 是这两个函数的对称乘积
+\begin{equation*}\archiveformula{\psi = \psi_{1} (r_{1}) \psi_{2} (r_{2}) + \psi_{1} (r_{2}) \psi_{2} (r_{1}),}\tag{69.1}\label{eq:69.1}\end{equation*}
+
+还是反对称乘积
+\begin{equation*}\archiveformula{\psi = \psi_{1} (r_{1}) \psi_{2} (r_{2}) - \psi_{1} (r_{2}) \psi_{2} (r_{1}),}\tag{69.2}\label{eq:69.2}\end{equation*}
+
+这要看所考虑态的总自旋是 S=0 还是 S=1 而定\footnote{S=0 的氦原子态通常称为仲氮态, S=1 的态则称为正氮态.}. 我们将考虑后一种情形；此时 \(\psi_{1}\) 和 \(\psi_{2}\) 函数可以认为是正交的\footnote{由自洽场法求得的各种电子态波函数 \(\psi_{1}, \psi_{2}, \cdots\) ，一般说来，并不相互正交，因为它们不是同一方程而是不同方程的解。但是在\eqref{eq:69.2}式中，在不改变整个原子的 \(\psi\) 函数的条件下，我们可以把 \(\psi_{2}\) 改为 \(\psi'_{2} = \psi_{2} + \text{\text{常数}} \times \psi_{1}\) ；适当地选择这个常数，我们总能保证 \(\psi_{1}\) 和 \(\psi'_{2}\) 正交。}.
+
+现在来试求\eqref{eq:69.2}形式的函数,使它成为原子真实波函数的最佳近似.为此目的,我们自然要从变分原理出发,并且只考虑呈\eqref{eq:69.2}形式的尝试函数,这个方法是由福克提出的.\footnote{B. A. Фок, 1930.}
+
+我们知道,薛定谔方程可以从下列变分原理得出:
+\begin{equation*}\archiveformula{\iint \psi^{*} \hat{H} \psi \mathrm{d} V_{1} \mathrm{d} V_{2} = \text{\text{极小值}},}\end{equation*}
+
+其附加条件为
+% Source PDF p. 251
+\begin{equation*}\archiveformula{\iint \mid \psi \mid^{2} \mathrm{d} V_{1} \mathrm{d} V_{2} = 1,}\end{equation*}
+
+(积分是对氦原子中两个电子的坐标进行的). 变分后, 得下列方程:
+\begin{equation*}\archiveformula{\iint \delta \psi^{*} (\hat{H} - E) \psi \mathrm{d} V_{1} \mathrm{d} V_{2} = 0.}\tag{69.3}\label{eq:69.3}\end{equation*}
+
+因此，在波函数 \(\psi\) 的任意变分下，我们就得到通常的薛定谔方程。在自洽场法中，我们把\eqref{eq:69.2}形式的 \(\psi\) 代入\eqref{eq:69.3}式中，并对 \(\psi_{1}\) 和 \(\psi_{2}\) 函数分别进行变分。换句话说，我们是针对\eqref{eq:69.2}形式的各种 \(\psi\) 函数去寻求积分的极值；结果所得的能量本征值及其波函数当然都是不精确的，但却是能够表成\eqref{eq:69.2}形式的最佳函数。
+
+氦原子的哈密顿量具有下列形式①
+\begin{equation*}\archiveformula{\hat{H} = \hat{H}_{1} + \hat{H}_{2} + \frac{1}{r_{12}}, \quad \hat{H}_{1} = - \frac{1}{2} \nabla_{1}^{2} - \frac{2}{r_{1}},}\tag{69.4}\label{eq:69.4}\end{equation*}
+其中 \(r_{12}\) 是两个电子间的距离. 把\eqref{eq:69.2}代入\eqref{eq:69.3}进行变分, 并令被积函数内 \(\delta \psi_{1}\) 和 \(\delta \psi_{2}\) 前的系数分别等于零, 容易得到下列方程组:
+\begin{equation*}\archiveformula{\left. \begin{array}{r l} \left[ \frac{1}{2} \nabla^{2} + \frac{2}{r} + E - H_{22} - G_{22} (r) \right] \psi_{1} (r) + & \\ + [ H_{12} + G_{12} (r) ] \psi_{2} (r) = 0, \\ \left[ \frac{1}{2} \nabla^{2} + \frac{2}{r} + E - H_{11} - G_{11} (r) \right] \psi_{2} (r) + & \\ + [ H_{12} + G_{12} (r) ] \psi_{1} (r) = 0, \end{array} \right\}}\tag{69.5}\label{eq:69.5}\end{equation*}
+其中的
+\begin{equation*}\archiveformula{\begin{array}{r l} G_{a b} (r_{1}) & = \int \frac{\psi_{a} (r_{2}) \psi_{b} (r_{2})}{r_{12}} \mathrm{d} V_{2}, \\ H_{a b} & = \int \psi_{a} \left(- \frac{1}{2} \nabla^{2} - \frac{2}{r}\right) \psi_{b} \mathrm{d} V, \quad a, b = 1, 2. \end{array}}\tag{69.6}\label{eq:69.6}\end{equation*}
+
+这就是应用自洽场法最后所得的方程组；它们只能用数值方法求解\footnote{用自洽场法算出的轻原子能级与光谱学数据比较,估计这种方法的误差约为5\%,某些情形下甚至更好些.但对复杂原子,其误差可能与相邻能级的间距大小相比拟,从而给出错误的能级顺序.}.
+
+对于更复杂的情形,也能用同样方法导出一套方程式.代入变分原理积分式内的原子波函数,是单电子波函数的连乘积的某种线性组合.这种线性组合必须这样选定:首先,它的置换对称性必须与所考虑原子态的总自旋S一致,其次,还应和原子总轨道角动量的给定值L一致\footnote{关于有心力场中多电子系统波函数的一般构造方法, 见 \hyperref[sec:63]{\S~63} 中提及的 I. G. Kaplan 的书.}.
+
+我们在变分原理中采用了具有必要置换对称性的波函数以后,它就自动地计及了原子中电子间的交换作用. 如果我们略去交换作用, 并且略去所给电子组态中原子能量与 \(L\) 的依赖关系①就可以得到一套比较简单的方程式(算出的结果自然要略差一些). 仍以氦原子为例; 此时可把电子波函数的方程直接写成通常形式的薛定谔方程:
+
+\archivenote{① 本节(包括例题)中都采用原子单位制.}
+
+% Source PDF p. 252
+\begin{equation*}\archiveformula{\left[ \frac{1}{2} \nabla_{a}^{2} + E_{a} - V_{a} (r_{a}) \right] \psi_{a} (r_{a}) = 0, \quad a = 1, 2.}\tag{69.7}\label{eq:69.7}\end{equation*}
+式中的 \(V_{a}\) 是一个电子在核库仑场以及另一电子的电荷分布场中运动时所具的势能：
+\begin{equation*}\archiveformula{V_{1} \left(r_{1}\right) = - \frac{2}{r_{1}} + \int \frac{1}{r_{12}} \psi_{2}^{2} \left(r_{2}\right) d V_{2},}\tag{69.8}\label{eq:69.8}\end{equation*}
+
+对 \(V_{2}\) 也有类似的表式. 为了求出整个原子的能量 \(E\), 我们注意到, \(E_{1} + E_{2}\) 之和中已把两个电子间的静电作用计算了两遍, 因为这个静电作用既在第一个电子的势能 \(V_{1}(r_{1})\) 中出现, 又在第二个电子的势能 \(V_{2}(r_{2})\) 中出现. 所以在 \(E_{1} + E_{2}\) 中把电子相互作用的平均能量去掉一次以后, 就可以得到 \(E\); 即
+\begin{equation*}\archiveformula{E = E_{1} + E_{2} - \iint \frac{1}{r_{12}} \psi_{1}^{2} (r_{1}) \psi_{2}^{2} (r_{2}) d V_{1} d V_{2}.}\tag{69.9}\label{eq:69.9}\end{equation*}
+
+如要改进这个简化方法所得的结果,可在随后进一步考虑交换作用以及能量对 L 的依赖关系,把它们当作微扰来处理.

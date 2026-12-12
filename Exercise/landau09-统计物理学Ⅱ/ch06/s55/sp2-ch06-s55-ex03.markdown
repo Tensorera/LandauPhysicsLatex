@@ -1,0 +1,150 @@
+## 题面
+
+> [中文第 9 卷 · §55 · 第 3 题 · 原书 PDF 第 229 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch06-ex-s55-problems.tex) / [英文第 9 卷 · §55 · 第 3 题 · 原书 PDF 第 240 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch06-ex-s55-problems.tex)
+
+如图 13 所示，一维周期势场由一列相同的对称势阱构成，势阱中心间距为 $a$。势阱满足准经典条件，粒子穿过相邻势阱之间势垒的概率很小。求粒子在这一周期势场中的色散关系。
+
+## 解答
+
+### 解题思路
+
+从孤立势阱的一个能级出发，把各个势阱中的局域波函数按布洛赫相位叠加。将叠加态与单阱态的薛定谔方程相减，能量差就可用晶胞两端的波函数及其导数算出。
+
+### 从晶胞边界求能量偏移
+
+设粒子质量为 $m$，势阱中心位于 $x=na$，$n$ 为整数。取中心势阱中能量为 $\varepsilon_0$ 的实归一化波函数 $\psi_0(x)$，记其宇称为 $s$，偶态取 $s=+1$，奇态取 $s=-1$。在弱隧穿近似下，波数为 $k$ 的布洛赫态写成
+
+$$
+\psi_k(x)\simeq C\sum_{n=-\infty}^{\infty}
+e^{ikna}\psi_0(x-na),
+$$
+
+其中 $C$ 为归一化常数。将 $x$ 换为 $x+a$ 并重排求和指标，得到 $\psi_k(x+a)=e^{ika}\psi_k(x)$，故求和项的相位应为 $e^{ikna}$。
+
+在图 13 所示的中心晶胞 $-a/2\le x\le a/2$ 内，两种波函数所用的势都是 $U(x)$。将能量为 $\varepsilon(k)$ 的薛定谔方程乘以 $\psi_0$，将能量为 $\varepsilon_0$ 的方程乘以 $\psi_k$，相减得到
+
+$$
+\bigl(\varepsilon(k)-\varepsilon_0\bigr)\psi_0\psi_k
+=\frac{\hbar^2}{2m}
+\frac{d}{dx}\bigl(\psi_0'\psi_k-\psi_0\psi_k'\bigr).
+$$
+
+对中心晶胞积分。积分 $\int_{-a/2}^{a/2}\psi_0\psi_k\,dx$ 的主项来自 $n=0$，近似等于 $C$。于是
+
+$$
+\varepsilon(k)-\varepsilon_0
+\simeq \frac{\hbar^2}{2mC}
+\left[\psi_0'\psi_k-\psi_0\psi_k'\right]_{-a/2}^{a/2}.
+$$
+
+这里被减去的能量是孤立阱能级 $\varepsilon_0$。英文中间式写成 $\varepsilon(0)$，与两条薛定谔方程相减的结果不符。
+
+记 $f=\psi_0(a/2)$、$g=\psi_0'(a/2)$。由宇称关系，$\psi_0(-a/2)=sf$，$\psi_0'(-a/2)=-sg$。在右边界保留 $n=0,1$ 两项，在左边界保留 $n=0,-1$ 两项。左边界的近邻是中心位于 $-a$ 的势阱。由此得到
+
+$$
+\begin{aligned}
+\psi_k(a/2)&\simeq Cf(1+s e^{ika}),&
+\psi_k'(a/2)&\simeq Cg(1-s e^{ika}),\\
+\psi_k(-a/2)&\simeq Cf(s+e^{-ika}),&
+\psi_k'(-a/2)&\simeq Cg(-s+e^{-ika}).
+\end{aligned}
+$$
+
+边界组合 $\psi_0'\psi_k-\psi_0\psi_k'$ 在右端为 $2sCfg e^{ika}$，在左端为 $-2sCfg e^{-ika}$。因此
+
+$$
+\varepsilon(k)-\varepsilon_0
+\simeq s\frac{2\hbar^2}{m}fg\cos ka.
+$$
+
+### 隧穿因子与能带宽度
+
+设 $x_0>0$ 是能量 $\varepsilon_0$ 对应的右转折点，$\omega$ 是粒子在阱内振动的经典角频率。在右侧禁阻区定义正量 $q(x)=\sqrt{2m[U(x)-\varepsilon_0]}$，并令 $I=\int_{x_0}^{a/2}q(x)\,dx$。归一化后的准经典衰减解给出
+
+$$
+f\simeq \left(\frac{m\omega}{2\pi q(a/2)}\right)^{1/2}e^{-I/\hbar},
+\qquad
+g\simeq -\frac{q(a/2)}{\hbar}f.
+$$
+
+归一化系数可从阱内的驻波得到。令 $p_{\mathrm{cl}}=\sqrt{2m(\varepsilon_0-U)}$，阱内振荡解的振幅写成 $B/\sqrt{p_{\mathrm{cl}}}$。振荡平方平均为 $1/2$，而经典周期为 $2m\int_{-x_0}^{x_0}dx/p_{\mathrm{cl}}=2\pi/\omega$，所以 $B^2=2m\omega/\pi$。转折点连接公式给出的衰减支系数为 $B/2$。对衰减指数求导便得到上式中 $g$ 的负号，振幅缓变项的导数属于更高阶。中英文所列导数若以正的禁阻区动量模代入，会给出错误的衰减方向。
+
+相邻阱之间整个禁阻区的作用量为 $2I$，透射概率在准经典近似下为 $D\simeq e^{-4I/\hbar}$。将 $fg$ 代回，得到
+
+$$
+\boxed{\varepsilon(k)\simeq \varepsilon_0
+-s\frac{\hbar\omega}{\pi}\sqrt D\,\cos ka},
+\qquad -\frac{\pi}{a}\le k\le\frac{\pi}{a}.
+$$
+
+偶态形成的能带在 $k=0$ 处最低，奇态形成的能带在区边界最低。每个孤立阱能级展成的能带宽度为
+
+$$
+\boxed{\Delta\varepsilon\simeq\frac{2\hbar\omega}{\pi}\sqrt D}.
+$$
+
+英文末句把 $\pi$ 排进了根号，而由色散式取最大值与最小值之差可知，$\pi$ 应在根号外。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. This is similar to the solution of the problem of level-splitting in a double well (QM §50, Problem 3). Let $\psi_0(x)$ be the normalized wave function describing the motion (with a certain energy $\varepsilon_0$ , Fig. 13) in one of the wells, i.e. decaying exponentially beyond the limits of this well on either side; it may be either an odd or an even function of x. The correct wave function in the zero-order approximation for the motion of a particle in a periodic field is the sum
+
+![Fig. 13.](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/images/p0240-1372.jpg)
+
+$$
+\psi_ {k} (x) = C \sum_ {n = - \infty} ^ {\infty} e ^ {i k a n} \psi_ {0} (x - a n),\tag{1}
+$$
+
+where C is a normalization constant; the displacement $x \to x + a$ multiplies this function by $e^{ika}$ , as it should.
+
+Schrödinger's equations are
+
+$$
+\begin{array}{l} \psi_ {k} ^ {\prime \prime} + (2 m / \hbar^ {2}) [ e (k) - U (x) ] \psi_ {k} = 0, \\ \psi_ {0} ^ {\prime \prime} + (2 m / \hbar^ {2}) [ \varepsilon_ {0} - U (x) ] \psi_ {0} = 0; \end{array}
+$$
+
+we multiply the former by $\psi_0$ , the latter by $\psi_k$ , subtract corresponding terms, and integrate with respect to $x$ from $-\frac{1}{2} a$ to $\frac{1}{2} a$ (Fig. 13). Since the products $\psi_0(x)\psi_0(x - an)$ with $n \neq 0$ are everywhere negligible, we have
+
+$$
+\int_ {- \sigma / 2} ^ {\sigma / 2} \psi_ {k} (x)   \psi_ {0} (x)   d x \approx C.
+$$
+
+The result is
+
+$$
+\varepsilon (k) - \varepsilon (0) = (\hbar^ {2} / 2 m C) [ \psi_ {0} ^ {\prime} \psi_ {k} - \psi_ {0} \psi_ {k} ^ {\prime} ] _ {- a / 2} ^ {a / 2}.
+$$
+
+At $x = \frac{1}{2} a$ , only the terms with $n = 0$ and 1 need be retained in the sum (1); $\psi_0(-\frac{1}{2} a) = \pm \psi_0(\frac{1}{2} a)$ , according as the function $\psi_0(x)$ is even or odd:
+
+$$
+\begin{array}{c} \psi_ {k} (\frac {1}{2} a) = C \psi_ {0} (\frac {1}{2} a) (1 \pm e ^ {i k a}), \\ \psi_ {k} ^ {\prime} (\frac {1}{2} a) = C \psi_ {0} ^ {\prime} (\frac {1}{2} a) (1 \mp e ^ {i k a}); \end{array}
+$$
+
+similarly, when $x = -\frac{1}{2} a$ , only the terms with $n = 0$ and $-1$ need be retained. The result is
+
+$$
+\varepsilon (k) - \varepsilon_ {0} = \pm (2 \hbar^ {2} / m) \psi_ {0} (\frac {1}{2} a) \psi_ {0} ^ {\prime} (\frac {1}{2} a) \cos k a.
+$$
+
+Here we must substitute
+
+$$
+\begin{array}{c} \psi_ {0} (\frac {1}{2} a) = \left[ \frac {m \omega}{2 \pi p (\frac {1}{2} a)} \right] ^ {1 / 2} \exp \left[ - \frac {1}{\hbar} \int_ {x _ {0}} ^ {a / 2} | p (x) | d x \right], \\ \psi_ {0} ^ {\prime} (\frac {1}{2} a) = \frac {p (\frac {1}{2} a)}{\hbar} \psi_ {0} (\frac {1}{2} a), \end{array}
+$$
+
+where $\omega$ is the classical frequency of oscillations of the particle in the well, and $x_{0}$ is the turning point, corresponding to the energy $\varepsilon_{0}$ . The final result is
+
+$$
+\varepsilon (k) - \varepsilon_ {0} = \pm (\hbar \omega / \pi) \sqrt {D} \cos k a,
+$$
+
+$$
+D = \exp \left[ - \frac {4}{\hbar} \int_ {x _ {0}} ^ {a / 2} | p (x) | d x \right].
+$$
+
+Thus each energy level $\varepsilon_{0}$ for the motion of a particle in an isolated well is broadened into a band with small width $2\hbar\omega\sqrt{D/\pi}$ , dependent on the transmission coefficient of the potential barrier between the two wells.
+
+---

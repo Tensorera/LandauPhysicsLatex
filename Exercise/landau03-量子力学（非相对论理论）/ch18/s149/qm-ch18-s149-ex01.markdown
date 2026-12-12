@@ -1,0 +1,106 @@
+## 题面
+
+> [中文第 3 卷 · §149 · 第 1 题 · 原书 PDF 第 590 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch18-ex-s149-problems.tex) / [英文第 3 卷 · §149 · 第 1 题 · 原书 PDF 第 651 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch18-ex-s149-problems.tex)
+
+求快电子被氢原子散射时的总有效滞阻。取氢原子的平均激发能 $I=0.55$，使用原子单位。对于大的能量转移，把碰撞后两个电子中较快的一个定义为初级电子。
+
+## 解答
+
+### 解题思路
+
+有效滞阻是按能量损失加权的散射截面。选一个远大于原子能标、远小于入射能量的分界值 $\varepsilon_1$，低能量转移用氢原子的激发谱处理，高能量转移用包含交换项的电子散射截面处理，最后检查两段对 $\varepsilon_1$ 的依赖是否抵消。
+
+### 小能量转移对滞阻的贡献
+
+记入射电子速度为 $v$、动能为 $E=v^2/2$，初级电子损失的能量为 $\varepsilon$。有效滞阻为 $\kappa=\int\varepsilon\,\mathrm d\sigma$。在快电子的玻恩近似下，选取 $1\ll\varepsilon_1\ll E$，式（149.14）给出
+
+$$
+\kappa(\varepsilon_1)
+=\frac{4\pi}{v^2}\ln\frac{v\sqrt{2\varepsilon_1}}{I}.
+$$
+
+这个对数的两个端点可以从动量转移看出来。设 $\boldsymbol Q$ 为转移给原子的动量，$\omega_\nu$ 为原子从基态到末态 $\nu$ 的激发能。对散射方位角积分后，通道 $\nu$ 的玻恩截面为
+
+$$
+\mathrm d\sigma_\nu
+=\frac{8\pi}{v^2}
+\left|\langle \nu|e^{\mathrm i\boldsymbol Q\cdot\boldsymbol r}|0\rangle\right|^2
+\frac{\mathrm dQ}{Q^3}.
+$$
+
+取一个中间动量 $Q_0$，使 $1\ll Q_0\ll\sqrt{2\varepsilon_1}$。在 $Q$ 很小时，跃迁矩阵元由偶极项给出。取 $z$ 轴沿 $\boldsymbol Q$，定义振子强度 $f_\nu=2\omega_\nu|\langle \nu|z|0\rangle|^2$，则能量加权的矩阵元平方约为 $Q^2f_\nu/2$。各通道的运动学下限约为 $\omega_\nu/v$。在远离这些下限后，可用完整能量加权求和规则
+
+$$
+\sum_\nu \omega_\nu
+\left|\langle \nu|e^{\mathrm i\boldsymbol Q\cdot\boldsymbol r}|0\rangle\right|^2
+=\frac{Q^2}{2},
+$$
+
+其中求和包括电离连续谱。此式来自用 $e^{\mathrm i\boldsymbol Q\cdot\boldsymbol r}$ 共轭原子哈密顿量，电子动量平移 $\boldsymbol Q$，基态的平均动量为零。因此可以把各通道不同的下限带来的对数用振子强度加权，再用求和规则接到 $Q_0$。利用 $\sum_\nu f_\nu=1$ 和 $\ln I=\sum_\nu f_\nu\ln\omega_\nu$，这一段给出 $(4\pi/v^2)\ln(vQ_0/I)$。当 $Q\gg1$ 时，反冲能量约为 $Q^2/2$，所以从 $Q_0$ 积到 $\sqrt{2\varepsilon_1}$ 又给出 $(4\pi/v^2)\ln(\sqrt{2\varepsilon_1}/Q_0)$。两项相加即得上式，精度取快电子极限下所保留的阶。
+
+### 大能量转移、交换效应与总滞阻
+
+在这一段可忽略原子束缚能和束缚电子的初始动量。两个出射电子的动能可写成 $E-\varepsilon$ 和 $\varepsilon$。根据初级电子的定义，$E-\varepsilon\geq\varepsilon$，故
+
+$$
+\varepsilon_{\max}=\frac E2=\frac{v^2}{4}.
+$$
+
+英文材料把这里的 $E/2$ 和积分上限识别错了。上限由两个电子平分动能的条件唯一确定。
+
+当两电子的能量相近时，直接散射和交换散射必须同时计入。对未极化电子，式（148.17）给出这一段的能量加权积分
+
+$$
+\begin{aligned}
+\kappa(\varepsilon_{\max})-\kappa(\varepsilon_1)
+&=\frac{\pi}{E}\int_{\varepsilon_1}^{E/2}
+\left[\frac1{\varepsilon}
++\frac{\varepsilon}{(E-\varepsilon)^2}
+-\frac1{E-\varepsilon}\right]\mathrm d\varepsilon\\
+&=\frac{\pi}{E}
+\left[\ln\frac{\varepsilon}{E}
++2\ln\frac{E-\varepsilon}{E}
++\frac{E}{E-\varepsilon}\right]_{\varepsilon_1}^{E/2}\\
+&=\frac{\pi}{E}
+\left[\ln\frac{E}{8\varepsilon_1}+1
++O\left(\frac{\varepsilon_1}{E}\right)\right].
+\end{aligned}
+$$
+
+代入 $E=v^2/2$ 并加上小能量转移的贡献，$\ln\varepsilon_1$ 恰好抵消。总有效滞阻在原子单位下为
+
+$$
+\boxed{
+\kappa=\frac{4\pi}{v^2}
+\ln\left(\frac{v^2}{2I}\sqrt{\frac{\mathrm e}{2}}\right)
+\simeq \frac{4\pi}{v^2}\ln\frac{v^2}{0.94}
+}.
+$$
+
+根号内的 $\mathrm e$ 是自然对数的底，来自积分中的常数 $+1$。等效分母 $2I\sqrt{2/\mathrm e}=0.943\ldots$ 与给定的 $I=0.55$ 一致。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. When the primary and secondary electrons have comparable energies after the collision, the exchange effect must be taken into account. Hence, for retardation with an energy transfer between some value $\epsilon_{1}$ ( $1 \ll \epsilon_{1} \ll v^{2}$ ) and the maximum value $\epsilon_{\max} = \frac{1}{4}E = \frac{1}{4}v^{2}$ (by our definition of the primary electron), we must use the effective cross-section (148.17):
+
+$$
+\begin{array}{r l} \kappa (\epsilon_ {\max}) - \kappa (\epsilon_ {1}) & = \frac {\pi}{E} \int_ {\epsilon_ {1}} ^ {1 / E} \epsilon \left[ \frac {1}{\epsilon^ {2}} + \frac {1}{(E - \epsilon) ^ {2}} - \frac {1}{\epsilon (E - \epsilon)} \right] d \epsilon \\ & = \frac {\pi}{E} [ \log (E / 8 \epsilon_ {1}) + 1 ]. \end{array}
+$$
+
+Adding this to (149.14), we obtain†
+
+$$
+\kappa = \frac {4 \pi}{v ^ {2}} \log \left[ \frac {v ^ {2}}{2 I} \sqrt {(\frac {1}{2} e)} \right] = \frac {4 \pi}{v ^ {2}} \log \frac {v ^ {2}}{0 . 9 4}
+$$
+
+in atomic units.
+
+Original footnotes
+
+† For collisions between a positron and a hydrogen atom there is no exchange effect, and the total retardation is obtained by simply substituting $\epsilon_{\max} = E = \frac{1}{2} v^2$ in place of $\epsilon_1$ in (149.14):
+
+[Source: Quantum Mechanics, §149, Problem 1, English PDF p. 651.]
+
+---

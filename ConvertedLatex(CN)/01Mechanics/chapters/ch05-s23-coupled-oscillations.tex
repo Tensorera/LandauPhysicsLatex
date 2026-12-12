@@ -1,0 +1,122 @@
+\setcounter{section}{22}\section{多自由度系统振动}\label{sec:23}
+
+% Source PDF p. 81
+多自由度(s)系统的自由振动理论类似于\hyperref[sec:21]{\S~21}的一维振动.
+
+设系统的势能 U 是广义坐标 \(q_{i}(i=1,2,\cdots,s)\) 的函数，在 \(q_{i}=q_{i0}\) 处取极小值. 引入偏离平衡位置的小位移
+\begin{equation*}\archiveformula{x_{i} = q_{i} - q_{i 0},}\tag{23.1}\label{eq:23.1}\end{equation*}
+
+把 \(U\) 展开为 \(x_{i}\) 的级数，并保留到二阶项，可得二次正定形式的势能：
+\begin{equation*}\archiveformula{U = \frac{1}{2} \sum_{i , k} k_{i k} x_{i} x_{k},}\tag{23.2}\label{eq:23.2}\end{equation*}
+这里我们又取势能的极小值为零. 因为\eqref{eq:23.2}中 \(k_{ik}, k_{ki}\) 都是相同量 \(x_{i}x_{k}\) 的系数, 那么它们总是可以被认为相等的:
+\begin{equation*}\archiveformula{k_{i k} = k_{k i}.}\end{equation*}
+
+动能的一般形式为(参见\eqref{eq:5.5})
+\begin{equation*}\archiveformula{\frac{1}{2} \sum_{i , k} a_{i k} (q) \dot{q}_{i} \dot{q}_{k},}\end{equation*}
+
+在系数 \(a_{ik}\) 中令 \(q_{i} = q_{i0}\) ，并用 \(m_{ik}\) 表示 \(a_{ik}(q_0)\) ，可得二次正定形式的动能：
+\begin{equation*}\archiveformula{\frac{1}{2} \sum_{i , k} m_{i k} \dot{x}_{i} \dot{x}_{k}.}\tag{23.3}\label{eq:23.3}\end{equation*}
+
+也总可以认为系数 \(m_{ik}\) 对下标是对称的：
+\begin{equation*}\archiveformula{m_{i k} = m_{k i}.}\end{equation*}
+
+于是，自由微振动系统的拉格朗日函数为
+\begin{equation*}\archiveformula{L = \frac{1}{2} \sum_{i , k} \left(m_{i k} \dot{x}_{i} \dot{x}_{k} - k_{i k} x_{i} x_{k}\right).}\tag{23.4}\label{eq:23.4}\end{equation*}
+
+现在我们导出运动方程.为了确定方程中包含的导数,我们写出拉格朗日函数的全微分:
+% Source PDF p. 82
+\begin{equation*}\archiveformula{\mathrm{d} L = \frac{1}{2} \sum_{i , k} \left(m_{i k} \dot{x}_{i} \mathrm{d} \dot{x}_{k} + m_{i k} \dot{x}_{k} \mathrm{d} \dot{x}_{i} - k_{i k} x_{i} \mathrm{d} x_{k} - k_{i k} x_{k} \mathrm{d} x_{i}\right).}\end{equation*}
+
+既然上面和之值不依赖于求和指标的名称,我们可以将括号中第一和第三项的i和k相互交换,考虑到系数 \(m_{ik}\) 和 \(k_{ik}\) 的对称性,得
+\begin{equation*}\archiveformula{\mathrm{d} L = \sum_{i, k} \left(m_{i k} \dot{x}_{k} \mathrm{d} \dot{x}_{i} - k_{i k} x_{k} \mathrm{d} x_{i}\right).}\end{equation*}
+由此可见，
+
+所以拉格朗日方程为.
+
+\begin{equation*}\archiveformula{\sum_{k} m_{i k} \ddot{x}_{k} + \sum_{k} k_{i k} x_{k} = 0.}\tag{23.5}\label{eq:23.5}\end{equation*}
+
+这是 \(s(i=1,2,\cdots,s)\) 个线性齐次常系数微分方程组.
+
+通常,我们寻找下面形式的 s 个未知函数 \(x_{k}(t)\):
+\begin{equation*}\archiveformula{x_{k} = A_{k} \mathrm{e}^{\mathrm{i} \omega t},}\tag{23.6}\label{eq:23.6}\end{equation*}
+其中 \(A_{k}\) 是一些待定常数. 将\eqref{eq:23.6}代入方程组\eqref{eq:23.5}，约去 \(\mathrm{e}^{\mathrm{i}\omega t}\) ，可得常数 \(A_{k}\) 满足的齐次线性代数方程组
+\begin{equation*}\archiveformula{\sum_{k} \left(- \omega^{2} m_{i k} + k_{i k}\right) A_{k} = 0.}\tag{23.7}\label{eq:23.7}\end{equation*}
+
+如果该方程组有非零解,则其系数行列式必须等于零:
+\begin{equation*}\archiveformula{\mid k_{i k} - \omega^{2} m_{i k} \mid = 0.}\tag{23.8}\label{eq:23.8}\end{equation*}
+
+方程\eqref{eq:23.8}称为特征方程, 是 \(\omega^{2}\) 的 s 阶方程. 在一般情况下, 该方程有 s 个不同的正实根 \(\omega_{\alpha}^{2},\allowbreak \alpha = 1,\allowbreak 2,\allowbreak \cdots,\allowbreak s\) (在特殊情况下, 这些根中有重根). 这样求出的 \(\omega_{\alpha}\) 称为系统的特征频率或本征频率.
+
+从物理的观点来看,显然方程\eqref{eq:23.8}的根为正实数.事实上, \(\omega\) 有虚部就意味着,坐标 \(x_{k}\) 对时间的依赖关系\eqref{eq:23.6}(以及速度 \(\dot{x}_{k}\) )中包含指数减小或指数增长的因子.但这样的因子是不允许的,否则会导致系统总能量 \(E=U+T\) 随时间变化,违背能量守恒定律.
+
+也可以用数学方法证明上述结论. 将\eqref{eq:23.7}乘以 \(A_{i}^{*}\) 并对下标 \(i\) 求和, 得
+\begin{equation*}\archiveformula{\sum_{i , k} \left(- \omega^{2} m_{i k} + k_{i k}\right) A_{i}^{*} A_{k} = 0,}\end{equation*}
+由此得
+\begin{equation*}\archiveformula{\omega^{2} = \frac{\sum k_{i k} A_{i}^{*} A_{k}}{\sum m_{i k} A_{i}^{*} A_{k}}.}\end{equation*}
+
+由于系数 \(m_{ik}\) 和 \(k_{ik}\) 都是对称的实数，上式分子和分母中的二次型都是实数.事实上，
+\begin{equation*}\archiveformula{\left(\sum_{i, k} k_{i k} A_{i}^{*} A_{k}\right)^{*} = \sum_{i, k} k_{i k} A_{i} A_{k}^{*} = \sum_{i, k} k_{k i} A_{i} A_{k}^{*} = \sum_{i, k} k_{i k} A_{k} A_{i}^{*}.}\end{equation*}
+
+% Source PDF p. 83
+它们也是正的\footnote{系数为 \(k_{ik}\) 的二次型是正定的，从\eqref{eq:23.2}中对实变量的定义看，这是显然的。但如果将复数 \(A_{k}\) 明显地写成 \(a_{k} + \mathrm{i}b_{k}\) ，则可得（注意到 \(k_{ik}\) 的对称性）：} ，因而 \(\omega^{2}\) 也是正的。求得频率 \(\omega_{\alpha}\) 并将它们之中的每一个代入方程组\eqref{eq:23.7}，就可以求出相应的系数 \(A_{k}\) 。如果特征方程所有的根 \(\omega_{\alpha}\) 各不相同，则系数 \(A_{k}\) 正比于行列式\eqref{eq:23.8}的代数余子式，其中 \(\omega\) 用 \(\omega_{\alpha}\) 代替。用 \(\Delta_{ka}\) 表示这些余子式。微分方程\eqref{eq:23.5}的特解因此有下面形式：
+\begin{equation*}\archiveformula{x_{k} = \Delta_{k \alpha} C_{\alpha} \mathrm{e}^{\mathrm{i} \omega_{\alpha} t},}\end{equation*}
+其中 \(C_{\alpha}\) 是任意常数(复数).
+
+所有这 s 个特解求和, 可给出通解. 取其实部, 写成
+\begin{equation*}\archiveformula{x_{k} = \operatorname{Re} \left\{\sum_{\alpha = 1}^{s} \Delta_{k \alpha} C_{\alpha} \mathrm{e}^{\mathrm{i} \omega_{\alpha} t} \right\} \equiv \sum_{\alpha} \Delta_{k \alpha} \Theta_{\alpha},}\tag{23.9}\label{eq:23.9}\end{equation*}
+这里我们引入了记号
+\begin{equation*}\archiveformula{\Theta_{\alpha} = \operatorname{Re} \left\{C_{\alpha} \mathrm{e}^{\mathrm{i} \omega_{\alpha} t} \right\}.}\tag{23.10}\label{eq:23.10}\end{equation*}
+
+于是,系统每个坐标随时间的变化都是 s 个简单周期振动 \(\Theta_{1}, \Theta_{2}, \cdots, \Theta_{s}\) 的叠加,这些简单振动的振幅和相位都是任意的,但频率完全确定.
+
+这自然会产生一个问题,可否选择广义坐标使得每个坐标都仅进行简单振动?通解\eqref{eq:23.9}的形式给出了解决这个问题的途径.
+
+事实上，将\eqref{eq:23.9}的 s 个关系式看作是 s 个未知量 \(\Theta_{1}, \Theta_{2}, \cdots, \Theta_{s}\) 的方程组，求解后可以用 \(x_{1}, x_{2}, \cdots, x_{s}\) 表示 \(\Theta_{1}, \Theta_{2}, \cdots, \Theta_{s}\). 因此 \(\Theta_{1}, \Theta_{2}, \cdots, \Theta_{s}\) 可以看作新的广义坐标，这些坐标称为简正坐标（或者主坐标），它们进行简单的周期振动，称为系统的简正振动.
+
+从简正坐标的定义可以看出,它们满足方程
+\begin{equation*}\archiveformula{\ddot{\Theta}_{\alpha} + \omega_{\alpha}^{2} \Theta_{\alpha} = 0.}\tag{23.11}\label{eq:23.11}\end{equation*}
+
+这就是说,采用简正坐标,动力学方程组变为 s 个相互独立的方程.每个简正坐标的加速度仅依赖于该坐标,只需已知坐标和相应速度的初值,就可以完全确定坐标对时间的依赖关系.换句话说,系统的简正振动是完全独立的.
+
+由上述可知,用简正坐标表示的拉格朗日函数可以分解为一些表示式之和,每一个表示式都对应于某一频率 \(\omega_{\alpha}\) 的一维振动,即有如下形式
+\begin{equation*}\archiveformula{L = \sum_{\alpha} \frac{m_{\alpha}}{2} (\dot{\Theta}_{\alpha}^{2} - \omega_{\alpha}^{2} \Theta_{\alpha}^{2}),}\tag{23.12}\label{eq:23.12}\end{equation*}
+其中 \(m_{\alpha}\) 是正常数. 从数学观点看, 这意味着变换\eqref{eq:23.9}将两个二次型(动能\eqref{eq:23.3}和势能\eqref{eq:23.2})同时变为对角的形式.
+
+\archivenote{\(\sum_{i,k}k_{ik}A_{i}^{*}A_{k} = \sum_{i,k}k_{ik}(a_{i} - \mathrm{i}b_{i})(a_{k} + \mathrm{i}b_{k}) = \sum_{i,k}k_{ik}a_{i}a_{k} + \sum_{i,k}k_{ik}b_{i}b_{k},\)}
+
+\archivenote{即两个正定二次型的和.}
+
+% Source PDF p. 84
+通常可以选择简正坐标,使得在拉格朗日函数中速度平方的系数等于1/2.为此,用下式定义新的简正坐标 \(Q_{\alpha}\):
+\begin{equation*}\archiveformula{Q_{\alpha} = \sqrt{m_{\alpha}} \Theta_{\alpha}.}\tag{23.13}\label{eq:23.13}\end{equation*}
+
+那么
+\begin{equation*}\archiveformula{L = \frac{1}{2} \sum_{\alpha} \left(\dot{Q}_{\alpha}^{2} - \omega_{\alpha}^{2} Q_{\alpha}^{2}\right).}\end{equation*}
+
+当特征方程有重根时，上面的讨论几乎不需要改变。运动方程的积分的一般形式\eqref{eq:23.9}和\eqref{eq:23.10}也是一样的（也同为 \(s\) 项），差别仅仅在于相应于重根的系数 \(\Delta_{ka}\) 已不再是行列式的代数余子式，这种情况下这些余子式等于零。\footnote{由与证明频率是实数相同的观点可以看出,在通解中不可能出现包含时间的指数和幂次的项,否则将违背能量守恒定律.}
+
+一个多重(或称简并)频率相应的简正坐标的个数等于这个频率的重数,但是这些简正坐标的选择不是唯一的.对于相同 \(\omega_{\alpha}\) 的简正坐标,它们以和形式 \(\sum\dot{Q}_{\alpha}^{2}\) 和 \(\sum Q_{\alpha}^{2}\) 包含在动能和势能中,这些和按相同的方式变换,因此可以对这些简正坐标进行任何方式的线性变换,只要不改变这些平方和.
+
+对于在常外场中一个质点的三维振动,求简正坐标非常容易.取笛卡儿坐标系的原点位于势能 \(U(x,y,z)\) 的极小值处,可得变量 x,y,z 的二次形式的势能,而动能
+\begin{equation*}\archiveformula{T = \frac{m}{2} (\dot{x}^{2} + \dot{y}^{2} + \dot{z}^{2})}\end{equation*}
+
+(m 为质点的质量)不依赖于坐标轴的取向. 因此, 仅需适当旋转坐标系即可将势能化为对角的形式. 于是
+\begin{equation*}\archiveformula{L = \frac{m}{2} (\dot{x}^{2} + \dot{y}^{2} + \dot{z}^{2}) - \frac{1}{2} (k_{1} x^{2} + k_{1} y^{2} + k_{1} z^{2}),}\tag{23.14}\label{eq:23.14}\end{equation*}
+
+且沿着 \(x, y, z\) 方向的振动是简正振动，其频率分别为
+\begin{equation*}\archiveformula{\omega_{1} = \sqrt{k_{1} / m}, \quad \omega_{2} = \sqrt{k_{2} / m}, \quad \omega_{3} = \sqrt{k_{3} / m}.}\end{equation*}
+
+在有心对称力场 \((k_{1} = k_{2} = k_{3}\equiv k,U = kr^{2} / 2)\) 的特殊情况下，这三个频率相等（见习题3）.
+
+利用简正坐标可以将多自由度强迫振动问题转化为一系列单自由度强迫振动的问题.考虑到作用在系统上的可变外力,拉格朗日函数为
+\begin{equation*}\archiveformula{L = L_{0} + \sum_{k} F_{k} (t) x_{k},}\tag{23.15}\label{eq:23.15}\end{equation*}
+其中 \(L_{0}\) 是自由振动的拉格朗日函数. 用简正坐标代替 \(x_{k}\) 可得
+% Source PDF p. 85
+\begin{equation*}\archiveformula{L = \frac{1}{2} \sum_{\alpha} \left(\dot{Q}_{\alpha}^{2} - \omega_{\alpha}^{2} Q_{\alpha}^{2}\right) + \sum_{\alpha} f_{\alpha} (t) Q_{\alpha},}\tag{23.16}\label{eq:23.16}\end{equation*}
+其中引入了记号：
+\begin{equation*}\archiveformula{f_{\alpha} (t) = \sum_{k} F_{k} (t) \frac{\Delta_{k \alpha}}{\sqrt{m_{\alpha}}}.}\end{equation*}
+
+相应的运动方程
+\begin{equation*}\archiveformula{\ddot{Q}_{\alpha} + \omega_{\alpha}^{2} Q_{\alpha} = f_{\alpha} (t)}\tag{23.17}\label{eq:23.17}\end{equation*}
+
+只包含一个未知函数 \(Q_{\alpha}(t)\).

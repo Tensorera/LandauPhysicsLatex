@@ -1,0 +1,28 @@
+\archiveproblems{习题}
+
+% Source PDF p. 373
+具有清晰波阵面的平面电磁波从法线方向入射到充满透明介质 \((\mu = 1)\) 的半空间 \((x > 0)\) 的边界面上. 试确定进入介质内部的波的波阵面结构 (A. 索莫菲, L. 布里渊, 1914).
+
+% Source PDF p. 374
+\noindent \textbf{解:} 假设波在 t=0 时刻入射到介质边界面, 因此在 x=0 处入射波的场 (E 或 H) 为:
+\begin{equation*}\archiveformula{\text{\text{当}} t <   0 \text{\text{时}:} E = 0; \quad \text{\text{当}} t > 0 \text{\text{时}:} E \propto \mathrm{e}^{- \mathrm{i} \omega_{0} t}.}\end{equation*}
+
+通过将这个场展开为时间的傅里叶积分, 我们把问题归结为不同频率的无限扩展波入射到同一边界面上. 频率为 \(\omega\) 的傅里叶分量的振幅正比于
+\begin{equation*}\archiveformula{\int_{0}^{\infty} \mathrm{e}^{\mathrm{i} (\omega - \omega_{0}) \tau} \mathrm{d} \tau .}\end{equation*}
+
+在频率为 \(\omega\) 的波入射时透射穿入介质的波的形式为
+\begin{equation*}\archiveformula{a (\omega) \exp \left(- \mathrm{i} \omega t + \mathrm{i} \frac{\omega}{c} n x\right),}\end{equation*}
+其中振幅 \(a(\omega)\) 为频率的缓变函数. 所以在当前情况下介质中波的场
+\begin{equation*}\archiveformula{E \propto \int_{- \infty}^{+ \infty} \mathrm{d} \omega a (\omega) \exp \left(- \mathrm{i} \omega t + \mathrm{i} \frac{\omega}{c} n x\right) \int_{0}^{\infty} \mathrm{e}^{\mathrm{i} (\omega - \omega_{0}) \tau} \mathrm{d} \tau .}\end{equation*}
+
+在波阵面附近区域内, 接近 \(\omega_0\) 的 \(\omega\) 值对积分起重要作用. 引入新的变量 \(\xi = \omega - \omega_0\), 把 \(a(\omega)\) 换作 \(a(\omega_0)\), 而将指数展开为 \(\xi\) 的幂级数. 略去所有不重要的常数和相位因子后, 我们得到
+\begin{equation*}\archiveformula{E \propto \int_{0}^{\infty} \int_{- \infty}^{+ \infty} \exp \left\{\mathrm{i} \xi \left(\tau - t + \frac{x}{u}\right) - \frac{\mathrm{i} \xi^{2}}{2} x \frac{u^{\prime}}{u^{2}} \right\} \mathrm{d} \xi \mathrm{d} \tau .}\end{equation*}
+其中 \(u = u(\omega_0)\) 为波的传播速度\eqref{eq:83.10}，而 \(u^{\prime} = \frac{\mathrm{d}u}{\mathrm{d}\omega}\Bigg|_{\omega = \omega_0}\).对 \(\xi\) 进行积分，很容易导致 \(E\) 的以下形式：
+\begin{equation*}\archiveformula{E \propto \int_{w}^{\infty} \mathrm{e}^{\pm \mathrm{i} \eta^{2}} \mathrm{d} \eta , \quad w = \frac{x - u t}{\sqrt{2 x | u^{\prime} |}}}\end{equation*}
+
+(指数中的符号依赖于 \(u'\) 的符号). 在靠近其波阵面处波的强度分布规律为
+\begin{equation*}\archiveformula{I \propto \left| \int_{w}^{\infty} \mathrm{e}^{\mathrm{i} \eta^{2}} \mathrm{d} \eta \right|^{2}.}\end{equation*}
+
+这个公式的形式与在菲涅耳衍射时决定靠近影子边缘强度分布的公式(参见本教程第二卷§60)相同. 当 \(w > 0\) 时, 强度随 \(w\) 的增加单调减小, 而当 \(w < 0\) 时以不断减小的振幅围绕常数值作振荡, 当 \(w \to -\infty\) 时趋于此一常数.
+
+在所研究的波阵面之前很大的距离处, 有以速度 c 传播的所谓 “前兆波”. 它们对应于具有很高频率的傅里叶分量, 对于这些分量 \(\varepsilon \rightarrow 1\).

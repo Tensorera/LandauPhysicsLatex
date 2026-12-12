@@ -1,0 +1,85 @@
+## 题面
+
+> [中文第 3 卷 · §126 · 第 6 题 · 原书 PDF 第 487 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch17-ex-s126-problems.tex) / [英文第 3 卷 · §126 · 第 6 题 · 原书 PDF 第 535 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch17-ex-s126-problems.tex)
+
+粒子束沿 $z$ 轴入射。用玻恩近似求二维势场 $U=U(x,z)$ 中的散射振幅。
+
+## 解答
+
+### 解题思路
+
+势与 $y$ 无关，入射波也没有沿 $y$ 的波数分量，因此只需求解 $xz$ 平面内的散射。用二维出射格林函数求一阶散射波，再取它的远场极限，读出柱面波的振幅。
+
+### 求一阶散射波及其远场振幅
+
+记 $\boldsymbol{\rho}=(x,z)$，入射波为 $e^{ikz}$。粒子质量为 $m$，入射能量为 $E=\hbar^2k^2/(2m)$。一阶散射波满足
+
+$$
+(\nabla_{\boldsymbol{\rho}}^2+k^2)\psi^{(1)}(\boldsymbol{\rho})
+=\frac{2m}{\hbar^2}U(\boldsymbol{\rho})e^{ikz}.
+$$
+
+取满足 $(\nabla_{\boldsymbol{\rho}}^2+k^2)G^+=\delta^{(2)}(\boldsymbol{\rho})$ 的出射格林函数
+
+$$
+G^+(\boldsymbol{\rho})=-\frac{i}{4}H_0^{(1)}(k|\boldsymbol{\rho}|).
+$$
+
+这个系数可由原点附近的奇性核对。由于 $H_0^{(1)}(k\rho)\sim(2i/\pi)\ln\rho+\text{常数}$，而 $\nabla_{\boldsymbol{\rho}}^2\ln\rho=2\pi\delta^{(2)}(\boldsymbol{\rho})$，格林函数的源项具有所规定的正号。于是观测点 $\boldsymbol{\rho}_0$ 处的一阶波为
+
+$$
+\psi^{(1)}(\boldsymbol{\rho}_0)
+=-\frac{im}{2\hbar^2}\int
+H_0^{(1)}(k|\boldsymbol{\rho}_0-\boldsymbol{\rho}|)
+\,U(\boldsymbol{\rho})e^{ikz}\,\mathrm d^2\rho .
+$$
+
+设 $R_0=|\boldsymbol{\rho}_0|$，$\hat{\mathbf n}=\boldsymbol{\rho}_0/R_0$ 为出射方向。对局域势取远场极限，在汉克耳函数的振幅中取距离为 $R_0$，在相位中则保留
+
+$$
+|\boldsymbol{\rho}_0-\boldsymbol{\rho}|
+=R_0-\hat{\mathbf n}\cdot\boldsymbol{\rho}+O(R_0^{-1}).
+$$
+
+使用 $H_0^{(1)}(u)\sim\sqrt{2/(\pi u)}\,e^{i(u-\pi/4)}$，并定义波矢转移 $\boldsymbol q=k\hat{\mathbf n}-k\hat{\mathbf z}$，得到
+
+$$
+\psi^{(1)}(\boldsymbol{\rho}_0)\sim
+f(\theta)\frac{e^{ikR_0}}{\sqrt{R_0}},
+\qquad
+\boxed{\displaystyle
+f(\theta)=-\frac{m e^{i\pi/4}}{\hbar^2\sqrt{2\pi k}}
+\int U(\boldsymbol{\rho})e^{-i\boldsymbol q\cdot\boldsymbol{\rho}}
+\,\mathrm d^2\rho .
+}
+$$
+
+这里 $\theta$ 是 $xz$ 平面内相对入射方向的散射角，$\mathrm d^2\rho=\mathrm dx\,\mathrm dz$。散射波的径向流密度在远处为 $v|f(\theta)|^2/R_0$，乘圆弧元 $R_0\,\mathrm d\theta$ 并除以入射流密度 $v=\hbar k/m$，得到 $\mathrm d\sigma=|f(\theta)|^2\,\mathrm d\theta$。因此 $f$ 的量纲为长度的平方根，二维截面的量纲为长度。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. Using the second footnote to §45 and the known asymptotic expression of the Hankel function
+
+$$
+H _ {0} ^ {(1)} (u) \approx \sqrt {\frac {2}{\pi u}} e ^ {i (\mathbf {u} - \pi / 4)} \text { as } u \rightarrow \infty ,
+$$
+
+we find for the correction to the wave function at large distances $R_{0}$ from the field axis (the y-axis) the expression
+
+$$
+\psi^ {\prime \prime} \approx \frac {f (\phi)}{\sqrt {R _ {0}}} e ^ {i k R _ {0}},
+$$
+
+where the scattering amplitude is
+
+$$
+f (\phi) = - \frac {m}{\hbar^ {2} \sqrt {(2 \pi k ^ {\prime})}} e ^ {i \pi / 4} \int U (\rho) e ^ {- i q \cdot \rho} d ^ {2} \rho ,
+$$
+
+with $\rho = (x,z)$ the two-dimensional radius vector, $d^2\rho = dxdz$ , and $\phi$ the scattering angle in the $xz$ -plane. In the two-dimensional case, the scattering amplitude has the dimensions of square root of length, and the scattering cross-section $d\sigma = |f|^2 d\phi$ those of length.
+
+[Source: Quantum Mechanics, §126, Problem 6, English PDF p. 535.]
+
+---

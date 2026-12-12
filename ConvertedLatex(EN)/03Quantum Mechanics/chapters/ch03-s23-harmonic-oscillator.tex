@@ -1,0 +1,96 @@
+\setcounter{section}{22}\section{The linear oscillator}\label{sec:23}
+
+% Source PDF p. 81
+Let us consider a particle executing small oscillations in one dimension (what is called a linear oscillator). The potential energy of such a particle is \(\frac{1}{2}m\omega^{2}x^{2}\), where \(\omega\) is, in classical mechanics, the characteristic (angular) frequency of the oscillations. Accordingly, the Hamiltonian of the oscillator is
+\begin{equation*}\archiveformula{\hat{H} = \frac{1}{2} \hat{p}^{2} / m + \frac{1}{2} m \omega^{2} x^{2}.}\tag{23.1}\label{eq:23.1}\end{equation*}
+
+Since the potential energy becomes infinite for \(x = \pm \infty\), the particle can have only a finite motion, and the energy eigenvalue spectrum is entirely discrete.
+
+Let us determine the energy levels of the oscillator, using the matrix method\footnote{This was done by Heisenberg in 1925, before Schrödinger's discovery of the wave equation.}. We shall start from the equations of motion in the form \eqref{eq:19.3}; in this case they give
+\begin{equation*}\archiveformula{\hat{x} + \omega^{2} x = 0.}\tag{23.2}\label{eq:23.2}\end{equation*}
+
+In matrix form, this equation reads
+\begin{equation*}\archiveformula{(\ddot{x})_{m n} + \omega^{2} x_{m n} = 0.}\end{equation*}
+
+For the matrix elements of the acceleration we have, according to \eqref{eq:11.8}, \((\ddot{x})_{mn} = i\omega_{mn}(\dot{x})_{mn} = -\omega_{mn}^2 x_{mn}\). Hence we obtain
+\begin{equation*}\archiveformula{(\omega_{m n}^{2} - \omega^{2}) x_{m n} = 0.}\end{equation*}
+
+Hence it is evident that all the matrix elements \(x_{mn}\) vanish except those for which \(\omega_{mn} = \omega\) or \(\omega_{mn} = -\omega\). We number all the stationary states so that the frequencies \(\pm \omega\) correspond to transitions \(n \to n \mp 1\), i.e. \(\omega_{n,n \mp 1} = \pm \omega\). Then the only non-zero matrix elements are \(x_{n,n \pm 1}\).
+
+We shall suppose that the wave functions \(\psi_{n}\) are taken real. Since x is a real quantity, all the matrix elements \(x_{mn}\) are real. The Hermitian condition \eqref{eq:11.10} now shows that the matrix \(x_{mn}\) is symmetrical:
+\begin{equation*}\archiveformula{x_{m n} = x_{n m}.}\end{equation*}
+
+To calculate the matrix elements of the coordinate which are different
+% Source PDF p. 82
+from zero, we use the commutation rule
+\begin{equation*}\archiveformula{\hat{x} \hat{x} - \hat{x} \hat{x} = - i \hbar / m,}\end{equation*}
+written in the matrix form
+\begin{equation*}\archiveformula{(\dot{x} x)_{m n} - (x \dot{x})_{m n} = - (i \hbar / m) \delta_{m n}.}\end{equation*}
+
+By the matrix multiplication rule \eqref{eq:11.12} we hence have for \(m = n\)
+\begin{equation*}\archiveformula{i \sum_{l} \left(\omega_{n l} x_{n l} x_{l n} - x_{n l} \omega_{l n} x_{l n}\right) = 2 i \sum_{l} \omega_{n l} x_{n l}^{2} = - i \hbar / m.}\end{equation*}
+
+In this sum, only the terms with \(l = n \pm 1\) are different from zero, so that we have
+\begin{equation*}\archiveformula{(x_{n + 1, n})^{2} - (x_{n, n - 1})^{2} = \hbar / 2 m \omega .}\tag{23.3}\label{eq:23.3}\end{equation*}
+
+From this equation we deduce that the quantities \((x_{n+1,n})^{2}\) form an arithmetic progression, which is unbounded above, but is certainly bounded below, since it can contain only positive terms. Since we have as yet fixed only the relative positions of the numbers n of the states, but not their absolute values, we can arbitrarily choose the value of n corresponding to the first (normal) state of the oscillator, and put this value equal to zero. Accordingly \(x_{0,-1}\) must be regarded as being zero identically, and the application of equations \eqref{eq:23.3} with n = 0, 1,... successively leads to the result
+\begin{equation*}\archiveformula{(x_{n, n - 1})^{2} = n \hbar / 2 m \omega .}\end{equation*}
+
+Thus we finally obtain the following expression for the matrix elements of the coordinate which are different from zero:\footnote{We choose the indeterminate phases \(\alpha_{n}\) (see the second footnote to \hyperref[sec:11]{\S~11}) so as to obtain the plus sign in front of the radical in all the matrix elements \eqref{eq:23.4}. Such a choice is always possible for a matrix in which only those elements are different from zero which correspond to transitions between states with adjacent numbers}
+\begin{equation*}\archiveformula{x_{n, n - 1} = x_{n - 1, n} = \sqrt{(n \hbar / 2 m \omega)}.}\tag{23.4}\label{eq:23.4}\end{equation*}
+
+The matrix of the operator \(\hat{H}\) is diagonal, and the matrix elements \(H_{nn}\) are the required eigenvalues \(E_{n}\) of the energy of the oscillator. To calculate them, we write
+\begin{equation*}\archiveformula{\begin{array}{r l} H_{n n} = E_{n} & = \frac{1}{2} m [ (\dot{x}^{2})_{n n} + \omega^{2} (x^{2})_{n n} ] \\ & = \frac{1}{2} m [ \sum_{l} i \omega_{n l} x_{n l} i \omega_{l n} x_{l n} + \omega^{2} \sum_{l} x_{n l} x_{l n} ] \\ & = \frac{1}{2} m \sum_{l} (\omega^{2} + \omega_{n l} x^{2}) x_{l n}^{2}. \end{array}}\end{equation*}
+
+In the sum over \(l\), only the terms with \(l = n \pm 1\) are different from zero; substituting \eqref{eq:23.4}, we obtain
+\begin{equation*}\archiveformula{E_{n} = (n + \frac{1}{2}) \hbar \omega , \quad n = 0, 1, 2, \dots .}\tag{23.5}\label{eq:23.5}\end{equation*}
+
+Thus the energy levels of the oscillator lie at equal intervals of \(\hbar\omega\) from one another. The energy of the normal state ( \(n=0\) ) is \(\frac{1}{2}\hbar\omega\); we call attention to the fact that it is not zero.
+
+% Source PDF p. 83
+The result \eqref{eq:23.5} can also be obtained by solving Schrödinger's equation. For an oscillator, this has the form
+\begin{equation*}\archiveformula{\frac{\mathrm{d}^{2} \psi}{\mathrm{d} x^{2}} + \frac{2 m}{\hbar^{2}} (E - \frac{1}{2} m \omega^{2} x^{2}) \psi = 0.}\tag{23.6}\label{eq:23.6}\end{equation*}
+
+Here it is convenient to introduce, instead of the coordinate x, the dimensionless variable \(\xi\) by the relation
+\begin{equation*}\archiveformula{\xi = \sqrt{(m \omega / \hbar) x}.}\tag{23.7}\label{eq:23.7}\end{equation*}
+
+Then we have the equation
+\begin{equation*}\archiveformula{\psi^{\prime \prime} + [ (2 E / \hbar \omega) - \xi^{2} ] \psi = 0;}\tag{23.8}\label{eq:23.8}\end{equation*}
+here the prime denotes differentiation with respect to \(\xi\).
+
+For large \(\xi\), we can neglect \(2E/\hbar\omega\) in comparison with \(\xi^{2}\); the equation \(\psi'' = \xi^{2}\psi\) has the asymptotic integrals \(\psi = e^{\pm i\theta}\) (for differentiation of this function gives \(\psi'' = \xi^{2}\psi\) on neglecting terms of order less than that of the term retained). Since the wave function \(\psi\) must remain finite as \(\xi \to \pm\infty\), the index must be taken with the minus sign. It is therefore natural to make in equation \eqref{eq:23.8} the substitution
+\begin{equation*}\archiveformula{\psi = e^{- \xi^{2} / 2}   \chi (\xi).}\tag{23.9}\label{eq:23.9}\end{equation*}
+
+For the function \(\chi(\xi)\) we obtain the equation (with the notation \((2E/\hbar\omega)-1 = 2n\); since we already know that \(E > 0\), we have \(n > -\frac{1}{2}\) )
+\begin{equation*}\archiveformula{x^{\prime \prime} - 2 \xi x^{\prime} + 2 n x = 0,}\tag{23.10}\label{eq:23.10}\end{equation*}
+where the function \(\chi\) must be finite for all finite \(\xi\), and for \(\xi \to \pm\infty\) must not tend to infinity more rapidly than every finite power of \(\xi\) (in order that the function \(\psi\) should tend to zero).
+
+Such solutions of equation \eqref{eq:23.10} exist only for positive integral (and zero) values of \(n\) (see §a of the Mathematical Appendices); this gives the eigenvalues \eqref{eq:23.5} for the energy, which we know already. The solutions of equation \eqref{eq:23.10} corresponding to various integral values of \(n\) are \(\chi = \text{constant} \times H_n(\xi)\), where \(H_n(\xi)\) are what are called Hermite polynomials; these are polynomials of the \(n\) th degree in \(\xi\), defined by the formula
+\begin{equation*}\archiveformula{H_{n} (\xi) = (- 1)^{n} e^{\xi^{*}} \mathrm{d}^{n} (e^{- \xi^{*}}) / \mathrm{d} \xi^{n}.}\tag{23.11}\label{eq:23.11}\end{equation*}
+
+Determining the constants so that the functions \(\psi_{n}\) satisfy the normalization condition
+\begin{equation*}\archiveformula{\int_{- \infty}^{\infty} \psi_{n}^{2} (x) d x = 1,}\end{equation*}
+we obtain (see (a.7))
+\begin{equation*}\archiveformula{\psi_{n} (x) = \left(\frac{m \omega}{\pi \hbar}\right)^{1 / 4} \frac{1}{2^{n / 2} \sqrt{(n !)}} e^{- m \omega x^{1 / 2 \hbar}} H_{n} (x \sqrt{[ m \omega / \hbar ]}).}\tag{23.12}\label{eq:23.12}\end{equation*}
+
+% Source PDF p. 84
+Thus the wave function of the normal state is
+\begin{equation*}\archiveformula{\psi_{0} (x) = (m \omega / \pi \hbar)^{1 / 4} e^{- m \omega x^{2} / 2 \hbar}.}\tag{23.13}\label{eq:23.13}\end{equation*}
+
+It has no zeros for finite \(x\), which is as it should be.
+
+By calculating the integrals \(\int_{-\infty}^{\infty}\psi_n\psi_m\xi \mathrm{d}\xi\), we can determine the matrix elements of the coordinate; this calculation leads, of course, to the same values \eqref{eq:23.4}.
+
+Finally, we shall show how the wave functions \(\psi_{n}\) may be calculated by the matrix method. We notice that, in the matrices of the operators \(\hat{x} \pm i\omega \hat{x}\), the only elements different from zero are
+\begin{equation*}\archiveformula{(\dot{x} - i \omega x)_{n - 1, n} = - (\dot{x} + i \omega x)_{n, n - 1} = - i \sqrt{(2 \omega \hbar n / m)}.}\tag{23.14}\label{eq:23.14}\end{equation*}
+
+Using the general formula \eqref{eq:11.11}, and taking into account the fact that \(\psi_{-1} \equiv 0\), we conclude that
+\begin{equation*}\archiveformula{(\hat{x} - i \omega x) \psi_{0} = 0.}\end{equation*}
+
+After substituting the expression \(\hat{x} = -i(\hbar/m)\mathrm{d}/\mathrm{d}x\), we obtain the equation
+\begin{equation*}\archiveformula{\mathrm{d} \psi_{0} / \mathrm{d} x = - (m \omega / \hbar) x \psi_{0},}\end{equation*}
+whose normalized solution is \eqref{eq:23.13}. And, since
+\begin{equation*}\archiveformula{(\hat{x} + i \omega \hat{x}) \psi_{n - 1} = (\dot{x} + i \omega x)_{n, n - 1} \psi_{n} = i \sqrt{(2 \omega \hbar n / m)} \psi_{n},}\end{equation*}
+we obtain the recurrence formula
+\begin{equation*}\archiveformula{\begin{array}{r l} \psi_{n} & = \sqrt{(m / 2 \omega \hbar n)} [ - (\hbar / m) d / d x + \omega x ] \psi_{n - 1} \\ & = \frac{1}{\sqrt{(2 n)}} \left(- \frac{d}{d \xi} + \xi\right) \psi_{n - 1} = - \frac{1}{\sqrt{(2 n)}} e^{\xi / 2} \frac{d}{d \xi} (e^{- \xi / 2} \psi_{n - 1}); \end{array}}\end{equation*}
+when this is applied n times to the function \eqref{eq:23.13}, we obtain the expression \eqref{eq:23.12} for the normalized functions \(\psi_{n}\).

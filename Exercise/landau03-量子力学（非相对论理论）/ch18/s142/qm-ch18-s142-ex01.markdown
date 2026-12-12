@@ -1,0 +1,99 @@
+## 题面
+
+> [中文第 3 卷 · §142 · 第 1 题 · 原书 PDF 第 558 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch18-ex-s142-problems.tex) / [英文第 3 卷 · §142 · 第 1 题 · 原书 PDF 第 614 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch18-ex-s142-problems.tex)
+
+一束中子被重核散射。核半径 $a$ 远大于中子的波长，满足 $ka\gg1$，其中 $k=mv/\hbar$。假定所有轨道角动量量子数 $l<ka\equiv l_0$ 的入射中子都被核吸收，相应的准经典碰撞参量为 $\rho\simeq\hbar l/(mv)=l/k<a$。当 $l>l_0$ 时，中子与核没有相互作用。求小角度弹性散射的微分截面。
+
+## 解答
+
+### 解题思路
+
+完全吸收意味着低分波没有出射径向波，即 $S_l=0$。散射振幅由各分波的 $S_l-1$ 决定，因此被吸收的分波仍给出弹性衍射。小角度下可把分波和化为贝塞尔函数积分。
+
+### 小角度的弹性衍射
+
+设 $L$ 为完全吸收的最高整数分波，因而 $L=ka+O(1)$。题面未指定恰好位于边界 $l=ka$ 的分波，如何处理这一个分波只影响 $ka\gg1$ 下的次阶项。弹性振幅为
+
+$$
+f(\theta)=\frac{1}{2ik}\sum_{l=0}^{\infty}(2l+1)(S_l-1)P_l(\cos\theta)
+=\frac{i}{2k}\sum_{l=0}^{L}(2l+1)P_l(\cos\theta).
+$$
+
+这里 $P_l$ 为勒让德多项式。对于大 $l$ 和小 $\theta$，有 $P_l(\cos\theta)\simeq J_0((l+\tfrac12)\theta)$，其中 $J_\nu$ 是第一类贝塞尔函数。令 $b=(l+\tfrac12)/k$，在 $ka\gg1$ 时将和式化为积分，再用 $\mathrm d[xJ_1(x)]/\mathrm dx=xJ_0(x)$，得
+
+$$
+f(\theta)\simeq ik\int_0^a bJ_0(kb\theta)\,\mathrm db
+=\frac{ia}{\theta}J_1(ka\theta).
+$$
+
+因此，小角度弹性微分截面为
+
+$$
+\boxed{
+\frac{\mathrm d\sigma_{\mathrm e}}{\mathrm d\Omega}
+\simeq \frac{a^2}{\theta^2}J_1^2(ka\theta)
+}
+$$
+
+其中 $\mathrm d\Omega$ 为散射立体角元。这个结果具有黑圆盘的夫琅禾费衍射形式。由 $J_1(x)\sim x/2$ 可见，正前方的值为 $k^2a^4/4$。
+
+### 总弹性截面与吸收截面
+
+对完整的分波振幅使用勒让德多项式的正交性，可以直接求总弹性截面。吸收截面由各分波损失的通量 $1-|S_l|^2$ 给出。因此在这个阶跃模型中
+
+$$
+\begin{aligned}
+\sigma_{\mathrm e}
+&=\frac{\pi}{k^2}\sum_l(2l+1)|1-S_l|^2
+=\frac{\pi}{k^2}(L+1)^2,\\
+\sigma_{\mathrm{abs}}
+&=\frac{\pi}{k^2}\sum_l(2l+1)(1-|S_l|^2)
+=\frac{\pi}{k^2}(L+1)^2.
+\end{aligned}
+$$
+
+在 $ka\gg1$ 的主阶，两者均为几何截面 $\pi a^2$，故总截面为 $2\pi a^2$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. Under the conditions stated, the motion of the neutrons is mainly quasi-classical, and elastic scattering results from a slight deflection entirely analogous to Fraunhofer diffraction of light by a black sphere. The required cross-section can therefore be written immediately from the known solution of the diffraction problem:‡
+
+$$
+\mathrm{d} \sigma_ {e} = \pi a ^ {2} \frac {J _ {1} ^ {2} (k a \theta)}{\pi \theta^ {2}} \mathrm{do.}
+$$
+
+The same result can also be derived from (142.3). According to the conditions of the problem, we have $S_{l} = 0$ for $l < l_{0}$ and $S_{l} = 1$ for $l > l_{0}$ . The elastic scattering amplitude is therefore
+
+$$
+f (\theta) = - \frac {1}{2 i k} \sum_ {l = 0} ^ {l _ {s}} (2 l + 1) P _ {l} (\cos \theta).
+$$
+
+The chief part in the sum is played by the terms with large $l$ . We therefore write $2l$ in place of $2l + 1$ , use the approximate expression (49.6) for $P_l(\cos \theta)$ with $\theta$ small, and change from summation to integration:
+
+$$
+\begin{array}{c} f (\theta) = \frac {i}{k} \int_ {0} ^ {l _ {0}} l J _ {0} (\theta l) \mathrm{d} l \\ = \frac {i}{k \theta} l _ {0} J _ {1} (\theta l _ {0}) \end{array}
+$$
+
+$$
+= (i a / \theta) J _ {1} (k a \theta),
+$$
+
+as it should be.†
+
+The total elastic scattering cross-section is
+
+$$
+\begin{array}{r l} \sigma_ {e} & = \pi a ^ {2} \int_ {0} ^ {\infty} \frac {J _ {1} ^ {2} (k a \theta)}{\pi \theta^ {2}} 2 \pi \theta d \theta \\ & = \pi a ^ {2}; \end{array}
+$$
+
+the integration can be extended to infinity because of the rapid convergence. This is the result to be expected under the conditions stated (cf. (142.8)), and is the same as the absorption cross-section, simply the geometrical cross-section of the sphere. The total cross-section $\sigma_{t}=2\pi a^{2}$ .
+
+Original footnotes
+
+† A similar discussion can be given for the problem of diffraction scattering of fast charged particles by a “black” nucleus. The limiting value $l_{0}$ must here be determined from the condition that the shortest distance between the nucleus and a particle moving along a classical path in a Coulomb field is just equal to the radius of the nucleus. For $l < l_{0}$ we must again put $S_{l} = 0$ , and for $l > l_{0}$ $S_{l} = e^{i\theta_{0}}$ , where $b_{i}$ are the Coulomb phases given by (135.11). See A. I. Akhiezer and I. Ya. Pomeranchuk, Some Problems of Nuclear Theory (Nekotorye voprosy teorii ydra), Gostekhidzat, Moscow 1950, §22; Journal of Physics 9, 471, 1945.
+
+[Source: Quantum Mechanics, §142, Problem 1, English PDF pp. 614–615.]
+
+---

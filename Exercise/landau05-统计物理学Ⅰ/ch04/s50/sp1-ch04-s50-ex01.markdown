@@ -1,0 +1,73 @@
+## 题面
+
+> [中文第 5 卷 · §50 · 第 1 题 · 原书 PDF 第 145 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s50-problems.tex) / [英文第 5 卷 · §50 · 第 1 题 · 原书 PDF 第 166 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s50-problems.tex)
+
+求氧分子 $\mathrm O_2$ 的第一激发电子谱项对氧气自由能的修正。参看式（50.2）后的脚注。温度远高于振动量子对应的能量，但远低于基态电子谱项 ${}^3\Sigma$ 与第一激发电子谱项 ${}^1\Delta$ 之间的能隙 $\Delta$。取 $k_{\mathrm B}=1$。
+
+## 解答
+
+### 解题思路
+
+总的内部分子配分函数是两个电子谱项贡献的和。先求激发谱项与基态谱项的配分函数之比，把电子简并度、振动和转动的差别都计入，再对自由能中的对数作低激发几率展开。
+
+### 分别计算两个电子谱项的统计权重
+
+设 $\omega$、$\omega'$ 分别为基态和激发态中的振动角频率，$I$、$I'$ 为相应的转动惯量。对 $\Sigma$ 谱项，电子轨道角动量沿分子轴的投影为零，${}^3\Sigma$ 的电子统计权重来自三个自旋投影。对 ${}^1\Delta$，自旋为零，沿分子轴的轨道投影有 $+2$ 和 $-2$ 两种，电子统计权重为 2。
+
+在 $T\gg\hbar\omega,\hbar\omega'$ 时，两谱项的振动配分因子分别近似为 $T/(\hbar\omega)$ 和 $T/(\hbar\omega')$。例如，以各自最低振动态为零点时，振动求和为
+$$
+\frac{1}{1-\mathrm e^{-\hbar\omega/T}}
+\simeq \frac{T}{\hbar\omega}.
+$$
+在本题采用的刚性转子近似下，氧分子的转动能级间隔比振动量子小，转动和也可用高温近似。二原子转子的连续积分给出 $2IT/\hbar^2$，同核转子的对称数为 2，因而基态的转动因子为 $IT/\hbar^2$，激发态的相应因子为 $I'T/\hbar^2$。这里取电子谱项内的精细分裂在所取精度下可忽略，能隙 $\Delta$ 给出两套能级相对起点的玻尔兹曼因子。若将 $\Delta$ 定义为两电子势能最低点之间的能差，振动零点能差也可并入有效能隙，在本题的高振动温度近似下这只给出相对量级为 $\hbar|\omega'-\omega|/T$ 的修正。
+
+因此，记基态和激发态的内部配分函数贡献分别为 $z_g$ 和 $z_e$，有
+$$
+z_g\simeq 3\frac{T}{\hbar\omega}\frac{TI}{\hbar^2},
+\qquad
+z_e\simeq 2\mathrm e^{-\Delta/T}
+\frac{T}{\hbar\omega'}\frac{TI'}{\hbar^2}.
+$$
+
+### 取自由能之差
+
+设氧气含 $N$ 个分子。两谱项具有相同的平动因子，比较计入激发态前后的自由能时，平动贡献相消，故
+$$
+\delta F=-NT\ln\frac{z_g+z_e}{z_g}
+=-NT\ln\left(1+\frac{z_e}{z_g}\right).
+$$
+以 $r_0,r_0'$ 表示两个电子态的平衡核间距，$\mu$ 表示两核的约化质量。由 $I=\mu r_0^2$、$I'=\mu r_0'^2$，得到
+$$
+\delta F\simeq
+-NT\ln\left(
+1+\frac{2\omega r_0'^2}{3\omega' r_0^2}\mathrm e^{-\Delta/T}
+\right).
+$$
+在 $T\ll\Delta$ 时，保留激发态玻尔兹曼因子的一阶项，
+$$
+\boxed{
+\delta F\simeq
+-NT\frac{2\omega r_0'^2}{3\omega' r_0^2}\mathrm e^{-\Delta/T}.
+}
+$$
+修正为负，因为纳入激发谱项增加了可供分子占据的状态。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The partition function is
+
+$$
+Z = 3 \frac {T}{\hbar \omega} \frac {T I}{\hbar^ {2}} + 2 e ^ {- \Delta / T} \frac {T}{\hbar \omega^ {\prime}} \frac {T I ^ {\prime}}{\hbar^ {2}},
+$$
+
+where the two terms on the right are the partition functions for the ground and excited states, each of which is the product of electronic, vibrational and rotational factors. The required correction to the free energy is therefore.
+
+$$
+F _ {1 \Delta} = - N T \log \left(1 + \frac {2 \omega r _ {0} ^ {\prime 2}}{3 \omega^ {\prime} r _ {0} ^ {2}} e ^ {- \Delta / T}\right) \cong - N T \cdot \frac {2 \omega r _ {0} ^ {\prime 2}}{3 \omega^ {\prime} r _ {0} ^ {2}} e ^ {- \Delta / T},
+$$
+
+where $\omega, r_{0}, \omega', r_{0}'$ are the frequencies and equilibrium distances between the nuclei in the ground and excited electronic states.
+
+---

@@ -1,0 +1,75 @@
+\setcounter{section}{20}\section{电流密度和电导率}\label{sec:21}
+
+% Source PDF p. 130
+前面已讨论了静电荷所产生的电场, 现在我们来研究导体内电荷的稳定运动 (恒定电流).
+
+我们用 j 表示平均电荷通量密度, 称它为电流密度\footnote{在这一章内, 我们不讨论电流所产生的磁场, 因而也不考虑磁场对电流的反作用. 要考虑这种影响, 必须使电流密度的定义精确化, 这将在 \hyperref[sec:30]{\S~30} 内进行.}. 在恒定电流内, j 的空间分布与时间无关, 而且遵从以下方程:
+\begin{equation*}\archiveformula{\operatorname{div} \boldsymbol{j} = 0,}\tag{21.1}\label{eq:21.1}\end{equation*}
+
+这个表达式表明, 包含在导体任何一部分体积内的总平均电荷不变.
+
+恒定电流流过的导体内的电场也是恒定的, 因此满足方程
+\begin{equation*}\archiveformula{\operatorname{rot} \pmb {E} = 0,}\tag{21.2}\label{eq:21.2}\end{equation*}
+
+也即是它具有电势.
+
+除了 \eqref{eq:21.1} 和 \eqref{eq:21.2} 式以外, 还应该加上一个联系物理量 \(j\) 和 \(\pmb{E}\) 的方程. 这种关系与导体的性质有关. 在大多数情况下, 可以假定它是线性关系 (欧姆定律).
+
+如果导体是均匀和各向同性的, 则这种线性依赖关系归结为简单的比例关系
+\begin{equation*}\archiveformula{\boldsymbol{j} = \sigma \boldsymbol{E}.}\tag{21.3}\label{eq:21.3}\end{equation*}
+
+% Source PDF p. 131
+系数 \(\sigma\) 依赖于导体的性质和状态, 称为电导系数, 或简称为导体的电导率.
+
+在均匀导体内 \(\sigma =\) 常数; 把 \eqref{eq:21.3} 式代入 \eqref{eq:21.1} 式, 得到 div E = 0. 因此, 在这种情况下电场势满足拉普拉斯方程 \(\Delta\varphi = 0\).
+
+在两种导电介质的分界面上, 电流密度的法向分量显然必须连续. 此外, 按照电场强度的切向分量为连续的普遍条件 (由 \(\operatorname{rot} E = 0\) 得出, 试比较 \eqref{eq:1.7} 和 \eqref{eq:6.9} 式), 比值 \(j / \sigma\) 也应为连续的. 于是, 电流密度的边界条件为
+\begin{equation*}\archiveformula{j_{n 1} = j_{n 2}, \quad \boldsymbol{j}_{t 1} / \sigma_{1} = \boldsymbol{j}_{t 2} / \sigma_{2}}\tag{21.4}\label{eq:21.4}\end{equation*}
+或者电场强度的边界条件为
+\begin{equation*}\archiveformula{\sigma_{1} E_{n 1} = \sigma_{2} E_{n 2}, \quad E_{t 1} = E_{t 2}.}\tag{21.5}\label{eq:21.5}\end{equation*}
+
+在导体和非导电介质的分界面上, 简单地有 \(j_{n} = 0\) 或 \(E_{n} = 0^{①}\).
+
+维持电流的电场对在导体内迁移的带电粒子 (载流子) 做机械功, 1 s 时间内在单位体积中所做的功, 显然等于 \(j \cdot E\) 的乘积. 这个功在导体的物质内转变成热而耗散掉. 因此, 在均匀导体的单位体积中, 在 1 s 时间内所放出的热量等于
+\begin{equation*}\archiveformula{\boldsymbol{j} \cdot \boldsymbol{E} = \sigma E^{2} = j^{2} / \sigma .}\tag{21.6}\label{eq:21.6}\end{equation*}
+
+(即焦耳-楞次定律).
+
+热的释放导致导体的熵增加. 若体积元 \(\mathrm{d}V\) 放出热量 \(\mathrm{d}Q = j \cdot E\mathrm{d}V\), 该体积元的熵增加 \(\frac{\mathrm{d}Q}{T}\). 因此, 物体总熵的变化率等于
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \mathcal{S}}{\mathrm{d} t} = \int \frac{\boldsymbol{j} \cdot \boldsymbol{E}}{T} \mathrm{d} V.}\tag{21.7}\label{eq:21.7}\end{equation*}
+
+根据熵增加定律, 这个导数必须为正值. 把 \(j = \sigma E\) 代入上式, 我们看到, 从这个要求可以得出电导率 \(\sigma\) 为正值的结论.
+
+在各向异性物体 (单晶体) 内, 矢量 \(j\) 和 \(\pmb{E}\) 的方向一般说来并不相同. 它们之间的线性关系可用下式表示为
+\begin{equation*}\archiveformula{j_{i} = \sigma_{i k} E_{k},}\tag{21.8}\label{eq:21.8}\end{equation*}
+式中量 \(\sigma_{ik}\) 构成二秩对称张量 (电导率张量, 详细解释见后).
+
+\archivenote{① 我们注意到, 方程 \(\operatorname{rot} E = 0\), \(\operatorname{div} (\sigma E) = 0\) 以及它们的边界条件 \eqref{eq:21.5} 显示出和电介质内的静电场方程在形式上的相似, 所不同的只是用 \(\sigma\) 代替了 \(\varepsilon\). 这一情况允许通过直接解类似的静电学问题求出无限导电介质内电流分布问题的解. 但当有导体与非导电介质的分界面存在时, 这种相似无法达到以上目的, 因为在静电学中没有 \(\varepsilon = 0\) 的介质.}
+
+% Source PDF p. 132
+这里必须作以下说明. 晶体的对称性本来允许在 \(j\) 和 \(\pmb{E}\) 的线性关系中存在一个自由项, 也即是有以下形式的表达式
+\begin{equation*}\archiveformula{j_{i} = \sigma_{i k} E_{k} + j_{i}^{(0)},}\end{equation*}
+其中矢量 \(j^{(0)}\) 为常矢量. 这一项的存在表明导体具有热释电性质, 即没有电流 (j = 0) 通过时导体内存在不为零的电场. 但实际上由于熵增加定律, 这是不可能的: 因为在 \eqref{eq:21.7} 式右端的被积函数内, \(j^{(0)} \cdot E\) 项显然可以取正负两种符号, 结果 dS/dt 不可能确实为正值.
+
+如同在各向同性介质中从 \(\mathrm{d}\mathcal{S} / \mathrm{d}t > 0\) 的条件可得到 \(\sigma\) 为正值一样, 相似地, 在各向异性物体内从这个条件也可以得到张量 \(\sigma_{ik}\) 的主值为正值.
+
+张量独立分量的数目对晶体对称性的依赖关系, 对所有二秩对称张量是完全一样的 (参阅 \hyperref[sec:13]{\S~13}): 在双轴晶体中, 三个主值各不相同, 在单轴晶体内, 两个主值相同, 而在立方晶体内, 三个主值全同, 也即是立方晶体的导电性质和各向同性物体一样.
+
+导电率张量的对称性
+\begin{equation*}\archiveformula{\sigma_{i k} = \sigma_{k i}}\tag{21.9}\label{eq:21.9}\end{equation*}
+是从动理学系数对称性原理得出的结果. 这个普遍原理是由 L. 昂萨格提出的, 为了便于本节和下面各节 (\hyperref[sec:26]{\S~26}—\hyperref[sec:28]{\S~28}) 应用, 特表述如下 (试与本教程第五卷 §120 比较).
+
+设 \(x_{1}, x_{2}, \cdots\) 是表征物体每一点状态的量. 除此之外, 我们引入量
+\begin{equation*}\archiveformula{X_{a} = - \frac{\partial S}{\partial x_{a}},}\tag{21.10}\label{eq:21.10}\end{equation*}
+式中 \(S\) 为物体单位体积的熵, 取导数时假设该体积内的能量恒定. 在接近平衡的状态下, 量 \(x_{a}\) 接近其平衡状态的值, 而 \(X_{a}\) 则很小. 这时物体内发生趋向于使物体回到平衡状态的过程. 量 \(x_{a}\) 在这些过程中的变化率, 通常可以这样来推断: 即在物体内每一点处, 它们只是这些点处的量 \(x_{a}\) (或 \(X_{a}\) ) 的函数. 把这些函数展开成 \(X_{a}\) 的幂级数, 并限于取展开式内的线性项, 我们得到以下形式的关系式:
+\begin{equation*}\archiveformula{\frac{\partial x_{a}}{\partial t} = - \sum_{b} \gamma_{a b} X_{b}.}\tag{21.11}\label{eq:21.11}\end{equation*}
+
+此时可以断言, 系数 \(\gamma_{ab}\) (称为动理学系数) 对下角标 \(a\) 和 \(b\) 是对称的\footnote{不言而喻, 量 \(x_{a}\) 和 \(x_{b}\) 对时间变号的行为是一样的.}:
+\begin{equation*}\archiveformula{\gamma_{a b} = \gamma_{b a}.}\tag{21.12}\label{eq:21.12}\end{equation*}
+% Source PDF p. 133
+为了实际应用这一原理, 必须用某种方法选定量 \(x_{a}\) (或直接选定它们的导数 \(\dot{x}_{a}\) ), 然后求出相应的 \(X_{a}\). 利用物体总熵的随时间变化率公式
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \mathcal{S}}{\mathrm{d} t} = - \int \sum_{a} X_{a} \frac{\partial x_{a}}{\partial t} \mathrm{d} V}\tag{21.13}\label{eq:21.13}\end{equation*}
+
+(式中积分对物体全部体积进行), 通常可以很简单地解决这一问题.
+
+在导体内有电流流过的情况下, 我们得到的这个变化率公式为 \eqref{eq:21.7} 式. 把这个表达式和 \eqref{eq:21.13} 式比较, 我们看到, 如果取电流密度矢量 j 的分量作为 \(\dot{x}_{a}\) 量, 则相应量 \(X_{a}\) 为矢量 -E/T 的分量. 比较 \eqref{eq:21.8} 和 \eqref{eq:21.11} 式后表明, 这时动理学系数就是电导率张量的分量乘以 T, 于是, 这一张量的对称性可从普遍关系式 \eqref{eq:21.12} 直接得出.

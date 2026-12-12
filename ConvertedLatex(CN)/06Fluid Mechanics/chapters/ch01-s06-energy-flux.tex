@@ -1,0 +1,51 @@
+\setcounter{section}{5}\section{能流}\label{sec:6}
+
+% Source PDF p. 24
+选取空间中任何一个静止的体微元, 我们来确定其中的流体能量如何随时间变化. 流体的体积能等于
+\begin{equation*}\archiveformula{\rho \frac{v^{2}}{2} + \rho \varepsilon ,}\end{equation*}
+式中第一项是动能, 第二项是内能 ( \(\varepsilon\) 是质量内能). 体积能的变化取决于偏导数
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \left(\rho \frac{v^{2}}{2} + \rho \varepsilon\right).}\end{equation*}
+为了计算这个量, 我们写出
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \frac{\rho v^{2}}{2} = \frac{v^{2}}{2} \frac{\partial \rho}{\partial t} + \rho \pmb {v} \cdot \frac{\partial \pmb {v}}{\partial t},}\end{equation*}
+
+\archivenote{① 它是由 D. 伯努利在 1738 年对不可压缩流体 (见 \hyperref[sec:10]{\S~10}) 建立起来的.}
+
+\archivenote{② 也称为伯努利积分，因为它是欧拉方程沿流线的一个首次积分。对于定常势流也可以得到一个同样形式的首次积分（在整个流场内均成立），见 \hyperref[sec:9]{\S~9} 最后。——译者}
+
+% Source PDF p. 25
+或者, 利用连续性方程 \eqref{eq:1.2} 和运动方程 \eqref{eq:2.3}, 有
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \frac{\rho v^{2}}{2} = - \frac{v^{2}}{2} \operatorname{div} \rho \boldsymbol{v} - \boldsymbol{v} \cdot \operatorname{grad} p - \rho \boldsymbol{v} \cdot (\boldsymbol{v} \cdot \nabla) \boldsymbol{v}.}\end{equation*}
+
+把最后一项中的 \(\boldsymbol{v}\cdot(\boldsymbol{v}\cdot\nabla)\boldsymbol{v}\) 替换为 \(v\cdot\nabla v^{2}/2\) ，再利用热力学关系式
+\begin{equation*}\archiveformula{\mathrm{d} w = T \mathrm{d} s + \frac{\mathrm{d} p}{\rho}}\end{equation*}
+
+把压强梯度替换为 \(\rho\nabla w - \rho T\nabla s\) ，我们得到
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \frac{\rho v^{2}}{2} = - \frac{v^{2}}{2} \operatorname{div} \rho \boldsymbol{v} - \rho \boldsymbol{v} \cdot \nabla \left(w + \frac{v^{2}}{2}\right) + \rho T \boldsymbol{v} \cdot \nabla s.}\end{equation*}
+为了变换 \(\rho \varepsilon\) 的导数, 我们利用热力学关系式
+\begin{equation*}\archiveformula{\mathrm{d} \varepsilon = T \mathrm{d} s - p \mathrm{d} V = T \mathrm{d} s + \frac{p}{\rho^{2}} \mathrm{d} \rho .}\end{equation*}
+
+因为 \(\varepsilon + p / \rho = \varepsilon + pV\) 正好就是质量焓 \(w\), 我们得到
+\begin{equation*}\archiveformula{\mathrm{d} (\rho \varepsilon) = \varepsilon \mathrm{d} \rho + \rho \mathrm{d} \varepsilon = w \mathrm{d} \rho + \rho T \mathrm{d} s,}\end{equation*}
+
+于是
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} (\rho \varepsilon) = w \frac{\partial \rho}{\partial t} + \rho T \frac{\partial s}{\partial t} = - w \operatorname{div} \rho \pmb {v} - \rho T \pmb {v} \cdot \nabla s.}\end{equation*}
+这里还利用了一般的绝热方程 \eqref{eq:2.6}.
+
+综合以上结果, 我们得到待求的能量变化
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \left(\frac{\rho v^{2}}{2} + \rho \varepsilon\right) = - \left(w + \frac{v^{2}}{2}\right) \operatorname{div} \rho \boldsymbol{v} - \rho (\boldsymbol{v} \cdot \nabla) \left(w + \frac{v^{2}}{2}\right),}\end{equation*}
+或者最终把它写为
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \left(\frac{\rho v^{2}}{2} + \rho \varepsilon\right) = - \operatorname{div} \left\{\rho \boldsymbol{v} \left(\frac{v^{2}}{2} + w\right) \right\}.}\tag{6.1}\label{eq:6.1}\end{equation*}
+为了阐明这个等式的意义, 我们把它在某个区域上进行积分:
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \int \left(\frac{\rho v^{2}}{2} + \rho \varepsilon\right) d V = - \int \operatorname{div} \left\{\rho \boldsymbol{v} \left(\frac{v^{2}}{2} + w\right) \right\} d V,}\end{equation*}
+或者把右边的体积分化为曲面积分:
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \int \left(\frac{\rho v^{2}}{2} + \rho \varepsilon\right) d V = - \oint \left(\frac{v^{2}}{2} + w\right) \rho \boldsymbol{v} \cdot d \boldsymbol{f}.}\tag{6.2}\label{eq:6.2}\end{equation*}
+
+% Source PDF p. 26
+等式左边是某个给定空间区域中的流体能量在单位时间内的变化，而右边的曲面积分是单位时间内流出该区域的流体的能量。由此可见，表达式
+\begin{equation*}\archiveformula{\rho \boldsymbol{v} \left(\frac{v^{2}}{2} + w\right)}\tag{6.3}\label{eq:6.3}\end{equation*}
+是能流密度矢量, 其大小等于单位时间内通过垂直于速度方向的单位面积的能量.
+
+表达式 \eqref{eq:6.3} 表明, 单位质量的任何流体在其运动过程中所携带的能量为 \(w + v^2 / 2\). 这里出现焓 \(w\) 而不是内能 \(\varepsilon\), 这一事实具有简单的物理意义. 把 \(w = \varepsilon + p / \rho\) 代入相应表达式, 我们把通过封闭曲面的总能流写为
+\begin{equation*}\archiveformula{- \oint \left(\frac{v^{2}}{2} + \varepsilon\right) \rho \boldsymbol{v} \cdot \mathrm{d} \boldsymbol{f} - \oint p \boldsymbol{v} \cdot \mathrm{d} \boldsymbol{f}.}\end{equation*}
+
+第一项是 (单位时间内) 直接由流体携带着通过曲面的能量 (动能和内能), 第二项是压力 (在单位时间内) 对曲面以内的流体所做的功.

@@ -1,0 +1,63 @@
+## 题面
+
+> [中文第 5 卷 · §113 · 第 1 题 · 原书 PDF 第 321 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch12-ex-s113-problems.tex) / [英文第 5 卷 · §113 · 第 1 题 · 原书 PDF 第 364 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch12-ex-s113-problems.tex)
+
+求三维理想电子气在温度远低于简并温度时的粒子数均方涨落 $\langle(\Delta N)^2\rangle$。电子气体积为 $V$，可与粒子库交换粒子，温度以能量为单位，即取 $k_{\mathrm B}=1$。计算低温首项时，可以用绝对零度下的化学势公式。
+
+## 解答
+
+### 解题思路
+
+粒子数方差由平均粒子数对化学势的响应决定。虽然要求的是低温下的热涨落，响应系数的最低阶已经可以由零温时费米球的粒子数求出。
+
+### 粒子数响应与低温首项
+
+设 $N$ 为平均粒子数，$\hat N$ 为粒子数算符，$\Delta N=\hat N-N$，$\mu$ 为化学势。巨正则权重含有因子 $\exp(\mu\hat N/T)$。对平均粒子数求导时，分子和配分函数分母的导数分别给出 $\langle\hat N^2\rangle/T$ 和 $-N^2/T$，因此
+
+$$
+\langle(\Delta N)^2\rangle
+=T\left(\frac{\partial N}{\partial\mu}\right)_{T,V}.
+$$
+
+设电子质量为 $m$，费米动量为 $p_{\mathrm F}$，费米能为 $\varepsilon_{\mathrm F}=p_{\mathrm F}^2/(2m)$。零温时，每个动量有两个自旋态，故
+
+$$
+N=\frac{2V}{(2\pi\hbar)^3}\frac{4\pi p_{\mathrm F}^3}{3}
+=\frac{Vp_{\mathrm F}^3}{3\pi^2\hbar^3},
+\qquad
+\mu(T=0)=\varepsilon_{\mathrm F}
+=\frac{\hbar^2}{2m}\left(3\pi^2\frac NV\right)^{2/3}.
+$$
+
+在热力学极限下，当 $T\ll\varepsilon_{\mathrm F}$ 时，用零温关系求响应系数的领先阶。由 $\mu\propto N^{2/3}$ 得
+
+$$
+\left(\frac{\partial\mu}{\partial N}\right)_{V,T=0}
+=\frac{2\varepsilon_{\mathrm F}}{3N},
+\qquad
+\left(\frac{\partial N}{\partial\mu}\right)_{V,T=0}
+=\frac{3N}{2\varepsilon_{\mathrm F}}.
+$$
+
+所以低温首项为
+
+$$
+\boxed{\langle(\Delta N)^2\rangle
+\simeq \frac{3NT}{2\varepsilon_{\mathrm F}}
+=\frac{3^{1/3}mT}{\pi^{4/3}\hbar^2}
+\left(\frac NV\right)^{1/3}V.}
+$$
+
+在固定密度下，方差与体积成正比，并随 $T$ 线性趋于零。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. In calculating $(\partial N/\partial\mu)_{T,\nu}$ we can use the expression (57.3) for $\mu$ at absolute zero. A simple calculation gives
+
+$$
+\left\langle (\Delta N) ^ {2} \right\rangle = \frac {3 ^ {1 / 3} m T}{\pi^ {4 / 3} \hbar^ {2}} \left(\frac {N}{V}\right) ^ {1 / 3} V.
+$$
+
+---

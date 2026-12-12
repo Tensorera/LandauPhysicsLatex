@@ -1,0 +1,79 @@
+\setcounter{section}{71}\section{介电体中的声吸收  长波}\label{sec:72}
+
+% Source PDF p. 296
+介电晶体中声吸收的特性, 极大地依赖于声波波长与热声子平均自由程 \(l\) 之间的关系. 如果波长远大于 \(l(f l \ll 1\), 其中 \(f\) 是声波波矢 \(\pmb{f}\) 的值), 以弹性理论的方程为基础的宏观理论是有效的 (见第七卷, §35). 按照这个理论, 声吸收系数由两项组成, 它们分别由介质的热传导和黏性确定. 两项都正比于频率的平方．这里我们的目的，是寻求它们对温度的依存关系.
+
+\archivenote{① 纯定性地考虑这个问题,这里我们完全忽略了晶体的各向异性. 必须记住,即使具有立方对称性,黏性也不是用一个标量黏性系数来描述,而是要用具有不止一个独立分量的四阶张量来描述.}
+
+% Source PDF p. 297
+热传导对声吸收系数的贡献,数量级上由公式
+\begin{equation*}\archiveformula{\gamma_{\mathrm{th}} \sim \omega^{2} \frac{\kappa T \alpha^{2} \rho}{u C^{2}}}\tag{72.1}\label{eq:72.1}\end{equation*}
+
+给出\footnote{为明确起见,我们给出每单位路程长度的吸收系数. 对于每单位时间的系数与频率和温度的依存关系是相同的,因为两个系数的定义仅相差一个恒定因数声速.},其中 \(\alpha\) 是物体的热膨胀系数, \(C\) 是每单位体积的热容, \(\rho\) 是密度. 在高温 \(T >> \Theta\) 下, 热导率 \(\kappa \propto 1 / T\), 而 \(C\) 和 \(\alpha\) 不依赖于温度 (见第五卷, §65, \hyperref[sec:67]{\S~67}). 因此, 在这个范围, \(\gamma_{\mathrm{th}}\) 不依赖于温度. 在低温下, \(\gamma_{\mathrm{th}}\) 的温度依存关系 (在理想晶格中) 主要由热导率确定, 当 \(T\) 降低时, \(\gamma_{\mathrm{th}}\) 指数式增加.
+
+现在让我们来确定声吸收系数的黏性贡献部分(A. И. Ахиезер, 1938).
+
+外声场通过引起晶格的宏观形变而改变声子色散关系。热声子波长远小于声波波长；因此，相对于热声子来说，可认为形变是均匀的，即，可以认为热声子是处于仍为有规则但周期性略改变的晶格中。按小形变的一级近似，这种晶格中的声子频率 \(\omega(k)\) 与未形变晶体中的声子频率值 \(\omega^{(0)}(k)\) 由下列形式的公式
+\begin{equation*}\archiveformula{\omega (\boldsymbol{k}) = \omega^{(0)} (\boldsymbol{k}) (1 + \lambda_{\alpha \beta} U_{\alpha \beta})}\tag{72.2}\label{eq:72.2}\end{equation*}
+
+相联系,其中
+\begin{equation*}\archiveformula{U_{\alpha \beta} = \frac{1}{2} \left(\frac{\partial U_{\alpha}}{\partial x_{\beta}} + \frac{\partial U_{\beta}}{\partial x_{\alpha}}\right)}\end{equation*}
+是应变张量, 而 U 是位移矢量. 晶体的特征张量 \(\lambda_{\alpha\beta}\) 一般依赖于 k; 然而, 对具有线性色散关系的长波声频声子, 它并不依赖于 k 的绝对值.
+
+\eqref{eq:72.2}中的括号内还应包含形式为 \(\lambda \nabla \times \pmb{U}\) 的一项，它表达下列平凡事实：如果形变引起晶格体积元的转动 \((\nabla \times \pmb{U} \neq 0)\) ，这改变了（倒易晶格）轴的方向，色散关系中声子的准动量是相对这些轴定义的；项 \(\lambda \nabla \times \pmb{U}\) 应描述 \(\pmb{k}\) 的相应变化。我们在\eqref{eq:72.2}中没有写出这项，因为先验地显然它不能影响我们这里论及的声波中的能量耗散：实际物理效应（耗散）不能依赖于矢量 \(\nabla \times \pmb{U}\) ，即使对于物体整体的纯粹转动，它也不等于零。
+
+由于晶格形变引起的声子分布函数的变化由动理方程
+\begin{equation*}\archiveformula{\frac{\partial N}{\partial \omega} \dot{\omega} + \frac{\partial N}{\partial T} \dot{T} = C (N)}\tag{72.3}\label{eq:72.3}\end{equation*}
+
+给出, 其中 \(C(N)\) 是声子声子碰撞积分 \eqref{eq:67.6}, \(\dot{T}\) 是由形变必然引起的晶体中给定点的温度变化率. 以通常方式将这个方程线性化, 并应用 \eqref{eq:67.15} 所定义的 \(\chi\), 我们可以将它化至下列形式:
+% Source PDF p. 298
+\begin{equation*}\archiveformula{\omega \frac{\partial N_{0}}{\partial \omega} \left(\lambda_{\alpha \beta} \dot{U}_{\alpha \beta} - \frac{\dot{T}}{T}\right) = I (\chi),}\tag{72.4}\label{eq:72.4}\end{equation*}
+其中 \(I(\chi)\) 是线性化碰撞积分\eqref{eq:67.17}. 方程\eqref{eq:72.3}左边的导数 \(\dot{\omega}\) 已借助于\eqref{eq:72.2}予以变换；此处及以后将略去未扰频率的上标(0).
+
+导数 \(\dot{T}\) 原则上可以借助于同一张量 \(\lambda_{\alpha \beta}\) 来表达。将方程\eqref{eq:72.4}两边用 \(\omega\) 乘，对 \(k\) 空间积分，并对所有声子频谱支求和，由于碰撞中能量守恒，结果右边归结为零。方程左边给出
+\begin{equation*}\archiveformula{\frac{\dot{T}}{T} = \bar{\lambda}_{\alpha \beta} \dot{U}_{\alpha \beta},}\tag{72.5}\label{eq:72.5}\end{equation*}
+其中 \(\overline{\lambda}_{\alpha \beta}\) 是张量 \(\lambda_{\alpha \beta}\) 对 \(\omega^2\partial N_0 / \partial \omega\) 求平均的结果．在高温和低温两个极限情况下， \(\overline{\lambda}_{\alpha \beta}\) 都是不依赖于温度．的确，当 \(T >> \Theta\) 时，求平均中重要的声子是具有与温度无关的准动量 \(k \sim k_{\max} \sim 1 / d\) 的那些声子．而当 \(T << \Theta\) 时，长波声频声子是重要的声子，具有 \(\lambda_{\alpha \beta}\) 不依赖于 \(k\) ，因此求平均再次不会导致对温度的任何依存性．用 \(\lambda_{\alpha \beta} - \overline{\lambda}_{\alpha \beta} = \overline{\lambda}_{\alpha \beta}\) ，我们将动理方程写成
+\begin{equation*}\archiveformula{\omega \frac{\partial N_{0}}{\partial \omega} \tilde{\lambda}_{\alpha \beta} \dot{U}_{\alpha \beta} = I (\chi).}\tag{72.6}\label{eq:72.6}\end{equation*}
+
+其次,让我们推导关于非平衡声子气体中能量耗散的公式. 我们从玻色气体每单位体积的熵的表达式出发:
+\begin{equation*}\archiveformula{S = \sum_{g} \int \{(N + 1) \ln (N + 1) - N \ln N \} \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}}}\tag{72.7}\label{eq:72.7}\end{equation*}
+
+(见第五卷, § 55). 这个表达式对时间求导数给出
+\begin{equation*}\archiveformula{\dot{S} = \sum_{g} \int \dot{N} \ln \frac{N + 1}{N} \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}}.}\tag{72.8}\label{eq:72.8}\end{equation*}
+这里用积分 \(C(N)\) 代替 \(\dot{N}\) (比较 \hyperref[sec:4]{\S~4}) 并适当地重新命名表达式\eqref{eq:67.6}中两项内的变量 \(\pmb{k}, \pmb{k}_1\) 和 \(\pmb{k}_2\), 我们可将 \(\dot{S}\) 化至下列形式:
+\begin{equation*}\archiveformula{\begin{array}{l} \dot{S} = \frac{1}{2} \sum_{\varepsilon_{1} \varepsilon_{2} \varepsilon_{3}} \int w (\boldsymbol{k}_{2}, \boldsymbol{k}_{3}; \boldsymbol{k}_{1}) \delta(\omega_{1} - \omega_{2} - \omega_{3}) \times \\ \times \ln \left[ \frac{(N_{1} + 1) N_{2} N_{3}}{N_{1} (N_{2} + 1) (N_{3} + 1)} \right] [ (N_{1} + 1) N_{2} N_{3} - N_{1} (N_{2} + 1) (N_{3} + 1) ] \frac{\mathrm{d}^{3} k_{1} \mathrm{d}^{3} k_{2}}{(2 \pi)^{6}}. \end{array}}\end{equation*}
+
+用 \(T\) 乘上式给出耗散函数，即，每单位时间和体积所耗散的能量。代入 \(N = N_{0} + \delta N\) （用\eqref{eq:67.15}形式的 \(\delta N\) ），并保留以 \(\delta N\) 的幂展开式中的第一（二次）项，我们求得
+\begin{equation*}\archiveformula{T \dot{S} = \frac{1}{2 T} \sum_{\boldsymbol{g}_{1} \boldsymbol{g}_{2} \boldsymbol{g}_{3}} \int w (\boldsymbol{k}_{2}, \boldsymbol{k}_{3}; \boldsymbol{k}_{1}) \delta(\omega_{1} - \omega_{2} - \omega_{3}) \times}\end{equation*}
+% Source PDF p. 299
+\begin{equation*}\archiveformula{\times \left(N_{01} + 1\right) N_{02} N_{03} \left(\chi_{1} - \chi_{2} - \chi_{3}\right)^{2} \frac{\mathrm{d}^{3} k_{1} \mathrm{d}^{3} k_{2}}{(2 \pi)^{6}}.}\tag{72.9}\label{eq:72.9}\end{equation*}
+
+上述公式足以确定声波吸收系数的温度依存关系．让我们首先考虑高温范围.
+
+在这个情况, 碰撞积分 \(I(\chi)\) 包含温度因数 \(T^2\) (见 \hyperref[sec:68]{\S~68} 开头). 在动理方程 \eqref{eq:72.6} 左边我们有 \(\omega \partial N_0 / \partial \omega \approx -T / \omega\), 而且对绝大多数声子频率 \(\omega \sim \Theta\) 不依赖于温度. 因此, 对于这些频率, 我们有
+\begin{equation*}\archiveformula{\chi \sim \frac{1}{T} \bar{\lambda}_{\alpha \beta} \dot{U}_{\alpha \beta}.}\end{equation*}
+
+由表达式\eqref{eq:72.9}，其中应令 \(N_0 \approx T / \omega >> 1\) ，现在我们求得耗散函数不依赖于温度。对于吸收系数同样也是正确的；它是通过将耗散函数除以声波中的能流密度而获得的，而后者也是不依赖于温度的量。因此，当 \(T >> \Theta\) 时，声波吸收系数的黏性部分和热传导部分都是不依赖于温度的。
+
+在低温下, 首先必须强调, 与热传导问题的一个基本差别是: 即使忽略倒逆过程 (低温下其频率很小), 声波吸收系数也是有限的. 注意到在热传导的情况, 当忽略倒逆过程时, 动理方程无解; 这是因为将这个方程乘以 \(k\) 并对整个声子谱积分后会引致矛盾的结果: 方程右边变为零而左边显然不为零 (比较 \eqref{eq:69.6}). 然而, 对于方程 \eqref{eq:72.6}, 并不出现这样的矛盾: 因为它的左边是 \(k\) 的偶函数, 乘以 \(k\) 后变成奇函数, 而对 \(\mathrm{d}^3 k\) 积分变为零. 同时意味着, 含有倒逆过程算符的项, 即 \(kI_{\mathrm{U}}(\chi)\), 它的积分也为零. 因为这不是由任何守恒律所保证的, 因而对动理方程的解强加了一定条件: 函数 \(\chi(k)\) 必须是 \(k\) 的偶函数 (因而 \(kI_{\mathrm{U}}(\chi)\) 是奇函数, 因为容易证明算符 \(I\) 并不改变 \(\chi\) 的奇偶性). 这个条件消去了归因于 (当没有倒逆过程时) 存在形式为 \(\chi = k \cdot \delta V\) 的“寄生”解的任意性. 因为它是 \(k\) 的奇函数, 从而保证了这些过程不存在的极限情况下的正确过渡.
+
+当 \(T \ll \Theta\) 时, 具有能量 \(\omega \sim T\) 的声子在碰撞积分中 (和在耗散函数中) 是最重要的. 这些是频谱声频支中的长波声子; 它们的频率随 \(k\) 线性变化, 因此它们具有 \(k \sim T / u\). 根据 \eqref{eq:66.14}, 对于这种声子的碰撞, 在积分 \eqref{eq:67.17} 中函数 \(w\) 是 \(w \propto kk_1k_2\). 分布函数 \(N_0\) 仅依赖于比值 \(\omega / T\), 所以当 \(\omega \sim T\) 时有 \(N_0 \sim 1\). 积分是对 \(\mathrm{d}^3 k_1 = k_1^2 \mathrm{d}k_1 \mathrm{d}\sigma_1\) 求积, 而对 \(k_1\) 是在 \(\sim T\) 的区域. 因此, 每个因数 \(k, k_1, k_2\) 对积分贡献一个因数 \(T\), 而 \(\delta\) 函数给出因数 \(1 / T\). 从而整个积分, 在其对温度的依存关系方面估计为 \(\chi T^4\). 当 \(\omega \sim T\) 时, 动理方程 \eqref{eq:72.6} 左边不依赖于温度. 因此, 当 \(\omega \sim T\) 时, 我们有
+\begin{equation*}\archiveformula{\chi \propto T^{- 4} \tilde{\lambda}_{\alpha \beta} \dot{U}_{\alpha \beta}.}\end{equation*}
+
+然后,积分\eqref{eq:72.9}的类似估计导致这样的结果,耗散函数,从而声波吸收系数的黏性部分反比于 T. 因此
+% Source PDF p. 300
+\begin{equation*}\archiveformula{\gamma_{\mathrm{vis}} \propto \omega^{2} / T, \quad \text{\text{当}} T <   <   \Theta .}\tag{72.10}\label{eq:72.10}\end{equation*}
+
+对倒逆过程没有任何需要,其结果是这部分吸收系数仅以幂律随温度的降低而增加,而不是按指数律变化.
+
+前述推导过程中耗散函数的应用,使得有可能回避将晶体中的黏性应力张量通过声子分布函数来表达的问题.这不是一个平凡问题,因为实际动量流张量是复杂的,这个动量与声子的准动量不相同.我们将阐明怎样从耗散函数的形式推导出这个表达式.
+
+为此, 我们再次从积分 \eqref{eq:72.8} 出发, 现在将其中的导数 \(\dot{N}\) 写成动理方程 \eqref{eq:72.6} 左边的表达式. 被积表达式中的对数写成下列形式 [见 \eqref{eq:67.16}]:
+\begin{equation*}\archiveformula{- \ln {\frac{N}{N + 1}} = - \ln \left[ \frac{N_{0}}{N_{0} + 1} \left(1 + \frac{\chi}{T}\right) \right] \approx \frac{\omega - \chi}{T}.}\end{equation*}
+
+结果求得
+\begin{equation*}\archiveformula{T \dot{S} = \sum_{g} \int \omega \tilde{\lambda}_{\alpha \beta} \delta N \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}} \cdot \dot{U}_{\alpha \beta},}\tag{72.11}\label{eq:72.11}\end{equation*}
+其中 \(\delta N = -\chi \partial N_0 / \partial \omega\) （根据 \(\bar{\lambda}_{\alpha \beta}\) 的定义，具有代替 \(\chi\) 的因数 \(\omega\) 的项恒变为零）. 代替 \(\bar{\lambda}_{\alpha \beta} = \lambda_{\alpha \beta} - \bar{\lambda}_{\alpha \beta}\) ，这里我们可以简单地令它为 \(\lambda_{\alpha \beta}\) ，因为根据对 \(\delta N\) 所强加的补充条件\eqref{eq:67.14}含有常量因数 \(\bar{\lambda}_{\alpha \beta}\) 的项为零.
+
+另一方面，(每单位体积的)耗散函数可以通过黏性应力张量 \(\sigma_{\alpha \beta}^{\prime}\) 表达为 \(\sigma_{\alpha \beta}^{\prime}\dot{U}_{\alpha \beta}\) （比较第七卷，§34）。因此，与\eqref{eq:72.11}的比较给出黏性应力张量的下列表达式：
+\begin{equation*}\archiveformula{\sigma_{\alpha \beta}^{\prime} = \sum_{g} \int \omega \lambda_{\alpha \beta} \delta N \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}}.}\tag{72.12}\label{eq:72.12}\end{equation*}

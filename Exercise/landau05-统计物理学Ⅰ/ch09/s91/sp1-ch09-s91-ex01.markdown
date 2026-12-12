@@ -1,0 +1,61 @@
+## 题面
+
+> [中文第 5 卷 · §91 · 第 1 题 · 原书 PDF 第 257 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch09-ex-s91-problems.tex) / [英文第 5 卷 · §91 · 第 1 题 · 原书 PDF 第 294 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch09-ex-s91-problems.tex)
+
+在给定温度和压强下，将纯溶质溶入纯溶剂，直至形成饱和稀溶液。求这一过程能够对外做的最大功。
+
+## 解答
+
+### 解题思路
+
+恒温恒压下，系统可逆地对外输出的非体积功等于吉布斯自由能的减少量。分别计算溶解前后的自由能，再用饱和条件消去纯溶质与溶液中溶质的化学势常数项。
+
+### 自由能差与最大功
+
+取 $k_{\mathrm B}=1$。设 $N$ 为溶剂分子数，$n$ 为溶入的溶质分子数，$c=n/N$，$c_0$ 为该温度和压强下的饱和浓度。纯溶剂和纯溶质的化学势分别为 $\mu_0$ 和 $\mu_0'$，溶液中溶质的化学势为 $\psi+T\ln c$。
+
+初态是分开的纯溶剂和纯溶质，末态是稀溶液。相应的吉布斯自由能为
+
+$$
+\begin{aligned}
+\Phi_{\mathrm i}&=N\mu_0+n\mu_0',\\
+\Phi_{\mathrm f}&=N\mu_0+\int_0^n
+\left[\psi+T\ln\frac{\tilde n}{N}\right]\mathrm d\tilde n\\
+&=N\mu_0+n\psi+nT(\ln c-1).
+\end{aligned}
+$$
+
+积分下限处 $\tilde n\ln(\tilde n/N)\to0$。饱和时，溶液中的溶质与纯溶质相平衡，所以 $\mu_0'=\psi+T\ln c_0$。用这一条件消去 $\mu_0'-\psi$，得到可逆溶解到浓度 $c\le c_0$ 时的最大输出功
+
+$$
+R_{\max}=\Phi_{\mathrm i}-\Phi_{\mathrm f}
+=nT\left(1+\ln\frac{c_0}{c}\right).
+$$
+
+在饱和终点 $c=c_0$，且 $n=Nc_0$，因此
+
+$$
+\boxed{R_{\max}=nT=Nc_0T}.
+$$
+
+到达饱和时，转移最后一微量溶质所能输出的功趋于零。此前溶液尚未饱和，溶解每一微量溶质都使自由能下降，故累计输出功为正。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+solution.
+
+SOLUTION. Before dissolution, the thermodynamic potential of the pure solvent was $N\mu_{0}$ , and that of the pure solute $n\mu_{0}^{\prime}$ . The potential of the whole system was $\Phi_{1}=N\mu_{0}+n\mu_{0}^{\prime}$ . After dissolution, the thermodynamic potential $\Phi_{2}=N\mu_{0}+nT\log(n/eN)+n\psi$ . The maximum work is
+
+$$
+\begin{array}{r l} R _ {\max} & = \Phi_ {1} - \Phi_ {2} \\ & = - n T \log (n / e N) + n (\mu_ {0} ^ {\prime} - \psi) \\ & = n T \log (e c _ {0} / c); \end{array}
+$$
+
+this may also be derived by integration of (91.2). If a saturated solution is formed, i.e. $c = c_0$ and $n = Nc = Nc_0$ , then.
+
+$$
+R _ {\max} = n T = N c _ {0} T.
+$$
+
+---

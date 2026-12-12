@@ -1,0 +1,171 @@
+\setcounter{section}{12}\section{The diagram technique for Fermi systems}\label{sec:13}
+
+% Source PDF p. 56
+The significance of symbolic expressions such as \eqref{eq:12.14} is that they make it easily possible to write down the successive terms in expansions in powers of \(\hat{V}\). For example,
+\begin{equation*}\archiveformula{\begin{array}{l} \langle \mathrm{T} \hat{\Psi}_{0 \alpha} (X) \hat{\Psi}_{0 \beta}^{\pm} (X^{\prime}) \hat{S} \rangle = \\ \sum_{n = 0}^{\infty} \frac{(- i)^{n}}{n !} \int_{- \infty}^{\infty} d t_{1} \dots \int_{- \infty}^{\infty} d t_{n} \langle \mathrm{T} \hat{\Psi}_{0 \alpha} (X) \hat{\Psi}_{0 \beta}^{\pm} (X^{\prime}) \hat{V}_{0} (t_{1}) \dots \hat{V}_{0} (t_{n}) \rangle , \end{array}}\tag{13.1}\label{eq:13.1}\end{equation*}
+and the expression for \(\langle \hat{S}\rangle\) differs from the above only in that the factors \(\hat{\Psi}_{0\alpha}^{\prime}\hat{\Psi}_{0\beta}^{+}\) do not appear in the T product. As already mentioned, the operator \(\hat{V}_0(t)\) in the interaction representation is found from \eqref{eq:7.7} by replacing all the \(\hat{\Psi}\) by \(\hat{\Psi}_0\). The calculation of successive terms in the expansion \eqref{eq:13.1} thus reduces to the averaging, with respect to the ground state, of the T product of various numbers of \(\psi\) operators of free particles.
+
+\archivenote{† The notation in \eqref{eq:12.14} is in a certain way conventional: although it contains the symbol T twice (once explicitly and once in the definition of S), all factors in the product must really be arranged in a single chronological sequence.}
+
+% Source PDF p. 57
+These calculations are made largely automatic by the rules of the diagram technique, which, however, essentially depend on the nature of the physical system considered. The technique described in this section relates to non-superfluid Fermi systems, the particles being assumed to have a spin-independent pair interaction. The corresponding interaction operator is
+\begin{equation*}\archiveformula{\hat{V}_{0} (t) = \frac{1}{2} \int \hat{\Psi}_{0 \gamma}^{+} (t, \mathbf{r}_{1}) \hat{\Psi}_{0 \theta}^{+} (t, \mathbf{r}_{2}) U (\mathbf{r}_{1} - \mathbf{r}_{2}) \hat{\Psi}_{0 \theta} (t, \mathbf{r}_{2}) \hat{\Psi}_{0 \gamma} (t, \mathbf{r}_{1}) d^{3} x_{1} d^{3} x_{2},}\tag{13.2}\label{eq:13.2}\end{equation*}
+where \(U(\mathbf{r}_{1}-\mathbf{r}_{2})\) is the interaction energy of two particles; the superscripts (2) to \(\vec{V}\) and U are omitted.
+
+The mean value of products of \(\psi\) operators is calculated by Wick's theorem: the average of the product of any (even) number of operators \(\Psi\) and \(\Psi^{+}\) is equal to the sum of products of all possible means (contractions) of pairs of these operators. In each pair, the operators are in the same order as the original product. The sign of each term in the sum is given by the factor \((-1)^{p}\), where \(P\) is the number of interchanges of operators needed to bring all the averaged operators together.
+
+Only those contractions are non-zero which contain one operator \(\hat{\Psi}\) and one \(\hat{\Psi}^{+}\): in the diagonal matrix element, all particles annihilated by the operator \(\hat{\Psi}\) must be created again by \(\hat{\Psi}^{+}\). It is therefore clear that the mean value of the product of several \(\psi\) operators can be non-zero only if it contains the same number of operators \(\hat{\Psi}\) and \(\hat{\Psi}^{+}\).
+
+When applied to the average of the T product, Wick's theorem enables it to be expressed in terms of the means of paired T products, i.e., according to \eqref{eq:12.15}, in terms of the Green's functions of free particles. We shall do this for the first-order correction to the Green's function of a system of interacting particles.
+
+First of all, let us note that, in expanding the expression in the numerator of \eqref{eq:12.14} by Wick's theorem, we get, in particular, terms of the form
+\begin{equation*}\archiveformula{\langle \mathrm{T} \hat{\Psi}_{0 \alpha} (X_{1}) \hat{\Psi}_{0 \beta}^{+} (X_{2}) \rangle \langle \hat{S} \rangle = i G_{\alpha \beta}^{(0)} (X_{1}, X_{2}) \langle \hat{S} \rangle ,}\tag{13.3}\label{eq:13.3}\end{equation*}
+in which the pair of \(\psi\) operators that are "outside" \(\hat{S}\) are contracted; the expression for \(\langle \hat{S} \rangle\) contains, in each term of its expansion, only contractions of "inside" operators. The factor \(\langle \hat{S} \rangle\) cancels entirely with the denominator in \eqref{eq:12.14}, and so all these terms give just the "unperturbed" Green's function \(iG_{s\beta}^{(0)}\).
+
+\textbackslash{}- Retaining the first two terms of the expansion in \eqref{eq:13.1}, substituting \eqref{eq:13.2} and renaming the variables, we find
+\begin{equation*}\archiveformula{i G_{\alpha \beta} (X_{1}, X_{2}) \approx i G_{\alpha \beta}^{(0)} + i G_{\alpha \beta}^{(1)},}\end{equation*}
+where
+\begin{equation*}\archiveformula{\begin{array}{l} i G_{2 \beta}^{(1)} = - \frac{1}{2} i \langle \mathrm{T} \hat{\Psi}_{0 \alpha} (X_{1}) \hat{\Psi}_{0 \beta}^{+} (X_{2}) \times \\ \times \int_{- \infty}^{\infty} d t \int d^{3} x_{3} d^{3} x_{4} \hat{\Psi}_{0 \gamma}^{+} (t, \mathbf{r}_{3}) \hat{\Psi}_{0 \beta}^{+} (t, \mathbf{r}_{4}) U (\mathbf{r}_{3} - \mathbf{r}_{4}) \hat{\Psi}_{0 \delta} (t, \mathbf{r}_{4}) \hat{\Psi}_{0 \gamma} (t, \mathbf{r}_{3}) \rangle . \end{array}}\end{equation*}
+
+† The proof is given at the end of the section so as not to impede the discussion here.
+
+% Source PDF p. 58
+For greater compactness in the formulae, we use the notation
+\begin{equation*}\archiveformula{U (X_{1} - X_{2}) = U (\mathbf{r}_{1} - \mathbf{r}_{2}) \delta(t_{1} - t_{2}).}\tag{13.4}\label{eq:13.4}\end{equation*}
+
+Then \(^{†}\)
+\begin{equation*}\archiveformula{i G_{12}^{(1)} = - \frac{1}{2} i \int \left\langle T \hat{\Psi}_{1} \hat{\Psi}_{2}^{+} \hat{\Psi}_{3}^{+} \hat{\Psi}_{4}^{+} \hat{\Psi}_{4} \hat{\Psi}_{3} \right\rangle U_{34} d^{4} X_{3} d^{4} X_{4},}\end{equation*}
+where \(d^{4}X = dt d^{3}x\).
+
+In order to average by Wick's theorem, we write out the operators separately and show all the relevant contractions:
+\begin{equation*}\archiveformula{\begin{array}{l}\langle \Psi_{1} \Psi_{2}^{+} \Psi_{3}^{+} \Psi_{4}^{+} \Psi_{4} \Psi_{3} \rangle \rightarrow \overbrace {\Psi_{1} \Psi_{2}^{+} \Psi_{3}^{+} \Psi_{4}^{+} \Psi_{4}}^{\text{ }} + \overbrace {\Psi_{1} \Psi_{2}^{+} \Psi_{3}^{+} \Psi_{4}^{+} \Psi_{4}}^{\text{ }}\\+ \underbrace {\Psi_{1} \overbrace {\Psi_{2}^{+} \Psi_{3}^{+} \Psi_{4}^{+} \Psi_{4}}^{\text{ }}}_{\text{ }} + \underbrace {\Psi_{1} \overbrace {\Psi_{2}^{+} \Psi_{3}^{+} \Psi_{4}^{+} \Psi_{4}}^{\text{ }}}_{\text{ }} +\end{array}}\end{equation*}
+
+The terms containing contractions \(\Psi_{1}\Psi_{2}^{+}\) have been omitted in accordance with the previous discussion. The operators contracted in pairs (joined by the loops) are to be interchanged so as to be adjacent. For instance, the first term written above denotes the product
+\begin{equation*}\archiveformula{\langle \mathrm{T} \hat{\Psi}_{1} \hat{\Psi}_{3}^{+} \rangle \langle \mathrm{T} \hat{\Psi}_{2}^{+} \hat{\Psi}_{4} \rangle \langle \mathrm{T} \hat{\Psi}_{4}^{+} \hat{\Psi}_{3} \rangle ,}\end{equation*}
+and the last one is
+\begin{equation*}\archiveformula{- \langle \mathrm{T} \hat{\Psi}_{1} \hat{\Psi}_{4}^{+} \rangle \langle \mathrm{T} \hat{\Psi}_{2}^{+} \hat{\Psi}_{4} \rangle \langle \hat{\Psi}_{3}^{+} \hat{\Psi}_{3} \rangle .}\end{equation*}
+
+The contractions of products of \(\psi\) operators with different arguments are replaced according to
+\begin{equation*}\archiveformula{\widehat {\Psi_{1} \Psi_{3}^{+}} \equiv \langle \mathrm{T} \widehat {\Psi_{1}} \widehat {\Psi_{3}^{+}} \rangle = i G_{13}^{0}, \widehat {\Psi_{2}^{+} \Psi_{4}} = - i G_{24}^{0}, \mathrm{etc.}}\end{equation*}
+
+Those of \(\psi\) operators with the same argument represent the spatial number density of particles in an ideal gas (denoted by \(n^{(0)}\) ), regarded as a function of the chemical potential: ‡
+\begin{equation*}\archiveformula{\langle \hat{\Psi}^{+} \hat{\Psi} \rangle = n^{(0)} (\mu) = (2 m \mu)^{3 / 2} / 3 \pi^{2}.}\tag{13.5}\label{eq:13.5}\end{equation*}
+
+Thus we have
+\begin{equation*}\archiveformula{\begin{array}{l} i G_{12}^{(1)} = \frac{1}{2} \int d^{4} X_{3} d^{4} X_{4} U_{34} [ - G_{13}^{(0)} G_{34}^{(0)} G_{42}^{(0)} - G_{14}^{(0)} G_{43}^{(0)} G_{32}^{(0)} \\ \qquad + i n^{(0)} G_{13}^{(0)} G_{32}^{(0)} + i n^{(0)} G_{14}^{(0)} G_{42}^{(0)} ]. \end{array}}\end{equation*}
+
+† Here and below, to simplify some particularly cumbersome expressions, we omit the suffix in \(\hat{\Psi}_{0}\) and denote by numerals 1, 2,... the set of values of the argument \(X\) and the spin index:
+\begin{equation*}\archiveformula{\begin{array}{l l} \hat{\Psi}_{1} \equiv \hat{\Psi}_{\alpha} (X_{1}), & \hat{\Psi}_{2} \equiv \hat{\Psi}_{\beta} (X_{2}), \\ G_{12} \equiv G_{\alpha \beta} (X_{1}, X_{2}), & U_{12} \equiv U (X_{1} - X_{2}), \dots \end{array}}\end{equation*}
+
+‡ Such contractions always arise from \(\psi\) operators that appear in the same interaction operator \(\hat{\nu}\). Hence \(\hat{\Psi}^{+}\) in such terms is always to the left of \(\hat{\Psi}\).
+
+% Source PDF p. 59
+These four terms are equal in pairs, differing only in the naming of the variables of integration \(X_{3}\) and \(X_{4}\). Thus the factor \(\frac{1}{2}\) disappears and the first-order correction to the Green's functions has two terms:
+\begin{equation*}\archiveformula{i G_{12}^{(1)} = \int U_{34} [ i n^{(0)} G_{14}^{(0)} G_{42}^{(0)} - G_{13}^{(0)} G_{34}^{(0)} G_{42}^{(0)} ] d^{4} X_{3} d^{4} X_{4}.}\tag{13.6}\label{eq:13.6}\end{equation*}
+
+The structure of these terms is conveniently represented graphically by means of the Feynman diagrams
+
+\archiveimage{0.397}{p0059-0961.jpg}
+
+(13.7)
+
+Here the continuous line 4 - 2 denotes the contraction \(\widehat{\Psi_{4}\Psi_{2}^{+}}\) (i.e the function \(iG_{42}^{(0)}\) ); the numerals refer to the variables \(X_{4}\) and \(X_{2}\) on which the contracted operators depend, and the direction of the arrow corresponds to the direction from \(\Psi^{+}\) to \(\widehat{\Psi}\) in the contraction. The contraction \(\widehat{\Psi^{+}\Psi}\) of two operators depending on the same variables (i.e. the density \(n^{(0)}\) ) is represented by a loop - a closed continuous line. The broken line 3--4 denotes the factor \(U_{34}\). Integration is implied over all variables shown at interior points in the diagram (points of intersection of lines). The variables \((X_{1}\) and \(X_{2})\) shown at the external lines of the diagram remain free.
+
+The first-order terms arising from \eqref{eq:13.3} would have diagrams in two separate parts: a straight segment \((iG_{\alpha \beta}^{(0)})\), and a diagram with closed loops of continuous lines, e.g.
+
+\archiveimage{0.190}{p0059-0965.jpg}
+
+With an understanding of the method of operator contraction and the structure of the corresponding diagrams, we can see the origin of the general rule according to which, in all orders of perturbation theory, the role of the factor \(\langle\hat{S}\rangle^{-1}\) in \eqref{eq:12.14} is to take into account only “connected” diagrams with two external lines, which contain no detached loops without external lines that are unconnected to the rest of the diagram by either continuous or broken lines. Cf. RQT, §100, for a similar situation in quantum electrodynamics.
+
+The cancelling of the factor \(\frac{1}{2}\) in \eqref{eq:13.6} is an instance of a general rule: it is not necessary to include (in the \(n\) th-order terms) the factor \(1/n!\) from the expansion \eqref{eq:13.1} or the factor \(2^{-n}\) from the coefficients \(\frac{1}{2}\) in \eqref{eq:13.2}. The reason is that diagrams of order \(n\) contain \(n\) broken lines \(i---k\). The factor \(1/n!\) cancels from the combination of terms differing by interchanges of pairs of numbers \(i, k\) among all \(n\) broken lines. The factor \(2^{-n}\) cancels from the interchanges of the numbers \(i, k\) between the ends of each line.
+
+The rules of the diagram technique will be finally formulated for the calculation of the Green's function not in the coordinate representation but directly in the momentum representation, which is the most important in physical applications.
+
+% Source PDF p. 60
+The change to the momentum representation is made by means of the Fourier expansion \eqref{eq:7.21}, \eqref{eq:7.22}, which we write in the four-dimensional form †
+\begin{equation*}\archiveformula{\left. \begin{array}{l} G (X) = \int G (P) e^{- i P X} d^{4} P / (2 \pi)^{4}, \\ G (P) = \int G (X) e^{i P X} d^{4} X, \end{array} \right\}}\tag{13.8}\label{eq:13.8}\end{equation*}
+where the “4-momentum” \(P = (\omega, \mathbf{p})\), and \(PX = \omega t - p.r\). We can similarly expand the interaction potential:
+\begin{equation*}\archiveformula{U (X) = \delta(t) U (\mathbf{r}) = \int U (Q) e^{- i Q X} d^{4} Q / (2 \pi)^{4},}\tag{13.9}\label{eq:13.9}\end{equation*}
+where \(Q = (q_0, \mathbf{q})\); \(U(Q)\) is the same as the three-dimensional expansion component,
+\begin{equation*}\archiveformula{U (Q) \equiv U (\mathbf{q}) = \int U (\mathbf{r}) e^{- i \mathbf{q} \cdot \mathbf{r}} d^{3} x.}\tag{13.10}\label{eq:13.10}\end{equation*}
+
+Since \(U(\mathbf{r})\) is even, it is clear that \(U(-\mathbf{q}) = U(\mathbf{q})\).
+
+Let us make this expansion for the first-order correction \(G_{12}^{(1)} \equiv G_{\alpha \beta}^{(1)}(X_1 - X_2)\). To do so, we multiply equation \eqref{eq:13.6} by \(\exp [iP(X_1 - X_2)]\) and integrate over \(d^4 (X_1 - X_2)\).
+
+In the first term we write
+\begin{equation*}\archiveformula{e^{i P (X_{1} - X_{2})} = e^{i P (X_{1} - X_{3})} e^{i P (X_{3} - X_{2})}}\end{equation*}
+and, changing the variables of integration, obtain
+\begin{equation*}\archiveformula{\begin{array}{c} i n^{(0)} \int G_{\alpha_{1}}^{(0)} (X_{1} - X_{3}) e^{i P (X_{1} - X_{2})} d^{4} (X_{1} - X_{3}) \times \\ \times G_{\gamma \beta}^{(0)} (X_{3} - X_{2}) e^{i P (X_{3} - X_{2})} d^{4} (X_{3} - X_{2}) \int U (X_{3} - X_{4}) d^{4} (X_{3} - X_{4}). \end{array}}\end{equation*}
+
+The first two integrals give \(G_{\alpha \gamma}^{(0)}(P)G_{\gamma \beta}^{(0)}(P)\), and the third is \(U(0) = \int U(\mathbf{r})d^3 x\), the value of \(U(\mathbf{q})\) for \(\mathbf{q} = 0\).
+
+Similarly, in the second term we write
+\begin{equation*}\archiveformula{e^{i P (X_{1} - X_{2})} = e^{i P (X_{1} - X_{2})} e^{i P (X_{2} - X_{4})} e^{i P (X_{4} - X_{2})}}\end{equation*}
+and, after changing to integration with respect to \(X_{1} - X_{3}, X_{3} - X_{4}, X_{4} - X_{2}\), obtain
+\begin{equation*}\archiveformula{- G_{\alpha \gamma}^{(0)} (P) \int G_{\gamma \delta}^{(0)} (X) U (X) e^{i P X} d^{4} X. G_{\delta \beta}^{(0)} (P).}\end{equation*}
+
+The remaining integral is expressed in terms of the Fourier components of \(G_{\gamma\delta}^{(0)}\) and U by means of the formula for the Fourier components of the product of two functions \(^{2}\)
+\begin{equation*}\archiveformula{\int f (X) g (X) e^{i P X} d^{4} X = \int f (P_{1}) g (P - P_{1}) d^{4} P_{1} / (2 \pi)^{4}.}\tag{13.11}\label{eq:13.11}\end{equation*}
+
+† Though using for convenience a four-dimensional terminology in the discussion and notation, we must reiterate that it is entirely unconnected with relativistic invariance.
+
+\archivenote{\(\int f(X)g(X)e^{iP X}d^4 X = \int f(P_1)g(P_2)e^{i(P - P_1 - P_2)}d^4 Xd^4 P_1d^4 P_2 / (2\pi)^4.\)}
+
+\archivenote{\(^{*}\) To prove this formula, we must substitute on the left the functions \(f(X)\) and \(g(X)\) as Fourier expansions:}
+
+% Source PDF p. 61
+Thus the first-order correction to the Green's functions in the momentum representation is finally
+\begin{equation*}\archiveformula{\begin{array}{c} i G_{\alpha \beta}^{(1)} (P) = i n^{(0)} U (0) G_{\alpha \gamma}^{(0)} (P) G_{\gamma \beta}^{(0)} (P) - \\ - \int G_{\alpha \gamma}^{(0)} (P) G_{\gamma \delta}^{(0)} (P_{1}) G_{\delta \beta}^{(0)} (P) U (\mathbf{p} - \mathbf{p}_{1}) d^{4} P_{1} / (2 \pi)^{4}. \end{array}}\tag{13.12}\label{eq:13.12}\end{equation*}
+
+Each of the two terms in \eqref{eq:13.12} corresponds to a particular Feynman diagram, and this equation may be written
+
+\archiveimage{0.552}{p0061-1003.jpg}
+
+(13.13)
+
+The points of intersection of lines are called vertices of the diagram. Each diagram has 2n vertices, where n is the order of the perturbation theory. At each vertex, two continuous lines and one broken line meet. To each continuous line is attached its "4-momentum" P in the direction shown by the arrow (and the direction of the arrows is unchanged along each continuous sequence of such lines). To each broken line is attached a 4-momentum Q; for these lines, conventionally any direction of the arrow may be chosen. \(^{†}\) The "conservation of 4-momentum" holds at the vertices of the diagram: the sum of the 4-momentum for the ingoing lines is equal to that for the outgoing lines at each vertex. Each vertex also has a particular spin index \(\alpha\). Each diagram has two external lines (one ingoing and one outgoing), whose 4-momentum is the argument of the required Green's function \(iG_{\alpha\beta}(P)\); these two lines also have the spin indices \(\alpha\) and \(\beta\) of that function. The remaining lines in the diagram are called internal lines.
+
+The analytical form of the terms corresponding to each diagram is deduced from the following rules:
+
+1. Each continuous line between vertices \(\alpha\) and \(\beta\) is associated with the factor \(iG_{\alpha \beta}^{(0)}(P)\), and each broken line with the factor \(-iU(Q)\). A closed loop with one vertex is associated with the factor \(n^{(0)}(\mu)\).
+
+The integration over \(d^{4}X\) is effected by the formula
+\begin{equation*}\archiveformula{e^{i P X} d^{4} X = (2 \pi)^{4} \delta^{4} (P),}\end{equation*}
+where the "four-dimensional" delta function \(\delta^{(4)}\) is defined as the product of delta functions of the components of the "4-vector" \(P\). The resulting factor \(\delta^{(4)}(P - P_1 - P_2)\) is removed by integration over \(d^4 P_2\), and we have the right-hand side of \eqref{eq:13.11}.
+
+† The “time” components of the 4-vectors \(Q = (q_0, \mathbf{q})\) are in general non-zero, but the function \(U(Q)\) is independent of \(q_0\) by the definition \eqref{eq:13.10}. The arbitrariness of the direction of the broken line arises because the function \(U(-Q) = U(Q)\) is even.
+
+% Source PDF p. 62
+2. At each vertex, the conservation of 4-momentum holds. There is integration over \(d^4 P / (2\pi)^4\) for the 4-momentum of internal lines that are left indeterminate. At each vertex there is summation over a pair of dummy spin indices, one from each of the adjacent \(G^{(0)}\) factors.
+
+3. The common factor of the diagram in \(iG_{\alpha\beta}\) is \((-1)^{L}\), where L is the number of closed loops of continuous lines with more than one vertex in the diagram.
+
+This last rule arises as follows. A closed loop with \(k (>1)\) vertices comes from the contraction of \(\psi\) operators in the form
+\begin{equation*}\archiveformula{\underbrace {\Psi_{1}^{+} \widehat {\Psi_{1}} \Psi_{2}^{+} \widehat {\Psi_{2}} \dots \widehat {\Psi_{k}^{+}} \Psi_{k}}_{}}\end{equation*}
+
+Here, the contractions equal \(iG_{12}^{(0)}, \ldots, iG_{k-1,k}^{(0)}\), and finally \(-iG_{kl}^{(0)}\). For loops with one vertex, the correct sign is already obtained by the presence of \(n^{(0)}\) from rule 1.
+
+As an example, here is a set of diagrams giving the second-order correction to the Green's functions:
+
+\archiveimage{0.839}{p0062-1021.jpg}
+
+(13.14)
+
+Lastly, let us return to Wick's theorem and prove it in the "macroscopic limit" (i.e. as \(V \to \infty\) or, equivalently for a given density of the system, as \(N \to \infty\) ), which is the only important case in statistical applications.
+
+Let us consider, for example, the averaged product of four \(\psi\) operators, of the type
+\begin{equation*}\archiveformula{\langle \hat{\Psi}_{01} \hat{\Psi}_{02} \hat{\Psi}_{03}^{+} \hat{\Psi}_{04}^{+} \rangle = \frac{1}{V^{2}} \sum_{\mathbf{p}_{1} \dots \mathbf{p}_{4}} \left\langle \hat{a}_{\mathbf{p}_{1}} \hat{a}_{\mathbf{p}_{2}} \hat{a}_{\mathbf{p}_{3}}^{+} \hat{a}_{\mathbf{p}_{4}}^{+} \right\rangle \exp (\dots);}\tag{13.15}\label{eq:13.15}\end{equation*}
+% Source PDF p. 63
+the \(\psi\) operators are in the form \eqref{eq:9.3}, and the obvious but lengthy exponents are omitted. In this sum, the only non-zero terms are those containing equal numbers of operators \(\hat{a}_{\mathfrak{p}}\) and \(\hat{a}_{\mathfrak{p}}^{+}\) with the same values of the momenta. They include terms in which the momenta are equal in pairs, e.g. \(\mathbf{p}_1 = \mathbf{p}_4\) and \(\mathbf{p}_2 = \mathbf{p}_3\). These correspond to the paired contraction
+\begin{equation*}\archiveformula{\widehat {\Psi_{01} \Psi_{02} \Psi_{03}^{+} \Psi_{04}^{+}}}\end{equation*}
+and are expressed by a sum of the form
+\begin{equation*}\archiveformula{\frac{1}{V^{2}} \sum_{\mathbf{p}_{1}, \mathbf{p}_{2}} \left\langle \hat{a}_{\mathbf{p}_{1}} \hat{a}_{\mathbf{p}_{1}}^{+} \right\rangle \left\langle \hat{a}_{\mathbf{p}_{2}} \hat{a}_{\mathbf{p}_{2}}^{+} \right\rangle \exp (\dots).}\end{equation*}
+
+In the limit \(V \to \infty\), the summation over \(\mathbf{p}_1\) and \(\mathbf{p}_2\) is replaced by integration over \(V^2 d^3 p_1 d^3 p_2 / (2\pi)^8\); the volume \(V\) cancels, and the expression remains finite. In the sum \eqref{eq:13.15}, terms with \(\mathbf{p}_1 = \mathbf{p}_2 = \mathbf{p}_3 = \mathbf{p}_4\) are also non-zero; they form a sum
+\begin{equation*}\archiveformula{\frac{1}{V^{2}} \sum_{\mathbf{p}} \left\langle \hat{a}_{\mathbf{p}} \hat{a}_{\mathbf{p}} \hat{a}_{\mathbf{p}}^{+} \hat{a}_{\mathbf{p}}^{+} \right\rangle \exp (\dots),}\end{equation*}
+but after the change to integration one factor 1/V remains, and this expression vanishes in the limit \(V \rightarrow \infty\).
+
+This is clearly a general result: in the limit \(V \to \infty\), only the results of paired contractions are non-zero in the mean value of a product of \(\psi\) operators.
+
+In the proof given, no essential use has been made of the fact that the averaging is with respect to the ground state, and it therefore remains valid for averaging with respect to any quantum state of the system.

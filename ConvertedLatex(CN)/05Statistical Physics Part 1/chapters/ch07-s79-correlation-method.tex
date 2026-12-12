@@ -1,0 +1,63 @@
+\setcounter{section}{78}\section{关联函数方法}\label{sec:79}
+
+% Source PDF p. 229
+上节所述的德拜－休克尔方法的优点在于物理上简单明了。另一方面，其主要缺点在于不能推广到计算关于浓度的高级近似。因此，我们还要简短地叙述一下由 H. H. 博戈留波夫(1946)提出的另一种方法，它虽然比较复杂，但是在原则上可供计算热力学量展开式的后续项。
+
+这种方法以考虑几个原子同时在空间几个给定点位置之间的所谓关联函数为基础. 关联函数中最简单也是最重要的是二体关联函数 \(w_{ab}\), 它正比于同时在空间给定的两点 \(\pmb{r}_a\) 和 \(\pmb{r}_b\) 发现两个粒子(离子)的概率(两个离子 \(a\) 和 \(b\) 可以同种, 也可以不同种). 由于气体的各向同性和均匀性, 这个函数当然只与 \(r = |\pmb{r}_b - \pmb{r}_a|\) 有关. 我们适当选取函数 \(w_{ab}\) 的归一因子, 使得在 \(r \to \infty\) 时它趋于1.
+
+如果函数 \(w_{ab}\) 已知, 所求的能量 \(E_{corr}\) 可以用如下显而易见的公式积分求出\footnote{当然，该公式本身与粒子相互作用的库仑特征无关，只假定了二体性.}
+\begin{equation*}\archiveformula{E_{\text{ corr }} = \frac{1}{2 V^{2}} \sum_{a, b} N_{a} N_{b} \iint u_{a b} w_{a b} \mathrm{d} V_{a} \mathrm{d} V_{b},}\tag{79.1}\label{eq:79.1}\end{equation*}
+式中求和遍及所有种类的离子, 而 \(u_{ab}\) 是相距为 r 的一对离子的库仑相互作用能.
+
+根据吉布斯分布公式, 函数 \(w_{ab}\) 由下式给出:
+\begin{equation*}\archiveformula{w_{a b} = \frac{1}{V^{N - 2}} \int \exp \frac{F - F_{\mathrm{id}} - U}{T} \mathrm{d} V_{1} \mathrm{d} V_{2} \dots \mathrm{d} V_{N - 2},}\tag{79.2}\label{eq:79.2}\end{equation*}
+式中 \(U\) 是所有离子的库仑相互作用能，而积分遍及除两个给定离子以外的所有其余离子的坐标.为了近似计算这个积分，可以利用下面的方法
+
+把等式\eqref{eq:79.2}对离子 \(b\) 的坐标求导数，
+\begin{equation*}\archiveformula{\frac{\partial w_{a b}}{\partial \boldsymbol{r}_{b}} = - \frac{w_{a b}}{T} \frac{\partial u_{a b}}{\partial \boldsymbol{r}_{b}} - \frac{1}{V T} \sum_{c} N_{c} \int \frac{\partial u_{b c}}{\partial \boldsymbol{r}_{b}} w_{a b c} d V_{c},}\tag{79.3}\label{eq:79.3}\end{equation*}
+
+\archivenote{① 这种方法不可用于从\eqref{eq:78.11}变换到\eqref{eq:78.12}，因为能量\eqref{eq:78.11}没有采用这时要求的变量 \(S\) 和 \(V\) 来表示.}
+
+% Source PDF p. 230
+式中后一项的求和遍及离子的所有种类, 而 \(w_{abc}\) 是三体关联函数, 与 \eqref{eq:79.2} 类似, 定义如下:
+\begin{equation*}\archiveformula{w_{a b c} = \frac{1}{V^{N - 3}} \int \exp \frac{F - F_{\mathrm{id}} - U}{T} \mathrm{d} V_{1} \mathrm{d} V_{2} \dots \mathrm{d} V_{N - 3}.}\end{equation*}
+
+假设气体足够稀薄,并且只考虑一级项,就可以用二体关联函数来表示三体关联函数.实际上,忽略去所有三个离子同时相互靠近的可能性,有
+\begin{equation*}\archiveformula{\boldsymbol{w}_{a b c} = \boldsymbol{w}_{a b} \boldsymbol{w}_{b c} \boldsymbol{w}_{a c}.}\end{equation*}
+
+在同样的近似下,我们可以认为,即使一对粒子也不会彼此近到使 \(w_{ab}\) 明显地与1不同.引入小量
+\begin{equation*}\archiveformula{\omega_{a b} = w_{a b} - 1}\tag{79.4}\label{eq:79.4}\end{equation*}
+
+并忽略它们的高次幂,可以写出
+\begin{equation*}\archiveformula{w_{a b c} = \omega_{a b} + \omega_{b c} + \omega_{a c} + 1.}\tag{79.5}\label{eq:79.5}\end{equation*}
+
+把该式代入\eqref{eq:79.3}右边的积分, 只有含 \(\omega_{ac}\) 的项留下, 其它项由于气体的各向同性而恒等于 0. 在\eqref{eq:79.3}式右边的第一项中令 \(w_{ab}=1\) 已足够. 因此,
+\begin{equation*}\archiveformula{\frac{\partial \omega_{a b}}{\partial \boldsymbol{r}_{b}} = - \frac{1}{T} \frac{\partial u_{a b}}{\partial \boldsymbol{r}_{b}} - \frac{1}{T V} \sum_{c} N_{c} \int \omega_{a c} \frac{\partial u_{b c}}{\partial \boldsymbol{r}_{b}} d V_{c}.}\end{equation*}
+
+现在对这个等式的两边取散度,并考虑到
+\begin{equation*}\archiveformula{u_{a b} = \frac{z_{a} z_{b} e^{2}}{r}, \quad r = r_{b} - r_{a},}\end{equation*}
+
+以及熟知的公式
+\begin{equation*}\archiveformula{\Delta \frac{1}{r} = - 4 \pi \delta(r),}\end{equation*}
+
+由于出现 \(\delta\) 函数, 后面的积分变得很容易, 我们得到
+\begin{equation*}\archiveformula{\Delta \omega_{a b} (\boldsymbol{r}) = \frac{4 \pi z_{a} z_{b} e^{2}}{T} \delta(\boldsymbol{r}) + \frac{4 \pi e^{2} z_{b}}{T V} \sum_{c} N_{c} z_{c} \omega_{a c} (\boldsymbol{r}).}\tag{79.6}\label{eq:79.6}\end{equation*}
+
+可以寻求该方程组如下形式的解
+\begin{equation*}\archiveformula{\omega_{a b} (\boldsymbol{r}) = z_{a} z_{b} \omega (\boldsymbol{r}),}\tag{79.7}\label{eq:79.7}\end{equation*}
+
+于是方程组化成单一的方程
+\begin{equation*}\archiveformula{\Delta \omega (\boldsymbol{r}) - \varkappa^{2} \omega (\boldsymbol{r}) = \frac{4 \pi e^{2}}{T} \delta(\boldsymbol{r}).}\tag{79.8}\label{eq:79.8}\end{equation*}
+
+这个最后的方程与德拜-休克尔方法中的方程\eqref{eq:78.7}有相同的形式(\eqref{eq:79.8}中含有 \(\delta\) 函数的一项,相当于加在\eqref{eq:78.7}中函数 \(\varphi(r)\) 上的在 \(r\to 0\) 时的边界条件).方程\eqref{eq:79.8}的解为
+\begin{equation*}\archiveformula{\omega (r) = - \frac{e^{2}}{T} \frac{\mathrm{e}^{- x r}}{r},}\tag{79.9}\label{eq:79.9}\end{equation*}
+
+它决定等离子体的二体关联函数.
+
+% Source PDF p. 231
+如果计算能量, 现在只需把\eqref{eq:79.4}、\eqref{eq:79.7}、\eqref{eq:79.9}中的 \(w_{ab}\) 代入\eqref{eq:79.1}. 变换到对两个粒子相对坐标的积分, 我们求得
+\begin{equation*}\archiveformula{E_{\text{ corr }} = - \frac{V}{2} \sum_{a, b} n_{a} n_{b} \int_{0}^{\infty} \frac{z_{a} z_{b} e^{2}}{r} \frac{z_{a} z_{b} e^{2}}{T r} \mathrm{e}^{- x r} 4 \pi r^{2} \mathrm{d} r}\end{equation*}
+
+(由于等离子体的电中性条件, \(w_{ab}\) 中的1这一项对能量没有贡献).进行积分后,回到原先的结果\eqref{eq:78.11}.
+
+在下一级近似中,计算变得很繁.特别是,假设\eqref{eq:79.5}现在已不充分,必须引入三体关联函数,它们已经不能化为二体关联函数了.对于它们可得到类似于\eqref{eq:79.3}的方程,但现在含有四体关联函数,然而,在给定的(二级)近似下它们可化为三体关联函数 ①.

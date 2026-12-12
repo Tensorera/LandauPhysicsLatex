@@ -1,0 +1,37 @@
+\archiveproblems{习题}
+
+% Source PDF p. 299
+按照如下定义引入三维矢量 E, D 和反对称三维张量 \(B_{\alpha\beta}\) 和 \(H_{\alpha\beta}\):
+\begin{equation*}\archiveformula{\begin{array}{l l} {E_{\alpha} = F_{0 \alpha},} & {B_{\alpha \beta} = F_{\alpha \beta},} \\ {D^{\alpha} = - \sqrt{g_{00}} F^{0 \alpha},} & {H^{\alpha \beta} = \sqrt{g_{00}} F^{\alpha \beta}.} \end{array}}\tag{1}\end{equation*}
+
+写出给定引力场中的三维形式的麦克斯韦方程组（在带有度规 \(\gamma_{\alpha \beta}\) 的三维空间中）.
+
+\noindent \textbf{解：}上面引入的各量是不独立的. 写出方程式
+\begin{equation*}\archiveformula{F_{0 \alpha} = g_{0 l} g_{\alpha m} F^{l m}, \quad F^{\alpha \beta} = g^{\alpha l} g^{\beta m} F_{l m},}\end{equation*}
+
+并引入三维度规张量 \(\gamma_{\alpha \beta} = -g_{\alpha \beta} + hg_{\alpha}g_{\beta}\) （ \(g\) 和 \(h\) 来自\eqref{eq:88.11}），并应用公式\eqref{eq:84.9}和\eqref{eq:84.12}，我们得到：
+\begin{equation*}\archiveformula{D_{\alpha} = \frac{E_{\alpha}}{\sqrt{h}} + g^{\beta} H_{\alpha \beta}, \quad B^{\alpha \beta} = \frac{H^{\alpha \beta}}{\sqrt{h}} + g^{\beta} E^{\alpha} - g^{\alpha} E^{\beta}.}\tag{2}\end{equation*}
+
+引入矢量 B, H, 它们分别与张量 \(B_{\alpha\beta}\) 和 \(H_{\alpha\beta}\) 对偶, 按照定义
+\begin{equation*}\archiveformula{B^{\alpha} = - \frac{1}{2 \sqrt{\gamma}} e^{\alpha \beta \gamma} B_{\beta \gamma}, H_{\alpha} = - \frac{1}{2} \sqrt{\gamma} e_{\alpha \beta \gamma} H^{\beta \gamma}}\tag{3}\end{equation*}
+
+(对比 \hyperref[sec:88]{\S~88} 习题 1 的脚注); 引入负号的目的是为了使得伽利略坐标系中的矢量 H 和 B 等同于通常的磁场强度). 那么 (2) 式可以写成下面的形式
+\begin{equation*}\archiveformula{\boldsymbol{D} = \frac{\boldsymbol{E}}{\sqrt{h}} + \boldsymbol{H} \times \boldsymbol{g}, \quad \boldsymbol{B} = \frac{\boldsymbol{H}}{\sqrt{h}} + \boldsymbol{g} \times \boldsymbol{E}.}\tag{4}\end{equation*}
+
+将定义（1）引入\eqref{eq:90.2}式，我们得到方程
+\begin{equation*}\archiveformula{\frac{\partial B_{\alpha \beta}}{\partial x^{\gamma}} + \frac{\partial B_{\gamma \alpha}}{\partial x^{\beta}} + \frac{\partial B_{\beta \gamma}}{\partial x^{\alpha}} = 0,}\end{equation*}
+\begin{equation*}\archiveformula{\frac{\partial B_{\alpha \beta}}{\partial x^{0}} + \frac{\partial E_{\alpha}}{\partial x^{\beta}} - \frac{\partial E_{\beta}}{\partial x^{\alpha}} = 0,}\end{equation*}
+或者，过渡到（3）式中的对偶量
+\begin{equation*}\archiveformula{\operatorname{div} \boldsymbol{B} = 0, \quad \operatorname{rot} \boldsymbol{E} = - \frac{1}{c \sqrt{\gamma}} \frac{\partial}{\partial t} (\sqrt{\gamma} \boldsymbol{B})}\tag{5}\end{equation*}
+
+\((x^{0} = ct\) ；算符 \(\operatorname{rot}\) 和 \(\operatorname{div}\) 的定义见 \hyperref[sec:88]{\S~88} 习题1的脚注）。类似地，我们从 \eqref{eq:90.6} 中得到方程
+\begin{equation*}\archiveformula{\begin{array}{c} \frac{1}{\sqrt{\gamma}} \frac{\partial}{\partial x^{\alpha}} (\sqrt{\gamma} D^{\alpha}) = 4 \pi \rho , \\ \frac{1}{\sqrt{\gamma}} \frac{\partial}{\partial x^{\beta}} (\sqrt{\gamma} H^{\alpha \beta}) + \frac{1}{\sqrt{\gamma}} \frac{\partial}{\partial x^{0}} (\sqrt{\gamma} D^{\alpha}) = - 4 \pi \rho \frac{\mathrm{d} x^{\alpha}}{\mathrm{d} x^{0}}, \end{array}}\end{equation*}
+% Source PDF p. 300
+或者用三维的矢量表示：
+\begin{equation*}\archiveformula{\operatorname{div} \boldsymbol{D} = 4 \pi \rho , \quad \operatorname{rot} \boldsymbol{H} = \frac{1}{c \sqrt{\gamma}} \frac{\partial}{\partial t} (\sqrt{\gamma} \boldsymbol{D}) + \frac{4 \pi}{c} \boldsymbol{s},}\tag{6}\end{equation*}
+其中 s 是分量为 \(s^{\alpha} = \rho dx^{\alpha}/dt\) 的矢量.
+
+我们同样将连续性方程\eqref{eq:90.5}写成三维形式
+\begin{equation*}\archiveformula{\frac{1}{\sqrt{\gamma}} \frac{\partial}{\partial t} (\sqrt{\gamma} \rho) + \operatorname{div} s = 0.}\tag{7}\end{equation*}
+
+读者应注意到方程（5），（6）与物质介质中电磁场的麦克斯韦方程组的相似性（当然，纯粹是形式上的）。特别地，在静态引力场中，包含对时间的导数的各项中的 \(\sqrt{\gamma}\) 会消失，而关系式（4）化简为 \(D = E / \sqrt{h}, B = H / \sqrt{h}\) 。可以说，在对电磁场的影响这一方面，静态引力场起着介电常数和磁导率为 \(\varepsilon = \mu = 1 / \sqrt{h}\) 的介质的作用。

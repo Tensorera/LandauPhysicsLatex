@@ -1,0 +1,77 @@
+## 题面
+
+> [中文第 9 卷 · §29 · 第 2 题 · 原书 PDF 第 117 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch03-ex-s29-problems.tex) / [英文第 9 卷 · §29 · 第 2 题 · 原书 PDF 第 126 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch03-ex-s29-problems.tex)
+
+求直线形涡线微振动的色散律（W. Thomson，1880）。沿用前题的细涡线近似，涡核尺度为 $a$，环量为 $2\pi\kappa$。在对数精度下，弯曲线元的局部诱导速度沿副法线，大小为 $\kappa\ln(\lambda/a)/(2R_{\mathrm c})$，其中 $R_{\mathrm c}$ 为局部曲率半径，$\lambda$ 为曲率变化的外尺度。
+
+## 解答
+
+### 解题思路
+
+让未扰动的涡线沿 $z$ 轴，用横向位移的二阶空间导数表示曲率。自诱导速度沿副法线，在线性近似下会把横向曲率向量旋转 $90^\circ$，所以应联立两个横向分量来求频率。
+
+### 建立横向位移的线性方程
+
+取 $+z$ 为涡线方向，使 $\kappa>0$。将涡线位置写成 $\boldsymbol R(z,t)=z\hat{\boldsymbol z}+\boldsymbol r(z,t)$，其中 $\boldsymbol r=(x,y,0)$ 且 $|\partial_z\boldsymbol r|\ll1$。若用 $l$ 表示弧长，则曲率向量为 $\partial_l^2\boldsymbol R=\hat{\boldsymbol n}/R_{\mathrm c}$。线性化时，$\partial_l$ 可换成 $\partial_z$，切向可取为 $\hat{\boldsymbol z}$，故
+
+$$
+\frac{\hat{\boldsymbol b}}{R_{\mathrm c}}
+=\hat{\boldsymbol t}\times\frac{\partial^2\boldsymbol R}{\partial l^2}
+\simeq \hat{\boldsymbol z}\times\partial_z^2\boldsymbol r.
+$$
+
+对波数为 $k$ 的单色振动，相隔约 $1/|k|$ 的线元已经有明显的相位差，因此在对数精度下取 $\lambda\sim1/|k|$。线元随局部流速运动，横向运动方程为
+
+$$
+\partial_t\boldsymbol r
+=\frac{\kappa}{2}\ln\frac{1}{a|k|}
+\,\hat{\boldsymbol z}\times\partial_z^2\boldsymbol r.
+$$
+
+### 求频率和极化
+
+设 $\boldsymbol r=\operatorname{Re}[(X,Y,0)e^{i(kz-\omega t)}]$，并记 $\Omega_k=(\kappa k^2/2)\ln(1/(a|k|))$。由 $\hat{\boldsymbol z}\times(X,Y,0)=(-Y,X,0)$，得到
+
+$$
+-i\omega X=\Omega_kY,\qquad
+-i\omega Y=-\Omega_kX.
+$$
+
+消去 $Y$ 得 $\omega^2=\Omega_k^2$。因此，长波区 $a|k|\ll1$ 的开尔文波正频率色散律为
+
+$$
+\boxed{\omega(k)\simeq\frac{\kappa k^2}{2}
+\ln\frac{1}{a|k|}}.
+$$
+
+正频率分支满足 $Y=-iX$，两个横向分量相差四分之一周期，构成圆偏振。对于实位移，负频率分量由正频率分量取复共轭并同时反转 $k$ 得到。$k\to0$ 时 $\omega\to0$，符合整条直涡线作均匀横向平移时曲率为零的情形。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. We take the line of the filament as the z-axis, and let $\mathbf{r} = (x, y)$ be a vector giving the displacement of points on the filament when it vibrates; r is a function of z and the time t, of the form $\exp[i(kz - \omega t)]$ . The velocity of points on the filament is given by formula (4), with $\lambda$ here taken as the wavelength of the vibrations ( $\lambda \sim 1/k$ ):
+
+$$
+\mathbf {v} = d \mathbf {r} / d t = - i \omega \mathbf {r} = \frac {1}{2} \varkappa \log \frac {1}{a k} \frac {\mathbf {b}}{R _ {0}}.
+$$
+
+The binormal vector $\mathbf{b} = t \times \mathbf{n}$ , where $t$ and $\mathbf{n}$ are unit vectors along the tangent and the principal normal to the curve. According to a well-known formula of differential geometry, $d^{2}\mathbf{r}/dl^{2} = \mathbf{n}/R_{0}$ , where $l$ is the length measured along the curve. For small vibrations, the filament is only slightly curved, and we can therefore take $l \approx z$ and $t = t_{z}$ (a unit vector along the $z$ -axis); then
+
+$$
+\mathbf {b} / R _ {0} \approx \mathbf {t} _ {z} \times d ^ {2} \mathbf {r} / d z ^ {2} = - k ^ {2} \mathbf {t} _ {z} \times \mathbf {r}.
+$$
+
+The equation of motion of the filament is then
+
+$$
+- i \omega \mathbf {r} = - \frac {1}{2} \varkappa k ^ {2} \mathbf {t} _ {s} \times \mathbf {r} \log (1 / a k).
+$$
+
+On expansion, this gives two linear homogeneous equations for x and y; equating the determinant to zero, we get the required relation between $\omega$ and k:
+
+$$
+\omega = \frac {1}{2} \varkappa k ^ {2} \log (1 / a k).
+$$
+
+---

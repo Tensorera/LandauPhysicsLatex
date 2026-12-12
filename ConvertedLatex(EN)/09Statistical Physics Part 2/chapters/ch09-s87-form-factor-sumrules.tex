@@ -1,0 +1,74 @@
+\setcounter{section}{86}\section{Summation rules for the form factor}\label{sec:87}
+
+% Source PDF p. 374
+The dynamic form factor satisfies certain integral (with respect to the frequencies \(\omega\) ) relations called summation rules.
+
+The derivation of one of these is based on the commutation rule between the operators \(\hat{n}_{\mathbf{k}}(t)\) and \(\hat{n}_{\mathbf{k}}(t)\). The commutator of Heisenberg operators taken at the same instant is the same as that of the Schrödinger operators \(\hat{n}_{k}\) and \(\hat{n}_{k}\). The operator \(\hat{n}_{k}\) is determined by \eqref{eq:86.9}, and the required commutator is
+% Source PDF p. 375
+\begin{equation*}\archiveformula{\hat{n}_{\mathbf{k}} \hat{n}_{\mathbf{k}}^{+} - \hat{n}_{\mathbf{k}}^{+} \hat{n}_{\mathbf{k}} = - (i \hbar / m) k^{2} N,}\tag{87.1}\label{eq:87.1}\end{equation*}
+where m is the mass of a liquid particle.\footnote{The calculation of this commutator is the same as the calculation used in QM §149 in deriving the summation rule (149.5); the number of electrons Z is here replaced by the total number of liquid particles N.}
+
+We start from the expression for the component of the Fourier expansion of the function \(\sigma(t, r)\) with respect to the coordinates only:
+\begin{equation*}\archiveformula{\bar{n} \sigma (t, k) = \int e^{- i \mathbf{k}. (\mathbf{r}_{1} - \mathbf{r}_{2})} \left\langle \delta \hat{n} \left(t_{1}, \mathbf{r}_{1}\right) \delta \hat{n} \left(t_{2}, \mathbf{r}_{2}\right) \right\rangle d^{3} \left(x_{1} - x_{2}\right).}\end{equation*}
+
+Since the integrand depends only on \(r_{1}-r_{2}\), we replace the integration over \(d^{3}(x_{1}-x_{2})\) by one over \(d^{3}x_{1}d^{3}x_{2}/V\); carrying out this integration within the averaging, we obtain
+\begin{equation*}\archiveformula{\sigma (t, k) = (1 / N) \left\langle \delta \hat{n}_{\mathbf{k}} (t_{1}) \delta \hat{n}_{- \mathbf{k}} (t_{2}) \right\rangle .}\tag{87.2}\label{eq:87.2}\end{equation*}
+
+We calculate the derivative \(\partial \sigma(t, k) / \partial t\) at \(t = 0\). Since \(\sigma(t, k)\) depends only on the difference \(t = t_1 - t_2\),
+\begin{equation*}\archiveformula{\frac{\partial \sigma (t , k)}{\partial t} = \frac{1}{2} \left(\frac{\partial \sigma}{\partial t_{1}} - \frac{\partial \sigma}{\partial t_{2}}\right)}\end{equation*}
+and, after substitution of \eqref{eq:87.2},
+\begin{equation*}\archiveformula{\partial \sigma (t, k) / \partial t = (1 / 2 N) \left\langle \delta \hat{n}_{\mathbf{k}} (t_{1}) \delta \hat{n}_{- \mathbf{k}} (t_{2}) - \delta \hat{n}_{\mathbf{k}} (t_{1}) \delta \hat{n}_{- \mathbf{k}} (t_{2}) \right\rangle .}\end{equation*}
+
+Each of the two terms here depends only on the absolute value of the vector \(\mathbf{k}\), and we therefore replace \(\mathbf{k}\) by \(-\mathbf{k}\) in the second term. Then, putting \(t_1 = t_2\), and noting that \(\hat{n}_{-\mathbf{k}} = \hat{n}_{\mathbf{k}}^{+}\), we find that the difference in the angle brackets is equal to the commutator \eqref{eq:87.1}. Hence
+\begin{equation*}\archiveformula{[ \partial \sigma (t, k) / \partial t ]_{t = 0} = - (i \hbar / 2 m) k^{2}.}\end{equation*}
+
+On the other hand, expressing \(\sigma(t, k)\) as a Fourier integral with respect to frequencies, we have
+\begin{equation*}\archiveformula{[ \partial \sigma (t, k) / \partial t ]_{t = 0} = \left[ \frac{\partial}{\partial t} \int_{- \infty}^{\infty} e^{- i \omega t} \sigma (\omega , k) \frac{d \omega}{2 \pi} \right]_{t = 0} = - i \int_{- \infty}^{\infty} \omega \sigma (\omega , k) \frac{d \omega}{2 \pi}.}\end{equation*}
+
+Comparison of the two expressions for the derivative gives the required relation
+\begin{equation*}\archiveformula{\int_{- \infty}^{\infty} \omega \sigma (\omega , k) \frac{d \omega}{2 \pi} = \frac{\hbar k^{2}}{2 m}}\tag{87.3}\label{eq:87.3}\end{equation*}
+
+% Source PDF p. 376
+(G. Placzek 1952). It must be emphasized that this is valid for all k. When the classical limit ( \(\hbar \rightarrow 0\) ) of this expression is taken, the integral on the left must be written as
+\begin{equation*}\archiveformula{\int_{0}^{\infty} \omega [ \sigma (\omega , k) - \sigma (- \omega , k) ] \frac{d \omega}{2 \pi}}\end{equation*}
+and we must put, in accordance with \eqref{eq:86.14},
+\begin{equation*}\archiveformula{\sigma (\omega , k) - \sigma (- \omega , k) \approx (\hbar \omega / T) \sigma (\omega , k).}\end{equation*}
+
+The factor \(\hbar\) then cancels on each side, leaving
+\begin{equation*}\archiveformula{\int_{0}^{\infty} \omega^{2} \sigma (\omega , k) \frac{d \omega}{2 \pi} = T k^{2} / 2 m.}\end{equation*}
+
+We can apply formula \eqref{eq:87.3} to a Bose liquid at \(T=0\), and consider the range of small \(k\). As \(k\to0\), the principal contribution to the integral comes from the delta-function peak in the form factor \(\sigma(\omega,k)\), which arises in \eqref{eq:86.13} from transitions creating one phonon; since there are no phonons in the ground state of the liquid, there are no transitions annihilating a phonon at \(T=0\). This term has the form \(A\delta(\omega-uk)\), where \(\hbar u k\) is the phonon energy ( \(u\) is the velocity of sound). Substituting it as \(\sigma(\omega,k)\) in \eqref{eq:87.3}, we find the coefficient \(A\), and the result is
+\begin{equation*}\archiveformula{\sigma (\omega , k) = (\pi \hbar k / m u) \delta(\omega - u k).}\tag{87.4}\label{eq:87.4}\end{equation*}
+
+Integration of this according to formula \eqref{eq:86.7} gives the static form factor
+\begin{equation*}\archiveformula{\sigma (k) = \hbar k / 2 m u}\tag{87.5}\label{eq:87.5}\end{equation*}
+
+(R. P. Feynman 1954). † Since this formula relates to the range of small k, its Fourier transformation gives the asymptotic expression for the correlation function at large r:
+\begin{equation*}\archiveformula{v (r) = - \hbar / 2 \pi^{2} m u r^{4};}\tag{87.6}\label{eq:87.6}\end{equation*}
+this may be verified by means of the integral given in the last footnote to \hyperref[sec:83]{\S~83}. At \(T = 0\), formula \eqref{eq:87.6} is valid at arbitrarily large distances. At low but finite temperatures, it is valid up to distances \(r \sim \hbar u / T\), where the fluctuations cease to be purely quantum ones. At still greater distances, formula \eqref{eq:87.6} is replaced by an exponential decrease (if the contribution of the van der Waals forces is neglected; see \hyperref[sec:83]{\S~83}).†
+
+\archivenote{† Formula \eqref{eq:87.5}, written in the form \(\sigma(k)=\hbar^{2}k^{2}/2m\varepsilon(k)\), where \(\varepsilon(k)\) is the quasi-particle energy, is strictly valid only as \(k\to0\). As k increases, there are increasingly important contributions to \(\sigma(k)\) from transitions creating several quasi-particles. If this contribution is nevertheless neglected, we may suppose that the formula gives the relation between the form factor and the energy of the quasi-particles in a Bose liquid. The maximum of \(\sigma\) at \(k\sim1/a\) (where a is the interatomic distance in the liquid) corresponds to the “roton” minimum on the curve of \(\varepsilon(k)\).}
+
+% Source PDF p. 377
+Another summation rule can be obtained from the relation established in \hyperref[sec:86]{\S~86} between the form factor and a generalized susceptibility \(\alpha(\omega, k)\). This relation is given by \eqref{eq:86.20}, which for T = 0 (and \(\omega > 0\) ) becomes
+\begin{equation*}\archiveformula{\bar{n} \sigma (\omega , k) = 2 \hbar \operatorname{im} \alpha (\omega , k).}\tag{87.7}\label{eq:87.7}\end{equation*}
+
+According to the Kramers-Kronig formulae (see Part 1, (123.15)),
+\begin{equation*}\archiveformula{\operatorname{re} \alpha (\omega , k) = \frac{1}{\pi} \mathrm{P} \int_{- \infty}^{\infty} \frac{\operatorname{im} \alpha \left(\omega^{\prime} , k\right)}{\omega^{\prime} - \omega} d \omega^{\prime}.}\end{equation*}
+
+Putting here \(\omega = 0\), and noting that \(\alpha(0, k)\) is real,\footnote{The quantity \(\alpha(\omega=0,\mathbf{r})\) is real because of the general properties of the generalized susceptibility. Then the Fourier component \(\alpha(\omega=0,\mathbf{k})\) is real because \(\alpha(\omega,\mathbf{r})\) is an even function of r.} we get
+\begin{equation*}\archiveformula{\alpha (0, k) = \frac{2}{\pi} \int_{0}^{\infty} \frac{1}{\omega} \mathrm{im} \alpha (\omega , k) \frac{d \omega}{2 \pi}.}\tag{87.8}\label{eq:87.8}\end{equation*}
+
+In the limit \(k \rightarrow 0\),
+\begin{equation*}\archiveformula{\begin{array}{r l}\alpha (0, k \rightarrow 0)&= (\partial \bar{n} / \partial \mu)_{T = 0}\\&= \bar{n} (\partial \bar{n} / \partial P)_{T = 0}.\end{array}}\tag{87.9}\label{eq:87.9}\end{equation*}
+
+This follows because, in a static weak field U varying slowly in space, the equilibrium condition is \(\mu + U = constant\), so that the switching-on of the external field is equivalent to changing the chemical potential by -U. In the limit \(k \rightarrow 0\), we therefore have from \eqref{eq:86.18}
+\begin{equation*}\archiveformula{\begin{array}{r l} \delta \bar{n} & = - (\partial \bar{n} / \partial \mu) U \\ & \approx - U \int \alpha (0, \mathbf{r}_{1} - \mathbf{r}_{2}) d^{3} (x_{1} - x_{2}) \\ & = - U \alpha (0, k = 0), \end{array}}\end{equation*}
+whence \eqref{eq:87.9} follows.
+
+Thus, combining the formulae \eqref{eq:87.7}-\eqref{eq:87.9}, we find the following summation rule for the form factor of a liquid at \(T = 0\):
+\begin{equation*}\archiveformula{\frac{1}{\pi \hbar} \int_{0}^{\infty} \sigma (\omega , k \rightarrow 0) \frac{d \omega}{\omega} = \frac{\partial \bar{n}}{\partial P}}\tag{87.10}\label{eq:87.10}\end{equation*}
+
+(D. Pines and P. Nozières 1958).
+
+\archivenote{† The correlation function \eqref{eq:87.6} is negative (corresponding to repulsion between particles), unlike that of an ideal Bose gas, which is positive (see Part 1, §117). In this connection it may be recalled (\hyperref[sec:25]{\S~25}) that in a slightly non-ideal Bose gas the energy spectrum has the phonon form only at \(k \ll mu/\hbar\) (with \(\hbar/mu \gg a\) ). The corresponding distances \(r \sim 1/k \gg \hbar/mu\), so that in the transition to an ideal gas ( \(u \to 0\) ) the range of applicability of \eqref{eq:87.6} moves away to infinity.}

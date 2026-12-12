@@ -1,0 +1,40 @@
+\archiveproblems{习题}
+
+% Source PDF p. 146
+设有一周期性微扰(呈\eqref{eq:40.6}形式)，其频率 \(\omega\) 满足 \(E_{m}^{(0)} - E_{n}^{(0)} = \hbar (\omega +\varepsilon)\) \(\varepsilon\) 是一个小量.求薛定谔方程第 \(n\) 个解和第 \(m\) 个解受这种周期微扰后的改变量
+
+\noindent \textbf{解:}本节所讲的方法在这里不适用,因为\eqref{eq:40.9}式中的 \(a_{mn}^{(1)}\) 系数现在变得太大.我们要从精确方程\eqref{eq:40.3}重新出发,该式中的 \(V_{mk}(t)\) 由\eqref{eq:40.8}式给出.很明显,\eqref{eq:40.3}式右边的各个求和项中,最重要的贡献是来自这样一些项,这些项中的时间关系由微小频率 \(\omega_{mn}-\omega\) 所确定,略去所有其它各项后,我们得到以下两个联立方程:
+\begin{equation*}\archiveformula{\mathrm{i} \hbar \frac{\mathrm{d} a_{m}}{\mathrm{d} t} = F_{m n} \mathrm{e}^{\mathrm{i} (\omega_{m n} - \omega) t} a_{n} = F_{m n} \mathrm{e}^{\mathrm{i} \varepsilon t} a_{n},}\end{equation*}
+\begin{equation*}\archiveformula{\mathrm{i} \hbar \frac{\mathrm{d} a_{n}}{\mathrm{d} t} = F_{m n}^{*} \mathrm{e}^{- \mathrm{i} \varepsilon t} a_{m}.}\end{equation*}
+
+我们作下列替代
+% Source PDF p. 147
+\begin{equation*}\archiveformula{a_{n} \mathrm{e}^{\mathrm{i} \varepsilon t} = b_{n},}\end{equation*}
+
+得以下两个方程：
+\begin{equation*}\archiveformula{\mathrm{i} \hbar \dot{a}_{m} = F_{m n} b_{n}, \quad \mathrm{i} \hbar (\dot{b}_{n} - \mathrm{i} \varepsilon b_{n}) = F_{m n}^{*} a_{m}.}\end{equation*}
+
+消去 \(a_{m}\) 后，得
+\begin{equation*}\archiveformula{\ddot{b}_{n} - \mathrm{i} \varepsilon \dot{b}_{n} + | F_{m n} |^{2} b_{n} / \hbar^{2} = 0}\end{equation*}
+
+这个方程组的两套独立解可以取成
+\begin{equation*}\archiveformula{a_{n} = A \mathrm{e}^{\mathrm{i} \alpha_{1} t}, \quad a_{m} = - A \frac{\hbar \alpha_{1}}{F_{m n}^{*}} \mathrm{e}^{\mathrm{i} \alpha_{2} t}}\tag{1}\end{equation*}
+和
+\begin{equation*}\archiveformula{a_{n} = B \mathrm{e}^{- \mathrm{i} \alpha_{2} t}, \quad a_{m} = B \frac{\hbar \alpha_{2}}{F_{m n}^{*}} \mathrm{e}^{- \mathrm{i} \alpha_{1} t}}\tag{2}\end{equation*}
+其中的 A 和 B 都是常数(它们由归一化条件确定),式中应用了下列记号:
+\begin{equation*}\archiveformula{\alpha_{1} = - \frac{\varepsilon}{2} + \Omega , \alpha_{2} = \frac{\varepsilon}{2} + \Omega , \Omega = \sqrt{\frac{\varepsilon^{2}}{4} + | \eta |^{2}}, \eta = \frac{F_{m n}}{\hbar}.}\end{equation*}
+
+因此，在所给微扰的作用下，函数 \(\Psi_{n}^{(0)},\Psi_{m}^{(0)}\) 变成函数 \(a_{n}\Psi_{n}^{(0)} + a_{m}\Psi_{m}^{(0)}\) ，其中的 \(a_{n}\) 和 \(a_{m}\) 由(1)式及(2)式给出.
+
+假定该系统在起始时 \((t = 0)\) 处于 \(\Psi_{m}^{(0)}\) 态. 在随后时刻, 该系统就处于我们求得的两个函数的线性组合态 \(\Psi\) 中, 该组合态当 \(t = 0\) 时变成 \(\Psi_{m}^{(0)}\):
+\begin{equation*}\archiveformula{\Psi = \mathrm{e}^{\frac{\mathrm{i} \varepsilon t}{2}} \left(\cos \Omega t - \frac{\mathrm{i} \varepsilon}{2 \Omega} \sin \Omega t\right) \Psi_{m}^{(0)} - \frac{\mathrm{i} \eta^{*}}{\Omega} \mathrm{e}^{- \frac{\mathrm{i} \varepsilon t}{2}} \sin \Omega t \cdot \Psi_{n}^{(0)}.}\tag{3}\end{equation*}
+
+\(\pmb{\Psi}_{n}^{(0)}\) 前系数的模量平方为
+\begin{equation*}\archiveformula{\frac{| \eta |^{2}}{2 \Omega^{2}} (1 - \cos 2 \Omega t).}\tag{4}\end{equation*}
+
+这个式子给出了 \(t\) 时刻发现该系统处于 \(\Psi_{n}^{(0)}\) 态的概率. 我们看到这个概率是一个频率为 \(2\Omega\) 的周期函数, 概率值在 0 与 \(|\eta|^{2}/\Omega^{2}\) 之间变化.
+
+\(\varepsilon = 0\) 时（严格共振），(4)式所示的概率变成
+\begin{equation*}\archiveformula{\frac{1}{2} (1 - \cos 2 | \eta | t),}\end{equation*}
+
+它在0与1间周期性地变化；换句话说，该系统周期性地从 \(\Psi_{m}^{(0)}\) 态跃迁到 \(\Psi_{n}^{(0)}\) 态.

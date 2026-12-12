@@ -1,0 +1,98 @@
+\setcounter{section}{124}\section{散射的么正条件}\label{sec:125}
+
+% Source PDF p. 478
+任意场(不一定是有心力场)中的散射振幅都能满足来自一般物理要求的某些关系式.
+
+对任意场中的弹性散射讲来,波函数在远距离处的渐近式为
+\begin{equation*}\archiveformula{\psi \approx \mathrm{e}^{\mathrm{i} k r n \cdot n^{\prime}} + \frac{1}{r} f (n, n^{\prime}) \mathrm{e}^{\mathrm{i} k r}.}\tag{125.1}\label{eq:125.1}\end{equation*}
+
+这个公式与\eqref{eq:123.3}不同之处在于,现在的散射振幅依赖于两个单位矢量的方向,入射粒子的方向(n)以及散射粒子的方向 \((n')\),而不光是依赖于这两个方向的夹角.
+
+入射方向 n 不同的各种\eqref{eq:125.1}式的函数, 它们的任意线性组合仍代表某一可能的散射过程. 把\eqref{eq:125.1}式乘以任意系数 \(F(n)\) 并对 n 的各个方向(立体角元 do)积分后, 就能把这样的线性组合写成以下积分形式:
+\begin{equation*}\archiveformula{\int F (\boldsymbol{n}) \mathrm{e}^{\mathrm{i} k r \boldsymbol{n} \cdot \boldsymbol{n}^{\prime}} \mathrm{d} o + \frac{\mathrm{e}^{\mathrm{i} k r}}{r} \int F (\boldsymbol{n}) f (\boldsymbol{n}, \boldsymbol{n}^{\prime}) \mathrm{d} o.}\tag{125.2}\label{eq:125.2}\end{equation*}
+
+由于距离 r 任意大, 第一个积分中的因子 \(e^{ikrn \cdot n'}\) 是变矢量 n 的方向的急剧振荡函数. 因此该积分主要由指数极值 (此时 \(n = \pm n'\) ) 附近的 n 值所确定. 在 \(n = \pm n'\) 的邻域中, 因子 \(F(n) \approx F(\pm n')\) 可以拿出积分号外, 然后积分得\footnote{计算这个积分时可把积分路径弯向 \(\mu = \cos \theta\) 变量（ \(\theta\) 是 \(n\) 和 \(n'\) 间的夹角）的上半复平面，保持它的两端 \(\mu = \pm 1\) 不动。远离这两个端点时， \(\mathrm{e}^{\mathrm{i}k / \mu}\) 函数就很快地衰减。}:
+
+\archivenote{① 这个公式就是 \(\delta\) 函数的勒让德多项式展开，上式两边乘以 \(\sin \theta P_{l}(\cos \theta)\) 并对 \(\mathrm{d}\theta\) 积分后即可得到直接验证. 其中偶函数 \(\delta(x)\) 的积分式 \(\int_0^\infty \delta(x)\mathrm{d}x\) 取为 \(1/2\).}
+
+% Source PDF p. 479
+\begin{equation*}\archiveformula{2 \pi \mathrm{i} F (- n^{\prime}) \frac{\mathrm{e}^{- i k r}}{r} - 2 \pi \mathrm{i} F (n^{\prime}) \frac{\mathrm{e}^{i k r}}{r} + \frac{\mathrm{e}^{i k r}}{r} \int f (n, n^{\prime}) F (n) \mathrm{d} o.}\end{equation*}
+
+约去公共因子 \(2\pi \mathrm{i} / k\) ，上式可写成简洁的算符形式
+\begin{equation*}\archiveformula{\frac{\mathrm{e}^{- \mathrm{i} k r}}{r} F (- n^{\prime}) - \frac{\mathrm{e}^{\mathrm{i} k r}}{r} \hat{S} F (n^{\prime}),}\tag{125.3}\label{eq:125.3}\end{equation*}
+式中
+\begin{equation*}\archiveformula{\hat{S} = 1 + 2 \mathrm{i} k \hat{f},}\tag{125.4}\label{eq:125.4}\end{equation*}
+
+\(\hat{f}\) 是由下式定义的积分算符：
+\begin{equation*}\archiveformula{\hat{f} F (\boldsymbol{n}^{\prime}) = \frac{1}{4 \pi} \int f (\boldsymbol{n}, \boldsymbol{n}^{\prime}) F (\boldsymbol{n}) d o.}\tag{125.5}\label{eq:125.5}\end{equation*}
+
+\(\hat{S}\) 算符称为散射算符(或散射矩阵)或者简称为 \(S\) 矩阵, 它是由海森伯首先引入的(1943).
+
+\eqref{eq:125.3}中的第一项代表射向力心的波,第二项代表离开力心的波.弹性散射中,粒子数守恒可表为入射波和出射波的流密度相等.换句话说,这两个波的归一化应该相同.为此,散射算符必须是幺正的(\hyperref[sec:12]{\S~12}),也就是说,必须有
+\begin{equation*}\archiveformula{\hat{S} \hat{S}^{+} = 1,}\tag{125.6}\label{eq:125.6}\end{equation*}
+或者把\eqref{eq:125.4}式代入上式并互乘
+\begin{equation*}\archiveformula{\hat{f} - \hat{f}^{+} = 2 \mathrm{i} k \hat{f} \hat{f}^{+}.}\tag{125.7}\label{eq:125.7}\end{equation*}
+
+最后,利用定义\eqref{eq:125.5},我们可以把散射的幺正条件写成以下形式:
+\begin{equation*}\archiveformula{f (\boldsymbol{n}, \boldsymbol{n}^{\prime}) - f^{*} (\boldsymbol{n}^{\prime}, \boldsymbol{n}) = \frac{\mathrm{i} k}{2 \pi} \int f (\boldsymbol{n}, \boldsymbol{n}^{\prime \prime}) f^{*} (\boldsymbol{n}^{\prime}, \boldsymbol{n}^{\prime \prime}) \mathrm{d} o^{\prime \prime}}\tag{125.8}\label{eq:125.8}\end{equation*}
+
+\(n=n^{\prime}\) 时上式右边的积分正是散射总截面 \(\sigma=\int|f(n,n'')|^{2}do''\). 上式左边的差值此时可以化成振幅 \(f(n,n)\) 的虚部. 这样, 我们就得到了弹性散射总截面和零角度散射振幅虚部之间的普遍关系式:
+\begin{equation*}\archiveformula{\operatorname{Im} f (\boldsymbol{n}, \boldsymbol{n}) = \frac{k}{4 \pi} \sigma ,}\tag{125.9}\label{eq:125.9}\end{equation*}
+
+此式称为散射的光学定理.
+
+散射振幅的另一个普遍性质,可以根据时间反演对称性的要求导出.在量子力学中,这种对称性表述为:如函数 \(\psi\) 描述任一可能态,那么它的复共轭函数 \(\psi^{*}\) 也对应于某一可能态(\hyperref[sec:18]{\S~18}).因此\eqref{eq:125.3}式的复共轭波函数
+\begin{equation*}\archiveformula{\frac{\mathrm{e}^{\mathrm{i} k r}}{r} F^{*} (- n^{\prime}) - \frac{\mathrm{e}^{- \mathrm{i} k r}}{r} \hat{S}^{*} F^{*} (n^{\prime})}\end{equation*}
+
+也描述某种可能的散射过程. 我们通过令 \(-\hat{S}^{*} F^{*}(n') = \Phi(-n')\) 定义一个新的任意函数. 利用算符 \(\hat{S}\) 的幺正性就得
+% Source PDF p. 480
+\begin{equation*}\archiveformula{F^{*} \left(\boldsymbol{n}^{\prime}\right) = - \left(\hat{S}^{*}\right)^{- 1} \Phi (- \boldsymbol{n}^{\prime}) = - \tilde{\hat{S}} \Phi (- \boldsymbol{n}^{\prime})}\end{equation*}
+
+引入改变矢量 n 和 \(n'\) 符号的坐标反演算符 \(\hat{P}\) ，则可写出
+\begin{equation*}\archiveformula{F^{*} \left(- n^{\prime}\right) = \hat{P} F^{*} \left(n^{\prime}\right) = - \hat{P} \tilde{\hat{S}} \Phi \left(n^{\prime}\right),}\end{equation*}
+
+从而得到下列时间反演波函数：
+\begin{equation*}\archiveformula{\frac{\mathrm{e}^{- \mathrm{i} k r}}{r} \Phi (- n^{\prime}) - \frac{\mathrm{e}^{\mathrm{i} k r}}{r} \hat{P} \tilde{\hat{S}} \hat{P} \Phi (n^{\prime}).}\end{equation*}
+
+此式必须和原先的波函数\eqref{eq:125.3}实质上相同、比较后表明,它导致下列条件
+\begin{equation*}\archiveformula{\hat{P} \tilde{\hat{S}} \hat{P} = \hat{S},}\tag{125.10}\label{eq:125.10}\end{equation*}
+
+此时两个波函数只是在任意函数的记号上有差别.
+
+把算符等式\eqref{eq:125.10}变换成矩阵等式后,即得散射振幅的相应关系式.转置使初末态矢量 n 和 \(n'\) 对调,反演则改变它们的符号.因此有
+\begin{equation*}\archiveformula{S (\boldsymbol{n}, \boldsymbol{n}^{\prime}) = S (- \boldsymbol{n}^{\prime}, - \boldsymbol{n}).}\tag{125.11}\label{eq:125.11}\end{equation*}
+
+也就是
+\begin{equation*}\archiveformula{f (\boldsymbol{n}, \boldsymbol{n}^{\prime}) = f (- \boldsymbol{n}^{\prime}, - \boldsymbol{n}).}\tag{125.12}\label{eq:125.12}\end{equation*}
+
+这个关系式(称为倒易定理)表达了这样一个明显结果:两个互为时间反演的散射过程具有相等的振幅.时间反演把初末态对调并把态中的粒子运动方向变成反方向.
+
+对于有心力场中的散射, 以上所得的普遍公式可以简化. 这种情形下的振幅 \(f(n, n')\) 只与 \(\pmb{n}\) 和 \(\pmb{n}'\) 的夹角 \(\theta\) 有关. 因此\eqref{eq:125.12}变成了一个恒等式. 幺正条件\eqref{eq:125.8}变成
+\begin{equation*}\archiveformula{\operatorname{Im} f (\theta) = \frac{k}{4 \pi} \int f (\gamma) f^{*} (\gamma^{\prime}) \mathrm{d} o^{\prime \prime},}\tag{125.13}\label{eq:125.13}\end{equation*}
+式中 \(\gamma, \gamma'\) 是 \(n, n'\) 与空间中某一固定方向 \(n''\) 间的夹角. 如果 \(f(\theta)\) 采用展开式 \eqref{eq:123.14}, 应用球谐函数的加法定理 (c.10), 可从 \eqref{eq:125.13} 式中得出分波振幅的下列关系式:
+\begin{equation*}\archiveformula{\operatorname{Im} f_{l} = k \left| f_{l} \right|^{2}.}\tag{125.14}\label{eq:125.14}\end{equation*}
+
+这个公式也可直接从\eqref{eq:123.15}式导出,按该式有 \(\left|2ikf_{l}+1\right|^{2}=1\).在有心力场中散射的情形下,光学定理\eqref{eq:125.9}也很易从\eqref{eq:123.11}和\eqref{eq:123.12}式直接导出.
+
+把\eqref{eq:125.14}式改写成 \(\operatorname{Im}(1 / f_l) = -k\) 后，即可看出振幅 \(f_{l}\) 必须具有下列形式：
+\begin{equation*}\archiveformula{f_{l} = \frac{1}{g_{l} - \mathrm{i} k},}\tag{125.15}\label{eq:125.15}\end{equation*}
+式中的 \(g_{l} = g_{l}(k)\) 是一个实量；它和相位 \(\delta_{l}\) 的关系为
+\begin{equation*}\archiveformula{g_{i} = k \cot \delta_{i}}\tag{125.16}\label{eq:125.16}\end{equation*}
+
+% Source PDF p. 481
+以后我们要多次用到这个振幅表达式.
+
+我们来考察一下(对有心力场中的散射)以上定义的散射算符和 \hyperref[sec:123]{\S~123} 理论中所述各量的关系.
+
+由于轨道角动量在有心力场中是守恒的,散射算符和角动量算符对易.换句话说,S矩阵在l表象中是对角的,又由于 \(\hat{S}\) 算符是幺正的,它的本征值模量必等于1,亦即必具有 \(e^{2i\delta_{l}}\) 的形式,而 \(\delta_{l}\) 为实数.很易看出,这些 \(\delta_{l}\) 和波函数的相移是一样的,使得S矩阵的本征值就是\eqref{eq:123.10}中定义的 \(S_{l}\).算符 \(\hat{f}=(\hat{S}-1)/2ik\) 的本征值就是分波振幅\eqref{eq:123.15}.实际上,如果我们把函数 \(F(n)\) 取作 \(P_{l}(\cos\theta)\) [从而 \(F(-n)=P_{l}(-\cos\theta)=(-1)^{l}P_{l}(\cos\theta)\) ],波函数\eqref{eq:125.3}应该等于\eqref{eq:123.9}中一个求和项所代表的薛定谔方程之解.因此有
+\begin{equation*}\archiveformula{\hat{S} \mathrm{P}_{l} (\cos \theta) = S_{l} \mathrm{P}_{l} (\cos \theta).}\end{equation*}
+
+对于沿 \(z\) 轴入射的平面波讲来，\eqref{eq:125.3}中的函数 \(F(n)\) 就是 \(\delta\) 函数 \(F = 4\delta(1 - \cos \theta)\) ，其中的 \(\theta\) 是 \(n\) 和 \(z\) 轴的夹角，这里定义的 \(\delta\) 函数可参考 \hyperref[sec:124]{\S~124} 中对\eqref{eq:124.3}所加的注， \(\delta\) 函数前所选的系数是这样的，当它代入定义\eqref{eq:125.5}式的右边时正好可以得出 \(f(\theta)\) ，这时 \(\theta\) 是 \(n'\) 和 \(z\) 轴的夹角。把这个 \(\delta\) 函数表成\eqref{eq:124.3}式的形状：
+\begin{equation*}\archiveformula{F = 4 \delta(1 - \cos \theta) = \sum_{l = 0}^{\infty} (2 l + 1) P_{l} (\cos \theta)}\tag{125.17}\label{eq:125.17}\end{equation*}
+
+再把算符 \(\hat{f}\) 作用在它上面，于是，正如所预期的，我们即可得到，形如\eqref{eq:123.14}式的散射振幅.
+
+最后, 还应添加下面的说明. 从数学观点看来, 幺正条件 \eqref{eq:125.8} 式说明了这样一个事实, 并不是所有预先给定的函数 \(f(n, n')\) 都能成为某个场中的散射振幅. 特别是, 并不是所有的函数 \(f(\theta)\) 都能成为某个有心力场中的散射振幅. 根据 \eqref{eq:125.13} 式, 它的虚部和实部之间必须满足一定的关系. 如果把它写成 \(f(\theta) = |f| \mathrm{e}^{\mathrm{i}\alpha}\), 当模量 \(|f|\) 与所有角度的关系给定以后, \eqref{eq:125.13} 式就给出一个积分方程, 由它原则上可解出未知的 \(\alpha(\theta)\) 相位. 换句话说, 知道了散射截面 (即模量平方 \(|f|^2\) ) 与所有角度的关系以后, 就可在原则上复原该散射振幅. 但是这样的复原缺乏唯一性, 它可以相差一个以下的变换式
+\begin{equation*}\archiveformula{f (\theta) \rightarrow - f^{*} (\theta)}\tag{125.18}\label{eq:125.18}\end{equation*}
+
+上式能使\eqref{eq:125.13}式保持不变[当然也使截面 \(|f|^{2}\) 保持不变.\eqref{eq:125.18}式的变换等价于\eqref{eq:123.11}中所有相位 \(\delta_{l}\) 同时变号].但是,这样的非唯一性是可以消除的,只要把散射振幅看作既是角度的函数也是能量的函数.以后将看到(\hyperref[sec:128]{\S~128},\hyperref[sec:129]{\S~129}),作为能量函数的振幅,它的解析性质对\eqref{eq:125.18}式的变换不是不变的.

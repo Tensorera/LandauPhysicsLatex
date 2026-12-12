@@ -1,0 +1,63 @@
+## 题面
+
+> [中文第 3 卷 · §137 · 第 1 题 · 原书 PDF 第 535 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch17-ex-s137-problems.tex) / [英文第 3 卷 · §137 · 第 1 题 · 原书 PDF 第 588 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch17-ex-s137-problems.tex)
+
+两个自旋为 $1/2$ 的全同粒子发生散射。入射粒子各自的平均自旋为 $\bar{\boldsymbol s}_1$ 和 $\bar{\boldsymbol s}_2$，以 $\hbar$ 为自旋单位。按本节的情形，入射自旋独立制备，散射相互作用与自旋无关，出射自旋不加分辨。求散射微分截面。
+
+## 解答
+
+### 解题思路
+
+全同费米子的总态在交换下反对称，所以自旋单态配对称的空间态，自旋三重态配反对称的空间态。只要由两个入射极化求出单态和三重态的概率，就能给这两种空间散射截面加权。
+
+### 求总自旋的统计权重
+
+记 $\hat{\boldsymbol s}_i=\boldsymbol\sigma_i/2$，其中 $\boldsymbol\sigma_i$ 是作用在第 $i$ 个粒子上的泡利矩阵。令 $\Pi_0,\Pi_1$ 分别为总自旋 $S=0,1$ 的投影算符。由
+
+$$
+2\hat{\boldsymbol s}_1\cdot\hat{\boldsymbol s}_2
+=\hat{\boldsymbol S}^{\,2}-\hat{\boldsymbol s}_1^{\,2}-\hat{\boldsymbol s}_2^{\,2}
+$$
+
+可知 $\hat{\boldsymbol s}_1\cdot\hat{\boldsymbol s}_2$ 在单态、三重态上的本征值分别为 $-3/4,1/4$。因此
+
+$$
+\Pi_0=\frac14-\hat{\boldsymbol s}_1\cdot\hat{\boldsymbol s}_2,
+\qquad
+\Pi_1=\frac34+\hat{\boldsymbol s}_1\cdot\hat{\boldsymbol s}_2.
+$$
+
+入射自旋密度矩阵是两个单粒子密度矩阵的直积，所以 $\langle\hat{\boldsymbol s}_1\cdot\hat{\boldsymbol s}_2\rangle=\bar{\boldsymbol s}_1\cdot\bar{\boldsymbol s}_2$。两种总自旋的概率为
+
+$$
+p_0=\frac14-\bar{\boldsymbol s}_1\cdot\bar{\boldsymbol s}_2,\qquad
+p_1=\frac34+\bar{\boldsymbol s}_1\cdot\bar{\boldsymbol s}_2.
+$$
+
+### 合成微分截面
+
+记 $\mathrm d\sigma_{\mathrm s}$ 和 $\mathrm d\sigma_{\mathrm a}$ 分别为空间对称态和反对称态的微分截面，二者采用同一全同粒子计数约定。两种末态自旋子空间彼此正交，求和后截面按概率相加。因此
+
+$$
+\boxed{
+\mathrm d\sigma=
+\frac14\bigl(\mathrm d\sigma_{\mathrm s}+3\,\mathrm d\sigma_{\mathrm a}\bigr)
++\bigl(\mathrm d\sigma_{\mathrm a}-\mathrm d\sigma_{\mathrm s}\bigr)
+\bar{\boldsymbol s}_1\cdot\bar{\boldsymbol s}_2 }.
+$$
+
+独立的非极化入射粒子给出 $1:3$ 的单态与三重态权重。同向完全极化时，点积为 $1/4$，只剩 $\mathrm d\sigma_{\mathrm a}$。独立制备是由两个平均自旋决定截面的条件。若入射自旋彼此关联，投影概率还需知道 $\langle\hat{\boldsymbol s}_1\cdot\hat{\boldsymbol s}_2\rangle$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The dependence of the cross-section on the polarizations of the particles must be expressed by a term proportional to the scalar $\bar{\mathbf{s}}_1,\bar{\mathbf{s}}_2$ . We look for $\mathrm{d}\sigma$ in the form $a + b\bar{\mathbf{s}}_1\bar{\mathbf{s}}_2$ . For unpolarized particles ( $\bar{\mathbf{s}}_1 = \bar{\mathbf{s}}_2 = 0$ ), the second term is absent, and according to (137.4) $\mathrm{d}\sigma = a - \frac{1}{4} (d\sigma_1 + 3d\sigma_2)$ . If both particles are completely polarized in the same direction ( $\bar{\mathbf{s}}_1,\bar{\mathbf{s}}_2 = \frac{1}{4}$ ), the system is certainly in a state with $S = 1$ ; in this case, therefore, $\mathrm{d}\sigma = a + \frac{1}{4} b = \mathrm{d}\sigma_2$ . With $a$ and $b$ determined from these two equations, we have
+
+$$
+\mathrm{d} \sigma = \frac {1}{4} (\mathrm{d} \sigma_ {s} + 3 \mathrm{d} \sigma_ {a}) + (\mathrm{d} \sigma_ {a} - \mathrm{d} \sigma_ {s}) \bar {\mathbf {s}} _ {1}, \bar {\mathbf {s}} _ {2}.
+$$
+
+[Source: Quantum Mechanics, §137, Problem 1, English PDF p. 588.]
+
+---

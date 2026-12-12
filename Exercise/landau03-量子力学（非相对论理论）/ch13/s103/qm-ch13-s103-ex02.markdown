@@ -1,0 +1,116 @@
+## 题面
+
+> [中文第 3 卷 · §103 · 第 2 题 · 原书 PDF 第 393 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch13-ex-s103-problems.tex) / [英文第 3 卷 · §103 · 第 2 题 · 原书 PDF 第 433 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch13-ex-s103-problems.tex)
+
+计算非对称刚性陀螺的转动哈密顿量矩阵元 $\langle Jk'|\hat H|Jk\rangle$。这里 $k$ 是角动量在体轴 $\zeta$ 上的投影量子数，定轴投影 $M$ 在矩阵元中省略。
+
+第 2 至第 5 题均使用记号 $a=1/I_A$、$b=1/I_B$、$c=1/I_C$，其中 $I_A,I_B,I_C$ 分别是绕主轴 $\xi,\eta,\zeta$ 的转动惯量。
+
+## 解答
+
+### 解题思路
+
+在 $k$ 表象中，$\hat J_\zeta^2$ 是对角的。把 $\hat J_\xi^2$ 和 $\hat J_\eta^2$ 写成体轴升降算符的组合，就能看出哪些项保持 $k$，哪些项改变 $k$ 两个单位。
+
+### 在 $|Jk\rangle$ 基底中计算
+
+将角动量以 $\hbar$ 为单位，哈密顿量为
+
+$$
+\hat H=\frac{\hbar^2}{2}
+\left(a\hat J_\xi^2+b\hat J_\eta^2+c\hat J_\zeta^2\right).
+$$
+
+它在 $J,M$ 上对角。以下在固定的 $J,M$ 子空间中记 $|k\rangle=|JMk\rangle$。体轴分量的对易关系为 $[\hat J_\xi,\hat J_\eta]=-i\hat J_\zeta$，因此取 $\hat K_\pm=\hat J_\xi\mp i\hat J_\eta$，使 $\hat K_+$ 升高 $k$，$\hat K_-$ 降低 $k$。选取基矢相位使升降系数为正，则
+
+$$
+\hat K_\pm|k\rangle
+=\sqrt{J(J+1)-k(k\pm1)}\,|k\pm1\rangle.
+$$
+
+平方后有
+
+$$
+\begin{aligned}
+\hat J_\xi^2+\hat J_\eta^2&=\hat J^2-\hat J_\zeta^2,\\
+\hat J_\xi^2-\hat J_\eta^2&=\frac12(\hat K_+^2+\hat K_-^2).
+\end{aligned}
+$$
+
+将 $a\hat J_\xi^2+b\hat J_\eta^2$ 写成上述两式的线性组合，就得到对角元
+
+$$
+D_k\equiv\langle k|\hat H|k\rangle
+=\frac{\hbar^2}{4}(a+b)\bigl[J(J+1)-k^2\bigr]
++\frac{\hbar^2}{2}ck^2,
+$$
+
+以及唯一一类非零的非对角元
+
+$$
+V_k\equiv\langle k+2|\hat H|k\rangle
+=\langle k|\hat H|k+2\rangle
+=\frac{\hbar^2}{8}(a-b)
+\sqrt{(J-k)(J-k-1)(J+k+1)(J+k+2)}.
+$$
+
+根号来自连续两次升阶，其余矩阵元为零。英文材料的非对角系数有 OCR 错误。$\hat J_\xi^2$ 中 $\hat K_+^2$ 的系数为 $1/4$，$\hat J_\eta^2$ 中为 $-1/4$，再乘哈密顿量的 $\hbar^2/2$，即得 $\hbar^2(a-b)/8$。在 $a=b$ 的对称陀螺极限，$V_k$ 全部消失。
+
+### 在 $k$ 与 $-k$ 的组合基底中计算
+
+对于整数 $J$，令
+
+$$
+|k,\pm\rangle=\frac{|k\rangle\pm|-k\rangle}{\sqrt2}\quad(k>0),
+\qquad |0,+\rangle=|0\rangle.
+$$
+
+由 $D_{-k}=D_k$ 和 $V_{-k-2}=V_k$ 可知，$\hat H$ 与映射 $|k\rangle\mapsto|-k\rangle$ 对易，正负组合之间没有矩阵元。对于 $k>0$，只有 $k=1$ 时 $|k\rangle$ 和 $|-k\rangle$ 的投影之差为 $2$，所以
+
+$$
+\begin{aligned}
+\langle k,\pm|\hat H|k,\pm\rangle&=D_k &&(k>1),\\
+\langle 1,\pm|\hat H|1,\pm\rangle&=D_1\pm V_{-1},\\
+\langle 0,+|\hat H|0,+\rangle&=D_0.
+\end{aligned}
+$$
+
+对于 $k>0$，同号组合之间相隔两格的两个贡献各为 $V_k/2$，相加给出 $V_k$。$k=0$ 只有一个基矢，与 $|2,+\rangle$ 的两个分量各给出 $V_0/\sqrt2$，故
+
+$$
+\langle k+2,\pm|\hat H|k,\pm\rangle=V_k\quad(k>0),
+\qquad
+\langle 2,+|\hat H|0,+\rangle=\sqrt2\,V_0.
+$$
+
+以上各式仅在相应基矢存在时适用，反向矩阵元由厄米性给出。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. From formulae (27.13) we find
+
+$$
+\begin{array}{r l} & {\langle k | J _ {z} ^ {2 |} k \rangle = \langle k | J _ {n} ^ {2 |} h \rangle = \frac {1}{2} [ J (J + 1) - k ^ {2} ],} \\ & {\langle k | J _ {z} ^ {2 |} k + 2 \rangle = \langle k + 2 | J _ {z} ^ {2 |} k \rangle = - \langle k | J _ {n} ^ {2 |} k + 2 \rangle = - \langle k + 2 | J _ {n} ^ {2 |} k \rangle} \\ & {= \frac {1}{2} \sqrt {[ (J - k) (J - k - 1) (J + k + 1) (J + k + 2) ]};} \end{array}
+$$
+
+for brevity, we everywhere omit the diagonal suffixes $J, J$ of the matrix elements. Hence we have for the required matrix elements of the Hamiltonian†
+
+$$
+\begin{array}{r l} & {\langle k | H | k \rangle = \frac {1}{4} h ^ {2} (a + b) [ J (J + 1) - k ^ {2} ] + \frac {1}{2} h ^ {2} c k ^ {2},} \\ & {\langle k | H | k + 2 \rangle = \langle k + 2 | H | k \rangle} \\ & {= \frac {1}{2} h ^ {2} (a - b) \setminus [ (J - k) (J - k - 1) (J + k + 1) (J + k + 2) ].} \end{array}\tag{1}
+$$
+
+The matrix elements with respect to the functions (103.12) are expressed in terms of the elements in formulae (1) by
+
+$$
+\langle k \pm | H | k \pm \rangle = \langle k | H | k \rangle (k \neq 1), \quad \langle 1 \pm | H | 1 \pm \rangle = \langle 1 | H | 1 \rangle \pm \langle 1 | H | - 1 \rangle ,\tag{2}
+$$
+
+$$
+\langle k \pm | H | k + 2, \pm \rangle = \langle k | H | k + 2 \rangle (k \neq 0), \quad \langle \dot {0} + | H | 2 + \rangle = \sqrt {2} \langle 0 | H | 2 \rangle .
+$$
+
+[Source: Quantum Mechanics, §103, Problem 2, English PDF p. 433.]
+
+---

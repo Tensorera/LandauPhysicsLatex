@@ -1,0 +1,139 @@
+## 题面
+
+> [中文第 3 卷 · §152 · 第 1 题 · 原书 PDF 第 600 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch18-ex-s152-problems.tex) / [英文第 3 卷 · §152 · 第 1 题 · 原书 PDF 第 662 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch18-ex-s152-problems.tex)
+
+在高能、小角散射近似下，把快粒子被氘核弹性散射的振幅用该粒子分别被质子和中子散射的振幅表示，并由前向振幅求氘核的总散射截面。（R. J. Glauber，1955）
+
+## 解答
+
+### 解题思路
+
+在冲量参数表象中，快粒子经过两个核子时，两个核子的相位因子相乘。把这个乘积展开，就能分别得到对单个核子的散射项和对两个核子的双重散射项，再用横向傅里叶变换将它们写成已知的核子振幅。
+
+### 冲量参数表象中的展开
+
+设入射波矢为 $\boldsymbol k$，$k=|\boldsymbol k|$。记氘核的相对坐标为 $\boldsymbol R=\boldsymbol R_n-\boldsymbol R_p$，它在垂直于 $\boldsymbol k$ 的平面上的投影为 $\boldsymbol R_\perp$，归一化相对运动波函数为 $\psi_d(\boldsymbol R)$。在高能小角近似下，快粒子沿近似直线经过氘核，散射期间可将两核子的相对位置视为固定，转移波矢 $\boldsymbol q$ 取横向分量。
+
+对核子 $a=n,p$，定义相位因子 $S_a(\boldsymbol\rho)=e^{2\mathrm i\delta_a(\boldsymbol\rho)}$ 和 $G_a(\boldsymbol\rho)=S_a(\boldsymbol\rho)-1$，其中 $\boldsymbol\rho$ 是相对于氘核质心的横向冲量参数。按式（152.10）的约定，
+
+$$
+\begin{aligned}
+f^{(a)}(\boldsymbol q)&=\frac{k}{2\pi\mathrm i}
+\int e^{-\mathrm i\boldsymbol q\cdot\boldsymbol\rho}
+G_a(\boldsymbol\rho)\,\mathrm d^2\rho,\\
+G_a(\boldsymbol\rho)&=\frac{2\pi\mathrm i}{k}
+\int f^{(a)}(\boldsymbol u)e^{\mathrm i\boldsymbol u\cdot\boldsymbol\rho}
+\frac{\mathrm d^2u}{(2\pi)^2}.
+\end{aligned}
+$$
+
+对于给定的 $\boldsymbol R$，中子和质子的冲量参数分别是 $\boldsymbol\rho_n=\boldsymbol\rho-\boldsymbol R_\perp/2$ 和 $\boldsymbol\rho_p=\boldsymbol\rho+\boldsymbol R_\perp/2$。弹性散射使氘核回到原内部态，因此式（152.11）要求对相位因子的乘积取该态的期望值
+
+$$
+f^{(d)}(\boldsymbol q)=\frac{k}{2\pi\mathrm i}\int
+|\psi_d(\boldsymbol R)|^2\,e^{-\mathrm i\boldsymbol q\cdot\boldsymbol\rho}
+\left[S_n(\boldsymbol\rho_n)S_p(\boldsymbol\rho_p)-1\right]
+\,\mathrm d^3R\,\mathrm d^2\rho .
+$$
+
+将方括号展开为 $G_n(\boldsymbol\rho_n)+G_p(\boldsymbol\rho_p)+G_n(\boldsymbol\rho_n)G_p(\boldsymbol\rho_p)$。定义氘核形状因子
+
+$$
+F(\boldsymbol q)=\int|\psi_d(\boldsymbol R)|^2
+e^{-\mathrm i\boldsymbol q\cdot\boldsymbol R/2}\,\mathrm d^3R .
+$$
+
+因为 $\boldsymbol q$ 在横向平面，指数中的 $\boldsymbol R$ 可等价地写为 $\boldsymbol R_\perp$。归一化给出 $F(\boldsymbol 0)=1$。
+
+### 单次与双重散射振幅
+
+在单次中子散射项中，把积分变量从 $\boldsymbol\rho$ 改为 $\boldsymbol\rho_n$，傅里叶因子便多出 $e^{-\mathrm i\boldsymbol q\cdot\boldsymbol R_\perp/2}$。因此该项为 $f^{(n)}(\boldsymbol q)F(\boldsymbol q)$。质子项的位移符号相反，给出 $f^{(p)}(\boldsymbol q)F(-\boldsymbol q)$。
+
+在双重散射项中，对 $G_n$ 和 $G_p$ 分别代入逆变换，设两核子的横向转移波矢为 $\boldsymbol u,\boldsymbol v$。对 $\boldsymbol\rho$ 的积分给出 $(2\pi)^2\delta^{(2)}(\boldsymbol u+\boldsymbol v-\boldsymbol q)$，而对 $\boldsymbol R$ 的积分给出 $F(\boldsymbol u-\boldsymbol v)$。由此双重散射项为
+
+$$
+\frac{\mathrm i}{2\pi k}\int
+F(2\boldsymbol u-\boldsymbol q)\,
+f^{(n)}(\boldsymbol u)f^{(p)}(\boldsymbol q-\boldsymbol u)\,\mathrm d^2u .
+$$
+
+令 $\boldsymbol u=\boldsymbol q/2+\boldsymbol q'$，合并三项即得氘核弹性散射振幅
+
+$$
+\boxed{
+\begin{aligned}
+f^{(d)}(\boldsymbol q)
+={}&f^{(n)}(\boldsymbol q)F(\boldsymbol q)
++f^{(p)}(\boldsymbol q)F(-\boldsymbol q)\\
+&+\frac{\mathrm i}{2\pi k}\int
+F(2\boldsymbol q')\,
+f^{(n)}\left(\frac{\boldsymbol q}{2}+\boldsymbol q'\right)
+f^{(p)}\left(\frac{\boldsymbol q}{2}-\boldsymbol q'\right)
+\,\mathrm d^2q'.
+\end{aligned}
+}
+$$
+
+双重散射中两个核子的转移波矢之和等于总转移波矢 $\boldsymbol q$，而它们之差 $2\boldsymbol q'$ 是形状因子的自变量。
+
+### 用前向振幅求总截面
+
+按同一振幅约定，光学定理为 $\sigma_t=(4\pi/k)\operatorname{Im}f(\boldsymbol 0)$。令 $\boldsymbol q=\boldsymbol 0$，利用 $F(\boldsymbol 0)=1$ 和 $\operatorname{Im}(\mathrm i z)=\operatorname{Re}z$，得到
+
+$$
+\boxed{
+\sigma_t^{(d)}=
+\sigma_t^{(n)}+\sigma_t^{(p)}
++\frac{2}{k^2}\operatorname{Re}\int
+F(2\boldsymbol q')f^{(n)}(\boldsymbol q')f^{(p)}(-\boldsymbol q')\,
+\mathrm d^2q' .
+}
+$$
+
+若参与积分的两个核子振幅主要为同号的纯虚振幅，且形状因子在主要贡献区为正，则双重散射修正为负，氘核的总截面小于两个自由核子总截面之和。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. According to (152.11), the amplitude for elastic scattering by a deuteron is
+
+$$
+f ^ {(d)} (\mathbf {q}) = \frac {k}{2 \pi i} \int | \psi_ {d} (\mathbf {R}) | ^ {2} \{\exp [ 2 i \delta_ {n} (\rho - \frac {1}{2} \mathbf {R} _ {\perp}) + 2 i \delta_ {\rho} (\rho + \frac {1}{2} \mathbf {R} _ {\perp}) ] - 1 \} \times e ^ {- i \mathbf {q} \cdot \mathbf {r}} d ^ {3} R d ^ {2} \rho\tag{1}
+$$
+
+Here $\psi_d(\mathbf{R})$ is the wave function of the relative motion of the neutron $(n)$ and the proton $(p)$ in the deuteron; $\mathbf{R} = \mathbf{R}_n - \mathbf{R}_p$ , and $\mathbf{R}_{\perp}$ is the component of $\mathbf{R}$ in the plane perpendicular to the wave vector $\mathbf{k}$ of the incident particle. The difference in the braces in (1) may be written
+
+$$
+\exp (2 i \delta_ {n} + 2 i \delta_ {p}) - 1 = (\varepsilon^ {2 i \delta_ {n}} - 1) + (\varepsilon^ {2 i \delta_ {p}} - 1) + (\varepsilon^ {2 i \delta_ {n}} - 1) (\varepsilon^ {2 i \delta_ {p}} - 1).
+$$
+
+The integrals can then be transformed, using the definition of the scattering amplitudes for the neutron $f^{(n)}$ and the proton $f^{(p)}$ , according to (152.10) and the converse formulae
+
+$$
+\exp [ 2 i \delta_ {a} (\rho) ] - 1 = \frac {2 \pi i}{k} \int f ^ {(a)} (q) e ^ {i q \cdot r} d ^ {2} q / (2 \pi) ^ {2}.
+$$
+
+The result is
+
+$$
+\begin{array}{l} f ^ {(d)} (\mathbf {q}) = f ^ {(n)} (\mathbf {q}) F (\mathbf {q}) + f ^ {(p)} (\mathbf {q}) F (- \mathbf {q}) \\ - \frac {1}{2 \pi i k} \int F (2 \mathbf {q} ^ {\prime}) f ^ {(n)} (\frac {1}{2} \mathbf {q} + \mathbf {q} ^ {\prime}) f ^ {(p)} (\frac {1}{2} \mathbf {q} - \mathbf {q} ^ {\prime}) d ^ {2} q ^ {\prime}. \end{array}\tag{2}
+$$
+
+where
+
+$$
+F (\mathbf {q}) = \int | \psi_ {d} (\mathbf {R}) | ^ {2} e ^ {- i \mathbf {q} \cdot \mathbf {R} / 2} \mathrm{d} ^ {3} R
+$$
+
+is the deuteron form factor.
+
+Putting in (2) q = 0 (with $F(0) = 1$ ) and using the optical theorem (142.10), we find the total deuteron scattering cross-section:
+
+$$
+\sigma_ {t} ^ {(d)} = \sigma_ {t} ^ {(n)} + \sigma_ {t} ^ {(p)} + \frac {2}{k ^ {2}} \operatorname{re} \int F (2 q) f ^ {(n)} (q) f ^ {(p)} (- q) d ^ {2} q.\tag{3}
+$$
+
+[Source: Quantum Mechanics, §152, Problem 1, English PDF p. 662.]
+
+---

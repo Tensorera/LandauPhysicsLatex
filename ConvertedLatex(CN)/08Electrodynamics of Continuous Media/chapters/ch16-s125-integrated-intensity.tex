@@ -1,0 +1,72 @@
+\setcounter{section}{124}\section{积分强度}\label{sec:125}
+
+% Source PDF p. 562
+前一节导出的公式给出了严格的单色平面波入射到晶体上的衍射强度.我们现在来研究不满足这些条件时的一些情况.
+
+首先, 我们研究入射波为平面波但非单色波的情况\footnote{这种情况对应于晶体 X 射线分析中熟知的劳厄法.}. 换句话说, 它的谱分解中包含了波矢量 \(\pmb{k}\) 的方向相同但数值 \(k = \omega / c\) 不同的波. 我们用 \(\rho(k)\) 标记入射辐射强度按频率分布的密度, 并且用条件 \(\int \rho(k) \mathrm{d} k = 1\) 将其归一化.
+
+衍射斑的总强度由 \eqref{eq:124.13} 式对 \(d\sigma'\) 和对 \(\rho(\bar{k})dk\) 积分所得的截面给出:
+\begin{equation*}\archiveformula{\sigma = \frac{1}{2} \left(\frac{e^{2}}{m c^{2}}\right)^{2} | n_{\boldsymbol{b}} |^{2} \iint \left| \int \mathrm{e}^{- \mathrm{i} (\boldsymbol{k}^{\prime} - \boldsymbol{k} - \boldsymbol{b}) \cdot \boldsymbol{r}} \mathrm{d} V \right|^{2} (1 + \cos^{2} \vartheta) \rho (k) \mathrm{d} o^{\prime} \mathrm{d} k.}\tag{125.1}\label{eq:125.1}\end{equation*}
+
+我们暂且引进符号 \(K = k' - k - b\) ，并将上式中的模平方写成二重积分形式：
+\begin{equation*}\archiveformula{\left| \int \mathrm{e}^{- \mathrm{i} K \cdot r} \mathrm{d} V \right|^{2} = \iint \mathrm{e}^{\mathrm{i} K \cdot (r_{2} - r_{1})} \mathrm{d} V_{1} \mathrm{d} V_{2}.}\end{equation*}
+
+引进变量 \((1 / 2)(\pmb{r}_1 + \pmb{r}_2)\) 和 \(\pmb {r} = \pmb{r}_2 - \pmb{r}_1\) 替代 \(\pmb{r}_1\) 和 \(\pmb{r}_2,\) 并对第一个变量在物体体积内进行积分，我们得到
+\begin{equation*}\archiveformula{\left| \int \mathrm{e}^{\mathrm{i} K \cdot r} \mathrm{d} V \right|^{2} = V \int \mathrm{e}^{\mathrm{i} K \cdot r} \mathrm{d} V.}\end{equation*}
+
+在剩下的积分内, 现在可以对全部空间进行积分\footnote{因为我们这里的目的仅是计算衍射斑的总强度而不是它的宽度,故可以这样作.}, 结果为
+\begin{equation*}\archiveformula{\left| \int \mathrm{e}^{\mathrm{i} K \cdot r} \mathrm{d} V \right|^{2} = (2 \pi)^{3} V \delta(K).}\tag{125.2}\label{eq:125.2}\end{equation*}
+
+% Source PDF p. 563
+将此结果代入 \eqref{eq:125.1} 式, 可以把该式改写为
+\begin{equation*}\archiveformula{\sigma = 4 \pi^{3} \left(\frac{e^{2}}{m c^{2}}\right)^{2} | n_{\boldsymbol{b}} |^{2} V (1 + \cos^{2} \vartheta_{0}) \iint \delta(\boldsymbol{k}^{\prime} - \boldsymbol{k} - \boldsymbol{b}) \rho (k) \mathrm{d} o^{\prime} \mathrm{d} k;}\tag{125.3}\label{eq:125.3}\end{equation*}
+
+由于被积函数内存在 \(\delta\) 函数, 我们已将因子 \(1 + \cos^2 \vartheta\) 用它在 \(\vartheta = \vartheta_0\) 时的值代换后移到积分号外, 其中 \(\vartheta_0\) 为满足劳厄条件的矢量 \(\pmb{k}\) 和 \(\pmb{k}'\) (我们将其标记为 \(\pmb{k}_0\) 和 \(\pmb{k}_0' = \pmb{k}_0 + \pmb{b}\) ) 间的夹角.
+
+我们注意到, 对 \(\mathrm{d}o'\) 的积分可以方便地进行, 它等价于在被积函数表达式内引入附加因子 \(\left(\frac{2}{k}\right)\delta({k'}^2 - k^2)\) 的条件下对
+\begin{equation*}\archiveformula{\mathrm{d}^{3} k^{\prime} = k^{\prime 2} \mathrm{d} k^{\prime} \mathrm{d} o^{\prime} = \frac{1}{2} k^{\prime} \mathrm{d} (k^{\prime 2}) \mathrm{d} o^{\prime}}\end{equation*}
+
+积分. 由此可见, \eqref{eq:125.3} 式中的积分可以用下面的积分代替:
+\begin{equation*}\archiveformula{\iint \frac{2}{k} \delta(\pmb {k}^{\prime} - \pmb {k} - \pmb {b}) \delta(k^{\prime 2} - k^{2}) \rho (k) \mathrm{d}^{3} k^{\prime} \mathrm{d} k.}\end{equation*}
+
+利用第一个 \(\delta\) 函数对 \(\mathrm{d}^3 k'\) 进行积分时, 我们必须在第二个 \(\delta\) 函数内用 \((k + b)^2\) 代替 \({k'}^2\), 结果得到
+\begin{equation*}\archiveformula{\sigma = (2 \pi)^{3} \left(\frac{e^{2}}{m c^{2}}\right)^{2} | n_{\boldsymbol{b}} |^{2} V (1 + \cos^{2} \vartheta_{0}) \int \frac{1}{k} \delta(2 \boldsymbol{b} \cdot \boldsymbol{k} + b^{2}) \rho (k) \mathrm{d} k.}\tag{125.4}\label{eq:125.4}\end{equation*}
+
+最后, 我们对 \(\mathrm{d}k\) 进行积分 (方向 \(n = k / k\) 给定). 当 \(k = k_0\) 时, \(\delta\) 函数的宗量变为零, 于是积分等于
+\begin{equation*}\archiveformula{\frac{\rho (k_{0})}{2 k_{0}} \frac{1}{| \pmb {b} \cdot \pmb {n} |} = \frac{\rho (k_{0})}{2 | \pmb {b} \cdot \pmb {k}_{0} |} = \frac{\rho (k_{0})}{b^{2}}.}\end{equation*}
+
+这样一来, 最后得到
+\begin{equation*}\archiveformula{\sigma = (2 \pi)^{3} \left(\frac{e^{2}}{m c^{2}}\right)^{2} | n_{\boldsymbol{b}} |^{2} V (1 + \cos^{2} \vartheta_{0}) \frac{\rho (k_{0})}{b^{2}}.}\tag{125.5}\label{eq:125.5}\end{equation*}
+
+我们现在来研究另一种情况, 即入射波为单色波, 但包含有由绕某一轴相互转动而得到的不同 k 方向的分量\footnote{这种情况相当于 x 射线结构分析中熟知的布拉格法 (或旋转法), 而且实际上所指的并不是 k 方向的转动, 而是指晶体本身绕 l 轴的转动.}. 用 l 表示沿转动轴方向的单位矢量, 而绕它的转动角用 \(\psi\) 表示. 设函数 \(\rho(\psi)\) 给出入射辐射强度的角分布, 并按照条件
+\begin{equation*}\archiveformula{\int_{0}^{2 \pi} \rho (\psi) \mathrm{d} \psi = 1}\end{equation*}
+
+% Source PDF p. 564
+归一化.
+
+推导 \eqref{eq:125.4} 式时所进行的全部计算也完全适用于这种情况, 唯一的差别是对 \(\rho(k)\mathrm{d}k\) 的积分必须用对 \(\rho(\psi)\mathrm{d}\psi\) 的积分来代替:
+\begin{equation*}\archiveformula{\sigma = (2 \pi)^{3} \left(\frac{e^{2}}{m c^{2}}\right)^{2} | n_{\boldsymbol{b}} |^{2} V (1 + \cos^{2} \vartheta_{0}) \int \frac{1}{k} \delta(2 \boldsymbol{b} \cdot \boldsymbol{k} + b^{2}) \rho (\psi) \mathrm{d} \psi .}\tag{125.6}\label{eq:125.6}\end{equation*}
+
+我们仍然用 \(k_{0}\) 表示 \(\delta\) 函数的宗量变为零时的 k 值, 并从 l, \(k_{0}\) 平面起始计算 \(\psi\). 对于小 \(\psi\) 我们有
+\begin{equation*}\archiveformula{\pmb {k} = \pmb {k}_{0} + (\pmb {l} \times \pmb {k}_{0}) \psi .}\end{equation*}
+
+此时 \eqref{eq:125.6} 式中的积分变为
+\begin{equation*}\archiveformula{\begin{array}{c} \int \frac{1}{k} \delta[ 2 \boldsymbol{b} \cdot (\boldsymbol{l} \times \boldsymbol{k}_{0}) \psi ] \rho (\psi) \mathrm{d} \psi = \frac{\rho (0)}{2 k | \boldsymbol{b} \cdot (\boldsymbol{l} \times \boldsymbol{k}_{0}) |} = \frac{\rho (0)}{2 k^{2} | \boldsymbol{b} \cdot (\boldsymbol{l} \times \boldsymbol{n}_{0}) |} \\ = \frac{2 \rho (0) \sin^{2} (\vartheta_{0} / 2)}{b^{2} | \boldsymbol{b} \cdot (\boldsymbol{l} \times \boldsymbol{n}_{0}) |}. \end{array}}\end{equation*}
+
+因此，
+\begin{equation*}\archiveformula{\sigma = - \frac{2 (2 \pi)^{3}}{b^{2}} \left(\frac{e^{2}}{m c^{2}}\right)^{2} \sin^{2} \frac{\vartheta_{0}}{2} \cdot (1 + \cos^{2} \vartheta_{0}) | n_{\boldsymbol{b}} |^{2} V \frac{\rho (0)}{| \boldsymbol{b} \cdot (\boldsymbol{l} \times \boldsymbol{n}_{0}) |}.}\tag{125.7}\label{eq:125.7}\end{equation*}
+
+最后, 我们研究单色平面波从取向无序的微晶组成的物体的衍射\footnote{这种情况对应于 X 射线结构分析的粉末法 (德拜-谢勒法)}.
+
+我们用 \(k_{0}^{\prime}\) 和 \(b_{0}\) 表示矢量 \(k^{\prime}\) 和 b, 其取向使劳厄条件 \(k_{0}^{\prime} = k + b_{0}\) 得以满足. \(k_{0}^{\prime}\) 和 \(b_{0}\) 的方向不是单值确定的, 因为当三角形 \(kb_{0}k_{0}^{\prime}\) 绕 k 方向转动时, 劳厄条件当然仍然是满足的. 因此, 与主极大相对应的 \(k^{\prime}\) 的方向占满了一个顶角为 \(2\vartheta_{0}\) 的锥面. 于是, 我们现在得到一个衍射 “环”, 而不是衍射 “斑”.
+
+所求总有效截面由与 \eqref{eq:125.4} 式相似的公式给出, 这个公式与 \eqref{eq:125.4} 式的差别是式中对 \(\rho(k)\mathrm{d}k\) 的积分必须用对 b 的所有方向的平均来代替:
+\begin{equation*}\archiveformula{\sigma = (2 \pi)^{3} V \left(\frac{e^{2}}{m c^{2}}\right)^{2} | n_{\boldsymbol{b}} |^{2} (1 + \cos^{2} \vartheta_{0}) \int \frac{1}{k} \delta(2 \boldsymbol{b} \cdot \boldsymbol{k} + b^{2}) \frac{\mathrm{d} o_{\boldsymbol{b}}}{4 \pi}}\tag{125.8}\label{eq:125.8}\end{equation*}
+其中 \(\mathrm{do}_b\) 为在 \(b\) 方向的立体角元. 用 \(\alpha\) 表示 \(k\) 和 \(b\) 之间的夹角, 我们可以将\eqref{eq:125.8}式中的积分写为
+\begin{equation*}\archiveformula{\int{\frac{1}{k}} \delta(2 b k \cos \alpha + b^{2}) \frac{2 \pi \mathrm{d} \cos \alpha}{4 \pi} = \frac{1}{4 b k^{2}} = \frac{1}{b^{3}} \sin^{2} {\frac{\vartheta_{0}}{2}}.}\end{equation*}
+
+因此，
+\begin{equation*}\archiveformula{\sigma = (2 \pi)^{3} \left(\frac{e^{2}}{m c^{2}}\right)^{2} | n_{\boldsymbol{b}} |^{2} \frac{V}{b^{3}} (1 + \cos^{2} \vartheta_{0}) \sin^{2} \frac{\vartheta_{0}}{2}.}\tag{125.9}\label{eq:125.9}\end{equation*}
+
+% Source PDF p. 565
+在上述三种情况中, 每一种情况对应于一种对衍射图样求平均的特定方法. 我们注意到, 此时总平均衍射强度与物体体积的关系, 正如所预料的, 归结为简单的正比关系. 我们提醒大家, 在未作平均的衍射图样内, 衍射强度以及它在衍射斑上的分布对物体体积的依赖性更突出.

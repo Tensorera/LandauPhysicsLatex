@@ -1,0 +1,34 @@
+\setcounter{section}{48}\section{谱分解}\label{sec:49}
+
+% Source PDF p. 146
+每种波都可以进行谱分解，即表为不同频率的单色波的叠加。这种展开的特性随场的时间依赖特性而变化。
+
+其中一类同如下情况有关，那里的展开包含组成离散值序列的频率。这一类中最简单的情况出现于纯周期性（尽管不是单色）的场的分解。这就是通常的傅里叶级数展开；它包含的频率是“基本”频率 \(\omega_0 = 2\pi / T\) 的整数倍，这里 \(T\) 是场的周期。我们把它写成形式
+\begin{equation*}\archiveformula{f = \sum_{n = - \infty}^{\infty} f_{n} \mathrm{e}^{- \mathrm{i} \omega_{0} n t}}\tag{49.1}\label{eq:49.1}\end{equation*}
+
+(式中，f 是任何描述场的量). 量 \(f_{n}\) 通过积分
+\begin{equation*}\archiveformula{f_{n} = \frac{1}{T} \int_{- T / 2}^{T / 2} f (t) \mathrm{e}^{\mathrm{i} \dot{n} \omega_{0} t} \mathrm{d} t}\tag{49.2}\label{eq:49.2}\end{equation*}
+
+利用函数 \(f\) 来决定. 因为 \(f(t)\) 必须是实数, 那么,
+\begin{equation*}\archiveformula{f_{- n} = f_{n}^{*}.}\tag{49.3}\label{eq:49.3}\end{equation*}
+
+% Source PDF p. 147
+在更复杂的情况下，展开可以包含几个不同的无公度基频的整数倍（或它们之和）.
+
+在对和式\eqref{eq:49.1}进行平方及时间平均时，由于含有振荡因子，带不同频率项的乘积得零。留下来的项只有 \(f_{n}f_{-n} = |f_{n}|^{2}\) 。因此，场的平方的平均值，即波的平均强度，是其单色分量强度之和：
+\begin{equation*}\archiveformula{\overline{{{{f^{2}}}}} = \sum_{n = - \infty}^{\infty} | f_{n} |^{2} = 2 \sum_{n = 1}^{\infty} | f_{n} |^{2}}\tag{49.4}\label{eq:49.4}\end{equation*}
+
+（这里假设了函数 \(f\) 对一个周期的平均值是零，即 \(f_0 = \overline{f} = 0\) ）.
+
+另一类场可以展开为含连续分布的不同频率的傅里叶积分. 为了实现这一点, 函数 \(f(t)\) 必须满足一定的条件; 通常我们考虑在 \(t = \pm \infty\) 时变为零的函数. 这样的展开具有形式
+\begin{equation*}\archiveformula{f (t) = \int_{- \infty}^{\infty} f_{\omega} \mathrm{e}^{- \mathrm{i} \omega t} \frac{\mathrm{d} \omega}{2 \pi},}\tag{49.5}\label{eq:49.5}\end{equation*}
+式中傅里叶分量借助函数 \(f(t)\) 通过积分
+\begin{equation*}\archiveformula{f_{\omega} = \int_{- \infty}^{\infty} f (t) \mathrm{e}^{\mathrm{i} \omega t} \mathrm{d} t}\tag{49.6}\label{eq:49.6}\end{equation*}
+
+给出. 类似于\eqref{eq:49.3}，
+\begin{equation*}\archiveformula{f_{- \omega} = f_{\omega}^{*}.}\tag{49.7}\label{eq:49.7}\end{equation*}
+
+我们来把波的总强度，即 \(f^2\) 对所有时间的积分，用傅里叶分量的强度表示之. 用\eqref{eq:49.5}及\eqref{eq:49.6}两式，我们得到
+\begin{equation*}\archiveformula{\begin{array}{c} \int_{- \infty}^{\infty} f^{2} \mathrm{d} t = \int_{- \infty}^{\infty} \left\{f \int_{- \infty}^{\infty} f_{\omega} \mathrm{e}^{- \mathrm{i} \omega t} \frac{\mathrm{d} \omega}{2 \pi} \right\} \mathrm{d} t = \\ = \int_{- \infty}^{\infty} \left\{f_{\omega} \int_{- \infty}^{\infty} f \mathrm{e}^{- \mathrm{i} \omega t} \mathrm{d} t \right\} \frac{\mathrm{d} \omega}{2 \pi} = \int_{- \infty}^{\infty} f_{\omega} f_{- \omega} \frac{\mathrm{d} \omega}{2 \pi}, \end{array}}\end{equation*}
+或者，用\eqref{eq:49.7}得
+\begin{equation*}\archiveformula{\int_{- \infty}^{\infty} f^{2} \mathrm{d} t = \int_{- \infty}^{\infty} | f_{\omega} |^{2} \frac{\mathrm{d} \omega}{2 \pi} = 2 \int_{0}^{\infty} | f_{\omega} |^{2} \frac{\mathrm{d} \omega}{2 \pi}.}\tag{49.8}\label{eq:49.8}\end{equation*}

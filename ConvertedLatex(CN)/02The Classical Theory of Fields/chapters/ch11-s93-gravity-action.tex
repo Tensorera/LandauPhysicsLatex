@@ -1,0 +1,63 @@
+\setcounter{section}{92}\section{引力场的作用量}\label{sec:93}
+
+% Source PDF p. 312
+为了得到决定引力场的方程，必须首先决定这个场的作用量 \(S_{g}\). 对场的作用量与粒子的作用量之和做变分，我们就能得到所要求的方程.
+
+正如电磁场的作用量一样，作用量 \(S_{g}\) 应当用积分 \(\int G\sqrt{-g} \mathrm{d}\Omega\) 来表示，积分范围遍及全部空间和两个已定值之间的时间坐标 \(x^{0}\). 这时我们的出发点将是，引力场方程应当包含“势”的不高于二阶的导数（正如电磁场方程一样）. 既然场方程是通过对作用量做变分而得，那么，被积分式 \(G\) 就应当包含 \(g_{ik}\) 的不高于一阶导数；因此， \(G\) 仅仅包含张量 \(g_{ik}\) 和 \(\Gamma_{kl}^{i}\) 各量.
+
+然而，单从 \(g_{ik}\) 和 \(\Gamma_{kl}^{i}\) 各量不可能构造出一个不变量。这一点可以直接从如下事实看出，即只要坐标系选择适当，我们总能使所有的 \(\Gamma_{kl}^{i}\) 在一个给定点为零。然而，存在有标量 \(R\) （四维空间的曲率），尽管它除了包含张量 \(g_{ik}\) 及其一阶导数外，还包含 \(g_{ik}\) 的二阶导数，但 \(R\) 是 \(g_{ik}\) 的二阶导数的线性函数。因为这个线性关系，不变积分式 \(\int R\sqrt{-g}\mathrm{d}\Omega\) 可以利用高斯定理化为一个不包含二阶导数的式子的积分。就是说， \(\int R\sqrt{-g}\mathrm{d}\Omega\) 可以写成下面的形式：
+\begin{equation*}\archiveformula{\int R \sqrt{- g} \mathrm{d} \Omega = \int G \sqrt{- g} \mathrm{d} \Omega + \int \frac{\partial(\sqrt{- g} w^{i})}{\partial x^{i}} \mathrm{d} \Omega ,}\end{equation*}
+式中， \(G\) 仅仅包含张量 \(g_{ik}\) 和它的一阶导数，而在第二个积分内的被积分函数中有某一个量 \(w^{i}\) 的散度的形式（详细计算见本节之末）。按照高斯定理，第二个积分可以变换为在超曲面上的积分，这个超曲面包围着另外两个积分在其上进行的四维体积。当我们变分作用量时，右边第二项的变分等于零，因为在最小作用量原理中，场在积分区域边界上的变分等于零。因此，我们可以写出
+\begin{equation*}\archiveformula{\delta \int R \sqrt{- g} \mathrm{d} \Omega = \delta \int G \sqrt{- g} \mathrm{d} \Omega .}\end{equation*}
+
+左边是一个标量；因此右边的式子也是一个标量（ \(G\) 本身当然不是一个标量）.
+
+\(G\) 这个量满足上面所提出的条件，因为它只包含 \(g_{ik}\) 和它的一阶导数.于是我们可以写出
+\begin{equation*}\archiveformula{\delta S_{\mathrm{g}} = - \frac{c^{3}}{16 \pi k} \delta \int G \sqrt{- g} \mathrm{d} \Omega = - \frac{c^{3}}{16 \pi k} \delta \int R \sqrt{- g} \mathrm{d} \Omega ,}\tag{93.1}\label{eq:93.1}\end{equation*}
+式中 \(k\) 是一个新的普适常数. 与在 \hyperref[sec:27]{\S~27} 中对于电磁场的作用量所做的相似, 我们能够看出, 常数 \(k\) 应当是正的 (参见本节末).
+
+这个常数 \(k\) 称为引力常数. \(k\) 的量纲可以从\eqref{eq:93.1}式直接推出. 作用量的量纲是 \(\mathrm{g}^3 \cdot \mathrm{cm}^{-2} \cdot \mathrm{s}^{-1}\). 所有坐标的量纲是 \(\mathrm{cm}\), 而 \(g_{ik}\) 则没有量纲, 所以 \(R\) 的量纲为 \(\mathrm{cm}^{-2}\). 结果我们得到 \(k\) 的量纲为 \(\mathrm{cm}^3 \cdot \mathrm{g}^{-1} \cdot \mathrm{s}^{-2}\). \(k\) 的数值是
+% Source PDF p. 313
+\begin{equation*}\archiveformula{k = 6. 67 \times 10^{- 8} \mathrm{cm}^{3} \cdot \mathrm{g}^{- 1} \cdot \mathrm{s}^{- 2}.}\tag{93.2}\label{eq:93.2}\end{equation*}
+
+应当指出，我们可以令 \(k\) 等于1（或任何其他没有量纲的数）。然而，质量的单位在这种情况下也就确定了①。
+
+最终，让我们来计算\eqref{eq:93.1}式中的 \(G\) 。从 \(R_{ik}\) 的表达式\eqref{eq:92.7}，我们得到
+\begin{equation*}\archiveformula{\begin{array}{r l} \sqrt{- g} R & = \sqrt{- g} g^{i k} R_{i k} = \\ & = \sqrt{- g} \left\{g^{i k} \frac{\partial \Gamma_{i k}^{l}}{\partial x^{l}} - g^{i k} \frac{\partial \Gamma_{i l}^{l}}{\partial x^{k}} + g^{i k} \Gamma_{i k}^{l} \Gamma_{l m}^{m} - g^{i k} \Gamma_{i l}^{m} \Gamma_{k m}^{l} \right\}. \end{array}}\end{equation*}
+
+对于右边的前两项，我们有
+\begin{equation*}\archiveformula{\begin{array}{l} \sqrt{- g} g^{i k} \frac{\partial \Gamma_{i k}^{l}}{\partial x^{l}} = \frac{\partial}{\partial x^{l}} (\sqrt{- g} g^{i k} \Gamma_{i k}^{l}) - \Gamma_{i k}^{l} \frac{\partial}{\partial x^{l}} (\sqrt{- g} g^{i k}), \\ \sqrt{- g} g^{i k} \frac{\partial \Gamma_{i l}^{l}}{\partial x^{k}} = \frac{\partial}{\partial x^{k}} (\sqrt{- g} g^{i k} \Gamma_{i l}^{l}) - \Gamma_{i l}^{l} \frac{\partial}{\partial x^{k}} (\sqrt{- g} g^{i k}). \end{array}}\end{equation*}
+
+略去全导数，我们便求得
+\begin{equation*}\archiveformula{\begin{array}{r l} \sqrt{- g} G = & \Gamma_{i m}^{m} \frac{\partial}{\partial x^{k}} (\sqrt{- g} g^{i k}) - \Gamma_{i k}^{l} \frac{\partial}{\partial x^{l}} (\sqrt{- g} g^{i k}) - \\ & - (\Gamma_{i l}^{m} \Gamma_{k m}^{l} - \Gamma_{i k}^{l} \Gamma_{l m}^{m}) g^{i k} \sqrt{- g}. \end{array}}\end{equation*}
+
+利用\eqref{eq:86.5}—\eqref{eq:86.8}各公式，我们求得右边的前两项等于 \(\sqrt{-g}\) 乘以
+\begin{equation*}\archiveformula{\begin{array}{r l} & 2 \Gamma_{i k}^{l} \Gamma_{l m}^{i} g^{m k} - \Gamma_{i m}^{m} \Gamma_{k l}^{i} g^{k l} - \Gamma_{i k}^{l} \Gamma_{l m}^{m} g^{i k} = \\ & = g^{i k} (2 \Gamma_{m k}^{l} \Gamma_{l i}^{m} - \Gamma_{l m}^{m} \Gamma_{i k}^{l} - \Gamma_{i k}^{l} \Gamma_{l m}^{m}) = \\ & = 2 g^{i k} (\Gamma_{i l}^{m} \Gamma_{k m}^{l} - \Gamma_{i k}^{l} \Gamma_{l m}^{m}). \end{array}}\end{equation*}
+
+最后，得到
+\begin{equation*}\archiveformula{G = g^{i k} (\Gamma_{i l}^{m} \Gamma_{k m}^{l} - \Gamma_{i k}^{l} \Gamma_{l m}^{m}).}\tag{93.3}\label{eq:93.3}\end{equation*}
+
+度规张量的分量是决定引力场的量. 因此, 在对于引力场的最小作用量原理中, \(g_{ik}\) 各量正是变分的对象. 然而, 在此必须作下面的基本保留. 明言之, 我们现在不能确定在一个实际上可能实现的场中, 作用量积分对于 \(g_{ik}\) 的所有可能的变分有极小值（而不只是极值）。这与下面的事实有关，即不是 \(g_{ik}\) 的每一个变化都联系着时空度规的变化，即引力场的实际变化。在同一个时空中仅仅从一个坐标系变换到另外一个坐标系，分量 \(g_{ik}\) 也要改变。一般来说，每个这样的坐标变换是四个（依坐标的数目）独立变换的集合。为了除去 \(g_{ik}\) 那些不与度规变化有关联的变化，我们可以加上四个辅助条件，并且要求在变分时必须满足这些条件。因此，当最小作用量原理应用到引力场时，我们只能断言，我们能够加四个辅助条件在 \(g_{ik}\) 上，当这些条件被满足时，作用量对于 \(g_{ik}\) 的变分有极小值①。
+
+\archivenote{① 如果设 \(k = c^2\) ；那么，质量就用 \(\mathrm{cm}\) 来度量，此处 \(1\mathrm{cm} = 1.35 \times 10^{28}\mathrm{g}\). 有时会使用下面的量取代 \(k\) ：}
+
+\archivenote{\(\varkappa = \frac{8\pi k}{c^2} = 1.86\times 10^{-27}\mathrm{cm}\cdot \mathrm{g}^{-1},\)}
+
+\archivenote{它被称为爱因斯坦引力常数．}
+
+% Source PDF p. 314
+记住这些要点，现在我们来证明引力常数应当是正的。作为上面所提的四个辅助条件，我们令三个分量 \(g_{0\alpha}\) 等于零，并令由 \(g_{\alpha \beta}\) 的分量所构成的行列式 \(|g_{\alpha \beta}|\) 为常数：
+\begin{equation*}\archiveformula{g_{0 \alpha} = 0, \quad | g_{\alpha \beta} | = \mathrm{const};}\end{equation*}
+
+由于最后一个条件，我们有
+\begin{equation*}\archiveformula{g^{\alpha \beta} \frac{\partial g_{\alpha \beta}}{\partial x^{0}} = \frac{\partial}{\partial x^{0}} | g_{\alpha \beta} | = 0.}\end{equation*}
+
+在作用量表达式的被积函数中，我们有兴趣的是那些包含有 \(g_{ik}\) 对于 \(x^0\) 的导数的项（比较 \hyperref[sec:93]{\S~93} 第 3 段）。利用 \eqref{eq:93.3} 的简单计算表明，在 \(G\) 内的这些项是
+\begin{equation*}\archiveformula{- \frac{1}{4} g^{00} g^{\alpha \beta} g^{\gamma \delta} \frac{\partial g_{\alpha \gamma}}{\partial x^{0}} \frac{\partial g_{\beta \delta}}{\partial x^{0}}.}\end{equation*}
+
+很容易看出，这个量在本质上是负的。事实上，选择一个空间坐标系，这个坐标系在一给定时刻在一给定点是笛卡儿坐标系（因此 \(g_{\alpha \beta} = g^{\alpha \beta} = -\delta_{\alpha \beta}\) ），我们便得到
+\begin{equation*}\archiveformula{- \frac{1}{4} g^{00} \left(\frac{\partial g_{\alpha \beta}}{\partial x^{0}}\right)^{2},}\end{equation*}
+
+并且由于 \(g^{00} = 1 / g_{00} > 0\) ，这个量的符号是显而易见的.
+
+因此，只要 \(g_{\alpha\beta}\) 随着时间 \(x^{0}\) 的变化足够快（在沿 \(dx^{0}\) 的积分限间的时间间隔内），我们可以使 G 有任意大的值。假如 k 是负数，那么，作用量就应该无限制地下降（其值为负而其绝对值则可任意地大），即不可能有极小值。

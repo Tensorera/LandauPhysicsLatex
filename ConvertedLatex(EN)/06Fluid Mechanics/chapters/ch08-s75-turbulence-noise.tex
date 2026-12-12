@@ -1,0 +1,63 @@
+\setcounter{section}{74}\section{Sound excitation by turbulence}\label{sec:75}
+
+% Source PDF p. 301
+Turbulent velocity fluctuations also are a cause of sound excitation in the surrounding fluid. The present section will give the general theory of this effect (M. J. Lighthill 1952). We shall consider the case where the turbulence occupies a finite region \(V_{0}\) surrounded by an infinite volume of fluid at rest. The turbulence itself is treated in terms of incompressible fluid theory, the density changes due to the fluctuations being neglected. This means that the velocity of the turbulent flow is assumed to be much less than that of sound (as was assumed throughout Chapter III).
+
+We shall begin by deriving the general equation, taking into account not only the motion in the sound waves but also the flow in the turbulent region. The only difference from the derivation in \hyperref[sec:64]{\S~64} is that the non-linear term \((\mathbf{v} \cdot \text{grad})\mathbf{v}\) must be retained: although v is much less than c, it is much greater than the fluid velocity in the sound wave. We therefore have instead of \eqref{eq:64.3}
+\begin{equation*}\archiveformula{\partial \mathbf{v} / \partial t + (\mathbf{v} \cdot \mathbf{g r a d}) \mathbf{v} + (1 / \rho_{0}) \mathbf{g r a d} p^{\prime} = 0.}\end{equation*}
+
+Taking the divergence of this equation and using \eqref{eq:64.5},
+\begin{equation*}\archiveformula{\partial p^{\prime} / \partial t + \rho_{0} c^{2} \operatorname{div} \mathbf{v} = 0,}\end{equation*}
+we obtain
+\begin{equation*}\archiveformula{\frac{1}{c^{2}} \frac{\partial^{2} p^{\prime}}{\partial t^{2}} - \triangle p^{\prime} = \rho_{0} \frac{\partial}{\partial x_{i}} \left(v_{k} \frac{\partial v_{i}}{\partial x_{k}}\right).}\end{equation*}
+
+The right-hand side of this equation can be transformed by means of the equation of continuity div v = 0 (the turbulence being regarded as incompressible), and the differentiation with respect to \(x_{k}\) taken outside the brackets. The final result is
+\begin{equation*}\archiveformula{\frac{1}{c^{2}} \frac{\partial^{2} p^{\prime}}{\partial t^{2}} - \triangle p^{\prime} = \rho \frac{\partial^{2} T_{i k}}{\partial x_{i} \partial x_{k}}, \quad T_{i k} = v_{i} v_{k},}\tag{75.1}\label{eq:75.1}\end{equation*}
+the suffix in \(\rho_{0}\) being again omitted. Outside the turbulent region, the expression on the right is a second-order small quantity and may be omitted, so that we return to the wave equation of sound propagation. The non-zero right-hand side in the volume \(V_{0}\) acts as a source of sound. In that volume, v is the velocity of the turbulent flow.
+
+% Source PDF p. 302
+Equation \eqref{eq:75.1} is of the retarded-potential type. The solution which describes emission from a source is
+\begin{equation*}\archiveformula{p^{\prime} (\mathbf{r}, t) = \frac{\rho}{4 \pi} \int \left[ \frac{\partial^{2} T_{i k} (\mathbf{r}_{1} , t)}{\partial x_{1 i} \partial x_{1 k}} \right]_{t - R / c} \frac{\mathrm{d} V_{1}}{R};}\tag{75.2}\label{eq:75.2}\end{equation*}
+see Fields, \hyperref[sec:62]{\S~62}. Here, \(\mathbf{r}\) is the position vector of the point of observation, \(\mathbf{r}_1\) that of a variable point in the region of integration, and \(R = |\mathbf{r} - \mathbf{r}_1|\); the integrand is taken at the "retarded" time \(t - R / c\). The integration in \eqref{eq:75.2} is in practice to be taken only over the volume \(V_0\) in which the integrand is non-zero.
+
+The majority of the energy of turbulent flow is at frequencies \(\sim u/l\) which correspond to the fundamental scale l of the turbulence; u is the characteristic velocity (see \hyperref[sec:33]{\S~33}). These will evidently be also the main frequencies in the spectrum of sound waves excited. The corresponding wavelengths \(\lambda \sim cl/u \gg l\).
+
+To determine the emission intensity, it is sufficient to consider the sound at distances much greater than the wavelength \(\lambda\) (in the wave region); these are also much greater than the linear size of the source, i.e. of the turbulent region.\footnote{In referring to orders of magnitude we make no distinction between the fundamental scale l and the size of the turbulent region, although the latter may be noticeably larger.} The factor 1/R in the integrand may be replaced in this region by 1/r and taken outside the integral (r being the distance from the point of observation to an origin taken somewhere inside the source); we thereby neglect terms that decrease faster than 1/r, which in any case do not contribute to the intensity of waves going to infinity. Thus
+\begin{equation*}\archiveformula{p^{\prime} (\mathbf{r}, t) = \frac{\rho}{4 \pi r} \int \left[ \frac{\partial^{2} T_{i k} \left(\mathbf{r}_{1} , t\right)}{\partial x_{1 i} \partial x_{1 k}} \right]_{t - R / c} d V_{1}.}\tag{75.3}\label{eq:75.3}\end{equation*}
+
+The derivatives in the integrand are taken before the evaluation at \(t - R / c\), that is, only with respect to the first argument of the \(T_{ik}(\mathbf{r}_1, t)\). They may be replaced by derivatives of the functions \(T_{ik}(\mathbf{r}, t - R / c)\) taken with respect to both arguments, the derivatives with respect to the second argument being subtracted. The former are complete divergences, and their integrals give zero when transformed into integrals over distant closed surfaces, since \(T_{ik} = 0\) outside the turbulent region. The derivatives with respect to the variable coordinates \(\mathbf{r}_1\) which appear in the argument \(t - R / c\) may be replaced by those with respect to the coordinates of the point of observation \(\mathbf{r}\), since \(\mathbf{r}\) and \(\mathbf{r}_1\) occur only as the difference \(R = |\mathbf{r} - \mathbf{r}_1|\). We thus obtain
+\begin{equation*}\archiveformula{p^{\prime} (\mathbf{r}, t) = \frac{\rho}{4 \pi r} \frac{\partial^{2}}{\partial x_{i} \partial x_{k}} \int T_{i k} (\mathbf{r}_{1}, t - R / c) \mathrm{d} V_{1}.}\tag{75.4}\label{eq:75.4}\end{equation*}
+
+The time \(t - R / c\) differs from \(t - r / c\) by \(\sim l / c\). This, however, is small compared with the periods \(l / u\) of the fundamental turbulent eddies. This allows the argument \(t - R / c\) in the integrand to be replaced by \(\tau \equiv t - r / c\). Then, differentiating under the integral sign and noting that \(\partial r / \partial x_i = n_i\) (where \(\mathbf{n}\) is a unit vector along \(\mathbf{r}\) ), we obtain
+\begin{equation*}\archiveformula{p^{\prime} (\mathbf{r}, t) = \frac{\rho}{4 \pi c^{2} r} n_{i} n_{k} \int \ddot{T}_{i k} (\mathbf{r}_{1}, \tau) d V_{1}.}\tag{75.5}\label{eq:75.5}\end{equation*}
+where a dot denotes differentiation with respect to \(\tau\).
+
+The tensor \(\ddot{T}_{ik}\), like any symmetrical tensor with non-zero trace, can be put in the form
+\begin{equation*}\archiveformula{\ddot{T}_{i k} = (\ddot{T}_{i k} - \frac{1}{3} \ddot{T}_{l l} \delta_{i k}) + \frac{1}{3} \ddot{T}_{l l} \delta_{i k} \equiv Q_{i k} + Q \delta_{i k},}\tag{75.6}\label{eq:75.6}\end{equation*}
+
+\archivenote{‡ Here, we do not consider the emission spectrum, but take only the principal frequencies which determine the total intensity. Note also that the substitution in question could not have been made at an earlier stage, in \eqref{eq:75.3}, since the integral would then be zero.}
+
+% Source PDF p. 303
+where \(Q_{ik}\) is an “irreducible” tensor with zero trace, and Q is a scalar. Then the spherical wave \eqref{eq:75.5} separates as a sum of two terms:
+\begin{equation*}\archiveformula{p^{\prime} (\mathbf{r}, t) = \frac{\rho}{4 \pi c^{2} r} \left\{\int Q (\mathbf{r}_{1}, \tau) d V_{1} + n_{i} n_{k} \int Q_{i k} (\mathbf{r}_{1}, \tau) d V_{1} \right\},}\tag{75.7}\label{eq:75.7}\end{equation*}
+which respectively represent the emission from monopole and quadrupole sources.
+
+Let us next calculate the total emitted intensity. The sound energy flux density in the wave region is along n at every point, and its magnitude is \(q = {p'}^{2}/c\rho\). The total intensity is found by multiplying q by \(r^{2}\) do and integrating over all directions of n. In practice, however, we are interested not in the instantaneous fluctuating value of the intensity but in the time-averaged value (the turbulence being here assumed “steady”). The latter operation is carried out by writing the squares of the integrals as double integrals and averaging (denoted by angle brackets) under the integral signs. The result is
+\begin{equation*}\archiveformula{\begin{array}{l} I = \frac{\rho_{0}}{60 \pi c^{5}} \iint \langle Q (\mathbf{r}_{1}, \tau) Q (\mathbf{r}_{2}, \tau) \rangle \mathrm{d} V_{1} \mathrm{d} V_{2} + \\ + \frac{\rho_{0}}{30 \pi c^{5}} \iint \langle Q_{i k} (\mathbf{r}_{1}, \tau) Q_{i k} (\mathbf{r}_{2}, \tau) \rangle \mathrm{d} V_{1} \mathrm{d} V_{2}. \end{array}}\tag{75.8}\label{eq:75.8}\end{equation*}
+
+The cross product of the two terms in \eqref{eq:75.7} disappears on integration over directions, and so the total intensity is the sum of the monopole and quadrupole emissions. In the present case, these two parts have in general the same order of magnitude.
+
+Let us estimate this order of magnitude (or rather, determine the dependence of I on the turbulent flow parameters). The tensor components \(T_{ik} \sim u^{2}\), where u is the characteristic velocity of the turbulent flow. Each differentiation with respect to time multiplies this order of magnitude by the characteristic frequency u/l. Hence \(Q \sim u^{4}/l^{2}\). The correlation between the turbulent fluctuation velocities at different points extends to distances \(\sim l\). The quantity of energy emitted as sound by unit mass of the turbulent medium per unit time is therefore
+\begin{equation*}\archiveformula{\varepsilon_{s} \sim \frac{1}{c^{5}} \frac{u^{8}}{l^{4}} l^{3} = \frac{u^{8}}{c^{5} l}.}\tag{75.9}\label{eq:75.9}\end{equation*}
+
+This emission intensity is thus proportional to the eighth power of the turbulent flow velocity.
+
+The turbulent flow is maintained by power supplied from some external source. In the "steady" case, this is equal to the energy dissipated per unit time. The latter is, per unit mass, \(\varepsilon_{d} \sim u^{3}/l.\ddagger\). The acoustic efficiency may be defined as the ratio of the emitted power and the dissipated power:
+\begin{equation*}\archiveformula{\varepsilon_{s} / \varepsilon_{d} \sim (u / c)^{5}.}\tag{75.10}\label{eq:75.10}\end{equation*}
+
+The high power of \(u / c\) has the result that when \(u / c \ll 1\) the effectiveness of turbulence as a sound source is low.
+
+† This integration is achieved by using the following expressions for the mean products of two and four components of n:
+\begin{equation*}\archiveformula{n_{i} n_{k} = \frac{1}{3} \delta_{i k}, \quad n_{i} n_{k} n_{l} n_{m} = \frac{1}{15} (\delta_{i k} \delta_{l m} + \delta_{i l} \delta_{k m} + \delta_{l m} \delta_{k l}).}\end{equation*}
+
+\archivenote{‡ See \eqref{eq:33.1}. We here do not distinguish between u and \(\Delta u\); the choice of the frame of reference in which the flow is considered is determined by the fact that the fluid is assumed to be at rest outside the turbulent region.}

@@ -1,0 +1,69 @@
+## 题面
+
+> [中文第 3 卷 · §103 · 第 3 题 · 原书 PDF 第 393 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch13-ex-s103-problems.tex) / [英文第 3 卷 · §103 · 第 3 题 · 原书 PDF 第 434 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch13-ex-s103-problems.tex)
+
+求 $J=1$ 的非对称刚性陀螺的转动能级。设主轴 $\xi,\eta,\zeta$ 的转动惯量分别为 $I_A,I_B,I_C$，并记 $a=1/I_A$、$b=1/I_B$、$c=1/I_C$。
+
+## 解答
+
+### 解题思路
+
+$J=1$ 时只有 $k=-1,0,1$ 三个基矢。哈密顿量只连接相差两个单位的 $k$，所以 $k=0$ 单独给出一个能级，另外两个能级由 $k=\pm1$ 的对称和反对称组合给出。
+
+### 对角化哈密顿量
+
+在固定 $M$ 的子空间中省略 $J,M$。由上一题的矩阵元代入 $J(J+1)=2$，得到
+
+$$
+D_0=\frac{\hbar^2}{2}(a+b),\qquad
+D_1=D_{-1}=\frac{\hbar^2}{4}(a+b)+\frac{\hbar^2}{2}c,\qquad
+V_{-1}=\frac{\hbar^2}{4}(a-b).
+$$
+
+$k=0$ 态的本征值就是 $D_0$。在 $|1\rangle,|-1\rangle$ 基底中，剩下的一块矩阵的两个对角元均为 $D_1$，两个非对角元均为 $V_{-1}$。因此归一化组合 $|1,\pm\rangle=(|1\rangle\pm|-1\rangle)/\sqrt2$ 的本征值为 $D_1\pm V_{-1}$。三个能级为
+
+$$
+E_1=\frac{\hbar^2}{2}(a+b),\qquad
+E_2=\frac{\hbar^2}{2}(a+c),\qquad
+E_3=\frac{\hbar^2}{2}(b+c).
+$$
+
+### 确定本征态的对称类型
+
+记 $C_{2\xi},C_{2\eta},C_{2\zeta}$ 为绕三根体轴转过 $\pi$ 的操作。$A$ 型在三个转动下均为偶，$B_1,B_2,B_3$ 分别只在 $C_{2\zeta},C_{2\eta},C_{2\xi}$ 下为偶。
+
+在上一题的升降算符相位约定下，$C_{2\zeta}|k\rangle=(-1)^k|k\rangle$，而 $C_{2\xi}|k\rangle=(-1)^J|-k\rangle$。后一关系可由 $\hat J_\xi$ 的矩阵验证：它是通常的自旋 $J$ 的 $x$ 分量矩阵，在 $2J$ 个自旋 $1/2$ 的完全对称空间中，绕 $x$ 转过 $\pi$ 使全部投影翻转，并给出总相位 $(-i)^{2J}=(-1)^J$。再由 $C_{2\eta}=C_{2\xi}C_{2\zeta}$ 即可定出第三个符号。因此
+
+| 能级 | 归一化本征态 | 对称类型 |
+|---|---|---|
+| $E_1$ | $|0,+\rangle$ | $B_1$ |
+| $E_2$ | $|1,+\rangle$ | $B_2$ |
+| $E_3$ | $|1,-\rangle$ | $B_3$ |
+
+各能量均与定轴投影 $M=-1,0,1$ 无关。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The secular equation, of the third degree, falls into three linear equations. One of these gives
+
+$$
+E _ {1} = \langle 0 + _ {i} H | 0 + \rangle = \frac {1}{2} h ^ {2} (a + b).\tag{3}
+$$
+
+From this we can at once write down the other two energy levels, since it is obvious that the three parameters $a, b, c$ enter the problem in a symmetrical manner. Hence
+
+$$
+E _ {2} = \frac {1}{2} h ^ {2} (a + c), \quad E _ {3} = \frac {1}{2} h ^ {2} (b + c).\tag{4}
+$$
+
+The levels $E_1, E_2, E_3$ belong to the symmetry types $B_1, B_2, B_3$ respectively. The wave functions of these states are $\psi_1 = \psi_{10}^+, \psi_2 = \psi_{11}^+, \psi_3 = \psi_{11}^-$ .
+
+Original footnotes
+
+† This follows at once from considerations of symmetry. The energy $E_{1}$ , for instance, is symmetrical with respect to the parameters $a$ and $b$ , and this property belongs to the energy of a state whose symmetry about the $\xi$ and $\eta$ axes is the same, i.e. a state of the type $B_{1}$ .
+
+[Source: Quantum Mechanics, §103, Problem 3, English PDF p. 434.]
+
+---

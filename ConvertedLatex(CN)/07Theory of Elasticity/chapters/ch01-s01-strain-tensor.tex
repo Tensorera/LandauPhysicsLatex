@@ -1,0 +1,80 @@
+\setcounter{section}{0}\section{应变张量}\label{sec:1}
+
+% Source PDF p. 14
+弹性理论是把固体作为连续介质处理的固体力学的一个分支.\footnote{。弹性理论的基本方程是柯西(A-L. Cauchy)和泊松(S. D. Poisson)在19世纪20年代建立的.}
+
+在作用力的影响下, 固体会发生不同程度的形变, 即其体积和形状改变. 我们将以如下的方式来从数学上描述物体的形变. 物体中任意一点的位置由该点在某一坐标系中的径矢 \(r\) (其分量为 \(x_{1} = x, x_{2} = y, x_{3} = z\) ) 来确定. 当物体形变时, 一般来说, 它的所有的点都发生了位移. 现在我们来考查其中的任一给定点, 如果在形变前它的径矢为 \(r\), 形变后它变为另一径矢 \(r'\) (分量为 \(x_{i}'\) ). 在形变时, 物体上点的位移可以用矢量 \(r' - r\) 表示, 我们把它记为 \(u\), 即:
+\begin{equation*}\archiveformula{u_{i} = x_{i}^{\prime} - x_{i}.}\tag{1.1}\label{eq:1.1}\end{equation*}
+
+矢量 \(\pmb{u}\) 称为形变矢量（或位移矢量). 不言而喻，点在位移后的坐标 \(x_{i}^{\prime}\) 是该点在位移前坐标 \(x_{i}\) 的函数. 因此，位移矢量 \(u_{i}\) 也是坐标 \(x_{i}\) 的函数. 作为 \(x_{i}\) 的函数给定矢量 \(\pmb{u}\) 后，物体的形变也就完全确定了.
+
+当物体形变时, 其点与点之间的距离发生改变. 考查无限邻近的两个任意点. 如果在形变前它们之间的径矢是 \(dx_{i}\), 则在形变后这两点之间的径矢变为 \(dx_{i}^{\prime} = dx_{i} + du_{i}\). 形变前这两点的距离为
+\begin{equation*}\archiveformula{\mathrm{d} l = \sqrt{\mathrm{d} x_{1}^{2} + \mathrm{d} x_{2}^{2} + \mathrm{d} x_{3}^{2}},}\end{equation*}
+
+在形变后变为
+\begin{equation*}\archiveformula{\mathrm{d} l^{\prime} = \sqrt{\mathrm{d} x_{1}^{\prime 2} + \mathrm{d} x_{2}^{\prime 2} + \mathrm{d} x_{3}^{\prime 2}}.}\end{equation*}
+
+% Source PDF p. 15
+按照通常的求和书写规则,可以写为
+\begin{equation*}\archiveformula{\mathrm{d} l^{2} = \mathrm{d} x_{i}^{2}, \quad \mathrm{d} l^{\prime 2} = \mathrm{d} x_{i}^{\prime 2} = (\mathrm{d} x_{i} + \mathrm{d} u_{i})^{2},}\end{equation*}
+
+以 \(\mathrm{d}u_{i} = \frac{\partial u_{i}}{\partial x_{k}}\mathrm{d}x_{k}\) 代入，我们可将 \(\mathrm{d}{l'}^2\) 改写为
+\begin{equation*}\archiveformula{\mathrm{d} l^{\prime 2} = \mathrm{d} l^{2} + 2 \frac{\partial u_{i}}{\partial x_{k}} \mathrm{d} x_{i} \mathrm{d} x_{k} + \frac{\partial u_{i}}{\partial x_{k}} \frac{\partial u_{i}}{\partial x_{l}} \mathrm{d} x_{k} \mathrm{d} x_{l}.}\end{equation*}
+
+由于右端的第二项中的角标 \(i\) 与 \(k\) 是傀标，它们可以互换而写成对称的形式
+\begin{equation*}\archiveformula{\left(\frac{\partial u_{i}}{\partial x_{k}} + \frac{\partial u_{k}}{\partial x_{i}}\right) \mathrm{d} x_{i} \mathrm{d} x_{k}.}\end{equation*}
+
+在第三项中, 将角标 i 与 l 互换. 这样就可以得到 \(d{l'}^{2}\) 的最终表达式为
+\begin{equation*}\archiveformula{\mathrm{d} l^{\prime 2} = \mathrm{d} l^{2} + 2 u_{i k} \mathrm{d} x_{i} \mathrm{d} x_{k},}\tag{1.2}\label{eq:1.2}\end{equation*}
+其中
+\begin{equation*}\archiveformula{u_{i k} = \frac{1}{2} \left(\frac{\partial u_{i}}{\partial x_{k}} + \frac{\partial u_{k}}{\partial x_{i}} + \frac{\partial u_{l}}{\partial x_{i}} \frac{\partial u_{l}}{\partial x_{k}}\right).}\tag{1.3}\label{eq:1.3}\end{equation*}
+
+物体形变时长度元的变化就由这些表达式确定. 张量 \(u_{ik}\) 称为应变张量. 由其定义可知它是对称的, 即
+\begin{equation*}\archiveformula{u_{i k} = u_{k i}.}\tag{1.4}\label{eq:1.4}\end{equation*}
+和任何对称张量一样, 可以在每一给定点上把张量 \(u_{ik}\) 化为主轴表示. 这就是说, 在每一个给定点上, 可以选取这样的坐标系——在其中只有对角分量 \(u_{11}, u_{22}, u_{33}\) 不等于零. 这些分量称为应变张量的主值, 把它们记为 \(u^{(1)}, u^{(2)}, u^{(3)}\). 但必须注意, 虽然在物体某一点上张量 \(u_{ik}\) 化归到主轴, 一般而言, 在所有其它点上的张量仍是非对角张量.
+
+如果把给定点的应变张量化到主轴,则围绕该点的体元内的长度单元\eqref{eq:1.2}将具有以下形式:
+\begin{equation*}\archiveformula{\mathrm{d} l^{\prime 2} = \left(\delta_{i k} + 2 u_{i k}\right) \mathrm{d} x_{i} \mathrm{d} x_{k} = \left(1 + 2 u^{(1)}\right) \mathrm{d} x_{1}^{2} + \left(1 + 2 u^{(2)}\right) \mathrm{d} x_{2}^{2} + \left(1 + 2 u^{(3)}\right) \mathrm{d} x_{3}^{2}.}\end{equation*}
+
+我们看到, 这个表达式可以分解为三个独立的项. 这就是说, 在每一个体元内, 物体的形变可以看作按照三个相互垂直方向 (张量的主轴方向) 的三个独立形变的总和. 这些形变中的每一个都是沿主轴的简单拉伸 (或压缩): 沿第一主轴的长度 \(\mathrm{d}x_{1}\) 变为
+\begin{equation*}\archiveformula{\mathrm{d} x_{1}^{\prime} = \sqrt{1 + 2 u^{(1)}} \mathrm{d} x_{1},}\end{equation*}
+
+另外两轴与此类似. 因此, 量
+\begin{equation*}\archiveformula{\sqrt{1 + 2 u^{(i)}} - 1}\end{equation*}
+是沿第 \(i\) 个主轴的相对伸长 \((\mathrm{d}x_{i}^{\prime} - \mathrm{d}x_{i}) / \mathrm{d}x_{i}\)
+
+实际上,几乎在物体所有的形变情形下应变都是小的.这就是说,物体中的任何一段距离的变化与这段距离本身相比都是小量.换句话说,与1相比相对伸长是小量. 以下我们将把所有的应变都看作小应变.
+
+% Source PDF p. 16
+如果物体受到小应变,则可知确定物体内长度相对变化的应变张量的所有分量也是小量.至于位移矢量 \(u_{i}\),即使是在小应变的情形下,有时也可能是大的.例如在细长杆发生很大弯曲的情形下,即杆的两端在空间有显著的位移时,在杆内的拉伸和压缩也是微小的.
+
+除这种特殊情形外\footnote{除了细杆的形变,薄板弯曲成柱面的形变也应当归入这一类. 这时还应当排除“三维”物体在形变时伴随有绕某个轴转动有限角度的情形.}, 小应变时位移矢量总是微小的. 事实上, 任何“三维”物体 (即其尺寸在任何方向上都不特别小的物体) 显然不可能发生这样的形变, 即其各部分在空间的位移很大, 而物体内部却没有强烈的拉伸和压缩.
+
+我们将在第二章中单独讨论细杆. 于是, 在其余的对应于小应变的情形, 位移矢量及其对坐标的导数也是小的. 因此, 一般表达式\eqref{eq:1.3}中的最后一项可以看作二阶小量而略去. 这样一来, 在小应变情形下, 应变张量可以由表达式
+\begin{equation*}\archiveformula{u_{i k} = \frac{1}{2} \left(\frac{\partial u_{i}}{\partial x_{k}} + \frac{\partial u_{k}}{\partial x_{i}}\right)}\tag{1.5}\label{eq:1.5}\end{equation*}
+
+来确定. 精确到高阶小量, 给定点上沿应变张量主轴方向的长度元的相对伸长是
+\begin{equation*}\archiveformula{\sqrt{1 + 2 u^{(i)}} - 1 \approx u^{(i)},}\end{equation*}
+
+也就是说,它们是张量 \(u_{ik}\) 的主值.
+
+让我们来考虑任意一个无限小的体元 \(\mathrm{d}V\) ，并确定它在物体形变后的大小 \(\mathrm{d}V'\) 。为此，选取所考虑点上的应变张量的主轴作为坐标轴。这时长度元 \(\mathrm{d}x_1\) ， \(\mathrm{d}x_2\) ， \(\mathrm{d}x_3\) 在形变后将变为 \(\mathrm{d}x_1' = (1 + u^{(1)})\mathrm{d}x_1\) 等等。体积 \(\mathrm{d}V\) 等于乘积 \(\mathrm{d}x_1\mathrm{d}x_2\mathrm{d}x_3\) ，而体积 \(\mathrm{d}V'\) 等于 \(\mathrm{d}x_1'\mathrm{d}x_2'\mathrm{d}x_3'\) ，于是
+\begin{equation*}\archiveformula{\mathrm{d} V^{\prime} = \mathrm{d} V (1 + u^{(1)}) (1 + u^{(2)}) (1 + u^{(3)}).}\end{equation*}
+
+略去高阶小量,我们得到
+\begin{equation*}\archiveformula{\mathrm{d} V^{\prime} = \mathrm{d} V (1 + u^{(1)} + u^{(2)} + u^{(3)}).}\end{equation*}
+
+众所周知，张量主值之和 \(u^{(1)} + u^{(2)} + u^{(3)}\) 是一个不变量，它在任何坐标系中都应当等于张量的对角分量之和
+\begin{equation*}\archiveformula{u_{i i} = u_{11} + u_{22} + u_{33}.}\end{equation*}
+
+于是，
+\begin{equation*}\archiveformula{\mathrm{d} V^{\prime} = \mathrm{d} V (1 + u_{i i}).}\tag{1.6}\label{eq:1.6}\end{equation*}
+
+我们看出,应变张量对角分量之和给定了体积的相对变化: \((\mathrm{d}V'-\mathrm{d}V)/\mathrm{d}V\).
+
+应变张量的分量在球坐标或柱坐标中的表示经常比其在笛卡儿坐标系的表示更便于应用. 这里我们给出在这两个坐标系里以位移矢量各分量导数表示的应变张量分量的表达式以便参考. 在球坐标 \(r, \theta, \varphi\) 中, 我们有
+% Source PDF p. 17
+\begin{equation*}\archiveformula{\left. \begin{array}{l} u_{r r} = \frac{\partial u_{r}}{\partial r}, \quad u_{\theta \theta} = \frac{1}{r} \frac{\partial u_{\theta}}{\partial \theta} + \frac{u_{r}}{r}, \\ u_{\varphi \varphi} = \frac{1}{r \sin \theta} \frac{\partial u_{\varphi}}{\partial \varphi} + \frac{u_{0}}{r} \cot \theta + \frac{u_{r}}{r}, \\ 2 u_{\theta \varphi} = \frac{1}{r} \left(\frac{\partial u_{\varphi}}{\partial \theta} - u_{\varphi} \cot \theta\right) + \frac{1}{r \sin \theta} \frac{\partial u_{\theta}}{\partial \varphi}, \\ 2 u_{r \theta} = \frac{\partial u_{\theta}}{\partial r} - \frac{u_{\theta}}{r} + \frac{1}{r} \frac{\partial u_{r}}{\partial \theta}, \\ 2 u_{\varphi r} = \frac{1}{r \sin \theta} \frac{\partial u_{r}}{\partial \varphi} + \frac{\partial u_{\varphi}}{\partial r} - \frac{u_{\varphi}}{r}. \end{array} \right\}}\tag{1.7}\label{eq:1.7}\end{equation*}
+
+在柱坐标 \(r, \varphi, z\) 中
+\begin{equation*}\archiveformula{\left. \begin{array}{l} u_{r r} = \frac{\partial u_{r}}{\partial r}, \quad u_{\varphi \varphi} = \frac{1}{r} \frac{\partial u_{\varphi}}{\partial \varphi} + \frac{u_{r}}{r}, \quad u_{z z} = \frac{\partial u_{z}}{\partial z}, \\ 2 u_{\varphi z} = \frac{1}{r} \frac{\partial u_{z}}{\partial \varphi} + \frac{\partial u_{\varphi}}{\partial z}, \quad 2 u_{r z} = \frac{\partial u_{r}}{\partial z} + \frac{\partial u_{z}}{\partial r}, \\ 2 u_{r \varphi} = \frac{\partial u_{\varphi}}{\partial r} - \frac{u_{\varphi}}{r} + \frac{1}{r} \frac{\partial u_{r}}{\partial \varphi}. \end{array} \right\}}\tag{1.8}\label{eq:1.8}\end{equation*}

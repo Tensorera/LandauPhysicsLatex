@@ -1,0 +1,109 @@
+## 题面
+
+> [中文第 3 卷 · §141 · 第 1 题 · 原书 PDF 第 553 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch17-ex-s141-problems.tex) / [英文第 3 卷 · §141 · 第 1 题 · 原书 PDF 第 608 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch17-ex-s141-problems.tex)
+
+对于中心势散射，证明在同一正能量 $E$ 下，相邻整数轨道角动量对应的相移满足
+
+$$
+\delta_{l+1}(E)-\delta_l(E)<\frac{\pi}{2},
+\qquad l=0,1,2,\ldots .
+$$
+
+## 解答
+
+### 解题思路
+
+把离心项中的 $l$ 当作连续变量。径向方程对 $l$ 求导后会出现与 $2l+1$ 成正比的源项，与原方程配合可将它变成一个边界项，而无穷远处的边界项恰好含有相移对 $l$ 的导数。
+
+### 用径向方程确定相移导数的上界
+
+设 $m$ 为粒子质量，$k=\sqrt{2mE}/\hbar$，$\chi_l(r)$ 为实的约化径向波函数。取原点处的正则解，并将相移取在随 $l$ 连续变化的分支上。对通常的短程中心势，采用归一化
+
+$$
+\chi_l(r)\sim 2\sin\left(kr-\frac{\pi l}{2}+\delta_l(E)\right),
+\qquad r\to\infty .
+$$
+
+固定 $E$，令 $u_l=\partial_l\chi_l$，撇号表示对 $r$ 求导。径向方程及其对 $l$ 的导数分别为
+
+$$
+\begin{aligned}
+\chi_l''+Q_l\chi_l&=0,\\
+u_l''+Q_lu_l&=\frac{2l+1}{r^2}\chi_l,\\
+Q_l(r)&=\frac{2m}{\hbar^2}\bigl(E-U(r)\bigr)-\frac{l(l+1)}{r^2}.
+\end{aligned}
+$$
+
+将第二式乘以 $\chi_l$，减去第一式乘以 $u_l$，得到
+
+$$
+\frac{\mathrm d}{\mathrm dr}\left(\chi_lu_l'-\chi_l'u_l\right)
+=(2l+1)\frac{\chi_l^2}{r^2}.
+$$
+
+在原点，正则边界条件使括号中的量趋于零。例如，若 $r^2U(r)\to0$ 且正则解满足 $\chi_l\sim C(l)r^{l+1}$，则 $\partial_l\chi_l$ 中的 $\ln r$ 项在这个组合中相消，剩下的量按 $r^{2l+1}$ 趋于零。
+
+在无穷远处，记 $\Phi=kr-\pi l/2+\delta_l(E)$，$\beta=\partial_l\delta_l-\pi/2$。此时 $u_l\sim2\beta\cos\Phi$，$u_l'\sim-2k\beta\sin\Phi$，因此
+
+$$
+\lim_{r\to\infty}\left(\chi_lu_l'-\chi_l'u_l\right)
+=-4k\beta.
+$$
+
+对径向恒等式积分便有
+
+$$
+4k\left(\frac{\pi}{2}-\partial_l\delta_l\right)
+=(2l+1)\int_0^\infty\frac{\chi_l^2(r)}{r^2}\,\mathrm dr>0.
+$$
+
+由于 $k>0$，在 $[l,l+1]$ 上积分得到
+
+$$
+\delta_{l+1}(E)-\delta_l(E)
+=\int_l^{l+1}\partial_s\delta_s(E)\,\mathrm ds
+<\frac{\pi}{2}.
+$$
+
+### 对束缚能级数的推论
+
+若相移分支取为 $\delta_l(\infty)=0$，且势满足通常的莱文森定理、没有零能阈值态的修正，则第 $l$ 个分波的束缚能级数为 $n_l=\delta_l(0)/\pi$。取 $E\downarrow0$ 时，正能量处的严格不等式只能直接给出非严格的上界。由于能级数之差是整数，仍有
+
+$$
+n_{l+1}-n_l
+=\frac{\delta_{l+1}(0)-\delta_l(0)}{\pi}
+\leq\frac12
+\quad\Longrightarrow\quad n_{l+1}\leq n_l.
+$$
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. We will regard $l$ as a continuous real variable, and differentiate (32.10) with respect to it:
+
+$$
+\frac {\partial \chi^ {n}}{\partial l} + \left[ \frac {2 m}{\hbar^ {2}} (E - U) - \frac {l (l + 1)}{r ^ {2}} \right] \frac {\partial \chi}{\partial l} = (2 l + 1) \chi / r ^ {2}.
+$$
+
+Multiplication of this by $\chi$ and the original equation by $\partial \chi / \partial l$ , and subtraction, gives
+
+$$
+[ \chi \partial \chi^ {\prime} / \partial l - \chi^ {\prime} \partial \chi / \partial l ] ^ {\prime} = (2 l + 1) \chi^ {2} / r ^ {2}.
+$$
+
+We integrate this over r from 0 to $\infty$ . For r = 0 the expression in the square brackets is zero, and for $r \to \infty$ we can use for $\chi$ the asymptotic expression (33.20). The result is
+
+$$
+4 k \left(\frac {1}{2} \pi - \partial \delta_ {l} / \partial l\right) = (2 l + 1) \int_ {0} ^ {x} (\chi^ {2} / r ^ {2}) \mathrm{d} r > 0,
+$$
+
+so that $\partial \delta_l / \partial l < \frac{1}{2}\pi$ . Integration over $l$ from $l$ to $l + 1$ gives the required inequality. Together with (133.17), it shows that the number $n_l$ of discrete levels does not increase with $l$ . As $E \to \infty$ and the Born approximation becomes valid, the scattering phases tend to zero, so that $\delta_l(\infty) = 0$ . Then
+
+$$
+n _ {t + 1} - n _ {t} = (1 / \pi) [ \delta_ {t + 1} (0) - \delta_ {t} (0) ] <   \frac {1}{2}, \quad n _ {t + 1} - n _ {t} \leqslant 0.
+$$
+
+[Source: Quantum Mechanics, §141, Problem 1, English PDF p. 608.]
+
+---

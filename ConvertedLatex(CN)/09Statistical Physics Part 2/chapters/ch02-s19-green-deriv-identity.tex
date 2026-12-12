@@ -1,0 +1,113 @@
+\setcounter{section}{18}\section{格林函数微商恒等式}\label{sec:19}
+
+% Source PDF p. 77
+在有关格林函数的数学工具中,格林函数的微商和准粒子散射幅之间的某些恒等关系起着重要作用.这些关系式的推导都是同样的,即算出在某一虚设的“外场”影响下格林函数的改变,而该外场对系统作用的结果预先是已知的.
+
+因此,首先要算出在任意“外场”影响下格林函数的改变 \(\delta G\). 这种场在哈密顿量中的对应项为:
+\begin{equation*}\archiveformula{\delta \hat{V}^{(1)} = \int \hat{\Psi}_{\alpha}^{+} (t, r) \delta \hat{U} \hat{\Psi}_{\alpha} (t, r) d^{3} x,}\tag{19.1}\label{eq:19.1}\end{equation*}
+其中 \(\delta\hat{U}\) 为某一算符, 它作用在 r(也可以和时间 t 有关) 的函数上.
+
+当有外场存在时,格林函数已与两个4维动量 \(P_{1}\) 和 \(P_{2}\) 有关. 在图技术中,这种外场可用新的图元素——外虚线来表示:
+
+\archiveimage{0.247}{p0077-1371.jpg}
+
+并且这种线相当于因子
+\begin{equation*}\archiveformula{- \mathrm{i} \delta U (P_{2}, P_{1}) = - \mathrm{i} \int \mathrm{e}^{\mathrm{i} P_{2} X} \delta \hat{U} \mathrm{e}^{- \mathrm{i} P_{1} X} \mathrm{d}^{4} X.}\tag{19.2}\label{eq:19.2}\end{equation*}
+
+外场对于精确格林函数的第一级修正可表为两个骨架图之和：
+
+\archivenote{① 见 N. D. Mermin, Phys. Rev, 159, 161 (1967).}
+
+% Source PDF p. 78
+\begin{equation*}\archiveformula{\mathrm{i} \delta G (P_{2}, P_{1}) = P_{2} \xleftarrow {} P_{1} + \begin{array}{c} P_{1} \\ P_{2} \end{array} Q_{1}}\tag{19.3}\label{eq:19.3}\end{equation*}
+其中所有实线——粗线为精确 G 函数, 小圆为精确顶角函数 \((\mathrm{i}\Gamma)\). 将该等式以解析形式写出来, 则有
+\begin{equation*}\archiveformula{\begin{array}{l} \delta G_{\beta \alpha} (P_{2}, P_{1}) = G_{\beta \gamma} (P_{2}) \delta U (P_{2}, P_{1}) G_{\gamma \alpha} (P_{1}) - \\ - \mathrm{i} G_{\beta \gamma} (P_{2}) G_{\varepsilon \alpha} (P_{1}) \int \Gamma_{\gamma \delta , \varepsilon \zeta} (P_{2}, Q_{1}; P_{1}, Q_{2}) \times \\ \times \delta U (Q_{2}, Q_{1}) G_{\zeta \kappa} (Q_{2}) G_{\kappa \delta} (Q_{1}) \frac{\mathrm{d}^{4} Q_{1}}{(2 \pi)^{4}}, \end{array}}\tag{19.4}\label{eq:19.4}\end{equation*}
+
+并且 \(Q_{2} + P_{1} = P_{2} + Q_{1}\).
+
+我们感兴趣的头两个恒等式与系统中粒子数守恒有关. 这一性质表现在系统哈密顿量中 \(\psi\) 算符是成对出现的, 即对每个宗量 \(X\), 算符 \(\hat{\Psi}^{+}(X)\) 和 \(\Psi(X)\) 各出现一次.
+
+现在对 \(\psi\) 算符进行规范变换：
+\begin{equation*}\archiveformula{\hat{\Psi}_{\alpha} (X) = \hat{\Psi}_{\alpha}^{\prime} (X) e^{- i \chi (X)}, \quad \hat{\Psi}_{\alpha}^{+} = \hat{\Psi}_{\alpha}^{\prime +} e^{i \chi (X)},}\tag{19.5}\label{eq:19.5}\end{equation*}
+式中 \(\chi(X)\) 为实函数\footnote{这类似于量子电动力学中的规范变换(见第三卷)(111.8—111.9).}. 根据前面指出的哈密顿量的性质, 如果 \(\hat{\Psi}\) 遵从“薛定谔方程”\eqref{eq:7.8}, \(\hat{\Psi}'\) 则遵从作如下代换的薛定谔方程:
+\begin{equation*}\archiveformula{\Delta \rightarrow (\nabla - \mathrm{i} \nabla \chi)^{2}, \quad \frac{\partial}{\partial t} \rightarrow \frac{\partial}{\partial t} - \mathrm{i} \frac{\partial \chi}{\partial t}.}\end{equation*}
+
+当 \(\chi = \delta \chi\) 为无穷小量时，方程的这个改变相当于给哈密顿量附加一“外场”：
+\begin{equation*}\archiveformula{\delta \hat{U} = - \frac{\partial \delta \chi}{\partial t} + \frac{\mathrm{i}}{2 m} (\Delta \delta \chi + 2 (\nabla \delta \chi) \nabla).}\end{equation*}
+
+特别是,如果
+\begin{equation*}\archiveformula{\delta \chi (X) = \operatorname{Re} (\chi_{0} \mathrm{e}^{- \mathrm{i} K X}), \quad K = (\omega , k)}\end{equation*}
+
+(由于以后的运算具有线性,因此记号 Re 可以略去),所以
+\begin{equation*}\archiveformula{\delta U (P_{2}, P_{1}) = \mathrm{i} (2 \pi)^{4} \chi_{0} \delta^{(4)} (P_{2} - P_{1} - K) \left\{\omega - \frac{1}{2 m} k (p_{1} + p_{2}) \right\}.}\tag{19.6}\label{eq:19.6}\end{equation*}
+
+另一方面，由 \(\psi\) 算符
+\begin{equation*}\archiveformula{\hat{\Psi}_{\alpha}^{\prime} = \hat{\Psi}_{\alpha} (1 + \mathrm{i} \delta \chi), \quad \hat{\Psi}_{\alpha}^{\prime +} = \hat{\Psi}_{\alpha}^{+} (1 - \mathrm{i} \delta \chi)}\end{equation*}
+
+% Source PDF p. 79
+构成的格林函数与由算符 \(\hat{\Psi},\hat{\Psi}^{+}\) 构成的函数之差为：
+\begin{equation*}\archiveformula{\delta G_{\alpha \beta} (X_{1}, X_{2}) = \mathrm{i} G_{\alpha \beta} (X_{1}, X_{2}) [ \delta \chi (X_{1}) - \delta \chi (X_{2}) ],}\end{equation*}
+或以傅里叶分量表示：
+\begin{equation*}\archiveformula{\begin{array}{l} \delta G_{\alpha \beta} (P_{2}, P_{1}) = \int \delta G_{\alpha \beta} (X_{1}, X_{2}) e^{i (P_{2} X_{1} - P_{1} X_{2})} d^{4} X_{1} d^{4} X_{2} = \\ = i [ G_{\alpha \beta} (P_{1}) - G_{\alpha \beta} (P_{2}) ] \delta \chi (P_{2} - P_{1}), \end{array}}\tag{19.7}\label{eq:19.7}\end{equation*}
+式中
+\begin{equation*}\archiveformula{\delta \chi (P) = \int \delta \chi (X) e^{i P X} d^{4} X = (2 \pi)^{4} \chi_{0} \delta^{(4)} (P - K).}\end{equation*}
+
+因此，同一个变化 \(\delta G_{\alpha \beta}\) 可表为两种形式：\eqref{eq:19.7}式和\eqref{eq:19.4}式[需要将\eqref{eq:19.6}式的 \(\delta U\) 代入后者).使这两个表达式相等，（经过 \(G_{\alpha \beta} = G\delta_{\alpha \beta}\) 代换和重新表示某些变量之后）我们得到：
+\begin{equation*}\archiveformula{\begin{array}{l} \delta_{\alpha \beta} [ G (P + K) - G (P) ] = G (P + K) G (P) \left\{\left[ - \omega + \frac{\boldsymbol{k} \cdot (2 \boldsymbol{p} + \boldsymbol{k})}{2 m} \right] \delta_{\alpha \beta} + \right. \\ \left. + \mathrm{i} \int \Gamma_{\beta \delta , \alpha \delta} (K; P, Q) G (Q) G (Q - K) \left[ \omega - \frac{\boldsymbol{k} \cdot (2 \boldsymbol{q} - \boldsymbol{k})}{2 m} \right] \frac{\mathrm{d}^{4} Q}{(2 \pi)^{4}} \right\}. \end{array}}\end{equation*}
+
+在这个等式中取 \(\omega, k \rightarrow 0\) 时的极限, 便得到待求的恒等式; 这时
+\begin{equation*}\archiveformula{G (P + K) - G (P) \rightarrow \omega \frac{\partial G}{\partial p_{0}} + k \frac{\partial G}{\partial p}}\tag{19.8}\label{eq:19.8}\end{equation*}
+
+[式中 \(P = (p_0, p)\) ]. 在 \(k / \omega \to 0\) 的条件下取此极限, 我们得到第一个恒等式:
+\begin{equation*}\archiveformula{\delta_{\alpha \beta} \frac{\partial G (P)}{\partial p_{0}} = - \left\{G^{2} (P) \right\}_{\omega} \left[ \delta_{\alpha \beta} - \mathrm{i} \int \Gamma_{\beta \delta , \alpha \delta}^{\omega} (P, Q) \left\{G^{2} (Q) \right\}_{\omega} \frac{\mathrm{d}^{4} Q}{(2 \pi)^{4}} \right],}\tag{19.9}\label{eq:19.9}\end{equation*}
+这里引入了记号
+\begin{equation*}\archiveformula{\{G^{2} (P) \}_{\omega} = \lim_{\omega , k \to 0} G (P) G (P + K), \text{\text{当}} k / \omega \to 0 \text{\text{时}}.}\tag{19.10}\label{eq:19.10}\end{equation*}
+
+用类似方法，在 \(\omega / k \to 0\) 的条件下取极限，我们又得到一个恒等式：
+\begin{equation*}\archiveformula{\delta_{\alpha \beta} \frac{\partial G}{\partial \boldsymbol{p}} = \left\{G^{2} (P) \right\}_{k} \left[ \frac{\boldsymbol{p}}{m} \delta_{\alpha \beta} - i \int \Gamma_{\beta \delta , \alpha \delta}^{k} (P, Q) \frac{\boldsymbol{q}}{m} \left\{G^{2} (Q) \right\}_{k} \frac{\mathrm{d}^{4} Q}{(2 \pi)^{4}} \right],}\tag{19.11}\label{eq:19.11}\end{equation*}
+其中引入了类似的记号 \(\{G^{2}(P)\}_{k}\).
+
+下面来研究给系统加上如下恒定场时格林函数的改变：
+\begin{equation*}\archiveformula{\delta \hat{U} = \delta U (\boldsymbol{r}) = U_{0} \mathrm{e}^{\mathrm{i} \boldsymbol{k} \cdot \boldsymbol{r}}.}\tag{19.12}\label{eq:19.12}\end{equation*}
+
+当 \(k \to 0\) 时, 这个场在空间缓慢地改变, 因此可以把它视为对系统的宏观影响. 根据外场中的热力学平衡条件, 应有 \(\mu + \delta U =\) 常量 (见第五卷 §25); 这就是说, 当 \(k \to 0\) 时化学势 \(\mu\) 改变一个小量 \(-U_0\). 格林函数相应的改变为:
+\begin{equation*}\archiveformula{\delta G_{\alpha \beta} (X_{1}, X_{2}) = - U_{0} \delta_{\alpha \beta} \frac{\partial G (X_{1} - X_{2})}{\partial \mu}.}\end{equation*}
+
+它的傅里叶分量[按\eqref{eq:19.7}式的定义]:
+% Source PDF p. 80
+\begin{equation*}\archiveformula{\delta G_{\alpha \beta} (P_{2}, P_{1}) = - (2 \pi)^{4} \delta^{(4)} (P_{2} - P_{1}) U_{0} \frac{\partial G (P_{1})}{\partial \mu}.}\end{equation*}
+
+另一方面，格林函数的这个改变也可以按公式\eqref{eq:19.4}计算，这一次在公式中取
+\begin{equation*}\archiveformula{\delta U (P_{2}, P_{1}) = (2 \pi)^{4} U_{0} \delta^{(4)} (P_{2} - P_{1} - K), (K = 0, k).}\end{equation*}
+在此情况下(恒定场, \(\omega\equiv0\) ),向 \(k\rightarrow0\) 的极限过渡相应于 \(\omega/k\rightarrow0\) 的情形.结果得到恒等式:
+\begin{equation*}\archiveformula{\delta_{\alpha \beta} \frac{\partial G (P)}{\partial \mu} = - \left\{G^{2} (P) \right\}_{k} \left[ \delta_{\alpha \beta} - \mathrm{i} \int \Gamma_{\beta \delta , \alpha \delta}^{k} (P, Q) \left\{G^{2} (Q) \right\}_{k} \frac{\mathrm{d}^{4} Q}{(2 \pi)^{4}} \right].}\tag{19.13}\label{eq:19.13}\end{equation*}
+
+最后,这一恒等式的出现,可作为系统伽利略不变性的结果.为导出该恒等式,我们来研究动坐标系中的液体,此坐标系以微小速度 \(\delta w(t)=w_{0}e^{-i\omega t}\) 随时间作缓慢运动.变换到这个坐标系,等价于给系统加上外场,外场的算符为\footnote{变换到动坐标系时，需要在自由粒子经典拉格朗日函数 \(L = mv^2 / 2\) 中作代换： \(\pmb{v} \to \pmb{v} + \delta \pmb{w}\) ，于是出现一个小增量（当 \(\delta w\) 很小时） \(\delta L = m v \cdot \delta w\) 。相应地[见第一卷(40.7)]，哈密顿函数增量为 \(\delta H = -p \cdot \delta w\) ，在量子力学中该增量相应于算符\eqref{eq:19.14}.}:
+\begin{equation*}\archiveformula{\delta \hat{U} = - \delta w \cdot p = \frac{\mathrm{i}}{m} \delta w \cdot \nabla .}\tag{19.14}\label{eq:19.14}\end{equation*}
+或在动量表象中，
+\begin{equation*}\archiveformula{\delta U (P_{2}, P_{1}) = - \boldsymbol{p}_{i} \cdot \boldsymbol{w}_{0} (2 \pi)^{4} \delta^{(4)} (P_{2} - P_{1} - K), \quad K = (\omega , 0),}\end{equation*}
+
+此表达式必须代入\eqref{eq:19.4}式,然后取极限 \(\omega\rightarrow0\).
+
+另一方面，当 \(\omega \to 0\) 时，这里所指的是从一个惯性参考系向以恒定速度 \(\delta w\) 运动的另一惯性参考系作伽利略变换。如果液体有能量为 \(\varepsilon(p)\) 的元激发，那么在以速度 \(\delta w\) 相对于液体运动的参考系中，这个元激发的能量将为 \(\varepsilon - p \cdot \delta w^{2}\) 。因此在新的参考系中，频率 \(p_0\) 应以 \(p_0 + p \cdot \delta w\) 的组合形式出现在函数 \(G(F)\) 中（于是，使函数的极点移动 \(-p \cdot \delta w\) ）。这样一来，
+\begin{equation*}\archiveformula{\delta G = \boldsymbol{p} \cdot \delta \boldsymbol{w} \frac{\partial G}{\partial p_{0}},}\end{equation*}
+
+于是我们求得恒等式：
+\begin{equation*}\archiveformula{\delta_{\alpha \beta} \boldsymbol{p} \frac{\partial G (P)}{\partial p_{0}} = - \left\{G^{2} (P) \right\}_{\omega} \left\{\delta_{\alpha \beta} \boldsymbol{p} - \mathrm{i} \int \Gamma_{\beta \delta , \alpha \delta}^{\omega} (P, Q) \boldsymbol{q} \left\{G^{2} (Q) \right\}_{\omega} \frac{\mathrm{d}^{4} Q}{(2 \pi)^{4}}. \right.}\tag{19.15}\label{eq:19.15}\end{equation*}
+
+下面我们要运用得到的恒等式,特别是,运用于自由变量 \(P=(p_{0},p)\) 在费米面上的值为 \(P_{\mathrm{F}}=(0,p_{\mathrm{F}})\) 的情形. 将因子 \(G^{2}(P)\) 从恒等式的右边移至左边, 同时把 \(G(P)\) 的微商换成 \(G^{-1}(P)\) 的微商; 这时在 \(G(P)G(P+K)\) 中以什么方式趋于
+
+\archivenote{② 对照下面 \hyperref[sec:23]{\S~23} 中更详细的讨论.}
+
+% Source PDF p. 81
+\(K \to 0\) 的极限便是无关紧要的了.
+
+另一方面，在费米面附近格林函数决定于本身的极点项，因此
+\begin{equation*}\archiveformula{G^{- 1} (P) = \frac{1}{Z} \left[ p_{0} - v_{\mathrm{F}} \left(p - p_{\mathrm{F}}\right) \right],}\end{equation*}
+
+从而，在该表面上有：
+\begin{equation*}\archiveformula{\frac{\partial G^{- 1}}{\partial p_{0}} = \frac{1}{Z}, \quad \frac{\partial G^{- 1}}{\partial \mu} = \frac{v_{\mathrm{F}}}{Z} \frac{\mathrm{d} p_{\mathrm{F}}}{\mathrm{d} \mu}.}\end{equation*}
+
+结果,例如恒等式\eqref{eq:19.9}和\eqref{eq:19.13}在费米面上分别取如下形式:
+\begin{equation*}\archiveformula{\mathrm{i} \int \Gamma_{\beta \delta , \alpha \delta}^{\omega} (P_{\mathrm{F}}, Q) \left\{G^{2} (Q) \right\}_{\omega} \frac{\mathrm{d}^{4} Q}{(2 \pi)^{4}} = \left(1 - \frac{1}{Z}\right) \delta_{\alpha \beta},}\tag{19.16}\label{eq:19.16}\end{equation*}
+\begin{equation*}\archiveformula{\mathrm{i} \int \Gamma_{\beta \delta , \alpha \delta}^{k} (P_{\mathrm{F}}, Q) \left\{G^{2} (Q) \right\}_{k} \frac{\mathrm{d}^{4} Q}{(2 \pi)^{4}} = \left(1 - \frac{v_{\mathrm{F}}}{Z} \frac{\mathrm{d} p_{\mathrm{F}}}{\mathrm{d} \mu}\right) \delta_{\alpha \beta}.}\tag{19.17}\label{eq:19.17}\end{equation*}

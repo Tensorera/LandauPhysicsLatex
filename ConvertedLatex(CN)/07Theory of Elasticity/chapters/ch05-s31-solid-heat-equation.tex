@@ -1,0 +1,46 @@
+\setcounter{section}{30}\section{固体中的热传导方程}\label{sec:31}
+
+% Source PDF p. 163
+对固体介质的非均匀加热不会像在液体中通常发生的那样引起对流. 这里热的传输只有热传导一种方式. 因此, 描述固体中热传导过程的方程比在液体中要简单得多, 由于对流的存在, 液体中描述热传导过程的方程相当复杂.
+
+固体中的热传导方程可以直接由以热量的连续性方程形式表示的能量守恒定律导出. 单位体积物体在单位时间内吸收的热量等于 \(T\partial S / \partial t\) ，其中 \(S\) 为体积熵. 这个量应当等同于 \(-\nabla \cdot \boldsymbol{q}\) ，这里 \(\boldsymbol{q}\) 为热流密度. 热流实际上永远正比于温度梯度，也就是说，可以写为 \(\boldsymbol{q} = -\kappa \nabla T\) ( \(\kappa\) 为热导率). 于是
+\begin{equation*}\archiveformula{T \frac{\partial S}{\partial t} = \nabla \cdot (\varkappa \nabla T).}\tag{31.1}\label{eq:31.1}\end{equation*}
+
+根据公式\eqref{eq:6.4}，可以将熵改写为
+\begin{equation*}\archiveformula{S = S_{0} (T) + K \alpha u_{i i},}\end{equation*}
+其中 \(\alpha\) 为热膨胀系数， \(S_0\) 为物体处于未形变状态时的熵。我们如通常一样假定物体内的温差足够小，使得可将诸如 \(x, \alpha\) 等物理量当作常量。将上面写出的 \(S\) 表达式代入后，方程\eqref{eq:31.1}取以下形式
+\begin{equation*}\archiveformula{T \frac{\partial S_{0}}{\partial t} + \alpha K T \frac{\partial u_{i i}}{\partial t} = \varkappa \Delta T.}\end{equation*}
+
+根据熟知的热力学公式,我们有
+\begin{equation*}\archiveformula{C_{p} - C_{v} = K \alpha^{2} T.}\end{equation*}
+
+\(S_{0}\) 的导数可写为
+% Source PDF p. 164
+\begin{equation*}\archiveformula{\frac{\partial S_{0}}{\partial t} = \frac{\partial S_{0}}{\partial T} \frac{\partial T}{\partial t} = \frac{C_{v}}{T} \frac{\partial T}{\partial t}}\end{equation*}
+
+(偏导数 \(\partial S_{0}/\partial T\) 是在 \(u_{ii}\equiv\nabla\cdot u=0\),亦即体积恒定条件下取的).
+
+结果我们得到如下形式的热传导方程
+\begin{equation*}\archiveformula{C_{v} \frac{\partial T}{\partial t} + \frac{C_{p} - C_{v}}{\alpha} \frac{\partial}{\partial t} \nabla \cdot \boldsymbol{u} = \varkappa \Delta T.}\tag{31.2}\label{eq:31.2}\end{equation*}
+为了得到完备方程组,热传导方程还必须与确定非均匀加热物体形变的方程联立.这个方程便是平衡方程\eqref{eq:7.8}:
+\begin{equation*}\archiveformula{2 (1 - \sigma) \nabla \nabla \cdot \boldsymbol{u} - (1 - 2 \sigma) \nabla \times \nabla \times \boldsymbol{u} = \frac{2 \alpha (1 + \sigma)}{3} \nabla T.}\tag{31.3}\label{eq:31.3}\end{equation*}
+
+由方程\eqref{eq:31.3}原则上可以确定出任意给定温度分布下物体的形变. 把由式\eqref{eq:31.3}求出的 \(\nabla \cdot \pmb{u}\) 的表达式代入方程\eqref{eq:31.2}后, 得到只含一个未知函数 \(T(x, y, z, t)\) 的确定温度分布的方程.
+
+现在我们来研究无限介质中的这样一个热传导问题,介质中的温度分布仅满足一个条件:在无穷远处温度趋于固定极限值 \(T_{0}\),且在该处介质无形变.在此情况下,由方程\eqref{eq:31.3}推得 \(\nabla\cdot u\) 与T之间的关系(参见\hyperref[sec:7]{\S~7}习题8):
+\begin{equation*}\archiveformula{\nabla \cdot \boldsymbol{u} = \frac{1 + \sigma}{3 (1 - \sigma)} \alpha (T - T_{0}).}\end{equation*}
+
+将此表达式代入式\eqref{eq:31.2}后,我们得到
+\begin{equation*}\archiveformula{\frac{(1 + \sigma) C_{p} + 2 (1 - 2 \sigma) C_{v}}{3 (1 - \sigma)} \frac{\partial T}{\partial t} = \varkappa \Delta T,}\tag{31.4}\label{eq:31.4}\end{equation*}
+
+这是通常的热传导方程.
+
+假如杆的两端中有一端(或两端都)是不固定的,这类方程也可以描述沿细直杆长度方向的温度分布.假定在杆的每一横截面上温度均为常量,于是T就只是沿杆的长度方向坐标x和时间的函数.杆的这种热膨胀仅导致其长度的变化,而不引起其直线形状的变化以及内应力的出现.所以十分清楚,一般方程\eqref{eq:31.1}中的偏导数 \(\partial S/\partial t\) 应当在固定压强下取,因为 \((\partial S/\partial t)_{p}=C_{p}/T\),故温度分布将由一维热传导方程
+\begin{equation*}\archiveformula{C_{p} \frac{\partial T}{\partial t} = \varkappa \frac{\partial^{2} T}{\partial x^{2}}}\end{equation*}
+
+描述.
+
+还应当注意的是,具有在实用上足够精确度的固体中的温度分布,永远可以由通常的热传导方程确定.问题在于,方程\eqref{eq:31.2}左端第二项与第一项比较只是数量级为 \((C_{p}-C_{v})/C_{v}\) 的修正.然而,固体的不同热容的区别通常很小,如果将之略去不计,固体中的热传导方程总可以写作
+% Source PDF p. 165
+\begin{equation*}\archiveformula{\frac{\partial T}{\partial t} = \chi \Delta T,}\tag{31.5}\label{eq:31.5}\end{equation*}
+其中 \(\chi\) 为温导率 \(^*\) ，它是由热导率 \(\varkappa\) 与某一单位体积平均热容 \(C\) 通过关系式 \(\chi = \varkappa /C\) 确定的.

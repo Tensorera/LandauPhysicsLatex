@@ -1,0 +1,80 @@
+\setcounter{section}{23}\section{Phonons in a liquid}\label{sec:24}
+
+% Source PDF p. 104
+When we go from the classical picture of sound waves to the quantum concept of phonons, the hydrodynamic quantities (density, velocity of the liquid, etc.) are replaced by operators that can be expressed in terms of the phonon annihilation and creation operators \(\hat{c}_{k}\), \(\hat{c}_{k}^{+}\). We shall derive such expressions.
+
+First, we recall that, in the classical description of a sound wave, the density of the liquid undergoes small oscillations whose frequencies and wave vectors are related by \(\omega = uk\). The velocity \(\mathbf{v}\) of the liquid is a quantity of the same order of smallness as the variable part \(\varrho' = \varrho - \varrho_0\) of the density (where \(\varrho_0\) is the equilibrium value of the density). The motion of the liquid in the wave is a potential flow, i.e. it can be described by a scalar velocity potential \(\phi\) which determines the velocity according to
+\begin{equation*}\archiveformula{\mathbf{v} = \nabla \phi .}\tag{24.1}\label{eq:24.1}\end{equation*}
+
+The velocity and the density are related by the equation of continuity \(\partial \varrho' / \partial t = -\operatorname{div}(\varrho \mathbf{v}) \approx -\varrho_0 \operatorname{div} \mathbf{v}\), or
+\begin{equation*}\archiveformula{\partial \varrho^{\prime} / \partial t = - \varrho_{0} \triangle \phi .}\tag{24.2}\label{eq:24.2}\end{equation*}
+
+The energy of the liquid in the sound wave is given by the integral
+\begin{equation*}\archiveformula{E = \int \left(\frac{1}{2} \varrho_{0} \mathbf{v}^{2} + u^{2} \varrho^{\prime 2} / 2 \varrho_{0}\right) d^{3} x.}\tag{24.3}\label{eq:24.3}\end{equation*}
+
+The first term in the integrand is the kinetic energy density, and the second the internal energy density, of the liquid; both are quadratic in the small quantities v and \(\varrho'\).
+
+% Source PDF p. 105
+The subsequent quantization procedure could be carried out in an exactly similar way to that for phonons in solid crystals (see Part 1, \hyperref[sec:72]{\S~72}). We shall take a somewhat different route, however, which illustrates some instructive points of methodology. Let us first consider the liquid density and velocity operators expressed in terms of microscopic variables, the coordinates of the particles.
+
+In the classical theory, the density \(\varrho\) and the mass flow density j of the liquid can be written as sums
+\begin{equation*}\archiveformula{\varrho (\mathbf{r}) = \sum_{a} m_{a} \delta(\mathbf{r}_{a} - \mathbf{r}), \quad \mathbf{j} (\mathbf{r}) = \sum_{a} \mathbf{p}_{a} \delta(\mathbf{r}_{a} - \mathbf{r}),}\end{equation*}
+taken over all the particles, where \(r_{a}\) and \(p_{a}\) are the position vectors and momenta of the particles. The integrals of these functions over any volume give the total mass and total momentum of the liquid in that volume. When we go to quantum theory, these functions are replaced by the corresponding operators. The density operator has the same form:
+\begin{equation*}\archiveformula{\hat{\varrho} (\mathbf{r}) = \sum_{a} m_{a} \delta(\mathbf{r}_{a} - \mathbf{r});}\tag{24.4}\label{eq:24.4}\end{equation*}
+the current density operator is
+\begin{equation*}\archiveformula{\hat{\mathbf{j}} (\mathbf{r}) = \frac{1}{2} \sum_{a} \left\{\hat{\mathbf{p}}_{a} \delta(\mathbf{r}_{a} - \mathbf{r}) + \delta(\mathbf{r}_{a} - \mathbf{r}) \right. \left. \hat{\mathbf{p}}_{a} \right\},}\tag{24.5}\label{eq:24.5}\end{equation*}
+where \(\hat{p}_{a} = -i\hbar\nabla_{a}\) is the momentum operator of the particle.\footnote{For simplicity, let the system consist of only one particle. Averaging the operator \(\widehat{\varrho}(\mathbf{r}) = m\widehat{\sigma}(\mathbf{r}_{1}-\mathbf{r})\) over the state with wave function \(\psi(\mathbf{r}_{1})\) gives \(\int \psi^{*}(\mathbf{r}_{1})\widehat{\varrho}\psi(\mathbf{r}_{1})d^{2}\mathbf{x}_{1} = m|\psi(\mathbf{r})|^{2}\), as it should. Similarly, averaging the operator \(\widehat{\mathbf{j}}(\mathbf{r})\) gives the correct expression for the current density,}
+
+Let us find the commutation rule for the operators \(\hat{\mathbf{j}}(\mathbf{r})\) and \(\hat{\varepsilon}(\mathbf{r}')\) taken at points \(\mathbf{r}\) and \(\mathbf{r}'\): for brevity, we may consider just one term in the sums \eqref{eq:24.4} and \eqref{eq:24.5}, since the operators corresponding to different particles commute. In the expansion of the commutator, the operators of the form \(\delta(\mathbf{r}_1 - \mathbf{r})\nabla_1\delta(\mathbf{r}_1 - \mathbf{r}')\) are transformed as follows:
+\begin{equation*}\archiveformula{\delta(\mathbf{r}_{1} - \mathbf{r}) \nabla_{1} \delta(\mathbf{r}_{1} - \mathbf{r}^{\prime}) = \delta(\mathbf{r}_{1} - \mathbf{r}) \big(\nabla \delta(\mathbf{r} - \mathbf{r}^{\prime}) \big) + \delta(\mathbf{r}_{1} - \mathbf{r}) \delta(\mathbf{r}_{1} - \mathbf{r}^{\prime}) \nabla_{1},}\end{equation*}
+where in the first term \((\nabla \delta(\mathbf{r} - \mathbf{r}^{\prime}))\) denotes simply the gradient of the delta function; because of the presence of the factor \(\delta(\mathbf{r}_1 - \mathbf{r})\), we can replace \((\nabla_{1}\delta(\mathbf{r}_{1}-\) \(-\mathbf{r}^{\prime}))\) by \((\nabla \delta(\mathbf{r} - \mathbf{r}^{\prime}))\) in that term. The result is
+\begin{equation*}\archiveformula{\hat{\mathbf{j}} (\mathbf{r}) \hat{\varrho} (\mathbf{r}^{\prime}) - \hat{\varrho} (\mathbf{r}^{\prime}) \hat{\mathbf{j}} (\mathbf{r}) = - i \hbar \hat{\varrho} \big(\nabla \delta(\mathbf{r} - \mathbf{r}^{\prime}) \big).}\tag{24.6}\label{eq:24.6}\end{equation*}
+
+Now, instead of j, we use the liquid velocity operator v, defined by
+\begin{equation*}\archiveformula{\hat{\mathbf{j}} = \frac{1}{2} (\hat{\varrho} \hat{\mathbf{v}} + \hat{\mathbf{v}} \hat{\varrho}).}\end{equation*}
+
+\archivenote{\((\hbar /2i)\{\psi^{*}(\mathbf{r})\nabla \psi (\mathbf{r}) - \psi (\mathbf{r})\nabla \psi^{*}(\mathbf{r})\}\)}
+
+% Source PDF p. 106
+The commutation rule for the operators \(\hat{\varrho}\) and \(\hat{v}\) is determined by the requirement that the expression \eqref{eq:24.6} is obtained for the commutator of \(\hat{\varrho}\) and \(\hat{j}\). It is easily verified that for this to be so we must put
+\begin{equation*}\archiveformula{\hat{\mathbf{v}} (\mathbf{r}) \hat{\varrho} (\mathbf{r}^{\prime}) - \hat{\varrho} (\mathbf{r}^{\prime}) \hat{\mathbf{v}} (\mathbf{r}) = - i \hbar (\bigtriangledown \delta(\mathbf{r} - \mathbf{r}^{\prime})),}\end{equation*}
+using the obvious commutativity of the operators \(\hat{\varrho}(\mathbf{r})\) and \(\hat{\varrho}(\mathbf{r}')\). Lastly, putting \(\hat{\mathbf{v}}(\mathbf{r}) = \nabla \hat{\varphi}(\mathbf{r})\), we find the commutation rule for the density and velocity potential operators:
+\begin{equation*}\archiveformula{\hat{\phi} (\mathbf{r}) \hat{\varrho}^{\prime} (\mathbf{r}^{\prime}) - \hat{\varrho}^{\prime} (\mathbf{r}^{\prime}) \hat{\phi} (\mathbf{r}) = - i \hbar \delta(\mathbf{r} - \mathbf{r}^{\prime});}\tag{24.7}\label{eq:24.7}\end{equation*}
+here we must of course replace \(\hat{e}\) by the operator \(\hat{e}' = \hat{e} - \varrho_0\) of the variable part of the density. The rule \eqref{eq:24.7} is analogous to that for the particle coordinate and momentum operators; in this sense, \(\varrho'\) and \(\phi\) here act as canonically conjugate generalized "coordinates" and "momenta".
+
+Having used the expressions \eqref{eq:24.4} and \eqref{eq:24.5} to establish the rule \eqref{eq:24.7}, we can now write the operators \(\hat{\phi}\) and \(\hat{g}'\) in the second-quantization representation (i.e. express them in terms of the phonon annihilation and creation operators), with the requirement that they satisfy the rule \eqref{eq:24.7}. To do so, we write
+\begin{equation*}\archiveformula{\hat{\phi} (\mathbf{r}) = \frac{1}{\sqrt{V}} \sum_{\mathbf{k}} \left(A_{\mathbf{k}} \hat{c}_{\mathbf{k}} e^{i \mathbf{k} \cdot \mathbf{r}} + A_{\mathbf{k}}^{*} \hat{c}_{\mathbf{k}}^{+} e^{- i \mathbf{k} \cdot \mathbf{r}}\right)}\end{equation*}
+with coefficients \(A_{k}\) as yet undetermined; the summation is over all values of the wave vector that occur for a liquid with large but finite volume \(V^{\dagger}\). The
+operators \(\hat{c}_{\mathbf{k}}\) and \(\hat{c}_{\mathbf{k}}^{+}\) satisfy the Bose commutation rules
+\begin{equation*}\archiveformula{\hat{c}_{\mathbf{k}} \hat{c}_{\mathbf{k}^{\prime}}^{+} - \hat{c}_{\mathbf{k}^{\prime}}^{+} \hat{c}_{\mathbf{k}} = \delta_{\mathbf{k k}^{\prime}}.}\tag{24.8}\label{eq:24.8}\end{equation*}
+
+For subsequent reference, the non-zero matrix elements of these operators are
+\begin{equation*}\archiveformula{\left\langle n_{\mathbf{k}} - 1 \mid \hat{c}_{\mathbf{k}} \mid n_{\mathbf{k}} \right\rangle = \left\langle n_{\mathbf{k}} \mid \hat{c}_{\mathbf{k}}^{+} \mid n_{\mathbf{k}} - 1 \right\rangle = \sqrt{n_{\mathbf{k}}},}\tag{24.9}\label{eq:24.9}\end{equation*}
+where \(n_{k}\) are the occupation numbers of the phonon states.
+
+We shall later need, however, not the Schrödinger operator \(\hat{\phi}(\mathbf{r})\) but the Heisenberg operator \(\hat{\phi}(t,\mathbf{r})\). This is obtained from \(\hat{\phi}(\mathbf{r})\) by simply including the factors \(\exp (\pm i\omega t)\) with frequencies \(\omega = uk\) in each term of the sum
+\begin{equation*}\archiveformula{\hat{\phi} (t, \mathbf{r}) = \frac{1}{\sqrt{V}} \sum_{\mathbf{k}} \left(A_{\mathbf{k}} \hat{c}_{\mathbf{k}} e^{i (\mathbf{k} \cdot \mathbf{r} - k u t)} + A_{\mathbf{k}}^{*} \hat{c}_{\mathbf{k}}^{+} e^{- i (\mathbf{k} \cdot \mathbf{r} - k u t)}\right);}\end{equation*}
+
+\archivenote{† Unlike the \(\psi\) operators of particles, the operator of the real quantity \(\phi\) is Hermitian and contains both phonon creation and phonon annihilation operators. This property (like the corresponding property of the field operators in quantum electrodynamics) is due to the non-conservation of the number of “particles” in the phonon field.}
+
+% Source PDF p. 107
+cf. the relevant comment for the \(\psi\) operators at the beginning of \hyperref[sec:9]{\S~9}. The density operator \(\delta'(t, \mathbf{r})\) must be related to \(\hat{\phi}(t, \mathbf{r})\) by \eqref{eq:24.2}, and is therefore given by a similar sum with factors \(iA_{\mathbf{k}}\varrho_0k/u\) in place of \(A_{\mathbf{k}}\). The factors \(A_{\mathbf{k}}\) must then be determined so as to satisfy the commutation rule \eqref{eq:24.7}. This gives the following final expressions:
+\begin{equation*}\archiveformula{\left. \begin{array}{l} \hat{\phi} (t, \mathbf{r}) = \sum_{\mathbf{k}} \bigg(\frac{\hbar u}{2 V \varrho_{0} k} \bigg)^{1 / 2} \big(\hat{c}_{\mathbf{k}} e^{i (\mathbf{k} \cdot \mathbf{r} - u k t)} + \hat{c}_{\mathbf{k}}^{+} e^{- i (\mathbf{k} \cdot \mathbf{r} - u k t)} \big), \\ \hat{\varrho}^{\prime} (t, \mathbf{r}) = \sum_{\mathbf{k}} i \bigg(\frac{\varrho_{0} \hbar k}{2 V u} \bigg)^{1 / 2} \big(\hat{c}_{\mathbf{k}} e^{i (\mathbf{k} \cdot \mathbf{r} - u k t)} - \hat{c}_{\mathbf{k}}^{+} e^{- i (\mathbf{k} \cdot \mathbf{r} - u k t)} \big). \end{array} \right\}}\tag{24.10}\label{eq:24.10}\end{equation*}
+
+For, on substituting these expressions on the left of \eqref{eq:24.7} and using \eqref{eq:24.8}, we obtain the required delta function:
+\begin{equation*}\archiveformula{\begin{array}{l}- i \hbar \frac{1}{V} \sum_{\mathbf{k}} (\hat{c}_{\mathbf{k}} \hat{c}_{\mathbf{k}}^{+} - \hat{c}_{\mathbf{k}}^{+} \hat{c}_{\mathbf{k}}) e^{i \mathbf{k} \cdot (\mathbf{r} - \mathbf{r}^{\prime})}\\= - \frac{i \hbar}{V} \sum_{\mathbf{k}} e^{i \mathbf{k} \cdot (\mathbf{r} - \mathbf{r}^{\prime})} \rightarrow - \frac{i \hbar}{V} \int e^{i \mathbf{k} \cdot (\mathbf{r} - \mathbf{r}^{\prime})} \frac{V d^{3} k}{(2 \pi)^{3}} = - i \hbar \delta(\mathbf{r} - \mathbf{r}^{\prime}).\end{array}}\end{equation*}
+
+It is also easy to see that the Hamiltonian of the liquid, obtained by substituting \(\hat{v} = \nabla\hat{\phi}\) and \(\hat{\varrho}'\) in place of v and \(\varrho'\) in the integral \eqref{eq:24.3}, has the form
+\begin{equation*}\archiveformula{\hat{H} = \sum_{\mathbf{k}} u \hbar k (\hat{c}_{\mathbf{k}}^{+} \hat{c}_{\mathbf{k}} + \frac{1}{2}),}\end{equation*}
+as it should; its eigenvalues are \(\Sigma u\hbar k(n_{k} + \frac{1}{2})\), in accordance with the concept of phonons having energies \(\varepsilon = u\hbar k\).
+
+The expression \eqref{eq:24.3} for the energy of a liquid in a sound wave consists of the first (after the zero-order) terms in an expansion of the exact expression
+\begin{equation*}\archiveformula{E = \int \left[ \frac{1}{2} \varrho \mathbf{v}^{2} + \varrho e (\varrho) \right] d^{3} x,}\end{equation*}
+where \(e(\varrho)\) is the internal energy of the liquid per unit mass. This integral, with v and \(\varrho\) replaced by the operators \(\hat{v} = \nabla\hat{\phi}\) and \(\hat{\varrho} = \varrho_{0} + \hat{\varrho}'\) with \(\hat{\phi}\) and \(\hat{\varrho}'\) from \eqref{eq:24.10}, acts as the exact Hamiltonian of the liquid:
+\begin{equation*}\archiveformula{\hat{H} = \int \left[ \frac{1}{2} \hat{\mathbf{v}} \cdot \varrho \hat{\mathbf{v}} + \hat{\varrho} e (\hat{\varrho}) \right] d^{3} x;}\tag{24.11}\label{eq:24.11}\end{equation*}
+the kinetic energy operator is written in the symmetrized form \(\frac{1}{2}\hat{\varphi}\). \(\varphi\hat{v}\), so as to be Hermitian. Here it is important that \(\varrho\) and \(\phi\) are canonically conjugate “generalized coordinates and momenta” in terms of which the Hamiltonian must be expressed. This is seen from the fact that the commutation rule \eqref{eq:24.7} satisfied by the operators \eqref{eq:24.10} is exact; the smallness of the oscillations is nowhere used in deriving it.
+
+The terms of higher (third, etc.) degree in the expansion of this Hamiltonian represent the anharmonicity of the sound vibrations, or in terms of the phonon picture describe the interaction of phonons. They have non-zero matrix elements for transitions with simultaneous change of several phonon occupation numbers, and thus act as a perturbation causing various phonon scattering and decay processes. The matrix elements of the operators \(\hat{c}_{k}\) and \(\hat{c}_{k}^{+}\) have, of course, the previous form \eqref{eq:24.9}, since (as always in perturbation theory) the representation used is one in which the unperturbed Hamiltonian is diagonal. The terms of the third and fourth orders are
+% Source PDF p. 108
+\begin{equation*}\archiveformula{\hat{H}^{(3)} = \int \left[ \frac{1}{2} \hat{\mathbf{v}} \cdot \hat{\varrho}^{\prime} \hat{\mathbf{v}} + \left(\frac{d}{d \varrho_{0}} \frac{u^{2}}{\varrho_{0}}\right) \frac{\hat{\varrho}^{\prime 3}}{6} \right] d^{3} x,}\tag{24.12}\label{eq:24.12}\end{equation*}
+\begin{equation*}\archiveformula{\hat{H}^{(4)} = \frac{1}{24} \left(\frac{d^{2}}{d \varrho_{0}^{2}} \frac{u^{2}}{\varrho_{0}}\right) \int \hat{\varrho}^{\prime 4} d^{3} x.}\tag{24.13}\label{eq:24.13}\end{equation*}

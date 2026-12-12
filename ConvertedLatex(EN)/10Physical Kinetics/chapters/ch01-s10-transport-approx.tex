@@ -1,0 +1,91 @@
+\setcounter{section}{9}\section{Approximate solution of the transport equation}\label{sec:10}
+
+% Source PDF p. 39
+Because of the complexity of the law of interaction of molecules (especially polyatomic ones), which determines the function w in the collision integral, the Boltzmann equation cannot really be even written down in an exact form for specific gases. However, even with linearization and some simple assumptions about the nature of the molecular interaction, the complexity of the mathematical structure of the transport equation makes it generally impossible to solve in an exact analytical form. Fairly efficient methods for the approximate solution of the Boltzmann equation are therefore of particular significance in the kinetic theory of gases. The principle as applied to a monatomic gas is as follows (S. Chapman 1916).
+
+Let us first take the problem of thermal conduction. For a monatomic gas, the specific heat \(c_{p} = 5/2\), and the linearized equation \eqref{eq:7.3} becomes
+\begin{equation*}\archiveformula{- \mathbf{v} \left(\frac{5}{2} - \beta v^{2}\right) = I (\mathbf{g}),}\tag{10.1}\label{eq:10.1}\end{equation*}
+% Source PDF p. 40
+where \(\beta = m / 2T\); the linear integral operator \(I(\mathbf{g})\) is defined by
+\begin{equation*}\archiveformula{I (\mathbf{g}) = \int \int v_{\mathrm{rel}} f_{01} (\mathbf{g}^{\prime} + \mathbf{g}_{1}^{\prime} - \mathbf{g} - \mathbf{g}_{1}) d^{3} p_{1} d \sigma ,}\tag{10.2}\label{eq:10.2}\end{equation*}
+corresponding to the collision integral \eqref{eq:3.9}, and the equilibrium distribution function is\footnote{The distribution function is everywhere taken to be defined in momentum space. This, however, does not prevent it from being expressed for convenience in terms of the velocity \(v = p/m\).}
+\begin{equation*}\archiveformula{f_{0} (v) = (N \beta^{3 / 2} / m^{3} \pi^{3 / 2}) e^{- \beta v^{2}}.}\tag{10.3}\label{eq:10.3}\end{equation*}
+
+An efficient method of approximately solving equation \eqref{eq:10.1} is based on expanding the required functions in terms of a complete set of mutually orthogonal functions, which may with especial advantage be taken as the Sonine polynomials (D. Burnett 1935). These are defined by‡
+\begin{equation*}\archiveformula{S_{r}^{s} (x) = \frac{1}{s !} e^{x} x^{- r} \frac{d^{s}}{d x^{s}} \left(e^{- x} x^{r + s}\right),}\tag{10.4}\label{eq:10.4}\end{equation*}
+where \(r\) is any number and \(s\) is a positive integer or zero. In particular,
+\begin{equation*}\archiveformula{S_{r}^{0} = 1, \quad S_{r}^{1} (x) = r + 1 - x.}\tag{10.5}\label{eq:10.5}\end{equation*}
+
+The orthogonality property of these polynomials for a given \(r\) and different \(s\) is
+\begin{equation*}\archiveformula{\int_{0}^{\infty} e^{- x} x^{r} S_{r}^{s} (x) S_{r}^{s^{\prime}} (x) d x = \Gamma (r + s + 1) \delta_{s s^{\prime}} / s!.}\tag{10.6}\label{eq:10.6}\end{equation*}
+
+We shall seek the solution of \eqref{eq:10.1} as the expansion
+\begin{equation*}\archiveformula{\mathbf{g} (\mathbf{v}) = (\beta / N) \mathbf{v} \sum_{i = 1}^{\infty} A_{s} S_{3 / 2}^{s} (\beta r^{2}).}\tag{10.7}\label{eq:10.7}\end{equation*}
+
+By omitting the term with s=0, we automatically satisfy the condition \eqref{eq:7.4}, the integral being zero because the polynomials with s=0 and \(s\neq0\) are orthogonal. The expression in parentheses on the left of \eqref{eq:10.1} is the polynomial \(S_{3/2}^{1}(\beta r^{2})\), and this equation therefore becomes
+\begin{equation*}\archiveformula{- \mathbf{v} S_{3 / 2}^{1} (\beta v^{2}) = (\beta / N) \sum_{s = 1}^{\infty} A_{s} I (\mathbf{v} S_{3 / 2}^{s}).}\tag{10.8}\label{eq:10.8}\end{equation*}
+
+Multiplying both sides scalarly by \(\mathbf{v}f_{0}(v)S_{3/2}^{1}(\beta\tau^{2})\) and integrating over \(d^{3}p\), we
+
+\archivenote{\(S_{r}^{s}(x) = \frac{(-1)^{r}}{(r + s)!} L_{r+1}^{\prime}(x).\)}
+
+\archivenote{\(\dagger\) They differ only in normalization and affix numbering from the generalized Laguerre polynomials:}
+% Source PDF p. 41
+obtain a set of algebraic equations
+\begin{equation*}\archiveformula{\sum_{i = 1}^{c} a_{i s} A_{s} = \frac{15}{4} \delta_{11}, l = 1, 2, \dots ,}\tag{10.9}\label{eq:10.9}\end{equation*}
+with
+\begin{equation*}\archiveformula{\begin{array}{r l} a_{\mathrm{ts}} & = - (\beta^{2} / N^{2}) \int f_{0} \mathbf{v}. S_{3 / 2}^{1} I (\mathbf{v} S_{3 / 2}^{s}) d^{3} p \\ & = (\beta^{2} / 4 N^{2}) \{\mathbf{v} S_{3 / 2}^{1}, \mathbf{v} S_{3 / 2}^{s} \}, \end{array}}\tag{10.10}\label{eq:10.10}\end{equation*}
+the notation being
+\begin{equation*}\archiveformula{\left. \begin{array}{c} \{F, G \} = \int f_{0} (v) f_{0} (v_{1}) | \mathbf{v} - \mathbf{v}_{1} | \Delta (F) \Delta (G) d^{3} p d^{3} p_{1} d \sigma , \\ \Delta (F) = F (\mathbf{v}^{\prime}) + F (\mathbf{v}_{1}^{\prime}) - F (\mathbf{v}) - F (\mathbf{v}_{1}). \end{array} \right\}}\tag{10.11}\label{eq:10.11}\end{equation*}
+
+There is no equation with \(l = 0\) in \eqref{eq:10.9}, since \(a_{0s} = 0\) because of the conservation of momentum: \(\Delta (\mathbf{v}S_{3 / 2}^{0}) = \Delta (\mathbf{v}) = 0\). The thermal conductivity is calculated by substituting \eqref{eq:10.7} in the integral \eqref{eq:7.7}. The condition \eqref{eq:7.4} shows that this integral (with \(\epsilon = \frac{1}{2} mv^2\) ) can be put in the form
+\begin{equation*}\archiveformula{\kappa = - \frac{1}{3} \int f_{0} S_{3 / 2}^{1} (\beta v^{2}) \mathbf{v} \cdot \mathbf{g} d^{3} p}\end{equation*}
+and the result is
+\begin{equation*}\archiveformula{\kappa = 5 A_{1} / 4.}\tag{10.12}\label{eq:10.12}\end{equation*}
+
+The advantage of expanding in Sonine polynomials is shown by the simplicity of the right-hand side of equations \eqref{eq:10.9} and the expression \eqref{eq:10.12}.
+
+The calculations are entirely similar for the viscosity. The solution of \eqref{eq:8.6} is sought in the form
+\begin{equation*}\archiveformula{g_{\alpha \beta} = - (\beta^{2} / N^{2}) (v_{\alpha} v_{\beta} - \frac{1}{3} v^{2} \delta_{\alpha \beta}) \sum_{s = 0}^{\infty} B_{s} S_{5 / 2}^{s} (\beta v^{2}).}\tag{10.13}\label{eq:10.13}\end{equation*}
+
+Substitution in \eqref{eq:8.6}, multiplication by
+\begin{equation*}\archiveformula{f_{0} (v) S_{5 / 2}^{1} (\beta v^{2}) (v_{o} v_{\beta} - \frac{1}{3} v^{2} \delta_{o \beta}),}\end{equation*}
+and integration over \(d^{3}p\) leads to the set of equations
+\begin{equation*}\archiveformula{\sum_{s = 0}^{\infty} b_{1 s} B_{s} = 5 \delta_{10}, \quad l = 0, 1, 2, \dots ,}\tag{10.14}\label{eq:10.14}\end{equation*}
+where
+\begin{equation*}\archiveformula{b_{l s} = (\beta^{3} / N^{2}) \{(v_{\alpha} v_{\beta} - \frac{1}{3} v^{2} \delta_{\alpha \beta}) S_{5 / 2}^{1}, (v_{\alpha} v_{\beta} - \frac{1}{3} v^{2} \delta_{\alpha \beta}) S_{5 / 2}^{s} \}.}\tag{10.15}\label{eq:10.15}\end{equation*}
+
+% Source PDF p. 42
+The viscosity is found from \eqref{eq:8.9} as
+\begin{equation*}\archiveformula{\eta = \frac{1}{4} m B_{0}.}\tag{10.16}\label{eq:10.16}\end{equation*}
+
+The infinite set of equations \eqref{eq:10.9} or \eqref{eq:10.14} is approximately solved by retaining only the first few terms in the expansion \eqref{eq:10.7} or \eqref{eq:10.13}, i.e. by artificially terminating the set. The approximation converges extremely rapidly as the number of terms increases: in general, retaining just one term gives the value of \(\kappa\) or \(\eta\) with an accuracy of \(1 - 2\%\).
+
+We shall show that the approximate solution of the linearized transport equation for monatomic gases by the above method gives values of the kinetic coefficients that are certainly less than would follow from the exact solution of the equation.
+
+The transport equation may be written in the symbolic form
+\begin{equation*}\archiveformula{I (g) = L,}\tag{10.17}\label{eq:10.17}\end{equation*}
+where the functions g and L are vectors in the thermal conduction problem, and tensors of rank two in the viscosity problem. The corresponding kinetic coefficient is determined from the function g as a quantity proportional to the integral
+\begin{equation*}\archiveformula{- \int f_{0} g I (g) d^{3} p;}\tag{10.18}\label{eq:10.18}\end{equation*}
+see \hyperref[sec:9]{\S~9}. The approximate function \(g\), however, satisfies not equation \eqref{eq:10.17} itself but only the integral relation
+\begin{equation*}\archiveformula{\int f_{0} g I (g) d^{3} p = \int f_{0} L g d^{3} p,}\tag{10.19}\label{eq:10.19}\end{equation*}
+as is evident from the way in which the coefficients in the expansions of \(g\) are determined.
+
+The statement made above follows immediately from the “variational principle” whereby the solution of \eqref{eq:10.17} gives a maximum of the functional \eqref{eq:10.18} within the class of functions that satisfy the condition \eqref{eq:10.19}. The validity of this principle is easily shown by considering the integral
+\begin{equation*}\archiveformula{- \int f_{0} (g - \varphi) I (g - \varphi) d^{3} p,}\end{equation*}
+where g is the solution of \eqref{eq:10.17}, and \(\varphi\) any trial function that satisfies the condition \eqref{eq:10.19}. This integral is positive, by the general property \eqref{eq:9.13} of the operator I. Expanding the parentheses, we write
+\begin{equation*}\archiveformula{- \int f_{0} \{g I (g) + \varphi I (\varphi) - \varphi I (g) - g I (\varphi) \} d^{3} p.}\end{equation*}
+
+\archivenote{†The convergence is, however, somewhat less good in problems of diffusion. and especially of thermal diffusion.}
+
+% Source PDF p. 43
+Since for a monatomic gas the principle of detailed balancing is valid in the form \eqref{eq:2.8}, the operator \(I\) has the self-conjugacy property \eqref{eq:9.11}.\footnote{It must be emphasized that the variational principle as stated above is dependent on this, and is not valid when the principle of detailed balancing has only its most general form \eqref{eq:2.3}.} Hence the integrals of the last two terms in the braces are equal. Then substitution of \(I(g) = L\) gives
+\begin{equation*}\archiveformula{- \int f_{0} \{g I (g) + \varphi I (\varphi) - 2 \varphi I (g) \} d^{3} p = - \int f_{0} \{g I (g) + \varphi I (\varphi) - 2 L \varphi \} d^{3} p > 0.}\end{equation*}
+
+Finally, transforming the integral of the last term by means of \eqref{eq:10.19}, we find
+\begin{equation*}\archiveformula{- \int f_{0} g I (g) d^{3} p > - \int f_{0} \varphi I (\varphi) d^{3} p,}\end{equation*}
+as was to be proved.
+
+There is a case that is of formal interest though having no direct physical significance, namely a gas of particles interacting according to \(U = o / r^{\pm \frac{1}{2}}\).\footnote{The transport properties of this gas model were first discussed by J. C. Maxwell (1866).} This has the property that the collision cross-section for such particles (determined by classical mechanics) is inversely proportional to the relative speed \(v_{\mathrm{eq}}\), and so the product \(v_{\mathrm{ref}} / d\sigma\) which appears in the collision integral depends only on the scattering angle \(\theta\), not on \(v_{\mathrm{eq}}\). The property in question is easily proved by dimensional arguments: the cross-section depends only on three parameters, namely the constant \(\alpha\), the particle mass \(m\), and the velocity \(v_{\mathrm{eq}}\), and from these we can form no dimensionless combination, and only one combination \(v_{\mathrm{ref}} / (d / m)^{12}\) having the dimensions of area, which must therefore be proportional to the cross-section. This property of the cross-section greatly simplifies the structure of the collision integral, and it becomes possible to find exact solutions of the linearized transport equations for the thermal conduction and viscosity problems. These solutions are found to be just the first terms in the expansions \eqref{eq:10.7} and \eqref{eq:10.13}.§
+
+\archivenote{§ A detailed account of the theory for this case is given in §\hyperref[sec:38]{\S~38}–40 of L. Waldmann's article in Handbuch der Physik 12, 295, 1958.}

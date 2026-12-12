@@ -1,0 +1,113 @@
+\archiveproblems{Problems}
+
+% Source PDF p. 298
+\noindent \textbf{PROBLEM 1.} Determine the total intensity of sound emitted by a sphere executing small (harmonic) translatory oscillations with frequency \(\omega\), the wavelength being comparable in magnitude with the radius R of the sphere.
+
+\noindent \textbf{SOLUTION.} We write the velocity of the sphere in the form \(\mathbf{u} = \mathbf{u}_0 e^{-i\omega t}\), then \(\phi\) depends on the time through a factor \(e^{-i\omega t}\) also, and satisfies the equation \(\triangle \phi + k^2 \phi = 0\), where \(k = \omega / c\). We seek a solution in the form \(\phi = \mathbf{u} \cdot \operatorname{grad} f(r)\), the origin being taken at the instantaneous position of the centre of the sphere. For \(f\) we obtain the equation \(\mathbf{u} \cdot \operatorname{grad} (\triangle f + k^2 f) = 0\), whence \(\triangle f + k^2 f = \text{constant}\). Apart from an unimportant additive constant, we therefore have \(f = Ae^{ikr} / r\). The constant \(A\) is determined from the condition \(\partial \phi / \partial r = u_r\) for \(r = R\), and the result is
+\begin{equation*}\archiveformula{\phi = \mathbf{u} \cdot \mathbf{r} e^{i k (r - R)} \left(\frac{R}{r}\right)^{3} \frac{i k r - 1}{2 - 2 i k R - k^{2} R^{2}}.}\end{equation*}
+
+Thus we have dipole emission. At sufficiently large distances from the sphere, we can neglect unity in comparison with \(ikr\), and \(\phi\) takes the form \eqref{eq:74.11}, the vector \(\mathring{\mathbf{A}}\) being
+\begin{equation*}\archiveformula{\dot{\mathbf{A}} = - \mathbf{u} e^{i k (r - R)} R^{3} \frac{i \omega}{2 - 2 i k R - k^{2} R^{2}}.}\end{equation*}
+
+Noticing that \((\mathrm{re}\ddot{\mathbf{A}})^2 = \frac{1}{2} |\ddot{\mathbf{A}}|^2\), we obtain for the total emission, by \eqref{eq:74.13},
+\begin{equation*}\archiveformula{I = \frac{2 \pi \rho}{3 c^{3}} | \mathbf{u}_{0} |^{2} \frac{R^{6} \omega^{4}}{4 + (\omega R / c)^{4}}.}\end{equation*}
+
+For \(\omega R / c \ll 1\), this expression becomes \(I = \pi \rho R^6 |\mathfrak{u}_0|^2 \omega^4 / 6c^3\), a result which could also be obtained by directly substituting in \eqref{eq:74.13} the expression \(\mathbf{A} = \frac{1}{2} R^3 \mathbf{u}\) from \hyperref[sec:11]{\S~11}, Problem 1. For \(\omega R / c \gg 1\) we have \(I = 2\pi \rho c R^2 |\mathfrak{u}_0|^2 / 3\), corresponding to formula \eqref{eq:74.4}.
+
+The drag force acting on the sphere is obtained by integrating over the surface of the sphere the component of the pressure forces \((p' = -\rho (\phi')_{r = R})\) in the direction of \(\mathbf{u}\), and is
+\begin{equation*}\archiveformula{\mathbf{F} = \frac{4 \pi}{3} \rho \omega R^{3} \mathbf{u} \frac{- k^{3} R^{3} + i (2 + k^{2} R^{2})}{4 + k^{4} R^{4}};}\end{equation*}
+see the end of \hyperref[sec:24]{\S~24} concerning the meaning of a complex drag force.
+
+\noindent \textbf{PROBLEM 2.} The same as Problem 1, but for the case where the radius R of the sphere is comparable in magnitude with \(\sqrt{(v/\omega)}\), whilst \(\lambda \gg R\).
+
+\noindent \textbf{SOLUTION.} If the dimension of the body is not large compared with \(\sqrt{(v/o)}\), then the emitted wave must be investigated not from the equation \(\triangle\phi=0\), but from the equation of motion of an incompressible viscous fluid. The appropriate solution of this equation for a sphere is given by formulae (1) and (2) in \hyperref[sec:24]{\S~24}, Problem 5. At great distances the first term in (1), which diminishes exponentially with \(r\), may be omitted. The second term gives the velocity \(\mathbf{v}=-b(\mathbf{u}\cdot\mathbf{grad})\mathbf{grad}(1/r)\). Comparison with \eqref{eq:74.6} shows that
+\begin{equation*}\archiveformula{\mathbf{A} = - b \mathbf{u} = \frac{1}{2} R^{3} [ 1 - 3 / (i - 1) \kappa - 3 / 2 i \kappa^{2} ] \mathbf{u},}\end{equation*}
+where \(\kappa = R\sqrt{(\omega / 2\nu)}\), i.e. A differs from the corresponding expression for an ideal fluid by the factor in brackets. The result is
+\begin{equation*}\archiveformula{I = \frac{\pi \rho R^{6}}{6 c^{3}} \omega^{4} \left(1 + \frac{3}{\kappa} + \frac{9}{2 \kappa^{2}} + \frac{9}{2 \kappa^{3}} + \frac{9}{4 \kappa^{4}}\right) | \mathbf{u}_{0} |^{2}.}\end{equation*}
+
+For \(\kappa \gg 1\) this becomes the formula given in Problem 1, while for \(\kappa \ll 1\) we obtain
+\begin{equation*}\archiveformula{I = 3 \pi \rho R^{2} v^{2} \omega^{2} | \mathbf{u}_{0} |^{2} / 2 c^{3},}\end{equation*}
+i.e. the emission is proportional to the second, and not the fourth, power of the frequency.
+
+\noindent \textbf{PROBLEM 3.} Determine the intensity of sound emitted by a sphere executing small (harmonic) pulsations with any frequency.
+
+\noindent \textbf{SOLUTION.} We seek a solution of the form \(\phi = (au/r)e^{ik(r-R)}\), \(R\) being the equilibrium radius of the sphere, and determine the constant \(a\) from the condition \([\partial\phi/\partial r]_{r=R} = u = u_0 e^{-i\omega t}\) (where \(u\) is the radial velocity of points on the surface of the sphere):
+\begin{equation*}\archiveformula{a = R^{2} / (i k R - 1).}\end{equation*}
+
+% Source PDF p. 299
+The intensity is \(I = 2\pi \rho c|u_0|^2 k^2 R^4 / (1 + k^2 R^2)\). For \(kR \ll 1\), \(I = 2\pi \rho \omega^2 R^4 |u_0|^2 / c\), in accordance with \eqref{eq:74.10}, while for \(kR \gg 1\), \(I = 2\pi \rho c R^2 |u_0|^2\), in accordance with \eqref{eq:74.4}.
+
+\noindent \textbf{PROBLEM 4.} Determine the nature of the wave emitted by a sphere (with radius R) executing small pulsations, when the radial velocity of points on the surface is any function \(u(t)\) of the time.
+
+\noindent \textbf{SOLUTION.} We seek a solution in the form \(\phi = f(t') / r\), where \(t' = t - (r - R) / c\), and determine \(f\) from the boundary condition \(\partial \phi / \partial r = u(t)\) for \(r = R\). This gives the equation \(\mathrm{d}f / \mathrm{d}t + cf(t) / R = -Rcu(t)\). Solving this linear equation and replacing \(t\) by \(t'\) in the solution for \(f\), we obtain
+\begin{equation*}\archiveformula{\phi (r, t) = - \frac{c R}{r} e^{- c \tau^{\prime} / R} \int_{- \infty}^{t^{\prime}} u (\tau) e^{c \tau / R} d \tau .}\tag{1}\end{equation*}
+
+If the oscillations of the sphere cease at some instant, say \(t = 0\) (i.e. \(u(\tau) = 0\) for \(\tau > 0\) ), then the potential at a distance \(r\) from the centre will have the form \(\phi = \text{constant} \times e^{-\alpha / R}\) after the instant \(t = (r - R) / c\), i.e. it will diminish exponentially.
+
+Let \(T\) be the time during which the velocity \(u(t)\) changes appreciably. If \(T \gg R/c\), i.e. if the wavelength of the emitted waves \(\lambda \sim cT \gg R\), then we can take the slowly varying factor \(u(r)\) outside the integral in (1), replacing it by \(u(t')\). For distances \(r \gg R\), we then obtain \(\phi = -(R^2/r)u(t-r/c)\), in accordance with formula \eqref{eq:74.8}. If, on the other hand, \(T \ll R/c\), we obtain in a similar manner
+\begin{equation*}\archiveformula{\phi = - \frac{c R}{r} \int_{- \infty}^{t^{\prime}} u (\tau) \mathrm{d} \tau , v = \partial \phi / \partial r = (R / r) u (t^{\prime}),}\end{equation*}
+in accordance with formula \eqref{eq:74.4}.
+
+\noindent \textbf{PROBLEM 5.} Determine the motion of an ideal compressible fluid when a sphere with radius \(R\) executes in it an arbitrary translatory motion, with velocity small compared with that of sound.
+
+\noindent \textbf{SOLUTION.} We seek a solution in the form
+\begin{equation*}\archiveformula{\phi = \operatorname{div} [ \mathbf{f} (t^{\prime}) / r ],}\tag{1}\end{equation*}
+where r is the distance from the origin, taken at the position of the centre of the sphere at the time \(t' = t - (r - R)/c\); since the velocity u of the sphere is small compared with the velocity of sound, the movement of the origin may be neglected. The fluid velocity is
+\begin{equation*}\archiveformula{\mathbf{v} = \operatorname{grad} \phi = \frac{3 (\mathbf{f} \cdot \mathbf{n}) \mathbf{n} - \mathbf{f}}{r^{3}} + \frac{3 (\mathbf{f}^{\prime} \cdot \mathbf{n}) \mathbf{n} - \mathbf{f}^{\prime}}{c r^{2}} + \frac{(\mathbf{f}^{\prime \prime} \cdot \mathbf{n}) \mathbf{n}}{c^{2} r},}\tag{2}\end{equation*}
+where n is a unit vector in the direction of r, and the prime denotes differentiation with respect to the argument of f. The boundary condition is \(v_{r} = u \cdot n\) for r = R, whence \(\mathbf{f}''(t) + (2c/R)\mathbf{f}'(t) + (2c^{2}/R^{2})\mathbf{f}(t) = Rc^{2}\mathbf{u}(t)\). Solving this equation by variation of the parameters, we obtain for the function \(\mathbf{f}(t)\) the general expression
+\begin{equation*}\archiveformula{\mathbf{f} (t) = c R^{2} e^{- c t / R} \int_{- \infty}^{t} \mathbf{u} (\tau) \sin \frac{c (t - \tau)}{R} e^{c \tau / R} d \tau .}\tag{3}\end{equation*}
+
+In substituting in (1), we must replace \(t\) by \(t'\). The lower limit is taken as \(-\infty\) so that \(\mathbf{f}\) shall be zero for \(t = -\infty\).
+
+\noindent \textbf{PROBLEM 6.} A sphere with radius R begins at time t = 0 to move with constant velocity \(u_{0}\). Determine the sound intensity emitted at the instant when the motion begins.
+
+\noindent \textbf{SOLUTION.} Putting in formula (3) of Problem 5 \(\mathbf{u}(\tau) = 0\) for \(\tau < 0\) and \(\mathbf{u}(\tau) = \mathbf{u}_0\) for \(\tau > 0\), and substituting in formula (2) (retaining only the last term, which decreases least rapidly with increasing \(r\) ), we find the fluid velocity far from the sphere:
+\begin{equation*}\archiveformula{\mathbf{v} = - \mathbf{n} (\mathbf{n} \cdot \mathbf{u}_{0}) \frac{\sqrt{2 R}}{r} e^{- c t^{\prime} / R} \sin \left(\frac{c t^{\prime}}{R} - \frac{1}{4} \pi\right),}\end{equation*}
+where \(t' > 0\). The total intensity diminishes with time according to
+\begin{equation*}\archiveformula{I = (8 \pi / 3) c \rho R^{2} u_{0}^{2} e^{- 2 c t^{\prime} / R} \sin^{2} (c t^{\prime} / R - \frac{1}{4} \pi).}\end{equation*}
+
+The total amount of energy emitted is \(\frac{1}{3}\pi\rho R^{3}u_{0}^{2}\).
+
+% Source PDF p. 300
+\noindent \textbf{PROBLEM 7.} Determine the intensity of sound emitted by an infinite cylinder, with radius R, executing harmonic pulsations with wavelength \(\lambda \gg R\).
+
+\noindent \textbf{SOLUTION.} According to formula \eqref{eq:74.14}, we find first of all that, at distances \(r \ll \lambda\) (in Problems 7 and 8 \(r\) is the distance from the axis of the cylinder), the potential is \(\phi = Ru \log kr\), where \(u = u_0 e^{-i\omega t}\) is the velocity of points on the surface of the cylinder. From a comparison with formulae \eqref{eq:71.7} and \eqref{eq:71.8}, we now find that at large distances the potential has the form \(\phi = -Ru \sqrt{(in / 2kr)} e^{ikr}\). The velocity is therefore
+\begin{equation*}\archiveformula{\mathbf{v} = R u \sqrt{(\pi k / 2 i r) \mathbf{n} e^{i k r}},}\end{equation*}
+where n is a unit vector perpendicular to the axis of the cylinder, and the intensity per unit length of the cylinder is \(I = \frac{1}{2}\pi^{2}\rho\omega R^{2}|\phi_{0}|^{2}\).
+
+\noindent \textbf{PROBLEM 8.} Determine the intensity of sound emitted by a cylinder executing harmonic translatory oscillations in a direction perpendicular to its axis.
+
+\noindent \textbf{SOLUTION.} At distances \(r \ll \lambda\) we have \(\phi = -\operatorname{div}(R^2\mathbf{u}\log kr)\); cf. formula \eqref{eq:74.18} and \hyperref[sec:10]{\S~10}, Problem 3. Hence we conclude that at large distances
+\begin{equation*}\archiveformula{\phi = R^{2} \sqrt{(i \pi / 2 k)} \operatorname{div} (e^{i k r} \mathbf{u} / \sqrt{r}) = - R^{2} \mathbf{u} \cdot \mathbf{n} \sqrt{(\pi k / 2 i r)} e^{i k r},}\end{equation*}
+whence the velocity is \(\mathbf{v} = -kR^{2}\sqrt{(i\pi k/2r)}\mathbf{u}(\mathbf{u}\cdot\mathbf{u})e^{ikr}\). The intensity is proportional to the squared cosine of the angle between the directions of oscillation and emission. The total intensity is \(I = (\pi^{2}/4c^{2})\rho\omega^{3}R^{4}|\mathbf{u}_{0}|^{2}\).
+
+\noindent \textbf{PROBLEM 9.} Determine the intensity of sound emitted by a plane surface whose temperature varies periodically with frequency \(\omega \ll c^{2}/\chi\), where \(\chi\) is the thermometric conductivity of the fluid.
+
+\noindent \textbf{SOLUTION.} Let the variable part of the temperature of the surface be \(T'_{0}e^{-i\omega t}\). These temperature oscillations cause a damped thermal wave \eqref{eq:52.15} in the fluid:
+\begin{equation*}\archiveformula{T^{\prime} = T_{0}^{\prime} e^{- i \omega t} e^{- (1 - i) \sqrt{(\omega / 2 \chi) x}},}\end{equation*}
+and the fluid density therefore oscillates also: \(\rho' = (\partial \rho / \partial T)_p T' = -\rho \beta T'\), where \(\beta\) is the coefficient of thermal expansion. This, in turn, results in the occurrence of a motion determined by the equation of continuity: \(\rho \partial v / \partial x = -\partial \rho' / \partial t = -i\omega \rho \beta T'\). At the solid surface the velocity \(v_x = v = 0\), and far from the surface it tends to the limit
+\begin{equation*}\archiveformula{v = - i \omega \beta \int_{0}^{\infty} T^{\prime} d x = \frac{1 - i}{\sqrt{2}} \beta \sqrt{(\omega \chi)} T_{0}^{\prime} e^{- i \omega t}.}\end{equation*}
+
+This value is reached at distances \(\sim\sqrt{(\chi/\omega)}\), which are small compared with \(c/\omega\), and we thus have a boundary condition on the resulting sound wave. Hence we find the intensity per unit area of the surface to be \(I=\frac{1}{2}c\rho\beta^{2}\omega\chi|T^{\prime}_{0}|^{2}\).
+
+\noindent \textbf{PROBLEM 10.} A point source emitting a spherical wave is at a distance \(l\) from a solid wall which totally reflects sound and bounds a half-space occupied by fluid. Determine the ratio of the total intensity of sound emitted by the source to that which would be found in an infinite medium, and the dependence of the intensity on direction for large distances from the source.
+
+\noindent \textbf{SOLUTION.} The sum of the direct and reflected waves is given by a solution of the wave equation such that the normal velocity component \(v_{n} = \partial\phi/\partial n\) is zero at the wall. Such a solution is
+\begin{equation*}\archiveformula{\phi = \left(\frac{e^{i k r}}{r} + \frac{e^{i k r^{\prime}}}{r^{\prime}}\right) e^{- i \omega t}}\end{equation*}
+
+(we omit the constant factor, for brevity), where \(r\) is the distance from the source \(O\) (\hyperref[fig:49]{Fig. 49}), and \(r'\) is the distance from a point \(O'\) which is the image of \(O\) in the wall. At large distances from the source we have \(r' \cong r - 2l\cos \theta\), so that
+\begin{equation*}\archiveformula{\phi = \frac{e^{i (k r - \omega t)}}{r} (1 + e^{- 2 i k l \cos \theta}).}\end{equation*}
+
+The dependence of the intensity on direction is given by a factor \(\cos^2 (kl\cos \theta)\).
+
+To determine the total intensity, we integrate the energy flux \(\bar{\mathbf{q}} = p^{\prime}\mathbf{v} = -\rho \phi \mathrm{grad}\phi\) (sec \eqref{eq:65.4}) over the surface of a sphere with arbitrarily small radius, centred at \(O\). This gives \(2\pi \rho k\omega (1 + [1 / 2kl]\sin 2kl)\). In an infinite medium, on the other hand, we should have simply a spherical wave \(\phi = e^{j(ikr - \omega t)} / r\), with a total energy flux \(2\pi \rho k\omega\). Thus the required ratio of intensities is \(1 + (1 / 2kl)\sin 2kl\).
+
+% Source PDF p. 301
+\phantomsection\label{fig:49}\archiveimage{0.280}{p0301-2630.jpg}\archivecaption{FIG. 49}
+
+\noindent \textbf{PROBLEM 11.} The same as Problem 10, but for a fluid bounded by a free surface.
+
+\noindent \textbf{SOLUTION.} At the free surface the condition \(p' = -\rho \dot{\phi} = 0\) must hold; in a monochromatic wave this is equivalent to \(\phi = 0\). The corresponding solution of the wave equation is
+\begin{equation*}\archiveformula{\phi = \left(\frac{e^{i k r}}{r} - \frac{e^{i k r^{\prime}}}{r^{\prime}}\right) e^{- i \omega t}.}\end{equation*}
+
+At large distances from the source, the intensity is given by a factor \(\sin^2 (kl\cos \theta)\). The required ratio of intensities is \(1 - (1 / 2kl)\sin 2kl\).

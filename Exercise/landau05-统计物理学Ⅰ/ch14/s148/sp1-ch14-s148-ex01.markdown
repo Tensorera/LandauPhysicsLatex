@@ -1,0 +1,82 @@
+## 题面
+
+> [中文第 5 卷 · §148 · 第 1 题 · 原书 PDF 第 434 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch14-ex-s148-problems.tex) / [英文第 5 卷 · §148 · 第 1 题 · 原书 PDF 第 506 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch14-ex-s148-problems.tex)
+
+若定压热容 $C_p$ 按式（148.4）发散，即在趋近临界温度时 $C_p\propto |t|^{-\alpha}$，且 $\alpha>0$，求 $t\to0$ 时 $\partial C_v/\partial T$ 随温度变化的规律。其中 $t=T-T_c(P)$ 为离临界温度的偏差。
+
+## 解答
+
+### 解题思路
+
+用热膨胀和等温压缩率把 $C_v$ 写成 $C_p$ 与其他响应函数的组合。临界发散的首项会在这个组合中抵消，因此须保留响应函数中的有限项，才能求出 $C_v$ 的首个非解析修正。
+
+### 消去响应函数中的共同发散项
+
+按定压趋近相变点，设临界线的局部斜率 $s=\mathrm dP_c/\mathrm dT$ 有限且非零，记
+
+$$
+X=\left(\frac{\partial V}{\partial T}\right)_P,
+\qquad
+Y=-\left(\frac{\partial V}{\partial P}\right)_T>0.
+$$
+
+由热力学恒等式 $C_p-C_v=TX^2/Y$，可将问题归结为求 $C_p$、$X$ 与 $Y$ 的关系。在题解采用的临界展开精度下，可写成
+
+$$
+C_p=TsX+a,
+\qquad
+X=sY+\frac{b}{Ts},
+$$
+
+其中 $a,b$ 是两组响应函数之差的有限背景项，在保留的阶次上取其临界值。保留同一个 $T$ 因子可直接进行消元。由上式得到 $TsX=C_p-a$ 及 $Ts^2Y=C_p-a-b$，从而
+
+$$
+\begin{aligned}
+C_v
+&=C_p-\frac{(C_p-a)^2}{C_p-a-b}\\
+&=a-b-\frac{b^2}{C_p-a-b}\\
+&=a-b-\frac{b^2}{C_p}+O(C_p^{-2}).
+\end{aligned}
+$$
+
+### 临界指数和尖点的方向
+
+设相变线两侧分别有 $C_p\simeq A_\pm |t|^{-\alpha}$，其中 $A_\pm>0$。对固定 $P$ 的温度变化有 $\mathrm dt/\mathrm dT=1$，故在 $b\ne0$ 且上述 $1/C_p$ 项主导 $C_v$ 的非解析变化时，
+
+$$
+C_v\simeq C_v(T_c)-\frac{b^2}{A_\pm}|t|^\alpha,
+\qquad
+\boxed{
+\left(\frac{\partial C_v}{\partial T}\right)_P
+\simeq -\frac{\alpha b^2}{A_\pm}
+\operatorname{sgn}(t)\,|t|^{-(1-\alpha)}
+}.
+$$
+
+在所讨论的连续相变中，$C_p/T$ 的幂律发散须可积，熵才能保持有限，因此 $0<\alpha<1$。此时低温侧的斜率趋于正无穷，高温侧趋于负无穷，$C_v$ 在 $T_c$ 处形成有竖直切线的极大尖点。
+
+这里的幂律依赖于所用的次领先临界展开。若 $b=0$，或响应函数之差还含有与 $1/C_p$ 同阶或更强的非解析项，仅给出 $C_p$ 的发散指数便无法确定 $C_v$ 的导数。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. With greater accuracy than in (148.1), (148.2), we write for $t \rightarrow 0$
+
+$$
+C _ {p} = T _ {c} \frac {\mathrm{d} P _ {c}}{\mathrm{d} T} \left(\frac {\partial V}{\partial T}\right) _ {P} + a,
+$$
+
+$$
+\left(\frac {\partial V}{\partial T}\right) _ {P} = - \left(\frac {\partial V}{\partial P}\right) _ {T} \frac {\mathrm{d} P _ {c}}{\mathrm{d} T} + \frac {b}{T _ {c}} \frac {\mathrm{d} T _ {c}}{\mathrm{d} P},
+$$
+
+with $a$ and $b$ constants. Substituting these expressions in (16.9), we find
+
+$$
+C _ {v} \cong a - b - b ^ {2} / C _ {p}.
+$$
+
+If $C_p$ increases as $|t|^{-\alpha}$ , the $\partial C_v / \partial T \propto |t|^{-(1-\alpha)}$ . At $t = 0$ the function $C_v(t)$ has a maximum at a cusp with a vertical tangent.
+
+---

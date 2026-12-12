@@ -1,0 +1,77 @@
+## 题面
+
+> [中文第 3 卷 · §140 · 第 1 题 · 原书 PDF 第 547 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch17-ex-s140-problems.tex) / [英文第 3 卷 · §140 · 第 1 题 · 原书 PDF 第 602 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch17-ex-s140-problems.tex)
+
+自旋为 $1/2$ 的粒子被自旋为零的粒子散射。入射束的极化矢量 $\boldsymbol P$ 非零，求在给定出射方向上散射束的极化矢量 $\boldsymbol P'$。
+
+## 解答
+
+### 解题思路
+
+对给定的出射方向，散射振幅是一个作用于自旋空间的矩阵。取散射平面的法线为自旋量子化轴，振幅矩阵在该基底中是对角的，便可分别求散射后的纵向极化和横向极化，再按该方向的散射强度归一化。
+
+### 在法线方向的自旋基底中计算
+
+令 $\boldsymbol\nu$ 为散射平面的单位法线，约定振幅算符为
+
+$$
+\hat f=A+B\,\boldsymbol\sigma\cdot\boldsymbol\nu,
+$$
+
+其中 $A,B$ 是复振幅，$\boldsymbol\sigma$ 是泡利矩阵矢量。入射自旋密度矩阵为 $\rho=(I+\boldsymbol\sigma\cdot\boldsymbol P)/2$。出射到所给方向的自旋密度矩阵为
+
+$$
+\rho'=\frac{\hat f\rho\hat f^\dagger}{D},\qquad
+D=\operatorname{tr}(\hat f\rho\hat f^\dagger).
+$$
+
+取 $z$ 轴沿 $\boldsymbol\nu$，此时 $\hat f=\operatorname{diag}(A+B,A-B)$。两对角元分别乘上 $|A+B|^2$ 和 $|A-B|^2$，所以
+
+$$
+\begin{aligned}
+D&=|A|^2+|B|^2+2\operatorname{Re}(AB^*)P_z,\\
+DP_z'&=(|A|^2+|B|^2)P_z+2\operatorname{Re}(AB^*).
+\end{aligned}
+$$
+
+上方的非对角元正比于 $P_x-iP_y$，散射使它乘上 $(A+B)(A-B)^*$，故
+
+$$
+D(P_x'-iP_y')
+=\bigl[|A|^2-|B|^2-2i\operatorname{Im}(AB^*)\bigr](P_x-iP_y).
+$$
+
+这里的虚部使横向极化发生转动。在所取坐标系里，$\boldsymbol\nu\times\boldsymbol P=(-P_y,P_x,0)$，由此可核对叉乘项的符号。
+
+### 写成矢量形式
+
+将纵向和横向分量合并，对于 $D>0$ 的出射方向有
+
+$$
+\boxed{
+\boldsymbol P'=
+\frac{
+(|A|^2-|B|^2)\boldsymbol P
++2|B|^2\boldsymbol\nu(\boldsymbol\nu\cdot\boldsymbol P)
++2\operatorname{Im}(AB^*)\,\boldsymbol\nu\times\boldsymbol P
++2\operatorname{Re}(AB^*)\,\boldsymbol\nu
+}{
+|A|^2+|B|^2+2\operatorname{Re}(AB^*)\,\boldsymbol\nu\cdot\boldsymbol P
+}}.
+$$
+
+当 $B=0$ 且有散射强度时，$\boldsymbol P'=\boldsymbol P$。令 $\boldsymbol P=0$，则只生成法线方向的极化，大小及正负由 $2\operatorname{Re}(AB^*)/(|A|^2+|B|^2)$ 决定。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. A calculation using formula (140.9) is conveniently effected in components, with the z-axis in the direction of v. The result is
+
+$$
+\mathbf {P} ^ {\prime} = \frac {(| A | ^ {2} - | B | ^ {2}) \mathbf {P} + 2 | B | ^ {2} \mathbf {v} (\mathbf {v} . \mathbf {P}) + 2 \operatorname{im} (A B ^ {*}) \mathbf {v} \times \mathbf {P} + 2 \mathbf {v} \operatorname{re} (A B ^ {*})}{| A | ^ {2} + | B | ^ {2} + 2 \operatorname{re} (A B ^ {*}) \mathbf {v} . \mathbf {P}}.
+$$
+
+[Source: Quantum Mechanics, §140, Problem 1, English PDF p. 602.]
+
+---

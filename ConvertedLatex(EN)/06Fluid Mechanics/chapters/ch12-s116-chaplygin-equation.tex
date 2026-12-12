@@ -1,0 +1,84 @@
+\setcounter{section}{115}\section{Chaplygin’s equation: the general problem of steady two-dimensional gas flow}\label{sec:116}
+
+% Source PDF p. 454
+Having dealt with steady simple waves, let us now consider the general problem of an arbitrary steady two-dimensional potential flow. We assume that the flow is isentropic and contains no shock waves.
+
+It is possible to reduce this problem to the solution of a single linear partial differential equation (S. A. Chaplygin 1902). This is achieved by means of a transformation to new independent variables, the velocity components \(v_{x}, v_{y}\); this transformation is often called the hodograph transformation, the \(v_{x}v_{y}\) -plane being called the hodograph plane and the xy-plane the physical plane.
+
+For potential flow we can replace Euler's equations by their first integral, Bernoulli's equation:
+\begin{equation*}\archiveformula{w + \frac{1}{2} v^{2} = w_{0}.}\tag{116.1}\label{eq:116.1}\end{equation*}
+
+The equation of continuity is
+\begin{equation*}\archiveformula{\frac{\partial}{\partial x} \left(\rho v_{x}\right) + \frac{\partial}{\partial y} \left(\rho v_{y}\right) = 0.}\tag{116.2}\label{eq:116.2}\end{equation*}
+
+For the differential of the velocity potential \(\phi\) we have \(d\phi = v_{x} dx + v_{y} dy\). We transform from the independent variables x, y to the new variables \(v_{x}, v_{y}\) by Legendre's transformation, putting
+\begin{equation*}\archiveformula{\mathrm{d} \phi = \mathrm{d} (x v_{x}) - x \mathrm{d} v_{x} + \mathrm{d} (y v_{y}) - y \mathrm{d} v_{y},}\end{equation*}
+introducing the function
+\begin{equation*}\archiveformula{\Phi = - \phi + x v_{x} + y v_{y},}\tag{116.3}\label{eq:116.3}\end{equation*}
+and obtaining
+\begin{equation*}\archiveformula{\mathrm{d} \Phi = x \mathrm{d} v_{x} + y \mathrm{d} v_{y},}\end{equation*}
+where \(\Phi\) is regarded as a function of \(v_{x}\) and \(v_{y}\). Hence
+\begin{equation*}\archiveformula{x = \partial \Phi / \partial v_{x}, \quad y = \partial \Phi / \partial v_{y}.}\tag{116.4}\label{eq:116.4}\end{equation*}
+
+It is more convenient, however, to use, not the Cartesian components of the velocity, but its magnitude v and the angle \(\theta\) which it makes with the x-axis:
+\begin{equation*}\archiveformula{v_{x} = v \cos \theta , \quad v_{y} = v \sin \theta .}\tag{116.5}\label{eq:116.5}\end{equation*}
+
+% Source PDF p. 455
+The appropriate transformation of the derivatives gives, instead of \eqref{eq:116.4},
+\begin{equation*}\archiveformula{x = \cos \theta \frac{\partial \Phi}{\partial v} - \frac{\sin \theta}{v} \frac{\partial \Phi}{\partial \theta}, \quad y = \sin \theta \frac{\partial \Phi}{\partial v} + \frac{\cos \theta}{v} \frac{\partial \Phi}{\partial \theta}.}\tag{116.6}\label{eq:116.6}\end{equation*}
+
+The relation between the potential \(\phi\) and the function \(\Phi\) is given by the simple formula
+\begin{equation*}\archiveformula{\phi = - \Phi + v \partial \Phi / \partial v.}\tag{116.7}\label{eq:116.7}\end{equation*}
+
+Finally, in order to obtain the equation which determines the function \(\Phi(v,\theta)\), we must transform the equation of continuity \eqref{eq:116.2} to the new variables. Writing the derivatives as Jacobians:
+\begin{equation*}\archiveformula{\frac{\partial(\rho v_{x} , y)}{\partial(x , y)} - \frac{\partial(\rho v_{y} , x)}{\partial(x , y)} = 0,}\end{equation*}
+multiplying by \(\partial(x,y) / \partial(v,\theta)\) and substituting \eqref{eq:116.5}, we have
+\begin{equation*}\archiveformula{\frac{\partial(\rho v \cos \theta , y)}{\partial(v , \theta)} - \frac{\partial(\rho v \sin \theta , x)}{\partial(v , \theta)} = 0.}\end{equation*}
+
+To expand these Jacobians, we must substitute \eqref{eq:116.6} for x and y. Furthermore, since the entropy s is a given constant, if we express the density as a function of s and w and substitute \(w = w_{0} - \frac{1}{2}v^{2}\) we find that the density can be written as a function of v only: \(\rho = \rho(v)\). We therefore obtain, after a simple calculation, the equation
+\begin{equation*}\archiveformula{\frac{\mathrm{d} (\rho v)}{\mathrm{d} v} \left(\frac{\partial \Phi}{\partial v} + \frac{1}{v} \frac{\partial^{2} \Phi}{\partial \theta^{2}}\right) + \rho v \frac{\partial^{2} \Phi}{\partial v^{2}} = 0.}\end{equation*}
+
+According to \eqref{eq:83.5},
+\begin{equation*}\archiveformula{\frac{\mathrm{d} (\rho v)}{\mathrm{d} v} = \rho \left(1 - \frac{v^{2}}{c^{2}}\right),}\end{equation*}
+and so we have finally Chaplygin's equation for the function \(\Phi(v, \theta)\):
+\begin{equation*}\archiveformula{\frac{\partial^{2} \Phi}{\partial \theta^{2}} + \frac{v^{2}}{1 - v^{2} / c^{2}} \frac{\partial^{2} \Phi}{\partial v^{2}} + v \frac{\partial \Phi}{\partial v} = 0.}\tag{116.8}\label{eq:116.8}\end{equation*}
+
+Here the velocity of sound is a known function \(c(v)\), determined by the equation of state of the gas together with Bernoulli's equation.
+
+The equation \eqref{eq:116.8}, together with the relations \eqref{eq:116.6}, is equivalent to the equations of motion. Thus the problem of solving the non-linear equations of motion is reduced to the solution of a linear equation for the function \(\Phi(v, \theta)\). It is true that the boundary conditions on this equation are non-linear. These conditions are as follows. At the surface of the body, the gas velocity must be tangential. Expressing the equation of the surface in the parametric form \(X = X(\theta)\), \(Y = Y(\theta)\) (as in \hyperref[sec:115]{\S~115}), and substituting \(X\) and \(Y\) in place of \(x\) and \(y\) in \eqref{eq:116.6}, we obtain two equations, which must be satisfied for all values of \(\theta\); this is not possible for every function \(\Phi(v, \theta)\). The boundary condition is, in fact, that these two equations are compatible for all \(\theta\), i.e. one of them must be deducible from the other.
+
+The satisfying of the boundary conditions, however, does not ensure that the resulting solution of Chaplygin's equation determines a flow that is actually possible everywhere in the physical plane. The following condition must also be met: the Jacobian \(\Delta \equiv \partial(x,y) / \partial(\theta,v)\) must nowhere be zero, except in the trivial case when all its four component derivatives vanish. It is easy to see that, unless this condition holds, the solution becomes complex when we pass through the line (called the limiting line) in the \(xy\) -plane given by the equation \(\Delta = 0\). For, let \(\Delta = 0\) on the line \(v = v_0(\theta)\), and suppose that \((\partial y / \partial \theta)_v \neq 0\). Then we have
+% Source PDF p. 456
+\begin{equation*}\archiveformula{- \Delta \left(\frac{\partial \theta}{\partial y}\right)_{v} = \frac{\partial(x , y)}{\partial(v , \theta)} \frac{\partial(v , \theta)}{\partial(v , y)} = \frac{\partial(x , y)}{\partial(v , y)} = \left(\frac{\partial x}{\partial v}\right)_{y} = 0.}\end{equation*}
+
+Hence we see that, near the limiting line, \(v\) is determined as a function of \(x\) (for given \(y\) ) by
+\begin{equation*}\archiveformula{x - x_{0} = \frac{1}{2} (\partial^{2} x / \partial v^{2})_{y} (v - v_{0})^{2},}\end{equation*}
+and v becomes complex on one side or the other of the limiting line.‡
+
+It is easy to see that a limiting line can occur only in regions of supersonic flow. A direct calculation, using the relations \eqref{eq:116.6} and equation \eqref{eq:116.8}, gives
+\begin{equation*}\archiveformula{\Delta = \frac{1}{v} \left[ \left(\frac{\partial^{2} \Phi}{\partial \theta \partial v} - \frac{1}{v} \frac{\partial \Phi}{\partial \theta}\right)^{2} + \frac{v^{2}}{1 - v^{2} / c^{2}} \left(\frac{\partial^{2} \Phi}{\partial v^{2}}\right)^{2} \right].}\tag{116.9}\label{eq:116.9}\end{equation*}
+
+It is clear that, for \(v \leqslant c\), \(\Delta > 0\), and \(\Delta\) can become zero only if \(v > c\).
+
+The appearance of limiting lines in the solution of Chaplygin's equation indicates that, under the given conditions, a continuous flow throughout the region is impossible, and shock waves must occur. It should be emphasized, however, that the position of these shocks is not the same as that of the limiting lines.
+
+In \hyperref[sec:115]{\S~115} we discussed the particular case of steady two-dimensional supersonic flow (a simple wave), which is characterized by the fact that the velocity in it is a function only of its direction: \(v = v(\theta)\). This solution cannot be obtained from Chaplygin's equation, since \(1/\Delta \equiv 0\), and the solution is lost when the equation of continuity is multiplied by the Jacobian \(\Delta\) in the transformation to the hodograph plane. The situation is exactly analogous to that found in the theory of non-steady one-dimensional flow. The remarks made in \hyperref[sec:105]{\S~105} concerning the relation between the simple wave and the general integral of equation \eqref{eq:105.2} are wholly applicable to the relation between the steady simple wave and the general integral of Chaplygin's equation.
+
+The fact that the Jacobian \(\Delta\) is positive in subsonic flow gives a rule for finding the direction in which the velocity vector turns along the flow (A. A. Nikol'skii and G. I. Taganov 1946). We have identically
+\begin{equation*}\archiveformula{\frac{1}{\Delta} \equiv \frac{\partial(\theta , v)}{\partial(x , y)} = \frac{\partial(\theta , v)}{\partial(x , v)} \frac{\partial(x , v)}{\partial(x , y)},}\end{equation*}
+or
+\begin{equation*}\archiveformula{\frac{1}{\Delta} = \left(\frac{\partial \theta}{\partial x}\right)_{v} \left(\frac{\partial v}{\partial y}\right)_{x}.}\tag{116.10}\label{eq:116.10}\end{equation*}
+
+In a subsonic flow \(\Delta > 0\), and we see that the derivatives \((\partial \theta / \partial x)_v\) and \((\partial v / \partial y)_x\) have the same sign. This has a simple geometrical significance: if we move along a line \(v = \text{constant}\) \(\equiv v_{0}\), with the region \(v < v_{0}\) to the right, the angle \(\theta\) increases monotonically, i.e. the velocity vector turns always counterclockwise. This result holds, in particular, for the line of transition between subsonic and supersonic flow, on which \(v = c = c_{*}\).
+
+\archivenote{\((\partial^{2}x / \partial v^{2})_{1}\)}
+
+\archivenote{† There is no objection to a passage through points where \(\Delta\) becomes infinite. If \(1/\Delta = 0\) on some line, this merely means that the correspondence between the xy and v\(θ\) planes is no longer one-to-one: in going round the xy-plane, we cover some part of the v\(θ\)-plane two or three times.}
+
+\archivenote{\(\ddagger\) This result clearly remains valid even if \((\partial^{2}x/\partial v^{2})_{y}\) vanishes with \(\Delta\) but \((\partial x/\partial v)_{y}\) again changes sign for \(v = v_{0}\), i.e. the difference \(x - x_{0}\) is proportional to a higher even power of \(v - v_{0}\).}
+
+% Source PDF p. 457
+In conclusion, we may give Chaplygin's equation for a polytropic gas, writing \(c\) explicitly in terms of \(v\):
+\begin{equation*}\archiveformula{\frac{\partial^{2} \Phi}{\partial \theta^{2}} + v^{2} \frac{1 - (\gamma - 1) v^{2} / (\gamma + 1) c_{*}^{2}}{1 - v^{2} / c_{*}^{2}} \frac{\partial^{2} \Phi}{\partial v^{2}} + v \frac{\partial \Phi}{\partial v} = 0.}\tag{116.11}\label{eq:116.11}\end{equation*}
+
+This equation has a family of particular integrals expressible in terms of hypergeometric functions.†

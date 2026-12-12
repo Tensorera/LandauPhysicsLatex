@@ -1,0 +1,46 @@
+## 题面
+
+> [中文第 5 卷 · §39 · 第 2 题 · 原书 PDF 第 116 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s39-problems.tex) / [英文第 5 卷 · §39 · 第 2 题 · 原书 PDF 第 135 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s39-problems.tex)
+
+求单位时间内撞到单位面积器壁上的气体分子中，速率在 $v$ 与 $v+\mathrm dv$ 之间的碰撞次数。
+
+## 解答
+
+### 解题思路
+
+从麦克斯韦分布中保留指定的速率区间，把方向限制在朝向器壁的半球。各方向的分子要按其法向速度加权，再对方向积分。
+
+### 对入射半球积分
+
+设气体在器壁参考系中处于热平衡且无整体流动，分子数密度为 $N/V$，分子质量为 $m$，温度 $T$ 取能量单位。以从气体指向器壁的法线为极轴，向壁运动的分子的极角 $\theta$ 介于 $0$ 和 $\pi/2$ 之间。其法向速度是 $v\cos\theta$。将这个速度乘以麦克斯韦分布给出的数密度，得到
+
+$$
+\mathrm d\nu_v
+=\frac NV\left(\frac{m}{2\pi T}\right)^{3/2}
+e^{-mv^2/(2T)}v^3\,\mathrm dv
+\int_0^{2\pi}\mathrm d\phi\int_0^{\pi/2}\sin\theta\cos\theta\,\mathrm d\theta.
+$$
+
+这里 $v^3$ 中的 $v^2$ 来自速度空间体积元，另一个 $v$ 来自法向速度。角积分为 $2\pi\times\tfrac12=\pi$，所以
+
+$$
+\boxed{
+\mathrm d\nu_v
+=\frac NV\,\pi\left(\frac{m}{2\pi T}\right)^{3/2}
+e^{-mv^2/(2T)}v^3\,\mathrm dv,\qquad v\ge0.
+}
+$$
+
+对全部速率积分，得到总撞壁通量 $\nu=(N/V)\sqrt{T/(2\pi m)}$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION.
+
+$$
+\mathrm{d} \nu_ {v} = \frac {N}{V} \pi \left(\frac {m}{2 \pi T}\right) ^ {3 / 2} e ^ {- m v ^ {2} / 2 T} v ^ {3} \mathrm{d} v.
+$$
+
+---

@@ -1,0 +1,263 @@
+## 题面
+
+> [中文第 3 卷 · §148 · 第 4 题 · 原书 PDF 第 586 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch18-ex-s148-problems.tex) / [英文第 3 卷 · §148 · 第 4 题 · 原书 PDF 第 646 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch18-ex-s148-problems.tex)
+
+采用原子单位。快电子碰撞使基态氢原子电离，求次级电子沿给定方向发射的截面。次级电子的能量远小于初级电子的能量，可以忽略交换作用。
+
+## 解答
+
+### 解题思路
+
+给定次级电子的发射方向，就要保留它的波矢与动量转移之间的夹角，并用吸引库仑场的连续态计算电离矩阵元。先在积分中引入 $e^{-\lambda r}/r$，可在沿次级电子方向建立的抛物坐标中依次完成高斯积分和拉普拉斯积分，最后对 $\lambda$ 求导恢复基态的径向因子。
+
+### 截面与库仑连续态矩阵元
+
+忽略质子反冲。记初级电子的入射、出射波矢为 $\mathbf k,\mathbf k'$，本题取 $\mathbf q=\mathbf k'-\mathbf k$，因此原子的动量转移算符为 $e^{-i\mathbf q\cdot\mathbf r}$。次级电子波矢为 $\boldsymbol\kappa$，能量 $\varepsilon=\kappa^2/2$。令 $c=\cos\gamma=\widehat{\mathbf q}\cdot\widehat{\boldsymbol\kappa}$，以 $\mathrm d\Omega$ 和 $\mathrm d\Omega_\kappa$ 分别表示两电子的出射立体角元。能量守恒给出 $k'^2=k^2-1-\kappa^2$。
+
+初态为 $\psi_0=\pi^{-1/2}e^{-r}$。末态采用吸引库仑场的 $\psi_{\boldsymbol\kappa}^{(-)}$，按 $(2\pi)^3\delta^3(\boldsymbol\kappa-\boldsymbol\kappa')$ 归一化。将直接玻恩截面乘以末态测度 $\kappa^2\,\mathrm d\kappa\,\mathrm d\Omega_\kappa/(2\pi)^3$，有
+
+$$
+\mathrm d\sigma
+=\frac{4k'\kappa^2}{(2\pi)^3 kq^4}|M|^2\,
+\mathrm d\Omega\,\mathrm d\Omega_\kappa\,\mathrm d\kappa,
+\qquad
+M=\langle\psi_{\boldsymbol\kappa}^{(-)}|e^{-i\mathbf q\cdot\mathbf r}|\psi_0\rangle.
+$$
+
+采用以下库仑波的相位约定，其中 $F(a;1;z)={}_1F_1(a;1;z)$，
+
+$$
+\psi_{\boldsymbol\kappa}^{(-)*}(\mathbf r)
+=C_\kappa e^{-i\boldsymbol\kappa\cdot\mathbf r}
+F\left(\frac{i}{\kappa};1;i(\kappa r+\boldsymbol\kappa\cdot\mathbf r)\right),
+\qquad
+C_\kappa=e^{\pi/(2\kappa)}\Gamma(1-i/\kappa).
+$$
+
+这里正号的指数对应吸引库仑势。由伽马函数恒等式 $|\Gamma(1+iy)|^2=\pi y/\sinh(\pi y)$，得
+
+$$
+|C_\kappa|^2=\frac{2\pi}{\kappa(1-e^{-2\pi/\kappa})}.
+$$
+
+定义辅助积分
+
+$$
+G(\lambda)=\int \frac{\mathrm d^3r}{r}\,
+e^{-\lambda r-i(\mathbf q+\boldsymbol\kappa)\cdot\mathbf r}
+F\left(\frac{i}{\kappa};1;i(\kappa r+\boldsymbol\kappa\cdot\mathbf r)\right),
+\qquad \lambda>0.
+$$
+
+因为 $-\partial_\lambda(e^{-\lambda r}/r)=e^{-\lambda r}$，所以 $M=-C_\kappa G'(1)/\sqrt{\pi}$。
+
+### 计算辅助积分
+
+沿 $\boldsymbol\kappa$ 取 $z$ 轴，使用抛物坐标 $\xi=r+z$、$\eta=r-z$，则 $\kappa r+\boldsymbol\kappa\cdot\mathbf r=\kappa\xi$，且 $\mathrm d^3r/r=\tfrac12\,\mathrm d\xi\,\mathrm d\eta\,\mathrm d\phi$。令
+
+$$
+h=\frac{\lambda-i(\kappa+qc)}{2},
+\qquad
+Q=q\sqrt{1-c^2}.
+$$
+
+从 $\mathbf q$ 的横向分量取方位角零点，并以 $u=\sqrt\eta\cos\phi$、$w=\sqrt\eta\sin\phi$ 代替 $\eta,\phi$。由于 $\mathrm d\eta\,\mathrm d\phi=2\,\mathrm du\,\mathrm dw$，在固定 $\xi$ 下的高斯积分给出
+
+$$
+\int_{\mathbb R^2} e^{-h(u^2+w^2)-iQ\sqrt{\xi}\,u}\,\mathrm du\,\mathrm dw
+=\frac{\pi}{h}e^{-Q^2\xi/(4h)}.
+$$
+
+于是
+
+$$
+G(\lambda)=\frac{\pi}{h}\int_0^\infty
+e^{-s\xi}F(i/\kappa;1;i\kappa\xi)\,\mathrm d\xi,
+\qquad
+s=h^*+\frac{Q^2}{4h}.
+$$
+
+超几何级数的逐项拉普拉斯积分给出 $s^{-1}(1-i\kappa/s)^{-i/\kappa}$，并可解析延拓到这里的参数。定义
+
+$$
+A_\lambda=\lambda^2+q^2+\kappa^2+2q\kappa c,
+\qquad
+B_\lambda=q^2+(\lambda-i\kappa)^2.
+$$
+
+由 $4hs=A_\lambda$、$4h(s-i\kappa)=B_\lambda$，得
+
+$$
+G(\lambda)=\frac{4\pi}{A_\lambda}
+\left(\frac{A_\lambda}{B_\lambda}\right)^{i/\kappa}.
+$$
+
+以下记 $A=A_1$、$B=B_1$。对 $\lambda$ 求导时，$A_\lambda'=2\lambda$、$B_\lambda'=2(\lambda-i\kappa)$，故
+
+$$
+\begin{aligned}
+-G'(1)
+&=G(1)\left(\frac{2(1-i/\kappa)}{A}
++\frac{2(1+i/\kappa)}{B}\right)\\
+&=\frac{16\pi q(q+\kappa c+ic)}{A^2B}
+\left(\frac{A}{B}\right)^{i/\kappa}.
+\end{aligned}
+$$
+
+### 给定次级电子方向的微分截面
+
+令
+
+$$
+P_\pm=1+(q\pm\kappa)^2,
+\qquad
+\chi=\operatorname{atan2}(2\kappa,\,q^2-\kappa^2+1),
+\quad 0<\chi<\pi .
+$$
+
+这里 $\chi$ 是复数 $q^2-\kappa^2+1+2i\kappa$ 的辐角。由于 $B=q^2-\kappa^2+1-2i\kappa$，有 $|B|^2=P_+P_-$，且 $|(A/B)^{i/\kappa}|^2=e^{-2\chi/\kappa}$。当 $q^2-\kappa^2+1<0$ 时，直接取普通反正切的主值会选错象限。
+
+将矩阵元的模平方代入截面，得到同时分辨两个出射方向和次级电子能量的结果
+
+$$
+\boxed{
+\frac{\mathrm d\sigma}
+{\mathrm d\Omega\,\mathrm d\Omega_\kappa\,\mathrm d\kappa}
+=
+\frac{2^8 k'\kappa}{\pi kq^2}
+\frac{\bigl[q^2+2q\kappa c+(1+\kappa^2)c^2\bigr]\,e^{-2\chi/\kappa}}
+{(1+q^2+\kappa^2+2q\kappa c)^4 P_+P_-
+(1-e^{-2\pi/\kappa})}
+}.
+$$
+
+分子中的角因子是 $(q+\kappa c)^2+c^2$，所以截面非负。若以次级电子能量 $\varepsilon$ 为变量，右端再除以 $\kappa$。
+
+若只指定次级电子方向，可对未观测的初级电子方向和所取的次级电子能量区间积分。具体地，设给定方向与入射束的夹角为 $\alpha$，初级电子散射角为 $\vartheta$，方位角 $\varphi$ 从入射束与给定方向所在平面量起，则
+
+$$
+q^2=k^2+k'^2-2kk'\cos\vartheta,
+\qquad
+c=\frac{(k'\cos\vartheta-k)\cos\alpha
++k'\sin\vartheta\sin\alpha\cos\varphi}{q}.
+$$
+
+记方框右端为 $\mathcal D(q,c,\kappa)$，对次级电子能量区间 $[\varepsilon_1,\varepsilon_2]$，给定方向的截面为
+
+$$
+\frac{\mathrm d\sigma_{[\varepsilon_1,\varepsilon_2]}}{\mathrm d\Omega_\kappa}
+=
+\int_{\sqrt{2\varepsilon_1}}^{\sqrt{2\varepsilon_2}}\mathrm d\kappa
+\int_0^\pi\sin\vartheta\,\mathrm d\vartheta
+\int_0^{2\pi}\mathrm d\varphi\,\mathcal D(q,c,\kappa).
+$$
+
+使用这一直接截面时，积分能区须满足题设的次级电子低能条件。
+
+### 对次级电子方向积分及大动量转移极限
+
+反过来，若观测初级电子方向和次级电子能量，可对 $\mathrm d\Omega_\kappa=2\pi\,\mathrm dc$ 积分。令 $D=1+q^2+\kappa^2$、$b=2q\kappa$、$P=D^2-b^2=P_+P_-$。对 $\int_{-1}^{1}(D+bc)^{-2}\,\mathrm dc=2/P$ 分别取关于 $D$、$b$ 的二阶导数，可求出所需的三个积分。合并后得到
+
+$$
+\int_{-1}^{1}
+\frac{q^2+bc+(1+\kappa^2)c^2}{(D+bc)^4}\,\mathrm dc
+=
+\frac{2\bigl[q^2+(1+\kappa^2)/3\bigr]}{P^2}.
+$$
+
+因此
+
+$$
+\frac{\mathrm d\sigma}{\mathrm d\Omega\,\mathrm d\kappa}
+=
+\frac{2^{10} k'\kappa}{kq^2}
+\frac{\bigl[q^2+(1+\kappa^2)/3\bigr]e^{-2\chi/\kappa}}
+{P_+^3P_-^3(1-e^{-2\pi/\kappa})}.
+$$
+
+当 $1\ll\kappa\ll k$ 时，分布在 $q\simeq\kappa$ 附近有一处峰。令 $x=q-\kappa=O(1)$，保留 $P_-=1+x^2$ 的完整变化，其余因子取主阶，得
+
+$$
+\frac{\mathrm d\sigma}{\mathrm d\Omega\,\mathrm d\kappa}
+\simeq\frac{2^5}{3\pi\kappa^4}\frac{1}{(1+x^2)^3}.
+$$
+
+峰内可取 $\mathrm d\Omega=2\pi q\,\mathrm dq/(kk')\simeq(2\pi\kappa/k^2)\,\mathrm dx$。用 $\int_{-\infty}^{\infty}(1+x^2)^{-3}\,\mathrm dx=3\pi/8$，得到该极限下的次级电子能谱
+
+$$
+\frac{\mathrm d\sigma}{\mathrm d\kappa}\simeq\frac{8\pi}{k^2\kappa^3}.
+$$
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The wave function of the atom in the initial state is $\psi_{0} = e^{-r / \sqrt{n}}$ . In the final state, the atom is ionized, and the secondary electron emitted from it has a wave vector which we denote by $\kappa$ (and energy $\epsilon = \frac{1}{2}\kappa^{2}$ ). This state is described by a function $\psi (\vec{x})$ .
+
+† The cross-section can also be calculated for arbitrary n. By numerical calculation, we can obtain also the total cross-section for inelastic scattering by a hydrogen atom:
+
+$$
+\sigma_ {r} = \frac {4 \pi}{v ^ {2}} \log (v ^ {2} / 0. 1 6 0)
+$$
+
+This includes the following contributions from collisions in which states of the discrete spectrum are excited, and from those in which the atom is ionized:
+
+$$
+\sigma_ {r} = \frac {4 \pi}{v ^ {2}} \log (v ^ {2} / 0. 1 6 0).
+$$
+
+$$
+\sigma_ {i o} = \frac {4 \pi}{v ^ {2}} \times 0. 2 8 5 \log (v ^ {2} / 0. 0 1 2).
+$$
+
+(136.9), in which the outgoing part consists (at infinity) only of a plane wave propagated in the direction of $\kappa$ . The function $\psi^{(k)}$ is normalized by the delta function in $\kappa/2\pi$ -space; hence the cross-section calculated from it will relate to $d^{5}\kappa/(2\pi)^{3}$ or to $\kappa^{2}dx do_{\kappa}/(2\pi)^{3}$ , where $do_{\kappa}$ is an element of solid angle about the direction of the secondary electron. Thus
+
+$$
+\mathrm{d} \sigma = \frac {4 k ^ {\prime} \kappa^ {2}}{(2 \pi) ^ {3} k q ^ {4}} | \langle * | e ^ {- i \pi x} | 0 \rangle | ^ {2} \mathrm{dodo} _ {*} \mathrm{d} \kappa ,
+$$
+
+where $d_{0}$ is an element of solid angle about the direction of the scattered electron, and
+
+$$
+\langle \kappa | e ^ {- i \mathbf {q} \cdot \mathbf {r}} | 0 \rangle = \int \psi_ {\kappa} ^ {(-)} * e ^ {- i \mathbf {q} \cdot \mathbf {r}} \psi_ {0} d V = \frac {e ^ {- \kappa / 2 \kappa} \Gamma (1 - i / \kappa)}{\pi^ {1 / 2}} I.
+$$
+
+$$
+I = \left[ - \frac {\partial}{\partial \lambda} \int e ^ {- i q. r - i \kappa . r - \lambda r} F (i / \kappa , 1, i (\kappa r + \kappa . r)) \frac {\mathrm{d} V}{r} \right] _ {\lambda = 1}.
+$$
+
+We effect the integration in parabolic coordinates, with the z-axis in the direction of $\star$ and the angle $\phi$ measured from the $(q, \star)$ plane:
+
+$$
+\begin{array}{r l} I = & \left[ - \frac {1}{2} \frac {\partial}{\partial \lambda} \int_ {0} ^ {\infty} \int_ {0} ^ {2 \pi} \int_ {0} ^ {\infty} \exp \{- \frac {1}{2} i q (\xi - \eta) \cos \gamma + i q \sqrt {(\xi \eta) \sin \gamma} \cos \phi - \frac {1}{2} \lambda (\xi + \eta) - \frac {1}{2} i \kappa (\xi - n) \} \times \right. \\ & \left. \times F (i / \kappa , 1, i \kappa \xi) d \phi d \xi d \eta \right] _ {\lambda = 1}, \end{array}
+$$
+
+where $\gamma$ is the angle between $\kappa$ and $\mathbf{q}$ . The integration over $\phi$ and $\eta$ is easily performed by substituting $\sqrt{\eta} \cos \phi = u$ , $\sqrt{\eta} \sin \phi = v$ , which gives
+
+$$
+\frac {I}{2 \pi} = \left[ \frac {\partial}{\partial \lambda} \int_ {0} ^ {\infty} \exp \left\{\frac {- q ^ {2} \sin^ {2} \gamma + \lambda^ {2} + (\kappa + q \cos \gamma) ^ {2}}{2 [ i (\kappa + q \cos \gamma) - \lambda ]} \xi \right\} \times \frac {F (i / \kappa , 1 , i \kappa \xi) \mathrm{d} \xi}{i (\kappa + q \cos \gamma) - \lambda} \right] _ {\lambda = 1}.
+$$
+
+The integral here is found from the formula (f.3) with $\gamma = 1$ , $n = 0$ . The subsequent calculations, though lengthy, are elementary, and give as a result the following expression for the cross-section:
+
+$$
+\begin{array}{r} \mathrm{d} \sigma = \frac {2 ^ {6} k ^ {\prime} \kappa [ q ^ {2} + 2 q \kappa \cos \gamma + (\kappa^ {2} + 1) \cos^ {2} \gamma ]}{\pi k q ^ {2} [ q ^ {2} + 2 q \kappa \cos \gamma + 1 + \kappa^ {2} ] ^ {4} [ (q + \kappa) ^ {2} + 1 ] [ (q - \kappa) ^ {2} + 1 ] (1 - e ^ {- 2 \pi / \kappa})} \\ \times e ^ {- i 2 / \kappa \tan^ {- 1} (2 \kappa / q ^ {2} - \kappa^ {2} + 1) t} \mathrm{do} d o _ {\varepsilon} \mathrm{d} \kappa . \end{array}
+$$
+
+The integration over all angles of emission of the secondary electron is elementary, and gives the distribution of scattering over directions, for a given energy $\frac{1}{2}\times^{2}$ of the emitted electron:
+
+$$
+\mathrm{d} \sigma = \frac {2 ^ {1 0} k ^ {\prime} \kappa [ q ^ {2} + \frac {1}{3} (1 + \kappa^ {2}) ] e ^ {- (2 / \kappa) \tan^ {- 1} (2 \kappa / (q ^ {2} - \kappa^ {2} + 1)) 1}}{h q ^ {2}} [ (q + \kappa) ^ {2} + 1 ] ^ {3} [ (q - \kappa) ^ {2} + 1 ] ^ {3} (1 - e ^ {- 2 \pi / \kappa}) \mathrm{d} o \mathrm{d} \kappa .
+$$
+
+For $q \gg 1$ , this expression has a sharp maximum at $\kappa \approx q$ ; near the maximum,
+
+$$
+\mathrm{d} \sigma = \frac {2 ^ {5}}{3 \pi \kappa^ {4}} \frac {\mathrm{d} \kappa \mathrm{d} o}{[ 1 + (q - \kappa) ^ {2} ] ^ {3}}.
+$$
+
+Integrating over o, with $do = 2\pi q \, dq/k^{2} \approx (2\pi \kappa/k^{2})d(q - \kappa)$ , we obtain the expression $8\pi d\kappa/k^{2}\kappa^{3}$ ; this is the same as the first term in formula (148.17), as it should be.
+
+[Source: Quantum Mechanics, §148, Problem 4, English PDF pp. 646–647.]
+
+---

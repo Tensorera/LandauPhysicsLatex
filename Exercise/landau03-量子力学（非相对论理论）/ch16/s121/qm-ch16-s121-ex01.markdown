@@ -1,0 +1,128 @@
+## 题面
+
+> [中文第 3 卷 · §121 · 第 1 题 · 原书 PDF 第 468 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch16-ex-s121-problems.tex) / [英文第 3 卷 · §121 · 第 1 题 · 原书 PDF 第 514 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch16-ex-s121-problems.tex)
+
+求一个在封闭壳层外只有一个电子的原子由磁相互作用引起的超精细分裂。该电子的轨道角动量量子数为 $l$（E. Fermi，1930）。
+
+## 解答
+
+### 解题思路
+
+将核磁偶极矩对电子轨道和自旋的作用合并成一个电子矢量算符。在给定电子总角动量 $j$ 的能级内，把它投影到 $\hat{\boldsymbol j}$ 上，就能用总角动量 $F$ 标记各超精细分量。若 $l=0$，须单独计算点磁偶极场在原点的接触项。
+
+### 磁偶极相互作用
+
+采用高斯单位制，令 $\mu_{\rm B}=|e|\hbar/(2mc)$，其中 $m$ 为电子质量。电子的轨道、自旋及总角动量算符均以 $\hbar$ 为单位，$\hat{\boldsymbol j}=\hat{\boldsymbol l}+\hat{\boldsymbol s}$。核自旋算符记为 $\hat{\boldsymbol I}$，量子数为 $I$（题给原解记为 $i$）。若核磁矩为 $\mu$，则在 $I>0$ 的核自旋多重态内 $\hat{\boldsymbol\mu}=(\mu/I)\hat{\boldsymbol I}$。
+
+对于 $r>0$，核磁偶极矩的矢势和磁场为
+
+$$
+\boldsymbol A=\frac{\hat{\boldsymbol\mu}\times\boldsymbol n}{r^2},
+\qquad
+\boldsymbol H=\frac{3\boldsymbol n(\hat{\boldsymbol\mu}\cdot\boldsymbol n)-\hat{\boldsymbol\mu}}{r^3},
+\qquad
+\boldsymbol n=\frac{\boldsymbol r}{r}.
+$$
+
+电子的电荷为 $-|e|$，因而轨道耦合为 $|e|\boldsymbol A\cdot\hat{\boldsymbol p}/(mc)$，其中 $\nabla\cdot\boldsymbol A=0$。用 $\boldsymbol r\times\hat{\boldsymbol p}=\hbar\hat{\boldsymbol l}$ 化简，再加上电子自旋的耦合 $2\mu_{\rm B}\boldsymbol H\cdot\hat{\boldsymbol s}$，得到
+
+$$
+\hat V=\frac{2\mu_{\rm B}}{r^3}\hat{\boldsymbol\mu}\cdot\hat{\boldsymbol T},
+\qquad
+\hat{\boldsymbol T}
+=\hat{\boldsymbol l}+3(\hat{\boldsymbol s}\cdot\boldsymbol n)\boldsymbol n-\hat{\boldsymbol s}.
+$$
+
+### $l\ge 1$ 时的能级和间距
+
+在一个给定的精细结构能级内作一阶微扰。$\hat{\boldsymbol T}$ 在该 $j$ 多重态内的投影与 $\hat{\boldsymbol j}$ 成比例。利用 $\boldsymbol n\cdot\hat{\boldsymbol l}=0$ 以及 $(\hat{\boldsymbol s}\cdot\boldsymbol n)^2=1/4$，得到决定比例系数的标量积
+
+$$
+\begin{aligned}
+\hat{\boldsymbol T}\cdot\hat{\boldsymbol j}
+&=\hat{\boldsymbol l}\cdot\hat{\boldsymbol j}
+  +3(\hat{\boldsymbol s}\cdot\boldsymbol n)^2
+  -\hat{\boldsymbol s}\cdot\hat{\boldsymbol j}\\
+&=\hat{\boldsymbol l}^{\,2}-\hat{\boldsymbol s}^{\,2}+\frac34
+ =l(l+1).
+\end{aligned}
+$$
+
+令 $R_{nl}(r)$ 为归一化的电子径向波函数，$\overline{r^{-3}}=\int_0^\infty |R_{nl}(r)|^2\,\mathrm dr/r$。在 $l\ge1$ 时该积分收敛。有效磁偶极相互作用及其系数为
+
+$$
+\hat V_{\rm hf}=A_j\,\hat{\boldsymbol I}\cdot\hat{\boldsymbol j},
+\qquad
+A_j=\frac{2\mu_{\rm B}\mu}{I}\,
+\frac{l(l+1)}{j(j+1)}\,\overline{r^{-3}},
+\qquad j=l\pm\tfrac12 .
+$$
+
+令 $\hat{\boldsymbol F}=\hat{\boldsymbol I}+\hat{\boldsymbol j}$。题给材料中的 $F=j+i$ 表示角动量合成，量子数 $F$ 可取从 $|I-j|$ 到 $I+j$ 的各个值，间隔为 $1$。相对于未分裂能级的位移为
+
+$$
+\boxed{\Delta E_F=\frac{A_j}{2}
+ \bigl[F(F+1)-I(I+1)-j(j+1)\bigr].}
+$$
+
+相邻分量的带符号间距为 $\Delta E_F-\Delta E_{F-1}=A_jF$。在固定 $I,j$ 下，省去与 $F$ 无关的常数，就得到题给材料中只含 $F(F+1)$ 的表达式。若 $I=0$，核磁偶极作用为零。
+
+### $l=0$ 时的费米接触分裂
+
+点磁偶极子的场作为分布，还含有原点处的项
+
+$$
+\boldsymbol H_{\rm c}=\frac{8\pi}{3}\hat{\boldsymbol\mu}\,\delta^3(\boldsymbol r).
+$$
+
+它可由 $\boldsymbol A=-\hat{\boldsymbol\mu}\times\nabla(1/r)$ 取旋度得到。$\nabla^2(1/r)=-4\pi\delta^3(\boldsymbol r)$，而 $\partial_a\partial_b(1/r)$ 的各向同性接触部分为 $-4\pi\delta_{ab}\delta^3(\boldsymbol r)/3$，两者合起来给出 $8\pi/3$。
+
+对 $s$ 电子，轨道项为零，$r>0$ 的自旋偶极项在球对称角波函数中平均为零，因为 $\langle n_a n_b\rangle=\delta_{ab}/3$。此时 $j=s=1/2$，把接触场代入 $2\mu_{\rm B}\boldsymbol H\cdot\hat{\boldsymbol s}$，得
+
+$$
+\hat V_{\rm c}=A_{\rm c}\,\hat{\boldsymbol I}\cdot\hat{\boldsymbol s},
+\qquad
+\boxed{A_{\rm c}=\frac{16\pi}{3}\frac{\mu_{\rm B}\mu}{I}\,|\psi_{n00}(0)|^2.}
+$$
+
+能级位移仍用上面的角动量公式，取 $j=1/2$、$A_j=A_{\rm c}$。对 $I>0$，两分量 $F=I\pm1/2$ 的带符号能量差为 $A_{\rm c}(I+1/2)$。$l\ge1$ 的波函数在原点为零，因而接触项也为零。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The vector potential and the magnetic field strength due to the magnetic moment $\mu$ of the nucleus are
+
+$$
+\mathbf {A} = \frac {\mu \times \mathbf {n}}{r ^ {2}}, \quad \mathbf {H} = \frac {3 \mathbf {n} (\mu . \mathbf {n}) - \mu}{r ^ {3}}
+$$
+
+(div A = 0). Using these expressions, we can write the interaction operator in the form
+
+$$
+\frac {| e |}{m c} \mathbf {A}. \hat {\mathbf {p}} + \frac {| e | \hbar}{m c} \hat {\mathbf {H}}. \hat {\mathbf {s}} = \frac {2 \mu_ {B}}{r ^ {3}} \hat {\boldsymbol {\mu}}. [ \hat {\mathbf {l}} + 3 (\hat {\mathbf {s}}, \mathbf {n}) \mathbf {n} - \hat {\mathbf {s}} ].
+$$
+
+After averaging over a state with a given value of j, the expression in the brackets is in the direction of j. We can therefore write
+
+$$
+\hat {V} _ {i j} = 2 \mu_ {B} \hat {\mu}. \hat {\mathbf {j}} [ \hat {1}. \hat {\mathbf {j}} + 3 (\hat {\mathbf {s}}. \overline {{\mathbf {n}}}) (\overline {{\mathbf {n}}} \cdot \hat {\mathbf {j}}) - \hat {\mathbf {s}}. \hat {\mathbf {j}} ] \overline {{r ^ {- 3}}} / j (j + 1).
+$$
+
+The mean value of $n_{i}n_{k}$ has been calculated in §29, Problem. Using this and taking eigenvalues, we find
+
+$$
+\frac {2 \mu_ {B} \mu}{i} \mathbf {i}. \mathbf {j} \left[ \mathbf {l}. \mathbf {j} + \frac {2 l (I + 1) \mathbf {s . j} - 6 (\mathbf {s . l}) (\mathbf {j . l})}{(2 I - 1) (2 I + 3)} \right] r ^ {- 2} f _ {j} (j + 1),
+$$
+
+whence, after a simple calculation, we have finally
+
+$$
+\frac {\mu_ {B} \mu}{i} \frac {l (l + 1)}{j (j + 1)} F (F + 1) \overline {{r ^ {- 3}}},
+$$
+
+where $F = j + i$ , and $j = l \pm \frac{1}{2}$ . The averaging of $r^{-3}$ is with respect to the radial part of the electron wave function.
+
+[Source: Quantum Mechanics, §121, Problem 1, English PDF pp. 514–515.]
+
+---

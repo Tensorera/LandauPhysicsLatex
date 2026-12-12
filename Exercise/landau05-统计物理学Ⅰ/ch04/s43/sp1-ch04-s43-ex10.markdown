@@ -1,0 +1,82 @@
+## 题面
+
+> [中文第 5 卷 · §43 · 第 10 题 · 原书 PDF 第 127 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s43-problems.tex) / [英文第 5 卷 · §43 · 第 10 题 · 原书 PDF 第 146 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s43-problems.tex)
+
+热容为常数的理想气体经历一个由两个等压过程和两个绝热过程组成的循环。各状态给出的压强、熵和温度依次为
+
+1. $P=P_1$，$S=S_1$，$T=T_1$。
+2. $P=P_1$，$S=S_2$。
+3. $P=P_2$，$S=S_2$，$T=T_2$。
+4. $P=P_2$，$S=S_1$。
+5. 回到状态 1。
+
+求整个循环中外界对气体所做的净功和气体吸收的净热量。取 $k_{\mathrm B}=1$，可略去在能量差和熵差中抵消的常数项。
+
+## 解答
+
+### 解题思路
+
+只有两段等压过程交换热量，每段的热量由该段的温差决定。先沿两条等熵线用压强比求出状态 2 和状态 4 的温度，再合计两段热量。
+
+### 由等熵关系求未知温度
+
+设气体含 $N$ 个粒子，每个粒子的定压和定容热容分别为 $c_p$、$c_v$，并令 $\gamma=c_p/c_v$。对理想气体，$V=NT/P$，焓的变化为 $\mathrm d(E+PV)=Nc_p\,\mathrm dT$。因此
+
+$$
+\mathrm dS=Nc_p\frac{\mathrm dT}{T}-N\frac{\mathrm dP}{P}.
+$$
+
+题给两段绝热过程分别沿 $S=S_2$ 和 $S=S_1$ 进行。令 $\mathrm dS=0$，积分得到 $TP^{-1/c_p}=\text{常数}$。由于 $c_p-c_v=1$，可定义指数
+
+$$
+\alpha=\frac{1}{c_p}=\frac{\gamma-1}{\gamma}.
+$$
+
+用 $T_{(2)}$、$T_{(4)}$ 分别表示状态 2 和状态 4 的温度，以区别于题设中状态 3 的温度 $T_2$。状态 2 与状态 3 等熵，状态 4 与状态 1 等熵，因此
+
+$$
+T_{(2)}=T_2\left(\frac{P_1}{P_2}\right)^\alpha,
+\qquad
+T_{(4)}=T_1\left(\frac{P_2}{P_1}\right)^\alpha.
+$$
+
+### 求两段等压热量及循环净功
+
+等压过程中，气体吸收的热量等于焓的增加量 $Nc_p\Delta T$。两段等压过程分别给出
+
+$$
+Q_{1\to2}=Nc_p\bigl(T_{(2)}-T_1\bigr),
+\qquad
+Q_{3\to4}=Nc_p\bigl(T_{(4)}-T_2\bigr).
+$$
+
+两段绝热过程的热量均为零，故整个循环的净吸热量为
+
+$$
+\boxed{
+Q=Nc_p\left\{
+T_1\left[\left(\frac{P_2}{P_1}\right)^\alpha-1\right]
++T_2\left[\left(\frac{P_1}{P_2}\right)^\alpha-1\right]
+\right\}
+}.
+$$
+
+整个循环的内能变化为零，所以外界对气体做的净功为 $\boxed{R=-Q}$。当 $P_2=P_1$ 时，两段等压过程在同一条等压线上往返，结果给出 $Q=R=0$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The temperature in the second state is $T_{2}(P_{2}/P_{1})^{(1-\gamma)/\gamma}$ , and in the fourth state $T_{1}(P_{1}/P_{2})^{(1-\gamma)/\gamma}$ ; these are obtained from $T_{1}$ and $T_{2}$ by means of (43.7). The quantity of heat gained by the gas in adiabatic processes is zero, and in the isobaric processes it is (see Problem 4)
+
+$$
+\begin{array}{l l} N c _ {p} [ T _ {2} (P _ {2} / P _ {1}) ^ {(1 - \gamma) / \gamma} - T _ {1} ] & \text { and } \\ N c _ {p} [ T _ {1} (P _ {1} / P _ {2}) ^ {(1 - \gamma) / \gamma} - T _ {2} ]. \end{array}
+$$
+
+Hence
+
+$$
+Q = N c _ {p} T _ {1} [ (P _ {1} / P _ {2}) ^ {(1 - \gamma) / \gamma} - 1 ] + N c _ {p} T _ {2} [ (P _ {2} / P _ {1}) ^ {(1 - \gamma) / \gamma} - 1 ].
+$$
+
+---

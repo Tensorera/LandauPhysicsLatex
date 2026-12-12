@@ -1,0 +1,89 @@
+\setcounter{section}{10}\section{The drag force in potential flow past a body}\label{sec:11}
+
+% Source PDF p. 38
+Let us consider the problem of potential flow of an incompressible ideal fluid past some solid body. This problem is, of course, completely equivalent to that of the motion of a fluid when the same body moves through it. To obtain the latter case from the former, we need only change to a system of coordinates in which the fluid is at rest at infinity. We shall, in fact, say in what follows that the body is moving through the fluid.
+
+Let us determine the nature of the fluid velocity distribution at great distances from the moving body. The potential flow of an incompressible fluid satisfies Laplace's equation, \(\triangle\phi = 0\). We have to consider solutions of this equation which vanish at infinity, since the fluid is at rest there. We take the origin somewhere inside the moving body; the coordinate system moves with the body, but we shall consider the fluid velocity distribution at a particular instant. As we know, Laplace's equation has a solution 1/r, where r is the distance from the origin. The gradient and higher space derivatives of 1/r are also solutions. All these solutions, and any linear combination of them, vanish at infinity. Hence the general form of the required solution of Laplace's equation at great distances from the body is
+% Source PDF p. 39
+\begin{equation*}\archiveformula{\phi = - \frac{a}{r} + \mathbf{A} \cdot \operatorname{grad} \frac{1}{r} + \dots ,}\end{equation*}
+where \(a\) and \(\mathbf{A}\) are independent of the coordinates; the omitted terms contain higher-order derivatives of \(1 / r\). It is easy to see that the constant \(a\) must be zero. For the potential \(\phi = -a / r\) gives a velocity
+\begin{equation*}\archiveformula{\mathbf{v} = - \operatorname{grad} (a / r) = a \mathbf{r} / r^{3}.}\end{equation*}
+
+Let us calculate the corresponding mass flux through some closed surface, say a sphere with radius R. On this surface the velocity is constant and equal to \(a/R^{2}\); the total flux through it is therefore \(\rho(a/R^{2})4\pi R^{2}=4\pi\rho a\). But the flux of an incompressible fluid through any closed surface must, of course, be zero. Hence we conclude that a=0.
+
+Thus \(\phi\) contains terms of order \(1/r^{2}\) and higher. Since we are seeking the velocity at large distances, the terms of higher order may be neglected, and we have
+\begin{equation*}\archiveformula{\phi = \mathbf{A} \cdot \operatorname{grad} (1 / r) = - \mathbf{A} \cdot \mathbf{n} / r^{2},}\tag{11.1}\label{eq:11.1}\end{equation*}
+and the velocity \(\mathbf{v} = \mathbf{grad}\phi\) is
+\begin{equation*}\archiveformula{\mathbf{v} = (\mathbf{A} \cdot \mathbf{g r a d}) \operatorname{grad} \frac{1}{r} = \frac{3 (\mathbf{A} \cdot \mathbf{n}) \mathbf{n} - \mathbf{A}}{r^{3}},}\tag{11.2}\label{eq:11.2}\end{equation*}
+where n is a unit vector in the direction of r. We see that at large distances the velocity diminishes as \(1/r^{3}\). The vector A depends on the actual shape and velocity of the body, and can be determined only by solving completely the equation \(\triangle\phi = 0\) at all distances, taking into account the appropriate boundary conditions at the surface of the moving body.
+
+The vector A which appears in \eqref{eq:11.2} is related in a definite manner to the total momentum and energy of the fluid in its motion past the body. The total kinetic energy of the fluid (the internal energy of an incompressible fluid is constant) is \(E = \frac{1}{2} \int \rho v^{2} \, dV\), where the integration is taken over all space outside the body. We take a region of space V bounded by a sphere with large radius R, whose centre is at the origin, and first integrate only over V, later letting R tend to infinity. We have identically
+\begin{equation*}\archiveformula{\int v^{2} \mathrm{d} V = \int u^{2} \mathrm{d} V + \int(\mathbf{v} + \mathbf{u}) \cdot (\mathbf{v} - \mathbf{u}) \mathrm{d} V,}\end{equation*}
+where \(\mathbf{u}\) is the velocity of the body. Since \(\mathbf{u}\) is independent of the coordinates, the first integral on the right is simply \(u^2 (V - V_0)\), where \(V_{0}\) is the volume of the body. In the second integral, we write the sum \(\mathbf{v} + \mathbf{u}\) as \(\mathrm{grad}(\phi +\mathbf{u}\cdot \mathbf{r})\); using the facts that \(\mathrm{div}\mathbf{v} = 0\) (equation of continuity) and \(\mathrm{div}\mathbf{u}\equiv 0\), we have
+\begin{equation*}\archiveformula{\int v^{2} \mathrm{d} V = u^{2} (V - V_{0}) + \int \operatorname{div} [ (\phi + \mathbf{u} \cdot \mathbf{r}) (\mathbf{v} - \mathbf{u}) ] \mathrm{d} V.}\end{equation*}
+
+% Source PDF p. 40
+The second integral is now transformed into an integral over the surface \(S\) of the sphere and the surface \(S_0\) of the body:
+\begin{equation*}\archiveformula{\int v^{2} \mathrm{d} V = u^{2} (V - V_{0}) + \oint_{S + S_{0}} (\phi + \mathbf{u} \cdot \mathbf{r}) (\mathbf{v} - \mathbf{u}) \cdot \mathrm{d} \mathbf{f}.}\end{equation*}
+
+On the surface of the body, the normal components of v and u are equal by virtue of the boundary conditions; since the vector df is along the normal to the surface, it is clear that the integral over \(S_{0}\) vanishes identically. On the remote surface S we substitute the expressions \eqref{eq:11.1}, \eqref{eq:11.2} for \(\phi\) and v, and neglect terms which vanish as \(R \to \infty\). Writing the surface element on the sphere S in the form df = nR²do, where do is an element of solid angle, we obtain
+\begin{equation*}\archiveformula{\int v^{2} \mathrm{d} V = u^{2} (\frac{4}{3} \pi R^{3} - V_{0}) + \int[ 3 (\mathbf{A} \cdot \mathbf{n}) (\mathbf{u} \cdot \mathbf{n}) - (\mathbf{u} \cdot \mathbf{n})^{2} R^{3} ] \mathrm{d} o.}\end{equation*}
+
+Finally, effecting the integration\footnote{The integration over o is equivalent to averaging the integrand over all directions of the vector n and multiplying by \(4\pi\). To average expressions of the type \((\mathbf{A} \cdot \mathbf{n})(\mathbf{B} \cdot \mathbf{n}) \equiv A_{i}n_{i}B_{k}n_{k}\), where A, B are constant vectors, we notice that} and multiplying by \(\frac{1}{2}\rho\), we obtain the following expression for the total energy of the fluid:
+\begin{equation*}\archiveformula{E = \frac{1}{2} \rho (4 \pi \mathbf{A} \cdot \mathbf{u} - V_{0} u^{2}).}\tag{11.3}\label{eq:11.3}\end{equation*}
+
+As has been mentioned already, the exact calculation of the vector A requires a complete solution of the equation \(\triangle\phi=0\), taking into account the particular boundary conditions at the surface of the body. However, the general nature of the dependence of A on the velocity u of the body can be found directly from the facts that the equation is linear in \(\phi\), and the boundary conditions are linear in both \(\phi\) and u. It follows from this that A must be a linear function of the components of u. The energy E given by formula \eqref{eq:11.3} is therefore a quadratic function of the components of u, and can be written in the form
+\begin{equation*}\archiveformula{E = \frac{1}{2} m_{i k} u_{i} u_{k},}\tag{11.4}\label{eq:11.4}\end{equation*}
+where \(m_{ik}\) is some constant symmetrical tensor, whose components can be calculated from those of A; it is called the induced-mass tensor.
+
+Knowing the energy \(E\), we can obtain an expression for the total momentum \(\mathbf{P}\) of the fluid. To do so, we notice that infinitesimal changes in \(E\) and \(\mathbf{P}\) are related by \(\ddagger dE = \mathbf{u} \cdot d\mathbf{P}\);
+
+\archivenote{\(\overline{(\mathbf{A} \cdot \mathbf{n})(\mathbf{B} \cdot \mathbf{n})} = A_i B_k \overline{n_i n_k} = \frac{1}{3} \delta_{ik} A_i B_k = \frac{1}{3} \mathbf{A} \cdot \mathbf{B}\).}
+
+\archivenote{\(\ddagger\) For, let the body be accelerated by some external force F. The momentum of the fluid will thereby be increased; let it increase by dP during a time dr. This increase is related to the force by dP = F dt, and on scalar multiplication by the velocity u we have u·dP = F·udt, i.e. the work done by the force F acting through the distance u dt, which in turn must be equal to the increase dE in the energy of the fluid.}
+
+\archivenote{It should be noticed that it would not be possible to calculate the momentum directly as the integral \(\int \rho v\mathrm{d}V\) over the whole volume of the fluid. The reason is that this integral, with the velocity \(v\) distributed in accordance with \eqref{eq:11.2}, diverges, in the sense that the result of the integration, though finite, depends on how the integral is taken: on effecting the integration over a large region, whose dimensions subsequently tend to infinity, we obtain a value depending on the shape of the region (sphere, cylinder, etc.). The method of calculating the momentum which we use here, starting from the relation \(\mathbf{u}\cdot \mathbf{D}\mathbf{P} = dE\), leads to a completely definite final result, given by formula \eqref{eq:11.6}, which certainly satisfies the physical relation between the rate of change of the momentum and the forces acting on the body.}
+
+% Source PDF p. 41
+it follows from this that, if \(E\) is expressed in the form \eqref{eq:11.4}, the components of \(\mathbf{P}\) must be
+\begin{equation*}\archiveformula{P_{i} = m_{i k} u_{k}.}\tag{11.5}\label{eq:11.5}\end{equation*}
+
+Finally, a comparison of formulae \eqref{eq:11.3}, \eqref{eq:11.4} and \eqref{eq:11.5} shows that \(\mathbf{P}\) is given in terms of \(\mathbf{A}\) by
+\begin{equation*}\archiveformula{\mathbf{P} = 4 \pi \rho \mathbf{A} - \rho V_{0} \mathbf{u}.}\tag{11.6}\label{eq:11.6}\end{equation*}
+
+It must be noticed that the total momentum of the fluid is a perfectly definite finite quantity.
+
+The momentum transmitted to the fluid by the body in unit time is dP/dt. With the opposite sign it evidently gives the reaction F of the fluid, i.e. the force acting on the body:
+\begin{equation*}\archiveformula{\mathbf{F} = - \mathrm{d} \mathbf{P} / \mathrm{d} t.}\tag{11.7}\label{eq:11.7}\end{equation*}
+
+The component of F parallel to the velocity of the body is called the drag force, and the perpendicular component is called the lift force.
+
+If it were possible to have potential flow past a body moving uniformly in an ideal fluid, we should have P = constant, since u = constant, and so F = 0. That is, there would be no drag and no lift; the pressure forces exerted on the body by the fluid would balance out (a result known as d'Alembert's paradox). The origin of this paradox is most clearly seen by considering the drag. The presence of a drag force in uniform motion of a body would mean that, to maintain the motion, work must be continually done by some external force, this work being either dissipated in the fluid or converted into kinetic energy of the fluid, and the result being a continual flow of energy to infinity in the fluid. There is, however, by definition no dissipation of energy in an ideal fluid, and the velocity of the fluid set in motion by the body diminishes so rapidly with increasing distance from the body that there can be no flow of energy to infinity.
+
+However, it must be emphasized that all these arguments relate only to the motion of a body in an infinite volume of fluid. If, for example, the fluid has a free surface, a body moving uniformly parallel to this surface will experience a drag. The appearance of this force (called wave drag) is due to the occurrence of a system of waves propagated on the free surface, which continually remove energy to infinity.
+
+Suppose that a body is executing an oscillatory motion under the action of an external force f. When the conditions discussed in \hyperref[sec:10]{\S~10} are fulfilled, the fluid surrounding the body moves in a potential flow, and we can use the relations previously obtained to derive the equations of motion of the body. The force f must be equal to the time derivative of the total momentum of the system, and the total momentum is the sum of the momentum Mu of the body (M being the mass of the body) and the momentum P of the fluid:
+\begin{equation*}\archiveformula{M \mathrm{d} \mathbf{u} / \mathrm{d} t + \mathrm{d} \mathbf{P} / \mathrm{d} t = \mathbf{f}.}\end{equation*}
+
+Using \eqref{eq:11.5}, we then obtain
+\begin{equation*}\archiveformula{M \mathrm{d} u_{i} / \mathrm{d} t + m_{i k} \mathrm{d} u_{k} / \mathrm{d} t = f_{i},}\end{equation*}
+which can also be written
+\begin{equation*}\archiveformula{\frac{\mathrm{d} u_{k}}{\mathrm{d} t} (M \delta_{i k} + m_{i k}) = f_{i}.}\tag{11.8}\label{eq:11.8}\end{equation*}
+
+This is the equation of motion of a body immersed in an ideal fluid.
+
+% Source PDF p. 42
+Let us now consider what is in some ways the converse problem. Suppose that the fluid executes some oscillatory motion on account of some cause external to the body. This motion will set the body in motion also.† We shall derive the equation of motion of the body.
+
+We assume that the velocity of the fluid varies only slightly over distances of the order of the dimension of the body. Let v be what the fluid velocity at the position of the body would be if the body were absent; that is, v is the velocity of the unperturbed flow. According to the above assumption, v may be supposed constant throughout the volume occupied by the body. We denote the velocity of the body by u as before.
+
+The force which acts on the body and sets it in motion can be determined as follows. If the body were wholly carried along with the fluid (i.e. if \(\mathbf{v} = \mathbf{u}\) ), the force acting on it would be the same as the force which would act on the liquid in the same volume if the body were absent. The momentum of this volume of fluid is \(\rho V_0\mathbf{v}\), and therefore the force on it is \(\rho V_0\mathrm{d}\mathbf{v} / \mathrm{d}t\). In reality, however, the body is not wholly carried along with the fluid; there is a motion of the body relative to the fluid, in consequence of which the fluid itself acquires some additional motion. The resulting additional momentum of the fluid is \(m_{ik}(u_k - v_k)\), since in \eqref{eq:11.5} we must now replace \(\mathbf{u}\) by the velocity \(\mathbf{u} - \mathbf{v}\) of the body relative to the fluid. The change in this momentum with time results in the appearance of an additional reaction force on the body of \(-m_{ik}\mathrm{d}(u_k - v_k) / \mathrm{d}t\). Thus the total force on the body is
+\begin{equation*}\archiveformula{\rho V_{0} \frac{\mathrm{d} v_{i}}{\mathrm{d} t} - m_{i k} \frac{\mathrm{d}}{\mathrm{d} t} (u_{k} - v_{k}).}\end{equation*}
+
+This force is to be equated to the time derivative of the body momentum. Thus we obtain the following equation of motion:
+\begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} (M u_{i}) = \rho V_{0} \frac{\mathrm{d} v_{i}}{\mathrm{d} t} - m_{i k} \frac{\mathrm{d}}{\mathrm{d} t} (u_{k} - v_{k}).}\end{equation*}
+
+Integrating both sides with respect to time, we have
+\begin{equation*}\archiveformula{(M \delta_{i k} + m_{i k}) u_{k} = (m_{i k} + \rho V_{0} \delta_{i k}) v_{k}.}\tag{11.9}\label{eq:11.9}\end{equation*}
+
+We put the constant of integration equal to zero, since the velocity u of the body in its motion caused by the fluid must vanish when v vanishes. The relation obtained determines the velocity of the body from that of the fluid. If the density of the body is equal to that of the fluid \(M = \rho V_{0}\), we have u = v, as we should expect.

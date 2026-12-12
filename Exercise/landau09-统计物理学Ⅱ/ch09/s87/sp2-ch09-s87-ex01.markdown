@@ -1,0 +1,119 @@
+## 题面
+
+> [中文第 9 卷 · §87 · 第 1 题 · 原书 PDF 第 357 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch09-ex-s87-problems.tex) / [英文第 9 卷 · §87 · 第 1 题 · 原书 PDF 第 378 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch09-ex-s87-problems.tex)
+
+设 $T_\lambda$ 为玻色液体的超流转变温度，$u$ 为声速。求在 $T\ll T_\lambda$ 时，距离 $r\gtrsim\hbar u/T$ 处的密度关联函数 $\nu(r)$。温度用能量单位表示。
+
+## 解答
+
+### 解题思路
+
+长距离关联由长波声子控制。先用细致平衡和频率矩求和规则确定正、负频率声子峰的权重，再对频率积分得到静态形状因子。它在复波数平面上距离实轴最近的极点决定指数衰减长度。
+
+### 求声子区的静态形状因子
+
+令 $m$ 为液体原子的质量，$a$ 为典型原子间距，$k=|\boldsymbol k|$。低温下取 $T/(\hbar u)\ll1/a$。所求距离对应长波区，声子的频率近似为 $uk$。记 $\bar n$ 为平均数密度，沿用动力学形状因子的归一化，有 $\nu(r)=\langle\delta\hat n(0,\boldsymbol r)\delta\hat n(0,\boldsymbol 0)\rangle/\bar n$。
+
+在线性声子近似下，频谱有两个峰。令 $B_+(k)$、$B_-(k)$ 分别为 $\delta(\omega-uk)$、$\delta(\omega+uk)$ 的系数。正频率峰对应液体获得能量并产生声子，负频率峰对应液体失去能量并湮灭已有的声子。各向同性下，细致平衡和密度的频率矩求和规则给出
+
+$$
+B_-=e^{-\hbar uk/T}B_+,
+\qquad
+\int_{-\infty}^{\infty}\frac{d\omega}{2\pi}\,
+\omega\,\sigma(\omega,k)
+=\frac{uk}{2\pi}(B_+-B_-)
+=\frac{\hbar k^2}{2m}.
+$$
+
+解得
+
+$$
+\sigma(\omega,k)=
+\frac{\pi\hbar k}{mu}
+\frac{\delta(\omega-uk)+e^{-\hbar uk/T}\delta(\omega+uk)}
+{1-e^{-\hbar uk/T}}.
+$$
+
+等时关联所需的静态形状因子为
+
+$$
+\sigma(k)=\int_{-\infty}^{\infty}\frac{d\omega}{2\pi}\sigma(\omega,k)
+=\frac{\hbar k}{2mu}\coth\frac{\hbar uk}{2T}.
+$$
+
+当 $k\to0$ 时，$\sigma(k)\to T/(mu^2)$，给出长波热密度涨落的有限极限。
+
+### 求长距离的空间关联
+
+利用各向同性先做角积分，再把径向积分延拓到整个实轴。设 $b=\hbar u/(2T)$，则
+
+$$
+\begin{aligned}
+\nu(r)
+&=\int\frac{d^3k}{(2\pi)^3}\,e^{i\boldsymbol k\cdot\boldsymbol r}\sigma(k)\\
+&=\frac{\hbar}{4\pi^2mur}
+\int_0^\infty dk\, k^2\sin(kr)\coth(bk)\\
+&=\frac{\hbar}{8\pi^2 i mur}
+\int_{-\infty}^{\infty}dk\,e^{ikr}k^2\coth(bk).
+\end{aligned}
+$$
+
+声子近似只用于长波。将上式按傅里叶分布理解，或先用 $\coth$ 的部分分式展开，可以分离只支撑在 $r=0$ 的接触项。对 $r>0$，上半平面中给出长距离声子贡献的极点为
+
+$$
+k=i\kappa_j,\qquad
+\kappa_j=\frac{\pi j}{b}=\frac{2\pi j T}{\hbar u},
+\qquad j=1,2,\ldots .
+$$
+
+原点处的 $\coth$ 极点被 $k^2$ 消去。$\coth(bk)$ 在每个 $i\kappa_j$ 处的留数为 $1/b$，因此径向积分的被积函数在该处的留数为 $-\kappa_j^2e^{-\kappa_jr}/b$。代回上式得到线性声子近似下的长距离结果
+
+$$
+\nu_{\mathrm{ph}}(r)
+=-\frac{2\pi T^3}{mu^4\hbar^2r}
+\sum_{j=1}^{\infty}j^2e^{-2\pi jTr/(\hbar u)}.
+$$
+
+令 $z=e^{-2\pi Tr/(\hbar u)}$，和式等于 $z(1+z)/(1-z)^3$。当 $r\gtrsim\hbar u/T$ 时已经由首项主导，在 $r\gg\hbar u/T$ 时给出渐近式
+
+$$
+\boxed{
+\nu_{\mathrm{ph}}(r)\simeq
+-\frac{2\pi T^3}{mu^4\hbar^2r}
+\exp\left(-\frac{2\pi Tr}{\hbar u}\right).
+}
+$$
+
+负号表示这一距离范围内声子贡献表现为密度反关联。指数衰减长度为 $\hbar u/(2\pi T)$，在足够低温下远大于原子间距。上述推导忽略了范德瓦尔斯力所产生的代数尾部，该尾部在足够大的距离上会超过指数项。沿 $r\sim\hbar u/T$ 比较两项时，声子项随 $T^4$ 缩放，范德瓦尔斯项随 $T^7$ 缩放，因此在足够低温下存在由声子项主导的距离范围。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The required correlation function is determined by the form factor for $k \sim 1/r \lesssim T/\hbar u \ll 1/a$ , for which the liquid has a phonon energy spectrum. When $T \neq 0$ , $\sigma(\omega, k)$ contains a term in $\delta(\omega + ku)$ corresponding to phonon absorption, as well as one in $\delta(\omega - ku)$ corresponding to phonon emission. The coefficients in these terms can be found from (86.14) and (87.3):
+
+$$
+\sigma (\omega , k) = \frac {\pi \hbar k}{m u} [ 1 - e ^ {- \hbar k u / T} ] ^ {- 1} \left\{\delta (\omega - k u) + e ^ {- \hbar k u / T} \delta (\omega + k u) \right\}.\tag{1}
+$$
+
+Integration of this expression gives
+
+$$
+\sigma (k) = \frac {\hbar k}{2 m u} \coth \frac {\hbar k u}{2 T}\tag{2}
+$$
+
+and hence
+
+$$
+\begin{array}{l} \nu (r) = \int e ^ {i k. r} \sigma (k) \frac {d ^ {3} k}{(2 \pi) ^ {3}} \\ = \frac {\hbar}{8 \pi^ {2} i m u r} \int_ {- \infty} ^ {\infty} e ^ {i k r} k ^ {2} \coth \frac {\hbar k u}{2 T} d k. \end{array}
+$$
+
+By completing the contour of integration with respect to $k$ by an infinite semicircle in the upper half-plane of complex $k$ , we reduce the integral to a sum of residues at the poles (which lie on the imaginary axis). For $r \gg \hbar u / T$ , the main contribution to the integral comes from the residue at the pole $\hbar ku / 2T = i\pi$ :
+
+$$
+\nu (r) = - \frac {2 \pi T ^ {3}}{m u ^ {4} \hbar^ {2} r} \exp \left(- \frac {2 \pi T r}{\hbar u}\right).\tag{3}
+$$
+
+With the condition $aT / \hbar u \ll 1$ , the characteristic decay length for the function $v(r)$ is much greater than the interatomic distances over which effects decay that are due to the direct interaction between atoms. In formula (3), $\hbar$ is essentially involved, and the correlation described by this formula is therefore a quantum effect. In the derivation, the contribution from the van der Waals forces has been neglected. It follows from the results of §83 that this contribution has a power-law form and predominates at sufficiently large distances. The distances at which (3) is replaced by (83.16) depend on the specific relation between the coefficients, but a range of applicability of formula (3) always exists at sufficiently low temperatures, since at the limit of this range with $r \sim \hbar u / T$ , according to (3) $v \propto T^4$ , and according to (83.16) $v \propto T^7$ .
+
+---

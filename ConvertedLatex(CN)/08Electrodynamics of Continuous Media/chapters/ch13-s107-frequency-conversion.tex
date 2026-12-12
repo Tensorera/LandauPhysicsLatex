@@ -1,0 +1,49 @@
+\setcounter{section}{106}\section{非线性介质中的频率变换}\label{sec:107}
+
+% Source PDF p. 476
+前面各章中叙述的电磁波在介电体中传播的理论, 都建立在电感应强度 D 与电场强度 E 之间存在线性关系的假定上. 如果 (如实际上所出现的那样) 电场强度 E 比原子内的特征场强值小得多, 这一近似在足够高的精度上是正确的. 但是即使在这样的条件下, \(D(E)\) 依赖关系中所存在的非线性修正也会导致性质上全新的效应, 因此是非常重要的.
+
+非线性介质最重要的特点是其中会产生具有新频率的振荡. 例如, 如果向这种介质入射频率为 \(\omega_{1}\) 的单色波, 则随着波在介质中的传播会产生频率为 \(m\omega_{1}\) ( \(m\) 为整数) 的波; 如果一开始是频率为 \(\omega_{1}\) 和 \(\omega_{2}\) 的单色信号的集合, 则随时间的流逝也会产生组合频率为 \(m\omega_{1} + n\omega_{2}\) 以及其他频率的信号.
+
+如果介质无耗散, 则频率变换过程除了满足显然的在所有频率上总振动能守恒条件之外, 还遵从若干非常普遍的关系. 此时假定非线性是弱非线性, 至于这个弱究竟是何含义将会在后面进一步准确化.
+
+我们所要寻求的关系的起源与涵义从量子论的观点来看更为清楚, 因此我们将从量子论的观点出发. 为了简化讨论, 我们将假设系统的所有频率都可以表示为两个不可公度的基本频率 \(\omega_{1}\) 和 \(\omega_{2}\) 的线性组合:
+\begin{equation*}\archiveformula{\omega_{m n} = m \omega_{1} + n \omega_{2},}\tag{107.1}\label{eq:107.1}\end{equation*}
+其中 m, n 为正的或负的整数.
+
+% Source PDF p. 477
+介质中的总辐射能可以表示为所有量子的能量之和:
+\begin{equation*}\archiveformula{\mathcal{U} = \sum_{m, n} N_{m n} \hbar \omega_{m n},}\end{equation*}
+其中 \(N_{mn}\) 是频率为 \(\omega_{mn}\) 的量子的数目. 求和对所有 \(\omega_{mn} > 0\) 的数 \(m, n\) 进行 (因为只有正频率才有物理意义).
+
+频率变换过程导致在能量守恒条件下数 \(N_{mn}\) 随时间的改变. 所以
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \mathcal{U}}{\mathrm{d} t} = \hbar \omega_{1} \sum_{m, n} m \frac{\mathrm{d} N_{m n}}{\mathrm{d} t} + \hbar \omega_{2} \sum_{m, n} n \frac{\mathrm{d} N_{m n}}{\mathrm{d} t} = 0.}\end{equation*}
+
+但由于事先假定了 \(\omega_{1}\) 和 \(\omega_{2}\) 的不可公度性和量子数目及其变化的整数性, 这个等式要求两个单独求和中的每一个等于零\footnote{此处将整数量的改变率写作导数形式当然只是象征性的.}:
+\begin{equation*}\archiveformula{\sum_{m, n} m \frac{\mathrm{d} N_{m n}}{\mathrm{d} t} = 0, \quad \sum_{m, n} n \frac{\mathrm{d} N_{m n}}{\mathrm{d} t} = 0.}\tag{107.2}\label{eq:107.2}\end{equation*}
+
+引入相应的强度量 -- 相应频率上辐射的总能量 \(\overline{U}_{mn}\) 取代量子的数目 \(N_{mn}\):
+\begin{equation*}\archiveformula{\overline{{\mathcal{U}}}_{m n} = \hbar \omega_{m n} N_{m n}.}\tag{107.3}\label{eq:107.3}\end{equation*}
+
+此时关系式 \eqref{eq:107.2} 的形式为
+\begin{equation*}\archiveformula{\sum_{m, n} \frac{m}{\omega_{m n}} \frac{\mathrm{d} \overline{{{\mathcal{U}}}}_{m n}}{\mathrm{d} t} = 0, \quad \sum_{m, n} \frac{n}{\omega_{m n}} \frac{\mathrm{d} \overline{{{\mathcal{U}}}}_{m n}}{\mathrm{d} t} = 0.}\tag{107.4}\label{eq:107.4}\end{equation*}
+这里应当注意从振动的经典图像观点来看特别清楚的一种情况。说到 \(\overline{\mathcal{U}}_{mn}\) 随时间的改变时，我们只是指这个变化的系统进程；换句话说，只研究按照比周期 \(1 / \omega_{1}, 1 / \omega_{2}\) 大的时间间隔平均的能量（为此在\eqref{eq:107.4}式中在 \(\overline{\mathcal{U}}_{mn}\) 上加了一个横杠）。也正是在这里要求非线性效应是弱的：这些效应引起的受激振动的系统增长特征时间 \(\tau\) 必须远大于上述周期。只有在这样的条件下，即
+\begin{equation*}\archiveformula{\frac{1}{\omega_{1}}, \frac{1}{\omega_{2}} \ll \Delta t \ll \tau}\end{equation*}
+
+时, 研究对时间间隔 \(\Delta t\) 平均的量的时间进程才有意义.
+
+等式 \eqref{eq:107.4} 表示的正是我们寻求的关系式; 它们以曼利-罗定理而著称 (J. M. 曼利, H. E. 罗, 1956)\footnote{这个定理的量子解释是外斯给出的 (M. T. 外斯, 1957).}. 为摆脱求和时 \(\omega_{mn} > 0\) 的限制, 仍需赋予它更为确定的形式. 这很容易做到, 注意到对于 \(\omega_{mn} > 0\) 的每一个数对 \(m, n\), 相应地有数对 \(-m, -n\), 对于这个数对, 频率为负但具有同样的绝对值 \(|\omega_{mn}|\). 定义
+% Source PDF p. 478
+\begin{equation*}\archiveformula{\overline{{\mathcal{U}}}_{- m, - n} = \overline{{\mathcal{U}}}_{m n}}\tag{107.5}\label{eq:107.5}\end{equation*}
+
+并将求和扩展至从 \(-\infty\) 到 \(\infty\) 的所有整数, 我们理所当然地使求和加倍, 但它们仍然等于零. 在这之后还可再作一个简化. 在 \eqref{eq:107.4} 的第一个等式中将对 \(m\) 的求和分割为从 0 到 \(\infty\) 和从 \(-\infty\) 到 0 的两个求和, 而在第二个求和中将 \(m, n\) 换为 \(-m, -n\). 在 \eqref{eq:107.4} 的第二个等式中对 \(n\) 的求和做类似的变换. 结果是我们最终得到:
+\begin{equation*}\archiveformula{\sum_{m = 0}^{\infty} \sum_{n = - \infty}^{\infty} \frac{m}{m \omega_{1} + n \omega_{2}} \frac{\mathrm{d} \overline{{\mathcal{U}}}_{m n}}{\mathrm{d} t} = 0, \quad \sum_{n = 0}^{\infty} \sum_{m = - \infty}^{\infty} \frac{n}{m \omega_{1} + n \omega_{2}} \frac{\mathrm{d} \overline{{\mathcal{U}}}_{m n}}{\mathrm{d} t} = 0.}\tag{107.6}\label{eq:107.6}\end{equation*}
+
+定理向大数目非公度初始频率情况的推广是显然的.
+
+振动系统的具体性质可以禁止这种或那种频率变换过程. \eqref{eq:107.6} 式中的求和实际上只对所允许的过程进行.
+
+例如, 在只允许产生组合频率 \(\omega_{1} + \omega_{2}\) 的系统的最简单情况, 数 \(m\) 和 \(n\) 取值 0, 1, 我们得到:
+\begin{equation*}\archiveformula{- \frac{1}{\omega_{1}} \frac{\mathrm{d} \overline{{\mathcal{U}}}_{10}}{\mathrm{d} t} = - \frac{1}{\omega_{2}} \frac{\mathrm{d} \overline{{\mathcal{U}}}_{01}}{\mathrm{d} t} = \frac{1}{\omega_{1} + \omega_{2}} \frac{\mathrm{d} \overline{{\mathcal{U}}}_{11}}{\mathrm{d} t}.}\tag{107.7}\label{eq:107.7}\end{equation*}
+
+这些等式的意思很显然: 量子 \(\hbar \omega_{1}\) 和 \(\hbar \omega_{2}\) 数目的亏损等于所产生量子 \(\hbar (\omega_1 + \omega_2)\) 数目的盈余.

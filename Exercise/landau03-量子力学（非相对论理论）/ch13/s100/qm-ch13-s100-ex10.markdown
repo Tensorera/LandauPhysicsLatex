@@ -1,0 +1,64 @@
+## 题面
+
+> [中文第 3 卷 · §100 · 第 10 题 · 原书 PDF 第 379 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch13-ex-s100-problems.tex) / [英文第 3 卷 · §100 · 第 10 题 · 原书 PDF 第 418 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch13-ex-s100-problems.tex)
+
+求由 $N$ 个原子组成、关于其中点对称的线型分子的简正振动分类。分别考虑 $N$ 为偶数和奇数的情形。
+
+## 解答
+
+### 解题思路
+
+把每个原子的位移分成沿分子轴和垂直于分子轴的分量，再按中点反演的奇偶性计数。反演既交换成对的原子，又反转位移矢量，因此成对原子的反向位移属于偶表示。最后在相应的奇偶空间中扣除整体平移和转动。
+
+### 成对原子的位移和整体运动
+
+取分子轴为 $z$ 轴，中点为原点。设 $\mathbf u(z)$ 是平衡位置为 $z$ 的原子的位移。反演对位移场的作用为
+
+$$
+(i\mathbf u)(z)=-\mathbf u(-z).
+$$
+
+因此偶位移 $g$ 满足 $\mathbf u(-z)=-\mathbf u(z)$，奇位移 $u$ 满足 $\mathbf u(-z)=\mathbf u(z)$。一对原子在每个方向上各提供一个偶坐标和一个奇坐标。若中点有一个原子，其位移在反演下变号，只提供奇坐标。
+
+纵向位移绕分子轴转动时不变，在任何包含分子轴的镜面下也不变，按本题的 $D_{\infty h}$ 记号属于 $A_{1g}$ 或 $A_{1u}$。一组横向位移的 $x,y$ 分量在绕轴转动时相互混合，构成一个二维表示 $E_{1g}$ 或 $E_{1u}$。
+
+整体平移使所有原子的位移相同，所以须从奇空间扣除一个纵向平移和一组横向平移。整体微小转动给出 $\mathbf u(z)=\boldsymbol\omega\times z\mathbf e_z$，成对原子的位移相反，所以须从偶空间扣除一组横向转动。绕分子轴转动使轴上所有原子的平衡位置保持原位，不产生独立位移坐标。
+
+### 偶数个原子
+
+若 $N=2p$，中点没有原子。$p$ 对原子在纵向提供 $p$ 个偶坐标和 $p$ 个奇坐标，在横向提供 $p$ 组偶坐标和 $p$ 组奇坐标。扣除整体运动后得到
+
+$$
+\Gamma_{\mathrm{振动}}
+=pA_{1g}\oplus(p-1)A_{1u}
+ \oplus(p-1)E_{1g}\oplus(p-1)E_{1u}.
+$$
+
+英文材料把奇纵向振动的个数 $(2p-1)-p$ 写成了 $1$。扣除纵向平移后的计数给出 $p-1$。对双原子分子取 $p=1$，只剩一个偶的伸缩振动。
+
+### 奇数个原子
+
+若 $N=2p+1$，除 $p$ 对原子外，中点原子还增加一个奇纵向坐标和一组奇横向坐标。因此扣除整体运动后得到
+
+$$
+\Gamma_{\mathrm{振动}}
+=pA_{1g}\oplus pA_{1u}\oplus(p-1)E_{1g}\oplus pE_{1u}.
+$$
+
+每份 $E$ 表示对应一组双重简并振动。计入这一维数，偶数和奇数两种情形分别有 $6p-5$ 和 $6p-2$ 个振动坐标，均等于线型分子的 $3N-5$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. To the classification of the vibrations of a linear molecule considered in the text, we must add the classification from the behaviour with respect to inversion in the centre. There are two distinct cases, according as N is even or odd.
+
+If $N$ is even ( $N = 2p$ ), there is no atom at the centre of the molecule. On giving to the $p$ atoms in one half of the molecule independent displacements along the line, and to the remaining $p$ atoms equal and opposite displacements, we find that $p$ of the vibrations leaving the atoms in line are symmetrical with respect to the centre, while the remaining $(2p-1)-p = 1$ vibrations of this type are antisymmetrical. Next, $p$ atoms have $2p$ degrees of freedom for motions in which the atoms do not remain in line. On giving equal and opposite displacements to symmetrically placed atoms, we should obtain $2p$ symmetrical vibrational points, however, the two corresponding to a rotation of the motion of the movement. Therefore, Thus there is no atom difference between the atoms out of line and are symmetrical about the centre, and the same number $((2p-2)-(p-1)-p-1]$ which are antisymmetrical. Using the notation for the irreducible representations of the group $D_{\text{eff}}$ (see
+
+the end of §98), we can say that there are $p$ vibrations of the type $A_{1g}$ and $p - 1$ of the types $A_{1u}, E_{1g}, E_{1u}$ .
+
+If $N$ is odd ( $N = 2p + 1$ ), similar arguments show that there are $p$ vibrations of each of the types $A_{1g}, A_{1u}, E_{1u}$ and $p - 1$ of the type $E_{1g}$ .
+
+[Source: Quantum Mechanics, §100, Problem 10, English PDF pp. 418–419.]
+
+---

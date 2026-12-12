@@ -1,0 +1,64 @@
+\setcounter{section}{53}\section{边界层内的传热}\label{sec:54}
+
+% Source PDF p. 247
+在雷诺数非常大时，流体中的温度分布表现出与速度分布本身相类似的特性。非常大的 \(Re\) 值等价于非常小的黏度。但是，因为数 \(Pr = \nu / \chi\) 通常不是非常小，所以应当认为温导率 \(\chi\) 就像 \(\nu\) 那样也很小。这相当于，在足够大的速度下可以把流体近似地看做理想流体——在理想流体中应当既没有内摩擦过程，也没有热传导过程。
+
+但是, 这样的观点仍然不适用于靠近壁面的一层流体, 因为在理想流体观点下, 在固体表面上既不成立无滑移边界条件, 也不成立流体与固体温度相同的条件. 所以, 在边界层中不但流体速度会迅速减小, 流体温度也会迅速变化到固体表面的温度. 边界层的特征就是其中的速度和温度都具有很大的梯度.
+
+% Source PDF p. 248
+至于流体所占主要区域中的温度分布, 则容易看出, 在绕加热物体的流动中 (在 \(Re\) 很大时), 流体的加热基本上仅仅发生在尾迹中, 而尾迹以外的流体温度保持不变. 其实, 当 \(Re\) 很大时, 基本流动中的热传导过程几乎不起任何作用. 所以, 只有在边界层内经过加热的流体, 才会通过其自身的运动, 使这部分流体所能达到区域中的温度发生变化. 但是, 我们知道 (见 \hyperref[sec:35]{\S~35}), 来自边界层的流线只有在分离线之后才离开边界层并进入基本流动区域, 它们在那里进入湍流尾迹区. 流线一旦进入尾迹区, 就不会再出来. 因此, 绕加热物体表面流过并且位于边界层内的流体全部会进入尾迹区, 然后一直留在尾迹中. 我们看到, 热传导发生在涡量不为零的区域中.
+
+在湍流区内部, 流体因为强烈混合而出现高强度的热交换, 而强烈混合是任何湍流的特征. 这种传热机理可以称为湍流传热, 并且可以仿照我们已经引入的湍流黏度 \(\nu_{\mathrm{turb}}\) 的概念 (\hyperref[sec:33]{\S~33}), 用相应的系数 \(\chi_{\mathrm{turb}}\) 来表征它. 湍流温导率的量级由公式
+\begin{equation*}\archiveformula{\chi_{\mathrm{turb}} \sim l \Delta u}\end{equation*}
+
+给出, 这与 \(\nu_{turb}\) 的公式 \eqref{eq:33.2} 相同.
+
+因此, 层流和湍流中的传热过程是根本不同的. 在黏度和热导率都任意小的极限情形下, 在层流中完全没有传热过程, 所以流体温度在空间中的每个点都保持不变. 相反, 即使在同样的极限情形下, 在湍流中也要发生传热, 这导致流动各个部分的温度迅速均匀化.
+
+首先研究层流边界层中的传热. 运动方程 \eqref{eq:39.13} 的形式保持不变, 现在应当对方程 \eqref{eq:53.2} 作类似的简化. 这个方程在分量记号下具有以下形式 (各量均与坐标 \(z\) 无关):
+\begin{equation*}\archiveformula{v_{x} \frac{\partial T}{\partial x} + v_{y} \frac{\partial T}{\partial y} = \chi \left(\frac{\partial^{2} T}{\partial x^{2}} + \frac{\partial^{2} T}{\partial y^{2}}\right).}\end{equation*}
+
+在方程的右边, 导数 \(\partial^2 T / \partial x^2\) 与 \(\partial^2 T / \partial y^2\) 相比可以忽略不计, 于是
+\begin{equation*}\archiveformula{v_{x} \frac{\partial T}{\partial x} + v_{y} \frac{\partial T}{\partial y} = \chi \frac{\partial^{2} T}{\partial y^{2}}.}\tag{54.1}\label{eq:54.1}\end{equation*}
+
+对比这个方程与 \eqref{eq:39.13} 中的第一个方程, 显然可以看出, 如果普朗特数的量级为 1, 则对于速度 \(v_x\) 减小同时温度 \(T\) 变化的这一层流体, 其厚度的量级 \(\delta\) 仍然由在 \hyperref[sec:39]{\S~39} 中得到的公式给出, 即它反比于 \(\sqrt{Re}\). 热流值
+\begin{equation*}\archiveformula{q = - \varkappa \frac{\partial T}{\partial x} \sim \varkappa \frac{T_{1} - T_{0}}{\delta}.}\end{equation*}
+所以, 我们得出结论: \(q\) 以及努塞尔数都与 \(\sqrt{Re}\) 成正比. 但是, \(Nu\) 对 \(Pr\) 的依赖关系仍未确定. 因此, 我们得到
+\begin{equation*}\archiveformula{N u = \sqrt{R e} f (P r).}\tag{54.2}\label{eq:54.2}\end{equation*}
+% Source PDF p. 249
+由此可知, 例如, 传热系数 \(\alpha\) 反比于物体尺寸 \(l\) 的平方根.
+
+我们现在研究湍流边界层中的传热. 就像 \hyperref[sec:42]{\S~42} 那样, 这时研究沿无穷大平板的平面湍流最为方便. 采用量纲方法可以确定这种平面湍流中的横向温度梯度 \(\mathrm{d}T / \mathrm{d}y\), 同样的方法曾经被用来确定速度梯度 \(\mathrm{d}u / \mathrm{d}y\). 用 \(q\) 表示由温度梯度引起的沿 \(y\) 轴的热流密度. 这个量与动量流 \(\sigma\) 一样是常量 (与 \(y\) 无关), 并且同样可以作为确定流动性质的给定参量. 此外, 我们现在还有密度 \(\rho\) 和质量热容 \(c_{p}\). 我们再引入量 \(v_{*}\) 作为代替 \(\sigma\) 的参量. \(q\) 和 \(c_{p}\) 分别具有量纲 \(\mathbf{g} \cdot \mathbf{s}^{-3}\) 和 \(\mathrm{cm}^2 \cdot \mathrm{s}^{-2} \cdot {}^\circ \mathrm{C}^{-1}\). 至于黏度和热导率, 它们在 \(Re\) 足够大时不可能以显式出现在 \(\mathrm{d}T / \mathrm{d}y\) 中.
+
+在 \hyperref[sec:53]{\S~53} 中已经提到, 方程相对于温度是齐次的, 所以可以让温度改变任何倍数而不破坏该方程. 但是当温度改变时, 热流也应当改变同样的倍数, 所以 \(q\) 和 \(T\) 应当成正比. 而从 \(q, v_{*}, \rho, c_{p}\) 和 \(y\) 只能构成一个具有量纲 \({}^{\circ}\mathrm{C} \cdot \mathrm{cm}^{-1}\) 同时正比于 \(q\) 的量, 这样的量是 \(q / \rho c_{p} v_{*} y\), 所以应有
+\begin{equation*}\archiveformula{\frac{\mathrm{d} T}{\mathrm{d} y} = \beta \frac{q}{\rho c_{p} \varkappa v_{*} y},}\end{equation*}
+其中 \(\beta\) 是应当通过实验来确定的常数\footnote{这里的 \(\pmb{\varkappa}\) 是速度剖面对数律 \eqref{eq:42.4} 中的卡门常数。根据这样的定义， \(\beta = \nu_{\mathrm{turb}} / \chi_{\mathrm{turb}}\) ，其中 \(\nu_{\mathrm{turb}}\) 和 \(\chi_{\mathrm{turb}}\) 是以下关系式中的系数：}. 于是有
+\begin{equation*}\archiveformula{T = \beta \frac{q}{\varkappa \rho c_{p} v_{*}} (\ln y + c).}\tag{54.3}\label{eq:54.3}\end{equation*}
+
+因此, 与速度一样, 温度也按照对数律分布. 这里的积分常数 \(c\) 应当根据黏性底层条件来确定, 就像推导 \eqref{eq:42.7} 时的做法一样. 给定点上的流体温度与壁面温度 (我们规定后者为零) 之差由两部分组成, 一部分是湍流层的温度变化, 一部分是黏性底层的温度变化. 从对数律 \eqref{eq:54.3} 仅可确定湍流层的温度变化. 所以, 如果在对数的自变量中引入了厚度系数 \(y_0\), 从而把 \eqref{eq:54.3} 写为
+\begin{equation*}\archiveformula{T = \beta \frac{q}{\varkappa \rho c_{p} v_{*}} \left(\ln \frac{y v_{*}}{\nu} + \mathrm{const}\right)}\end{equation*}
+的形式, 则 const (乘以括号前的系数) 应当是黏性底层中的温度变化. 该温度变化当然也依赖于 \(\nu\) 和 \(\chi\). 因为 const 是无量纲量, 所以其形式应当是数 \(Pr\) 的某个函数, 而 \(Pr\) 是能够从我们所掌握的量 \(\nu, \chi, \rho, v_{*}, c_{p}\) 构成的唯一的无量纲组合 (至于热流 \(q\), 它不可能出现在 const 中, 因为 \(T\) 应当正比于 \(q\), 而 \(q\) 已出现在括号之前的系数中了). 于是, 我们得到以下形式的温度分布规律:
+
+\archivenote{\(q = \rho c_{p}\chi_{\mathrm{turb}}\frac{\partial T}{\partial y},\quad \sigma = \rho \nu_{\mathrm{turb}}\frac{\partial u}{\partial y}.\)}
+% Source PDF p. 250
+\begin{equation*}\archiveformula{T = \beta \frac{q}{\varkappa \rho c_{p} v_{*}} \left[ \ln \frac{y v_{*}}{\nu} + f (P r) \right]}\tag{54.4}\label{eq:54.4}\end{equation*}
+
+(J. Ⅱ. 朗道, 1944). 在这个表达式中, 常数 \(\beta\) 的经验值为 \(\beta \approx 0.9\). 对于空气, 函数 \(f\) 满足: \(f(0.7) \approx 1.5\).
+
+利用公式 \eqref{eq:54.4} 可以计算沿管道、平板等的湍流传热, 这里不再详细讨论.
+
+温度的湍流涨落. 我们在上面所讨论的湍流中的温度, 当然是指它对时间的平均值. 在空间中的每一点, 真实温度都会随时间而发生类似于速度涨落的极不规则的变化.
+
+我们将认为, 平均温度在平均速度发生变化的距离 \(l\) (湍流的基本尺度) 上才有重要变化. 对于温度的小尺度涨落 (在 \(\lambda \ll l\) 的尺度上), 可以采用在 \hyperref[sec:33]{\S~33} 中研究湍流局部性质时已经使用过的一些一般概念和相似方法, 并且认为数 \(Pr \sim 1\) (否则必须引入由 \(\nu\) 和 \(\chi\) 确定的两个内尺度). 于是, 尺度的惯性区同时也是对流区——在对流区中, 温度均匀化是通过受热情况不同的“流体微元”的机械混合来实现的, 真正的热传导此时不起作用, 温度涨落的性质在这个区域内与大尺度运动无关. 我们来确定惯性区中的温度差 \(T_{\lambda}\) 对尺度 \(\lambda\) 的依赖关系 (A.M. 奥布霍夫, 1949).
+
+表达式 \(\varkappa (\nabla T)^2 /T\) 给出由热传导引起的(单位体积中的)能量耗散率（见\eqref{eq:49.6}或后文中的\eqref{eq:79.1}).除以 \(\rho c_{p}\) ，我们得到量 \(\chi (\nabla T)^2 /T\equiv \varphi /T\) ，它确定由耗散引起的温度下降率.假设温度的湍流涨落相对较小，就可以把分母中的 \(T\) 替换为保持不变的平均温度.这样引入的量 \(\varphi\) 是(与 \(\varepsilon\) 一起）决定非均匀加热流体中的湍流局部性质的又一个参量
+
+按照在 \hyperref[sec:33]{\S~33} 中叙述的方法 (见 \eqref{eq:33.1} 之后的内容), 我们用表征 \(\lambda\) 尺度涨落的量来表示 \(\varphi\):
+\begin{equation*}\archiveformula{\varphi \sim \chi_{\text{ t   u   r   b }} \left(\frac{T_{\lambda}}{\lambda}\right)^{2}.}\end{equation*}
+
+把 \(\chi_{\mathrm{turb}} \sim \nu_{\mathrm{turb}} \sim \lambda v_{\lambda},\allowbreak v_{\lambda} \sim (\varepsilon \lambda)^{1/3}\) (根据 \eqref{eq:33.2} 和 \eqref{eq:33.6}) 代入此式, 就得到所求结果:
+\begin{equation*}\archiveformula{T_{\lambda}^{2} \sim \varphi \varepsilon^{- 1 / 3} \lambda^{2 / 3}.}\tag{54.5}\label{eq:54.5}\end{equation*}
+
+因此, 对于 \(\lambda \gg \lambda_0\), 温度涨落就像速度涨落那样正比于 \(\lambda^{1/3}\).
+
+在 \(\lambda \lesssim \lambda_0\) 的距离上, 温度均匀化是由真正的热传导引起的. 在 \(\lambda \ll \lambda_0\) 的尺度上, 温度平稳变化. 按照同样对速度进行过的分析, 这里的温度差 \(T_{\lambda}\) 正比于 \(\lambda\).

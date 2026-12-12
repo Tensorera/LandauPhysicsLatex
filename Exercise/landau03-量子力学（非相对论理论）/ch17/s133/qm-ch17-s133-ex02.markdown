@@ -1,0 +1,98 @@
+## 题面
+
+> [中文第 3 卷 · §133 · 第 2 题 · 原书 PDF 第 520 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch17-ex-s133-problems.tex) / [英文第 3 卷 · §133 · 第 2 题 · 原书 PDF 第 572 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch17-ex-s133-problems.tex)
+
+在三维短程有心势 $U(r)$ 中，固定入射粒子的能量。当势 $U(r)$ 发生变化时，求第 $l$ 个分波的散射相移 $\delta_l$ 的改变。
+
+## 解答
+
+### 解题思路
+
+势改变前后的径向方程具有相同的离心项。对方程作变分，再与原方程交叉相乘相减，可把未知的波函数变分消进一个边界项。边界项在无穷远处只含相移的改变。
+
+### 相移的变分公式
+
+设粒子质量为 $m$，$k=\sqrt{2mE}/\hbar>0$，取实的正则约化径向波函数 $\chi_l$，将其远区正弦波的振幅归一为 $1$。径向方程为
+
+$$
+\chi_l''+Q_l(r)\chi_l=0,\qquad
+Q_l(r)=k^2-\frac{l(l+1)}{r^2}-\frac{2m}{\hbar^2}U(r).
+$$
+
+若把离心项写在能量括号内，其值为 $\hbar^2l(l+1)/(2mr^2)$，具有能量量纲。固定 $k$ 变分，得
+
+$$
+(\delta\chi_l)''+Q_l\,\delta\chi_l
+=\frac{2m}{\hbar^2}\chi_l\,\delta U.
+$$
+
+用 $\chi_l$ 乘变分方程，再减去用 $\delta\chi_l$ 乘原方程所得的式子，有
+
+$$
+\frac{\mathrm d}{\mathrm dr}\bigl[\chi_l(\delta\chi_l)'-\chi_l'\delta\chi_l\bigr]
+=\frac{2m}{\hbar^2}\chi_l^2\,\delta U.
+$$
+
+对 $r$ 从零积分到无穷远。原点处两解满足正则边界条件，边界项为零。令 $\Phi_l=kr-l\pi/2+\delta_l$，无穷远处有 $\chi_l\simeq\sin\Phi_l$，且归一化后的变分为 $\delta\chi_l\simeq\cos\Phi_l\,\delta(\delta_l)$。因此远端边界项为
+
+$$
+-k\bigl(\sin^2\Phi_l+\cos^2\Phi_l\bigr)\delta(\delta_l)
+=-k\,\delta(\delta_l),
+$$
+
+从而
+
+$$
+\boxed{\delta(\delta_l)=-\frac{2m}{\hbar^2 k}
+\int_0^\infty\chi_l^2(r)\,\delta U(r)\,\mathrm dr}.
+$$
+
+渐近相位和它的变分都采用 $+\delta_l$ 的约定，公式的负号由此确定。若势发生有限变化，可取连接两势的路径 $U_\lambda$，用沿途的归一化波函数 $\chi_{l,\lambda}$ 和 $\delta U=(\partial U_\lambda/\partial\lambda)\,\mathrm d\lambda$ 积分。
+
+### 斥力和引力对相移的影响
+
+对高能相移趋于零的通常短程势，取随能量连续且满足 $\delta_l(E\to\infty)=0$ 的相移分支。从自由情形沿 $U_\lambda=\lambda U$ 增强势，变分公式表明，纯斥力使相移从零减小，纯引力使相移从零增大。
+
+低能斥力散射时，$\delta_0$ 从负侧趋于零，主导振幅 $f_0=e^{i\delta_0}\sin\delta_0/k$ 的低能首项为 $\delta_0/k<0$。对无束缚态且无零能共振的纯引力势，$\delta_0$ 从正侧趋于零，因此低能首项为正。若已有束缚态，且没有恰在阈值的态，$s$ 波相移趋于 $N\pi$，其中 $N$ 是该分波的束缚态数。此时振幅的低能首项由 $(\delta_0-N\pi)/k$ 决定，仅知道相移为正无法判断这个首项的符号。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. Varying $U(r)$ in Schrödinger's equation
+
+$$
+\chi^ {n} + \frac {2 m}{\hbar^ {2}} \left[ E - \frac {\hbar^ {2} l (l + 1)}{2 m r ^ {2}} - U \right] \chi_ {l} = 0,
+$$
+
+we obtain
+
+$$
+\delta \chi_ {l} ^ {\prime \prime} + \frac {2 m}{\hbar^ {2}} \biggl [ E - \frac {\hbar^ {2} l (l + 1)}{2 m r ^ {2}} - U \biggr ] \delta \chi_ {l} = \frac {2 m}{\hbar^ {2}} \chi_ {l} \delta U.
+$$
+
+Multiplying the first equation by $\delta \chi_{1}$ , the second by $\chi_{1}$ , subtracting, and integrating with respect to $\tau$ , we find
+
+$$
+[ \chi_ {t} \delta \chi_ {t} ^ {\prime} - \chi_ {t} ^ {\prime} \delta \chi_ {t} ] _ {r \rightarrow \infty} = \frac {2 m}{\hbar^ {2}} \int_ {0} ^ {\infty} \chi_ {t} ^ {2} \delta U d r.
+$$
+
+Substituting on the left-hand side the asymptotic expressions
+
+$$
+\begin{array}{r} \chi_ {t} = \sin (k r - \frac {1}{2} l \pi - \delta_ {t}), \\ \delta_ {\chi t} = \delta (\delta_ {t}) \cos (k r - \frac {1}{2} l \pi + \delta_ {t}) \end{array}
+$$
+
+(the choice of the coefficient 1 in this expression determining the normalization used), we obtain
+
+$$
+\delta (\delta_ {l}) = - \frac {2 m}{k \hbar^ {2}} \int_ {0} ^ {\infty} \chi t ^ {2} \delta U d r.
+$$
+
+From this formula we can draw certain conclusions regarding the sign of the phases $\delta_{1}$ , considered as continuous functions of energy. To avoid the ambiguity in the definition of these functions (an additive multiple of $\pi$ ) we shall normalize them by the condition $\delta_{1}(\infty) = 0$ .
+
+Starting from $U=0$ , when all the $\delta_{1}$ are zero, and gradually increasing $|U|$ , we find that in a repulsive field ( $U>0$ ) all the $\delta_{1}<0$ , and in an attractive field ( $U<0$ ) $\delta_{1}>0$ . In a repulsive field $\delta_{1}(0)=0$ and therefore, for small energies, the $\delta_{1}$ are small; the scattering amplitude is therefore negative: $f\approx\delta_{0}/k<0$ . In an attractive field the corresponding deduction that $f$ is positive can be made only if there are no discrete levels. Otherwise, when $E$ is small, the phases $\delta_{1}$ are close to $n\pi$ , not to zero (see (133.17)), and no conclusion can be drawn concerning the sign of $f$ .
+
+[Source: Quantum Mechanics, §133, Problem 2, English PDF p. 572.]
+
+---

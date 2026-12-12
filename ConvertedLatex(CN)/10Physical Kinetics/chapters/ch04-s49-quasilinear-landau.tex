@@ -1,0 +1,136 @@
+\setcounter{section}{48}\section{朗道阻尼的准线性理论}\label{sec:49}
+
+% Source PDF p. 197
+\hyperref[sec:29]{\S~29}—\hyperref[sec:32]{\S~32} 中所描述的等离体振荡理论, 是以在微扰论的线性近似下求解动理方程为基础的. 其适用性条件是对分布函数的校正 \(δ\)f\eqref{eq:29.2} 远比未受扰函数 \(f_0\) 为小:
+\begin{equation*}\archiveformula{\frac{e \boldsymbol{E}}{| \boldsymbol{k} \cdot \boldsymbol{v} - \omega |} \cdot \frac{\partial f_{0}}{\partial \boldsymbol{p}} <   <   f_{0}.}\tag{49.1}\label{eq:49.1}\end{equation*}
+
+对于具有频率 \(\omega\approx\Omega_{e}\) 和波数 \(k<<\Omega_{e}/v_{Te}\) 的弱阻尼等离体振荡，因而必须
+\begin{equation*}\archiveformula{\frac{e E}{\Omega_{\mathrm{e}}} \frac{\partial f_{0}}{\partial p} <   <   f_{0}.}\end{equation*}
+
+对于麦克斯韦分布的等离体,这个条件(两边都平方后)可写成
+\begin{equation*}\archiveformula{E^{2} / 4 \pi <   <   N_{\mathrm{e}} T_{\mathrm{e}}.}\tag{49.2}\label{eq:49.2}\end{equation*}
+
+这个形式具有简单物理意义: 波场能量密度必须远小于等离体电子的动能密度.
+
+条件\eqref{eq:49.2}保证了对大多数电子来说校正 \(\delta f\) 很小. 然而, 即使它是满足的, 仍有相对小量粒子, 对于它们\eqref{eq:49.1}不能满足, 它们几乎与波同相运动 \((\pmb{k} \cdot \pmb{v} \approx \omega)\), 因而参与朗道阻尼(共振粒子); 即使弱场也会使它们的分布函数受到相当大的改变. 这个变化是一种非线性效应, 因而它的性质非常依赖于波场(按 \(\omega\) 和按 \(\pmb{k}\) ) 的谱, 问题是只有在线性近似下, 场的各个傅里叶分量才单独地作用于粒子.
+
+这里我们将考虑等离体中的电磁微扰,它们是波矢在某区间 \(\Delta k\) 取连续值的等离体波总体.
+
+\begin{equation*}\archiveformula{\int_{0}^{\infty} \mathrm{e}^{- x} \ln x \mathrm{d} x = - C.}\end{equation*}
+
+\archivenote{① 同时应用积分值}
+
+\archivenote{② 见第四卷(92.16). 在从这个公式变为\eqref{eq:48.14}时, 我们还考虑到了这样的事实, 当 \(\hbar \omega << T = mv_{Te}^2\) 时, 电子通过辐射仪损耗小部分能量.}
+
+% Source PDF p. 198
+如果初始微扰包括波数 \(k \sim \Omega_e / v_{Te}\) 的广阔波谱, 则朗道阻尼扩展至 (在场对它们的影响的意义上) 处于相同条件的大量电子. 结果证明是, 分布函数的畸变在所有速率都相对很小; 从而 (在条件 \eqref{eq:49.2} 下) 线性理论在微扰发展的整个过程都适用.
+
+另一方面，如果微扰只包含波数在 \(k_{0} \left(<<\Omega_{e}/v_{Te}\right)\) 值附近很窄范围 \(\Delta k\) ，于是电子速度的共振范围
+\begin{equation*}\archiveformula{\left| \Delta \boldsymbol{v} \right| \sim \Delta \frac{\Omega_{\mathrm{c}}}{k} \sim \frac{v_{0}}{k_{0}} \left| \Delta \boldsymbol{k} \right|, \quad \boldsymbol{v}_{0} = \frac{\Omega_{\mathrm{c}}}{k_{0}} \frac{\boldsymbol{k}_{0}}{k_{0}}}\tag{49.3}\label{eq:49.3}\end{equation*}
+
+也很小，并位于 \(v_{0} >> v_{Te}\) 附近. 因而只有相当小数目的电子参与朗道阻尼，而电子分布函数可能改变极大.
+
+这里将给出下述情况下这个现象的定量理论,当微扰是殆单色波且其振幅和相位按某种统计规律在空间被调制的情况.对初始微扰 k 值的谱很窄:
+\begin{equation*}\archiveformula{\left| \Delta k \right| / k_{0} <   <   1,}\tag{49.4}\label{eq:49.4}\end{equation*}
+
+但同时
+\begin{equation*}\archiveformula{\frac{| \Delta k |}{k} > > \frac{1}{v_{0}} \left(\frac{e | \varphi_{0} |}{m}\right)^{1 / 2},}\tag{49.5}\label{eq:49.5}\end{equation*}
+其中 \(\varphi_0\) 是波电场势振幅的数量级（这个条件的意义将在下面解释）。由于\eqref{eq:49.2}(那里 \(E \sim k\varphi_0\) ），不等式\eqref{eq:49.5}右边的表达式很小： \(e|\varphi_0| / mv_0^2 << 1\) 。我们还将假设对整个等离体平均来说场是均匀的；这意味着 \(E^2\) 对波的相位和振幅的统计分布求平均后是不依赖于坐标的（这种求平均相当于对尺度 \(\Delta x >> 1 / |\Delta k|\) 的空间区域的求平均）。
+
+初始瞬间的场 E 表达为傅里叶积分：
+\begin{equation*}\archiveformula{\boldsymbol{E} = \int \boldsymbol{E}_{k} \mathrm{e}^{\mathrm{i} k \cdot r} \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}},}\tag{49.6}\label{eq:49.6}\end{equation*}
+其中 \(E_{-k} = E_k^*\) ，因为 \(\pmb{E}\) 是实量。关于初始微扰性质的假设\eqref{eq:49.4}，意味着\eqref{eq:49.6}中的积分，实际上仅选取对点 \(\pmb{k} = \pm \pmb{k}_0\) 邻近求积。微扰的空间均匀性条件，很容易通过将二阶张量 \(E_{\alpha}E_{\beta}\) 写成二重积分
+\begin{equation*}\archiveformula{E_{\alpha} E_{\beta} = \iint E_{k \alpha} E_{k^{\prime} \beta} \exp [ i (\boldsymbol{k} + \boldsymbol{k}^{\prime}) \cdot \boldsymbol{r} ] \frac{\mathrm{d}^{3} k \mathrm{d}^{3} k^{\prime}}{(2 \pi)^{6}}}\end{equation*}
+
+予以表述. 按统计分布求平均后, 这个表达式应不依赖于 \(r^{①}\). 为此, 平均值 \(\langle E_{k\alpha}E_{k\beta} \rangle\) 必须包含 \(\delta\) 函数 \(\delta(k+k')\). 因为等离体波是纵波, 从而我们写出
+
+\archivenote{① 对所考虑类型的微扰，积分 \(E_{k} = \int E(r)e^{-ik\cdot r}\mathrm{d}^{3}x\) 实际上发散，因为 \(E(r)\) 在无穷远不为零.然而，在形式推导中这并不重要，因为这推导中包含方均量，它们肯定是有限的.}
+
+% Source PDF p. 199
+\begin{equation*}\archiveformula{\left\langle E_{k \alpha} E_{k^{\prime} \beta} \right\rangle = (2 \pi)^{3} \frac{k_{\alpha} k_{\beta}}{k^{2}} \left(E^{2}\right)_{k} \delta \left(k + k^{\prime}\right).}\tag{49.7}\label{eq:49.7}\end{equation*}
+
+这个关系式应认为是符号式地用 \((E^2)_k\) 所表示的量的定义. 注意到这些是实量. 表达式\eqref{eq:49.7}仅当 \(k = -k'\) 时才不为零, 并且相对于 \(k\) 和 \(k'\) 的互换是对称的. 因此 \((E^2)_k = (E^2)_{-k}\); 而 \(k\) 的正负号的改变相当于取复共轭. 方均 \(\langle E^2 \rangle\) 用这些量表达为
+\begin{equation*}\archiveformula{\left\langle \boldsymbol{E}^{2} \right\rangle = \int \left(\boldsymbol{E}^{2}\right)_{k} \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}}.}\tag{49.8}\label{eq:49.8}\end{equation*}
+
+\eqref{eq:49.6}中, 因而\eqref{eq:49.8}中的积分, (如早已提到过的)是对点 \(k_{0}\) 和 \(-k_{0}\) 的邻近取的. 然而, 更方便的是通过将\eqref{eq:49.6}表示成下列形式
+\begin{equation*}\archiveformula{\boldsymbol{E} = \int_{\boldsymbol{k} \approx \boldsymbol{k}_{0}} \boldsymbol{E}_{\boldsymbol{k}} \mathrm{e}^{\mathrm{i} \boldsymbol{k} \cdot \boldsymbol{r}} \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}} + \text{ c.   c. }}\tag{49.9}\label{eq:49.9}\end{equation*}
+
+以消去 \(-\pmb{k}_0\) ，其中积分仅对点 \(k = k_0\) 邻近取，而c.c.表示复共轭.因此，\eqref{eq:49.8}写成
+\begin{equation*}\archiveformula{\langle \pmb {E}^{2} \rangle = 2 \int_{\pmb {k} = \pmb {k}_{0}} (\pmb {E}^{2})_{\pmb {k}} \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}},}\tag{49.10}\label{eq:49.10}\end{equation*}
+而关系式\eqref{eq:49.7}写成
+\begin{equation*}\archiveformula{\left. \begin{array}{l} \left\langle E_{k \alpha} E_{k^{\prime} \beta}^{*} \right\rangle = (2 \pi)^{3} \left(E^{2}\right)_{k} \frac{k_{\alpha} k_{\beta}}{k^{2}} \delta \left(\boldsymbol{k} - \boldsymbol{k}^{\prime}\right), \\ \left\langle E_{k \alpha} E_{k^{\prime} \beta} \right\rangle = 0. \end{array} \right\}}\tag{49.11}\label{eq:49.11}\end{equation*}
+
+微扰\eqref{eq:49.9}随时间的进一步演化用表达式
+\begin{equation*}\archiveformula{\boldsymbol{E} = \int_{k = k_{0}} \mathrm{e}^{\mathrm{i} (k \cdot r - \omega t)} \boldsymbol{E}_{k} (t) \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}} + \text{ c.   c. }}\tag{49.12}\label{eq:49.12}\end{equation*}
+
+表示, 其中 \(\omega(k) \approx \Omega_{e}\) 是等离体波频率, 而系数 \(E_{k}(t)\) 由于朗道阻尼而缓慢变化. 电子分布函数类似地表达为
+\begin{equation*}\archiveformula{f = f_{0} (t, \boldsymbol{p}) + \left\{\int_{k = k_{0}} f_{k} (t, \boldsymbol{p}) \mathrm{e}^{\mathrm{i} (\boldsymbol{k} \cdot r - \omega t)} \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}} + \text{ c.   c. } \right\}.}\tag{49.13}\label{eq:49.13}\end{equation*}
+
+大括号中的表达式是分布函数变化的“无规”部分，在空间和时间上迅速振荡；对波的统计平均来说它变为零。项 \(f_{0}(t,p)\) 是慢变平均分布\footnote{不要与麦克斯韦平衡分布相混淆.}。
+
+我们的目的是要推导一组方程，用以确定等离体态的平均特征，即函数 \((E^2)_k\) 和 \(f_0(t,p)\) 随时间的变化。为使这组方程闭合，这些特征必须包括参与有关非线性效应的所有电子。依次，对应于波矢扩展 \(\Delta k\) ，速度范围\eqref{eq:49.3}因而必须总是与共振波场影响下电子速度振荡的振幅广泛重叠。这正是由不等式\eqref{eq:49.5}所表达的条件； \((e|\varphi_0| / m)^{1 / 2}\) 是所述振幅的数量级.因为，在以波的相速运动的坐标系中，波场是静态的，由一系列高度为 \(|\varphi_0|\) 的势峰所组成.在这些坐标系中，一个共振电子在两峰间振荡，其速率在 \(\pm (2e|\varphi_0| / m)^{1 / 2}\) 范围间变化
+
+% Source PDF p. 200
+其中一个方程把 \(\left(\boldsymbol{E}^{2}\right)_{k}\) 与 \(f_{0}\) 联系起来，它表达场的每个傅里叶分量的朗道阻尼：
+\begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} \left(\boldsymbol{E}^{2}\right)_{k} = - 2 \gamma_{k} \left(\boldsymbol{E}^{2}\right)_{k},}\tag{49.14}\label{eq:49.14}\end{equation*}
+其中
+\begin{equation*}\archiveformula{\gamma_{k} = 2 \pi^{2} e^{2} \Omega_{\mathrm{e}} \int \frac{\partial f_{0}}{\partial p} \cdot \frac{k}{k^{2}} \delta(\omega - k \cdot v) \mathrm{d}^{3} p,}\tag{49.15}\label{eq:49.15}\end{equation*}
+
+按\eqref{eq:32.6}和\eqref{eq:30.1}，是波幅阻尼系数；\eqref{eq:49.14}右边的因子2的出现是由于 \((E^{2})_{k}\) 是二次的.
+
+第二个方程由无碰撞等离体的动理方程
+\begin{equation*}\archiveformula{\frac{\partial f}{\partial t} + \boldsymbol{v} \cdot \frac{\partial f}{\partial \boldsymbol{r}} - e \boldsymbol{E} \cdot \frac{\partial f}{\partial \boldsymbol{p}} = 0}\tag{49.16}\label{eq:49.16}\end{equation*}
+
+推出. 让我们首先把这个方程在线性近似下应用于微扰的个别傅里叶分量. 在方程的最后一项中, 它已经包含小量 \(E_{k} \mathrm{e}^{\mathrm{i}(k \cdot r - \omega t)}\), 我们令 \(f \approx f_{0}\). 在第一项中, 我们忽略 \(f_{k}\) 随 \(t\) 的慢变化. 于是我们得到关于 \(f_{k}\) 的通常表达式:
+\begin{equation*}\archiveformula{f_{k} = \frac{\mathrm{i} e E_{k}}{\omega - k \cdot v} \cdot \frac{\partial f_{0}}{\partial p},}\tag{49.17}\label{eq:49.17}\end{equation*}
+而且,在以后的求积中, \(\omega\) 要照常理解为 \(\omega+i0\).
+
+其次,我们将关于 E 和 f 的完全表达式\eqref{eq:49.12}和\eqref{eq:49.13}代入\eqref{eq:49.16}(用\eqref{eq:49.17}的 \(f_{k}\) )并借助于\eqref{eq:49.11}对波的统计分布求平均.微扰的所有线性项消失;而二次项确定导数 \(\partial f_{0}/\partial t\) 为
+\begin{equation*}\archiveformula{\begin{array}{r l} \frac{\partial f_{0}}{\partial t} = e^{2} \frac{\partial}{\partial p_{\alpha}} & \left\{\frac{\partial f_{0}}{\partial p_{\beta}} \int_{k \approx k_{0}} \frac{k_{\alpha} k_{\beta}}{k^{2}} (E^{2})_{k} \left[ \frac{\mathrm{i}}{\omega - k \cdot v + \mathrm{i} 0} - \right. \right. \\ & \left. \left. - \frac{\mathrm{i}}{\omega - k \cdot v - \mathrm{i} 0} \right] \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}} \right\}. \end{array}}\end{equation*}
+
+根据\eqref{eq:29.8}将方括号中的差值用 \(2\pi\delta(\omega-k\cdot v)\) 代替,最后我们有
+\begin{equation*}\archiveformula{\frac{\partial f_{0}}{\partial t} = \frac{\partial}{\partial p_{\alpha}} \left(D_{\alpha \beta}^{(\mathrm{nl})} \frac{\partial f_{0}}{\partial p_{\beta}}\right),}\tag{49.18}\label{eq:49.18}\end{equation*}
+其中
+\begin{equation*}\archiveformula{D_{\alpha \beta}^{(n l)} (\boldsymbol{p}) = 2 \pi e^{2} \int_{\boldsymbol{k} \approx \boldsymbol{k}_{0}} \left(\boldsymbol{E}^{2}\right)_{\boldsymbol{k}} \frac{k_{\alpha} k_{\beta}}{k^{2}} (\omega - \boldsymbol{k} \cdot \boldsymbol{v}) \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}}.}\tag{49.19}\label{eq:49.19}\end{equation*}
+
+方程\eqref{eq:49.14}和\eqref{eq:49.18}构成所寻求的完全方程组.以它们为基础的等离体理论
+
+% Source PDF p. 201
+称为准线性理论\footnote{它是由韦杰诺夫，韦利霍夫，萨格捷耶夫（A. A. Веденов，E. П. Велихов，P. 3. Сагдеев(1961)）所发展的。方程\eqref{eq:49.14}和\eqref{eq:49.18}是由罗曼诺夫，费里波夫（Ю. А. Романов，Г. Ф. Филиппов(1961)）以及由德鲁蒙德，派因斯（W. E. Drummond，D. Pines(1961)）独立推导的。}.
+
+方程\eqref{eq:49.18}具有速度空间中扩散方程的形式, \(D_{\alpha\beta}^{(nl)}\) 作为扩散系数张量(上标nl指明这个“扩散”归因于非线性效应).这些系数,作为电子速度的函数,只有在 \(v_{0}\) 附近 \(\Delta v\) (由\eqref{eq:49.3}与扩展 \(\Delta k\) 相联系)范围不为零.在这个速度范围发生扩散,从而分布函数有相应畸变(对绝大多数电子仍为麦克斯韦分布).按照扩散过程的一般性质,畸变的本质是很显然的:扩散导致平滑化,或者在这个情况,函数 \(f_{0}(p)\) (在 \(v\approx v_{0}\gg v_{Te}\) )的“尾巴”宽度 \(\sim\Delta v\) 的一个坪,如图13中图解所示.注意到畸变的这种特征,主要变化是在导数 \(\partial f_{0}/\partial p\) 中,而 \(f_{0}\) 本身仍接近麦克斯韦分布的值.
+
+让我们估计这个过程的弛豫时间 \(\tau_{\mathrm{nl}}\) 。因为匀化发生在 \(\Delta p = m\Delta v\) 范围内，我们有
+\begin{equation*}\archiveformula{\tau_{\mathrm{nl}} \sim m^{2} (\Delta v)^{2} / D^{(\mathrm{nl})}.}\tag{49.20}\label{eq:49.20}\end{equation*}
+为估计扩散系数,我们注意到按\eqref{eq:49.10}有 \(\left(\boldsymbol{E}^{2}\right)_{k}\left(\Delta k/2\pi\right)^{3}\sim\left\langle\boldsymbol{E}^{2}\right\rangle\).\eqref{eq:49.19}的被积表达式中出现\(δ\)函数,数量级上相当于对积分乘以 \(1/(v_{0}\Delta k)\).因而
+
+\archiveimage{0.239}{p0201-0828.jpg}
+
+\begin{equation*}\archiveformula{D^{(\mathrm{nl})} \sim \frac{e^{2} \left\langle E^{2} \right\rangle}{v_{0} \Delta k} \sim \frac{e^{2} \left\langle E^{2} \right\rangle}{k_{0} \Delta v}.}\tag{49.21}\label{eq:49.21}\end{equation*}
+
+图13
+
+最后，用势振荡的振幅 \(\varphi_0\) 来表达 \(\langle E^2\rangle (\sim k^2|\varphi_0|^2)\) ，并将\eqref{eq:49.21}代入\eqref{eq:49.20}，我们求得\footnote{当 \(\Delta v \sim (e|\varphi_0| / m)^{1/2}\) 时，严格地说，这里给出的理论是不适用的 [\eqref{eq:49.5} 中记号 >> 变成 \textbackslash{}\textasciitilde{}]，这个估计给出 \(\tau_{\mathrm{nl}} \sim k_0^{-1}(m / e|\varphi_0|)^{1/2}\). 当共振速率的扩展 \(\Delta v\) 与波场中电子振荡的速率幅一致时： \(\tau_{\mathrm{nl}}\) 与这些振荡的周期具有相同数量级时，这个结果是可预期的.}
+\begin{equation*}\archiveformula{\tau_{\mathrm{nl}} \sim \frac{(\Delta v)^{3}}{k_{0} (e | \varphi_{0} | / m)^{2}}.}\tag{49.22}\label{eq:49.22}\end{equation*}
+
+在上述讨论中, 当然假设 \(\tau_{\mathrm{nl}}\) 远小于朗道阻尼时间: \(\tau_{\mathrm{nl}} << 1 / \gamma\); 否则, 在非线性效应能出现之前, 波已被阻尼掉了. 同时, 方程 \eqref{eq:49.14} 的适用性, 其先决条件是 \(1 / \gamma\) 远小于电子平均自由时间: \(1 / \gamma << 1 / \nu_{\mathrm{e}}\), 其中 \(\nu_{\mathrm{e}}\) 是平均碰撞频率. 然而, 后一条件并不保证在所考虑现象中忽略碰撞的合法性 (即应用 \eqref{eq:49.16} 形式的动理方程的合法性): 在与非线性效应的竞争方面, 重要的不是总的碰撞弛豫时间, 而只是关于 \(\Delta v\) 范围内的碰撞弛豫时间, 我们用 \(\tau_{\mathrm{coll}}\) 表示.
+
+因为问题是关于接近 \(v_{0} >> v_{\tau_{c}}\) 的 \(\Delta v\) 范围内的弛豫，它仅包含所有电子中相对很小的分数，类似于脱逸电子问题的情况。这是动量空间中的扩散过程，扩散
+
+% Source PDF p. 202
+系数是
+\begin{equation*}\archiveformula{D^{(\text{ coll })} = m^{2} \nu_{\mathrm{ee}} (v) v_{T e}^{2} = \frac{4 \pi e^{4} L N_{e} T_{e}}{m v^{3}} \approx \frac{m^{2} \nu_{\mathrm{ee}} (v_{T e}) v_{T e}^{5}}{v^{3}}}\tag{49.23}\label{eq:49.23}\end{equation*}
+
+(即动量空间中流密度\eqref{eq:45.5}中 \(\partial f/\partial p\) 的系数).
+
+所寻求的在范围 \(\Delta v\) 内的碰撞弛豫时间,与\eqref{eq:49.20}的不同在于用 \(D^{(\mathrm{coll})}\) 代替 \(D^{(\mathrm{nl})}\):
+\begin{equation*}\archiveformula{\tau_{\text{ coll }} \sim \frac{m^{2} (\Delta v)^{2}}{D^{(\text{ coll })}} \sim \frac{(\Delta v)^{2}}{v_{T e}^{2} \nu_{e e} (v_{T e})} \left(\frac{v_{0}}{v_{T e}}\right)^{3}.}\tag{49.24}\label{eq:49.24}\end{equation*}
+
+当
+\begin{equation*}\archiveformula{\tau_{\mathrm{nl}} > > \tau_{\mathrm{coll}}}\tag{49.25}\label{eq:49.25}\end{equation*}
+
+时（即 \(D^{(\mathrm{nl})} << D^{(\mathrm{coll})}\) 时），非线性效应不起任何作用：尽管有来自波场的微扰，碰撞能维持 \(\pmb{v}_0\) 附近的麦克斯韦分布，从而朗道阻尼系数由通常的表达式给出，该表达式相对于 \(\pmb{v}_0\) 附近导数 \(\partial f_0 / \partial p\) 的麦克斯韦分布的值.因此，不等式\eqref{eq:49.25}是朗道阻尼的严格线性理论可以适用的条件.同时注意到，所阐述的准线性理论在弱得多的条件\eqref{eq:49.2}下就有效.条件\eqref{eq:49.25}可写成
+\begin{equation*}\archiveformula{\frac{E^{2}}{4 \pi} <   <   N_{\mathrm{e}} T_{\mathrm{e}} \left[ \sqrt{4 \pi} L \eta^{3 / 2} \left(\frac{v_{T \mathrm{e}}}{v_{0}}\right)^{3} \frac{\Delta v}{v_{0}} \right],}\tag{49.26}\label{eq:49.26}\end{equation*}
+其中 \(\eta = e^{2}N^{1 / 3} / T\) 是气态参量.方括号中的很小因子表明\eqref{eq:49.2}比\eqref{eq:49.25}弱得多①.
+
+在相反的极限情况 \(\tau_{\mathrm{nl}} < \tau_{\mathrm{coll}}\) ，非线性效应导致上面所指出范围内导数 \(\partial f_0 / \partial p\) 的很大减小，粗略地为 \(D^{(\mathrm{coll})} / D^{(\mathrm{nl})}\) 的比值。朗道阻尼系数相应地降低。

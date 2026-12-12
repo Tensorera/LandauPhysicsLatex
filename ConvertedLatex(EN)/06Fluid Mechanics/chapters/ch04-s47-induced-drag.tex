@@ -1,0 +1,84 @@
+\setcounter{section}{46}\section{Induced drag}\label{sec:47}
+
+% Source PDF p. 197
+An important part of the drag on a streamlined wing (with finite span) is formed by the drag due to the dissipation of energy in the thin turbulent wake. This is called the induced drag.
+
+It has been shown in \hyperref[sec:21]{\S~21} how we may calculate the drag force due to the wake by considering the flow far from the body. Formula \eqref{eq:21.1}, however, is not applicable in the present case. According to that formula, the drag is given by the integral of \(v_{x}\) over the cross-section of the wake, i.e. the discharge through the wake. On account of the thinness of the wake beyond a streamlined wing, however, the discharge is small in the present case, and may be neglected in the approximation used below.
+
+As in \hyperref[sec:21]{\S~21}, we write the force \(F_{x}\) as the difference between the total fluxes of the x-component of momentum through the planes \(x = x_{1}\) and \(x = x_{2}\) passing respectively far behind and far in front of the body. Writing the three velocity components as \(U + v_{x}, v_{y}, v_{z}\), we have for the component \(\Pi_{xx}\) of the momentum flux density the expression \(\Pi_{xx} = p + \rho(U + v_{x})^{2}\), so that the drag force is
+\begin{equation*}\archiveformula{F_{x} = \left(\iint_{x = x_{2}} - \iint_{x = x_{1}}\right) [ p + \rho (U + v_{x})^{2} ] \mathrm{d} y \mathrm{d} z.}\tag{47.1}\label{eq:47.1}\end{equation*}
+
+On account of the thinness of the wake, we can neglect, in the integral over the plane \(x = x_{1}\), the integral over the cross-section of the wake, and so integrate only over the region outside the wake. In that region, however, we have potential flow, and Bernoulli's equation \(p + \frac{1}{2}\rho (\mathbf{U} + \mathbf{v})^2 = p_0 + \frac{1}{2}\rho U^2\) holds, whence
+\begin{equation*}\archiveformula{p = p_{0} - \rho U v_{x} - \frac{1}{2} \rho (v_{x}^{2} + v_{y}^{2} + v_{z}^{2}).}\tag{47.2}\label{eq:47.2}\end{equation*}
+
+Here we cannot neglect the quadratic terms as we did in \hyperref[sec:21]{\S~21}, since it is these terms which determine the required drag force in the case under consideration. Substituting \eqref{eq:47.2} in \eqref{eq:47.1}, we obtain
+\begin{equation*}\archiveformula{F_{x} = \left(\iint_{x = x_{2}} - \iint_{x = x_{1}}\right) \left[ p_{0} + \rho U^{2} + \rho U v_{x} + \frac{1}{2} \rho \left(v_{x}^{2} - v_{y}^{2} - v_{z}^{2}\right) \right] d y d z.}\end{equation*}
+
+% Source PDF p. 198
+The difference of the integrals of the constant \(p_0 + \rho U^2\) is zero; the difference of the integrals of \(\rho Uv_x\) is likewise zero, since the mass fluxes
+\begin{equation*}\archiveformula{\iint \rho v_{x} d y d z}\end{equation*}
+through the front and back planes must be the same (we neglect the discharge through the wake in the approximation here considered). Next, if we take the plane \(x = x_{2}\) sufficiently far in front of the body, the velocity v on this plane is very small, so that the integral of \(\frac{1}{2}\rho(v_{x}^{2} - v_{y}^{2} - v_{z}^{2})\) over this plane may be neglected. Finally, in flow past a streamlined wing, the velocity \(v_{x}\) outside the wake is small compared with \(v_{y}\) and \(v_{z}\). Hence we can neglect \(v_{x}^{2}\) compared with \(v_{y}^{2} + v_{z}^{2}\) in the integral over the plane \(x = x_{1}\). Thus we obtain
+\begin{equation*}\archiveformula{F_{x} = \frac{1}{2} \rho \iint (v_{y}^{2} + v_{z}^{2}) d y d z,}\tag{47.3}\label{eq:47.3}\end{equation*}
+where the integration is over a plane x = constant lying at a great distance behind the body, the cross-section of the wake being excluded from the region of integration.\footnote{Formula \eqref{eq:47.3} may give the impression that the velocities \(v_y, v_z\) do not decrease in order of magnitude as \(x\) increases. This is true so long as the thickness of the wake is small compared with its width, as we have assumed in deriving formula \eqref{eq:47.3}. At very large distances behind the wing, the wake finally becomes so thick that it becomes approximately circular in cross-section. At this point, formula \eqref{eq:47.3} is invalid, and \(v_y, v_z\) diminish rapidly with increasing \(x\).}
+
+The drag on a streamlined wing calculated in this way can be expressed in terms of the velocity circulation \(\Gamma\) which determines the lift also. To do this, we first of all notice that, at sufficiently great distances from the body, the velocity depends only slightly on the coordinate x, and so we can regard \(v_{y}(y,z)\) and \(v_{z}(y,z)\) as the velocity of a two-dimensional flow, supposed independent of x. It is convenient to use as an auxiliary quantity the stream function ( \hyperref[sec:10]{\S~10} ), so that \(v_{z} = \partial\psi/\partial y\), \(v_{y} = -\partial\psi/\partial z\). Then
+\begin{equation*}\archiveformula{F_{x} = \frac{1}{2} \rho \iint \left[ \left(\frac{\partial \psi}{\partial y}\right)^{2} + \left(\frac{\partial \psi}{\partial z}\right)^{2} \right] d y d z,}\end{equation*}
+where the integration over the vertical coordinate \(y\) is from \(+\infty\) to \(y_{1}\) and from \(y_{2}\) to \(-\infty\), where \(y_{1}\) and \(y_{2}\) are the coordinates of the upper and lower boundaries of the wake (see \hyperref[fig:26]{Fig. 26}, \hyperref[sec:38]{\S~38}). Since we have potential flow (curl \(\mathbf{v} = 0\) ) outside the wake, \(\partial^2\psi /\partial y^2 +\partial^2\psi /\partial z^2 = 0\). Using the two-dimensional Green's formula, we thus find
+\begin{equation*}\archiveformula{F_{x} = - \frac{1}{2} \rho \oint \psi (\partial \psi / \partial n) d l,}\end{equation*}
+where the integral is taken along a contour bounding the region of integration in the original integral, and \(\partial/\partial n\) denotes differentiation in the direction of the outward normal to the contour. At infinity \(\psi = 0\), and so the integral is taken round the cross-section of the wake by the yz-plane, giving
+\begin{equation*}\archiveformula{F_{x} = \frac{1}{2} \rho \int \psi \left[ \left(\frac{\partial \psi}{\partial y}\right)_{2} - \left(\frac{\partial \psi}{\partial y}\right)_{1} \right] d z.}\end{equation*}
+
+Here the integration is over the width of the wake, and the difference in the brackets is the
+% Source PDF p. 199
+discontinuity of the derivative \(\partial \psi / \partial y\) across the wake. Since \(\partial \psi / \partial y = v_z = \partial \phi / \partial z\), we have
+\begin{equation*}\archiveformula{\left(\frac{\partial \psi}{\partial y}\right)_{2} - \left(\frac{\partial \psi}{\partial y}\right)_{1} = \left(\frac{\partial \phi}{\partial z}\right)_{2} - \left(\frac{\partial \phi}{\partial z}\right)_{1} = \frac{\mathrm{d} \Gamma}{\mathrm{d} z},}\end{equation*}
+so that
+\begin{equation*}\archiveformula{F_{x} = \frac{1}{2} \rho \int \psi (\mathrm{d} \Gamma / \mathrm{d} z) \mathrm{d} z.}\end{equation*}
+
+Finally, we use a formula from potential theory,
+\begin{equation*}\archiveformula{\psi = - \frac{1}{2 \pi} \int \left[ \left(\frac{\partial \psi}{\partial n}\right)_{2} - \left(\frac{\partial \psi}{\partial n}\right)_{1} \right] \log r d l,}\end{equation*}
+where the integration is along a plane contour, \(r\) is the distance from \(d / l\) to the point where \(\psi\) is to be found, and the expression in brackets is the given discontinuity of the derivative of \(\psi\) in the direction normal to the contour.\footnote{This formula gives, in two-dimensional potential theory, the potential due to a charged plane contour with a charge density} In our case the contour of integration is a segment of the \(z\) -axis, so that we can write the value of the function \(\psi(y,z)\) on the \(z\) -axis as
+\begin{equation*}\archiveformula{\begin{array}{r l} \psi (0, z) & = \frac{1}{2 \pi} \left[ \left(\frac{\partial \psi}{\partial y}\right)_{1} - \left(\frac{\partial \psi}{\partial y}\right)_{2} \right] \log | z - z^{\prime} | d z^{\prime} \\ & = - \frac{1}{2 \pi} \int \frac{d \Gamma (z^{\prime})}{d z^{\prime}} \log | z - z^{\prime} | d z^{\prime}. \end{array}}\end{equation*}
+
+Finally, substituting this in \(F_{x}\), we obtain the following formula for the induced drag:
+\begin{equation*}\archiveformula{F_{x} = - \frac{\rho}{4 \pi} \int_{0}^{l} \int_{0}^{l} \frac{\mathrm{d} \Gamma (z)}{\mathrm{d} z} \frac{\mathrm{d} \Gamma (z^{\prime})}{\mathrm{d} z^{\prime}} \log | z - z^{\prime} | \mathrm{d} z \mathrm{d} z^{\prime}}\tag{47.4}\label{eq:47.4}\end{equation*}
+
+(L. Prandtl 1918). The span of the wing is here denoted by \(l_{z} = l\), and the origin of \(z\) is at one end of the wing.
+
+If all the dimensions in the z-direction are increased by some factor ( \(\Gamma\) remaining constant), the integral \eqref{eq:47.4} remains constant.\footnote{To avoid misunderstanding, we should mention that it does not matter that the logarithm in the integrand is increased by a constant when the unit of length is changed. For the integral which differs from that in \eqref{eq:47.4} by having a constant instead of \(\log|z-z'|\) is zero, since} This shows that the total induced drag on the wing remains of the same order of magnitude when its span is increased. In other words, the induced drag per unit length of the wing decreases with increasing length. \(^{\dagger\dagger}\) Unlike the drag, the total lift force
+\begin{equation*}\archiveformula{F_{y} = - \rho U \int \Gamma d z}\tag{47.5}\label{eq:47.5}\end{equation*}
+
+\archivenote{\(\left[(\partial \psi /\partial n)_2 - (\partial \psi /\partial n)_1\right] / 2\pi.\)}
+
+\archivenote{\(\int(\mathrm{d}\Gamma /\mathrm{d}z)\mathrm{d}z = \Gamma,\)}
+\archivenote{and the definite integral is zero because \(\Gamma\) vanishes at the edges of the wake.}
+
+\archivenote{\(\dagger\dagger\) In the limit of infinite span, the induced drag per unit length is zero. In reality, a small amount of drag remains, determined by the discharge through the wake (i.e. the integral \(\int\limits_{v}^{x}dydz\) ), which we have neglected in deriving formula \eqref{eq:47.3}. This drag includes both the frictional drag and the remaining part due to dissipation in the wake.}
+
+% Source PDF p. 200
+increases almost linearly with the span of the wing, and the lift per unit length is constant. The following method is convenient for the practical calculation of the integrals \eqref{eq:47.4} and \eqref{eq:47.5}. Instead of the coordinate z, we introduce a new variable \(\theta\), defined by
+\begin{equation*}\archiveformula{z = \frac{1}{2} l (1 - \cos \theta) \quad (0 \leqslant \theta \leqslant \pi).}\tag{47.6}\label{eq:47.6}\end{equation*}
+
+The distribution of the velocity circulation is written as a Fourier series:
+\begin{equation*}\archiveformula{\Gamma = - 2 U l \sum_{n = 1}^{\infty} A_{n} \sin n \theta .}\tag{47.7}\label{eq:47.7}\end{equation*}
+
+The condition that \(\Gamma = 0\) at the ends of the wing ( \(z = 0\) and \(l\), or \(\theta = 0\) and \(\pi\) ) is then fulfilled.
+
+Substituting the expression \eqref{eq:47.7} in \eqref{eq:47.5} and effecting the integration (using the orthogonality of the functions \(\sin\theta\) and \(\sin n\theta\) for \(n\neq1\) ), we obtain \(F_{y}=\frac{1}{2}\rho U^{2}\pi l^{2}A_{1}\). Thus the lift force depends only on the first coefficient in the expansion \eqref{eq:47.7}. For the lift coefficient \eqref{eq:46.2} we have
+\begin{equation*}\archiveformula{C_{y} = \pi \lambda A_{1},}\tag{47.8}\label{eq:47.8}\end{equation*}
+where \(\lambda = l / l_{x}\) is the ratio of span to width of the wing.
+
+To calculate the drag, we rewrite formula \eqref{eq:47.4}, integrating once by parts:
+\begin{equation*}\archiveformula{F_{x} = \frac{\rho}{4 \pi} \int_{0}^{l} \int_{0}^{l} \Gamma (z) \frac{\mathrm{d} \Gamma (z^{\prime})}{\mathrm{d} z^{\prime}} \frac{\mathrm{d} z^{\prime} \mathrm{d} z}{z - z^{\prime}}.}\tag{47.9}\label{eq:47.9}\end{equation*}
+
+It is easily seen that the integral over \(z'\) must be taken as a principal value. An elementary calculation, with the substitution \eqref{eq:47.7},\footnote{In integrating over \(z'\) we need the integral} leads to the following formula for the induced drag coefficient:
+\begin{equation*}\archiveformula{C_{x} = \pi \lambda \sum_{n = 1}^{\infty} n A_{n}^{2}.}\tag{47.10}\label{eq:47.10}\end{equation*}
+
+The drag coefficient for a wing is defined as
+\begin{equation*}\archiveformula{C_{x} = F_{x} / \frac{1}{2} \rho U^{2} l_{x} l_{z},}\tag{47.11}\label{eq:47.11}\end{equation*}
+being referred, like the lift coefficient, to unit area in the xz-plane.
+
+\begin{equation*}\archiveformula{P \int_{0}^{\pi} \frac{\cos n \theta^{\prime}}{\cos \theta^{\prime} - \cos \theta} d \theta^{\prime} = \frac{\pi \sin n \theta}{\sin \theta}.}\end{equation*}
+\begin{equation*}\archiveformula{\begin{array}{r l} \int_{0}^{\pi} \sin n \theta \sin m \theta d \theta & = \frac{1}{2} \pi \quad (m = n), \\ & = 0 \quad (m \neq n). \end{array}}\end{equation*}
+
+\archivenote{In integrating over \(z\) we use the fact that}

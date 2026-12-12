@@ -1,0 +1,161 @@
+\setcounter{section}{150}\section{二维晶格中的二级相变}\label{sec:151}
+
+% Source PDF p. 443
+由于不可能以普遍的形式从理论上定出临界指数,精确解析可解的二级相变问题的简单模型具有特别的意义.有一个特定的二维晶格模型,昂萨格首先解决了其相变问题(L. Onsager,1944)\footnote{昂萨格原先用的方法极为复杂,以后,许多作者简化了问题的解法.下面所述方法(部分利用了卡茨和沃德方法的某些思想(M. Kac, J. C. Ward, 1952)由 H. B. Вдовиченко(1964)提出.}.
+
+所考虑的模型是由 \(N\) 个格点组成的平面正方晶格，每个格点有一个“偶极子”，其轴垂直于晶格平面。偶极子可以有两个相反的取向，所以偶极子在晶格中的可能组态总数等于 \(2^{N②}\) 。我们描述不同的组态如下。每个格点有整数坐标 \(k, l\) ，赋予变量 \(\sigma_{kl}\) ，它可取 \(\pm 1\) 两个数值，对应于偶极子的两种可能取向。如果仅限于考虑相邻偶极子之间的相互作用，则组态能可以写成
+\begin{equation*}\archiveformula{E (\sigma) = - J \sum_{k, l = 1}^{L} \left(\sigma_{k l} \sigma_{k, l + 1} + \sigma_{k l} \sigma_{k + 1, l}\right)}\tag{151.1}\label{eq:151.1}\end{equation*}
+
+(L 是晶格边的格点数\footnote{当然, 假设数 \(L\) 为宏观大, 而且以下总是忽略边界效应 (与晶格边界附近格点的特殊性有关).} ，晶格设想为大的正方形； \(N=L^{2}\) ). 参数 J 决定一对相邻偶极子的相互作用能；对于偶极子的相同和相反的取向，作用能分别等于 -J 和 +J. 以下假设 J>0. 这时“完全极化的”（有序的）组态具有最小的能量，那里全部偶极子有相同取向. 这种组态在绝对零度下实现；随着温度增加，有序程度减小，在相变点变为零，这时候每个偶极子的两种取向变成等概率的.
+
+定义热力学量需要计算配分函数
+\begin{equation*}\archiveformula{Z = \sum_{(\sigma)} \mathrm{e}^{- E (\sigma) / T} = \sum_{(\sigma)} \exp \left[ \theta \sum_{k, l} \left(\sigma_{k l} \sigma_{k, l + 1} + \sigma_{k l} \sigma_{k + 1, l}\right) \right],}\tag{151.2}\label{eq:151.2}\end{equation*}
+
+此处求和遍及所有可能的 \(2^{N}\) 组态，而 \(\theta = J / T.\) 通过按 \(\theta\) 的幂次展开并考虑到所有的 \(\sigma_{kl}^2 = 1\) ，容易证实，
+
+\archivenote{② 该模型在文献中以伊辛模型为人所知；实际上它首先由楞次引入（W. Lenz, 1920），伊辛（E. Ising, 1925）研究了一维的情形（其中没有相变）.}
+
+% Source PDF p. 444
+\begin{equation*}\archiveformula{\exp \left(\theta \sigma_{k l} \sigma_{k^{\prime} l^{\prime}}\right) = \cosh \theta + \sigma_{k l} \sigma_{k^{\prime} l^{\prime}} \sinh \theta = \cosh \theta \left(1 + \sigma_{k l} \sigma_{k^{\prime} l^{\prime}} \tanh \theta\right).}\end{equation*}
+所以,表达式\eqref{eq:151.2}可以改写成
+\begin{equation*}\archiveformula{Z = (1 - x^{2})^{- N} S,}\tag{151.3}\label{eq:151.3}\end{equation*}
+式中
+\begin{equation*}\archiveformula{S = \sum_{(\sigma)} \prod_{k, l = 1}^{L} (1 + x \sigma_{k l} \sigma_{k, l + 1}) (1 + x \sigma_{k l} \sigma_{k + 1, l})}\tag{151.4}\label{eq:151.4}\end{equation*}
+而且记 \(x = \tanh \theta\).
+
+在\eqref{eq:151.4}的求和号后, 是变量 \(x\) 和 \(\sigma_{kl}\) 的多项式. 由于每个格点有四个近邻, 每个 \(\sigma_{kl}\) 会以零次幂到四次幂出现在多项式中. 对所有 \(\sigma_{kl} = \pm 1\) 的项求和之后, 含有 \(\sigma_{kl}\) 的奇次幂的项变为零, 因此只是含有 \(\sigma_{kl}\) 的 0,2 和 4 次幂的那些项给出非零的贡献. 因为 \(\sigma_{kl}^{0} = \sigma_{kl}^{2} = \sigma_{kl}^{4} = 1\), 所以多项式中含有所有偶次幂的变量 \(\sigma_{kl}\) 的每一项, 对于和式给出正比于总组态数 \(2^{N}\) 的贡献.
+
+\archiveimage{0.268}{p0444-2340.jpg}\archivecaption{(a)}
+
+\phantomsection\label{fig:71}\archiveimage{0.249}{p0444-2341.jpg}\archivecaption{(b) \hyperref[fig:71]{图71}}
+
+\archiveimage{0.357}{p0444-2342.jpg}\archivecaption{(c)}
+
+多项式的每一项可以唯一地对应于一组连接相邻格点对的线或“键”. 例如, 下列的多项式项与\hyperref[fig:71]{图 71} 所示的图对应:
+\begin{equation*}\archiveformula{\begin{array}{l} \text{a)} x^{2} \sigma_{k l} \sigma_{k + 1, l}^{2} \sigma_{k + 1, l - 1}, \\ \text{b)} x^{8} \sigma_{k l}^{2} \sigma_{k + 1, l}^{2} \sigma_{k + 1, l - 1}^{2} \sigma_{k, l - 1}^{4} \sigma_{k, l - 2}^{2} \sigma_{k - 1, l - 1}^{2} \sigma_{k - 1, l - 2}^{2}, \\ \text{c)} x^{10} \sigma_{k l}^{2} \sigma_{k + 1, l}^{2} \sigma_{k + 1, l - 1}^{2} \sigma_{k, l - 1}^{2} \sigma_{k - 2, l - 1}^{2} \sigma_{k - 1, l - 1}^{2} \sigma_{k - 1, l - 2}^{2} \sigma_{k - 1, l - 3}^{3} \sigma_{k - 2, l - 3}^{2} \sigma_{k - 2, l - 2}^{2}. \end{array}}\end{equation*}
+
+图的每一根线赋以因子 x，而其每一端点赋以因子 \(\sigma_{kl}\)
+
+对配分函数的不为零贡献只来自多项式中含有 \(\sigma_{kl}\) 偶次幂的项, 这在几何上表示为, 应该有两根或者四根键终止在图的每个点. 换句话说, 求和仅对闭合图进行(这里允许在一点如图 71b 的点 \((k, l-1)\) 自交).
+
+于是,和式 S 可以表示成如下形式
+\begin{equation*}\archiveformula{S = 2^{N} \sum_{r} x^{r} g_{r},}\tag{151.5}\label{eq:151.5}\end{equation*}
+式中 \(g_{r}\) 是由 \(r\) (偶数) 根键构成的闭合图数; 同时每个多连通图 (例如, 图 71c 的
+
+% Source PDF p. 445
+图)计数为一.
+
+进一步的计算分两步:(1)对上述形式的图形的求和化为对所有可能的闭圈的求和,(2)将所得到的求和化为格点“随机行走”问题计算.
+
+每个图将看成一个或几个闭圈的集合. 对于无自交图, 这种表示显而易见; 比如, 图 71c 是两个圈图的集合. 对于自交图, 分解方式不唯一; 同样的图形可以由数目不同的圈图组成, 依赖于构成方法. 以\hyperref[fig:72]{图 72} 为例说明, 它给出表示图 71b 的三种方式: 一个或两个无自交圈图, 或者一个自交圈图. 更复杂图的每一自交点可以按这三种方式类似地移动.
+
+\archiveimage{0.190}{p0445-2355.jpg}
+
+\phantomsection\label{fig:72}\archiveimage{0.190}{p0445-2356.jpg}\archivecaption{\hyperref[fig:72]{图72}}
+
+\archiveimage{0.190}{p0445-2357.jpg}
+
+容易看出，\eqref{eq:151.5}的求和可扩充至所有可能的圈图集合，只要在统计图数 \(g_r\) 时每图都带上符号 \((-1)^n\) ，这里 \(n\) 是给定的圈图集合中自交点的总数.实际上，在这样计算时，和式的所有额外项会自动抵消.例如，\hyperref[fig:72]{图72}的三图相应地有
+
+符号 \(+, +, -\) ，因而其中两个相消，只留下对和式的单个贡献，正该如此。在新的和式中将也含“复键”图，其最简单的例子如图73a所示。这些图属于非容许图（有奇数条即三条键汇于某些点），但是，它们实际上从和式中消失，也正该如此。在构造与这种图对应的圈图时，每条公共键有两种走法：无自交（如图73b）或
+
+\archiveimage{0.190}{p0445-2360.jpg}\archivecaption{(a)}
+
+\archiveimage{0.190}{p0445-2361.jpg}\archivecaption{(b)}
+
+\phantomsection\label{fig:73}\archiveimage{0.190}{p0445-2362.jpg}\archivecaption{(c) \hyperref[fig:73]{图73}}
+
+有自交(图73c)，所得的圈图集合在和式中有相反的符号而相消. 其次，可以不必直接考虑自交数，如果利用已知的一个几何结果：绕平面闭圈时切线的总旋转角等于 \(2\pi (l + 1)\) ，此处 \(l\) 是整数（或正或负），其偶性与圈图自交数 \(\pmb{\nu}\) 的偶性一致. 所以，如果赋予圈图中的每个格点（旋转角 \(\varphi = 0, \pm \pi / 2\) ）以因子 \(\mathrm{e}^{\mathrm{i}\varphi / 2}\) ，则绕整个圈图后这些因子的乘积给出 \((-1)^{\nu + 1}\). 对于 \(s\) 个圈图的集合，得因子 \((-1)^{n + s}\) ，此处 \(n = \sum \nu\).
+
+因此,如果圈图中每个格点加权 \(e^{i\varphi/2}\) 并对整个图(圈图集合)再引入因子 \((-1)^{s}\) (以抵消 \((-1)^{n+s}\) 中同一因子),则可以不考虑自交数.
+
+用 \(f_{r}\) 记全部长度为 \(r\) （即由 \(r\) 条键组成）的单圈图之和，并且每个圈图其上各点有因子 \(\mathrm{e}^{\mathrm{i}\varphi /2}\).那么，总键数为 \(r\) 的全部二圈图之和等于
+\begin{equation*}\archiveformula{\frac{1}{2 !} \sum_{r_{1} + r_{2} = r} f_{r_{1}} f_{r_{2}}}\end{equation*}
+
+% Source PDF p. 446
+(因子 \(\frac{1}{2!}\) 是考虑到指标 \(r_{1}, r_{2}\) 置换时二圈图不变)，对于三圈图等也类似。因此，和式S取如下形式
+\begin{equation*}\archiveformula{S = \sum_{s = 0}^{\infty} (- 1)^{s} \frac{1}{s !} \sum_{r_{1}, r_{2} \dots = 1}^{\infty} x^{r_{1} + \dots + r_{s}} f_{r_{1}} \dots f_{r_{s}}.}\end{equation*}
+
+因为在 S 中包含具有任意总长度 \(r_{1} + r_{2} + \cdots\) 的圈图集合，所以在内层求和中，数 \(r_{1}, r_{2} \cdots\) 可独立地取从 1 到 \(\infty\) 的所有值\footnote{格点数大于 N 的圈图对求和没有贡献, 因为必定含有复键.}. 于是，
+\begin{equation*}\archiveformula{\sum_{r_{1}, \dots , r_{s}} x^{r_{1} + \dots + r_{s}} f_{r_{1}} \dots f_{r_{s}} = \left(\sum_{r = 0}^{\infty} x^{r} f_{r}\right)^{s},}\end{equation*}
+而 \(S\) 化为
+\begin{equation*}\archiveformula{S = \exp \left(- \sum_{r = 0}^{\infty} x^{r} f_{r}\right).}\tag{151.6}\label{eq:151.6}\end{equation*}
+
+至此,第一步计算完成.
+
+为了方便后面讨论,指定每一格点有从它出发的四个可能方向,后者用专门指标 \(\nu=1,2,3,4\) 编号,比如说按规则
+\begin{equation*}\archiveformula{\begin{array}{c}2\\\uparrow\\3 \leftarrow \bullet \rightarrow 1\\\downarrow\\4\end{array}}\end{equation*}
+
+我们引入辅助量 \(W_{r}(k,l,\nu)\) ，它是从某个给定点 \(k_{0}, l_{0}, \nu_{0}\) 到点 \(k, l, \nu\) 的长度为 \(r\) 的所有可能路径之和（每键依旧有因子 \(\mathrm{e}^{\mathrm{i}\varphi / 2}\) ，此处 \(\varphi\) 为走到下一键时方向的改变）；这时走向 \(k, l, \nu\) 的最后一步不应该沿箭头 \(\nu\) 所指的方向\footnote{当然，实际上 \(W_{r}(k,l,\nu)\) 仅依赖于差 \(k - k_0, l - l_0\).}。在这种定义下， \(W_{r}(k_{0}, l_{0}, \nu_{0})\) 是所有沿 \(\nu_{0}\) 方向从 \(k_{0}, l_{0}\) 离开而又返回到该点的圈图之和。显然，
+\begin{equation*}\archiveformula{f_{r} = \frac{1}{2 r} \sum_{k_{0}, l_{0}, \nu_{0}} W_{r} (k_{0}, l_{0}, \nu_{0}).}\tag{151.7}\label{eq:151.7}\end{equation*}
+
+实际上, 上式左右两边均为所有单圈图之和, 但是 \(\sum W_r\) 包含每个圈图 \(2r\) 次, 因为它可以走两个相反方向, 而且其 \(r\) 个点的每一个都可取作出发点\footnote{在所叙述的公式\eqref{eq:151.8}的推导中有大漏洞；问题在于对和式\eqref{eq:151.6}中圈图数所作的计数，并非对任何圈图都正确。例如，一对等同圈图在和式中不出现两次，而是1次。类似地，在\eqref{eq:151.7}式中每个圈图出现2r次的结论并非对所有圈图正确。但是，产生的“反常”项在最后的表达式\eqref{eq:151.8}中消去了。完全的证明参看Sherman S.//J. Math. Phys. -1960. -V.1-P.202; -1963. -V.4-P.1213. -俄文版编者注}. 把 \eqref{eq:151.7} 代入 \eqref{eq:151.6}, 得
+% Source PDF p. 447
+\begin{equation*}\archiveformula{S = \exp \left[ - \sum_{r = 1}^{\infty} \sum_{k_{0}, l_{0}, \nu_{0}} \frac{x^{r}}{2 r} W_{r} \left(k_{0}, l_{0}, \nu_{0}\right) \right].}\tag{151.8}\label{eq:151.8}\end{equation*}
+
+从 \(W_{r}(k,l,\nu)\) 的定义有下列递推关系
+\begin{equation*}\archiveformula{\left. \begin{array}{r c l} W_{r + 1} (k, l, 1) & = & W_{r} (k - 1, l, 1) + \mathrm{e}^{- \frac{\mathrm{i} \pi}{4}} W_{r} (k, l - 1, 2) + \\ & & + 0 + \mathrm{e}^{\frac{\mathrm{i} \pi}{4}} W_{r} (k, l + 1, 4), \\ W_{r + 1} (k, l, 2) & = & \mathrm{e}^{\frac{\mathrm{i} \pi}{4}} W_{r} (k - 1, l, 1) + W_{r} (k, l - 1, 2) + \\ & & + \mathrm{e}^{- \frac{\mathrm{i} \pi}{4}} W_{r} (k + 1, l, 3) + 0, \\ W_{r + 1} (k, l, 3) & = & 0 + \mathrm{e}^{\frac{\mathrm{i} \pi}{4}} W_{r} (k, l - 1, 2) + \\ & & + W_{r} (k + 1, l, 3) + \mathrm{e}^{- \frac{\mathrm{i} \pi}{4}} W_{r} (k, l + 1, 4), \\ W_{r + 1} (k, l, 4) & = & \mathrm{e}^{- \frac{\mathrm{i} \pi}{4}} W_{r} (k - 1, l, 1) + 0 + \\ & & + \mathrm{e}^{\frac{\mathrm{i} \pi}{4}} W_{r} (k + 1, l, 3) + W_{r} (k, l + 1, 4). \end{array} \right\}}\tag{151.9}\label{eq:151.9}\end{equation*}
+
+构成这些关系式的方法是显然的；例如，作最后的第 \(r + 1\) 步，到达点 \(k, l, 1\) 时，可从左面，从下面，或者从上面，但是不可从右面； \(W_r\) 前的系数来自因子 \(\mathrm{e}^{\mathrm{i}\varphi / 2}\).
+
+用 \(\Lambda\) 表示方程组\eqref{eq:151.9}(含所有的 \(k,l\) ) 的系数矩阵, 可写
+\begin{equation*}\archiveformula{W_{r + 1} (k, l, \nu) = \sum_{k^{\prime}, l^{\prime}, \nu^{\prime}} \Lambda (k l \nu | k^{\prime} l^{\prime} \nu^{\prime}) W_{r} (k^{\prime}, l^{\prime}, \nu^{\prime}).}\end{equation*}
+
+根据构造这个方程组的方法, 可赋予这个矩阵一个直观图像: 点一步一步地在晶格中“游动”, 其每步从一格点到另一个的“转移概率”等于矩阵 \(\Lambda\) 的相应元; 事实上, 仅在 \(k\) 或 \(l\) 只改变 0 或 \(\pm 1\) 时矩阵元不为零, 即该点每一步只走过一条键. 很显然, 长度 \(r\) 的“转移概率”将取决于矩阵 \(\Lambda^r\). 特别是, 这个矩阵的对角分量将给出点走完长度为 \(r\) 的一圈后返回出发点的“概率”, 即与 \(W_r(k_0, l_0, \nu_0)\) 相等. 于是,
+\begin{equation*}\archiveformula{\operatorname{tr} \Lambda^{r} = \sum_{k_{0}, l_{0}, \nu_{0}} W_{r} (k_{0}, l_{0}, \nu_{0}).}\end{equation*}
+与\eqref{eq:151.7}比较,得
+\begin{equation*}\archiveformula{f_{r} = \frac{1}{2 r} \mathrm{tr} \Lambda^{r} = \frac{1}{2 r} \sum_{i} \lambda_{i}^{r},}\end{equation*}
+式中 \(\lambda_{i}\) 是矩阵 \(\Lambda\) 的本征值. 把这个表达式代入\eqref{eq:151.8}并置换 \(i\) 和 \(r\) 的求和次序, 得
+\begin{equation*}\archiveformula{\begin{array}{r l} S = \exp \left(- \frac{1}{2} \sum_{i} \sum_{r = 1}^{\infty} \frac{1}{r} x^{r} \lambda_{i}^{r}\right) & = \exp \left[ \frac{1}{2} \sum_{i} \ln (1 - x \lambda_{i}) \right] = \\ & = \prod_{i} \sqrt{1 - x \lambda_{i}}. \end{array}}\tag{151.10}\label{eq:151.10}\end{equation*}
+
+借助于如下傅里叶变换转到其它表示后矩阵 \(\Lambda\) 很容易对指标 k, l 对角化：
+% Source PDF p. 448
+\begin{equation*}\archiveformula{W_{r} (p, q, \nu) = \sum_{k, l = 0}^{L} \exp \left[ - \frac{2 \pi \mathrm{i}}{L} (p k + q l) \right] W_{r} (k, l, \nu).}\end{equation*}
+
+对方程组\eqref{eq:151.9}两边取傅里叶分量后,其中每个方程都只含指标为p,q的 \(W_{r}(p,q,\nu)\),即矩阵相对于p,q为对角的.对于给定的p,q,其矩阵元等于
+\begin{equation*}\archiveformula{\Lambda (p q \nu | p q \nu^{\prime}) = \left( \begin{array}{c c c c} \varepsilon^{- p} & \alpha^{- 1} \varepsilon^{- q} & 0 & \alpha \varepsilon^{q} \\ \alpha \varepsilon^{- p} & \varepsilon^{- q} & \alpha^{- 1} \varepsilon^{p} & 0 \\ 0 & \alpha \varepsilon^{- q} & \varepsilon^{p} & \alpha^{- 1} \varepsilon^{q} \\ \alpha^{- 1} \varepsilon^{- p} & 0 & \alpha \varepsilon^{p} & \varepsilon^{q} \end{array} \right),}\end{equation*}
+式中
+\begin{equation*}\archiveformula{\alpha = \mathrm{e}^{\mathrm{i} \pi / 4}, \quad \varepsilon = \mathrm{e}^{2 \pi \mathrm{i} / L}.}\end{equation*}
+
+对于给定的 \(p, q\) ，简单的计算给出
+\begin{equation*}\archiveformula{\begin{array}{r l} \prod_{i = 1}^{4} (1 - x \lambda_{i}) & = \det (\delta_{\nu \nu^{\prime}} - x \Lambda_{\nu \nu^{\prime}}) \\ & = (1 + x^{2})^{2} - 2 x (1 - x^{2}) \left(\cos \frac{2 \pi p}{L} + \cos \frac{2 \pi q}{L}\right). \end{array}}\end{equation*}
+
+于是，由\eqref{eq:151.3}和\eqref{eq:151.10}，最终得配分函数：
+\begin{equation*}\archiveformula{\begin{array}{r l} Z & = 2^{N} \left(1 - x^{2}\right)^{- N} \times \prod_{p, q = 0}^{L} \left[ \left(1 + x^{2}\right)^{2} - \right. \\ & \left. - 2 x \left(1 - x^{2}\right) \left(\cos \frac{2 \pi p}{L} + \cos \frac{2 \pi q}{L}\right) \right]^{1 / 2}. \end{array}}\tag{151.11}\label{eq:151.11}\end{equation*}
+
+热力学势\footnote{在所考虑的模型中,温度只影响偶极子的取向有序,但不影响其间距(晶格的“热膨胀系数”等于零).在这种情形下,自由能和热力学势并无实质性差别.}
+\begin{equation*}\archiveformula{\begin{array}{r l} \Phi & = - T \ln Z = - N T \ln 2 + N T \ln (1 - x^{2}) - \\ & - \frac{1}{2} T \sum_{p, q = 0}^{L} \ln \left[ (1 + x^{2})^{2} - 2 x (1 - x^{2}) \left(\cos \frac{2 \pi p}{L} + \cos \frac{2 \pi q}{L}\right) \right] \end{array}}\end{equation*}
+或者,将求和变换为积分,得
+\begin{equation*}\archiveformula{\begin{array}{r l} \Phi & = - N T \ln 2 + N T \ln (1 - x^{2}) - \\ & - \frac{N T}{2 (2 \pi)^{2}} \iint_{0}^{2 \pi} \ln [ (1 + x^{2})^{2} - 2 x (1 - x^{2}) (\cos \omega_{1} + \cos \omega_{2}) ] d \omega_{1} d \omega_{2}, \end{array}}\tag{151.12}\label{eq:151.12}\end{equation*}
+
+此处仍记 \(x = \tanh(J/T)\).
+
+现在我们考察这个表达式. 在被积式对数宗量可变为零的 \(x\) 值处, 函数 \(\Phi(T)\) 有奇点. 作为 \(\omega_{1}\) 和 \(\omega_{2}\) 的函数, 这个宗量在 \(\cos \omega_{1} = \cos \omega_{2} = 1\) 时为极小, 这
+
+% Source PDF p. 449
+时它等于
+\begin{equation*}\archiveformula{\left(1 + x^{2}\right)^{2} - 4 x \left(1 - x^{2}\right) = \left(x^{2} + 2 x - 1\right)^{2}.}\end{equation*}
+
+这个表达式仅对于 \(x\) 的一个（正）值 \(x_{\mathrm{c}} = \sqrt{2} - 1\) 有最小值为零；相应的温度 \(T_{\mathrm{c}}\) \(\left(\tanh \frac{J}{T_{\mathrm{c}}} = x_{\mathrm{c}}\right)\) 为相变点.
+
+\(\Phi(T)\) 在相变点的附近按 \(t = T - T_{c}\) 幂次的展开, 除规则部分外还含有奇异项. 在这里我们只对奇异项感兴趣 (规则部分直接用它在 \(t = 0\) 时的值取代). 为求得奇异项的形式, 把 \eqref{eq:151.12} 中的对数宗量在其最小值附近按 \(\omega_{1}, \omega_{2}\) 和 \(t\) 的幂次展开后, 该积分取如下形式
+\begin{equation*}\archiveformula{\iint_{0}^{2 \pi} \ln \left[ c_{1} t^{2} + c_{2} \left(\omega_{1}^{2} + \omega_{2}^{2}\right) \right] d \omega_{1} d \omega_{2},}\end{equation*}
+式中 \(c_{1}, c_{2}\) 是常数. 积分之后得, 在相变点附近热力学势形为
+\begin{equation*}\archiveformula{\Phi \approx a + \frac{1}{2} b (T - T_{\mathrm{c}})^{2} \ln | T - T_{\mathrm{c}} |,}\tag{151.13}\label{eq:151.13}\end{equation*}
+式中 \(a, b\) 仍为常数（且 \(b > 0\) ）。热力学势本身在相变点连续，而热容按如下规律变为无穷大：
+\begin{equation*}\archiveformula{C \approx - b T_{\mathrm{c}} b \ln | T - T_{\mathrm{c}} |,}\tag{151.14}\label{eq:151.14}\end{equation*}
+
+它在相变点的两边是对称的.
+
+在这个模型中, 序参量 \(\eta\) 由格点平均偶极矩(晶格的自发极化)充当, 它在相变点以下不为零, 而在以上为零. 这个量与温度的依赖关系也可以定下; 在相变点附近, 序参量按如下规律趋近于零
+\begin{equation*}\archiveformula{\eta = \text{\text{常数}} \cdot (T_{\mathrm{c}} - T)^{1 / 8}}\tag{151.15}\label{eq:151.15}\end{equation*}
+
+(L. Onsager, 1947).
+
+关联函数定义为两个格点偶极矩涨落的乘积的平均值. 关联半径可证实在 \(T \to T_{\mathrm{c}}\) 时按规律 \(1 / |T - T_{\mathrm{c}}|\) 趋于无穷大, 而在 \(T = T_{\mathrm{c}}\) 处, 关联函数随距离按如下规律减小
+\begin{equation*}\archiveformula{\left\langle \Delta \sigma_{k l} \Delta \sigma_{m n} \right\rangle \propto \left[ (k - m)^{2} + (l - n)^{2} \right]^{- 1 / 8}.}\end{equation*}
+
+这些结果,以及解决该模型在外场中性质问题的结果,表明在相变点附近其行为满足标度不变性假设的要求.这时临界指数有下列值:
+\begin{equation*}\archiveformula{\begin{array}{l} \alpha = 0, \quad \beta = 1 / 8, \quad \gamma = 7 / 4, \quad \delta = 15, \quad \varepsilon = 0, \\ \mu = 8 / 15, \quad \nu = 1, \quad \zeta = 1 / 4 \end{array}}\tag{151.16}\label{eq:151.16}\end{equation*}
+
+(指数 \(\zeta\) 根据 \eqref{eq:148.7} 取 d=2 定)\footnote{值得提醒(参看\eqref{eq:148.11}后的脚注)，至于临界指数，零指数也对应于对数增长.}.

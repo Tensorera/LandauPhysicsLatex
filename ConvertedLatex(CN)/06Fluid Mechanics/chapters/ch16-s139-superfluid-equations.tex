@@ -1,0 +1,117 @@
+\setcounter{section}{138}\section{超流体动力学方程组}\label{sec:139}
+
+% Source PDF p. 594
+我们现在推导宏观 (唯象) 描述氦 II 流动的封闭的流体动力学方程组. 根据前面的讨论, 流动在每一个点都由两个速度 \(v_{s}\) 和 \(v_{n}\) 描述, 而不像通常的流体动力学中那样只由一个速度描述, 我们需要列出相应的运动方程. 结果表明, 只要从伽利略相对性原理和必须成立的守恒定律所要求的条件出发 (还利用由方程 \eqref{eq:137.1} 和 \eqref{eq:137.2} 表示的运动性质), 就可以唯一地得到所需的运动方程组.
+
+应当注意, 当流动速度足够高时, 氦 II 实际上会丧失超流动性. 由于这种临界速度现象, 只有当速度 \(v_{\mathrm{s}}\) 和 \(v_{\mathrm{n}}\) 不太大时, 超流氦的流体动力学方程组才有实际的物理意义\footnote{根据微观理论已经可以推出, 在超流流动中存在极限速度. 在氦 II 中, 元激发能谱的具体形式导致朗道超流动性条件在速度很大时遭到破坏 (见第九卷 §23). 但是, 实际观测到的临界速度远小于这个极限值, 并且与流动的具体条件有关 (例如, 与较大区域内的流动相比, 沿毛细管或窄缝的流动具有更大的临界速度). 这些现象的物理本质在于量子涡环的产生. 当圆柱形容器内的液氦发生转动时, 就会出现这种类型的涡丝 (但是是直线涡丝, 见第九卷 §29). 本章不考虑这些现象.}. 尽管如此, 我们首先还是在不对速度 \(v_{\mathrm{s}}\) 和 \(v_{\mathrm{n}}\) 作任何假设的情况下推导这些方程, 因为如果忽略速度的高次幂项, 就不可能从守恒定律出发合理地推导方程. 在最终得到这些方程之后, 我们再过渡到有物理意义的小速度情形.
+
+用字母 j 表示流体的质量流密度, 这个量也是单位体积流体的动量 (请对比 218 页的脚注). 我们把 j 写为两项之和的形式:
+\begin{equation*}\archiveformula{\boldsymbol{j} = \rho_{\mathrm{s}} \boldsymbol{v}_{\mathrm{s}} + \rho_{\mathrm{n}} \boldsymbol{v}_{\mathrm{n}},}\tag{139.1}\label{eq:139.1}\end{equation*}
+
+% Source PDF p. 595
+每一项分别与超流流动和正常流动的质量流有关. 系数 \(\rho_{\mathrm{s}}\) 和 \(\rho_{\mathrm{n}}\) 可以称为流体的超流密度和正常密度, 两者之和是氦 II 的实际密度 \(\rho\):
+\begin{equation*}\archiveformula{\rho = \rho_{\mathrm{s}} + \rho_{\mathrm{n}}.}\tag{139.2}\label{eq:139.2}\end{equation*}
+
+当然, 量 \(\rho_{\mathrm{s}}\) 和 \(\rho_{\mathrm{n}}\) 都是温度的函数. 在绝对零度下, \(\rho_{\mathrm{n}}\) 为零, 这时氦 II 是 “完全超流体”\footnote{如果氦 II 含有杂质 (一般是同位素 \({}^{3}He\) ), 则 \(\rho_{n}\) 在绝对零度下也不为零.}, 而在 \(\lambda\) 点, \(\rho_{\mathrm{s}}\) 为零, 这时氦 II 是 “完全正常流体”.
+
+密度 \(\rho\) 和质量流 \(j\) 应当满足表示质量守恒定律的连续性方程
+\begin{equation*}\archiveformula{\frac{\partial \rho}{\partial t} + \operatorname{div} \boldsymbol{j} = 0.}\tag{139.3}\label{eq:139.3}\end{equation*}
+
+动量守恒定律可以表示为以下形式的方程:
+\begin{equation*}\archiveformula{\frac{\partial j_{i}}{\partial t} + \frac{\partial \Pi_{i k}}{\partial x_{k}} = 0,}\tag{139.4}\label{eq:139.4}\end{equation*}
+式中 \(\Pi_{ik}\) 是动量流密度张量.
+
+我们暂不讨论流体中的耗散过程, 所以流动是可逆的, 流体的熵因而也必须守恒. 注意到熵流为 \(\rho s v_{n}\), 我们把熵守恒方程写为以下形式:
+\begin{equation*}\archiveformula{\frac{(\partial \rho s)}{\partial t} + \operatorname{div} (\rho s \boldsymbol{v}_{\mathrm{n}}) = 0.}\tag{139.5}\label{eq:139.5}\end{equation*}
+
+有了方程 \eqref{eq:139.3}—\eqref{eq:139.5}，必须再补充一个方程，以便确定速度 \(v_{s}\) 对时间的导数。这个方程应当保证流动的有势性不随时间而改变，这意味着 \(v_{s}\) 的导数应当表示为某个标量的梯度。我们据此写出该方程：
+\begin{equation*}\archiveformula{\frac{\partial \pmb {v}_{s}}{\partial t} + \nabla \left(\frac{v_{s}^{2}}{2} + \mu\right) = 0,}\tag{139.6}\label{eq:139.6}\end{equation*}
+式中 \(\mu\) 为某个标量.
+
+当然, 只有在得到暂未确定的 \(\Pi_{ik}\) 和 \(\mu\) 的形式之后, 方程 \eqref{eq:139.4} 和 \eqref{eq:139.6} 才有实际意义. 为此, 必须利用能量守恒定律和基于伽利略相对性原理的一些结果, 即必须要求流体动力学方程 \eqref{eq:139.3}—\eqref{eq:139.6} 能够使由以下方程表示的能量守恒定律自动成立:
+\begin{equation*}\archiveformula{\frac{\partial E}{\partial t} + \operatorname{div} Q = 0,}\tag{139.7}\label{eq:139.7}\end{equation*}
+其中 E 为流体的体积能, Q 为能流密度. 当两种同时发生的流动的相对速度 \(v_{n} - v_{s}\) 具有给定值时, 根据伽利略相对性原理就能够确定所有的量对一个速度 \((v_{s})\) 的依赖关系.
+
+% Source PDF p. 596
+除了原有坐标系 K, 我们再引入一个坐标系 \(K_{0}\), 使超流流动中所研究的流体微元的速度为零. 坐标系 \(K_{0}\) 相对于坐标系 K 运动, 其速度等于原有坐标系中的超流流动速度. 所有的量在坐标系 K 和 \(K_{0}\) 中的值之间的关系 (坐标系 \(K_{0}\) 中的值用下标 0 加以区别), 由众所周知的以下力学变换公式给出\footnote{这些公式是伽利略相对性原理的直接推论, 所以对于任何具体坐标系均成立. 例如, 如果研究普通流体, 就可以得到这些方程. 在普通的流体动力学中, 动量流密度张量为 \(\Pi_{ik} = \rho v_i v_k + p \delta_{ik}\). 坐标系 \(K\) 中的流体速度 \(\pmb{v}\) 与坐标系 \(K_0\) 中的流体速度 \(\pmb{v}_0\) 之间的关系为 \(\pmb{v} = \pmb{v}_0 + \pmb{u}\), 其中 \(\pmb{u}\) 是坐标系 \(K_0\) 相对于坐标系 \(K\) 的速度. 代入 \(\Pi_{ik}\) 后得到}:
+\begin{equation*}\archiveformula{\begin{array}{r l} & {\pmb {j} = \rho \pmb {v}_{\mathrm{s}} + \pmb {j}_{0},} \\ & {E = \frac{\rho v_{\mathrm{s}}^{2}}{2} + \pmb {j}_{0} \cdot \pmb {v}_{\mathrm{s}} + E_{0},} \\ & {\pmb {Q} = \left(\frac{\rho v_{\mathrm{s}}^{2}}{2} + \pmb {j}_{0} \cdot \pmb {v}_{\mathrm{s}} + E_{0}\right) \pmb {v}_{\mathrm{s}} + \frac{v_{\mathrm{s}}^{2}}{2} \pmb {j}_{0} + \pmb {\Pi}_{0} \cdot \pmb {v}_{\mathrm{s}} + \pmb {Q}_{0},} \\ & {\pmb {\Pi}_{i k} = \rho v_{\mathrm{si}} v_{\mathrm{sk}} + v_{\mathrm{si}} j_{0 k} + v_{\mathrm{sk}} j_{0 i} + \pmb {\Pi}_{0 i k}} \end{array}}\tag{139.8}\label{eq:139.8}\end{equation*}
+
+(这里 \(\Pi_{0}\cdot v_{s}\) 表示分量为 \(\Pi_{0ik}v_{sk}\) 的矢量).
+
+在坐标系 \(K_{0}\) 中, 所讨论的流体微元只有一种运动——速度为 \(\pmb{v}_{\mathrm{n}} - \pmb{v}_{\mathrm{s}}\) 的正常流动. 所以, 与这个坐标系有关的量 \(\pmb{j}_{0}, E_{0}, Q_{0}, \Pi_{0ik}\) 只能依赖于速度差 \(\pmb{v}_{\mathrm{n}} - \pmb{v}_{\mathrm{s}}\), 而不能单独依赖于每一个速度 \(\pmb{v}_{\mathrm{n}}, \pmb{v}_{\mathrm{s}}\). 特别地, 矢量 \(\pmb{j}_{0}\) 和 \(Q_{0}\) 应当指向矢量 \(\pmb{v}_{\mathrm{n}} - \pmb{v}_{\mathrm{s}}\) 的方向. 因此, 当 \(\pmb{v}_{\mathrm{n}} - \pmb{v}_{\mathrm{s}}\) 给定时, 公式 \eqref{eq:139.8} 就确定了待求各量对 \(\pmb{v}_{\mathrm{s}}\) 的依赖关系.
+
+我们把能量 \(E_{0}\) 看做 \(\rho, s\) 和单位体积流体的动量 \(j_{0}\) 的函数, 它满足热力学关系式
+\begin{equation*}\archiveformula{\mathrm{d} E_{0} = \mu \mathrm{d} \rho + T \mathrm{d} (\rho s) + \left(\boldsymbol{v}_{\mathrm{n}} - \boldsymbol{v}_{\mathrm{s}}\right) \cdot \mathrm{d} \boldsymbol{j}_{0},}\tag{139.9}\label{eq:139.9}\end{equation*}
+式中 \(\mu\) 为化学势 (单位质量流体的热力学势). 前两项对应于静止流体在等容条件下 (这里是单位体积下) 的通常的热力学关系式, 而最后一项表示, 能量对动量的导数是运动速度. 动量 \(j_0\) (坐标系 \(K_0\) 中的质量流密度) 显然就是
+\begin{equation*}\archiveformula{\boldsymbol{j}_{0} = \rho_{\mathrm{n}} (\boldsymbol{v}_{\mathrm{n}} - \boldsymbol{v}_{\mathrm{s}})}\end{equation*}
+
+(这时, \eqref{eq:139.8} 中的第一个公式与 \eqref{eq:139.1} 相同).
+
+进一步的计算过程如下. 把\eqref{eq:139.8}中的 \(E\) 和 \(\pmb{Q}\) 代入能量守恒方程\eqref{eq:139.7}, 并且利用\eqref{eq:139.9}把导数 \(\partial E_0 / \partial t\) 通过 \(\rho, \rho s\) 和 \(\pmb{j}_0\) 的导数表示出来. 然后利用流体动力学方程 \eqref{eq:139.3}—\eqref{eq:139.6} 消去全部对时间的导数 \((\dot{\rho}, \dot{v}_{s}\) 等). 计算相当繁琐, 经过大量化简后得到以下结果:
+
+\archivenote{\(\Pi_{ik} = p\delta_{ik} + \rho v_{0i}v_{0k} + \rho v_{0i}u_k + \rho u_i v_{0k} + \rho u_i u_k.\)}
+
+\archivenote{引入 \(\Pi_{0ik} = p\delta_{ik} + \rho v_{0i}v_{0k}\) 和 \(j_0 = \rho v_0\) ，就得到张量 \(\Pi_{ik}\) 的上述变换公式．用类似方法可以得到其余公式.}
+
+% Source PDF p. 597
+\begin{equation*}\archiveformula{\begin{array}{r l} & {- \Pi_{0 i k} \frac{\partial v_{\mathbf{s} i}}{\partial x_{k}} + w_{i} \frac{\partial}{\partial x_{k}} \Pi_{0 i k} + p \operatorname{div} \pmb {v}_{\mathbf{s}} - \pmb {w} \nabla p + \rho_{\mathbf{n}} \pmb {w} \cdot (\pmb {w} \cdot \nabla) \pmb {v}_{\mathbf{n}}} \\ & {\qquad + \operatorname{div} [ \pmb {w} (T \rho s + \rho_{\mathbf{n}} \mu) ] + (\rho_{\mathbf{n}} - \rho s) \pmb {w} \cdot \nabla (\varphi - \mu) = \operatorname{div} Q_{0},} \end{array}}\end{equation*}
+这里暂时用 \(\varphi\) 表示 \eqref{eq:139.6} 中的标量 \((\mu)\), 为简洁起见引入了记号 \(w = v_{n} - v_{s}\), 此外还引入了记号
+\begin{equation*}\archiveformula{p = - E_{0} + T \rho s + \mu \rho + \rho_{\mathrm{n}} (\pmb {v}_{\mathrm{n}} - \pmb {v}_{\mathrm{s}})^{2},}\tag{139.10}\label{eq:139.10}\end{equation*}
+
+其意义将在下面加以解释. 该能量守恒方程必须恒成立, 并且 \(Q_{0}, \Pi_{0}, \varphi\) 必须只依赖于热力学变量和速度 \(\pmb{w}\), 而不依赖于这些量的梯度 (因为我们不考虑耗散过程). 这些条件唯一地确定了 \(Q_{0}, \Pi_{0}, \varphi\) 的表达式.
+
+首先应取 \(\varphi = \mu\) ，即方程 \eqref{eq:139.6} 中的标量就是按照 \eqref{eq:139.9} 定义的化学势 (所以我们在前面用字母 \(\mu\) 表示它). 对于其余各量, 应取
+\begin{equation*}\archiveformula{\begin{array}{c} \boldsymbol{Q}_{0} = (T \rho s + \rho_{\mathrm{n}} \mu) \boldsymbol{w} + \rho_{\mathrm{n}} w^{2} \boldsymbol{w}, \\ \Pi_{0 i k} = p \delta_{i k} + \rho_{\mathrm{n}} w_{i} w_{k}. \end{array}}\end{equation*}
+
+现在, 把这些表达式代入公式 \eqref{eq:139.8}, 就得到能流密度和动量流密度张量的最终表达式:
+\begin{equation*}\archiveformula{\pmb {Q} = \left(\mu + \frac{v_{\mathrm{s}}^{2}}{2}\right) \pmb {j} + T \rho s \pmb {v}_{\mathrm{n}} + \rho_{\mathrm{n}} \pmb {v}_{\mathrm{n}} [ \pmb {v}_{\mathrm{n}} \cdot (\pmb {v}_{\mathrm{n}} - \pmb {v}_{\mathrm{s}}) ],}\tag{139.11}\label{eq:139.11}\end{equation*}
+\begin{equation*}\archiveformula{\Pi_{i k} = \rho_{\mathrm{n}} v_{\mathrm{ni}} v_{\mathrm{nk}} + \rho_{\mathrm{s}} v_{\mathrm{si}} v_{\mathrm{sk}} + p \delta_{i k}.}\tag{139.12}\label{eq:139.12}\end{equation*}
+
+表达式 \eqref{eq:139.12} 的形式是普通流体动力学公式 \(\Pi_{ik} = \rho v_i v_k + p \delta_{ik}\) 的自然推广。这时，由公式 \eqref{eq:139.10} 定义的量 \(p\) 自然可以看做流体的压强。在完全静止的流体中，表达式自然与通常的定义一致，因为 \(\Phi = \mu \rho\) 是单位体积流体的通常的热力学势\footnote{对于静止介质, 在热力学中通常把压强定义为作用在单位面积上的平均力. 尽管如此, 在普通的流体动力学中 (如果不考虑耗散过程), 因为总是可以选取使所讨论的流体微元处于静止状态的坐标系, 所以关于压强概念的定义不会出现问题. 但是在超流体动力学中, 通过坐标系的适当选取, 只能在两个同时发生的运动中消去一个, 所以根本无法采用通常的压强定义.}。
+
+\archivenote{\(p = -\frac{\partial(E_0V)}{\partial V},\)}
+
+\archivenote{我们还指出, 表达式 \eqref{eq:139.10} 也对应于压强的如下定义: 它是流体总能量的导数}
+
+\archivenote{并且求导运算是在流体的总质量 \(\rho V\) ，总熵 \(\rho sV\) 和相对运动总动量 \(\rho wV\) 均取给定值的条件下进行的。}
+
+% Source PDF p. 598
+方程 \eqref{eq:139.3}—\eqref{eq:139.6} 以及 \(j\) 和 \(\Pi_{ik}\) 的定义 \eqref{eq:139.1}, \eqref{eq:139.12} 就是所寻求的封闭的超流体动力学方程组. 这个方程组非常复杂, 其首要原因在于, 方程中的量 \(\rho_{\mathrm{s}},\allowbreak \rho_{\mathrm{n}},\allowbreak \mu,\allowbreak s\) 不仅是热力学变量 \(p\) 和 \(T\) 的函数, 而且是两种运动速度差的平方 \(w^{2} = (\boldsymbol{v}_{\mathrm{n}} - \boldsymbol{v}_{\mathrm{s}})^{2}\) 的函数. 后者是一个标量, 它是参考系的伽利略变换和流体整体的旋转变换下的不变量. 这个量是超流体的一个特征量, 在热力学平衡态下绝不应当为零, 并且应当与 \(p\) 和 \(T\) 一起出现在流体的状态方程中.
+
+但是, 当速度不太大时 (假设速度与第二声的传播速度之比是小量, 这是在物理上感兴趣的情形, 见 \hyperref[sec:141]{\S~141}), 上述方程将大为简化.
+
+在这种情形下, 首先可以忽略 \(\rho_{\mathrm{s}}\) 和 \(\rho_{\mathrm{n}}\) 对 \(\pmb{w}\) 的依赖关系, 于是质量流 \(\pmb{j}\) 的表达式 \eqref{eq:139.1} 在本质上给出了这个量按 \(\pmb{v}_{\mathrm{n}}\) 和 \(\pmb{v}_{\mathrm{s}}\) 的幂级数展开式中的首项. 方程中的其余热力学量也应当按速度的幂级数展开.
+
+取表达式 \eqref{eq:139.10} 的微分并利用 \eqref{eq:139.9}, 我们得到化学势的微分的以下表达式:
+\begin{equation*}\archiveformula{\mathrm{d} \mu = - s \mathrm{d} T + \frac{1}{\rho} \mathrm{d} p - \frac{\rho_{\mathrm{n}}}{\rho} \pmb {w} \cdot \mathrm{d} \pmb {w}.}\tag{139.13}\label{eq:139.13}\end{equation*}
+由此可见， \(\mu\) 按 w 的幂级数展开式的头两项具有以下形式：
+\begin{equation*}\archiveformula{\mu (p, T, w) \approx \mu (p, T) - \frac{\rho_{\mathrm{n}}}{2 \rho} w^{2},}\tag{139.14}\label{eq:139.14}\end{equation*}
+
+其右边包含静止流体的普通化学势 \(\mu(p, T)\) 和密度 \(\rho(p, T)\). 对温度和压强求导, 从这个表达式求出熵和密度的相应展开式:
+\begin{equation*}\archiveformula{\begin{array}{l} {s (p, T, \boldsymbol{w}) \approx s (p, T) + \frac{w^{2}}{2} \frac{\partial}{\partial T} \frac{\rho_{\mathrm{n}}}{\rho},} \\ {\rho (p, T, \boldsymbol{w}) \approx \rho (p, T) + \frac{\rho^{2} w^{2}}{2} \frac{\partial}{\partial p} \frac{\rho_{\mathrm{n}}}{\rho}.} \end{array}}\tag{139.15}\label{eq:139.15}\end{equation*}
+
+应当把这些表达式代入流体动力学方程，从而得到精确到速度二阶项的方程(在 j 中考虑 \(\rho_{s}\) 和 \(\rho_{n}\) 对 \(w^{2}\) 的依赖关系只会给出三阶小量)\footnote{必须指出, 如果把 \(\rho_{s}\) 看做 \(p\) 和 \(T\) 的给定函数, 则相应流体动力学方程组在 \(\lambda\) 点附近可能不再适用. 其实, 在接近这个点时 (就像在接近任何二级相变点时那样), 序参量达到平衡值所需的弛豫时间及其涨落的关联半径无限增长. 而在超流体 \({}^{4}\mathrm{He}\) 中, 凝聚态波函数起序参量的作用, 其模的平方确定 \(\rho_{s}\) (见第四卷 §26, \hyperref[sec:28]{\S~28}; 关于超流体中的弛豫, 见第十卷 §103). 带有给定函数 \(\rho_{s}(p, T)\) 的流体动力学方程只适用于流动的特征距离和特征时间分别远大于关联半径和弛豫时间的情况. 在相反情况下, 封闭的运动方程组还应当包括用来确定 \(\rho_{s}\) 的方程. 见: Гинзбург В. Л., Собянин А. А. Усп. физ. наук. 1976, 120: 153 (Ginzburg V. L., Sobyanin A. A. Sov. Phys. Usp. 1977, 19: 773); Ginzburg V. L., Sobyanin A. A. J. Low Temp. Phys. 1982, 49: 507.}.
+
+在下一节中将在流体动力学方程中引入耗散项，以便考虑超流体中的耗散过程。但这里先给出这些方程的边界条件。
+
+% Source PDF p. 599
+首先, 在任何 (静止的) 固体表面上, 质量流 \(j\) 的垂直分量应当为零. 为了说明 \(\pmb{v}_{\mathbf{n}}\) 的边界条件, 应当记住, 正常流动其实是一种基本的热激发“气体”的流动. 在沿固体表面的流动中, 激发量子与固体表面发生相互作用, 在宏观上必须把它描述为正常流体对固体表面的“黏附”作用, 这类似于普通黏性流体的情况. 换言之, 速度 \(\pmb{v}_{\mathbf{n}}\) 在固体表面上的切向分量应当为零.
+
+如果考虑 \(v_{n}\) 在固体表面上的垂直分量，则应当注意，激发量子可以被固体表面吸收或发射，而这相当于流体和固体之间的传热。所以，速度 \(v_{n}\) 在固体表面上的垂直分量不一定等于零。边界条件只要求热流在固体表面上的垂直分量是连续的。温度在边界上有间断，其间断值正比于热流： \(\Delta T = Kq\) ，式中的比例系数 K 与流体的性质和固体的性质都有关。这种间断的产生，是由氦 II 中的独特传热性质引起的。固体与流体之间的全部热阻都集中在紧贴固体表面的一层流体中，因为流体中的对流传热几乎没有任何热阻。所以，引起热流的全部温度下降几乎都出现于固体表面本身。
+
+上述边界条件的一个有趣的性质是，固体与运动流体之间的热交换会引起作用于固体表面的切向力。如果 \(x\) 轴指向固体表面的法线方向，而 \(y\) 轴指向切线方向，则单位面积上的切向力等于动量流张量的分量 \(\Pi_{xy}\) 。注意到在固体表面上应当有
+\begin{equation*}\archiveformula{j_{x} = \rho_{\mathrm{n}} v_{\mathrm{nx}} + \rho_{\mathrm{s}} v_{\mathrm{sx}} = 0,}\end{equation*}
+
+我们求出这个力的非零表达式
+\begin{equation*}\archiveformula{\Pi_{x y} = \rho_{\mathrm{s}} v_{\mathrm{sx}} v_{\mathrm{sy}} + \rho_{\mathrm{n}} v_{\mathrm{nx}} v_{\mathrm{ny}} = \rho_{\mathrm{n}} v_{\mathrm{nx}} (v_{\mathrm{ny}} - v_{\mathrm{sy}}).}\end{equation*}
+
+引入热流 \(q = \rho s T v_{n}\) ，可以把这个力的形式改写为
+\begin{equation*}\archiveformula{\Pi_{x y} = \frac{\rho_{\mathrm{n}}}{\rho s T} q_{x} (v_{\mathrm{ny}} - v_{\mathrm{sy}}),}\tag{139.16}\label{eq:139.16}\end{equation*}
+式中 \(q_{x}\) 是从固体进入流体的热流, 它在固体表面上是连续的.
+
+当固体表面与流体之间没有传热时, \(\pmb{v}_{\mathbf{n}}\) 在固体表面上的垂直分量也等于零. 边界条件 \(j_{x} = 0\) 和 \(\pmb{v}_{\mathbf{n}} = 0\) ( \(x\) 轴指向固体表面的法线方向) 等价于条件 \(v_{sx} = 0\) 和 \(\pmb{v}_{\mathbf{n}} = 0\). 换言之, 在这种情形下, 对于 \(\pmb{v}_{\mathbf{s}}\) 得到理想流体的通常的边界条件, 对于 \(\pmb{v}_{\mathbf{n}}\) 得到黏性流体的边界条件.
+
+最后, 我们稍微讨论一下液氦 \({}^{4}He\) 与其他物质 (实际上是同位素 \({}^{3}He\) ) 的混合物的流体动力学. 除了表示质量守恒、动量守恒、熵守恒以及超流流动有势性的方程, 封闭的流体动力学方程组还应当包括表示混合流体中单独每一种物质守恒的方程, 其形式为
+\begin{equation*}\archiveformula{\frac{\partial(\rho c)}{\partial t} + \operatorname{div} i = 0,}\end{equation*}
+% Source PDF p. 600
+式中 c 为 \({}^{3}He\) 在混合流体中的浓度, 而 i 是其质量流密度. 但是, 只有在质量流密度 i 的表达式已知的情况下, 根据各守恒定律和伽利略不变性所要求的条件才足以确定所有方程的形式. 该表达式得自以下论断: 杂质 ( \({}^{3}He\) ) 只参与正常流动, 即 \(i = \rho cv_{n}\) ①.

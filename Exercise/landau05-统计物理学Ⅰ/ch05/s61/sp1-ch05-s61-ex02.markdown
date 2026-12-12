@@ -1,0 +1,95 @@
+## 题面
+
+> [中文第 5 卷 · §61 · 第 2 题 · 原书 PDF 第 173 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch05-ex-s61-problems.tex) / [英文第 5 卷 · §61 · 第 2 题 · 原书 PDF 第 197 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch05-ex-s61-problems.tex)
+
+求超相对论性简并理想电子气的热容。取温度为能量单位。
+
+## 解答
+
+### 解题思路
+
+简并时只有费米面附近宽度约为 $T$ 的能区对热容有主要贡献。先由超相对论色散求态密度，再对巨热力势作低温展开，从熵求出固定粒子数、固定体积的热容。
+
+### 巨热力势的低温展开
+
+在典型占据动量远大于 $mc$ 时，取单电子能量 $\varepsilon=cp$。计入两种自旋态，体积 $V$ 内的态数和态密度为
+
+$$
+d\mathcal N=\frac{Vp^2}{\pi^2\hbar^3}\,dp,
+\qquad
+D(\varepsilon)=\frac{V\varepsilon^2}{\pi^2(\hbar c)^3}.
+$$
+
+记化学势为 $\mu$。将巨热力势积分分部积分，得到
+
+$$
+\begin{aligned}
+\Omega
+&=-T\int_0^\infty D(\varepsilon)
+\ln\!\left(1+e^{(\mu-\varepsilon)/T}\right)d\varepsilon\\
+&=-\frac{V}{3\pi^2(\hbar c)^3}
+\int_0^\infty\frac{\varepsilon^3\,d\varepsilon}
+{e^{(\varepsilon-\mu)/T}+1}.
+\end{aligned}
+$$
+
+当 $T\ll\mu$ 时，索末菲展开把最后的积分写成零温的阶跃积分加上费米面附近的修正。对被积函数中的 $\varepsilon^3$，首项修正为 $(\pi^2 T^2/6)\,3\mu^2$，所以
+
+$$
+\Omega
+=\Omega_0(\mu,V)
+-\frac{V\mu^2T^2}{6(\hbar c)^3}+O(T^4),
+\qquad
+\Omega_0(\mu,V)=-\frac{V\mu^4}{12\pi^2(\hbar c)^3}.
+$$
+
+### 固定粒子数下的热容
+
+先在固定 $\mu,V$ 时对 $\Omega$ 求偏导，得熵
+
+$$
+S=-\left(\frac{\partial\Omega}{\partial T}\right)_{\mu,V}
+=\frac{V\mu^2}{3(\hbar c)^3}\,T+O(T^3).
+$$
+
+固定 $N,V$ 时，粒子数方程 $N=-(\partial\Omega/\partial\mu)_{T,V}$ 表明化学势相对零温值的修正从 $T^2$ 起。因此在熵的线性项中可以取 $\mu=\varepsilon_{\mathrm F}$，其中
+
+$$
+\varepsilon_{\mathrm F}=\hbar c\left(3\pi^2\frac NV\right)^{1/3}.
+$$
+
+利用 $C_V=T(\partial S/\partial T)_{N,V}$，得到低温主项
+
+$$
+\boxed{
+C_V\simeq \pi^2 N\frac{T}{\varepsilon_{\mathrm F}}
+=N\frac{(3\pi^2)^{2/3}}{3\hbar c}
+\left(\frac VN\right)^{1/3}T.
+}
+$$
+
+每个电子的热容为 $C_V/N$。线性温度依赖来自费米面处有限的态密度。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. Applying the formula (58.1) to the integral in (61.6), we find
+
+$$
+\Omega = \Omega_ {0} - \frac {(\mu T) ^ {2}}{6 (c \hbar) ^ {3}} V.
+$$
+
+Hence the entropy
+
+$$
+S = \frac {\mu^ {2}}{3 (c \hbar) ^ {3}} V T = N \frac {(3 \pi^ {2}) ^ {2 / 3}}{3 c \hbar} T \left(\frac {V}{N}\right) ^ {1 / 3}
+$$
+
+and the specific heat
+
+$$
+C = N \frac {(3 \pi^ {2}) ^ {2 / 3}}{3 c \hbar} \left(\frac {V}{N}\right) ^ {1 / 3} T.
+$$
+
+---

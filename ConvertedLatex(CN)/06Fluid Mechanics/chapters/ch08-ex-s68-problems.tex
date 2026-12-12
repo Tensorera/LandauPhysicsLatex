@@ -1,0 +1,50 @@
+\archiveproblems{习题}
+
+% Source PDF p. 315
+1. 设介质以速度分布 \(u(x, y, z)\) 作定常运动, 有声音在介质中传播, 并且处处都有 \(u \ll c\). 假设速度 \(\pmb{u}\) 仅在远大于声音波长的距离上才有显著变化, 求声线的形状.
+
+\noindent \textbf{解:} 把 \eqref{eq:68.1} 代入 \eqref{eq:67.4}, 就得到描述声线延伸的以下方程:
+\begin{equation*}\archiveformula{\dot{\boldsymbol{k}} = - (\boldsymbol{k} \cdot \nabla) \boldsymbol{u} - \boldsymbol{k} \times \operatorname{rot} \boldsymbol{u},}\end{equation*}
+\begin{equation*}\archiveformula{\dot{\boldsymbol{r}} \equiv \boldsymbol{v} = c \frac{\boldsymbol{k}}{k} + \boldsymbol{u}.}\end{equation*}
+
+我们利用这些方程来计算导数 \(\mathrm{d}(kv) / \mathrm{d}t\) ，精确到 \(\pmb{u}\) 的一阶项。在计算时还要利用等式
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \boldsymbol{u}}{\mathrm{d} t} \equiv \frac{\partial \boldsymbol{u}}{\mathrm{d} t} + (\boldsymbol{v} \cdot \nabla) \boldsymbol{u} = (\boldsymbol{v} \cdot \nabla) \boldsymbol{u} \approx \frac{c}{k} (\boldsymbol{k} \cdot \nabla) \boldsymbol{u}.}\end{equation*}
+
+结果是
+\begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} (k \boldsymbol{v}) = - k v \boldsymbol{n} \times \operatorname{rot} \boldsymbol{u},}\end{equation*}
+其中 \(\pmb{n}\) 是 \(\pmb{v}\) 方向上的单位矢量. 另一方面,
+\begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} (k v) = n \frac{\mathrm{d}}{\mathrm{d} t} (k v) + k v \frac{\mathrm{d} n}{\mathrm{d} t}.}\end{equation*}
+
+因为 \(\pmb{n}\) 与 \(\mathrm{d}\pmb{n} / \mathrm{d}t\) 互相垂直 (从 \(n\cdot n = 1\) 可知 \(\pmb {n}\cdot \dot{\pmb{n}} = 0\) ), 所以通过对比上面两个方程即可得出 \(\dot{\pmb{n}} = (\mathrm{rot}\pmb {u})\times \pmb{n}\). 引入声线微元的长度 \(\mathrm{d}l = c\mathrm{d}t\), 最终写出
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \boldsymbol{n}}{\mathrm{d} l} = \frac{1}{c} (\operatorname{rot} \boldsymbol{u}) \times \boldsymbol{n}.}\tag{1}\end{equation*}
+
+这个方程确定了声线的形状. \(n\) 是声线的单位切向矢量 (它现在根本不与 \(k\) 同向!).
+
+2. 设运动介质中的速度分布为 \(u_{x} = u(z), u_{y} = u_{z} = 0\) ，求其中声线的形状.
+
+\noindent \textbf{解:} 展开方程 (1), 得
+\begin{equation*}\archiveformula{\frac{\mathrm{d} n_{x}}{\mathrm{d} l} = \left(\frac{n_{z}}{c}\right) \frac{\mathrm{d} u}{\mathrm{d} z}, \quad \frac{\mathrm{d} n_{y}}{\mathrm{d} l} = 0}\end{equation*}
+
+(不用写出关于 \(n_z\) 的方程, 因为 \(\pmb{n} \cdot \pmb{n} = 1\) ). 第二个方程给出
+\begin{equation*}\archiveformula{u_{y} = \text{ const } \equiv n_{y 0}.}\end{equation*}
+
+在第一个方程中取 \(n_z = \mathrm{d}z / \mathrm{d}l\) ，积分后得出
+\begin{equation*}\archiveformula{n_{x} = n_{x 0} + \frac{u (z)}{c}.}\end{equation*}
+
+这些公式就是所提问题的解.
+
+假设速度 \(u\) 在 \(z = 0\) 时等于零，并且向上递增 \((\mathrm{du} / \mathrm{dz} > 0)\) 。如果声音“逆风”传播 \((n_x < 0)\) ，声线就会向上弯曲。当“顺风”传播时 \((n_x > 0)\) ，声线向下弯曲。这时，一条从点 \(z = 0\) 出发且与 \(x\) 轴夹角很小 \((n_{x0}\) 接近1）的声线，只能上升到有限的高度 \(z = z_{\max}\) ，此高度可用以下方法来计算。在 \(z_{\max}\) 高度上，声线是水平的，即 \(n_z = 0\) ，所以有
+\begin{equation*}\archiveformula{n_{x}^{2} + n_{y}^{2} \approx n_{x 0}^{2} + n_{y 0}^{2} + 2 n_{x 0} \frac{u}{c} = 1,}\end{equation*}
+
+% Source PDF p. 316
+于是
+\begin{equation*}\archiveformula{2 n_{x 0} \frac{u (z_{\max})}{c} = n_{z 0}^{2},}\end{equation*}
+
+从而可以根据给定的函数 \(u(z)\) 和声线的初始方向 \(\pmb{n_0}\) 来计算 \(z_{\mathrm{max}}\)
+
+3. 对于定常运动介质中的声线, 写出费马原理的表达式.
+
+\noindent \textbf{解:} 费马原理要求: 沿两个给定点之间的声线所取的积分 \(\int k \cdot dl\) 达到极小值, 此处假设 \(k\) 被表示为频率 \(\omega\) 和声线方向 \(n\) 的函数 (见第二卷 §53). 从关系式 \(\omega = ck + u \cdot k\) 和 \(vn = ck / k + u\) 中消去 \(v\) 和 \(k\), 即可求出这个函数. 费马原理因而具有以下形式:
+\begin{equation*}\archiveformula{\delta \int \frac{1}{c^{2} - u^{2}} \left[ \sqrt{(c^{2} - u^{2}) \mathrm{d} l^{2} + (\boldsymbol{u} \cdot \mathrm{d} \boldsymbol{l})^{2}} - \boldsymbol{u} \cdot \mathrm{d} \boldsymbol{l} \right] = 0.}\end{equation*}
+
+对于静止介质, 该积分化为通常的形式 \(\int \frac{\mathrm{d}l}{c}\).

@@ -1,0 +1,88 @@
+\archiveproblems{习题}
+
+% Source PDF p. 430
+1. 求均匀磁场中的电子状态波函数,该态中电子沿磁场方向的动量和角动量具有定值.
+
+\noindent \textbf{解:} 取 z 轴沿场的方向, 在柱坐标 \(\rho, \varphi, z\) 中, 矢势的分量为 \(A_{\varphi} = \frac{1}{2} H \rho,\allowbreak A_{z} = A_{\rho}\)
+
+\archivenote{\(x_0 = cmv_y / eH + x = cp_y / eH + x.\)}
+
+\archivenote{① 在圆半径为 \(cmv_{t} / eH(v_{t}\) 是速度在 \(xy\) 面上的投影，见《场论》，§21）的经典运动中，我们有}
+
+\archivenote{\(y_{0}\)}
+
+\archivenote{\(y_0 = -cp_x / eH = -cmv_x / eH + y.\)}
+
+\archivenote{由此可知, \(y_{0}\) 是圆心的y坐标.另一坐标为}
+
+% Source PDF p. 431
+=0,薛定谔方程为\footnote{电子的电荷写成 \(e = -|e|\) ，电子质量记作 \(M\) 以便和角动量 \(m\) 相区别。此题中自旋项不重要，故省去。}
+\begin{equation*}\archiveformula{- \frac{\hbar^{2}}{2 M} \left[ \frac{1}{\rho} \frac{\partial}{\partial \rho} \left(\rho \frac{\partial \psi}{\partial \rho}\right) + \frac{\partial^{2} \psi}{\partial z^{2}} + \frac{1}{\rho^{2}} \frac{\partial^{2} \psi}{\partial \varphi^{2}} \right] - \frac{1}{2} \mathrm{i} \hbar \omega_{H} \frac{\partial \psi}{\partial \varphi} + \frac{1}{8} M \omega_{H}^{2} \rho^{2} \psi = E \psi .}\tag{1}\end{equation*}
+
+取解的形式为
+\begin{equation*}\archiveformula{\psi = \frac{1}{\sqrt{2 \pi}} R (\rho) e^{i m \varphi} e^{i p z / \hbar},}\end{equation*}
+
+得径向函数的方程
+\begin{equation*}\archiveformula{\frac{\hbar^{2}}{2 M} \left(R^{\prime \prime} + \frac{R^{\prime}}{\rho} - \frac{m^{2} R}{\rho^{2}}\right) + \left[ E - \frac{p_{z}^{2}}{2 M} - \frac{1}{8} M \omega_{H}^{2} \rho^{2} - \frac{1}{2} \hbar \omega_{H} m \right] R = 0.}\end{equation*}
+
+定义一个新的独立变量 \(\xi = (M\omega_H / 2\hbar)\rho^2\) ，可把上式写成
+\begin{equation*}\archiveformula{\xi R^{\prime \prime} + R^{\prime} + \left(- \frac{1}{4} \xi + \beta - \frac{m^{2}}{4 \xi}\right) R = 0,}\end{equation*}
+\begin{equation*}\archiveformula{\beta = \frac{1}{\hbar \omega_{H}} \left(E - \frac{p_{z}^{2}}{2 M}\right) - \frac{1}{2} m.}\end{equation*}
+
+当 \(\xi \to \infty\) 时，所求函数的行为犹如 \(\mathrm{e}^{-\xi /2}\) ，而当 \(\xi \rightarrow 0\) 时犹如 \(\xi^{|m| / 2}\) ，因此可令
+\begin{equation*}\archiveformula{R (\xi) = \mathrm{e}^{- \xi / 2} \xi^{| m | / 2} w (\xi);}\end{equation*}
+
+\(w(\xi)\) 的方程被下列合流超几何函数所满足
+\begin{equation*}\archiveformula{w = \mathrm{F} \left\{- \left(\beta - \frac{1}{2} | m | - \frac{1}{2}\right), | m | + 1, \xi \right\}.}\end{equation*}
+
+如果波函数到处有限, \(\beta-\frac{1}{2}|m|-\frac{1}{2}\) 必须是一个非负整数 \(n_{p}\).能级就由下式给出：
+\begin{equation*}\archiveformula{E = \hbar \omega_{H} \left(n_{\rho} + \frac{1}{2} | m | + \frac{1}{2} m + \frac{1}{2}\right) + \frac{p_{z}^{2}}{2 M},}\end{equation*}
+
+它等价于\eqref{eq:112.7}. 相应的径向波函数为
+\begin{equation*}\archiveformula{\begin{array}{r l} R_{n_{\rho} m} (\rho) & = \frac{1}{a_{H}^{1 + | m |}} \left[ \frac{(| m | + n_{\rho}) !}{2^{| m |} n_{\rho} ! | m | !^{2}} \right]^{1 / 2} \exp \left(- \frac{\rho^{2}}{4 a_{H}^{2}}\right) \times \\ & \quad \times \rho^{| m |} F \left(- n_{\rho}, | m | + 1, \frac{\rho^{2}}{2 a_{H}^{2}}\right), \end{array}}\tag{2}\end{equation*}
+其中 \(a_{H} = \sqrt{\hbar / M\omega_{H}}\) ，上式已按下列条件归一化：
+\begin{equation*}\archiveformula{\int_{0}^{\infty} R^{2} \rho \mathrm{d} \rho = 1.}\end{equation*}
+
+此处的超几何函数是一个广义拉盖尔多项式.
+
+% Source PDF p. 432
+2. 求对应于电子束缚态的最低能级,该电子处于浅势阱 \(U(r)\) ( \(|U|<<\hbar^{2}/ma^{2}\), a 是阱中的力程) 及一个均匀磁场中 (IO. A. Бычков, 1960).
+
+\noindent \textbf{解:} 对场 \(U(r)\) 所设的条件保证了(磁场不存在时)微扰论可用, 此时阱中没有束缚态(\hyperref[sec:45]{\S~45}). 当有磁场存在时, 只有对垂直于 H 的平面内的运动, 才能把 \(U(r)\) 看作微扰; 加上 U 后该运动的能谱(离散)性质不变, 但沿 H 方向的运动性质发生了改变, 从无限运动变成(见后面)有限运动, 亦即能谱从连续变成离散. 对后一种运动讲来, 势阱之场不能用微扰论处理.
+
+据此, 当把薛定谔方程(题1的(1)式, 但左边加了一项 \(U\psi\) ) 分离变量以后, 径向函数 \(R(\rho)\) 仍呈上题的(2)式, 最低能级对应于量子数 \(n_{\rho} = m = 0\). 把 \(\psi = R_{00}(\rho)\chi(z)\) 代入薛定谔方程, 乘以 \(R_{00}(\rho)\) 并对 \(\rho \mathrm{d}\rho\) 积分后, 得 \(\chi(z)\) 的方程
+\begin{equation*}\archiveformula{- \frac{\hbar^{2}}{2 m} \chi^{\prime \prime} + \overline{{{U}}} (z) \chi = \varepsilon \chi ,}\tag{3}\end{equation*}
+其中 \(\varepsilon = E - \frac{1}{2} \hbar \omega\),
+\begin{equation*}\archiveformula{\overline{{{U}}} (z) = \int_{0}^{\infty} U (\sqrt{z^{2} + \rho^{2}}) R_{00}^{2} (\rho) \rho \mathrm{d} \rho .}\end{equation*}
+
+\(m\) 仍为粒子质量. 上式与势阱 \(U(z)\) 中能量为 \(\varepsilon\) 的一维运动薛定谔方程具有相同的形式, 因此可以简单地利用 \hyperref[sec:45]{\S~45} 题 1 的结果, 按该题得离散能级为
+\begin{equation*}\archiveformula{\varepsilon = - \frac{m}{2 \hbar^{2}} \left[ \int_{- \infty}^{\infty} \overline{{U}} (z) d z \right]^{2} = - \frac{m}{2 \hbar^{2}} \left[ \int_{- \infty}^{\infty} \int_{0}^{\infty} U \left(\sqrt{z^{2} + \rho^{2}}\right) R_{00}^{2} (\rho) \rho d \rho d z \right]^{2}}\tag{4}\end{equation*}
+
+波函数 \(R_{00}(\rho)\) 在距离 \(\rho \sim a_H\) 处衰减. 如果磁场很弱使得 \(a_H >> a\), 上式对 \(\rho\) 的积分主要在 \(\rho \leqslant a\) 区域内, 在此区域内可令 \(R_{00}(\rho) \approx R_{00}(0) = 1 / a_H\), 于是
+\begin{equation*}\archiveformula{\varepsilon = - \frac{m e^{2} H^{2}}{8 \pi^{2} \hbar^{4} c^{2}} \left(\int U (r) d V\right)^{2},}\tag{5}\end{equation*}
+其中 \(\mathrm{d}V = 2\pi \rho \mathrm{d}\rho \mathrm{d}z\to 4\pi r^2\mathrm{d}r.\) 相反地，在强磁场情形下，当 \(a_{H} <   a\) 时，(4)中的积分主要在 \(\rho \leqslant a_H\) 内，此时可令 \(U(\sqrt{z^2 + \rho^2})\approx U(z)\).对 \(\pmb{\rho}\) 的积分就化成对 \(R_{00}\) 函数的归一化积分并等于1，故
+\begin{equation*}\archiveformula{\varepsilon = - \frac{2 m}{\hbar^{2}} \left(\int_{0}^{\infty} U (z) \mathrm{d} z\right)^{2}.}\tag{6}\end{equation*}
+
+这两种情形下，对积分的估计给出 \(\varepsilon << \hbar \omega_{H}\)
+
+3. 求磁场中的氢原子能级,该磁场很强使得 \(a_{H} \ll a_{B}, a_{B}\) 为玻尔半径(R.J. Elliott, R. Loudon, 1960).
+
+\noindent \textbf{解:} 按所述条件, \(\hbar\omega_{H}>>me^{4}/\hbar^{2}\), 在垂直于 H 的平面内核库仑场对电子运动的影响可以看作小的微扰, 从而回到题 2 的情形, (3) 式可用, 但
+% Source PDF p. 433
+\begin{equation*}\archiveformula{\overline{{{U}}} (z) = - e^{2} \int_{0}^{\infty} \frac{R_{00}^{2} (\rho) \rho}{\sqrt{\rho^{2} + z^{2}}} \mathrm{d} \rho ,}\tag{7}\end{equation*}
+
+此式中写进 \(R_{00}\) 径向函数，我们只是考虑纵向运动的能级，保持横向运动为零朗道能级 \(\left(\frac{1}{2} \hbar \omega_H\right)\).
+
+基态波函数 \(\chi_0(z)\) 延伸到 \(|z| \leqslant a_H\) 距离处并在该距离内变化缓慢（没有零点，故在 \(z = 0\) 处不等于零）。因此最低能级满足 \hyperref[sec:45]{\S~45} 题 1 中所用的条件，从而 (6) 式可用，(6) 式是以该题之解为基础的。积分的对数发散可在上限 \(|z| \sim a_B\) 和下限 \(|z| - a_H[\) 这里的 \(|z| \sim \rho, (7)\) 式中不允许用 \(|z|\) 代替 \(\sqrt{\rho^2 + z^2}\) 处“截断”。结果为
+\begin{equation*}\archiveformula{\varepsilon_{0} = - \frac{2 m e^{4}}{\hbar^{2}} \ln^{2} \frac{a_{B}}{a_{H}} = - \frac{m e^{4}}{2 \hbar^{2}} \ln^{2} \frac{\hbar^{3} H}{m^{2} c | e |^{3}}.}\tag{8}\end{equation*}
+
+此式具有所谓对数准确性. 这里不但假定了比值 \(a_{B} / a_{H}\) 很大而且它的对数也是很大的. 对数的宗量中有一个数值因子仍不确定.
+
+离散谱的激发态是由 \(\overline{U}(z) \approx -e^2 / z[\) 从 \(z \sim a_B >> \rho\) 的(7)式中得出]的薛定谔方程(3)中解出的，但此式作变换 \(\chi = z\varphi(z)\) 后可化成
+\begin{equation*}\archiveformula{- \frac{\hbar^{2}}{2 m} \frac{1}{z^{2}} \frac{\mathrm{d}}{\mathrm{d} z} \left(z^{2} \frac{\mathrm{d} \varphi}{\mathrm{d} z}\right) - \frac{e^{2} \varphi}{z} = e \varphi ,}\tag{9}\end{equation*}
+
+这与三维库仑问题中 s 态的径向波函数方程相同, 因此所求的能级由\eqref{eq:36.10}式给出:
+\begin{equation*}\archiveformula{\varepsilon_{n} = - \frac{m e^{4}}{2 \hbar^{2} n^{2}},}\tag{10}\end{equation*}
+其中 \(n=1,2,3,\cdots\) ，此式也只有对数准确性。下一级改正项与主项相比将是很小的，比值只有 \(1/\ln(a_{B}/a_{H})\) 。
+
+(9)式只给出了 \(z > 0\) 的波函数. 它可延拓到 \(z < 0\) 的区域内成为 \(\chi(-z) = \chi(z)\) 或者 \(\chi(-z) = -\chi(z)\). 在这种近似下, 能级 (10) 因而是双重简并的. 但在对 \((a_H / a_B)\) 而言的更高次近似中, 双重简并被解除.

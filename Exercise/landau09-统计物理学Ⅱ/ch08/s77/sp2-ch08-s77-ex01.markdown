@@ -1,0 +1,118 @@
+## 题面
+
+> [中文第 9 卷 · §77 · 第 1 题 · 原书 PDF 第 317 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch08-ex-s77-problems.tex) / [英文第 9 卷 · §77 · 第 1 题 · 原书 PDF 第 334 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch08-ex-s77-problems.tex)
+
+一个物体置于与它处于热平衡的稀薄透明介质中。求远离物体处的电磁场涨落。辐射波长以及观测点到物体的距离都远大于物体的线度。物体具有各向异性的电极化率 $\alpha_{ij}(\omega)$。
+
+## 解答
+
+### 解题思路
+
+在题设尺度下，物体对外场的响应由一个感生电偶极矩描述。先算场从一个观测点传播到物体、经偶极响应再传播到另一观测点时产生的格林函数修正，再用平衡涨落耗散关系把它变成场的关联谱。
+
+### 电偶极响应与推迟格林函数
+
+采用高斯单位制，把稀薄透明介质近似为真空，并把物体置于原点。取时间因子 $e^{-i\omega t}$，记 $q=\omega/c$，其中 $c$ 是光速。位于原点的电偶极矩 $d_j$ 在 $\boldsymbol r\ne0$ 处产生的电场为
+
+$$
+E_i(\boldsymbol r)=G_{ij}(\omega;\boldsymbol r)d_j,\qquad
+G_{ij}(\omega;\boldsymbol r)=
+\left(q^2\delta_{ij}+\partial_i\partial_j\right)\frac{e^{iqr}}{r},
+\qquad r=|\boldsymbol r|.
+$$
+
+重复的笛卡尔指标求和。这个表达式含有近区、中间区和辐射区各项，只要求电偶极近似成立。按本节的归一化，无物体时的矢势推迟格林函数为
+
+$$
+D^R_{0,ij}(\omega;\boldsymbol r)=-\frac{\hbar}{q^2}G_{ij}(\omega;\boldsymbol r)
+\qquad(\omega\ne0).
+$$
+
+固定源指标 $k$，把 $D^R_{0,mk}(\omega;-\boldsymbol r_2)$ 作为在物体处的入射场分量。物体产生的偶极矩与该入射场通过 $\alpha_{lm}(\omega)$ 相乘。偶极场再传播到 $\boldsymbol r_1$。利用 $D_0^R$ 关于位移反演为偶函数，并以 $\boldsymbol r_1,\boldsymbol r_2$ 表示两个远离物体的观测点，得到电偶极阶的格林函数修正
+
+$$
+\delta D^R_{ik}(\omega;\boldsymbol r_1,\boldsymbol r_2)
+=-\frac{\omega^2}{\hbar c^2}
+D^R_{0,il}(\omega;\boldsymbol r_1)
+\alpha_{lm}(\omega)
+D^R_{0,mk}(\omega;\boldsymbol r_2).
+$$
+
+### 平衡涨落谱
+
+用 $(A_i^{(1)}A_k^{(2)})_\omega$ 表示两个观测点处矢势的对称关联谱。平衡涨落耗散关系在这里的格林函数约定下写为
+
+$$
+(A_i^{(1)}A_k^{(2)})_\omega
+=-\coth\left(\frac{\hbar\omega}{2T}\right)
+\frac{D^R_{ik}(\omega;\boldsymbol r_1,\boldsymbol r_2)
+-D^{R*}_{ki}(\omega;\boldsymbol r_2,\boldsymbol r_1)}{2i},
+$$
+
+其中 $T$ 用能量单位表示。对于互易的极化响应 $\alpha_{lm}=\alpha_{ml}$，同时交换分量和观测点，格林函数保持不变。于是物体引起的谱修正为
+
+$$
+\begin{aligned}
+\delta(A_i^{(1)}A_k^{(2)})_\omega
+={}&\frac{2\omega^2}{\hbar c^2}
+\left(\frac12+\frac{1}{e^{\hbar\omega/T}-1}\right)\\
+&\times\operatorname{Im}\!\left[
+D^R_{0,il}(\omega;\boldsymbol r_1)\alpha_{lm}(\omega)
+D^R_{0,mk}(\omega;\boldsymbol r_2)
+\right].
+\end{aligned}
+$$
+
+若各向异性极化率还具有非互易性，格林函数修正仍是上面的偶极传播乘积，但取谱时须按涨落耗散式取该乘积的反厄米部分，即连同分量和观测点一起交换后取复共轭。总关联谱等于无物体的平衡背景谱加上这一修正。
+
+在 $\omega\ne0$ 的零标势规范下，$\boldsymbol E(\omega)=i(\omega/c)\boldsymbol A(\omega)$，$\boldsymbol B(\omega)=\boldsymbol\nabla\times\boldsymbol A(\omega)$。关联谱的第二个场带频率 $-\omega$，故电场和磁感应强度的谱修正分别为
+
+$$
+\begin{aligned}
+\delta(E_i^{(1)}E_k^{(2)})_\omega
+&=\frac{\omega^2}{c^2}\,\delta(A_i^{(1)}A_k^{(2)})_\omega,\\
+\delta(B_i^{(1)}B_k^{(2)})_\omega
+&=\epsilon_{ijl}\epsilon_{kmn}
+\partial_{1j}\partial_{2m}\,\delta(A_l^{(1)}A_n^{(2)})_\omega,
+\end{aligned}
+$$
+
+其中 $\epsilon_{ijl}$ 是三维反对称符号，$\partial_{1j}$ 和 $\partial_{2m}$ 分别作用于两个观测点的坐标。电磁混合关联同样在相应的两个变量上分别施加电场和磁场算符。由于出射格林函数含有传播相位，即使极化率是实数，传播乘积也可有虚部。有限温度下这部分包含平衡黑体辐射经物体散射产生的贡献。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The rarefied transparent medium is regarded as a vacuum. The required fluctuations are determined by the change in the vacuum Green's function due to the presence of the body; this change is small (at large distances). To calculate the change, we start from an analogy in which the vacuum function $D_{\mathbf{A}}^{R}(\omega; \mathbf{r}, \mathbf{r}')$ (for a given suffix $k$ ) may be formally regarded as the electric field $E_{\mathbf{A}}(\mathbf{r}, \mathbf{r}')$ at the point $\mathbf{r}$ due to a source at the point $\mathbf{r}'$ . This analogy is based on the fact that the field $E_{\mathbf{A}}(\mathbf{r}, \mathbf{r}')$ , like its potential $A_{\mathbf{A}}(\mathbf{r}, \mathbf{r}')$ , satisfies for $\mathbf{r} \neq \mathbf{r}'$ a similar equation to $D_{\mathbf{A}}^{R}(\omega; \mathbf{r}, \mathbf{r}')$ , namely (75.16) with $e = 1$ . Let the body be at the point $\mathbf{r} = 0$ . The field
+
+$$
+E _ {l} (0, \mathbf {r} ^ {\prime}) = D _ {l k} ^ {R} (\omega ; 0, \mathbf {r} ^ {\prime}) \equiv D _ {l k} ^ {R} (\omega ; \mathbf {r} ^ {\prime}),
+$$
+
+where $D_{\mathbf{u}}^{\mathbf{n}}(\omega; \mathbf{r})$ is the Green's function in the vacuum in the absence of the body (given by (77.6) with $\varepsilon = 1$ ), polarizes the body and thus creates at the point $\mathbf{r} = 0$ a dipole moment $d_{t} = \sigma_{\mathbf{u}} D_{\mathbf{u}}^{\mathbf{n}}(\omega; 0, \mathbf{r}^{\prime})$ . The field created in turn by this dipole moment at the point $\mathbf{r}$ gives the required change $D_{\mathbf{u}}^{\mathbf{n}}(\omega; \mathbf{r}, \mathbf{r}^{\prime})$ . According to a formula in electrodynamics (see Fields, §72), the field created at the point $\mathbf{r}$ by a dipole moment $\mathbf{d}$ (varying with time as $e^{-\mathrm{i}\omega t}$ ) is
+
+$$
+E _ {i} = d _ {i} \left[ \frac {\omega^ {2}}{c ^ {2}} \delta_ {i i} + \frac {\partial^ {2}}{\partial x _ {i} \partial x _ {i}} \right] \frac {e ^ {i \omega r / \varepsilon}}{r},
+$$
+
+where the distance r has to be large only in comparison with the size of the body, not with the wavelength. This expression may be written
+
+$$
+E _ {i} = - \frac {\omega^ {2}}{\hbar c ^ {2}} D _ {i i} ^ {R} (\omega ; \mathbf {r}) d _ {i}
+$$
+
+(the function $D_{ii}^{R}(\omega; \mathbf{r})$ is even in $\mathbf{r}$ ). With the dipole moment as given above, we therefore have
+
+$$
+\delta D _ {u k} ^ {R} (\omega ; \mathbf {r}, \mathbf {r} ^ {\prime}) = - (\omega^ {2} / \hbar c ^ {2})   D _ {u l} ^ {R} (\omega ; \mathbf {r})   \alpha_ {l m} D _ {m k} ^ {R} (\omega ; \mathbf {r} ^ {\prime}).
+$$
+
+The required correlation functions of the fluctuations are now found from the general formulae (76.3)-(76.6) with $\delta D_{ik}^{B}$ instead of $D_{ik}^{B}$ . The final result is
+
+$$
+\delta (A _ {i} ^ {(1)} A _ {k} ^ {(2)}) _ {\omega} = \frac {2 \omega^ {2}}{\hbar c ^ {2}} \left\{\frac {1}{2} + \frac {1}{e ^ {\hbar \omega / T} - 1} \right\} \mathrm{im} [ D _ {i i} ^ {R} (\omega ; \mathbf {r} _ {1}) \alpha_ {l m} D _ {m k} ^ {R} (\omega ; \mathbf {r} _ {2}) ].\tag{1}
+$$
+
+The body is at r = 0; $r_{1}$ and $r_{2}$ are two points remote from it. There is a contribution to the fluctuations not only from the imaginary part of the polarizability but also from its real part; the latter contribution may be regarded as the result of scattering by the body of black-body radiation occupying the transparent medium.
+
+---

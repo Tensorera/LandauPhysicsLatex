@@ -1,0 +1,55 @@
+## 题面
+
+> [中文第 5 卷 · §74 · 第 1 题 · 原书 PDF 第 217 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch07-ex-s74-problems.tex) / [英文第 5 卷 · §74 · 第 1 题 · 原书 PDF 第 248 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch07-ex-s74-problems.tex)
+
+气体粒子以势能 $U_{12}(r)=\alpha/r^n$ 相互排斥，其中 $r$ 是两粒子间距，$\alpha>0$，$n>3$。求气体的第二位力系数 $B(T)$。采用 $k_{\mathrm B}=1$ 的单位制。
+
+## 解答
+
+### 解题思路
+
+第二位力系数是由两粒子相互作用决定的空间积分。球对称性把它化为径向积分，分部积分可以消去括号中的常数项，随后用无量纲变量 $x=U_{12}/T$ 化成伽马函数。
+
+### 径向积分与伽马函数
+
+在经典稀薄气体近似下，式 (74.5) 给出
+
+$$
+B(T)=\frac12\int_{\mathbb R^3}
+\left(1-e^{-U_{12}(r)/T}\right)\mathrm d^3r.
+$$
+
+令 $A=\alpha/T$，利用 $\mathrm d^3r=4\pi r^2\mathrm dr$ 做角向积分，得到
+
+$$
+B(T)=2\pi\int_0^\infty \left(1-e^{-A/r^n}\right)r^2\,\mathrm dr.
+$$
+
+以 $r^3/3$ 为 $r^2$ 的原函数进行分部积分。边界项 $r^3(1-e^{-A/r^n})/3$ 在 $r\to0$ 时随 $r^3$ 趋于零，在 $r\to\infty$ 时按 $Ar^{3-n}/3$ 趋于零，后一极限用到了 $n>3$。于是
+
+$$
+B(T)=\frac{2\pi n A}{3}
+\int_0^\infty r^{2-n}e^{-A/r^n}\,\mathrm dr.
+$$
+
+代入 $x=A/r^n$。由 $r^2\,\mathrm dr=-(A^{3/n}/n)x^{-1-3/n}\,\mathrm dx$ 以及 $Ar^{-n}=x$，得到
+
+$$
+B(T)=\frac{2\pi}{3}A^{3/n}\int_0^\infty x^{-3/n}e^{-x}\,\mathrm dx
+=\frac{2\pi}{3}\left(\frac{\alpha}{T}\right)^{3/n}
+\Gamma\left(1-\frac3n\right).
+$$
+
+伽马函数的参数为正，所以 $B(T)>0$。因 $\alpha/T$ 的量纲为长度的 $n$ 次方，结果具有体积量纲。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. In (74.5) we put $dV = 4\pi r^{2} dr$ and integrate by parts with respect to r from 0 to $\infty$ ; the substitution $\alpha / Tr^{n} = x$ then reduces the integral to a gamma function:
+
+$$
+B (T) = \frac {2 \pi}{3} \left(\frac {\alpha}{T}\right) ^ {3 / n} \Gamma \left(1 - \frac {3}{n}\right).
+$$
+
+---

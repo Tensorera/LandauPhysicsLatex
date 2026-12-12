@@ -1,0 +1,34 @@
+\setcounter{section}{11}\section{重气体在轻气体中的扩散}\label{sec:12}
+
+% Source PDF p. 50
+现在让我们考虑相反的极限情况, 混合物中重气体的浓度很小的情况. 在这种情况, 扩散系数可以间接地进行计算, 无需应用动理方程. 就是说, 通过寻求重气体粒子的迁移率来计算, 认为这个气体处于外场中. 迁移率 \(b\) 与相同粒子的扩散系数由熟知的爱因斯坦关系
+\begin{equation*}\archiveformula{D = b T}\tag{12.1}\label{eq:12.1}\end{equation*}
+
+相联系(见第六卷, § 59).
+
+根据定义,迁移率是气体粒子在外场中获得的平均速度 V 与场对粒子所施加的力 f 之间的比例系数:
+\begin{equation*}\archiveformula{\boldsymbol{V} = b \boldsymbol{f}.}\tag{12.2}\label{eq:12.2}\end{equation*}
+而速度 V 在给定情况下由力 f 与轻粒子施加于运动重粒子的阻力 \(f_{r}\) 相互平衡的条件来确定，重粒子之间的碰撞可以忽略，因为重粒子相对来说很少。同时，轻粒子的分布函数是麦克斯韦分布：
+\begin{equation*}\archiveformula{f_{0} = \frac{N_{1}}{\left(2 \pi m_{1} T\right)^{3 / 2}} \exp \left(- \frac{m_{1} v^{2}}{2 T}\right),}\end{equation*}
+其中 \(m_{1}\) 是一个轻粒子的质量.
+
+让我们考虑具有速度 V 的一个特定重粒子，并取与该粒子一起运动的坐标系，令 v 表示轻粒子在此新坐标系中的速度。在此坐标系中轻粒子的分布函数是 \(f_{0}(v + V)\) ；与 \eqref{eq:6.9} 比较。假设 V 很小，我们可以写出
+\begin{equation*}\archiveformula{f_{0} (\boldsymbol{v} + \boldsymbol{V}) \approx f_{0} (v) \left(1 - \frac{m_{1} \boldsymbol{v} \cdot \boldsymbol{V}}{T}\right).}\tag{12.3}\label{eq:12.3}\end{equation*}
+
+所寻求的阻力 \(f_{r}\) 可以这样来计算，把它看成轻粒子与重粒子碰撞时单位时间内轻粒子传递给该重粒子的总动量。碰撞中重粒子不动，即参考系不改变。轻粒子携带动量 \(m_{1}v\) ；碰撞后，其动量转过一角度 \(\alpha\) ，它带走平均动量 \(m_{1}v\cos\alpha\) 。在这种碰撞中传递给重粒子的平均动量因此是 \(m_{1}v(1-\cos\alpha)\) 。这个量乘以具有速度v的轻粒子流，再乘以这种碰撞的截面 \(d\sigma\) ，并进行积分，我们得到传递给重粒子的总动量为
+\begin{equation*}\archiveformula{\boldsymbol{f}_{\mathrm{r}} = m_{1} \int f_{0} (\boldsymbol{v} + \boldsymbol{V}) v \boldsymbol{v} \sigma_{\mathrm{t}} \mathrm{d}^{3} p,}\end{equation*}
+其中再次应用了\eqref{eq:11.4}的记号．当用\eqref{eq:12.3}形式的 \(f_{0}(v+V)\) 代入时，第一项在对v的方向积分时给出为零的结果，剩下
+\begin{equation*}\archiveformula{\boldsymbol{f}_{\mathrm{r}} = - \frac{m_{1}^{2}}{T} \int f_{0} (\boldsymbol{v}) (\boldsymbol{V} \cdot \boldsymbol{v}) \boldsymbol{v} v \sigma_{\mathrm{t}} \mathrm{d}^{3} p,}\end{equation*}
+或者,对v的方向求平均,
+% Source PDF p. 51
+\begin{equation*}\archiveformula{\boldsymbol{f}_{\mathrm{r}} = - \frac{m_{1}^{2}}{3 T} \boldsymbol{V} \int f_{0} (\boldsymbol{v}) \sigma_{\mathrm{t}} v^{3} \mathrm{d}^{3} p = - N_{1} \frac{m_{1}^{2}}{3 T} \boldsymbol{V} \left\langle \sigma_{\mathrm{t}} v^{3} \right\rangle ,}\end{equation*}
+其中角括号〈〉再次表示对寻常麦克斯韦分布求平均．最后，注意到在这个情况 \(N_{1} >> N_{2}\) ，我们写出 \(N_{1} \approx N = P / T\) ，所以
+\begin{equation*}\archiveformula{\boldsymbol{f}_{\mathrm{r}} = - \frac{m_{1}^{2} P}{3 T^{2}} \left\langle \sigma_{\mathrm{t}} v^{3} \right\rangle \boldsymbol{V}.}\end{equation*}
+
+令阻力 \(f_{r}\) 与外力f之和等于零，由\eqref{eq:12.2}我们求得迁移率b，于是所求扩散系数为
+\begin{equation*}\archiveformula{D = b T = \frac{3 T^{3}}{m_{1}^{2} P \left\langle \sigma_{\mathrm{t}} v^{3} \right\rangle}.}\tag{12.4}\label{eq:12.4}\end{equation*}
+
+至于为了计算这种情况的热扩散系数,必须知道存在温度梯度情况下轻气体粒子的分布函数. 因而热扩散系数这里不能以一般形式进行计算.
+
+数量级上 \(D \sim \bar{v}/N\sigma\) ，其中 \(\bar{v} \sim \sqrt{T/m_{1}}\) ，如\eqref{eq:11.13}中那样是轻气体分子的平均热速率。因此扩散系数的数量级在两种情况下是相同的：
+\begin{equation*}\archiveformula{D \sim T^{3 / 2} / (\sigma P m_{1}^{1 / 2}).}\tag{12.5}\label{eq:12.5}\end{equation*}

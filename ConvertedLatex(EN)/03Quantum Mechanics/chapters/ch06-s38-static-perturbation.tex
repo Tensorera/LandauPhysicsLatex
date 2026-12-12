@@ -1,0 +1,73 @@
+\setcounter{section}{37}\section{Perturbations independent of time}\label{sec:38}
+
+% Source PDF p. 147
+THE exact solution of Schrödinger's equation can be found only in a comparatively small number of the simplest cases. The majority of problems in quantum mechanics lead to equations which are too complex to be solved exactly. Often, however, quantities of different orders of magnitude appear in the conditions of the problem; among them there may be small quantities such that, when they are neglected, the problem is so much simplified that its exact solution becomes possible. In such cases, the first step in solving the physical problem concerned is to solve exactly the simplified problem, and the second step is to calculate approximately the errors due to the small terms that have been neglected in the simplified problem. There is a general method of calculating these errors; it is called perturbation theory.
+
+Let us suppose that the Hamiltonian of a given physical system is of the form
+\begin{equation*}\archiveformula{\hat{H} = \hat{H}_{0} + \hat{V},}\end{equation*}
+where \(\hat{V}\) is a small correction (or perturbation) to the unperturbed operator \(\hat{H}_0\). In §\hyperref[sec:38]{\S~38}, 39 we shall consider perturbations \(\hat{V}\) which do not depend explicitly on time (the same is assumed regarding \(\hat{H}_0\) also). The conditions which are necessary for it to be permissible to regard the operator \(\hat{V}\) as "small" compared with the operator \(\hat{H}\) will be derived below.
+
+The problem of perturbation theory for a discrete spectrum can be formulated as follows. It is assumed that the eigenfunctions \(\psi_{n}^{(0)}\) and eigenvalues \(E_{n}^{(0)}\) of the discrete spectrum of the unperturbed operator \(\hat{H}_{0}\) are known, i.e. the exact solutions of the equation
+\begin{equation*}\archiveformula{\hat{H}_{0} \psi^{(0)} = E^{(0)} \psi^{(0)}}\tag{38.1}\label{eq:38.1}\end{equation*}
+are known. It is desired to find approximate solutions of the equation
+\begin{equation*}\archiveformula{\hat{H} \psi = (\hat{H}_{0} + \hat{V}) \psi = E \psi ,}\tag{38.2}\label{eq:38.2}\end{equation*}
+i.e. approximate expressions for the eigenfunctions \(\psi_{n}\) and eigenvalues \(E_{n}\) of the perturbed operator \(\hat{H}\).
+
+In this section we shall assume that no eigenvalue of the operator \(\hat{H}_{0}\) is degenerate. Moreover, to simplify our results, we shall at first suppose that there is only a discrete spectrum of energy levels.
+
+The calculations are conveniently performed in matrix form throughout.
+
+% Source PDF p. 148
+To do this, we expand the required function \(\psi\) in terms of the functions \(\psi_{n}^{(0)}\):
+\begin{equation*}\archiveformula{\psi = \sum_{m} c_{m} \psi_{m}^{(0)}.}\tag{38.3}\label{eq:38.3}\end{equation*}
+
+Substituting this expansion in \eqref{eq:38.2} we obtain
+\begin{equation*}\archiveformula{\sum_{m} c_{m} (E_{m}^{(0)} + \hat{V}) \psi_{m}^{(0)} = \sum_{m} c_{m} E \psi_{m}^{(0)};}\end{equation*}
+multiplying both sides of this equation by \(\psi_{k}^{(0)*}\) and integrating, we find
+\begin{equation*}\archiveformula{(E - E_{k}^{(0)}) c_{k} = \sum_{m} V_{k m} c_{m}.}\tag{38.4}\label{eq:38.4}\end{equation*}
+
+Here we have introduced the matrix \(V_{km}\) of the perturbation operator \(\hat{V}\), defined with respect to the unperturbed functions \(\psi_{m}^{(0)}\):
+\begin{equation*}\archiveformula{V_{k m} = \int \psi_{k}^{(0) *} \widehat {V} \psi_{m}^{(0)} \mathrm{d} q.}\tag{38.5}\label{eq:38.5}\end{equation*}
+
+We shall seek the values of the coefficients \(c_{m}\) and the energy E in the form of series
+\begin{equation*}\archiveformula{E = E^{(0)} + E^{(1)} + E^{(2)} + \dots , c_{m} = c_{m}^{(0)} + c_{m}^{(1)} + c_{m}^{(2)} + \dots ,}\end{equation*}
+where the quantities \(E^{(1)}\) and \(c_{m}^{(1)}\) are of the same order of smallness as the perturbation \(\hat{V}\), the quantities \(E^{(2)}\) and \(c_{m}^{(2)}\) are of the second order of smallness, and so on.
+
+Let us determine the corrections to the \(n\) th eigenvalue and eigenfunction, putting accordingly \(c_{n}^{(0)} = 1\), \(c_{m}^{(0)} = 0\) for \(m \neq n\). To find the first approximation, we substitute in equation \eqref{eq:38.4} \(E = E_{n}^{(0)} + E_{n}^{(1)}\), \(c_{k} = c_{k}^{(0)} + c_{k}^{(1)}\), and retain only terms of the first order. The equation with \(k = n\) gives
+\begin{equation*}\archiveformula{E_{n}^{(1)} = V_{n n} = \int \psi_{n}^{(0) *} \widehat {V} \psi_{n}^{(0)} d q.}\tag{38.6}\label{eq:38.6}\end{equation*}
+
+Thus the first-order correction to the eigenvalue \(E_{n}^{(0)}\) is equal to the mean value of the perturbation in the state \(\psi_{n}^{(0)}\).
+
+The equation \eqref{eq:38.4} with \(k \neq n\) gives
+\begin{equation*}\archiveformula{c_{k}^{(1)} = V_{k n} / (E_{n}^{(0)} - E_{k}^{(0)}) \text{   for   } k \neq n,}\tag{38.7}\label{eq:38.7}\end{equation*}
+while \(c_{n}^{(1)}\) remains arbitrary; it must be chosen so that the function \(\psi_{n} = \psi_{n}^{(0)} + \psi_{n}^{(1)}\) is normalized up to and including terms of the first order. For this we must put \(c_{n}^{(1)} = 0\). For the functions
+\begin{equation*}\archiveformula{\psi_{n}^{(1)} = \sum_{m}^{\prime} \frac{V_{m n}}{E_{n}^{(0)} - E_{m}^{(0)}} \psi_{m}^{(0)}}\tag{38.8}\label{eq:38.8}\end{equation*}
+
+(the prime means that the term with \(m = n\) is omitted from the sum) are orthogonal to \(\psi_n^{(0)}\), and hence the integral of \(|\psi_n^{(0)} + \psi_n^{(1)}|^2\) differs from unity only by a quantity of the second order of smallness.
+
+% Source PDF p. 149
+Formula \eqref{eq:38.8} determines the correction to the wave functions in the first approximation. Incidentally, we see from this formula the condition for the applicability of the above method. This condition is that the inequality
+\begin{equation*}\archiveformula{\left| V_{m n} \right| \ll \left| E_{n}^{(0)} - E_{m}^{(0)} \right|}\tag{38.9}\label{eq:38.9}\end{equation*}
+must hold, i.e. the matrix elements of the perturbation must be small compared with the corresponding differences between the unperturbed energy levels.
+
+Next, let us determine the correction to the eigenvalue \(E_{n}^{(0)}\) in the second approximation. To do this, we substitute in \eqref{eq:38.4} \(E = E_{n}^{(0)} + E_{n}^{(1)} + E_{n}^{(2)}\), \(c_{k} = c_{k}^{(0)} + c_{k}^{(1)} + c_{k}^{(2)}\), and examine the terms of the second order of smallness. The equation with k = n gives
+\begin{equation*}\archiveformula{E_{n}^{(2)} c_{n}^{(0)} = \sum_{m}^{\prime} V_{n m} c_{m}^{(1)},}\end{equation*}
+whence
+\begin{equation*}\archiveformula{E_{n}^{(2)} = \sum_{m}^{\prime} \frac{| V_{m n} |^{2}}{E_{n}^{(0)} - E_{m}^{(0)}}}\tag{38.10}\label{eq:38.10}\end{equation*}
+
+(we have substituted \(c_m^{(1)}\) from \eqref{eq:38.7}, and used the fact that, since the operator \(\hat{V}\) is Hermitian, \(V_{mn} = V_{nm^*}\) ).
+
+We notice that the correction in the second approximation to the energy of the normal state is always negative; for, since \(E_{n}^{(0)}\) then corresponds to the lowest value of the energy, all the terms in the sum \eqref{eq:38.10} are negative.
+
+The further approximations can be calculated in a similar manner.
+
+The results obtained can be generalized at once to the case where the operator \(\hat{H}_0\) has also a continuous spectrum (but the perturbation is applied, as before, to a state of the discrete spectrum). To do so, we need only add to the sums over the discrete spectrum the corresponding integrals over the continuous spectrum. We shall distinguish the various states of the continuous spectrum by the suffix \(\nu\), which takes a continuous range of values; by \(\nu\) we conventionally understand an assembly of values of quantities sufficient for a complete description of the state (if the states of the continuous spectrum are degenerate, which is almost always the case, the value of the energy alone does not suffice to determine the state).\footnote{Here the wave functions \(\psi_{\nu}^{(0)}\) must be normalized by delta functions of the quantities \(\nu\).} Then, for instance, we must write instead of \eqref{eq:38.8}
+\begin{equation*}\archiveformula{\psi_{n}^{(1)} = \sum_{m}^{\prime} \frac{V_{m n}}{E_{n}^{(0)} - E_{m}^{(0)}} \psi_{m}^{(0)} + \int \frac{V_{\nu n}}{E_{n}^{(0)} - E_{\nu}} \psi_{\nu}^{(0)} d \nu ,}\tag{38.11}\label{eq:38.11}\end{equation*}
+and similarly for the other formulae.
+
+It is useful to note also the formula for the perturbed value of the matrix element of a physical quantity \(f\), calculated as far as terms of the first order by using the functions \(\psi_n = \psi_{n}^{(0)} + \psi_{n}^{(1)}\), with \(\psi_{n}^{(1)}\) given by \eqref{eq:38.8}. The
+% Source PDF p. 150
+following expression is easily obtained:
+\begin{equation*}\archiveformula{f_{n m} = f_{n m}^{(0)} + \sum_{k}^{\prime} \frac{V_{n k} f_{k m}^{(0)}}{E_{n}^{(0)} - E_{k}^{(0)}} + \sum_{k}^{\prime} \frac{V_{k m} f_{n k}^{(0)}}{E_{m}^{(0)} - E_{k}^{(0)}}.}\tag{38.12}\label{eq:38.12}\end{equation*}
+
+In the first sum \(k \neq n\), while in the second \(k \neq m\).

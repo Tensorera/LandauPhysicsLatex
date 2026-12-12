@@ -1,0 +1,53 @@
+## 题面
+
+> [中文第 5 卷 · §112 · 第 5 题 · 原书 PDF 第 318 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch12-ex-s112-problems.tex) / [英文第 5 卷 · §112 · 第 5 题 · 原书 PDF 第 362 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch12-ex-s112-problems.tex)
+
+以体积 $V$ 和温度 $T$ 为独立热力学变量，求熵涨落与体积涨落的相关量 $\langle\Delta S\,\Delta V\rangle$。粒子数固定，取 $k_{\mathrm B}=1$。
+
+## 解答
+
+### 解题思路
+
+将熵涨落按 $\Delta V$ 和 $\Delta T$ 展开，与 $\Delta V$ 的相关量只保留体积项。用麦克斯韦关系改写熵的定温体积导数，再用状态方程把结果化为定压温度导数。
+
+### 从熵的体积导数求相关量
+
+设 $C_V$ 为定容热容，$P$ 为压强。由 $S=S(V,T)$，
+
+$$
+\Delta S=\left(\frac{\partial S}{\partial V}\right)_T\Delta V
++\frac{C_V}{T}\Delta T.
+$$
+
+在这组变量下，高斯分布给出 $\langle\Delta T\,\Delta V\rangle=0$ 和 $\langle(\Delta V)^2\rangle=-T(\partial V/\partial P)_T$。利用麦克斯韦关系 $(\partial S/\partial V)_T=(\partial P/\partial T)_V$，有
+
+$$
+\langle\Delta S\,\Delta V\rangle
+=\left(\frac{\partial P}{\partial T}\right)_V\langle(\Delta V)^2\rangle
+=-T\left(\frac{\partial P}{\partial T}\right)_V
+     \left(\frac{\partial V}{\partial P}\right)_T.
+$$
+
+定压时，状态方程满足 $\mathrm dP=(\partial P/\partial T)_V\,\mathrm dT+(\partial P/\partial V)_T\,\mathrm dV=0$，所以
+
+$$
+\left(\frac{\partial V}{\partial T}\right)_P
+=-\frac{(\partial P/\partial T)_V}{(\partial P/\partial V)_T}
+=-\left(\frac{\partial P}{\partial T}\right)_V
+  \left(\frac{\partial V}{\partial P}\right)_T.
+$$
+
+因此
+
+$$
+\boxed{\langle\Delta S\,\Delta V\rangle
+=T\left(\frac{\partial V}{\partial T}\right)_P.}
+$$
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. $\langle \Delta S\Delta V\rangle = (\partial V / \partial T)_P T.$
+
+---

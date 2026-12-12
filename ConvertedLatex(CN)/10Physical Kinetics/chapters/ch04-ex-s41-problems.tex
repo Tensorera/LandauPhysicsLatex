@@ -1,0 +1,20 @@
+\archiveproblems{习题}
+
+% Source PDF p. 172
+\hyperref[sec:34]{\S~34} 中曾经证明. 具有波数 \(k\) 的电子密度的微扰已经由于朗道阻尼被消除后, 分布函数的微扰仍继续像 \(\mathrm{e}^{-\mathrm{i}k \cdot \omega t}\) \eqref{eq:34.16} 那样振荡. 求出当时间 \(t >> 1 / (k \bar{v})\) 时, 由于库仑碰撞这些振荡的阻尼.
+
+\noindent \textbf{解:}我们寻求下列形式的分布函数:
+\begin{equation*}\archiveformula{f = f_{0} + \delta f, \quad \delta f = a (t, \boldsymbol{v}) e^{- i k \cdot \boldsymbol{v} t + i k \cdot r},}\tag{1}\end{equation*}
+其中 \(\delta f\) 是平衡分布 \(f_{0}\) 的微扰，而 \(a\) 是速度的慢变函数（仅在区间 \(\sim \bar{v} >> 1 / (kt)\) 才有明显变化). 将(1)代入\eqref{eq:41.12}，我们只需在被积表达式中保留下面这样的项：
+\begin{equation*}\archiveformula{- f_{0} \left(\boldsymbol{p}^{\prime}\right) \frac{\partial \delta f (\boldsymbol{p})}{\partial \boldsymbol{p}} \approx \frac{\mathrm{i}}{m} \boldsymbol{k} t \delta f (\boldsymbol{p}) f_{0} \left(\boldsymbol{p}^{\prime}\right);}\end{equation*}
+
+其余项仅有很小贡献, 这或者是由于迅速振荡因子 \(\exp(-\mathrm{i}k \cdot v't)\) 使积分变得很小. 或者是由于它们并不包含因子 \(kt >> 1/\bar{v}\). 对于后一原因, 在计算 \(\nabla_p \cdot s\) 时需要求导的也只有指数因子. 于是动理方程给出
+\begin{equation*}\archiveformula{\frac{\partial a}{\partial t} = - k_{\alpha} k_{\beta} b_{\alpha \beta} t^{2} a,}\end{equation*}
+其中数量级上系数 \(b_{\alpha \beta} \sim \bar{v}^2 \nu\) ，而 \(\nu\) 是碰撞频率。因此
+\begin{equation*}\archiveformula{a (t, \boldsymbol{v}) = a_{0} (\boldsymbol{v}) \exp \left\{- \frac{1}{3} k_{\alpha} k_{\beta} b_{\alpha \beta} t^{3} \right\},}\tag{2}\end{equation*}
+
+% Source PDF p. 173
+从而振荡的阻尼时间是
+\begin{equation*}\archiveformula{\tau_{\mathrm{d}} \sim \nu^{- 1 / 3} (k \bar{v})^{- 2 / 3}.}\end{equation*}
+
+因为朗道阻尼的整个理论仅当 \(k\bar{v} >> \nu\) 才有意义，我们有 \(\tau_{\mathrm{d}} << 1 / \nu\).(2)式的结果仅当其中指数远小于(1)式中指数kvt时才正确；为此我们必须有 \(t << (\nu k\bar{v})^{-1 / 2}\).此时，振荡被阻尼到乘以因子 \(\exp \left[-\sqrt{k\bar{v} / \nu}\right]\)

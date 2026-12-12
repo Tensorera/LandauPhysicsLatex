@@ -1,0 +1,70 @@
+\setcounter{section}{28}\section{The permittivity of a collisionless plasma}\label{sec:29}
+
+% Source PDF p. 130
+In the general case of arbitrary k, when spatial dispersion plays an important part, the calculation of the permittivity requires the use of the transport equation. We shall do so on the assumptions that the dielectric polarization of the plasma involves only electrons, and that the movement of the ions is unimportant (this is called an electron plasma). The condition for such assumptions to be admissible, and the generalization of the results, will be discussed in \hyperref[sec:31]{\S~31}.
+
+For a weak field, we look for the electron distribution function in the form \(f = f_{0} + \delta f\), where \(f_{0}\) is the stationary isotropic homogeneous distribution function unperturbed by the field, and \(\delta f\) the change in it due to the field. Neglecting the second-order terms in the transport equation, we have
+\begin{equation*}\archiveformula{\frac{\partial \delta f}{\partial t} + \mathbf{v} \cdot \frac{\partial \delta f}{\partial \mathbf{r}} = e \left(\mathbf{E} + \frac{\mathbf{v} \times \mathbf{B}}{c}\right) \cdot \frac{\partial f_{0}}{\partial \mathbf{p}}.}\end{equation*}
+
+In an isotropic plasma, the distribution function depends only on the magnitude of the momentum. For such a function, the direction of the vector \(\partial f_{0} / \partial p\) is the same as that of \(p = mv\), and its scalar product with \(\mathbf{v} \times \mathbf{B}\) is zero. In the linear approximation, therefore, the magnetic field does not affect the distribution function. The resulting equation for \(\delta f\) is
+
+\archivenote{† This is correct for \(\epsilon_{t}\). For \(\epsilon_{t}\) (if \(l \ll \bar{v}/\omega\) ), because of particle diffusion along the field, \(r_{\mathrm{cos}} \sim (l\bar{v}/\omega)^{1/2}\).}
+
+% Source PDF p. 131
+\begin{equation*}\archiveformula{\frac{\partial \delta f}{\partial t} + \mathbf{v} \cdot \frac{\partial \delta f}{\partial \mathbf{r}} = e \mathbf{E} \cdot \frac{\partial f_{0}}{\partial \mathbf{p}}.}\tag{29.1}\label{eq:29.1}\end{equation*}
+
+The function \(\delta f\) is assumed to be proportional to \(\exp[i(\mathbf{k} \cdot \mathbf{r} - \omega t)]\), like the field E. Then \eqref{eq:29.1} gives
+\begin{equation*}\archiveformula{\delta f = \frac{e E}{i (\mathbf{k} . v - \omega)} \cdot \frac{\partial f_{0}}{\partial p}.}\tag{29.2}\label{eq:29.2}\end{equation*}
+
+The condition for the field to be small results from the requirement that \(\delta f\) be small in comparison with \(f_{0}\). The coefficient of \(\partial f_{0} / \partial p\) in \eqref{eq:29.2} is the amplitude of the momentum acquired by the electron in the field E. This must be small in comparison with the mean momentum \(m\vec{v}\) determined according to the distribution \(f_{0}\).
+
+In an unperturbed plasma, the electron charge density is balanced at every point by the ion charges, and the current density is identically zero, since the plasma is isotropic. The charge density and current density in the plasma perturbed by the field are
+\begin{equation*}\archiveformula{\rho = - e \int \delta f d^{3} p, \quad \mathbf{j} = - e \int v \delta f d^{3} p.}\tag{29.3}\label{eq:29.3}\end{equation*}
+
+These quantities, like \(\delta f\), are proportional to \(\exp[i(k \cdot r - \omega t)]\), and according to \eqref{eq:28.1} their relation to the dielectric polarization is given by
+\begin{equation*}\archiveformula{\mathrm{i} \mathbf{k}. \mathbf{P} = - \rho , - \mathrm{i} \omega \mathbf{P} = \mathbf{j}.}\tag{29.4}\label{eq:29.4}\end{equation*}
+
+The method of taking the integrals in \eqref{eq:29.3} requires more precise specification, however, since the function \(\delta f\) has a pole at
+\begin{equation*}\archiveformula{\omega = \mathbf{k}. \mathbf{v}.}\tag{29.5}\label{eq:29.5}\end{equation*}
+
+In order to attach a meaning to the integral, we shall consider not a strictly harmonic field \((\times e^{-t\omega})\) but one which is applied with infinite slowness from \(t = -\infty\) onwards. This description of the field corresponds to adding to its frequency an infinitesimal positive imaginary part, i.e. replacing \(\omega\) by \(\omega + i\delta\) with \(\delta \to 0\); we then have \(E \propto e^{-t\omega}e^{i\delta} \to 0\) as \(t \to -\infty\), and the unlimited increase of the field caused by the factor \(e^{i\delta}\) is unimportant as \(t \to \infty\), since the causality principle shows that it cannot affect what is observed at finite times \(t\) (whereas with \(\delta < 0\) the field would have been large in the past, and this would prevent the use of the approximation linear in the field). Thus the rule for avoiding the poles \eqref{eq:29.5} is expressed by
+\begin{equation*}\archiveformula{\omega \rightarrow \omega + i 0;}\tag{29.6}\label{eq:29.6}\end{equation*}
+this was first established by L. D. Landau (1946).
+
+The rule \eqref{eq:29.6} can also be arrived at from a different standpoint, by including in the transport equation an infinitesimal collision integral \(C(f) = -\nu \delta f\). The addition of such a term on the right of \eqref{eq:29.1} is equivalent to the change \(\omega \rightarrow \omega + i\nu\) in the term \(\partial \delta f / \partial t = -i\omega \delta f\); then, as \(\nu \rightarrow 0\), we again have the rule \eqref{eq:29.6}.†
+
+% Source PDF p. 132
+The integrations using the rule \eqref{eq:29.6} involve integrals of the form
+\begin{equation*}\archiveformula{\int_{- \infty}^{\infty} \frac{f (z) d z}{z - i \delta}, \quad \delta > 0.}\end{equation*}
+
+In such an integral, the path of integration in the complex \(z\) -plane passes below the point \(z = i\delta\); as \(\delta \to 0\), this is equivalent to an integration along the real axis but passing along an infinitesimal semicircle below the pole \(z = 0\). The contribution to the integral from this semicircle is given by half the residue of the integrand, and the result is
+\begin{equation*}\archiveformula{\int_{- \infty}^{\infty} \frac{f (z)}{z - \mathrm{i} 0} d z = \mathrm{P} \int_{- \infty}^{\infty} \frac{f (z)}{z} d z + \mathrm{i} \pi f (0),}\tag{29.7}\label{eq:29.7}\end{equation*}
+where \(\mathrm{P}\) denotes the principal value of the integral. This may also be written symbolically
+\begin{equation*}\archiveformula{\frac{1}{z - \mathrm{i} 0} = \mathrm{P} \frac{1}{z} + \mathrm{i} \pi \delta(z),}\tag{29.8}\label{eq:29.8}\end{equation*}
+where P now denotes that the principal values are taken in subsequent integrations. Let us calculate the longitudinal part of the plasma permittivity, using the first relation \eqref{eq:29.4}, in which we substitute \(\delta\rho\) from \eqref{eq:29.3} and \eqref{eq:29.2}:
+\begin{equation*}\archiveformula{\mathrm{i} \mathbf{k}. \mathbf{P} = - e^{2} \mathbf{E} \cdot \int \frac{\partial f_{0}}{\partial \mathbf{p}} \frac{d^{3} p}{i (\mathbf{k} . \mathbf{v} - \omega - i 0)}.}\end{equation*}
+
+Let the field E, and therefore P, be parallel to k. Then \(4\pi\mathbf{P}=(\epsilon_{i}-1)\mathbf{E}\). We thus arrive at the following formula for the longitudinal permittivity of a plasma having any stationary distribution function \(f(p)\) (the suffix 0 to f will be omitted):
+\begin{equation*}\archiveformula{\epsilon_{i} = 1 - \frac{4 \pi e^{2}}{k^{2}} \int \mathbf{k} \cdot \frac{\partial f}{\partial \mathbf{p}} \frac{d^{3} p}{\mathbf{k} \cdot \mathbf{v} - \omega - i 0}.}\tag{29.9}\label{eq:29.9}\end{equation*}
+
+We take the x-axis along k. Only f in the integrand in \eqref{eq:29.9} depends on \(p_{y}\) and \(p_{z}\). The formula may therefore be written differently by using the distribution function only with respect to \(p_{x} = mv_{x}\):
+\begin{equation*}\archiveformula{f (p_{x}) = \int f (p) d p_{y} d p_{z}.}\end{equation*}
+
+Then
+\begin{equation*}\archiveformula{\epsilon_{i} = 1 - \frac{4 \pi e^{2}}{k} \int_{x}^{\infty} \frac{d f (p_{x})}{d p_{x}} \frac{d p_{x}}{k v_{x} - \omega - i 0}.}\tag{29.10}\label{eq:29.10}\end{equation*}
+
+In an isotropic plasma, \(f(p_{x})\) is an even function.
+
+\archivenote{In this analysis, there are essentially two limits taken; those of small fields (linearization of the equation) and of \(\nu\to0\). It should be noted that the former limit is taken first. The necessity of this sequence arises from that of fulfilling the condition \(\delta f\ll f_{0}\) in linearization; when \(\nu=0\), the increment \(\delta f\) tends to infinity at \(k\), \(\nu=\omega\).}
+
+% Source PDF p. 133
+An important result may be noted immediately. The permittivity of a collisionless plasma is a complex quantity; the imaginary part of the integral \eqref{eq:29.10} is determined by \eqref{eq:29.7}. This important result will be discussed further in \hyperref[sec:30]{\S~30}; here, we shall consider the analytical properties of the function of the frequency \(\omega\) that is defined by the integral \eqref{eq:29.10}. It is known from the general properties of the permittivity that this function can have singularities only in the lower half of the complex \(\omega\) -plane (see ECM, §62); this is a consequence of the definition \eqref{eq:28.5}. It is, however, useful to see how it also follows directly from \eqref{eq:29.10}, and to elucidate the relationship between these singularities and the properties of the distribution function \(f(p_{i})\).
+
+With a change of notation for the variable of integration, we can write the integral in \eqref{eq:29.10} as
+\begin{equation*}\archiveformula{\int_{C} \frac{d f (z)}{d z} \frac{d z}{z - \omega / k}.}\tag{29.11}\label{eq:29.11}\end{equation*}
+
+The integration is taken along the real axis in the complex z-plane, but passing below the point \(z = \omega / k\) (Fig. 7a). The integral \eqref{eq:29.11} then defines an analytic function throughout the upper half-plane of \(\omega\) also: for any such \(\omega\) the pole \(z = \omega / k\) is passed beneath, as it should be. In the analytical continuation of this function to the lower half-plane, however, the need to pass beneath the pole demands an appropriate shift of the contour of integration (Fig. 7b). But the function \(df(z) / dz\), which is regular for real z, in general has singularities for complex z (at \(z_{0}\), say), some of which are in the lower half-plane. It is impossible to bring the integration contour C away from the pole \(z = \omega / k\) when this pole comes close to one of the singularities \(z_{0}\) and C is pinched between the two points. Thus the function \eqref{eq:29.11} has singularities in the lower half-plane of \(\omega\) at values of \(\omega / k\) that coincide with the singularities of \(df(z) / dz\).
+
+\archiveimage{0.542}{p0133-2288.jpg}
+
+\phantomsection\label{fig:7}\archiveimage{0.534}{p0133-2289.jpg}\archivecaption{\hyperref[fig:7]{Fig. 7}.}

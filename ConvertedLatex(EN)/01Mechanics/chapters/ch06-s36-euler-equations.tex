@@ -1,0 +1,34 @@
+\setcounter{section}{35}\section{Euler’s equations}\label{sec:36}
+
+% Source PDF p. 141
+The equations of motion given in \hyperref[sec:34]{\S~34} relate to the fixed system of coordinates: the derivatives dP/dt and dM/dt in equations \eqref{eq:34.1} and \eqref{eq:34.3} are the rates of change of the vectors P and M with respect to that system. The simplest relation between the components of the rotational angular momentum M of a rigid body and the components of the angular velocity occurs, however, in the moving system of co-ordinates whose axes are the principal axes of inertia. In order to use this relation, we must first transform the equations of motion to the moving co-ordinates \(x_{1}, x_{2}, x_{3}\).
+
+Let dA/dt be the rate of change of any vector A with respect to the fixed system of co-ordinates. If the vector A does not change in the moving system, its rate of change in the fixed system is due only to the rotation, so that dA/dt = \(Ω\) × A; see \hyperref[sec:9]{\S~9}, where it has been pointed out that formulae such as \eqref{eq:9.1} and \eqref{eq:9.2} are valid for any vector. In the general case, the right-hand side includes also the rate of change of the vector A with respect to the moving system. Denoting this rate of change by d'A/dt, we obtain
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \mathbf{A}}{\mathrm{d} t} = \frac{\mathrm{d}^{\prime} \mathbf{A}}{\mathrm{d} t} + \boldsymbol{\Omega} \times \mathbf{A}.}\tag{36.1}\label{eq:36.1}\end{equation*}
+
+% Source PDF p. 142
+Using this general formula, we can immediately write equations \eqref{eq:34.1} and \eqref{eq:34.3} in the form
+\begin{equation*}\archiveformula{\frac{\mathrm{d}^{\prime} \mathbf{P}}{\mathrm{d} t} + \boldsymbol{\Omega} \times \mathbf{P} = \mathbf{F}, \quad \frac{\mathrm{d}^{\prime} \mathbf{M}}{\mathrm{d} t} + \boldsymbol{\Omega} \times \mathbf{M} = \mathbf{K}.}\tag{36.2}\label{eq:36.2}\end{equation*}
+
+Since the differentiation with respect to time is here performed in the moving system of co-ordinates, we can take the components of equations \eqref{eq:36.2} along the axes of that system, putting \((\mathrm{d}^{\prime}\mathbf{P}/\mathrm{d}t)_{1}=\mathrm{d}P_{1}/\mathrm{d}t,\ldots,(\mathrm{d}^{\prime}\mathbf{M}/\mathrm{d}t)_{1}=\mathrm{d}M_{1}/\mathrm{d}t,\ldots\), where the suffixes 1, 2, 3 denote the components along the axes \(x_{1}, x_{2}, x_{3}\). In the first equation we replace P by \(\mu V\), obtaining
+\begin{equation*}\archiveformula{\left. \begin{array}{l} \mu \bigg(\frac{\mathrm{d} V_{1}}{\mathrm{d} t} + \Omega_{2} V_{3} - \Omega_{3} V_{2} \bigg) = F_{1}, \\ \mu \bigg(\frac{\mathrm{d} V_{2}}{\mathrm{d} t} + \Omega_{3} V_{1} - \Omega_{1} V_{3} \bigg) = F_{2}, \\ \mu \bigg(\frac{\mathrm{d} V_{3}}{\mathrm{d} t} + \Omega_{1} V_{2} - \Omega_{2} V_{1} \bigg) = F_{3}. \end{array} \right\}}\tag{36.3}\label{eq:36.3}\end{equation*}
+
+If the axes \(x_{1}, x_{2}, x_{3}\) are the principal axes of inertia, we can put \(M_{1} = I_{1}\Omega_{1}\), etc., in the second equation \eqref{eq:36.2}, obtaining
+\begin{equation*}\archiveformula{\left. \begin{array}{l} I_{1} \mathrm{d} \Omega_{1} / \mathrm{d} t + (I_{3} - I_{2}) \Omega_{2} \Omega_{3} = K_{1}, \\ I_{2} \mathrm{d} \Omega_{2} / \mathrm{d} t + (I_{1} - I_{3}) \Omega_{3} \Omega_{1} = K_{2}, \\ I_{3} \mathrm{d} \Omega_{3} / \mathrm{d} t + (I_{2} - I_{1}) \Omega_{1} \Omega_{2} = K_{3}. \end{array} \right\}}\tag{36.4}\label{eq:36.4}\end{equation*}
+
+These are Euler's equations.
+
+In free rotation, \(\mathbf{K} = 0\), so that Euler's equations become
+\begin{equation*}\archiveformula{\left. \begin{array}{l} \mathrm{d} \Omega_{1} / \mathrm{d} t + (I_{3} - I_{2}) \Omega_{2} \Omega_{3} / I_{1} = 0, \\ \mathrm{d} \Omega_{2} / \mathrm{d} t + (I_{1} - I_{3}) \Omega_{3} \Omega_{1} / I_{2} = 0, \\ \mathrm{d} \Omega_{3} / \mathrm{d} t + (I_{2} - I_{1}) \Omega_{1} \Omega_{2} / I_{3} = 0. \end{array} \right\}}\tag{36.5}\label{eq:36.5}\end{equation*}
+
+As an example, let us apply these equations to the free rotation of a symmetrical top, which has already been discussed. Putting \(I_{1} = I_{2}\), we find from the third equation \(\dot{\Omega}_{3} = 0\), i.e. \(\Omega_{3} = \text{constant}\). We then write the first two equations as \(\dot{\Omega}_{1} = -\omega \Omega_{2}\), \(\dot{\Omega}_{2} = \omega \Omega_{1}\), where
+\begin{equation*}\archiveformula{\omega = \Omega_{3} (I_{3} - I_{1}) / I_{1}}\tag{36.6}\label{eq:36.6}\end{equation*}
+is a constant. Multiplying the second equation by \(i\) and adding, we have \(\mathrm{d}(\Omega_1 + i\Omega_2) / \mathrm{d}t = iw(\Omega_1 + i\Omega_2)\), so that \(\Omega_1 + i\Omega_2 = A\exp (iwt)\), where \(A\) is a constant, which may be made real by a suitable choice of the origin of time. Thus
+\begin{equation*}\archiveformula{\Omega_{1} = A \cos \omega t \quad \Omega_{2} = A \sin \omega t.}\tag{36.7}\label{eq:36.7}\end{equation*}
+
+% Source PDF p. 143
+This result shows that the component of the angular velocity perpendicular to the axis of the top rotates with an angular velocity \(\omega\), remaining of constant magnitude \(A = \sqrt{(\Omega_{1}^{2} + \Omega_{2}^{2})}\). Since the component \(\Omega_{3}\) along the axis of the top is also constant, we conclude that the vector \(\Omega\) rotates uniformly with angular velocity \(\omega\) about the axis of the top, remaining unchanged in magnitude. On account of the relations \(M_{1} = I_{1}\Omega_{1}\), \(M_{2} = I_{2}\Omega_{2}\), \(M_{3} = I_{3}\Omega_{3}\) between the components of \(\Omega\) and M, the angular momentum vector M evidently executes a similar motion with respect to the axis of the top.
+
+This description is naturally only a different view of the motion already discussed in \hyperref[sec:33]{\S~33} and \hyperref[sec:35]{\S~35}, where it was referred to the fixed system of coordinates. In particular, the angular velocity of the vector M (the Z-axis in \hyperref[fig:48]{Fig. 48}, \hyperref[sec:35]{\S~35}) about the x₃-axis is, in terms of Eulerian angles, the same as the angular velocity \(-\psi\). Using equations \eqref{eq:35.4}, we have
+\begin{equation*}\archiveformula{\dot{\psi} = \frac{M \cos \theta}{I_{3}} - \dot{\phi} \cos \theta = M \cos \theta \left(\frac{1}{I_{3}} - \frac{1}{I_{1}}\right),}\end{equation*}
+or \(-\dot{\psi}=\Omega_{3}(I_{3}-I_{1})/I_{1}\), in agreement with \eqref{eq:36.6}.

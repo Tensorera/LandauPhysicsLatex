@@ -1,0 +1,70 @@
+## 题面
+
+> [中文第 9 卷 · §44 · 第 1 题 · 原书 PDF 第 179 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch05-ex-s44-problems.tex) / [英文第 9 卷 · §44 · 第 1 题 · 原书 PDF 第 187 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch05-ex-s44-problems.tex)
+
+在伦敦情况下，求置于均匀外磁场中的超导小球的磁矩。球的半径 $R$ 远小于伦敦穿透深度 $\delta$。采用高斯单位制。
+
+## 解答
+
+### 解题思路
+
+当 $R\ll\delta$ 时，可用均匀外场的矢势计算第一阶屏蔽电流。选取在球面上沿切向的矢势，电流就自然满足无径向分量的边界条件。
+
+### 屏蔽电流与磁矩
+
+以球心为原点，记外磁场为 $\boldsymbol{\mathfrak H}$。在所求阶次，球内磁感应强度可取 $\boldsymbol B\simeq\boldsymbol{\mathfrak H}$，并选取
+
+$$
+\boldsymbol A=\frac12\boldsymbol{\mathfrak H}\times\boldsymbol r.
+$$
+
+该矢势的旋度等于 $\boldsymbol{\mathfrak H}$，且由 $\boldsymbol n\parallel\boldsymbol r$ 可知球面上 $\boldsymbol n\cdot\boldsymbol A=0$。在无涡旋、凝聚相位取常数的伦敦状态中，有
+
+$$
+\boldsymbol j=-\frac{c}{4\pi\delta^2}\boldsymbol A
+=-\frac{c}{8\pi\delta^2}\boldsymbol{\mathfrak H}\times\boldsymbol r.
+$$
+
+这个电流沿球面切向。它产生的磁场相对于外场的量级为 $R^2/\delta^2$，故用外场计算领先阶电流是自洽的。
+
+高斯单位制下，磁矩为
+
+$$
+\boldsymbol M
+=\frac{1}{2c}\int_{r<R}\boldsymbol r\times\boldsymbol j\,\mathrm dV
+=-\frac{1}{16\pi\delta^2}
+\int_{r<R}\bigl[r^2\boldsymbol{\mathfrak H}
+-\boldsymbol r(\boldsymbol r\cdot\boldsymbol{\mathfrak H})\bigr]\,\mathrm dV.
+$$
+
+球对称性给出 $\int r_i r_j\,\mathrm dV=\frac13\delta_{ij}\int r^2\,\mathrm dV$，而 $\int r^2\,\mathrm dV=4\pi R^5/5$。因此
+
+$$
+\boxed{\boldsymbol M\simeq-\frac{R^5}{30\delta^2}\boldsymbol{\mathfrak H}}.
+$$
+
+磁矩与外场反向，符号符合抗磁屏蔽。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. When $R \ll \delta$ , the magnetic field within the sphere may be regarded as constant and equal to the external field $\mathfrak{H}$ . If the vector potential is taken in the form $A = \frac{1}{2}\Phi \times r$ , we can put simply
+
+$$
+\mathbf {j} = - \left(n _ {s} e ^ {2} / m c\right) \mathbf {A},
+$$
+
+i.e. take $\Phi = 0$ in (44.7): the boundary condition for the normal component of the current to be zero on the surface of the sphere (n.j = 0) is then automatically satisfied. The magnetic moment is calculated as the integral
+
+$$
+\mathbf {M} = \frac {1}{2 c} \int \mathbf {r} \times \mathbf {j} d V
+$$
+
+over the volume of the sphere, and is
+
+$$
+\mathbf {M} = - R ^ {5} \mathfrak {H} / 3 0 \delta^ {2}.
+$$
+
+---

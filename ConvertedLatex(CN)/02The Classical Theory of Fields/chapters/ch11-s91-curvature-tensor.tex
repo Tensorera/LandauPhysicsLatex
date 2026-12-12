@@ -1,0 +1,58 @@
+\setcounter{section}{90}\section{曲率张量}\label{sec:91}
+
+% Source PDF p. 301
+让我们再来讨论矢量的平行移动的概念. 如 \hyperref[sec:85]{\S~85} 所述, 在四维弯曲空间的普遍情形下, 一个矢量的无限小平行移动被定义为这样的移动, 在这个移动中, 矢量的分量在一个坐标系中不改变, 这个坐标系在指定的无限小的体积元内是伽利略坐标系.
+
+假如 \(x^{i} = x^{i}(s)\) 是某一曲线的参数方程（ \(s\) 是从某一点起量得的弧长），那么，矢量 \(u^{i} = \mathrm{d}x^{i} / \mathrm{d}s\) 就是与该曲线相切的单位矢量。假如我们所考虑的曲线是测地线，那么，沿着测地线 \(\mathrm{D}u^{i} = 0\) 。这就是说，假如将矢量 \(u^{i}\) 从测地线上的一点 \(x^{i}\) 平行移动到同一曲线上的另一点 \(x^{i} + \mathrm{d}x^{i}\) ，那么，这个矢量将与在 \(x^{i} + \mathrm{d}x^{i}\) 点与测地线相切的矢量 \(u^{i} + \mathrm{d}u^{i}\) 重合。因此，当测地线的切线沿测地线本身移动时，切线将自平行地移动。
+
+另一方面，当两个矢量平行移动时，它们之间的“夹”角显然保持不变。因此我们可以说，任意的矢量沿着任何一条测地线平行移动时，矢量同测地线的切线所夹之角保持不变。换句话说，当一个矢量平行移动时，它沿测地线方向的分量在路程的所有点上应当是不变的。
+
+在弯曲空间中，有一个非常重要的情况，一个矢量从一给定点到另一给定点的平行移动，假如沿着不同的路径进行，会得到不同的结果。特别地，由此可以推断，假如我们将一个矢量沿着某一条闭合回路自平行地移动，那么，在回到出发点时，这个矢量将不与原来的矢量重合。
+
+为了了解这一点，让我们考虑一个二维弯曲空间，即任意的弯曲面。\hyperref[fig:19]{图19}表示被三条测地线所包围的这样的曲面的一部分。我们来将矢量1沿着这三条曲线所构成的回路平行移动。在沿着曲线 \(AB\) 移动时，矢量1与曲线所成之角保持不变，而当到达 \(B\) 点时则变为矢量2。与此相似，在沿着 \(BC\) 移动时，矢量2变为矢量3. 最后，当矢量沿曲线 \(CA\) 从 \(C\) 点移到 \(A\) 点时，它与这条曲线所成之角保持不变，在到达 \(A\) 点时，该矢量变为矢量 \(1'\) ，而矢量 \(1'\) 与矢量1并不重合.
+
+% Source PDF p. 302
+\phantomsection\label{fig:19}\archiveimage{0.400}{p0302-2514.jpg}\archivecaption{\hyperref[fig:19]{图19}}
+
+现在我们来求一个矢量围绕任何无限小的闭合回路平行移动时所生变化的普遍公式. 这个变化 \(\Delta A_{k}\) 显然可以写成 \(\oint \delta A_{k}\) 的形式, 此处的积分是沿着一给定回路而取的. 用表达式 \eqref{eq:85.5} 代替 \(\delta A_{k}\), 我们就有
+\begin{equation*}\archiveformula{\Delta A_{k} = \oint \Gamma_{k l}^{i} A_{i} \mathrm{d} x^{l};}\tag{91.1}\label{eq:91.1}\end{equation*}
+
+被积函数中的矢量 \(A_{i}\) 在沿回路移动时是变化的.
+
+为了对这个积分作进一步的变换，有必要指出以下内容。在回路内的各个点上矢量 \(A_{i}\) 的值并不是唯一的，它们依赖于我们到达该点所经过的路径。但是根据后面得到的结果，我们将看到这个非唯一性与二阶小量有关。因此准确到该变换足够的一阶精度，可以将无限小回路内的点上的矢量 \(A_{i}\) 的分量看做是由回路上的矢量值自身所唯一决定的，其关系式是 \(\delta A_{i} = \Gamma_{il}^{n}A_{n}\mathrm{d}x^{l}\) ，也就是说，由以下导数关系决定：
+\begin{equation*}\archiveformula{\frac{\partial A_{i}}{\partial x^{l}} = \Gamma_{i l}^{n} A_{n}.}\tag{91.2}\label{eq:91.2}\end{equation*}
+
+现在对积分\eqref{eq:91.1}使用斯托克斯定理\eqref{eq:6.19}，并考虑到所研究的回路包围的表面的面积是无限小量 \(\Delta f^{lm}\) ，我们得到
+\begin{equation*}\archiveformula{\begin{array}{l} \Delta A_{k} = \frac{1}{2} \left[ \frac{\partial(\Gamma_{k m}^{i} A_{i})}{\partial x^{l}} - \frac{\partial(\Gamma_{k l}^{i} A_{i})}{\partial x^{m}} \right] \Delta f^{l m} = \\ = \frac{1}{2} \left[ \frac{\partial \Gamma_{k m}^{i}}{\partial x^{l}} A_{i} - \frac{\partial \Gamma_{k l}^{i}}{\partial x^{m}} A_{i} + \Gamma_{k m}^{i} \frac{\partial A_{i}}{\partial x^{l}} - \Gamma_{k l}^{i} \frac{\partial A_{i}}{\partial x^{m}} \right] \Delta f^{l m}. \end{array}}\end{equation*}
+
+将从\eqref{eq:91.2}式求出的导数代入上式，最终求得：
+\begin{equation*}\archiveformula{\Delta A_{k} = \frac{1}{2} R^{i}_{k l m} A_{i} \Delta f^{l m},}\tag{91.3}\label{eq:91.3}\end{equation*}
+% Source PDF p. 303
+式中， \(R^{i}_{klm}\) 是一个四阶张量：
+\begin{equation*}\archiveformula{R_{k l m}^{i} = \frac{\partial \Gamma_{k m}^{i}}{\partial x^{l}} - \frac{\partial \Gamma_{k l}^{i}}{\partial x^{m}} + \Gamma_{n l}^{i} \Gamma_{k m}^{n} - \Gamma_{n m}^{i} \Gamma_{k l}^{n}.}\tag{91.4}\label{eq:91.4}\end{equation*}
+
+\eqref{eq:91.3} 式的左边的 \(\Delta A_{k}\) 是在同一点的矢量值之差，是一个矢量，由此可见， \(R^{i}_{klm}\) 是一个张量。张量 \(R^{i}_{klm}\) 称为曲率张量，或称为黎曼张量。
+
+逆变矢量 \(A^k\) 的类似公式是容易求得的。为此，我们注意到，既然在平行移动时标量不改变，因此 \(\Delta(A^k B_k) = 0\) ，此处的 \(B_k\) 是某一协变矢量。利用\eqref{eq:91.3}，我们有
+\begin{equation*}\archiveformula{\begin{array}{r l} & {\Delta (A^{k} B_{k}) = A^{k} \Delta B_{k} + B_{k} \Delta A^{k} = \frac{1}{2} A^{k} B_{i} R^{i}_{k l m} \Delta f^{l m} + B_{k} \Delta A^{k} =} \\ & {\qquad = B_{k} \left(\Delta A^{k} + \frac{1}{2} A^{i} R^{k}_{i l m} \Delta f^{l m}\right) = 0,} \end{array}}\end{equation*}
+
+因为矢量 \(B_{k}\) 是任意的，所以
+\begin{equation*}\archiveformula{\Delta A^{k} = - \frac{1}{2} R_{i l m}^{k} A^{i} \Delta f^{l m}.}\tag{91.5}\label{eq:91.5}\end{equation*}
+
+假如我们将矢量 \(A_{i}\) 对 \(x^{k}\) 和 \(x^{l}\) 进行两次协变微分，那么，一般来说，与普通微分的情况不同，所得结果会与微分的次序有关。结果证明， \(A_{i;k;l} - A_{i;l;k}\) 这个差将为我们上面所介绍的同一张量所决定。就是说，我们有公式
+\begin{equation*}\archiveformula{A_{i; k; l} - A_{i; l; k} = A_{m} R^{m}_{i k l},}\tag{91.6}\label{eq:91.6}\end{equation*}
+
+在局域测地坐标系里直接计算就可以验证这个公式. 同理, 对于逆变矢量\footnote{公式\eqref{eq:91.7}可以从\eqref{eq:91.6}通过升高指标 \(i\) 和使用张量 \(R_{iklm}\) 的对称性（\hyperref[sec:92]{\S~92}）直接得到.},
+\begin{equation*}\archiveformula{A^{i}_{; k; l} - A^{i}_{; l; k} = - A^{m} R^{i}_{m k l}.}\tag{91.7}\label{eq:91.7}\end{equation*}
+
+最后，也很容易得到张量的二阶导数的类似公式（最简便的方法是考虑，比方说，一个形如 \(A_{i}B_{k}\) 张量的特例，并利用公式\eqref{eq:91.6}和\eqref{eq:91.7}；这样所得到的公式，由于是线性的，所以对于任意的张量 \(A_{ik}\) 也有效）。因此，
+\begin{equation*}\archiveformula{A_{i k; l; m} - A_{i k; m; l} = A_{i n} R^{n}_{k l m} + A_{n k} R^{n}_{i l m}.}\tag{91.8}\label{eq:91.8}\end{equation*}
+
+显然，在四维平直空间中，曲率张量为零。事实上，在平直空间中，我们可以通过选择坐标系，使得在整个空间中都有 \(\Gamma_{kl}^{i} = 0\) ，于是就有 \(R^{i}_{klm} = 0\) 。由于 \(R^{i}_{klm}\) 的张量特性， \(R^{i}_{klm}\) 在任何其他坐标系中也等于零。这与下述事实有关，即在平直空间中，一个矢量从一点到另一点的平行移动是一个单值的运算，在沿着一条闭合回路绕行时，该矢量不改变。
+
+% Source PDF p. 304
+逆定理也是成立的：假如 \(R^{i}_{klm} = 0\) ，那么，空间就是平直的。事实上，在任何空间中，我们可以选择一个坐标系，这个坐标系在一个指定的无穷小的区域内是伽利略坐标系。假如 \(R^{i}_{klm} = 0\) ，那么，平行移动就是一个单值的运算。因此，借助于平行移动，可以将伽利略坐标系从这个已知的无限小区域移到空间的所有其余的区域，这样就对于整个空间建立了伽利略坐标系，也就是说，空间是欧氏的。
+
+因此，曲率张量为零与否是判别四维空间是平直还是弯曲空间的准则.
+
+我们指出，虽然在弯曲空间中在一指定点也能选择局域测地坐标系，但同时，在这同一点上的曲率张量并未化为零（因为 \(\Gamma_{kl}^{i}\) 的导数并不随同 \(\Gamma_{kl}^{i}\) 一齐化为零）.

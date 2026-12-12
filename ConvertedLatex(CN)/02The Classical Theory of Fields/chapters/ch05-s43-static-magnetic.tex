@@ -1,0 +1,60 @@
+\setcounter{section}{42}\section{恒定磁场}\label{sec:43}
+
+% Source PDF p. 127
+我们来研究一个作有限运动的电荷体系所产生的磁场。所谓有限运动，是指粒子在一切时间都在空间的有限区域内运动，而且它们的动量在一切时间都是有限的。这样的运动具有“稳定”的特征，考虑电荷所产生的磁场（对时间）的平均值 \(\overline{H}\) 是饶有兴趣的；这个平均磁场现在将仅是坐标的函数，而不是时间的函数，亦即是恒定的。
+
+% Source PDF p. 128
+为了求出平均场 \(\overline{H}\) 的方程，我们先对麦克斯韦方程
+\begin{equation*}\archiveformula{\operatorname{div} \pmb {H} = 0, \quad \operatorname{rot} \pmb {H} = \frac{1}{c} \frac{\partial \pmb {E}}{\partial t} + \frac{4 \pi}{c} \pmb {j}}\end{equation*}
+
+取时间平均值.
+
+这些方程中的第一个简单地给出
+\begin{equation*}\archiveformula{\operatorname{div} \overline{{{\boldsymbol{H}}}} = 0.}\tag{43.1}\label{eq:43.1}\end{equation*}
+
+在第二个方程中，导数 \(\partial E / \partial t\) 的平均值为零，正像在一般情况下任何一个在有限范围内变化的量的导数的平均值一样（见 \hyperref[sec:34]{\S~34} 第二个脚注）。因此，第二个麦克斯韦方程化为
+\begin{equation*}\archiveformula{\mathrm{rot} \overline{{H}} = \frac{4 \pi}{c} \overline{{j}}.}\tag{43.2}\label{eq:43.2}\end{equation*}
+
+这两个方程就决定了恒定场 \(\overline{H}\).
+
+我们按照
+\begin{equation*}\archiveformula{\operatorname{rot} \overline{{{A}}} = \overline{{{H}}}}\end{equation*}
+
+引入平均矢势 \(\overline{A}\). 将这个方程代入 \eqref{eq:43.2}. 可得
+\begin{equation*}\archiveformula{\operatorname{grad} \operatorname{div} \overline{{A}} - \Delta \overline{{A}} = \frac{4 \pi}{c} \overline{{j}}.}\end{equation*}
+
+但是我们知道，场的矢势未被唯一地确定，因而我们可以加一个任意的附加条件. 根据这点，我们这样来选择矢势 \(\overline{A}\) ，使
+\begin{equation*}\archiveformula{\operatorname{div} \overline{{{\boldsymbol{A}}}} = 0.}\tag{43.3}\label{eq:43.3}\end{equation*}
+
+这时，确定恒定磁场矢势的方程化为
+\begin{equation*}\archiveformula{\Delta \overline{{{A}}} = - \frac{4 \pi}{c} \overline{{{j}}}.}\tag{43.4}\label{eq:43.4}\end{equation*}
+
+很容易求解这个方程, 因为\eqref{eq:43.4}式与恒定电场的标势的泊松方程\eqref{eq:36.4}完全相似, 不过在那里的电荷密度 \(\rho\) 被这里的电流密度 \(\overline{j}/c\) 所代替而已. 与泊松方程的解\eqref{eq:36.8}相似, 我们可以直接写出
+\begin{equation*}\archiveformula{\overline{{{A}}} = \frac{1}{c} \int \frac{\overline{{{j}}}}{R} \mathrm{d} V,}\tag{43.5}\label{eq:43.5}\end{equation*}
+式中， \(R\) 是从我们求 \(\overline{A}\) 的那一点到体积元 \(\mathrm{d}V\) 的距离.
+
+在公式\eqref{eq:43.5}中，如果我们用 \(\rho v\) 代替 \(j\) ，并且记住所有的电荷都是点电荷，我们就可以从积分过渡到对电荷求和了。在这里，我们必须记着，在积分\eqref{eq:43.5}中， \(R\) 不过是一个积分变量，因此，它在求平均值的过程中不起作用. 如果我们用和
+% Source PDF p. 129
+\begin{equation*}\archiveformula{\sum \frac{e_{a} \boldsymbol{v}_{a}}{R_{a}}}\end{equation*}
+
+代替
+\begin{equation*}\archiveformula{\int \frac{j}{R} \mathrm{d} V,}\end{equation*}
+
+那么， \(R_{a}\) 就是各个粒子的径矢，这些径矢在电荷运动时是变动的。因此，我们应该写出
+\begin{equation*}\archiveformula{\overline{{A}} = \frac{1}{c} \sum \frac{\overline{{e_{a} v_{a}}}}{R_{a}},}\tag{43.6}\label{eq:43.6}\end{equation*}
+
+此外我们是对求和记号下的整个式子求平均值.
+
+知道了 \(\overline{A}\) ，我们就可以求出磁场，
+\begin{equation*}\archiveformula{\overline{{\boldsymbol{H}}} = \mathrm{rot} \overline{{\boldsymbol{A}}} = \mathrm{rot} \frac{1}{c} \int \frac{\overline{{\boldsymbol{j}}}}{R} \mathrm{d} V.}\end{equation*}
+
+算符 rot 只关系着我们求场的那一点的坐标，因此，rot 可以写在积分号内，而在微分的过程中，j 可以当做常量。将熟知的公式
+\begin{equation*}\archiveformula{\operatorname{rot} f \boldsymbol{a} = f \operatorname{rot} \boldsymbol{a} + \operatorname{grad} f \times \boldsymbol{a}}\end{equation*}
+
+(式中的 f 和 a 是任意的标量及矢量) 应用到积 \(\overline{j} \cdot \frac{1}{R}\) ，我们得到
+\begin{equation*}\archiveformula{\mathrm{rot} \frac{\overline{{\boldsymbol{j}}}}{R} = \mathrm{grad} \frac{1}{R} \times \overline{{\boldsymbol{j}}} = \frac{\overline{{\boldsymbol{j}}} \times \boldsymbol{R}}{R^{3}},}\end{equation*}
+
+因此，
+\begin{equation*}\archiveformula{\overline{{{{\boldsymbol{H}}}}} = \frac{1}{c} \int \frac{\overline{{{{\boldsymbol{j}}}}} \times \boldsymbol{R}}{R^{3}} \mathrm{d} V}\tag{43.7}\label{eq:43.7}\end{equation*}
+
+(径矢 R 是从 dV 指向我们求它的场的那一点). 这就是毕奥-萨伐尔定律.

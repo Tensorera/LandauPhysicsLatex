@@ -1,0 +1,31 @@
+\setcounter{section}{88}\section{倒易性原理}\label{sec:89}
+
+% Source PDF p. 397
+描写处于任意介质中的细导线为源发出的单色电磁波辐射的方程是
+\begin{equation*}\archiveformula{\operatorname{rot} \boldsymbol{E} = \mathrm{i} \frac{\omega}{c} \boldsymbol{B}, \quad \operatorname{rot} \boldsymbol{H} = - \mathrm{i} \frac{\omega}{c} \boldsymbol{D} + \frac{4 \pi}{c} \boldsymbol{j}_{\mathrm{ex}},}\tag{89.1}\label{eq:89.1}\end{equation*}
+其中 \(j_{ex}\) 为流过导线的周期 “外” (相对于介质而言) 电流密度.
+
+假设在介质中放置有两个不同的源 (具有相同频率); 我们将用下标 1 和 2 分别标记这两个源各自产生的场. 介质可以是任意地不均匀和各向异性的. 我们对介质性质的唯一假定, 是线性关系 \(D_{i} = \varepsilon_{ik}E_{k},\allowbreak B_{i} = \mu_{ik}H_{k}\) 成立, 其中 \(\varepsilon_{ik}\) 和 \(\mu_{ik}\) 为对称张量. 在这些条件下, 有可能得到联系两个源产生的场及其中外电流之间的关系式.
+
+% Source PDF p. 398
+将两个方程
+\begin{equation*}\archiveformula{\operatorname{rot} \pmb {E}_{1} = \mathrm{i} k \pmb {B}_{1}, \quad \operatorname{rot} \pmb {H}_{1} = - \mathrm{i} k \pmb {D}_{1} + \frac{4 \pi}{c} \pmb {j}_{\mathrm{ex,1}}}\end{equation*}
+
+分别乘以 \(H_{2}\) 和 \(E_{2}\) ，而将场 \(E_{2}\) 和 \(H_{2}\) 的方程分别乘以 \(-H_{1}\) 和 \(-E_{1}\) 。把这些方程逐项相加，我们得到
+\begin{equation*}\archiveformula{\begin{array}{l} \left(\boldsymbol{H}_{2} \cdot \operatorname{rot} \boldsymbol{E}_{1} - \boldsymbol{E}_{1} \cdot \operatorname{rot} \boldsymbol{H}_{2}\right) + \left(\boldsymbol{E}_{2} \cdot \operatorname{rot} \boldsymbol{H}_{1} - \boldsymbol{H}_{1} \cdot \operatorname{rot} \boldsymbol{E}_{2}\right) = \\ \mathrm{i} \frac{\omega}{c} (\boldsymbol{B}_{1} \cdot \boldsymbol{H}_{2} - \boldsymbol{H}_{1} \cdot \boldsymbol{B}_{2}) + \mathrm{i} \frac{\omega}{c} (\boldsymbol{E}_{1} \cdot \boldsymbol{D}_{2} - \boldsymbol{D}_{1} \cdot \boldsymbol{E}_{2}) + \frac{4 \pi}{c} (\boldsymbol{j}_{\mathrm{ex}, 1} \cdot \boldsymbol{E}_{2} - \boldsymbol{j}_{\mathrm{ex}, 2} \cdot \boldsymbol{E}_{1}). \end{array}}\end{equation*}
+
+然而 \(B_{1} \cdot H_{2} = \mu_{ik} H_{1k} H_{2i} = H_{1} \cdot B_{2},\allowbreak E_{1} \cdot D_{2} = D_{1} \cdot E_{2}\) ，因此上式右端的头两项变成零。等式左端按矢量分析的已知公式作变换，于是我们求得
+\begin{equation*}\archiveformula{\operatorname{div} \left[ \boldsymbol{E}_{1} \times \boldsymbol{H}_{2} - \boldsymbol{E}_{2} \times \boldsymbol{H}_{1} \right] = \frac{4 \pi}{c} \left(\boldsymbol{j}_{\mathrm{ex}, 1} \cdot \boldsymbol{E}_{2} - \boldsymbol{j}_{\mathrm{ex}, 2} \cdot \boldsymbol{E}_{1}\right).}\end{equation*}
+
+我们将此等式对全空间积分; 等式左端的积分可变换为对无穷远表面的积分而等于零. 所以我们得到
+\begin{equation*}\archiveformula{\int \pmb {j}_{\mathrm{ex}, 1}^{(1)} \cdot \pmb {E}_{2} \mathrm{d} V_{1} = \int \pmb {j}_{\mathrm{ex}, 2} \cdot \pmb {E}_{1} \mathrm{d} V_{2}.}\tag{89.2}\label{eq:89.2}\end{equation*}
+
+上式左端和右端分别对第一个和第二个源的体积积分, 因为只有在这些体积内外电流 \(j_{ex,1}\) 和 \(j_{ex,2}\) 才不为零. 由于导线很细, 它们中的每一个对另一个导线产生场的影响可以忽略, 因此公式 \eqref{eq:89.2} 中的 \(E_{1}\) 和 \(E_{2}\) 是第一和第二个源中的每一个源在另一个源所在地产生的辐射场. 公式 \eqref{eq:89.2} 即是我们所要寻求的以倒易定理著称的关系式.
+
+如果源的尺度比波长小, 同时也比它们之间的相互距离小, 则对易定理的表达可以化简. 每一源的场在另一源的尺度范围内变化很小, 因而在 \eqref{eq:89.2} 式中可将 \(E_{1}\) 和 \(E_{2}\) 从积分号内提出, 把它们简单地写作 \(E_{1}(2)\) 和 \(E_{2}(1)\), 其中 1 和 2 分别表示两个源所在点:
+\begin{equation*}\archiveformula{\boldsymbol{E}_{2} (1) \cdot \int \boldsymbol{j}_{\mathrm{ex}, 1} \mathrm{d} V_{1} = \boldsymbol{E}_{1} (2) \cdot \int \boldsymbol{j}_{\mathrm{ex}, 2} \mathrm{d} V_{2}.}\end{equation*}
+
+积分 \(\int j_{\mathrm{ex}}\mathrm{d}V\) 正好是源的总偶极矩 \(\mathcal{P}\) 的时间导数. 因为 \(\dot{\mathcal{P}} = -\mathrm{i}\omega \mathcal{P}\), 故最后我们有
+\begin{equation*}\archiveformula{\boldsymbol{E}_{2} (1) \cdot \boldsymbol{\mathcal{P}}_{1} = \boldsymbol{E}_{1} (2) \cdot \boldsymbol{\mathcal{P}}_{2}.}\tag{89.3}\label{eq:89.3}\end{equation*}
+
+倒易定理的这种形式当然只适用于偶极辐射. 如果源的偶极矩等于零 (或者反常地小), 则使得普遍公式 \eqref{eq:89.2} 化为 \eqref{eq:89.3} 式的近似是不合适的 (见本节习题 1).

@@ -1,0 +1,41 @@
+\setcounter{section}{6}\section{动量流}\label{sec:7}
+
+% Source PDF p. 26
+我们现在对流体动量给出类似的结论. 单位体积流体的动量是 \(\rho v\), 我们来确定其变化率
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} (\rho \boldsymbol{v}).}\end{equation*}
+
+我们将使用张量记号进行计算. 我们有
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} (\rho v_{i}) = \rho \frac{\partial v_{i}}{\partial t} + \frac{\partial \rho}{\partial t} v_{i}.}\end{equation*}
+
+分别把连续性方程 \eqref{eq:1.2} 和欧拉方程 \eqref{eq:2.3} 写为以下形式:
+\begin{equation*}\archiveformula{\begin{array}{c} \frac{\partial \rho}{\partial t} = - \frac{\partial(\rho v_{k})}{\partial x_{k}}, \\ \frac{\partial v_{i}}{\partial t} = - v_{k} \frac{\partial v_{i}}{\partial x_{k}} - \frac{1}{\rho} \frac{\partial p}{\partial x_{i}}. \end{array}}\end{equation*}
+
+利用这些方程, 我们得到
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} (\rho v_{i}) = - \rho v_{k} \frac{\partial v_{i}}{\partial x_{k}} - \frac{\partial p}{\partial x_{i}} - v_{i} \frac{\partial(\rho v_{k})}{\partial x_{k}} = - \frac{\partial p}{\partial x_{i}} - \frac{\partial}{\partial x_{k}} (\rho v_{i} v_{k}).}\end{equation*}
+
+把右边第一项中的偏导数写为
+\begin{equation*}\archiveformula{\frac{\partial p}{\partial x_{i}} = \delta_{i k} \frac{\partial p}{\partial x_{k}},}\end{equation*}
+
+% Source PDF p. 27
+最后得到
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} (\rho v_{i}) = - \frac{\partial \Pi_{i k}}{\partial x_{k}},}\tag{7.1}\label{eq:7.1}\end{equation*}
+其中张量 \(\Pi_{ik}\) 被定义为
+\begin{equation*}\archiveformula{\Pi_{i k} = p \delta_{i k} + \rho v_{i} v_{k},}\tag{7.2}\label{eq:7.2}\end{equation*}
+
+它显然是对称的.
+
+为了阐明张量 \(\Pi_{ik}\) 的意义, 我们把方程 \eqref{eq:7.1} 对某个区域进行积分:
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \int \rho v_{i} \mathrm{d} V = - \int \frac{\partial \Pi_{i k}}{\partial x_{k}} \mathrm{d} V,}\end{equation*}
+
+然后把等式右边的积分变换为曲面积分\footnote{把封闭曲面上的积分变换为以该曲面为边界的区域上的积分, 相应变换规则可以表述如下: 用算子 \(\mathrm{d}V\frac{\partial}{\partial x_i}\) 替换面微元 \(\mathrm{d}f_i\) 并让它作用在整个被积函数上, 即 \(\mathrm{d}f_i \to \mathrm{d}V\frac{\partial}{\partial x_i}\).}:
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \int \rho v_{i} \mathrm{d} V = - \oint \Pi_{i k} \mathrm{d} f_{k}.}\tag{7.3}\label{eq:7.3}\end{equation*}
+
+左边表达式是所讨论的区域内第 \(i\) 个动量分量在单位时间内的变化，所以右边的曲面积分就是单位时间内通过区域边界流出的相应动量分量。因此， \(\Pi_{ik} \mathrm{d}f_k\) 是流过面微元 \(\mathrm{d}f\) 的第 \(i\) 个动量分量。如果把 \(\mathrm{d}f_k\) 写为 \(n_k \mathrm{d}f\) 的形式 ( \(\mathrm{d}f\) 是面微元的面积, \(\pmb{n}\) 是它的单位外法向矢量)，我们就发现， \(\Pi_{ik} n_k\) 是通过单位面积的动量流的第 \(i\) 个分量。我们指出，根据 \eqref{eq:7.2}， \(\Pi_{ik} n_k = pn_i + \rho v_i v_k n_k\) ，其矢量形式可以写为
+\begin{equation*}\archiveformula{p \boldsymbol{n} + \rho \boldsymbol{v} (\boldsymbol{v} \cdot \boldsymbol{n}).}\tag{7.4}\label{eq:7.4}\end{equation*}
+
+因此, \(\Pi_{ik}\) 是单位时间内通过垂直于 \(x_{k}\) 轴的单位面积的动量流的第 \(i\) 个分量. 张量 \(\Pi_{ik}\) 称为动量流密度张量. 能量是标量, 所以能流是由矢量确定的; 动量本身是矢量, 所以动量流是由二阶张量确定的.
+
+矢量 \eqref{eq:7.4} 确定了 \(n\) 方向上的动量流, 即通过垂直于 \(n\) 的平面的动量流. 例如, 如果让单位矢量 \(n\) 的方向与流体速度方向一致, 我们就发现, 在这个方向上只输运动量的纵向分量, 并且纵向动量流密度等于
+\begin{equation*}\archiveformula{p + \rho v^{2}.}\end{equation*}
+
+在垂直于速度的方向上只输运动量 (相对于 v) 的横向分量, 并且横向动量流密度就是 p.

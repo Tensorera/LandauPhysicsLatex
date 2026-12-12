@@ -1,0 +1,72 @@
+\setcounter{section}{134}\section{卢瑟福公式}\label{sec:135}
+
+% Source PDF p. 527
+库仑场中的散射从物理应用的观点看来十分重要. 它的重要性还在于, 这种情形下量子力学的碰撞问题可以精确解出.
+
+当有一个方向可以区别于其余方向时(目前情形下就是入射粒子的方向)，库仑场中的薛定谔方程最好在抛物坐标系 \(\xi, \eta, \varphi\) 中求解（\hyperref[sec:37]{\S~37}）。有心力场中的粒子散射问题是轴对称的。因此波函数 \(\psi\) 与 \(\varphi\) 角无关。我们把薛定谔方程 \eqref{eq:37.6} 的特解写成以下形式：
+\begin{equation*}\archiveformula{\psi = f_{1} (\xi) f_{2} (\eta),}\tag{135.1}\label{eq:135.1}\end{equation*}
+
+这就是 \(m = 0\) 的\eqref{eq:37.7}式. 据此, 分离变量后, 我们得 \(m = 0\) 的\eqref{eq:37.8}式\footnote{本节中,我们采用库仑单位(见 \hyperref[sec:36]{\S~36}).}:
+\begin{equation*}\archiveformula{\left. \begin{array}{l} \frac{\mathrm{d}}{\mathrm{d} \xi} \left(\xi \frac{\mathrm{d} f_{1}}{\mathrm{d} \xi}\right) + \left(\frac{1}{4} k^{2} \xi - \beta_{1}\right) f_{1} = 0, \\ \frac{\mathrm{d}}{\mathrm{d} \eta} \left(\eta \frac{\mathrm{d} f_{2}}{\mathrm{d} \eta}\right) + \left(\frac{1}{4} k^{2} \eta - \beta_{2}\right) f_{2} = 0, \\ \beta_{1} + \beta_{2} = 1. \end{array} \right\}}\tag{135.2}\label{eq:135.2}\end{equation*}
+
+散射粒子的能量当然是正的,我们已令 \(E=\frac{1}{2}k^{2}\). \eqref{eq:135.2}式中的符号是针对斥力场情形的,对于引力场中的散射截面讲来,所得的最后结果相同.
+
+我们要找的薛定谔方程之解应该符合如下要求:对于负的 z 和大的 r,它具有平面波形式:
+\begin{equation*}\archiveformula{\psi \sim \mathrm{e}^{\mathrm{i} k z} \quad (\text{\text{当}} r \to \infty , - \infty <   z <   0),}\end{equation*}
+
+这对应于沿正 \(z\) 轴方向入射的粒子. 下面就会看到, 形如 \eqref{eq:135.1} 的一个特解 (而不是具有各种 \(\beta_{1}, \beta_{2}\) 值的解的线性组合) 能够符合上述要求.
+
+在抛物坐标系中,上述要求呈以下形式:
+\begin{equation*}\archiveformula{\psi \sim \mathrm{e}^{\mathrm{i} \frac{1}{2} k (\xi - \eta)} \qquad (\text{ \text{对} } \eta \rightarrow \infty \text{ \text{和}   \text{所}   \text{有} } \xi)}\end{equation*}
+
+要满足上式只有
+\begin{equation*}\archiveformula{f_{1} (\xi) = e^{i \frac{1}{2} k \xi}}\tag{135.3}\label{eq:135.3}\end{equation*}
+
+并且 \(f_{2}(\eta)\) 遵循以下条件：
+\begin{equation*}\archiveformula{f_{2} (\eta) \sim e^{- i \frac{1}{2} k \eta}, \quad \eta \rightarrow \infty \text{\text{时}}.}\tag{135.4}\label{eq:135.4}\end{equation*}
+
+把\eqref{eq:135.3}代入\eqref{eq:135.2}第一式中,我们发现这个函数的确满足该方程,只
+
+% Source PDF p. 528
+要常数 \(\beta_{1} = \frac{1}{2}\mathrm{i}k.\) 这时由\eqref{eq:135.2}的第二式 \((\beta_{2} = 1 - \beta_{1})\) 得
+\begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} \eta} \left(\eta \frac{\mathrm{d} f_{2}}{\mathrm{d} \eta}\right) + \left(\frac{1}{4} k^{2} \eta - 1 + \frac{1}{2} \mathrm{i} k\right) f_{2} = 0,}\end{equation*}
+
+我们来寻求上式以下形式的解：
+\begin{equation*}\archiveformula{f_{2} (\eta) = \mathrm{e}^{- \mathrm{i} \frac{1}{2} k \eta} w (\eta),}\tag{135.5}\label{eq:135.5}\end{equation*}
+其中的函数 \(w(\eta)\) 当 \(\eta \to \infty\) 时趋于一常数. 对 \(w(\eta)\) 得以下方程：
+\begin{equation*}\archiveformula{\eta w^{\prime \prime} + (1 - \mathrm{i} k \eta) w^{\prime} - w = 0,}\tag{135.6}\label{eq:135.6}\end{equation*}
+
+引入新变量 \(\eta_{1} = \mathrm{i}k\eta\) 后，上式可以化成参量为 \(\alpha = -\mathrm{i} / k, \gamma = 1\) 的合流超几何函数方程. 我们从\eqref{eq:135.6}式的解中应当选取满足下述要求的解：它乘以 \(f_{1}(\xi)\) 后只包含出射球面波（散射波），而不包含入射球面波. 此解即以下函数：
+\begin{equation*}\archiveformula{w = \text{\text{常数}} \times \mathrm{F} \left(- \frac{\mathrm{i}}{k}, 1, \mathrm{i} k \eta\right)}\end{equation*}
+
+把以上各个表式汇集起来,即得描述散射问题的以下薛定谔方程的精确解:
+\begin{equation*}\archiveformula{\psi = \mathrm{e}^{- \frac{\pi}{2 k}} \Gamma \left(1 + \frac{\mathrm{i}}{k}\right) \mathrm{e}^{\mathrm{i} \frac{1}{2} k (\xi - \eta)} \mathrm{F} \left(- \frac{\mathrm{i}}{k}, 1, \mathrm{i} k \eta\right).}\tag{135.7}\label{eq:135.7}\end{equation*}
+
+\(\psi\) 中的归一化常数已选定,使得入射平面波具有单位振幅(见后).
+
+为了把这个函数中的入射波和散射波区分开来, 我们必须考虑它在远离散射中心处的形式. 应用合流超几何函数渐近展开式中的前两项 [(d.14) 式], 对大的 \(\eta\) 我们有
+\begin{equation*}\archiveformula{\begin{array}{r l} & \mathrm{F} \left(- \frac{\mathrm{i}}{k}, 1, \mathrm{i} k \eta\right) \approx \frac{(- \mathrm{i} k \eta)^{\mathrm{i} / k}}{\Gamma (1 + \mathrm{i} / k)} \left(1 + \frac{1}{\mathrm{i} k^{3} \eta}\right) + \frac{(\mathrm{i} k \eta)^{- \mathrm{i} / k}}{\Gamma (- \mathrm{i} / k)} \frac{\mathrm{e}^{\mathrm{i} k \eta}}{\mathrm{i} k \eta} = \\ & = \frac{\mathrm{e}^{\pi / 2 k}}{\Gamma (1 + \mathrm{i} / k)} \left(1 + \frac{1}{\mathrm{i} k^{3} \eta}\right) \exp \left(\frac{\mathrm{i}}{k} \ln k \eta\right) - \frac{(\mathrm{i} / k) \mathrm{e}^{\pi / 2 k}}{\Gamma (1 - \mathrm{i} / k)} \frac{\mathrm{e}^{\mathrm{i} k \eta}}{\mathrm{i} k \eta} \exp \left(- \frac{\mathrm{i}}{k} \ln k \eta\right). \end{array}}\end{equation*}
+
+把上式代入\eqref{eq:135.7}并变换到球坐标系 \([\xi - \eta = 2z,\allowbreak \eta = r - z = r(1 - \cos \theta)]\) ，最后可得波函数的以下渐近表示式：
+\begin{equation*}\archiveformula{\begin{array}{r l} \psi = & {\left[ 1 + \frac{1}{\mathrm{i} k^{3} r (1 - \cos \theta)} \right] \exp \left\{\mathrm{i} k z + \frac{\mathrm{i}}{k} \ln [ k r (1 - \cos \theta) ] \right\} +} \\ & {+ \frac{f (\theta)}{r} \exp \left\{\mathrm{i} k r - \frac{\mathrm{i}}{k} \ln (2 k r) \right\},} \end{array}}\tag{135.8}\label{eq:135.8}\end{equation*}
+其中的
+\begin{equation*}\archiveformula{f (\theta) = - \frac{1}{2 k^{2} \sin^{2} (\theta / 2)} \frac{\Gamma (1 + \mathrm{i} / k)}{\Gamma (1 - \mathrm{i} / k)} \exp \left(- \frac{2 \mathrm{i}}{k} \ln \sin \frac{\theta}{2}\right).}\tag{135.9}\label{eq:135.9}\end{equation*}
+
+\eqref{eq:135.8}式中的第一项代表入射波,我们看到,由于库仑场衰减缓慢,这个平面入射波即使在远离散射中心处也是畸变的①, 表现在它的相位中存在对数项以及在振幅中存在 \(1 / r\) 量级的项, 在\eqref{eq:135.8}第二项所表示的散射球面波中, 其相位中也有畸变对数项, 这些与波函数的通常渐近表式\eqref{eq:123.3}之间的差别, 实际上并不重要, 因为当 \(r \to \infty\) 时它们给出的流密度改正值趋于零.
+
+% Source PDF p. 529
+由此得到散射截面 \(\mathrm{d}\sigma = |f(\theta)|^2\mathrm{d}\sigma\) 的公式
+\begin{equation*}\archiveformula{\mathrm{d} \sigma = \frac{\mathrm{d} o}{4 k^{4} \sin^{4} \frac{\theta}{2}},}\end{equation*}
+
+在通常单位制中就是
+\begin{equation*}\archiveformula{\mathrm{d} \sigma = \left(\frac{\alpha}{2 m v^{2}}\right)^{2} \frac{\mathrm{d} o}{\sin^{4} \frac{\theta}{2}},}\tag{135.10}\label{eq:135.10}\end{equation*}
+式中 \(v = k\hbar /m\) 是粒子的速度. 这就是经典力学中给出的著名的卢瑟福公式. 因此对于库仑场中的散射, 量子力学和经典力学给出同样的结果 (N. Mott, W. Gordon, 1928). 当然, 由玻恩公式 \eqref{eq:126.12} 也能导出 \eqref{eq:135.10} 式.
+
+下面我们给出散射振幅\eqref{eq:135.9}的球谐函数展开式,以供参考.它是把\eqref{eq:36.28}式的周相代入\eqref{eq:124.5}式后得到的,该式即\footnote{此式中的 \(\delta_l^{\text{\text{库仑}}}\) 值不同于真正的(发散的)库仑相位, 其差值对所有的 \(l\) 来讲都是相同的.}
+\begin{equation*}\archiveformula{\exp \left(2 \mathrm{i} \delta_{l}^{\text{\text{库仑}}}\right) = \frac{\Gamma \left(l + 1 + \frac{\mathrm{i}}{k}\right)}{\Gamma \left(l + 1 - \frac{\mathrm{i}}{k}\right)},}\tag{135.11}\label{eq:135.11}\end{equation*}
+由此得
+\begin{equation*}\archiveformula{f (\theta) = \frac{1}{2 \mathrm{i} k} \sum_{l} (2 l + 1) \frac{\Gamma (l + 1 + \frac{\mathrm{i}}{k})}{\Gamma (l + 1 - \frac{\mathrm{i}}{k})} \mathrm{P}_{l} (\cos \theta).}\tag{135.12}\label{eq:135.12}\end{equation*}
+
+散射振幅\eqref{eq:135.9}中的符号对应于斥力场. 在库仑引力场中, \eqref{eq:135.9}式改成它的复共轭式. 这样一来, 在 \(\Gamma(1 - i/k)\) 函数的极点处, 亦即伽玛函数的宗量为负整数或零的那些点处 (当 \(\operatorname{Im} k > 0\) 并且函数 \(r\psi\) 在无穷远处衰减时), \(f(\theta)\) 变成无穷大. 与此相应的能量值为 \(\frac{1}{2} k^2 = -1/2n^2 (n = 1,\allowbreak 2,\allowbreak 3,\allowbreak \cdots)\), 这与库仑场中的离散能级值一致 (参考 \hyperref[sec:128]{\S~128}).
+
+\archivenote{① 这种畸变的来源可以经典地阐明. 如果考虑一族入射方向相同的(平行于 \(z\) 轴)经典库仑双曲线轨道, 很易证明, 它们的正交面方程在远距离 \((z \to -\infty)\) 处并不趋于 \(z =\) 常数, 而是趋于 \(z + k^{-2} \ln k(r - z) =\) 常数, 这个面就是\eqref{eq:135.8}式中入射波的等相面.}

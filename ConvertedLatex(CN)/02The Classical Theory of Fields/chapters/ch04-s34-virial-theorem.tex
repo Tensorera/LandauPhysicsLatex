@@ -1,0 +1,55 @@
+\setcounter{section}{33}\section{位力定理}\label{sec:34}
+
+% Source PDF p. 107
+因为电磁场能量动量张量对角线上诸项之和等于零，所以对于任何相互作用系统，和值 \(T_{i}^{i}\) 就化为仅仅是粒子能量动量张量的迹. 因此用\eqref{eq:33.5}我们得到：
+\begin{equation*}\archiveformula{T_{i}^{i} = T_{i}^{\mathrm{(p)} i} = \mu c u_{i} u^{i} \frac{\mathrm{d} s}{\mathrm{d} t} = \mu c \frac{\mathrm{d} s}{\mathrm{d} t} = \mu c^{2} \sqrt{1 - \frac{v^{2}}{c^{2}}}.}\end{equation*}
+
+对所有粒子求和，即将 \(\mu\) 换为和式\eqref{eq:33.4}，我们最后得到：
+\begin{equation*}\archiveformula{T_{i}^{i} = \sum_{a} m_{a} c^{2} \sqrt{1 - \frac{v_{a}^{2}}{c^{2}}} \delta(\pmb {r} - \pmb {r}_{a}).}\tag{34.1}\label{eq:34.1}\end{equation*}
+
+我们注意到，按照这个公式，对于所有系统都有：
+\begin{equation*}\archiveformula{T_{i}^{i} \geqslant 0,}\tag{34.2}\label{eq:34.2}\end{equation*}
+式中等号只对没有电荷的电磁场成立.
+
+现在来考虑一个由进行有限运动的带电粒子组成的封闭系统，表征该系统的所有量（坐标、动量）在有限范围内变化.\footnote{这里我们也假定系统的电磁场在无限远处足够快地趋于零. 在特殊情形下这一条件可能会要求忽略该系统的电磁波辐射.}
+
+我们来寻求系统的总能量与描述它的某个时间平均值的关系.
+
+将方程
+\begin{equation*}\archiveformula{\frac{1}{c} \frac{\partial T^{\alpha 0}}{\partial t} + \frac{\partial T^{\alpha \beta}}{\partial x^{\beta}} = 0}\end{equation*}
+
+（见32.12）对时间做平均. 像任何有界量导数的平均一样，导数 \(\partial T^{\alpha 0} / \partial t\) 的平均为零\footnote{设 \(f(t)\) 是这样一个函数，那么，导数 \(\mathrm{df} / \mathrm{dt}\) 经过一个时间间隔 \(T\) 的平均值是}. 因此，我们得到
+\begin{equation*}\archiveformula{\frac{\partial}{\partial x^{\beta}} \overline{{{T}}}_{\alpha}^{\beta} = 0.}\end{equation*}
+
+我们用 \(x^{\alpha}\) 乘这个方程，并将它对整个空间积分。用高斯定理来变换这个积分，并记着在无穷远处 \(T_{\alpha}^{\beta} = 0\) ，所以面积分为零：
+\begin{equation*}\archiveformula{\int x^{\alpha} \frac{\partial \overline{{{T}}}_{\alpha}^{\beta}}{\partial x^{\beta}} \mathrm{d} V = - \int \frac{\partial x^{\alpha}}{\partial x^{\beta}} \overline{{{T}}}_{\alpha}^{\beta} \mathrm{d} V = - \int \delta_{\beta}^{\alpha} \overline{{{T}}}_{\alpha}^{\beta} \mathrm{d} V = 0,}\end{equation*}
+
+\archivenote{\(\frac{\overline{\mathrm{d}f}}{\mathrm{d}t} = \frac{1}{T}\int_{0}^{T}\frac{\mathrm{d}f}{\mathrm{d}t}\mathrm{d}t = \frac{f(T) - f(0)}{T}.\)}
+
+\archivenote{自然 \(f(t)\) 仅在有限范围内变化，那么，当 \(T\) 趋向无穷大时， \(\mathrm{d}f / \mathrm{d}t\) 的平均值显然趋近于零.}
+
+% Source PDF p. 108
+或者有：
+\begin{equation*}\archiveformula{\int \overline{{{T}}}_{\alpha}^{\alpha} \mathrm{d} V = 0.}\tag{34.3}\label{eq:34.3}\end{equation*}
+
+根据这个等式，对于 \(\overline{T}_i^i = \overline{T}_{\alpha}^{\alpha} + \overline{T}_0^0\) 的积分，我们可以写出
+\begin{equation*}\archiveformula{\int \overline{{T}}_{i}^{i} \mathrm{d} V = \int \overline{{T}}_{0}^{0} \mathrm{d} V = \mathcal{E},}\end{equation*}
+式中， \(\mathcal{E}\) 是系统的总能量.
+
+最后，用表达式\eqref{eq:34.1}代入则得：
+\begin{equation*}\archiveformula{\mathcal{E} = \sum_{a} m_{a} c^{2} \sqrt{1 - \frac{v_{a}^{2}}{c^{2}}}.}\tag{34.4}\label{eq:34.4}\end{equation*}
+
+这个关系就是经典力学的位力定理在相对论中的推广（见本教程第一卷§10）. 对于低速情形，它化为
+\begin{equation*}\archiveformula{\mathcal{E} - \sum_{a} m_{a} c^{2} = - \sum_{a} \frac{\overline{{m_{a} v_{a}^{2}}}}{2},}\end{equation*}
+
+就是说，总能量（减去静能）等于动能平均值的负数——这与经典力学中带电粒子体系（按照库仑定律相互作用着）的位力定理相同.
+
+必须指出, 我们得到的公式都比较形式化, 因而有必要使之更为精确. 问题在于, 电磁场能量中包含了使点电荷的电磁自能为无穷大的项 (见 \hyperref[sec:37]{\S~37}). 考虑到内禀电磁能已经包含在粒子的动能 \eqref{eq:9.4} 中, 为使相应的表达式有意义, 我们必须去掉这些项. 这意味着我们应当在 \eqref{eq:34.4} 中通过代换
+\begin{equation*}\archiveformula{\mathcal{E} \rightarrow \mathcal{E} - \sum_{a} \int \frac{E_{a}^{2} + H_{a}^{2}}{8 \pi} \mathrm{d} V,}\end{equation*}
+
+使能量 “重正化”，式中 \(E_{a}\) 和 \(H_{a}\) 是第 a 个粒子产生的场。与\eqref{eq:34.3}类似，我们应当作代换\footnote{请注意，不做这种改变的话，表达式}
+\begin{equation*}\archiveformula{\int T_{\alpha}^{\alpha} \mathrm{d} V \rightarrow \int T_{\alpha}^{\alpha} \mathrm{d} V + \sum_{a} \int \frac{E_{a}^{2} + H_{a}^{2}}{8 \pi} \mathrm{d} V.}\end{equation*}
+
+\archivenote{\(-\int T_{\alpha}^{\alpha}\mathrm{d}V = \int \frac{E^{2} + H^{2}}{8\pi}\mathrm{d}V + \sum_{a}\frac{m_{a}v_{a}^{2}}{\sqrt{1 - v_{a}^{2} / c^{2}}}\)}
+
+\archivenote{实质上就是正值且不能变为零.}

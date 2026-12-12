@@ -1,0 +1,48 @@
+\archiveproblems{习题}
+
+% Source PDF p. 357
+1. 求出温度 \(T \ll T_{\lambda}\) 时，在 \(r \geqslant \hbar u / T\) 的距离上玻色液体的关联函数 \(\nu(r)\).
+
+\noindent \textbf{解:} 待求的关联函数, 由 \(k \sim \frac{1}{r} \lesssim T / \hbar u << \frac{1}{a}\) 时的形状因子确定. 在此条件下液体的能谱是声子型的. 当 \(T \neq 0\) 时在 \(\sigma(\omega, k)\) 中有对应于吸收声子的 \(\delta(\omega + ku)\) 项, 同时还有放出声子的 \(\delta(\omega - ku)\) 项. 这些项的系数可借助于 \eqref{eq:86.14} 和 \eqref{eq:87.3} 来确定:
+\begin{equation*}\archiveformula{\sigma (\omega , k) = \frac{\pi \hbar k}{m u} \left[ 1 - e^{- \hbar k u / T} \right]^{- 1} \left\{\delta(\omega - k u) + e^{- \hbar k u / T} \delta(\omega + k u) \right\}.}\tag{1}\end{equation*}
+
+积分此式,我们得到
+\begin{equation*}\archiveformula{\sigma (k) = \frac{\hbar k}{2 m u} \coth \frac{\hbar k u}{2 T}.}\tag{2}\end{equation*}
+
+然后
+\begin{equation*}\archiveformula{\nu (r) = \int \mathrm{e}^{\mathrm{i} k \cdot r} \sigma (k) \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}} = \frac{\hbar}{8 \pi^{2} \mathrm{i} m u r} \int_{- \infty}^{\infty} \mathrm{e}^{\mathrm{i} k \cdot r} k^{2} \coth \frac{\hbar k u}{2 T} \mathrm{d} k.}\end{equation*}
+
+在复数 \(k\) 的上半平面，用无限远的半圆封闭 \(\mathrm{dk}\) 的积分围道，积分归结为对极点的留数（分布在虚轴上）求和.当 \(r >> \hbar u / T\) ，积分的主要贡献来自于 \(\hbar ku / 2T = \mathrm{i}\pi\) 处极点的留数：
+\begin{equation*}\archiveformula{\nu (r) = - \frac{2 \pi T^{3}}{m u^{4} \hbar^{2} r} \exp \left(- \frac{2 \pi T}{\hbar u} r\right).}\tag{3}\end{equation*}
+
+在 \(aT / \hbar u < 1\) 的条件下，函数 \(\nu(r)\) 衰减的特征距离远大于原子间距离。在此原子距离上与原子的直接作用有关的效应减弱了，此时在公式(3)中重要的是含有 \(\hbar\) ，所以，由它描述的关联具有量子性质。我们指出，在推导中我们忽略了范德瓦尔斯力的贡献。正如从 \hyperref[sec:83]{\S~83} 的结果中得到的，此贡献具有幂的特征，因此在足够大的距离上就成为主要的了。应该由 (3) 过渡到 \eqref{eq:83.16} 的这些距离，决定于系数间的具体关系，但当温度足够低时总有公式 (3) 的适用区域。因为在适用区域的边界，当 \(r \sim \hbar u / T\) 时，根据 (3)， \(\nu \propto T^4\) ，而根据 \eqref{eq:83.16}， \(\nu \propto T^7\) 。
+
+% Source PDF p. 358
+2. 在玻色超流体中凝聚体波函数有涨落, 试求在大距离上此涨落关联函数的极限形式. (P. C. Hohenberg, P. C. Martin, 1965)\footnote{本题是 Pergamon1980 英文版增加的, 我们将其加到中文版内. ——译者注.}
+
+\noindent \textbf{解:} 在长波极限, 最强的涨落属于凝聚体的波函数 \(\Phi\), 因为此涨落只含有宏观超流运动的较小能量. 对液体(体积 V 并有给定的 T 和 \(\mu\) ) 总热力学势 \(\Omega\) 的相应贡献为
+\begin{equation*}\archiveformula{\delta \Omega = \int \frac{1}{2} \rho_{s} \boldsymbol{v}_{s}^{2} \mathrm{d} V = \frac{\hbar \rho_{s}}{2 m^{2}} \int(\nabla \Phi)^{2} \mathrm{d} V.}\end{equation*}
+
+将 \(\delta\Phi\) 表成傅里叶级数，
+\begin{equation*}\archiveformula{\delta \Phi = \sum_{k} \delta \Phi_{k} \mathrm{e}^{\mathrm{i} k \cdot r}, \quad \delta \Phi_{- k} = \delta \Phi_{k}^{*},}\end{equation*}
+
+我们得出
+\begin{equation*}\archiveformula{\delta \Omega = \frac{\hbar^{2}}{2 m^{2}} \rho_{s} V \sum_{k} k^{2} | \delta \Phi_{k} |^{2},}\end{equation*}
+
+因此，均方涨落为
+\begin{equation*}\archiveformula{\left\langle \mid \delta \Phi_{k} \mid^{2} \right\rangle = T m^{2} / V \hbar^{2} \rho_{s} k^{2};}\tag{4}\end{equation*}
+与第五卷 §146 的计算完全类似. 此涨落对同时关联函数
+
+的贡献是
+\begin{equation*}\archiveformula{\begin{array}{c} G (r) = \left\langle \delta \Xi (0) \delta \Xi (\boldsymbol{r}) \right\rangle \\ G (r) \approx n_{0} \left\langle \delta \Phi (0) \delta \Phi (\boldsymbol{r}) \right\rangle = T n_{0} m^{2} / 4 \pi \hbar^{2} \rho_{s} r. \end{array}}\tag{5}\end{equation*}
+
+因此 \(G(r)\) 在大距离上按幂的规律下降. 凝聚体密度涨落 \(n_0\) 的贡献, 在这里按指数规律减小. 在 \(r \sim r_c\) 处此二贡献相差无几. 在距离 \(r << r_c\). 温度于 \(\lambda\) 点附近, 它们共同遵守下列规律:
+\begin{equation*}\archiveformula{G (r) \propto r^{- (1 + \zeta)}.}\tag{6}\end{equation*}
+这里 \(\zeta\) 是恰当临界指数. 关联半径 \(r_{\mathrm{c}}\) 可以定义为这样的距离, 在其上能够用(6)代替渐近形(5),
+\begin{equation*}\archiveformula{r_{\mathrm{c}}^{\zeta} \propto \rho_{s} / n_{0}.}\end{equation*}
+
+借助于临界指数 \(\beta\) 和 \(\nu[\) 这些临界指数，根据\eqref{eq:28.1}和\eqref{eq:28.3}描述 \(n_0\) 和 \(r_c\) 对温度的依赖关系]，我们求出
+\begin{equation*}\archiveformula{\rho_{s} \propto (T_{\lambda} - T)^{2 \beta - \nu \zeta}.}\end{equation*}
+
+% Source PDF p. 359
+利用临界指数 \(\alpha, \beta, \nu, \zeta\) 间熟知的关系式（见第五卷 §148, §149），我们容易看出，此结果与\eqref{eq:28.4}是一致的。

@@ -1,0 +1,29 @@
+\setcounter{section}{52}\section{费米分布}\label{sec:53}
+
+% Source PDF p. 155
+如果理想气体的温度(在给定的密度下)足够低,那么玻尔兹曼统计就不再适用而必须建立另一种统计,在这种统计中粒子在各量子态的平均占有数不能假定为很小.
+
+但是, 这种统计是随气体(考虑为由 N 个相同粒子所构成的系统)由何种波函数来描述而有所不同的. 大家知道, 这些波函数相对于任何一对粒子的交换来讲, 不是反对称的, 就是对称的: 前一种情形发生于半整数自旋的粒子, 后一种情形发生于整数自旋的粒子.
+
+由反对称波函数来描述的粒子系统遵循泡利原理: 不可能有多于一个以上的粒子同时处在每一个量子态中. 以这个原理为基础的统计称为费米统计 (或费米 - 狄拉克统计\footnote{这种统计是由费米(E. Fermi, 1926)对电子提出的，而它同量子力学的联系由狄拉克(P. A. M. Dirac, 1926)所阐明.}).
+
+类似于我们在 \hyperref[sec:37]{\S~37} 中所做过的那样, 我们把吉布斯分布应用于气体中处于给定量子态的全部粒子的集合; 在 \hyperref[sec:37]{\S~37} 中已经指出, 即使在粒子之间存在着交换作用时也是可以这样做的. 我们用 \(\Omega_{k}\) 来代表这个粒子系统的热力学势, 根据普遍公式\eqref{eq:35.3}, 我们有:
+\begin{equation*}\archiveformula{\Omega_{k} = - T \ln \sum_{n_{k}} \left[ \exp \left(\frac{\mu - \varepsilon_{k}}{T}\right)^{n_{k}} \right],}\tag{53.1}\label{eq:53.1}\end{equation*}
+
+因为在第 \(k\) 个状态中的 \(n_k\) 个粒子的能量就是 \(n_k \varepsilon_k\). 根据泡利原理, 每一个状态的占有数都只可能取 0 或者 1 两个值. 因此我们得到:
+% Source PDF p. 156
+\begin{equation*}\archiveformula{\Omega_{k} = - T \ln \left(1 + \exp \frac{\mu - \varepsilon_{k}}{T}\right).}\end{equation*}
+
+因为系统中的平均粒子数等于热力学势 \(\Omega\) 对化学势 \(\mu\) 的导数取反号, 所以在现在的情形下, 我们就得到所求的在第 k 个量子态中的平均粒子数为导数
+\begin{equation*}\archiveformula{\overline{{{n}}}_{k} = - \frac{\partial \Omega_{k}}{\partial \mu} = \frac{\mathrm{e}^{(\mu - \varepsilon_{k}) / T}}{1 + \mathrm{e}^{(\mu - \varepsilon_{k}) / T}},}\end{equation*}
+或者最后写为
+\begin{equation*}\archiveformula{\bar{n}_{k} = \frac{1}{\mathrm{e}^{(\varepsilon_{k} - \mu) / T} + 1}.}\tag{53.2}\label{eq:53.2}\end{equation*}
+
+这就是遵循费米统计的理想气体(或简称之为费米气体)的分布函数.正如所预期的,所有的 \(\bar{n}_{k}\ll1\).当 \(e^{\frac{\mu-\varepsilon_{k}}{T}}\ll1\) 时,公式\eqref{eq:53.2}当然就过渡到玻尔兹曼分布函数.
+
+费米分布由以下条件归一化
+\begin{equation*}\archiveformula{\sum_{k} \frac{1}{\mathrm{e}^{(\varepsilon_{k} - \mu) / T} + 1} = N,}\tag{53.3}\label{eq:53.3}\end{equation*}
+式中 \(N\) 是气体中的粒子总数. 这个等式以隐函数的形式确定化学势为 \(T\) 和 \(N\) 的函数.
+
+把 \(\Omega_{k}\) 对所有的量子态求和, 就得到整个气体的热力学势 \(\Omega\):
+\begin{equation*}\archiveformula{\Omega = - T \sum_{k} \ln \left(1 + \exp \frac{\mu - \varepsilon_{k}}{T}\right).}\tag{53.4}\label{eq:53.4}\end{equation*}

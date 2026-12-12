@@ -1,0 +1,126 @@
+\setcounter{section}{123}\section{涨落耗散定理}\label{sec:124}
+
+% Source PDF p. 352
+现在我们进一步计算,以便将涨落量 x 与上节引进的广义响应率相联系.
+
+设变量 \(x\) 所属的物体处于某个确定的(第 \(n\) 个)定态. 平均值\eqref{eq:122.8}可以作为以下算符的相应的对角矩阵元来计算
+\begin{equation*}\archiveformula{\frac{1}{2} \left(\hat{x}_{\omega} \hat{x}_{\omega^{\prime}} + \hat{x}_{\omega^{\prime}} \hat{x}_{\omega}\right)_{n n} = \frac{1}{2} \sum_{m} \left[ \left(x_{\omega}\right)_{n m} \left(x_{\omega^{\prime}}\right)_{m n} + \left(x_{\omega^{\prime}}\right)_{n m} \left(x_{\omega}\right)_{m n} \right],}\tag{124.1}\label{eq:124.1}\end{equation*}
+式中求和遍及整个能谱(由于 \(\hat{x}_{\omega}\) 是复算符, 方括号中的两项彼此不等).
+
+算符 \(\hat{x}(t)\) 依赖于时间,这意味着在计算其矩阵元时必须使用含时波函数.因此有
+\begin{equation*}\archiveformula{\left(x_{\omega}\right)_{n m} = \int_{- \infty}^{\infty} x_{n m} \mathrm{e}^{\mathrm{i} (\omega_{n m} + \omega) t} \mathrm{d} t = 2 \pi x_{n m} \delta \left(\omega_{n m} + \omega\right),}\tag{124.2}\label{eq:124.2}\end{equation*}
+式中 \(x_{nm}\) 是通常用物体粒子坐标表示的算符 \(\hat{x}\) 的不含时矩阵元，而 \(\omega_{nm} = \frac{E_n - E_m}{\hbar}\) 是状态 \(n\) 和状态 \(m\) 之间跃迁的频率.由此可见
+\begin{equation*}\archiveformula{\begin{array}{l} \frac{1}{2} (\hat{x}_{\omega}, \hat{x}_{\omega^{\prime}} + \hat{x}_{\omega^{\prime}}, \hat{x}_{\omega})_{n n} = \\ = 2 \pi^{2} \sum_{m} | x_{n m} |^{2} [ \delta(\omega_{n m} + \omega) \delta(\omega_{m n} + \omega^{\prime}) + \delta(\omega_{n m} + \omega^{\prime}) \delta(\omega_{m n} + \omega) ] \end{array}}\end{equation*}
+
+(在这里已经考虑到,由于 x 是实数, \(x_{nm}=x_{mn}^{*}\) ). 在方括号中的 \(\delta\) 函数的乘积显然可以改写成
+\begin{equation*}\archiveformula{\delta \left(\omega_{n m} + \omega\right) \delta \left(\omega + \omega^{\prime}\right) + \delta \left(\omega_{m n} + \omega\right) \delta \left(\omega + \omega^{\prime}\right).}\end{equation*}
+
+然后再与\eqref{eq:122.8}相比较,我们得到下式
+\begin{equation*}\archiveformula{\left(x^{2}\right)_{\omega} = \pi \sum_{m} \left| x_{n m} \right|^{2} \left[ \delta \left(\omega + \omega_{n m}\right) + \delta \left(\omega + \omega_{m n}\right) \right].}\tag{124.3}\label{eq:124.3}\end{equation*}
+
+关于这个表达式的写法, 我们作如下说明. 虽然宏观物体的能级严格地讲是分立的, 但是它们相当稠密, 以至于实际上形成连续谱. 如果把公式\eqref{eq:124.3}对频率的小间隔(仍含很多能级)平均, 那么可以不用 \(\delta\) 函数把它写出. 如果 \(\Gamma(E)\) 是能量小于 \(E\) 的能级数, 则
+\begin{equation*}\archiveformula{\left(x^{2}\right)_{\omega} = \pi \hbar \mid x_{n m} \mid^{2} \left(\frac{\mathrm{d} \Gamma}{\mathrm{d} E_{m}} + \frac{\mathrm{d} \Gamma}{\mathrm{d} E_{m}^{\prime}}\right),}\tag{124.4}\label{eq:124.4}\end{equation*}
+式中 \(E_{m}=E_{n}+\hbar\omega,E_{m}^{\prime}=E_{n}-\hbar\omega.\)
+
+现在假设有一个由以下算符描述的(频率为 \(\omega\) 的)周期微扰作用在物体上:
+\begin{equation*}\archiveformula{\hat{V} = - f \hat{x} = - \frac{1}{2} (f_{0} \mathrm{e}^{- \mathrm{i} \omega t} + f_{0}^{*} \mathrm{e}^{\mathrm{i} \omega t}) \hat{x}.}\tag{124.5}\label{eq:124.5}\end{equation*}
+
+在这个微扰的影响下,系统(在单位时间内)发生跃迁 \(n\rightarrow m\) 的概率如下式:
+% Source PDF p. 353
+\begin{equation*}\archiveformula{w_{m n} = \frac{\pi | f_{0} |^{2}}{2 \hbar^{2}} | x_{m n} |^{2} [ \delta(\omega + \omega_{m n}) + \delta(\omega + \omega_{n m}) ]}\tag{124.6}\label{eq:124.6}\end{equation*}
+
+(参看第三卷 §42). 这个公式中的两项分别由\eqref{eq:124.5}中的两项产生. 在每次跃迁中系统吸收(或发射)一个量子 \(\hbar\omega\). 和式
+\begin{equation*}\archiveformula{Q = \sum_{m} w_{m n} \hbar \omega_{m n}}\end{equation*}
+
+给出物体(单位时间内)所吸收的平均能量;这个能量来源是外部微扰,物体吸收后,耗散在物体中.把\eqref{eq:124.6}代入上式,我们得到
+\begin{equation*}\archiveformula{Q = \frac{\pi}{2 \hbar} \left| f_{0} \right|^{2} \sum_{m} \left| x_{n m} \right|^{2} \left[ \delta(\omega + \omega_{m n}) + \delta(\omega + \omega_{n m}) \right] \omega_{m n}}\end{equation*}
+或者,考虑到 \(\delta\) 函数仅在其宗量为零时才不等于零,
+\begin{equation*}\archiveformula{Q = \frac{\pi}{2 \hbar} \omega | f_{0} |^{2} \sum_{m} | x_{n m} |^{2} [ \delta(\omega + \omega_{n m}) - \delta(\omega + \omega_{m n}) ].}\tag{124.7}\label{eq:124.7}\end{equation*}
+
+把\eqref{eq:124.7}与\eqref{eq:123.11}相比较,我们求出
+\begin{equation*}\archiveformula{\alpha^{\prime \prime} (\omega) = \frac{\pi}{\hbar} \sum_{m} | x_{n m} |^{2} [ \delta(\omega + \omega_{n m}) - \delta(\omega + \omega_{m n}) ].}\tag{124.8}\label{eq:124.8}\end{equation*}
+
+用这种方法算出的 \((x^{2})_{\omega}\) 和 \(\alpha''\) 这两个量之间以一个简单的关系相联. 但是, 只有在这两个量用物体的温度写下以后, 这个关系式才显现出来. 为此, 我们借助于吉布斯分布求平均 (参看 \hyperref[sec:118]{\S~118} 第一个脚注). 对于 \((x^{2})_{\omega}\) 我们有
+\begin{equation*}\archiveformula{\left(x^{2}\right)_{\omega} = \pi \sum_{n, m} \rho_{n} \mid x_{n m} \mid^{2} \left[ \delta(\omega + \omega_{n m}) + \delta(\omega + \omega_{m n}) \right],}\end{equation*}
+式中为简便起见记
+\begin{equation*}\archiveformula{\rho_{n} = \exp \frac{F - E_{n}}{T},}\end{equation*}
+
+\(E_{n}\) 是物体的能级, \(F\) 是物体的自由能. 因为现在求和对两个指标 \(m\) 和 \(n\) 进行, 所以可以置换指标. 去掉方括号, 并在第二项中置换 \(m\) 和 \(n\), 得到
+\begin{equation*}\archiveformula{\begin{array}{r l} \left(x^{2}\right)_{\omega} & = \pi \sum_{m, n} \left(\rho_{n} + \rho_{m}\right) | x_{n m} |^{2} \delta(\omega + \omega_{n m}) \\ & = \pi \sum_{m, n} \rho_{n} (1 + e^{\hbar \omega_{n m} / T}) | x_{n m} |^{2} \delta(\omega + \omega_{n m}) \end{array}}\end{equation*}
+或者,由于和式中的 \(\delta\) 函数
+\begin{equation*}\archiveformula{\left(x^{2}\right)_{\omega} = \pi \left(1 + e^{- \hbar \omega / T}\right) \sum_{m, n} \rho_{n} \left| x_{n m} \right|^{2} \delta(\omega + \omega_{n m}).}\end{equation*}
+
+用完全类似的方法可得到
+\begin{equation*}\archiveformula{\alpha^{\prime \prime} = \frac{\pi}{\hbar} (1 - e^{- \hbar \omega / T}) \sum_{m, n} \rho_{n} | x_{n m} |^{2} \delta(\omega + \omega_{n m}).}\end{equation*}
+
+这两个式子相互比较,求出
+\begin{equation*}\archiveformula{\left(x^{2}\right)_{\omega} = \hbar \alpha^{\prime \prime} \coth \frac{\hbar \omega}{2 T} = 2 \hbar \alpha^{\prime \prime} \left\{\frac{1}{2} + \frac{1}{\mathrm{e}^{\hbar \omega T} - 1} \right\}.}\tag{124.9}\label{eq:124.9}\end{equation*}
+
+% Source PDF p. 354
+涨落量的总均方值由积分给出：
+\begin{equation*}\archiveformula{\left\langle x^{2} \right\rangle = \frac{\hbar}{\pi} \int_{0}^{\infty} \alpha^{\prime \prime} (\omega) \coth \frac{\hbar \omega}{2 T} d \omega .}\tag{124.10}\label{eq:124.10}\end{equation*}
+
+这些重要的公式构成涨落耗散定理(简记为 FDT)的内容,由 Callen 和 Welton (H. B. Callen, T. A. Welton, 1951)提出.这些公式把系统在外部微扰作用下物理量的涨落与耗散性质联系起来.我们注意到:在\eqref{eq:124.9}中括号内的因子是在温度 T 下振子的平均能量(以 \(\hbar\omega\) 为单位); \(\frac{1}{2}\) 那一项对应于零点振动.
+
+与 \hyperref[sec:118]{\S~118} 最后所作的完全类似, 所得到的这些结果可以表示成另一种形式, 只要形式地设想量 \(x\) 的自发涨落来自某种虚拟随机力的作用. 在这种情况下, 写公式用傅里叶分量 \(x_{\omega}\) 和 \(f_{\omega}\), 并处理 \(x\) 如经典量, 比较方便. 它们之间的关系类似于 \eqref{eq:123.3}, 为
+\begin{equation*}\archiveformula{x_{\omega} = \alpha (\omega) f_{\omega},}\tag{124.11}\label{eq:124.11}\end{equation*}
+
+此后，对于均方涨落有
+\begin{equation*}\archiveformula{\left\langle x_{\omega} x_{\omega^{\prime}} \right\rangle = \alpha (\omega) \alpha \left(\omega^{\prime}\right) \left\langle f_{\omega} f_{\omega^{\prime}} \right\rangle ,}\end{equation*}
+或者,按照定义\eqref{eq:122.4},转换为涨落的谱密度:
+\begin{equation*}\archiveformula{\left(x^{2}\right)_{\omega} = \alpha (\omega) \alpha (- \omega) \left(f^{2}\right)_{\omega} = | \alpha (\omega) |^{2} \left(f^{2}\right)_{\omega}.}\end{equation*}
+
+因此，由\eqref{eq:124.9}求出随机力的均方值的谱密度为
+\begin{equation*}\archiveformula{\left(f^{2}\right)_{\omega} = \frac{\hbar \alpha^{\prime \prime} (\omega)}{| \alpha (\omega) |^{2}} \coth \frac{\hbar \omega}{2 T}.}\tag{124.12}\label{eq:124.12}\end{equation*}
+
+这种处理方法在理论的具体应用中有些优点.
+
+涨落耗散定理的推导基于把外界作用\eqref{eq:124.5}看成小扰动；系统响应是线性的，即 \(\bar{x}\) 与力 \(f\) 之间线性关联，这也与作用很小有关。但是，应该强调，这不会导致对 \(x\) 这个量平均涨落的准许值本身产生任何物理限制。只要辅助量 \(f\) 足够小，就可以保证外部作用很小，而 \(f\) 不在涨落耗散定理的最后表达式中出现。因此，对于所考虑的物理量 \(x\) 的类型，它们（在热力学平衡的系统内）涨落的性质，完全取决于系统对无论多弱的外来作用如何响应的性质。
+
+在 \(T \gg \hbar \omega\) 的温度下， \(\coth (\hbar \omega / 2T) \approx 2T / \hbar \omega\) ，公式\eqref{eq:124.9}变成
+\begin{equation*}\archiveformula{\left(x^{2}\right)_{\omega} = \frac{2 T}{\omega} \alpha^{\prime \prime} (\omega).}\tag{124.13}\label{eq:124.13}\end{equation*}
+其中量子常数消失,这相应于在这些条件下涨落是经典的.
+
+如果对于所有主要的频率(那里 \(\alpha''(\omega)\) 明显非零)不等式 \(T \gg \hbar\omega\) 都成立，则在积分公式\eqref{eq:124.10}中也可以取经典极限：
+\begin{equation*}\archiveformula{\langle x^{2} \rangle = \frac{2 T}{\pi} \int_{0}^{\infty} \frac{\alpha^{\prime \prime} (\omega)}{\omega} \mathrm{d} \omega .}\end{equation*}
+
+% Source PDF p. 355
+但是根据\eqref{eq:123.17}，这个积分可以用静态值 \(\alpha'(0) = \alpha(0)\) 表示，因此\footnote{这个表达式也能从经典统计的吉布斯分布直接得到. 设 \(x = x(q, p)\) 是某个经典量. 在系统的能量中引入一项 \(xf\) ( \(f\) 为常数), 对于平均值 \(\bar{x}\), 我们有}
+\begin{equation*}\archiveformula{\left\langle x^{2} \right\rangle = T \alpha (0).}\tag{124.14}\label{eq:124.14}\end{equation*}
+
+最后,我们回到以上结果与准定态涨落理论(\hyperref[sec:118]{\S~118})的联系.
+
+首先我们注意到,如果 x 这个量具有在 \hyperref[sec:110]{\S~110} 中所指的小涨落(即容许熵作展开\eqref{eq:110.3}),则平方平均 \(\langle x^{2}\rangle = 1/\beta\). 与\eqref{eq:124.14}相比较表明,对于这样的量,
+\begin{equation*}\archiveformula{\alpha (0) = \frac{1}{\beta T}.}\tag{124.15}\label{eq:124.15}\end{equation*}
+
+其次，设 \(x\) 属于具有准定态涨落的一类量。假定物体受到静止力 \(f\) 的作用。这使得平衡态移动到 \(\bar{x}\) 已不再为零而等于 \(\bar{x} = \alpha(0)f = f / \beta T\) 的状态。于是描述远离平衡态系统弛豫的宏观方程形式为
+\begin{equation*}\archiveformula{\dot{x} = - \lambda \left(x - \frac{f}{\beta T}\right),}\tag{124.16}\label{eq:124.16}\end{equation*}
+
+它与方程\eqref{eq:118.5} \(\dot{x}=-\lambda x\) 的区别在于速率 \(\dot{x}\) 不是在x=0处变为零，而是在 \(x=f/\beta T\) 处.
+
+可以认为方程\eqref{eq:124.16}在物体受到含时的微扰作用时仍适用, 只要力 \(f(t)\) 变化的周期比非完全平衡(对应于给定的 x 值)的建立时间大得多. 如果 \(f(t)\) 是频率为 \(\omega\) 的时间周期函数, 则宏观值 \(x(t)\) 也以同样的频率变化. 把形为 \eqref{eq:123.8}, \eqref{eq:123.9} 的 \(f(t)\) 和 \(x(t)\) 代入方程 \eqref{eq:124.16}, 并从中分出含 \(\exp(-i\omega t)\) 和 \(\exp(i\omega t)\) 的项, 得
+\begin{equation*}\archiveformula{- \mathrm{i} \omega \alpha (\omega) f_{0} = - \lambda \alpha (\omega) f_{0} + \frac{\lambda}{\beta T} f_{0},}\end{equation*}
+由此得出
+\begin{equation*}\archiveformula{\alpha (\omega) = \frac{\lambda}{\beta T (\lambda - \mathrm{i} \omega)}.}\tag{124.17}\label{eq:124.17}\end{equation*}
+
+根据涨落耗散定理\eqref{eq:124.9}，现在求出
+\begin{equation*}\archiveformula{\left(x^{2}\right)_{\omega} = \frac{2 \lambda}{\beta \left(\lambda^{2} + \omega^{2}\right)} \frac{\hbar \omega}{2 T} \coth \frac{\hbar \omega}{2 T}.}\tag{124.18}\label{eq:124.18}\end{equation*}
+
+\archivenote{按照定义, \(f\rightarrow0\) 时 \(\alpha(0)=\mathrm{d}\bar{x}/\mathrm{d}f\);对上式取微商,求得}
+
+\archivenote{\(\bar{x} = \int x(p,q)\exp \frac{F - E(q,p) + x(q,p)f}{T}\mathrm{d}q\mathrm{d}p.\)}
+
+\archivenote{\(\alpha(0) = \frac{1}{T} \int x^2 \exp \frac{F - E}{T} \mathrm{d}q \mathrm{d}p = \frac{1}{T} \langle x^2 \rangle\)}
+
+\archivenote{(自由能 F 也依赖于 f, 但是, 在令 f=0, 即 \(\bar{x}=0\) 之后, 含导数 \(\frac{\partial F}{\partial f}\) 的一项消失).}
+
+% Source PDF p. 356
+这个结果推广了适用于经典量涨落的公式\eqref{eq:122.9}. 表达式\eqref{eq:124.8}与\eqref{eq:122.9}差一个因子
+\begin{equation*}\archiveformula{\frac{\hbar \omega}{2 T} \mathrm{coth} \frac{\hbar \omega}{2 T},}\tag{124.19}\label{eq:124.19}\end{equation*}
+
+它在 \(\hbar\omega \ll T\) 的经典极限下变为 1.
+
+方程\eqref{eq:124.16}也可以用另一种方式理解:不把它看成(处于外部作用下的)远离平衡系统的宏观运动方程,而看成在随机力f作用下平衡闭合系统内 \(x(t)\) 这个量的涨落方程.在这种解释下,它对应于方程\eqref{eq:118.9},因此随机力的两种定义差别只在因子 \(y=\frac{\lambda f}{T\beta}\).把\eqref{eq:124.17}代入\eqref{eq:124.12},我们求出谱密度 \((y^{2})_{\omega}\) 为
+\begin{equation*}\archiveformula{\left(y^{2}\right)_{\omega} = \frac{2 \lambda}{\beta} \frac{\hbar \omega}{2 T} \coth \frac{\hbar \omega}{2 T},}\tag{124.20}\label{eq:124.20}\end{equation*}
+
+它与原来的表达式\eqref{eq:122.10}相差一个同样的因子\eqref{eq:124.19}.

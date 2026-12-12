@@ -1,0 +1,77 @@
+## 题面
+
+> [中文第 5 卷 · §43 · 第 12 题 · 原书 PDF 第 127 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s43-problems.tex) / [英文第 5 卷 · §43 · 第 12 题 · 原书 PDF 第 146 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s43-problems.tex)
+
+两个容器分别装有同一种理想气体，各有 $N$ 个粒子，温度均为 $T_0$，体积分别为 $V_1$ 和 $V_2$，且 $V_1\ne V_2$。求使两容器连通、气体达到共同平衡时可从气体取得的最大功。
+
+## 解答
+
+### 解题思路
+
+在两容器组成的系统与外界只交换功的条件下，输出功等于气体内能的减少。末态的粒子数和总体积已经确定，末温越低，输出的功越多，因此应从熵增定律找出允许的最低末温。
+
+### 用总熵确定最低末温
+
+记 $V=V_1+V_2$，末态温度为 $T_f$，每粒子的定容热容为 $c_v$。热容恒定的理想气体，其熵每粒子对温度和体积的依赖分别为 $c_v\ln T$ 和 $\ln(V/N)$，比较初末态时可把这些对数合并成无量纲的比值。初态熵为两份气体熵之和，末态熵按体积 $V$ 内的 $2N$ 个同种粒子计算，故
+$$
+\begin{aligned}
+S_f-S_i
+&=2Nc_v\ln\frac{T_f}{T_0}
++N\ln\frac{V/(2N)}{V_1/N}
++N\ln\frac{V/(2N)}{V_2/N}\\
+&=2Nc_v\ln\frac{T_f}{T_0}
++N\ln\frac{(V_1+V_2)^2}{4V_1V_2}.
+\end{aligned}
+$$
+总系统与外界绝热，所以 $S_f-S_i\ge 0$。上式随 $T_f$ 单调增加，最低末温对应可逆极限 $S_f=S_i$。由此得到
+$$
+T_{f,\mathrm{rev}}
+=T_0\left[\frac{4V_1V_2}{(V_1+V_2)^2}\right]^{1/(2c_v)}
+=T_0\left[\frac{4V_1V_2}{(V_1+V_2)^2}\right]^{(\gamma-1)/2},
+\qquad \gamma=\frac{c_p}{c_v}.
+$$
+
+### 最大输出功
+
+可逆极限可以用一个等效装置来理解。先让两份气体在可移动的绝热隔板两侧分别准静态改变体积，始终保持总体积不变，直到各占 $V/2$。再固定隔板，在两份气体之间用可逆热机传热取功，直至温度相同。此时两侧的粒子数密度、温度和压强均相同，连通时总熵保持不变。直接打开阀门所描述的是另一种过程，压差会在不可逆流动中消失。
+
+最大输出功等于初态内能与可逆末态内能之差，因此
+$$
+\boxed{
+R_{\max}=2Nc_vT_0
+\left[
+1-\left(\frac{4V_1V_2}{(V_1+V_2)^2}\right)^{(\gamma-1)/2}
+\right].
+}
+$$
+比值 $4V_1V_2/(V_1+V_2)^2\le 1$，故 $R_{\max}\ge 0$。当两体积趋于相等时，初始压差消失，最大功趋于零。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The maximum work is done if the process occurs reversibly (i.e. if the entropy remains constant), and is equal to the difference between the energies before and after the process (§ 19). Before the connection of the vessels, the entropy of the two gases is equal to the sum of their entropies, i.e. by (43.5)
+
+$$
+S _ {0} = N \log (e ^ {2} V _ {1} V _ {2} / N ^ {2}) + 2 N c _ {v} \log T _ {0}.
+$$
+
+After the connection we have a gas consisting of 2N particles occupying a volume $V_{1} + V_{2}$ at some temperature T. Its entropy is
+
+$$
+S = 2 N \log [ e (V _ {1} + V _ {2}) / 2 N ] + 2 N c _ {v} \log T.
+$$
+
+Equating $S_0$ and $S$ gives the temperature $T$ :
+
+$$
+T = T _ {0} \left[ \frac {4 V _ {1} V _ {2}}{(V _ {1} + V _ {2}) ^ {2}} \right] ^ {(\gamma - 1) / 2}.
+$$
+
+The energy of the two gases before and after the connection is $E_{0} = 2Nc_{v}T_{0}$ and $E = 2Nc_{v}T$ respectively. The maximum work is therefore
+
+$$
+R _ {\max} = E _ {0} - E = 2 N c _ {v} (T _ {0} - T) = 2 N c _ {v} T _ {0} \left[ 1 - \left(\frac {4 V _ {1} V _ {2}}{(V _ {1} + V _ {2}) ^ {2}}\right) ^ {(y - 1) / 2} \right].
+$$
+
+---

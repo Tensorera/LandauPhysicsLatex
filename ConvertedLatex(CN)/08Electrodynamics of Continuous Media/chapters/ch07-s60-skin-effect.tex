@@ -1,0 +1,43 @@
+\setcounter{section}{59}\section{趋肤效应}\label{sec:60}
+
+% Source PDF p. 277
+我们现在来研究导体中有不为零的总交变电流流过时电流密度在导体截面上的分布. 根据前一节内得到的结果, 我们可以预先料到, 当频率增加时, 电流将主要集中在导体表面附近. 这种现象称为趋肤效应\footnote{在更普遍意义上谈论的趋肤效应, 指的是交变电磁场 (以及它引起的电流) 透入导体相对不深的所有情况.}.
+
+一般说来, 精确地求解趋肤效应问题不仅依赖于导体的形状, 也依赖于导体内电流的激发方式, 亦即依赖于产生感应电流的外加交变磁场的特性. 不过, 在一种重要情况下, 可以认为电流分布与电流激发方式无关, 这就是导线的厚度远小于其长度的细导线内的电流.
+
+计算细导线截面上的电流分布时, 可以假定细导线为直线. 这时电场与导线轴平行, 而磁场矢量 H 在与轴垂直的平面内.
+
+我们研究圆截面导线. 这种情况特别简单, 因为导线外的场的形式可以预先知道. 实际上, 由于对称性, 在导体表面上 \(E = \text{const}\) (在每一给定时刻). 但是在这种边界条件下, 在导线外的空间内, 方程 \(\operatorname{div} E = 0\), \(\operatorname{rot} E = 0\) 在整个空间内只有一个解: \(E = \text{\text{常数}}\). 根据类似的理由, 导线周围的磁场将和导线内流过等于交变电流瞬时值的恒定电流时的磁场相同.
+
+在导线内, 电场满足方程:
+\begin{equation*}\archiveformula{\Delta E = \frac{4 \pi \sigma}{c^{2}} \frac{\partial E}{\partial t},}\end{equation*}
+
+这个方程和磁场 \(\pmb{H}\) 的方程\eqref{eq:58.6}相同(如同通过消去 \(\pmb{E}\) 得到方程\eqref{eq:58.6}一样,我们从\eqref{eq:58.1}和\eqref{eq:58.4}式内消去 \(\pmb{H}\) 即可得到这个方程).在以 \(z\) 轴为导线轴的柱面坐标系内,场 \(\pmb{E}\) 只有 \(z\) 分量,而且只依赖于坐标 \(r\).对于频率为 \(\omega\) 的周期场,我们得到方程:
+\begin{equation*}\archiveformula{\frac{1}{r} \frac{\partial}{\partial r} \left(r \frac{\partial E}{\partial r}\right) + k^{2} E = 0, \quad k = \frac{\sqrt{2 \mathrm{i}}}{\delta} = \frac{1 + \mathrm{i}}{\delta},}\tag{60.1}\label{eq:60.1}\end{equation*}
+% Source PDF p. 278
+式中 \(\delta\) 是前一节内引入的“透入深度”\eqref{eq:59.4}. 在 \(r = 0\) 处有限的这个方程的解为
+\begin{equation*}\archiveformula{E = E_{z} = \mathrm{const} \cdot \mathrm{J}_{0} (k r) \mathrm{e}^{- \mathrm{i} \omega t}}\tag{60.2}\label{eq:60.2}\end{equation*}
+
+(J0 是贝塞尔函数). 电流密度 \(j = \sigma E\) 按相同规律分布.
+
+按照 \eqref{eq:58.1} 式, 从电场求得磁场 \(H_{\varphi} = H\) 为:
+\begin{equation*}\archiveformula{\frac{\mathrm{i} \omega}{c} H_{\varphi} = (\operatorname{rot} E)_{\varphi} = - \frac{\partial E_{z}}{\partial r}.}\tag{60.3}\label{eq:60.3}\end{equation*}
+
+注意到 \(J_{0}^{\prime}(u) = -J_{1}(u)\) ，我们得到
+\begin{equation*}\archiveformula{H = H_{\varphi} = - \mathrm{i} \cdot \mathrm{const} \cdot \sqrt{\frac{4 \pi \sigma \mathrm{i}}{\omega}} \mathrm{J}_{1} (k r) \mathrm{e}^{- \mathrm{i} \omega t},}\tag{60.4}\label{eq:60.4}\end{equation*}
+其中的常数和 \eqref{eq:60.2} 式的常数相同. 这个常数很容易从导体表面上应当有 \(H = 2I / ca\) 的条件确定, 式中 \(a\) 是导线半径, 而 \(I\) 为流过导线的总电流.
+
+在低频极限 \((a / \delta \ll 1)\), 在导线整个截面上可以限于只取贝塞尔函数展开式的头几项:
+\begin{equation*}\archiveformula{\begin{array}{c} {E_{z} = \mathrm{const} \cdot \left[ 1 - \frac{\mathrm{i}}{2} \left(\frac{r}{\delta}\right)^{2} - \frac{1}{16} \left(\frac{r}{\delta}\right)^{4} \right] \mathrm{e}^{- \mathrm{i} \omega t},} \\ {H_{\varphi} = \mathrm{const} \cdot \frac{2 \pi \sigma}{c} r \left[ 1 - \frac{\mathrm{i}}{4} \left(\frac{r}{\delta}\right)^{2} - \frac{1}{48} \left(\frac{r}{\delta}\right)^{4} \right] \mathrm{e}^{- \mathrm{i} \omega t}.} \end{array}}\tag{60.5}\label{eq:60.5}\end{equation*}
+
+\(E\) 的振幅和电流密度的振幅随着对导线轴的远离与 \([1 + (r / 2\delta)^4]\) 成正比地增加.
+
+在相反的高频极限 \((a / \delta \gg 1)\) 下, 对导线截面的大部分区域, 可以利用贝塞尔函数的宗量为大值时适用的熟知的渐近式
+\begin{equation*}\archiveformula{\mathrm{J}_{0} (u \sqrt{2 \mathrm{i}}) \sim \frac{1}{\sqrt{u}} \mathrm{e}^{(1 - \mathrm{i}) u}.}\tag{60.6}\label{eq:60.6}\end{equation*}
+
+只保留变化最快的指数因子, 我们得到
+\begin{equation*}\archiveformula{\begin{array}{l} {E_{z} = \mathrm{const} \cdot \exp \left[ - \frac{a - r}{\delta} + \mathrm{i} \left(\frac{a - r}{\delta} - \omega t\right) \right],} \\ {H_{\varphi} = \mathrm{const} \cdot (1 + \mathrm{i}) \sqrt{\frac{2 \pi \sigma}{\omega}} \exp \left[ - \frac{a - r}{\delta} + \mathrm{i} \left(\frac{a - r}{\delta} - \omega t\right) \right].} \end{array}}\tag{60.7}\label{eq:60.7}\end{equation*}
+
+这些公式自然与 \eqref{eq:59.3}—\eqref{eq:59.5} 式相同, 当趋肤效应强时, 在任何形状的导体表面附近都适用.
+
+在导线截面不为圆截面的普遍情况下, 精确计算趋肤效应是一个非常复杂的问题, 因为这时需要同时确定导线内和导线外的场. 只有在强趋肤效应的极限情况下, 问题才又得到简化, 因为这时导线外的场可以作为相同形状超导体外的静磁场预先确定.

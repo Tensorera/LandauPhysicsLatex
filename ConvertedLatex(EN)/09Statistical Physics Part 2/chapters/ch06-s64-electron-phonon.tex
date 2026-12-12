@@ -1,0 +1,70 @@
+\setcounter{section}{63}\section{Electron-phonon interaction}\label{sec:64}
+
+% Source PDF p. 276
+So far, we have considered the conduction electrons in a crystal without reference to their interaction with the lattice vibrations, i.e. the phonons. This interaction represents the fact that the deformation of the lattice alters the field in which the electron moves; this change in the field is called the deformation potential.
+
+\archivenote{† Cf. ECM, §18, where a similar condition is derived for the electric case.}
+
+\archivenote{‡ We assume that the surface energy of the interface between the phases is positive.}
+
+% Source PDF p. 277
+The electron–phonon interaction plays a decisive role in transport phenomena in semiconductors and metals, but here we shall be interested only in the qualitative influence of this interaction on the energy spectrum of the electrons. To study it, we may usefully ignore the complications due to the anisotropy of the lattice and its microscopic inhomogeneity. Thus we regard the medium as a microscopically homogeneous isotropic liquid, and accordingly only longitudinal acoustic vibrations can occur in it.
+
+In the first approximation with respect to the deformation, the potential corresponding to this simplified model may be written
+\begin{equation*}\archiveformula{U_{\mathrm{def}} (\mathbf{r}) = \frac{1}{\varrho} \int W (\mathbf{r} - \mathbf{r}^{\prime}) \varrho^{\prime} (\mathbf{r}^{\prime}) d^{3} x^{\prime},}\tag{64.1}\label{eq:64.1}\end{equation*}
+where \(\varrho'\) is the variable part of the density of the medium (and \(\varrho\) is its constant equilibrium value). The function \(W(\mathbf{r} - \mathbf{r}')\) decreases over distances of the order of the interatomic distances \(a\). We shall simplify the expression \eqref{eq:64.1} further by noting that, for interaction with phonons with wave numbers \(k \ll 1/a\), these distances may be taken as zero, i.e. we assume that \(W = w\delta(\mathbf{r} - \mathbf{r}')\) with \(w\) a constant. Then \(U_{\mathrm{def}} = w\varrho'(\mathbf{r})/\varrho\). In the quantum theory in the second-quantization representation, this potential is written as the Hamiltonian of the electron-phonon interaction,
+\begin{equation*}\archiveformula{\hat{H}_{\mathrm{ep}} = (w / \varrho) \int \hat{\Psi}_{\alpha}^{+} (t, \mathbf{r}) \hat{\varrho}^{\prime} (t, \mathbf{r}) \hat{\Psi}_{\alpha} (t, \mathbf{r}) d^{3} x,}\tag{64.2}\label{eq:64.2}\end{equation*}
+where the operators \(\hat{\Psi}\) and \(\hat{\Psi}^{+}\) refer to the electrons, and \(\hat{\varrho}'\) is the Heisenberg density operator describing the phonon field; for free phonons (not interacting with electrons), it is given by \eqref{eq:24.10}.
+
+In the mathematical formalism of Green's functions, as applied to the electron-phonon interaction, we have not only the electron Green's function \(G\) but also the phonon Green's function defined by
+\begin{equation*}\archiveformula{D (X_{1}, X_{2}) \equiv D (X_{1} - X_{2}) = - i \langle \mathrm{T} \hat{\varrho}^{\prime} (X_{1}) \hat{\varrho}^{\prime} (X_{2}) \rangle ,}\tag{64.3}\label{eq:64.3}\end{equation*}
+the chronological product being expanded by the rule \eqref{eq:31.2}, which corresponds to the case of bosons. For free phonons, the Green's function in the momentum representation is
+\begin{equation*}\archiveformula{\begin{array}{r l} D^{(0)} (\omega , \mathbf{k}) & = \frac{\varrho k}{2 u} \left\{\frac{1}{\omega - u k + i 0} - \frac{1}{\omega + u k - i 0} \right\} \\ & = \frac{\varrho k^{2}}{\omega^{2} - u^{2} k^{2} + i 0}; \end{array}}\tag{64.4}\label{eq:64.4}\end{equation*}
+see \hyperref[sec:31]{\S~31}, Problem. (In these intermediate formulae, we put \(\hbar = 1\).)
+
+% Source PDF p. 278
+If the electron–phonon interaction is regarded as a small perturbation, we can set up a diagram technique based on the operator \eqref{eq:64.2}, as was done in \hyperref[sec:13]{\S~13} for a pair interaction of fermions. Without repeating all the arguments, we shall formulate the resulting rules for the construction of the diagrams (in the momentum representation). \(^{†}\)
+
+The basic elements of the diagrams are electron (continuous) lines and phonon (broken) lines, each having assigned to it a certain "4-momentum". An electron line with 4-momentum \(P\) corresponds to a factor \(iG_{\alpha \beta}^{(0)} = i\delta_{\alpha \beta}G^{(0)}(P)\), the Green's function of free electrons. A phonon line with 4-momentum \(K\) corresponds to a factor \(iD^{(0)}(K)\), the Green's function of free phonons. Two continuous lines and one broken line meet at each vertex of the diagram; such a point has an additional factor \(-iw / \varrho\).
+
+For example, the first correction to the electron Green's function is represented by the diagram \(^{2}\)
+
+\archiveimage{0.273}{p0278-2010.jpg}
+
+(64.5)
+with the corresponding analytical expression
+\begin{equation*}\archiveformula{i \delta G (P) = - (w^{2} / \varrho^{2}) [ G^{(0)} (P) ]^{2} \int G^{(0)} (P - K) D^{(0)} (K) d^{4} K / (2 \pi)^{4}.}\tag{64.6}\label{eq:64.6}\end{equation*}
+
+The first correction to the phonon Green's function is represented by the diagram
+
+\archiveimage{0.303}{p0278-2015.jpg}
+
+(64.7)
+or, in analytical form,
+\begin{equation*}\archiveformula{i \delta D (K) = 2 (w^{2} / \varrho^{2}) [ D^{(0)} (K) ]^{2} \int G^{(0)} (P) G^{(0)} (P - K) d^{4} P / (2 \pi)^{4};}\tag{64.8}\label{eq:64.8}\end{equation*}
+the coefficient 2 comes from the contraction of the spin factors \((\delta_{\alpha \beta}\delta_{\beta \alpha} = 2)\), and we have also included the factor \(-1\) due to the presence of one closed fermion loop (cf. \hyperref[sec:13]{\S~13}).
+
+We shall show that the electron-phonon interaction in a metal leads to the occurrence of an “effective attraction” between electrons near the Fermi surface. It can be intuitively described as resulting from the emission of a virtual phonon by one electron and its absorption by another (J. Bardeen 1950, H. Fröhlich 1950).
+
+\archivenote{† The structure of the expression \eqref{eq:64.2} for the electron–phonon interaction operator is similar to that of the electron–photon interaction operator in quantum electrodynamics. The rules of the diagram technique are therefore also analogous in the two cases.}
+
+\archivenote{\(^{2}\) There is no diagram with a closed electron line, similar to (13.13a), because \(D^{(0)}(0)=0\). Here it is assumed that the limit \(k\to0\) is taken before \(\omega\to0\). This corresponds to the fact that in coordinate space the integration over \(d^{3}x\) (which in the present case signifies the passage to \(k\to0\) ) is present in the definition of the Hamiltonian \eqref{eq:64.2}, and is therefore carried out before the integration with respect to time which arises when perturbation theory is applied to this Hamiltonian.}
+
+% Source PDF p. 279
+Let us consider the diagram
+
+\archiveimage{0.215}{p0279-2029.jpg}
+
+(64.9)
+representing the scattering of two electrons by the exchange of virtual phonons; the 4-momenta \(P = (\varepsilon - \mu, \mathbf{p})\), \(K = (\omega, \mathbf{k})\), and \(\mu\) is the chemical potential of the electrons at \(T = 0\), which is equal to the limiting energy \(\varepsilon_{F}\). This diagram corresponds to the vertex function
+\begin{equation*}\archiveformula{\Gamma_{\gamma \delta , x \beta} = \Gamma \delta_{\alpha \gamma} \delta_{\beta \delta}, \quad i \Gamma = (- i w / \varrho)^{2} i D^{(0)} (K),}\end{equation*}
+or
+\begin{equation*}\archiveformula{\Gamma = - \frac{w^{2} k^{2}}{\varrho (\omega^{2} - u^{2} k^{2} + i 0)},}\tag{64.10}\label{eq:64.10}\end{equation*}
+with \(\hbar\omega = \varepsilon_1' - \varepsilon_1,\allowbreak \hbar\mathbf{k} = \mathbf{p}_1' - \mathbf{p}_1\).
+
+The momenta of electrons near the Fermi surface are in order of magnitude \(p \sim p_{F} \sim \hbar/a\). Scattering of electrons through an angle \(\sim1\) corresponds to a phonon momentum \(\hbar k \sim \hbar/a\) and phonon energy \(\hbar u k \sim \hbar u/a \sim \hbar\omega_{D}\), where \(\omega_{D}\) is the Debye frequency; for metals, \(\hbar\omega_{D} \ll \varepsilon_{F}\). On the other hand, the electron cannot transfer an amount of energy greater than \(\varepsilon - \varepsilon_{F}\). Hence, if for both electrons \(|\varepsilon - \varepsilon_{F}| \ll \omega_{D}\), we certainly have
+\begin{equation*}\archiveformula{\Gamma \approx w^{2} / \varrho u^{2} > 0.}\tag{64.11}\label{eq:64.11}\end{equation*}
+
+Taking into account the significance of \(\Gamma\) as a scattering amplitude(\hyperref[sec:16]{\S~16}), we see that its sign corresponds to attraction between particles. It must be emphasized that this result is valid only for electrons in a comparatively narrow shell (with energy thickness \(\sim\hbar\omega_{D}\) ) in momentum space near the Fermi surface. This fact has already been used in \hyperref[sec:43]{\S~43} to determine the value of the cut-off parameter in the theory of the superconductivity of metals †.
+
+† For a rough estimate of the constant w in metals, we may note that the change in the electron energy must be of the order of the energy itself ( \(\sim \varepsilon_{F}\) ) when the density change \(\varrho' \sim \varrho\); hence \(w \sim \varepsilon_{F}\).

@@ -1,0 +1,54 @@
+## 题面
+
+> [中文第 5 卷 · §39 · 第 1 题 · 原书 PDF 第 116 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s39-problems.tex) / [英文第 5 卷 · §39 · 第 1 题 · 原书 PDF 第 135 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s39-problems.tex)
+
+求单位时间内撞到单位面积器壁上的气体分子中，速度方向与器壁表面法线的夹角在 $\theta$ 与 $\theta+\mathrm d\theta$ 之间的碰撞次数。法线取从气体一侧指向器壁的方向。
+
+## 解答
+
+### 解题思路
+
+从麦克斯韦速度分布中取出指定方向的分子，再乘以它们朝向器壁的法向速度。这样就把器壁附近的分子数密度换成了实际撞壁的通量。
+
+### 按入射角积分
+
+设气体在器壁参考系中处于热平衡且无整体流动。记 $\rho_N=N/V$ 为分子数密度，$m$ 为分子质量，$T$ 为能量单位下的温度。速度矢量的概率元为
+
+$$
+f(\mathbf v)\,\mathrm d^3v
+=\left(\frac{m}{2\pi T}\right)^{3/2}
+e^{-mv^2/(2T)}\,\mathrm d^3v,
+\qquad v=|\mathbf v|.
+$$
+
+能撞壁的分子满足 $0\le\theta\le\pi/2$。在短时间 $\mathrm dt$ 内，这些分子沿法线走过 $v\cos\theta\,\mathrm dt$，因此对其速度分布加权 $v\cos\theta$ 就得到单位面积、单位时间的碰撞数。以法线为极轴，速度空间体积元为 $v^2\sin\theta\,\mathrm dv\,\mathrm d\theta\,\mathrm d\phi$。积分掉方位角 $\phi$ 后，
+
+$$
+\mathrm d\nu_\theta
+=2\pi\rho_N\left(\frac{m}{2\pi T}\right)^{3/2}
+\sin\theta\cos\theta\,\mathrm d\theta
+\int_0^\infty v^3e^{-mv^2/(2T)}\,\mathrm dv.
+$$
+
+令 $x=mv^2/(2T)$，则 $v^3\,\mathrm dv=\tfrac12(2T/m)^2x\,\mathrm dx$。利用 $\int_0^\infty xe^{-x}\,\mathrm dx=1$，得到
+
+$$
+\boxed{
+\mathrm d\nu_\theta=\frac{N}{V}
+\sqrt{\frac{2T}{m\pi}}\sin\theta\cos\theta\,\mathrm d\theta.
+}
+$$
+
+其中 $\sin\theta$ 来自给定角宽所覆盖的立体角，$\cos\theta$ 来自法向速度。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION.
+
+$$
+\mathrm{d} \nu_ {\theta} = \frac {N}{V} \left(\frac {2 T}{m \pi}\right) ^ {1 / 2} \sin \theta \cos \theta \mathrm{d} \theta .
+$$
+
+---

@@ -1,0 +1,163 @@
+\setcounter{section}{59}\section{漂移近似}\label{sec:60}
+
+% Source PDF p. 251
+上一节在考察强磁场中等离体的动理系数时,我们应用朗道碰撞积分,它假设不等式 \(r_{Be} >> a(59.10)\) 有效. 现在我们将表明如何去除这个限制,即,怎样能够获得这样的公式,它即使对于如此强的磁场使得对电子有相反的不等式成立
+\begin{equation*}\archiveformula{r_{B e} <   <   a}\tag{60.1}\label{eq:60.1}\end{equation*}
+% Source PDF p. 252
+的情况也是适当的.
+
+这时方便的是利用一种特殊近似,所谓漂移近似,不仅在求解方程时而且在动理方程本身中都作此近似.漂移近似的适用条件是磁场和电场随时空的变化充分缓慢:这指的是场频率 \(\omega\) 和有效碰撞频率 \(\nu\) 必须远小于拉莫尔频率,而场发生变化的特征距离 1/k 必须远大于拉莫尔半径.这些条件必须对要应用漂移近似的每类粒子都是满足的.在本节中,我们(为明确起见)将就电子的特殊情况写出所有公式(关于离子的相应公式照例通过作变换 \(e\rightarrow-ze,\omega_{Be}\rightarrow-\omega_{Bi},m\rightarrow M\) 而获得).因此我们将假设满足条件:
+\begin{equation*}\archiveformula{\omega , \nu_{\mathrm{ei}} <   <   \omega_{B e}, \quad 1 / k > > r_{B e}.}\tag{60.2}\label{eq:60.2}\end{equation*}
+
+所讨论的方法是以近似求解给定场 \(E(t,r)\) 和 \(B(t,r)\) 中带电粒子的运动方程为基础的，这种给定场考虑到这些场随 t 和 r 变化的缓慢性。这类场中粒子的运动是两种运动的组合：(以频率 \(\omega_{Be}\) ) 在“拉莫尔圆”轨道上的快变回旋与导向中心（简称导心，即这些轨道的中心）的慢变移动的组合。求解方法是将运动的快变回旋部分分出来并对它求平均。
+
+电子的位矢和速度可以写成
+\begin{equation*}\archiveformula{\boldsymbol{r} = \boldsymbol{R} (t) + \boldsymbol{\zeta} (t), \quad \boldsymbol{v} = \boldsymbol{V} + \dot{\boldsymbol{\zeta}}, \quad \boldsymbol{V} = \dot{\boldsymbol{R}},}\tag{60.3}\label{eq:60.3}\end{equation*}
+其中 R 是导心位矢而 \(\zeta\) 是电子相对于导心的回旋位矢\footnote{本节中的量 V 不要与 \hyperref[sec:59]{\S~59} 中用 V 表示的宏观速度相混淆!}. 在零级近似下, 场的时空变化以及碰撞都完全被忽略, 我们有在交叉的均匀恒定场 E 和 B 中运动的简单问题. 我们知道(见第二卷, §22), 这个情况下矢量 \(\zeta\) 严格位于垂直于 B 的平面内, 并在该平面内以恒定角速度 \(\omega_{Be} = eB/(mc)\) 回旋, 数值上保持不变. 圆的半径 \(|\zeta|\) 与恒定速率 \(|\dot{\zeta}| \equiv v_{\perp}\) 由 \(|\zeta| = v_{\perp}/\omega_{Be}\) 相联系; \(\zeta\) 和 \(\dot{\zeta}\) 之间的矢量关系是
+\begin{equation*}\archiveformula{\boldsymbol{\zeta} = - \frac{1}{\omega_{B e}} (\boldsymbol{b} \times \dot{\boldsymbol{\zeta}}),}\tag{60.4}\label{eq:60.4}\end{equation*}
+其中 \(\pmb{b} = \pmb{B} / B\) ，轨道中心以速度
+\begin{equation*}\archiveformula{\dot{\boldsymbol{R}} = \boldsymbol{V}_{0} = v_{0 \parallel} \boldsymbol{b} + \boldsymbol{w}_{0}}\end{equation*}
+
+运动,其中 \(v_{0\parallel}\) 是沿磁场的匀加速运动的速率. 它满足方程
+\begin{equation*}\archiveformula{m \dot{\pmb {v}}_{0 \parallel} = - e \pmb {b} \cdot \pmb {E},}\tag{60.5}\label{eq:60.5}\end{equation*}
+而
+\begin{equation*}\archiveformula{\boldsymbol{w}_{0} = \dot{\boldsymbol{R}}_{\perp} = \frac{c}{\boldsymbol{B}} (\boldsymbol{E} \times \boldsymbol{b})}\tag{60.6}\label{eq:60.6}\end{equation*}
+是垂直于 B 平面中的电漂移速度\footnote{当然,这里我们假设 \(E / B < 1\), 因此, \(w < c\), 从而相对论性效应可以忽略.}.
+
+% Source PDF p. 253
+从现在起,我们将应用这个近似,忽略由场 E 和 B 的非恒定性引起的项,即,实际上将认为这些场是恒定的. 因此,将从所有量中省略掉下标 0.
+
+漂移近似的实质是要将动理方程变换到慢变量 \(R, v_{\parallel}, v_{\perp} = |\dot{\zeta}|\) 。这些量共同构成分布函数中的五个独立变量。
+
+新变量下的相空间体积元是
+\begin{equation*}\archiveformula{\mathrm{d}^{3} x \mathrm{d}^{3} p = \mathrm{d}^{3} R \cdot 2 \pi m^{3} \mathrm{d} v_{\parallel} \cdot v_{\perp} \mathrm{d} v_{\perp} = 2 \pi m^{3} \mathrm{d}^{3} R \mathrm{d} v_{\parallel} \mathrm{d} J,}\tag{60.7}\label{eq:60.7}\end{equation*}
+其中引进量
+\begin{equation*}\archiveformula{J = v_{\perp}^{2} / 2}\tag{60.8}\label{eq:60.8}\end{equation*}
+
+在以后将是方便的(至于关系式\eqref{eq:60.7}的检验,必须记住在所应用的近似下,可以认为场是恒定的).
+
+电子流密度可以通过新变量来表达. 对于一个电子, 流密度是 \(-ev\delta(r-r_{e})\); 其中 r 表示空间中的变动坐标, 而 \(r_{e}\) 表示电子的位矢. 令 \(v = V + \dot{\zeta}\) 和 \(r_{e} = R + \zeta\), 我们写出
+\begin{equation*}\archiveformula{- e \boldsymbol{v} \delta(\boldsymbol{r} - \boldsymbol{r}_{e}) \approx - e (\boldsymbol{V} + \dot{\boldsymbol{\zeta}}) [ \delta(\boldsymbol{r} - \boldsymbol{R}) - \boldsymbol{\zeta} \cdot \nabla_{r} (\boldsymbol{r} - \boldsymbol{R}) ].}\end{equation*}
+
+我们将这个表达式对回旋角求平均．利用明显关系式
+\begin{equation*}\archiveformula{\omega_{B e} \left\langle \dot{\boldsymbol{\zeta}}_{\alpha} (\boldsymbol{b} \times \boldsymbol{\zeta})_{\beta} \right\rangle = \left\langle \dot{\boldsymbol{\zeta}}_{\alpha} \dot{\boldsymbol{\zeta}}_{\beta} \right\rangle = \frac{1}{2} v_{\perp}^{2} \delta_{\alpha \beta},}\end{equation*}
+其中 \(\alpha\) 和 \(\beta\) 是(垂直于磁场平面内的)二维矢量下标,结果得到
+\begin{equation*}\archiveformula{- e V \delta(\boldsymbol{r} - \boldsymbol{R}) + \frac{m c J}{B} (\boldsymbol{b} \times \nabla_{r}) \delta(\boldsymbol{r} - \boldsymbol{R}).}\end{equation*}
+
+将上式乘以电子分布函数 \(f_{\mathrm{e}}\) 并对 \(\mathrm{d}^3 p = 2\pi m^3\mathrm{d}v_{\parallel}\mathrm{d}J\) 积分，我们求得 \(\pmb{R}\) 空间中电流密度为\footnote{在第二项中应用分部积分法，它将算符 \(\nabla_r\) 转换为 \(bf_{\mathrm{e}}\)}：
+\begin{equation*}\archiveformula{\boldsymbol{j}_{\mathrm{e}} = - e \int V f_{\mathrm{e}} \mathrm{d}^{3} p - \frac{m c}{B} \nabla \times (\boldsymbol{b} \int J f_{\mathrm{e}} \mathrm{d}^{3} p).}\tag{60.9}\label{eq:60.9}\end{equation*}
+
+这个表达式中第一项对应于随运动拉莫尔轨道的电荷传递；而第二项考虑到粒子在这些轨道上的回旋\footnote{注意到电荷密度 \(-e\delta(r-r_{e})\) 的类似求平均导致通常表达式 \(-e\int f_{e}d^{3}p\); 归因于粒子回旋的校正项仅当考虑到二阶小量(相对于坐标的二阶导数)时这里才会出现.} 。这个第二项具有简单物理意义：如果将它写成 \(c\nabla\times M\) 的形式，则矢量
+\begin{equation*}\archiveformula{\boldsymbol{M} = - \frac{m \boldsymbol{b}}{B} \int f_{\mathrm{e}} J \mathrm{d}^{3} p}\tag{60.10}\label{eq:60.10}\end{equation*}
+
+将是由于电荷回旋引起的等离体的磁化强度．磁矩\eqref{eq:60.10}不依赖于电荷的正负号，并且是沿着与磁场相反的方向，即，对应于抗磁性.
+
+% Source PDF p. 254
+现在让我们将动理方程变换到新变量．因为分布函数 \(f_{e}\) 与如前所述同样的相空间体积元有关（只不过表成不同形式\eqref{eq:60.7}），动理方程仍然具有形式 \(df_{e}/dt=C(f_{e})\) ，或者将左边利用新变量进行展开，
+\begin{equation*}\archiveformula{\frac{\partial f_{e}}{\partial t} + v_{\parallel} \frac{\partial f_{e}}{\partial R_{\parallel}} + \frac{c}{B} (\boldsymbol{E} \times \boldsymbol{b}) \cdot \frac{\partial f_{e}}{\partial \boldsymbol{R}_{\perp}} = C (f_{e}).}\tag{60.11}\label{eq:60.11}\end{equation*}
+其中我们曾引用关于矢量分量的一个明显记号，并利用了等式\eqref{eq:60.5}和\eqref{eq:60.6}. 在这个近似下，没有含 \(\dot{v}_{\perp}\) 的项，因为在漂移期间 \(v_{\perp}\) 并不变化.
+
+其次，让我们将碰撞积分用漂移变量来表达\footnote{用漂移变量来表达碰撞积分是由栗弗席兹(E. M. Лифшиц(1937))对电子气体完成的,而由别里亚耶夫(C. T. Беляев(1955))将结果推广到等离体.}。首先注意到用这些变量表示的碰撞事件是速度 \(v_{\parallel}\) 和 \(v_{\perp}\) 以及导心位矢垂直于磁场的分量 \(R_{\perp}\) 的“瞬时”变化。（至于平行于磁场的分量 \(R_{\parallel}\) 则几乎等于粒子本身的相应坐标而在碰撞中不改变）。
+
+碰撞仅发生在这样的粒子之间, 它们在碰撞参量 \(\rho\) 不超过屏蔽半径 \(a(\rho \lesssim a)\) 的情况下通过. 如果 \(\rho\) 远小于碰撞粒子的拉莫尔半径, 则磁场对散射过程没有任何影响, 因为在这样的距离, 场不会对粒子轨道引起任何可观的曲率. 对于这样一些碰撞采用漂移变量的术语进行描述一般不是出于自然的. 应用以这些变量所表达的碰撞积分因而仅当至少一个碰撞粒子的 \(r_B << a\) 时才是适当的.
+
+在粒子的库仑相互作用下,不管有或没有磁场存在,远距碰撞,因而所有变量的微小变化,是重要的.所以\hyperref[sec:41]{\S~41}中所给出的p空间中碰撞积分的推导,因而在变量 \(R_{\perp}=(X,Y),v_{\parallel},J\) (具有z轴沿磁场)空间中仍然有效,如果现在我们将动量的分量用四个变量 \(g_{k}\{X,Y,v_{\parallel},J\}\) 来代替,并将 \(\Delta g_{1},\Delta g_{2},\cdots\) 了解为这些变量在碰撞中的变化.
+
+于是仍然可使碰撞积分成为下列形式
+\begin{equation*}\archiveformula{C (f) = - \sum_{k = 1}^{4} \frac{\partial s_{k}}{\partial g_{k}} = - \frac{\partial s_{\perp}}{\partial R_{\perp}} - \frac{\partial s_{\parallel}}{\partial v_{\parallel}} - \frac{\partial s_{J}}{\partial J}}\tag{60.12}\label{eq:60.12}\end{equation*}
+
+(根据定义, 流 \(s_{\perp}\) 仅在垂直于 \(\pmb{B}\) 的平面内才有分量). 这里重要的是, 变量 \(g_{k}\) 空间中的体积元简单地归结为它们的微分的乘积; 因而碰撞积分具有寻常散度的形式. \hyperref[sec:41]{\S~41} 中所给出的推导过程仅需略微改变. 首先, 写下 \eqref{eq:41.2} 时我们曾根据动量守恒, 应用了 \(\Delta p \equiv q = -\Delta p'\) 的事实. 对于这里所考虑的漂移变量, 当然没有任何这种关系. 重复没有这个假设下的推导, 我们求得 (例如, 对于电子离子碰撞)
+\begin{equation*}\archiveformula{s_{k}^{(\mathrm{ei})} = \sum_{l = 1}^{4} \frac{1}{2} \int \left\{\langle \Delta g_{\mathrm{ek}} \Delta g_{\mathrm{el}} \rangle f_{\mathrm{i}} \frac{\partial f_{\mathrm{e}}}{\partial g_{\mathrm{el}}} + \langle \Delta g_{\mathrm{ek}} \Delta g_{\mathrm{il}} \rangle f_{\mathrm{e}} \frac{\partial f_{\mathrm{i}}}{\partial g_{\mathrm{il}}} \right\} \mathrm{d}^{3} p_{\mathrm{i}},}\tag{60.13}\label{eq:60.13}\end{equation*}
+% Source PDF p. 255
+其中 \(\mathrm{d}^3 p_{\mathrm{i}} = 2\pi M^3\mathrm{d}J_{\mathrm{i}}\mathrm{d}v_{\mathrm{i}\parallel},\Delta g_k\) 是碰撞中量 \(g_{k}\) 的变化，而角括号（）表示对碰撞求平均.
+
+\eqref{eq:60.13}的推导中一个重要之点是同时利用了在碰撞积分中对换初态和末态的可能性, 对换后 \(\Delta g_{k}\) 的线性项显然相消; 此外, 这也允许积分要对整个 \(g\) 空间进行. 在 \hyperref[sec:41]{\S~41} 中这个变换是依靠时间反演对称性实现的, 后者将元碰撞与元逆碰撞的概率联系起来. 有磁场时, 这样的对称性仅当场 \(\pmb{B}\) 的方向反转时才存在, 因而是将基本上不同的场中的碰撞概率联系起来. 然而, 我们在下文将看到在这个情况下通过对碰撞参量积分可使时间反演对称性恢复.
+
+最后，在\eqref{eq:60.13}中我们曾应用下列事实：仅当拉莫尔“圆”彼此间以不超过屏蔽半径 \(a\) 的距离通过时才发生互散射。假设分布函数在这种距离上仅有稍微变化，我们近似令 \(f_{i}(R_{i},\allowbreak v_{i\parallel},\allowbreak J_{i}) \approx f_{i}(R_{e},\allowbreak v_{i\parallel},\allowbreak J_{i})\) 并对 \(\mathrm{d}^{3} R_{i}\) 积分。结果在\eqref{eq:60.13}中仅剩下对 \(\mathrm{d}^{3} p_{i}\) 的积分；而对碰撞的求平均包括对位置 \(R_{i}\) 的积分。在下面的实例中，这个求平均将通过适当的散射截面来表达。目前我们将仅仅指出，平均值 \(\langle \Delta R_{\perp} \Delta J \rangle,\allowbreak \langle \Delta R_{\perp} \Delta v_{\parallel} \rangle\) 为零。正如由下面事实所看到的：乘积 \(\Delta X \Delta J, \Delta Y \Delta J\) （以及同样以 \(\Delta v_{\parallel}\) 代替 \(\Delta J\) ）在 \(xy\) 平面形成一个矢量。因为拉莫尔圆在该平面没有任何从尤方向，对这个矢量求平均时结果必然为零。
+
+以漂移变量表示的碰撞积分, 它的一个重要性质是, 当将它包括在动理方程中时, 对于用分布函数表示的(寻常空间中)粒子流的表达式发生改变. 为了看出这个, 我们将动理方程写为
+\begin{equation*}\archiveformula{\frac{\partial f_{e}}{\partial t} + \frac{\partial(\mathbf{V} f_{e})}{\partial \boldsymbol{R}_{\perp}} + \frac{\partial}{\partial v_{\parallel}} (v_{\parallel} f_{e}) = - \frac{\partial s_{e \perp}}{\partial \boldsymbol{R}_{\perp}} - \frac{\partial s_{e \parallel}}{\partial v_{\parallel}} - \frac{\partial s_{e J}}{\partial J}}\tag{60.14}\label{eq:60.14}\end{equation*}
+
+(因为假设 B 和 E 恒定, 可将 V 取至微分号内). 这个方程对 \(d^{3}p\) 的积分得到
+\begin{equation*}\archiveformula{\frac{\partial N_{e}}{\partial t} + \nabla \cdot \int \left(\boldsymbol{V} f_{e} + s_{e \perp}\right) d^{3} p = 0, N_{e} = \int f_{e} d^{3} p,}\tag{60.15}\label{eq:60.15}\end{equation*}
+
+(其中为了简洁,省略了对电子变量的下标 e; \(N_{e}\) 是拉莫尔圆的空间数密度,因而由 \((\nabla_{R})\) 所作用的表达式是这些小圆的流密度. 我们看到,寻常表达式 \(\int Vf_{e}d^{3}p\) 上还增加了碰撞项 \(\int s_{e\perp}d^{3}p\). 这项基本上是横截磁场的扩散流. 在这个描述下(与扩散的寻常描述大不相同),它直接出现在动理方程中.
+
+当应用这些表达式时,当然,我们必须考虑到电流密度是与实际粒子流有关,而不是与小圆流有关这个事实. 按照\eqref{eq:60.9},粒子流与小圆流相差一个描述磁化的旋度项. 因此对于电子流密度的最后表达式是
+\begin{equation*}\archiveformula{\boldsymbol{j}_{\mathrm{e}} = - e \int V f_{\mathrm{e}} \mathrm{d}^{3} p - \frac{m c}{B} \nabla \times \left(\boldsymbol{b} \int f_{\mathrm{e}} J \mathrm{d}^{3} p\right) - \int e s_{\mathrm{e} \perp} \mathrm{d}^{3} p.}\tag{60.16}\label{eq:60.16}\end{equation*}
+
+表达式\eqref{eq:60.13}的意义,仅当算出其中的平均值后才能正确评价. 我们将指
+
+% Source PDF p. 256
+出,对于电子离子碰撞中电子积分的例子,这是如何完成的.
+
+在碰撞参量 \(\rho\) 的值由下列不等式
+\begin{equation*}\archiveformula{\mathrm{I}) \rho <   <   r_{B e}, \quad \mathrm{II}) r_{B e} <   <   \rho <   <   a}\tag{60.17}\label{eq:60.17}\end{equation*}
+
+所规定的两个不同范围, 计算是以不同方式完成的. 注意到对参量 \(\rho\) 的积分将具有对数性质, 如通常对库仑散射那样. 以对数准确度, 没有必要区别强 ( \(>>\) ) 和弱 ( \(>\) ) 不等式. 因而范围 \eqref{eq:60.17} 基本包括碰撞参量的整个变化 (根据 \eqref{eq:60.1}, 当然假设 \(r_{Be} << a\) ). 对于范围 I 的存在, 还必须
+\begin{equation*}\archiveformula{r_{B e} > > \rho_{\min} = z e^{2} / (m v_{T e}^{2}),}\tag{60.18}\label{eq:60.18}\end{equation*}
+其中 \(\rho_{\mathrm{min}}\) 是散射角变成 \(\sim 1\) 的碰撞参量（这里我们仅考虑准经典情况 \(e^2 / \hbar v_{T_e} >> 1\) ）.
+
+同时还将认为 \(r_{Bi} \gtrsim a\) 。于是，对于所有碰撞参量 \(\rho \lesssim a\) ，（碰撞过程中）磁场对离子运动的影响是不重要的：离子路径仅在距离 \(\sim \rho\) 受到场的影响而略微弯曲。同时（在极限 \(m / M \to 0\) ）可忽略离子反冲，即，对所有离子特征变量 \(R_{\perp}, v_{\parallel}, J\) 的变化取为零\footnote{如果有碰撞参量使得 \(a >> \rho >> r_{Bi}\), 就不能这样做. 在这种碰撞中, 离子在电子的场中漂移, 而其大质量显不出来.}。于是\eqref{eq:60.13}中大括号内的第二项变为零，所以电子流的电子离子碰撞部分变成
+\begin{equation*}\archiveformula{s_{\alpha}^{(\mathrm{ei})} = - \frac{N_{\mathrm{i}}}{2} \left\langle \Delta X_{\alpha} \Delta X_{\beta} \right\rangle^{(\mathrm{ei})} \frac{\partial f_{\mathrm{e}}}{\partial X_{\beta}}.}\tag{60.19}\label{eq:60.19}\end{equation*}
+
+量 \(\langle \Delta X_{\alpha}\Delta X_{\beta}\rangle\) 形成横截场方向的空间张量，我们写成明显横向形式
+\begin{equation*}\archiveformula{\left\langle \Delta X_{\alpha} \Delta X_{\beta} \right\rangle = \frac{1}{2} \left\langle \left(\Delta R_{\perp}\right)^{2} \right\rangle \left(\delta_{\alpha \beta} - b_{\alpha} b_{\beta}\right);}\tag{60.20}\label{eq:60.20}\end{equation*}
+
+于是电子流\eqref{eq:60.19}变成
+\begin{equation*}\archiveformula{\boldsymbol{s}^{\mathrm{(ei)}} = - \frac{N_{\mathrm{i}}}{4} \left\langle \left(\Delta \boldsymbol{R}_{\perp}\right)^{2} \right\rangle^{\mathrm{(ei)}} \nabla_{\perp} f_{\mathrm{e}},}\tag{60.21}\label{eq:60.21}\end{equation*}
+其中 \(\nabla_{\perp} = \nabla_{R} - b(\boldsymbol{b} \cdot \nabla_{R})\) 是横截 \(\boldsymbol{b}\) 方向的微分算符.
+
+对于“速度流”的表达式类比于\eqref{eq:60.19}是
+\begin{equation*}\archiveformula{\left. \begin{array}{l} s_{\parallel}^{(\mathrm{ei})} = - \frac{N_{\mathrm{i}}}{2} \left\{\left\langle (\Delta v_{\parallel})^{2} \right\rangle^{(\mathrm{ei})} \frac{\partial f_{\mathrm{e}}}{\partial v_{\parallel}} + \left\langle \Delta v_{\parallel} \Delta J \right\rangle^{(\mathrm{ei})} \frac{\partial f_{\mathrm{e}}}{\partial J} \right\}, \\ s_{J}^{(\mathrm{ei})} = - \frac{N_{\mathrm{i}}}{2} \left\{\left\langle \Delta v_{\parallel} \Delta J \right\rangle^{(\mathrm{ei})} \frac{\partial f_{\mathrm{e}}}{\partial v_{\parallel}} + \left\langle (\Delta J)^{2} \right\rangle^{(\mathrm{ei})} \frac{\partial f_{\mathrm{e}}}{\partial J} \right\}. \end{array} \right\}}\tag{60.22}\label{eq:60.22}\end{equation*}
+
+在平衡时,即,对于麦克斯韦分布
+\begin{equation*}\archiveformula{f_{\mathrm{e}} = \operatorname{const} \cdot \exp \left\{- \frac{m}{T} \left(\frac{v_{\parallel}^{2}}{2} + J\right) \right\},}\tag{60.23}\label{eq:60.23}\end{equation*}
+
+碰撞积分必须为零. 将\eqref{eq:60.23}代入\eqref{eq:60.22}并令流等于零, 我们求得
+% Source PDF p. 257
+\begin{equation*}\archiveformula{\left\langle \Delta v_{\parallel} \Delta J \right\rangle^{(\mathrm{ei})} = - v_{\parallel} \left\langle \left(\Delta v_{\parallel}\right)^{2} \right\rangle^{(\mathrm{ei})} = - \frac{1}{v_{\parallel}} \left\langle (\Delta J)^{2} \right\rangle^{(\mathrm{ei})}.}\tag{60.24}\label{eq:60.24}\end{equation*}
+
+让我们首先计算来自范围 I 的贡献. 在这个范围可以认为磁场一般不影响散射过程, 因为在这种距离无论对离子或电子的路径都没有可观曲率. 于是描述碰撞的自然变量是电子的寻常动量 p, 而漂移变量也必须用这个来表达. 根据 \eqref{eq:60.3}, \eqref{eq:60.4} 和 \eqref{eq:60.8} 有
+\begin{equation*}\archiveformula{\boldsymbol{r} = \boldsymbol{R} - \frac{1}{m \omega_{B e}} (\boldsymbol{b} \times \boldsymbol{p}_{\perp}), \quad v_{\parallel} = \frac{p_{\parallel}}{m}, \quad J = \frac{p_{\perp}^{2}}{2 m^{2}}.}\end{equation*}
+
+因为粒子的坐标 \(r(\text{\text{不像轨道中心的坐标} } R!)\) ，不受碰撞的影响，因此我们求得
+\begin{equation*}\archiveformula{\Delta \boldsymbol{R}_{\perp} = \frac{1}{m \omega_{B e}} (\boldsymbol{b} \times \boldsymbol{q}_{\perp}), \quad \Delta v_{\parallel} = \frac{q_{\parallel}}{m}, \quad \Delta J = \frac{1}{m^{2}} \boldsymbol{p}_{\perp} \cdot \boldsymbol{q}_{\perp},}\tag{60.25}\label{eq:60.25}\end{equation*}
+其中 q 是动量 p 的小变化.
+
+用下标Ⅰ表示来自这类碰撞的贡献,现在我们写出
+\begin{equation*}\archiveformula{\left\langle \left(\Delta R_{\perp}\right)^{2} \right\rangle_{I}^{(e i)} = \int \left(\Delta R_{\perp}\right)^{2} v d \sigma = \frac{1}{m^{2} \omega_{B e}^{2}} \int q_{\perp}^{2} v d \sigma ,}\tag{60.26}\label{eq:60.26}\end{equation*}
+其中 \(\mathrm{d}\sigma\) 是对于一个电子被一个静止离子散射的截面。用\eqref{eq:41.6}给出的 \(\mathrm{d}\sigma\) 并完成积分得到
+\begin{equation*}\archiveformula{\left\langle \left(\Delta R_{\perp}\right)^{2} \right\rangle_{I}^{(e i)} = \frac{8 \pi z^{2} e^{4} L_{I}}{m^{2} \omega_{B e}^{2} v} \frac{1 + \cos^{2} \theta}{2},}\tag{60.27}\label{eq:60.27}\end{equation*}
+其中 \(\theta\) 是 \(r\) 和 \(b\) 之间的夹角，而
+\begin{equation*}\archiveformula{L_{\mathrm{I}} = \ln \frac{m r_{B e} v_{T e}^{2}}{z e^{2}} = \ln \frac{m v_{T e}^{3}}{z e^{2} \omega_{B e}}}\tag{60.28}\label{eq:60.28}\end{equation*}
+是在最大碰撞参量 \(\rho \sim r_{B_e}\) （范围I的上限）处“截断”的库仑对数．最后，用漂移变量来表达这个结果，我们有
+\begin{equation*}\archiveformula{\left\langle \left(\Delta R_{\perp}\right)^{2} \right\rangle_{I}^{(e i)} = \frac{8 \pi z^{2} e^{2} c^{2} L_{I}}{B^{2}} \frac{v_{\parallel}^{2} + J}{\left(v_{\parallel}^{2} + 2 J\right)^{3 / 2}}.}\tag{60.29}\label{eq:60.29}\end{equation*}
+
+类似计算给出
+\begin{equation*}\archiveformula{\left\langle \Delta v_{\parallel} \Delta J \right\rangle_{I}^{(e i)} = - \frac{8 \pi z^{2} e^{4} L_{I}}{m^{2}} \frac{J v_{\parallel}}{\left(v_{\parallel}^{2} + 2 J\right)^{3 / 2}},}\tag{60.30}\label{eq:60.30}\end{equation*}
+而其余两个量由\eqref{eq:60.24}予以确定.
+
+现在让我们转向范围Ⅱ．这里漂移变量恰好是自然变量，而碰撞被描述为离子为静止的库仑场中，沿b方向(z轴方向)运动的一个小圆的漂移偏差．速率 \(v_{\perp}\) 因而J不会由于漂移而引起改变；这又意味着 \(v_{\parallel}\) 的守恒，因为受重离子散射中能量守恒．因此范围Ⅱ对量\eqref{eq:60.24}没有任何贡献.
+
+对 \(\langle (\Delta R_{\perp})^2\rangle\) 的贡献可计算为
+% Source PDF p. 258
+\begin{equation*}\archiveformula{\left\langle \left(\Delta \boldsymbol{R}_{\perp}\right)^{2} \right\rangle_{\text{II}}^{(\mathrm{ei})} = \int(\Delta \boldsymbol{R}_{\perp})^{2} | v_{\parallel} | \mathrm{d} \sigma = \int(\Delta \boldsymbol{R}_{\perp})^{2} | v_{\parallel} | \mathrm{d}^{2} \rho ,}\tag{60.31}\label{eq:60.31}\end{equation*}
+其中 \(\rho\) 是碰撞前小圆中心的位矢 \(R_{\perp}\) 的值．当小圆在恒定均匀磁场 \(B\) 和恒定电场 \(E = ezR / R^3\) （离子的场）中移动时， \(R_{\perp}\) 的变化由漂移方程
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \boldsymbol{R}_{\perp}}{\mathrm{d} t} = \frac{c}{B} (\boldsymbol{b} \times \boldsymbol{E}) = \frac{z e c}{B} \frac{\boldsymbol{b} \times \boldsymbol{R}_{\perp}}{\left(R_{\parallel}^{2} + R_{\perp}^{2}\right)^{3 / 2}}}\tag{60.32}\label{eq:60.32}\end{equation*}
+
+确定(见\eqref{eq:60.6})．在一级近似下，我们可在这个方程的右边令 \(R_{\perp}\approx\rho,R_{\parallel}=v_{\parallel}t\) ．一次碰撞中 \(R_{\perp}\) 的总变化通过相对于t从-\(∞\)至\(∞\)积分而求得，结果是
+\begin{equation*}\archiveformula{\Delta R_{\perp} = \frac{2 z e c}{B | v_{\parallel} |} \frac{\boldsymbol{b} \times \symbf{\rho}}{\rho^{2}}.}\tag{60.33}\label{eq:60.33}\end{equation*}
+
+将这个表达式代入\eqref{eq:60.31}并完成积分(以对数准确度,相应于范围Ⅱ的极限),我们求得
+\begin{equation*}\archiveformula{\left\langle \left(\Delta R_{\perp}\right)^{2} \right\rangle_{\mathrm{II}}^{(\mathrm{ei})} = \frac{8 \pi z^{2} e^{2} c^{2} L_{\mathrm{II}}}{B^{2} | v_{\parallel} |}, \quad L_{\mathrm{II}} = \ln \frac{a}{r_{B e}}.}\tag{60.34}\label{eq:60.34}\end{equation*}
+
+贡献\eqref{eq:60.29}和\eqref{eq:60.34}一般是相同数量级：
+\begin{equation*}\archiveformula{N_{\mathrm{i}} \left\langle \left(\Delta R_{\perp}\right)^{2} \right\rangle \sim \nu_{\mathrm{ei}} r_{B \mathrm{e}}^{2},}\end{equation*}
+其中 \(\nu_{ei}\) 是平均电子离子碰撞频率. 然而, 贡献\eqref{eq:60.34} 的特点是当 \(v_{\parallel} \rightarrow 0\) 时它变成无穷, 而无论什么 \(v_{\perp}\) 的值. 这个发散性的物理意义是: 当速率 \(v_{\parallel}\) 小时, 小圆在离子场中花费的时间较长, 在此期间漂移把它带到较大距离处.
+
+当然,实际上当 \(v_{\parallel}\) 小时公式\eqref{eq:60.34}变成不适用,因为下列种种理由:(1)如果 \(r_{Bi} >> a\),则对 \(\left|v_{\parallel}\right| << v_{Ti}\),离子在碰撞期间能离开电子,这个机理在 \(\left|v_{\parallel}\right| \sim v_{Ti}\) 处“截断”发散性;(2)在推导该公式时,总是假设 \(\left|\Delta R_{\perp}\right| << \rho\); (3)由于在其它粒子(三体碰撞)的场中漂移,小圆能离开给定离子.
+
+上述公式解决了在漂移近似下构造动理方程的问题. 特别是, 它使我们能在对 \(1 / B\) 开始不为零的近似下求得等离体的动理系数 (见题 1).
+
+最后, 还有必须解释对 \(\mathrm{d}^2\rho\) 的积分如何在形式上恢复时间反演下的对称性, 如在写出\eqref{eq:60.13}时早已应用过的. 这个对称性的丧失由\eqref{eq:60.33}中当 \(\pmb{B}\) 的方向反转时偏差 \(\Delta R_{\perp}\) 变号所显示. 然而, 通过积分变量的变号 \(\rho \rightarrow -\rho\), 可以恢复原先的正负号, 以致 \(\pmb{B}\) 的变号在这个近似下不能有任何影响 (在范围 I, 磁场决不会影响散射过程).

@@ -1,0 +1,125 @@
+\setcounter{section}{68}\section{磁流体动力学波}\label{sec:69}
+
+% Source PDF p. 309
+我们来研究小扰动在均匀导电介质中的传播, 介质处于均匀恒定磁场 \(H_{0}\) 中. 此时我们将流体看作理想流体, 即忽略其中的所有耗散过程\footnote{允许略去这些过程的条件是波的阻尼系数很小,本节的习题将计算这个系数.}.
+
+我们从磁流体动力学方程组 \eqref{eq:65.1}—\eqref{eq:65.4} 出发. 绝热方程 \eqref{eq:65.6} 仅表明, 如果未扰动介质是均匀的, 则在扰动后的介质中将有 \(s = \text{const}\), 亦即运动是等熵的.
+
+我们令
+\begin{equation*}\archiveformula{\pmb {H} = \pmb {H}_{0} + \pmb {h}, \quad \rho = \rho_{0} + \rho^{\prime}, \quad P = P_{0} + P^{\prime},}\end{equation*}
+其中带下标“0”的量表示该量的恒定平衡值, 而 \(h, \rho', P'\) 为这些量在波中的小变化. 平衡时为零的速度 v 也属于同量级的小量. 由于运动是等熵的, 密度变化和压强变化相互之间由等式
+\begin{equation*}\archiveformula{P^{\prime} = u_{0}^{2} \rho^{\prime}}\end{equation*}
+
+% Source PDF p. 310
+相联系, 其中 \(u_0^2 = (\partial P / \partial \rho)_s\) 为该介质中通常声速的平方. 略去方程 \eqref{eq:65.1}—\eqref{eq:65.4} 中高于一阶的小量, 我们得到以下线性方程组:
+\begin{equation*}\archiveformula{\begin{array}{c} \operatorname{div} \boldsymbol{h} = 0, \quad \frac{\partial \boldsymbol{h}}{\partial t} = \operatorname{rot} (\boldsymbol{v} \times \boldsymbol{H}), \quad \frac{\partial \rho^{\prime}}{\partial t} + \rho \operatorname{div} \boldsymbol{v} = 0, \\ \frac{\partial \boldsymbol{v}}{\partial t} = - \frac{u_{0}^{2}}{\rho} \nabla \rho^{\prime} - \frac{1}{4 \pi \rho} (\boldsymbol{H} \times \operatorname{rot} \boldsymbol{h}). \end{array}}\tag{69.1}\label{eq:69.1}\end{equation*}
+
+此处和后面, 为了标记简单, 我们将去掉标记物理量平衡值的下标 “0”.
+
+我们来寻求这些方程的形如平面波 \(\sim \mathrm{e}^{\mathrm{i}(\pmb{k}\cdot \pmb {r} - \omega t)}\) 的解.此时方程组\eqref{eq:69.1}化为代数方程组
+\begin{equation*}\archiveformula{\begin{array}{l} - \omega \boldsymbol{h} = \boldsymbol{k} \times (\boldsymbol{v} \times \boldsymbol{H}), \quad \omega \rho^{\prime} = \rho \boldsymbol{k} \cdot \boldsymbol{v}, \\ - \omega \boldsymbol{v} + \frac{u_{0}^{2}}{\rho} \rho^{\prime} \boldsymbol{k} = - \frac{1}{4 \pi \rho} \boldsymbol{H} \times (\boldsymbol{k} \times \boldsymbol{h}) \end{array}}\tag{69.2}\label{eq:69.2}\end{equation*}
+
+(由方程 \(\operatorname{div} \pmb{h} = 0\) 导出的等式 \(\pmb{k} \cdot \pmb{h} = 0\) 自动满足, 可不必单独研究).
+
+\eqref{eq:69.2} 中的第一个方程表明, 矢量 \(\pmb{h}\) 与方向沿 \(x\) 轴的波矢 \(\pmb{k}\) 垂直. 我们将通过 \(\pmb{k}\) 和 \(\pmb{H}\) 的平面选作 \(xy\) 面. 此外, 引进波的相速度 \(u = \omega / k\). 借助第二个方程消去第三个方程中的 \(\rho'\), 并将方程改写为分量形式, 我们得到以下方程组:
+\begin{equation*}\archiveformula{\begin{array}{c} {u h_{z} = - v_{z} H_{x}, \quad u v_{z} = - \frac{H_{x}}{4 \pi \rho} h_{z},} \end{array}}\tag{69.3}\label{eq:69.3}\end{equation*}  \begin{equation*}\archiveformula{\begin{array}{c} {u h_{y} = v_{x} H_{y} - v_{y} H_{x}, \quad u v_{y} = - \frac{H_{x}}{4 \pi \rho} h_{y},} \\ {\left(u - \frac{u_{0}^{2}}{u}\right) v_{x} = \frac{H_{y}}{4 \pi \rho} h_{y}.} \end{array}}\tag{69.4}\label{eq:69.4}\end{equation*}
+
+我们这里把方程分成了两组, 其中第一组只含变量 \(h_z, v_z\), 而第二组只含 \(h_y, v_x, v_y\). 由此得出, 这两组变量的扰动相互独立地传播. 密度扰动 \(\rho'\) 以及与之相联系的压强扰动与扰动 \(h_y, v_x, v_y\) 一起传播, \(\rho'\) 与 \(v_x\) 相联系的关系式为
+\begin{equation*}\archiveformula{\rho^{\prime} = \frac{\rho}{u} v_{x}.}\tag{69.5}\label{eq:69.5}\end{equation*}
+
+\eqref{eq:69.3} 式中两个方程的相容条件给出
+\begin{equation*}\archiveformula{u = \frac{| H_{x} |}{\sqrt{4 \pi \rho}} \equiv u_{\mathrm{A}}}\tag{69.6}\label{eq:69.6}\end{equation*}
+
+(下面我们将认为 \(H_{x} > 0\) ，去掉式中的取绝对值号). 在这些波中，垂直于波传播方向和恒定磁场 \(\pmb{H}\) 方向的磁场分量 \(h_z\) 发生振动. 速度 \(v_{z}\) 与 \(h_z\) 一起振动，它与 \(h_z\) 通过关系式
+\begin{equation*}\archiveformula{v_{z} = - \frac{h_{z}}{\sqrt{4 \pi \rho}}}\tag{69.7}\label{eq:69.7}\end{equation*}
+
+% Source PDF p. 311
+相联系.
+
+公式 \eqref{eq:69.6} 给出的 \(\omega\) 与 k 之间的关系 (色散关系)
+\begin{equation*}\archiveformula{\omega = \frac{1}{\sqrt{4 \pi \rho}} \boldsymbol{H} \cdot \boldsymbol{k}}\tag{69.8}\label{eq:69.8}\end{equation*}
+
+极大地依赖于波矢的方向. 波传播的物理速度是群速度——导数 \(\partial \omega / \partial k\). 在当前情况下它等于
+\begin{equation*}\archiveformula{\frac{\partial \omega}{\partial \pmb {k}} = \frac{\pmb {H}}{\sqrt{4 \pi \rho}}}\tag{69.9}\label{eq:69.9}\end{equation*}
+
+且不依赖于 k 的方向. 被理解为群速度方向的波的传播方向与磁场 H 的方向相同. 这个波称为阿尔文波 (H. 阿尔文, 1942), 而速度 \eqref{eq:69.6} 称为阿尔文速度.
+
+我们回到方程 \eqref{eq:69.4} 所描述的波; 它们被称作磁声波. 构建方程 \eqref{eq:69.4} 的行列式并令其等于零后, 我们得到 \(u^2\) 的二次方程, 方程的根为:
+\begin{equation*}\archiveformula{u_{\mathrm{f,s}}^{2} = \frac{1}{2} \left\{\frac{H^{2}}{4 \pi \rho} + u_{0}^{2} \pm \left[ \left(\frac{H^{2}}{4 \pi \rho} + u_{0}^{2}\right)^{2} - \frac{H_{x}^{2}}{\pi \rho} u_{0}^{2} \right]^{1 / 2} \right\}.}\tag{69.10}\label{eq:69.10}\end{equation*}
+
+这样一来, 我们又得到两种类型的波: 与公式 \eqref{eq:69.10} 中 “+” 号和 “-” 号对应的波分别称作快磁声波和慢磁声波.
+
+在极限情况下, 当 \(H^2 \ll 4\pi\rho u_0^2\) 时, 我们有 \(u_{\mathrm{f}} \approx u_0\), 而从方程 \eqref{eq:69.4} 得出 \(v_y \ll v_x\). 换句话说, 快磁声波在此极限下转变成以速度 \(u_0\) 传播的普通声波. 波中的微弱的横向磁场通过关系式
+\begin{equation*}\archiveformula{h_{y} \approx \frac{v_{x} H_{y}}{u_{0}}}\end{equation*}
+与 \(v_{x}\) 相联系. 在同样的极限下, 慢磁声波速度与阿尔文速度 \(u_{A}\) 相同. 此时
+\begin{equation*}\archiveformula{v_{x} \approx 0, \quad v_{y} \approx - \frac{h_{y}}{\sqrt{4 \pi \rho}},}\end{equation*}
+
+如同第一种类型的波一样, 不过具有另一种偏振: v 和 h 在通过 k 和 H 的平面上, 而不是处在垂直于它的平面.
+
+在不可压缩流体 (形式上对应于 \(u_0 \to \infty\) 的极限) 中, 总共只剩下一种类型的波——具有两个独立偏振的阿尔文波. 这些波的色散关系由公式 \eqref{eq:69.8} 给出, 矢量 \(\pmb{v}\) 和 \(\pmb{h}\) 垂直于波矢并以关系式
+\begin{equation*}\archiveformula{\boldsymbol{v} = - \frac{\boldsymbol{h}}{\sqrt{4 \pi \rho}}}\tag{69.11}\label{eq:69.11}\end{equation*}
+
+相联系.
+
+% Source PDF p. 312
+纵向磁场存在时流体的横向位移在其中以波的形式传播, 可以直观地解释这一事实. 由于磁力线冻结, 流体点的横向位移导致磁力线的弯曲, 从而导致其伸长或在某些地方的压缩. 然而, 作用于磁场中的力 (用麦克斯韦应力张量表示的) 的特征是磁力线似乎趋向于缩短但又同时相互推挤 ①. 因此在它们弯曲时出现了使它们重新变直的准弹性力, 这就产生了振动.
+
+我们再重新回到公式 \eqref{eq:69.4} 和 \eqref{eq:69.10}, 来研究相反的极限情况 \(H^2 \gg 4\pi \rho u_0^2\). 此时, 在一级近似下 \(u_{\mathrm{f}}\) 为
+\begin{equation*}\archiveformula{u_{\mathrm{f}} = \frac{H}{\sqrt{4 \pi \rho}}.}\end{equation*}
+
+由于这个表达式不依赖于 \(\pmb{k}\), 故群速度与 \(u_{\mathrm{f}}\) 数值相同并指向 \(\pmb{k}\) 方向. 在这个波中, 矢量 \(\pmb{v}\) 垂直于 \(\pmb{H}\) (见\hyperref[fig:40]{图40}), 且其绝对值与 \(h = |h_y|\) 以关系式
+\begin{equation*}\archiveformula{v = \frac{h}{\sqrt{4 \pi \rho}}}\end{equation*}
+
+相联系. 在这种情况下, 对于 \(u_{s}\), 我们有
+\begin{equation*}\archiveformula{u_{\mathrm{s}} = u_{0} \frac{H_{x}}{H}.}\end{equation*}
+
+\phantomsection\label{fig:40}\archiveimage{0.239}{p0312-2616.jpg}\archivecaption{\hyperref[fig:40]{图40}}
+
+此时群速度为
+\begin{equation*}\archiveformula{\frac{\partial \omega}{\partial \boldsymbol{k}} = u_{0} \frac{\boldsymbol{H}}{H}.}\end{equation*}
+
+在这个波中 v 与 H 反平行, 而其绝对值以
+\begin{equation*}\archiveformula{v = h \frac{H^{2}}{4 \pi \rho u_{0} H_{y}}}\end{equation*}
+与 \(h\) 相联系.
+
+① 事实上, 令磁力线与 \(z\) 轴重合. 此时纵向应力 \(\Pi_{zz}(65.8)\) 含负项 \(-H^2/(8\pi)\), 而横向应力 \(\Pi_{xx}, \Pi_{yy}\) 含有正项 \(H^2/(8\pi)\).
+
+% Source PDF p. 313
+当 \(H^{2}\) 与 \(\rho u_{0}^{2}\) 之间的关系为任意时, 无论是 \(u_{f}\) 还是 \(u_{s}\) 都依赖于波矢的方向. 在 k 与 H 间夹角增大时, \(u_{f}\) 单调上升, 而 \(u_{s}\) 单调下降. 容易看出, 以下不等式始终成立:
+\begin{equation*}\archiveformula{u_{\mathrm{s}} \leqslant u_{\mathrm{A}} \leqslant u_{\mathrm{f}}, \quad u_{\mathrm{f}} \geqslant u_{0}, \quad u_{\mathrm{s}} \leqslant u_{0}.}\tag{69.12}\label{eq:69.12}\end{equation*}
+
+如果 \(k \parallel H\) ，则 \(u_{f}\) 和 \(u_{s}\) 相应地等于量 \(u_{0}\) 和 \(u_{A} = H / \sqrt{4\pi\rho}\) 中的较大者和较小者。如果 \(k \perp H\) ，我们有
+\begin{equation*}\archiveformula{u_{\mathrm{f}} = \sqrt{u_{0}^{2} + \frac{H^{2}}{4 \pi \rho}},}\tag{69.13}\label{eq:69.13}\end{equation*}
+而 \(u_{A}\) 和 \(u_{s}\) 趋于零, 亦即仅余下快磁声波.
+
+最后, 让我们研究磁流体动力学方程的两个精确解, 它们具有任意振幅 (不必是小振幅) 的平面波形式.
+
+其中之一是以速度 \(u_{\mathrm{A}}\) 在不可压缩流体中传播的平面阿尔文波, 也就是仅以组合 \(x - u_{\mathrm{A}}t\) 的形式出现的 \(x\) 和 \(t\) 的函数. 实际上, 让我们来看精确方程组 \eqref{eq:65.1}—\eqref{eq:65.4}. 不可压流体中的连续方程 \eqref{eq:65.3} 归结为 \(\operatorname{div} \boldsymbol{v} = 0\), 由此 \(v_{x} = \text{const}\); 不失一般性, 可以令 \(v_{x} = 0\), 这归结为选择适当的参考系. 由方程 \(\operatorname{div} \boldsymbol{H} = 0\) 得出 \(H_{x} = \text{const}\). 用 \(\boldsymbol{h}\) 表示 \(\boldsymbol{H}\) 的横向分量, 由方程 \eqref{eq:65.2} 和 \eqref{eq:65.4}, 我们得到
+\begin{equation*}\archiveformula{\frac{\partial \boldsymbol{h}}{\partial t} = H_{x} \frac{\partial \boldsymbol{v}}{\partial x}, \quad \frac{\partial \boldsymbol{v}}{\partial t} = \frac{H_{x}}{\sqrt{4 \pi \rho}} \frac{\partial \boldsymbol{h}}{\partial x},}\end{equation*}
+
+这表明, 精确方程自动约化为描写具有相速度 \eqref{eq:69.6} 而且 \(\pmb{v}\) 和 \(\pmb{h}\) 以关系式 \eqref{eq:69.11} 相联系的平面波的线性方程; 波的轮廓, 亦即函数依赖关系 \(\pmb{h}(x - u_{\mathrm{A}}t)\) 任意. 对于 \eqref{eq:65.4} 的 \(x\) 分量, 我们有
+\begin{equation*}\archiveformula{\frac{1}{\rho} \frac{\partial P}{\partial x} + \frac{1}{4 \pi \rho} \pmb {h} \cdot \frac{\partial \pmb {h}}{\partial x} = 0,}\end{equation*}
+
+从而
+\begin{equation*}\archiveformula{P + \frac{h^{2}}{8 \pi} = \mathrm{const},}\tag{69.14}\label{eq:69.14}\end{equation*}
+
+这个公式确定了波中压强的变化.
+
+另一种情况是垂直于磁场传播的简单波 (C. A. 卡普兰, K. \(Π\). 斯坦纽科维奇, 1954). 令磁场方向沿 \(y\) 轴; \(x\) 轴如同前面一样在波的传播方向上. 此时 \(H_x = 0\), \(H_y = H\) 且方程 \(\operatorname{div} \mathbf{H} = 0\) 自动满足. 方程 \eqref{eq:65.2}—\eqref{eq:65.4} 给出
+\begin{equation*}\archiveformula{\frac{\partial H}{\partial t} + \frac{\partial(v_{x} H)}{\partial x} = 0,}\tag{69.15}\label{eq:69.15}\end{equation*}
+\begin{equation*}\archiveformula{\frac{\partial \rho}{\partial t} + \frac{\partial(v_{x} \rho)}{\partial x} = 0,}\tag{69.16}\label{eq:69.16}\end{equation*}
+\begin{equation*}\archiveformula{\frac{\partial v_{x}}{\partial t} + v_{x} \frac{\partial v_{x}}{\partial x} + \frac{1}{8 \pi \rho} \frac{\partial H^{2}}{\partial x} = - \frac{1}{\rho} \frac{\partial P}{\partial x}.}\tag{69.17}\label{eq:69.17}\end{equation*}
+
+% Source PDF p. 314
+容易确认, 从头两个方程可得关系式 \(H / \rho = b\) 满足方程
+\begin{equation*}\archiveformula{\frac{\partial b}{\partial t} + v_{x} \frac{\partial b}{\partial x} = 0}\end{equation*}
+或 \(\mathrm{db} / \mathrm{dt} = 0\) ，此处的全导数表示给定流体元移动时物理量的变化率.由此可推得，如果在开始时刻流体是均匀的，即 \(b\) 在其中是常量，则在随后的所有时刻也将有 \(b = \mathrm{const}\) 将 \(H = \rho b\) 代入第三个方程，我们得到
+\begin{equation*}\archiveformula{\frac{\partial v_{x}}{\partial t} + v_{x} \frac{\partial v_{x}}{\partial x} = - \frac{1}{\rho} \frac{\partial}{\partial x} \left(P + \frac{b^{2}}{8 \pi} \rho^{2}\right).}\tag{69.18}\label{eq:69.18}\end{equation*}
+
+这样一来, 从方程中消去了磁场, 问题归结为求解方程 \eqref{eq:69.16} 和 \eqref{eq:69.18}. 然而这些方程与普通流体一维运动方程的差别只在于气体状态方程的改变: 真正的压强 \(P = P(\rho)\) (在熵给定的情况下) 应当用以下压强代替
+\begin{equation*}\archiveformula{P^{*} (\rho) = P (\rho) + \frac{b^{2}}{8 \pi} \rho^{2}.}\end{equation*}
+
+这使得我们可将普通流体动力学的所有结果都照搬到我们正在研究的磁流体动力学中来. 特别是, 将一维行波精确解的公式 (黎曼解——简单波, 参见本教程第六卷 §101) 搬过来, 不过其中声速的角色将由
+\begin{equation*}\archiveformula{u^{*} = \left(\frac{\partial P^{*}}{\partial \rho}\right)_{s}^{1 / 2} = \sqrt{u_{0}^{2} + \frac{b^{2}}{4 \pi} \rho} = \sqrt{u_{0}^{2} + \frac{H^{2}}{4 \pi \rho}}.}\end{equation*}
+
+扮演, 这与公式 \eqref{eq:69.13} 一致.

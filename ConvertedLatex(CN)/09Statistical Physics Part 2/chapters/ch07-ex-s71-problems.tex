@@ -1,0 +1,62 @@
+\archiveproblems{习题}
+
+% Source PDF p. 288
+1. 计算温度 \(T \ll \varepsilon(0)\) 时热力学量的自旋波量子部分.
+
+\noindent \textbf{解:}重要的情形是:具有小准动量 k, 在能隙为最小的方向上, 即在 \(\theta = 0\) 和 \(\theta = \pi\) 的附近传播的自旋波量子; 这两个 \(\theta\) 值给出同样的贡献. 例如, 在小角度 \(\theta\)
+
+\archivenote{① 为避免误会,我们指出,不可用此法定义基态能量的修正,因为没对 \(\mathfrak{Q}\) 取微商而利用自旋波量子的长波能谱表达式时,对 \(\varepsilon - \varepsilon_{\text{\text{交换}}}\) 的积分发散.}
+
+% Source PDF p. 289
+时，对所要求的精度，有
+\begin{equation*}\archiveformula{\varepsilon (\boldsymbol{k}) = 2 \beta K M + A k^{2} + 4 \pi \beta M \theta^{2}.}\end{equation*}
+其中，对于立方晶体 \(A = 2\beta M\alpha\) ，对于“易磁化轴”型的单轴晶体 \(A = 2\beta M\alpha_{2}\) 。在我们所讨论的温度时自旋波量子的分布可认为是玻尔兹曼分布（即在被积式的分母中忽略1），并处处以 \(\varepsilon(0)\) 替换指数函数前的因子 \(\varepsilon(k)\) 。把对 \(k\) 和 \(\theta\) 的积分扩展到 \(\infty\) ，结果得到
+\begin{equation*}\archiveformula{E_{\mathrm{mag}} = V \frac{K T^{5 / 2}}{32 \pi^{5 / 2} A^{3 / 2}} \exp \left(- \frac{2 \beta K M}{T}\right).}\end{equation*}
+\begin{equation*}\archiveformula{M_{\mathrm{mag}} = - \frac{E_{\mathrm{mag}}}{V K M}.}\end{equation*}
+
+在计算热容量时只需对指数函数因子微商：
+\begin{equation*}\archiveformula{C_{\mathrm{mag}} = 2 \beta K M T^{- 2} E_{\mathrm{mag}}.}\end{equation*}
+
+2. 在 \(\mathfrak{S} >> 4\pi M,\allowbreak T >> \beta \mathfrak{S}\) 条件下，试确定磁化强度与外场的关系.
+
+\noindent \textbf{解:} 在所给的条件下, 可以忽略相对论项, 并将 \(\varepsilon(k)\) 写成 \eqref{eq:70.11} 形式. 微商 \eqref{eq:71.4} 式, 得
+\begin{equation*}\archiveformula{\frac{\partial M}{\partial \mathfrak{H}} = \frac{4 \beta^{2}}{T} \int \frac{\mathrm{e}^{\varepsilon / T}}{\left(\mathrm{e}^{\varepsilon / T} - 1\right)^{2}} \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}}.}\end{equation*}
+
+在积分中重要的是小 \(\pmb{k}\) ，因此
+\begin{equation*}\archiveformula{\frac{\partial M}{\partial \mathfrak{S}} \approx 4 \beta^{2} T \int \frac{1}{\varepsilon^{2}} \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}} = \frac{T}{2 \pi^{2}} \int_{0}^{\infty} \frac{k^{2} \mathrm{d} k}{(\alpha k^{2} M_{0} + \mathfrak{S})^{2}}.}\end{equation*}
+
+(取 \(\alpha = const; M_{0}\) 取 M 在 \(\tilde{Q} = 0\) 时的值)，最终得到
+\begin{equation*}\archiveformula{\frac{\partial M}{\partial \mathfrak{S}} = \frac{T}{8 \pi (\alpha M_{0})^{3 / 2} \mathfrak{S}^{1 / 2}}.}\end{equation*}
+
+于是，在所研究的条件下 \(M - M_0 \propto \mathfrak{H}^{1/2}\).
+
+3. 试确定于 \(T = 0\) 时，在弱磁场中，磁化强度对外场的关系.
+
+\noindent \textbf{解:} 把\eqref{eq:71.10}式的 \(\varepsilon(k)\) 代入\eqref{eq:71.11}式, 再将积分式\eqref{eq:71.11}对 \(\mathfrak{S}\) 微商, 得到
+\begin{equation*}\archiveformula{\frac{\partial M}{\partial \mathfrak{S}} = \int \frac{4 \pi^{2} \beta M_{0}^{2} \sin^{4} \theta}{[ (\alpha M_{0} k^{2} + 4 \pi M_{0} \sin^{2} \theta + \mathfrak{S}) (\alpha M_{0} k^{2} + \mathfrak{S})^{3 / 2}} \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}}.}\end{equation*}
+
+在 \(\mathfrak{S} \to 0\) 时，对 \(\mathrm{d}k\) 的积分在小 \(k\) 情况下是对数发散的。因此，如只局限于对数的精确性，可以在分母的第一个因式中取 \(k = 0, \mathfrak{S} = 0\) ，而在第二个因式中取 \(\mathfrak{S} = 0\) ，但同时，在 \(k^2 \sim \mathfrak{S} / \alpha M\) 时从下面并在 \(k^2 \sim 4\pi / \alpha\) 时从上面截断积分。于是我们获得
+\begin{equation*}\archiveformula{\frac{\partial M}{\partial \mathfrak{H}} = \frac{\beta}{32 \sqrt{\pi} M_{0} \alpha^{3 / 2}} \ln \frac{4 \pi M_{0}}{\mathfrak{H}}.}\end{equation*}
+
+% Source PDF p. 290
+注意，\eqref{eq:71.10}式中忽略了 \(K\) 。在 \(\mathfrak{H} \ll KM\) 时在对数中用 \(KM_0\) 替代 \(\mathfrak{H}\) 。
+
+4. 在交换近似中试确定在 \(r >> a\) 距离上磁化强度涨落的空间关联函数.
+
+\noindent \textbf{解:}算符 \(\hat{m}_{x}\) 和 \(\hat{m}_{y}\) 满足\eqref{eq:70.6}式的对易规则,它们通过自旋波量子湮没和产生算符可表为(在薛定谔绘景中)
+\begin{equation*}\archiveformula{\begin{array}{l} \hat{m}_{x} (\boldsymbol{r}) = (\beta M / V)^{1 / 2} \sum_{\boldsymbol{k}} \left(\hat{a}_{\boldsymbol{k}} \mathrm{e}^{\mathrm{i} \boldsymbol{k} \cdot \boldsymbol{r}} + \hat{a}_{\boldsymbol{k}}^{+} \mathrm{e}^{- \mathrm{i} \boldsymbol{k} \cdot \boldsymbol{r}}\right), \\ \hat{m}_{y} (\boldsymbol{r}) = \mathrm{i} (\beta M / V)^{1 / 2} \sum_{\boldsymbol{k}} \left(\hat{a}_{\boldsymbol{k}} \mathrm{e}^{\mathrm{i} \boldsymbol{k} \cdot \boldsymbol{r}} - \hat{a}_{\boldsymbol{k}}^{+} \mathrm{e}^{- \mathrm{i} \boldsymbol{k} \cdot \boldsymbol{r}}\right). \end{array}}\end{equation*}
+
+借助这些算符我们计算关联函数
+\begin{equation*}\archiveformula{\varphi_{i k} (\boldsymbol{r}) = \frac{1}{2} \left\langle \hat{m}_{i} \left(\boldsymbol{r}_{1}\right) \hat{m}_{k} \left(\boldsymbol{r}_{2}\right) + \hat{m}_{k} \left(\boldsymbol{r}_{2}\right) \hat{m}_{i} \left(\boldsymbol{r}_{1}\right) \right\rangle , \quad \boldsymbol{r} = \boldsymbol{r}_{1} - \boldsymbol{r}_{2}}\end{equation*}
+
+(下标 i, k 取遍 x, y 值). 考虑到不为零的对角矩阵元, 只有乘积 \(\left\langle\hat{a}_{k}^{+}\hat{a}_{k}\right\rangle = nk\) 和 \(\left\langle\hat{a}_{k}\hat{a}_{k}^{+}\right\rangle = n_{k} + 1\) (其中 \(n_{k}\) 是自旋波量子态的占有数), 我们得到
+\begin{equation*}\archiveformula{\varphi_{i k} (\boldsymbol{r}) = \delta_{i k} \int 2 \beta M \left(n_{k} + \frac{1}{2}\right) e^{i k \cdot r} \frac{d^{3} k}{(2 \pi)^{3}}.}\end{equation*}
+
+被积式直接给出关联函数的傅里叶分量. 式中的常数项可以略去: 因为在 \(\varphi_{ik}(r)\) 里与它对应的是 \(\delta\) 函数项, 而整个的研究只是对于 r > a 的距离. 于是
+\begin{equation*}\archiveformula{\varphi_{i k} (\boldsymbol{k}) = 2 \beta M n_{k} \delta_{i k} = 2 \beta M [ e^{\varepsilon (k) / T} - 1 ]^{- 1} \delta_{i k},}\end{equation*}
+
+在经典极限情形, \(\varepsilon<<T\),得到
+\begin{equation*}\archiveformula{\varphi_{i k} (\boldsymbol{k}) = \delta_{i k} T / 2 \alpha k^{2}.}\end{equation*}
+
+在立方铁磁体中 \(\alpha = \mathrm{const}\) ，于是
+\begin{equation*}\archiveformula{\varphi_{i k} (\boldsymbol{r}) = \delta_{i k} T / 4 \pi \alpha r, \quad r > > (\beta M \alpha / T)^{1 / 2}.}\end{equation*}

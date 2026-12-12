@@ -1,0 +1,65 @@
+## 题面
+
+> [中文第 5 卷 · §43 · 第 13 题 · 原书 PDF 第 128 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s43-problems.tex) / [英文第 5 卷 · §43 · 第 13 题 · 原书 PDF 第 147 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s43-problems.tex)
+
+两个容器分别装有同一种理想气体，各有 $N$ 个粒子。连通前，两份气体的压强均为 $P_0$，温度分别为 $T_1$ 和 $T_2$，且 $T_1\ne T_2$。求使两容器连通、气体达到共同平衡时可从气体取得的最大功。过程按上题的条件进行，即气体系统与外界只交换功。
+
+## 解答
+
+### 解题思路
+
+先用共同的初压 $P_0$ 把两个初始体积换成温度表示。末态总体积固定，最大功对应总熵不变的最低末温，因而只需求出这一末温并代入内能差。
+
+### 求可逆末温
+
+初态的体积以及连通后的总体积为
+$$
+V_i=\frac{NT_i}{P_0}\quad(i=1,2),
+\qquad
+V=V_1+V_2=\frac{N(T_1+T_2)}{P_0}.
+$$
+记末温为 $T_f$，每粒子的定容热容为 $c_v$。由理想气体的熵公式，把末态的熵分别与两份气体的初态熵比较，得到
+$$
+S_f-S_i
+=Nc_v\ln\frac{T_f^2}{T_1T_2}
++N\ln\frac{V^2}{4V_1V_2}.
+$$
+在固定的 $V$ 下，右端随 $T_f$ 单调增加，故绝热条件 $S_f\ge S_i$ 给出的最低末温对应等号。代入上述体积后，
+$$
+c_v\ln\frac{T_{f,\mathrm{rev}}^2}{T_1T_2}
+=\ln\frac{4T_1T_2}{(T_1+T_2)^2},
+$$
+从而
+$$
+T_{f,\mathrm{rev}}
+=\sqrt{T_1T_2}
+\left[\frac{4T_1T_2}{(T_1+T_2)^2}\right]^{(\gamma-1)/2},
+\qquad \gamma=\frac{c_p}{c_v}.
+$$
+
+### 由内能差求功
+
+初态总内能为 $Nc_v(T_1+T_2)$，可逆末态内能为 $2Nc_vT_{f,\mathrm{rev}}$。系统与外界绝热，这一内能降全部成为输出功。将末温代入并提出因子 $4^{(\gamma-1)/2}$，得到
+$$
+\boxed{
+R_{\max}
+=Nc_v\left\{
+T_1+T_2
+-2^\gamma\sqrt{T_1T_2}
+\left[\frac{T_1T_2}{(T_1+T_2)^2}\right]^{(\gamma-1)/2}
+\right\}.
+}
+$$
+括号中的温度比值保证 $T_{f,\mathrm{rev}}\le\sqrt{T_1T_2}$，而 $\sqrt{T_1T_2}\le (T_1+T_2)/2$，所以最大输出功非负。两初温相同时它为零，即使两份气体粒子数相等这一条件保持不变，此时两边也已经处于同一平衡状态。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. We have similarly
+
+$$
+R _ {\max} = N c _ {v} \left\{T _ {1} + T _ {2} - 2 ^ {\gamma} \sqrt {(T _ {1} T _ {2})} \left[ \frac {T _ {1} T _ {2}}{(T _ {1} + T _ {2}) ^ {2}} \right] ^ {(\gamma - 1) / 2} \right\}.
+$$
+
+---

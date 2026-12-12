@@ -1,0 +1,62 @@
+\section*{超几何函数}\phantomsection\addcontentsline{toc}{section}{超几何函数}
+
+% Source PDF p. 613
+超几何函数由 \(|z| < 1\) 圆内的下列级数定义：
+\begin{equation*}\archiveformula{\mathrm{F} (\alpha , \beta , \gamma , z) = 1 + \frac{\alpha \beta}{\gamma} \frac{z}{1 !} + \frac{\alpha (\alpha + 1) \beta (\beta + 1)}{\gamma (\gamma + 1)} \frac{z^{2}}{2 !} + \dots ,}\tag{e.1}\label{eq:e.1}\end{equation*}
+
+\(|z|>1\) 时,由以上级数解析延拓求得[见(e.6)].超几何函数是下列微分方程的一个特殊积分:
+\begin{equation*}\archiveformula{z (1 - z) u^{\prime \prime} + [ \gamma - (\alpha + \beta + 1) z ] u^{\prime} - \alpha \beta u = 0.}\tag{e.2}\label{eq:e.2}\end{equation*}
+
+参量 \(\alpha\) 和 \(\beta\) 是任意的，而 \(\gamma \neq 0, -1, -2,\allowbreak \cdots,\allowbreak F(\alpha,\allowbreak \beta,\allowbreak \gamma,\allowbreak z)\) 函数显然对称于参量 \(\alpha\) 和 \(\beta^{①}\). (e.2) 方程的第二个独立解为
+\begin{equation*}\archiveformula{z^{1 - \gamma} \mathrm{F} (\beta - \gamma + 1, \alpha - \gamma + 1, 2 - \gamma , z);}\end{equation*}
+
+它在 \(z = 0\) 处有一奇点.
+
+为参考计,下面将给出超几何函数所满足的一些关系式.
+
+\(F(\alpha,\beta,\gamma,z)\) 函数可以对所有的 z 值表出，当 \(\mathrm{Re}(\gamma-\alpha)>0\) 时，可表为下列积分式
+\begin{equation*}\archiveformula{F (\alpha , \beta , \gamma , z) = - \frac{1}{2 \pi \mathrm{i}} \frac{\Gamma (1 - \alpha) \Gamma (\gamma)}{\Gamma (\gamma - \alpha)} \oint_{C^{\prime}} (- t)^{\alpha - 1} (1 - t)^{\gamma - \alpha - 1} (1 - t z)^{- \beta} \mathrm{d} t,}\tag{e.3}\label{eq:e.3}\end{equation*}
+
+\archivenote{\(F(\alpha,\gamma,z)=\lim_{\beta\to\infty}F(\alpha,\beta,\gamma,z/\beta).\)}
+
+\archivenote{① 合流超几何函数可由 \(\mathbf{F}(\alpha,\allowbreak \beta,\allowbreak \gamma,\allowbreak z)\) 取下列极限求得}
+
+\archivenote{文献中还把超几何函数记作 \(_2\mathrm{F}_1(\alpha,\allowbreak \beta,\allowbreak \gamma,\allowbreak z)\) ，合流超几何函数记作 \(_1\mathrm{F}_1(\alpha, \gamma, z)\) 。F 下面的左标和右标分别代表级数项中分子上和分母上的参量数。}
+
+% Source PDF p. 614
+所取的围线 \(C'\) 如附录图6所示. 应用直接代入法容易验证这个积分式确实满足方程(e.2); 上式中所选的常数因子, 应使得 \(z = 0\) 时函数值等于1.
+
+方程(e.2)中作替换 \(u = (1 - z)^{\gamma - \alpha - \beta} u_{1}\) 得到一个同一类型的方程，原式中的 \(\alpha, \beta, \gamma\) 分别被 \(\gamma - \alpha, \gamma - \beta, \gamma\) 诸参量所代替。因此，有等式
+\begin{equation*}\archiveformula{\mathrm{F} (\alpha , \beta , \gamma , z) = (1 - z)^{\gamma - \alpha - \beta} \mathrm{F} (\gamma - \alpha , \gamma - \beta , \gamma , z)}\tag{e.4}\label{eq:e.4}\end{equation*}
+
+上式两边满足同一方程式,并且在 z=0 处它们的值相等.
+
+将积分式(e.3)作替换 \(t \to t / (1 - z + zt)\) ，可得出以 \(z\) 和 \(z / (z - 1)\) 为变量的两个超几何函数之间的下列关系式：
+\begin{equation*}\archiveformula{\mathrm{F} (\alpha , \beta , \gamma , z) = (1 - z)^{- \alpha} \mathrm{F} \left(\alpha , \gamma - \beta , \gamma , \frac{z}{z - 1}\right).}\tag{e.5}\label{eq:e.5}\end{equation*}
+
+此式中的多值函数 \((1 - z)^{-\alpha}\) （及以后所有各式中类似的函数）所取之值，决定于这样的条件，即复量的幂所取的辐角具有最小的绝对值.
+
+其次, 我们给出以 \(z\) 和 \(1/z\) 为变量的超几何函数之间的下列重要公式, 但不加证明.
+
+\begin{equation*}\archiveformula{\begin{array}{r l} \mathrm{F} (\alpha , \beta , \gamma , z) & = \frac{\Gamma (\gamma) \Gamma (\beta - \alpha)}{\Gamma (\beta) \Gamma (\gamma - \alpha)} (- z)^{- \alpha} \mathrm{F} \left(\alpha , \alpha + 1 - \gamma , \alpha + 1 - \beta , \frac{1}{z}\right) + \\ & + \frac{\Gamma (\gamma) \Gamma (\alpha - \beta)}{\Gamma (\alpha) \Gamma (\gamma - \beta)} (- z)^{- \beta} \mathrm{F} \left(\beta , \beta + 1 - \gamma , \beta + 1 - \alpha , \frac{1}{z}\right). \end{array}}\tag{e.6}\label{eq:e.6}\end{equation*}
+
+这个公式把 \(\mathrm{F}(\alpha,\allowbreak \beta,\allowbreak \gamma,\allowbreak z)\) 表为 \(|z| > 1\) 时为收敛的一个级数，这就是原级数(e.1)的解析延拓.
+
+下列公式
+\begin{equation*}\archiveformula{\begin{array}{r l} \mathrm{F} (\alpha , \beta , \gamma , z) & = \frac{\Gamma (\gamma) \Gamma (\gamma - \alpha - \beta)}{\Gamma (\gamma - \alpha) \Gamma (\gamma - \beta)} \mathrm{F} (\alpha , \beta , \alpha + \beta + 1 - \gamma , 1 - z) + \\ & + \frac{\Gamma (\gamma) \Gamma (\alpha + \beta - \gamma)}{\Gamma (\alpha) \Gamma (\beta)} (1 - z)^{\gamma - \alpha - \beta} \mathrm{F} (\gamma - \alpha , \gamma - \beta , \gamma + 1 - \alpha - \beta , 1 - z) \end{array}}\tag{e.7}\label{eq:e.7}\end{equation*}
+
+把 \(z\) 和 \(1 - z\) 的超几何函数联系起来; 其推导过程与 (e.6) 式相似. 把 (e.7) 和 (e.6) 式合并, 可得下列关系式
+\begin{equation*}\archiveformula{\begin{array}{r l} \mathrm{F} (\alpha , \beta , \gamma , z) & = \frac{\Gamma (\gamma) \Gamma (\beta - \alpha)}{\Gamma (\beta) \Gamma (\gamma - \alpha)} (1 - z)^{- \alpha} \mathrm{F} \left(\alpha , \gamma - \beta , \alpha + 1 - \beta , \frac{1}{1 - z}\right) + \\ & + \frac{\Gamma (\gamma) \Gamma (\alpha - \beta)}{\Gamma (\alpha) \Gamma (\gamma - \beta)} (1 - z)^{- \beta} \mathrm{F} \left(\beta , \gamma - \alpha , \beta + 1 - \alpha , \frac{1}{1 - z}\right), \end{array}}\tag{e.8}\label{eq:e.8}\end{equation*}
+\begin{equation*}\archiveformula{\begin{array}{l} \mathrm{F} (\alpha , \beta , \gamma , z) = \frac{\Gamma (\gamma) \Gamma (\gamma - \alpha - \beta)}{\Gamma (\gamma - \beta) \Gamma (\gamma - \alpha)} z^{- \alpha} \mathrm{F} \left(\alpha , \alpha + 1 - \gamma , \alpha + \beta + 1 - \gamma , \frac{z - 1}{z}\right) + \\ + \frac{\Gamma (\gamma) \Gamma (\alpha + \beta - \gamma)}{\Gamma (\alpha) \Gamma (\beta)} (1 - z)^{\gamma - \alpha - \beta} z^{\alpha - \gamma} \mathrm{F} \left(1 - \beta , \gamma - \beta , \gamma + 1 - \alpha - \beta , \frac{z - 1}{z}\right). \end{array}}\tag{e.9}\label{eq:e.9}\end{equation*}
+
+(e.6) 到 (e.9) 各式右边的每一项都是超几何方程的一个解.
+
+% Source PDF p. 615
+如果 \(\alpha\) (或 \(\beta\) ) 是一个负整数 (或零), \(\alpha = -n\), 则超几何函数变成 \(n\) 次多项式, 并可表成下列形式
+\begin{equation*}\archiveformula{\mathrm{F} (- n, \beta , \gamma , z) = \frac{z^{1 - \gamma} (1 - z)^{\gamma + n - \beta}}{\gamma (\gamma + 1) \cdots (\gamma + n - 1)} \frac{\mathrm{d}^{n}}{\mathrm{d} z^{n}} [ z^{\gamma + n - 1} (1 - z)^{\beta - \gamma} ].}\tag{e.10}\label{eq:e.10}\end{equation*}
+
+此式与下列雅可比多项式只差一个常数因子.
+
+\begin{equation*}\archiveformula{\begin{array}{r l} \mathrm{P}_{n}^{(a, b)} (z) & = \frac{(a + 1) (a + 2) \cdots (a + n)}{n !} \mathrm{F} \left(- n, a + b + n + 1, a + 1, \frac{1 - z}{2}\right) = \\ & = \frac{(- 1)^{n}}{2^{n} n !} (1 - z)^{- a} (1 + z)^{- b} \frac{\mathrm{d}^{n}}{\mathrm{d} z^{n}} [ (1 - z)^{a + n} (1 + z)^{b + n} ]. \end{array}}\tag{e.11}\label{eq:e.11}\end{equation*}
+
+\(a = b = 0\) 时，雅可比多项式就是勒让德多项式. \(n = 0\) 时， \(\mathrm{P}_0^{(a,b)} = 1\)

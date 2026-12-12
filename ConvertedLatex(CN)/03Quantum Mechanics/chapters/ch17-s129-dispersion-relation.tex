@@ -1,0 +1,72 @@
+\setcounter{section}{128}\section{色散关系}\label{sec:129}
+
+% Source PDF p. 497
+上节中我们研究了具有给定 \(l\) 值的分波散射振幅的解析性质, 我们看到, 这些性质由于有可能出现“多余”奇点以及无穷远处的非正则性而被复杂化了. 总振幅作为具有给定散射角值的能量的函数, 显然具有类似的性质. 可是, 零角度的散射振幅构成一个例外, 我们现在要指出, 它的解析性质是比较简单的.
+
+写出进行散射的粒子波函数的薛定谔方程：
+\begin{equation*}\archiveformula{\nabla^{2} \psi + k^{2} \psi = \frac{2 m U}{\hbar^{2}} \psi ,}\tag{129.1}\label{eq:129.1}\end{equation*}
+
+我们把它形式地看作右边不等于零的一个波动方程,亦即看作电动力学中熟知的推迟势方程.
+
+这个方程的描述在远离中心的 \(R_0\) 处沿 \(\pmb{k}'\) 方向“辐射”的解，具有以下形式（见《场论》§66）：
+\begin{equation*}\archiveformula{\psi_{\text{\text{散射}}} = - \frac{1}{4 \pi} \frac{\mathrm{e}^{\mathrm{i} k R_{0}}}{R_{0}} \int \frac{2 m U}{\hbar^{2}} \psi \mathrm{e}^{- \mathrm{i} k \cdot r} \mathrm{d} V.}\tag{129.2}\label{eq:129.2}\end{equation*}
+
+这个表式在目前情形下代表散射粒子的波函数， \(e^{ikR_{0}}/R_{0}\) 的系数给出散射振幅 \(f(\theta,E)\). 特别是，如令 \(k' = k\) (k 是入射粒子的波矢量)，即得零角度散射振幅：
+
+\archivenote{① 这些函数的极限表式\eqref{eq:33.17}只当 \(E > 0\) 时才能应用；在 \(E\) 平面的其余部分， \(\chi\) 函数中的两项具有不同的数量级，引用这种极限表式后，对 \(\chi\) 函数所引起的误差一般要大于薛定谔方程中略去 \(U\) 所引起的误差.}
+
+% Source PDF p. 498
+\begin{equation*}\archiveformula{f (0, E) = - \frac{m}{2 \pi \hbar^{2}} \int U \psi \mathrm{e}^{- \mathrm{i} k z} \mathrm{d} V}\tag{129.3}\label{eq:129.3}\end{equation*}
+
+(已取 z 轴沿 k 方向). 这个表式当然只有形式上的意义, 因为被积函数中仍含有未知波函数. 但对作为能量 E 的函数的 \(f(0, E)\) 这个量讲来, 可从上式引出有关它的解析性质的一些结论\footnote{当然已经假定, 当 \(r \to \infty\) 时, 场 \(U(r)\) 衰减得足够快, 使得 \(f(0, E)\) 是存在的 (当 \(E > 0\) 时), 见 \hyperref[sec:124]{\S~124}.}.
+
+被积函数中的函数 \(\psi\) 当 \(r\) 很大时由入射波和出射波两部分所组成. 后者与 \(\mathrm{e}^{\mathrm{i}kr}\) 成正比, 因此所对应的那部分被积函数内含有 \(\mathrm{e}^{\mathrm{i}k(r - z)}\) 因子. 另一方面, 复平面 (从右实轴割线的上沿出发) 上 \(\mathrm{i}k\) 被 \(-\sqrt{-2mE}/\hbar\) 所代替, 并在物理叶上到处有 \(\operatorname{Re} \sqrt{-E} > 0\). 由于 \(r \geqslant z\), \(\operatorname{Re}[\mathrm{i}k(r - z)] < 0\), 这个积分对任意的复 \(E\) 值收敛. 至于 \(\psi\) 中与 \(\mathrm{e}^{\mathrm{i}kz}\) 成正比的入射波部分, 它的指数因子在积分中被消去, 因而这一部分也是收敛的.
+
+积分\eqref{eq:139.3}中的函数 \(\psi\) 作为薛定谔方程之解对所有的复 E 值都是唯一地定义了的, 它除了平面波外只含有 \(r \to \infty\) 时衰减的那一部分. 因此整个收敛积分 \eqref{eq:129.2} 也是唯一地确定了的, 所以它的奇点只能通过 \(\psi\) 变成无穷大才能产生. 这种情况发生在离散能级处\footnote{为避免误解, 我们必须强调指出, 这里所讨论的 \(\psi\) 是指系统的总波函数, 它的归一化条件就是渐近表式中平面波前的系数等于 1[见\eqref{eq:123.3}式]. 上节中我们研究的是这个波函数的 \(\psi_l\) 部分, \(\psi_l\) 具有确定的角动量值 \(l\) 并且假定已按某种任意方式归一化. 如果把总波函数按函数组 \(\psi_l\) 展开, 则在展式中 \(\psi_l\) 前含有一个正比于 \(1/B_l\) 的系数; 以 \(l=0\) 的 \eqref{eq:128.3} 式函数为例, 它在 \(\psi\) 的展式中呈以下形式:}.
+
+很易证实, 当 \(|E| \to \infty\) 时, \(f(0, E)\) 保持有限. 当 \(|E|\) 很大时, \eqref{eq:129.1} 式的薛定谔方程中可以略去含有 \(U\) 之项, 从而使 \(\psi\) 中只剩下平面波 \(\psi \sim e^{ikz}\): 结果使 \eqref{eq:129.2} 式变成
+\begin{equation*}\archiveformula{f (0, \infty) = - \frac{m}{2 \pi \hbar^{2}} \int U \mathrm{d} V,}\end{equation*}
+
+这和零角度散射的 \((q=0\) 的)玻恩振幅\eqref{eq:126.4}相一致,我们把它记作 \(f_{B}(0)\).
+
+由此得出结论,零角度的散射振幅在整个物理叶(包括无穷远处)上是正则的,只有左实轴上离散能级处的极点是例外\footnote{以上的证法属于 Л. Д. Фаддеев (1958).}.
+
+现在来研究积分式
+\begin{equation*}\archiveformula{\frac{1}{2 \pi \mathrm{i}} \int_{c} \frac{f (0 , E^{\prime}) - f_{\mathrm{B}}}{E^{\prime} - E} \mathrm{d} E^{\prime},}\tag{129.4}\label{eq:129.4}\end{equation*}
+
+\archivenote{\(\times \frac{1}{r} \times \frac{1}{B} \left[ (A + B) e^{ikr} - 2iB \sin kr \right]\).}
+
+\archivenote{常数 \(\times \frac{1}{r} \times \frac{1}{B} [(A + B)e^{ikr} - 2iB\sin kr]\)}
+
+\archivenote{因此在函数 \(B_{l}(E)\) 的零点处，也就是在离散能级处， \(\psi\) 变成无穷大.}
+
+% Source PDF p. 499
+所选的积分路线见图 46, 它由一个无穷远处的圆和绕右半轴割线的曲线所组成. 沿圆弧的积分等于零, 因为 \(f(0, \infty) - f_{\mathrm{B}} = 0\).
+
+沿割线两沿积分后给出
+\begin{equation*}\archiveformula{\frac{1}{\pi} \int_{0}^{\infty} \frac{\operatorname{Im} f (0 , E^{\prime})}{E^{\prime} - E} \mathrm{d} E^{\prime};}\end{equation*}
+
+上式中已经采用了 \hyperref[sec:128]{\S~128} 中对物理振幅所作的定义, 对正实值的 \(E\), 这个物理振幅是由割线的上沿给出的, 割线的下沿则给出复共轭值.
+
+\archiveimage{0.300}{p0499-0369.jpg}
+
+另一方面,根据柯西定理,积分式\eqref{eq:129.4}应等于 \(f(0,E)-f_{B}\) 再加上被积函数 \(\frac{f(0,E')}{E'-E}\) 在各极点 \(E'=E_{n}\) 处的留数 \(R_{n}\),其中的 \(E_{n}\) 就是各
+
+图46
+
+个离散能级的能量,这些留数可以用\eqref{eq:128.17}式确定并等于
+\begin{equation*}\archiveformula{R_{n} = \frac{d_{n}}{E_{n} - E}, \quad d_{n} = - (- 1)^{l_{n}} (2 l_{n} + 1) \frac{\hbar^{2} A_{0 n}^{2}}{2 m},}\tag{129.5}\label{eq:129.5}\end{equation*}
+
+\(l_{n}\) 是能量为 \(E_{n}\) 的状态的角动量. 因此得
+\begin{equation*}\archiveformula{f (0, E) = f_{\mathrm{B}} + \frac{1}{\pi} \int_{0}^{\infty} \frac{\operatorname{Im} f \left(0 , E^{\prime}\right)}{E^{\prime} - E} \mathrm{d} E^{\prime} + \sum_{n} \frac{d_{n}}{E - E_{n}}.}\tag{129.6}\label{eq:129.6}\end{equation*}
+
+此式称为色散关系, 它用 E > 0 的 \(f(0, E)\) 的虚部值确定物理叶上任一点的 \(f(0, E)\) 值 (D. Y. Wong, 1957; N. Khuri, 1957).
+
+\phantomsection\label{fig:47}\archiveimage{0.389}{p0499-0377.jpg}\archivecaption{\hyperref[fig:47]{图47}}
+
+当 \(E\) 点趋于割线的上沿时，
+
+\eqref{eq:129.6}式中沿实轴的积分应从下面绕过 \(E = E'\) 极点，如果作一个无限小的半圆绕过这一点（\hyperref[fig:47]{图47}），\eqref{eq:129.6}式右边积分的相应部分给出 \(\mathrm{i}\operatorname{Im}f(0,E)\) ，剩下从0到 \(\infty\) 的积分必须取作主值。结果得
+\begin{equation*}\archiveformula{\operatorname{Re} f (0, E) = f_{\mathrm{B}} + \frac{1}{\pi} \mathrm{P} \int_{0}^{\infty} \frac{\operatorname{Im} f (0 , E^{\prime})}{E^{\prime} - E} \mathrm{d} E^{\prime} + \sum_{n} \frac{d_{n}}{E - E_{n}},}\tag{129.7}\label{eq:129.7}\end{equation*}
+
+\(E > 0\) 的零角度散射振幅的实部就可以通过它的虚部来确定. 可以提及的是, 根据\eqref{eq:125.9}式, 后者直接和总散射截面相联系.

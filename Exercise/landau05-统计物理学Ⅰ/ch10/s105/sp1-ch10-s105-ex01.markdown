@@ -1,0 +1,81 @@
+## 题面
+
+> [中文第 5 卷 · §105 · 第 1 题 · 原书 PDF 第 292 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch10-ex-s105-problems.tex) / [英文第 5 卷 · §105 · 第 1 题 · 原书 PDF 第 334 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch10-ex-s105-problems.tex)
+
+求 $T\ll mc^2$ 时电子和正电子的平衡数密度，其中 $m$ 是电子质量，$c$ 是光速。取 $k_{\mathrm B}=1$。
+
+## 解答
+
+### 解题思路
+
+电子与正电子成对产生或湮灭，所以两者的密度之差由净电荷决定。再用与热辐射的化学平衡条件求密度之积，就能解出各自的密度。
+
+### 由化学平衡求密度之积
+
+设 $n^-$ 和 $n^+$ 分别为电子和正电子的数密度，$\mu_-$ 和 $\mu_+$ 为计入静能的化学势。热平衡辐射的光子化学势为零，因此电子和正电子与辐射之间的产生和湮灭平衡给出
+
+$$
+\mu_-+\mu_+=0.
+$$
+
+在 $T\ll mc^2$ 的非相对论温区，若两种粒子均可用玻尔兹曼统计描述，单粒子能量可取 $mc^2+p^2/(2m)$。电子和正电子各有两个自旋态，故
+
+$$
+\begin{aligned}
+n^\pm
+&=2\int\frac{\mathrm d^3p}{(2\pi\hbar)^3}
+\exp\left(\frac{\mu_\pm-mc^2-p^2/(2m)}{T}\right)\\
+&=2\left(\frac{mT}{2\pi\hbar^2}\right)^{3/2}
+\exp\left(\frac{\mu_\pm-mc^2}{T}\right).
+\end{aligned}
+$$
+
+两式相乘时，$\mu_-+\mu_+$ 消去，得到
+
+$$
+n^+n^-=4\left(\frac{mT}{2\pi\hbar^2}\right)^3
+\exp\left(-\frac{2mc^2}{T}\right).
+$$
+
+其中指数里的 $2mc^2$ 是一对粒子的静能。
+
+### 用电荷守恒求两个密度
+
+设 $n_0\ge 0$ 为没有成对产生时的电子密度。在给定体积内，每次产生或湮灭都使两种粒子的数目等量改变，因此 $n^--n^+=n_0$。将 $n^-=n^++n_0$ 代入密度之积，取二次方程的非负根，得
+
+$$
+\boxed{
+\begin{aligned}
+n^+ &= \sqrt{\frac{n_0^2}{4}
+ +4\left(\frac{mT}{2\pi\hbar^2}\right)^3
+ \exp\left(-\frac{2mc^2}{T}\right)}-\frac{n_0}{2},\\
+n^- &= \sqrt{\frac{n_0^2}{4}
+ +4\left(\frac{mT}{2\pi\hbar^2}\right)^3
+ \exp\left(-\frac{2mc^2}{T}\right)}+\frac{n_0}{2}.
+\end{aligned}
+}
+$$
+
+若净电荷为零，即 $n_0=0$，则两种粒子的密度都等于 $2(mT/2\pi\hbar^2)^{3/2}\exp(-mc^2/T)$。
+
+这里的显式结果还要求 $n^\pm\lambda_T^3/2\ll 1$，其中 $\lambda_T=\sqrt{2\pi\hbar^2/(mT)}$ 是热德布罗意波长。若给定的净电子密度使电子气发生简并，仍可用 $\mu_-+\mu_+=0$ 和 $n^--n^+=n_0$ 联立求解，此时密度应由费米分布计算。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. Using the expression (46.1a) for the chemical potential (to which $mc^{2}$ must be added), we obtain
+
+$$
+n ^ {+} n ^ {-} = 4 (m T / 2 \pi \hbar^ {2}) ^ {3} e ^ {- 2 m c ^ {2} / T},
+$$
+
+where $n^{-}=N^{-}/V$ and $n^{+}=N^{+}/V$ are the electron and positron densities. If $n_{0}$ is the initial electron density (in the absence of pair production), then $n^{-}=n^{+}+n_{0}$ , and we find
+
+$$
+n ^ {+} = n ^ {-} - n _ {0} = - \frac {1}{2} n _ {0} + \left[ \frac {1}{4} n _ {0} ^ {2} + \frac {1}{2} (m c / \hbar) ^ {6} (T / \pi m c ^ {2}) ^ {3} e ^ {- 2 m c ^ {2} / T} \right] ^ {1 / 2}.
+$$
+
+$^{\dagger}$ For $T \sim mc^{2}$ the volume per pair formed is $\sim (\hbar/mc)^{3}$ . This volume is very small in comparison with the atomic volume (the cube of the Bohr radius, $(\hbar^{2}/me^{2})^{3}$ ).
+
+---

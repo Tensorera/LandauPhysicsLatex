@@ -1,0 +1,134 @@
+## 题面
+
+> [中文第 3 卷 · §151 · 第 3 题 · 原书 PDF 第 596 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch18-ex-s151-problems.tex) / [英文第 3 卷 · §151 · 第 3 题 · 原书 PDF 第 658 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch18-ex-s151-problems.tex)
+
+求中子对一个束缚质子的散射截面。把质子看作绕空间固定点振动的各向同性三维谐振子，角频率为 $\omega$，散射前振子处在基态。给出激发到各振子能级的截面，并求弹性散射截面及其低能极限。（E. Fermi，1936）
+
+## 解答
+
+### 解题思路
+
+质子的位置出现在散射算符 $e^{-\mathrm i\boldsymbol q\cdot\boldsymbol r}$ 中。各向同性振子的波函数可以沿三个直角坐标分解，因此只需求一个一维矩阵元，再把同一激发能下不同末态的概率相加。
+
+### 固定振动中心与截面归一化
+
+取中子与质子的质量均为 $M$。中子对自由质子散射时的约化质量为 $M_a=M/2$。本题的振动中心固定，整体反冲可以忽略，故式（151.3）中描述入射相对运动的质量为 $M_m=M$。振幅因此带有质量比 $M_m/M_a=2$。记自由质子的低能散射截面为 $\sigma_0=4\pi|f|^2$。若区分自旋通道，则对无极化中子和质子，$|f|^2$ 指各自旋通道的模平方按统计权重平均。
+
+设 $\boldsymbol q=(\boldsymbol p-\boldsymbol p')/\hbar$ 为转移波矢，$p,p'$ 为入射、出射中子动量的大小。三维振子的态用 $|n_xn_yn_z\rangle$ 表示，能量为 $\hbar\omega(n+3/2)$，其中 $n=n_x+n_y+n_z$。对同一能级的各个正交末态加概率，得到
+
+$$
+\mathrm d\sigma_n=
+\frac{\sigma_0}{\pi}\frac{p'}p
+\sum_{n_x+n_y+n_z=n}
+\left|\langle n_xn_yn_z|e^{-\mathrm i\boldsymbol q\cdot\boldsymbol r}|000\rangle\right|^2
+\,\mathrm d\Omega .
+$$
+
+系数 $\sigma_0/\pi=4|f|^2$ 来自上述质量比的平方。
+
+### 一维矩阵元与简并态求和
+
+令 $\alpha=\sqrt{M\omega/\hbar}$，它是振子长度的倒数。以 $x$ 方向为例，设激发量子数为 $j$，用归一化振子波函数，把无量纲坐标记为 $u=\alpha x$，得到
+
+$$
+\langle j|e^{-\mathrm i q_x x}|0\rangle
+=\frac{1}{\sqrt{\pi\,2^j j!}}
+\int_{-\infty}^{\infty}
+H_j(u)e^{-u^2}e^{-\mathrm i q_x u/\alpha}\,\mathrm du .
+$$
+
+$\boldsymbol r$ 已是质子相对于固定点的位移，所以指数为 $-\mathrm i q_x x$。材料中一维积分指数里的额外因子 $1/2$ 会给出错误的动量转移尺度。
+
+利用厄米多项式的 Rodrigues 公式 $H_j(u)e^{-u^2}=(-1)^j\,\mathrm d^j(e^{-u^2})/\mathrm du^j$，分部积分 $j$ 次。高斯因子使边界项消失，每次微分作用于平面波给出 $-\mathrm i q_x/\alpha$。计算余下的高斯积分得
+
+$$
+\langle j|e^{-\mathrm i q_x x}|0\rangle
+=\frac{(-\mathrm i q_x/\alpha)^j}{\sqrt{2^j j!}}\,
+e^{-q_x^2/(4\alpha^2)}.
+$$
+
+三个方向的矩阵元相乘，再取模平方。令 $\eta_\mu=q_\mu^2/(2\alpha^2)$，其中 $\mu=x,y,z$，并令 $\eta=\eta_x+\eta_y+\eta_z=q^2/(2\alpha^2)$。多项式定理给出
+
+$$
+\sum_{n_x+n_y+n_z=n}
+\left|\langle n_xn_yn_z|e^{-\mathrm i\boldsymbol q\cdot\boldsymbol r}|000\rangle\right|^2
+=e^{-\eta}
+\sum_{n_x+n_y+n_z=n}\frac{\eta_x^{n_x}\eta_y^{n_y}\eta_z^{n_z}}{n_x!n_y!n_z!}
+=e^{-\eta}\frac{\eta^n}{n!}.
+$$
+
+若入射中子动能为 $E$，则出射动能为 $E'=E-n\hbar\omega$。对运动学允许的通道，$p'/p=\sqrt{E'/E}$，所以
+
+$$
+\boxed{
+\mathrm d\sigma_n=
+\frac{\sigma_0}{\pi n!}\sqrt{\frac{E'}E}
+\left(\frac{q^2}{2\alpha^2}\right)^n
+e^{-q^2/(2\alpha^2)}\,\mathrm d\Omega .
+}
+$$
+
+当 $E<n\hbar\omega$ 时该通道关闭。英文材料将振子激发因子括进了平方根。平方根来自出射与入射动量之比，振子激发因子则来自矩阵元的模平方，因而在根号外。
+
+### 弹性微分截面、总截面与低能极限
+
+弹性散射取 $n=0$、$p'=p$，故 $\mathrm d\sigma_e=(\sigma_0/\pi)e^{-q^2/(2\alpha^2)}\,\mathrm d\Omega$。若散射角为 $\theta$，则
+
+$$
+q^2=\frac{2p^2}{\hbar^2}(1-\cos\theta),
+\qquad
+\frac{q^2}{2\alpha^2}=\frac{2E}{\hbar\omega}(1-\cos\theta).
+$$
+
+置 $\lambda=2E/(\hbar\omega)$、$u=\cos\theta$，对立体角积分得
+
+$$
+\begin{aligned}
+\sigma_e
+&=2\sigma_0\int_{-1}^{1}e^{-\lambda(1-u)}\,\mathrm du\\
+&=\boxed{\sigma_0\frac{\hbar\omega}{E}
+\left(1-e^{-4E/(\hbar\omega)}\right)} .
+\end{aligned}
+$$
+
+当 $E/(\hbar\omega)\to0$ 时，括号内的量趋于 $4E/(\hbar\omega)$ 的一阶近似，因而 $\sigma_e\to4\sigma_0$。这也可直接从微分截面看出，此时 $q/\alpha\to0$，散射趋于各向同性，$\mathrm d\sigma_e/\mathrm d\Omega\to\sigma_0/\pi$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. Considering the proton as oscillating about a point fixed in space, we must put in formula (151.3), from its derivation, $M_{m} = M$ and $M_{a} = \frac{1}{2}M$ (M being the mass of the proton). Then
+
+$$
+\mathrm{d} \sigma_ {n} = \frac {p ^ {\prime}}{p} \frac {\sigma_ {0}}{\pi} \Sigma_ {i} ^ {1} \int e ^ {- i q. r} \psi_ {0 0 0} (\mathbf {r}) \psi_ {n _ {1} n _ {2} n _ {3}} (\mathbf {r}) \mathrm{d} V | ^ {2} \mathrm{d} o,
+$$
+
+where $\sigma_{0}=4\pi|f|^{2}$ is the cross-section for scattering by a free proton, and $\psi_{n_{1}n_{2}n_{3}}$ are the eigenfunctions of the three-dimensional oscillator corresponding to the energy levels $E_{n}=\hbar\omega(n+3/2)$ ; the summation is over all values of $n_{1}, n_{2}$ and n₃ whose sum has a given value n. The functions $\psi_{n_{1}n_{2}n_{3}}$ are products of the wave functions of three linear oscillators (see §33, Problem 4). The required integral therefore falls into the product of three integrals of the form
+
+$$
+\int_ {- \infty} ^ {\infty} e ^ {- i \theta_ {x} x / 2} e ^ {- a ^ {2} x ^ {2} / 2} e ^ {- a ^ {4} x ^ {2} / 2} H _ {n _ {1}} (a x) \mathrm{d} x
+$$
+
+$(\alpha = \sqrt{(M\omega / h)})$ , which are found by substituting $H_{n_1}(x)$ in the form (a.4) and integrating $n_1$ times by parts. The result is
+
+$$
+\mathrm{d} \sigma_ {n} = \frac {1}{\pi} \frac {v ^ {\prime}}{v} \frac {\sigma_ {0}}{2 ^ {n _ {2}} \alpha^ {2 n}} \sum \frac {q _ {x} ^ {2 n _ {1}} q _ {y} ^ {2 n _ {2}} q _ {z} ^ {2 n _ {3}}}{n _ {1} ! n _ {2} ! n _ {3} !} e ^ {- q ^ {2} / 2 \alpha^ {2}} \mathrm{d} o.
+$$
+
+The summation is effected by the binomial theorem, and the final result is
+
+$$
+\mathrm{d} \sigma_ {n} = \frac {\sigma_ {0}}{\pi n !} \sqrt {\frac {E ^ {\prime}}{E} \left(\frac {q ^ {2}}{2 \alpha^ {2}}\right) ^ {n}} e ^ {- q ^ {1} / 2 \alpha^ {1}} \mathrm{d} o.
+$$
+
+In particular, the elastic scattering cross-section $(n = 0, E = E')$ is
+
+$$
+\mathrm{d} \sigma_ {e} = \frac {\sigma_ {0}}{\pi} e ^ {- q ^ {2} / 2 a ^ {2}} \mathrm{d} o, \qquad \sigma_ {e} = \sigma_ {0} \frac {\hbar \omega}{E} (1 - e ^ {- 4 E / \hbar \omega});
+$$
+
+as $E / \hbar \omega \rightarrow 0, \sigma_{e} \rightarrow 4\sigma_{0}$ .
+
+[Source: Quantum Mechanics, §151, Problem 3, English PDF p. 658.]
+
+---

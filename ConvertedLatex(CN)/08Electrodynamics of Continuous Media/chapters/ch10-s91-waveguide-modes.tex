@@ -1,0 +1,126 @@
+\setcounter{section}{90}\section{电磁波在波导中的传播}\label{sec:91}
+
+% Source PDF p. 406
+与前一节研究的具有有限体积的共振器不同, 波导是长度不受限制的空腔, 亦即具有无限长度的空管\footnote{以下我们所写的全部公式都是对于真空波导的. 把这些公式转换为充满非吸收电介质的波导的公式, 要利用 \eqref{eq:90.9} 式的变换来实现.}. 与共振器中的本征振动都是驻波不同, 波导中的波仅在横向是驻波, 而沿着管长方向则可能以行波传播.
+
+我们来研究具有任意 (单连通) 形状横截面的直波导, 横截面形状不随长度变化. 我们先假设波导壁是理想导电的. 选波导的长度方向为 \(z\) 轴. 在沿 \(z\) 轴行进的波内, 所有物理量与 \(z\) 的依赖关系都由形为 \(\exp (\mathrm{i}k_zz)\) 的因子给出, 其中 \(k_z\) 为常量.
+
+在这种波导内, 所有可能的电磁波分为两种类型: 其中之一 \(H_{z} = 0\); 而在另一种内 \(E_{z} = 0\) (瑞利, 1897). 第一类具有纯横向磁场的波称为电型波或 \(\pmb{E}\) 波. 而具有纯横向电场的波则称为磁型波或 \(\pmb{H}\) 波\footnote{E 波和 H 波还分别被称为 TM 波 (横磁波) 和 TE 波 (横电波).}.
+
+我们先来研究 \(E\) 波; 方程 \eqref{eq:90.1} 的 \(x\) 分量与 \(y\) 分量给出
+\begin{equation*}\archiveformula{\begin{array}{r l} \frac{\partial E_{z}}{\partial y} - \mathrm{i} k_{z} E_{y} = \frac{\mathrm{i} \omega}{c} H_{x}, & - \frac{\partial E_{z}}{\partial x} + \mathrm{i} k_{z} E_{x} = \frac{\mathrm{i} \omega}{c} H_{y}, \\ \mathrm{i} k_{z} H_{y} = \frac{\mathrm{i} \omega}{c} E_{x}, & \mathrm{i} k_{z} H_{x} = - \frac{\mathrm{i} \omega}{c} E_{y}. \end{array}}\end{equation*}
+由此
+\begin{equation*}\archiveformula{\begin{array}{r l} & E_{x} = \frac{\mathrm{i} k_{z}}{\varkappa^{2}} \frac{\partial E_{z}}{\partial x}, \quad E_{y} = \frac{\mathrm{i} k_{z}}{\varkappa^{2}} \frac{\partial E_{z}}{\partial y}, \\ & H_{x} = - \frac{\mathrm{i} \omega}{c \varkappa^{2}} \frac{\partial E_{z}}{\partial y}, \quad H_{y} = \frac{\mathrm{i} \omega}{c \varkappa^{2}} \frac{\partial E_{z}}{\partial x}, \end{array}}\tag{91.1}\label{eq:91.1}\end{equation*}
+其中引入了记号
+\begin{equation*}\archiveformula{\varkappa^{2} = \frac{\omega^{2}}{c^{2}} - k_{z}^{2}.}\end{equation*}
+
+因此, 在 E 波中 E 和 H 的所有横向分量都可通过电场的纵向分量表示出来. 而后者则必须通过求解已被归结为二维方程
+\begin{equation*}\archiveformula{\Delta_{2} E_{z} + \varkappa^{2} E_{z} = 0}\tag{91.2}\label{eq:91.2}\end{equation*}
+
+\((\Delta_{2}\) 为二维拉普拉斯算符)的波动方程来确定. 这个方程的边界条件是 \(\pmb{E}\) 在波导壁上的切向分量为零. 为此只需要求在截面的廓线上
+\begin{equation*}\archiveformula{E_{z} = 0}\tag{91.3}\label{eq:91.3}\end{equation*}
+
+% Source PDF p. 407
+根据公式 \eqref{eq:91.1}, 具有 \(E_x, E_y\) 分量的二维矢量正比于量 \(E_z\) 的二维梯度. 所以在满足边界条件 \eqref{eq:91.3} 时 \(\pmb{E}\) 在 \(xy\) 平面的切向分量也自动成为零.
+
+类似地, 在 \(H\) 波内 \(\pmb{E}\) 和 \(\pmb{H}\) 的横向分量可按照公式
+\begin{equation*}\archiveformula{\begin{array}{r} H_{x} = \frac{\mathrm{i} k_{z}}{\varkappa^{2}} \frac{\partial H_{z}}{\partial x}, \quad H_{y} = \frac{\mathrm{i} k_{z}}{\varkappa^{2}} \frac{\partial H_{z}}{\partial y}, \\ E_{x} = \frac{\mathrm{i} \omega}{c \varkappa^{2}} \frac{\partial H_{z}}{\partial y}, \quad E_{y} = - \frac{\mathrm{i} \omega}{c \varkappa^{2}} \frac{\partial H_{z}}{\partial x} \end{array}}\tag{91.4}\label{eq:91.4}\end{equation*}
+
+通过磁场的纵向分量表示. \(H_{z}\) 的纵向分量由方程
+\begin{equation*}\archiveformula{\Delta_{2} H_{z} + \varkappa^{2} H_{z} = 0}\tag{91.5}\label{eq:91.5}\end{equation*}
+的解给出, 方程的边界条件是在截面的廓线上:
+\begin{equation*}\archiveformula{\frac{\partial H_{z}}{\partial n} = 0.}\tag{91.6}\label{eq:91.6}\end{equation*}
+
+按照公式 \eqref{eq:91.4}, 这个条件保证了 \(\pmb{H}\) 的法向分量为零.
+
+因此, 确定波导内电磁场的问题归结为寻求二维波动方程 \(\Delta_2f + \varkappa^2 f = 0\) 的解, 这个解必须满足在横截面廓线上 \(f = 0\) 或 \(\partial f / \partial n = 0\) 的边界条件. 对于给定的廓线, 仅在参量 \(\varkappa^2\) 取完全确定的本征值时才有这样的解.
+
+对于每一个本征值 \(\varkappa^2\) ，我们有相应的频率与波矢 \(k_z\) 之间的关系
+\begin{equation*}\archiveformula{\omega^{2} = c^{2} (k_{z}^{2} + \varkappa^{2}).}\tag{91.7}\label{eq:91.7}\end{equation*}
+
+波沿波导长度方向传播的速度由导数
+\begin{equation*}\archiveformula{u_{z} = \frac{\partial \omega}{\partial k_{z}} = \frac{c k_{z}}{\sqrt{k_{z}^{2} + \varkappa^{2}}} = \frac{c^{2} k_{z}}{\omega}}\tag{91.8}\label{eq:91.8}\end{equation*}
+
+给出. 在给定的 \(\kappa\) 值下, 当 \(k_z\) 从 0 变到 \(\infty\) 时, 其取值从 0 变到 \(c\).
+
+沿波导长度的时间平均能流密度由坡印亭矢量的 z 分量给出. 对于 E 波, 借助公式 \eqref{eq:91.1}, 通过简单计算给出
+\begin{equation*}\archiveformula{\overline{{{S}}}_{z} = \frac{c}{8 \pi} \operatorname{Re} (\boldsymbol{E} \times \boldsymbol{H}^{*})_{z} = \frac{\omega k_{z}}{8 \pi \varkappa^{4}} | \nabla_{2} E_{z} |^{2}.}\end{equation*}
+
+将 \(\overline{S}_{z}\) 对波导的横截面积求积分得到总能流 q, 我们有
+\begin{equation*}\archiveformula{\int | \nabla_{2} E_{z} |^{2} \mathrm{d} f = \oint E_{z}^{*} \frac{\partial E_{z}}{\partial n} \mathrm{d} l - \int E_{z}^{*} \Delta_{2} E_{z} \mathrm{d} f.}\end{equation*}
+
+上式右端第一个积分对截面的廓线进行, 由于边界条件 \(E_{z} = 0\) 而为零. 在第二个积分中将 \(\Delta_{2}E_{z}\) 替换为 \(-\varkappa^{2}E_{z}\), 最后得到
+\begin{equation*}\archiveformula{q = \frac{\omega k_{z}}{8 \pi \varkappa^{2}} \int | E_{z} |^{2} \mathrm{d} f.}\tag{91.9}\label{eq:91.9}\end{equation*}
+
+% Source PDF p. 408
+对于 H 波, 得到用 \(H_{z}\) 代替 \(E_{z}\) 的同样的公式.
+
+用同样的方式, 可以计算波导单位长度的电磁能密度 W. 不过, 由于应当有 \(q = Wu_{z}\), 直接从 q 得到 W 更简单些. 例如, 从 \eqref{eq:91.8} 和 (919) 式我们得到
+\begin{equation*}\archiveformula{W = \frac{\omega^{2}}{8 \pi \varkappa^{2} c^{2}} \int | E_{z} |^{2} \mathrm{d} f.}\tag{91.10}\label{eq:91.10}\end{equation*}
+
+从 \eqref{eq:91.7} 得出, 对于每一类型 (对应于确定的 \(\varkappa^2\) ) 的波, 存在一个等于 \(c\varkappa\) 的最小可能频率值. 在频率更小时, 该类型的波变得不可能传播. 但在所有的本征频率 \(\varkappa\) 值中, 有一个最小的 \(\varkappa_{\min}\), 也不等于零 (见下文). 所以我们的结论是: 存在一个频率下限 \(\omega_{\min} = c\varkappa_{\min}\), 低于这个频率, 无论是什么样的波一般都不可能沿波导传播. 按数量级 \(\omega_{\min} \sim c / a\), 其中 \(a\) 为波导管的横向尺度.
+
+然而, 这一论断仅对具有单连通形状的截面的波导适用, 我们到现在为止考虑的都是这种波导. 在多连通形状截面时, 情况完全改变\footnote{这里所指的既可能是互相嵌套的两个管子之间的空间, 也可能是指两条平行导线之外的空间.}. 在这样的波导中, 除了前面描述的 \(E\) 波和 \(H\) 波外, 还有一种类型的波可以传播, 其频率不受任何条件的限制.
+
+称为主波的这一类型的波由 \(k_z = \pm k\) (亦即 \(\varkappa = 0\) ) 所表征; 其传播速度与光速 \(c\) 相同. 下面我们就来解释这种波的基本性质, 同时我们也会明白, 为什么在单连通形状截面的波导中不可能有这种波.
+
+主波内的所有分量都满足二维拉普拉斯方程 \(\Delta_2f = 0\) 。当边界条件为 \(f = 0\) 时，这个方程在所有区域（单连通区和多连通区）都正则的唯一解是 \(f \equiv 0\) 。因此在主波内 \(E_z = 0\) 。
+
+当边界条件为 \(\partial f / \partial n = 0\) 时, 方程的正则解为 \(f = \mathrm{const}\). 但是容易看出, 对于 \(f = H_{z}\), 这个常数 (const) 只能为零 (我们要记住, const 表示不依赖于 \(x, y\) 的量). 实际上, 将方程
+\begin{equation*}\archiveformula{\operatorname{div} \boldsymbol{H} = \frac{\partial H_{x}}{\partial x} + \frac{\partial H_{y}}{\partial y} + \frac{\mathrm{i} \omega}{c} H_{z} = 0}\end{equation*}
+
+对横截面面积积分, 我们得到
+\begin{equation*}\archiveformula{\oint H_{n} \mathrm{d} l + \frac{\mathrm{i} \omega}{c} \int H_{z} \mathrm{d} f = 0;}\end{equation*}
+
+由于在截面廓线上 \(H_{n}=0\) 以及 \(H_{z}\) 在截面的面积上为常量, 从而得出 \(H_{z}=0\).
+
+因此, 主波是纯横波. 在 \(E_{z} = H_{z} = 0\) 时, 方程 \eqref{eq:90.1} 的 \(x, y\) 分量给出
+\begin{equation*}\archiveformula{H_{x} = - E_{y}, \quad H_{y} = E_{x},}\tag{91.11}\label{eq:91.11}\end{equation*}
+
+% Source PDF p. 409
+这也就是说 E 和 H 相互垂直且大小相等. 为了确定这些场, 我们有方程
+\begin{equation*}\archiveformula{\operatorname{div} \boldsymbol{E} = \frac{\partial E_{x}}{\partial x} + \frac{\partial E_{y}}{\partial y} = 0, (\operatorname{rot} \boldsymbol{E})_{z} = \frac{\partial E_{y}}{\partial x} - \frac{\partial E_{x}}{\partial y} = 0,}\end{equation*}
+
+且边界条件为 \(E_{t}=0\).
+
+我们看到, \(E\) (以及 \(H\) ) 对 \(x, y\) 的依赖关系由二维静电学问题的解给出: \(E = -\nabla_2 \varphi\), 其中 \(\varphi\) 满足具有边界条件 \(\varphi = \text{const}\) 的方程 \(\Delta_2 \varphi = 0\). 在单连通区域这个边界条件给出 \(\varphi = \text{const}\) (从而 \(E = 0\) ) 为在全区正则的唯一解. 因此表明这一类型的波不可能沿单连通截面的波导传播. 而在多连通区域内, 边界条件中的 const 之值在不同的边界廓线上并不一定是一样的, 且此时拉普拉斯方程有非平庸解. 在这种情况下, 波导横截面上的电场分布对应于具有给定电势差的电容器极板间的平面静电场.
+
+到此为止我们一直假设波导壁是理想导电的 ①. 壁内存在很小但有限的阻抗将导致损耗的出现, 并因此引起沿着波导传播时波的衰减. 可类似于上一节中计算共振器内电磁振动随时间衰减那样, 算出衰减系数.
+
+单位长度波导壁中单位时间耗散的能量由沿截面廓线所取的积分
+\begin{equation*}\archiveformula{\frac{c}{8 \pi} \zeta^{\prime} \oint | \textbf {\textit {H}} |^{2} \mathrm{d} l}\end{equation*}
+
+给出; H 为在假设 \(\zeta = 0\) 时算出的磁场强度. 将这个量除以能流 q 的 2 倍, 即得到所要求的衰减系数 \(\alpha\). 采用这样的定义, \(\alpha\) 给出了沿波导长度以 \(e^{-\alpha z}\) 方式衰减的波振幅的衰减速度.
+
+按照方程 \eqref{eq:91.1} 或 \eqref{eq:91.4} 将所有物理量用 \(E_{z}\) 或 \(H_{z}\) 表示, 我们得到 \(E\) 波吸收系数的以下公式:
+\begin{equation*}\archiveformula{\alpha = \frac{\omega \zeta^{\prime}}{2 \varkappa^{2} k_{z} c} \frac{\oint | \nabla_{2} E_{z} |^{2} \mathrm{d} l}{\int | E_{z} |^{2} \mathrm{d} f},}\tag{91.12}\label{eq:91.12}\end{equation*}
+而 H 波的吸收系数公式则为:
+\begin{equation*}\archiveformula{\alpha = \frac{c \varkappa^{2} \zeta^{\prime}}{2 k_{z} \omega} \frac{\oint \{| H_{z} |^{2} + (k_{z}^{2} / \varkappa^{4}) | \nabla_{2} H_{z} |^{2} \} \mathrm{d} l}{\int | H_{z} |^{2} \mathrm{d} f}.}\tag{91.13}\label{eq:91.13}\end{equation*}
+
+对实际计算而言, 将分母中的面积分变换为沿廓线的积分更方便些. 这里我们直接给出这样做所得到的公式, 其推导类似于公式 \eqref{eq:90.8} 的推导:
+\begin{equation*}\archiveformula{\begin{array}{c} \int | E_{z} |^{2} \mathrm{d} f = \frac{1}{2 \varkappa^{2}} \oint (\boldsymbol{n} \cdot \boldsymbol{r}) | \nabla_{2} E_{z} |^{2} \mathrm{d} l, \\ \int | H_{z} |^{2} \mathrm{d} f = \frac{1}{2 \varkappa^{2}} \oint (\boldsymbol{n} \cdot \boldsymbol{r}) \{\varkappa^{2} | H_{z} |^{2} - | \nabla_{2} H_{z} |^{2} \} \mathrm{d} l. \end{array}}\tag{91.14}\label{eq:91.14}\end{equation*}
+
+① 特别是, 只有在这个条件下, 才有可能严格地把 \(E_{z} = 0\) 的波和 \(H_{z} = 0\) 的波分开.
+
+% Source PDF p. 410
+当 \(k_z \to 0\) 时 (亦即频率 \(\omega \to c\varkappa\) 时), 表达式 \eqref{eq:91.12}—\eqref{eq:91.13} 趋于无穷大. 不过此时这些公式不再适用, 因为它们的推导假设 \(\varkappa\) 要比 \(k_z\) 小.
+
+公式 \eqref{eq:91.12}—\eqref{eq:91.13} 不适用于 (具有多连通截面的波导中的) 主波, 在主波内 \(E_z, H_z\) 以及 \(\kappa\) 都等于零. 在这种情况下, 可以将所有的场的分量通过标量势 \(\varphi\) 表示. 考虑到在主波内 \(\pmb{H}\) 和 \(\pmb{E} = -\nabla_2\varphi\) 相互垂直且大小相等, 我们得到其吸收系数的以下表达式:
+\begin{equation*}\archiveformula{\alpha = \frac{\zeta^{\prime} \oint | \nabla_{2} \varphi |^{2} \mathrm{d} l}{2 \int | \nabla_{2} \varphi |^{2} \mathrm{d} f}.}\tag{91.15}\label{eq:91.15}\end{equation*}
+
+在吸收系数不是小量 (因而公式 \eqref{eq:91.15} 不再适用) 的情况下, 如果此时波长 \(c/\omega\) 比波导的横向尺度大得多, 主波沿波导的传播也可相对简单地研究.
+
+如前所述, 主波内的横电场 (在每一时刻) 对应于由带有大小相等符号相反电荷的波导壁组成的电容器中的静电场. 我们将波导单位长度所具有的这些电荷用 \(\pm e(z)\) 表示. 它们与在波导壁内流过的电流 \(\pm J(z)\) 以连续性方程
+\begin{equation*}\archiveformula{\frac{\partial e}{\partial t} = - \frac{\partial J}{\partial z}}\end{equation*}
+或者对于单色场
+\begin{equation*}\archiveformula{\mathrm{i} \omega e = \frac{\partial J}{\partial z}}\end{equation*}
+
+相联系. 其次, 设 \(C\) 为单位长度波导的电容. 波导壁之间的“电势差”为 \(\varphi_{2} - \varphi_{1} = e / C\); 将此式对 \(z\) 求微商, 我们得到维持壁内流过电流的电动势 (存在吸收时. 场不再是纯横场). 令其与 \(ZJ\) ( \(Z\) 为单位长度波导的阻抗) 相等, 我们得到
+\begin{equation*}\archiveformula{- \frac{\partial}{\partial z} \frac{e}{C} = Z J,}\end{equation*}
+或
+\begin{equation*}\archiveformula{\frac{\partial}{\partial z} \left(\frac{1}{C} \frac{\partial J}{\partial z}\right) + \mathrm{i} \omega Z J = 0.}\tag{91.16}\label{eq:91.16}\end{equation*}
+
+将 \(Z = R - i\omega L/c^{2}\) (其中 R 和 L 分别为单位长度波导的电阻和自感) 代入上式, 我们可以由电流为单色分量回到电流为时间的任意函数的情况. 再假设电容 C 沿波导的长度为常量, 我们得到所谓电报方程:
+\begin{equation*}\archiveformula{\frac{1}{C} \frac{\partial^{2} J}{\partial z^{2}} - R \frac{\partial J}{\partial t} - \frac{L}{c^{2}} \frac{\partial^{2} J}{\partial t^{2}} = 0.}\tag{91.17}\label{eq:91.17}\end{equation*}
+
+在没有吸收时 \((R = 0)\), 这个方程理所当然地归结为传播速度等于 \(c / \sqrt{LC} = c\) 的波动方程. 等式 \(LC = 1\) 由在给定廓线形状下定义 \(1 / C\) 和 \(L\) 的数学等价性问题得出. 理想导体表面之间的电场和磁场相互垂直且量值相等 (见 \eqref{eq:91.11} 式), 同时, 在壁面上的这个量值在电场情况下确定电荷密度, 而在磁场情况下确定电流密度. 所以场能与电荷平方和电流平方之间的比例系数 \((1 / C\) 和 \(L)\) 分别相等.

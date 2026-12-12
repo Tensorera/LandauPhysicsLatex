@@ -1,0 +1,116 @@
+\setcounter{section}{10}\section{矩阵}\label{sec:11}
+
+% Source PDF p. 40
+为方便计, 我们假定所考虑系统的能谱为离散谱; 下面求得的所有关系式, 都可以直接推广到连续谱的情形. 设 \(\Psi = \sum_{n} a_{n} \Psi_{n}\) 为任一波函数对定态波函数 \(\Psi_{n}\) 的展开式. 如果把这个展开式代入 \(f\) 的平均值定义 \eqref{eq:3.8} 式中, 则得
+\begin{equation*}\archiveformula{\bar{f} = \sum_{n} \sum_{m} a_{n}^{*} a_{m} f_{n m} (t).}\tag{11.1}\label{eq:11.1}\end{equation*}
+其中的 \(f_{nm}(t)\) 代表下列积分：
+\begin{equation*}\archiveformula{f_{n m} (t) = \int \Psi_{n}^{*} \hat{f} \Psi_{m} d q.}\tag{11.2}\label{eq:11.2}\end{equation*}
+
+当 \(n\) 和 \(m\) 采取所有可能的各种数值时，这一组量 \(f_{nm}(t)\) 称为量 \(f\) 的一个矩阵\footnote{物理量的矩阵表示法,是在薛定谔发现波动方程以前由海森伯于1925年引进的.后来,M.玻恩,W.海森伯和P.约当又进一步发展,成为“矩阵力学”.}，每一个 \(f_{nm}(t)\) 则称为由 \(n\) 态跃迁到 \(m\) 态的矩阵元.
+
+矩阵元 \(f_{nm}(t)\) 的时间依赖关系是由(如果算符 \(\hat{f}\) 不显含t)波函数 \(\Psi_{n}\) 的时间
+
+\archivenote{\(\overline{|\Psi|^2} = \sum_n \sum_m a_n a_m^* e^{\overline{(i/h)(E_m - E_n)t}} \psi_n \psi_m^* = \sum_n |a_n \psi_n(q)|^2\)}
+
+\archivenote{① 要注意的是, 如果 \(\Psi\) 是由离散谱的波函数叠加而成的, 则有}
+
+\archivenote{亦即概率密度的时间平均值保持有限.}
+
+% Source PDF p. 41
+依赖关系确定的. 用\eqref{eq:10.1}式代入上式, 可得
+\begin{equation*}\archiveformula{f_{n m} (t) = f_{n m} \mathrm{e}^{\mathrm{i} \omega_{n m} t},}\tag{11.3}\label{eq:11.3}\end{equation*}
+其中的
+\begin{equation*}\archiveformula{\omega_{n m} = \frac{E_{n} - E_{m}}{\hbar}}\tag{11.4}\label{eq:11.4}\end{equation*}
+
+称为 \(n\) 态和 \(m\) 态之间的跃迁频率，而
+\begin{equation*}\archiveformula{f_{n m} = \int \psi_{n}^{*} \hat{f} \psi_{m} d q,}\tag{11.5}\label{eq:11.5}\end{equation*}
+
+这一组量构成 \(f\) 的不依赖于时间的矩阵，在量子力学中经常用到\footnote{由于归一化波函数中有一个不确定的相因子(见 \hyperref[sec:2]{\S~2})，矩阵元 \(f_{nm}\) 及 \(f_{nm}(t)\) 也只能确定到相差一个 \(e^{i(a_m - a_n)}\) 形式的因子为止. 这种不确定性同样不会影响到任何物理结果.}.
+
+\(f\) 的微商 \(\dot{f}\) 的矩阵元可从 \(f\) 矩阵元的时间微商求出；这可直接从下式出发：
+\begin{equation*}\archiveformula{\dot{\bar{f}} = \dot{\bar{f}} = \sum_{n} \sum_{m} a_{n}^{*} a_{m} \dot{f}_{n m} (t).}\tag{11.6}\label{eq:11.6}\end{equation*}
+
+用\eqref{eq:11.3}式,可得 \(\dot{f}\) 的矩阵元为
+\begin{equation*}\archiveformula{\dot{f}_{n m} (t) = \mathrm{i} \omega_{n m} f_{n m} (t),}\tag{11.7}\label{eq:11.7}\end{equation*}
+或不含时间(上式两边消去时间因子 \(e^{i\omega_{nm}t}\) 后)的矩阵元为
+\begin{equation*}\archiveformula{(\dot{f})_{n m} = \mathrm{i} \omega_{n m} f_{n m} = \frac{\mathrm{i}}{\hbar} (E_{n} - E_{m}) f_{n m}.}\tag{11.8}\label{eq:11.8}\end{equation*}
+为简化式中的符号起见,以下导出的所有公式都是针对不含时间的矩阵元而言的;对依赖于时间的矩阵讲来,也能导出同样的式子.
+
+考虑到厄米共轭算符的定义后,我们可以求出f的复共轭量 \(f^{*}\) 的矩阵元:
+\begin{equation*}\archiveformula{\left(f^{*}\right)_{n m} = \int \psi_{n}^{*} \hat{f}^{+} \psi_{m} \mathrm{d} q = \int \psi_{n}^{*} \tilde{\hat{f}}^{*} \psi_{m} \mathrm{d} q = \int \psi_{m} \hat{f}^{*} \psi_{n}^{*} \mathrm{d} q}\end{equation*}
+或
+\begin{equation*}\archiveformula{\left(f^{*}\right)_{n m} = \left(f_{m n}\right)^{*}.}\tag{11.9}\label{eq:11.9}\end{equation*}
+
+通常我们只需考虑实物理量,因此有
+\begin{equation*}\archiveformula{f_{n m} = f_{m n}^{*}}\tag{11.10}\label{eq:11.10}\end{equation*}
+
+\([f_{mn}^{*}\) 即 \((f_{mn})^{*}]\). 满足上式条件的矩阵, 其名称和它所对应的算符相同, 称为厄米矩阵.
+
+\(n = m\) 的矩阵元称为对角矩阵元. 这种矩阵元和时间无关, 从\eqref{eq:11.10}式并可看出它们都是实量. 矩阵元 \(f_{nn}\) 实际上就是量 \(f\) 在态 \(\psi_n\) 中的平均值.
+
+不难获得矩阵的“乘法规则”.为此,我们首先指出下列公式是成立的:
+% Source PDF p. 42
+\begin{equation*}\archiveformula{\hat{f} \psi_{n} = \sum_{m} f_{m n} \psi_{m}.}\tag{11.11}\label{eq:11.11}\end{equation*}
+
+这个式子不过是函数 \(\hat{f}\psi_{n}\) 对函数组 \(\psi_{m}\) 的展开式，其中的系数可由普遍公式\eqref{eq:3.5}确定.根据这一公式，我们可写出两个算符的乘积作用在函数 \(\psi_{n}\) 上所得的结果：
+\begin{equation*}\archiveformula{\hat{f} \hat{g} \psi_{n} = \hat{f} (\hat{g} \psi_{n}) = \hat{f} \sum_{k} g_{k n} \psi_{k} = \sum_{k} g_{k n} \hat{f} \psi_{k} = \sum_{k, m} g_{k n} f_{m k} \psi_{m}.}\end{equation*}
+
+另一方面我们应该有
+\begin{equation*}\archiveformula{\hat{f} \hat{g} \psi_{n} = \sum_{m} (f g)_{m n} \psi_{m}.}\end{equation*}
+由此得出结论,乘积 fg 的矩阵元是由下式确定的:
+\begin{equation*}\archiveformula{(f g)_{m n} = \sum_{k} f_{m k} g_{k n},}\tag{11.12}\label{eq:11.12}\end{equation*}
+
+这个乘法法则和数学中采用的矩阵乘法法则完全相同:第一个矩阵的行乘以第二个矩阵的列.
+
+给出矩阵,就等价于给出了算符本身.特别是,如果矩阵已知,则原则上可求出该物理量的本征值及其相应的本征函数.
+
+现在假定所考虑的所有各量都在某一固定时刻,我们把任一波函数 \(\Psi\) (在该时刻) 按哈密顿算符 \(\hat{H}\) 的本征函数组展开,即按不含时间的定态波函数 \(\psi_{m}\) 展开:
+\begin{equation*}\archiveformula{\Psi = \sum_{m} c_{m} \psi_{m},}\tag{11.13}\label{eq:11.13}\end{equation*}
+式中的 \(c_{m}\) 代表展开系数. 把上式代入确定 \(f\) 的本征值和本征函数的方程式 \(\hat{f}\Psi = f\Psi\) 中. 我们有
+\begin{equation*}\archiveformula{\sum_{m} c_{m} (\hat{f} \psi_{m}) = f \sum_{m} c_{m} \psi_{m}.}\end{equation*}
+
+上式两边各乘 \(\psi_{n}^{*}\) 后再对 \(\mathrm{d}q\) 积分. 式左的每一个积分式 \(\int \psi_{n}^{*}\hat{f}\psi_{m}\mathrm{d}q\) 就是相应的矩阵元 \(f_{nm}\). 式右的所有 \(m \neq n\) 的积分式 \(\int \psi_{n}^{*}\psi_{m}\mathrm{d}q\) 由于 \(\psi_{m}\) 函数组的正交性而等于零, 并由于归一化条件有 \(\int \psi_{n}^{*}\psi_{n}\mathrm{d}q = 1①\), 故
+\begin{equation*}\archiveformula{\sum_{m} f_{n m} c_{m} = f c_{n}}\tag{11.14}\label{eq:11.14}\end{equation*}
+
+\archivenote{① 按照一般规则(\hyperref[sec:5]{\S~5})，展式\eqref{eq:11.13}中的一套 \(c_{n}\) 系数可以看作“能量表象”中的波函数（其变量为下标 \(n\) ，即能量本征值的编号). 矩阵 \(f_{nm}\) 在这个表象中起着算符 \(\hat{f}\) 的作用，它作用在波函数上的结果等于\eqref{eq:11.14}式的左边. 表式 \(\bar{f} = \sum \sum c_{n}^{*}(f_{nm}c_{m})\) 相当于一个量用其算符及状态波函数表出的平均值一般公式.}
+
+% Source PDF p. 43
+或
+\begin{equation*}\archiveformula{\sum_{m} \left(f_{n m} - f \delta_{n m}\right) c_{m} = 0,}\end{equation*}
+式中，当 \(m \neq n\) 时 \(\delta_{nm} = 0, m = n\) 时 \(\delta_{nm} = 1\).
+
+于是,我们得到了一组齐次的线性代数方程组(以 \(c_{m}\) 为未知数).大家都知道,这样一组方程式,只有当它们的系数所组成的行列式等于零时,才可能有不等于零的解,因此上式有解的条件为
+\begin{equation*}\archiveformula{\det \left(f_{n m} - f \delta_{m n}\right) = 0.}\tag{11.15}\label{eq:11.15}\end{equation*}
+
+这个式子(以 \(f\) 为未知数)的根就是物理量 \(f\) 的各种可能值. 当 \(f\) 等于这些可能值中的任意一个时, 满足\eqref{eq:11.14}式的一套 \(c_{m}\) 值就确定了对应于该可能值的本征函数.
+
+如果在物理量 \(f\) 的矩阵元定义\eqref{eq:11.5}式中，令 \(\psi_{n}\) 为 \(f\) 的本征函数，则按方程式 \(\hat{f}\psi_{n} = f_{n}\psi_{n}\) 可得
+\begin{equation*}\archiveformula{f_{n m} = \int \psi_{n}^{*} \hat{f} \psi_{m} \mathrm{d} q = f_{m} \int \psi_{n}^{*} \psi \mathrm{d} q.}\end{equation*}
+
+根据 \(\psi_{m}\) 函数组的正交归一化条件，当 \(m \neq n\) 时得出 \(f_{nm} = 0, n = m\) 时则有 \(f_{mm} = f_{m}\). 因此只有对角矩阵元才不等于零，并且分别等于量 \(f\) 的相应本征值. 只有对角矩阵元不等于零的矩阵称为对角矩阵. 特别是在 \(\psi_{n}\) 函数为定态波函数的常用表象中，能量矩阵就成为一个对角矩阵（同样，凡是在定态中具有定值的其它物理量的矩阵也是对角矩阵）. 一般讲来，用算符 \(\hat{g}\) 的本征函数来定义的 \(f\) 矩阵，称为物理量 \(f\) 在 \(g\) 表象中的矩阵. 此后如无特殊声明，当我们讲到一个物理量的矩阵时，就是指该物理量在常用表象中的矩阵，这个表象中的能量矩阵是一个对角矩阵. 前面讲过的矩阵元的时间关系式，都是仅仅针对这个常用表象而言的\footnote{根据能量矩阵的对角性,很容易看出\eqref{eq:11.8}式就是算符公式\eqref{eq:9.2}的矩阵表示.}.
+
+借助于算符的矩阵表示,我们可以证明 \hyperref[sec:4]{\S~4} 中提到过的一个定理:如果有两个算符相互对易,它们就具有一整套共同的本征函数组.假定 \(\hat{f}\) 和 \(\hat{g}\) 是这样的两个算符,根据 \(\hat{f}\hat{g} = \hat{g}\hat{f}\) 和\eqref{eq:11.12}式的矩阵乘法规则,可得
+\begin{equation*}\archiveformula{\sum_{k} f_{m k} g_{k n} = \sum_{k} g_{m k} f_{k n}.}\end{equation*}
+
+如果取算符 \(\hat{f}\) 的一套本征函数 \(\psi_{n}\) 来计算诸矩阵元，则 \(m \neq k\) 时 \(f_{mk} = 0\) ，故上式可化成 \(f_{mm}g_{mn} = g_{mn}f_{nn}\) ，或
+\begin{equation*}\archiveformula{g_{m n} \left(f_{m} - f_{n}\right) = 0.}\end{equation*}
+
+如果 \(f\) 的所有本征值 \(f_{n}\) 都不一样，那么，只要 \(m \neq n\) 就有 \(f_{m} - f_{n} \neq 0\) ，从而有 \(g_{mn} = 0\) 。由此可见 \(g_{mn}\) 的矩阵也是对角的，这就是说，函数组 \(\psi_{n}\) 也是物理量 \(g\) 的本征函数组. 如果 \(f_{n}\) 这组本征值中有些值是相同的（也就是存在这样一些本征值，其中每个本征值同时与几个不同的本征函数相对应），那么，对每一组属于同一本征值的本征函数 \(\psi_{n}\) 而言，所对应的 \(g_{mn}\) 矩阵元一般不等于零. 但是，把属于同一本征值的那些本征函数 \(\psi_{n}\) 加以种种线性组合后，它们显然仍是该本征值的一组本征函数；从中我们总是可以挑出这样一组线性组合，使得所对应的各个非对角矩阵元 \(g_{mn}\) 全都等于零. 由此可见，在这样的情况下我们还是可以求得一套函数，它们都是 \(\hat{f}\) 和 \(\hat{g}\) 的共同本征函数.
+
+% Source PDF p. 44
+下式在应用中会遇到：
+\begin{equation*}\archiveformula{\left(\frac{\partial H}{\partial \lambda}\right)_{n n} = \frac{\partial E_{n}}{\partial \lambda},}\tag{11.16}\label{eq:11.16}\end{equation*}
+
+\(\lambda\) 是哈密顿量 \(\hat{H}\) （从而也是能量本征值 \(E_{n}\) )所依赖的一个参量.证明如下.方程 \((\hat{H} -E_n)\psi_n = 0\) 对 \(\lambda\) 微商后，左乘以 \(\psi_{n}^{*}\) ，得
+\begin{equation*}\archiveformula{\psi_{n}^{*} (\hat{H} - E_{n}) \frac{\partial \psi_{n}}{\partial \lambda} = \psi_{n}^{*} \left(\frac{\partial E_{n}}{\partial \lambda} - \frac{\partial \hat{H}}{\partial \lambda}\right) \psi_{n},}\end{equation*}
+
+对 q 积分, 左边为
+\begin{equation*}\archiveformula{\int \psi_{n}^{*} (\hat{H} - E_{n}) \frac{\partial \psi_{n}}{\partial \lambda} \mathrm{d} q = \int \frac{\partial \psi_{n}}{\partial \lambda} (\hat{H} - E_{n})^{*} \psi_{n}^{*} \mathrm{d} q.}\end{equation*}
+
+由于 \(\hat{H}\) 是厄米的，上式得零.由前式右边积分即得到所证的方程
+
+近来文献中,常用下列记号(由狄拉克引进)代表矩阵元 \(f_{nm}\) ①:
+\begin{equation*}\archiveformula{\langle n | f | m \rangle .}\tag{11.17}\label{eq:11.17}\end{equation*}
+
+它可看作是由 \(f\) 及初态 \(\left|m\right\rangle\) 和末态 \(\langle n|\) 所“组成”（这些初末态记号与其波函数的表象无关）。我们也可用这些记号表出波函数的展开系数：如果有一组完备的波函数对应于态 \(\left|n_1\right\rangle,\left|n_2\right\rangle,\dots\) ，则态 \(\left|m\right\rangle\) 的波函数对这套函数展开后，其展开系数可记作
+\begin{equation*}\archiveformula{\left\langle n_{i} \mid m \right\rangle = \int \psi_{n_{i}}^{*} \psi_{m} d q.}\tag{11.18}\label{eq:11.18}\end{equation*}

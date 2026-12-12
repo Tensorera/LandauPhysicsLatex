@@ -1,0 +1,58 @@
+\setcounter{section}{75}\section{互易原理}\label{sec:76}
+
+% Source PDF p. 346
+在 \hyperref[sec:64]{\S~64} 中推导声波方程时曾经假设, 声波是在均匀介质中传播的. 例如, 介质的密度 \(\rho_0\) 和其中的声速 \(c\) 都被看做常量. 为了得到对任意非均匀介质的一般情况也适用的某些一般关系式, 我们首先推导声音在这样的介质中传播的方程.
+
+我们把连续性方程写为以下形式:
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \rho}{\mathrm{d} t} + \rho \operatorname{div} \boldsymbol{v} = 0.}\end{equation*}
+
+但因为声音传播是绝热的, 所以有
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \rho}{\mathrm{d} t} = \left(\frac{\partial \rho}{\partial p}\right)_{s} \frac{\mathrm{d} p}{\mathrm{d} t} = \frac{1}{c^{2}} \frac{\mathrm{d} p}{\mathrm{d} t} = \frac{1}{c^{2}} \left(\frac{\partial p}{\partial t} + \pmb {v} \cdot \nabla p\right),}\end{equation*}
+而连续性方程的形式变为
+\begin{equation*}\archiveformula{\frac{\partial p}{\partial t} + \boldsymbol{v} \cdot \nabla p + \rho c^{2} \operatorname{div} \boldsymbol{v} = 0.}\end{equation*}
+
+按照通常的做法, 令 \(\rho = \rho_0 + \rho'\), 并且 \(\rho_0\) 现在是坐标的给定函数. 至于压强, 在 \(p = p_0 + p'\) 中应当仍然像前面那样认为 \(p_0 = \mathrm{const}\), 因为在平衡状态下, 压强在整个介质中处处相同 (当然, 如果没有外力场的话). 因此, 精确到二阶小量, 我们有
+\begin{equation*}\archiveformula{\frac{\partial p^{\prime}}{\partial t} + \rho_{0} c^{2} \operatorname{div} \boldsymbol{v} = 0.}\end{equation*}
+
+这个方程在形式上与方程 \eqref{eq:64.5} 相同, 但是其中的系数 \(\rho_0 c^2\) 是坐标的函
+
+\archivenote{① 见 \eqref{eq:33.1}. 此处对 \(u\) 和 \(\Delta u\) 不加区别; 我们这样选取用来研究运动的参考系, 使湍流区之外的流体处于静止状态.}
+
+% Source PDF p. 347
+数. 至于欧拉方程, 则同 \hyperref[sec:64]{\S~64} 一样, 我们有
+\begin{equation*}\archiveformula{\frac{\partial \boldsymbol{v}}{\partial t} = - \frac{\nabla p^{\prime}}{\rho_{0}}.}\end{equation*}
+
+从这两个方程消去 \(\pmb{v}\) (再省略掉 \(\rho_0\) 的下标), 最后得到声音在非均匀介质中传播的方程:
+\begin{equation*}\archiveformula{\operatorname{div} \frac{\nabla p^{\prime}}{\rho} - \frac{1}{\rho c^{2}} \frac{\partial^{2} p^{\prime}}{\partial t^{2}} = 0.}\tag{76.1}\label{eq:76.1}\end{equation*}
+
+如果讨论频率为 \(\omega\) 的单色波, 则 \(\ddot{p}' = -\omega^2 p'\), 从而
+\begin{equation*}\archiveformula{\operatorname{div} \frac{\nabla p^{\prime}}{\rho} + \frac{\omega^{2}}{\rho c^{2}} p^{\prime} = 0.}\tag{76.2}\label{eq:76.2}\end{equation*}
+
+我们来研究从尺寸不大的振动声源发出的声波 (在 \hyperref[sec:74]{\S~74} 中已经看到, 这样的声辐射是各向同性的). 用 \(A\) 表示声源所在点, 用 \(p_A(B)\) 表示由此发出的声波中某一点 \(B\) 的压强 \(p^{\text{①}}\). 如果同样的声源位于点 \(B\), 则相应地用 \(p_B(A)\) 表示它在点 \(A\) 产生的压强. 我们来推导 \(p_A(B)\) 与 \(p_B(A)\) 之间的关系.
+
+为此, 我们应用方程 \eqref{eq:76.2}, 一次用于声源位于点 \(A\) 的情况, 另一次用于声源位于点 \(B\) 的情况:
+\begin{equation*}\archiveformula{\operatorname{div} \frac{\nabla p_{A}^{\prime}}{\rho} + \frac{\omega^{2}}{\rho c^{2}} p_{A}^{\prime} = 0, \quad \operatorname{div} \frac{\nabla p_{B}^{\prime}}{\rho} + \frac{\omega^{2}}{\rho c^{2}} p_{B}^{\prime} = 0.}\end{equation*}
+
+用 \(p_B'\) 乘第一个方程, 用 \(p_A'\) 乘第二个方程, 然后把它们相减, 我们得到
+\begin{equation*}\archiveformula{p_{B}^{\prime} \operatorname{div} \frac{\nabla p_{A}^{\prime}}{\rho} - p_{A}^{\prime} \operatorname{div} \frac{\nabla p_{B}^{\prime}}{\rho} = \operatorname{div} \left(\frac{p_{B}^{\prime} \nabla p_{A}^{\prime}}{\rho} - \frac{p_{A}^{\prime} \nabla p_{B}^{\prime}}{\rho}\right) = 0.}\end{equation*}
+
+如果在位于无穷远处的封闭曲面 \(C\) 与分别包围点 \(A, B\) 的两个小球面 \(C_A, C_B\) 之间的区域上取这个方程的积分，则该体积分可以变换为这三个曲面上的积分，并且曲面 \(C\) 上的积分为零，因为声场在无穷远处消失。因此，我们得到
+\begin{equation*}\archiveformula{\int_{C_{A} + C_{B}} \left(p_{B}^{\prime} \frac{\nabla p_{A}^{\prime}}{\rho} - p_{A}^{\prime} \frac{\nabla p_{B}^{\prime}}{\rho}\right) \cdot \mathrm{d} \boldsymbol{f} = 0.}\tag{76.3}\label{eq:76.3}\end{equation*}
+
+在小球面 \(C_A\) 的内部, 位于点 \(A\) 的声源所产生的声波中的压强 \(p_A'\) 随着到点 \(A\) 距离的变化而迅速变化, 所以梯度 \(\nabla p_A'\) 很大. 而在相当远离点 \(B\) 的点 \(A\) 的附近区域内, 位于点 \(B\) 的声源所产生的压强 \(p_B'\) 是坐标的缓变函数, 其梯度 \(\nabla p_B'\) 相对很小. 所以, 当球面 \(C_A\) 的半径充分小时, 在沿该球面的积分中, 被积函数的第二项与第一项相比可以忽略不计, 而第一项中的 \(p_B'\) 几乎保持不变, 可以取它在点 \(A\) 的值并把它移到积分号之外. 类似的讨论也适用于沿球面 \(C_B\) 的积分, 于是从 \eqref{eq:76.3} 得到以下关系式:
+
+\archivenote{① 声源的尺寸应远小于 A 与 B 之间的距离, 还应远小于波长.}
+
+% Source PDF p. 348
+\begin{equation*}\archiveformula{p_{B}^{\prime} (A) \int_{C_{A}} \frac{\nabla p_{A}^{\prime}}{\rho} \cdot \mathrm{d} \boldsymbol{f} = p_{A}^{\prime} (B) \int_{C_{B}} \frac{\nabla p_{B}^{\prime}}{\rho} \cdot \mathrm{d} \boldsymbol{f}.}\end{equation*}
+
+但 \(\nabla p^{\prime}/\rho = -\partial v/\partial t,\) 所以这个方程可以改写为
+\begin{equation*}\archiveformula{p_{B}^{\prime} (A) \frac{\partial}{\partial t} \int_{C_{A}} \boldsymbol{v}_{A} \cdot \mathrm{d} \boldsymbol{f} = p_{A}^{\prime} (B) \frac{\partial}{\partial t} \int_{C_{B}} \boldsymbol{v}_{B} \cdot \mathrm{d} \boldsymbol{f}.}\end{equation*}
+
+积分 \(\int_{C_A} \pmb{v}_A \cdot \mathrm{d}\pmb{f}\) 是单位时间内流过球面 \(C_A\) 的流体的体积, 即振动声源在单位时间内的体积变化. 因为位于点 \(A\) 和 \(B\) 的声源是完全相同的, 所以显然有
+\begin{equation*}\archiveformula{\int_{C_{A}} \pmb {v}_{A} \cdot \mathrm{d} \pmb {f} = \int_{C_{B}} \pmb {v}_{B} \cdot \mathrm{d} \pmb {f},}\end{equation*}
+
+因此，
+\begin{equation*}\archiveformula{p_{A}^{\prime} (B) = p_{B}^{\prime} (A).}\tag{76.4}\label{eq:76.4}\end{equation*}
+
+这个等式就是人们所说的互易原理: 位于点 \(A\) 的声源在点 \(B\) 所产生的压强, 等于位于点 \(B\) 的相同声源在点 \(A\) 所产生的压强. 我们强调, 这个结果也适用于介质可以划分为几个不同的均匀区域的情形. 当声波在这样的介质中传播时, 在不同区域的分界面上会发生反射和折射. 于是, 当声波在从点 \(A\) 到点 \(B\) 以及相反的传播路程上发生反射和折射时, 互易原理也是成立的.

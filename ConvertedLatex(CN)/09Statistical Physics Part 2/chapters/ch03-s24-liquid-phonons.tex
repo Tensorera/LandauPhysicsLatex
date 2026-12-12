@@ -1,0 +1,84 @@
+\setcounter{section}{23}\section{液体中的声子}\label{sec:24}
+
+% Source PDF p. 97
+从声波的经典图像过渡到量子表述时,流体动力学量(液体的密度、速度等等)都要换成用声子的湮没算符 \(\hat{C}_{k}\) 和产生算符 \(\hat{C}_{k}^{+}\) 所表达的算符.现在我们来推导这些物理量的表达公式.
+
+应当注意,在声波的经典描述中,液体密度是要受到微振动的,振动频率和波矢量之间的关系为 \(\omega = uk\). 液体的速度 v 和密度的变化部分 \(\rho' = \rho - \rho_{0} (\rho_{0}\) 为密度的平衡值) 都是同一数量级的小量. 波动中的液体运动是有势的,即它可以用速度标势 \(\varphi\) 来描述,并按下式确定速度:
+\begin{equation*}\archiveformula{\boldsymbol{v} = \nabla \varphi ,}\tag{24.1}\label{eq:24.1}\end{equation*}
+
+液体的速度和密度之间是以连续性方程 \(\partial \rho' / \partial t = -\mathrm{div}(\rho \pmb{v}) \approx -\rho_0 \mathrm{div} \pmb{v}\) 或
+\begin{equation*}\archiveformula{\frac{\partial \rho^{\prime}}{\partial t} = - \rho_{0} \Delta \varphi}\tag{24.2}\label{eq:24.2}\end{equation*}
+
+\archivenote{① 在费米液体(液 \(^{3}\) He)中,由于 \(T\rightarrow0\) 时粘滞性无限增大,因而我们所研究类型的毛细波(如通常声音的体积波一样)是不存在的.}
+
+% Source PDF p. 98
+联系起来的. 声波中的液体能量, 可由下列积分得出:
+\begin{equation*}\archiveformula{E = \int \left(\frac{\rho_{0} \boldsymbol{v}^{2}}{2} + \frac{u^{2} \rho^{\prime 2}}{2 \rho_{0}}\right) d^{3} x.}\tag{24.3}\label{eq:24.3}\end{equation*}
+
+被积式中的第一项是动力学密度,而第二项是液体的内能;这两项分别是小量v和 \(\rho'\) 的平方项.
+
+本来我们可以完全类似于处理晶体中的声子那样(见第五卷 §72)进行量子化手续. 但是,这里我们选择了多少不同的方法,它表明方法论上有某些可借鉴之处. 我们首先研究用微观变量(粒子的坐标)表达的液体的密度和速度算符.
+
+在经典理论中,液体的密度 \(\rho\) 和质量流密度 j 可以表示对所有粒子取和的形式:
+\begin{equation*}\archiveformula{\rho (\boldsymbol{r}) = \sum_{a} m_{a} \delta(\boldsymbol{r}_{a} - \boldsymbol{r}), \quad \boldsymbol{j} (\boldsymbol{r}) = \sum_{a} \boldsymbol{p}_{a} \delta(\boldsymbol{r}_{a} - \boldsymbol{r})}\end{equation*}
+
+\((r_{a}\) 和 \(p_{a}\) 为粒子的径矢量和动量); 这两个函数对某一体积的积分, 将分别给出该体积中液体的总质量和总动量. 当过渡到量子理论时, 这两个函数将换成相应的算符. 密度算符具有同样的形式:
+\begin{equation*}\archiveformula{\hat{\rho} (\boldsymbol{r}) = \sum_{a} m_{a} \delta(\boldsymbol{r}_{a} - \boldsymbol{r}),}\tag{24.4}\label{eq:24.4}\end{equation*}
+而流密度算符为
+\begin{equation*}\archiveformula{\hat{\boldsymbol{j}} (\boldsymbol{r}) = \frac{1}{2} \sum_{a} \left\{\hat{\boldsymbol{p}}_{a} \delta \left(\boldsymbol{r}_{a} - \boldsymbol{r}\right) + \delta \left(\boldsymbol{r}_{a} - \boldsymbol{r}\right) \hat{\boldsymbol{p}}_{a} \right\},}\tag{24.5}\label{eq:24.5}\end{equation*}
+式中 \(\hat{p}_{a}=-i\hbar\nabla_{a}\) 是粒子的动量算符\footnote{为简单起见，令系统由一个粒子构成。可想而知，算符 \(\hat{\rho}(\boldsymbol{r}) = m\delta(\boldsymbol{r}_1 - \boldsymbol{r})\) 对波函数 \(\psi(\boldsymbol{r}_1)\) 的态求平均，将得出 \(\int \psi^{*}(\boldsymbol{r}_1)\hat{\rho}\psi (\boldsymbol{r}_1)\mathrm{d}^3 x_1 = m|\psi (\boldsymbol{r})|^2\) 。采用类似的方法，算符 \(\hat{\pmb{j}}(\pmb {r})\) 的平均可给出流密度的正确表达式：}.
+
+现在我们来求 r 和 \(r^{\prime}\) 点算符 \(\hat{j}(r)\) 和 \(\hat{\rho}(r^{\prime})\) 的对易规则；因为不同粒子的算符是可对易的，所以为简单起见，我们只研究 (24.4—24.5) 求和式中的一项。展开对易子时，将 \(\delta(r_{1}-r)\nabla_{1}\delta(r_{1}-r)\) 形的算符变成如下形状：
+\begin{equation*}\archiveformula{\delta \left(\boldsymbol{r}_{1} - \boldsymbol{r}\right) \nabla_{1} \delta \left(\boldsymbol{r}_{1} - \boldsymbol{r}^{\prime}\right) = \delta \left(\boldsymbol{r}_{1} - \boldsymbol{r}\right) \left(\nabla \delta \left(\boldsymbol{r} - \boldsymbol{r}^{\prime}\right)\right) + \delta \left(\boldsymbol{r}_{1} - \boldsymbol{r}\right) \delta \left(\boldsymbol{r}_{1} - \boldsymbol{r}^{\prime}\right) \nabla_{1}.}\end{equation*}
+这里第一项中的 \(\nabla \delta(\pmb {r} - \pmb{r}^{\prime})\) 简单地表示 \(\delta\) 函数的梯度；由于这一项里有 \(\delta(\pmb{r}_1 - \pmb{r})\) 因子，因而可以用 \(\nabla \delta(\pmb {r} - \pmb{r}^{\prime})\) 代替 \(\nabla_{1}\delta(\pmb{r}_{1} - \pmb{r}^{\prime})\) ，最后我们得到：
+\begin{equation*}\archiveformula{\hat{\boldsymbol{j}} (\boldsymbol{r}) \hat{\rho} (\boldsymbol{r}^{\prime}) - \hat{\rho} (\boldsymbol{r}^{\prime}) \hat{\boldsymbol{j}} (\boldsymbol{r}) = - \mathrm{i} \hbar \hat{\rho} (\nabla \delta(\boldsymbol{r} - \boldsymbol{r}^{\prime})).}\tag{24.6}\label{eq:24.6}\end{equation*}
+
+现在我们根据定义
+
+\archivenote{\((\hbar/2i)\{\psi^{*}(r)\nabla\psi(r)-\psi(r)\nabla\psi^{*}(r)\}.\)}
+% Source PDF p. 99
+\begin{equation*}\archiveformula{\hat{\boldsymbol{j}} = \frac{1}{2} (\hat{\rho} \hat{\boldsymbol{v}} + \hat{\boldsymbol{v}} \hat{\rho})}\end{equation*}
+
+引入液体速度算符 \(\hat{\pmb{v}}\) 以代替 \(\hat{\pmb{j}}\). 定义算符 \(\hat{\rho}\) 和 \(\hat{\pmb{v}}\) 的对易规则要求: \(\hat{\rho}\) 和 \(\hat{\pmb{j}}\) 的对易子应得出表达式\eqref{eq:24.6}. 容易验证, 为此要取
+\begin{equation*}\archiveformula{\hat{v} (\boldsymbol{r}) \hat{\rho} (\boldsymbol{r}^{\prime}) - \hat{\rho} (\boldsymbol{r}^{\prime}) \hat{\boldsymbol{v}} (\boldsymbol{r}) = - \mathrm{i} \hbar (\nabla \delta(\boldsymbol{r} - \boldsymbol{r}^{\prime})).}\end{equation*}
+
+(此时应考虑到算符 \(\hat{\rho}(\boldsymbol{r})\) 和 \(\hat{\rho}(\boldsymbol{r}^{\prime})\) 的明显的可对易). 最后, 取 \(\theta(\boldsymbol{r}) = \nabla \hat{\varphi}(\boldsymbol{r})\), 我们便得到密度算符和速度势算符之间的对易规则:
+\begin{equation*}\archiveformula{\hat{\varphi} (\boldsymbol{r}) \hat{\rho}^{\prime} (\boldsymbol{r}^{\prime}) - \hat{\rho}^{\prime} (\boldsymbol{r}^{\prime}) \hat{\varphi} (\boldsymbol{r}) = - \mathrm{i} \hbar \delta(\boldsymbol{r} - \boldsymbol{r}^{\prime})}\tag{24.7}\label{eq:24.7}\end{equation*}
+
+(这里当然可以写出密度变化部分的算符 \(\hat{\rho}^{\prime}=\hat{\rho}-\hat{\rho}_{0}\) 来代替 \(\hat{\rho}\) ). 规则\eqref{eq:24.7}与粒子坐标和动量之间的对易规则相类似;就此意义来说, \(\rho^{\prime}\) 和 \(\varphi\) 这两个量在该情况下起着正则共轭的广义“坐标”和广义“动量”的作用.
+
+利用建立对易规则\eqref{eq:24.7}的表达式(24.4—24.5)，我们现在来写出二次量子化表象中的算符 \(\hat{\varphi}\) 和 \(\hat{\rho}'\) （即把这两个算符用声子的湮没算符和产生算符表达出来），同时要求它们满足规则\eqref{eq:24.7}.对此可写成：
+\begin{equation*}\archiveformula{\hat{\varphi} (\boldsymbol{r}) = \frac{1}{\sqrt{V}} \sum_{k} \left(A_{k} \hat{C}_{k} \mathrm{e}^{\mathrm{i} k \cdot r} + A_{k}^{*} \hat{C}_{k}^{+} \mathrm{e}^{- \mathrm{i} k \cdot r}\right),}\end{equation*}
+其中 \(A_{k}\) 为待定系数；求和遍及大而有限的液体体积 \(V\) 内的所有波矢量之值\footnote{与粒子 \(\psi\) 算符不同，实量算符 \(\varphi\) 是厄米的，它同时包含声子的产生算符和湮没算符。注意，这个性质（与量子电动力学的场算符的性质相同）与声子场中“粒子”数不守恒有关。}.算符 \(\hat{C}_k,\hat{C}_k^+\) 遵从下列玻色对易规则：
+\begin{equation*}\archiveformula{\hat{C}_{k} \hat{C}_{k^{\prime}}^{+} - \hat{C}_{k^{\prime}}^{+} \hat{C}_{k} = \delta_{k k^{\prime}}.}\tag{24.8}\label{eq:24.8}\end{equation*}
+为了今后引用,我们注意这两个算符不等于零的矩阵元为:
+\begin{equation*}\archiveformula{\left\langle n_{k} - 1 \mid \hat{C}_{k} \mid n_{k} \right\rangle = \left\langle n_{k} \mid \hat{C}_{k}^{+} \mid n_{k} - 1 \right\rangle = \sqrt{n_{k}}.}\tag{24.9}\label{eq:24.9}\end{equation*}
+式中 \(n_{k}\) 为声子状态的占有数.
+
+然而，以下我们要用的不是薛定谔算符 \(\hat{\varphi}(\pmb{r})\) ，而是海森堡算符 \(\hat{\varphi}(t,\pmb{r})\) 。只要在下列和式的每一项简单地引入频率为 \(\omega = uk\) 的因子 \(\exp (\pm \mathrm{i}\omega t)\) ，便容易从 \(\hat{\varphi}(\pmb {r})\) 得到海森伯算符：
+\begin{equation*}\archiveformula{\hat{\varphi} (t, r) = \frac{1}{\sqrt{V}} \sum_{k} \left(A_{k} \hat{C}_{k} \mathrm{e}^{\mathrm{i} (k \cdot r - k u t)} + A_{k}^{*} \hat{C}_{k}^{+} \mathrm{e}^{- \mathrm{i} (k \cdot r - k u t)}\right)}\end{equation*}
+
+(对比 \hyperref[sec:9]{\S~9} 的开头部分中对 \(\psi\) 算符所作的叙述). 密度算符 \(\hat{\rho}'(t,r)\) 应以关系式 \eqref{eq:24.2} 与算符 \(\hat{\varphi}(t,r)\) 相联系, 因此它可由同样的和式得出, 但和式中的乘子应以 \(iA_{k}\rho_{0}k/u\) 代替 \(A_{k}\). 此后, 需要在满足对易规则 \eqref{eq:24.7} 的条件下确定乘子 \(A_{k}\). 结果得到如下的最终表达式:
+% Source PDF p. 100
+\begin{equation*}\archiveformula{\begin{array}{l} \hat{\varphi} (t, r) = \sum_{k} \left(\frac{\hbar u}{2 V \rho_{0} k}\right)^{1 / 2} (\hat{C}_{k} \mathrm{e}^{\mathrm{i} (k \cdot r - u k t)} + \hat{C}_{k}^{+} \mathrm{e}^{- \mathrm{i} (k \cdot r - u k t)}), \\ \hat{\rho}^{\prime} (t, r) = \sum_{k} \mathrm{i} \left(\frac{\rho_{0} \hbar k}{2 V u}\right)^{1 / 2} (\hat{C}_{k} \mathrm{e}^{\mathrm{i} (k \cdot r - u k t)} - \hat{C}_{k}^{+} \mathrm{e}^{- \mathrm{i} (k \cdot r - u k t)}). \end{array}}\tag{24.10}\label{eq:24.10}\end{equation*}
+
+事实上,将这两个表达式代入对易规则\eqref{eq:24.7}的左边,并考虑到\eqref{eq:24.8}式,便得到所要求的 \(\delta\) 函数:
+\begin{equation*}\archiveformula{\begin{array}{l}- \mathrm{i} \hbar \frac{1}{V} \sum_{k} (\hat{C}_{k} \hat{C}_{k}^{+} - \hat{C}_{k}^{+} \hat{C}_{k}) \mathrm{e}^{\mathrm{i} k \cdot (r - r^{\prime})} =\\= - \frac{\mathrm{i} \hbar}{V} \sum_{k} \mathrm{e}^{\mathrm{i} k \cdot (r - r^{\prime})} \rightarrow - \frac{\mathrm{i} \hbar}{V} \int \mathrm{e}^{\mathrm{i} k \cdot (r - r^{\prime})} \frac{V \mathrm{d}^{3} k}{(2 \pi)^{3}} = - \mathrm{i} \hbar \delta(r - r^{\prime}).\end{array}}\end{equation*}
+
+同样不难证明，在\eqref{eq:24.3}式的积分中以 \(\hat{v}=\nabla\hat{\varphi}\) 和 \(\hat{\rho}'\) 代替v和 \(\rho'\) ，从而得到液体哈密顿量所应具有的形式：
+\begin{equation*}\archiveformula{\hat{H} = \sum_{k} u \hbar k \left(\hat{C}_{k}^{+} \hat{C}_{k} + \frac{1}{2}\right),}\end{equation*}
+
+其本征值等于 \(\Sigma u\hbar k(n_k + 1 / 2)\) ，这正符合能量为 \(\varepsilon = u\hbar k\) 的声子的概念.
+
+声波中的液体的能量表达式\eqref{eq:24.3}乃是下列精确表达式的展开式中(在零次项以后)的头两项：
+\begin{equation*}\archiveformula{E = \int \left[ \frac{\rho v^{2}}{2} + \rho e (\rho) \right] d^{3} x}\end{equation*}
+
+[式中 \(e(\rho)\) 是单位质量液体的内能]. 在上述积分中将 \(\pmb{v}\) 和 \(\rho\) 分别换成 \(\hat{\pmb{v}} = \nabla \hat{\varphi}\) 和 \(\hat{\rho} = \rho_0 + \hat{\rho}'\) [式中 \(\hat{\varphi}\) 和 \(\hat{\rho}'\) 由\eqref{eq:24.10}式定义], 则该积分就可作为液体的精确哈密顿量:
+\begin{equation*}\archiveformula{\hat{H} = \int \left[ \frac{\hat{\boldsymbol{v}} \cdot \hat{\rho} \hat{\boldsymbol{v}}}{2} + \hat{\rho} e (\hat{\rho}) \right] d^{3} x}\tag{24.11}\label{eq:24.11}\end{equation*}
+
+(把动能算符写成对称形式 \(\hat{v}\cdot\rho\hat{v}/2\) ，以便成为厄米算符). 并且极为重要的是， \(\rho\) 和 \(\varphi\) 恰好是正则共轭的“广义坐标和广义动量”，因此必定能通过它们表达出哈密顿量. 这一点可从下述事实看出：\eqref{eq:24.10} 的两个算符所遵从的对易规则 \eqref{eq:24.7} 是一个精确的规则，即在导出它的过程中，任何地方都没利用振动的微小性.
+
+这个哈密顿量的展开式中更高级(三级以上)的各项表达了声振动的非简谐性,用声子图像的术语来说,就是描述了声子的相互作用.这些项,对于同时改变若干声子占有数的跃迁都有矩阵元.因而它们起着引起声子各种散射和裂变过程的微扰作用.此时,算符 \(\hat{C}_{k}\) 和 \(\hat{C}_{k}^{+}\) 本身的矩阵元当然具有前面的\eqref{eq:24.9}的形式,正如微扰论中通常的做法一样,这里是利用了使非微扰哈密顿量对角的表象.我们列出三次项和四次项的表达式:
+% Source PDF p. 101
+\begin{equation*}\archiveformula{\hat{H}^{(3)} = \int \left[ \frac{\hat{\boldsymbol{v}} \cdot \hat{\rho}^{\prime} \hat{\boldsymbol{v}}}{2} + \left(\frac{\mathrm{d}}{\mathrm{d} \rho_{0}} \frac{u^{2}}{\rho_{0}}\right) \frac{\hat{\rho}^{\prime 3}}{6} \right] \mathrm{d}^{3} x,}\tag{24.12}\label{eq:24.12}\end{equation*}
+\begin{equation*}\archiveformula{\hat{H}^{(4)} = \frac{1}{24} \left(\frac{\mathrm{d}^{2}}{\mathrm{d} \rho_{0}^{2}} \frac{u^{2}}{\rho_{0}}\right) \int \hat{\rho}^{\prime 4} \mathrm{d}^{3} x.}\tag{24.13}\label{eq:24.13}\end{equation*}

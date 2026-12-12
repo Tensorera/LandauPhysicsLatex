@@ -1,0 +1,134 @@
+## 题面
+
+> [中文第 3 卷 · §132 · 第 7 题 · 原书 PDF 第 514 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch17-ex-s132-problems.tex) / [英文第 3 卷 · §132 · 第 7 题 · 原书 PDF 第 565 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch17-ex-s132-problems.tex)
+
+在二维情况下，确定慢粒子的散射截面与能量的关系。这里考虑作用范围为 $a$ 的短程势，粒子的波数 $k$ 满足 $ka\ll1$。英文题面问的是散射振幅与能量的关系，求出振幅后也给出中文题面所问的总截面。
+
+## 解答
+
+### 解题思路
+
+低能时先取角动量为零的分波。二维零能径向方程在势场外的两个解是常数和 $\ln\rho$，因此可把出射圆柱波在 $k\rho\ll1$ 时展开，再在 $a\ll\rho\ll1/k$ 内匹配对数项和常数项。
+
+### 势场外的出射波
+
+设粒子质量为 $m$，$E=\hbar^2k^2/(2m)$，平面极坐标为 $(\rho,\varphi)$，$z$ 是沿入射方向的坐标。对于通常的短程势，角动量指标 $\ell\ne0$ 的分波受离心项抑制。它们的自由径向解在小 $k\rho$ 处分别按 $(k\rho)^{|\ell|}$ 和 $(k\rho)^{-|\ell|}$ 变化，匹配给出相移一般为 $O((ka)^{2|\ell|})$。零角动量分波只有对数抑制，因而在低能时占主导，振幅与 $\varphi$ 无关。
+
+采用题中公式对应的振幅相位约定，在势场外写成
+
+$$
+\psi=e^{ikz}+f\sqrt{\frac{\pi k}{2}}\,iH_0^{(1)}(k\rho).
+$$
+
+因为 $H_0^{(1)}(x)\sim\sqrt{2/(\pi x)}\,e^{i(x-\pi/4)}$，这里的散射波在远处为 $e^{i\pi/4}f\,e^{ik\rho}/\sqrt{\rho}$。若把 $e^{ik\rho}/\sqrt{\rho}$ 的系数直接定义为振幅，振幅就多一个固定相位 $e^{i\pi/4}$，截面仍为 $\mathrm d\sigma/\mathrm d\varphi=|f|^2$。
+
+令 $\gamma=e^{\gamma_{\mathrm E}}$，其中 $\gamma_{\mathrm E}$ 是欧拉常数。对正的 $x\ll1$，
+
+$$
+H_0^{(1)}(x)\simeq 1+\frac{2i}{\pi}\ln\frac{\gamma x}{2}
+=-\frac{2i}{\pi}\ln\frac{2i}{\gamma x}.
+$$
+
+取 $\ln i=i\pi/2$。在匹配区 $a\ll\rho\ll1/k$ 内，入射波的零角动量分量为 $J_0(k\rho)\simeq1$，因此该分波为
+
+$$
+\psi_0(\rho)\simeq 1+f\sqrt{\frac{2k}{\pi}}\ln\frac{2i}{\gamma k\rho}.
+$$
+
+根号只包含 $2k/\pi$，对数是独立的因子。
+
+### 匹配零能解并求截面
+
+在同一匹配区，势能项和能量项均可略去，径向方程化为 $(\rho\psi_0')'=0$。把由内区正则解决定的零能波函数写成 $C\ln(\rho/r_0)$，其中 $r_0$ 是与能量无关的二维散射长度。这里假定零能解具有非零的对数项。定义 $g=f\sqrt{2k/\pi}$，则外解可写为
+
+$$
+\psi_0(\rho)\simeq
+1+g\ln\frac{2i}{\gamma kr_0}-g\ln\frac{\rho}{r_0}.
+$$
+
+匹配要求前两项之和为零，故
+
+$$
+f=-\sqrt{\frac{\pi}{2k}}\,
+\frac{1}{\ln\!\bigl(2/(\gamma kr_0)\bigr)+i\pi/2}.
+$$
+
+对散射角积分得到
+
+$$
+\sigma=2\pi|f|^2
+=\frac{\pi^2}{k}\,
+\frac{1}{\ln^2\!\bigl(2/(\gamma kr_0)\bigr)+\pi^2/4}.
+$$
+
+定义能量尺度 $E_*=2\hbar^2/(m\gamma^2r_0^2)$，便有
+
+$$
+\sigma=\frac{4\pi^2}{k\bigl[\ln^2(E_*/E)+\pi^2\bigr]}
+\underset{E\to0}{\sim}
+\frac{4\pi^2\hbar}{\sqrt{2mE}\,\ln^2(E_*/E)}.
+$$
+
+二维截面的量纲是长度。对于固定且有限的 $r_0$，当 $E\to0$ 时，$E^{-1/2}$ 的增长快于对数平方的增长，所以总截面增大。若零能外解恰为常数，则无法用有限的 $r_0$ 进行上述匹配，须保留更高阶的能量依赖。对于半径为 $a$ 的无穷高柱形势垒，零能外解在 $\rho=a$ 处为零，直接给出 $r_0=a$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The wave function at large distances in the two-dimensional case is given by (1) in §124. Problem. Arguments similar to those for the three-dimensional case show that the main contribution to the scattering at low energies comes from the state with $m = 0$ , so that the scattering
+
+amplitude $f$ is independent of the scattering angle $\phi$ . The wave function can then be represented at all distances $\rho \gg a$ by simply replacing $e^{a\phi} / \sqrt{\rho}$ by the exact solution of Schrödinger's equation for free motion, which has the same asymptotic form; see the first footnote on page 161 and §126, Problem 6. Thus
+
+$$
+\psi = e ^ {i k z} + f \sqrt {\left(\frac {1}{2} \pi k\right)} \cdot i H _ {0} ^ {(1)} (k \rho).\tag{1}
+$$
+
+Here we take small distances $\rho \ll 1 / k$ , using the approximate expression for $H_0^{(1)}(x)$ when $x$ is small:
+
+$$
+H _ {0} ^ {(1)} (x) \approx - (2 i / \pi) \log (2 i / \gamma x), \quad | x | \ll 1,
+$$
+
+where $\gamma = e^{G}$ and $C$ is Euler's constant. The result is
+
+$$
+\psi \approx [ 1 + f \sqrt {(2 k / \pi) \log (2 i / \gamma k)} ] - f \sqrt {(2 k / \pi) \log \rho}.\tag{2}
+$$
+
+This agrees, as it should, with the general solution of the equation
+
+$$
+- \frac {\hbar^ {2}}{2 m} \frac {1}{\rho} \frac {\mathrm{d}}{\mathrm{d} \rho} \left(\rho \frac {\mathrm{d} \psi}{\mathrm{d} \rho}\right) = 0
+$$
+
+valid in the range $1 / k \gg \rho \gg a$ where the $U(x)$ and $E$ terms in Schrödinger's equation are negligible:
+
+$$
+\psi \approx c _ {1} + c _ {2} \log \rho .
+$$
+
+As in (132.3) and (132.9), the ratio of constants $c_{1}/c_{2}$ is given by the solution of Schrödinger's equation with E=0 in the range $\rho\sim a$ . This ratio is real and independent of the energy. With the notation
+
+$$
+c _ {1} / c _ {2} = - \log r _ {0},\tag{3}
+$$
+
+where $r_{0}$ is a constant having the dimensions of length, a comparison of (2) and (3) gives
+
+$$
+f = - \sqrt {(\pi / 2 k)} \frac {1}{\log (2 i / \gamma k r _ {0})},
+$$
+
+whence the cross-section is
+
+$$
+\sigma = 2 \pi | f | ^ {2} = (\pi^ {2} / k) \frac {1}{\log^ {2} (2 / \gamma k r _ {0}) + \frac {1}{4} \pi^ {2}}.\tag{4}
+$$
+
+We see that in the two-dimensional case, unlike the three-dimensional one, the cross-section increases with decreasing energy.
+
+For scattering by an infinitely high cylindrical potential barrier with radius a, the constant $r_{0}$ in (3) is equal to a.
+
+[Source: Quantum Mechanics, §132, Problem 7, English PDF pp. 565–566.]
+
+---

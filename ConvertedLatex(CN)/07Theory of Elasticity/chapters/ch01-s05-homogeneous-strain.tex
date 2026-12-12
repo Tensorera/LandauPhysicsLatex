@@ -1,0 +1,62 @@
+\setcounter{section}{4}\section{均匀形变}\label{sec:5}
+
+% Source PDF p. 26
+让我们来研究一些最简单的均匀形变的情形,即应变张量在整个物体上为常量的情形\footnote{作为坐标函数的应变张量的六个分量 \(u_{ik}\) 不是完全独立的量, 因为它们是用三个独立函数 (位移矢量 \(u\) 的三个分量) 的导数表示的 (参看 \hyperref[sec:7]{\S~7} 习题 9). 不过六个常量 \(u_{ik}\) 原则上能够以任意的方式给定.}.例如,已经讨论过的全压缩就是均匀形变.
+
+现在考虑杆的所谓简单拉伸(或压缩). 将杆沿 z 轴放置, 在杆的两端施加方向相反的拉力. 这些力均匀地作用在杆端表面, 令单位面积所受的力为 p.
+
+由于形变是均匀的，即 \(u_{ik}\) 沿物体为常量，故应力张量 \(\sigma_{ik}\) 也是常量，所以它可由边界条件\eqref{eq:2.9}直接确定.在杆的侧表面上没有外力作用，于是 \(\sigma_{ik}n_k = 0.\) 因杆侧表面上的单位矢量 \(\pmb{n}\) 垂直于 \(z\) 轴，即只有分量 \(n_x,n_y\) ，于是可知 \(\sigma_{ik}\) 的所有分量除 \(\sigma_{zz}\) 之外全部为零.在杆端表面上 \(\sigma_{zi}n_i = p\) ，所以 \(\sigma_{zz} = p\)
+
+从联系应变张量与应力张量的一般表达式\eqref{eq:4.8}可知, \(u_{ik}\) 中所有 \(i\neq k\) 的分量都等于零,我们得到其余的分量为
+\begin{equation*}\archiveformula{u_{x x} = u_{y y} = - \frac{1}{3} \left(\frac{1}{2 \mu} - \frac{1}{3 K}\right) p, \quad u_{z z} = \frac{1}{3} \left(\frac{1}{3 K} + \frac{1}{\mu}\right) p.}\tag{5.1}\label{eq:5.1}\end{equation*}
+
+分量 \(u_{zz}\) 给出杆沿 z 轴的相对伸长. p 的系数称为拉伸系数, 其倒数称为拉伸模量(或称杨氏模量) E:
+\begin{equation*}\archiveformula{u_{z z} = \frac{p}{E},}\tag{5.2}\label{eq:5.2}\end{equation*}
+其中
+\begin{equation*}\archiveformula{E = \frac{9 K \mu}{3 K + \mu}.}\tag{5.3}\label{eq:5.3}\end{equation*}
+
+% Source PDF p. 27
+分量 \(u_{xx}\) 与 \(u_{yy}\) 确定杆沿横向的相对压缩. 横向压缩与纵向伸长之比称为泊松系数 \(\sigma\) (或称泊松比)\footnote{以 \(\sigma\) 表示泊松系数不会和以 \(\sigma_{ik}\) 表示应力张量混淆，因为后者总带有下标.}:
+\begin{equation*}\archiveformula{u_{x x} = - \sigma u_{z z},}\tag{5.4}\label{eq:5.4}\end{equation*}
+其中
+\begin{equation*}\archiveformula{\sigma = \frac{1}{2} \frac{3 K - 2 \mu}{3 K + \mu}.}\tag{5.5}\label{eq:5.5}\end{equation*}
+
+由于 K 与 \(\mu\) 永远为正, 所以各种实际材料的泊松系数只能在 -1 (当 K = 0) 到 1/2 (当 \(\mu = 0\) ) 之间变动. 因此\footnote{实际上，泊松系数只在0到1/2之间变动。我们现时还不知道具有 \(\sigma < 0\) 的物体，即当纵向受拉时横向尺寸增加的物体。还可以证明，不等式 \(\sigma > 0\) 与 \(\lambda > 0\) 相当，这里 \(\lambda\) 就是在\eqref{eq:4.1}中引进的拉梅系数；换言之，不仅\eqref{eq:4.3}式中的两个系数实际恒为正，\eqref{eq:4.1}式中的系数也为正，尽管从热力学的观点来看这并不是必要的。 \(\sigma\) 值接近 \(1/2\) 的情形（例如橡皮）对应于剪切模量远小于压缩模量的情形。（现已发明 \(\sigma < 0\) 的特异材料，即在一个方向上拉伸时在与其垂直的方向上也伸张的材料，这种材料的中文术语为“负泊松系数材料”，英文术语为“auxetics”。——译者注）}
+\begin{equation*}\archiveformula{- 1 \leqslant \sigma \leqslant \frac{1}{2}.}\tag{5.6}\label{eq:5.6}\end{equation*}
+
+最后，在拉伸时杆体积的相对增加等于
+\begin{equation*}\archiveformula{u_{i i} = \frac{p}{3 K}.}\tag{5.7}\label{eq:5.7}\end{equation*}
+
+杆拉伸后的自由能可以直接利用公式\eqref{eq:4.10}写出.由于只有分量 \(\sigma_{zz}\) 异于零，故
+\begin{equation*}\archiveformula{F = \frac{1}{2} \sigma_{z z} u_{z z} = \frac{p^{2}}{2 E}.}\tag{5.8}\label{eq:5.8}\end{equation*}
+
+遵照通用惯例,今后我们将用 E 与 \(\sigma\) 而不用模量 K 与 \(\mu\). 后两个模量以及第二个拉梅系数都可以用 E 与 \(\sigma\) 表示出来
+\begin{equation*}\archiveformula{\lambda = \frac{E \sigma}{(1 - 2 \sigma) (1 + \sigma)}, \quad \mu = \frac{E}{2 (1 + \sigma)}, \quad K = \frac{E}{3 (1 - 2 \sigma)}.}\tag{5.9}\label{eq:5.9}\end{equation*}
+
+让我们用 \(E\) 与 \(\sigma\) 写出前一节几个一般公式. 对于自由能是
+\begin{equation*}\archiveformula{F = \frac{E}{2 (1 + \sigma)} \left(u_{i k}^{2} + \frac{\sigma}{1 - 2 \sigma} u_{l l}^{2}\right).}\tag{5.10}\label{eq:5.10}\end{equation*}
+
+应力张量用应变张量的表示是
+\begin{equation*}\archiveformula{\sigma_{i k} = \frac{E}{1 + \sigma} \left(u_{i k} + \frac{\sigma}{1 - 2 \sigma} u_{l l} \delta_{i k}\right).}\tag{5.11}\label{eq:5.11}\end{equation*}
+
+其逆关系是
+\begin{equation*}\archiveformula{u_{i k} = \frac{1}{E} \left[ (1 + \sigma) \sigma_{i k} - \sigma \sigma_{l l} \delta_{i k} \right].}\tag{5.12}\label{eq:5.12}\end{equation*}
+
+公式\eqref{eq:5.11}与\eqref{eq:5.12}会经常用到,为方便计,我们把它们以分量的形式写在下面:
+% Source PDF p. 28
+\begin{equation*}\archiveformula{\left. \begin{array}{l} \sigma_{x x} = \frac{E}{(1 + \sigma) (1 - 2 \sigma)} \left[ (1 - \sigma) u_{x x} + \sigma \left(u_{y y} + u_{z z}\right) \right], \\ \sigma_{y y} = \frac{E}{(1 + \sigma) (1 - 2 \sigma)} \left[ (1 - \sigma) u_{y y} + \sigma \left(u_{x x} + u_{z z}\right) \right], \\ \sigma_{z z} = \frac{E}{(1 + \sigma) (1 - 2 \sigma)} \left[ (1 - \sigma) u_{z z} + \sigma \left(u_{x x} + u_{y y}\right) \right], \\ \sigma_{x y} = \frac{E}{1 + \sigma} u_{x y}, \quad \sigma_{x z} = \frac{E}{1 + \sigma} u_{x z}, \quad \sigma_{y z} = \frac{E}{1 + \sigma} u_{y z}, \end{array} \right\}}\tag{5.13}\label{eq:5.13}\end{equation*}
+
+其逆公式是
+\begin{equation*}\archiveformula{\left. \begin{array}{l} u_{x x} = \frac{1}{E} \left[ \sigma_{x x} - \sigma \left(\sigma_{y y} + \sigma_{z z}\right) \right], \\ u_{y y} = \frac{1}{E} \left[ \sigma_{y y} - \sigma \left(\sigma_{x x} + \sigma_{z z}\right) \right], \\ u_{z z} = \frac{1}{E} \left[ \sigma_{z z} - \sigma \left(\sigma_{x x} + \sigma_{y y}\right) \right], \\ u_{x y} = \frac{1 + \sigma}{E} \sigma_{x y}, \quad u_{x z} = \frac{1 + \sigma}{E} \sigma_{x z}, \quad u_{y z} = \frac{1 + \sigma}{E} \sigma_{y z}. \end{array} \right\}}\tag{5.14}\label{eq:5.14}\end{equation*}
+
+现在来讨论杆受压而其侧面固定使横向尺寸不可能变化的情形,外力沿杆长作用在杆的两端,这时仍取杆长方向为 z 轴.这种形变称为单向压缩.由于杆的形变仅沿着 z 轴,所以 \(u_{ik}\) 的所有的分量只有 \(u_{zz}\) 异于零.由式\eqref{eq:5.13}得出
+\begin{equation*}\archiveformula{\sigma_{x x} = \sigma_{y y} = \frac{E \sigma}{(1 + \sigma) (1 - 2 \sigma)} u_{z z}, \quad \sigma_{z z} = \frac{E (1 - \sigma)}{(1 + \sigma) (1 - 2 \sigma)} u_{z z}.}\end{equation*}
+
+仍以 p 表示压强( \(\sigma_{zz}=p\), 压缩时取负值), 得到
+\begin{equation*}\archiveformula{u_{z z} = \frac{(1 + \sigma) (1 - 2 \sigma)}{E (1 - \sigma)} p.}\tag{5.15}\label{eq:5.15}\end{equation*}
+
+\(p\) 前面的系数称为单向压缩率. 横向应力是
+\begin{equation*}\archiveformula{\sigma_{x x} = \sigma_{y y} = p \frac{\sigma}{1 - \sigma}.}\tag{5.16}\label{eq:5.16}\end{equation*}
+
+最后，杆的自由能为
+\begin{equation*}\archiveformula{F = p^{2} \frac{(1 + \sigma) (1 - 2 \sigma)}{2 E (1 - \sigma)}.}\tag{5.17}\label{eq:5.17}\end{equation*}

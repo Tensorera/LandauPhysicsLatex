@@ -1,0 +1,56 @@
+\setcounter{section}{6}\section{气体中的热传导}\label{sec:7}
+
+% Source PDF p. 32
+为了计算气体的热导率,我们必须求解带有温度梯度的动理方程. 在\eqref{eq:6.19}的左边仅保留首项,我们有
+\begin{equation*}\archiveformula{\frac{\varepsilon (\Gamma) - c_{p} T}{T} \boldsymbol{v} \cdot \nabla T = I (\chi).}\tag{7.1}\label{eq:7.1}\end{equation*}
+
+现在要寻求下列形式的解：
+\begin{equation*}\archiveformula{\chi = \boldsymbol{g} \cdot \nabla T,}\tag{7.2}\label{eq:7.2}\end{equation*}
+其中矢量 g 仅依赖于量 \(\Gamma\) ，因为将其代入\eqref{eq:7.1}后，结果方程两边都有因子 \(\nabla T\).
+
+\archivenote{① 假设分子的能量 \(\varepsilon(\Gamma)\) 以其最低值为起点量度；相应地，略去了 w 中与温度无关的相加常量。}
+
+% Source PDF p. 33
+既然方程对任何矢量 \(\nabla T\) 都必须成立，方程两边 \(\nabla T\) 的系数必须相等，从而我们得到对于 \(\pmb{g}\) 的方程
+\begin{equation*}\archiveformula{\boldsymbol{v} \frac{\varepsilon (\Gamma) - c_{p} T}{T} = I (\boldsymbol{g}),}\tag{7.3}\label{eq:7.3}\end{equation*}
+
+它并不含有 \(\nabla T\) （从而不含有对坐标的任何明显依赖关系）.
+
+函数 \(\chi\) 还必须满足条件\eqref{eq:6.3}. 对于\eqref{eq:7.2}形式的 \(\chi, (6.3)\) 的头两个条件必然是满足的, 这由下列事实显然可以看出: 方程\eqref{eq:7.3}不含有任何这样的矢量参量, 它们会给出恒定矢量方向, 即积分 \(\int f_0 g \mathrm{d}\Gamma\) 和 \(\int f_0 \varepsilon g \mathrm{d}\Gamma\) 的方向. 第三个条件对\eqref{eq:7.3}的解强加一个补充条件:
+\begin{equation*}\archiveformula{\int f_{0} \boldsymbol{v} \cdot \boldsymbol{g} \mathrm{d} \Gamma = 0.}\tag{7.4}\label{eq:7.4}\end{equation*}
+
+如果动理方程已经解出, 函数 \(\chi\) 已知, 则热导率可以通过计算能流而确定, 确切地说, 通过能流的耗散部分来确定. 这部分不是简单归因于运流的能量传递, 我们将用 \(q'\) 来表示. 气体中不存在宏观运动时, \(q'\) 等于积分 \eqref{eq:5.9} 所给出的总能流 \(q\). 当 \(f = f_0\) 时, 这个积分恒等于零, 因为对 \(v\) 的方向积分为零的缘故. 因此, 将 \eqref{eq:6.1} 的 \(f\) 代入, 剩下的是
+\begin{equation*}\archiveformula{\boldsymbol{q} = \frac{1}{T} \int \boldsymbol{v} f_{0} \chi_{\varepsilon} \mathrm{d} \Gamma = \frac{1}{T} \int f_{0} \varepsilon \boldsymbol{v} (\boldsymbol{g} \cdot \nabla T) \mathrm{d} \Gamma ,}\end{equation*}
+或者用分量写出得
+\begin{equation*}\archiveformula{q_{\alpha} = - \kappa_{\alpha \beta} \frac{\partial T}{\partial x_{\beta}}, \quad \kappa_{\alpha \beta} = - \frac{1}{T} \int f_{0} \varepsilon v_{\alpha} g_{\beta} \mathrm{d} \Gamma .}\tag{7.5}\label{eq:7.5}\end{equation*}
+
+因为处于平衡的气体是各向同性的,其中没有任何从尤方向,张量 \(\kappa_{\alpha\beta}\) 只能用单位张量 \(\delta_{\alpha\beta}\) 表达,即它简化为一个标量:
+\begin{equation*}\archiveformula{\kappa_{\alpha \beta} = \kappa \delta_{\alpha \beta}, \quad \kappa = \kappa_{\alpha \alpha} / 3.}\end{equation*}
+
+因此能流是
+\begin{equation*}\archiveformula{\boldsymbol{q} = - \kappa \nabla T,}\tag{7.6}\label{eq:7.6}\end{equation*}
+其中标量热导率是
+\begin{equation*}\archiveformula{\kappa = - \frac{1}{3 T} \int f_{0} \varepsilon \boldsymbol{v} \cdot \boldsymbol{g} d \Gamma .}\tag{7.7}\label{eq:7.7}\end{equation*}
+
+动理方程必然使这个量为正(见\hyperref[sec:9]{\S~9}):能流q必然与温度梯度的方向相反.
+
+在单原子气体中,速度v是函数g所依赖的唯一矢量;因此,显然的是这个函数必须具有下列形式
+\begin{equation*}\archiveformula{\boldsymbol{g} = \frac{\boldsymbol{v}}{v} g (\boldsymbol{v})}\tag{7.8}\label{eq:7.8}\end{equation*}
+
+在多原子气体中，g 依赖于两个矢量：速度 v 和角动量 M。如果分子的对称性不容许立体异构现象, 碰撞积分是反演不变的, 因而方程\eqref{eq:7.3}也是反演不变的; 类似的解 \(\chi\) 也必须是反演不变的. 换句话说, \(\chi = g \cdot \nabla T\) 必须是一个真标量, 同时因为 \(\nabla T\) 是一个真矢量; 所以函数 \(g\) 也必须是真矢量. 例如, 在双原子气体中, 量 \(\Gamma\) 恰好是 \(v\) 和 \(M\), 函数 \(g(\Gamma)\) 具有形式
+% Source PDF p. 34
+\begin{equation*}\archiveformula{\boldsymbol{g} = \boldsymbol{v} g_{1} + \boldsymbol{M} (\boldsymbol{v} \cdot \boldsymbol{M}) g_{2} + (\boldsymbol{v} \times \boldsymbol{M}) g_{3},}\tag{7.9}\label{eq:7.9}\end{equation*}
+其中 \(g_{1}, g_{2}, g_{3}\) 是标量变量 \(\pmb{v}^{2},\allowbreak M^{2}, (\pmb{v} \cdot \pmb{M})^{2}\) 的标量函数；这是从真矢量 \(\pmb{v}\) 和赝矢量 \(\pmb{M}\) 所能构造的真矢量的最一般形式.\footnote{对于转动分子气体，玻尔兹曼方程的解最早是由卡甘和阿法纳斯耶夫（Ю. М. Каган, А. М. Афанасьев(1961)）讨论的.}
+
+然而, 如果物质是立体异构体, 没有任何反演不变性: 如在 \hyperref[sec:2]{\S~2} 中早已提到过的, 反演于是将气体“变换”为基本上不同的物质. 因此, 函数 \(\chi\) 也可能包含赝标量项, 而函数 \(g\) 也可能包含赝矢量项 (例如, 形式为 \(g_{4}M\) 的项).
+
+求解动理方程(以 \(f\) 接近于 \(f_{0}\) 的假设为基础)的上述方法, 其适用条件可通过按\eqref{eq:3.12}估计碰撞积分而弄清楚. 一个分子的平均能量是 \(\bar{\varepsilon} \sim T\), 因而对\eqref{eq:7.3}两边的估计给出 \(\bar{v} \sim g / \tau \sim g \bar{v} / l\), 由此 \(g \sim l\). 因此, 条件 \(\chi / T \sim g | \nabla T| / T << 1\) (相当于 \(\delta f << f_{0}\) ) 表明温度经历显著变化的距离 \(L(|\nabla T| \sim T / L)\) 必须远大于 \(l\). 换句话说, \eqref{eq:6.1} 形式的函数乃是按小比值 \(l / L\) 的幂展开时动理方程级数展开解的首项.
+
+用 \(g \sim l\) 对\eqref{eq:7.7}的估计给出
+\begin{equation*}\archiveformula{\kappa \sim c N l \bar{v},}\tag{7.10}\label{eq:7.10}\end{equation*}
+其中 \(c\) 是气体每个分子的热容。这是气体动理学理论中众所周知的基本公式（见36页的脚注②）。令 \(l \sim 1 / N\sigma, c \sim 1\) 和 \(\bar{v} \sim \sqrt{(T / m)}\) ，我们有
+\begin{equation*}\archiveformula{\kappa \sim \frac{1}{\sigma} \sqrt{\frac{T}{m}}.}\tag{7.11}\label{eq:7.11}\end{equation*}
+
+在这个估计中, 截面 \(\sigma\) 与分子的平均热速率有关, 而在这种意义上可认为是温度的函数. 截面一般随速率的增加而减小, 因此, \(\sigma\) 是温度的减函数. 当温度不太低时, 气体分子定性上表现得像硬弹性粒子, 仅当它们直接碰撞时才发生相互作用. 这种类型相互作用相当于随速率(因此随温度)仅略微变化的碰撞截面. 在这些条件下, \(\kappa\) 近似正比于 \(\sqrt{T}\).
+
+在给定温度, 由\eqref{eq:7.11}看出热导率不依赖于气体密度, 亦即, 不依赖于压强. 必须强调, 这个重要性质与用以作出估计的假设无关, 而是玻尔兹曼动理方程的一个严格推论; 由于这个方程仅考虑到分子间的对碰撞 (因此, 平均自由程反比于气体密度) 的结果.

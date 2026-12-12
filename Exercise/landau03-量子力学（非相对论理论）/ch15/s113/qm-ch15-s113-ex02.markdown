@@ -1,0 +1,74 @@
+## 题面
+
+> [中文第 3 卷 · §113 · 第 2 题 · 原书 PDF 第 439 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch15-ex-s113-problems.tex) / [英文第 3 卷 · §113 · 第 2 题 · 原书 PDF 第 483 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch15-ex-s113-problems.tex)
+
+求洪德耦合情形（a）下双原子分子谱项的塞曼分裂。取外磁场沿实验室 $z$ 轴，求弱场的一阶能移，忽略核运动产生的磁矩。
+
+## 解答
+
+### 解题思路
+
+情形（a）中，电子轨道角动量和自旋在分子轴上的投影都有确定值。先求电子磁矩沿分子轴的分量，再求转动态中分子轴在外场方向上的平均投影。
+
+### 电子平均与转动平均
+
+以 $\hbar$ 为角动量单位，设 $\mathbf n$ 为分子轴的单位向量，$\Lambda$、$\Sigma$ 分别为电子轨道角动量 $\mathbf L$ 和电子自旋 $\mathbf S$ 在该轴上的投影，$\Omega=\Lambda+\Sigma$。设 $J$ 为分子总角动量量子数，$M$ 为它在实验室 $z$ 轴上的投影。电子塞曼微扰为
+
+$$
+\hat V=\mu_{\mathrm B}H(\hat L_z+2\hat S_z).
+$$
+
+对给定的分子轴向取电子态的对角矩阵元。垂直于轴的分量改变轴投影，在这个矩阵元中为零。电子平均后的算符为
+
+$$
+\overline V_{\rm el}
+=\mu_{\mathrm B}H(\Lambda+2\Sigma)n_z
+=\mu_{\mathrm B}H(2\Omega-\Lambda)n_z.
+$$
+
+在固定的 $J,\Omega$ 转动多重态内，$\mathbf n$ 的投影是矢量算符，其矩阵元与 $\hat{\mathbf J}$ 的矩阵元成正比。设比例为 $q$。沿分子轴的总角动量投影为 $\Omega$，所以用 $\mathbf n\cdot\hat{\mathbf J}$ 确定比例系数，有 $qJ(J+1)=\Omega$。因此
+
+$$
+\langle J M\Omega|n_z|J M\Omega\rangle
+=\frac{\Omega M}{J(J+1)}.
+$$
+
+代入电子平均，得到 $J>0$ 时各磁子能级的位移
+
+$$
+\boxed{
+\Delta E_{JM}=\mu_{\mathrm B}H M
+\frac{\Omega(2\Omega-\Lambda)}{J(J+1)},
+\qquad M=-J,-J+1,\ldots,J
+}.
+$$
+
+相邻 $M$ 的有符号能量差为上式中 $M$ 的系数。同时反转 $\Lambda,\Sigma,\Omega$ 时，该系数保持不变。若 $J=0$，唯一的 $M=0$ 态中矢量算符的对角矩阵元为零，因此一阶能移为零。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The magnetic moment arising from the motion of the nuclei is very small in comparison with the magnetic moment of the electrons. Hence the perturbation due to the magnetic field can be written for the molecule as for a system of electrons, i.e. in the form used previously: $\vec{V} = \mu_{B}\vec{H}$ . ( $\vec{L} + 2\vec{S}$ ), where L, S are the electron orbital and spin angular momenta.
+
+Averaging the perturbation with respect to the electron state, we have in case a
+
+$$
+\mu_ {B} H n _ {z} (\Lambda + 2 \Sigma) = \mu_ {B} H n _ {z} (2 \Omega - \Lambda).
+$$
+
+The mean value of $n_{\varepsilon}$ with respect to the rotation of the molecule is the $c^{\sharp}$ -agonal matrix element
+
+$$
+\langle J M | n _ {z} | J M \rangle = \Omega M _ {i} J (J + 1),
+$$
+
+where $M \equiv M_{J}$ ; the matrix element is calculated from the reduced matrix element given by (87.4) with J and $\Omega$ in place of K and $\Lambda$ . Thus the required splitting is
+
+$$
+\Delta E = \mu_ {B} H M \frac {\Omega (2 \Omega - \Lambda)}{J (J + 1)}.
+$$
+
+[Source: Quantum Mechanics, §113, Problem 2, English PDF p. 483.]
+
+---

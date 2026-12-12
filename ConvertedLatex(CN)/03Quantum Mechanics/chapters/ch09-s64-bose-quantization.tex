@@ -1,0 +1,123 @@
+\setcounter{section}{63}\section{二次量子化· 玻色统计情形}\label{sec:64}
+
+% Source PDF p. 236
+在大量全同粒子所组成的系统的理论中,有一种广泛使用的方法,称为二次量子化方法,这个方法在相对论理论中尤为需要,在那里述及的是粒子数可变的系统\footnote{二次量子化方法对辐射理论中的光子而言,是由 P. A. M. 狄拉克(1927)所发展的.随后维格纳(E. Wigner)和约当(P. Jordan)把它推广到费米粒子情形(1928).}.
+
+令 \(\psi_{1}(\xi),\psi_{2}(\xi),\cdots\) 为一组完备的正交归一化的单粒子定态波函数\footnote{和 \hyperref[sec:61]{\S~61} 一样, \(\xi\) 代表粒子坐标及其自旋投影值,对 \(\xi\) 积分意味着对坐标积分以及对 \(\sigma\) 求和.} ，它们可以是一组处于任意确定外场中的粒子态，但通常简单地取作一组平面波，也就是一组具有确定动量值（以及自旋投影值）的自由粒子波函数。为了使它成为离散态，我们考虑粒子运动于一个很大的但是有限的区域内，它的动量分量的本征值呈离散谱，相邻本征值的间距便和该区的线度成反比，并随线度的增大而趋于零。
+
+在一个自由粒子系统中,每个粒子的动量分别守恒,因此态的占有数亦即处于 \(\psi_{1},\psi_{2},\cdots\) 各态中的粒子数 \(N_{1},N_{2},\cdots\) 也是守恒的. 在一个相互作用的粒子系统中, 每个粒子的动量并不守恒, 因此占有数也不守恒. 对于这样的系统, 我们能考虑的只是占有数具有各种数值的概率分布. 我们来寻求一种数学表述, 其中以占有数 (不是以粒子的坐标和自旋投影值) 作为独立变量.
+
+% Source PDF p. 237
+在这种表述中,用狄拉克符号(见\hyperref[sec:11]{\S~11})比较方便,用 \(N_{1},N_{2},\cdots\) 来确定量子粒子的状态.与波函数\eqref{eq:61.3}和\eqref{eq:61.5}相对应的状态用 \(|N_{1},N_{2},\cdots\rangle\) 表示.而坐标变量和自旋变量已不再明显出现.
+
+与这种独立变量的选择相对应,各种物理量(包括系统的哈密顿量)的算符也应该改写成作用到占有数函数之上的形式.这样的表述,可以在算符的通常矩阵表示基础上得到.该算符的矩阵元必须与无相互作用粒子系统的定态波函数联系起来考虑.因为这样的态能用确定的占有数描述,能够显示出算符作用在占有数变量上的性质.
+
+我们先来考虑遵循玻色统计的多粒子系统. 设 \(\hat{f}_a^{(1)}\) 是粒子 \(a\) 的某个物理量算符, 它只作用在 \(\xi_a\) 的函数上. 我们引入下列算符:
+\begin{equation*}\archiveformula{\hat{F}^{(1)} = \sum_{a} \hat{f}_{a}^{(1)},}\tag{64.1}\label{eq:64.1}\end{equation*}
+
+它对所有的粒子对称 \(\left(\sum_{a}\right)\) 是对所有的粒子求和），现在来求这个算符对\eqref{eq:61.3}式波函数而言的矩阵元.首先，我们容易证明，只有 \(N_{1}, N_{2}, \cdots\) 等值保持不变的跃迁矩阵元（对角矩阵元），以及其中的一个数值增加1另一个数值减少1的那些跃迁矩阵元才不等于零.因为每一个 \(\hat{f}_{a}^{(1)}\) 算符只作用在 \(\psi_{p_1}(\xi_1) \psi_{p_2}(\xi_2) \cdots \psi_{p_N}(\xi_N)\) 乘积中的一个函数上，所以不等于零的跃迁矩阵元中，只能有一个单粒子态发生改变；这就意味着某一态中的粒子数减少了一个，而在另一态中的粒子数相应地增加了一个.这类矩阵元的计算实际上很简单；读一遍不如自己算一遍.因此我们只给出计算结果.非对角矩阵元为
+\begin{equation*}\archiveformula{\left\langle N_{i}, N_{k} - 1 \mid F^{(1)} \mid N_{i} - 1, N_{k} \right\rangle = f_{i k}^{(1)} \sqrt{\left(N_{i} N_{k}\right)}.}\tag{64.2}\label{eq:64.2}\end{equation*}
+为简便计,我们只写出该矩阵元的非对角下标,略去了其余的下标.式中的 \(f_{ik}^{(1)}\) 为下列矩阵元:
+\begin{equation*}\archiveformula{f_{i k}^{(1)} = \int \psi_{i}^{*} (\xi) \hat{f}^{(1)} \psi_{k} (\xi) d \xi .}\tag{64.3}\label{eq:64.3}\end{equation*}
+
+要注意的是算符 \(\hat{f}_{a}^{(1)}(a=1,2,\cdots)\) 具有完全相同的形式，只是作用在不同名称的变量上而已，所以积分 \(f_{ik}^{(1)}\) 和 a 无关。 \(F^{(1)}\) 的对角矩阵元即 \(F^{(1)}\) 在 \(\Psi_{N_{1}N_{2}\cdots}\) 态中的平均值，我们用 \(\overline{F^{(1)}}\) 表示。计算后给出
+\begin{equation*}\archiveformula{\overline{{{F^{(1)}}}} = \sum_{i} f_{i i}^{(1)} N_{i}.}\tag{64.4}\label{eq:64.4}\end{equation*}
+
+% Source PDF p. 238
+现在引入算符 \(\hat{a}_{i}\) ，它在二次量子化方法中起着首要的作用；这个算符不是作用在坐标函数上，而是作用在 \(N_{1}, N_{2}, \cdots\) 等变量上，其定义如下。算符 \(\hat{a}_{i}\) 作用在函数 \(\left|N_{1}, N_{2}, \cdots\right\rangle\) 上后，变量 \(N_{i}\) 的数值减少 1，同时使这个波函数乘以 \(\sqrt{N_{i}}\) ：
+\begin{equation*}\archiveformula{\hat{a}_{i} \left| N_{1}, N_{2}, \dots , N_{i}, \dots \right\rangle = \sqrt{N_{i}} \left| N_{1}, N_{2}, \dots , N_{i} - 1, \dots \right\rangle .}\tag{64.5}\label{eq:64.5}\end{equation*}
+
+我们可以说 \(\hat{a}_i\) 算符使第 \(i\) 个态的粒子数减少一个；因此称为粒子的湮没算符。可用矩阵形式表示，其不等于零的矩阵元为
+\begin{equation*}\archiveformula{\left\langle N_{i} - 1 \mid a_{i} \mid N_{i} \right\rangle = \sqrt{N_{i}}.}\tag{64.6}\label{eq:64.6}\end{equation*}
+
+根据定义[见\eqref{eq:11.9}式], \(\hat{a}_i\) 的厄米共轭算符 \(\hat{a}_i^+\) 的非零矩阵元只有
+\begin{equation*}\archiveformula{\left\langle N_{i} \mid a_{i}^{+} \mid N_{i} - 1 \right\rangle = \left\langle N_{i} - 1 \mid a_{i} \mid N_{i} \right\rangle^{*} = \sqrt{N_{i}}.}\tag{64.7}\label{eq:64.7}\end{equation*}
+
+这就表明， \(\hat{a}_{i}^{+}\) 算符作用在 \(|N_{1},N_{2},\cdots\rangle\) 函数上时，使 \(N_{i}\) 的数值增加1：
+\begin{equation*}\archiveformula{\hat{a}_{i}^{+} \left| N_{1}, N_{2}, \dots , N_{i}, \dots \right\rangle = \sqrt{N_{i} + 1} \left| N_{1}, N_{2}, \dots , N_{i} + 1, \dots \right\rangle .}\tag{64.8}\label{eq:64.8}\end{equation*}
+
+换句话说, \(\hat{a}_i^+\) 算符使第 \(i\) 个态的粒子数增加一个, 因此它称为粒子的产生算符.
+
+算符乘积 \(\hat{a}_{i}^{+}\hat{a}_{i}\) 作用在波函数上，所有的 \(N_{1}, N_{2}, \cdots\) 变量显然都不变，而使该函数乘一常数，这是因为 \(\hat{a}_{i}\) 算符使 \(N_{i}\) 减少 1 但 \(\hat{a}_{i}^{+}\) 算符又使 \(N_{i}\) 回至原值。\eqref{eq:64.6} 和 \eqref{eq:64.7} 式的两个矩阵直接相乘后，可证 \(\hat{a}_{i}^{+}\hat{a}_{i}\) 的矩阵确是一个对角矩阵，并且对角矩阵元等于 \(N_{i}\). 我们可写作
+\begin{equation*}\archiveformula{\hat{a}_{i}^{+} \hat{a}_{i} = N_{i}.}\tag{64.9}\label{eq:64.9}\end{equation*}
+
+同法可证
+\begin{equation*}\archiveformula{\hat{a}_{i} \hat{a}_{i}^{+} = N_{i} + 1.}\tag{64.10}\label{eq:64.10}\end{equation*}
+
+以上两式相减,得算符 \(\hat{a}_{i}\) 和 \(\hat{a}_{i}^{+}\) 的对易关系:
+\begin{equation*}\archiveformula{\hat{a}_{i} \hat{a}_{i}^{+} - \hat{a}_{i}^{+} \hat{a}_{i} = 1.}\tag{64.11}\label{eq:64.11}\end{equation*}
+i 和 k 不同的两算符作用在不同的变量 \((N_{i}\) 和 \(N_{k})\) 上，是对易的：
+\begin{equation*}\archiveformula{\hat{a}_{i} \hat{a}_{k} - \hat{a}_{k} \hat{a}_{i} = 0, \hat{a}_{i} \hat{a}_{k}^{+} - \hat{a}_{k}^{+} a_{i} = 0 (i \neq k).}\tag{64.12}\label{eq:64.12}\end{equation*}
+
+根据算符 \(\hat{a}_i, \hat{a}_i^+\) 的上述性质，易证下列算符
+\begin{equation*}\archiveformula{\hat{\boldsymbol{F}}^{(1)} = \sum_{i, k} f_{i k}^{(1)} \hat{\boldsymbol{a}}_{i}^{+} \hat{\boldsymbol{a}}_{k}}\tag{64.13}\label{eq:64.13}\end{equation*}
+与\eqref{eq:64.1}式的算符相同. 因为按\eqref{eq:64.6}，\eqref{eq:64.7}算出的所有矩阵元等于\eqref{eq:64.2}，\eqref{eq:64.4}中的矩阵元. 这是一个非常重要的结果.\eqref{eq:64.13}式中的 \(f_{ik}^{(1)}\) 不过是一些数值. 因此，我们可以把作用于坐标函数上的一个普通算符表为作用于新变量占有数 \(N_{i}\) 函数上的算符.
+
+以上所得的结果,很容易推广到其它形式的算符上.令
+\begin{equation*}\archiveformula{\hat{F}^{(2)} = \sum_{a > b} \hat{f}_{a b}^{(2)},}\tag{64.14}\label{eq:64.14}\end{equation*}
+其中的 \(\hat{f}_{ab}^{(2)}\) 为同时属于两个粒子的一个物理量算符，因而作用在 \(\xi_{a}\) 及 \(\xi_{b}\) 的函数
+
+% Source PDF p. 239
+上. 同样的计算表明, 这个算符可以通过 \(\hat{a}_i, \hat{a}_i^+\) 算符表为
+\begin{equation*}\archiveformula{\hat{F}^{(2)} = \frac{1}{2} \sum_{i, k, l, m} \left\langle i k \mid f^{(2)} \mid l m \right\rangle \hat{a}_{i}^{+} \hat{a}_{k}^{+} \hat{a}_{m} \hat{a}_{l},}\tag{64.15}\label{eq:64.15}\end{equation*}
+其中
+\begin{equation*}\archiveformula{\langle i k | f^{(2)} | l m \rangle = \iint \psi_{i}^{*} (\xi_{1}) \psi_{k}^{*} (\xi_{2}) \hat{f}^{(2)} \psi_{l} (\xi_{1}) \psi_{m} (\xi_{2}) d \xi_{1} d \xi_{2}.}\end{equation*}
+
+这几个公式显然可以推广到对所有粒子对称的其它任意形式的算符上（例如 \(\hat{F}^{(3)} = \sum \hat{f}_{abc}^{(3)}\) 这些形式，等等）.
+
+通过这些公式, 可用算符 \(\hat{a}_i\) 和 \(\hat{a}_i^+\) 表达出具有 \(N\) 个相互作用全同粒子的物理系统的哈密顿量. 这种系统的哈密顿量对所有的粒子当然是对称的. 在非相对论近似下\footnote{不存在磁场时.}, 可表成下列一般形式:
+\begin{equation*}\archiveformula{\begin{array}{l} \hat{H} = \sum_{a} \hat{H}_{a}^{(1)} + \sum_{a > b} U^{(2)} (\boldsymbol{r}_{a}, \boldsymbol{r}_{b}) + \\ + \sum_{a > b > c} U^{(3)} (\boldsymbol{r}_{a}, \boldsymbol{r}_{b}, \boldsymbol{r}_{c}) + \dots , \end{array}}\tag{64.16}\label{eq:64.16}\end{equation*}
+其中的 \(\hat{H}_a^{(1)}\) 为哈密顿量中只依赖于第 \(a\) 个粒子坐标的算符：
+\begin{equation*}\archiveformula{\hat{H}_{a}^{(1)} = - \left(\hbar^{2} / 2 m\right) \nabla_{a}^{2} + U^{(1)} \left(\boldsymbol{r}_{a}\right),}\tag{64.17}\label{eq:64.17}\end{equation*}
+其中的 \(U^{(1)}(\pmb{r}_a)\) 为一个单粒子在外场中的势能. \eqref{eq:64.16} 式中的其余部分为粒子间的相互作用能量; 把它分成与两个、三个等粒子的坐标有关的项.
+
+哈密顿量的上述表式使我们可以直接应用\eqref{eq:64.13}，\eqref{eq:64.15}以及类似的式子.得
+\begin{equation*}\archiveformula{\hat{H} = \sum_{i, k} H_{i k}^{(1)} \hat{a}_{i}^{+} \hat{a}_{k} + \frac{1}{2} \sum_{i, k, l, m} \left\langle i k \mid U^{(2)} \mid l m \right\rangle \hat{a}_{i}^{+} \hat{a}_{k}^{+} \hat{a}_{m} \hat{a}_{l} + \dots .}\tag{64.18}\label{eq:64.18}\end{equation*}
+
+这就是欲求的哈密顿量表式,这个算符作用在占有数的函数上.
+
+对无相互作用的多粒子系统讲来，\eqref{eq:64.18}式中只留下第一项：
+\begin{equation*}\archiveformula{\hat{H} = \sum_{i, k} H_{i k}^{(1)} \hat{a}_{i}^{+} \hat{a}_{k}.}\tag{64.19}\label{eq:64.19}\end{equation*}
+
+如取 \(\psi_{i}\) 为单粒子哈密顿量 \(\hat{H}^{(1)}\) 的本征函数，则矩阵 \(H_{ik}^{(1)}\) 是一个对角矩阵，对角元等于该粒子诸能量本征值 \(\varepsilon_{i}\). 故
+\begin{equation*}\archiveformula{\hat{H} = \sum_{i} \varepsilon_{i} \hat{a}_{i}^{+} \hat{a}_{i};}\end{equation*}
+
+\(\hat{a}_{i}^{+}\hat{a}_{i}\) 算符用\eqref{eq:64.9}式的本征值代入,可得系统能级表式
+\begin{equation*}\archiveformula{E = \sum_{i} \varepsilon_{i} N_{i},}\end{equation*}
+
+这是可以预料的明显结果.
+
+% Source PDF p. 240
+引入下列 \(\hat{\psi}\) 算符, 可使我们所作的表述更为精练\footnote{注意\eqref{eq:64.20}与下式的相似性：}:
+\begin{equation*}\archiveformula{\hat{\psi} (\xi) = \sum_{i} \psi_{i} (\xi) \hat{a}_{i}, \quad \hat{\psi}^{+} (\xi) = \sum_{i} \psi_{i}^{*} (\xi) \hat{a}_{i}^{+},}\tag{64.20}\label{eq:64.20}\end{equation*}
+其中的变量 \(\xi\) 可以看作参量. 根据以上所述的算符 \(\hat{a}_i, \hat{a}_i^+\), 可知算符 \(\hat{\psi}\) 使该系统的粒子总数减少一个, 算符 \(\hat{\psi}^+\) 则使它增加一个.
+
+容易证明算符 \(\hat{\psi}^{+}(\xi_{0})\) 在 \(\xi_0\) 点处产生一个粒子. 因为算符 \(\hat{a}_{i}^{+}\) 的作用结果, 是产生一个处于 \(\psi_{i}(\xi)\) 态中的粒子. 根据这一点, 算符 \(\hat{\psi}^{+}(\xi_{0})\) 的作用结果, 是产生一个状态波函数\footnote{\(\delta(\xi-\xi_{0})\) 是下列乘积的简写}为 \(\sum \psi_{i}^{*}(\xi)\psi_{i}(\xi_{0}) = \delta(\xi -\xi_{0})\) 的粒子[根据公式\eqref{eq:5.12}], 这个粒子具有确定的坐标值(和确定的自旋值).
+
+算符 \(\hat{\psi}\) 的对易关系可根据 \(\hat{a}_i, \hat{a}_i^+\) 的关系立刻求得：
+\begin{equation*}\archiveformula{\hat{\psi} (\xi) \hat{\psi} (\xi^{\prime}) - \hat{\psi} (\xi^{\prime}) \hat{\psi} (\xi) = 0,}\tag{64.21}\label{eq:64.21}\end{equation*}
+\begin{equation*}\archiveformula{\hat{\psi} (\xi) \hat{\psi}^{+} (\xi^{\prime}) - \hat{\psi}^{+} (\xi^{\prime}) \hat{\psi} (\xi) = \sum_{i} \psi_{i} (\xi) \psi_{i}^{*} (\xi^{\prime}) = \delta(\xi - \xi^{\prime}).}\tag{64.22}\label{eq:64.22}\end{equation*}
+
+二次量子化算符 \(\hat{F}^{(1)}\) 可用算符 \(\psi\) 表成
+\begin{equation*}\archiveformula{\hat{F}^{(1)} = \int \hat{\psi}^{+} (\xi) \hat{f}^{(1)} \hat{\psi} (\xi) d \xi ,}\tag{64.23}\label{eq:64.23}\end{equation*}
+其中的算符 \(\hat{f}^{(1)}\) 应该理解为作用在 \(\hat{\psi} (\xi)\) 中含有参量 \(\xi\) 的函数上. 这是因为如把\eqref{eq:64.20}的 \(\hat{\psi}\) 和 \(\hat{\psi}^{+}\) 代入上式并用定义\eqref{eq:64.3}，我们又回到\eqref{eq:64.13}式. 同样，\eqref{eq:64.15}式变成
+\begin{equation*}\archiveformula{\hat{F}^{(2)} = \frac{1}{2} \iint \hat{\psi}^{+} (\xi) \hat{\psi}^{+} (\xi^{\prime}) \hat{f}^{(2)} \hat{\psi} (\xi^{\prime}) \hat{\psi} (\xi) d \xi d \xi^{\prime}.}\tag{64.24}\label{eq:64.24}\end{equation*}
+
+特别是,系统的哈密顿量可用算符 \(\hat{\psi}\) 表成
+\begin{equation*}\archiveformula{\begin{array}{l} \hat{H} = \int \left\{- \frac{\hbar^{2}}{2 m} \hat{\psi}^{+} (\xi) \nabla^{2} \hat{\psi} (\xi) + \hat{\psi}^{+} (\xi) U^{(1)} (\xi) \hat{\psi} (\xi) \right\} d \xi + \\ + \frac{1}{2} \iint \hat{\psi}^{+} (\xi^{\prime}) \hat{\psi}^{+} (\xi) U^{(2)} (\xi , \xi^{\prime}) \hat{\psi} (\xi^{\prime}) \hat{\psi} (\xi) d \xi d \xi^{\prime} + \dots . \end{array}}\tag{64.25}\label{eq:64.25}\end{equation*}
+
+仿效粒子处于 \(\psi\) 态的概率密度式 \(\psi^{*}\psi\) ，由算符 \(\hat{\psi}\) 组成的 \(\hat{\psi}^{+}(\xi)\hat{\psi}(\xi)\) 算符，称为粒子密度算符。下列积分
+\begin{equation*}\archiveformula{\psi = \sum a_{i} \psi_{i},}\end{equation*}
+
+\archivenote{\(\delta(x - x_0)\delta(y - y_0)\delta(z - z_0)\delta \sigma \sigma_0.\)}
+
+\archivenote{这是任意波函数展为完备函数组. 现在又被量子化了一次, 术语二次量子化方法一词即源出于此.}
+
+% Source PDF p. 241
+\begin{equation*}\archiveformula{\hat{N} = \int \hat{\psi}^{+} \hat{\psi} d \xi}\tag{64.26}\label{eq:64.26}\end{equation*}
+
+在二次量子化表述中代表系统的粒子总数算符. 这是因为, 把\eqref{eq:64.20}式的算符 \(\hat{\psi}\) 代入, 并应用波函数的正交归一化性质, 可得
+\begin{equation*}\archiveformula{\hat{N} = \sum \hat{\boldsymbol{a}}_{i}^{+} \hat{\boldsymbol{a}}_{i}.}\end{equation*}
+式中的每一项代表第 \(i\) 个态中的粒子数算符；根据\eqref{eq:64.9}式，其本征值等于占有数 \(N_{i}\) ，对所有的 \(N_{i}\) 求和后，就是系统中的粒子总数①.
+
+最后,如果系统是由几类不同的玻色子组成的,二次量子化方法中必须对每类粒子定义出 \(\hat{a}\) 和 \(\hat{a}^{+}\) 算符.属于不同类别的粒子算符显然是对易的.

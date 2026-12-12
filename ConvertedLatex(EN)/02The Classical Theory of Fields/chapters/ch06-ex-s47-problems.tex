@@ -1,0 +1,52 @@
+\archiveproblems{Problems}
+
+% Source PDF p. 124
+1. Determine the force exerted on a wall from which an incident plane electromagnetic wave is reflected (with reflection coefficient R).
+
+\noindent \textbf{Solution:} The force f acting on unit area of the wall is given by the flux of momentum through this area, i.e., it is the vector with components
+\begin{equation*}\archiveformula{f_{\alpha} = \sigma_{\alpha \beta} N_{\beta} + \sigma_{\alpha \beta}^{\prime} N_{\beta},}\end{equation*}
+where N is the vector normal to the surface of the wall, and \(\sigma_{\alpha\beta}\) and \(\sigma_{\alpha'\beta}'\) are the components of the energy-momentum tensors for the incident and reflected waves. Using \eqref{eq:47.6}, we obtain:
+\begin{equation*}\archiveformula{\mathbf{f} = W \mathbf{n} (\mathbf{N} \cdot \mathbf{n}) + W^{\prime} \mathbf{n}^{\prime} (\mathbf{N} \cdot \mathbf{n}^{\prime}).}\end{equation*}
+
+From the definition of the reflection coefficient, we have: \(W' = RW\). Also introducing the angle of incidence \(\theta\) (which is equal to the reflection angle) and writing out components, we find the normal force (“light pressure”)
+\begin{equation*}\archiveformula{f_{N} = W (1 + R) \cos^{2} \theta}\end{equation*}
+and the tangential force
+\begin{equation*}\archiveformula{f_{t} = W (1 - R) \sin \theta \cos \theta .}\end{equation*}
+
+2. Use the Hamilton–Jacobi method to find the motion of a charge in the field of a plane electromagnetic wave with vector potential \(\mathbf{A}[t-(x/c)]\).
+
+\noindent \textbf{Solution:} We write the Hamilton–Jacobi equation in four-dimensional form:
+\begin{equation*}\archiveformula{g^{i k} \left(\frac{\partial S}{\partial x^{i}} + \frac{e}{c} A_{i}\right) \left(\frac{\partial S}{\partial x^{k}} + \frac{e}{c} A_{k}\right) = m^{2} c^{2}.}\tag{1}\end{equation*}
+
+% Source PDF p. 125
+The fact that the field is a plane wave means that the \(A^{i}\) are functions of one independent variable, which can be written in the form \(\xi = k_{i} x^{i}\), where \(k^{i}\) is a constant four-vector with its square equal to zero, \(k_{i} k^{i} = 0\) (see the following section). We subject the potentials to the Lorentz condition
+\begin{equation*}\archiveformula{\frac{\partial A^{i}}{\partial x^{i}} = \frac{d A^{i}}{d \xi} k_{i} = 0;}\end{equation*}
+for the variables field this is equivalent to the condition \(A^{i}k_{i}=0\).
+
+We seek a solution of equation (1) in the form
+\begin{equation*}\archiveformula{S = - f_{i} x^{i} + F (\xi),}\end{equation*}
+where \(f^{i}=(f^{0},\mathbf{f})\) is a constant vector satisfying the condition \(f_{i}f^{i}=m^{2}c^{2}\) ( \(S=-f_{i}x^{i}\) is the solution of the Hamilton–Jacobi equation for a free particle with four-momentum \(p^{i}=f^{i}\) ). Substitution in (1) gives the equation
+\begin{equation*}\archiveformula{\frac{e^{2}}{c^{2}} A_{i} A^{i} - 2 \gamma \frac{d F}{d \xi} - \frac{2 e}{c} f_{i} A^{i} = 0,}\end{equation*}
+where the constant \(\gamma = k_{i} f^{i}\). Having determined F from this equation, we get
+\begin{equation*}\archiveformula{S = - f_{i} x^{i} - \frac{e}{c \gamma} \int f_{i} A^{i} d \xi + \frac{e^{2}}{2 \gamma c^{2}} \int A_{i} A^{i} d \xi .}\tag{2}\end{equation*}
+
+Changing to three-dimensional notation with a fixed reference frame, we choose the direction of propagation of the wave as the x axis. Then \(\xi = ct - x\), while the constant \(\gamma = f^{0} - f^{1}\). Denoting the two-dimensional vector \(f_{y}, f_{z}\) by k, we find from the condition \(f_{i}f^{i} = (f^{0})^{2} - (f^{1})^{2} - \kappa^{2} = m^{2}c^{2}\),
+\begin{equation*}\archiveformula{f^{0} + f^{1} = \frac{m^{2} c^{2} + \kappa^{2}}{\gamma},}\end{equation*}
+
+We choose the potentials in the gauge in which \(\phi = 0\), while \(\mathbf{A}(\xi)\) lies in the \(yz\) plane. Then equation (2) takes the form:
+\begin{equation*}\archiveformula{S = \kappa \cdot \mathbf{r} - \frac{\gamma}{2} (c t + x) - \frac{m^{2} c^{2} + \kappa^{2}}{2 \gamma} \xi + \frac{e}{c} \int \kappa \cdot \mathbf{A} d \xi - \frac{e^{2}}{2 \gamma c^{2}} \int \mathbf{A}^{2} d \xi .}\end{equation*}
+
+According to the general rules (Mechanics, § 47), to determine the motion we must equate the derivatives \(\partial S / \partial \kappa\), \(\partial S / \partial \gamma\) to certain new constants, which can be made to vanish by a suitable choice of the coordinate and time origins. We thus obtain the parametric equations in \(\xi\):
+\begin{equation*}\archiveformula{\begin{array}{c} y = \frac{1}{\gamma} \kappa_{y} \xi - \frac{e}{c \gamma} \int A_{y} d \xi , \qquad z = \frac{1}{\gamma} \kappa_{z} \xi - \frac{e}{c \gamma} \int A_{z} d \xi , \\ x = \frac{1}{2} \left(\frac{m^{2} c^{2} + \kappa^{2}}{\gamma^{2}} - 1\right) \xi - \frac{e}{c \gamma^{2}} \int \mathbf{k} \cdot \mathbf{A} d \xi + \frac{e^{2}}{2 \gamma^{2} c^{2}} \int \mathbf{A}^{2} d \xi , \qquad c t = \xi + x. \end{array}}\end{equation*}
+
+The generalized momentum \(\mathbf{P}=\mathbf{p}+(e/c)\mathbf{A}\) and the energy \(\varepsilon\) are found by differentiating the action with respect to the coordinates and the time; this gives:
+\begin{equation*}\archiveformula{\begin{array}{c} p_{y} = \kappa_{y} - \frac{e}{c} A_{y}, \quad p_{z} = \kappa_{z} - \frac{e}{c} A_{z}, \\ p_{x} = - \frac{\gamma}{2} + \frac{m^{2} c^{2} + \kappa^{2}}{2 \gamma} - \frac{e}{c \gamma} \mathbf{k} \cdot \mathbf{A} + \frac{e^{2}}{2 \gamma c^{2}} \mathbf{A}^{2}, \\ \mathcal{E} = (\gamma + p_{x}) c. \end{array}}\end{equation*}
+
+If we average these over the time, the terms of first degree in the periodic function \(\mathbf{A}(\xi)\) vanish. We assume that the reference system has been chosen so that the particle is at rest in it on the average, i.e. so that its averaged momentum is zero. Then
+\begin{equation*}\archiveformula{\kappa = 0, \quad \gamma^{2} = m^{2} c^{2} + e^{2} \overline{{{A^{2}}}}.}\end{equation*}
+
+% Source PDF p. 126
+The final formulas for determining the motion have the form:
+\begin{equation*}\archiveformula{\begin{array}{c} {x = \frac{e^{2}}{2 \gamma^{2} c^{2}} \int(\mathbf{A}^{2} - \overline{{{{\mathbf{A}^{2}}}}}) d \xi , \qquad y = - \frac{e}{c \gamma} \int A_{y} d \xi , \qquad z = - \frac{e}{c \gamma} \int A_{z} d \xi ,} \\ {c t = \xi + \frac{e^{2}}{2 \gamma^{2} c^{2}} \int(\mathbf{A}^{2} - \overline{{{{\mathbf{A}^{2}}}}}) d \xi ;} \\ {p_{x} = \frac{e^{2}}{2 \gamma c^{2}} (\mathbf{A}^{2} - \overline{{{{\mathbf{A}^{2}}}}}), \qquad p_{y} = - \frac{e}{c} A_{y}, \qquad p_{z} = - \frac{e}{c} A_{z},} \\ {\mathcal{E} = c \gamma + \frac{e^{2}}{2 \gamma c} (\mathbf{A}^{2} - \overline{{{{\mathbf{A}^{2}}}}}).} \end{array}}\tag{3}\end{equation*}
+
+(4)

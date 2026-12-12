@@ -1,0 +1,42 @@
+\setcounter{section}{2}\section{The thermodynamics of deformation}\label{sec:3}
+
+% Source PDF p. 18
+Let us consider some deformed body, and suppose that the deformation is changed in such a way that the displacement vector \(u_{i}\) changes by a small amount \(\delta u_{i}\); and let us determine the work done by the internal stresses in this change. Multiplying the force \(F_{i} = \partial \sigma_{ik} / \partial x_{k}\) by the displacement \(\delta u_{i}\) and integrating over the volume of the body, we have \(\int \delta R \,\allowbreak dV = \int(\partial \sigma_{ik} / \partial x_{k}) \delta u_{i} \,\allowbreak dV\), where \(\delta R\) denotes the work done by the internal stresses per unit volume. We integrate by parts, obtaining
+\begin{equation*}\archiveformula{\int \delta R \mathrm{d} V = \oint \sigma_{i k} \delta u_{i} \mathrm{d} f_{k} - \int \sigma_{i k} \frac{\partial \delta u_{i}}{\partial x_{k}} \mathrm{d} V.}\end{equation*}
+
+By considering an infinite medium which is not deformed at infinity, we make the surface of integration in the first integral tend to infinity; then \(\sigma_{ik}=0\) on the surface, and the integral is zero. The second integral can, by virtue of the symmetry of the tensor \(\sigma_{ik}\), be written
+\begin{equation*}\archiveformula{\begin{array}{r l} \int \delta R \mathrm{d} V & = - \frac{1}{2} \int \sigma_{i k} \left(\frac{\partial \delta u_{i}}{\partial x_{k}} + \frac{\partial \delta u_{k}}{\partial x_{i}}\right) \mathrm{d} V \\ & = - \frac{1}{2} \int \sigma_{i k} \delta \left(\frac{\partial u_{i}}{\partial x_{k}} + \frac{\partial u_{k}}{\partial x_{i}}\right) \mathrm{d} V \\ & = - \int \sigma_{i k} \delta u_{i k} \mathrm{d} V. \end{array}}\end{equation*}
+
+Thus we find
+\begin{equation*}\archiveformula{\delta R = - \sigma_{i k} \delta u_{i k}.}\tag{3.1}\label{eq:3.1}\end{equation*}
+
+This formula gives the work \(\delta R\) in terms of the change in the strain tensor. If the deformation of the body is fairly small, it returns to its original undeformed state when the external forces causing the deformation cease to act. Such deformations are said to be elastic. For large deformations, the removal of the external forces does not result in the total disappearance of the deformation; a residual deformation remains, so that the state of the body is not that which existed before the forces were applied. Such deformations are said to be plastic. In what follows we shall consider only elastic deformations.
+
+We shall also suppose that the process of deformation occurs so slowly that thermodynamic equilibrium is established in the body at every instant, in accordance with the external conditions. This assumption is almost always justified in practice. The process will then be thermodynamically reversible.
+
+In what follows we shall take all such thermodynamic quantities as the entropy S, the internal energy E, etc., relative to unit volume of the body,\footnote{The following remark should be made here. Strictly speaking, the unit volumes before and after the deformation should be distinguished, since they in general contain different amounts of matter. We shall always relate the thermodynamic quantities to unit volume of the undeformed body, i.e. to the amount of matter therein, which may occupy a different volume after the deformation. Accordingly, the total energy of the body, for example, is obtained by integrating \(\delta\) over the volume of the undeformed body.} and not relative to unit mass as in fluid mechanics, and denote them by the corresponding capital letters.
+
+% Source PDF p. 19
+An infinitesimal change \(dE\) in the internal energy is equal to the difference between the heat acquired by the unit volume considered and the work dR done by the internal stresses. The amount of heat is, for a reversible process, TdS, where T is the temperature. Thus \(dE = TdS - dR\); with dR given by \eqref{eq:3.1}, we obtain
+\begin{equation*}\archiveformula{\mathrm{d} \mathcal{E} = T \mathrm{d} S + \sigma_{i k} \mathrm{d} u_{i k}.}\tag{3.2}\label{eq:3.2}\end{equation*}
+
+This is the fundamental thermodynamic relation for deformed bodies.
+
+In hydrostatic compression, the stress tensor is \(\sigma_{ik} = -p\delta_{ik}\) \eqref{eq:2.5}. Then \(\sigma_{ik} du_{ik} = -p\delta_{ik} du_{ik} = -p du_{ii}\). We have seen, however (cf. \eqref{eq:1.6}), that the sum \(u_{ii}\) is the relative volume change due to the deformation. If we consider unit volume, therefore, \(u_{ii}\) is simply the change in that volume, and \(du_{ii}\) is the volume element dV. The thermodynamic relation then takes its usual form
+\begin{equation*}\archiveformula{\mathrm{d} \mathcal{E} = T \mathrm{d} S - p \mathrm{d} V.}\end{equation*}
+
+Introducing the free energy of the body, \(F = E - TS\), we find the form
+\begin{equation*}\archiveformula{\mathrm{d} F = - S \mathrm{d} T + \sigma_{i k} \mathrm{d} u_{i k}}\tag{3.3}\label{eq:3.3}\end{equation*}
+of the relation \eqref{eq:3.2}. Finally, the thermodynamic potential \(\Phi\) is defined as
+\begin{equation*}\archiveformula{\Phi = \mathcal{E} - T S - \sigma_{i k} u_{i k} = F - \sigma_{i k} u_{i k}.}\tag{3.4}\label{eq:3.4}\end{equation*}
+
+This is a generalisation of the usual expression \(\Phi = \mathcal{E} - TS + pV.\dagger\) Substituting \eqref{eq:3.4} in \eqref{eq:3.3}, we find
+\begin{equation*}\archiveformula{\mathrm{d} \Phi = - S \mathrm{d} T - u_{i k} \mathrm{d} \sigma_{i k}.}\tag{3.5}\label{eq:3.5}\end{equation*}
+
+The independent variables in \eqref{eq:3.2} and \eqref{eq:3.3} are respectively S, \(u_{ik}\) and T, \(u_{ik}\). The components of the stress tensor can be obtained by differentiating E or F with respect to the components of the strain tensor, for constant entropy S or temperature T respectively:
+\begin{equation*}\archiveformula{\sigma_{i k} = (\partial \mathcal{E} / \partial u_{i k})_{S} = (\partial F / \partial u_{i k})_{T}.}\tag{3.6}\label{eq:3.6}\end{equation*}
+
+Similarly, by differentiating \(\Phi\) with respect to the components \(\sigma_{ik}\), we can obtain the components \(u_{ik}\):
+\begin{equation*}\archiveformula{u_{i k} = - \left(\partial \Phi / \partial \sigma_{i k}\right)_{T}.}\tag{3.7}\label{eq:3.7}\end{equation*}
+
+\archivenote{\(\dagger\) For hydrostatic compression, the expression \eqref{eq:3.4} becomes \(\Phi = F + pu_{ii} = F + p(V - V_0)\), where \(V - V_0\) is the volume change resulting from the deformation. Hence we see that the definition of \(\Phi\) used here differs by a term \(-pV_0\) from the usual definition \(\Phi = F + pV\).}

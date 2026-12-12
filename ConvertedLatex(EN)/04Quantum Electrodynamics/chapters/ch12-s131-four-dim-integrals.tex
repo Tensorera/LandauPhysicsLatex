@@ -1,0 +1,89 @@
+\setcounter{section}{130}\section{Calculation of integrals over four-dimensional regions}\label{sec:131}
+
+% Source PDF p. 606
+We shall now give some rules and formulae that are useful in the calculation of integrals arising in the theory of radiative corrections.
+
+The typical form of integral corresponding to a Feynman diagram is
+\begin{equation*}\archiveformula{\int \frac{f (k) d^{4} k}{a_{1} a_{2} \dots a_{n}},}\tag{131.1}\label{eq:131.1}\end{equation*}
+where \(a_{1}, a_{2}, \ldots\) are second-degree polynomials in the 4-vector k, \(f(k)\) is a polynomial of some degree \(n'\), and the integration is over the whole of four-dimensional k-space.
+
+A convenient method for calculating such integrals, due to Feynman (1949), is based on an initial transformation or parametrization of the integrand by the use of further integrations with respect to auxiliary variables \(\xi_{1}, \xi_{2}, \ldots\):
+\begin{equation*}\archiveformula{\frac{1}{a_{1} a_{2} \dots a_{n}} = (n - 1)! \int_{0}^{1} d \xi_{1} \dots \int_{0}^{1} d \xi_{n} \frac{\delta(\xi_{1} + \xi_{2} + \cdots + \xi_{n} - 1)}{(a_{1} \xi_{1} + a_{2} \xi_{2} + \cdots + a_{n} \xi_{n})^{n}}.}\tag{131.2}\label{eq:131.2}\end{equation*}
+
+This transformation replaces the \(n\) different quadratics in the denominator by the \(n\) th power of a single quadratic polynomial.
+
+Eliminating the delta function by integrating over \(d\xi_{n}\) and using new variables defined by
+\begin{equation*}\archiveformula{\begin{array}{r l} \xi_{1} = x_{n - 1}, & \xi_{2} = x_{n - 2} - x_{n - 1}, \dots , \xi_{n - 1} = x_{1} - x_{2}, \\ & \xi_{1} + \xi_{2} + \dots + \xi_{n - 1} = x_{1}, \end{array}}\end{equation*}
+% Source PDF p. 607
+we get as an equivalent form of \eqref{eq:131.2}
+\begin{equation*}\archiveformula{\begin{array}{l} \frac{1}{a_{1} a_{2} \dots a_{n}} = (n - 1)! \int_{0}^{1} d x_{1} \int_{0}^{x_{1}} d x_{2} \dots \int_{0}^{x_{n - 2}} d x_{n - 1} \times \\ \times \frac{1}{[ a_{1} x_{n - 1} + a_{2} (x_{n - 2} - x_{n - 1}) + \cdots + a_{n} (1 - x_{1}) ]^{n}}. \end{array}}\tag{131.3}\label{eq:131.3}\end{equation*}
+
+When \(n = 2\), this formula becomes
+\begin{equation*}\archiveformula{\frac{1}{a_{1} a_{2}} = \int_{0}^{1} \frac{d x}{[ a_{1} x + a_{2} (1 - x) ]^{2}},}\tag{131.4}\label{eq:131.4}\end{equation*}
+as can be easily verified. For any value of \(n\), the formula can be proved by induction: on carrying out the integration over \(dx_{n-1}\) in \eqref{eq:131.3}, we get on the right-hand side the difference of two \((n - 2)\) -fold integrals of the same form. If the formula is assumed valid for these, we have
+\begin{equation*}\archiveformula{\frac{1}{a_{1} - a_{2}} \left[ \frac{1}{a_{2} a_{3} \dots a_{n}} - \frac{1}{a_{1} a_{3} \dots a_{n}} \right],}\end{equation*}
+which is equal to the left-hand side of \eqref{eq:131.3}.
+
+By differentiating \eqref{eq:131.3} with respect to \(a_1\), \(a_2\), etc., we can derive similar formulae which can be used for the parametrization of integrals whose denominators contain any of the polynomials in powers above the first.
+
+The divergent integrals are regularized by subtracting from them other integrals of similar form. To determine the difference, it may be convenient first to transform the difference of the integrands (each of which is already transformed by means of \eqref{eq:131.2} ) as follows:
+\begin{equation*}\archiveformula{\frac{1}{a^{n}} - \frac{1}{b^{n}} = - \int_{0}^{1} \frac{n (a - b) d z}{[ (a - b) z + b ]^{n + 1}}.}\tag{131.5}\label{eq:131.5}\end{equation*}
+
+After the application of \eqref{eq:131.3}, the four-dimensional integration in \eqref{eq:131.1} becomes
+\begin{equation*}\archiveformula{\int \frac{f (k) d^{4} k}{[ (k - l)^{2} - \alpha^{2} ]^{n}},}\tag{131.6}\label{eq:131.6}\end{equation*}
+where \(l\) is a 4-vector and \(\alpha^2\) is a scalar, both of these depending on the parameters \(x_1, \ldots, x_{n-1}\); the scalar \(\alpha^2\) will be assumed positive.
+
+If the integral \eqref{eq:131.6} converges, we can make the change of variables \(k - l \to k\) (a shift of the origin), which gives (with a different function \(f(k)\) )
+\begin{equation*}\archiveformula{\int \frac{f (k) d^{4} k}{(k^{2} - \alpha^{2})^{n}},}\tag{131.7}\label{eq:131.7}\end{equation*}
+% Source PDF p. 608
+the denominator now involving only the square \(k^2\). In the numerator we need only consider scalar functions \(f = F(k^2)\): for integrals having numerators of any other form,
+\begin{equation*}\archiveformula{\int \frac{k^{\mu} F (k^{2}) d^{4} k}{(k^{2} - \alpha^{2})^{n}} = 0,}\tag{131.8}\label{eq:131.8}\end{equation*}
+\begin{equation*}\archiveformula{\int \frac{k^{\mu} k^{\nu} F (k^{2}) d^{4} k}{(k^{2} - \alpha^{2})^{n}} = \frac{1}{4} g^{\mu \nu} \int \frac{k^{2} F (k^{2}) d^{4} k}{(k^{2} - \alpha^{2})^{n}},}\tag{131.9}\label{eq:131.9}\end{equation*}  \begin{equation*}\archiveformula{\begin{aligned} &\int \frac{k^{\mu} k^{\nu} k^{\rho} k^{\sigma} F (k^{2}) d^{4} k}{(k^{2} - \alpha^{2})^{n}} \\ &= \frac{1}{24} (g^{\mu \nu} g^{\rho \sigma} + g^{\mu \rho} g^{\nu \sigma} + g^{\mu \sigma} g^{\nu \rho}) \int \frac{(k^{2})^{2} F (k^{2}) d^{4} k}{(k^{2} - \alpha^{2})^{n}} \end{aligned}}\tag{131.10}\label{eq:131.10}\end{equation*}
+and so on, as is evident from symmetry on integration over all directions of \(k\).
+
+In the original integral \eqref{eq:131.1}, each of the factors \(a_1, a_2, \ldots\) in the denominator has (as a function of \(k_0\) ) two zeros, which are avoided in the integration over \(dk_0\) according to the general rule (\hyperref[sec:75]{\S~75}). After the transformation to the form \eqref{eq:131.7}, the 2n simple poles of the integrand are replaced by two poles of order n, which are avoided according to the same rule (path C in \hyperref[fig:25]{Fig. 25}). By moving the contour of integration as shown by the arrows, it can be converted to the imaginary axis in the \(k_0\) plane (path \(C'\) ). Thus the variable \(k_0\) is replaced by \(ik_0'\) with \(k_0'\) real. Then, writing also \(k'\) for k, we have
+\begin{equation*}\archiveformula{\boldsymbol{k}^{2} = \boldsymbol{k}_{0}^{2} - \mathbf{k}^{2} \rightarrow - \left(\boldsymbol{k}_{0}^{\prime 2} + \mathbf{k}^{\prime 2}\right) = - \boldsymbol{k}^{\prime 2},}\tag{131.11}\label{eq:131.11}\end{equation*}
+where \(k'\) is a 4-vector in the Euclidean metric; and
+\begin{equation*}\archiveformula{d^{4} k \rightarrow i d^{4} k^{\prime} = i k^{\prime 2} d (\frac{1}{2} k^{\prime 2}) d \Omega ,}\end{equation*}
+where \(d\Omega\) is an element of four-dimensional solid angle. The integration over \(d\Omega\) gives \(2\pi^2\) (see Fields, \hyperref[sec:111]{\S~111}), and so
+\begin{equation*}\archiveformula{d^{4} k \rightarrow i \pi^{2} k^{\prime 2} d (k^{\prime 2}).}\tag{131.12}\label{eq:131.12}\end{equation*}
+
+\phantomsection\label{fig:25}\archiveimage{0.371}{p0608-2284.jpg}\archivecaption{FIG. 25.}
+
+% Source PDF p. 609
+Putting \({k'}^2 = z\), we have finally
+\begin{equation*}\archiveformula{\int \frac{F (k^{2}) d^{4} k}{(k^{2} - \alpha^{2})^{n}} = (- 1)^{n} i \pi^{2} \int_{0}^{\infty} \frac{F (- z) z d z}{(z + \alpha^{2})^{n}}.}\tag{131.13}\label{eq:131.13}\end{equation*}
+
+In particular,
+\begin{equation*}\archiveformula{\int \frac{d^{4} k}{(k^{2} - \alpha^{2})^{n}} = \frac{(- 1)^{n} i \pi^{2}}{\alpha^{2 (n - 2)} (n - 1) (n - 2)}.}\tag{131.14}\label{eq:131.14}\end{equation*}
+
+The logarithmically divergent part of the integrals \eqref{eq:131.7} can be separated as
+\begin{equation*}\archiveformula{\int \frac{d^{4} k}{[ (k - l)^{2} - \alpha^{2} ]^{2}}.}\tag{131.15}\label{eq:131.15}\end{equation*}
+
+It is easily seen that in an integral of this type we can replace \(k\) by \(k + l\): the difference is
+\begin{equation*}\archiveformula{\int \left\{\frac{1}{[ (k - l)^{2} - \alpha^{2} ]^{2}} - \frac{1}{(k^{2} - \alpha^{2})^{2}} \right\} d^{4} k}\end{equation*}
+and is a convergent integral, so that the change \(k \rightarrow k + l\) is certainly permissible in this integral. On doing so and also changing the sign of k, we get the same quantity with the opposite sign, and it must therefore be zero.
+
+A linearly divergent integral would have to have the form
+\begin{equation*}\archiveformula{\int \frac{k^{\mu} d^{4} k}{[ (k - l)^{2} - \alpha^{2} ]^{2}},}\tag{131.16}\label{eq:131.16}\end{equation*}
+but in fact such an integral is only logarithmically divergent: the integrand tends asymptotically to \(k^{\mu}/(k^{2})^{2}\) as \(k \to \infty\) and gives zero on averaging over directions. The change of origin, however, adds a constant to the integral \eqref{eq:131.16}. This can be shown for the infinitesimal change \(k \to k + \delta l\), by calculating the difference
+\begin{equation*}\archiveformula{\Delta^{\mu} = \int \left\{\frac{k^{\mu}}{[ (k - \delta l)^{2} - \alpha^{2} ]^{2}} - \frac{k^{\mu} + \delta l^{\mu}}{(k^{2} - \alpha^{2})^{2}} \right\} d^{4} k.}\tag{131.17}\label{eq:131.17}\end{equation*}
+
+As far as the first order in \(\delta l\),
+\begin{equation*}\archiveformula{\Delta^{\mu} = \int \left\{\frac{4 k^{\mu} (k \delta l)}{(k^{2} - \alpha^{2})^{3}} - \frac{\delta l^{\mu}}{(k^{2} - \alpha^{2})^{2}} \right\} d^{4} k.}\end{equation*}
+
+In the first term, averaging over directions replaces the numerator by \(k^{2}\delta l^{\mu}\) (cf. \eqref{eq:131.9}), and hence †
+\begin{equation*}\archiveformula{\Delta^{\mu} = \alpha^{2} \delta l^{\mu} \int \frac{d^{4} k}{(k^{2} - \alpha^{2})^{3}} = - \frac{1}{2} i \pi^{2} \delta l^{\mu}.}\tag{131.18}\label{eq:131.18}\end{equation*}
+
+† The corresponding result for finite l can be obtained by more laborious calculations.
+
+% Source PDF p. 610
+In the final expressions for the radiative corrections there is frequently a transcendental function defined by the integral
+\begin{equation*}\archiveformula{F (\xi) = \int_{0}^{\xi} \frac{\log (1 + x)}{x} d x,}\tag{131.19}\label{eq:131.19}\end{equation*}
+sometimes called Spence's function. Some of its properties (given here for reference) are
+\begin{equation*}\archiveformula{F (\xi) + F (1 / \xi) = \frac{1}{6} \pi^{2} + \frac{1}{2} \log^{2} \xi ,}\tag{131.20}\label{eq:131.20}\end{equation*}
+\begin{equation*}\archiveformula{F (- \xi) + F (- 1 + \xi) = - \frac{1}{6} \pi^{2} + \log \xi \log (1 - \xi),}\tag{131.21}\label{eq:131.21}\end{equation*}
+\begin{equation*}\archiveformula{F (1) = \frac{1}{12} \pi^{2}, \quad F (- 1) = - \frac{1}{6} \pi^{2}.}\tag{131.22}\label{eq:131.22}\end{equation*}
+
+The expansion for small \(\xi\) is
+\begin{equation*}\archiveformula{F (\xi) = \xi - \frac{1}{4} \xi^{2} + \frac{1}{9} \xi^{3} - \frac{1}{16} \xi^{4} + \dots .}\tag{131.23}\label{eq:131.23}\end{equation*}

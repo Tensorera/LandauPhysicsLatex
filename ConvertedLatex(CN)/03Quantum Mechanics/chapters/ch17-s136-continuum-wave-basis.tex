@@ -1,0 +1,78 @@
+\setcounter{section}{135}\section{连续谱的波函数组}\label{sec:136}
+
+% Source PDF p. 530
+分析有心力场中的运动时(第五章)，我们所考虑的定态中，粒子具有确定的能量和确定的轨道角动量 \(l\) 及其分量 \(m\) 。这些离散谱的状态波函数 \((\psi_{nlm})\) 和连续谱的状态波函数 \((\psi_{klm}\) ，能量 \(\hbar^2 k^2 / 2m)\) 合起来组成一个完备组，任意的状态波函数可以用它展开。可是这组函数对散射理论中的问题并不适用。我们有另外一组方便的函数，其中的连续谱波函数具有特殊的渐近行为：在无穷远处成为一个平面波和一个出射球面波。这些态中的粒子具有确定的能量，但是没有确定的角动量及其分量。
+
+根据\eqref{eq:123.6}和\eqref{eq:123.8}，这样的波函数(我们把它记作 \(\psi_{k}^{(+)}\) )由下式给出：
+\begin{equation*}\archiveformula{\psi_{k}^{(+)} = \frac{1}{2 k} \sum_{l = 0}^{\infty} \mathrm{i}^{l} (2 l + 1) \mathrm{e}^{\mathrm{i} \delta_{l}} R_{k l} (r) \mathrm{P}_{l} \left(\frac{\boldsymbol{k} \cdot \boldsymbol{r}}{k r}\right).}\tag{136.1}\label{eq:136.1}\end{equation*}
+
+勒让德多项式的宗量写成 \(\cos \theta = k \cdot r / kr\) ，因此上式不存在\eqref{eq:123.6}式那样[式中的 \(z\) 轴是平面波的传播方向]的坐标轴的特殊选法问题。对矢量 \(k\) 取所有可能的值后，我们就得到一组波函数，现在来证明，它们是按连续谱的通常规则正交归一化的：
+\begin{equation*}\archiveformula{\int \psi_{k^{\prime}}^{(+) *} \psi_{k}^{(+)} \mathrm{d} V = (2 \pi)^{3} \delta(\boldsymbol{k}^{\prime} - \boldsymbol{k}).}\tag{136.2}\label{eq:136.2}\end{equation*}
+
+证明时\footnote{实质上, 只有 \(\psi_{k}^{(+)}\) 的正交性需要单独证明, 归一化可从函数的渐近式直接导出 (参考 \hyperref[sec:21]{\S~21}). 在这个意义下, \eqref{eq:136.2} 式的成立是明显的, 因为 \(r \to \infty\) 时这些函数中的非衰减项只有 \(\psi_{k}^{(+)} \approx e^{ik \cdot r}\).},我们注意到乘积 \(\psi_{k'}^{(+)*}\psi_{k}^{(+)}\) 可以表成以下乘积对 l 和 \(l'\) 的双重求和：
+\begin{equation*}\archiveformula{\mathrm{P}_{l} \left(\frac{\boldsymbol{k} \cdot \boldsymbol{r}}{k r}\right) \mathrm{P}_{l^{\prime}} \left(\frac{\boldsymbol{k}^{\prime} \cdot \boldsymbol{r}}{k^{\prime} r}\right).}\end{equation*}
+
+对 r 各个方向的积分可利用下式进行：
+\begin{equation*}\archiveformula{\int \mathrm{P}_{l} \left(\frac{\boldsymbol{k} \cdot \boldsymbol{r}}{k r}\right) \mathrm{P}_{l^{\prime}} \left(\frac{\boldsymbol{k}^{\prime} \cdot \boldsymbol{r}}{k^{\prime} r}\right) \mathrm{d} o = \delta_{l l^{\prime}} \frac{4 \pi}{2 l + 1} \mathrm{P}_{l} \left(\frac{\boldsymbol{k} \cdot \boldsymbol{k}^{\prime}}{k k^{\prime}}\right),}\tag{136.3}\label{eq:136.3}\end{equation*}
+
+参考数学附录(c.12)式. 留下
+\begin{equation*}\archiveformula{\begin{array}{r l} \int \psi_{k^{\prime}}^{(+)} * \psi_{k}^{(+)} \mathrm{d} V & = \frac{\pi}{k k^{\prime}} \sum_{l = 0}^{\infty} (2 l + 1) \mathrm{e}^{\mathrm{i} [ \delta_{l} (k) - \delta_{l} (k^{\prime}) ]} P_{l} (\cos \gamma) \times \\ & \quad \times \int_{0}^{\infty} R_{k^{\prime} l} (r) R_{k l} (r) r^{2} \mathrm{d} r \end{array}}\end{equation*}
+式中 \(\gamma\) 是 \(k\) 和 \(k'\) 的夹角. 但径向函数 \(R_{kl}\) 是按下式正交归一化的:
+\begin{equation*}\archiveformula{\int_{0}^{\infty} R_{k^{\prime} l} R_{k l} r^{2} \mathrm{d} r = 2 \pi \delta(k^{\prime} - k).}\end{equation*}
+
+% Source PDF p. 531
+因此可在这个积分式前的系数中令 \(k = k'\) ，再用\eqref{eq:124.3}式，我们得
+\begin{equation*}\archiveformula{\begin{array}{r l} \int \psi_{k^{\prime}}^{(+)} * \psi_{k}^{(+)} \mathrm{d} V & = \frac{2 \pi^{2}}{k^{2}} \delta(k^{\prime} - k) \sum_{l = 0}^{\infty} (2 l + 1) P_{l} (\cos \gamma) = \\ & = \frac{8 \pi^{2}}{k^{2}} \delta(k^{\prime} - k) \delta(1 - \cos \gamma). \end{array}}\end{equation*}
+
+上式右边当 \(k \neq k'\) 时为零，乘以 \(2\pi k^{2}\sin\gamma\mathrm{d}k\mathrm{d}\gamma/(2\pi)^{3}\) 再对整个 k 空间积分后得 1，这就证明了 \eqref{eq:136.2} 式.
+
+引进 \(\psi_{k}^{(+)}\) 函数组的同时，还可引进另一个函数组，它们对应于在无穷远处是一个平面波和一个人射球面波的态.我们把这些函数记作 \(\psi_{k}^{(-)}\) ，它们可从 \(\psi_{k}^{(+)}\) 直接得到：
+\begin{equation*}\archiveformula{\psi_{k}^{(-)} = \psi_{- k}^{(+) *}.}\tag{136.4}\label{eq:136.4}\end{equation*}
+
+由于 \(\mathrm{e}^{\mathrm{i}kr} / r\) （出射波）的复共轭为 \(\mathrm{e}^{-\mathrm{i}kr} / r\) （入射波），而平面波变成 \(\mathrm{e}^{-\mathrm{i}k\cdot r}\) ，因此，为了保留 \(k\) 的原有定义（平面波 \(\mathrm{e}^{\mathrm{i}k\cdot r}\) ），我们必须把 \(k\) 改成 \(-k\) ，如\eqref{eq:136.4}式所示。注意到
+\begin{equation*}\archiveformula{\mathrm{P}_{l} (- \cos \theta) = (- 1)^{l} \mathrm{P}_{l} (\cos \theta),}\end{equation*}
+
+由\eqref{eq:136.1}式得
+\begin{equation*}\archiveformula{\psi_{k}^{(-)} = \frac{1}{2 k} \sum_{l = 0}^{\infty} \mathrm{i}^{l} (2 l + 1) \mathrm{e}^{- \mathrm{i} \delta_{l}} R_{k l} (r) \mathrm{P}_{l} \left(\frac{\boldsymbol{k} \cdot \boldsymbol{r}}{k r}\right).}\tag{136.5}\label{eq:136.5}\end{equation*}
+
+库仑场的情形非常重要. 此时函数 \(\psi_{k}^{(+)}\) (和 \(\psi_{k}^{(-)}\) ) 可写成封闭式, 它可从 \eqref{eq:135.7} 式直接得到. 我们把抛物坐标表成
+\begin{equation*}\archiveformula{\frac{1}{2} k (\xi - \eta) = k z = \boldsymbol{k} \cdot \boldsymbol{r}, \quad k \eta = k (r - z) = k r - \boldsymbol{k} \cdot \boldsymbol{r}.}\end{equation*}
+
+因此对库仑斥力场有\footnote{采用库仑单位.}
+\begin{equation*}\archiveformula{\psi_{k}^{(+)} = \mathrm{e}^{- \pi / 2 k} \Gamma \left(1 + \frac{\mathrm{i}}{k}\right) \mathrm{e}^{\mathrm{i} k \cdot r} \mathrm{F} \left(- \frac{\mathrm{i}}{k}, 1, \mathrm{i} k r - \mathrm{i} k \cdot r\right),}\tag{136.6}\label{eq:136.6}\end{equation*}
+\begin{equation*}\archiveformula{\psi_{k}^{(-)} = \mathrm{e}^{- \pi / 2 k} \Gamma \left(1 - \frac{\mathrm{i}}{k}\right) \mathrm{e}^{\mathrm{i} k \cdot r} \mathrm{F} \left(\frac{\mathrm{i}}{k}, 1, - \mathrm{i} k r - \mathrm{i} k \cdot r\right).}\tag{136.7}\label{eq:136.7}\end{equation*}
+
+库仑引力场的波函数组可由上式中 \(k\) 和 \(r\) 的同时变号获得：
+\begin{equation*}\archiveformula{\psi_{k}^{(+)} = \mathrm{e}^{\pi / 2 k} \Gamma \left(1 - \frac{\mathrm{i}}{k}\right) \mathrm{e}^{\mathrm{i} k \cdot r} \mathrm{F} \left(\frac{\mathrm{i}}{k}, 1, \mathrm{i} k r - \mathrm{i} k \cdot r\right),}\tag{136.8}\label{eq:136.8}\end{equation*}
+\begin{equation*}\archiveformula{\psi_{k}^{(-)} = \mathrm{e}^{\pi / 2 k} \Gamma \left(1 + \frac{\mathrm{i}}{k}\right) \mathrm{e}^{\mathrm{i} k \cdot r} \mathrm{F} \left(- \frac{\mathrm{i}}{k}, 1, - \mathrm{i} k r - \mathrm{i} k \cdot r\right).}\tag{136.9}\label{eq:136.9}\end{equation*}
+
+库仑场对原点附近粒子运动的作用, 可用 \(\psi_{k}^{(+)}\) 或 \(\psi_{k}^{(-)}\) 的模量平方和自由运动波函数 \(\psi_{k} = e^{ik \cdot r}\) 的模量平方在 r = 0 点的比值来标志. 利用公式
+% Source PDF p. 532
+\begin{equation*}\archiveformula{\Gamma \left(1 + \frac{\mathrm{i}}{k}\right) \Gamma \left(1 - \frac{\mathrm{i}}{k}\right) = \frac{\mathrm{i}}{k} \Gamma \left(\frac{\mathrm{i}}{k}\right) \Gamma \left(1 - \frac{\mathrm{i}}{k}\right) = \frac{\pi}{k} \sinh \frac{\pi}{k},}\end{equation*}
+
+很易求出对斥力场有
+\begin{equation*}\archiveformula{\frac{\left| \psi_{k}^{(+)} (0) \right|^{2}}{\left| \psi_{k} \right|^{2}} = \frac{\left| \psi_{k}^{(-)} (0) \right|^{2}}{\left| \psi_{k} \right|^{2}} = \frac{2 \pi}{k \left(\mathrm{e}^{2 \pi / k} - 1\right)},}\tag{136.10}\label{eq:136.10}\end{equation*}
+
+对引力场有
+\begin{equation*}\archiveformula{\frac{\left| \psi_{k}^{(+)} (0) \right|^{2}}{\left| \psi_{k} \right|^{2}} = \frac{\left| \psi_{k}^{(-)} (0) \right|^{2}}{\left| \psi_{k} \right|^{2}} = \frac{2 \pi}{k \left(1 - e^{- 2 \pi / k}\right)}.}\tag{136.11}\label{eq:136.11}\end{equation*}
+
+\(\psi_{k}^{(+)}\) 和 \(\psi_{k}^{(-)}\) 函数组在连续谱微扰论的应用问题中起着重要的作用. 我们假定, 作为某个微扰 \(\hat{V}\) 的结果, 粒子在连续谱的状态间进行跃迁. 跃迁概率由以下矩阵元确定:
+\begin{equation*}\archiveformula{\int \psi_{f}^{*} \hat{V} \psi_{i} \mathrm{d} V.}\tag{136.12}\label{eq:136.12}\end{equation*}
+
+产生的问题是,究竟用波动方程的哪些解作为初态 \((\psi_{i})\) 和末态 \((\psi_{f})\) 波函数,以便求得的振幅针对粒子从无穷远处动量为 \(\hbar k\) 的态跃迁到无穷远处动量为 \(\hbar k'\) 的态\footnote{这种过程的一个例子是,一个电子和一个静止重核相碰并辐射一个光子,从而改变了它的能量和运动方向.微扰 \(\hat{V}\) 就是电子和辐射场的作用,核库仑场就是 \(\psi_{k}^{(*)}\) 和 \(\psi_{k}^{(-)}\) 借以定义的场 \(U\) (见卷4, \hyperref[sec:90]{\S~90}和\hyperref[sec:93]{\S~93}).另一个例子是电子和一个原子碰撞,同时伴随着原子的电离,见\hyperref[sec:148]{\S~148},题4.},我们来证明,它要求
+\begin{equation*}\archiveformula{\psi_{i} = \psi_{k}^{(+)}, \quad \psi_{f} = \psi_{k^{\prime}}^{(-)}.}\tag{136.13}\label{eq:136.13}\end{equation*}
+
+(A. Sommerfeld, 1931).
+
+如果我们不仅对微扰 \(\hat{V}\), 而且也对粒子运动所在的场 \(U(r)\) 来看一下怎样用微扰论求解的话, 这个问题就变得清楚了. 零级近似 (对 \(U\) 而言) 中, 矩阵元 \eqref{eq:136.12} 为
+\begin{equation*}\archiveformula{U_{k^{\prime} k} = \int \mathrm{e}^{- \mathrm{i} k^{\prime} \cdot r} \hat{U} \mathrm{e}^{\mathrm{i} k \cdot r} \mathrm{d} V}\end{equation*}
+
+在对 \(U\) 的高级近似中，这个积分改成一个级数，其中每一项是一个积分
+\begin{equation*}\archiveformula{\int \frac{U_{k^{\prime} k_{1}} U_{k_{1} k_{2}} \cdots U_{k_{n} k}}{\left(E_{k} - E_{k_{1}} + \mathrm{i} 0\right) \cdots \left(E_{k} - E_{k_{n}} + \mathrm{i} 0\right)} \mathrm{d}^{3} k_{1} \dots \mathrm{d}^{3} k_{n}}\end{equation*}
+
+(参考 \hyperref[sec:43]{\S~43} 和 \hyperref[sec:130]{\S~130}). 分子中含有对未微扰平面波而言的 (各级) 矩阵元, 积分则按同一个固定规则避开了所有的极点. 另一方面, 这个级数可以作为 \eqref{eq:136.12} 式的矩阵元而得到, 该式中的波函数 \(\psi_{i}\) 和 \(\psi_{f}\) 现在是对于场 \(U\) 而言的微扰论级数. 其结果一定等于许多积分之和, 并按同一规则避开了其中的所有极点. 这一事实表明, 在 \(\psi_{i}\) 和 \(\psi_{f}^{*}\) 的级数表式中, 必须按同样的规则避开各项中的极点. 可是, 如果具有这种规则的波函数是由微扰论解出的, 所得的解的渐近式中必须包含出射波(以及平面波). 换句话说, 形式为
+% Source PDF p. 533
+\begin{equation*}\archiveformula{\psi_{i} = \mathrm{e}^{\mathrm{i} k \cdot r}, \quad \psi_{f}^{*} = \mathrm{e}^{- \mathrm{i} k^{\prime} \cdot r}}\end{equation*}
+的零级近似(对 U 而言)波函数必须分别用波动方程的精确解 \(\psi_{k}^{(+)}\) 和 \(\psi_{-k'}^{(+)} = (\psi_{k'}^{(-)})^*\) 来代替. 这就证明了规则\eqref{eq:136.13}.
+
+取 \(\psi_{k}^{(-)}\) 为末态波函数还能用于从离散谱到连续谱的跃迁, 此时当然不存在怎样选 \(\psi_{i}\) 的问题.

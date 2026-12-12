@@ -1,0 +1,85 @@
+\archiveproblems{习题}
+
+% Source PDF p. 277
+1. 试求多重能级各组分的斯塔克分裂与 J 的关系.
+
+\noindent \textbf{解:} 此题的求解最好改变一下微扰次序; 先考虑没有精细结构的能级的斯塔克分裂, 然后再引进自旋轨道作用. 由于原子的自旋不和外电场作用, 对轨道角动量给定为 L 的能级讲来, 其斯塔克分裂可由\eqref{eq:76.2}式确定, 但是式中的 \(\hat{\alpha}_{ik}\) 应该通过算符 \(\hat{L}\) 表出，正如\eqref{eq:76.6}式的 \(\hat{\alpha}_{ik}\) 通过算符 \(\hat{J}\) 表出一样：
+% Source PDF p. 278
+\begin{equation*}\archiveformula{\hat{\alpha}_{i k} = a \delta_{i k} + b \left(\hat{\boldsymbol{L}}_{i} \hat{\boldsymbol{L}}_{k} + \hat{\boldsymbol{L}}_{k} \hat{\boldsymbol{L}}_{i} - \frac{2}{3} \delta_{i k} \hat{\boldsymbol{L}}^{2}\right).}\end{equation*}
+
+各处的指标 \(n\) 都已略去. 引入自旋轨道作用后的原子态应该用总角动量 \(J\) 标志. 把算符 \(\hat{\alpha}_{ik}\) 对具有某一给定 \(J\) 值的各态求平均 (但不对其分量 \(M_J\) 求平均), 这与 \hyperref[sec:75]{\S~75} 例题1中所作的平均, 在形式上完全一样. 结果又回到 \eqref{eq:76.6} 和 \eqref{eq:76.7} 式, 式中的 \(\alpha, \beta\) 常数可通过 \(a, b\) 常数表成:
+\begin{equation*}\archiveformula{\alpha = a, \quad \beta = b \frac{3 (\boldsymbol{J} \cdot \boldsymbol{L}) [ 2 (\boldsymbol{J} \cdot \boldsymbol{L}) - 1 ] - 2 J (J + 1) L (L + 1)}{J (J + 1) (2 J - 1) (2 J + 3)}.}\end{equation*}
+
+上式确定了分裂值与 \(J\) 的关系（当然不是与 \(L\) 和 \(S\) 的关系； \(L\) 和 \(S\) 是未分裂谱项的标志，常数 \(a\) 和 \(b\) 也和它们有关）.
+
+2. 试求双重能级（自旋 \(S = \frac{1}{2}\) ）在任意（非弱）电场中的分裂.
+
+\noindent \textbf{解:}如果分裂值不小于双重组分之间的间距,那么电场的微扰与自旋轨道作用必须同时加以考虑,亦即微扰算符为以下两项之和
+\begin{equation*}\archiveformula{\hat{V} = A \hat{\boldsymbol{S}} \cdot \hat{\boldsymbol{L}} - \frac{1}{2} \mathcal{E}^{2} \left\{a + 2 b \left[ \hat{L}_{z}^{2} - \frac{1}{3} L (L + 1) \right] \right\}}\end{equation*}
+
+[参考\eqref{eq:72.4}和上题]. 略去与分裂无关的常数项, 这个算符可改写成 [见\eqref{eq:29.11}]
+\begin{equation*}\archiveformula{\hat{V} = \frac{1}{2} A [ \hat{S}_{+} \hat{L}_{-} + \hat{S}_{-} \hat{L}_{+} + 2 \hat{S}_{z} \hat{L}_{z} ] - b \mathcal{E}^{2} \hat{L}_{z}^{2},}\end{equation*}
+
+对每个给定的 \(M \equiv M_J\) 值, 这个算符的本征值由久期方程的根所确定, 该方程由这个算符相对于 \(|M_L M_S\rangle = \left|M \mp \frac{1}{2},\allowbreak \pm \frac{1}{2}\right\rangle\) 诸态的矩阵元所组成. 按 \eqref{eq:27.12} 式我们有
+\begin{equation*}\archiveformula{\left\langle M - \frac{1}{2}, \frac{1}{2} \mid V \mid M - \frac{1}{2}, \frac{1}{2} \right\rangle = \frac{1}{2} A \left(M - \frac{1}{2}\right) - b \mathcal{E}^{2} \left(M - \frac{1}{2}\right)^{2},}\end{equation*}
+\begin{equation*}\archiveformula{\left\langle M + \frac{1}{2}, - \frac{1}{2} \mid V \mid M + \frac{1}{2}, - \frac{1}{2} \right\rangle = - \frac{1}{2} A \left(M + \frac{1}{2}\right) - b \mathcal{E}^{2} \left(M + \frac{1}{2}\right)^{2},}\end{equation*}
+\begin{equation*}\archiveformula{\left\langle M - \frac{1}{2}, \frac{1}{2} \mid V \mid M + \frac{1}{2}, - \frac{1}{2} \right\rangle = \frac{1}{2} A \sqrt{\left(L + M + \frac{1}{2}\right) \left(L - M + \frac{1}{2}\right)}.}\end{equation*}
+故能级移动(见 \hyperref[sec:39]{\S~39}. 例题1)为
+\begin{equation*}\archiveformula{\Delta E = - b \mathcal{E}^{2} M^{2} \pm \sqrt{\frac{1}{4} A^{2} \left(L + \frac{1}{2}\right)^{2} + b \mathcal{E}^{2} (b \mathcal{E}^{2} + A) M^{2}},}\tag{1}\end{equation*}
+式中略去了对双重能级的各个分裂组分全都相同的项. 这个公式(根号前带有正负号)适用于所有 \(|M| \leqslant L - \frac{1}{2}\) 的能级. 当 \(|M| = L + \frac{1}{2}\) 时只有一个 \(|M_L M_S\rangle\) 态,此时的能级移动由相应的对角矩阵元给出,即
+% Source PDF p. 279
+\begin{equation*}\archiveformula{\Delta E = \left(\frac{1}{2} A + b \mathcal{E}^{2}\right) \left(L + \frac{1}{2}\right) - b \mathcal{E}^{2} \left(L + \frac{1}{2}\right)^{2},}\tag{2}\end{equation*}
+
+这个结果等于根号前只取一种符号的(1)式.
+
+3. 试求轴对称电场中能级的四极矩分裂\footnote{这个问题对任意场而言, 见 \hyperref[sec:103]{\S~103}, 例题 6.}.
+
+\noindent \textbf{解:} 在对称于 z 轴的场内, 我们有
+\begin{equation*}\archiveformula{\frac{\partial^{2} \varphi}{\partial x^{2}} = \frac{\partial^{2} \varphi}{\partial y^{2}} \equiv a, \quad \frac{\partial^{2} \varphi}{\partial z^{2}} = - 2 a,}\end{equation*}
+
+其余的二级导数都等于零. 四极矩能量算符\eqref{eq:76.8}变成
+\begin{equation*}\archiveformula{\frac{a}{6} \left(\hat{Q}_{x x} + \hat{Q}_{y y} - 2 \hat{Q}_{z z}\right) = \frac{Q a}{2 J (2 J - 1)} \left(\hat{J}^{2} - 3 \hat{J}_{z}^{2}\right),}\end{equation*}
+
+把算符换成它们的本征值,便得能级移动
+\begin{equation*}\archiveformula{\Delta E = a \frac{Q}{2 J (2 J - 1)} [ J (J + 1) - 3 M_{J}^{2} ].}\end{equation*}
+
+4. 计算基态氢原子的极化率.
+
+\noindent \textbf{解:}由于 s 态的球对称性,极化张量是一个标量 \(\left(\alpha_{ik}=\alpha\delta_{ik}\right)\) 按\eqref{eq:76.5},我们有
+\begin{equation*}\archiveformula{\alpha = - 2 e^{2} \sum_{k}^{\prime} \frac{\left| z_{0 k} \right|^{2}}{E_{0} - E_{k}}.}\end{equation*}
+
+电子的偶极矩为 \(d_z = ez, E_0\) 为基态能量. 我们按下列定义引入辅助算符 \(\hat{b}\)
+\begin{equation*}\archiveformula{z = \frac{m}{\hbar} \frac{\mathrm{d} \hat{b}}{\mathrm{d} t},}\end{equation*}
+式中的 \(m\) 是电子质量. 则有 \(z_{0k} = \frac{\mathrm{i}m}{\hbar^2}(E_0 - E_k)b_{0k}\) 和
+\begin{equation*}\archiveformula{\alpha = \frac{2 \mathrm{i} m e^{2}}{\hbar^{2}} \sum_{k} z_{0 k} b_{k 0} = \frac{2 \mathrm{i} m e^{2}}{\hbar^{2}} (z b)_{00}.}\tag{1}\end{equation*}
+
+计算此式时, 只需知道 \(\hat{b}\) 作用于 \(\psi_{0}(r)\) 波函数后的结果.
+
+根据\eqref{eq:9.2}式，
+\begin{equation*}\archiveformula{z \psi_{0} = \frac{m}{\hbar} \frac{\mathrm{d} \hat{b}}{\mathrm{d} t} \psi_{0} = \frac{\mathrm{i} m}{\hbar} (\hat{H} \hat{b} - \hat{b} \hat{H}) \psi_{0},}\end{equation*}
+
+把 \(\hat{b}\psi_0\) 函数记作 \(b(r)\psi_0\) ，注意到 \(\psi_0\) 满足方程 \(\hat{H}\psi_0 = E_0\psi_0\) ，其中
+\begin{equation*}\archiveformula{\hat{H} = - \frac{\hbar^{2}}{2 m} \nabla^{2} + U (\boldsymbol{r}),}\end{equation*}
+
+% Source PDF p. 280
+我们得 \(b(\pmb{r})\) 的微分方程
+\begin{equation*}\archiveformula{\frac{1}{2} \psi_{0} \nabla^{2} b + \nabla b \cdot \nabla \psi_{0} = \mathrm{i} z \psi_{0},}\end{equation*}
+
+用 \(b = f(r)\cos \theta\) 代入（ \(\theta\) 是球坐标系中的极角，而 \(z = r\cos \theta\) ），上式化成
+\begin{equation*}\archiveformula{\frac{1}{2} f^{\prime \prime} + \frac{1}{r} f^{\prime} - \frac{1}{r^{2}} f + \frac{\psi_{0}^{\prime}}{\psi_{0}} f^{\prime} = \mathrm{i} r,}\tag{2}\end{equation*}
+
+上式之解必须满足 \(r \to 0\) 和 \(r \to \infty\) 时 \(f\psi_0\) 为有限的条件.
+
+对于基态氢原子, \(\psi_0 = \frac{1}{\sqrt{\pi}} \exp(-r / a_{\mathrm{B}}),\allowbreak a_{\mathrm{B}} = \hbar^2 / me^2\) 是玻尔半径. 满足上述条件的(2)式之解为 \(f = -\mathrm{i}ra_{\mathrm{B}}\left(a_{\mathrm{B}} + \frac{1}{2} r\right)\). 按(1)式现在可得①
+\begin{equation*}\archiveformula{\alpha = \frac{2 \mathrm{i}}{a_{\mathrm{B}}} (r f \cos^{2} \theta)_{00} = \frac{2 \mathrm{i}}{3 a_{\mathrm{B}}} (r f)_{00} = \frac{9}{2} a_{\mathrm{B}}^{3}.}\end{equation*}
+
+5. 在力程为 \(a\) 的势阱中, 计算一个束缚 \(\mathbf{s}\) 态电子的极化率, 已知 \(a\kappa \ll 1\) 而 \(\kappa = \sqrt{2m|E_0|} / \hbar, E_0\) 为电子结合能.
+
+\noindent \textbf{解:}根据条件 \(a\kappa \ll 1\) ，我们在计算 \((zb)_{00}\) 矩阵元时，可以略去阱内区域，而在整个空间采用阱外区的下列波函数：
+\begin{equation*}\archiveformula{\psi_{0} = \sqrt{\frac{\kappa}{2 \pi}} \frac{\mathrm{e}^{- \kappa r}}{r}}\end{equation*}
+
+(上式的归一化也采用了条件 \(a\kappa \ll 1\) ，见 \hyperref[sec:133]{\S~133}). 例题4中的(2)式现在变成
+\begin{equation*}\archiveformula{\frac{1}{2} f^{\prime \prime} - \kappa f^{\prime} - \frac{f}{r^{2}} = \mathrm{i} r.}\end{equation*}
+
+上式满足边界条件之解为 \(f = -\mathrm{i}r^2 / 2\kappa\) 。用上题(1)式，算出
+\begin{equation*}\archiveformula{\alpha = \frac{m e^{2}}{4 \hbar^{2} \kappa^{4}}.}\end{equation*}

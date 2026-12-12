@@ -1,0 +1,44 @@
+\archiveproblems{抛物线坐标}
+
+% Source PDF p. 170
+从柱坐标(用 \(\rho,\varphi,z\) 表示)到抛物线坐标 \(\xi,\eta,\varphi\) 的变换公式为
+\begin{equation*}\archiveformula{z = \frac{1}{2} (\xi - \eta), \quad \rho = \sqrt{\xi \eta}.}\tag{48.10}\label{eq:48.10}\end{equation*}
+
+坐标 \(\xi\) 和 \(\eta\) 取值范围是从零到 \(\infty\) ，容易证实， \(\xi\) 和 \(\eta\) 为常数的曲面是两族旋转抛物面（以 \(z\) 轴为对称轴）。引入球坐标中的半径
+\begin{equation*}\archiveformula{r = \sqrt{z^{2} + \rho^{2}} = \frac{1}{2} (\xi + \eta),}\tag{48.11}\label{eq:48.11}\end{equation*}
+
+关系式\eqref{eq:48.10}也可以写成另外一种形式
+\begin{equation*}\archiveformula{\xi = r + z, \quad \eta = r - z.}\tag{48.12}\label{eq:48.12}\end{equation*}
+
+下面我们用坐标 \(\xi, \eta, \varphi\) 写出质点的拉格朗日函数. 将\eqref{eq:48.10}对时间求导并代入用柱坐标表示的拉格朗日函数
+\begin{equation*}\archiveformula{L = \frac{m}{2} (\dot{\rho}^{2} + \rho^{2} \dot{\varphi}^{2} + \dot{z}^{2}) - U (\rho , \varphi , z)}\end{equation*}
+
+得
+\begin{equation*}\archiveformula{L = \frac{m}{8} (\xi + \eta) \left(\frac{\dot{\xi}^{2}}{\xi} + \frac{\dot{\eta}^{2}}{\eta}\right) + \frac{m}{2} \xi \eta \dot{\varphi}^{2} - U (\xi , \eta , \varphi).}\tag{48.13}\label{eq:48.13}\end{equation*}
+
+% Source PDF p. 171
+广义动量为
+\begin{equation*}\archiveformula{p_{\xi} = \frac{m}{4 \xi} (\xi + \eta) \dot{\xi}, \quad p_{\eta} = \frac{m}{4 \eta} (\xi + \eta) \dot{\eta}, \quad p_{\varphi} = m \xi \eta \dot{\varphi}.}\end{equation*}
+
+哈密顿函数为
+\begin{equation*}\archiveformula{H = \frac{2}{m} \frac{\xi p_{\xi}^{2} + \eta p_{\eta}^{2}}{\xi + \eta} + \frac{p_{\varphi}^{2}}{2 m \xi \eta} + U (\xi , \eta , \varphi).}\tag{48.14}\label{eq:48.14}\end{equation*}
+
+在这种坐标下,物理上有意义的分离变量情况相应于下列形式的势能
+\begin{equation*}\archiveformula{U = \frac{a (\xi) + b (\eta)}{\xi + \eta} = \frac{a (r + z) + b (r - z)}{2 r}.}\tag{48.15}\label{eq:48.15}\end{equation*}
+
+我们有关于 \(S_0\) 的方程
+\begin{equation*}\archiveformula{\frac{2}{m (\xi + \eta)} \left[ \xi \left(\frac{\partial S_{0}}{\partial \xi}\right)^{2} + \eta \left(\frac{\partial S_{0}}{\partial \eta}\right)^{2} \right] + \frac{1}{2 m \xi \eta} \left(\frac{\partial S_{0}}{\partial \varphi}\right)^{2} + \frac{a (\xi) + b (\eta)}{\xi + \eta} = E.}\end{equation*}
+
+循环坐标 \(\varphi\) 以 \(p_{\varphi}\varphi\) 的形式分离出来. 然后将方程乘以 \(m(\xi + \eta)\) 并重新组合各项, 得
+\begin{equation*}\archiveformula{2 \xi \left(\frac{\partial S_{0}}{\partial \xi}\right)^{2} + m a (\xi) - m E \xi + \frac{p_{\varphi}^{2}}{2 \xi} + 2 \eta \left(\frac{\partial S_{0}}{\partial \eta}\right)^{2} + m b (\eta) - m E \eta + \frac{p_{\varphi}^{2}}{2 \eta} = 0.}\end{equation*}
+
+令
+\begin{equation*}\archiveformula{S_{0} = p_{\varphi} \varphi + S_{1} (\xi) + S_{2} (\eta),}\end{equation*}
+可得两个方程
+\begin{equation*}\archiveformula{2 \xi \left(\frac{\mathrm{d} S_{1}}{\mathrm{d} \xi}\right)^{2} + m a (\xi) - m E \xi + \frac{p_{\varphi}^{2}}{2 \xi} = \beta ,}\end{equation*}
+\begin{equation*}\archiveformula{2 \eta \left(\frac{\mathrm{d} S_{2}}{\mathrm{d} \eta}\right)^{2} + m b (\eta) - m E \eta + \frac{p_{\varphi}^{2}}{2 \eta} = - \beta .}\end{equation*}
+
+积分可得
+\begin{equation*}\archiveformula{\begin{array}{r l} S = - E t + p_{\varphi} \varphi + \int \sqrt{\frac{m E}{2} + \frac{\beta}{2 \xi} - \frac{m a (\xi)}{2 \xi} - \frac{p_{\varphi}^{2}}{4 \xi^{2}}} \mathrm{d} \xi + \\ & \int \sqrt{\frac{m E}{2} - \frac{\beta}{2 \eta} - \frac{m b (\eta)}{2 \eta} - \frac{p_{\varphi}^{2}}{4 \eta^{2}}} \mathrm{d} \eta . \end{array}}\tag{48.16}\label{eq:48.16}\end{equation*}
+
+\(p_{\varphi}, \beta, E\) 是任意积分常数.

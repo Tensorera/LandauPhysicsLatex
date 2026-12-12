@@ -1,0 +1,68 @@
+\setcounter{section}{1}\section{The stress tensor}\label{sec:2}
+
+% Source PDF p. 14
+In a body that is not deformed, the arrangement of the molecules corresponds to a state of thermal equilibrium. All parts of the body are in mechanical equilibrium. This means that, if some portion of the body is considered, the resultant of the forces on that portion is zero.
+
+When a deformation occurs, the arrangement of the molecules is changed, and the body ceases to be in its original state of equilibrium. Forces therefore arise which tend to return the body to equilibrium. These internal forces which occur when a body is deformed are called internal stresses. If no deformation occurs, there are no internal stresses.
+
+The internal stresses are due to molecular forces, i.e. the forces of interaction between the molecules. An important fact in the theory of elasticity is that the molecular forces have a very short range of action. Their effect extends only to the neighbourhood of the molecule exerting them, over a distance of the same order as that between the molecules, whereas in the theory of elasticity, which is a macroscopic theory, the only distances considered are those large compared with the distances between the molecules. The range of action of the molecular forces should therefore be taken as zero in the theory of elasticity. We can say that the forces which cause the internal stresses are, as regards the theory of elasticity, “near-action” forces, which act from any point only to neighbouring points. Hence it follows that the forces exerted on any part of the body by surrounding parts act only on the surface of that part.
+
+The following reservation should be made here. The above asserioon is not valid in cases where the deformation of the body results in macroscopic electric fields in it (pyroelectric and piezoelectric bodies). We shall not discuss such bodies in this book, however.
+
+Let us consider the total force on some portion of the body. Firstly, this total force is equal to the sum of all the forces on all the volume elements in that portion of the body, i.e. it can be written as the volume integral \(\int F dV\), where F is the force per unit volume and \(F dV\) the force on the volume element dV. Secondly, the forces with which various parts of the portion considered act on one another cannot give anything but zero in the total resultant force, since they cancel by NEWTON's third law. The required total force can therefore be regarded as the sum of the forces exerted on the given portion of the body by the portions surrounding it. From above, however, these forces act on the surface of that portion, and so the resultant force can be represented as the sum of forces acting on all the surface elements, i.e. as an integral over the surface.
+
+% Source PDF p. 15
+Thus, for any portion of the body, each of the three components \(\int F_{i} dV\) of the resultant of all the internal stresses can be transformed into an integral over the surface. As we know from vector analysis, the integral of a scalar over an arbitrary volume can be transformed into an integral over the surface if the scalar is the divergence of a vector. In the present case we have the integral of a vector, and not of a scalar. Hence the vector \(F_{i}\) must be the divergence of a tensor of rank two, i.e. be of the form
+\begin{equation*}\archiveformula{F_{i} = \partial \sigma_{i k} / \partial x_{k}.}\tag{2.1}\label{eq:2.1}\end{equation*}
+
+Then the force on any volume can be written as an integral over the closed surface bounding that volume:†
+\begin{equation*}\archiveformula{\int F_{i} \mathrm{d} V = \int \frac{\partial \sigma_{i k}}{\partial x_{k}} \mathrm{d} V = \oint \sigma_{i k} \mathrm{d} f_{k},}\tag{2.2}\label{eq:2.2}\end{equation*}
+where \(df_{i}\) are the components of the surface element vector df, directed (as usual) along the outward normal.‡
+
+The tensor \(\sigma_{ik}\) is called the stress tensor. As we see from \eqref{eq:2.2}, \(\sigma_{ik}df_{k}\) is the ith component of the force on the surface element df. By taking elements of area in the planes of xy, yz, zx, we find that the component \(\sigma_{ik}\) of the stress tensor is the ith component of the force on unit area perpendicular to the \(x_{k}\) -axis. For instance, the force on unit area perpendicular to the x-axis, normal to the area (i.e. along the x-axis) is \(\sigma_{xx}\), and the tangential forces (along the y and z axes) are \(\sigma_{yx}\) and \(\sigma_{zx}\).
+
+The following remark should be made concerning the sign of the force \(\sigma_{ik}df_{k}\). The surface integral in \eqref{eq:2.2} is the force exerted on the volume enclosed by the surface by the surrounding parts of the body. The force which this volume exerts on the surface surrounding it is the same with the opposite sign. Hence, for example, the force exerted by the internal stresses on the surface of the body itself is \(-\oint\sigma_{ik}df_{k}\), where the integral is taken over the surface of the body and df is along the outward normal.
+
+Let us determine the moment of the forces on a portion of the body. The moment of the force F can be written as an antisymmetrical tensor of rank two, whose components are \(F_{i}x_{k}-F_{k}x_{i}\), where \(x_{i}\) are the co-ordinates of the point where the force is applied.† Hence the moment of the forces on the volume element dV is \((F_{ixk}-F_{k}x_{i})\mathrm{d}V\), and the moment of the forces on the whole volume is \(M_{ik}=\int(F_{ixk}-F_{k}x_{i})\mathrm{d}V\). Like the total force on any volume, this moment can be expressed as an integral over the surface bounding the volume. Substituting the expression \eqref{eq:2.1} for \(F_{i}\), we find
+
+\archivenote{† The integral over a closed surface is transformed into one over the volume enclosed by the surface by replacing the surface element \(df_{i}\) by the operator \(dV\partial/\partial x_{i}\).}
+
+\archivenote{\(\dagger\) Strictly speaking, to determine the total force on a deformed portion of the body we should integrate, not over the old co-ordinates \(x_{i}\), but over the co-ordinates \(x'_{i}\) of the points of the deformed body. The derivatives \eqref{eq:2.1} should therefore be taken with respect to \(x'_{i}\). However, in view of the smallness of the deformation, the derivatives with respect to \(x_{i}\) and \(x'_{i}\) differ only by higher-order quantities, and so the derivatives can be taken with respect to the co-ordinates \(x_{i}\).}
+
+% Source PDF p. 16
+\begin{equation*}\archiveformula{\begin{array}{c} M_{i k} = \int \left(\frac{\partial \sigma_{i l}}{\partial x_{l}} x_{k} - \frac{\partial \sigma_{k l}}{\partial x_{l}} x_{i}\right) \mathrm{d} V \\ = \int \frac{\partial(\sigma_{i l} x_{k} - \sigma_{k l} x_{i})}{\partial x_{l}} \mathrm{d} V - \int \left(\sigma_{i l} \frac{\partial x_{k}}{\partial x_{l}} - \sigma_{k l} \frac{\partial x_{i}}{\partial x_{l}}\right) \mathrm{d} V. \end{array}}\end{equation*}
+
+In the second term we use the fact that the derivative of a co-ordinate with respect to itself is unity, and with respect to another co-ordinate is zero (since the three co-ordinates are independent variables). Thus \(\partial x_{k}/\partial x_{l} = \delta_{kl}\), where \(\delta_{kl}\) is the unit tensor; the multiplication gives \(\sigma_{il}\delta_{kl} = \sigma_{ik},\allowbreak \sigma_{kl}\delta_{il} = \sigma_{ki}\). In the first term, the integrand is the divergence of a tensor; the integral can be transformed into one over the surface. The result is \(M_{ik} = \oint(\sigma_{il}x_{k} - \sigma_{kl}x_{i})\mathrm{d}f_{l} + \int(\sigma_{ki} - \sigma_{ik})\mathrm{d}V\). If \(M_{ik}\) is to be an integral over the surface only, the second term must vanish identically, i.e. we must have
+\begin{equation*}\archiveformula{\sigma_{i k} = \sigma_{k i}.}\tag{2.3}\label{eq:2.3}\end{equation*}
+
+Thus we reach the important result that the stress tensor is symmetrical. The moment of the forces on a portion of the body can then be written simply as
+\begin{equation*}\archiveformula{M_{i k} = \int(F_{i} x_{k} - F_{k} x_{i}) \mathrm{d} V = \oint (\sigma_{i l} x_{k} - \sigma_{k l} x_{i}) \mathrm{d} f_{l}.}\tag{2.4}\label{eq:2.4}\end{equation*}
+
+It is easy to find the stress tensor for a body undergoing uniform compression from all sides (hydrostatic compression). In this case a pressure of the same magnitude acts on every unit area on the surface of the body, and its direction is along the inward normal. If this pressure is denoted by p, a force \(-pdf_{i}\) acts on the surface element \(df_{i}\). This force, in terms of the stress tensor, must be \(\sigma_{ik}df_{k}\). Writing \(-pdf_{i} = -p\delta_{ik}df_{k}\), we see that the stress tensor in hydrostatic compression is
+\begin{equation*}\archiveformula{\sigma_{i k} = - p \delta_{i k}.}\tag{2.5}\label{eq:2.5}\end{equation*}
+
+Its non-zero components are simply equal to the pressure.
+
+In the general case of an arbitrary deformation, the non-diagonal components of the stress tensor are also non-zero. This means that not only a normal force but also tangential (shearing) stresses act on each surface element. These latter stresses tend to move the surface elements relative to each other.
+
+\archivenote{† The moment of the force F is defined as the vector product F X r, and we know from vector analysis that the components of a vector product form an antisymmetrical tensor of rank two as written here.}
+
+% Source PDF p. 17
+In equilibrium the internal stresses in every volume element must balance, i.e. we must have \(F_{i} = 0\). Thus the equations of equilibrium for a deformed body are
+\begin{equation*}\archiveformula{\partial \sigma_{i k} / \partial x_{k} = 0.}\tag{2.6}\label{eq:2.6}\end{equation*}
+
+If the body is in a gravitational field, the sum \(F + \rho g\) of the internal stresses and the force of gravity ( \(\rho g\) per unit volume) must vanish; \(\rho\) is the density\footnote{Strictly speaking, the density of a body changes when it is deformed. An allowance for this change, however, involves higher-order quantities in the case of small deformations, and is therefore unimportant.} and g the gravitational acceleration vector, directed vertically downwards. In this case the equations of equilibrium are
+\begin{equation*}\archiveformula{\partial \sigma_{i k} / \partial x_{k} + \rho g_{i} = 0.}\tag{2.7}\label{eq:2.7}\end{equation*}
+
+The external forces applied to the surface of the body (which are the usual cause of deformation) appear in the boundary conditions on the equations of equilibrium. Let P be the external force on unit area of the surface of the body, so that a force P df acts on a surface element df. In equilibrium, this must be balanced by the force \(-\sigma_{ik} df_k\) of the internal stresses acting on that element. Thus we must have \(P_i df - \sigma_{ik} df_k = 0\). Writing \(df_k = n_k df\), where n is a unit vector along the outward normal to the surface, we find
+\begin{equation*}\archiveformula{\sigma_{i k} n_{k} = P_{i}.}\tag{2.8}\label{eq:2.8}\end{equation*}
+
+This is the condition which must be satisfied at every point on the surface of a body in equilibrium.
+
+We shall derive also a formula giving the mean value of the stress tensor in a deformed body. To do so, we multiply equation \eqref{eq:2.6} by \(x_{k}\) and integrate over the whole volume:
+\begin{equation*}\archiveformula{\int \frac{\partial \sigma_{i l}}{\partial x_{l}} x_{k} \mathrm{d} V = \int \frac{\partial(\sigma_{i l} x_{k})}{\partial x_{l}} \mathrm{d} V - \int \sigma_{i l} \frac{\partial x_{k}}{\partial x_{l}} \mathrm{d} V = 0.}\end{equation*}
+
+The first integral on the right is transformed into a surface integral; in the second integral we put \(\partial x_{k}/\partial x_{l} = \delta_{kl}\). The result is \(\oint\sigma_{il}x_{k}\,df_{l}-\int\sigma_{ik}\,dV=0\). Substituting \eqref{eq:2.8} in the first integral, we find \(\oint P_{i}x_{k}\,df=\int\sigma_{ik}\,dV=V\bar{\sigma}_{ik}\), where V is the volume of the body and \(\bar{\sigma}_{ik}\) the mean value of the stress tensor. Since \(\sigma_{ik}=\sigma_{ki}\), this formula can be written in the symmetrical form
+\begin{equation*}\archiveformula{\bar{\sigma}_{i k} = (1 / 2 V) \oint \left(P_{i} x_{k} + P_{k} x_{i}\right) \mathrm{d} f.}\tag{2.9}\label{eq:2.9}\end{equation*}
+
+Thus the mean value of the stress tensor can be found immediately from the external forces acting on the body, without solving the equations of equilibrium.

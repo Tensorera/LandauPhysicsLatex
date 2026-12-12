@@ -1,0 +1,98 @@
+\setcounter{section}{4}\section{The continuous spectrum}\label{sec:5}
+
+% Source PDF p. 29
+All the relations given in §\hyperref[sec:3]{\S~3} and 4, describing the properties of the eigenfunctions of a discrete spectrum, can be generalized without difficulty to the case of a continuous spectrum of eigenvalues.
+
+Let \(f\) be a physical quantity having a continuous spectrum. We shall denote its eigenvalues by the same letter \(f\) simply, and the corresponding eigenfunctions by \(\Psi_f\). Just as an arbitrary wave function \(\Psi\) can be expanded in a series \eqref{eq:3.2} of eigenfunctions of a quantity having a discrete spectrum, it can also be expanded (this time as an integral) in terms of the complete
+% Source PDF p. 30
+set of eigenfunctions of a quantity with a continuous spectrum. This expansion has the form
+\begin{equation*}\archiveformula{\Psi (q) = \int a_{r} \Psi_{r} (q) \mathrm{d} f,}\tag{5.1}\label{eq:5.1}\end{equation*}
+where the integration is extended over the whole range of values that can be taken by the quantity f.
+
+The subject of the normalization of the eigenfunctions of a continuous spectrum is more complex than in the case of a discrete spectrum. The requirement that the integral of the squared modulus of the function should be equal to unity cannot here be satisfied, as we shall see below. Instead, we try to normalize the functions \(\Psi_f\) in such a way that \(|a|_{f}^{2}\) df is the probability that the physical quantity concerned, in the state described by the wave function \(\Psi\), has a value between \(f\) and \(f + df\). Since the sum of the probabilities of all possible values of \(f\) must be equal to unity, we have
+\begin{equation*}\archiveformula{\int | a_{r} |^{2} \mathrm{d} f = 1}\tag{5.2}\label{eq:5.2}\end{equation*}
+
+(similarly to the relation \eqref{eq:3.3} for a discrete spectrum).
+
+Proceeding in exactly the same way as in the derivation of formula \eqref{eq:3.5}, and using the same arguments, we can write, firstly,
+\begin{equation*}\archiveformula{\int \Psi \Psi^{*} d q = \int | a_{f} |^{2} d f}\end{equation*}
+and, secondly,
+\begin{equation*}\archiveformula{\int \Psi^{*} \Psi^{*} \mathrm{d} q = \iint a_{f}^{*} \Psi_{f}^{*} \Psi \mathrm{d} f \mathrm{d} q.}\end{equation*}
+
+By comparing these two expressions we find the formula which determines the expansion coefficients,
+\begin{equation*}\archiveformula{a_{f} = \int \Psi (q) \Psi_{f}^{*} (q) \mathrm{d} q,}\tag{5.3}\label{eq:5.3}\end{equation*}
+in exact analogy to \eqref{eq:3.5}.
+
+To derive the normalization condition, we now substitute \eqref{eq:5.1} in \eqref{eq:5.3}, and obtain
+\begin{equation*}\archiveformula{a_{f} = \int a_{f^{\prime}} (\int \Psi_{f^{\prime}} \Psi_{f}^{*} \mathrm{d} q) \mathrm{d} f^{\prime}.}\end{equation*}
+
+This relation must hold for arbitrary \(a_{f}\), and therefore must be satisfied identically. For this to be so, it is necessary that, first of all, the coefficient of \(a_{f}\) in the integrand (i.e. the integral \(\int \Psi_f' \Psi_f^* dq\) ) should be zero for all \(f' \neq f\). For \(f' = f\), this coefficient must become infinite (otherwise the integral over \(f'\) would vanish). Thus the integral \(\int \Psi_f' \Psi_f^* dq\) is a function of the difference \(f' - f\), which becomes zero for values of the argument different from zero and is infinite when the argument is zero. We denote this function by \(\delta(f' - f)\):
+\begin{equation*}\archiveformula{\int \Psi_{f} \Psi_{f}^{\bullet} d q = \delta(f^{\prime} - f).}\tag{5.4}\label{eq:5.4}\end{equation*}
+
+% Source PDF p. 31
+The manner in which the function \(\delta(f' - f)\) becomes infinite for \(f' - f = 0\) is determined by the fact that we must have
+\begin{equation*}\archiveformula{\int \delta(f^{\prime} - f) a_{f^{\prime}} \mathrm{d} f^{\prime} = a_{f}.}\end{equation*}
+
+It is clear that, for this to be so, we must have
+\begin{equation*}\archiveformula{\int \delta(f^{\prime} - f) \mathrm{d} f^{\prime} = 1.}\end{equation*}
+
+The function thus defined is called a delta function, and was first used in theoretical physics by P. A. M. Dirac. We shall write out once more the formulae which define it. They are
+\begin{equation*}\archiveformula{\delta(x) = 0 \text{   for   } x \neq 0, \quad \delta(0) = \infty ,}\tag{5.5}\label{eq:5.5}\end{equation*}
+while
+\begin{equation*}\archiveformula{\int_{- \infty}^{\infty} \delta(x) d x = 1.}\tag{5.6}\label{eq:5.6}\end{equation*}
+
+We can take as limits of integration any numbers such that x = 0 lies between them. If \(f(x)\) is some function continuous at x = 0, then
+\begin{equation*}\archiveformula{\int_{- \infty}^{\infty} \delta(x) f (x) d x = f (0).}\tag{5.7}\label{eq:5.7}\end{equation*}
+
+This formula can be written in the more general form
+\begin{equation*}\archiveformula{\int \delta(x - a) f (x) d x = f (a),}\tag{5.8}\label{eq:5.8}\end{equation*}
+where the range of integration includes the point \(x = a\), and \(f(x)\) is continuous at \(x = a\). It is also evident that
+\begin{equation*}\archiveformula{\delta(- x) = \delta(x),}\tag{5.9}\label{eq:5.9}\end{equation*}
+i.e. the delta function is even. Finally, writing
+\begin{equation*}\archiveformula{\int_{- \infty}^{\infty} \delta(\alpha x) d x = \int_{- \infty}^{\infty} \delta(y) \frac{d y}{| \alpha |} = \frac{1}{| \alpha |},}\end{equation*}
+we can deduce that
+\begin{equation*}\archiveformula{\delta(\alpha x) = (1 / | \alpha |) \delta(x),}\tag{5.10}\label{eq:5.10}\end{equation*}
+where \(\alpha\) is any constant.
+
+The formula \eqref{eq:5.4} gives the normalization rule for the eigenfunctions of a continuous spectrum; it replaces the condition \eqref{eq:3.6} for a discrete spectrum. We see that the functions \(\Psi_f\) and \(\Psi_{f'}\) with \(f \neq f'\) are, as before, orthogonal. However, the integrals of the squared moduli \(|\Psi_f|^2\) of the functions diverge for a continuous spectrum.
+
+The functions \(\Psi_{f}(q)\) satisfy still another relation similar to \eqref{eq:5.4}. To derive this, we substitute \eqref{eq:5.3} in \eqref{eq:5.1}, which gives
+\begin{equation*}\archiveformula{\Psi (q) = \int \Psi (q^{\prime}) (\int \Psi_{f}^{*} (q^{\prime}) \Psi_{f} (q) d f) d q^{\prime},}\end{equation*}
+whence we can at once deduce that we must have
+\begin{equation*}\archiveformula{\int \Psi_{f}^{*} (q^{\prime}) \Psi_{f} (q) d f = \delta(q^{\prime} - q).}\tag{5.11}\label{eq:5.11}\end{equation*}
+
+% Source PDF p. 32
+There is, of course, an analogous relation for a discrete spectrum:
+\begin{equation*}\archiveformula{\sum_{n} \Psi_{n}^{*} (q^{\prime}) \Psi_{n} (q) = \delta(q^{\prime} - q).}\tag{5.12}\label{eq:5.12}\end{equation*}
+
+Comparing the pair of formulae \eqref{eq:5.1}, \eqref{eq:5.4} with the pair \eqref{eq:5.3}, \eqref{eq:5.11}, we see that, on the one hand, the function \(\Psi(q)\) can be expanded in terms of the functions \(\Psi_f(q)\) with expansion coefficients \(a_f\) and, on the other hand, formula \eqref{eq:5.3} represents an entirely analogous expansion of the function \(a_f \equiv a(f)\) in terms of the functions \(\Psi_f*(q)\), while the \(\Psi(q)\) play the part of expansion coefficients. The function \(a(f)\), like \(\Psi(q)\), completely determines the state of the system; it is sometimes called a wave function in the \(f\) representation (while the function \(\Psi(q)\) is called a wave function in the \(q\) representation). Just as \(\left|\Psi(q)\right|^2\) determines the probability for the system to have coordinates lying in a given interval \(d_q\), so \(|a(f)|^2\) determines the probability for the values of the quantity \(f\) to lie in a given interval \(df\). On the one hand, the functions \(\Psi_f(q)\) are the eigenfunctions of the quantity \(f\) in the \(q\) representation; on the other hand, their complex conjugates are the eigenfunctions of the coordinate \(q\) in the \(f\) representation.
+
+Let \(\phi(f)\) be some function of the quantity \(f\), such that \(\phi\) and \(f\) are related in a one-to-one manner. Each of the functions \(\Psi_{f}(q)\) can then be regarded as an eigenfunction of the quantity \(\phi\). Here, however, the normalization of these functions must be changed: the eigenfunctions \(\Psi_{\phi}(q)\) of the quantity \(\phi\) must be normalized by the condition
+\begin{equation*}\archiveformula{\int \Psi_{\phi (f^{\prime})} \Psi_{\phi (f)}^{*} d q = \delta[ \phi (f^{\prime}) - \phi (f) ],}\end{equation*}
+whereas the functions \(\Psi_{f}\) are normalized by the condition \eqref{eq:5.4}. The argument of the delta function becomes zero only for \(f' = f\). As \(f'\) approaches \(f\), we have \(\phi(f') - \phi(f) = [\mathrm{d}\phi(f)/\mathrm{d}f] \cdot (f' - f)\). By \eqref{eq:5.10} we can therefore write\footnote{In general, if \(\phi(x)\) is some one-valued function (the inverse function need not be one-valued), we have}
+\begin{equation*}\archiveformula{\delta[ \phi (f^{\prime}) - \phi (f) ] = \frac{1}{| \mathrm{d} \phi (f) / \mathrm{d} f |} \delta(f^{\prime} - f).}\tag{5.13}\label{eq:5.13}\end{equation*}
+
+Comparing this with \eqref{eq:5.4}, we see that the functions \(\Psi_{\phi}\) and \(\Psi_{f}\) are related by
+\begin{equation*}\archiveformula{\Psi_{\phi (f)} = \frac{1}{\sqrt{| \mathrm{d} \phi (f) / \mathrm{d} f |}} \Psi_{f}.}\tag{5.14}\label{eq:5.14}\end{equation*}
+
+There are also physical quantities which in one range of values have a discrete spectrum, and in another a continuous spectrum. For the eigenfunctions of such a quantity all the relations derived in this and the previous sections are, of course, true. It need only be noted that the complete set of functions is formed by combining the eigenfunctions of both spectra.
+
+\archivenote{where \(\alpha_{i}\) are the roots of the equation \(\phi(x)=0\).}
+
+\begin{equation*}\archiveformula{\delta[\phi(x)] = \sum_i \frac{1}{|\phi'(\alpha_i)|}\delta(x-\alpha_i),}\tag{5.13a}\label{eq:5.13a}\end{equation*}
+
+% Source PDF p. 33
+Hence the expansion of an arbitrary wave function in terms of the eigenfunctions of such a quantity has the form
+\begin{equation*}\archiveformula{\Psi (q) = \sum_{n} a_{n} \Psi_{n} (q) + \int a_{f} \Psi_{f} (q) d f,}\tag{5.15}\label{eq:5.15}\end{equation*}
+where the sum is taken over the discrete spectrum and the integral over the whole continuous spectrum.
+
+The coordinate \(q\) itself is an example of a quantity having a continuous spectrum. It is easy to see that the operator corresponding to it is simply multiplication by \(q\). For, since the probability of the various values of the coordinate is determined by the square \(|\Psi(q)|^{2}\), the mean value of the coordinate is
+\begin{equation*}\archiveformula{\bar{q} = \int q | \Psi |^{2} d q \equiv \int \Psi^{*} q \Psi d q.}\end{equation*}
+
+Comparison of this with the definition \eqref{eq:3.8} of an operator shows that†
+\begin{equation*}\archiveformula{\hat{q} = q.}\tag{5.16}\label{eq:5.16}\end{equation*}
+
+The eigenfunctions of this operator must be determined, according to the usual rule, by the equation \(q\Psi_{q_0} = q_0\Psi_{q_0}\), where \(q_0\) temporarily denotes the actual values of the coordinate as distinct from the variable \(q\). Since this equation can be satisfied either by \(\Psi_{q_0} = 0\) or by \(q = q_0\), it is clear that the eigenfunctions which satisfy the normalization condition are
+\begin{equation*}\archiveformula{\Psi_{q_{0}} = \delta(q - q_{0}).}\tag{5.17}\label{eq:5.17}\end{equation*}
+
+\archivenote{\(\dagger\) In future we shall always, for simplicity, write operators which amount to multiplication by some quantity in the form of that quantity itself.}

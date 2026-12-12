@@ -1,0 +1,67 @@
+## 题面
+
+> [中文第 5 卷 · §117 · 第 1 题 · 原书 PDF 第 330 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch12-ex-s117-problems.tex) / [英文第 5 卷 · §117 · 第 1 题 · 原书 PDF 第 375 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch12-ex-s117-problems.tex)
+
+求三维理想费米气体在 $T=0$ 时密度涨落的低波数傅里叶分量的均方值 $\langle|\Delta n_{\mathbf k}|^2\rangle$，其中 $k=|\mathbf k|\ll p_{\mathrm F}/\hbar$，$p_{\mathrm F}$ 为费米动量。
+
+## 解答
+
+### 解题思路
+
+一个密度傅里叶分量把动量相差 $\hbar\mathbf k$ 的两个态联系起来。零温时，只有初态在费米球内、末态在球外的过程有贡献，因此积分化为两个平移的费米球之间的一块体积。
+
+### 从占据数到动量空间积分
+
+设 $V$ 为体积，$g$ 为自旋简并度，并规定
+
+$$
+\Delta n_{\mathbf k}=\frac1V\int_V
+e^{-i\mathbf k\cdot\mathbf r}\Delta n(\mathbf r)\,\mathrm d^3r.
+$$
+
+对非零波矢，密度算符的矩阵元连接同一自旋分量的 $\mathbf p$ 态和 $\mathbf p+\hbar\mathbf k$ 态。对密度分量的模平方取平均，每项的权重是初态有粒子、末态有空位的概率。写 $f_{\mathbf p}$ 为单个自旋态的占据数，有
+
+$$
+\left\langle|\Delta n_{\mathbf k}|^2\right\rangle
+=\frac gV\int
+f_{\mathbf p}\bigl(1-f_{\mathbf p+\hbar\mathbf k}\bigr)
+\frac{\mathrm d^3p}{(2\pi\hbar)^3}.
+$$
+
+零温下，$f_{\mathbf p}=1$ 当 $|\mathbf p|<p_{\mathrm F}$，球外为零。因而被积的占据因子恰在 $|\mathbf p|<p_{\mathrm F}$ 且 $|\mathbf p+\hbar\mathbf k|>p_{\mathrm F}$ 的区域内等于一。
+
+### 计算低波数下的有效体积
+
+取 $\mathbf k$ 方向为极轴，记 $q=\hbar k$，$\theta$ 为 $\mathbf p$ 与 $\mathbf k$ 的夹角。在费米面附近，动量平移所产生的径向位移为 $q\cos\theta$。所以在 $\cos\theta>0$ 的半球上，领先阶的有效壳层厚度为 $q\cos\theta$。对球面积分得到
+
+$$
+\mathcal V_p
+\simeq p_{\mathrm F}^2 q
+\int_0^{2\pi}\mathrm d\phi\int_0^{\pi/2}
+\cos\theta\sin\theta\,\mathrm d\theta
+=\pi p_{\mathrm F}^2q.
+$$
+
+代入方差，并用 $\bar n=g p_{\mathrm F}^3/(6\pi^2\hbar^3)$，得到
+
+$$
+\boxed{
+\left\langle|\Delta n_{\mathbf k}|^2\right\rangle
+\simeq\frac{\pi g k p_{\mathrm F}^2}{(2\pi)^3\hbar^2 V}
+=\frac{\bar n}{V}\frac{3\hbar k}{4p_{\mathrm F}}.
+}
+$$
+
+小 $k$ 时方差随 $k$ 线性趋于零，对应于能够跨越费米面的有效壳层随 $k$ 变薄。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The integrand in (117.9) is non-zero (and equal to unity) only at points where $\overline{n}_{p}=1$ , $n_{p+nk}=0$ , i.e. at points in a sphere of radius $p_{F}$ and also not in a similar sphere whose centre is shifted by $\hbar k$ . A calculation of the volume of this region when $\hbar k\ll p_{F}$ gives
+
+$$
+\begin{array}{r l} \left\langle | \varDelta n _ {k} | ^ {2} \right\rangle & = \pi g k p _ {F} ^ {2} / (2 \pi) ^ {3} \hbar^ {2} V \\ & = 3 k \hbar \bar {n} / 4 p _ {F} V. \end{array}
+$$
+
+---

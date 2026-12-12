@@ -1,0 +1,143 @@
+## 题面
+
+> [中文第 3 卷 · §127 · 第 1 题 · 原书 PDF 第 490 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch17-ex-s127-problems.tex) / [英文第 3 卷 · §127 · 第 1 题 · 原书 PDF 第 539 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch17-ex-s127-problems.tex)
+
+某有心势在足够远处具有 $U(r)=\alpha/r^n$ 的渐近形式，其中 $n>2$。求由这一远程势决定的准经典总散射截面。
+
+## 解答
+
+### 解题思路
+
+先由远程势求大角动量分波的相移，再找出 $|\delta_l|\sim1$ 的分波对应的碰撞参量。这个尺度既决定总截面的大小，也能用来判断主导散射是否发生在幂律势适用的区域。
+
+### 求相移与主导的碰撞参量
+
+设 $k$ 为入射波数，$v=\hbar k/m$ 为速度，$b=l/k$ 为大 $l$ 分波的碰撞参量。若 $b$ 已进入幂律势区且轨迹的偏转很小，则可将势对径向波数的影响展开到一阶。令 $z=\sqrt{r^2-b^2}$，得到
+
+$$
+\begin{aligned}
+\delta(b)
+&\simeq-\frac{m\alpha}{\hbar^2}
+\int_b^\infty\frac{\mathrm dr}{r^n\sqrt{k^2-l^2/r^2}}\\
+&=-\frac{\alpha}{\hbar v}\int_0^\infty
+\frac{\mathrm dz}{(b^2+z^2)^{n/2}}
+=-\frac{\alpha}{2\hbar v\,b^{n-1}}
+\frac{\sqrt{\pi}\,\Gamma((n-1)/2)}{\Gamma(n/2)}.
+\end{aligned}
+$$
+
+最后一步用 $t=z^2/b^2$，所得积分为 $\tfrac12 b^{1-n}B(\tfrac12,\tfrac{n-1}{2})$。记
+
+$$
+p=n-1,\qquad
+D=\frac{|\alpha|}{2\hbar v}
+\frac{\sqrt{\pi}\,\Gamma((n-1)/2)}{\Gamma(n/2)},
+\qquad b_*=D^{1/p}.
+$$
+
+于是 $|\delta(b)|=(b_*/b)^p$，即 $b=b_*$ 时相移的绝对值为 $1$。在 $kb_*\gg1$ 时，这一带包含许多分波。对固定的 $n$，在 $b_*$ 处，$|U|/E$ 和偏转角均为 $1/(kb_*)$ 的量级，所以相位积分可对势作一阶展开。计算截面时仍需保留完整的 $\sin^2\delta$。
+
+### 计算总截面
+
+将分波求和换成碰撞参量积分，并令 $u=D/b^p$、$s=2/p$，得到
+
+$$
+\sigma\simeq 8\pi\int_0^\infty b\sin^2(D/b^p)\,\mathrm db
+=\frac{8\pi}{p}D^s\,I_s,\qquad
+I_s=\int_0^\infty\frac{\sin^2u}{u^{1+s}}\,\mathrm du.
+$$
+
+因为 $0<s<2$，$I_s$ 在两端都收敛。为直接得到整个区间内的结果，写成 $\sin^2u=(1-\cos 2u)/2$，再用 $u^{-1-s}=\Gamma(1+s)^{-1}\int_0^\infty t^s e^{-tu}\,\mathrm dt$。先对 $u$ 积分，得
+
+$$
+\begin{aligned}
+I_s
+&=\frac{1}{2\Gamma(1+s)}
+\int_0^\infty t^s\left(\frac1t-\frac{t}{t^2+4}\right)\mathrm dt\\
+&=\frac{2^{s-1}}{\Gamma(1+s)}\int_0^\infty
+\frac{y^{s-1}}{1+y^2}\,\mathrm dy
+=\frac{2^{s-2}\pi}{\Gamma(1+s)\sin(\pi s/2)} .
+\end{aligned}
+$$
+
+第二行用了 $t=2y$。再令 $w=y^2$，最后的积分为 $\tfrac12 B(s/2,1-s/2)$。代回后得到对所有 $n>2$ 都可直接使用的形式
+
+$$
+\boxed{\displaystyle
+\sigma\simeq
+\frac{2\pi^2}{\Gamma(s)\sin(\pi s/2)}
+\left[
+\frac{\sqrt{\pi}\,\Gamma((n-1)/2)}{\Gamma(n/2)}
+\frac{|\alpha|}{\hbar v}
+\right]^s,\qquad s=\frac{2}{n-1}.
+}
+$$
+
+由伽玛函数反射公式，$1/[\Gamma(s)\sin(\pi s/2)]$ 也可写为 $2\Gamma(1-s)\cos(\pi s/2)/\pi$，在 $s=1$ 时取其极限。直接令 $n=3$、$s=1$，有
+
+$$
+\sigma\simeq \frac{2\pi^2|\alpha|}{\hbar v}.
+$$
+
+这一近似下，相移随 $\alpha$ 变号而反号，截面只依赖于 $|\alpha|$。
+
+### 确定适用范围
+
+若势在 $r\gg a$ 时才达到给定的幂律形式，需同时满足 $kb_*\gg1$ 和 $b_*\gg a$。忽略固定 $n$ 带来的数值因子，这两个条件分别为
+
+$$
+\frac{m|\alpha|k^{n-2}}{\hbar^2}\gg1,\qquad
+\frac{|\alpha|}{\hbar v a^{n-1}}\gg1.
+$$
+
+把幂律相移延拓到 $b=0$ 所引入的误差受小碰撞参量区域的面积限制，因为每个分波中的 $\sin^2\delta_l\leq 1$。当 $b_*\gg a$ 时，$b\lesssim a$ 的区域只贡献至多 $a^2$ 量级的截面。第二个条件也给出使用这条远程势公式的速度上限。对于 §126 第5题那样具有平滑势芯的势，足够高的速度会使全程相移进入玻恩区，此时 $\sigma\propto k^{-2}$。若只知道势的远程形式，高速玻恩区的截面还取决于短程势。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. Bearing in mind that the phases $\delta_{l}$ with large $l$ are the most important, we calculate them from (124.1):
+
+$$
+\begin{array}{r l} \delta_ {t} & = - \frac {m x}{h ^ {2}} \int_ {l / k} ^ {\infty} \frac {\mathrm{d} r}{r ^ {n} \sqrt {(k ^ {2} - l ^ {2} / r ^ {2})}} \\ & = - \frac {m x k ^ {n - 2}}{2 h ^ {2} l ^ {n - 1}} \frac {\Gamma (\frac {1}{2}) \Gamma (\frac {1}{2} n - \frac {1}{2})}{\Gamma (\frac {1}{2} n)}. \end{array}\tag{1}
+$$
+
+see §126, Problem 5, for the calculation of the integral.
+
+Replacing the summation in (123.12) by an integration, we write
+
+$$
+\sigma = \frac {4 \pi}{k ^ {2}} \int_ {0} ^ {\infty} 2 l \sin^ {2} \delta_ {l} d l.
+$$
+
+We substitute $\delta_{l}=u$ and integrate by parts with respect to u, reducing the integral to a gamma function. The result is
+
+$$
+\sigma = 2 \pi^ {n / (n - 1)} \sin \left[ \frac {1}{2} \pi \cdot \frac {n - 3}{n - 1} \right] \Gamma \left(\frac {n - 3}{n - 1}\right) \left[ \frac {\Gamma (\frac {1}{2} n - \frac {1}{2})}{\Gamma (\frac {1}{2} n)} \right] ^ {2 / (n - 1)} \left(\frac {\alpha}{\hbar v}\right) ^ {2 / (n - 1)}\tag{2}
+$$
+
+For $n = 3$ , the indeterminacy can be resolved to give $\sigma = 2\pi^2\alpha/\hbar v$ .
+
+The chief condition for the applicability of this result is that $l \gg 1$ for $\delta_l \sim 1$ ; this gives the inequality
+
+$$
+m _ {3} k ^ {n - 2} / \hbar^ {2} \geqslant 1.
+$$
+
+A further condition arises from the requirement that the field $U(r)$ should have the form in question from distances
+
+$$
+r \sim l / k \sim (m \alpha / \hbar^ {2} k) ^ {1 / (n - 1)}
+$$
+
+outwards (l being obtained from $\delta_l \sim 1$ ), these distances playing the principal part in the integral (1). If this form is reached only at distances $r \gg a$ , where $a$ represents the characteristic dimensions of the field, we have the condition
+
+$$
+m \alpha / \hbar^ {2} k a ^ {n - 1} \gg 1,
+$$
+
+which places an upper limit on the permissible velocities. In this case, for sufficiently high velocities $(m\alpha /h^2 ka^{n - 1}\leqslant 1)$ , $\sigma \sim k^{-2}$ (cf. §126, Problem 5).
+
+[Source: Quantum Mechanics, §127, Problem 1, English PDF p. 539.]
+
+---

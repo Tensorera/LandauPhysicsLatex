@@ -1,0 +1,29 @@
+\archiveproblems{习题}
+
+% Source PDF p. 96
+1. 试求液氦在绝对零度附近时表面张力系数 \(\alpha\) 对温度的依赖关系的极限规律(K.R.Atkins,1953).
+
+\noindent \textbf{解:} 系数 \(\alpha\) 是液体单位表面积的自由能 [见第五卷 (154.6) 式]. 这个量可按照第五卷的公式 \eqref{eq:64.1} 算出来, 式中频率 \(\omega_{\alpha}\) 现在与表面振动有关. 在二维的情况下, 将求和改为 (对振动的波矢量) 求积分, 需要引入因子 \(\mathrm{d}^{2}k/(2\pi)^{2}\) 或 \(2\pi k\mathrm{d}k/(2\pi)^{2}\). 进行分部积分后, 我们求得:
+\begin{equation*}\archiveformula{\alpha = \alpha_{0} + T \int \ln (1 - \mathrm{e}^{- \hbar \omega / T}) \frac{k \mathrm{d} k}{2 \pi} = \alpha_{0} - \frac{\hbar}{4 \pi} \int \frac{k^{2} \mathrm{d} \omega}{\mathrm{e}^{\hbar \omega / T} - 1}}\end{equation*}
+
+\((\alpha_0\) 为 \(T = 0\) 时的表面张力系数). 在温度足够低的情况下, 只有小频率即长波长的振动是主要的. 这种振动形成流体动力学的毛细波, 对于这种情况来说, \(\omega^2 = \alpha k^3 / \rho \approx \alpha_0 k^3 / \rho\) ( \(\rho\) 为液体的密度). 因此
+\begin{equation*}\archiveformula{\alpha = \alpha_{0} - \frac{\hbar}{4 \pi} \left(\frac{\rho}{\alpha_{0}}\right)^{2 / 3} \int_{0}^{\infty} \frac{\omega^{4 / 3} \mathrm{d} \omega}{\mathrm{e}^{\hbar \omega / T} - 1}.}\end{equation*}
+
+(式中积分具有迅速的收敛性,因此允许将积分上限换成无穷大). 算出积分 (见第五卷 §58 脚注)便得到如下结果:
+% Source PDF p. 97
+\begin{equation*}\archiveformula{\alpha = \alpha_{0} - \frac{T^{7 / 3} \rho^{2 / 3}}{4 \pi \hbar^{4 / 3} \alpha_{0}^{2 / 3}} \Gamma \left(\frac{7}{3}\right) \zeta \left(\frac{7}{3}\right) = \alpha_{0} - 0. 13 \frac{T^{7 / 3} \rho^{2 / 3}}{\hbar^{4 / 3} \alpha_{0}^{2 / 3}}.}\end{equation*}
+
+当温度低到可以把全部液体质量当作是超流质量时,这个结果就是液态 \(^{4}\) He 的了①.
+
+2. 试求运动的超流液体中杂质粒子的色散律 \(\varepsilon_{\text{\text{杂}}}(p)\), 已知在静止液体中该色散律为 \(\varepsilon_{\text{\text{杂}}}^{(0)}(p)\) (J. Bardeen, G. Baym, D. Pines, 1967).
+
+\noindent \textbf{解:} 在静止液体中 \((T=0\) 时) 加入动量为 \(p_{0}\) 质量为 m 的杂质原子后, 在液体原来静止的坐标系中液体的能量和动量分别是 \(E_{0}=\varepsilon_{\text{\text{杂}}}^{(0)}(p_{0})\), \(P_{0}=p_{0}\). 而在液体以速度 v 运动的坐标系中, 根据 \eqref{eq:23.1} 式则有:
+\begin{equation*}\archiveformula{E = \varepsilon_{\text{\text{杂}}}^{(0)} (p_{0}) + p_{0} \cdot v + \frac{1}{2} (M + m) v^{2}, \quad P = p_{0} + (M + m) v,}\end{equation*}
+由此可见，运动液体加入杂质原子时，其能量和动量的改变等于
+\begin{equation*}\archiveformula{\varepsilon_{\text{\text{杂}}} = \varepsilon_{\text{\text{杂}}}^{(0)} (p_{0}) + p_{0} \cdot v + \frac{m v^{2}}{2}, \quad p = p_{0} + m   v}\end{equation*}
+
+把 \(\varepsilon_{\text{\text{杂}}}\) 用 \(p\) 表达之, 我们求得:
+\begin{equation*}\archiveformula{\varepsilon_{\text{\text{杂}}} (\pmb {p}) = \varepsilon_{\text{\text{杂}}}^{(0)} (\pmb {p} - m \pmb {v}) + \pmb {p} \cdot \pmb {v} - \frac{m v^{2}}{2}.}\end{equation*}
+
+当小 \(v\) 值时，若精确到一次项，则对于\eqref{eq:23.9}形式的能谱 \(\varepsilon_{\text{\text{杂}}}^{(0)}(p)\) ，我们有：
+\begin{equation*}\archiveformula{\varepsilon_{\text{\text{杂}}} (\pmb {p}) = \frac{p^{2}}{2 m_{\text{\text{杂}}}^{*}} + \pmb {v} \cdot \pmb {p} \left(1 - \frac{m}{m_{\text{\text{杂}}}^{*}}\right).}\end{equation*}

@@ -1,0 +1,58 @@
+\setcounter{section}{21}\section{悬浮流体的黏性}\label{sec:22}
+
+% Source PDF p. 96
+对于悬浮着大量微小固体颗粒的流体 (悬浮流体), 如果我们所研究的现象具有远大于悬浮颗粒尺寸的特征长度, 就可以把这样的流体看做均匀介质. 这种介质的有效黏度 \(\eta\) 不同于原来流体的黏度 \(\eta_0\). 在悬浮颗粒浓度很小的情形下 (即如果假设所有颗粒总体积远小于全部流体体积), 可以计算出这个有效黏度. 对球形颗粒情形的计算相对简单 (A. 爱因斯坦, 1906).
+
+作为一个辅助问题, 必须首先研究浸在流体中的一个固体小球对流动的影响, 该流动的速度梯度是常量. 设未受小球扰动的流动由线性速度分布
+\begin{equation*}\archiveformula{v_{i}^{(0)} = \alpha_{i k} x_{k}}\tag{22.1}\label{eq:22.1}\end{equation*}
+
+描述, 其中 \(\alpha_{ik}\) 是常对称张量. 流体中的压强此时处处相同: \(p^{(0)} = \text{const}\). 我们在下面认为压强表示对此常值的偏离. 因为流体是不可压缩的 \((\operatorname{div} \boldsymbol{v}^{(0)} = 0)\), 所以张量 \(\alpha_{ik}\) 的迹应为零:
+\begin{equation*}\archiveformula{\alpha_{i i} = 0.}\tag{22.2}\label{eq:22.2}\end{equation*}
+
+% Source PDF p. 97
+现在设一个半径为 \(R\) 的小球位于坐标原点. 这导致流动发生变化, 相应速度表示为 \(\pmb{v} = \pmb{v}^{(0)} + \pmb{v}^{(1)}\). 在无穷远处, \(\pmb{v}^{(1)}\) 应当为零, 但在小球附近, \(\pmb{v}^{(1)}\) 与 \(\pmb{v}^{(0)}\) 相比根本不是小量. 由流动的对称性显然可知, 小球保持静止, 于是边界条件是: 在 \(r = R\) 处 \(\pmb{v} = 0\).
+
+如果注意到运动方程 \eqref{eq:20.1}, \eqref{eq:20.2} 的解对坐标的导数也是解, 就可以利用在 \hyperref[sec:20]{\S~20} 中已经求出的解 \eqref{eq:20.4} (函数 \(f\) 由 \eqref{eq:20.6} 给出) 直接得到待求的解. 在当前情况下, 待求的解以张量分量 \(\alpha_{ik}\) 作为参数 (而不像 \hyperref[sec:20]{\S~20} 中那样以矢量 \(\pmb{u}\) 作为参数). 这样的一个解是
+\begin{equation*}\archiveformula{\pmb {v}^{(1)} = \mathrm{rot} \mathrm{rot} (\pmb {\alpha} \cdot \nabla f), \quad p = \eta_{0} \alpha_{i k} \frac{\partial^{2} \Delta f}{\partial x_{i} \partial x_{k}},}\end{equation*}
+其中 \(\alpha \cdot \nabla f\) 表示以 \(\alpha_{ik} \partial f / \partial x_k\) 为分量的矢量. 展开这些表达式, 并适当选取函数 \(f = ar + b / r\) 中的常量 \(a\) 和 \(b\), 以便满足小球表面的边界条件, 我们得到速度和压强的以下公式:
+\begin{equation*}\archiveformula{v_{i}^{(1)} = \frac{5}{2} \left(\frac{R^{5}}{r^{4}} - \frac{R^{3}}{r^{2}}\right) \alpha_{k l} n_{i} n_{k} n_{l} - \frac{R^{5}}{r^{4}} \alpha_{i k} n_{k},}\tag{22.3}\label{eq:22.3}\end{equation*}
+\begin{equation*}\archiveformula{p = - 5 \eta_{0} \frac{R^{5}}{r^{3}} \alpha_{i k} n_{i} n_{k}}\tag{22.4}\label{eq:22.4}\end{equation*}
+
+(n 是指向径矢方向的单位矢量).
+
+现在回到确定悬浮流体有效黏度的问题本身，我们来计算动量流密度张量 \(\Pi_{ik}\) (对整个体积) 的平均值. 在关于速度的线性近似下，张量 \(\Pi_{ik}\) 等于应力张量 \(-\sigma_{ik}\):
+\begin{equation*}\archiveformula{\overline{{{\sigma}}}_{i k} = \frac{1}{V} \int \sigma_{i k} \mathrm{d} V.}\end{equation*}
+这里可以在半径很大的球形区域 V 上取积分, 然后让半径趋于无穷大.
+
+首先, 我们写出恒等式
+\begin{equation*}\archiveformula{\overline{{\sigma}}_{i k} = \eta_{0} \bigg(\overline{{\frac{\partial v_{i}}{\partial x_{k}}}} + \overline{\frac{\partial v_{k}}{\partial x_{i}}} \bigg) - \overline{{p}} \delta_{i k} + \frac{1}{V} \int \bigg[ \sigma_{i k} - \eta_{0} \bigg(\frac{\partial v_{i}}{\partial x_{k}} + \frac{\partial v_{k}}{\partial x_{i}} \bigg) + p \delta_{i k} \bigg ] \mathrm{d} V.}\tag{22.5}\label{eq:22.5}\end{equation*}
+
+在这里的积分中, 被积函数仅在固体小球内部才不等于零. 根据悬浮流体浓度很小的假设, 可以先对只有单独一个小球而其余小球完全不存在的情形计算这个积分, 计算结果应当再乘以悬浮流体浓度 \(N^{①}\) (单位体积内的小球数目). 假如直接计算这个积分, 就需要研究小球中的内应力. 不过, 只要把体积分变换为完全位于流体中的无穷大球面上的面积分, 即可回避这个困难. 为此, 我们注意到, 根据运动方程 \(\partial \sigma_{il} / \partial x_l = 0\) 成立恒等式
+
+\archivenote{① 原文用字母 n 表示悬浮流体浓度. ——译者}
+% Source PDF p. 98
+\begin{equation*}\archiveformula{\sigma_{i k} = \frac{\partial}{\partial x_{l}} (\sigma_{i l} x_{k}).}\end{equation*}
+所以, 把体积分变换为面积分, 结果为
+\begin{equation*}\archiveformula{\overline{{\sigma}}_{i k} = \eta_{0} \left(\overline{{\frac{\partial v_{i}}{\partial x_{k}}}} + \overline{{\frac{\partial v_{k}}{\partial x_{i}}}}\right) + N \oint [ \sigma_{i l} x_{k} \mathrm{d} f_{l} - \eta_{0} (v_{i} \mathrm{d} f_{k} + v_{k} \mathrm{d} f_{i}) ].}\end{equation*}
+
+我们已经略去含 \(\overline{p}\) 的项, 因为平均压强必定为零 (其实, 这是一个标量, 它应当由张量分量 \(\alpha_{ik}\) 的线性组合给出, 而唯一的这样的标量是 \(\alpha_{ii} = 0\) ).
+
+在计算半径很大的球面上的积分时, 在速度表达式 \eqref{eq:22.3} 中自然只须保留 \(1 / r^2\) 量级的项即可. 对于这个积分, 简单的计算给出
+\begin{equation*}\archiveformula{N \eta_{0} \cdot 20 \pi R^{3} (5 \alpha_{l m} \overline{{n_{i} n_{k} n_{l} n_{m}}} - \alpha_{i l} \overline{{n_{k} n_{l}}}),}\end{equation*}
+其中的横线表示对各个方向的单位矢量 n 取平均值. 计算这样的平均值\footnote{单位矢量分量乘积的待求平均值是对称张量，它们只能由单位张量 \(\delta_{ik}\) 组成。注意到这一点，容易求出} ，我们最后得到
+\begin{equation*}\archiveformula{\overline{{\sigma}}_{i k} = \eta_{0} \left(\overline{{\frac{\partial v_{i}}{\partial x_{k}}}} + \overline{{\frac{\partial v_{k}}{\partial x_{i}}}}\right) + 5 \eta_{0} \alpha_{i k} \frac{4 R^{3}}{3} N.}\tag{22.6}\label{eq:22.6}\end{equation*}
+
+把 \(v^{(0)}\) 的表达式 \eqref{eq:22.1} 代入 \eqref{eq:22.6} 中的第一项, 它给出 \(2\eta_{0}\alpha_{ik}\), 这一项中的一阶小量在对各个方向的 n 取平均值后恒等于零 (理应如此, 因为整个效应已经包含在 \eqref{eq:22.5} 的积分中). 所以, 悬浮流体有效黏度 \(\eta\) 的待求的相对修正量由 \eqref{eq:22.6} 中第二项与第一项之比给出. 于是, 我们得到
+\begin{equation*}\archiveformula{\eta = \eta_{0} \left(1 + \frac{5}{2} \varphi\right), \quad \varphi = \frac{4 \pi R^{3}}{3} N,}\tag{22.7}\label{eq:22.7}\end{equation*}
+其中 \(\varphi\) 是所有小球的总体积与悬浮流体总体积之比, 它是一个小量.
+
+对于带有椭球形颗粒的悬浮流体, 类似的计算和最后的公式已经变得极其繁琐\footnote{在带有非球形固体颗粒的悬浮流体中，速度梯度的存在对固体颗粒有定向作用。在起定向作用的流体动力学作用力和不定向的旋转布朗运动的共同影响下，固体颗粒在空间中的取向分布是各向异性的。然而，在计算黏度 \(\eta\) 的修正量时不必考虑这个效应：取向分布的各向异性本身与速度梯度有关（这种依赖关系在一级近似下是线性的），而考虑该效应则会导致在应力张量中出现速度梯度的非线性项。}. 为了具体说明, 对于某些比值 \(a / b\) ( \(a\) 和 \(b = c\) 是椭球半轴), 我们列出公式
+\begin{equation*}\archiveformula{\eta = \eta_{0} (1 + A \varphi), \quad \varphi = \frac{4 \pi a b^{2}}{3} N}\end{equation*}
+
+\archivenote{\(\overline{n_i n_k} = \frac{1}{3} \delta_{ik},\allowbreak \quad \overline{n_i n_k n_l n_m} = \frac{1}{15} (\delta_{ik} \delta_{lm} + \delta_{il} \delta_{km} + \delta_{im} \delta_{kl}).\)}
+
+% Source PDF p. 99
+中的修正系数 A 的相应数值:
+\begin{equation*}\archiveformula{\begin{array}{c c c c c c c} a / b = 0. 1 & 0. 2 & 0. 5 & 1. 0 & 2 & 5 & 10, \\ A = 8. 04 & 4. 71 & 2. 85 & 2. 5 & 2. 91 & 5. 81 & 13. 6. \end{array}}\end{equation*}
+
+从球形颗粒的比值 \(a / b = 1\) 开始, 无论该比值增大还是减小, 修正系数都越来越大.

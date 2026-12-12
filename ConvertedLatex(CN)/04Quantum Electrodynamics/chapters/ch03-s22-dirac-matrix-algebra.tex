@@ -1,0 +1,89 @@
+\setcounter{section}{21}\section{狄拉克矩阵代数}\label{sec:22}
+
+% Source PDF p. 100
+在用到狄拉克方程的计算中, \(\gamma\) 矩阵会反复出现, 而和它在特定表示中的具体形式无关. 含有这些矩阵的运算规则完全由对易关系
+\begin{equation*}\archiveformula{\gamma^{\mu} \gamma^{\nu} + \gamma^{\nu} \gamma^{\mu} = 2 g^{\mu \nu}, \quad \mu , \nu = 0, 1, 2, 3}\tag{22.1}\label{eq:22.1}\end{equation*}
+
+% Source PDF p. 101
+给定, 对易关系决定了这些矩阵的普遍性质.
+
+在本节中, 我们将给出 \(\gamma\) 矩阵代数的一系列公式和规则, 它们在各种运算中将会用到.
+
+\(\gamma\) 矩阵和其自身的“标量积”是 \(g_{\mu \nu}\gamma^{\mu}\gamma^{\nu} = 4.\) 为简洁计, 类似于四维矢量的协变分量, 引入标记 \(\gamma_{\mu} = g_{\mu \nu}\gamma^{\nu}\). 于是
+\begin{equation*}\archiveformula{\gamma_{\mu} \gamma^{\mu} = 4.}\tag{22.2}\label{eq:22.2}\end{equation*}
+
+如果矩阵 \(\gamma_{\mu}\) 和 \(\gamma^{\mu}\) 被一个或几个 \(\gamma\) 因子分隔开, 那么可以利用法则 \eqref{eq:22.1}, 通过因子的一次或几次互换位置而使 \(\gamma_{\mu}\) 和 \(\gamma^{\mu}\) 相邻, 然后按照 \eqref{eq:22.2} 式对 \(\mu\) 求和. 用这个方法可以得到下列公式:
+\begin{equation*}\archiveformula{\begin{array}{c} \gamma_{\mu} \gamma^{\nu} \gamma^{\mu} = - 2 \gamma^{\nu}, \\ \gamma_{\mu} \gamma^{\lambda} \gamma^{\nu} \gamma^{\mu} = 4 g^{\lambda \nu}, \\ \gamma_{\mu} \gamma^{\lambda} \gamma^{\nu} \gamma^{\rho} \gamma^{\mu} = - 2 \gamma^{\rho} \gamma^{\nu} \gamma^{\lambda}, \\ \gamma_{\mu} \gamma^{\lambda} \gamma^{\nu} \gamma^{\rho} \gamma^{\sigma} \gamma^{\mu} = 2 (\gamma^{\sigma} \gamma^{\lambda} \gamma^{\nu} \gamma^{\rho} + \gamma^{\rho} \gamma^{\nu} \gamma^{\lambda} \gamma^{\sigma}). \end{array}}\tag{22.3}\label{eq:22.3}\end{equation*}
+
+因子 \(\gamma_{\mu},\cdots\) 通常以 “标量积”\footnote{在本书的这一版中, 对这种乘积我们没有用任何专门的符号表示, 在文献中常常用带帽字母或加重字母表示.} 的形式出现在与各种四维矢量的组合中:
+\begin{equation*}\archiveformula{\gamma a \equiv \gamma^{\mu} a_{\mu}.}\tag{22.4}\label{eq:22.4}\end{equation*}
+
+用此标量积, 公式 \eqref{eq:22.1} 可写成:
+\begin{equation*}\archiveformula{(a \gamma) (b \gamma) + (b \gamma) (a \gamma) = 2 (a b), \quad (a \gamma) (a \gamma) = a^{2}}\tag{22.5}\label{eq:22.5}\end{equation*}
+而公式 \eqref{eq:22.3} 则可写成
+\begin{equation*}\archiveformula{\begin{array}{c} \gamma_{\mu} (a \gamma) \gamma^{\mu} = - 2 (a \gamma), \\ \gamma_{\mu} (a \gamma) (b \gamma) \gamma^{\mu} = 4 (a b), \\ \gamma_{\mu} (a \gamma) (b \gamma) (c \gamma) \gamma^{\mu} = - 2 (c \gamma) (b \gamma) (a \gamma), \\ \gamma_{\mu} (a \gamma) (b \gamma) (c \gamma) (d \gamma) \gamma^{\mu} = 2 [ (d \gamma) (a \gamma) (b \gamma) (c \gamma) + (c \gamma) (b \gamma) (a \gamma) (d \gamma) ]. \end{array}}\tag{22.6}\label{eq:22.6}\end{equation*}
+
+一个常用的运算是求若干个 \(\gamma\) 矩阵的乘积之阵迹. 我们来研究量
+\begin{equation*}\archiveformula{T^{\mu_{1} \mu_{2} \dots \mu_{n}} \equiv \frac{1}{4} \mathrm{tr} (\gamma^{\mu_{1}} \gamma^{\mu_{2}} \dots \gamma^{\mu_{n}}).}\tag{22.7}\label{eq:22.7}\end{equation*}
+
+% Source PDF p. 102
+根据矩阵乘积之阵迹的已知性质, 这个张量对指标 \(\mu_{1}, \mu_{2}, \cdots, \mu_{n}\) 的循环交换是对称的.
+
+由于 \(\gamma\) 矩阵在任意参考系中都有相同形式, 量 \(T\) 也和参考系的选择无关, 因此它们构成一个可以只用同样具有这个性质的度规张量 \(g_{\mu \nu}\) 表示的张量.
+
+但是, 由二秩张量 \(g_{\mu \nu}\) 只能构成偶秩张量. 由此立即得出, 任何奇数个 \(\gamma\) 因子的乘积之阵迹等于零. 特别是, 每一个 \(\gamma\) 的阵迹都等于零\footnote{矩阵的阵迹对变换 \(\gamma = U\gamma U^{-1}\) 是不变的. 因此, 结果 \eqref{eq:22.8} 从矩阵的具体表示 \eqref{eq:21.3} 看是很明显的.}:
+\begin{equation*}\archiveformula{\operatorname{tr} \gamma^{\mu} = 0.}\tag{22.8}\label{eq:22.8}\end{equation*}
+
+单位四阶矩阵 (对易关系 \eqref{eq:22.1} 右边的矩阵) 的阵迹为 4. 对 \eqref{eq:22.1} 式两边取阵迹, 我们求出
+\begin{equation*}\archiveformula{T^{\mu \nu} = g^{\mu \nu}.}\tag{22.9}\label{eq:22.9}\end{equation*}
+
+四个矩阵乘积之阵迹为
+\begin{equation*}\archiveformula{T^{\lambda \mu \nu \rho} = g^{\lambda \mu} g^{\nu \rho} - g^{\lambda \nu} g^{\mu \rho} + g^{\lambda \rho} g^{\mu \nu}.}\tag{22.10}\label{eq:22.10}\end{equation*}
+
+这个公式可以这样推出, 例如, 利用对易关系 \eqref{eq:22.1} 将 \(\operatorname{tr} \gamma^{\lambda} \gamma^{\mu} \gamma^{\nu} \gamma^{\rho}\) 中的因子 \(\gamma^{\lambda}\) 换到右边, 每换位一次, 在 \eqref{eq:22.10} 中就出现一项:
+\begin{equation*}\archiveformula{T^{\lambda \mu \nu \rho} = 2 g^{\lambda \mu} T^{\nu \rho} - T^{\mu \lambda \nu \rho} = 2 g^{\lambda \mu} g^{\nu \rho} - T^{\mu \lambda \nu \rho}.}\end{equation*}
+
+全部换位后, 右边剩下 \(-T^{\mu\nu\rho\lambda} = -T^{\lambda\mu\nu\rho}\), 再把它移到左边. 用这种方法, 六个 \(\gamma\) 乘积之阵迹就化为四个 \(\gamma\) 乘积之阵迹, 等等. 例如,
+\begin{equation*}\archiveformula{\begin{array}{r} T^{\lambda \mu \nu \rho \sigma \tau} = g^{\lambda \mu} T^{\nu \rho \sigma \tau} - g^{\lambda \nu} T^{\mu \rho \sigma \tau} + g^{\lambda \rho} T^{\mu \nu \sigma \tau} \\ - g^{\lambda \sigma} T^{\mu \nu \rho \tau} + g^{\lambda \tau} T^{\mu \nu \rho \sigma}. \end{array}}\tag{22.11}\label{eq:22.11}\end{equation*}
+
+从以上公式可明显地看出, 只要每个矩阵 \(\gamma^{0}\gamma^{1},\cdots\) 在乘积中出现偶数次, 阵迹 \(T^{\lambda\mu\cdots}\) 就都是实的且不为零. 我们也不难发现, 当全部因子的次序颠倒过来时, 阵迹并不改变:
+\begin{equation*}\archiveformula{T^{\lambda \mu \dots \rho \sigma} = T^{\sigma \rho \dots \mu \lambda}.}\tag{22.12}\label{eq:22.12}\end{equation*}
+
+如上所述, 因子 \(\gamma\) 通常出现在同各种四维矢量的 “标量积” 中. 在这种情况下, 像公式 \eqref{eq:22.9} 和 \eqref{eq:22.10}, 就意味着
+\begin{equation*}\archiveformula{\begin{array}{c} {\frac{1}{4} \mathrm{tr} (a \gamma) (b \gamma) = a b,} \\ {\frac{1}{4} \mathrm{tr} (a \gamma) (b \gamma) (c \gamma) (d \gamma) = (a b) (c d) - (a c) (b d) + (a d) (b c).} \end{array}}\tag{22.13}\label{eq:22.13}\end{equation*}
+
+% Source PDF p. 103
+乘积 \(\gamma^0\gamma^1\gamma^2\gamma^3\) 起着特别重要的作用. 对它通常采用一个专门的标记:
+\begin{equation*}\archiveformula{\gamma^{5} = - \mathrm{i} \gamma^{0} \gamma^{1} \gamma^{2} \gamma^{3}.}\tag{22.14}\label{eq:22.14}\end{equation*}
+
+容易看出，
+\begin{equation*}\archiveformula{\gamma^{5} \gamma^{\mu} + \gamma^{\mu} \gamma^{5} = 0, (\gamma^{5})^{2} = 1,}\tag{22.15}\label{eq:22.15}\end{equation*}
+即矩阵 \(\gamma^5\) 和所有的 \(\gamma^\mu\) 反对易. 对矩阵 \(\alpha\) 与 \(\beta\), 规则为
+\begin{equation*}\archiveformula{\alpha \gamma^{5} - \gamma^{5} \alpha = 0, \quad \beta \gamma^{5} + \gamma^{5} \beta = 0}\tag{22.16}\label{eq:22.16}\end{equation*}
+
+(和 \(\alpha\) 的可对易性是由于 \(\alpha = \gamma^{0}\gamma\) 为两个矩阵 \(\gamma^{\mu}\) 的乘积).
+
+矩阵 \(\gamma^{5}\) 是厄米的, 实际上
+\begin{equation*}\archiveformula{\gamma^{5 +} = \mathrm{i} \gamma^{3 +} \gamma^{2 +} \gamma^{1 +} \gamma^{0 +} = - \mathrm{i} \gamma^{3} \gamma^{2} \gamma^{1} \gamma^{0},}\end{equation*}
+
+既然从序列 3210 变到序列 0123 要经过偶数次换位, 所以
+\begin{equation*}\archiveformula{\gamma^{5 +} = \gamma^{5}.}\tag{22.17}\label{eq:22.17}\end{equation*}
+
+这个矩阵在两个特别表示中的形式为:
+\begin{equation*}\archiveformula{\text{\text{旋量型}} \quad \gamma^{5} = \left( \begin{array}{c c} {- 1} & {0} \\ {0} & {1} \end{array} \right);}\tag{22.18}\label{eq:22.18}\end{equation*}
+\begin{equation*}\archiveformula{\text{\text{标准型}} \quad \gamma^{5} = \left( \begin{array}{c c} {{0}} & {{- 1}} \\ {{- 1}} & {{0}} \end{array} \right).}\end{equation*}
+
+矩阵 \(\gamma^{5}\) 的阵迹为零:
+\begin{equation*}\archiveformula{\operatorname{tr} \gamma^{5} = 0}\tag{22.19}\label{eq:22.19}\end{equation*}
+
+(这从 \eqref{eq:22.18} 式看, 是很明显的). 乘积 \(\gamma^5\gamma^\mu\gamma^\nu\) 之阵迹也等于零. 而对 \(\gamma^5\) 和 4 个因子 \(\gamma^\mu\) 的乘积, 我们有
+\begin{equation*}\archiveformula{\frac{1}{4} \mathrm{tr} \gamma^{5} \gamma^{\lambda} \gamma^{\mu} \gamma^{\nu} \gamma^{\rho} = \mathrm{i} e^{\lambda \mu \nu \rho}.}\tag{22.20}\label{eq:22.20}\end{equation*}
+
+我们指出还有公式:
+\begin{equation*}\archiveformula{\gamma N = \mathrm{i} \gamma^{5} (\gamma a) (\gamma b) (\gamma c), \quad N^{\lambda} = e^{\lambda \mu \nu \rho} a_{\mu} b_{\nu} c_{\rho},}\tag{22.21}\label{eq:22.21}\end{equation*}
+
+对相互正交的四维矢量 \(a, b, c (ab = ac = bc = 0)\) 是正确的.
+
+在某些情形下 (包含非相对论性粒子的问题), 可能需要计算分别含有 \(\gamma^{0}\) 和三维 “矢量” \(\gamma\) 的乘积之阵迹. 只有偶数个因子 \(\gamma^{0}\) 与 \(\gamma\) 的乘积之阵迹不为零. 这时所有的因子 \(\gamma^0\) 变为 1, 而且有两个与四个因子 \(\gamma\) 的乘积之阵迹分别由下列公式给出:
+% Source PDF p. 104
+\begin{equation*}\archiveformula{\left. \begin{array}{c} \frac{1}{4} \operatorname{tr} (\boldsymbol{a} \cdot \symbf{\gamma}) (\boldsymbol{b} \cdot \symbf{\gamma}) = - \boldsymbol{a} \cdot \boldsymbol{b}, \\ \frac{1}{4} \operatorname{tr} (\boldsymbol{a} \cdot \symbf{\gamma}) (\boldsymbol{b} \cdot \symbf{\gamma}) (\boldsymbol{c} \cdot \symbf{\gamma}) (\boldsymbol{d} \cdot \symbf{\gamma}) = (\boldsymbol{a} \cdot \boldsymbol{b}) (\boldsymbol{c} \cdot \boldsymbol{d}) - (\boldsymbol{a} \cdot \boldsymbol{c}) (\boldsymbol{b} \cdot \boldsymbol{d}) + (\boldsymbol{a} \cdot \boldsymbol{d}) (\boldsymbol{b} \cdot \boldsymbol{c}). \end{array} \right\}}\tag{22.22}\label{eq:22.22}\end{equation*}

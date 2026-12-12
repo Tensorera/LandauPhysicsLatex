@@ -1,0 +1,66 @@
+## 题面
+
+> [中文第 3 卷 · §119 · 第 2 题 · 原书 PDF 第 464 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch16-ex-s119-problems.tex) / [英文第 3 卷 · §119 · 第 2 题 · 原书 PDF 第 510 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch16-ex-s119-problems.tex)
+
+求核轴上的角动量投影量子数为 $\Omega=1/2$ 的原子核的基态磁矩。
+
+## 解答
+
+### 解题思路
+
+将磁矩分成本征双重态与集体转动的两部分。确定基态的 $J,K$ 后，用角动量合成求出这两部分在 $M=J$ 态中沿实验室量子化轴的投影。
+
+### 计算两种可能基态的磁矩
+
+在 $\Omega=1/2$ 的转动模型中，$\hat{\boldsymbol\sigma}$ 是用来表示本征双重态的有效角动量，量子数为 $1/2$。设 $\hat{\boldsymbol K}$ 为集体转动角动量，则 $\hat{\boldsymbol J}=\hat{\boldsymbol K}+\hat{\boldsymbol\sigma}$。各角动量以 $\hbar$ 为单位，磁矩算符为
+
+$$
+\hat{\boldsymbol\mu}
+=2\mu'\hat{\boldsymbol\sigma}+g_r\hat{\boldsymbol K}
+=g_r\hat{\boldsymbol J}+(2\mu'-g_r)\hat{\boldsymbol\sigma}.
+$$
+
+$\mu'$ 是有效角动量投影为 $+1/2$ 时该项给出的磁矩，$g_r$ 是集体转动磁矩的系数，两者用同一磁矩单位表示。由 $\hat{\boldsymbol K}^2=(\hat{\boldsymbol J}-\hat{\boldsymbol\sigma})^2$ 得
+
+$$
+\hat{\boldsymbol\sigma}\cdot\hat{\boldsymbol J}
+=\frac{J(J+1)+3/4-K(K+1)}2
+$$
+
+在给定 $J,K$ 的子空间内成立。在 $M=J$ 态中，矢量投影给出
+
+$$
+\langle\hat\sigma_z\rangle
+=\frac{J(J+1)+3/4-K(K+1)}{2(J+1)},
+\qquad
+\mu=g_rJ+(2\mu'-g_r)\langle\hat\sigma_z\rangle.
+$$
+
+若基态为 $J=1/2,\ K=0$，则 $\langle\hat\sigma_z\rangle=1/2$，集体转动的磁矩为零，故 $\boxed{\mu=\mu'}$。
+
+若基态为 $J=3/2,\ K=2$，则
+
+$$
+\langle\hat\sigma_z\rangle
+=\frac{15/4+3/4-6}{5}=-\frac3{10},
+\qquad
+\langle\hat K_z\rangle=\frac32+\frac3{10}=\frac95.
+$$
+
+因此 $\boxed{\mu=(9g_r-3\mu')/5}$。$\Omega=1/2$ 给定的是核轴投影，选择哪一个 $J,K$ 对应基态还需要知道转动能级的次序。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. In this case the magnetic moment operator can be written by means of the operator $\hat{\sigma}$ introduced in the text, in the form
+
+$$
+\hat {\mu} = 2 \mu^ {\prime} \hat {\sigma} + g _ {r} \hat {\mathbf {K}}, \hat {\mathbf {K}} = \hat {\mathbf {J}} - \hat {\boldsymbol {\sigma}}.
+$$
+
+The subsequent calculation is similar to that in the text. If the value $J = \frac{1}{2}$ corresponds to the ground level of the nucleus (and $K = J - \frac{1}{2} = 0$ ), we have $\mu = \mu'$ ; if in the ground state $J = 3/2$ (and $K = J + \frac{1}{2} = 2$ ), then $\mu = (9g_r - 3\mu')/5$ .
+
+[Source: Quantum Mechanics, §119, Problem 2, English PDF p. 510.]
+
+---

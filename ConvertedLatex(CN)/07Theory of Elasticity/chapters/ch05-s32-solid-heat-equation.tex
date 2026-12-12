@@ -1,0 +1,36 @@
+\setcounter{section}{31}\section{晶体的热传导}\label{sec:32}
+
+% Source PDF p. 165
+一般而言,在各向异性介质中热流密度矢量 q 不一定与温度梯度重合.因此,在晶体中,q 与温度梯度之间应当以更为一般的关系式
+\begin{equation*}\archiveformula{q_{i} = - \varkappa_{i k} \frac{\partial T}{\partial x_{k}}}\tag{32.1}\label{eq:32.1}\end{equation*}
+
+代替 \(q = -\kappa \nabla T.\) 二阶张量 \(\kappa_{ij}\) 称为晶体热导率张量. 与式\eqref{eq:32.1}相对应, 热传导方程\eqref{eq:31.5}也将有更为一般的形式
+\begin{equation*}\archiveformula{C \frac{\partial T}{\partial t} = \varkappa_{i k} \frac{\partial^{2} T}{\partial x_{i} \partial x_{k}}.}\tag{32.2}\label{eq:32.2}\end{equation*}
+
+热导率张量是对称的：
+\begin{equation*}\archiveformula{\varkappa_{i k} = \varkappa_{k i}.}\tag{32.3}\label{eq:32.3}\end{equation*}
+
+我们现在证明这一结论是动理系数对称性原理(参见本教程第五卷 §120)的推论.
+
+因为不可逆热传导过程引起的物体熵增加率等于
+\begin{equation*}\archiveformula{\dot{S}_{\mathrm{tot}} = - \int \frac{\nabla \cdot \boldsymbol{q}}{T} \mathrm{d} V = - \int \nabla \cdot \frac{\boldsymbol{q}}{T} \mathrm{d} V + \int \boldsymbol{q} \cdot \nabla \frac{1}{T} \mathrm{d} V.}\end{equation*}
+
+变换为面积分后,等式右端第一个积分等于零.于是我们得到
+\begin{equation*}\archiveformula{\dot{S}_{\mathrm{tot}} = \int \boldsymbol{q} \cdot \nabla \frac{1}{T} \mathrm{d} V = - \int \frac{\boldsymbol{q} \cdot \nabla T}{T^{2}} \mathrm{d} V,}\end{equation*}
+或
+\begin{equation*}\archiveformula{\dot{S}_{\mathrm{tot}} = - \int \frac{1}{T^{2}} q_{i} \frac{\partial T}{\partial x_{i}} \mathrm{d} V.}\tag{32.4}\label{eq:32.4}\end{equation*}
+
+根据动理学系数的一般定义\footnote{采用本教程第六卷 §59 给出的定义形式.} ，从\eqref{eq:32.4}我们可以得出如下结论，即在此情况下，关系式
+\begin{equation*}\archiveformula{q_{i} = - T^{2} \varkappa_{i k} \left(\frac{1}{T^{2}} \frac{\partial T}{\partial x_{k}}\right)}\end{equation*}
+
+\archivenote{* 这个术语的俄文原文为“температуропроводность”，英文版将其译为“thermometric conductivity”。按照现行国家标准 GB3102.4-95（热学的量和单位），这个术语的中文译法应当是“热扩散率”，与之对应的英文术语为“thermal diffusivity”。这个术语的内容只与热传导过程有关，而“热扩散”本身则是与热传导完全不同的另一种输运过程，为描述它已有“热扩散”、“热扩散系数”和“热扩散比”三个通用术语（参见本教程第六卷 §58，第十卷 §11）。因此如果将这个术语按国标译为“热扩散率”，有可能会引起读者的概念混淆。为了避免这种情况发生，我们这里将此一术语译成“温导率”。}
+
+% Source PDF p. 166
+中的系数 \(T^2 \kappa_{ik}\) 是动理学系数. 所以, 由动理学系数的对称性可直接给出所求关系式 \eqref{eq:32.3}.
+
+二次型
+\begin{equation*}\archiveformula{- q_{i} \frac{\partial T}{\partial x_{i}} = \varkappa_{i k} \frac{\partial T}{\partial x_{i}} \frac{\partial T}{\partial x_{k}}}\end{equation*}
+
+应当是正定的, 这是因为熵的时间导数\eqref{eq:32.4}应当为正. 众所周知, 一个二次型正定的条件是其系数矩阵的本征值为正. 因此热导率张量 \(x_{ik}\) 的所有本征值恒为正, 这点从热流方向的直观概念看来是显然的.
+
+张量 \(\varkappa_{ik}\) 的不同独立分量数目取决于晶体的对称性. 因为张量 \(\varkappa_{ik}\) 是对称的, 这个数目应当与二阶对称张量 \(\alpha_{ik}\) (热膨胀系数张量, 参见本卷 \hyperref[sec:10]{\S~10}) 所具有的独立分量数目一样.

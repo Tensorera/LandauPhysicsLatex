@@ -1,0 +1,98 @@
+\archiveproblems{RELAXATION CORRECTION}
+
+% Source PDF p. 118
+Let us first calculate the corrections of the first kind. Since the screening cloud results from the existence of a correlation between the positions of different ions, it is a question of the influence of the external field E on the correlation functions.
+
+We shall define the pair correlation function \(w_{ab}\) so that \(N_{a}w_{ab}(\mathbf{r}_{a},\mathbf{r}_{b})dV_{a}\) is the number of ions of type a in a volume \(dV_{a}\) around the point \(r_{a}\), if there is one ion of type b at the point \(r_{b}\); the types a and b may be the same or different. Evidently
+\begin{equation*}\archiveformula{w_{a b} (\mathbf{r}_{a}, \mathbf{r}_{b}) = w_{b a} (\mathbf{r}_{b}, \mathbf{r}_{a}),}\tag{26.3}\label{eq:26.3}\end{equation*}
+and \(w_{ab} \to 1\) as \(|\mathbf{r}_a - \mathbf{r}_b| \to \infty\). In equilibrium, the functions \(w_{ab}\) depend only on the distances \(|\mathbf{r}_a - \mathbf{r}_b|\); in an external field, this is not so.\footnote{The method of correlation functions as applied to the equilibrium state of a plasma (or an electrolyte) is described in SP 1. §79.}
+
+The correlation functions, like any distribution functions, satisfy equations in the form of continuity equations in the appropriate space—here, the configuration space of the two particles:
+\begin{equation*}\archiveformula{\partial w_{a b} / \partial t + \operatorname{div}_{a} \mathbf{j}_{a} + \operatorname{div}_{b} \mathbf{j}_{b} = 0.}\tag{26.4}\label{eq:26.4}\end{equation*}
+where \(j_{a}\) and \(j_{b}\) are the probability fluxes for the a and b particles, and the suffixes to div show the variables ( \(r_{a}\) or \(r_{b}\) ) with respect to which the differentiation is performed.
+
+The flux \(\mathbf{j}_a\) is
+\begin{equation*}\archiveformula{\mathbf{j}_{a} = - T b_{a}^{(0)} \nabla_{a} w_{a b} + b_{a}^{(0)} z_{a} e w_{a b} (\mathbf{E} - \nabla_{a} \varphi_{b}),}\tag{26.5}\label{eq:26.5}\end{equation*}
+and \(j_{b}\) is the same with the suffixes a and b interchanged. The first term in \eqref{eq:26.5} describes the diffusional motion of the type a ions, which occurs even in the absence of an external field. The second term is the ion flux density due to the forces exerted by the external field E and by the field \(-\nabla_{a}p_{b}\) at the point \(r_{a}\) resulting from the modified cloud, with the condition that a type b ion is at the point \(\mathbf{r}_b\). The potential \(\varphi_{b} = \varphi_{b}(\mathbf{r}_{a},\mathbf{r}_{b})\) of the latter field satisfies Poisson's equation:
+% Source PDF p. 119
+\begin{equation*}\archiveformula{\triangle_{a} \varphi_{b} (\mathbf{r}_{a}, \mathbf{r}_{b}) = - (4 \pi / \epsilon) \left[ \sum_{c} e z_{c} N_{c} w_{c b} (\mathbf{r}_{a}, \mathbf{r}_{b}) + e z_{b} \delta(\mathbf{r}_{a} - \mathbf{r}_{b}) \right].}\tag{26.6}\label{eq:26.6}\end{equation*}
+
+The first term in the square brackets is the mean charge density of ions of all types in the cloud, the second term is the charge density localized (by the condition imposed) at the point \(r_{b}\). The factor \(1/\epsilon\) gives the reduction of the field in the dielectric solvent.
+
+Assuming the solution to be sufficiently dilute, we neglect triple correlations between the positions of the ions. In that approximation, the pair correlation functions \(w_{ab}\) are almost unity, and the quantities
+\begin{equation*}\archiveformula{\omega_{a b} = w_{a b} - 1}\tag{26.7}\label{eq:26.7}\end{equation*}
+are small. The potentials \(\varphi_{a}\) are of the same order of smallness. Neglecting second-order terms, we can rewrite \eqref{eq:26.5} as
+\begin{equation*}\archiveformula{\mathbf{j}_{a} = b_{a}^{(0)} \left[ - T \nabla_{a} \omega_{a b} + e z_{a} \left(1 + \omega_{a b}\right) \mathbf{E} - e z_{a} \nabla_{a} \varphi_{b} \right].}\tag{26.8}\label{eq:26.8}\end{equation*}
+
+In equation \eqref{eq:26.6}, we can simply replace \(w_{ab}\) by \(\omega_{ab}\), since the solution is electrically neutral on average ( \(\Sigma ez_{c}N_{c}=0\) ):
+\begin{equation*}\archiveformula{\triangle_{a} \varphi_{b} (\mathbf{r}_{a}, \mathbf{r}_{b}) = - (4 \pi / \epsilon) \left[ \sum_{c} e z_{c} N_{c} \omega_{c b} (\mathbf{r}_{a}, \mathbf{r}_{b}) + e z_{b} \delta(\mathbf{r}_{a} - \mathbf{r}_{b}) \right].}\tag{26.9}\label{eq:26.9}\end{equation*}
+
+In a uniform constant field E, the functions \(w_{ab}\) are independent of time, and they involve the coordinates of the two points only in the form \(r=r_{a}-r_{b}\), with \(\nabla_{a}w_{ab}=-\nabla_{b}w_{ab}\). Substitution of \(j_{a}\) from \eqref{eq:26.8} and \(j_{b}\) from the analogous expression in \eqref{eq:26.4} now gives
+\begin{equation*}\archiveformula{\begin{array}{r l} T (b_{a}^{(0)} + b_{b}^{(0)}) \triangle \omega_{a b} (\mathbf{r}) + e z_{a} b_{a}^{(0)} \triangle \varphi_{b} (\mathbf{r}) + e z_{b} b_{b}^{(0)} \triangle \varphi_{a} (- \mathbf{r}) \\ & = (z_{a} b_{a}^{(0)} - z_{b} b_{b}^{(0)}) e \mathbf{E}. \nabla \omega_{a b} (\mathbf{r}), \end{array}}\tag{26.10}\label{eq:26.10}\end{equation*}
+where all derivatives are taken with respect to r.
+
+Assuming the external field weak, we can solve the problem by successive approximation with respect to E. In the zero-order approximation, when E=0, the potentials \(\varphi_{a}^{60}(\mathbf{r})\) are even functions of r. Since all the functions \(\omega_{ab}\) and \(\varphi_{a}\) must tend to zero as \(r\to\infty\), we then find from \eqref{eq:26.10}
+\begin{equation*}\archiveformula{T (b_{a}^{(0)} + b_{b}^{(0)}) \omega_{a b}^{(0)} + e (b_{a}^{(0)} z_{a} \varphi_{b}^{(0)} + b_{b}^{(0)} z_{b} \varphi_{a}^{(0)}) = 0.}\tag{26.11}\label{eq:26.11}\end{equation*}
+
+We seek the solution in the form
+\begin{equation*}\archiveformula{\omega_{a b}^{(0)} (\mathbf{r}) = z_{a} z_{b} \omega^{(0)} (\mathbf{r}), \quad e \varphi_{a}^{(0)} (\mathbf{r}) = - T z_{a} \omega^{(0)} (\mathbf{r}).}\tag{26.12}\label{eq:26.12}\end{equation*}
+
+% Source PDF p. 120
+Then equation \eqref{eq:26.11} is satisfied identically, and from \eqref{eq:26.9} we obtain an equation for \(\omega^{(0)}(\mathbf{r})\):
+\begin{equation*}\archiveformula{\triangle \omega^{(0)} (\mathbf{r}) - \omega^{(0)} (\mathbf{r}) / a^{2} = (4 \pi e^{2} / \epsilon T) \delta(\mathbf{r}),}\tag{26.13}\label{eq:26.13}\end{equation*}
+where
+\begin{equation*}\archiveformula{a^{- 2} = (4 \pi e^{2} / \epsilon T) \sum_{\epsilon} N_{\epsilon} z_{\epsilon}^{2}.}\tag{26.14}\label{eq:26.14}\end{equation*}
+
+The solution of this is
+\begin{equation*}\archiveformula{\omega^{(0)} (\mathbf{r}) = - \frac{e^{2}}{\epsilon T} \frac{e^{- r / a}}{r}.}\tag{26.15}\label{eq:26.15}\end{equation*}
+
+The quantity a is the Debye screening distance in the electrolyte solution.
+
+In the next approximation, we put
+\begin{equation*}\archiveformula{\varphi_{a} = \varphi_{a}^{(0)} + \varphi_{a}^{(1)}, \quad \omega_{a b} = \omega_{a b}^{(0)} + \omega_{a b}^{(1)},}\tag{26.16}\label{eq:26.16}\end{equation*}
+where the superscript (1) marks small corrections to the zero-order values. Being scalars, all these corrections have the form E·rf(r), where the f(r) are functions only of the magnitude r; hence all the \(\omega_{ab}^{(1)}\) and \(\varphi_{a}^{(1)}\) are odd functions of r. Since, from \eqref{eq:26.3},
+\begin{equation*}\archiveformula{\omega_{a b}^{(1)} (\mathbf{r}_{1}, \mathbf{r}_{2}) \equiv \omega_{a b}^{(1)} (\mathbf{r}) = \omega_{b a}^{(1)} (\mathbf{r}_{2}, \mathbf{r}_{1}) \equiv \omega_{b a}^{(1)} (- \mathbf{r}),}\end{equation*}
+it follows also that
+\begin{equation*}\archiveformula{\omega_{a b}^{(1)} (\mathbf{r}) = - \omega_{b a}^{(1)} (\mathbf{r}),}\tag{26.17}\label{eq:26.17}\end{equation*}
+if we remember that everywhere \(r=r_{a}-r_{b}\). If the ions a and b are of the same kind, an interchange of suffixes cannot alter the function \(\omega_{ab}^{(1)}(\mathbf{r})\), and therefore \eqref{eq:26.17} shows that such \(\omega_{ab}^{(1)}=0\). Thus the corrections \(\omega_{ab}^{(1)}\) occur only for the correlation functions of pairs of different ions.
+
+To simplify the subsequent calculations, we shall take the case of an electrolyte with ions of only two kinds. Then only one function \(\omega_{12}^{(1)}(\mathbf{r}) = -\omega_{21}^{(1)}(\mathbf{r})\) is non-zero, and substitution of \eqref{eq:26.16} in Poisson's equation \eqref{eq:26.9} gives
+\begin{equation*}\archiveformula{\triangle \varphi_{2}^{(1)} (\mathbf{r}) = - \frac{4 \pi e}{\epsilon} z_{1} N_{1} \omega_{12}^{(1)} (\mathbf{r}),}\tag{26.18}\label{eq:26.18}\end{equation*}
+where \(r = r_{1} - r_{2}\). With the condition of electrical neutrality of the solution, and the above-mentioned symmetry properties of the functions, it is easily seen that the potential \(\varphi_{1}^{(1)}(\mathbf{r})\) satisfies a similar equation, and therefore \(\varphi_{1}^{(1)}(\mathbf{r}) = \varphi_{2}^{(1)}(\mathbf{r})\).
+
+On substituting \eqref{eq:26.16} in \eqref{eq:26.10}, we retain only the term in \(\omega_{12}^{(9)}\) on the right, obtaining
+\begin{equation*}\archiveformula{\begin{array}{r l} T (b_{1}^{(0)} + b_{2}^{(0)}) \triangle \omega_{12}^{(1)} (\mathbf{r}) + e (b_{1}^{(0)} z_{1} - b_{2}^{(0)} z_{2}) \triangle \varphi_{2}^{(1)} (\mathbf{r}) \\ = (b_{1}^{(0)} z_{1} - b_{2}^{(0)} z_{2}) e z_{1} z_{2} \mathbf{E}. \nabla \omega^{(0)} (\mathbf{r}). \end{array}}\tag{26.19}\label{eq:26.19}\end{equation*}
+
+% Source PDF p. 121
+The equations \eqref{eq:26.18} and \eqref{eq:26.19} are solved by Fourier analysis. A set of algebraic equations for the Fourier components \(\omega_{\mathbf{12k}}^{(1)}\) and \(\varphi_{\mathbf{k}}^{(1)}\) is obtained, differing from \eqref{eq:26.18} and \eqref{eq:26.19} by the change of operators \(\nabla \rightarrow \mathbf{i}\mathbf{k},\allowbreak \triangle \rightarrow -\mathbf{k}^2\). The Fourier component of the function \(\omega^{(0)}(\mathbf{r})\) \eqref{eq:26.15} on the right of \eqref{eq:26.19} is
+\begin{equation*}\archiveformula{\omega_{k}^{(0)} = - \frac{e^{2}}{\epsilon T} \frac{4 \pi}{k^{2} + 1 / a^{2}}.}\end{equation*}
+
+The final result for the Fourier component of the potential is
+\begin{equation*}\archiveformula{\varphi_{2 k}^{(1)} = \frac{4 \pi e^{2} z_{1} z_{2} q}{\epsilon T a^{2}} \frac{i k . E}{k^{2} (k^{2} + 1 / a^{2}) (k^{2} + q / a^{2})},}\tag{26.20}\label{eq:26.20}\end{equation*}
+where
+\begin{equation*}\archiveformula{q = \frac{b_{1}^{(0)} z_{1} - b_{2}^{(0)} z_{2}}{(z_{1} - z_{2}) (b_{1}^{(0)} + b_{2}^{(0)})}.}\tag{26.21}\label{eq:26.21}\end{equation*}
+
+Since \(z_{1}\) and \(z_{2}\) have opposite signs, it is evident that \(0 < q < 1\).
+
+The function \(\varphi_{2}^{(1)}(\mathbf{r}_{1},\mathbf{r}_{2})\) is the additional potential at \(\mathbf{r}_1\) when there is an ion 2 at \(\mathbf{r}_2\). The corresponding field strength is
+\begin{equation*}\archiveformula{\mathbf{E}_{2}^{(1)} (\mathbf{r}) = - \nabla_{1} \varphi_{2}^{(1)} (\mathbf{r}_{1}, \mathbf{r}_{2}) = - \nabla \varphi_{2}^{(1)} (\mathbf{r}).}\end{equation*}
+
+Its value for \(r_{1}=r_{2}\) (i.e. r=0) gives the required field which acts on the ion 2 itself and thus alters its mobility.
+
+The Fourier component \(E_{2k}^{(1)} = -i k \varphi_{2k}^{(1)}\). Hence
+\begin{equation*}\archiveformula{\mathbf{E}_{2}^{(1)} (0) = \left[ - \int i \mathbf{k} \varphi_{2 k}^{(1)} e^{i \mathbf{k} \cdot \mathbf{r}} \frac{d^{3} k}{(2 \pi)^{3}} \right]_{\mathbf{r} = 0} = - \int i \mathbf{k} \varphi_{2 k}^{(1)} d^{3} k / (2 \pi)^{3}.}\end{equation*}
+
+Substitution of \eqref{eq:26.20} here leads to the integral
+\begin{equation*}\archiveformula{\mathbf{I} = \int \frac{\mathbf{k} (\mathbf{k} . \mathbf{E})}{k^{2} (k^{2} + 1 / a^{2}) (k^{2} + q / a^{2})} \frac{d^{3} k}{(2 \pi)^{3}}.}\end{equation*}
+
+The averaging over the directions of k replaces \(\mathbf{k}(\mathbf{k}.\mathbf{E})\) by \(\frac{1}{3}k^{2}\mathbf{E}\), and the integral with respect to k is then calculated from the residues of the integrand at the poles k=i/a and \(k=i\sqrt{q}/a\):
+\begin{equation*}\archiveformula{\mathbf{I} = \mathbf{E} a / 12 \pi (1 + \sqrt{q}).}\end{equation*}
+
+Thus the total field acting on the ion 2 is
+\begin{equation*}\archiveformula{\mathbf{E} + \mathbf{E}_{2}^{(1)} (0) = \left[ 1 - \frac{e^{2} | z_{1} z_{2} | q}{3 \epsilon T a (1 + \sqrt{q})} \right] \mathbf{E}.}\tag{26.22}\label{eq:26.22}\end{equation*}
+
+A similar result is obtained for the field acting on the ion 1, as is evident from the symmetry of the expression \eqref{eq:26.22} with respect to the suffixes 1 and 2. Multiplying the field \eqref{eq:26.22} by \(b^{(0)}ez\), we obtain the velocity acquired by the ion, and if this is written in the form bezE it follows that the expression in square brackets gives the ratio \(b/b^{(0)}\). Thus the required relaxation correction to the ion mobility is found to be
+% Source PDF p. 122
+\begin{equation*}\archiveformula{b_{\text{ rel }} = - b \frac{e^{2} | z_{1} z_{2} | q}{3 \epsilon T a (1 + \sqrt{q})}.}\tag{26.23}\label{eq:26.23}\end{equation*}
+
+This effect reduces the mobility.

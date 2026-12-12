@@ -1,0 +1,54 @@
+\setcounter{section}{42}\section{连续谱中的跃迁}\label{sec:43}
+
+% Source PDF p. 155
+微扰论的一个最重要应用, 是计算恒定(与时间无关)微扰作用下连续谱中的跃迁概率. 我们早就指出过, 连续谱的态差不多总是简并的. 用某种方式选好对应于某一给定能级的一套未受扰波函数以后, 我们可以把这个问题作如下处理: 设在某一初始时刻, 已知该系统处于其中的某一态中, 试求跃迁到具有同一能量的另一态的概率. 对从初态 \(i\) 跃迁到 \(\nu_{f}\) 和 \(\nu_{f} + \mathrm{d}\nu_{f}\) 间隔内的态讲来, 根据 \eqref{eq:42.5} 式我们立刻得(改变式中的记号, 并令该式中的 \(\omega = 0\) )
+\begin{equation*}\archiveformula{\mathrm{d} w_{f i} = \frac{2 \pi}{\hbar} | V_{f i} |^{2} \delta(E_{f} - E_{i}) \mathrm{d} \nu_{f}.}\tag{43.1}\label{eq:43.1}\end{equation*}
+
+这个表式正如我们所预料的,除了 \(E_{f}=E_{i}\) 以外都等于零:在恒定微扰的作用下,只有能量相同的态才能彼此跃迁.必须注意的是,对连续谱状态的跃迁而言, \(dw_{fi}\) 不能直接看作跃迁概率;甚至它的量纲也不一定是[1/时间].在\eqref{eq:43.1}式中, \(dw_{fi}\) 代表单位时间内的跃迁次数,其量纲依赖于连续谱波函数所选的归一化方式.①
+
+% Source PDF p. 156
+我们来计算受扰后的波函数, 它在微扰作用之前等于原来的未受扰波函数 \(\psi_{i}^{(0)}\). 采用 \hyperref[sec:42]{\S~42} 末段所给的方法, 我们可把微扰看作是按 \(e^{\lambda t}\) 规律浸渐地加入的, 然后取 \(\lambda \to 0\). 按 \eqref{eq:42.7} 式, 令 \(\omega = 0\), 并更换记号, 得
+\begin{equation*}\archiveformula{a_{f i}^{(1)} = V_{f i} \frac{\exp \left\{\frac{\mathrm{i}}{\hbar} \left(E_{f} - E_{i}\right) t + \lambda t \right\}}{E_{i} - E_{f} + \mathrm{i} \lambda \hbar}.}\tag{43.2}\label{eq:43.2}\end{equation*}
+
+受扰波函数为
+\begin{equation*}\archiveformula{\symbf{\Psi}_{i} = \symbf{\Psi}_{i}^{(0)} + \int a_{f i}^{(1)} \symbf{\Psi}_{f}^{(0)} d \nu_{f}.}\end{equation*}
+式中的积分遍及整个连续谱\footnote{如果还有离散谱,则在此式(以及随后的式子)中尚需加进对离散谱各态的求和项.}. 把\eqref{eq:43.2}式代入, 得
+\begin{equation*}\archiveformula{\symbf{\Psi}_{i} = \left[ \psi_{i}^{(0)} + \int V_{f i} \psi_{f}^{(0)} \frac{\mathrm{d} \nu_{f}}{E_{i} - E_{f} + \mathrm{i} 0} \right] \exp \left(- \frac{\mathrm{i}}{\hbar} E_{i} t\right).}\tag{43.3}\label{eq:43.3}\end{equation*}
+
+取极限 \(\lambda \to 0\) 时， \(\mathbf{e}^{\lambda t}\) 因子变成 \(1 + \mathrm{i}0\) 项代表 \(\lambda\) 从正值趋于零时 \(\mathrm{i}\lambda\) 的极值，它确定了对变量 \(E_{f}\) 的积分方式（ \(\mathrm{d}E_{f}\) 是 \(\mathrm{d}\nu_{f}\) 中的一个因子，它和描述连续谱态的其它量的微分乘在一起）。没有 \(\mathrm{i}\lambda\) 项，\eqref{eq:43.3}的被积函数在 \(E_{f} = E_{i}\) 处就会有极点，积分在极点附近将会发散， \(\mathrm{i}\lambda\) 项把这个极点移到复变量 \(E_{f}\) 的上半平面中去，作完 \(\lambda \to 0\) 的极限手续后，极点回到实轴上，但是我们知道，此时积分路径必须从极点的下面绕过去：
+
+\archiveimage{0.419}{p0156-2911.jpg}
+
+(43.4)
+
+\eqref{eq:43.3}式中的时间因子表明,这个函数和原来的未受扰函数属于同一能量 \(E_{i}\).换句话说,下列函数
+\begin{equation*}\archiveformula{\psi_{i} = \psi_{i}^{(0)} + \int \frac{V_{f i}}{E_{i} - E_{f} + \mathrm{i} 0} \psi_{f}^{(0)} \mathrm{d} \nu_{f}}\tag{43.5}\label{eq:43.5}\end{equation*}
+
+满足薛定谔方程
+\begin{equation*}\archiveformula{\left(\hat{H}_{0} + \hat{V}\right) \psi_{i} = E_{i} \psi_{i}.}\end{equation*}
+
+因此,所得表式自然和\eqref{eq:38.8}式一致\footnote{采用此式时,根据 \(\psi_{i}\) 在远距离处的渐近式中只能包含出射波(不能含入射波)这一条件,就能确定积分路径(见 \hyperref[sec:136]{\S~136}).}.
+
+\archivenote{① 此处所讲的理论包括很多现象,例如各种碰撞;系统无论在初态和末态都是一群自由粒子,而微扰就是它们之间的相互作用.波函数适当归一化后,\eqref{eq:43.1}式就成为碰撞截面(见\hyperref[sec:126]{\S~126}).}
+
+% Source PDF p. 157
+上述计算相当于微扰论的一级近似. 不难算出它的二级近似, 为此, 我们需要推导 \(\Psi_{i}\) 的下一级近似表式. 采用 \hyperref[sec:38]{\S~38} 的方法 (现在我们已经知道了处理“发散”积分的方法) 容易做到这一点. 简单计算后, 得
+\begin{equation*}\archiveformula{\Psi_{i} = \left\{\psi_{i}^{(0)} + \int \left[ V_{f i} + \int \frac{V_{f \nu} V_{\nu i}}{E_{i} - E_{\nu} + \mathrm{i} 0} \mathrm{d} \nu \right] \times \frac{\psi_{f}^{(0)} \mathrm{d} \nu_{f}}{E_{i} - E_{f} + \mathrm{i} 0} \right\} \mathrm{e}^{- (\mathrm{i} / \hbar) E_{i} t}.}\end{equation*}
+
+将此式和\eqref{eq:43.3}式比较,直接模拟\eqref{eq:43.1}式,即能写出相应的跃迁概率(确切地说,是跃迁次数)公式:
+\begin{equation*}\archiveformula{\mathrm{d} w_{f i} = \frac{2 \pi}{\hbar} \left| V_{f i} + \int \frac{V_{f \nu} V_{\nu i}}{E_{i} - E_{\nu} + \mathrm{i} 0} \mathrm{d} \nu \right|^{2} \delta(E_{i} - E_{f}) \mathrm{d} \nu_{f}.}\tag{43.6}\label{eq:43.6}\end{equation*}
+
+矩阵元 \(V_{fi}\) 对于所考虑的跃迁讲来, 有可能等于零. 此时一级近似为零, \eqref{eq:43.6} 式变成
+\begin{equation*}\archiveformula{\mathrm{d} w_{f i} = \frac{2 \pi}{\hbar} \left| \int \frac{V_{f \nu} V_{\nu i}}{E_{i} - E_{\nu}} \mathrm{d} \nu \right|^{2} \delta(E_{i} - E_{f}) \mathrm{d} \nu_{f}.}\tag{43.7}\label{eq:43.7}\end{equation*}
+
+应用上式时, \(E_{\nu}=E_{i}\) 点一般不是被积函数的极点,于是对 \(E_{\nu}\) 的积分方式就无关紧要了,积分可沿实轴进行.
+
+\(V_{f\nu}\) 和 \(V_{\nu i}\) 都不等于零的那些 \(\nu\) 态, 通常称作 \(i \rightarrow f\) 跃迁的中间态. 直观地讲, 好像这种跃迁分成 \(i \rightarrow \nu\) 和 \(\nu \rightarrow f\) 两步走 (当然, 这只是一种口头上的说法). 也有可能 \(i \rightarrow f\) 的跃迁不能通过一个而要连接通过好几个中间态才能发生. \eqref{eq:43.7} 式可以立即推广到这种情形, 例如, 如果需要两个中间态, 则有
+\begin{equation*}\archiveformula{\mathrm{d} w_{f i} = \frac{2 \pi}{\hbar} \left| \int \frac{V_{f \nu^{\prime}} V_{\nu^{\prime} \nu} V_{\nu i}}{\left(E_{i} - E_{\nu^{\prime}}\right) \left(E_{i} - E_{\nu}\right)} \mathrm{d} \nu \mathrm{d} \nu^{\prime} \right|^{2} \delta \left(E_{f} - E_{i}\right) \mathrm{d} \nu_{f}.}\tag{43.8}\label{eq:43.8}\end{equation*}
+
+最后,为了澄清取(43.4)的积分路径的数学含义,我们来证明下列公式:
+\begin{equation*}\archiveformula{\int \frac{f (x) \mathrm{d} x}{x - a - \mathrm{i} 0} = P \int \frac{f (x) \mathrm{d} x}{x - a} + \mathrm{i} \pi f (a),}\tag{43.9}\label{eq:43.9}\end{equation*}
+式中积分沿着包括 \(x = a\) 点在内的实轴段. 如果我们沿着半径为 \(\rho\) 的一个半圆绕过极点 \(x = a\), 我们发现, 整个积分等于沿实轴从下限积到 \(a - \rho\) 再从 \(a + \rho\) 积到上限的两个积分, 再加上被积函数在极点处的留数的 \(\mathrm{i}\pi\) 倍. 取极限 \(\rho \to 0\) 时, 沿实轴的两个积分就变成沿整段的主值积分 (用 \(P\) 表示), 结果就是 \eqref{eq:43.9} 式, 该式也可用符号形式表成
+\begin{equation*}\archiveformula{\frac{1}{x - a - \mathrm{i} 0} = P \frac{1}{x - a} + \mathrm{i} \pi \delta(x - a),}\tag{43.10}\label{eq:43.10}\end{equation*}
+
+\(P\) 代表对 \(f(x) / (x - a)\) 的积分取主值.

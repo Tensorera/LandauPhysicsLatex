@@ -1,0 +1,76 @@
+\setcounter{section}{120}\section{耗散函数}\label{sec:121}
+
+% Source PDF p. 339
+物体在外部介质中的宏观运动一般来讲都伴随着不可逆的摩擦过程,它最终导致运动停止.这时物体的动能转变成热,或者说被耗散.
+
+对这样一种运动作纯力学的研究显然是不可能的；因为宏观运动的能量转变成物体和介质的分子热运动的能量，所以纯力学研究将要求建立所有这些粒子的运动方程。因此，对于在介质中的物体是否能建立只含其宏观坐标的运动方程，这个问题属于统计物理范围。
+
+但是这个问题在普遍的形式下是不可能解决的. 因为物体原子的内部运动不仅依赖于物体在给定时刻的运动, 而且还依赖于这个运动的以往历史, 所以一般来讲, 运动方程中不仅会出现物体的宏观坐标 \(Q_{1}, Q_{2}, \cdots, Q_{s}\) 和它们对时间的一阶、二阶导数, 而且还将出现所有更高阶的导数 (更准确地讲, 函数 \(Q_{i}(t)\) 受到某种积分算符的作用). 在这种情况下, 系统宏观运动的拉格朗日函数当然不存在, 而不同情形的运动方程将具有完全不同的性质.
+
+如果可以认为,系统在给定时刻的状态完全取决于坐标 \(Q_{i}\) 和速度 \(\dot{Q}_{i}\), 而高阶导数可略(是否小的精确判据必须针对每一种具体情形建立), 那么这时可以在普遍的形式下建立运动方程. 我们还将假设速度 \(\dot{Q}_{i}\) 本身足够小, 以至于它们的高次幂也可略. 最后, 假设所讨论的运动是在某种平衡位置附近的小振动, 这种情形也正是通常在讨论中遇到的. 这里假定已适当选取坐标 \(Q_{i}\), 使得在平衡位置时 \(Q_{i} = 0\). 于是, 系统的动能 \(K(\dot{Q}_{i})\) 是速度 \(\dot{Q}_{i}\) 的二次函数, 而不依赖于坐标
+
+(120.2a)
+
+\archivenote{\(X_{i} = \frac{1}{T_{0}}\frac{\partial R_{\min}}{\partial x_{i}},\)}
+
+\archivenote{① 由于熵的变化和 \(R_{\min}\) 之间的这种关系，也可以把 \(X_{i}\) 定义成}
+
+\archivenote{有时候这比用定义\eqref{eq:120.2}更方便(参看\eqref{eq:22.7}).}
+
+% Source PDF p. 340
+\(Q_{i}\) 本身, 而外力作用引起的势能 \(U(Q_{i})\) 是坐标 \(Q_{i}\) 的二次函数.
+
+我们引入广义动量 \(P_{i}\) ，像通常一样定义为
+\begin{equation*}\archiveformula{P_{i} = \frac{\partial K (\dot{Q}_{i})}{\partial \dot{Q}_{i}}.}\tag{121.1}\label{eq:121.1}\end{equation*}
+
+它们决定了动量有速度线性组合的形式. 借助于这些等式我们又可以用动量来表示速度, 代入动能的表达式后, 得到动能是动量的二次函数, 并且有以下等式:
+\begin{equation*}\archiveformula{\dot{Q}_{i} = \frac{\partial K (P_{i})}{\partial P_{i}}.}\tag{121.2}\label{eq:121.2}\end{equation*}
+
+如果完全忽略耗散过程,那么运动方程就是通常的力学方程;根据运动方程,动量对时间的导数等于相应的广义力:
+\begin{equation*}\archiveformula{\dot{P}_{i} = - \frac{\partial U}{\partial Q_{i}}.}\tag{121.3}\label{eq:121.3}\end{equation*}
+
+首先应当注意:方程\eqref{eq:121.2}和\eqref{eq:121.3}形式上同动理学系数对称性原理是一致的,只要把在\hyperref[sec:120]{\S~120}中引入的 \(x_{1},x_{2},\cdots,x_{2s}\) 理解为坐标 \(Q_{i}\) 和动量 \(P_{i}\).实际上,把物体从处于平衡位置的静止状态移到位置为 \(Q_{i}\) 且动量为 \(P_{i}\) 的状态所需的最小功为
+\begin{equation*}\archiveformula{R_{\min} = K (P_{i}) + U (Q_{i}),}\end{equation*}
+
+因此 \(X_{1}, X_{2}, \cdots, X_{2s}\) 这些量可以解释为如下的导数(参看 \hyperref[sec:120]{\S~120} 最后一个脚注):
+\begin{equation*}\archiveformula{X_{Q_{i}} = \frac{1}{T} \frac{\partial R_{\min}}{\partial Q_{i}} = \frac{1}{T} \frac{\partial U}{\partial Q_{i}}}\end{equation*}
+\begin{equation*}\archiveformula{X_{P_{i}} = \frac{1}{T} \frac{\partial R_{\min}}{\partial P_{i}} = \frac{1}{T} \frac{\partial K}{\partial P_{i}},}\end{equation*}
+而方程\eqref{eq:121.2}和\eqref{eq:121.3}相当于关系式\eqref{eq:120.5}，并且
+\begin{equation*}\archiveformula{\gamma_{Q_{i} P_{i}} = - T = - \gamma_{P_{i} Q_{i}},}\end{equation*}
+
+(与规则\eqref{eq:121.2}一致这里所遇到的就是时间反号时一个变量 \((Q_{i})\) 保持不变而另一个变量 \((P_{i})\) 反号的情形).
+
+依照普遍关系式\eqref{eq:120.5}，现在以如下方式写出包含耗散过程的运动方程：把 \(X_{Q_i}, X_{P_i}\) 这些量的某种线性组合附加到等式\eqref{eq:121.2}和\eqref{eq:121.3}的右边，同时使得动理学系数所要求的对称性仍能满足。但是很容易看出，方程\eqref{eq:121.2}必须保持不变，因为它们只不过是动量的定义\eqref{eq:121.1}的必然推论，而与耗散过程之存在与否无关。这表明加到方程式\eqref{eq:121.3}上去的只能是 \(X_{P_i}\) （即导数 \(\frac{\partial K}{\partial P_i}\) ）这些量的线性组合，否则动理学系数的对称性被破坏。
+
+于是我们得到一组如下形式的方程
+% Source PDF p. 341
+\begin{equation*}\archiveformula{\dot{P}_{i} = - \frac{\partial U}{\partial Q_{i}} - \sum_{k = 1}^{s} \gamma_{i k} \frac{\partial K}{\partial P_{k}},}\end{equation*}
+式中常系数 \(\gamma_{ik}\) 彼此有关：
+\begin{equation*}\archiveformula{\gamma_{i k} = \gamma_{k i}.}\tag{121.4}\label{eq:121.4}\end{equation*}
+
+把 \(\frac{\partial K}{\partial P_k} = \dot{Q}_k\) 代入，最后可写：
+\begin{equation*}\archiveformula{\dot{P}_{i} = - \frac{\partial U}{\partial Q_{i}} - \sum_{k = 1}^{s} \gamma_{i k} \dot{Q}_{k}.}\tag{121.5}\label{eq:121.5}\end{equation*}
+
+这就是所求的运动方程组. 我们看到: 在所考虑近似下, 耗散过程的存在导致附加摩擦力以运动速度的线性函数出现. 由于关系式\eqref{eq:121.4}, 摩擦力可写成如下的二次函数对相应速度的导数:
+\begin{equation*}\archiveformula{f = \frac{1}{2} \sum_{i, k} \gamma_{i k} \dot{Q}_{i} \dot{Q}_{k},}\tag{121.6}\label{eq:121.6}\end{equation*}
+
+这个函数称为耗散函数. 于是
+\begin{equation*}\archiveformula{\dot{P}_{i} = - \frac{\partial U}{\partial Q_{i}} - \frac{\partial f}{\partial \dot{Q}_{i}}.}\tag{121.7}\label{eq:121.7}\end{equation*}
+
+引入拉格朗日函数 \(L = K - U\) ，可以把这些运动方程写成形式
+\begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} \frac{\partial L}{\partial \dot{Q}_{i}} - \frac{\partial L}{\partial Q_{i}} = - \frac{\partial f}{\partial \dot{Q}_{i}},}\tag{121.8}\label{eq:121.8}\end{equation*}
+
+它们与通常形式的拉格朗日方程式不同之处在于右边出现耗散函数的导数.
+
+摩擦的存在使得运动物体的总机械能 \((K + U)\) 减少. 根据 \hyperref[sec:120]{\S~120} 的普遍结果, 能量衰减率决定于耗散函数. 由于本节所用记号与 \hyperref[sec:120]{\S~120} 有所不同, 我们再重新证明一下. 我们有:
+\begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} (K + U) = \sum_{i = 1}^{s} \left(\frac{\partial K}{\partial P_{i}} \dot{P}_{i} + \frac{\partial U}{\partial Q_{i}} \dot{Q}_{i}\right) = \sum_{i} \dot{Q}_{i} \left(\dot{P}_{i} + \frac{\partial U}{\partial Q_{i}}\right),}\end{equation*}
+
+把\eqref{eq:121.7}代入,并注意到耗散函数是二次的,我们得到:
+\begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} (K + U) = - \sum_{i} \dot{Q}_{i} \frac{\partial f}{\partial \dot{Q}_{i}} = - 2 f,}\tag{121.9}\label{eq:121.9}\end{equation*}
+
+这正是我们所预期的.
+
+最后我们指出:在有外磁场存在的情形下,运动方程仍旧有\eqref{eq:121.5}的形式,区别只在于\eqref{eq:121.4}应改写为
+\begin{equation*}\archiveformula{\gamma_{i k} (\boldsymbol{H}) = \gamma_{k i} (- \boldsymbol{H}).}\end{equation*}
+
+但是正是由于这个缘故,不存在任何耗散函数可以用它的导数来定义摩擦力;运动方程也就不能写成\eqref{eq:121.7}的形式.

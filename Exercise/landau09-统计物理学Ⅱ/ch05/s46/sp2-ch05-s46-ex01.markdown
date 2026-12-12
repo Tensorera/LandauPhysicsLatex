@@ -1,0 +1,142 @@
+## 题面
+
+> [中文第 9 卷 · §46 · 第 1 题 · 原书 PDF 第 190 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch05-ex-s46-problems.tex) / [英文第 9 卷 · §46 · 第 1 题 · 原书 PDF 第 199 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch05-ex-s46-problems.tex)
+
+对参数 $\kappa=\delta/\xi\ll1$ 的超导体，求弱磁场对穿透深度的首阶修正。考虑平面表面，外磁场平行于表面，超导体占据表面一侧的半空间。采用高斯单位制。
+
+## 解答
+
+### 解题思路
+
+从伦敦指数衰减出发，先求磁场对序参量振幅的二阶抑制，再把振幅变化代回磁场方程。有效穿透深度由总穿透磁通确定，只需计算矢势在表面处的修正。
+
+### 弱场下的序参量
+
+取 $X$ 为指向超导体内部的实际距离，外场沿 $z$ 轴。令
+
+$$
+x=\frac{X}{\delta},\qquad
+h=\frac{\mathfrak H}{H_{\mathrm c}},\qquad
+f=\frac{\psi}{\psi_0},\qquad
+A=\frac{A_y^{\mathrm{phys}}}{H_{\mathrm c}\delta}.
+$$
+
+取 $f$ 为实函数，撇号表示对无量纲距离 $x$ 求导，于是 $B_z/H_{\mathrm c}=A'$。无量纲金兹堡–朗道方程及边界条件为
+
+$$
+f''=\kappa^2\left(f^2-1+\frac12 A^2\right)f,
+\qquad
+A''=f^2 A,
+$$
+
+$$
+f'(0)=0,\qquad A'(0)=h,\qquad
+f(\infty)=1,\qquad A(\infty)=0.
+$$
+
+远处 $f$ 必须趋于零场体相值 $1$，相应地 $f'$ 趋于零。把远处条件写成 $f'(\infty)=1$ 与均匀体相不相容。
+
+写成 $f=1+f_1$、$A=-h\,\mathrm e^{-x}+A_1$。其中 $-h\,\mathrm e^{-x}$ 是伦敦矢势，$f_1$ 的领先阶为 $h^2$，$A_1$ 的领先阶为 $h^3$。保留 $f_1$ 方程中的 $h^2$ 项，得
+
+$$
+f_1''-2\kappa^2 f_1=\frac12\kappa^2 h^2\mathrm e^{-2x}.
+$$
+
+令 $k=\sqrt2\,\kappa$。衰减解由 $\mathrm e^{-2x}$ 的特解和 $\mathrm e^{-kx}$ 的齐次解组成。代入方程，再由 $f_1'(0)=0$ 确定系数，得到
+
+$$
+f_1(x)=C\left(\mathrm e^{-2x}-\frac{2}{k}\mathrm e^{-kx}\right),
+\qquad
+C=\frac{\kappa^2 h^2}{4(2-\kappa^2)}.
+$$
+
+在 $\kappa\ll1$ 时，后一项的系数为 $-\kappa h^2/(4\sqrt2)$，比前一项高一个量级。它表示表面附近的序参量受到抑制，并在实际距离 $\xi/\sqrt2$ 的尺度上恢复。
+
+### 由表面矢势求有效穿透深度
+
+在 $h^3$ 阶，矢势修正满足
+
+$$
+A_1''-A_1=-2h\,\mathrm e^{-x}f_1(x),
+\qquad A_1'(0)=0,\qquad A_1(\infty)=0.
+$$
+
+乘以 $\mathrm e^{-x}$ 并积分，左边可写成 $[\mathrm e^{-x}(A_1'+A_1)]_0^\infty=-A_1(0)$，因此
+
+$$
+A_1(0)=2h\int_0^\infty\mathrm e^{-2x}f_1(x)\,\mathrm dx
+=2hC\left(\frac14-\frac{2}{k(2+k)}\right)
+=-\frac{\kappa h^3}{4\sqrt2}+O(\kappa^2h^3).
+$$
+
+定义有效穿透深度，使 $\mathfrak H\delta_{\mathrm{eff}}=\int_0^\infty B_z(X)\,\mathrm dX$。恢复有量纲距离后，
+
+$$
+\frac{\delta_{\mathrm{eff}}}{\delta}
+=\frac{A(\infty)-A(0)}{h}
+=1-\frac{A_1(0)}{h}.
+$$
+
+所以在弱场展开的二次项中，保留 $\kappa$ 的首阶，得到
+
+$$
+\boxed{\delta_{\mathrm{eff}}\simeq
+\delta\left[1+\frac{\kappa}{4\sqrt2}
+\left(\frac{\mathfrak H}{H_{\mathrm c}}\right)^2\right]}.
+$$
+
+修正为正，因为外场抑制表面附近的序参量，削弱了屏蔽电流。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. We take the surface of the superconductor as the $yz$ -plane, with the $z$ -axis in the direction of the external field $\hat{\mathbf{y}}$ , and the $x$ -axis into the body. The distribution of the field and $\psi$ in the superconductor is given by equations (46.8), (46.9), which are to be solved with the boundary conditions
+
+$$
+\begin{array}{l l} \psi^ {\prime} = 0, & B = A ^ {\prime} = \mathfrak {H} \quad \text { at } \quad x = 0, \\ \psi^ {\prime} = 1, & A = 0 \quad \text { at } \quad x = \infty ; \end{array}
+$$
+
+the first of these is (45.15). We seek the solution in the form
+
+$$
+\psi = 1 + \psi_ {1} (x), \quad A _ {i} = - \mathfrak {S} e ^ {- x} + A _ {1} (x),
+$$
+
+where $\psi_{1}$ and $A_{1}$ are small corrections to the solution at x = 0, which corresponds to the London decay of the field (44.13). The correction $\psi_{1}$ is given by the equation
+
+$$
+\psi_ {1} ^ {\prime \prime} = 2 x ^ {2} \psi_ {1} + \frac {1}{2} x ^ {2} \mathfrak {H} ^ {2} e ^ {- 2 x},
+$$
+
+whence, with the boundary conditions,
+
+$$
+\psi_ {1} = \frac {1}{8} \varkappa^ {2} \mathfrak {H} ^ {2} e ^ {- 2 x} - \frac {1}{4 \sqrt {2}} \varkappa \mathfrak {H} ^ {2} e ^ {- \sqrt {2 x x}}.\tag{1}
+$$
+
+For $A_{1}$ we can now write the equation
+
+$$
+A _ {1} ^ {\prime \prime} = A _ {1} - 2 \mathfrak {H} e ^ {- x} \psi_ {1},
+$$
+
+and substitute for $\psi_{1}$ only the second term in (1), which is of the first order in $\kappa$ . Using the boundary condition ( $A_{1}^{\prime}=0$ when $\kappa=0$ ) and neglecting where possible the higher-order terms with respect to $\kappa$ in the coefficients, we find
+
+$$
+A _ {1} = - \frac {1}{8} \mathfrak {S} ^ {3} \big [ (1 + \sqrt {2 x}) e ^ {- x} - e ^ {- (1 + \sqrt {2 x}) x} \big ].\tag{2}
+$$
+
+This gives the corrections to the field decay within the superconductor. The effective penetration depth $\delta_{eff}$ is, by definition, such that
+
+$$
+\mathfrak {H} \delta_ {\mathrm{ett}} = \int_ {0} ^ {\infty} B (x) d x = - A (0) = \mathfrak {H} - A _ {1} (0).
+$$
+
+Returning to ordinary units, we find from (2)
+
+$$
+\delta_ {\text { eff }} = \delta \left[ 1 + \frac {\varkappa}{4 \sqrt {2}} \left(\frac {\mathfrak {H}}{H _ {e}}\right) ^ {2} \right].
+$$
+
+---

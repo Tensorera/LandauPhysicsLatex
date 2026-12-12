@@ -1,0 +1,46 @@
+\setcounter{section}{74}\section{Expansion in powers of the density}\label{sec:75}
+
+% Source PDF p. 248
+The equation of state \eqref{eq:74.6} derived in \hyperref[sec:74]{\S~74} consists essentially of the first two terms in an expansion of the pressure in powers of \(1/V\):
+\begin{equation*}\archiveformula{P = \frac{N T}{V} \left(1 + \frac{N B (T)}{V} + \frac{N^{2} C (T)}{V^{2}} + \dots\right).}\tag{75.1}\label{eq:75.1}\end{equation*}
+
+The first term in the expansion corresponds to an ideal gas. The second term is obtaining by taking into account the interaction between pairs of molecules, and the subsequent terms must involve the interactions between groups of three, four, etc., molecules. †
+
+The coefficients \(B, C, \ldots\) in the expansion \eqref{eq:75.1} are called the second, third, etc., virial coefficients. To determine these quantities, it is convenient to begin by calculating the potential \(\Omega\), not the free energy. Let us again consider a monatomic gas, and start from the general formula \eqref{eq:35.5}, which for a gas consisting of identical particles becomes
+\begin{equation*}\archiveformula{e^{- \Omega / T} = \sum_{N = 0}^{\infty} \frac{1}{N !} e^{\mu N / T} \int e^{- E_{N} (p, q) / T} d \Gamma_{N}.}\tag{75.2}\label{eq:75.2}\end{equation*}
+
+† The dimensionless small parameter with respect to which the expansion is made is actually the ratio \(Nv_{0}/V\) of the “volume” \(v_{0}\) of one molecule to the gas volume per molecule V/N.
+
+% Source PDF p. 249
+The factor 1/N! is included and the integration is then taken simply over the whole phase space of the system of N particles; cf. \eqref{eq:31.7}.
+
+In the successive terms of the sum over N, the energy \(E_{N}(p,q)\) has the following forms. For N=0, of course, \(E_{0}(p,q)\equiv0\). For N=1, it is simply the kinetic energy of one atom:
+\begin{equation*}\archiveformula{E_{1} (p, q) = p^{2} / 2 m.}\end{equation*}
+
+For N = 2 it consists of the kinetic energy of the two atoms and the energy of their interaction:
+\begin{equation*}\archiveformula{E_{2} (p, q) = \sum_{a = 1}^{2} \frac{p_{a}^{2}}{2 m} + U_{12}.}\end{equation*}
+
+Similarly,
+\begin{equation*}\archiveformula{E_{3} (p, q) = \sum_{a = 1}^{3} \frac{p_{a}^{2}}{2 m} + U_{123},}\end{equation*}
+where \(U_{123}\) is the interaction energy of three atoms (which in general is not equal to the sum \(U_{12} + U_{13} + U_{23}\) ), and so on.
+
+We substitute these expressions in \eqref{eq:75.2} and use the notation
+\begin{equation*}\archiveformula{\xi = \frac{e^{\mu / T}}{(2 \pi \hbar)^{3}} \int e^{- p^{2} / 2 m T} d^{3} p = \left(\frac{m T}{2 \pi \hbar^{2}}\right)^{3 / 2} e^{\mu / T}.}\tag{75.3}\label{eq:75.3}\end{equation*}
+
+We shall see below that this is simply equal to \(P_{id}/T\), where \(P_{id}\) is the pressure of an ideal gas for given T and V. We obtain
+\begin{equation*}\archiveformula{\begin{array}{l} \Omega = - T \log \left\{1 + \xi V + \frac{\xi^{2}}{2 !} \iint e^{- U_{13} / T} \mathrm{d} V_{1} \mathrm{d} V_{2} \right. \\ \left. + \frac{\xi^{3}}{3 !} \iiint e^{- U_{133} / T} \mathrm{d} V_{1} \mathrm{d} V_{2} \mathrm{d} V_{3} + \dots \right\}. \end{array}}\end{equation*}
+
+Each of the \(U_{12}, U_{123}, \ldots\) is a function only of the distances between the atoms; hence, by using the relative coordinates of the atoms (relative to the first atom, say), we reduce the multiplicity of the integrals by one, with a further factor V entering:
+\begin{equation*}\archiveformula{\begin{array}{l} \Omega = - P V = - T \log \left\{1 + \xi V + \frac{\xi^{2} V}{2 !} \int e^{- U_{12} / T} \mathrm{d} V_{2} \right. \\ \left. + \frac{\xi^{3} V}{3 !} \iint e^{- U_{123} / T} \mathrm{d} V_{2} \mathrm{d} V_{3} + \dots \right\}. \end{array}}\end{equation*}
+
+Finally, we expand this expression in powers of \(\xi\); the resulting series can be written as
+\begin{equation*}\archiveformula{P = T \sum_{n = 1}^{\infty} \frac{J_{n}}{n !} \xi^{n},}\tag{75.4}\label{eq:75.4}\end{equation*}
+% Source PDF p. 250
+where
+\begin{equation*}\archiveformula{\begin{array}{l} J_{1} = 1, \quad J_{2} = \int(e^{- U_{13} / T} - 1) \mathrm{d} V_{2}, \\ J_{3} = \iint (e^{- U_{13} / T} - e^{- U_{13} / T} - e^{- U_{13} / T} - e^{- U_{23} / T} + 2) \mathrm{d} V_{2} \mathrm{d} V_{3}, \end{array}}\tag{75.5}\label{eq:75.5}\end{equation*}
+etc. The structure of the integrals \(J_{n}\) is evident; the integrand in \(J_{n}\) is appreciably different from zero only if n atoms are close together, i.e. in a collision of n atoms.
+
+Differentiating \eqref{eq:75.4} with respect to \(\mu\), we obtain the number of particles in the gas, since \(N = -(\partial \Omega / \partial \mu)_{T,V} = V(\partial P / \partial \mu)_{T,V}\). Bearing in mind that by definition \eqref{eq:75.3} \(\partial \xi / \partial \mu = \xi / T\), we have
+\begin{equation*}\archiveformula{N = V \sum_{n = 1}^{\infty} \frac{J_{n}}{(n - 1) !} \xi^{n}.}\tag{75.6}\label{eq:75.6}\end{equation*}
+
+The two equations \eqref{eq:75.4} and \eqref{eq:75.6} give in parametric form (with parameter \(\xi\) ) the relation between P, V and T, i.e. the equation of state of the gas. Eliminating \(\xi\), we can obtain the equation of state in the form of the series \eqref{eq:75.1} with any desired number of terms. †

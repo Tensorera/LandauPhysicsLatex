@@ -1,0 +1,65 @@
+\setcounter{section}{54}\section{自旋算符}\label{sec:55}
+
+% Source PDF p. 201
+在本章以后各节中,我们不想讨论波函数与坐标的关系.例如,当我们讲到坐标系旋转后函数 \(\psi(\sigma)\) 的行为时,我们可以假定该粒子处于原点,使得它的坐标在旋转中保持不变,这样得到的结果将标志出 \(\psi(\sigma)\) 函数对自旋变量 \(\sigma\) 而言的行为.
+
+变量 \(\sigma\) 和普通变量(坐标变量)的区别在于它的离散性.一个线性算符作用在离散变量 \(\sigma\) 的函数上,所得的最普遍形式为
+\begin{equation*}\archiveformula{(\hat{f} \psi) (\sigma) = \sum_{\sigma^{\prime}} f_{\sigma \sigma^{\prime}} \psi (\sigma^{\prime}),}\tag{55.1}\label{eq:55.1}\end{equation*}
+其中的 \(f_{\sigma \sigma'}\) 是一些常数. 我们把 \(\hat{f}\psi\) 放在括号内是为了强调在它后面所跟的自旋宗量不是属于原函数 \(\psi\), 而是属于用算符 \(\hat{f}\) 作用后所得的那个函数. 容易证明, \(f_{\sigma \sigma'}\) 是和按通常规则\eqref{eq:11.5}所定义的算符矩阵元一致的\footnote{注意\eqref{eq:55.1}式右边矩阵元的下标次序与\eqref{eq:11.11}式中的通常次序相反.}.
+
+\eqref{eq:11.5} 中对坐标的积分现在换成对离散变量求和, 所以矩阵元的定义为
+\begin{equation*}\archiveformula{f_{\sigma_{2} \sigma_{1}} = \sum_{\sigma} \psi_{\sigma_{2}}^{*} (\sigma) [ \hat{f} \psi_{\sigma_{1}} (\sigma) ].}\tag{55.2}\label{eq:55.2}\end{equation*}
+其中 \(\psi_{\sigma_1}(\sigma)\) 和 \(\psi_{\sigma_2}(\sigma)\) 是算符 \(\hat{s}_z\) 的本征函数，属于本征值 \(s_z = \sigma_1\) 和 \(\sigma_2\) ；每个函数对应于一个态，粒子处于此态时具有确定的 \(s_z\) 值，亦即此时波函数只有一个分量不等于零\footnote{更明确地说,我们应写成}：
+\begin{equation*}\archiveformula{\psi_{\sigma_{1}} (\sigma) = \delta_{\sigma \sigma_{1}}, \quad \psi_{\sigma_{2}} (\sigma) = \delta_{\sigma \sigma_{2}},}\tag{55.3}\label{eq:55.3}\end{equation*}
+
+根据\eqref{eq:55.1}，
+\begin{equation*}\archiveformula{\left(\hat{f} \psi_{\sigma_{1}}\right) (\sigma) = \sum_{\sigma^{\prime}} f_{\sigma \sigma^{\prime}} \psi_{\sigma_{1}} \left(\sigma^{\prime}\right) = \sum_{\sigma^{\prime}} f_{\sigma \sigma^{\prime}} \delta_{\sigma^{\prime} \sigma_{1}} = f_{\sigma \sigma_{1}}.}\end{equation*}
+
+把上式及 \(\psi_{\sigma_{2}}(\sigma)\) 的表式代入\eqref{eq:55.2}，该式恒得到满足；证毕.
+
+由此可见,作用于 \(\sigma\) 的函数上的算符可以表成一个 \((2s+1)\) 行 \((2s+1)\) 列的矩阵.特别是自旋算符本身,作用在波函数上后,按\eqref{eq:55.1}有
+\begin{equation*}\archiveformula{(\hat{s} \psi) (\sigma) = \sum_{\sigma^{\prime}} s_{\sigma \sigma^{\prime}} \psi (\sigma^{\prime}).}\tag{55.4}\label{eq:55.4}\end{equation*}
+
+按照 \hyperref[sec:54]{\S~54} 末段所述, 矩阵 \(\hat{s}_x, \hat{s}_y, \hat{s}_z\) 与 \hyperref[sec:27]{\S~27} 所得的矩阵 \(\hat{L}_x, \hat{L}_y, \hat{L}_z\) 相同, 只是把字母 \(L\) 和 \(M\) 改成 \(s\) 和 \(\sigma\):
+
+\archivenote{\(\psi_{\sigma_{1}}(\sigma)=\psi(x,y,z)\delta_{\sigma_{1}\sigma}.\)}
+
+\archivenote{\eqref{eq:55.3} 中略去了坐标因子, 在那里并不重要.}
+
+\archivenote{我们必须再一次强调 \(s_{2}\) 的特定本征值 \(\sigma_{1}\) 或 \(\sigma_{2}\) 有别于独立变量 \(\sigma\).}
+
+% Source PDF p. 202
+\begin{equation*}\archiveformula{\left. \begin{array}{l} \left(s_{x}\right)_{\sigma , \sigma - 1} = \left(s_{x}\right)_{\sigma - 1, \sigma} = \frac{1}{2} \sqrt{(s + \sigma) (s - \sigma + 1)}, \\ \left(s_{y}\right)_{\sigma , \sigma - 1} = - \left(s_{y}\right)_{\sigma - 1, \sigma} = - \frac{1}{2} \mathrm{i} \sqrt{(s + \sigma) (s - \sigma + 1)}, \\ \left(s_{z}\right)_{\sigma , \sigma} = \sigma . \end{array} \right\}}\tag{55.5}\label{eq:55.5}\end{equation*}
+
+这就确定了自旋算符.
+
+在自旋为 \(\frac{1}{2}\left(s = \frac{1}{2},\sigma = \pm \frac{1}{2}\right)\) 的重要情形下，这些矩阵是两行两列的，具有下列形式
+\begin{equation*}\archiveformula{\hat{\boldsymbol{s}} = \frac{1}{2} \hat{\symbf{\sigma}},}\tag{55.6}\label{eq:55.6}\end{equation*}
+其中\footnote{\eqref{eq:55.7} 中所列的矩阵, 行和列都按 \(\sigma\) 的值编号, 行数对应于矩阵元的第一个脚标, 列数则对应于第二个脚标. 目前情形下, 这些编号数为 \(\frac{1}{2}\) 和 \(-\frac{1}{2}\). \eqref{eq:55.4} 式所示的算符, 其作用是把矩阵的第 \(\sigma\) 行乘以由波函数各个分量组成的一个列矩阵:}
+\begin{equation*}\archiveformula{\hat{\sigma}_{x} = \left( \begin{array}{c c} 0 & 1 \\ 1 & 0 \end{array} \right), \hat{\sigma}_{y} = \left( \begin{array}{c c} 0 & - i \\ i & 0 \end{array} \right), \hat{\sigma}_{z} = \left( \begin{array}{c c} 1 & 0 \\ 0 & - 1 \end{array} \right).}\tag{55.7}\label{eq:55.7}\end{equation*}
+
+这些矩阵称为泡利矩阵. 矩阵 \(\hat{s}_z = \frac{1}{2} \hat{\sigma}_z\) 确是对角的, 因为它是用 \(s_z\) 本身的本征函数组来定义的\footnote{用同一字母代表自旋分量和泡利矩阵,不会发生混淆.因为后者总是带有“\textasciicircum{}”符号.}.
+
+下面是泡利矩阵的一些特殊性质. 把\eqref{eq:55.7}中的矩阵直接相乘, 得下列方程:
+\begin{equation*}\archiveformula{\left. \begin{array}{l} \hat{\sigma}_{x}^{2} = \hat{\sigma}_{y}^{2} = \hat{\sigma}_{z}^{2} = 1, \\ \hat{\sigma}_{y} \hat{\sigma}_{z} = \mathrm{i} \hat{\sigma}_{x}, \hat{\sigma}_{z} \hat{\sigma}_{x} = \mathrm{i} \hat{\sigma}_{y}, \hat{\sigma}_{x} \hat{\sigma}_{y} = \mathrm{i} \hat{\sigma}_{z}, \end{array} \right\}}\tag{55.8}\label{eq:55.8}\end{equation*}
+
+由上式及一般对易关系\eqref{eq:54.1}，得
+\begin{equation*}\archiveformula{\hat{\sigma}_{i} \hat{\sigma}_{k} + \hat{\sigma}_{k} \hat{\sigma}_{i} = 2 \delta_{i k},}\tag{55.9}\label{eq:55.9}\end{equation*}
+
+亦即泡利矩阵彼此反对易. 根据以上诸式, 不难验证下列有用的公式:
+\begin{equation*}\archiveformula{\hat{\symbf{\sigma}}^{2} = 3, \quad (\hat{\symbf{\sigma}} \cdot \boldsymbol{a}) (\hat{\symbf{\sigma}} \cdot \boldsymbol{b}) = \boldsymbol{a} \cdot \boldsymbol{b} + \mathrm{i} \hat{\symbf{\sigma}} \cdot \boldsymbol{a} \times \boldsymbol{b}.}\tag{55.10}\label{eq:55.10}\end{equation*}
+式中的 a 和 b 是任意矢量\footnote{\eqref{eq:55.8}—\eqref{eq:55.10}右边与 \(\hat{\sigma}\) 无关之项，当然应该理解成为乘有一个两行两列单位矩阵.}. 按照上列诸式, 由矩阵 \(\hat{\sigma}_{i}\) 组成的任意标量多项式,都可以化简成一个与 \(\hat{\sigma}\) 无关的项以及 \(\hat{\sigma}\) 的线性项；因此， \(\hat{\sigma}\) 算符的任意标量函数都可化成一个线性函数（见题1）。最后，泡利矩阵及其乘积的迹（对角元之和）为
+
+\archivenote{\(\psi = \left( \begin{array}{c}\psi \left( \frac{1}{2} \right)\\ \psi \left( -\frac{1}{2} \right) \end{array} \right).\)}
+% Source PDF p. 203
+\begin{equation*}\archiveformula{\operatorname{tr} \sigma_{i} = 0, \operatorname{tr} \sigma_{i} \sigma_{k} = 2 \delta_{i k}.}\tag{55.11}\label{eq:55.11}\end{equation*}
+
+本章的以后几节,将对波函数的自旋性质,包括在坐标系任意旋转下的行为,进行详细的讨论,但是我们可以立刻看出波函数的一种重要性质,即绕z轴转动下它们的行为.
+
+假定绕 \(z\) 轴转动无限小角 \(\delta \phi\). 这种转动的算符, 可通过角动量算符 (目前情形下是自旋算符) 表成 \(1 + \mathrm{i}\delta \phi \cdot \hat{s}_z\). 因此, 作为转动的结果, 函数组 \(\psi(\sigma)\) 变成 \(\psi(\sigma) + \delta \psi(\sigma)\), 其中
+\begin{equation*}\archiveformula{\delta \psi (\sigma) = \mathrm{i} \delta \phi \cdot \hat{s}_{z} \psi (\sigma) = \mathrm{i} \sigma \psi (\sigma) \delta \phi ,}\end{equation*}
+
+把上式写成 \(\mathrm{d}\psi / \mathrm{d}\phi = \mathrm{i}\sigma \psi(\sigma)\) 形式, 并进行积分, 我们发现转过有限角 \(\phi\) 时 \(\psi(\sigma)\) 变成
+\begin{equation*}\archiveformula{\psi^{\prime} (\sigma) = \psi (\sigma) e^{i \sigma \phi}.}\tag{55.12}\label{eq:55.12}\end{equation*}
+
+特别是转过 \(2\pi\) 角后， \(\psi(\sigma)\) 要乘以因子 \(\mathrm{e}^{2\pi\mathrm{i}\sigma}\) ，这个因子对所有的 \(\sigma\) 而言都是一样的，它等于 \((-1)^{2s}(2\sigma\) 和 \(2s\) 的宇称永远相同）。由此可见，当坐标系统轴旋转一整周以后，自旋为整数的粒子波函数回到原值，而自旋为半整数的粒子波函数要变一符号。

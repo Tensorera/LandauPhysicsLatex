@@ -1,0 +1,60 @@
+\setcounter{section}{109}\section{高斯分布}\label{sec:110}
+
+% Source PDF p. 308
+我们已经一再强调: 表征处于平衡状态的宏观物体的各物理量, 实际上总是在很大的精确程度上等于它们的平均值. 但是对平均值的偏离无论多么小, 它们总是存在的(通常说: 这些量在涨落), 因而发生寻求这些偏差的概率分布的问题.
+
+我们来考虑某一闭合系统, 设 \(x\) 为表征整个系统或其某一部分的某个物理量 (在前一种情况下, 这个量不一定要像能量那样在闭合系统中严格地保持恒定). 今后, 为方便起见, 假设已经从 \(x\) 中减去平均值 \(\bar{x}\), 因此在下面处处假定 \(\bar{x} = 0\).
+
+在 \hyperref[sec:7]{\S~7} 中所作的讨论表明: 如果把系统的熵形式地看成子系统能量精确值的函数, 那么函数 \(e^{S}\) 给出能量的概率分布 (公式 \eqref{eq:7.17}). 但是很容易看出: 在讨论中根本没有用到能量特有的任何性质. 因此, 同样的推理可导致下面的结果: x 这个量的值在 x 和 \(x + dx\) 间隔内的概率正比于 \(\mathrm{e}^{S(x)}\), 式中 \(S(x)\) 是在形式上作为 x 精确值的函数的熵. 把这个概率用 \(w(x) \, dx\) 来表示, 我们有\footnote{该公式首先由 A. 爱因斯坦(1907)用于研究涨落.}:
+\begin{equation*}\archiveformula{w (x) = \text{\text{常数}} \cdot \mathrm{e}^{S (x)}.}\tag{110.1}\label{eq:110.1}\end{equation*}
+
+在对该公式进一步研究以前,先考虑一下它的适用范围.得出公式\eqref{eq:110.1}的整个推导隐含地假定了x这个量的经典性质\footnote{当然, 这并不意味着整个系统必须是经典的. 系统的 (除 \(x\) 以外的) 其它量可以是量子性的.}.因此我们必须求出保证量子效应可以忽略的条件.
+
+在量子力学中大家知道,在能量和某一个量 x 二者的量子不确定度之间存
+
+% Source PDF p. 309
+在着关系式
+\begin{equation*}\archiveformula{\Delta E \Delta x \sim \hbar \dot{x},}\end{equation*}
+式中 \(\dot{x}\) 是 \(x\) 这个量的经典变化率(参看第三卷 §16).
+
+设我们所感兴趣的 \(x\) 这个量具有非平衡值，且它的变化率可以用时间 \(\tau\) 来表征\footnote{时间 \(\tau\) 并不一定是 \(x\) 这个量达到平衡值的弛豫时间, 如果它以振荡的方式趋于 \(\bar{x}\), 则 \(\tau\) 可以小于弛豫时间. 例如, 如果我们所讨论的是物体的某一小部分 (其线度 \(\sim a\) ) 中压强的变化, 那么 \(\tau\) 与波长为 \(\lambda \sim a\) 的声振动的周期同数量级, 即 \(\tau \sim a / c\), 其中 \(c\) 为声速.}；这时 \(\dot{x} \sim \frac{x}{\tau}\) ，因此
+\begin{equation*}\archiveformula{\Delta E \Delta x \sim \frac{\hbar x}{\tau}.}\end{equation*}
+
+显然， \(x\) 这个量只能在其量子不确定度很小的条件下： \(\Delta x \ll x\) ，可以说具有确定值；于是
+\begin{equation*}\archiveformula{\Delta E \gg \frac{\hbar}{\tau}.}\end{equation*}
+由此可见,能量的不确定度必须比 \(\frac{\hbar}{\tau}\) 大得多.因而系统的熵这时具有不确定度
+\begin{equation*}\archiveformula{\Delta S \gg \frac{\hbar}{\tau T}.}\end{equation*}
+
+要使公式\eqref{eq:110.1}具有实际意义,显然必须使熵的不确定度远小于1: \(\Delta S\ll1\),由此得出
+\begin{equation*}\archiveformula{T \gg \frac{\hbar}{\tau}, \quad \tau \gg \frac{\hbar}{T}.}\tag{110.2}\label{eq:110.2}\end{equation*}
+
+这就是所求的条件. 当温度太低或 \(x\) 这个量的变化太快 \((\tau\) 太小) 时, 涨落就不能再按热力学处理, 而纯量子的涨落将起首要的作用.
+
+现在我们回到\eqref{eq:110.1}式. 熵 S 在 \(x = \bar{x} = 0\) 时具有极大值. 因此
+\begin{equation*}\archiveformula{\left. \frac{\partial S}{\partial x} \right|_{x = 0} = 0, \quad \left. \frac{\partial^{2} S}{\partial x^{2}} \right|_{x = 0} <   0.}\end{equation*}
+
+涨落中的 \(x\) 这个量很小. 把 \(S(x)\) 展开成 \(x\) 的幂级数, 并只取到二次项, 我们得到:
+\begin{equation*}\archiveformula{S (x) = S (0) - \frac{\beta}{2} x^{2},}\tag{110.3}\label{eq:110.3}\end{equation*}
+式中 \(\beta\) 是一正常数. 代入\eqref{eq:110.1}, 我们就得到下面形式的概率分布:
+\begin{equation*}\archiveformula{w (x) \mathrm{d} x = A \exp \left(- \frac{\beta}{2} x^{2}\right) \mathrm{d} x.}\end{equation*}
+
+归一化常数 \(A\) 由条件
+\begin{equation*}\archiveformula{\int w (x) \mathrm{d} x = 1}\end{equation*}
+
+% Source PDF p. 310
+给出. 虽然我们在这里所用的 \(w(x)\) 的表达式只适用于很小的 \(x\), 但是被积函数随 \(|x|\) 的增加而很快地减小, 所以积分范围可以拓展为从 \(-\infty\) 到 \(+\infty\) 的所有值. 积分后我们得到 \(A = \sqrt{\beta / 2\pi}\).
+
+因此涨落 \(x\) 的不同值的概率分布由以下公式确定：
+\begin{equation*}\archiveformula{w (x) \mathrm{d} x = \sqrt{\frac{\beta}{2 \pi}} \exp \left(- \frac{\beta}{2} x^{2}\right) \mathrm{d} x.}\tag{110.4}\label{eq:110.4}\end{equation*}
+
+这种类型的分布称为高斯分布；它在 \(x = 0\) 处具有极大值，并在其两侧对称地随着 \(|x|\) 的增加而很快减小.
+
+涨落的均方值等于
+\begin{equation*}\archiveformula{\left\langle x^{2} \right\rangle = \int_{- \infty}^{\infty} x^{2} w (x) \mathrm{d} x = \frac{1}{\beta}.}\tag{110.5}\label{eq:110.5}\end{equation*}
+所以高斯分布可以写成
+\begin{equation*}\archiveformula{w (x) \mathrm{d} x = \frac{1}{\sqrt{2 \pi \left\langle x^{2} \right\rangle}} \exp \left(- \frac{x^{2}}{2 \left\langle x^{2} \right\rangle}\right) \mathrm{d} x.}\tag{110.6}\label{eq:110.6}\end{equation*}
+
+正如所料， \(\langle x^2 \rangle\) 愈小，则 \(w(x)\) 的极大值愈尖锐.
+
+应该指出,知道了均方值 \(\langle x^{2}\rangle\),就可以求出任何函数 \(\varphi(x)\) 的均方值.由于x很小我们有 ①:
+\begin{equation*}\archiveformula{\left\langle (\Delta \varphi)^{2} \right\rangle = \left(\frac{\mathrm{d} \varphi}{\mathrm{d} x}\right)_{x = 0}^{2} \left\langle x^{2} \right\rangle .}\tag{110.7}\label{eq:110.7}\end{equation*}

@@ -1,0 +1,70 @@
+\setcounter{section}{6}\section{The equations of equilibrium for isotropic bodies}\label{sec:7}
+
+% Source PDF p. 27
+Let us now derive the equations of equilibrium for isotropic solid bodies. To do so, we substitute in the general equations \eqref{eq:2.7}
+\begin{equation*}\archiveformula{\partial \sigma_{i k} / \partial x_{k} + \rho g_{i} = 0}\end{equation*}
+the expression \eqref{eq:5.11} for the stress tensor. We have
+\begin{equation*}\archiveformula{\frac{\partial \sigma_{i k}}{\partial x_{k}} = \frac{E \sigma}{(1 + \sigma) (1 - 2 \sigma)} \frac{\partial u_{l l}}{\partial x_{i}} + \frac{E}{1 + \sigma} \frac{\partial u_{i k}}{\partial x_{k}}.}\end{equation*}
+
+Substituting
+\begin{equation*}\archiveformula{u_{i k} = \frac{1}{2} \left(\frac{\partial u_{i}}{\partial x_{k}} + \frac{\partial u_{k}}{\partial x_{i}}\right),}\end{equation*}
+% Source PDF p. 28
+we obtain the equations of equilibrium in the form
+\begin{equation*}\archiveformula{\frac{E}{2 (1 + \sigma)} \frac{\partial^{2} u_{i}}{\partial x_{k}^{2}} + \frac{E}{2 (1 + \sigma) (1 - 2 \sigma)} \frac{\partial^{2} u_{l}}{\partial x_{i} \partial x_{l}} + \rho g_{i} = 0.}\tag{7.1}\label{eq:7.1}\end{equation*}
+
+These equations can be conveniently rewritten in vector notation. The quantities \(\partial^{2}u_{l}/\partial x_{k}^{2}\) are components of the vector \(\triangle u\), and \(\partial u_{l}/\partial x_{l} \equiv div u\). Thus the equations of equilibrium become
+\begin{equation*}\archiveformula{\triangle \mathbf{u} + \frac{1}{1 - 2 \sigma} \mathbf{g r a d} \operatorname{div} \mathbf{u} = - \rho \mathbf{g} \frac{2 (1 + \sigma)}{E}.}\tag{7.2}\label{eq:7.2}\end{equation*}
+
+It is sometimes useful to transform this equation by using the vector identity \(\mathbf{grad}\) \(\operatorname{div} \mathbf{u} = \triangle \mathbf{u} + \mathbf{curl} \mathbf{curl} \mathbf{u}\). Then \eqref{eq:7.2} becomes
+\begin{equation*}\archiveformula{\begin{array}{r l} \text{ grad   div } & u - \frac{1 - 2 \sigma}{2 (1 - \sigma)} \text{ curl   curl } u \\ & = - \rho g \frac{(1 + \sigma) (1 - 2 \sigma)}{E (1 - \sigma)}. \end{array}}\tag{7.3}\label{eq:7.3}\end{equation*}
+
+We have written the equations of equilibrium for a uniform gravitational field, since this is the body force most usually encountered in the theory of elasticity. If there are other body forces, the vector \(\rho g\) on the right-hand side of the equation must be replaced accordingly.
+
+A very important case is that where the deformation of the body is caused, not by body forces, but by forces applied to its surface. The equation of equilibrium then becomes
+\begin{equation*}\archiveformula{(1 - 2 \sigma) \triangle \mathbf{u} + \mathbf{g r a d} \operatorname{div} \mathbf{u} = 0}\tag{7.4}\label{eq:7.4}\end{equation*}
+or
+\begin{equation*}\archiveformula{2 (1 - \sigma) \operatorname{grad} \operatorname{div} \mathbf{u} - (1 - 2 \sigma) \operatorname{curl} \operatorname{curl} \mathbf{u} = 0.}\tag{7.5}\label{eq:7.5}\end{equation*}
+
+The external forces appear in the solution only through the boundary conditions.
+
+Taking the divergence of equation \eqref{eq:7.4} and using the identity
+\begin{equation*}\archiveformula{\operatorname{div} \mathbf{g r a d} \equiv \triangle ,}\end{equation*}
+we find
+\begin{equation*}\archiveformula{\triangle \operatorname{div} \mathbf{u} = 0,}\tag{7.6}\label{eq:7.6}\end{equation*}
+i.e. div u (which determines the volume change due to the deformation) is a harmonic function. Taking the Laplacian of equation \eqref{eq:7.4}, we then obtain
+\begin{equation*}\archiveformula{\triangle \triangle \mathbf{u} = 0,}\tag{7.7}\label{eq:7.7}\end{equation*}
+i.e. in equilibrium the displacement vector satisfies the biharmonic equation. These results remain valid in a uniform gravitational field (since the right-hand side of equation \eqref{eq:7.2} gives zero on differentiation), but not in the general case of external forces which vary through the body.
+
+% Source PDF p. 29
+The fact that the displacement vector satisfies the biharmonic equation does not, of course, mean that the general integral of the equations of equilibrium (in the absence of body forces) is an arbitrary biharmonic vector; it must be remembered that the function \(\mathbf{u}(x,y,z)\) also satisfies the lower-order differential equation \eqref{eq:7.4}. It is possible, however, to express the general integral of the equations of equilibrium in terms of the derivatives of an arbitrary biharmonic vector (see Problem 10).
+
+If the body is non-uniformly heated, an additional term appears in the equation of equilibrium. The stress tensor must include the term
+\begin{equation*}\archiveformula{- K \alpha (T - T_{0}) \delta_{i k}}\end{equation*}
+
+(see \eqref{eq:6.2}), and \(\partial \sigma_{ik} / \partial x_k\) accordingly contains a term
+\begin{equation*}\archiveformula{- K \alpha \partial T / \partial x_{i} = - [ E \alpha / 3 (1 - 2 \sigma) ] \partial T / \partial x_{i}.}\end{equation*}
+
+The equation of equilibrium thus takes the form
+\begin{equation*}\archiveformula{\frac{3 (1 - \sigma)}{1 + \sigma} \operatorname{grad} \operatorname{div} \mathbf{u} - \frac{3 (1 - 2 \sigma)}{2 (1 + \sigma)} \operatorname{curl} \operatorname{curl} \mathbf{u} = \alpha \operatorname{grad} T.}\tag{7.8}\label{eq:7.8}\end{equation*}
+
+Let us consider the particular case of a plane deformation, in which one component of the displacement vector \((u_{z})\) is zero throughout the body, while the components \(u_{x}, u_{y}\) depend only on x and y. The components \(u_{zz}, u_{xz}, u_{yz}\) of the strain tensor then vanish identically, and therefore so do the components \(\sigma_{xz}, \sigma_{yz}\) of the stress tensor (but not the longitudinal stress \(\sigma_{zz}\), the existence of which is implied by the constancy of the length of the body in the z-direction).
+
+Since all quantities are independent of the co-ordinate z, the equations of equilibrium (in the absence of external body forces) \(\partial\sigma_{ik}/\partial x_{k}=0\) reduce in this case to two equations:
+\begin{equation*}\archiveformula{\frac{\partial \sigma_{x x}}{\partial x} + \frac{\partial \sigma_{x y}}{\partial y} = 0, \quad \frac{\partial \sigma_{y x}}{\partial x} + \frac{\partial \sigma_{y y}}{\partial y} = 0.}\tag{7.9}\label{eq:7.9}\end{equation*}
+
+The most general functions \(\sigma_{xx}, \sigma_{xy}, \sigma_{yy}\) satisfying these equations are of the form
+\begin{equation*}\archiveformula{\sigma_{x x} = \partial^{2} \chi / \partial y^{2}, \quad \sigma_{x y} = - \partial^{2} \chi / \partial x \partial y, \quad \sigma_{y y} = \partial^{2} \chi / \partial x^{2},}\tag{7.10}\label{eq:7.10}\end{equation*}
+where \(\chi\) is an arbitrary function of x and y. It is easy to obtain an equation which must be satisfied by this function. Such an equation must exist, since the three quantities \(\sigma_{xx}, \sigma_{xy}, \sigma_{yy}\) can be expressed in terms of the two quantities \(u_{x}, u_{y}\), and are therefore not independent. Using formulae \eqref{eq:5.13}, we find, for a plane deformation,
+\begin{equation*}\archiveformula{\sigma_{x x} + \sigma_{y y} = E (u_{x x} + u_{y y}) / (1 + \sigma) (1 - 2 \sigma).}\end{equation*}
+
+\archivenote{† The use of the theory of functions of a complex variable provides very powerful methods of solving plane problems in the theory of elasticity. See N. I. MUSKHELISHVILI, Some Basic Problems of the Mathematical Theory of Elasticity, 2nd English ed., P. Noordhoff, Groningen 1963.}
+
+% Source PDF p. 30
+But
+\begin{equation*}\archiveformula{\sigma_{x x} + \sigma_{y y} = \triangle \chi , \quad u_{x x} + u_{y y} = \frac{\partial u_{x}}{\partial x} + \frac{\partial u_{y}}{\partial y} \equiv \operatorname{div} \mathbf{u},}\end{equation*}
+and, since by \eqref{eq:7.6} div \(\mathbf{u}\) is harmonic, we conclude that the function \(\chi\) satisfies the equation
+\begin{equation*}\archiveformula{\triangle \triangle \chi = 0,}\tag{7.11}\label{eq:7.11}\end{equation*}
+i.e. it is biharmonic. This function is called the stress function. When the plane problem has been solved and the function \(\chi\) is known, the longitudinal stress \(\sigma_{zz}\) is determined at once from the formula
+\begin{equation*}\archiveformula{\sigma_{z z} = \sigma E (u_{x x} + u_{y y}) / (1 + \sigma) (1 - 2 \sigma) = \sigma (\sigma_{x x} + \sigma_{y y}),}\end{equation*}
+or
+\begin{equation*}\archiveformula{\sigma_{z z} = \sigma \triangle \chi .}\tag{7.12}\label{eq:7.12}\end{equation*}

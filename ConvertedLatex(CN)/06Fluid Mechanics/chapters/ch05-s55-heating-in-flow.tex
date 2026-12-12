@@ -1,0 +1,34 @@
+\setcounter{section}{54}\section{运动流体中物体的加热}\label{sec:55}
+
+% Source PDF p. 253
+浸入静止流体中的温度计所指示的温度等于流体的温度. 如果流体是运动的, 则温度计所指示的温度略高于流体的温度. 这是因为, 温度计表面附近的流体因内摩擦而减速, 从而受到加热.
+
+一般问题可以用以下方式提出. 设一个任意形状的物体浸入运动流体中, 经过足够长时间后达到了某种热平衡, 需要确定这时出现在它们之间的温度差 \(T_{1} - T_{0}\).
+
+该问题的解由方程 \eqref{eq:50.2} 给出, 但是现在已经不能像方程 \eqref{eq:53.1} 那样忽略黏性项; 正是黏性项决定了我们在这里所关注的效应. 因此, 对于定常状态, 我们有方程
+\begin{equation*}\archiveformula{\boldsymbol{v} \cdot \nabla T = \chi \Delta T + \frac{\nu}{2 c_{p}} \left(\frac{\partial v_{i}}{\partial x_{k}} + \frac{\partial v_{k}}{\partial x_{i}}\right)^{2}.}\tag{55.1}\label{eq:55.1}\end{equation*}
+这里还应当补充流体本身的运动方程\eqref{eq:53.3}，严格地说，还包括固体内的热传导方程。在物体热导率足够小的极限情况下，可以完全忽略物体中的热传导，从而认为物体表面上每一点的温度就简单地等于流体在该点的温度，而流体的温度则通过求解方程\eqref{eq:55.1}来获得，相应边界条件是 \(\partial T / \partial n = 0\) ，即没有热流通过物体表面。相反，在物体热导率足够大的极限情况下，可以近似地要求物体表面上各点的温度相同。这时，整个表面上的导数 \(\partial T / \partial n\) 一般不为零，应当仅仅要求通过物体整个表面的总热流（即 \(\partial T / \partial n\) 在整个表面上的积分）为零即可。在这两种极限情况下，物体的热导率都不显含在问题的解中；我们在下面将假设二者必居其一。
+
+方程 \eqref{eq:55.1} 和 \eqref{eq:55.3} 包含常参量 \(\chi, \nu\) 和 \(c_p\), 此外在方程的解中还有物体的尺寸 \(l\) 和来流速度 \(U\) (温度差 \(T_1 - T_0\) 现在不是任意的参量, 它本身应当通过求解方程来确定). 从这些参量可以构成两个独立的无量纲组合, 我们取它们为 \(Re\) 和 \(Pr\). 于是可以断定, 所求的温度差 \(T_1 - T_0\) 等于某个具有温度量纲的量 (我们取其为 \(U^2 / c_p\) ) 乘以 \(Re\) 和 \(Pr\) 的一个函数:
+\begin{equation*}\archiveformula{T_{1} - T_{0} = \frac{U^{2}}{c_{p}} f (R e, P r).}\tag{55.2}\label{eq:55.2}\end{equation*}
+
+当雷诺数非常小时, 即当速度 \(U\) 足够小时, 容易确定这个函数的形式. 这时, 方程 \eqref{eq:55.1} 中的 \(\pmb{v} \cdot \nabla T\) 远小于 \(\chi \Delta T\), 所以方程 \eqref{eq:55.1} 简化为
+\begin{equation*}\archiveformula{\chi \Delta T = - \frac{\nu}{2 c_{p}} \left(\frac{\partial v_{i}}{\partial x_{k}} + \frac{\partial v_{k}}{\partial x_{i}}\right)^{2}.}\tag{55.3}\label{eq:55.3}\end{equation*}
+
+在物体尺寸 l 量级的距离上, 温度和速度发生显著变化. 所以, 对方程 \eqref{eq:55.3}
+
+% Source PDF p. 254
+的两边进行估计, 结果给出
+\begin{equation*}\archiveformula{\frac{\chi (T_{1} - T_{0})}{l^{2}} \sim \frac{\nu U^{2}}{c_{p} l^{2}},}\end{equation*}
+
+于是得到结论: 当 Re 很小时,
+\begin{equation*}\archiveformula{T_{1} - T_{0} = \mathrm{const} \cdot P r \frac{U^{2}}{c_{p}},}\tag{55.4}\label{eq:55.4}\end{equation*}
+其中 const 是与物体形状有关的常数. 我们注意到, 温度差与速度 \(U\) 的平方成正比.
+
+相反, 在 \(Re\) 很大的极限情况下, 速度和温度只在很薄的边界层中才发生变化, 这时也可以对 \eqref{eq:55.2} 中函数 \(f(Pr, Re)\) 的形式作出某些一般结论. 设 \(\delta\) 和 \(\delta'\) 分别是速度和温度有变化的距离. \(\delta\) 和 \(\delta'\) 相差一个依赖于 \(Pr\) 的因子. 在边界层中, 因为黏性而在单位时间内释放的热量由积分 \eqref{eq:16.3} 给出. 如果折合到单位面积的物体表面, 其量级为 \(\nu \rho(U / \delta)^2 \delta = \nu \rho U^2 / \delta\). 另一方面, 这些热量应当等于散失于物体的热量, 即热流
+\begin{equation*}\archiveformula{q = - \varkappa \frac{\partial T}{\partial n} \sim \chi c_{p} \rho \frac{T_{1} - T_{0}}{\delta^{\prime}}.}\end{equation*}
+
+比较这两个表达式, 我们求出结果
+\begin{equation*}\archiveformula{T_{1} - T_{0} = \frac{U^{2}}{c_{p}} f (P r).}\tag{55.5}\label{eq:55.5}\end{equation*}
+
+因此, 函数 \(f\) 在这种情况下也与 \(Re\) 无关, 但它对 \(Pr\) 的依赖关系仍未确定.

@@ -1,0 +1,141 @@
+## 题面
+
+> [中文第 3 卷 · §103 · 第 6 题 · 原书 PDF 第 394 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch13-ex-s103-problems.tex) / [英文第 3 卷 · §103 · 第 6 题 · 原书 PDF 第 434 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch13-ex-s103-problems.tex)
+
+具有电四极矩的系统处于任意外电场中，求外电场的四极相互作用引起的能级分裂。
+
+## 解答
+
+### 解题思路
+
+电四极相互作用由外电势的二阶空间导数决定。把这个对称张量沿主轴对角化后，在给定的角动量多重态内，相互作用就化成三个角动量分量平方的线性组合，可用非对称陀螺的矩阵方法求分裂。
+
+### 建立四极微扰哈密顿量
+
+设外电势为 $\varphi$，在系统中心计算 $T_{ij}=\partial_i\partial_j\varphi$。在电势可于系统尺度上作多极展开的条件下，定义无迹电四极矩算符
+
+$$
+\hat Q_{ij}=\int\hat\rho(\mathbf r)
+\bigl(3x_ix_j-r^2\delta_{ij}\bigr)\,\mathrm d^3r,
+$$
+
+其中 $\hat\rho$ 是电荷密度算符，$\delta_{ij}$ 是克罗内克符号。将电势二阶展开项 $\frac12\sum_{ij}T_{ij}x_ix_j$ 与电荷密度积分，并取其无迹四极部分，可得
+
+$$
+\hat H_Q=\frac16\sum_{ij}\hat Q_{ij}T_{ij}.
+$$
+
+考虑一个与其他能级分隔的角动量 $J$ 多重态，求四极相互作用的一阶分裂。以 $\hbar$ 为角动量单位，在这个多重态内，秩二不可约张量只有一份。因此投影后的 $\hat Q_{ij}$ 必与角动量构成的对称无迹张量成正比，即
+
+$$
+\hat Q_{ij}\ \longrightarrow\
+q\left(\frac{\hat J_i\hat J_j+\hat J_j\hat J_i}{2}
+-\frac{\delta_{ij}}{3}J(J+1)\right),
+$$
+
+其中 $q$ 由该多重态的四极矩矩阵元确定。取 $x,y,z$ 为 $T$ 的三个主轴，记主值为 $T_x,T_y,T_z$，平均值为 $\bar T=(T_x+T_y+T_z)/3$。利用 $\hat J^2=J(J+1)$，可将微扰写成
+
+$$
+\begin{aligned}
+\hat H_Q&=A\hat J_x^2+B\hat J_y^2+C\hat J_z^2,\\
+A&=\tfrac q6(T_x-\bar T),\qquad B=\tfrac q6(T_y-\bar T),\qquad
+C=\tfrac q6(T_z-\bar T),\qquad A+B+C=0.
+\end{aligned}
+$$
+
+$A,B,C$ 都具有能量量纲。它们的和为零来自四极张量的无迹性，对于有非零 $\operatorname{tr}T$ 的电势也成立。二阶展开中的标量部分只给同一 $J$ 多重态带来共同位移。
+
+### 任意 $J$ 的分裂方程
+
+在 $\hat J_z$ 本征基底 $|Jm\rangle$ 中，记 $D_m=\langle Jm|\hat H_Q|Jm\rangle$、$W_m=\langle J,m+2|\hat H_Q|Jm\rangle$。用 $\hat J_x^2+\hat J_y^2=\hat J^2-\hat J_z^2$ 和 $\hat J_x^2-\hat J_y^2=(\hat J_+^2+\hat J_-^2)/2$，得到
+
+$$
+\begin{aligned}
+D_m
+&=\frac{A+B}{2}\bigl[J(J+1)-m^2\bigr]+Cm^2
+=\frac C2\bigl[3m^2-J(J+1)\bigr],\\
+W_m
+&=\frac{A-B}{4}
+\sqrt{(J-m)(J-m-1)(J+m+1)(J+m+2)}.
+\end{aligned}
+$$
+
+再加上 $W_m$ 的厄米共轭元，其余矩阵元为零。对整数或半整数 $J$，都可按步长 $2$ 将 $m$ 分成两列，分别求两个三对角块的本征值。具体地，对一列 $m_1,m_2,\ldots$，令 $P_n(\varepsilon)$ 为该块前 $n$ 行列减去 $\varepsilon$ 乘单位矩阵后的行列式，则
+
+$$
+P_0=1,\qquad P_1=D_{m_1}-\varepsilon,\qquad
+P_n=(D_{m_n}-\varepsilon)P_{n-1}-W_{m_{n-1}}^2P_{n-2}.
+$$
+
+取每块全阶行列式的根即得能量位移 $\Delta E$。若 $J=0$ 或 $J=\frac12$，多重态内没有秩二张量，四极微扰没有一阶分裂。
+
+### 前几个非零四极矩多重态
+
+**$J=1$。** $m=0$ 给出 $D_0=-C$。$m=\pm1$ 块的对角元为 $C/2$，非对角元为 $(A-B)/2$，故其本征值为 $C/2\pm(A-B)/2$。代入 $A+B+C=0$，三个能量位移为
+
+$$
+\Delta E=-A,\quad -B,\quad -C.
+$$
+
+**$J=\frac32$。** 在 $m=-\frac32,\frac12$ 的基底中，一块矩阵为
+
+$$
+\begin{pmatrix}
+\frac32 C & \frac{\sqrt3}{2}(A-B)\\
+\frac{\sqrt3}{2}(A-B) & -\frac32 C
+\end{pmatrix}.
+$$
+
+另一块由 $m\mapsto-m$ 得到，有相同的本征值。用 $(A-B)^2+3C^2=2(A^2+B^2+C^2)$ 化简得
+
+$$
+\Delta E=\pm\sqrt{\frac32(A^2+B^2+C^2)}.
+$$
+
+每个根各出现两次。电四极相互作用在时间反演下不变，这一双重简并与半整数角动量的克拉默斯定理一致。
+
+**$J=2$。** 第 4 题的陀螺矩阵在代入 $a=2A/\hbar^2$、$b=2B/\hbar^2$、$c=2C/\hbar^2$ 后就是本题的矩阵。三个一维块给出 $A+B+4C$、$A+C+4B$、$B+C+4A$，分别化为 $3C,3B,3A$。在 $|0,+\rangle,|2,+\rangle$ 基底中，余下的一块为
+
+$$
+\begin{pmatrix}
+-3C & \sqrt3(A-B)\\
+\sqrt3(A-B) & 3C
+\end{pmatrix}.
+$$
+
+它的两个根为 $\pm\sqrt{9C^2+3(A-B)^2}$，故全部五个能量位移为
+
+$$
+\Delta E=3A,\quad 3B,\quad 3C,\quad
+\pm\sqrt{6(A^2+B^2+C^2)}.
+$$
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. Taking as coordinate axes the principal axes of the tensor $\partial^{\alpha}\phi/\partial x_{i}\partial x_{k}$ (see §76, Problem 3), we bring the quadrupole part of the Hamiltonian of the system to the form
+
+$$
+\hat {H} = A \hat {J} _ {x} ^ {2} + B \hat {J} _ {y} ^ {2} + C \hat {J} _ {z} ^ {2}, A + B + C = 0.
+$$
+
+Owing to the complete formal analogy between this expression and the Hamiltonian (103.1), the problem under consideration is equivalent to that of finding the energy levels of an asymmetrical top, the only difference being that here the sum of the coefficients $A + B + C = 0$ , and the angular momentum can have half-integral values also. For these the calculations must be done afresh by the same method, but for integral $J$ we can use the results of Problems 3 to 5, obtaining the following values for the energy displacement $\Delta E$ for the first few values of $J$ :
+
+$$
+J = 1: \quad \Delta E = - A, - B, - C;
+$$
+
+$$
+J = 3 2: \Delta E = \pm \sqrt {[ 3 (A ^ {2} + B ^ {2} + C ^ {2}) ^ {\cdot} 2 ]};
+$$
+
+$$
+J = 2; \quad \Delta E = 3 A, 3 B, 3 C, \pm \setminus [ 6 (A ^ {2} + B ^ {2} + C ^ {2}) ].
+$$
+
+For $J = 3/2$ the energy levels remain doubly degenerate, in accordance with Kramers' theorem (§60).
+
+[Source: Quantum Mechanics, §103, Problem 6, English PDF pp. 434–435.]
+
+---

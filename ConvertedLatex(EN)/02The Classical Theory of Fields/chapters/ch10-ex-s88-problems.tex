@@ -1,0 +1,72 @@
+\archiveproblems{Problems}
+
+% Source PDF p. 263
+1. Determine the force acting on a particle in a constant gravitational field.
+
+\noindent \textbf{Solution:} For the components of \(\Gamma_{kl}\) which we need, we find the following expressions:
+\begin{equation*}\archiveformula{\begin{array}{l} \Gamma_{00}^{\alpha} = \frac{1}{2} h_{;}^{; \alpha}, \\ \Gamma_{0 \beta}^{\alpha} = \frac{h}{2} (g_{; \beta}^{\alpha} - g_{\beta}^{; \alpha}) - \frac{1}{2} g_{\beta} h^{; \alpha}, \\ \Gamma_{\beta \gamma}^{\alpha} = \lambda_{\beta \gamma}^{\alpha} + \frac{h}{2} [ g_{\beta} (g_{\gamma}^{: \alpha} - g_{; \gamma}^{\alpha} + g_{\gamma} (g_{\beta}^{: \alpha} - g_{; \beta}^{\alpha}) ] + \frac{1}{2} g_{\beta} g_{\gamma} h^{; \alpha}. \end{array}}\tag{1}\end{equation*}
+
+In these expressions all the tensor operations (covariant differentiation, raising and lowering of indices) are carried out in the three-dimensional space with metric \(\gamma_{\alpha\beta}\), on the three-dimensional vector \(g^{\alpha}\) and the three-dimensional scalar h \eqref{eq:88.11}; \(\lambda_{\beta\gamma}^{\alpha}\) is the three-dimensional Christoffel symbol, constructed from the components of the tensor \(\gamma_{\alpha\beta}\) in just the same way as \(\Gamma_{kl}^{i}\) is constructed from the components of \(g_{tk}\); in the computations we use (84.9–12).
+
+Substituting (1) in the equation of motion
+\begin{equation*}\archiveformula{\frac{d u^{\alpha}}{d s} = - \Gamma (u_{00}^{\alpha 0})^{2} - 2 \Gamma_{0 \beta}^{\alpha} u^{0} u^{\beta} - \Gamma_{\beta \gamma}^{\alpha} u^{\beta} u^{\gamma}}\end{equation*}
+and using the expression \eqref{eq:88.14} for the components of the four-velocity, we find after some simple transformations:
+\begin{equation*}\archiveformula{\frac{d}{d s} \frac{v^{\alpha}}{c \sqrt{1 - \frac{v^{2}}{c^{2}}}} = - \frac{h^{: \alpha}}{2 h \left(1 - \frac{v^{2}}{c^{2}}\right)} - \frac{\sqrt{h} (g_{; \beta}^{\alpha} - g_{\beta}^{: \alpha}) v^{\beta}}{c \left(1 - \frac{v^{2}}{c^{2}}\right)} - \frac{\lambda_{\beta \gamma}^{\alpha} v^{\beta} v^{\gamma}}{c^{2} \left(1 - \frac{v^{2}}{c^{2}}\right)}.}\tag{2}\end{equation*}
+
+The force f acting on the particle is the derivative of its momentum p with respect to the (synchronized) proper time, as defined by the three-dimensional covariant differential:
+\begin{equation*}\archiveformula{f^{\alpha} = c \sqrt{1 - \frac{v^{2}}{c^{2}} \frac{D p^{\alpha}}{d s}} = c \sqrt{1 - \frac{v^{2}}{c^{2}} \frac{d}{d s} \frac{m v^{\alpha}}{\sqrt{1 - \frac{v^{2}}{c^{2}}}}} + \lambda_{\beta \gamma} \frac{m v^{\beta} v^{\gamma}}{\sqrt{1 - \frac{v^{2}}{c^{2}}}}.}\end{equation*}
+
+% Source PDF p. 264
+From (2) we therefore have (for convenience we lower the index \(\alpha\) ):
+\begin{equation*}\archiveformula{f_{\alpha} = \frac{m c^{2}}{\sqrt{1 - \frac{v^{2}}{c^{2}}}} \left\{- \frac{\partial}{\partial x^{\alpha}} \ln \sqrt{h} + \sqrt{h} \left(\frac{\partial g_{\beta}}{\partial x^{\alpha}} - \frac{\partial g_{\alpha}}{\partial x^{\beta}}\right) \frac{v^{\beta}}{c} \right\},}\end{equation*}
+or, in the usual three-dimensional notation,\footnote{In three-dimensional curvilinear coordinates, the unit antisymmetric tensor is defined as}
+\begin{equation*}\archiveformula{\mathbf{f} = \frac{m c^{2}}{\sqrt{1 - \frac{v^{2}}{c^{2}}}} \left\{- \nabla \ln \sqrt{h} + \sqrt{h} \frac{\mathbf{v}}{c} \times (\operatorname{curl} \mathbf{g}) \right\}.}\tag{3}\end{equation*}
+
+We note that if the body is at rest, then the force acting on it [the first term in (3)] has a potential. For low velocities of motion the second term in (3) has the form \(mc\sqrt{h}\mathbf{v}\times(\operatorname{curl}\mathbf{g})\) analogous to the Coriolis force which would appear (in the absence of the field) in a coordinate system rotating with angular velocity
+\begin{equation*}\archiveformula{\Omega = \frac{c}{2} \sqrt{h} \operatorname{curl} \mathbf{g}.}\end{equation*}
+
+2. Derive Fermat's principle for the propagation of a ray in a constant gravitational field. Solution: Fermat's principle (\hyperref[sec:53]{\S~53}) states:
+\begin{equation*}\archiveformula{\delta \int k_{\alpha} d x^{\alpha} = 0,}\end{equation*}
+where the integral is taken along the ray, and the integral must be expressed in terms of the frequency \(\omega_{0}\) (which is constant along the ray) and the coordinate differentials. Noting that \(k_{0} = -\partial\psi/\partial x^{0} = (\omega_{0}/c)\), we write:
+\begin{equation*}\archiveformula{\frac{\omega_{0}}{c} = k_{0} = g_{0 t} k^{t} = g_{00} k^{0} + g_{0 \alpha} k^{\alpha} = h (k^{0} - g_{\alpha} k^{\alpha}).}\end{equation*}
+
+Substituting this in the relation \(k_{i}k^{i}=g_{ik}k^{i}k^{k}=0\), written in the form
+\begin{equation*}\archiveformula{h (k^{0} - g_{\alpha} k^{\alpha})^{2} - \gamma_{\alpha \beta} k^{\alpha} k^{\beta} = 0,}\end{equation*}
+
+\archivenote{\(\eta_{\alpha \beta \gamma} = \sqrt{\gamma} e_{\alpha \beta \gamma},\quad \eta^{\alpha \beta \gamma} = \frac{1}{\sqrt{\gamma}} e^{\alpha \beta \gamma},\)}
+\archivenote{where \(e_{123}=e^{123}=1\), and the sign changes under transposition of indices [compare (83.13–14)]. Accordingly the vector \(c=a\times b\), defined as the vector dual to the antisymmetric tensor \(c_{\beta\gamma}=a_{\beta}b_{\gamma}-a_{\gamma}b_{\beta}\), has components:}
+
+\archivenote{\(c_{\alpha} = \frac{1}{2}\sqrt{\gamma} e_{\alpha \beta \gamma}c^{\beta \gamma} = \sqrt{\gamma} e_{\alpha \beta \gamma}a^{\beta}b^{\gamma},\quad c^{\alpha} = \frac{1}{2\sqrt{\gamma}} e^{\alpha \beta \gamma}c_{\beta \gamma} = \frac{1}{\sqrt{\gamma}} e^{\alpha \beta \gamma}a_{\beta}b_{\gamma}.\)}
+
+\archivenote{Conversely,}
+
+\archivenote{\(c_{\alpha \beta} = \sqrt{\gamma} e_{\alpha \beta \gamma}c^{\gamma},\quad c^{\alpha \beta} = \frac{1}{\sqrt{\gamma}} e^{\alpha \beta \gamma}c_{\gamma}.\)}
+
+\archivenote{In particular, curl a should be understood in this same sense as the vector dual to the tensor \(a_{\beta; \alpha} - a_{\alpha; \beta} = (\partial a_{\beta} / \partial x^{\alpha}) - (\partial a_{\alpha} / \partial x^{\beta})\), so that its contravariant components are}
+
+\archivenote{(curl a) \(^{\alpha}\) = \(\frac{1}{2\sqrt{\gamma}}e^{\alpha\beta\gamma}\left(\frac{\partial a_{\gamma}}{\partial x^{\beta}}-\frac{\partial a_{\beta}}{\partial x^{\gamma}}\right)\).}
+
+\archivenote{div \(\mathbf{a} = \frac{1}{\sqrt{\gamma}}\frac{\partial}{\partial x^{\alpha}} (\sqrt{\gamma} a^{\alpha})\)}
+
+\archivenote{In this same connection we repeat that for the three-dimensional divergence of a vector [see \eqref{eq:86.9}]:}
+
+\archivenote{To avoid misunderstandings when comparing with formulas frequently used for the three-dimensional vector operations in orthogonal curvilinear coordinates (see, for example, Electrodynamics of Continuous Media, appendix), we point out that in these formulas the components of the vectors are understood to be the quantities \(\sqrt{g_{11}} A^{1} (= \sqrt{A_{1} A^{1}})\), \(\sqrt{g_{22}} A^{2}\), \(\sqrt{g_{33}} A^{3}\).}
+
+% Source PDF p. 265
+we obtain:
+\begin{equation*}\archiveformula{\frac{1}{h} \left(\frac{\omega_{0}}{c}\right)^{2} - \gamma_{\alpha \beta} k^{\alpha} k^{\beta} = 0.}\end{equation*}
+
+Noting that the vector \(k^{\alpha}\) must have the direction of the vector \(dx^{\alpha}\), we then find:
+\begin{equation*}\archiveformula{k^{\alpha} = \frac{\omega_{0}}{c \sqrt{h}} \frac{d x^{\alpha}}{d l},}\end{equation*}
+where \(dl\) \eqref{eq:84.6} is the element of spatial distance along the ray. In order to obtain the expression for \(k_{\alpha}\), we write
+\begin{equation*}\archiveformula{k^{\alpha} = g^{\alpha i} k_{i} = g^{\alpha 0} k_{0} + g^{\alpha \beta} k_{\beta} = - g^{\alpha} \frac{\omega_{0}}{c} - \gamma^{\alpha \beta} k_{\beta},}\end{equation*}
+so that
+\begin{equation*}\archiveformula{k_{\alpha} = - \gamma_{\alpha \beta} \left(k^{\beta} + \frac{\omega_{0}}{c} g^{\beta}\right) = - \frac{\omega_{0}}{c} \left(\frac{\gamma_{\alpha \beta}}{\sqrt{h}} \frac{d x^{\beta}}{d l} + g_{\alpha}\right).}\end{equation*}
+
+Finally, multiplying by \(dx^{\alpha}\), we obtain Fermat's principle in the form (dropping the constant factor \(\omega_0 / c\) ):
+\begin{equation*}\archiveformula{\delta \int \left(\frac{d l}{\sqrt{h}} + g_{\alpha} d x^{\alpha}\right) = 0.}\end{equation*}
+
+In a static field, we have simply:
+\begin{equation*}\archiveformula{\delta \int \frac{d l}{\sqrt{h}} = 0.}\end{equation*}
+
+We call attention to the fact that in a gravitational field the ray does not propagate along the shortest line in space, since the latter would be defined by the equation \(\delta\int dl=0\).

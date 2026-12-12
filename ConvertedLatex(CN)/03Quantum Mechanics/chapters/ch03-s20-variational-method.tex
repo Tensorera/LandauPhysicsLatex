@@ -1,0 +1,48 @@
+\setcounter{section}{19}\section{变分原理}\label{sec:20}
+
+% Source PDF p. 65
+一般形式的薛定谔方程 \(\hat{H}\psi = E\psi\) 可从下列变分原理
+\begin{equation*}\archiveformula{\delta \int \psi^{*} (\hat{H} - E) \psi \mathrm{d} q = 0}\tag{20.1}\label{eq:20.1}\end{equation*}
+
+% Source PDF p. 66
+获得. 由于 \(\psi\) 是复函数, \(\psi^{*}\) 和 \(\psi\) 可以独立变分. 对 \(\psi^{*}\) 变分, 得
+\begin{equation*}\archiveformula{\int \delta \psi^{*} (\hat{H} - E) \psi \mathrm{d} q = 0,}\end{equation*}
+
+由于 \(\delta \psi^{*}\) 是任意的，结果就得欲求的方程式 \(\hat{H}\psi = E\psi\) 。对 \(\psi\) 变分并不能得出新的结果。因为，对 \(\psi\) 变分，并用 \(\hat{H}\) 算符的厄米性，得
+\begin{equation*}\archiveformula{\int \psi^{*} (\hat{H} - E) \delta \psi \mathrm{d} q = \int \delta \psi (\hat{H}^{*} - E) \psi^{*} \mathrm{d} q = 0,}\end{equation*}
+由此求得复共轭方程 \(\hat{H}^{*}\psi^{*} = E\psi^{*}\)
+
+\eqref{eq:20.1}式的变分原理要求该积分取无条件极值. 这个原理也可以用另一种方式表述, 只要把 \(E\) 看作此问题中的拉格朗日乘子, 并对下式取条件极值, 即
+\begin{equation*}\archiveformula{\delta \int \psi^{*} \hat{H} \psi \mathrm{d} q = 0,}\tag{20.2}\label{eq:20.2}\end{equation*}
+
+其附加条件为
+\begin{equation*}\archiveformula{\int \psi \psi^{*} \mathrm{d} q = 1.}\tag{20.3}\label{eq:20.3}\end{equation*}
+
+积分\eqref{eq:20.2}式[具有附加条件\eqref{eq:20.3}]的最小值就是能量的第一个本征值，即基态能量值 \(E_{0}\).给出该极小值的 \(\psi\) 函数就是基态波函数 \(\psi_{0}^{①}\) ，其它的定态波函数 \(\psi_{n}(n>0)\) 只对应于这个积分的一个极值，但不是这个积分的真实极小值.
+
+根据积分式\eqref{eq:20.2}为极小值的条件,要想求得仅次于基态的能量值 \(E_{1}\) 及其波函数 \(\psi_{1}\),我们必须选择这样的 \(\psi\) 函数,它不但满足\eqref{eq:20.3}式的归一化条件,而且要满足与基态波函数 \(\psi_{0}\) 的正交条件: \(\int\psi\psi_{0}\mathrm{d}V=0\).一般讲来,如果前面n个态(按能量递增的次序编号)的波函数 \(\psi_{0},\psi_{1},\cdots,\psi_{n-1}\) 为已知,下一个态的波函数除了使积分\eqref{eq:20.2}等于一个极小值外,还有下列附加条件:
+\begin{equation*}\archiveformula{\int \psi^{2} \mathrm{d} q = 1, \quad \int \psi \psi_{m} \mathrm{d} q = 0, \quad (m = 0, 1, 2, \dots , n - 1).}\tag{20.4}\label{eq:20.4}\end{equation*}
+
+在这里我们给出若干普遍定理,这些定理都可以用变分原理加以证明\footnote{关于本征函数零点定理(可见下节)的证明,可参考:M. A. 拉弗林契叶夫等著《变分学教程》,高等教育出版社,1955年版,第九章;R. 柯朗,D. 希伯尔特著《数学物理方法》,第一卷,科学出版社,1958年版,第六章.}.
+
+基态波函数 \(\psi_0\) 对任意有限坐标值而言不会等于零\footnote{这个定理(及其导出的推论),对全同粒子系统的波函数来讲,一般并不成立(参考\hyperref[sec:63]{\S~63}末段).}(或称无节点). 换句话说, \(\psi_0\) 在整个空间内具有相同的符号. 由于这一点, 与 \(\psi_0\) 正交的其它定态波函数 \(\psi_n (n > 0)\), 必然具有节点 (如果 \(\psi_n\) 也有恒定的符号, 则积分 \(\int \psi_0 \psi_n \mathrm{d}q\) 不会等
+
+\archivenote{① 本节以下各段中我们假定波函数 \(\psi\) 为实函数；它们总能选成实函数（如果没有磁场的话）.}
+
+% Source PDF p. 67
+于零).
+
+其次，从 \(\psi_0\) 无节点这个事实出发，可以证明基态能级不会有简并。如果不是这样，令 \(\psi_0\) 和 \(\psi'_0\) 为对应于 \(E_0\) 能级的两个不同本征函数。则任一线性组合 \(c\psi_0 + c'\psi'_0\) 仍是 \(E_0\) 的一个本征函数；但是适当选择 \(c, c'\) 常数，可使此函数在空中任一指定点等于零，这就是说，得到一个有节点的本征函数。
+
+如果运动局限于一个有限的空间区域内,则在该区的界面上一定有 \(\psi = 0\) (见 \hyperref[sec:18]{\S~18}). 用变分原理求其能级时,应该根据这个边界条件去求积分\eqref{eq:20.2}的极小值. 在这种情况下,基态波函数无节点的定理的含义是 \(\psi_0\) 在该区内处处不等于零.
+
+要注意的是,当运动区域的尺度逐渐增大时,所有的 \(E_{m}\) 能级都随之减小;这是因为运动区域扩大时,使积分为极小值的那些波函数的定义域也随之扩大,其结果只能使积分的极小值减小.
+
+多粒子系统离散谱能级的下列表式
+\begin{equation*}\archiveformula{\int \psi \hat{H} \psi \mathrm{d} q = \int \left[ - \sum_{a} \frac{\hbar^{2}}{2 m_{a}} \psi \Delta_{a} \psi + U \psi^{2} \right] \mathrm{d} q,}\end{equation*}
+
+可以化成另一种更便于实用的形式. 被积式第一项中的下列表式可以写成
+\begin{equation*}\archiveformula{\psi \Delta_{a} \psi = \operatorname{div}_{a} (\psi \nabla_{a} \psi) - (\nabla_{a} \psi)^{2}.}\end{equation*}
+
+\(\mathrm{div}_a(\psi \nabla_a\psi)\) 对整个空间积分，可以化成一个无穷大封闭面上的面积分，由于离散谱的状态波函数在无穷远处足够快地趋于零，这个积分就等于零.所以
+\begin{equation*}\archiveformula{\int \psi \hat{H} \psi \mathrm{d} q = \int \left[ \sum_{a} \frac{\hbar^{2}}{2 m_{a}} (\nabla_{a} \psi)^{2} + U \psi^{2} \right] \mathrm{d} q.}\tag{20.5}\label{eq:20.5}\end{equation*}

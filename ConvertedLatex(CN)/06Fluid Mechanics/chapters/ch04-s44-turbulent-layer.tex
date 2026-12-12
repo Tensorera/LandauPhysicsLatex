@@ -1,0 +1,50 @@
+\setcounter{section}{43}\section{湍流边界层}\label{sec:44}
+
+% Source PDF p. 211
+我们得到了平面湍流的对数型速度分布, 相应规律在形式上在整个空间中都成立, 因为我们所研究的流动是沿着具有无穷大面积的平板进行的. 在实际情况下, 对于沿有限物体表面的流动, 只有距离表面不远处 (即边界层内) 的流动才具有对数型剖面.
+
+对于沿表面的流动, 边界层的厚度在流动方向上不断增大 (下面将得到相应规律). 这就解释了为什么管道内流动的对数型速度剖面对管道的整个横截面都成立. 管壁上的边界层从管道入口开始越来越厚, 经过某段有限的距离后就已经充满整个横截面. 所以, 如果考虑足够长的管道并忽略入口段, 则整个管道内的流动类型将与湍流边界层内的流动类型相同. 我们记得, 管道内的层流也有类似的情况. 这种流动总是由公式 \eqref{eq:17.9} 来描述. 黏性的作用在距离管壁任何值的地方都有所体现, 决不仅限于紧贴壁面的流体薄层内.
+
+无论是在湍流边界层中还是在层流边界层中，平均速度的减小终究是由流体的黏性引起的。但是，黏性对湍流边界层的影响具有非常特别的表现形式。在湍流边界层中，平均速度的变化过程本身并不直接依赖于黏度。只有在黏性底层中，黏度才出现在速度梯度的表达式中。边界层的总厚度取决于黏度，并且当黏度为零时也变为零（见下）。假如黏度精确为零，就完全不存在任何边界层了。
+
+我们在 \hyperref[sec:39]{\S~39} 中已经研究了平板绕流中的层流边界层, 现在把上一节的结果应用于绕同样平板的流动中形成的湍流边界层. 在湍流边界层的边界上, 流体速度几乎等于基本流动速度 \(U\). 另一方面, 我们使用公式 \eqref{eq:42.7} 来确定边界上的这个速度 (在对数精度上), 并把公式中的 \(y\) 替换为边界层厚度 \(\delta^{①}\). 对比这两个表达式, 我们得到
+% Source PDF p. 212
+\begin{equation*}\archiveformula{U = \frac{v_{*}}{\varkappa} \ln \frac{v_{*} \delta}{\nu}.}\tag{44.1}\label{eq:44.1}\end{equation*}
+这里的 \(U\) 起常参量的作用, 厚度 \(\delta\) 则沿着平板缓慢变化, 所以 \(v_{*}\) 也是 \(x\) 的缓变函数. 仅有公式 \eqref{eq:44.1} 不足以确定这些函数, 还必须得到 \(v_{*}, \delta\) 与 \(x\) 之间的某个关系式.
+
+得到这个关系式的方法就是得到湍流尾迹宽度公式 \eqref{eq:37.3} 的方法. 就像那里一样, 导数 \(\mathrm{d}\delta / \mathrm{d}x\) 的量级应当是边界层外缘处沿 \(y\) 轴和沿 \(x\) 轴的速度之比. 后者的量级为 \(U\), 而横向速度起因于涨落, 所以其量级为 \(v_{*}\). 于是,
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \delta}{\mathrm{d} x} \sim \frac{v_{*}}{U},}\end{equation*}
+
+从而
+\begin{equation*}\archiveformula{\delta \sim \frac{v_{*} x}{U}.}\tag{44.2}\label{eq:44.2}\end{equation*}
+
+公式 \eqref{eq:44.1} 和 \eqref{eq:44.2} 一起确定了 \(v_{*}\) 和 \(\delta\) 对距离 \(x\) 的依赖关系\footnote{严格地说, 距离 \(x\) 应当近似地从层流边界层转变为湍流边界层的位置算起.}. 但是, 这种依赖关系不能写为显式. 我们在下面将用某个辅助变量表示 \(\delta\). 因为 \(v_{*}\) 是 \(x\) 的缓变函数, 所以从 \eqref{eq:44.2} 就已经可以看出, 边界层厚度基本上按正比于 \(x\) 的方式变化. 我们还记得, 层流边界层厚度以 \(x^{1/2}\) 的方式增大, 这慢于湍流边界层厚度的增长.
+
+我们来确定作用在单位面积平板上的摩擦力 \(\sigma\) 对 \(x\) 的依赖关系. 这种依赖关系可由下面两个公式给出:
+\begin{equation*}\archiveformula{\sigma = \rho v_{*}^{2}, \quad U = \frac{v_{*}}{\varkappa} \ln \frac{v_{*}^{2} x}{U \nu}.}\end{equation*}
+
+把 \eqref{eq:44.2} 代入 \eqref{eq:44.1}, 就得到第二个公式, 它具有对数精度. 引入 (单位面积平板的) 阻力因子 \(c\), 其定义为无量纲比值
+\begin{equation*}\archiveformula{c = \frac{\sigma}{\rho U^{2} / 2} = 2 \left(\frac{v_{*}}{U}\right)^{2}.}\tag{44.3}\label{eq:44.3}\end{equation*}
+
+于是, 从上面两个方程中消去 \(v_{*}\), 我们得到以下方程:
+\begin{equation*}\archiveformula{\sqrt{\frac{2 \varkappa^{2}}{c}} = \ln (c R e_{x}), \quad R e_{x} = \frac{U x}{\nu},}\tag{44.4}\label{eq:44.4}\end{equation*}
+
+\archivenote{① 实际上, 整个湍流边界层厚度上的速度剖面并非都是对数型的. 在边界层内靠外的部分中, 速度增长的最后 \(20\% - 25\%\) 比对数型增长更快一些. 这些偏差看来与边界层边界的无规律振动有关 (见 \hyperref[sec:35]{\S~35} 最后关于湍流区边界的说明).}
+
+% Source PDF p. 213
+它 (在对数精度下) 以隐函数的形式给出了 \(c\) 对 \(x\) 的依赖关系. 由这个公式确定的阻力因子 \(c\) 是距离 \(x\) 的缓慢递减函数.
+
+用这个函数可以表示边界层厚度. 我们有
+\begin{equation*}\archiveformula{v_{*} = \sqrt{\frac{\sigma}{\rho}} = U \sqrt{\frac{c}{2}}.}\end{equation*}
+
+把它代入 \eqref{eq:44.2}, 求出
+\begin{equation*}\archiveformula{\delta = \mathrm{const} \cdot x \sqrt{c}.}\tag{44.5}\label{eq:44.5}\end{equation*}
+
+这个公式中的因子的经验值约为 0.3.
+
+用类似方法可以得到粗糙表面上的湍流边界层公式. 根据公式 \eqref{eq:42.13}, 现在我们有取代 \eqref{eq:44.1} 的以下公式:
+\begin{equation*}\archiveformula{U = \frac{v_{*}}{\varkappa} \ln \frac{\delta}{d},}\end{equation*}
+其中 \(d\) 是粗糙度. 把 \eqref{eq:44.2} 中的 \(\delta\) 代入此式, 得到
+\begin{equation*}\archiveformula{U = \frac{v_{*}}{\varkappa} \ln \frac{x v_{*}}{U d},}\end{equation*}
+或者, 如果引入阻力因子 \eqref{eq:44.3}, 则
+\begin{equation*}\archiveformula{\sqrt{\frac{2 \varkappa^{2}}{c}} = \ln \frac{x \sqrt{c}}{d}.}\tag{44.6}\label{eq:44.6}\end{equation*}

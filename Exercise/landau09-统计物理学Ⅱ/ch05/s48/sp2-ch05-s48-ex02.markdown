@@ -1,0 +1,131 @@
+## 题面
+
+> [中文第 9 卷 · §48 · 第 2 题 · 原书 PDF 第 200 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch05-ex-s48-problems.tex) / [英文第 9 卷 · §48 · 第 2 题 · 原书 PDF 第 210 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch05-ex-s48-problems.tex)
+
+设圆柱形超导样品处于混合态，外磁场 $\mathfrak H$ 沿圆柱轴，样品横截面上的平均磁感应强度为 $\bar B$。涡线在横截面上排成等边三角形格子，最近邻间距 $d$ 远大于磁场穿透深度 $\delta$。求 $\bar B$ 对 $\mathfrak H$ 的依赖关系。采用高斯单位制。
+
+## 解答
+
+### 解题思路
+
+每条涡线携带一个磁通量子，所以只需求出平衡时的涡线间距 $d$。把外场引入涡线所降低的热力学势与最近邻涡线的排斥能都写成 $d$ 的函数，再对 $d$ 求极小值。
+
+### 涡线密度与热力学势
+
+三角格子的一个原胞由两个边长为 $d$ 的等边三角形组成，面积为 $\sqrt{3}d^2/2$，含一个格点。设 $\nu$ 为单位横截面积上的涡线数，$\phi_0$ 为每条涡线携带的磁通量，则
+
+$$
+\nu=\frac{2}{\sqrt{3}\,d^2},
+\qquad
+\bar B=\phi_0\nu.
+$$
+
+设 $\tilde f_{\mathrm s}$ 为同一外场下无涡线超导态的热力学势密度。记下临界场为 $H_{c1}$，并令 $h=\mathfrak H-H_{c1}$。由 $H_{c1}$ 的定义，单条涡线的自能与外场项在 $\mathfrak H=H_{c1}$ 时抵消，因此引入单位长度涡线的热力学势变化为 $-\phi_0 h/(4\pi)$。
+
+前题给出的同向涡线间单位长度排斥能在 $d\gg\delta$ 时为
+
+$$
+\varepsilon_{12}(d)\simeq
+\frac{\phi_0^2}{2^{7/2}\pi^{3/2}\delta^2}
+\left(\frac{\delta}{d}\right)^{1/2}e^{-d/\delta}.
+$$
+
+每条涡线有六个最近邻。每对只计一次，故单位体积的相互作用能为 $3\nu\varepsilon_{12}(d)$。更远邻居的贡献因指数衰减而可以略去。令 $a=d/\delta$，代入得
+
+$$
+\tilde f-\tilde f_{\mathrm s}
+\simeq
+\frac{\phi_0}{2\sqrt{3}\,\pi\delta^2}
+\left[
+-\frac{h}{a^2}
++\frac{3\phi_0}{2\sqrt{2\pi}\,\delta^2}
+\frac{e^{-a}}{a^{5/2}}
+\right].
+$$
+
+### 平衡间距与临界场附近的斜率
+
+记括号内排斥项的系数为 $D=3\phi_0/(2\sqrt{2\pi}\,\delta^2)$。对 $a$ 求导并令导数为零，得到
+
+$$
+\frac{2h}{a^3}
+=
+D\frac{e^{-a}}{a^{5/2}}
+\left(1+\frac{5}{2a}\right).
+$$
+
+在 $a\gg1$ 时保留首项。此时等式给出的平衡场差随 $a$ 增大而减小，所以在固定 $h$ 下，热力学势对 $a$ 的导数经过平衡点时由负转正，对应极小值。定义
+
+$$
+H_*=\frac{3\phi_0}{4\sqrt{2\pi}\,\delta^2},
+\qquad
+B_*=\frac{2\phi_0}{\sqrt{3}\,\delta^2},
+$$
+
+则所求关系可用 $a$ 参数化为
+
+$$
+\boxed{
+\mathfrak H-H_{c1}\simeq H_*\sqrt a\,e^{-a},
+\qquad
+\bar B=\frac{B_*}{a^2},
+\qquad a\gg1.
+}
+$$
+
+这里 $H_*$ 的量纲为磁场。对场差的关系取对数，得 $\ln(H_*/h)\simeq a-\tfrac12\ln a$，故当 $\mathfrak H\to H_{c1}^{+}$ 时，$a\sim\ln(H_*/h)$。对参数关系求导可得
+
+$$
+\frac{\mathrm d\bar B}{\mathrm d\mathfrak H}
+\simeq
+\frac{2B_*}{h\,a^3(1-1/(2a))}
+\sim
+\frac{2B_*}{h\,[\ln(H_*/h)]^3},
+\qquad h\to0^+.
+$$
+
+因此 $\bar B$ 从零连续增大，而曲线在 $H_{c1}$ 的混合态一侧具有发散的正斜率。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The area of an equilateral triangle is $\sqrt{3d^{2}}/4$ (where $d$ is the length of a side), and the number of filaments is half the number of triangles in the lattice ( $N$ triangles have $3N$ vertices, but each vertex in the lattice belongs to six triangles that meet there); hence $\nu=2/\sqrt{3d^{2}}$ .
+
+The thermodynamic potential $\tilde{f}$ per unit volume of the body in the mixed state is
+
+$$
+\bar {f} = \bar {f} _ {s} - \frac {\phi_ {0}}{4 \pi} \nu (- H _ {e 1} + \xi) + \frac {1}{2} \sum_ {i, k} \varepsilon_ {i k},
+$$
+
+where the second term corresponds to the expression (48.1) with $H_{d}$ from (48.2); in the third term, $\varepsilon_{12}$ is the energy of interaction of two filaments, and the summation is over all filaments passing through a unit area. Because of the exponential decrease of $\varepsilon_{12}$ when $d \gg \delta$ , it is sufficient to consider only pairs of neighbouring filaments. In the triangular lattice, each filament has six nearest neighbours, so that
+
+$$
+\frac {1}{2} \sum_ {i, k} \varepsilon_ {i k} = 6. \frac {1}{2} \sum_ {i} \varepsilon_ {i 1} = 3 v \varepsilon_ {1 2} (d).
+$$
+
+Substituting $\varepsilon_{12}$ from (2), Problem 1, we find
+
+$$
+\tilde {f} = \tilde {f} _ {s} + \frac {\phi_ {0}}{2 \sqrt {3 \pi} \delta^ {2}} \left[ - \frac {\mathfrak {S} - H _ {e 1}}{a ^ {2}} + \frac {3 \phi_ {0}}{2 \sqrt {(2 \pi) \delta^ {2}}} \frac {e ^ {- s}}{a ^ {5 / 2}} \right],
+$$
+
+where $a = d/\delta$ . The dependence of $a$ on $\mathfrak{H}$ is determined by the condition for the function $\tilde{f}(a)$ to be a minimum, which gives
+
+$$
+\mathfrak {H} - H _ {\epsilon 1} = \frac {3 \phi_ {0}}{4 \sqrt {(2 \pi) \delta^ {2}}} \sqrt {a e ^ {- a}};\tag{3}
+$$
+
+he term of higher order in $1 / a \ll 1$ is omitted. This equation, together with $\bar{B} = \nu \phi_0$ , i.e.
+
+$$
+a = (2 \phi_ {0} / \sqrt {3 \delta^ {2} B}) ^ {1 / 2},
+$$
+
+$$
+\frac {d \overline {{B}}}{d \mathfrak {H}} \propto \frac {1}{\mathfrak {H} - H _ {e 1}} \log^ {- 3} \frac {1}{\mathfrak {H} - H _ {e 1}}.
+$$
+
+gives the required dependence $\overline{B}(\mathfrak{S})$ . As $\mathfrak{S} \to H_{e1}$ , the derivative $d\overline{B}/d\mathfrak{S}$ tends to infinity according to
+
+---

@@ -1,0 +1,33 @@
+\archiveproblems{THE LOW-FREQUENCY PART OF THE SHIFT}
+
+% Source PDF p. 561
+In order to calculate the second part of the level shift, we use a technique based ultimately on the unitarity condition.
+
+Since a photon can be emitted, the excited state of the atom is not strictly stationary, but only quasi-stationary. A complex energy value can be assigned to such a state, its imaginary part being \(-\frac{1}{2}w\) if w is the decay probability of the state, in this case the total photon emission probability (see QM, §134). In the non-relativistic approximation there is dipole radiation, and from \eqref{eq:45.7}
+% Source PDF p. 562
+\begin{equation*}\archiveformula{\mathrm{im} \delta E_{s} = - \frac{1}{2} w_{s} = - \frac{2}{3} \sum_{s^{\prime}} \left| \mathbf{d}_{s s^{\prime}} \right|^{2} (E_{s} - E_{s^{\prime}})^{3},}\end{equation*}
+where the summation is over all the lower levels \((E_{s'} < E_s)\), or, equivalently,
+\begin{equation*}\archiveformula{\mathrm{im} \delta E_{s} = - \frac{2}{3} \int_{0}^{\infty} d \omega \cdot \sum_{s^{\prime}} | \mathbf{d}_{s s^{\prime}} |^{2} (E_{s} - E_{s^{\prime}})^{3} \delta(E_{s} - E_{s^{\prime}} - \omega).}\tag{123.11}\label{eq:123.11}\end{equation*}
+
+In order to find the real part of \(\delta E_{s}\), we must regard \(E_{s}\) as a complex variable and use analytical continuation. This may be done by treating the delta functions as originating from poles. The rule for the avoidance of poles is, as usual, specified by adding a negative imaginary part to the masses of the virtual particles—in this case, to the masses \(m_{s'}\) of the electron in the intermediate states of the atom. These are \(m_{s'} = m + E_{s'}\), and so we must put
+\begin{equation*}\archiveformula{E_{s^{\prime}} \rightarrow E_{s^{\prime}} - i 0,}\end{equation*}
+whence
+\begin{equation*}\archiveformula{\delta(E_{s} - E_{s^{\prime}} - \omega) = - \frac{1}{\pi} \mathrm{im} \frac{1}{E_{s} - E_{s^{\prime}} - \omega + i 0};}\tag{123.12}\label{eq:123.12}\end{equation*}
+cf. \eqref{eq:111.3}.
+
+Thus, substituting \eqref{eq:123.12} in \eqref{eq:123.11}, we find
+\begin{equation*}\archiveformula{\mathrm{im} \delta E_{s} = \mathrm{im} \frac{2}{3 \pi} \int_{0}^{\infty} d \omega \cdot \sum_{s^{\prime}} | \mathbf{d}_{s s^{\prime}} |^{2} \frac{(E_{s} - E_{s^{\prime}})^{3}}{E_{s} - E_{s^{\prime}} - \omega + i 0}.}\end{equation*}
+
+The required analytical continuation is now obtained by simply omitting the symbol im, but we must take from \(\delta E_{s}\) only the part due to the contribution from frequencies in region II ( \(\omega < \kappa\) ). To do so, we need only replace the upper limit of integration by \(\kappa\). The result of the integration is
+\begin{equation*}\archiveformula{\delta E_{s}^{\mathrm{(II)}} = \frac{2}{3 \pi} \sum_{s^{\prime}} \left| \mathbf{d}_{s s^{\prime}} \right|^{2} (E_{s^{\prime}} - E_{s})^{3} \log \frac{\kappa}{E_{s^{\prime}} - E_{s} + i 0};}\tag{123.13}\label{eq:123.13}\end{equation*}
+because of the inequality \eqref{eq:123.4}, the difference \(E_{s} - E_{s'}\) is neglected in comparison with \(\kappa\) at the upper limit. We shall henceforward be concerned only with the real part of the level, which is obtained by using \(\kappa / |E_{s'} - E_s|\) as the argument of the logarithm in \eqref{eq:123.13}.
+
+% Source PDF p. 563
+In the expression \eqref{eq:123.13}, the term in \(\log \kappa\) can be transformed by replacing the matrix elements of the dipole moment d = er by those of the momentum p = mv and its derivative \(\dot{p}\):
+\begin{equation*}\archiveformula{\begin{array}{r l} \sum_{s^{\prime}} | \mathbf{d}_{s s^{\prime}} |^{2} (E_{s^{\prime}} - E_{s})^{3} & = - \frac{e^{2}}{m^{2}} \sum_{s^{\prime}} | \mathbf{p}_{s s^{\prime}} |^{2} (E_{s^{\prime}} - E_{s}) \\ & = \frac{i e^{2}}{2 m^{2}} \sum_{s^{\prime}} \{(\dot{\mathbf{p}})_{s s^{\prime}} \cdot \mathbf{p}_{s^{\prime} s} - \mathbf{p}_{s s^{\prime}} \cdot (\dot{\mathbf{p}})_{s^{\prime} s} \}. \end{array}}\end{equation*}
+
+Now replacing \(\hat{p}\) in accordance with the operator equation of motion of the electron, \(\hat{p} = -e\nabla\Phi\), we get
+\begin{equation*}\archiveformula{\begin{array}{r l} \sum_{s^{\prime}} | \mathbf{d}_{s s^{\prime}} |^{3} (E_{s^{\prime}} - E_{s})^{3} & = - \frac{i e^{3}}{2 m^{2}} \sum_{s^{\prime}} \{(\nabla \Phi)_{s s^{\prime}} \cdot \mathbf{p}_{s^{\prime} s} - \mathbf{p}_{s s^{\prime}} \cdot (\nabla \Phi)_{s^{\prime} s} \} \\ & = \frac{i e^{3}}{2 m^{2}} \langle s | \dot{\mathbf{p}} \cdot \nabla \Phi - \nabla \Phi \cdot \dot{\mathbf{p}} | s \rangle \\ & = \frac{e^{3}}{2 m^{2}} \langle s | \triangle \Phi | s \rangle . \end{array}}\tag{123.14}\label{eq:123.14}\end{equation*}
+
+We can therefore write instead of \eqref{eq:123.13}
+\begin{equation*}\archiveformula{\begin{array}{l} \delta E_{s}^{\mathrm{(II)}} = \frac{e^{3}}{3 \pi m^{2}} \langle s | \triangle \Phi | s \rangle \log \frac{2 \kappa}{m} + \\ \quad + \frac{2 e^{2}}{3 \pi} \sum_{s^{\prime}} | \mathbf{r}_{s s^{\prime}} |^{2} (E_{s^{\prime}} - E_{s})^{3} \log \frac{m}{2 | E_{s} - E_{s^{\prime}} |}. \end{array}}\tag{123.15}\label{eq:123.15}\end{equation*}

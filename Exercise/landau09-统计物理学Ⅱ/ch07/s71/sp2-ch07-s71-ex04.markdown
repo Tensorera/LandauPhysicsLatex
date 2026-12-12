@@ -1,0 +1,121 @@
+## 题面
+
+> [中文第 9 卷 · §71 · 第 4 题 · 原书 PDF 第 290 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch07-ex-s71-problems.tex) / [英文第 9 卷 · §71 · 第 4 题 · 原书 PDF 第 309 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch07-ex-s71-problems.tex)
+
+在交换近似中，求距离 $r\gg a$ 时磁化强度涨落的空间关联函数。这里 $a$ 是晶格尺度，所求为垂直于平衡磁化方向的等时关联。
+
+## 解答
+
+### 解题思路
+
+把两个横向磁化分量写成自旋波量子的产生与湮没算符，再用热平衡占有数求等时乘积。远距离关联由小波数部分决定，立方铁磁体中的 $1/r$ 尾部正是小波数处 $1/k^2$ 奇异性的傅里叶变换。
+
+### 横向涨落的对称关联
+
+取平衡磁化沿 $z$ 轴，磁化强度大小为 $M$。以 $V$ 表示体积，$\beta$ 表示玻尔磁子。在交换近似下，横向涨落算符可写为
+
+$$
+\begin{aligned}
+\hat m_x(\boldsymbol r)
+&=\sqrt{\frac{\beta M}{V}}\sum_{\boldsymbol k}
+\left(\hat a_{\boldsymbol k}e^{i\boldsymbol k\cdot\boldsymbol r}
++\hat a_{\boldsymbol k}^{\dagger}e^{-i\boldsymbol k\cdot\boldsymbol r}\right),\\
+\hat m_y(\boldsymbol r)
+&=i\sqrt{\frac{\beta M}{V}}\sum_{\boldsymbol k}
+\left(\hat a_{\boldsymbol k}e^{i\boldsymbol k\cdot\boldsymbol r}
+-\hat a_{\boldsymbol k}^{\dagger}e^{-i\boldsymbol k\cdot\boldsymbol r}\right).
+\end{aligned}
+$$
+
+对 $i,j=x,y$，定义 $\boldsymbol r=\boldsymbol r_1-\boldsymbol r_2$ 和
+
+$$
+\varphi_{ij}(\boldsymbol r)=\frac12
+\left\langle
+\hat m_i(\boldsymbol r_1)\hat m_j(\boldsymbol r_2)
++\hat m_j(\boldsymbol r_2)\hat m_i(\boldsymbol r_1)
+\right\rangle.
+$$
+
+热平衡平均中，$\langle\hat a_{\boldsymbol k}^\dagger\hat a_{\boldsymbol p}\rangle=\delta_{\boldsymbol k\boldsymbol p}n_{\boldsymbol k}$，$\langle\hat a_{\boldsymbol k}\hat a_{\boldsymbol p}^\dagger\rangle=\delta_{\boldsymbol k\boldsymbol p}(n_{\boldsymbol k}+1)$，其中 $n_{\boldsymbol k}=(e^{\varepsilon(\boldsymbol k)/T}-1)^{-1}$，温度用能量单位表示。两个产生算符或两个湮没算符的乘积平均为零。对角项给出 $(2n_{\boldsymbol k}+1)\cos(\boldsymbol k\cdot\boldsymbol r)$，混合项正比于 $\sin(\boldsymbol k\cdot\boldsymbol r)$，因 $n_{\boldsymbol k}=n_{-\boldsymbol k}$ 而积分为零。于是
+
+$$
+\varphi_{ij}(\boldsymbol r)
+=\delta_{ij}\int\frac{{\rm d}^3k}{(2\pi)^3}\,
+2\beta M\left(n_{\boldsymbol k}+\frac12\right)e^{i\boldsymbol k\cdot\boldsymbol r}.
+$$
+
+波数无关的 $\beta M$ 在连续模型中对应 $\beta M\delta^{(3)}(\boldsymbol r)$，在晶格上对应同一晶格点的关联。舍去这一接触项，$r\gg a$ 时的关联由如下傅里叶分量给出
+
+$$
+\varphi_{ij}(\boldsymbol k)
+=\frac{2\beta M\,\delta_{ij}}{e^{\varepsilon(\boldsymbol k)/T}-1}.
+$$
+
+### 立方铁磁体的远距离极限
+
+纯交换长波谱为 $\varepsilon(\boldsymbol k)=2\beta M\alpha(\boldsymbol k/k)k^2$。当 $\varepsilon\ll T$ 时，展开玻色分母得到
+
+$$
+\varphi_{ij}(\boldsymbol k)\simeq
+\delta_{ij}\frac{T}{\alpha(\boldsymbol k/k)k^2}.
+$$
+
+这里分母没有额外的因子 $2$，因为能谱中的 $2\beta M$ 与关联函数分子中的 $2\beta M$ 抵消。立方对称性使二次梯度项的系数 $\alpha$ 与方向无关，于是
+
+$$
+\int\frac{{\rm d}^3k}{(2\pi)^3}\frac{e^{i\boldsymbol k\cdot\boldsymbol r}}{k^2}
+=\frac{1}{2\pi^2r}\int_0^\infty\frac{\sin(kr)}{k}\,{\rm d}k
+=\frac{1}{4\pi r}.
+$$
+
+因此，在 $r\gg a$ 且 $r\gg(2\beta M\alpha/T)^{1/2}$ 时，
+
+$$
+\varphi_{ij}(\boldsymbol r)\simeq
+\delta_{ij}\frac{T}{4\pi\alpha r}.
+$$
+
+后一距离条件保证控制远距离渐近行为的波数 $k\sim 1/r$ 落在 $\varepsilon\ll T$ 的范围内。$T=0$ 时占有数为零，纯交换近似下的横向等时关联只剩接触项。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The operators $\hat{m}_a$ and $\hat{m}_y$ satisfying the commutation rule (70.6) and expressed in terms of the magnon annihilation and creation operators have the form (in the Schrödinger representation)
+
+$$
+\begin{array}{l} \hat {m} _ {a} (\mathbf {r}) = (\beta M / V) ^ {1 / 2} \sum_ {\mathbf {k}} (\hat {a} _ {\mathbf {k}} e ^ {i \mathbf {k} \cdot \mathbf {r}} + \hat {a} _ {\mathbf {k}} ^ {+} e ^ {- i \mathbf {k} \cdot \mathbf {r}}), \\ \hat {m} _ {y} (\mathbf {r}) = i (\beta M / V) ^ {1 / 2} \sum_ {\mathbf {k}} (\hat {a} _ {\mathbf {k}} e ^ {i \mathbf {k} \cdot \mathbf {r}} - \hat {a} _ {\mathbf {k}} ^ {+} e ^ {- i \mathbf {k} \cdot \mathbf {r}}). \end{array}
+$$
+
+With these operators, we calculate the correlation function
+
+$$
+\phi_ {i k} (\mathbf {r}) = \frac {1}{2} \left\langle \hat {m} _ {i} (\mathbf {r} _ {1}) \hat {m} _ {k} (\mathbf {r} _ {2}) + \hat {m} _ {k} (\mathbf {r} _ {2}) \hat {m} _ {i} (\mathbf {r} _ {1}) \right\rangle , \quad \mathbf {r} = \mathbf {r} _ {1} - \mathbf {r} _ {2},
+$$
+
+the suffixes $i$ and $k$ taking the values $x$ and $y$ . Since only the products $\langle \hat{a}_{k}^{+}\hat{a}_{k}\rangle = n_{k}$ and $\langle \hat{a}_{k}\hat{a}_{k}^{+}\rangle = n_{k} + 1$ (where $n_{k}$ are the magnon state occupation numbers) have non-zero diagonal matrix elements, we find
+
+$$
+\phi_ {i k} (\mathbf {r}) = \delta_ {i k} \int 2 \beta M (n _ {\mathbf {k}} + \frac {1}{2}) e ^ {i \mathbf {k} \cdot \mathbf {r}} d ^ {3} k / (2 \pi) ^ {3}.
+$$
+
+The integrand gives directly the Fourier component of the correlation function. The constant term may be omitted: it corresponds to a delta-function term in $\phi_{ik}(r)$ , whereas the whole analysis relates only to distances $r \gg a$ . Thus
+
+$$
+\phi_ {i k} (\mathbf {k}) = 2 \beta M n _ {\mathbf {k}} \delta_ {i k} = 2 \beta M [ e ^ {\varepsilon (\mathbf {k}) / T} - 1 ] ^ {- 1} \delta_ {i k}.
+$$
+
+In the classical limit, when $\varepsilon \ll T$ , we find
+
+$$
+\phi_ {i k} (\mathbf {k}) = \delta_ {i k} T / \alpha k ^ {2}.
+$$
+
+In a cubic ferromagnet, $\alpha = constant$ , and
+
+$$
+\phi_ {l k} (\mathbf {r}) = \delta_ {l k} T / 4 \pi \alpha r, \quad r > (\beta M \alpha / T) ^ {1 / 2}.
+$$
+
+---

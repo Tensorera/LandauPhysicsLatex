@@ -1,0 +1,40 @@
+\archiveheading{附录 曲线坐标系}
+
+% Source PDF p. 572
+为便于参考起见, 下面我们列出了在一般及某些特殊情况下涉及曲线坐标下矢量运算的若干公式.
+
+在任意正交曲线坐标系 \(u_{1}, u_{2}, u_{3}\) 内, 长度元平方的形式为
+\begin{equation*}\archiveformula{\mathrm{d} l^{2} = h_{1}^{2} \mathrm{d} u_{1}^{2} + h_{2}^{2} \mathrm{d} u_{2}^{2} + h_{3}^{2} \mathrm{d} u_{3}^{2},}\end{equation*}
+其中 \(h_{i}\) 为坐标的函数, 在这些坐标系内的体积元为
+\begin{equation*}\archiveformula{\mathrm{d} V = h_{1} h_{2} h_{3} \mathrm{d} u_{1} \mathrm{d} u_{2} \mathrm{d} u_{3}.}\end{equation*}
+
+各种矢量运算可借助函数 \(h_{i}\) 用以下公式表示. 对标量的矢量运算为
+\begin{equation*}\archiveformula{\langle \operatorname{grad} f \rangle_{i} = \frac{1}{h_{i}} \frac{\partial f}{\partial u_{i}}, \quad \Delta f = \frac{1}{h_{1} h_{2} h_{3}} \sum \frac{\partial}{\partial u_{1}} \left(\frac{h_{2} h_{3}}{h_{1}} \frac{\partial f}{\partial u_{1}}\right),}\end{equation*}
+其中求和由循环交换下角标 1, 2, 3 进行. 对矢量的矢量运算为
+\begin{equation*}\archiveformula{\begin{array}{c} \operatorname{div} \boldsymbol{A} = \frac{1}{h_{1} h_{2} h_{3}} \sum \frac{\partial}{\partial u_{1}} (h_{2} h_{3} A_{1}), \\ (\operatorname{rot} \boldsymbol{A})_{1} = \frac{1}{h_{2} h_{3}} \left[ \frac{\partial}{\partial u_{2}} (h_{3} A_{3}) - \frac{\partial}{\partial u_{3}} (h_{2} A_{2}) \right] \end{array}}\end{equation*}
+
+(rot A 的其余分量可由循环交换下角标得到).
+
+柱面坐标 \(r, \varphi, z\). 长度元为
+\begin{equation*}\archiveformula{\mathrm{d} l^{2} = \mathrm{d} r^{2} + r^{2} \mathrm{d} \varphi^{2} + \mathrm{d} z^{2}, \quad h_{r} = 1, \quad h_{\varphi} = r, \quad h_{z} = 1.}\end{equation*}
+
+矢量运算为
+\begin{equation*}\archiveformula{\Delta f = \frac{1}{r} \frac{\partial}{\partial r} \left(r \frac{\partial f}{\partial r}\right) + \frac{1}{r^{2}} \frac{\partial^{2} f}{\partial \varphi^{2}} + \frac{\partial^{2} f}{\partial z^{2}},}\end{equation*}
+\begin{equation*}\archiveformula{\operatorname{div} \boldsymbol{A} = \frac{1}{r} \frac{\partial}{\partial r} (r A_{r}) + \frac{1}{r} \frac{\partial A_{\varphi}}{\partial \varphi} + \frac{\partial A_{z}}{\partial z},}\end{equation*}
+% Source PDF p. 573
+\begin{equation*}\archiveformula{\begin{array}{r l} & {(\operatorname{rot} \pmb {A})_{r} = \frac{1}{r} \frac{\partial A_{z}}{\partial \varphi} - \frac{\partial A_{\varphi}}{\partial z}, (\operatorname{rot} \pmb {A})_{\varphi} = \frac{\partial A_{r}}{\partial z} - \frac{\partial A_{z}}{\partial r},} \\ & {\qquad (\operatorname{rot} \pmb {A})_{z} = \frac{1}{r} \frac{\partial}{\partial r} (r A_{\varphi}) - \frac{1}{r} \frac{\partial A_{r}}{\partial \varphi},} \\ & {\qquad (\Delta \pmb {A})_{r} = \Delta A_{r} - \frac{A_{r}}{r^{2}} - \frac{2}{r^{2}} \frac{\partial A_{\varphi}}{\partial \varphi},} \\ & {\qquad (\Delta \pmb {A})_{\varphi} = \Delta A_{\varphi} - \frac{A_{\varphi}}{r^{2}} + \frac{2}{r^{2}} \frac{\partial A_{r}}{\partial \varphi}, (\Delta \pmb {A})_{z} = \Delta A_{z}.} \end{array}}\end{equation*}
+
+在矢量 \(\Delta A\) 的分量的表达式内, \(\Delta A_{i}\) 表示算符 \(\Delta\) 作用在视为标量的 \(A_{i}\) 上的结果.
+
+球面坐标 \(r, \theta, \varphi\). 长度元为
+\begin{equation*}\archiveformula{\begin{array}{l} \mathrm{d} l^{2} = \mathrm{d} r^{2} + r^{2} \mathrm{d} \theta^{2} + r^{2} \sin^{2} \theta \mathrm{d} \varphi^{2}, \\ h_{r} = 1, \quad h_{\theta} = r, \quad h_{\varphi} = r \sin \theta . \end{array}}\end{equation*}
+
+矢量运算为
+\begin{equation*}\archiveformula{\Delta f = \frac{1}{r^{2}} \frac{\partial}{\partial r} \left(r^{2} \frac{\partial f}{\partial r}\right) + \frac{1}{r^{2} \sin \theta} \frac{\partial}{\partial \theta} \left(\sin \theta \frac{\partial f}{\partial \theta}\right) + \frac{1}{r^{2} \sin^{2} \theta} \frac{\partial^{2} f}{\partial \varphi^{2}},}\end{equation*}
+\begin{equation*}\archiveformula{\operatorname{div} \pmb {A} = \frac{1}{r^{2}} \frac{\partial}{\partial r} (r^{2} A_{r}) + \frac{1}{r \sin \theta} \frac{\partial}{\partial \theta} (A_{\theta} \sin \theta) + \frac{1}{r \sin \theta} \frac{\partial A_{\varphi}}{\partial \varphi},}\end{equation*}
+\begin{equation*}\archiveformula{(\operatorname{rot} \boldsymbol{A})_{r} = \frac{1}{r \sin \theta} \left[ \frac{\partial}{\partial \theta} (A_{\varphi} \sin \theta) - \frac{\partial A_{\theta}}{\partial \varphi} \right],}\end{equation*}
+\begin{equation*}\archiveformula{(\operatorname{rot} \pmb {A})_{\theta} = \frac{1}{r \sin \theta} \frac{\partial A_{r}}{\partial \varphi} - \frac{1}{r} \frac{\partial}{\partial r} (r A_{\varphi}),}\end{equation*}
+\begin{equation*}\archiveformula{(\operatorname{rot} \boldsymbol{A})_{\varphi} = \frac{1}{r} \left[ \frac{\partial}{\partial r} (r A_{\theta}) - \frac{\partial A_{r}}{\partial \theta} \right],}\end{equation*}
+\begin{equation*}\archiveformula{(\Delta \boldsymbol{A})_{r} = \Delta A_{r} - \frac{2}{r^{2}} \left[ A_{r} + \frac{1}{\sin \theta} \frac{\partial}{\partial \theta} (A_{\theta} \sin \theta) + \frac{1}{\sin \theta} \frac{\partial A_{\varphi}}{\partial \varphi} \right],}\end{equation*}
+\begin{equation*}\archiveformula{(\Delta A)_{\theta} = \Delta A_{\theta} + \frac{2}{r^{2}} \left[ \frac{\partial A_{r}}{\partial \theta} - \frac{A_{\theta}}{2 \sin^{2} \theta} - \frac{\cos \theta}{\sin^{2} \theta} \frac{\partial A_{\varphi}}{\partial \varphi} \right],}\end{equation*}
+\begin{equation*}\archiveformula{(\Delta A)_{\varphi} = \Delta A_{\varphi} + \frac{2}{r^{2} \sin \theta} \left[ \frac{\partial A_{r}}{\partial \varphi} + \cot \theta \frac{\partial A_{\theta}}{\partial \varphi} - \frac{A_{\varphi}}{2 \sin \theta} \right].}\end{equation*}

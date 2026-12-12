@@ -1,0 +1,59 @@
+\archiveproblems{习题}
+
+% Source PDF p. 47
+\noindent \textbf{习题1} 试求解球面摆的运动方程. 球面摆是指质量为 \(m\) 的质点沿着半径为 \(l\) 的球面在重力场中运动.
+
+\noindent \textbf{解:}设球坐标系原点位于球心,极轴竖直向下,则质点的拉格朗日函数为
+\begin{equation*}\archiveformula{L = \frac{m l^{2}}{2} (\dot{\theta}^{2} + \dot{\varphi}^{2} \sin^{2} \theta) + m g l \cos \theta .}\end{equation*}
+
+显然 \(\varphi\) 是循环坐标，所以广义动量 \(p_{\varphi}\) ，也就是角动量的 \(z\) 分量守恒：
+\begin{equation*}\archiveformula{m l^{2} \dot{\varphi} \sin^{2} \theta = M_{z} = \text{ const }.}\tag{1}\end{equation*}
+
+能量
+\begin{equation*}\archiveformula{E = \frac{m l^{2}}{2} \left(\dot{\theta}^{2} + \dot{\varphi}^{2} \sin^{2} \theta\right) - m g l \cos \theta = \frac{m l^{2} \dot{\theta}^{2}}{2} + \frac{M_{z}^{2}}{2 m l^{2} \sin^{2} \theta} - m g l \cos \theta .}\tag{2}\end{equation*}
+由此求出 \(\dot{\theta}\) 并分离变量, 得
+\begin{equation*}\archiveformula{t = \int \frac{\mathrm{d} \theta}{\sqrt{\frac{2}{m l^{2}} [ E - U_{\mathrm{eff}} (\theta) ]}}}\tag{3}\end{equation*}
+其中有效势能为
+\begin{equation*}\archiveformula{U_{\mathrm{eff}} (\theta) = \frac{M_{z}^{2}}{2 m l^{2} \sin^{2} \theta} - m g l \cos \theta .}\end{equation*}
+
+对于角 \(\varphi\) ，利用(1)求出
+\begin{equation*}\archiveformula{\varphi = \frac{M_{z}}{l \sqrt{2 m}} \int \frac{\mathrm{d} \theta}{\sin^{2} \theta \sqrt{E - U_{\mathrm{eff}} (\theta)}}.}\tag{4}\end{equation*}
+
+% Source PDF p. 48
+积分(3)和(4)可分别化为第一类和第三类椭圆积分.
+
+运动时角 \(\theta\) 的变化范围由条件 \(E > U_{\mathrm{eff}}\) 确定，而其边界由方程 \(E = U_{\mathrm{eff}}\) 确定.这是 \(\cos \theta\) 的三次方程，在-1和 \(+1\) 之间有两个根，它们对应于球面上的两个纬线圈，整条轨道都位于这两个圈之间.
+
+\noindent \textbf{习题2} 在重力场中质点沿着圆锥表面运动, 圆锥顶角为 \(2\alpha\), 竖直放置, 顶点向下. 试求解该质点的运动方程.
+
+\noindent \textbf{解:}设球坐标系原点位于圆锥顶点,极轴竖直向上,则拉格朗日函数为
+\begin{equation*}\archiveformula{L = \frac{m}{2} (\dot{r}^{2} + r^{2} \dot{\varphi}^{2} \sin^{2} \alpha) - m g r \cos \alpha .}\end{equation*}
+
+显然 \(\varphi\) 是循环坐标, 所以广义动量
+\begin{equation*}\archiveformula{M_{z} = m r^{2} \dot{\varphi} \sin^{2} \alpha .}\end{equation*}
+
+守恒.能量为
+\begin{equation*}\archiveformula{E = \frac{m \dot{r}^{2}}{2} + \frac{M_{z}^{2}}{2 m r^{2} \sin^{2} \alpha} + m g r \cos \alpha .}\end{equation*}
+
+利用与习题1同样的方法求出
+\begin{equation*}\archiveformula{t = \int \frac{\mathrm{d} r}{\sqrt{\frac{2}{m} [ E - U_{\mathrm{eff}} (r) ]}},}\end{equation*}
+\begin{equation*}\archiveformula{\varphi = \frac{M_{z}}{\sqrt{2 m} \sin^{2} \alpha} \int \frac{\mathrm{d} r}{r^{2} \sqrt{E - U_{\mathrm{eff}} (r)}},}\end{equation*}
+\begin{equation*}\archiveformula{U_{\mathrm{eff}} (r) = \frac{M_{z}^{2}}{2 m r^{2} \sin^{2} \alpha} + m g r \cos \alpha .}\end{equation*}
+
+条件 \(E = U_{\mathrm{eff}}(r)\) （当 \(M_z \neq 0\) 时）是 \(r\) 的三次方程，有两个正根，它们确定锥面上的两个水平圆，整条轨道都处于这两个圆之间.
+
+\noindent \textbf{习题 3} 试求解质量为 \(m_{2}\) 的平面摆的运动方程, 摆的悬挂点质量为 \(m_{1}\), 可以沿着 \(m_{2}\) 运动的平面内的水平线运动(见\hyperref[fig:2]{图 2}).
+
+\noindent \textbf{解:} 在 \hyperref[sec:5]{\S~5} 习题 2 中已求出拉格朗日函数。x 是循环坐标, 所以广义动量 \(P_{x}\) 守恒, 即系统总动量的水平分量守恒:
+\begin{equation*}\archiveformula{P_{x} = \left(m_{1} + m_{2}\right) \dot{x} + m_{2} l \dot{\varphi} \cos \varphi = \text{ const }.}\tag{1}\end{equation*}
+
+总可以认为系统整体静止, 即 const=0. 对方程(1)积分可得
+\begin{equation*}\archiveformula{\left(m_{1} + m_{2}\right) x + m_{2} l \sin \varphi = \text{ const },}\tag{2}\end{equation*}
+
+这表示系统质心在水平方向上静止.利用(1)，能量可以写成
+\begin{equation*}\archiveformula{E = \frac{m_{2} l^{2} \dot{\varphi}^{2}}{2} \left(1 - \frac{m_{2}}{m_{1} + m_{2}} \cos^{2} \varphi\right) - m_{2} g l \cos \varphi .}\tag{3}\end{equation*}
+由此可得
+% Source PDF p. 49
+\begin{equation*}\archiveformula{t = l \sqrt{\frac{m_{2}}{2 (m_{1} + m_{2})}} \int \sqrt{\frac{m_{1} + m_{2} \sin^{2} \varphi}{E + m_{2} g l \cos \varphi}} \mathrm{d} \varphi .}\end{equation*}
+
+利用(2)，用 \(\varphi\) 表示 \(m_{2}\) 的坐标， \(x_{2} = x + l\sin \varphi,\allowbreak y_{2} = l\cos \varphi\) ，由此可以求出这个质点的轨道。这是水平半轴为 \(lm_{1} / (m_{1} + m_{2})\) 竖直半轴为 \(l\) 的椭圆的一部分。当 \(m_{1} \to \infty\) 时，就变为我们所熟悉的沿着一段圆弧运动的单摆。

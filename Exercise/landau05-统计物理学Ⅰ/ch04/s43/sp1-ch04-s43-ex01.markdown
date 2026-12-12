@@ -1,0 +1,73 @@
+## 题面
+
+> [中文第 5 卷 · §43 · 第 1 题 · 原书 PDF 第 125 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s43-problems.tex) / [英文第 5 卷 · §43 · 第 1 题 · 原书 PDF 第 144 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s43-problems.tex)
+
+同一种理想气体分装在体积分别为 $V_1$ 和 $V_2$ 的两个容器中。两份气体的压强同为 $P$，粒子数同为 $N$，温度分别为 $T_1$ 和 $T_2$。将两容器连通，求气体达到平衡后的总熵变化。
+
+本节取玻尔兹曼常数 $k_{\mathrm B}=1$。计算时可略去在能量差和熵差中抵消的常数项。
+
+## 解答
+
+### 解题思路
+
+要求末态的熵，先用总内能守恒求共同温度，再用总容积和理想气体状态方程求末态压强。初态两份气体的压强相同，算出末态压强后就能判断熵差中的压强项如何处理。
+
+### 求末态的温度与压强
+
+按题意，两容器的容积固定，连通后整个系统与外界无热量和功的交换。设 $c_v$ 和 $c_p$ 分别为每个粒子的定容热容和定压热容，两者均为常数，且 $c_p=c_v+1$。理想气体内能为 $E=Nc_vT$，因此末态的共同温度 $T_f$ 满足
+
+$$
+Nc_vT_1+Nc_vT_2=2Nc_vT_f,
+\qquad
+T_f=\frac{T_1+T_2}{2}.
+$$
+
+由初态的状态方程 $PV_i=NT_i$，总容积为 $V_1+V_2=N(T_1+T_2)/P$。末态共有 $2N$ 个粒子，故
+
+$$
+P_f=\frac{2NT_f}{V_1+V_2}=P.
+$$
+
+### 计算总熵变化
+
+对粒子数固定的理想气体，由 $T\,\mathrm dS=\mathrm dE+P\,\mathrm dV$ 和 $PV=NT$ 得
+
+$$
+\mathrm dS
+=Nc_v\frac{\mathrm dT}{T}+N\frac{\mathrm dV}{V}
+=Nc_p\frac{\mathrm dT}{T}-N\frac{\mathrm dP}{P}.
+$$
+
+初态总熵是两份气体熵之和。末态是同一种气体在整个容积中达到均匀平衡，也可按每份含 $N$ 个粒子将末态总熵分成两份来计算。两份气体的初、末压强均为 $P$，所以压强项抵消，得到
+
+$$
+\boxed{
+\Delta S
+=Nc_p\ln\frac{T_f}{T_1}+Nc_p\ln\frac{T_f}{T_2}
+=Nc_p\ln\frac{(T_1+T_2)^2}{4T_1T_2}
+}.
+$$
+
+由于 $(T_1+T_2)^2-4T_1T_2=(T_1-T_2)^2$，当 $T_1\ne T_2$ 时有 $\Delta S>0$。若两份气体起初就处于同一温度，则 $\Delta S=0$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. Before the vessels are connected, the entropy of the two gases, equal to the sum of their entropies, is by (43.6) $S_0 = -2N \log P + Nc_p \log (T_1 T_2)$ . After the connection, the temperatures of the gases become equal. The sum of the energies of the two gases remains constant. Using the expression (43.2) for the energy, we find $T = \frac{1}{2}(T_1 + T_2)$ , where $T$ is the final temperature.
+
+After the connection, the gas contains 2N particles and occupies a volume $V_{1} + V_{2} = N(T_{1} + T_{2}) / P$ . Its pressure is then $2NT/(V_{1} + V_{2}) = P$ , i.e. the same as before. The entropy is
+
+$$
+S = - 2 N \log P + 2 N c _ {p} \log \left(\frac {1}{2} T _ {1} + \frac {1}{2} T _ {2}\right),
+$$
+
+and the change in entropy is
+
+$$
+\begin{array}{r l} \Delta S & = S - S _ {0} \\ & = N c _ {p} \log \frac {(T _ {1} + T _ {2}) ^ {2}}{4 T _ {1} T _ {2}}. \end{array}
+$$
+
+$^{\dagger}$ We everywhere omit the constant terms in the entropy and energy which are unimportant in the solution of problems.
+
+---

@@ -1,0 +1,50 @@
+\setcounter{section}{137}\section{二维系统的关联函数}\label{sec:138}
+
+% Source PDF p. 393
+表达式\eqref{eq:137.11}决定二维晶体系统在每个给定点的均方涨落位移. 通过考虑在系统不同点的涨落之间的关联函数, 可以更深刻地理解这样系统的性质.
+
+首先指出，在 T=0 下，二维晶格完全能够以任意大小存在：积分\eqref{eq:137.11}的发散正是由热 \((T\neq0)\) 涨落引起；设 \(\rho_{0}(r)\) 是该系统在 T=0 下的密度函数\footnote{在本节的这里和下面 \(r = (x, y)\) 是系统平面中的二维径矢.} 。现在我们来确定在有限的却是足够低（与德拜温度相比很小）的温度下密度涨落的关联函数。在这些条件下，晶格中只有长波振动被激发；换而言之，密度函数的变化主要取决于长波的涨落。
+
+设在晶格 r 点的原子的涨落位移为 \(\boldsymbol{u}(\boldsymbol{r})\). 如果在晶格常数数量级的距离上函数 \(\boldsymbol{u}(\boldsymbol{r})\) 变化很小（这相应于我们感兴趣的小波矢涨落），则在空间每一点密度的变化可以看成只是由于晶格有等于位移矢量局部值的移动. 换而言之，涨落中的密度可记为 \(\rho(\boldsymbol{r}) = \rho_{0}[\boldsymbol{r} - \boldsymbol{u}(\boldsymbol{r})]\) ，而在不同点 \(r_{1}\) 和 \(r_{2}\) 的涨落之间的关联取决于平均值
+\begin{equation*}\archiveformula{\left\langle \rho (\boldsymbol{r}_{1}) \rho (\boldsymbol{r}_{2}) \right\rangle = \left\langle \rho_{0} [ \boldsymbol{r}_{1} - \boldsymbol{u} (\boldsymbol{r}_{1}) ] \rho_{0} [ \boldsymbol{r}_{2} - \boldsymbol{u} (\boldsymbol{r}_{2}) ] \right\rangle .}\tag{138.1}\label{eq:138.1}\end{equation*}
+
+周期性函数 \(\rho(\boldsymbol{r})\) 可展开为傅里叶级数(参看\eqref{eq:133.2}):
+\begin{equation*}\archiveformula{\rho_{0} (\boldsymbol{r}) = \bar{\rho} + \sum_{\boldsymbol{b} \neq 0} \rho_{\boldsymbol{b}} \mathrm{e}^{\mathrm{i} \boldsymbol{b} \cdot \boldsymbol{r}},}\tag{138.2}\label{eq:138.2}\end{equation*}
+式中 b 是(平面的)倒格矢; 常数项 \(\bar{\rho}\) 已从和式中分出. 把这些级数代入\eqref{eq:138.1}并求平均, 下面将会看到, \(b' \neq -b\) 的乘积 \(\rho_{b}\rho_{b'}\) 项都消失. \(b' = -b\) 的乘积对\eqref{eq:138.1}给出贡献
+\begin{equation*}\archiveformula{\left| \rho_{b} \right|^{2} \exp \left[ i b \cdot \left(r_{1} - r_{2}\right) \right] \left\langle \exp \left[ - i b \cdot \left(u_{1} - u_{2}\right) \right] \right\rangle}\tag{138.3}\label{eq:138.3}\end{equation*}
+
+(为简便起见,记 \(\boldsymbol{u}(\boldsymbol{r}_{1})=\boldsymbol{u}_{1},\boldsymbol{u}(\boldsymbol{r}_{2})=\boldsymbol{u}_{2}\) ).
+
+\archivenote{① 具有一维周期性的三维物体也类似,这时积分\eqref{eq:137.9}对数发散.}
+
+% Source PDF p. 394
+位移矢量涨落的概率分布由公式\eqref{eq:137.2}给出,其中 \(\Delta F_{t}\) 是与 \(\boldsymbol{u}(\boldsymbol{r})\) 有关的二次泛函.如果把 \(\boldsymbol{u}(\boldsymbol{r})\) 在空间不同(离散的)点的值看成不同的涨落量 \(x_{a}(a=1,2,\cdots)\),则表示它们的概率分布是高斯分布.于是\eqref{eq:138.3}中的求平均可以利用公式
+\begin{equation*}\archiveformula{\left\langle \exp \left(\alpha_{a} x_{a}\right) \right\rangle = \exp \left(\frac{1}{2} \alpha_{a} \alpha_{b} \left\langle x_{a} x_{b} \right\rangle\right),}\end{equation*}
+
+(参看 \hyperref[sec:111]{\S~111} 习题), 这给出
+\begin{equation*}\archiveformula{\left\langle \exp \left[ - \mathrm{i} \boldsymbol{b} \cdot \left(\boldsymbol{u}_{1} - \boldsymbol{u}_{2}\right) \right] \right\rangle = \exp \left(- \frac{1}{2} b_{i} b_{l} \chi_{i l}\right),}\tag{138.4}\label{eq:138.4}\end{equation*}
+式中
+\begin{equation*}\archiveformula{\chi_{i l} (\boldsymbol{r}) = \left\langle \left(u_{i 1} - u_{i 2}\right) \left(u_{l 1} - u_{l 2}\right) \right\rangle = 2 \left\langle u_{i} u_{l} \right\rangle - \left\langle u_{i 1} u_{l 2} \right\rangle - \left\langle u_{i 2} u_{l 1} \right\rangle}\end{equation*}
+
+\((r = r_1 - r_2)\). 最后就是将形为展开式\eqref{eq:137.1}的 \(u_1\) 和 \(u_2\) 代入. 这时注意到平均值 \(\langle u_{ik}, u_{lk'} \rangle\) 在 \(k' \neq -k\) 时为零, 而在 \(k' = -k\) 时由\eqref{eq:137.11}式给出, 得
+\begin{equation*}\archiveformula{\chi_{i l} (\boldsymbol{r}) = T \int \frac{A_{i l} (\boldsymbol{n})}{k^{2}} \cdot 2 (1 - \cos \boldsymbol{k} \cdot \boldsymbol{r}) \frac{\mathrm{d} k_{x} \mathrm{d} k_{y}}{(2 \pi)^{2}}.}\tag{138.5}\label{eq:138.5}\end{equation*}
+
+在 \(k\) 很小时该积分收敛, 因为在 \(k \to 0\) 时因子 \((1 - \cos k \cdot r) \propto k^{2①}\). 积分在大 \(k\) 一侧对数发散. 实际上, 这种发散性仅仅因为在大 \(k\) 值下所用的近似不再适用: 在 \(k \geqslant k_{\max},\allowbreak \hbar ck_{\max} \sim T\) 时 ( \(c\) 是声速; 参看 \hyperref[sec:110]{\S~110}), 涨落不再是经典的 (在低温下, 这个条件在 \(k \gg 1 / a\) 之前被破坏, 此处 \(a\) 是晶格常数). 另外注意到, 在 \(k\) 很大时被积式中含快速振荡因子 \(\cos k \cdot r\) 的项可以忽略, 我们求得
+\begin{equation*}\archiveformula{\chi_{i l} (\boldsymbol{r}) = \frac{T}{\pi} \bar{A}_{i l} \ln (k_{\max} r)}\tag{138.6}\label{eq:138.6}\end{equation*}
+
+\((A_{il}\) 上的横线表示对平面内的矢量 k 的方向求平均 \()\).
+
+把\eqref{eq:138.6}代入\eqref{eq:138.3}、\eqref{eq:138.4}并对b求和,可得所求的关联函数;这个函数随距离r增大而减小的渐近规律取决于和式中减小最慢的项:
+\begin{equation*}\archiveformula{\left\langle \rho (\boldsymbol{r}_{1}) \rho (\boldsymbol{r}_{2}) \right\rangle - \bar{\rho}^{2} \propto \frac{| \rho |^{2}}{r^{T_{\alpha_{b}}}} \cos \boldsymbol{b} \cdot \boldsymbol{r}, \quad \alpha_{b} = \frac{1}{2 \pi} b_{i} b_{l} \bar{A}_{i l},}\tag{138.7}\label{eq:138.7}\end{equation*}
+式中所选出项的矢量 b 应使 \(\alpha_{b}\) 具有最小的值.
+
+由此可见，在二维晶格中，虽说在 \(r \to \infty\) 时关联函数趋于0（与三维晶格不同，那里趋于有限值），但只是按幂律，而且温度愈低速度愈慢\footnote{这种形式的关联函数已由 Rice(T. M. Rice, 1965) 对别的二维物体(二维超导体)求得, 也由 Янкович(B. Jancovici, 1967) 和 В. Л. Березинекий(1971) 对二维晶格求得.}.
+
+\archivenote{① 追溯该因子的来源可知, 它起因于\eqref{eq:138.3}中的等式 \(b' = -b\). 容易证明, 在 \(b' \neq -b\) 时, 被积式中的相消不发生, 积分将发散. 因为这些积分出现在指数宗量中 (参看\eqref{eq:138.3}), 所以它们的发散性导致对关联函数的相应贡献变为零.}
+
+% Source PDF p. 395
+为了比较值得指出,在普通的液体中关联函数按照快得多的指数律减小(参看 \hyperref[sec:116]{\S~116}).
+
+我们强调指出,根据本身的力学特性,我们所讨论的二维物体属固态晶体.这一点从以下事实可以看出:它们用几个弹性模量表征,而不像液体那样只用单个的体压缩模量.同样值得注意,关联函数\eqref{eq:138.7}是各向异性的.
+
+对于密度函数为 \(\rho(x)\) 的三维系统的关联函数, 相似而稍为繁杂的计算也导致同样类型的规律.

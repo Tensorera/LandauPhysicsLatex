@@ -1,0 +1,59 @@
+\setcounter{section}{27}\section{等离体中的空间色散}\label{sec:28}
+
+% Source PDF p. 122
+我们可以将方程\eqref{eq:27.10}重写成宏观电动力学中更通常的形式,使之除包括电场 E 外还包括电位移 D. 我们通过关系式
+\begin{equation*}\archiveformula{\frac{\partial \boldsymbol{P}}{\partial t} = \boldsymbol{j}, \quad \nabla \cdot \boldsymbol{P} = - \rho ,}\tag{28.1}\label{eq:28.1}\end{equation*}
+
+定义电极化矢量 P，连续性方程 \(\nabla \cdot j = -\partial \rho / \partial t\) 保证了这两个公式的相容性（关于这个定义将在本节后半部分进一步讨论）。于是利用 \(D = E + 4\pi P\) ，方程 \eqref{eq:27.10} 变成
+\begin{equation*}\archiveformula{\left. \begin{array}{l} \nabla \times \boldsymbol{E} = - \frac{1}{c} \frac{\partial \boldsymbol{B}}{\partial t}, \quad \nabla \cdot \boldsymbol{B} = 0, \\ \nabla \times \boldsymbol{B} = \frac{1}{c} \frac{\partial \boldsymbol{D}}{\partial t}, \quad \nabla \cdot \boldsymbol{D} = 0. \end{array} \right\}}\tag{28.2}\label{eq:28.2}\end{equation*}
+
+在弱场中, 电位移 \(D\) 与电场 \(E\) 之间的关系是线性的.\footnote{关于弱场的条件将在 \hyperref[sec:29]{\S~29} 中予以表述.}但即使在寻常介质中, 该关系也非瞬时性的: \(D(t, r)\) 在某一时刻 \(t\) 的值, 一般来说, 不仅依赖于 \(E(t, r)\) 在该瞬间的值, 而且依赖于在所有以前瞬间的值 (见第八卷, §58). 而且, 在等离体中, 它还是一个非局域关系: \(D(t, r)\) 在某一点 \(r\) 的值, 不仅依赖于 \(E(t, r)\) 在该点的值, 而且一般还依赖于在整个等离体中的值. 这是因为等离体中粒子的“自由” (即无碰撞) 运动是由沿其整个轨道的场值所支配的.
+
+函数 \(D(t, \pmb{r})\) 与 \(E(t, \pmb{r})\) 之间的最一般线性关系，（在未受扰等离体处于定态的假设之下）可以写成下列形式：
+\begin{equation*}\archiveformula{D_{\alpha} (t, \boldsymbol{r}) = E_{\alpha} (t, \boldsymbol{r}) + \int_{- \infty}^{t} \int K_{\alpha \beta} (t - t^{\prime}, \boldsymbol{r}, \boldsymbol{r}^{\prime}) \times E_{\beta} (t^{\prime}, \boldsymbol{r}^{\prime}) \mathrm{d}^{3} x^{\prime} \mathrm{d} t^{\prime}.}\end{equation*}
+
+对于空间均匀等离体,积分算符的核函 \(K_{\alpha\beta}\) 仅依赖于其空间自变量的差值 \(r-r'\). 写 \(r-r'=\rho, t-t'=\tau\), 我们可以将上述关系式重写为下列形式
+\begin{equation*}\archiveformula{D_{\alpha} (t, \boldsymbol{r}) = E_{\alpha} (t, \boldsymbol{r}) + \int_{0}^{\infty} \int K_{\alpha \beta} (\tau , \symbf{\rho}) E_{\beta} (t - \tau , \boldsymbol{r} - \symbf{\rho}) \mathrm{d}^{3} \rho \mathrm{d} \tau .}\tag{28.3}\label{eq:28.3}\end{equation*}
+
+通常,利用傅里叶级数或傅里叶积分的展开,可将场表达成一组平面波,其中 E 和 D 正比于 \(\mathrm{e}^{\mathrm{i}(k \cdot r - \omega t)}\). 对于这种波,D 和 E 之间的关系变成
+% Source PDF p. 123
+\begin{equation*}\archiveformula{D_{\alpha} = \varepsilon_{\alpha \beta} (\omega , k) E_{\beta},}\tag{28.4}\label{eq:28.4}\end{equation*}
+其中电容率张量是
+\begin{equation*}\archiveformula{\varepsilon_{\alpha \beta} (\omega , k) = \delta_{\alpha \beta} + \int_{0}^{\infty} \int K_{\alpha \beta} (\tau , \rho) e^{i (\omega \tau - k \cdot \rho)} d^{3} \rho d \tau .}\tag{28.5}\label{eq:28.5}\end{equation*}
+
+按照这个定义,直接得出
+\begin{equation*}\archiveformula{\varepsilon_{\alpha \beta} (- \omega , - k) = \varepsilon_{\alpha \beta}^{*} (\omega , k).}\tag{28.6}\label{eq:28.6}\end{equation*}
+
+因此 E 和 D 之间的关系的非局域性, 其结果是等离体的电容率不仅依赖于频率而且依赖于波矢; 后者被称为空间色散, 与频率依存性被称为时间色散 (或频率色散) 类似.
+
+回到方程\eqref{eq:28.1}和\eqref{eq:28.2}，我们可以想起，在寻常介质中可变场的麦克斯韦方程组的表述中，电极化强度 P 的引入同时也伴随着磁化强度 M 的引进，平均微观电流被分成 \(\partial P/\partial t\) 和 \(c\nabla\times M\) 两部分；在平面波中，它们变成 \(-i\omega P\) 和 \(ick\times M\) 。然而，存在空间色散情况下，当所有量反正依赖于 k 时，这个划分是不适当的。
+
+我们还注意到, 如果电流 \(j\) 和电荷密度 \(\rho\) (如在\eqref{eq:28.1}中那样) 全被包括在电极化强度 \(P\) 的定义中, 则后者一般既依赖于电场 \(E\), 又依赖于磁场 \(B\). 然而, 按麦克斯韦方程组\eqref{eq:28.2}的第一对方程, 它们仅包含 \(B\) 和 \(E\) 这两个量, 即 (对于平面波) 有 \(k \times E = \omega B / c\) 和 \(k \cdot B = 0\). 因此, 磁场 \(B\) 可以用电场 \(E\) 来表达, 从而电极化 \(P\) 可仅用 \(E\) 来表达, 如根据\eqref{eq:28.3}-\eqref{eq:28.5}给出的 \(\varepsilon_{\alpha \beta}\) 的定义中所暗指的那样.
+
+对波矢的依存性, 在函数 \(\varepsilon_{\alpha\beta}(\omega,k)\) 中引进一个有区别性的方向, 即其自变量 k 的方向. 因此, 当存在空间色散时, 即使在各向同性介质中, 电容率也是一个张量, 这种张量的一般形式可以写成
+\begin{equation*}\archiveformula{\varepsilon_{\alpha \beta} (\omega , k) = \varepsilon_{t} (\omega , k) \left(\delta_{\alpha \beta} - \frac{k_{\alpha} k_{\beta}}{k^{2}}\right) + \varepsilon_{1} (\omega , k) \frac{k_{\alpha} k_{\beta}}{k^{2}}.}\tag{28.7}\label{eq:28.7}\end{equation*}
+
+乘以 \(E_{\beta}\) 后，\eqref{eq:28.7}中第一项给出对电位移 \(\pmb{D}\) 的贡献垂直于波矢 \(\pmb{k}\) ，第二项给出的贡献平行于 \(\pmb{k}\). 对电场 \(\pmb{E}\) 垂直于 \(\pmb{k}\) 或平行于 \(\pmb{k}\) 的情况， \(\pmb{D}\) 和 \(\pmb{E}\) 之间的关系分别简化为 \(D = \varepsilon_{\mathrm{t}} E\) 或 \(D = \varepsilon_{1} E\). 标量函数 \(\varepsilon_{\mathrm{t}}\) 和 \(\varepsilon_{1}\) 分别称为横向和纵向电容率. 它们依赖于两个独立变量：频率 \(\omega\) 和波矢的绝对值 \(k\). 当 \(k \to 0\) 时，区别性方向消失，于是张量 \(\varepsilon_{\alpha \beta}\) 必须化至形式 \(\varepsilon(\omega) \delta_{\alpha \beta}\) ，其中 \(\varepsilon(\omega)\) 是寻常标量电容率. 相应地， \(\varepsilon_{\mathrm{t}}\) 和 \(\varepsilon_{1}\) 的极限值相等：
+\begin{equation*}\archiveformula{\varepsilon_{t} (\omega , 0) = \varepsilon_{1} (\omega , 0) = \varepsilon (\omega).}\tag{28.8}\label{eq:28.8}\end{equation*}
+
+按照\eqref{eq:28.6}，标量函数 \(\varepsilon_{1}\) 和 \(\varepsilon_{1}\) 具有性质
+\begin{equation*}\archiveformula{\varepsilon_{1} (- \omega , k) = \varepsilon_{1}^{*} (\omega , k), \quad \varepsilon_{t} (- \omega , k) = \varepsilon_{t}^{*} (\omega , k).}\tag{28.9}\label{eq:28.9}\end{equation*}
+
+空间色散并不影响 \(\varepsilon_{1}\) 和 \(\varepsilon_{t}\) 作为复变量 \(\omega\) 的函数的性质. 关于无空间色散寻常
+
+% Source PDF p. 124
+介质电容率 \(\varepsilon(\omega)\) 的全部已知结果(见第八卷, §62), 对这些函数仍然有效.
+
+我们在本章中将仅考虑各向同性等离体. 必须强调这不仅意味着没有外磁场, 而且意味着(在未受外场扰动的等离体中)粒子动量分布的各向同性. 否则, 会出现新的区别性方向, 使 \(\varepsilon_{\alpha \beta}\) 的张量结构更加复杂.
+
+前面早已指出过, 等离体中空间色散的起源, 是与粒子的“自由”运动对沿其轨道的场值的依存性有关的. 当然, 实际上对粒子在其轨道任一点的运动有显著影响的场值, 不是沿整个轨道的场值, 而仅是沿轨道相当短一段的场值. 这些长度的数量级可能取决于两种机理: 碰撞机理, 它们扰动了沿轨道的自由运动, 或在粒子飞行期间对振荡场的求平均机理. 第一个机理的特征距离是粒子的平均自由程 \(l \sim \bar{v} / \nu\); 而第二个机理的特征距离是 \(\bar{v} / \omega\), 这是粒子在场变化的一个周期内以平均速率 \(\bar{v}\) 横越的距离.
+
+在表达式\eqref{eq:28.3}中，D 和 E 在空间不同点的值之间的关联范围，相当于使函数 \(K_{\alpha\beta}(\tau,\symbf{\rho})\) 显著减小的距离 \(r_{cor}\). 因此我们可以肯定地说，这些距离的数量级是由 l 和 \(\bar{v}/\omega\) 中较小的一个给出（并且，对粒子（电子或离子）应选其中具有较大值的）. ①如果 \(\nu<<\omega\) ，则 \(\bar{v}/\omega\) 较小，于是
+\begin{equation*}\archiveformula{r_{c o r} \sim \bar{v} / \omega .}\tag{28.10}\label{eq:28.10}\end{equation*}
+
+当 \(kr_{\mathrm{cor}} \gtrsim 1\) 时，空间色散是值得重视的，而当 \(kr_{\mathrm{cor}} < 1\) 时，它消失；在后一情况，\eqref{eq:28.5}中 \(\mathrm{e}^{-ik \cdot \rho} \approx 1\) ，而积分不再依赖于 \(\pmb{k}\). 因此，用\eqref{eq:28.10}的 \(r_{\mathrm{cor}}\) ，我们发现，对于相速 \(\omega / k\) 与等离体中粒子平均速率可相比或小于后者这样的波，空间色散是重要的. 在相反极限情况下，当
+\begin{equation*}\archiveformula{\omega > > k \bar{v}}\tag{28.11}\label{eq:28.11}\end{equation*}
+
+时,空间色散是不显著的.
+
+重要的是要注意到, 等离体中 \(r_{\mathrm{cor}}\) 的值可能远比粒子间平均距离 \((\sim N^{-1/3})\) 大. 恰好是这个条件使得, 即使在色散值得重视的情况下, 通过电容率对空间色散作宏观描述成为可能. 让我们注意到 (见第八卷, §83), 寻常介质中关联长度是由原子尺度代表的, 因而宏观理论可适用的条件已经要求满足不等式 \(kr_{\mathrm{cor}} << 1\) (波长必须远大于原子尺度); 正因为如此, 这种介质中的空间色散 (例如, 所谓自然旋光性中所显示的) 永远只是小校正.

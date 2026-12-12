@@ -1,0 +1,70 @@
+\setcounter{section}{129}\section{The scattering amplitude in the momentum representation}\label{sec:130}
+
+% Source PDF p. 549
+The concept of the scattering amplitude involves only the directions of the initial and final momenta of the particle undergoing scattering. It can therefore naturally be approached also by formulating the scattering problem in the momentum representation, where there is no question of the spatial distribution of the process. We shall now show how this may be done.
+
+First of all, let us transform to the momentum representation the original Schrödinger's equation
+\begin{equation*}\archiveformula{- \frac{\hbar^{2}}{2 m} \triangle \psi (\mathbf{r}) + [ U (\mathbf{r}) - E ] \psi (\mathbf{r}) = 0,}\tag{130.1}\label{eq:130.1}\end{equation*}
+changing from coordinate to momentum wave functions, i.e. to the Fourier components
+\begin{equation*}\archiveformula{a (\mathbf{q}) = \int \psi (\mathbf{r}) e^{- i \mathbf{q} \cdot \mathbf{r}} d V.}\tag{130.2}\label{eq:130.2}\end{equation*}
+
+Conversely,
+\begin{equation*}\archiveformula{\psi (\mathbf{r}) = \int a (\mathbf{q}) e^{i \mathbf{q} \cdot \mathbf{r}} d^{3} q / (2 \pi)^{3}.}\tag{130.3}\label{eq:130.3}\end{equation*}
+
+We multiply equation \eqref{eq:130.1} by \(e^{-iq.e}\) and integrate over dV. In the first term, a repeated integration by parts gives
+\begin{equation*}\archiveformula{\int e^{- i \mathbf{q}, \mathbf{r}} \triangle \psi (\mathbf{r}) \mathrm{d} V = \int \psi (\mathbf{r}) \triangle e^{- i \mathbf{q}, \mathbf{r}} \mathrm{d} V = - \mathbf{q}^{2} a (\mathbf{q}).}\end{equation*}
+
+In the second term, substituting \eqref{eq:130.3} for \(\psi(\mathbf{r})\), we obtain
+\begin{equation*}\archiveformula{\begin{array}{r l} \int U (\mathbf{r}) \psi (\mathbf{r}) e^{- i \mathbf{q} \cdot \mathbf{r}} d V & = \int \int U (\mathbf{r}) e^{- i \mathbf{q} \cdot \mathbf{r}} a (\mathbf{q}^{\prime}) e^{i \mathbf{q}^{\prime} \cdot \mathbf{r}} d V d^{3} q^{\prime} / (2 \pi)^{3} \\ & = \int U (\mathbf{q} - \mathbf{q}^{\prime}) a (\mathbf{q}^{\prime}) d^{3} q^{\prime} / (2 \pi)^{3}, \end{array}}\end{equation*}
+% Source PDF p. 550
+where \(U(\mathbf{q})\) is the Fourier component of the field \(U(\mathbf{r})\):\footnote{For convenience of notation, we write q as an argument of the Fourier component instead of as a subscript}
+\begin{equation*}\archiveformula{U (\mathbf{q}) = \int U (\mathbf{r}) e^{- i \mathbf{q} \cdot \mathbf{r}} d V.}\end{equation*}
+
+Thus Schrödinger's equation in the momentum representation becomes
+\begin{equation*}\archiveformula{\left(\frac{\hbar^{2} q^{2}}{2 m} - E\right) a (\mathbf{q}) + \int U (\mathbf{q} - \mathbf{q}^{\prime}) a (\mathbf{q}^{\prime}) \frac{\mathrm{d}^{3} q^{\prime}}{(2 \pi)^{3}} = 0.}\tag{130.4}\label{eq:130.4}\end{equation*}
+
+Note that this is an integral, not a differential, equation.
+
+The wave function describing the scattering of particles with momentum \(\hbar k\) has the form
+\begin{equation*}\archiveformula{\psi_{\mathbf{k}} (\mathbf{r}) = e^{i \mathbf{k}. \mathbf{r}} + \chi_{\mathbf{k}} (\mathbf{r}),}\tag{130.5}\label{eq:130.5}\end{equation*}
+where \(\chi_{k}(\mathbf{r})\) is a function whose asymptotic form (as \(r \to \infty\) ) is that of an outgoing spherical wave. Its Fourier component is
+\begin{equation*}\archiveformula{a_{\mathbf{k}} (\mathbf{q}) = (2 \pi)^{3} \delta(\mathbf{q} - \mathbf{k}) + \chi_{\mathbf{k}} (\mathbf{q}),}\tag{130.6}\label{eq:130.6}\end{equation*}
+and substitution in \eqref{eq:130.4} gives the following equation for the function \(\chi_{\mathbf{k}}(\mathbf{q}):\ddagger\)
+\begin{equation*}\archiveformula{\frac{\hbar^{2}}{2 m} (k^{2} - q^{2}) \chi_{\mathbf{k}} (\mathbf{q}) = U (\mathbf{q} - \mathbf{k}) + \int U (\mathbf{q} - \mathbf{q}^{\prime}) \chi_{\mathbf{k}} (\mathbf{q}^{\prime}) \mathrm{d}^{3} q^{\prime} / (2 \pi)^{3}.}\tag{130.7}\label{eq:130.7}\end{equation*}
+
+This equation may conveniently be transformed by using instead of \(\chi_{\mathbf{k}}(\mathbf{q})\) another unknown function defined by
+\begin{equation*}\archiveformula{\chi_{\mathbf{k}} (\mathbf{q}) = \frac{2 m}{\hbar^{2}} \frac{F (\mathbf{k} , \mathbf{q})}{q^{2} - k^{2} - i 0}.}\tag{130.8}\label{eq:130.8}\end{equation*}
+
+This eliminates the singularity at \(q^{2} = k^{2}\) in the coefficients of equation \eqref{eq:130.7}, which becomes
+\begin{equation*}\archiveformula{F (\mathbf{k}, \mathbf{q}) = - U (\mathbf{q} - \mathbf{k}) - \frac{2 m}{\hbar^{2}} \int \frac{U (\mathbf{q} - \mathbf{q}^{\prime}) F (\mathbf{k} , \mathbf{q}^{\prime})}{q^{\prime 2} - k^{2} - i 0} \frac{\mathrm{d}^{3} q^{\prime}}{(2 \pi)^{3}}.}\tag{130.9}\label{eq:130.9}\end{equation*}
+
+The term i0, which denotes the limit of \(\overline{i}\delta\) as \(\delta\to+0\), is included in the definition \eqref{eq:130.8} in order to give a definite sense to the integral in \eqref{eq:130.9},
+
+\archivenote{According to the properties of the delta function, the product \((q^2 - k^2)\delta(\mathbf{q} - \mathbf{k})\) gives zero when multiplied by any function \(f(\mathbf{q})\) (not having a singularity at \(\mathbf{q} = \mathbf{k}\) ) and integrated over \(d^2 q\). In this sense, \((q^2 - k^2)\delta(\mathbf{q} - \mathbf{k}) \equiv 0\).}
+
+% Source PDF p. 551
+since it establishes the manner of passage round the pole \({q'}^2 = k^2\) (cf. \hyperref[sec:43]{\S~43}). We shall show that this manner of passage in fact corresponds to the required asymptotic form of the function
+\begin{equation*}\archiveformula{\chi_{\mathbf{k}} (\mathbf{r}) = \frac{2 m}{\hbar^{2}} \int \frac{F (\mathbf{k} , \mathbf{q}) e^{i \mathbf{q} \cdot \mathbf{r}}}{q^{2} - k^{2} - i 0} \frac{\mathrm{d}^{3} q}{(2 \pi)^{3}}.}\tag{130.10}\label{eq:130.10}\end{equation*}
+
+To do so, we write \(d^{3}q = q^{2} dq \, do_{q}\) and first integrate over \(do_{q}\), i.e. over the directions of the vector q relative to r. An integration of this type has already been effected in transforming the first term in \eqref{eq:125.2}; in the region of large r, the result is
+\begin{equation*}\archiveformula{\chi_{\mathbf{k}} (\mathbf{r}) = - \frac{2 m}{\hbar^{2}} \frac{2 \pi i}{r} \int_{0}^{\infty} \frac{F (\mathbf{k} , q \mathbf{n}^{\prime}) e^{i q r} - F (\mathbf{k} , - q \mathbf{n}^{\prime}) e^{- i q r}}{q^{2} - k^{2} - i 0} \frac{q}{(2 \pi)^{3}},}\end{equation*}
+where \(\mathbf{n}' = \mathbf{r} / r\), or
+\begin{equation*}\archiveformula{\chi_{\mathbf{k}} (\mathbf{r}) = - \frac{i m}{2 \pi^{2} \hbar^{2} r} \int_{- \infty}^{\infty} \frac{F (\mathbf{k} , q \mathbf{n}^{\prime}) e^{i q r} q}{q^{2} - k^{2} - i 0} \frac{\mathrm{d} q}{.}}\end{equation*}
+
+The integrand has poles at the points \(q = k + i0\) and \(q = -k - i0\); the path of integration in the complex \(q\) -plane passes respectively below and above these (Fig. 48a). The path can be moved slightly into the upper half-plane
+
+\phantomsection\label{fig:48}\archiveimage{0.834}{p0551-1301.jpg}\archivecaption{FIG. 48}
+
+and replaced by a straight line parallel to the real axis together with a closed loop round the pole q = k (Fig. 48b). The integral along the straight line tends to zero as \(r \to \infty\) (because the integrand contains the factor \(e^{-r\operatorname{im}q}\) ), and the integral round the loop is given by \(2\pi i\) times the residue of the integrand at the pole q = k. The final result is
+\begin{equation*}\archiveformula{\chi_{\mathbf{k}} (\mathbf{r}) = \frac{m}{2 \pi \hbar^{2}} \frac{e^{i k r}}{r} F (k \mathbf{n}, k \mathbf{n}^{\prime}),}\tag{130.11}\label{eq:130.11}\end{equation*}
+where n is a unit vector in the direction of k. We have derived the required asymptotic form of the wave function, and the scattering amplitude is
+\begin{equation*}\archiveformula{f (\mathbf{n}, \mathbf{n}^{\prime}) = \frac{m}{2 \pi \hbar^{2}} F (k \mathbf{n}, k \mathbf{n}^{\prime}).}\tag{130.12}\label{eq:130.12}\end{equation*}
+
+Thus the scattering amplitude is determined by the value at q = k of the function \(F(\mathbf{k}, \mathbf{q})\) which satisfies the integral equation \eqref{eq:130.9}.
+
+% Source PDF p. 552
+When perturbation theory is applicable, equation \eqref{eq:130.9} is easily solved by iteration. In the first approximation, omitting the integral term, we have \(F(\mathbf{q},\mathbf{q}) = -U(\mathbf{q} - \mathbf{k})\). In the next approximation, we substitute this in the integral term; the scattering amplitude \eqref{eq:130.12} is then found to be (with a slight change of notation)
+\begin{equation*}\archiveformula{f (\mathbf{n}, \mathbf{n}^{\prime}) = - \frac{m}{2 \pi \hbar^{2}} \left\{U (\mathbf{k}^{\prime} - \mathbf{k}) + \frac{2 m}{\hbar^{2}} \int \frac{U (\mathbf{k}^{\prime} - \mathbf{k}^{\prime \prime}) U (\mathbf{k}^{\prime \prime} - \mathbf{k})}{k^{2} - k^{\prime \prime 2} + i 0} \frac{\mathrm{d}^{3} k^{\prime \prime}}{(2 \pi)^{3}} \right\},}\tag{130.13}\label{eq:130.13}\end{equation*}
+with \(\mathbf{k} = k\mathbf{n},\mathbf{k}' = k\mathbf{n}'\). The first term is the same as \eqref{eq:126.4} in the first Born approximation; the second term shows the contribution of the second approximation to the scattering amplitude.\footnote{This result can, of course, also be easily obtained without recourse to the momentum representation: the fact that the second-approximation formula differs from the first-approximation formula by the replacement of \(U(\mathbf{k}^{\prime}-\mathbf{k})\) by the expression in the braces in \eqref{eq:130.13} is evident from a comparison of \eqref{eq:43.1} and \eqref{eq:43.6}.}
+
+From \eqref{eq:130.13} we have the result already mentioned in \hyperref[sec:126]{\S~126}: even in the second approximation, the scattering amplitude does not have the symmetry property \eqref{eq:126.8}. At first sight it may seem that the integral term in \eqref{eq:130.13} is also symmetrical with respect to interchange of the initial and final states. Actually, however, this symmetry does not exist, because the path of integration and the direction of passage round the pole are altered when the complex conjugate expression is taken.

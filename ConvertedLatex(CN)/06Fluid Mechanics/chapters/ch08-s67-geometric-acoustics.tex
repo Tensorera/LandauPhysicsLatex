@@ -1,0 +1,95 @@
+\setcounter{section}{66}\section{几何声学}\label{sec:67}
+
+% Source PDF p. 308
+平面波的特性在于, 其传播方向和振幅在整个空间中处处相同. 任意的声波当然没有这样的性质. 然而, 可能存在这样一些情况: 所研究的声波虽然不是平面波, 但在每个不大的空间区域内却可以把它看做平面波. 为此, 必须要求振幅和传播方向在波长量级的距离上基本不变.
+
+如果这个条件成立, 就可以引入声线的概念: 这是这样一些曲线, 在曲线上的每一点, 切线方向都与声波传播方向一致. 于是, 可以在不考虑声音波动本质的情况下说, 声音是沿声线传播的. 在这样的情况下研究声音的传播规律, 就是几何声学的内容. 可以说, 几何声学对应着小波长极限, 即 \(\lambda \to 0\) 的情形.
+
+我们来推导几何声学的基本方程——决定声线方向的方程。把声波速度势写为以下形式：
+\begin{equation*}\archiveformula{\varphi = a \mathrm{e}^{\mathrm{i} \psi}.}\tag{67.1}\label{eq:67.1}\end{equation*}
+
+在声波不是平面波但几何声学适用的情况下, 振幅 \(a\) 是坐标和时间的缓变函数, 而波的相位 \(\psi\) 是“近乎线性”的函数 (注意, 在平面波中 \(\psi = k \cdot r - \omega t + \alpha\), 其中 \(k\) 和 \(\omega\) 为常量). 对于很小的空间区域和时间间隔, 相位 \(\psi\) 可以展开为级数. 精确到一阶项, 我们有
+\begin{equation*}\archiveformula{\psi = \psi_{0} + \pmb {r} \cdot \mathrm{grad} \psi + \frac{\partial \psi}{\partial t} t.}\end{equation*}
+
+因为在每一个不大的空间区域 (和不长的时间间隔) 内可以把声波看做平面波, 所以定义每一个点上的波矢和频率为
+\begin{equation*}\archiveformula{\boldsymbol{k} = \frac{\partial \psi}{\partial \boldsymbol{r}} \equiv \operatorname{grad} \psi , \quad \omega = - \frac{\partial \psi}{\partial t}.}\tag{67.2}\label{eq:67.2}\end{equation*}
+
+量 \(\psi\) 称为程函.
+
+在声波中有
+\begin{equation*}\archiveformula{\frac{\omega^{2}}{c^{2}} = k^{2} = k_{x}^{2} + k_{y}^{2} + k_{z}^{2}.}\end{equation*}
+
+把 \eqref{eq:67.2} 代入此式, 就得到几何声学的以下基本方程:
+\begin{equation*}\archiveformula{\left(\frac{\partial \psi}{\partial x}\right)^{2} + \left(\frac{\partial \psi}{\partial y}\right)^{2} + \left(\frac{\partial \psi}{\partial z}\right)^{2} - \frac{1}{c^{2}} \left(\frac{\partial \psi}{\partial t}\right)^{2} = 0.}\tag{67.3}\label{eq:67.3}\end{equation*}
+
+如果流体不是均质的, 则 \(c^2\) 是坐标的函数.
+
+在力学中已经知道, 质点系的运动可以用哈密顿-雅可比方程来确定, 它与方程 \eqref{eq:67.3} 一样, 是一阶偏微分方程. 此时, 质点的作用量 \(S\) 是类似于 \(\psi\) 的
+
+% Source PDF p. 309
+量, 而作用量的导数则按照公式
+\begin{equation*}\archiveformula{\boldsymbol{p} = \frac{\partial S}{\partial \boldsymbol{r}}, \quad H = - \frac{\partial S}{\partial t}}\end{equation*}
+
+确定质点的动量 p 和哈密顿函数 (能量) H, 这些公式类似于公式 \eqref{eq:67.2}. 我们还知道, 哈密顿-雅可比方程等价于哈密顿方程, 其形式为
+\begin{equation*}\archiveformula{\dot{\boldsymbol{p}} = - \frac{\partial H}{\partial \boldsymbol{r}}, \quad \boldsymbol{v} \equiv \dot{\boldsymbol{r}} = \frac{\partial H}{\partial \boldsymbol{p}}.}\end{equation*}
+
+根据质点力学和几何声学之间的上述比拟, 我们能够直接写出关于声线的类似方程:
+\begin{equation*}\archiveformula{\dot{\boldsymbol{k}} = - \frac{\partial \omega}{\partial \boldsymbol{r}}, \quad \dot{\boldsymbol{r}} = \frac{\partial \omega}{\partial \boldsymbol{k}}.}\tag{67.4}\label{eq:67.4}\end{equation*}
+
+在均匀各向同性介质中 \(\omega = ck\) ，其中 \(c\) 为常量，所以 \(\dot{\pmb{k}} = 0, \dot{\pmb{r}} = cn\) ( \(n\) 为 \(k\) 方向上的单位矢量)，即声线沿直线延伸，同时频率 \(\omega\) 保持不变，而这正是理应得到的结果。
+
+当然, 当声音在定常条件下传播时, 即当介质的性质在空间中每一点都不随时间而改变时, 频率沿声线总是保持不变. 其实, 频率对时间的全导数等于
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \omega}{\mathrm{d} t} = \frac{\partial \omega}{\partial t} + \dot{\boldsymbol{r}} \cdot \frac{\partial \omega}{\partial \boldsymbol{r}} + \dot{\boldsymbol{k}} \cdot \frac{\partial \omega}{\partial \boldsymbol{k}},}\end{equation*}
+
+它确定了频率沿不断延伸的声线的变化率. 把 \eqref{eq:67.4} 代入此式, 后面两项即互相抵消, 而在定常情况下 \(\partial \omega / \partial t = 0\), 所以 \(\mathrm{d}\omega / \mathrm{d}t = 0\).
+
+当声音在静止的非均质介质中定常传播时, \(\omega = ck\), 其中 \(c\) 是坐标的给定函数. 方程组 \eqref{eq:67.4} 给出
+\begin{equation*}\archiveformula{\dot{\boldsymbol{r}} = c \boldsymbol{n}, \quad \dot{\boldsymbol{k}} = - k \nabla c.}\tag{67.5}\label{eq:67.5}\end{equation*}
+
+波矢 \(\pmb{k}\) 的大小按照 \(k = \omega / c\) ( \(\omega = \mathrm{const}\) ) 的简单规律沿声线变化. 为了确定 \(\pmb{n}\) 方向的变化, 在 \eqref{eq:67.5} 的第二个方程中令 \(\pmb{k} = \omega \pmb{n} / c\), 从而写出
+\begin{equation*}\archiveformula{\frac{\omega}{c} \dot{\boldsymbol{n}} - \frac{\omega}{c^{2}} \boldsymbol{n} (\dot{\boldsymbol{r}} \cdot \nabla c) = - k \nabla c,}\end{equation*}
+所以
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \boldsymbol{n}}{\mathrm{d} t} = - \nabla c + \boldsymbol{n} (\boldsymbol{n} \cdot \nabla c).}\end{equation*}
+
+引入声线微元的长度 \(\mathrm{d}l = c\mathrm{d}t\) ，把这个方程改写为
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \boldsymbol{n}}{\mathrm{d} l} = - \frac{1}{c} \nabla c + \frac{\boldsymbol{n}}{c} (\boldsymbol{n} \cdot \nabla c).}\tag{67.6}\label{eq:67.6}\end{equation*}
+
+% Source PDF p. 310
+用这个方程即可确定声线的形状. n 是声线的单位切向矢量\footnote{由微分几何可知, 沿声线的导数 \(\mathrm{dn} / \mathrm{dl}\) 等于 \(N / R\), 式中 \(N\) 是主法线方向上的单位矢量, \(R\) 是声线的曲率半径. 如果不计因子 \(1 / c\), 方程 \eqref{eq:67.6} 右边的表达式就是声速沿主法线方向的导数, 所以可以把这个方程写为以下形式:}.
+
+如果已知方程 \eqref{eq:67.3} 的解, 并且程函 \(\psi\) 是坐标和时间的已知函数, 则还可求出声音强度的空间分布. 在定常条件下, 它得自方程 \(\operatorname{div} q = 0\) ( \(q\) 为声能流密度), 该方程在声源之外的整个空间中都应成立. 写出 \(q = cEn\), 其中 \(E\) 是声能密度 (见 \eqref{eq:65.6}), 再注意到 \(n\) 是 \(k = \nabla \psi\) 方向上的单位矢量, 就得到以下方程:
+\begin{equation*}\archiveformula{\operatorname{div} \left(c E \frac{\nabla \psi}{| \nabla \psi |}\right) = 0,}\tag{67.7}\label{eq:67.7}\end{equation*}
+
+该方程确定了 E 的空间分布.
+
+根据频率对波矢分量的已知依赖关系, 从 \eqref{eq:67.4} 中的第二个方程可以确定波的传播速度. 这是一个重要的公式, 它不但适用于声波, 也适用于所有的波 (例如, 我们在 \hyperref[sec:12]{\S~12} 中已经对重力波应用过这个公式). 这里再给出这个公式的一种推导方法, 这有助于揭示由它所定义的速度的含义. 我们来考虑占据着空间中某个有限区域的波 (或者波包, 就像通常所说的那样). 假设波谱中各单色分量的频率位于某个很小的区间内, 对它们的波矢分量同样作此假设. 设 \(\omega\) 为波的某个平均频率, \(k\) 为平均波矢. 那么, 波在某个初始时刻可由以下形式的函数来描述:
+\begin{equation*}\archiveformula{\varphi = \mathrm{e}^{\mathrm{i} k \cdot r} f (r).}\tag{67.8}\label{eq:67.8}\end{equation*}
+
+函数 \(f(\pmb{r})\) 仅在空间中某个小区域内显著偏离零 (但该区域的尺寸与波长 \(1 / k\) 相比仍然很大). 根据上述假设, 它的傅里叶积分展开式包含形如 \(\mathrm{e}^{\mathrm{i}\pmb{r}\cdot \Delta \pmb{k}}\) 的分量, 其中 \(\Delta \pmb{k}\) 为小量.
+
+因此, 波的每个单色分量在初始时刻正比于形如
+\begin{equation*}\archiveformula{\varphi_{k} = \mathrm{const} \cdot \mathrm{e}^{\mathrm{i} (k + \Delta k) \cdot r}}\tag{67.9}\label{eq:67.9}\end{equation*}
+的因子, 相应频率是 \(\omega(k + \Delta k)\) (我们还记得, 频率是波矢的函数). 于是, 该分量在时刻 \(t\) 具有以下形式:
+\begin{equation*}\archiveformula{\varphi_{\boldsymbol{k}} = \operatorname{const} \cdot \exp [ \mathrm{i} (\boldsymbol{k} + \Delta \boldsymbol{k}) \cdot \boldsymbol{r} - \mathrm{i} \omega (\boldsymbol{k} + \Delta \boldsymbol{k}) t ].}\end{equation*}
+
+\archivenote{\(\frac{1}{R} = -\frac{1}{c} (N \cdot \nabla c)\).}
+
+\archivenote{声线向声速较小的一侧弯曲.}
+
+% Source PDF p. 311
+利用 \(\Delta k\) 为小量的事实, 我们写出
+\begin{equation*}\archiveformula{\omega (\boldsymbol{k} + \Delta \boldsymbol{k}) \approx \omega (\boldsymbol{k}) + \frac{\partial \omega}{\partial \boldsymbol{k}} \cdot \Delta \boldsymbol{k}.}\end{equation*}
+
+于是， \(\varphi_{k}\) 的形式化为
+\begin{equation*}\archiveformula{\varphi_{\boldsymbol{k}} = \mathrm{const} \cdot \exp [ \mathrm{i} (\boldsymbol{k} \cdot \boldsymbol{r} - \omega t) ] \exp \left[ \mathrm{i} \Delta \boldsymbol{k} \cdot \left(\boldsymbol{r} - \frac{\partial \omega}{\partial \boldsymbol{k}} t\right) \right].}\tag{67.10}\label{eq:67.10}\end{equation*}
+
+现在, 如果把波的所有单色分量再加起来 (每一种单色分量都有其 \(\Delta k\) ), 则通过对比 \eqref{eq:67.9} 和 \eqref{eq:67.10} 就可以得到
+\begin{equation*}\archiveformula{\varphi = \mathrm{e}^{\mathrm{i} (\boldsymbol{k} \cdot \boldsymbol{r} - \omega t)} f \left(\boldsymbol{r} - \frac{\partial \omega}{\partial \boldsymbol{k}} t\right),}\tag{67.11}\label{eq:67.11}\end{equation*}
+其中 \(f\) 就是 \eqref{eq:67.8} 中的同一个函数. 与 \eqref{eq:67.8} 的对比表明, 在经过 \(t\) 时间后, 波中的整个振幅分布图像在空间中移动了距离 \((\partial \omega / \partial k)t\); (在 \eqref{eq:67.11} 中, \(f\) 之前的指数因子只影响波的相位). 因此, 波的传播速度等于
+\begin{equation*}\archiveformula{\boldsymbol{U} = \frac{\partial \omega}{\partial \boldsymbol{k}}.}\tag{67.12}\label{eq:67.12}\end{equation*}
+
+这个公式给出了波的传播速度, 其中 \(\omega\) 对 \(\pmb{k}\) 的依赖关系是任意的. 当 \(\omega = ck\) 且 \(c\) 为常量时, 它自然给出 \(U = \omega / k = c\) 这样的通常结果. 在一般情况下, 对于任意的依赖关系 \(\omega(\pmb{k})\), 波的传播速度是频率的函数, 并且波的传播方向可以不同于波矢的方向.
+
+传播速度 \eqref{eq:67.12} 也称为波的群速, 而比值 \(\omega / k\) 称为相速. 然而, 我们强调, 相速并不对应任何一种对象的实际物理传播.
+
+公式 \eqref{eq:67.11} 表明, 波包的形状在运动过程中保持不变. 我们指出, 这样的结果是近似的, 这与范围 \(\Delta k\) 很小的假设有关. 一般而言, 当速度 \(U\) 与 \(\omega\) 有关时, 波包在传播过程中向外“展平”——波包所占空间区域增大. 可以证明, 这种“展平”的程度正比于波谱中波矢范围 \(\Delta k\) 的大小的平方值.

@@ -1,0 +1,73 @@
+## 题面
+
+> [中文第 5 卷 · §43 · 第 5 题 · 原书 PDF 第 126 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s43-problems.tex) / [英文第 5 卷 · §43 · 第 5 题 · 原书 PDF 第 145 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s43-problems.tex)
+
+热容为常数的理想气体沿多方过程 $PV^n=a$ 从体积 $V_1$ 压缩到体积 $V_2$，其中 $n$ 和 $a$ 为常数。求外界对气体做的功和气体吸收的热量。取 $k_{\mathrm B}=1$，计算时可略去内能中在作差时抵消的常数项。
+
+## 解答
+
+### 解题思路
+
+多方方程给出了路径上每个体积对应的压强，可沿路径积分求功。再用状态方程求初、末温度，把内能增量扣除外界做功，得到吸热量。
+
+### 多方指数 $n\ne 1$
+
+设气体含 $N$ 个粒子，每个粒子的定容热容为 $c_v$。记外界对气体做的功为 $R$，气体吸收的热量为 $Q$。在题设的准静态多方路径上，$P=aV^{-n}$，所以
+
+$$
+\boxed{
+R=-a\int_{V_1}^{V_2}V^{-n}\,\mathrm dV
+=\frac{a}{n-1}\left(V_2^{1-n}-V_1^{1-n}\right)
+}.
+$$
+
+由 $PV=NT$，有 $T=aV^{1-n}/N$，从而
+
+$$
+\Delta E=Nc_v(T_2-T_1)
+=ac_v\left(V_2^{1-n}-V_1^{1-n}\right).
+$$
+
+由 $\Delta E=Q+R$ 得
+
+$$
+\boxed{
+Q=a\left(c_v+\frac{1}{1-n}\right)
+\left(V_2^{1-n}-V_1^{1-n}\right)
+}.
+$$
+
+压缩时 $V_2<V_1$，从 $R=-\int_{V_1}^{V_2}P\,\mathrm dV$ 可直接看出 $R>0$。当 $n=\gamma=1+1/c_v$ 时，$Q=0$，对应可逆绝热压缩。
+
+### 多方指数 $n=1$
+
+此时 $PV=a$，即 $T=a/N$ 为常数，故 $\Delta E=0$。沿等温路径积分可得
+
+$$
+\boxed{
+R=-a\int_{V_1}^{V_2}\frac{\mathrm dV}{V}
+=a\ln\frac{V_1}{V_2},
+\qquad
+Q=-R=a\ln\frac{V_2}{V_1}
+}.
+$$
+
+等温压缩时，气体放出的热量等于外界对它做的功。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The work is
+
+$$
+R = - \int_ {V _ {1}} ^ {V _ {2}} P \mathrm{d} V = \frac {a}{n - 1} (V _ {2} ^ {1 - n} - V _ {1} ^ {1 - n}).
+$$
+
+Since the sum of the quantity of heat gained and the work done is equal to the total change in energy, we have $Q = Nc_{v}(T_{2} - T_{1}) - R$ , and since $T = PV/N = (a/N)V^{1-n}$ .
+
+$$
+Q = a \left(c _ {v} + \frac {1}{1 - n}\right) \left(V _ {2} ^ {1 - n} - V _ {1} ^ {1 - n}\right).
+$$
+
+---

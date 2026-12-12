@@ -1,0 +1,95 @@
+\setcounter{section}{22}\section{线性振子}\label{sec:23}
+
+% Source PDF p. 74
+我们来考虑一个作一维小振动的粒子(称为一个线性振子). 该粒子的势能为 \(m\omega^{2}x^{2}/2\) ，其中的 \(\omega\) 为经典力学中的固有振动(圆)频率. 该振子的哈密顿量因而是
+\begin{equation*}\archiveformula{\hat{H} = \frac{\hat{p}^{2}}{2 m} + \frac{m \omega^{2} x^{2}}{2}.}\tag{23.1}\label{eq:23.1}\end{equation*}
+
+由于 \(x \to \pm \infty\) 时势能为无穷大, 该粒子只能作有限运动, 其能谱完全是离散的.
+
+我们试用矩阵方法\footnote{这是在薛定谔波动方程未发现前由海森伯于1925年所作的.}求解该振子的能级. 我们从\eqref{eq:19.3}形式的“运动方程”出发; 在目前情形下, 由该式得
+\begin{equation*}\archiveformula{\hat{\ddot{x}} + \omega^{2} x = 0.}\tag{23.2}\label{eq:23.2}\end{equation*}
+
+此式的矩阵形式为
+\begin{equation*}\archiveformula{\left(\ddot{x}\right)_{m n} + \omega^{2} x_{m n} = 0.}\end{equation*}
+
+根据\eqref{eq:11.8}式,加速度的矩阵元 \(\left(\ddot{x}\right)_{mn}=\mathrm{i}\omega_{mn}\left(\dot{x}\right)_{mn}=-\omega_{mn}^{2}x_{mn}\).因此,得
+\begin{equation*}\archiveformula{\left(\omega_{m n}^{2} - \omega^{2}\right) x_{m n} = 0.}\end{equation*}
+由此可见，矩阵元 \(x_{mn}\) 除了 \(\omega_{mn} = \pm \omega\) 以外显然都等于零. 我们把所有的定态加以编号，使得 \(n \to n \mp 1\) 的跃迁频率为 \(\pm \omega\) ，即 \(\omega_{n,n \mp 1} = \pm \omega\). 此时不等于零的矩阵元只有 \(x_{n,n \pm 1}\).
+
+现在假定所有的波函数 \(\psi_{n}\) 都取实函数. 由于 \(x\) 为实量, 从而所有的矩阵元 \(x_{mn}\) 都是实数. 厄米条件\eqref{eq:11.10}式表明, 这样的 \(x_{mn}\) 矩阵是一个对称矩阵: 即满足 \(x_{mn} = x_{nm}\).
+
+为了算出不等于零的矩阵元,我们利用下列对易关系:
+\begin{equation*}\archiveformula{\hat{\dot{x}} \hat{x} - \hat{x} \hat{\dot{x}} = - \mathrm{i} \frac{\hbar}{m},}\end{equation*}
+
+把它写成矩阵形式：
+\begin{equation*}\archiveformula{(\dot{x} x)_{m n} - (x \dot{x})_{m n} = - \frac{\mathrm{i} \hbar}{m} \delta_{m n}.}\end{equation*}
+
+利用矩阵乘法法则\eqref{eq:11.12}，当 m=n 时，上式为
+\begin{equation*}\archiveformula{\mathrm{i} \sum_{l} \left(\omega_{n l} x_{n l} x_{l n} - x_{n l} \omega_{l n} x_{l n}\right) = 2 \mathrm{i} \sum_{l} \omega_{n l} x_{n l}^{2} = - \mathrm{i} \frac{\hbar}{m}.}\end{equation*}
+
+% Source PDF p. 75
+这个求和式中, 只有 \(l = n \pm 1\) 的项不等于零, 故得
+\begin{equation*}\archiveformula{\left(x_{n + 1, n}\right)^{2} - \left(x_{n, n - 1}\right)^{2} = \frac{\hbar}{2 m \omega}.}\tag{23.3}\label{eq:23.3}\end{equation*}
+
+上式表明, \((x_{n+1,n})^{2}\) 诸量组成一个算术级数,因为它们只能是正的,这组量没有上限但有下限.由于我们只编定了各态的相对位置,还没有确定编号n的绝对值,我们可以任选一个n值对应于振子的第一态(基态).现在取这个n值等于零.因此 \(x_{0,-1}\) 现在必须看作恒等于零,依次应用 \(n=0,1,\cdots\) 的\eqref{eq:23.3}式,可导出下列结果:
+\begin{equation*}\archiveformula{\left(x_{n, n - 1}\right)^{2} = \frac{n \hbar}{2 m \omega}.}\end{equation*}
+
+因此最后得下列不等于零的坐标矩阵元\footnote{我们选择未确定的相位 \(\alpha_{n}\) (见 \hyperref[sec:11]{\S~11} 第三个脚注), 使得 \eqref{eq:23.4} 式的所有矩阵元在平方根前均取正号. 这样的选择总是可能的, 因为这个矩阵中只有相邻两态间的跃迁矩阵元才不等于零.}：
+\begin{equation*}\archiveformula{x_{n, n - 1} = x_{n - 1, n} = \sqrt{\frac{n \hbar}{2 m \omega}}.}\tag{23.4}\label{eq:23.4}\end{equation*}
+
+算符 \(\hat{H}\) 的矩阵是对角的，并且矩阵元 \(H_{nn}\) 就是欲求的振子能量本征值 \(E_{n}\). 它的计算方法如下：
+\begin{equation*}\archiveformula{\begin{array}{r l} H_{n n} & = E_{n} = \frac{m}{2} \left[ \left(\dot{x}^{2}\right)_{n n} + \omega^{2} \left(x^{2}\right)_{n n} \right] = \\ & = \frac{m}{2} \left[ \sum_{l} \mathrm{i} \omega_{n l} x_{n l} \mathrm{i} \omega_{l n} x_{l n} + \omega^{2} \sum_{l} x_{n l} x_{l n} \right] = \\ & = \frac{m}{2} \sum_{l} \left(\omega^{2} + \omega_{n l}^{2}\right) x_{l n}^{2}. \end{array}}\end{equation*}
+
+对 \(l\) 求和时，只有 \(l = n \pm 1\) 的两项不等于零；用\eqref{eq:23.4}式代入，得
+\begin{equation*}\archiveformula{E_{n} = \left(n + \frac{1}{2}\right) \hbar \omega , \quad n = 0, 1, 2, \dots}\tag{23.5}\label{eq:23.5}\end{equation*}
+由此可见，振子的各个能级是以等间隔 \(\hbar \omega\) 依次排列的. 基态 \((n = 0)\) 能量为 \(\frac{1}{2} \hbar \omega\) ；注意，它并不等于零.
+
+式\eqref{eq:23.5}的结果也可以从振子的薛定谔方程中直接解出来. 这个方程的形式为
+\begin{equation*}\archiveformula{\frac{\mathrm{d}^{2} \psi}{\mathrm{d} x^{2}} + \frac{2 m}{\hbar^{2}} \left(E - \frac{m}{2} \omega^{2} x^{2}\right) \psi = 0.}\tag{23.6}\label{eq:23.6}\end{equation*}
+为方便计,最好将坐标变量 x 换成以下所示的量纲为 1 的变量 \(\xi\):
+\begin{equation*}\archiveformula{\xi = \sqrt{\frac{m \omega}{\hbar}} x.}\tag{23.7}\label{eq:23.7}\end{equation*}
+% Source PDF p. 76
+则方程式成为
+\begin{equation*}\archiveformula{\psi^{\prime \prime} + \left[ (2 E / \hbar \omega) - \xi^{2} \right] \psi = 0.}\tag{23.8}\label{eq:23.8}\end{equation*}
+式中的撇号现在代表对 \(\xi\) 求微商.
+
+当 \(\xi\) 很大时， \(2E / \hbar \omega\) 和 \(\xi^2\) 相比可以略去不计；方程式 \(\psi'' = \xi^2\psi\) 具有渐近积分 \(\psi = e^{\pm \frac{1}{2}\xi^2}\) （对这个函数求微商后，略去数量级较小的项，可得 \(\psi'' = \xi^2\psi\) ）。由于 \(\xi \to \pm \infty\) 时波函数 \(\psi\) 必须保持有限，指数上的符号只能取负号。因此，我们自然用下式代入\eqref{eq:23.8}式：
+\begin{equation*}\archiveformula{\psi = \mathrm{e}^{- \frac{1}{2} \xi^{2}} \chi (\xi).}\tag{23.9}\label{eq:23.9}\end{equation*}
+
+结果得函数 \(\chi (\xi)\) 的一个方程式
+\begin{equation*}\archiveformula{\chi^{\prime \prime} - 2 \xi \chi^{\prime} + 2 n \chi = 0}\tag{23.10}\label{eq:23.10}\end{equation*}
+
+\(\left[\text{\text{式中的}} 2n = (2E / \hbar \omega) - 1; \text{\text{我们已知}} E > 0, \text{\text{故有}} n > -\frac{1}{2}\right]\), 式中的函数 \(\chi\) 对 \(\xi\) 的所有有限值而言必须保持有限, 且当 \(\xi \to \pm \infty\) 时, 不能比 \(\xi\) 的任一有限次幂更快地趋向无穷大 (以便使函数 \(\psi\) 能趋于零).
+
+只有当 \(n\) 等于正整数（及零）时，\eqref{eq:23.10}式才能有这样的解（见数学附录 §a）；它所给出的能量本征值就是我们早已知道的\eqref{eq:23.5}式.\eqref{eq:23.10}式中，当 \(n\) 等于各种正整数值时，它的相应解为 \(\chi =\) 常数 \(\times H_{n}(\xi)\) ，其中的 \(H_{n}(\xi)\) 称为厄米多项式，它们是 \(\xi\) 的 \(n\) 次多项式，其定义为
+\begin{equation*}\archiveformula{H_{n} (\xi) = (- 1)^{n} \mathrm{e}^{\xi^{2}} \mathrm{d}^{n} \left(\mathrm{e}^{- \xi^{2}}\right) / \mathrm{d} \xi^{n}.}\tag{23.11}\label{eq:23.11}\end{equation*}
+
+求出 \(\psi_{n}\) 中的常数, 使 \(\psi_{n}\) 满足归一化条件
+\begin{equation*}\archiveformula{\int_{- \infty}^{\infty} \psi_{n}^{2} (x) \mathrm{d} x = 1,}\end{equation*}
+
+结果得[见附录(a.7)式]
+\begin{equation*}\archiveformula{\psi_{n} (x) = \left(\frac{m \omega}{\pi \hbar}\right)^{\frac{1}{4}} \frac{1}{\sqrt{2^{n} n !}} e^{- \frac{m \omega}{2 \hbar} x^{2}} H_{n} \left(x \sqrt{\frac{m \omega}{\hbar}}\right).}\tag{23.12}\label{eq:23.12}\end{equation*}
+故基态波函数为
+\begin{equation*}\archiveformula{\psi_{0} (x) = \left(\frac{m \omega}{\hbar \pi}\right)^{\frac{1}{4}} \mathrm{e}^{- \frac{m \omega}{2 \hbar} x^{2}}.}\tag{23.13}\label{eq:23.13}\end{equation*}
+
+理所当然, 这个函数对有限的 x 值而言并无零点.
+
+计算积分式 \(\int_{-\infty}^{\infty}\psi_n\psi_m\xi \mathrm{d}\xi\) ，可给出坐标的矩阵元；其结果当然也和\eqref{eq:23.4}式给出的值相同.
+
+最后,我们来看一下如何用矩阵方法求出 \(\psi_{n}\) 波函数. 我们注意到, \(\hat{x} \pm i\omega\hat{x}\) 算符的矩阵中不等于零的矩阵元只有
+% Source PDF p. 77
+\begin{equation*}\archiveformula{(\dot{x} - \mathrm{i} \omega x)_{n - 1, n} = - (x + \mathrm{i} \omega x)_{n, n - 1} = - \mathrm{i} \sqrt{\frac{2 \omega \hbar n}{m}}.}\tag{23.14}\label{eq:23.14}\end{equation*}
+
+应用\eqref{eq:11.11}的普遍公式,并且考虑到 \(\psi_{-1} \equiv 0\), 可得下列结论:
+\begin{equation*}\archiveformula{(\hat{\dot{x}} - \mathrm{i} \omega x) \psi_{0} = 0.}\end{equation*}
+
+把 \(\hat{\dot{x}} = -\mathrm{i}\frac{\hbar}{m}\frac{\mathrm{d}}{\mathrm{d}x}\) 代入上式后得到以下方程式：
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \psi_{0}}{\mathrm{d} x} = - \frac{m \omega}{\hbar} x \psi_{0},}\end{equation*}
+
+这式的归一化解就是\eqref{eq:23.13}式.并由于
+\begin{equation*}\archiveformula{(\hat{\dot{x}} + \mathrm{i} \omega x) \psi_{n - 1} = (\dot{x} + \mathrm{i} \omega x)_{n, n - 1} \psi_{n} = \mathrm{i} \sqrt{\frac{2 \omega \hbar n}{m}} \psi_{n},}\end{equation*}
+
+我们得循环式
+\begin{equation*}\archiveformula{\begin{array}{c} \psi_{n} = \sqrt{\frac{m}{2 \omega \hbar n}} \left(- \frac{\hbar}{m} \frac{\mathrm{d}}{\mathrm{d} x} + \omega x\right) \psi_{n - 1} = \\ = \frac{1}{\sqrt{(2 n)}} \left(- \frac{\mathrm{d}}{\mathrm{d} \xi} + \xi\right) \psi_{n - 1} = - \frac{1}{\sqrt{(2 n)}} \mathrm{e}^{\frac{1}{2} \xi^{2}} \frac{\mathrm{d}}{\mathrm{d} \xi} (\mathrm{e}^{- \frac{1}{2} \xi^{2}} \psi_{n - 1}), \end{array}}\end{equation*}
+
+上式对\eqref{eq:23.13}式的 \(\psi_0\) 函数连用 \(n\) 次，即得\eqref{eq:23.12}式中的归一化波函数 \(\psi_n\).

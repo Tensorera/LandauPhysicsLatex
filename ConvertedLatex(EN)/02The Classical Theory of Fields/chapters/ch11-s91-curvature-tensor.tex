@@ -1,0 +1,57 @@
+\setcounter{section}{90}\section{The curvature tensor}\label{sec:91}
+
+% Source PDF p. 270
+Let us go back once more to the concept of parallel displacement of a vector. As we said in \hyperref[sec:85]{\S~85}, in the general case of a curved four-space, the infinitesimal parallel displacement of a vector is defined as a displacement in which the components of the vector are not changed in a system of coordinates which is galilean in the given infinitesimal volume element.
+
+If \(x^{i}=x^{i}(s)\) is the parametric equation of a certain curve (s is the arc length measured from some point), then the vector \(u^{i}=dx^{i}/ds\) is a unit vector tangent to the curve. If the curve we are considering is a geodesic, then along it \(Du^{i}=0\). This means that if the vector \(u^{i}\) is subjected to a parallel displacement from a point \(x^{i}\) on a geodesic curve to the point \(x^{i}+dx^{i}\) on the same curve, then it coincides with the vector \(u^{i}+du^{i}\) tangent to the curve at the point \(x^{i}+dx^{i}\). Thus when the tangent to a geodesic moves along the curve, it is displaced parallel to itself.
+
+On the other hand, during the parallel displacement of two vectors, the “angle” between them clearly remains unchanged. Therefore we may say that during the parallel displacement of any vector along a geodesic curve, the angle between the vector and the tangent to the geodesic remains unchanged. In other words, during the parallel displacement of a vector, its component along the geodesic must be the same at all points of the path.
+
+Now the very important result appears that in a curved space the parallel displacement of a vector from one given point to another gives different results if the displacement is carried out over different paths. In particular, it follows from this that if we displace a vector parallel to itself along some closed contour, then upon returning to the starting point, it will not coincide with its original value.
+
+In order to make this clear, let us consider a curved two-dimensional space, i.e., any curved surface. \hyperref[fig:19]{Figure 19} shows a portion of such a surface, bounded by three geodesic curves. Let us subject the vector 1 to a parallel displacement along the contour made up of
+
+\phantomsection\label{fig:19}\archiveimage{0.330}{p0270-2281.jpg}\archivecaption{\hyperref[fig:19]{Fig. 19}. 258}
+
+% Source PDF p. 271
+these three curves. In moving along the line \(AB\), the vector 1, always retaining its angle with the curve unchanged, goes over into the vector 2. In the same way, on moving along \(BC\) it goes over into 3. Finally, on moving from \(C\) to \(A\) along the curve \(CA\), maintaining a constant angle with this curve, the vector under consideration goes over into \(1'\), not coinciding with the vector 1.
+
+We derive the general formula for the change in a vector after parallel displacement around any infinitesimal closed contour. This change \(\Delta A_{k}\) can clearly be written in the form \(\oint \delta A_{k}\), where the integral is taken over the given contour. Substituting in place of \(\delta A_{k}\) the expression \eqref{eq:85.5}, we have
+\begin{equation*}\archiveformula{\Delta A_{k} = \oint \Gamma_{k l}^{i} A_{i} d x^{l}}\tag{91.1}\label{eq:91.1}\end{equation*}
+
+(the vector \(A_{i}\) which appears in the integrand changes as we move along the contour).
+
+For the further transformation of this integral, we must note the following. The values of the vector \(A_{i}\) at points inside the contour are not unique; they depend on the path along which we approach the particular point. However, as we shall see from the result obtained below, this non-uniqueness is related to terms of second order. We may therefore, with the first-order accuracy which is sufficient for the transformation, regard the components of the vector \(A_{i}\) at points inside the infinitesimal contour as being uniquely determined by their values on the contour itself by the formulas \(\delta A_{i} = \Gamma_{il}^{n} A_{n} dx^{l}\), i.e., by the derivatives
+\begin{equation*}\archiveformula{\frac{\partial A_{i}}{\partial x^{l}} = \Gamma_{i l}^{n} A_{n}.}\tag{91.2}\label{eq:91.2}\end{equation*}
+
+Now applying Stokes' theorem \eqref{eq:6.19} to the integral \eqref{eq:91.1} and considering that the area enclosed by the contour has the infinitesimal value \(\Delta f^{lm}\), we get:
+\begin{equation*}\archiveformula{\begin{array}{r l} \Delta A_{k} & = \frac{1}{2} \left[ \frac{\partial(\Gamma_{k m}^{i} A_{i})}{\partial x^{l}} - \frac{\partial(\Gamma_{k l}^{i} A_{i})}{\partial x^{m}} \right] \Delta f^{l m} \\ & = \frac{1}{2} \left[ \frac{\partial \Gamma_{k m}^{i}}{\partial x^{l}} A_{i} - \frac{\partial \Gamma_{k l}^{i}}{\partial x^{m}} A_{i} + \Gamma_{k m}^{i} \frac{\partial A_{i}}{\partial x^{l}} - \Gamma_{k l}^{i} \frac{\partial A_{i}}{\partial x^{m}} \right] \Delta f^{l m}. \end{array}}\end{equation*}
+
+Substituting the values of the derivatives \eqref{eq:91.2}, we get finally:
+\begin{equation*}\archiveformula{\Delta A_{k} = \frac{1}{2} R_{k l m}^{i} A_{i} \Delta f^{l m},}\tag{91.3}\label{eq:91.3}\end{equation*}
+where \(R_{klm}^{i}\) is a tensor of the fourth rank:
+\begin{equation*}\archiveformula{R_{k l m}^{i} = \frac{\partial \Gamma_{k m}^{i}}{\partial x^{l}} - \frac{\partial \Gamma_{k l}^{i}}{\partial x^{m}} + \Gamma_{n l}^{i} \Gamma_{k m}^{n} - \Gamma_{n m}^{i} \Gamma_{k l}^{n}.}\tag{91.4}\label{eq:91.4}\end{equation*}
+
+That \(R_{klm}^{i}\) is a tensor is clear from the fact that in \eqref{eq:91.3} the left side is a vector—the difference \(\Delta A_{k}\) between the values of vectors at one and the same point. The tensor \(R_{klm}^{i}\) is called the curvature tensor or the Riemann tensor.
+
+It is easy to obtain a similar formula for a contravariant vector \(A^{k}\). To do this we note, since under parallel displacement a scalar does not change, that \(\Delta(A^{k}B_{k})=0\), where \(B_{k}\) is any covariant vector. With the help of \eqref{eq:91.3}, we then have
+\begin{equation*}\archiveformula{\begin{array}{r} \Delta (A^{k} B_{k}) = A^{k} \Delta B_{k} + B_{k} \Delta A^{k} = \frac{1}{2} A^{k} B_{i} R_{k l m}^{i} \Delta f^{l m} + B_{k} \Delta A^{k} = \\ = B_{k} (\Delta A^{k} + \frac{1}{2} A^{i} R_{i l m}^{k} \Delta f^{l m}) = 0, \end{array}}\end{equation*}
+or, in view of the arbitrariness of the vector \(B_{k}\),
+\begin{equation*}\archiveformula{\Delta A^{k} = - \frac{1}{2} R_{i l m}^{k} A^{i} \Delta f^{l m}.}\tag{91.5}\label{eq:91.5}\end{equation*}
+
+% Source PDF p. 272
+If we twice differentiate a vector \(A_{i}\) covariantly with respect to \(x^{k}\) and \(x^{l}\), then the result generally depends on the order of differentiation, contrary to the situation for ordinary differentiation. It turns out that the difference \(A_{i;k;l}-A_{i;l;k}\) is given by the same curvature tensor which we introduced above. Namely, one finds the formula
+\begin{equation*}\archiveformula{A_{i; k; l} - A_{i; l; k} = A_{m} R_{i k l}^{m},}\tag{91.6}\label{eq:91.6}\end{equation*}
+which is easily verified by direct calculation in the locally-geodesic coordinate system. Similarly, for a contravariant vector,\footnote{Formula \eqref{eq:91.7} can also be obtained directly from \eqref{eq:91.6} by raising the index i and using the symmetry properties of the tensor \(R_{iklm}\) (\hyperref[sec:92]{\S~92}).}
+\begin{equation*}\archiveformula{A_{; k; l}^{i} - A_{; l; k}^{i} = - A^{m} R_{m k l}^{i}.}\tag{91.7}\label{eq:91.7}\end{equation*}
+
+Finally, it is easy to obtain similar formulas for the second derivatives of tensors [this is done most easily by considering, for example, a tensor of the form \(A_{i}B_{k}\), and using formulas \eqref{eq:91.6} and \eqref{eq:91.7}; because of the linearity, the formulas thus obtained must be valid for an arbitrary tensor \(A_{ik}\) ]. Thus
+\begin{equation*}\archiveformula{A_{i k; l; m} - A_{i k; m; l} = A_{i n} R_{k l m}^{n} + A_{n k} R_{i l m}^{n}.}\tag{91.8}\label{eq:91.8}\end{equation*}
+
+Clearly, in a flat space the curvature tensor is zero, for, in a flat space, we can choose coordinates such that over all the space all the \(\Gamma_{kl}^{i}=0\), and therefore also \(R_{klm}^{i}=0\). Because of the tensor character of \(R_{klm}^{i}\) it is then equal to zero also in any other coordinate system. This is related to the fact that in a flat space parallel displacement is a single-valued operation, so that in making a circuit of a closed contour a vector does not change.
+
+The converse theorem is also valid: if \(R_{klm}^{i}=0\), then the space is flat. Namely, in any space we can choose a coordinate system which is galilean over a given infinitesimal region. If \(R_{klm}^{i}=0\), then parallel displacement is a unique operation, and then by a parallel displacement of the galilean system from the given infinitesimal region to all the rest of the space, we can construct a galilean system over the whole space, which proves that the space is Euclidean.
+
+Thus the vanishing or nonvanishing of the curvature tensor is a criterion which enables us to determine whether a space is flat or curved.
+
+We note that although in a curved space we can also choose a coordinate system which will be locally geodesic at a given point, at the same time the curvature tensor at this same point does not go to zero (since the derivatives of the \(\Gamma_{kl}^{i}\) do not become zero along with the \(\Gamma_{kl}^{i}\) ).

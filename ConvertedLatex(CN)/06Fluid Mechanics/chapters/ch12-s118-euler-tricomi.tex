@@ -1,0 +1,94 @@
+\setcounter{section}{117}\section{欧拉-特里科米方程. 跨声速流}\label{sec:118}
+
+% Source PDF p. 515
+研究从亚声速流向超声速流或从超声速流向亚声速流的过渡过程中的流动特性, 具有极为本质性的意义. 这种过渡所伴随的定常流称为混合型流动或跨声速流, 而发生这种过渡的边界面本身称为过渡面或声速面.
+
+利用恰普雷金方程来研究过渡面附近的流动是特别方便的，因为该方程在这里大为简化.
+
+在过渡面上 \(v = c = c_{*}\), 而在过渡面附近 (在跨声速区中), 差值 \(v - c\) 和 \(v - c_{*}\) 很小, 它们之间的关系为 \eqref{eq:114.8}:
+\begin{equation*}\archiveformula{\frac{v}{c} - 1 = \alpha_{*} \left(\frac{v}{c^{*}} - 1\right).}\end{equation*}
+
+我们来适当简化恰普雷金方程. 方程 \eqref{eq:116.8} 的第三项远小于第二项, 因为第二项的分母中含有 \(1 - v^{2} / c^{2}\). 在第二项中近似取
+\begin{equation*}\archiveformula{\frac{v^{2}}{1 - v^{2} / c^{2}} = \frac{c_{*}^{2}}{2 (1 - v / c)} = \frac{c_{*}}{2 \alpha_{*} (1 - v / c_{*})}.}\end{equation*}
+
+最后, 引入新的变量
+\begin{equation*}\archiveformula{\eta = (2 \alpha_{*})^{1 / 3} \frac{v - c_{*}}{c_{*}}}\tag{118.1}\label{eq:118.1}\end{equation*}
+
+代替速度 v, 我们得到需要的方程:
+\begin{equation*}\archiveformula{\frac{\partial^{2} \Phi}{\partial \eta^{2}} - \eta \frac{\partial^{2} \Phi}{\partial \theta^{2}} = 0.}\tag{118.2}\label{eq:118.2}\end{equation*}
+
+这种形式的方程在数理物理学中称为欧拉-特里科米方程①，它在 \(\eta > 0\) 的半
+
+\phantomsection\label{fig:118}\archiveimage{0.316}{p0515-0589.jpg}\archivecaption{\hyperref[fig:118]{图118}}
+
+平面中是双曲型的, 而在 \(\eta < 0\) 的半平面中是椭圆型的. 我们在这里要讨论这个方程的一系列纯数学性质, 这些性质对于研究具体物理问题是非常重要的.
+
+方程 \eqref{eq:118.2} 的特征线由方程 \(\eta \mathrm{d}\eta^2 - \mathrm{d}\theta^2 = 0\) 给出, 其通解为
+\begin{equation*}\archiveformula{\theta \pm \frac{2}{3} \eta^{3 / 2} = C,}\tag{118.3}\label{eq:118.3}\end{equation*}
+式中 \(C\) 为任意常数. 这个方程代表 \(\eta \theta\) 平面上的两族特征线, 它们是位于右半平面的半三次抛物线的两支, 其尖点在 \(\theta\) 轴上 (\hyperref[fig:118]{图118}).
+
+% Source PDF p. 516
+在研究空间中一个小范围内的流动时\footnote{当然, 不应当只从字面上理解“小范围”这几个字, 因为还可以研究无穷远点附近的流动, 即距离被绕流物体足够远处的流动.} ，如果这里的气体速度方向只有很小的变化，则总是可以这样选取 x 轴的方向，使得从 x 轴算起的 \(\theta\) 角在所讨论的整个区域内都是小量。这样一来，方程 \eqref{eq:116.6} 也大为简化，据此可以用函数 \(\Phi(\eta, \theta)\) 来确定坐标 x, y\footnote{我们省略了等式右边的因子 \(1 / c_{*}\), 这仅仅意味着用 \(c_{*} \Phi\) 代替 \(\Phi\), 该变换对方程 \eqref{eq:118.2} 没有影响, 从而总是允许的.}:
+\begin{equation*}\archiveformula{x = (2 \alpha_{*})^{1 / 3} \frac{\partial \Phi}{\partial \eta}, \quad y = \frac{\partial \Phi}{\partial \theta}.}\end{equation*}
+为避免在公式中出现多余的因子 \((2\alpha_{*})^{1 / 3}\), 我们在 \hyperref[sec:118]{\S~118}—\hyperref[sec:121]{\S~121} 中用 \(x(2\alpha_{*})^{-1 / 3}\) 代替坐标 \(x\), 并仍把它记为 \(x\), 于是
+\begin{equation*}\archiveformula{x = \frac{\partial \Phi}{\partial \eta}, \quad y = \frac{\partial \Phi}{\partial \theta}.}\tag{118.4}\label{eq:118.4}\end{equation*}
+
+值得注意的是, 因为 \(y\) 与 \(\Phi\) 的关系如此简单, 所以函数 \(y(\eta, \theta)\) (而不是 \(x(\eta, \theta)\) ) 也满足欧拉-特里科米方程. 因此, 从物理平面到速度平面的变换的雅可比行列式可以写为以下形式:
+\begin{equation*}\archiveformula{\Delta = \frac{\partial(x , y)}{\partial(\theta , \eta)} = \varPhi_{\eta \theta}^{2} - \varPhi_{\eta \eta} \varPhi_{\theta \theta} = \left(\frac{\partial y}{\partial \eta}\right)^{2} - \eta \left(\frac{\partial y}{\partial \theta}\right)^{2}.}\tag{118.5}\label{eq:118.5}\end{equation*}
+
+如前所述, 为了研究 \(\eta \theta\) 平面上坐标原点附近的解的性质, 通常需要应用欧拉-特里科米方程. 在有物理意义的情况下, 这个点是解的奇点, 所以具有某种齐次性的一族特解具有特别重要的意义. 其实, 欧拉-特里科米方程的这些解对变量 \(\theta^2\) 和 \(\eta^3\) 而言是齐次的. 这样的解一定存在, 因为变换 \(\theta^2 \to a\theta^2\), \(\eta^3 \to a\eta^3\) 使方程 \eqref{eq:118.2} 保持不变. 我们将寻求以下形式的解:
+\begin{equation*}\archiveformula{\Phi = \theta^{2 k} f (\xi), \quad \xi = 1 - \frac{4 \eta^{3}}{9 \theta^{2}},}\end{equation*}
+其中 \(k\) 是常数 (函数 \(\Phi\) 在上述变换下是 \(k\) 次齐次函数). 我们曾经这样选取变量 \(\xi\), 使它在通过点 \(\eta = \theta = 0\) 的特征线上等于零. 把上述表达式代入方程, 我们得到函数 \(f(\xi)\) 的方程:
+\begin{equation*}\archiveformula{\xi (1 - \xi) f^{\prime \prime} + \left[ \frac{5}{6} - 2 k - \xi \left(\frac{3}{2} - 2 k\right)\right) \Bigg ] f^{\prime} - k \left(k - \frac{1}{2}\right) f = 0.}\end{equation*}
+
+这是超几何方程的一个特殊情形. 利用超几何方程的两个独立解的已知
+
+% Source PDF p. 517
+表达式, 我们求出需要的解 (当 \(2k + 1 / 6\) 不是整数时):
+\begin{equation*}\archiveformula{\begin{array}{c} \Phi_{k} = \theta^{2 k} \left[ A F \left(- k, - k + \frac{1}{2}, - 2 k + \frac{5}{6}; 1 - \frac{4 \eta^{3}}{9 \theta^{2}}\right) \right. \\ \left. + B \left(1 - \frac{4 \eta^{3}}{9 \theta^{2}}\right)^{2 k + 1 / 6} F \left(k + \frac{1}{6}, k + \frac{2}{3}, 2 k + \frac{7}{6}; 1 - \frac{4 \eta^{3}}{9 \theta^{2}}\right) \right]. \end{array}}\tag{118.6}\label{eq:118.6}\end{equation*}
+
+利用自变量为 \(z, 1/z, 1-z, 1/(1-z), z/(1-z)\) 的超几何函数之间的已知关系式, 还可以把这个解写为其他五种形式. 在研究不同的具体问题时, 这几种形式都会用到\footnote{例如, 可以在第三卷的数学附录 §e 中找到相应公式.}. 我们在这里只给出以下两种形式:
+\begin{equation*}\archiveformula{\Phi_{k} = \theta^{2 k} \left[ A F \left(- k, - k + \frac{1}{2}, \frac{2}{3}; \frac{4 \eta^{3}}{9 \theta^{2}}\right) + B \frac{\eta}{\theta^{2 / 3}} F \left(- k + \frac{1}{3}, - k + \frac{5}{6}, \frac{4}{3}; \frac{4 \eta^{3}}{9 \theta^{2}}\right) \right],}\tag{118.7}\label{eq:118.7}\end{equation*}
+\begin{equation*}\archiveformula{\varPhi_{k} = \eta^{3 k} \left[ A F \left(- k, - k + \frac{1}{3}, \frac{1}{2}; \frac{9 \theta^{2}}{4 \eta^{3}}\right) + B \frac{\theta}{\eta^{3 / 2}} F \left(- k + \frac{1}{2}, - k + \frac{5}{6}, \frac{3}{2}; \frac{9 \theta^{2}}{4 \eta^{3}}\right) \right]}\tag{118.8}\label{eq:118.8}\end{equation*}
+
+(公式 \eqref{eq:118.6}—\eqref{eq:118.8} 中的常数 \(A, B\) 当然各不相同). 从这些表达式立刻可以得到函数 \(\Phi_k\) 的一个重要性质: 曲线 \(\eta = 0\) 和 \(\theta = 0\) 不是它们的奇异线 (从 \eqref{eq:118.7} 可见, \(\Phi_k\) 在 \(\eta = 0\) 附近可按 \(\eta\) 的整数次幂展开, 而从 \eqref{eq:118.8} 可见, \(\Phi_k\) 在 \(\theta = 0\) 附近可按 \(\theta\) 的整数次幂展开). 这个性质无法从 \eqref{eq:118.6} 直接看出. 相反, 从表达式 \eqref{eq:118.6} 可见, 特征线是欧拉-特里科米方程的齐次通解 \(\Phi_k\) (含有 \(A\) 和 \(B\) 两个常数) 的奇异线: 当 \(2k + 1/6\) 不是整数时, 因子 \((9\theta^2 - 4\eta^3)^{2k + 1/6}\) 有分支点, 而当 \(2k + 1/6\) 是整数时, \eqref{eq:118.6} 中的一项根本没有意义\footnote{我们记得, 当 \(\gamma = 0, -1, -2, \cdots\) 时, 级数 \(F(\alpha, \beta, \gamma; z)\) 没有意义.} (或者, 它在 \(2k + 1/6 = 0\) 时等于另一项), 从而必须用超几何方程的第二个独立的解来代替. 我们知道, 后者具有对数奇异性.
+
+带有不同 k 值的积分 \(\Phi_{k}\) 满足以下关系式:
+\begin{equation*}\archiveformula{\Phi_{k} = \Phi_{- k - 1 / 6} (9 \theta^{2} - 4 \eta^{3})^{2 k + 1 / 6},}\tag{118.9}\label{eq:118.9}\end{equation*}
+\begin{equation*}\archiveformula{\Phi_{k - 1 / 2} = \frac{\partial \Phi_{k}}{\partial \theta}.}\tag{118.10}\label{eq:118.10}\end{equation*}
+
+第一个关系式直接得自 \eqref{eq:118.6}, 而第二个关系式之所以成立, 是因为 \(\partial \Phi_k / \partial \theta\) 满足欧拉-特里科米方程并且与 \(\Phi_{k-1/2}\) 具有同样的齐次性. 当然, 这些公式中的 \(\Phi_k\) 都是指带有两个任意常数的一般表达式.
+
+% Source PDF p. 518
+在研究点 \(\eta = \theta = 0\) 附近的解时, 必须关注这个解在环绕该点时的变化. 例如, 设函数 \(\Phi_k\) \eqref{eq:118.6} 是特征线 \(\theta = 2\eta^{3/2}/3\) 附近的点 \(A\) 处的解 (\hyperref[fig:119]{图119}), 需要求出特征线 \(\theta = -2\eta^{2/3}/3\) 附近 (点 \(B\) 处) 的解的形式. 从 \(A\) 到 \(B\) 的路径穿过横坐标轴, 并且 \(\theta = 0\) 是表达式 \eqref{eq:118.6} 中的超几何函数的奇点, 因为其自变量等于无穷大. 所以, 为了从 \(A\) 移动到 \(B\), 必须先把超几何函数变换为自变量的倒数 \(9\theta^2/(9\theta^2 - 4\eta^3)\) 的函数, 使 \(\theta = 0\) 不再是奇点, 然后改变 \(\theta\) 的符号, 再
+
+\phantomsection\label{fig:119}\archiveimage{0.290}{p0518-0632.jpg}\archivecaption{\hyperref[fig:119]{图119}}
+
+重复同样的变换就回到原来的自变量. 对于表达式 \eqref{eq:118.6} 中的函数, 我们用这种方法得到以下变换公式:
+\begin{equation*}\archiveformula{\begin{array}{l}F_{1} \rightarrow \frac{F_{1}}{2 \sin (2 k + 1 / 6) \pi} + F_{2} \cdot 2^{- 4 k - 1 / 3} \frac{\Gamma (- 2 k - 1 / 6) \Gamma (- 2 k + 5 / 6)}{\Gamma (- 2 k) \Gamma (- 2 k - 2 / 3)},\\F_{2} \rightarrow - \frac{F_{2}}{2 \sin (2 k + 1 / 6) \pi} + F_{1} \cdot 2^{4 k + 1 / 3} \frac{\Gamma (2 k + 1 / 6) \Gamma (2 k + 7 / 6)}{\Gamma (2 k + 1) \Gamma (2 k + 1 / 3)},\end{array}}\tag{118.11}\label{eq:118.11}\end{equation*}
+
+并且 \(F_{1}\) 和 \(F_{2}\) 是表达式
+\begin{equation*}\archiveformula{\begin{array}{l} F_{1} = | \theta |^{2 k} F \left(- k, - k + \frac{1}{2}, - 2 k + \frac{5}{6}; 1 - \frac{4 \eta^{3}}{9 \theta^{2}}\right), \\ F_{2} = | \theta |^{2 k} \left| 1 - \frac{4 \eta^{3}}{9 \theta^{2}} \right|^{2 k + 1 / 6} F \left(k + \frac{1}{6}, k + \frac{2}{3}, 2 k + \frac{7}{6}; 1 - \frac{4 \eta^{3}}{9 \theta^{2}}\right). \end{array}}\tag{118.12}\label{eq:118.12}\end{equation*}
+
+超几何函数系数中的 \(\theta\) 和 \(1 - 4\eta^{3}/9\theta^{2}\) 均取绝对值.
+
+用类似的方法可以求出按相反方向绕原点从 \(A'\) 到 \(B'\) (\hyperref[fig:119]{图119}) 的变换公式. 这时计算更为繁琐, 因为必须通过超几何函数的三个奇点: \(\theta = 0\) 的一个点和 \(\eta = 0\) 的两个点 (我们记得, 自变量为 \(z\) 的超几何函数的奇点为 \(z = 1\) 和 \(z = \infty\) ). 最后的公式为
+\begin{equation*}\archiveformula{\begin{array}{r l}&F_{1} \rightarrow - \frac{\sin (4 k - 1 / 6) \pi}{\sin (2 k + 1 / 6) \pi} F_{1}\\&\qquad + F_{2} \cdot 2^{- 4 k + 2 / 3} \cos \left(2 k + \frac{1}{6}\right) \pi \frac{\Gamma (- 2 k - 1 / 6) \Gamma (- 2 k + 5 / 6)}{\Gamma (- 2 k) \Gamma (- 2 k - 2 / 3)},\\&F_{2} \rightarrow \frac{\sin (4 k - 1 / 6) \pi}{\sin (2 k + 1 / 6) \pi} F_{2}\\&\qquad + F_{1} \cdot 2^{4 k + 4 / 3} \cos \left(2 k + \frac{1}{6}\right) \pi \frac{\Gamma (2 k + 1 / 6) \Gamma (2 k + 7 / 6)}{\Gamma (2 k + 1) \Gamma (2 k + 1 / 3)},\end{array}}\tag{118.13}\label{eq:118.13}\end{equation*}
+
+当然, 除了这族齐次解, 欧拉-特里科米方程还有其他一些特解族. 这里再
+
+% Source PDF p. 519
+指出一族特解, 它与按 \(\theta\) 的傅里叶展开式有关. 如果寻求以下形式的 \(\Phi\):
+\begin{equation*}\archiveformula{\Phi_{\nu} = g_{\nu} (\eta) \mathrm{e}^{\pm \mathrm{i} \nu \theta},}\tag{118.14}\label{eq:118.14}\end{equation*}
+式中 \(\nu\) 是任意常数, 则对于函数 \(g_{\nu}\) 得到方程
+\begin{equation*}\archiveformula{g_{\nu}^{\prime \prime} + \nu^{2} \eta g_{\nu} = 0.}\end{equation*}
+
+这是艾里函数的方程, 其通解为
+\begin{equation*}\archiveformula{g_{\nu} (\eta) = \sqrt{\eta} Z_{1 / 3} \left(\frac{2 \nu}{3} \eta^{3 / 2}\right),}\tag{118.15}\label{eq:118.15}\end{equation*}
+式中 \(Z_{1 / 3}\) 为1/3阶贝塞尔函数的任意线性组合.
+
+最后, 注意到以下结果不无裨益: 欧拉-特里科米方程的通解也可以写为
+\begin{equation*}\archiveformula{\Phi = \int_{C} f (\zeta) \mathrm{d} z, \quad \zeta = z^{3} - 3 \eta z + 3 \theta ,}\tag{118.16}\label{eq:118.16}\end{equation*}
+式中 \(f(\zeta)\) 是任意函数, 而积分路线可取复平面 \(z\) 上使导数 \(f'(\zeta)\) 的值在其两端相等的任意曲线 \(C\). 其实, 把表达式 \eqref{eq:118.16} 直接代入方程, 这给出
+\begin{equation*}\archiveformula{\frac{\partial^{2} \Phi}{\partial \eta^{2}} - \eta \frac{\partial^{2} \Phi}{\partial \theta^{2}} = 9 \int_{C} (z^{2} - \eta^{2}) f^{\prime \prime} (\zeta) \mathrm{d} z = 3 \int f^{\prime \prime} (\zeta) \mathrm{d} \zeta = 3 f^{\prime} (\zeta) | = 0,}\end{equation*}
+即方程得到满足.

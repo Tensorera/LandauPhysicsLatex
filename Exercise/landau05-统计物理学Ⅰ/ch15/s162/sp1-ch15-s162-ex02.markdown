@@ -1,0 +1,118 @@
+## 题面
+
+> [中文第 5 卷 · §162 · 第 2 题 · 原书 PDF 第 476 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch15-ex-s162-problems.tex) / [英文第 5 卷 · §162 · 第 2 题 · 原书 PDF 第 554 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch15-ex-s162-problems.tex)
+
+求在亚稳母相中形成任意大小的新相核所需的最小可逆功 $R_{\min}$，并由此给出形成这种核的热涨落概率。在弱亚稳条件下，将结果写成球形核半径的函数。
+
+## 解答
+
+### 解题思路
+
+把亚稳母相视为给定温度和压强的环境，计算同一批粒子由母相变成新相核时的体热力学势变化，再加上界面功。弱亚稳时可将新相的吉布斯自由能展开到母相压强，从而显出随 $r^3$ 降低的体积项与随 $r^2$ 增长的表面项。
+
+### 任意大小核的最小可逆功
+
+设环境温度为 $T$、压强为 $P$，形成核的粒子数为 $n$。用无撇和带撇的量分别表示这 $n$ 个粒子在母相和新相中的热力学量。设核内压强为 $P'$，核的体积为 $V'$、界面面积为 $\mathcal S$，两相间的表面张力为 $\alpha$。以下采用毛细近似，把核视为有均匀内部状态和明确界面的体相。
+
+与恒温恒压环境交换热量及体积功时，最小可逆功为 $\Delta(E-TS+PV)=\Delta(F+PV)$，其中 $F$ 为亥姆霍兹自由能，体积功使用环境压强 $P$。所以
+
+$$
+R_{\min}=F'(T,P',n)+PV'+\alpha\mathcal S
+-\bigl[F(T,P,n)+PV\bigr].
+$$
+
+用吉布斯自由能 $\Phi=F+PV$ 改写新相与母相各自的体相贡献，得到
+
+$$
+\boxed{
+R_{\min}
+=\Phi'(T,P',n)-\Phi(T,P,n)
+-(P'-P)V'+\alpha\mathcal S
+}.
+$$
+
+临界核与母相处于不稳定平衡，此时化学势相等，因而同一粒子数下 $\Phi'(T,P',n)=\Phi(T,P,n)$。对于任意给定大小的涨落核，应保留上式中的吉布斯自由能差。
+
+### 弱亚稳时的势垒与临界半径
+
+当核内外的压强差足够小时，由 $(\partial\Phi'/\partial P)_{T,n}=V'$ 作一阶展开，
+
+$$
+\Phi'(T,P',n)
+=\Phi'(T,P,n)+(P'-P)V'+O\bigl((P'-P)^2\bigr).
+$$
+
+在一阶精度上，导数中的体积可用核的体积 $V'$。代回 $R_{\min}$，压强差的一阶项消去。定义在同一 $T,P$ 下的化学势差 $\Delta\mu=\mu(T,P)-\mu'(T,P)>0$，则
+
+$$
+R_{\min}\simeq-n\Delta\mu+\alpha\mathcal S.
+$$
+
+对球形核，取新相每粒子体积为 $v'$，用 $n=4\pi r^3/(3v')$ 和 $\mathcal S=4\pi r^2$，即得
+
+$$
+\boxed{
+R_{\min}(r)\simeq4\pi\alpha r^2
+-\frac{4\pi r^3}{3v'}\Delta\mu
+}.
+$$
+
+其导数为 $4\pi r(2\alpha-r\Delta\mu/v')$，因此在
+
+$$
+r_c=\frac{2\alpha v'}{\Delta\mu}
+$$
+
+处达到最大值，势垒高度为
+
+$$
+R_{\min}(r_c)=\frac{16\pi\alpha^3v'^2}{3(\Delta\mu)^2}.
+$$
+
+当 $0<r<r_c$ 时，缩小核可降低热力学势，核倾向于消解。当 $r>r_c$ 时，增大核可降低热力学势，核倾向于继续生长。
+
+### 热涨落概率
+
+给定核大小的可逆涨落，其相对于母相的玻尔兹曼权重在指数精度下为
+
+$$
+\boxed{\mathcal P(r)\propto\exp\left[-\frac{R_{\min}(r)}{k_{\mathrm B}T}\right]}.
+$$
+
+这个式子给出固定尺寸的约束热力学权重。若问从亚稳母相形成能自行长大的核，热涨落必须经过 $r_c$，所以成核概率的指数由势垒 $R_{\min}(r_c)$ 决定。越过势垒后，即使 $R_{\min}(r)$ 降到零以下，玻尔兹曼因子仍可作为相对权重使用。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. We regard the metastable phase as an external medium containing the nucleus, and calculate the work of formation of the nucleus from formula (20.2): $R_{\min} = \Delta(E - T_{0}S + P_{0}V)$ or, since in this case the process occurs at constant temperature equal to the temperature of the medium, $R_{\min} = \Delta(F + P_{0}V)$ . To determine this quantity, it is sufficient to consider only the amount of substance which enters the other phase (since the state of the remaining substance in the metastable phase remains unchanged). Again denoting the quantities pertaining to the substance in the original and the new phase by unprimed and primed letters respectively, we have
+
+$$
+R _ {\min} = [ F ^ {\prime} (P ^ {\prime}) + P V ^ {\prime} + \alpha \hat {s} ] - [ F (P) + P V ] = \Phi^ {\prime} (P ^ {\prime}) - \Phi (P) - (P ^ {\prime} - P) V ^ {\prime} + \alpha \hat {s};\tag{1}
+$$
+
+for a nucleus in unstable equilibrium with the metastable phase we should have $\Phi'(P') = \Phi(P)$ and thus return to (162.2).
+
+Assuming the degree of metastability to be small, we have $\Phi'(P') \cong \Phi'(P) + (P' - P)V'$ , and (1) thus reduces to
+
+$$
+R _ {\min} = n [ \mu^ {\prime} (P) - \mu (P) ] + \alpha \hat {s},
+$$
+
+where $n = V' / v'$ is the number of particles in the nucleus. For a spherical nucleus,
+
+$$
+R _ {\min} = - \frac {4 \pi r ^ {3}}{3 v ^ {\prime}} [ \mu (P) - \mu^ {\prime} (P) ] + 4 \pi r ^ {2} \alpha .\tag{2}
+$$
+
+In the metastability range, $\mu(P) > \mu'(P)$ and hence the first term (the volume term) is negative. The expression (2) may be said to describe the potential barrier which has to be overcome for the formation of a stable nucleus. It has a maximum at
+
+$$
+r = r _ {\mathrm{cr}} = 2 \alpha v ^ {\prime} / [ \mu (P) - \mu^ {\prime} (P) ],
+$$
+
+corresponding to the critical radius of the nucleus. For $r < r_{cr}$ a decrease of r is energetically favourable and the nucleus is absorbed; for $r > r_{cr}$ an increase of r is favourable and the nucleus grows. $^{\dagger}$
+
+$^{\dagger}$ The calculation of $R_{min}$ for $r = r_{cr}$ naturally leads to formula (162.5) if we note that under these conditions $\mu(P) - \mu'(P) \cong (r - r') \delta P$ .
+
+---

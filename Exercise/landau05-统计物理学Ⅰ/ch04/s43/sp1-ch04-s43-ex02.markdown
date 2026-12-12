@@ -1,0 +1,58 @@
+## 题面
+
+> [中文第 5 卷 · §43 · 第 2 题 · 原书 PDF 第 125 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s43-problems.tex) / [英文第 5 卷 · §43 · 第 2 题 · 原书 PDF 第 144 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s43-problems.tex)
+
+求绝热压缩过程中外界对理想气体所做的功。气体的热容为常数，取 $k_{\mathrm B}=1$。计算时可略去内能中在作差时抵消的常数项。
+
+## 解答
+
+### 解题思路
+
+绝热条件给出 $Q=0$，所以外界做功可以直接用内能增量求出。若要用初、末体积表示功，还需沿可逆绝热过程用等熵条件确定温度比。
+
+### 由内能变化求功
+
+设 $R$ 为外界对气体做的功，$Q$ 为气体吸收的热量，两者流入气体时取正。热力学第一定律给出 $\Delta E=Q+R$。绝热时 $Q=0$，故
+
+$$
+R=E_2-E_1=Nc_v(T_2-T_1),
+$$
+
+其中 $c_v$ 是每个粒子的定容热容，$T_1$ 和 $T_2$ 分别是初、末温度。英文材料中这一步出现的 $c_p$ 应为 $c_v$，因为理想气体的内能满足 $\mathrm dE=Nc_v\,\mathrm dT$。
+
+### 用体积比表示功
+
+对于可逆绝热压缩，有 $\mathrm dS=0$。由 $T\,\mathrm dS=\mathrm dE+P\,\mathrm dV$ 和 $PV=NT$ 得
+
+$$
+c_v\frac{\mathrm dT}{T}+\frac{\mathrm dV}{V}=0.
+$$
+
+令 $\gamma=c_p/c_v$。在 $k_{\mathrm B}=1$ 的单位制中，$c_p-c_v=1$，故 $1/c_v=\gamma-1$。积分得到
+
+$$
+T_1V_1^{\gamma-1}=T_2V_2^{\gamma-1}.
+$$
+
+代入功的表达式，可分别用初温和末温写成
+
+$$
+\boxed{
+R=Nc_vT_1\left[\left(\frac{V_1}{V_2}\right)^{\gamma-1}-1\right]
+=Nc_vT_2\left[1-\left(\frac{V_2}{V_1}\right)^{\gamma-1}\right]
+}.
+$$
+
+压缩时 $V_2<V_1$，而 $\gamma>1$，所以 $R>0$。若压缩不可逆，$R=Nc_v(T_2-T_1)$ 仍成立，但幂律形式要求可逆绝热条件。只给初态和末体积时，一般还需过程信息才能确定末温和功。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. In an adiabatic process the quantity of heat Q=0, and so $R=E_{2}-E_{1}$ , where $E_{2}-E_{1}$ is the change in energy during the process. According to (43.2) $R=Nc_{p}(T_{2}-T_{1})$ , where $T_{1}$ and $T_{2}$ are the gas temperatures before and after the process. R can be expressed in terms of the initial and final volumes $V_{1}$ and $V_{2}$ by means of the relation (43.9):
+
+$$
+\begin{array}{r l} R & = N c _ {v} T _ {1} [ (V _ {1} / V _ {2}) ^ {\gamma - 1} - 1 ] \\ & = N c _ {v} T _ {2} [ 1 - (V _ {2} / V _ {1}) ^ {\gamma - 1} ], \end{array}
+$$
+
+---

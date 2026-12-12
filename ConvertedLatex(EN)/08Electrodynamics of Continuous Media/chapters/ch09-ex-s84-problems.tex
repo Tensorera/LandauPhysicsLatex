@@ -1,0 +1,22 @@
+\archiveproblems{Problem}
+
+% Source PDF p. 302
+A plane electromagnetic wave with a sharply defined forward front is incident normally on the boundary of a half-space \((x > 0)\) occupied by a transparent medium with \(\mu = 1\). Determine the structure of the front of the transmitted wave (A. Sommerfeld and L. Brillouin, 1914).
+
+\noindent \textbf{SOLUTION.} Let the wave be incident on the boundary of the medium at time \(t = 0\), so that at \(x = 0\) the field \((E \text{ or } H)\) of the incident wave is \(E = 0\) for \(t < 0\), \(E \propto e^{-\omega t_{0}}\) for \(t > 0\). Expanding this field as a Fourier integral with respect to time, we reduce the problem to that of waves of various frequencies and infinite extent incident on the boundary. The amplitude of the Fourier component with frequency \(\omega\) is proportional to
+\begin{equation*}\archiveformula{\int_{0}^{\infty} e^{i (\omega - \omega_{0}) \tau} \mathrm{d} \tau .}\end{equation*}
+
+When a wave of frequency \(\omega\) is incident, the transmitted wave is of the form \(a(\omega)e^{-i\omega t + i\omega x / c}\), where the amplitude \(a(\omega)\) is a slowly varying function of frequency. Hence the wave field in the medium in the present problem is
+\begin{equation*}\archiveformula{E \propto \int_{- \infty}^{\infty} \mathrm{d} \omega a (\omega) e^{- i \omega t + i \cos x / c} \int_{0}^{\infty} e^{i (\omega - \omega_{0}) \tau} \mathrm{d} \tau .}\end{equation*}
+
+In the region near the wave front, the important values of \(\omega\) in this integral are those close to \(\omega_0\). Using a new variable \(\xi = \omega - \omega_0\), we replace \(a(\omega)\) by \(a(\omega_0)\), and expand the exponent in powers of \(\xi\). Omitting unimportant constants and phase factors, we have
+\begin{equation*}\archiveformula{E \propto \int_{0}^{\infty} \int_{- \infty}^{\infty} \exp \left\{i \xi \left(\tau - t + \frac{x}{u}\right) - \frac{1}{2} i \xi^{2} x \frac{u^{\prime}}{u^{2}} \right\} d \xi d \tau ,}\end{equation*}
+where \(u = u(\omega_0)\) is the velocity of propagation \eqref{eq:83.10}, and \(u' = [\mathrm{d}u / \mathrm{d}\omega]_{\omega = \omega_0}\). Effecting the integration over \(E\) we easily bring \(E\) to the form
+\begin{equation*}\archiveformula{E \propto \int_{w}^{\infty} e^{\pm i \eta^{2}} \mathrm{d} \eta , \qquad w = (x - u t) / \sqrt{(2 x | u^{\prime} |)},}\end{equation*}
+% Source PDF p. 303
+the sign in the exponent depending on that of \(u'\). The intensity distribution near the wave front is given by
+\begin{equation*}\archiveformula{I \propto \left| \int_{w}^{\infty} e^{i \eta^{2}} \mathrm{d} \eta \right|^{2}.}\end{equation*}
+
+This expression is of the same form as that which gives the intensity distribution near the edge of the shadow in Fresnel diffraction (see Fields, \hyperref[sec:60]{\S~60}). For \(w > 0\) the intensity decreases monotonically with increasing \(w\), but for \(w < 0\) it oscillates with decreasing amplitude about a constant value to which it tends as \(w \to -\infty\).
+
+At large distances preceding the front here considered there are found "precursors" propagated with velocity \(c\). These correspond to the high-frequency Fourier components, for which \(\varepsilon \to 1\).

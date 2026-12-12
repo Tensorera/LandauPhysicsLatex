@@ -1,0 +1,51 @@
+\setcounter{section}{54}\section{非平衡的费米气体和玻色气体}\label{sec:55}
+
+% Source PDF p. 157
+类似于在 \hyperref[sec:40]{\S~40} 中的那种做法, 同样能计算出非平衡费米气体和玻色气体的熵, 而从熵为极大值的条件出发又重新得到费米分布函数和玻色分布函数.
+
+在费米情况下, 不可能有多于一个以上的粒子处在每个量子态中, 但是 \(N_{j}\) 这个数并不小, 一般来讲, 是与 \(G_{j}\) 这个数同数量级的 (这里所有的符号与 \hyperref[sec:40]{\S~40} 中的符号相同).
+
+\(N_{j}\) 个相同粒子分布在 \(G_{j}\) 个状态上（每个状态不可多于一个粒子）的可能方式数不是别的，而就是从 \(G_{j}\) 个状态中选取 \(N_{j}\) 个状态的可能方式数，也就是从 \(G_{j}\) 个元素中选取 \(N_{j}\) 个元素的组合数.因此，我们有：
+\begin{equation*}\archiveformula{\Delta \Gamma_{j} = \frac{G_{j} !}{N_{j} ! (G_{j} - N_{j}) !}.}\tag{55.1}\label{eq:55.1}\end{equation*}
+
+把这个表达式取对数,并对\eqref{eq:55.1}中三个阶乘的对数都应用公式\eqref{eq:40.3},我们求得:
+\begin{equation*}\archiveformula{S = \sum_{j} \left\{G_{j} \ln G_{j} - N_{j} \ln N_{j} - \left(G_{j} - N_{j}\right) \ln \left(G_{j} - N_{j}\right) \right\}.}\tag{55.2}\label{eq:55.2}\end{equation*}
+
+再引入量子态的平均占有数 \(\bar{n}_j = \frac{N_j}{G_j}\) ，最后我们得到非平衡费米气体的熵的表达
+
+% Source PDF p. 158
+式如下：
+\begin{equation*}\archiveformula{S = - \sum_{j} G_{j} \left[ \bar{n}_{j} \ln \bar{n}_{j} + (1 - \bar{n}_{j}) \ln (1 - \bar{n}_{j}) \right].}\tag{55.3}\label{eq:55.3}\end{equation*}
+
+从这个表达式为极大值的条件出发,根据方程式\eqref{eq:40.8}很容易求出确定平衡分布的公式为:
+\begin{equation*}\archiveformula{\bar{n}_{j} = \frac{1}{\mathrm{e}^{\alpha + \beta \varepsilon_{j}} + 1},}\end{equation*}
+
+正如所希望的那样,它是同费米分布一致的.
+
+最后,在玻色统计的情形下,在每个量子态中可以有任意个粒子数,所以统计权重 \(\Delta\Gamma_{j}\) 就是 \(N_{j}\) 个粒子分布在 \(G_{j}\) 个状态上的一切可能方式的数目.这个数目等于\footnote{可以说, 问题在于找出把 \(N_{j}\) 个相同的球分配到 \(G_{j}\) 个盒子中去的方式数. 我们把这些球表示成 \(N_{j}\) 个点按次序排列成一个队列的形式; 把盒子编号, 并假定用 \(G_{j} - 1\) 根竖线排列在点的队列中, 表示这些盒子间的分界. 例如, 下图}
+\begin{equation*}\archiveformula{\Delta \Gamma_{j} = \frac{(G_{j} + N_{j} - 1) !}{(G_{j} - 1) ! N_{j} !}.}\tag{55.4}\label{eq:55.4}\end{equation*}
+
+对这个表达式取对数, 同时, 与 \(G_{j} + N_{j}\) 和 \(G_{j}\) 这两个很大的数相比而略去1, 我们得到
+\begin{equation*}\archiveformula{S = \sum_{j} \left\{\left(G_{j} + N_{j}\right) \ln \left(G_{j} + N_{j}\right) - N_{j} \ln N_{j} - G_{j} \ln G_{j} \right\}.}\tag{55.5}\label{eq:55.5}\end{equation*}
+
+引入平均占有数 \(\bar{n}_{j}\) ，我们可以把非平衡玻色气体的熵写成形式
+\begin{equation*}\archiveformula{S = \sum_{j} G_{j} \left[ (1 + \bar{n}_{j}) \ln (1 + \bar{n}_{j}) - \bar{n}_{j} \ln \bar{n}_{j} \right].}\tag{55.6}\label{eq:55.6}\end{equation*}
+
+很容易证明:实际上导致玻色分布的就是这个表达式为极大值的条件.
+
+自然，\eqref{eq:55.2}和\eqref{eq:55.5}这两个熵的公式在 \(N_{j} \ll G_{j}\) 的极限情形下都过渡到玻尔兹曼公式\eqref{eq:40.4}. 费米统计和玻色统计的统计权重\eqref{eq:55.1}和\eqref{eq:55.4}也都过渡到玻尔兹曼表达式\eqref{eq:40.2}. 为此必须设
+\begin{equation*}\archiveformula{G_{j}! \approx (G_{j} - N_{j})! G_{j}^{N_{j}}, \quad (G_{j} + N_{j} - 1)! \approx (G_{j} - 1)! G_{j}^{N_{j}}.}\end{equation*}
+
+但是, 必须注意到: 统计权重的这种过渡意味着在其中忽略掉数量级为 \(\frac{N_j^2}{G_j}\) 的项, 这是不难证明的; 一般来讲, 这些项本身并不很小, 但是在取对数后, 这些项在熵中所给出的修正项具有相对较小的数量级 \(\frac{N_j}{G_j}\).
+
+\archivenote{表示10个球分配在五个盒子内：第一个盒子内1个球，第二个盒子内3个球，第三个盒子内0个球，第四个盒子内4个球，第五个盒子内2个球。在这个队列中（点或竖线所占据的）位置总数是 \(G_{j} + N_{j} - 1\) 。我们所求的把球分配到盒子中去的方式数目就是选取 \(G_{j} - 1\) 个竖线位置的可能方式的数目，也就是从 \(N_{j} + G_{j} - 1\) 个元素中选取 \(G_{j} - 1\) 个元素的组合数，由此就得到在正文中引用的公式。}
+
+\archivenote{. |... | |.... |..}
+
+% Source PDF p. 159
+最后, 每个量子态中的粒子数很大(以致 \(N_{j} \gg G_{j}, \bar{n}_{j} \gg 1\) ) 的极限情形是很重要的, 我们写出在这种情形下的玻色气体熵的公式. 从量子力学中大家知道, 这种情形对应于场的经典波动图像. 统计权重\eqref{eq:55.4}具有形式
+\begin{equation*}\archiveformula{\Delta \Gamma_{j} = \frac{N_{j}^{G_{j} - 1}}{(G_{j} - 1) !},}\tag{55.7}\label{eq:55.7}\end{equation*}
+而熵为
+\begin{equation*}\archiveformula{S = \sum_{j} G_{j} \ln \frac{\mathrm{e} N_{j}}{G_{j}}.}\tag{55.8}\label{eq:55.8}\end{equation*}
+
+以后我们在 \hyperref[sec:71]{\S~71} 中要用到这个公式.

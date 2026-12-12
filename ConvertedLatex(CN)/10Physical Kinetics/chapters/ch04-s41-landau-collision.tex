@@ -1,0 +1,109 @@
+\setcounter{section}{40}\section{朗道碰撞积分}\label{sec:41}
+
+% Source PDF p. 168
+关于等离体性质的研究,如果考虑到粒子间的碰撞,就必须从推导对电子和离子的分布函数的动理方程开始.
+
+这个情况的特点与带电粒子间库仑相互作用力的缓慢减小有关. 如果玻尔兹曼碰撞积分被照原样应用, 结果是对于互相碰撞粒子间的大距离来说, 将导致积分是发散的. 这意味着远距碰撞起重要作用. 但在大距离时, 粒子发生偏移只有微小动量变化. 这种情况容许具有类似于在福克尔-普朗克方程中那样的碰撞积分形式. 然而, 与后者不相同的是, 碰撞积分对所寻求分布函数来说现在不是线性关系. 但是碰撞中动量变化相对很小, 在任何情况下意味着可以把碰撞积分所描述的过程当作动量空间中的扩散来处理. 因此, 它可以写成
+\begin{equation*}\archiveformula{C (f) = - \nabla_{p} \cdot s \equiv - \frac{\partial s_{\alpha}}{\partial p_{\alpha}},}\end{equation*}
+其中 s 是动量空间中的粒子流密度. 问题是要把这个粒子流用分布函数来表达.
+
+对于一个动量为 p 的粒子与动量为 \(p'\) 在范围 \(d^{3}p'\) 内的粒子之间每单位时间发生的碰撞数, 我们写成
+\begin{equation*}\archiveformula{w f (\pmb {p}) f^{\prime} (\pmb {p}^{\prime}) \mathrm{d}^{3} q \mathrm{d}^{3} p^{\prime};}\end{equation*}
+
+在碰撞中， \(p\) 和 \(p'\) 分别变成 \(p + q\) 和 \(p' - q\). 这里已经考虑到碰撞中的动量守恒. 为简洁起见，省略了分布函数中的自变最 \(t\) 和 \(r\). 粒子 \(p\) 和粒子 \(p'\) 可以是等离体中的相同类型或者不同类型（电子，离子）. 我们将认为函数 \(w\) 是通过每个粒子碰撞前后动量之和的一半以及动量传递 \(q\) 来表达的：
+\begin{equation*}\archiveformula{w \left(\boldsymbol{p} + \frac{\boldsymbol{q}}{2}, \boldsymbol{p}^{\prime} - \frac{\boldsymbol{q}}{2}; \boldsymbol{q}\right);}\end{equation*}
+
+当然,它还依赖于相碰撞粒子的类型.根据细致平衡原理\eqref{eq:2.8},函数 w 关于初
+
+% Source PDF p. 169
+始粒子和终末粒子的交换是对称的：
+\begin{equation*}\archiveformula{w \left(\boldsymbol{p} + \frac{\boldsymbol{q}}{2}, \boldsymbol{p}^{\prime} - \frac{\boldsymbol{q}}{2}; \boldsymbol{q}\right) = w \left(\boldsymbol{p} + \frac{\boldsymbol{q}}{2}, \boldsymbol{p}^{\prime} - \frac{\boldsymbol{q}}{2}; - \boldsymbol{q}\right),}\tag{41.1}\label{eq:41.1}\end{equation*}
+
+函数 w 含有一个 \(\delta\) 函数的因子, 它表达碰撞中能量守恒(动量守恒早已被考虑到).
+
+让我们考虑(给定类型粒子)动量空间某点p垂直于 \(p_{\alpha}\) 轴的单位面积.按定义,粒子流密度分量 \(s_{\alpha}\) 是每单位时间从左向右穿过这个面积比从右向左穿过它所超过的(该类)粒子数.动量空间中的移动是碰撞的结果.如果一个粒子在碰撞中接受动量的 \(\alpha\) 分量等于 \(q_{\alpha}(>0)\),这种碰撞的结果将是,对于从左向右穿过这面积的那些粒子,碰撞前它们的这个分量值位于从 \(p_{\alpha}-q_{\alpha}\) 至 \(p_{\alpha}\).因此,从左向右穿过该面积的粒子总数是
+\begin{equation*}\archiveformula{\sum \int_{q_{\alpha} > 0} \mathrm{d}^{3} q \int \mathrm{d}^{3} p^{\prime} \int_{p_{\alpha} - q_{\alpha}}^{p_{\alpha}} w \left(\boldsymbol{p} + \frac{\boldsymbol{q}}{2}, \boldsymbol{p}^{\prime} - \frac{\boldsymbol{q}}{2}; \boldsymbol{q}\right) f (\boldsymbol{p}) f^{\prime} \left(\boldsymbol{p}^{\prime}\right) \mathrm{d} p_{\alpha}.}\end{equation*}
+
+求和是对带撇号量所指的所有粒子类型采取的(当然,包括不带撇号量所指的给定类型).类似地,从右向左穿过该面积的粒子数可写成
+\begin{equation*}\archiveformula{\sum \int_{q_{\alpha} > 0} \mathrm{d}^{3} q \int \mathrm{d}^{3} p^{\prime} \int_{p_{\alpha} - q_{\alpha}}^{p_{\alpha}} w \left(\boldsymbol{p} + \frac{\boldsymbol{q}}{2}, \boldsymbol{p}^{\prime} - \frac{\boldsymbol{q}}{2}; - \boldsymbol{q}\right) f (\boldsymbol{p} + \boldsymbol{q}) f^{\prime} (\boldsymbol{p}^{\prime} - \boldsymbol{q}) \mathrm{d} p_{\alpha}.}\end{equation*}
+
+由于\eqref{eq:41.1}，两个积分中的函数 \(w\) 是相同的。因此这些积分的差含有被积表达式中的差
+\begin{equation*}\archiveformula{f (\boldsymbol{p}) f^{\prime} \left(\boldsymbol{p}^{\prime}\right) - f (\boldsymbol{p} + \boldsymbol{q}) f^{\prime} \left(\boldsymbol{p}^{\prime} - \boldsymbol{q}\right).}\end{equation*}
+
+现在我们应用动量传递 q 很小这个事实(更确切地说,积分中重要的 q 值远小于 p 和 \(p'\) ). 将上述差展开成 q 的幂函数,直至一级项我们求得
+\begin{equation*}\archiveformula{\left[ - \frac{\partial f (\boldsymbol{p})}{\partial p_{\beta}} f^{\prime} \left(\boldsymbol{p}^{\prime}\right) + f (\boldsymbol{p}) \frac{\partial f^{\prime} \left(\boldsymbol{p}^{\prime}\right)}{\partial p_{\beta}^{\prime}} \right] q_{\beta}.}\end{equation*}
+
+于是，至相同准确度，我们可以在被积表达式中令
+\begin{equation*}\archiveformula{w \left(\boldsymbol{p} + \frac{\boldsymbol{q}}{2}, \boldsymbol{p}^{\prime} - \frac{\boldsymbol{q}}{2}; \boldsymbol{q}\right) \approx w (\boldsymbol{p}, \boldsymbol{p}^{\prime}; \boldsymbol{q}).}\end{equation*}
+
+对 \(\mathrm{dp}_{\alpha}\) 的积分，它包括从 \(p_{\alpha} - q_{\alpha}\) 至 \(p_{\alpha}\) 的小区间，可用这个区间 \(q_{\alpha}\) 简单相乘来代替.结果是
+\begin{equation*}\archiveformula{\begin{array}{l} s_{\alpha} = \sum \int_{q_{\alpha} > 0} \mathrm{d}^{3} q \int w (\boldsymbol{p}, \boldsymbol{p}^{\prime}; \boldsymbol{q}) \left[ f (\boldsymbol{p}) \frac{\partial f^{\prime} (\boldsymbol{p}^{\prime})}{\partial p_{\beta}^{\prime}} - \right. \\ \left. - f^{\prime} (\boldsymbol{p}^{\prime}) \frac{\partial f (\boldsymbol{p})}{\partial p_{\beta}} \right] q_{\alpha} q_{\beta} \mathrm{d}^{3} p^{\prime}. \end{array}}\tag{41.2}\label{eq:41.2}\end{equation*}
+
+由于\eqref{eq:41.1}, \(w(\boldsymbol{p},\boldsymbol{p}^{\prime};\boldsymbol{q})\) 是q的偶函数,因而\eqref{eq:41.2}中整个被积表达式也是偶函数.这使我们能够把对半空间 \(q_{\alpha}>0\) 的积分用对整个q空间积分的一半来代替.
+
+在重写表达式\eqref{eq:41.2}时,我们同时在其中按照
+% Source PDF p. 170
+\begin{equation*}\archiveformula{w \mathrm{d}^{3} q = | \boldsymbol{v} - \boldsymbol{v}^{\prime} | \mathrm{d} \sigma}\end{equation*}
+
+引进碰撞截面来代替函数 \(w\). 正如由于写下关于碰撞积分的形式\eqref{eq:3.9}时所早已解释过的, 从此以后可以认为独立积分的数目已通过应用能量守恒律而减少. 因此每类粒子在动量空间的动量流密度采取下列形式:
+\begin{equation*}\archiveformula{s_{\alpha} = \sum \int \left[ f (\boldsymbol{p}) \frac{\partial f^{\prime} \left(\boldsymbol{p}^{\prime}\right)}{\partial p_{\beta}^{\prime}} - f^{\prime} \left(\boldsymbol{p}^{\prime}\right) \frac{\partial f (\boldsymbol{p})}{\partial p_{\beta}} \right] B_{\alpha \beta} \mathrm{d}^{3} p^{\prime},}\tag{41.3}\label{eq:41.3}\end{equation*}
+其中
+\begin{equation*}\archiveformula{B_{\alpha \beta} = \frac{1}{2} \int q_{\alpha} q_{\beta} | \boldsymbol{v} - \boldsymbol{v}^{\prime} | d \sigma .}\tag{41.4}\label{eq:41.4}\end{equation*}
+
+剩下还要计算对于按库仑律相互作用的粒子的碰撞的量 \(B_{\alpha\beta}\).
+
+对于小偏移角,相碰粒子的动量变化 q 垂直于其相对速度 \(v - v'\). 因此, 张量 \(B_{\alpha\beta}\) 对矢量 \(v - v'\) 也是横向的:
+\begin{equation*}\archiveformula{B_{\alpha \beta} (v_{\beta} - v_{\beta}^{\prime}) = 0.}\tag{41.5}\label{eq:41.5}\end{equation*}
+
+立刻可以注意到,对于所有粒子的平衡分布,这样就自动保证了流\eqref{eq:41.3}变为零.用麦克斯韦分布f和 \(f'\) (具有相同温度T),\eqref{eq:41.3}中的被积表达式变成
+\begin{equation*}\archiveformula{\frac{f f^{\prime}}{T} \left(v_{\beta}^{\prime} - v_{\beta}\right) B_{\alpha \beta} = 0.}\end{equation*}
+
+矢量 \(v-v'\) 同时也是张量能够依赖的唯一矢量. 这种张量, 对 \(v-v'\) 为横向, 必须具有下列形式
+\begin{equation*}\archiveformula{B_{\alpha \beta} = \frac{1}{2} B \left[ \delta_{\alpha \beta} - \frac{\left(v_{\alpha} - v_{\alpha}^{\prime}\right) \left(v_{\beta} - v_{\beta}^{\prime}\right)}{\left(v - v^{\prime}\right)^{2}} \right],}\end{equation*}
+其中标量
+\begin{equation*}\archiveformula{B = B_{\alpha \alpha} = \frac{1}{2} \int q^{2} | \boldsymbol{v} - \boldsymbol{v}^{\prime} | \mathrm{d} \sigma .}\end{equation*}
+
+令 \(\chi\) 为(二粒子质心系中)相对速度的偏移角. 对于小偏移角, 动量改变具有数量为 \(q \approx \mu | \pmb{v} - \pmb{v}'|_{\chi}\), 其中 \(\mu\) 是粒子的约化质量. 因此
+\begin{equation*}\archiveformula{B = \frac{1}{2} \mu^{2} | \boldsymbol{v} - \boldsymbol{v}^{\prime} |^{3} \int \chi^{2} d \sigma = \mu^{2} | \boldsymbol{v} - \boldsymbol{v}^{\prime} |^{3} \sigma_{t},}\end{equation*}
+其中
+\begin{equation*}\archiveformula{\sigma_{1} = \int(1 - \cos \chi) d \sigma \approx \frac{1}{2} \int \chi^{2} d \sigma}\end{equation*}
+是输运截面. 关于库仑场中小角散射的微分散射截面, 由卢瑟福公式给出为
+\begin{equation*}\archiveformula{\mathrm{d} \sigma \approx \frac{4 (e e^{\prime})^{2} \mathrm{d} \sigma}{\mu^{2} (\boldsymbol{v} - \boldsymbol{v}^{\prime})^{4} \chi^{4}} \approx \frac{8 \pi (e e^{\prime})^{2} \mathrm{d} \chi}{\mu^{2} (\boldsymbol{v} - \boldsymbol{v}^{\prime})^{4} \chi^{3}}}\tag{41.6}\label{eq:41.6}\end{equation*}
+
+(其中 e 和 \(e'\) 是相碰粒子上的电荷). 因此, 输运截面是
+\begin{equation*}\archiveformula{\sigma_{t} = \frac{4 \pi (e e^{\prime})^{2}}{\mu^{2} (\boldsymbol{v} - \boldsymbol{v}^{\prime})^{4}} L, \quad L = \int \frac{\mathrm{d} \chi}{\chi}.}\tag{41.7}\label{eq:41.7}\end{equation*}
+% Source PDF p. 171
+所以， \(B_{\alpha \beta}\) 的值是
+\begin{equation*}\archiveformula{B_{\alpha \beta} = \frac{2 \pi (e e^{\prime})^{2}}{| \boldsymbol{v} - \boldsymbol{v}^{\prime} |} L \left[ \delta_{\alpha \beta} - \frac{(v_{\alpha} - v_{\alpha}^{\prime}) (v_{\beta} - v_{\beta}^{\prime})}{(\boldsymbol{v} - \boldsymbol{v}^{\prime})^{2}} \right].}\tag{41.8}\label{eq:41.8}\end{equation*}
+
+积分 L 是对数发散的. 下限处的发散的物理原因是库仑力减小的缓慢性, 导致小角度散射的高概率. 然而实际上, 电中性等离体中, 一个粒子的库仑场在充分大距离处受到其余电荷的屏蔽; 令 \(\chi_{min}\) 表示仍能被认为是库仑散射的最小散射角的数量级. 上限处的发散只不过是由于所有公式都是在小角度散射的假设下写出的, 而当 \(\chi \sim 1\) 时它们不再适用. 注意到大自变量的对数对该自变量的小变化是相当不敏感的, 我们可以按它们的数量级的估计量取作积分限, 写出
+\begin{equation*}\archiveformula{L = \ln (1 / \chi_{\min}).}\tag{41.9}\label{eq:41.9}\end{equation*}
+
+这个量称为库仑对数. 同时必须强调, 确定它的这种方法使整个讨论限于所谓对数准确度, 它不仅忽略了远小于大量 \(1 / \chi_{\min}\) 的量, 而且也忽略了远小于其对数的量.
+
+\(\chi_{\mathrm{min}}\) 的实际估计依赖于粒子的散射是用经典力学描述还是用量子力学描述（表达式\eqref{eq:41.8}本身对两种情况都是有效的，因为纯库仑散射在经典力学中和在量子力学中都是用卢瑟福公式描述的\footnote{在量子情况,对于同类粒子(电子)的散射,必须考虑到交换效应.然而,这个效应并不改变小角度散射截面的极限形式\eqref{eq:41.6}.}）.
+
+等离体中一个粒子的库仑场，德拜半径 \(a\) 量级的距离被屏蔽。在经典情况， \(\chi_{\min}\) 定义为在碰撞参量 \(\sim a\) 处通过的散射角。相应的动量变化是 \(q \sim |ee'| / (a\bar{v}_{\mathrm{r}})\) （即力 \(\sim |ee'| / a^2\) 和渡越时间 \(\sim a / \bar{v}_{\mathrm{r}}\) 的乘积）。\footnote{这里以及下面所有类似地方， \(\bar{v}_{r}\) 是两个粒子相对速度 \(\pmb{v} - \pmb{v}'\) 的平均值。如果两粒子为同一类型，它是平均值 \(\bar{v}\) ；如果它们为不同类型，它是 \(\bar{v}\) 和 \(\bar{v}'\) 中的大者。} \(q\) 除以动量 \(\sim \mu \bar{v}_{\mathrm{r}}\) ，我们有 \(\chi_{\min} \sim |ee'| / (a\mu \bar{v}_{\mathrm{r}}^2)\) 。经典散射的条件是 \(|ee'| / \hbar \bar{v}_{\mathrm{r}} >> 1\) （见第三卷，§127）。因而我们有
+\begin{equation*}\archiveformula{L = \ln {\frac{a \mu \bar{v}_{\mathrm{r}}^{2}}{| e e^{\prime} |}}, \quad \text{\text{当}} {\frac{| e e^{\prime} |}{\hbar \bar{v}_{\mathrm{r}}}} > > 1.}\tag{41.10}\label{eq:41.10}\end{equation*}
+
+在相反的极限情况 \(|ee'|/(h\bar{v}_{r})<<1\) ，散射必须按量子力学方式应用玻恩近似处理。这个情况下散射截面用具有波矢 \(q/\hbar\) 的散射势的傅里叶分量来表达。屏蔽电荷“云”（尺度 \(\sim a\) ）对这个分量的贡献，当 \(qa/\hbar\geqslant1\) 时变得很小；这正是纯库仑散射的条件。从而角 \(\chi_{min}\) 按条件
+\begin{equation*}\archiveformula{q_{\min} a / \hbar \sim \mu \bar{v} \chi_{\min} a / \hbar \sim 1}\end{equation*}
+
+求出. 于是, 在这个情况,
+\begin{equation*}\archiveformula{L = \ln {\frac{\mu a \bar{v}_{\mathrm{r}}}{\hbar}}, \quad \text{\text{当}} {\frac{| e e^{\prime} |}{\hbar \bar{v}_{\mathrm{r}}}} <   <   1.}\tag{41.11}\label{eq:41.11}\end{equation*}
+
+% Source PDF p. 172
+当然，当 \(|ee'| \sim \hbar \bar{v}_r\) 时，表达式\eqref{eq:41.10}和\eqref{eq:41.11}重合.
+
+现在让我们通过将\eqref{eq:41.8}代入\eqref{eq:41.3}，写出动量空间中流密度的最终表达式：
+\begin{equation*}\archiveformula{\begin{array}{l} s_{\alpha} = \sum 2 \pi (e e^{\prime})^{2} L \int \left(f \frac{\partial f^{\prime}}{\partial p_{\beta}^{\prime}} - f^{\prime} \frac{\partial f}{\partial p_{\beta}}\right) \times \\ \times \frac{(v - v^{\prime})^{2} \delta_{\alpha \beta} - (v_{\alpha} - v_{\alpha}^{\prime}) (v_{\beta} - v_{\beta}^{\prime})}{| v - v^{\prime} |^{3}} d^{3} p^{\prime}. \end{array}}\tag{41.12}\label{eq:41.12}\end{equation*}
+
+相应的动理方程是
+\begin{equation*}\archiveformula{\frac{\partial f}{\partial t} + \boldsymbol{v} \cdot \frac{\partial f}{\partial \boldsymbol{r}} + e (\boldsymbol{E} + \frac{1}{c} \boldsymbol{v} \times \boldsymbol{B}) \cdot \frac{\partial f}{\partial \boldsymbol{p}} = - \nabla_{p} \cdot s}\tag{41.13}\label{eq:41.13}\end{equation*}
+
+(其中 e 是与 f 有关的粒子上的电荷, 即对电子是 -e 而对离子是 ze). 对于粒子间有库仑相互作用的气体, 对数近似下的碰撞积分是由朗道 (Л. Д. Ландау (1936)) 所确定的.
+
+朗道碰撞积分的适用性依赖于满足某些条件. 分布函数明显变化的特征长度 \(1 / k\) 必须远大于屏蔽半径 \(a\), 而特征时间 \(1 / \omega\) 必须远大于 \(a / \bar{v}_{\mathrm{r}}\); 然而, 在对数近似下, 实际上充分的是只要这些条件以弱形式, 即用 \(<\) 来代替 \(\ll\),
+\begin{equation*}\archiveformula{k a <   1, \quad \omega <   \bar{v}_{\mathrm{r}} / a}\tag{41.14}\label{eq:41.14}\end{equation*}
+
+得到满足.

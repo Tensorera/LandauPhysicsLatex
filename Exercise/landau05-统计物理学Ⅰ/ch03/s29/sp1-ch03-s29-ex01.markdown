@@ -1,0 +1,123 @@
+## 题面
+
+> [中文第 5 卷 · §29 · 第 1 题 · 原书 PDF 第 88 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch03-ex-s29-problems.tex) / [英文第 5 卷 · §29 · 第 1 题 · 原书 PDF 第 103 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch03-ex-s29-problems.tex)
+
+对处于热平衡、服从三维麦克斯韦分布的粒子，求速度大小 $v=|\mathbf v|$ 的 $n$ 次幂的平均值。设粒子质量为 $m$，温度 $T$ 以能量为单位，即取 $k_{\mathrm B}=1$。
+
+## 解答
+
+### 解题思路
+
+要求的是速度矢量的长度，因此先对速度空间中的球壳积分，得到速率分布。再用 $y=mv^2/(2T)$ 把速率矩化为伽马函数。
+
+### 从速度分布求速率矩
+
+麦克斯韦速度密度为 $(m/2\pi T)^{3/2}\exp[-m|\mathbf v|^2/(2T)]$。这个密度仅依赖 $v$，半径为 $v$、厚度为 $\mathrm dv$ 的球壳体积为 $4\pi v^2\,\mathrm dv$，因此
+
+$$
+\mathrm dw_v=
+4\pi\left(\frac{m}{2\pi T}\right)^{3/2}
+e^{-mv^2/(2T)}v^2\,\mathrm dv,\qquad v\ge 0.
+$$
+
+令 $\alpha=m/(2T)$，作代换 $y=\alpha v^2$。在积分中，
+
+$$
+v^{n+2}\,\mathrm dv
+=\frac{1}{2}\alpha^{-(n+3)/2}y^{(n+1)/2}\,\mathrm dy.
+$$
+
+利用 $\Gamma(z)=\int_0^\infty e^{-y}y^{z-1}\,\mathrm dy$，得到
+
+$$
+\begin{aligned}
+\langle v^n\rangle
+&=4\pi\left(\frac{\alpha}{\pi}\right)^{3/2}
+\int_0^\infty e^{-\alpha v^2}v^{n+2}\,\mathrm dv\\
+&=\boxed{\frac{2}{\sqrt\pi}
+\left(\frac{2T}{m}\right)^{n/2}
+\Gamma\!\left(\frac{n+3}{2}\right)}.
+\end{aligned}
+$$
+
+对实数 $n$，积分在 $v=0$ 附近的收敛条件是 $n>-3$。取 $n=0$ 得到 $1$，与概率归一化一致。
+
+### 偶数阶与奇数阶
+
+对于非负整数 $r$，由 $\Gamma(z+1)=z\Gamma(z)$ 和 $\Gamma(1/2)=\sqrt\pi$ 可得
+
+$$
+\Gamma\!\left(r+\frac32\right)
+=\frac{(2r+1)!!}{2^{r+1}}\sqrt\pi,
+\qquad
+\Gamma(r+2)=(r+1)!.
+$$
+
+分别代入 $n=2r$ 和 $n=2r+1$，得到
+
+$$
+\boxed{\langle v^{2r}\rangle
+=(2r+1)!!\left(\frac{T}{m}\right)^r,}
+\qquad
+\boxed{\langle v^{2r+1}\rangle
+=\frac{2(r+1)!}{\sqrt\pi}
+\left(\frac{2T}{m}\right)^{(2r+1)/2}.}
+$$
+
+其中 $(2r+1)!!=1\cdot3\cdots(2r+1)$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. Using (29.7), we find
+
+$$
+\begin{array}{r l} \overline {{{v}}} ^ {n} & = 4 \pi \left(\frac {m}{2 \pi T}\right) ^ {3 / 2} \int_ {0} ^ {\infty} e ^ {- m v ^ {2} / 2 T} v ^ {n + 2} \mathrm{d} v \\ & = \frac {2}{\sqrt {\pi}} \left(\frac {2 T}{m}\right) ^ {n / 2} \Gamma \left(\frac {n + 3}{2}\right). \end{array}
+$$
+
+$^{\dagger}$ For reference we shall give the values of the integrals of the form
+
+$$
+I _ {n} = \int_ {0} ^ {\infty} e ^ {- \alpha x ^ {2}} x ^ {n} \mathrm{d} x,
+$$
+
+which often occur in applications of the Maxwellian distribution. The substitution $\alpha x^{2} = y$ gives
+
+$$
+\begin{array}{r l} I _ {n} & = \frac {1}{2} \alpha^ {- (n + 1) / 2} \int_ {0} ^ {\infty} e ^ {- y} y ^ {(n - 1) / 2} d y \\ & = \frac {1}{2} \alpha^ {- (n + 1) / 2} T \left(\frac {1}{2} n + \frac {1}{2}\right), \end{array}
+$$
+
+where $\Gamma(x)$ is the gamma function. In particular, if $n = 2r$ with $r > 0$ , then
+
+$$
+I _ {2 r} = \frac {(2 r - 1) ! !}{2 ^ {r + 1}} \sqrt {\frac {\pi}{\alpha^ {2 r + 1}}},
+$$
+
+where $(2r - 1)!! = 1\cdot 3\cdot 5\cdot \ldots (2r - 1)$ . If $r = 0$ , then
+
+$$
+I _ {0} = \frac {1}{2} \sqrt {(\pi / \alpha)}.
+$$
+
+If $n = 2r + 1$ , then
+
+$$
+I _ {2 r + 1} = r! / 2 \alpha^ {r + 1}.
+$$
+
+The same integral from $-\infty$ to $+\infty$ is zero if $n=2r+1$ and twice the integral from 0 to $\infty$ if n=2r.
+
+In particular, if $n$ is even ( $= 2r$ ), then
+
+$$
+\overline {{{v ^ {2 r}}}} = (T / m) ^ {r} (2 r + 1)!!;
+$$
+
+if $n = 2r + 1$ , then
+
+$$
+\overline {{{v ^ {2 r + 1}}}} = \frac {2}{\sqrt {\pi}} \left(\frac {2 T}{m}\right) ^ {(2 r + 1) / 2} (r + 1)!.
+$$
+
+---

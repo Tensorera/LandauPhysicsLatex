@@ -1,0 +1,137 @@
+## 题面
+
+> [中文第 9 卷 · §86 · 第 1 题 · 原书 PDF 第 353 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch09-ex-s86-problems.tex) / [英文第 9 卷 · §86 · 第 1 题 · 原书 PDF 第 374 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch09-ex-s86-problems.tex)
+
+用动力学形状因子表示慢中子在由同种原子组成的液体中发生非弹性散射的概率。题设出自 G. Placzek（1952）。
+
+## 解答
+
+### 解题思路
+
+慢中子通过短程赝势与原子数密度耦合，所以散射振幅含有密度算符的矩阵元。对所有液体末态求和，利用完备性把矩阵元乘积化为密度关联函数，其时空傅里叶变换就是所求的动力学形状因子。
+
+### 赝势和单个跃迁的振幅
+
+设 $M$ 是中子与单个液体原子的折合质量，$a$ 是低能散射长度，取零能散射振幅为 $-a$。定义液体的原子数密度算符和涨落为
+
+$$
+\hat n(\boldsymbol r)=\sum_j\delta^{(3)}(\boldsymbol r-\hat{\boldsymbol R}_j),
+\qquad
+\delta\hat n(\boldsymbol r)=\hat n(\boldsymbol r)-\bar n,
+$$
+
+其中 $\bar n$ 是平均数密度。中子与液体相互作用的赝势为
+
+$$
+U(\boldsymbol r)=g\hat n(\boldsymbol r),
+\qquad
+g=\frac{2\pi\hbar^2a}{M}.
+$$
+
+均匀平均密度项给出弹性的前向贡献，以下只保留 $\delta\hat n$。
+
+设中子初、末动量为 $\boldsymbol p,\boldsymbol p'$，能量为 $\varepsilon,\varepsilon'$。定义液体获得的动量和能量为
+
+$$
+\hbar\boldsymbol k=\boldsymbol p-\boldsymbol p',
+\qquad
+\hbar\omega=\varepsilon-\varepsilon'.
+$$
+
+初态中子用体积 $V$ 内归一化的平面波，末态用连续归一化的平面波，其态密度测度为 $d^3p'/(2\pi\hbar)^3$。设 $|i\rangle,|f\rangle$ 为液体初、末态，记 $\delta n_{fi}(t,\boldsymbol r)=\langle f|\delta\hat n(t,\boldsymbol r)|i\rangle$。相互作用绘景中的矩阵元为
+
+$$
+U_{fi}(t)=\frac{g}{\sqrt V}\int d^3r\,
+e^{i(\boldsymbol k\cdot\boldsymbol r-\omega t)}
+\delta n_{fi}(t,\boldsymbol r).
+$$
+
+一阶微扰论给出观测时间 $\mathcal T$ 内的跃迁振幅 $-i\int dt\,U_{fi}(t)/\hbar$。其中液体矩阵元的时间因子为 $e^{i(E_f-E_i)t/\hbar}$，故长时间极限选出 $E_f-E_i=\hbar\omega$。
+
+### 对液体末态求和
+
+对均匀、平稳的液体，定义有序密度关联函数及其动力学形状因子为
+
+$$
+\begin{aligned}
+\sigma(\tau,\boldsymbol x)
+&=\frac{1}{\bar n}\left\langle
+\delta\hat n(\tau,\boldsymbol x)\delta\hat n(0,\boldsymbol 0)
+\right\rangle,\\
+\sigma(\omega,\boldsymbol k)
+&=\int d\tau\,d^3x\,
+e^{i(\omega\tau-\boldsymbol k\cdot\boldsymbol x)}
+\sigma(\tau,\boldsymbol x).
+\end{aligned}
+$$
+
+先固定液体初态 $|i\rangle$，将振幅的模平方展开成关于 $(t,\boldsymbol r)$ 和 $(t',\boldsymbol r')$ 的双重积分。态的完备性给出
+
+$$
+\sum_f \delta n_{fi}(t,\boldsymbol r)\,
+\delta n_{fi}(t',\boldsymbol r')^*
+=\langle i|\delta\hat n(t',\boldsymbol r')\delta\hat n(t,\boldsymbol r)|i\rangle .
+$$
+
+取 $\tau=t'-t$、$\boldsymbol x=\boldsymbol r'-\boldsymbol r$，双重积分中的相位就是 $e^{i(\omega\tau-\boldsymbol k\cdot\boldsymbol x)}$。相对坐标的积分给出 $\bar n\,\sigma(\omega,\boldsymbol k)$，另一组时空坐标的积分在大体积、长时间极限下给出 $V\mathcal T$。因子 $V$ 与入射态归一化产生的 $1/V$ 相消。再除以 $\mathcal T$，得到散射到 $d^3p'$ 内的单位时间概率
+
+$$
+\boxed{
+dw=\frac{4\pi^2\hbar^2}{M^2}\,
+\bar n\,a^2\,\sigma(\omega,\boldsymbol k)
+\frac{d^3p'}{(2\pi\hbar)^3}.
+}
+$$
+
+按吉布斯权重对初态平均，只需把 $\sigma$ 换成相应温度下的形状因子。按这里的归一化，$\sigma(\omega,\boldsymbol k)$ 的量纲为时间，右端的量纲为逆时间。
+
+### 能量转移与细致平衡
+
+在 $T=0$ 时，液体从基态出发，$E_f-E_i\geq0$，因此 $\sigma(\omega,\boldsymbol k)$ 在 $\omega<0$ 时为零。中子可以把能量交给液体。在有限温度下，交换谱和中的初、末态会反转能量和动量转移，吉布斯权重之比为 $e^{-(E_f-E_i)/T}$，从而
+
+$$
+\sigma(-\omega,-\boldsymbol k)
+=e^{-\hbar\omega/T}\sigma(\omega,\boldsymbol k).
+$$
+
+这就是正、逆散射过程的细致平衡关系。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. According to the pseudo-potential method (see QM, §151), the scattering of slow neutrons may be described as the result of interaction with a potential energy
+
+$$
+U (\mathbf {r}) = (2 \pi^ {2} \hbar / M) a \hbar (\mathbf {r}),\tag{1}
+$$
+
+where $\hbar(\mathbf{r})$ is the density operator (86.8), M the reduced mass of the atom and the neutron, and a the slow neutron scattering length for a single atom, i.e. minus the limit of the scattering amplitude. The transition probability from an initial state i of the liquid + neutron system to a final state f in a range dv, is
+
+$$
+d w _ {f i} = \left| \frac {1}{\hbar} \int_ {- \infty} ^ {\infty} U _ {f i} (t) d t \right| ^ {2} d v _ {f};\tag{2}
+$$
+
+see QM, (40.5). For non-diagonal matrix elements $U_{\hbar}$ in (1), $\delta\hbar$ may be written in place of $\hat{a}$ . The wave function of the initial state of the neutron (with momentum p and energy $\varepsilon$ ) is normalized to one particle in the volume V, and that of the final state (momentum $p'$ and energy $\varepsilon'$ ) by the delta function of $p/2\pi$ . Then $dv_{f}=d^{3}p^{\prime}/(2\pi\hbar)^{3}$ , and the perturbation matrix element is
+
+$$
+U _ {f i} (t) = \frac {2 \pi \hbar^ {2} a}{M \sqrt {V}} \int \delta n _ {f i} (t, \mathbf {r}) e ^ {i (\mathbf {k} \cdot \mathbf {r} - \omega t)} d ^ {3} x,
+$$
+
+where $\hbar\mathbf{k}=\mathbf{p}-\mathbf{p}'$ , $\hbar\omega=\varepsilon-\varepsilon'$ , and $\delta n_{H}(t,\mathbf{r})$ is the matrix element with respect to the wave functions of the liquid. We substitute this expression in $dw_{H}$ and sum the transition probability over all possible final states of the liquid. The squared modulus of the integral is written as a double integral (over $dt\,dt' d^3 x d^3 x'$ ), and we use the fact that
+
+$$
+\begin{array}{r l} \sum_ {f} \delta n _ {f i} (t, \mathbf {r}) \delta n _ {f i} (t ^ {\prime}, \mathbf {r} ^ {\prime}) ^ {*} & = \sum_ {f} \delta n _ {i f} (t ^ {\prime}, \mathbf {r} ^ {\prime}) \delta n _ {f i} (t, \mathbf {r}) \\ & = \langle i | \delta \hat {n} (t ^ {\prime}, \mathbf {r} ^ {\prime}) \delta \hat {n} (t, \mathbf {r}) | i \rangle \\ & = \bar {n} \sigma (t ^ {\prime} - t, \mathbf {r} ^ {\prime} - \mathbf {r}); \end{array}
+$$
+
+$\sigma$ is expressed as a function of the total energy of the liquid in the state $t$ . The integration over $d(t' - t)d^{\alpha}(x' - x)$ gives $\sigma (\omega ,k)$ , and a further integration (say, over $dt d^{\alpha}x$ ) gives just the volume $V$ and the total time interval $t$ . Omitting the factor $t$ , we obtain as the scattering probability per unit time
+
+$$
+w = \frac {4 \pi^ {2} \hbar^ {2}}{M ^ {2}} \bar {n} a ^ {2} \sigma^ {\prime} (\omega , k) \frac {d ^ {3} p ^ {\prime}}{(2 \pi \hbar) ^ {3}}.\tag{3}
+$$
+
+This expression remains valid, of course, after being averaged over the Gibbs distribution, i.e. when the form factor is expressed in terms of the temperature.
+
+The property (86.16) of the form factor, as applied to the scattering of neutrons, expresses the fact that at T = 0 a liquid can only gain energy, not lose it. The relation (86.14) expresses the principle of detailed balancing, since scattering processes with energy and momentum transfer ( $\omega$ , k) and ( $-\omega$ , -k) are inverse to each other.
+
+---

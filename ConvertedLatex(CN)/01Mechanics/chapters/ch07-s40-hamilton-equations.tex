@@ -1,0 +1,60 @@
+\setcounter{section}{39}\section{哈密顿方程}\label{sec:40}
+
+% Source PDF p. 149
+利用拉格朗日函数和由它导出的拉格朗日方程来表述力学规律,其先决条件是可以用广义坐标和广义速度来描述系统的力学状态.然而,这种描述不是唯一可能的方式.利用广义坐标和广义动量来描述系统状态,具有一系列优点,特别是在研究某些力学普遍问题的时候.于是,这就产生了建立与此相应的运动方程的问题.
+
+通过数学上著名的勒让德变换,可以从一组独立变量变换到另一组.在现在这种情况下,这个变换可概括如下.
+
+作为坐标和速度的函数的拉格朗日函数,其全微分等于
+\begin{equation*}\archiveformula{\mathrm{d} L = \sum_{i} \frac{\partial L}{\partial q_{i}} \mathrm{d} q_{i} + \sum_{i} \frac{\partial L}{\partial \dot{q}_{i}} \mathrm{d} \dot{q}_{i}.}\end{equation*}
+
+\archivenote{——英译本注}
+
+\archivenote{① 读者可能会发现下表是非常有用的,该表列出了本书中所用术语与其它英语文献中常用术语之间的某些差别.}
+
+\archivenote{本书 最小作用量原理 哈密顿原理 莫培督原理 最小作用量原理 莫培督原理 作用量 哈密顿主函数 简约作用量 作用量}
+
+% Source PDF p. 150
+因为按定义导数 \(\partial L / \partial \dot{q}_i\) 是广义动量，又根据拉格朗日方程有 \(\partial L / \partial q_i = \dot{p}_i\) ，所以上面这个表达式可以写成
+\begin{equation*}\archiveformula{\mathrm{d} L = \sum \dot{p}_{i} \mathrm{d} q_{i} + \sum p_{i} \mathrm{d} \dot{q}_{i}.}\tag{40.1}\label{eq:40.1}\end{equation*}
+
+现在将\eqref{eq:40.1}的第二项写成
+\begin{equation*}\archiveformula{\sum p_{i} \mathrm{d} \dot{q}_{i} = \mathrm{d} (\sum p_{i} \dot{q}_{i}) - \sum \dot{q}_{i} \mathrm{d} p_{i},}\end{equation*}
+
+将全微分 \(d(\sum p_{i}\dot{q}_{i})\) 移到等式左端并改变符号，由\eqref{eq:40.1}可得
+\begin{equation*}\archiveformula{\mathrm{d} \left(\sum p_{i} \dot{q}_{i} - L\right) = - \sum \dot{p}_{i} \mathrm{d} q_{i} + \sum \dot{q}_{i} \mathrm{d} p_{i}.}\end{equation*}
+
+微分的变量是用广义坐标和广义动量表示的系统的能量(参见 \hyperref[sec:6]{\S~6})，称为系统的哈密顿函数
+\begin{equation*}\archiveformula{H (p, q, t) = \sum_{i} p_{i} \dot{q}_{i} - L.}\tag{40.2}\label{eq:40.2}\end{equation*}
+
+由其中独立变量为坐标和动量的微分等式
+\begin{equation*}\archiveformula{\mathrm{d} H = - \sum \dot{p}_{i} \mathrm{d} q_{i} + \sum \dot{q}_{i} \mathrm{d} p_{i}}\tag{40.3}\label{eq:40.3}\end{equation*}
+
+可以得出方程
+\begin{equation*}\archiveformula{\dot{q}_{i} = \frac{\partial H}{\partial p_{i}}, \quad \dot{p}_{i} = - \frac{\partial H}{\partial q_{i}}.}\tag{40.4}\label{eq:40.4}\end{equation*}
+
+这些就是用变量 \(p\) 和 \(q\) 表示的所要求的运动方程，称为哈密顿方程，它们是关于 \(2s\) 个未知函数 \(p_i(t)\) 和 \(q_i(t)\) 的 \(2s\) 个一阶微分方程组，代替拉格朗日方法的 \(s\) 个二阶方程。由于这些方程的形式简单并且对称，也称之为正则方程。
+
+哈密顿函数对时间的全导数为
+\begin{equation*}\archiveformula{\frac{\mathrm{d} H}{\mathrm{d} t} = \frac{\partial H}{\partial t} + \sum \frac{\partial H}{\partial q_{i}} \dot{q}_{i} + \sum \frac{\partial H}{\partial p_{i}} \dot{p}_{i}.}\end{equation*}
+
+将方程\eqref{eq:40.4}的 \(\dot{q}_{i},\dot{p}_{i}\) 代入，上式后两项相互抵消，因此
+\begin{equation*}\archiveformula{\frac{\mathrm{d} H}{\mathrm{d} t} = \frac{\partial H}{\partial t}.}\tag{40.5}\label{eq:40.5}\end{equation*}
+
+特别地,如果哈密顿函数不显含时间,则 \(dH/dt=0\), 即得到能量守恒定律.
+
+除了动力学变量 \(q, \dot{q}\) 或者 \(q, p\) ，拉格朗日函数和哈密顿函数还包含各种参数，这些参数与力学系统自身的性质或者作用于其上的外场有关。设 \(\lambda\) 是这样的参数，我们将它看作变量，则代替表达式\eqref{eq:40.1}，有
+\begin{equation*}\archiveformula{\mathrm{d} L = \sum \dot{p}_{i} \mathrm{d} q_{i} + \sum p_{i} \mathrm{d} \dot{q}_{i} + \frac{\partial L}{\partial \lambda} \mathrm{d} \lambda ,}\end{equation*}
+而\eqref{eq:40.3}变为
+\begin{equation*}\archiveformula{\mathrm{d} H = - \sum \dot{p}_{i} \mathrm{d} q_{i} + \sum \dot{q}_{i} \mathrm{d} p_{i} - \frac{\partial L}{\partial \lambda} \mathrm{d} \lambda .}\end{equation*}
+% Source PDF p. 151
+由此可得拉格朗日函数和哈密顿函数对参数 \(\lambda\) 的偏导数之间的关系
+\begin{equation*}\archiveformula{\left(\frac{\partial H}{\partial \lambda}\right)_{p, q} = - \left(\frac{\partial L}{\partial \lambda}\right)_{\dot{q}, q},}\tag{40.6}\label{eq:40.6}\end{equation*}
+
+导数的下标表示,在对 H 求 \(\lambda\) 的偏导时 p, q 是不变的,对 L 求 \(\lambda\) 的偏导时 q, \(\dot{q}\) 是不变的.
+
+这个结果可以表示为另一种形式. 设拉格朗日函数的形式为 \(L = L_0 + L'\), 其中 \(L'\) 是对函数 \(L_0\) 很小的修正. 哈密顿函数 \(H = H_0 + H'\) 的相应附加项与 \(L'\) 的关系为
+\begin{equation*}\archiveformula{\left(H^{\prime}\right)_{p, q} = - \left(L^{\prime}\right)_{\dot{q}, q}.}\tag{40.7}\label{eq:40.7}\end{equation*}
+
+应该注意到, 在从\eqref{eq:40.1}到\eqref{eq:40.3}的变换中, 我们没有写出带 dt 的项, 即没有考虑拉格朗日函数可能显含时间的情况. 这是因为在那里时间仅仅是一个参数, 不参与所做的变换. 类似于公式\eqref{eq:40.6}, 拉格朗日函数和哈密顿函数对时间的偏导数之间的关系为
+\begin{equation*}\archiveformula{\left(\frac{\partial H}{\partial t}\right)_{p, q} = - \left(\frac{\partial L}{\partial t}\right)_{\dot{q}, q}.}\tag{40.8}\label{eq:40.8}\end{equation*}

@@ -1,0 +1,108 @@
+## 题面
+
+> [中文第 5 卷 · §52 · 第 1 题 · 原书 PDF 第 152 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s52-problems.tex) / [英文第 5 卷 · §52 · 第 1 题 · 原书 PDF 第 173 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s52-problems.tex)
+
+当原子基态多重态的精细结构间距远小于温度 $T$ 时，求单原子气体的磁化率。温度用能量单位表示，即取 $k_{\mathrm B}=1$。
+
+## 解答
+
+### 解题思路
+
+精细结构间距远小于 $T$，所以基态多重态中的各个磁子态都参与响应。求弱场磁化率时，要同时计入磁矩的对角响应和磁场引起的子态混合，才能把结果写成磁矩平方的迹，并在轨道与自旋的直积基底中计算。
+
+### 基态多重态的弱场响应
+
+设 $\delta_{\mathrm{fs}}$ 为基态多重态的能量跨度，$\Delta_{\mathrm{el}}$ 为该多重态到其他电子项的典型能隙。只考虑基态多重态所要求的温区是 $\delta_{\mathrm{fs}}\ll T\ll\Delta_{\mathrm{el}}$。记 $L,S$ 为该电子项的轨道与自旋量子数，取外磁场 $H$ 沿 $z$ 轴。在高斯单位制中，玻尔磁子为 $\beta=e\hbar/(2m_ec)$，其中 $e>0$ 为元电荷，$m_e$ 为电子质量，$c$ 为光速。以 $\hbar$ 为角动量单位，磁矩和线性塞曼相互作用为
+
+$$
+\hat m_z=-\beta(\hat L_z+2\hat S_z),\qquad
+\hat V_H=-H\hat m_z.
+$$
+
+以下 $\chi=\left.\partial\langle m_z\rangle/\partial H\right|_{H=0}$ 是每个原子的磁化率。若原子数密度为 $n$，稀薄气体的体积磁化率为 $n\chi$。
+
+用 $a,b$ 标记精细结构能量本征态，记其能量为 $E_a,E_b$，零场热平衡概率为 $p_a$，并写 $m_{ab}=\langle a|\hat m_z|b\rangle$。在每个简并能级内先把 $\hat m_z$ 的投影对角化。零场平均磁矩因对称性为零，分裂后的能级布居给出对角项，磁场混合能量不同的态则给出非对角项。把二阶能移中来自同一对态的两项合并，得到
+
+$$
+\chi=
+\frac{1}{T}\sum_a p_a|m_{aa}|^2
++2\sum_{E_a<E_b}|m_{ab}|^2\frac{p_a-p_b}{E_b-E_a}.
+$$
+
+在基态多重态内共有 $d=(2L+1)(2S+1)$ 个子态。虽然 $p_a\simeq 1/d$，配对项中的概率差仍须保留到能量间距的一阶，因为分母也是这个间距。具体地，
+
+$$
+\frac{p_a-p_b}{E_b-E_a}
+=p_a\frac{1-\exp[-(E_b-E_a)/T]}{E_b-E_a}
+\simeq\frac{1}{dT}.
+$$
+
+于是对角项和非对角项合起来给出 $\chi\simeq \operatorname{Tr}(\hat m_z^2)/(dT)$。中英文所列解法把等权重直接代入带小分母的项，并把对角矩阵元的平方和视为与基底无关。实际上，与基底无关的是 $\operatorname{Tr}(\hat m_z^2)=\sum_{a,b}|m_{ab}|^2$。若从一开始就把整个多重态视为简并，也可先在其中对角化磁矩，再对塞曼分裂作热平均，得到同一主项。
+
+### 计算磁矩平方的平均
+
+在直积基底 $|LM_L\rangle|SM_S\rangle$ 中，$\hat m_z$ 的本征值为 $-\beta(M_L+2M_S)$。两个投影各自等权取值，因而
+
+$$
+\overline{M_LM_S}=0,\qquad
+\overline{M_L^2}=\frac{L(L+1)}{3},\qquad
+\overline{M_S^2}=\frac{S(S+1)}{3}.
+$$
+
+其中二次平均可由三个方向的平均相等、三个分量平方之和等于角动量平方得到。因此
+
+$$
+\frac{1}{d}\operatorname{Tr}(\hat m_z^2)
+=\frac{\beta^2}{3}\bigl[L(L+1)+4S(S+1)\bigr].
+$$
+
+中英文所列中间行的平方平均漏了 $1/3$。忽略向其他电子项的虚跃迁以及显式的二次磁场项后，所求的居里顺磁主项为
+
+$$
+\boxed{\chi\simeq\frac{\beta^2}{3T}
+\bigl[L(L+1)+4S(S+1)\bigr].}
+$$
+
+若 $L=S=0$，这一主项消失，完整磁化率须由上述略去的机制确定。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. In this case the averaging in (52.6) must be taken over all the components of the ground state multiplet of the atom, and the Boltzmann factors $\exp(-\varepsilon_k^{(0)}/T)$ may be taken as equal for all components. Then
+
+$$
+\overline {{{A ^ {2}}}} = \overline {{{| \langle J M _ {J} | \mathfrak {m} _ {z} | J M _ {J} \rangle | ^ {2}}}},
+$$
+
+where the averaging is over all values of $J$ and $M_J$ (for given values of $S$ and $L$ ). The result of such an averaging, however, does not depend on whether it is carried out before or after the angular momenta $S$ and $L$ are added to give $J$ . It may therefore be calculated as
+
+$$
+\overline {{A ^ {2}}} = \overline {{| \langle M _ {L} M _ {S} | m _ {z} | M _ {L} M _ {S} \rangle | ^ {2}}}
+$$
+
+with independent averaging over $M_{L}$ and $M_{S}$ . Since
+
+$$
+\overline {{M _ {S} M _ {L}}} = \overline {{M _ {S}}} \overline {{M _ {L}}} = 0, \quad \overline {{M _ {S} ^ {2}}} = \frac {1}{3} S (S + 1), \quad \overline {{M _ {L} ^ {2}}} = \frac {1}{3} L (L + 1),
+$$
+
+we find
+
+$$
+\overline {{{A ^ {2}}}} = \beta^ {2} [ 4 S (S + 1) + L (L + 1) ].
+$$
+
+In the expression (52.5) for B, the second term may be neglected. The first term (which might be large because its denominators, the multiplet spacings, are small) gives zero on averaging over the components of the multiplet: in the sum
+
+$$
+\sum^ {\prime} \frac {| \langle J M _ {J} | \mathfrak {m} _ {z} | J ^ {\prime} M _ {J} ^ {\prime} \rangle | ^ {2}}{\varepsilon_ {J ^ {\prime}} ^ {(0)} - \varepsilon_ {J} ^ {(0)}}  ,
+$$
+
+which is now taken over all numbers $J, J', M_J, M_J'$ , the terms which differ by the interchange of $J$ and $J'$ cancel. The susceptibility is therefore
+
+$$
+\chi = \frac {\beta^ {2}}{3 T} [ 4 S (S + 1) + L (L + 1) ].
+$$
+
+---

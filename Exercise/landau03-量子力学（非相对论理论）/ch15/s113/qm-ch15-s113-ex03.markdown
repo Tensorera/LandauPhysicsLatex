@@ -1,0 +1,100 @@
+## 题面
+
+> [中文第 3 卷 · §113 · 第 3 题 · 原书 PDF 第 439 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch15-ex-s113-problems.tex) / [英文第 3 卷 · §113 · 第 3 题 · 原书 PDF 第 483 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch15-ex-s113-problems.tex)
+
+求洪德耦合情形（b）下双原子分子谱项的塞曼分裂。与上一题一样，取外磁场沿实验室 $z$ 轴，求弱场的一阶能移，忽略核运动产生的磁矩。
+
+## 解答
+
+### 解题思路
+
+情形（b）中，电子轨道角动量仍给出沿分子轴的平均分量，电子自旋则与不含自旋的角动量 $\mathbf K$ 耦合成 $\mathbf J$。因此先把轨道贡献投影到 $\mathbf K$，再把 $\mathbf K$ 与 $\mathbf S$ 各自投影到 $\mathbf J$。
+
+### 电子轨道和分子转动的平均
+
+角动量均以 $\hbar$ 为单位。记 $\mathbf n$ 为分子轴方向，$\Lambda$ 为电子轨道角动量沿该轴的投影，$\mathbf K$ 为不含电子自旋的分子角动量。总角动量为 $\mathbf J=\mathbf K+\mathbf S$，其在外场方向的投影为 $M$。以下取磁场对不同 $K,J$ 能级的混合可忽略的弱场极限。
+
+从 $\hat V=\mu_{\mathrm B}H(\hat L_z+2\hat S_z)$ 出发，对电子轨道态取平均。由于轴向轨道投影为 $\Lambda$，得到
+
+$$
+\overline V_{\rm el}=\mu_{\mathrm B}H(\Lambda n_z+2\hat S_z).
+$$
+
+分子核的转动角动量垂直于分子轴，故 $\mathbf n\cdot\hat{\mathbf K}$ 的本征值也是 $\Lambda$。在固定 $K$ 的转动多重态内，$\mathbf n$ 的矢量矩阵元等于 $\hat{\mathbf K}$ 的矩阵元乘以 $\Lambda/[K(K+1)]$，比例系数由与 $\hat{\mathbf K}$ 点乘确定。于是当 $K>0$ 时，微扰化为
+
+$$
+\hat V_{\rm eff}=\mu_{\mathrm B}H
+\left[\frac{\Lambda^2}{K(K+1)}\hat K_z+2\hat S_z\right].
+$$
+
+### 耦合到总角动量后的能移
+
+在耦合态 $|(KS)JM\rangle$ 中，对任一矢量算符 $\hat{\mathbf T}$，其在固定 $J>0$ 的多重态内的矩阵元与 $\hat{\mathbf J}$ 成正比。与 $\hat{\mathbf J}$ 点乘确定系数后，得到
+
+$$
+\langle\hat T_z\rangle
+=\frac{M}{J(J+1)}
+\langle\hat{\mathbf T}\cdot\hat{\mathbf J}\rangle.
+$$
+
+由 $\hat{\mathbf J}=\hat{\mathbf K}+\hat{\mathbf S}$，有
+
+$$
+\begin{aligned}
+2\hat{\mathbf K}\cdot\hat{\mathbf J}
+&=\hat{\mathbf J}^2+\hat{\mathbf K}^2-\hat{\mathbf S}^2,\\
+2\hat{\mathbf S}\cdot\hat{\mathbf J}
+&=\hat{\mathbf J}^2-\hat{\mathbf K}^2+\hat{\mathbf S}^2.
+\end{aligned}
+$$
+
+将各平方算符换为其本征值，得到
+
+$$
+\boxed{
+\begin{aligned}
+\Delta E_{KJM}=\frac{\mu_{\mathrm B}H M}{J(J+1)}
+\Bigg\{&
+\frac{\Lambda^2}{2K(K+1)}
+\big[J(J+1)+K(K+1)-S(S+1)\big]\\
+&+J(J+1)-K(K+1)+S(S+1)
+\Bigg\}.
+\end{aligned}
+}
+$$
+
+式中各角动量平方的本征值均为 $j(j+1)$ 形式，如 $K(K+1)$。英文材料末式中出现的 $J(J-1)$ 和 $K(K-1)$ 与上述算符恒等式不符。
+
+若 $J=0$，一阶能移为零。若 $K=0$，必有 $\Lambda=0$，应在投影前去掉轨道贡献，直接由 $\mathbf J=\mathbf S$ 得到 $\Delta E=2\mu_{\mathrm B}HM$。若 $S=0$ 且 $K>0$，则 $J=K$，上式化为 $\Delta E=\mu_{\mathrm B}HM\Lambda^2/[J(J+1)]$，与情形（a）在 $\Sigma=0$ 时一致。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The diagonal matrix elements $\langle \Lambda KJ|V|\Lambda KJ\rangle$ which determine the required splitting could be calculated from the general rules given in §87. However, it is simpler and more comprehensible to perform the calculation as follows. Averaging the perturbation operator with respect to the orbital and electron states, we obtain
+
+$$
+\mu_ {B} H (\Lambda n _ {z} + 2 \bar {S} _ {z})
+$$
+
+(the spin operator is unaffected by this averaging). Next, we average with respect to rotation of the molecule; the mean value of $n_{k}$ is given by formula (87.4), and so we have
+
+$$
+\mu_ {B} H [ \{\Lambda^ {2 j} K (K + 1) \} \hat {K} _ {z} + 2 \hat {S} _ {z} ].
+$$
+
+Lastly, we average with respect to the spin wave function; after the whole averaging, the mean values of the vectors must be directed parallel to the total angular momentum J, which is the only conserved vector. Hence we have (cf. (113.5))
+
+$$
+\frac {\mu_ {B} H}{J (J + 1)} \left[ \frac {\Lambda^ {2}}{K (K + 1)} \mathbf {K} \cdot \mathbf {J} + 2 \mathbf {S} \cdot \mathbf {J} \right] M
+$$
+
+$(M\equiv M_J)$ , or finally
+
+$$
+\begin{array}{r l} \Delta E & = \frac {\mu_ {H}}{J (J + 1)} \int \frac {\Lambda^ {2}}{2 K (K + 1)} [ J (J + 1) + K (K + 1) - S (S + 1) ] + \\ & \quad + [ J (J - 1) - K (K - 1) + S (S + 1) ] \Bigg | H M. \end{array}
+$$
+
+[Source: Quantum Mechanics, §113, Problem 3, English PDF pp. 483–484.]
+
+---

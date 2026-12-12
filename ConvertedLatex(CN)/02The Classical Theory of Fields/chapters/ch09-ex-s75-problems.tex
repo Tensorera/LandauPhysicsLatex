@@ -1,0 +1,28 @@
+\archiveproblems{习题}
+
+% Source PDF p. 246
+两个相吸引的粒子作椭圆运动（运动的速度比光速小很多），由于辐射而损失了能量。求相互“降落”的时间。
+
+\noindent \textbf{解：}假设一周中的相对能量损失很小，我们可以让能量的时间导数等于辐射的平均强度（见 \hyperref[sec:70]{\S~70} 的习题 1）：
+\begin{equation*}\archiveformula{\frac{\mathrm{d} | \mathcal{E} |}{\mathrm{d} t} = \frac{(2 | \mathcal{E} |)^{3 / 2} \mu^{5 / 2} \alpha^{3}}{3 c^{2} M^{5}} \left(\frac{e_{1}}{m_{1}} - \frac{e_{2}}{m_{2}}\right)^{2} \left(3 - \frac{2 | \mathcal{E} | M^{2}}{\mu \alpha^{2}}\right),}\tag{1}\end{equation*}
+式中 \(\alpha = |e_1e_2|\). 粒子在损失能量的同时也损失角动量. 单位时间内的角动量损失由\eqref{eq:75.7}给出；将 \(d\) 的表达式\eqref{eq:70.1}代入，并且注意到 \(\mu \ddot{r} = -\alpha r / r^3\) 和 \(M = \mu r \times v\) ，我们便可求得：
+\begin{equation*}\archiveformula{\frac{\mathrm{d} M}{\mathrm{d} t} = - \frac{2 \alpha}{3 c^{3}} \left(\frac{e_{1}}{m_{1}} - \frac{e_{2}}{m_{2}}\right)^{2} \frac{M}{r^{3}}.}\end{equation*}
+
+我们将这个式子在运动周期内平均；由于 \(M\) 的改变缓慢，右边只要对 \(r^{-3}\) 平均就够了。这个平均值的计算像在 \hyperref[sec:70]{\S~70} 的习题 1 中求 \(r^{-4}\) 的平均值一样。结果我们求得单位时间内角动量的平均损失如下：
+\begin{equation*}\archiveformula{\frac{\mathrm{d} M}{\mathrm{d} t} = - \frac{2 \alpha (2 \mu | \mathcal{E} |)^{3 / 2}}{3 c^{3} M^{2}} \left(\frac{e_{1}}{m_{1}} - \frac{e_{2}}{m_{2}}\right)^{2}}\tag{2}\end{equation*}
+
+（像（1）式一样，我们略去了平均的符号）。用（2）来除（1），我们得到微分方程
+\begin{equation*}\archiveformula{\frac{\mathrm{d} | \mathcal{E} |}{\mathrm{d} M} = - \frac{\mu \alpha^{2}}{2 M^{3}} \left(3 - 2 \frac{| \mathcal{E} | M^{2}}{\mu \alpha^{2}}\right),}\end{equation*}
+
+① 对应于与 \(m^2 c^3 / \hbar e\) 同量级的场，即 \(\hbar \omega_H \sim mc^2\) 。这个极限比\eqref{eq:75.12}设置的极限小 \(\hbar c / e^2 = 137\) 倍。这些距离同 \(R_0\) 的比值量级为 \(\hbar c / e^2 \sim 137\) 。
+
+% Source PDF p. 247
+将上式积分，得到：
+\begin{equation*}\archiveformula{| \mathcal{E} | = \frac{\mu \alpha^{2}}{2 M^{2}} \left(1 - \frac{M^{3}}{M_{0}^{3}}\right) + \frac{| \mathcal{E}_{0} |}{M_{0}} M.}\tag{3}\end{equation*}
+
+积分常数是这样选择的，使得当 \(M = M_0\) 时， \(\mathcal{E} = \mathcal{E}_0\) ，此处的 \(M_0\) 和 \(\mathcal{E}_0\) 是粒子的初角动量和初能量。
+
+粒子相互“降落”与 \(M \to 0\) 相对应. 从 (3) 可以看出, 这时 \(\mathcal{E} \to -\infty\).
+
+我们指出，乘积 \(|\mathcal{E}|M^2\) 趋近于 \(\mu \alpha^2 / 2\) ，并且从公式\eqref{eq:70.3}可以看出偏心率 \(\varepsilon \to 0\) ，即是说，当粒子互相接近时，轨道趋近于圆。将（3）代入（2），我们就决定了表示为 \(M\) 的函数的导数 \(\mathrm{d}t / \mathrm{d}M\) ，此后对 \(\mathrm{d}M\) 求积分，积分限是 \(M_0\) 和 0，就直接得到“降落”的时间：
+\begin{equation*}\archiveformula{t_{\mathrm{fall}} = \frac{c^{3} M_{0}^{5}}{\alpha \sqrt{2 | \mathcal{E}_{0} | \mu^{3}}} \left(\frac{e_{1}}{m_{1}} - \frac{e_{2}}{m_{2}}\right)^{- 2} (\sqrt{\mu \alpha^{2}} + \sqrt{2 M_{0}^{2} | \mathcal{E}_{0} |})^{- 2}.}\end{equation*}

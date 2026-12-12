@@ -1,0 +1,229 @@
+## 题面
+
+> [中文第 3 卷 · §103 · 第 1 题 · 原书 PDF 第 391 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch13-ex-s103-problems.tex) / [英文第 3 卷 · §103 · 第 1 题 · 原书 PDF 第 432 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch13-ex-s103-problems.tex)
+
+通过直接求算符 $\hat J^2,\hat J_z,\hat J_\zeta$ 的共同本征函数，求对称陀螺的 $|JMk\rangle$ 态波函数。这里 $z$ 为定轴系的轴，$\zeta$ 为陀螺的对称轴。（F. Reiche、H. Rademacher，1926 年。）
+
+## 解答
+
+### 解题思路
+
+绕定轴 $z$ 和体轴 $\zeta$ 的转角分别是 $\alpha$ 和 $\gamma$，所以两个投影本征值直接决定相应的指数因子。剩下的 $\beta$ 依赖可先由最高权条件 $\hat J_+\psi_{JJk}=0$ 求出，再用降算符求得同一 $J,k$ 下所有的 $M$ 态。
+
+### 用欧拉角表示角动量算符
+
+以下将角动量以 $\hbar$ 为单位。取欧拉角约定 $R=R_z(\alpha)R_y(\beta)R_z(\gamma)$。图 20（§58）中的三个无穷小转动分别沿定轴 $z$、方向 $(-\sin\alpha,\cos\alpha,0)$ 和体轴 $\zeta$。体轴 $\zeta$ 在定轴系中的分量为 $(\cos\alpha\sin\beta,\sin\alpha\sin\beta,\cos\beta)$。因此绕三个定轴的无穷小转角满足
+
+$$
+\begin{aligned}
+\delta\varphi_x&=-\sin\alpha\,\delta\beta
+ +\cos\alpha\sin\beta\,\delta\gamma,\\
+\delta\varphi_y&=\cos\alpha\,\delta\beta
+ +\sin\alpha\sin\beta\,\delta\gamma,\\
+\delta\varphi_z&=\delta\alpha+\cos\beta\,\delta\gamma.
+\end{aligned}
+$$
+
+第二行是绕定轴 $y$ 的转角 $\delta\varphi_y$。将前两行分别投影到 $(\cos\alpha,\sin\alpha)$ 和 $(-\sin\alpha,\cos\alpha)$，再由第三行解出 $\delta\alpha$，得
+
+$$
+\begin{aligned}
+\delta\beta&=-\sin\alpha\,\delta\varphi_x+\cos\alpha\,\delta\varphi_y,\\
+\delta\gamma&=\frac{\cos\alpha\,\delta\varphi_x+\sin\alpha\,\delta\varphi_y}{\sin\beta},\\
+\delta\alpha&=\delta\varphi_z-\cos\beta\,\delta\gamma.
+\end{aligned}
+$$
+
+把这些关系代入 $\hat J_j=-i\partial_{\varphi_j}$ 的链式法则。绕 $\zeta$ 轴的转动直接改变 $\gamma$，故
+
+$$
+\begin{aligned}
+\hat J_z&=-i\partial_\alpha,\qquad
+\hat J_\zeta=-i\partial_\gamma,\\
+\hat J_\pm=\hat J_x\pm i\hat J_y
+&=e^{\pm i\alpha}
+\left(\pm\partial_\beta+i\cot\beta\,\partial_\alpha
+     -\frac{i}{\sin\beta}\partial_\gamma\right).
+\end{aligned}
+$$
+
+两个投影方程 $\hat J_z\psi=M\psi$、$\hat J_\zeta\psi=k\psi$ 给出
+
+$$
+\psi_{JMk}(\alpha,\beta,\gamma)=e^{i(M\alpha+k\gamma)}f_M(\beta).
+$$
+
+于是 $\hat J_\pm$ 将指数因子中的 $M$ 变为 $M\pm1$，同时对 $f_M$ 施加微分算符 $\pm\partial_\beta-M\cot\beta+k/\sin\beta$。
+
+### 求最高权波函数并归一化
+
+取 $M=J$，由 $\hat J_+\psi_{JJk}=0$ 得
+
+$$
+\frac{\mathrm d f_J}{\mathrm d\beta}
+=\left(J\cot\beta-\frac{k}{\sin\beta}\right)f_J.
+$$
+
+积分给出 $f_J\propto(\sin\beta)^J(\tan(\beta/2))^{-k}$。将常数吸收到归一化因子中，可写成
+
+$$
+f_J(\beta)=C_{Jk}
+\left(\cos\frac{\beta}{2}\right)^{J+k}
+\left(\sin\frac{\beta}{2}\right)^{J-k}.
+$$
+
+半角幂次中的 $J+k$ 和 $J-k$ 由上面的一阶方程确定。取刚体转动波函数在 $SO(3)$ 上单值，$J$ 为非负整数，$M,k$ 为整数且 $|M|,|k|\le J$。由角动量恒等式
+
+$$
+\hat J^2=\hat J_-\hat J_++\hat J_z(\hat J_z+1)
+$$
+
+可直接验证最高权波函数的 $\hat J^2$ 本征值为 $J(J+1)$。
+
+按转动群体积元 $\mathrm d\Omega=\sin\beta\,\mathrm d\alpha\,\mathrm d\beta\,\mathrm d\gamma$ 归一化，其中 $\alpha,\gamma$ 各取一个 $2\pi$ 周期，$0\le\beta\le\pi$。令 $t=\sin^2(\beta/2)$，有 $\sin\beta\,\mathrm d\beta=2\,\mathrm dt$，所以
+
+$$
+1=8\pi^2|C_{Jk}|^2\int_0^1 t^{J-k}(1-t)^{J+k}\,\mathrm dt
+=8\pi^2|C_{Jk}|^2\frac{(J-k)!(J+k)!}{(2J+1)!}.
+$$
+
+采用题中相位约定，得到
+
+$$
+\psi_{JJk}
+=i^J(-1)^{J-k}
+\sqrt{\frac{(2J+1)!}{8\pi^2(J+k)!(J-k)!}}\,
+e^{i(J\alpha+k\gamma)}
+\left(\cos\frac{\beta}{2}\right)^{J+k}
+\left(\sin\frac{\beta}{2}\right)^{J-k}.
+$$
+
+### 求任意 $M$ 的波函数
+
+$\hat J_-$ 与 $\hat J^2,\hat J_\zeta$ 对易，并使 $M$ 降低一单位。由 $\hat J_+\hat J_-=\hat J^2-\hat J_z(\hat J_z-1)$ 可求出降一次后的范数，因而
+
+$$
+\hat J_-\psi_{Jmk}=\sqrt{(J+m)(J-m+1)}\,\psi_{J,m-1,k}.
+$$
+
+从 $m=J$ 降到 $M$，所有归一化因子的乘积给出
+
+$$
+\psi_{JMk}
+=\sqrt{\frac{(J+M)!}{(2J)!(J-M)!}}\,
+(\hat J_-)^{J-M}\psi_{JJk}.
+$$
+
+还可把这一式写成只含普通导数的表达式。定义
+
+$$
+w_m(t)=t^{(m-k)/2}(1-t)^{(m+k)/2}.
+$$
+
+由于 $\partial_\beta\log w_m=m\cot\beta-k/\sin\beta$，每次降阶的径向算符满足
+
+$$
+\left(-\partial_\beta-m\cot\beta+\frac{k}{\sin\beta}\right)f_m
+=-\frac{1}{w_m}\partial_\beta(w_m f_m)
+=-\frac{1}{w_{m-1}}\frac{\mathrm d}{\mathrm dt}(w_m f_m).
+$$
+
+连续作用时，中间的 $w_m$ 因子逐次消去。记 $C_{Jk}$ 为上式最高权波函数的常数因子，结果为
+
+$$
+\psi_{JMk}
+=C_{Jk}(-1)^{J-M}\sqrt{\frac{(J+M)!}{(2J)!(J-M)!}}\,
+\frac{e^{i(M\alpha+k\gamma)}}{w_M(t)}
+\frac{\mathrm d^{\,J-M}}{\mathrm dt^{\,J-M}}
+\left(t^{J-k}(1-t)^{J+k}\right).
+$$
+
+式中 $t=0,1$ 处的值取连续极限。取 $M=J$ 时，导数阶数为零，立即还原最高权波函数。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. In order to obtain the $\psi_{JMK}$ as functions of the Eulerian angles $a, \beta, y$ , we must express in terms of them the operators of the angular momentum components along fixed axes $x, y, z$ . Since the operator of such a component along any axis is $-i\partial/\partial\phi$ , where $\phi$ is the angle of rotation about this axis, we can write
+
+$$
+\hat {J} _ {x} = - i \partial^ {2} \hat {\phi} _ {x}, \quad \hat {J} _ {y} = - i \partial^ {2} \partial \phi_ {y}, \quad \hat {J} _ {z} = - i \partial^ {2} \partial \phi_ {z},
+$$
+
+where $\phi_{z},\phi_{y},\phi_{z}$ are the angles of rotation about the corresponding axes. The derivatives with respect to these angles can be expressed in terms of those with respect to $\alpha ,\beta ,\gamma$ by noting that infinitesimal rotations are added like vectors along the axes of rotation. Figure 20 (§58) shows the directions of the vectors $\delta z,\delta \beta ,\delta y$ of the infinitesimal rotations in terms of Eulerian angles. Taking components along the fixed axes $x,y,z,$ we obtain for the angles of rotation about these axes
+
+$$
+\begin{array}{l} \delta \phi_ {x} = - \sin \alpha \delta \beta + \cos \alpha \sin \beta \delta \gamma , \\ \delta \phi_ {\nu} = \cos \alpha \delta \beta + \sin \alpha \sin \beta \delta \gamma , \\ \delta \phi_ {z} = \delta \alpha + \cos \beta \delta \gamma . \end{array}
+$$
+
+Hence, conversely,
+
+$$
+\delta \alpha = - \cot \beta \cos \alpha \delta \phi_ {x} - \cot \beta \sin \alpha \delta \phi_ {y} + \delta \phi_ {z},
+$$
+
+$$
+\delta \beta = - \sin \alpha \delta \phi_ {z} + \cos \alpha \delta \phi_ {y},
+$$
+
+$$
+\delta_ {\gamma} = \frac {\cos \alpha}{\sin \beta} \delta \phi_ {x} + \frac {\sin \alpha}{\sin \beta} \delta \phi_ {y}.
+$$
+
+From these expressions we find
+
+$$
+\hat {J} _ {\pi} = - i \left(- \cos \alpha \cot \beta \frac {\partial}{\partial \alpha} - \sin \alpha \frac {\partial}{\partial \beta} + \frac {\cos \alpha}{\sin \beta} \frac {\partial}{\partial \gamma}\right),
+$$
+
+$$
+\hat {J} _ {y} = - i \left(- \sin \alpha \cot \beta \frac {\hat {c}}{\hat {c} \alpha} + \cos \alpha \frac {\hat {c}}{\hat {c} \beta} + \frac {\sin \alpha}{\sin \beta} \frac {\partial}{\partial \gamma}\right),
+$$
+
+$$
+J _ {z} = - i \frac {\hat {c}}{\hat {c} \alpha}.
+$$
+
+When the operators $f_{\varepsilon} = -i\partial/\partial\alpha$ and $f_{\zeta} = -i\partial/\partial\gamma$ ( $\gamma$ being the angle of rotation about the $\zeta$ -axis) act on the function $\psi_{JMk}$ , they are replaced by $M$ and $k$ (the corresponding
+
+dependence of the wave function on the angles $x$ and $y$ is given by the factor $\exp (i\alpha M + iyk)$ Then
+
+$$
+\hat {J} = \hat {J} _ {1} + i \hat {J} _ {2} = e ^ {\prime \prime} \left(\frac {\hat {i}}{\hat {i} \beta} - M \cot \beta + \frac {k}{\sin \beta}\right),
+$$
+
+$$
+\hat {J} = \hat {J} _ {r} - i \hat {J} _ {g} = e ^ {- i x} \left(- \frac {\hat {c}}{\hat {c} \beta} - M \cot \beta + \frac {k}{\sin \beta}\right).
+$$
+
+The rest of the derivation is exactly as at the end of §28. We start from the equation $\hat{J}_{+}\psi_{JJk}=0$ , which is valid for the wave function with $M=J$ . Hence
+
+$$
+\bigg (\frac {\partial}{\partial \beta} - J \cot \beta + \frac {k}{\sin \beta} \bigg) \psi_ {J J k} = 0.
+$$
+
+The normalized solution of this equation is
+
+$$
+\begin{array}{r} \psi_ {J J k} = i ^ {J} (- 1) ^ {J - k} \left[ \frac {(2 J + 1) !}{2 (J + k) ! (J - k) !} \right] ^ {1 - \frac {1}{2}} (\cos \frac {1}{2} \beta) ^ {J \cdot k} (\sin \frac {1}{2} \beta) ^ {J - k} \times \\ \times \frac {e ^ {i (J \pi + k \gamma)}}{2 \pi}; \end{array}
+$$
+
+the normalization integral is an Euler beta function. This expression is in fact the same, apart from a phase factor, as
+
+$$
+\sqrt {\frac {2 J + 1}{8 \pi^ {2}}} D _ {k J} ^ {(J)} (\alpha , \beta , \gamma);
+$$
+
+cf. (58.26). The phase factor is chosen in accordance with the definition in (103.7).
+
+The wave functions with $M < J$ are then calculated by repeated application to $\psi_{JJK}$ of the formula
+
+$$
+\hat {J} \psi_ {J, M \cdot 1, k} = v [ J - M) (J + M + 1) ] \psi_ {J M k}.
+$$
+
+The final result is the same as (103.8), where the functions $D_{kM}^{(j)}$ are (58.10) and (58.11), and the symmetry properties (58.18) of these functions are to be taken into account.
+
+[Source: Quantum Mechanics, §103, Problem 1, English PDF pp. 432–433.]
+
+---

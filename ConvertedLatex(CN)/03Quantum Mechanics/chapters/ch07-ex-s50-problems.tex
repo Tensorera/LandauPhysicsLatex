@@ -1,0 +1,93 @@
+\archiveproblems{习题}
+
+% Source PDF p. 181
+1. 求\hyperref[fig:14]{图 14} 所示的势垒的透射系数: x < 0 时 \(U(x) = 0\), x > 0 时 \(U(x) = U_{0} - Fx\); 只需算出指数因子.
+
+\noindent \textbf{解:} 简单计算后给出下列结果:
+\begin{equation*}\archiveformula{D \sim \exp \left[ - \frac{4 \sqrt{2 m}}{3 \hbar F} (U_{0} - E)^{3 / 2} \right].}\end{equation*}
+
+2. 求一粒子(角动量等于零)逸出一球对称势阱的概率,该势阱当 \(r < r_{0}\) 时 \(U(r) = -U_{0}, r > r_{0}\) 时 \(U(r) = \frac{\alpha}{r}\) (\hyperref[fig:15]{图 15}).\footnote{这个问题首先由 \(\Gamma, \Phi, \Gamma_{\text{AMOBYM}}(1928)\) 以及由 R. W. Gurney 和 E. U. Condon(1929) 在关于放射性 \(\alpha\) 衰变的理论中讨论过.}
+
+\phantomsection\label{fig:14}\archiveimage{0.249}{p0181-0403.jpg}\archivecaption{\hyperref[fig:14]{图14}}
+
+\phantomsection\label{fig:15}\archiveimage{0.310}{p0181-0404.jpg}\archivecaption{\hyperref[fig:15]{图15}}
+
+\noindent \textbf{解:} 球对称问题可以归结为一维问题, 因此以前所得的公式可以直接应用. 我们有
+\begin{equation*}\archiveformula{w \sim \exp \left[ - \frac{2}{\hbar} \int_{r_{0}}^{\alpha / E} \sqrt{2 m \left(\frac{\alpha}{r} - E\right)} \mathrm{d} r \right].}\end{equation*}
+
+算出此积分,最后得
+\begin{equation*}\archiveformula{w \sim \exp \left\{- \frac{2 \alpha}{\hbar} \sqrt{\frac{2 m}{E}} \left[ \arccos \sqrt{\frac{E r_{0}}{\alpha}} - \sqrt{\frac{E r_{0}}{\alpha} \left(1 - \frac{E r_{0}}{\alpha}\right)} \right] \right\}.}\end{equation*}
+
+在 \(r_0 \to 0\) 的极限情形下，此式变成
+% Source PDF p. 182
+\begin{equation*}\archiveformula{w \sim \exp \left\{- \frac{\pi \alpha}{\hbar} \sqrt{\frac{2 m}{E}} \right\} = \exp \left\{- \frac{2 \pi \alpha}{\hbar v} \right\}.}\end{equation*}
+
+这个公式, 当指数幂很大即 \(\alpha / \hbar v >> 1\) 时可以适用. 这个条件和库仑场中的准经典运动条件 \eqref{eq:49.11} 式一致.
+
+3. 设 \(U(x)\) 由两个对称的势阱(\hyperref[fig:16]{图16}中的I和II)夹一个势垒所组成. 如果该势垒对粒子不可穿透, 则其能级对两个势阱相同, 相当于粒子在其中一个势阱
+
+中运动时所具有的那些能级. 势垒的可穿透这一事实, 使得以上的每个能级分裂成两个相邻能级, 对应于粒子同时在两个势阱中运动时的两种不同状态. 试求分裂宽度 [假定势场 \(U(x)\) 是准经典的].
+
+\noindent \textbf{解:}略去穿过势垒的概率, \(U(x)\) 场中的薛定谔方程的近似解可以采用准经典波函数 \(\psi_{0}(x)\),这个波函数描述在一个势阱中(譬如阱I)以某个能量 \(E_{0}\) 运动的粒子,它在该阱两侧指数式衰减; \(\psi_{0}(x)\) 假定是这样归一化
+
+\phantomsection\label{fig:16}\archiveimage{0.363}{p0182-0418.jpg}\archivecaption{\hyperref[fig:16]{图16}}
+
+的,使得 \(\psi_{0}^{2}\) 对阱 I 的积分等于 1. 计入小的透射概率以后,能级 \(E_{0}\) 分裂成 \(E_{1}\) 和 \(E_{2}\) 两能级,对应于这两个能级的正确零级近似波函数,是 \(\psi_{0}(x)\) 和 \(\psi_{0}(-x)\) 的对称和反对称组合:
+\begin{equation*}\archiveformula{\psi_{1} (x) = \frac{1}{\sqrt{2}} [ \psi_{0} (x) + \psi_{0} (- x) ], \quad \psi_{2} (x) = \frac{1}{\sqrt{2}} [ \psi_{0} (x) - \psi_{0} (- x) ].}\tag{1}\end{equation*}
+
+阱Ⅰ中， \(\psi_0(-x)\) 与 \(\psi_0(x)\) 相比小至可略；阱Ⅱ中则反之。故乘积 \(\psi_0(x)\psi_0(-x)\) 处处都小至可略。(1)式中的两个函数可这样归一化，使它们的平方值对阱Ⅰ加阱Ⅱ积分后都等于1。
+
+薛定谔方程为
+\begin{equation*}\archiveformula{\psi_{0}^{\prime \prime} + \frac{2 m}{\hbar^{2}} (E_{0} - U) \psi_{0} = 0, \quad \psi_{1}^{\prime \prime} + \frac{2 m}{\hbar^{2}} (E_{1} - U) \psi_{1} = 0,}\end{equation*}
+
+第一式乘以 \(\psi_{1}\) 第二式乘以 \(\psi_0\) 后，两式相减，然后对 \(\mathrm{dx}\) 从0到 \(\infty\) 积分. 考虑到 \(x = 0\) 时， \(\psi_{1} = \sqrt{2}\psi_{0}\) 和 \(\psi'_{1} = 0\) ，以及
+\begin{equation*}\archiveformula{\int_{0}^{\infty} \psi_{0} \psi_{1} \mathrm{d} x \approx \frac{1}{\sqrt{2}} \int_{0}^{\infty} \psi_{0}^{2} \mathrm{d} x = \frac{1}{\sqrt{2}},}\end{equation*}
+
+我们得
+\begin{equation*}\archiveformula{E_{1} - E_{0} = - \frac{\hbar^{2}}{m} \psi_{0} (0) \psi_{0}^{\prime} (0).}\end{equation*}
+
+同理,我们发现 \(E_{2}-E_{0}\) 具有相同的表式,但差一负号,故
+% Source PDF p. 183
+\begin{equation*}\archiveformula{E_{2} - E_{1} = \frac{2 \hbar^{2}}{m} \psi_{0} (0) \psi_{0}^{\prime} (0).}\end{equation*}
+
+根据\eqref{eq:47.1}式,以及\eqref{eq:48.3}式中系数C,我们有
+\begin{equation*}\archiveformula{\psi_{0} (0) = \sqrt{\frac{\omega}{2 \pi v_{0}}} \exp \left(- \frac{1}{\hbar} \int_{0}^{a} | p | \mathrm{d} x\right), \quad \psi_{0}^{\prime} (0) = \frac{m v_{0}}{\hbar} \psi_{0} (0),}\end{equation*}
+其中的 \(v_{0} = \sqrt{2(U_{0} - E_{0}) / m}\). 故
+\begin{equation*}\archiveformula{E_{2} - E_{1} = \frac{\omega \hbar}{\pi} \exp \left(- \frac{1}{\hbar} \int_{- a}^{a} | p | \mathrm{d} x\right).}\end{equation*}
+a 是对应于能量 \(E_{0}\) 的回点, 见\hyperref[fig:16]{图 16}.
+
+4. 粒子穿过一抛物势垒 \(U(x) = -\frac{1}{2} kx^2\) ，试求透射系数 \(D\) 的精确值（假定 \(D\) 不是很小）.(E.C.Kemble 1935)\footnote{此题之解也可应用到任一势垒 \(U(x)\) 顶点附近的透射，只要 \(U(x)\) 在极大值附近依赖于 \(x\) 的平方.}.
+
+\noindent \textbf{解:}不管 k 和 E 的数值如何,在足够大的 \(\left|x\right|\) 距离处运动是准经典的,该处的
+\begin{equation*}\archiveformula{p = \sqrt{2 m \left(E + \frac{1}{2} k x^{2}\right)} \approx x \sqrt{m k} + E \sqrt{\frac{m}{k}} \frac{1}{x}.}\end{equation*}
+
+薛定谔方程之解的渐近式为
+\begin{equation*}\archiveformula{\psi = \text{\text{常数}} \times \mathrm{e}^{\pm \frac{1}{2} \mathrm{i} \xi^{2}} \xi^{\pm \mathrm{i} \varepsilon - 1 / 2}}\end{equation*}
+其中引用了下列记号：
+\begin{equation*}\archiveformula{\xi = x \left(\frac{m k}{\hbar^{2}}\right)^{1 / 4}, \quad \varepsilon = \frac{E}{\hbar} \sqrt{\frac{m}{k}}.}\end{equation*}
+
+我们只对这样的解感兴趣: 当 \(x \to +\infty\) 时此解只含自左向右运动(已经越过势垒)的波. 我们令
+\begin{equation*}\archiveformula{x \longrightarrow \infty \text{\text{时}}, \psi = B \mathrm{e}^{\mathrm{i} \xi^{2 / 2}} \xi^{\mathrm{i} \varepsilon - 1 / 2},}\tag{1}\end{equation*}
+\begin{equation*}\archiveformula{x \longrightarrow -   \infty    \text{ \text{时} }, \psi = \mathrm{e}^{- \mathrm{i} \xi^{2} / 2} \big(-   \xi \big)^{- \mathrm{i} \varepsilon - 1 / 2} + A \mathrm{e}^{\mathrm{i} \xi^{2} / 2} \big(-   \xi \big)^{\mathrm{i} \varepsilon - 1 / 2}}\tag{2}\end{equation*}
+
+(2)式中的第一项代表入射波,第二项为反射波(波的行进方向是它的相位增加方向).A和B之间的关系可以从以下的事实出发求出,即\(ψ\)的渐近表式在\(ξ\)复变量平面上的足够远的整个区域内都是成立的.现在来考察函数(1)沿\(ξ\)上半平面内半径\(ρ\)很大的一个半圆周上的变化.
+
+\begin{equation*}\archiveformula{\xi = \rho e^{i \phi}, \quad i \xi^{2} = \rho^{2} (- \sin 2 \phi + i \cos 2 \phi).}\end{equation*}
+
+\(\phi\) 从0变到 \(\pi\). 绕此半圆的结果, 函数(1)变成(2)中的第二项, 具有系数
+\begin{equation*}\archiveformula{A = B \left(\mathrm{e}^{\mathrm{i} \pi}\right)^{\mathrm{i} \varepsilon - 1 / 2} = - \mathrm{i} B \mathrm{e}^{- \pi \varepsilon}.}\tag{3}\end{equation*}
+
+在路径的 \(\left(\frac{1}{2}\pi < \phi < \pi\right)\) 段内，模 \(|\mathrm{e}^{\mathrm{i}\xi^2 / 2}|\) 是指数式大量，此时(2)中第一项的指
+
+% Source PDF p. 184
+数式小量被丢掉①.
+
+按(2)中入射波所选的归一化,粒子数守恒条件为
+\begin{equation*}\archiveformula{\left| A \right|^{2} + \left| B \right|^{2} = 1,}\tag{4}\end{equation*}
+
+由(3)和(4)得到所求的透射系数
+\begin{equation*}\archiveformula{D = | B |^{2} = 1 / \left(1 + e^{- 2 \varepsilon \pi}\right),}\end{equation*}
+
+此式对任何 \(E\) 都成立，如果能量的绝对值很大并且是负的，则得 \(D \approx \mathrm{e}^{-2\pi |\varepsilon|}\) ，与\eqref{eq:50.5}式一致. 对 \(E > 0\) ，量
+\begin{equation*}\archiveformula{R = 1 - D = 1 / (1 + \mathrm{e}^{2 \pi \varepsilon})}\end{equation*}
+是势垒之上的反射系数.

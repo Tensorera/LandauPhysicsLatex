@@ -1,0 +1,63 @@
+\setcounter{section}{34}\section{粒子数可变的吉布斯分布}\label{sec:35}
+
+% Source PDF p. 106
+直到目前为止我们始终默认:物体中的粒子数是给定的常数.同时我们有意不提各个子系统之间实际上可以发生粒子交换这一事实. 换而言之, 子系统中的粒子数 \(N\) 不可避免地会在它的平均值附近涨落. 为了准确地表述这里的粒子数是什么意思, 我们把系统中被包围在一个确定体积内的部分称为子系统, 那么我们把 \(N\) 理解为处于该体积内的粒子数①.
+
+% Source PDF p. 107
+这样就产生了把吉布斯分布推广到粒子数可变的物体上的问题. 在这里, 我们只写出由相同粒子所组成的物体的公式; 如何进一步推广到含有不同粒子的系统上去是很显然的 (\hyperref[sec:85]{\S~85}).
+
+现在分布函数不仅与量子态的能量有关,而且还与物体中的粒子数 N 有关,并且能级 \(E_{nN}\) 本身在不同的 N 下当然也是不同的(该情况用角标 N 表明).物体包含 N 个粒子并且同时处于第 n 个状态的概率用 \(w_{nN}\) 表示.
+
+确定这个函数形式的方法与 \hyperref[sec:28]{\S~28} 中获得函数 \(w_{n}\) 的方法完全一样. 区别只在于: 介质的熵现在不仅是它的能量 \(E'\) 的函数, 而且也是其粒子数 \(N'\) 的函数, \(S' = S'(E', N')\). 把 \(E'\) 和 \(N'\) 写成 \(E' = E^{(0)} - E_{nN}\) 和 \(N' = N^{(0)} - N\) ( \(N\) 是物体中的粒子数, \(N^{(0)}\) 是整个闭合系统中给定的粒子总数, 它比 \(N\) 大得多), 根据 \eqref{eq:28.2}, 我们有
+\begin{equation*}\archiveformula{w_{n N} = \text{\text{常数}} \cdot \exp \{S^{\prime} (E^{(0)} - E_{n N}, N^{(0)} - N) \}}\end{equation*}
+
+(正如在 \hyperref[sec:28]{\S~28} 中一样, 把 \(\Delta E'\) 当成常数).
+
+其次，把 \(S'\) 按 \(E_{nN}\) 和 \(N\) 的幂次展开，而且仍然只保留到线性项. 把等式\eqref{eq:24.5}写成形式
+\begin{equation*}\archiveformula{\mathrm{d} S = \frac{\mathrm{d} E}{T} + \frac{P}{T} \mathrm{d} V - \frac{\mu}{T} \mathrm{d} N,}\end{equation*}
+
+由这个式子得出
+\begin{equation*}\archiveformula{\left(\frac{\partial S}{\partial E}\right)_{V, N} = \frac{1}{T}, \quad \left(\frac{\partial S}{\partial N}\right)_{E, V} = - \frac{\mu}{T}.}\end{equation*}
+
+因此，
+\begin{equation*}\archiveformula{S^{\prime} \left(E^{(0)} - E_{n N}, N^{(0)} - N\right) \approx S^{\prime} \left(E^{(0)}, N^{(0)}\right) - \frac{E_{n N}}{T} + \frac{\mu N}{T},}\end{equation*}
+
+并且根据平衡条件,物体和介质的化学势 \(\mu\) (正如温度一样)是相同的.
+
+这样,我们就得到分布函数的如下表达式:
+\begin{equation*}\archiveformula{w_{n N} = A \exp \frac{\mu N - E_{n N}}{T}.}\tag{35.1}\label{eq:35.1}\end{equation*}
+
+归一化常数 \(A\) 就像在 \hyperref[sec:31]{\S~31} 中那样可以用热力学量表示出来. 计算出物体的
+
+\archivenote{① 在 \hyperref[sec:28]{\S~28} 中推导吉布斯分布时, 我们所考虑的实质上正是在这种意义下的子系统: 从公式 \eqref{eq:28.2} 变换到 \eqref{eq:28.3}, 我们对熵进行微分时, 就认为物体的体积是恒定的 (因而介质体积也是恒定的).}
+
+% Source PDF p. 108
+熵，
+\begin{equation*}\archiveformula{S = - \left\langle \ln w_{n N} \right\rangle = - \ln A - \frac{\mu \bar{N}}{T} + \frac{\bar{E}}{T},}\end{equation*}
+由此得出
+\begin{equation*}\archiveformula{T \ln A = \bar{E} - T S - \mu \bar{N}.}\end{equation*}
+
+但是 \(\bar{E} - TS = F\) ，而差 \(F - \mu \bar{N}\) 是热力学势 \(\Omega\) 。因此， \(T \ln A = \Omega\) ，而且可以把\eqref{eq:35.1}改写成
+\begin{equation*}\archiveformula{w_{n N} = \exp \frac{\Omega + \mu N - E_{n N}}{T}.}\tag{35.2}\label{eq:35.2}\end{equation*}
+
+这就是粒子数可变情形的吉布斯分布的最后形式\footnote{这个分布有时称为巨正则分布.}.
+
+分布\eqref{eq:35.2}的归一化条件,要求把 \(w_{nN}\) 首先对所有的量子态(在给定的N下)然后对所有的N值求和的结果应当等于1:
+\begin{equation*}\archiveformula{\sum_{N} \sum_{n} w_{n N} = \mathrm{e}^{\Omega / T} \sum_{N} \left(\mathrm{e}^{\mu N / T} \sum_{n} \mathrm{e}^{- E_{n N} / T}\right) = 1.}\end{equation*}
+由此得到热力学势 \(\Omega\) 的如下表达式：
+\begin{equation*}\archiveformula{\Omega = - T \ln \sum_{N} \left[ e^{\mu N / T} \sum_{n} e^{- E_{n N} / T} \right].}\tag{35.3}\label{eq:35.3}\end{equation*}
+
+除了公式\eqref{eq:31.3}以外, 这个公式也可以用来计算具体物体的热力学量. 公式\eqref{eq:31.3}给出物体的自由能作为 T, N 和 V 的函数, 而公式\eqref{eq:35.3}给出物体的热力学势 \(\Omega\) 作为 \(T, \mu\) 和 V 的函数.
+
+在经典统计学中,我们写概率分布形如
+\begin{equation*}\archiveformula{\mathrm{d} w_{N} = \rho_{N} \mathrm{d} p^{(N)} \mathrm{d} q^{(N)},}\end{equation*}
+式中
+\begin{equation*}\archiveformula{\rho_{N} = (2 \pi \hbar)^{- s} \exp \frac{\Omega + \mu N - E_{N} (p , q)}{T}}\tag{35.4}\label{eq:35.4}\end{equation*}
+
+我们把变量 \(N\) 写成分布函数的角标；我们给相空间的体积元也写上同样的角标，以此强调：与每一个 \(N\) 值对应的有它自己的相空间（其维数为 \(2s\) ）。相应地， \(\Omega\) 的公式写成
+\begin{equation*}\archiveformula{\Omega = - T \ln \left\{\sum_{N} e^{\mu N / T} \int^{\prime} e^{- E_{N} (p, q) / T} d \Gamma_{N} \right\}.}\tag{35.5}\label{eq:35.5}\end{equation*}
+
+最后, 我们讨论一下在这里推导出的粒子数可变情形的吉布斯分布\eqref{eq:35.2}与此前的分布\eqref{eq:31.1}之间的关系. 首先很明显, 在确定物体所有的统计性质(除了物体中粒子总数的涨落以外)时, 这两种分布完全等效. 忽略粒子数 \(N\) 的涨落,我们就得到 \(\Omega +\mu N = F\),分布\eqref{eq:35.2}与\eqref{eq:31.1}也就完全一致了.分布\eqref{eq:31.1}和\eqref{eq:35.2}之间的关系在一定意义下类似于微正则分布和正则分布之间的关系.用微正则分布描述子系统相当于忽略它的总能量的涨落;而正则分布在它的通常形式\eqref{eq:31.1}下则考虑了这种涨落.但是,后者没有考虑到粒子数的涨落,可以说,它是“相对于粒子数的微正则分布”.而分布\eqref{eq:35.2}无论对能量或是对粒子数都是“正则的”.
+
+% Source PDF p. 109
+因此,所有这三种分布——微正则分布和两种形式的吉布斯分布,对于确定物体的热力学性质来说原则上都适用.从这种观点来看,区别只在于数学上的方便程度.实际上,微正则分布是最不方便的,而且从来不用于这个目的.最方便的通常是粒子数可变的吉布斯分布.

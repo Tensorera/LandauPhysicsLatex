@@ -1,0 +1,57 @@
+## 题面
+
+> [中文第 3 卷 · §100 · 第 2 题 · 原书 PDF 第 378 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch13-ex-s100-problems.tex) / [英文第 3 卷 · §100 · 第 2 题 · 原书 PDF 第 416 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch13-ex-s100-problems.tex)
+
+求水分子 $\mathrm{H}_2\mathrm{O}$ 的简正振动按点群不可约表示的分类。分子为弯曲构型，如图 42 所示。
+
+![原书图 42](<../../../../ConvertedLatex(CN)/03Quantum Mechanics/images/p0378-0855.jpg>)
+
+## 解答
+
+### 解题思路
+
+先把分子平面和另一个竖直镜面区分开，再从九维原子位移中扣除整体平动和转动。两个镜面的特征标可以区分全对称振动和交换两个氢原子时变号的振动。
+
+### 计算振动特征标
+
+取 $z$ 轴为二重轴，即键角的平分线，取 $xz$ 为分子平面。$C_2$ 绕 $z$ 轴转 $180^\circ$，交换两个氢原子。$\sigma_v$ 是对 $xz$ 平面的反射，固定三个原子。$\sigma_v'$ 是对 $yz$ 平面的反射，也交换两个氢原子。令 $R$ 为普通矢量的变换矩阵，扣除极矢量平动和轴矢量转动后，
+$$
+\chi_{\mathrm{振}}=(N_{\mathrm{fix}}-1-\det R)\operatorname{tr}R.
+$$
+
+| 量 | $1$ | $C_2$ | $\sigma_v$ | $\sigma_v'$ |
+|---|---:|---:|---:|---:|
+| $N_{\mathrm{fix}}$ | 3 | 1 | 3 | 1 |
+| $\operatorname{tr}R$ | 3 | $-1$ | 1 | 1 |
+| $\chi_{\mathrm{位移}}$ | 9 | $-1$ | 3 | 1 |
+| $\chi_{\mathrm{振}}$ | 3 | 1 | 3 | 1 |
+
+### 确定三个简正振动
+
+在上述轴约定下，$A_1$ 和 $B_1$ 的特征标分别为 $(1,1,1,1)$ 和 $(1,-1,1,-1)$。振动特征标满足
+$$
+(3,1,3,1)=2(1,1,1,1)+(1,-1,1,-1),
+\qquad
+\Gamma_{\mathrm{振}}=2A_1\oplus B_1.
+$$
+键角的变化量和两个 $\mathrm{O-H}$ 键长变化量之和都属于 $A_1$，它们张成对称伸缩和弯曲所在的子空间。两个键长变化量之差属于 $B_1$，对应反对称伸缩。三个模式均无对称性要求的简并。若取 $yz$ 为分子平面，反对称伸缩的标签会随轴约定改为 $B_2$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The symmetry group is $C_{10}$ . The transformation $C_2$ leaves the O atom fixed; the transformation $\sigma_0$ (a reflection in the plane of the molecule) leaves all three atoms fixed;
+
+[Illustration, English PDF p. 417]
+
+the reflection $\sigma_{v}^{\prime}$ leaves only the O atom fixed. The characters of the total vibrational representation are
+
+$$
+\begin{array}{c c c c} E & C _ {2} & \sigma_ {e} & \sigma_ {e} ^ {\prime} \\ \hline 3 & 1 & 3 & 1 \end{array} .
+$$
+
+This representation divides into the irreducible representations $2A_{1}, 1B_{1}$ , i.e. there are two totally symmetric vibrations and one with the symmetry given by the representation $B_{1}$ ; all the frequencies are simple. Fig. 42 shows the corresponding normal vibrations.
+
+[Source: Quantum Mechanics, §100, Problem 2, English PDF pp. 416–417.]
+
+---

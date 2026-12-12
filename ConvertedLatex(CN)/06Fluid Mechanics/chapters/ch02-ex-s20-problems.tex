@@ -1,0 +1,109 @@
+\archiveproblems{习题}
+
+% Source PDF p. 87
+1. 设半径为 \(R_{1}, R_{2} (R_{2} > R_{1})\) 的两个同心球面之间充满流体, 球面分别以角速度 \(\Omega_{1}\) 和 \(\Omega_{2}\) 绕不同的直径匀速旋转, 求流体的运动 (雷诺数 \(\Omega_{1}R_{1}^{2}/\nu,\allowbreak \Omega_{2}R_{2}^{2}/\nu\) 远小于 1).
+
+\noindent \textbf{解:} 因为方程是线性的, 所以两个旋转球面之间的运动可以视为两个运动的叠加, 它们分别对应一个球面静止而另一个球面旋转的情况. 首先令 \(\Omega_{2} = 0\), 即只让内球面旋转. 自然可以预料, 每一点的流体速度都指向圆心位于旋转轴的一个圆的切线方向, 该圆所在平面垂直于旋转轴. 但根据相对于旋转轴的对称性, 沿这个方向的压强梯度为零. 所以, 运动方程 \eqref{eq:20.1} 化为
+\begin{equation*}\archiveformula{\Delta \boldsymbol{v} = 0.}\end{equation*}
+
+角速度矢量 \(\Omega_{1}\) 是轴矢量。进行像正文那样的讨论，结果表明，可以寻求以下形式的速度：
+\begin{equation*}\archiveformula{\boldsymbol{v} = \operatorname{rot} [ \Omega_{1} f (r) ] = \nabla f \times \Omega_{1}.}\end{equation*}
+
+于是, 运动方程给出 \(\operatorname{grad} \Delta f \times \Omega_1 = 0\). 因为矢量 \(\operatorname{grad} \Delta f\) 指向径矢方向, 并且对于给定的 \(\Omega_1\) 和任意的 \(r\), 矢量积 \(r \times \Omega_1\) 不可能等于零, 所以应有 \(\operatorname{grad} \Delta f = 0\), 从而
+\begin{equation*}\archiveformula{\Delta f = \text{ const }  .}\end{equation*}
+
+积分后得
+\begin{equation*}\archiveformula{f = a r^{2} + \frac{b}{r}, \quad \boldsymbol{v} = \left(\frac{b}{r^{3}} - 2 a\right) \symbf{\Omega}_{1} \times \boldsymbol{r}.}\end{equation*}
+
+\archivenote{① 见: Proudman I., Pearson J. R. J. Fluid Mech., 1957, 2: 237.}
+
+\archivenote{② 理论上, 上述阻力公式仅在 \(Re \ll 1\) 时成立. 实验表明, 斯托克斯公式 \eqref{eq:20.14} 直到 \(Re = 1\) 时仍有不错的表现, 奥森公式 \eqref{eq:20.18} 的适用范围更大一些, 但上面提到的下一级近似公式反而不如前者. 值得指出的是, 廖世俊利用由他提出的同伦分析方法成功解决了球体定常绕流问题 (不局限于低雷诺数情况), 所得 10 级近似阻力公式直到 \(Re = 15\) 时仍符合实验结果. 参阅: Liao S.J. Int. J. Non-Linear Mech., 2002, 37: 1; Liao S.J. Beyond Perturbation: Introduction to the Homotopy Analysis Method. Boca Raton: Chapman \& Hall/CRC, 2003 (廖世俊. 超越摄动: 同伦分析方法导论. 陈晨, 徐航译. 北京: 科学出版社, 2006). ——译者}
+
+% Source PDF p. 88
+常量 \(a\) 和 \(b\) 由以下条件确定：当 \(r = R_{2}\) 时 \(\pmb{v} = 0\) ，当 \(r = R_{1}\) 时 \(\pmb{v} = \pmb{u}\) ，其中 \(\pmb{u} = \pmb{\Omega}_1\times \pmb{r}\) 是旋转球面各点的速度.结果得
+\begin{equation*}\archiveformula{\boldsymbol{v} = \frac{R_{1}^{3} R_{2}^{3}}{R_{2}^{3} - R_{1}^{3}} \left(\frac{1}{r^{3}} - \frac{1}{R_{2}^{3}}\right) \symbf{\Omega}_{1} \times \boldsymbol{r}.}\end{equation*}
+
+流体中的压强是常量 \((p = p_0)\). 当外球面旋转而内球面静止时 \((\Omega_1 = 0)\), 类似地得到
+\begin{equation*}\archiveformula{\boldsymbol{v} = \frac{R_{1}^{3} R_{2}^{3}}{R_{2}^{3} - R_{1}^{3}} \left(\frac{1}{R_{1}^{3}} - \frac{1}{r^{3}}\right) \symbf{\Omega}_{2} \times \boldsymbol{r}.}\end{equation*}
+
+在两个球面都旋转的一般情况下, 我们有
+\begin{equation*}\archiveformula{\boldsymbol{v} = \frac{R_{1}^{3} R_{2}^{3}}{R_{2}^{3} - R_{1}^{3}} \left[ \left(\frac{1}{r^{3}} - \frac{1}{R_{2}^{3}}\right) \symbf{\Omega}_{1} \times \boldsymbol{r} + \left(\frac{1}{R_{1}^{3}} - \frac{1}{r^{3}}\right) \symbf{\Omega}_{2} \times \boldsymbol{r} \right].}\end{equation*}
+
+如果根本没有外球面 \((R_{2} = \infty, \Omega_{2} = 0)\), 即如果只有一个半径为 \(R\) 的球体在无界流体区域中旋转, 则
+\begin{equation*}\archiveformula{\boldsymbol{v} = \frac{R^{3}}{r^{3}} \symbf{\Omega} \times \boldsymbol{r}.}\end{equation*}
+
+我们来计算这种情况下作用于球体的摩擦力矩. 取球面坐标, 其极轴沿 \(\Omega\), 则
+\begin{equation*}\archiveformula{v_{r} = v_{\theta} = 0, \quad v_{\varphi} = v = \frac{R^{3} \Omega}{r^{2}} \sin \theta .}\end{equation*}
+
+作用于单位面积球面的摩擦力等于
+\begin{equation*}\archiveformula{\sigma_{r \varphi}^{\prime} = \eta \left. \left(\frac{\partial v}{\partial r} - \frac{v}{r}\right) \right|_{r = R} = - 3 \eta \Omega \sin \theta .}\end{equation*}
+
+作用于球体的总摩擦力矩是
+\begin{equation*}\archiveformula{M = \int_{0}^{\pi} \sigma_{\tau \varphi}^{\prime} R \sin \theta \cdot 2 \pi R^{2} \sin \theta \mathrm{d} \theta ,}\end{equation*}
+
+于是
+\begin{equation*}\archiveformula{M = - 8 \pi \eta R^{3} \Omega .}\end{equation*}
+
+如果没有内球面, 则 \(\pmb{v} = \pmb{\Omega}_{2} \times \pmb{r}\), 即流体只是作为一个整体与包围着它的球面一起旋转.
+
+2. 求黏度为 \(\eta'\) 的球形液滴在重力作用下在黏度为 \(\eta\) 的流体中的运动速度 (W. 鲁布钦斯基, 1911).
+
+\noindent \textbf{解:} 我们使用使液滴静止的坐标系. 对于液滴外面的流体, 我们仍然寻求方程 \eqref{eq:20.5} 的形如 \eqref{eq:20.6} 的解, 于是速度的形式为 \eqref{eq:20.7}. 在液滴内部, 应当寻求在 \(r = 0\) 处没有奇点的解 (并且用于确定速度的 \(f\) 的二阶导数在此处也应当是有限的). 这样的通解是
+\begin{equation*}\archiveformula{f = \frac{A}{4} r^{2} + \frac{B}{8} r^{4},}\end{equation*}
+
+相应速度为
+\begin{equation*}\archiveformula{\boldsymbol{v} = - A \boldsymbol{u} + B r^{2} [ \boldsymbol{n} (\boldsymbol{u} \cdot \boldsymbol{n}) - 2 \boldsymbol{u} ].}\end{equation*}
+
+% Source PDF p. 89
+在球面上\footnote{可以不考虑运动过程中液滴形状的变化, 因为这种变化是更高阶小量所引起的效应. 但为使运动液滴事实上是球形的, 液滴边界上的表面张力必须超过压强不均匀分布所引起的力, 后者倾向于破坏液滴的球形形状. 这意味着, 应有 \(\eta u / R \ll \alpha / R\) ( \(\alpha\) 是表面张力系数). 把 \(u \sim R^2 g\rho / \eta\) 代入, 得到}应当成立以下条件. 液滴外的速度 \(v^{(e)}\) 和液滴内的速度 \(v^{(i)}\) 的法向分量应当等于零:
+\begin{equation*}\archiveformula{v_{r}^{(i)} = v_{r}^{(e)} = 0;}\end{equation*}
+
+切向速度分量应当连续：
+\begin{equation*}\archiveformula{v_{\theta}^{(i)} = v_{\theta}^{(e)};}\end{equation*}
+
+应力张量的分量 \(\sigma_{r\theta}\) 也应当连续：
+\begin{equation*}\archiveformula{\sigma_{\tau \theta}^{(\mathrm{i})} = \sigma_{r \theta}^{(\mathrm{e})}}\end{equation*}
+
+(可以不写出应力张量的分量 \(\sigma_{rr}\) 彼此相等的条件——虽然由此可以确定所求的速度 \(u\), 但采用下面给出的方法求 \(u\) 更为简单). 从上述四个条件得到关于常量 \(a, b, A, B\) 的四个方程, 它们的解给出
+\begin{equation*}\archiveformula{a = R \frac{2 \eta + 3 \eta^{\prime}}{4 (\eta + \eta^{\prime})}, \quad b = R^{3} \frac{\eta^{\prime}}{4 (\eta + \eta^{\prime})}, \quad A = - B R^{2} = \frac{\eta}{2 (\eta + \eta^{\prime})}.}\end{equation*}
+
+对于阻力, 根据 (20.14a) 得到
+\begin{equation*}\archiveformula{F = 2 \pi u \eta R \frac{2 \eta + 3 \eta^{\prime}}{\eta + \eta^{\prime}}.}\end{equation*}
+
+当 \(\eta' \to \infty\) 时 (对应于固体球), 此公式化为斯托克斯公式. 在 \(\eta' \to 0\) (气泡) 的极限情况下得到
+\begin{equation*}\archiveformula{\boldsymbol{F} = 4 \pi u \eta R,}\end{equation*}
+即阻力是固体球所受阻力的 2/3.
+
+让 \(F\) 等于作用在液滴上的重力 \(4\pi R^{3}(\rho - \rho') g / 3^{②}\), 我们求出
+\begin{equation*}\archiveformula{u = \frac{2 R^{2} g (\rho - \rho^{\prime}) (\eta + \eta^{\prime})}{3 \eta (2 \eta + 3 \eta^{\prime})}.}\end{equation*}
+
+3. 两个平行的平面圆盘 (直径为 \(R\) ) 相距很近, 一个位于另一个上方, 其间充满流体. 两盘以恒定的相对速度 \(u\) 互相靠近, 从而排开流体. 求圆盘所受的阻力 (O. Reynolds).
+
+\noindent \textbf{解:} 取柱面坐标, 原点位于下盘中心 (设下盘静止不动). 流动是轴对称的, 又因为流体层很薄, 所以流动主要沿径向进行 \((v_{z} \ll v_{r})\), 并且 \(\partial v_{r} / \partial r \ll \partial v_{r} / \partial z\). 于是, 运动方程化为以下形式:
+\begin{equation*}\archiveformula{\eta \frac{\partial^{2} v_{r}}{\partial z^{2}} = \frac{\partial p}{\partial r}, \quad \frac{\partial p}{\partial z} = 0,}\tag{1}\end{equation*}
+\begin{equation*}\archiveformula{\frac{1}{r} \frac{\partial(r v_{r})}{\partial r} + \frac{\partial v_{z}}{\partial z} = 0,}\tag{2}\end{equation*}
+
+\archivenote{\(R \ll \sqrt{\frac{\alpha}{\rho g}}.\)}
+
+\archivenote{② 这一项通常称为表观重力, 其中考虑了浮力的影响. ——译者}
+
+% Source PDF p. 90
+而边界条件为
+
+在 \(z = 0\) 处： \(v_{r} = v_{z} = 0,\)
+
+在 \(z = h\) 处： \(v_{r} = 0, v_{z} = -u,\)
+
+在 \(r = R\) 处： \(p = p_0\)
+
+(h 是圆盘之间的距离, \(p_{0}\) 是外界压强). 从方程 (1) 求出
+\begin{equation*}\archiveformula{v_{r} = \frac{1}{2 \eta} \frac{\partial p}{\partial r} z (z - h).}\end{equation*}
+
+把方程 (2) 对 \(z\) 积分, 得
+\begin{equation*}\archiveformula{u = \frac{1}{r} \frac{\mathrm{d}}{\mathrm{d} r} \int_{0}^{h} r v_{r} \mathrm{d} z = - \frac{h^{3}}{12 \eta r} \frac{\mathrm{d}}{\mathrm{d} r} \left(r \frac{\mathrm{d} p}{\mathrm{d} r}\right),}\end{equation*}
+
+从而
+\begin{equation*}\archiveformula{p = p_{0} + \frac{3 \eta u}{h^{3}} (R^{2} - r^{2}).}\end{equation*}
+
+一个圆盘所受的总阻力等于
+\begin{equation*}\archiveformula{F = \frac{3 \pi \eta u R^{4}}{2 h^{3}}.}\end{equation*}

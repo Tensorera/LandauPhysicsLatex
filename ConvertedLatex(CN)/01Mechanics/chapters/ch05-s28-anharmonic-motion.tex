@@ -1,0 +1,81 @@
+\setcounter{section}{27}\section{非简谐振动}\label{sec:28}
+
+% Source PDF p. 101
+此前讨论的整个微振动理论建立在系统的势能和动能分别用坐标和速度展开并仅保留到它们的二阶项的基础上,这时运动方程是线性的,在这种近似下研究线性振动.尽管在振幅足够小的条件下这种近似是合理的,然而,考虑更高阶的近似(称为非简谐振动或者非线性振动)会出现运动的某些次要的,但定性来看完全不同的性质.
+
+我们将拉格朗日函数展开至3阶项.这时势能中出现坐标 \(x_{i}\) 的3阶项，在动能中出现速度和坐标的形如 \(\dot{x}_i\dot{x}_kx_l\) 的乘积项.与表达式\eqref{eq:23.3}的这种差别是由于在函数 \(a_{ik}(q)\) 的展开式中保留了 \(x\) 的一阶项.于是，拉格朗日函数的形式为
+\begin{equation*}\archiveformula{L = \frac{1}{2} \sum_{i, k} \left(m_{i k} \dot{x}_{i} \dot{x}_{k} - k_{i k} x_{i} x_{k}\right) + \frac{1}{2} \sum_{i, k, l} n_{i k l} \dot{x}_{i} \dot{x}_{k} x_{l} - \frac{1}{3} \sum_{i, k, l} l_{i k l} x_{i} x_{k} x_{l},}\tag{28.1}\label{eq:28.1}\end{equation*}
+其中 \(n_{ikl}, l_{ikl}\) 是新的常系数.
+
+如果从任意坐标 \(x_{i}\) 变换到线性近似下的简正坐标 \(Q_{\alpha}\) ，则由于变换是线性的，\eqref{eq:28.1}的第3和第4个和变为类似的和，其中坐标 \(\dot{x}_{i}\) 和速度 \(\dot{x}_{i}\) 将被 \(Q_{\alpha}\) 和 \(\dot{Q}_{\alpha}\) 代替。我们将这些新的和的系数用 \(\lambda_{\alpha \beta \gamma}\) 和 \(\mu_{\alpha \beta \gamma}\) 表示，拉格朗日函数可写成
+\begin{equation*}\archiveformula{L = \frac{1}{2} \sum_{\alpha} \left(\dot{Q}_{\alpha}^{2} - \omega_{\alpha}^{2} Q_{\alpha}^{2}\right) + \frac{1}{2} \sum_{\alpha , \beta , \gamma} \lambda_{\alpha \beta \gamma} \dot{Q}_{\alpha} \dot{Q}_{\beta} Q_{\gamma} - \frac{1}{3} \sum_{\alpha , \beta , \gamma} \mu_{\alpha \beta \gamma} Q_{\alpha} Q_{\beta} Q_{\gamma}.}\tag{28.2}\label{eq:28.2}\end{equation*}
+
+我们不想完整地写出由这个拉格朗日函数导出的运动方程.这些方程的重要特点是它们具有形式
+\begin{equation*}\archiveformula{\ddot{Q}_{\alpha} + \omega_{\alpha}^{2} Q_{\alpha} = f_{\alpha} (Q, \dot{Q}, \ddot{Q}),}\tag{28.3}\label{eq:28.3}\end{equation*}
+其中 \(f_{\alpha}\) 是坐标 \(Q\) 及其对时间导数的二次齐次函数.
+
+利用逐阶近似的方法,我们求这些方程的如下形式的解:
+\begin{equation*}\archiveformula{Q_{\alpha} = Q_{\alpha}^{(1)} + Q_{\alpha}^{(2)},}\tag{28.4}\label{eq:28.4}\end{equation*}
+其中 \(Q_{\alpha}^{(2)} \ll Q_{\alpha}^{(1)}\) ，函数 \(Q_{\alpha}^{(1)}\) 满足“无扰”方程
+\begin{equation*}\archiveformula{\ddot{Q}_{\alpha}^{(1)} + \omega_{\alpha}^{2} Q_{\alpha}^{(1)} = 0,}\end{equation*}
+即为通常的简谐振动
+\begin{equation*}\archiveformula{Q_{\alpha}^{(1)} = a_{\alpha} \cos (\omega_{\alpha} t + \alpha_{\alpha}).}\tag{28.5}\label{eq:28.5}\end{equation*}
+
+在高一阶近似中, 在\eqref{eq:28.3}右端只保留到二阶项, 可得 \(Q_{\alpha}^{(2)}\) 的方程
+\begin{equation*}\archiveformula{\ddot{Q}_{\alpha}^{(2)} + \omega_{\alpha}^{2} Q_{\alpha}^{(2)} = f_{\alpha} (Q^{(1)}, \dot{Q}^{(1)}, \ddot{Q}^{(1)}),}\tag{28.6}\label{eq:28.6}\end{equation*}
+其中右端应该代入\eqref{eq:28.5}.结果我们得到线性非齐次微分方程,其右端可以变换
+
+% Source PDF p. 102
+为简单周期函数之和.例如
+\begin{equation*}\archiveformula{\begin{array}{c} \boldsymbol{Q}_{\alpha}^{(1)} \boldsymbol{Q}_{\beta}^{(1)} = a_{\alpha} a_{\beta} \cos (\omega_{\alpha} t + \alpha_{\alpha}) \cos (\omega_{\beta} t + \alpha_{\beta}) \\ = \frac{1}{2} a_{\alpha} a_{\beta} \left\{\cos [ (\omega_{\alpha} + \omega_{\beta}) t + \alpha_{\alpha} + \alpha_{\beta} ] + \cos [ (\omega_{\alpha} - \omega_{\beta}) t + \alpha_{\alpha} - \alpha_{\beta} ] \right\}. \end{array}}\end{equation*}
+
+于是方程\eqref{eq:28.6}右端包含相应于频率为系统固有频率之和、之差的振动的项.我们所寻找的这些方程的解应该是包含同样周期性因子的形式.因此,我们断定,在二阶近似中,在频率为 \(\omega_{\alpha}\) 的简正振动上叠加了频率为
+\begin{equation*}\archiveformula{\omega_{\alpha} \pm \omega_{\beta}}\tag{28.7}\label{eq:28.7}\end{equation*}
+
+(也包括倍频 \(2\omega_{\alpha}\) 和零频, 零频相应于常数位移) 的另外一些振动. 这些频率称为组合频率. 组合振动的振幅正比于相应的简正振动的振幅之积 \(a_{\alpha}a_{\beta}\) (或者平方 \(a_{\alpha}^{2}\) ).
+
+在更高阶近似中,当拉格朗日函数的展开式中包含更多的项时,出现的组合频率是更多频率 \(\omega_{\alpha}\) 的和与差,此外还会出现一个新现象.
+
+在3阶近似的组合频率中出现与原频率 \(\omega_{\alpha}\) 相同的频率 \(\omega_{\alpha} (= \omega_{\alpha} + \omega_{\beta} - \omega_{\beta})\) 。在应用上述方法时，运动方程右端将有共振项，导致方程的解中出现振幅随时间增长的项。但是，从物理角度显然可知，没有外部能量来源的封闭系统不可能自己增大振动强度。
+
+事实上，在高阶近似中基频 \(\omega_{\alpha}\) 与出现在势能二次表达式中的“无扰”值 \(\omega_{\alpha}^{(0)}\) 相比发生了变化.在解中出现随时间增长项，是因为下面类型的展开式
+\begin{equation*}\archiveformula{\cos \left(\omega_{\alpha}^{(0)} + \Delta \omega_{\alpha}\right) t \approx \cos \left(\omega_{\alpha}^{(0)} t\right) - t \Delta \omega_{\alpha} \sin \left(\omega_{\alpha}^{(0)} t\right)}\end{equation*}
+
+在 t 足够大时,显然不合理.
+
+因此，在研究下一阶近似时，逐阶近似方法必须需改，要使出现在解中的周期性因子，从开始就包含准确的而不是近似的频率。求解运动方程并要求事实上不出现共振项可以确定频率必要的改变。
+
+我们以一个自由度的非简谐振动为例介绍这种方法,将拉格朗日函数写成
+\begin{equation*}\archiveformula{L = \frac{m \dot{x}^{2}}{2} - \frac{m \omega_{0}^{2}}{2} x^{2} - \frac{m \alpha}{3} x^{3} - \frac{m \beta}{4} x^{4}.}\tag{28.8}\label{eq:28.8}\end{equation*}
+
+相应的运动方程为
+\begin{equation*}\archiveformula{\ddot{x} + \omega_{0}^{2} x = - \alpha x^{2} - \beta x^{3}.}\tag{28.9}\label{eq:28.9}\end{equation*}
+
+我们将寻求级数形式的逐阶近似解
+\begin{equation*}\archiveformula{x = x^{(1)} + x^{(2)} + x^{(3)},}\end{equation*}
+
+并且
+\begin{equation*}\archiveformula{x^{(1)} = a \cos \omega t}\tag{28.10}\label{eq:28.10}\end{equation*}
+
+中精确的 \(\omega\) 将在后面以级数形式 \(\omega = \omega_{0} + \omega^{(1)} + \omega^{(2)} + \cdots\) 求解出来（适当选择初始时刻，总可以使 \(x^{(1)}\) 中的初相等于零）。但是这时方程\eqref{eq:28.9}不是很方便，这是因为代入\eqref{eq:28.10}后，方程的左端不是严格等于零。所以我们预先将该方程写
+
+% Source PDF p. 103
+成等价形式
+\begin{equation*}\archiveformula{\frac{\omega_{0}^{2}}{\omega^{2}} \ddot{x} + \omega_{0}^{2} x = - \alpha x^{2} - \beta x^{3} - \left(1 - \frac{\omega_{0}^{2}}{\omega^{2}}\right) \ddot{x}.}\tag{28.11}\label{eq:28.11}\end{equation*}
+
+此处假设 \(x = x^{(1)} + x^{(2)},\omega = \omega_0 + \omega^{(1)}\) ，略去二阶以上的小量项，可得 \(x^{(2)}\) 的方程
+\begin{equation*}\archiveformula{\begin{array}{r l} \ddot{x}^{(2)} + \omega_{0}^{2} x^{(2)} & = - \alpha a^{2} \cos^{2} \omega t + 2 \omega_{0} \omega^{(1)} a \cos \omega t \\ & = - \frac{\alpha a^{2}}{2} - \frac{\alpha a^{2}}{2} \cos (2 \omega t) + 2 \omega_{0} \omega^{(1)} a \cos \omega t. \end{array}}\end{equation*}
+
+等式右端无共振项的条件容易给出 \(\omega^{(1)}=0\) ，这与本节开始所讲的二阶近似方法一致。然后，用通常的方法求解非齐次线性方程可得
+\begin{equation*}\archiveformula{x^{(2)} = - \frac{\alpha a^{2}}{2 \omega_{0}^{2}} + \frac{\alpha a^{2}}{6 \omega_{0}^{2}} \cos (2 \omega t).}\tag{28.12}\label{eq:28.12}\end{equation*}
+
+进一步,在\eqref{eq:28.11}中假设 \(x = x^{(1)} + x^{(2)} + x^{(3)}\), \(\omega = \omega_{0} + \omega^{(2)}\), 可得 \(x^{(3)}\) 的方程
+\begin{equation*}\archiveformula{\ddot{x}^{(3)} + \omega_{0}^{2} x^{(3)} = - 2 \alpha x^{(1)} x^{(2)} - \beta x^{(1) 3} + 2 \omega_{0} \omega^{(2)} x^{(1)}}\end{equation*}
+或者将该方程右端代入\eqref{eq:28.10}和\eqref{eq:28.12}，经过简单的变换得
+\begin{equation*}\archiveformula{\ddot{x}^{(3)} + \omega_{0}^{2} x^{(3)} = - a^{3} \left[ \frac{\beta}{4} + \frac{\alpha^{2}}{6 \omega_{0}^{2}} \right] \cos (3 \omega t) + a \left[ 2 \omega_{0} \omega^{(2)} + \frac{5 a^{2} \alpha^{2}}{6 \omega_{0}^{2}} - \frac{3}{4} a^{2} \beta \right] \cos \omega t.}\end{equation*}
+
+令共振因子 \(\cos\omega t\) 的系数等于零, 可得对基频的修正量
+\begin{equation*}\archiveformula{\omega^{(2)} = \left(\frac{3 \beta}{8 \omega_{0}} - \frac{5 \alpha^{2}}{12 \omega_{0}^{3}}\right) a^{2},}\tag{28.13}\label{eq:28.13}\end{equation*}
+
+它正比于振动振幅的平方.于是,3阶组合振动为
+\begin{equation*}\archiveformula{x^{(3)} = \frac{a^{3}}{16 \omega_{0}^{2}} \left(\frac{\alpha^{2}}{3 \omega_{0}^{2}} + \frac{\beta}{2}\right) \cos (3 \omega t).}\tag{28.14}\label{eq:28.14}\end{equation*}

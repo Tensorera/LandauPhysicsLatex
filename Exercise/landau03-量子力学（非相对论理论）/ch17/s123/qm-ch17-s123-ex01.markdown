@@ -1,0 +1,120 @@
+## 题面
+
+> [中文第 3 卷 · §123 · 第 1 题 · 原书 PDF 第 475 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch17-ex-s123-problems.tex) / [英文第 3 卷 · §123 · 第 1 题 · 原书 PDF 第 521 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch17-ex-s123-problems.tex)
+
+在二维情形下，用相移表示散射振幅。势场为 $U=U(\rho)$，其中 $\rho=\sqrt{x^2+z^2}$，入射粒子流沿 $z$ 轴正方向。
+
+## 解答
+
+### 解题思路
+
+沿垂直于散射平面的 $y$ 轴分解角动量，把每个角向分量的径向波拆成入射和出射两部分。令入射柱面波与平面波展开中的入射部分完全匹配，剩下的出射波系数便是散射振幅的各个傅里叶分量。
+
+### 由入射波匹配确定散射振幅
+
+设 $\varphi$ 为散射方向与 $z$ 轴的有向夹角，$k$ 为入射波数。采用题中解答所用的柱面波相位约定，远处的渐近形式为
+
+$$
+\psi(\rho,\varphi)\sim e^{\mathrm i k z}
++f(\varphi)\frac{e^{\mathrm i k\rho}}{\sqrt{-\mathrm i\rho}},
+\qquad
+\sqrt{-\mathrm i\rho}=e^{-\mathrm i\pi/4}\sqrt\rho .
+$$
+
+这里假定势在远处衰减得足够快，使自由柱面波可以用作渐近波。入射平面波展开为
+
+$$
+e^{\mathrm i k z}=e^{\mathrm i k\rho\cos\varphi}
+=\sum_{m=-\infty}^{\infty}\mathrm i^m J_m(k\rho)e^{\mathrm i m\varphi},
+$$
+
+其中 $m\hbar$ 是沿 $y$ 轴的角动量分量，$J_m$ 是贝塞尔函数。令 $\chi_m=k\rho-m\pi/2-\pi/4$。自由径向函数 $J_m(k\rho)$ 在远处正比于 $\cos\chi_m$，有势时则取 $\cos(\chi_m+\delta_m)$，其中 $\delta_m$ 为相移。径向方程只依赖 $m^2$，故可选取 $\delta_{-m}=\delta_m$。
+
+为了使每一分波的入射部分保持与平面波相同，应将相移后的径向波乘以 $e^{\mathrm i\delta_m}$，因为
+
+$$
+e^{\mathrm i\delta_m}\cos(\chi_m+\delta_m)
+=\frac12\left(e^{-\mathrm i\chi_m}+e^{2\mathrm i\delta_m}e^{\mathrm i\chi_m}\right).
+$$
+
+减去自由径向波后，出射部分的系数便含有 $e^{2\mathrm i\delta_m}-1$。再用 $\mathrm i^m e^{\mathrm i\chi_m}=e^{\mathrm i(k\rho-\pi/4)}$ 及径向渐近归一化 $\sqrt{2/(\pi k\rho)}$，与上面约定的柱面波比较，得到
+
+$$
+\boxed{f(\varphi)=\frac{1}{\mathrm i\sqrt{2\pi k}}
+\sum_{m=-\infty}^{\infty}(e^{2\mathrm i\delta_m}-1)e^{\mathrm i m\varphi}.}
+$$
+
+### 截面与前向振幅
+
+出射径向流的主项正比于 $k|f(\varphi)|^2/\rho$。乘以圆弧元 $\rho\,\mathrm d\varphi$ 并除以入射流密度，得 $\mathrm d\sigma=|f(\varphi)|^2\,\mathrm d\varphi$。振幅的量纲为长度的平方根，截面是沿 $y$ 轴单位长度的截面，量纲为长度。
+
+利用 $e^{\mathrm i m\varphi}$ 的正交性，对实势的弹性散射有
+
+$$
+\sigma=\int_0^{2\pi}|f(\varphi)|^2\,\mathrm d\varphi
+=\sum_{m=-\infty}^{\infty}\sigma_m,
+\qquad
+\sigma_m=\sigma_{-m}=\frac4k\sin^2\delta_m .
+$$
+
+又因为 $(e^{2\mathrm i\delta_m}-1)/\mathrm i=2e^{\mathrm i\delta_m}\sin\delta_m$，前向振幅满足二维光学定理
+
+$$
+\operatorname{Im}f(0)
+=\frac{2}{\sqrt{2\pi k}}\sum_m\sin^2\delta_m
+=\boxed{\sqrt{\frac{k}{8\pi}}\,\sigma}.
+$$
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. In the two-dimensional case, the wave function far from the scatterer is a superposition of a plane wave and an outgoing cylindrical wave:
+
+$$
+\psi = e ^ {i k z} + f (\phi) e ^ {i \rho} / \sqrt {(- i \rho)}.\tag{1}
+$$
+
+Here, $\phi$ is the angle between the $z$ -axis and the direction of scattering, $f(\phi)$ the scattering amplitude, which in the two-dimensional case has the dimensions of square root of length. The factor $-i = \exp(-\frac{1}{2}\pi t)$ under the root sign is included in order to simplify the subsequent formulae. The scattering cross-section per unit length in the $y$ -direction is
+
+$$
+\mathrm{d} \sigma = | f | ^ {2} \mathrm{d} \phi .
+$$
+
+This has the dimensions of length.
+
+The wave function is to be expanded in terms of functions having a definite $y$ -component $m$ of the angular momentum, in the form $Q_{n}(\rho)e^{m\phi}$ . At large distances from the scatterer, the radial functions differ from those found in §34, Problem, for free motion only by a phase shift:
+
+$$
+Q _ {m} (\rho) \approx i ^ {m} \sqrt {(2 / \pi k \rho)} \sin [ k \rho - \frac {1}{2} \pi (m - \frac {1}{2}) + \delta_ {m} ],
+$$
+
+with $\delta_{n} = \delta_{-n}$ . Repeating the arguments of §123 and using the plane wave expansion from §34, Problem, we find that the function having the asymptotic form (1) is given by the series
+
+$$
+\psi = \sum_ {m = - \infty} ^ {\infty} e ^ {i \delta_ {m}} Q _ {m} (\rho) e ^ {i m \phi},
+$$
+
+and the scattering amplitude is
+
+$$
+f (\phi) = \frac {1}{i \sqrt {(2 \pi k)}} \sum_ {m = - \infty} ^ {\infty} (e ^ {2 i \delta_ {m}} - 1) e ^ {i m \phi}.\tag{2}
+$$
+
+Integration gives the total cross-section
+
+$$
+\sigma = \int_ {0} ^ {2 \pi} | f | ^ {2} \mathrm{d} \phi = \sum_ {m = - \infty} ^ {\infty} \sigma_ {m}, \text {where} \sigma_ {m} = \sigma_ {- m} = (4 / k) \sin^ {2} \delta_ {m}.
+$$
+
+It is easily seen that
+
+$$
+\mathrm{im} f (0) = \sqrt [ J ]{(h / 8 \pi)} \sigma ,\tag{3}
+$$
+
+which is the optical theorem for the two-dimensional case; see (125.9).
+
+[Source: Quantum Mechanics, §123, Problem 1, English PDF pp. 521–522.]
+
+---

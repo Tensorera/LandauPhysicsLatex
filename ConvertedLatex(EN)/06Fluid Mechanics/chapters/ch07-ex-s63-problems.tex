@@ -1,0 +1,44 @@
+\archiveproblems{Problems}
+
+% Source PDF p. 261
+\noindent \textbf{PROBLEM 1.} Two vessels are joined by a long deep channel with width \(a\) and length \(l\), with plane parallel walls. The surface of the liquid in the system is covered by an adsorbed film, and the surface concentrations \(\gamma_{1}\) and \(\gamma_{2}\) of the film in the two vessels are different. There results a motion near the surface of the liquid in the channel. Determine the amount of film material transported by this motion.
+
+\noindent \textbf{SOLUTION.} We take the plane of one wall of the channel as the \(xz\) -plane, and the surface of the liquid as the \(xy\) -plane, so that the \(x\) -axis is along the channel; the liquid is in the region \(z < 0\). There is no pressure gradient, so that the equation of steady flow is (cf. \hyperref[sec:17]{\S~17})
+\begin{equation*}\archiveformula{\frac{\partial^{2} v}{\partial y^{2}} + \frac{\partial^{2} v}{\partial z^{2}} = 0,}\tag{1}\end{equation*}
+where v is the liquid velocity, which is evidently in the x-direction. There is a concentration gradient dy/dx along the channel. At the surface of the liquid in the channel we have the boundary condition
+\begin{equation*}\archiveformula{\eta \partial v / \partial z = d \alpha / d x \quad \text{ for } \quad z = 0.}\tag{2}\end{equation*}
+
+At the channel walls the liquid must be at rest, i.e.
+
+\begin{equation*}\archiveformula{v = 0 \quad \text{ for } \quad y = 0 \quad \text{ and } \quad y = a.}\tag{3}\end{equation*}
+
+The channel depth is supposed infinite, and so
+\begin{equation*}\archiveformula{v = 0 \quad \text{ for } \quad z \to - \infty .}\tag{4}\end{equation*}
+
+Particular solutions of equation (1) which satisfy the conditions (3) and (4) are
+\begin{equation*}\archiveformula{v_{n} = \text{ constant } \times \exp [ (2 n + 1) \pi z / a ] \sin (2 n + 1) \pi y / a,}\end{equation*}
+with \(n\) integral. The condition (2) is satisfied by the sum
+\begin{equation*}\archiveformula{v = \frac{4 a}{\eta \pi^{2}} \frac{\mathrm{d} \alpha}{\mathrm{d} x} \sum_{n = 0}^{\infty} \frac{\exp [ (2 n + 1) \pi z / a ] \sin (2 n + 1) \pi y / a}{(2 n + 1)^{2}}.}\end{equation*}
+
+The amount of film material transferred per unit time is
+\begin{equation*}\archiveformula{Q = \int_{0}^{a} \gamma [ v ]_{z = 0} d y = \frac{8 a^{2}}{\eta \pi^{3}} \left(\sum_{n = 0}^{\infty} \frac{1}{(2 n + 1)^{3}}\right) \gamma \frac{d \alpha}{d x},}\end{equation*}
+the motion being in the direction of \(\alpha\) increasing. The value of \(Q\) must obviously be constant along the channel. Hence we can write
+\begin{equation*}\archiveformula{\gamma \frac{\mathrm{d} \alpha}{\mathrm{d} x} = \text{ constant } \equiv \frac{1}{l} \int_{0}^{l} \gamma \frac{\mathrm{d} \alpha}{\mathrm{d} x} \mathrm{d} x = \frac{1}{l} \int_{\alpha_{2}}^{\alpha_{1}} \gamma \mathrm{d} \alpha ,}\end{equation*}
+where \(\alpha_{1} = \alpha (\gamma_{1}),\alpha_{2} = \alpha (\gamma_{2})\), and we assume that \(\alpha_{1} > \alpha_{2}\). Thus we have finally
+\begin{equation*}\archiveformula{Q = \frac{8 a^{2}}{\eta l \pi^{3}} \left(\sum_{n = 0}^{\infty} \frac{1}{(2 n + 1)^{3}}\right) \int_{\alpha_{2}}^{\alpha_{1}} \gamma d \alpha = 0. 27 \frac{a^{2}}{\eta l} \int_{\alpha_{2}}^{\alpha_{1}} \gamma d \alpha .}\end{equation*}
+
+% Source PDF p. 262
+\noindent \textbf{PROBLEM 2.} Determine the damping coefficient for capillary waves on the surface of a liquid covered by an adsorbed film.
+
+\noindent \textbf{SOLUTION.} If the viscosity of the liquid is not too great, the stretching (tangential) forces exerted on the film by the liquid are small, and the film may therefore be regarded as incompressible. Accordingly, we can calculate the energy dissipation as if it took place at a solid wall, i.e. from formula \eqref{eq:24.14}. Writing the velocity potential in the form
+\begin{equation*}\archiveformula{\phi = \phi_{0} e^{i k x - i \omega t} e^{- k z},}\end{equation*}
+we obtain for the dissipation per unit area of the surface
+\begin{equation*}\archiveformula{\dot{\bar{E}}_{\mathrm{kin}} = - \sqrt{(\frac{1}{8} \rho \eta \omega)} | k \phi_{0} |^{2}.}\end{equation*}
+
+The total energy (also per unit area) is
+\begin{equation*}\archiveformula{\overline{{{E}}} = \rho \int \overline{{{v^{2}}}} d z = \frac{1}{2} \rho | k \phi_{0} |^{2} / k.}\end{equation*}
+
+The damping coefficient is (using \eqref{eq:62.3})
+\begin{equation*}\archiveformula{\gamma = \frac{\omega^{7 / 6} \eta^{1 / 2}}{2 \sqrt{2 \alpha^{1 / 3} \rho^{1 / 6}}} = \frac{k^{7 / 4} \eta^{1 / 2} \alpha^{1 / 4}}{2 \sqrt{2 \rho^{3 / 4}}}.}\end{equation*}
+
+The ratio of this quantity to the damping coefficient for capillary waves on a clean surface (\hyperref[sec:62]{\S~62}, Problem 2) is \((\alpha \rho / k\eta^2)^{1/4} / 4\sqrt{2}\), and is large compared with unity unless the wavelength is extremely short. Thus the presence of an adsorbed film on the surface of a liquid leads to a marked increase in the damping coefficient.

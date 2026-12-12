@@ -1,0 +1,49 @@
+\setcounter{section}{53}\section{磁旋麦克斯韦等离体的电容率}\label{sec:54}
+
+% Source PDF p. 221
+电子对电容率张量的贡献由分布函数通过公式
+\begin{equation*}\archiveformula{P_{\alpha} = \frac{\varepsilon_{\alpha \beta} - \delta_{\alpha \beta}}{4 \pi} E_{\beta} = \frac{e}{\mathrm{i} \omega} \int v_{\alpha} \delta f \mathrm{d}^{3} p}\tag{54.1}\label{eq:54.1}\end{equation*}
+
+进行计算,而离子贡献部分类似地以 -ze 代替 e 进行计算. 对于麦克斯韦等离体,这个表达式中对 \(d^{3}p\) 的积分可以显示积出.
+
+函数 \(\delta f\) 由积分\eqref{eq:53.12}给出, 其中 Q 按定义\eqref{eq:53.10}为
+\begin{equation*}\archiveformula{Q = - \frac{e E \cdot v}{\omega_{B e} T} f_{0}.}\tag{54.2}\label{eq:54.2}\end{equation*}
+
+通过引进矢量
+\begin{equation*}\archiveformula{\boldsymbol{K} = \left(k_{z} \tau , 2 \tilde{\boldsymbol{k}}_{\perp} \sin \frac{\tau}{2}\right), \quad \widetilde {\boldsymbol{E}} = \left(E_{z}, \widetilde {\boldsymbol{E}}_{\perp}\right),}\tag{54.3}\label{eq:54.3}\end{equation*}
+
+来代替 \(k = (k_{z}, k_{\perp})\) 和 \(E = (E_{z}, E_{\perp})\) ，我们可以将积分更加简洁地重新写出；这里 \(\tilde{k}_{\perp}\) 是 \(k_{\perp}\) 在垂直于 \(B_{0}\) 的平面内转过角度 \(\frac{1}{2} \tau\) ，而 \(\tilde{E}_{\perp}\) 是 \(E_{\perp}\) 转过角度 \(\tau\) 的结果。于是 \(\delta f\) 变成
+\begin{equation*}\archiveformula{\delta f = - \frac{e}{T \omega_{B e}} \int_{0}^{\infty} \exp \left\{\frac{\mathrm{i}}{\omega_{B e}} (\omega \tau - K \cdot v) \right\} f_{0} (p) (\widetilde {E} \cdot v) \mathrm{d} \tau ,}\end{equation*}
+其中 \(f_{0}(p)\) 是麦克斯韦分布函数.
+
+将这个表达式代入\eqref{eq:54.1}，并将积分变量 p = mv 按
+\begin{equation*}\archiveformula{\boldsymbol{v} = \boldsymbol{u} - \mathrm{i} K T / (m \omega_{B e})}\end{equation*}
+
+进行变换．对 \(d^{3}u\) 的积分是初等运算,结果求得
+\begin{equation*}\archiveformula{\boldsymbol{P} = \frac{\mathrm{i} e^{2} N_{\mathrm{e}}}{m \omega \omega_{B \mathrm{e}}} \int_{0}^{\infty} \left(\widetilde {\boldsymbol{E}} - \frac{T}{m \omega_{B \mathrm{e}}^{2}} (\widetilde {\boldsymbol{E}} \cdot \boldsymbol{K}) \boldsymbol{K}\right) \times \exp \left[ - \frac{\mathrm{i} \omega \tau}{\omega_{B \mathrm{e}}} - \frac{\boldsymbol{K}^{2} T}{2 m \omega_{B \mathrm{e}}^{2}} \right] \mathrm{d} \tau .}\tag{54.4}\label{eq:54.4}\end{equation*}
+
+同时根据定义\eqref{eq:54.3}:
+\begin{equation*}\archiveformula{\boldsymbol{K}^{2} = k_{z}^{2} \tau^{2} + 4 k_{\perp}^{2} \sin^{2} \frac{\tau}{2}.}\end{equation*}
+
+通过将表达式\eqref{eq:54.4}写成分量形式,我们求得张量 \(\varepsilon_{\alpha\beta}\) 的分量. 同时,坐标轴约定选择如下: z 轴沿 \(B_{0}, x\) 轴沿 \(k_{\perp}\), 而 y 轴沿 \(B_{0} \times k_{\perp}\), 见\hyperref[fig:15]{图 15}. 经过简单计算后得到.
+
+\phantomsection\label{fig:15}\archiveimage{0.291}{p0221-1253.jpg}\archivecaption{\hyperref[fig:15]{图15}}
+
+% Source PDF p. 222
+\begin{equation*}\archiveformula{\begin{array}{r l} & \varepsilon_{\alpha \beta} - \delta_{\alpha \beta} = \\ & = \frac{\mathrm{i} \Omega_{\mathrm{e}}^{2}}{\omega \omega_{B e}} \int_{0}^{\infty} \kappa_{\alpha \beta} \exp \left\{\mathrm{i} \tau \frac{\omega + \mathrm{i} 0}{\omega_{B e}} - \frac{1}{2} k_{z}^{2} r_{B e}^{2} \tau^{2} - 2 k_{\perp}^{2} r_{B e}^{2} \sin^{2} \frac{\tau}{2} \right\} \mathrm{d} \tau , \end{array}}\tag{54.5}\label{eq:54.5}\end{equation*}
+其中
+\begin{equation*}\archiveformula{\left. \begin{array}{l} \kappa_{x x} = \cos \tau - \left(k_{\perp} r_{B e}\right)^{2} \sin^{2} \tau , \\ \kappa_{y y} = \cos \tau + 4 \left(k_{\perp} r_{B e}\right)^{2} \sin^{4} \frac{\tau}{2}, \\ \kappa_{z z} = 1 - \left(k_{z} r_{B e}\right)^{2} \tau^{2}, \\ \kappa_{x y} = - \kappa_{y x} = - \sin \tau + 2 \left(k_{\perp} r_{B e}\right)^{2} \sin \tau \sin^{2} \frac{\tau}{2}, \\ \kappa_{x z} = \kappa_{z x} = - k_{z} k_{\perp} r_{B e}^{2} \tau \sin \tau , \\ \kappa_{y z} = - \kappa_{z y} = - 2 k_{z} k_{\perp} r_{B e}^{2} \tau \sin^{2} \frac{\tau}{2} \end{array} \right\}}\tag{54.6}\label{eq:54.6}\end{equation*}
+
+\((r_{Be}=v_{Te}/\omega_{Be}\) 是电子拉莫尔半径).
+
+注意到等式
+\begin{equation*}\archiveformula{\varepsilon_{x y} = - \varepsilon_{y x}, \quad \varepsilon_{x z} = \varepsilon_{z x}, \quad \varepsilon_{y z} = - \varepsilon_{x y}}\tag{54.7}\label{eq:54.7}\end{equation*}
+是明显的．的确，对于固定坐标系，按照昂萨格原理理应是 \(\varepsilon_{\alpha \beta}(B_0) = \varepsilon_{\alpha \beta}(-B_0)\) ，而对于上述约定将 \(z\) 轴和 \(x\) 轴固定于 \(B_0\) 和 \(k_{\perp}\) 方向上的这种坐标轴选择，当 \(B_0 \to -B_0\) 时 \(y\) 轴和 \(z\) 轴反向．因此，对于这些坐标轴，
+\begin{equation*}\archiveformula{\left. \begin{array}{l} \varepsilon_{x y} (\boldsymbol{B}_{0}) = - \varepsilon_{y x} (- \boldsymbol{B}_{0}), \\ \varepsilon_{x z} (\boldsymbol{B}_{0}) = - \varepsilon_{z x} (- \boldsymbol{B}_{0}), \\ \varepsilon_{y z} (\boldsymbol{B}_{0}) = \varepsilon_{z y} (- \boldsymbol{B}_{0}). \end{array} \right\}}\tag{54.8}\label{eq:54.8}\end{equation*}
+
+另一方面， \(B_{0}(z\) 轴的方向）是一赝矢；而 \(k_{\perp}\) 和 \(B_{0} \times k_{\perp} (x\) 轴和y轴的方向）是真矢。因此，由于坐标反演不变性的要求，含有一个下标z的分量 \(\varepsilon_{xz}\) 和 \(\varepsilon_{yz}\) 必须是 \(B_{0}\) 的奇函数，而所有其它分量必须是 \(B_{0}\) 的偶函数。从而方程\eqref{eq:54.8}蕴含\eqref{eq:54.7}。
+
+我们注意到,由于关系式\eqref{eq:54.7},各个分量 \(\varepsilon_{\alpha\beta} = \varepsilon'_{\alpha\beta} + i\varepsilon''_{\alpha\beta}\) 的厄米和反厄米型部分是通过它们的实部和虚部个别地表达的. 分成厄米和反厄米型部分的分法是用下列和表达的:
+\begin{equation*}\archiveformula{\left(\varepsilon_{\alpha \beta}\right) = \left( \begin{array}{c c c} \varepsilon_{x x}^{\prime} & \mathrm{i} \varepsilon_{x y}^{\prime \prime} & \varepsilon_{x z}^{\prime} \\ - \mathrm{i} \varepsilon_{x y}^{\prime \prime} & \varepsilon_{y y}^{\prime} & \mathrm{i} \varepsilon_{y z}^{\prime \prime} \\ \varepsilon_{x z}^{\prime} & - \mathrm{i} \varepsilon_{y z}^{\prime \prime} & \varepsilon_{z z}^{\prime} \end{array} \right) + \left( \begin{array}{c c c} \mathrm{i} \varepsilon_{x x}^{\prime \prime} & \varepsilon_{x y}^{\prime} & \mathrm{i} \varepsilon_{x z}^{\prime \prime} \\ - \varepsilon_{x y}^{\prime} & \mathrm{i} \varepsilon_{y y}^{\prime \prime} & \varepsilon_{y z}^{\prime} \\ \mathrm{i} \varepsilon_{x z}^{\prime \prime} & - \varepsilon_{y z}^{\prime} & \mathrm{i} \varepsilon_{z z}^{\prime \prime} \end{array} \right).}\tag{54.9}\label{eq:54.9}\end{equation*}
+
+虽然所有计算都是对于电容率的电子贡献部分作出的，严格类似的公式对于离子贡献部分也是有效的。通过令 \(\Omega_{\mathrm{e}},\allowbreak v_{\mathrm{Te}} \rightarrow \Omega_{\mathrm{i}},\allowbreak v_{\mathrm{Ti}}\) 以及 \(\omega_{\mathrm{Be}} \rightarrow -\omega_{\mathrm{Bi}}\) ，并同时将\eqref{eq:54.5} 中积分上限变为 \(-\infty\); 就可将这些公式变为适合于离子贡献的相应公式（见 206 页的脚注）。然后，用积分变量的变换 \(\tau \rightarrow -\tau\) ，我们就回到先前的表达式 \eqref{eq:54.5}，\eqref{eq:54.6}，其中要用 \(\Omega_{i}, v_{Ti}, \omega_{Bi}\) 代替 \(\Omega_{e}, v_{Te}, \omega_{Be}\) ，以及 \(\kappa_{xy}\) 和 \(\kappa_{yz}\) 的变号。因此，从对电容率的电子贡献转变为离子贡献的定则在于用离子参量代替电子参量，并同时改变分量 \(\varepsilon_{xy}\) 和 \(\varepsilon_{yz}\) 的正负号。

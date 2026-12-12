@@ -1,0 +1,37 @@
+\setcounter{section}{33}\section{线导体的自感}\label{sec:34}
+
+% Source PDF p. 173
+在计算线导体的自感时, 不能像我们在计算两个导体的互感时那样完全略去导线的厚度. 倘若这样做了以后, 我们从 \eqref{eq:33.9} 式得到的自感为
+\begin{equation*}\archiveformula{L = \oint \oint \frac{\mathrm{d} \boldsymbol{l} \cdot \mathrm{d} \boldsymbol{l}^{\prime}}{R},}\end{equation*}
+其中的两个积分对相同回路进行; 但是这个积分当 \(R \to 0\) 时是对数发散的.
+
+导体自感的精确值取决于导体内的电流分布; 电流的激发方式不同, 电流的分布也不同, 也即是它随电动势加到导体上的方式而变化. 但在线导体情况下, 在相当大精确程度上, 自感并不依赖于导体截面上的电流分布规律 ①.
+
+我们把自感表示成相加形式: \(L = L_{e} + L_{i}\), 此处的 \(L_{e}\) 和 \(L_{i}\) 是分别由导体内和导体外的磁场能引起的. 对于线导体, 自感的主要部分是导体外部分 \(L_{e}\). 这是因为闭合线路磁场能的主要部分是在离导体自身很远 (与它的厚度比较) 的场内. 实际上, 无限长直导线每单位长度上的能量由积分
+\begin{equation*}\archiveformula{\frac{\mu_{e}}{8 \pi} \int H^{2} \cdot 2 \pi r \mathrm{d} r = \frac{\mu_{e}}{8 \pi} \int \left(\frac{2 J}{c r}\right)^{2} \cdot 2 \pi r \mathrm{d} r = \frac{\mu_{e} J^{2}}{c^{2}} \int \frac{\mathrm{d} r}{r}}\end{equation*}
+
+(r 为至导线轴的距离, \(\mu_{e}\) 是外部介质的磁导率) 给出. 当 r 很大时, 这个积分是对数发散的. 当然, 对于闭合回路这种发散性消失, 因为积分在与回路尺度同数量级的距离上被 “截断”. 将上面的积分乘上导线的总长度 l, 并取 l 值为积分上限 (积分下限等于导线半径 a), 我们得到能量近似值为
+\begin{equation*}\archiveformula{\frac{\mu_{e} J^{2}}{c^{2}} l \ln \frac{l}{a}.}\end{equation*}
+由此得到自感为
+\begin{equation*}\archiveformula{L = 2 \mu_{e} l \ln {\frac{l}{a}}.}\tag{34.1}\label{eq:34.1}\end{equation*}
+
+① 更精确地说, 它不依赖于电流密度只在与导线厚度 a 相比的距离上才有重大变化的电流分布. 但是, 如果电流分布使得电流密度在小于 a 的距离上就有重大变化 (如由于特殊原因在趋肤效应或者超导体内发生的情况), 则导线的自感也发生变化.
+
+% Source PDF p. 174
+这个式子具有通常所说的对数精确度, 它的相对误差为 \(1 / \ln (l / a)\) 的数量级, 而假定比值 \(l / a\) 大到使其对数也很大①.
+
+线圈 (螺旋管) 是线导体的一种特例, 它是用导线绕成螺旋形, 而相邻两匝极其接近. 如果我们略去导线的粗度和相邻两匝间的距离, 我们就直接得到一个柱形导电面, 其中有 “表面” 传导电流流过. 在这种情况下导体内的方程 \(\operatorname{rot} H = \frac{4\pi}{c} j\), 可干脆代之以边界条件
+\begin{equation*}\archiveformula{\boldsymbol{n} \times (\boldsymbol{H}_{2} - \boldsymbol{H}_{1}) = \frac{4 \pi}{c} \boldsymbol{g},}\tag{34.2}\label{eq:34.2}\end{equation*}
+式中 g 是面电流密度, \(H_{1}\) 和 \(H_{2}\) 是螺旋管表面两侧的磁场强度, 而法线 n 指向介质 2 内部 (参照 \eqref{eq:29.16} 式的推导).
+
+如果螺旋管是无限长的柱体, 则确定这种螺旋管所产生的磁场非常简单. 表面电流是环形电流, 而电流密度为 \(g = nJ\), 此处 \(J\) 为流过导线的电流, 而 \(n\) 为螺旋管单位长度上的匝数. 柱体外的磁场为零, 而柱体内的磁场是均匀的, 沿着柱轴方向, 并等于
+\begin{equation*}\archiveformula{H = \frac{4 \pi}{c} n J.}\end{equation*}
+
+实际上, 在导体面外的全部空间内, 这个磁场明显地满足方程 \(\operatorname{div} \boldsymbol{H} = 0\) 和 \(\operatorname{rot} \boldsymbol{H} = 0\) 以及表面的边界条件 \eqref{eq:34.2} 式.
+
+与此相应, 单位长度柱体上的磁场能为
+\begin{equation*}\archiveformula{\frac{\mu_{e} H^{2}}{8 \pi} \pi b^{2} = \frac{2 \pi^{2} n^{2} b^{2} \mu_{e}}{c^{2}} J^{2}}\end{equation*}
+
+(b 为柱体半径; \(\mu_{e}\) 适用于充满螺旋管的介质). 略去螺旋管两端的场的畸变, 也可以把这个公式应用到长度 \(h\) 有限, 但比 \(b\) 大得多的螺旋管上. 于是我们得到自感为
+\begin{equation*}\archiveformula{L = 4 \pi^{2} n^{2} b^{2} h \mu_{e} = 2 \pi \mu_{e} n b l,}\tag{34.3}\label{eq:34.3}\end{equation*}
+其中 \(l = 2\pi bnh\) 是线圈内导线的总长度. 与未缠绕的同样长导线的自感比较, 螺旋管自感的增大 (比较 \eqref{eq:34.3} 式与 \eqref{eq:34.1} 式) 是距离很近的线匝之间存在互感的自然结果.

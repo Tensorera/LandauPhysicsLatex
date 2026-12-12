@@ -1,0 +1,70 @@
+## 题面
+
+> [中文第 5 卷 · §146 · 第 1 题 · 原书 PDF 第 426 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch14-ex-s146-problems.tex) / [英文第 5 卷 · §146 · 第 1 题 · 原书 PDF 第 496 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch14-ex-s146-problems.tex)
+
+在均匀外场 $h$ 中，当温度等于零场临界温度 $T_c$ 时，求序参量涨落的关联半径。
+
+## 解答
+
+### 解题思路
+
+外场在 $T=T_c$ 时仍能产生非零的平衡序参量。先求这个平衡值，再将热力学势展开到涨落的二阶，比较局域二次项与梯度项的系数即可得到关联半径。
+
+### 平衡值与二次涨落势
+
+在朗道近似下，$T=T_c$ 时零场的局域二次项消失。设序参量为实标量 $\eta(\mathbf r)$，四次项系数为 $b>0$，梯度项系数为 $g>0$，热力学势密度为
+
+$$
+\omega=\omega_0+b\eta^4-h\eta+g|\nabla\eta|^2.
+$$
+
+均匀平衡值 $\bar\eta$ 满足 $4b\bar\eta^3=h$，其中立方根取实根。令 $\delta\eta=\eta-\bar\eta$，展开到二阶，得到
+
+$$
+\omega-\bar\omega
+\simeq a_h(\delta\eta)^2+g|\nabla\delta\eta|^2,
+\qquad
+a_h=6b\bar\eta^2
+=\frac{3b^{1/3}|h|^{2/3}}{2^{1/3}}.
+$$
+
+线性项因平衡条件而消失。局域二次项的系数 $a_h$ 是势密度对 $\eta$ 的二阶导数的一半。
+
+### 从关联函数读出关联半径
+
+波矢为 $\mathbf k$ 的涨落模式，其二次项系数为 $a_h+gk^2$，所以高斯近似下的关联函数在动量空间正比于 $(a_h+gk^2)^{-1}$。记 $\mathbf r$ 为两点间的位移，实空间关联函数在长波近似下满足
+
+$$
+\left(-g\nabla^2+a_h\right)
+\langle\delta\eta(\mathbf r)\delta\eta(\mathbf 0)\rangle
+\propto \delta^{(3)}(\mathbf r).
+$$
+
+在 $r=|\mathbf r|>0$ 处，随距离衰减的径向解正比于 $e^{-r/r_c}/r$，其中 $r_c^{-2}=a_h/g$。因此
+
+$$
+\boxed{
+r_c=\frac{2^{1/6}g^{1/2}}
+{\sqrt{3}\,b^{1/6}|h|^{1/3}}
+}.
+$$
+
+$g/a_h$ 具有长度平方的量纲。外场越弱，势在平衡值附近越平坦，朗道近似给出 $r_c\propto |h|^{-1/3}$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The equilibrium value $\bar{\eta}$ is given by (144.9) and the thermodynamic potential density is
+
+$$
+\begin{array}{l} \Omega = \Omega_ {0} + b \eta^ {4} + g (\partial \eta / \partial \mathbf {r}) ^ {2} - h \eta \\ = \bar {\Omega} + \frac {3 b ^ {1 / 3} h ^ {2 / 3}}{2 ^ {1 / 3}} (\eta - \bar {\eta}) ^ {2} + g (\partial \eta / \partial \mathbf {r}) ^ {2}. \end{array}
+$$
+
+For the correlation function we again obtain (146.11), with the correlation radius
+
+$$
+r _ {c} = 2 ^ {1 / 6} g ^ {1 / 2} / 3 ^ {1 / 2} b ^ {1 / 6} h ^ {1 / 3}.
+$$
+
+---

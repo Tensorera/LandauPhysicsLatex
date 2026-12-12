@@ -1,0 +1,128 @@
+## 题面
+
+> [中文第 3 卷 · §132 · 第 4 题 · 原书 PDF 第 513 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch17-ex-s132-problems.tex) / [英文第 3 卷 · §132 · 第 4 题 · 原书 PDF 第 564 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch17-ex-s132-problems.tex)
+
+求慢粒子在中心势 $U(r)$ 中的散射振幅。该势在远处按 $U(r)\simeq\beta r^{-n}$ 衰减，其中 $2<n\leqslant3$。
+
+## 解答
+
+### 解题思路
+
+当动量转移很小时，缓慢衰减的势尾会产生随波数变小而增长的散射振幅。先在远区用一级玻恩积分提取主项，再看径向积分在 $2<n<3$ 和 $n=3$ 时为何分别给出幂律和对数。
+
+### 势尾的径向积分
+
+设 $k$ 为入射波数，$\theta$ 为散射角，$q=2k\sin(\theta/2)$ 为波数转移的大小，实际动量转移为 $\hbar q$。取一个固定半径 $R$，使 $r>R$ 时势能可用 $\beta r^{-n}$ 近似。远处的无量纲耦合强度 $2m|U(r)|r^2/\hbar^2$ 随 $r$ 增大而减小，因此可对势尾作一级近似，即使内区的势较强。对玻恩积分中的平面波作角积分，得到
+
+$$
+\begin{aligned}
+f_{\rm tail}(q)
+&=-\frac{m}{2\pi\hbar^2}\int_{r>R}
+\beta r^{-n}e^{-i\boldsymbol q\cdot\boldsymbol r}\,\mathrm d^3r\\
+&=-\frac{2m\beta}{\hbar^2}\int_R^\infty r^{2-n}\frac{\sin(qr)}{qr}\,\mathrm dr\\
+&=-\frac{2m\beta}{\hbar^2}q^{n-3}\int_{qR}^{\infty}t^{1-n}\sin t\,\mathrm dt.
+\end{aligned}
+$$
+
+以下主项适用于通常的低能情形，即内区势没有恰好调出零能共振。这类共振取决于内区势，单凭题给的远距衰减律无法判定。
+
+### $2<n<3$ 的幂律与 $n=3$ 的对数
+
+当 $2<n<3$ 时，被积函数在 $t\to0$ 时按 $t^{2-n}$ 变化，可积。把下限换成零只改变一个有限的项。利用拉普拉斯积分表示 $t^{1-n}$，有
+
+$$
+\begin{aligned}
+\int_0^\infty t^{1-n}\sin t\,\mathrm dt
+&=\frac{1}{\Gamma(n-1)}\int_0^\infty
+\frac{s^{n-2}}{1+s^2}\,\mathrm ds\\
+&=-\frac{\pi}{2\Gamma(n-1)\cos(\pi n/2)}.
+\end{aligned}
+$$
+
+第一步用到 $\int_0^\infty e^{-st}\sin t\,\mathrm dt=1/(1+s^2)$，第二步令 $u=s^2$，使用贝塔积分。因此低能主项为
+
+$$
+\boxed{
+f(q)\sim\frac{\pi m\beta}{\hbar^2}
+\frac{q^{n-3}}{\Gamma(n-1)\cos(\pi n/2)},
+\qquad 2<n<3.
+}
+$$
+
+在这一范围内 $\cos(\pi n/2)<0$，所以斥力势尾 $\beta>0$ 给出负的振幅主项。
+
+当 $n=3$ 时，$\sin t/t^2=1/t+O(t)$，故
+
+$$
+\int_{qR}^\infty\frac{\sin t}{t^2}\,\mathrm dt
+=\ln\frac{1}{qR}+O(1).
+$$
+
+于是 $f(q)$ 的对数主项系数为 $-2m\beta/\hbar^2$。若势尾偏离 $\beta/r^3$ 的部分给出有限的加性修正，可以把该修正和内区贡献吸收到尺度 $q_0$ 中，写成
+
+$$
+\boxed{f(q)=-\frac{2m\beta}{\hbar^2}\ln\frac{q_0}{q}+o(1).}
+$$
+
+$q_0$ 具有波数的量纲，由完整势决定。如果题设只保证 $U(r)/(\beta r^{-3})\to1$，则能普遍确定的是对数主项，次主项仍可能缓慢增长。
+
+### 势尾的分波振幅
+
+采用 $f(\theta)=\sum_{l=0}^\infty(2l+1)f_lP_l(\cos\theta)$。令 $t=(1-\cos\theta)/2$，$s=(n-3)/2$，则 $q=2k\sqrt t$。由勒让德多项式的正交性，投影 $q^{n-3}$ 所需的积分为
+
+$$
+\frac12\int_{-1}^{1}
+P_l(\mu)\bigl(2k\sqrt{(1-\mu)/2}\bigr)^{n-3}\,\mathrm d\mu
+=(2k)^{n-3}\int_0^1 t^sP_l(1-2t)\,\mathrm dt.
+$$
+
+利用 $P_l(1-2t)=\frac{1}{l!}\frac{\mathrm d^l}{\mathrm dt^l}[t^l(1-t)^l]$ 分部积分，再作贝塔积分，可将右侧的无量纲积分写成
+
+$$
+\int_0^1 t^sP_l(1-2t)\,\mathrm dt
+=\frac{\Gamma(1+s)\Gamma(l-s)}
+{\Gamma(-s)\Gamma(l+s+2)}.
+$$
+
+这个计算可先在 $\operatorname{Re}s>l-1$ 进行，再延拓到积分收敛的 $\operatorname{Re}s>-1$。代回振幅并用伽马函数的反射和倍角公式化简，得到 $2<n<3$ 时的分波主项
+
+$$
+\boxed{
+f_l\sim-\frac{\sqrt\pi\,m\beta}{2\hbar^2}
+\frac{\Gamma\!\left(\frac{n-1}{2}\right)
+\Gamma\!\left(l-\frac{n-3}{2}\right)}
+{\Gamma\!\left(\frac n2\right)
+\Gamma\!\left(l+\frac{n+1}{2}\right)}
+k^{n-3}.
+}
+$$
+
+若将结果延伸到 $n>3$，须在径向积分中保留下限，或先减去 $\sin(qr)/(qr)$ 的低阶偶次项。被减去的项给出依赖内区的解析项，剩余的非解析项由势尾决定。一般为 $q^{n-3}$，在 $n=3+2j$、$j=1,2,\ldots$ 时改为 $q^{2j}\ln(1/q)$ 型项。这是因为展开中第 $j$ 项的径向积分恰好含有 $\int_R^{1/q}\mathrm dr/r$。对满足 $2l>n-3$ 的分波，势尾的玻恩积分正比于 $k^{n-3}\int_0^\infty t^{2-n}j_l(t)^2\,\mathrm dt$，其中 $j_l$ 是球贝塞尔函数。由 $j_l(t)\propto t^l$ 可见该积分在零点收敛，因而上式的伽马函数系数仍给出主项。它比通常的内区贡献 $O(k^{2l})$ 更显著。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The principal term in the scattering amplitude is given by the expression (132.14), in which the lower limit in the integral can be replaced by zero. The calculation of the integral leads to the result
+
+$$
+f = \frac {\pi m \beta}{\hbar^ {2}} \frac {q ^ {n - 3}}{\Gamma (n - 1) \cos \frac {1}{2} \pi n}, \quad 2 <   n <   3,\tag{1}
+$$
+
+and for $n = 3$
+
+$$
+f = - \frac {2 m \beta}{\hbar^ {2}} \log \frac {\text { constant }}{q}.\tag{2}
+$$
+
+Expanding (1) in Legendre polynomials, we obtain the partial scattering amplitudes (defined in accordance with (123.14):
+
+$$
+f _ {l} = - \frac {\sqrt {\pi m} \beta}{2 \hbar^ {2}} \frac {\Gamma (\frac {1}{2} n - \frac {1}{2}) \Gamma (l - \frac {1}{2} n + \frac {3}{2})}{\Gamma (\frac {1}{2} n) \Gamma (\frac {1}{2} n + \frac {1}{2} + l)} k ^ {n - 3}.\tag{3}
+$$
+
+For n > 3 the same formula (1) determines the “anomalous” part of the scattering amplitude. In the partial amplitudes the quantity (3) is always the principal part for values of l such that 2l > n - 3, and instead of (132.8) we then have $f_{l} \sim k^{n-3}$ .
+
+[Source: Quantum Mechanics, §132, Problem 4, English PDF p. 564.]
+
+---

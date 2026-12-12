@@ -1,0 +1,87 @@
+\archiveproblems{习题}
+
+% Source PDF p. 360
+1. 求声波受到固壁反射时被吸收的能量所占的比例. 假设固壁的密度很大, 以至于声音实际上不能穿透固壁, 还假设固壁的热容很大, 以至于固壁的温度可以视为常量.
+
+\noindent \textbf{解:} 取壁面为平面 \(x = 0\), 入射平面为 \(xy\) 平面, 设入射角 (等于反射角) 为 \(\theta\). 在壁面的某个点 (例如点 \(x = y = 0\) ), 入射波密度变化为 \(\rho_1' = A e^{-i\omega t}\). 反射波具有相同的振幅, 所以在壁面附近的反射波中 \(\rho_2' = \rho_1'\). 两者 (入射波和反射波) 同时传播, 流体密度的实际变化为 \(\rho' = 2A e^{i\omega t}\). 声波中的流体速度由
+\begin{equation*}\archiveformula{\boldsymbol{v}_{1} = \frac{c}{\rho} \rho_{1}^{\prime} \boldsymbol{n}_{1}, \quad \boldsymbol{v}_{2} = \frac{c}{\rho} \rho_{2}^{\prime} \boldsymbol{n}_{2}}\end{equation*}
+
+确定, 所以壁面上的合速度 \(v = v_{1} + v_{2}\) 的大小为
+\begin{equation*}\archiveformula{v = v_{y} = 2 A \sin \theta \frac{c}{\rho} \mathrm{e}^{- \mathrm{i} \omega t}}\end{equation*}
+
+\archivenote{① 至于法向速度分量, 则无论流体有无黏性, 边界条件都要求在壁面上该分量为零.}
+
+% Source PDF p. 361
+(更确切地说, 在不考虑黏性流体在固壁上的准确边界条件时才会得到该速度值). 在固壁附近, 速度 \(v_y\) 的实际变化由公式 \eqref{eq:24.13} 确定, 而由黏性引起的能量耗散则由公式 \eqref{eq:24.14} 确定, 并且应当用 \(v\) 的上述表达式来替换这些公式中的 \(v_0 e^{-i\omega t}\).
+
+假如不考虑固壁上的准确边界条件, 就可以得到温度对其平均值 (即壁面温度) 的偏离为 (见 \eqref{eq:64.13})
+\begin{equation*}\archiveformula{T^{\prime} = 2 A \frac{c^{2} T \beta}{c_{p} \rho} \mathrm{e}^{- \mathrm{i} \omega t}.}\end{equation*}
+
+然而, 温度分布其实要通过求解热传导方程来确定, 相应边界条件为: 当 \(x = 0\) 时 \(T' = 0\). 因此, 表示温度分布的公式完全类似于 \eqref{eq:24.13}.
+
+根据公式 \eqref{eq:79.1} 中的第一项计算热传导的能量耗散, 从而得到单位面积壁面上的总能量耗散:
+\begin{equation*}\archiveformula{\overline{{{\vec{E}}}}_{\mathrm{mech}} = - \frac{A^{2} c^{2} \sqrt{2 \omega}}{\rho} \left[ \sqrt{\chi} \left(\frac{c_{p}}{c_{v}} - 1\right) + \sqrt{\nu} \sin^{2} \theta \right].}\end{equation*}
+
+从入射波投射到单位面积壁面上的平均能流密度为
+\begin{equation*}\archiveformula{c \rho \overline{{{v_{1}^{2}}}} \cos \theta = \frac{c^{3} A^{2}}{2 \rho} \cos \theta .}\end{equation*}
+
+因此, 反射时被吸收的能量所占比例为
+\begin{equation*}\archiveformula{\frac{2 \sqrt{2 \omega}}{c \cos \theta} \left[ \sqrt{\nu} \sin^{2} \theta + \sqrt{\chi} \left(\frac{c_{p}}{c_{v}} - 1\right) \right].}\end{equation*}
+
+该表达式仅当它的值很小时才是正确的(在推导过程中已经假设入射波与反射波的振幅相同). 这个条件意味着, 入射角 \(\theta\) 不应过于接近 \(\pi / 2\).
+
+2. 求声音在柱形管道中传播时的吸收系数.
+
+\noindent \textbf{解:} 大部分声吸收是因为存在管壁而导致的. 吸收系数 \(\gamma\) 等于单位时间内在单位长度管壁上所消耗的能量除以两倍的通过管道横截面的总能流. 与习题1中的计算类似, 结果为 (R 是管道半径)
+\begin{equation*}\archiveformula{\gamma = \frac{\sqrt{\omega}}{\sqrt{2} R c} \left[ \sqrt{\nu} + \sqrt{\chi} \left(\frac{c_{p}}{c_{v}} - 1\right) \right].}\end{equation*}
+
+3. 求声音在极高热导率介质中传播时的色散关系.
+
+\noindent \textbf{解:} 当热导率很大时, 声波中的流动不是绝热的. 所以, 现在用方程
+\begin{equation*}\archiveformula{\dot{s}^{\prime} = \frac{\varkappa}{\rho T} \Delta T^{\prime}}\tag{1}\end{equation*}
+
+(没有黏性项的方程 \eqref{eq:49.4} 的线性化形式) 来代替等熵条件. 取
+\begin{equation*}\archiveformula{\ddot{\rho}^{\prime} = \Delta p^{\prime}}\tag{2}\end{equation*}
+为第二个方程, 从方程 \eqref{eq:64.2}, \eqref{eq:64.3} 消去 \(v\) 即可得到这个方程. 取 \(p'\) 和 \(T'\) 为基本变量, 我们把 \(\rho'\) 和 \(s'\) 写为以下形式:
+\begin{equation*}\archiveformula{\rho^{\prime} = \left(\frac{\partial \rho}{\partial T}\right)_{p} T^{\prime} + \left(\frac{\partial \rho}{\partial p}\right)_{T} p^{\prime}, s^{\prime} = \left(\frac{\partial s}{\partial T}\right)_{p} T^{\prime} + \left(\frac{\partial s}{\partial p}\right)_{T} p^{\prime}.}\end{equation*}
+
+% Source PDF p. 362
+把这些表达式代入 (1) 和 (2)，然后寻求与 \(\mathrm{e}^{\mathrm{i}(kx - \omega t)}\) 成正比的 \(T'\) ， \(p'\) 。这样就得到关于 \(p'\) 和 \(T'\) 的两个方程，其相容条件可以化为以下形式（应用了热力学量导数之间的一些已知关系式）：
+\begin{equation*}\archiveformula{k^{4} - k^{2} \left(\frac{\omega^{2}}{c_{T}^{2}} + \frac{\mathrm{i} \omega}{\chi}\right) + \frac{\mathrm{i} \omega^{3}}{\chi c_{s}^{2}} = 0,}\tag{3}\end{equation*}
+而这就确定了所求的 \(k\) 对 \(\omega\) 的依赖关系. 这里引入了记号
+\begin{equation*}\archiveformula{c_{s}^{2} = \left(\frac{\partial p}{\partial \rho}\right)_{s}, \quad c_{T}^{2} = \left(\frac{\partial p}{\partial \rho}\right)_{T} = \frac{c_{s}^{2}}{\gamma}}\end{equation*}
+
+\((\gamma \text{\text{为热容比} } c_{p}/c_{v}).\)
+
+在低频极限下 \((\omega \ll c^2 / \chi)\), 方程 (3) 给出
+\begin{equation*}\archiveformula{k = \frac{\omega}{c_{s}} + \mathrm{i} \frac{\omega^{2} \chi}{2 c_{s}} \left(\frac{1}{c_{T}^{2}} - \frac{1}{c_{s}^{2}}\right).}\end{equation*}
+
+这时, 声音以通常的“绝热速度” \(c_{s}\) 传播, 并且吸收系数, 即 \eqref{eq:79.6} 中的第二项, 是小量. 这是理所应当的, 因为条件 \(\omega \ll c^{2} / \chi\) 表明, 热量在一个周期的时间内仅能传递 \(\sqrt{\chi / \omega}\) 量级的距离 (见 \eqref{eq:51.7}), 而该距离远小于波长 \(c / \omega\).
+
+反之, 在高频极限下, 从 (3) 求出
+\begin{equation*}\archiveformula{k = \frac{\omega}{c_{T}} + \frac{\mathrm{i} c_{T}}{2 \chi c_{s}^{2}} (c_{s}^{2} - c_{T}^{2}).}\end{equation*}
+
+这时，声音以“等温速度” \(c_{T}\) 传播（它总是小于 \(c_{s}\) ）。吸收系数仍是小量（与波长的倒数相比），它与频率无关，与热导率成反比\footnote{方程 (3) 是 \(k^2\) 的二次方程, 它的第二个根对应着随 \(x\) 增大而迅速衰减的“热波”. 在 \(\omega \chi \ll c^2\) 的极限情况下, 这个根给出} 。
+
+4. 设声音在两种物质的混合物中传播, 求由扩散引起的附加声吸收 (И.Г. 沙波什尼科夫和 3.А. 戈尔德贝格, 1952).
+
+\noindent \textbf{解:} 在混合物中有一种附加的声吸收源, 因为在声波中出现的温度梯度和压强梯度会导致不可逆的热扩散过程和压强扩散过程 (但是质量浓度梯度以及由此导致的纯扩散显然不会出现). 这种声吸收由熵变化率公式 \eqref{eq:59.13} 中的一项
+\begin{equation*}\archiveformula{\frac{1}{T \rho D} \left(\frac{\partial \mu}{\partial C}\right)_{p, T} \int i^{2} \mathrm{d} V}\end{equation*}
+
+给出 (我们在这里用字母 \(C\) 表示浓度, 以区别于声速 \(c\) ). 扩散流为
+\begin{equation*}\archiveformula{\pmb {i} = - \rho D \left(\frac{k_{T}}{T} \nabla T + \frac{k_{p}}{p} \nabla p\right),}\end{equation*}
+
+\archivenote{\(k = (1 + \mathrm{i})\sqrt{\frac{\omega c_{v}}{2\chi c_{p}}}.\)}
+
+\archivenote{它与 \eqref{eq:52.15} 一致. 在 \(\omega \chi \gg c^2\) 的情况下可以得到}
+
+\archivenote{\(k = \sqrt{\frac{\mathrm{i}\omega}{\chi}} = (1 + \mathrm{i})\sqrt{\frac{\omega}{2\chi}},\)}
+
+% Source PDF p. 363
+其中 \(k_{p}\) 由 \eqref{eq:59.10} 给出. 进一步计算与正文中的计算类似, 其中会利用热力学量导数之间的一些关系式, 这给出以下结果: 在吸收系数的表达式 \eqref{eq:79.6} 中应添加一项
+\begin{equation*}\archiveformula{\gamma_{D} = \frac{D \omega^{2}}{2 c \rho^{2} \left(\frac{\partial \mu}{\partial C}\right)_{p , T}} \left[ \left(\frac{\partial \rho}{\partial C}\right)_{p, T} + \frac{k_{T}}{c_{p}} \left(\frac{\partial \rho}{\partial T}\right)_{p, C} \left(\frac{\partial \mu}{\partial C}\right)_{p, T} \right]^{2}.}\end{equation*}
+
+5. 设声音被一个半径远小于 \(\sqrt{\nu/\omega}\) 的小球所吸收, 求它的有效吸收截面.
+
+\noindent \textbf{解:} 总吸收由气体的黏性效应和热传导效应组成. 前者取决于声波中的运动气体绕小球流动时斯托克斯摩擦力的功 (同 \hyperref[sec:78]{\S~78} 习题 3 一样, 假设小球不因此力作用而运动). 后者取决于单位时间内从气体传给小球的热量 \(q\) (\hyperref[sec:78]{\S~78} 习题 3): 如果 (距离小球很远的) 气体与小球之间的温度差为 \(T'\), 则为传递热量 \(q\) 而导致的能量耗散为 \(qT'/T\). 对于总有效吸收截面, 可以得到
+\begin{equation*}\archiveformula{\sigma = \frac{2 \pi R}{c} \left[ 3 \nu + 2 \chi \left(\frac{c_{p}}{c_{v}} - 1\right) \right].}\end{equation*}

@@ -1,0 +1,30 @@
+\archiveproblems{习题}
+
+% Source PDF p. 311
+1. 用二阶张量 \(P_{\alpha \beta}\) 表示三维空间的曲率张量 \(P_{\alpha \beta \gamma \delta}\)
+
+\noindent \textbf{解:} 在下面的形式中求解 \(P_{\alpha\beta\gamma\delta}\)
+\begin{equation*}\archiveformula{P_{\alpha \beta \gamma \delta} = A_{\alpha \gamma} \gamma_{\beta \delta} - A_{\alpha \delta} \gamma_{\beta \gamma} + A_{\beta \delta} \gamma_{\alpha \gamma} - A_{\beta \gamma} \gamma_{\alpha \delta},}\end{equation*}
+
+该形式满足对称性条件; 这里 \(A_{\alpha\beta}\) 是某一个对称张量, 它和 \(P_{\alpha\beta}\) 之间的联系通过对上式沿指标 \(\alpha\) 和 \(\gamma\) 进行缩并来确定. 这样得到
+\begin{equation*}\archiveformula{P_{\alpha \beta} = A \gamma_{\alpha \beta} + A_{\alpha \beta}, \quad A_{\alpha \beta} = P_{\alpha \beta} - \frac{1}{4} P \gamma_{\alpha \beta},}\end{equation*}
+
+最终，
+\begin{equation*}\archiveformula{P_{\alpha \beta \gamma \delta} = P_{\alpha \gamma} \gamma_{\beta \delta} - P_{\alpha \delta} \gamma_{\beta \gamma} + P_{\beta \delta} \gamma_{\alpha \gamma} - P_{\beta \gamma} \gamma_{\alpha \delta} + \frac{P}{2} (\gamma_{\alpha \delta} \gamma_{\beta \gamma} - \gamma_{\alpha \gamma} \gamma_{\beta \delta}).}\end{equation*}
+
+2. 在张量 \(g_{ik}\) 是对角张量的度规中，计算张量 \(R_{iklm}\) 和 \(R_{ik}\) 的分量.
+
+\noindent \textbf{解:} 将度规张量的非零分量表示为下列形式
+\begin{equation*}\archiveformula{g_{i i} = e_{i} \mathrm{e}^{2 F_{i}}, \quad e_{0} = 1, \quad e_{\alpha} = - 1.}\end{equation*}
+
+按照公式\eqref{eq:92.1}的计算会导出下列非零的曲率张量分量的表达式：
+\begin{equation*}\archiveformula{R_{l i l k} = e_{l} \mathrm{e}^{2 F_{l}} (F_{l, k} F_{k, i} + F_{i, k} F_{l, i} - F_{l, i} F_{l, k} - F_{l, i, k}), \quad i \neq k \neq l,}\end{equation*}
+\begin{equation*}\archiveformula{\begin{array}{r l} R_{l i l i} & = e_{l} \mathrm{e}^{2 F_{l}} (F_{i, i} F_{l, i} - F_{l, i}^{2} - F_{l, i, i}) + e_{i} \mathrm{e}^{2 F_{i}} (F_{l, l} F_{i, l} - F_{i, l}^{2} - F_{i, l, l}) - \\ & \quad - e_{l} \mathrm{e}^{2 F_{l}} \sum_{m \neq i, l} e_{i} e_{m} \mathrm{e}^{2 (F_{i} - F_{m})} F_{i, m} F_{l, m}, \quad i \neq l \end{array}}\end{equation*}
+
+(不对重复指标求和!). 逗号后面的指标表示按相应的坐标进行普通微分.
+
+缩并曲率张量的两个指标，得到：
+\begin{equation*}\archiveformula{R_{i k} = \sum_{l \neq i, k} (F_{l, k} F_{k, i} + F_{i, k} F_{l, i} - F_{l, i} F_{l, k} - F_{l, i, k}), \quad i \neq k,}\end{equation*}
+\begin{equation*}\archiveformula{\begin{array}{r l} & {R_{i i} = \sum_{l \neq i} \left[ F_{i, i} F_{l, i} - F_{l, i}^{2} - F_{l, i, i} + \right.} \\ & {\quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad \quad} \\ & {\qquad + e_{i} e_{l} \mathrm{e}^{2 (F_{i} - F_{l})} (F_{l, l} F_{i, l} - F_{i, l}^{2} - F_{i, l, l} - F_{i, l} \sum_{m \neq i, l} F_{m, l}) ]} \end{array}}\end{equation*}
+
+\archivenote{① 同样的情况也出现于存在 \(\lambda' = \lambda'' = 0\) 简并的 II 型中（它被称做 N 型）.}

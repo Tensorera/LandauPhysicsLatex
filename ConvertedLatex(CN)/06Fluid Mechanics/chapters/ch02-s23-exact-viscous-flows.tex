@@ -1,0 +1,200 @@
+\setcounter{section}{22}\section{黏性流体运动方程的精确解}\label{sec:23}
+
+% Source PDF p. 99
+如果黏性流体运动方程的非线性项不恒为零，求解这些方程就会有很大困难，仅在为数不多的情况下才能得到精确解。这些精确解有重要意义——即使并非总有物理意义（因为当雷诺数足够大时实际上都会出现湍流），它们无论如何也有方法论上的意义。
+
+下面给出黏性流体运动方程精确解的一些例子.
+
+旋转圆盘所引起的流动. 设一个无穷大平面圆盘浸没在黏性流体中并绕自身轴线匀速旋转, 需要确定圆盘所引起的流动 (T. von 卡门, 1921). 取盘面作为柱面坐标系中的平面 \(z = 0\). 设圆盘以角速度 \(\Omega\) 绕 \(z\) 轴旋转. 考虑 \(z > 0\) 一侧的无界流体. 边界条件具有以下形式:
+\begin{equation*}\archiveformula{\begin{array}{l l} {\text{\text{在}} z = 0 \text{\text{处}}, v_{r} = 0, v_{\varphi} = \Omega r, v_{z} = 0;} \\ {\text{\text{在}} z = \infty \text{\text{处}}, v_{r} = 0, v_{\varphi} = 0.} \end{array}}\end{equation*}
+
+当 \(z \to \infty\) 时, 轴向速度 \(v_{z}\) 不为零, 它趋于一个由运动方程本身确定的负常值. 其实, 流体有离开旋转轴的径向运动, 特别是在圆盘附近. 因此, 为了保证流体的连续性, 必定存在来自无穷远处且与盘面垂直的匀速流动. 我们寻求运动方程以下形式的解:
+\begin{equation*}\archiveformula{\begin{array}{l} {v_{r} = r \Omega F (z_{1}), \quad v_{\varphi} = r \Omega G (z_{1}), \quad v_{z} = \sqrt{\nu \Omega} H (z_{1}),} \\ {p = - \rho \nu \Omega P (z_{1}), \quad \text{\text{其中}} \quad z_{1} = \sqrt{\frac{\Omega}{\nu}} z.} \end{array}}\tag{23.1}\label{eq:23.1}\end{equation*}
+
+在这样的速度分布中, 径向速度和周向速度正比于到圆盘旋转轴的距离, 而竖直速度 \(v_{z}\) 在每一个水平平面上保持不变.
+
+代入纳维-斯托克斯方程和连续性方程, 即得到函数 \(F, G, H, P\) 的以下方程:
+\begin{equation*}\archiveformula{\begin{array}{l} {F^{2} - G^{2} + F^{\prime} H = F^{\prime \prime}, \quad 2 F G + G^{\prime} H = G^{\prime \prime},} \\ {H H^{\prime} = P^{\prime} + H^{\prime \prime}, \quad 2 F + H^{\prime} = 0} \end{array}}\tag{23.2}\label{eq:23.2}\end{equation*}
+
+% Source PDF p. 100
+(撇号表示对 \(z_{1}\) 的导数). 边界条件是
+\begin{equation*}\archiveformula{\begin{array}{l l} {\text{\text{在}} z_{1} = 0 \text{\text{处}}, \quad F = 0, \quad G = 1, \quad H = 0;} \\ {\text{\text{在}} z_{1} = \infty \text{\text{处}}, \quad F = 0, \quad G = 0.} \end{array}}\tag{23.3}\label{eq:23.3}\end{equation*}
+
+于是, 我们把问题化为求解单自变量常微分方程组, 该问题可用数值方法求解. \hyperref[fig:7]{图 7} 给出由此得到的函数 \(F, G, -H\) 的图像. 当 \(z_{1} \to \infty\) 时, \(H\) 的极限值为
+
+-0.886. 换言之, 从无穷远处流向圆盘的流体具有速度
+\begin{equation*}\archiveformula{v_{z} (\infty) = - 0. 886 \sqrt{\nu \Omega}.}\end{equation*}
+
+作用于单位面积盘面且垂直于径向的摩擦力为 \(\sigma_{z\varphi}=\eta\partial v_{\varphi}/\partial z|_{z=0}\). 如果忽略边缘效应，就可以把半径 R 很大但取有限值的圆盘上的摩擦力矩写为
+\begin{equation*}\archiveformula{\begin{array}{r} M = 2 \int_{0}^{R} 2 \pi r^{2} \sigma_{z \varphi} \mathrm{d} r \\ = \pi R^{4} \rho \sqrt{\nu \Omega^{3}} G^{\prime} (0) \end{array}}\end{equation*}
+
+\phantomsection\label{fig:7}\archiveimage{0.503}{p0100-1794.jpg}\archivecaption{\hyperref[fig:7]{图7}}
+
+(积分号前面之所以有因子 2, 是因为圆盘的两面都接触流体). 数值计算给出函数 \(G\) 的公式
+\begin{equation*}\archiveformula{M = - 1. 94 R^{4} \rho \sqrt{\nu \Omega^{3}}.}\tag{23.4}\label{eq:23.4}\end{equation*}
+
+扩张渠道和收缩渠道内的流动. 设两个平面壁按一定角度相交 (\hyperref[fig:8]{图 8} 给出
+
+这两个平面壁的横截面示意图), 流体从二者的交线流出或流入, 需要确定平面壁之间的这种定常流动 (G. 哈梅尔, 1917).
+
+取柱面坐标系 \(r, z, \varphi\), 其 \(z\) 轴沿两个平面的交线 (\hyperref[fig:8]{图8}中的点 \(O\) ), 而角 \(\varphi\) 按\hyperref[fig:8]{图8}所示方式确定. 沿 \(z\) 轴的流动是均匀的, 并且自然可以假设流动是纯径向的, 即 \(v_{\varphi} = v_{z} = 0\), \(v_{r} = v(r, \varphi)\). 方程 \eqref{eq:15.18} 给出
+
+\phantomsection\label{fig:8}\archiveimage{0.252}{p0100-1800.jpg}\archivecaption{\hyperref[fig:8]{图8}}
+
+\begin{equation*}\archiveformula{v \frac{\partial v}{\partial r} = - \frac{1}{\rho} \frac{\partial p}{\partial r} + \nu \bigg(\frac{\partial^{2} v}{\partial r^{2}} + \frac{1}{r^{2}} \frac{\partial^{2} v}{\partial \varphi^{2}} + \frac{1}{r} \frac{\partial v}{\partial r} - \frac{v}{r^{2}} \bigg),}\tag{23.5}\label{eq:23.5}\end{equation*}  \begin{equation*}\archiveformula{- \frac{1}{\rho r} \frac{\partial p}{\partial \varphi} + \frac{2 \nu}{r^{2}} \frac{\partial v}{\partial \varphi} = 0,}\tag{23.6}\label{eq:23.6}\end{equation*}  \begin{equation*}\archiveformula{\frac{\partial(r v)}{\partial r} = 0.}\end{equation*}
+
+% Source PDF p. 101
+从最后一个方程可见, \(rv\) 仅仅是 \(\varphi\) 的函数. 引入函数
+\begin{equation*}\archiveformula{u (\varphi) = \frac{1}{6 \nu} r v,}\tag{23.7}\label{eq:23.7}\end{equation*}
+
+从 \eqref{eq:23.6} 得到
+\begin{equation*}\archiveformula{\frac{1}{\rho} \frac{\partial p}{\partial \varphi} = \frac{12 \nu^{2}}{r^{2}} \frac{\mathrm{d} u}{\mathrm{d} \varphi},}\end{equation*}
+所以
+\begin{equation*}\archiveformula{\frac{p}{\rho} = \frac{12 \nu^{2}}{r^{2}} u (\varphi) + f (r).}\end{equation*}
+
+把这个表达式代入 \eqref{eq:23.5}, 我们得到方程
+\begin{equation*}\archiveformula{\frac{\mathrm{d}^{2} u}{\mathrm{d} \varphi^{2}} + 4 u + 6 u^{2} = \frac{1}{6 \nu^{2}} r^{3} f^{\prime} (r).}\end{equation*}
+由此可见, 方程左边只依赖于 \(\varphi\), 而右边只依赖于 \(r\), 所以两边均为常量. 我们把这个常量记为 \(2C_{1}\), 于是
+\begin{equation*}\archiveformula{f^{\prime} (r) = 12 \nu^{2} C_{1} \frac{1}{r^{3}},}\end{equation*}
+
+从而
+\begin{equation*}\archiveformula{f (r) = - \frac{6 \nu^{2} C_{1}}{r^{2}} + \text{ const },}\end{equation*}
+
+最终对于压强则有
+\begin{equation*}\archiveformula{{\frac{p}{\rho}} = {\frac{6 \nu^{2}}{r^{2}}} (2 u - C_{1}) + \mathrm{const}.}\tag{23.8}\label{eq:23.8}\end{equation*}
+
+对于 \(u(\varphi)\), 我们有方程
+\begin{equation*}\archiveformula{u^{\prime \prime} + 4 u + 6 u^{2} = 2 C_{1}.}\end{equation*}
+
+方程两端乘以 \(u'\) 并积分一次, 有
+\begin{equation*}\archiveformula{\frac{u^{\prime 2}}{2} + 2 u^{2} + 2 u^{3} - 2 C_{1} u - 2 C_{2} = 0.}\end{equation*}
+由此得到
+\begin{equation*}\archiveformula{2 \varphi = \pm \int \frac{\mathrm{d} u}{\sqrt{- u^{3} - u^{2} + C_{1} u + C_{2}}} + C_{3},}\tag{23.9}\label{eq:23.9}\end{equation*}
+
+此即速度对 \(\varphi\) 的待求依赖关系. 函数 \(u(\varphi)\) 可由此通过椭圆函数表示出来. 三个常量 \(C_1, C_2, C_3\) 可由边界条件
+\begin{equation*}\archiveformula{u \left(\pm \frac{\alpha}{2}\right) = 0}\tag{23.10}\label{eq:23.10}\end{equation*}
+% Source PDF p. 102
+和等流量条件确定, 后者要求单位时间内通过任何横截面 \(r = \text{const}\) 的流量 \(Q\) 相同:
+\begin{equation*}\archiveformula{Q = \rho \int_{- \alpha / 2}^{\alpha / 2} v r d \varphi = 6 \nu \rho \int_{- \alpha / 2}^{\alpha / 2} u d \varphi .}\tag{23.11}\label{eq:23.11}\end{equation*}
+
+流量 \(Q\) 可正可负. 如果 \(Q > 0\), 则平面交线处是源, 即流体从角顶流出 (这种流动称为扩张渠道内的流动). 如果 \(Q < 0\), 则交线处是汇, 即流动向角顶汇聚 (这种流动称为收缩渠道内的流动). 无量纲的比值 \(|Q| / \nu \rho\) 在所讨论的流动中起雷诺数的作用.
+
+首先考虑收缩流 \((Q < 0)\). 为了研究解 \eqref{eq:23.9}—\eqref{eq:23.11}, 我们作出将在下面得到证实的假设: 流动关于平面 \(\varphi = 0\) 对称 (即 \(u(\varphi) = u(-\varphi)\) ). 函数 \(u(\varphi)\) 处处取负值 (速度处处指向角顶), 它从 \(\varphi = \pm \alpha / 2\) 处的 \(u = 0\) 单调变化为 \(\varphi = 0\) 处的 \(u = -u_0\) ( \(u_0 > 0\) ), 这样 \(u_0\) 就是 \(|u|\) 的最大值. 于是, 当 \(u = -u_0\) 时应有 \(\mathrm{d}u / \mathrm{d}\varphi = 0\). 我们由此断定, \(u = -u_0\) 是 \eqref{eq:23.9} 的被积函数中根号下三次多项式的根, 从而可以写出
+\begin{equation*}\archiveformula{- u^{3} - u^{2} + C_{1} u + C_{2} = (u + u_{0}) [ - u^{2} - (1 - u_{0}) u + q ],}\end{equation*}
+其中 \(q\) 是新的常量. 因此, 我们有
+\begin{equation*}\archiveformula{2 \varphi = \pm \int_{- u_{0}}^{u} \frac{\mathrm{d} u}{\sqrt{(u + u_{0}) [ - u^{2} - (1 - u_{0}) u + q ]}},}\tag{23.12}\label{eq:23.12}\end{equation*}
+
+并且常量 \(u_{0}\) 和 \(q\) 由条件
+\begin{equation*}\archiveformula{\begin{array}{l} \alpha = \int_{- u_{0}}^{0} \frac{\mathrm{d} u}{\sqrt{(u + u_{0}) [ - u^{2} - (1 - u_{0}) u + q ]}}, \\ \frac{R e}{6} = \int_{- u_{0}}^{0} \frac{u \mathrm{d} u}{\sqrt{(u + u_{0}) [ - u^{2} - (1 - u_{0}) u + q ]}} \end{array}}\tag{23.13}\label{eq:23.13}\end{equation*}
+
+确定 (其中 \(Re = |Q| / \nu \rho\) ). 常量 \(q\) 应为正, 否则这些积分会成为复数. 可以证明, 对于任何 \(Re\) 和 \(\alpha < \pi\), 这两个方程都有解 \(u_0\) 和 \(q\). 换言之, 对于任何顶角 \(\alpha\) 及任何雷诺数, 都可能存在对称的收缩流 (\hyperref[fig:9]{图9}). 我们来详细讨论 \(Re\) 很大时的流动. 与很大的 \(Re\) 相对应的是 \(u_0\) 也很大. 把方程 \eqref{eq:23.12} (对于 \(\varphi > 0\) ) 写为
+\begin{equation*}\archiveformula{2 \left(\frac{\alpha}{2} - \varphi\right) = \int_{u}^{0} \frac{\mathrm{d} u}{\sqrt{(u + u_{0}) [ - u^{2} - (1 - u_{0}) u + q ]}},}\end{equation*}
+
+我们从而看出, 只要 \(|u|\) 不接近 \(u_0\), 被积函数在整个积分域上就是小量. 这表明, 只有当 \(\varphi\) 接近 \(\pm \alpha / 2\) 时, 即只有在紧靠壁面处, \(|u|\) 与 \(u_0\) 才会有显著差别①. 换言之, 对于角 \(\varphi\) 区间内几乎所有的点都有 \(u \approx \mathrm{const} = -u_0\). 此外, 等式 \eqref{eq:23.13} 表明, 应有 \(u_0 = Re / 6\alpha\). 速度 \(v\) 本身等于 \(|Q| / \rho \alpha r\), 这对应于无黏性的势流, 其速度与角度无关, 并且按照反比于 \(r\) 的规律减小. 因此, 在大雷诺数下, 收缩渠道中的流动与理想流体的势流相差无几. 黏性效应仅在紧贴壁面的薄层内才表现出来, 速度在此薄层内从势流所对应的值迅速降为零 (\hyperref[fig:10]{图 10}).
+
+% Source PDF p. 103
+\phantomsection\label{fig:9}\archiveimage{0.294}{p0103-1844.jpg}\archivecaption{\hyperref[fig:9]{图9}}
+
+\phantomsection\label{fig:10}\archiveimage{0.292}{p0103-1845.jpg}\archivecaption{\hyperref[fig:10]{图10}}
+
+现在设 \(Q > 0\) ，即考虑扩张流。我们首先仍然假设流动相对于平面 \(\varphi = 0\) 对称，并且 \(u(\varphi)\) （现在 \(u > 0\) ）从 \(\varphi = \pm \alpha / 2\) 处的 \(u = 0\) 单调增加到 \(\varphi = 0\) 处的 \(u = u_0 > 0\) 。取代 \eqref{eq:23.13} 的现在是
+\begin{equation*}\archiveformula{\begin{array}{l} \alpha = \int_{0}^{u_{0}} \frac{\mathrm{d} u}{\sqrt{(u_{0} - u) [ u^{2} + (1 + u_{0}) u + q ]}}, \\ \frac{R e}{6} = \int_{0}^{u_{0}} \frac{u \mathrm{d} u}{\sqrt{(u_{0} - u) [ u^{2} + (1 + u_{0}) u + q ]}}. \end{array}}\tag{23.14}\label{eq:23.14}\end{equation*}
+
+如果认为 \(u_0\) 是给定的, 则 \(\alpha\) 随 \(q\) 的减小而单调增大, 当 \(q = 0\) 时具有最大值:
+\begin{equation*}\archiveformula{\alpha_{\max} = \int_{0}^{u_{0}} \frac{\mathrm{d} u}{\sqrt{u (u_{0} - u) (u + u_{0} + 1)}}.}\end{equation*}
+
+另一方面, 容易证明, 当 \(q\) 给定时, \(\alpha\) 是 \(u_0\) 的单调减函数. 由此可见, 当 \(\alpha\) 给定时, \(u_0\) 是 \(q\) 的单调减函数, 其最大值对应于 \(q = 0\) 并由上述方程给出. 最大值 \(Re = Re_{\max}\) 也与最大值 \(u_0\) 相对应. 利用代换
+\begin{equation*}\archiveformula{k^{2} = \frac{u_{0}}{1 + 2 u_{0}}, \quad u = u_{0} \cos^{2} x}\end{equation*}
+
+\archivenote{① 可能出现的一个问题是：这个积分在 \(u \approx -u_0\) 时究竟是如何变大的？其实，当 \(u_0\) 很大时，三项式 \(-u^2 - (1 - u_0)u + q\) 的一个根也接近 \(-u_0\) ，所以根号内的整个表达式具有几乎重合的两个根，整个积分因而在 \(u = -u_0\) 时“几乎发散”。}
+
+% Source PDF p. 104
+可以把 \(Re_{\mathrm{max}}\) 对 \(\alpha\) 的依赖关系表示为参数形式：
+\begin{equation*}\archiveformula{\alpha = 2 \sqrt{1 - 2 k^{2}} \int_{0}^{\pi / 2} \frac{\mathrm{d} x}{\sqrt{1 - k^{2} \sin^{2} x}},}\tag{23.15}\label{eq:23.15}\end{equation*}
+\begin{equation*}\archiveformula{R e_{\max} = - 6 \alpha \frac{1 - k^{2}}{1 - 2 k^{2}} + \frac{12}{\sqrt{1 - 2 k^{2}}} \int_{0}^{\pi / 2} \sqrt{1 - k^{2} \sin^{2} x} d x.}\end{equation*}
+
+因此, 在具有给定顶角的扩张渠道中, 仅当雷诺数不超过一个确定值时才可能有处处扩张的对称流动 (\hyperref[fig:11]{图 11}(a)). 当 \(\alpha \to \pi\) 时 (对应 \(k \to 0\) ), \(Re_{\max} \to 0\); 当 \(\alpha \to 0\) 时 (对应 \(k \to 1 / \sqrt{2}\) ), \(Re_{\max}\) 按 \(Re_{\max} = 18.8 / \alpha\) 的规律趋于无穷大.
+
+\archiveimage{0.222}{p0104-1864.jpg}\archivecaption{(a)}
+
+\phantomsection\label{fig:11}\archiveimage{0.224}{p0104-1865.jpg}\archivecaption{\hyperref[fig:11]{图11}}
+
+\archiveimage{0.223}{p0104-1866.jpg}\archivecaption{(c)}
+
+当 \(Re > Re_{\max}\) 时, 在扩张渠道中存在处处扩张的对称流的假设是不成立的, 因为条件 \eqref{eq:23.14} 无法得到满足. 函数 \(u(\varphi)\) 在区间 \(-\alpha / 2 \leqslant \varphi \leqslant \alpha / 2\) 上必定有若干个极大值或极小值, 而与此相应的 \(u(\varphi)\) 值仍旧应当是根号下多项式的根. 所以很显然, 三项式 \(u^2 + (1 + u_0)u + q\) ( \(u_0 > 0\), \(q > 0\) ) 在该区间上必定有两个负实根, 根号下的表达式因此可以写为
+\begin{equation*}\archiveformula{(u_{0} - u) (u + u_{0}^{\prime}) (u + u_{0}^{\prime \prime}),}\end{equation*}
+其中 \(u_0 > 0, u_0' > 0, u_0'' > 0\). 设 \(u_0' < u_0''\). 函数 \(u(\varphi)\) 显然可在区间 \(u_0 \geqslant u \geqslant -u_0'\) 内变化, 并且 \(u = u_0\) 对应于 \(u(\varphi)\) 的正极大值, 而 \(u = -u_0'\) 对应于负极小值. 我们不再详细研究这样得到的解, 仅仅指出, 当 \(Re > Re_{\max}\) 时, 首先会出现速度有一个极大值和一个极小值的解, 并且流动相对于平面 \(\varphi = 0\) 并不对称 (\hyperref[fig:11]{图11}(b)). 当 \(Re\) 进一步增大时, 会出现速度具有一个极大值和两个极小值的对称解 (\hyperref[fig:11]{图11}(c)), 如此等等. 因此, 在所有这些解中, 既有向外流动的区域, 也有向内流动的区域 (但总流量 \(Q\) 当然是正的). 当 \(Re \to \infty\) 时, 交替出现极小值和极大值的数目无限增加, 所以不存在确定的极限解. 因此我们强调, 扩张流的解当 \(Re \to \infty\) 时并不像收缩流的解那样趋于欧拉方程的解. 最后我们指出, 随着 \(Re\) 的增大, 上述类型的定常扩张流在 \(Re\) 超过 \(Re_{\max}\) 后很快就变为不稳定的, 从而出现湍流.
+
+% Source PDF p. 105
+浸没射流. 设一束射流从细管一端射入充满同一种流体的无穷大空间, 从而形成人们所说的浸没射流, 需要确定其中的流动 (J. 朗道, 1943).
+
+取球面坐标 \(r, \theta, \varphi\), 极轴指向射流方向, 坐标原点位于射流出口点. 流动绕极轴是对称的, 从而 \(v_{\varphi} = 0\), 并且 \(v_{\theta}, v_r\) 只是 \(r, \theta\) 的函数. 通过包围原点的任何封闭曲面 (例如通过无穷远处的封闭曲面) 的总动量流 (“射流动量”) 应当相等. 为此, 速度应当反比于到坐标原点的距离 \(r\), 即
+\begin{equation*}\archiveformula{v_{r} = \frac{1}{r} F (\theta), \quad v_{\theta} = \frac{1}{r} f (\theta),}\tag{23.16}\label{eq:23.16}\end{equation*}
+其中 \(F, f\) 是只依赖于 \(\theta\) 的某些函数. 连续性方程为
+\begin{equation*}\archiveformula{\frac{1}{r^{2}} \frac{\partial(r^{2} v_{r})}{\partial r} + \frac{1}{r \sin \theta} \frac{\partial}{\partial \theta} (v_{\theta} \sin \theta) = 0.}\end{equation*}
+由此求出
+\begin{equation*}\archiveformula{F (\theta) = - \frac{\mathrm{d} f}{\mathrm{d} \theta} - f \cot \theta .}\tag{23.17}\label{eq:23.17}\end{equation*}
+
+根据对称性已经可以看出, 射流的动量流密度张量的分量 \(\Pi_{r\varphi}, \Pi_{\theta\varphi}\) 恒为零. 假设分量 \(\Pi_{\theta\theta}\) 和 \(\Pi_{\varphi\varphi}\) 也为零 (我们这样就得到满足全部必要条件的解, 从而证明该假设是正确的). 利用张量分量 \(\sigma_{ik}\) 的表达式 \eqref{eq:15.20} 和公式 \eqref{eq:23.16}, \eqref{eq:23.17} 容易证明, 射流的动量流密度张量的分量 \(\Pi_{\theta\theta}, \Pi_{\varphi\varphi}\) 和 \(\Pi_{r\theta}\) 之间的关系为
+\begin{equation*}\archiveformula{\varPi_{r \theta} \sin^{2} \theta = \frac{1}{2} \frac{\partial}{\partial \theta} [ (\varPi_{\varphi \varphi} - \varPi_{\theta \theta}) \sin^{2} \theta ].}\end{equation*}
+所以, 由 \(\Pi_{\varphi \varphi} = 0\) 和 \(\Pi_{\theta \theta} = 0\) 可知 \(\Pi_{r\theta} = 0\). 于是, 在全部分量 \(\Pi_{ik}\) 中只有 \(\Pi_{rr}\) 不为零, 它像 \(r^{-2}\) 那样随 \(r\) 变化. 容易看出, 运动方程 \(\partial \Pi_{ik} / \partial x_k = 0\) 此时自动满足.
+
+然后, 我们写出
+\begin{equation*}\archiveformula{\frac{1}{\rho} (\Pi_{\theta \theta} - \Pi_{\varphi \varphi}) = \frac{1}{r^{2}} (f^{2} + 2 \nu f \cot \theta - 2 \nu f^{\prime}) = 0,}\end{equation*}
+即
+\begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} \theta} \frac{1}{f} + \frac{\cot \theta}{f} + \frac{1}{2 \nu} = 0.}\end{equation*}
+
+这个方程的解是
+\begin{equation*}\archiveformula{f = - \frac{2 \nu \sin \theta}{A - \cos \theta},}\tag{23.18}\label{eq:23.18}\end{equation*}
+
+于是从 \eqref{eq:23.17} 就得到 \(\dot{F}\):
+\begin{equation*}\archiveformula{F = 2 \nu \left[ \frac{A^{2} - 1}{(A - \cos \theta)^{2}} - 1 \right].}\tag{23.19}\label{eq:23.19}\end{equation*}
+
+% Source PDF p. 106
+从方程
+\begin{equation*}\archiveformula{\frac{1}{\rho} \Pi_{\theta \theta} = \frac{p}{\rho} + \frac{f}{r^{2}} (f + 2 \nu \cot \theta) = 0}\end{equation*}
+
+确定压强分布, 得
+\begin{equation*}\archiveformula{p - p_{0} = \frac{4 \rho \nu^{2} (A \cos \theta - 1)}{r^{2} (A - \cos \theta)^{2}}}\tag{23.20}\label{eq:23.20}\end{equation*}
+
+\((p_{0}\) 是无穷远处的压强).
+
+可以给出常数 \(A\) 与“射流动量”之间的关系, 即它与射流中的总动量流之间的关系. 后者等于球面上的积分
+\begin{equation*}\archiveformula{P = \oint \Pi_{r r} \cos \theta \mathrm{d} f = 2 \pi \int_{0}^{\pi} r^{2} \Pi_{r r} \cos \theta \sin \theta \mathrm{d} \theta .}\end{equation*}
+
+量 \(\Pi_{rr}\) 等于
+\begin{equation*}\archiveformula{\Pi_{r r} = \frac{4 \rho \nu^{2}}{r^{2}} \left[ \frac{(A^{2} - 1)^{2}}{(A - \cos \theta)^{4}} - \frac{A}{A - \cos \theta} \right].}\end{equation*}
+
+计算上述积分, 结果为
+\begin{equation*}\archiveformula{P = 16 \pi \nu^{2} \rho A \left[ 1 + \frac{4}{3 (A^{2} - 1)} - \frac{A}{2} \ln \frac{A + 1}{A - 1} \right].}\tag{23.21}\label{eq:23.21}\end{equation*}
+
+公式 \eqref{eq:23.16}—\eqref{eq:23.21} 给出了这个问题的解. 当常数 \(A\) 从 1 变化到 \(\infty\) 时, 射流动量 \(P\) 的值从 \(\infty\) 变化到 0.
+
+流线由方程 \(\mathrm{d}r / v_{r} = r\mathrm{d}\theta /v_{\theta}\) 确定，积分后给出
+\begin{equation*}\archiveformula{\frac{r \sin^{2} \theta}{A - \cos \theta} = \mathrm{const}.}\tag{23.22}\label{eq:23.22}\end{equation*}
+
+流线形状的特征如图12所示. 流动是从坐标原点射出并把周围流体也带动起来的一股射流. 如果约定射流边界是流线上到轴线距离 \((r\sin \theta)\) 最小的点所
+
+组成的曲面, 则该边界是顶角为 \(2\theta_0\) 的圆锥面, 其中 \(\cos \theta_0 = 1 / A\).
+
+在弱射流极限下 \((P\) 很小, \(A\) 相应地很大), 从 \eqref{eq:23.21} 有
+\begin{equation*}\archiveformula{P = \frac{16 \pi \nu^{2} \rho}{A}.}\end{equation*}
+
+\archiveimage{0.375}{p0106-1910.jpg}
+
+对于速度, 此时得到
+
+图12
+\begin{equation*}\archiveformula{v_{\theta} = - \frac{P}{8 \pi \nu \rho} \frac{\sin \theta}{r}, v_{r} = \frac{P}{4 \pi \nu \rho} \frac{\cos \theta}{r}.}\tag{23.23}\label{eq:23.23}\end{equation*}
+
+% Source PDF p. 107
+相反, 在强射流极限下 \((P\) 很大, 这对应着 \(A \to 1)^{①}\), 我们有
+\begin{equation*}\archiveformula{A = 1 + \frac{\theta_{0}^{2}}{2}, \quad \theta_{0}^{2} = \frac{64 \pi \nu^{2} \rho}{3 P}.}\end{equation*}
+
+对于大角度情形 \((\theta \sim 1)\), 速度分布由公式
+\begin{equation*}\archiveformula{v_{\theta} = - \frac{2 \nu}{r} \cot \frac{\theta}{2}, v_{r} = - \frac{2 \nu}{r}}\tag{23.24}\label{eq:23.24}\end{equation*}
+
+给出, 但对于小角度情形 \((\theta \sim \theta_0)\) 则有
+\begin{equation*}\archiveformula{v_{\theta} = - \frac{4 \nu \theta}{(\theta_{0}^{2} + \theta^{2}) r}, v_{r} = \frac{8 \nu \theta_{0}^{2}}{(\theta_{0}^{2} + \theta^{2})^{2} r}.}\tag{23.25}\label{eq:23.25}\end{equation*}
+
+对于来自点源的射流, 这里得到的解是精确的. 如果考虑管口的有限尺寸, 这个解就是按管口尺寸与到管口距离 \(r\) 的比值展开的幂级数的第一项. 与此相关的一个结果是, 如果根据所得的解来计算通过包围原点的封闭曲面的总流量, 则该流量为零. 如果在按上述比值的展开式中考虑高阶项, 就会得到不为零的流量②.

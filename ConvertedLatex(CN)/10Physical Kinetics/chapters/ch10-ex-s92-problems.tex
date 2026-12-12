@@ -1,0 +1,43 @@
+\archiveproblems{习题}
+
+% Source PDF p. 381
+对于液体中声子气体的均匀定态,求其格林函数.
+
+% Source PDF p. 382
+\noindent \textbf{解：}类似于\eqref{eq:92.4}的定义，对于声子场我们有：
+\begin{equation*}\archiveformula{\mathrm{i} D_{12}^{+ -} = \left\langle \hat{\rho}_{1}^{\prime} \hat{\rho}_{2}^{\prime} \right\rangle , \quad \mathrm{i} D_{12}^{- +} = \left\langle \hat{\rho}_{2}^{\prime} \hat{\rho}_{1}^{\prime} \right\rangle ,}\tag{1}\end{equation*}
+其中 \(\hat{\rho}' = \hat{\rho}'^{+}\) 是介质密度可变部分的算符. 因为这个算符是自共轭的, (1) 中的两个函数由
+\begin{equation*}\archiveformula{D_{12}^{+ -} = D_{21}^{- +}}\tag{2}\end{equation*}
+
+相联系(它们当然照常具有\eqref{eq:92.9}的性质).
+
+对于无互作用声子气体(见第九卷,(24.10))
+\begin{equation*}\archiveformula{\hat{\rho}^{\prime} = \hat{\rho}^{\prime +} = \sum_{k} i \left(\frac{\rho_{0} k}{2 u v}\right)^{1 / 2} \left(\hat{c}_{k} e^{i (k \cdot r - u k t)} - \hat{c}_{k}^{+} e^{- i (k \cdot r - u k t)} \right.}\tag{3}\end{equation*}
+
+(其中 \(\rho_{0}\) 是未微扰密度, 而 u 是声速). 将(3)代入(1)并从求和变为求积分, 我们有
+\begin{equation*}\archiveformula{\begin{array}{r l} \mathrm{i} D^{(0) - +} (t, r) & = \frac{\rho_{0}}{2 u} \int \left\{\langle \hat{c}_{k}^{+} \hat{c}_{k} \rangle \mathrm{e}^{\mathrm{i} (k \cdot r - u k t)} + \right. \\ & \quad + \left. \langle \hat{c}_{k} \hat{c}_{k}^{+} \rangle \mathrm{e}^{\{- \mathrm{i} (k \cdot r - u k t) \}} \frac{k \mathrm{d}^{3} k}{(2 \pi)^{3}}; \right. \end{array}}\end{equation*}
+或者,在第二项中将积分变量 k 用 -k 代替,并将平均值通过声子态的占有数 \(N_{k}\) 来表达.
+
+\begin{equation*}\archiveformula{\mathrm{i} D^{(0) - +} (t, r) = \int \frac{\rho_{0} k}{2 u} \left\{N_{k} \mathrm{e}^{- \mathrm{i} u k t} + (1 + N_{- k}) \mathrm{e}^{\mathrm{i} u k t} \right\} \mathrm{e}^{\mathrm{i} k \cdot r} \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}}.}\end{equation*}
+
+被积表达式(不带因数 \(e^{ik\cdot r}\) )已是相对于坐标的傅里叶分量.还有,相对于时间作展开得出
+\begin{equation*}\archiveformula{\mathrm{i} D^{(0) - +} (\omega , \boldsymbol{k}) = \frac{\pi \rho_{0} k}{u} \left\{N_{k} \delta(\omega - u k) + (1 + N_{- k}) \delta(\omega + u k) \right\}.}\tag{4}\end{equation*}
+
+对于函数 \(D^{(0) + - }\) 按照(2)我们有
+\begin{equation*}\archiveformula{D^{(0) + -} (\omega , \boldsymbol{k}) = D^{(0) - +} (- \omega , - \boldsymbol{k}).}\tag{5}\end{equation*}
+
+还有两个格林函数由
+\begin{equation*}\archiveformula{\mathrm{i} D_{12}^{- -} = \left\langle T \hat{\rho}_{1}^{\prime} \hat{\rho}_{2}^{\prime} \right\rangle , \quad \mathrm{i} D_{12}^{+ +} = \left\langle \tilde{\mathrm{T}} \hat{\rho}_{1}^{\prime} \hat{\rho}_{2}^{\prime} \right\rangle}\tag{6}\end{equation*}
+
+定义，并有
+\begin{equation*}\archiveformula{D_{12}^{- -} = D_{21}^{- -}, \quad D_{12}^{+ +} = D_{21}^{+ +}.}\tag{7}\end{equation*}
+
+对于无互作用声子系统,类似计算给出(比较第九卷,§31.习题)
+\begin{equation*}\archiveformula{D^{(0) - -} (\omega , \boldsymbol{k}) = - [ D^{(0) + +} (\omega , \boldsymbol{k}) ]^{*} =}\end{equation*}
+\begin{equation*}\archiveformula{= \frac{\rho_{0} k}{2 u} \left[ \frac{1}{\omega - u k + \mathrm{i} 0} - \frac{1}{\omega + u k - \mathrm{i} 0} \right] - 2 \pi \mathrm{i} \left[ N_{k} \delta(\omega - u k) + N_{- k} \delta(\omega + u k) \right].}\tag{8}\end{equation*}
+
+按照(7)， \(D^{(0) - - }(\omega,k) = D^{(0) - - }(-\omega, - k).\)
+% Source PDF p. 383
+\begin{equation*}\archiveformula{\left(\frac{\partial^{2}}{\partial t^{2}} - u^{2} \Delta\right) D^{(0) - - } (t, r) = \rho_{0} \delta(t) \Delta \delta(r),}\tag{9}\end{equation*}
+
+它代替对寻常粒子的格林函数的方程\eqref{eq:92.14}.

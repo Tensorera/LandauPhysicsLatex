@@ -1,0 +1,71 @@
+## 题面
+
+> [中文第 5 卷 · §43 · 第 8 题 · 原书 PDF 第 126 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s43-problems.tex) / [英文第 5 卷 · §43 · 第 8 题 · 原书 PDF 第 145 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s43-problems.tex)
+
+热容为常数的理想气体经历一个由两个等温过程和两个绝热过程组成的循环。各状态给出的熵、温度和压强依次为
+
+1. $S=S_1$，$T=T_1$，$P=P_1$。
+2. $S=S_1$，$T=T_2$。
+3. $S=S_2$，$T=T_2$，$P=P_2$。
+4. $S=S_2$，$T=T_1$。
+5. 回到状态 1。
+
+求整个循环中外界对气体所做的净功和气体吸收的净热量。取 $k_{\mathrm B}=1$，可略去在能量差和熵差中抵消的常数项。
+
+## 解答
+
+### 解题思路
+
+绝热段的热量为零，可逆等温段的热量等于温度乘以该段的熵变。先用 $S_2-S_1$ 写出净热量，再用题给的温度和压强表示熵差。
+
+### 对两段等温热量求和
+
+按题设的平衡态路径计算，两段等温过程取为可逆过程，故有 $\delta Q_{\mathrm{rev}}=T\,\mathrm dS$。从状态 2 到状态 3，气体在 $T_2$ 下从 $S_1$ 变到 $S_2$。从状态 4 到状态 5，气体在 $T_1$ 下从 $S_2$ 变回 $S_1$。因此
+
+$$
+Q_{2\to3}=T_2(S_2-S_1),
+\qquad
+Q_{4\to5}=T_1(S_1-S_2).
+$$
+
+其余两段为绝热过程，热量均为零。一个循环中内能变化也为零，故
+
+$$
+\boxed{Q=(T_2-T_1)(S_2-S_1),\qquad R=-Q}.
+$$
+
+### 用温度和压强表示熵差
+
+记 $N$ 为粒子数，$c_p$ 为每个粒子的定压热容。由 $T\,\mathrm dS=\mathrm d(E+PV)-V\,\mathrm dP$、$\mathrm d(E+PV)=Nc_p\,\mathrm dT$ 和 $V=NT/P$，得到
+
+$$
+\mathrm dS=Nc_p\frac{\mathrm dT}{T}-N\frac{\mathrm dP}{P}.
+$$
+
+状态 1 的熵为 $S_1$，状态 3 的熵为 $S_2$。将这两个状态的温度和压强代入积分结果，得到
+
+$$
+S_2-S_1=Nc_p\ln\frac{T_2}{T_1}+N\ln\frac{P_1}{P_2}.
+$$
+
+因此
+
+$$
+\boxed{
+Q=(T_2-T_1)\left(Nc_p\ln\frac{T_2}{T_1}
++N\ln\frac{P_1}{P_2}\right),
+\qquad R=-Q
+}.
+$$
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION.
+
+$$
+\begin{array}{r l} Q & = (T _ {2} - T _ {1}) (S _ {2} - S _ {1}) \\ & = (T _ {2} - T _ {1}) [ N \log (P _ {1} / P _ {2}) + N c _ {p} \log (T _ {2} / T _ {1}) ]. \end{array}
+$$
+
+---

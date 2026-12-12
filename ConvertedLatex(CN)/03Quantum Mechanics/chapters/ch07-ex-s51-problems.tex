@@ -1,0 +1,47 @@
+\archiveproblems{习题}
+
+% Source PDF p. 187
+1. 计算 \(U = U_{0}\mathrm{e}^{-\alpha x}\) 场中的准经典矩阵元（只算指数因子）.
+
+\noindent \textbf{解:} \(U(x)\) 只有 \(x \to -\infty\) 时变成无穷大. 相应地可令\eqref{eq:51.6}中的 \(x_0 = -\infty\). 这个积分可以延伸到 \(x = +\infty\). 方括号内每一项积分时, 都在其下限 \(-\infty\) 处发散. 因此我们先计算从 \(-x\) 到 \(+\infty\) 的积分, 然后再取极限 \(x \to \infty\). 结果得
+\begin{equation*}\archiveformula{f_{12} \sim \exp \left[ - \frac{\pi m}{\alpha \hbar} (v_{2} - v_{1}) \right],}\end{equation*}
+其中的 \(v_{1} = \sqrt{2E_{1} / m},\allowbreak v_{2} = \sqrt{2E_{2} / m}\) 为无穷远处 \((x\to \infty)\) 的粒子速度，该处的运
+
+\archivenote{① \(U(r)\) 为偶函数时，径向波函数 \(R(r)\) 的奇偶决定于 \(l\) 的奇偶. 这可从 \(r\) 很小时的 \(R(r)\) 看出来（此时有 \(R \sim r^l\) ).}
+
+% Source PDF p. 188
+动是自由运动.
+
+2. 与题1相同,但在库仑场 \(U = \alpha / r\) 中,求 \(l = 0\) 的两个态间的准经典跃迁矩阵元.
+
+\noindent \textbf{解:} \(U(r)\) 函数的唯一奇点是 \(r = 0\). 相应的积分式已在 \hyperref[sec:50]{\S~50} 题 2 中算过. 按 \eqref{eq:51.8} 式, 结果得
+\begin{equation*}\archiveformula{f_{12} \sim \exp \left[ \frac{\pi \alpha}{\hbar} \left(\frac{1}{v_{2}} - \frac{1}{v_{1}}\right) \right].}\end{equation*}
+
+3. 同第一题, 求非谐振子的跃迁矩阵元, 其势能为
+\begin{equation*}\archiveformula{U (x) = \frac{m \omega^{2}}{2} x^{2} + \beta x^{4}}\end{equation*}
+
+在下列条件下计算：
+\begin{equation*}\archiveformula{\hbar \omega <   <   E_{1}, \quad E_{2} <   <   \frac{m^{2} \omega^{4}}{\beta}.}\tag{1}\end{equation*}
+
+\noindent \textbf{解:} 对正文中所讲有限运动的推广表明, 公式\eqref{eq:51.6}仍旧成立, 应当选取两个点 \(x \to \pm \infty\) 作为 \(x_{0}\), 这两个点都带来一个数量级的贡献. 我们有
+\begin{equation*}\archiveformula{f_{12} \sim \exp \left(- \frac{1}{\hbar} \left[ \int_{a_{2}}^{- \infty} \sqrt{2 m (U - E_{2})} d x - \int_{a_{1}}^{- \infty} \sqrt{2 m (U - E_{1})} d x \right]\right).}\end{equation*}
+
+在(1)式条件之下,给出主要贡献的区域是
+\begin{equation*}\archiveformula{\sqrt{\frac{E_{1}}{m \omega^{2}}}, \sqrt{\frac{E_{2}}{m \omega^{2}}} <   <   | x | <   <   \sqrt{\frac{m \omega^{2}}{\beta}},}\tag{2}\end{equation*}
+其中
+\begin{equation*}\archiveformula{\frac{m \omega^{2}}{2} x^{2} > > E_{1}, E_{2}, \beta x^{4}.}\end{equation*}
+
+将指数展开为 \((E_{1,2} / U)\) 的幂级数（这时零次项互相抵消）并忽略 \(\beta x^4\) ，得
+\begin{equation*}\archiveformula{f_{12} \sim \exp \left(- \frac{E_{2}}{\hbar \omega} \int \frac{\mathrm{d} | x |}{| x |} + \frac{E_{1}}{\hbar \omega} \int \frac{\mathrm{d} | x |}{| x |}\right).}\end{equation*}
+
+在区间(2)中对数发散的积分应予舍去, 即在上限 \(x \sim \sqrt{(m\omega^{2})/\beta}\) 时和在下限 \(x \sim a_{2} \sim \sqrt{E_{2}/(m\omega^{2})}\) 及 \(x \sim a_{1} \sim \sqrt{E_{1}/(m\omega^{2})}\) 时, 结果得
+\begin{equation*}\archiveformula{f_{12} \sim \exp \left(- \frac{E_{2}}{2 \hbar \omega} \ln \frac{m^{2} \omega^{4}}{\beta E_{2}} + \frac{E_{1}}{2 \hbar \omega} \ln \frac{m^{2} \omega^{4}}{\beta E_{1}}\right).}\end{equation*}
+
+引入态的数目，
+\begin{equation*}\archiveformula{n_{1} \approx E_{1} / \hbar \omega , \quad n_{2} \approx E_{2} / \hbar \omega ,}\end{equation*}
+
+可将答案写成
+\begin{equation*}\archiveformula{f_{12} \sim \frac{n_{2}^{n_{2} / 2}}{n_{1}^{n_{1} / 2}} \left(\frac{\beta \hbar}{m \omega^{3}}\right)^{(n_{2} - n_{1}) / 2}.}\end{equation*}
+
+% Source PDF p. 189
+既然在解题过程中存在较大的 \(x\) 值，这个解答在 \(f(x)\) 不过快地趋近无穷大时是成立的。如果将 \(f(x)\) 展开成为多项式，那么它的幂次应该比 \((n_2 - n_1)\) 小。

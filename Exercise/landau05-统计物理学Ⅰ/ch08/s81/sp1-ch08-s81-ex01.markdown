@@ -1,0 +1,79 @@
+## 题面
+
+> [中文第 5 卷 · §81 · 第 1 题 · 原书 PDF 第 239 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch08-ex-s81-problems.tex) / [英文第 5 卷 · §81 · 第 1 题 · 原书 PDF 第 272 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch08-ex-s81-problems.tex)
+
+求固体上方的饱和蒸气压随温度变化的关系。把饱和蒸气视为理想气体，固体和蒸气的比热均视为常数。采用 $k_{\mathrm B}=1$ 的单位制。
+
+## 解答
+
+### 解题思路
+
+沿固体与蒸气的共存曲线，两相化学势始终相等。对这个相等条件取微分，可以把蒸气压的变化率与每粒子的升华热联系起来，再利用常热容条件完成积分。
+
+### 由相平衡求蒸气压的微分方程
+
+用下标 $1$ 表示固体，下标 $2$ 表示蒸气。设 $s_i,v_i,w_i$ 分别为第 $i$ 相每粒子的熵、体积和焓。沿共存曲线 $\mu_1=\mu_2$，两相都满足 $\mathrm d\mu_i=-s_i\,\mathrm dT+v_i\,\mathrm dP$，因而
+
+$$
+(v_2-v_1)\frac{\mathrm dP}{\mathrm dT}=s_2-s_1.
+$$
+
+由 $w_i=\mu_i+Ts_i$，每粒子的升华热为 $q=w_2-w_1=T(s_2-s_1)$。在饱和蒸气压较低的范围内，蒸气的每粒子体积 $v_2=T/P$ 远大于固体的 $v_1$，因此
+
+$$
+\frac{\mathrm dP}{\mathrm dT}
+=\frac{q}{T(v_2-v_1)}
+\simeq \frac{Pq}{T^2}.
+$$
+
+### 代入常热容模型并积分
+
+记固体每粒子的热容为 $c_1$，蒸气每粒子的定压热容为 $c_{p2}$。在同一低压近似下，固体的 $Pv_1$ 项可忽略，故其焓可用内能近似。理想蒸气的焓只依赖温度。因热容为常数，两相的焓可写成
+
+$$
+w_1\simeq\varepsilon_{01}+c_1T,
+\qquad
+w_2=\varepsilon_{02}+c_{p2}T.
+$$
+
+于是 $q(T)=q_0+(c_{p2}-c_1)T$，其中 $q_0=\varepsilon_{02}-\varepsilon_{01}$ 是该常热容模型外推到 $T=0$ 时的升华热。取共存曲线上一个参考温度 $T_{\mathrm r}$，积分得到
+
+$$
+\ln\frac{P(T)}{P(T_{\mathrm r})}
+=(c_{p2}-c_1)\ln\frac{T}{T_{\mathrm r}}
+-q_0\left(\frac1T-\frac1{T_{\mathrm r}}\right).
+$$
+
+因此温度依赖关系可写为
+
+$$
+P(T)=A\,T^{c_{p2}-c_1}e^{-q_0/T},
+$$
+
+其中 $A$ 与温度无关，由一个参考饱和蒸气压确定。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The chemical potential of the vapour is given by formula (43.3) and that of the solid by (65.6); since the saturated vapour pressure is relatively small, the quantity PV may be neglected for the solid, and $\Phi$ taken as equal to F. Equating the two expressions, we find
+
+$$
+P = \text { constant } \times T ^ {(c _ {p 2} - c _ {1})} e ^ {(e _ {0 1} - e _ {0 2}) / T}
+$$
+
+where the suffix 1 refers to the solid and 2 to the vapour.
+
+In the same approximation, the heat function of the solid may be taken as equal to its energy; the heat of transition (heat of sublimation) $q = w_{2} - w_{1}$ is
+
+$$
+q = (c _ {p 2} - c _ {1}) T + (\varepsilon_ {0 2} - \varepsilon_ {0 1}).
+$$
+
+In particular, for T=0 the heat of transition is $q_{0}=\varepsilon_{02}-\varepsilon_{01}$ , so that we can write
+
+$$
+P = \text { constant } \times T ^ {(c _ {p 2} - c _ {1})} e ^ {- q _ {0} / T}.
+$$
+
+---

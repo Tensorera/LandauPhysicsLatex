@@ -1,0 +1,19 @@
+\setcounter{section}{7}\section{哈密顿算符}\label{sec:8}
+
+% Source PDF p. 35
+量子力学中, 物理系统的态完全由波函数 \(\Psi\) 确定. 这就是说, 给出了某一时刻的波函数后, 不但该系统在该时刻的所有性质得以描述, 并且能确定该系统在此后所有时刻的行为 (当然, 这只能确定到量子力学一般允许的完备程度为止). 这一事实的数学表述为, 任一时刻波函数的时间微商 \(\frac{\partial \Psi}{\partial t}\) 的值必须由该时刻的 \(\Psi\) 函数本身的值所确定, 根据叠加原理, 它们之间的关系还应是线性的. 其最普遍形式为
+\begin{equation*}\archiveformula{\mathrm{i} \hbar \frac{\partial \Psi}{\partial t} = \hat{H} \Psi}\tag{8.1}\label{eq:8.1}\end{equation*}
+式中 \(\hat{H}\) 是某个线性算符；因子 \(\mathbf{i}\hbar\) 的引进下面即将说明.
+
+由于积分式 \(\int \Psi \Psi^{*}\mathrm{d}q\) 是一个和时间无关的常数，我们有
+\begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} \int | \Psi |^{2} \mathrm{d} q = \int \Psi \frac{\partial \Psi^{*}}{\partial t} \mathrm{d} q + \int \Psi^{*} \frac{\partial \Psi}{\partial t} \mathrm{d} q = 0.}\end{equation*}
+
+把\eqref{eq:8.1}式代入上式,并对第一个积分应用算符的转置定义,我们有(略去公因子 \(i/\hbar\) )
+\begin{equation*}\archiveformula{\begin{array}{r l} \int \Psi \hat{H}^{*} \Psi^{*} \mathrm{d} q - \int \Psi^{*} \hat{H} \Psi \mathrm{d} q & = \int \Psi^{*} \tilde{\hat{H}}^{*} \Psi \mathrm{d} q - \int \Psi^{*} \hat{H} \Psi \mathrm{d} q = \\ & = \int \Psi^{*} (\tilde{\hat{H}}^{*} - \hat{H}) \Psi \mathrm{d} q = 0 \end{array}}\end{equation*}
+
+由于上式必须对任意的 \(\pmb{\Psi}\) 函数成立，因而必须有等式 \(\hat{H}^{+} = \hat{H}\) ；故 \(\hat{H}\) 是一个厄米算符。我们来求算符 \(\hat{H}\) 所对应的物理量。为此，我们应用波函数的极限表式\eqref{eq:6.1}，并把它写成
+% Source PDF p. 36
+\begin{equation*}\archiveformula{\frac{\partial \Psi}{\partial t} = \frac{i}{\hbar} \frac{\partial S}{\partial t} \Psi ,}\end{equation*}
+其中的缓变振幅 \(a\) 无需微分. 将此式和定义\eqref{eq:8.1}式比较, 可知极限情形下, \(\hat{H}\) 算符归结为相乘因子 \(-\partial S / \partial t\). 这就是说, \(-\partial S / \partial t\) 是厄米算符 \(\hat{H}\) 所对应的物理量.
+
+我们在力学中熟知, 微商 \(-\frac{\partial S}{\partial t}\) 正好就是一个力学系统的哈密顿函数 H. 故算符 \(\hat{H}\) 是量子力学中对应于哈密顿函数的算符; 称为哈密顿算符, 或者简称为该系统的哈密顿量. 如果哈密顿量的形式为已知, 方程\eqref{eq:8.1} 就确定了该物理系统的波函数. 这个量子力学中的基本方程称为波动方程.

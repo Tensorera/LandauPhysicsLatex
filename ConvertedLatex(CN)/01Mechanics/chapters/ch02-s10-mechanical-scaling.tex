@@ -1,0 +1,71 @@
+\setcounter{section}{9}\section{力学相似性}\label{sec:10}
+
+% Source PDF p. 35
+拉格朗日函数乘以任意常数不会改变运动方程(参见 \hyperref[sec:2]{\S~2}). 在一些重要情况下, 利用这一点, 无需实际求解运动方程就可以得到有关运动性质的一些有用的结论.
+
+这些情况包括那些势能是坐标的齐次函数的情况,即势能函数满足条件
+\begin{equation*}\archiveformula{U \left(\alpha \boldsymbol{r}_{1}, \alpha \boldsymbol{r}_{2}, \dots , \alpha \boldsymbol{r}_{n}\right) = \alpha^{k} U \left(\boldsymbol{r}_{1}, \boldsymbol{r}_{2}, \dots , \boldsymbol{r}_{n}\right),}\tag{10.1}\label{eq:10.1}\end{equation*}
+其中 \(\alpha\) 是任意常数, k 是函数的齐次次数.
+
+我们引入变换,使坐标都变为 \(\alpha\) 倍,时间变为 \(\beta\) 倍:
+\begin{equation*}\archiveformula{\boldsymbol{r}_{a} \rightarrow \alpha \boldsymbol{r}_{a}, \quad t \rightarrow \beta t.}\end{equation*}
+
+这时所有速度 \(v_{a} = dr_{a}/dt\) 变为 \(\alpha/\beta\) 倍，动能变为 \(\alpha^{2}/\beta^{2}\) 倍，势能变为 \(\alpha^{k}\) 倍。如果 \(\alpha\) 和 \(\beta\) 满足条件
+\begin{equation*}\archiveformula{\frac{\alpha^{2}}{\beta^{2}} = \alpha^{k},}\end{equation*}
+即
+\begin{equation*}\archiveformula{\beta = \alpha^{1 - k / 2},}\end{equation*}
+则变换的结果是拉格朗日函数乘以常数 \(\alpha^k\) ，运动方程保持不变.
+
+所有质点的坐标改变相同的倍数,意味着变换前后的运动轨迹几何上相似,仅仅是尺寸不同.于是我们可以得出结论,如果系统的势能是(笛卡儿)坐标的k次齐次函数,则由运动方程可以得到一系列几何上相似的不同轨迹,并且(不同轨迹上的相应点的)运动时间之比满足关系式
+\begin{equation*}\archiveformula{\frac{t^{\prime}}{t} = \left(\frac{l^{\prime}}{l}\right)^{1 - k / 2},}\tag{10.2}\label{eq:10.2}\end{equation*}
+其中 \(l^{\prime} / l\) 是两个轨迹线度之比. 除了时间以外, 在相应时刻不同运动轨迹上相应点的任何力学量之比是 \(l^{\prime} / l\) 的幂, 例如对于速度、能量和角动量有
+\begin{equation*}\archiveformula{\frac{v^{\prime}}{v} = \left(\frac{l^{\prime}}{l}\right)^{k / 2}, \quad \frac{E^{\prime}}{E} = \left(\frac{l^{\prime}}{l}\right)^{k}, \quad \frac{M^{\prime}}{M} = \left(\frac{l^{\prime}}{l}\right)^{1 + k / 2},}\tag{10.3}\label{eq:10.3}\end{equation*}
+
+下面就前面所讲的举几个例子.
+
+我们在后面章节中将会讲到,在微振动情况下势能是坐标的二次函数 \((k=2)\).由\eqref{eq:10.2}可知这种振动的周期与振幅无关.
+
+在均匀力场中势能是坐标的线性函数(参见\eqref{eq:5.8}), 即 k=1. 由\eqref{eq:10.2}得
+\begin{equation*}\archiveformula{{\frac{t^{'}}{t}} = \sqrt{\frac{l^{'}}{l}}.}\end{equation*}
+
+例如,由此可知,对于重力场中的自由落体,下落时间的平方之比等于初始高度
+
+% Source PDF p. 36
+之比.
+
+对于两个质点之间的牛顿引力或者两个电荷之间的库仑力,势能都是与两点间距离成反比,即势能是 k = -1 的齐次函数.这时
+\begin{equation*}\archiveformula{\frac{t^{\prime}}{t} = \left(\frac{l^{\prime}}{l}\right)^{3 / 2},}\end{equation*}
+
+例如,由此可得出结论:轨道运动周期的平方与轨道尺寸的立方成正比(这个结论称为开普勒第三定律).
+
+如果力学系统在有限空间中运动,势能是坐标的齐次函数,则动能和势能的时间平均值之间存在非常简单的关系,这个关系式称为位力定理.
+
+因为动能是速度的二次函数,根据欧拉齐次函数定理有
+\begin{equation*}\archiveformula{\sum_{a} \frac{\partial T}{\partial \boldsymbol{v}_{a}} \cdot \boldsymbol{v}_{a} = 2 T,}\end{equation*}
+或者利用 \(\partial T / \partial \pmb{v}_a = \pmb{p}_a\) 写成
+\begin{equation*}\archiveformula{2 T = \sum_{a} \boldsymbol{p}_{a} \cdot \boldsymbol{v}_{a} = \frac{\mathrm{d}}{\mathrm{d} t} \sum_{a} \boldsymbol{p}_{a} \cdot \boldsymbol{r}_{a} - \sum_{a} \dot{\boldsymbol{p}}_{a} \cdot \boldsymbol{r}_{a}.}\tag{10.4}\label{eq:10.4}\end{equation*}
+
+我们将上面这个等式对时间平均. 函数 \(f(t)\) 对时间平均定义为
+\begin{equation*}\archiveformula{\bar{f} = \lim_{\tau \rightarrow \infty} \frac{1}{\tau} \int_{0}^{\tau} f (t) \mathrm{d} t.}\end{equation*}
+
+容易看出,如果函数 \(f(t)\) 是某个有界函数 \(F(t)\) 对时间的全导数,则 \(f(t)\) 对时间平均等于零.事实上,
+\begin{equation*}\archiveformula{\bar{f} = \lim_{\tau \rightarrow \infty} \frac{1}{\tau} \int_{0}^{\tau} \frac{\mathrm{d} F}{\mathrm{d} t} \mathrm{d} t = \lim_{\tau \rightarrow \infty} \frac{F (\tau) - F (0)}{\tau} = 0.}\end{equation*}
+
+假设系统在有限空间中以有限速度运动, 则 \(\sum_{a} p_{a} \cdot r_{a}\) 是有界的, 等式 \eqref{eq:10.4} 右端第一项对时间平均等于零. 根据牛顿方程 \eqref{eq:5.3}, 将等式 \eqref{eq:10.4} 右端第二项中 \(\dot{p}_{a}\) 替换为 \(-\partial U / \partial r_{a}\), 可得\footnote{等式\eqref{eq:10.5}右端表达式有时也称为系统的位力.}
+\begin{equation*}\archiveformula{2 \overline{{T}} = \sum_{a} \overline{{{\boldsymbol{r}_{a} \cdot \frac{\partial U}{\partial \boldsymbol{r}_{a}}}}}.}\tag{10.5}\label{eq:10.5}\end{equation*}
+
+如果势能是所有径矢 \(r_{a}\) 的 k 次齐次函数, 则根据欧拉定理, 等式\eqref{eq:10.5}变为所要求的关系
+\begin{equation*}\archiveformula{2 \overline{{{T}}} = k \overline{{{U}}}.}\tag{10.6}\label{eq:10.6}\end{equation*}
+
+由于 \(\overline{T} +\overline{U} = \overline{E} = E\) ，可以将等式\eqref{eq:10.6}等价地写成
+\begin{equation*}\archiveformula{\overline{{{{U}}}} = \frac{2}{k + 2} E, \quad \overline{{{{T}}}} = \frac{k}{k + 2} E,}\tag{10.7}\label{eq:10.7}\end{equation*}
+
+这两个公式将 \(\overline{U}\) 和 \(\overline{T}\) 用系统的总能量表示出来.
+
+% Source PDF p. 37
+对于 \(k = 2\) ，即微振动的特殊情况有
+\begin{equation*}\archiveformula{\overline{{T}} = \overline{{U}},}\end{equation*}
+即动能和势能对时间平均相等.对于牛顿引力 \((k = -1)\) 有
+\begin{equation*}\archiveformula{2 \overline{{T}} = - \overline{{U}}.}\end{equation*}
+
+这时 \(E = -\overline{T}\) 表明，只有在总能量为负值的情况下，在牛顿引力作用下，运动才是有界的(参见 \hyperref[sec:15]{\S~15}).

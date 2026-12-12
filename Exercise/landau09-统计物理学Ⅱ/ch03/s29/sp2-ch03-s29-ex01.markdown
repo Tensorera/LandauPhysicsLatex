@@ -1,0 +1,162 @@
+## 题面
+
+> [中文第 9 卷 · §29 · 第 1 题 · 原书 PDF 第 116 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch03-ex-s29-problems.tex) / [英文第 9 卷 · §29 · 第 1 题 · 原书 PDF 第 125 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch03-ex-s29-problems.tex)
+
+求均匀超流液体中圆形涡环的运动速度和动量。沿用图 3 的几何记号，环半径为 $R_0$，$P$ 为环上的一点，$\theta$ 为从 $P$ 到源线元所张的圆心角。
+
+## 解答
+
+### 解题思路
+
+先求涡环其余部分在 $P$ 点诱导的流速。圆环的对称性保证这个速度就是整个环的平移速度。计算中的近邻贡献呈对数发散，应用涡核尺度截断，再用涡环能量和速度的关系求动量。
+
+### 计算涡环的自诱导速度
+
+令 $\Gamma=\oint\boldsymbol v_{\mathrm s}\cdot\mathrm d\boldsymbol l$ 为环量，取涡线方向使 $\Gamma>0$，以 $\hat{\boldsymbol b}$ 表示沿该方向绕环时由右手定则确定的轴向。书中所用的 $\kappa$ 满足 $\Gamma=2\pi\kappa$，单量子涡线有 $\kappa=\hbar/m$，其中 $m$ 为液体粒子质量。对细涡线，毕奥–萨伐尔公式给出
+
+$$
+\boldsymbol v(P)=\frac{\Gamma}{4\pi}
+\oint\frac{\mathrm d\boldsymbol l\times\boldsymbol R}{R^3},
+$$
+
+其中 $\boldsymbol R$ 从源线元指向 $P$。$\mathrm d\boldsymbol l$ 和 $\boldsymbol R$ 都在环面内，叉积沿 $\hat{\boldsymbol b}$。各点由转动对称性得到相同的轴向速度，故圆环作平移，半径和形状保持不变。
+
+图 3 中，线元长度、弦长以及切线与弦的夹角给出
+
+$$
+\mathrm dl=R_0\,\mathrm d\theta,\qquad
+R=2R_0\sin\frac{\theta}{2},\qquad
+|\mathrm d\boldsymbol l\times\boldsymbol R|
+=R\sin\frac{\theta}{2}\,\mathrm dl.
+$$
+
+环上 $P$ 点两侧的贡献相等，因而
+
+$$
+v=\frac{\kappa}{8R_0}\,2\int_{\theta_{\min}}^\pi
+\frac{\mathrm d\theta}{\sin(\theta/2)}.
+$$
+
+令 $a$ 为涡核尺度，且 $R_0\gg a$。细涡线公式在 $R\sim a$ 时失效，故 $\theta_{\min}\sim a/R_0$。在小角区，$1/\sin(\theta/2)\simeq 2/\theta$，于是积分为 $2\ln(R_0/a)+O(1)$。保留主导的对数项，得到
+
+$$
+\boxed{
+\boldsymbol v\simeq
+\frac{\kappa}{2R_0}\ln\frac{R_0}{a}\,\hat{\boldsymbol b}
+=\frac{\hbar}{2mR_0}\ln\frac{R_0}{a}\,\hat{\boldsymbol b}
+}.
+$$
+
+### 由能量求涡环动量
+
+在离涡线距离 $r_\perp$ 满足 $a\ll r_\perp\ll R_0$ 的区域，局部流速为 $\kappa/r_\perp$。设 $\rho_{\mathrm s}$ 为超流质量密度，对动能密度积分，得到单位涡线长度的能量
+
+$$
+\int_a^{R_0}\frac{\rho_{\mathrm s}}2
+\frac{\kappa^2}{r_\perp^2}\,2\pi r_\perp\,\mathrm dr_\perp
+=\pi\rho_{\mathrm s}\kappa^2\ln\frac{R_0}{a}.
+$$
+
+乘以周长 $2\pi R_0$，有 $\varepsilon\simeq 2\pi^2\rho_{\mathrm s}\kappa^2 R_0\ln(R_0/a)$。涡环沿轴传播，轴向动量 $p$ 与能量满足 $\mathrm d\varepsilon/\mathrm dp=v$。对 $R_0\ln(R_0/a)$ 求导时，所得的 $1$ 相对于大对数是次阶，故
+
+$$
+\frac{\mathrm dp}{\mathrm dR_0}
+\simeq
+\frac{2\pi^2\rho_{\mathrm s}\kappa^2\ln(R_0/a)}
+{\kappa\ln(R_0/a)/(2R_0)}
+=4\pi^2\rho_{\mathrm s}\kappa R_0.
+$$
+
+积分给出动量的主导项。其系数也可用液体的涡量冲量直接核对。在细涡线近似下，
+
+$$
+\boldsymbol p=\frac{\rho_{\mathrm s}}2
+\int\boldsymbol r\times(\boldsymbol\nabla\times\boldsymbol v_{\mathrm s})\,\mathrm d^3r
+=\frac{\rho_{\mathrm s}\Gamma}{2}
+\oint\boldsymbol r\times\mathrm d\boldsymbol l
+=\rho_{\mathrm s}\Gamma\pi R_0^2\,\hat{\boldsymbol b}.
+$$
+
+这样得到
+
+$$
+\boxed{\boldsymbol p\simeq 2\pi^2\rho_{\mathrm s}
+\frac{\hbar}{m}R_0^2\,\hat{\boldsymbol b}}.
+$$
+
+能量和动量以上述 $R_0$ 为共同参数确定 $\varepsilon(p)$。反转环量时，运动速度和动量同时反向。
+
+### 推广到弯曲涡线的局部速度
+
+在一段光滑涡线上，以观察点为弧长原点，令 $l$ 为源线元的弧长坐标，$\hat{\boldsymbol t}$ 和 $\hat{\boldsymbol n}$ 分别为观察点的单位切向和主法向，$R_{\mathrm c}$ 为局部曲率半径。近邻源点的位置相对观察点为 $\hat{\boldsymbol t}l+\hat{\boldsymbol n}l^2/(2R_{\mathrm c})+\cdots$。将其代入毕奥–萨伐尔公式，首个非零的叉积项为 $(\hat{\boldsymbol t}\times\hat{\boldsymbol n})l^2\,\mathrm dl/(2R_{\mathrm c})$，而分母为 $|l|^3$。两侧积分便给出
+
+$$
+\boldsymbol v_{\mathrm{loc}}\simeq
+\frac{\kappa}{2R_{\mathrm c}}\ln\frac{\lambda}{a}\,\hat{\boldsymbol b},
+\qquad
+\hat{\boldsymbol b}=\hat{\boldsymbol t}\times\hat{\boldsymbol n}.
+$$
+
+这里 $\hat{\boldsymbol b}$ 垂直于切向和主法向张成的密切平面，$\lambda$ 是局部曲率近似失效的外尺度。圆环的外尺度取环半径量级，便恢复前面的速度。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. Each element of the ring moves with the velocity v, at a given point, and from the symmetry of a circular ring this velocity is the same at every point of it. It is therefore sufficient to determine the velocity v, at any one point P of the ring due to the rest of the ring. The elements dI of the ring and the radius vectors R from dI to the point P are in the plane of the ring; hence the velocity at the point P, given by (29.4), is perpendicular to the plane of the ring, as a result of which the ring moves without change of shape or size.
+
+Let us define the position of the element $dl$ by the angle $\theta$ (Fig. 3). Then
+
+$$
+d l = R _ {0} d \theta , \quad R = 2 R _ {0} \sin \frac {1}{2} \theta , \quad | d \mathbf {l} \times \mathbf {R} | = R \sin \frac {1}{2} \theta . d l,
+$$
+
+![FIG. 3.](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/images/p0125-2115.jpg)
+
+where $R_{0}$ is the radius of the ring, and we find from (29.4) for the ring velocity v
+
+$$
+v = \frac {\varkappa}{8 R _ {0}}. 2 \int_ {0} ^ {\pi} \frac {d \theta}{\sin \frac {1}{2} \theta}.
+$$
+
+This integral, however, is logarithmically divergent at the lower limit, and must be cut off at a value $\vartheta \sim a / R_0$ corresponding to atomic distances ( $\sim a$ ) of the element $dl$ from the point $P$ . The integral is determined, with logarithmic accuracy, by the range of values $a / R_0 \ll \vartheta \ll \pi$ , and is
+
+$$
+\int_ {- a / R _ {0}} ^ {- 1} \frac {2 d \theta}{\theta} = 2 \log \frac {R _ {0}}{a},
+$$
+
+so that
+
+$$
+\begin{array}{r l} v & = (\varkappa / 2 R _ {0}) \log (R _ {0} / a) \\ & = (\hbar / 2 m R _ {0}) \log (R _ {0} / a). \end{array}\tag{1}
+$$
+
+With the same logarithmic accuracy, the energy of the vortex ring is
+
+$$
+\varepsilon = 2 \pi^ {2} R _ {0} \varrho_ {s} (\hbar^ {2} / m ^ {2}) \log (R _ {0} / a),\tag{2}
+$$
+
+which is (29.8) with $R_{0}$ and $2\pi R_{0}$ in place of R and L. The energy $\varepsilon$ is related to the velocity v by $d\varepsilon/dp = v$ , where p is the momentum of the ring. Hence
+
+$$
+\begin{array}{r l} {d p = d \varepsilon / v} & \\ {= 4 \pi^ {2} \varrho_ {s} (\hbar / m) R _ {0} d R _ {0}} & \end{array}
+$$
+
+(with logarithmic accuracy, the large logarithm is to be regarded as constant in the differentiation), and so
+
+$$
+p = 2 \pi^ {2} \varrho_ {s} (\hbar / m) R _ {0} ^ {2}.\tag{3}
+$$
+
+Formulae (2) and (3) determine the function $\varepsilon(p)$ for vortex rings in parametric form (with $R_{0}$ as parameter).
+
+It may be noted that, because of the logarithmic nature of the integration that leads to formula (1), this formula (with some changes of notation) remains valid also for the velocity v with which any given element moves in a curved vortex ring of any shape:
+
+$$
+\mathbf {v} = (\varkappa / 2 R _ {0}) \mathbf {b} \log (\lambda / a).\tag{4}
+$$
+
+Here b is a unit vector perpendicular to the tangent plane at the given point on the filament (the binormal vector), $R_{0}$ is the radius of curvature at that point, and $\lambda$ is the characteristic distance over which the curvature of the filament varies.
+
+---

@@ -1,0 +1,71 @@
+## 题面
+
+> [中文第 3 卷 · §148 · 第 3 题 · 原书 PDF 第 585 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch18-ex-s148-problems.tex) / [英文第 3 卷 · §148 · 第 3 题 · 原书 PDF 第 646 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch18-ex-s148-problems.tex)
+
+采用原子单位。求快电子碰撞使基态氢原子激发到第一激发能级 $n=2$ 的总截面。沿用上一题的直接玻恩近似，计入该能级的所有末态，保留高速极限下的主阶结果。
+
+## 解答
+
+### 解题思路
+
+将上一题的截面取 $n=2$，再对运动学允许的动量转移积分。小 $q$ 处的被积式正比于 $\mathrm dq/q$，因此必须保留由激发能决定的下限，才能得到高速截面中的对数。
+
+### 确定积分限并计算总截面
+
+代入 $n=2$ 后，方括号中的 $1+4q^2$ 与分子中指数为 $-1$ 的因子相消，故
+
+$$
+\mathrm d\sigma_2
+=\frac{2^8\pi}{v^2}\frac{\mathrm dq}{q(q^2+9/4)^5}.
+$$
+
+氢原子的激发能为 $\Delta E=E_2-E_1=3/8$，所以 $k'=\sqrt{v^2-3/4}$。由平行和反平行散射分别得到
+
+$$
+q_{\min}=v-k'=\frac{3}{8v}+O(v^{-3}),
+\qquad
+q_{\max}=v+k'=2v+O(v^{-1}).
+$$
+
+被积式在大 $q$ 时按 $q^{-11}$ 衰减，求主阶时可把上限延伸至无穷。令 $a=3/2$，$t=a^2/(q^2+a^2)$，则
+
+$$
+\begin{aligned}
+\int_{q_{\min}}^\infty\frac{\mathrm dq}{q(q^2+a^2)^5}
+&=\frac{1}{2a^{10}}\int_0^{t_{\min}}\frac{t^4}{1-t}\,\mathrm dt\\
+&=\frac{1}{2a^{10}}
+\left[-\ln(1-t)-t-\frac{t^2}{2}-\frac{t^3}{3}-\frac{t^4}{4}\right]_0^{t_{\min}},
+\end{aligned}
+$$
+
+其中 $t_{\min}=a^2/(q_{\min}^2+a^2)$。当 $v\to\infty$ 时，$-\ln(1-t_{\min})=2\ln(a/q_{\min})+O(v^{-2})$，其余四项的和趋于 $-25/12$。因此
+
+$$
+\boxed{
+\sigma_2=
+\frac{2^{18}\pi}{3^{10}v^2}
+\left(\ln(4v)-\frac{25}{24}\right)+O(v^{-4})
+}.
+$$
+
+同一结果用四舍五入的数值可写作 $\sigma_2\simeq(4\pi/v^2)\,0.555\,\ln(v^2/0.50)$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. We have to integrate
+
+$$
+\mathrm{d} \sigma_ {2} = 2 ^ {\mathrm{s}} \pi \frac {1}{v ^ {2}} \frac {\mathrm{d} q}{q (q ^ {2} + 9 / 4) ^ {5}}
+$$
+
+over all q from. $q_{\min} = (E_{2} - E_{1})/v = 3/8v$ to $q_{max} = 2v$ , only the terms of the highest degree in v being retained. The integration is elementary, and the result is†
+
+$$
+\sigma_ {2} = \frac {2 ^ {1 8} \pi}{3 ^ {1 0} v ^ {2}} \left[ \log (4 v) - \frac {2 5}{2 4} \right] = \frac {4 \pi}{v ^ {2}} 0. 5 5 5 \log \frac {v ^ {2}}{0 . 5 0}.
+$$
+
+[Source: Quantum Mechanics, §148, Problem 3, English PDF p. 646.]
+
+---

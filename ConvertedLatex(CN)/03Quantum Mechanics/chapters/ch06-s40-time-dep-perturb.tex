@@ -1,0 +1,65 @@
+\setcounter{section}{39}\section{与时间有关的微扰}\label{sec:40}
+
+% Source PDF p. 144
+现在研究明显地依赖于时间的微扰. 一般讲来, 我们在这种情况下谈不上本征值的修正问题, 因为当哈密顿量依赖于时间时 [例如受扰后的算符为 \(\hat{H} = \hat{H}_0 + \hat{V}(t)\) ], 能量不再守恒, 因而也就不存在定态. 我们在这里提出的问题, 只是从未扰系统的定态波函数出发, 对该波函数进行近似计算.
+
+为此, 我们应用一种方法, 类似于求解线性微分方程组时熟知的常数变易法 (P. A. M. Dirac, 1926). 设 \(\Psi_{k}^{(0)}\) (含有时间因子) 为未扰系统的定态波函数. 此时, 未受扰波动方程的一个任意解可以表成 \(\Psi = \sum_{k} a_{k} \Psi_{k}^{(0)}\) 的形式. 现在来求下列受扰方程的解:
+\begin{equation*}\archiveformula{\mathrm{i} \hbar \frac{\partial \Psi}{\partial t} = (\hat{H}_{0} + \hat{V}) \Psi ,}\tag{40.1}\label{eq:40.1}\end{equation*}
+
+把这个解表成以下的求和式：
+\begin{equation*}\archiveformula{\symbf{\Psi} = \sum_{k} a_{k} (t) \symbf{\Psi}_{k}^{(0)},}\tag{40.2}\label{eq:40.2}\end{equation*}
+其中的展开系数都是时间的函数. 把\eqref{eq:40.2}式代入\eqref{eq:40.1}式中考虑到所有的 \(\Psi_{k}^{(0)}\) 函数都满足下列方程：
+\begin{equation*}\archiveformula{\mathrm{i} \hbar \frac{\partial \Psi_{k}^{(0)}}{\partial t} = \hat{H}_{0} \Psi_{k}^{(0)},}\end{equation*}
+
+我们得
+\begin{equation*}\archiveformula{\mathrm{i} \hbar \sum_{k} \Psi_{k}^{(0)} \frac{\mathrm{d} a_{k}}{\mathrm{d} t} = \sum_{k} a_{k} \hat{V} \Psi_{k}^{(0)}.}\end{equation*}
+
+上式两边左乘 \(\Psi_{m}^{(0)*}\) 后, 积分得
+\begin{equation*}\archiveformula{\mathrm{i} \hbar \frac{\mathrm{d} a_{m}}{\mathrm{d} t} = \sum_{k} V_{m k} (t) a_{k},}\tag{40.3}\label{eq:40.3}\end{equation*}
+其中的
+\begin{equation*}\archiveformula{\begin{array}{l} V_{m k} (t) = \int \Psi_{m}^{(0) *} \hat{V} \Psi_{k}^{(0)} \mathrm{d} q = V_{m k} \mathrm{e}^{\mathrm{i} \omega_{m k} t}, \\ \omega_{m k} = \frac{E_{m}^{(0)} - E_{k}^{(0)}}{\hbar} \end{array}}\end{equation*}
+为含有时间因子的微扰项矩阵元(必须注意, 当 \(\hat{V}\) 显含 t 时, \(V_{mk}\) 也是时间的函
+
+% Source PDF p. 145
+数）.
+
+我们取第 \(n\) 个定态的波函数作为未受扰波函数，\eqref{eq:40.2}式中的相应系数值为 \(a_{n}^{(0)} = 1, k \neq n\) 的 \(a_{k}^{(0)} = 0\). 求一级近似时，\eqref{eq:40.3}式左边的 \(a_{k}\) 写成 \(a_{k} = a_{k}^{(0)} + a_{k}^{(1)}\) ，右边则用 \(a_{k} = a_{k}^{(0)}\) 代入（因为其中已经包含了一级小量 \(V_{mk}\) ）. 结果得
+\begin{equation*}\archiveformula{\mathrm{i} \hbar \frac{\mathrm{d} a_{k}^{(1)}}{\mathrm{d} t} = V_{k n} (t).}\tag{40.4}\label{eq:40.4}\end{equation*}
+为了能够表明所算的修正究竟属于哪个未受扰函数,我们在 \(a_{k}\) 系数中加进第二个下标,写成
+\begin{equation*}\archiveformula{\symbf{\Psi}_{n} = \sum_{k} a_{k n} (t) \symbf{\Psi}_{k}^{(0)}.}\end{equation*}
+
+据此,我们可以把\eqref{eq:40.4}式的积分结果写成以下的形式:
+\begin{equation*}\archiveformula{a_{k n}^{(1)} = - \left(\frac{\mathrm{i}}{\hbar}\right) \int V_{k n} (t) \mathrm{d} t = - \left(\frac{\mathrm{i}}{\hbar}\right) \int V_{k n} \mathrm{e}^{\mathrm{i} \omega_{k n} t} \mathrm{d} t,}\tag{40.5}\label{eq:40.5}\end{equation*}
+
+这个式子确定了一级近似波函数.
+
+现在我们来更详细地考察微扰项 \(\hat{V}\) 为时间的周期函数这一重要情形， \(\hat{V}\) 的形式为
+\begin{equation*}\archiveformula{\hat{V} = \hat{F} e^{- i \omega t} + \hat{G} e^{i \omega t},}\tag{40.6}\label{eq:40.6}\end{equation*}
+其中的 \(\hat{F}\) 和 \(\hat{G}\) 都是和时间无关的算符. 由于 \(\hat{V}\) 是厄米的, 我们必须有
+\begin{equation*}\archiveformula{\hat{F} \mathrm{e}^{- \mathrm{i} \omega t} + \hat{G} \mathrm{e}^{\mathrm{i} \omega t} = \hat{F}^{+} \mathrm{e}^{\mathrm{i} \omega t} + \hat{G}^{+} \mathrm{e}^{- \mathrm{i} \omega t},}\end{equation*}
+由此得 \(\hat{G} = \hat{F}^{+}\) ，即
+\begin{equation*}\archiveformula{G_{n m} = F_{m n}^{*}.}\tag{40.7}\label{eq:40.7}\end{equation*}
+
+应用这个关系式,我们有
+\begin{equation*}\archiveformula{V_{k n} (t) = V_{k n} \mathrm{e}^{\mathrm{i} \omega_{k n} t} = F_{k n} \mathrm{e}^{\mathrm{i} (\omega_{k n} - \omega) t} + F_{n k}^{*} \mathrm{e}^{\mathrm{i} (\omega_{k n} + \omega) t}.}\tag{40.8}\label{eq:40.8}\end{equation*}
+
+代入\eqref{eq:40.5}式并进行积分,我们得到下列波函数展开系数:
+\begin{equation*}\archiveformula{a_{k n}^{(1)} = - \frac{F_{k n} \mathrm{e}^{\mathrm{i} (\omega_{k n} - \omega) t}}{\hbar (\omega_{k n} - \omega)} - \frac{F_{n k}^{*} \mathrm{e}^{\mathrm{i} (\omega_{k n} + \omega) t}}{\hbar (\omega_{k n} + \omega)}.}\tag{40.9}\label{eq:40.9}\end{equation*}
+
+这个表式只有分母都不等于零时\footnote{精确来讲, 这个表式中的分母都不能很小, 否则 \(a_{kn}^{(1)}\) 就不能远小于 1.}才能应用,即所有的 \(k(n\) 为给定)必须满足
+\begin{equation*}\archiveformula{E_{k}^{(0)} - E_{n}^{(0)} \neq \pm \hbar \omega .}\tag{40.10}\label{eq:40.10}\end{equation*}
+
+许多应用问题中,要用到任一物理量f对受扰波函数而言的矩阵元.一级近似中我们有
+\begin{equation*}\archiveformula{f_{n m} (t) = f_{n m}^{(0)} (t) + f_{n m}^{(1)} (t),}\end{equation*}
+其中的
+% Source PDF p. 146
+\begin{equation*}\archiveformula{\begin{array}{l} f_{n m}^{(0)} (t) = \int \Psi_{n}^{(0) *} \hat{f} \Psi_{m}^{(0)} d q = f_{n m}^{(0)} e^{i \omega_{n m} t}, \\ f_{n m}^{(1)} (t) = \int[ \Psi_{n}^{(0) *} \hat{f} \Psi_{m}^{(1)} + \Psi_{n}^{(1) *} \hat{f} \Psi_{m}^{(0)} ] d q. \end{array}}\end{equation*}
+
+把 \(\Psi_{n}^{(1)} = \sum_{k}a_{kn}^{(1)}\Psi_{k}^{(0)}\) 代入上式，式中的 \(a_{kn}^{(1)}\) 由\eqref{eq:40.9}式所确定，易得所求的表式为
+\begin{equation*}\archiveformula{\begin{array}{r l} f_{n m}^{(1)} (t) = & - \mathrm{e}^{\mathrm{i} \omega_{n m} t} \sum_{k} \left\{\left[ \frac{f_{n k}^{(0)} F_{k m}}{\hbar (\omega_{k m} - \omega)} + \frac{f_{k m}^{(0)} F_{n k}}{\hbar (\omega_{k n} + \omega)} \right] \mathrm{e}^{- \mathrm{i} \omega t} + \right. \\ & \left. + \left[ \frac{f_{n k}^{(0)} F_{m k}^{*}}{\hbar (\omega_{k m} + \omega)} + \frac{f_{k m}^{(0)} F_{k n}^{*}}{\hbar (\omega_{k n} - \omega)} \right] \mathrm{e}^{\mathrm{i} \omega t} \right\}. \end{array}}\tag{40.11}\label{eq:40.11}\end{equation*}
+
+这个表式只有当每一项都不太大时才能应用，即所有的频率 \(\omega_{kn},\omega_{km}\) 全都不能太接近于 \(\omega\) 当 \(\omega = 0\) 时，上式回到\eqref{eq:38.12}式.
+
+以上给出的各种公式, 都是对只具离散谱的未受扰能级而言的. 但是这些公式可以立刻推广到还具连续谱的情形中去(和以前一样, 我们所考虑的微扰是对离散谱中的态而言的); 这只要在离散谱能级的求和式中, 简单地补充一项对连续谱的相应求积式就可以了. 这些公式中的能量 \(E_{k}^{(0)}\), 现在不但能取离散谱中的各种数值, 而且能取连续谱中的各种数值, 但是必须保证\eqref{eq:40.9}\eqref{eq:40.11}式中的分母 \(\omega_{kn} \pm \omega\) 没有一个等于零. 如果连续谱处于整个离散谱能级的上面, 那么, 在这种常遇的情况下, 除了\eqref{eq:40.10}以外, 还需要补充下列条件
+\begin{equation*}\archiveformula{E_{\min}^{(0)} - E_{n}^{(0)} > \hbar \omega ,}\tag{40.12}\label{eq:40.12}\end{equation*}
+其中 \(E_{\min}^{(0)}\) 为该连续谱的最低能级.

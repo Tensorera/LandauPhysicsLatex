@@ -1,0 +1,63 @@
+\setcounter{section}{20}\section{The Fokker-Planck equation}\label{sec:21}
+
+% Source PDF p. 98
+A CONSIDERABLE class of transport phenomena is constituted by processes in which the mean changes of quantities (on which the distribution function depends) in each event are small in comparison with their characteristic values. The relaxation times for such processes are long in comparison with the times of the individual events which constitute their microscopic mechanism; in this sense, they may be called slow processes.
+
+A typical instance is the problem of momentum relaxation of a small admixture of a heavy gas in a light one, the latter being regarded as itself in equilibrium. Because of the low concentration of heavy particles, their collisions with one another may be neglected, and only those with the particles of the light gas considered. When a heavy particle collides with light ones, however, its momentum undergoes only a relatively small change.
+
+We shall refer to this specific example, and derive the transport equation satisfied in such cases by the momentum distribution function \(f(t,p)\) of the impurity particles.
+
+Let \(w(\mathbf{p}, \mathbf{q}) d^3 q\) denote the probability per unit time of a change \(\mathbf{p} \to \mathbf{p} - \mathbf{q}\) in the momentum of a heavy particle in an individual collision with a light particle. Then the transport equation for the function \(f(t, \mathbf{p})\) is
+\begin{equation*}\archiveformula{\partial f (t, \mathbf{p}) / \partial t = \int \left\{w (\mathbf{p} + \mathbf{q}, \mathbf{q}) f (t, \mathbf{p} + \mathbf{q}) - w (\mathbf{p}, \mathbf{q}) f (t, \mathbf{p}) \right\} d^{3} q,}\tag{21.1}\label{eq:21.1}\end{equation*}
+where the right-hand side is the difference between the numbers of particles per unit time that enter and leave a given momentum space element \(d^{3}p\). According to the hypotheses used, the function \(w(\mathbf{p},\mathbf{q})\) decreases rapidly with increasing q, and so the most important values of q in the integral are those which are small compared with the mean momentum of the particles. This allows the following expansion to be used in the integrand:
+\begin{equation*}\archiveformula{\begin{array}{l} w (\mathbf{p} + \mathbf{q}, \mathbf{q}) f (t, \mathbf{p} + \mathbf{q}) = w (\mathbf{p}, \mathbf{q}) f (t, \mathbf{p}) + \mathbf{q} \cdot \frac{\partial}{\partial \mathbf{p}} w (\mathbf{p}, \mathbf{q}) f (t, \mathbf{p}) \\ + \frac{1}{2} q_{\alpha} q_{\beta} \frac{\partial^{2}}{\partial p_{\alpha} \partial p_{\beta}} w (\mathbf{p}, \mathbf{q}) f (t, \mathbf{p}). \end{array}}\end{equation*}
+
+The transport equation then becomes
+\begin{equation*}\archiveformula{\frac{\partial f}{\partial t} = \frac{\partial}{\partial p_{\alpha}} \left\{\tilde{A}_{\alpha} f + \frac{\partial}{\partial p_{\beta}} (B_{\alpha \beta} f) \right\},}\tag{21.2}\label{eq:21.2}\end{equation*}
+% Source PDF p. 99
+where
+\begin{equation*}\archiveformula{\tilde{A}_{\alpha} = \int q_{\alpha} w (\mathbf{p}, \mathbf{q}) d^{3} q, \quad B_{\alpha \beta} = \frac{1}{2} \int q_{\alpha} q_{\beta} w (\mathbf{p}, \mathbf{q}) d^{3} q.}\tag{21.3}\label{eq:21.3}\end{equation*}
+
+Thus the transport equation is now a differential (not integro-differential) equation. The quantities \(\tilde{A}_{\alpha}\) and \(B_{\alpha\beta}\) may be symbolically written as follows to show their significance more clearly:
+\begin{equation*}\archiveformula{\tilde{A}_{\alpha} = \sum q_{\alpha} / \delta t, \quad B_{\alpha \beta} = \sum q_{\alpha} q_{\beta} / 2 \delta t,}\tag{21.4}\label{eq:21.4}\end{equation*}
+where the summations are over the (large) number of collisions that occur in the time \(\delta t\).
+
+The expression on the right of \eqref{eq:21.2} is the divergence in momentum space, \(-\partial s_{\alpha}/\partial p_{\alpha}\), of the vector
+\begin{equation*}\archiveformula{\left. \begin{array}{r l} s_{\alpha} & = - \tilde{A}_{\alpha} f - \frac{\partial}{\partial p_{\beta}} (B_{\alpha \beta} f) \\ & = - A_{\alpha} f - B_{\alpha \beta} \partial f / \partial p_{\beta}, \\ A_{\alpha} & = \tilde{A}_{\alpha} + \partial B_{\alpha \beta} / \partial p_{\beta}. \end{array} \right\}}\tag{21.5}\label{eq:21.5}\end{equation*}
+
+Thus equation \eqref{eq:21.2} is, as it should be, an equation of continuity in momentum space, and so the number of particles is automatically conserved in the process. The vector s is the particle flux density in momentum space.
+
+According to equations \eqref{eq:21.4}, the coefficients in the transport equation are expressible in terms of the average characteristics of the collisions, and in this sense their calculation is a purely mechanical problem. In fact, however, there is no need to calculate the \(A_{o}\) and \(B_{0\beta}\) individually; they can be expressed in terms of one another by means of the condition for the flux to be zero in statistical equilibrium. In the present case, the equilibrium distribution function is
+\begin{equation*}\archiveformula{f = \text{ constant } \times \exp (- p^{2} / 2 M T),}\end{equation*}
+where \(M\) is the mass of the heavy gas particles and \(T\) the temperature of the light gas. Substitution of this expression in the equation \(s = 0\) gives
+\begin{equation*}\archiveformula{M T A_{\alpha} = B_{\alpha \beta} p_{\beta}.}\tag{21.6}\label{eq:21.6}\end{equation*}
+
+Thus the transport equation becomes
+\begin{equation*}\archiveformula{\frac{\partial f (t , \mathbf{p})}{\partial t} = \frac{\partial}{\partial p_{\alpha}} \left[ B_{\alpha \beta} \left(\frac{p_{\beta}}{M T} f + \frac{\partial f}{\partial p_{\beta}}\right) \right].}\tag{21.7}\label{eq:21.7}\end{equation*}
+
+The coefficients in the first two terms of the expansion of the collision integral are of the same order of magnitude; the reason is that the averaging of the first powers of the quantities \(q_{\alpha}\) in \eqref{eq:21.4}, whose sign is variable, involves a greater degree of cancellation than the averaging of quadratic expressions. The later terms of the expansion are all small in comparison with the first two.
+
+% Source PDF p. 100
+The only vector on which the coefficients \(B_{\alpha \beta}\) can depend is the momentum \(\mathbf{p}\) of the heavy particles. If the velocities \(\mathbf{p} / M\) of these particles are on average small compared with those of the light particles, they may be regarded as immobile in collisions; in this approximation, the \(B_{\alpha \beta}\) are independent of \(\mathbf{p}\). Thus the tensor \(B_{\alpha \beta}\) reduces to a constant scalar \(B\):
+\begin{equation*}\archiveformula{B_{\alpha \beta} = B \delta_{\alpha \beta}, \quad B = \frac{1}{6} \int q^{2} w (0, \mathbf{q}) d^{3} q,}\tag{21.8}\label{eq:21.8}\end{equation*}
+and equation \eqref{eq:21.7} becomes
+\begin{equation*}\archiveformula{\frac{\partial f}{\partial t} = B \frac{\partial}{\partial \mathbf{p}} \cdot \left(\frac{\mathbf{p}}{M T} f + \frac{\partial f}{\partial \mathbf{p}}\right).}\tag{21.9}\label{eq:21.9}\end{equation*}
+
+There is a formal similarity between \eqref{eq:21.7} and the equation of diffusion in an external field, which is especially evident from the form \eqref{eq:21.9}. The diffusion equation is
+\begin{equation*}\archiveformula{\partial c / \partial t = \operatorname{div} (D \nabla c - b c \mathbf{F}),}\end{equation*}
+where c is the impurity concentration, F the force exerted on the impurity particles by the external field, D the diffusion coefficient, and b the mobility. The processes described by \eqref{eq:21.9} may be referred to as diffusion in momentum space, with B acting as the diffusion coefficient; the relation between the coefficients in the two terms on the right of \eqref{eq:21.9} is analogous to the familiar Einstein relation D = bT between the diffusion coefficient and the mobility (FM, §59).
+
+The transport equation in the form \eqref{eq:21.2}, with the coefficients defined in terms of the averaged characteristics of the elementary events by means of \eqref{eq:21.4}, is called the Fokker-Planck equation (A. D. Fokker 1914; M. Planck 1917). The specific properties of the variables \(p_a\) as the momenta of the particles have played no part in the derivation given. It is therefore clear that an equation of the same form is valid also for the distribution function \(f\) with respect to other variables, provided that the conditions on which the proof is based are satisfied: the relative smallness of the change in the quantities in each event, and the linearity with respect to \(f\) of the integral operator which expresses the change in the function resulting from these events.
+
+As an example, let us take the case of a light gas forming a slight impurity in a heavy gas. In collisions with heavy particles, the momentum of a light particle changes greatly in direction but only slightly in magnitude. Although equation \eqref{eq:21.7} is invalid under these conditions for the distribution function of the impurity gas particles with respect to the momentum vector p, a similar equation can be set up for the distribution with respect to the magnitude p only. If the distribution function is, as before, taken relative to the momentum space element \(d^{3}p\), so that the number of particles having the value of p in a range dp is \(f(t,p)\). \(4np^{3}dp\), the Fokker–Planck equation is valid for the function \(4np^{3}f\) in relation to dp:
+\begin{equation*}\archiveformula{\frac{\partial(f p^{2})}{\partial t} = \frac{\partial}{\partial p} \left\{f p^{2} A + B \frac{\partial}{\partial p} f p^{2} \right\},}\end{equation*}
+% Source PDF p. 101
+or
+\begin{equation*}\archiveformula{\frac{\partial f}{\partial t} = \frac{1}{p^{2}} \frac{\partial}{\partial p} p^{2} \left\{f A + \frac{B}{p^{2}} \frac{\partial}{\partial p} f p^{2} \right\},}\tag{21.10}\label{eq:21.10}\end{equation*}
+where
+\begin{equation*}\archiveformula{B = \frac{1}{2} \sum(\delta p)^{2} / \delta t.}\tag{21.11}\label{eq:21.11}\end{equation*}
+
+The expression in the braces is the radial flux \(s\) in momentum space. It must reduce to zero the case of the equilibrium distribution
+\begin{equation*}\archiveformula{f = \text{ constant } \times \exp (- p^{2} / 2 m T),}\end{equation*}
+where m is the mass of a light particle and T the temperature of the heavy gas. This condition gives a relation between A and B, and the transport equation \eqref{eq:21.10} thus becomes
+\begin{equation*}\archiveformula{\frac{\partial f}{\partial t} = - \frac{1}{p^{2}} \frac{\partial(p^{2} s)}{\partial p}, \quad s = - B \left(\frac{p}{m T} f + \frac{\partial f}{\partial p}\right).}\tag{21.12}\label{eq:21.12}\end{equation*}

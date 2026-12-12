@@ -1,0 +1,95 @@
+## 题面
+
+> [中文第 9 卷 · §71 · 第 2 题 · 原书 PDF 第 289 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch07-ex-s71-problems.tex) / [英文第 9 卷 · §71 · 第 2 题 · 原书 PDF 第 308 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch07-ex-s71-problems.tex)
+
+在 $\mathfrak H\gg4\pi M$、$T\gg\beta\mathfrak H$ 的条件下，求铁磁体磁化强度 $M$ 对沿平衡磁化方向施加的外场 $\mathfrak H$ 的依赖关系。其中 $\beta$ 为磁矩参数，采用高斯单位制，温度用能量单位表示。
+
+## 解答
+
+### 解题思路
+
+外场提高自旋波的激发能，从而减少自旋波对磁化的削弱。先对自旋波占据数求场导数，找出磁化率由哪些波数主导，再对磁化率积分求场依赖。
+
+### 小波数自旋波给出的磁化率
+
+题设的强场条件允许在自旋波谱中略去偶极和晶体各向异性项。取交换刚度参数 $\alpha$ 为常量，用零场磁化强度 $M_0$ 近似交换项中的磁化强度，式（70.11）的能谱为
+
+$$
+\varepsilon(k)=2\beta(\alpha M_0 k^2+\mathfrak H).
+$$
+
+一个自旋波量子使沿场方向的磁矩减少 $2\beta$，所以自旋波对磁化强度的修正为
+
+$$
+M_{\mathrm{mag}}=-2\beta\int
+\frac{1}{e^{\varepsilon(k)/T}-1}\frac{d^3k}{(2\pi)^3}.
+$$
+
+对外场微分，利用 $\partial\varepsilon/\partial\mathfrak H=2\beta$，得到
+
+$$
+\frac{\partial M}{\partial\mathfrak H}\simeq
+\frac{4\beta^2}{T}
+\int\frac{e^{\varepsilon/T}}{(e^{\varepsilon/T}-1)^2}
+\frac{d^3k}{(2\pi)^3}.
+$$
+
+积分的主导尺度为 $k_*=\sqrt{\mathfrak H/(\alpha M_0)}$，此处激发能为 $\beta\mathfrak H$ 的量级。由 $T\gg\beta\mathfrak H$，可在主导区把玻色函数导数中的因子 $e^{\varepsilon/T}/(e^{\varepsilon/T}-1)^2$ 换为 $T^2/\varepsilon^2$。径向积分在 $k\gg k_*$ 时按 $1/k^2$ 收敛，因此可在计算主项时把上限延伸至无穷。于是
+
+$$
+\frac{\partial M}{\partial\mathfrak H}\simeq
+\frac{T}{2\pi^2}
+\int_0^\infty\frac{k^2\,dk}{(\alpha M_0k^2+\mathfrak H)^2}.
+$$
+
+令 $k=k_*x$，并用 $\int_0^\infty x^2(1+x^2)^{-2}\,dx=\pi/4$，得到
+
+$$
+\boxed{\frac{\partial M}{\partial\mathfrak H}\simeq
+\frac{T}{8\pi(\alpha M_0)^{3/2}\sqrt{\mathfrak H}}}.
+$$
+
+### 磁化强度的场依赖
+
+若两个场值 $\mathfrak H_1,\mathfrak H_2$ 都在题设范围内，直接积分得到
+
+$$
+M(\mathfrak H_2)-M(\mathfrak H_1)
+\simeq\frac{T}{4\pi(\alpha M_0)^{3/2}}
+\bigl(\sqrt{\mathfrak H_2}-\sqrt{\mathfrak H_1}\bigr).
+$$
+
+若也用只保留交换作用和外场的谱计算零场基准，积分可取 $\mathfrak H_1=0$，从而得到题中所求的平方根律
+
+$$
+\boxed{M(\mathfrak H)-M_0\simeq
+\frac{T}{4\pi(\alpha M_0)^{3/2}}\sqrt{\mathfrak H}}.
+$$
+
+真实零场与强场区之间还经过偶极作用和各向异性不可忽略的低场区。题设条件直接确定的是强场区内的平方根项及其系数，精确的零场基准需要用低场谱确定。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. Under these conditions, the relativistic terms may be neglected, and $\varepsilon(\mathbf{k})$ written in the form (70.11). Differentiating the expression (71.4), we find
+
+$$
+\frac {\partial M}{\partial \mathfrak {H}} = \frac {4 \beta^ {2}}{T} \int \frac {e ^ {s / T}}{(e ^ {s / T} - 1) ^ {2}} \frac {d ^ {3} k}{(2 \pi) ^ {3}}.
+$$
+
+The important values of $\mathbf{k}$ in the integral are small. Hence
+
+$$
+\frac {\partial M}{\partial \mathfrak {H}} \approx 4 \beta^ {2} T \int \frac {1}{\varepsilon^ {2}} \frac {d ^ {3} k}{(2 \pi) ^ {3}} = \frac {T}{2 \pi^ {2}} \int_ {0} ^ {\infty} \frac {k ^ {2} d k}{(\alpha k ^ {2} M _ {0} + \mathfrak {H}) ^ {2}};
+$$
+
+we take $\alpha =$ constant, and $M_0$ is the value of $M$ for $\mathfrak{H} = 0$ . The final result is
+
+$$
+\frac {\partial M}{\partial \mathfrak {S}} = \frac {T}{8 \pi (\alpha M _ {0}) ^ {3 / 2} \mathfrak {S} ^ {1 / 2}}.
+$$
+
+Thus, under these conditions, $M - M_0 \propto \mathfrak{H}^{1/2}$ .
+
+---

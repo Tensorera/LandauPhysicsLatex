@@ -1,0 +1,116 @@
+\setcounter{section}{11}\section{重力波}\label{sec:12}
+
+% Source PDF p. 49
+在重力场中，处于平衡状态的液体自由面是平的。如果液体自由面在任何一种外部扰动的影响下在任何一个地方偏离了它的平衡位置，在液体中就会出现运动。这种运动将以波的形式沿液体的整个自由面传播，这样的波称为重力波, 因为它们起因于重力场的作用. 重力波主要发生在液体自由面上, 但它们也影响液体内部, 只不过随着深度的增加, 其影响越来越小.
+
+% Source PDF p. 50
+我们在这里将考虑这样的重力波, 其中运动液体微元的速度如此之小, 以致于欧拉方程中的 \((\pmb{v} \cdot \nabla) \pmb{v}\) 这一项与 \(\partial \pmb{v} / \partial t\) 相比可以忽略不计. 容易解释这个条件在物理上的含义. 在重力波中, 液体微元发生振动, 它们在与振动周期 \(\tau\) 的量级相当的时间间隔内移动了与波的振幅 \(a\) 的量级相当的距离. 所以, 液体微元速度 \(v\) 具有量级 \(a / \tau\). 此外, 在 \(\tau\) 量级的时间间隔内, 以及在沿着波传播方向的 \(\lambda\) 量级的距离内 ( \(\lambda\) 是波长), 速度 \(v\) 有显著的变化, 所以速度对时间的导数的量级为 \(v / \tau\), 对坐标的导数的量级为 \(v / \lambda\). 因此, 条件 \((\pmb{v} \cdot \nabla) \pmb{v} \ll \partial \pmb{v} / \partial t\) 等价于.
+
+\begin{equation*}\archiveformula{\frac{1}{\lambda} \left(\frac{a}{\tau}\right)^{2} \ll \frac{a}{\tau} \cdot \frac{1}{\tau},}\end{equation*}
+即
+\begin{equation*}\archiveformula{a \ll \lambda ,}\tag{12.1}\label{eq:12.1}\end{equation*}
+即波的振幅应当远小于波长. 我们在 \hyperref[sec:9]{\S~9} 中已经知道, 如果可以忽略运动方程中的 \((\pmb{v} \cdot \nabla) \pmb{v}\) 这一项, 流动就是有势的. 再假设流体不可压缩, 我们就能应用方程 \eqref{eq:10.6} 和 \eqref{eq:10.7}, 并且在方程 \eqref{eq:10.7} 中, 现在可以忽略速度平方项 \(v^2 / 2\). 令 \(f(t) = 0\) 并在重力场中引入项 \(\rho g z\), 我们得到
+\begin{equation*}\archiveformula{p = - \rho g z - \rho \frac{\partial \varphi}{\partial t}.}\tag{12.2}\label{eq:12.2}\end{equation*}
+这里, \(z\) 轴就像通常那样被选取为竖直向上, 而 \(xy\) 平面位于液体的平衡自由面上.
+
+如果用 \(\zeta\) 表示液体自由面上的点的 \(z\) 坐标, 则 \(\zeta\) 是 \(x, y\) 和 \(t\) 的函数. 在平衡时 \(\zeta = 0\), 所以 \(\zeta\) 是液体自由面在振动时在竖直方向上的位移. 设作用在液体自由面上的压强 \(p_0\) 保持恒定, 则根据 \eqref{eq:12.2}, 在自由面上有
+\begin{equation*}\archiveformula{p_{0} = - \rho g \zeta - \rho \frac{\partial \varphi}{\partial t}.}\end{equation*}
+
+只要重新定义速度势 \(\varphi\) (加上与坐标无关的量 \(p_{0}t/\rho\) ), 就可以消去常量 \(p_{0}\), 从而让液体自由面上的条件具有以下形式:
+\begin{equation*}\archiveformula{g \zeta + \left. \frac{\partial \varphi}{\partial t} \right|_{z = \zeta} = 0.}\tag{12.3}\label{eq:12.3}\end{equation*}
+
+波的振幅很小, 这意味着位移 \(\zeta\) 也很小. 因此, 可以认为自由面上的点的垂直速度分量在同样近似下等于位移 \(\zeta\) 对时间的导数: \(v_{z} = \partial \zeta / \partial t\). 但 \(v_{z} = \partial \varphi / \partial z\), 再利用 \eqref{eq:12.3}, 则有
+\begin{equation*}\archiveformula{\left. \frac{\partial \varphi}{\partial z} \right|_{z = \zeta} = \frac{\partial \zeta}{\partial t} = - \frac{1}{g} \left. \frac{\partial^{2} \varphi}{\partial t^{2}} \right|_{z = \zeta}.}\end{equation*}
+
+% Source PDF p. 51
+因为振幅很小, 所以在这个条件中可以用 \(z = 0\) 时的导数值代替 \(z = \zeta\) 时的导数值. 于是, 我们最终得到用来确定重力波运动的以下方程组:
+\begin{equation*}\archiveformula{\Delta \varphi = 0,}\tag{12.4}\label{eq:12.4}\end{equation*}
+\begin{equation*}\archiveformula{\left(\frac{\partial \varphi}{\partial z} + \frac{1}{g} \frac{\partial^{2} \varphi}{\partial t^{2}}\right)_{z = 0} = 0.}\tag{12.5}\label{eq:12.5}\end{equation*}
+
+下面在研究液体自由面上的波时, 我们将认为自由面是无界的. 此外, 我们还将假设波长远小于液体深度, 从而可以把液体看做无穷深的. 所以, 我们不再写出液体侧面和底部的边界条件.
+
+考虑沿 \(x\) 轴传播并且在 \(y\) 方向上均匀的重力波. 对于这样的波, 所有的量都与坐标 \(y\) 无关. 我们将寻求这样的解, 它是时间和坐标 \(x\) 的简单周期函数:
+\begin{equation*}\archiveformula{\varphi = f (z) \cos (k x - \omega t),}\end{equation*}
+式中 \(\omega\) 是波的圆频率 (我们将把它简称为频率), \(k\) 是波数, \(\lambda = 2\pi / k\) 是波长. 把这个表达式代入方程 \eqref{eq:12.4}, 对 \(f(z)\) 得到方程
+\begin{equation*}\archiveformula{\frac{\mathrm{d}^{2} f}{\mathrm{d} z^{2}} - k^{2} f = 0.}\end{equation*}
+
+随深度增加 (即当 \(z \to -\infty\) 时) 而衰减的解是
+\begin{equation*}\archiveformula{\varphi = A \mathrm{e}^{k z} \cos (k x - \omega t).}\tag{12.6}\label{eq:12.6}\end{equation*}
+
+我们还要满足边界条件 \eqref{eq:12.5}. 把 \eqref{eq:12.6} 代入其中, 得到波数与频率之间的关系 (即波的所谓色散关系):
+\begin{equation*}\archiveformula{\omega^{2} = k g.}\tag{12.7}\label{eq:12.7}\end{equation*}
+
+只要计算速度势对坐标的导数, 即可得到液体内的速度分布:
+\begin{equation*}\archiveformula{\begin{array}{l} v_{x} = - A k \mathrm{e}^{k z} \sin (k x - \omega t), \\ v_{z} = A k \mathrm{e}^{k z} \cos (k x - \omega t). \end{array}}\tag{12.8}\label{eq:12.8}\end{equation*}
+
+我们看出，液体的速度随深度的增加按指数律减小。在空间的任何给定点上(即当 \(x, z\) 给定时)，速度矢量在 \(xz\) 平面内匀速旋转，其大小保持不变。
+
+我们再来确定重力波内液体点的迹线. 暂且用 \(x, z\) 表示运动的液体点 (而不是固定不动的空间点) 的坐标, 用 \(x_0, z_0\) 表示液体点的平衡位置的 \(x, z\) 的值. 于是,
+\begin{equation*}\archiveformula{v_{x} = \frac{\mathrm{d} x}{\mathrm{d} t}, \quad v_{z} = \frac{\mathrm{d} z}{\mathrm{d} t},}\end{equation*}
+
+% Source PDF p. 52
+并且在小振幅波的情况下可以近似地用 \(x_0, z_0\) 代替 \eqref{eq:12.8} 右边的 \(x, z\). 对时间进行积分, 我们得到
+\begin{equation*}\archiveformula{\begin{array}{l} x - x_{0} = - A \frac{k}{\omega} \mathrm{e}^{k z_{0}} \cos (k x_{0} - \omega t), \\ z - z_{0} = - A \frac{k}{\omega} \mathrm{e}^{k z_{0}} \sin (k x_{0} - \omega t). \end{array}}\tag{12.9}\label{eq:12.9}\end{equation*}
+
+因此, 液体点围绕点 \((x_0, z_0)\) 作圆周运动, 相应半径随深度按指数律减小.
+
+重力波的传播速度 \(U\) 等于 \(\partial \omega / \partial k\), 这将在 \hyperref[sec:67]{\S~67} 中加以证明. 把 \(\omega = \sqrt{kg}\) 代入其中, 我们就得到无穷深液体的无界自由面上的重力波的传播速度
+\begin{equation*}\archiveformula{U = \frac{1}{2} \sqrt{\frac{g}{k}} = \frac{1}{2} \sqrt{\frac{g \lambda}{2 \pi}}.}\tag{12.10}\label{eq:12.10}\end{equation*}
+
+它随着波长的增加而增加.
+
+重力长波. 上面研究了波长远小于液体深度的重力波, 现在研究相反的极限情况——波长远大于液体深度的波. 这样的波称为长波.
+
+首先考虑长波在渠道中的传播. 我们将认为, 渠道具有无穷大的长度 (渠道沿着 \(x\) 轴的方向), 而其横截面形状可以是任意的, 并且可以沿长度方向变化. 用 \(S = S(x, t)\) 表示渠道中液体的横截面积, 并假设渠道的深度和宽度都远小于波长.
+
+我们在这里将讨论液体沿渠道运动时出现的纵波. 在这样的长波中, 速度沿渠道长度方向的分量 \(v_{x}\) 远大于分量 \(v_{y}, v_{z}\).
+
+如果略去速度分量 \(v_{x}\) 的下标 x, 再忽略小项, 就可以把欧拉方程在 x 方向和 z 方向上的投影分别写为以下形式:
+\begin{equation*}\archiveformula{{\frac{\partial v}{\partial t}} = - {\frac{1}{\rho}} {\frac{\partial p}{\partial x}}, \quad {\frac{1}{\rho}} {\frac{\partial p}{\partial z}} = - g}\end{equation*}
+
+(这里之所以忽略速度的二次项, 是因为仍然像前面那样认为波的振幅是小量). 注意到在自由面 \((z = \zeta)\) 上应有 \(p = p_{0}\) ，我们从第二个方程得到
+\begin{equation*}\archiveformula{p = p_{0} + g \rho (\zeta - z).}\end{equation*}
+
+把这个表达式代入第一个方程, 得到
+\begin{equation*}\archiveformula{\frac{\partial v}{\partial t} = - g \frac{\partial \zeta}{\partial x}.}\tag{12.11}\label{eq:12.11}\end{equation*}
+
+可以像推导连续性方程那样得到用来确定两个未知量 \(v\) 和 \(\zeta\) 的第二个方程, 它实质上就是上述情况下的连续性方程. 我们来考虑渠道中相距 \(\mathrm{d}x\) 的两个横截面之间的液体区域. 在单位时间内, 有体积为 \((Sv)_x\) 的液体从一个横截面流入, 还有体积为 \((Sv)_{x + \mathrm{d}x}\) 的液体从另一个横截面流出. 因此, 两个横截面之间的液体体积改变了
+% Source PDF p. 53
+\begin{equation*}\archiveformula{(S v)_{x + \mathrm{d} x} - (S v)_{x} = \frac{\partial(S v)}{\partial x} \mathrm{d} x.}\end{equation*}
+
+但是, 根据液体的不可压缩性, 这个变化只能是由液面高度的变化造成的. 单位时间内上述横截面之间液体体积的变化等于
+\begin{equation*}\archiveformula{\frac{\partial S}{\partial t} \mathrm{d} x,}\end{equation*}
+所以可以写出
+\begin{equation*}\archiveformula{\frac{\partial S}{\partial t} \mathrm{d} x = - \frac{\partial(S v)}{\partial x} \mathrm{d} x,}\end{equation*}
+即
+\begin{equation*}\archiveformula{\frac{\partial S}{\partial t} + \frac{\partial(S v)}{\partial x} = 0.}\tag{12.12}\label{eq:12.12}\end{equation*}
+
+这就是所需的连续性方程.
+
+设 \(S_0\) 是渠道中液体的横截面积在液体静止时的值, 则 \(S = S_0 + S'\), 其中 \(S'\) 是该横截面积在有波动时的变化. 因为液面高度在波动过程中只有很小的变化, 所以可以把 \(S'\) 写为 \(b\zeta\) 的形式, 其中 \(b\) 是液体自由面的相应宽度. 于是, 方程 \eqref{eq:12.12} 的形式变为
+\begin{equation*}\archiveformula{b \frac{\partial \zeta}{\partial t} + \frac{\partial(S_{0} v)}{\partial x} = 0.}\tag{12.13}\label{eq:12.13}\end{equation*}
+
+把 \eqref{eq:12.13} 对 \(t\) 微分, 再把 \eqref{eq:12.11} 中的 \(\partial v / \partial t\) 代入其中, 就得到
+\begin{equation*}\archiveformula{\frac{\partial^{2} \zeta}{\partial t^{2}} - \frac{g}{b} \frac{\partial}{\partial x} \left(S_{0} \frac{\partial \zeta}{\partial x}\right) = 0.}\tag{12.14}\label{eq:12.14}\end{equation*}
+
+如果渠道的横截面沿整个渠道保持不变, 则 \(S_0 = \mathrm{const}\), 从而
+\begin{equation*}\archiveformula{\frac{\partial^{2} \zeta}{\partial t^{2}} - \frac{g S_{0}}{b} \frac{\partial^{2} \zeta}{\partial x^{2}} = 0.}\tag{12.15}\label{eq:12.15}\end{equation*}
+
+这种形式的方程称为波动方程. 在 \hyperref[sec:64]{\S~64} 中将证明, 与此相应的是以速度 \(U\) 传播的波, 并且 \(U\) 与频率无关, 它等于 \(\partial^2\zeta/\partial x^2\) 的系数的平方根. 因此, 渠道中重力长波的传播速度等于
+\begin{equation*}\archiveformula{U = \sqrt{\frac{g S_{0}}{b}}.}\tag{12.16}\label{eq:12.16}\end{equation*}
+
+用类似方法可以研究大水池中的长波, 这时假设水池在 \((xy\) 平面的) 两个方向上都是无穷大的. 用字母 \(h\) 表示水池中液体的深度. 在速度的三个分量中, \(v_{z}\) 现在是小量. 欧拉方程具有类似于 \eqref{eq:12.11} 的形式:
+\begin{equation*}\archiveformula{\frac{\partial v_{x}}{\partial t} + g \frac{\partial \zeta}{\partial x} = 0, \quad \frac{\partial v_{y}}{\partial t} + g \frac{\partial \zeta}{\partial y} = 0.}\tag{12.17}\label{eq:12.17}\end{equation*}
+
+% Source PDF p. 54
+采用类似于 \eqref{eq:12.12} 的推导方法可以得到连续性方程, 其形式为
+\begin{equation*}\archiveformula{\frac{\partial h}{\partial t} + \frac{\partial(h v_{x})}{\partial x} + \frac{\partial(h v_{y})}{\partial y} = 0.}\end{equation*}
+
+把深度 \(h\) 写为 \(h = h_0 + \zeta\), 其中 \(h_0\) 是平衡时的深度, 于是
+\begin{equation*}\archiveformula{\frac{\partial \zeta}{\partial t} + \frac{\partial(h_{0} v_{x})}{\partial x} + \frac{\partial(h_{0} v_{y})}{\partial y} = 0.}\tag{12.18}\label{eq:12.18}\end{equation*}
+
+假设水池底面水平 \((h_0 = \mathrm{const})\) 。把 \eqref{eq:12.18} 对 \(t\) 微分, 再用 \eqref{eq:12.17} 进行代换, 得到
+\begin{equation*}\archiveformula{\frac{\partial^{2} \zeta}{\partial t^{2}} - g h_{0} \left(\frac{\partial^{2} \zeta}{\partial x^{2}} + \frac{\partial^{2} \zeta}{\partial y^{2}}\right) = 0.}\tag{12.19}\label{eq:12.19}\end{equation*}
+
+这仍然是一个 (二维) 波动方程, 相应的波具有传播速度
+\begin{equation*}\archiveformula{U = \sqrt{g h_{0}}.}\tag{12.20}\label{eq:12.20}\end{equation*}

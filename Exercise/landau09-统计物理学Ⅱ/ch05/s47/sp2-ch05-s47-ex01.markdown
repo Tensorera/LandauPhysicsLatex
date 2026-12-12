@@ -1,0 +1,71 @@
+## 题面
+
+> [中文第 9 卷 · §47 · 第 1 题 · 原书 PDF 第 194 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch05-ex-s47-problems.tex) / [英文第 9 卷 · §47 · 第 1 题 · 原书 PDF 第 203 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch05-ex-s47-problems.tex)
+
+求半径为 $R\ll\delta$ 的超导小球在均匀外磁场中的临界场，其中 $\delta$ 为零场穿透深度。采用高斯单位制。（V. L. 金兹堡，1958 年。）
+
+## 解答
+
+### 解题思路
+
+若转变连续，临界场就是正常态刚好能形成无穷小超导序参量的场，对应线性化金兹堡–朗道算符的最低本征值。若小球也远小于相干长度，最低模近似为常数，磁场造成的本征值移动可用矢势平方的球内平均求出。
+
+### 线性失稳与最低本征值
+
+记外场为 $\boldsymbol{\mathfrak H}$，其大小为 $\mathfrak H$。在线性失稳点，超导电流为 $|\psi|^2$ 阶，故可用均匀外场求线性化方程。令 $e>0$ 为元电荷，$m$ 为电子质量，取球心为原点并选用
+
+$$
+\boldsymbol A=\frac12\boldsymbol{\mathfrak H}\times\boldsymbol r,\qquad
+\hat K=\frac{1}{4m}\left(-\mathrm i\hbar\nabla-\frac{2e}{c}\boldsymbol A\right)^2.
+$$
+
+正常态在 $\hat K$ 的最低本征值 $E_0(\mathfrak H)$ 降至 $|a|$ 时达到线性失稳的边界。球面上 $\boldsymbol n\cdot\boldsymbol A=0$，所以无垂直超流的协变边界条件化为 $\partial\psi/\partial n=0$。
+
+零场时最低模为常数。由于 $\nabla\cdot\boldsymbol A=0$，算符中对 $\boldsymbol A$ 为线性的项正比于 $\boldsymbol A\cdot\nabla$，作用在常数模上为零。因此最低本征值的领先场修正来自 $\boldsymbol A^2$ 项
+
+$$
+E_0(\mathfrak H)\simeq\frac{e^2}{mc^2}\overline{\boldsymbol A^2},
+$$
+
+其中横线表示球体积平均。由 $\overline{r^2}=3R^2/5$ 和球对称性，
+
+$$
+\overline{\boldsymbol A^2}
+=\frac{\mathfrak H^2}{4}\,\frac23\,\overline{r^2}
+=\frac{\mathfrak H^2R^2}{10},
+\qquad
+E_0(\mathfrak H)\simeq\frac{e^2\mathfrak H^2R^2}{10mc^2}.
+$$
+
+### 临界场及小球近似的条件
+
+体材料的热力学临界场满足 $H_{\mathrm c}^2\delta^2=mc^2|a|/(2e^2)$。令 $E_0=|a|$，得到小球的领先阶临界场
+
+$$
+\boxed{H_{\mathrm c}^{(\text{球})}\simeq
+\sqrt{20}\,H_{\mathrm c}\frac{\delta}{R}}.
+$$
+
+常数模微扰还要求临界点处的 $|a|$ 远小于非均匀模的能级间隔，后者为 $\hbar^2/(mR^2)$ 量级。由 $\xi^2=\hbar^2/(4m|a|)$，实际条件是 $R\ll\xi$。固定材料并取 $R/\delta\to0$ 时，$R/\xi$ 也趋于零。在 $R\ll\xi,\delta$ 的极限下，磁屏蔽对四次项的相对修正为 $R^2/\delta^2$ 量级，领先阶四次项为正，正常态失稳点对应连续的超导转变。
+
+若只给定 $R\ll\delta$，同时允许 $\kappa=\delta/\xi$ 很大，则 $R/\xi=\kappa R/\delta$ 未必小。此时仍可用均匀场中的最低本征值条件 $E_0(\mathfrak H)=|a|$ 确定正常态的失稳场。常数模平均及其 $\sqrt{20}$ 系数需要额外的小尺度条件。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. In this case (as in a thin film; see §45, Problem) the superconductivity is destroyed by a phase transition of the second kind. The critical field for a sphere may be found as that below which the $n$ phase ceases to be stable with respect to the formation of $s$ -phase nuclei. As in the text, this amounts to finding the lowest eigenvalue of the Schrödinger's equation (47.1). With the condition $R \ll \delta$ , this may be sought by means of perturbation theory with respect to the external field, the unperturbed wave function being $\psi = \text{constant}$ (the nucleus occupies the whole volume of the sphere). The eigenvalue is then simply the mean value of the perturbation operator $(2eA/c)^2/4m$ (the mean value of the operator $(ieh/mc)\mathbf{A}.\nabla$ for $\psi = \text{constant}$ is zero). The vector potential of the uniform field must here be taken as $\mathbf{A} = \frac{1}{2}\tilde{\theta} \times r$ ; with this gauge, the solution $\psi = \text{constant}$ satisfies on the surface of the sphere the boundary condition (45.15), which reduces to n. $\mathbf{A} = 0$ . The result of the averaging is
+
+$$
+E _ {0} = \frac {e ^ {2}}{4 m c ^ {2}} \frac {2}{3} \mathfrak {H} ^ {2} \overline {{{r ^ {2}}}} = \frac {e ^ {2} \mathfrak {H} ^ {2} R ^ {2}}{1 0 m c ^ {2}}.
+$$
+
+The critical field is found, as in the text, from the condition $E_{0} = |a|$ , which gives
+
+$$
+H _ {c} ^ {\mathrm{sph}} = \sqrt {2 0 H _ {e} \delta / R}.
+$$
+
+The legitimacy of using perturbation theory is confirmed by the fact that the value found for $E_0$ (at $\mathfrak{S} = H^{\mathfrak{ph}}$ ), with the condition $R \ll \delta$ , is in fact small compared with the next eigenvalue, which would correspond to a wave function varying within the sphere and would be of the order of $\hbar^2 / mR^2$ .
+
+---

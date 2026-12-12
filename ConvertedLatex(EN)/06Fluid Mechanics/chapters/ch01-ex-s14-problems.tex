@@ -1,0 +1,49 @@
+\archiveproblems{Problems}
+
+% Source PDF p. 54
+\noindent \textbf{PROBLEM 1.} Determine the motion in an axially symmetrical wave propagated along the axis of an incompressible fluid rotating as a whole (W. Thomson 1880).
+
+\noindent \textbf{SOLUTION.} We take cylindrical polar coordinates \(r, \phi, z\), with the \(z\) -axis parallel to \(\Omega\). In an axially symmetrical wave, all quantities are independent of the angle variable \(\phi\). The dependence on time and on the coordinate \(z\) is given by a factor \(\exp[i(kz - \omega t)]\). Taking components in \eqref{eq:14.3}, we get
+\begin{equation*}\archiveformula{- i \omega v_{r} - 2 \Omega v_{\phi} = - (1 / \rho) \partial p^{\prime} / \partial r,}\tag{1}\end{equation*}
+\begin{equation*}\archiveformula{- i \omega v_{\phi} + 2 \Omega v_{r} = 0, \quad - i \omega v_{z} = - (i k / \rho) p^{\prime}.}\tag{2}\end{equation*}
+
+These are to be combined with the equation of continuity
+\begin{equation*}\archiveformula{\frac{1}{r} \frac{\partial}{\partial r} (r v_{r}) + i k v_{z} = 0.}\tag{3}\end{equation*}
+
+Expressing \(v_{\phi}\) and \(p'\) in terms of \(v_r\) by means of (2) and (3) and substituting in (1), we find the equation
+\begin{equation*}\archiveformula{\frac{\mathrm{d}^{2} F}{\mathrm{d} r^{2}} + \frac{1}{r} \frac{\mathrm{d} F}{\mathrm{d} r} + \left[ \frac{4 \Omega^{2} k^{2}}{\omega^{2}} - k^{2} - \frac{1}{r^{2}} \right] F = 0}\tag{4}\end{equation*}
+for the function \(F(r)\) which determines the radial dependence of \(v_{r}\):
+\begin{equation*}\archiveformula{v_{r} = F (r) e^{i (\omega t - k z)}.}\end{equation*}
+
+The solution that vanishes for \(r = 0\) is
+\begin{equation*}\archiveformula{F = \text{ constant } \times J_{1} [ k r \sqrt{\{(4 \Omega^{2} / \omega^{2}) - 1 \}} ],}\tag{5}\end{equation*}
+where \(J_{1}\) is a Bessel function of order 1.
+
+The motion comprises regions between coaxial cylinders with radius \(r_{n}\) such that
+\begin{equation*}\archiveformula{k r_{n} \sqrt{\left\{\left(4 \Omega^{2} / \omega^{2}\right) - 1 \right\}} = x_{n},}\end{equation*}
+where \(x_{1}, x_{2}, \ldots\) are the successive zeros of \(J_{1}(x)\). On these cylindrical surfaces \(v_{r} = 0\), and the fluid therefore does not cross them.
+
+For these waves in an infinite fluid, \(\omega\) is independent of k. The possible values of the frequency are, however, restricted by the condition \(\omega < 2\Omega\); if this is not satisfied, (4) has no solution satisfying the necessary conditions of finiteness.
+
+If the rotating fluid is bounded by a cylindrical wall with radius R, we have to use the condition \(v_{r}=0\) at the wall. This gives the relation
+\begin{equation*}\archiveformula{k a \sqrt{\left\{(4 \Omega^{2} / \omega^{2}) - 1 \right\}} = x_{n}}\end{equation*}
+between \(\omega\) and \(k\) for a wave with a given \(n\) (the number of coaxial regions in it).
+
+\noindent \textbf{PROBLEM 2.} Derive an equation describing an arbitrary small perturbation of the pressure in a rotating fluid. SOLUTION. Equation \eqref{eq:14.3} in components is
+\begin{equation*}\archiveformula{\frac{\partial v_{x}}{\partial t} - 2 \Omega v_{y} = - \frac{1}{\rho} \frac{\partial p^{\prime}}{\partial x}, \quad \frac{\partial v_{y}}{\partial t} + 2 \Omega v_{x} = - \frac{1}{\rho} \frac{\partial p^{\prime}}{\partial y}, \quad \frac{\partial v_{z}}{\partial t} = - \frac{1}{\rho} \frac{\partial p^{\prime}}{\partial z}.}\tag{1}\end{equation*}
+
+% Source PDF p. 55
+Differentiating these with respect to \(x, y\), and \(z\), adding, and using \(\operatorname{div} \mathbf{v} = 0\), we find
+\begin{equation*}\archiveformula{\frac{1}{\rho} \triangle p^{\prime} = 2 \Omega \left(\frac{\partial v_{y}}{\partial x} - \frac{\partial v_{x}}{\partial y}\right).}\end{equation*}
+
+Differentiation with respect to t, again using equations (1), gives
+\begin{equation*}\archiveformula{\frac{1}{\rho} \frac{\partial}{\partial t} \triangle p^{\prime} = 4 \Omega^{2} \frac{\partial v_{z}}{\partial z},}\end{equation*}
+and by a further differentiation with respect to \(t\) we arrive at the final equation
+\begin{equation*}\archiveformula{\frac{\partial^{2}}{\partial t^{2}} \triangle p^{\prime} + 4 \Omega^{2} \frac{\partial^{2} p^{\prime}}{\partial z^{2}} = 0.}\tag{2}\end{equation*}
+
+For periodic perturbations with frequency \(\omega\), this becomes
+\begin{equation*}\archiveformula{\frac{\partial^{2} p^{\prime}}{\partial x^{2}} + \frac{\partial^{2} p^{\prime}}{\partial y^{2}} + \left(1 - \frac{4 \Omega^{2}}{\omega^{2}}\right) \frac{\partial^{2} p^{\prime}}{\partial z^{2}} = 0.}\tag{3}\end{equation*}
+
+For waves having the form \eqref{eq:14.5}, this of course gives the known dispersion relation \eqref{eq:14.8}, with \(\omega < 2\Omega\) and a negative coefficient of \(\partial^2 p' / \partial z^2\) in (3). Perturbations from a point source are propagated along generators of a cone whose axis is along \(\Omega\) and whose vertical angle is \(2\theta\), where \(\sin \theta = \omega / 2\Omega\).
+
+When \(\omega > 2\Omega\), the coefficient of \(\partial^2 p' / \partial z^2\) in (3) is positive, and this equation becomes Laplace's equation by an obvious change in the \(z\) scale. In this case, a point source of perturbation affects the whole volume of the fluid, to an extent that decreases away from the source according to a power law.

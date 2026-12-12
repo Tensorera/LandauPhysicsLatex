@@ -1,0 +1,200 @@
+\archiveproblems{习题}
+
+% Source PDF p. 38
+1. 设圆柱形容器以恒定角速度 \(\Omega\) 绕它的轴转动, 求该容器内受重力场作用的不可压缩液体的表面形状\footnote{这里认为圆柱轴垂直于水平面, 液体相对于容器静止 (相对平衡). ——译者}.
+
+\noindent \textbf{解:} 取圆柱轴为 \(z\) 轴, 则 \(v_{x} = -\Omega y\), \(v_{y} = \Omega x\), \(v_{z} = 0\). 连续性方程自动满足, 而欧拉方程 \eqref{eq:10.1} 给出
+\begin{equation*}\archiveformula{x \Omega^{2} = \frac{1}{\rho} \frac{\partial p}{\partial x}, \quad y \Omega^{2} = \frac{1}{\rho} \frac{\partial p}{\partial y}, \quad \frac{1}{\rho} \frac{\partial p}{\partial z} + g = 0.}\end{equation*}
+
+这些方程的通解是
+\begin{equation*}\archiveformula{{\frac{p}{\rho}} = {\frac{1}{2}} \Omega^{2} (x^{2} + y^{2}) - g z + \mathrm{const}.}\end{equation*}
+
+在自由面上 \(p = \mathrm{const}\), 所以自由面是抛物面 \(z = \Omega^2(x^2 + y^2) / 2g\) (原点位于自由面最低点).
+
+2. 设一个球体 (半径为 \(R\) ) 以速度 \(\pmb{u}\) 在不可压缩理想流体中运动, 求绕球体的势流.
+
+\noindent \textbf{解：}流体在无穷远处的速度应当等于零．众所周知，1/r 和 1/r 对坐标的各阶导数都是拉普拉斯方程 \(\Delta\varphi=0\) 的解（原点位于球心），并且在无穷远处为零．考虑到球体的完全对称性，在问题的解中只能出现一个处处相同的矢量，即球体的运动速度 u．因为拉普拉斯方程和边界条件都是线性的，所以 \(\varphi\) 必须线性地包含 u．能由 u 和 1/r 的各阶导数构成的唯一标量是标积 \(\boldsymbol{u}\cdot\nabla(1/r)\) ，所以我们将寻求以下形式的 \(\varphi\) ：
+\begin{equation*}\archiveformula{\varphi = \boldsymbol{A} \cdot \nabla \frac{1}{r} = - \frac{\boldsymbol{A} \cdot \boldsymbol{n}}{r^{2}}}\end{equation*}
+
+(n 是径矢方向上的单位矢量). 边界条件要求流体速度 v 和球体速度 u 在球面上的法向分量相等, 即当 r = R 时 \(v \cdot n = u \cdot n\), 由此可以确定处处相同的矢量 A. 这个条件给出 \(A = u R^{3}/2\), 于是
+\begin{equation*}\archiveformula{\varphi = - \frac{R^{3}}{2 r^{2}} \boldsymbol{u} \cdot \boldsymbol{n}, \quad \boldsymbol{v} = \frac{R^{3}}{2 r^{3}} [ 3 \boldsymbol{n} (\boldsymbol{u} \cdot \boldsymbol{n}) - \boldsymbol{u} ].}\end{equation*}
+
+从方程 \eqref{eq:10.7} 可以求出压强分布:
+\begin{equation*}\archiveformula{p = p_{0} - \frac{\rho v^{2}}{2} - \rho \frac{\partial \varphi}{\partial t}}\end{equation*}
+
+\((p_0\) 为无穷远处的压强). 在计算导数 \(\partial \varphi / \partial t\) 时应当注意, 原点 (已经取在球心) 是以速度 \(u\) 移动的. 于是,
+\begin{equation*}\archiveformula{\frac{\partial \varphi}{\partial t} = \frac{\partial \varphi}{\partial \boldsymbol{u}} \cdot \dot{\boldsymbol{u}} - \boldsymbol{u} \cdot \nabla \varphi .}\end{equation*}
+
+% Source PDF p. 39
+球面上的压强分布由以下公式给出：
+\begin{equation*}\archiveformula{p = p_{0} + \frac{\rho u^{2}}{8} (9 \cos^{2} \theta - 5) + \frac{\rho R}{2} \boldsymbol{n} \cdot \dot{\boldsymbol{u}}}\end{equation*}
+
+\((\theta\) 是 \(\pmb{n}\) 与 \(\pmb{u}\) 之间的夹角).
+
+3. 问题同上, 但把球体改为一个无穷长圆柱体, 它垂直于自身的轴运动\footnote{关于绕椭球体和椭圆柱体的势流这类更一般问题的解，可以参考以下书籍：Кочин Н. Е., Ки-бель И. А., Розе Н. В. Теоретическая гидромеханика. Ч. 1. Москва: Физматгиз, 1963 (Н. Е. 柯钦, И. А. 基别里, Н. В. 罗斯. 理论流体力学. 第一卷 (共 2 册). 曹俊, 余常昭, 陈耀松等译. 北京: 高等教育出版社, 1956). 第七章; Lamb H. Hydrodynamics. 6th ed. Cambridge: Cambridge Univ. Press, 1932 (Н. 兰姆. 理论流体动力学. 上册. 游镇雄译. 北京: 科学出版社, 1990). \hyperref[sec:103]{\S~103}—\hyperref[sec:116]{\S~116}.}.
+
+\noindent \textbf{解：}流动与轴向坐标无关，所以应当求解二维拉普拉斯方程。在无穷远处为零的解是 \(\ln r\) 对坐标的一阶和高阶导数（ \(r\) 是垂直于圆柱轴的径矢）。我们将寻求以下形式的解：
+\begin{equation*}\archiveformula{\varphi = \pmb {A} \cdot \nabla \ln r = \frac{\pmb {A} \cdot \pmb {n}}{r}.}\end{equation*}
+
+利用边界条件得到 \(\pmb{A} = -R^2\pmb{u}\), 所以
+\begin{equation*}\archiveformula{\varphi = - \frac{R^{2}}{r} \boldsymbol{u} \cdot \boldsymbol{n}, \quad \boldsymbol{v} = \frac{R^{2}}{r^{2}} [ 2 \boldsymbol{n} (\boldsymbol{u} \cdot \boldsymbol{n}) - \boldsymbol{u} ].}\end{equation*}
+
+圆柱面上的压强由以下公式给出：
+\begin{equation*}\archiveformula{p = p_{0} + \frac{\rho u^{2}}{2} (4 \cos^{2} \theta - 3) + \rho R \boldsymbol{n} \cdot \dot{\boldsymbol{u}}.}\end{equation*}
+
+4. 设椭球形容器以角速度 \(\Omega\) 绕一条主轴旋转，求其中的不可压缩理想流体的势流，并计算容器中流体的总动量矩（总角动量）.
+
+\noindent \textbf{解：}在给定时刻，我们沿椭球的轴取笛卡儿坐标 \(x, y, z\) ，并且让 \(z\) 轴为旋转轴。容器壁的速度为 \(\pmb{u} = \pmb{\Omega} \times \pmb{r}\) ，所以边界条件 \(v_n = \partial \varphi / \partial n = u_n\) 为
+\begin{equation*}\archiveformula{\frac{\partial \varphi}{\partial n} = \Omega (x n_{y} - y n_{x}),}\end{equation*}
+或者，利用椭球方程
+\begin{equation*}\archiveformula{\frac{x^{2}}{a^{2}} + \frac{y^{2}}{b^{2}} + \frac{z^{2}}{c^{2}} = 1,}\end{equation*}
+
+把边界条件写为
+\begin{equation*}\archiveformula{\frac{x}{a^{2}} \frac{\partial \varphi}{\partial x} + \frac{y}{b^{2}} \frac{\partial \varphi}{\partial y} + \frac{z}{c^{2}} \frac{\partial \varphi}{\partial z} = x y \Omega \left(\frac{1}{b^{2}} - \frac{1}{a^{2}}\right).}\end{equation*}
+
+满足此条件的拉普拉斯方程的解是
+\begin{equation*}\archiveformula{\varphi = \Omega \frac{a^{2} - b^{2}}{a^{2} + b^{2}} x y.}\tag{1}\end{equation*}
+
+容器中流体的动量矩为
+\begin{equation*}\archiveformula{M = \rho \int(x v_{y} - y v_{x}) \mathrm{d} V.}\end{equation*}
+
+% Source PDF p. 40
+对椭球体积 V 积分, 得到
+\begin{equation*}\archiveformula{M = \frac{\Omega \rho V (a^{2} - b^{2})^{2}}{5 (a^{2} + b^{2})}.}\end{equation*}
+
+公式 (1) 给出了流体相对于 \(x, y, z\) 轴瞬时位置的绝对运动, 这些轴是固连在旋转容器上的. 从流体的绝对速度中减去速度 \(\Omega \times r\), 就得到流体相对于容器 (即相对于旋转坐标系 \(x, y, z\) ) 的运动. 把流体的相对速度记为 \(v'\), 我们有
+\begin{equation*}\archiveformula{v_{x}^{\prime} = \frac{\partial \varphi}{\partial x} + \Omega y = \frac{2 \Omega a^{2}}{a^{2} + b^{2}} y, v_{y}^{\prime} = - \frac{2 \Omega b^{2}}{a^{2} + b^{2}} x, v_{z}^{\prime} = 0.}\end{equation*}
+
+求方程组 \(\dot{x} = v_x'\), \(\dot{y} = v_y'\) 的积分, 即可得到流体相对运动的迹线, 它们是与边界椭圆相似的椭圆
+\begin{equation*}\archiveformula{\frac{x^{2}}{a^{2}} + \frac{y^{2}}{b^{2}} = \mathrm{const}.}\end{equation*}
+
+5. 求被绕流物体上的驻点附近的流动 (\hyperref[fig:2]{图 2}).
+
+\noindent \textbf{解:} 物体表面在驻点附近的一小部分可以看做平面, 我们把它取为 \(xy\) 平面. 将 \(\varphi\) 对小量 \(x, y, z\) 展开为级数, 精确到二阶项, 我们有
+\begin{equation*}\archiveformula{\varphi = a x + b y + c z + A x^{2} + B y^{2} + C z^{2} + D x y + E y z + F x z}\end{equation*}
+
+( \(\varphi\) 中的常数项无关紧要). 使 \(\varphi\) 满足方程 \(\Delta\varphi=0\) 和边界条件
+\begin{equation*}\archiveformula{v_{z} = \frac{\partial \varphi}{\partial z} = 0, \quad \text{ \text{对于} } z = 0 \text{ \text{和所有的} } x, y,}\end{equation*}
+\begin{equation*}\archiveformula{\frac{\partial \varphi}{\partial x} = \frac{\partial \varphi}{\partial y} = 0, \quad \text{\text{对于}} x = y = z = 0 (\text{\text{驻点}}),}\end{equation*}
+
+就可以求出常系数，由此得到
+\begin{equation*}\archiveformula{a = b = c = 0, \quad C = - A - B, \quad E = F = 0.}\end{equation*}
+
+适当地旋转 \(x\) 轴和 \(y\) 轴，总可以消去 \(Dxy\) 项，结果得到
+\begin{equation*}\archiveformula{\varphi = A x^{2} + B y^{2} - (A + B) z^{2}.}\tag{1}\end{equation*}
+
+如果流动相对于 \(z\) 轴是轴对称的 (绕旋转体的轴对称流), 则应有 \(A = B\), 从而
+\begin{equation*}\archiveformula{\varphi = A (x^{2} + y^{2} - 2 z^{2}).}\end{equation*}
+
+速度分量等于
+\begin{equation*}\archiveformula{v_{x} = 2 A x, \quad v_{y} = 2 A y, \quad v_{z} = - 4 A z.}\end{equation*}
+
+流线由方程 \eqref{eq:5.2} 确定, 由此给出 \(x^{2}z = c_{1}, y^{2}z = c_{2}\), 即流线是三次双曲线.
+
+如果 \(y\) 方向上的流动是均匀的 (例如, 沿 \(z\) 方向的来流绕一个圆柱体流动, 圆柱轴指向 \(y\) 方向), 则在 (1) 中应有 \(B = 0\), 从而
+\begin{equation*}\archiveformula{\varphi = A (x^{2} - z^{2}).}\end{equation*}
+
+流线是双曲线 \(xz = \mathrm{const}\)
+
+% Source PDF p. 41
+6. 设两个平面相交形成一个角形区域, 求不可压缩流体绕此角形区域 (在角的顶部附近) 的势流.
+
+\noindent \textbf{解:} 在垂直于上述平面交线的横截面内选取极坐标 \(r, \theta\), 原点位于角的顶点, \(\theta\) 从角的一条边算起. 设 \(\alpha\) 是角的大小. 当 \(\alpha < \pi\) 时, 流动发生在角形区域内部; 当 \(\alpha > \pi\) 时, 流动发生在角形区域外部. 法向速度为零的边界条件表明, 当 \(\theta = 0\) 和 \(\theta = \alpha\) 时, \(\partial \varphi / \partial \theta = 0\). 我们把满足这些条件的拉普拉斯方程的解写为以下形式\footnote{我们选取含有 r 的最小正数次幂的解 (r 是小量!).}:
+\begin{equation*}\archiveformula{\varphi = A r^{n} \cos n \theta , \quad n = \frac{\pi}{\alpha},}\end{equation*}
+
+从而
+\begin{equation*}\archiveformula{v_{r} = n A r^{n - 1} \cos n \theta , v_{\theta} = - n A r^{n} \sin n \theta .}\end{equation*}
+
+当 \(n < 1\) 时 (角形区域外部的流动, \hyperref[fig:3]{图3}), \(v\) 在原点像 \(r^{-(1-n)}\) 那样变为无穷大. 当 \(n > 1\) 时 (角形区域内部的流动, \hyperref[fig:4]{图4}), \(v\) 在 \(r = 0\) 时变为零.
+
+流函数
+\begin{equation*}\archiveformula{\psi = A r^{n} \sin n \theta}\end{equation*}
+
+给出流线形状. \(\varphi\) 和 \(\psi\) 的上述表达式是复势 \(w = Az^n\) 的实部和虚部\footnote{如果把习题 5 和 6 中的边界面看做无穷大的, 则在它们的解中, 常系数 A 和 B 的值仍然是不确定的. 从这个意义上讲, 相应问题属于退化的情况. 在有限大小物体绕流的实际情况下, 这些值取决于整体问题的一些条件.}.
+
+\phantomsection\label{fig:3}\archiveimage{0.266}{p0041-0643.jpg}\archivecaption{\hyperref[fig:3]{图3}}
+
+\phantomsection\label{fig:4}\archiveimage{0.271}{p0041-0644.jpg}\archivecaption{\hyperref[fig:4]{图4}}
+
+7. 在充满整个空间的不可压缩流体中, 假设一个半径为 \(a\) 的球形区域中的流体突然消失, 求这样形成的空穴被流体充满所需要的时间 (W.H. 贝赞特, 1859; 瑞利, 1917).
+
+\noindent \textbf{解:} 空穴形成后的流动是球对称的, 每一点的速度均指向空穴中心. 对于径向速度
+\begin{equation*}\archiveformula{v_{r} \equiv v <   0,}\end{equation*}
+
+我们有欧拉方程 (球面坐标下)
+\begin{equation*}\archiveformula{\frac{\partial v}{\partial t} + v \frac{\partial v}{\partial r} = - \frac{1}{\rho} \frac{\partial p}{\partial r}.}\tag{1}\end{equation*}
+
+连续性方程给出
+\begin{equation*}\archiveformula{r^{2} v = F (t),}\tag{2}\end{equation*}
+% Source PDF p. 42
+式中 \(F(t)\) 是时间的任意函数. 此方程表示这样的事实: 流过任意球面的流体体积与球面半径无关, 因为流体是不可压缩的.
+
+把 (2) 中的 \(v\) 代入 (1), 我们得到方程
+\begin{equation*}\archiveformula{\frac{F^{\prime} (t)}{r^{2}} + v \frac{\partial v}{\partial r} = - \frac{1}{\rho} \frac{\partial p}{\partial r}.}\end{equation*}
+
+再对 \(r\) 积分, 从 \(\infty\) 积分到空穴的瞬时半径
+\begin{equation*}\archiveformula{R = R (t) \leqslant a,}\end{equation*}
+
+就得到
+\begin{equation*}\archiveformula{- \frac{F^{\prime} (t)}{R} + \frac{V^{2}}{2} = \frac{p_{0}}{\rho},}\tag{3}\end{equation*}
+其中 \(V = \mathrm{d}R(t) / \mathrm{d}t\) 是空穴半径的变化率，而 \(p_0\) 是无穷远处的压强。无穷远处的流体速度为零，空穴表面上的压强也为零。对空穴表面上的点写出关系式(2)，我们求出
+\begin{equation*}\archiveformula{F (t) = R^{2} (t) V (t),}\end{equation*}
+
+再把 \(F(t)\) 的这个表达式代入 (3), 就得到方程
+\begin{equation*}\archiveformula{- \frac{3 V^{2}}{2} - \frac{R}{2} \frac{\mathrm{d} V^{2}}{\mathrm{d} R} = \frac{p_{0}}{\rho}.}\end{equation*}
+
+可以采用分离变量法求解这个方程. 根据初始条件 (流体在初始时刻处于静止状态), 在 \(R = a\) 时 \(V = 0\), 我们求出
+\begin{equation*}\archiveformula{V = \frac{\mathrm{d} R}{\mathrm{d} t} = - \sqrt{\frac{2 p_{0}}{3 \rho} \left(\frac{a^{3}}{R^{3}} - 1\right)}.}\end{equation*}
+
+于是，流体充满空穴所需的总时间为
+\begin{equation*}\archiveformula{\tau = \sqrt{\frac{3 \rho}{2 p_{0}}} \int_{0}^{a} \frac{\mathrm{d} R}{\sqrt{(a / R)^{3} - 1}}.}\end{equation*}
+
+这个积分可以化为 B 函数 (第一类欧拉积分), 最终计算结果为
+\begin{equation*}\archiveformula{\tau = \frac{\Gamma (5 / 6)}{\Gamma (1 / 3)} \sqrt{\frac{3 a^{2} \rho \pi}{2 p_{0}}} = 0. 915 a \sqrt{\frac{\rho}{p_{0}}}.}\end{equation*}
+
+8. 设浸没在不可压缩流体中的球体按给定规律 \(R = R(t)\) 膨胀，计算球面上的流体压强.
+
+\noindent \textbf{解:} 记所求压强为 \(P(t)\). 本题计算完全类似于上一道题, 区别仅仅在于, \(r = R\) 处的压强不是零, 而是 \(P(t)\). 结果是, 上题中的方程 (3) 应改为
+\begin{equation*}\archiveformula{- \frac{F^{\prime} (t)}{R} + \frac{V^{2}}{2} = \frac{p_{0}}{\rho} - \frac{P (t)}{\rho},}\end{equation*}
+
+% Source PDF p. 43
+相应地, 方程 (4) 应改为
+\begin{equation*}\archiveformula{\frac{p_{0} - P (t)}{\rho} = - \frac{3 V^{2}}{2} - R V \frac{\mathrm{d} V}{\mathrm{d} R}.}\end{equation*}
+
+注意到 \(V = \mathrm{d}R / \mathrm{d}t\) ，可以把 \(P(t)\) 的表达式写为以下形式：
+\begin{equation*}\archiveformula{P (t) = p_{0} + \frac{\rho}{2} \left[ \frac{\mathrm{d}^{2} (R^{2})}{\mathrm{d} t^{2}} + \left(\frac{\mathrm{d} R}{\mathrm{d} t}\right)^{2} \right].}\end{equation*}
+
+9. 求从平面固壁上无穷长缝隙流出的射流的形状.
+
+\noindent \textbf{解:} 设 \(xy\) 平面上的 \(x\) 轴表示固壁, 该轴上的线段 \(-a/2 \leqslant x \leqslant a/2\) 表示缝隙, 流体充满半平面 \(y > 0\). 在远离固壁处 \((y \to \infty)\), 流体的速度为零, 压强为 \(p_0\).
+
+在射流的自由面上(\hyperref[fig:5]{图5}(a)中的 \(BC\) 和 \(B'C'\) ), 压强 \(p = 0\), 而根据伯努利方程, 速度具有恒定值 \(v_{1} = \sqrt{2p_{0}/\rho}\). 固壁边界是流线, 并且延伸到射流的自由面. 设流线 \(ABC\) 上 \(\psi = 0\). 于是, 在流线 \(A'B'C'\) 上 \(\psi = -Q/\rho\), 式中 \(Q = \rho a_{1}v_{1}\) 是射流的流量 ( \(a_{1}, v_{1}\) 是射流在无穷远处的宽度和速度). 沿流线 \(ABC\) 和 \(A'B'C'\), 速度势 \(\varphi\) 都是从 \(-\infty\) 变化到 \(+\infty\). 设在点 \(B\) 和 \(B'\) 有 \(\varphi = 0\). 因此, 在复变量 \(w\) 的平面上, 流动区域对应宽度为 \(Q/\rho\) 的一个无穷长带状区域 (\hyperref[fig:5]{图5}(b)—(d) 中各点的记号与\hyperref[fig:5]{图5}(a)中各点的记号相对应).
+
+\archiveimage{0.261}{p0043-0685.jpg}
+
+\archiveimage{0.242}{p0043-0686.jpg}
+
+\archiveimage{0.258}{p0043-0687.jpg}
+
+\phantomsection\label{fig:5}\archiveimage{0.252}{p0043-0688.jpg}\archivecaption{(d) \hyperref[fig:5]{图5}}
+
+引入一个新的复变量——复速度的对数：
+\begin{equation*}\archiveformula{\zeta = - \ln \left[ \frac{1}{v_{1} \mathrm{e}^{\mathrm{i} \pi / 2}} \frac{\mathrm{d} w}{\mathrm{d} z} \right] = \ln \frac{v_{1}}{v} + \mathrm{i} \left(\frac{\pi}{2} + \theta\right)}\tag{1}\end{equation*}
+
+\((v_{1}\mathrm{e}^{\mathrm{i}\pi /2}\) 是射流在无穷远处的复速度). 在 \(A'B'\) 上有 \(\theta = 0\); 在 \(AB\) 上 \(\theta = -\pi\), 在 \(BC\) 和 \(B'C'\) 上 \(v = v_{1}\), 并且在无穷远处的射流中 \(\theta = -\pi /2\). 所以, 在复变量 \(\zeta\) 的平面内, 流动区域对应右半平面内宽度为 \(\pi\) 的一个半无穷长带状区域 (\hyperref[fig:5]{图5}(c)). 现在, 如果能够找到一个共形变换, 它把 \(w\) 平面内的无穷长带状区域变换为 \(\zeta\) 平面内的半无穷长带状区域 (各点的对应关系如\hyperref[fig:5]{图 5} 所示), 我们就能够确定 w 对 dw/dz 的函数关系, 然后通过简单的积分运算即可求出 w.
+
+% Source PDF p. 44
+为了得到所需变换, 再引入一个辅助复变量 \(u\), 使 \(u\) 平面内的流动区域对应上半平面, 并且点 \(B\) 和 \(B'\) 对应点 \(u = \pm 1\), 点 \(C\) 的 \(C'\) 对应点 \(u = 0\), 无穷远点 \(A\) 和 \(A'\) 对应点 \(u = \pm \infty\) (\hyperref[fig:5]{图5}(d)). \(w\) 对这个辅助变量的函数关系由一个共形变换给出, 它把 \(u\) 平面的上半平面变换为 \(w\) 平面上的带状区域. 按照各点的上述对应关系, 该变换是
+\begin{equation*}\archiveformula{w = - \frac{Q}{\rho \pi} \ln u.}\tag{2}\end{equation*}
+为了得到 \(\zeta\) 对 \(u\) 的函数关系, 应当找到一个把 \(\zeta\) 平面上的半无穷长带状区域变换为 \(u\) 平面上的上半平面的共形变换. 如果把该带状区域看做顶点之一位于无穷远处的三角形, 就可以利用熟知的施瓦茨-克里斯托费尔公式得到所需变换:
+\begin{equation*}\archiveformula{\zeta = - \mathrm{i} \arcsin u.}\tag{3}\end{equation*}
+
+公式 (2) 和 (3) 给出问题的解, 因为它们确定了 \(\mathrm{d}w / \mathrm{d}z\) 和 \(w\) 之间参数形式的依赖关系.
+
+我们来确定射流的形状. 在 \(BC\) 上有 \(w = \varphi,\allowbreak \zeta = \mathrm{i}(\pi / 2 + \theta)\), 并且 \(u\) 的变化范围是从0到1. 从(2)和(3)得到
+\begin{equation*}\archiveformula{\varphi = - \frac{Q}{\rho \pi} \ln (- \cos \theta),}\tag{4}\end{equation*}
+而根据 (1) 有 \(\mathrm{d}\varphi/\mathrm{d}z = v_{1}\mathrm{e}^{-\mathrm{i}\theta}\), 即
+\begin{equation*}\archiveformula{\mathrm{d} z \equiv \mathrm{d} x + \mathrm{i} \mathrm{d} y = \frac{1}{v_{1}} \mathrm{e}^{\mathrm{i} \theta} \mathrm{d} \varphi = \frac{a_{1}}{\pi} \mathrm{e}^{\mathrm{i} \theta} \tan \theta \mathrm{d} \theta .}\end{equation*}
+
+于是, 积分后 (利用 \(\theta = -\pi\) 时 \(y = 0, x = a / 2\) 的条件) 就求出以参数形式表示的射流形状. 例如, 射流的收缩比为
+\begin{equation*}\archiveformula{\frac{a_{1}}{a} = \frac{\pi}{\pi + 2} = 0. 61.}\end{equation*}

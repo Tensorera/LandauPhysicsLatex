@@ -1,0 +1,40 @@
+\setcounter{section}{89}\section{引力场存在时的电动力学方程}\label{sec:90}
+
+% Source PDF p. 297
+狭义相对论中的电磁场方程很容易推广，使其在一个任意的四维曲线坐标系中也能应用，就是说，在引力场存在时，也能应用.
+
+在狭义相对论中，电磁场张量的定义是： \(F_{ik} = \frac{\partial A_k}{\partial x^i} - \frac{\partial A_i}{\partial x^k}\). 显而易见，电磁场张量现在必须相应地定义为 \(F_{ik} = A_{k;i} - A_{i;k}\). 但是由于\eqref{eq:86.12}，
+\begin{equation*}\archiveformula{F_{i k} = A_{k; i} - A_{i; k} = \frac{\partial A_{k}}{\partial x^{i}} - \frac{\partial A_{i}}{\partial x^{k}},}\tag{90.1}\label{eq:90.1}\end{equation*}
+
+因此， \(F_{ik}\) 和势 \(A_{k}\) 的关系不改变. 由于这个原因，第一对麦克斯韦方程\eqref{eq:26.5}也不改变它们的形式\footnote{容易发现，这个方程同时还可以写为形式：} ：
+\begin{equation*}\archiveformula{\frac{\partial F_{i k}}{\partial x^{l}} + \frac{\partial F_{l i}}{\partial x^{k}} + \frac{\partial F_{k l}}{\partial x^{i}} = 0.}\tag{90.2}\label{eq:90.2}\end{equation*}
+为了写出第二对麦克斯韦方程，首先我们必须决定在曲线坐标中的四维电流矢量。这可以用完全与 \hyperref[sec:28]{\S~28} 相同的办法完成。由空间坐标元 \(\mathrm{dx}^1, \mathrm{dx}^2, \mathrm{dx}^3\)
+\begin{equation*}\archiveformula{F_{i k; l} + F_{l i; k} + F_{k l; i} = 0,}\end{equation*}
+\archivenote{由此它的协变性是显而易见的.}
+
+% Source PDF p. 298
+构成的体积元为 \(\sqrt{\gamma}\mathrm{d}V\) ，其中 \(\gamma\) 是空间度规张量\eqref{eq:84.7}的行列式，而 \(\mathrm{d}V = \mathrm{d}x^{1}\mathrm{d}x^{2}\mathrm{d}x^{3}\) （见 \hyperref[sec:83]{\S~83} 最后一个脚注）。通过定义 \(\mathrm{d}e = \rho \sqrt{\gamma}\mathrm{d}V\) 引入电荷密度 \(\rho\) 其中 \(\mathrm{d}e\) 是体积元 \(\sqrt{\gamma}\mathrm{d}V\) 内的电荷。给这个等式两边同乘以 \(\mathrm{d}x^{i}\) ，我们有：
+\begin{equation*}\archiveformula{\mathrm{ded} x^{i} = \rho \mathrm{d} x^{i} \sqrt{\gamma} \mathrm{d} x^{1} \mathrm{d} x^{2} \mathrm{d} x^{3} = \frac{\rho}{\sqrt{g_{00}}} \sqrt{- g} \mathrm{d} \Omega \frac{\mathrm{d} x^{i}}{\mathrm{d} x^{0}}}\end{equation*}
+
+（这里我们使用了公式 \(-g = \gamma g_{00}\) \eqref{eq:84.10}）. 乘积 \(\sqrt{-g} \mathrm{d}\Omega\) 是不变的四维体积元，因此四维电流矢量等于
+\begin{equation*}\archiveformula{j^{i} = \frac{\rho c}{\sqrt{g_{00}}} \frac{\mathrm{d} x^{i}}{\mathrm{d} x^{0}}}\tag{90.3}\label{eq:90.3}\end{equation*}
+
+（其中， \(dx^{i}/dx^{0}\) 是坐标随“时间” \(x^{0}\) 变化的速度，其本身并不是一个四维矢量！）. 四维电流矢量的分量 \(j^{0}\) 乘以 \(\sqrt{g_{00}}/c\) 是电荷的空间密度.
+
+对于点电荷而言，电荷密度 \(\rho\) 表示为 \(\delta\) 函数的和，类似于公式\eqref{eq:28.1}.然而，在这种情况下，应该修正这些函数在曲线坐标条件下的定义.我们将仍按照以前那样把 \(\delta(\pmb {r})\) 理解为乘积 \(\delta(x^{1})\delta(x^{2})\delta(x^{3})\) ，而不考虑坐标 \(x^{1},x^{2},x^{3}\) 的几何意义；那么在 \(\mathrm{d}V\) （而不是 \(\sqrt{\gamma}\mathrm{d}V\) ）上的积分等于1： \(\int \delta(\pmb {r})\mathrm{d}V = 1.\) 按照 \(\delta\) 函数同样的定义，电荷密度是
+\begin{equation*}\archiveformula{\rho = \sum_{a} \frac{e_{a}}{\sqrt{\gamma}} \delta(\boldsymbol{r} - \boldsymbol{r}_{a}),}\end{equation*}
+而四维电流矢量是
+\begin{equation*}\archiveformula{j^{i} = \sum_{a} \frac{e_{a} c}{\sqrt{- g}} \delta(\boldsymbol{r} - \boldsymbol{r}_{a}) \frac{\mathrm{d} x^{i}}{\mathrm{d} x^{0}}.}\tag{90.4}\label{eq:90.4}\end{equation*}
+
+电荷守恒由连续性方程来表达，与\eqref{eq:29.4}的不同之处仅在于将通常的微分替换为协变微分：
+\begin{equation*}\archiveformula{j^{i}_{; i} = \frac{1}{\sqrt{- g}} \frac{\partial}{\partial x^{i}} (\sqrt{- g} j^{i}) = 0}\tag{90.5}\label{eq:90.5}\end{equation*}
+
+(使用了公式 \eqref{eq:86.9}).
+
+采用类似的方法可以对麦克斯韦方程组\eqref{eq:30.2}的第二对进行推广；将其中的通常微分替换为协变微分，我们得到：
+\begin{equation*}\archiveformula{F^{i k}_{; k} = \frac{1}{\sqrt{- g}} \frac{\partial}{\partial x^{k}} (\sqrt{- g} F^{i k}) = - \frac{4 \pi}{c} j^{i}}\tag{90.6}\label{eq:90.6}\end{equation*}
+
+(使用了公式 \eqref{eq:86.10}).
+
+最后，引力场和电磁场中的带电粒子的运动方程可通过将\eqref{eq:23.4}中的四维加速度 \(du^{i}/ds\) 替换为 \(Du^{i}/ds\) 来获得：
+\begin{equation*}\archiveformula{m c \frac{\mathrm{D} u^{i}}{\mathrm{d} s} = m c \left(\frac{\mathrm{d} u^{i}}{\mathrm{d} s} + \Gamma_{k l}^{i} u^{k} u^{l}\right) = \frac{e}{c} F^{i k} u_{k}.}\tag{90.7}\label{eq:90.7}\end{equation*}

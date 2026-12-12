@@ -1,0 +1,81 @@
+## 题面
+
+> [中文第 5 卷 · §76 · 第 4 题 · 原书 PDF 第 223 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch07-ex-s76-problems.tex) / [英文第 5 卷 · §76 · 第 4 题 · 原书 PDF 第 253 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch07-ex-s76-problems.tex)
+
+对满足范德瓦尔斯状态方程 $P=NT/(V-Nb)-N^2a/V^2$ 的气体，求焦耳–汤姆孙过程的反转条件，给出反转温度与压强的关系。反转点是等焓节流时温度变化由冷却转为加热或由加热转为冷却的分界点。采用 $k_{\mathrm B}=1$ 的单位制。
+
+## 解答
+
+### 解题思路
+
+节流过程保持焓 $W$ 不变，因此反转条件是 $(\partial T/\partial P)_W=0$。把这个导数写成体积在定压下的热膨胀项，再用状态方程把反转曲线表示为每粒子体积的函数。
+
+### 求出反转曲线
+
+由 $\mathrm dW=T\,\mathrm dS+V\,\mathrm dP$ 以及吉布斯自由能给出的麦克斯韦关系 $(\partial S/\partial P)_T=-(\partial V/\partial T)_P$，
+
+$$
+\mathrm dW=C_p\,\mathrm dT+
+\left[V-T\left(\frac{\partial V}{\partial T}\right)_P\right]\mathrm dP.
+$$
+
+因此，在热容有限的稳定单相状态上，焦耳–汤姆孙系数为
+
+$$
+\mu_{\mathrm{JT}}
+=\left(\frac{\partial T}{\partial P}\right)_W
+=\frac{1}{C_p}\left[T\left(\frac{\partial V}{\partial T}\right)_P-V\right].
+$$
+
+令 $v=V/N$。反转条件等价于 $(\partial T/\partial v)_P=T/v$。范德瓦尔斯方程给出
+
+$$
+T=\left(P+\frac{a}{v^2}\right)(v-b),
+\qquad
+\left(\frac{\partial T}{\partial v}\right)_P
+=P-\frac{a}{v^2}+\frac{2ab}{v^3}.
+$$
+
+两式代入反转条件后，得到反转曲线的参数方程
+
+$$
+P_{\mathrm{inv}}=\frac{2a}{bv}-\frac{3a}{v^2},
+\qquad
+T_{\mathrm{inv}}=\frac{2a}{b}\left(1-\frac{b}{v}\right)^2.
+$$
+
+设 $x=b/v$，则 $b^2P_{\mathrm{inv}}/a=2x-3x^2$。解这个二次方程并代入温度公式，得到
+
+$$
+T_{\mathrm{inv},\pm}(P)
+=\frac{2a}{9b}\left(2\pm\sqrt{1-\frac{3b^2P}{a}}\right)^2.
+$$
+
+### 判定节流时的升温与降温
+
+在机械稳定且 $C_p>0$ 的均匀单相状态上，$(\partial T/\partial v)_P>0$，所以 $\mu_{\mathrm{JT}}$ 与下式同号
+
+$$
+T-v\left(\frac{\partial T}{\partial v}\right)_P
+=\frac{a}{b}\left(2x-3x^2-\frac{b^2P}{a}\right).
+$$
+
+对 $0<P<a/(3b^2)$，模型给出两个反转温度。在两反转体积之间，上式为正；在两反转体积之外，上式为负。沿连续的稳定单相等压支，$T$ 随 $v$ 增大，因此两反转温度之间 $\mu_{\mathrm{JT}}>0$，节流降压时气体冷却；区间之外 $\mu_{\mathrm{JT}}<0$，节流降压时气体升温。
+
+当 $P=a/(3b^2)$ 时，两支合并于 $T=8a/(9b)$，导数在该点为零，穿过该点时不变号。当 $P>a/(3b^2)$ 时，二次式恒负，稳定单相区内无反转点。高温支在 $P\to0$ 时趋于 $2a/b$；低压下的低温支可能因气体凝结而无法在平衡气相中达到。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The inversion point is determined by the equation $(\partial T/\partial V)_{P}=T/V$ (see (74.9)). Substitution of T from (76.7) leads to an equation which has to be solved simultaneously with (76.7). Algebraic calculation gives the following dependence of the inversion point on pressure:
+
+$$
+T _ {\mathrm{inv}} = \frac {2 a}{9 b} (2 \pm \sqrt {(1 - 3 b ^ {2} P / a)}) ^ {2}.
+$$
+
+For any given pressure $P < a/3b^2$ there are two inversion points, between which the derivative $(\partial T/\partial P)_W$ is positive, while outside this temperature interval it is negative. When $P > a/3b^2$ there are no inversion points and $(\partial T/\partial P)_W < 0$ , everywhere. $^{\dagger}$
+
+$^{\dagger}$ The upper inversion point as $P \rightarrow 0 \left( T_{\text{inv}} = 2a/b \right)$ corresponds to the case considered at the end of §74. The lower inversion point for small P may not occur in a gas owing to its condensation into a liquid.
+
+---

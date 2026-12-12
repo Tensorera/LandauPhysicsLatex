@@ -1,0 +1,40 @@
+\setcounter{section}{37}\section{茹科夫斯基定理}\label{sec:38}
+
+% Source PDF p. 184
+在被绕流物体尾迹的厚度远小于其宽度的一些特殊情况下，物体周围的速度分布并不具有在上一节最后给出的特性。如果被绕流物体的厚度(沿 \(y\) 轴方向)远小于其宽度(沿 \(z\) 轴方向)，就会形成这样的尾迹(物体在绕流方向上的长度，即沿 \(x\) 轴的长度，可以是任意的)。换言之，这时被绕流物体的横截面(垂直于来流方向)在一个方向上的尺寸非常大。例如，机翼就是这样的物体，其翼展远大于所有其余尺寸。
+
+显然, 在这种情形下, 没有任何理由认为垂直于湍流尾迹平面的速度分量 \(u_y\) 在尾迹厚度量级的距离上就已经显著减小. 相反, 无论在尾迹中, 还是在距离尾迹相当远 (翼展量级) 的距离上, 该速度分量现在都有同样的量级. 当然, 这里假设升力不为零, 否则实际上根本没有横向速度.
+
+我们来研究上述绕流所导致的垂直升力 \(F_{y}\). 根据公式 \eqref{eq:21.2}, 它由积分
+\begin{equation*}\archiveformula{F_{y} = - \rho U \iint u_{y} \mathrm{d} y \mathrm{d} z}\tag{38.1}\label{eq:38.1}\end{equation*}
+
+给出, 并且由于速度 \(u_y\) 的分布特性, 这时应当在整个横截面上进行积分. 此外, 因为尾迹的厚度 (沿 \(y\) 轴) 很小, 而尾迹内的速度 \(u_y\) 并不远大于该速度在尾迹以外的值, 所以这时可以在足够高的精度下把沿 \(y\) 轴的积分改为在尾迹以外沿 \(y\) 轴的积分, 即
+\begin{equation*}\archiveformula{\int_{- \infty}^{\infty} u_{y} \mathrm{d} y \approx \int_{y_{1}}^{\infty} u_{y} \mathrm{d} y + \int_{- \infty}^{y_{2}} u_{y} \mathrm{d} y,}\end{equation*}
+其中 \(y_{1}\) 和 \(y_{2}\) 是尾迹边界的坐标 (\hyperref[fig:26]{图 26}).
+
+然而, 尾迹以外是势流, 并且 \(u_y = \partial \varphi / \partial y\). 注意到在无穷远处 \(\varphi = 0\), 于是得到
+\begin{equation*}\archiveformula{\int u_{y} d y = \varphi_{2} - \varphi_{1},}\end{equation*}
+% Source PDF p. 185
+其中 \(\varphi_{2}\) 和 \(\varphi_{1}\) 是速度势在尾迹两侧的值. 如果可以用一个间断面来代替薄尾迹, 就可以说 \(\varphi_{2} - \varphi_{1}\) 是间断面上的速度势突跃. 至于 \(\varphi\) 的导数, \(u_{y} = \partial \varphi / \partial y\) 必须保持连续, 因为假如速度在尾迹曲面上的法向分量也发生间断, 这就意味着某些流体流入尾迹, 但是在忽略尾迹厚度的近似下应当没有这个效应. 因此, 我们用一个切向间断面来代替尾迹. 其次, 在这个近似下, 压强在尾迹上也必须是连续的. 根据一级近似下的伯努利方程可以求出压强变化值, 它等于 \(\rho U u_{x} = \rho U \partial \varphi / \partial x\), 由此推出, 导数 \(\partial \varphi / \partial x\) 也必须连续. 导数 \(\partial \varphi / \partial z\) 是翼展方向上的速度分量, 这个分量一般而言有间断.
+
+因为导数 \(\partial \varphi / \partial x\) 是连续的, 所以间断值 \(\varphi_{2} - \varphi_{1}\) 只取决于 \(z\) 而与沿尾迹的坐标 \(x\) 无关. 因此, 我们得到下面的升力公式:
+\begin{equation*}\archiveformula{F_{y} = - \rho U \int(\varphi_{2} - \varphi_{1}) d z.}\tag{38.2}\label{eq:38.2}\end{equation*}
+
+对 \(z\) 的积分其实只沿尾迹宽度进行 (显然, 在尾迹以外 \(\varphi_{2} - \varphi_{1} \equiv 0\) ).
+
+这个公式还可以表示为稍为不同的形式. 为此我们指出, 利用标量函数梯度积分的已知性质, 可以把差值 \(\varphi_{2} - \varphi_{1}\) 写为曲线积分
+\begin{equation*}\archiveformula{\int(\nabla \varphi) \cdot \mathrm{d} \boldsymbol{l} = \int(u_{y} \mathrm{d} y + u_{x} \mathrm{d} x)}\end{equation*}
+的形式, 并且积分曲线从点 \(y_{1}\) 出发后绕过物体并终止于点 \(y_{2}\), 它全部位于势流区域内. 既然尾迹很薄, 就可以用从 \(y_{2}\) 到 \(y_{1}\) 的一小段线段来封闭积分曲线, 而积分值在精确到高阶小量的情况下保持不变. 用字母 \(\Gamma\) 表示环绕物体的封
+
+闭曲线 C 上的速度环量 (\hyperref[fig:26]{图 26}):
+
+\phantomsection\label{fig:26}\archiveimage{0.358}{p0185-0443.jpg}\archivecaption{\hyperref[fig:26]{图26}}
+
+\begin{equation*}\archiveformula{\Gamma = \oint \boldsymbol{u} \cdot \mathrm{d} \boldsymbol{l} = \varphi_{2} - \varphi_{1},}\tag{38.3}\label{eq:38.3}\end{equation*}
+
+我们得到升力公式
+\begin{equation*}\archiveformula{F_{y} = - \rho U \int \Gamma \mathrm{d} z.}\tag{38.4}\label{eq:38.4}\end{equation*}
+
+选取速度环量的符号时, 总是以逆时针路径上的积分为正. 公式 \eqref{eq:38.3} 的符号还与绕流方向的选取有关: 我们总是假设绕流方向为 \(x\) 轴的正方向 (从左向右流动).
+
+公式 \eqref{eq:38.4} 给出了升力与速度环量之间的关系, 这就是茹科夫斯基定理的内容 (H.E. 茹科夫斯基, 1906). 我们还会在 \hyperref[sec:46]{\S~46} 中应用这个定理研究作为良绕体的机翼.

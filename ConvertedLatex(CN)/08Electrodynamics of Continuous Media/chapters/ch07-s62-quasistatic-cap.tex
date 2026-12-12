@@ -1,0 +1,62 @@
+\setcounter{section}{61}\section{准恒定电流回路内的电容}\label{sec:62}
+
+% Source PDF p. 283
+和恒定电流不同,交变电流不但可以在闭合回路内流过,也可以在断开的回路内流过.我们来研究回路两端和电容器两板连接(两板间距离很小)的线性回路. 回路内有交变电流流过时, 电容器两板将周期性地充电和放电, 因而在断开的回路内起着电流的 “源” 和 “汇” 的作用.
+
+\archivenote{① 严格说来, 这些公式当 \(t\) 值非常小时不适用, 这时在函数的谱分解式中高频项也很重要, 因而不能使用方程 \eqref{eq:61.4}. 但是在这个很短的时间间隔内, 电流 \(J\) 来不及有显著改变, 因而 \eqref{eq:61.19} 式可以相当精确地确定以后时刻的电流值.}
+
+% Source PDF p. 284
+由于电容器两板间距离很小，和前面一样，可以令电流的磁能等于 \(LJ^{2}/(2c^{2})\) ，其中L是用一根短导线连接电容器两板所得到的闭合回路内的自感\footnote{在这一节内我们略去了趋肤效应.} 。于是\eqref{eq:61.4}式的唯一改变是在电阻的电压降RJ上加上电容器两板上的电势差e/C，其中C为电容器的电容，而 \(\pm e(t)\) 则是电容器两板上的电荷。因此
+\begin{equation*}\archiveformula{\mathcal{E} = R J + \frac{e}{C} + \frac{L}{c^{2}} \frac{\mathrm{d} J}{\mathrm{d} t}.}\end{equation*}
+
+然而电流强度 J 等于一板上电荷的减少率或另一板上电荷的增加率:
+\begin{equation*}\archiveformula{J = \frac{\mathrm{d} e}{\mathrm{d} t}.}\end{equation*}
+
+在前一方程中将 J 用 e 表示, 我们得到
+\begin{equation*}\archiveformula{\frac{L}{c^{2}} \frac{\mathrm{d}^{2} e}{\mathrm{d} t^{2}} + R \frac{\mathrm{d} e}{\mathrm{d} t} + \frac{e}{C} = \mathcal{E}.}\tag{62.1}\label{eq:62.1}\end{equation*}
+
+这就是所要求的具有电容的电路内交变电流的方程.
+
+如果 \(\mathcal{E}\) 是频率为 \(\omega\) 的时间周期函数, 则方程 \eqref{eq:62.1} 变成 \(\mathcal{E}\) 与电荷 \(e\) 间的代数关系式, 或者是 \(\mathcal{E}\) 与电流 \(J = -\mathrm{i}\omega e\) 间的代数关系式. 这就是说, 我们有 \(JZ = \mathcal{E}\), 其中阻抗 \(Z\) 由下式决定:
+\begin{equation*}\archiveformula{Z = R - \mathrm{i} \left(\frac{\omega L}{c^{2}} - \frac{1}{\omega C}\right).}\tag{62.2}\label{eq:62.2}\end{equation*}
+
+从关系式 \(J = E/Z\) 内取出实部, 我们得到
+\begin{equation*}\archiveformula{J (t) = - \frac{\mathcal{E}_{0} \cos (\omega t - \varphi)}{\sqrt{R^{2} + \left(\frac{\omega L}{c^{2}} - \frac{1}{\omega C}\right)^{2}}}, \quad \tan \varphi = \left(\frac{\omega L}{c^{2}} - \frac{1}{\omega C}\right) \frac{1}{R},}\tag{62.3}\label{eq:62.3}\end{equation*}
+
+这个公式给出了有外加电动势 \(E = E_{0} \cos \omega t\) 的电路内的电流强度.
+
+如果 \(\mathcal{E} = 0\) ，则电路内的电流由自由电振荡组成.这些振荡的频率(复数形式)由条件 \(Z = 0\) 得出，由此得
+\begin{equation*}\archiveformula{\omega = - \mathrm{i} \frac{R c^{2}}{2 L} \pm \sqrt{\frac{c^{2}}{L C} - \left(\frac{R c^{2}}{2 L}\right)^{2}}.}\tag{62.4}\label{eq:62.4}\end{equation*}
+
+根据根号前正负号的不同, 我们或者得到阻尼振荡 (阻尼系数为 \(Rc^{2}/2L\) ), 或者得到纯粹的非周期性阻尼放电. 在 \(R \rightarrow 0\) 的极限情况下, 我们得到非阻尼振荡, 振荡频率由有名的汤姆孙公式表示:
+% Source PDF p. 285
+\begin{equation*}\archiveformula{\omega = \frac{c}{\sqrt{L C}}}\tag{62.5}\label{eq:62.5}\end{equation*}
+
+(W. 汤姆孙, 1853).
+
+方程 \eqref{eq:62.1} 可直接推广到接有电容器的若干个电感耦合电路系统上. 第 \(a\) 个电路内的电流 \(J_{a}\) 与相应的电容器两板上的电荷 \(\pm e_{a}\) 的关系为
+\begin{equation*}\archiveformula{J_{a} = \frac{\mathrm{d} e_{a}}{\mathrm{d} t},}\end{equation*}
+
+代替 \eqref{eq:62.1} 式, 我们得到方程组:
+\begin{equation*}\archiveformula{\sum_{b} \frac{1}{c^{2}} L_{a b} \frac{\mathrm{d}^{2} e_{b}}{\mathrm{d} t^{2}} + R_{a} \frac{\mathrm{d} e_{a}}{\mathrm{d} t} + \frac{e_{a}}{C_{a}} = \mathcal{E}_{a}.}\tag{62.6}\label{eq:62.6}\end{equation*}
+
+对于周期性 (单色) 电流, 这些方程约化为代数方程组:
+\begin{equation*}\archiveformula{\sum_{b} Z_{a b} J_{b} = \mathcal{E}_{a},}\tag{62.7}\label{eq:62.7}\end{equation*}
+其中矩阵元 \(Z_{ab}\) 由下式给出:
+\begin{equation*}\archiveformula{Z_{a b} = \delta_{a b} \left(R_{a} + \frac{\mathrm{i}}{\omega C_{a}}\right) - \frac{\mathrm{i} \omega}{c^{2}} L_{a b}.}\tag{62.8}\label{eq:62.8}\end{equation*}
+
+电流系统的本征频率由 \(\mathcal{E}_{a}=0\) 时方程 \eqref{eq:62.7} 的相容性条件给出, 也即是由下列行列式等于零的条件给出:
+\begin{equation*}\archiveformula{\det | Z_{a b} | = 0.}\tag{62.9}\label{eq:62.9}\end{equation*}
+
+如果电阻 R 不为零, 则全部 “频率” 有非零虚部, 也即电振荡是阻尼的.
+
+我们注意到, 方程 \eqref{eq:62.6} 在形式上与有几个自由度并作着小阻尼振荡的系统的力学运动方程相同. 这时起广义坐标作用的是电荷 \(e_a\), 起广义速度作用的是电流 \(J_a = \dot{e}_a\). 系统的拉格朗日函数为
+\begin{equation*}\archiveformula{\mathcal{L} = \sum_{a, b} \frac{1}{2 c^{2}} L_{a b} \dot{e}_{a} \dot{e}_{b} - \sum_{a} \frac{e_{a}^{2}}{2 C_{a}} + \sum_{a} e_{a} \mathcal{E}_{a}.}\tag{62.10}\label{eq:62.10}\end{equation*}
+
+电流系统的磁能和电能分别为力学系统的动能和势能, 而 \(E_{a}\) 相应于引起系统受迫振荡的外力. 量 \(R_{a}\) 包含在耗散函数
+\begin{equation*}\archiveformula{\mathcal{R} = \frac{1}{2} \sum_{\textbf {\textit {a}}} R_{a} \dot{e}_{a}^{2}}\tag{62.11}\label{eq:62.11}\end{equation*}
+
+内. 方程 \eqref{eq:62.6} 与拉格朗日方程
+\begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} \frac{\partial \mathcal{L}}{\partial \dot{e}_{a}} - \frac{\partial \mathcal{L}}{\partial e_{a}} = - \frac{\partial \mathcal{R}}{\partial \dot{e}_{a}}}\tag{62.12}\label{eq:62.12}\end{equation*}
+
+相同.

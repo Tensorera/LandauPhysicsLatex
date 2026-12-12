@@ -1,0 +1,169 @@
+\archiveproblems{习题}
+
+% Source PDF p. 112
+1. 设两个平行平板之间有一层黏性流体, 其中一个平板在自身平面内振动, 求作用于每个平板的摩擦力.
+
+\noindent \textbf{解:} 我们寻求方程 \eqref{eq:24.3} 的以下形式的解\footnote{在本节所有习题中， \(k\) 和 \(\delta\) 均由 \eqref{eq:24.4} 给出.}:
+\begin{equation*}\archiveformula{v = (A \sin k x + B \cos k x) e^{- i \omega t},}\end{equation*}
+
+并从以下条件确定 \(A\) 和 \(B\):
+\begin{equation*}\archiveformula{\text{ \text{在} } x = 0 \text{ \text{处} } v = u = u_{0} \mathrm{e}^{- \mathrm{i} \omega t}, \quad \text{ \text{在} } x = h \text{ \text{处} } v = 0}\end{equation*}
+
+\((h\) 是平面之间的距离). 结果得到
+\begin{equation*}\archiveformula{v = u \frac{\sin k (h - x)}{\sin k h}.}\end{equation*}
+
+运动平板单位面积上的摩擦力等于
+\begin{equation*}\archiveformula{P_{1 y} = \eta \left. \frac{\partial v}{\partial x} \right|_{x = 0} = - \eta k u \cot k h,}\end{equation*}
+而固定平板单位面积上的摩擦力等于
+\begin{equation*}\archiveformula{P_{2 y} = - \eta \left. \frac{\partial v}{\partial x} \right|_{x = h} = \frac{\eta k u}{\sin k h}}\end{equation*}
+
+(相应表达式均理解为取其实部).
+
+% Source PDF p. 113
+2. 设一个在自身平面内振动的平面上覆盖有一层液体 (厚度为 \(h\) ), 液体的上表面是自由面, 求作用于平板的摩擦力.
+
+\noindent \textbf{解:} 平板和自由面上的边界条件分别为:
+\begin{equation*}\archiveformula{\text{ \text{在} } x = 0 \text{ \text{处} } v = u, \quad \text{ \text{在} } x = h \text{ \text{处} } \sigma_{x y} = \eta {\frac{\partial v}{\partial x}} = 0.}\end{equation*}
+
+速度为
+\begin{equation*}\archiveformula{v = u \frac{\cos k (h - x)}{\cos k h}.}\end{equation*}
+
+摩擦力为
+\begin{equation*}\archiveformula{P_{y} = \eta \left. \frac{\partial v}{\partial x} \right|_{x = 0} = \eta k u \tan k h.}\end{equation*}
+
+3. 设一个直径 R 很大的平面圆盘绕其轴在流体中作小振幅旋转振动，并且转动角 \(\theta = \theta_{0} \cos \omega t,\allowbreak \theta_{0} \ll 1\) ，求作用于圆盘的摩擦力矩.
+
+\noindent \textbf{解：}对于小振幅振动，无论频率 \(\omega\) 如何，运动方程中的项 \((\pmb{v} \cdot \nabla) \pmb{v}\) 总是远小于 \(\partial \pmb{v} / \partial t\) 。如果 \(R \gg \delta\) ，则在计算速度分布时可以认为圆盘是无穷大的。取柱面坐标系，其 \(z\) 轴与旋转轴重合，并寻求形式为 \(v_r = v_z = 0,\allowbreak v_\varphi = v = r\Omega(z,\allowbreak t)\) 的解。对于流体的角速度 \(\Omega(z, t)\) ，我们得到方程
+\begin{equation*}\archiveformula{\frac{\partial \Omega}{\partial t} = \nu \frac{\partial^{2} \Omega}{\partial z^{2}}.}\end{equation*}
+
+让此方程的解在 \(z = 0\) 处等于 \(-\omega \theta_0\sin \omega t,\) 在 \(z = \infty\) 处等于零，则
+\begin{equation*}\archiveformula{\Omega = - \omega \theta_{0} \mathrm{e}^{- z / \delta} \sin \left(\omega t - \frac{z}{\delta}\right).}\end{equation*}
+
+作用于圆盘两面的摩擦力矩等于
+\begin{equation*}\archiveformula{M = 2 \int_{0}^{R} r \cdot 2 \pi r \eta \left. \frac{\partial v}{\partial z} \right|_{z = 0} \mathrm{d} r = \omega \theta_{0} \pi \sqrt{\omega \rho \eta} R^{4} \cos \left(\omega t - \frac{\pi}{4}\right).}\end{equation*}
+
+4. 设两个平行平板之间的流体中存在压强梯度, 并且压强梯度随时间按照简谐规律变化, 求流体的运动.
+
+\noindent \textbf{解:} 在两个平板之间正中央取 \(xz\) 平面, 设 \(x\) 轴沿压强梯度方向, 并把该梯度写为以下形式:
+\begin{equation*}\archiveformula{- \frac{1}{\rho} \frac{\partial p}{\partial x} = a \mathrm{e}^{- \mathrm{i} \omega t}.}\end{equation*}
+
+速度处处沿 \(x\) 方向，可由方程
+\begin{equation*}\archiveformula{\frac{\partial v}{\partial t} = a \mathrm{e}^{- \mathrm{i} \omega t} + \nu \frac{\partial^{2} v}{\partial y^{2}}}\end{equation*}
+
+确定. 让此方程的解满足条件: 在 \(y = \pm h / 2\) 处 \(v = 0\), 则
+\begin{equation*}\archiveformula{v = \frac{\mathrm{i} a}{\omega} \mathrm{e}^{- \mathrm{i} \omega t} \left[ 1 - \frac{\cos k y}{\cos (k h / 2)} \right].}\end{equation*}
+
+速度 (在横截面上) 的平均值等于
+\begin{equation*}\archiveformula{\overline{{v}} = \frac{\mathrm{i} a}{\omega} \mathrm{e}^{- \mathrm{i} \omega t} \Big(1 - \frac{2}{k h} \tan \frac{k h}{2} \Big).}\end{equation*}
+
+% Source PDF p. 114
+当 \(h / \delta \ll 1\) 时，此表达式变为
+\begin{equation*}\archiveformula{\overline{{v}} \approx a \mathrm{e}^{- \mathrm{i} \omega t} \frac{h^{2}}{12 \nu},}\end{equation*}
+
+这与 \eqref{eq:17.5} 一致. 当 \(h / \delta \gg 1\) 时可以得到
+\begin{equation*}\archiveformula{\overline{{v}} \approx \frac{\mathrm{i} a}{\omega} \mathrm{e}^{- \mathrm{i} \omega t},}\end{equation*}
+与此相应的是, 速度在截面上必定近乎处处相同, 仅在紧贴平板的薄层内才有显著变化.
+
+5. 设一个球体 (半径为 \(R\) ) 在流体中作平移振动, 求作用在球体上的阻力.
+
+\noindent \textbf{解:} 球体速度 \(u = u_{0} e^{-i\omega t}\). 类似于 \hyperref[sec:20]{\S~20} 中的做法, 我们寻求以下形式的流体速度:
+\begin{equation*}\archiveformula{\boldsymbol{v} = \mathrm{e}^{- \mathrm{i} \omega t} \operatorname{rot} \operatorname{rot} (f \boldsymbol{u}_{0})}\end{equation*}
+其中 \(f\) 仅是 \(\pmb{r}\) 的函数 (坐标原点取在球心的瞬时位置). 代入 \eqref{eq:24.9} 并进行与 \hyperref[sec:20]{\S~20} 中的变换相类似的变换, 我们得到方程
+\begin{equation*}\archiveformula{\Delta^{2} f + \frac{\mathrm{i} \omega}{\nu} \Delta f = 0}\end{equation*}
+
+(代替 \hyperref[sec:20]{\S~20} 中的方程 \(\Delta^2 f = 0\) ). 所以有
+\begin{equation*}\archiveformula{\Delta f = \mathrm{const} \cdot \frac{\mathrm{e}^{\mathrm{i} k r}}{r},}\end{equation*}
+
+所选择的解随 \(r\) 按指数规律衰减，而非按指数规律增加。积分后得到
+\begin{equation*}\archiveformula{\frac{\mathrm{d} f}{\mathrm{d} r} = a \frac{\mathrm{e}^{\mathrm{i} k r}}{r^{2}} \left(r - \frac{1}{\mathrm{i} k}\right) + \frac{b}{r^{2}}}\tag{1}\end{equation*}
+
+(可以不写出函数 \(f\) 本身, 因为在速度中只出现导数 \(f'\) 和 \(f''\) ). 在 \(r = R\) 处 \(\pmb{v} = \pmb{u}\), 由此条件确定常量 \(a\) 和 \(b\), 结果为
+\begin{equation*}\archiveformula{a = - \frac{3 R}{2 \mathrm{i} k} \mathrm{e}^{- i k R}, \quad b = - \frac{R^{3}}{2} \left(1 - \frac{3}{\mathrm{i} k R} - \frac{3}{k^{2} R^{2}}\right).}\tag{2}\end{equation*}
+
+我们指出, 在高频情况下 \((R \gg \delta)\), \(a \to 0\), \(b \to -R^3 / 2\), 这对应着势流 (\hyperref[sec:10]{\S~10} 习题 2), 并且与 \hyperref[sec:24]{\S~24} 中的结论一致.
+
+阻力可按公式 \eqref{eq:20.13} 计算, 积分域是球面. 结果为
+\begin{equation*}\archiveformula{F = 6 \pi \eta R \left(1 + \frac{R}{\delta}\right) u + 3 \pi R^{2} \sqrt{\frac{2 \eta \rho}{\omega}} \left(1 + \frac{2 R}{9 \delta}\right) \frac{\mathrm{d} u}{\mathrm{d} t}.}\tag{3}\end{equation*}
+
+当 \(\omega = 0\) 时，此公式化为斯托克斯公式，而在高频情况下可得
+\begin{equation*}\archiveformula{F = \frac{2 \pi}{3} \rho R^{3} \frac{\mathrm{d} u}{\mathrm{d} t} + 6 \pi R^{2} \sqrt{2 \eta \rho \omega} u.}\end{equation*}
+
+在这个表达式中, 第一项对应于绕球势流中的惯性力 (见 \hyperref[sec:11]{\S~11} 习题 1), 而第二项给出耗散力的极限表达式. 也可以按照公式 \eqref{eq:24.14} 计算能量耗散, 从而求出这里的第二项 (对比下一道习题).
+
+% Source PDF p. 115
+6. 设一个无穷长圆柱体 (半径为 R) 在流体中振动, 振动方向垂直于圆柱轴, 求圆柱体所受阻力 (在高频情况下, 即当 \(\delta \ll R\) 时) 的极限表达式.
+
+\noindent \textbf{解:} 静止圆柱体横向绕流的速度分布由公式
+\begin{equation*}\archiveformula{\boldsymbol{v} = \frac{R^{2}}{r^{2}} [ 2 \boldsymbol{n} (\boldsymbol{u} \cdot \boldsymbol{n}) - \boldsymbol{u} ] - \boldsymbol{u}}\end{equation*}
+
+给出 (见 \hyperref[sec:10]{\S~10} 习题 3), 由此求出圆柱体表面上的切向速度:
+\begin{equation*}\archiveformula{v_{0} = - 2 u \sin \varphi}\end{equation*}
+
+\((r, \varphi\) 是横截面上的极坐标, 极角 \(\varphi\) 从 \(\pmb{u}\) 的方向算起). 按照 \eqref{eq:24.14} 求出 (单位长度圆柱体的) 能量耗散率:
+\begin{equation*}\archiveformula{\bar{\dot{E}}_{\mathrm{kin}} = \pi u^{2} R \sqrt{2 \rho \eta \omega}.}\end{equation*}
+与公式 \eqref{eq:24.15}, \eqref{eq:24.16} 进行对比, 得到所求的阻力:
+\begin{equation*}\archiveformula{F_{\mathrm{diss}} = 2 \pi R u \sqrt{2 \rho \eta \omega}.}\end{equation*}
+
+7. 求在流体中任意运动的球体 (其速度是时间的给定函数 \(u = u(t)\) ) 所受的阻力.
+
+\noindent \textbf{解:} 把 \(u(t)\) 展开为傅里叶积分:
+\begin{equation*}\archiveformula{u (t) = \frac{1}{2 \pi} \int_{- \infty}^{\infty} u_{\omega} \mathrm{e}^{- \mathrm{i} \omega t} \mathrm{d} \omega , \quad u_{\omega} = \int_{- \infty}^{\infty} u (\tau) \mathrm{e}^{\mathrm{i} \omega \tau} \mathrm{d} \tau .}\end{equation*}
+
+因为方程是线性的, 所以总阻力可以写为当速度等于各傅里叶分量 \(u_{\omega} \mathrm{e}^{-\mathrm{i} \omega t}\) 时所得阻力的积分的形式. 这些阻力可由习题5公式(3)给出, 它们等于
+\begin{equation*}\archiveformula{\pi \rho R^{3} u_{\omega} \mathrm{e}^{- \mathrm{i} \omega t} \left[ \frac{6 \nu}{R^{2}} - \frac{2 \mathrm{i} \omega}{3} + \frac{3 \sqrt{2 \nu}}{R} (1 - \mathrm{i}) \sqrt{\omega} \right].}\end{equation*}
+
+注意到 \((\mathrm{du} / \mathrm{dt})_{\omega} = -\mathrm{i}\omega u_{\omega}\) ，把此式改写为
+\begin{equation*}\archiveformula{\pi \rho R^{3} \mathrm{e}^{- \mathrm{i} \omega t} \left[ \frac{6 \nu}{R^{2}} u_{\omega} + \frac{2}{3} (\dot{u})_{\omega} + \frac{3 \sqrt{2 \nu}}{R} (\dot{u})_{\omega} \frac{(1 + \mathrm{i})}{\sqrt{\omega}} \right].}\end{equation*}
+
+在积分时, 第一项和第二项分别给出 \(u(t)\) 和 \(\dot{u}(t)\). 为了计算第三项的积分, 我们首先指出, 对于负的 \(\omega\), 应当把这一项写为复共轭形式, 即用 \((1 - \mathrm{i}) / \sqrt{|\omega|}\) 代替 \((1 + \mathrm{i}) / \sqrt{\omega}\) (这是因为习题5中的公式(3)是在 \(\omega > 0\) 的条件下对速度 \(u = u_0 e^{-i\omega t}\) 得到的; 对于速度 \(u_0 e^{i\omega t}\), 理应得到其复共轭形式). 所以, 可以把 \(\omega\) 从 \(-\infty\) 到 \(+\infty\) 的原积分域改为从0到 \(+\infty\), 并取积分实部的二倍:
+\begin{equation*}\archiveformula{\begin{array}{r l} & {\frac{2}{2 \pi} \operatorname{Re} \left[ (1 + \mathrm{i}) \int_{0}^{\infty} \frac{\dot{u} (\tau)_{\omega} \mathrm{e}^{- \mathrm{i} \omega t}}{\sqrt{\omega}} \mathrm{d} \omega \right]} \\ & {= \frac{1}{\pi} \operatorname{Re} \left[ (1 + \mathrm{i}) \int_{- \infty}^{\infty} \int_{0}^{\infty} \frac{\dot{u} (\tau) \mathrm{e}^{\mathrm{i} \omega (\tau - t)}}{\sqrt{\omega}} \mathrm{d} \omega \mathrm{d} \tau \right]} \\ & {= \frac{1}{\pi} \operatorname{Re} \left[ (1 + \mathrm{i}) \int_{- \infty}^{t} \int_{0}^{\infty} \frac{\dot{u} (\tau) \mathrm{e}^{- \mathrm{i} \omega (t - \tau)}}{\sqrt{\omega}} \mathrm{d} \omega \mathrm{d} \tau + (1 + \mathrm{i}) \int_{t}^{\infty} \int_{0}^{\infty} \frac{\dot{u} (\tau) \mathrm{e}^{\mathrm{i} \omega (\tau - t)}}{\sqrt{\omega}} \mathrm{d} \omega \mathrm{d} \tau \right]} \\ & {= \sqrt{\frac{2}{\pi}} \operatorname{Re} \left[ \int_{- \infty}^{t} \frac{\dot{u} (\tau)}{\sqrt{t - \tau}} \mathrm{d} \tau + \mathrm{i} \int_{t}^{\infty} \frac{\dot{u} (\tau)}{\sqrt{\tau - t}} \mathrm{d} \tau \right] = \sqrt{\frac{2}{\pi}} \int_{- \infty}^{t} \frac{\dot{u} (\tau)}{\sqrt{t - \tau}} \mathrm{d} \tau .} \end{array}}\end{equation*}
+
+% Source PDF p. 116
+于是, 最后得到阻力表达式
+\begin{equation*}\archiveformula{F = 2 \pi \rho R^{3} \left(\frac{1}{3} \frac{\mathrm{d} u}{\mathrm{d} t} + \frac{3 \nu}{R^{2}} u + \frac{3}{R} \sqrt{\frac{\nu}{\pi}} \int_{- \infty}^{t} \frac{\mathrm{d} u}{\mathrm{d} \tau} \frac{\mathrm{d} \tau}{\sqrt{t - \tau}}\right).}\tag{4}\end{equation*}
+
+8. 设一个球体从时刻 \(t = 0\) 开始按照 \(u = \alpha t\) 的规律在流体中作匀加速运动, 求作用在球体上的阻力.
+
+\noindent \textbf{解：}在习题7公式(4)中取：当 \(t < 0\) 时 \(u = 0\) ，当 \(t > 0\) 时 \(u = \alpha t\) ，我们得到（在 \(t > 0\) 时）
+\begin{equation*}\archiveformula{F = 2 \pi \rho R^{3} \alpha \left(\frac{1}{3} + \frac{3 \nu t}{R^{2}} + \frac{6}{R} \sqrt{\frac{t \nu}{\pi}}\right).}\end{equation*}
+
+9. 设流体中的一个球体在一瞬间由静止开始匀速运动, 求其阻力.
+
+\noindent \textbf{解：}我们有：当 \(t < 0\) 时 \(u = 0\) ，当 \(t > 0\) 时 \(u = u_0\) 。导数 \(\mathrm{d}u / \mathrm{d}t\) 在 \(t \neq 0\) 时一直为零，而在 \(t = 0\) 时等于无穷大，并且 \(\mathrm{d}u / \mathrm{d}t\) 对时间的积分是有限的，其值为 \(u_0\) 。因此得到，对于 \(t > 0\) 的所有时刻，
+\begin{equation*}\archiveformula{F = 6 \pi \rho \nu R u_{0} \left(1 + \frac{R}{\sqrt{\pi \nu t}}\right) + \frac{2 \pi \rho R^{3}}{3} u_{0} \delta(t),}\end{equation*}
+其中 \(\delta(t)\) 是 \(\delta\) 函数. 当 \(t \to \infty\) 时, 这个表达式渐近地趋于斯托克斯公式所给的值. 在包括时刻 \(t = 0\) 在内的无穷小时间间隔内, 球体所受阻力冲量可以通过 \(F\) 中最后一项的积分求出, 它等于 \(2\pi\rho R^3 u_0 / 3\).
+
+10. 设一个球体绕其直径在黏性流体中作旋转振动, 求作用在球体上的力矩.
+
+\noindent \textbf{解:} 按照与 \hyperref[sec:20]{\S~20} 习题 1 中相同的理由, 在运动方程中可以不写压强梯度项, 所以有
+\begin{equation*}\archiveformula{\frac{\partial \boldsymbol{v}}{\partial t} = \nu \Delta \boldsymbol{v}.}\end{equation*}
+
+我们寻求形如
+\begin{equation*}\archiveformula{\boldsymbol{v} = \operatorname{rot} (f \symbf{\Omega})}\end{equation*}
+的解, 其中 \(\Omega = \Omega_0 e^{-i\omega t}\) 是球体旋转的瞬时角速度. 对于 \(f\), 所得方程不是 \(\Delta f = \mathrm{const}\), 而是
+\begin{equation*}\archiveformula{\Delta f + k^{2} f = \text{ const }  .}\end{equation*}
+
+在这个方程的解中略去无关紧要的常数项, 我们有 \(f = a \mathrm{e}^{\mathrm{i} k \tau} / r\) (取无穷远处为零的解). 从球面上 \(\pmb{v} = \pmb{\Omega} \times \pmb{r}\) 的边界条件确定常数 \(a\), 结果得到
+\begin{equation*}\archiveformula{f = \frac{R^{3}}{r (1 - \mathrm{i} k R)} \mathrm{e}^{\mathrm{i} k (r - R)}, \quad \boldsymbol{v} = (\symbf{\Omega} \times \boldsymbol{r}) \left(\frac{R}{r}\right)^{3} \frac{1 - \mathrm{i} k r}{1 - \mathrm{i} k R} \mathrm{e}^{\mathrm{i} k (r - R)}}\end{equation*}
+
+(R 是球的半径). 类似于 \hyperref[sec:20]{\S~20} 习题 1 中的计算, 由此给出流体对球体的力矩的以下表达式:
+\begin{equation*}\archiveformula{M = - \frac{8}{3} \pi \eta R^{3} \Omega \frac{3 + 6 R / \delta + 6 (R / \delta)^{2} + 2 (R / \delta)^{3} - 2 \mathrm{i} (R / \delta)^{2} (1 + R / \delta)}{1 + 2 R / \delta + 2 (R / \delta)^{2}}.}\end{equation*}
+
+当 \(\omega \to 0\) (即 \(\delta \to \infty\) ) 时可得表达式 \(M = -8\pi \eta R^3\Omega\), 这对应于球体的均匀旋转 (见 \hyperref[sec:20]{\S~20} 习题 1). 在相反的极限下, 当 \(R / \delta \gg 1\) 时可得
+\begin{equation*}\archiveformula{M = \frac{4 \sqrt{2}}{3} \pi R^{4} \sqrt{\eta \rho \omega} (\mathrm{i} - 1) \Omega .}\end{equation*}
+
+% Source PDF p. 117
+也可以用以下方法直接得到这个表达式. 当 \(\delta \ll R\) 时, 每一个球面微元都可以视为平面, 于是只要把速度 \(u = \Omega R \sin \theta\) 代入公式 \eqref{eq:24.6}, 即可按照此公式来计算该球面微元上的作用力.
+
+11. 设一个装满黏性流体的球壳绕其直径作旋转振动, 求作用在球壳上的力矩.
+
+\noindent \textbf{解：}我们寻求与上题中形式相同的速度表达式. 对于 \(f\) ，我们选取在球壳内（包括球心）处处有限的解： \(f = a \sin kr / r\). 从边界条件确定 \(a\) ，从而得到
+\begin{equation*}\archiveformula{\boldsymbol{v} = (\symbf{\Omega} \times \boldsymbol{r}) \left(\frac{R}{r}\right)^{3} \frac{k r \cos k r - \sin k r}{k R \cos k R - \sin k R}.}\end{equation*}
+
+计算摩擦力矩, 得到表达式
+\begin{equation*}\archiveformula{M = \frac{8}{3} \pi \eta R^{3} \Omega \frac{k^{2} R^{2} \sin k R + 3 k R \cos k R - 3 \sin k R}{k R \cos k R - \sin k R}.}\end{equation*}
+
+当 \(R / \delta \gg 1\) 时，极限表达式自然与上题的相应结果相同.如果 \(R / \delta \ll 1\) ，则
+\begin{equation*}\archiveformula{M = \frac{8}{15} \pi \rho \omega R^{5} \Omega \left(\mathrm{i} - \frac{R^{2} \omega}{35 \nu}\right).}\end{equation*}
+
+这个公式中的第一项对应于全部流体作为一个整体旋转时所出现的惯性力.

@@ -1,0 +1,140 @@
+## 题面
+
+> [中文第 9 卷 · §55 · 第 1 题 · 原书 PDF 第 226 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch06-ex-s55-problems.tex) / [英文第 9 卷 · §55 · 第 1 题 · 原书 PDF 第 238 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch06-ex-s55-problems.tex)
+
+求电子在图 10 所示一维周期势中的色散关系。图中的势阱宽为 $a$，取阱底势能为零。相邻势阱之间是宽为 $b$、高为 $U_0$ 的矩形势垒，故势的周期为 $a+b$。（R. de L. Kronig 与 W. G. Penney，1930）
+
+![原书图 10](<../../../../ConvertedLatex(CN)/09Statistical Physics Part 2/images/p0226-1262.jpg>)
+
+## 解答
+
+### 解题思路
+
+色散关系来自波函数跨越一个周期后所获得的布洛赫相位。分别求出波函数及其导数通过势阱、势垒时的变化，再用一个周期的传递矩阵求这个相位。
+
+### 矩形周期势的色散方程
+
+设电子质量为 $m$，能量为 $\varepsilon$，布洛赫波数为 $k$，周期为 $L=a+b$。图 10 的势阱 I 可取为 $0<x<a$，左侧势垒 II 为 $-b<x<0$，右侧势垒 III 为 $a<x<L$。相应的波数为
+
+$$
+\kappa_1=\frac{\sqrt{2m\varepsilon}}{\hbar},
+\qquad
+\kappa_2=\frac{\sqrt{2m(\varepsilon-U_0)}}{\hbar}.
+$$
+
+在任一常势能区间内，薛定谔方程化为 $\psi''+\kappa^2\psi=0$。用区间左端的 $\psi$ 和 $\psi'$ 确定解，跨越长度 $\ell$ 的传递矩阵为
+
+$$
+\begin{pmatrix}
+\psi(x+\ell)\\
+\psi'(x+\ell)
+\end{pmatrix}
+=
+P(\kappa,\ell)
+\begin{pmatrix}
+\psi(x)\\
+\psi'(x)
+\end{pmatrix},
+\qquad
+P(\kappa,\ell)=
+\begin{pmatrix}
+\cos(\kappa\ell) & \sin(\kappa\ell)/\kappa\\
+-\kappa\sin(\kappa\ell) & \cos(\kappa\ell)
+\end{pmatrix}.
+$$
+
+有限势阶处 $\psi$ 和 $\psi'$ 连续。因此，从 $x=0$ 到 $x=L$，先经过势阱再经过势垒，一个周期的传递矩阵为 $\mathcal T=P(\kappa_2,b)P(\kappa_1,a)$。每个分段矩阵的行列式都是 $1$，故 $\det\mathcal T=1$。布洛赫条件要求 $e^{\mathrm ikL}$ 为 $\mathcal T$ 的一个本征值，另一个便是 $e^{-\mathrm ikL}$，从而 $\operatorname{tr}\mathcal T=2\cos(kL)$。将两个矩阵相乘并取迹，得
+
+$$
+\boxed{
+\cos(kL)=
+\cos(\kappa_1a)\cos(\kappa_2b)
+-\frac12\left(\frac{\kappa_1}{\kappa_2}
++\frac{\kappa_2}{\kappa_1}\right)
+\sin(\kappa_1a)\sin(\kappa_2b).
+}
+$$
+
+该式隐式确定 $\varepsilon(k)$。若波数为零，矩阵中的 $\sin(\kappa\ell)/\kappa$ 按极限 $\ell$ 取值。对于 $0<\varepsilon<U_0$，令 $q=\sqrt{2m(U_0-\varepsilon)}/\hbar$，则 $\kappa_2=\mathrm iq$，色散方程化为实数形式
+
+$$
+\cos(kL)=
+\cos(\kappa_1a)\cosh(qb)
++\frac12\left(\frac{q}{\kappa_1}-\frac{\kappa_1}{q}\right)
+\sin(\kappa_1a)\sinh(qb).
+$$
+
+### 窄高势垒极限与允许能带
+
+令 $U_0\to\infty$、$b\to0$，保持单个势垒的面积 $U_0b=Pa$ 不变。对固定的 $\varepsilon$，有 $qb\to0$ 和 $q^2b\to2mPa/\hbar^2$。于是 $\cosh(qb)\to1$，而乘在 $\sin(\kappa_1a)$ 前的系数趋于
+
+$$
+\frac12\left(\frac{q}{\kappa_1}-\frac{\kappa_1}{q}\right)\sinh(qb)
+\ \longrightarrow\
+\frac{mPa}{\hbar^2\kappa_1}.
+$$
+
+在这一极限下，势与色散关系分别为
+
+$$
+U(x)=Pa\sum_{n\in\mathbb Z}\delta(x-na),
+\qquad
+\boxed{
+\cos(ka)=\cos(\kappa_1a)
++\frac{Pm a^2}{\hbar^2}\frac{\sin(\kappa_1a)}{\kappa_1a}.
+}
+$$
+
+图 11 的图解法是把右边画成 $\kappa_1a$ 的函数。曲线落在 $-1$ 与 $1$ 之间的横轴区间，包括端点，对应实布洛赫波数和允许能带。曲线落在这个范围之外的区间对应禁带。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The wave function in the well region I (0 < x < a) is of the form
+
+$$
+\psi = c _ {1} e ^ {i \varkappa_ {1} x} + c _ {2} e ^ {- i \varkappa_ {1} x}, \quad \varkappa_ {1} = \sqrt {(2 m \varepsilon)} / \hbar ,\tag{1}
+$$
+
+and in the barrier region II $(-b < x < 0)$
+
+$$
+\psi = c _ {3} e ^ {i \varkappa_ {2} x} + c _ {4} e ^ {- i \varkappa_ {2} x}, \quad \varkappa_ {2} = \sqrt {[ 2 m (\varepsilon - U _ {0}) / \hbar ]}.\tag{2}
+$$
+
+In the next barrier region III, the wave function can differ from (2) only by the phase factor $e^{ik(a+b)}$ , $a+b$ being the period of the field:
+
+$$
+\psi = e ^ {i k (a + b)} \left(c _ {3} e ^ {i x _ {2} (x - a - b)} + c _ {4} e ^ {- i x _ {2} (x - a - b)}\right).\tag{3}
+$$
+
+The conditions of continuity of $\psi$ and $\psi'$ at $x=0$ and $x=a$ give four equations for $c_{1},\ldots,c_{4}$ ; the condition for these equations to be compatible leads to the dispersion relation
+
+$$
+\cos k (a + b) = \cos x _ {1} a. \cos x _ {2} b - \frac {1}{2} \left(\frac {x _ {2}}{x _ {1}} + \frac {x _ {1}}{x _ {2}}\right) \sin x _ {1} a. \sin x _ {2} b,\tag{4}
+$$
+
+which implicitly determines the required relation $\varepsilon(k)$ . For $\varepsilon < U_0, \varkappa_2$ is imaginary, and the equation must then be written
+
+$$
+\cos k (a + b) = \cos x _ {1} a \cosh | x _ {2} b | + \frac {1}{2} \left(\frac {| x _ {2} |}{x _ {1}} - \frac {x _ {1}}{| x _ {2} |}\right) \sin x _ {1} a \sinh | x _ {2} b |.\tag{5}
+$$
+
+If we take in (5) the limit $U_0 \to \infty, b \to 0$ with $U_0b = \text{constant} \equiv Pa$ , we obtain the dispersion relation
+
+$$
+\cos k a = \cos x _ {1} a + \frac {P m a ^ {2}}{\hbar^ {2}} \frac {\sin x _ {1} a}{x _ {1} a}.\tag{6}
+$$
+
+This solves the problem of energy levels in a periodic field composed of delta-function peaks:
+
+$$
+U (x) = a P \sum_ {n} \delta (x - a n).
+$$
+
+Figure 11 shows a graphical plot of the distribution of roots of equation (6). The right-hand side is represented as a function of $\kappa_{1}a$ ; when it takes values between $\pm1$ , the roots of the equation take values in the ranges shown by the thick segments of the horizontal axis.
+
+![Fig. 11.](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/images/p0239-1353.jpg)
+
+---

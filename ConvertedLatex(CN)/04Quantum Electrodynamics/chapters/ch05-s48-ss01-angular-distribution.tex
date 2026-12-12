@@ -1,0 +1,62 @@
+\archiveproblems{角分布}
+
+% Source PDF p. 194
+光子的角分布可通过对光子和次级核的所有极化求和得到. 对极化的平均通过代入非极化态的密度矩阵:
+\begin{equation*}\archiveformula{\langle \lambda | \rho^{(\gamma)} | \lambda^{\prime} \rangle = \frac{1}{2} \delta_{\lambda \lambda^{\prime}}, \quad \langle M_{f} | \rho^{(f)} | M_{f}^{\prime} \rangle = \frac{1}{2 J_{f} + 1} \delta_{M_{f}} M_{f}^{\prime},}\tag{48.6}\label{eq:48.6}\end{equation*}
+
+然后, 求和就是乘以 2 (对光子) 或 \(2J_{f} + 1\) (对核). 因此, 求和就是简单地作变换
+\begin{equation*}\archiveformula{\langle \lambda | \rho^{(\gamma)} | \lambda^{\prime} \rangle \rightarrow \delta_{\lambda \lambda^{\prime}}, \quad \langle M_{f} | \rho^{(f)} | M_{f}^{\prime} \rangle \rightarrow \delta_{M_{f} M_{f}^{\prime}}.}\tag{48.7}\label{eq:48.7}\end{equation*}
+所以, 角分布为
+\begin{equation*}\archiveformula{\begin{array}{l} \overline{{w}} (\boldsymbol{n}) = \frac{(2 j + 1) (2 J_{i} + 1)}{8 \pi} \sum_{L} \sum_{(m)} (- 1)^{m^{\prime} + 1} (2 L + 1) D_{0 \mu}^{(L)} (\boldsymbol{n}) \\ \qquad \times \left( \begin{array}{c c c} j & j & L \\ \lambda & - \lambda & 0 \end{array} \right) \left( \begin{array}{c c c} j & j & L \\ m & - m^{\prime} & - \mu \end{array} \right) \left( \begin{array}{c c c} J_{f} & j & J_{i} \\ - M_{f} & - m & M_{i} \end{array} \right) \\ \qquad \times \left( \begin{array}{c c c} J_{f} & j & J_{i} \\ - M_{f} & - m^{\prime} & M_{i}^{\prime} \end{array} \right) \langle M_{i} | \rho^{(i)} | M_{i}^{\prime} \rangle . \end{array}}\end{equation*}
+
+此公式可通过对 \(m\) 型指标求和而大大简化. 首先, 我们指出
+\begin{equation*}\archiveformula{\left( \begin{array}{c c c} j & j & L \\ \lambda & - \lambda & 0 \end{array} \right) = (- 1)^{L} \left( \begin{array}{c c c} j & j & L \\ - \lambda & \lambda & 0 \end{array} \right),}\tag{48.8}\label{eq:48.8}\end{equation*}
+
+因此求和为
+\begin{equation*}\archiveformula{\sum_{\lambda = \pm 1} \left( \begin{array}{c c c} {j} & {j} & {L} \\ {\lambda} & {- \lambda} & {0} \end{array} \right) = \left\{ \begin{array}{l l} {2 \left( \begin{array}{c c c} {j} & {j} & {L} \\ {1} & {- 1} & {0} \end{array} \right)} & {L \text{\text{为偶数}},} \\ {0} & {L \text{\text{为奇数}}.} \end{array} \right.}\end{equation*}
+
+这样, 对 L 的求和只剩下 L 为偶数的项, 即其中只包含偶阶球谐函数 \(D_{0\mu}^{(L)}\). 这个结果是可以预见的: 由于宇称守恒, 概率必须在反演下保持不变, 即对变换 \(n \rightarrow -n\) 保持不变.
+
+% Source PDF p. 195
+因此, 我们有
+\begin{equation*}\archiveformula{\begin{array}{l} \overline{{\boldsymbol{w}}} (\boldsymbol{n}) = \frac{(2 j + 1) (2 J_{i} + 1)}{8 \pi} \sum_{L} (2 L + 1) \left( \begin{array}{c c c} j & j & L \\ 1 & - 1 & 0 \end{array} \right) D_{0 \mu}^{(L)} (\boldsymbol{n}) \\ \times \sum_{(m)} (- 1)^{m^{\prime} + 1} \left( \begin{array}{c c c} j & j & L \\ m & - m^{\prime} & - \mu \end{array} \right) \left( \begin{array}{c c c} J_{f} & j & J_{i} \\ - M_{f} & - m & M_{i} \end{array} \right) \\ \times \left( \begin{array}{c c c} J_{f} & j & J_{i} \\ - M_{f} & - m^{\prime} & M_{i}^{\prime} \end{array} \right) \langle M_{i} | \rho^{(i)} | M_{i}^{\prime} \rangle . \end{array}}\end{equation*}
+
+在这里的归一化是很容易证实的: 由于公式
+\begin{equation*}\archiveformula{\int D_{0 \mu}^{(L)} (\pmb {n}) \frac{\mathrm{d} o}{4 \pi} = \delta_{L 0} \delta_{\mu 0}}\end{equation*}
+
+对所有方向积分后, 只保留 \(L = \mu = 0\) 项. 利用公式
+\begin{equation*}\archiveformula{\begin{array}{r l r} & & {\left( \begin{array}{l l l} j & j & 0 \\ m & - m & 0 \end{array} \right) = (- 1)^{j - m} \frac{1}{\sqrt{2 j + 1}},} \\ & & {\sum_{M_{f} m} \left( \begin{array}{l l l} J_{f} & j & J_{i} \\ - M_{f} & - m & M_{i} \end{array} \right)^{2} = \frac{1}{2 J_{i} + 1}, \quad \mathrm{tr} \rho^{(i)} = 1} \end{array}}\end{equation*}
+
+就可证实此积分等于1.
+
+在 \(\overline{w}(\boldsymbol{n})\) 的内求和中, 利用第三卷 (108.4) 式实现进一步对 \(m, m', M_{f}\) 的求和. 光子角分布的最后公式为
+\begin{equation*}\archiveformula{\begin{array}{r l} & {\overline{{{w}}} (\pmb {n}) = (- 1)^{1 + J_{i} + J_{f}} \frac{(2 j + 1) \sqrt{2 J_{i} + 1}}{4 \pi} \sum_{L \text{\text{偶}}} (- \mathrm{i})^{L} \sqrt{2 L + 1}} \\ & {\qquad \times \left( \begin{array}{c c c} {j} & {j} & {L} \\ {1} & {- 1} & {0} \end{array} \right) \left\{ \begin{array}{c c c} {J_{i}} & {J_{i}} & {L} \\ {j} & {j} & {J_{f}} \end{array} \right\} \sum_{\mu} \mathcal{P}_{L \mu}^{(i) *} D_{0 \mu}^{(L)} (\pmb {n}),} \end{array}}\tag{48.9}\label{eq:48.9}\end{equation*}
+其中
+\begin{equation*}\archiveformula{\begin{array}{l} \mathcal{P}_{L \mu}^{(i)} = \mathrm{i}^{L} \sqrt{(2 L + 1) (2 J_{i} + 1)} \sum_{M_{i} M_{i}^{\prime}} (- 1)^{J_{i} - M_{i}^{\prime}} \left( \begin{array}{c c c} J_{i} & L & J_{i} \\ - M_{i}^{\prime} & \mu & M_{i} \end{array} \right) \times \langle M_{i} | \rho^{(i)} | M_{i}^{\prime} \rangle , \\ \mathcal{P}_{L \mu}^{(i) *} = (- 1)^{L - \mu} \mathcal{P}_{L, - \mu}^{(i)}. \end{array}}\tag{48.10}\label{eq:48.10}\end{equation*}
+
+\eqref{eq:48.9} 式中的内求和是对所有的 \(|\mu| \leqslant L\) 进行的, 而外求和是对所有满足条件
+\begin{equation*}\archiveformula{L \leqslant 2 j, L \leqslant 2 J_{i}}\tag{48.11}\label{eq:48.11}\end{equation*}
+% Source PDF p. 196
+的偶数值 \(L\) 进行的 (这些条件来自 \eqref{eq:48.9}, \eqref{eq:48.10} 式的 \(3j\) 符号中 \(j\) 应满足的三角形法则). 由于这些条件, 求和中的项数通常是很少的. 例如, 当 \(J_{i} = 0\) 或 \(1/2\) 时, 只留下 \(L = 0\) 的项, 因而辐射是各向同性的 (不难证明, 按照归一化条件, \(L = 0\) 的项应该等于 \(1/4\) ). 当 \(J_{i} = 1, 3/2\) 或 \(j = 1\) 时, 对 \(L\) 的求和只留下两项: \(L = 0, 2\). 如果密度矩阵 \(\rho^{(i)}\) 是对角化的 \((M_{i} = M_{i}^{\prime})\), 则 \(\mu = 0\), 分布函数 \eqref{eq:48.9} 取勒让德多项式的展开形式 (按照 \eqref{eq:16.5} 式和第三卷的 (58.23) 式, 函数 \(D_{00}^{(L)}\) 就是函数 \(P_{L}(\cos \theta)\) ). 最后, 如果
+\begin{equation*}\archiveformula{\langle M_{i} | \rho^{(i)} | M_{i}^{\prime} \rangle = \frac{1}{2 J_{i} + 1} \delta_{M_{i} M_{i}^{\prime}},}\end{equation*}
+即如果初态核是非极化的, 那么除 \(\mathcal{P}_{00}^{(i)} = 1\) 以外, 所有的 \(\mathcal{P}_{L\mu}^{(i)} = 0.\) ①
+
+量 \(P_{L\mu}\) 是表征核极化态一个方便的量, 我们称其为极化矩, 公式 \eqref{eq:48.10} 通过密度矩阵 \(\rho_{MM'}\) 定义了它. 不难证实, 用极化矩表示密度矩阵的逆公式为
+\begin{equation*}\archiveformula{\rho_{M M^{\prime}} = \sum_{L \mu} \sqrt{\frac{2 L + 1}{2 J + 1}} \mathrm{i}^{- L} (- 1)^{j - M^{\prime}} \left( \begin{array}{c c c} J & L & J \\ - M^{\prime} & \mu & M \end{array} \right) \mathcal{P}_{L \mu}.}\tag{48.12}\label{eq:48.12}\end{equation*}
+
+设 \(f_{L\mu}\) 为依赖于核极化态的某个球张量。按照一般法则 (参见第三卷(14.8)式)，它在密度矩阵为 \(\rho_{MM'}\) 的状态中的平均值等于
+\begin{equation*}\archiveformula{\overline{{f}}_{L \mu} = \sum_{M M^{\prime}} \rho_{M M^{\prime}} \langle J M^{\prime} | f_{L \mu} | J M \rangle .}\tag{48.13}\label{eq:48.13}\end{equation*}
+
+根据公式
+\begin{equation*}\archiveformula{\langle J M^{\prime} | f_{L \mu} | J M \rangle = \mathrm{i}^{L} (- 1)^{J - M^{\prime}} \left( \begin{array}{c c c} J & L & J \\ - M^{\prime} & \mu & M \end{array} \right) \langle J \| f_{L} \| J \rangle}\end{equation*}
+
+用约化矩阵元 \(\langle J\| f_L\| J\rangle\) 表示 \(f_{L\mu}\) 的矩阵元, 并根据所引入的极化矩的定义\eqref{eq:48.10}, 我们得到
+\begin{equation*}\archiveformula{\overline{{f}}_{L \mu} = \frac{\langle J \| f_{L} \| J \rangle}{\sqrt{(2 L + 1) (2 J + 1)}} \mathcal{P}_{L \mu}.}\tag{48.14}\label{eq:48.14}\end{equation*}
+
+① 实际上, 利用结果
+\begin{equation*}\archiveformula{\left( \begin{array}{c c c} J & 0 & J \\ - M^{\prime} & 0 & M \end{array} \right) = (- 1)^{J - M} \frac{1}{\sqrt{2 J + 1}} \delta_{M M^{\prime}},}\end{equation*}
+
+我们有
+\begin{equation*}\archiveformula{\begin{array}{r l} & {\sum_{M M^{\prime}} (- 1)^{J - M^{\prime}} \left( \begin{array}{c c c} J & L & J \\ - M^{\prime} & \mu & M \end{array} \right) \delta_{M M^{\prime}}} \\ & {= \sqrt{2 J + 1} \sum_{M M^{\prime}} \left( \begin{array}{c c c} J & L & L \\ - M^{\prime} & \mu & M \end{array} \right) \left( \begin{array}{c c c} J & 0 & J \\ - M^{\prime} & 0 & M \end{array} \right) = \sqrt{2 J + 1} \delta_{L 0} \delta_{\mu 0},} \end{array}}\end{equation*}
+
+然后根据定义 \eqref{eq:48.10} 就可得出上述结论.

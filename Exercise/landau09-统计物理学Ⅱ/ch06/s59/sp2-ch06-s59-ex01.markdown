@@ -1,0 +1,125 @@
+## 题面
+
+> [中文第 9 卷 · §59 · 第 1 题 · 原书 PDF 第 243 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch06-ex-s59-problems.tex) / [英文第 9 卷 · §59 · 第 1 题 · 原书 PDF 第 257 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch06-ex-s59-problems.tex)
+
+粒子具有式（59.1）所示的二次色散关系。以能带极小点为能量和波矢的原点，在有效质量张量的主轴坐标系中，
+
+$$
+\varepsilon(\boldsymbol k)=\frac{\hbar^2}{2}
+\left(\frac{k_1^2}{m_1}+\frac{k_2^2}{m_2}+\frac{k_3^2}{m_3}\right),
+$$
+
+其中 $m_1,m_2,m_3$ 为正的有效质量主值。求任意方向的均匀磁场中粒子的准经典能级。采用高斯单位制。
+
+## 解答
+
+### 解题思路
+
+磁场使粒子沿垂直于场方向的等能截线运动，沿场的波矢分量保持不变。把等能椭球缩放为单位球，就能算出截线所围的面积，并用轨道面积量子化求出能级。
+
+### 求等能椭球的截面积
+
+设磁场大小为 $H$，方向单位矢量为 $\boldsymbol n$，它相对于有效质量主轴的方向余弦为 $n_1,n_2,n_3$。以 $z$ 表示沿场方向，记 $k_z=\boldsymbol n\cdot\boldsymbol k$。半经典运动方程 $\hbar\dot{\boldsymbol k}=(e/c)\boldsymbol v\times\boldsymbol H$ 表明，$k_z$ 和能量在运动中都保持不变，因此轨道是等能椭球与平面 $\boldsymbol n\cdot\boldsymbol k=k_z$ 的交线。
+
+轨道所围的面积可写成
+
+$$
+S(\varepsilon,k_z)=\int_{\varepsilon(\boldsymbol k)\le\varepsilon}
+\delta(\boldsymbol n\cdot\boldsymbol k-k_z)\,d^3k.
+$$
+
+沿 $\boldsymbol n$ 积分时，$\delta$ 函数的自变量对该方向坐标的导数为 $1$，积分留下的正是平面内的面积元。英文脚注的一般体积分应使用三维体积元 $d^3x$。
+
+令 $\hbar k_i=\sqrt{2\varepsilon m_i}\,q_i$，椭球内部变为单位球 $q^2\le 1$。变量变换的雅可比为 $(2\varepsilon)^{3/2}\sqrt{m_1m_2m_3}/\hbar^3$。再定义
+
+$$
+\nu_i=\frac{\sqrt{2\varepsilon m_i}}{\hbar}n_i,\qquad
+m_\parallel=\sum_{i=1}^3m_i n_i^2,\qquad
+|\boldsymbol\nu|=\frac{\sqrt{2\varepsilon m_\parallel}}{\hbar}.
+$$
+
+取沿 $\boldsymbol\nu$ 的坐标为 $q_\parallel$，则 $\delta$ 函数固定 $q_\parallel=k_z/|\boldsymbol\nu|$，并带来因子 $1/|\boldsymbol\nu|$。该处的单位球截面是半径为 $\sqrt{1-k_z^2/|\boldsymbol\nu|^2}$ 的圆盘。因而在截面存在时，
+
+$$
+\begin{aligned}
+S(\varepsilon,k_z)
+&=\frac{(2\varepsilon)^{3/2}\sqrt{m_1m_2m_3}}{\hbar^3}
+\frac{\pi}{|\boldsymbol\nu|}
+\left(1-\frac{k_z^2}{|\boldsymbol\nu|^2}\right)\\
+&=\frac{2\pi m_\perp}{\hbar^2}
+\left(\varepsilon-\frac{\hbar^2 k_z^2}{2m_\parallel}\right),
+\qquad
+m_\perp=\sqrt{\frac{m_1m_2m_3}{m_\parallel}}.
+\end{aligned}
+$$
+
+括号中的量必须非负。它是总能量减去给定 $k_z$ 时允许的最低能量。
+
+### 轨道面积量子化
+
+对波矢空间中的闭合轨道，式（58.7）的准经典量子化条件为
+
+$$
+S(\varepsilon_N,k_z)=\frac{2\pi |e|H}{\hbar c}\left(N+\frac12\right),
+\qquad N=0,1,2,\ldots,
+$$
+
+其中 $e$ 为粒子电荷，$c$ 为光速。代入截面积得到轨道能级
+
+$$
+\boxed{\varepsilon_N(k_z)=
+\frac{|e|\hbar H}{m_\perp c}\left(N+\frac12\right)
++\frac{\hbar^2 k_z^2}{2m_\parallel}}.
+$$
+
+例如，磁场沿第 3 主轴时，$m_\parallel=m_3$，回旋质量 $m_\perp=\sqrt{m_1m_2}$，只由垂直于场的两个主质量决定。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. We reduce the tensor $m_{ik}$ to diagonal form, and measure energy and momentum from an extremum point, say the minimum. Then
+
+$$
+\varepsilon (\mathbf {k}) = \frac {1}{2} \hbar^ {2} \left(\frac {k _ {1} ^ {2}}{m _ {1}} + \frac {k _ {2} ^ {2}}{m _ {2}} + \frac {k _ {3} ^ {2}}{m _ {3}}\right),\tag{1}
+$$
+
+where $m_1, m_2, m_3$ are the principal values of the tensor $m_{ik}$ (and are positive quantities). Let $n$ be a unit vector in the direction of the field $H$ ; then
+
+$$
+k _ {z} = \mathbf {n} \cdot \mathbf {k} = n _ {1} k _ {1} + n _ {2} k _ {2} + n _ {3} k _ {3},\tag{2}
+$$
+
+where $n_1, n_2, n_3$ are the direction cosines of the field relative to the principal axes of the tensor $m_{ik}$ . We have to find the area $S$ of the part of the plane (2) that lies within the ellipsoid (1); it may be written as the integral
+
+$$
+S = \int \delta (\mathbf {n} \cdot \mathbf {k} - k _ {z}) d ^ {3} k,\tag{3}
+$$
+
+taken over the volume of the ellipsoid (1).† By the change of variables $\hbar k_{i} = (2\varepsilon m_{i})^{1 / 2}q_{i}$ , the integral is brought to the form
+
+$$
+S = (2 \varepsilon) ^ {3 / 2} \hbar^ {- 3} (m _ {1} m _ {2} m _ {3}) ^ {1 / 2} \int \delta (\mathbf {v} \cdot \mathbf {q} - k _ {z}) d ^ {3} q,
+$$
+
+where the vector $\pmb{\nu}$ in $\mathbf{q}$ -space has the components $v_{i} = (2\varepsilon m_{i})^{1 / 2}n_{i} / \hbar$ , and the integration is taken over the volume of the sphere $\mathbf{q}^2 = 1$ . The integration is easily carried out in cylindrical polar coordinates with the axis along $\pmb{\nu}$ , and gives
+
+$$
+S (\varepsilon , k _ {z}) = (2 \pi / \hbar^ {2}) m _ {\perp} (\varepsilon - \hbar^ {2} k _ {z} ^ {2} / 2 m _ {| |}),
+$$
+
+where
+
+$$
+\begin{array}{r} m _ {| |} = m _ {1} n _ {1} ^ {2} + m _ {2} n _ {2} ^ {2} + m _ {3} n _ {3} ^ {2}, \\ m _ {\perp} = (m _ {1} m _ {2} m _ {3} / m _ {| |}) ^ {1 / 2}. \end{array}\tag{4}
+$$
+
+Substituting in (58.7), we find the energy levels
+
+$$
+\varepsilon_ {n} (k _ {z}) = \frac {| e |   \hbar H}{m _ {\perp} c} \left(n + \frac {1}{2}\right) + \frac {\hbar^ {2} k _ {z} ^ {2}}{2 m _ {\parallel}}  .\tag{5}
+$$
+
+$\dagger$ Let $f(x, y, z) = \text{constant}$ be a family of surfaces occupying a certain volume. The distance $dl$ between two of these surfaces, infinitely close to each other, is $dl = df / |\nabla f|$ , and the volume between them is $dV = S(f)dl$ , where $S(f)$ is the area of the surface having a given value of $f$ . Multiplying the equation $S(f)df = |\nabla f|dV$ by the delta function $\delta(f)$ and integrating over the volume and $df$ , we find the area of the surface $f(x, y, z) = 0$ as $S(0) = \int |\nabla f|\delta(f)d^2 x$ . In our case $|\nabla f| = 1$ , and this gives equation (3).
+
+---

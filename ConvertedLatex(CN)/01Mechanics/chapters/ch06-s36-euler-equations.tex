@@ -1,0 +1,49 @@
+\setcounter{section}{35}\section{欧拉方程}\label{sec:36}
+
+% Source PDF p. 131
+在 \hyperref[sec:34]{\S~34} 中的运动方程是相对固定坐标系的: 在方程\eqref{eq:34.1}和\eqref{eq:34.3}中的导数 dP/dt 和 dM/dt 是矢量 P 和 M 相对这个坐标系的变化率. 但是, 刚体转动角动量 M 的分量与角速度分量之间的关系, 在以惯量主轴为坐标轴的动坐标系中更简单. 为了利用这个关系, 必须先将运动方程变换到相对动坐标系 \(x_{1}\), \(x_{2}\), \(x_{3}\) 表示的形式.
+
+设 \(\mathrm{dA} / \mathrm{dt}\) 是任意矢量 \(\mathbf{A}\) 相对固定坐标系的变化率. 如果矢量 \(\mathbf{A}\) 相对动坐标系不变化, 则它相对固定坐标系的变化率只是由转动引起的, 于是
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \boldsymbol{A}}{\mathrm{d} t} = \symbf{\Omega} \times \boldsymbol{A}}\end{equation*}
+
+参见 \hyperref[sec:9]{\S~9}, 其中已指出公式\eqref{eq:9.1}和\eqref{eq:9.2}等对任意矢量都成立. 一般情况下, 这个等式右端也应该加入矢量 A 相对动坐标系的变化率, 我们记这个变化率为 \(d^{\prime}A/dt\), 可得
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \boldsymbol{A}}{\mathrm{d} t} = \frac{\mathrm{d}^{\prime} \boldsymbol{A}}{\mathrm{d} t} + \symbf{\Omega} \times \boldsymbol{A}.}\tag{36.1}\label{eq:36.1}\end{equation*}
+
+% Source PDF p. 132
+利用这个一般公式,我们立即可以将方程\eqref{eq:34.1}和\eqref{eq:34.3}写成
+\begin{equation*}\archiveformula{\frac{\mathrm{d}^{\prime} \boldsymbol{P}}{\mathrm{d} t} + \symbf{\Omega} \times \boldsymbol{P} = \boldsymbol{F}, \quad \frac{\mathrm{d}^{\prime} \boldsymbol{M}}{\mathrm{d} t} + \symbf{\Omega} \times \boldsymbol{M} = \boldsymbol{K}.}\tag{36.2}\label{eq:36.2}\end{equation*}
+
+因为是在动坐标系中对时间的求导,我们可以将方程\eqref{eq:36.2}写成沿动坐标系各坐标轴的分量形式,并记
+\begin{equation*}\archiveformula{\left(\frac{\mathrm{d}^{\prime} \boldsymbol{P}}{\mathrm{d} t}\right)_{1} = \frac{\mathrm{d} P_{1}}{\mathrm{d} t}, \quad \dots , \quad \left(\frac{\mathrm{d}^{\prime} \boldsymbol{M}}{\mathrm{d} t}\right)_{1} = \frac{\mathrm{d} M_{1}}{\mathrm{d} t}, \dots ,.}\end{equation*}
+其中下标 1,2,3 表示沿坐标轴 \(x_{1}, x_{2}, x_{3}\) 的分量. 在第一个方程中用 \(\mu V\) 代替 P, 得
+\begin{equation*}\archiveformula{\begin{array}{l} \mu \left(\frac{\mathrm{d} V_{1}}{\mathrm{d} t} + \Omega_{2} V_{3} - \Omega_{3} V_{2}\right) = F_{1}, \\ \mu \left(\frac{\mathrm{d} V_{2}}{\mathrm{d} t} + \Omega_{3} V_{1} - \Omega_{1} V_{3}\right) = F_{2}, \\ \mu \left(\frac{\mathrm{d} V_{3}}{\mathrm{d} t} + \Omega_{1} V_{2} - \Omega_{2} V_{1}\right) = F_{3}. \end{array}}\tag{36.3}\label{eq:36.3}\end{equation*}
+
+如果轴 \(x_{1}, x_{2}, x_{3}\) 是三个惯量主轴，则\eqref{eq:36.2}的第二个方程中 \(M_{1} = I_{1}\Omega_{1}\) ，等等，有
+\begin{equation*}\archiveformula{\begin{array}{l} I_{1} \frac{\mathrm{d} \Omega_{1}}{\mathrm{d} t} + (I_{3} - I_{2}) \Omega_{2} \Omega_{3} = K_{1}, \\ I_{2} \frac{\mathrm{d} \Omega_{2}}{\mathrm{d} t} + (I_{1} - I_{3}) \Omega_{3} \Omega_{1} = K_{2}, \\ I_{3} \frac{\mathrm{d} \Omega_{3}}{\mathrm{d} t} + (I_{2} - I_{1}) \Omega_{1} \Omega_{2} = K_{3}. \end{array}}\tag{36.4}\label{eq:36.4}\end{equation*}
+
+方程\eqref{eq:36.4}称为欧拉方程.
+
+在自由转动时 K=0，欧拉方程变为
+\begin{equation*}\archiveformula{\begin{array}{l} \frac{\mathrm{d} \Omega_{1}}{\mathrm{d} t} + \frac{I_{3} - I_{2}}{I_{1}} \Omega_{2} \Omega_{3} = 0, \\ \frac{\mathrm{d} \Omega_{2}}{\mathrm{d} t} + \frac{I_{1} - I_{3}}{I_{2}} \Omega_{3} \Omega_{1} = 0, \\ \frac{\mathrm{d} \Omega_{3}}{\mathrm{d} t} + \frac{I_{2} - I_{1}}{I_{3}} \Omega_{1} \Omega_{2} = 0. \end{array}}\tag{36.5}\label{eq:36.5}\end{equation*}
+
+作为例子,我们将这些方程应用于已经讨论过的对称陀螺的自由转动.设 \(I_{1}=I_{2}\) ，由第3个方程可知， \(\dot{\Omega}_{3}=0\) ，即 \(\Omega_{3}=const\).第1和第2个方程于是可写成
+\begin{equation*}\archiveformula{\dot{\Omega}_{1} = - \omega \Omega_{2}, \quad \dot{\Omega}_{2} = \omega \Omega_{1},}\end{equation*}
+其中引入了常量
+% Source PDF p. 133
+\begin{equation*}\archiveformula{\omega = \Omega_{3} \frac{I_{3} - I_{1}}{I_{1}}.}\tag{36.6}\label{eq:36.6}\end{equation*}
+
+将第 2 个方程乘以 i 加上第 1 个方程, 得
+\begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} \left(\Omega_{1} + \mathrm{i} \Omega_{2}\right) = \mathrm{i} \omega \left(\Omega_{1} + \mathrm{i} \Omega_{2}\right),}\end{equation*}
+由此得
+\begin{equation*}\archiveformula{\Omega_{1} + \mathrm{i} \Omega_{2} = A \mathrm{e}^{\mathrm{i} \omega t},}\end{equation*}
+其中 A 为常数, 只要选取适当的时间起始点, 就可以使 A 为实数, 那么
+\begin{equation*}\archiveformula{\Omega_{1} = A \cos \omega t, \quad \Omega_{2} = A \sin \omega t.}\tag{36.7}\label{eq:36.7}\end{equation*}
+
+这个结果表明, 角速度在垂直陀螺对称轴的平面上的分量的大小为常量 \(\left(\sqrt{\Omega_{1}^{2}+\Omega_{2}^{2}}=A\right)\) ，并且该分量以角速度 \(\omega\) 旋转。由于在陀螺轴上的投影 \(\Omega_{3}\) 也是常量，故可以断定矢量 \(\Omega\) 的大小不变，并以角速度 \(\omega\) 绕陀螺轴匀速旋转。由于 M 和 \(\Omega\) 的分量之间的关系为 \(M_{1}=I_{1}\Omega_{1},\allowbreak M_{2}=I_{2}\Omega_{2},\allowbreak M_{3}=I_{3}\Omega_{3}\) ，显然，角动量矢量 M 相对于陀螺的对称轴也作类似的运动。
+
+这里所得的结果本质上是 \hyperref[sec:33]{\S~33} 和 \hyperref[sec:35]{\S~35} 中相对固定坐标系研究结果的另一种表示. 特别地, 角动量矢量 \(M\) (沿\hyperref[fig:48]{图 48} 中的 \(Z\) 轴方向) 绕 \(x_{3}\) 轴转动的角速度用欧拉角表示时等于角速度 \(-\dot{\psi}\). 利用方程\eqref{eq:35.4}有
+\begin{equation*}\archiveformula{\dot{\psi} = \frac{M \cos \theta}{I_{3}} - \dot{\varphi} \cos \theta = M \cos \theta \left(\frac{1}{I_{3}} - \frac{1}{I_{1}}\right)}\end{equation*}
+或者有
+\begin{equation*}\archiveformula{- \dot{\psi} = \Omega_{3} \frac{I_{3} - I_{1}}{I_{1}}.}\end{equation*}
+
+这与\eqref{eq:36.6}一致.

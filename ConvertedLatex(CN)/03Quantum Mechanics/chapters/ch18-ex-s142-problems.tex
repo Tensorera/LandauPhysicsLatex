@@ -1,0 +1,24 @@
+\archiveproblems{习题}
+
+% Source PDF p. 558
+中子束被重核散射, 核半径 \(a\) 远大于中子的波长 \((ka >> 1)\). 假定轨道角动量为 \(l < ka \equiv l_0\) 的 (即碰撞参量 \(\rho = \hbar l / mv = l / k < a\) 的) 所有入射中子都被原子核吸收掉, 而 \(l > l_0\) 的入射中子和原子核根本不发生作用. 试求小角度的弹性散射截面.
+
+\noindent \textbf{解:}上述条件下的中子运动基本上是准经典的,小角度弹性散射完全类似于光线在黑球上的夫琅禾费衍射.因此所求的截面可以用这个衍射问题的已知解直接写出\footnote{见《场论》§61,题3(在黑球上的衍射问题等价于不透明幕上挖一圆孔的衍射问题). 截面由衍射波强度除以入射流密度后得到.}
+\begin{equation*}\archiveformula{\mathrm{d} \sigma_{e} = \pi a^{2} \frac{\mathrm{J}_{1}^{2} (k a \theta)}{\pi \theta^{2}} \mathrm{d} o.}\end{equation*}
+
+从\eqref{eq:142.3}式也能导出同样结果. 根据本题的条件, 我们有 \(l < l_0\) 时 \(S_l = 0\) 以及 \(l > l_0\) 时 \(S_l = 1\). 故弹性散射振幅为
+
+\archivenote{① \eqref{eq:142.17}式应用中的一个有趣例子是气体中一个碱金属原子的较高能级的位移. 在高激发态中, 价电子和原子中心的平均间距 \(\bar{r}\) 要比原子实以及中性气体原子的尺度 \(a\) 都来得大. 这些中性气体原子在半径 \(\sim \bar{r}\) 的球内对价电子讲来起着散射中心的作用, 并且把价电子的能级移动了 \eqref{eq:142.17} 式所示的数量级. 由于受激价电子的德布罗意波长也比 \(a\) 大, 振幅 \(f(0, E) \approx -\alpha\), 其中 \(\alpha\) 是散射长度 [参考 \eqref{eq:132.9} 式]. 因此这个效应使能级移动一个恒定的数量 \(2\pi \hbar^2 \alpha \nu / m\), 其中 \(m\) 是电子质量, \(\nu\) 是气体粒子数密度 (E. Fermi, 1934).}
+
+% Source PDF p. 559
+\begin{equation*}\archiveformula{f (\theta) = - \frac{1}{2 \mathrm{i} k} \sum_{l = 0}^{l_{0}} (2 l + 1) \mathrm{P}_{l} (\cos \theta).}\end{equation*}
+
+\(l\) 大的项是这个求和式的主要部分. 因此可把 \(2l + 1\) 改成 \(2l\), 应用 \(\theta\) 小时 \(\mathbf{P}_l(\cos \theta)\) 的渐近式\eqref{eq:49.6}, 并把求和改成积分:
+\begin{equation*}\archiveformula{f (\theta) = \frac{\mathrm{i}}{k} \int_{0}^{l_{0}} l \mathrm{J}_{0} (\theta l) \mathrm{d} l = \frac{\mathrm{i}}{k \theta} l_{0} \mathrm{J}_{1} (\theta l_{0}) = \frac{\mathrm{i} a}{\theta} \mathrm{J}_{1} (k a \theta),}\end{equation*}
+
+这正是应有的结果①.
+
+弹性散射总截面为
+\begin{equation*}\archiveformula{\sigma_{e} = \pi a^{2} \int_{0}^{\infty} \frac{J_{1}^{2} (k a \theta)}{\pi \theta^{2}} 2 \pi \theta \mathrm{d} \theta = \pi a^{2},}\end{equation*}
+
+这个积分所以能延伸到 \(\infty\) 是因为收敛很快. 这是在所述条件下应有的结果 (参考\eqref{eq:142.8}式), 并且和吸收截面相同, 简单地等于球的几何截面. 总截面 \(\sigma_{t} = 2\pi a^{2}\).

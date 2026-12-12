@@ -1,0 +1,41 @@
+\archiveproblems{习题}
+
+% Source PDF p. 222
+1. 在模量 \(A, B, C\) 之间的比例任意时，试求出层状相液晶中声波的相速度.
+
+\noindent \textbf{解:} 将方程\eqref{eq:47.3}对 t 求导并借助式\eqref{eq:47.1}, \eqref{eq:47.2}消去 \(\partial\rho^{\prime}/\partial t\) 与 \(\partial u/\partial t\) ，我们得到方程
+\begin{equation*}\archiveformula{\frac{\partial^{2} \boldsymbol{v}}{\partial t^{2}} = A \nabla (\nabla \cdot \boldsymbol{v}) - C \nabla \frac{\partial v_{z}}{\partial z} + \boldsymbol{n} \left[ - C \frac{\partial}{\partial z} (\nabla \cdot \boldsymbol{v}) + B \frac{\partial^{2} v_{z}}{\partial z^{2}} \right].}\end{equation*}
+
+对于 \(v \propto \exp(i\boldsymbol{k} \cdot \boldsymbol{r} - i\omega t)\) 的平面波, 上面的方程化为
+\begin{equation*}\archiveformula{- \omega^{2} \boldsymbol{v} = - A \boldsymbol{k} (\boldsymbol{k} \cdot \boldsymbol{v}) + C \boldsymbol{k} k_{z} v_{z} + \boldsymbol{n} \left[ C k_{z} (\boldsymbol{k} \cdot \boldsymbol{v}) - B k_{z}^{2} \boldsymbol{v}_{z} \right].}\tag{1}\end{equation*}
+
+令波矢 \(k\) 位于 \(xz\) 平面. 这时由(1)得出, 速度 \(\pmb{v}\) 也位于同一平面, 而方程的 \(x\) 分量和 \(z\) 分量给出由以下两个方程构成的方程组:
+\begin{equation*}\archiveformula{v_{z} \left[ c^{2} - (A + B - 2 C) \cos^{2} \theta \right] + v_{x} (C - A) \sin \theta \cos \theta = 0,}\end{equation*}
+\begin{equation*}\archiveformula{v_{z} (C - A) \sin \theta \cos \theta + v_{x} [ c^{2} - A \sin^{2} \theta ] = 0,}\end{equation*}
+其中 \(c = \omega / k\) 为波速, \(\theta\) 为 \(k\) 与 \(z\) 轴间的夹角. 令这个方程组的行列式为零, 我们得到色散方程
+\begin{equation*}\archiveformula{c^{4} - c^{2} \left[ A + (B - 2 C) \cos^{2} \theta \right] + (A B - C^{2}) \sin^{2} \theta \cos^{2} \theta = 0.}\end{equation*}
+
+这个 \(c^2\) 的二次方程的较大根和较小根分别确定波速 \(c_1\) 和 \(c_2\). 特别是
+\begin{equation*}\archiveformula{c_{1} = \left\{ \begin{array}{l l} A^{1 / 2} & (\theta = \pi / 2), \\ (A + B - 2 C)^{1 / 2} & (\theta = 0). \end{array} \right.}\end{equation*}
+而在这些方向上 \(c_{2}\) 趋于零.
+
+2. 在考虑耗散的情况下, 试求第二声学支在层平面 \((\theta = \pi / 2)\) 传播时的色散关系.
+
+% Source PDF p. 223
+\noindent \textbf{解:} 在题设条件下波速 v 的方向沿 z 轴, 而所有物理量均依赖于 x. 把方程 \eqref{eq:46.13} 投影到 z 轴, 我们得到
+\begin{equation*}\archiveformula{- \mathrm{i} \omega \rho v = - K_{1} k^{4} u + \mathrm{i} k \sigma_{z x}^{\prime}.}\tag{2}\end{equation*}
+
+借助于方程\eqref{eq:41.7}求得
+\begin{equation*}\archiveformula{\sigma_{z x}^{\prime} = \frac{\mathrm{i} k \eta_{3}}{2} v.}\end{equation*}
+
+容易确认,由于参量 \(K_{1}\rho/\eta_{3}^{2}\) 很小(与式\eqref{eq:42.7}比较),方程(2)的左端可忽略,而在k很小的情况下逾渗效应不重要,因此有 \(v=i\omega u\).最终我们得到色散关系:
+\begin{equation*}\archiveformula{\mathrm{i} \omega = \frac{2 K_{1}}{\eta_{3}} k^{2}.}\end{equation*}
+
+3. 在垂直于层平面 \((\theta = 0)\) 传播的情况下, 解上题所提出的问题.
+
+\noindent \textbf{解:} 在此情况下, 不可压缩条件导致 v=0, 于是层状相液晶的运动只能通过逾渗一个途径发生. 此时由式\eqref{eq:46.5}和\eqref{eq:46.14}, 我们有
+\begin{equation*}\archiveformula{\frac{\partial u}{\partial t} = \lambda_{p} \rho B \frac{\partial^{2} u}{\partial z^{2}},}\end{equation*}
+或
+\begin{equation*}\archiveformula{\mathrm{i} \omega = \lambda_{p} \rho B k^{2},}\end{equation*}
+
+在式\eqref{eq:46.14}中,我们舍弃了带温度梯度的项.如果温度比位移弛豫得快,亦即如果 \(\chi_{//}\gg\lambda_{p}\rho B\),这样做是可以的.在这一情况下,应当把B理解为等温弹性模量.

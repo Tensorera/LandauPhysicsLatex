@@ -1,0 +1,86 @@
+\archiveproblems{习题}
+
+% Source PDF p. 382
+1. 研究均匀可压缩介质 (气体或液体) 中的切向间断 (对无穷小扰动) 的稳定性.
+
+\noindent \textbf{解:} 计算类似于 \hyperref[sec:29]{\S~29} 中对不可压缩流体进行的计算. 就像在那里一样, 我们让 \(z\) 轴指向间断面的法线方向.
+
+在介质2中（速度 \(\pmb{v}_2 = 0, z < 0\) ），压强满足方程
+\begin{equation*}\archiveformula{\ddot{p}_{2}^{\prime} - c^{2} \Delta p_{2}^{\prime} = 0}\end{equation*}
+
+(而不是不可压缩流体中的拉普拉斯方程 \eqref{eq:29.2}). 我们寻求以下形式的 \(p_2'\):
+\begin{equation*}\archiveformula{p_{2}^{\prime} = \mathrm{const} \cdot \exp (- \mathrm{i} \omega t + \mathrm{i} q x + \mathrm{i} \varkappa_{2} z),}\end{equation*}
+其中 \(q\) 表示间断面扰动波的波数 (代替 \hyperref[sec:29]{\S~29} 中的 \(k\) ), 并且如果 \(\varkappa_2\) 是复数, 则必须让它满足 \(\operatorname{Im} \varkappa_2 < 0\). 波动方程给出关系式
+\begin{equation*}\archiveformula{\omega^{2} = c^{2} (q^{2} + \varkappa_{2}^{2}).}\tag{1}\end{equation*}
+
+用同样方法再求出取代 \eqref{eq:29.7} 的结果:
+\begin{equation*}\archiveformula{p_{2}^{\prime} = \frac{\zeta \rho \omega^{2}}{\mathrm{i} \varkappa_{2}}.}\end{equation*}
+
+对于以速度 \(v_{1}=v\) 运动的介质 1 (z>0)，我们寻求以下形式的 \(p_{1}^{\prime}\):
+\begin{equation*}\archiveformula{p_{1}^{\prime} = \mathrm{const} \cdot \exp (- \mathrm{i} \omega t + \mathrm{i} q x - \mathrm{i} \varkappa_{1} z).}\end{equation*}
+为了简化推导过程, 我们首先假设速度 \(v\) 也指向 \(x\) 轴方向. \(\omega, q, \varkappa_1\) 之间的关系由公式
+\begin{equation*}\archiveformula{(\omega - v q)^{2} = c^{2} (q^{2} + \varkappa_{1}^{2})}\tag{2}\end{equation*}
+
+给出 (对比 \eqref{eq:68.1}). 现在得到取代 \eqref{eq:29.6} 的公式
+\begin{equation*}\archiveformula{p_{1}^{\prime} = - \frac{\zeta \rho (\omega - q v)^{2}}{\mathrm{i} \varkappa_{1}},}\end{equation*}
+
+于是条件 \(p_1' = p_2'\) 化为方程
+\begin{equation*}\archiveformula{\frac{\varkappa_{1}}{(\omega - v q)^{2}} + \frac{\varkappa_{2}}{\omega^{2}} = 0.}\tag{3}\end{equation*}
+
+我们注意到, 未受扰动的速度仅以组合 \((\pmb{v} \cdot \nabla)\) 的形式出现在最初的线性化连续性方程和欧拉方程中 (相应项为 \((\pmb{v} \cdot \nabla) p'\) 和 \((\pmb{v} \cdot \nabla) \pmb{v}'\) ). 因此, 可以不再像上面的假设那样限定速度 \(\pmb{v}\) 的方向, 为此只要把 (1)—(3) 中的 \(v\) 改为 \(v \cos \varphi\), 其中 \(\varphi\) 是 \(\pmb{v}\) 与 \(\pmb{q}\) 之间的夹角, 即可转换到 \(\pmb{v}\) 指向 ( \(xy\) 平面上) 任意方向时的情况 (可以对比 122 页的脚注).
+
+% Source PDF p. 383
+从 (1)—(3) 中消去 \(\varkappa_{1}, \varkappa_{2}\), 我们得到以下色散方程:
+\begin{equation*}\archiveformula{\left[ \frac{1}{\omega^{2}} - \frac{1}{(\omega - q v \cos \varphi)^{2}} \right] \left[ \frac{1}{c^{2} q^{2}} - \frac{1}{\omega^{2}} - \frac{1}{(\omega - q v \cos \varphi)^{2}} \right] = 0.}\tag{4}\end{equation*}
+由此可以从扰动的波数 \(q\) 确定其频率 \(\omega\) 。第一个因式的根
+\begin{equation*}\archiveformula{\omega = \frac{1}{2} q v \cos \varphi}\tag{5}\end{equation*}
+
+总是实数. 第二个因式的根为
+\begin{equation*}\archiveformula{\omega = \frac{1}{2} q v \cos \varphi \pm q \left[ \frac{1}{4} v^{2} \cos^{2} \varphi + c^{2} \pm c (c^{2} + v^{2} \cos^{2} \varphi)^{1 / 2} \right]^{1 / 2};}\tag{6}\end{equation*}
+
+这些根仅当 \(v\cos \varphi > v_k\) 且
+\begin{equation*}\archiveformula{v_{k} = 2^{3 / 2} c}\tag{7}\end{equation*}
+
+时才是实数.
+
+因此，当 \(v \cos \varphi < v_k\) 时，色散方程具有一对复共轭根，对于其中一个根有 \(\operatorname{Im} \omega > 0\) 相应扰动导致失稳。当 \(v < v_k\) 时，具有任何角 \(\varphi\) 的扰动均是如此，而当 \(v > v_k\) 时，只有满足 \(\cos \varphi < v_k / v\) 的扰动才是不稳定的。所以，切向间断总是不稳定的。我们指出，切向间断不稳定的事实本身（如果不关心对何种扰动不稳定的话）是显然的，这从不可压缩流体情况下的整体不稳定性就已经可以看出。其实，色散方程中的速度 \(v\) 只出现在组合 \(v \cos \varphi\) 中，于是无论速度 \(v\) 如何，都可以求出这样的角 \(\varphi\) ，使得 \(v \cos \varphi \ll c\) ，介质对这样的扰动而言就表现为不可压缩介质\footnote{值 (7) 是由 J. D. 朗道 (1944) 得到的. C. H. 瑟罗瓦茨基 (1954) 指出, 在这个问题中必须考虑不共线的 v 和 q.}。
+
+2. 设平面声波入射到均匀可压缩介质中的切向间断上, 求切向间断所反射和折射的声波的强度 (J.W. 迈尔斯, 1957; H.S. 里布纳, 1957).
+
+\noindent \textbf{解:} 坐标系的选取如上题所示, 并且速度 v (在介质 1 中, z > 0) 指向 x 轴方向. 设声波来自静止介质 (介质 2, z < 0), 其波矢 k 的方向由球面角 \(\theta\) 和 \(\varphi\) 给出, 其中角 \(\theta\) 是 k 与 z 轴之间的夹角, 角 \(\varphi\) 是 k 在 xy 平面上的分矢量 (记为 q) 与速度 v 之间的夹角:
+\begin{equation*}\archiveformula{\begin{array}{c} k_{x} = q \cos \varphi , \quad k_{y} = q \sin \varphi , \quad k_{z} = \frac{\omega}{c} \cos \theta , \\ q = \frac{\omega}{c} \sin \theta = k \sin \theta , \end{array}}\end{equation*}
+
+并且 \(0 < \theta < \pi / 2\) (声波入射向 \(z\) 轴的正方向). 在介质2中寻求形如
+\begin{equation*}\archiveformula{p_{2}^{\prime} = \exp [ \mathrm{i} (k_{x} x + k_{y} y - \omega t) ] [ \exp (\mathrm{i} k_{z} z) + A \exp (- \mathrm{i} k_{z} z) ]}\end{equation*}
+的压强, 式中 \(A\) 为反射波的振幅, 而入射波的振幅被约定为 1. 在介质 1 中存在折射波:
+\begin{equation*}\archiveformula{p_{1}^{\prime} = B \exp [ \mathrm{i} (k_{x} x + k_{y} y + \varkappa z - \omega t) ],}\end{equation*}
+% Source PDF p. 384
+其中 \(\pmb{\varkappa}\) 满足方程
+\begin{equation*}\archiveformula{(\omega - v k_{x})^{2} = c^{2} (k_{x}^{2} + k_{y}^{2} + \varkappa^{2})}\end{equation*}
+
+(对比 (2)). 振幅 \(A\) 和 \(B\) 可以根据流体微元的压强和竖直位移在间断面两侧保持连续的条件来确定: 当 \(z = 0\) 时 \(p_1' = p_2'\), 而 \(\zeta_1 = \zeta_2 \equiv \zeta\). 这给出两个方程
+\begin{equation*}\archiveformula{1 + A = B, \quad \frac{\varkappa}{(\omega - v k_{x})^{2}} B = \frac{k_{z}}{\omega^{2}} (1 - A),}\end{equation*}
+
+从而
+\begin{equation*}\archiveformula{A = \frac{(\omega - v k_{x})^{2} / \varkappa - \omega^{2} / k_{z}}{(\omega - v k_{x})^{2} / \varkappa + \omega^{2} / k_{z}}, \quad B = \frac{2 (\omega - v k_{x})^{2} / \varkappa}{(\omega - v k_{x})^{2} / \varkappa + \omega^{2} / k_{z}},}\tag{8}\end{equation*}
+
+这就给出了所提问题的解. 量 \(\varkappa\) 满足
+\begin{equation*}\archiveformula{\varkappa^{2} = \frac{\omega^{2}}{c^{2}} [ (1 - M \sin \theta \cos \varphi)^{2} - \sin^{2} \theta ], \quad M = \frac{v}{c},}\end{equation*}
+
+在选取其符号时应当考虑 \(z \to \infty\) 时的边界条件: 反射声波的速度必须指向来自间断面的方向, 即
+\begin{equation*}\archiveformula{U_{z} = \frac{\partial \omega}{\partial \varkappa} = \frac{c^{2} \varkappa}{\omega - v k_{x}} > 0.}\tag{9}\end{equation*}
+
+从所得公式可以看出, 可能有三种不同的反射方式.
+
+1) 当 \(M \cos \varphi < 1 / \sin \theta - 1\) 时, 量 \(\kappa\) 是实数, 又因为 \(\omega - vk_x > 0\), 所以根据条件 (9) 有 \(\kappa > 0\). 从 (8) 可见, 这时 \(|A| < 1\), 即反射声波衰减.
+
+2) 当 \(1 / \sin \theta - 1 < M \cos \varphi < 1 / \sin \theta + 1\) 时, 量 \(\kappa\) 是虚数, 且 \(|A| = 1\), 所以声波在静止介质内部发生全反射.
+
+3) 当 \(M \cos \varphi > 1 + 1 / \sin \theta\) 时 (仅在 \(M > 2\) 时才是可能的), 量 \(\kappa\) 又是实数, 但现在应当选取 \(\kappa < 0\). 根据 (8), 这时 \(|A| > 1\), 即反射声波增强. 此外, 当 \(\kappa < 0\) 时, 表达式 (8) 的分母可能在入射声波的入射角取一定值时变为零, 于是反射因子等于无穷大. 因为该分母与上一道习题中的方程 (3) 的左侧相同 (仅记号不同), 所以可以立刻断言, “共振” 入射角可由等式 (5) 和 (6) 确定 (对于后者, 要求 \(M > 2^{3/2}\) ). 同样地, 反射因子 (和透射因子) 无穷大, 即反射声波振幅在入射声波振幅趋于零时保持有限, 这表示切向间断面能够自发地发出声音: 在间断面上一旦出现扰动, 它就会在无穷长时间内持续辐射出声波, 并且扰动在这时既不衰减也不增强. 被辐射出的声波所携带的能量来自整个运动介质.
+
+折射波中的能流密度 (对时间平均)
+\begin{equation*}\archiveformula{\overline{{q}}_{2} = U_{z} \overline{{E}}_{2} = \frac{c^{2} \varkappa}{\omega - v k_{x}} \frac{\omega}{\omega - v k_{x}} \frac{| B |^{2}}{2 \rho c^{2}}}\end{equation*}
+
+\((E_{2}\) 由\eqref{eq:68.3}给出). 在上述情况3)中有 \(\varkappa < 0\), 所以 \(\overline{q}_{2} < 0\), 这表示能量从运动介质向间断转移, 而这就是反射波增强的能量源. 当声音自发地发出时, 这部分能量等于向静止介质中传播的声波所携带的能量.
+
+在求解习题的上述过程中没有考虑间断面的不稳定性, 问题的这种提法在形式上之所以是正确的, 是因为声波和不稳定表面波 (当 \(z \to \pm \infty\) 时衰减) 是线性无关的振动方式. 物理上的正确性则要求成立一些专门的条件 (例如初始条件), 在这些条件中声波还应当是足够微弱的.

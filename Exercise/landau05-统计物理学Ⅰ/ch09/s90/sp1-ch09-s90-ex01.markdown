@@ -1,0 +1,106 @@
+## 题面
+
+> [中文第 5 卷 · §90 · 第 1 题 · 原书 PDF 第 254 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch09-ex-s90-problems.tex) / [英文第 5 卷 · §90 · 第 1 题 · 原书 PDF 第 290 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch09-ex-s90-problems.tex)
+
+求稀溶液在重力场中达到平衡时，溶质浓度随高度的变化。
+
+## 解答
+
+### 解题思路
+
+平衡时，每种组分的化学势与其重力势能之和各自保持恒定。先由溶剂的平衡求出压强梯度，再代入溶质的平衡式，就能看出压强梯度如何修正溶质的重力效应。
+
+### 溶质与溶剂的平衡条件
+
+取 $k_{\mathrm B}=1$，高度 $z$ 向上，重力加速度大小 $g$ 取常数。设溶剂和溶质的分子数分别为 $N$ 和 $n$，浓度 $c=n/N\ll1$，溶剂和溶质的分子质量分别为 $M$ 和 $m$。温度 $T$ 在平衡时处处相同。稀溶液的吉布斯自由能在所用近似下为
+
+$$
+\Phi=N\mu_0(P,T)+n\bigl[\psi(P,T)+T(\ln c-1)\bigr],
+$$
+
+其中 $\mu_0$ 是纯溶剂的化学势，$\psi$ 是溶质化学势中与浓度无关的部分。对 $n$ 和 $N$ 分别求偏导，得溶质化学势 $\mu_{\mathrm s}=\psi+T\ln c$ 和溶剂化学势 $\mu_{\mathrm l}=\mu_0-Tc$。定义
+
+$$
+v=\left(\frac{\partial\mu_0}{\partial P}\right)_T,
+\qquad
+v'=\left(\frac{\partial\psi}{\partial P}\right)_T.
+$$
+
+由 $V=(\partial\Phi/\partial P)_{T,N,n}=Nv+nv'$，可知 $v$ 是纯溶剂的每分子体积，$v'$ 是无限稀释时溶质的偏分子体积。
+
+将 $\mu_{\mathrm s}+mgz$ 和 $\mu_{\mathrm l}+Mgz$ 分别对 $z$ 求导，得到
+
+$$
+\begin{aligned}
+\frac{T}{c}\frac{\mathrm dc}{\mathrm dz}
++v'\frac{\mathrm dP}{\mathrm dz}+mg&=0,\\
+v\frac{\mathrm dP}{\mathrm dz}
+-T\frac{\mathrm dc}{\mathrm dz}+Mg&=0.
+\end{aligned}
+$$
+
+溶剂方程中的浓度梯度项比溶质方程中的相应项少了一个 $1/c$ 因子。对通常的稀溶液取最低阶，可在溶剂方程中略去该项，得到 $\mathrm dP/\mathrm dz\simeq-Mg/v$。
+
+### 积分求浓度分布
+
+代入溶质的平衡条件，得
+
+$$
+\frac{\mathrm d\ln c}{\mathrm dz}
+=-\frac{g}{T}\left(m-M\frac{v'}{v}\right).
+$$
+
+如果压强变化使 $v$ 和 $v'$ 随高度变化，就沿平衡压强分布对右端积分。若溶液可视为不可压缩，且 $v$ 和 $v'$ 可取常数，设 $c_0=c(0)$，则
+
+$$
+\boxed{c(z)=c_0\exp\!\left[-\frac{gz}{T}
+\left(m-\frac{M}{v}v'\right)\right]}.
+$$
+
+其中 $M/v$ 是纯溶剂的质量密度，$(M/v)v'$ 是体积 $v'$ 所对应的溶剂质量。指数中的有效质量体现了浮力修正。它为正时浓度随高度降低，为负时浓度随高度升高，为零时浓度在此近似下保持均匀。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. We apply the equilibrium condition (85.3) in an external field, writing it for the solute: $T \log c + \psi(P, T) + mgz = \text{constant}$ , since the potential energy of a solute molecule in the gravitational field is mgz (z being the height, and m the mass of the molecule). We differentiate this equation with respect to z, noting that the temperature is constant by one of the conditions of equilibrium:
+
+$$
+\frac {T}{c} \frac {\mathrm{d} c}{\mathrm{d} z} + m g + \frac {\partial \psi}{\partial P} \frac {\mathrm{d} P}{\mathrm{d} z} = 0.
+$$
+
+Since the volume of the solution is
+
+$$
+\frac {\partial \Phi}{\partial P} = N \frac {\partial \mu_ {0}}{\partial P} + n \frac {\partial \psi}{\partial P}
+$$
+
+(substituting for $\Phi$ the expression (87.1)), the quantity $\partial\psi/\partial P$ may be called the volume $v'$ per molecule of solute. Hence
+
+$$
+\frac {T}{c} \frac {\mathrm{d} c}{\mathrm{d} z} + m g + v ^ {\prime} \frac {\mathrm{d} P}{\mathrm{d} z} = 0.
+$$
+
+In order to find P as a function of z, we use the equilibrium condition for the solvent: $^{\ddagger}$
+
+$$
+v \mathrm{d} P / \mathrm{d} z + M g = 0,
+$$
+
+where $v = \partial \mu_{0} / \partial P$ is the molecular volume and M the mass of a solvent molecule. Substituting dP/dz in the previous condition, we find
+
+$$
+\frac {T}{c} \frac {\mathrm{d} c}{\mathrm{d} z} + m g - M g \frac {v ^ {\prime}}{v} = 0.
+$$
+
+If the solution may be regarded as incompressible, i.e. v and $v'$ are constants, this gives
+
+$$
+c = c _ {0} e ^ {- (g z / T) (m - v ^ {\prime} M / v)},
+$$
+
+where $c_0$ is the concentration of the solution when $z = 0$ , i.e. the usual barometric formula corrected in accordance with Archimedes' principle.
+
+$^{\ddagger}$ In this condition the term involving the concentration $(-T\,dc/dz)$ is small and may be omitted; in the condition for the solute, it contained c in the denominator and was therefore not small.
+
+---

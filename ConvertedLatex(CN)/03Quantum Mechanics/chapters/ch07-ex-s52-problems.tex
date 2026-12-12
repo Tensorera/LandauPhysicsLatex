@@ -1,0 +1,56 @@
+\archiveproblems{习题}
+
+% Source PDF p. 191
+1. 采用精确到指数因子的准经典近似, 求一氘核和一重核(当作有库仑场的固定力心)碰撞时氘核的衰变概率(E. M. Лифшиц, 1939).
+
+\noindent \textbf{解:}对反应概率的主要贡献来自零轨道角动量的碰撞,准经典近似中这就是对头撞,粒子的运动变成一维运动.
+
+令 \(E\) 为氘核能量, 以 \(\epsilon\) 为单位, \(\epsilon\) 是氘核的质子和中子的结合能; \(E_{n}\) 和 \(E_{p}\) 为所释放中子和质子的能量, 同样以 \(\epsilon\) 为单位. 我们还采用无量纲坐标 \(q = \epsilon r / Ze^{2}\) (Ze 是重核的电荷), 并用 \(q_{0}\) 代表 \(q\) 在“跃迁点”的值 (一般是复值), 亦即氘核 “衰变时刻” 的值. 我们可写出
+\begin{equation*}\archiveformula{E_{n} = \frac{1}{2} v_{n}^{2}, E_{p} = \frac{1}{2} v_{p}^{2} + \frac{1}{q_{0}}, E = v_{d}^{2} + \frac{1}{q_{0}},}\tag{1}\end{equation*}
+其中 \(v_{n}, v_{p}\) 和 \(v_{d}\) 是衰变时刻各粒子的速度，以 \(\sqrt{\epsilon / m}\) 为单位， \(m\) 是核子质量； \(v_{n}\) 是实量并与释出中子的速度相等，但 \(v_{p}\) 和 \(v_{d}\) 都是复量。由跃迁点处的能量和动量守恒条件给出
+\begin{equation*}\archiveformula{E_{p} + E_{n} = E - 1, v_{p} + v_{n} = 2 v_{d}.}\tag{2}\end{equation*}
+故有
+\begin{equation*}\archiveformula{v_{p} = 2 \mathrm{i} + v_{n}, v_{d} = \mathrm{i} + v_{n}, \frac{1}{q_{0}} = E + 1 - v_{n}^{2} - 2 \mathrm{i} v_{n}.}\end{equation*}
+
+跃迁前系统的作用量相当于氘在核场中直到衰变点为止的运动；它的虚部为
+\begin{equation*}\archiveformula{\begin{array}{r l} \operatorname{Im} S_{1} & = Z e^{2} \sqrt{\frac{m}{\epsilon}} \operatorname{Im} \int_{\infty}^{q_{0}} \sqrt{4 \left(E - \frac{1}{q}\right)} \mathrm{d} q = \\ & = Z e^{2} \sqrt{\frac{m}{\epsilon}} \operatorname{Im} \left\{2 q_{0} v_{d} - \frac{2}{\sqrt{E}} \cosh^{- 1} \sqrt{q_{0} E} \right\}. \end{array}}\tag{3}\end{equation*}
+
+跃迁后,作用量相当于中子和质子离开衰变点的运动:
+\begin{equation*}\archiveformula{\begin{array}{r l} \operatorname{Im} S_{2} & = Z e^{2} \sqrt{\frac{m}{\epsilon}} \operatorname{Im} \left\{\int_{q_{0}}^{\infty} v_{n} \mathrm{d} q + \int_{q_{0}}^{\infty} \sqrt{2 \left(E_{p} - \frac{1}{q}\right)} \mathrm{d} q \right\} = \\ & = Z e^{2} \sqrt{\frac{m}{\epsilon}} \operatorname{Im} \left\{- v_{n} q_{0} - v_{p} q_{0} + \sqrt{\frac{2}{E_{p}}} \operatorname{arcosh} \sqrt{q_{0} E_{p}} \right\}. \end{array}}\tag{4}\end{equation*}
+
+据\eqref{eq:52.1}，此过程的概率为
+
+\archivenote{① 中间情形曾由 В. Л. Покровский 和 И. М. Хилатников 研究过(ЖЭТФ, 40, 1713, 1961)}
+% Source PDF p. 192
+\begin{equation*}\archiveformula{w \sim \exp \left\{- \frac{2 Z e^{2}}{\hbar} \sqrt{\frac{m}{\epsilon}} \operatorname{Im} \left[ \sqrt{\frac{2}{E_{p}}} \operatorname{arcosh} \sqrt{q_{0} E_{p}} - \frac{2}{\sqrt{E}} \operatorname{arcosh} \sqrt{q_{0} E} \right] \right\}.}\tag{5}\end{equation*}
+与两个反双曲余弦函数来自(4)和(3)式的事实相一致,它们的虚部必须分别与 \(Imv_{p}\) 和 \(Imv_{d}\) 具有相同的符号,后两者的符号在(2)式之解中已经这样选定:使得 \(\mathrm{Im}(S_{1}+S_{2})>0\).
+
+由于 \(w\) 与 \(E_{n}\) 成指数依赖关系，衰变（具有任意的 \(E_{n}\) 和 \(E_{p} = E - 1 - E_{n}\) 值）的总概率由指数幂（作为 \(E_{n}\) 的函数）的最小绝对值给出。分析表明，此事发生在 \(E_{n} \rightarrow 0\) 时。此时有 \(q_{0} = 1 / (E + 1)\) ，从(5)式得
+\begin{equation*}\archiveformula{w \sim \exp \left\{- \frac{2 Z e^{2}}{\hbar} \sqrt{\frac{m}{\epsilon}} \left[ \sqrt{\frac{2}{E - 1}} \arccos \sqrt{\frac{E - 1}{E + 1}} - \frac{2}{\sqrt{E}} \arccos \sqrt{\frac{E}{E + 1}} \right] \right\}.}\end{equation*}
+
+这个公式的成立条件是指数幂必须远大于1.
+
+对 \(E_{n}\) 的非零值算出作用量 \(S = S_{1} + S_{2}\) 的虚部后，我们可以求出所释放粒子的能量分布.在邻近 \(E_{n} = 0\) 处，我们有\footnote{\(E_{n} = 0\) 时，函数 \(\operatorname{Im} S(E_{n})\) 有一个尖点，从尖点出发不管对正的和负的 \(E_{n}\) （负值对应于中子被重核俘获），函数值都增长.}
+\begin{equation*}\archiveformula{\operatorname{Im} S \left(E_{0}\right) - \operatorname{Im} S (0) \approx E_{n} \left(\frac{\mathrm{d} \operatorname{Im} S}{\mathrm{d} E_{n}}\right)_{E_{n} = 0}.}\end{equation*}
+
+计算导数后给出
+\begin{equation*}\archiveformula{\begin{array}{r l} \frac{\mathrm{d} w}{\mathrm{d} E_{n}} \sim & \exp \left\{- \frac{2 Z e^{2}}{\hbar} \sqrt{\frac{m}{\epsilon}} E_{n} \left[ \frac{3 - E}{(E - 1) (E + 1)^{2}} + \right. \right. \\ & \left. + \frac{1}{\sqrt{2 (E - 1)^{3}}} \arccos \sqrt{\frac{E - 1}{E + 1}} \right] \Bigg \}. \end{array}}\end{equation*}
+
+2. 如粒子能量满足微扰论条件, 求垒顶之上的反射系数.
+
+\noindent \textbf{解:}采用\eqref{eq:43.1}式,初态和末态波函数是沿相反方向行进的两个平面波,分别按单位流密度归一化和按动量除以 \(2\pi\hbar\) 的 \(\delta\) 函数归一化,式中的 \(d\nu=dp'/2\pi\hbar\),而 \(p'\) 是反射后动量,算出对 \(p'\) 的积分(计及 \(\delta\) 函数)后得
+\begin{equation*}\archiveformula{R = \frac{m^{2}}{\hbar^{2} p^{2}} \left| \int_{- \infty}^{\infty} U (x) e^{2 i p x / \hbar} d x \right|^{2}.}\tag{1}\end{equation*}
+
+如果微扰论的适用条件得到满足, 此式即成立, 这个条件为 \(Ua/\hbar v \ll 1\), \(a\) 为势垒宽度 (见 \hyperref[sec:45]{\S~45} 附注3), 同时有 \(pa/\hbar \lesssim 1\). 后一条件保证了 \(R(p)\) 函数的非指数性; 不然的话, (1) 式的成立问题尚需作进一步的研究.
+
+3. 当 \(U(x)\) 函数在 \(x = x_0\) 处具有一个斜率间断点时, 试求在准经典势垒垒顶之上的反射系数.
+
+\noindent \textbf{解:} 如果 \(U(x)\) 函数对实的 x 值具有某种奇点, 则反射系数主要由该点附近的场所决定,并可用微扰论形式地加以计算,并不要求微扰论对所有的 \(x\) 都成立;准经典条件的满足已经足够.我们就得到题2的(1)式,唯一差别是入射粒子的动量必须改成 \(p(x)\) 在奇点处的值.
+
+% Source PDF p. 193
+目前情形下我们取斜率间断点为 \(x = 0\) 点，因此在这点附近有
+\begin{equation*}\archiveformula{x > 0 \text{   \text{时}   } U = - F_{1} x; x <   0 \text{   \text{时}   } U = - F_{2} x.}\end{equation*}
+
+\(F_{1}\) 不同于 \(F_{2}\). 对 \(x\) 进行积分时, 可在被积函数中引进一个阻尼因子 \(\mathrm{e}^{\pm \lambda x}\), 积分做出后再令 \(\lambda \to 0\). 结果为
+\begin{equation*}\archiveformula{R = \frac{m^{2} \hbar^{2}}{16 p_{0}^{6}} (F_{2} - F_{1})^{2},}\end{equation*}
+式中的 \(p_{0}=p(0)\).

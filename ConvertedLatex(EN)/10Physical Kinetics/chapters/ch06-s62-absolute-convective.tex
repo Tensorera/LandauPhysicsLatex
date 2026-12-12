@@ -1,0 +1,99 @@
+\setcounter{section}{61}\section{Absolute and convective instabilities}\label{sec:62}
+
+% Source PDF p. 277
+If the dispersion relation has roots in the upper half-plane of \(\omega\), a small initial perturbation in the form of a plane wave will grow, i.e. the system is unstable with respect to such a perturbation. In reality, however, any initial perturbation is a wave packet of finite extent in space, and the plane waves are only its separate Fourier components. In the course of time, the packet spreads out, and its amplitude (in an unstable system) increases. Simultaneously it moves in space, like any wave packet. Here there are two possibilities.
+
+In one case, regardless of the movement of the packet, the perturbation increases without limit at every point in space. This is called absolute instability. In the other case, the packet moves so quickly that the perturbation tends to zero as \(t \to \infty\) at any fixed point; this is convective instability.
+
+We must emphasize immediately that this difference is a relative one, in the sense that the nature of the instability has to be defined in relation to a particular frame of reference, and may be different in different frames: an instability convective in one frame becomes absolute in a frame moving with the wave packet, and an absolute instability becomes convective in a frame that moves sufficiently rapidly away from the packet.
+
+This, however, does not mean that the difference between the two types of instability has no physical significance. In actual problems, there is always an experimentally preferred frame of reference relative to which the instability is to be considered. The permissibility of regarding a physical system as infinite in extent does not exclude the fact that it really has boundaries such as walls, which constitute a laboratory frame of reference. Moreover, the actual boundedness of the system may have the result that in convective instability the perturbation is unable to develop before the packet is carried out of the system (tor example, by the flow of liquid in a pipe).
+
+% Source PDF p. 278
+The theory below, which leads to criteria distinguishing the two types of instability, is a very general one.\footnote{Such a criterion was first established by P. A. Sturrock (1958). The formulation given below is due to R. J. Briggs (1964), whose analysis we shall largely follow in §\hyperref[sec:62]{\S~62}–64.} The system may be any that is homogeneous and infinite in at least one (the x) direction. We shall therefore not specify here the nature of the medium and the perturbation in it, denoting the latter by some \(\psi(t,r)\) and considering only the case of a one-dimensional packet. For a three-dimensional system, this means that the perturbations considered have the form
+\begin{equation*}\archiveformula{\psi (t, \mathbf{r}) = \psi (t, x) e^{i (\mathbf{k}_{y} y + \mathbf{k}_{z} z)}}\end{equation*}
+with given \(k_{1}\) and \(k_{2}\).
+
+Let us express \(\psi(t,x)\) as a one-sided Fourier expansion with respect to the time from t=0 (the instant when the perturbation arises) to \(t=\infty\). The components will be denoted by \(\varphi(\omega,x)\):
+\begin{equation*}\archiveformula{\varphi (\omega , x) = \int_{0}^{\infty} \psi (t, x) e^{i \omega t} d t.}\tag{62.1}\label{eq:62.1}\end{equation*}
+
+We shall have to consider perturbations which increase as \(t \to \infty\). We shall assume, what is in fact true, that this increase is not more rapid than an exponential \(\exp(\sigma_t)\). Then the integral \eqref{eq:62.1} can be made to converge by regarding \(\omega\) as a complex complexity with \(\mathrm{im} \omega = \sigma > \sigma_0\). In this region, \(\varphi(\omega, x)\) has no singularity as a function of the complex variable \(\omega\). In the region \(\mathrm{im} \omega < \sigma_0\), however, \(\varphi(\omega, x)\) is to be treated as an analytical continuation, and here it has singularities, of course.
+
+The inverse expression for \(\psi(t, x)\) in terms of its Fourier transform is
+\begin{equation*}\archiveformula{\psi (t, x) = \int_{x + i \sigma}^{x + i \sigma} e^{- i \omega t} \varphi (\omega , x) \frac{d \omega}{2 \pi},}\tag{62.2}\label{eq:62.2}\end{equation*}
+with \(\sigma > \sigma_{0}\), so that the contour of integration (which we shall call the \(\omega\) -contour) passes above all singularities of \(\varphi(\omega, x)\) in the upper half-plane of \(\omega\).
+
+The function \(\varphi(\omega, x)\) in turn can be expanded as a Fourier integral with respect to the coordinate \(x\):
+\begin{equation*}\archiveformula{\varphi (\omega , x) = \int_{- \infty}^{\infty} \psi_{\omega k}^{(+)} e^{i k x} \frac{d k}{2 \pi};}\tag{62.3}\label{eq:62.3}\end{equation*}
+for brevity, the suffix in \(k_{x}\) is omitted.
+
+The function \(\psi_{ak}^{(*)}\) is obtained in each specific case by solving the linearized "equations of motion" of the system concerned:
+\begin{equation*}\archiveformula{\psi_{\omega k}^{(+)} = g_{\omega k} / \Delta (\omega , k),}\tag{62.4}\label{eq:62.4}\end{equation*}
+% Source PDF p. 279
+where \(g_{uk}\) is determined by the initial perturbation, and \(\Delta(\omega,k)\) is a characteristic of the system itself. For example, in a plasma the “equation of motion” is the transport equation, \(\Delta(\omega,k)\) is the longitudinal permittivity of the plasma, and \(g_{uk}\) is expressed in terms of the Fourier component of the initial perturbation by \eqref{eq:34.12}.
+
+We shall assume that \(g_{ak}\) as a function of the complex variables \(\omega\) and \(k\) has no singularity for finite values of these variables, i.e. is an entire function of them. Then all the singularities of \(\psi_{ak}^{(s)}\) are singularities of the factor \(1 / \Delta (\omega,k)\). The equation
+\begin{equation*}\archiveformula{\Delta (\omega , k) = 0}\tag{62.5}\label{eq:62.5}\end{equation*}
+is the dispersion relation of the system. Its roots \(\omega(k)\) give the frequencies of oscillations with specified (real) values of the wave number \(k\). As we have seen in \hyperref[sec:34]{\S~34}, it is these frequencies which determine the asymptotic (as \(t \to \infty\) ) law of time variation of the Fourier component of a perturbation with a specified value of \(k\):
+\begin{equation*}\archiveformula{\psi_{k} (t) \propto e^{- i \omega (k) t} = e^{- i \omega^{\prime} (k) t + \omega^{\prime \prime} (k) t}.}\end{equation*}
+
+On this basis, the determination of the asymptotic law of variation of the perturbation at a given point in space would require the investigation of the integral
+\begin{equation*}\archiveformula{\psi (t, x) \propto \int e^{- n \sigma^{\prime} (k) t} e^{i \sigma^{\prime} (k) t} e^{i k x} d k.}\tag{62.6}\label{eq:62.6}\end{equation*}
+
+In the presence of instability, when \(\omega''(k)>0\) for some range of values of k, one factor in the integrand increases without limit as \(t\to\infty\), and the other oscillates indefinitely rapidly. These opposite tendencies make it difficult to estimate the integral.
+
+Instead, let us return to the form \eqref{eq:62.2} for \(\psi(t,x)\), before the integration with respect to \(\omega\) is carried out. We move the \(\omega\) -contour downwards until it “catches” on the first (the highest, i.e. with the largest \(\omega^{*}\) ) singularity of \(\varphi(\omega,x)\); let this point be at \(\omega=\omega_{i}\) (it will become clear that \(\omega_{i}\) is independent of x). Evidently, the asymptotic value of the integral is determined by the neighbourhood of that point, so that
+\begin{equation*}\archiveformula{\psi (t, x) \propto e^{- i \omega_{c} t} = \exp (- i \omega_{c}^{\prime} t + \omega_{c}^{\prime \prime} t).}\tag{62.7}\label{eq:62.7}\end{equation*}
+
+If \(\omega_{c}^{*} > 0\), the perturbation increases at any fixed point \(x\), i.e. the instability is absolute, but if \(\omega_{c}^{*} < 0\) the perturbation tends to zero at a fixed point, i.e. the instability is convective. Thus the required criterion involves simply a determination of \(\omega_{c}\).
+
+The function \(\varphi(\omega, x)\) is given by the integral \eqref{eq:62.3} with \(\psi_{\omega k}^{(+)}\) from \eqref{eq:62.4}:
+\begin{equation*}\archiveformula{\varphi (\omega , x) = \int_{- \infty}^{\infty} \frac{g_{n k}}{\Delta (\omega , k)} e^{i k x} \frac{d k}{2 \pi}.}\tag{62.8}\label{eq:62.8}\end{equation*}
+
+†For this to be so, it is always necessary that the initial wave packet should diminish in space sufficiently rapidly (faster than \(\exp(-\alpha[x])\) ).
+
+% Source PDF p. 280
+Since \(g_{uk}\) is assumed to be an entire function of k, the singularities of the integrand as a function of the complex variable k are at the singularities of \(1/\Delta(\omega, k)\); these are usually poles, the roots \(k(\omega)\) of \eqref{eq:62.5}.
+
+For some value of \(\omega\), a point on the \(\omega\) -contour, with a sufficiently large positive imaginary part \(\omega' = \sigma\), let the singularities lie in the \(k\) -plane as shown in \hyperref[fig:22]{Fig. 22}: some in the upper and some in the lower half-plane. The contour of integration with respect to \(k\) in \eqref{eq:62.8}, which we call the \(k\) -contour, lies along the real axis. We now modify \(\omega\) by gradually reducing \(\omega'\). The singularities move in the \(k\) -plane and may reach the real axis for some \(\omega\).\footnote{For an unstable system, the singularity must reach the real axis of k while \(\omega'' > 0\), at least for some range of values of \(\omega'\), since there are certainly roots of \(\Delta(\omega, k) = 0\) such that \(\omega'' > 0\) for real k.} These values of \(\omega\) are not singularities of the function \(\varphi(\omega, k)\): there is no objection to moving the \(k\) -contour in such a way as to remove it from the neighbourhood of singularities that have crossed the real axis, as shown in Fig. 22b. A singularity of the integral occurs, however, if two moving singularities come close together and pinch the contour of integration between them, thereby eliminating the possibility of removing this contour from their neighbourhood (Fig. 22c).
+
+Thus the value of \(\omega\) which determines the nature of the stability is chosen from among those such that two roots \(k(\omega)\) of the dispersion relation fall together. Only cases such that the two roots approach from opposite sides of the \(k\) -contour are to be considered; that is, as \(\omega'' \to 0\) these roots must lie on opposite sides of the real axis. Note, incidentally, that the values of \(\omega_c\) must be independent of \(x\), since they are determined solely by the properties of the function \(1/\Delta(\omega, k)\).
+
+When two simple roots of the equation coincide, a double root is formed, near which the dispersion relation is
+\begin{equation*}\archiveformula{\Delta (\omega , k) \approx (\omega - \omega_{c}) (\partial \Delta / \partial \omega)_{c} + \frac{1}{2} (k - k_{a})^{2} (\partial^{2} \Delta / \partial k^{2})_{c} = 0,}\tag{62.9}\label{eq:62.9}\end{equation*}
+so that \(k - k_{c} \propto \pm (\omega - \omega_{c})^{1/2}\). At the point \(\omega = \omega_{c}\), the function \(\omega(k)\) satisfies the
+
+\archiveimage{0.313}{p0280-2241.jpg}\archivecaption{(a)}
+
+\phantomsection\label{fig:22}\archiveimage{0.346}{p0280-2242.jpg}\archivecaption{FIG. 22,}
+
+\archiveimage{0.320}{p0280-2243.jpg}\archivecaption{(c)}
+
+\archivenote{In some cases there may be a coincidence of a still larger number of roots, forming a multiple root of higher order. Such cases, however, can in general occur only for particular values of the parameters of the system, since they impose additional restrictions on the points \(\omega_{k}, k_{c}\), in the expansion of \(\Delta(\omega, k)\), other coefficients besides \((\partial\Delta/\partial k)\), must be zero.}
+
+% Source PDF p. 281
+condition
+\begin{equation*}\archiveformula{d \omega / d k = 0,}\tag{62.10}\label{eq:62.10}\end{equation*}
+i.e. \(\omega_{c}\) is a saddle point of the analytic function \(\omega(k)\).
+
+The integral \eqref{eq:62.8} taken over the neighbourhood of the point \(k = k_{c}\) is
+\begin{equation*}\archiveformula{\varphi (\omega , x) \propto \frac{e^{\mathrm{i} k_{c} x}}{\sqrt{(\omega - \omega_{c})}};}\tag{62.11}\label{eq:62.11}\end{equation*}
+the function \(\varphi(\omega, x)\) thus has a square-root pole at \(\omega = \omega_{c}\). The integral \eqref{eq:62.2}, taken now over the neighbourhood of the point \(\omega = \omega_{c}\), as a function of t and x, has the form
+\begin{equation*}\archiveformula{\psi (t, x) \propto \frac{1}{\sqrt{t}} e^{- t (\omega_{c} t - k_{r} x)};}\tag{62.12}\label{eq:62.12}\end{equation*}
+since this asymptotic expression has been derived for \(t \to \infty\) and fixed \(x\), it is valid only if \(|k_r x| \ll |\omega_r t|\).
+
+Although the coalescence of roots of the dispersion relation is the principal source of singularities of \(\varphi (\omega,x)\) (and usually determines the nature of the instability), another type of singularity may be mentioned, which occurs at a frequency for which the root \(|k|\rightarrow \infty.f\) The imaginary part of such a frequency \(\omega_{\mathrm{a}}\) however, is in practice always negative and therefore certainly cannot cause absolute instability (if \(\omega_{\mathrm{a}}\) were positive, the system under consideration would be unstable with respect to oscillations of infinitesimal wavelength). We shall meet such a case later; see \eqref{eq:63.10}.
+
+As has already been emphasized, an instability convective in one frame of reference (the laboratory frame) may be absolute in another frame. Let us seek the speed V of the frame in which the instability is absolute and has the greatest growth rate.
+
+The change from the laboratory frame to one moving with speed \(V\) is made by changing \(\omega\) to \(\omega - kV\) in all formulae. As we have seen, the value \(\omega_{\mathrm{c}}\) corresponds to the instant when, as \(\omega^{*}\) decreases on the \(\omega\) -contour, two poles of the function \(1/\Delta(\omega, k)\) in the \(k\) -plane coalesce, and these poles must approach from opposite sides of the real axis, so that one of them must first cross that axis. Let \(\omega_{\mathrm{max}}^{*}\) denote the maximum value of \(\omega^{*}\) (independent of \(V\) ) for real \(k\). Since \(\omega_{\mathrm{c}}^{*}(k, V)\) is certainly less than the value of \(\omega^{*}\) at which the pole crossed the real axis, we have \(\omega_{\mathrm{c}}^{*}(k,\allowbreak V) \leq \omega_{\mathrm{max}}^{*}\) for all \(V\). This means that the highest value of \(\omega_{\mathrm{c}}^{*}\) is reached if the poles coalesce on the real axis at the maximum of \(\omega^{*}(k)\). Replacing \(\omega(k)\) by \((\omega k) - kV\) in \eqref{eq:62.10}, and separating the real and imaginary parts of the equation
+
+†Such a root causes an essential singularity of \(\varphi(\omega, x)\). For example, if \(|k| \to \infty\) according to \(k^n = C(\omega - \omega_c)\), the contribution from the neighbourhood of the singularity to the integral \eqref{eq:62.8} is
+\begin{equation*}\archiveformula{\varphi (\omega , x) \propto \exp \left\{\frac{i x}{[ C (\omega - \omega_{c}) ]^{1 / 2}} \right\}.}\end{equation*}
+
+% Source PDF p. 282
+(for real \(k\) ), we find two equations:
+\begin{equation*}\archiveformula{d \omega^{n} / d k = 0,}\tag{62.13}\label{eq:62.13}\end{equation*}
+\begin{equation*}\archiveformula{V = d \omega^{\prime} / d k.}\tag{62.14}\label{eq:62.14}\end{equation*}
+
+Thus the greatest growth rate of the instability is given by the maximum value of \(\omega^{*}(k)\) as a function of real \(k\). The speed of the frame of reference in which such an instability occurs is determined by the corresponding value of \(d\omega' / dk\). This value of \(V\) may naturally be taken to define the group velocity of the wave packet in a convectively unstable medium.

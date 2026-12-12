@@ -1,0 +1,35 @@
+\archiveproblems{习题}
+
+% Source PDF p. 42
+无限弹性介质的局部小区域受到作用力 F，试确定介质的形变(W. 汤姆森 (W. Thomson), 1848)\footnote{任意的无限各向异性介质中的类似问题已由 И. 栗弗席兹和 Л. 罗森茨韦格解决（И. М. Лифшиц, Л. Н. Розенцвейг, 实验物理和理论物理杂志（ЖЭТФ）, 1947, 17: 783）.}.
+
+\noindent \textbf{解:} 在研究远大于作用力区域尺度的距离 r 处的形变时, 可以认为力是施加在一个点上的. 平衡方程为(比较式\eqref{eq:7.2})
+\begin{equation*}\archiveformula{\Delta \boldsymbol{u} + \frac{1}{1 - 2 \sigma} \nabla \nabla \cdot \boldsymbol{u} = - \frac{2 (1 + \sigma)}{E} \boldsymbol{F} \delta(\boldsymbol{r})}\tag{1}\end{equation*}
+
+\((\delta(\pmb {r})\equiv \delta(x)\delta(y)\delta(z),\) 坐标原点选在力的作用点).设解的形式为 \(\pmb {u} = \pmb{u}_0 +\)
+
+% Source PDF p. 43
+\(u_{1}\) ，其中 \(u_{0}\) 满足泊松方程：
+\begin{equation*}\archiveformula{\Delta \boldsymbol{u}_{0} = - \frac{2 (1 + \sigma)}{E} \boldsymbol{F} \delta(\boldsymbol{r}).}\tag{2}\end{equation*}
+
+相应地得到 \(u_{1}\) 的方程：
+\begin{equation*}\archiveformula{\nabla \nabla \cdot \boldsymbol{u}_{1} + (1 - 2 \sigma) \Delta \boldsymbol{u}_{1} = - \nabla \nabla \cdot \boldsymbol{u}_{0}.}\tag{3}\end{equation*}
+
+方程(2)在无限远处为零的解为
+\begin{equation*}\archiveformula{\boldsymbol{u}_{0} = \frac{1 + \sigma}{2 \pi E} \frac{\boldsymbol{F}}{r}.}\end{equation*}
+
+对方程(3)应用旋度算子,则得到 \(\Delta\nabla\times\boldsymbol{u}_{1}=0\). 在无限远处应有 \(\nabla\times\boldsymbol{u}_{1}=0\). 但是,在整个空间内调和且在无限远处为零的函数恒等于零. 于是, \(\nabla\times\boldsymbol{u}_{1}=0\), 并且相应地可以将 \(u_{1}\) 写为 \(u_{1}=\nabla\varphi\), 由式(3)得到
+\begin{equation*}\archiveformula{\nabla \left\{2 (1 - \sigma) \Delta \varphi + \nabla \cdot \boldsymbol{u}_{0} \right\} = 0.}\end{equation*}
+由此得出,位于上式大括号里面的量是常量,而且在无限远处它必须为零,所以在全空间里,有
+\begin{equation*}\archiveformula{\Delta \varphi = - \frac{\nabla \cdot \boldsymbol{u}_{0}}{2 (1 - \sigma)} = - \frac{1 + \sigma}{4 \pi E (1 - \sigma)} \boldsymbol{F} \cdot \nabla \frac{1}{r}.}\end{equation*}
+
+如果 \(\psi\) 是方程 \(\Delta \psi = 1 / r\) 的解，则
+\begin{equation*}\archiveformula{\varphi = - \frac{1 + \sigma}{4 \pi E (1 - \sigma)} \pmb {F} \cdot \nabla \psi .}\end{equation*}
+
+取无奇异性的解 \(\psi = r / 2\) ，我们得到
+\begin{equation*}\archiveformula{\boldsymbol{u}_{1} = \nabla \varphi = \frac{1 + \sigma}{8 \pi E (1 - \sigma)} \frac{(\boldsymbol{F} \cdot \boldsymbol{n}) \boldsymbol{n} - \boldsymbol{F}}{r},}\end{equation*}
+式中 n 为径矢 r 方向的单位矢量. 最后有
+\begin{equation*}\archiveformula{\boldsymbol{u} = \frac{1 + \sigma}{8 \pi E (1 - \sigma)} \frac{(3 - 4 \sigma) \boldsymbol{F} + \boldsymbol{n} (\boldsymbol{n} \cdot \boldsymbol{F})}{r}.}\end{equation*}
+
+将此式代入\eqref{eq:8.13}式,得到各向同性无限介质平衡方程的格林张量 ①:
+\begin{equation*}\archiveformula{G_{i k} = \frac{1 + \sigma}{8 \pi E (1 - \sigma)} \left[ (3 - 4 \sigma) \delta_{i k} + n_{i} n_{k} \right] \frac{1}{r} = \frac{1}{4 \pi \mu} \left[ \frac{\delta_{i k}}{r} - \frac{1}{4 (1 - \sigma)} \frac{\partial^{2} r}{\partial x_{i} \partial x_{k}} \right].}\end{equation*}

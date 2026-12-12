@@ -1,0 +1,71 @@
+\setcounter{section}{29}\section{第二对麦克斯韦方程}\label{sec:30}
+
+% Source PDF p. 95
+在利用最小作用量原理来推导场方程时，我们应当认为电荷的运动是已知的，而只变分势（这里看作系统的“坐标”）；另一方面，在推导运动方程时，我们又认为场是已知的，而只变分粒子的轨道。
+
+所以\eqref{eq:28.6}式中第一项的变分是零，而在第二项中，我们不能变分电流 \(j^i\) 。因此，
+\begin{equation*}\archiveformula{\delta S = - \frac{1}{c} \int \left[ \frac{1}{c} j^{i} \delta A_{i} + \frac{1}{8 \pi} F^{i k} \delta F_{i k} \right] \mathrm{d} \Omega = 0}\end{equation*}
+
+（式中我们已经用了 \(F^{ik}\delta F_{ik}\equiv F_{ik}\delta F^{ik}\) 这个结果）.将
+\begin{equation*}\archiveformula{F_{i k} = \frac{\partial A_{k}}{\partial x^{i}} - \frac{\partial A_{i}}{\partial x^{k}}}\end{equation*}
+
+代入，我们就得到
+\begin{equation*}\archiveformula{\delta S = - \frac{1}{c} \int \left\{\frac{1}{c} j^{i} \delta A_{i} + \frac{1}{8 \pi} F^{i k} \frac{\partial}{\partial x^{i}} \delta A_{k} - \frac{1}{8 \pi} F^{i k} \frac{\partial}{\partial x^{k}} \delta A_{i} \right\} d \Omega .}\end{equation*}
+
+在第二项中，我们将指标 \(i\) 同 \(k\) 交换，其中 \(i, k\) 是求和指标，此外用 \(-F_{ik}\) 代替 \(F_{ki}\) ，于是我们得到
+\begin{equation*}\archiveformula{\delta S = - \frac{1}{c} \int \left\{\frac{1}{c} j^{i} \delta A_{i} - \frac{1}{4 \pi} F^{i k} \frac{\partial}{\partial x^{k}} \delta A_{i} \right\} d \Omega .}\end{equation*}
+
+将第二项作分部积分，换句话说，就是应用高斯定理：
+\begin{equation*}\archiveformula{\delta S = - \frac{1}{c} \int \left\{\frac{1}{c} j^{i} + \frac{1}{4 \pi} \frac{\partial F^{i k}}{\partial x^{k}} \right\} \delta A_{i} \mathrm{d} \Omega - \frac{1}{4 \pi c} \int F^{i k} \delta A_{i} \mathrm{d} S_{k}.}\tag{30.1}\label{eq:30.1}\end{equation*}
+
+% Source PDF p. 96
+在第二项中，我们应当取它在积分限上的值。坐标的积分限是在无穷远处，在无穷远处的场为零。在时间的积分限上，就是在给定的初时刻与末时刻，势的变分为零，因为按照最小作用量原理的意思，势在这两个时刻是给定的。因此，\eqref{eq:30.1}式中的第二项为零，从而我们得到
+\begin{equation*}\archiveformula{\int \left(\frac{1}{c} j^{i} + \frac{1}{4 \pi} \frac{\partial F^{i k}}{\partial x^{k}}\right) \delta A_{i} \mathrm{d} \Omega = 0.}\end{equation*}
+
+因为按照最小作用量原理，变分 \(\delta A_{i}\) 是任意的，所以 \(\delta A_{i}\) 的系数应当等于零：
+\begin{equation*}\archiveformula{\frac{\partial F^{i k}}{\partial x^{k}} = - \frac{4 \pi}{c} j^{i}.}\tag{30.2}\label{eq:30.2}\end{equation*}
+
+现在我们把这四个方程 \((i = 0,2,3,4)\) 写为三维形式. 第一个方程 \((i = 1)\) 是
+\begin{equation*}\archiveformula{\frac{1}{c} \frac{\partial F^{10}}{\partial t} + \frac{\partial F^{11}}{\partial x} + \frac{\partial F^{12}}{\partial y} + \frac{\partial F^{13}}{\partial z} = - \frac{4 \pi}{c} j^{1}.}\end{equation*}
+
+将 \(F^{ik}\) 的分量值代入，我们得到
+\begin{equation*}\archiveformula{\frac{1}{c} \frac{\partial E_{x}}{\partial t} - \frac{\partial H_{z}}{\partial_{y}} + \frac{\partial H_{y}}{\partial_{z}} = - \frac{4 \pi}{c} j_{x}.}\end{equation*}
+
+这个方程连同 \(i = 2,3\) 的两个方程可以写成一个矢量方程：
+\begin{equation*}\archiveformula{\operatorname{rot} \boldsymbol{H} = \frac{1}{c} \frac{\partial \boldsymbol{E}}{\partial t} + \frac{4 \pi}{c} \boldsymbol{j}.}\tag{30.3}\label{eq:30.3}\end{equation*}
+
+最后，第四个方程 \((i = 0)\) 是
+\begin{equation*}\archiveformula{\operatorname{div} \boldsymbol{E} = 4 \pi \rho .}\tag{30.4}\label{eq:30.4}\end{equation*}
+
+方程\eqref{eq:30.3}及\eqref{eq:30.4}是用矢量形式写成的第二对麦克斯韦方程\footnote{适用于真空中电磁场内的一个点电荷的麦克斯韦方程组的形式是由 H.A. 洛伦兹给出的.} 。和第一对麦克斯韦方程一起，它们完全确定了电磁场。它们是电磁场理论，或如通常所说，是电动力学的基本方程。
+
+现在我们来将这些方程写成积分形式. 在某一个体积上积分\eqref{eq:30.4}，应用高斯定理
+\begin{equation*}\archiveformula{\int \operatorname{div} \boldsymbol{E} \mathrm{d} V = \oint \boldsymbol{E} \cdot \mathrm{d} \boldsymbol{f},}\end{equation*}
+
+我们得到
+\begin{equation*}\archiveformula{\oint \boldsymbol{E} \cdot \mathrm{d} \boldsymbol{f} = 4 \pi \int \rho \mathrm{d} V.}\tag{30.5}\label{eq:30.5}\end{equation*}
+
+因此，电场通过一个封闭曲面的通量等于 \(4\pi\) 乘曲面所包围的体积内的总电荷.
+
+% Source PDF p. 97
+在一个非封闭曲面上积分\eqref{eq:30.3}并应用斯托克斯定理
+\begin{equation*}\archiveformula{\int \mathrm{rot} \boldsymbol{H} \cdot \mathrm{d} \boldsymbol{f} = \oint \boldsymbol{H} \cdot \mathrm{d} \boldsymbol{l},}\end{equation*}
+
+我们得到
+\begin{equation*}\archiveformula{\oint \boldsymbol{H} \cdot \mathrm{d} \boldsymbol{l} = \frac{1}{c} \frac{\partial}{\partial t} \int \boldsymbol{E} \cdot \mathrm{d} \boldsymbol{f} + \frac{4 \pi}{c} \int \boldsymbol{j} \cdot \mathrm{d} \boldsymbol{f}.}\tag{30.6}\label{eq:30.6}\end{equation*}
+
+我们称
+\begin{equation*}\archiveformula{\frac{1}{4 \pi} \frac{\partial E}{\partial t}}\tag{30.7}\label{eq:30.7}\end{equation*}
+
+这个量为位移电流. 从\eqref{eq:30.6}的如下形式：
+\begin{equation*}\archiveformula{\oint \boldsymbol{H} \cdot \mathrm{d} \boldsymbol{l} = \frac{4 \pi}{c} \int \left(\boldsymbol{j} + \frac{1}{4 \pi} \frac{\partial \boldsymbol{E}}{\partial t}\right) \cdot \mathrm{d} \boldsymbol{f},}\tag{30.8}\label{eq:30.8}\end{equation*}
+
+我们知道，磁场绕着任何回路的环流等于穿过此回路所包围之曲面的真实电流与位移电流之和乘 \(4\pi / c\)
+
+从麦克斯韦方程组，我们可以得到已经知道的连续性方程\eqref{eq:29.3}．取\eqref{eq:30.3}式两边的散度，我们得到
+\begin{equation*}\archiveformula{\operatorname{div} \operatorname{rot} \boldsymbol{H} = \frac{1}{c} \frac{\partial}{\partial t} \operatorname{div} \boldsymbol{E} + \frac{4 \pi}{c} \operatorname{div} \boldsymbol{j}.}\end{equation*}
+
+但是按照\eqref{eq:30.4}式， \(\operatorname{div} \operatorname{rot} H \equiv 0\) ，而 \(\operatorname{div} E = 4\pi \rho\) 。因此我们又重新得到了方程\eqref{eq:29.3}。在四维形式中，从\eqref{eq:30.2}式我们可得到
+\begin{equation*}\archiveformula{\frac{\partial^{2} F^{i k}}{\partial x^{i} \partial x^{k}} = - \frac{4 \pi}{c} \frac{\partial j^{i}}{\partial x^{i}}.}\end{equation*}
+
+但是由于算符 \(\partial^2 / \partial x^i \partial x^k\) 对于指标 \(i\) 和 \(k\) 的对称性，它作用于反对称张量 \(F^{ik}\) 时将得到恒为零的结果，于是我们得到四维形式的连续性方程\eqref{eq:29.4}.

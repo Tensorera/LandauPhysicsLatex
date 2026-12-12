@@ -1,0 +1,62 @@
+\setcounter{section}{55}\section{自由对流}\label{sec:56}
+
+% Source PDF p. 256
+我们在 \hyperref[sec:3]{\S~3} 中已经看到, 如果流体在重力场中处于力学平衡态, 则其温度分布应当只取决于高度 \(z: T = T(z)\). 如果温度分布不满足这个要求, 这时它一般是三个坐标的函数, 则流体中的力学平衡是不可能的. 此外, 即使 \(T = T(z)\), 但如果竖直方向上的温度梯度指向下方, 并且其大小超过一定的极限值 (\hyperref[sec:4]{\S~4}), 则力学平衡仍然是不可能的.
+
+力学平衡的破坏导致流体内部流动的出现，这种流动使流体各点的温度趋于相同。重力场中的这种流动称为自由对流。
+
+我们来推导描述自由对流的方程. 假设流体是不可压缩的, 这意味着假设压强沿流体的变化足够小, 从而可以忽略由压强变化引起的密度变化. 例如在大气中, 压强随高度而变化, 上述假设的含义是我们不研究太高的气柱, 因为在这样的气柱中, 密度随高度有显著变化. 至于由流体的非均匀加热引起的密度变化, 这当然是不能忽略的, 正是这样的密度变化导致了引起对流的力.
+
+我们把可变的温度写为 \(T = T_0 + T'\) 的形式, 其中 \(T_0\) 是某个保持不变的平均温度, 它是计算温度变化 \(T'\) 的起点. 假设 \(T'\) 远小于 \(T_0\).
+
+我们把流体的密度也写为 \(\rho = \rho_0 + \rho'\) 的形式, 其中 \(\rho_0\) 保持不变. 因为温度变化 \(T'\) 很小, 所以由它引起的密度变化 \(\rho'\) 也很小, 并且可以写出
+\begin{equation*}\archiveformula{\rho^{\prime} = \left(\frac{\partial \rho_{0}}{\partial T}\right)_{p} T^{\prime} = - \rho_{0} \beta T^{\prime},}\tag{56.1}\label{eq:56.1}\end{equation*}
+其中 \(\beta = -(\partial\rho/\partial T)_{p}/\rho\) 是流体的定压体膨胀系数\footnote{我们将认为 \(\beta > 0\).}.
+
+在压强的表达式 \(p = p_{0} + p'\) 中, \(p_{0}\) 不是常量, 而是当温度和密度 (分别等于 \(T_{0}\) 和 \(\rho_{0}\) ) 保持不变时与力学平衡态相对应的压强. 它按流体静力学方程
+\begin{equation*}\archiveformula{p_{0} = \rho_{0} \boldsymbol{g} \cdot \boldsymbol{r} + \text{ const } = - \rho_{0} g z + \text{ const }}\tag{56.2}\label{eq:56.2}\end{equation*}
+
+随高度而变化, 其中坐标 \(z\) 沿竖直向上的方向计算.
+
+在高度为 \(h\) 的流体柱中, 流体静力学压强的变化为 \(\rho_0 gh\). 该压强差导致 \(\rho gh / c^2\) 量级的密度变化, 其中 \(c\) 是声速 (见后文中的 \eqref{eq:64.4}). 按照条件, 无论与密度本身相比, 还是与温度变化所导致的密度变化 \eqref{eq:56.1} 相比, 上述密度变化都必须小到可以忽略. 换言之, 应当成立不等式
+\begin{equation*}\archiveformula{\frac{g h}{c^{2}} \ll \beta \Theta ,}\tag{56.3}\label{eq:56.3}\end{equation*}
+其中 \(\theta\) 是特征温度差.
+
+\archivenote{\(\beta > 0\).}
+
+% Source PDF p. 257
+我们首先对纳维-斯托克斯方程进行变换. 在重力场中, 纳维-斯托克斯方程的形式为
+\begin{equation*}\archiveformula{\frac{\partial \boldsymbol{v}}{\partial t} + (\boldsymbol{v} \cdot \nabla) \boldsymbol{v} = - \frac{\nabla p}{\rho} + \nu \Delta \boldsymbol{v} + \boldsymbol{g}.}\end{equation*}
+
+在 \eqref{eq:15.7} 的右边补充单位质量流体所受重力 \(g\) ，即可得到这个方程。下面把 \(p = p_0 + p'\) ， \(\rho = \rho_0 + \rho'\) 代入方程。精确到一阶小量，有
+\begin{equation*}\archiveformula{\frac{\nabla p}{\rho} = \frac{\nabla p_{0}}{\rho_{0}} + \frac{\nabla p^{\prime}}{\rho_{0}} - \frac{\nabla p_{0}}{\rho_{0}^{2}} \rho^{\prime},}\end{equation*}
+或者, 再把 \eqref{eq:56.1} 和 \eqref{eq:56.2} 代入, 有
+\begin{equation*}\archiveformula{\frac{\nabla p}{\rho} = \boldsymbol{g} + \frac{\nabla p^{\prime}}{\rho_{0}} + \boldsymbol{g} \beta T^{\prime}.}\end{equation*}
+
+把这个表达式代入纳维-斯托克斯方程并省略 \(\rho_0\) 的下标, 最终得到
+\begin{equation*}\archiveformula{\frac{\partial \boldsymbol{v}}{\partial t} + (\boldsymbol{v} \cdot \nabla) \boldsymbol{v} = - \nabla \frac{p^{\prime}}{\rho} + \nu \Delta \boldsymbol{v} - \boldsymbol{g} \beta T^{\prime}.}\tag{56.4}\label{eq:56.4}\end{equation*}
+
+可以证明, 在自由对流中, 热传导方程 \eqref{eq:50.2} 中的黏性项远小于其余各项, 因此可以忽略该项. 于是得到
+\begin{equation*}\archiveformula{\frac{\partial T^{\prime}}{\partial t} + \boldsymbol{v} \cdot \nabla T^{\prime} = \chi \Delta T^{\prime}.}\tag{56.5}\label{eq:56.5}\end{equation*}
+
+方程 \eqref{eq:56.4} 和 \eqref{eq:56.5} 以及连续性方程 \(\operatorname{div} \boldsymbol{v} = 0\) 组成描述自由对流的封闭方程组 (A. 奥伯贝克, 1879; J. 布西内斯克, 1903)\footnote{这样的近似通常称为布西内斯克近似, 这时在运动方程中部分考虑密度扰动的影响 (与重力有关), 在连续性方程中则完全忽略这种影响. ——译者}.
+
+对于定常流, 对流方程的形式化为
+\begin{equation*}\archiveformula{(\boldsymbol{v} \cdot \nabla) \boldsymbol{v} = - \nabla \frac{p^{\prime}}{\rho} - \boldsymbol{g} \beta T^{\prime} + \nu \Delta \boldsymbol{v},}\tag{56.6}\label{eq:56.6}\end{equation*}
+\begin{equation*}\archiveformula{\boldsymbol{v} \cdot \nabla T^{\prime} = \chi \Delta T^{\prime},}\tag{56.7}\label{eq:56.7}\end{equation*}
+\begin{equation*}\archiveformula{\operatorname{div} \boldsymbol{v} = 0.}\tag{56.8}\label{eq:56.8}\end{equation*}
+
+决定未知函数 \(v, p'/\rho, T'\) 的这五个方程包含三个参量: \(\nu, \chi\) 和 \(g\beta\). 此外, 它们的解还包含特征长度 \(h\) 和特征温度差 \(\Theta\). 现在没有特征速度, 因为没有任何由其他外部原因引起的流动, 整个流动都是由流体非均匀加热引起的. 从这些参量可以构成两个独立的无量纲组合 (我们还记得, 这时应当让温度具有特别的量纲, 见 \hyperref[sec:53]{\S~53}). 通常选取普朗特数 \(Pr = \nu/\chi\) 和瑞利数\footnote{在文献中还使用格拉斯霍夫数 \(Gr = g\beta \Theta h^3 / \nu^2 = Ra / Pr\).}
+\begin{equation*}\archiveformula{R a = \frac{g \beta \Theta h^{3}}{\nu \chi}}\tag{56.9}\label{eq:56.9}\end{equation*}
+
+% Source PDF p. 258
+作为这样的无量纲组合.
+
+普朗特数只依赖于流体物质本身的性质, 瑞利数则是这种对流的基本特征数.
+
+自由对流的相似律为
+\begin{equation*}\archiveformula{\boldsymbol{v} = \frac{\nu}{h} \boldsymbol{f} \left(\frac{\boldsymbol{r}}{h}, R a, P r\right), \quad T = \Theta F \left(\frac{\boldsymbol{r}}{h}, R a, P r\right).}\tag{56.10}\label{eq:56.10}\end{equation*}
+
+如果两个流动的 \(R a\) 和 \(P r\) 相同, 则这两个流动相似. 人们还用努塞尔数表征重力场中的对流传热, 其定义仍然是 \eqref{eq:53.7}. 努塞尔数现在只是 \(R a\) 和 \(P r\) 的函数.
+
+对流既可以是层流, 也可以是湍流. 湍流的出现取决于瑞利数——对流在 \(R_{a}\) 非常大时就变成湍流对流.

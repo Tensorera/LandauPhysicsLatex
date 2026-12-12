@@ -1,0 +1,86 @@
+\setcounter{section}{57}\section{简并电子气的热容}\label{sec:58}
+
+% Source PDF p. 165
+当温度比简并化温度 \(T_{F}\) 低得多时, 分布函数\eqref{eq:57.4}具有\hyperref[fig:6]{图6}中虚线所示的形式: 分布函数只在能量 \(\varepsilon\) 的值靠近边界能量 \(\varepsilon_{F}\) 的狭窄间隔内才显著地不等于1或0.这个间隔称为费米分布的展布区, 其宽度的数量级为 T.
+
+表达式\eqref{eq:57.6}，\eqref{eq:57.7}为相应量按微小比值 \(T/T_{F}\) 的幂次展开的头一项.我们来确定这些展开式中其次几项.
+
+在公式\eqref{eq:56.6}中出现形式为
+\begin{equation*}\archiveformula{I = \int_{0}^{\infty} \frac{f (\varepsilon) \mathrm{d} \varepsilon}{\mathrm{e}^{(\varepsilon - \mu) / T} + 1}}\end{equation*}
+的积分,式中 \(f(\varepsilon)\) 是(使得积分收敛的)某个函数;在\eqref{eq:56.6}中, \(f(\varepsilon)=\varepsilon^{3/2}\).作代换 \(\varepsilon-\mu=Tz\),把这个积分变为:
+\begin{equation*}\archiveformula{I = \int_{- \mu / T}^{\infty} \frac{f (\mu + T z)}{\mathrm{e}^{z} + 1} T \mathrm{d} z = T \int_{0}^{\mu / T} \frac{f (\mu - T z) \mathrm{d} z}{\mathrm{e}^{- z} + 1} + T \int_{0}^{\infty} \frac{f (\mu + T z) \mathrm{d} z}{\mathrm{e}^{z} + 1}.}\end{equation*}
+
+在第一个积分中利用
+\begin{equation*}\archiveformula{\frac{1}{e^{- z} + 1} = 1 - \frac{1}{e^{z} + 1}}\end{equation*}
+
+就得到：
+\begin{equation*}\archiveformula{I = \int_{0}^{\mu} f (\varepsilon) \mathrm{d} \varepsilon - T \int_{0}^{\mu / T} \frac{f (\mu - T z)}{\mathrm{e}^{z} + 1} \mathrm{d} z + T \int_{0}^{\infty} \frac{f (\mu + T z)}{\mathrm{e}^{z} + 1} \mathrm{d} z.}\end{equation*}
+
+在第二个积分中,我们注意到 \(\frac{\mu}{T}\gg1\) 而积分收敛得很快,所以把积分上限换成无穷大\footnote{这个替换意味着忽略掉指数型的小项. 必须注意, 下面得到的展开式\eqref{eq:58.1}是渐近的(而并非收敛的)级数.}.因此,我们得到:
+\begin{equation*}\archiveformula{I = \int_{0}^{\mu} f (\varepsilon) \mathrm{d} \varepsilon + T \int_{0}^{\infty} \frac{f (\mu + T z) - f (\mu - T z)}{\mathrm{e}^{z} + 1} \mathrm{d} z.}\end{equation*}
+
+现在我们把第二个积分中被积式的分子按 \(z\) 的幂次展开成泰勒级数，并逐项进行积分：
+\begin{equation*}\archiveformula{I = \int_{0}^{\mu} f (\varepsilon) \mathrm{d} \varepsilon + 2 T^{2} f^{\prime} (\mu) \int_{0}^{\infty} \frac{z \mathrm{d} z}{\mathrm{e}^{z} + 1} + \frac{1}{3} T^{4} f^{\prime \prime \prime} (\mu) \int_{0}^{\infty} \frac{z^{3} \mathrm{d} z}{\mathrm{e}^{z} + 1} + \dots}\end{equation*}
+
+% Source PDF p. 166
+把各个积分的值\footnote{这种类型的积分计算如下：} 代入上式,最后我们有:
+\begin{equation*}\archiveformula{I = \int_{0}^{\mu} f (\varepsilon) \mathrm{d} \varepsilon + \frac{\pi^{2}}{6} T^{2} f^{\prime} (\mu) + \frac{7 \pi^{4}}{360} T^{4} f^{\prime \prime \prime} (\mu) + \dots}\tag{58.1}\label{eq:58.1}\end{equation*}
+
+展开式的第三项列出供参考,我们在这里并不需要.
+
+在公式\eqref{eq:58.1}中令 \(f=\varepsilon^{3/2}\) 并将它代入\eqref{eq:56.6}，就得到所求的热力学势 \(\Omega\) 在低温下的展开式中次一项：
+\begin{equation*}\archiveformula{\Omega = \Omega_{0} - V T^{2} \frac{\sqrt{2 \mu} m^{3 / 2}}{6 \hbar^{3}}.}\tag{58.2}\label{eq:58.2}\end{equation*}
+
+\(\Omega_{0}\) 代表 \(\Omega\) 在绝对零度下的值.
+
+把第二项看作是对 \(\Omega_{0}\) 的微小增量，并借助于“零级近似”\eqref{eq:57.5}把其中的 \(\mu\) 用 T 和 V 来表示，可以直接写出自由能的表达式（根据小增量定理\eqref{eq:24.16}）
+\begin{equation*}\archiveformula{F = F_{0} - \frac{\beta}{2} N T^{2} \left(\frac{V}{N}\right)^{2 / 3},}\tag{58.3}\label{eq:58.3}\end{equation*}
+\begin{equation*}\archiveformula{\begin{array}{r l} \int_{0}^{\infty} \frac{z^{x - 1} \mathrm{d} z}{\mathrm{e}^{z} + 1} & = \int_{0}^{\infty} z^{x - 1} \mathrm{e}^{- z} \sum_{n = 0}^{\infty} (- 1)^{n} \mathrm{e}^{- n z} \mathrm{d} z = \Gamma (x) \sum_{n = 1}^{\infty} (- 1)^{n + 1} \frac{1}{n^{x}} = \\ & = (1 - 2^{1 - x}) \Gamma (x) \sum_{n = 1}^{\infty} \frac{1}{n^{x}}, \end{array}}\end{equation*}
+或
+\begin{equation*}\archiveformula{\int_{0}^{\infty} \frac{z^{x - 1} \mathrm{d} z}{\mathrm{e}^{z} + 1} = (1 - 2^{1 - x}) \Gamma (x) \zeta (x) \quad (x > 0),}\tag{1}\end{equation*}
+式中
+\begin{equation*}\archiveformula{\zeta (x) = \sum_{n = 1}^{\infty} \frac{1}{n^{x}}}\end{equation*}
+\begin{equation*}\archiveformula{\int_{0}^{\infty} \frac{\mathrm{d} z}{\mathrm{e}^{z} + 1} = \ln 2.}\tag{2}\end{equation*}
+
+(3)
+
+(4)
+
+(5)
+
+\archivenote{\(\Gamma(3/2) = \sqrt{\pi}/2,\allowbreak \quad \Gamma(5/2) = 3\sqrt{\pi}/4.\)}
+
+\archivenote{是黎曼 \(\zeta\) 函数.}
+
+\archivenote{当 \(x = 1\) 时，(1)式变为不定的；积分值为}
+
+\archivenote{当 \(x\) 为偶数 \((x = 2n)\) 时， \(\zeta\) 函数可以用所谓伯努利数 \(B_{n}\) 来表示，因而得到：}
+
+\archivenote{\(\int_0^\infty \frac{z^{2n - 1}}{\mathrm{e}^z + 1}\mathrm{d}z = \frac{2^{2n - 1} - 1}{2n}\pi^{2n}B_n.\)}
+
+\archivenote{类似的方式可以用来计算下述积分：}
+
+\archivenote{\(\int_0^\infty \frac{z^{x - 1}\mathrm{d}z}{\mathrm{e}^x - 1} = \Gamma (x)\zeta (x)\) （ \(x > 1\) ）.}
+
+\archivenote{\(\int_{0}^{\infty}\frac{z^{2n - 1}\mathrm{d}z}{\mathrm{e}^{z} - 1} = \frac{(2\pi)^{2n}B_n}{4n}.\)}
+
+\archivenote{当 \(x\) 为偶数 \(2n\) 时，有：}
+
+\archivenote{\(B_{1} = \frac{1}{6},\quad B_{2} = \frac{1}{30},\quad B_{3} = \frac{1}{42},\quad B_{4} = \frac{1}{30};\)}
+
+\archivenote{为了参考起见,我们列出头几个伯努利数的值以及 \(\zeta\) 函数和 \(\Gamma\) 函数的一些值:}
+
+\archivenote{\(\zeta(3/2) = 2.612,\allowbreak \quad \zeta(5/2) = 1.341,\allowbreak \quad \zeta(3) = 1.202,\allowbreak \quad \zeta(5) = 1.037;\)}
+
+% Source PDF p. 167
+式中为了简便起见引入符号
+\begin{equation*}\archiveformula{\beta = \left(\frac{\pi}{3}\right)^{2 / 3} \frac{m}{\hbar^{2}}.}\tag{58.4}\label{eq:58.4}\end{equation*}
+由此我们求得气体的熵：
+\begin{equation*}\archiveformula{S = \beta N T \left(\frac{V}{N}\right)^{2 / 3},}\tag{58.5}\label{eq:58.5}\end{equation*}
+
+气体热容①
+\begin{equation*}\archiveformula{C = \beta N T \left(\frac{V}{N}\right)^{2 / 3}}\tag{58.6}\label{eq:58.6}\end{equation*}
+
+以及能量
+\begin{equation*}\archiveformula{E = E_{0} + \frac{\beta}{2} N T^{2} \left(\frac{V}{N}\right)^{2 / 3} = E_{0} \left[ 1 + 0. 18 \left(\frac{m T}{\hbar^{2}}\right)^{2} \left(\frac{V}{N}\right)^{4 / 3} \right].}\tag{58.7}\label{eq:58.7}\end{equation*}
+由此可见，在低温下简并费米气体的热容与温度的一次方成正比.

@@ -1,0 +1,60 @@
+\setcounter{section}{61}\section{推迟势}\label{sec:62}
+
+% Source PDF p. 191
+在第五章中我们研究了静止电荷所产生的恒定场，而在第六章中我们研究了不存在电荷的变化场。现在我们来研究存在任意运动电荷的变化场。
+
+我们来推导决定任意运动电荷的场的势的方程。这个推导用四维形式为最便利。重复 \hyperref[sec:46]{\S~46} 末的推导，一个改变是我们将第二对麦克斯韦方程写成 \eqref{eq:30.2} 的形式：
+\begin{equation*}\archiveformula{\frac{\partial F^{i k}}{\partial x^{k}} = - \frac{4 \pi}{c} j^{i}.}\end{equation*}
+
+右边也同样出现在\eqref{eq:46.8}中，在势上施加洛伦兹条件
+\begin{equation*}\archiveformula{\frac{\partial A^{i}}{\partial x^{i}} = 0, \quad \text{\text{即}} \quad \frac{1}{c} \frac{\partial \varphi}{\partial t} + \operatorname{div} A = 0,}\tag{62.1}\label{eq:62.1}\end{equation*}
+
+以后，我们得到
+\begin{equation*}\archiveformula{\frac{\partial^{2} A^{i}}{\partial x_{k} \partial x^{k}} = \frac{4 \pi}{c} j^{i}.}\tag{62.2}\label{eq:62.2}\end{equation*}
+
+这就是决定任意电磁场势的方程. 如用三维形式表示, 这个方程可以写成两个方程, 一个是 \(\pmb{A}\) 的方程, 一个是 \(\varphi\) 的方程:
+\begin{equation*}\archiveformula{\Delta \boldsymbol{A} - \frac{1}{c^{2}} \frac{\partial^{2} \boldsymbol{A}}{\partial t^{2}} = - \frac{4 \pi}{c} \boldsymbol{j},}\tag{62.3}\label{eq:62.3}\end{equation*}
+\begin{equation*}\archiveformula{\Delta \varphi - \frac{1}{c^{2}} \frac{\partial^{2} \varphi}{\partial t^{2}} = - 4 \pi \rho .}\tag{62.4}\label{eq:62.4}\end{equation*}
+
+对于恒定场，这些方程就化为熟知的方程\eqref{eq:36.4}和\eqref{eq:43.4}，而对于没有电荷的变化场就化为齐次波动方程.
+
+我们知道，非齐次线性方程\eqref{eq:62.3}和\eqref{eq:62.4}的解可以用一个和来表示，这个和的第一项是不要右边项的这些方程的通解，第二项是加上右边项的这些方程的特解. 为了寻找这个特解, 我们将整个空间分为无限小的区域, 求其中的一个体积元内的电荷所产生的场. 由于这些场方程是线性的, 实际的场将是每个体积元所产生的场之和.
+
+% Source PDF p. 192
+在某一体积元内的电荷 de 一般来说是时间的函数. 假如我们将坐标原点选择在我们所考虑的体积元内, 那么, 电荷密度是 \(\rho = \mathrm{de}(t)\delta(\pmb {R})\), 此处的 \(\pmb{R}\) 是到原点的距离. 因此, 我们必须解方程
+\begin{equation*}\archiveformula{\Delta \varphi - \frac{1}{c^{2}} \frac{\partial^{2} \varphi}{\partial t^{2}} = - 4 \pi \mathrm{d} e (t) \delta(\boldsymbol{R}).}\tag{62.5}\label{eq:62.5}\end{equation*}
+
+除原点外，到处 \(\delta(R) = 0\) ，因而我们有方程
+\begin{equation*}\archiveformula{\Delta \varphi - \frac{1}{c^{2}} \frac{\partial^{2} \varphi}{\partial t^{2}} = 0.}\tag{62.6}\label{eq:62.6}\end{equation*}
+
+显然，在我们所考虑的情形下， \(\varphi\) 具有中心对称性，就是说， \(\varphi\) 仅是 \(R\) 的函数。因此，假如我们将拉普拉斯算符写成球坐标形式，\eqref{eq:62.6} 就化为
+\begin{equation*}\archiveformula{\frac{1}{R^{2}} \frac{\partial}{\partial R} \left(R^{2} \frac{\partial \varphi}{\partial R}\right) - \frac{1}{c^{2}} \frac{\partial^{2} \varphi}{\partial t^{2}} = 0.}\end{equation*}
+为了解这个方程，我们作 \(\varphi = \chi(R, t) / R\) 的替换，那么，对于 \(\chi\) 我们得到方程
+\begin{equation*}\archiveformula{\frac{\partial^{2} \chi}{\partial R^{2}} - \frac{1}{c^{2}} \frac{\partial^{2} \chi}{\partial t^{2}} = 0.}\end{equation*}
+而这是平面波的方程，它的解有如下的形式（见 \hyperref[sec:47]{\S~47}）：
+\begin{equation*}\archiveformula{\chi = f_{1} \left(t - \frac{R}{c}\right) + f_{2} \left(t + \frac{R}{c}\right).}\end{equation*}
+
+因为我们只求方程的特解，因此只选函数 \(f_{1}\) 和 \(f_{2}\) 中的任意一个就够了。通常便利的做法是选取 \(f_{2} = 0\) （关于这点，可参看后面）。因此，除了原点外， \(\varphi\) 到处有如下形式：
+\begin{equation*}\archiveformula{\varphi = \frac{\chi (t - R / c)}{R}.}\tag{62.7}\label{eq:62.7}\end{equation*}
+
+这个等式中的函数 \(\chi\) 暂且是任意的；现在我们如此地选择它，使得在原点也能得到势的正确的值。换句话说，我们必须如此地选择 \(\chi\) ，使方程\eqref{eq:62.5}在原点也得到满足。这是很容易办到的，须注意当 \(R \to 0\) 时，势将趋向无穷大，因此，它对坐标的导数比它对时间的导数增加得快些。所以，当 \(R \to 0\) 时，在方程\eqref{eq:62.5}中，同 \(\Delta \varphi\) 比较， \(\frac{1}{c^2} \frac{\partial^2 \varphi}{\partial t^2}\) 这一项就可以略去了。这时，\eqref{eq:62.5}化为熟知的方程\eqref{eq:36.9}，后者可导出库仑定律。因此，在原点的附近，\eqref{eq:62.7}应该化为库仑定律，由此可以推出 \(\chi(t) = \mathrm{d}e(t)\) ，即
+\begin{equation*}\archiveformula{\varphi = \frac{\mathrm{de} \left(t - \frac{R}{c}\right)}{R}.}\end{equation*}
+% Source PDF p. 193
+由此很容易推得方程\eqref{eq:62.4}对于任意分布电荷 \(\rho(x, y, z, t)\) 的解。为此我们写出 \(\mathrm{d}e = \rho \mathrm{d}V\) (dV 是体积元)，并在整个空间取积分就够了。在所得的非齐次方程\eqref{eq:62.4}的解上，我们还要加上同一方程去掉右边后的解 \(\varphi_0\) 。由此，通解有下面的形式：
+\begin{equation*}\archiveformula{\begin{array}{r} \varphi (\pmb {r}, t) = \int \frac{1}{R} \rho \left(\pmb {r}^{\prime}, t - \frac{R}{c}\right) \mathrm{d} V^{\prime} + \varphi_{0}, \\ \pmb {R} = \pmb {r} - \pmb {r}^{\prime}, \quad \mathrm{d} V^{\prime} = \mathrm{d} x^{\prime} \mathrm{d} y^{\prime} \mathrm{d} z^{\prime}, \end{array}}\tag{62.8}\label{eq:62.8}\end{equation*}
+式中
+\begin{equation*}\archiveformula{\boldsymbol{r} = (x, y, z), \quad \boldsymbol{r}^{\prime} = (x^{\prime}, y^{\prime}, z^{\prime});}\end{equation*}
+
+\(R\) 是从体积元 \(\mathrm{d}V\) 到我们求势的“观察点”的距离. 我们将此式简写为
+\begin{equation*}\archiveformula{\varphi = \int \frac{\rho_{t - R / c}}{R} \mathrm{d} V + \varphi_{0},}\tag{62.9}\label{eq:62.9}\end{equation*}
+式中，下标 \(t - R / c\) 表明 \(\rho\) 这个量应当取 \(t - R / c\) 这一时刻的值，而在 \(\mathrm{d}V\) 上的一撇已略去了.
+
+对于矢势我们类似地得到：
+\begin{equation*}\archiveformula{\boldsymbol{A} = \frac{1}{c} \int \frac{\boldsymbol{j}_{t - R / c}}{R} \mathrm{d} V + \boldsymbol{A}_{0},}\tag{62.10}\label{eq:62.10}\end{equation*}
+式中， \(A_{0}\) 是方程\eqref{eq:62.3}去掉右边项的解.
+
+\eqref{eq:62.9} 和 \eqref{eq:62.10} 式 (不带 \(\varphi_0\) 和 \(A_0\) ) 称为推迟势.
+
+假如电荷是静止的（即 \(\rho\) 与时间无关），公式\eqref{eq:62.9}就化为熟知的静电场的公式\eqref{eq:36.8}；而对于电荷平稳运动的情形\eqref{eq:62.10}经过求平均以后则变为恒定磁场的公式\eqref{eq:43.5}.
+
+通过决定\eqref{eq:62.9}式中的 \(\varphi_{0}\) 和\eqref{eq:62.10}式中的 \(A_{0}\) ，要使得问题的条件能够得到满足。为此，显然只需给出初始条件，即给出场在开始时的值就够了。但是通常我们并不必须讨论这些初始条件。作为代替，我们给出在与电荷系统相距很远之处、在所有时刻的条件。也就是说，辐射是从系统外面入射到系统上的。与此相应，辐射与系统相互作用的结果所建立的场与外场的差别仅仅是系统所发出的辐射。这个系统所发出的辐射在远处有波的形式，由系统向外沿着 R 增加的方向传播。但是这个条件正好为推迟势所满足。因此，这些解代表系统所产生的场，而 \(\varphi_{0}\) 和 \(A_{0}\) 必须等于作用于系统上的外场。

@@ -1,0 +1,108 @@
+\setcounter{section}{98}\section{一维自相似流}\label{sec:99}
+
+% Source PDF p. 431
+在某些只有特征速度参量而没有特征长度参量的条件下产生的流动，是一维非定常可压缩气流的一个重要类型。在带有活塞的半无穷长圆柱形管道中，当活塞开始匀速运动时出现的气流，就是这种流动的最简单的例子。
+
+这种流动不仅取决于速度参量, 还取决于给出诸如气体在初始时刻的压强和密度的其他一些参量. 但是, 从所有这些参量不能构成任何具有长度或时间量纲的组合. 由此可见, 所有物理量的分布对坐标 \(x\) 和时间 \(t\) 的依赖关系, 只能通过对具有速度量纲的比值 \(x / t\) 的依赖关系表现出来. 换言之, 这些分布在不同时刻是彼此相似的, 其差别仅仅在于沿 \(x\) 轴的比例与时间成正比地增加. 可以说, 如果采用正比于时间 \(t\) 而增加的单位来度量长度, 则流动图像根本不会改变——流动是自相似的.
+
+对于只依赖于一个坐标 \(x\) 的流动, 熵守恒方程为
+\begin{equation*}\archiveformula{\frac{\partial s}{\partial t} + v_{x} \frac{\partial s}{\partial x} = 0.}\end{equation*}
+
+如果认为所有的量只依赖于变量 \(\xi = x/t\) ，并且注意到这时
+\begin{equation*}\archiveformula{{\frac{\partial}{\partial x}} = {\frac{1}{t}} {\frac{\mathrm{d}}{\mathrm{d} \xi}}, \quad {\frac{\partial}{\partial t}} = - {\frac{\xi}{t}} {\frac{\mathrm{d}}{\mathrm{d} \xi}},}\end{equation*}
+则有 \((v_{x} - \xi)s^{\prime} = 0\) (撇号在这里表示对 \(\xi\) 的导数), 所以 \(s' = 0\), 即 \(s = \mathrm{const}^{①}\). 于是, 一维自相似流不仅是绝热的, 而且是等熵的. 类似地, 从欧拉方程的 \(y\) 分量和 \(z\) 分量方程
+\begin{equation*}\archiveformula{\frac{\partial v_{y}}{\partial t} + v_{x} \frac{\partial v_{y}}{\partial x} = 0, \quad \frac{\partial v_{z}}{\partial t} + v_{x} \frac{\partial v_{z}}{\partial x} = 0}\end{equation*}
+
+可知, \(v_{y}\) 和 \(v_{z}\) 都是常量. 不失一般性, 我们在下面可以把它们取为零.
+
+\archivenote{① 如果假设 \(v_{x} - \xi = 0\) ，这就与其余运动方程矛盾，因为从 \eqref{eq:99.3} 可得 \(v_{x} = \mathrm{const}\) ，而这不符合上述假设。}
+
+% Source PDF p. 432
+其次, 连续性方程和欧拉方程的 \(x\) 分量方程具有以下形式:
+\begin{equation*}\archiveformula{\frac{\partial \rho}{\partial t} + \rho \frac{\partial v}{\partial x} + v \frac{\partial \rho}{\partial x} = 0,}\tag{99.1}\label{eq:99.1}\end{equation*}
+\begin{equation*}\archiveformula{\frac{\partial v}{\partial t} + v \frac{\partial v}{\partial x} = - \frac{1}{\rho} \frac{\partial p}{\partial x}}\tag{99.2}\label{eq:99.2}\end{equation*}
+
+(在这里和下面把 \(v_{x}\) 写为 v). 在引入变量 \(\xi\) 后, 它们化为
+\begin{equation*}\archiveformula{(v - \xi) \rho^{\prime} + \rho v^{\prime} = 0,}\tag{99.3}\label{eq:99.3}\end{equation*}
+\begin{equation*}\archiveformula{(v - \xi) v^{\prime} = - \frac{p^{\prime}}{\rho} = - \frac{c^{2}}{\rho} \rho^{\prime}}\tag{99.4}\label{eq:99.4}\end{equation*}
+
+(因为熵保持不变, 所以在第二个方程中写出 \(p' = (\partial p / \partial \rho)_s \rho' = c^2 \rho'\) ).
+
+这些方程首先有平凡解 \(v = \mathrm{const}\), \(\rho = \mathrm{const}\), 即常速均匀流. 为了寻求非平凡解, 从方程中消去 \(\rho'\) 和 \(v'\) 后得到等式 \((v - \xi)^2 = c^2\), 所以 \(\xi = v \pm c\). 写出带正号的关系式:
+\begin{equation*}\archiveformula{\frac{x}{t} = v + c}\tag{99.5}\label{eq:99.5}\end{equation*}
+
+(这样选择符号意味着, 我们采用一定条件来选取 \(x\) 轴的正方向, 其含义将在下文中加以说明). 最后, 把 \(v - \xi = -c\) 代入 \eqref{eq:99.3}, 得到 \(c\rho' = \rho v'\), 即 \(c\mathrm{d}\rho = \rho \mathrm{d}v\). 声速是气体热力学状态的函数. 选取熵 \(s\) 和密度 \(\rho\) 作为基本的热力学量, 则当熵的常值给定时, 我们可以把声速理解为密度的函数 \(c(\rho)\), 从而根据所得等式写出
+\begin{equation*}\archiveformula{v = \int \frac{c \mathrm{d} \rho}{\rho} = \int \frac{\mathrm{d} p}{c \rho}.}\tag{99.6}\label{eq:99.6}\end{equation*}
+
+还可以把这个公式写为
+\begin{equation*}\archiveformula{v = \int \sqrt{- \mathrm{d} p \mathrm{d} V}}\tag{99.7}\label{eq:99.7}\end{equation*}
+的形式, 这里并没有预先确定独立变量.
+
+公式 \eqref{eq:99.5}, \eqref{eq:99.6} 给出了运动方程的待求的解. 如果已知函数 \(c(\rho)\), 我们就可以按照公式 \eqref{eq:99.6} 来计算速度 \(v\) 作为密度的函数. 于是, 方程 \eqref{eq:99.5} 以隐函数的形式给出密度对 \(x / t\) 的依赖关系, 然后还可以确定其余各量对 \(x / t\) 的依赖关系.
+
+我们来揭示上述解的某些一般性质. 取方程 \eqref{eq:99.5} 对 \(x\) 的导数, 得到
+\begin{equation*}\archiveformula{t \frac{\partial \rho}{\partial x} \frac{\mathrm{d} (v + c)}{\mathrm{d} \rho} = 1.}\tag{99.8}\label{eq:99.8}\end{equation*}
+
+对于 \(v + c\) 的导数, 利用 \eqref{eq:99.6} 有
+\begin{equation*}\archiveformula{\frac{\mathrm{d} (v + c)}{\mathrm{d} \rho} = \frac{c}{\rho} + \frac{\mathrm{d} c}{\mathrm{d} \rho} = \frac{1}{\rho} \frac{\mathrm{d} (\rho c)}{\mathrm{d} \rho}.}\end{equation*}
+
+% Source PDF p. 433
+但是，
+\begin{equation*}\archiveformula{\rho c = \rho \sqrt{\frac{\partial p}{\partial \rho}} = \frac{1}{\sqrt{- \partial V / \partial p}}.}\end{equation*}
+
+取这个表达式的导数, 得到
+\begin{equation*}\archiveformula{\frac{\mathrm{d} (\rho c)}{\mathrm{d} \rho} = c^{2} \frac{\mathrm{d} (\rho c)}{\mathrm{d} p} = \frac{\rho^{3} c^{5}}{2} \left(\frac{\partial^{2} V}{\partial p^{2}}\right)_{s}.}\tag{99.9}\label{eq:99.9}\end{equation*}
+
+因此，
+\begin{equation*}\archiveformula{\frac{\mathrm{d} (v + c)}{\mathrm{d} \rho} = \frac{\rho^{2} c^{5}}{2} \left(\frac{\partial^{2} V}{\partial p^{2}}\right)_{s} > 0.}\tag{99.10}\label{eq:99.10}\end{equation*}
+
+于是从 \eqref{eq:99.8} 可知, 当 \(t > 0\) 时有 \(\partial \rho / \partial x > 0\). 注意到 \(\partial p / \partial x = c^2 \partial \rho / \partial x\), 我们还得到 \(\partial p / \partial x > 0\). 最后, 我们有 \(\partial v / \partial x = (c / \rho) \partial \rho / \partial x\), 所以 \(\partial v / \partial x > 0\). 因此, 我们有不等式:
+\begin{equation*}\archiveformula{\frac{\partial \rho}{\partial x} > 0, \quad \frac{\partial p}{\partial x} > 0, \quad \frac{\partial v}{\partial x} > 0.}\tag{99.11}\label{eq:99.11}\end{equation*}
+
+如果选定一个在空间中移动的气体微元并观察该气体微元的各物理量随时间的变化, 而不是观察它们沿 \(x\) 轴的变化 (对于给定的 \(t\) ), 则上述不等式的意义就变得更加清晰. 这些变化由对时间的全导数确定; 以密度为例, 利用连续性方程, 我们有
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \rho}{\mathrm{d} t} = \frac{\partial \rho}{\partial t} + v \frac{\partial \rho}{\partial x} = - \rho \frac{\partial v}{\partial x}.}\end{equation*}
+
+根据\eqref{eq:99.11}中的第三个不等式, 这个量是负的. 导数 dp/dt 当然也是负的, 于是
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \rho}{\mathrm{d} t} <   0, \quad \frac{\mathrm{d} p}{\mathrm{d} t} <   0.}\tag{99.12}\label{eq:99.12}\end{equation*}
+
+用类似方法可以证明 \(\mathrm{d}v / \mathrm{d}t < 0\) (利用欧拉方程\eqref{eq:99.2}), 但这并不意味着速度的大小随时间而减小, 因为 \(v\) 也可以是负的.
+
+不等式 \eqref{eq:99.12} 表明, 每一个气体微元的密度和压强都随着它的运动而减小. 换言之, 气体在运动过程中变得越来越稀疏. 所以, 这种运动可以称为非定常稀疏波\footnote{只有当初始条件有某种特性时才会出现这种运动（例如在活塞问题中，活塞的速度在时刻 \(t = 0\) 发生突跃式变化）。相反的运动只有在活塞按照完全确定的规律压缩气体时才能出现。}.
+
+稀疏波沿 \(x\) 轴只能传播有限距离, 因为从公式 \eqref{eq:99.5} 已经可以看出, 该公式在 \(x \to \pm \infty\) 时给出无穷大速度, 而这是没有意义的结果.
+
+我们把公式 \eqref{eq:99.5} 应用于稀疏波所占空间区域的边界平面. 这时, \(x / t\) 是该边界平面相对于所选静止坐标系的运动速度. 它相对于气体本身的速度为\(x / t - v\), 并且根据 \eqref{eq:99.5}, 这个速度正好等于当地声速. 这意味着, 稀疏波的边界是弱间断面. 因此, 不同具体情形下的自相似流是由稀疏波和均匀流区域所组成的, 它们以弱间断面为分界面 (此外, 当然也可以存在以激波为分界面的均匀流区域).
+
+% Source PDF p. 434
+现在可以看出, 我们之所以这样选择公式 \eqref{eq:99.5} 中的符号, 是为了与这些弱间断面相对于气体向 \(x\) 轴正方向运动的假设相对应. 不等式 \eqref{eq:99.11} 正好与这样的选择有关. 但是, 不等式 \eqref{eq:99.12} 显然与 \(x\) 轴的方向没有任何关系.
+
+在提出具体问题时, 通常必须考虑稀疏波的一侧与静止气体区域相邻的情况. 设这个区域 (\hyperref[fig:74]{图 74} 中的 I 区) 位于稀疏波的右侧, II 区是稀疏波, 而 III 区是以恒定速度运动的气体. 图中的箭头指示气体以及作为稀疏波边界的弱间断面的运动方向 (弱间断面 a 必然向静止气体一侧运动, 但弱间断
+
+\phantomsection\label{fig:74}\archiveimage{0.315}{p0434-2102.jpg}\archivecaption{\hyperref[fig:74]{图74}}
+
+面 \(b\) 可以在两个方向上运动, 这取决于稀疏波中的速度值; 请对比习题2). 在多方气体假设下, 我们写出这种稀疏波中各量之间的显式关系式. 在绝热过程中, \(\rho T^{1/(1-\gamma)} = \text{const}\). 因为声速正比于 \(\sqrt{T}\), 所以可把这个关系式写为
+\begin{equation*}\archiveformula{\rho = \rho_{0} \left(\frac{c}{c_{0}}\right)^{2 / (\gamma - 1)}}\tag{99.13}\label{eq:99.13}\end{equation*}
+的形式. 把这个表达式代入积分 \eqref{eq:99.6}, 得到
+\begin{equation*}\archiveformula{v = \frac{2}{\gamma - 1} \int \mathrm{d} c = \frac{2}{\gamma - 1} (c - c_{0});}\end{equation*}
+
+积分常数是这样选取的: 当 \(v = 0\) 时 \(c = c_0\) (用下标 0 表示各量在气体静止处的值). 我们将把所有的量通过 \(v\) 表示出来, 并且应当注意, 根据各区域位置的上述约定, 气体速度指向 \(x\) 轴的负方向, 于是 \(v < 0\). 因此,
+\begin{equation*}\archiveformula{c = c_{0} - \frac{\gamma - 1}{2} | v |,}\tag{99.14}\label{eq:99.14}\end{equation*}
+
+这样就用气体速度给出了当地声速. 代入 \eqref{eq:99.13}, 我们求出密度
+\begin{equation*}\archiveformula{\rho = \rho_{0} \left(1 - \frac{\gamma - 1}{2} \frac{| v |}{c_{0}}\right)^{2 / (\gamma - 1)},}\tag{99.15}\label{eq:99.15}\end{equation*}
+
+类似地求出压强
+\begin{equation*}\archiveformula{p = p_{0} \left(1 - \frac{\gamma - 1}{2} \frac{| v |}{c_{0}}\right)^{2 \gamma / (\gamma - 1)}.}\tag{99.16}\label{eq:99.16}\end{equation*}
+
+% Source PDF p. 435
+最后, 把 \eqref{eq:99.14} 代入公式 \eqref{eq:99.5}, 得到
+\begin{equation*}\archiveformula{| v | = \frac{2}{\gamma + 1} \left(c_{0} - \frac{x}{t}\right),}\tag{99.17}\label{eq:99.17}\end{equation*}
+
+这给出 v 对 x 和 t 的依赖关系.
+
+量 \(c\) 在本质上不可能是负的, 所以根据公式 \eqref{eq:99.14} 可以得到一个重要结论: 速度必须满足不等式
+\begin{equation*}\archiveformula{| v | \leqslant \frac{2 c_{0}}{\gamma - 1};}\tag{99.18}\label{eq:99.18}\end{equation*}
+
+当速度达到这个极限值时, 气体的密度 (以及 \(p\) 和 \(c\) ) 等于零. 因此, 原来静止的气体在稀疏波中经历非定常膨胀后, 只能加速到不超过 \(2c_{0}/(\gamma - 1)\) 的速度.
+
+我们在本节最前面已经提到过自相似流的一个简单例子：当活塞开始常速运动时在圆柱形管道中出现的流动。如果管道内的活塞向外运动，则活塞后面的气体发生膨胀，从而形成上述稀疏波。如果活塞向管道内运动，则活塞压缩前面的气体，这时在活塞前方形成一个沿管道向前传播的激波，因为只有这样才能过渡到原来较低的压强（见本节习题） ① 。

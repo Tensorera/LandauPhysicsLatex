@@ -1,0 +1,70 @@
+\setcounter{section}{11}\section{矩阵的变换}\label{sec:12}
+
+% Source PDF p. 44
+一个给定的物理量,其矩阵元可用不同的波函数组加以定义.例如,它可以是各种物理量的定态波函数组,也可以是同一系统在各种不同外场中的定态波函数组.于是就产生了把一个表象中的矩阵变换到另一表象中去的问题.
+
+设 \(\psi_{n}(q)\) 和 \(\psi_{n}^{\prime}(q)(n=1,2,\cdots)\) 为两套完备的正交函数组. 彼此间存在着以
+
+\archivenote{① 本书中两套记号都用. 当脚标须由多个字母组成时, 用\eqref{eq:11.17}式特别方便.}
+
+% Source PDF p. 45
+下的线性变换关系：
+\begin{equation*}\archiveformula{\psi_{n}^{\prime} = \sum_{m} S_{m n} \psi_{m}}\tag{12.1}\label{eq:12.1}\end{equation*}
+
+这不过是 \(\psi_{n}^{\prime}\) 按完备组 \(\psi_{n}\) 的展开式. 这个变换关系式可以按惯例写成下列算符形式：
+\begin{equation*}\archiveformula{\psi_{n}^{\prime} = \hat{S} \psi_{n}}\tag{12.2}\label{eq:12.2}\end{equation*}
+
+算符 \(\hat{S}\) 必须满足一定的条件, 使得函数组 \(\psi_{n}\) 为正交归一化函数组时 \(\psi_{n}^{\prime}\) 也是正交归一化的. 将\eqref{eq:12.2}代入下列正交归一化条件中:
+\begin{equation*}\archiveformula{\int \psi_{m}^{\prime *} \psi_{n}^{\prime} \mathrm{d} q = \delta_{m n}.}\end{equation*}
+
+然后采用转置算符的定义式\eqref{eq:3.14}，我们有
+\begin{equation*}\archiveformula{\int \left(\hat{S} \psi_{n}\right) \hat{S}^{*} \psi_{m}^{*} d q = \int \psi_{m}^{*} \tilde{\hat{S}}^{*} \hat{S} \psi_{n} d q = \delta_{m n}.}\end{equation*}
+
+如果上式对所有的 \(m\) 和 \(n\) 都成立，我们必须有 \(\hat{\tilde{S}}^{*}\hat{S} = 1\) ，或
+\begin{equation*}\archiveformula{\tilde{\hat{S}}^{*} \equiv \hat{S}^{+} = \hat{S}^{- 1}.}\tag{12.3}\label{eq:12.3}\end{equation*}
+即其逆算符等于其厄米共轭算符. 具有这种性质的算符称为幺正算符. 由于这一性质, \eqref{eq:12.1} 的逆变换 \(\psi_{n} = \hat{S}^{-1}\psi_{n}^{\prime}\) 为
+\begin{equation*}\archiveformula{\psi_{n} = \sum_{m} S_{n m}^{*} \psi_{m}^{\prime}.}\tag{12.4}\label{eq:12.4}\end{equation*}
+
+把 \(\hat{S}^{+}\hat{S} = 1\) 或 \(\hat{S}\hat{S}^{+} = 1\) 写成矩阵形式，可得下列形式的幺正条件：
+\begin{equation*}\archiveformula{\sum_{l} S_{l m}^{*} S_{l n} = \delta_{m n},}\tag{12.5}\label{eq:12.5}\end{equation*}
+或
+\begin{equation*}\archiveformula{\sum_{l} S_{m l}^{*} S_{n l} = \delta_{m n}.}\tag{12.6}\label{eq:12.6}\end{equation*}
+
+现在来考虑某个物理量 \(f\) ，我们写出它在“新”表象中的矩阵元，亦即相对于 \(\psi_n'\) 函数组的矩阵元。它由下列积分式给出：
+\begin{equation*}\archiveformula{\begin{array}{r l} \int \psi_{m}^{\prime *} \hat{f} \psi_{n}^{\prime} \mathrm{d} q & = \int(\hat{S}^{*} \psi_{m}^{*}) (\hat{f} \hat{S} \psi_{n}) \mathrm{d} q = \int \psi_{m}^{*} \tilde{\hat{S}}^{*} \hat{f} \hat{S} \psi_{n} \mathrm{d} q = \\ & = \int \psi_{m}^{*} \hat{S}^{- 1} \hat{f} \hat{S} \psi_{n} \mathrm{d} q. \end{array}}\end{equation*}
+
+可知算符 \(\hat{f}\) 在新表象中的矩阵, 等于算符
+\begin{equation*}\archiveformula{\hat{f}^{\prime} = \hat{S}^{- 1} \hat{f} \hat{S}}\tag{12.7}\label{eq:12.7}\end{equation*}
+
+% Source PDF p. 46
+在旧表象中的矩阵\footnote{如果 \([\hat{f},\hat{g}] = -\mathrm{i}\hbar \hat{c}\), 是算符 \(\hat{f}\) 和 \(\hat{g}\) 的对易关系, 由变换 \eqref{eq:12.7} 得 \([\hat{f}',\hat{g}'] = -\mathrm{i}\hbar \hat{c}'\), 即对易关系不变. 在 \hyperref[sec:9]{\S~9} 的附注中已指出, \(\hat{c}\) 是经典泊松括号 \([f,g]\) 的量子类比. 而在经典力学中, 泊松括号在变量 (广义坐标和广义动量) 的正则变换下是保持不变的; 见《力学》§45. 在这种意义下, 我们可以说, 量子力学中的么正变换, 起着类似于经典力学中正则变换的作用.}.
+
+一个矩阵的对角元素之和称为该矩阵的迹,记作 \(trf^{②}\)
+\begin{equation*}\archiveformula{\operatorname{tr} f = \sum_{n} f_{n n}}\tag{12.8}\label{eq:12.8}\end{equation*}
+
+首先应该注意,两个矩阵的乘积的迹与乘积的次序无关:
+\begin{equation*}\archiveformula{\operatorname{tr} (f g) = \operatorname{tr} (g f)}\tag{12.9}\label{eq:12.9}\end{equation*}
+
+因为按矩阵乘法规则,有
+\begin{equation*}\archiveformula{\operatorname{tr} (f g) = \sum_{n} \sum_{k} f_{n k} g_{k n} = \sum_{k} \sum_{n} g_{k n} f_{n k} = \operatorname{tr} (g f).}\end{equation*}
+
+同理,容易证明,对于多个矩阵的乘积,其迹对因子的循环置换保持不变;例如
+\begin{equation*}\archiveformula{\operatorname{tr} (f g h) = \operatorname{tr} (h f g) = \operatorname{tr} (g h f).}\tag{12.10}\label{eq:12.10}\end{equation*}
+
+阵迹有一个重要的性质,就是它并不依赖于定义矩阵元时所选的函数组,因为
+\begin{equation*}\archiveformula{(\operatorname{tr} f)^{\prime} = \operatorname{tr} (S^{- 1} f S) = \operatorname{tr} (S S^{- 1} f) = \operatorname{tr} f.}\tag{12.11}\label{eq:12.11}\end{equation*}
+
+一个幺正变换,使函数组的模量平方之和在变换后保持不变:由\eqref{eq:12.6}我们得
+\begin{equation*}\archiveformula{\sum_{i} \left| \psi_{i}^{\prime} \right|^{2} = \sum_{k, l, i} S_{k i} \psi_{k} S_{l i}^{*} \psi_{l}^{*} = \sum_{k, l} \psi_{k} \psi_{l}^{*} \delta_{k l} = \sum_{k} \left| \psi_{k} \right|^{2}.}\tag{12.12}\label{eq:12.12}\end{equation*}
+
+任一幺正算符都可写成
+\begin{equation*}\archiveformula{\hat{S} = \mathrm{e}^{\mathrm{i} \hat{R}},}\tag{12.13}\label{eq:12.13}\end{equation*}
+其中 \(\hat{R}\) 是一个厄米算符: 由于 \(\hat{R}^{+} = \hat{R}\), 我们有
+\begin{equation*}\archiveformula{\hat{S}^{+} = e^{- i \hat{R}^{+}} = e^{- i \hat{R}} = \hat{S}^{- 1}.}\end{equation*}
+
+把 \(\mathbf{e}^{\pm \mathrm{i}\hat{R}}\) 直接展开为 \(\hat{R}\) 的幂级数，不难验证下式成立：
+\begin{equation*}\archiveformula{\hat{f}^{\prime} = \hat{S}^{- 1} \hat{f} \hat{S} = \hat{f} + [ \hat{f}, \mathrm{i} \hat{R} ] + \frac{1}{2} [ [ \hat{f}, \mathrm{i} \hat{R} ], \mathrm{i} \hat{R} ] + \dots .}\tag{12.14}\label{eq:12.14}\end{equation*}
+
+当 \(\hat{R}\) 正比于一个小参量时，上式很有用处，此时\eqref{eq:12.14}变成对参量的幂级数展开式.
+
+\archivenote{② 阵迹的德文为 Spur, 英文为 trace, 记作 spf 或 trf, 当然, 阵迹只有当对 n 的求和式收敛时才能有定义.}

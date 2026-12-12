@@ -1,0 +1,131 @@
+\archiveproblems{习题}
+
+% Source PDF p. 511
+1. 试求慢粒子对一深度为 \(U_{0}\) 半径为 \(a\) 的球形方势阱的散射截面.
+
+\noindent \textbf{解:}假定该粒子的波数满足条件 ka << 1 和 k << \(\kappa\), 其中 \(\kappa = \frac{\sqrt{2mU_{0}}}{h}\). 我们只对相位 \(\delta_{0}\) 感兴趣. 因此令 \eqref{eq:132.1} 式中的 l = 0, 得到关于函数 \(\chi(r) = rR_{0}(r)\) 的以下方程:
+\begin{equation*}\archiveformula{\chi^{\prime \prime} + \kappa^{2} \chi = 0, (r <   a)}\end{equation*}
+
+\(r = 0\) 处 \(\chi\) 等于零（ \(r = 0\) 时 \(\chi / r\) 必须有限）的解为
+\begin{equation*}\archiveformula{\chi = A \sin \kappa r, (r <   a).}\end{equation*}
+
+\archivenote{① 此时的低速散射不会是准经典的, 因为不等式\eqref{eq:132.11}和同时要求 \(|U(\rho)| \leqslant E\) 不相容.}
+
+\archivenote{② 如果 \(n\) 是一个奇数 \(2p + 1\), 则 \(n - 3 = 2p - 2\) 是一个偶数, 但在这种情形下积分 \eqref{eq:132.14} 仍有一个“反常”部分, 它对散射振幅的贡献是和 \(q^{2p - 2} \ln q\) 成正比的.}
+
+% Source PDF p. 512
+对于 \(r > a\) ，函数 \(\chi\) 满足方程 \(\chi'' + k^2\chi = 0\) （即 \(l = 0\) 的\eqref{eq:132.4}式），故
+\begin{equation*}\archiveformula{\chi = B \sin (k r + \delta_{0}), (r > a).}\end{equation*}
+
+根据 r=a 处 \(\chi^{\prime}/\chi\) 的连续性条件, 得方程
+\begin{equation*}\archiveformula{\kappa \cot \kappa a = k \cot (k a + \delta_{0}) \approx \frac{k}{k a + \delta_{0}},}\end{equation*}
+由此可定出 \(\delta_{0}\). 结果得以下散射振幅\footnote{如果势阱的宽度和深度使得 \(\kappa a\) 接近于 \(\pi / 2\) 的奇倍数, 那么这个公式不再适用. 对于这样的 \(\kappa a\) 值讲来, 负能级离散谱中存在着一个接近于零的能级 (见 \hyperref[sec:33]{\S~33}, 题1), 此时的散射将由下节导出的公式描述.}:
+\begin{equation*}\archiveformula{f = \frac{\tan \kappa a - \kappa a}{\kappa}.}\end{equation*}
+
+\(\kappa a \ll 1\) 时（即 \(U_0 \ll \hbar^2 / ma^2\) ），此式给出 \(\sigma = (4\pi a^2 / 9)(\kappa a)^4\) ，与玻恩近似的结果一致（见 \hyperref[sec:126]{\S~126}, 题 1）.
+
+2. 同题1, 但被高度为 \(U_{0}\) 的一个球形“势丘”所散射
+
+\noindent \textbf{解:} 只要把题 1 中 \(U_{0}\) 改为 \(-U_{0}\) (即把 \(\kappa\) 改为 \(i\kappa\) ) 即得本题之解. 散射振幅为
+\begin{equation*}\archiveformula{f = \frac{\tanh \kappa a - \kappa a}{\kappa}.}\end{equation*}
+
+在 \(\kappa a >> 1\) 的极限情形下，我们有
+\begin{equation*}\archiveformula{f = - a, \sigma = 4 \pi a^{2}.}\end{equation*}
+
+这相当于被一个半径为 \(a\) 的不透明球所散射. 注意经典力学的结果要比它小四倍 \((\sigma = \pi a^2)\).
+
+3. 求场 \(U = \alpha / r^n, \alpha > 0, n > 3\) 中低能粒子的散射截面.
+
+\noindent \textbf{解:} l=0 的 \eqref{eq:132.1} 式为
+\begin{equation*}\archiveformula{\chi^{\prime \prime} - \gamma^{2} \frac{\chi}{r^{n}} = 0, \quad \gamma = \frac{\sqrt{2 m \alpha}}{\hbar}.}\end{equation*}
+
+代替换
+\begin{equation*}\archiveformula{\chi = \varphi \sqrt{r}, \quad r = \left[ \frac{2 \gamma}{(n - 2) x} \right]^{2 / (n - 2)}}\end{equation*}
+
+上式可化到以下形式：
+\begin{equation*}\archiveformula{\frac{\mathrm{d}^{2} \varphi}{\mathrm{d} x^{2}} + \frac{1}{x} \frac{\mathrm{d} \varphi}{\mathrm{d} x} - \left[ 1 + \frac{1}{(n - 2)^{2} x^{2}} \right] \varphi = 0,}\end{equation*}
+
+这是 \(1 / (n - 2)\) 阶虚宗量 \(\mathrm{i}x\) 的贝塞尔方程. \(r = 0\) （即 \(x = \infty\) ）处等于零的解为（除了一个常因子外）
+\begin{equation*}\archiveformula{\chi = \sqrt{r} \mathrm{H}_{1 / (n - 2)}^{(1)} \left(\frac{2 \mathrm{i} \gamma}{n - 2} r^{- (n - 2) / 2}\right).}\end{equation*}
+
+% Source PDF p. 513
+利用以下熟知公式：
+\begin{equation*}\archiveformula{\begin{array}{r l} \mathrm{H}_{p}^{(1)} (z) & = \frac{\mathrm{i}}{\sin p \pi} \left[ \mathrm{e}^{- \mathrm{i} p \pi} J_{p} (z) - \mathrm{J}_{- p} (z) \right], \\ \mathrm{J}_{p} (z) & \approx z^{p} \frac{1}{2^{p} \Gamma (p + 1)}, \quad (z <   <   1), \end{array}}\end{equation*}
+
+我们可得到 \(\chi\) 函数在远距处 \((\gamma \ll r \ll 1 / k)\) 的表式为 \(\chi =\) 常数 \(\times (c_{1}r + c_{2})\) ，再根据比值 \(c_{2} / c_{1}\) 求出散射振幅
+\begin{equation*}\archiveformula{f = - \left(\frac{\gamma}{n - 2}\right)^{2 / (n - 2)} \frac{\Gamma \left(\frac{n - 3}{n - 2}\right)}{\Gamma \left(\frac{n - 1}{n - 2}\right)}.}\end{equation*}
+
+4. 求慢粒子在场 \(U\) 中的散射振幅, 该场在远距处的衰减规律为 \(U \approx \beta \gamma^{-n}\), \(2 < n \leqslant 3\).
+
+\noindent \textbf{解:}散射振幅中的主项由\eqref{eq:132.14}式给出,该式的积分下限可用零代替.积分后得
+\begin{equation*}\archiveformula{f = \frac{\pi m \beta}{\hbar^{2}} \frac{q^{n - 3}}{\Gamma (n - 1) \cos \frac{\pi n}{2}}, \quad 2 <   n <   3,}\tag{1}\end{equation*}
+
+对于 \(n = 3\) 有
+\begin{equation*}\archiveformula{f = - \frac{2 m \beta}{\hbar^{2}} \mathrm{ln} \frac{\text{\text{常数}}}{q},}\tag{2}\end{equation*}
+
+(1)式展成勒让德多项式,可得分波振幅(按\eqref{eq:123.14}式定义):
+\begin{equation*}\archiveformula{f_{l} = - \frac{\sqrt{\pi} m \beta}{2 \hbar^{2}} \frac{\Gamma \left(\frac{n - 1}{2}\right) \Gamma \left(l - \frac{n - 3}{2}\right)}{\Gamma \left(\frac{n}{2}\right) \Gamma \left(\frac{n + 1}{2} + l\right)} k^{n - 3}.}\tag{3}\end{equation*}
+n>3 时(1)式确定了散射振幅的“反常”部分, 在 l 值满足 2l>n-3 的各分波振幅中,(3)式总是主要部分, 同时\eqref{eq:132.8}式应改成 \(f_{l}\sim k^{n-3}\).
+
+5. 求场 \(U(r) = -U_0\mathrm{e}^{-r / a}(U_0 > 0)\) 中慢粒子的散射振幅.
+
+\noindent \textbf{解:}经下列变量变换后
+\begin{equation*}\archiveformula{x = 2 a \kappa \mathrm{e}^{- r / 2 a}, \quad \kappa = \frac{\sqrt{2 m U_{0}}}{\hbar},}\end{equation*}
+
+函数 \(\chi = rR_0\) 满足的\eqref{eq:132.1}式变成
+\begin{equation*}\archiveformula{\frac{\mathrm{d}^{2} \chi}{\mathrm{d} x^{2}} + \frac{1}{x} \frac{\mathrm{d} \chi}{\mathrm{d} x} + \chi = 0,}\end{equation*}
+
+上式的通解为
+\begin{equation*}\archiveformula{\chi = A \mathrm{J}_{0} (x) + B \mathrm{N}_{0} (x),}\end{equation*}
+% Source PDF p. 514
+式中 \(\mathbf{J}_0\) 和 \(\mathbf{N}_0\) 为第一类和第二类贝塞尔函数. 由 \(r = 0\) 时 \(\chi = 0\) 的条件得
+\begin{equation*}\archiveformula{A / B = - \mathrm{N}_{0} (2 \kappa a) / \mathrm{J}_{0} (2 \kappa a).}\end{equation*}
+
+\(a \ll r \ll 1 / k\) 的范围对应于 \(x \ll 1\) （当然，已假定 \(a \kappa e^{-1 / ak} \ll 1\) ）；此时
+\begin{equation*}\archiveformula{\chi \approx A + B \frac{2}{\pi} \ln \frac{\gamma x}{2} = A + \frac{2 B}{\pi} \ln \kappa a \gamma - \frac{B r}{\pi a},}\end{equation*}
+式中 \(\gamma=e^{c}=1.78\cdots(C\) 是欧拉常数 \()\). 此式相当于\eqref{eq:132.3}式, 根据这样得到的 \(c_{1}\) 和 \(c_{2}\) 值, 我们求出散射振幅
+\begin{equation*}\archiveformula{\begin{array}{r l} f & = - a \left[ \frac{\pi A}{B} + 2 \ln (\kappa a \gamma) \right] = \\ & = \frac{a \pi}{J_{0} (2 \kappa a)} \left[ N_{0} (2 \kappa a) - \frac{2}{\pi} \ln (\kappa a \gamma) J_{0} (2 \kappa a) \right] \end{array}}\end{equation*}
+
+在 \(\kappa a \ll 1\) 极限下, \(f = 2a^3\kappa^2\), 这与玻恩近似 \eqref{eq:126.14} 式一致. \(\kappa a >> 1\) 时有 \(f = -2a\ln (\kappa a\gamma)\).
+
+6. 用微扰论的二级近似, 求低能极限下的散射振幅 (И. Я. Померанчук, 1948).
+
+\noindent \textbf{解:} \(k\rightarrow0\) 时\eqref{eq:130.13}第二项中的积分变成
+\begin{equation*}\archiveformula{\begin{array}{r l} - \int \frac{U_{- k^{\prime \prime}} U_{k^{\prime \prime}}}{k^{\prime \prime 2}} \mathrm{d}^{3} k^{\prime \prime} & = - \iiint U (\boldsymbol{r}) U (\boldsymbol{r}^{\prime}) \mathrm{e}^{\mathrm{i} k^{\prime \prime} (\boldsymbol{r} - \boldsymbol{r}^{\prime})} \frac{\mathrm{d}^{3} k^{\prime \prime}}{k^{\prime \prime 2}} \mathrm{d} V \mathrm{d} V^{\prime} = \\ & = - 2 \pi^{2} \iint \frac{U (\boldsymbol{r}) U (\boldsymbol{r}^{\prime})}{| \boldsymbol{r} - \boldsymbol{r}^{\prime} |} \mathrm{d} V \mathrm{d} V^{\prime}; \end{array}}\end{equation*}
+式中应用了以下公式：
+\begin{equation*}\archiveformula{\int \mathrm{e}^{\mathrm{i} k^{\prime} \cdot (r - r^{\prime})} \frac{4 \pi}{k^{2}} \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}} = \frac{1}{| r - r^{\prime} |},}\end{equation*}
+
+见《场论》，§ 51. 故散射振幅为
+\begin{equation*}\archiveformula{f = - \frac{m}{2 \pi \hbar^{2}} \int U \mathrm{d} V + \left(\frac{m}{2 \pi \hbar}\right)^{2} \iint \frac{U (\boldsymbol{r}) U (\boldsymbol{r}^{\prime})}{| \boldsymbol{r} - \boldsymbol{r}^{\prime} |} \mathrm{d} V \mathrm{d} V^{\prime},}\tag{1}\end{equation*}
+
+对有心力场,此式给出
+\begin{equation*}\archiveformula{f = - \frac{2 m}{\hbar^{2}} \int U r^{2} \mathrm{d} r + \frac{8 m^{2}}{\hbar^{4}} \iint U (r) U \left(r^{\prime}\right) r^{2} \mathrm{d} r \cdot r^{\prime} \mathrm{d} r^{\prime}.}\end{equation*}
+
+(1)式中第二项总是正的(从原来的 \(k\) 空间中的积分形式显然可知). 故对低能散射截面讲来, 斥力场 \((U > 0)\) 中一级玻恩近似给出的值总是过高, 而引力场 \((U < 0)\) 中给出的则过低.
+
+7. 在二维情况下, 确定慢粒子散射截面与能量的关系.
+
+\noindent \textbf{解:}二维情况下远处的波函数由\hyperref[sec:124]{\S~124}的题目中的(1)式给出.与三维情况相同的论证指出,m=0的态给出低能散射的主要贡献,因为散射振幅f与散射角 \(\varphi\) 无关.这就允许在 \(\rho>>a\) 的远处将所有方向上,将 \(e^{ik\rho}/\sqrt{\rho}\) 换成自由运动的薛定谔方程的严格解,其渐近式为(参见\hyperref[sec:44]{\S~44})的第4个脚注和\hyperref[sec:126]{\S~126}的第6题
+% Source PDF p. 515
+\begin{equation*}\archiveformula{\psi = \mathrm{e}^{\mathrm{i} k z} + f \sqrt{\frac{\pi k}{2}} \cdot \mathrm{iH}_{0}^{(1)} k \rho .}\tag{1}\end{equation*}
+
+利用 \(\mathbf{H}_0^{(1)}(x)\) 在 \(x\) 小处的渐近式
+\begin{equation*}\archiveformula{\mathrm{H}_{0}^{(1)} (x) \approx - \mathrm{i} \frac{2}{\pi} \ln \frac{2 \mathrm{i}}{\gamma x}, \quad | x | <   <   1,}\end{equation*}
+
+将(1)式写成近处 \(\rho << \frac{1}{k}\) 的形式，得
+\begin{equation*}\archiveformula{\psi \approx \left(1 + f \sqrt{\frac{2 k}{\pi}} \ln \frac{2 \mathrm{i}}{\gamma k}\right) - f \sqrt{\frac{2 k}{\pi}} \ln \rho .}\tag{2}\end{equation*}
+式中 \(\gamma=e^{c}\) ，C 是欧拉常数.
+
+(2)式相当于薛定谔方程
+\begin{equation*}\archiveformula{- \frac{\hbar^{2}}{2 m} \frac{1}{\rho} \frac{\mathrm{d}}{\mathrm{d} \rho} \rho \frac{\mathrm{d} \psi}{\mathrm{d} \rho} = 0,}\end{equation*}
+
+在区域 \(\frac{1}{k} >>\rho >>a\) 成立的通解，这也正是可以想到的，在这个区域中，薛定谔方程中含有 \(U(x)\) 和 \(E\) 的项都可以略去.这时解的形式是
+\begin{equation*}\archiveformula{\psi \approx c_{1} + c_{2} \ln \rho .}\end{equation*}
+和\eqref{eq:132.3}，\eqref{eq:132.9}两式一样，两个常数的比 \(C_1 / C_2\) 取决于 \(E = 0\) 时在区域 \(\rho \sim a\) 薛定谔方程的解.这一比值是实的，并且与能量无关，令其为
+\begin{equation*}\archiveformula{c_{1} / c_{2} = - \ln r_{0}}\tag{3}\end{equation*}
+式中的 \(r_0\) 是一个量纲为长度的常数. 比较(2)、(3)两式, 得
+\begin{equation*}\archiveformula{f = - \sqrt{\frac{\pi}{2 k}} \frac{1}{\ln [ i 2 / (\gamma k r_{0}) ]},}\end{equation*}
+由此得截面为
+\begin{equation*}\archiveformula{\sigma = 2 \pi | f |^{2} = \frac{\pi^{2}}{k} \frac{1}{\ln^{2} [ 2 / (\gamma k r_{0}) ] + \pi^{2} / 4}.}\tag{4}\end{equation*}
+
+我们看到,与三维情况不同,在二维情况下,散射截面随能量的减小而增大.注意,在无穷高柱形势垒的散射中,(3)式中的 \(r_{0}\) 与势垒的半径a相同.

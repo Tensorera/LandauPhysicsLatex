@@ -1,0 +1,60 @@
+\archiveproblems{习题}
+
+% Source PDF p. 286
+1. 两个电感耦合电路分别含有自感 \(L_{1}\) 和 \(L_{2}\) 以及电容 \(C_{1}\) 和 \(C_{2}\), 试确定这两个耦合电路内电振荡的本征频率 (我们略去电阻 \(R_{1}\) 和 \(R_{2}\) 不计).
+
+\noindent \textbf{解:} 所求的频率从下列条件给出:
+\begin{equation*}\archiveformula{\det | Z_{a b} | = Z_{11} Z_{22} - Z_{12}^{2} = 0,}\end{equation*}
+其中
+\begin{equation*}\archiveformula{Z_{11} = - \mathrm{i} \left(\frac{\omega}{c^{2}} L_{1} - \frac{1}{\omega C_{1}}\right), \quad Z_{22} = - \mathrm{i} \left(\frac{\omega}{c^{2}} L_{2} - \frac{1}{\omega C_{2}}\right), \quad Z_{12} = - \frac{\mathrm{i} \omega}{c^{2}} L_{12}.}\end{equation*}
+
+计算给出:
+\begin{equation*}\archiveformula{\omega_{1, 2}^{2} = c^{2} \frac{L_{1} C_{1} + L_{2} C_{2} \mp [ (L_{1} C_{1} - L_{2} C_{2})^{2} + 4 C_{1} C_{2} L_{12}^{2} ]^{1 / 2}}{2 C_{1} C_{2} (L_{1} L_{2} - L_{12}^{2})},}\end{equation*}
+
+两个频率都是实数, 这是略去电阻 \(R_{1}\) 和 \(R_{2}\) 的结果. 当 \(L_{12} \to 0\) 时, 频率 \(\omega_{1}\) 和 \(\omega_{2}\) 趋近于 \(c / \sqrt{L_1C_1}\) 和 \(c / \sqrt{L_2C_2}\), 相应于两个电路分别独立振荡的频率.
+
+2. 与上题相同, 但电路由电阻 R、电容 C 和自感 L 并联构成.
+
+\noindent \textbf{解:} 电路的三个分路的阻抗等于
+\begin{equation*}\archiveformula{Z_{1} = R, \quad Z_{2} = \frac{\mathrm{i}}{\omega C}, \quad Z_{3} = - \frac{\mathrm{i} \omega}{c^{2}} L,}\end{equation*}
+
+分路内电流的关系式为
+\begin{equation*}\archiveformula{J_{1} + J_{2} + J_{3} = 0, Z_{1} J_{1} = Z_{2} J_{2} = Z_{3} J_{3}}\end{equation*}
+由此得到方程
+\begin{equation*}\archiveformula{\frac{1}{Z_{1}} + \frac{1}{Z_{2}} + \frac{1}{Z_{3}} = 0,}\end{equation*}
+
+这个方程的解给出
+\begin{equation*}\archiveformula{\omega = - \frac{\mathbf{i}}{2 R C} \pm \sqrt{\frac{c^{2}}{L C} - \frac{1}{4 R^{2} C^{2}}}.}\end{equation*}
+
+3. 研究如\hyperref[fig:37]{图 37} 所示的无限个相同网格依次连接而成的电路内电振荡的传播, 网格的阻抗为
+\begin{equation*}\archiveformula{Z_{1} = - \mathrm{i} \left(\frac{\omega}{c^{2}} L_{1} - \frac{1}{\omega C_{1}}\right), \quad Z_{2} = - \mathrm{i} \left(\frac{\omega}{c^{2}} L_{2} - \frac{1}{\omega C_{2}}\right).}\end{equation*}
+
+试求出电路内电振荡无衰减地传播的频率范围\footnote{准恒定态理论应用于这种周期电路的条件是网格线度小于“波长” \(c/\omega\).}.
+
+% Source PDF p. 287
+\phantomsection\label{fig:37}\archiveimage{0.478}{p0287-2175.jpg}\archivecaption{\hyperref[fig:37]{图37}}
+
+\noindent \textbf{解:} 我们定义电流 \(i_{\alpha}\) 为网格 \(\alpha\) 内的回路电流 (\hyperref[fig:37]{图 37}). 第 \(\alpha\) 个回路的基尔霍夫方程为
+\begin{equation*}\archiveformula{Z_{1} i_{\alpha} + Z_{2} (2 i_{\alpha} - i_{\alpha - 1} - i_{\alpha + 1}) = 0.}\end{equation*}
+
+这是常系数的线性差分方程 (对整数变数 \(\alpha\) 而言). 我们寻求其形式为
+\begin{equation*}\archiveformula{i_{\alpha} = \mathrm{const} \cdot q^{\alpha}}\end{equation*}
+的解并得到参量 \(q\) 的特征方程
+\begin{equation*}\archiveformula{q^{2} - \left(2 + \frac{Z_{1}}{Z_{2}}\right) q + 1 = 0.}\tag{1}\end{equation*}
+
+设 \(-4 \leqslant Z_{1} / Z_{2} \leqslant 0\), 这相应于 \(\omega^{2}\) 值处于
+\begin{equation*}\archiveformula{\frac{c^{2}}{L_{1} C_{1}} \text{\text{和}} \frac{c^{2} (4 / C_{2} + 1 / C_{1})}{4 L_{2} + L_{1}}}\end{equation*}
+
+两值之间. 因此方程 (1) 有模为 \(|q| = 1\) 的两个复数共轭根. 这表明从电路的一个网格转到下一个网格时, 电流不衰减, 亦即电振荡在电路内无衰减地传播. 在这种情况下, 如果我们令 \(q = \mathrm{e}^{\mathrm{i}kl}\) ( \(l\) 是电路内一个网格的长度), 则 \(k\) 为在电路内传播的电振荡的“波矢”. 故可按照普遍法则将电振荡的传播速度 \(u\) 作为导数 \(u = \mathrm{d}\omega / \mathrm{d}k\) 算出.
+
+如果 \(\omega\) 处于上面所指出的范围之外, 则方程 (1) 有两个实根 \(q_{1}\) 和 \(q_{2}\); 因为 \(q_{1}q_{2} = 1\), 故其中一个根 (设为 \(q_{1}\) ) 的绝对值小于 1, 而另一根 (设为 \(q_{2}\) ) 的绝对值大于 1. 容易看出, 这表明电振荡不可能沿电路无衰减地传播. 为了查明其中原因, 我们来研究一个很大但有限长的电路. 在电路的起始端注入初始振荡脉冲, 而将电路末端用某种方式闭合起来. 数学上描写电路末端的闭合性是利用某种边界条件, 借助这种边界条件, 在通解
+\begin{equation*}\archiveformula{i_{\alpha} = c_{1} q_{1}^{- (A - \alpha)} + c_{2} q_{2}^{- (A - \alpha)}}\end{equation*}
+
+(A 为电路末端的 “坐标”) 内, 可以求出系数的比值 \(c_{1}/c_{2}\), 当通解取上述形式时, 这个比值的数量级为 1. 但这时随着 \((A-\alpha)\) 的增加, 第二项 (其中 \(|q_{2}|>1\) )
+
+% Source PDF p. 288
+很快地变得比第一项小很多, 这样一来, 差不多在全电路内, 除了末端附近的一小段外, 解的形式为
+\begin{equation*}\archiveformula{i_{\alpha} = c_{1} q_{1}^{- (A - \alpha)},}\end{equation*}
+其中 \(|i_{\alpha}|\) 沿电路起始端向末端的方向减小.
+
+应该强调指出, 这种衰减不具有耗散吸收特征 (由于电路内无电阻, 不存在产生它的原因); 可以把它直观地描写为振荡脉冲被电路每一个后续网格反射的结果.

@@ -1,0 +1,67 @@
+\setcounter{section}{51}\section{原子辐射：氢原子}\label{sec:52}
+
+% Source PDF p. 210
+氢原子是跃迁矩阵元能够完全用解析方法计算的唯一例子 (W. Gordon, 1929).
+
+氢原子状态的宇称为 \((-1)^{l}\), 也就是说, 它可以由电子的轨道角动量唯一地确定 (确定状态宇称的量子数 \(l\) 在精确的相对论性波函数中, 即考虑自旋轨道相互作用时, 仍然是有意义的). 所以, 宇称选择定则严格禁戒 \(l\) 不变的电偶极跃迁, 只有 \(l \to l \pm 1\) 的跃迁才是可能的. 主量子数 \(n\) 的改变则不受限制.
+
+氢原子的偶极矩等价于电子的径矢: d = er. 由于氢原子中电子的波函数是角度部分和径向函数 \(R_{nl}\) 的乘积, 所以, 位矢的约化矩阵元也可以写成积的形式:
+\begin{equation*}\archiveformula{\langle n^{\prime}, l - 1 \| r \| n l \rangle = \langle l - 1 \| \nu \| l \rangle \int_{0}^{\infty} R_{n^{\prime}, l - 1} r R_{n l} r^{2} \mathrm{d} r.}\end{equation*}
+其中 \(\langle l - 1\| \nu \| l\rangle\) 是 \(\pmb{r}\) 方向上的单位矢量 \(\pmb{\nu}\) 的约化矩阵元, 它等于
+\begin{equation*}\archiveformula{\langle l - 1 \| \nu \| l \rangle = \langle l \| \nu \| l - 1 \rangle^{*} = \mathrm{i} \sqrt{l}}\end{equation*}
+
+(参见第三卷 (29.14) 式). 所以,
+\begin{equation*}\archiveformula{\langle n^{\prime}, l - 1 \| r \| n l \rangle = - \langle n l \| r \| n^{\prime}, l - 1 \rangle = \mathrm{i} \sqrt{l} \int_{0}^{\infty} R_{n^{\prime}, l - 1} R_{n l} r^{3} \mathrm{d} r.}\tag{52.1}\label{eq:52.1}\end{equation*}
+
+% Source PDF p. 211
+氢原子离散谱的非相对论性径向函数由第三卷的 (36.13) 式给出①:
+\begin{equation*}\archiveformula{R_{n l} = \frac{2}{n^{l + 2} (2 l + 1) !} \sqrt{\frac{(n + l) !}{(n - l - 1) !}} (2 r)^{l} \mathrm{e}^{- r / n} \times \mathrm{F} \left(- n + l + 1, 2 l + 2, \frac{2 r}{n}\right).}\tag{52.2}\label{eq:52.2}\end{equation*}
+
+含有两个合流超几何函数之积的积分 \eqref{eq:52.1}, 可以利用第三卷 §f 中的公式计算\footnote{在那里所用的标记中, 必须计算积分 \(J_{2l+2}^{12}(-n+l+1,-n'+l)\), 完成这个积分用到了公式 (f.12)—(f.16).}, 结果是
+\begin{equation*}\archiveformula{\begin{array}{l} \langle n^{\prime}, l - 1 \| r \| n l \rangle = \mathrm{i} \sqrt{l} \frac{(- 1)^{n^{\prime} - 1}}{4 (2 l - 1) !} \sqrt{\frac{(n + l) ! (n^{\prime} + l - 1) !}{(n - l - 1) ! (n^{\prime} - l) !}} \frac{(4 n n^{\prime})^{l + 1} (n - n^{\prime})^{n + n^{\prime} - 2 l - 2}}{(n + n^{\prime})^{n + n^{\prime}}} \\ \times \left\{\mathrm{F} \left(- n + l + 1, - n^{\prime} + l, 2 l, - \frac{4 n n^{\prime}}{(n - n^{\prime})^{2}}\right) \right. \\ \left. - \left(\frac{n - n^{\prime}}{n + n^{\prime}}\right)^{2} \mathrm{F} \left(- n + l - 1, - n^{\prime} + l, 2 l, - \frac{4 n n^{\prime}}{(n - n^{\prime})^{2}}\right) \right\}, \end{array}}\tag{52.3}\label{eq:52.3}\end{equation*}
+其中 \(F(\alpha,\beta,\gamma,z)\) 为超几何函数. 由于参量 \(\alpha,\beta\) 在此情形为负整数或零, 这些函数就简化为多项式\footnote{氢的跃迁矩阵元和跃迁概率的数值可以在下列书中找到: H. A. Bethe, E. E. Salpeter, Handbuch der Physik 35, 88–436, Springer, Berlin, 1957.}.
+
+为引用方便, 下面列出一些在特殊情形下, 由 \eqref{eq:52.3} 式得到的表示式 (l 值用光谱符号 \(s, p, d, \cdots\) 表示):
+\begin{equation*}\archiveformula{\begin{array}{r l} & {| \langle 1 s \| r \| n p \rangle |^{2} = \frac{2^{8} n^{7} (n - 1)^{2 n - 5}}{(n + 1)^{2 n + 5}},} \\ & {| \langle 2 s \| r \| n p \rangle |^{2} = \frac{2^{17} n^{7} (n^{2} - 1) (n - 2)^{2 n - 6}}{(n + 2)^{2 n + 6}},} \\ & {| \langle 2 p \| r \| n d \rangle |^{2} = \frac{2^{19} n^{9} (n^{2} - 1) (n - 2)^{2 n - 7}}{3 (n + 2)^{2 n + 7}},} \\ & {| \langle 2 p \| r \| n s \rangle |^{2} = \frac{2^{15} n^{9} (n - 2)^{2 n - 6}}{3 (n + 2)^{2 n + 6}}.} \end{array}}\tag{52.4}\label{eq:52.4}\end{equation*}
+
+\eqref{eq:52.3} 式不适用于主量子数 \(n\) 不变的跃迁 (能级的精细结构组分之间的跃迁). 为了在此情形下 \((n = n')\) 进行积分, 我们将径向函数表示成广义拉盖尔多项式:
+\begin{equation*}\archiveformula{R_{n l} = - \frac{2}{n^{2}} \sqrt{\frac{(n - l - 1) !}{[ (n + l) ! ]^{3}}} \mathrm{e}^{- r / n} \left(\frac{2 r}{n}\right)^{l} \mathrm{L}_{n + l}^{2 l + 1} \left(\frac{2 r}{n}\right).}\tag{52.5}\label{eq:52.5}\end{equation*}
+
+① 本节采用原子单位. 在通常的单位中, 下面所写出的坐标矩阵元的表达式应该乘以 \(\hbar^2 / me^2\) (如果是原子序数为 \(Z\) 的类氢离子, 则应乘以 \(\hbar^2 / mZe^2\) ).
+
+% Source PDF p. 212
+在积分
+\begin{equation*}\archiveformula{\int_{0}^{\infty} R_{n, l - 1} R_{n l} r^{3} \mathrm{d} r \propto \int_{0}^{\infty} \mathrm{e}^{- \rho} \rho^{2 l + 2} \mathrm{L}_{n + 1}^{2 l + 1} (\rho) \mathrm{L}_{n + l - 1}^{2 l - 1} (\rho) \mathrm{d} \rho}\end{equation*}
+
+中, 我们把其中的一个多项式用其母函数表示 (参见第三卷 §d):
+\begin{equation*}\archiveformula{\mathrm{L}_{n + 1}^{2 l + 1} (\rho) = - \frac{(n + l) !}{(n - l - 1) !} \mathrm{e}^{\rho} \rho^{- 2 l - 1} \left(\frac{\mathrm{d}}{\mathrm{d} \rho}\right)^{n - l - 1} \mathrm{e}^{- \rho} \rho^{n + l}.}\end{equation*}
+
+作 \((n - l - 1)\) 次分部积分后, 我们得到如下形式的积分:
+\begin{equation*}\archiveformula{\int_{0}^{\infty} \mathrm{e}^{- \rho} \rho^{n + l} \left(\frac{\mathrm{d}}{\mathrm{d} \rho}\right)^{n - l - 1} \rho \mathrm{L}_{n + l - 1}^{2 l - 1} (\rho) \mathrm{d} \rho ,}\end{equation*}
+在此积分中, 可将拉盖尔多项式写成其显函数形式:
+\begin{equation*}\archiveformula{\mathrm{L}_{n}^{m} (\rho) = (- 1)^{m} n! \sum_{k = 0}^{n - m} {\binom {n} {m + k}} \frac{(- \rho)^{k}}{k !}.}\end{equation*}
+
+在求和中进行微分后, 只剩下三项初等积分. 给出简单的结果为:
+\begin{equation*}\archiveformula{\langle n, l - 1 \| r \| n l \rangle = \mathrm{i} \sqrt{l} \cdot \frac{3}{2} n \sqrt{n^{2} - l^{2}}.}\tag{52.6}\label{eq:52.6}\end{equation*}
+
+积分
+\begin{equation*}\archiveformula{\int_{0}^{\infty} R_{n^{\prime}, l - 1} R_{n l} r^{3} \mathrm{d} r = \int_{0}^{\infty} \chi_{n^{\prime}, l - 1} (r \chi_{n l}) \mathrm{d} r}\end{equation*}
+
+(其中 \(\chi_{nl}=rR_{nl}\) ) 是函数 \(r\chi_{nl}\) 按照正交函数系 \(\chi_{n',l-1}(n'=1,2,\cdots)\) 展开的系数. 这些系数的模的平方和等于被展函数平方的积分\footnote{求和既可对离散谱状态进行,也可对连续谱状态进行.}. 所以
+\begin{equation*}\archiveformula{\sum_{n^{\prime}} | \langle n^{\prime}, l - 1 \| r \| n l \rangle |^{2} = l \int_{0}^{\infty} r^{2} \chi_{n l}^{2} \mathrm{d} r.}\tag{52.7}\label{eq:52.7}\end{equation*}
+
+利用态 \(nl\) 中 \(r\) 的平方平均的熟知的表示式 (参见第三卷 (36.16) 式), 我们求出如下求和法则:
+\begin{equation*}\archiveformula{\sum_{n^{\prime}} | \langle n^{\prime}, l - 1 | | r | | n l \rangle |^{2} = l \frac{n^{2}}{2} [ 5 n^{2} + 1 - 3 l (l + 1) ].}\tag{52.8}\label{eq:52.8}\end{equation*}
+
+在给定 \(n, l\) 值且 \(n'\) 值较大的条件下, \(nl \to n'l'\) 的跃迁矩阵元按如下规律衰减:
+\begin{equation*}\archiveformula{| \langle n^{\prime} l^{\prime} | | r | | n l \rangle |^{2} \propto \frac{3}{n^{\prime 3}},}\tag{52.9}\label{eq:52.9}\end{equation*}
+
+这既可以从特殊表示式 \eqref{eq:52.4} 看出, 也可以从一般公式 \eqref{eq:52.3} 看出来. 这个结果是理所当然的: 当 \(n'\) 值较大时, 库仑能级 \(E' = -1/2{n'}^2\) 的分布几乎是连续的, 跃迁到间隔 \(\mathrm{d}E'\) 内的能级上的跃迁概率和这些能级的分布密度成正比, 而能级的分布密度又正比于 \({n'}^{-3}\).
+
+% Source PDF p. 213
+我们知道, 氢中的斯塔克效应是独特的 (见第三卷 §77): 能级分裂和电场的一次幂成正比. 这里假定场足够弱可应用微扰论, 但又能使能级分裂比精细结构要大. 在这种条件下, 角动量的大小一般是不守恒的, 能级将按照抛物线量子数 \(n_1, n_2, m\) 分类. 磁量子数 \(m\) 仍然用来确定轨道角动量在 \(z\) 轴 (场的方向) 上的分量, 当忽略自旋轨道相互作用时, 这个分量是守恒的. 因此, 对磁量子数 \(m\) 仍有通常的选择定则
+\begin{equation*}\archiveformula{m^{\prime} - m = 0, \pm 1.}\tag{52.10}\label{eq:52.10}\end{equation*}
+
+对 \(n_1\) 与 \(n_2\) 的改变则没有限制.
+
+偶极矩的矩阵元在抛物坐标系中还可以解析地计算. 但是, 所得到的公式很繁, 这里就不给出了①.

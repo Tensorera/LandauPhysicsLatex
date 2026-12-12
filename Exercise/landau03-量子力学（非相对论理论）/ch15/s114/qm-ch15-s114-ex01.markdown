@@ -1,0 +1,77 @@
+## 题面
+
+> [中文第 3 卷 · §114 · 第 1 题 · 原书 PDF 第 441 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch15-ex-s114-problems.tex) / [英文第 3 卷 · §114 · 第 1 题 · 原书 PDF 第 485 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch15-ex-s114-problems.tex)
+
+一个自旋为 $\tfrac12$ 的中性粒子处在均匀磁场中。磁场的方向恒定，大小按任意给定的规律 $H=H(t)$ 随时间变化。求粒子的自旋波函数。
+
+## 解答
+
+### 解题思路
+
+沿磁场方向选取量子化轴。磁场大小的变化只改变两个自旋投影态的能量，因此可以分别积分两个分量的薛定谔方程。
+
+### 沿磁场方向展开自旋波函数
+
+取磁场方向为 $z$ 轴，令 $\hat{\boldsymbol s}$ 为以 $\hbar$ 为单位的自旋算符，并用带符号的 $\mu$ 表示 $s_z=+\tfrac12$ 时磁矩的 $z$ 分量。自旋哈密顿量为
+
+$$
+\hat{\mathcal H}(t)
+=-2\mu H(t)\hat s_z
+=-\mu H(t)\sigma_z,
+\qquad
+\sigma_z=\begin{pmatrix}1&0\\0&-1\end{pmatrix}.
+$$
+
+在 $\hat s_z$ 的本征基底中，旋量 $\psi=(\psi^1,\psi^2)^{\mathsf T}$ 的两个分量满足
+
+$$
+i\hbar\dot\psi^1=-\mu H(t)\psi^1,
+\qquad
+i\hbar\dot\psi^2=+\mu H(t)\psi^2.
+$$
+
+设初始时刻为 $t_0$，初态为 $(c_1,c_2)^{\mathsf T}$。直接积分得
+
+$$
+\boxed{
+\psi(t)=
+\begin{pmatrix}
+c_1e^{i\Phi(t)}\\
+c_2e^{-i\Phi(t)}
+\end{pmatrix},
+\qquad
+\Phi(t)=\frac{\mu}{\hbar}\int_{t_0}^{t} H(t')\,dt',
+\qquad
+|c_1|^2+|c_2|^2=1.
+}
+$$
+
+$\mu H$ 具有能量量纲，故 $\Phi$ 无量纲。两个自旋投影的概率分别保持为 $|c_1|^2$ 和 $|c_2|^2$，第一分量相对于第二分量的相位增加 $2\Phi(t)$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The wave function is a spinor $\psi^{\nu}$ satisfying the wave equation
+
+$$
+i \hbar \hat {c} \psi^ {*} \hat {c} t = - 2 \mu \mathbf {H}. \S \psi^ {*}\tag{1}
+$$
+
+Taking the direction of the field as the z-axis, we can write this equation in spinor components:
+
+$$
+i \hbar \hat {c} \psi^ {1} \partial t = - \mu H \psi^ {1}, \quad i \hbar \hat {c} \psi^ {2} / \partial t = \mu H \psi^ {2}
+$$
+
+Hence
+
+$$
+\psi^ {1} = c _ {1} e ^ {(i \mu / \hbar) \int H a t}, \quad \psi^ {2} = c _ {2} e ^ {- (i \mu / \hbar) \int H a t}.
+$$
+
+The constants $c_{1}, c_{2}$ must be determined from the initial conditions and from the normalization condition $|\psi^{1}|^{2} + |\psi^{2}|^{2} = 1$
+
+[Source: Quantum Mechanics, §114, Problem 1, English PDF p. 485.]
+
+---

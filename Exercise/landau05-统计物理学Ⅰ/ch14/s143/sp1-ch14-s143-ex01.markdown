@@ -1,0 +1,84 @@
+## 题面
+
+> [中文第 5 卷 · §143 · 第 1 题 · 原书 PDF 第 408 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch14-ex-s143-problems.tex) / [英文第 5 卷 · §143 · 第 1 题 · 原书 PDF 第 473 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch14-ex-s143-problems.tex)
+
+求溶液发生二级相变时，定压热容的跃变与溶解热的跃变之间的关系。（И. М. 栗弗席兹，1950 年）
+
+## 解答
+
+### 解题思路
+
+单个溶质分子的溶解热由溶液焓对溶质分子数的偏导数给出，它的跃变涉及吉布斯自由能的混合二阶导数。沿定压相变线对熵连续的条件求导，就能把这个混合导数与决定热容的温度二阶导数联系起来。
+
+### 将两种跃变写成自由能的导数
+
+设 $N$ 为固定的溶剂分子数，$n$ 为溶质分子数，取浓度变量 $c=n/N$。记溶液的总吉布斯自由能为 $\Phi$，总焓为 $W$，并用 $\Delta$ 表示在同一相变点两侧的差，始终采用同一相减顺序。下标 $T,n$ 表示在 $P,N$ 固定时相应的偏导数。
+
+以纯溶质的单分子焓 $w'_0$ 为参照，单个溶质分子的溶解热为
+
+$$
+q=W_n-w'_0,
+\qquad
+W=\Phi-T\Phi_T.
+$$
+
+纯溶质的参照焓跨越溶液的相变线时连续。二级相变时溶质的化学势 $\mu'=\Phi_n$ 也连续，故
+
+$$
+\Delta q=\Delta\Phi_n-T_c\Delta\Phi_{nT}
+=-T_c\Delta\Phi_{nT}.
+$$
+
+同样，由 $S=-\Phi_T$ 可得溶液总定压热容的跃变
+
+$$
+\Delta C_p
+=T_c\Delta\left(\frac{\partial S}{\partial T}\right)_{P,N,n}
+=-T_c\Delta\Phi_{TT}.
+$$
+
+### 沿相变线求导
+
+固定 $P$，在整条相变线 $T=T_c(c)$ 上都有 $\Delta\Phi_T=0$。利用 $\mathrm dn/\mathrm dc=N$，对这一等式求全导数，得到
+
+$$
+0=\frac{\mathrm d}{\mathrm dc}\Delta\Phi_T
+=\frac{\mathrm dT_c}{\mathrm dc}\Delta\Phi_{TT}
++N\Delta\Phi_{Tn}.
+$$
+
+乘以 $-T_c$ 并代入两个跃变的表达式，即得
+
+$$
+\boxed{
+N\Delta q=\left(\frac{\mathrm dT_c}{\mathrm dc}\right)_P\Delta C_p
+}.
+$$
+
+若把热容按每个溶剂分子归一化，右边使用 $\Delta(C_p/N)$ 即可直接得到 $\Delta q$。上述推导适用于任意浓度。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The heat of solution per molecule of solute is given by $q = \partial W / \partial n - w_0'$ , where $W$ is the heat function of the solution and $w_0'$ the heat function per particle of the pure solute. Since $w_0'$ is not affected by the phase transition in solution, we have for the discontinuity of $q$
+
+$$
+\Delta q = \Delta (\partial W / \partial n) = \Delta \frac {\partial}{\partial n} \left(\Phi - T \frac {\partial \Phi}{\partial T}\right) = - T \Delta (\partial^ {2} \Phi / \partial n \partial T),
+$$
+
+where we have used the fact that the chemical potential $\mu' = \partial\Phi/\partial n$ is continuous at the transition. On the other hand, differentiation of the equation $\Delta(\partial\Phi/\partial T) = 0$ (continuity of entropy) along the curve of the transition temperature as a function of the concentration c at constant pressure gives
+
+$$
+\frac {\mathrm{d} T _ {c}}{\mathrm{d} c} \varDelta \frac {\partial^ {2} \varPhi}{\partial T ^ {2}} + N \varDelta \frac {\partial^ {2} \varPhi}{\partial n \partial T} = 0.
+$$
+
+Hence we have the required relation
+
+$$
+N \Delta q = (\mathrm{d} T _ {c} / \mathrm{d} c) \Delta C _ {p}.
+$$
+
+We may note that in the derivation of this relation no assumption has been made concerning the concentration of the solution.
+
+---

@@ -1,0 +1,67 @@
+\setcounter{section}{65}\section{Debye's interpolation formula}\label{sec:66}
+
+% Source PDF p. 216
+Thus in both the limiting cases of low and high temperatures it is possible to make a sufficiently complete calculation of the thermodynamic quantities for a solid. In the intermediate temperature range, such a calculation in a general form is impossible, since the sum over frequencies in \eqref{eq:64.1} depends considerably on the actual frequency distribution over the whole spectrum of vibrations of the body concerned.
+
+It is therefore of interest to construct a single interpolation formula giving the correct values of the thermodynamic quantities in the two limiting cases. More than one such formula can be found, of course, but we should expect that a reasonable interpolation formula will give at least a qualitatively correct description of the behaviour of the body throughout the intermediate range.
+
+The form of the thermodynamic quantities for a solid at low temperatures is given by the distribution \eqref{eq:64.4} of the frequencies in the vibration spectrum.
+
+† This correction is usually negative (corresponding to positive A in \eqref{eq:65.11}).
+
+% Source PDF p. 217
+At high temperatures it is important that all the 3Nv vibrations are excited. To construct the required interpolation formula, therefore, it is reasonable to start from a model in which the law \eqref{eq:64.4} (which in reality is valid only at low frequencies) governs the frequency distribution over the whole vibration spectrum, the spectrum beginning at \(\omega = 0\) and terminating at some finite frequency \(\omega_{m}\) determined by the condition that the total number of vibrations is equal to the correct value 3Nv:
+\begin{equation*}\archiveformula{\frac{3 V}{2 \pi^{2} \bar{u}^{3}} \int_{0}^{\omega_{m}} \omega^{2} d \omega = \frac{V \omega_{m}^{3}}{2 \pi^{2} \bar{u}^{3}} = 3 N v,}\end{equation*}
+whence
+\begin{equation*}\archiveformula{\omega_{m} = \bar{u} (6 \pi^{2} N v / V)^{1 / 3}.}\tag{66.1}\label{eq:66.1}\end{equation*}
+
+Thus the frequency distribution in this model is given by the formula
+\begin{equation*}\archiveformula{9 N \nu \omega^{2} \mathrm{d} \omega / \omega_{m}^{3} \quad (\omega <   \omega_{m})}\tag{66.2}\label{eq:66.2}\end{equation*}
+for the number of vibrations with frequencies in the interval \(d\omega\) (here \(\bar{u}\) has been expressed in terms of \(\omega_{m}\) ).
+
+Changing from the sum in \eqref{eq:64.1} to an integral, we now have
+\begin{equation*}\archiveformula{F = N \varepsilon_{0} + T \cdot \frac{9 N \nu}{\omega_{m}^{3}} \int_{0}^{\omega_{m}} \omega^{2} \log (1 - e^{- \hbar \omega / T}) d \omega .}\end{equation*}
+
+The Debye temperature or characteristic temperature \(\Theta\) of the body is defined by
+\begin{equation*}\archiveformula{\Theta = \hbar \omega_{m}}\tag{66.3}\label{eq:66.3}\end{equation*}
+
+(and is, of course, dependent on the density of the body). Then
+\begin{equation*}\archiveformula{F = N \varepsilon_{0} + 9 N \nu T (T / \Theta)^{3} \int_{0}^{\Theta / T} z^{2} \log (1 - e^{- z}) \mathrm{d} z.}\tag{66.4}\label{eq:66.4}\end{equation*}
+
+Integrating by parts and using the Debye function
+\begin{equation*}\archiveformula{D (x) = \frac{3}{x^{3}} \int_{0}^{x} \frac{z^{3} \mathrm{d} z}{e^{z} - 1},}\tag{66.5}\label{eq:66.5}\end{equation*}
+we can rewrite this formula as
+\begin{equation*}\archiveformula{F = N \varepsilon_{0} + N \nu T [ 3 \log (1 - e^{- \theta / T}) - D (\Theta / T) ].}\tag{66.6}\label{eq:66.6}\end{equation*}
+
+% Source PDF p. 218
+Hence the energy \(E = F - T\partial F / \partial T\) is
+\begin{equation*}\archiveformula{E = N \varepsilon_{0} + 3 N v T D (\Theta / T)}\tag{66.7}\label{eq:66.7}\end{equation*}
+and the specific heat is
+\begin{equation*}\archiveformula{C = 3 N v \{D (\Theta / T) - (\Theta / T) D^{\prime} (\Theta / T) \}.}\tag{66.8}\label{eq:66.8}\end{equation*}
+
+Figure 8 shows a graph of C/3Nv as a function of T/\(Θ\).
+
+\archiveimage{0.586}{p0218-0997.jpg}
+
+Formulae \eqref{eq:66.6}–\eqref{eq:66.8} are the required interpolation formulae for the thermodynamic quantities for a solid (P. Debye, 1912).
+
+It is easy to see that in both limiting cases these formulae in fact give the correct results. For \(T \ll \Theta\) (low temperatures) the argument \(\Theta / T\) of the Debye function is large. In a first approximation we can replace \(x\) by \(\infty\) in the upper limit of the integral in the definition \eqref{eq:66.5} of \(D(x)\); the resulting definite integral is \(\pi^4 / 15\), and so †
+\begin{equation*}\archiveformula{D (x) \cong \pi^{4} / 5 x^{3} \quad (x \gg 1).}\end{equation*}
+
+Substituting this in \eqref{eq:66.8}, we obtain
+\begin{equation*}\archiveformula{C = (12 N \nu \pi^{4} / 5) (T / \Theta)^{3},}\tag{66.9}\label{eq:66.9}\end{equation*}
+which is the same as \eqref{eq:64.9}. At high temperatures \((T \gg \Theta)\) the argument of the Debye function is small; for \(x \ll 1\) we have \(D(x) \cong 1\) to a first approx-
+
+† Replacing \(\int_{0}^{x}\) by \(\int_{0}^{\infty} -\int_{x}^{\infty}\), expanding \((e^{x}-1)^{-1}\) in the second integrand in powers of \(e^{-x}\), and integrating term by term, we find that, for \(x \gg 1\),
+\begin{equation*}\archiveformula{D (x) = \frac{\pi^{4}}{5 x^{3}} - 3 e^{- x} \{1 + O (1 / x) \}.}\end{equation*}
+
+The value given in the text is therefore correct to within exponentially small terms.
+
+% Source PDF p. 219
+imation, † and \eqref{eq:66.8} gives C = 3Nv, again in full agreement with the previous result \eqref{eq:65.5}. ‡
+
+It is useful to point out that the actual form of the function \(D(x)\) is such that the criterion of applicability of the limiting expressions for the specific heat is the relative magnitude of \(T\) and \(\frac{1}{4}\Theta\): the specific heat may be regarded as constant for \(T \gg \frac{1}{4}\Theta\) and proportional to \(T^3\) for \(T \ll \frac{1}{4}\Theta\).
+
+According to Debye's formula, the specific heat is some universal function of the ratio \(\Theta / T\). In other words, according to this formula, the specific heats of bodies must be the same if the bodies are in corresponding states, i.e. have the same value of \(\Theta / T\).
+
+Debye's formula gives a good description of the variation of specific heat with temperature (as far as can be expected from an interpolation formula) only for certain substances with simple crystal lattices: most of the elements, and some simple compounds such as the halides. It is inapplicable in practice to substances of more complex structure; this is quite reasonable, since in such substances the vibration spectrum is extremely complicated.

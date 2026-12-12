@@ -1,0 +1,85 @@
+\setcounter{section}{90}\section{The Matsubara susceptibility}\label{sec:91}
+
+% Source PDF p. 400
+The study of the behaviour of various systems in a weak alternating external field usually amounts to the calculation of the appropriate generalized susceptibilities. In this section we shall derive expressions relating the generalized susceptibility to an auxiliary quantity which may be calculated by means of the Matsubara diagram technique; this opens the way to the use of such a technique to study the transport properties of various systems (A. A. Abrikosov, I. E. Dzyaloshinskii and L. P. Gor'kov, 1962).
+
+The generalized susceptibility \(\alpha(\omega)\) is defined as follows (SP 1, §123). Let the external action on the system be described by the inclusion in the Hamiltonian of a perturbing operator
+\begin{equation*}\archiveformula{\hat{V} (t) = - \hat{x} f (t),}\tag{91.1}\label{eq:91.1}\end{equation*}
+where \(\bar{x}\) is the Schrödinger (time-independent) operator of some physical quantity describing the system, and the perturbing generalized force \(f(t)\) is a given function of time; we assume that the mean value of x is zero in the absence of the external action. Then, in the first approximation with respect to f, there is a linear relation between the Fourier components of the mean value \(\bar{x}(t)\) and the force \(f(t)\), and the generalized susceptibility is the coefficient in this relation:
+\begin{equation*}\archiveformula{\bar{x}_{\omega} = \alpha (\omega) f_{\omega},}\tag{91.2}\label{eq:91.2}\end{equation*}
+
+According to the Kubo formula (SP 1, §126), the function \(\alpha(\omega)\) can be expressed in the operator form
+\begin{equation*}\archiveformula{\alpha (\omega) = \mathrm{i} \int_{0}^{\infty} e^{\mathrm{i} \omega t} \langle \hat{x}_{0} (t) \hat{x}_{0} (0) - \hat{x}_{0} (0) \hat{x}_{0} (t) \rangle d t,}\tag{91.3}\label{eq:91.3}\end{equation*}
+where \(\hat{x}_{0}(t)\) is the Heisenberg operator defined in terms of the unperturbed Hamiltonian of the system (indicated by the subscript 0), and the averaging is over the specified unperturbed stationary state of the system, or over the Gibbs distribution with the unperturbed Hamiltonian. †
+
+† Throughout this chapter we take \(\hbar = 1\).
+
+% Source PDF p. 401
+Let us now consider, purely formally, a system obeying the “Matsubara” equations of motion, which differ from the actual equations by the change of the time \(t \rightarrow -i\tau\); the new variable \(\tau\) takes values in the finite range
+\begin{equation*}\archiveformula{- 1 / T \leqslant \tau \leqslant 1 / T.}\tag{91.4}\label{eq:91.4}\end{equation*}
+
+Let this system be subjected to a perturbation
+\begin{equation*}\archiveformula{\hat{V} (\tau) = - \hat{x} f (\tau).}\tag{91.5}\label{eq:91.5}\end{equation*}
+
+The mean value \(\bar{x}\) will then also be a function of \(\tau\). We expand the function \(f(\tau)\) in Fourier series on the range \eqref{eq:91.4}:
+\begin{equation*}\archiveformula{f (\tau) = \sum_{s = x}^{z} f_{x} e^{- i \zeta_{s} \tau}, \quad \zeta_{s} = 2 \pi s T,}\tag{91.6}\label{eq:91.6}\end{equation*}
+and the function \(\bar{x}(\tau)\) similarly. † The Matsubara susceptibility is defined as the coefficient of proportionality between the components of the two expansions:
+\begin{equation*}\archiveformula{\bar{x}_{s} = \alpha_{M} (\zeta_{s}) f_{v}.}\tag{91.7}\label{eq:91.7}\end{equation*}
+
+Our aim is now, firstly, to obtain for \(\alpha_{M}(\zeta_{s})\) a formula analogous to \eqref{eq:91.3} and, secondly, to find a relation between \(\alpha_{M}(\zeta_{s})\) and the function \(\alpha(\omega)\) which is sought. For the first task, let \(\hat{H}\) be the unperturbed Hamiltonian of the system. The "exact" Matsubara operator of \(x\) is calculated as ‡
+\begin{equation*}\archiveformula{\hat{x}^{M} (\tau) = \hat{\sigma}^{- 1} (\tau , 0) \hat{x}_{0}^{M} (\tau) \hat{\sigma} (\tau , 0),}\tag{91.8}\label{eq:91.8}\end{equation*}
+where \(\hat{\sigma}\) is the Matsubara S-matrix:
+\begin{equation*}\archiveformula{\hat{\sigma} (\tau , 0) = \mathrm{T}_{\tau} \exp \left\{- \int_{0}^{\tau} \hat{V}_{0}^{M} \left(\tau^{\prime}\right) d \tau^{\prime} \right\},}\tag{91.9}\label{eq:91.9}\end{equation*}
+and the subscript 0 denotes operators in the Matsubara "interaction representation":§
+\begin{equation*}\archiveformula{\hat{x}_{0}^{M} (\tau) = \exp (\tau \hat{H}_{0}) \hat{x} \exp (- \tau \hat{H}_{0})}\tag{91.10}\label{eq:91.10}\end{equation*}
+and similarly for \(\hat{V}_0^M (\tau)\). In first-order perturbation theory, the expression \eqref{eq:91.9} reduces to
+\begin{equation*}\archiveformula{\hat{\sigma} (\tau , 0) \approx 1 - \int_{0}^{\tau} \hat{V}_{0}^{M} (\tau^{\prime}) d \tau^{\prime}.}\tag{91.11}\label{eq:91.11}\end{equation*}
+
+\archivenote{For \(x\), which has a classical limit, we must use the technique corresponding to Bose statistics; the expansion \eqref{eq:91.6} is then made in terms of "even frequencies" \(\zeta\).}
+
+\archivenote{\(\ddagger\) All the concepts and formulae used below may be found in SP 2, §38.}
+
+\archivenote{§ Formula \eqref{eq:91.8} is valid even when the initial operator \(\dot{V}(\tau)\) depends explicitly on \(\tau\), although this has not been implied in the derivation given in SP 2, §38.}
+
+% Source PDF p. 402
+The value averaged over the Gibbs distribution is
+\begin{equation*}\archiveformula{\bar{x} (\tau) = \operatorname{tr} \left\{e^{\hat{H} / T} \hat{x}^{M} (\tau) \right\}.}\tag{91.12}\label{eq:91.12}\end{equation*}
+
+According to SP 2 (38.6), we have
+\begin{equation*}\archiveformula{\begin{array}{r l} e^{- \hat{H}_{0} T} & = e^{- \hat{H}_{0} T} \hat{\sigma} (1 / T, 0) \\ & \approx e^{- \hat{H}_{0} T} \left(1 - \int_{0}^{t T} \hat{V}_{0}^{M} (\tau^{\prime}) d \tau^{\prime}\right), \end{array}}\end{equation*}
+and by \eqref{eq:91.8} and \eqref{eq:91.11}
+\begin{equation*}\archiveformula{\hat{x}^{M} (\tau) \approx \hat{x}_{0}^{M} (\tau) - \int_{0}^{\tau} \left\{\hat{x}_{0}^{M} (\tau) \hat{V}_{0}^{M} (\tau^{\prime}) - \hat{V}_{0}^{M} (\tau^{\prime}) \hat{x}_{0}^{M} (\tau) \right\} d \tau^{\prime}.}\end{equation*}
+
+Substitution of these expressions in \eqref{eq:91.12} gives with the same accuracy
+\begin{equation*}\archiveformula{\begin{array}{r} \bar{x} (\tau) = \mathrm{tr} \bigg \{e^{- \hat{H}_{0} t T} \bigg[ \int_{0}^{\tau} [ \hat{V}_{0}^{M} (\tau^{\prime}) \hat{x}_{0}^{M} (\tau) - \hat{x}_{0}^{M} (\tau) \hat{V}_{0}^{M} (\tau^{\prime}) ] d \tau^{\prime} \\ - \int_{0}^{U T} \hat{V}_{0}^{M} (\tau^{\prime}) \hat{x}_{0} (\tau) d \tau^{\prime} \bigg ] \bigg \}. \end{array}}\end{equation*}
+
+In the first integral, the variable \(\tau^{\prime}<\tau\); in the second, we divide the range of integration into those from 0 to \(\tau\) and from \(\tau\) to 1/T. After cancelling, and substituting for \(\hat{V}_{0}(\tau)\) from \eqref{eq:91.5}, we see that the result may be written
+\begin{equation*}\archiveformula{\bar{\tau} (\tau) = \int_{0}^{1 / T} f (\tau^{\prime}) \langle \mathrm{T}_{\tau} \hat{x}_{0}^{M} (\tau) \hat{x}_{0}^{M} (\tau^{\prime}) \rangle d \tau^{\prime};}\tag{91.13}\label{eq:91.13}\end{equation*}
+the operator \(T_{\tau}\) of chronological ordering with respect to \(\tau\) places the factors in order of increasing \(\tau\) from right to left, without changing the sign of the product. The averaging in \eqref{eq:91.13} is over the Gibbs distribution with the Hamiltonian \(\hat{H}_0\). The result of the averaging depends only on the difference \(\tau - \tau'\). Finally, putting \(f(\tau')\) in the form of the Fourier expansion \eqref{eq:91.6}, we obtain the required formula for the Matsubara susceptibility:
+\begin{equation*}\archiveformula{\alpha_{M} (\zeta_{s}) = \int_{0}^{1 / T} e^{i \zeta_{s} \tau} \langle \mathbf{T}_{\tau} \hat{x}_{0}^{M} (\tau) \hat{x}_{0}^{M} (0) \rangle d \tau .}\tag{91.14}\label{eq:91.14}\end{equation*}
+
+We see that \(\alpha_{M}(\zeta_{s})\) is expressed in terms of the Fourier component of the Matsubara Green's function constructed from the operators \(\hat{x}\); cf. the definition in SP 2 (37.2). Note the difference from formula \eqref{eq:91.3} for \(\alpha(\omega)\), which contains the retarded (with respect to the time \(t\) ) commutator, not the chronological product.
+
+To deal with the second part of the problem, that is, to find the relation between the functions \(\alpha (\omega)\) and \(\alpha_{M}(\zeta_{\lambda})\), we must start from \eqref{eq:91.3} and \eqref{eq:91.1}, and express these functions in terms of the matrix elements of the operator \(\hat{x}\). We shall not give the relevant calculations here, since they are practically identical with earlier similar ones (SP 1, §126; SP 2, §\hyperref[sec:36]{\S~36}, 37), but simply give the result:
+% Source PDF p. 403
+\begin{equation*}\archiveformula{\alpha (\omega) = \sum_{m, n} e^{- E_{n} / T} \frac{\left| X_{m n} \right|^{2}}{\omega - \omega_{m n} + i 0} (1 - e^{- \omega_{m n} / T}),}\tag{91.15}\label{eq:91.15}\end{equation*}
+\begin{equation*}\archiveformula{\alpha_{M} (\zeta_{s}) = \sum_{m, n} e^{- E_{n} / T} \frac{\left| X_{m n} \right|^{2}}{i \zeta_{s} - \omega_{m n}} (1 - e^{- \omega_{m n} / T}).}\tag{91.16}\label{eq:91.16}\end{equation*}
+
+Here the \(x_{mn}\) are the matrix elements of the Schrödinger operator \(\hat{x}\) with respect to the stationary states of the system, and \(\omega_{mn}=E_{m}-E_{n}\). Comparison of the two expressions shows that
+\begin{equation*}\archiveformula{\alpha_{M} (\zeta_{s}) = \alpha (i \zeta_{s}), \quad \zeta_{s} > 0.}\tag{91.17}\label{eq:91.17}\end{equation*}
+
+Since the generalized susceptibility \(\alpha (\omega)\) is real on the positive half of the imaginary \(\omega\) -axis, the function \(\alpha_{M}(\zeta_{s})\) is real when \(\zeta_{s} > 0\). It is seen from \eqref{eq:91.16} that \(\alpha_{M}(-\zeta_{s}) = \alpha_{M}^{*}(\zeta_{s})\). Thus \(\alpha_{M}(\zeta_{s})\) is a real even function of \(\zeta_{s}\), expressed in terms of \(\alpha (\omega)\) by
+\begin{equation*}\archiveformula{\alpha_{M} (\zeta_{s}) = \alpha (i | \zeta_{s} |).}\tag{91.18}\label{eq:91.18}\end{equation*}
+
+This gives the required relation. To determine \(\alpha(\omega)\), we must construct a function that is analytic in the upper half of the \(\omega\) -plane, whose values at discrete points \(\omega = i\zeta_s\) on the positive half of the imaginary axis are equal to \(\alpha_M(\zeta_s)\); this will give the required generalized susceptibility.
+
+In the next chapter, the above method will be applied to the transport properties of superconductors.
+
+To conclude, we shall show that from \(\alpha(\omega)\) we can find the relaxation formula for the quantity \(x\) reaching its equilibrium value \(x=0\). To do so, we shall suppose that the initial non-equilibrium value of \(x\) is produced by a generalized force \(f(t)\) acting when \(t<0\) but not thereafter. The value of \(x(t)\) at a time \(t\) is determined by the values of \(f\) throughout the preceding time:
+\begin{equation*}\archiveformula{x (t) = \int_{- \alpha}^{t} \alpha (t - t^{\prime}) f (t^{\prime}) d t^{\prime},}\end{equation*}
+the function \(\alpha(t)\) being related to the generalized susceptibility by the inverse Fourier transformation
+\begin{equation*}\archiveformula{\alpha (t) = \int_{- \infty}^{\infty} \alpha (\omega) e^{- \omega t} d \omega / 2 \pi ;}\end{equation*}
+cf. SP 1, §123. If \(f = 0\) when \(t > 0\), then
+\begin{equation*}\archiveformula{x (t) = \int_{- \infty}^{0} \alpha (t - t^{\prime}) f (t^{\prime}) d t^{\prime}}\end{equation*}
+
+The behaviour of \(x(t)\) for large \(t\) is determined by the asymptotic form of \(\alpha(t)\) as \(t \to \infty\). The latter in turn is determined by the singularity of \(\alpha(\omega)\) that is in the lower half-plane and closest to the real axis. In particular, the relaxation of x by a simple exponential law \(x \propto e^{-i/\tau}\) with relaxation time \(\tau\) corresponds to a simple pole of \(\alpha(\omega)\) at \(\omega = -i/\tau\).

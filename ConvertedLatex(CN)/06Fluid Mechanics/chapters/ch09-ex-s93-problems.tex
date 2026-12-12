@@ -1,0 +1,57 @@
+\archiveproblems{习题}
+
+% Source PDF p. 417
+1. 对于在气体中传播的声波, 求方程 \eqref{eq:93.7} 中的非线性项系数 \(\alpha_{p}\).
+
+\noindent \textbf{解:} 理想 (无耗散) 流体一维运动的精确流体动力学方程为
+\begin{equation*}\archiveformula{\frac{\partial v}{\partial t} + v \frac{\partial v}{\partial x} = - \frac{1}{\rho} \frac{\partial p}{\partial x}, \quad \frac{\partial \rho}{\partial t} + \frac{\partial}{\partial x} (\rho v) = 0.}\tag{1}\end{equation*}
+
+\archivenote{② 强激波伴随着温度的显著增加. 应当把 \(l\) 理解为激波中气体的某种平均温度下的平均自由程.}
+
+\archivenote{① 对于在混合气体中传播的激波，过渡层中的扩散过程对激波厚度也有一定贡献。关于这部分贡献的计算，可以参考：Дьяков С. П. Журн. экспер. теор. физ. 1954, 27: 288.}
+
+\archivenote{还值得一提的是，即使考虑与耗散有关的激波结构，弱激波对横向调制也是稳定的（对比390页的脚注），见：Спектор М. Д. Письма в Журн. экспер. теор. физ. 1983, 35: 181 (Spektor M. D. JETP Lett. 1983, 35: 221).}
+
+% Source PDF p. 418
+我们把它们展开，并考虑到二阶小量。为此，令
+\begin{equation*}\archiveformula{p = p_{0} + p^{\prime}, \quad \rho = \rho_{0} + \frac{p^{\prime}}{c^{2}} + \frac{p^{\prime 2}}{2} \left(\frac{\partial^{2} \rho}{\partial p^{2}}\right)_{s}.}\tag{2}\end{equation*}
+
+如果把方程中的所有二阶量都化为含有乘积 \(p^{\prime}\partial p^{\prime}/\partial x\) 的同样形式, 就可以进行简化. 我们为此指出, 对于向 x 轴负方向传播的波 (传播速度为 c), 对 t 微分等价于对 x/c 微分. 这时还有 \(v=-p^{\prime}/c\rho_{0}\). 经过所有这些变换后, 我们从 (1) 和 (2) 得到以下方程:
+\begin{equation*}\archiveformula{\frac{\partial v}{\partial t} + \frac{1}{\rho} \frac{\partial p^{\prime}}{\partial x} = 0,}\tag{3}\end{equation*}
+\begin{equation*}\archiveformula{\frac{\partial v}{\partial x} + \frac{1}{\rho c^{2}} \frac{\partial p^{\prime}}{\partial t} = c \rho \left(\frac{\partial^{2} V}{\partial p^{2}}\right)_{s} p^{\prime} \frac{\partial p^{\prime}}{\partial x}}\tag{4}\end{equation*}
+
+(表示各物理量在平衡状态下的常值的下标0已经被省略); 这里还使用了等式
+\begin{equation*}\archiveformula{\left(\frac{\partial^{2} \rho}{\partial p^{2}}\right)_{s} = \frac{2}{\rho c^{4}} - \rho^{2} \left(\frac{\partial^{2} V}{\partial p^{2}}\right)_{s}}\tag{5}\end{equation*}
+
+\((V=1/\rho\) 是质量体积). 分别取方程 (3) 和 (5) 对 x 和 t 的导数, 再让它们相减, 得到
+\begin{equation*}\archiveformula{\left(\frac{1}{c} \frac{\partial}{\partial t} - \frac{\partial}{\partial x}\right) \left(\frac{1}{c} \frac{\partial}{\partial t} + \frac{\partial}{\partial x}\right) p^{\prime} = c^{2} \rho^{2} \left(\frac{\partial^{2} V}{\partial p^{2}}\right)_{s} \frac{\partial}{\partial x} \left(p^{\prime} \frac{\partial p^{\prime}}{\partial x}\right).}\end{equation*}
+
+在同样的精度下, 把这个方程左边的 \(\partial / \partial x + (1 / c) \partial / \partial t\) 改为 \(2\partial / \partial x\). 最后, 在方程两边消去对 \(x\) 的导数, 并对比所得方程和 \eqref{eq:93.7}, 就求出 \(\alpha_{p}\) 的值 \eqref{eq:93.8}.
+
+还可以直接从\eqref{eq:93.7}得到速度的方程,而不必重复与上述过程类似的计算.其实,\eqref{eq:93.7}右边的一阶项之和含有算子 \(\partial/\partial t - c\partial/\partial x\) ，而该算子应当视为一阶小量，因为在线性近似下，函数 \(p'(x,t)\) 经过它的作用即变为零．所以，在所需近似下，只要按照线性关系式 \(p' = -\rho cv\) 对\eqref{eq:93.7}中的 \(p'\) 进行代换，我们就得到函数 \(v(x,t)\) 的方程：
+\begin{equation*}\archiveformula{\frac{\partial v}{\partial t} - c \frac{\partial v}{\partial x} + \alpha_{v} v \frac{\partial v}{\partial x} = a c^{3} \frac{\partial^{2} v}{\partial x^{2}},}\tag{6}\end{equation*}
+其中
+\begin{equation*}\archiveformula{\alpha_{v} = \frac{c^{4}}{2 V^{3}} \left(\frac{\partial^{2} V}{\partial p^{2}}\right)_{s},}\end{equation*}
+
+它是无量纲量. 对于多方气体, \(\alpha_{v} = (\gamma + 1)/2\).
+
+2. 用非线性代换把伯格斯方程 (93.7a) 化为线性热传导方程的形式 (E. 霍普夫, 1950).
+
+\noindent \textbf{解：}利用代换
+\begin{equation*}\archiveformula{u (\zeta , t) = - 2 \mu \frac{\partial}{\partial \zeta} \ln \varphi (\zeta , t)}\tag{1}\end{equation*}
+
+可以把方程 (93.7a) 化为
+\begin{equation*}\archiveformula{2 \mu \frac{\partial}{\partial \zeta} \left[ \frac{1}{\varphi} \left(- \frac{\partial \varphi}{\partial t} + \mu \frac{\partial^{2} \varphi}{\partial \zeta^{2}}\right) \right] = 0}\end{equation*}
+% Source PDF p. 419
+的形式，所以
+\begin{equation*}\archiveformula{\frac{\partial \varphi}{\partial t} - \mu \frac{\partial^{2} \varphi}{\partial \zeta^{2}} = \varphi \frac{\mathrm{d} f (t)}{\mathrm{d} t},}\tag{2}\end{equation*}
+其中 \(\mathrm{df} / \mathrm{dt}\) 表示 \(t\) 的任意函数. 利用变换 \(\varphi \rightarrow \varphi e^f\) (它并不改变待求函数 \(u(\zeta, t)\) ) 可以把这个方程化为所需形式
+\begin{equation*}\archiveformula{\frac{\partial \varphi}{\partial t} = \mu \frac{\partial^{2} \varphi}{\partial \zeta^{2}}.}\tag{3}\end{equation*}
+
+在初始条件 \(\varphi (\zeta,0) = \varphi_0(\zeta)\) 下，这个方程的解由公式\eqref{eq:51.3}给出：
+\begin{equation*}\archiveformula{\varphi (\zeta , t) = \frac{1}{2 \sqrt{\pi \mu t}} \int_{- \infty}^{\infty} \varphi_{0} (\zeta^{\prime}) \exp \left[ - \frac{(\zeta - \zeta^{\prime})^{2}}{4 \mu t} \right] \mathrm{d} \zeta^{\prime}.}\tag{4}\end{equation*}
+
+初始函数 \(\varphi_0(\zeta)\) 与待求函数 \(u(\zeta, t)\) 的初始值之间的关系为
+\begin{equation*}\archiveformula{\ln \varphi_{0} (\zeta) = - \frac{1}{2 \mu} \int_{0}^{\zeta} u_{0} (\zeta) \mathrm{d} \zeta}\tag{5}\end{equation*}
+
+(可以任意选取积分下极限).

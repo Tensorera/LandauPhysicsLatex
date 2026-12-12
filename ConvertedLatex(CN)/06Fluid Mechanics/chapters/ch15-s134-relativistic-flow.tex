@@ -1,0 +1,95 @@
+\setcounter{section}{133}\section{相对论流体动力学方程}\label{sec:134}
+
+% Source PDF p. 580
+众所周知, 运动方程包含在以下方程中:
+\begin{equation*}\archiveformula{\frac{\partial T_{i}^{k}}{\partial x^{k}} = 0,}\tag{134.1}\label{eq:134.1}\end{equation*}
+
+这些方程表示张量 \(T^{ik}\) 所对应的物理系统的能量守恒定律和动量守恒定律. 利用 \(T^{ik}\) 的表达式 \eqref{eq:133.2}, 由此得到流体的运动方程, 但这时必须额外考虑粒子数守恒, 这并未包含在方程 \eqref{eq:134.1} 中. 我们强调, 能量动量张量 \eqref{eq:133.2} 不考虑任何耗散过程 (包括黏性和热传导), 所以这里讨论理想流体的运动方程.
+
+为了写出表示流体粒子数守恒的方程 (连续性方程), 我们引入四维粒子流矢量 \(n^i\), 其时间分量是粒子数密度, 而空间分量组成三维粒子流矢量. 显然, 四维矢量 \(n^i\) 应当正比于四维速度 \(u^i\), 即
+\begin{equation*}\archiveformula{n^{i} = n u^{i},}\tag{134.2}\label{eq:134.2}\end{equation*}
+式中 \(n\) 为标量. 由 \(n\) 的定义显然可知, 它是固有粒子数密度\footnote{在很高的温度下, 在物质中可能出现新的粒子, 所以每种粒子的总数会发生变化. 在这些情况下, 应当把 \(n\) 理解为表征粒子数的守恒宏观量. 例如, 如果讨论电子对的形成, 就应当把 \(n\) 理解为所有电子对都湮没以后剩下的电子数. 重子数密度是 \(n\) 的一种方便的定义 (如果还有反重子, 则认为反重子数为负). 然而, 即使在一些问题中根本无法引入系统内粒子数的任何守恒宏观特征量 (该粒子数本身由热力学平衡条件确定), 这些问题仍然属于极端相对论流体动力学的应用领域 (高速核子碰撞时产生多个其他粒子的问题即属此列). 关于这些情形下流体动力学方程的推导, 见习题2.}. 连续性方程就是四维粒子流矢量的四维散度为零:
+\begin{equation*}\archiveformula{\frac{\partial(n u^{i})}{\partial x^{i}} = 0.}\tag{134.3}\label{eq:134.3}\end{equation*}
+
+% Source PDF p. 581
+我们回到方程 \eqref{eq:134.1}. 对表达式 \eqref{eq:133.2} 进行微分, 得到
+\begin{equation*}\archiveformula{\frac{\partial T_{i}^{k}}{\partial x^{k}} = u_{i} \frac{\partial(w u^{k})}{\partial x^{k}} + w u^{k} \frac{\partial u_{i}}{\partial x^{k}} - \frac{\partial p}{\partial x^{i}} = 0.}\tag{134.4}\label{eq:134.4}\end{equation*}
+
+用 \(u^i\) 乘这个方程, 即取这个方程在四维速度方向上的投影. 因为 \(u_i u^i = 1\), 所以 \(u_i \partial u^i / \partial x^k = 0\), 于是求出
+\begin{equation*}\archiveformula{\frac{\partial(w u^{k})}{\partial x^{k}} - u^{k} \frac{\partial p}{\partial x^{k}} = 0.}\tag{134.5}\label{eq:134.5}\end{equation*}
+
+利用恒等代换 \(wu^k = nu^k (w / n)\) 和连续性方程\eqref{eq:134.3}，我们把这个方程改写为以下形式：
+\begin{equation*}\archiveformula{n u^{k} \left[ \frac{\partial}{\partial x^{k}} \frac{w}{n} - \frac{1}{n} \frac{\partial p}{\partial x^{k}} \right] = 0.}\end{equation*}
+
+根据众所周知的热力学关系式, 对于焓, 我们有
+\begin{equation*}\archiveformula{\mathrm{d} \frac{w}{n} = T \mathrm{d} \frac{\sigma}{n} + \frac{1}{n} \mathrm{d} p}\tag{134.6}\label{eq:134.6}\end{equation*}
+
+(T 是温度, \(\sigma\) 是单位固有体积的熵)\footnote{我们提醒一下, 这样的关系式仅对一定质量的物质才成立, 而不是对一定体积的物质成立 (一定体积的物质所包括的粒子数目可以是变化的). \eqref{eq:134.6} 是归结到单个粒子的焓的关系式, 而 \(1 / n\) 是归结到单个粒子的体积.}. 由此可见, 方括号中的表达式为
+\begin{equation*}\archiveformula{T \frac{\partial}{\partial x^{k}} \frac{\sigma}{n}.}\end{equation*}
+
+因此, 略去因子 \(nT\), 我们得到方程
+\begin{equation*}\archiveformula{u^{k} \frac{\partial}{\partial x^{k}} \frac{\sigma}{n} \equiv \frac{\mathrm{d}}{\mathrm{d} s} \frac{\sigma}{n} = 0,}\tag{134.7}\label{eq:134.7}\end{equation*}
+
+这表示流动是绝热的 \((\mathrm{d} / \mathrm{ds}\) 表示沿给定流体微元世界线方向的导数). 利用连续性方程\eqref{eq:134.3}, 可以把它写为等价形式:
+\begin{equation*}\archiveformula{\frac{\partial}{\partial x^{i}} (\sigma u^{i}) = 0,}\tag{134.8}\label{eq:134.8}\end{equation*}
+即熵流 \(\sigma u^i\) 的四维散度等于零.
+
+现在, 我们取方程 \eqref{eq:134.1} 在垂直于 \(u^i\) 的方向上的投影. 换言之, 取它们的组合\footnote{为方便起见, 我们写出四维速度的分量 (见第二卷 §4):}
+\begin{equation*}\archiveformula{\frac{\partial T_{i}^{k}}{\partial x^{k}} - u_{i} u^{k} \frac{\partial T_{k}^{l}}{\partial x^{l}} = 0}\end{equation*}
+
+\archivenote{\(u^i = (\gamma,\allowbreak \gamma v / c),\allowbreak u_i = (\gamma, -\gamma v / c),\)}
+
+\archivenote{这里为简明起见已经引入记号 \(\gamma = (1 - v^2 / c^2)^{-1/2}\) (限于本章).}
+
+% Source PDF p. 582
+(左侧表达式与 \(u^i\) 的标积恒为零). 经过简单的计算, 得到方程
+\begin{equation*}\archiveformula{w u^{k} \frac{\partial u_{i}}{\partial x^{k}} = \frac{\partial p}{\partial x^{i}} - u_{i} u^{k} \frac{\partial p}{\partial x^{k}}.}\tag{134.9}\label{eq:134.9}\end{equation*}
+
+这个方程的三个空间分量是欧拉方程的相对论推广 (时间分量是其他三个分量的推论).
+
+对于等熵流, 方程 \eqref{eq:134.9} 可以写为另一种形式 (类似于把非相对论情形下的欧拉方程从 \eqref{eq:2.3} 变换到 \eqref{eq:2.9}). 根据 \eqref{eq:134.6}, 当 \(\sigma / n = \mathrm{const}\) 时有
+\begin{equation*}\archiveformula{\frac{\partial p}{\partial x^{i}} = n \frac{\partial}{\partial x^{i}} \frac{w}{n},}\end{equation*}
+所以方程 \eqref{eq:134.9} 的形式变为
+\begin{equation*}\archiveformula{u^{k} \frac{\partial}{\partial x^{k}} \left(\frac{w}{n} u_{i}\right) = \frac{\partial}{\partial x^{i}} \frac{w}{n}.}\tag{134.10}\label{eq:134.10}\end{equation*}
+
+如果流动还是定常的 (所有的量都与时间无关), 则 \eqref{eq:134.10} 的空间分量给出
+\begin{equation*}\archiveformula{\gamma (\boldsymbol{v} \cdot \nabla) \left(\frac{\gamma w}{n} \boldsymbol{v}\right) + c^{2} \nabla \frac{w}{n} = 0.}\end{equation*}
+
+取该方程与 \(\pmb{v}\) 的标积, 经过简单变换就得到 \((\pmb{v} \cdot \nabla)(\gamma w / n) = 0\). 由此可知, 量
+\begin{equation*}\archiveformula{\frac{\gamma w}{n} = \mathrm{const}}\tag{134.11}\label{eq:134.11}\end{equation*}
+
+沿每一条流线都保持不变. 这是伯努利方程的相对论推广\footnote{当 \(v \ll c\) 时有 \(w / n = mc^2 + mw_{\mathrm{non-r}}\) (其中 \(w_{\mathrm{non-r}}\) 是非相对论质量焓, 即 \hyperref[sec:5]{\S~5} 中的记号 \(w\) ), 于是 \eqref{eq:134.11} 化为方程 \eqref{eq:5.3}.}.
+
+如果不假设等熵流是定常的, 则容易看出, 方程 \eqref{eq:134.10} 具有形如
+\begin{equation*}\archiveformula{\frac{w}{n} u_{i} = - \frac{\partial \varphi}{\partial x^{i}}}\tag{134.12}\label{eq:134.12}\end{equation*}
+的解, 其中 \(\varphi\) 是坐标和时间的函数. 这些解是非相对论流体动力学中的势流在相对论流体动力学中的比拟 (И.М.哈拉特尼科夫, 1954). 为了检验上述结果, 我们指出, 根据导数 \(\partial^2\varphi/\partial x^i\partial x^k\) 对角标 \(i\) 和 \(k\) 的对称性,
+\begin{equation*}\archiveformula{\frac{\partial}{\partial x^{k}} \left(\frac{w}{n} u_{i}\right) = \frac{\partial}{\partial x^{i}} \left(\frac{w}{n} u_{k}\right).}\end{equation*}
+
+取该等式与 \(u^k\) 的标积并展开右边的导数, 我们确实回到方程 \eqref{eq:134.10}. 等式 \eqref{eq:134.12} 的空间分量和时间分量给出
+\begin{equation*}\archiveformula{\gamma \frac{w}{n c} \pmb {v} = \nabla \varphi , \quad c \gamma \frac{w}{n} + \frac{\partial \varphi}{\partial t} = 0.}\end{equation*}
+
+% Source PDF p. 583
+在非相对论极限下, 第一个等式给出通常的势流条件, 而第二个等式 (在按照 \(\varphi / cm \to \varphi\) 引入相应新记号之后) 给出方程 \eqref{eq:9.3}.
+
+我们来研究具有相对论状态方程的介质中的声音传播 (在这样的介质中, 压强与包括静止能量在内的内能密度是可比的). 声波的流体动力学方程可以线性化, 这时直接从运动方程的最初形式 \eqref{eq:134.1} 出发较为方便, 而不必从与它等价的方程 \eqref{eq:134.8}, \eqref{eq:134.9} 出发. 把能量动量张量分量的表达式 \eqref{eq:133.3} 代入 \eqref{eq:134.1}, 并且处处只保留声波振幅的一阶小量, 我们得到方程组
+\begin{equation*}\archiveformula{\frac{\partial e^{\prime}}{\partial t} = - w \operatorname{div} \boldsymbol{v}, \quad \frac{w}{c^{2}} \frac{\partial \boldsymbol{v}}{\partial t} = - \nabla p^{\prime},}\tag{134.13}\label{eq:134.13}\end{equation*}
+这里用撇号表示该量在声波中的可变部分. 由此消去 v, 求出
+\begin{equation*}\archiveformula{\frac{\partial^{2} e^{\prime}}{\partial t^{2}} = c^{2} \Delta p^{\prime}.}\end{equation*}
+
+最后再写出 \(e' = (\partial e / \partial p)_{\mathrm{ad}}p'\) ，就得到 \(p'\) 的波动方程，其中声速为（本章用字母 \(u\) 表示声速）
+\begin{equation*}\archiveformula{u = c \left(\frac{\partial p}{\partial e}\right)_{\mathrm{ad}}^{1 / 2}}\tag{134.14}\label{eq:134.14}\end{equation*}
+
+(下标“ad”表明, 导数是对绝热过程取的, 即在 \(\sigma / n\) 保持不变时取导数). 这个公式与相应的非相对论表达式的区别是, 这里用 \(e / c^2\) 代替了通常的质量密度. 极端相对论状态方程为 \(p = e / 3\), 因而声速为 \(u = c / \sqrt{3}\).
+
+最后, 我们稍微讨论一下引力场不可忽略时的流体动力学方程, 即广义相对论中的流体动力学方程. 只要把方程 \eqref{eq:134.8}, \eqref{eq:134.9} 中的普通导数改为协变导数, 即可得到这些方程\footnote{这些方程在一般情况下极为复杂, 以下论文给出了其展开形式的详细写法 (通过三维度规张量表示, 即通过第二卷 §84 中的 \(\gamma_{\alpha\beta}\) 表示): Nelson R. A. Gen. Rel. Grav. 1981, 13: 569. 以下论文给出了牛顿近似之后的下一级近似下的流体动力学方程: Chandrasekhar S. Astroph. J. 1965, 142: 1488. 在以下专著中也列出了这些方程: Misner C. W., Thorne K. S., Wheeler J. A. Gravitation. San Francisco: Freeman, 1973. \hyperref[sec:39]{\S~39}.11.}:
+\begin{equation*}\archiveformula{w u^{k} u_{i; k} = \frac{\partial p}{\partial x^{i}} - u_{i} u^{k} \frac{\partial p}{\partial x^{k}}, \quad (\sigma u^{i})_{; i} = 0.}\tag{134.15}\label{eq:134.15}\end{equation*}
+
+从这些方程可以得到引力场中的力学平衡条件. 在力学平衡态下, 引力场是静止场. 可以选取一个参考系, 使物质在其中是静止的 \((u^{\alpha} = 0, u^{0} = g_{00}^{-1/2})\), 所有的量均与时间无关, 而度规张量的混合分量为零 \((g_{0\alpha} = 0)\). 于是, 方程 \eqref{eq:134.15} 的空间分量给出
+\begin{equation*}\archiveformula{w \Gamma_{\alpha 0}^{0} u^{0} u_{0} = \frac{w}{2 g_{00}} \frac{\partial g_{00}}{\partial x^{\alpha}} = - \frac{\partial p}{\partial x^{\alpha}},}\end{equation*}
+% Source PDF p. 584
+即
+\begin{equation*}\archiveformula{\frac{1}{w} \frac{\partial p}{\partial x^{\alpha}} = - \frac{1}{2} \frac{\partial}{\partial x^{\alpha}} \ln g_{00}.}\tag{134.16}\label{eq:134.16}\end{equation*}
+
+这就是所需的平衡方程. 在非相对论极限下, \(w = \rho c^2\), \(g_{00} = 1 + 2\varphi / c^2\) ( \(\varphi\) 为牛顿引力势), 方程 \eqref{eq:134.16} 变为
+\begin{equation*}\archiveformula{\nabla p = - \rho \nabla \varphi ,}\end{equation*}
+即通常的流体静力学方程.

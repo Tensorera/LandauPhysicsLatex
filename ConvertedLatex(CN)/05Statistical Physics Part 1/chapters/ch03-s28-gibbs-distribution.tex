@@ -1,0 +1,61 @@
+\setcounter{section}{27}\section{吉布斯分布}\label{sec:28}
+
+% Source PDF p. 83
+现在我们回到第一章所提出的问题:任何宏观物体作为某个大的闭合系统的微小部分(子系统),求其分布函数.解决这个问题的最方便和最普遍的方法,是基于将微正则分布应用于整个系统上.
+
+把我们感兴趣的物体从闭合系统中划分出来,并把整个系统看成由两部分即由该物体和系统的所有其余部分组成.我们把这个相对于物体的其余部分称为介质.
+
+把微正则分布\eqref{eq:6.6}写成
+\begin{equation*}\archiveformula{\mathrm{d} w = \text{\text{常数}} \cdot \delta(E + E^{\prime} - E^{(0)}) \mathrm{d} \Gamma \mathrm{d} \Gamma^{\prime},}\tag{28.1}\label{eq:28.1}\end{equation*}
+式中的 \(E, \mathrm{d}\Gamma\) 和 \(E', \mathrm{d}\Gamma'\) 分别属于物体和介质，而 \(E^{(0)}\) 是闭合系统给定的能量值；物体和介质的能量之和 \(E + E'\) 应该等于这个 \(E^{(0)}\) 值.
+
+我们的目的是求出整个系统的这样一种状态的概率 \(w_{n}\): 在这种状态下该物体处于某个确定的量子态（具有能量 \(E_{n}\) ），即处于以微观方式描述的状态。这时我们对介质的微观状态并不感兴趣，而认为介质处于某种宏观描述的状态。设 \(\Delta\Gamma'\) 是介质的宏观状态的统计权重；我们用 \(\Delta E'\) 表示在 \hyperref[sec:7]{\S~7} 中所指出的意义下与量子态间隔 \(\Delta\Gamma'\) 相对应的介质的能量间隔。
+
+在\eqref{eq:28.1}中用1代替 \(\mathrm{d}\Gamma\) ，令 \(E = E_{n}\) ，并对 \(\mathrm{d}\Gamma^{\prime}\) 进行积分就求出所寻求的概率 \(w_{n}\) ：
+\begin{equation*}\archiveformula{w_{n} = \text{\text{常数}} \cdot \int \delta(E_{n} + E^{\prime} - E^{(0)}) \mathrm{d} \Gamma^{\prime}.}\end{equation*}
+
+设 \(\Gamma'(E')\) 表示介质的能量小于或等于 \(E'\) 的量子态总数. 由于被积式只与 \(E'\) 有
+
+% Source PDF p. 84
+关,所以可以变换成对 \(dE'\) 的积分,写成
+\begin{equation*}\archiveformula{\mathrm{d} \Gamma^{\prime} = \frac{\mathrm{d} \Gamma^{\prime} (E^{\prime})}{\mathrm{d} E^{\prime}} \mathrm{d} E^{\prime}.}\end{equation*}
+
+用下式
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \Gamma^{\prime}}{\mathrm{d} E^{\prime}} = \frac{\mathrm{e}^{S^{\prime} (E^{\prime})}}{\Delta E^{\prime}},}\end{equation*}
+
+代替导数 \(\frac{\mathrm{d}\Gamma'}{\mathrm{d}E'}\) (参看 \hyperref[sec:7]{\S~7}), 其中 \(S'(E')\) 是介质的熵, 为介质能量 \(E'\) 的函数. 当然, \(\Delta E'\) 也是 \(E'\) 的函数. 因此,
+\begin{equation*}\archiveformula{w_{n} = \text{\text{常数}} \cdot \int \frac{\mathrm{e}^{s^{\prime}}}{\Delta E^{\prime}} \delta(E^{\prime} + E_{n} - E^{(0)}) \mathrm{d} E^{\prime},}\end{equation*}
+
+由于 \(\delta\) 函数的存在, 积分归结为用 \(E^{(0)} - E_n\) 代替 \(E'\), 我们就得到
+\begin{equation*}\archiveformula{w_{n} = \text{\text{常数}} \cdot \left(\frac{\mathbf{e}^{S^{\prime}}}{\Delta E^{\prime}}\right)_{E^{\prime} = E^{(0)} - E_{n}}.}\tag{28.2}\label{eq:28.2}\end{equation*}
+
+现在考虑到:由于物体很小,其能量 \(E_n\) 比 \(E^{(0)}\) 小得多.当 \(E'\) 变化不很大时, \(\Delta E'\) 这个量的变化相对来讲也很小;所以在 \(\Delta E'\) 中可以直接地令 \(E' = E^{(0)}\),于是 \(\Delta E'\) 就变为与 \(E_n\) 无关的常数了.在指数因子 \(e^{S'}\) 中,必须把 \(S'(E^{(0)} - E_n)\) 按 \(E_n\) 的幂次展开至线性项:
+\begin{equation*}\archiveformula{S^{\prime} (E^{(0)} - E_{n}) = S^{\prime} (E^{(0)}) - E_{n} \frac{\mathrm{d} S^{\prime} (E^{(0)})}{\mathrm{d} E^{(0)}},}\end{equation*}
+
+但是熵 \(S'\) 对能量的导数不是别的，而是 \(\frac{1}{T}\) ，其中 \(T\) 是系统的温度（物体与介质的温度相同，因为假定系统处于平衡状态）.
+
+于是,最后我们得到 \(w_{n}\) 的如下表示式:
+\begin{equation*}\archiveformula{w_{n} = A \exp \left(- \frac{E_{n}}{T}\right),}\tag{28.3}\label{eq:28.3}\end{equation*}
+式中 \(A\) 是与 \(E_{n}\) 无关的归一化常数. 这是统计物理学中最重要的公式之一. 它确定了任何宏观物体的统计分布, 这个宏观物体是某个大的闭合系统的比较小的一部分. 分布\eqref{eq:28.3}称为吉布斯分布或正则分布 (它是吉布斯在1901年对经典统计学研究所发现的).
+
+归一化常数 \(A\) 由条件 \(\sum w_{n} = 1\) 确定，由此得出
+\begin{equation*}\archiveformula{\frac{1}{A} = \sum_{n} \mathrm{e}^{- E_{n} / T}.}\tag{28.4}\label{eq:28.4}\end{equation*}
+
+表征该物体的任何物理量 f 的平均值都可以借助于吉布斯分布按如下公式计算：
+% Source PDF p. 85
+\begin{equation*}\archiveformula{\bar{f} = \sum_{n} w_{n} f_{n n} = \frac{\sum_{n} f_{n n} \mathrm{e}^{- E_{n} / T}}{\sum_{n} \mathrm{e}^{- E_{n} / T}}.}\tag{28.5}\label{eq:28.5}\end{equation*}
+
+在经典统计学中,对于相空间中的分布函数,可以得到与公式\eqref{eq:28.3}完全对应的表达式
+\begin{equation*}\archiveformula{\rho (p, q) = A \mathrm{e}^{- E (p, q) / T},}\tag{28.6}\label{eq:28.6}\end{equation*}
+式中 \(E(p,q)\) 是物体的能量作为它的粒子的坐标和动量的函数\footnote{为避免误解, 我们再次提醒, \(w_{n}\) (或 \(\rho\) ) 是能量的单调函数, 绝对不会在 \(E = \bar{E}\) 处具有极大值. 在 \(E = \bar{E}\) 处具有很陡的极大值的, 是按能量的分布函数, 它由 \(w_{n}\) 与 \(\frac{\mathrm{d}\Gamma(E)}{\mathrm{d}E}\) 相乘得到.}. 归一化常数 A 由如下条件决定
+\begin{equation*}\archiveformula{\int \rho \mathrm{d} p \mathrm{d} q = A \int \mathrm{e}^{- E (p, q) / T} \mathrm{d} p \mathrm{d} q = 1.}\tag{28.7}\label{eq:28.7}\end{equation*}
+
+实际上常常会遇到这样的情况:并非粒子的所有微观运动都是准经典的,只有对应于一部分自由度的运动是准经典的,而对应于其余的自由度的运动是量子的(例如,分子的平动可以是准经典的,而分子内部的原子的运动具有量子的特征).在这种情况下,物体的能级可以写成准经典的坐标和动量的函数形式: \(E_{n}=E_{n}(p,q)\),式中n表示确定“量子部分”运动的量子数的集合,对于量子部分的运动,p,q的值起参量的作用.于是吉布斯分布的公式可写成
+\begin{equation*}\archiveformula{\mathrm{d} w_{n} (p, q) = A \mathrm{e}^{- E_{n} (p, q) / T} \mathrm{d} p_{\mathrm{cl}} \mathrm{d} q_{\mathrm{cl}},}\tag{28.8}\label{eq:28.8}\end{equation*}
+式中 \(dp_{cl}dq_{cl}\) 是“准经典的”坐标与动量微分的乘积.
+
+最后,关于能够应用吉布斯分布解决问题的范围必须作如下说明.我们讲到吉布斯分布总是指子系统的统计分布,事实上也正是如此.然而,十分重要的是,这个分布也可以完全成功地用于确定闭合物体的基本统计性质.事实上,像物体的热力学量或它的各个粒子的坐标与速度的概率分布这些性质,显然与我们把物体看成是闭合的还是看成放在一个想像的恒温器中无关(\hyperref[sec:7]{\S~7}).但是,在后一种情况下,物体成为“子系统”,因而就可以把吉布斯分布直接应用于它.在应用吉布斯分布时,闭合系统与非闭合系统的差别实质上只在考虑关于物体总能量的涨落这个重要性不太大的问题时才会出现.
+
+吉布斯分布给出一个不等于零的能量平均涨落,这种涨落对处于介质中的物体具有实际意义,而对于闭合物体就是完全虚构的了,因为按照定义,这种物体的能量是常量,并不会发生涨落.
+
+吉布斯分布实质上与微正则分布差别细微,由之也可以看出(在上述意义下)应用吉布斯分布于闭合系统的可能性,而用它进行具体计算要方便得多.实际上,粗略地说,微正则分布等于承认对应于物体给定能量值的所有微观状态是等概率的. 而正则分布是“散布”在能量值的一个间隔内, 但是, 对于宏观物体来讲, 这个间隔的宽度(能量平均涨落的数量级)是极为微小的.

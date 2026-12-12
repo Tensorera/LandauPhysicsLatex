@@ -1,0 +1,97 @@
+## 题面
+
+> [中文第 3 卷 · §103 · 第 4 题 · 原书 PDF 第 393 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch13-ex-s103-problems.tex) / [英文第 3 卷 · §103 · 第 4 题 · 原书 PDF 第 434 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch13-ex-s103-problems.tex)
+
+同第 2 题，取 $J=2$。在角动量体轴投影基底中计算非对称刚性陀螺的哈密顿量矩阵元，并求其转动能级。设主轴 $\xi,\eta,\zeta$ 的转动惯量分别为 $I_A,I_B,I_C$，记 $a=1/I_A$、$b=1/I_B$、$c=1/I_C$。
+
+## 解答
+
+### 解题思路
+
+先用 $\Delta k=0,\pm2$ 把五个基矢分为偶 $k$ 和奇 $k$ 两组，再用 $k\leftrightarrow-k$ 的正负组合分块。这样只需对角化一个二阶矩阵，其余三个能量直接由一维块给出。
+
+### 矩阵元与三个一维块
+
+固定 $M$，沿用第 2 题的记号 $D_k=\langle k|\hat H|k\rangle$、$V_k=\langle k+2|\hat H|k\rangle$，以及组合态 $|k,\pm\rangle$。取 $s=a+b$、$d=a-b$。代入 $J(J+1)=6$，原 $k$ 基底中的非零矩阵元由下式给出，连同 $D_{-k}=D_k$、$V_{-k-2}=V_k$ 和厄米性即可写出全矩阵：
+
+$$
+\begin{aligned}
+D_0&=\frac32\hbar^2s,&
+D_1&=\hbar^2\left(\frac54s+\frac12c\right),&
+D_2&=\hbar^2\left(\frac12s+2c\right),\\
+V_{-1}&=\frac34\hbar^2d,&
+V_0&=\frac{\sqrt6}{4}\hbar^2d.
+\end{aligned}
+$$
+
+偶 $k$ 组中，$|2,-\rangle$ 与 $|0,+\rangle$ 的两项耦合相消。奇 $k$ 组只有 $|1,+\rangle$ 和 $|1,-\rangle$，能量分别为 $D_1+V_{-1}$ 和 $D_1-V_{-1}$。由 $C_{2\zeta}|k\rangle=(-1)^k|k\rangle$、$C_{2\xi}|k\rangle=(-1)^J|-k\rangle$，各态的能量和对称类型为
+
+| 本征态 | 对称类型 | 能量 |
+|---|---|---|
+| $|2,-\rangle$ | $B_1$ | $E_1=\hbar^2\bigl[2c+(a+b)/2\bigr]$ |
+| $|1,-\rangle$ | $B_2$ | $E_2=\hbar^2\bigl[2b+(a+c)/2\bigr]$ |
+| $|1,+\rangle$ | $B_3$ | $E_3=\hbar^2\bigl[2a+(b+c)/2\bigr]$ |
+
+### 对角化 $A$ 型二阶块
+
+$|0,+\rangle$ 和 $|2,+\rangle$ 在三个体轴二重转动下均为偶。在此基底下，非对角元为 $\sqrt2\,V_0$，故
+
+$$
+\frac{\hat H_A}{\hbar^2}
+=\begin{pmatrix}
+\frac32 s & \frac{\sqrt3}{2}d\\
+\frac{\sqrt3}{2}d & \frac12s+2c
+\end{pmatrix}.
+$$
+
+设 $e=E/\hbar^2$，久期方程为 $(\frac32s-e)(\frac12s+2c-e)-\frac34d^2=0$。两个根等于对角元的平均值 $s+c$ 加减
+
+$$
+\sqrt{\left(\frac{s-2c}{2}\right)^2+\frac34d^2}
+=\sqrt{(a+b+c)^2-3(ab+bc+ca)}.
+$$
+
+因此两个 $A$ 型能级为
+
+$$
+E_{4,5}=\hbar^2(a+b+c)
+\pm\hbar^2\sqrt{(a+b+c)^2-3(ab+bc+ca)}.
+$$
+
+记 $v=\sqrt3\,d/2$，相应波函数由系数向量 $(v,e-\frac32s)$ 归一化后与基底 $|0,+\rangle,|2,+\rangle$ 组合而成。非对称情形下 $a\ne b$，该向量对两个根均非零。若取球形陀螺极限 $a=b=c$，五个能量都趋于 $3\hbar^2a$，与 $\hat H=\hbar^2a\hat J^2/2$ 一致。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The secular equation, of the fifth degree, falls into three linear equations and one quadratic. One of the linear equations gives
+
+$$
+E _ {1} = \langle 2 - | H | 2 - \rangle = 2 h ^ {2} c + \frac {1}{2} h ^ {2} (a + b),\tag{5}
+$$
+
+a level of the type $B_{1}$ . Hence we at once conclude that there must be two other levels, of the types $B_{2}$ and $B_{3}$ :
+
+$$
+E _ {2} = 2 h ^ {2} b + \frac {1}{2} h ^ {2} (a + c), E _ {3} = 2 h ^ {2} a + \frac {1}{2} h ^ {2} (b + c).
+$$
+
+These three levels have the wave functions $\psi_{1} = \psi_{22}^{-},\psi_{2} = \psi_{21}^{-},\psi_{3} = \psi_{21}^{+}$ .
+
+The equation of the second degree is
+
+$$
+\left| \begin{array}{l l} \langle 0 + | H | 0 + \rangle - E & \langle 2 + | H | 0 + \rangle \\ \langle 2 + | H | 0 + \rangle & \langle 2 + | H ^ {\prime} 2 + \rangle - E \end{array} \right| = 0.\tag{6}
+$$
+
+Solving this, we obtain
+
+$$
+E _ {4, 5} = h ^ {2} (a + b + c) \pm h ^ {2} [ (a + b + c) ^ {2} - 3 (a b + b c + a c) ] ^ {1 / 2}\tag{7}
+$$
+
+These levels belong to the type A. The corresponding wave functions are linear combinations of $\psi_{20}^{+}$ and $\psi_{22}^{+}$ .
+
+[Source: Quantum Mechanics, §103, Problem 4, English PDF p. 434.]
+
+---

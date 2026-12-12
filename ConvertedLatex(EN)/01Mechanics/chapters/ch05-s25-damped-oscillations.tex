@@ -1,0 +1,79 @@
+\setcounter{section}{24}\section{Damped oscillations}\label{sec:25}
+
+% Source PDF p. 101
+So far we have implied that all motion takes place in a vacuum, or else that the effect of the surrounding medium on the motion may be neglected. In reality, when a body moves in a medium, the latter exerts a resistance which tends to retard the motion. The energy of the moving body is finally dissipated by being converted into heat.
+
+Motion under these conditions is no longer a purely mechanical process, and allowance must be made for the motion of the medium itself and for the internal thermal state of both the medium and the body. In particular, we cannot in general assert that the acceleration of a moving body is a function only of its co-ordinates and velocity at the instant considered; that is, there are no equations of motion in the mechanical sense. Thus the problem of the motion of a body in a medium is not one of mechanics.
+
+There exists, however, a class of cases where motion in a medium can be approximately described by including certain additional terms in the
+% Source PDF p. 102
+mechanical equations of motion. Such cases include oscillations with frequencies small compared with those of the dissipative processes in the medium. When this condition is fulfilled we may regard the body as being acted on by a force of friction which depends (for a given homogeneous medium) only on its velocity.
+
+If, in addition, this velocity is sufficiently small, then the frictional force can be expanded in powers of the velocity. The zero-order term in the expansion is zero, since no friction acts on a body at rest, and so the first nonvanishing term is proportional to the velocity. Thus the generalised frictional force \(f_{tr}\) acting on a system executing small oscillations in one dimension (co-ordinate x) may be written \(f_{tr} = -\dot{x}x\), where \(\alpha\) is a positive coefficient and the minus sign indicates that the force acts in the direction opposite to that of the velocity. Adding this force on the right-hand side of the equation of motion, we obtain (see \eqref{eq:21.4})
+\begin{equation*}\archiveformula{m \ddot{x} = - k x - \alpha \dot{x}.}\tag{25.1}\label{eq:25.1}\end{equation*}
+
+We divide this by \(m\) and put
+\begin{equation*}\archiveformula{k / m = \omega_{0}^{2}, \quad \alpha / m = 2 \lambda ;}\tag{25.2}\label{eq:25.2}\end{equation*}
+
+\(\omega_{0}\) is the frequency of free oscillations of the system in the absence of friction, and \(\lambda\) is called the damping coefficient or damping decrement.\footnote{The dimensionless product \(\lambda T\) (where \(T = 2\pi/\omega\) is the period) is called the logarithmic damping decrement.}
+
+Thus the equation is
+\begin{equation*}\archiveformula{\ddot{x} + 2 \lambda \dot{x} + \omega_{0}^{2} x = 0.}\tag{25.3}\label{eq:25.3}\end{equation*}
+
+We again seek a solution \(x = \exp(rt)\) and obtain \(r\) for the characteristic equation \(r^2 + 2\lambda r + \omega_0^2 = 0\), whence \(r_{1,2} = -\lambda \pm \sqrt{(\lambda^2 - \omega_0^2)}\). The general solution of equation \eqref{eq:25.3} is
+\begin{equation*}\archiveformula{x = c_{1} \exp (r_{1} t) + c_{2} \exp (r_{2} t).}\end{equation*}
+
+Two cases must be distinguished. If \(\lambda < \omega_{0}\), we have two complex conjugate values of r. The general solution of the equation of motion can then be written as
+\begin{equation*}\archiveformula{x = \mathrm{re} \big \{A \exp [ - \lambda t + i \sqrt{(\omega_{0}^{2} - \lambda^{2}) t} ] \big \},}\end{equation*}
+where \(A\) is an arbitrary complex constant, or as
+\begin{equation*}\archiveformula{x = a \exp (- \lambda t) \cos (\omega t + \alpha),}\tag{25.4}\label{eq:25.4}\end{equation*}
+with \(\omega = \sqrt{(\omega_0^2 - \lambda^2)}\) and \(a\) and \(\alpha\) real constants. The motion described by these formulae consists of damped oscillations. It may be regarded as being harmonic oscillations of exponentially decreasing amplitude. The rate of decrease of the amplitude is given by the exponent \(\lambda\), and the "frequency" \(\omega\) is less than that of free oscillations in the absence of friction. For \(\lambda \ll \omega_0\), the difference between \(\omega\) and \(\omega_0\) is of the second order of smallness. The decrease in frequency as a result of friction is to be expected, since friction retards motion.
+
+% Source PDF p. 103
+If \(\lambda \ll \omega_0\), the amplitude of the damped oscillation is almost unchanged during the period \(2\pi/\omega\). It is then meaningful to consider the mean values (over the period) of the squared co-ordinates and velocities, neglecting the change in \(\exp(-\lambda t)\) when taking the mean. These mean squares are evidently proportional to \(\exp(-2\lambda t)\). Hence the mean energy of the system decreases as
+\begin{equation*}\archiveformula{\vec{E} = E_{0} \exp (- 2 \lambda t),}\tag{25.5}\label{eq:25.5}\end{equation*}
+where \(E_{0}\) is the initial value of the energy.
+
+Next, let \(\lambda > \omega_0\). Then the values of \(r\) are both real and negative. The general form of the solution is
+\begin{equation*}\archiveformula{x = c_{1} \exp \{- [ \lambda - \sqrt{(\lambda^{2} - \omega_{0}^{2})} ] t \} + c_{2} \exp \{- [ \lambda + \sqrt{(\lambda^{2} - \omega_{0}^{2})} ] t \}.}\tag{25.6}\label{eq:25.6}\end{equation*}
+
+We see that in this case, which occurs when the friction is sufficiently strong, the motion consists of a decrease in \(|x|\), i.e. an asymptotic approach (as \(t \to \infty\) ) to the equilibrium position. This type of motion is called aperiodic damping.
+
+Finally, in the special case where \(\lambda = \omega_0\), the characteristic equation has the double root \(r = -\lambda\). The general solution of the differential equation is then
+\begin{equation*}\archiveformula{x = (c_{1} + c_{2} t) \exp (- \lambda t).}\tag{25.7}\label{eq:25.7}\end{equation*}
+
+This is a special case of aperiodic damping.
+
+For a system with more than one degree of freedom, the generalised frictional forces corresponding to the co-ordinates \(x_{i}\) are linear functions of the velocities, of the form
+\begin{equation*}\archiveformula{f_{\mathrm{fr}, i} = - \sum_{k} \alpha_{i k} \dot{x}_{k}.}\tag{25.8}\label{eq:25.8}\end{equation*}
+
+From purely mechanical arguments we can draw no conclusions concerning the symmetry properties of the coefficients \(\alpha_{ik}\) as regards the suffixes \(i\) and \(k\), but the methods of statistical physics\footnote{See Statistical Physics, part 1, § 121, Pergamon Press, Oxford 1980.} make it possible to demonstrate that in all cases
+\begin{equation*}\archiveformula{\alpha_{i k} = \alpha_{k i}.}\tag{25.9}\label{eq:25.9}\end{equation*}
+
+Hence the expressions \eqref{eq:25.8} can be written as the derivatives
+\begin{equation*}\archiveformula{f_{\mathrm{tr}, i} = - \partial F / \partial \dot{x}_{i}}\tag{25.10}\label{eq:25.10}\end{equation*}
+of the quadratic form
+\begin{equation*}\archiveformula{F = \frac{1}{2} \sum_{i, k} \alpha_{i k} \dot{x}_{i} \dot{x}_{k},}\tag{25.11}\label{eq:25.11}\end{equation*}
+which is called the dissipative function.
+
+The forces \eqref{eq:25.10} must be added to the right-hand side of Lagrange's equations:
+\begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} \left(\frac{\partial L}{\partial \dot{x}_{i}}\right) = \frac{\partial L}{\partial x_{i}} - \frac{\partial F}{\partial \dot{x}_{i}}.}\tag{25.12}\label{eq:25.12}\end{equation*}
+
+% Source PDF p. 104
+The dissipative function itself has an important physical significance: it gives the rate of dissipation of energy in the system. This is easily seen by calculating the time derivative of the mechanical energy of the system. We have
+\begin{equation*}\archiveformula{\begin{array}{r l} \frac{\mathrm{d} E}{\mathrm{d} t} & = \frac{\mathrm{d}}{\mathrm{d} t} \left(\sum_{i} \dot{x}_{i} \frac{\partial L}{\partial \dot{x}_{i}} - L\right) \\ & = \sum_{i} \dot{x}_{i} \left(\frac{\mathrm{d}}{\mathrm{d} t} \left[ \frac{\partial L}{\partial \dot{x}_{i}} \right] - \frac{\partial L}{\partial x_{i}}\right) \\ & = - \sum_{i} \dot{x}_{i} \frac{\partial F}{\partial \dot{x}_{i}}. \end{array}}\end{equation*}
+
+Since \(F\) is a quadratic function of the velocities, Euler's theorem on homogeneous functions shows that the sum on the right-hand side is equal to \(2F\). Thus
+\begin{equation*}\archiveformula{\mathrm{d} E / \mathrm{d} t = - 2 F,}\tag{25.13}\label{eq:25.13}\end{equation*}
+i.e. the rate of change of the energy of the system is twice the dissipative function. Since dissipative processes lead to loss of energy, it follows that F > 0, i.e. the quadratic form \eqref{eq:25.11} is positive definite.
+
+The equations of small oscillations under friction are obtained by adding the forces \eqref{eq:25.8} to the right-hand sides of equations \eqref{eq:23.5}:
+\begin{equation*}\archiveformula{\sum_{k} m_{i k} \ddot{x}_{k} + \sum_{k} k_{i k} x_{k} = - \sum_{k} \alpha_{i k} \dot{x}_{k}.}\tag{25.14}\label{eq:25.14}\end{equation*}
+
+Putting in these equations \(x_{k} = A_{k} \exp(rt)\), we obtain, on cancelling \(\exp(rt)\), a set of linear algebraic equations for the constants \(A_{k}\):
+\begin{equation*}\archiveformula{\sum_{k} (m_{i k} r^{2} + \alpha_{i k} r + k_{i k}) A_{k} = 0.}\tag{25.15}\label{eq:25.15}\end{equation*}
+
+Equating to zero their determinant, we find the characteristic equation, which determines the possible values of r:
+\begin{equation*}\archiveformula{\left| m_{i k} r^{2} + \alpha_{i k} r + k_{i k} \right| = 0.}\tag{25.16}\label{eq:25.16}\end{equation*}
+
+This is an equation in r of degree 2s. Since all the coefficients are real, its roots are either real, or complex conjugate pairs. The real roots must be negative, and the complex roots must have negative real parts, since otherwise the co-ordinates, velocities and energy of the system would increase exponentially with time, whereas dissipative forces must lead to a decrease of the energy.

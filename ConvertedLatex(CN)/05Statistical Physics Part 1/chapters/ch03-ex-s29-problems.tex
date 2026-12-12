@@ -1,0 +1,69 @@
+\archiveproblems{习题}
+
+% Source PDF p. 88
+1. 求速度绝对值的 n 次幂的平均值.
+
+\noindent \textbf{解:} 利用\eqref{eq:29.7}, 得
+\begin{equation*}\archiveformula{\langle v^{n} \rangle = 4 \pi \left(\frac{m}{2 \pi T}\right)^{3 / 2} \int_{0}^{\infty} \mathrm{e}^{- \frac{m v^{2}}{2 T}} v^{n + 2} \mathrm{d} v = \frac{2}{\sqrt{\pi}} \left(\frac{2 T}{m}\right)^{n / 2} \Gamma \left(\frac{n + 3}{2}\right).}\end{equation*}
+
+如果 \(n\) 为偶数 \((n = 2r)\) ，则
+\begin{equation*}\archiveformula{\langle v^{2 r} \rangle = \left(\frac{T}{m}\right)^{r} (2 r + 1)!!,}\end{equation*}
+
+如果 \(n = 2r + 1\) ，则
+
+\archivenote{① 我们在这里引入在应用麦克斯韦分布时经常会遇到的形如}
+
+\archivenote{\(I_{n} = \int_{0}^{\infty}\mathrm{e}^{-az^{2}}x^{n}\mathrm{d}x\)}
+
+\archivenote{的积分的值,以供参考.以 \(\alpha x^{2}=y\) 代入后,给出}
+
+\archivenote{\(I_{n} = \frac{1}{2}\alpha^{-\frac{n + 1}{2}}\int_{0}^{\infty}\mathrm{e}^{-\gamma}y^{\frac{n - 1}{2}}\mathrm{d}\gamma = \frac{1}{2}\alpha^{-\frac{n + 1}{2}}\Gamma \left(\frac{n + 1}{2}\right),\)}
+
+\archivenote{式中 \(\Gamma(x)\) 是伽马函数. 其中如果 \(n = 2r, r > 0\), 则}
+
+\archivenote{\(I_{2r} = \frac{(2r - 1)!!}{2^{r + 1}}\sqrt{\frac{\pi}{\alpha^{2r + 1}}},\)}
+
+\archivenote{式中 \((2r-1)!!=1\cdot3\cdot5\cdot\cdots\cdot(2r-1)\). 如果 r=0, 则}
+
+\archivenote{\(I_0 = \frac{1}{2}\sqrt{\frac{\pi}{\alpha}}.\)}
+
+\archivenote{\(n = 2r + 1\)}
+
+\archivenote{如果 \(n = 2r + 1\) ，则}
+
+\archivenote{\(I_{2r + 1} = \frac{r!}{2\alpha^{r + 1}}.\)}
+
+\archivenote{从 \(-\infty\) 到 \(+\infty\) 的同样积分，在 \(n\) 为奇数时等于零，而在 \(n\) 为偶数时等于从0到 \(\infty\) 的积分的两倍.}
+
+% Source PDF p. 89
+\begin{equation*}\archiveformula{\langle v^{2 r + 1} \rangle = \frac{2}{\sqrt{\pi}} \left(\frac{2 T}{m}\right)^{\frac{2 r + 1}{2}} (r + 1)!.}\end{equation*}
+
+2. 求速度的均方涨落.
+
+\noindent \textbf{解:} 利用习题 1 中 n=1 和 n=2 的结果, 求得
+\begin{equation*}\archiveformula{\left\langle (\Delta v)^{2} \right\rangle = \overline{{v^{2}}} - \bar{v}^{2} = \frac{T}{m} \left(3 - \frac{8}{\pi}\right).}\end{equation*}
+
+3. 求原子动能的平均值、均方值和均方涨落.
+
+\noindent \textbf{解:} 利用习题 1 中的结果, 得到
+\begin{equation*}\archiveformula{\overline{{{{\varepsilon}}}} = \frac{m}{2} \overline{{{{v^{2}}}}} = \frac{3 T}{2}, \quad \overline{{{{\varepsilon^{2}}}}} = \frac{15}{4} T^{2},}\end{equation*}
+\begin{equation*}\archiveformula{\left\langle (\Delta \varepsilon)^{2} \right\rangle = \overline{{{{\varepsilon^{2}}}}} - \overline{{{{\varepsilon}}}}^{2} = \frac{3}{2} T^{2}.}\end{equation*}
+
+4. 求原子动能的概率分布.
+
+\noindent \textbf{解：}
+\begin{equation*}\archiveformula{\mathrm{d} w_{\varepsilon} = \frac{2}{\sqrt{\pi T^{3}}} \mathrm{e}^{- \frac{\varepsilon}{T}} \sqrt{\varepsilon} \mathrm{d} \varepsilon .}\end{equation*}
+
+5. 求分子转动角速度的概率分布.
+
+\noindent \textbf{解:}按照与分子平动情形相同的理由,(在经典统计学中)可以分别写出每个分子转动的概率分布.把分子看成刚体(由于分子内部的原子振动很小,因此可以这样考虑),它的转动动能就等于
+\begin{equation*}\archiveformula{\varepsilon_{\text{ rot }} = \frac{1}{2} (I_{1} \Omega_{1}^{2} + I_{2} \Omega_{2}^{2} + I_{3} \Omega_{3}^{2}) = \frac{1}{2} \left(\frac{M_{1}^{2}}{I_{1}} + \frac{M_{2}^{2}}{I_{2}} + \frac{M_{3}^{2}}{I_{3}}\right),}\end{equation*}
+式中 \(I_{1}, I_{2}, I_{3}\) 是主转动惯量， \(\Omega_{1}, \Omega_{2}, \Omega_{3}\) 是角速度在惯量主轴上的投影，而 \(M_{1} = I_{1} \Omega_{1},\allowbreak M_{2} = I_{2} \Omega_{2},\allowbreak M_{3} = I_{3} \Omega_{3}\) 是角动量的分量，相对于角速度 \(\Omega_{1}, \Omega_{2}, \Omega_{3}\) 它们起着广义动量的作用。角动量的归一化概率分布为
+\begin{equation*}\archiveformula{\mathrm{d} w_{M} = (2 \pi T)^{- 3 / 2} \left(I_{1} I_{2} I_{3}\right)^{- 1 / 2} \exp \left[ - \frac{1}{2 T} \left(\frac{M_{1}^{2}}{I_{1}} + \frac{M_{2}^{2}}{I_{2}} + \frac{M_{3}^{2}}{I_{3}}\right) \right] \mathrm{d} M_{1} \mathrm{d} M_{2} \mathrm{d} M_{3},}\end{equation*}
+而角速度的概率分布为
+\begin{equation*}\archiveformula{\mathrm{d} w_{\Omega} = (2 \pi T)^{- 3 / 2} \left(I_{1} I_{2} I_{3}\right)^{1 / 2} \exp \left[ - \frac{1}{2 T} \left(I_{1} \Omega_{1}^{2} + I_{2} \Omega_{2}^{2} + I_{3} \Omega_{3}^{2}\right) \right] \mathrm{d} \Omega_{1} \mathrm{d} \Omega_{2} \mathrm{d} \Omega_{3}.}\end{equation*}
+
+6. 求分子的角速度和角动量的绝对值.
+
+\noindent \textbf{解:}借助于上题求出的分布,得到
+\begin{equation*}\archiveformula{\overline{{{{\Omega^{2}}}}} = T \left(\frac{1}{I_{1}} + \frac{1}{I_{2}} + \frac{1}{I_{3}}\right), \quad \overline{{{{M^{2}}}}} = T \left(I_{1} + I_{2} + I_{3}\right).}\end{equation*}

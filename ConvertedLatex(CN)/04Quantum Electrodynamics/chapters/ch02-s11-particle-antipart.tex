@@ -1,0 +1,72 @@
+\setcounter{section}{10}\section{粒子和反粒子}\label{sec:11}
+
+% Source PDF p. 58
+按照二次量子化方法的一般步骤, 我们必须把任意波函数按一个自由粒子可能状态完备集合的本征函数展开, 例如, 按平面波 \(\psi_{p}\) 展开:
+\begin{equation*}\archiveformula{\psi = \sum_{\boldsymbol{p}} a_{\boldsymbol{p}} \psi_{p}, \quad \psi^{*} = \sum_{\boldsymbol{p}} a_{\boldsymbol{p}}^{*} \psi_{p}^{*}.}\end{equation*}
+
+然后将系数 \(a_{p}, a_{p}^{*}\) 理解为粒子在相应状态的湮没算符 \(\hat{a}_{p}\) 与产生算符 \(\hat{a}_{p}^{+①}\).
+
+但是, 这里立即碰到和非相对论性理论相比较一个原理上的不同之处. 在作为方程 \eqref{eq:10.5} 的解的平面波中, 能量 \(\varepsilon\) (对给定的动量 \(\pmb{p}\) ) 只需要满足条件 \(\varepsilon^2 = p^2 + m^2\), 即它可能有两个值: \(\pm \sqrt{p^2 + m^2}\). 只有正的 \(\varepsilon\) 值才有作为自由粒子的能量的物理意义. 但是, 负值不能简单地略去: 因为波动方程的通解只有通过将其全部独立的特解叠加才能得到. 这表明, 在二次量子化方法中, 对 \(\psi\) 和 \(\psi^*\) 的展开系数必须作某种不同的解释.
+
+我们把这个展开写成
+\begin{equation*}\archiveformula{\psi = \sum_{\pmb {p}} \frac{1}{\sqrt{2 \varepsilon}} a_{\pmb {p}}^{(+)} \mathrm{e}^{\mathrm{i} (\pmb {p} \cdot \pmb {r} - \varepsilon t)} + \sum_{\pmb {p}} \frac{1}{\sqrt{2 \varepsilon}} a_{\pmb {p}}^{(-)} \mathrm{e}^{\mathrm{i} (\pmb {p} \cdot \pmb {r} + \varepsilon t)},}\tag{11.1}\label{eq:11.1}\end{equation*}
+其中第一个求和包含按照 \eqref{eq:10.16} 式归一化的正“频率”平面波, 而第二个求和则包含负“频率”平面波, \(\varepsilon\) 总表示正量 \(+\sqrt{p^2 + m^2}\). 在二次量子化时, 第一个求和中的系数 \(a_{\pmb{p}}^{(+)}\) 通常换成粒子的湮没算符 \(\hat{a}_{\pmb{p}}\). 在第二个求和中, 我们强调指出, 在随后导出矩阵元时将会看到, 各项与时间的依赖关系将对应的是粒子的产生, 而不是粒子的湮没: 因子 \(\mathrm{e}^{\mathrm{i}\varepsilon t} = (\mathrm{e}^{-\mathrm{i}\varepsilon t})^{*}\) 对应终态中一个额外的能量为 \(\varepsilon\) 的粒子 (和 \hyperref[sec:2]{\S~2} 末相比较). 相应地, 系数 \(a_{p}^{(-)}\) 换成某种其它粒子的产生算符 \(\widehat{b}_{-p}^{+}\). 如果将 \eqref{eq:11.1} 中第二个求和的求和变量 \(p\) 换成 \(-p\), 以便使指数因子具有 \(\mathrm{e}^{-\mathrm{i}(p \cdot r - \varepsilon t)}\) 的形式, 就得到如下形式的 \(\psi\) 算符:
+
+\archivenote{① 这里我们用四维动量 \(p\) 作为 \(\psi\) 函数的下标, 因为后面我们要将“负频率”的函数记作 \(\psi_{-p}\). 算符 \(\hat{a}\) 与 \(\hat{a}^{+}\) 则用三维动量 \(p\) 作为下标, 因为它能够完全决定实际粒子的状态.}
+
+% Source PDF p. 59
+\begin{equation*}\archiveformula{\begin{array}{r l} & {\widehat {\psi} = \sum_{p} \frac{1}{\sqrt{2 \varepsilon}} (\widehat {a}_{p} \mathrm{e}^{- \mathrm{i} p x} + \widehat {b}_{p}^{+} \mathrm{e}^{\mathrm{i} p x}),} \\ & {\widehat {\psi}^{+} = \sum_{p} \frac{1}{\sqrt{2 \varepsilon}} (\widehat {a}_{p}^{+} \mathrm{e}^{\mathrm{i} p x} + \widehat {b}_{p} \mathrm{e}^{- \mathrm{i} p x}).} \end{array}}\tag{11.2}\label{eq:11.2}\end{equation*}
+
+于是, 所有的算符 \(\widehat{a}_{p}, \widehat{b}_{p}\) 都和“正确的”时间依赖关系的函数 ( \(\sim \mathrm{e}^{-\mathrm{i}\varepsilon t}\) ) 相乘, 而算符 \(\widehat{a}_{p}^{+}, \widehat{b}_{p}^{+}\) 则和它们的复共轭函数相乘. 这就有可能与一般规则相一致, 将算符 \(\widehat{a}_{p}, \widehat{b}_{p}\) 解释为具有动量 \(p\) 与能量 \(\varepsilon\) 的粒子的湮没算符, 而 \(\widehat{a}_{p}^{+}, \widehat{b}_{p}^{+}\) 则可解释为这样粒子的产生算符.
+
+用此方法, 我们得到两类粒子的概念, 它们同时且平等地出现. 这两类粒子分别称为粒子与反粒子 (这个名称的含义将在后面阐明). 一类对应二次量子化算符 \(\widehat{a}_{p}, \widehat{a}_{p}^{+}\), 另一类对应 \(\widehat{b}_{p}, \widehat{b}_{p}^{+}\). 既然两类粒子的算符出现在同一个 \(\psi\) 算符中, 它们就具有相同的质量.
+
+我们还可以从相对论不变性的观点来考察出现这些结果的原因.
+
+从数学上讲, 洛伦兹变换为四维坐标系的转动, 它可以改变时间轴的方向; 它们和不改变时间轴的纯空间转动一起, 组成一个变换群, 称为洛伦兹群\footnote{所有三维 (空间) 转动的集合本身构成一个群, 它是洛伦兹群的一个子群. 洛伦兹变换的集合本身并不是一个群, 这是因为, 连续进行洛伦兹变换的结果, 可以是一个纯粹的空间转动.}. 所有洛伦兹变换都要保持 \(t\) 轴在相应的光锥之内, 这表示一个物理原理——存在信号传播的一个最大可能的速度.
+
+在纯数学的意义上, 同时改变所有四个坐标的符号也是一个转动 (四维反演), 因为这个变换的行列式和任何转动变换一样也等于 +1. 在此变换中, 时间轴从一个光锥转到另一个光锥. 尽管这样的变换 (作为参考系的变换) 在物理上是不可能的, 但是数学上唯一的差别是: 由于度规是赝欧几里得的, 如果不容许坐标的复变换, 这样的转动就不可能实现.
+
+当然, 有理由假设这种差别对于四维不变性并不重要. 于是在洛伦兹变换下不变的任何表示式在四维反演下也必须是不变的. 对于标量 \(\psi\) 算符, 这一要求的准确表述将在 \hyperref[sec:13]{\S~13} 给出, 但在这里我们可以指出的是, 由于在代换 \(t \to -t\) 下指数上 \(\varepsilon\) 的符号将改变, 这个条件必定对指数上 \(\varepsilon\) 有两种不同符号的项的 \(\psi\) 算符同时成立.
+
+% Source PDF p. 60
+现在我们回到表示式 \eqref{eq:11.2}, 并由它推导出算符 \(\widehat{a}_{p}, \widehat{a}_{p}^{+}\) (与 \(\widehat{b}_{p}, \widehat{b}_{p}^{+}\) ) 之间的对易关系. 对于光子 (对于算符 \(\widehat{c}_{p}, \widehat{c}_{p}^{+}\) ), 其对易关系是根据和谐振子的相似性来得出的, 实质上也就是根据电磁场在经典极限情形下的性质得出的. 但这里没有这样的类比. 在推出 (玻色或费米) 算符的对易关系中, 我们唯一能够依据的只有由这些算符构成的哈密顿算符的形式.
+
+这个哈密顿可通过用 \(\widehat{\psi}\) 与 \(\widehat{\psi}^{+}\) 取代积分 \(\int T_{00}\mathrm{d}^3 x\) 中 \(\psi\) 与 \(\psi^{*}\) 来得到 (见第三卷 §64)\footnote{在非相对论性理论中, 习惯上将共轭算符 \(\widehat{\psi}^{+}\) 写在 \(\widehat{\psi}\) 的左边. 在这里顺序并不重要, 因为交换 \(\widehat{\psi}^{+}\) 与 \(\widehat{\psi}\) 只会引起等效算符 \(\widehat{a}_{p}\) 与 \(\widehat{b}_{p}\) 的交换. 然而, 一旦选定某种特定顺序, 就必须始终采用同样顺序.}. 于是我们求出
+\begin{equation*}\archiveformula{\widehat {H} = \sum_{\pmb {p}} \varepsilon (\widehat {a}_{\pmb {p}}^{+} \widehat {a}_{\pmb {p}} + \widehat {b}_{\pmb {p}} \widehat {b}_{\pmb {p}}^{+}).}\tag{11.3}\label{eq:11.3}\end{equation*}
+
+容易看出,要使这个哈密顿算符的本征值得到合理的结果,只有当算符满足玻色对易关系才有可能:
+\begin{equation*}\archiveformula{\{\widehat {a}_{\pmb {p}}, \widehat {a}_{\pmb {p}}^{+} \}_{-} = \{\widehat {b}_{\pmb {p}}, \widehat {b}_{\pmb {p}}^{+} \}_{-}}\tag{11.4}\label{eq:11.4}\end{equation*}
+
+(所有其余对算符都互相对易, 包括每个粒子算符 \(\widehat{a}_{\pmb{p}},\allowbreak \widehat{a}_{\pmb{p}}^{+}\) 以及每个反粒子算符 \(\widehat{b}_{\pmb{p}},\allowbreak \widehat{b}_{\pmb{p}}^{+}\) ). 在此情形下,
+\begin{equation*}\archiveformula{\widehat {H} = \sum_{\boldsymbol{p}} \varepsilon (\widehat {a}_{\boldsymbol{p}}^{+} \widehat {a}_{\boldsymbol{p}} + \widehat {b}_{\boldsymbol{p}}^{+} \widehat {b}_{\boldsymbol{p}} + 1).}\end{equation*}
+
+乘积 \(\widehat{a}_{p}^{+}\widehat{a}_{p}\) 与 \(\widehat{b}_{p}^{+}\widehat{b}_{p}\) 的本征值分别等于正整数 \(N_{p}\) 与 \(\overline{N}_p\) (粒子数与反粒子数).无限大的相加常数 \(\sum \varepsilon\) (“真空的能量”)仍可略去:
+\begin{equation*}\archiveformula{E = \sum_{\boldsymbol{p}} \varepsilon (N_{\boldsymbol{p}} + \overline{{N}}_{\boldsymbol{p}})}\tag{11.5}\label{eq:11.5}\end{equation*}
+
+(和 \eqref{eq:3.1} 式及其注解比较). 这个表示式是恒正的, 对应存在两类实际粒子的概念. 类似地, 我们得到粒子系统的总动量
+\begin{equation*}\archiveformula{\boldsymbol{P} = \sum_{\boldsymbol{p}} \boldsymbol{p} (N_{\boldsymbol{p}} + \overline{{N}}_{\boldsymbol{p}}).}\tag{11.6}\label{eq:11.6}\end{equation*}
+
+如果不采用 \eqref{eq:11.4} 式, 而采用费米对易关系 (即用反对易子代替对易子), 我们将得到
+\begin{equation*}\archiveformula{\widehat {H} = \sum_{\pmb {p}} \varepsilon (\widehat {a}_{\pmb {p}}^{+} \widehat {a}_{\pmb {p}} - \widehat {b}_{\pmb {p}}^{+} \widehat {b}_{\pmb {p}} + 1),}\end{equation*}
+
+% Source PDF p. 61
+这时, 替代 \eqref{eq:11.5} 式的就变为物理上没有意义的表示式 \(\sum \varepsilon(N_{\pmb{p}} - \overline{N}_{\pmb{p}})\), 这个表示式不是正定的, 因此不可能表示自由粒子系统的能量.
+
+由此可见，自旋为零的粒子一定是玻色子.
+
+下面我们来考虑积分 \(Q\) \eqref{eq:10.19} 式. 用算符 \(\widehat{\psi}\) 与 \(\widehat{\psi}^{+}\) 代替 \(j^{0}\) 中的函数 \(\psi\) 与 \(\psi^{*}\), 并进行积分, 我们得到
+\begin{equation*}\archiveformula{\widehat {Q} = \sum_{\boldsymbol{p}} (\widehat {a}_{\boldsymbol{p}}^{+} \widehat {a}_{\boldsymbol{p}} - \widehat {b}_{\boldsymbol{p}} \widehat {b}_{\boldsymbol{p}}^{+}) = \sum_{\boldsymbol{p}} (\widehat {a}_{\boldsymbol{p}}^{+} \widehat {a}_{\boldsymbol{p}} - \widehat {b}_{\boldsymbol{p}}^{+} \widehat {b}_{\boldsymbol{p}} - 1).}\tag{11.7}\label{eq:11.7}\end{equation*}
+
+这个算符的本征值 (略去无关紧要的相加常数 \(\sum 1\) ) 为
+\begin{equation*}\archiveformula{Q = \sum_{p} (N_{p} - \overline{{{{N}}}}_{p}),}\tag{11.8}\label{eq:11.8}\end{equation*}
+
+并因此等于粒子总数和反粒子总数之差.
+
+只要我们考虑的是自由粒子且不考虑它们之间的任何作用, 量 \(Q\) 的守恒定律当然在很大程度上是可信的 (就像总能量 \eqref{eq:11.5} 和总动量 \eqref{eq:11.6} 守恒定律一样): 实际上守恒的不仅是总和 \(Q\), 而且数 \(N_{p}\) 和 \(\overline{N}_{p}\) 也分别都守恒. 相互作用的性质决定量 \(Q\) 是否仍然守恒. 如果 \(Q\) 守恒 (即算符 \(\widehat{Q}\) 和相互作用的哈密顿算符对易), 则表示 \eqref{eq:11.8} 式给出了这个守恒定律对粒子数的可能改变所加的限制: 只可能是“粒子-反粒子”成对地产生或湮没.
+
+如果粒子是带电的, 则其反粒子必定带符号相反的电荷: 假如粒子和反粒子的电荷相同, 它们成对地产生或湮没就和一条严格的自然规律——总电荷守恒矛盾了. 以后 (\hyperref[sec:32]{\S~32}) 我们将看到, 理论如何自动地得出这种电荷的相反性 (当粒子和电磁场相互作用时).
+
+量 Q 有时称为该粒子场的电荷. 特别是, 对带电粒子来说, Q 给出系统的总电荷 (以基本电荷 e 为单位). 但是我们要强调指出, 粒子与反粒子也可以是电中性的.
+
+于是, 我们看到, 能量和动量的相对论性关系的性质 (方程 \(\varepsilon^2 = p^2 + m^2\) 的根的双值性) 和相对论不变性的要求一起, 在量子理论中导致一个粒子分类的新原理: 可能存在各种不同的粒子对 (粒子与反粒子), 它们按上面所描述的方式相互关联. 这个著名的预言是狄拉克 1930 年 (对自旋 \(\frac{1}{2}\) 粒子) 首次做出的, 此后才发现第一个反粒子——正电子\footnote{Weisskopf 与泡利将反粒子的概念推广应用于玻色子(V. Weisskopf, W. Pauli, 1934).}.

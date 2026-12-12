@@ -1,0 +1,64 @@
+\archiveproblems{Problems}
+
+% Source PDF p. 315
+\noindent \textbf{PROBLEM 1.} Determine the fraction of energy that is absorbed when a sound wave is reflected from a solid wall. The density of the wall is supposed so large that the sound does not penetrate it, and the specific heat so large that the temperature of the wall may be supposed constant.
+
+\noindent \textbf{SOLUTION.} We take the plane of the wall as the plane x = 0, and the plane of incidence as the xy-plane. Let the angle of incidence (which equals the angle of reflection) be \(\theta\). The change in density in the incident wave at any given point on the surface (x = y = 0, say) is \(\rho_{1} = Ae^{-i\omega t}\). The reflected wave has the same amplitude, so that \(\rho_{2} = \rho_{1}^{\prime}\) at the wall. The actual change in the fluid density, since both waves (incident and reflected) are propagated simultaneously, is \(\rho' = 2Ae^{-i\omega t}\). The fluid velocity in the wave is given by \(v_{1} = c\rho_{1}'B_{1}/\rho\), \(v_{2} = c\rho_{2}'B_{2}/\rho\). The total velocity on the wall, \(v = v_{1} + v_{2}\), is therefore \(v = v_{c} = 2A \sin \theta \times ce^{-i\omega t}/\rho\) (or, more precisely, this is what the velocity is found to be when the correct boundary conditions at the wall in the presence of viscosity are not applied). The actual variation of the velocity \(v_{s}\) near the wall is determined by formula \eqref{eq:24.13}, and the energy dissipation due to viscosity by formula \eqref{eq:24.14}, in which the above expression for v must be substituted for \(v_{0}e^{-i\omega t}\).
+
+\archivenote{† The normal velocity component is zero at the boundary because of the boundary conditions, whether or not viscosity is present.}
+
+% Source PDF p. 316
+The deviation \(T'\) of the temperature from its mean value (which is the temperature of the wall), if calculated without using the correct boundary conditions at the wall, would be found to be (see \eqref{eq:64.13}) \(T' = 2Ac^2T\beta e^{-i\omega t} / c_p\rho\). In reality, however, the temperature distribution is determined by the equation of thermal conduction, with the boundary condition \(T' = 0\) for \(x = 0\), and is accordingly given by a formula entirely similar to \eqref{eq:24.13}.
+
+On calculating the energy dissipation due to thermal conduction as the first term in formula \eqref{eq:79.1}, we obtain for the total energy dissipation per unit area of the wall
+\begin{equation*}\archiveformula{\overline{{{E}}}_{\mathrm{mech}} = - \frac{A^{2} c^{2} \sqrt{(2 \omega)}}{\rho} \left[ \sqrt{\chi \left(\frac{c_{p}}{c_{v}} - 1\right)} + \sqrt{\nu \sin^{2} \theta} \right].}\end{equation*}
+
+The mean energy flux density incident on unit area of the wall from the incident wave is \(c\rho\overline{v_{1}^{2}}\cos\theta=(c^{3}A^{2}/2\rho)\cos\theta\). Hence the fraction of energy absorbed on reflection is
+\begin{equation*}\archiveformula{\frac{2 \sqrt{(2 \omega)}}{c \cos \theta} \left[ \sqrt{\nu} \sin^{2} \theta + \sqrt{\chi \left(\frac{c_{p}}{c_{v}} - 1\right)} \right].}\end{equation*}
+
+This expression is valid only if its value is small (since in deriving it we have supposed the amplitudes of the incident and reflected waves to be the same). This condition means that the angle of incidence \(\theta\) must not be too near \(\frac{1}{2}\pi\).
+
+\noindent \textbf{PROBLEM 2.} Determine the coefficient of absorption of sound propagated in a cylindrical pipe.
+
+\noindent \textbf{SOLUTION.} The main contribution to the absorption is due to the presence of the walls. The absorption coefficient \(\gamma\) is equal to the energy dissipated at the walls per unit time and per unit length of the pipe, divided by twice the total energy flux through a cross-section of the pipe. A calculation similar to that given in Problem 1 leads to the result
+\begin{equation*}\archiveformula{\gamma = \frac{\sqrt{\omega}}{\sqrt{2 R c}} \left[ \sqrt{\nu} + \sqrt{\chi \left(\frac{c_{p}}{c_{v}} - 1\right)} \right],}\end{equation*}
+where R is the radius of the pipe.
+
+\noindent \textbf{PROBLEM 3.} Find the dispersion relation for sound propagated in a medium with very high thermal conductivity.
+
+\noindent \textbf{SOLUTION.} In the presence of a large thermal conductivity the flow in a sound wave is not adiabatic. Hence, instead of the condition of constant entropy, we now have
+\begin{equation*}\archiveformula{\dot{s}^{\prime} = \kappa \triangle T^{\prime} / \rho T,}\tag{1}\end{equation*}
+which is the linearized form of equation \eqref{eq:49.4} without the viscosity terms. As a second equation we take
+\begin{equation*}\archiveformula{\ddot{\boldsymbol{p}}^{\prime} = \triangle \boldsymbol{p}^{\prime},}\tag{2}\end{equation*}
+which is obtained by eliminating v from equations \eqref{eq:64.2} and \eqref{eq:64.3}. Taking as the fundamental variables \(p'\) and \(T'\), we write \(\rho'\) and \(s'\) in the form
+\begin{equation*}\archiveformula{\rho^{\prime} = (\partial \rho / \partial T)_{p} T^{\prime} + (\partial \rho / \partial p)_{T} p^{\prime}, \quad s^{\prime} = (\partial s / \partial T)_{p} T^{\prime} + (\partial s / \partial p)_{T} p^{\prime}.}\end{equation*}
+
+We substitute these expressions in (1) and (2), and then seek \(T'\) and \(p'\) in a form proportional to \(e^{i(kx - \omega t)}\). The compatibility condition for the resulting two equations for \(p'\) and \(T'\) can (by using various relations between the derivatives of thermodynamic quantities) be brought to the form
+\begin{equation*}\archiveformula{k^{4} - k^{2} \left(\frac{\omega^{2}}{c_{T} {}^{2}} + \frac{i \omega}{\chi}\right) + \frac{i \omega^{3}}{\chi c_{s} {}^{2}} = 0,}\tag{3}\end{equation*}
+which gives the required relation between \(k\) and \(\omega\). We have here used the notation
+\begin{equation*}\archiveformula{c_{s}^{2} = (\partial p / \partial \rho)_{s}, \quad c_{T}^{2} = (\partial p / \partial \rho)_{T} = c_{s}^{2} / \gamma ,}\end{equation*}
+where \(\gamma = c_{p}/c_{v}\) is the ratio of specific heats.
+
+In the limiting case of low frequencies ( \(\omega \ll c^{2}/\chi\) ), equation (3) gives
+\begin{equation*}\archiveformula{k = \frac{\omega}{c_{s}} + i \frac{\omega^{2} \chi}{2 c_{s}} \left(\frac{1}{c_{T}^{2}} - \frac{1}{c_{s}^{2}}\right),}\end{equation*}
+which corresponds to the propagation of sound with the ordinary "adiabatic" velocity \(c_{s}\) and a small absorption coefficient which is the second term in \eqref{eq:79.6}. This is as it should be, since the condition \(\omega \ll c^2 / \chi\) means that, during one period, heat can be transmitted only over a distance \(\sim \sqrt{(\chi/\omega)}\) (cf. \eqref{eq:51.7}) which is small compared with the wavelength \(c/\omega\).
+
+% Source PDF p. 317
+In the opposite limiting case of large frequencies, we find from (3)
+\begin{equation*}\archiveformula{k = \frac{\omega}{c_{T}} + i \frac{c_{T}}{2 \chi c_{s}^{2}} (c_{s}^{2} - c_{T}^{2}).}\end{equation*}
+
+In this case the sound is propagated with the “isothermal” velocity \(c_{T}\), which is always less than \(c_{s}\). The absorption coefficient is again small compared with the reciprocal of the wavelength, and is independent of the frequency and inversely proportional to the thermal conductivity.†
+
+\noindent \textbf{PROBLEM 4.} Determine the additional absorption, due to diffusion, of sound propagated in a mixture of two substances (I. G. Shaposhnikov and Z. A. Gol'dberg 1952).
+
+\noindent \textbf{SOLUTION.} The mixture contains an additional source of absorption of sound because the temperature and pressure gradients occurring in the sound wave result in irreversible processes of thermal diffusion and barodiffusion (but there is evidently no mass-concentration gradient, and therefore no mass transfer). This absorption is given by the term
+\begin{equation*}\archiveformula{(1 / T \rho D) (\partial \mu / \partial C)_{p, T} \int \mathbf{i}^{2} \mathbf{d} V}\end{equation*}
+in the rate of change of entropy \eqref{eq:59.13}; we here denote the concentration by C to distinguish it from c, the velocity of sound. The diffusion flux is
+\begin{equation*}\archiveformula{\mathbf{i} = - \rho D [ (k_{T} / T) \text{   grad   } T + (k_{p} / p) \text{   grad   } p ],}\end{equation*}
+with \(k_{p}\) given by \eqref{eq:59.10}. A calculation similar to that given in \hyperref[sec:79]{\S~79}, using various relations between the derivatives of thermodynamic quantities, leads to the result that there must be added to the expression \eqref{eq:79.6} for the absorption coefficient a term
+\begin{equation*}\archiveformula{\gamma_{D} = \frac{D \omega^{2}}{2 c \rho^{2} (\partial \mu / \partial C)_{p , T}} \left\{\left(\frac{\partial \rho}{\partial C}\right)_{p, T} + \frac{k_{T}}{c_{p}} \left(\frac{\partial \rho}{\partial T}\right)_{p, C} \left(\frac{\partial \mu}{\partial C}\right)_{p, T} \right\}^{2}.}\end{equation*}
+
+\noindent \textbf{PROBLEM 5.} Determine the cross-section for the absorption of sound by a sphere whose radius is small compared with \(\sqrt{(\nu/\omega)}\).
+
+\noindent \textbf{SOLUTION.} The total absorption is composed of the effects of the viscosity and thermal conductivity of the gas. The former is given by the work done by the Stokes frictional force when gas moving in a sound wave flows round a sphere; as in \hyperref[sec:78]{\S~78}, Problem 3, it is assumed that the sphere is not moved by this force. The effect of conductivity is given by the amount of heat \(q\) transferred from the gas to the sphere per unit time (\hyperref[sec:78]{\S~78}, Problem 3): the energy dissipation when an amount of heat \(q\) is transferred, the temperature difference between the gas (far from the sphere) and the sphere being \(T'\), is \(qT'/T\). The total absorption cross-section is found to be
+\begin{equation*}\archiveformula{\sigma = \frac{2 \pi R}{c} \left[ 3 v + 2 \chi \left(\frac{c_{p}}{c_{v}} - 1\right) \right].}\end{equation*}

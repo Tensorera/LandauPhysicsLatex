@@ -1,0 +1,87 @@
+## 题面
+
+> [中文第 3 卷 · §117 · 第 1 题 · 原书 PDF 第 451 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch16-ex-s117-problems.tex) / [英文第 3 卷 · §117 · 第 1 题 · 原书 PDF 第 495 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch16-ex-s117-problems.tex)
+
+设两个核子的总自旋 $S$ 和总同位旋 $T$ 各有确定值。求各个 $(S,T)$ 态中的相互作用算符 $\hat U_{ST}$。
+
+## 解答
+
+### 解题思路
+
+把势能中的自旋内积和同位旋因子换成给定 $(S,T)$ 子空间中的本征值。张量项可改写成总自旋沿核子连线方向的投影平方，由此看出它在哪些态中仍然是算符。
+
+### 将相互作用限制到给定的自旋和同位旋子空间
+
+令 $\boldsymbol r$ 为两核子的相对位置，$r=|\boldsymbol r|$，$\boldsymbol n=\boldsymbol r/r$。取自旋和同位旋算符为无量纲算符，记 $\hat{\boldsymbol S}=\hat{\boldsymbol s}_1+\hat{\boldsymbol s}_2$、$\hat{\boldsymbol T}=\hat{\boldsymbol\tau}_1+\hat{\boldsymbol\tau}_2$。按本题中文版的 $U_i(r)$ 约定，把相互作用写成
+
+$$
+\hat U
+=U_1+U_2\hat{\boldsymbol s}_1\cdot\hat{\boldsymbol s}_2+U_3\hat D
++\hat Q\left(U_4+U_5\hat{\boldsymbol s}_1\cdot\hat{\boldsymbol s}_2+U_6\hat D\right),
+$$
+
+其中 $\hat Q=1-\hat{\boldsymbol T}^{\,2}$，张量算符为
+
+$$
+\hat D=3(\hat{\boldsymbol s}_1\cdot\boldsymbol n)
+          (\hat{\boldsymbol s}_2\cdot\boldsymbol n)
+          -\hat{\boldsymbol s}_1\cdot\hat{\boldsymbol s}_2.
+$$
+
+由 $\hat{\boldsymbol s}_1^{\,2}=\hat{\boldsymbol s}_2^{\,2}=3/4$，有
+
+$$
+\hat{\boldsymbol s}_1\cdot\hat{\boldsymbol s}_2
+=\frac12\left(\hat{\boldsymbol S}^{\,2}-\frac32\right).
+$$
+
+所以自旋内积在 $S=0,1$ 时分别为 $-3/4$ 和 $1/4$。$\hat Q$ 在 $T=0,1$ 时分别为 $+1$ 和 $-1$。
+
+任一自旋 $\tfrac12$ 的投影平方都是 $1/4$，所以
+
+$$
+(\hat{\boldsymbol s}_1\cdot\boldsymbol n)(\hat{\boldsymbol s}_2\cdot\boldsymbol n)
+=\frac12\left[(\hat{\boldsymbol S}\cdot\boldsymbol n)^2-\frac12\right].
+$$
+
+代入 $\hat D$，两项常数相消，得到
+
+$$
+\hat D=\frac12\left[3(\hat{\boldsymbol S}\cdot\boldsymbol n)^2
+-\hat{\boldsymbol S}^{\,2}\right].
+$$
+
+在 $S=0$ 子空间，$\hat{\boldsymbol S}$ 作用为零，故张量项消失。在 $S=1$ 子空间，$\hat{\boldsymbol S}^{\,2}=2$。
+
+### 四个相互作用算符
+
+将本征值逐一代入，得
+
+$$
+\boxed{
+\begin{aligned}
+\hat U_{00}&=U_1-\tfrac34U_2+U_4-\tfrac34U_5,\\
+\hat U_{01}&=U_1-\tfrac34U_2-U_4+\tfrac34U_5,\\
+\hat U_{10}&=U_1+\tfrac14U_2+U_4+\tfrac14U_5
++\tfrac12(U_3+U_6)\left[3(\hat{\boldsymbol S}\cdot\boldsymbol n)^2-2\right],\\
+\hat U_{11}&=U_1+\tfrac14U_2-U_4-\tfrac14U_5
++\tfrac12(U_3-U_6)\left[3(\hat{\boldsymbol S}\cdot\boldsymbol n)^2-2\right].
+\end{aligned}
+}
+$$
+
+英文 OCR 在单重态的自旋内积系数和三重态的张量系数处给出了不同的分数。用上述算符定义，自旋平方恒等式固定了 $-3/4$，而总自旋投影平方的交叉项固定了张量系数 $1/2$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The required operators $\hat{U}_{ST}$ are obtained from the general expression (117.1) - (117.3), using (116.3) and (117.4):
+
+$$
+\begin{array}{r l} & {\dot {U} _ {0 0} = U _ {1} - \frac {1}{4} U _ {2} + U _ {4} - \frac {1}{4} U _ {5},} \\ & {\dot {U} _ {0 1} = U _ {1} - \frac {1}{4} U _ {2} - U _ {4} + \frac {1}{4} U _ {5},} \\ & {\dot {U} _ {1 0} = U _ {1} + \frac {1}{4} U _ {2} + U _ {4} + \frac {1}{4} U _ {5} +} \\ & {\qquad + \frac {1}{4} (U _ {3} + U _ {6}) [ 3 (\tilde {\mathbf {S}}. \mathbf {n}) ^ {2} - 2 ],} \\ & {\dot {U} _ {1 1} = U _ {1} + \frac {1}{4} U _ {2} - U _ {4} - \frac {1}{4} U _ {5} +} \\ & {\qquad + \frac {1}{4} (U _ {3} - U _ {6}) [ 3 (\tilde {\mathbf {S}}. \mathbf {n}) ^ {2} - 2 ].} \end{array}
+$$
+
+[Source: Quantum Mechanics, §117, Problem 1, English PDF pp. 495–496.]
+
+---

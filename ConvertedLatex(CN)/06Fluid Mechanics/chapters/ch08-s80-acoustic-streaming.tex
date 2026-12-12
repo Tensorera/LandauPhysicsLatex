@@ -1,0 +1,56 @@
+\setcounter{section}{79}\section{声流}\label{sec:80}
+
+% Source PDF p. 363
+黏性影响声波的最有趣的一种表现是, 当存在固体障碍物或固壁时, 在驻声波中会产生定常有旋流. 这种流动 (称为声流) 是在声波振幅的二级近似下出现的, 其特征在于, 尽管这种流动本身恰恰一定是因为黏性才出现的, 其中 (在固壁附近的流体薄层之外) 的运动速度却与黏度无关 (瑞利, 1883).
+
+当问题的特征长度 (障碍物或流动区域的尺寸) 远小于声波波长 \(\lambda\) 并且远大于在 \hyperref[sec:24]{\S~24} 中引入的黏性波穿透深度 \(\delta = \sqrt{2\nu/\omega}\) 时, 即当
+\begin{equation*}\archiveformula{\lambda \gg l \gg \delta}\tag{80.1}\label{eq:80.1}\end{equation*}
+
+时, 声流的性质能够以最典型的形式表现出来.
+
+根据后一个条件, 在流动区域中可以划分出一个很窄的声边界层, 其中的速度从声波中的值降低到固壁上的零值. 因为声边界层中的气体速度远小于声速 (声波中的气体速度也是这样), 而它的特征长度——厚度 \(\delta\) ——远小于 \(\lambda\) (与条件 \eqref{eq:10.17} 进行对比), 所以声边界层中的流动可以视为不可压缩的.
+
+我们来研究平面固壁 \((xz\) 平面) 附近的声边界层, 并且认为流动是平面的——流动发生于 \(xy\) 平面内 (H. 施利希廷, 1932). 在 \hyperref[sec:39]{\S~39} 中描述了针对边界层厚度很小而提出的近似方法, 这种近似也适用于这里所研究的非定常流. 非定常性仅仅导致在普朗特方程 \eqref{eq:39.5} 中出现对时间的导数:
+\begin{equation*}\archiveformula{\frac{\partial v_{x}}{\partial t} + v_{x} \frac{\partial v_{x}}{\partial x} + v_{y} \frac{\partial v_{x}}{\partial y} - \nu \frac{\partial^{2} v_{x}}{\partial y^{2}} = U \frac{\partial U}{\partial x} + \frac{\partial U}{\partial t}}\tag{80.2}\label{eq:80.2}\end{equation*}
+
+% Source PDF p. 364
+(我们已经利用方程 \eqref{eq:9.3} 把导数 \(\mathrm{dp} / \mathrm{dx}\) 通过边界层之外的流动速度 \(U(x, t)\) 表示出来). 这时,
+\begin{equation*}\archiveformula{U = v_{0} \cos k x \cos \omega t = v_{0} \cos k x \cdot \mathrm{Re} \mathrm{e}^{- \mathrm{i} \omega t}}\tag{80.3}\label{eq:80.3}\end{equation*}
+
+\((k = \omega / c)\) 对应着频率为 \(\omega\) 的平面驻声波. 我们通过流函数 \(\psi(x, y, t)\) 来表示声边界层中的待求速度 \(\pmb{v}\):
+\begin{equation*}\archiveformula{v_{x} = \frac{\partial \psi}{\partial y}, \quad v_{y} = - \frac{\partial \psi}{\partial x},}\end{equation*}
+
+连续性方程 \eqref{eq:39.6} 此时自动得到满足.
+
+既然声波中的气体振动速度 \(v_{0}\) 是小量, 我们就采用对 \(v_{0}\) 的逐级近似法来求解方程 \eqref{eq:80.2}. 在一级近似下, 我们完全忽略二次项. 满足方程
+\begin{equation*}\archiveformula{\frac{\partial v_{x}^{(1)}}{\partial t} - \nu \frac{\partial^{2} v_{x}^{(1)}}{\partial y^{2}} = - \mathrm{i} \omega v_{0} \cos k x \cdot \mathrm{e}^{- \mathrm{i} \omega t}}\end{equation*}
+
+以及 \(y = 0\) 和 \(y = \infty\) 处的所需边界条件的解为
+\begin{equation*}\archiveformula{v_{x}^{(1)} = \operatorname{Re} [ v_{0} \cos k x \cdot \mathrm{e}^{- \mathrm{i} \omega t} (1 - \mathrm{e}^{- \varkappa y}) ],}\end{equation*}
+其中
+\begin{equation*}\archiveformula{\varkappa = \sqrt{- \frac{\mathrm{i} \omega}{\nu}} = \frac{1 - \mathrm{i}}{\delta}.}\tag{80.4}\label{eq:80.4}\end{equation*}
+
+相应的流函数为 (它满足 \(y = 0\) 处的条件 \(\psi^{(1)} = 0\), 这等价于 \(v_y^{(1)} = 0\) )
+\begin{equation*}\archiveformula{\psi^{(1)} = \mathrm{Re} [ v_{0} \cos k x \cdot \zeta^{(1)} (y) \mathrm{e}^{- \mathrm{i} \omega t} ], \quad \zeta^{(1)} (y) = y + \frac{1}{\varkappa} \mathrm{e}^{- \varkappa y}.}\tag{80.5}\label{eq:80.5}\end{equation*}
+
+在下一级近似下, 我们写出 \(\pmb{v} = \pmb{v}^{(1)} + \pmb{v}^{(2)}\), 再从 \eqref{eq:80.2} 得到速度 \(\pmb{v}^{(2)}\) 的方程
+\begin{equation*}\archiveformula{\frac{\partial v_{x}^{(2)}}{\partial t} - \nu \frac{\partial^{2} v_{x}^{(2)}}{\partial y^{2}} = U \frac{\partial U}{\partial x} - v_{x}^{(1)} \frac{\partial v_{x}^{(1)}}{\partial x} - v_{y}^{(1)} \frac{\partial v_{x}^{(1)}}{\partial y}.}\tag{80.6}\label{eq:80.6}\end{equation*}
+
+在右侧包含频率为 \(\omega + \omega = 2\omega\) 和 \(\omega - \omega = 0\) 的项. 后者导致在 \(\pmb{v}^{(2)}\) 中出现与时间无关的项, 这些项正好描述我们所关心的定常运动. \(\pmb{v}^{(2)}\) 在下面将只表示这部分速度. 我们把与此相应的流函数写为
+\begin{equation*}\archiveformula{\psi^{(2)} = \frac{v_{0}^{2}}{c} \sin 2 k x \cdot \zeta^{(2)} (y),}\tag{80.7}\label{eq:80.7}\end{equation*}
+
+并且得到函数 \(\zeta^{(2)}(y)\) 的方程
+\begin{equation*}\archiveformula{\delta^{2} \zeta^{(2)^{\prime \prime \prime}} = \frac{1}{2} - \frac{1}{2} \left| \zeta^{(1)^{\prime}} \right|^{2} + \frac{1}{2} \operatorname{Re} \left(\zeta^{(1)^{*}} \zeta^{(1)^{\prime \prime}}\right),}\tag{80.8}\label{eq:80.8}\end{equation*}
+% Source PDF p. 365
+其中撇号表示对 y 求导.
+
+这个方程的解应当满足条件 \(\zeta^{(2)}(0) = 0, \zeta^{(2)'}(0) = 0\), 这等价于要求在固壁上 \(v_x^{(2)} = v_y^{(2)} = 0\). 至于远离壁面处的条件, 则可以仅仅要求速度 \(v_x^{(2)}\) 趋于有限值 (但不趋于零). 把 \eqref{eq:80.5} 代入 \eqref{eq:80.8} 并积分两次, 对导数 \(\zeta^{(2)'}\) 得到以下结果:
+\begin{equation*}\archiveformula{\zeta^{(2)^{\prime}} (y) = \frac{3}{8} - \frac{1}{8} \mathrm{e}^{- 2 y / \delta} - \mathrm{e}^{- y / \delta} \sin \frac{y}{\delta} - \frac{1}{4} \mathrm{e}^{- y / \delta} \cos \frac{y}{\delta} + \frac{y}{4 \delta} \mathrm{e}^{- y / \delta} \left(\cos \frac{y}{\delta} - \sin \frac{y}{\delta}\right).}\end{equation*}
+
+当 \(y \to \infty\) 时, 它趋于值
+\begin{equation*}\archiveformula{\zeta^{(2)^{\prime}} (\infty) = \frac{3}{8},}\tag{80.9}\label{eq:80.9}\end{equation*}
+
+相应速度为
+\begin{equation*}\archiveformula{v_{x}^{(2)} (\infty) = \frac{3 v_{0}^{2}}{8 c} \sin 2 k x.}\tag{80.10}\label{eq:80.10}\end{equation*}
+
+这个结果证明了在本节一开始就指出的现象. 我们看到, 在声边界层之外 (在对 \(v_{0}\) 的二级近似下) 出现定常运动, 其速度与黏度无关. 在确定基本运动区域中的声流时, 速度值 \eqref{eq:80.10} 用于提出边界条件 (参看习题) ①.

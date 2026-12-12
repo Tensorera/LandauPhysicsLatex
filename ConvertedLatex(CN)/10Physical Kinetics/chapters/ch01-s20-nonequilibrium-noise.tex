@@ -1,0 +1,90 @@
+\setcounter{section}{19}\section{非平衡气体中分布函数的涨落}\label{sec:20}
+
+% Source PDF p. 91
+令气体处于非平衡定态,具有某种分布函数 \(\tilde{f}(\boldsymbol{r},\Gamma)\) 满足动理方程:
+\begin{equation*}\archiveformula{\boldsymbol{v} \cdot \frac{\partial \overline{{f}}}{\partial \boldsymbol{r}} = C (\overline{{f}}),}\tag{20.1}\label{eq:20.1}\end{equation*}
+
+函数 \(\overline{f}\) 可能对平衡分布函数 \(f_{0}\) 有很大偏差，因而不能假设碰撞积分 \(C(\overline{f})\) 相对于差值 \(\overline{f}-f_{0}\) 为线性化的。非平衡定态在气体中必须通过与外界相互作用而维持：例如，气体可能具有靠外源维持的温度梯度，或者它可能作定常运动（它并不归结于气体整体的运动），等等。
+
+让我们设法计算分布函数 \(f(t, \pmb{r}, \Gamma)\) 相对于 \(\overline{f}(\pmb{r}, \Gamma)\) 的涨落. 这些涨落又可通过关联函数\eqref{eq:19.1}来描述, 其中求平均是以通常方式在给定差值 \(t = t_1 - t_2\) 下相对于时间完成的, 而关联函数仅依赖于 \(t\). 然而, 由于分布 \(\overline{f}(\pmb{r}, \Gamma)\) 的非均匀性, 现在关联函数分别地依赖于坐标 \(\pmb{r}_1\) 和 \(\pmb{r}_2\), 而不是仅依赖于其差值. 性质\eqref{eq:19.4}现在变成
+\begin{equation*}\archiveformula{\left\langle \delta f_{1} (t) \delta f_{2} (0) \right\rangle = \left\langle \delta f_{2} (- t) \delta f_{1} (0) \right\rangle ,}\tag{20.2}\label{eq:20.2}\end{equation*}
+其中
+\begin{equation*}\archiveformula{f_{1} (t) \equiv f (t, r_{1}, \Gamma_{1}), \quad f_{2} (0) \equiv f (0, r_{2}, \Gamma_{2}).}\end{equation*}
+
+可是关系式\eqref{eq:19.5}涉及时间反演,一般并不适用于非平衡情况.
+
+分布函数的关联函数仍然满足同样的方程\eqref{eq:19.10}:
+\begin{equation*}\archiveformula{\left(\frac{\partial}{\partial t} + \boldsymbol{v}_{1} \cdot \frac{\partial}{\partial \boldsymbol{r}_{1}} - \hat{I}_{1}\right) \left\langle \delta f_{1} (t) \delta f_{2} (0) \right\rangle = 0,}\tag{20.3}\label{eq:20.3}\end{equation*}
+其中 \(\hat{I}_1\) 是线性积分算符\eqref{eq:19.11}，它作用于变量 \(\Gamma_1\) 。\footnote{在非平衡情况下应用这个方程应归于拉克斯(M. Lax(1966)).}关于这个方程的初条件问题，即同时关联函数的形式，比平衡情况下要复杂得多，后者简单地由表达式\eqref{eq:19.6}给出。在非平衡气体中，同时关联函数本身是由某个动理方程确定的，而后者的形式可以利用关联函数与 \hyperref[sec:16]{\S~16} 所定义的双粒子分布函数 \(\overline{f}^{(2)}\) 之间的关系来确立。定态时，函数 \(\overline{f}^{(2)}(\boldsymbol{r}_1,\allowbreak \Gamma_1; \boldsymbol{r}_2,\allowbreak \Gamma_2)\) ，跟 \(\overline{f}(\boldsymbol{r}, \Gamma)\) 一样，并不显式地依赖于时间。
+
+% Source PDF p. 92
+为推导这个关系,我们注意到,因为相空间体积元 \(\mathrm{d}\tau = \mathrm{d}^3 x\mathrm{d}\Gamma\) 是无穷小,能同时处于其中的不过一个粒子.\footnote{下面的推导套用第五卷. § 116 中的论证.}因此平均数 \(\overline{f}\mathrm{d}\tau\) 也是一个粒子处于体积元 \(\mathrm{d}\tau\) 中的概率(有两个粒子同时在其中的概率为高阶小量).由此可见,两个体积元 \(\mathrm{d}\tau_{1}\) 和 \(\mathrm{d}\tau_{2}\) 中粒子数乘积的平均值等于它们每个当中同时各发现一个粒子的概率.对于一对给定粒子,根据双粒子分布函数的定义,这是乘积 \(\overline{f}_{12}^{(2)}\mathrm{d}\tau_{1}\mathrm{d}\tau_{2}\). 可是因为从(很大的)粒子总数中可以有 \(\mathcal{N}(\mathcal{N}-1)\approx\mathcal{N}^{2}\) 方式选出一对粒子,于是我们有
+\begin{equation*}\archiveformula{\left\langle f_{1} \mathrm{d} \tau_{1} \cdot f_{2} \mathrm{d} \tau_{2} \right\rangle = \mathcal{N}^{2} \overline{{{f}}}_{12}^{(2)} \mathrm{d} \tau_{1} \mathrm{d} \tau_{2}.}\end{equation*}
+
+然而，这样获得的等式 \(\langle f_1f_2\rangle = \mathcal{N}^2\overline{f}_{12}^{(2)}\) 仅与相空间中不同点相联系.而过渡至极限 \(r_1, \Gamma_1 \to r_2, \Gamma_2\) ，必须考虑到如果 \(\mathrm{d}\tau_1\) 和 \(\mathrm{d}\tau_2\) 重合， \(\mathrm{d}\tau_1\) 中的一个原子也在 \(\mathrm{d}\tau_2\) 中.考虑到这种情况的关系式是
+\begin{equation*}\archiveformula{\left\langle f_{1} f_{2} \right\rangle = \mathcal{N}^{2} \overline{{{f}}}_{12}^{(2)} + \overline{{{f}}}_{1} \delta \left(\boldsymbol{r}_{1} - \boldsymbol{r}_{2}\right) \delta \left(\Gamma_{1} - \Gamma_{2}\right).}\tag{20.4}\label{eq:20.4}\end{equation*}
+的确，将此等式乘以 \(\mathrm{d}\tau_{1}\mathrm{d}\tau_{2}\) 并对某个小体积 \(\Delta \tau\) 积分后，右边第一项给出 \(\sim (\Delta \tau)^{2}\) 的二阶小量，而含有 \(\delta\) 函数的项给出 \(\overline{f}\Delta \tau\) 为一阶量.因此我们有
+\begin{equation*}\archiveformula{\left\langle \int_{\Delta \tau} \overline{{{f}}} \mathrm{d} \tau \right\rangle = \overline{{{f}}} \Delta \tau ,}\end{equation*}
+
+正应该如此,注意到精确至一阶量在小体积 \(\Delta\tau\) 中只能是或者没有任何粒子或者有一个粒子.
+
+将\eqref{eq:20.4}代入单时关联函数的定义中
+\begin{equation*}\archiveformula{\left\langle \delta f_{1} (0) \delta f_{2} (0) \right\rangle = \left\langle f_{1} (0) f_{2} (0) \right\rangle - \overline{{{f}}}_{1} \overline{{{f}}}_{2},}\end{equation*}
+
+我们得到所寻求的单时关联函数和双粒子分布函数之间的关系：
+\begin{equation*}\archiveformula{\left\langle \delta f_{1} (0) \delta f_{2} (0) \right\rangle = \mathcal{N}^{2} \overline{{f}}_{12}^{(2)} - \overline{{f}}_{1} \overline{{f}}_{2} + \overline{{f}}_{1} \delta(\boldsymbol{r}_{1} - \boldsymbol{r}_{2}) \delta(\Gamma_{1} - \Gamma_{2}).}\tag{20.5}\label{eq:20.5}\end{equation*}
+
+在处于平衡的理想气体中，双粒子分布函数化为乘积 \(\overline{f}_{12}^{(2)} = \overline{f}_1\overline{f}_2 / \mathcal{N}^2\) ，而(20.5）化至\eqref{eq:19.6}.至少，当点1和2之间距离增加时， \(\overline{f}_{12}^{(2)}\) 趋于这个乘积，所以
+\begin{equation*}\archiveformula{\langle   \delta f_{1} (0)   \delta f_{2} (0)   \rangle \to 0  , \quad \text{ \text{当} } | {\pmb r}_{1} - {\pmb r}_{2} | \to \infty   \text{ \text{时} }.}\tag{20.6}\label{eq:20.6}\end{equation*}
+
+双粒子分布函数满足类似于玻尔兹曼方程的一个动理方程. 这个方程可以从对 \(\overline{f}^{(2)}\) 的方程 \eqref{eq:16.9} 推导出来, 类似于对单粒子分布函数的方程由 \eqref{eq:16.7} 推出那样.\footnote{在 \hyperref[sec:17]{\S~17} 中, 方程\eqref{eq:16.9}仅用作特定目的, 即用来从对 \(\overline{f}\) 的方程消去 \(\overline{f}^{(2)}\).} 然而, 我们这里将给出对 \(\overline{f}^{(2)}\) 的方程的另一种推导, 类似于 \hyperref[sec:3]{\S~3} 中对玻尔兹曼方程的推导, 以直观物理论据为基础.
+
+我们取作未知函数的不是 \(\overline{f}^{(2)}\) 本身,而是差值
+\begin{equation*}\archiveformula{\varphi \left(\boldsymbol{r}_{1}, \Gamma_{1}; \boldsymbol{r}_{2}, \Gamma_{2}\right) = \mathcal{N}^{2} \overline{{f}}_{12}^{(2)} - \overline{{f}}_{1} \overline{{f}}_{2},}\tag{20.7}\label{eq:20.7}\end{equation*}
+
+% Source PDF p. 93
+当 \(|\pmb{r}_1 - \pmb{r}_2| \to \infty\) 时，它趋于零（它是不带最后一项的关联函数\eqref{eq:20.5}）。这个量在涨落理论的通常意义上是小量，即与 \(\overline{f}_1\overline{f}_2\) 比较起来是 \(1 / \mathcal{N}\) 的量级。
+
+没有碰撞时, 函数 \(\varphi\) 满足一个方程, 它仅仅表达刘维尔定理, \(\overline{f}^{(2)}\) 沿一对粒子相轨道的恒定性:
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \overline{{{f}}}^{(2)}}{\mathrm{d} t} = \frac{\mathrm{d} \varphi}{\mathrm{d} t} = \boldsymbol{v}_{1} \cdot \frac{\partial \varphi}{\partial \boldsymbol{r}_{1}} + \boldsymbol{v}_{2} \cdot \frac{\partial \varphi}{\partial \boldsymbol{r}_{2}} = 0.}\tag{20.8}\label{eq:20.8}\end{equation*}
+
+由于碰撞引起的 \(\varphi\) 的变化归因于两类过程.
+
+粒子1和2与任何其它粒子的碰撞，而非互相碰撞，引起\eqref{eq:20.8}右边出现 \(\hat{I}_1\varphi +\hat{I}_2\varphi\) 的项，其中 \(\hat{I}_1\) 和 \(\hat{I}_2\) 是分别作用于变量 \(\Gamma_{1}\) 和 \(\Gamma_{2}\) 的线性积分算符\eqref{eq:19.11}.
+
+粒子1和2之间的相互碰撞起特殊作用，引起两个粒子1和2从相空间中一对点同时“跳变”到另一对点.与推导\eqref{eq:3.7}所用严格相同的论据，在\eqref{eq:20.8}右边给出一项 \(\delta(\pmb {r}_1 - \pmb {r}_2)C_{12}(\overline{f})\) ，其中
+\begin{equation*}\archiveformula{C_{12} (\bar{f}) = \int \omega \left(\Gamma_{1}, \Gamma_{2}; \Gamma_{1}^{\prime}, \Gamma_{2}^{\prime}\right) \left(\bar{f}_{1}^{\prime} \bar{f}_{2}^{\prime} - \bar{f}_{1} \bar{f}_{2}\right) d \Gamma_{1}^{\prime} d \Gamma_{2}^{\prime}}\tag{20.9}\label{eq:20.9}\end{equation*}
+
+(在这个积分中, 涨落可以忽略); 因子 \(\delta(\boldsymbol{r}_{1}-\boldsymbol{r}_{2})\) 表达经受碰撞的粒子处于空间同一点这个事实.\footnote{\eqref{eq:20.9} 再对 \(\mathrm{d}\Gamma_{2}\) 积分给出寻常玻尔兹曼碰撞积分.}
+
+这样一来,最后我们得到下列方程
+\begin{equation*}\archiveformula{\boldsymbol{v}_{1} \cdot \frac{\partial \varphi}{\partial \boldsymbol{r}_{1}} + \boldsymbol{v}_{2} \cdot \frac{\partial \varphi}{\partial \boldsymbol{r}_{2}} - \hat{I}_{1} \varphi - \hat{I}_{2} \varphi = \delta(\boldsymbol{r}_{1} - \boldsymbol{r}_{2}) C_{12} (\overline{{f}}).}\tag{20.10}\label{eq:20.10}\end{equation*}
+
+这个方程的解, 按照\eqref{eq:20.5}给出作为对方程\eqref{eq:20.3}在 t=0 时的初条件的函数.\footnote{这个结果应归于下列诸人：C. B. Ганцевич, В. Л. Гуревич, Р. Катилюс (1969), Ш. М. Коган, А. Я. Шульман (1969).}没有右边时, 齐次方程\eqref{eq:20.10}具有解
+\begin{equation*}\archiveformula{\begin{array}{r l} \varphi & = f_{01} \Delta f_{02} + f_{02} \Delta f_{01}, \\ \Delta f_{0} & = \frac{\partial f_{0}}{\partial \mathcal{N}} \Delta \mathcal{N} + \frac{\partial f_{0}}{\partial T} \Delta T + \frac{\partial f_{0}}{\partial \boldsymbol{v}} \cdot \Delta V, \end{array}}\tag{20.11}\label{eq:20.11}\end{equation*}
+
+对应于平衡分布 \(f_{0}\) 中粒子数、温度，以及宏观速度的任意小变化.
+
+然而, 这个“寄生”解, 由于条件当 \(|r_1 - r_2| \to \infty\) 时 \(\varphi \to 0\) 而被排除. 因此, 在平衡的情况, 当积分 \(C_{12}\) 恒为零时, 方程 \eqref{eq:20.10} 给出 \(\varphi = 0\), 我们回到了初条件 \eqref{eq:19.6}.
+
+方程\eqref{eq:20.10}右边,即处于给定态 \(\Gamma_{1}\) 和 \(\Gamma_{2}\) 的粒子间的对碰撞,因此可被认为是在非平衡气体中涨落的单时关联的来源.通过使两个态的占据数产生一个同时的变化,对碰撞产生这些数之间的关联.在平衡态,由于分子对的正碰撞和逆碰撞的严格补偿,这个机理没有任何效应,从而没有任何单时关联.
+
+% Source PDF p. 94
+如果分布 \(\bar{f}\) 不依赖于坐标r(如当偏离平衡是由外场维持时可能出现的那样)，我们可以考虑对气体整个体积平均后的分布函数的涨落，即函数
+\begin{equation*}\archiveformula{f (t, \Gamma) = \frac{1}{\mathscr{V}} \int f (t, r, \Gamma) d^{3} x}\tag{20.12}\label{eq:20.12}\end{equation*}
+的涨落(这里我们用相同字母f来表示,但自变量中不含r).相应关联函数满足的方程,它不同于\eqref{eq:20.3},不包含对坐标的导数的项:
+\begin{equation*}\archiveformula{\left(\frac{\partial}{\partial t} + \boldsymbol{F}_{1} \cdot \frac{\partial}{\partial \boldsymbol{p}_{1}} - \hat{I}_{1}\right) \langle \delta f (t, \Gamma_{1}) \delta f (0, \Gamma_{2}) \rangle = 0, \quad t > 0;}\tag{20.13}\label{eq:20.13}\end{equation*}
+
+方程左边增加了外场作用于粒子的力 F 引起的一项. 单时关联函数
+\begin{equation*}\archiveformula{\begin{array}{r l} \langle \delta f (0, \Gamma_{1}) \delta f (0, \Gamma_{2}) \rangle & = \\ & = \mathcal{N}^{\cdot 2} \overline{{f}}^{(2)} (\Gamma_{1}, \Gamma_{2}) - \overline{{f}} (\Gamma_{1}) \overline{{f}} (\Gamma_{2}) + \frac{\overline{{f}} (\Gamma_{1})}{\mathcal{V}} \delta(\Gamma_{1} - \Gamma_{2}) \equiv \\ & \equiv \varphi (\Gamma_{1}, \Gamma_{2}) + \frac{\overline{{f}} (\Gamma_{1})}{\mathcal{V}} \delta(\Gamma_{1} - \Gamma_{2}) \end{array}}\tag{20.14}\label{eq:20.14}\end{equation*}
+
+满足方程
+\begin{equation*}\archiveformula{\left[ \boldsymbol{F}_{1} \cdot \frac{\partial}{\partial \boldsymbol{p}_{1}} + \boldsymbol{F}_{2} \cdot \frac{\partial}{\partial \boldsymbol{p}_{2}} - (\hat{I}_{1} + \hat{I}_{2}) \right] \varphi (\Gamma_{1}, \Gamma_{2}) = C_{12} (\varphi (\Gamma_{1}, \Gamma_{2})).}\tag{20.15}\label{eq:20.15}\end{equation*}
+
+如果气体处于闭合容器中. 这个方程要在表达气体中粒子总数为固定值(无涨落)的附加条件下来求解:
+\begin{equation*}\archiveformula{\int \left\langle \delta f (0, \Gamma_{1}) \delta f (0, \Gamma_{2}) \right\rangle \mathrm{d} \Gamma_{1} = \int \left\langle \delta f (0, \Gamma_{1}) \delta f (0, \Gamma_{2}) \right\rangle \mathrm{d} \Gamma_{2} = 0.}\tag{20.16}\label{eq:20.16}\end{equation*}
+
+这个条件在平衡情况下也必须满足,但它不是被表达式 \(\left[\bar{f}\left(\Gamma_{1}\right)/\mathscr{V}\right]\delta\left(\Gamma_{1}-\Gamma_{2}\right)\) 所满足,后者对应于关联函数\eqref{eq:19.6}.正确的表达式可以依靠任意选择\eqref{eq:20.11}而获得,适当地挑选参量 \(\Delta N\),我们得到
+\begin{equation*}\archiveformula{\langle \delta f (0, \Gamma_{1}) \delta f (0, \Gamma_{2}) \rangle = \frac{1}{\mathcal{V}} \overline{{{f}}} (\Gamma_{1}) \delta(\Gamma_{1} - \Gamma_{2}) - \frac{1}{\mathcal{N}} \overline{{{f}}} (\Gamma_{1}) \overline{{{f}}} (\Gamma_{2}).}\tag{20.17}\label{eq:20.17}\end{equation*}
+
+这个关联函数还包括并不含有 \(\delta\) 函数的一项.

@@ -1,0 +1,111 @@
+## 题面
+
+> [中文第 3 卷 · §132 · 第 5 题 · 原书 PDF 第 513 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch17-ex-s132-problems.tex) / [英文第 3 卷 · §132 · 第 5 题 · 原书 PDF 第 564 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch17-ex-s132-problems.tex)
+
+求慢粒子在中心势 $U(r)=-U_0e^{-r/a}$ 中的散射振幅，其中 $U_0>0$，$a$ 为势的衰减长度。
+
+## 解答
+
+### 解题思路
+
+低能振幅由零能 $s$ 波径向解在远处的斜率和截距决定。指数势可通过换元化为零阶贝塞尔方程，此时第二类贝塞尔函数中的对数项恰好提供径向解中与 $r$ 成正比的部分。
+
+### 零能径向解
+
+设粒子质量为 $m$，$\kappa=\sqrt{2mU_0}/\hbar$，$\chi=rR_0$。零能径向方程和原点条件是
+
+$$
+\chi''+\kappa^2e^{-r/a}\chi=0,\qquad \chi(0)=0.
+$$
+
+令 $x=2a\kappa e^{-r/(2a)}$，则
+
+$$
+\frac{\mathrm d^2\chi}{\mathrm dr^2}
+=\frac{1}{4a^2}\left(x^2\frac{\mathrm d^2\chi}{\mathrm dx^2}
++x\frac{\mathrm d\chi}{\mathrm dx}\right),
+\qquad
+\kappa^2e^{-r/a}=\frac{x^2}{4a^2}.
+$$
+
+代入方程得到 $x^2\chi_{xx}+x\chi_x+x^2\chi=0$，故 $\chi=AJ_0(x)+BY_0(x)$。这里 $J_0$、$Y_0$ 分别是第一类和第二类贝塞尔函数，$Y_0$ 也记为 $N_0$。令 $x_0=2a\kappa$，由原点条件得 $AJ_0(x_0)+BY_0(x_0)=0$。
+
+### 远距匹配与振幅
+
+对于固定的 $\kappa a$，取 $k$ 足够小，可选取同时满足 $x\ll1$ 与 $kr\ll1$ 的匹配区。令 $\gamma_{\rm E}$ 为欧拉常数。用 $J_0(x)=1+O(x^2)$ 和 $Y_0(x)=(2/\pi)[\ln(x/2)+\gamma_{\rm E}]+O(x^2|\ln x|)$，得到
+
+$$
+\chi\simeq
+A+\frac{2B}{\pi}\bigl[\ln(\kappa a)+\gamma_{\rm E}\bigr]
+-\frac{B}{\pi a}r.
+$$
+
+若 $\chi\simeq c_1r+c_2$，低能振幅为 $f(0)=c_2/c_1$。利用 $A/B=-Y_0(x_0)/J_0(x_0)$，有
+
+$$
+\boxed{
+f(0)=a\pi\frac{Y_0(2\kappa a)}{J_0(2\kappa a)}
+-2a\bigl[\ln(\kappa a)+\gamma_{\rm E}\bigr].
+}
+$$
+
+### 弱势、深势与共振
+
+当 $\kappa a\ll1$ 时，需要保留 $Y_0$ 展开中除对数以外的第一项，因为两个对数项在振幅中相消。具体地，
+
+$$
+Y_0(x)=\frac2\pi\left(\bigl[\ln(x/2)+\gamma_{\rm E}\bigr]J_0(x)
++\frac{x^2}{4}+O(x^4)\right).
+$$
+
+因此 $f(0)=2a^3\kappa^2+O\bigl(a(\kappa a)^4\bigr)$。一级玻恩近似也给出 $-(2m/\hbar^2)\int_0^\infty U(r)r^2\,\mathrm dr=2a^3\kappa^2$。
+
+当 $\kappa a\gg1$ 时，$J_0(x_0)$ 和 $Y_0(x_0)$ 的大宗量主项分别正比于 $\cos(x_0-\pi/4)$ 和 $\sin(x_0-\pi/4)$。在远离 $J_0$ 零点、比值 $Y_0/J_0$ 保持有界的深势区间，振幅的主项为 $-2a[\ln(\kappa a)+\gamma_{\rm E}]$。深势条件本身无法保证这一近似，因为随着势深增加会反复经过 $J_0(x_0)=0$ 的位置。
+
+恰在 $J_0(x_0)=0$ 时，原点条件要求 $B=0$，远处的零能解趋于常数，散射长度发散。这对应零能共振。此时应保留有限波数，在 $f_0(k)=1/(k\cot\delta_0-ik)$ 中，短程指数势在共振点满足 $k\cot\delta_0=O(k^2)$，所以 $f_0(k)\sim i/k$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. After the change of variable
+
+$$
+x = 2 a \kappa e ^ {- r / 2 a}, \quad \kappa = \sqrt {(2 m U _ {0}) / h},
+$$
+
+equation (132.1) for the function $\chi = rR_0$ becomes
+
+$$
+\frac {\mathrm{d} ^ {2} \chi}{\mathrm{d} x ^ {2}} + \frac {1}{x} \frac {\mathrm{d} \chi}{\mathrm{d} x} + \chi = 0.
+$$
+
+The general solution of this equation is
+
+$$
+\chi = A J _ {0} (x) + B N _ {0} (x),
+$$
+
+where $J_{0}$ and $N_{0}$ are the Bessel functions of the first and second kinds. The condition $\chi = 0$ for r = 0 gives
+
+$$
+A / B = - N _ {0} (2 \kappa a) / J _ {0} (2 \kappa a).
+$$
+
+The region $a \ll r \ll 1 / k$ corresponds to $x \ll 1$ (it is assumed, of course, that $a \kappa \exp(-1 / ak) \ll 1$ ; here
+
+$$
+\chi \approx A + B \frac {2}{\pi} \log \frac {1}{2} \gamma x = A + \frac {2 B}{\pi} \log \kappa a \gamma - \frac {B r}{\pi a},
+$$
+
+where $\gamma = e^{C} = 1.78 \ldots$ (C is Euler's constant). This expression corresponds to formula (132.3), and from the values of $c_{1}$ and $c_{2}$ thus obtained we find the scattering amplitude
+
+$$
+\begin{array}{l} f = - a \left(\frac {\pi A}{B} + 2 \log \kappa a \gamma\right) \\ = \frac {a \pi}{J _ {0} (2 \kappa a)} \left[ N _ {0} (2 \kappa a) - \frac {2}{\pi} \log \kappa a \gamma J _ {0} (2 \kappa a) \right]. \end{array}
+$$
+
+In the limit $\kappa a \ll 1$ , $f = 2a^3\kappa^2$ , in accordance with the Born approximation (126.14). For $\kappa a \gg 1$ we have $f = -2a \log \kappa a\gamma$ .
+
+[Source: Quantum Mechanics, §132, Problem 5, English PDF pp. 564–565.]
+
+---

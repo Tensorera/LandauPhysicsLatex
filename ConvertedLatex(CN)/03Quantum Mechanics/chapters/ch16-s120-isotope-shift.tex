@@ -1,0 +1,33 @@
+\setcounter{section}{119}\section{同位素移位}\label{sec:120}
+
+% Source PDF p. 465
+原子核的特殊性质(有限的质量,大小,自旋)使它不同于库仑场有固定力心,这对原子的电子能级产生一定的影响.
+
+其中的一个效应称为能级的同位素移位, 这是原子从一个同位素变到另一个同位素时的能级变动. 当然, 我们感兴趣的实际上并不是一个能级的变动, 而是谱线中观测到的能级间距的变动, 由于这一原因, 我们实际上需要考虑的并不是原子的整个电子壳层的能量, 而只是与参与跃迁的电子有关的那一部分能量.
+
+轻原子中,同位素移位主要来自核的有限质量,计及核的运动后,哈密顿算符中出现以下一项:
+\begin{equation*}\archiveformula{\frac{1}{2 M} \left(\sum_{i} \hat{\boldsymbol{p}}_{i}\right)^{2},}\end{equation*}
+式中的 \(M\) 是核的质量, \(\pmb{p}_i\) 是电子的动量\footnote{在原子的质心系中，原子核动量和电子动量之和等于零： \(p_{\text{核}} + \Sigma p_{i} = 0\). 因此它们的总动能为}. 来自这个效应的同位素移位因而由以下平均值给出:
+\begin{equation*}\archiveformula{\frac{1}{2} \left(\frac{1}{M_{1}} - \frac{1}{M_{2}}\right) \overline{{\left(\sum_{i} p_{i}\right)^{2}}},}\tag{120.1}\label{eq:120.1}\end{equation*}
+
+这个平均是由有关原子态的波函数算出的 \((M_{1}\) 和 \(M_{2}\) 是两个同位素的核质量).
+
+重原子中, 同位素移位的主要贡献来自原子核的有限大小. 这个效应实际上只对处于 s 态的外电子能级才是显著的, 由于 s 态波函数 (与 \(l \neq 0\) 的态不同) 当 \(r \to 0\) 时不趋于零, 所以在“核内”找到电子的概率比较大. 我们来计算这种情形下的同位素移位\footnote{以下给出的计算中没有考虑到原子核附近电子运动的相对论效应,从而只当条件 \(Ze^2/\hbar c \ll 1\) 满足时才能成立.}.
+
+令 \(\varphi(r)\) 为核场的实际静电势, 不同于点电荷 Ze 的库仑势 Ze/r. 与纯库仑场 Ze/r 中的值相比较, 电子能量的改变由下列积分给出:
+\begin{equation*}\archiveformula{\Delta E = - e \int \left(\varphi - \frac{Z e}{r}\right) \psi^{2} (r) d V,}\tag{120.2}\label{eq:120.2}\end{equation*}
+式中的 \(\psi(r)\) 是电子波函数, s 态中这个函数是球对称的并且是实函数. 上式中的积分从形式上讲来虽然延及整个空间, 但实际上被积函数中的 \(\varphi - Ze/r\) 只在核体积内才不等于零. 另一方面, 当 \(r \to 0\) 时 s 态波函数趋于一个常数 (参考 \hyperref[sec:32]{\S~32}), 而且实际上甚至在核外就已经达到了这个常数值. 因此可把 \(\psi^2\) 移出积分号外,并把这个由库仑点电荷算出的 \(\psi(r)\) 改成它在 r=0 处的值.
+
+\archivenote{\(\frac{\pmb{p}_{\text{\text{核}}}^2}{2M} + \frac{1}{2m} \sum_i \pmb{p}_i^2 = \frac{1}{2M} \left( \sum_i \pmb{p}_i \right)^2 + \frac{1}{2m} \Sigma \pmb{p}_i^2.\)}
+
+% Source PDF p. 466
+为了进一步变换这个积分,利用恒等式 \(\Delta r^{2}=6\) 并把\eqref{eq:120.2}写成以下形式:
+\begin{equation*}\archiveformula{\Delta E = - \frac{1}{6} e \psi^{2} (0) \int \left(\varphi - \frac{Z e}{r}\right) \Delta r^{2} d V = - \frac{1}{6} e \psi^{2} (0) \int r^{2} \Delta \left(\varphi - \frac{Z e}{r}\right) d V}\end{equation*}
+
+体积分的变换中已经利用了无穷远面上的积分等于零的事实. 但是 \(\Delta \frac{1}{r} = -4\pi \delta(\pmb {r})\) ，而且对所有的 \(r\) 有 \(r^2\delta(\pmb {r}) = 0.\) 再根据静电学的泊松公式 \(\Delta \varphi = -4\pi \rho\) ，式中的 \(\pmb{\rho}\) 现在是原子核内的电荷密度分布. 最后得下列结果：
+\begin{equation*}\archiveformula{\Delta E = \frac{2 \pi}{3} \psi^{2} (0) Z e^{2} \overline{{{r^{2}}}},}\tag{120.3}\label{eq:120.3}\end{equation*}
+式中
+\begin{equation*}\archiveformula{\overline{{{{r^{2}}}}} = \frac{1}{Z e} \int \rho r^{2} \mathrm{d} V}\end{equation*}
+是原子核的质子均方半径. 核内质子均匀分布时, \(\overline{r^2} = 3R^2 / 5\), \(R\) 是核的几何半径. 能级的同位素移位等于两个同位素的\eqref{eq:120.3}式之差.
+
+\hyperref[sec:71]{\S~71} 中曾经估计过 \(\psi(0)\), 表明它和原子序 (假定很大) 的关系为 \(\sqrt{Z}\). 因此 \eqref{eq:120.3} 所表示的分裂值和 \(R^{2}Z^{2}\) 成正比.

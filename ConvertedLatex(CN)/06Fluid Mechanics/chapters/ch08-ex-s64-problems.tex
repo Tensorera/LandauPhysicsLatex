@@ -1,0 +1,50 @@
+\archiveproblems{习题}
+
+% Source PDF p. 299
+1. 一个弱分散二相系由悬浮着小液滴的蒸气（“湿蒸气”）或含有小蒸气泡的液体组成，求其中的声速。设声波的波长远大于该二相系不均匀性的尺度。
+
+\noindent \textbf{解:} 在二相系中, \(p\) 和 \(T\) 不是独立变量, 它们之间的关系由相平衡方程给出. 系统的压缩或膨胀伴随着物质从一个相到另一个相的转变. 设 \(x\) 是系统中 2 相的质量分数, 则
+\begin{equation*}\archiveformula{s = (1 - x) s_{1} + x s_{2}, \quad V = (1 - x) V_{1} + x V_{2},}\tag{1}\end{equation*}
+这里用下标1和2区别纯的1相和2相的相关各量.为了计算导数 \((\partial V / \partial p)_s\) ，我们从变量 \(p,s\) 变换到 \(p,x,\) 从而得到
+\begin{equation*}\archiveformula{\left(\frac{\partial V}{\partial p}\right)_{s} = \left(\frac{\partial V}{\partial p}\right)_{x} - \frac{\left(\frac{\partial V}{\partial x}\right)_{p} \left(\frac{\partial s}{\partial p}\right)_{x}}{\left(\frac{\partial s}{\partial x}\right)_{p}}.}\end{equation*}
+
+把 (1) 代入此式, 结果给出
+\begin{equation*}\archiveformula{\left(\frac{\partial V}{\partial p}\right)_{s} = x \left[ \frac{\mathrm{d} V_{2}}{\mathrm{d} p} - \frac{V_{2} - V_{1}}{s_{2} - s_{1}} \frac{\mathrm{d} s_{2}}{\mathrm{d} p} \right] + (1 - x) \left[ \frac{\mathrm{d} V_{1}}{\mathrm{d} p} - \frac{V_{2} - V_{1}}{s_{2} - s_{1}} \frac{\mathrm{d} s_{1}}{\mathrm{d} p} \right].}\tag{2}\end{equation*}
+
+% Source PDF p. 300
+利用 (1) 和 (2), 按照公式 \eqref{eq:64.8} 即可求出声速.
+
+展开对压强的导数 \(\mathrm{d} / \mathrm{d}p\) ，引入从1相到2相的相变潜热 \(q = T(s_{2} - s_{1})\) ，并利用关于沿相平衡线的导数的克拉珀龙-克劳修斯方程(见第五卷§82)
+\begin{equation*}\archiveformula{\frac{\mathrm{d} p}{\mathrm{d} T} = \frac{q}{T (V_{2} - V_{1})},}\end{equation*}
+
+我们得到 (2) 中第一对方括号内的表达式, 其形式为
+\begin{equation*}\archiveformula{\left(\frac{\partial V_{2}}{\partial p}\right)_{T} + \frac{2 T}{q} \left(\frac{\partial V_{2}}{\partial T}\right)_{p} (V_{2} - V_{1}) - \frac{T c_{p 2}}{q^{2}} (V_{2} - V_{1})^{2}.}\end{equation*}
+
+类似地可以变换第二对方括号内的表达式.
+
+设 1 相是液体, 2 相是蒸气. 我们把后者看做理想气体, 而质量体积 \(V_{1}\) 与 \(V_{2}\) 相比可以忽略不计. 如果 \(x \ll 1\) (液体中含有少量蒸气泡), 则对声速可以得到
+\begin{equation*}\archiveformula{c = \frac{q \mu p V_{1}}{R T \sqrt{c_{p 1} T}}}\tag{3}\end{equation*}
+
+(R 是气体常量, \(\mu\) 是摩尔质量). 一般而言, 这个速度非常小. 因此, 当液体中形成蒸气泡 (发生空化) 时, 其中的声速会突然急剧下降.
+
+如果 \(1 - x \ll 1\) (蒸气中含有少量液滴), 就得到
+\begin{equation*}\archiveformula{\frac{1}{c^{2}} = \frac{\mu}{R T} - \frac{2}{q} + \frac{c_{p 2} T}{q^{2}}.}\tag{4}\end{equation*}
+与纯气体中的声速 \eqref{eq:64.15} 进行对比, 我们发现, 这里增加第二相也导致声速降低, 尽管降低得远没有那样显著.
+
+在两者之间, 当 \(x\) 从 0 增大到 1 时, 声速从值 (3) 单调地增大到值 (4).
+
+我们指出, 对于 \(x = 0\) 和 \(x = 1\), 声速在系统从单相系转变为二相系时会发生突跃. 其结果是, 对于非常接近 0 或 1 的 \(x\) 值, 即使声波的振幅很小, 通常的线性声学理论一般也不再适用, 因为在这些条件下, 由声波导致的压缩和膨胀伴随着从二相系向单相系 (以及相反的) 的转变, 而这完全破坏了对线性理论非常重要的声速不变假设.
+
+2. 设气体被加热到极高的温度, 以至于其中的平衡黑体辐射压与气体本身的压强相当, 求气体中的声速.
+
+\noindent \textbf{解:} 物质的压强等于
+\begin{equation*}\archiveformula{p = n T + \frac{a}{4} T^{4},}\end{equation*}
+而熵等于
+\begin{equation*}\archiveformula{s = \frac{1}{m} \ln \frac{T^{3 / 2}}{n} + \frac{a T^{3}}{n}.}\end{equation*}
+
+在这些表达式中, 第一项与粒子有关, 第二项与辐射有关; \(n\) 是粒子数密度, \(m\) 是粒子质量, \(a = 4\pi^2 / 45\hbar^3 c^3\) (见第五卷 §63)\footnote{在本书中，处处都用能量单位来度量温度.}. 黑体辐射对物质密度不起作用, 所以 \(\rho = mn\). 为了区别于光速的记号 \(c\), 这里用字母 \(u\) 表示声速. 把导数写为雅可比行列式的形式, 有
+% Source PDF p. 301
+\begin{equation*}\archiveformula{u^{2} = \frac{\partial(p , s)}{\partial(\rho , s)} = \frac{\partial(p , s)}{\partial(n , T)} / \frac{\partial(\rho , s)}{\partial(n , T)}.}\end{equation*}
+
+计算这些雅可比行列式后得到
+\begin{equation*}\archiveformula{u^{2} = \frac{5 T}{3 m} \left[ 1 + \frac{2 a^{2} T^{6}}{5 n (n + 2 a T^{3})} \right].}\end{equation*}

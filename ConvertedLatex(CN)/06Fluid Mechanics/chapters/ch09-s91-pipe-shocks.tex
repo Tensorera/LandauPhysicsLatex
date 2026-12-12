@@ -1,0 +1,48 @@
+\setcounter{section}{90}\section{激波沿管道的传播}\label{sec:91}
+
+% Source PDF p. 406
+设一种介质充满一个变截面长管, 我们来研究激波沿该管道的传播. 我们的目的是揭示激波面积的变化对其速度的影响 (G.B.惠瑟姆, 1958).
+
+我们将认为, 管道横截面面积 \(S(x)\) 沿其长度方向 \((x\) 轴) 只有很缓慢的变化, 即在管道宽度量级的距离上变化很小. 这样就能够应用在 \hyperref[sec:77]{\S~77} 中已经用过的近似 (称之为水力学近似): 可以认为流动中的所有物理量在管道的每一个横截面上均匀分布, 而速度指向管轴方向. 换言之, 可以把流动看做准一维的. 这样的流动可由以下方程描述:
+\begin{equation*}\archiveformula{\frac{\partial v}{\partial t} + v \frac{\partial v}{\partial x} + \frac{1}{\rho} \frac{\partial p}{\partial x} = 0,}\tag{91.1}\label{eq:91.1}\end{equation*}
+\begin{equation*}\archiveformula{\frac{\partial p}{\partial t} + v \frac{\partial p}{\partial x} - c^{2} \left(\frac{\partial \rho}{\partial t} + v \frac{\partial \rho}{\partial x}\right) = 0,}\tag{91.2}\label{eq:91.2}\end{equation*}
+\begin{equation*}\archiveformula{S \frac{\partial \rho}{\partial t} + \frac{\partial}{\partial x} (\rho v S) = 0.}\tag{91.3}\label{eq:91.3}\end{equation*}
+
+第一个是欧拉方程, 第二个是绝热方程, 第三个是写为形式 \eqref{eq:77.1} 的连续性方程.
+
+我们进一步认为, 管道横截面面积 \(S(x)\) 不仅要缓慢变化, 而且其变化值在全部管长上也始终很小. 为了揭示我们所关心的问题, 这样的假设已经足够. 于是, 横截面变化对流动的扰动也很小, 因而可以对方程 \eqref{eq:91.1}—\eqref{eq:91.3} 作线性化处理. 最后, 还应当提出适当的初始条件, 以便排除任何可能影响激波运动的无关扰动. 我们只关心与 \(S(x)\) 的变化有关的扰动. 为了实现这个目的, 可以认为激波在初始时刻沿横截面保持不变的一段管道常速运动, 而横截面面积在某一点右边才开始变化 (取该点为 \(x = 0\) ).
+
+% Source PDF p. 407
+线性化的方程 \eqref{eq:91.1}—\eqref{eq:91.3} 具有以下形式:
+\begin{equation*}\archiveformula{\begin{array}{c} \frac{\partial \delta v}{\partial t} + v \frac{\partial \delta v}{\partial x} + \frac{1}{\rho} \frac{\partial \delta p}{\partial x} = 0, \\ \frac{\partial \delta p}{\partial t} + v \frac{\partial \delta p}{\partial x} - c^{2} \left(\frac{\partial \delta \rho}{\partial t} + v \frac{\partial \delta \rho}{\partial x}\right) = 0, \\ \frac{\partial \delta \rho}{\partial t} + v \frac{\partial \delta \rho}{\partial x} + \rho \frac{\partial \delta v}{\partial x} + \frac{\rho v}{S} \frac{\partial \delta S}{\partial x} = 0, \end{array}}\end{equation*}
+式中没有角标的字母表示一维流的相应物理量在管道常截面段中的常量值, 而记号 \(\delta\) 表示这些量在管道变截面段中的变化值. 用 \(\rho c\) 乘第一个方程, 用 \(c^2\) 乘第三个方程, 然后把全部三个方程加起来, 我们得到以下形式的组合:
+\begin{equation*}\archiveformula{\left[ \frac{\partial}{\partial t} + (v + c) \frac{\partial}{\partial x} \right] (\delta p + \rho c \delta v) = - \frac{\rho v c^{2}}{S} \frac{\partial \delta S}{\partial x}.}\tag{91.4}\label{eq:91.4}\end{equation*}
+
+这个方程的通解由两部分之和给出, 一部分是齐次方程的通解, 另一部分是带右侧项的方程的特解. 前者为 \(F(x - vt - ct)\), 其中 \(F\) 是任意函数, 它描述来自左侧的声扰动. 但是在 \(x < 0\) 的等截面段没有扰动, 所以应当取 \(F \equiv 0\). 因此, 方程的解化为非齐次方程的积分:
+\begin{equation*}\archiveformula{\delta p + \rho c \delta v = - \frac{\rho v c^{2}}{v + c} \frac{\delta S}{S}.}\tag{91.5}\label{eq:91.5}\end{equation*}
+
+激波以速度 \(v_{1} > c_{1}\) 沿静止介质从左向右运动, 静止介质具有给定参量值 \(p_{1}, \rho_{1}\). 激波后方介质 (介质 2) 的运动由解 \eqref{eq:91.5} 确定, 它适用于间断面在所给时刻所到达的位置左侧的全部管道. 激波通过之后, 所有物理量在管道的每一个横截面上都不再随时间变化, 即它们等于相应物理量在气体穿过间断面时的值: 压强 \(p_{2}\), 密度 \(\rho_{2}\) 和速度 \(v_{1} - v_{2}\) (按照本章所用记号, \(v_{2}\) 表示气体相对于运动激波的速度, 于是气体相对于管道壁的速度为 \(v_{1} - v_{2}\) ). 在这些记号下 (仍然分离出这些量的变化部分), 我们把等式 \eqref{eq:91.5} 写为以下形式:
+\begin{equation*}\archiveformula{\frac{\delta S}{S} = - \frac{v_{1} - v_{2} + c_{2}}{\rho_{2} (v_{1} - v_{2}) c_{2}^{2}} [ \delta p_{2} + \rho_{2} c_{2} (\delta v_{1} - \delta v_{2}) ].}\tag{91.6}\label{eq:91.6}\end{equation*}
+
+可以把全部 \(\delta v_{1}, \delta v_{2}, \delta p_{2}\) 通过其中一个量表示出来, 例如通过 \(\delta v_{1}\) 表示. 为此, 我们在间断面上取关系式 \eqref{eq:85.1}, \eqref{eq:85.2} 的变分 (当 \(p_{1}\) 和 \(\rho_{1}\) 给定时):
+\begin{equation*}\archiveformula{\begin{array}{c} \rho_{1} \delta v_{1} = v_{2} \delta \rho_{2} + \rho_{2} \delta v_{2}, \\ 2 j (\delta v_{1} - \delta v_{2}) = \delta p_{2} + v_{2}^{2} \delta \rho_{2} \end{array}}\end{equation*}
+
+(其中 \(j = \rho_{1}v_{1} = \rho_{2}v_{2}\) 是未受扰动的质量流). 还应当补充关系式
+\begin{equation*}\archiveformula{\delta p_{2} = \frac{\mathrm{d} p_{2}}{\mathrm{d} \rho_{2}} \delta \rho_{2},}\end{equation*}
+% Source PDF p. 408
+其中的导数是沿于戈尼奥绝热线取的. 计算给出以下最终结果:
+\begin{equation*}\archiveformula{- \frac{1}{S} \frac{\delta S}{\delta v_{1}} = \frac{v_{1} - v_{2} + c_{2}}{v_{1} c_{2}} \left[ \frac{1 + 2 v_{2} / c_{2} - h}{1 + h} \right],}\tag{91.7}\label{eq:91.7}\end{equation*}
+其中又引入了记号
+\begin{equation*}\archiveformula{h = - \frac{j^{2}}{\rho_{2}^{2}} \frac{\mathrm{d} \rho_{2}}{\mathrm{d} p_{2}} = j^{2} \frac{\mathrm{d} V_{2}}{\mathrm{d} p_{2}}.}\tag{91.8}\label{eq:91.8}\end{equation*}
+
+关系式 \eqref{eq:91.7} 把激波相对于它前方静止气体的速度的变化值 \(\delta v_{1}\) 与管道横截面面积的变化值 \(\delta S\) 联系起来.
+
+在 \eqref{eq:91.7} 中, 方括号前面的系数为正, 所以比值 \(\delta v_{1} / \delta S\) 的符号取决于方括号中表达式的符号. 对于所有的稳定激波, 这个符号为正, 所以 \(\delta v_{1} / \delta S < 0\). 但是, 只要波纹不稳定性条件 \eqref{eq:90.12}, \eqref{eq:90.13} 中的任何一个成立, 方括号中的表达式就是负的, 于是 \(\delta v_{1} / \delta S > 0\).
+
+\archiveimage{0.190}{p0408-1662.jpg}
+
+这个结果使我们有可能直观地解释不稳定性的原因. 图 62 给出向右移动的激波“波纹面”，箭头指示流线方向. 在激波的移动过程中，面积 \(\delta S\) 在向前凸出的那部分间断面上增大，而在落后的那部分间断面上缩小. 当 \(\delta v_{1}/\delta S < 0\) 时，向前凸出的部分减速，
+
+图62
+
+而落后的部分加速, 所以间断面趋于变平. 相反, 当 \(\delta v_{1} / \delta S > 0\) 时, 间断面形状的扰动趋于加剧: 向前凸出的部分更加凸出, 落后的部分更加落后①.

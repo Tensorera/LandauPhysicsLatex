@@ -1,0 +1,51 @@
+## 题面
+
+> [中文第 5 卷 · §39 · 第 3 题 · 原书 PDF 第 117 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s39-problems.tex) / [英文第 5 卷 · §39 · 第 3 题 · 原书 PDF 第 135 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s39-problems.tex)
+
+求单位时间内撞到单位面积器壁上的气体分子所携带的总动能。
+
+## 解答
+
+### 解题思路
+
+用速率在 $v$ 与 $v+\mathrm dv$ 之间的撞壁通量乘以单分子的平动动能 $mv^2/2$。把各速率的贡献相加，就得到入射动能通量。
+
+### 对撞壁通量作动能加权
+
+设气体在器壁参考系中处于热平衡且无整体流动，分子质量为 $m$，数密度为 $N/V$，温度 $T$ 取能量单位。前一题将麦克斯韦速度分布乘以法向速度并对入射半球积分，得到
+
+$$
+\mathrm d\nu_v
+=\frac NV\,\pi\left(\frac{m}{2\pi T}\right)^{3/2}
+v^3e^{-mv^2/(2T)}\,\mathrm dv.
+$$
+
+因此，单位面积、单位时间的入射平动动能为
+
+$$
+E_{\mathrm{inc}}
+=\int_0^\infty \frac{mv^2}{2}\,\mathrm d\nu_v
+=\frac NV\,\pi\left(\frac{m}{2\pi T}\right)^{3/2}
+\frac m2\int_0^\infty v^5e^{-mv^2/(2T)}\,\mathrm dv.
+$$
+
+令 $x=mv^2/(2T)$，则 $v^5\,\mathrm dv=\tfrac12(2T/m)^3x^2\,\mathrm dx$。由 $\int_0^\infty x^2e^{-x}\,\mathrm dx=2$ 及理想气体物态方程 $P=(N/V)T$，得到
+
+$$
+\boxed{E_{\mathrm{inc}}=\frac NV\sqrt{\frac{2T^3}{m\pi}}
+=P\sqrt{\frac{2T}{m\pi}}}.
+$$
+
+将其除以总撞壁通量 $(N/V)\sqrt{T/(2\pi m)}$，可得每个入射分子平均携带 $2T$ 的平动动能。法向速度加权使速率较大的分子在入射通量中占比更高。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION.
+
+$$
+E _ {\mathrm{inc}} = \frac {N}{V} \sqrt {\frac {2 T ^ {3}}{m \pi}} = P \sqrt {\frac {2 T}{m \pi}}.
+$$
+
+---

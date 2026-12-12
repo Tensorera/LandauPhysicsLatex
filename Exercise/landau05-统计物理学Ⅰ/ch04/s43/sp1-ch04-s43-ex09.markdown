@@ -1,0 +1,65 @@
+## 题面
+
+> [中文第 5 卷 · §43 · 第 9 题 · 原书 PDF 第 126 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s43-problems.tex) / [英文第 5 卷 · §43 · 第 9 题 · 原书 PDF 第 146 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s43-problems.tex)
+
+理想气体经历一个由两个等压过程和两个等温过程组成的循环。各状态以 $(P,T)$ 表示，依次为
+
+$$
+(P_1,T_1)\longrightarrow(P_1,T_2)
+\longrightarrow(P_2,T_2)\longrightarrow(P_2,T_1)
+\longrightarrow(P_1,T_1).
+$$
+
+求整个循环中外界对气体所做的净功和气体吸收的净热量。取 $k_{\mathrm B}=1$，可略去在能量差中抵消的常数项。
+
+## 解答
+
+### 解题思路
+
+等压功可以用温差表示，两段等压过程的温度变化恰好相反。等温功原本用体积比表示，沿等温线用 $PV=\text{常数}$ 就能改写成题给的压强比。
+
+### 计算各段的功
+
+记 $N$ 为粒子数，$R$ 为外界对气体所做的净功。等压时，$R=-P\Delta V=-N\Delta T$，所以两段等压功为
+
+$$
+R_{1\to2}=-N(T_2-T_1),
+\qquad
+R_{3\to4}=-N(T_1-T_2).
+$$
+
+这两项之和为零。在温度 $T$ 下，若气体从压强 $P_{\mathrm i}$ 变到 $P_{\mathrm f}$，则 $V_{\mathrm f}/V_{\mathrm i}=P_{\mathrm i}/P_{\mathrm f}$，外界做功为
+
+$$
+-\int_{V_{\mathrm i}}^{V_{\mathrm f}}P\,\mathrm dV
+=-NT\ln\frac{V_{\mathrm f}}{V_{\mathrm i}}
+=NT\ln\frac{P_{\mathrm f}}{P_{\mathrm i}}.
+$$
+
+于是两段等温功分别为
+
+$$
+R_{2\to3}=NT_2\ln\frac{P_2}{P_1},
+\qquad
+R_{4\to5}=NT_1\ln\frac{P_1}{P_2}.
+$$
+
+### 求循环净功与净热量
+
+合计各段功，并用循环的 $\Delta E=0$，可得
+
+$$
+\boxed{
+R=N(T_2-T_1)\ln\frac{P_2}{P_1},
+\qquad
+Q=-R=N(T_2-T_1)\ln\frac{P_1}{P_2}
+}.
+$$
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The work done on the gas in the isobaric processes is (see Problem 4) $N(T_{1} - T_{2})$ and $N(T_{2} - T_{1})$ , and that in the isothermal processes is $NT_{2}\log (P_{2} / P_{1})$ and $NT_{1}\log (P_{1} / P_{2})$ . The sum of these is $R = N(T_{2} - T_{1})\log (P_{2} / P_{1})$ .
+
+---

@@ -1,0 +1,88 @@
+\setcounter{section}{52}\section{几何光学}\label{sec:53}
+
+% Source PDF p. 159
+平面波的特征是它的传播方向和振幅处处相同. 任意的电磁波当然没有这种特性.
+
+然而，在许多情况下，电磁波虽然不是平面波，但具有如下特性，即它们在空间的每一个小区域内可以当做是平面波。为了满足这个要求，显然，波的振幅和方向在与波长同数量级的距离内必须是几乎不变的。
+
+如果这个条件被满足了，我们可以引入一个所谓波面，它是这样一个面，在该面上的所有点，波的相位（在给定时刻）都是一样的（平面波的波面显然是一个与光的传播方向相垂直的平面）。在空间的每一个小区域内，我们可以说光的传播方向垂直于波面。这样，我们可以引入光线这个概念，光线是其上每一点的切线都同光的传播方向相合的线。
+
+用这种方法研究波的传播规律属于几何光学的范畴. 因此, 几何光学将波的传播, 特别是光的传播, 当做光线的传播, 因而完全同它的波的特性脱离了关系. 换句话说, 几何光学相当于波长 \(\lambda \rightarrow 0\) 的极限情形.
+
+我们现在来求几何光学的基本方程——决定光线方向的方程. 设 \(f\) 是描写波场的任意一个量（ \(\pmb{E}\) 或 \(\pmb{H}\) 的任意一个分量）. 在单色平面波中， \(f\) 有下面的形式：
+\begin{equation*}\archiveformula{f = a \exp [ i (\boldsymbol{k} \cdot \boldsymbol{r} - \omega t + \alpha) ] = a \exp [ i (- k_{i} x^{i} + \alpha) ]}\tag{53.1}\label{eq:53.1}\end{equation*}
+
+(我们略去了符号 Re；以后遇到的所有式子都理解为取其实数部分).
+
+我们将场的表达式写成
+\begin{equation*}\archiveformula{f = a \mathrm{e}^{\mathrm{i} \psi}.}\tag{53.2}\label{eq:53.2}\end{equation*}
+
+对于波不是平面的，但几何光学可以适用的情况，振幅 \(a\) 一般来说是坐标与时间的函数，而相位 \(\psi\) ，也叫做程函，没有像\eqref{eq:53.1}那样简单的形式.但是在本质上， \(\psi\) 是一个很大的量。这可以直接从下面的事实看出来，即当我们移动一个波长时， \(\psi\) 就变动 \(2\pi\) ，而几何光学是与极限 \(\lambda \to 0\) 相应的。
+
+% Source PDF p. 160
+在一个小的空间区域中和一个小的时间间隔内，程函可以展开为级数；如果只精确到第一级，则我们有
+\begin{equation*}\archiveformula{\psi = \psi_{0} + \boldsymbol{r} \cdot \frac{\partial \psi}{\partial \boldsymbol{r}} + t \frac{\partial \psi}{\partial t}}\end{equation*}
+
+（坐标及时间原点都选择在所研究的空间区域及时间间隔内；导数在原点取值）. 将上式与\eqref{eq:53.1}式相比较，得到
+\begin{equation*}\archiveformula{\boldsymbol{k} = \frac{\partial \psi}{\partial \boldsymbol{r}} \equiv \operatorname{grad} \psi , \quad \omega = - \frac{\partial \psi}{\partial t},}\tag{53.3}\label{eq:53.3}\end{equation*}
+
+这相应于下面的事实，即在空间的每一个小区域内（且在每个小的时间间隔内），波可以当做是平面的。用四维空间形式，\eqref{eq:53.3}式可以写成
+\begin{equation*}\archiveformula{k_{i} = - \frac{\partial \psi}{\partial x^{i}},}\tag{53.4}\label{eq:53.4}\end{equation*}
+其中 \(k_{i}\) 是波四维矢量.
+
+在 \hyperref[sec:48]{\S~48} 中我们已经看出，四维矢量 \(k^i\) 的分量之间有 \(k_i k^i = 0\) 的关系. 将 \eqref{eq:53.4} 代入，得到
+\begin{equation*}\archiveformula{\frac{\partial \psi}{\partial x_{i}} \frac{\partial \psi}{\partial x^{i}} = 0.}\tag{53.5}\label{eq:53.5}\end{equation*}
+
+这个方程称为程函方程，它是几何光学的基本方程.
+
+在波动方程内作直接的极限过渡 \(\lambda \to 0\) ，也可以导出程函方程。场 \(f\) 满足波动方程
+\begin{equation*}\archiveformula{\frac{\partial^{2} f}{\partial x_{i} \partial x^{i}} = 0.}\end{equation*}
+
+将 \(f = ae^{\mathrm{i}\psi}\) 代入，得到
+\begin{equation*}\archiveformula{\frac{\partial^{2} a}{\partial x_{i} \partial x^{i}} \mathrm{e}^{\mathrm{i} \psi} + 2 \mathrm{i} \frac{\partial a}{\partial x_{i}} \frac{\partial \psi}{\partial x^{i}} \mathrm{e}^{\mathrm{i} \psi} + \mathrm{i} f \frac{\partial^{2} \psi}{\partial x_{i} \partial x^{i}} - \frac{\partial \psi}{\partial x_{i}} \frac{\partial \psi}{\partial x^{i}} f = 0.}\tag{53.6}\label{eq:53.6}\end{equation*}
+
+但是上面已经指出，程函 \(\psi\) 是一个很大的量；因此前三项与第四项相比可以略去，于是我们重又得到方程\eqref{eq:53.5}.
+
+在这里，我们还将求出一系列关系。虽然将这些关系应用于光在真空中的传播时只能导出一些显而易见的结果，不过，它们还是重要的。因为就其一般形式而言，这些推导也适用于光在物质介质中的传播。
+
+从程函方程的形式，得到一个在几何光学与实物粒子力学间的惊人的相似性。粒子运动决定于哈密顿-雅可比方程\eqref{eq:16.11}。这个方程，正如程函方
+
+% Source PDF p. 161
+程一样，是一阶偏导数的、二次的方程. 我们知道，作用量 \(S\) 与粒子的动量 \(\pmb{p}\) 及哈密顿量 \(\mathcal{H}\) 有下列关系：
+\begin{equation*}\archiveformula{\pmb {p} = \frac{\partial S}{\partial \pmb {r}}, \quad \mathcal{H} = - \frac{\partial S}{\partial t}.}\end{equation*}
+
+将这些公式与\eqref{eq:53.3}比较，我们看出，波矢在几何光学中所扮演的角色正如粒子的动量在力学中所扮演的角色一样，而频率所扮演的角色是哈密顿量，即粒子的能量。波矢的绝对值 \(k\) 同频率的关系为 \(k = \omega / c\) 。我们看出，这个关系正与一个质量为零而速度等于光速的粒子的动量与能量的关系 \(p = \mathcal{E} / c\) 相似。
+
+对于质点，哈密顿方程
+\begin{equation*}\archiveformula{\dot{\boldsymbol{p}} = - \frac{\partial \mathcal{H}}{\partial \boldsymbol{r}}, \quad \boldsymbol{v} = \dot{\boldsymbol{r}} = \frac{\partial \mathcal{H}}{\partial \boldsymbol{p}}}\end{equation*}
+
+成立. 鉴于上述的相似性, 我们可以直接写出光线的类似方程
+\begin{equation*}\archiveformula{\dot{\boldsymbol{k}} = - \frac{\partial \omega}{\partial \boldsymbol{r}}, \quad \dot{\boldsymbol{r}} = \frac{\partial \omega}{\partial \boldsymbol{k}}.}\tag{53.7}\label{eq:53.7}\end{equation*}
+
+在真空中， \(\omega = ck\) ，因而 \(\dot{\pmb{k}} = 0, \pmb{v} = cn\) （ \(\pmb{n}\) 是沿着波的传播方向的单位矢量）；就是说，在真空中，光线是直线，光沿着这条直线以速度 \(c\) 传播。
+
+下面的考虑，更加清楚地说明了波的波矢与粒子的动量的相似性。我们来考虑一种波，它是许多频率不同的单色波在某一小间隔内的叠加，这个波只占据空间的某个有限区域（这就是所谓波包）。我们利用公式\eqref{eq:32.6}及能量动量张量\eqref{eq:48.15}来计算这个波的场的四维动量（对于每一个单色分量）。用某些平均值代替这个公式中的 \(k^i\) ，我们得到如下形式的表达式
+\begin{equation*}\archiveformula{P^{i} = A k^{i},}\tag{53.8}\label{eq:53.8}\end{equation*}
+这里四维矢量 \(P^i\) 与 \(k^i\) 的比例常数 \(A\) 是一标量. 写成三维形式, 这个关系给出
+\begin{equation*}\archiveformula{\boldsymbol{P} = A \boldsymbol{k}, \quad \mathcal{E} = A \omega .}\tag{53.9}\label{eq:53.9}\end{equation*}
+由此可见，当我们从一个参考系过渡到另一个参考系时，波包的动量和能量像波矢和频率一样变换.
+
+再往前追溯这种相似，我们可以为几何光学建立一个原理，这个原理与力学中的最小作用量原理相似。然而，不能将它写成如 \(\delta \int L\mathrm{d}t = 0\) 那样的哈密顿形式，因为对于光线，不可能引入像粒子的拉格朗日量那样的函数。事实上，粒子的拉格朗日量 \(L\) 与哈密顿量 \(\mathcal{H}\) 有 \(L = p\cdot \partial \mathcal{H} / \partial p - \mathcal{H}\) 的关系。如果用频率 \(\omega\) 代替哈密顿量，用波矢 \(k\) 代替动量，那么，光学中的拉格朗日量就应该写成 \(k \cdot \partial w / \partial k - \omega\) 。但是这个式子等于零，因为 \(\omega = ck\) 。前面已经提到过，光线的传播同一个质量为零的粒子的运动相似，因此，对于光线引入拉格朗日量之不可能也是显而易见的。
+
+% Source PDF p. 162
+如果波有一定的恒定频率 \(\omega\) ，那么，它的场与时间的关系就为一个因子 \(\mathrm{e}^{-\mathrm{i}\omega t}\) 所决定。因此，这样的波的程函就是
+\begin{equation*}\archiveformula{\psi = - \omega t + \psi_{0} (x, y, z),}\tag{53.10}\label{eq:53.10}\end{equation*}
+式中， \(\psi_0\) 仅是坐标的函数。程函方程\eqref{eq:53.5}现在取下面的形式：
+\begin{equation*}\archiveformula{\left(\operatorname{grad} \psi_{0}\right)^{2} = \frac{\omega^{2}}{c^{2}}.}\tag{53.11}\label{eq:53.11}\end{equation*}
+
+波面就是定值程函的曲面，亦即曲面族 \(\psi_0(x,y,z) = \mathrm{const}\) 。光线本身在每一点都垂直于相应的波面；光线的方向为梯度 \(\nabla \psi_0\) 所决定。
+
+众所周知，如果能量是常数，粒子的最小作用量原理也可以写成所谓莫培督原理的形式：
+\begin{equation*}\archiveformula{\delta S = \delta \int \boldsymbol{p} \cdot \mathrm{d} \boldsymbol{l} = 0,}\end{equation*}
+这里的积分是沿着两点间的粒子的轨道而取的。在这个式子内，我们假设动量是能量与坐标的函数。光线的类似原理是费马原理。在这种情形下，我们将费马原理写成类似的形式：
+\begin{equation*}\archiveformula{\delta \psi = \delta \int \boldsymbol{k} \cdot \mathrm{d} \boldsymbol{l} = 0.}\tag{53.12}\label{eq:53.12}\end{equation*}
+
+在真空中， \(k=\frac{\omega}{c}n\) ，我们得到 \((\mathrm{d}l\cdot n=\mathrm{d}l)\) ：
+\begin{equation*}\archiveformula{\delta \int \mathrm{d} l = 0,}\tag{53.13}\label{eq:53.13}\end{equation*}
+
+这与光沿直线传播相应.

@@ -1,0 +1,36 @@
+\setcounter{section}{0}\section{The equation of continuity}\label{sec:1}
+
+% Source PDF p. 13
+Fluid dynamics concerns itself with the study of the motion of fluids (liquids and gases). Since the phenomena considered in fluid dynamics are macroscopic, a fluid is regarded as a continuous medium. This means that any small volume element in the fluid is always supposed so large that it still contains a very great number of molecules. Accordingly, when we speak of infinitely small elements of volume, we shall always mean those which are "physically" infinitely small, i.e. very small compared with the volume of the body under consideration, but large compared with the distances between the molecules. The expressions fluid particle and point in a fluid are to be understood in a similar sense. If, for example, we speak of the displacement of some fluid particle, we mean not the displacement of an individual molecule, but that of a volume element containing many molecules, though still regarded as a point.
+
+The mathematical description of the state of a moving fluid is effected by means of functions which give the distribution of the fluid velocity \(\mathbf{v} = \mathbf{v}(x, y, z, t)\) and of any two thermodynamic quantities pertaining to the fluid, for instance the pressure \(p(x, y, z, t)\) and the density \(\rho(x, y, z, t)\). All the thermodynamic quantities are determined by the values of any two of them, together with the equation of state; hence, if we are given five quantities, namely the three components of the velocity \(\mathbf{v}\), the pressure p and the density \(\rho\), the state of the moving fluid is completely determined.
+
+All these quantities are, in general, functions of the coordinates \(x, y, z\) and of the time \(t\). We emphasize that \(\mathbf{v}(x, y, z, t)\) is the velocity of the fluid at a given point \((x, y, z)\) in space and at a given time \(t\), i.e. it refers to fixed points in space and not to specific particles of the fluid; in the course of time, the latter move about in space. The same remarks apply to \(\rho\) and \(p\).
+
+We shall now derive the fundamental equations of fluid dynamics. Let us begin with the equation which expresses the conservation of matter. We consider some volume \(V_{0}\) of space. The mass of fluid in this volume is \(\int\rho\,dV\), where \(\rho\) is the fluid density, and the integration is taken over the volume \(V_{0}\). The mass of fluid flowing in unit time through an element \(d\mathbf{f}\) of the surface bounding this volume is \(\rho \mathbf{v}\cdot d\mathbf{f}\); the magnitude of the vector \(d\mathbf{f}\) is equal to the area of the surface element, and its direction is along the normal. By convention, we take \(d\mathbf{f}\) along the outward normal. Then \(\rho \mathbf{v}\cdot d\mathbf{f}\) is positive if the fluid is flowing out of the volume, and negative if the flow is into the volume. The total mass of fluid flowing out of the volume \(V_{0}\) in unit time is therefore
+\begin{equation*}\archiveformula{\oint \rho \mathbf{v} \cdot \mathrm{d} \mathbf{f},}\end{equation*}
+where the integration is taken over the whole of the closed surface surrounding the volume in question.
+
+% Source PDF p. 14
+Next, the decrease per unit time in the mass of fluid in the volume \(V_{0}\) can be written
+\begin{equation*}\archiveformula{- \frac{\partial}{\partial t} \int \rho d V.}\end{equation*}
+
+Equating the two expressions, we have
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \int \rho d V = - \oint \rho \mathbf{v} \cdot d\mathbf{f}.}\tag{1.1}\label{eq:1.1}\end{equation*}
+
+The surface integral can be transformed by Green's formula to a volume integral:
+\begin{equation*}\archiveformula{\oint \rho \mathbf{v} \cdot d \mathbf{f} = \int \operatorname{div} (\rho \mathbf{v}) d V.}\end{equation*}
+
+Thus
+\begin{equation*}\archiveformula{\int \left[ \frac{\partial \rho}{\partial t} + \operatorname{div} (\rho \mathbf{v}) \right] \mathrm{d} V = 0.}\end{equation*}
+
+Since this equation must hold for any volume, the integrand must vanish, i.e.
+
+\begin{equation*}\archiveformula{\partial \rho / \partial t + \operatorname{div} (\rho \mathbf{v}) = 0.}\tag{1.2}\label{eq:1.2}\end{equation*}
+
+This is the equation of continuity. Expanding the expression div \((\rho \mathbf{v})\), we can also write \eqref{eq:1.2} as
+\begin{equation*}\archiveformula{\partial \rho / \partial t + \rho \operatorname{div} \mathbf{v} + \mathbf{v} \cdot \operatorname{\mathbf{grad}} \rho = 0.}\tag{1.3}\label{eq:1.3}\end{equation*}
+
+The vector
+\begin{equation*}\archiveformula{\mathbf{j} = \rho \mathbf{v}}\tag{1.4}\label{eq:1.4}\end{equation*}
+is called the mass flux density. Its direction is that of the motion of the fluid, while its magnitude equals the mass of fluid flowing in unit time through unit area perpendicular to the velocity.

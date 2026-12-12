@@ -1,0 +1,60 @@
+## 题面
+
+> [中文第 9 卷 · §49 · 第 2 题 · 原书 PDF 第 204 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch05-ex-s49-problems.tex) / [英文第 9 卷 · §49 · 第 2 题 · 原书 PDF 第 214 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch05-ex-s49-problems.tex)
+
+在均匀弱磁场 $\mathfrak H$ 中，求半径为 $R$ 的超导小球的磁矩。温度满足 $T>T_c$、$T-T_c\ll T_c$，且 $R\ll\xi(T)$，其中 $\xi(T)$ 为相干长度。采用高斯单位制，温度以能量为单位。（B. B. Шмидт，1966）
+
+## 解答
+
+### 解题思路
+
+小球的尺寸远小于相干长度，主导涨落来自零场下的空间常数模。求出弱场使这个模的本征值升高多少，就能从它的自由能贡献求出磁矩。
+
+### 常数模的本征值移动
+
+记 $a=\alpha(T-T_c)>0$，$m$ 为电子质量，$|e|$ 为电子电荷量的绝对值。零场时，在球面上采用法向协变导数为零的边界条件，最低本征函数为常数。其他空间模的能量量级为 $\hbar^2/(mR^2)\gg a$，所以只需保留最低模来计算主导临界响应。
+
+取外场沿 $z$ 轴，使用对称规范 $\mathbf A=\tfrac12\boldsymbol{\mathfrak H}\times\mathbf r$。球面上 $\mathbf A$ 与法向垂直，故此规范下边界条件仍是普通的法向导数为零。又因 $\nabla\cdot\mathbf A=0$，动能算符中对 $\mathbf A$ 一次的项正比于 $\mathbf A\cdot\nabla$，作用在常数模上为零。因此本征值到磁场二阶的移动只来自平方项的体积平均。
+
+$$
+\begin{aligned}
+E_0
+&=\frac{e^2}{mc^2}\langle\mathbf A^2\rangle_V
+  +O(\mathfrak H^4)\\
+&=\frac{e^2\mathfrak H^2}{4mc^2}
+  \langle x^2+y^2\rangle_V+O(\mathfrak H^4).
+\end{aligned}
+$$
+
+球内的体积平均满足 $\langle r^2\rangle_V=3R^2/5$，由球对称性得 $\langle x^2+y^2\rangle_V=2R^2/5$。于是
+
+$$
+E_0=\frac{e^2R^2\mathfrak H^2}{10mc^2}+O(\mathfrak H^4).
+$$
+
+### 小球的磁矩
+
+单个复涨落模给出的场致自由能变化为 $T\ln[(a+E_0)/a]$。在线性磁响应所要求的 $E_0\ll a$ 条件下，取 $\Delta F\simeq T_c E_0/a$，从而
+
+$$
+\boxed{
+M=-\frac{\partial\Delta F}{\partial\mathfrak H}
+\simeq
+-\frac{e^2T_cR^2\mathfrak H}
+{5mc^2\alpha(T-T_c)}.
+}
+$$
+
+所给中英文解答的末式右边都漏了负号。因为 $E_0$ 随正向外场增大而升高，涨落自由能也随之升高，故磁矩沿外场的分量为负。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. In this case, of all the eigenvalues of equation (49.3), only the lowest is important, corresponding to the eigenfunction $\psi = \text{constant}$ , and equal to $E_0 = e^2 R^2 S^2 / 10mc^2$ ; see the discussion in §47, Problem. The sum (49.7) reduces to a single term, and the magnetic moment is
+
+$$
+M \approx - \frac {T _ {e}}{a} \frac {\partial E _ {0}}{\partial \mathfrak {H}} = \frac {e ^ {2} T _ {e} R ^ {2} \mathfrak {H}}{5 m c ^ {2} \alpha (T - T _ {e})}.
+$$
+
+---

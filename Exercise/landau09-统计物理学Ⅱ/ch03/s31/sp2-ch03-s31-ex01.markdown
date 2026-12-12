@@ -1,0 +1,104 @@
+## 题面
+
+> [中文第 9 卷 · §31 · 第 1 题 · 原书 PDF 第 125 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch03-ex-s31-problems.tex) / [英文第 9 卷 · §31 · 第 1 题 · 原书 PDF 第 134 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch03-ex-s31-problems.tex)
+
+求声子场的时序格林函数
+
+$$
+D(X_1,X_2)\equiv D(X_1-X_2)
+=-i\left\langle\mathcal T\,
+\hat\rho'(X_1)\hat\rho'(X_2)\right\rangle,
+$$
+
+其中 $X=(t,\boldsymbol r)$，角括号表示对声子场基态取平均，$\hat\rho'$ 是式（24.10）中的质量密度涨落算符。按玻色算符的编时规则展开乘积，即把较晚时刻的算符放在左边，交换次序时取正号。
+
+## 解答
+
+### 解题思路
+
+先用声子的产生和湮灭算符展开密度涨落。基态中只有湮灭算符在左、产生算符在右的收缩有贡献。分别算出正、负时间差的结果，再作时间傅里叶变换，便能确定两个声子极点各自的 $i0$ 符号。
+
+### 计算基态的时序关联
+
+采用本题声子场归一化所用的 $\hbar=1$ 单位。令 $\rho$ 为平衡质量密度，$u$ 为声速，$V$ 为归一化体积，$k=|\boldsymbol k|$。在长波近似下，声子频率为 $uk$，密度涨落算符可取为
+
+$$
+\hat\rho'(t,\boldsymbol r)
+=\sum_{\boldsymbol k}
+\sqrt{\frac{\rho k}{2uV}}\,
+\left[
+\hat c_{\boldsymbol k}\,e^{i\boldsymbol k\cdot\boldsymbol r-iukt}
++\hat c_{\boldsymbol k}^\dagger\,e^{-i\boldsymbol k\cdot\boldsymbol r+iukt}
+\right].
+$$
+
+声子真空满足 $\hat c_{\boldsymbol k}|0\rangle=0$，配合玻色对易关系，唯一非零的二算符平均是
+
+$$
+\langle0|\hat c_{\boldsymbol k}\hat c_{\boldsymbol k'}^\dagger|0\rangle
+=\delta_{\boldsymbol k,\boldsymbol k'}.
+$$
+
+令 $t=t_1-t_2$，$\boldsymbol r=\boldsymbol r_1-\boldsymbol r_2$。当 $t>0$ 时，收缩给出相位 $e^{i\boldsymbol k\cdot\boldsymbol r-iukt}$。当 $t<0$ 时，算符互换，收缩先给出 $e^{-i\boldsymbol k\cdot\boldsymbol r+iukt}$，再以 $-\boldsymbol k$ 代替积分变量即可统一空间相位。取连续极限 $V^{-1}\sum_{\boldsymbol k}\to\int\mathrm d^3k/(2\pi)^3$，得到
+
+$$
+\boxed{
+D(t,\boldsymbol r)
+=\int\frac{\mathrm d^3k}{(2\pi)^3}\,
+e^{i\boldsymbol k\cdot\boldsymbol r}\frac{\rho k}{2iu}
+e^{-iuk|t|}
+}.
+$$
+
+### 傅里叶变换与极点位置
+
+记空间傅里叶分量为 $D(t,\boldsymbol k)$，采用 $D(\omega,\boldsymbol k)=\int_{-\infty}^{\infty} e^{i\omega t}D(t,\boldsymbol k)\,\mathrm dt$。在时间积分中乘以收敛因子 $e^{-\eta|t|}$，其中 $\eta>0$，两段积分分别为
+
+$$
+\begin{aligned}
+\int_0^\infty e^{i(\omega-uk)t-\eta t}\,\mathrm dt
+&=\frac{i}{\omega-uk+i\eta},\\
+\int_{-\infty}^0 e^{i(\omega+uk)t+\eta t}\,\mathrm dt
+&=-\frac{i}{\omega+uk-i\eta}.
+\end{aligned}
+$$
+
+取 $\eta\to0^+$，得到
+
+$$
+\boxed{
+D(\omega,\boldsymbol k)
+=\frac{\rho k}{2u}
+\left(
+\frac{1}{\omega-uk+i0}
+-\frac{1}{\omega+uk-i0}
+\right)
+=\frac{\rho k^2}{\omega^2-u^2k^2+i0}
+}.
+$$
+
+最后一种写法按时序极点的处方理解。对固定 $k>0$，正频极点在实轴下侧，负频极点在实轴上侧，分别对应正、负时间差的传播。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. When substituting (24.10) in the definition (1) we note that, since in the ground state all the phonon state occupation numbers are zero, only the mean values $\langle \hat{c}_{\mathbf{k}}\hat{c}_{\mathbf{k}}^{+}\rangle = 1$ are other than zero. Then, changing from summation over $\mathbf{k}$ to integration, we obtain
+
+$$
+D (t, \mathbf {r}) = \int \frac {\varrho k}{2 i u} e ^ {i (\mathbf {k}, \mathbf {r} \mp u k t)} \frac {d ^ {3} k}{(2 \pi) ^ {3}}
+$$
+
+where the minus and plus signs in the exponent refer to $t > 0$ and $t < 0$ respectively; in the integral for $t < 0$ , we have renamed the variable of integration, $\mathbf{k} \to -\mathbf{k}$ . The integrand (without the factor $e^{(k - a)}$ ) is the Fourier component of the function $D(t, r)$ with respect to the coordinates. Expanding with respect to time also, we find the Green's function in the momentum representation.
+
+$$
+D (\omega , \mathbf {k}) = \frac {\varrho k}{2 i u} \left\{\int_ {0} ^ {\infty} e ^ {i (\omega - u k) t} d t + \int_ {- \infty} ^ {0} e ^ {i (\omega + u k) t} d t \right\}.
+$$
+
+The integration is carried out by means of (31.21);
+
+$$
+D (\omega , \mathbf {k}) = \frac {\varrho k}{2 u} \left[ \frac {1}{\omega - u k + i 0} - \frac {1}{\omega + u k - i 0} \right] = \frac {\varrho k ^ {2}}{\omega^ {2} - u ^ {2} k ^ {2} + i 0}.
+$$
+
+---

@@ -1,0 +1,77 @@
+\setcounter{section}{89}\section{空腔共振器中的电磁振荡}\label{sec:90}
+
+% Source PDF p. 400
+我们现在研究被理想导体壁限制的真空空间内的电场. 真空中的单色场方程为:
+\begin{equation*}\archiveformula{\operatorname{rot} \boldsymbol{E} = \mathrm{i} \frac{\omega}{c} \boldsymbol{H}, \quad \operatorname{rot} \boldsymbol{H} = - \mathrm{i} \frac{\omega}{c} \boldsymbol{E}.}\tag{90.1}\label{eq:90.1}\end{equation*}
+
+在理想导体 (阻抗 \(\zeta = 0\) 的物体) 表面上的边界条件为
+\begin{equation*}\archiveformula{\boldsymbol{E}_{t} = 0, \quad H_{n} = 0.}\tag{90.2}\label{eq:90.2}\end{equation*}
+为了求解问题, 只需研究量 \(\pmb{E}\) 和 \(\pmb{H}\) 中的一个即可. 比如说, 从方程 \eqref{eq:90.1} 中消去 \(\pmb{H}\), 我们得到 \(\pmb{E}\) 满足的波动方程
+\begin{equation*}\archiveformula{\Delta \pmb {E} + \frac{\omega^{2}}{c^{2}} \pmb {E} = 0,}\tag{90.3}\label{eq:90.3}\end{equation*}
+
+还应当将不能从方程 \eqref{eq:90.3} 自动得出的方程
+\begin{equation*}\archiveformula{\operatorname{div} \boldsymbol{E} = 0}\tag{90.4}\label{eq:90.4}\end{equation*}
+与它结合. 在边界条件 \(E_{t}=0\) 情况下解这些方程, 我们先求出场 E, 然后从方程 \eqref{eq:90.1} 中的第一个直接算出 H, 而且边界条件 \(H_{n}=0\) 自动满足.
+
+在空腔的尺度和形状给定时, 方程 \eqref{eq:90.3} 和 \eqref{eq:90.4} 仅在完全确定的频率值集合内有解. 这些频率称为给定共振器电磁振荡的本征频率. \(\zeta = 0\) 时电磁场不透入金属内部并在其中没有损失. 因此所有本征振荡都不衰减, 亦即所有的本征频率都是实数. 共振器的不同本征频率的数目有无穷多. 其中最低频率的数量级为 \(\omega_{1} \sim c / l\), 其中 \(l\) 是空腔的线性尺度. 这可从量纲考虑直接看出,因为 \(l\) 是表征问题条件 (在共振器形状给定情况下) 的唯一尺度参量. 大的本征频率 \((\omega \gg c / l)\) 彼此之间离得很近, 而且它们在单位频率区间的数目等于 \(V\omega^2 / (2\pi^2 c^3)\); 这个数目仅依赖于共振器的体积 \(V\) 而与其形状无关 (参见本教程第二卷 §52).
+
+% Source PDF p. 401
+共振器内场的电能和磁能的时间平均值分别由积分
+\begin{equation*}\archiveformula{\frac{1}{2} \int \frac{| {\pmb E} |^{2}}{8 \pi} \mathrm{d} V \text{\text{和}} \frac{1}{2} \int \frac{| {\pmb H} |^{2}}{8 \pi} \mathrm{d} V}\end{equation*}
+
+给出. 我们将证明, 这两个量彼此相等. 借助 \eqref{eq:90.1} 式的第一个方程我们写出
+\begin{equation*}\archiveformula{\int \boldsymbol{H} \cdot \boldsymbol{H}^{*} \mathrm{d} V = \frac{c^{2}}{\omega^{2}} \int \operatorname{rot} \boldsymbol{E} \cdot \operatorname{rot} \boldsymbol{E}^{*} \mathrm{d} V.}\end{equation*}
+
+我们对等式右端的积分作分部变换:
+\begin{equation*}\archiveformula{\int \mathrm{rot} \boldsymbol{E} \cdot \mathrm{rot} \boldsymbol{E}^{*} \mathrm{d} V = \oint \mathrm{rot} \boldsymbol{E}^{*} \cdot \mathrm{d} \boldsymbol{f} \times \boldsymbol{E} + \int \boldsymbol{E} \cdot \mathrm{rot} \mathrm{rot} \boldsymbol{E}^{*} \mathrm{d} V.}\end{equation*}
+
+由于在体积的边界上 \(E_{t}=0\) ，故上式右端的面积分为零，只剩下：
+\begin{equation*}\archiveformula{\int | \pmb {H} |^{2} \mathrm{d} V = \frac{c^{2}}{\omega^{2}} \int \pmb {E} \cdot \mathrm{rot} \mathrm{rot} \pmb {E}^{*} \mathrm{d} V = - \frac{c^{2}}{\omega^{2}} \int \pmb {E} \cdot \Delta \pmb {E}^{*} \mathrm{d} V,}\end{equation*}
+或者由于 \eqref{eq:90.3} 式,
+\begin{equation*}\archiveformula{\int | \pmb {H} |^{2} \mathrm{d} V = \int | \pmb {E} |^{2} \mathrm{d} V,}\tag{90.5}\label{eq:90.5}\end{equation*}
+
+这即是所要证明的 ①.
+
+共振器内的不衰减振荡是在器壁的阻抗为零的假设下得到的. 我们现在来阐明, 器壁中存在的很小但仍为有限的阻抗对本征频率有何影响.
+
+共振器器壁 1 秒钟内耗散的 (时间) 平均能量, 可以作为从空腔内电磁场流入的能流来计算. 考虑到具有阻抗 \(\zeta\) 的物体表面上的边界条件 \eqref{eq:87.6}, 我们写出能流密度的法向分量:
+\begin{equation*}\archiveformula{\overline{{S}}_{n} = \frac{c}{8 \pi} \operatorname{Re} (\pmb {E}_{t} \times \pmb {H}_{t}^{*}) = \frac{c \zeta^{\prime}}{8 \pi} | \pmb {H}_{t} |^{2}}\end{equation*}
+
+\((\zeta'\) 为 \(\zeta\) 的实部). 在这个已经包含了小因子 \(\zeta'\) 的表达式内, 在一级近似下, 可将 \(H\) 理解为是从解 \(\zeta = 0\) 的问题中得到的. 被耗散的总能量由积分
+\begin{equation*}\archiveformula{\frac{c}{8 \pi} \oint \zeta^{\prime} | \boldsymbol{H} |^{2} \mathrm{d} f}\tag{90.6}\label{eq:90.6}\end{equation*}
+
+① 我们处处将 E 和 H 理解为对应于某一确定本征频率的场强. 不难证明, 对应于两个不同本征频率 \(\omega_{a}\) 和 \(\omega_{b}\) 的场满足正交关系:
+\begin{equation*}\archiveformula{\int \pmb {E}_{a} \cdot \pmb {E}_{b}^{*} \mathrm{d} V = \int \pmb {H}_{a} \cdot \pmb {H}_{b}^{*} \mathrm{d} V = 0.}\end{equation*}
+
+% Source PDF p. 402
+给出, 积分是在共振器的内表面上进行的.
+
+场振的幅随时间衰减的衰减率由这个量除以总能量
+\begin{equation*}\archiveformula{\frac{1}{2} \cdot \frac{1}{8 \pi} \int(| \pmb {E} |^{2} + | \pmb {H} |^{2}) \mathrm{d} V = \frac{1}{8 \pi} \int | \pmb {H} |^{2} \mathrm{d} V}\end{equation*}
+的二倍得到. 衰减率与复频率 \(\omega = \omega' + \mathrm{i}\omega''\) 的虚部 \(|\omega''|\) 相同\footnote{在无线电工程中, 通常引进定义为 \(\omega'/2|\omega''|\) 的共振腔品质因数 (Q 因子) 来替代衰减率 \(|\omega''|\).}. 将公式写为复数形式
+\begin{equation*}\archiveformula{\omega - \omega_{0} = - \frac{\mathrm{i} c}{2} \frac{\oint \zeta | \pmb {H} |^{2} \mathrm{d} f}{\int | \pmb {H} |^{2} \mathrm{d} V}}\tag{90.7}\label{eq:90.7}\end{equation*}
+
+\((\omega\) 和 \(\omega_0\) 分别为计及和未计及 \(\zeta\) 时的本征频率), 借助这个公式我们不仅可以求出衰减率, 还可以求出本征频率本身的移动. 如我们所看到的, 本征频率的移动取决于 \(\zeta\) 的虚部. 在 \hyperref[sec:87]{\S~87} 中曾指出, 通常 \(\zeta'' < 0\), 于是本征频率的移动出现在频率减小的一侧.
+
+对于实际计算而言, 将 \eqref{eq:90.7} 式右端分母上的体积分变换为面积分可能更方便.
+
+由于矢量 H 与表面相切, 我们恒等地写出
+\begin{equation*}\archiveformula{\oint (\boldsymbol{H} \cdot \boldsymbol{H}^{*}) (\boldsymbol{r} \cdot \mathrm{d} \boldsymbol{f}) = \oint (\boldsymbol{H} \cdot \boldsymbol{H}^{*}) (\boldsymbol{r} \cdot \mathrm{d} \boldsymbol{f}) - \oint (\boldsymbol{H} \cdot \boldsymbol{r}) (\boldsymbol{H}^{*} \cdot \mathrm{d} \boldsymbol{f}) - \oint (\boldsymbol{H}^{*} \cdot \boldsymbol{r}) (\boldsymbol{H} \cdot \mathrm{d} \boldsymbol{f}).}\end{equation*}
+
+利用代换 \(\mathrm{d}\pmb {f}\rightarrow \mathrm{d}V\cdot \nabla\) 将上式右端的积分变换为体积分；此时利用方程\eqref{eq:90.1}，我们得到
+\begin{equation*}\archiveformula{\oint (\boldsymbol{H} \cdot \boldsymbol{H}^{*}) (\boldsymbol{r} \cdot \mathrm{d} \boldsymbol{f}) = \mathrm{i} k \int \boldsymbol{r} \cdot (\boldsymbol{H} \times \boldsymbol{E}^{*} - \boldsymbol{H}^{*} \times \boldsymbol{E}) \mathrm{d} V + \int \boldsymbol{H} \cdot \boldsymbol{H}^{*} \mathrm{d} V.}\end{equation*}
+
+类似地, 考虑到恒等式 \(\boldsymbol{r} \times (\boldsymbol{E} \times \mathrm{d}\boldsymbol{f}) = \boldsymbol{E}(\boldsymbol{r} \cdot \mathrm{d}\boldsymbol{f}) - (\boldsymbol{r} \cdot \boldsymbol{E})\mathrm{d}\boldsymbol{f} = 0\) (作为边界条件 \(E_{t} = 0\) 的结果), 我们得到
+\begin{equation*}\archiveformula{\begin{array}{r l} & {\oint (\pmb {E} \cdot \pmb {E}^{*}) (\pmb {r} \cdot \mathrm{d} \pmb {f}) = - \oint (\pmb {E} \cdot \pmb {E}^{*}) (\pmb {r} \cdot \mathrm{d} \pmb {f}) + \oint (\pmb {E} \cdot \pmb {r}) (\pmb {E}^{*} \cdot \mathrm{d} \pmb {f})} \\ & {\qquad + \oint (\pmb {E}^{*} \cdot \pmb {r}) (\pmb {E} \cdot \mathrm{d} \pmb {f}) = \mathrm{i} k \int \pmb {r} \cdot (\pmb {H} \times \pmb {E}^{*} - \pmb {H}^{*} \times \pmb {E}) \mathrm{d} V - \int \pmb {E} \cdot \pmb {E}^{*} \mathrm{d} V} \end{array}}\end{equation*}
+
+把刚得到的这两个等式逐项相减, 并计及 \eqref{eq:90.5} 式, 我们得到公式
+\begin{equation*}\archiveformula{\int | \boldsymbol{H} |^{2} \mathrm{d} V = \frac{1}{2} \oint (| \boldsymbol{H} |^{2} - | \boldsymbol{E} |^{2}) (\boldsymbol{r} \cdot \mathrm{d} \boldsymbol{f}).}\tag{90.8}\label{eq:90.8}\end{equation*}
+
+% Source PDF p. 403
+空腔内充满 \(\varepsilon\) 值和 \(\mu\) 值不等于 1 的非吸收介电体的共振器的所有公式，可以通过作以下替代：
+\begin{equation*}\archiveformula{\omega , \quad E, \quad H \rightarrow \omega \sqrt{\omega \mu}, \quad \sqrt{\varepsilon} E, \quad \sqrt{\mu} H,}\tag{90.9}\label{eq:90.9}\end{equation*}
+
+从真空空腔共振器的公式得到. 从在这种变换下方程 \eqref{eq:90.1} 转变为适用于介质的麦克斯韦方程
+\begin{equation*}\archiveformula{\operatorname{rot} \pmb {E} = \mathrm{i} \frac{\omega}{c} \mu \pmb {H}, \quad \operatorname{rot} \pmb {H} = - \mathrm{i} \frac{\omega}{c} \varepsilon \pmb {E}}\end{equation*}
+
+这一事实, 即可清楚地看出这点. 特别是, 介质的存在使所有的本征频率减小为原来的 \(1 / \sqrt{\varepsilon \mu}\).

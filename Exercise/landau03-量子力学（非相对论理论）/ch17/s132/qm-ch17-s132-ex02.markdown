@@ -1,0 +1,57 @@
+## 题面
+
+> [中文第 3 卷 · §132 · 第 2 题 · 原书 PDF 第 512 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch17-ex-s132-problems.tex) / [英文第 3 卷 · §132 · 第 2 题 · 原书 PDF 第 563 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch17-ex-s132-problems.tex)
+
+求质量为 $m$ 的慢粒子在半径为 $a$、高度为 $U_0>0$ 的球形方势丘中的散射截面。球内 $U=U_0$，球外 $U=0$。考察势丘很高时的极限。
+
+## 解答
+
+### 解题思路
+
+低能散射由 $s$ 波主导。在零能量下，球内的正则解是双曲正弦，球外的解是直线。将这条直线向内延长，其零点就是散射长度。
+
+### 散射长度和总截面
+
+令 $\kappa=\sqrt{2mU_0}/\hbar$，$k=\sqrt{2mE}/\hbar$。在 $ka\ll1$、$k\ll\kappa$ 的低能极限，先令 $E=0$ 求 $\chi=rR_0$。球内满足 $\chi''-\kappa^2\chi=0$，由 $\chi(0)=0$ 选出 $\chi_{\rm in}=A\sinh(\kappa r)$。球外满足 $\chi''=0$，写成 $\chi_{\rm out}=B(r-a_s)$，其中 $a_s$ 是散射长度。匹配 $r=a$ 处的对数导数，
+
+$$
+\kappa\coth(\kappa a)=\frac{1}{a-a_s},
+\qquad
+a_s=a-\frac{\tanh(\kappa a)}{\kappa}.
+$$
+
+在 $a<r\ll1/k$ 处，有限能量的外解 $\sin(kr+\delta_0)$ 正比于 $r+\delta_0/k$，故 $\delta_0\simeq-ka_s$，低能振幅为 $-a_s$。因此
+
+$$
+\boxed{
+f(0)=\frac{\tanh(\kappa a)-\kappa a}{\kappa},
+\qquad
+\sigma\simeq4\pi\left(a-\frac{\tanh(\kappa a)}{\kappa}\right)^2.
+}
+$$
+
+### 高势丘极限
+
+当 $\kappa a\gg1$ 时，$\tanh(\kappa a)\to1$，且 $1/\kappa\ll a$，于是 $f(0)\to-a$，$\sigma\to4\pi a^2$。这一极限对应低能粒子被半径为 $a$ 的不可穿透球散射。经典粒子只有在碰撞参数小于 $a$ 时才会撞到球，故经典总截面为 $\pi a^2$，是低能量子结果的四分之一。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The solution is obtained from that of Problem 1 if we change the sign of $U_0$ (which means replacing $\kappa$ by $i\kappa$ ), and obtain for the scattering amplitude
+
+$$
+f = \frac {\tanh \kappa a - \kappa a}{\kappa}.
+$$
+
+In the limit $\kappa a \gg 1$ we have
+
+$$
+f = - a, \sigma = 4 \pi a ^ {2}.
+$$
+
+This corresponds to scattering from an impenetrable sphere of radius $a$ ; we note that classical mechanics would give a result four times smaller ( $a = \pi a^2$ ).
+
+[Source: Quantum Mechanics, §132, Problem 2, English PDF pp. 563–564.]
+
+---

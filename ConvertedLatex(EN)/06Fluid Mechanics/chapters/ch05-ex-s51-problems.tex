@@ -1,0 +1,51 @@
+\archiveproblems{Problems}
+
+% Source PDF p. 214
+\noindent \textbf{PROBLEM 1.} The specific heat and thermal conductivity of a medium vary as powers of the temperature, while its density is constant. Determine the manner in which the temperature tends to zero near the boundary of the region which, at a given instant, has received heat propagated from an arbitrary source (the temperature outside that region being zero).
+
+\noindent \textbf{SOLUTION.} If \(\kappa\) and \(c_{p}\) vary as powers of the temperature, the same is true of the thermometric conductivity \(\chi\) and of the heat function
+\begin{equation*}\archiveformula{w = \int c_{p} \mathrm{d} T}\end{equation*}
+
+(we omit a constant in w). Hence we can put \(\chi = aW^n\), denoting by \(W = \rho w\) the heat function per unit volume. Then the thermal conduction equation
+\begin{equation*}\archiveformula{\rho c_{p} \partial T / \partial t = \operatorname{div} (\kappa \operatorname{grad} T)}\end{equation*}
+becomes
+\begin{equation*}\archiveformula{\partial W / \partial t = a \operatorname{div} (W^{n} \operatorname{grad} W).}\tag{1}\end{equation*}
+
+During a short interval of time, a small portion of the boundary of the region may be regarded as plane, and its rate of displacement in space, v, may be supposed constant. Accordingly, we seek a solution of equation (1) in the form \(W = W(x - vt)\), where x is the coordinate in the direction perpendicular to the boundary. We have
+\begin{equation*}\archiveformula{- v \mathrm{d} W / \mathrm{d} x = a \mathrm{d} (W^{n} \mathrm{d} W / \mathrm{d} x) / \mathrm{d} x,}\tag{2}\end{equation*}
+whence we find, after two integrations, that \(W\) vanishes as
+\begin{equation*}\archiveformula{W \propto | x |^{1 / n},}\tag{3}\end{equation*}
+where \(|x|\) is the distance from the boundary of the heated region. This also confirms our conclusion that, if n > 0, the heated region has a boundary outside which W and T are zero. If \(n \leqslant 0\), then equation (2) has no solution vanishing at a finite distance, i.e. the heat is distributed through all space at every instant.
+
+\noindent \textbf{PROBLEM 2.} A medium like that described in Problem 1 has, at the initial instant, an amount of heat Q per unit area concentrated on the plane x = 0, while T = 0 everywhere else. Determine the temperature distribution at subsequent instants.
+
+% Source PDF p. 215
+\noindent \textbf{SOLUTION.} In the one-dimensional case, equation (1) is
+\begin{equation*}\archiveformula{\frac{\partial W}{\partial t} = a \frac{\partial}{\partial x} \left(W^{n} \frac{\partial W}{\partial x}\right).}\tag{4}\end{equation*}
+
+From the parameters \(Q\) and \(a\) and variables \(x\) and \(t\) at our disposal, we can form only one dimensionless combination,
+\begin{equation*}\archiveformula{\zeta = x / (Q^{n} a t)^{1 / (2 + n)},}\tag{5}\end{equation*}
+
+\(Q\) and \(a\) have the dimensions \(\mathrm{erg/cm^2}\) and \((\mathrm{cm}^2/\mathrm{sec})(\mathrm{cm}^3/\mathrm{erg})^n\). Hence the required function \(W(x,t)\) must have the form
+\begin{equation*}\archiveformula{W = (Q^{2} / a t)^{1 / (2 + n)} f (\xi),}\tag{6}\end{equation*}
+where the dimensionless function \(f(\xi)\) is multiplied by a quantity having the dimensions erg/cm³. With this substitution, equation (4) gives
+\begin{equation*}\archiveformula{(2 + n) \frac{\mathrm{d}}{\mathrm{d} \xi} \left(f^{n} \frac{\mathrm{d} f}{\mathrm{d} \xi}\right) + \xi \frac{\mathrm{d} f}{\mathrm{d} \xi} + f = 0.}\end{equation*}
+
+This ordinary differential equation has a simple solution which satisfies the conditions of the problem, namely
+\begin{equation*}\archiveformula{f (\xi) = [ \frac{1}{2} n (\xi_{0}^{2} - \xi^{2}) / (2 + n) ]^{1 / n},}\tag{7}\end{equation*}
+where \(\xi_{0}\) is a constant of integration.
+
+For n > 0, this formula gives the temperature distribution in the region between the planes \(x = \pm x_{0}\) corresponding to the equation \(\zeta = \pm \zeta_{0}\); outside this region, W = 0. Hence it follows that the heated region expands with time in a manner given by \(x_{0} = constant \times t^{1/(2+n)}\). The constant \(\zeta_{0}\) is determined by the condition that the total amount of heat be constant:
+\begin{equation*}\archiveformula{Q = \int_{- x_{0}}^{x_{0}} W \mathrm{d} x = Q \int_{- \xi_{0}}^{\xi_{0}} f (\xi) \mathrm{d} \xi ,}\tag{8}\end{equation*}
+whence we have
+\begin{equation*}\archiveformula{\xi_{0}^{2 + n} = \frac{(2 + n)^{1 + n} 2^{1 - n}}{n \pi^{n / 2}} \frac{\Gamma^{n} (\frac{1}{2} + 1 / n)}{\Gamma^{n} (1 / n)}.}\tag{9}\end{equation*}
+
+For \(n = -\nu < 0\), we write the solution in the form
+\begin{equation*}\archiveformula{f (\xi) = \left[ \frac{\nu}{2 (2 - \nu)} \left(\xi_{0}^{2} + \xi^{2}\right) \right]^{- 1 / \nu}.}\tag{10}\end{equation*}
+
+Here the heat is distributed through all space, and at large distances \(W\) decreases as \(x^{-2 / v}\). This solution is valid only for \(v < 2\); for \(v \geqslant 2\), the normalization integral (8) (which now extends to \(\pm \infty\) ) diverges, which means physically that the heat is conducted instantaneously to infinity. For \(v < 2\), the constant \(\xi_0\) in (10) is given by
+\begin{equation*}\archiveformula{\xi_{0}^{2 - \nu} = \frac{2 (2 - \nu) \pi^{\nu / 2}}{\nu} \frac{\Gamma^{\nu} (1 / \nu - \frac{1}{2})}{\Gamma^{\nu} (1 / \nu)}.}\tag{11}\end{equation*}
+
+Finally, for \(n \to 0\) we have \(\xi_0 \to 2 / \sqrt{n}\), and the solution given by formulae (5)-(7) is
+\begin{equation*}\archiveformula{W = \lim_{n \rightarrow 0} \left\{\frac{Q}{2 \sqrt{(\pi a t)}} \left(1 - n \frac{x^{2}}{4 a t}\right)^{1 / n} \right\} = \frac{Q}{2 \sqrt{(\pi a t)}} \exp (- x^{2} / 4 a t),}\end{equation*}
+in agreement with formula \eqref{eq:51.7}.

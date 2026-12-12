@@ -1,0 +1,33 @@
+\setcounter{section}{27}\section{扩散电现象}\label{sec:28}
+
+% Source PDF p. 149
+扩散现象的存在导致电解质溶液内发生一种在固态导体内观察不到的特殊现象.
+
+为了简单起见, 我们将假设整个溶液的温度相同. 同时, 我们在这里只限于研究未受到温差电效应复杂化的纯粹的扩散引起的电现象.
+
+在溶液中更为方便的是利用压强 P 和化学势 \(\zeta\) 代替压强 P 和浓度 c 作为独立自变量. 这里我们把 \(\zeta\) 定义为单位质量溶液的热力学势对其浓度 c 的导数 (P 和 T 为常量时); 这时我们把浓度理解为在给定体积元内电解质的质量与液体的总质量之比\footnote{通常的化学势定义为 \(\zeta_{1} = \partial \Phi / \partial n_{1},\allowbreak \zeta_{2} = \partial \Phi / \partial n_{2}\), 其中 \(\Phi\) 是某一任意数量溶液的热力学势, 而 \(n_{1}, n_{2}\) 是溶质和溶剂的粒子数. 如果 \(\Phi\) 现在指 1 克溶液, 则粒子数 \(n_{1}\) 和 \(n_{2}\) 的关系为 \(n_{1}m_{1} + n_{2}m_{2} = 1 (m_{1}, m_{2}\) 分别是两种粒子的质量), 而浓度 \(c = n_{1}m_{1}\). 因此. 对于此处引入的化学势我们有}. 应该记住, 化学势为常量 (除了压强和温度为常量外) 是热力学平衡的条件之一.
+
+\hyperref[sec:26]{\S~26} 所给出的电场势定义, 在现在情况下形式应稍作变更, 因为载流子现在不是传导电子, 而是电解质内的离子. 这就是说, 合理的定义 (见 \hyperref[sec:26]{\S~26} 的第二个脚注) 应为 \(\varphi = (\partial \Phi / \partial \rho)_c\), 式中 \(\Phi\) 是热力学势, 而 \(\rho\) 是单位体积溶液中的离子总电荷 (当然, 在取微商以后, 由于溶液是电中性的, 必须令 \(\rho = 0\) ). 求微商时保持质量浓度为常量, 也即是在单位体积内两种离子的总质量给定\footnote{同时我们还略去了一个极为微弱的效应——电流自身的磁场对热量释放的影响.}条件下求导.
+
+\archivenote{\(\zeta = \frac{\partial\Phi}{\partial c} = \frac{\partial\Phi}{\partial n_1}\frac{\partial n_1}{\partial c} +\frac{\partial\Phi}{\partial n_2}\frac{\partial n_2}{\partial c} = \frac{\zeta_1}{m_1} -\frac{\zeta_2}{m_2}.\)}
+
+% Source PDF p. 150
+当存在化学势梯度时, 电流密度表达式内必须加入与这个梯度成正比的附加项:
+\begin{equation*}\archiveformula{\boldsymbol{j} = \sigma (\boldsymbol{E} - \beta \nabla \zeta),}\tag{28.1}\label{eq:28.1}\end{equation*}
+
+这和 \eqref{eq:26.2} 式中的附加项类似. 下面我们将证明, 当化学势梯度 (以及温度梯度) 给定时, \(j\) 不可能依赖于压强梯度, 因而在 \eqref{eq:28.1} 式中没有含 \(\nabla P\) 的项\footnote{但是应当强调,在浓度梯度给定的情况下,j依赖于压强梯度:}.
+
+除了电流外, 我们还必须研究同时发生的电解质质量的转移. 这时必须注意当电流通过溶液时伴随有宏观流体运动发生. 由这种宏观流体运动所转移的电解质的质量流密度等于 \(\rho c v\) ( \(v\) 是速度, \(\rho\) 是溶液密度). 此外, 电解质的转移还通过分子扩散形式进行. 我们用 \(i\) 表示这种扩散流的密度, 于是, 总的流量密度为 \(\rho c v + i\). 不可逆的扩散过程也导致熵的增加; 总熵的变化速度由下式得出\footnote{这个公式内第二项的推导参见本教程第六卷 §58.}:
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \mathcal{S}}{\mathrm{d} t} = \int \frac{\boldsymbol{E} \cdot \boldsymbol{j}}{T} \mathrm{d} V - \int \frac{\boldsymbol{i} \cdot \nabla \zeta}{T} \mathrm{d} V.}\tag{28.2}\label{eq:28.2}\end{equation*}
+和电流密度一样, 扩散流也可以写成 E 和 \(\nabla\zeta\) 的线性组合形式, 或者是写成 j 和 \(\nabla\zeta\) 的线性组合形式. 和前一节对 j 和 \(q-\varphi j\) 所做的完全相似, 利用动理学系数的对称性可以将以上表达式中的一个系数和 \eqref{eq:28.1} 式的系数 \(\beta\) 联系起来. 结果得到
+\begin{equation*}\archiveformula{\pmb {i} = - \frac{\rho D}{\left(\frac{\partial \zeta}{\partial c}\right)_{P , T}} \nabla \zeta + \beta \pmb {j}.}\tag{28.3}\label{eq:28.3}\end{equation*}
+
+\(\nabla \zeta\) 前面的系数已用通常的扩散系数表示 (此处 \(\rho\) 为物质密度). 当 \(j = 0\) 和压强 (以及温度) 给定时, 我们有通常的扩散流 \(i = -\rho D\nabla c\).
+
+和前一节一样，\eqref{eq:28.1} 和 \eqref{eq:28.3} 式内不可能存在与压强梯度成正比的项的结论可重新从熵增加定律得出，因为这样的项会使总熵的导数 \eqref{eq:28.2} 不一定为正值.
+
+\eqref{eq:28.1} 和 \eqref{eq:28.3} 式包含了全部扩散电现象, 我们不准备在这里详细讨论它们.
+
+\archivenote{① 在强电解质中溶质完全分解, 因此质量浓度可以表示为 \(c = m_{+}n_{+} + m_{-}n_{-}\), 其中 \(m_{+}, m_{-}\) 分别为正离子和负离子的质量, 而 \(n_{+}, n_{-}\) 则分别为它们的数密度. 在前述热力学势的定义下等式 \(\varphi = 0\) 对应于正离子与负离子化学势间的关系 \(\zeta_{+}/m_{+} = \zeta_{-}/m_{-}\); 化学势 \(\zeta_{+}\) 和 \(\zeta_{-}\) 与化学势 \(\zeta_{1}\) 的关系为等式 \(\zeta_{+} + \zeta_{-} = \zeta_{1}\).}
+
+\archivenote{\(\nabla \zeta = \left(\frac{\partial\zeta}{\partial c}\right)_{P,T}\nabla c + \left(\frac{\partial\zeta}{\partial P}\right)_{c,T}\nabla P.\)}

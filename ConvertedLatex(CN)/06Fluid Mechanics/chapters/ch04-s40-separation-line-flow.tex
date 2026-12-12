@@ -1,0 +1,100 @@
+\setcounter{section}{39}\section{分离线附近的流动}\label{sec:40}
+
+% Source PDF p. 195
+我们在描述分离现象时 (\hyperref[sec:35]{\S~35}) 已经指出, 分离线在被绕流物体表面上的实际位置取决于边界层内的流动性质. 下面将看到, 分离线在数学上是由边界层方程 (普朗特方程) 的解的奇点所组成的曲线 (奇异线). 问题在于如何确定这些解在奇异线附近的性质\footnote{这里的表述是由 Л. Д. 朗道 (1944) 给出的, 相关内容与问题的通常表述略有不同.}.
+
+我们知道, 从分离线开始并延伸到流体内部的一个曲面划分出湍流区. 整个湍流区内的流动都是有旋的, 而当不发生分离时, 流动仅在黏性起重要作用的边界层内才是有旋的, 基本流动中的涡量为零. 于是可以说, 在发生分离时, 涡量从边界层进入流体内部. 但是, 根据速度环量守恒定律, 物体表面附近 (边界层内) 的运动流体必须直接进入基本流动区域, 涡量才会这样转移. 换言之, 边界层内的流动必须从物体表面上 “分离”, 而这就导致流线离开边界层并进入流体内部. (所以这种现象才会称为分离或者边界层分离.)
+
+我们已经看到, 边界层方程所导致的一个结果是, 在边界层内, 速度在物体表面的切向分量 \((v_{x})\) 远大于法向分量 \((v_{y})\). 分量 \(v_{x}\) 与 \(v_{y}\) 之间的这种关系在本质上与关于边界层流动特性的那些基本假设有关, 并且只要普朗特方程的解有物理意义, 这种关系就必须成立. 从数学上讲, 这种关系对于所有并非极端接近奇点的点总是成立的. 但是, 如果 \(v_{y} \ll v_{x}\), 这就表明流体沿物体表面运动并且基本不会离开表面, 从而不可能出现任何流动分离. 因此, 我们得到结论: 分离只能发生在普朗特方程的解的奇点所组成的曲线上.
+
+% Source PDF p. 196
+从上述讨论也可以直接得到这些奇点的特性. 其实, 流动在接近分离线时发生偏离并从边界层进入流体内部. 换言之, 速度的法向分量与切向分量相比不再是小量, 至少是同量级的. 我们已经看到 (见 \eqref{eq:39.11}), 比值 \(v_y / v_x \sim Re^{-1/2}\), 所以 \(v_y\) 增大到 \(v_y \sim v_x\) 意味着它增大到 \(Re^{1/2}\) 倍. 所以, 在雷诺数足够大时 (这里自然正在讨论这样的情况), 可以认为 \(v_y\) 增大了无穷大倍. 如果把普朗特方程化为无量纲形式 (见 \eqref{eq:39.10}), 则上述情况在形式上表明, 解中的无量纲速度 \(v_y'\) 在分离线上成为无穷大.
+
+为了简化下面的讨论, 我们将考虑一个二维问题——无穷长物体的横向绕流问题. 就像通常那样, \(x\) 是沿物体表面流动方向的坐标, 而坐标 \(y\) 是到物体表面的距离. 这里可以不讨论分离线而只讨论分离点, 即分离线与 \(xy\) 平面的交点. 在所取坐标系中, 这是点 \(x = \mathrm{const} \equiv x_0\), \(y = 0\). 设分离点以前的区域对应 \(x < x_0\).
+
+按照上面的结果, 在 \(x = x_0\) 处, 对于所有的 \(y^{①}\), 我们有
+\begin{equation*}\archiveformula{v_{y} (x_{0}, y) = \infty .}\tag{40.1}\label{eq:40.1}\end{equation*}
+
+但是, 普朗特方程中的速度分量 \(v_{y}\) 仿佛只起辅助作用, 在研究边界层流动时通常并不关心这个量 (因为它很小). 所以, 最好首先说明函数 \(v_{x}\) 在分离线附近的性质.
+
+从方程 \eqref{eq:40.1} 显然可知, 导数 \(\partial v_{y} / \partial y\) 在 \(x = x_0\) 处也等于无穷大. 于是, 从连续性方程
+\begin{equation*}\archiveformula{\frac{\partial v_{x}}{\partial x} + \frac{\partial v_{y}}{\partial y} = 0}\tag{40.2}\label{eq:40.2}\end{equation*}
+
+推出, 导数 \(\partial v_{x} / \partial x\) 在 \(x = x_{0}\) 处也成为无穷大, 即
+\begin{equation*}\archiveformula{\left. \frac{\partial x}{\partial v_{x}} \right|_{v_{x} = v_{0}} = 0,}\tag{40.3}\label{eq:40.3}\end{equation*}
+这里把 \(x\) 看做 \(v_{x}\) 和 \(y\) 的函数, 而 \(v_{0}(y) = v_{x}(x_{0}, y)\). 在分离点附近, 差值 \(v_{x} - v_{0}\) 和 \(x_{0} - x\) 是小量, 因此可以把 \(x_{0} - x\) 展开为 \(v_{x} - v_{0}\) 的幂级数 (对于给定的 \(y\) ). 根据条件 \eqref{eq:40.3}, 这个展开式的一阶项必定为零, 于是精确到二阶项就有
+\begin{equation*}\archiveformula{x_{0} - x = f (y) \left(v_{x} - v_{0}\right)^{2},}\end{equation*}
+即
+\begin{equation*}\archiveformula{v_{x} = v_{0} (y) + \alpha (y) \sqrt{x_{0} - x},}\tag{40.4}\label{eq:40.4}\end{equation*}
+
+\archivenote{① 点 \(y = 0\) 除外, 因为根据物体表面上的边界条件, 那里应当总有 \(v_{y} = 0\).}
+
+% Source PDF p. 197
+其中 \(\alpha = f^{-1 / 2}\) 是一个变量 \(y\) 的某个函数. 现在写出
+\begin{equation*}\archiveformula{\frac{\partial v_{y}}{\partial y} = - \frac{\partial v_{x}}{\partial x} = \frac{\alpha (y)}{2 \sqrt{x_{0} - x}}}\end{equation*}
+
+并积分, 我们得到
+\begin{equation*}\archiveformula{v_{y} = \frac{\beta (y)}{\sqrt{x_{0} - x}},}\tag{40.5}\label{eq:40.5}\end{equation*}
+式中 \(\beta(y)\) 是 \(y\) 的另一个函数.
+
+然后, 我们应用方程 \eqref{eq:39.5}
+\begin{equation*}\archiveformula{v_{x} \frac{\partial v_{x}}{\partial x} + v_{y} \frac{\partial v_{x}}{\partial y} = \nu \frac{\partial^{2} v_{x}}{\partial y^{2}} - \frac{1}{\rho} \frac{\mathrm{d} p}{\mathrm{d} x}.}\tag{40.6}\label{eq:40.6}\end{equation*}
+
+从 \eqref{eq:40.2} 可见, 导数 \(\partial^2 v_x / \partial y^2\) 在 \(x = x_0\) 处不等于无穷大. 量 \(\mathrm{dp} / \mathrm{dx}\) 同样如此, 它由边界层以外的流动确定. 但是, 方程 \eqref{eq:40.6} 的左边两项分别都等于无穷大. 因此, 对于分离点附近的区域, 在一阶近似下可以写出
+\begin{equation*}\archiveformula{v_{x} \frac{\partial v_{x}}{\partial x} + v_{y} \frac{\partial v_{x}}{\partial y} = 0.}\end{equation*}
+
+利用连续性方程 \eqref{eq:40.2}, 我们改写这个方程为以下形式:
+\begin{equation*}\archiveformula{v_{x} \frac{\partial v_{y}}{\partial y} - v_{y} \frac{\partial v_{x}}{\partial y} = v_{x}^{2} \frac{\partial}{\partial y} \frac{v_{y}}{v_{x}} = 0,}\end{equation*}
+
+因为速度分量 \(v_{x}\) 在 \(x = x_0\) 处一般不等于零, 所以由此可知, 比值 \(v_{y} / v_{x}\) 与 \(y\) 无关. 另一方面, 根据 \eqref{eq:40.4} 和 \eqref{eq:40.5}, 精确到高阶项就有
+\begin{equation*}\archiveformula{\frac{v_{y}}{v_{x}} = \frac{\beta (y)}{v_{0} (y) \sqrt{x_{0} - x}}.}\end{equation*}
+为了使这个表达式仅仅是 \(x\) 的函数, 必须有 \(\beta(y) = Av_0(y)/2\), 其中 \(A\) 是常量. 因此,
+\begin{equation*}\archiveformula{v_{y} = \frac{A v_{0} (y)}{2 \sqrt{x_{0} - x}}.}\tag{40.7}\label{eq:40.7}\end{equation*}
+
+最后, 再注意到 \eqref{eq:40.4} 和 \eqref{eq:40.5} 中的函数 \(\alpha\) 和 \(\beta\) 满足关系式 \(\alpha = 2\beta'\), 我们得到 \(\alpha = A\mathrm{d}v_0 / \mathrm{d}y\), 所以
+\begin{equation*}\archiveformula{v_{x} = v_{0} (y) + A \frac{\mathrm{d} v_{0}}{\mathrm{d} y} \sqrt{x_{0} - x}}\tag{40.8}\label{eq:40.8}\end{equation*}
+
+公式 \eqref{eq:40.7}, \eqref{eq:40.8} 给出了函数 \(v_x\) 和 \(v_y\) 对 \(x\) 的依赖关系在分离点附近的特性. 我们看出, 这两个函数在该区域内都可以展开为根式 \((x_0 - x)^{1/2}\) 的幂级数, 并且 \(v_{y}\) 的展开式从 \(-1\) 次幂开始, 所以当 \(x \to x_{0}\) 时, \(v_{y}\) 按照 \((x_{0} - x)^{-1/2}\) 的方式变为无穷大. 当 \(x > x_{0}\) 时, 即在分离点之后, 展开式 \eqref{eq:40.7}, \eqref{eq:40.8} 在物理上不再适用, 因为根式变成了虚数. 这表明, 普朗特方程只描述分离点之前的流动, 把该方程的解延拓到分离点之后是没有物理意义的.
+
+% Source PDF p. 198
+根据物体表面上的边界条件, 在 \(y = 0\) 处应当总有 \(v_{x} = v_{y} = 0\). 所以, 从 \eqref{eq:40.7} 和 \eqref{eq:40.8} 可以断定
+\begin{equation*}\archiveformula{v_{0} (0) = 0, \quad \left. \frac{\mathrm{d} v_{0}}{\mathrm{d} y} \right|_{y = 0} = 0.}\tag{40.9}\label{eq:40.9}\end{equation*}
+
+因此, 我们得到一个重要结论: 在分离点本身 \((x = x_0, y = 0)\), 不仅速度分量 \(v_x\) 为零, 而且它对 \(y\) 的一阶导数也为零 (这个结论是由普朗特得到的).
+
+必须强调, 在分离线上之所以成立等式 \(\partial v_{x} / \partial y = 0\), 仅仅是因为当 \(x\) 取上述值时 \(v_{y}\) 等于无穷大. 假如 \eqref{eq:40.7} 中的常量 \(A\) 恰好等于零 (使得 \(v_{y}(x_{0}, y) = \infty\) 不成立), 则尽管导数 \(\partial v_{x} / \partial y\) 在点 \(x = x_{0}, y = 0\) 等于零, 这个点也没有什么特殊性, 它无论如何也不会是分离点. 但是, \(A\) 只能在纯粹偶然的情况下才会等于零, 这种情况因而是难以出现的. 因此, 物体表面上满足 \(\partial v_{x} / \partial y = 0\) 的点实际上总是分离点.
+
+假如在点 \(x = x_0\) 没有分离 (即假如 \(A = 0\) ), 则当 \(x > x_0\) 时 \((\partial v_x / \partial y)|_{y=0} < 0\), 即在离开表面的过程中 ( \(y\) 仍然很小), \(v_x\) 会变为负的, 但其绝对值不断增大. 换言之, 在点 \(x = x_0\) 之后, 边界层下部的流体这时就会沿着与基本流动方向相反的方向运动; 会出现流向这个点的“逆流”. 我们强调, 根据这种推理还根本不能得到在 \(\partial v_x / \partial y = 0\) 的点必然存在分离的结论; 有逆流的整个流动图像有可能完全位于边界层内 (如同 \(A = 0\) 时的情形) 而不进入基本流动区域, 但分离的特征恰恰在于这种逆流进入了基本流动区域.
+
+在前一节中已经证明, 当雷诺数变化时, 边界层内的流动图像是自相似的, 与此同时, 例如, 坐标 \(x\) 的尺度保持不变. 由此可知, 使导数 \((\partial v_x / \partial y)|_{y=0}\) 为零的 \(x\) 坐标值 \(x_0\) 在 \(Re\) 变化时保持不变. 因此, 我们得到一个重要结论: 物体表面上分离点的位置与雷诺数无关 (当然, 到目前为止, 边界层保持层流状态, 见 \hyperref[sec:45]{\S~45}).
+
+我们再来说明分离点附近的压强分布 \(p(x)\) 具有哪些性质. 当 \(y = 0\) 时, 方程 \eqref{eq:40.6} 的左边与 \(v_x, v_y\) 一起变为零, 于是剩下的方程为
+\begin{equation*}\archiveformula{\nu \left. \frac{\partial^{2} v_{x}}{\partial y^{2}} \right|_{y = 0} = \frac{1}{\rho} \frac{\mathrm{d} p}{\mathrm{d} x}.}\tag{40.10}\label{eq:40.10}\end{equation*}
+由此可见, \(\mathrm{dp} / \mathrm{dx}\) 的符号与 \((\partial^2 v_x / \partial y^2)|_{y = 0}\) 的符号相同. 只要 \((\partial v_x / \partial y)|_{y = 0} > 0\) 就无法判断二阶导数的符号. 但是, 因为 \(v_x\) 是正的, 并且在远离壁面的过程中不断增大 (在分离点之前的区域中), 所以在 \(\partial v_{x} / \partial y = 0\) 的点 \(x = x_{0}\) 必有 \((\partial^{2}v_{x} / \partial y^{2})|_{y = 0} > 0\). 由此断定
+% Source PDF p. 199
+\begin{equation*}\archiveformula{\left. \frac{\mathrm{d} p}{\mathrm{d} x} \right|_{x = x_{0}} > 0,}\tag{40.11}\label{eq:40.11}\end{equation*}
+即在分离点附近, 流体从低压流向高压. 压强梯度与边界层以外速度 \(U(x)\) 的梯度之间的关系为
+\begin{equation*}\archiveformula{\frac{1}{\rho} \frac{\mathrm{d} p}{\mathrm{d} x} = - U \frac{\mathrm{d} U}{\mathrm{d} x}.}\end{equation*}
+
+因为 \(x\) 轴的正方向与基本流动方向相同, 所以 \(U > 0\), 我们于是断定
+\begin{equation*}\archiveformula{\left. \frac{\mathrm{d} U}{\mathrm{d} x} \right|_{x = x_{0}} <   0,}\tag{40.12}\label{eq:40.12}\end{equation*}
+即在分离点附近, 速度 U 沿流动方向是减小的.
+
+从上述结果可以推出结论: 在被绕流物体表面上的某个地方一定会发生分离. 其实, 在物体的前端和后端都分别存在一个在理想流体有势绕流中速度为零的点 (驻点). 于是, 从某个 \(x\) 值起, 速度 \(U(x)\) 应当开始减小, 并且最终变为零. 另一方面又很清楚, 沿物体表面运动的流体, 越是接近表面 (即 \(y\) 越小), 所受阻滞就越强. 所以, 当速度 \(U(x)\) 在边界层外缘变为零之前, 紧贴表面的流体速度应当先变为零. 这在数学上显然表示, 当 \(x\) 取小于使 \(U(x) = 0\) 成立的 \(x\) 值的某个值时, 导数 \(\partial v_x / \partial y\) 总会变为零 (从而不可能不出现分离).
+
+在任意形状物体绕流的情况下, 可以用完全类似的方法完成全部计算, 并且计算结果表明, 物体表面两个切向速度分量 \(v_{x}\) 和 \(v_{z}\) 的导数 \(\partial v_{x}/\partial y\), \(\partial v_{z}/\partial y\) 在分离线上都为零 (y 轴和以前一样指向所考虑的那部分表面的法向).
+
+对于绕物体的流动, 假设压强在没有分离的条件下沿流动方向足够迅速地增加 (速度 \(U\) 因而足够迅速地减小), 我们采用一种简单的讨论来证明在这种情况下出现分离的必要性. 设压强 \(p\) 在一小段距离 \(\Delta x = x_2 - x_1\) 上足够迅速地从 \(p_1\) 增加到 \(p_2 (p_2 \gg p_1)\). 在这段距离 \(\Delta x\) 上, 边界层以外的速度 \(U\) 从初始值 \(U_1\) 下降到一个小得多的值 \(U_2\), 该值由伯努利方程
+\begin{equation*}\archiveformula{\frac{1}{2} (U_{1}^{2} - U_{2}^{2}) = \frac{1}{\rho} (p_{2} - p_{1})}\end{equation*}
+
+确定. 因为 \(p\) 与 \(y\) 无关, 所以无论距离表面有多远, 压强的增加 \(p_2 - p_1\) 都是相同的. 如果压强梯度 \(\mathrm{dp} / \mathrm{dx} \sim (p_2 - p_1) / \Delta x\) 足够大, 就可以在运动方程 \eqref{eq:40.6} 中忽略黏性项 \(\nu \partial^2 v_x / \partial y^2\) (当然只要 \(y\) 不太小). 于是, 也可以用伯努利方程估计速度 \(v\) 在边界层内的变化, 为此写出
+\begin{equation*}\archiveformula{\frac{1}{2} (v_{2}^{2} - v_{1}^{2}) = - \frac{1}{\rho} (p_{2} - p_{1}),}\end{equation*}
+% Source PDF p. 200
+或者对比前面的等式, 有
+\begin{equation*}\archiveformula{v_{2}^{2} = v_{1}^{2} - (U_{1}^{2} - U_{2}^{2}).}\end{equation*}
+
+但是, 边界层内的速度 \(v_{1}\) 小于基本流动速度. 可以这样选取 \(y\), 使 \(v_{1}^{2} < U_{1}^{2} - U_{2}^{2}\). 这样一来, 速度 \(v_{2}\) 就是一个虚数, 这表明普朗特方程的有物理意义的解并不存在. 其实, 在 \(\Delta x\) 距离内应当出现分离, 从而使过大的压强梯度降低下来.
+
+绕拐角的流动是发生分离的一种有趣情形。设两个固体表面相交形成一个拐角，则当有势层流绕拐角流动时（见\hyperref[fig:3]{图3}），拐角顶边的流体速度会变为无穷大（见\hyperref[sec:10]{\S~10}习题6），并且流向顶边时速度增大，远离顶边时速度减小。其实，流体绕过顶边之后，速度迅速减小（压强则相应地迅速增大），从而导致分离，并且拐角的顶边就是分离线。在\hyperref[sec:36]{\S~36}中已经研究过由此产生的流动图像。
+
+在拐角内的层流中 (\hyperref[fig:4]{图 4}), 流体速度在顶边处为零. 在这种情况下, 流向顶边时速度减小 (压强增大). 一般而言, 这也导致分离, 并且分离线位于顶边的上游.

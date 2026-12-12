@@ -1,0 +1,55 @@
+\archiveproblems{习题}
+
+% Source PDF p. 344
+1. 真空中的介电球在恒定磁场 \(\mathfrak{H}\) 中转动, 试确定球周围产生的电场.
+
+\noindent \textbf{解:} 计算所产生的电场时, 应取与球静止时同样的磁场值, 因为计及磁场改变的反作用带来高次小修正. 球内磁场均匀且等于
+\begin{equation*}\archiveformula{\boldsymbol{H}^{(i)} = \frac{3}{2 + \mu} \mathfrak{H}}\end{equation*}
+
+(与 \eqref{eq:8.2} 式比较).
+
+由于转动是稳恒的, 故所产生的电场为恒定场, 如所有的恒定电场一样具有电势: \(E = -\nabla \varphi\). 在球外电势满足方程 \(\Delta \varphi^{(e)} = 0\), 而在球内电势满足方程
+\begin{equation*}\archiveformula{\Delta \varphi^{(i)} = 2 \frac{\varepsilon \mu - 1}{c \varepsilon} \pmb {\Omega} \cdot \pmb {H}^{(i)},}\tag{1}\end{equation*}
+其中 \(\pmb{\Omega}\) 为转动角速度（由含 \(\pmb{v} = \pmb{\Omega} \times \pmb{r}\) 的表达式\eqref{eq:76.10}求得 \(D\) ，代入 \(\operatorname{div} D = 0\) 后即得到这个方程). \(D\) 的法向分量在球表面的连续性条件为
+\begin{equation*}\archiveformula{\left. - \varepsilon \frac{\partial \varphi^{(i)}}{\partial r} \right|_{r = a} + \frac{\varepsilon \mu - 1}{c} a \left\{\symbf{\Omega} \cdot \boldsymbol{H}^{(i)} - (\symbf{\Omega} \cdot \boldsymbol{n}) (\boldsymbol{H}^{(i)} \cdot \boldsymbol{n}) \right\} = - \frac{\partial \varphi^{(e)}}{\partial r} \Bigg |_{r = a}}\tag{2}\end{equation*}
+
+(a 为球的半径, n 为 r 方向的单位矢量).
+
+由于球的对称性, 所求电场全由两个常矢量 \(\mathfrak{H}\) 和 \(\Omega\) 确定. 由它们的分量可以组成与 \(\mathfrak{H}\) 和 \(\Omega\) 成线性的标量 \(\mathfrak{H} \cdot \Omega\) 及对角项之和 (迹) 为零的张量
+\begin{equation*}\archiveformula{\mathfrak{H}_{i} \varOmega_{k} + \mathfrak{H}_{k} \varOmega_{i} - \frac{2}{3} \delta_{i k} \mathfrak{H} \cdot \Omega}\end{equation*}
+与此相应, 我们在球内寻求形为
+\begin{equation*}\archiveformula{\varphi^{(e)} = \frac{1}{6} D_{i k} \frac{\partial^{2}}{\partial x_{i} \partial x_{k}} \left(\frac{1}{r}\right) = \frac{1}{2} D_{i k} \frac{n_{i} n_{k}}{r^{3}}}\tag{3}\end{equation*}
+的场势, 其中 \(D_{ik}\) 为常张量 (同时 \(D_{ii} = 0\) ); \(D_{ik}\) 是球的电四极矩张量 (参见本教程第二卷 §41). 在 \(\varphi^{(e)}\) 中不可能有 \(\mathrm{const} / r\) 形式的项, 因为这样的项给出的包围球面的电通量不等于零 (而球并未带电). 我们所要寻求的球内电势的形式为
+\begin{equation*}\archiveformula{\varphi^{(i)} = \frac{r^{2}}{2 a^{5}} D_{i k} n_{i} n_{k} + \frac{\varepsilon \mu - 1}{3 c \varepsilon} \pmb {\Omega} \cdot \pmb {H}^{(i)} (r^{2} - a^{2}).}\tag{4}\end{equation*}
+
+上式右端第一项为齐次方程 \(\Delta \varphi = 0\) 的解, 其中系数的选择保证在球表面上电势 (同样还有 \(E_{t}\) ) 的连续性. 将 (3) 式和 (4) 式代入 (2) 式, 我们求得
+\begin{equation*}\archiveformula{D_{i k} = - \frac{a^{5}}{c} \frac{3 (\varepsilon \mu - 1)}{(3 + 2 \varepsilon) (2 + \mu)} \left(\mathfrak{H}_{i} \varOmega_{k} + \mathfrak{H}_{k} \varOmega_{i} - \frac{2}{3} \delta_{i k} \mathfrak{H} \cdot \Omega\right).}\tag{5}\end{equation*}
+
+% Source PDF p. 345
+因此, 旋转球周围产生具有四极矩特征的电场, 同时球的四极矩由公式 (5) 给出. 特别是, 如果球绕外磁场方向 \((z\) 轴) 旋转, 则 \(D_{ik}\) 只有对角项
+\begin{equation*}\archiveformula{D_{z z} = - \frac{a^{5}}{c} \frac{4 (\varepsilon \mu - 1)}{(3 + 2 \varepsilon) (2 + \mu)} \mathfrak{H} \cdot \symbf{\Omega}, D_{x x} = D_{y y} = - \frac{1}{2} D_{z z}.}\end{equation*}
+
+类似地, 在均匀电场中旋转的球周围产生四极矩磁场. 此时球的磁四极矩可由公式 (5) 变号并将其中的 \(\varepsilon, \mu, \mathfrak{H}\) 分别改换为 \(\mu, \varepsilon, \mathfrak{C}\) 后得到.
+
+2. 一磁化球在真空中均匀地绕其自身平行于磁化方向的轴转动, 试确定球周围产生的电场\footnote{如果磁化强度方向和旋转轴不重合, 则问题的提法会发生重大变化, 因为会发生由球向其周围空间的电磁波辐射.}.
+
+\noindent \textbf{解:} 球内部的磁场均匀并按照方程 \(B^{(i)} + 2H^{(i)} = 0\) (与 \eqref{eq:8.1} 式比较) 和 \(B^{(i)} - H^{(i)} = 4\pi M\) 通过恒定的磁化强度 M 表达, 由此
+\begin{equation*}\archiveformula{\boldsymbol{B}^{(i)} = \frac{8 \pi M}{3}, \quad \boldsymbol{H}^{(i)} = - \frac{4 \pi M}{3},}\end{equation*}
+
+在当前情况下公式 \eqref{eq:76.9} 中的第二式不适用 (因为对于静止铁磁体, 公式 \(B = \mu H\) 不成立), 而由第一式, 在球内我们有
+\begin{equation*}\archiveformula{\boldsymbol{D} = \varepsilon \boldsymbol{E} + \frac{\varepsilon}{c} \boldsymbol{v} \times \boldsymbol{B} - \frac{1}{c} \boldsymbol{v} \times \boldsymbol{H} = \varepsilon \boldsymbol{E} + \frac{4 \pi (2 \varepsilon + 1)}{3 c} \boldsymbol{v} \times \boldsymbol{M}.}\end{equation*}
+
+在球外所产生的电场的势满足方程 \(\Delta \varphi^{(e)} = 0\) ，而在球内，电势满足方程
+\begin{equation*}\archiveformula{\Delta \varphi^{(i)} = \frac{8 \pi (2 \varepsilon + 1)}{3 c \varepsilon} M \Omega .}\end{equation*}
+
+在球表面上, \(D_{n}\) 的连续性边界条件为:
+\begin{equation*}\archiveformula{- \varepsilon \frac{\partial \varphi^{(i)}}{\partial r} \bigg |_{r = a} + \frac{4 \pi (2 \varepsilon + 1)}{3 c} a \Omega M \sin^{2} \theta = - \frac{\partial \varphi^{(e)}}{\partial r} \bigg |_{r = a},}\end{equation*}
+其中 \(\theta\) 为法线 \(\pmb{n}\) 与 \(\Omega\) 与 \(M\) 的方向（ \(z\) 轴）之间的夹角。我们寻求以下形式的 \(\varphi^{(e)}\) 和 \(\varphi^{(i)}\):
+\begin{equation*}\archiveformula{\varphi^{(e)} = \frac{D_{i k} n_{i} n_{k}}{2 r^{3}} = \frac{D_{z z}}{4 r^{3}} (3 \cos^{2} \theta - 1),}\end{equation*}
+\begin{equation*}\archiveformula{\varphi^{(i)} = \frac{r^{2}}{4 a^{5}} D_{z z} (3 \cos^{2} \theta - 1) + \frac{4 \pi (2 \varepsilon + 1)}{9 c \varepsilon} M \Omega (r^{2} - a^{2})}\end{equation*}
+
+并从边界条件得到在旋转球中产生的电四极矩的以下表达式:
+\begin{equation*}\archiveformula{D_{z z} = - \frac{4 (2 \varepsilon + 1)}{3 c (2 \varepsilon + 3)} a^{2} \Omega \mathcal{M}, D_{x x} = D_{y y} = - \frac{1}{2} D_{z z}}\end{equation*}
+
+(M 为球的总磁矩). 对于金属球必须令 \(\varepsilon \to \infty\), 于是
+\begin{equation*}\archiveformula{D_{z z} = - \frac{4}{3 c} \Omega \mathcal{M} a^{2}.}\end{equation*}

@@ -1,0 +1,88 @@
+\setcounter{section}{94}\section{图解法中的动理方程}\label{sec:95}
+
+% Source PDF p. 389
+我们将应用一个简单例子来表明,如何实现从\eqref{eq:94.16},\eqref{eq:94.17}类型的方程向寻常准经典动理方程的过渡.让我们考虑在温度 \(T\sim\varepsilon_{F}\) 下的轻微非理想费米气体,假设满足准经典条件:所有量发生显著变化的时间间隔 \(\tau\) 和距离L满足下列不等式
+\begin{equation*}\archiveformula{\tau \varepsilon_{\mathrm{F}} > > 1, \quad L p_{\mathrm{F}} > > 1}\tag{95.1}\label{eq:95.1}\end{equation*}
+
+(比较 \hyperref[sec:40]{\S~40}). 尽管在这个情况, 当然得不出任何新结果, 但分析具有某些有教益的特色, 它们在更复杂情况下将是有用的.
+
+% Source PDF p. 390
+量子化动理方程必须确定单粒子密度矩阵 \(\rho(t, r_1, r_2)\)\footnote{如在 \hyperref[sec:40]{\S~40} 中那样, 我们假设电子分布不依赖于自旋, 并从 \(\rho\) 中略去自旋因数 \(\delta \sigma_{1} \sigma_{2}\).}. 为转到准经典情况，适当的是应用坐标动量混合表象，对 \(\pmb{\xi} = \pmb{r}_1 - \pmb{r}_2\) 采用傅里叶展开，但保留对 \(r = \frac{1}{2} (\pmb{r}_1 + \pmb{r}_2)\) 的依存性. 同时
+\begin{equation*}\archiveformula{\boldsymbol{r}_{1} = \boldsymbol{r} + \frac{\symbf{\xi}}{2}, \quad \boldsymbol{r}_{2} = \boldsymbol{r} - \frac{\symbf{\xi}}{2},}\end{equation*}
+所以相应傅里叶变换式(省略自旋指标)是
+\begin{equation*}\archiveformula{\frac{1}{\mathcal{N}} n (t, \boldsymbol{r}, \boldsymbol{p}) = \int \mathrm{e}^{- \mathrm{i} p \cdot \xi} \rho \left(t, \boldsymbol{r} + \frac{\xi}{2}, \boldsymbol{r} - \frac{\xi}{2}\right) \mathrm{d}^{3} \xi .}\tag{95.2}\label{eq:95.2}\end{equation*}
+
+逆换式是
+\begin{equation*}\archiveformula{\rho (t, \boldsymbol{r}_{1}, \boldsymbol{r}_{2}) = \frac{1}{\mathcal{N}} \int \mathrm{e}^{\mathrm{i} p \cdot (\boldsymbol{r}_{1} - \boldsymbol{r}_{2})} n \left(t, \frac{\boldsymbol{r}_{1} + \boldsymbol{r}_{2}}{2}, \boldsymbol{p}\right) \frac{\mathrm{d}^{3} p}{(2 \pi)^{3}}.}\tag{95.3}\label{eq:95.3}\end{equation*}
+
+函数 \(n(t, \pmb{r}, \pmb{p})\) 对坐标的积分给出粒子动量分布函数，如通过原密度矩阵对这个积分的表达式所看到的：
+\begin{equation*}\archiveformula{N = \int n (t, \boldsymbol{r}, \boldsymbol{p}) \mathrm{d}^{3} x = \mathcal{N} \int \mathrm{e}^{- \mathrm{i} \boldsymbol{p} \cdot (\boldsymbol{r}_{1} - \boldsymbol{r}_{2})} \rho (t, \boldsymbol{r}_{1}, \boldsymbol{r}_{2}) \mathrm{d}^{3} x_{1} \mathrm{d}^{3} x_{2}.}\tag{95.4}\label{eq:95.4}\end{equation*}
+
+对动量的积分给出坐标分布,即,粒子的空间数密度,如我们通过密度矩阵的表达式所看到的:
+\begin{equation*}\archiveformula{N (t, \boldsymbol{r}) = \int n (t, \boldsymbol{r}, \boldsymbol{p}) \mathrm{d}^{3} p = \mathcal{N} \dot{\rho} (t, \boldsymbol{r}, \boldsymbol{r}).}\tag{95.5}\label{eq:95.5}\end{equation*}
+
+函数 \(n(t, \pmb{r}, \pmb{p})\) 本身，在一般量子情况，决不能被认为是同时的坐标和动量分布函数；不消说这会与量子力学基本原理相矛盾，并且按\eqref{eq:95.2}所定义的函数 \(n(t, \pmb{r}, \pmb{p})\) 在一般情况下甚至是非正的。
+
+然而，函数 \(n(t, \pmb{r}, \pmb{p})\) 的确具有准经典近似下分布函数的字面意义。为了证实这点，让我们考虑属于个别粒子并依赖于 \(\pmb{r}\) 和 \(\pmb{p}\) 的某个物理量的算符： \(\hat{f} = f(\pmb{r},\allowbreak \hat{\pmb{p}}) = f(\pmb{r}, -\mathrm{i} \nabla)\)\footnote{为明确起见,我们将认为所有算符 \(\nabla\) 位于 \(r\) 的右边.在准经典近似下,这不是要点.}。根据密度矩阵的定义，量 \(f\) 的平均值是
+\begin{equation*}\archiveformula{\overline{{{f}}} = \int \left[ \hat{f}_{1} \rho (t, r_{1}, r_{2}) \right]_{r_{1} = r_{2} = r} \mathrm{d}^{3} x,}\end{equation*}
+其中 \(\hat{f}_1\) 作用于变量 \(r_1\). 我们向这里代入\eqref{eq:95.3}形式的 \(\rho\), 并考虑到下列事实: 在\eqref{eq:95.1}的条件下, \(n\) 是比因数 \(\exp (\mathrm{i}\pmb {p} \cdot \pmb{r}_1)\) 更加缓慢变化的 \(r_1\) 的函数. 因此, 充分的是只需对后者求导, 它相当于变换 \(-\mathrm{i}\nabla_{1} \rightarrow p\). 于是 \(\overline{f}\) 的表达式变成
+\begin{equation*}\archiveformula{\bar{f} = \frac{1}{\mathcal{N}} \int f (\boldsymbol{r}, \boldsymbol{p}) n (t, \boldsymbol{r}, \boldsymbol{p}) \mathrm{d}^{3} x \frac{\mathrm{d}^{3} p}{(2 \pi)^{3}},}\tag{95.6}\label{eq:95.6}\end{equation*}
+
+% Source PDF p. 391
+它(因为f是任意的)正好相当于经典分布函数的定义.
+
+下面我们将论述格林函数 \(G^{-+}(X_1, X_2)\) 的方程，（根据\eqref{eq:92.5}，）它与密度矩阵最紧密相关。对于这个函数，我们引进“四维”混合表象
+\begin{equation*}\archiveformula{G^{- +} (X, P) = \int \mathrm{e}^{\mathrm{i} P \Xi} G^{- +} \left(X + \frac{1}{2} \Xi , X - \frac{1}{2} \Xi\right) \mathrm{d}^{4} \Xi ,}\tag{95.7}\label{eq:95.7}\end{equation*}
+其中 \(P = (\omega,\allowbreak \pmb{p}),\allowbreak X = (t,\allowbreak \pmb{r}),\allowbreak \Xi = (\xi_0,\allowbreak \pmb{\xi})\) ，并且 \(t = (t_1 + t_2) / 2, \xi_0 = t_1 - t_2\). 于是
+\begin{equation*}\archiveformula{n (t, \boldsymbol{r}, \boldsymbol{p}) = - \mathrm{i} \int G^{- +} (X, P) \frac{\mathrm{d} \omega}{2 \pi};}\tag{95.8}\label{eq:95.8}\end{equation*}
+
+对 \(d\omega/2\pi\) 的积分相当于令 \(t_{1}=t_{2}\).
+
+给出这些预备定义后,现在让我们来推导动理方程.我们取方程\eqref{eq:94.6}和\eqref{eq:94.7}的 \((-+)\) 分量,并且逐项相减:
+\begin{equation*}\archiveformula{\begin{array}{l} \left(\hat{G}_{02}^{- 1 *} - \hat{G}_{01}^{- 1}\right) G_{12}^{- +} = \\ = - \int \left(\Sigma_{13}^{- -} G_{32}^{- +} + \Sigma_{13}^{- +} G_{32}^{+ +} + G_{13}^{- +} \Sigma_{32}^{+ +} + G_{13}^{- -} \Sigma_{32}^{- +}\right) d^{4} X_{3}. \end{array}}\tag{95.9}\label{eq:95.9}\end{equation*}
+
+从方程左边作用于函数 \(G_{12}^{- + }\) 的算符是
+\begin{equation*}\archiveformula{\begin{array}{r l} \hat{G}_{02}^{- 1 *} - \hat{G}_{01}^{- 1} & = - \mathrm{i} \left(\frac{\partial}{\partial t_{1}} + \frac{\partial}{\partial t_{2}}\right) - \frac{1}{2 m} (\Delta_{1} - \Delta_{2}) = \\ & = - \mathrm{i} \left(\frac{\partial}{\partial t} - \frac{\mathrm{i}}{m} \nabla_{r} \cdot \nabla_{\xi}\right). \end{array}}\end{equation*}
+
+现在我们取方程\eqref{eq:95.9}两边的傅里叶分量并令 \(t_{1}=t_{2}\) （或者，等价地，对 \(d\omega/2\pi\) 积分）。考虑到\eqref{eq:95.8}，我们求得\eqref{eq:95.9}左边变成
+\begin{equation*}\archiveformula{\frac{\partial n}{\partial t} + \frac{\boldsymbol{p}}{m} \cdot \frac{\partial n}{\partial \boldsymbol{r}},}\end{equation*}
+
+它正好是对于分布函数 \(n(t, r, p)\) 的动理方程左边所需求的形式. 方程\eqref{eq:95.9}右边, 经过傅里叶变换后, 因而必须给出碰撞积分 \(C(n)\).
+
+将右边变换到傅里叶分量时必须考虑到准经典性条件.\eqref{eq:95.9}中的积分是下列形式
+\begin{equation*}\archiveformula{\int \Sigma (X_{1}, X_{3}) G (G_{3}, X_{2}) \mathrm{d}^{4} X_{3}}\end{equation*}
+
+诸项之和. 我们将因数 \(\Sigma\) 和 \(G\) 表达成“四维坐标”的差与半和的函数：
+\begin{equation*}\archiveformula{\int \Sigma \left(X_{1} - X_{3}, \frac{X_{1} + X_{3}}{2}\right) G \left(X_{3} - X_{2}, \frac{X_{3} + X_{2}}{2}\right) \mathrm{d}^{4} X_{3}.}\end{equation*}
+
+在相对于第一个自变量的变换中，重要范围是坐标差值 \(\left|r_{1}-r_{3}\right|,\left|r_{3}-r_{2}\right|\sim1/p\) ，和时间差值 \(\left|t_{1}-t_{3}\right|,\left|t_{3}-t_{2}\right|\sim1/\varepsilon.\) 根据条件\eqref{eq:95.1}， \(\Sigma\) 和G作为其第二个自变量的函数在这些范围仅略微变化。因此，我们可以近似地用 \(X=\frac{1}{2}(X_{1}+X_{2})\) 代替那些自变量：
+% Source PDF p. 392
+\begin{equation*}\archiveformula{\int \Sigma (X_{1} - X_{3}, X) G (X_{3} - X_{2}, X) d^{4} X_{3},}\end{equation*}
+
+于是可以在 \(X\) 的给定值下取傅里叶表象. 方程\eqref{eq:95.9}右边于是变成
+\begin{equation*}\archiveformula{\begin{array}{r l} C (n) & = - \int \left\{\Sigma^{- +} \left(G^{- -} + G^{+ +}\right) + \left(\Sigma^{- -} + \Sigma^{+ +}\right) G^{- +} \right\} \frac{\mathrm{d} \omega}{2 \pi} = \\ & = \int \left\{- \Sigma^{- +} G^{+ -} + \Sigma^{+ -} G^{- +} \right\} \frac{\mathrm{d} \omega}{2 \pi}, \end{array}}\tag{95.10}\label{eq:95.10}\end{equation*}
+其中被积表达式中所有函数具有相同自变量 \((X,P)\equiv(t,r;\omega,p)\);在第二个等式中,我们曾应用关系式\eqref{eq:92.7}和\eqref{eq:94.15}.
+
+让我们将公式\eqref{eq:95.10}应用到以前讨论过的殆理想费米气体的模型(第九卷, §6 和 \hyperref[sec:21]{\S~21}). 像那里一样, 我们将有条件地认为粒子间相互作用势 \(U(\boldsymbol{r}_1 - \boldsymbol{r}_2)\) 满足微扰论的适用条件; 在转变到现实相互作用(它并不满足这个条件)时, 只要将解答用散射幅表示就足够了.
+
+注意到这里是在粒子相互作用微扰论的一级不为零近似下来寻求碰撞积分,我们可以认为\eqref{eq:95.10}中的精确 \(G\) 函数与分布函数 \(n\) 的关系,由理想气体中那样的相同公式\eqref{eq:92.20}和\eqref{eq:92.21}表达;这意味着在气体粒子能量 \(\varepsilon = p^2 / 2m\) 中忽略归因于相互作用的小校正\footnote{这个近似使我们能忽略\eqref{eq:94.6}的其余分量, 即, 在有关近似下将它们认为恒等地满足.}.表达式\eqref{eq:92.20}和\eqref{eq:92.21},严格地说,与气体的均匀定态相联系,但是在准经典情况下,由于 \(n\) 随坐标和时间的变化缓慢,我们可以应用同一表达式,将 \(n_p\) 认为是函数 \(n(t, r, p)\) 而以 \(t\) 和 \(r\) 当作参量.对 \(\omega\) 的积分除去 \(\delta\) 函数,剩下
+\begin{equation*}\archiveformula{\begin{array}{r l} C (n) & = \mathrm{i} \Sigma^{- +} (\varepsilon - \mu , p; t, r) [ 1 - n (t, r, p) ] + \\ & + \mathrm{i} \Sigma^{+ -} (\varepsilon - \mu , p; t, r) n (t, r, p). \end{array}}\tag{95.11}\label{eq:95.11}\end{equation*}
+
+根据这个表达式的形式很清楚,第一项描述粒子的“增益”,仅当 \(1-n\neq0\) 才可能;第二项描述“损失”,它正比于n.仍然要计算的是自能函数 \(\Sigma^{-+}\) 和 \(\Sigma^{+-}\).
+
+对这些函数的第一个不为零的贡献来自二阶图(比较(94.9));例如,
+
+\archiveimage{0.248}{p0392-1427.jpg}\archivecaption{(a)}
+
+\archiveimage{0.190}{p0392-1428.jpg}\archivecaption{(b)}
+
+(95.12)
+
+其中 \(P_{1}^{\prime} = P + P_{1} - P^{\prime}\) 当 \(U\) 用 \(U_{0}\) 代替时（见下面），这两个图对 \(\pmb{\Sigma}\) 的贡献由等式 \(\Sigma_{a} = -2\Sigma_{b}\) 相联系(负号来自图(a)中的圈图，而因数2来自该圈图中对自旋的求和;比较第九卷,§21中的类似计算).将图(b)展开成解析形式,我们求得
+% Source PDF p. 393
+\begin{equation*}\archiveformula{\mathrm{i} \Sigma^{- +} (P) = \int G^{- +} (P^{\prime}) G^{+ -} (P_{1}) G^{- +} (P_{1}^{\prime}) U^{2} (\boldsymbol{p}_{1} - \boldsymbol{p}^{\prime}) \frac{\mathrm{d}^{4} P_{1} \mathrm{d}^{4} P^{\prime}}{(2 \pi)^{8}}.}\end{equation*}
+
+简并性气体中,由于稀薄气体的条件,粒子波长( \(\sim1/p\) )必然远大于相互作用力程(见第九卷,§6);这使我们能将 \(U(\boldsymbol{p}_{1}-\boldsymbol{p}^{\prime})\) 用它在 \(p_{1}-p^{\prime}=0\) 的值代替:
+\begin{equation*}\archiveformula{U_{0} \equiv \int U (r) \mathrm{d}^{3} x.}\end{equation*}
+
+用表达式\eqref{eq:92.20}和\eqref{eq:92.21}代替函数 \(G^{-+}\) 和 \(G^{+ - }\) ，并通过对四维矢量 \(P_{1}\) 和 \(P^{\prime}\) 的“时间”分量积分而消去两个 \(\delta\) 函数，我们确认\eqref{eq:95.11}中第一项事实上与碰撞积分\eqref{eq:74.5}中“增益”项重合（并且 \(w = 2\pi U_0^2\) ）． \(\Sigma^{+ - }\) 的计算是类似的，\eqref{eq:95.11}中的第二项与同一碰撞积分中的“损失”项相符合.

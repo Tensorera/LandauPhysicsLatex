@@ -1,0 +1,55 @@
+\archiveproblems{习题}
+
+% Source PDF p. 414
+1. 线偏振光被混乱取向的小粒子所散射, 粒子的电极化率张量具有三个不同的主值. 试确定散射光的退偏振系数.
+
+\noindent \textbf{解:} 如在正文中一样略去磁矩, 从 \eqref{eq:92.1} 式我们有
+\begin{equation*}\archiveformula{\boldsymbol{E}^{\prime} = \frac{\omega^{2}}{c^{2} R} (\boldsymbol{n} \times \boldsymbol{\mathcal{P}}) \times \boldsymbol{n}.}\end{equation*}
+
+待求的退偏振系数由二维张量
+\begin{equation*}\archiveformula{I_{\alpha \beta} = \langle E_{\alpha}^{\prime} E_{\beta}^{\prime *} \rangle}\end{equation*}
+
+主值之比给出, 其中角括号表示在给定散射方向 \(\pmb{n}\) 时按散射粒子取向的平均, 而下标 \(\alpha\) 和 \(\beta\) 取垂直于 \(\pmb{n}\) 的平面上的两个值 (参见本教程第二卷 §50). 然而, 更方便的是对三维张量 \(\mathcal{P}_i\mathcal{P}_k^*\) 求平均, 然后将其投影到垂直于 \(\pmb{n}\) 的平面; 张量 \(\langle \mathcal{P}_i\mathcal{P}_k^* \rangle\) 的这些分量与相应的分量 \(I_{\alpha \beta}\) 成正比.
+
+将 \(\mathcal{P}_i = \alpha_{ik}E_k\) 代入后，我们有
+\begin{equation*}\archiveformula{\langle \mathcal{P}_{i} \mathcal{P}_{k}^{*} \rangle = \langle \alpha_{i l} \alpha_{k m}^{*} \rangle E_{l} E_{m}^{*}.}\end{equation*}
+% Source PDF p. 415
+为了进行平均, 我们利用公式
+\begin{equation*}\archiveformula{\langle \alpha_{i l} \alpha_{k m}^{*} \rangle = A \delta_{i l} \delta_{k m} + B (\delta_{i k} \delta_{l m} + \delta_{i n k} \delta).}\end{equation*}
+
+这是对于下标对 \(il\) 和 \(km\) 对称并仅含标量常数的四秩张量的最普遍形式. 标量常数由通过一次按 \(i = l, k = m\) 取对, 另一次按 \(i = k, l = m\) 取对使张量降秩所得到的两个等式确定, 它们为
+\begin{equation*}\archiveformula{A = \frac{1}{15} (2 \alpha_{i i} \alpha_{k k}^{*} - \alpha_{i k} \alpha_{i k}^{*}), \quad B = \frac{1}{30} (3 \alpha_{i k} \alpha_{i k}^{*} - \alpha_{i i} \alpha_{k k}^{*}).}\end{equation*}
+
+在线偏振波内, 场 E 的振幅 (我们略去时间因子 \(e^{-i\omega t}\) ) 永远可以定义为实量. 此时我们得到
+\begin{equation*}\archiveformula{\langle \mathcal{P}_{i} \mathcal{P}_{k}^{*} \rangle = (A + B) E_{i} E_{k} + B E^{2} \delta_{i k}.}\tag{1}\end{equation*}
+
+设 \(z\) 轴指向 \(\pmb{n}\) 方向, 而 \(xz\) 平面通过矢量 \(\pmb{n}\) 和 \(\pmb{E}\); 这些轴为张量 \(I_{\alpha \beta}\) 的主轴. 取张量 (1) 的相应分量, 我们得到退偏振系数
+\begin{equation*}\archiveformula{\frac{I_{y}}{I_{x}} = \frac{B}{(A + B) \sin^{2} \theta + B}}\end{equation*}
+
+( \(\theta\) 为 E 和 n 之间的夹角).
+
+2. 半径为 \(a\) 的小球具有很大的 \(\varepsilon\), 假设 \(\lambda \gg a \sim \delta\), 试求小球的散射截面.
+
+\noindent \textbf{解:} 计算处于交变磁场 H 中的具有给定 \(\varepsilon\) 值 (且 \(\mu=1\) ) 的小球的磁矩的问题与 \hyperref[sec:59]{\S~59} (习题 1) 中解过的问题相同, 只有一点差别, 那就是应当在那里得到的公式中假设 \(k=\omega\sqrt{\varepsilon}/c\). 因此有
+\begin{equation*}\archiveformula{\boldsymbol{\mathcal{M}} = - a^{3} \gamma \boldsymbol{H}, \quad \gamma = \frac{1}{2} \left(1 + \frac{3}{k a} \cot k a - \frac{3}{(k a)^{2}}\right).}\end{equation*}
+
+我们注意到, 在 \(|ka| \ll 1\) 时: \(\gamma \approx -(ka)^2 / 30\); 而当 \(|ka| \gg 1\) 时, 我们有 \(\cot ka \to -\mathrm{i},\allowbreak \gamma \approx \frac{1}{2}\left(1 - \frac{3\mathrm{i}}{ka}\right)\).
+
+在 \(1 / \varepsilon\) 的一次近似下, 电矩可简单地如同处于均匀静电场中的导电 \((\varepsilon \to \infty)\) 球那样计算:
+\begin{equation*}\archiveformula{\mathcal{P} = a^{3} \boldsymbol{E}.}\end{equation*}
+
+考虑到 \(\pmb{E}\) 和 \(\pmb{H}\) 相互垂直, 在借助 \eqref{eq:92.1} 作简单计算后我们得到以下的散射截面公式:
+\begin{equation*}\archiveformula{\begin{array}{c} \mathrm{d} \sigma = \frac{a^{6} \omega^{4}}{c^{4}} [ | \gamma |^{2} \cos^{2} \varphi + \sin^{2} \varphi - (\gamma + \gamma^{*}) \cos \vartheta + \\ \cos^{2} \vartheta (\cos^{2} \varphi + | \gamma |^{2} \sin^{2} \varphi) ] \mathrm{d} o, \end{array}}\end{equation*}
+% Source PDF p. 416
+其中 \(\varphi\) 与 \(\vartheta\) 如\hyperref[fig:47]{图 47} 所示. 在非偏振光散射时
+\begin{equation*}\archiveformula{\mathrm{d} \sigma = \frac{a^{6} \omega^{4}}{c^{4}} \left[ \frac{1}{2} (1 + | \gamma |^{2}) (1 + \cos^{2} \vartheta) - (\gamma + \gamma^{*}) \cos \vartheta \right] \mathrm{d} o,}\end{equation*}
+而散射光的退偏振度为
+\begin{equation*}\archiveformula{\frac{I_{\parallel}}{I_{\perp}} = \left| \frac{\gamma - \cos \vartheta}{1 - \gamma \cos \vartheta} \right|^{2}.}\end{equation*}
+
+总散射截面
+\begin{equation*}\archiveformula{\sigma = \frac{8 \pi a^{6} \omega^{4}}{3 c^{4}} (1 + | \gamma |^{2}).}\end{equation*}
+
+在 \(ka \to \infty\) 的极限下 (亦即 \(\lambda \gg a \gg \delta\) 时) 我们有 \(\gamma = 1/2\); 这个极限对应于对理想反射球的散射, 无论是电场还是磁场一般均不能透入球的内部. 对于微分散射截面, 我们有
+\begin{equation*}\archiveformula{\mathrm{d} \sigma = \frac{5 a^{6} \omega^{4}}{8 c^{4}} \left(1 + \cos^{2} \vartheta - \frac{8}{5} \cos \vartheta\right) \mathrm{d} o.}\end{equation*}
+
+注意角分布相对于 \(\vartheta = \pi/2\) 平面的鲜明的非对称性: 散射主要发生在向后散射 (向前散射的光强与向后散射的光强之比为 1:9).

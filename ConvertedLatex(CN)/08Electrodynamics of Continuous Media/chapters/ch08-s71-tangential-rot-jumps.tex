@@ -1,0 +1,102 @@
+\setcounter{section}{70}\section{切向间断和旋转间断}\label{sec:71}
+
+% Source PDF p. 316
+大家知道, 在普通流体动力学中可以有两类不同的间断. 激波与切向间断. 这两类间断的产生在数学上与某些边界条件可以表示为两个因子的乘积等于零有关; 令每一个因子分别等于零, 我们就得到两个独立解.
+
+在磁流体动力学中, 方程 \eqref{eq:70.2}—\eqref{eq:70.5} 没有这样的形式, 根据这点似乎可以认为, 这里只有包括所有特殊情况的唯一的一类间断. 但实际情况是, 这里存在着不同类型的间断, 其中的一类间断并不是另一类间断的特例 (F. 霍夫曼, E. 特勒, 1950).
+
+我们首先来研究 \(j = 0\) 的那些间断. 这意味着 \(v_{1n} = v_{2n} = 0\), 亦即流体平行于间断面运动. 如果此时 \(H_{n} \neq 0\), 则从方程 \eqref{eq:70.2}—\eqref{eq:70.5} 可以看出, 速度、压强和磁场必须是连续的. 密度 (同样还有熵、温度等) 可以经受任意的跃变. 这类间断被称作接触间断, 它是具有不同密度和温度的两种静止介质之间的分界面.
+
+如果在 \(j = 0\) 时也有 \(H_{n} = 0\), 则 \eqref{eq:70.2}—\eqref{eq:70.5} 四个方程中立即有三个恒成立; 由此已经清楚这是一个特殊情况. 因此, 我们找到一类间断, 像在普通流体动力学中一样可以叫作切向间断. 在这类间断上速度和磁场与间断面相切并在大小和方向上经受任意跃变:
+\begin{equation*}\archiveformula{j = 0, \quad H_{n} = 0, \quad \{\pmb {v}_{t} \} \neq 0, \quad \{\pmb {H}_{t} \} \neq 0.}\tag{71.1}\label{eq:71.1}\end{equation*}
+
+密度的跃变也是任意的, 不过压强的跃变与 \(H_{t}\) 的跃变通过方程 \eqref{eq:70.3}
+\begin{equation*}\archiveformula{\{V \} \neq 0, \quad \left\{P + \frac{\pmb {H}_{t}^{2}}{8 \pi} \right\} = 0}\tag{71.2}\label{eq:71.2}\end{equation*}
+
+% Source PDF p. 317
+相联系. 其他热力学量 (熵、温度等) 的跃变借助流体状态方程由 \(V\) 和 \(P\) 的跃变决定.
+
+另外一类间断是密度不经受跃变的间断. 鉴于物质流 \(j = v_{n} / V\) 的连续性, 由不存在密度跃变可立即推出速度的法向分量也是连续的:
+\begin{equation*}\archiveformula{j \neq 0, \quad \{V \} = 0, \quad \{v_{n} \} = 0.}\tag{71.3}\label{eq:71.3}\end{equation*}
+
+其次, 在方程 \eqref{eq:70.5} 右端将 \(V\) 从花括号中提出, 并令方程 \eqref{eq:70.5} 和 \eqref{eq:70.4} 相互逐项相除, 我们得到
+\begin{equation*}\archiveformula{j = \frac{H_{n}}{\sqrt{4 \pi V}}.}\tag{71.4}\label{eq:71.4}\end{equation*}
+
+此后方程 \eqref{eq:70.4} 或 \eqref{eq:70.5} 给出
+\begin{equation*}\archiveformula{\{\pmb {v}_{t} \} = \sqrt{\frac{V}{4 \pi}} \{\pmb {H}_{t} \}.}\tag{71.5}\label{eq:71.5}\end{equation*}
+
+在方程 \eqref{eq:70.2} 中, 我们把 \(w\) 写为 \(w = \varepsilon + PV\); 考虑到 \(V\) 的连续性, 按照 \eqref{eq:71.4} 式代换 \(H_{n}\) 并重新组合式中各项, 我们将这个方程改写为
+\begin{equation*}\archiveformula{j \{\varepsilon \} + j V \left\{P + \frac{1}{8 \pi} \boldsymbol{H}_{t}^{2} \right\} + \frac{j}{2} \left\{\left(\boldsymbol{v}_{t} - \sqrt{\frac{V}{4 \pi}} \boldsymbol{H}_{t}\right)^{2} \right\} = 0.}\end{equation*}
+
+由于等式 \eqref{eq:70.3}, 上式中的第二项等于零, 而第三项由于 \eqref{eq:71.5} 式也为零, 结果剩下 \(\{\varepsilon\} = 0\), 亦即除密度连续外, 内能也是连续的. 但是, 一旦 \(\varepsilon\) 和 \(V\) 这两个量给定后, 所有的其他热力学量也就单值确定了. 所以, 所有的其他热力学量都是连续的, 包括压强在内. 此时由方程 \eqref{eq:70.3} 得出平方项 \(H_{t}^{2}\) 也是连续的, 即矢量 \(H_{t}\) 的绝对值是连续的:
+\begin{equation*}\archiveformula{\{P \} = 0, \quad \{H_{t} \} = 0.}\tag{71.6}\label{eq:71.6}\end{equation*}
+
+\(H_{t}\) 和 \(H_{n}\) 同时连续表明, 矢量 \(\pmb{H}\) 的总绝对值以及它与间断面法线所形成的角度也是不变的.
+
+公式 \eqref{eq:71.3}—\eqref{eq:71.6} 确定了所研究间断的一切性质. 在这些间断上, 流体的热力学量连续, 而磁场绕间断面法线方向旋转, 保持其大小不变. 根据 \eqref{eq:71.5} 式, 速度的切向分量与矢量 \(H_{t}\) 一起经受跃变, 而法向分量 \(v_{n} = jV\) 连续并且有
+\begin{equation*}\archiveformula{v_{n} = H_{n} \sqrt{\frac{V}{4 \pi}} = \frac{H_{n}}{\sqrt{4 \pi \rho}}.}\tag{71.7}\label{eq:71.7}\end{equation*}
+
+这一类型的间断称作旋转间断或阿尔文间断.
+
+% Source PDF p. 318
+我们注意到, 通过相应的坐标系选择, 总可以做到在旋转间断面两侧流体的速度平行于磁场. 为此转换到相对于初始坐标系以等于
+\begin{equation*}\archiveformula{\boldsymbol{v}_{1 t} - \boldsymbol{H}_{1 t} \sqrt{\frac{V}{4 \pi}} = \boldsymbol{v}_{2 t} - \boldsymbol{H}_{2 t} \sqrt{\frac{V}{4 \pi}}}\end{equation*}
+的速度运动的新坐标系即可 (见 \hyperref[sec:70]{\S~70} 第一个脚注). 在这个新坐标系里, 间断两侧的 v 的三个分量与 H 的相应分量的比例是一样的:
+\begin{equation*}\archiveformula{\boldsymbol{v}_{1} = \boldsymbol{H}_{1} \sqrt{\frac{V}{4 \pi}}, \quad \boldsymbol{v}_{2} = \boldsymbol{H}_{2} \sqrt{\frac{V}{4 \pi}}.}\tag{71.8}\label{eq:71.8}\end{equation*}
+
+换句话说, 速度与磁场一起旋转, 保持其大小及与间断面法线形成的角不变.
+
+取相反符号的速度 \(v_{n}\) 同时是间断相对于流体的传播速度. 它与阿尔文波的相速度 \((u_{\mathrm{A}})\) 一致. 对任何旋转间断都出现这种速度相同的事实, 在现有认识的程度上还是偶然的, 但在间断面上的量仅有小跃变时却是必然的. 实际上, 这样的间断本身就是弱扰动, 其中速度 \(\pmb{v}\) 和磁场 \(\pmb{H}\) 得到了垂直于过 \(\pmb{H}\) 和间断面法线 \(\pmb{n}\) 的平面的小增量. 这一扰动正好属于具有相速度 \(u_{\mathrm{A}}\) 的那种类型. 小扰动峰面传播的物理速度是群速度在其法线上的投影, 亦即在波矢 \(\pmb{k}\) 方向的投影. 但由于 \(\omega\) 与 \(\pmb{k}\) 之间的线性关系, 我们有
+\begin{equation*}\archiveformula{\frac{\partial \omega}{\partial \boldsymbol{k}} \cdot \boldsymbol{k} = \omega ,}\end{equation*}
+所以上述投影与相速度 \(\omega/k = u_{A}\) 一致.
+
+尽管切向间断和旋转间断是不同类型的间断, 但存在这样的间断, 它们同时具有两种类型间断的性质. 在这些间断面上 v 和 H 都是切向的, 二者只转动而不改变大小.
+
+我们知道, 普通流体动力学中切向间断对于无穷小扰动是不稳定的, 这些小扰动导致它们很快被汇入湍流区. 磁场会对导电流体的运动表现出致稳的影响, 因此在导电流体中切向间断可以是稳定的. 这种情况是以下事实的自然后果: 扰动时流体的横向位移 (相对于磁场方向) 与 “冻结” 磁力线的拉伸有关, 从而引起了趋于恢复未扰动运动的力的产生.
+
+下面来解释不可压缩流体中切向间断的稳定性条件 (C. И. 瑟罗瓦茨基, 1953). 我们写出
+\begin{equation*}\archiveformula{\pmb {v} = \pmb {v}_{1, 2} + \pmb {v}^{\prime}, \quad P = P_{1, 2} + P^{\prime}, \quad \pmb {H} = \pmb {H}_{1, 2} + \pmb {H}^{\prime},}\end{equation*}
+其中 \(v_{1,2}, P_{1,2}, H_{1,2}\) 分别为间断面每一侧的恒定未扰动量的值，而 \(v', P', H'\) 为
+
+% Source PDF p. 319
+这些量的小扰动值. 代入方程 \eqref{eq:66.7}—\eqref{eq:66.9} 后, 对于理想流体我们得到:
+\begin{equation*}\archiveformula{\operatorname{div} \boldsymbol{u}^{\prime} = 0, \quad \operatorname{div} \boldsymbol{v}^{\prime} = 0,}\tag{71.9}\label{eq:71.9}\end{equation*}
+\begin{equation*}\archiveformula{\frac{\partial \boldsymbol{u}^{\prime}}{\partial t} = (\boldsymbol{u} \cdot \nabla) \boldsymbol{v}^{\prime} - (\boldsymbol{v} \cdot \nabla) \boldsymbol{u}^{\prime},}\tag{71.10}\label{eq:71.10}\end{equation*}
+\begin{equation*}\archiveformula{\begin{array}{r} \frac{\partial \boldsymbol{v}^{\prime}}{\partial t} + (\boldsymbol{v} \cdot \nabla) \boldsymbol{v}^{\prime} = - \frac{1}{\rho} \nabla P^{\prime} - \boldsymbol{u} \times \mathrm{rot} \boldsymbol{u}^{\prime} \\ = - \frac{1}{\rho} \nabla (P^{\prime} + \rho \boldsymbol{u} \cdot \boldsymbol{u}^{\prime}) + (\boldsymbol{u} \cdot \nabla) \boldsymbol{u}^{\prime}; \end{array}}\tag{71.11}\label{eq:71.11}\end{equation*}
+为简洁起见, 这里和以下我们略去下标 1, 2 并引进符号 \(u = H / \sqrt{4\pi\rho}\). 对方程 \eqref{eq:71.11} 作散度运算并考虑到 \eqref{eq:71.9}, 我们得到
+\begin{equation*}\archiveformula{\Delta (P^{\prime} + \rho \boldsymbol{u} \cdot \boldsymbol{u}^{\prime}) = 0.}\tag{71.12}\label{eq:71.12}\end{equation*}
+
+令 \(x = 0\) 为间断平面, 矢量 \(\pmb{v}\) 与 \(\pmb{u}\) 与该平面平行. 在 \(x > 0\) 和 \(x < 0\) 的每一个半空间内, 我们来寻求 \(\pmb{v}', \pmb{u}'\) 和 \(\rho\) 等量的正比于 \(\exp \{\mathrm{i}(\pmb{k} \cdot \pmb{r} - \omega t) + \varkappa x\}\) 的解, 其中 \(\pmb{k}\) 为 \(yz\) 平面上的二维矢量. 由方程 \eqref{eq:71.12} 求得 \(k^2 = \varkappa^2\), 因此在 \(x < 0\) 一侧应当使 \(\varkappa = k\), 而在 \(x > 0\) 一侧应使 \(\varkappa = -k\). 其次, 从方程 \eqref{eq:71.10}—\eqref{eq:71.11} 的 \(x\) 分量中消去 \(v_x'\) 并求得
+\begin{equation*}\archiveformula{P^{\prime} + \rho \boldsymbol{u} \cdot \boldsymbol{u}^{\prime} = - u_{x}^{\prime} \frac{\mathrm{i} \rho}{\varkappa (\boldsymbol{k} \cdot \boldsymbol{u})} [ (\omega - \boldsymbol{k} \cdot \boldsymbol{v})^{2} - (\boldsymbol{k} \cdot \boldsymbol{u})^{2} ]}\tag{71.13}\label{eq:71.13}\end{equation*}
+
+(我们对方括号中的表达式等于零的情况不感兴趣, 因为此时 \(\omega\) 为实数, 而不稳定性仅与 \(\omega\) 为复数的情况有关).
+
+令 \(\zeta(x, y, z)\) 为扰动时间断面沿 \(x\) 轴的位移, 在位移后的间断面上必须满足条件 \eqref{eq:71.1}—\eqref{eq:71.2}:
+\begin{equation*}\archiveformula{\begin{array}{r l} & {\left\{P + P^{\prime} + \frac{1}{2} \rho (\pmb {u} + \pmb {u}^{\prime})^{2} \right\} \approx \{P^{\prime} + \rho \pmb {u} \cdot \pmb {u}^{\prime} \} = 0,} \\ & {\qquad u_{1 n} + u_{1 n}^{\prime} \approx u_{1 x}^{\prime} - (\pmb {u}_{1} \cdot \nabla) \zeta = 0,} \\ & {\qquad u_{2 n} + u_{2 n}^{\prime} \approx u_{2 x}^{\prime} - (\pmb {u}_{2} \cdot \nabla) \zeta = 0} \end{array}}\end{equation*}
+
+(在此情况下无流体质量流通过间断面的条件自动满足). 令
+\begin{equation*}\archiveformula{\zeta = \mathrm{const} \cdot \mathrm{e}^{\mathrm{i} (\boldsymbol{k} \cdot \boldsymbol{r} - \omega t)}}\end{equation*}
+
+并从上面写出的三个方程中消去 \(\zeta, u_{1x}', u_{2x}'\) ，我们得到确定可能的 \(\omega\) 值的方程：
+\begin{equation*}\archiveformula{(\omega - \boldsymbol{k} \cdot \boldsymbol{v}_{1})^{2} + (\omega - \boldsymbol{k} \cdot \boldsymbol{v}_{2})^{2} = (\boldsymbol{k} \cdot \boldsymbol{u}_{1})^{2} + (\boldsymbol{k} \cdot \boldsymbol{u}_{2})^{2}.}\end{equation*}
+
+% Source PDF p. 320
+如果
+\begin{equation*}\archiveformula{2 (\boldsymbol{k} \cdot \boldsymbol{u}_{1})^{2} + 2 (\boldsymbol{k} \cdot \boldsymbol{u}_{2})^{2} - (\boldsymbol{k} \cdot \boldsymbol{v})^{2} > 0}\end{equation*}
+或
+\begin{equation*}\archiveformula{[ 2 u_{1 i} u_{1 k} + 2 u_{2 i} u_{2 k} - v_{i} v_{k} ] k_{i} k_{k} > 0,}\end{equation*}
+
+(其中 \(v = v_{2} - v_{1}\) 为速度在间断面的跃变), 则确定 \(\omega\) 的二次方程没有复数解.
+
+如果方括号内的二秩张量的迹和行列式为正, 则上面的二次型是正定的. 由此可得到所求的稳定性条件\footnote{如果间断面两侧的不可压缩流体的密度不同, 则在这些条件里的 \(\rho\) 应换作 \(2\rho_{1}\rho_{2}/(\rho_{1}+\rho_{2})\).}
+\begin{equation*}\archiveformula{H_{1}^{2} + H_{2}^{2} > 2 \pi \rho v^{2}, (\pmb {H}_{1} \times \pmb {H}_{2})^{2} \geqslant 2 \pi \rho [ (\pmb {H}_{1} \times \pmb {v})^{2} + (\pmb {H}_{2} \times \pmb {v})^{2} ].}\tag{71.14}\label{eq:71.14}\end{equation*}
+
+但是, 由于在流体中实际上存在很小但仍是有限的黏性和电阻, 即使条件\eqref{eq:71.14}得以满足, 切向间断也不可能在无限长时间内始终保持下去. 尽管此时没有发生湍流, 但一个逐渐扩张的过渡区将代替陡峭的间断, 在这个过渡区内速度和磁场平缓地由一个取值改变到另一个取值.
+
+这一点很容易在基本方程 \eqref{eq:66.8} 和 \eqref{eq:66.9} 中保存耗散项的基础上加以证实. 选取间断面的法向为 \(x\) 轴. 假设所有的物理量只依赖于坐标 \(x\) (也可能还依赖于时间), 写出这些方程的横向分量:
+\begin{equation*}\archiveformula{\frac{\partial \pmb {H}_{t}}{\partial t} = \frac{c^{2}}{4 \pi \sigma} \frac{\partial^{2} \pmb {H}_{t}}{\partial x^{2}}, \quad \frac{\partial \pmb {v}_{t}}{\partial t} = \nu \frac{\partial^{2} \pmb {v}_{t}}{\partial x^{2}}}\tag{71.15}\label{eq:71.15}\end{equation*}
+
+(我们假定流体是不可压缩的). 如果设运动为定常运动, 则这些方程的左端换为零. 不过那时在 \(x \to \pm \infty\) 时有限的唯一解是 \(\pmb{H}_t = \mathrm{const},\allowbreak \pmb{v}_t = \mathrm{const}\), 与这些量取值存在跃变的假设相矛盾. 因此, 切向间断不可能 (像弱激波那样) 具有恒定的宽度. 方程 \eqref{eq:71.15} 具有热传导方程的形式. 由热传导理论可知, 这一方程所描写的物理量的间断随着时间的流逝将扩展到过渡区, 过渡区的宽度以正比于时间平方根的方式增加. 鉴于 \eqref{eq:71.15} 中两个方程的系数的差别, 速度和磁场变化区域的宽度 \(\delta_v\) 和 \(\delta_H\) 将会不同:
+\begin{equation*}\archiveformula{\delta_{v} \sim (\nu t)^{1 / 2}, \quad \delta_{H} \sim \left(\frac{c^{2} t}{\sigma}\right)^{1 / 2}.}\tag{71.16}\label{eq:71.16}\end{equation*}
+
+至于旋转间断, 它们在任何磁场取值下相对于无限小扰动都是稳定的 (瑟罗瓦茨基, 1953). 但是, 如同切向间断一样, 他们也不可能具有恒定的宽度, 并且在介质黏性和电阻的影响下随时间扩展 (见习题).

@@ -1,0 +1,56 @@
+\setcounter{section}{41}\section{周期微扰作用下的跃迁}\label{sec:42}
+
+% Source PDF p. 153
+在周期微扰的作用下跃迁到连续谱状态的概率,和以前的结果有所不同.设在 t=0 的起初时刻,系统处于离散谱的第 i 个定态中.假定周期微扰的频率 \(\omega\) 满足
+\begin{equation*}\archiveformula{\hbar \omega > E_{\min} - E_{i}^{(0)},}\tag{42.1}\label{eq:42.1}\end{equation*}
+其中的 \(E_{\min}\) 为连续谱的起始能量值.
+
+根据 \hyperref[sec:40]{\S~40} 的结果显然可知, 起首要作用的态是能量 \(E_{f}\) 十分接近于共振能量 \(E_{i}^{(0)} + \hbar \omega\) 的那些态, 亦即 \(\omega_{fi} - \omega\) 值很小的那些态. 根据这一点, \eqref{eq:40.8} 式的微扰矩阵元中只要考虑(频率 \(\omega_{fi}-\omega\) 接近于零的)第一项就足够了. 把这一项代入\eqref{eq:40.5}式中进行积分, 我们得
+
+\archivenote{① 如果 \(A - 2Z\) 很小, 还需考虑下一项四极矩项.}
+
+% Source PDF p. 154
+\begin{equation*}\archiveformula{a_{f i} = - \frac{\mathrm{i}}{\hbar} \int_{0}^{t} V_{f i} (t) \mathrm{d} t = - F_{f i} \frac{\mathrm{e}^{\mathrm{i} (\omega_{f i} - \omega) t} - 1}{\hbar (\omega_{f i} - \omega)}.}\tag{42.2}\label{eq:42.2}\end{equation*}
+
+积分下限的选定,要使 t=0 时 \(a_{fi}=0\),以便符合于所设的初始条件.
+
+由此求得的 \(a_{fi}\) 模量平方值为
+\begin{equation*}\archiveformula{\mid a_{f i} \mid^{2} = \mid F_{f i} \mid^{2} \cdot \frac{4 \sin^{2} \frac{\omega_{f i} - \omega}{2} t}{\hbar^{2} (\omega_{f i} - \omega)^{2}}.}\tag{42.3}\label{eq:42.3}\end{equation*}
+
+很易看出, 当 \(t\) 很大时, 上式可以看作和 \(t\) 成正比的一个函数. 证明时, 只要注意到
+\begin{equation*}\archiveformula{\lim_{t \rightarrow \infty} \frac{\sin^{2} \alpha t}{\pi t \alpha^{2}} = \delta(\alpha).}\tag{42.4}\label{eq:42.4}\end{equation*}
+
+实际上, \(\alpha \neq 0\) 时这个极限值等于零, 但当 \(\alpha = 0\) 时我们有 \(\frac{\sin^2\alpha t}{t\alpha^2} = t\), 故其极限值为无穷大; 最后, 对 \(\alpha\) 从 \(-\infty\) 到 \(+\infty\) 积分, 我们有 (作替代 \(\alpha t = \xi\) )
+\begin{equation*}\archiveformula{\frac{1}{\pi} \int_{- \infty}^{\infty} \frac{\sin^{2} \alpha t}{t \alpha^{2}} \mathrm{d} \alpha = \frac{1}{\pi} \int_{- \infty}^{\infty} \frac{\sin^{2} \xi}{\xi^{2}} \mathrm{d} \xi = 1.}\end{equation*}
+
+可见\eqref{eq:42.4}式左边的函数实际上满足 \(\delta\) 函数定义中的所有条件. 故 \(t\) 很大时我们有
+\begin{equation*}\archiveformula{\left| a_{f i} \right|^{2} = \frac{1}{\hbar^{2}} \left| F_{f i} \right|^{2} \pi t \delta \left(\frac{\omega_{f i} - \omega}{2}\right),}\end{equation*}
+
+以 \(\hbar \omega_{fi} = E_f - E_i^{(0)}\) 代入，并应用 \(\delta(ax) = \delta(x) / a\) ，得
+\begin{equation*}\archiveformula{\left| a_{f i} \right|^{2} = \frac{2 \pi}{\hbar} \left| F_{f i} \right|^{2} \delta \left(E_{f} - E_{i}^{(0)} - \hbar \omega\right) t.}\end{equation*}
+
+表式 \(|a_{fi}|^2\mathrm{d}\nu_f\) 等于从原态跃迁到 \(\mathrm{d}\nu_f\) 间隔内的一个态的概率. 我们看到, 当 \(t\) 很大时, 它与从 \(t = 0\) 开始所经历的时间间隔成正比. 单位时间内的跃迁概率 \(\mathrm{d}w_{fi}\) 为\footnote{很易证明, 当我们考虑了\eqref{eq:40.8}式中曾被略去的第二项以后, 得到一个补充项, 这一项除以 \(t\), 当 \(t \to \infty\) 时趋于零.}
+\begin{equation*}\archiveformula{\mathrm{d} w_{f i} = \frac{2 \pi}{\hbar} | F_{f i} |^{2} \delta(E_{f} - E_{i}^{(0)} - \hbar \omega) \mathrm{d} \nu_{f}.}\tag{42.5}\label{eq:42.5}\end{equation*}
+
+如所预料,除了跃迁到能量为 \(E_{f} = E_{i}^{(0)} + \hbar \omega\) 的态外,这个概率等于零.如果该连续谱不存在简并能级,则 \(\nu_{f}\) 可以径自取作能量值,此时 \(\mathrm{d}\nu_{f}\) “间隔”内的态就变成能量为 \(E = E_{i}^{(0)} + \hbar \omega\) 的一个单态,跃迁到这个态的概率为
+% Source PDF p. 155
+\begin{equation*}\archiveformula{w_{E i} = \frac{2 \pi}{\hbar} | F_{E i} |^{2}.}\tag{42.6}\label{eq:42.6}\end{equation*}
+
+还有另一种方法能导出\eqref{eq:42.5}式, 它在方法论上很有教益, 此法中并不假定周期微扰是在 \(t = 0\) 时刻加入的, 而是从 \(t = -\infty\) 开始以指数规律 \(\mathbf{e}^{\lambda t}\) 逐渐地加入 (浸渐加入), \(\lambda\) 是一个正的常数, 以后让它趋于零. 初始条件 \(a_{fi} = 0\) 现在适用于 \(t = -\infty\) 时刻, 微扰矩阵元变成
+\begin{equation*}\archiveformula{V_{f i} (t) = F_{f i} \mathrm{e}^{\mathrm{i} (\omega_{f i} - \omega) t + \lambda t},}\end{equation*}
+
+\eqref{eq:42.2}式变成
+\begin{equation*}\archiveformula{a_{f i} = - \frac{\mathrm{i}}{\hbar} \int_{- \infty}^{t} V_{f i} (t) \mathrm{d} t = - F_{f i} \frac{\mathrm{e}^{\mathrm{i} (\omega_{f i} - \omega) t + \lambda t}}{\hbar (\omega_{f i} - \omega - \mathrm{i} \lambda)}.}\tag{42.7}\label{eq:42.7}\end{equation*}
+
+因而
+\begin{equation*}\archiveformula{\left| a_{f i} \right|^{2} = \frac{1}{\hbar^{2}} \left| F_{f i} \right|^{2} \frac{\mathrm{e}^{2 \lambda t}}{\left(\omega_{f i} - \omega\right)^{2} + \lambda^{2}},}\end{equation*}
+
+每单位时间的跃迁概率由上式微商给出：
+\begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} \left| a_{f i} \right|^{2} = 2 \lambda \left| a_{f i} \right|^{2},}\end{equation*}
+和\eqref{eq:42.4}式一样,下式是成立的:
+\begin{equation*}\archiveformula{\lim_{\lambda \rightarrow 0} \frac{\lambda}{\pi \left(\alpha^{2} + \lambda^{2}\right)} = \delta(\alpha),}\tag{42.8}\label{eq:42.8}\end{equation*}
+
+利用上式取极限 \(\lambda \to 0\) ，可得
+\begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} \left| a_{f i} \right|^{2} \rightarrow \frac{2 \pi}{\hbar^{2}} \left| F_{f i} \right|^{2} \delta \left(\omega_{f i} - \omega\right),}\end{equation*}
+
+这就回到了\eqref{eq:42.5}式.

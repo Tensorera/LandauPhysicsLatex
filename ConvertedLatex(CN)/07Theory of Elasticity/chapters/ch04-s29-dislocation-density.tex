@@ -1,0 +1,93 @@
+\setcounter{section}{28}\section{位错的连续分布}\label{sec:29}
+
+% Source PDF p. 150
+如果在晶体中相对较小的距离(当然与晶格常数相比仍是很大的)上同时存在许多位错,则应当对它们进行平均化的处理.用另一句话说,这里考察的是有许多位错线穿过的“物理无限小”体积元.
+
+描述位错形变基本性质的方程可通过对方程\eqref{eq:27.1}的自然推广得到. 引入张量 \(\rho_{ik}\) (位错密度张量), 使得沿在任意回路 L 上所张表面的积分等于此一回路包含的所有位错线的伯格斯矢量之和 b:
+\begin{equation*}\archiveformula{\int_{S_{L}} \rho_{i k} \mathrm{d} f_{i} = b_{k}.}\tag{29.1}\label{eq:29.1}\end{equation*}
+
+连续函数 \(\rho_{ik}\) 描述位错在晶体中的分布. 这个张量现在取代了方程\eqref{eq:27.6}右端的表达式
+\begin{equation*}\archiveformula{e_{i l m} \frac{\partial w_{m k}}{\partial x_{l}} = - \rho_{i k}.}\tag{29.2}\label{eq:29.2}\end{equation*}
+由此方程可见，张量 \(\rho_{ik}\) 应当满足条件：
+\begin{equation*}\archiveformula{\frac{\partial \rho_{i k}}{\partial x_{i}} = 0}\tag{29.3}\label{eq:29.3}\end{equation*}
+
+(在单一位错情况下,此条件表示沿位错线伯格斯矢量为常量).
+
+在采用这种方法研究位错时, 张量 \(w_{ik}\) 成为描述形变和按照式\eqref{eq:27.4}确定应变张量的首要物理量. 此时一般不能再引入按定义\eqref{eq:27.2}与 \(w_{ik}\) 相联系的位移矢量 u. 这点可由以下事实看出: 因如按照这种定义, 方程\eqref{eq:29.2}的左端在晶体的全部体积内恒等于零.
+
+迄今为止,我们都一直假定位错是静止的.现在说明,当允许位错在介质中以给定方式运动\footnote{此处我们不讨论确定作用于物体的力引起位错运动的问题. 解决这个问题需要细致地研究位错运动的微观机制及其被不同缺陷的阻滞, 这样做必须考虑真实晶体的物理数据.} 时,我们应如何在原则上确定表述介质中弹性形变和应力的方程组.
+
+方程\eqref{eq:29.2}与位错静止或是运动无关. 此时张量 \(w_{ik}\) 依然是确定弹性形变的量, 其对称部分为弹性应变张量, 它通常按照胡克定律与应力张量相联系.
+
+然而, 这个方程现在不足以对问题作完全表述. 完备方程组还应该确定介质中各点的移动速度 v.
+
+这种情况下必须考虑到,与位错运动相伴随的除了弹性形变的变化外,还有与应力的出现无关的晶体形状的改变,即塑性形变.如前所述,位错运动正好可当作塑性形变的机制.\hyperref[fig:25]{图25}清楚地显示出位错运动与塑性形变的联系;作为刃型位错从左向右运动的结果,滑移平面以上的上半部分晶体移动了一个晶格周期; 因为晶格最后成为完整晶格, 所以晶体处于无应力状态. 与由物体热力学状态唯一确定的弹性形变相反, 塑性形变是过程的函数. 研究静止位错时无需区分弹性形变与塑性形变, 那时我们只对与晶体以前的历史无关的应力感兴趣.
+
+% Source PDF p. 151
+\phantomsection\label{fig:25}\archiveimage{0.689}{p0151-2808.jpg}\archivecaption{\hyperref[fig:25]{图25}}
+
+令 \(\pmb{u}\) 为介质中各点的几何位移矢量（从形变过程开始前其所在位置起算），其对时间的导数 \(\dot{\pmb{u}} = \pmb{v}\). 如果借助矢量 \(\pmb{u}\) 构成“总畸变”张量 \(W_{ik} = \partial u_k / \partial x_i\) ，那么从张量 \(W_{ik}\) 中减去与式\eqref{eq:29.2}给出的张量 \(w_{ik}\) 相同的“弹性畸变”张量，我们就得到了畸变张量的“塑性部分” \(w_{ik}^{(\mathrm{pl})}\). 引入记号
+\begin{equation*}\archiveformula{- j_{i k} = \frac{\partial w_{i k}^{(\mathrm{pl})}}{\partial t};}\tag{29.4}\label{eq:29.4}\end{equation*}
+
+\(j_{ik}\) 的对称部分确定塑性形变张量变化的速率: 在无限小时间 \(\delta t\) 内, \(u_{ik}^{(pl)}\) 的改变等于
+\begin{equation*}\archiveformula{\delta u_{i k}^{\mathrm{(pl)}} = - \frac{1}{2} (j_{i k} + j_{k i}) \delta t.}\tag{29.5}\label{eq:29.5}\end{equation*}
+
+(E. Kröner, G. Rieder, 1956). 特别要指出的是, 如果塑性形变没有破坏介质的连续性, 则张量 \(j_{ik}\) 的迹等于零. 事实上, 塑性形变不会使物体拉伸或压缩 (这两种形变总是和内应力的出现有关), 亦即 \(u_{kk}^{(\mathrm{pl})} = 0\), 从而 \(j_{kk} = -\partial u_{kk}^{(\mathrm{pl})} / \partial t = 0\).
+
+将 \(w_{ik}^{(pl)} = W_{ik} - w_{ik}\) 代入定义 \eqref{eq:29.4} 后, 可将其写为联系弹性形变和塑性形变的变化速率的方程:
+\begin{equation*}\archiveformula{\frac{\partial w_{i k}}{\partial t} = \frac{\partial v_{k}}{\partial x_{i}} + j_{i k}.}\tag{29.6}\label{eq:29.6}\end{equation*}
+
+此处应将 \(j_{ik}\) 看作已知量,这些量应当满足使方程\eqref{eq:29.6}和\eqref{eq:29.2}相容的条件.
+
+% Source PDF p. 152
+这些条件可由式\eqref{eq:29.2}对时间求导后再将\eqref{eq:29.6}代入得到,它们的形式为
+\begin{equation*}\archiveformula{\frac{\partial \rho_{i k}}{\partial t} + e_{i l m} \frac{\partial j_{m k}}{\partial x_{l}} = 0.}\tag{29.7}\label{eq:29.7}\end{equation*}
+
+方程\eqref{eq:29.2}，\eqref{eq:29.6}连同动力学方程
+\begin{equation*}\archiveformula{\rho \dot{v}_{i} = \frac{\partial \sigma_{i k}}{\partial x_{k}}, \quad \sigma_{i k} = \lambda_{i k l m} u_{l m} = \lambda_{i k l m} w_{l m}}\tag{29.8}\label{eq:29.8}\end{equation*}
+
+一起,构成了描述具有位错运动的弹性介质动力学的完备方程组(科谢维奇,1962).在这些方程中出现的张量 \(\rho_{ik}\) 和 \(j_{ik}\) 分别表征位错分布和位错运动,它们是坐标(和时间)的已知函数.这些函数应当满足等式\eqref{eq:29.3}和\eqref{eq:29.7},其中式\eqref{eq:29.3}是\eqref{eq:29.2}诸方程间的相容性条件,而式\eqref{eq:29.7}则是方程\eqref{eq:29.2}与\eqref{eq:29.6}的相容性条件.
+
+可将相容性条件\eqref{eq:29.7}看作是介质中伯格斯矢量守恒定律的微分表示.实际上,将方程\eqref{eq:29.7}的两端在某一封闭曲线L支撑的表面上作积分,根据式\eqref{eq:29.1}引入曲线L所包含位错的总伯格斯矢量b,并利用斯托克斯定理,得到
+\begin{equation*}\archiveformula{\frac{\mathrm{d} b_{k}}{\mathrm{d} t} = - \oint_{L} j_{i k} \mathrm{d} x_{i}.}\tag{29.9}\label{eq:29.9}\end{equation*}
+
+由该等式显然可见,等式右端的积分决定单位时间内流过回路 L 的伯格斯矢量的多少,也就是穿过曲线 L 的位错所带走的伯格斯矢量的多少.因此,很自然地将 \(j_{ik}\) 称作位错通量密度张量.
+
+在孤立位错环的特殊情况下,与位错移动时塑性形变的表达式\eqref{eq:28.2}相对应,张量 \(j_{ik}\) 显然具有如下形式:
+\begin{equation*}\archiveformula{j_{i k} = e_{i l m} \rho_{l k} V_{m} = e_{i l m} \tau_{l} V_{m} b_{k} \delta(\xi).}\tag{29.10}\label{eq:29.10}\end{equation*}
+
+此处 V 为位错线上给定点的速度. 在此情况下, 通过回路 L 上线元 dl 的通量矢 \(j_{ik}dl_{i}\) 正比于 \(dl \cdot \tau \times V = V \cdot dl \times \tau\), 即速度 V 在与 dl 和 \(\tau\) 二者都垂直的方向上的分量, 由几何概念显然可见, 这一结果是正确的, 因为只有速度的这个分量才导致位错与线元 dl 相交.
+
+我们注意到, 张量\eqref{eq:29.10}的迹正比于位错速度在其滑移平面法线上的分量. 前面说过, 介质密度没有非弹性变化是由条件 \(j_{ii} = 0\) 保障的. 与前述位错运动的物理本质相应 (参见 \hyperref[sec:28]{\S~28} 第二个脚注), 我们看到, 在孤立位错环情况下这个条件意味着位错运动是在其滑移平面上进行的.
+
+最后,我们讨论位错环在晶体中的分布使得其总伯格斯矢量(标记为 B)等于零的情况\footnote{\hyperref[fig:26]{图26}较为夸张地表示出位错的存在会引起晶体的弯曲.条件 \(B = 0\) 表示晶体总体上没有宏观弯曲}. 这个条件意味着沿物体任意横截面的积分
+\begin{equation*}\archiveformula{\int \rho_{i k} \mathrm{d} f_{i} = 0.}\tag{29.11}\label{eq:29.11}\end{equation*}
+
+% Source PDF p. 153
+\phantomsection\label{fig:26}\archiveimage{0.391}{p0153-2837.jpg}\archivecaption{\hyperref[fig:26]{图26}}
+
+由此得出,位错密度可以表示为以下形式
+\begin{equation*}\archiveformula{\rho_{i k} = e_{i l m} \frac{\partial P_{m k}}{\partial x_{i}}}\tag{29.12}\label{eq:29.12}\end{equation*}
+
+(F. Kroupa, 1962), 此时积分\eqref{eq:29.11}变换为沿物体外部回路的积分并等于零. 同样我们也要指出, 表达式\eqref{eq:29.12}自动满足相容性条件\eqref{eq:29.3}.
+
+容易看出,这样定义的张量 \(P_{ik}\) 表示形变晶体的位错矩密度(因此自然地将它称为位错极化张量).实际上,按照定义,晶体的总位错矩 \(D_{ik}\) 等于
+\begin{equation*}\archiveformula{D_{i k} = \sum S_{i} b_{k} = \frac{1}{2} e_{i l m} \sum b_{k} \oint_{D} x_{l} \mathrm{d} x_{m} = \frac{1}{2} \int e_{i l m} x_{l} \rho_{m k} \mathrm{d} V,}\end{equation*}
+其中求和的范围为所有的位错环,积分在晶体全部体积上进行. 将式\eqref{eq:29.12}代入上式,有
+\begin{equation*}\archiveformula{D_{i k} = \frac{1}{2} \int e_{i l m} e_{m p q} x_{l} \frac{\partial P_{q k}}{\partial x_{p}} \mathrm{d} V = \frac{1}{2} \int x_{m} \left(\frac{\partial P_{m k}}{\partial x_{i}} - \frac{\partial P_{i k}}{\partial x_{m}}\right) \mathrm{d} V,}\end{equation*}
+
+对积分号内的两项作分部积分,最后得到
+\begin{equation*}\archiveformula{D_{i k} = \int P_{i k} \mathrm{d} V.}\tag{29.13}\label{eq:29.13}\end{equation*}
+
+于是,位错通量密度也可通过同样的 \(P_{ik}\) 表示为
+\begin{equation*}\archiveformula{j_{i k} = - \frac{\partial P_{i k}}{\partial t}.}\tag{29.14}\label{eq:29.14}\end{equation*}
+
+这点很容易得到证实,例如在对物体的任意一部分位积计算积分 \(\int j_{ik} dV\) 时,借助于表达式\eqref{eq:29.10},便可给出该部分体积所包含的全部位错环的总和.我们注意到,表达式\eqref{eq:29.14}与\eqref{eq:29.12}一起自动满足相容性条件\eqref{eq:29.7}.
+
+比较\eqref{eq:29.14}与\eqref{eq:29.4}两式,我们看到 \(\delta w_{ik}^{(\mathrm{pl})} = \delta P_{ik}\). 如果我们约定,将具有 \(P_{ik} = 0\) 的状态看作是无塑性形变状态,则将有 \(w_{ik}^{(\mathrm{pl})} = P_{ik}\). 当然,整个形变过程是在 B = 0 的条件下进行的. 这点必须加以强调,因为张量 \(P_{ik}\) 和 \(w_{ik}^{(\mathrm{pl})}\) 之间存在原则区别:张量 \(P_{ik}\) 是物体状态的函数,而张量 \(w_{ik}^{(\mathrm{pl})}\) 不是,后者依赖于导致物体进入该状态的过程. 在这些条件下,我们有
+\begin{equation*}\archiveformula{w_{i k} = W_{i k} - w_{i k}^{\mathrm{(pl)}} = \frac{\partial u_{k}}{\partial x_{i}} - P_{i k},}\tag{29.15}\label{eq:29.15}\end{equation*}
+% Source PDF p. 154
+其中 \(u_{k}\) 仍然是偏离未形变状态时位置的总几何位移矢量. 在此情况下, 方程 \eqref{eq:29.6} 恒能满足, 而动力学方程 \eqref{eq:29.8} 有如下形式:
+\begin{equation*}\archiveformula{\rho \ddot{u}_{i} - \lambda_{i k l m} \frac{\partial^{2} u_{m}}{\partial x_{k} \partial x_{l}} = - \lambda_{i k l m} \frac{\partial P_{l m}}{\partial x_{k}}.}\tag{29.16}\label{eq:29.16}\end{equation*}
+
+这样一来,确定具有 B=0 的诸运动位错所产生的弹性形变的问题,就转化为求解在晶体中具有密度分布为 \(-\lambda_{iklm}\partial P_{lm}/\partial x_{k}\) 的体积力的通常弹性理论问题了.

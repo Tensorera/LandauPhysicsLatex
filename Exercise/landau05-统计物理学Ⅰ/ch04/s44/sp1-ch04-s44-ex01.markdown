@@ -1,0 +1,52 @@
+## 题面
+
+> [中文第 5 卷 · §44 · 第 1 题 · 原书 PDF 第 131 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s44-problems.tex) / [英文第 5 卷 · §44 · 第 1 题 · 原书 PDF 第 150 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s44-problems.tex)
+
+求极端相对论性极限下理想气体的热容。粒子的能量和动量大小 $p$ 满足 $\varepsilon=cp$，其中 $c$ 是光速。取 $k_{\mathrm B}=1$。
+
+## 解答
+
+### 解题思路
+
+在经典理想气体的配分函数中，温度决定典型动量的大小。把动量换成无量纲变量 $cp/T$，即可看出单粒子配分函数如何随温度变化，并由此求出内能和热容。
+
+### 求动量积分和热容
+
+考虑固定粒子数 $N$ 的三维经典稀薄气体，体积为 $V$。记 $\beta=1/T$，则单粒子配分函数为
+$$
+z_1=\frac{V}{(2\pi\hbar)^3}\int_0^\infty 4\pi p^2\mathrm e^{-\beta cp}\,\mathrm dp.
+$$
+令 $x=cp/T$，则 $p^2\mathrm dp=(T/c)^3x^2\mathrm dx$，而 $\int_0^\infty x^2\mathrm e^{-x}\,\mathrm dx=2$。因而
+$$
+z_1=\frac{8\pi V}{(2\pi\hbar)^3}\left(\frac{T}{c}\right)^3.
+$$
+对经典同种粒子，$Z_N=z_1^N/N!$。在固定 $V,N$ 时，$\ln Z_N$ 中依赖 $\beta$ 的部分为 $-3N\ln\beta$，故
+$$
+E=-\left(\frac{\partial\ln Z_N}{\partial\beta}\right)_{V,N}
+=\frac{3N}{\beta}=3NT.
+$$
+因此定容热容及每粒子的定容热容分别为
+$$
+\boxed{C_V=3N,\qquad c_v=3.}
+$$
+恢复通常单位后，$C_V=3Nk_{\mathrm B}$，是非相对论性经典单原子气体定容热容的两倍。同一配分函数还给出 $PV=NT$，所以若取定压热容，则由焓 $E+PV=4NT$ 得到 $c_p=4$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. According to (41.5) we have
+
+$$
+F = - N T \log \frac {e V}{N (2 \pi \hbar) ^ {3}} \int_ {0} ^ {\infty} e ^ {- c p / T} \cdot 4 \pi p ^ {2} \mathrm{d} p
+$$
+
+or, after carrying out the integration,
+
+$$
+F = - N T \log (A V T ^ {3} / N),
+$$
+
+where A is a constant. The specific heat is therefore $c_{v} = 3$ , which is twice the value for a non-relativistic monatomic gas.
+
+---

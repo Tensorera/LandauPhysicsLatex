@@ -1,0 +1,89 @@
+\setcounter{section}{93}\section{自能函数}\label{sec:94}
+
+% Source PDF p. 386
+像任何“合理的”图解法那样,凯尔迪什图解法允许将图按“块”求和.这些当中最重要的是所谓自能函数.
+
+注意到(见第九卷 §14)这个概念是在考虑下列这样的格林函数图时产生的:它不能分成仅由一条实线相连的两部分.我们可以将对应于这种图的两端线的因数 \(iG^{(0)}\) 分出来并将它们(在坐标表象中作为两个自变量 \(X_{1}\) 和 \(X_{2}\) 的函数)表达成下列形式:
+\begin{equation*}\archiveformula{\int \mathrm{i} G_{13}^{(0)} (- \mathrm{i} \Sigma_{34}) \mathrm{i} G_{42}^{(0)} \mathrm{d}^{4} X_{3} \mathrm{d}^{4} X_{4}.}\end{equation*}
+
+代表图的整个内部的函数 \(-\mathrm{i}\Sigma_{34}\) 称为自能函数. 精确自能函数, 由 \(-\mathrm{i}\Sigma\) 表示, 是所有可能的这类型图之和. 在这个图解法中每个顶点必须给以正负号 \(+\) 或 \(-\), 根据这样的事实,对应于其“出”和“入”顶点的正负号有四个精确自能函数;它们由 \(\Sigma^{--}\), \(\Sigma^{++}\), \(\Sigma^{-+}\) 和 \(\Sigma^{+-}\) 表示.
+
+% Source PDF p. 387
+精确 G 函数通过精确 \(\Sigma\) 函数由恒等式表达, 对 \(G^{-}\) 它可图解式地写成:
+\phantomsection\label{eq:94.1}\archiveimage{0.841}{p0387-1310.png}\archivecaption{(94.1)}
+
+类似地可写出对其它 G 函数的结果(粗线是精确 G 函数,而卵形线表示 \(\Sigma\) 函数;比较第九卷(14.4)).用解析形式写出是
+\begin{equation*}\archiveformula{\begin{array}{r l} G_{12}^{- -} & = G_{12}^{(0) - -} + \int \left\{G_{14}^{(0) - -} \Sigma_{43}^{- -} G_{32}^{- -} + G_{14}^{(0) - +} \Sigma_{43}^{+ +} G_{32}^{+ -} + \right. \\ & \left. + G_{14}^{(0) - +} \Sigma_{43}^{+ -} G_{32}^{- -} + G_{14}^{(0) - -} \Sigma_{43}^{- +} G_{32}^{+ -} \right\} d^{4} X_{3} d^{4} X_{4}, \end{array}}\tag{94.2}\label{eq:94.2}\end{equation*}
+
+以及对其它三个 G 函数的方程.
+
+这些方程可简洁地利用矩阵写出：
+\begin{equation*}\archiveformula{G = \left( \begin{array}{c c} G^{- -} & G^{- +} \\ G^{+ -} & G^{+ +} \end{array} \right), \quad \Sigma = \left( \begin{array}{c c} \Sigma^{- -} & \Sigma^{- +} \\ \Sigma^{+ -} & \Sigma^{+ +} \end{array} \right).}\tag{94.3}\label{eq:94.3}\end{equation*}
+
+于是,例如\eqref{eq:94.2}那样的四个方程可联合写成一个矩阵方程
+\begin{equation*}\archiveformula{G_{12} = G_{12}^{(0)} + \int G_{14}^{(0)} \Sigma_{43} G_{32} \mathrm{d}^{4} X_{3} \mathrm{d}^{4} X_{4};}\tag{94.4}\label{eq:94.4}\end{equation*}
+
+被积表达式中的因数按矩阵乘法规则予以组合.
+
+理想气体 G 函数所满足的方程\eqref{eq:92.14}—\eqref{eq:92.18}可类似地联合写成
+\begin{equation*}\archiveformula{\hat{G}_{01}^{- 1} G_{12}^{(0)} = \sigma_{z} \delta(X_{1} - X_{2}),}\tag{94.5}\label{eq:94.5}\end{equation*}
+其中\footnote{符号 \(\sigma_{z}\) 取自泡利矩阵的标准记号, 这里当然与自旋没有任何关系.}
+\begin{equation*}\archiveformula{\sigma_{z} = \left( \begin{array}{c c} 1 & 0 \\ 0 & - 1 \end{array} \right).}\end{equation*}
+
+现在让我们回到方程\eqref{eq:94.4}并应用算符 \(\hat{G}_{01}^{-1}\) 作用于其两边. 考虑到\eqref{eq:94.5}, 我们得到一组四个积分微分方程, 联合写成一个矩阵方程为
+\begin{equation*}\archiveformula{\hat{G}_{01}^{- 1} G_{12} = \sigma_{z} \delta(X_{1} - X_{2}) + \int \sigma_{z} \Sigma_{13} G_{32} \mathrm{d}^{4} X_{3}.}\tag{94.6}\label{eq:94.6}\end{equation*}
+
+应指出这个方程可以另一种等价方式写出，注意到图\eqref{eq:94.1}中粗线完全同样也可以在左边而不是在右边。因此，在\eqref{eq:94.2}中，被积表达式每一项中的因数可以写成下列次序 \(G_{14}\Sigma_{43}G_{32}^{(0)}\) 。通过将算符 \(\hat{G}_{02}^{-1*}\) （见367页的脚注）施加于所造成的这种形式的等式，我们求得
+\begin{equation*}\archiveformula{\hat{G}_{02}^{- 1 *} G_{12} = \sigma_{z} \delta(X_{1} - X_{2}) + \int G_{13} \Sigma_{32} \sigma_{z} \mathrm{d}^{4} X_{3}.}\tag{94.7}\label{eq:94.7}\end{equation*}
+
+% Source PDF p. 388
+自能函数本身可以表达成骨架图的级数形式,骨架图的图形元素是对应于精确 G 函数的粗实线.例如,在具有成对相互作用的粒子系统中,
+
+\archiveimage{0.722}{p0388-1332.jpg}
+
+(94.8)
+
+(94.9)
+
+对 \(\Sigma^{++}\) 和 \(\Sigma^{+-}\) 有类似结果；级数的后续项包含具有更多虚线的图\footnote{比较第九卷(14.9)，\eqref{eq:14.10}；那里列出的全部一阶和二阶的图是骨架图(94.8)之中的.}.从而方程\eqref{eq:94.4}或\eqref{eq:94.7}构成关于精确 \(G\) 函数的完全（虽然很复杂的）方程组.
+
+方程\eqref{eq:94.6}并不涉及函数 \(G^{(0)}\) ，后者依赖于无互作用粒子系统“零”态的选择。从而\eqref{eq:94.6}不依赖于该选择\footnote{这里需要一个重要评注. 当没有外场时, 函数 \(G^{(0)}\) 仅依赖于差值 \(X_{1} - X_{2}\), 而将函数 \(G\) 用 \(G^{(0)}\) 的级数展开也会具有这个性质. 然而, 在消去 \(G^{(0)}\) 后, 我们也能考虑 \eqref{eq:94.6} 的解分别依赖于 \(X_{1}\) 和 \(X_{2}\).}。但是方程中微分算符的出现使它们的解不确定。这个不确定性由积分方程\eqref{eq:94.4}中出现函数 \(G^{(0)}\) 而显现出来。
+
+然而, 方程组\eqref{eq:94.6}的不足之处是, 它并未显式考虑到由等式\eqref{eq:92.7}所表明的 \(G\) 函数的线性依存关系. 为消除这个缺点, 我们应当对矩阵 \(G\) 作线性变换, 以致应用\eqref{eq:92.7}后使其矩阵元之一为零. 这个变换可通过公式
+\begin{equation*}\archiveformula{G^{\prime} = R^{- 1} G R}\tag{94.10}\label{eq:94.10}\end{equation*}
+
+予以完成,其中
+\begin{equation*}\archiveformula{R = \frac{1}{\sqrt{2}} \left( \begin{array}{c c} 1 & 1 \\ - 1 & 1 \end{array} \right), \quad R^{- 1} = \frac{1}{\sqrt{2}} \left( \begin{array}{c c} 1 & - 1 \\ 1 & 1 \end{array} \right).}\end{equation*}
+
+容易看出经变换矩阵 \(G'\) 是
+\begin{equation*}\archiveformula{G^{\prime} = \left( \begin{array}{c c} 0 & G^{A} \\ G^{R} & F \end{array} \right),}\tag{94.11}\label{eq:94.11}\end{equation*}
+其中
+\begin{equation*}\archiveformula{F = G^{+ +} + G^{- -} = G^{+ -} + G^{- +}.}\tag{94.12}\label{eq:94.12}\end{equation*}
+
+当矩阵 \(G^{(0)}\) 和 \(\Sigma\) 也这样变换后, 方程\eqref{eq:94.4}仍保持为不变量.
+
+经变换矩阵 \(\Sigma'\) 是
+\begin{equation*}\archiveformula{\Sigma^{\prime} = R^{- 1} \Sigma R = \left( \begin{array}{c c} \Omega & \Sigma^{R} \\ \Sigma^{A} & 0 \end{array} \right),}\tag{94.13}\label{eq:94.13}\end{equation*}
+其中用的记号是
+% Source PDF p. 389
+\begin{equation*}\archiveformula{\Omega = \Sigma^{+ -} + \Sigma^{+ +}, \Sigma^{R} = \Sigma^{- -} + \Sigma^{+ - +}, \Sigma^{A} = \Sigma^{- -} + \Sigma^{+ -}.}\tag{94.14}\label{eq:94.14}\end{equation*}
+
+这个结果通过直接计算可以证明,其中考虑到等式
+\begin{equation*}\archiveformula{\Sigma^{+ +} + \Sigma^{- -} = - \left(\Sigma^{+ -} + \Sigma^{- +}\right),}\tag{94.15}\label{eq:94.15}\end{equation*}
+
+它是由等式\eqref{eq:92.7}得出的(通过将由方程\eqref{eq:94.6}形成的表达式
+\begin{equation*}\archiveformula{\hat{G}_{01}^{- 1} \left(G^{- -} + G^{+ +} - G^{- +} - G^{+ -}\right)}\end{equation*}
+
+等于零很容易推导出来).
+
+现在将经变换矩阵方程\eqref{eq:94.4}展开,我们得到三个方程.其中一个是
+\begin{equation*}\archiveformula{G_{12}^{\mathrm{A}} = G_{12}^{(0) \mathrm{A}} + \int G_{14}^{(0) \mathrm{A}} \Sigma_{43}^{\mathrm{A}} G_{32}^{\mathrm{A}} \mathrm{d}^{4} X_{3} \mathrm{d}^{4} X_{4}.}\tag{94.16}\label{eq:94.16}\end{equation*}
+
+对 \(G^{\mathrm{R}}\) 的相应方程没有给出什么新结果, 因为它只不过是方程\eqref{eq:94.16}的“厄米共轭”. 必须强调, 方程\eqref{eq:94.16}虽然包含属于理想气体的函数 \(G^{(0)\mathrm{A}}\), 它并不依赖于“零”态, 因为函数 \(G^{(0)\mathrm{A}}\) 并不依赖于此态 (如在 \hyperref[sec:92]{\S~92} 中注意到的).
+
+最后，由\eqref{eq:94.4}推导出的对函数 \(F\) 的第三个方程，包含涉及函数 \(F^{(0)}\) 的项，它依赖于“零”态。然而，这些项通过微分算符 \(\hat{G}_{01}^{-1}\) 的作用化为零，因为 \(\hat{G}_{01}^{-1}F^{(0)} = 0\) 。结果得到的方程是
+\begin{equation*}\archiveformula{\hat{G}_{01}^{- 1} F_{12} = \int \left\{\Omega_{13} G_{02}^{\mathrm{A}} + \Sigma_{13}^{\mathrm{R}} F_{32} \right\} \mathrm{d}^{4} X_{3}.}\tag{94.17}\label{eq:94.17}\end{equation*}
+
+方程\eqref{eq:94.16}和\eqref{eq:94.17}构成原则上描述非平衡系统行为的完全方程组.其中第二个是一个积分微分方程,形成玻尔兹曼方程的推广;在这方面应该记住,按照\eqref{eq:92.5}和\eqref{eq:92.6},函数 \(G^{-+}\) 和 \(G^{+-}\),从而F,直接与系统中粒子分布函数相联系.方程\eqref{eq:94.17}的解与动理方程的解一样,相应地含有任意性.然而,方程\eqref{eq:94.16}是纯粹积分方程,从而不会在解中引进进一步的任意性.
+
+然而, 注意到方程\eqref{eq:94.16}和\eqref{eq:94.17}有一个基本特色, 因此, 它们一般与寻常动理方程相区别: 它们包含不是一个而是两个时间变量, \(t_1\) 和 \(t_2\). 在下节中我们将证明, 在准经典情况下这个差别如何消除.

@@ -1,0 +1,39 @@
+\setcounter{section}{45}\section{刘维尔定理}\label{sec:46}
+
+% Source PDF p. 165
+为了给出力学现象的几何解释,经常用到相空间的概念,相空间是以所涉及的力学系统的 s 个广义坐标和 s 个广义动量为坐标轴的 2s 维空间.相空间的每个点对应于系统的一个确定状态.当系统运动时,表示系统状态的相点在相空间中画出的曲线称为相轨道.微分的乘积
+\begin{equation*}\archiveformula{\mathrm{d} \Gamma = \mathrm{d} q_{1} \dots \mathrm{d} q_{s} \mathrm{d} p_{1} \dots \mathrm{d} p_{s}}\end{equation*}
+
+可以看作相空间的“体积元”. 下面我们研究对相空间某个区域的积分 \(\int d\Gamma\) ，它表示这个区域的体积. 我们来证明，这个积分值对正则变换具有不变性：如果从变量 p, q 到变量 P, Q 进行正则变换，则 p, q 空间和 P, Q 空间相应区域的体积相等，即
+\begin{equation*}\archiveformula{\int \dots \int \mathrm{d} q_{1} \dots \mathrm{d} q_{s} \mathrm{d} p_{1} \dots \mathrm{d} p_{s} = \int \dots \int \mathrm{d} Q_{1} \dots \mathrm{d} Q_{s} \mathrm{d} P_{1} \dots \mathrm{d} P_{s}.}\tag{46.1}\label{eq:46.1}\end{equation*}
+
+众所周知，多重积分的变量变换的公式为
+\begin{equation*}\archiveformula{\int \dots \int \mathrm{d} Q_{1} \dots \mathrm{d} Q_{s} \mathrm{d} P_{1} \dots \mathrm{d} P_{s} = \int \dots \int D \mathrm{d} q_{1} \dots \mathrm{d} q_{s} \mathrm{d} p_{1} \dots \mathrm{d} p_{s},}\end{equation*}
+其中
+\begin{equation*}\archiveformula{D = \frac{\partial(Q_{1} , \cdots , Q_{s} , P_{1} , \cdots , P_{s})}{\partial(q_{1} , \cdots , q_{s} , p_{1} , \cdots , p_{s})}}\tag{46.2}\label{eq:46.2}\end{equation*}
+是变换的雅可比行列式.所以证明定理\eqref{eq:46.1}归结为证明任何正则变换的雅可比行列式都等于1,即
+\begin{equation*}\archiveformula{D = 1.}\tag{46.3}\label{eq:46.3}\end{equation*}
+
+利用雅可比行列式的一个熟知的性质,即在某种意义下可以将雅可比行列式看作分数.“分子和分母除以” \(\partial(q_{1},\cdots,q_{s},P_{1},\cdots,P_{s})\),得
+\begin{equation*}\archiveformula{D = \frac{\partial \left(Q_{1} , \cdots , Q_{s} , P_{1} , \cdots , P_{s}\right)}{\partial \left(q_{1} , \cdots , q_{s} , P_{1} , \cdots , P_{s}\right)} / \frac{\partial \left(q_{1} , \cdots , q_{s} , p_{1} , \cdots , p_{s}\right)}{\partial \left(q_{1} , \cdots , q_{s} , P_{1} , \cdots , P_{s}\right)}.}\tag{46.4}\label{eq:46.4}\end{equation*}
+
+根据雅可比行列式的另一个性质,如果“分子”和“分母”出现相同的量,则可以化为变量较少的雅可比行列式,并且在计算微分时这些相同量被视为常数.所以
+\begin{equation*}\archiveformula{D = \left\{\frac{\partial(Q_{1} , \cdots , Q_{s})}{\partial(q_{1} , \cdots , q_{s})} \right\}_{P = \text{const}} / \left\{\frac{\partial(p_{1} , \cdots , p_{s})}{\partial(P_{1} , \cdots , P_{s})} \right\}_{q = \text{const}}.}\tag{46.5}\label{eq:46.5}\end{equation*}
+
+我们研究此式分子中的雅可比行列式. 根据定义, 这是 \(s\) 阶行列式, 其第 \(i\) 行和第 \(k\) 列的元素为 \(\partial Q_{i} / \partial q_{k}\). 利用公式\eqref{eq:45.8}中的母函数 \(\Phi(q, P)\) 进行正则变换, 得
+% Source PDF p. 166
+\begin{equation*}\archiveformula{\frac{\partial Q_{i}}{\partial q_{k}} = \frac{\partial^{2} \Phi}{\partial q_{k} \partial P_{i}}.}\end{equation*}
+
+同样可以求出表达式\eqref{eq:46.5}的分母中行列式的第 \(i\) 行和第 \(k\) 列的元素为
+\begin{equation*}\archiveformula{\frac{\partial^{2} \Phi}{\partial q_{i} \partial P_{k}}.}\end{equation*}
+
+这就是说,这两个行列式的差别仅仅是将行和列互换.所以它们相等,\eqref{eq:46.5}等于1,定理得证.
+
+现在我们想象在相空间中有一个小区域,其中的每个点按照力学系统的运动方程随时间运动.因此这个区域也整体地运动.但是,这个区域的体积保持不变,即
+\begin{equation*}\archiveformula{\int \mathrm{d} \Gamma = \text{ const }.}\tag{46.6}\label{eq:46.6}\end{equation*}
+
+这个结论称为刘维尔定理,可直接由正则变换下相体积的不变性,以及在运动中p和q的变化可以看作正则变换(在\hyperref[sec:45]{\S~45}末尾已经指出)得到.
+
+完全类似地可以证明下面积分的不变性：
+\begin{equation*}\archiveformula{\begin{array}{c} \iint \sum_{i} \mathrm{d} q_{i} \mathrm{d} p_{i}, \\ \iiint \iint \sum_{i \neq k} \mathrm{d} q_{i} \mathrm{d} p_{i} \mathrm{d} q_{k} \mathrm{d} p_{k}, \\ \dots \dots , \end{array}}\end{equation*}
+其中积分是对相空间的二维流形、四维流形等等进行的.

@@ -1,0 +1,76 @@
+\setcounter{section}{27}\section{角动量的本征函数}\label{sec:28}
+
+% Source PDF p. 96
+当 \(l\) 和 \(m\) 的数值事先给定后, 一个粒子的波函数并未完全确定. 这是因为以上两量的算符在球坐标表式中只含 \(\theta\) 和 \(\varphi\) 角, 从这一点可以看出它们的本征函数中可含一个依赖于 \(r\) 的任意因子. 我们现在只考虑该波函数中表征角动量本征函数的那个角部因子. 把它记作 \(Y_{lm}(\theta, \varphi)\), 具有下列归一化条件:
+\begin{equation*}\archiveformula{\int \left| Y_{l m} \right|^{2} \mathrm{d} o = 1,}\end{equation*}
+其中 \(\mathrm{d}\sigma = \sin \theta \mathrm{d}\theta \mathrm{d}\varphi\) 为立体角元.
+
+我们以后将看到，在求解 \(\hat{l}^2\) 和 \(\hat{l}_z\) 算符的共同本征函数问题中，允许把变量 \(\theta\) 和 \(\varphi\) 分离开来，把这个函数写成下列形式：
+\begin{equation*}\archiveformula{Y_{l m} = \Phi_{m} (\varphi) \Theta_{l m} (\theta),}\tag{28.1}\label{eq:28.1}\end{equation*}
+其中的 \(\Phi_{m}(\varphi)\) 为算符 \(\hat{l}_{z}\) 的本征函数，已由\eqref{eq:27.3}式给出.由于 \(\Phi_{m}\) 函数已按\eqref{eq:27.4}式的条件归一化，因而 \(\Theta_{lm}\) 函数的归一化条件应该是
+\begin{equation*}\archiveformula{\int_{0}^{\pi} \mid \Theta_{l m} \mid^{2} \sin \theta \mathrm{d} \theta = 1.}\tag{28.2}\label{eq:28.2}\end{equation*}
+
+\(l\) 或 \(m\) 值不同的 \(Y_{lm}\) 函数是自动正交的：
+\begin{equation*}\archiveformula{\int_{0}^{2 \pi} \int_{0}^{\pi} Y_{l^{\prime} m^{\prime}}^{*} Y_{l m} \sin \theta \mathrm{d} \theta \mathrm{d} \varphi = \delta_{l l^{\prime}} \delta_{m m^{\prime}},}\tag{28.3}\label{eq:28.3}\end{equation*}
+
+因为它们是对应于不同本征值的角动量算符的本征函数. \(\Phi_{m}(\varphi)\) 这组函数本身是相互正交的[见\eqref{eq:27.4}式], 因为它们是 \(\hat{l}_{z}\) 算符的不同的本征函数, 对应于该算符的不同本征值 \(m\). \(\Theta_{lm}(\theta)\) 这组函数本身并不是任何角动量算符的本征函数; 根据\eqref{eq:28.3}式, 它们对不同的 \(l\) 而言是相互正交的, 但对不同的 \(m\) 而言并不正交.
+
+计算所求函数的最直接方法是把 \(\hat{l}^2\) 算符写为球坐标如表式\eqref{eq:26.16}，直接
+
+% Source PDF p. 97
+求解它的本征函数. 方程式 \(\hat{l}^2\psi = l^2\psi\) 成为
+\begin{equation*}\archiveformula{\frac{1}{\sin \theta} \frac{\partial}{\partial \theta} (\sin \theta \frac{\partial \psi}{\partial \theta}) + \frac{1}{\sin^{2} \theta} \frac{\partial^{2} \psi}{\partial \varphi^{2}} + l (l + 1) \psi = 0.}\end{equation*}
+
+把\eqref{eq:28.1}形式的 \(\psi\) 代入上式，可得 \(\Theta_{lm}\) 函数的方程式
+\begin{equation*}\archiveformula{\frac{1}{\sin \theta} \frac{\mathrm{d}}{\mathrm{d} \theta} \left(\sin \theta \frac{\mathrm{d} \Theta_{l m}}{\mathrm{d} \theta}\right) - \frac{m^{2}}{\sin^{2} \theta} \Theta_{l m} + l (l + 1) \Theta_{l m} = 0.}\tag{28.4}\label{eq:28.4}\end{equation*}
+
+这个方程在球谐函数论中是熟知的. 当 \(l \geqslant |m|\) 为正整数时, 上式具有满足单值条件和有限条件的解, 与上节用矩阵方法求得的角动量本征值相一致. 它所对应的解称为连带勒让德多项式 \(P_{l}^{m}(\cos \theta)\) (见数学附录 §c). 应用归一化条件 \eqref{eq:28.2}, 得到\footnote{归一化条件当然不能确定相位因子的选择方式. 我们在本书中采用\eqref{eq:28.5}式的定义, 从普遍的角动量相加理论看来最为自然. 它和一般采用的定义相差一个 \(i^i\) 因子. 上述选法的优点, 参考 \hyperref[sec:60]{\S~60}, \hyperref[sec:106]{\S~106} 和 \hyperref[sec:107]{\S~107} 中的附注即能明白.}
+\begin{equation*}\archiveformula{\Theta_{l m} (\theta) = (- 1)^{m} \mathrm{i}^{l} \sqrt{\frac{(2 l + 1)}{2} \frac{(l - m) !}{(l + m) !}} \mathrm{P}_{l}^{m} (\cos \theta).}\tag{28.5}\label{eq:28.5}\end{equation*}
+
+上式中已经假定了 \(m \geqslant 0\). 当 \(m\) 为负值时, 我们采用定义
+\begin{equation*}\archiveformula{\Theta_{l, - | m |} = (- 1)^{m} \Theta_{l, | m |},}\tag{28.6}\label{eq:28.6}\end{equation*}
+
+换句话说，\eqref{eq:28.5}式中去掉 \((-1)^m\) 因子并把 \(m\) 改成 \(|m|\) 后即得 \(m < 0\) 的 \(\Theta_{lm}\).
+
+由此可知,角动量本征函数在数学上就是用特殊方式归一化以后的球谐函数.为参考计,我们写出上述定义下的完整表式:
+\begin{equation*}\archiveformula{\mathrm{Y}_{l m} (\theta , \varphi) = (- 1)^{\frac{m + | m |}{2}} \mathrm{i}^{l} \sqrt{\frac{2 l + 1}{4 \pi} \frac{(l - | m |) !}{(l + | m |) !}} \mathrm{P}_{l}^{| m |} (\cos \theta) \mathrm{e}^{\mathrm{i} m \varphi},}\tag{28.7}\label{eq:28.7}\end{equation*}
+
+特别是
+\begin{equation*}\archiveformula{\mathrm{Y}_{l 0} = \mathrm{i}^{l} \sqrt{\frac{2 l + 1}{4 \pi}} \mathrm{P}_{l} (\cos \theta),}\tag{28.8}\label{eq:28.8}\end{equation*}
+
+显然， \(m\) 值反号的两个函数，存在下列关系：
+\begin{equation*}\archiveformula{(- 1)^{l - m} \mathrm{Y}_{l, - m} = \mathrm{Y}_{l m}^{*}.}\tag{28.9}\label{eq:28.9}\end{equation*}
+
+当 \(l = 0\) (从而有 \(m = 0\) ) 时, 球谐函数变成一个常数. 换句话说, 角动量等于零的粒子态波函数只依赖于 \(r\), 亦即具有球对称性, 这和 \hyperref[sec:27]{\S~27} 中的一般论述是一致的.
+
+当 \(m\) 值给定以后， \(l\) 可从 \(|m|\) 开始依次地等于 \(\pmb{l}^2\) 的各个递增本征值。根据本征函数的一般零点原理（\hyperref[sec:21]{\S~21}），我们可以导出这样的结论， \(\Theta_{lm}\) 函数对 \(l - |m|\) 个不同的 \(\theta\) 角而言可以等于零；换句话说，它以球面上的 \(l - |m|\) 条“纬线”为节线。
+
+[1]
+
+% Source PDF p. 98
+如果整个角部函数中的 \(e^{\pm im\varphi}\) 因子用实因子 \(\cos m\varphi\) 或 \(\sin m\varphi\) 来代替①, 它还具有 \(|m|\) 条“经线”节线; 从而节线总数等于 l.
+
+最后, 我们来看一下怎样用矩阵方法算出 \(\Theta_{lm}\) 函数. 它和 \hyperref[sec:23]{\S~23} 中计算振子波函数时所采用的做法类似. 从 \eqref{eq:27.8} 式 \(\hat{l}_{+} Y_{ll} = 0\) 出发, 应用 \eqref{eq:26.15} 式的 \(\hat{l}_{+}\) 算符, 并把它作用在下列函数上:
+\begin{equation*}\archiveformula{\mathrm{Y}_{l l} = \frac{1}{\sqrt{2 \pi}} \mathrm{e}^{\mathrm{i} l \varphi} \Theta_{l l} (\theta),}\end{equation*}
+可得 \(\Theta_{u}\) 的方程式
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \Theta_{u}}{\mathrm{d} \theta} - l \cot \theta \cdot \Theta_{u} = 0,}\end{equation*}
+
+因而 \(\Theta_{ll} =\) 常数 \(\times \sin^l\theta.\) 应用归一化条件求出此常数后，得
+\begin{equation*}\archiveformula{\Theta_{u} = (- \mathrm{i})^{l} \sqrt{\frac{(2 l + 1) !}{2}} \frac{1}{2^{l} l !} \sin^{l} \theta .}\tag{28.10}\label{eq:28.10}\end{equation*}
+
+其次,应用\eqref{eq:27.12}式,我们有
+\begin{equation*}\archiveformula{\hat{l}_{-} \mathrm{Y}_{l, m + 1} = (l_{-})_{m, m + 1} \mathrm{Y}_{l m} = \sqrt{(l - m) (l + m + 1)} \mathrm{Y}_{l m}.}\end{equation*}
+
+重复应用此式,得
+\begin{equation*}\archiveformula{\sqrt{\frac{(l - m) !}{(l + m) !}} \mathrm{Y}_{l m} = \frac{1}{\sqrt{(2 l) !}} (\hat{l}_{-})^{l - m} \mathrm{Y}_{l l}.}\end{equation*}
+
+采用\eqref{eq:26.15}式的 \(\hat{l}\) \textbackslash{}\_算符,易于把上式右边计算出来,我们有
+\begin{equation*}\archiveformula{\hat{l}_{-} [ f (\theta) \mathrm{e}^{\mathrm{i} m \varphi} ] = \mathrm{e}^{\mathrm{i} (m - 1) \varphi} \sin^{1 - m} \theta \frac{\mathrm{d}}{\mathrm{d} \cos \theta} (f \sin^{m} \theta).}\end{equation*}
+
+重复应用此式,得
+\begin{equation*}\archiveformula{\left(\hat{l}_{-}\right)^{l - m} \mathrm{e}^{\mathrm{i} l \varphi} \Theta_{l l} = \mathrm{e}^{\mathrm{i} m \varphi} \sin^{- m} \theta \frac{\mathrm{d}^{l - m}}{(\mathrm{d} \cos \theta)^{l - m}} (\sin^{l} \theta \Theta_{l l}).}\end{equation*}
+
+应用上式以及\eqref{eq:28.10}式的 \(\Theta_{u}\) ，最后可得
+\begin{equation*}\archiveformula{\Theta_{l m} (\theta) = (- \mathrm{i})^{l} \sqrt{\frac{2 l + 1}{2} \frac{(l + m) !}{(l - m) !}} \frac{1}{2^{l} l ! \sin^{m} \theta} \frac{\mathrm{d}^{l - m}}{(\mathrm{d} \cos \theta)^{l - m}} \sin^{2 l} \theta ,}\tag{28.11}\label{eq:28.11}\end{equation*}
+
+此式和\eqref{eq:28.5}式相同.

@@ -1,0 +1,47 @@
+\archiveproblems{电泳校正}
+
+% Source PDF p. 117
+现在让我们接着计算与溶剂运动有关的校正,问题表述如下.
+
+我们考虑溶液中的一个特殊离子以及围绕该离子的屏蔽云. 这个云携带电荷密度为
+\begin{equation*}\archiveformula{\delta \rho = \sum_{a} e z_{a} \delta N_{a},}\end{equation*}
+其中， \(\delta N_{a}\) 是云中 \(a\) 类离子的浓度与溶液中的平均值 \(N_{a}\) 之间的差值。因此，在有电场 \(\pmb{E}\) 存在的情况下，作用于携带这个云的液体上的力密度为 \(f = E\delta \rho\) 。这些力导致液体运动，而运动本身又带走所考虑的中心离子。
+
+云中离子的分布与该处的场势 \(\varphi\) 由玻尔兹曼公式相联系：
+\begin{equation*}\archiveformula{\delta N_{a} = N_{0} \left[ e^{- \frac{z_{a} e \varphi}{T}} - 1 \right] \approx - \frac{z_{a} e \varphi N_{a}}{T}.}\end{equation*}
+
+因为场 E 微弱, 在目前所考虑的问题中我们可以忽略离子云的形变. 在球对称云的情况, 电势由下列玻尔兹曼公式给出为
+\begin{equation*}\archiveformula{\varphi = e z_{b} \frac{\mathrm{e}^{- r / a}}{r},}\end{equation*}
+其中 \(ez_{b}\) 是中心离子上的电荷，而 \(a\) 由公式\eqref{eq:26.14}确定（见第五卷，§78).因此，离子云中的总电荷密度是
+\begin{equation*}\archiveformula{\delta \rho = - \frac{e^{2} \varphi}{T} \sum_{a} N_{a} z_{a}^{2} = - \frac{e z_{b}}{4 \pi a^{2}} \frac{\mathrm{e}^{- r / a}}{r}.}\tag{26.24}\label{eq:26.24}\end{equation*}
+
+因为场 E 所引起的运动很慢, 可以认为液体是不可压缩的, 所以
+\begin{equation*}\archiveformula{\nabla \cdot \boldsymbol{v} = 0.}\tag{26.25}\label{eq:26.25}\end{equation*}
+
+根据同样理由,可以从纳维-斯托克斯方程中略去速度的二次项,于是(对定态运动)它化至下列方程
+\begin{equation*}\archiveformula{\eta \Delta \boldsymbol{v} - \nabla P + f = 0,}\tag{26.26}\label{eq:26.26}\end{equation*}
+其中 P 和 \(\eta\) 分别是溶剂的压强和黏度.
+
+在\eqref{eq:26.25}和\eqref{eq:26.26}中取傅里叶分量,我们有
+% Source PDF p. 118
+\begin{equation*}\archiveformula{\boldsymbol{k} \cdot \boldsymbol{v}_{k} = 0, \quad - \eta k^{2} \boldsymbol{v}_{k} - \mathrm{i} k P_{k} + E \delta \rho_{k} = 0.}\end{equation*}
+
+以 \(\mathbf{i}\pmb{k}\) 标乘第二个方程，我们求得 \(P_{k} = -\mathrm{i}\pmb {k}\cdot E\delta \rho_{k} / k^{2}\) ，所以
+\begin{equation*}\archiveformula{\boldsymbol{v}_{k} = \frac{\delta \rho_{k}}{\eta} \frac{k^{2} \boldsymbol{E} - \boldsymbol{k} (\boldsymbol{k} \cdot \boldsymbol{E})}{k^{4}}.}\tag{26.27}\label{eq:26.27}\end{equation*}
+
+电荷密度\eqref{eq:26.24}的傅里叶分量是
+\begin{equation*}\archiveformula{\delta \rho_{k} = - \frac{e z_{b}}{a^{2} k^{2} + 1}.}\tag{26.28}\label{eq:26.28}\end{equation*}
+
+所想知道的中心离子处即 r=0 点, 液体的速度由下列积分
+\begin{equation*}\archiveformula{\pmb {v} (0) = \int \pmb {v}_{k} \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}}}\end{equation*}
+
+给出. 将由\eqref{eq:26.27}和\eqref{eq:26.28}得出的 \(v_{k}\) 代入, 并对 k 的方向积分后得到
+\begin{equation*}\archiveformula{\boldsymbol{v} (0) = - \boldsymbol{E} \frac{e z_{b}}{(2 \pi)^{3} \eta} \frac{8 \pi}{3} \int_{0}^{\infty} \frac{\mathrm{d} k}{k^{2} a^{2} + 1},}\end{equation*}
+
+最后得到
+\begin{equation*}\archiveformula{\boldsymbol{v} (0) = - \frac{e z_{b}}{6 \pi \eta a} \boldsymbol{E}.}\end{equation*}
+
+这个速度附加于离子通过场的直接作用所获得的速度 \(ez_{b}b_{b}^{(0)}\pmb{E}\). 因此显然的是, 所需求的对迁移率的电泳校正为
+\begin{equation*}\archiveformula{b_{\mathrm{el-ph}} = - 1 / (6 \pi a \eta),}\tag{26.29}\label{eq:26.29}\end{equation*}
+
+对所有类型离子都相同. 总校正由两个表达式\eqref{eq:26.23}和\eqref{eq:26.29}之和给出. 两者都是负的, 并且通过因数 \(1 / a\) 而正比于浓度的平方根.

@@ -1,0 +1,92 @@
+## 题面
+
+> [中文第 9 卷 · §30 · 第 1 题 · 原书 PDF 第 120 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch03-ex-s30-problems.tex) / [英文第 9 卷 · §30 · 第 1 题 · 原书 PDF 第 128 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch03-ex-s30-problems.tex)
+
+求近理想玻色气体的元激发谱，将它视为凝聚体波函数微振动的色散律。取外势为零，平衡凝聚体均匀。
+
+## 解答
+
+### 解题思路
+
+围绕均匀凝聚体的振幅 $\sqrt n$ 线性化运动方程。相互作用项会把一个小扰动与其复共轭耦合起来，因此要同时保留两个相反的指数因子，对两个振幅联立求解。
+
+### 在均匀凝聚体附近线性化
+
+令 $m$ 为玻色粒子质量，$n$ 为均匀凝聚体数密度，$U_0$ 为低能接触相互作用常数。实验室系的凝聚体波函数 $\Psi$ 满足
+
+$$
+i\hbar\partial_t\Psi
+=-\frac{\hbar^2}{2m}\nabla^2\Psi+U_0|\Psi|^2\Psi.
+$$
+
+均匀解为 $\Psi_0=\sqrt n\,e^{-i\mu t/\hbar}$，其中 $\mu=nU_0$。写成 $\Psi=e^{-i\mu t/\hbar}\Xi$，则均匀背景在变量 $\Xi$ 中为常数。代入 $\Xi=\sqrt n+\delta\Xi$，利用
+
+$$
+|\Xi|^2\Xi=n\sqrt n+2n\,\delta\Xi+n\,\delta\Xi^*
++O(|\delta\Xi|^2),
+$$
+
+并减去 $\mu\Xi$，得到扰动方程
+
+$$
+i\hbar\partial_t\delta\Xi
+=-\frac{\hbar^2}{2m}\nabla^2\delta\Xi
++nU_0(\delta\Xi+\delta\Xi^*).
+$$
+
+取 $\chi=\boldsymbol k\cdot\boldsymbol r-\omega t$，写 $\delta\Xi=Ae^{i\chi}+B^*e^{-i\chi}$。常数 $\sqrt n$ 位于指数项之外。英文材料将 $A$ 纳入根号并把该项整体乘上指数，这样在 $A=B=0$ 时无法得到所需的恒定背景。
+
+### 由振幅方程求激发谱
+
+令 $p=\hbar|\boldsymbol k|$，$E_p=p^2/(2m)$。代入扰动方程，分别比较 $e^{i\chi}$ 的系数和 $e^{-i\chi}$ 系数的复共轭，得到
+
+$$
+\begin{aligned}
+\hbar\omega A&=(E_p+nU_0)A+nU_0B,\\
+-\hbar\omega B&=(E_p+nU_0)B+nU_0A.
+\end{aligned}
+$$
+
+非零振幅要求系数行列式为零，即
+
+$$
+(E_p+nU_0-\hbar\omega)(E_p+nU_0+\hbar\omega)-(nU_0)^2=0.
+$$
+
+所以稳定的均匀凝聚体的正能量激发谱为
+
+$$
+\boxed{
+\varepsilon(p)=\hbar\omega(p)
+=\sqrt{E_p(E_p+2nU_0)}
+=\sqrt{\left(\frac{p^2}{2m}\right)^2+\frac{p^2}{m}nU_0}
+}.
+$$
+
+对排斥相互作用 $U_0>0$，小动量下 $\varepsilon(p)\simeq cp$，声速 $c=\sqrt{nU_0/m}$。当 $U_0\to0$ 时恢复自由粒子谱。若 $U_0<0$，足够小的非零 $p$ 使 $\omega^2<0$，表明均匀背景对长波扰动不稳定。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. We consider small oscillations of $\Xi$ about a constant mean value $\sqrt{n}$ :
+
+$$
+\Xi = \sqrt {n + A} e ^ {i (\mathbf {k} \cdot \mathbf {r} - \omega t)} + B ^ {*} e ^ {- i (\mathbf {k} \cdot \mathbf {r} - \omega t)},
+$$
+
+where $A$ and $B^*$ are small complex amplitudes. Substituting this expression in equation (30.2), linearizing, and separating terms with different exponential factors, we find a set of two equations:
+
+$$
+\begin{array}{c} \hbar \omega A = (p ^ {2} / 2 m) A + n U _ {0} (A + B), \\ - \hbar \omega B = (p ^ {2} / 2 m) B + n U _ {0} (A + B), \end{array}
+$$
+
+with $p = \hbar k$ . Hence, equating the determinant to zero, we have
+
+$$
+(\hbar \omega) ^ {2} = (p ^ {2} / 2 m) ^ {2} + (p ^ {2} / m) n U _ {0},
+$$
+
+in agreement with (25.10).
+
+---

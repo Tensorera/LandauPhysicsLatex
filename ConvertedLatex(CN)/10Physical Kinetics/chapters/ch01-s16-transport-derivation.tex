@@ -1,0 +1,93 @@
+\setcounter{section}{15}\section{动理方程的动力学推导}\label{sec:16}
+
+% Source PDF p. 75
+\hyperref[sec:3]{\S~3} 所给出的关于动理方程的推导,虽然从物理观点来说是令人满意的;但是引起人们很大兴趣的是:怎样根据理论的数学形式体系,即根据气体粒子的运动方程将动理方程解析地推导出来. 这种推导已由博戈留波夫(H. H. Богoloubov(1946))给出. 这个方法的价值还在于下列事实,它提供一种正规步骤,原则上不仅适用于推导玻尔兹曼方程,而且适用于推导对它的校正,即,小“气态参量”——比值 \((d/\bar{r})^{3}\) 的高阶项,其中d是分子尺度(分子力的作用程)而 \(\bar{r}\) 是分子间的平均距离. 下面所给推导限于纯经典描述的单原子气体,即假设不仅气体粒子的自由运动,而且其碰撞过程都是用经典力学来描述.
+
+我们从关于气体整体作为 \(\mathcal{N}\) 粒子系统的分布函数的刘维尔定理出发。6 \(\mathcal{N}\) 维相空间中的这个函数，用 \(f^{(\mathcal{N})}(t,\tau_1,\tau_2,\dots,\tau_{\mathcal{N}})\) 表示，其中 \(\tau_{a}\) 是第 \(a\) 个粒子的一组坐标和动量的分量： \(\tau_{a} = (r_{a},p_{a})\).假设分布函数归一化为1：
+\begin{equation*}\archiveformula{\begin{array}{r l} \int f^{(\mathcal{N})} (t, \tau_{1}, \dots , \tau_{\mathcal{N}}) \mathrm{d} \tau_{1} & \dots \mathrm{d} \tau_{\mathcal{N}} = 1, \\ \mathrm{d} \tau_{a} & = \mathrm{d}^{3} x_{a} \mathrm{d}^{3} p_{a}. \end{array}}\end{equation*}
+
+玻尔兹曼方程中出现的“单粒子”分布函数，通过 \(f^{(\mathcal{N})}\) 对除一个之外的所有 \(\mathrm{d}\tau_{a}\) 积分而获得：
+\begin{equation*}\archiveformula{f^{(1)} (t, \tau_{1}) = \int f^{(\mathcal{N})} \mathrm{d} \tau_{2} \dots \mathrm{d} \tau_{\mathcal{N}};}\tag{16.1}\label{eq:16.1}\end{equation*}
+
+函数 \(f^{(1)}\) 也是归一化为1, 我们将保留(不带上标的)记号f作为归一化至粒子总数的分布函数: \(f = \mathcal{N}f^{(1)}\).
+
+我们注意到(见第五卷, §3), 刘维尔定理是由相空间中的连续性方程得出的推论, 对于闭合系统的分布函数必须满足这个方程:
+\begin{equation*}\archiveformula{\frac{\partial f^{(\mathcal{N})}}{\partial t} + \sum_{a = 1}^{\mathcal{N}} \left\{\frac{\partial}{\partial \boldsymbol{r}_{a}} \left(f^{(\mathcal{N})} \dot{\boldsymbol{r}}_{a}\right) + \frac{\partial}{\partial \boldsymbol{p}_{a}} \left(f^{(\mathcal{N})} \dot{\boldsymbol{p}}_{a}\right) \right\} = 0.}\tag{16.2}\label{eq:16.2}\end{equation*}
+
+利用哈密顿方程
+\begin{equation*}\archiveformula{\dot{\boldsymbol{r}}_{a} = \frac{\partial H}{\partial \boldsymbol{p}_{a}}, \quad \dot{\boldsymbol{p}}_{a} = - \frac{\partial H}{\partial \boldsymbol{r}_{a}},}\tag{16.3}\label{eq:16.3}\end{equation*}
+
+从而得出下列等式：
+\begin{equation*}\archiveformula{\frac{\partial f^{(\mathcal{N})}}{\partial t} + \sum_{a = 1}^{\mathcal{N}} \left\{\frac{\partial f^{(\mathcal{N})}}{\partial \boldsymbol{r}_{a}} \cdot \dot{\boldsymbol{r}}_{a} + \frac{\partial f^{(\mathcal{N})}}{\partial \boldsymbol{p}_{a}} \cdot \dot{\boldsymbol{p}}_{a} \right\} = \frac{\mathrm{d} f^{(\mathcal{N})}}{\mathrm{d} t} = 0,}\tag{16.4}\label{eq:16.4}\end{equation*}
+% Source PDF p. 76
+其中假设 \(\dot{r}_{a} \equiv v_{a}\) 和 \(\dot{p}_{a}\) 通过方程\eqref{eq:16.3}用 \(\tau_{1}, \tau_{2}, \cdots\) 来表达。方程\eqref{eq:16.4}表达了刘维尔定理的内容。
+
+我们将单原子气体的哈密顿函数写成下列形式：
+\begin{equation*}\archiveformula{H = \sum_{a \leqslant \mathcal{N}} \frac{p_{a}^{2}}{2 m} + \sum_{b <   a \leqslant \mathcal{N}} U (\left| \boldsymbol{r}_{a} - \boldsymbol{r}_{b} \right|).}\tag{16.5}\label{eq:16.5}\end{equation*}
+这里假设没有外场,并假设气体粒子之间的相互作用简化为它们的对相互作用之和\footnote{后一假设具有模型性质. 然而, 要着重指出的是, 在一级近似 (相应于玻尔兹曼方程) 下, 它一般并不影响结果: 在这个近似下, 只有粒子的对碰撞发生, 其它 (非成对的) 相互作用不起作用.}.于是方程\eqref{eq:16.4}变成
+\begin{equation*}\archiveformula{\frac{\partial f^{(\mathcal{N})}}{\partial t} + \sum_{a = 1}^{\mathcal{N}} \left\{\frac{\partial f^{(\mathcal{N})}}{\partial \boldsymbol{r}_{a}} \cdot \boldsymbol{v}_{a} - \frac{\partial f^{(\mathcal{N})}}{\partial \boldsymbol{p}_{a}} \cdot \sum_{b <   a} \frac{\partial U_{a b}}{\partial \boldsymbol{r}_{a}} \right\} = 0,}\tag{16.6}\label{eq:16.6}\end{equation*}
+其中 \(U_{ab}(a \neq b)\) 表示 \(U(\left|\boldsymbol{r}_a - \boldsymbol{r}_b\right|)\).
+
+现在让我们将这个方程对 \(d\tau_{2}\cdots d\tau_{N}\) 积分. 于是, \eqref{eq:16.6} 中求和的所有项中, 仅剩下含有对 \(p_{1}\) 或 \(r_{1}\) 的导数的那些项; 其它项的积分可变换成对动量空间或坐标空间中无穷曲面的积分, 结果为零. 因此我们有
+\begin{equation*}\archiveformula{\begin{array}{r l} & {\frac{\partial f^{(1)} (t , \tau_{1})}{\partial t} + \pmb {v}_{1} \cdot \frac{\partial f^{(1)} (t ; \tau_{1})}{\partial \pmb {r}_{1}} =} \\ & {\qquad = \mathcal{N} \int \frac{\partial U_{12}}{\partial \pmb {r}_{1}} \cdot \frac{\partial f^{(2)} (t , \tau_{1} , \tau_{2})}{\partial \pmb {p}_{1}} \mathrm{d} \tau_{2},} \end{array}}\tag{16.7}\label{eq:16.7}\end{equation*}
+其中 \(f^{(2)}\) 是归一化为1的双粒子分布函数,即积分
+\begin{equation*}\archiveformula{f^{(2)} \left(t, \tau_{1}, \tau_{2}\right) = \int f^{(\mathcal{N})} \mathrm{d} \tau_{3} \dots \mathrm{d} \tau_{\mathcal{N}}}\tag{16.8}\label{eq:16.8}\end{equation*}
+
+\eqref{eq:16.7}中的因子 \(\mathcal{N}\) 考虑到仅积分变量标志上不同的各项，严格地说，这类项的数目是 \(\mathcal{N} - 1\) ，但这个数很大， \(\mathcal{N} - 1 \approx \mathcal{N}\) ，可用 \(\mathcal{N}\) 来代替.
+
+类似地，将\eqref{eq:16.6}对 \(\mathrm{d}\tau_3\dots \mathrm{d}\tau_{\mathcal{N}}\) 积分，我们得到
+\begin{equation*}\archiveformula{\begin{array}{r l} \frac{\partial f^{(2)}}{\partial t} + \boldsymbol{v}_{1} & \cdot \frac{\partial f^{(2)}}{\partial \boldsymbol{r}_{1}} + \boldsymbol{v}_{2} \cdot \frac{\partial f^{(2)}}{\partial \boldsymbol{r}_{2}} - \frac{\partial U_{12}}{\partial \boldsymbol{r}_{1}} \cdot \frac{\partial f^{(2)}}{\partial \boldsymbol{p}_{1}} - \frac{\partial U_{12}}{\partial \boldsymbol{r}_{2}} \cdot \frac{\partial f^{(2)}}{\partial \boldsymbol{p}_{2}} = \\ & = \mathcal{N} \int \left[ \frac{\partial f^{(3)}}{\partial \boldsymbol{p}_{1}} \cdot \frac{\partial U_{13}}{\partial \boldsymbol{r}_{1}} + \frac{\partial f^{(3)}}{\partial \boldsymbol{p}_{2}} \cdot \frac{\partial U_{23}}{\partial \boldsymbol{r}_{2}} \right] d \tau_{3}, \end{array}}\tag{16.9}\label{eq:16.9}\end{equation*}
+其中 \(f^{(3)}(t,\tau_1,\tau_2,\tau_3)\) 是三粒子分布函数.
+
+用这种方法继续进行下去,我们会得到几乎无穷(由于 N 很大!)级列的方程\footnote{现在一般称为 BBGKY 级列方程, 因为是由博弋留波夫 (H. H. Богoloubov (1946)), 驴恩和格林 (M. Born, H. S. Green (1949)), 柯克伍德 (J. G. Kirkword (1946)), 伊翁 (J. Yvon (1939)) 最初独立地推导出来的. ——译者注.},每个方程通过 \(f^{(n+1)}\) 来表达 \(f^{(n)}\). 所有这些方程在下述意义上是严格的:
+
+% Source PDF p. 77
+关于气体的稀薄程度未曾作任何假设. 然而, 为了得到闭合方程组, 就必须通过利用气体是稀薄的这个条件以某种方式使方程级列终止. 特别是, 这个方程中的一级近似相当于使级列已经终止在第一个方程 \eqref{eq:16.7}, 其中双粒子函数 \(f^{(2)}\) 用 \(f^{(1)}\) 来近似表达. 这是考虑到气体的稀薄性质, 通过方程 \eqref{eq:16.9} 完成的.
+
+回到这个方程,我们将首先证明右边的积分很小.的确,函数 \(U(r)\) 仅在作用力程内,即当 \(r \lesssim d\) 时才显著不等于零.因此,在\eqref{eq:16.9}右边积分的两部分中,对坐标的积分实际上仅是对区域 \(\left|r_{3} - r_{1}\right| \lesssim d\) 或 \(\left|r_{3} - r_{2}\right| \lesssim d\) 的积分,或对一个体积 \(\sim d^{3}\) 的区域积分.还要注意,在对气体整个体积 \(\mathcal{V} \sim \mathcal{N}\bar{r}^{3}\) 的积分中,应该有 \(\int f^{(3)}\mathrm{d}\tau_{3} = f^{(2)}\),我们得到下列估计量
+\begin{equation*}\archiveformula{\mathcal{N} \int \frac{\partial f^{(3)}}{\partial \boldsymbol{p}_{1}} \cdot \frac{\partial U_{13}}{\partial \boldsymbol{r}_{1}} \mathrm{d} \tau_{3} \sim \frac{\partial U (r)}{\partial r} \frac{\partial f^{(2)}}{\partial \boldsymbol{p}_{1}} \frac{d^{3}}{\bar{r}^{3}}.}\end{equation*}
+由此可以看出，方程\eqref{eq:16.9}右边相对于左边含 \(\partial U / \partial r\) 的项来说，小一个比值 \((d / \bar{r})^3\) ，因此可以忽略．方程左边的项全体乃是全导数 \(\mathrm{df}^{(2)} / \mathrm{dt}\) ，其中 \(r_1,r_2,p_1,\) \(p_2\) 被认为是时间的函数，它满足具有二体问题哈密顿函数
+\begin{equation*}\archiveformula{H = \frac{\boldsymbol{p}_{1}^{2}}{2 m} + \frac{\boldsymbol{p}_{2}^{2}}{2 m} + U (\left| \boldsymbol{r}_{1} - \boldsymbol{r}_{2} \right|)}\end{equation*}
+的运动方程\eqref{eq:16.3}. 因此我们有
+\begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} f^{(2)} (t, \tau_{1}, \tau_{2}) = 0.}\tag{16.10}\label{eq:16.10}\end{equation*}
+
+迄今为止,对方程所作的所有变换都纯粹是力学变换. 当然,为了推导动理方程,某种统计假设也是必要的. 这个可以表述为每对碰撞粒子的统计独立性,在推导 \hyperref[sec:3]{\S~3} 中的动理方程时(那里碰撞概率被写成\eqref{eq:2.1}的形式,正比于乘积 \(ff_{1}\) )实质上曾假设过. 正在考虑的方法中,这个陈述当作微分方程\eqref{eq:16.10}的初条件. 正是它导致关于时间的两个方向的不对称性,结果由时间反演下不变的力学方程推导出了不可逆的动理方程. 气体粒子位置和动量间的关联只是在其碰撞期间( \(\sim d/\bar{v}\) )引起的,同时仅延伸至距离 \(\sim d\). 因此关于相碰撞粒子的统计独立性的假设,也是 \hyperref[sec:3]{\S~3} 中早已讨论过的关于动理方程所允许的距离和时间间隔的根本限制的来源.
+
+令 \(t_0\) 为碰撞前某瞬间, 那时两个粒子仍离得很远 \((|r_{10} - r_{20}| >> d\), 其中下标零表示物理量在该瞬间的值). 相碰撞粒子的统计独立性意味着在该瞬间 \(t_0\), 双粒子分布函数分解成两个单粒子分布函数 \(f^{(1)}\) 的乘积. 因此, \eqref{eq:16.10} 从 \(t_0\) 至 \(t\) 的积分给出
+\begin{equation*}\archiveformula{f^{(2)} \left(t, \tau_{1}, \tau_{2}\right) = f^{(1)} \left(t_{0}, \tau_{10}\right) f^{(1)} \left(t_{0}, \tau_{20}\right).}\tag{16.11}\label{eq:16.11}\end{equation*}
+这里要把 \(\tau_{10} = (\pmb{r}_{10},\pmb{p}_{10})\) 和 \(\tau_{20} = (\pmb{r}_{20},\pmb{p}_{20})\) 理解为，为了使两粒子在瞬间 \(t\) 获得所必需的坐标和动量值 \(\tau_{1} = (\pmb{r}_{1},\pmb{p}_{1})\) 和 \(\tau_{2} = (\pmb{r}_{2},\pmb{p}_{2})\) ，在瞬间 \(t_0\) 两粒子应具有的那样的坐标和动量值；在这个意义上， \(\tau_{10}\) 和 \(\tau_{20}\) 是 \(\tau_{1},\tau_{2}\) 和 \(t - t_0\) 的函数（只有 \(\pmb{r}_{10}\) 和 \(\pmb{r}_{20}\) 依赖于 \(t - t_0;\pmb{p}_{10}\) 和 \(\pmb{p}_{20}\) 的值与碰撞前粒子的自由运动有关，而并不依赖于 \(t - t_0\) 的选择）.
+
+% Source PDF p. 78
+现在让我们转到\eqref{eq:16.7}，它将要成为动理方程。方程左边早已具有所需要的形式；现在我们关心的是右边的积分，它最终要变成玻尔兹曼方程中的碰撞积分。把\eqref{eq:16.11}的 \(f^{(2)}\) 代入这个积分并在两边从 \(f^{(1)}\) 改变至 \(f = Nf^{(1)}\) ，我们写出
+\begin{equation*}\archiveformula{\frac{\partial f (t , \tau_{1})}{\partial t} + \boldsymbol{v}_{1} \cdot \frac{\partial f (t , \tau_{1})}{\partial \boldsymbol{r}_{1}} = C (f),}\end{equation*}
+其中
+\begin{equation*}\archiveformula{C (f) = \int \frac{\partial U_{12}}{\partial \boldsymbol{r}_{1}} \cdot \frac{\partial}{\partial \boldsymbol{p}_{1}} \left\{f \left(t_{0}, \tau_{10}\right) f \left(t_{0}, \tau_{20}\right) \right\} d \tau_{2}.}\tag{16.12}\label{eq:16.12}\end{equation*}
+
+积分\eqref{eq:16.12}中只有在 \(\left|r_{2}-r_{1}\right|\sim d\) 的范围内,即发生碰撞的区域内才是重要的.然而,在这个范围,我们(在这里所考虑的一级近似下)可以忽略f对坐标的依赖关系;因为f仅在距离L上才发生显著变化,L是问题的特征尺度,它总之远大于d.因此,如果为了使分析和公式稍微简化些,我们将研究空间均匀的例子,即假设f不依赖于坐标,碰撞积分的最后形式将不改变.立即可以注意到,函数 \(f(t_{0},p_{10})\) 和 \(f(t_{0},p_{20})\) 中(通过 \(r_{10}(t)\) 和 \(r_{20}(t)\) )对时间的显式依存关系,因此也消失了.
+
+我们可以利用\eqref{eq:16.12}的被积函数括号中的表达式是运动积分的事实(正是像\eqref{eq:16.11}中所显示的那样)，来对被积函数进行变换；显然与此无关，固定瞬间 \(t_{0}\) 的动量值 \(p_{10}\) 和 \(p_{20}\) 按定义已经是运动积分。同时注意到上面所提及的它们不显含t的事实，我们有
+\begin{equation*}\archiveformula{\begin{array}{l} \frac{\mathrm{d}}{\mathrm{d} t} f (t_{0}, \boldsymbol{p}_{10}) f (t_{0}, \boldsymbol{p}_{20}) = \\ = \left(\boldsymbol{v}_{1} \cdot \frac{\partial}{\partial \boldsymbol{r}_{1}} + \boldsymbol{v}_{2} \cdot \frac{\partial}{\partial \boldsymbol{r}_{2}} - \frac{\partial U_{12}}{\partial \boldsymbol{r}_{1}} \cdot \frac{\partial}{\partial \boldsymbol{p}_{1}} - \frac{\partial U_{12}}{\partial \boldsymbol{r}_{2}} \cdot \frac{\partial}{\partial \boldsymbol{p}_{2}}\right) f (t_{0}, \boldsymbol{p}_{10}) f (t_{0}, \boldsymbol{p}_{20}) = 0. \end{array}}\tag{16.13}\label{eq:16.13}\end{equation*}
+由此, 我们将对 \(p_{1}\) 的导数通过对 \(r_{1}, r_{2}\) 和 \(p_{2}\) 的导数来表达, 并代入\eqref{eq:16.12}. 当将积分变换到动量空间中的面积分时, 含有 \(\partial/\partial p_{2}\) 导数的项消失. 于是我们求得
+\begin{equation*}\archiveformula{C (f (t, \boldsymbol{p}_{1})) = \int \boldsymbol{v}_{\mathrm{r}} \cdot \frac{\partial}{\partial \boldsymbol{r}} \left\{f \left(t_{0}, \boldsymbol{p}_{10}\right) f \left(t_{0}, \boldsymbol{p}_{20}\right) \right\} \mathrm{d}^{3} x \mathrm{d}^{3} p_{2},}\tag{16.14}\label{eq:16.14}\end{equation*}
+其中用了两粒子的相对速度 \(v_{r}=v_{1}-v_{2}\) ，并考虑到 \(p_{10}\) 和 \(p_{20}\) （因而括号中的整个表达式）仅通过差值 \(r=r_{1}-r_{2}\) 而依赖于 \(r_{1}\) 和 \(r_{2}\) 的事实。用z轴沿 \(v_{r}\) 的柱面坐标 \(z,\rho,\varphi\) 来代替 \(r=(x,y,z)\) ，注意到 \(v_{r}\cdot\partial/\partial r=v_{r}\partial/\partial z\) ，而对dz积分后将\eqref{eq:16.14}变
+
+% Source PDF p. 79
+换成①
+\begin{equation*}\archiveformula{C (f (t, \boldsymbol{p}_{1})) = \int \left\{f (t_{0}, \boldsymbol{p}_{10}) f (t_{0}, \boldsymbol{p}_{20}) \right\} \Bigg |_{z = - \infty}^{z = \infty} v_{i} \rho \mathrm{d} \rho \mathrm{d} \varphi \mathrm{d}^{3} p_{2}.}\tag{16.15}\label{eq:16.15}\end{equation*}
+
+现在我们忆及 \(p_{10}\) 和 \(p_{20}\) 是（在时刻 \(t_0\) ）粒子的初始动量，而在最后瞬间 \(t\) 具有动量 \(p_1\) 和 \(p_2\) 这个事实。如果在最后瞬间 \(z = z_1 - z_2 = -\infty\) ，很显然在初始瞬间粒子相互离开得“甚至更远”，即，一般没有碰撞。换句话说，在这个情况，初始动量和最终动量是相同的
+\begin{equation*}\archiveformula{\pmb {p}_{10} = \pmb {p}_{1}, \quad \pmb {p}_{20} = \pmb {p}_{2} \qquad (z = - \infty).}\end{equation*}
+
+如果 \(z = +\infty, p_{10}\) 和 \(p_{20}\) 作为对碰撞的初始动量，该碰撞给出粒子动量为 \(p_1\) 和 \(p_2\) ；在这个情况，我们写出
+\begin{equation*}\archiveformula{\pmb {p}_{10} = \pmb {p^{\prime}}_{1} (\rho), \quad \pmb {p}_{20} = \pmb {p^{\prime}}_{2} (\rho) \qquad (z = + \infty).}\end{equation*}
+
+这些量是坐标 \(\rho\) 的函数, \(\rho\) 起碰撞参量的作用, 乘积
+\begin{equation*}\archiveformula{\rho \mathrm{d} \rho \mathrm{d} \varphi = \mathrm{d} \sigma}\end{equation*}
+是经典碰撞截面.
+
+最后，还要注意到函数 \(f(t_0, \pmb{p}_{10})\) 和 \(f(t_0, \pmb{p}_{20})\) 对 \(t_0\) 的显示依存关系在这个近似下可用对 \(t\) 的同样依存关系来代替。\eqref{eq:16.11}的正确性仅要求满足不等式 \(t - t_0 >> d / \bar{v}\) ：在瞬间 \(t_0\) ，粒子间距离必须远大于力程 \(d\) 。然而，差值 \(t - t_0\) 应这样选择，使得还满足 \(t - t_0 << l / \bar{v}\) 的条件，其中 \(l\) 是平均自由程；比值 \(l / \bar{v}\) 是平均自由时间，它正好是确定分布函数的可能时间变化周期的特征量。因此，分布函数在 \(t - t_0\) 期间的变化比较小，而可以忽略。
+
+根据这些考虑,我们得到积分\eqref{eq:16.15}的最终表达式为
+\begin{equation*}\archiveformula{C (f (t, \boldsymbol{p}_{1})) = \int \left\{f (t, \boldsymbol{p}_{1}^{\prime}) f (t, \boldsymbol{p}_{2}^{\prime}) - f (t, \boldsymbol{p}_{1}) f (t, \boldsymbol{p}_{2}) \right\} v_{\mathrm{r}} \mathrm{d} \sigma \mathrm{d}^{3} p_{2},}\tag{16.16}\label{eq:16.16}\end{equation*}
+
+它与玻尔兹曼碰撞积分\eqref{eq:3.9}一致.

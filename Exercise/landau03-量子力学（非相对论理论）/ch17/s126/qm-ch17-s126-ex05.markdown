@@ -1,0 +1,108 @@
+## 题面
+
+> [中文第 3 卷 · §126 · 第 5 题 · 原书 PDF 第 487 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch17-ex-s126-problems.tex) / [英文第 3 卷 · §126 · 第 5 题 · 原书 PDF 第 534 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch17-ex-s126-problems.tex)
+
+用玻恩近似求快粒子在有心势
+
+$$
+U(r)=\frac{\alpha}{(r^2+a^2)^{n/2}},\qquad n>2
+$$
+
+中的总散射截面。这里 $a>0$，入射波数 $k$ 满足 $ka\gg1$。
+
+## 解答
+
+### 解题思路
+
+总截面在玻恩近似下由各分波的 $\delta_l^2$ 加权求和。先把大 $l$ 的相移写成沿碰撞参量 $b=l/k$ 的直线路径所积累的相位，再看积分由哪些 $b$ 决定，以检验把分波求和换成积分的做法。
+
+### 计算大角动量分波的相移
+
+设 $m$ 为粒子质量，$v=\hbar k/m$ 为入射速度。对 $l\gg1$，自由径向波数为 $K_0(r)=\sqrt{k^2-l^2/r^2}$，转向点在 $b=l/k$。势场使波数平方改变 $-2mU/\hbar^2$，因此径向相位积分的一阶变化为
+
+$$
+\delta_l\simeq-\frac{m}{\hbar^2}
+\int_b^\infty\frac{U(r)}{\sqrt{k^2-l^2/r^2}}\,\mathrm dr.
+$$
+
+转向点处的波数为零，移动积分下限在一阶变分中没有边界项。令 $z=\sqrt{r^2-b^2}$，就有 $\mathrm dr/\sqrt{k^2-l^2/r^2}=\mathrm dz/k$。再令 $A=a^2+b^2$，用 $t=z^2/A$ 化为贝塔积分
+
+$$
+\begin{aligned}
+\delta_l
+&\simeq-\frac{m\alpha}{\hbar^2 k}\int_0^\infty
+\frac{\mathrm dz}{(A+z^2)^{n/2}}\\
+&=-\frac{m\alpha}{2\hbar^2 k A^{(n-1)/2}}
+\int_0^\infty t^{-1/2}(1+t)^{-n/2}\,\mathrm dt\\
+&=-\frac{\sqrt{\pi}\,m\alpha}{2\hbar^2 k}
+\frac{\Gamma((n-1)/2)}{\Gamma(n/2)}
+\frac{1}{(a^2+b^2)^{(n-1)/2}} .
+\end{aligned}
+$$
+
+### 积分求总截面
+
+分波公式为 $\sigma=(4\pi/k^2)\sum_l(2l+1)\sin^2\delta_l$。在玻恩近似下取 $\sin^2\delta_l\simeq\delta_l^2$，用 $2l\,\mathrm dl=2k^2 b\,\mathrm db$ 把求和改写为
+
+$$
+\sigma\simeq 8\pi\int_0^\infty b\,\delta(b)^2\,\mathrm db.
+$$
+
+代入相移后，所需积分为
+
+$$
+\int_0^\infty\frac{b\,\mathrm db}{(a^2+b^2)^{n-1}}
+=\frac12\int_{a^2}^\infty s^{1-n}\,\mathrm ds
+=\frac{a^{4-2n}}{2(n-2)}.
+$$
+
+无穷远端正是在 $n>2$ 时收敛。对于固定的 $n>2$，令 $b=ax$ 后，截面的主要贡献来自 $b$ 为 $a$ 的量级及其外侧。低分波对应的 $b\lesssim k^{-1}$ 区域受面积权重压低，因而 $ka\gg1$ 时，主导分波满足 $l\gg1$。结果为
+
+$$
+\boxed{\displaystyle
+\sigma\simeq
+\frac{\pi^2}{n-2}
+\left[\frac{\Gamma((n-1)/2)}{\Gamma(n/2)}\right]^2
+\left(\frac{m\alpha}{\hbar^2 k a^{n-2}}\right)^2 .
+}
+$$
+
+对于固定的 $n$，快粒子玻恩近似所需的无量纲条件为 $m|\alpha|/(\hbar^2 k a^{n-1})\ll1$，即穿过势场中心所积累的相位也很小。括号中的 $m\alpha/(\hbar^2 k a^{n-2})$ 具有长度量纲，截面随 $k$ 按 $k^{-2}$ 变化。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. We shall see that in this case the partial amplitudes with large angular momenta $l$ are predominant in this scattering. The cross-section may therefore be calculated from formula (123.11), replacing the summation over $l$ by integration; in the Born approximation, all $\delta_l \ll 1$ , so that
+
+$$
+\sigma \approx \frac {4 \pi}{k ^ {2}} \int_ {0} ^ {\infty} 2 l \delta_ {l} ^ {2} d l.\tag{1}
+$$
+
+The phases $\delta_{l}$ with large $l$ are calculated from (124.1):
+
+$$
+\delta_ {l} = - \frac {\alpha m}{\hbar^ {2}} \int_ {L k} ^ {\infty} \frac {\mathrm{d} r}{(r ^ {2} + a ^ {2}) ^ {n / 2} (k ^ {2} - l ^ {2} , r ^ {2}) ^ {1 / 2}}
+$$
+
+By the substitution $r^2 + a^2 = (a^2 + l^2 / k^2) / \xi$ , the integral is brought to the familiar Euler form, and the result is
+
+$$
+\delta_ {l} = - \frac {m a k ^ {n - 2}}{2 h ^ {2} (a ^ {2} k ^ {2} + l ^ {2}) ^ {(n - 1) / 2}} \frac {\Gamma (\frac {1}{2}) \Gamma (\frac {1}{2} n - \frac {1}{2})}{\Gamma (\frac {1}{2} n)}.\tag{2}
+$$
+
+The integral (1) is determined by the range $l \sim ak \gg 1$ , and this justifies the assumption made. A calculation of the integral gives the result
+
+$$
+\sigma = \frac {\pi^ {2}}{n - 2} \left[ \frac {\Gamma (\frac {1}{2} n - \frac {1}{2})}{\Gamma (\frac {1}{2} n)} \right] ^ {2} \left(\frac {m \alpha}{k h ^ {2} a ^ {n - 2}}\right) ^ {2}.\tag{3}
+$$
+
+According to (126.2), the condition for the Born approximation to be valid in this case is $ma / \hbar^2 k a^{n-1} \leqslant 1$ . Note the dependence $\sigma \sim k^{-2}$ , which is in accordance with the general statement made above.
+
+Original footnotes
+
+† The inapplicability of perturbation theory in this case is easily seen by calculating the scattering amplitude in the second approximation (see (130.13)); although the coefficient of the exponential is small in comparison with the coefficient in the first-approximation term, the magnitude of the negative exponent is only half as great.
+
+[Source: Quantum Mechanics, §126, Problem 5, English PDF pp. 534–535.]
+
+---

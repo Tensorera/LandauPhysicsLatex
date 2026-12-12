@@ -1,0 +1,60 @@
+## 题面
+
+> [中文第 3 卷 · §118 · 第 4 题 · 原书 PDF 第 459 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch16-ex-s118-problems.tex) / [英文第 3 卷 · §118 · 第 4 题 · 原书 PDF 第 505 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch16-ex-s118-problems.tex)
+
+一个原子核的质子数等于中子数，闭合壳层外的所有核子都处于同一单粒子壳层。求核磁矩。
+
+## 解答
+
+### 解题思路
+
+把质子和中子的不同磁矩系数分解成平均值与半差，对应同位旋标量和同位旋矢量两部分。在同位旋确定且 $T_\zeta=0$ 的态中，矢量的零分量没有对角贡献，因此只需求标量部分沿总角动量的投影。
+
+### 分解磁矩算符并取期望值
+
+闭合壳层的总角动量和磁矩为零。设价核子所在壳层的单粒子角动量为 $j$，质子和中子的磁矩系数分别为 $g_p,g_n$，即单核子磁矩算符分别为 $g_p\hat{\boldsymbol j}$ 和 $g_n\hat{\boldsymbol j}$，其中角动量以 $\hbar$ 为单位。取质子 $\tau_\zeta=+\tfrac12$、中子 $\tau_\zeta=-\tfrac12$，则
+
+$$
+\begin{aligned}
+\hat{\boldsymbol\mu}
+&=\sum_i\left[\frac{g_p+g_n}{2}
++(g_p-g_n)\hat\tau_\zeta^{(i)}\right]\hat{\boldsymbol j}_i\\
+&=\frac{g_p+g_n}{2}\hat{\boldsymbol J}
++(g_p-g_n)\sum_i\hat\tau_\zeta^{(i)}\hat{\boldsymbol j}_i,
+\end{aligned}
+$$
+
+其中 $\hat{\boldsymbol J}=\sum_i\hat{\boldsymbol j}_i$，求和遍及价核子。第一项是同位旋标量。第二项中的 $\hat{\boldsymbol j}_i$ 在同位旋转动下不变，因而第二项是同位旋矢量的零分量。
+
+采用同位旋不变的壳层模型，核态可取为总同位旋 $T$ 的本征态。由 $N=Z$ 得 $T_\zeta=(Z-N)/2=0$。当 $T>0$ 时，同位旋矢量零分量的对角矩阵元正比于耦合系数 $T_\zeta/\sqrt{T(T+1)}$，因此为零。当 $T=0$ 时，秩为 1 的算符也不能连接两个 $T=0$ 态。故在 $M_J=J$ 的态中，只有第一项贡献磁矩
+
+$$
+\boxed{
+\mu=\frac{g_p+g_n}{2}J
+=\frac{J}{2j}(\mu_p+\mu_n),
+}
+$$
+
+其中 $\mu_p=g_pj$、$\mu_n=g_nj$ 是该单粒子壳层中质子和中子的磁矩。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. Since, for $N = Z$ , the component $T_{\zeta}$ of the isotopic spin is zero, diagonal matrix elements occur only for the isotopic-scalar part of the operator
+
+$$
+\hat {\mu} = \sum_ {n} g _ {n} \hat {\mathbf {j}} _ {n} + \sum_ {p} g _ {p} \hat {\mathbf {j}} _ {p};
+$$
+
+see the end of §116. Separating this part in accordance with formula (116.5), we find that it is
+
+$$
+\frac {1}{2} (g _ {n} + g _ {p}) \sum_ {n, p} \hat {\mathbf {j}} = \frac {1}{2} (g _ {n} + g _ {p}) \hat {\mathbf {J}}.
+$$
+
+The total mean magnetic moment of the nucleus is therefore $\frac{1}{2}(g_{n}+g_{p})J$ .
+
+[Source: Quantum Mechanics, §118, Problem 4, English PDF p. 505.]
+
+---

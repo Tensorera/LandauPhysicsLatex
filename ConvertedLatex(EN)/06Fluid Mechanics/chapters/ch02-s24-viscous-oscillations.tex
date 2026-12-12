@@ -1,0 +1,105 @@
+\setcounter{section}{23}\section{Oscillatory motion in a viscous fluid}\label{sec:24}
+
+% Source PDF p. 95
+When a solid body immersed in a viscous fluid oscillates, the flow thereby set up has a number of characteristic properties. In order to study these, it is convenient to begin with a simple but typical example (G. G. Stokes 1851). Let us suppose that an incompressible fluid is bounded by an infinite plane surface which executes a simple harmonic oscillation in its own plane, with frequency \(\omega\). We require the resulting motion of the fluid. We take the solid surface as the yz-plane, and the fluid region as x > 0; the y-axis is taken in the direction of the oscillation. The velocity u of the oscillating surface is a function of time, of the form \(A \cos(\omega t + \alpha)\). It is convenient to write this as the real part of a complex quantity:
+
+\archivenote{† However, the flow in a sufficiently strong jet is actually turbulent (\hyperref[sec:36]{\S~36}). The Reynolds number for the jet considered is represented by the dimensionless parameter \(\sqrt{(P/\rho v^{2})}\).}
+
+\archivenote{‡ See Yu. B. Rumer, Prikladnaya matematika i mekhanika 16, 255, 1952.}
+
+\archivenote{The submerged laminar jet with a non-zero angular momentum has been discussed by L. G. Loitsyanskii (ibid. 17, 3, 1953).}
+
+\archivenote{The hydrodynamic equations for any steady axially symmetrical flow of an incompressible viscous fluid with the velocity decreasing as 1/r can be reduced to a single second-order ordinary linear differential equation; see N. A. Slezkin, Uchenye zapiski Moskovskogo gosudarstvennogo universiteta, No. 2, 1934; Prikladnaya matematika i mekhanika 18, 764, 1954.}
+
+% Source PDF p. 96
+\begin{equation*}\archiveformula{u = \operatorname{re} (u_{0} e^{- i \omega t}),}\end{equation*}
+where the constant \(u_0 = Ae^{-i\alpha}\) is in general complex, but can always be made real by a proper choice of the origin of time.
+
+So long as the calculations involve only linear operations on the velocity u, we may omit the sign re and proceed as if u were complex, taking the real part of the final result. Thus we write
+\begin{equation*}\archiveformula{u_{y} = u = u_{0} e^{- i \omega t}.}\tag{24.1}\label{eq:24.1}\end{equation*}
+
+The fluid velocity must satisfy the boundary condition \(\mathbf{v} = \mathbf{u}\) for \(x = 0\), i.e. \(v_{x} = v_{z} = 0\), \(v_{y} = u\).
+
+It is evident from symmetry that all quantities will depend only on the coordinate x and the time t. From the equation of continuity div v = 0 we therefore have \(\partial v_{x}/\partial x = 0\), whence \(v_{x} = constant = zero\), from the boundary condition. Since all quantities are independent of the coordinates y and z, and since \(v_{x}\) is zero, it follows that \((\mathbf{v} \cdot \mathbf{grad})\mathbf{v} = 0\) identically. The equation of motion \eqref{eq:15.7} becomes
+\begin{equation*}\archiveformula{\partial \mathbf{v} / \partial t = - (1 / \rho) \mathbf{g r a d} p + v \triangle \mathbf{v}.}\tag{24.2}\label{eq:24.2}\end{equation*}
+
+This is a linear equation. Its \(x\) -component is \(\partial p / \partial x = 0\), i.e. \(p = \text{constant}\).
+
+It is further evident from symmetry that the velocity v is everywhere in the y-direction. For \(v_{y} = v\) we have by \eqref{eq:24.2}
+\begin{equation*}\archiveformula{\partial v / \partial t = v \partial^{2} v / \partial x^{2},}\tag{24.3}\label{eq:24.3}\end{equation*}
+that is, a (one-dimensional) heat conduction equation. We shall look for a solution of this equation which is periodic in \(x\) and \(t\), of the form
+\begin{equation*}\archiveformula{v = u_{0} e^{i (k x - \omega t)},}\end{equation*}
+so that \(v = u\) for \(x = 0\). Substituting in \eqref{eq:24.3}, we find
+\begin{equation*}\archiveformula{i \omega = v k^{2}, \quad k = (1 + i) / \delta , \quad \delta = \sqrt{(2 v / \omega)},}\tag{24.4}\label{eq:24.4}\end{equation*}
+so that the velocity is
+\begin{equation*}\archiveformula{v = u_{0} e^{- x / \delta} e^{i (x / \delta - \omega t)};}\tag{24.5}\label{eq:24.5}\end{equation*}
+the choice of the sign of \(\sqrt{i}\) in \eqref{eq:24.4} is determined by the need for the velocity to decrease into the fluid.
+
+Thus transverse waves can occur in a viscous fluid, with the velocity \(v_{y} = v\) perpendicular to the direction of propagation. They are, however, rapidly damped as we move away from the solid surface whose motion generates the waves. The amplitude damping is exponential, the depth of penetration being \(\delta.\dagger\). This depth decreases with increasing frequency of the wave, but increases with the kinematic viscosity of the fluid.
+
+The frictional force on the solid surface is evidently in the \(y\) -direction. The force per unit area is
+\begin{equation*}\archiveformula{\sigma_{x y} = \eta (\partial v_{y} / \partial x)_{x = 0} = \sqrt{\left(\frac{1}{2} \omega \eta \rho\right)} (i - 1) u.}\tag{24.6}\label{eq:24.6}\end{equation*}
+
+\archivenote{\(\dagger\) Over a distance \(\delta\), the wave amplitude decreases by a factor of \(e\); over one wavelength, it decreases by a factor of \(e^{2\pi} \cong 540\).}
+
+% Source PDF p. 97
+Supposing \(u_0\) real and taking the real part of \eqref{eq:24.6}, we have
+\begin{equation*}\archiveformula{\sigma_{x y} = - \sqrt{(\omega \eta \rho)} u_{0} \cos (\omega t + \frac{1}{4} \pi).}\end{equation*}
+
+The velocity of the oscillating surface, however, is \(u = u_{0} \cos \omega t\). There is therefore a phase difference between the velocity and the frictional force.\footnote{For oscillations of a half-plane (parallel to its edge) there is an additional frictional force due to edge effects. The problem of the motion of a viscous fluid caused by oscillations of a half-plane, and also the more general problem of the oscillations of a wedge with any angle, can be solved by a class of solutions of the equation \(\triangle f + k^2 f = 0\), used in the theory of diffraction by a wedge. We give here, for reference, only one result: the increase in the frictional force on a half-plane, arising from the edge effect, can be regarded as the result of increasing the area of the half-plane by moving the edge a distance \(\frac{1}{2}\delta\), with \(\delta\) as in \eqref{eq:24.4} (L. D. Landau 1947).}
+
+It is easy to calculate also the (time) average of the energy dissipation in the above problem. This may be done by means of the general formula \eqref{eq:16.3}; in this particular case, however, it is simpler to calculate the required dissipation directly as the work done by the frictional forces. The energy dissipated per unit time per unit area of the oscillating plane is equal to the mean value of the product of the force \(\sigma_{xy}\) and the velocity \(u_{y}=u\):
+\begin{equation*}\archiveformula{- \overline{{{{\sigma_{x y}}}}} u = \frac{1}{2} u_{0}^{2} \sqrt{(\frac{1}{2} \omega \eta \rho)}.}\tag{24.7}\label{eq:24.7}\end{equation*}
+
+It is proportional to the square root of the frequency of the oscillations, and to the square root of the viscosity.
+
+An explicit solution can also be given of the problem of a fluid set in motion by a plane surface moving in its plane according to any law \(u = u(t)\). We shall not pause to give the corresponding calculations here, since the required solution of equation \eqref{eq:24.3} is formally identical with that of an analogous problem in the theory of thermal conduction, which we shall discuss in \hyperref[sec:52]{\S~52} (the solution is formula \eqref{eq:52.15}). In particular, the frictional force on unit area of the surface is given by
+\begin{equation*}\archiveformula{\sigma_{x y} = - \sqrt{\frac{\eta \rho}{\pi}} \int_{- \infty}^{t} \frac{\mathrm{d} u (\tau)}{\mathrm{d} \tau} \frac{\mathrm{d} \tau}{\sqrt{(t - \tau)}};}\tag{24.8}\label{eq:24.8}\end{equation*}
+cf. \eqref{eq:52.14}.
+
+Let us now consider the general case of an oscillating body with any shape. In the case of an oscillating plane considered above, the term \((\mathbf{v} \cdot \mathbf{grad})\mathbf{v}\) in the equation of motion of the fluid was identically zero. This does not happen, of course, for a surface with arbitrary shape. We shall assume, however, that this term is small in comparison with the other terms, so that it may be neglected. The conditions necessary for this procedure to be valid will be examined below.
+
+We shall therefore begin, as before, from the linear equation \eqref{eq:24.2}. We take the curl of both sides; the term \(\operatorname{curl} \operatorname{grad} p\) vanishes identically, giving
+\begin{equation*}\archiveformula{\partial(\mathbf{c u r l} \mathbf{v}) / \partial t = v \triangle \mathbf{c u r l} \mathbf{v},}\tag{24.9}\label{eq:24.9}\end{equation*}
+i.e. curl v satisfies a heat conduction equation. We have seen above, however, that such an equation gives an exponential decrease of the quantity which satisfies it. We can therefore say that the vorticity decreases towards the interior of the fluid. In other words, the motion of the fluid caused by the oscillations of the body is rotational in a certain layer round the body, while at larger distances it rapidly changes to potential flow. The depth of penetration of the rotational flow is of the order of \(\delta\).
+
+% Source PDF p. 98
+Two important limiting cases are possible here: the quantity \(\delta\) may be either large or small compared with the dimension of the oscillating body. Let \(l\) be the order of magnitude of this dimension. We first consider the case \(\delta \gg l\); this implies that \(l^2\omega \ll v\). Besides this condition, we shall also suppose that the Reynolds number is small. If \(a\) is the amplitude of the oscillations, the velocity of the body is of the order of \(a\omega\). The Reynolds number for the flow in question is therefore \(\omega a / v\). We thus suppose that
+\begin{equation*}\archiveformula{l^{2} \omega \ll v, \quad \omega a l / v \ll 1.}\tag{24.10}\label{eq:24.10}\end{equation*}
+
+This is the case of low frequencies of oscillation, which in turn means that the velocity varies only slowly with time, and therefore that we can neglect the derivative \(\partial \mathbf{v} / \partial t\) in the general equation of motion \(\partial \mathbf{v} / \partial t + (\mathbf{v} \cdot \mathbf{grad})\mathbf{v} = -(1/\rho)\mathbf{grad}p + v\Delta \mathbf{v}\). The term \((\mathbf{v} \cdot \mathbf{grad})\mathbf{v}\), on the other hand, can be neglected because the Reynolds number is small.
+
+The absence of the term \(\partial \mathbf{v} / \partial t\) from the equation of motion means that the flow is steady. Thus, for \(\delta \gg l\), the flow can be regarded as steady at any given instant. This means that the flow at any given instant is what it would be if the body were moving uniformly with its instantaneous velocity. If, for example, we are considering the oscillations of a sphere immersed in the fluid, with a frequency satisfying the inequalities \eqref{eq:24.10} ( \(l\) being now the radius of the sphere), then we can say that the drag on the sphere will be that given by Stokes' formula \eqref{eq:20.14} for uniform motion of the sphere at small Reynolds numbers.
+
+Let us now consider the opposite case, where \(l \gg \delta\). In order that the term \((\mathbf{v} \cdot \text{grad})\mathbf{v}\) should again be negligible, it is necessary that the amplitude of the oscillations should be small in comparison with the dimensions of the body:
+\begin{equation*}\archiveformula{l^{2} \omega \gg v, \quad a \ll l;}\tag{24.11}\label{eq:24.11}\end{equation*}
+in this case, it should be noticed, the Reynolds number need not be small. The above inequality is obtained by estimating the magnitude of \((\mathbf{v}\cdot\mathbf{grad})\mathbf{v}\). The operator \((\mathbf{v}\cdot\mathbf{grad})\) denotes differentiation in the direction of the velocity. Near the surface of the body, however, the velocity is nearly tangential. In the tangential direction the velocity changes appreciably only over distances of the order of the dimension of the body. Hence
+\begin{equation*}\archiveformula{(\mathbf{v} \cdot \mathbf{g r a d}) \mathbf{v} \sim v^{2} / l \sim a^{2} \omega^{2} / l,}\end{equation*}
+since the velocity itself is of the order of \(a\omega\). The derivative \(\partial \mathbf{v} / \partial t\), however, is of the order of \(v\omega \sim a\omega^2\). Comparing these, we see that
+\begin{equation*}\archiveformula{(\mathbf{v} \cdot \mathbf{g r a d}) \mathbf{v} \ll \partial \mathbf{v} / \partial t}\end{equation*}
+if \(a \ll l\). The terms \(\partial \mathbf{v} / \partial t\) and \(v \triangle \mathbf{v}\) are then easily seen to be of the same order.
+
+We may now discuss the nature of the flow round an oscillating body when the conditions \eqref{eq:24.11} hold. In a thin layer near the surface of the body the flow is rotational, but in the rest of the fluid we have potential flow.\footnote{For oscillations of a plane surface not only curl v but also v itself decreases exponentially with characteristic distance \(δ\). This is because the oscillating plane does not displace the fluid, and therefore the fluid remote from it remains at rest. For oscillations of bodies with other shapes the fluid is displaced, and therefore executes a motion where the velocity decreases appreciably only over distances of the order of the dimension of the body.} Hence the flow everywhere except in the layer adjoining the body is given by the equations
+\begin{equation*}\archiveformula{\operatorname{curl} \mathbf{v} = 0, \quad \operatorname{div} \mathbf{v} = 0.}\tag{24.12}\label{eq:24.12}\end{equation*}
+
+% Source PDF p. 99
+Hence it follows that \(\triangle \mathbf{v} = 0\), and the Navier-Stokes equation reduces to Euler's equation. The flow is therefore ideal everywhere except in the surface layer. Since this layer is thin, in solving equations \eqref{eq:24.12} to determine the flow of the rest of the fluid we should take as boundary conditions those which must be satisfied at the surface of the body, i.e. that the fluid velocity be equal to that of the body. The solutions of the equations of motion for an ideal fluid cannot satisfy these conditions, however. We can require only the fulfilment of the corresponding condition for the fluid velocity component normal to the surface.
+
+Although equations \eqref{eq:24.12} are inapplicable in the surface layer of fluid, the velocity distribution obtained by solving them satisfies the necessary boundary condition for the normal velocity component, and the actual variation of this component near the surface therefore has no significant properties. The tangential component would be found, by solving the equations \eqref{eq:24.12}, to have some value different from the corresponding velocity component of the body, whereas these velocity components should be equal also. Hence the tangential velocity component must change rapidly in the surface layer. The nature of this variation is easily determined. Let us consider any portion of the surface of the body, with dimension large compared with \(\delta\), but small compared with the dimension of the body. Such a portion may be regarded as approximately plane, and therefore we can use the results obtained above for a plane surface. Let the \(x\) -axis be directed along the normal to the portion considered, and the \(y\) -axis parallel to the tangential velocity component of the surface there. We denote by \(v_y\) the tangential component of the fluid velocity relative to the body; \(v_y\) must vanish on the surface. Lastly, let \(v_0 e^{-i\omega t}\) be the value of \(v_y\) found by solving equations \eqref{eq:24.12}. From the results obtained at the beginning of this section, we can say that in the surface layer the quantity \(v_y\) will fall off towards the surface according to the law\footnote{The velocity distribution \eqref{eq:24.13} is written in a frame where the solid body is at rest ( \(v_y = 0\) when \(x = 0\) ). Hence \(v_0\) must be taken as the solution of the problem of potential flow past a body at rest.}
+\begin{equation*}\archiveformula{v_{y} = v_{0} e^{- i \omega t} [ 1 - e^{- (1 - i) x \sqrt{(\omega / 2 v)}} ].}\tag{24.13}\label{eq:24.13}\end{equation*}
+
+Finally, the total amount of energy dissipated in unit time will be given by the integral
+\begin{equation*}\archiveformula{\bar{\dot{E}}_{\mathrm{kin}} = - \frac{1}{2} \sqrt{(\frac{1}{2} \omega \eta \rho)} \oint | v_{0} |^{2} d f}\tag{24.14}\label{eq:24.14}\end{equation*}
+taken over the surface of the oscillating body.
+
+In the Problems at the end of this section we calculate the drag on various bodies oscillating in a viscous fluid. Here we shall make the following general remark regarding these forces. Writing the velocity of the body in the complex form \(u = u_{0} e^{-i\omega t}\), we obtain a drag F proportional to the velocity u, and also complex: \(F = \beta u\), where \(\beta = \beta_{1} + i\beta_{2}\) is a complex constant. This expression can be written as the sum of two terms with real coefficients:
+\begin{equation*}\archiveformula{F = (\beta_{1} + i \beta_{2}) u = \beta_{1} u - \beta_{2} \dot{u} / \omega ,}\tag{24.15}\label{eq:24.15}\end{equation*}
+one proportional to the velocity u and the other to the acceleration \(\dot{u}\).
+
+The (time) average of the energy dissipation is given by the mean product of the drag and the velocity, where of course we must first take the real parts of the expressions given above, i.e. \(u = \frac{1}{2}(u_{0}e^{-i\omega t} + u_{0}*e^{i\omega t})\), \(F = \frac{1}{2}(u_{0}\beta e^{-i\omega t} + u_{0}*\beta*e^{i\omega t})\). Noticing that the mean values of \(e^{\pm2i\omega t}\) are zero, we have
+\begin{equation*}\archiveformula{\bar{E}_{\mathrm{kin}} = \overline{{F u}} = \frac{1}{4} (\beta + \beta^{*}) | u_{0} |^{2} = \frac{1}{2} \beta_{1} | u_{0} |^{2}.}\tag{24.16}\label{eq:24.16}\end{equation*}
+
+% Source PDF p. 100
+Thus we see that the energy dissipation arises only from the real part of \(\beta\); the corresponding part of the drag \eqref{eq:24.15}, proportional to the velocity, may be called the dissipative part. The other part of the drag, proportional to the acceleration and determined by the imaginary part of \(\beta\), does not involve the dissipation of energy and may be called the inertial part.
+
+Similar considerations hold for the moment of the forces on a body executing rotary oscillations in a viscous fluid.

@@ -1,0 +1,85 @@
+## 题面
+
+> [中文第 3 卷 · §105 · 第 5 题 · 原书 PDF 第 404 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch13-ex-s105-problems.tex) / [英文第 3 卷 · §105 · 第 5 题 · 原书 PDF 第 445 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch13-ex-s105-problems.tex)
+
+求甲烷分子 $\mathrm{C}^{12}\mathrm{H}_4^{1}$ 的总坐标波函数的对称类型及相应能级的核自旋统计权重。碳原子位于正四面体中心，四个氢原子位于顶点。对基态电子谱项的最低振动能级，按总转动角动量量子数 $J$ 和空间反演宇称列出前几个允许的转动态。
+
+## 解答
+
+### 解题思路
+
+四个质子的置换覆盖正四面体群的全部操作，其中有奇置换，所以要先按总自旋分解核自旋表示，再乘上置换符号。甲烷是球形陀螺，可用角动量 $J$ 的转动特征标求出各 $J$ 扇区的对称类型，再根据宇称处理反常操作。
+
+### 质子总自旋与坐标态的统计权重
+
+甲烷的点群为 $T_d$。按 $E,8C_3,6\sigma_d,6S_4,3C_2$ 排列各共轭类，对应的顶点置换循环型依次为 $1^4,1\,3,1^2 2,4,2^2$。四个质子自旋均为 $1/2$。固定 $M_I$ 时，计算被置换保持不变的向下自旋位置集合，得到
+
+| $M_I$ | $E$ | $8C_3$ | $6\sigma_d$ | $6S_4$ | $3C_2$ |
+|---|---:|---:|---:|---:|---:|
+| $2$ | 1 | 1 | 1 | 1 | 1 |
+| $1$ | 4 | 1 | 2 | 0 | 0 |
+| $0$ | 6 | 0 | 2 | 0 | 2 |
+
+例如，镜像只交换两个顶点。只有一个向下自旋时，它可占据任一固定顶点。有两个向下自旋时，它们可以同时占据两个固定顶点，也可以同时占据两个被交换的顶点。
+
+$M_I=2$ 的特征标给出 $I=2$ 的 $A_1$。第二行减去第一行得到 $(3,0,1,-1,-1)$，是 $I=1$ 的 $F_2$。第三行减去第二行得到 $(2,-1,0,0,2)$，是 $I=0$ 的 $E$。顶点置换的符号在五类上为 $(1,1,-1,-1,1)$，即 $A_2$。费米交换条件要求坐标表示与核自旋表示的直积能耦合出 $A_2$。因此由 $A_1\otimes A_2=A_2$、$F_2\otimes A_2=F_1$、$E\otimes A_2=E$，得到
+
+$$
+I=2:\ 5A_2,\qquad I=0:\ 1E,\qquad I=1:\ 3F_1.
+$$
+
+系数为自旋多重态的分量数。中文题面给出的 ${}^{12}\mathrm C$ 核自旋为零。若将英文题面的碳同位素读作 ${}^{13}\mathrm C$，中心核仍不参与顶点交换，但其自旋 $1/2$ 会使每个核自旋权重加倍，故所给权重对应 ${}^{12}\mathrm C$。
+
+### 球形陀螺的转动表示
+
+把 $T_d$ 的每个反常操作 $g$ 写成 $\mathcal I R$，其中 $R$ 是正转动。保留原有的正转动，并用 $R$ 代替 $g$，所得群是与 $T_d$ 同构的正八面体群 $O$。其中 $\sigma_d$ 对应绕镜面法线的二阶转动，$S_4$ 对应四阶转动。在给定实验室投影的情况下，固定 $J$ 有 $2J+1$ 个体轴分量。绕某轴转动角 $\theta$ 的特征标可在沿该轴量子化的基底中求和，
+
+$$
+\chi_J(\theta)
+=\sum_{q=-J}^{J}e^{-iq\theta}
+=\frac{\sin\!\bigl((J+\tfrac12)\theta\bigr)}{\sin(\theta/2)},
+\qquad \chi_J(0)=2J+1.
+$$
+
+五类的转角依次取 $0,2\pi/3,\pi,\pi/2,\pi$。下表列出所得特征标及其不可约分解。分解时使用各类大小 $1,8,6,6,3$，例如 $J=3$ 的特征标恰好等于 $A_2$ 的 $(1,1,-1,-1,1)$、$F_1$ 的 $(3,0,-1,1,-1)$ 和 $F_2$ 的 $(3,0,1,-1,-1)$ 之和。
+
+| $J$ | $E$ | $8C_3$ | $6C_2$ | $6C_4$ | $3C_4^2$ | $O$ 群分解 |
+|---|---:|---:|---:|---:|---:|---|
+| 0 | 1 | 1 | 1 | 1 | 1 | $A_1$ |
+| 1 | 3 | 0 | $-1$ | 1 | $-1$ | $F_1$ |
+| 2 | 5 | $-1$ | 1 | $-1$ | 1 | $E+F_2$ |
+| 3 | 7 | 1 | $-1$ | $-1$ | $-1$ | $A_2+F_1+F_2$ |
+| 4 | 9 | 0 | 1 | 1 | 1 | $A_1+E+F_1+F_2$ |
+
+基态电子与最低振动因子取全对称类型。在宇称 $P$ 的子空间中，反常操作 $\mathcal I R$ 的作用比 $R$ 多一个因子 $P$。所以正宇称直接使用上表的分解，负宇称要把每项乘以 $A_2$，即互换 $A_1,A_2$ 和 $F_1,F_2$，而 $E$ 保持原类型。只保留能和核自旋因子耦合出费米交换符号的 $A_2,E,F_1$，得到下表。这样也可恢复英文 OCR 中错位的 $J=1,2$ 各项。
+
+| $J$ | $(+)$ | $(-)$ |
+|---|---|---|
+| 0 | — | $5A_2$ |
+| 1 | $3F_1$ | — |
+| 2 | $1E$ | $1E,\ 3F_1$ |
+| 3 | $5A_2,\ 3F_1$ | $3F_1$ |
+| 4 | $1E,\ 3F_1$ | $5A_2,\ 1E,\ 3F_1$ |
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The molecule is of the spherical-top type, and has the symmetry $T_{d}$ . Following the same method, we find that the possible states are of the types $5A_{2}, 1E, 3F_{1}$ (corresponding to a total spin of the molecule of 2, 0, 1 respectively).
+
+The rotational states of a spherical top are classified according to the values of the total angular momentum $J$ . The $2J + 1$ rotational functions belonging to a particular value of $J$ give a $(2J + 1)$ -dimensional representation of the group $O$ , which is isomorphic with the
+
+group $T_{a}$ ; it is obtained from the latter by replacing all planes of symmetry by axes of the second order perpendicular to them. The characters in this representation are given by formula (98.3). Thus for example, for $J = 3$ we obtain a representation with characters
+
+
+<table><tr><td> $E$ </td><td> $8C_3$ </td><td> $6C_2$ </td><td> $6C_4$ </td><td> $3C_4^2$ </td></tr><tr><td>7</td><td>1</td><td>-1</td><td>-1</td><td>-1</td></tr></table> [English PDF p. 446]
+
+This contains the following irreducible representations of the group $O: A_2, F_1, F_2$ . Again considering the rotational structure of the normal electron and vibrational term, we therefore conclude that, for $J = 3$ , the states with a symmetry $A_2$ of the total wave function can only be positive, while those of type $F_1$ can be either positive or negative. For the first few values of $J$ we thus obtain the following states (which we write together with their statistical weights):
+
+$$
+\begin{array}{c c c} & + & - \\ J = 0 & \overline {{3 F _ {1}}} & 5 A _ {2} \\ J = 1 & & \overline {{1 E}} \\ J = 2 & & 1 E, 3 F _ {1} \\ J = 3 & 5 A _ {2}, 3 F _ {1} & 3 F _ {1} \\ J = 4 & 1 E, 3 F _ {1} & 5 A _ {2}, 1 E, 3 F _ {1} \end{array}
+$$
+
+[Source: Quantum Mechanics, §105, Problem 5, English PDF pp. 445–446.]
+
+---

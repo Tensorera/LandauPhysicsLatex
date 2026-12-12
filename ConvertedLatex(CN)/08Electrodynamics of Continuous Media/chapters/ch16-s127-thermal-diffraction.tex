@@ -1,0 +1,65 @@
+\setcounter{section}{126}\section{衍射截面与温度的关系}\label{sec:127}
+
+% Source PDF p. 568
+我们现在来阐明 X 射线相干散射截面对温度的依赖关系. 这个问题归结为求出晶体内平均微观电子密度与温度的关系, 电子密度进行平均时计及了原子的热运动.
+
+我们假设原子足够重, 以致其中绝大多数电子都局域在不重叠的壳层内, 这些壳层在晶格振动时只有轻微形变. 我们还假设晶格只由一种原子组成, 每个单胞内只有一个原子; 我们要强调指出, 最后一个假设只是为了简化公式的写法, 并没有原则性意义.
+
+此时可将精确的 (未作平均的) 微观电子密度表示为以下形式:
+\begin{equation*}\archiveformula{n (\boldsymbol{r}) = \sum_{\boldsymbol{n}} F (\boldsymbol{r} - \boldsymbol{r}_{\boldsymbol{n}}) = \sum_{\boldsymbol{n}} F (\boldsymbol{r} - \boldsymbol{r}_{\boldsymbol{n 0}} - \boldsymbol{u}_{\boldsymbol{n}}),}\tag{127.1}\label{eq:127.1}\end{equation*}
+其中 \(F(\pmb{r})\) 为单个原子内的电子密度 (原子形状因子), 求和对晶格内所有原子进行, 其中 \(\pmb{r_n}\) 为原子核的径矢, 用矢量 (具有整数分量) 的下标 \(\pmb{n}\) 编号. 在把原子核的平衡位置的径矢 (亦即晶格的格点) 标记为 \(\pmb{r_{n_0}}\) 、而用 \(\pmb{u_n}\) 表示原子偏离这些平衡位置的位移矢量后, 我们有 \(\pmb{r_n} = \pmb{r_{n0}} + \pmb{u_n}\), 如在公式 \eqref{eq:127.1} 中最后一个等式中所用的那样.
+
+把电子密度 \eqref{eq:127.1} 展开为在晶格体积 \(V\) 内的傅里叶级数 \eqref{eq:124.12}, 将展开系数的形式表示为
+\begin{equation*}\archiveformula{n_{b} = \frac{1}{V} \sum_{n} \mathrm{e}^{- \mathrm{i} (r_{n 0} + u_{n}) \cdot b} F_{b},}\end{equation*}
+其中
+\begin{equation*}\archiveformula{F_{\boldsymbol{b}} = \int F (\boldsymbol{r}) \mathrm{e}^{- \mathrm{i} \boldsymbol{b} \cdot \boldsymbol{r}} \mathrm{d} V}\tag{127.2}\label{eq:127.2}\end{equation*}
+% Source PDF p. 569
+为原子形状因子的傅里叶分量. 所有的乘积 \(r_{n0} \cdot b\) 均等于 \(2\pi\) 的整数倍. 因此所有的因子 \(\exp(-\mathrm{i}r_{n_0} \cdot b) = 1\), 故而
+\begin{equation*}\archiveformula{n_{b} = \frac{F_{b}}{V} \sum_{\mathbf{n}} \mathrm{e}^{- \mathrm{i} u_{n} \cdot b}.}\tag{127.3}\label{eq:127.3}\end{equation*}
+
+把这个表达式对原子运动求平均. 显然, 求和号内各项的平均值与编号 \(n\) 无关. 因此
+\begin{equation*}\archiveformula{\langle n_{\boldsymbol{b}} \rangle = \frac{F_{\boldsymbol{b}}}{v} \left\langle \mathrm{e}^{- \mathrm{i} \boldsymbol{b} \cdot \boldsymbol{u}} \right\rangle ,}\tag{127.4}\label{eq:127.4}\end{equation*}
+式中 \(\pmb{u}\) 为原子的位移矢量 (不区分是哪一个原子), 而 \(v = V / N\) 为单胞体积 ( \(N\) 为体积 \(V\) 内的单胞数). \eqref{eq:127.4} 式中的平均应理解为完全的统计平均, 也即是对定态波函数平均后再对吉布斯分布的平均.
+
+为进行这种平均, 应把 \(\pmb{u}\) 视为量子力学算符
+\begin{equation*}\archiveformula{\hat{\boldsymbol{u}} = \sum_{\boldsymbol{k} \alpha} \left(\frac{\hbar}{2 M N \omega_{\alpha} (\boldsymbol{k})}\right)^{1 / 2} \left\{\hat{c}_{\boldsymbol{k} \alpha} \boldsymbol{e}_{\boldsymbol{k} \alpha} \mathrm{e}^{\mathrm{i} \boldsymbol{k} \cdot \boldsymbol{r}_{n}} + \hat{c}_{\boldsymbol{k} \alpha}^{+} \boldsymbol{e}_{\boldsymbol{k} \alpha}^{*} \mathrm{e}^{- \mathrm{i} \boldsymbol{k} \cdot \boldsymbol{r}_{n}} \right\}}\tag{127.5}\label{eq:127.5}\end{equation*}
+
+(参见本教程第五卷 §72). 求和对体积 \(V\) 内声子波矢 \(\pmb{k}\) 的所有值及其用指标 \(\alpha = 1,2,3\) 标记的独立声子偏振进行; \(\omega_{\alpha}(\pmb{k})\) 为声子频率, \(\pmb{e}_{\pmb{k}\alpha}\) 为声子的偏振矢量; \(M\) 为原子质量. 算符 \(\hat{c}_{\pmb{k}\alpha}\) 和 \(\hat{c}_{\pmb{k}\alpha}^{+}\) 分别为光子在 \(\pmb{k}\alpha\) 态的湮灭算符和产生算符.
+
+对于形为 \eqref{eq:127.5} 式的算符, 威克定理成立, 按照该定理, 任何偶数个算符乘积的平均值等于成对算符平均值的各种可能乘积之和 (奇数个算符乘积的平均值等于 0) ①. 对于所有满足这一定理的算符 \(\hat{L}\) 都适用的等式
+\begin{equation*}\archiveformula{\langle \mathrm{e}^{\hat{L}} \rangle = \exp \left(\frac{1}{2} \langle \hat{L}^{2} \rangle\right)}\tag{127.6}\label{eq:127.6}\end{equation*}
+
+将会很重要; 只要把 \(\exp \hat{L}\) 展开为级数并对展开式中每一项求平均, 即可很容易地证明它的正确性②.
+
+把 \eqref{eq:127.6} 式用于 \eqref{eq:127.4} 式, 我们得到
+\begin{equation*}\archiveformula{\langle n_{\boldsymbol{b}} \rangle = \frac{F_{\boldsymbol{b}}}{v} \exp \left\{- \frac{1}{2} \langle (\boldsymbol{b} \cdot \boldsymbol{u})^{2} \rangle \right\}.}\end{equation*}
+
+① 这个定理在相应于它在统计物理学中应用的“宏观极限” \((N \rightarrow \infty)\) 下的证明, 参见本教程第九卷 §13.
+
+② 因子 \(\hat{L}\) 的偶数 \(2n\) 个乘积可用 \((2n - 1)(2n - 3)\cdots 1\) 种方式分解配对 (从 \(2n\) 个因子中选择一个, 可以使它与其余 \(2n - 1\) 个因子的任何一个配对; 每次从余下的 \(2n - 2\) 个算符中的一个, 可以用 \(2n - 3\) 种方式使它配对等等). 因此
+\begin{equation*}\archiveformula{\langle \hat{L}^{2 n} \rangle = [ (2 n - 1) (2 n - 3) \dots 1 ] \langle \hat{L}^{2} \rangle^{n}.}\end{equation*}
+
+% Source PDF p. 570
+衍射截面与这个量的平方成正比, 因而它与温度的关系由单独的因子
+\begin{equation*}\archiveformula{D = \exp \left\{- \left\langle (\boldsymbol{b} \cdot \boldsymbol{u})^{2} \right\rangle \right\}}\tag{127.7}\label{eq:127.7}\end{equation*}
+
+给出, 称为德拜-沃勒因子 (P. 德拜, 1912; I. 沃勒, 1925).
+
+剩下来的是计算方均值 \(\langle (\pmb {b}\cdot \pmb {u})^2\rangle\).从算符 \(\hat{c}_{\pmb{k}\alpha},\hat{c}_{\pmb{k}\alpha}^{+}\) 的所有成对乘积中，不为零的平均值只有
+\begin{equation*}\archiveformula{\langle \hat{c}_{\pmb {k} \alpha}^{+} \hat{c}_{\pmb {k} \alpha} \rangle = N_{\pmb {k} \alpha}, \quad \langle \hat{c}_{\pmb {k} \alpha} \hat{c}_{\pmb {k} \alpha}^{+} \rangle = N_{\pmb {k} \alpha} + 1,}\end{equation*}
+其中 \(N_{k\alpha}\) 是平衡时平均声子态占据数. 因此
+\begin{equation*}\archiveformula{\begin{array}{r l} \langle (\boldsymbol{b} \cdot \boldsymbol{u})^{2} \rangle & = \sum_{\boldsymbol{k} \alpha} \frac{\hbar}{2 M N \omega_{\alpha} (\boldsymbol{k})} | \mathrm{e}_{\boldsymbol{k} \alpha} \cdot \boldsymbol{b} |^{2} \langle \hat{c}_{\boldsymbol{k} \alpha} \hat{c}_{\boldsymbol{k} \alpha}^{+} + \hat{c}_{\boldsymbol{k} \alpha}^{+} \hat{c}_{\boldsymbol{k} \alpha} \rangle \\ & = \sum_{\boldsymbol{k} \alpha} \frac{\hbar}{M N \omega_{\alpha} (\boldsymbol{k})} | \boldsymbol{b} \cdot \boldsymbol{e}_{\boldsymbol{k} \alpha} |^{2} \left(N_{\boldsymbol{k} \alpha} + \frac{1}{2}\right). \end{array}}\end{equation*}
+
+此时 \(N_{k\alpha}\) 由玻色分布
+\begin{equation*}\archiveformula{N_{\boldsymbol{k} \alpha} = \left[ \exp \frac{\hbar \omega_{\alpha} (\boldsymbol{k})}{T} - 1 \right]^{- 1}}\tag{127.8}\label{eq:127.8}\end{equation*}
+
+给出. 将 \eqref{eq:127.8} 代入 \eqref{eq:127.7} 时, 含有零点振动的项给出一个与温度无关的因子, 应当将它略去 (或者更精确地说, 将其包含在 \(F_{b}\) 的定义中). 最后, 从对 \(\pmb{k}\) 求和转换到对 \(V\mathrm{d}^{3}k / (2\pi)^{3}\) 积分, 我们最终得到
+\begin{equation*}\archiveformula{D = \exp \left\{- \frac{\hbar v}{M} \sum_{\alpha} \int \frac{| \boldsymbol{b} \cdot \boldsymbol{e}_{\boldsymbol{k} \alpha} |^{2}}{\omega_{\alpha} (\boldsymbol{k})} N_{\boldsymbol{k} \alpha} \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}} \right\}.}\tag{127.9}\label{eq:127.9}\end{equation*}
+
+当 \(T \to 0\) 时函数 \(N_{k\alpha}\) 变为零, 相应地 \(D\) 变为 1; \(D\) 随着温度增加而减小. 我们注意到, 温度的影响归结为散射线强度的普遍减小, 而保持其形状 (包括宽度) 不变.
+
+原子偏离晶格格点的平均热位移通常比晶格常数小得多(即使在高温下).于是,对于b值不大的散射线,D中的指数比1小得多,从而温度效应只是一个小修正.但对于和大的b值相对应的散射线,强度的减小变得很显著.
+
+当温度远高于德拜温度时, 方均值 \(\langle u^2 \rangle \propto T\), 从而 \(D\) 中的指数与 \(T\) 成正比. 在低温时热声子主要属于能谱的声学支, 其频率 \(\omega \propto k\); 在这种情况下 \eqref{eq:127.9} 式对 \(\omega\) 的积分可以延伸至 \(\infty\), 于是 \(D\) 中的指数与 \(T^2\) 成正比.
+
+最后我们指出, 在低温情况下只有长波声子重要时, \eqref{eq:127.7}—\eqref{eq:127.9} 式的正确性并不取决于可以将密度 \(n(\pmb{r})\) 表示为 \eqref{eq:127.1} 式中对原子求和: 在长波振动中晶格的大部分区域以它们各自的电子密度值整体地移动, 只有这些条件对上述公式的推导才是重要的.

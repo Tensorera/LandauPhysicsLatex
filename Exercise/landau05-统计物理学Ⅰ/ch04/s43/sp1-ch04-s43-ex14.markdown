@@ -1,0 +1,53 @@
+## 题面
+
+> [中文第 5 卷 · §43 · 第 14 题 · 原书 PDF 第 128 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s43-problems.tex) / [英文第 5 卷 · §43 · 第 14 题 · 原书 PDF 第 147 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s43-problems.tex)
+
+把一定量的理想气体在恒定温度 $T_0$ 下从压强 $P_1$ 压缩到压强 $P_2$，其中 $P_2>P_1$，$T_0$ 等于周围介质的温度。求外界必须提供的最小功。计算时计入周围介质的机械作用，记其恒定压强为 $P_0$。
+
+## 解答
+
+### 解题思路
+
+气体等温压缩时内能不变，外界供多少功取决于气体向热库放多少热，以及介质压强承担了多少压缩功。先用可逆条件确定热量，再用理想气体状态方程求体积变化。
+
+### 区分外部装置供功与气体所得的总功
+
+设 $Q$ 为气体吸收的热量，$R$ 为除介质压强所做的功以外、由外部装置供给的功。记 $\Delta V=V_2-V_1$，则介质对气体做功为 $-P_0\Delta V$，第一定律给出
+$$
+\Delta E=Q+R-P_0\Delta V.
+$$
+介质作为温度为 $T_0$ 的热库，其熵变为 $-Q/T_0$，故 $\Delta S-Q/T_0\ge 0$。所以 $Q\le T_0\Delta S$，等号在可逆过程中成立。把这一上限代入功的表达式，得到
+$$
+R_{\min}=\Delta E-T_0\Delta S+P_0\Delta V.
+$$
+
+### 代入等温初末态
+
+理想气体的内能只依赖温度，所以 $\Delta E=0$。设气体含 $N$ 个粒子，由 $PV=NT_0$ 和等温熵变公式，
+$$
+\Delta S=N\ln\frac{V_2}{V_1}=N\ln\frac{P_1}{P_2},
+\qquad
+\Delta V=NT_0\left(\frac1{P_2}-\frac1{P_1}\right).
+$$
+于是外部装置必须提供的最小功为
+$$
+\boxed{
+R_{\min}=NT_0\left[
+\ln\frac{P_2}{P_1}
++P_0\left(\frac1{P_2}-\frac1{P_1}\right)
+\right].
+}
+$$
+题面只显式给出介质温度，式中的 $P_0$ 来自把介质的压缩功计入收支这一约定。若把所有外力对气体做的功合计，则应加回介质做的功 $-P_0\Delta V$，所得最小总功为 $NT_0\ln(P_2/P_1)$。若某段气体压强低于 $P_0$，介质可在该段提供多于可逆压缩所需的功，外部装置便可取出差额。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. According to (20.2) the minimum work is $R_{\min} = (E_2 - E_1) - T_0(S_2 - S_1) + P_0(V_2 - V_1)$ , where the suffixes 1 and 2 refer to the gas before and after compression. In the present case the energy $E$ is unchanged (since the temperature is constant), i.e. $E_2 - E_1 = 0$ . Using (43.6), we find the change of entropy corresponding to the change of pressure from $P_1$ to $P_2$ : $S_2 - S_1 = N \log(P_1 / P_2)$ , and the change of volume is $V_2 - V_1 = NT_0(1 / P_2 - 1 / P_1)$ . Hence
+
+$$
+R _ {\min} = N T _ {0} \left[ \log \frac {P _ {2}}{P _ {1}} + P _ {0} \left(\frac {1}{P _ {2}} - \frac {1}{P _ {1}}\right) \right].
+$$
+
+---

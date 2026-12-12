@@ -1,0 +1,35 @@
+\archiveproblems{IONIC THERMAL CONDUCTIVITY}
+
+% Source PDF p. 261
+First of all, note that the condition \(\omega_{Bi} \gg v_{ii}\) for the approximation under consideration to be applicable to \(ii\) collisions is stronger than for electrons. Since \(v_{i} \sim v_{\pi}(m/M)^{1/2}\), and \(\omega_{Bi} \sim \omega_{Bi} m/M\), it follows from \(\omega_{Bi} \gg v_{ii}\) that \(\omega_{Bi} \gg v_{\pi}(M/m)^{1/2}\), which is stronger than \(\omega_{Bi} \gg v_{\pi}\), the condition \(r_{Bi} \gg a\) is certainly satisfied, being weaker than \eqref{eq:59.10}.
+
+The transport equation for ions is analogous to \eqref{eq:59.2}:
+\begin{equation*}\archiveformula{\frac{\partial f_{0 i}}{\partial t} + \mathbf{v} \cdot \frac{\partial f_{0 i}}{\partial \mathbf{r}} + z e \mathbf{E} \cdot \frac{\partial f_{0 i}}{\partial \mathbf{p}} = - \frac{z e}{c} \mathbf{v} \times \mathbf{B} \cdot \frac{\partial \delta f_{i}}{\partial \mathbf{p}} + I (\delta f_{i}).}\tag{59.29}\label{eq:59.29}\end{equation*}
+
+As regards the transformation of the left-hand side, however, there is a difference from the electronic case. Substituting
+\begin{equation*}\archiveformula{f_{0 i} = \frac{N_{i}}{(2 \pi T M)^{3 / 2}} \exp \{- M (\mathbf{v} - \mathbf{V})^{2} / 2 T \},}\end{equation*}
+we must now differentiate V with respect to t (and then again assume that the frame of reference is so chosen that V=0). With V=0 we have from the equation of motion in fluid dynamics
+\begin{equation*}\archiveformula{\frac{\partial \mathbf{V}}{\partial t} = - \frac{1}{\rho} \nabla P + \frac{1}{\rho c} \mathbf{j} \times \mathbf{B},}\end{equation*}
+where the pressure \(P = P_{e} + P_{i}\) and the density \(\rho = N_{i}M\). The transport equation then becomes
+\begin{equation*}\archiveformula{\mathbf{v} \cdot \nabla_{\perp} f_{0 i} - \frac{f_{0 i}}{N_{i} T} \mathbf{v} \cdot \left(\nabla_{\perp} P - \frac{1}{c} \mathbf{j} \times \mathbf{B}\right) = - \frac{z e}{c} \mathbf{v} \times \mathbf{B} \cdot \frac{\partial \delta f_{i}}{\partial \mathbf{p}} + I (\delta f_{i}),}\tag{59.30}\label{eq:59.30}\end{equation*}
+where we have again, as in \eqref{eq:59.3}, put E=0 and written \(\nabla_{\perp}\) in place of \(\nabla.\dagger\)
+
+We can solve equation \eqref{eq:59.30} by successive approximation with respect to \(1 / \omega_{\mathrm{Bi}}\). In the first approximation we have, analogously to \eqref{eq:59.5},
+\begin{equation*}\archiveformula{\delta f_{i}^{(1)} = \frac{1}{\omega_{B i}} \mathbf{v}. \mathbf{b} \times \left(\nabla_{\perp} f_{0 i} - \frac{f_{0 i}}{N_{i} T} \nabla_{\perp} P + \frac{f_{0 i}}{c N_{i} T} \mathbf{j} \times \mathbf{B}\right).}\end{equation*}
+
+In this approximation, from \eqref{eq:59.7}, \(\nabla_{\perp}P_{\epsilon} = \mathbf{j}\times \mathbf{B} / c\), whence
+\begin{equation*}\archiveformula{\delta f_{i}^{(1)} = \frac{1}{\omega_{B i}} \mathbf{v} \cdot \mathbf{b} \times \left(\nabla_{\perp} f_{0 i} - \frac{f_{0 i}}{P_{i}} \nabla_{\perp} P_{i}\right).}\tag{59.31}\label{eq:59.31}\end{equation*}
+
+This distribution function gives, of course, no contribution to the current, \(\int \delta f_i^{(1)}\mathbf{v}d^3 p = 0\), as we should expect in a frame of reference where the ionic component of the plasma is at rest. The heat flux is then
+
+\archivenote{† For electrons, the second term on the left would contain not \(M/p\) but \(m/p = m/MN_{n}\), thus being negligible.}
+
+% Source PDF p. 262
+\begin{equation*}\archiveformula{\begin{array}{r l} \mathbf{q}_{i}^{(1)} & = \frac{1}{2} M \int v^{2} \mathbf{v} \delta f_{i}^{(1)} d^{3} p \\ & = (M / 6 \omega_{\mathrm{Bi}}) \mathbf{b} \times [ \nabla_{\perp} (N_{i} \langle v^{4} \rangle) - (\langle v^{4} \rangle / T) \nabla_{\perp} P_{i} ] \\ & = (5 c P / 2 z e B) \mathbf{B} \times \nabla T, \end{array}}\end{equation*}
+whence
+\begin{equation*}\archiveformula{\mathcal{L}_{i} = 5 c N_{i} T / 2 z e B^{2} = - \mathcal{L}_{e} / z^{2}.}\tag{59.32}\label{eq:59.32}\end{equation*}
+
+To calculate the heat flux in the next approximation, only ii collisions are important: ei collisions make a contribution that is smaller by a factor \(-(m/M)^{1/2}\), because the ion momentum change in collisions with electrons is small. The calculations are exactly similar to those given above for ee collisions.\footnote{The term in \(\nabla P\), which distinguishes \eqref{eq:59.31} from \eqref{eq:59.5} is unimportant here: this part of the distribution function is \(\propto v f_{0}\), and has zero collision integral; cf. the last-but-one footnote.} The ionic part of the thermal conductivity is therefore obtained from \eqref{eq:59.26} on replacing the electronic quantities by ionic ones:
+\begin{equation*}\archiveformula{\kappa_{\pm i} = 2 N_{i} T \nu_{i i} / 3 \sqrt{\pi M \omega_{B i}^{2}}, \quad \nu_{i i} = 4 \pi z^{2} e^{4} L_{i} N_{i i} / M^{1 / 2} T^{3 / 2}.}\tag{59.33}\label{eq:59.33}\end{equation*}
+
+A comparison of (59,33) and (59,23) shows that (when \(z \sim 1\) ) \(\kappa_{i1} \to \kappa_{i2}(M/m)^{1/2}\). Thus, in fields so strong that \(\omega_{\mathrm{Re}} \gg \nu_{\mathrm{in}}\) the transverse thermal conductivity is almost entirely ionic. The electronic conductivity becomes comparable when \(\omega_{\mathrm{Re}} - (m/M)^{1/4}\nu_{\mathrm{in}}\), in making the comparison, it is to be taken into account that in such fields the effect of the magnetic field on \(\kappa\), is negligible. In still weaker fields, the ionic contribution to \(\kappa_{1}\) becomes unimportant; in that case, if \(\omega_{\mathrm{Re}} \gg \nu_{\mathrm{in}}\), \(\kappa_{1}\) is given by (59,28).

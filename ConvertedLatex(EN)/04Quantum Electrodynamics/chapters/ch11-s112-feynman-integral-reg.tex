@@ -1,0 +1,72 @@
+\setcounter{section}{111}\section{Regularization of Feynman integrals}\label{sec:112}
+
+% Source PDF p. 510
+The physical conditions of renormalization discussed in \hyperref[sec:110]{\S~110} enable us, in principle, to derive a unique finite value for the amplitude of any electrodynamic process in any approximation of perturbation theory.
+
+Let us first of all ascertain the nature of the divergences that occur in the integrals derived directly from Feynman diagrams. This is considerably facilitated by counting the powers of the virtual 4-momenta which appear in the integrands.
+
+Let us consider a diagram of order n (i.e. one containing n vertices), with \(N_{e}\) external electron lines and \(N_{\gamma}\) external photon lines; \(N_{e}\) is even, and the electron lines form \(\frac{1}{2}N_{e}\) continuous sequences, each beginning and ending at a free end. The number of internal electron lines in each such sequence is one less than the number of vertices in it; the total number of internal electron lines in the diagram is therefore \(n - \frac{1}{2}N_{e}\). One photon line comes to each vertex: at \(N_{\gamma}\) vertices the photon line is external, and at the other \(n - N_{\gamma}\) it is internal. Since each internal photon line joins two vertices, the total number of such lines is \(\frac{1}{2}(n - N_{\gamma})\).
+
+% Source PDF p. 511
+Each internal photon line is associated with a factor \(D(k)\), which contains k to the power -2. Each internal electron line is associated with a factor \(G(p)\), which contains p to the power -1 (when \(p^{2} \gg m^{2}\) ). Thus the total power of the 4-momenta in the denominator of the diagram is \(2n - \frac{1}{2}N_{e} - N_{y}\).
+
+The number of integrations (over \(d^{4}p\) or \(d^{4}k\) ) in the diagram is equal to the number of internal lines minus the number \((n-1)\) of additional conditions imposed on the virtual momenta (of the n conservation laws at the vertices, one relates the momenta at the free ends of the diagram). Multiplying by 4, we obtain the number of integrations over all the 4-momentum components, \(2(n-N_{e}-N_{\gamma}+2)\).
+
+Lastly, the difference \(r\) between the number of integrations and the power of the momenta in the denominator of the integrand is
+\begin{equation*}\archiveformula{\boldsymbol{r} = 4 - \frac{3}{2} \boldsymbol{N}_{e} - \boldsymbol{N}_{\gamma},}\tag{112.1}\label{eq:112.1}\end{equation*}
+and is independent of the order \(n\) of the diagram.
+
+The condition r<0 for the diagram as a whole is not in general sufficient for convergence of the integral: the corresponding numbers \(r'\) for the internal sections which can be taken from the diagram must also be negative. The existence of sections having \(r'>0\) would make them divergent although the other integrals in the diagram would converge “with something to spare”. The condition r<0 is, however, sufficient for the convergence of the simplest diagrams, in which \(n = N_{e} + N_{\gamma}\) and there is only one integration over \(d^{4}p\).
+
+If \(r \geqslant 0\), the integral always diverges. The order of divergence is at least r if r is even, and at least r - 1 if r is odd; the decrease by one in the latter case is due to the vanishing of the integrals over all 4-space of products of an odd number of 4-vectors. The order of divergence may be higher if there are internal sections with \(r' > 0\).
+
+Since \(N_{e}\) and \(N_{\gamma}\) are positive integers, we see from \eqref{eq:112.1} that there exist only a few pairs of values of \(N_{e}\) and \(N_{\gamma}\) for which \(r \geqslant 0\). The simplest diagrams of each such type may be enumerated, omitting the cases \(N_{e} = N_{\gamma} = 0\) (vacuum loops) and \(N_{e} = 0\), \(N_{\gamma} = 1\) (mean value of the vacuum current), since they have no physical meaning and the corresponding diagrams must be rejected, as already shown in \hyperref[sec:103]{\S~103}. The remaining cases are:
+
+\archiveimage{0.825}{p0511-0550.jpg}
+
+(112.2)
+
+% Source PDF p. 512
+In (a) the divergence is quadratic; in all the others \((r = 0\) and \(r = 1)\) it is logarithmic. The diagram (112.2d) is the first correction to the vertex operator. It must satisfy the condition \eqref{eq:110.19}, which we shall here write as
+\begin{equation*}\archiveformula{\bar{u} (p) \Lambda^{\mu} (p, p; 0) u (p) = 0 \quad \text{ when } \quad p^{2} = m^{2},}\tag{112.3}\label{eq:112.3}\end{equation*}
+with
+\begin{equation*}\archiveformula{\Lambda^{\mu} = \Gamma^{\mu} - \gamma^{\mu}.}\tag{112.4}\label{eq:112.4}\end{equation*}
+
+Let \(\bar{\Lambda}^{\mu}(p_2, p_1; k)\) be the Feynman integral as derived directly from the diagram. This integral is logarithmically divergent, and does not itself satisfy the condition \eqref{eq:112.3}, but we can obtain a quantity which does satisfy this condition by taking the difference
+\begin{equation*}\archiveformula{\Lambda^{\mu} \left(p_{2}, p_{1}; k\right) = \bar{\Lambda}^{\mu} \left(p_{2}, p_{1}; k\right) - \left[ \bar{\Lambda}^{\mu} \left(p_{1}, p_{1}; 0\right) \right]_{p_{1}^{2} = m^{2}}.}\tag{112.5}\label{eq:112.5}\end{equation*}
+
+The leading divergent term in \(\bar{\Lambda}^{\mu}(p_{2}, p_{1}; k)\) is obtained by taking the virtual photon 4-momentum f in the integrand to be arbitrarily large. It is\footnote{The complete expression for the integral is given in \eqref{eq:117.2}.}
+\begin{equation*}\archiveformula{- 4 \pi i e^{2} \int \frac{\gamma^{\nu} (\gamma f) \gamma^{\mu} (\gamma f) \gamma_{\nu}}{f^{2} \cdot f^{2} \cdot f^{2}} \frac{d^{4} f}{(2 \pi)^{4}}}\end{equation*}
+and is independent of the 4-momenta of the external lines. In the difference \eqref{eq:112.5} the divergence therefore cancels, leaving a finite quantity. This operation of removing the divergence by subtraction is called regularization of the integral.
+
+It must be emphasized that the integral \(\bar{\Lambda}^{\mu}(p_{2}, p_{1}; k)\) can be regularized by one subtraction because here the divergence is only logarithmic, i.e. as weak as it can be. If the integral involved divergences of various orders, a single subtraction with k = 0 might be insufficient to eliminate all the divergent terms.
+
+When the first correction in \(\Gamma^{\mu}\) (i.e. the first term in the expansion of \(\Lambda^{\mu}\) ) has been determined, the first correction in the electron propagator (the diagram (112.2a)) can be calculated from Ward's identity \eqref{eq:108.8}, which may also be written in the form
+\begin{equation*}\archiveformula{\partial \mathcal{M} (p) / \partial p_{\mu} = \Lambda^{\mu} (p, p; 0),}\tag{112.6}\label{eq:112.6}\end{equation*}
+with the mass operator M in place of G, and \(\Lambda^{\mu}\) in place of \(\Gamma^{\mu}\). This equation is to be integrated with the boundary condition
+\begin{equation*}\archiveformula{\bar{u} (p) \mathcal{M} (p) u (p) = 0 \quad \text{ for } \quad p^{2} = m^{2},}\tag{112.7}\label{eq:112.7}\end{equation*}
+which follows from \eqref{eq:110.20}.
+
+Finally, to calculate the first term in the expansion of the polarization operator, we use the identity \eqref{eq:108.14}, which after contraction with respect to two pairs of
+% Source PDF p. 513
+indices gives
+\begin{equation*}\archiveformula{\frac{3}{4 \pi} \quad \frac{\partial^{2} \mathcal{P}}{\partial k_{\sigma} \partial k^{\sigma}} = 2 \mathscr{S},}\end{equation*}
+a relation between the scalar functions \(\mathcal{P} = \frac{1}{3}\mathcal{P}_{\mu}^{\mu}\) and \(\mathcal{S} = \mathcal{S}_{\mu \rho}^{\rho \mu}\). Both these functions depend only on the scalar variable \(k^2\), and so we have
+\begin{equation*}\archiveformula{2 k^{2} \mathcal{P}^{\prime \prime} (k^{2}) + \mathcal{P}^{\prime} (k^{2}) = \frac{4 \pi}{3} \mathcal{S} (k^{2}),}\tag{112.8}\label{eq:112.8}\end{equation*}
+the primes denoting differentiation with respect to \(k^2\). With the condition \(\mathcal{P}'(0) = 0\), this equation shows that
+\begin{equation*}\archiveformula{\mathcal{S} (0) = 0.}\tag{112.9}\label{eq:112.9}\end{equation*}
+
+In the first approximation of perturbation theory, \(\mathcal{S}(k^{2})\) is given by the diagram (112.2e), with the free ends having 4-momenta k, k, 0, 0. The corresponding Feynman integral \(\bar{\mathcal{S}}(k^{2})\) diverges logarithmically, and can be regularized by a single subtraction, using the condition \eqref{eq:112.9}:
+\begin{equation*}\archiveformula{\mathcal{S} (k^{2}) = \bar{\mathcal{S}} (k^{2}) - \bar{\mathcal{S}} (0).}\end{equation*}
+
+Then \(\mathcal{P}(k^2)\) is found by solving equation \eqref{eq:112.8} with the boundary conditions \(\mathcal{P}(0) = 0\), \(\mathcal{P}'(0) = 0\).
+
+In the next approximation of perturbation theory, the correction to the vertex operator \(\Lambda_{\mu}^{(2)}\) is determined by the diagrams (106.10, (c)–(i)). The irreducible diagrams (d)–(f) are calculated by a similar regularization of the integrals, using a single subtraction as in \eqref{eq:112.5}, in the same way as in calculating the first-approximation correction \(\Lambda_{\mu}^{(1)}\). In the reducible diagrams, the internal self-energy and vertex parts of lower order are immediately replaced by the already known (regularized) first-approximation quantities \((\mathcal{P}^{(1)},\allowbreak \mathcal{M}^{(1)},\allowbreak \Lambda_{\mu}^{(1)})\), after which the integrals obtained are again regularized in accordance with \eqref{eq:112.5}. † The corrections \(\mathcal{P}^{(2)}\) and \(\mathcal{M}^{(2)}\) can then be calculated from \eqref{eq:112.6} and \eqref{eq:112.8}.
+
+This systematic procedure will in principle enable us to derive finite values for P, M and \(\Lambda_{\mu}\) in any approximation of perturbation theory. It thus becomes possible to calculate the amplitudes of physical scattering processes that are described by diagrams containing P, M and \(\Lambda_{\mu}\) as constituent sections.
+
+The physical conditions derived in \hyperref[sec:111]{\S~111} are therefore sufficient for an unambiguous regularization of all the Feynman diagrams occurring in the theory. This renormalizability is a far from trivial property of quantum electrodynamics.\footnote{A different approach to renormalization theory in quantum electrodynamics is given by N. N. Bogoliubov and D. V. Shirkov, Introduction to the Theory of Quantized Fields, Wiley, New York, 1980.}
+
+In a practical calculation of radiative corrections, the above procedure may, however, not be the simplest and most rational. In Chapter XII we shall see, in particular, that a convenient treatment may start by calculating the imaginary parts of the corresponding quantities; these are given by integrals which do not involve divergences. The quantity itself is then found by analytical continuation, using the dispersion relations. It thus becomes possible to avoid the lengthy calculations which are needed in a direct regularization by subtractions.
+
+\archivenote{\(\dagger\) In diagrams for still higher approximations, it may be necessary to replace the four-ended sections \(\mathcal{S}\) also by already regularized values.}

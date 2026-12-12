@@ -1,0 +1,40 @@
+\setcounter{section}{86}\section{稀溶液}\label{sec:87}
+
+% Source PDF p. 248
+我们在 \hyperref[sec:87]{\S~87}—\hyperref[sec:91]{\S~91} 中要研究稀溶液的热力学性质,所谓稀溶液就是这样的溶液:其中溶质的分子数远远小于溶剂的分子数.我们首先来考虑只有一种溶质的溶液;对于几种溶质的溶液,可以直接推广.
+
+设 \(N\) 为溶液中溶剂的分子数, \(n\) 为溶质的分子数. 我们把比值 \(\frac{n}{N} = c\) 称为溶液的浓度; 根据上面所作的假设, \(c \ll 1\).
+
+现在我们来求溶液的热力学势的表达式. 设 \(\Phi_{0}(T,P,N)\) 为纯溶剂(其中没有溶解任何东西)的热力学势. 按照公式 \(\Phi=N\mu\) (对于纯物质适用), 可写
+\begin{equation*}\archiveformula{\Phi_{0} = N \mu_{0} (P, T),}\end{equation*}
+式中 \(\mu_0(P, T)\) 是纯溶剂的化学势. 我们用字母 \(\alpha = \alpha(P, T, N)\) 表示在溶剂中引入一个溶质分子时热力学势发生的微小变化. 在稀溶液的假定下, 溶质的分子在溶液中彼此相距足够远,所以它们的相互作用很弱.略去这个相互作用,可以认定,在溶剂中引入 \(n\) 个溶质分子时热力学势的变化等于 \(n\alpha\).但是,这样得到的表达式 \(\Phi_0 + n\alpha\) 中,并没有以适当的方式考虑所有溶质分子的全同性.如果在计算配分函数时将所有溶质分子当成彼此可区分的,用公式\eqref{eq:31.5}得到的就该是这个式子.正如我们所知(参看\eqref{eq:31.7}),这样计算出来的配分函数实际上还应该再除以 \(n!\) ①.
+
+% Source PDF p. 249
+这就使得在自由能中, 因而也在热力学势 \(\Phi\) 中出现附加的一项 \(T \ln n!\). 因此,
+\begin{equation*}\archiveformula{\Phi = N \mu_{0} (P, T) + n \alpha (P, T, N) + T \ln n!}\end{equation*}
+
+其次, 因为 \(n\) 虽然比 \(N\) 小很多, 但就其本身来讲仍是一个很大的数, 所以在最后一项中可以用 \(n \ln \frac{n}{e}\) 来代替 \(\ln n!\). 于是
+\begin{equation*}\archiveformula{\Phi = N \mu_{0} + n \left(\alpha + T \ln \frac{n}{\mathrm{e}}\right) = N \mu_{0} + n T \ln \left(\frac{n}{\mathrm{e}} \mathrm{e}^{\alpha / T}\right).}\end{equation*}
+
+现在我们应当考虑到这一情况: \(\Phi\) 必须是 n 和 N 的一次齐次函数. 为此, 显然对数中的宗量 \(e^{\alpha/T}\) 必须具有 \(\frac{f(P,T)}{N}\) 的形式. 因此,
+\begin{equation*}\archiveformula{\Phi = N \mu_{0} + n T \ln \left[ \frac{n}{\mathrm{e} N} f (P, T) \right].}\end{equation*}
+
+最后,引入 P 和 T 的一个新函数: \(\psi(P,T)=T\ln f(P,T)\), 我们就求出溶液的热力学势的表达式:
+\begin{equation*}\archiveformula{\Phi = N \mu_{0} (P, T) + n T \ln \frac{n}{\mathrm{e} N} + n \psi (P, T).}\tag{87.1}\label{eq:87.1}\end{equation*}
+
+在本节开头我们曾经假设把一项 \(n\alpha\) 加到纯溶剂的热力学势上去，这个假设实际上不是别的，而就是相当于按 \(n\) 的幂次展开成级数并只保留一次项。按 \(n\) 展开的下一幂次项正比于 \(n^2\) ，根据相对于 \(n\) 和 \(N\) 的齐次性，它应该形为 \(\frac{n^2\beta(P,T)}{2N}\) ，这里 \(\beta\) 只是 \(P\) 和 \(T\) 的函数。因此，当精确到二次项时，稀溶液的热力学势具有形式
+\begin{equation*}\archiveformula{\Phi = N \mu_{0} (P, T) + n T \ln \frac{n}{\mathrm{e} N} + n \psi (P, T) + \frac{n^{2}}{2 N} \beta (P, T).}\tag{87.2}\label{eq:87.2}\end{equation*}
+
+上式推广到几种物质的溶液,显然为
+\begin{equation*}\archiveformula{\Phi = N \mu_{0} + \sum_{i} n_{i} T \ln \frac{n_{i}}{\mathrm{e} N} + \sum_{i} n_{i} \psi_{i} + \sum_{i, k} \frac{n_{i} n_{k}}{2 N} \beta_{i k}.}\tag{87.3}\label{eq:87.3}\end{equation*}
+
+\archivenote{① 我们在这里忽略量子效应,对于稀溶液——就像对于足够稀薄的气体一样——这总是允许的.}
+
+% Source PDF p. 250
+式中 \(n_{i}\) 是各种不同溶质的分子数.
+
+从\eqref{eq:87.1}式很容易求出溶液中溶剂的化学势 \((\mu)\) 和溶质的化学势 \((\mu')\):前者等于
+\begin{equation*}\archiveformula{\mu = \frac{\partial \Phi}{\partial N} = \mu_{0} - T \frac{n}{N} = \mu_{0} - T c,}\tag{87.4}\label{eq:87.4}\end{equation*}
+
+后者等于
+\begin{equation*}\archiveformula{\mu^{\prime} = \frac{\partial \Phi}{\partial n} = T \ln \frac{n}{N} + \psi = T \ln c + \psi .}\tag{87.5}\label{eq:87.5}\end{equation*}

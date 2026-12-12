@@ -1,0 +1,89 @@
+\archiveproblems{Problems}
+
+% Source PDF p. 275
+1. Express the curvature tensor \(P_{\alpha\beta\gamma\delta}\) of three-dimensional space in terms of the second-rank tensor \(P_{\alpha\beta}\).
+
+\noindent \textbf{Solution:} We look for \(P_{\alpha \beta \gamma \delta}\) in the form
+\begin{equation*}\archiveformula{P_{\alpha \beta \gamma \delta} = A_{\alpha \gamma} \gamma_{\beta \delta} - A_{\alpha \delta} \gamma_{\beta \gamma} + A_{\beta \delta} \gamma_{\alpha \gamma} - A_{\beta \gamma} \gamma_{\alpha \delta},}\end{equation*}
+\begin{equation*}\archiveformula{K = \frac{P_{1212}}{\gamma_{11} \gamma_{22} - (\gamma_{12})^{2}}}\end{equation*}
+is the Gaussian curvature for the “plane” perpendicular (at the given point) to the \(x^{3}\) axis; by a “plane” we mean a surface formed by geodesic lines.
+
+§ We shall see later (\hyperref[sec:95]{\S~95}) that the curvature tensor for the gravitational field in vacuum has this property. ¶ This complicated expression can be written more compactly in the form:
+\begin{equation*}\archiveformula{C_{i k l m} = R_{i k l m} - R_{l [ i} g_{k ] m} + R_{m [ i} g_{k ] l} + \frac{1}{3} R g_{l [ i} g_{k ] m},}\end{equation*}
+where the square brackets imply antisymmetrization over the indices contained in them:
+\begin{equation*}\archiveformula{A_{[ i k ]} = \frac{1}{2} (A_{i k} - A_{k t}).}\end{equation*}
+% Source PDF p. 276
+which satisfies the symmetry conditions; here \(A_{\alpha \beta}\) is some symmetric tensor whose relation to \(P_{\alpha \beta}\) is determined by contracting the expression we have written on the indices \(a\) and \(\gamma\). We thus find:
+\begin{equation*}\archiveformula{P_{\alpha \beta} = A \gamma_{\alpha \beta} + A_{\alpha \beta}, \quad A_{\alpha \beta} = P_{\alpha \beta} - \frac{1}{4} P \gamma_{\alpha \beta},}\end{equation*}
+and finally,
+\begin{equation*}\archiveformula{P_{\alpha \beta \gamma \delta} = P_{\alpha \gamma} \gamma_{\beta \delta} - P_{\alpha \delta} \gamma_{\beta \gamma} + P_{\beta \delta} \gamma_{\alpha \gamma} - P_{\beta \gamma} \gamma_{\alpha \delta} + \frac{P}{2} (\gamma_{\alpha \delta} \gamma_{\beta \gamma} - \gamma_{\alpha \gamma} \gamma_{\beta \delta}).}\end{equation*}
+
+2. Calculate the components of the tensors \(R_{iklm}\) and \(R_{lk}\) for a metric in which \(g_{ik}=0\) for \(i\neq k\) (B. K. Harrison, 1960).
+
+\noindent \textbf{Solution:} We represent the nonzero components of the metric tensor in the form
+\begin{equation*}\archiveformula{g_{i i} = e_{i} e^{2 F_{i}}, \quad e_{0} = 1, \quad e_{\alpha} = - 1.}\end{equation*}
+
+The calculation according to formula \eqref{eq:92.4} gives the following expressions for the nonzero components of the curvature tensor:
+\begin{equation*}\archiveformula{\begin{array}{r l} & {R_{\mathrm{llk}} = e_{l} e^{2 F_{l}} [ F_{l, k} F_{k - i} + F_{i, k} F_{l, i} - F_{l, i} F_{l, k} - F_{i, i, k} ], i \neq k \neq l;} \\ & {R_{\mathrm{lii}} = e_{l} e^{2 F_{l}} (F_{l, i} F_{l, i} - F_{l, i}^{2} - F_{l, i, i}) + e_{i} e^{2 F_{i}} (F_{l, l} F_{i, l} - F_{i, l}^{2} - F_{i, l, l}) -} \\ & {- e_{l} e^{2 F_{l}} \sum_{m \neq i, l} e_{i} e_{m} e^{2 (F_{i} - F_{m})} F_{i, m} F_{l, m}, i \neq l.} \end{array}}\end{equation*}
+
+(no summation over repeated indices!). The subscripts preceded by a comma denote ordinary differentiation with respect to the corresponding coordinate.
+
+Contracting the curvature tensor on two indices, we obtain:
+\begin{equation*}\archiveformula{\begin{array}{l} R_{i k} = \sum_{l \neq i, k} (F_{l, k} F_{k, i} + F_{i, k} F_{l, i} - F_{l, i} F_{l, k} - F_{l, i, k}), i \neq k; \\ R_{i l} = \sum_{l \neq i} [ F_{i, i} F_{l, i} - F_{i, i}^{2} - F_{l, i, i} + e_{i} e_{i} e^{2 (F_{i} - F_{l})} (F_{l, l} F_{i, l} - F_{i, l}^{2} - F_{i, l, l} - F_{i, l} \sum_{m \neq i, l} F_{m, l}) ]. \end{array}}\end{equation*}
+
+3. Consider the possible types of canonical forms of the curvature tensor when \(R_{ik} = 0\).
+
+\noindent \textbf{Solution:} We shall assume that the metric at the given point in four-dimensional space has been brought to galilean form. We write the set of twenty independent components of the tensor \(R_{iklm}\) as a collection of three three-dimensional tensors defined as follows:
+\begin{equation*}\archiveformula{A_{\alpha \beta} = R_{0 \alpha 0 \beta}, \quad C_{\alpha \beta} = \frac{1}{4} e_{\alpha \gamma \delta} e_{\beta \lambda \mu} R_{\gamma \delta \lambda \mu}, \quad B_{\alpha \beta} = \frac{1}{2} e_{\alpha \gamma \delta} R_{0 \beta \gamma \delta}}\tag{1}\end{equation*}
+
+\((e_{\alpha\beta\gamma}\) is the unit antisymmetric tensor; since the three-dimensional metric is cartesian, there is no need to deal with the difference between upper and lower indices in the summation). The tensors \(A_{\alpha\beta}\) and \(C_{\alpha\beta}\) are symmetric by definition; the tensor \(B_{\alpha\beta}\) is asymmetric, while its trace is zero because of \eqref{eq:92.16}. According to the definitions (1) we have, for example,
+\begin{equation*}\archiveformula{B_{11} = R_{0123}, \quad B_{12} = R_{0131}, \quad B_{13} = R_{0112}, \quad C_{11} = R_{2323}, \dots}\end{equation*}
+
+It is easy to see that the conditions \(R_{km} = g^{ll}R_{tklm} = 0\) are equivalent to the following relations between the components of the tensors (1):
+\begin{equation*}\archiveformula{A_{\alpha \alpha} = 0, \quad B_{\alpha \beta} = B_{\beta \alpha}, \quad A_{\alpha \beta} = - C_{\alpha \beta}.}\tag{2}\end{equation*}
+
+We also introduce the symmetric complex tensor
+\begin{equation*}\archiveformula{D_{\alpha \beta} = \frac{1}{2} (A_{\alpha \beta} + 2 i B_{\alpha \beta} - C_{\alpha \beta}) = A_{\alpha \beta} + i B_{\alpha \beta}.}\tag{3}\end{equation*}
+
+This combining of the two real three-dimensional tensors \(A_{\alpha \beta}\) and \(B_{\alpha \beta}\) into one complex tensor corresponds precisely to the combination (in \hyperref[sec:25]{\S~25}) of the two vectors \(\mathbf{E}\) and \(\mathbf{H}\) into the complex vector \(\mathbf{F}\), while the resulting relation between \(D_{\alpha \beta}\) and the four-tensor \(R_{iklm}\) corresponds to the relation between \(\mathbf{F}\) and the four-tensor \(F_{ik}\). It then follows that four-dimensional transformations of the tensor \(R_{iklm}\) are equivalent to three-dimensional complex rotations carried out on the tensor \(D_{\alpha \beta}\).
+
+With respect to these rotations one can define eigenvalues \(\lambda = \lambda' + i\lambda''\) and eigenvectors \(n_{\alpha}\) (complex, in general) as solutions of the system of equations
+\begin{equation*}\archiveformula{D_{\alpha \beta} n_{\beta} = \lambda n_{\alpha}.}\tag{4}\end{equation*}
+
+% Source PDF p. 277
+The quantities \(\lambda\) are the invariants of the curvature tensor. Since the trace \(D_{\alpha \alpha} = 0\), the sum of the roots of equation (4) is zero:
+\begin{equation*}\archiveformula{\lambda^{(1)} + \lambda^{(2)} + \lambda^{(3)} = 0.}\end{equation*}
+
+Depending on the number of independent eigenvectors \(n_{\alpha}\), we arrive at the following classification of possible cases of reduction of the curvature tensor to the canonical Petrov types I-III.
+
+(I) There are three independent eigenvectors. Then their squares \(n_{\alpha}n^{\alpha}\) are different from zero and by a suitable rotation we can bring the tensor \(D_{\alpha \beta}\), and with it \(A_{\alpha \beta}\) and \(B_{\alpha \beta}\), to diagonal form:
+\begin{equation*}\archiveformula{A_{\alpha \beta} = \left( \begin{array}{c c c} \lambda^{(1)^{\prime}} & 0 & 0 \\ 0 & \lambda^{(2)^{\prime}} & 0 \\ 0 & 0 & - \lambda^{(1)^{\prime}} - \lambda^{(2)^{\prime}} \end{array} \right), \quad B_{\alpha \beta} = \left( \begin{array}{c c c} \lambda^{(1)^{\prime \prime}} & 0 & 0 \\ 0 & \lambda^{(2)^{\prime \prime}} & 0 \\ 0 & 0 & - \lambda^{(1)^{\prime \prime}} - \lambda^{(2)^{\prime \prime}} \end{array} \right) \quad .}\tag{I}\end{equation*}
+
+In this case the curvature tensor has four independent invariants.†
+
+The complex invariants \(\lambda^{(1)},\lambda^{(2)}\) are expressed algebraically in terms of the complex scalars
+\begin{equation*}\archiveformula{\begin{array}{l} I_{1} = \frac{1}{48} (R_{i k l m} R^{i k l m} - i R_{i k l m} \stackrel {*} {R}^{i k l m}), \\ I_{2} = \frac{1}{96} (R_{i k l m} R^{l m p r} R_{p r}^{i k} + i R_{i k l m} R^{l m p r} \stackrel {*} {R}_{p r}^{i k}), \end{array}}\end{equation*}
+where the asterisk over a symbol denotes the dual tensor:
+\begin{equation*}\archiveformula{\stackrel {*} {R}_{i k l m} = \frac{1}{2} E_{i k p r} R^{p r}_{l m}.}\end{equation*}
+
+Calculating \(I_{1}\) and \(I_{2}\) using (I), we obtain:
+\begin{equation*}\archiveformula{I_{1} = \frac{1}{3} (\lambda^{(1) 2} + \lambda^{(2) 2} + \lambda^{(3) 2}), \quad I_{2} = \frac{1}{2} \lambda^{(1)} \lambda^{(2)} (\lambda^{(1)} + \lambda^{(2)}).}\tag{5}\end{equation*}
+
+These formulas enable us to calculate \(\lambda^{(1)}\), \(\lambda^{(2)}\) starting from the values of \(R_{iklm}\) in any reference system.
+
+(II) There are two independent eigenvectors. The square of one of them is then equal to zero, so that it cannot be chosen as the direction of one of the coordinate axes. One can, however, take it to lie in the \(x^{1}\), \(x^{2}\) plane; then \(n_{2}=in_{1}\), \(n_{3}=0\). The corresponding equations (4) give:
+\begin{equation*}\archiveformula{D_{11} + i D_{12} = \lambda , \quad D_{22} - i D_{12} = \lambda ,}\end{equation*}
+so that
+\begin{equation*}\archiveformula{D_{11} = \lambda - i \mu , \quad D_{22} = \lambda + i \mu , \quad D_{12} = \mu .}\end{equation*}
+
+The complex quantity \(\lambda = \lambda' + i\lambda''\) is a scalar and cannot be changed. But the quantity \(\mu\) can be given any nonzero value by a suitable complex rotation; we can therefore, without loss of generality, assume it to be real. As a result we get the following canonical type for the real tensors \(A_{\alpha \beta}\) and \(B_{\alpha \beta}\):
+\begin{equation*}\archiveformula{A_{\alpha \beta} = \left( \begin{array}{c c c} \lambda^{\prime} & \mu & 0 \\ \mu & \lambda^{\prime} & 0 \\ 0 & 0 & - 2 \lambda^{\prime} \end{array} \right), \quad B_{\alpha \beta} = \left( \begin{array}{c c c} \lambda^{\prime \prime} - \mu & 0 & 0 \\ 0 & \lambda^{\prime \prime} + \mu & 0 \\ 0 & 0 & - 2 \lambda^{\prime \prime} \end{array} \right).}\tag{II}\end{equation*}
+
+In this case there are just two invariants \(\lambda'\) and \(\lambda''\). Then, in accordance with (5), \(I_1 = \lambda^2\), \(I_2 = \lambda^3\), so that \(I_1^3 = I_2^2\).
+
+(III) There is just one eigenvector, and its square is zero. All the eigenvalues \(\lambda\) are then identical and consequently equal to zero. The solutions of equations (4) can be brought to the form \(D_{11} = D_{22} = D_{12} = 0\), \(D_{13} = \mu\), \(D_{23} = i\mu\), so that
+\begin{equation*}\archiveformula{A_{\alpha \beta} = \left( \begin{array}{c c c} 0 & 0 & \mu \\ 0 & 0 & 0 \\ \mu & 0 & 0 \end{array} \right), \quad B_{\alpha \beta} = \left( \begin{array}{c c c} 0 & 0 & 0 \\ 0 & 0 & \mu \\ 0 & \mu & 0 \end{array} \right).}\tag{III}\end{equation*}
+
+In this case the curvature tensor has no invariants at all and we have a peculiar situation: the four-space is curved, but there are no invariants which could be used as a measure of its curvature. (The same situation occurs in the degenerate case (II) when \(\lambda' = \lambda'' = 0\); this case is called type N.)
+
+† The degenerate case when \(\lambda^{(1)'} = \lambda^{(2)'}\), \(\lambda^{(1)''} = \lambda^{(2)''}\) is called Type D in the literature.

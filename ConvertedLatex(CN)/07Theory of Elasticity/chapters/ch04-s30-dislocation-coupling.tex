@@ -1,0 +1,76 @@
+\setcounter{section}{29}\section{相互作用位错的分布}\label{sec:30}
+
+% Source PDF p. 154
+我们考虑在同一个滑移面上分布有大量平行的相同直线位错的总体情形，并推导出决定其平衡分布的方程. 令 \(z\) 轴平行于位错， \(xz\) 平面与滑移平面重合.
+
+出于确定性的要求,我们假定位错的伯格斯矢量的指向沿 x 轴.此时作用在滑移面单位长度位错上的力等于 \(b\sigma_{xy}\),其中 \(\sigma_{xy}\) 为位错所在处的应力.
+
+一个直线位错所产生并作用于另一个位错的应力, 以反比于二者之间距离的方式减小. 因此处于 \(x'\) 点的位错在 \(x\) 点产生的应力具有 \(bD / (x - x')\) 的形式, 其中 \(D\) 为具有晶体弹性模量数量级的常数. 可以证明, 此常数 \(D > 0\), 亦即处于同一滑移面的两个同样的位错相互排斥 (对于各向同性介质, 已在 \hyperref[sec:28]{\S~28} 习题3 中作出证明).
+
+我们采用 \(\rho(x)\) 表示分布在 x 轴上线段 \((a_{1}, a_{2})\) 内的位错的线密度， \(\rho(x) \, dx\) 为穿过 dx 区间上各点的位错的伯格斯矢量之和。此时，所有位错在 x 轴的 x 点上产生的总应力可表示为积分形式：
+\begin{equation*}\archiveformula{\sigma_{x y} = - D \int_{a_{1}}^{a_{2}} \frac{\rho (\xi) \mathrm{d} \xi}{\xi - x}.}\tag{30.1}\label{eq:30.1}\end{equation*}
+
+对于处于线段 \((a_{1}, a_{2})\) 内部的任一点，应当将这个积分理解为主值，以便消去毫无物理意义的位错的自作用.
+
+如果在 \(xy\) 平面还存在由外载荷产生的平面应力场 \(\sigma_{xy}^{(e)}(x,y)\) ，则每一个位错将受到力 \(b(\sigma_{xy} + p(x))\) 的作用，这里为了简洁，我们记 \(p(x) = \sigma_{xy}^{(e)}(x,0)\). 平衡条件归结为此力为零： \(\sigma_{xy} + p = 0\) ，也就是
+\begin{equation*}\archiveformula{\mathrm{P} \int_{a_{1}}^{a_{2}} \frac{\rho (\xi) \mathrm{d} \xi}{\xi - x} = \frac{p (x)}{D} \equiv \omega (x),}\tag{30.2}\label{eq:30.2}\end{equation*}
+这里 P 表示主值积分. 上式便是确定平衡分布 \(\rho(x)\) 的积分方程. 就方程类别而言, 它属于具有柯西型积分核的奇异积分方程.
+
+对这种方程的求解,可转化为以以下方式表述的复变函数理论问题.
+
+令 \(\Omega(z)\) 为在具有割线 \((a_{1}, a_{2})\) 的复平面 \(z\) 上以积分
+\begin{equation*}\archiveformula{\Omega (z) = \int_{a_{1}}^{a_{2}} \frac{\rho (\xi) \mathrm{d} \xi}{\xi - z}}\tag{30.3}\label{eq:30.3}\end{equation*}
+
+% Source PDF p. 155
+定义的函数. 用 \(\Omega^{+}(x)\) 和 \(\Omega^{-}(x)\) 表示 \(\Omega(z)\) 在割线上岸和下岸的极限值, 它们分别等于以一无限小半圆在割线上方或下方绕过 \(z = x\) 点的沿割线 \((a_{1}, a_{2})\) 所取的积分, 亦即
+\begin{equation*}\archiveformula{\Omega^{\pm} (x) = \mathrm{P} \int_{a_{1}}^{a_{2}} \frac{\rho (\xi) \mathrm{d} \xi}{\xi - x} \pm \mathrm{i} \pi \rho (x).}\tag{30.4}\label{eq:30.4}\end{equation*}
+
+如果 \(\rho(\xi)\) 满足方程\eqref{eq:30.2}，则积分主值等于 \(\omega(x)\) ，于是我们有
+\begin{equation*}\archiveformula{\Omega^{+} (x) + \Omega^{-} (x) = 2 \omega (x),}\tag{30.5}\label{eq:30.5}\end{equation*}
+\begin{equation*}\archiveformula{\Omega^{+} (x) - \Omega^{-} (x) = 2 \mathrm{i} \pi \rho (x).}\tag{30.6}\label{eq:30.6}\end{equation*}
+
+这样一来，解方程\eqref{eq:30.2}就等价于寻求具有式\eqref{eq:30.5}性质的解析函数 \(\Omega(z)\) 的问题，之后按照式\eqref{eq:30.6}即可确定 \(\rho(x)\). 此时，由所研究问题的物理条件还要求 \(\Omega(\infty) = 0\) ，这个条件来源于在远离位错系统的地方（即 \(x \to \pm \infty\) ）应力 \(\sigma_{xy}\) 应该趋于零（按照定义\eqref{eq:30.3}，在线段 \((a_1, a_2)\) 之外， \(\sigma_{xy}(x) = -D\Omega(x)\) ).
+
+我们先来研究这样一种情况,此时不存在外应力 \((p(x)\equiv0)\),而位错在线段 \((a_{1},a_{2})\) 两端被某些障碍物(晶格缺陷)所阻滞.当 \(\omega(x)=0\) 时,由式\eqref{eq:30.5}有 \(\Omega^{+}(x)=-\Omega^{-}(x)\),亦即,当绕过 \(a_{1},a_{2}\) 两点中的每一点时,函数 \(\Omega(z)\) 应该变号.满足这个条件的任意函数具有以下形式:
+\begin{equation*}\archiveformula{\Omega (z) = \frac{P (z)}{\sqrt{\left(a_{2} - z\right) \left(z - a_{1}\right)}},}\tag{30.7}\label{eq:30.7}\end{equation*}
+其中 \(P(z)\) 为多项式. 条件 \(\Omega(\infty) = 0\) 将这个多项式最后确定为 \(P(z) = 1\) (准确到任意常系数), 这样
+\begin{equation*}\archiveformula{\Omega (z) = \frac{1}{\sqrt{(a_{2} - z) (z - a_{1})}}.}\tag{30.8}\label{eq:30.8}\end{equation*}
+
+根据式\eqref{eq:30.6}，所求函数 \(\rho(x)\) 也有同样的形式. 根据条件
+\begin{equation*}\archiveformula{\int_{a_{1}}^{a_{2}} \rho (\xi) \mathrm{d} \xi = B}\tag{30.9}\label{eq:30.9}\end{equation*}
+
+(B 为所有位错的伯格斯矢量之和) 确定函数 \(\rho(x)\) 中的系数后, 我们得到
+\begin{equation*}\archiveformula{\rho (x) = \frac{B}{\pi \sqrt{\left(a_{2} - x\right) \left(x - a_{1}\right)}}.}\tag{30.10}\label{eq:30.10}\end{equation*}
+由此我们知道，位错以反比于到达其距离的平方根的密度向线段边界的障碍物塞积. 线段 \((a_{1}, a_{2})\) 之外的应力在接近 \(a_{1}\) 或 \(a_{2}\) 时也以同样的规律增长，例如，当 \(x > a_{2}\) 时，
+\begin{equation*}\archiveformula{\sigma_{x y} \approx \frac{B D}{\sqrt{\left(x - a_{2}\right) \left(a_{2} - a_{1}\right)}}.}\end{equation*}
+
+换言之,位错在边界附近的塞积导致了边界另一侧的应力集中.
+
+现在我们假定在同样条件下(在线段两端存在障碍物)也存在外应力场\(p(x)\). 我们用 \(\Omega_0(z)\) 表示形如式\eqref{eq:30.7}的函数, 并将等式\eqref{eq:30.5}改写(将等式除以 \(\Omega_0^+ = -\Omega_0^-\) ) 为
+% Source PDF p. 156
+\begin{equation*}\archiveformula{\frac{\Omega^{+} (x)}{\Omega_{0}^{+} (x)} - \frac{\Omega^{-} (x)}{\Omega_{0}^{-} (x)} = \frac{2 \omega (x)}{\Omega_{0}^{+} (x)}.}\end{equation*}
+
+将这个等式与式\eqref{eq:30.6}比较,我们得出以下结论:
+\begin{equation*}\archiveformula{\frac{\Omega (z)}{\Omega_{0} (z)} = \frac{1}{\mathrm{i} \pi} \int_{a_{1}}^{a_{2}} \frac{\omega (\xi)}{\Omega_{0}^{+} (\xi)} \frac{\mathrm{d} \xi}{\xi - z} + \mathrm{i} \pi P (z),}\tag{30.11}\label{eq:30.11}\end{equation*}
+其中 \(P(z)\) 为多项式. 选取函数\eqref{eq:30.8}作为 \(\Omega_0(z)\), 并置 \(P(z) = C\) ( \(C\) 为常数), 我们得到满足条件 \(\Omega(\infty) = 0\) 的解. 由此, 根据公式\eqref{eq:30.6}寻得待求函数 \(\rho(x)\) 为
+\begin{equation*}\archiveformula{\begin{array}{l} \rho (x) = - \frac{1}{\pi^{2} \sqrt{\left(a_{2} - x\right) \left(x - a_{1}\right)}} \mathrm{P} \int_{a_{1}}^{a_{2}} \omega (\xi) \sqrt{\left(a_{2} - \xi\right) \left(\xi - a_{1}\right)} \frac{\mathrm{d} \xi}{\xi - x} + \\ + \frac{C}{\sqrt{\left(a_{2} - x\right) \left(x - a_{1}\right)}}, \end{array}}\tag{30.12}\label{eq:30.12}\end{equation*}
+其中常数 \(C\) 由条件\eqref{eq:30.9}确定. 当 \(x \to a_2\) 时, 此处 \(\rho(x)\) 依照 \((a_2 - x)^{-1/2}\) 的规律增长 \((x \to a_1\) 时也有类似规律), 而在障碍物的另一侧出现同样的应力集中.
+
+如果只在一端存在障碍物（比如说在 \(a_2\) 点），那么所求的解应当满足包括 \(x = a_1\) 点在内的所有 \(x < a_2\) 的点上应力有限的条件，此时 \(a_1\) 的位置事先并不知道，需要由问题的解来确定。就函数 \(\Omega(z)\) 而言，这表示 \(\Omega(a_1)\) 必须是有限的。如果选取与式\eqref{eq:30.7}有关的函数
+\begin{equation*}\archiveformula{\sqrt{\frac{z - a_{1}}{a_{2} - z}}}\end{equation*}
+为 \(\Omega_0(z)\), 并在式 \eqref{eq:30.11} 中令 \(P(z) = 0\), 则满足这一条件 (同时也满足条件 \(\Omega(\infty) = 0\) ) 的函数可由同样的公式 \eqref{eq:30.11} 求得. 结果我们得到
+\begin{equation*}\archiveformula{\rho (x) = - \frac{1}{\pi^{2}} \sqrt{\frac{x - a_{1}}{a_{2} - x}} \mathrm{P} \int_{a_{1}}^{a_{2}} \sqrt{\frac{a_{2} - \xi}{\xi - a_{1}}} \frac{\omega (\xi)}{\xi - x} \mathrm{d} \xi .}\tag{30.13}\label{eq:30.13}\end{equation*}
+
+当 \(x \to a_1\) 时, \(\rho(x)\) 以 \(\sqrt{x - a_1}\) 的方式趋于零. 在点 \(a_1\) 的另一侧, 总应力 \(\sigma_{xy}(x) + p(x)\) 也以同样的规律趋于零.
+
+最后,令线段两端均无障碍,且位错仅由外应力 \(p(x)\) 约束.将
+\begin{equation*}\archiveformula{\Omega_{0} (z) = \sqrt{(a_{2} - z) (z - a_{1})}, \quad P (z) = 0}\end{equation*}
+
+代入式\eqref{eq:30.11}后,我们得到相应的 \(\Omega(z)\). 但此时条件 \(\Omega(\infty)=0\) 要求满足另一附加补充条件:在式\eqref{eq:30.11}中取 \(z\to\infty\) 的极限,我们得到
+\begin{equation*}\archiveformula{\int_{a_{1}}^{a_{2}} \frac{\omega (\xi) \mathrm{d} \xi}{\sqrt{(a_{2} - \xi) (\xi - a_{1})}} = 0.}\tag{30.14}\label{eq:30.14}\end{equation*}
+
+% Source PDF p. 157
+待求函数 \(\rho (x)\) 由公式
+\begin{equation*}\archiveformula{\rho (x) = - \frac{1}{\pi^{2}} \sqrt{\left(a_{2} - x\right) \left(x - a_{1}\right)} \mathrm{P} \int_{a_{1}}^{a_{2}} \frac{\omega (\xi)}{\sqrt{\left(a_{2} - \xi\right) \left(\xi - a_{1}\right)}} \frac{\mathrm{d} \xi}{\xi - x}}\tag{30.15}\label{eq:30.15}\end{equation*}
+
+给出,线段两端点 \(a_{1}, a_{2}\) 的坐标则由条件\eqref{eq:30.9}和\eqref{eq:30.14}确定.

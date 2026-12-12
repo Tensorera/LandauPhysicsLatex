@@ -1,0 +1,106 @@
+\archiveheading{附录 弹性介质中裂缝的平衡}
+
+% Source PDF p. 157
+裂缝的平衡在一系列弹性力学问题中带有显著的独特性. 从理论的观点看, 裂缝是弹性介质中的一种空腔, 当介质中存在应力时这个空腔存在, 而当载荷撤去后它即会闭合. 裂缝的形状和大小显著地依赖于作用于其上的应力. 因此这个问题数学上的特殊性在于所要求解问题的边界条件给在一个表面上, 而这个表面一开始我们并不知道, 它本身要由问题的求解结果来确定.\footnote{此处讨论的裂缝的定量理论是由 \(Γ\). И. Баренблатт(1959) 提出的.}
+
+我们考察各向同性介质中的一条裂缝，裂缝在 \(z\) 方向上均匀、长度无限且处于平面应力场 \(\sigma_{ik}^{(e)}(x,y)\) 中. 换句话说，这是一个二维弹性理论问题. 我们假定应力关于裂缝截面的中心对称. 于是裂缝的截面的轮廓线也是对称的（见图A1）. 令截面轮廓线的长度为 \(2L\) ，且其宽度是随 \(x\) 变化的 \(h(x)\) ，由于裂缝是对称的，故 \(h(-x) = h(x)\).
+
+\archivenote{* 1965年出版的本书俄文第三版新增了位错一章，其中含有题为“弹性介质中裂缝的平衡”一节。但在以后的俄文第四、第五两版(1987,2004)中这一节不知为何被删去了。奇怪的是，经栗弗希兹本人作序的本书英文修订第三版(1986)中仍然保留了这一节，以后的英文版虽根据俄文新版做过多次修正，仍一直保留这一节。鉴于这一节无论在物理内容和数学处理方法上都较为独特，且从未有过中文译文，为利于有兴趣的读者参考，我们根据俄文第三版和英文第三版将此节译出，作为第四章的附录。——译者注}
+
+% Source PDF p. 158
+\archiveimage{0.472}{p0158-2929.jpg}\archivecaption{图A1}
+
+假设裂缝很窄 \((h \ll L)\). 于是裂缝表面的边界条件可应用于 \(x\) 轴的相应线段上. 这样一来, 裂缝就可以看作是 \(xy\) 平面内的一条间断线, 在这条线上位移的法向分量 \(u_y = \pm \frac{1}{2} h\) 是不连续的.
+
+我们引入另一个未知函数 \(\rho(x)\) 代替 \(h(x)\), 这个函数的定义由以下公式给出:
+\begin{equation*}\archiveformula{h (x) = \int_{x}^{L} \rho (x) \mathrm{d} x, \quad \rho (- x) = - \rho (x).}\tag{A1}\end{equation*}
+
+可以方便地将函数 \(\rho(x)\) 纯形式地解释为在 \(x\) 轴上连续分布的直线位错（沿 \(z\) 轴）的密度，这些位错的伯格斯矢量平行于 \(y\) 轴\footnote{正因为如此,我们才把裂缝理论放在位错一章来讨论,尽管从物理上看,裂缝理论讲的是与位错完全不同的物理现象.}. 在 \hyperref[sec:27]{\S~27} 中已经指出，可以把位错线看作其上位移 \(u\) 经受跃变 \(b\) 的间断表面的边缘线. 在式(A1)的表示中，可将法向位移在 \(x\) 点的跃变 \(h\) 视为通过这点右侧的所有位错的伯格斯矢量之和. 等式 \(\rho(-x) = -\rho(x)\) 则意味着在点 \(x = 0\) 左侧和右侧的位错带有相反的符号.
+
+在这样的表示下, 可以立即写出 \(x\) 轴上正应力 \(\sigma_{yy}\) 的表达式. 这些应力由两部分相加而成, 第一部分是外载荷产生的应力 \(\sigma_{yy}^{(e)}(x,0)\) (可将之简记为 \(p(x)\) ), 另一部分是由裂缝的形变形成的应力 \(\sigma_{yy}^{(cr)}(x)\). 将第二部分应力看作是由分布在线段 \((-L,L)\) 上的位错形成的, 类似于式\eqref{eq:30.1}, 我们得到
+\begin{equation*}\archiveformula{\sigma_{\gamma \gamma}^{(\mathrm{cr})} (x) = - D \int_{- L}^{L} \frac{\rho (\xi)}{\xi - x} \mathrm{d} \xi .}\tag{A2}\end{equation*}
+
+对于处在线段 \((-L, L)\) 上的点，以上积分应理解为主值积分。对于各向同性
+
+% Source PDF p. 159
+介质，
+\begin{equation*}\archiveformula{D = \frac{\mu}{2 \pi (1 - \sigma)} = \frac{E}{4 \pi (1 - \sigma^{2})}}\tag{A3}\end{equation*}
+
+(参见 \hyperref[sec:28]{\S~28} 习题3). 这些位错在各向同性介质中形成的应力 \(\sigma_{xy}\) 在 \(x\) 轴上为零.
+
+如上所述，与 \(x\) 轴上相应线段对应的裂缝自由表面上的边界条件要求法向应力 \(\sigma_{yy} = \sigma_{yy}^{(cr)} + p(x)\) 为零. 然而，由于以下情形，必须将这个条件进一步精确化.
+
+我们假设(它将由所得结果证实)裂缝两岸在裂缝边缘处弥合得相当光滑,以至于在边缘附近两个表面靠近到很小的距离上.在这种条件下,有必要考虑两表面间的分子吸引力,众所周知,这种吸引力的作用距离 \(r_{0}\) 比原子间距离大,因此在靠近裂缝边缘的 \(h\leqslant r_{0}\) 的狭小区域内,这种力将会起到重要作用(我们将这个区域长度的数量级记为d,下面将给出对它的估计).
+
+令 \(G\) 为裂缝单位面积表面上的分子聚合力, 它依赖于表面间距离 \(h^{①}\). 计及这些力后, 边界条件可重写为
+\begin{equation*}\archiveformula{\sigma_{y y}^{(\mathrm{cr})} + p (x) - G = 0.}\tag{A4}\end{equation*}
+
+自然可以假定,在靠近边缘的区域内,裂缝的形状是由聚合力的特征确定的,与施加在物体上的外载荷无关.因此在由外力 \(p(x)\) 确定裂缝主要部分的形状时,G为一不依赖于 \(p(x)\) 的已知函数 \(G(x)\) (当然只在d的范围内,因为G仅在这个范围内才是重要的).
+
+将(A2)中的 \(\sigma_{yy}^{(cr)}(x)\) 代入(A4)，于是我们得到如下形式的 \(\rho(x)\) 的积分方程：
+\begin{equation*}\archiveformula{\mathrm{P} \int_{- L}^{L} \frac{\rho (\xi) \mathrm{d} \xi}{\xi - x} = \frac{1}{D} p (x) - \frac{1}{D} G (x) \equiv \omega (x).}\tag{A5}\end{equation*}
+
+由于裂缝的边缘并未固定,其上所受应力应当是有限的.这表明,我们在求解积分方程(A5)时仅需处理\hyperref[sec:30]{\S~30}中讨论过的最后一种情况,其结果已由公式\eqref{eq:30.15}给出.若坐标原点选在线段 \((-L,L)\) 的中点,则该公式形为
+\begin{equation*}\archiveformula{\rho (x) = - \frac{1}{\pi^{2}} \sqrt{L^{2} - x^{2}} P \int_{- L}^{L} \frac{\omega (\xi)}{\sqrt{L^{2} - x^{2}}} \frac{\mathrm{d} \xi}{\xi - x}.}\tag{A6}\end{equation*}
+
+此时这个解应当满足条件\eqref{eq:30.14}，该条件的形式现在应为
+\begin{equation*}\archiveformula{\int_{0}^{L} \frac{p (x) \mathrm{d} x}{\sqrt{L^{2} - x^{2}}} - \int_{0}^{L} \frac{G (x) \mathrm{d} x}{\sqrt{L^{2} - x^{2}}} = 0}\tag{A7}\end{equation*}
+
+(利用问题的对称性,上式中我们将在线段 \((-L,L)\) 上的积分化为了从0到L的积分).由于 \(G(x)\) 仅在 \(L-x\sim d\) 的区域内不为零,故在上式的第二项积分中可令 \(L^2 - x^2 \cong 2L(L - x)\) ，于是条件(A7)的形式变为
+
+\archivenote{① 在宏观理论中, 函数 \(G(x)\) 是随 \(L - x\) 减小而光滑增长的函数, 在裂缝边缘这个函数达到其极大值.}
+
+% Source PDF p. 160
+\begin{equation*}\archiveformula{\int_{0}^{L} \frac{p (x) \mathrm{d} x}{\sqrt{L^{2} - x^{2}}} = \frac{M}{\sqrt{2 L}},}\tag{A8}\end{equation*}
+式中我们用 \(M\) 表示与介质材料有关的常量
+\begin{equation*}\archiveformula{M = \int_{0}^{d} \frac{G (\xi) \mathrm{d} \xi}{\sqrt{\xi}}.}\tag{A9}\end{equation*}
+
+这个常量可通过物体的普通宏观特征量,亦即其弹性模量 E 和表面张力系数 \(\alpha\) 表示,今后我们将会看到,此一关系的表达式为
+\begin{equation*}\archiveformula{M = \sqrt{\frac{\pi \alpha E}{1 - \sigma^{2}}}.}\tag{A10}\end{equation*}
+
+方程(A8)可由给定应力分布 \(p(x)\) 确定裂缝长度 \(2L\). 例如, 对于施加在裂缝两侧中心的集中力 \(f(p(x) = f\delta(x))\) 拉开的裂缝, 我们求得
+\begin{equation*}\archiveformula{2 L = \frac{f^{2}}{M^{2}} = \frac{f^{2} (1 - \sigma^{2})}{\pi \alpha E}.}\tag{A11}\end{equation*}
+
+然而我们应当注意,并非所有的应力分布 \(p(x)\) 都可能给出裂缝的稳定平衡.例如,对于均匀拉伸应力 \(p(x)=\mathrm{const}\equiv p_{0}\),由式(A8)可得
+\begin{equation*}\archiveformula{2 L = \frac{4 M^{2}}{\pi^{2} p_{0}^{2}} = \frac{4 \alpha E}{\pi (1 - \sigma^{2}) p_{0}^{2}}.}\tag{A12}\end{equation*}
+
+这一依赖关系的特性( \(p_0\) 增大时 \(L\) 减小)表明裂缝处于不稳定状态. 由式(A12)确定的 \(L\) 值对应于不稳定平衡并给出裂缝的“临界”长度: 更长的裂缝会任意增大, 更短的裂缝则会自动“闭合”(这个结果是 A. A. Griffith (1920) 首先得到的).
+
+我们现在来研究裂缝的轮廓线. 当 \(L - x \leqslant d\) 时, 在式 (A6) 的积分中起主要作用的是 \(L - \xi \sim d\) 的区域, 在这个区域内 \(\omega(\xi) \cong -D(\xi)/D\). 此时积分可用其在 \(x \to L\) 的极限值代替\footnote{为了得到极限值,我们首先必须将(A6)中的积分分为两个分别以 \(\omega (\xi) - \omega (L)\) 和 \(\omega (L)\) 为分子的积分,第二个积分对极限值无贡献.}, 故得 \(\rho = \text{const} \sqrt{L - x}\), 由此,
+\begin{equation*}\archiveformula{h (x) = \operatorname{const} (L - x)^{3 / 2} \quad (L - x \sim d).}\tag{A13}\end{equation*}
+
+我们看到,在裂缝两边的端区 d 内,裂缝确实是以相当光滑的方式弥合的.式(A13)中的常系数值与分子聚合力的性质有关,它不可能通过通常的宏观参量表示\footnote{式(A13)系数估计值的数量级为 \(\sqrt{a / d}\), 即 \(\mathrm{const} \sim \sqrt{a / d}\), 其中 \(a\) 为原子尺度 (利用 \(\alpha \sim aE, M \sim E\sqrt{a}\) ). 对 \(d\) 的长度的估计可由条件 \(h(d) \sim r_0\) 得到, 故 \(d \sim r_0^2 / a \gg r_0\). 应当指出, 实际上所要求的不等式仅在很小的范围内才满足, 故所求得的裂缝末端的“鸟嘴”不应当看作是准确解.}.
+
+在裂缝轮廓线离其端点更远的 \(d \ll L - x \ll L\) 范围内，区域 \(L - \xi \sim d\) 重又在
+
+% Source PDF p. 161
+式(A6)的积分中起主要作用.除令 \(L^2 -\xi^2\cong 2L(L - \xi)\) 和 \(L^2 -x^2\cong 2L(L - x)\) 外，此处我们可使用代换 \(\xi -x\cong L - x.\) 结果得到
+\begin{equation*}\archiveformula{\rho = \frac{M}{\pi^{2} D \sqrt{L - x}},}\end{equation*}
+其中 M 与式(A9)和(A10)中的常量相同. 由此得到
+\begin{equation*}\archiveformula{h (x) = \frac{2 M}{\pi^{2} D} \sqrt{L - x} (d \ll L - x \ll L).}\tag{A14}\end{equation*}
+由此，裂缝轮廓线的末段在 \(L - x \ll L\) 的整个区域内与所施加的外力无关（因此也与裂缝长度无关）；当 \(L - x \gg d\) 时，轮廓线由式(A14)给出；而当 \(L - x \sim d\) 时，轮廓线具有由式(A13)表示的无限尖锐的“鸟嘴”形状(见图A2). 其余部分的裂缝形状则依赖于所施加的力.
+
+如此一来,如果将聚合力作用半径 \(r_{0}\) 数量级范围内的细节忽略不计,则整条裂缝就具有一条端点被抛物线(A14)光滑了的匀整的轮廓线,同时这条轮廓线是借助于通常的宏观参量完全由外加作用力确定的.但是,实际上出现的端部小( \(\sim d\) )“鸟嘴”具有根本性的意义,正是它们保证了应力在裂缝端部取有限值.
+
+裂缝在 \(x\) 轴延长线上产生的应力由方程(A2)确定.在 \(d \ll x - L \ll L\) 的 \(x - L\) 距离处\footnote{这个积分很容易算出,但如果考虑到 \hyperref[sec:30]{\S~30} 结论中所述的 \(x < L\) 时函数 \(\rho(x)\) 与 \(x > L\) 时 \(\sigma_{\gamma \gamma}^{(\mathrm{er})}\) 间的明显联系,完全不必计算这个积分.}：
+
+\archiveimage{0.320}{p0161-0007.jpg}
+
+\begin{equation*}\archiveformula{\sigma_{y y} \cong \sigma_{y y}^{(\mathrm{er})} \cong \frac{M}{\pi \sqrt{x - L}}.}\tag{A15}\end{equation*}
+
+图A2
+
+在接近裂缝边缘时,应力以这一规律一直增长到距离 \(x - L \sim d\) 处,之后 \(\sigma_{yy}\) 在 x = L 点降为零.
+
+余下的问题是推导前面已经用到的联系常量 M 与宏观物理量的公式 (A10). 为此, 我们通过在长度 L 变化时令自由能的变分为零, 写出总自由能取极小值的条件.
+
+首先,当裂缝长度增加 \(\delta L\) 时裂缝的两个自由表面的表面能增加 \(\delta F_{surf} = 2\alpha\delta L\). 其次,裂缝的两个端点被“打开”使弹性能 \(F_{elas}\) 减小了
+\begin{equation*}\archiveformula{\frac{1}{2} \int \sigma_{\gamma \gamma} (x) \eta (x) d x,}\end{equation*}
+式中 \(\eta (x)\) 为裂缝轮廓移动后和移动前的宽度之差.因为裂缝端点的轮廓与裂缝长度无关, 故 \(\eta(x) = h(x - \delta L) - h(x)\). 当 \(x < L\) 时, 应力 \(\sigma_{yy} = 0\); 而当 \(x > L\) 时, \(h(x) = 0\). 因此我们有
+% Source PDF p. 162
+\begin{equation*}\archiveformula{\delta F_{\text{ elas }} = - \frac{1}{2} \int_{L}^{L + \delta L} \sigma_{y y} (x) h (x - \delta L) d x.}\end{equation*}
+
+将式(A14)和(A15)代入上式,我们得到
+\begin{equation*}\archiveformula{\delta F_{\text{ elas }} = - \frac{M^{2}}{\pi^{3} D} \int_{L}^{L + \delta L} \sqrt{\frac{L + \delta L - x}{x - L}} \mathrm{d} x = - \frac{M^{2}}{\pi^{3} D} \int_{0}^{\delta L} \frac{\sqrt{y} \mathrm{d} y}{\sqrt{\delta L - y}} = - \frac{M^{2}}{2 \pi^{2} D} \delta L.}\end{equation*}
+
+最后，从条件 \(\delta F_{\mathrm{sur}} + \delta F_{\mathrm{elas}} = 0\) ，我们得到关系式 \(M^2 = 4\pi^2\alpha D\) ，从而得到式(A10)\footnote{我们注意到，上述理论（包括关系式(A10)）就其实质而言只适用于理想脆体，亦即直至被破坏之前仍保持线性弹性关系的物体（如玻璃、熔融石英）。在具有塑性的物体中，裂缝的形成伴随有裂缝端点的塑性形变。}.

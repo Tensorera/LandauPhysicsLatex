@@ -1,0 +1,59 @@
+## 题面
+
+> [中文第 5 卷 · §77 · 第 1 题 · 原书 PDF 第 226 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch07-ex-s77-problems.tex) / [英文第 5 卷 · §77 · 第 1 题 · 原书 PDF 第 257 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch07-ex-s77-problems.tex)
+
+求准经典情形下单原子气体第二位力系数 $B(T)$ 的 $\hbar^2$ 阶量子修正。原子间相互作用为只依赖于间距 $r$ 的两体势 $U_{12}(r)$。采用 $k_{\mathrm B}=1$ 的单位制。
+
+## 解答
+
+### 解题思路
+
+第二位力系数对应自由能中与 $N^2/V$ 成正比的项。对自由能的 $\hbar^2$ 阶修正作低密度展开，只需找出单个原子对贡献的项，再与第二位力项比较。
+
+### 提取自由能修正中的原子对贡献
+
+设每个原子的质量为 $m$，系统的总势能为 $U_{\mathrm{tot}}=\sum_{i<j}U_{12}(|\mathbf r_i-\mathbf r_j|)$。在准经典玻尔兹曼近似下，忽略交换效应，式 (33.15) 给出的自由能修正可以写成
+
+$$
+\Delta F
+=\frac{\hbar^2}{24mT^2}
+\left\langle\sum_i|\nabla_i U_{\mathrm{tot}}|^2\right\rangle_{\mathrm{cl}}.
+$$
+
+这里 $\nabla_i$ 对第 $i$ 个原子的位置求梯度，$\langle\cdot\rangle_{\mathrm{cl}}$ 是经典正则平均。这个平方梯度形式来自对拉普拉斯形式的分部积分。在势能允许忽略边界项时，有 $\langle\nabla_i^2 U_{\mathrm{tot}}\rangle_{\mathrm{cl}}=T^{-1}\langle|\nabla_i U_{\mathrm{tot}}|^2\rangle_{\mathrm{cl}}$。
+
+展开平方后，涉及同一原子与两个不同邻居的交叉项至少包含三个原子，在低密度展开中属于更高阶。对于一个原子对，两粒子的梯度互为相反数，平方后各贡献一份 $[U_{12}'(r)]^2$。原子对数为 $N(N-1)/2$。对一对原子的相对坐标积分时，权重在最低密度阶为 $e^{-U_{12}(r)/T}\mathrm d^3r/V$。因此在热力学极限下，
+
+$$
+\left\langle\sum_i|\nabla_i U_{\mathrm{tot}}|^2\right\rangle_{\mathrm{cl}}
+=\frac{N^2}{V}\int_{\mathbb R^3}[U_{12}'(r)]^2
+e^{-U_{12}(r)/T}\,\mathrm d^3r
++\text{更高密度阶的项}.
+$$
+
+### 读出第二位力系数的修正
+
+自由能的第二位力项为 $N^2TB(T)/V$。将它的修正 $N^2TB_{\mathrm{qu}}/V$ 与上式给出的 $\Delta F$ 比较，并完成角向积分，得到
+
+$$
+B_{\mathrm{qu}}(T)=\frac{\pi\hbar^2}{6mT^3}
+\int_0^\infty
+\left(\frac{\mathrm dU_{12}}{\mathrm dr}\right)^2
+e^{-U_{12}(r)/T}\,r^2\,\mathrm dr.
+$$
+
+在准经典展开适用且积分收敛时，被积函数非负。只要势能梯度在具有非零玻尔兹曼权重的一段区域内不为零，修正就严格为正。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The correction to the classical free energy is given by formula (33.15). Bearing in mind that in the present case only binary interaction of atoms occurs, and that $U_{12}$ depends only on the distance between atoms, we find
+
+$$
+B _ {\mathrm{qu}} = \frac {\pi \hbar^ {2}}{6 m T ^ {3}} \int_ {0} ^ {\infty} \left(\frac {\mathrm{d} U _ {1 2}}{\mathrm{d} r}\right) ^ {2} e ^ {- U _ {1 2} / T} r ^ {2} \mathrm{d} r.
+$$
+
+This expression is the correction to the classical value given by (74.5). It may be noted that $B_{qu} > 0$ .
+
+---

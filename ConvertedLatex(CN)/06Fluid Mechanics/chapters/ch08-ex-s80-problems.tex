@@ -1,0 +1,37 @@
+\archiveproblems{习题}
+
+% Source PDF p. 365
+设两块平行平板 (平面 \(y = 0\) 和 \(y = h\) ) 之间的区域中有驻声波 \eqref{eq:80.3}, 平板之间的距离 \(h\) (起特征长度 \(l\) 的作用) 满足条件 \eqref{eq:80.1}, 求其中的声流 (瑞利, 1883).
+
+\noindent \textbf{解:} 因为所求定常流动的速度 \(v^{(2)}\) 远小于声速, 所以可以认为该流动是不可压缩流. 此外, 因为假设驻声波中的速度 \(v_0\) 足够小 (同时 \(v^{(2)} \sim v_0^2 / c\) ), 所以在运动方程中可以忽略二次项\footnote{换言之, 假设比值 \(v_{0} / c\) 远小于问题中的所有其余小参数. 特别地, \(v_{0} / c \ll \delta / h\).}. 于是, 流函数方程 \eqref{eq:15.12} 化为
+\begin{equation*}\archiveformula{\Delta^{2} \psi^{(2)} = \left(\frac{\partial^{2}}{\partial x^{2}} + \frac{\partial^{2}}{\partial y^{2}}\right)^{2} \psi^{(2)} = 0}\end{equation*}
+
+(我们指出, 它来自黏性项, 但黏度本身已经不再出现). 寻求形如 \eqref{eq:80.7} 的解. 根据条件 \(h \ll \lambda\), 对 \(y\) 的导数远大于对 \(x\) 的导数. 忽略后者, 就得到 \(\zeta^{(2)}(y)\) 的方程
+\begin{equation*}\archiveformula{\zeta^{(2) \prime \prime \prime \prime} = 0.}\tag{1}\end{equation*}
+\begin{equation*}\archiveformula{v_{y}^{(2)} = - \frac{3 v_{0}^{2} k}{4 c} y \cos 2 k x \ll v_{x}^{(2)}.}\end{equation*}
+
+\archivenote{① 与纵向速度 \eqref{eq:80.10} 相应的横向速度为}
+
+\archivenote{在解决声边界层之外的流动问题时，如果在 y=0 处提出边界条件 \(v_{y}^{(2)}=0\) ，该速度就会因连续性方程而自动出现.}
+
+% Source PDF p. 366
+根据问题的对称性, 流动显然相对于平面 \(y = h / 2\) 对称. 这意味着
+\begin{equation*}\archiveformula{v_{x}^{(2)} (x, y) = v_{x}^{(2)} (x, h - y), \quad v_{y}^{(2)} (x, y) = - v_{y}^{(2)} (x, h - y),}\end{equation*}
+
+于是应有
+\begin{equation*}\archiveformula{\zeta^{(2)} (y) = - \zeta^{(2)} (h - y).}\end{equation*}
+
+方程 (1) 的这样的解为
+\begin{equation*}\archiveformula{\zeta^{(2)} (y) = A \left(y - \frac{h}{2}\right) + B \left(y - \frac{h}{2}\right)^{3}.}\end{equation*}
+
+常量 \(A\) 和 \(B\) 可由边界条件确定：
+\begin{equation*}\archiveformula{\zeta^{(2)} (0) = 0, \quad \zeta^{(2)^{\prime}} (0) = \frac{3}{8}.}\end{equation*}
+
+结果得到流函数的表达式
+\begin{equation*}\archiveformula{\psi^{(2)} = \frac{3 v_{0}^{2}}{16 c} \sin 2 k x \left[ - \left(y - \frac{h}{2}\right) + \frac{(y - h / 2)^{3}}{(h / 2)^{2}} \right],}\end{equation*}
+由此求出最终的速度分布公式
+\begin{equation*}\archiveformula{\begin{array}{r} v_{x}^{(2)} = - \frac{3 v_{0}^{2}}{16 c} \sin 2 k x \bigg[ 1 - \frac{3 (y - h / 2)^{2}}{(h / 2)^{2}} \bigg ], \\ v_{y}^{(2)} = \frac{3 v_{0}^{2} k}{8 c} \cos 2 k x \bigg[ \left(y - \frac{h}{2}\right) - \frac{(y - h / 2)^{3}}{(h / 2)^{2}} \bigg ]. \end{array}}\end{equation*}
+
+速度 \(v_{x}^{(2)}\) 在距离平板 \((1 - 3^{-1 / 2})h / 2\) 的位置改变符号.
+
+这些公式所描述的流动由两列涡组成, 它们相对于中间平面 \(y = h / 2\) 对称, 并且沿 \(x\) 轴具有周期 \(\lambda / 2\).

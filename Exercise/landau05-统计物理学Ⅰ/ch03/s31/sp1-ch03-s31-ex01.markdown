@@ -1,0 +1,113 @@
+## 题面
+
+> [中文第 5 卷 · §31 · 第 1 题 · 原书 PDF 第 95 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch03-ex-s31-problems.tex) / [英文第 5 卷 · §31 · 第 1 题 · 原书 PDF 第 111 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch03-ex-s31-problems.tex)
+
+设物体的粒子间相互作用势能是粒子坐标的 $n$ 次齐次函数。试用相似性分析确定这种物体在经典统计学中的自由能应取何种形式。
+
+## 解答
+
+### 解题思路
+
+整体放大容器和粒子坐标时，势能按齐次次数 $n$ 缩放。选择相应的动量和温度缩放，使配分函数中的玻尔兹曼因子保持原值，再由相空间测度的变化确定自由能的形式。
+
+### 配分函数的缩放规律
+
+设物体含有 $N$ 个粒子，容器保持形状作整体缩放。记 $q,p$ 为全部 $3N$ 个坐标及其共轭动量，取 $k_{\mathrm B}=1$。在配分积分收敛的条件下，
+
+$$
+Z(T,V,N)=\int_{q\in D(V)}
+e^{-[K(p)+U(q)]/T}\,\mathrm d\Gamma,
+$$
+
+其中 $D(V)$ 是体积为 $V$ 的容器对应的坐标积分区域，$\mathrm d\Gamma$ 正比于 $\mathrm d^{3N}q\,\mathrm d^{3N}p$，比例因子在固定 $N$ 时与 $T,V$ 无关。势能满足 $U(\lambda q)=\lambda^n U(q)$，而经典动能是动量的二次型。
+
+在 $Z(\lambda^n T,\lambda^3 V,N)$ 的积分中，令新容器内的坐标为 $\lambda q$，动量为 $\lambda^{n/2}p$，其中 $\lambda>0$。此时 $q$ 的积分区域恢复为 $D(V)$，且
+
+$$
+\frac{K(\lambda^{n/2}p)+U(\lambda q)}{\lambda^n T}
+=\frac{K(p)+U(q)}{T}.
+$$
+
+坐标和动量两部分的雅可比分别为 $\lambda^{3N}$ 和 $\lambda^{3Nn/2}$，所以
+
+$$
+Z(\lambda^n T,\lambda^3 V,N)
+=\lambda^{3N(1+n/2)}Z(T,V,N).
+$$
+
+### 非零齐次次数下的自由能
+
+设 $n\ne 0$，引入固定的参考温度 $T_0>0$，记 $\tau=T/T_0$。取 $\lambda=\tau^{-1/n}$，便可将温度缩放到 $T_0$。缩放过程中不变的体积组合为 $X=V\tau^{-3/n}$，因此
+
+$$
+Z(T,V,N)=\tau^{3N(1/2+1/n)}f_N(X),
+\qquad f_N(X)=Z(T_0,X,N).
+$$
+
+题给中文解答的配分函数中有一处将体积组合的温度指数写成了 $-3/2$。由 $V\mapsto\lambda^3 V$ 和 $T\mapsto\lambda^n T$ 可知，一般的指数是 $-3/n$。
+
+由 $F=-T\ln Z$，固定 $N$ 时的结果为
+
+$$
+F(T,V,N)
+=-3\left(\frac12+\frac1n\right)NT\ln\tau
+-T\ln f_N\!\left(V\tau^{-3/n}\right).
+$$
+
+若体系具有通常的广延热力学极限，在固定 $T_0$ 下，自由能每粒子只依赖于比体积 $X/N$。于是 $-\ln f_N(X)/N$ 在该极限中可写成单变量函数 $\varphi(X/N)$，从而有
+
+$$
+\boxed{
+F(T,V,N)
+=-3\left(\frac12+\frac1n\right)NT\ln\frac{T}{T_0}
++NT\,\varphi\!\left(\frac{V}{N}\left(\frac{T}{T_0}\right)^{-3/n}\right).
+}
+$$
+
+配分函数的缩放关系在固定 $N$ 时就成立。采用与 $N$ 无关的同一个 $\varphi$ 还需要自由能的广延性，势能的齐次性本身无法保证这一点。
+
+### 零次齐次的情形
+
+若 $n=0$，坐标缩放时温度保持不变。此时缩放关系是 $Z(T,\lambda^3V,N)=\lambda^{3N}Z(T,V,N)$。选取固定的参考体积 $V_0$，得到
+
+$$
+Z(T,V,N)=\left(\frac{V}{V_0}\right)^N Z(T,V_0,N),
+\qquad
+\boxed{F(T,V,N)=F(T,V_0,N)-NT\ln\frac{V}{V_0}.}
+$$
+
+这时相似性确定了自由能的体积依赖，而参考体积下的温度依赖仍由具体体系决定。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. In the partition function
+
+$$
+Z = \int^ {\prime} e ^ {- [ K (p) + U (q) ] / T} d \Gamma ,
+$$
+
+we replace each q by $\lambda q$ and each p by $\lambda^{n/2}p$ , where $\lambda$ is an arbitrary constant. If at the same time we replace T by $\lambda^{n}T$ , the integrand is unchanged, but the limits of integration with respect to the coordinates are altered: the linear size of the region of integration is multiplied by $1/\lambda$ , and so the volume is multiplied by $1/\lambda^{3}$ . In order to restore the limits of integration, we must therefore at the same time replace V by $\lambda^{3}V$ . The result of these changes is to multiply the integral by $\lambda^{3N(1+n/2)}$ because of the change of variables in d $\Gamma$ (s = 3N coordinates and the same number of momenta, N being the number of particles in the body). Thus we conclude that the substitutions $V \to \lambda^{3}V$ , $T \to \lambda^{n}T$ give
+
+$$
+Z \rightarrow \lambda^ {3 N (1 + n / 2)} Z.
+$$
+
+The most general form of function $Z(V, T)$ having this property is
+
+$$
+Z = T ^ {3 N (1 / 2 + 1 / n)} f (V T ^ {- 3 / n}),
+$$
+
+where $f$ is an arbitrary function of one variable.
+
+Hence we find for the free energy an expression of the form
+
+$$
+F = - 3 \left(\frac {1}{2} + 1 / n\right) N T \log T + N T \phi (V T ^ {- 3 / n} / N),\tag{1}
+$$
+
+which involves only one unknown function of one variable; the number N is included in the second term in (1) so that F shall have the necessary property of additivity.
+
+---

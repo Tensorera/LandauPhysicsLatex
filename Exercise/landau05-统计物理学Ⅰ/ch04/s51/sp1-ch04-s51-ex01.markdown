@@ -1,0 +1,94 @@
+## 题面
+
+> [中文第 5 卷 · §51 · 第 1 题 · 原书 PDF 第 148 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s51-problems.tex) / [英文第 5 卷 · §51 · 第 1 题 · 原书 PDF 第 169 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s51-problems.tex)
+
+求低温下甲烷 $\mathrm{CH}_4$ 的转动配分函数。在这一温区需要对转动能级作量子求和。按氢核自旋简并度 $(2i+1)^4=16$ 作为熵参考的约定给出结果，其中 $i=\tfrac12$ 为氢核自旋。有关核自旋统计权重，可参看本教程第三卷 §105 习题 5。取 $k_{\mathrm B}=1$。
+
+## 解答
+
+### 解题思路
+
+甲烷是球形陀螺，能量只依赖转动量子数 $J$。但同一 $J$ 内有不同的分子转动对称性，必须先用正四面体的转动对称性筛选出能与四个氢核自旋配对的状态，再乘上各自的取向简并度。
+
+### 球形陀螺的能级和核自旋
+
+甲烷的四个氢核位于正四面体的顶点，三个主转动惯量相等，记其共同值为 $I$。刚性球形陀螺的转动能级为
+$$
+E_J=\frac{\hbar^2}{2I}J(J+1),\qquad J=0,1,2,\ldots.
+$$
+对固定的 $J$，空间固定轴上的投影有 $2J+1$ 种。对每一种空间投影，另有一个 $2J+1$ 维的空间描述分子固定轴上的转动态，四面体的转动对称性就作用在这个空间上。
+
+${}^{12}\mathrm C$ 核的自旋为零。四个自旋为 $\tfrac12$ 的氢核可耦合成总核自旋 $s=0,1,2$，每个自旋多重态分别有 $1,3,5$ 个投影。为了得到统计权重，还须确定各个 $s$ 的核自旋波函数在置换氢核时如何变换。
+
+### 从四面体对称性求允许的状态数
+
+正四面体有 12 个保持取向的转动。它们在四个氢核上诱导的置换均为偶置换，因此在这些转动下，转动波函数与核自旋波函数的乘积必须不变。这 12 个操作包括恒等操作、3 个转角为 $\pi$ 的操作和 8 个转角为 $2\pi/3$ 或 $-2\pi/3$ 的操作。固定一个空间投影后，转动表示在这三组操作上的迹依次为
+$$
+d_J=2J+1,\qquad
+b_J=(-1)^J,\qquad
+u_J=\frac{\sin[(2J+1)\pi/3]}{\sin(\pi/3)}.
+$$
+这些迹来自角动量 $J$ 的转动特征标 $\chi_J(\theta)=\sum_{m=-J}^{J}\mathrm e^{\mathrm i m\theta}$。
+
+核自旋表示也可通过同一组操作的迹来确定。固定核自旋投影后，置换在由各氢核的自旋向上、向下状态组成的基底上只重排基矢，因而迹等于置换所固定的基矢数。
+
+- 对 $s=2$，投影 $M_s=2$ 的四个自旋全向上，构成完全对称的状态，三组迹为 $(1,1,1)$。
+- 在 $M_s=1$ 的子空间中，可以用唯一一个自旋向下的氢核来标记四个基矢。三组操作固定的顶点数为 $(4,0,1)$。减去其中的 $s=2$ 分量，得到 $s=1$ 的迹 $(3,-1,0)$。
+- 在 $M_s=0$ 的子空间中，六个基矢由两个自旋向下的氢核标记。恒等操作固定全部六对顶点，绕二重轴的转动固定两对，绕三重轴的转动固定零对。从 $(6,2,0)$ 中扣除 $s=2$ 和 $s=1$ 的分量，得到 $s=0$ 的迹 $(2,2,-1)$。
+
+对 12 个群操作求平均，相当于把转动和核自旋的乘积空间投影到不变子空间。把两种表示的迹相乘后求平均，便得到固定空间转动投影和固定核自旋投影时，可配对的状态数 $n_s(J)$
+$$
+n_0(J)=\frac{2d_J+6b_J-8u_J}{12},\qquad
+n_1(J)=\frac{3d_J-3b_J}{12},\qquad
+n_2(J)=\frac{d_J+3b_J+8u_J}{12}.
+$$
+这三个数还要分别乘上核自旋投影数 $1,3,5$，再乘上空间转动投影数 $2J+1$。于是第 $J$ 级的总简并度为
+$$
+g_J=(2J+1)\bigl[n_0(J)+3n_1(J)+5n_2(J)\bigr].
+$$
+
+| $J$ | $n_0(J)$ | $n_1(J)$ | $n_2(J)$ | $g_J$ |
+|---:|---:|---:|---:|---:|
+| 0 | 0 | 0 | 1 | 5 |
+| 1 | 0 | 1 | 0 | 9 |
+| 2 | 2 | 1 | 0 | 25 |
+| 3 | 0 | 2 | 1 | 77 |
+| 4 | 2 | 2 | 1 | 117 |
+
+### 写出低温配分函数
+
+以 $E_0=0$ 为能量零点。把包含核自旋的状态和除以 16，会使每个分子的熵减去 $\ln16$，这正是题设的熵参考约定。因此
+$$
+\begin{aligned}
+Z_{\mathrm{rot}}
+&=\frac1{16}\sum_{J=0}^{\infty}
+g_J\exp\left[-\frac{\hbar^2J(J+1)}{2IT}\right]\\
+&=\boxed{\frac1{16}\left[
+5+9\mathrm e^{-\hbar^2/(IT)}
++25\mathrm e^{-3\hbar^2/(IT)}
++77\mathrm e^{-6\hbar^2/(IT)}
++117\mathrm e^{-10\hbar^2/(IT)}
++\cdots\right].}
+\end{aligned}
+$$
+当 $T\to0$ 时，只有 $J=0$ 级留下贡献，所以在此归一化下 $Z_{\mathrm{rot}}\to 5/16$，其中 5 来自允许与该转动基态配对的 $s=2$ 核自旋多重态。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. As already mentioned in the first footnote to this section, a quantum calculation of $Z_{rot}$ for methane is required at sufficiently low temperatures.
+
+The $CH_{4}$ molecule is a tetrahedron of the spherical-top type, and so its rotational levels are $\hbar^{2}J(J+1)/2I$ , where I is the common value of the three principal moments of inertia, and J the rotational quantum number. Since the spin i of the H nucleus is $\frac{1}{2}$ , and that of the $C^{12}$ nucleus is zero, the total nuclear spin of the $CH_{4}$ molecule may be 0, 1 or 2, the corresponding nuclear statistical weights being 1, 3 or 5; see Quantum Mechanics, § 105, Problem 5. For any given value of J there are definite numbers of states corresponding to values of the total nuclear spin. The following table gives these numbers for the first five values of J.
+
+<table><tr><td>Nuclear spin</td><td>0</td><td>1</td><td>2</td></tr><tr><td> $J = 0$ </td><td>—</td><td>—</td><td>1</td></tr><tr><td>1</td><td>—</td><td>1</td><td>—</td></tr><tr><td>2</td><td>2</td><td>1</td><td>—</td></tr><tr><td>3</td><td>—</td><td>2</td><td>1</td></tr><tr><td>4</td><td>2</td><td>2</td><td>1</td></tr></table>
+
+[Original table](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/images/p0169-0151.jpg)
+
+The value of the sum $Z_{\mathrm{rot}}$ which is obtained by taking into account the total degree of degeneracy with respect to orientations of the rotational angular momentum and nuclear spin must be divided by 16 if the entropy is to be measured from the value $\log (2l + 1)^4 = \log 16$ (cf. the first footnote to § 48). The result is
+
+$$
+Z _ {\text { rot }} = \frac {5}{1 6} + \frac {9}{1 6} e ^ {- h ^ {2} / I T} + \frac {2 5}{1 6} e ^ {- 3 h ^ {2} / I T} + \frac {7 7}{1 6} e ^ {- 6 h ^ {2} / I T} + \frac {1 1 7}{1 6} e ^ {- 1 0 h ^ {2} / I T} + \dots .
+$$
+
+---

@@ -1,0 +1,74 @@
+\setcounter{section}{57}\section{准静态场方程}\label{sec:58}
+
+% Source PDF p. 264
+到目前为止, 我们只是研究了静电场和静磁场, 而应用麦克斯韦方程
+\begin{equation*}\archiveformula{\mathrm{rot} \pmb {E} = - \frac{1}{c} \frac{\partial \pmb {B}}{\partial t}}\tag{58.1}\label{eq:58.1}\end{equation*}
+
+只是出于附带目的, 即推导出磁场能量的表达式来 (\hyperref[sec:31]{\S~31}).
+
+物质内交变电磁场的特征主要决定于介质的种类和场频率的数量级. 在本节内, 我们研究处于外加交变磁场中的大块导体内发生的现象. 这时我们假定, 场变化率不很大, 而且满足下面所提出的一系列条件. 满足这些条件的电磁场和电流称为准静态的.
+
+首先我们假定与 (真空内或导体周围电介质内) 场频率 \(\omega\) 对应的波长 \(\lambda \sim \frac{c}{\omega}\) 大于导体线度 \(l\):
+\begin{equation*}\archiveformula{\omega \ll \frac{c}{l}.}\end{equation*}
+
+于是在任何时刻导体外的磁场分布可用静磁场方程描述:
+\begin{equation*}\archiveformula{\operatorname{div} \boldsymbol{B} = 0, \quad \operatorname{rot} \boldsymbol{H} = 0,}\tag{58.2}\label{eq:58.2}\end{equation*}
+其中略去了由于电磁扰动传播速度有限所引起的各种效应. 不言而喻, 只在离导体不太远的距离 (小于 \(\lambda\) ) 内才容许这种忽略 (对于达到求解导体内的场的目的, 这样做在任何情况下都足够好).
+
+% Source PDF p. 265
+导体内的完备场方程组包括 \eqref{eq:58.1} 式和下列方程:
+\begin{equation*}\archiveformula{\operatorname{div} \boldsymbol{B} = 0,}\tag{58.3}\label{eq:58.3}\end{equation*}
+\begin{equation*}\archiveformula{\operatorname{rot} \pmb {H} = \frac{4 \pi}{c} \pmb {j}, \quad \pmb {j} = \sigma \pmb {E}}\tag{58.4}\label{eq:58.4}\end{equation*}
+
+在电各向异性 (非立方) 晶体内, \eqref{eq:58.4} 式中的后一个方程应当写为 \(j_{i} = \sigma_{ik}E_{k}\). 严格说来, 方程 \eqref{eq:58.4} 是对恒定电流和静磁场得出的. 因此, 还必须指出能够相当精确地应用此方程于交变场的条件. 在 \eqref{eq:58.4} 式内电流与电场强度的关系由关系式 \(j = \sigma E\) 得出, 其中 \(\sigma\) 为常数, 属于静态情况. 如果场的变化周期远大于微观传导机制的特征时间, 即存在这种关系. 换句话说, 场的频率必须小于导体内电子的平均自由时间的倒数. 对典型的金属而言 (在室温下), 这个条件所容许的临界频率处于光谱的红外区域内①.
+
+但是, 在现在情况下, 还有另一个条件限制了场方程的适用性. \eqref{eq:58.4} 式假定了电流与场的关系是局域的, 也即是导体内一点的电流密度只与该点的场有关. 这反过来又假定了电子自由程长度小于场发生显著变化的距离. 在 \hyperref[sec:59]{\S~59} 中我们将再讨论这一条件.
+
+在 \eqref{eq:58.1} 和 \eqref{eq:58.4} 式内, E 是由交变磁场所产生的感生电场强度. 如果已知 H, 则由 \eqref{eq:58.4} 式可直接求出场 E. 从 \eqref{eq:58.1} 和 \eqref{eq:58.4} 式内消去 E, 得到 H 的方程为
+\begin{equation*}\archiveformula{\frac{4 \pi}{c^{2}} \frac{\partial B}{\partial t} = - \mathrm{rot} \frac{\mathrm{rot} H}{\sigma}.}\tag{58.5}\label{eq:58.5}\end{equation*}
+
+在电导率 \(\sigma\) 和磁导率 \(\mu\) 为常数的均匀介质内, 可以将因子 \(1 / \sigma\) 从符号 rot 内取出, 而按照 \eqref{eq:58.3} 式, 我们有 \(\operatorname{div} B = \mu \operatorname{div} H = 0\). 因此, \(\operatorname{rot} \operatorname{rot} H = -\Delta H\), 于是我们得到方程:
+\begin{equation*}\archiveformula{\Delta \pmb {H} = \frac{4 \pi \mu \sigma}{c^{2}} \frac{\partial \pmb {H}}{\partial t}.}\tag{58.6}\label{eq:58.6}\end{equation*}
+
+这个方程和方程 \(\operatorname{div} H = 0\) 一起构成了足以确定磁场的完备方程组。应注意到，\eqref{eq:58.6}式具有导热方程形式， \(c^2 / (4\pi \sigma \mu)\) 起着“温导率系数” \(\chi\) 的作用。
+
+导体表面上的磁场边界条件可从方程本身的形式明显看出, 和前面一样, 这些边界条件为
+\begin{equation*}\archiveformula{B_{n 1} = B_{n 2}, \quad H_{t 1} = H_{t 2}.}\tag{58.7}\label{eq:58.7}\end{equation*}
+
+① 对于不良导体 (例如半导体), \eqref{eq:58.4} 式的应用还要求遵守另一个更强的条件. 在这类导体内, 同时引进电导率和介电常量是有意义的. 此时在 \eqref{eq:58.4} 式的右端应添上一项 \(-\frac{\varepsilon}{c} \frac{\partial E}{\partial t}\), 它比 \(4\pi \sigma E / c\) 小的条件为 \(\sigma / \omega \gg \varepsilon\). 在良导体 (金属) 内, 在电导率仍可假定为常数的全部频率区域实际上 \(\sigma / \omega \gg 1\) (又见 \hyperref[sec:59]{\S~59} 的第二个脚注).
+
+% Source PDF p. 266
+\eqref{eq:58.4} 右端的表达式由于它本身的局域性, 并不影响上式的第二个条件. 当 \(\mu = 1\) 时, 可以直接写为\footnote{对于通常的抗磁体与顺磁体, \(\mu\) 非常接近 1, 且在以下的公式内计及 \(\mu\) 对精确度的提高毫无意义. 显著地大于 1 的 \(\mu\) 值出现在铁磁金属内, 可以利用大的恒定磁导率描写这种金属的磁性质 (在足够弱的磁场内). 但是在这些物质内 \(\mu\) 的色散 ( \(\mu\) 对频率 \(\omega\) 的依赖关系) 很早就出现, 从而使 \(\mu\) 实际上减小到 1. 考虑到这些情况, 我们在本章的以下各节内都假定 \(\mu = 1\).}
+\begin{equation*}\archiveformula{\pmb {H}_{1} = \pmb {H}_{2}.}\tag{58.8}\label{eq:58.8}\end{equation*}
+
+由于 \eqref{eq:58.4} 式我们有 \(\operatorname{div} j = 0\); 该式第二个方程的边界条件是: 在导体表面 \(j_{n} = 0\). 由此得出 (由于 \(j = \sigma E\) ), 在电各向同性导体内边界上 \(E_{n}^{(i)} = 0\), 此处上标 (i) 表示导体内的场 (在各向异性导体的普遍情况下, 导体边界上场的法向分量一般说来不为零).
+
+如果导体是由电导率不同的部分组成的, 则边界条件 \eqref{eq:58.8} 式并不足以对问题作出完全的表述. 在各部分导体的分界面上, 除了 \(H\) 为连续外, 还必须考虑到 \(\pmb{E}_t\) 的连续性条件; 对磁场而言, 这个条件表明
+\begin{equation*}\archiveformula{\frac{(\operatorname{rot} \boldsymbol{H})_{t 1}}{\sigma_{1}} = \frac{(\operatorname{rot} \boldsymbol{H})_{t 2}}{\sigma_{2}}.}\tag{58.9}\label{eq:58.9}\end{equation*}
+
+我们假定, 导体处于某一时刻突然关闭了场源的磁场内. 这时导体内以及导体周围的场并不立刻消失, 场随时间的衰减过程由 \eqref{eq:58.6} 式决定. 遵循数学物理中的普遍方法, 求解这类问题必须按以下方式进行. 我们要寻求具有
+\begin{equation*}\archiveformula{\pmb {H} = \pmb {H}_{m} (x, y, z) \mathrm{e}^{- \gamma_{m} t}}\end{equation*}
+
+形式的方程 \eqref{eq:58.6} 的解, 其中 \(\gamma_{m}\) 为常数. 对于函数 \(H_{m}(x,y,z)\), 我们得到方程
+\begin{equation*}\archiveformula{\frac{c^{2}}{4 \pi \sigma} \Delta H_{m} = - \gamma_{m} H_{m}.}\tag{58.10}\label{eq:58.10}\end{equation*}
+
+在导体形状给定的情况下, 只对构成其 “本征值” 集合的确定的 \(\gamma_{m}\) 值, 这些方程才有不为零的解 (满足必要的边界条件). 所有的这些 \(\gamma_{m}\) 值均为实数且取正值\footnote{这点容易用以下方法证明. 为了避免计及导体表面边界条件, 我们从 \eqref{eq:58.5} 式出发, 其中可以想象在导体外 \(\sigma\) 是以连续的方式趋近于零的, 在方程}. 而与之相应的函数 \(H_{m}(x,y,z)\) 则组成相互正交的矢量函数的完备系. 设起始时刻的场分布由函数 \(H_0(x, y, z)\) 给出. 把它按 \(H_m\) 函数系展开为
+
+\archivenote{\(-\frac{4\pi}{c^2}\gamma_m H_m = -\operatorname{rot} \frac{\operatorname{rot} H_m}{\sigma}\)}
+
+\archivenote{两端乘以 \(H_{m}^{*}\) 并对全空间积分, 我们得到}
+
+\archivenote{\(\gamma m\)}
+
+\archivenote{\(\frac{4\pi}{c^2}\gamma_m\int |\pmb {H}_m|^2\mathrm{d}V = \int \pmb{H}_{m}^{*}\operatorname{rot}\frac{\operatorname{rot}\pmb{H}_{m}}{\sigma}\mathrm{d}V = \int \frac{1}{\sigma} |\operatorname{rot}\pmb{H}_m|^2\mathrm{d}V,\)}
+
+\archivenote{由此可见, \(\gamma_{m}\) 为实数且取正值.}
+
+% Source PDF p. 267
+\begin{equation*}\archiveformula{\boldsymbol{H}_{0} (x, y, z) = \sum_{m} c_{m} \boldsymbol{H}_{m} (x, y, z),}\end{equation*}
+
+于是我们得到所设场的衰减问题的解为
+\begin{equation*}\archiveformula{\boldsymbol{H} (x, y, z, t) = \sum_{m} c_{m} \mathrm{e}^{- \gamma_{m} t} \boldsymbol{H}_{m} (x, y, z).}\tag{58.11}\label{eq:58.11}\end{equation*}
+
+场的衰减率主要由以上和式中 \(\gamma_{m}\) 取最小值的项决定；设这个最小值为 \(\gamma_{1}\). 于是场的“衰减时间”可定义为 \(\tau = \frac{1}{\gamma_1}\). 从 \eqref{eq:58.10} 式可以看出这一时间的数量级. 因为 \(\Delta H \sim H / l^2\) (其中 \(l\) 为导体的尺度), 因此,
+\begin{equation*}\archiveformula{\tau \sim 4 \pi \sigma l^{2} / c^{2}.}\tag{58.12}\label{eq:58.12}\end{equation*}

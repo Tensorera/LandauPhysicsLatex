@@ -1,0 +1,65 @@
+\setcounter{section}{16}\section{管道中的流动}\label{sec:17}
+
+% Source PDF p. 71
+我们来研究不可压缩黏性流体运动的几种最简单的情况.
+
+设两个平行平板之间充满流体, 一个平板相对于另一平板以恒定速度 \(\pmb{u}\) 运动. 取其中一个平板为 \(xz\) 平面, 并且 \(\pmb{x}\) 轴指向速度 \(\pmb{u}\) 的方向. 显然, 所有的量只依赖于坐标 \(\pmb{y}\), 而流体速度处处都指向 \(\pmb{x}\) 轴方向. 对于定常流, 从 \eqref{eq:15.7} 有
+\begin{equation*}\archiveformula{\frac{\mathrm{d} p}{\mathrm{d} y} = 0, \quad \frac{\mathrm{d}^{2} v}{\mathrm{d} y^{2}} = 0}\end{equation*}
+
+\archivenote{① 在研究流体运动时, 我们考虑这样的坐标系, 使流体在无穷远处静止.}
+
+\archivenote{在这里以及其他类似情形中，为明确起见，我们认为流体占据无穷大区域，而这根本没有丧失任何一般性。如果流体所占区域的边界是固体壁面，则此面积分同样为零，因为固体壁面上的速度为零。}
+
+% Source PDF p. 72
+(连续性方程恒成立), 所以 \(p = \mathrm{const}\), \(v = ay + b\). 当 \(y = 0\) 时和 \(y = h\) 时 ( \(h\) 是平板之间的距离), 必须分别有 \(v = 0\) 和 \(v = u\). 由此求出
+\begin{equation*}\archiveformula{v = \frac{y u}{h}.}\tag{17.1}\label{eq:17.1}\end{equation*}
+所以, 流体中的速度分布是线性的. 平均流速
+\begin{equation*}\archiveformula{\bar{v} = \frac{1}{h} \int_{0}^{h} v \mathrm{d} y = \frac{u}{2}.}\tag{17.2}\label{eq:17.2}\end{equation*}
+
+从 \eqref{eq:15.14} 求出, 作用于每块平板的力 (指单位面积上的力) 的法向分量理所当然地恰好等于 \(p\), 而 (平面 \(y = 0\) 上的) 切向摩擦力等于
+\begin{equation*}\archiveformula{\sigma_{x y} = \eta \frac{\mathrm{d} v}{\mathrm{d} y} = \frac{\eta u}{h}}\tag{17.3}\label{eq:17.3}\end{equation*}
+
+(平面 y = h 上的切向摩擦力具有相反的符号).
+
+下面研究存在压强梯度时两静止平行平板之间的定常流. 选取与前面一样的坐标系, \(x\) 轴指向流动方向. 纳维-斯托克斯方程给出 (速度显然只依赖于坐标 \(y\) ):
+\begin{equation*}\archiveformula{\frac{\partial^{2} v}{\partial y^{2}} = \frac{1}{\eta} \frac{\partial p}{\partial x}, \quad \frac{\partial p}{\partial y} = 0.}\end{equation*}
+其中的第二个方程表明, 压强与 \(y\) 无关, 即压强沿平板之间流体厚度方向保持不变. 于是, 第一个方程的右边是只依赖于 \(x\) 的函数, 而左边是只依赖于 \(y\) 的函数, 这样的方程仅当其左右两边均为常数时才能成立. 因此,
+\begin{equation*}\archiveformula{\frac{\mathrm{d} p}{\mathrm{d} x} = \mathrm{const},}\end{equation*}
+即压强是沿流动方向的坐标 \(x\) 的线性函数. 对于速度, 现在我们得到
+\begin{equation*}\archiveformula{v = \frac{1}{2 \eta} \frac{\mathrm{d} p}{\mathrm{d} x} y^{2} + a y + b.}\end{equation*}
+
+常量 \(a\) 和 \(b\) 由边界条件确定, 该条件是: 当 \(y = 0\) 和 \(y = h\) 时 \(v = 0\). 结果得到
+\begin{equation*}\archiveformula{v = - \frac{1}{2 \eta} \frac{\mathrm{d} p}{\mathrm{d} x} y (y - h).}\tag{17.4}\label{eq:17.4}\end{equation*}
+
+因此, 沿流体层厚度方向, 速度的变化规律是抛物型的, 流速在流体层中央达
+
+% Source PDF p. 73
+到最大值. 计算表明, 平均流速 (对流体层厚度平均) 为
+\begin{equation*}\archiveformula{\bar{v} = - \frac{h^{2}}{12 \eta} \frac{\mathrm{d} p}{\mathrm{d} x}.}\tag{17.5}\label{eq:17.5}\end{equation*}
+
+作用在一块静止平板上的摩擦力为
+\begin{equation*}\archiveformula{\sigma_{x y} = \left. \eta \frac{\partial v}{\partial y} \right|_{y = 0} = - \frac{h}{2} \frac{\mathrm{d} p}{\mathrm{d} x}.}\tag{17.6}\label{eq:17.6}\end{equation*}
+
+最后, 我们来研究具有任意横截面 (但横截面沿管道全长处处相同) 的柱状管道中的定常流. 取管轴为 \(x\) 轴. 显然, 每一点的流体速度 \(\pmb{v}\) 都指向 \(x\) 轴方向, 并且仅仅是 \(y\) 和 \(z\) 的函数. 连续性方程恒成立, 而纳维-斯托克斯方程的 \(y\) 和 \(z\) 分量方程仍给出 \(\partial p / \partial y = \partial p / \partial z = 0\), 即压强在管道横截面上处处相同. 方程 \eqref{eq:15.7} 的 \(x\) 分量方程给出
+\begin{equation*}\archiveformula{\frac{\partial^{2} v}{\partial y^{2}} + \frac{\partial^{2} v}{\partial z^{2}} = \frac{1}{\eta} \frac{\mathrm{d} p}{\mathrm{d} x}.}\tag{17.7}\label{eq:17.7}\end{equation*}
+由此又得到 \(\mathrm{dp} / \mathrm{dx} = \mathrm{const}\). 压强梯度因而可以写为 \(-\Delta p / l\) 的形式, 其中 \(\Delta p\) 是管道两端的压强差, 而 \(l\) 是它的长度.
+
+于是, 管内流动的速度分布可由 \(\Delta v = \text{const}\) 类型的二维方程确定. 在求解这个方程时必须满足的边界条件是: 在管道横截面的边界上 \(v = 0\). 现在对圆形截面管道求解这个方程. 取圆心为坐标原点并引入极坐标, 根据对称性有 \(v = v(r)\). 利用拉普拉斯算子在极坐标系中的表达式, 我们有
+\begin{equation*}\archiveformula{\frac{1}{r} \frac{d}{\mathrm{d} r} \left(r \frac{\mathrm{d} v}{\mathrm{d} r}\right) = - \frac{\Delta p}{\eta l}.}\end{equation*}
+
+积分后求出
+\begin{equation*}\archiveformula{v = - \frac{\Delta p}{4 \eta l} r^{2} + a \ln r + b.}\tag{17.8}\label{eq:17.8}\end{equation*}
+
+常量 \(a\) 应为零, 因为速度在整个横截面上应是有限的, 在圆心处也应如此. 当 \(r = R\) 时 (R 是管道半径) \(v = 0\), 由此确定常量 \(b\), 从而得到
+\begin{equation*}\archiveformula{v = \frac{\Delta p}{4 \eta l} (R^{2} - r^{2}).}\tag{17.9}\label{eq:17.9}\end{equation*}
+
+因此, 管道横截面上的速度分布规律是抛物型的.
+
+容易确定每秒通过管道横截面的流体质量 Q (称为管道的流量). 每秒通过管道横截面上面积为 \(2\pi r \, dr\) 的环形微元的流体质量为 \(\rho \cdot 2\pi r v \, dr\) ，所以
+\begin{equation*}\archiveformula{Q = 2 \pi \rho \int_{0}^{R} r v \mathrm{d} r.}\end{equation*}
+
+% Source PDF p. 74
+利用 \eqref{eq:17.9} 得
+\begin{equation*}\archiveformula{Q = \frac{\pi \Delta p}{8 \nu l} R^{4}.}\tag{17.10}\label{eq:17.10}\end{equation*}
+
+流量正比于管道半径的四次方 ①.

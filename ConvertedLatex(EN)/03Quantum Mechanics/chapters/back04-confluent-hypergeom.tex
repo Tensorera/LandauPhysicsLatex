@@ -1,0 +1,84 @@
+\section*{§d. The confluent hypergeometric function}\phantomsection\addcontentsline{toc}{section}{§d. The confluent hypergeometric function}
+
+% Source PDF p. 673
+The confluent hypergeometric function is defined by the series
+\begin{equation*}\archiveformula{F (\alpha , \gamma , z) = 1 + \frac{\alpha}{\gamma} \frac{z}{1 !} + \frac{\alpha (\alpha + 1)}{\gamma (\gamma + 1)} \frac{z^{2}}{2 !} + \dots ,}\tag{d.1}\label{eq:d.1}\end{equation*}
+which converges for all finite z; the parameter \(\alpha\) is arbitrary, while the parameter \(\gamma\) is supposed not zero or a negative integer. If \(\alpha\) is a negative integer (or zero), \(F(\alpha, \gamma, z)\) reduces to a polynomial of degree \(|\alpha|\).
+
+The function \(F(\alpha, \gamma, z)\) satisfies the differential equation
+\begin{equation*}\archiveformula{z u^{\prime \prime} + (\gamma - z) u^{\prime} - \alpha u = 0,}\tag{d.2}\label{eq:d.2}\end{equation*}
+as is easily seen by direct verification.\footnote{The equation (d 2) with a negative integral \(γ\) does not require special discussion, since it can be reduced to a case of positive integral \(γ\) by the transformation which gives equation (d.3).} By the substitution \(u = z^{1 - \gamma}u_{1}\), this equation is transformed into another of the same form,
+\begin{equation*}\archiveformula{z u_{1}^{\prime \prime} + (2 - \gamma - z) u_{1}^{\prime} - (\alpha - \gamma + 1) u_{1} = 0.}\tag{d.3}\label{eq:d.3}\end{equation*}
+
+Hence we see that, for non-integral \(\gamma\), equation (d.2) has also the particular integral \(z^{1 - \gamma}F(\alpha -\gamma +1,2 - \gamma,z)\), which is linearly independent of (d.1), so that the general solution of equation (d.2) is of the form
+\begin{equation*}\archiveformula{u = c_{1} F (\alpha , \gamma , z) + c_{2} z^{1 - \gamma} F (\alpha - \gamma + 1, 2 - \gamma , z).}\tag{d.4}\label{eq:d.4}\end{equation*}
+
+% Source PDF p. 674
+The second term, unlike the first, has a singular point at z = 0.
+
+Equation (d.2) is of Laplace's type, and its solutions can be represented as contour integrals. Following the general method, we form the functions
+\begin{equation*}\archiveformula{P (t) = \gamma t - \alpha , Q (t) = t (t - 1), Z (t) = t^{\alpha - 1} (t - 1)^{\gamma - \alpha - 1},}\end{equation*}
+so that
+\begin{equation*}\archiveformula{u = \int e^{t z} t^{\alpha - 1} (t - 1)^{\gamma - \alpha - 1} d t.}\tag{d.5}\label{eq:d.5}\end{equation*}
+
+The path of integration must be chosen so that the function \(V(t) = e^{t\alpha} t^{\alpha}(t - 1)^{\gamma - \alpha}\) returns to its original value on traversing the path. Applying the same method to equation (d.3), we can obtain for \(u\) a contour integral of another form:
+\begin{equation*}\archiveformula{u = z^{1 - \gamma} \int e^{t z} t^{\alpha - \gamma} (t - 1)^{- \alpha} d t.}\end{equation*}
+
+The substitution \(tz \rightarrow t\) reduces this integral to the convenient form
+\begin{equation*}\archiveformula{u (\dot{z}) = \int e^{t} (t - z)^{- a} t^{a - \gamma} d t,}\tag{d.6}\label{eq:d.6}\end{equation*}
+and the corresponding function \(V\) to
+\begin{equation*}\archiveformula{V (t) = e^{t} t^{\alpha - \gamma + 1} (t - z)^{1 - \alpha}.}\end{equation*}
+
+The integrand in (d.6) has in general two singular points, at \(t = z\) and \(t = 0\). We take a contour of integration \(C\) which passes from infinity ( \(\text{re } t \to -\infty\) ) round the two singular points in the positive direction and back to infinity (Fig. 56). This contour satisfies the required conditions, since \(V(t)\) vanishes at its ends. The integral (d.6), taken along the contour \(C\), has no singular point for \(z = 0\); hence it must be the same, apart from a
+
+\archiveimage{0.497}{p0674-0650.jpg}
+
+constant factor, as the function \(F(\alpha, \gamma, z)\), which also has no singularity. For \(z = 0\) the two singular points of the integrand coincide; according to a well-known formula in the theory of the gamma function,
+\begin{equation*}\archiveformula{\frac{1}{2 \pi i} \int_{\mathcal{C}} e^{t} t^{- \gamma}   \mathrm{d} t = 1 / \Gamma (\gamma).}\tag{d.7}\label{eq:d.7}\end{equation*}
+
+% Source PDF p. 675
+Since \(F(\alpha, \gamma, 0) = 1\), it is evident that
+\begin{equation*}\archiveformula{F (\alpha , \gamma , z) = \frac{\Gamma (\gamma)}{2 \pi i} \int_{C} e^{t} (t - z)^{- \alpha} t^{\alpha - \gamma} d t.}\tag{d.8}\label{eq:d.8}\end{equation*}
+
+The integrand in (d.5) has singular points at \(t = 0\) and \(t = 1\). If \(\operatorname{re}(\gamma - \alpha) > 0\), and \(\gamma\) is not a positive integer, the path of integration can be taken as a contour \(C'\) starting from the point \(t = 1\), passing round the point \(t = 0\) in the positive direction, and returning to \(t = 1\) (Fig. 57); for \(\operatorname{re}(\gamma - \alpha) > 0\),
+
+\archiveimage{0.419}{p0675-0659.jpg}
+
+the function \(V(t)\) returns to its original value of zero on passing round such a contour.\footnote{If \(γ\) is a positive integer, \(C'\) can be any contour which passes round both the points t = 0 and t = 1.} The integral thus defined again has no singularity for \(z = 0\), and is related to \(F(\alpha, \gamma, z)\) by
+\begin{equation*}\archiveformula{F (\alpha , \gamma , z) = - \frac{1}{2 \pi i} \frac{\Gamma (1 - \alpha) \Gamma (\gamma)}{\Gamma (\gamma - \alpha)} \oint_{C^{\prime}} e^{t z} (- t)^{\alpha - 1} (1 - t)^{\gamma - \alpha - 1} d t.}\tag{d.9}\label{eq:d.9}\end{equation*}
+
+The following remark should be made concerning the integrals (d.8), (d.9). For non-integral \(\alpha\) and \(\gamma\), the integrands are not one-valued functions. Their values at each point are supposed chosen in accordance with the condition that the complex quantity which is raised to a power is taken with the argument whose absolute value is least.
+
+We may notice the useful relation
+\begin{equation*}\archiveformula{F (\alpha , \gamma , z) = e^{z} F (\gamma - \alpha , \gamma , - z),}\tag{d.10}\label{eq:d.10}\end{equation*}
+which is obtained at once by substituting \(t \rightarrow t + z\) in the integral (d.8).
+
+We have already remarked that, if \(\alpha = -n\), where \(n\) is a positive integer, the function \(F(\alpha, \gamma, z)\) reduces to a polynomial. A concise formula can be obtained for these polynomials. Making in the integral (d.9) the substitution \(t \to 1 - t / z\) and applying Cauchy's formula to the resulting integral, we find
+\begin{equation*}\archiveformula{F (- n, \gamma , z) = \frac{1}{\gamma (\gamma + 1) \dots (\gamma + n - 1)} z^{1 - \gamma} e^{z} \frac{\mathrm{d}^{n}}{\mathrm{d} z^{n}} (e^{- z} z^{\gamma + n - 1}).}\tag{d.11}\label{eq:d.11}\end{equation*}
+
+If also \(\gamma =\) a positive integer \(m\), we have the formula
+\begin{equation*}\archiveformula{F (- n, m, z) = \frac{(- 1)^{m - 1}}{m (m + 1) \dots (m + n - 1)} e^{z} \frac{\mathrm{d}^{m + n - 1}}{\mathrm{d} z^{m + n - 1}} (e^{- z} z^{n}).}\tag{d.12}\label{eq:d.12}\end{equation*}
+
+% Source PDF p. 676
+This formula is obtained by applying Cauchy's formula to the integral derived from (d.8) by the substitution \(t \to z - t\).
+
+The polynomials \(F(-n, m, z)\), \(0 \leqslant m \leqslant n\), are (apart from a constant factor) the generalized Laguerre polynomials
+\begin{equation*}\archiveformula{\begin{array}{l} L_{n}^{m} (z) = (- 1)^{m} \frac{(n !)^{2}}{m ! (n - m) !} F (- [ n - m ], m + 1, z) \\ = \frac{n !}{(n - m) !} e^{z} \frac{\mathrm{d}^{n}}{\mathrm{d} z^{n}} (e^{- z} z^{n - m}) \\ = (- 1)^{m} \frac{n !}{(n - m) !} e^{z} z^{- m} \frac{\mathrm{d}^{n - m}}{\mathrm{d} z^{n - m}} (e^{- z} z^{n}). \end{array}}\tag{d.13}\label{eq:d.13}\end{equation*}
+
+The polynomials \(L_{n}^{m}\) for \(m = 0\) are denoted by \(L_{n}(z)\) and are called simply Laguerre polynomials; from (d.13) we have
+\begin{equation*}\archiveformula{L_{n} (z) = e^{z} \frac{\mathrm{d}^{n}}{\mathrm{d} z^{n}} (e^{- z} z^{n}).}\end{equation*}
+
+The integral representation (d.8) is convenient for obtaining the asymptotic expansion of the confluent hypergeometric function for large \(z\). We deform the contour into two contours \(C_1\) and \(C_2\) (Fig. 56), which pass round the points \(t = 0\) and \(t = z\) respectively; the lower branch of \(C_2\) and the upper branch of \(C_1\) are supposed to join at infinity. To obtain an expansion in inverse powers of \(z\), we take \((-z)^{-s}\) outside the parenthesis in the integrand. In the integral along the contour \(C_2\), we make the substitution \(t \to t + z\); the contour \(C_2\) is thereby transformed into \(C_1\). We thus represent the formula (d.8) as
+\begin{equation*}\archiveformula{\begin{array}{l} F (\alpha , \gamma , z) = \frac{\Gamma (\gamma)}{\Gamma (\gamma - \alpha)} (- z)^{- \alpha} G (\alpha , \alpha - \gamma + 1, - z) + \\ \qquad + \frac{\Gamma (\gamma)}{\Gamma (\alpha)} e^{z} z^{\alpha - \gamma} G (\gamma - \alpha , 1 - \alpha , z), \end{array}}\tag{d.14}\label{eq:d.14}\end{equation*}
+where
+\begin{equation*}\archiveformula{G (\alpha , \beta , z) = \frac{\Gamma (1 - \beta)}{2 \pi i} \int_{C_{1}} \left(1 + \frac{t}{z}\right)^{- \alpha} t^{\beta - 1} e^{t} d t.}\tag{d.15}\label{eq:d.15}\end{equation*}
+
+In raising \(-z\) and \(z\) to powers in the formula (d.14) we must take the arguments which have the smallest absolute value. Finally, expanding \((1 + t / z)^{-\alpha}\) in the integrand in powers of \(t / z\) and applying formula (d.7), we have for \(G(\alpha, \beta, z)\) the asymptotic series
+\begin{equation*}\archiveformula{G (\alpha , \beta , z) = 1 + \frac{\alpha \beta}{1 ! z} + \frac{\alpha (\alpha + 1) \beta (\beta + 1)}{2 ! z^{2}} + \dots}\tag{d.16}\label{eq:d.16}\end{equation*}
+
+Formulae (d.14) and (d.16) give the asymptotic expansion of the function \(F(\alpha, \gamma, z)\).
+
+% Source PDF p. 677
+For positive integral \(\gamma\), the second term in the general solution (d.4) of equation (d.2) is either the same as the first term (if \(\gamma = 1\) ) or meaningless (if \(\gamma > 1\) ). In this case we can take, as a set of two linearly independent solutions, the two terms in formula (d.14), i.e. the integrals (d.8) taken along the contours \(C_1\) and \(C_2\) (these contours, like \(C\), satisfy the required conditions, so that the integrals along them are solutions of equation (d.2)). The asymptotic form of these solutions is given by the formulae already obtained; it remains for us to find their expansion in ascending powers of \(\alpha\). To do this, we start from equation (d.14) and the analogous equation for the function \(z^{1 - \gamma}F(\alpha - \gamma + 1,\allowbreak 2 - \gamma,\allowbreak z)\). From these two equations we express \(G(\alpha, \alpha - \gamma + 1, -z)\) in terms of \(F(\alpha, \gamma, z)\) and \(F(\alpha - \gamma + 1, 2 - \gamma, z)\); we then put \(\gamma = p + \epsilon\) ( \(p\) being a positive integer), and pass to the limit \(\epsilon \to 0\), resolving the indeterminacy by L'Hospital's rule. A fairly lengthy calculation gives the following expansion:
+\begin{equation*}\archiveformula{\begin{array}{l} G (\alpha , \alpha - p + 1, - z) = - \frac{\sin \pi \alpha . \Gamma (p - \alpha)}{\pi \Gamma (p)} z^{\alpha} \times \\ \qquad \times \Bigg \{\log z. F (\alpha , p, z) + \sum_{s = 0}^{\infty} \frac{\Gamma (p) \Gamma (\alpha + s) [ \psi (\alpha + s) - \psi (p + s) - \psi (s + 1) ]}{\Gamma (\alpha) \Gamma (s + p) \Gamma (s + 1)} z^{s} + \\ \qquad + \sum_{s = 1}^{p - 1} (- 1)^{s + 1} \frac{\Gamma (s) \Gamma (\alpha - s) \Gamma (p)}{\Gamma (\alpha) \Gamma (p - s)} z^{- s} \Bigg \}, \end{array}}\tag{d.17}\label{eq:d.17}\end{equation*}
+where \(\psi\) denotes the logarithmic derivative of the gamma function: \(\psi(\alpha) = \Gamma'(\alpha)/\Gamma(\alpha)\).

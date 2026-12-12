@@ -1,0 +1,44 @@
+\archiveproblems{习题}
+
+% Source PDF p. 226
+1. 设满足条件\eqref{eq:55.4}，求磁旋等离体在 \(\omega \lesssim |k_{z}| v_{Te}\) 下的电容率张量.
+
+\noindent \textbf{解:} 在相对于小参量 \(k_{\perp}v_{Te}/\omega_{Be}\) 为零级的近似下, 这个情况的分布函数(傅里叶级数\eqref{eq:53.14}.\eqref{eq:53.15}中 s=0 的项)是
+\begin{equation*}\archiveformula{\delta f = Q_{0} \frac{\omega_{B e}}{\mathrm{i} (k_{z} v_{z} - \omega)},}\end{equation*}
+其中
+\begin{equation*}\archiveformula{Q_{0} = - \frac{e f_{0}}{\omega_{B e} T} \frac{1}{2 \pi} \int_{0}^{2 \pi} \boldsymbol{E} \cdot \boldsymbol{v} d \tau = - \frac{e v_{z} E_{z}}{\omega_{B e} T} f_{0}.}\end{equation*}
+
+用这个函数 \(\delta f\) ，极化强度矢量 P 是沿 z 方向，张量 \(\varepsilon_{\alpha\beta} - \delta_{\alpha\beta}\) 的唯一非零分量是
+\begin{equation*}\archiveformula{\varepsilon_{z z} - 1 = \frac{4 \pi e^{2}}{\omega T} \int \frac{f_{0} (p) v_{z}^{2} \mathrm{d}^{3} p}{k_{z} v_{z} - \omega - \mathrm{i} 0}.}\end{equation*}
+
+\archivenote{① 在极限 \(B_0 \to 0\) ，阻尼当然重新出现，因为电子满足条件 \(\omega = k \cdot V \equiv k_{\perp} \cdot V_{\perp}\).}
+
+% Source PDF p. 227
+经过恒等变换
+\begin{equation*}\archiveformula{v_{z}^{2} = \frac{1}{k_{z}} (k_{z} v_{z} - \omega) v_{z} + \frac{\omega}{k_{z}} v_{z},}\end{equation*}
+
+第一项对 \(\mathrm{dp}_z\) 的积分给出零，而第二项给出结果为
+\begin{equation*}\archiveformula{\varepsilon_{z z} - 1 = \frac{\Omega_{e}^{2}}{k_{z}^{2} v_{T e}^{2}} \left[ F \left(\frac{\omega}{\sqrt{2} | k_{z} | v_{T e}}\right) + 1 \right].}\end{equation*}
+
+这个表达式的虚部是
+\begin{equation*}\archiveformula{\varepsilon_{z z}^{\prime \prime} = \frac{\pi^{1 / 2} \omega \Omega_{e}^{2}}{2^{1 / 2} \left| k_{z} \right|^{3} v_{T e}^{3}} \exp \left(- \frac{\omega^{2}}{2 k_{z}^{2} v_{T e}^{2}}\right).}\end{equation*}
+
+2. 对于极端相对论性磁旋电子等离体, 试求在极限 \(k \rightarrow 0\) 时电容率张量的反厄米型部分.
+
+\noindent \textbf{解:} 在相对论性情况, 动理方程\eqref{eq:53.5}仍保持不变. 但是在向\eqref{eq:53.6}形式的变换中, 要用相对论性关系式 \(p = \varepsilon v / c^2\) (其中 \(\varepsilon\) 是电子能量)代替 \(p = m v\), 这导致用 \(\omega_{Be}mc^2 / \varepsilon\) 代替 \(\omega_{Be}\); \hyperref[sec:53]{\S~53} 中随后的公式采用这个变换后依然有效.
+
+当 \(k = 0\) 时，阻尼只是由简单回旋共振引起的。因此，为了计算 \(\varepsilon_{\alpha \beta}\) 的反厄米型部分，只需在\eqref{eq:53.14}和\eqref{eq:53.15}中仅考虑到 \(s = 1\) 的项就够了。类似于\eqref{eq:55.5}和\eqref{eq:55.6}，我们求得
+\begin{equation*}\archiveformula{\delta f = - \frac{\mathrm{i} e p_{\perp} c^{2} \mathrm{e}^{\mathrm{i} \varphi} f_{0}}{2 T \varepsilon (\omega - \omega_{B e} m c^{2} / \varepsilon)} (E_{x} - \mathrm{i} E_{y}).}\end{equation*}
+
+极端相对论性 \((T >> mc^2)\) 函数 \(f_0\) 是①
+\begin{equation*}\archiveformula{f_{0} = \frac{N_{\mathrm{e}} c^{3}}{8 \pi T^{3}} \mathrm{e}^{- \varepsilon / T}.}\end{equation*}
+
+极化强度矢量计算为
+\begin{equation*}\archiveformula{\boldsymbol{P} = \frac{e}{\mathrm{i} \omega} \int \frac{\boldsymbol{p c}^{2}}{\varepsilon} \delta f \mathrm{d}^{3} p,}\end{equation*}
+其中 \(\mathrm{d}^3 p\) 要表达为 \(p^2\mathrm{d}p\mathrm{d}o = p\varepsilon \mathrm{d}\varepsilon \mathrm{d}o / c^2\) ，对do积分，并用 \(cp = (\varepsilon^2 -m^2c^4)^{1 / 2}\) 给出
+\begin{equation*}\archiveformula{\varepsilon_{x x} - 1 = \varepsilon_{y y} - 1 = \mathrm{i} \varepsilon_{x y} = - \frac{\Omega_{\mathrm{e}}^{2} m c^{2}}{12 \omega^{2} T^{4}} \int_{m c^{2}}^{\infty} \frac{\left(\varepsilon^{2} - m^{2} c^{4}\right)^{3 / 2} \mathrm{e}^{- \varepsilon / T} \mathrm{d} \varepsilon}{\varepsilon - \omega_{\mathrm{Be}} m c^{2} / \omega + \mathrm{i} 0}.}\end{equation*}
+
+如果极点 \(\varepsilon = \omega_{Be}mc^2 /\omega\) 位于积分范围，即如果 \(\omega < \omega_{Be}\) ，积分具有虚部．在这个情况，最后结果是
+\begin{equation*}\archiveformula{\varepsilon_{x x}^{\prime \prime} = \varepsilon_{y y}^{\prime \prime} = \varepsilon_{x y}^{\prime} = \frac{\pi \Omega_{\mathrm{e}}^{2} \omega_{B \mathrm{e}}^{3}}{12 \omega^{5}} \left(1 - \frac{\omega^{2}}{\omega_{B \mathrm{e}}^{2}}\right)^{3 / 2} \exp \left(- \frac{m c^{2} \omega_{B \mathrm{e}}}{\omega T}\right).}\end{equation*}
+
+① 在这个表达式中，归一化因子以极端相对论性准确度写出；由于随后相对于 \(p\) 从0至 \(\infty\) 的积分，我们不能令 \(\varepsilon \approx cp\).

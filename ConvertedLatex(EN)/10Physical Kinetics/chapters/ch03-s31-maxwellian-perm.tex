@@ -1,0 +1,69 @@
+\setcounter{section}{30}\section{Permittivity of a Maxwellian plasma}\label{sec:31}
+
+% Source PDF p. 137
+We can apply formula \eqref{eq:29.10} to an electron plasma with an equilibrium (Maxwellian) electron distribution
+\begin{equation*}\archiveformula{f (p_{x}) = \frac{N_{\epsilon}}{(2 \pi m T_{\epsilon})^{1 / 2}} \exp \left(- \frac{p_{x}^{2}}{2 m T_{\epsilon}}\right),}\tag{31.1}\label{eq:31.1}\end{equation*}
+where \(T_{e}\) is the temperature of the electron gas; the quantities pertaining to electrons are given the suffix e with a view to the later consideration of the ion component also. The result is
+\begin{equation*}\archiveformula{\epsilon_{l} (\omega , k) = 1 + \frac{1}{(k a_{e})^{2}} \left[ 1 + F \left(\frac{\omega}{\sqrt{2 k v_{f e}}}\right) \right],}\tag{31.2}\label{eq:31.2}\end{equation*}
+where the function \(F(x)\) is defined by the integral †
+\begin{equation*}\archiveformula{\begin{array}{r l} F (x) & = \frac{x}{\sqrt{\pi}} \int_{x}^{\infty} \frac{e^{- z^{2}} d z}{z - x - i 0} \\ & = \frac{x}{\sqrt{\pi}} P \int_{x}^{\infty} \frac{e^{- z^{2}} d z}{z - x} + i \sqrt{\pi} x e^{- x^{2}} \end{array}}\tag{31.3}\label{eq:31.3}\end{equation*}
+and the parameters used are
+\begin{equation*}\archiveformula{v_{T e} = \sqrt{(T_{e} / m)}, \quad a_{e} = \sqrt{(T_{e} / 4 \pi N_{e} e^{2})}.}\tag{31.4}\label{eq:31.4}\end{equation*}
+
+The quantity \(v_{Te}\) is a mean thermal speed of the electrons; \(a_{e}\) is the Debye length, determined by their charge, temperature and density.
+
+The limiting expressions for the function \(F(x)\) for large and small \(x\) are easily found directly from the definition \eqref{eq:31.3}. For \(x \gg 1\), we write
+\begin{equation*}\archiveformula{\frac{x}{\sqrt{\pi}} \mathrm{P} \int_{- x}^{x} \frac{e^{- z^{2}} d z}{z - x} = - \frac{1}{\sqrt{\pi}} \int_{- x}^{x} e^{- z^{2}} \left(1 + \frac{z}{x} + \frac{z^{2}}{x^{2}} + \dots\right) d z.}\end{equation*}
+
+The integrals of the terms odd in x are zero; the remainder give
+\begin{equation*}\archiveformula{F (x) + 1 \approx - \frac{1}{2 x^{2}} - \frac{3}{4 x^{4}} + i \sqrt{\pi x} e^{- x^{2}}, \quad x \geqslant 1.}\tag{31.5}\label{eq:31.5}\end{equation*}
+
+For \(x \ll 1\), we first make the change of variable of integration \(z = u + x\), and then
+
+\archivenote{The various representations of \(F(x)\), and detailed numerical tables of it, are given by V. N. Faddeeva and N. M. Terent'ev. Tables of Values of the Function \(w(2) = e^{-\beta} [1 - (2i\sqrt{n}) f_0 e^{\beta} d]\) for Complex Argument, Pergamon. Oxford, 1961. The function \(w(x)\) which they tabulate is related to \(F(x)\) by \(F(x) = i\sqrt{\pi xw(x)}\). See also M. Abramowitz and I. A. Stegan, Handbook of Mathematical Functions, National Bureau of Standards, Washington, 1964; Dover Publishing Company, New York, 1965. Another convenient, and more comprehensive, tabulation is that of \(Z(x) = F(x)/x\) by B. D. Fried and S. D. Conte, The Plasma Dispersion Function, Academic Press, New York, 1961.}
+
+% Source PDF p. 138
+expand in powers of x:
+\begin{equation*}\archiveformula{\begin{array}{r l} \frac{x}{\sqrt{\pi}} \mathrm{P} \int_{- x}^{x} \frac{e^{- z^{2}} d z}{z - x} & = \frac{x e^{- x^{2}}}{\sqrt{\pi}} \mathrm{P} \int_{- x}^{x} e^{- u^{2} - 2 u x} \frac{d u}{u} \\ & \approx \frac{x}{\sqrt{\pi}} \mathrm{P} \int_{- x}^{x} e^{- u^{2}} \left(\frac{1}{u} - 2 x\right) d u. \end{array}}\end{equation*}
+
+The principal value of the integral of the first term (odd in \(u\) ) is zero, and the second term gives
+\begin{equation*}\archiveformula{F (x) = - 2 x^{2} + \mathrm{i} \sqrt{\pi} x, \quad x <   1.}\tag{31.6}\label{eq:31.6}\end{equation*}
+
+These formulae can be used to write down limiting expressions for the permittivity. At high frequencies, we have
+\begin{equation*}\archiveformula{\begin{array}{l} \epsilon_{t} = 1 - \frac{\Omega_{e}^{2}}{\omega^{2}} \left(1 + \frac{3 k^{2} v_{t e}^{2}}{\omega^{2}}\right) \\ \qquad + i \sqrt{\frac{\pi}{2} \frac{\omega \Omega_{e}^{2}}{(k v_{T e})^{3}}} \exp \left(- \frac{\omega^{2}}{2 k^{2} v_{T e}^{2}}\right) \quad \text{ for } \quad \omega / k v_{t e} \gg 1. \end{array}}\tag{31.7}\label{eq:31.7}\end{equation*}
+
+The parameter
+\begin{equation*}\archiveformula{\Omega_{e} = v_{T e} / a_{e} = \sqrt{(4 \pi N_{e} e^{2} / m)}}\tag{31.8}\label{eq:31.8}\end{equation*}
+is the plasma frequency or Langmuir frequency for electrons. In the case \(\omega / k v_{Te} \gg 1\), spatial dispersion leads, as it should, to only small corrections in the permittivity, and the imaginary part of \(\epsilon_{i}\) is exponentially small, since in a Maxwelliam distribution only an exponentially small fraction of the electrons have speeds \(v_{x} = \omega / k \gg v_{Te}\). The limiting value of the permittivity, which is independent of \(k\), is
+\begin{equation*}\archiveformula{\epsilon (\omega) = 1 - \left(\Omega_{e} / \omega\right)^{2}.}\tag{31.9}\label{eq:31.9}\end{equation*}
+
+This expression applies to both the longitudinal and the transverse permittivity; see \eqref{eq:28.8}. It is easily derived by straightforward arguments without the use of the transport equation. As \(k \to 0\), the wave field may be regarded as uniform, and the electron equation of motion \(m\dot{\mathbf{v}} = -e\mathbf{E}\) then gives \(\mathbf{v} = e\mathbf{E} / im\omega\), so that the current density due to the electrons is
+\begin{equation*}\archiveformula{\mathbf{j} = - (e^{2} N_{e} / \mathrm{i} m \omega) \mathbf{E}.}\end{equation*}
+
+We also have
+\begin{equation*}\archiveformula{\mathbf{j} = - \mathrm{i} \omega \mathbf{P} = - \mathrm{i} \omega \frac{\epsilon (\omega) - 1}{4 \pi} \mathbf{E}.}\end{equation*}
+
+A comparison of the two expressions gives formula \eqref{eq:31.9}. In the opposite limiting case of low frequencies,
+\begin{equation*}\archiveformula{\epsilon_{1} = 1 + \left(\frac{\Omega_{e}}{k v_{T e}}\right)^{2} \left[ 1 - \left(\frac{\omega}{k v_{T e}}\right)^{2} + \mathrm{i} \sqrt{\frac{\pi}{2} \frac{\omega}{k v_{T e}}} \right] \quad \text{ for } \quad \omega / k v_{T e} \ll 1.}\tag{31.10}\label{eq:31.10}\end{equation*}
+
+% Source PDF p. 139
+It should be noted that the spatial dispersion eliminates the pole at \(\omega = 0\) of the permittivity in an ordinary conducting medium, and that the imaginary part of the permittivity is relatively small (though not exponentially small) at low frequencies also, in this case because of the smallness of the electron phase volume in which the condition \(\mathbf{k},\mathbf{v} = \omega\) is satisfied.
+
+It has been shown in \hyperref[sec:29]{\S~29} that the function \(\epsilon_{i}(\omega)\) defined by the integral \eqref{eq:29.10} has no singularity in the upper half-plane of \(\omega\), and its singularities in the lower half-plane are determined by those of \(df(p_{x})/dp_{x}\) as a function of the complex variable \(p_{x}\). For a Maxwellian distribution, however, the function
+\begin{equation*}\archiveformula{d f (p_{x}) / d p_{x} \propto p_{x} \exp (- p_{x}^{2} / 2 m T)}\end{equation*}
+has no singularity at a finite distance anywhere in the complex \(p_{x}\) -plane, i.e. it is an entire function. Hence the permittivity of a Maxwellian collisionless plasma is also an entire function of \(\omega\), having no singularity for finite \(\omega\).
+
+So far, we have considered only the contribution to the permittivity from the electron component of the plasma. The contribution from the ion component is calculated in exactly the same way, and the two contributions to \(\epsilon_{i}-1\) are simply added. We thus have the evident generalization of \eqref{eq:31.2}:
+\begin{equation*}\archiveformula{\epsilon_{i} - 1 = \frac{1}{(k a_{e})^{2}} \left[ F \left(\frac{\omega}{\sqrt{2 k v_{T e}}}\right) + 1 \right] + \frac{1}{(k a_{i})^{2}} \left[ F \left(\frac{\omega}{\sqrt{2 k v_{T i}}}\right) + 1 \right].}\tag{31.11}\label{eq:31.11}\end{equation*}
+
+The suffixes e and i denote quantities pertaining to electrons and ions;
+\begin{equation*}\archiveformula{\left. \begin{array}{c} v_{T i} = (T_{i} / M)^{1 / 2}, \quad a_{i} = v_{T i} / \Omega_{i} = [ T_{i} / 4 \pi N_{i} (z e)^{2} ]^{1 / 2}, \\ \Omega_{i}^{2} = 4 \pi N_{i} (z e)^{2} / M, \end{array} \right\}}\tag{31.12}\label{eq:31.12}\end{equation*}
+where M and ze are the ion mass and charge. The expression \eqref{eq:31.11} pertains to a "two-temperature" plasma, in which each component has the equilibrium distribution but with a different temperature, so that the electrons and ions are not in equilibrium with each other. This occurs naturally, in view of the large difference in mass which impedes the exchange of energy in electron-ion collisions.
+
+The most usual situation is that where \(T_{i} \lesssim T_{e}\) and \(v_{Ti} \ll v_{Te}\). Since we also always have \(\Omega_{i} \ll \Omega_{e}\), it is easy to deduce that when \(\omega \gg kv_{Te} \gg kv_{Ti}\) the contribution of the ions is negligible and so formula \eqref{eq:31.7} is valid. In the opposite limiting case, we have
+\begin{equation*}\archiveformula{\epsilon_{i} - 1 = \frac{1}{(k a_{e})^{2}} + \frac{1}{(k a_{i})^{2}} + i \sqrt{\frac{\pi}{2} \frac{\omega}{(k a_{i})^{2} k v_{T i}}},}\tag{31.13}\label{eq:31.13}\end{equation*}
+\begin{equation*}\archiveformula{\omega \ll k v_{T i} \ll k v_{T e}.}\end{equation*}
+
+The case where \(kv_{\Pi} \ll \omega \ll kv_{Te}\) will be discussed in \hyperref[sec:32]{\S~32}.
+
+All the calculations in §\hyperref[sec:30]{\S~30} and 31 have been made for the longitudinal part of the permittivity. The calculation of the transverse permittivity is of less interest, because the transverse field usually reduces to ordinary electromagnetic waves for which the frequency and the wave number are related by \(\omega k = c / \nabla e_{i}\); then \(\omega k > \triangleright v_{m}\), i.e. \(\omega \gg k v_{m}\), so that the spatial dispersion is small and the permittivity is given by \eqref{eq:31.9}. For these waves there is also no Landau damping; since the phase velocity of the wave exceeds the speed of light, the plasma contains no particles capable of moving in phase with the wave. (The proof of this statement requires, strictly speaking, a relativistic treatment; see Problem 4.)

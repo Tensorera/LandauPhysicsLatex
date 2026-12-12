@@ -1,0 +1,150 @@
+\setcounter{section}{91}\section{曲率张量的特性}\label{sec:92}
+
+% Source PDF p. 305
+曲率张量具有对称性，为了完全揭示这个性质需要从混合分量 \(R^{i}_{klm}\) 变到协变分量：
+\begin{equation*}\archiveformula{R_{i k l m} = g_{i n} R^{n} \symbf{\Omega}_{k l m}.}\end{equation*}
+
+经过简单变换，很容易得到 \(R_{iklm}\) 的表达式如下：
+\begin{equation*}\archiveformula{\begin{array}{l} R_{i k l m} = \frac{1}{2} \left(\frac{\partial^{2} g_{i m}}{\partial x^{k} \partial x^{l}} + \frac{\partial^{2} g_{k l}}{\partial x^{i} \partial x^{m}} - \frac{\partial^{2} g_{i l}}{\partial x^{k} \partial x^{m}} - \frac{\partial^{2} g_{k m}}{\partial x^{i} \partial x^{l}}\right) + \\ \qquad + g_{n p} (\Gamma_{k l}^{n} \Gamma_{i m}^{p} - \Gamma_{k m}^{n} \Gamma_{i l}^{p}). \end{array}}\tag{92.1}\label{eq:92.1}\end{equation*}
+
+从这个式子立刻可以看出下面的对称性质：
+\begin{equation*}\archiveformula{R_{i k l m} = - R_{k i l m} = - R_{i k m l},}\tag{92.2}\label{eq:92.2}\end{equation*}
+\begin{equation*}\archiveformula{R_{i k l m} = R_{l m i k},}\tag{92.3}\label{eq:92.3}\end{equation*}
+
+也就是说，就指标 \(ik\) 和 \(lm\) 中的每一对而言，张量都是反对称的，而如果将指标对 \(ik\) 和 \(lm\) 相互交换位置，则张量是对称的。特别地， \(R_{iklm}\) 的所有 \(i = k\) 或者 \(l = m\) 的分量都为零。
+
+接下来容易验证，假如我们轮换 \(R_{iklm}\) 的任意三个指标，并将这样所得到三个分量相加，那么，结果将为零.
+
+\begin{equation*}\archiveformula{R_{i k l m} + R_{i m k l} + R_{i l m k} = 0}\tag{92.4}\label{eq:92.4}\end{equation*}
+
+（其余的此类关系式可以按照\eqref{eq:92.2}和\eqref{eq:92.3}的性质从\eqref{eq:92.4}自动获得）.
+
+% Source PDF p. 306
+最后，我们还要证明下面的比安基恒等式：
+\begin{equation*}\archiveformula{R^{n}_{i k l; m} + R^{n}_{i m k; l} + R^{n}_{i l m; k} = 0.}\tag{92.5}\label{eq:92.5}\end{equation*}
+
+使用局域测地坐标系，可以很方便地检验上面的恒等式. 由于它的张量特性，关系式\eqref{eq:92.5}在任何坐标系中都是有效的. 将\eqref{eq:91.4}式微分，然后将 \(\Gamma_{kl}^{i} = 0\) 代入，在考虑的点上，我们便得到
+\begin{equation*}\archiveformula{R_{i k l; m}^{n} = \frac{\partial R_{i k l}^{n}}{\partial x^{m}} = \frac{\partial^{2} \Gamma_{i l}^{n}}{\partial x^{m} \partial x^{k}} - \frac{\partial^{2} \Gamma_{i k}^{n}}{\partial x^{m} \partial x^{l}}.}\end{equation*}
+
+利用上面的式子，很容易证明\eqref{eq:92.5}的确是成立的.
+
+用缩并的方法可以从曲率张量构造出一个二阶张量. 我们只能用一种方式进行这种缩并: 按照指标 \(i\) 和 \(k\) 或者 \(l\) 和 \(m\) 对张量 \(R_{iklm}\) 进行缩并, 由于其反对称性, 给出的结果是零, 而按照其他任何指标对进行的缩并会得到相同的结果, 只是符号可能相反. 我们按照下面的方式定义张量 \(R_{ik}\) (它被称为里奇张量)\footnote{文献中也使用其他的方式对张量 \(R_{ik}\) 进行定义：按照第一个和最后一个指标对 \(R_{iklm}\) 进行缩并。这样的定义和我们采用的定义的不同之处在于符号。}:
+\begin{equation*}\archiveformula{R_{i k} = g^{l m} R_{l i m k} = R_{i l k}^{l}.}\tag{92.6}\label{eq:92.6}\end{equation*}
+
+按照\eqref{eq:91.4}，我们有：
+\begin{equation*}\archiveformula{R_{i k} = \frac{\partial \Gamma_{i k}^{l}}{\partial x^{l}} - \frac{\partial \Gamma_{i l}^{l}}{\partial x^{k}} + \Gamma_{i k}^{l} \Gamma_{l m}^{m} - \Gamma_{i l}^{m} \Gamma_{k m}^{l}.}\tag{92.7}\label{eq:92.7}\end{equation*}
+
+这个张量显然是对称的：
+\begin{equation*}\archiveformula{R_{i k} = R_{k i}.}\tag{92.8}\label{eq:92.8}\end{equation*}
+
+最后缩并 \(R_{ik}\) ，我们将得到不变量
+\begin{equation*}\archiveformula{R = g^{i k} R_{i k} = g^{i l} g^{k m} R_{i k l m},}\tag{92.9}\label{eq:92.9}\end{equation*}
+
+它叫做空间的曲率标量.
+
+张量 \(R_{ik}\) 的分量满足微分恒等式，它由比安基恒等式\eqref{eq:92.5}按照指标对 \(ik\) 和 \(ln\) 进行缩并而得到：
+\begin{equation*}\archiveformula{R_{m; l}^{l} = \frac{1}{2} \frac{\partial R}{\partial x^{m}}.}\tag{92.10}\label{eq:92.10}\end{equation*}
+
+因为有\eqref{eq:92.2}—\eqref{eq:92.4}的各关系存在，并非所有的曲率张量的分量都是独立的。我们现在就来确定曲率张量的独立分量的数目。
+
+由上面写出的公式给出的曲率张量的定义对任意维度空间都适用. 首先我们考虑一个二维空间的情形，亦即考虑一个普通曲面；在这种情况下（区别于四维数值）我们用 \(P_{abcd}\) 表示曲率张量，而度规张量用 \(\gamma_{ab}\) 表示，指标\(a, b, \cdots\) 可以取 1,2 两个值. 由于 \(ab\) 和 \(cd\) 当中的每一对的两个指标都应该有不同的值, 那么显然, 所有非零的曲率张量的分量要么相同, 要么仅相差正负号. 这样一来, 在这种情况下只有一个独立的分量, 例如 \(P_{1212}\). 容易发现, 在这种情况下曲率标量等于
+% Source PDF p. 307
+\begin{equation*}\archiveformula{P = \frac{2 P_{1212}}{\gamma}, \quad \gamma \equiv | \gamma_{\alpha \beta} | = \gamma_{11} \gamma_{22} - (\gamma_{12})^{2}.}\tag{92.11}\label{eq:92.11}\end{equation*}
+
+量 P/2 正是曲面的高斯曲率 K.
+
+\begin{equation*}\archiveformula{\frac{P}{2} = K = \frac{1}{\rho_{1} \rho_{2}},}\tag{92.12}\label{eq:92.12}\end{equation*}
+其中 \(\rho_{1}, \rho_{2}\) 是曲面上给定点的主曲率半径（注意， \(\rho_{1}\) 和 \(\rho_{2}\) 认为具有相同的符号，如果它们对应的曲率中心位于曲面的同一侧。如果它们的曲率中心位于曲面的不同侧，那么它们具有相反的符号；第一种情况下 \(K > 0\) ，而第二种情况 \(K < 0\) ）\footnote{在指定点 \((x = y = 0)\) 附近以下列形式写出曲面方程 \(z = x^{2} / (2\rho_{1}) + y^{2} / (2\rho_{2})\) ，可以容易得出公式\eqref{eq:92.12}．那么曲面上线元的平方是}。
+
+现在我们过渡到三维空间的曲率张量，我们将其表示为 \(P_{\alpha \beta \gamma \delta}\) ，而度规张量用 \(\gamma_{\alpha \beta}\) 表示，其中指标 \(\alpha, \beta, \cdots\) 可以取 1,2,3. 指标对 \(\alpha \beta\) 和 \(\gamma \delta\) 总共可以取三个实质上不同的数值组合：23,31,12（一对指标内的置换仅改变张量分量的符号）。由于张量 \(P_{\alpha \beta \gamma \delta}\) 在这些指标对置换时是对称的，所以总共有 \(3 \cdot 2 / 2 = 3\) 个带有不同的指标对的独立的分量，同时也有 3 个带有相同指标对的分量。恒等式\eqref{eq:92.4}不会增加新的限制。因此，在三维空间里曲率张量有 6 个独立分量。对称张量 \(P_{\alpha \beta}\) 也有同样多的分量。因此，根据线性关系 \(P_{\alpha \beta} = g^{\gamma \delta} P_{\gamma \alpha \delta \beta}\) ，张量 \(P_{\alpha \beta \gamma \delta}\) 的所有分量可以用 \(P_{\alpha \beta}\) 和度规张量 \(\gamma_{\alpha \beta}\) 来表示（参见习题 1）。假如我们选择一个坐标系，它在给定点是笛卡儿坐标系，那么对其进行适当旋转就能够将张量 \(P_{\alpha \beta}\) 变到主轴上\footnote{实际计算张量 \(P_{\alpha \beta}\) 的主值的时候没有必要在给定的点转换到笛卡儿坐标系. 这些值可以确定为方程 \(|P_{\alpha \beta} - \lambda \gamma_{\alpha \beta}| = 0\) 的根 \(\lambda\).}。因此，在每一点上，三维空间的曲率由三个量来决定\footnote{关于张量 \(P_{\alpha \beta \gamma \delta}\) 的知识使得我们能够确定空间里任何一个曲面的高斯曲率 \(K\). 这里仅指出，如果 \(x^{1}, x^{2}, x^{3}\) 是正交的坐标系，那么}。
+
+\archivenote{就是垂直于 \(x^3\) 轴的“平面”的高斯曲率. 这里的“平面”理解为由测地线构成的曲面.}
+
+\archivenote{\(\mathrm{d}l^2 = \left(1 + \frac{x^2}{\rho_1^2}\right)\mathrm{d}x^2 +\left(1 + \frac{y^2}{\rho_2^2}\right)\mathrm{d}y^2 +2\frac{xy}{\rho_1\rho_2}\mathrm{d}x\mathrm{d}y.\)}
+
+\archivenote{按照公式\eqref{eq:92.1}（其中只需要带有 \(\gamma_{\alpha \beta}\) 的二阶导数的项）在点 \(x = y = 0\) 上计算 \(P_{1212}\) 的值就可以得到\eqref{eq:92.12}.}
+
+\archivenote{\(K = \frac{P_{1212}}{\gamma_{11}\gamma_{22} - (\gamma_{12})^2}\)}
+
+% Source PDF p. 308
+最后，我们来讨论四维空间。指标对 \(ik\) 和 \(lm\) 在这种情况下可以取6个不同的数值组合：01,02,03,23,31,12。因此 \(R_{iklm}\) 具有6个带有相同指标对的分量和 \(6 \cdot 5 / 2 = 15\) 个带有不同指标对的分量。然而，后者的所有的分量并不都是相互独立的：其中有三个分量的四个指标都不相同，它们可以按照\eqref{eq:92.4}用一个恒等式联系起来：
+\begin{equation*}\archiveformula{R_{0123} + R_{0312} + R_{0231} = 0.}\tag{92.13}\label{eq:92.13}\end{equation*}
+
+这样一来，在四维空间里曲率张量一共有20个独立的分量.
+
+选择一个坐标系，它在给定点为伽利略坐标系，考虑这个坐标系的旋转变换（因而 \(g_{ik}\) 的值在我们所考虑之点并不改变），我们可以做到使曲率张量的6个分量为零（四维坐标系有6种独立的旋转方式）。因此，四维空间每一点的曲率将由14个量所决定。
+
+如果 \(R_{ik}=0^{①}\) ，那么在任意的坐标系中曲率张量总共有10个独立分量。适当的坐标变换可以将张量 \(R_{iklm}\) （在四维空间的给定的点上）化为“正则”形式，此时它的分量通常可用4个独立的值来表示；在特殊情况下这个数目还可以更小。
+
+如果 \(R_{ik} \neq 0\) ，那么在从曲率张量中分离掉用分量 \(R_{ik}\) 表示的特定部分之后，可以用（和 \(R_{ik} = 0\) 时）相同的方法对它进行分类。就是说，构造张量\footnote{这个复杂的表达式可以写成更加紧凑的形式，}
+\begin{equation*}\archiveformula{\begin{array}{r l} & C_{i k l m} = R_{i k l m} - \frac{1}{2} R_{i l} g_{k m} + \frac{1}{2} R_{i m} g_{k l} + \\ & \qquad + \frac{1}{2} R_{k l} g_{i m} - \frac{1}{2} R_{k m} g_{i l} + \frac{1}{6} R (g_{i l} g_{k m} - g_{i m} g_{k l}). \end{array}}\tag{92.14}\label{eq:92.14}\end{equation*}
+
+容易看出，这个张量具备张量 \(R_{iklm}\) 的所有对称性，但是按指标对（il或km）进行缩并后得到零.
+
+下面说明在 \(R_{ik} = 0\) 的情况下如何对曲率张量的正则形式的可能种类进行分类（A. Z. Petrov, 1950）.
+
+假设四维空间给定点上的度规已化为伽利略形式. 我们把张量 \(R_{iklm}\) 的20个独立分量的集合表示为以下面的方式确定的3个三维张量的总和：
+\begin{equation*}\archiveformula{A_{\alpha \beta} = R_{0 \alpha 0 \beta}, \quad C_{\alpha \beta} = \frac{1}{4} e_{\alpha \gamma \delta} e_{\beta \lambda \mu} R_{\gamma \delta \lambda \mu}, \quad B_{\alpha \beta} = \frac{1}{2} e_{\alpha \gamma \delta} R_{0 \beta \gamma \delta}}\tag{92.15}\label{eq:92.15}\end{equation*}
+
+\archivenote{\(C_{iklm}=R_{iklm}-R_{l[i}g_{k]m}+R_{m[i}g_{k]l}+\frac{1}{3}R g_{l[i}g_{k]m}\)}
+
+\archivenote{\(A_{[ik]} = \frac{1}{2} (A_{ik} - A_{ki})\).}
+
+\archivenote{① 下面（\hyperref[sec:95]{\S~95}）我们将看到，真空中引力场的曲率张量具备这些性质.}
+
+\archivenote{其中方括号的涵义是沿着其中的指标进行反对称运算：}
+
+\archivenote{张量\eqref{eq:92.14}称做外尔张量.}
+
+% Source PDF p. 309
+\((e_{\alpha \beta \gamma}\) 是单位反对称张量; 由于三维度规是笛卡儿的, 在求和的时候没有必要对上下指标进行区分). 张量 \(A_{\alpha \beta}\) 和 \(C_{\alpha \beta}\) 按照定义是对称的; 张量 \(B_{\alpha \beta}\) 一般来讲是不对称的, 而按照 \eqref{eq:92.13} 它的迹为零. 按照定义 \eqref{eq:92.15} 我们有, 例如:
+\begin{equation*}\archiveformula{B_{11} = R_{0123}, \quad B_{21} = R_{0131}, \quad B_{31} = R_{0112}, \quad C_{11} = R_{2323}, \dots}\end{equation*}
+
+容易看出，条件 \(R_{km} = g^{il}R_{iklm} = 0\) 等价于张量\eqref{eq:92.15}分量之间下列的关系式：
+\begin{equation*}\archiveformula{A_{\alpha \alpha} = 0, \quad B_{\alpha \beta} = B_{\beta \alpha}, \quad A_{\alpha \beta} = - C_{\alpha \beta}.}\tag{92.16}\label{eq:92.16}\end{equation*}
+
+接下来引入对称的复张量
+\begin{equation*}\archiveformula{D_{\alpha \beta} = \frac{1}{2} (A_{\alpha \beta} + 2 \mathrm{i} B_{\alpha \beta} - C_{\alpha \beta}) = A_{\alpha \beta} + \mathrm{i} B_{\alpha \beta}.}\tag{92.17}\label{eq:92.17}\end{equation*}
+
+这样将两个实三维张量 \(A_{\alpha \beta}\) 与 \(B_{\alpha \beta}\) 合并为一个复张量正好对应于将两个矢量 \(\pmb{E}\) 和 \(\pmb{H}\) 合并为复矢量 \(\pmb{F}\) （见 \hyperref[sec:25]{\S~25}），而结果中产生的 \(D_{\alpha \beta}\) 与四维张量 \(R_{iklm}\) 之间的联系对应于 \(\pmb{F}\) 与四维张量 \(F_{ik}\) 之间的联系。由此可得，张量 \(R_{iklm}\) 的四维变换等价于对张量 \(D_{\alpha \beta}\) 进行三维复转动。
+
+关于这些转动，可以将本征值 \(\lambda = \lambda' + \mathrm{i}\lambda''\) 和本征矢量 \(n_{\alpha}\) （一般说来是复数）定义为下列方程组的解
+\begin{equation*}\archiveformula{D_{\alpha \beta} n_{\beta} = \lambda n_{\alpha}.}\tag{92.18}\label{eq:92.18}\end{equation*}
+
+\(\lambda\) 的值是曲率张量的不变量. 由于迹 \(D_{\alpha \alpha} = 0\), 方程 \eqref{eq:92.18} 的根的和同样为零.
+
+\begin{equation*}\archiveformula{\lambda^{(1)} + \lambda^{(2)} + \lambda^{(3)} = 0.}\end{equation*}
+
+根据独立的本征矢量 \(n_{\alpha}\) 的数目，我们接下来对曲率张量进行分类，即将它归为彼得罗夫正则型I—III几种可能的情况.
+
+I型. 具有三个独立的本征矢量. 在这种情况下它们的平方 \(n_{\alpha} n^{\alpha}\) 不为零, 并且通过适当的转动可把张量 \(D_{\alpha \beta}\), 从而随之把 \(A_{\alpha \beta}\) 和 \(B_{\alpha \beta}\) 转化为对角形式:
+\begin{equation*}\archiveformula{\begin{array}{c} A_{\alpha \beta} = \left( \begin{array}{c c c} \lambda^{(1)^{\prime}} & 0 & 0 \\ 0 & \lambda^{(2)^{\prime}} & 0 \\ 0 & 0 & - \lambda^{(1)^{\prime}} - \lambda^{(2)^{\prime}} \end{array} \right), \\ B_{\alpha \beta} = \left( \begin{array}{c c c} \lambda^{(1)^{\prime \prime}} & 0 & 0 \\ 0 & \lambda^{(2)^{\prime \prime}} & 0 \\ 0 & 0 & - \lambda^{(1)^{\prime \prime}} - \lambda^{(2)^{\prime \prime}} \end{array} \right). \end{array}}\tag{92.19}\label{eq:92.19}\end{equation*}
+
+% Source PDF p. 310
+在这种情况下曲率张量有 4 个独立不变量\footnote{对于存在简并的情形，即当 \(\lambda^{(1)'} = \lambda^{(2)'}\), \(\lambda^{(1)''} = \lambda^{(2)''}\) 时，称做 D 型.}.
+
+复数不变量 \(\lambda^{(1)}\), \(\lambda^{(2)}\) 可以用复数标量以代数形式表示:
+\begin{equation*}\archiveformula{\begin{array}{l} {I_{1} = \frac{1}{48} (R_{i k l m} R^{i k l m} - \mathrm{i} R_{i k l m} \stackrel {*} {R}^{i k l m}),} \\ {I_{2} = \frac{1}{96} (R_{i k l m} R^{l m p r} R_{p r} \stackrel {i k} {+} \mathrm{i} R_{i k l m} R^{l m p r} \stackrel {*} {R}_{p r} \stackrel {i k} {)},} \end{array}}\tag{92.20}\label{eq:92.20}\end{equation*}
+其中字母上方的星号代表对偶张量:
+\begin{equation*}\archiveformula{\stackrel {*} {R}_{i k l m} = \frac{1}{2} E_{i k p r} R^{p r}_{l m}.}\end{equation*}
+
+借助于\eqref{eq:92.19}计算 \(I_{1}, I_{2}\) ，我们得到：
+\begin{equation*}\archiveformula{I_{1} = \frac{1}{3} (\lambda^{(1) 2} + \lambda^{(2) 2} + \lambda^{(3) 2}), \quad I_{2} = \frac{1}{2} \lambda^{(1)} \lambda^{(2)} (\lambda^{(1)} + \lambda^{(2)}).}\tag{92.21}\label{eq:92.21}\end{equation*}
+
+这些公式使我们能够在任何参考系中由 \(R_{iklm}\) 的值出发计算 \(\lambda^{(1)},\lambda^{(2)}\)
+
+Ⅱ型. 具有两个独立的本征矢量. 其中一个的平方等于零, 由于这个原因它不能够当做坐标轴的方向. 但是, 可以认为它位于平面 \(x^{1}x^{2}\) 之内; 那么 \(n_{2} = \mathrm{i}n_{1}, n_{3} = 0\). 相应的方程 \eqref{eq:92.18} 给出:
+\begin{equation*}\archiveformula{D_{11} + \mathrm{i} D_{12} = \lambda , \quad D_{22} - \mathrm{i} D_{12} = \lambda ,}\end{equation*}
+由此
+\begin{equation*}\archiveformula{D_{11} = \lambda - \mathrm{i} \mu , \quad D_{22} = \lambda + \mathrm{i} \mu , \quad D_{12} = \mu .}\end{equation*}
+
+复数值 \(\lambda = \lambda' + \mathrm{i}\lambda''\) 是标量并且不能改变. 数值 \(\mu\) 经由适当的复转动可以被赋予任意（不为零）的数值；因此可以不失一般性地认为它是实数的. 结果我们得到以下实张量 \(A_{\alpha \beta}, B_{\alpha \beta}\) 的正则型：
+\begin{equation*}\archiveformula{A_{\alpha \beta} = \left( \begin{array}{c c c} \lambda^{\prime} & \mu & 0 \\ \mu & \lambda^{\prime} & 0 \\ 0 & 0 & - 2 \lambda^{\prime} \end{array} \right), \quad B_{\alpha \beta} = \left( \begin{array}{c c c} \lambda^{\prime \prime} - \mu & 0 & 0 \\ 0 & \lambda^{\prime \prime} + \mu & 0 \\ 0 & 0 & - 2 \lambda^{\prime \prime} \end{array} \right).}\tag{92.22}\label{eq:92.22}\end{equation*}
+
+在这种情况下总共有两个不变量 \(\lambda'\) 和 \(\lambda''\). 并且按照\eqref{eq:92.21} \(I_1 = \lambda^2, I_2 = \lambda^3\) ，于是 \(I_1^3 = I_2^2\).
+
+Ⅲ型. 只有一个本征矢量, 且其平方为零. 于是所有的本征值 \(\lambda\) 相同, 并且为零. 求解方程 \eqref{eq:92.18} 能够导出 \(D_{11} = D_{22} = D_{12} = 0\), \(D_{13} = \mu\), \(D_{23} = \mathrm{i}\mu\), 于是
+\begin{equation*}\archiveformula{A_{\alpha \beta} = \left( \begin{array}{c c c} 0 & 0 & \mu \\ 0 & 0 & 0 \\ \mu & 0 & 0 \end{array} \right), \quad B_{\alpha \beta} = \left( \begin{array}{c c c} 0 & 0 & 0 \\ 0 & 0 & \mu \\ 0 & \mu & 0 \end{array} \right).}\tag{92.23}\label{eq:92.23}\end{equation*}
+
+% Source PDF p. 311
+在这种情况下曲率张量完全没有不变量，我们遇到了独特的情况：四维空间是弯曲的，但不存在可以作为它的曲率度量的不变量 ①.

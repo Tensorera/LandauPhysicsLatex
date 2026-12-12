@@ -1,0 +1,56 @@
+\setcounter{section}{22}\section{电磁场张量}\label{sec:23}
+
+% Source PDF p. 81
+在 \hyperref[sec:17]{\S~17} 中, 我们从写成三维形式的拉格朗日量 \eqref{eq:16.4} 导出了电荷在场内运动的方程. 现在我们直接从写成四维形式的作用量 \eqref{eq:16.1} 导出同样的方程.
+
+最小作用量原理是：
+\begin{equation*}\archiveformula{\delta S = \delta \int_{a}^{b} \left(- m c \mathrm{d} s - \frac{e}{c} A_{i} \mathrm{d} x^{i}\right) = 0.}\tag{23.1}\label{eq:23.1}\end{equation*}
+
+注意到 \(\mathrm{ds} = \sqrt{\mathrm{dx}_i\mathrm{dx}^i}\) ，我们便求得（为了简便起见，下面我们略去积分限 \(a\) 和 \(b)\) ：
+\begin{equation*}\archiveformula{\delta S = - \int \left(m c \frac{\mathrm{d} x_{i} \mathrm{d} \delta x^{i}}{\mathrm{d} s} + \frac{e}{c} A_{i} \mathrm{d} \delta x^{i} + \frac{e}{c} \delta A_{i} \mathrm{d} x^{i}\right) = 0.}\end{equation*}
+
+将被积函数中前两项作分部积分，并且在第一项中令 \(\mathrm{d}x_{i} / \mathrm{d}s = u_{i}\) ，其中 \(u_{i}\) 是四维速度的分量。于是，
+\begin{equation*}\archiveformula{\int \left(m c \mathrm{d} u_{i} \delta x^{i} + \frac{e}{c} \delta x^{i} \mathrm{d} A_{i} - \frac{e}{c} \delta A_{i} \mathrm{d} x^{i}\right) - \left(m c u_{i} + \frac{e}{c} A_{i}\right) \delta x^{i} = 0.}\tag{23.2}\label{eq:23.2}\end{equation*}
+
+由于积分的变分是在两个边界具有固定坐标值的条件下取的，上式中的第二项等于零，此外：
+\begin{equation*}\archiveformula{\delta A_{i} = \frac{\partial A_{i}}{\partial x^{k}} \delta x^{k}, \quad \mathrm{d} A_{i} = \frac{\partial A_{i}}{\partial x^{k}} \mathrm{d} x^{k},}\end{equation*}
+
+% Source PDF p. 82
+因此
+\begin{equation*}\archiveformula{\int \left(m c \mathrm{d} u_{i} \delta x^{i} + \frac{e}{c} \frac{\partial A_{i}}{\partial x^{k}} \delta x^{i} \mathrm{d} x^{k} - \frac{e}{c} \frac{\partial A_{i}}{\partial x^{k}} \mathrm{d} x^{i} \delta x^{k}\right) = 0.}\end{equation*}
+
+在第一项中，我们写 \(\mathrm{du}_i = \frac{\mathrm{du}_i}{\mathrm{ds}}\mathrm{ds}\) ；在第二和第三项中，我们写 \(\mathrm{dx}^i = u^i\mathrm{ds}\) ；在第三项中将指标 \(i\) 与 \(k\) 交换（因为 \(i\) 和 \(k\) 都是求和指标，所以交换以后什么也不改变）。于是，
+\begin{equation*}\archiveformula{\int \left[ m c \frac{\mathrm{d} u_{i}}{\mathrm{d} s} - \frac{e}{c} \left(\frac{\partial A_{k}}{\partial x^{i}} - \frac{\partial A_{i}}{\partial x^{k}}\right) u^{k} \right] \delta x^{i} \mathrm{d} s = 0.}\end{equation*}
+
+由于 \(\delta x^{i}\) 的任意性，我们可以推断，被积函数必须为零，即
+\begin{equation*}\archiveformula{m c \frac{\mathrm{d} u_{i}}{\mathrm{d} s} - \frac{e}{c} \left(\frac{\partial A_{k}}{\partial x^{i}} - \frac{\partial A_{i}}{\partial x^{k}}\right) u^{k} = 0.}\end{equation*}
+
+现在我们引入下面的符号：
+\begin{equation*}\archiveformula{F_{i k} = \frac{\partial A_{k}}{\partial x^{i}} - \frac{\partial A_{i}}{\partial x^{k}}.}\tag{23.3}\label{eq:23.3}\end{equation*}
+
+反对称张量 \(F_{ik}\) 称为电磁场张量. 这样一来，运动方程取下面的形式：
+\begin{equation*}\archiveformula{m c \frac{\mathrm{d} u^{i}}{\mathrm{d} s} = \frac{e}{c} F^{i k} u_{k}.}\tag{23.4}\label{eq:23.4}\end{equation*}
+
+这就是四维形式的电荷运动方程.
+
+将 \(A_{i} = (\varphi, - A)\) 的值代入定义式\eqref{eq:23.3}，我们很容易看出张量 \(F_{ik}\) 的各个分量的意义。结果可以写成一个矩阵，其中指标 \(i = 0,1,2,3\) 表示行，指标 \(k\) 表示列：
+\begin{equation*}\archiveformula{F_{i k} = \left[ \begin{array}{c c c c} 0 & E_{x} & E_{y} & E_{z} \\ - E_{x} & 0 & - H_{z} & H_{y} \\ - E_{y} & H_{z} & 0 & - H_{x} \\ - E_{z} & - H_{y} & H_{x} & 0 \end{array} \right], \quad F^{i k} = \left[ \begin{array}{c c c c} 0 & - E_{x} & - E_{y} & - E_{z} \\ E_{x} & 0 & - H_{z} & H_{y} \\ E_{y} & H_{z} & 0 & - H_{x} \\ E_{z} & - H_{y} & H_{x} & 0 \end{array} \right].}\tag{23.5}\label{eq:23.5}\end{equation*}
+
+上式可以更简洁地写成（见 \hyperref[sec:6]{\S~6}）：
+\begin{equation*}\archiveformula{F_{i k} = (\boldsymbol{E}, \boldsymbol{H}), \quad F^{i k} = (- \boldsymbol{E}, \boldsymbol{H}).}\end{equation*}
+由此可见，电场强度与磁场强度的分量是同一四维电磁场张量的分量.
+
+改变到三维符号，容易验证，\eqref{eq:23.4}的三个空间分量 \((i = 1,2,3)\) 与矢量运动方程\eqref{eq:17.5}相同，而时间分量 \((i = 0)\) 给出功方程\eqref{eq:17.7}。后者是运动方程的推论；四个方程中只有三个独立这一事实，也容易通过直接将\eqref{eq:23.4}
+
+% Source PDF p. 83
+两边乘以 \(u^i\) 发现. 由于四维矢量 \(u^i\) 和 \(\mathrm{d}u_i / \mathrm{d}s\) 的正交性, 此时方程的左边为零, 而由于 \(F_{ik}\) 的反对称性, 方程的右边为零.
+
+假如在变分 \(\delta S\) 中，只考虑真实的轨道，那么，\eqref{eq:23.2}中的第一项就恒等于零.这时，第二项（其中积分上限认为是变化的）给出作为坐标函数的作用量的微分.因之
+\begin{equation*}\archiveformula{\delta S = - \left(m c u_{i} + \frac{e}{c} A_{i}\right) \delta x^{i}.}\tag{23.6}\label{eq:23.6}\end{equation*}
+由此可得，
+\begin{equation*}\archiveformula{- \frac{\partial S}{\partial x^{i}} = m c u_{i} + \frac{e}{c} A_{i} = p_{i} + \frac{e}{c} A_{i}.}\tag{23.7}\label{eq:23.7}\end{equation*}
+
+四维矢量 \(-\partial S/\partial x^{i}\) 是粒子的广义动量四维矢量 \(P_{i}\). 代入分量值 \(p_{i}\) 和 \(A_{i}\) ，我们求出：
+\begin{equation*}\archiveformula{P_{i} = \left(\frac{\mathcal{E}_{\mathrm{kin}} + e \varphi}{c}, \boldsymbol{p} + \frac{e}{c} \boldsymbol{A}\right).}\tag{23.8}\label{eq:23.8}\end{equation*}
+
+正如预期，这个四维矢量 \(P_{i}\) 的三个空间分量构成三维广义动量矢量\eqref{eq:16.5}，其时间分量是 \(\mathcal{E} / c\) ，其中 \(\mathcal{E}\) 是电荷在场中的总能量.

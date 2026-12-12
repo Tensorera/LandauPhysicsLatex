@@ -1,0 +1,99 @@
+\setcounter{section}{4}\section{连续谱}\label{sec:5}
+
+% Source PDF p. 27
+\hyperref[sec:3]{\S~3} 和 \hyperref[sec:4]{\S~4} 中描述离散谱本征函数特性的所有关系式,可以毫无困难地推广到本征值为连续谱的情形中去.
+
+设 \(f\) 为具有连续谱的一个物理量. 我们可以简单地用同一字母 \(f\) 代表它的各个本征值, 并用 \(\Psi_{f}\) 代表相应诸本征函数. 按\eqref{eq:3.2}式, 任一波函数 \(\Psi\) 可对离散谱的一套本征函数来展开, 与此类似, \(\Psi\) 也可对具有连续谱的物理量的一套完备本征函数来展开 (此时展开式是一个积分式). 这种展开式所具的形状为
+\begin{equation*}\archiveformula{\symbf{\Psi} (q) = \int a_{f} \symbf{\Psi}_{f} (q) \mathrm{d} f,}\tag{5.1}\label{eq:5.1}\end{equation*}
+式中的积分遍及量 \(f\) 所能取的整个值域.
+
+连续谱本征函数的归一化问题要比离散谱情形来得复杂. 以后将看到, 本征函数模量平方积分等于一的要求, 现在无法满足. 为此, 我们把 \(\Psi_{f}\) 函数的归一化定义改成这样: 使得 \(|a_{f}|^{2} \mathrm{d}f\) 等于在 \(\Psi_{f}\) 波函数所描述的态中测得该物理量的数值介于 \(f\) 和 \(f + \mathrm{d}f\) 之间的概率. 所有 \(f\) 可能值的概率总和必须等于1, 因此有
+\begin{equation*}\archiveformula{\int | a_{f} |^{2} \mathrm{d} f = 1}\tag{5.2}\label{eq:5.2}\end{equation*}
+
+[类似于离散谱的\eqref{eq:3.3}式].
+
+仿效推导\eqref{eq:3.5}式的方法,应用同一论证,可得下列两式,其一是
+\begin{equation*}\archiveformula{\int \Psi \Psi^{*} \mathrm{d} q = \int | a_{f} |^{2} \mathrm{d} f,}\end{equation*}
+
+其二是
+\begin{equation*}\archiveformula{\int \Psi \Psi^{*} \mathrm{d} q = \int \int a_{f}^{*} \Psi_{f}^{*} \Psi \mathrm{d} f \mathrm{d} q.}\end{equation*}
+
+比较以上两式,发现展开式系数满足下列公式:
+\begin{equation*}\archiveformula{a_{f} = \int \Psi (q) \Psi_{f}^{*} (q) d q,}\tag{5.3}\label{eq:5.3}\end{equation*}
+
+此式与\eqref{eq:3.5}式完全类似.
+
+为了推导归一化条件,现在把\eqref{eq:5.1}代入\eqref{eq:5.3}式,结果得
+\begin{equation*}\archiveformula{a_{f} = \int a_{f^{\prime}} \left(\int \Psi_{f^{\prime}} \Psi_{f}^{*} \mathrm{d} q\right) \mathrm{d} f^{\prime}.}\end{equation*}
+
+此式必须对任意的 \(a_{f}\) 都能成立，因而必须是恒等地得到满足。为此，首先，被积函数中的 \(a_{f'}\) 的系数（即 \(\int \Psi_{f'}\Psi_f^*\mathrm{d}q\) ）只要 \(f' \neq f\) 就必须等于零，而当 \(f' = f\) 时，这个系数必须变成无穷大（否则对 \(\mathrm{df}'\) 积分后将等于零）。故积分 \(\int \Psi_{f'}\Psi_f^*\mathrm{d}q\) 应为\(f^{\prime} - f\) 的函数, 这个函数当宗量不等于零时为零, 当宗量等于零时为无穷大, 我们用 \(\delta(f^{\prime} - f)\) 代表这个函数:
+% Source PDF p. 28
+\begin{equation*}\archiveformula{\int \Psi_{f^{\prime}} \Psi_{f}^{*} \mathrm{d} q = \delta(f^{\prime} - f).}\tag{5.4}\label{eq:5.4}\end{equation*}
+
+我们必须有
+\begin{equation*}\archiveformula{\int \delta(f^{\prime} - f) a_{f^{\prime}} \mathrm{d} f^{\prime} = a_{f}.}\end{equation*}
+
+这个式子确定了 \(\delta(f' - f)\) 函数当 \(f' - f = 0\) 时变成无穷大的方式. 由上式显然可得
+\begin{equation*}\archiveformula{\int \delta(f^{\prime} - f) d f^{\prime} = 1.}\end{equation*}
+
+这样定义的函数称为 \(\pmb{\delta}\) 函数（它是由P.A.M.狄拉克首先引入量子力学的).我们再把定义它的公式写一遍.它们是
+\begin{equation*}\archiveformula{x \neq 0   \text{ \text{时} }   \delta(  x  ) = 0  , \quad \text{ \text{而} }   \delta(  0  ) = \infty    ,}\tag{5.5}\label{eq:5.5}\end{equation*}
+而且
+\begin{equation*}\archiveformula{\int_{- \infty}^{\infty} \delta(x) \mathrm{d} x = 1,}\tag{5.6}\label{eq:5.6}\end{equation*}
+式中的上下积分限可换成任意数值, 只要 \(x = 0\) 的点处于积分区内就可以了. 设 \(f(x)\) 为在 \(x = 0\) 点处连续的函数, 则有
+\begin{equation*}\archiveformula{\int_{- \infty}^{\infty} \delta(x) f (x) \mathrm{d} x = f (0).}\tag{5.7}\label{eq:5.7}\end{equation*}
+
+此式可改写成更普遍的形式
+\begin{equation*}\archiveformula{\int \delta(x - a) f (x) \mathrm{d} x = f (a),}\tag{5.8}\label{eq:5.8}\end{equation*}
+式中的积分区间包含 \(x = a\) 点，并且 \(f(x)\) 在 \(x = a\) 点处连续. 容易证明 \(\delta\) 函数是一个偶函数，即
+\begin{equation*}\archiveformula{\delta(- x) = \delta(x),}\tag{5.9}\label{eq:5.9}\end{equation*}
+
+最后,根据
+\begin{equation*}\archiveformula{\int_{- \infty}^{\infty} \delta(\alpha x) d x = \int_{- \infty}^{\infty} \delta(y) \frac{d y}{| \alpha |} = \frac{1}{| \alpha |}}\end{equation*}
+
+可导出
+\begin{equation*}\archiveformula{\delta(\alpha x) = \left(\frac{1}{| \alpha |}\right) \delta(x),}\tag{5.10}\label{eq:5.10}\end{equation*}
+其中 \(\alpha\) 为任意常数.
+
+\eqref{eq:5.4}式给出了连续谱本征函数的归一化法则;它可以代替离散谱情形下的归一化条件\eqref{eq:3.6}.我们看到,和以前一样, \(\Psi_{f}\) 和 \(\Psi_{f'}\) 函数当 \(f'\neq f\) 时是相互正交的.可是模量平方 \(|\Psi_{f}|^{2}\) 的积分对连续谱讲来是发散的.
+
+% Source PDF p. 29
+函数 \(\Psi_f(q)\) 还满足另一个类似于\eqref{eq:5.4}式的关系式. 要推导这个关系式, 可把\eqref{eq:5.3}式代入\eqref{eq:5.1}式中, 得
+\begin{equation*}\archiveformula{\symbf{\Psi} (q) = \int \symbf{\Psi} (q^{\prime}) \left(\int \symbf{\Psi}_{f}^{*} (q^{\prime}) \symbf{\Psi}_{f} (q) d f\right) d q^{\prime},}\end{equation*}
+由此我们可以立刻推知必有
+\begin{equation*}\archiveformula{\int \Psi_{f}^{*} (q^{\prime}) \Psi_{f} (q) \mathrm{d} f = \delta(q^{\prime} - q).}\tag{5.11}\label{eq:5.11}\end{equation*}
+
+离散谱情形中当然也有一个与上式相类似的关系式：
+\begin{equation*}\archiveformula{\sum_{n} \Psi_{n}^{*} (q^{\prime}) \Psi_{n} (q) = \delta(q^{\prime} - q).}\tag{5.12}\label{eq:5.12}\end{equation*}
+
+\eqref{eq:5.1}, \eqref{eq:5.4} 两式和 \eqref{eq:5.3}, \eqref{eq:5.11} 两式相比较, 可以看出, 一方面, 函数 \(\Psi(q)\) 可按函数组 \(\Psi_f(q)\) 展开, 其展开系数为 \(a_f\), 另一方面, \eqref{eq:5.3} 式是一个完全类似的展开式, 式中的 \(a_f \equiv a(f)\) 函数按函数组 \(\Psi_f^*(q)\) 展开, 而 \(\Psi(q)\) 充当了展开式系数. 函数 \(a(f)\) 和 \(\Psi(q)\) 一样, 也能完全确定此系统的状态; 我们有时把 \(a(f)\) 称为 \(f\) 表象中的波函数 [而 \(\Psi(q)\) 称为 \(q\) 表象中的波函数]. 正如 \(|\Psi(q)|^2\) 确定系统的坐标值介于给定的 \(dq\) 区间内的概率一样, \(|a(f)|^2\) 确定了 \(f\) 的数值介于给定的 \(df\) 区间内的概率. 一方面, \(\Psi_f(q)\) 函数为物理量 \(f\) 在 \(q\) 表象中的本征函数; 另一方面, 它的共轭复函数 \(\Psi_f^*(q)\) 就是坐标 \(q\) 在 \(f\) 表象中的本征函数.
+
+设 \(\varphi(f)\) 为物理量 \(f\) 的某种函数, 并且 \(\varphi\) 和 \(f\) 的关系是一一对应的. 那么, 每个 \(\Psi_f(q)\) 函数都可以看作 \(\varphi\) 的一个本征函数. 可是, 这时这些函数的归一化问题必须改变, \(\varphi\) 的本征函数 \(\Psi_\varphi(q)\) 应按以下条件归一化:
+\begin{equation*}\archiveformula{\int \Psi_{\varphi (f^{\prime})} \Psi_{\varphi (f)}^{*} \mathrm{d} q = \delta[ \varphi (f^{\prime}) - \varphi (f) ].}\end{equation*}
+而 \(\Psi_{f'}\) 函数是按条件\eqref{eq:5.4}归一化的. \(\delta\) 函数只有当宗量 \(f' = f\) 时才等于零. 当 \(f'\) 趋近 \(f\) 时, 我们有
+\begin{equation*}\archiveformula{\varphi (f^{\prime}) - \varphi (f) = \frac{\mathrm{d} \varphi (f)}{\mathrm{d} f} (f^{\prime} - f).}\end{equation*}
+
+按\eqref{eq:5.10}式我们可写成\footnote{一般来讲, 如 \(\varphi(x)\) 为某一单值函数 (其逆函数无需单值), 我们就有}
+\begin{equation*}\archiveformula{\delta \left[ \varphi (f^{\prime}) - \varphi (f) \right] = \frac{1}{\left| \frac{\mathrm{d} \varphi (f)}{\mathrm{d} f} \right|} \delta(f^{\prime} - f).}\tag{5.13}\label{eq:5.13}\end{equation*}
+
+此式和\eqref{eq:5.4}式对比, 可知 \(\Psi_{\varphi}\) 和 \(\Psi_{f}\) 函数的相互关系为
+
+\archivenote{\(\delta[\varphi (x)] = \sum_{i}\frac{1}{|\varphi^{\prime}(\alpha_{i})|}\delta(x - \alpha_{i})\)}
+
+\archivenote{其中 \(\alpha_{i}\) 为方程式 \(\varphi(x)=0\) 的各个根.}
+
+% Source PDF p. 30
+\begin{equation*}\archiveformula{\Psi_{\varphi (f)} = \frac{1}{\sqrt{\left| \frac{\mathrm{d} \varphi (f)}{\mathrm{d} f} \right|}} \Psi_{f}.}\tag{5.14}\label{eq:5.14}\end{equation*}
+
+还有一些物理量, 这种量在一个值域内具有离散谱, 而在另一值域内具有连续谱. 对这种物理量的本征函数讲来, 本节和前节中导出的所有公式当然也能成立, 但有一点必须指出, 它的完备函数组是由离散谱和连续谱的本征函数加在一起组成的. 因此, 任一波函数对这种量的本征函数组展开时具有以下的形式:
+\begin{equation*}\archiveformula{\Psi (q) = \sum_{n} a_{n} \Psi_{n} (q) + \int a_{f} \Psi_{f} (q) \mathrm{d} f.}\tag{5.15}\label{eq:5.15}\end{equation*}
+式中对离散谱求和,并对整个连续谱求积分.
+
+坐标 \(q\) 本身是具有连续谱的物理量的一个例子. 容易证明: 它所对应的算符相当于简单地乘以因子 \(q\). 由于各种不同坐标值的概率是由模量平方 \(|\Psi(q)|^2\) 确定的, 所以坐标平均值应为
+\begin{equation*}\archiveformula{\bar{q} = \int q | \Psi |^{2} \mathrm{d} q \equiv \int \Psi^{*} q \Psi \mathrm{d} q.}\end{equation*}
+
+将上式和算符定义\eqref{eq:3.8}式比较,得到①
+\begin{equation*}\archiveformula{\hat{q} = q,}\tag{5.16}\label{eq:5.16}\end{equation*}
+
+根据一般规则, 这个算符的本征函数应该由方程 \(q \Psi_{q_0} = q_0 \Psi_{q_0}\) 确定, 式中的 \(q_0\) 暂时代表一个具体的坐标值, 以便和变量 \(q\) 相区别. 由于 \(\Psi_{q_0} = 0\) 或 \(q = q_0\) 时这个方程式都能得到满足, 很明显, 满足归一化条件的本征函数应该是②
+\begin{equation*}\archiveformula{\symbf{\Psi}_{q_{0}} = \delta(\boldsymbol{q} - \boldsymbol{q}_{0}).}\tag{5.17}\label{eq:5.17}\end{equation*}

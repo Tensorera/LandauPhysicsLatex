@@ -1,0 +1,89 @@
+## 题面
+
+> [中文第 5 卷 · §38 · 第 2 题 · 原书 PDF 第 114 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s38-problems.tex) / [英文第 5 卷 · §38 · 第 2 题 · 原书 PDF 第 133 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s38-problems.tex)
+
+求相对论性理想气体中粒子的动量分布。
+
+## 解答
+
+### 解题思路
+
+在气体的静止系中，经典玻尔兹曼权重由相对论能量决定，因此分布只依赖动量大小 $p$。将归一化积分写成径向积分，再令 $p=mc\sinh t$，就可把能量化成双曲余弦，并用修正贝塞尔函数算出归一化常数。
+
+### 计算归一化积分
+
+设粒子静质量为 $m>0$，光速为 $c$，温度 $T$ 取能量单位，即 $k_B=1$。记 $p=|\mathbf p|$，相对论能量为
+
+$$
+\varepsilon(p)=\sqrt{m^2c^4+p^2c^2}=c\sqrt{m^2c^2+p^2}.
+$$
+
+经典理想气体在自身静止系中的单粒子动量概率元为 $e^{-\varepsilon(p)/T}\mathrm d^3p/I$，其中 $\mathrm d^3p=\mathrm dp_x\,\mathrm dp_y\,\mathrm dp_z$，且
+
+$$
+I=4\pi\int_0^\infty p^2e^{-\varepsilon(p)/T}\,\mathrm dp.
+$$
+
+因此英文材料的指数应读作 $-c\sqrt{m^2c^2+p^2}/T$，温度 $T$ 在根号外，指数才是无量纲的。
+
+令 $z=mc^2/T$，代入 $p=mc\sinh t$、$\mathrm dp=mc\cosh t\,\mathrm dt$，得到
+
+$$
+I=4\pi(mc)^3\int_0^\infty
+e^{-z\cosh t}\sinh^2t\cosh t\,\mathrm dt.
+$$
+
+记 $K_\nu(z)$ 为第二类修正贝塞尔函数，也称麦克唐纳函数。利用
+
+$$
+\int_0^\infty e^{-z\cosh t}\sinh^2t\,\mathrm dt=\frac{K_1(z)}{z},
+\qquad K_1'(z)=-\frac{K_1(z)}{z}-K_0(z),
+$$
+
+对第一个等式关于 $z$ 求负导数，恰好在被积式中引入 $\cosh t$，从而
+
+$$
+I=-4\pi(mc)^3\frac{\mathrm d}{\mathrm dz}\left(\frac{K_1(z)}{z}\right)
+=4\pi(mc)^3\left(\frac{2K_1(z)}{z^2}+\frac{K_0(z)}{z}\right).
+$$
+
+### 动量矢量与动量大小的分布
+
+动量落在 $\mathrm d^3p$ 内的粒子数占总粒子数的比例为
+
+$$
+\boxed{
+\frac{\mathrm dN_{\mathbf p}}{N}
+=\frac{e^{-\varepsilon(p)/T}\,\mathrm d^3p}
+{4\pi(mc)^3\bigl(2K_1(z)/z^2+K_0(z)/z\bigr)}.
+}
+$$
+
+若按单位空间体积计数，将右端乘以 $N/V$，此时左端写为 $\mathrm dN_{\mathbf p}/V$。题附材料用 $N/V$ 作前因子，所以其右端对全部动量积分给出数密度 $N/V$。若只关心动量大小，对方向积分即可得到
+
+$$
+\boxed{
+\frac{\mathrm dN_p}{N}
+=\frac{p^2e^{-\varepsilon(p)/T}\,\mathrm dp}
+{(mc)^3\bigl(2K_1(z)/z^2+K_0(z)/z\bigr)},
+\qquad p\ge0.
+}
+$$
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The energy of a relativistic particle is given in terms of its momentum by $\varepsilon = c \sqrt{(m^{2}c^{2} + p^{2})}$ , where c is the velocity of light. The normalised momentum distribution is
+
+$$
+\mathrm{d} N _ {\mathfrak {p}} = \frac {N}{V} \frac {\exp \left\{- c \sqrt {(m ^ {2} c ^ {2} + p ^ {2}) / T} \right\}}{2 (T / m c ^ {2}) ^ {2} K _ {1} (m c ^ {2} / T) + (T / m c ^ {2}) K _ {0} (m c ^ {2} / T)} \frac {\mathrm{d} p _ {x} \mathrm{d} p _ {y} \mathrm{d} p _ {z}}{4 \pi (m c) ^ {3}},
+$$
+
+where $K_{0}$ and $K_{1}$ are Macdonald functions (Hankel functions of imaginary argument). In the calculation of the normalisation integral the following formulae are used:
+
+$$
+\begin{array}{c} \int_ {0} ^ {\infty} e ^ {- z \cosh t} \sinh^ {2} t \mathrm{d} t = K _ {1} (z) / z, \\ K _ {1} ^ {\prime} (z) = - K _ {1} (z) / z - K _ {0} (z). \end{array}
+$$
+
+---

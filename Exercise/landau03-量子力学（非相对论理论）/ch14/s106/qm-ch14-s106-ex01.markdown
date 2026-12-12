@@ -1,0 +1,88 @@
+## 题面
+
+> [中文第 3 卷 · §106 · 第 1 题 · 原书 PDF 第 412 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch14-ex-s106-problems.tex) / [英文第 3 卷 · §106 · 第 1 题 · 原书 PDF 第 454 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch14-ex-s106-problems.tex)
+
+一个粒子的自旋为 $1/2$，轨道角动量量子数为 $l$。求总角动量量子数为 $j$、其投影量子数为 $m$ 的态的角部波函数，并将它表示成球谐函数与自旋波函数的乘积之和。
+
+## 解答
+
+### 解题思路
+
+固定 $m$ 就固定了轨道投影与自旋投影之和，因此至多只有两个乘积态参与。把角动量耦合系数写成 $3j$ 符号，再用 $\mathbf L\cdot\mathbf S$ 在这两个态中的本征矢求出显式系数。
+
+### 从乘积基底到耦合基底
+
+令 $\chi_\sigma$ 为 $S_z$ 的归一化本征态，其本征值为 $\hbar\sigma$，$\sigma=\pm1/2$。令 $Y_{l,m_l}(\theta,\varphi)$ 为归一化的球谐函数。由于 $\mathbf J=\mathbf L+\mathbf S$，轨道投影须满足 $m_l=m-\sigma$。按通常的角动量相位约定，
+
+$$
+\psi_{jm}
+=(-1)^{l+m-\frac12}\sqrt{2j+1}
+\sum_{\sigma=\pm\frac12}
+\begin{pmatrix}
+l & \tfrac12 & j\\
+m-\sigma & \sigma & -m
+\end{pmatrix}
+Y_{l,m-\sigma}\chi_\sigma .
+$$
+
+为求系数，依次取基底 $Y_{l,m-\frac12}\chi_{+\frac12}$、$Y_{l,m+\frac12}\chi_{-\frac12}$。由
+
+$$
+2\mathbf L\cdot\mathbf S=2L_zS_z+L_+S_-+L_-S_+
+$$
+
+以及轨道升降算符的矩阵元，得到
+
+$$
+\frac{2\mathbf L\cdot\mathbf S}{\hbar^2}
+=\begin{pmatrix}
+m-\tfrac12 & \sqrt{(l+\tfrac12)^2-m^2}\\
+\sqrt{(l+\tfrac12)^2-m^2} & -m-\tfrac12
+\end{pmatrix}.
+$$
+
+该矩阵是 $(\mathbf J^2-\mathbf L^2-\mathbf S^2)/\hbar^2$，在 $j=l+\tfrac12$ 和 $j=l-\tfrac12$ 两支上的本征值分别为 $l$ 和 $-(l+1)$。对第一支，矩阵第一行给出两个系数之比
+
+$$
+\frac{c_-}{c_+}=
+\sqrt{\frac{l+\tfrac12-m}{l+\tfrac12+m}}.
+$$
+
+归一化后获得第一组系数。第二支取归一化的正交向量，并按上面的 $3j$ 约定选取相位，于是
+
+$$
+\begin{aligned}
+\psi_{l+\frac12,m}
+&=\sqrt{\frac{l+m+\frac12}{2l+1}}\,
+  Y_{l,m-\frac12}\chi_{+\frac12}
+ +\sqrt{\frac{l-m+\frac12}{2l+1}}\,
+  Y_{l,m+\frac12}\chi_{-\frac12},\\
+\psi_{l-\frac12,m}
+&=-\sqrt{\frac{l-m+\frac12}{2l+1}}\,
+  Y_{l,m-\frac12}\chi_{+\frac12}
+ +\sqrt{\frac{l+m+\frac12}{2l+1}}\,
+  Y_{l,m+\frac12}\chi_{-\frac12}.
+\end{aligned}
+$$
+
+两支各自满足 $|m|\le j$，第二支要求 $l\ge1$。第一支在 $m=\pm(l+\tfrac12)$ 时只保留一个允许的乘积态，系数为零的越界球谐项直接略去。当 $l=0$ 时，唯一的一支为 $j=\tfrac12$，波函数简化为 $Y_{00}\chi_m$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The problem is solved by the general formula (106.8), in which $\psi^{(1)}$ must be taken as the eigenfunctions of the orbital angular momentum (i.e. the spherical harmonic functions $Y_{l=m_1^{\prime}}$ ), and $\psi^{(2)}$ as the spin wave function $\chi(\sigma)$ (where $\sigma = \pm \frac{1}{2}$ ):
+
+$$
+\psi_ {j m} = (- 1) ^ {l + m - 1 / 2} \nu (2 j + 1) \sum_ {\sigma} \left( \begin{array}{c c c} l & \frac {1}{2} & j \\ n! - \sigma & \sigma & - m \end{array} \right) Y _ {l, m - \sigma} \chi (\sigma).
+$$
+
+Substituting the values of the 3j-symbols, we obtain
+
+$$
+\begin{array}{r l} & {\psi_ {l + 1 / 2, m} = \sqrt {\frac {j + m}{2 j}} \chi (\frac {1}{2}) Y _ {l, m - 1 / 2} + \sqrt {\frac {j - m}{2 j}} \chi (- \frac {1}{2}) Y _ {l, m + 1 / 2},} \\ {\cdot} & {\psi_ {l - 1 / 2, m} = - \sqrt {\frac {j - m + 1}{2 j + 2}} \chi (\frac {1}{2}) Y _ {l, m - 1 / 2} + \sqrt {\frac {j + m + 1}{2 j + 2}} \chi (- \frac {1}{2}) Y _ {l, m + 1 / 2}.} \end{array}
+$$
+
+[Source: Quantum Mechanics, §106, Problem 1, English PDF p. 454.]
+
+---

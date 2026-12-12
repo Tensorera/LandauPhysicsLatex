@@ -1,0 +1,46 @@
+\setcounter{section}{30}\section{角速度}\label{sec:31}
+
+% Source PDF p. 112
+在力学中刚体可以定义为质点间距离保持不变的质点组成的系统. 当然, 自然界中实际存在的系统仅是近似地满足这个条件. 然而, 在通常条件下, 大部分固体的形状和尺寸变化很小, 在研究它作为一个整体的运动规律时, 完全可以不考虑这些变化.
+
+为了推导方便,我们下面将刚体当作离散质点的集合.然而,这与力学中将刚体通常当作连续体而不考虑内部结构的主张一点也不矛盾.将当作离散质点系得到的公式转换为当作连续体的公式,只需将质点的质量换成体积微元 dV 包含的质量 \(\rho d V\) (其中 \(\rho\) 是刚体的密度)以及将求和换为对这个刚体的体积积分.
+
+为了描述刚体的运动,我们引入两个坐标系:“固定”坐标系,即惯性坐标系
+
+XYZ, 以及与刚体刚性固连并参与刚体全部运动的动坐标系 \(x_{1} = x, x_{2} = y, x_{3} = z\). 取刚体质心为动坐标系原点比较方便.
+
+刚体相对固定坐标系的位置完全由动坐标系的位置确定. 设径矢 R 表示动坐标系原点的位置(\hyperref[fig:35]{图 35}). 动坐标系的坐标轴相对固定坐标系的指向由 3 个独立的角确定, 连同径矢 R 的三个分量共有 6 个坐标. 因此, 刚体是一个有 6 个自由度的力学系统.
+
+我们研究刚体的无穷小位移,可以将其表示为两个位移之和. 其中一个是刚体的无穷小平移, 使质心从初位置运动到末位置, 但不改变动坐标系各轴的指向. 第二个是绕质心的无穷小转动, 这样刚体的其余部分移动到末位置.
+
+\phantomsection\label{fig:35}\archiveimage{0.339}{p0112-1795.jpg}\archivecaption{\hyperref[fig:35]{图35}}
+
+% Source PDF p. 113
+我们将刚体上任意点 P 在动坐标系中的径矢用 r 表示, 而该点在固定坐标系中的径矢用 \(\tau\) 表示. 那么 P 点的无穷小位移 \(d\tau\) 等于质心位移 dR 与绕质心转动无穷小角度 \(d\varphi\) 产生的位移 \(d\varphi \times r\) 之和(参见\eqref{eq:9.1}):
+\begin{equation*}\archiveformula{\mathrm{d} \boldsymbol{\tau} = \mathrm{d} \boldsymbol{R} + \mathrm{d} \boldsymbol{\varphi} \times \boldsymbol{r}.}\end{equation*}
+
+将等式除以位移发生的时间 \(\mathrm{d}t\) ，令①
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \boldsymbol{\tau}}{\mathrm{d} t} = \boldsymbol{v}, \quad \frac{\mathrm{d} \boldsymbol{R}}{\mathrm{d} t} = \boldsymbol{V}, \quad \frac{\mathrm{d} \boldsymbol{\varphi}}{\mathrm{d} t} = \symbf{\Omega},}\tag{31.1}\label{eq:31.1}\end{equation*}
+可得关系
+\begin{equation*}\archiveformula{\boldsymbol{v} = \boldsymbol{V} + \symbf{\Omega} \times \boldsymbol{r}.}\tag{31.2}\label{eq:31.2}\end{equation*}
+
+矢量 V 是刚体质心的速度,也是刚体的平动速度.矢量 \(\Omega\) 称为刚体转动角速度,其方向(也是 d\(φ\) 的方向)与转动轴方向一致.于是,刚体上任意点的速度(相对固定坐标系),可以用刚体平动速度和转动角速度表示.
+
+需要着重指出,在推导公式\eqref{eq:31.2}时并没有利用坐标原点位于质心这个事实.在后面计算运动刚体动能时,这样选坐标原点的好处就变得一目了然了.
+
+下面设与刚体固连的坐标系的原点不在质心 O，而在距离 O 点为 a 的 \(O'\) 点。设坐标原点 \(O'\) 的平移速度为 \(V'\) ，这个新坐标系的角速度为 \(\Omega'\) 。
+
+我们重新研究刚体上某点 \(P\) ，用 \(\pmb{r}'\) 表示其相对 \(O'\) 点的径矢。因此有 \(\pmb{r} = \pmb{r}' + \pmb{a}\) ，代入\eqref{eq:31.2}得
+\begin{equation*}\archiveformula{\pmb {v} = \pmb {V} + \pmb {\Omega} \times \pmb {a} + \pmb {\Omega} \times \pmb {r}^{\prime}.}\end{equation*}
+
+另一方面，根据 \(V^{\prime}\) 和 \(\Omega^{\prime}\) 的定义，应该有 \(v = V^{\prime} + \Omega^{\prime} \times r^{\prime}\). 所以我们可得如下结论：
+\begin{equation*}\archiveformula{\boldsymbol{V}^{\prime} = \boldsymbol{V} + \symbf{\Omega} \times \boldsymbol{a}, \quad \symbf{\Omega}^{\prime} = \symbf{\Omega}.}\tag{31.3}\label{eq:31.3}\end{equation*}
+
+第二个等式非常重要. 我们可以看出, 与刚体固连的坐标系在任意时刻的转动角速度与这个所选取的特定坐标系无关. 所有这样的坐标系均以角速度 \(\Omega\) 旋转, 它们大小相等, 方向相互平行. 这使我们有理由将 \(\Omega\) 称为刚体的角速度. 而平动速度没有这样“绝对的”性质.
+
+由\eqref{eq:31.3}的第一个公式可知,如果在坐标原点 O 的某种选择下 V 与 \(\Omega\) (在给定时刻) 相互垂直,则对于任意选择的原点 \(O'\), \(V'\) 和 \(\Omega'\) 也是相互垂直的.由\eqref{eq:31.2}可知,这种情况下刚体中的所有点的速度 V 都垂直于 \(\Omega\).这时总可以选择坐标原点 \(O^{\prime}\) ①使速度 \(V^{\prime}=0\) ，刚体在那个特定瞬时的运动就是绕过 \(O^{\prime}\) 的轴的纯转动。这个轴称为刚体瞬时转动轴 ② 。
+
+\archivenote{① 为避免任何误解,应该注意到这种表示角速度的方式有点任意:仅对无限小转动有矢量 \(\delta\varphi\), 而对所有有限运动,没有这个矢量.——英译本注}
+
+% Source PDF p. 114
+今后我们总是假设动坐标系原点选在刚体质心,因此转动轴也通过质心.一般来说,当刚体运动时, \(\Omega\) 的大小和方向也都会变化.

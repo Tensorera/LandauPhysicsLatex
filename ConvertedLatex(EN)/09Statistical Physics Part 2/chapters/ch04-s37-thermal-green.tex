@@ -1,0 +1,71 @@
+\setcounter{section}{36}\section{Temperature Green’s functions}\label{sec:37}
+
+% Source PDF p. 156
+To construct diagram techniques for calculating the Green's function at non-zero temperatures, it would be necessary to change from the Heisenberg representation of the \(\psi\) operators to the interaction representation, as in \hyperref[sec:12]{\S~12}. This would again lead to an expression differing from \eqref{eq:12.12} only in that the averaging is not with respect to the ground state. This is, however, a very important difference: the averaging of the operator \(\hat{S}^{-1}\) can no longer be separated from that of the other factors as was done in going from \eqref{eq:12.12} to \eqref{eq:12.14}. The reason is that a state other than the ground state is not converted into itself by the operator \(\hat{S}^{-1}\), but into some superposition of excited states having the same energy (which includes the results of all possible mutual scattering processes of quasi-particles). This causes a considerable complication of the diagram techniques, and new terms arise from contractions involving also \(\psi\) operators from \(\hat{S}^{-1}\).
+
+We can, however, alter the definition of the Green's function in such a way that such complications do not occur. The mathematical formalism based on this definition, which was developed by T. Matsubara (1955), is especially suitable for calculating the thermodynamic quantities of a macroscopic system.
+
+We define Matsubara \(\psi\) operators by\footnote{In this section we shall write the formulae simultaneously for Fermi systems and for Bose systems (above the \(\lambda\) -point). When there are alternative signs, the upper signs correspond to Fermi systems and the lower ones to Bose systems. The spin indices are to be omitted for Bose systems.}
+\begin{equation*}\archiveformula{\left. \begin{array}{l} \hat{\Psi}_{\alpha}^{M} (\tau , \mathbf{r}) = e^{\tau \hat{H}^{\prime}} \hat{\psi}_{\alpha} (\mathbf{r}) e^{- \tau \hat{H}^{\prime}}, \\ \hat{\Psi}_{\alpha}^{M} (\tau , \mathbf{r}) = e^{\tau \hat{H}^{\prime}} \hat{\psi}_{\alpha}^{+} (\mathbf{r}) e^{- \tau \hat{H}^{\prime}}, \end{array} \right\}}\tag{37.1}\label{eq:37.1}\end{equation*}
+where \(\tau\) is an auxiliary real variable; these operators formally differ from the Heisenberg ones in that the real variable \(t\) in the latter is replaced by the imaginary variable \(-i\tau\). A similar change \((\hat{\Psi} \to \hat{\Psi}^M,\allowbreak \hat{\Psi}^+ \to \hat{\Psi}^M,\allowbreak i\partial/\partial t \to -\partial/\partial\tau)\), for example in \eqref{eq:7.8}, gives the equations satisfied by the operators \eqref{eq:37.1}. With these operators, a new Green's function \(\mathcal{Q}\) is defined similarly to the definition of the ordinary Green's function \(G\) in terms of the Heisenberg \(\psi\) operators:
+\begin{equation*}\archiveformula{\mathcal{Q}_{\alpha \beta} (\tau_{1}, \mathbf{r}_{1}; \tau_{2}, \mathbf{r}_{2}) = - \langle \mathrm{T}_{\tau} \hat{\Psi}_{\alpha}^{M} (\tau_{1}, \mathbf{r}_{1}) \hat{\Psi}_{\beta}^{M} (\tau_{2}, \mathbf{r}_{2}) \rangle ,}\tag{37.2}\label{eq:37.2}\end{equation*}
+
+\archivenote{It must be emphasized that, because of this change, the operator \(\hat{\Psi}^{M}\) is not the same as \(\hat{\Psi}^{M+}\).}
+
+% Source PDF p. 157
+where \(T_{\tau}\) is the “ \(\tau\) -chronological operator”, which places the operators from right to left in order of increasing \(\tau\) (with change of sign when operators are interchanged for Fermi systems); the brackets \(\langle\ldots\rangle\) denote averaging over the Gibbs distribution. This averaging may be written explicitly if the definition \eqref{eq:37.2} is expressed as
+\begin{equation*}\archiveformula{\mathcal{Q}_{\alpha \beta} = - \operatorname{tr} \left\{\hat{w} T_{\tau} \hat{\Psi}_{\alpha}^{M} (\tau_{1}, r_{1}) \hat{\Psi}_{\beta}^{M} (\tau_{2}, r_{2}) \right\}, \quad \hat{w} = \exp \left(\frac{\Omega - \hat{H}^{\prime}}{T}\right),}\tag{37.3}\label{eq:37.3}\end{equation*}
+where tr denotes the sum of all the diagonal matrix elements. This is called a temperature Green's function, in contrast to the "ordinary" function \(G\), called in this connection a time Green's function.
+
+Like \(G_{\alpha \beta}\), \(\mathcal{Q}_{\alpha \beta}\) for a non-ferromagnetic system in the absence of an external magnetic field reduces to a scalar: \(\mathcal{Q}_{\alpha \beta} = \mathcal{Q}\delta_{\alpha \beta}\). For a spatially homogeneous system, its dependence on \(\mathbf{r}_1\) and \(\mathbf{r}_2\) again reduces to a dependence on the difference \(\mathbf{r} = \mathbf{r}_1 - \mathbf{r}_2\).
+
+It is also easily seen that, by its definition \eqref{eq:37.3}, \(\mathcal{Q}\) depends only on the difference \(\tau = \tau_{1} - \tau_{2}\). For example, let \(\tau_{1} < \tau_{2}\); then\footnote{The factor 2 in parentheses applies to Fermi systems; it is to be replaced by 1 for Bose systems.}
+\begin{equation*}\archiveformula{\mathcal{Q} = \pm \frac{1}{(2)} e^{\Omega / T} \operatorname{tr} \left\{e^{- \hat{H}^{\prime} / T} e^{\tau_{2} \hat{H}^{\prime}} \hat{\psi}_{\alpha} (\mathbf{r}_{2}) e^{- (\tau_{2} + \tau_{1}) \hat{H}^{\prime}} \hat{\psi}_{\alpha} (\mathbf{r}_{1}) e^{- \tau_{1} \hat{H}^{\prime}} \right\},}\end{equation*}
+or, with a cyclic interchange of factors in the trace,
+\begin{equation*}\archiveformula{\mathcal{Q} = \pm \frac{1}{(2)} e^{\Omega / T} \operatorname{tr} \left\{e^{- (1 / T + \tau) \hat{H}^{\prime}} \hat{\psi}_{\alpha}^{+} (\mathbf{r}_{2}) e^{\tau \hat{H}^{\prime}} \hat{\psi}_{\alpha} (\mathbf{r}_{1}) \right\}, \quad \tau <   0,}\tag{37.4}\label{eq:37.4}\end{equation*}
+which makes evident the truth of the statement.
+
+The variable \(\tau\) in practice takes values only in a finite range
+\begin{equation*}\archiveformula{- 1 / T \leqslant \tau \leqslant 1 / T.}\tag{37.5}\label{eq:37.5}\end{equation*}
+
+The values of \(\mathcal{Q}(\tau)\) for \(\tau < 0\) and \(\tau > 0\) are related in a simple manner. When \(\tau = \tau_{1} - \tau_{2} > 0\), we find, similarly to the derivation of \eqref{eq:37.4},
+\begin{equation*}\archiveformula{\begin{array}{l} \mathcal{Q} = - \frac{1}{(2)} e^{\Omega / T} \operatorname{tr} \left\{e^{- (1 / T - \tau) \hat{H}^{\prime}} \hat{\psi}_{\alpha} (\mathbf{r}_{1}) e^{- \tau \hat{H}^{\prime}} \hat{\psi}_{\alpha}^{+} (\mathbf{r}_{2}) \right\} \\ = - \frac{1}{(2)} e^{\Omega / T} \operatorname{tr} \left\{e^{- \tau \hat{H}^{\prime}} \hat{\psi}_{\alpha}^{+} (\mathbf{r}_{2}) e^{- (1 / T - \tau) \hat{H}^{\prime}} \hat{\psi}_{\alpha} (\mathbf{r}_{1}) \right\}, \qquad \tau > 0, \end{array}}\end{equation*}
+and comparison with \eqref{eq:37.4} gives
+\begin{equation*}\archiveformula{\mathcal{Q} (\tau) = \mp \mathcal{Q} (\tau + 1 / T), \quad \tau <   0;}\tag{37.6}\label{eq:37.6}\end{equation*}
+from \eqref{eq:37.5}, the argument of the function on the right is positive when \(\tau < 0\).
+
+% Source PDF p. 158
+Let us now expand \(\mathcal{Q}(\tau,\mathbf{r})\) as a Fourier integral with respect to the coordinates and a Fourier series in \(\tau\) (over the range \eqref{eq:37.5}):\footnote{This device is due to A. A. Abrikosov, L. P. Gor'kov and I. E. Dzyaloshinski (1959) and E. S. Fradkin (1959).}
+\begin{equation*}\archiveformula{\mathcal{Q} (\tau , \mathbf{r}) = T \sum_{s = - \infty}^{\infty} \int e^{i (\mathbf{p} \cdot \mathbf{r} - \zeta_{s} \tau)} \mathcal{Q} (\zeta_{s}, \mathbf{p}) \frac{d^{3} p}{(2 \pi)^{3}};}\tag{37.7}\label{eq:37.7}\end{equation*}
+for Fermi systems
+\begin{equation*}\archiveformula{\zeta_{s} = (2 s + 1) \pi T,}\tag{37.8a}\label{eq:37.8a}\end{equation*}
+and for Bose systems
+\begin{equation*}\archiveformula{\zeta_{s} = 2 s \pi T,}\tag{37.8b}\label{eq:37.8b}\end{equation*}
+
+\(s = 0, \pm 1, \pm 2, \ldots\); the condition \eqref{eq:37.6} is then automatically satisfied. The inverse transformation to \eqref{eq:37.7} is
+\begin{equation*}\archiveformula{\mathcal{Q} (\zeta_{s}, \mathbf{p}) = \int_{0}^{1 / T} \int e^{- i (\mathbf{p} \cdot \mathbf{r} - \zeta_{s} \tau)} \mathcal{Q} (\tau , \mathbf{r}) d^{3} x d \tau ;}\tag{37.9}\label{eq:37.9}\end{equation*}
+the integral over the range \(-1/T \leqslant \tau \leqslant 1/T\) is converted into one from 0 to 1/T, using \eqref{eq:37.6} and (37.8).
+
+Calculations similar to those in \hyperref[sec:36]{\S~36} enable us to express \(\mathcal{Q}(\zeta, \mathbf{p})\) in terms of the matrix elements of the Schrödinger \(\psi\) operators, with the result
+\begin{equation*}\archiveformula{\mathcal{Q} (\zeta_{s}, \mathbf{p}) = - \frac{(2 \pi)^{3}}{(2)} \sum_{m, n} w_{m n} \frac{A_{m n} \delta(\mathbf{p} - \mathbf{k}_{m n})}{i \zeta_{s} - \omega_{m n}} (1 \pm e^{- \omega_{m n} / T}).}\tag{37.10}\label{eq:37.10}\end{equation*}
+
+Hence we see, first of all, that
+\begin{equation*}\archiveformula{\mathcal{Q} (- \zeta_{s}, \mathbf{p}) = \mathcal{Q}^{*} (\zeta_{s}, \mathbf{p}).}\tag{37.11}\label{eq:37.11}\end{equation*}
+
+Next, comparing \eqref{eq:37.10} with the expansions \eqref{eq:36.6} and \eqref{eq:36.20} for \(G^R\), we find that
+\begin{equation*}\archiveformula{\mathcal{Q} (\zeta_{s}, \mathbf{p}) = G^{R} (i \zeta_{s}, \mathbf{p}), \quad \zeta_{s} > 0.}\tag{37.12}\label{eq:37.12}\end{equation*}
+
+The condition \(\zeta_s > 0\) is due to the fact that the expressions \eqref{eq:36.6} and \eqref{eq:36.20} are immediately valid only in the upper half-plane of \(\omega\), as explained in \hyperref[sec:36]{\S~36}. Similarly, we find that \(\mathcal{Q}(\zeta_s,\allowbreak \mathbf{p}) = G^A(i\zeta_s,\allowbreak \mathbf{p}),\allowbreak \zeta_s < 0\). Thus the temperature Green's function in Fourier components is the same as the retarded or advanced Green's function at discrete points on the imaginary \(\omega\) -axis. In particular, this result leads at once to an expression for the temperature Green's function in an ideal gas: replacing \(\omega\) by \(i\zeta_s\), we find from \eqref{eq:36.17}
+\begin{equation*}\archiveformula{\mathcal{Q}^{(0)} (\zeta_{s}, \mathbf{p}) = \left[ i \zeta_{s} - \frac{p^{2}}{2 m} + \mu \right]^{- 1}.}\tag{37.13}\label{eq:37.13}\end{equation*}
+
+In the next section, the diagram technique for calculating the function \(\mathcal{Q}(\zeta_s, \mathbf{p})\) will be described. To determine \(G^R(\omega, \mathbf{p})\) (and therefore, in particular.
+
+% Source PDF p. 159
+to determine the energy spectrum of the system), we must construct an analytic function equal to \(\mathcal{Q}(\zeta_s, \mathbf{p})\) at the points \(\omega = i\zeta_s^*\) and having no singularity in the upper half-plane of \(\omega\). This procedure is unique if we add the requirement that \(G^R(\omega, \mathbf{p}) \to 0\) as \(|\omega| \to \infty\); see \eqref{eq:36.11}. Nevertheless, in specific cases such an analytical continuation may involve some difficulties. It is, however, unnecessary in calculating the thermodynamic quantities.
+
+For example, to calculate the potential \(\Omega\), we can start from the expression for the density matrix averaged over the Gibbs distribution,
+\begin{equation*}\archiveformula{N \varrho_{\alpha \beta} (\mathbf{r}_{1}, \mathbf{r}_{2}) = \pm \varrho_{\alpha \beta} (\tau_{1}, \mathbf{r}_{1}; \tau_{1} + 0, \mathbf{r}_{2}),}\tag{37.14}\label{eq:37.14}\end{equation*}
+which is evident from the definition \eqref{eq:37.2}; cf. \eqref{eq:7.17}. Putting \(r_{2} = r_{1}\) and summing over \(\alpha = \beta\), we find as the density of the system
+\begin{equation*}\archiveformula{\frac{N}{V} = \pm T \sum_{s = - \infty}^{\infty} \left[ \int \mathcal{Q} (\zeta_{s}, \mathbf{p}) e^{- i \zeta_{s} \tau} \frac{d^{3} p}{(2 \pi)^{3}} \right]_{\tau \rightarrow - 0}.}\tag{37.15}\label{eq:37.15}\end{equation*}
+
+This expression determines N as a function of \(\mu\), T and V, and \(\Omega(\mu, T, V)\) is then calculated by integrating the equation \(N = -\partial\Omega/\partial\mu\).

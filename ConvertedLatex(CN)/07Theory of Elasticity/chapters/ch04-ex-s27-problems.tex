@@ -1,0 +1,144 @@
+\archiveproblems{习题}
+
+% Source PDF p. 141
+1. 试写出以位移矢量表示的各向同性介质中的位错形变平衡方程.\footnote{因为就其本质而言,所有真实的位错只有在晶体中才存在,而晶体本身是各向异性的,故涉及各向同性介质的本题以及其它习题的物理意义受到限制.但这些题目具有一定的演示意义.}
+
+\noindent \textbf{解:}采用应力张量或应变张量,平衡方程的通常形式为 \(\partial\sigma_{ik}/\partial x_{k}=0\),或者,
+
+\archivenote{① 各向异性介质的 \(G_{ij}\) 张量是由 \hyperref[sec:8]{\S~8} 习题脚注所列论文求得的. 一般而言, 这个张量非常复杂. 对于我们这里所涉及的直线位错情况, 相当于处理平面弹性理论问题, 直接解平衡方程求得这个张量可能更简单.}
+
+\archivenote{② 注意直线位错周围弹性形变场与直导线周围磁场间的相似性,电流强度此时所起的作用如同伯格斯矢量.但是,即使不论这两种不同物理现象之间的性质是完全不同的,相应物理量张量特性的不同也减小了二者的相似度.}
+
+\archivenote{③ 这类缺陷的已知特例是晶体中的一个孪晶薄层.}
+
+% Source PDF p. 142
+将式\eqref{eq:5.11}中的 \(\sigma_{ik}\) 代入平衡方程后, 得:
+\begin{equation*}\archiveformula{\frac{\partial u_{i k}}{\partial x_{k}} + \frac{\sigma}{1 - 2 \sigma} \frac{\partial u_{l l}}{\partial x_{i}} = 0.}\tag{1}\end{equation*}
+
+但在将未知函数转换为矢量 \(\pmb{u}\) 时必须考虑微分条件\eqref{eq:27.6}，将式\eqref{eq:27.6}乘以 \(e_{ikn}\) 并按下标 \(i,k\) 缩并公式\footnote{提醒读者注意公式}，得：
+\begin{equation*}\archiveformula{\frac{\partial w_{n k}}{\partial x_{k}} - \frac{\partial w_{k k}}{\partial x_{n}} = - (\boldsymbol{\tau} \times \boldsymbol{b})_{n} \delta(\symbf{\xi}).}\tag{2}\end{equation*}
+
+将(1)式改写为
+\begin{equation*}\archiveformula{\frac{1}{2} \frac{\partial w_{i k}}{\partial x_{k}} + \frac{1}{2} \frac{\partial w_{k i}}{\partial x_{k}} + \frac{\sigma}{1 - 2 \sigma} \frac{\partial w_{l l}}{\partial x_{i}} = 0}\end{equation*}
+
+并将(2)式代入,得到
+\begin{equation*}\archiveformula{\frac{\partial w_{k i}}{\partial x_{k}} + \frac{1}{1 - 2 \sigma} \frac{\partial w_{l l}}{\partial x_{i}} = (\boldsymbol{\tau} \times \boldsymbol{b})_{i} \delta(\symbf{\xi}).}\end{equation*}
+
+根据\eqref{eq:27.2}式实现对 u 的代换, 得到所要求的对于多值函数 \(u(r)\) 的方程:
+\begin{equation*}\archiveformula{\Delta \boldsymbol{u} + \frac{1}{1 - 2 \sigma} \nabla \nabla \cdot \boldsymbol{u} = \boldsymbol{\tau} \times \boldsymbol{b} \delta(\symbf{\xi}).}\tag{3}\end{equation*}
+
+此方程的解必须满足条件\eqref{eq:27.1}.
+
+2. 试确定各向同性介质中直线螺型位错周围的形变.
+
+\noindent \textbf{解:}选取柱坐标 z, r, \(\varphi\), 令 z 轴沿位错线;伯格斯矢量为: \(b_{x} = b_{y} = 0, b_{z} = b\). 根据对称性考虑, 显然平行于 z 轴的位移 u 与坐标 z 无关. 习题 1 中的平衡方程 (3) 简化为 \(\Delta u_{z} = 0\). 满足条件 \eqref{eq:27.1} 的解为\footnote{在所有有关直线位错的习题中,我们都将矢量 \(\tau\) 取在 z 轴的负方向上.}
+\begin{equation*}\archiveformula{u_{z} = \frac{b}{2 \pi} \varphi .}\end{equation*}
+
+于是张量 \(u_{ik}\) 与 \(\sigma_{ik}\) 中不为零的分量仅有
+\begin{equation*}\archiveformula{u_{z \varphi} = \frac{b}{4 \pi r}, \quad \sigma_{z \varphi} = \frac{\mu b}{2 \pi r},}\end{equation*}
+所以应变仅仅是纯粹的剪切应变.
+
+单位长度位错的自由能由在积分上、下限处都对数发散的积分
+\begin{equation*}\archiveformula{F = \frac{1}{2} \int 2 u_{z \varphi} \sigma_{z \varphi} \mathrm{d} V = \frac{\mu b^{2}}{4 \pi} \int \frac{\mathrm{d} r}{r}}\end{equation*}
+
+给出. 积分下限应当取原子尺度的距离 \((\sim b)\), 在此距离上形变很大且宏观理论不适用. 积分上限则由位错长度 \(L\) 的量级确定. 这样
+\begin{equation*}\archiveformula{F = \frac{\mu b^{2}}{4 \pi} \ln \frac{L}{b}.}\end{equation*}
+
+\archivenote{\(e_{ilm}e_{ikn} = \delta_{lk}\delta_{mn} - \delta_{ln}\delta_{mk}.\)}
+
+% Source PDF p. 143
+靠近位错轴处截面 \(\sim b^{2}\) 的位错“芯”的形变能可估计为 \(\sim \mu b^{2}\). 在 \(\ln (L / b) >> 1\) 的情况下, 与弹性形变场的能量相比这个能量是小量.\footnote{这些估计具有一般性,并在数量级上对任何(不仅是螺型位错)位错都正确.应当注意,事实上 \(\ln(L/b)\) 通常不是太大,因而位错芯部的能量占总位错能量的可观部分.}
+
+3. 试确定各向异性介质中垂直于晶体对称平面的螺型位错周围的内应力.
+
+\noindent \textbf{解:}选择坐标 x, y, z 使 z 轴平行于位错线(仍有 \(b_{z} = b\) ). 矢量 u 仍然只有分量 \(u_{z} = u(x, y)\). 由于 xy 平面是晶体的对称面, 故下标 z 出现奇数次的张量 \(\lambda_{iklm}\) 的所有分量都等于零. 因此张量 \(\sigma_{ik}\) 只有两个分量不为零:
+\begin{equation*}\archiveformula{\sigma_{x z} = \lambda_{x z x z} \frac{\partial u}{\partial x} + \lambda_{x z y z} \frac{\partial u}{\partial y}, \quad \sigma_{y z} = \lambda_{y z x z} \frac{\partial u}{\partial x} + \lambda_{y z y z} \frac{\partial u}{\partial y}.}\end{equation*}
+
+引入二维矢量 \(\pmb{\sigma}\) 及二维张量 \(\lambda_{\alpha \beta}:\sigma_{\alpha} = \sigma_{\alpha z},\lambda_{\alpha \beta} = \lambda_{\alpha z\beta z}(\alpha = 1,2)\) ，此时
+\begin{equation*}\archiveformula{\sigma_{\alpha} = \lambda_{\alpha \beta} \frac{\partial u}{\partial x_{\beta}},}\end{equation*}
+而平衡方程写为 \(\nabla \cdot \pmb{\sigma} = 0\) 的形式. 所寻求的这个方程的解应满足条件\eqref{eq:27.1}: \(\oint \nabla u \cdot \mathrm{d}\pmb{l} = b\).
+
+在这种形式下, 此问题与在磁导率为 \(\lambda_{\alpha\beta}\) 的各向异性介质中寻求电流强度为 \(I = cb/4\pi\) 的直导线周围的磁感应强度和磁场强度(这两个量分别相当于本题中的 \(\sigma\) 和 \(\nabla u\) ) 的问题完全一样. 采用在电动力学中已求得的解, 我们得到
+\begin{equation*}\archiveformula{\sigma_{\alpha z} = - \frac{b}{2 \pi} \frac{\lambda_{\alpha \beta} e_{\beta \gamma z} x_{\gamma}}{\sqrt{| \lambda |} \lambda_{\alpha^{\prime} \beta^{\prime}}^{- 1} x_{\alpha^{\prime}} x_{\beta^{\prime}}},}\end{equation*}
+其中 \(|\lambda|\) 为张量 \(\lambda_{\alpha \beta}\) 的行列式（参见本教程第八卷 §30 中习题5）.
+
+4. 试确定各向同性介质中直线刃型位错周围的形变.
+
+\noindent \textbf{解:} 令 z 轴沿位错线方向, 伯格斯矢量为 \(b_{x}=b, b_{y}=b_{z}=0\). 由问题的对称性可知, 位移矢量位于 xy 平面且不依赖于 z, 这样我们所要处理的是一个平面问题. 在本问题中, 所有的矢量都是 xy 平面中的二维矢量, 矢量运算也都是二维的.
+
+我们将要求方程
+\begin{equation*}\archiveformula{\Delta \boldsymbol{u} + \frac{1}{1 - 2 \sigma} \nabla \nabla \cdot \boldsymbol{u} = - b j \delta(\boldsymbol{r})}\end{equation*}
+
+(参见习题1; j 为沿 y 轴的单位矢量) 的形为 \(\boldsymbol{u} = \boldsymbol{u}^{(0)} + \boldsymbol{w}\) 的解, 其中矢量 \(\boldsymbol{u}^{(0)}\) 的分量分别为
+\begin{equation*}\archiveformula{u_{x}^{(0)} = \frac{b}{2 \pi} \varphi , u_{y}^{(0)} = \frac{b}{2 \pi} \ln r}\end{equation*}
+
+(它们分别为 \((b/2\pi)\ln(x+iy)\) 的实部和虚部), \(r,\varphi\) 为xy平面上的极坐标,这个矢量满足条件\eqref{eq:27.1}.于是问题成为寻找单值函数w.因为容易证明
+\begin{equation*}\archiveformula{\nabla \cdot \boldsymbol{u}^{(0)} = 0, \quad \Delta \boldsymbol{u}^{(0)} = b j \delta(\boldsymbol{r}),}\end{equation*}
+% Source PDF p. 144
+故 \(w\) 满足方程
+\begin{equation*}\archiveformula{\Delta w + \frac{1}{1 - 2 \sigma} \nabla \nabla \cdot w = - 2 b j \delta(r),}\end{equation*}
+
+这是介质受体密度为
+\begin{equation*}\archiveformula{\frac{E b j}{1 + \sigma} \delta(\boldsymbol{r})}\end{equation*}
+的沿 \(z\) 轴的集中作用力作用下的平衡方程(参见 \hyperref[sec:8]{\S~8} 习题中的方程(1)). 借助于在该题中求得的无限介质格林张量, 将求解 \(w\) 归结为求积分
+\begin{equation*}\archiveformula{w = \frac{b}{8 \pi (1 - \sigma)} 2 \int_{0}^{\infty} \left[ \frac{(3 - 4 \sigma) j}{R} + \frac{r y}{R^{3}} \right] d z^{\prime}, \quad R = \sqrt{r^{2} + z^{\prime 2}}.}\end{equation*}
+
+结果得到
+\begin{equation*}\archiveformula{u_{x} = \frac{b}{2 \pi} \left\{\arctan \frac{y}{x} + \frac{1}{2 (1 - \sigma)} \frac{x y}{x^{2} + y^{2}} \right\},}\end{equation*}
+\begin{equation*}\archiveformula{u_{y} = - \frac{b}{2 \pi} \left\{\frac{1 - 2 \sigma}{2 (1 - \sigma)} \ln \sqrt{x^{2} + y^{2}} + \frac{1}{2 (1 - \sigma)} \frac{x^{2}}{x^{2} + y^{2}} \right\}.}\end{equation*}
+由此算出的应力张量在直角坐标中的各分量为
+\begin{equation*}\archiveformula{\sigma_{x x} = - b B \frac{y \left(3 x^{2} + y^{2}\right)}{\left(x^{2} + y^{2}\right)^{2}}, \quad \sigma_{y y} = b B \frac{y \left(x^{2} - y^{2}\right)}{\left(x^{2} + y^{2}\right)^{2}}, \quad \sigma_{x y} = b B \frac{x \left(x^{2} - y^{2}\right)}{\left(x^{2} + y^{2}\right)^{2}};}\end{equation*}
+
+在极坐标中的各分量为
+\begin{equation*}\archiveformula{\sigma_{r r} = \sigma_{\varphi \varphi} = - b B \frac{\sin \varphi}{r}, \quad \sigma_{r \varphi} = b B \frac{\cos \varphi}{r},}\end{equation*}
+其中 \(B = \frac{\mu}{2\pi(1 - \sigma)}\).
+
+5. 在各向同性介质中, 数目为无穷多的全同平行直线刃型位错均匀地排列在垂直于其伯格斯矢量的平面内, 相邻位错之间的距离为 \(h\). 试求这个“位错壁”在远大于 \(h\) 的距离处所形成的剪切应力.
+
+\noindent \textbf{解:} 令位错平行于 z 轴且处于 yz 平面. 根据习题 4 的结果, 所有位错在 \((x, y)\) 点产生的总应力由以下求和给出:
+\begin{equation*}\archiveformula{\sigma_{x y} (x, y) = b B x \sum_{n = - \infty}^{\infty} \frac{x^{2} - (y - n h)^{2}}{\left[ x^{2} + (y - n h)^{2} \right]^{2}}.}\end{equation*}
+
+将此求和改写为
+\begin{equation*}\archiveformula{\sigma_{x y} = - b B \frac{\alpha}{h} \left[ J (\alpha , \beta) + \alpha \frac{\partial J (\alpha , \beta)}{\partial \alpha} \right],}\end{equation*}
+其中
+\begin{equation*}\archiveformula{J (\alpha , \beta) = \sum_{n = - \infty}^{\infty} \frac{1}{\alpha^{2} + (\beta - n)^{2}}, \quad \alpha = \frac{x}{h}, \quad \beta = \frac{y}{h}.}\end{equation*}
+
+根据泊松求和公式
+% Source PDF p. 145
+\begin{equation*}\archiveformula{\sum_{n = - \infty}^{\infty} f (n) = \sum_{k = - \infty}^{\infty} \int_{- \infty}^{\infty} f (x) \mathrm{e}^{2 \pi \mathrm{i} k x} \mathrm{d} x,}\end{equation*}
+
+得到
+\begin{equation*}\archiveformula{\begin{array}{r l} J (\alpha , \beta) & = \int_{- \infty}^{\infty} \frac{\mathrm{d} \xi}{\alpha^{2} + \xi^{2}} + 2 \operatorname{Re} \sum_{k = 1}^{\infty} \mathrm{e}^{2 \pi i k \beta} \int_{- \infty}^{\infty} \frac{\mathrm{e}^{2 \pi i k \xi} \mathrm{d} \xi}{\alpha^{2} + \xi^{2}} = \\ & = \frac{\pi}{\alpha} + \frac{2 \pi}{\alpha} \sum_{k = 1}^{\infty} \mathrm{e}^{- 2 \pi k \alpha} \cos (2 \pi k \beta). \end{array}}\end{equation*}
+
+在 \(\alpha = x / h\gg 1\) 的情况下，对 \(k\) 的求和中可仅保留第一项，结果得到
+\begin{equation*}\archiveformula{\sigma_{x y} = 4 \pi^{2} B \frac{b x}{h^{2}} \mathrm{e}^{- 2 \pi x / h} \cos \left(2 \pi \frac{y}{h}\right).}\end{equation*}
+
+于是在远离位错壁处,应力随离壁距离指数衰减.
+
+6. 试确定位错环周围各向同性介质的形变(J. M. Burgers, 1939).
+
+\noindent \textbf{解:}从公式\eqref{eq:27.10}出发.根据式\eqref{eq:5.9}和\eqref{eq:5.11},张量 \(\lambda_{iklm}\) 可表示为
+\begin{equation*}\archiveformula{\lambda_{i k l m} = \mu \Bigl \{\frac{2 \sigma}{1 - 2 \sigma} \delta_{i k} \delta_{l m} + \delta_{i l} \delta_{k m} + \delta_{i m} \delta_{k l} \Bigr \}.}\end{equation*}
+
+在本卷 \hyperref[sec:8]{\S~8} 习题中求得的各向同性介质格林函数可表示为
+\begin{equation*}\archiveformula{G_{i k} (\boldsymbol{R}) = \frac{1}{16 \pi \mu (1 - \sigma) R} \left\{\left(3 - 4 \sigma\right) \delta_{i k} + \nu_{i} \nu_{k} \right\}.}\end{equation*}
+
+此处 \(R = r - r'\) 为由线元 \(\mathrm{d}f'(r'\) 点) 至形变观察点 (r 点) 的径矢； \(\nu = \frac{R}{R}\) 为径矢方向的单位矢量。将这些表示式代入式 \eqref{eq:27.10}，并在积分号内完成所要求的微分运算，计算结果为
+\begin{equation*}\archiveformula{\begin{array}{l} \boldsymbol{u} (\boldsymbol{r}) = \frac{1 - 2 \sigma}{8 \pi (1 - \sigma)} \int_{s_{D}} \frac{1}{R^{2}} \left\{\boldsymbol{b} (\boldsymbol{\nu} \cdot \mathrm{d} \boldsymbol{f}^{\prime}) + (\boldsymbol{b} \cdot \boldsymbol{\nu}) \mathrm{d} \boldsymbol{f}^{\prime} - \boldsymbol{\nu} (\boldsymbol{b} \cdot \mathrm{d} \boldsymbol{f}^{\prime}) \right\} + \\ + \frac{3}{8 \pi (1 - \sigma)} \int_{s_{D}} \frac{1}{R^{2}} \boldsymbol{\nu} (\boldsymbol{b} \cdot \boldsymbol{\nu}) (\boldsymbol{\nu} \cdot \mathrm{d} \boldsymbol{f}^{\prime}). \end{array}}\tag{1}\end{equation*}
+
+上式中的积分应当通过沿回路 \(D\) ，即沿位错环的积分来表示.为此，注意以下公式：
+\begin{equation*}\archiveformula{\begin{array}{l} \oint_{D} \frac{1}{R} \boldsymbol{b} \times \mathrm{d} \boldsymbol{l}^{\prime} = \int_{S_{D}} \frac{1}{R^{2}} \left\{\left(\boldsymbol{b} \cdot \boldsymbol{\nu}\right) \mathrm{d} \boldsymbol{f}^{\prime} - \boldsymbol{\nu} (\boldsymbol{b} \cdot \mathrm{d} \boldsymbol{f}^{\prime}) \right\}, \\ \oint_{D} (\boldsymbol{b} \times \boldsymbol{\nu}) \mathrm{d} \boldsymbol{l}^{\prime} = - \int_{S_{D}} \frac{1}{R} \left\{\boldsymbol{b} \cdot \mathrm{d} \boldsymbol{f}^{\prime} + (\boldsymbol{b} \cdot \boldsymbol{\nu}) (\boldsymbol{\nu} \cdot \mathrm{d} \boldsymbol{f}^{\prime}) \right\}. \end{array}}\end{equation*}
+
+等式右端的面积分是利用斯托克斯定理由等式左端的回路积分得到的，其中根据斯托克斯定理实现了变量代换 \(\mathrm{d}l' \to \mathrm{d}f \times \nabla'\) （其中 \(\nabla' = \partial / \partial r'\) ）；由于被积函数只依赖于二矢量之差 \(r - r'\) ，这个变换等价于代换 \(\mathrm{d}l' \to \mathrm{d}f' \times \nabla\) （其中 \(\nabla = \partial / \partial r\) ）。同样引入由观察点所观察到的位错环所张的立体角 \(\Omega\) ，根据定义
+\begin{equation*}\archiveformula{\Omega = \int \frac{1}{R^{2}} \boldsymbol{\nu} \cdot \mathrm{d} \boldsymbol{f}^{\prime}.}\end{equation*}
+
+% Source PDF p. 146
+此时位移场具有以下形式：
+\begin{equation*}\archiveformula{\boldsymbol{u} (\boldsymbol{r}) = \boldsymbol{b} \frac{\Omega}{4 \pi} + \frac{1}{4 \pi} \oint_{D} \frac{1}{R} \boldsymbol{b} \times \mathrm{d} \boldsymbol{l}^{\prime} + \frac{1}{8 \pi (1 - \sigma)} \nabla \oint_{D} (\boldsymbol{b} \times \boldsymbol{\nu}) \cdot \mathrm{d} \boldsymbol{l}^{\prime}.}\end{equation*}
+
+这个函数的多值性在于第一项,绕位错环 D 转一圈后立体角改变 \(4\pi\).
+
+远离位错环处(1)式成为
+\begin{equation*}\archiveformula{\begin{array}{r l} \boldsymbol{u} (\boldsymbol{r}) & = \frac{1 - 2 \sigma}{8 \pi (1 - \sigma) R^{2}} \left\{\boldsymbol{S} (\boldsymbol{b} \cdot \boldsymbol{\nu}) + \boldsymbol{b} (\boldsymbol{S} \cdot \boldsymbol{\nu}) - \boldsymbol{\nu} (\boldsymbol{S} \cdot \boldsymbol{b}) \right\} + \\ & + \frac{3}{8 \pi (1 - \sigma) R^{2}} (\boldsymbol{S} \cdot \boldsymbol{\nu}) (\boldsymbol{b} \cdot \boldsymbol{\nu}) \boldsymbol{\nu}. \end{array}}\end{equation*}
+
+此公式也可直接由式\eqref{eq:27.11}和\eqref{eq:27.12}求得.

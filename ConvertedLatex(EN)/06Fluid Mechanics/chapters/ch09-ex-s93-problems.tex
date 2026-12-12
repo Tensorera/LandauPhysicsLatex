@@ -1,0 +1,52 @@
+\archiveproblems{Problems}
+
+% Source PDF p. 365
+\noindent \textbf{PROBLEM 1.} Determine the non-linearity coefficient \(\alpha_{p}\) in \eqref{eq:93.7} for sound wave propagation in a gas.
+
+\noindent \textbf{SOLUTION.} The exact equations of one-dimensional gas flow without dissipation are
+\begin{equation*}\archiveformula{\frac{\partial v}{\partial t} + v \frac{\partial v}{\partial x} = - \frac{1}{\rho} \frac{\partial p}{\partial x}, \quad \frac{\partial \rho}{\partial t} + \frac{\partial}{\partial x} (\rho v) = 0.}\tag{1}\end{equation*}
+
+We expand these as far as second-order small terms, putting
+\begin{equation*}\archiveformula{p = p_{0} + p^{\prime}, \quad \rho = \rho_{0} + p^{\prime} / c^{2} + \frac{1}{2} p^{\prime 2} (\partial^{2} \rho / \partial p^{2})_{s}.}\tag{2}\end{equation*}
+
+\archivenote{‡ A strong shock wave causes a considerable increase in temperature; l denotes the mean free path for some mean temperature of the gas in the shock.}
+
+\archivenote{† For a shock wave propagated in a mixture there is also a contribution to the thickness from diffusion processes in the transition layer, calculated by S. P. D'yakov, Zhurnal eksperimental' noi i teoreticheskoi fiziki 27, 283, 1954.}
+
+\archivenote{Weak shock waves remain stable with respect to transverse modulation (see the eighth footnote to \hyperref[sec:90]{\S~90}) even when their dissipative structure is taken into account (M. D. Spektor, JETP Letters 35, 221, 1983).}
+
+% Source PDF p. 366
+The second-order terms can be simplified by bringing all of them to a form containing the product \(p' \partial p' / \partial x\). To do so, we note that, for a wave propagated in the negative \(x\) -direction with velocity \(c\), differentiations with respect to \(t\) and \(x / c\) are equivalent, and \(v = -p' / c\rho_0\). Then equations (1) and (2) become
+\begin{equation*}\archiveformula{\frac{\partial v}{\partial t} + \frac{1}{\rho} \frac{\partial p^{\prime}}{\partial x} = 0,}\tag{3}\end{equation*}
+\begin{equation*}\archiveformula{\frac{\partial v}{\partial x} + \frac{1}{\rho c^{2}} \frac{\partial p^{\prime}}{\partial t} = c \rho \left(\frac{\partial^{2} V}{\partial p^{2}}\right)_{s} p^{\prime} \frac{\partial p^{\prime}}{\partial x};}\tag{4}\end{equation*}
+the suffix zero in the constant equilibrium values has been omitted. We have used also the relation
+\begin{equation*}\archiveformula{\left(\frac{\partial^{2} \rho}{\partial p^{2}}\right)_{s} = \frac{2}{\rho c^{4}} - \rho^{2} \left(\frac{\partial^{2} V}{\partial p^{2}}\right)_{s},}\tag{5}\end{equation*}
+where \(V = 1 / \rho\) is the specific volume. Differentiation of (3) with respect to \(x\) and (5) with respect to \(t\), followed by subtraction, gives
+\begin{equation*}\archiveformula{\left(\frac{1}{c} \frac{\partial}{\partial t} - \frac{\partial}{\partial x}\right) \left(\frac{1}{c} \frac{\partial}{\partial t} + \frac{\partial}{\partial x}\right) p^{\prime} = c^{2} \rho^{2} \left(\frac{\partial^{2} V}{\partial p^{2}}\right)_{s} \frac{\partial}{\partial x} \left(p^{\prime} \frac{\partial p^{\prime}}{\partial x}\right).}\end{equation*}
+
+To the same accuracy, we replace \(\partial/\partial x + (1/c)\partial/\partial t\) on the left by \(2\partial/\partial x\). Lastly, cancelling \(\partial/\partial x\) on each side and comparing the result with \eqref{eq:93.7}, we get \(\alpha_{p}\) in accordance with \eqref{eq:93.8}.
+
+An equation for \(v\) can be obtained directly from \eqref{eq:93.7} without repeating calculations similar to the above. The sum of the first-order terms on the left of \eqref{eq:93.7} contains the operator \(\partial/\partial t - c\partial/\partial x\), which is to be regarded as a first-order term; it gives zero when applied to \(p'(x,t)\) in the linear approximation. We thus obtain an equation for \(v(x,t)\) in the required approximation on simply replacing \(p'\) in \eqref{eq:93.7} according to the linear relation \(p' = -\rho cv\).
+
+where
+\begin{equation*}\archiveformula{\begin{array}{c} \frac{\partial v}{\partial t} - c \frac{\partial v}{\partial x} + \alpha_{v} v \frac{\partial v}{\partial x} = a c^{3} \frac{\partial^{2} v}{\partial x^{2}}, \\ \alpha_{v} = \frac{1}{2} (c^{4} / V^{3}) (\partial^{2} V / \partial p^{2})_{s}. \end{array}}\tag{6}\end{equation*}
+
+This \(\alpha_{v}\) is dimensionless; for a polytropic gas, \(\alpha_{v} = \frac{1}{2} (\gamma + 1)\).
+
+\noindent \textbf{PROBLEM 2.} Use a non-linear substitution to convert Burgers' equation \eqref{eq:93.7a} to a linear thermal-conduction equation (E. Hopf 1950).
+
+\noindent \textbf{SOLUTION.} By the substitution
+\begin{equation*}\archiveformula{u (\zeta , t) = - 2 \mu \frac{\partial}{\partial \zeta} \log \phi (\zeta , t),}\tag{1}\end{equation*}
+equation \eqref{eq:93.7a} is brought to the form
+\begin{equation*}\archiveformula{2 \mu \frac{\partial}{\partial \zeta} \left[ \frac{1}{\phi} \left(- \frac{\partial \phi}{\partial t} + \mu \frac{\partial^{2} \phi}{\partial \zeta^{2}}\right) \right] = 0,}\end{equation*}
+whence
+\begin{equation*}\archiveformula{\frac{\partial \phi}{\partial t} - \mu \frac{\partial^{2} \phi}{\partial \zeta^{2}} = \phi \frac{\mathrm{d} f (t)}{\mathrm{d} t},}\tag{2}\end{equation*}
+where \(\mathrm{d}f / \mathrm{d}t\) is an arbitrary function of \(t\). By making the change \(\phi \to \phi e^f\) (which does not affect the function \(u(\zeta, t)\) sought), we convert this equation to the required form
+\begin{equation*}\archiveformula{\partial \phi / \partial t = \mu \partial^{2} \phi / \partial \zeta^{2}.}\tag{3}\end{equation*}
+
+The solution with the initial condition \(\phi (\zeta,0) = \phi_0(\zeta)\) is given by \eqref{eq:51.3}:
+\begin{equation*}\archiveformula{\phi (\zeta , t) = \frac{1}{2} \frac{1}{\sqrt{(\pi \mu t)}} \int_{- \infty}^{\infty} \phi_{0} \left(\zeta^{\prime}\right) \exp \left[ - \left(\zeta - \zeta^{\prime}\right)^{2} / 4 \mu t \right] d \zeta^{\prime}.}\tag{4}\end{equation*}
+
+The initial function \(\phi_0(\zeta)\) is related to the initial value of \(u(\zeta, t)\) by
+\begin{equation*}\archiveformula{\log \phi_{0} (\xi) = - \frac{1}{2 \mu} \int_{0}^{\zeta} u_{0} (\zeta) d \zeta ,}\tag{5}\end{equation*}
+the lower limit of the integral being chosen arbitrarily.

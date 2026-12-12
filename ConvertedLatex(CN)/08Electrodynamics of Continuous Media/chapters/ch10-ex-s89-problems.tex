@@ -1,0 +1,36 @@
+\archiveproblems{习题}
+
+% Source PDF p. 399
+1. 试推导电四极子辐射源与磁偶极子辐射源的倒易定理.
+
+\noindent \textbf{解:} 如果 \(\int j_{ex}dV=0\), 则在积分 \eqref{eq:89.2} 中应当取展开的下一阶项;
+\begin{equation*}\archiveformula{\begin{array}{r l} \int \boldsymbol{j}_{1} \cdot \boldsymbol{E}_{2} \mathrm{d} V_{1} & \approx \frac{\partial E_{2 i}}{\partial x_{k}} \int x_{k} j_{1 i} \mathrm{d} V_{1} = \frac{1}{4} \left(\frac{\partial E_{2 i}}{\partial x_{k}} + \frac{\partial E_{2 k}}{\partial x_{i}}\right) \int(x_{k} j_{1 i} + x_{i} j_{1 k}) \mathrm{d} V_{1} \\ & \quad + \frac{1}{4} \left(\frac{\partial E_{2 i}}{\partial x_{k}} - \frac{\partial E_{2 k}}{\partial x_{i}}\right) \int(x_{k} j_{1 i} - x_{i} j_{1 k}) \mathrm{d} V_{1} \end{array}}\end{equation*}
+
+(为了简洁, 略去了 \(j_{\mathrm{ex}}\) 的下标“ex”). 按照
+\begin{equation*}\archiveformula{\begin{array}{r} \dot{D}_{i k} = - \mathrm{i} \omega D_{i k} = \int[ 3 (x_{i} j_{k} + x_{k} j_{i}) - 2 \delta_{i k} \boldsymbol{r} \cdot \boldsymbol{j} ] \mathrm{d} V, \\ \mathcal{M} = \frac{1}{2 c} \int \boldsymbol{r} \times \boldsymbol{j} \mathrm{d} V \end{array}}\end{equation*}
+
+引入四极矩张量与磁矩矢量. 利用方程 \(\operatorname{rot} E = \mathrm{i}\omega B / c\) 并假设靠近源处 \(\varepsilon = \operatorname{const}\) (因此 \(\operatorname{div} E = 0\) ). 我们得到
+\begin{equation*}\archiveformula{\int \boldsymbol{j}_{1} \cdot \boldsymbol{E}_{2} \mathrm{d} V = - \frac{\mathrm{i} \omega}{12} \left(\frac{\partial E_{2 i}}{\partial x_{k}} + \frac{\partial E_{2 k}}{\partial x_{i}}\right) D_{i k}^{(1)} + \mathrm{i} \omega B_{2} (1) \cdot \mathcal{M}_{1}.}\end{equation*}
+由此可见，四极子辐射源的倒易定理为：
+\begin{equation*}\archiveformula{\left(\frac{\partial E_{2 i} (1)}{\partial x_{k}} + \frac{\partial E_{2 k} (1)}{\partial x_{i}}\right) D_{i k}^{(1)} = \left(\frac{\partial E_{1 i} (2)}{\partial x_{k}} + \frac{\partial E_{1 k} (2)}{\partial x_{i}}\right) D_{i k}^{(2)},}\end{equation*}
+而磁偶极子辐射源的倒易定理则为
+\begin{equation*}\archiveformula{\boldsymbol{B}_{2} (1) \cdot \boldsymbol{\mathcal{M}}_{1} = \boldsymbol{B}_{1} (2) \cdot \boldsymbol{\mathcal{M}}_{2}.}\end{equation*}
+
+2. 试确定浸入均匀各向同性介质中的偶极辐射源的辐射强度与介质介电常量 \(\varepsilon\) 和磁导率 \(\mu\) 的依赖关系.
+
+\noindent \textbf{解:} 作代换
+\begin{equation*}\archiveformula{\boldsymbol{E} = \sqrt{\frac{\mu}{\varepsilon}} \boldsymbol{E}^{\prime}, \quad \boldsymbol{H} = \boldsymbol{H}^{\prime}, \quad \omega = \frac{\omega^{\prime}}{\sqrt{\varepsilon \mu}}}\end{equation*}
+
+后, 方程 \eqref{eq:89.1} 取以下形式:
+\begin{equation*}\archiveformula{\operatorname{rot} \boldsymbol{E}^{\prime} = \frac{\mathrm{i} \omega^{\prime}}{c} \boldsymbol{H}^{\prime}, \quad \operatorname{rot} \boldsymbol{H}^{\prime} = - \frac{\mathrm{i} \omega^{\prime}}{c} \boldsymbol{E}^{\prime} + \frac{4 \pi}{c} j_{\mathrm{ex}},}\end{equation*}
+其中不再含 \(\varepsilon\) 和 \(\mu\). 这些方程的偶极辐射解给出波区内场的矢量势 (参见本教程第二卷 §67)
+\begin{equation*}\archiveformula{\boldsymbol{A}^{\prime} = \frac{1}{c R_{0}} \int \boldsymbol{j}_{\mathrm{ex}} \mathrm{d} V;}\end{equation*}
+% Source PDF p. 400
+其中 \(R_0\) 为离开源的距离；此处及以下我们略去对强度计算不重要的相位因子。由此可见，在给定 \(\pmb{j}_{\mathrm{ex}}\) 情况下可以写为 \(A' = A_0\) ，其中0表示真空中的辐射源场。对于 \(H', E'\) 两个量我们有
+\begin{equation*}\archiveformula{\pmb {H}^{\prime} = \mathrm{i} \pmb {k}^{\prime} \times \pmb {A}^{\prime} = \mathrm{i} \sqrt{\varepsilon \mu} \pmb {k} \times \pmb {A}_{0} = \sqrt{\varepsilon \mu} \pmb {H}_{0}, \quad \pmb {E}^{\prime} = \pmb {H}^{\prime}.}\end{equation*}
+由此
+\begin{equation*}\archiveformula{\boldsymbol{H} = \sqrt{\varepsilon \mu} \boldsymbol{H}_{0}, \quad \boldsymbol{E} = \mu \boldsymbol{E}_{0},}\end{equation*}
+而辐射强度为
+\begin{equation*}\archiveformula{I = I_{0} \mu^{3 / 2} \varepsilon^{1 / 2},}\end{equation*}
+
+于是所提问题得解.

@@ -1,0 +1,158 @@
+## 题面
+
+> [中文第 9 卷 · §87 · 第 2 题 · 原书 PDF 第 358 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch09-ex-s87-problems.tex) / [英文第 9 卷 · §87 · 第 2 题 · 原书 PDF 第 378 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch09-ex-s87-problems.tex)
+
+在三维玻色超流体中，凝聚体波函数存在涨落。求这种涨落的等时关联函数在大距离上的渐近形式。（P. C. Hohenberg、P. C. Martin，1965）
+
+## 解答
+
+### 解题思路
+
+缓慢改变凝聚体的相位会引起超流运动，能量代价正比于相位梯度的平方。先用这项能量求长波相位模的均方涨落，再把波数空间中的 $1/k^2$ 谱变换到坐标空间。
+
+### 相位涨落的能量与波数谱
+
+选定均匀凝聚体的整体相位，使平衡波函数为 $\sqrt{n_0}$，其中 $n_0$ 是凝聚体粒子数密度。以 $\theta(\mathbf r)$ 表示相对于这一整体相位的局部相位涨落。若以 $\delta n_0(\mathbf r)$ 表示局部凝聚体密度变化，波函数的线性涨落为
+
+$$
+\delta\Psi(\mathbf r)
+\simeq \frac{\delta n_0(\mathbf r)}{2\sqrt{n_0}}
++\mathrm i\sqrt{n_0}\,\theta(\mathbf r).
+$$
+
+相位梯度给出超流速度 $\mathbf v_s=(\hbar/m)\nabla\theta$，其中 $m$ 是粒子质量。在给定温度 $T$ 和化学势 $\mu$ 时，这一运动对热力学势的二次贡献为
+
+$$
+\delta\Omega
+=\frac12\int_V \rho_s\mathbf v_s^2\,\mathrm d^3r
+=\frac{\hbar^2\rho_s}{2m^2}\int_V(\nabla\theta)^2\,\mathrm d^3r,
+$$
+
+其中 $\rho_s$ 是超流质量密度，$T$ 采用能量单位。梯度项的系数含 $\hbar^2$，因为速度平方带来两个 $\hbar$ 因子。题附材料中写在这一项里的 $\Phi$ 由实场的傅里叶条件可知是相位变量。
+
+在体积 $V$ 中采用周期边界条件，写成
+
+$$
+\theta(\mathbf r)=\sum_{\mathbf k\ne 0}\theta_{\mathbf k}
+e^{\mathrm i\mathbf k\cdot\mathbf r},
+\qquad
+\theta_{-\mathbf k}=\theta_{\mathbf k}^{*}.
+$$
+
+零模已由整体相位的选择固定。利用平面波的正交性，有
+
+$$
+\delta\Omega
+=\frac{\hbar^2\rho_s V}{2m^2}
+\sum_{\mathbf k\ne 0} k^2|\theta_{\mathbf k}|^2.
+$$
+
+对每一对 $\mathbf k,-\mathbf k$，取 $\theta_{\mathbf k}=x+\mathrm i y$，这一对模的能量为 $(\hbar^2\rho_s Vk^2/m^2)(x^2+y^2)$。在固定的非零温度下，足够长波的模可用经典热平衡分布处理，两个实自由度各贡献 $T/2$，所以
+
+$$
+\left\langle|\theta_{\mathbf k}|^2\right\rangle
+=\frac{Tm^2}{\hbar^2\rho_s Vk^2}.
+$$
+
+### 大距离下的波函数关联
+
+令 $r=|\mathbf r|$，取热力学极限，将波数求和换成积分。大距离的首项由小 $k$ 的奇异部分决定，因此
+
+$$
+\left\langle\theta(\mathbf 0)\theta(\mathbf r)\right\rangle
+\simeq \frac{Tm^2}{\hbar^2\rho_s}
+\int\frac{\mathrm d^3k}{(2\pi)^3}\frac{e^{\mathrm i\mathbf k\cdot\mathbf r}}{k^2}
+=\frac{Tm^2}{4\pi\hbar^2\rho_s r}.
+$$
+
+积分是三维算符 $-\nabla^2$ 的格林函数。它在 $r>0$ 处是球对称调和函数，随距离趋于零，因而形如 $A/r$。在包围原点的球面上积分 $-\nabla(A/r)$ 的通量，得 $4\pi A=1$。
+
+把通常的复波函数涨落关联定义为 $G(r)=\langle\delta\Psi^*(\mathbf 0)\delta\Psi(\mathbf r)\rangle$。相位项在两点相乘后给出 $n_0\langle\theta(\mathbf 0)\theta(\mathbf r)\rangle$，故
+
+$$
+\boxed{G(r)\simeq \frac{Tn_0m^2}{4\pi\hbar^2\rho_s r}}
+\qquad (r\to\infty,\ 0<T<T_\lambda).
+$$
+
+材料中的正号也适用于实的横向波函数涨落 $\operatorname{Im}\delta\Psi\simeq\sqrt{n_0}\theta$ 的自关联。若把材料中未标复共轭的乘积按字面理解为两个复涨落 $\delta\Psi$ 相乘，相位项会因 $\mathrm i^2=-1$ 而变号。在把振幅视作具有有限关联长度的独立模式的近似下，其贡献呈指数衰减。非线性耦合还可产生次领先的幂律项，以上 $1/r$ 首项由长波相位决定。
+
+### 接近 $\lambda$ 点时的临界匹配
+
+从超流一侧接近 $T_\lambda$ 时，以 $r_c$ 表示临界区与长波相位区之间的交叉长度。在远大于微观尺度而又满足 $r\ll r_c$ 的距离上，临界关联为 $G(r)\propto r^{-(1+\zeta)}$，其中 $\zeta$ 是关联函数的反常临界指数。在 $r\sim r_c$ 处与长距离的 $1/r$ 形式作尺度匹配，并把趋于有限值 $T_\lambda$ 的因子 $T$ 并入系数，得到
+
+$$
+\frac{n_0}{\rho_s r_c}\propto r_c^{-(1+\zeta)}
+\qquad\Longrightarrow\qquad
+r_c^\zeta\propto\frac{\rho_s}{n_0}.
+$$
+
+取约化温差 $\epsilon=(T_\lambda-T)/T_\lambda$。由 $n_0\propto\epsilon^{2\beta}$ 和 $r_c\propto\epsilon^{-\nu}$，
+
+$$
+\rho_s\propto n_0r_c^\zeta
+\propto\epsilon^{2\beta-\nu\zeta}.
+$$
+
+三维的临界标度关系 $2\beta=\nu(1+\zeta)$ 与超标度关系 $2-\alpha=3\nu$ 给出 $2\beta-\nu\zeta=\nu=(2-\alpha)/3$，因此 $\rho_s\propto\epsilon^\nu$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. In the long-wave limit, the strongest fluctuations are those of the condensate wave function $\Phi$ , since they involve only the relatively small energy of the macroscopic superfluid motion. The corresponding contribution to the total thermodynamic potential $\Omega$ of the liquid (in a volume $V$ with given $T$ and $\mu$ ) is
+
+$$
+\delta \Omega = \int \frac {1}{2} \varrho_ {s} \mathbf {v} _ {s} ^ {2} d V = \frac {\hbar^ {2} \varrho_ {s}}{2 m ^ {2}} \int (\nabla \Phi) ^ {2} d V.
+$$
+
+Expressing $\delta \Phi$ as a Fourier series,
+
+$$
+\delta \Phi = \sum_ {\mathbf {k}} \delta \Phi_ {\mathbf {k}} e ^ {i \mathbf {k}. \mathbf {r}}, \quad \delta \Phi_ {- \mathbf {k}} = \delta \Phi_ {\mathbf {k}} ^ {*},
+$$
+
+we obtain
+
+$$
+\delta \Omega = \frac {\hbar^ {2}}{2 m ^ {2}} \varrho_ {s} V \sum_ {\mathbf {k}} k ^ {2} | \delta \Phi_ {\mathbf {k}} | ^ {2}
+$$
+
+and hence the mean square fluctuations
+
+$$
+\langle | \delta \Phi_ {k} | ^ {2} \rangle = T m ^ {2} / V \hbar^ {2} \varrho_ {s} k ^ {2};\tag{4}
+$$
+
+the calculations are exactly similar to those in Part 1, § 146. The contribution of these fluctuations to the one-time correlation function
+
+$$
+G (r) = \langle \delta \Xi (0)   \delta \Xi (\mathbf {r}) \rangle
+$$
+
+is
+
+$$
+G (r) \approx n _ {0} \langle \delta \Phi (0)   \delta \Phi (\mathbf {r}) \rangle = T n _ {0} m ^ {2} / 4 \pi \hbar^ {2} \varrho_ {s} r.
+$$
+
+Thus $G(r)$ decreases by a power law at large distances. The contribution from fluctuations of the condensate density $n_{0}$ decreases exponentially there. The two contributions are comparable at $r \sim r_{c}$ ; at distances $r \ll r_{c}$ , they jointly follow (at temperatures near the $\lambda$ -point) the law
+
+$$
+G (r) \propto r ^ {- (1 + \xi)},\tag{6}
+$$
+
+where $\zeta$ is the appropriate critical index. The correlation radius $r_{c}$ may be defined as the distance at which the asymptotic form (5) is replaced by (6):
+
+$$
+r _ {c} ^ {\zeta} \propto \varrho_ {s} / n _ {0}.
+$$
+
+With the critical indices $\beta$ and $\nu$ , which describe the temperature dependence of $n_{0}$ and $r_{e}$ according to (28.1) and (28.3), we find that
+
+$$
+\varrho_ {s} \propto (T _ {\lambda} - T) ^ {2 \beta - \nu \zeta}.
+$$
+
+With the known relations between the critical indices $\alpha, \beta, \nu, \zeta$ (see Part 1, §§ 148, 149), we can easily see that this result agrees with (28.4).
+
+---

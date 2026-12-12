@@ -1,0 +1,63 @@
+\section*{厄米多项式}\phantomsection\addcontentsline{toc}{section}{厄米多项式}
+
+% Source PDF p. 603
+方程式
+\begin{equation*}\archiveformula{y^{\prime \prime} - 2 x y^{\prime} + 2 n y = 0}\tag{a.1}\label{eq:a.1}\end{equation*}
+
+属于用拉普拉斯方法\footnote{可参考, E. Goursat, Cours d'Analyse Mathe'matique, Gauthier-Villars, Paris, vol. II,;或斯米尔诺夫著《高等数学教程》,(中译本:第三卷第三分册,第五章 \hyperref[sec:107]{\S~107}),高等教育出版社.}能解的类型.
+
+这个方法可用于以下类型的任一线性方程：
+\begin{equation*}\archiveformula{\sum_{m = 0}^{n} \left(a_{m} + b_{m} x\right) \frac{\mathrm{d}^{m} y}{\mathrm{d} x^{m}} = 0,}\end{equation*}
+式中的系数不超过 \(x\) 的一次幂, 其求解步骤如下. 我们作下列多项式
+\begin{equation*}\archiveformula{P (t) = \sum_{m = 0}^{n} a_{m} t^{m}, \quad Q (t) = \sum_{m = 0}^{n} b_{m} t^{m}}\end{equation*}
+
+及由它们所组成的函数
+\begin{equation*}\archiveformula{Z (t) = \frac{1}{Q} \exp \int \frac{P}{Q} \mathrm{d} t,}\end{equation*}
+
+它确定到一个常数因子为止. 所考虑方程之解可表成下列复积分形式:
+\begin{equation*}\archiveformula{y = \int_{c} Z (t) \mathrm{e}^{x t} \mathrm{d} t,}\end{equation*}
+
+基中所取的积分路线 \(C\) 使积分为有限且不等于零，并且，当 \(t\) 走完曲线 \(C\) 以后（曲线 \(C\) 可以是封闭的，也可以是不封闭的），函数
+\begin{equation*}\archiveformula{V = \mathrm{e}^{x t} Q Z}\end{equation*}
+
+回到原值.
+
+在方程式(a.1)的情形下,我们有
+\begin{equation*}\archiveformula{P = t^{2} + 2 n, Q = - 2 t, Z = - \frac{1}{2 t^{n + 1}} \mathrm{e}^{- \frac{t^{2}}{4}}, V = \frac{1}{t^{n}} \mathrm{e}^{x_{t} - \frac{t^{2}}{4}},}\end{equation*}
+故其解为
+% Source PDF p. 604
+\begin{equation*}\archiveformula{y = \int \exp \left(x t - \frac{t^{2}}{4}\right) \frac{\mathrm{d} t}{t^{n + 1}}.}\tag{a.2}\label{eq:a.2}\end{equation*}
+
+在物理应用中我们只需考虑 \(n > -\frac{1}{2}\) 的情况. 对这些 \(n\) 值而言, 积分路线可取曲线 \(C_1\) 或 \(C_2\) (附录\hyperref[fig:1]{图 1}); 这些曲线满足所需条件, 因为函数 \(V\) 在曲线两端 \((t = +\infty\) 或 \(l = -\infty)\) 等于零\footnote{这些路线对负整数的 \(n\) 不适用，因积分(a.2)沿这些路线将恒等于零.}.
+
+我们来求参量 \(n\) 的值, 使得方程 (a.1) 之解对 \(x\) 的所有有限值而言是有限的. 当 \(x \to \pm \infty\) 时, 此解不比 \(x\) 的有限次幂更快地趋向无穷大. 我们先考虑非整数的 \(n\) 值. 此时 (a.2) 式沿 \(C_1\) 和 \(C_2\) 的积分给出方程 (a.1) 的两个独立解. 按照 \(t = 2(x - u)\) 的关系引进变量 \(u\) 后, 沿 \(C_1\) 的积分可变换成以下形式, 式中略去了一个常数因子,
+\begin{equation*}\archiveformula{y = \mathrm{e}^{x^{2}} \int_{c_{1}^{\prime}} \frac{\mathrm{e}^{- u^{2}}}{(u - x)^{n + 1}} \mathrm{d} u,}\tag{a.3}\label{eq:a.3}\end{equation*}
+其中积分是沿 u 复平面上的 \(C'\) ，曲线进行的，如附录\hyperref[fig:2]{图 2} 所示.
+
+\phantomsection\label{fig:1}\archiveimage{0.208}{p0604-2484.jpg}\archivecaption{附录\hyperref[fig:1]{图1}}
+
+\phantomsection\label{fig:2}\archiveimage{0.237}{p0604-2485.jpg}\archivecaption{附录\hyperref[fig:2]{图2}}
+
+当 \(x \to +\infty\) 时，整个积分路线 \(C_1'\) 移向无穷远处，(a.3)式中的积分按 \(\mathbf{e}^{-x^2}\) 规律趋于零。但当 \(x \to -\infty\) 时，积分路线延及整个实轴，(a.3)式中的积分并不指数式地趋于零，从而 \(y(x)\) 函数按 \(\mathbf{e}^{x^2}\) 规律趋向无穷大。同理，容易证明(a.2)沿曲线 \(C_2'\) 的积分当 \(x \to +\infty\) 时指数式地发散。
+
+当 \(n\) 为正整数时（包括零），沿积分路线的直线部分的积分相互抵消，而(a.3)式中沿 \(C_1'\) 和 \(C_2'\) 的两个积分现在变成一个绕 \(u = x\) 点的封闭曲线的积分，故解为
+\begin{equation*}\archiveformula{y (x) = \mathrm{e}^{x^{2}} \oint \frac{\mathrm{e}^{- u^{2}}}{(u - x)^{n + 1}} \mathrm{d} u,}\end{equation*}
+
+这个解满足所述条件. 按照熟知的求解析函数导数的柯西公式
+\begin{equation*}\archiveformula{f^{(n)} (x) = \frac{n !}{2 \pi \mathrm{i}} \oint \frac{f (t)}{(t - x)^{n + 1}} \mathrm{d} t,}\end{equation*}
+
+% Source PDF p. 605
+可知 \(y(x)\) 除了一个常数因子外就是一个厄米多项式
+\begin{equation*}\archiveformula{\mathrm{H}_{n} (x) = (- 1)^{n} \mathrm{e}^{x^{2}} \frac{\mathrm{d}^{n}}{\mathrm{d} x^{n}} \mathrm{e}^{- x^{2}}.}\tag{a.4}\label{eq:a.4}\end{equation*}
+
+\(H_{n}\) 多项式按 x 的降幂展开, 呈下列形式:
+\begin{equation*}\archiveformula{\mathrm{H}_{n} (x) = (2 x)^{n} - \frac{n (n - 1)}{1} (2 x)^{n - 2} + \frac{n (n - 1) (n - 2) (n - 3)}{1 \times 2} (2 x)^{n - 4} - \dots ,}\tag{a.5}\label{eq:a.5}\end{equation*}
+
+它只含宇称与 \(n\) 相同的各种 \(x\) 幂次. 我们写出前面几个厄米多项式：
+\begin{equation*}\archiveformula{\begin{array}{l} \mathrm{H}_{0} = 1, \mathrm{H}_{1} = 2 x, \mathrm{H}_{2} = 4 x^{2} - 2, \mathrm{H}_{3} = 8 x^{3} - 12 x, \\ \mathrm{H}_{4} = 16 x^{4} - 48 x^{2} + 12. \end{array}}\tag{a.6}\label{eq:a.6}\end{equation*}
+
+计算归一化积分时,我们把(a.4)代入 \(e^{-x^{2}}H_{n}\),并进行分部积分n次,得
+\begin{equation*}\archiveformula{\int_{- \infty}^{\infty} \mathrm{e}^{- x^{2}} \mathrm{H}_{n}^{2} (x) \mathrm{d} x = \int_{- \infty}^{\infty} (- 1)^{n} \mathrm{H}_{n} (x) \frac{\mathrm{d}^{n}}{\mathrm{d} x^{n}} \mathrm{e}^{- x^{2}} \mathrm{d} x = \int_{- \infty}^{\infty} \mathrm{e}^{- x^{2}} \frac{\mathrm{d}^{n}}{\mathrm{d} x^{n}} \mathrm{H}_{n} \mathrm{d} x.}\end{equation*}
+
+但是 \(\mathrm{d}^n\mathrm{H}_n / \mathrm{dx}^n\) 是一个常数 \(2^{n}n!\). 故
+\begin{equation*}\archiveformula{\int_{- \infty}^{\infty} \mathrm{e}^{- x^{2}} \mathrm{H}_{n}^{2} (x) \mathrm{d} x = 2^{n} n! \sqrt{\pi}.}\tag{a.7}\label{eq:a.7}\end{equation*}

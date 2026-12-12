@@ -1,0 +1,109 @@
+## 题面
+
+> [中文第 9 卷 · §48 · 第 1 题 · 原书 PDF 第 200 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch05-ex-s48-problems.tex) / [英文第 9 卷 · §48 · 第 1 题 · 原书 PDF 第 209 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch05-ex-s48-problems.tex)
+
+求混合态中两条相互平行、各携带一个同向磁通量子的直涡线的相互作用能。两线间距为 $d\gg\xi$，其中 $\xi$ 为相干长度。采用伦敦近似和高斯单位制，结果按单位涡线长度给出。
+
+## 解答
+
+### 解题思路
+
+在涡芯外，伦敦方程是线性的，可以把两条涡线的磁场叠加。总自由能扣去两条涡线各自的自能后只剩交叉项，用伦敦方程即可把它化成一条涡线的磁通与另一条在该处产生的磁场的乘积。
+
+### 单条涡线的磁场
+
+设涡线沿 $z$ 轴，$\boldsymbol r_i$ 是第 $i$ 条涡线在横截面内的位置，$B_i$ 是它产生的磁场的轴向分量，$\delta$ 为穿透深度。在伦敦极限 $\xi\ll\delta$ 下，结合 $d\gg\xi$，可把涡芯视为横截面上的点源。用 $\delta^{(2)}$ 表示二维狄拉克函数，$\phi_0$ 表示磁通量子，则
+
+$$
+(1-\delta^2\nabla_\perp^2)B_i(\boldsymbol r)
+=\phi_0\,\delta^{(2)}(\boldsymbol r-\boldsymbol r_i).
+$$
+
+芯外满足径向修正贝塞尔方程，取远处衰减的解 $B_i=C K_0(s/\delta)$，其中 $s=|\boldsymbol r-\boldsymbol r_i|$，$K_0$ 是第二类修正贝塞尔函数。由于 $K_0(s/\delta)$ 在近轴处的径向导数趋于 $-1/s$，对点源方程在小圆盘上积分有 $-2\pi s\delta^2 B_i'(s)\to\phi_0$。因此
+
+$$
+B_i(\boldsymbol r)=\frac{\phi_0}{2\pi\delta^2}K_0(s/\delta).
+$$
+
+### 自由能交叉项
+
+沿横截面积分的伦敦自由能每单位长度为
+
+$$
+\frac{F[B]}{L}
+=\frac{1}{8\pi}\int
+\bigl(B^2+\delta^2|\nabla_\perp B|^2\bigr)\,\mathrm d^2r.
+$$
+
+其中两项分别来自磁场能和超导电流的动能。代入 $B=B_1+B_2$ 并扣除自能，可得每单位长度的相互作用能
+
+$$
+\varepsilon_{12}
+=\frac{1}{4\pi}\int
+\bigl(B_1B_2+\delta^2\nabla_\perp B_1\cdot\nabla_\perp B_2\bigr)\,\mathrm d^2r.
+$$
+
+在点涡线近似下，对梯度项作分部积分并使用点源方程。无穷远处的边界项因场指数衰减而消失，芯处的贡献由点源给出
+
+$$
+\varepsilon_{12}
+=\frac{1}{4\pi}\int B_2(1-\delta^2\nabla_\perp^2)B_1\,\mathrm d^2r
+=\frac{\phi_0}{4\pi}B_2(\boldsymbol r_1).
+$$
+
+两条涡线相距 $d$，从而
+
+$$
+\boxed{\varepsilon_{12}(d)=\frac{\phi_0^2}{8\pi^2\delta^2}
+K_0\!\left(\frac{d}{\delta}\right)}.
+$$
+
+同向涡线的相互作用能为正，随 $d$ 增大而下降，所以相互作用为排斥。长度为 $L$ 且可忽略端部效应时，总相互作用能为 $L\varepsilon_{12}$。
+
+### 远距离极限
+
+进一步满足 $d\gg\delta$ 时，利用 $K_0(t)\simeq\sqrt{\pi/(2t)}\,\mathrm e^{-t}$，得
+
+$$
+\boxed{\varepsilon_{12}(d)\simeq
+\frac{\phi_0^2}{2^{7/2}\pi^{3/2}\delta^2}
+\left(\frac{\delta}{d}\right)^{1/2}\mathrm e^{-d/\delta}}.
+$$
+
+指数渐近式的条件是 $d/\delta\gg1$。两涡芯分离的条件 $d\gg\xi$ 允许 $d$ 与 $\delta$ 相当或更小，此时应保留 $K_0(d/\delta)$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. We transform the expression (48.13) for the free energy of a system of two vortex filaments to a form in which the integrations are taken only near each separate filament. To do so, we write, using equation (48.7),
+
+$$
+\begin{array}{r l} \mathbf {B} ^ {2} + \delta^ {2} (\operatorname{curl} \mathbf {B}) ^ {2} & = \delta^ {2} \{- \mathbf {B}. \operatorname{curl} \operatorname{curl} \mathbf {B} + (\operatorname{curl} \mathbf {B}) ^ {2} \} \\ & = \delta^ {2} \operatorname{div} (\mathbf {B} \times \operatorname{curl} \mathbf {B}). \end{array}
+$$
+
+The volume in tegral is transformed to
+
+$$
+F _ {\mathrm{flls}} = (\delta^ {2} / 8 \pi) \int_ {f _ {1} + f _ {2}} \mathbf {B} \times \operatorname{curl} \mathbf {B}. d \mathbf {f},\tag{1}
+$$
+
+taken over the cylindrical surfaces $f_{1}$ and $f_{2}$ (of small radius $r_{0}$ : $\xi \ll r_{0} \ll \delta$ ) embracing the cores of the filaments. When $d \gg \xi$ , the filament fields are additive, i.e. $\mathbf{B} = \mathbf{B}_{1} + \mathbf{B}_{2}$ . The filament interaction energy is then given by the part of the integral (1) that depends on both $\mathbf{B}_{1}$ and $\mathbf{B}_{2}$ :
+
+$$
+L \varepsilon_ {1 2} = (\delta^ {2} / 8 \pi) \left\{\int \mathbf {B} _ {2} \times \operatorname{curl} \mathbf {B} _ {1}. d \mathbf {f} _ {1} + \int \mathbf {B} _ {1} \times \operatorname{curl} \mathbf {B} _ {2}. d \mathbf {f} _ {2} \right\};
+$$
+
+the integrals of the form $\int \mathbf{B}_2\times \mathrm{curl}\mathbf{B}_1\cdot df_2$ tend to zero with $r_0$ . Using (48.8) and (48.10), we now find
+
+$$
+\varepsilon_ {1 2} = 2 \frac {\delta^ {2}}{8 \pi} 2 \pi r _ {0} \frac {\phi_ {0}}{2 \pi r _ {0} \delta^ {2}} B (d) = \frac {\phi_ {0} ^ {2}}{8 \pi^ {2} \delta^ {2}} K _ {0} (d / \delta).
+$$
+
+In particular, at distances $d \gg \delta$ ,
+
+$$
+\varepsilon_ {1 2} = \frac {\phi_ {0} ^ {2}}{2 ^ {7 / 2} \pi^ {3 / 2} \delta^ {2}} (\delta / d) ^ {1 / 2} e ^ {- d / \delta}.\tag{2}
+$$
+
+---

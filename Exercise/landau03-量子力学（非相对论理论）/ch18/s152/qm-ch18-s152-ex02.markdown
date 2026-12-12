@@ -1,0 +1,241 @@
+## 题面
+
+> [中文第 3 卷 · §152 · 第 2 题 · 原书 PDF 第 601 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch18-ex-s152-problems.tex) / [英文第 3 卷 · §152 · 第 2 题 · 原书 PDF 第 662 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch18-ex-s152-problems.tex)
+
+一个快氘核被半径为 $R_0$ 的重吸收核散射。求氘核解体成一个自由中子和一个自由质子的截面。设 $R_0$ 远大于氘核的波长，即 $kR_0\gg 1$，其中 $\hbar k$ 是入射氘核的动量大小。$R_0$ 也远大于氘核半径。忽略库仑相互作用。
+
+## 解答
+
+### 解题思路
+
+在给定的质心碰撞参数下，靶核会吸收氘核内部波函数中至少有一个核子进入阴影的部分。先求两个核子都避开阴影的概率，再从存留下来的波中扣除仍处于氘核基态的部分。只有靠近阴影边缘时，靶核才会显著地截去一部分内部波函数，因此可以把这一小段圆边界近似为直线。
+
+### 在固定碰撞参数下分出解体通道
+
+取入射方向为 $z$ 轴，以 $\boldsymbol{\rho}$ 表示氘核质心的碰撞参数。把中子和质子的质量都取为 $m$，记相对坐标为 $\boldsymbol R=\boldsymbol R_n-\boldsymbol R_p$，其横向分量为 $\boldsymbol R_\perp$。两个核子的横向坐标为
+
+$$
+\boldsymbol{\rho}_n=\boldsymbol{\rho}+\frac{\boldsymbol R_\perp}{2},
+\qquad
+\boldsymbol{\rho}_p=\boldsymbol{\rho}-\frac{\boldsymbol R_\perp}{2}.
+$$
+
+在高能直线近似下，散射期间可把 $\boldsymbol R$ 视为固定。完全吸收的靶核在横向平面上形成半径为 $R_0$ 的圆形阴影。若两个核子都在阴影外，取透射因子 $S=1$。若任一核子落入阴影，取 $S=0$。于是，在给定 $\boldsymbol{\rho}$ 处，透射波的内部状态为 $S\psi_d$，其中 $\psi_d$ 是归一化的氘核基态波函数。记
+
+$$
+\bar S(\boldsymbol{\rho})
+=\int S\,|\psi_d(\boldsymbol R)|^2\,d^3R.
+$$
+
+由于 $S^2=S$，透射波的范数平方是 $\bar S$。它在基态上的投影振幅也是 $\bar S$，所以保留在基态中的权重是 $\bar S^2$。余下的权重属于中子和质子的连续态。对末态动量积分后，横向散射振幅的傅里叶变换由帕塞瓦尔等式化为碰撞参数积分，得到
+
+$$
+\sigma_{\rm 解体}
+=\int \left(\bar S-\bar S^2\right)d^2\rho
+=\int \bar S(1-\bar S)\,d^2\rho.
+$$
+
+在 $\bar S=0$ 或 $\bar S=1$ 处，被透射的波没有解体分量。积分主要来自 $\bar S$ 在这两个值之间过渡的边缘区域。
+
+### 计算边缘处的透射概率
+
+采用归一化的零力程 $s$ 波近似，把核力范围外的指数尾部延拓到全部 $R$，
+
+$$
+\psi_d(R)=\sqrt{\frac{\kappa}{2\pi}}\frac{e^{-\kappa R}}{R},
+\qquad
+\kappa=\frac{\sqrt{m|\varepsilon|}}{\hbar},
+$$
+
+其中 $|\varepsilon|$ 是氘核的结合能。中子和质子的约化质量为 $m/2$，因而 $|\varepsilon|=\hbar^2\kappa^2/m$。这也确定了 OCR 中结合能公式的分式位置，$\kappa$ 的量纲为逆长度。
+
+当 $\kappa R_0\gg 1$ 时，过渡区宽度约为 $1/\kappa$，远小于边界的曲率半径。令 $x$ 为质心到局部切线的有向距离，阴影外侧取正。令 $X$ 为 $\boldsymbol R$ 沿外法线的分量，$Y$ 为沿切线的分量，$Z$ 为沿束流的分量。两个核子到切线的有向距离分别是 $x+X/2$ 和 $x-X/2$。要让两者都在阴影外，必须有 $x\geq 0$ 且 $|X|\leq 2x$。因此，在直边近似下，$x<0$ 时 $\bar S=0$，而 $x>0$ 时
+
+$$
+\bar S(x)=
+\int_{-2x}^{2x}dX\int_{\mathbb R^2}dY\,dZ\,
+\frac{\kappa}{2\pi}\frac{e^{-2\kappa R}}{R^2},
+\qquad
+R=\sqrt{X^2+Y^2+Z^2}.
+$$
+
+在 $YZ$ 平面引入极坐标。固定 $X$ 时，角积分后的面积元为 $2\pi R\,dR$，且 $R\geq |X|$。利用 $X$ 的偶对称性并交换积分顺序，得到
+
+$$
+\begin{aligned}
+\bar S(x)
+&=2\kappa\int_0^{2x}dX\int_X^\infty
+\frac{e^{-2\kappa R}}{R}\,dR\\
+&=2\kappa\int_0^{2x}e^{-2\kappa R}\,dR
++4\kappa x\int_{2x}^\infty \frac{e^{-2\kappa R}}{R}\,dR\\
+&=1-e^{-t}+t\int_t^\infty\frac{e^{-\xi}}{\xi}\,d\xi,
+\qquad t=4\kappa x.
+\end{aligned}
+$$
+
+这里 $\bar S(0)=0$，而 $x\to\infty$ 时 $\bar S(x)\to 1$，分别对应质心在直边上和远离阴影的情形。
+
+### 求出解体截面
+
+边缘积分的主阶面积元为 $2\pi R_0\,dx$。记 $Q(t)=1-\bar S(x)$。对 $\int_1^\infty e^{-tu}u^{-2}\,du$ 分部积分，得到便于计算的表示式
+
+$$
+Q(t)=e^{-t}-t\int_t^\infty\frac{e^{-\xi}}{\xi}\,d\xi
+=\int_1^\infty\frac{e^{-tu}}{u^2}\,du.
+$$
+
+于是解体截面的主阶项为
+
+$$
+\sigma_{\rm 解体}
+\simeq \frac{2\pi R_0}{4\kappa}\int_0^\infty
+\left[Q(t)-Q(t)^2\right]dt.
+$$
+
+线性项可直接换序积分，
+
+$$
+\int_0^\infty Q(t)\,dt
+=\int_1^\infty\frac{du}{u^3}
+=\frac12.
+$$
+
+对平方项，先积掉 $t$，再利用被积函数在 $u$ 和 $v$ 互换下的对称性，只取 $u\geq v$ 的一半区域并乘以 $2$。在这一区域令 $u=vs$，得
+
+$$
+\begin{aligned}
+\int_0^\infty Q(t)^2\,dt
+&=\int_1^\infty du\int_1^\infty dv\,
+\frac{1}{u^2v^2(u+v)}\\
+&=2\int_1^\infty\frac{dv}{v^4}
+\int_1^\infty\frac{ds}{s^2(1+s)}\\
+&=\frac23\int_1^\infty
+\left(\frac1{s^2}-\frac1s+\frac1{1+s}\right)ds
+=\frac23(1-\ln 2).
+\end{aligned}
+$$
+
+代回可得
+
+$$
+\boxed{\displaystyle
+\sigma_{\rm 解体}\simeq
+\frac{\pi R_0}{3\kappa}\left(\ln 2-\frac14\right),
+\qquad
+\kappa=\frac{\sqrt{m|\varepsilon|}}{\hbar}.
+}
+$$
+
+截面为正，且 $R_0/\kappa$ 具有面积量纲。结果正比于靶核半径，因为产生衍射解体的区域集中在宽度约为 $1/\kappa$ 的边缘带内。数值系数对应上述零力程波函数。
+
+### 俘获与单核子剥裂
+
+至少一个核子被俘获的概率是 $1-\bar S$。在同一近似下，阴影内给出几何面积 $\pi R_0^2$，阴影外给出由 $Q$ 决定的边缘修正，
+
+$$
+\sigma_{\rm 俘获}
+\simeq \pi R_0^2 + \frac{2\pi R_0}{4\kappa}\int_0^\infty Q(t)\,dt
+= \pi R_0^2+\frac{\pi R_0}{4\kappa}.
+$$
+
+对任意固定的 $\boldsymbol R_\perp$，使质子被俘获的质心碰撞参数构成一个平移后的圆盘，面积为 $\pi R_0^2$。从至少俘获一个核子的截面中减去这块面积，就得到只俘获中子的截面。对中子作同样的面积扣除，得到只俘获质子的截面。因此两个剥裂通道各有
+
+$$
+\sigma_{\rm 只俘获中子}
+=\sigma_{\rm 只俘获质子}
+\simeq \frac{\pi R_0}{4\kappa}.
+$$
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. With regard to the incident deuteron plane wave, the large $(R_{\mathrm{e}} \gg 1)$ absorbing nucleus acts as an opaque screen at which the wave is diffracted. The wave function of the incident deuterons is $i\mathbf{e}^{i\mathbf{x} - \mathbf{r}_{\mathrm{e}}\cdot \mathbf{r}_{\mathrm{e}}(\mathbf{R})}$ , where $\phi (\mathbf{R})$ is the internal wave function of the deuteron $(R = R_{\mathrm{e}} - R_{\mathrm{p}})$ is the radius vector between the neutron and the proton in it, $\mathbf{r} = \frac{1}{2}(R_{\mathrm{e}} + R_{\mathrm{p}})$ that of their centre of mass). The presence of the absorbing nucleus "removes" a part of this function corresponding to transverse coordinates of the neutron and the proton $(p_{\mathrm{e}}$ and $p_{\mathrm{f}})$ that lie in the "shadow" of the nucleus, i.e. within a circle of radius $R_{\mathrm{e}}$ . Thus the wave function becomes
+
+$$
+\psi = e ^ {i k _ {n}} S (\rho_ {n}, \rho_ {p}) \psi_ {d} (R),
+$$
+
+where $S = 1$ for $\rho_{n},\rho_{p}\geqslant R_{0}$ and $S = 0$ if either $\rho_{n}$ or $\rho_{p}$ is less than $R_0.\dagger$ This function,
+
+† The Coulomb interaction of the deuteron with the nucleus is neglected.
+
+without the factor $\psi_{d}$ , corresponds to the expression for the incident wave in the form (131.5) (it neglects the curvature of the rays by diffraction), and the factor $S$ therefore has the same significance as in §§131 and 152.
+
+Analogously to (152.13) and (152.14), the total deuteron scattering cross-section $\sigma_{\varepsilon}$ (including all inelastic processes) and the elastic scattering cross-section $\sigma_{\varepsilon}$ are
+
+$$
+\sigma_ {t} = 2 \int (1 - \bar {S}) d ^ {2} \rho , \quad \sigma_ {e} = \int (\bar {S} - 1) ^ {2} d ^ {2} \rho ,
+$$
+
+where $\boldsymbol{p}=\frac{1}{2}(\rho_{n}+\rho_{p})$ and we have used the fact that S is real; the averaging of S is with respect to the ground state of the deuteron,
+
+$$
+\tilde {S} (\rho) = \int S \psi_ {d ^ {2}} d ^ {3} R.
+$$
+
+For $\psi_{a}$ , it is sufficient to use the function
+
+$$
+\psi_ {d} = \sqrt {\frac {\kappa}{2 \pi}} \frac {e ^ {- \kappa R}}{R},
+$$
+
+which is valid for distances $R$ beyond the range of the nuclear forces between the neutron and the proton (cf. (133.14); $\kappa = \sqrt{m|\epsilon|} / h$ , where $|\epsilon|$ is the deuteron binding energy and $m$ the nucleon mass). From the definition of $S$ , $1 - S$ is not zero if one or both of the nucleons come within the circle of radius $R_0$ and are absorbed by the nucleus; hence
+
+$$
+\sigma_ {\mathrm{capt}} = \int (1 - \bar {S}) \mathrm{d} ^ {2} \rho = \frac {1}{2} \sigma_ {t}\tag{1}
+$$
+
+is the cross-section for the capture of one or both nucleons. On the other hand, $\sigma_{t} = \sigma_{capt} + \sigma_{e} + \sigma_{dis}$ , where $\sigma_{dis}$ is the required cross-section for “diffractive” disintegration of the deuteron. Hence
+
+$$
+\sigma_{\mathrm{dis}} = \frac{1}{2}\sigma_t - \sigma_e = \int \bar {S} (1 - \bar {S}) d ^ {2} \rho .\tag{2}
+$$
+
+When $R_{0} \propto 1$ , the important distances from the edge of the nucleus are those which are small and $\sim 1/\kappa$ ; then the integration along the edge gives a factor $2\pi R_{0}$ , and the integration in the perpendicular direction can be carried out as if the shadow region were bounded by a straight line. Taking the latter as the y-axis, and the x-axis outwards from the shadow, we have
+
+$$
+\sigma_ {\mathrm{dis}} = 2 \pi R _ {0} \int_ {0} ^ {\infty} \bar {S} (x) [ 1 - \bar {S} (x) ] \mathrm{d} x,
+$$
+
+with the integral
+
+$$
+\bar {S} (x) = \int_ {- \infty} ^ {\infty} \int_ {- \infty} ^ {\infty} \int_ {- 2 s} ^ {2 s} \psi_ {d} ^ {2} (R) d X d Y d Z, \quad R = \sqrt {(X ^ {2} + Y ^ {2} + Z ^ {2})},
+$$
+
+taken over the region $X_{n}, X_{p} \geqslant 0$ for a given $x = \frac{1}{2}(X_{n} + X_{p})$ or, what is the same thing, over the region $|X| = |X_{n} - X_{p}| \leqslant 2x$ . The integral is transformed by changing to the variables $X$ and $R$ and to the polar angle in the YZ-plane (with $\mathrm{d}Y\mathrm{d}Z \to 2\pi R\mathrm{d}R$ ), becoming
+
+$$
+\bar {S} (x) = 1 - e ^ {- 4 \kappa x} + 4 \kappa x \int_ {4 \kappa x} ^ {\infty} \frac {e ^ {- \xi}}{\xi} d \xi .\tag{3}
+$$
+
+$$
+\int_ {0} ^ {\infty} \left(e ^ {- \xi} - e ^ {- 2 \xi}\right) \frac {\mathrm{d} \xi}{\xi} = \log 2.
+$$
+
+The integral (2) with this function $\tilde{S}(x)$ is calculated by repeated integration by parts, using the formula
+
+The result is†
+
+$$
+\sigma_ {d i s} = \frac {\pi}{3 \kappa} R _ {0} (\log 2 - \frac {1}{4}).
+$$
+
+† With the same condition $\kappa R_{0} \gg 1$ , the capture cross-section is
+
+$$
+\sigma_ {\mathrm{capt}} = \pi R _ {0} ^ {2} + \pi R _ {0, 1} 4 \kappa ;
+$$
+
+the integral (1) over the region $\rho > R_0$ is calculated by means of (3), and that over the region $\rho < R_0$ gives $\pi R_0^2$ . This cross-section includes both capture of the whole deuteron and capture of one nucleon with release of the other (stripping reaction). The cross-section for the latter reaction is calculated as the impact area (averaged with respect to $\psi_d^2$ ) corresponding to the incidence of only one nucleon on the shadow region, and is
+
+$$
+\sigma_ {\mathrm{capt}, n} = \sigma_ {\mathrm{capt}, p} = \pi R _ {0} / 4 \kappa
+$$
+
+(R. Serber 1947).
+
+[Source: Quantum Mechanics, §152, Problem 2, English PDF pp. 662–664.]
+
+---

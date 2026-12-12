@@ -1,0 +1,88 @@
+## 题面
+
+> [中文第 9 卷 · §89 · 第 1 题 · 原书 PDF 第 366 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch09-ex-s89-problems.tex) / [英文第 9 卷 · §89 · 第 1 题 · 原书 PDF 第 387 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch09-ex-s89-problems.tex)
+
+求无限介质中稀溶液的溶质粒子数涨落关联函数。
+
+## 解答
+
+### 解题思路
+
+稀溶液中可近似把溶质粒子看成独立计数，先由此确定等时数密度关联。再用扩散方程把一个时刻的密度涨落传播到另一时刻，最后对时差作傅里叶变换得到频谱。
+
+### 等时关联与扩散传播
+
+设 $n(\mathbf r,t)$ 为溶质粒子数密度，$\bar n$ 为其均匀平衡值，$\delta n=n-\bar n$。在稀溶液近似下，互不重叠的体积元内粒子数独立，小体积元内粒子数的方差等于其平均值。因此等时关联为
+
+$$
+C(\mathbf r,0)
+\equiv\left\langle\delta n(\mathbf r,0)\delta n(\mathbf 0,0)\right\rangle
+=\bar n\,\delta^{(3)}(\mathbf r).
+$$
+
+忽略热扩散后，密度涨落的条件平均按扩散方程 $\partial_t\delta n=D\nabla^2\delta n$ 演化，$D$ 是扩散系数。这里固定初始涨落后取条件平均，后续随机涨落不改变这个平均传播。定义空间傅里叶变换
+
+$$
+C_{\mathbf k}(t)=\int\mathrm d^3r\,e^{-\mathrm i\mathbf k\cdot\mathbf r}C(\mathbf r,t).
+$$
+
+对 $t>0$，扩散方程给出 $\partial_t C_{\mathbf k}=-Dk^2 C_{\mathbf k}$，而等时关联给出 $C_{\mathbf k}(0)=\bar n$。由平衡态的时间平移和空间反演对称性，$C_{\mathbf k}(-t)=C_{\mathbf k}(t)$，所以
+
+$$
+C_{\mathbf k}(t)=\bar n\,e^{-Dk^2|t|}.
+$$
+
+逆变换得到三维扩散核。对 $t\ne 0$，
+
+$$
+\boxed{
+C(\mathbf r,t)=
+\frac{\bar n}{(4\pi D|t|)^{3/2}}
+\exp\!\left(-\frac{r^2}{4D|t|}\right)
+}.
+$$
+
+该式对全空间的积分为 $\bar n$，体现扩散传播中的粒子数守恒。若所求的是两个给定区域内的溶质粒子数关联，只需将 $C(\mathbf r_1-\mathbf r_2,t)$ 分别对两区域的坐标 $\mathbf r_1$ 和 $\mathbf r_2$ 积分。
+
+### 频率与波数谱
+
+采用时间变换约定 $(\delta n^2)_{\omega\mathbf k}=\int_{-\infty}^{\infty}\mathrm dt\,e^{\mathrm i\omega t}C_{\mathbf k}(t)$。对 $k>0$，
+
+$$
+\begin{aligned}
+(\delta n^2)_{\omega\mathbf k}
+&=\bar n\left(\frac{1}{Dk^2-\mathrm i\omega}
++\frac{1}{Dk^2+\mathrm i\omega}\right)\\
+&=\boxed{\frac{2\bar n Dk^2}{\omega^2+D^2k^4}}.
+\end{aligned}
+$$
+
+分母来自扩散衰减率 $Dk^2$ 与频率的组合 $|Dk^2-\mathrm i\omega|^2$。两项都具有频率平方的量纲，因此中文材料中的 $\omega^4$ 应为 $\omega^2$。对频谱按 $\mathrm d\omega/(2\pi)$ 积分也恰好恢复等时值 $\bar n$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+solution.
+
+SOLUTION. The number density n of solute particles satisfies the diffusion equation
+
+$$
+\partial n / \partial t = D \triangle n,
+$$
+
+where D is the diffusion coefficient. In a weak solution, the simultaneous values of the density at different points are uncorrelated (just as there is no one-time correlation for the density of an ideal gas); the one-time correlation function is therefore
+
+$$
+\langle \delta n (\mathbf {r} _ {1}) \delta n (\mathbf {r} _ {2}) \rangle = \bar {n} \delta (\mathbf {r} _ {1} - \mathbf {r} _ {2}).
+$$
+
+Similarly to (89.25), we find
+
+$$
+(\delta n ^ {2}) _ {\omega \mathbf {k}} = 2 \bar {n} k ^ {2} D / (\omega^ {2} + k ^ {4} D ^ {2}).
+$$
+
+Here, thermal diffusion is neglected, and the fluctuations of n may therefore be treated independently of those of temperature.
+
+---

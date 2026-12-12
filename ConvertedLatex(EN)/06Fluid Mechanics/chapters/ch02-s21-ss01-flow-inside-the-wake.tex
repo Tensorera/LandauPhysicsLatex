@@ -1,0 +1,86 @@
+\archiveproblems{FLOW INSIDE THE WAKE}
+
+% Source PDF p. 81
+In the Navier-Stokes equation for steady flow,
+\begin{equation*}\archiveformula{(\mathbf{v} \cdot \operatorname{grad}) \mathbf{v} = - \operatorname{grad} (p / \rho) + v \triangle \mathbf{v},}\tag{21.5}\label{eq:21.5}\end{equation*}
+we use far from the body Oseen's approximation, replacing the term (v·grad)v by (U·grad)v; cf. \eqref{eq:20.17}. Furthermore, inside the wake the derivative with respect to the longitudinal coordinate \(x\) in \(\triangle v\) can be neglected in comparison with the transverse derivatives. We thus start from the equation
+% Source PDF p. 82
+\begin{equation*}\archiveformula{U \frac{\partial \mathbf{v}}{\partial x} = - \operatorname{grad} (p / \rho) + v \left(\frac{\partial^{2} \mathbf{v}}{\partial y^{2}} + \frac{\partial^{2} \mathbf{v}}{\partial z^{2}}\right).}\tag{21.6}\label{eq:21.6}\end{equation*}
+
+We seek the solution of this in the form \(\mathbf{v} = \mathbf{v}_1 + \mathbf{v}_2\), where \(\mathbf{v}_1\) is the solution of
+\begin{equation*}\archiveformula{U \frac{\partial \mathbf{v}_{1}}{\partial x} = v \left(\frac{\partial^{2} \mathbf{v}_{1}}{\partial y^{2}} + \frac{\partial^{2} \mathbf{v}_{1}}{\partial z^{2}}\right).}\tag{21.7}\label{eq:21.7}\end{equation*}
+
+The quantity \(v_{2}\) arising from the term \(-\text{grad}(p/\rho)\) in the initial equation \eqref{eq:21.6} may be sought as the gradient of a scalar \(\Phi\dagger\). Since, far from the body, the derivatives with respect to x are small in comparison with those with respect to y and z, in the approximation considered we may neglect the term \(\partial\Phi/\partial x\), i.e. take \(v_{x}=v_{1x}\). We thus have for \(v_{x}\) the equation
+\begin{equation*}\archiveformula{U \frac{\partial v_{x}}{\partial x} = v \left(\frac{\partial^{2} v_{x}}{\partial y^{2}} + \frac{\partial^{2} v_{x}}{\partial z^{2}}\right).}\tag{21.8}\label{eq:21.8}\end{equation*}
+
+This is formally the same as the two-dimensional equation of heat conduction, with x/U in place of the time, and the viscosity v in place of the thermometric conductivity. The solution which decreases with increasing y and z (for fixed x) and gives an infinitely narrow wake as \(x \rightarrow 0\) (in this approximation the dimensions of the body are regarded as small) is (cf. \hyperref[sec:51]{\S~51})
+\begin{equation*}\archiveformula{v_{x} = - \frac{F_{x}}{4 \pi \rho v x} \exp \left\{- U (y^{2} + z^{2}) / 4 v x \right\}.}\tag{21.9}\label{eq:21.9}\end{equation*}
+
+The constant coefficient in this formula is expressed in terms of the drag by means of formula \eqref{eq:21.1}, in which the integration may be extended over the whole yz-plane because of the rapid convergence. If the Cartesian coordinates are replaced by spherical polar coordinates r, \(\theta\), \(\phi\) with the polar axis along the x-axis, then the region of the wake, \(\sqrt{(y^{2} + z^{2})} \ll x\), corresponds to \(\theta \ll 1\). In these coordinates, formula \eqref{eq:21.9} becomes
+\begin{equation*}\archiveformula{v_{x} = - \frac{F_{x}}{4 \pi \rho v r} \exp \{- U r \theta^{2} / 4 v \}.}\tag{21.10}\label{eq:21.10}\end{equation*}
+
+The term in \(\partial \Phi / \partial x\) (with \(\Phi\) given by formula \eqref{eq:21.12} below), which we have omitted, would give a term in \(v_x\) which contains an additional small factor \(\theta\).
+
+The form of \(v_{1y}\) and \(v_{1z}\) must be the same as \eqref{eq:21.9} but with different coefficients. We take the direction of the lift as the \(y\) -axis (so that \(F_z = 0\) ). According to \eqref{eq:21.2} we have, since \(\Phi = 0\) at infinity,
+\begin{equation*}\archiveformula{\begin{array}{r l} \iint v_{y} \mathrm{d} y \mathrm{d} z & = \iint (v_{1 y} + \partial \Phi / \partial y) \mathrm{d} y \mathrm{d} z \\ & = \iint v_{1 y} \mathrm{d} y \mathrm{d} z = - F_{y} / \rho U, \end{array}}\end{equation*}
+\begin{equation*}\archiveformula{\iint v_{1 z} \mathrm{d} y \mathrm{d} z = 0.}\end{equation*}
+
+\archivenote{† The velocity potential will be denoted in the rest of this section by \(\Phi\), so as to distinguish it from the azimuthal angle \(\phi\) in spherical polar coordinates.}
+
+% Source PDF p. 83
+It is therefore clear that \(v_{1y}\) differs from \eqref{eq:21.9} in that \(F_{x}\) is replaced by \(F_{y}\), and \(v_{1z} = 0\). Thus we find
+\begin{equation*}\archiveformula{v_{y} = - \frac{F_{x}}{4 \pi \rho v x} \exp \left\{- U (y^{2} + z^{2}) / 4 v x \right\} + \partial \Phi / \partial y, v_{z} = \partial \Phi / \partial z.}\tag{21.11}\label{eq:21.11}\end{equation*}
+
+To determine the function \(\Phi\), we proceed as follows. We write the equation of continuity, neglecting the longitudinal derivative:
+\begin{equation*}\archiveformula{\operatorname{div} \mathbf{v} \cong \frac{\partial v_{y}}{\partial y} + \frac{\partial v_{z}}{\partial z} = \left(\frac{\partial^{2}}{\partial y^{2}} + \frac{\partial^{2}}{\partial z^{2}}\right) \Phi + \frac{\partial v_{1 y}}{\partial y} = 0.}\end{equation*}
+
+Differentiating this equation with respect to \(x\) and using equation \eqref{eq:21.7} for \(v_{1y}\), we obtain
+\begin{equation*}\archiveformula{\begin{array}{r l} \left(\frac{\partial^{2}}{\partial y^{2}} + \frac{\partial^{2}}{\partial z^{2}}\right) \frac{\partial \Phi}{\partial x} & = - \frac{\partial}{\partial y} \left(\frac{\partial v_{1 y}}{\partial x}\right) \\ & = - \frac{v}{U} \left(\frac{\partial^{2}}{\partial y^{2}} + \frac{\partial^{2}}{\partial z^{2}}\right) \frac{\partial v_{1 y}}{\partial y}. \end{array}}\end{equation*}
+
+Hence
+\begin{equation*}\archiveformula{\partial \Phi / \partial x = - (v / U) \partial v_{1 y} / \partial y.}\end{equation*}
+
+Finally, substituting the expression for \(v_{1y}\) (the first term in \eqref{eq:21.11}) and integrating with respect to \(x\), we have
+\begin{equation*}\archiveformula{\Phi = - \frac{F_{y}}{2 \pi \rho U} \frac{y}{y^{2} + z^{2}} \left\{\exp \left[ - U (y^{2} + z^{2}) / 4 \nu x \right] - 1 \right\};}\tag{21.12}\label{eq:21.12}\end{equation*}
+the constant of integration is chosen so that \(\Phi\) remains finite when \(y = z = 0\). In spherical polar coordinates (with the azimuthal angle \(\phi\) measured from the \(xy\) -plane)
+\begin{equation*}\archiveformula{\Phi = - \frac{F_{y}}{2 \pi \rho U} \frac{\cos \phi}{r \theta} \left\{\exp \left[ - U r \theta^{2} / 4 v \right] - 1 \right\}.}\tag{21.13}\label{eq:21.13}\end{equation*}
+
+It is seen from \eqref{eq:21.11}-\eqref{eq:21.13} that \(v_{y}\) and \(v_{z}\), unlike \(v_{x}\), contain terms which decrease only as \(1 / \theta^2\) when we move away from the axis of the wake, as well as those which decrease exponentially with increasing \(\theta\) (for a given \(r\) ).
+
+If there is no lift, the flow in the wake is axially symmetrical, and \(\Phi \equiv 0.\ddagger\)
+
+FLOW OUTSIDE THE WAKE
+
+Outside the wake, potential flow may be assumed. Since we are interested only in the terms in the potential \(\Phi\) which decrease least rapidly at large distances, we seek a solution of Laplace's equation
+\begin{equation*}\archiveformula{\triangle \Phi = \frac{1}{r^{2}} \frac{\partial}{\partial r} \left(r^{2} \frac{\partial \Phi}{\partial r}\right) + \frac{1}{r^{2} \sin \theta} \frac{\partial}{\partial \theta} \left(\sin \theta \frac{\partial \Phi}{\partial \theta}\right) + \frac{1}{r^{2} \sin^{2} \theta} \frac{\partial^{2} \Phi}{\partial \phi^{2}} = 0}\end{equation*}
+
+\archivenote{\(\ddagger\) This is true, in particular, for the wake behind a sphere. In this connection it may be noted that the formulae obtained, like \eqref{eq:21.16} below, are in agreement with the velocity distribution \eqref{eq:20.24} for flow at very low Reynolds numbers. In this case, the whole of the flow pattern described is moved to very large distances \(r \gg l/R\), where l is the size of the body.}
+
+% Source PDF p. 84
+as a sum of two terms:
+\begin{equation*}\archiveformula{\Phi = \frac{a}{r} + \frac{\cos \phi}{r} f (\theta),}\tag{21.14}\label{eq:21.14}\end{equation*}
+of which the first is spherically symmetrical and belongs to the force \(F_{x}\), while the second is symmetrical about the xy-plane and belongs to the force \(F_{y}\).
+
+We obtain for the function \(f(\theta)\) the equation
+\begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} \theta} \left(\sin \theta \frac{\mathrm{d} f}{\mathrm{d} \theta}\right) - \frac{f}{\sin \theta} = 0.}\end{equation*}
+
+The solution of this equation finite as \(\theta \to \pi\) is
+\begin{equation*}\archiveformula{f = b \cot \frac{1}{2} \theta .}\tag{21.15}\label{eq:21.15}\end{equation*}
+
+The coefficient b must be determined from the condition for joining the solution to that inside the wake. The reason is that \eqref{eq:21.13} relates to the angle range \(\theta \ll 1\), and \eqref{eq:21.14} to \(\theta \gg \sqrt{(v/Ur)}\). These ranges overlap when \(\sqrt{(v/Ur)} \ll \theta \ll 1\), and \eqref{eq:21.13} then becomes
+\begin{equation*}\archiveformula{\Phi = \frac{F_{y}}{2 \pi \rho U} \frac{\cos \phi}{r \theta},}\end{equation*}
+and the second term in \eqref{eq:21.14} is \((2b / r\theta)\cos \phi\). Comparison of these expressions shows that we must take \(b = F_{y} / 4\pi \rho U\).
+
+To determine the coefficient a in \eqref{eq:21.14}, we notice that the total mass flux through a sphere S with large radius r equals zero, as for any closed surface. The rate of inflow through the part \(S_{0}\) of S intercepted by the wake is
+\begin{equation*}\archiveformula{- \iint_{S_{0}} v_{x} \mathrm{d} y \mathrm{d} z = F_{x} / \rho U.}\end{equation*}
+
+Hence the same quantity must flow out through the rest of the surface of the sphere, i.e. we must have
+\begin{equation*}\archiveformula{\oint_{S - S_{0}} \mathbf{v} \cdot \mathrm{d} \mathbf{f} = F_{x} / \rho U.}\end{equation*}
+
+Since \(S_0\) is small compared with \(S\), we can put
+\begin{equation*}\archiveformula{\oint_{S} \mathbf{v} \cdot \mathrm{d} \mathbf{f} = \int_{S} \mathbf{g r a d} \Phi \cdot \mathrm{d} \mathbf{f} = - 4 \pi a = F_{x} / \rho U,}\tag{21.16}\label{eq:21.16}\end{equation*}
+whence \(a = -F_{x} / 4\pi \rho U\)
+
+The complete expression for the velocity potential is thus
+\begin{equation*}\archiveformula{\Phi = \frac{1}{4 \pi \rho U r} (- F_{x} + F_{y} \cos \phi \cot \frac{1}{2} \theta),}\tag{21.17}\label{eq:21.17}\end{equation*}
+which gives the flow everywhere outside the wake far from the body. The potential diminishes with increasing distance as 1/r; the velocity accordingly decreases as \(1/r^{2}\). If there is no lift, the flow outside the wake is axially symmetrical.

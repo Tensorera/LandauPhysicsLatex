@@ -1,0 +1,63 @@
+\archiveproblems{习题}
+
+% Source PDF p. 213
+1. 求氢能级的斯塔克分裂, 假设分裂比精细结构的间隔小 (但又比兰姆移位大).
+
+\noindent \textbf{解:} 在所给条件下, 只剩下 \(l = j \pm \frac{1}{2}\) 非微扰能级的二重简并, 并且, 斯塔克分裂在场中仍为线性的. 分裂的大小 \(\Delta\) 由如下久期方程确定:
+\begin{equation*}\archiveformula{\left| \begin{array}{c c} - \Delta & - E (d_{z})_{12} \\ - E (d_{z})_{21} & - \Delta \end{array} \right| = 0, \quad \Delta = \pm E | (d_{z})_{12} |}\end{equation*}
+
+(指标 1,2 对应 \(l = j \pm \frac{1}{2}\) 与给定磁量子数 m 的状态, 微扰 \(V = -Ed_{z}\) 对于 m 是对角化的, 对于 l 则没有对角元素). 轨道量 \(d_{z}\) 的矩阵元可利用第三卷的 (29.7) 与 \eqref{eq:109.3} 式计算:
+\begin{equation*}\archiveformula{\langle j, l - 1, m | d_{z} | j l m \rangle = \frac{m}{\sqrt{j (j + 1) (2 j + 1)}} \langle j, l - 1 \| d \| j l \rangle ,}\end{equation*}
+\begin{equation*}\archiveformula{\langle j, l - 1 \| d \| j l \rangle = - (2 j + 1) \left\{ \begin{array}{c c c} l - 1 & j & 1 / 2 \\ j & l & 1 \end{array} \right\} \langle l - 1 \| d \| l \rangle ,}\end{equation*}
+其中我们必须设 \(l = j + \frac{1}{2}\); 量 \(\langle l - 1 \| d \| l \rangle\) 根据 \eqref{eq:52.6} 式取值. 结果我们得到 \(\Delta = \pm \frac{3}{4} \sqrt{n^2 - (j + 1/2)^2} \frac{nm}{j(j + 1)} E\).
+
+① 这些公式和相应的数表, 可在前面引用过的 H. A. Bethe 和 E. E. Salpeter 的书中找到.
+
+% Source PDF p. 214
+2. 试求氢原子在跃迁 \(2s_{\frac{1}{2}} \to 1s_{\frac{1}{2}}\) 中发射光子的概率 (G. Breit, E. Teller, 1940).
+
+\noindent \textbf{解:} 对 E1 跃迁, 这个过程是宇称选择定则严格禁戒的; 对 E2 跃迁, 这个过程是选择定则 \eqref{eq:46.15} 严格禁戒的. 因此, 我们必须计算 M1 跃迁的概率, 这由 \eqref{eq:47.5} 式给出. 但是, 在现在的情形下 \((l=0)\), 磁矩是纯粹的自旋量, 当忽略自旋轨道相互作用时, 其矩阵元为零, 由于不同主量子数的轨道波函数互相正交. 这意味着为了得到非零的结果, 泡利方程近似已经显得不够了, 必须从完整的狄拉克方程出发讨论.
+
+在波函数的标准表示中, 跃迁流为\footnote{本题中我们采用相对论单位.}
+\begin{equation*}\archiveformula{j_{f i} = \psi_{f}^{*} \alpha \psi_{i} = \varphi_{f}^{*} \sigma \chi_{i} + \chi_{f}^{*} \sigma \varphi_{i}.}\end{equation*}
+
+按照 \eqref{eq:35.1}, \eqref{eq:24.2} 与 \eqref{eq:24.8} 式, \(l = 0, j = \frac{1}{2}\) 态的波函数为
+\begin{equation*}\archiveformula{\psi = \binom{\varphi}{\chi} = \frac{1}{4 \pi} \binom{f (r) w (m)}{- \mathrm{i} g (r) (\symbf{\sigma} \cdot \boldsymbol{n}) w (m)},}\end{equation*}
+其中 n=r/r，而 \(w(m)\) 为三维单位旋量，和自旋投影值 m 相对应。因此
+\begin{equation*}\archiveformula{j_{f i} = \frac{1}{4 \pi \mathrm{i}} \left\{f_{f} g_{i} w_{f} \symbf{\sigma} (\symbf{\sigma} \cdot \boldsymbol{n}) w_{i} - g_{i} f_{i} w_{f} (\symbf{\sigma} \cdot \boldsymbol{n}) \symbf{\sigma} w_{i} \right\}.}\end{equation*}
+
+将此式代入 \eqref{eq:47.4} 并对方向 \(n\) 积分, 我们得到
+\begin{equation*}\archiveformula{\mu_{f i} = - \frac{e}{6 \mathrm{i}} w_{f} (\pmb {\sigma} \times \pmb {\sigma}) w_{i} I = - \frac{e}{3} w_{f} \pmb {\sigma} w_{i} I}\end{equation*}
+
+(根据泡利矩阵的对易法则: \(\sigma \times \sigma = 2i\sigma\) ); 这里
+\begin{equation*}\archiveformula{I = \int_{0}^{\infty} (f_{f} g_{i} + f_{i} g_{f}) r^{3} \mathrm{d} r.}\tag{1}\end{equation*}
+
+光子的发射概率 \eqref{eq:47.5}, 对 \(m_{f}\) 求和后为
+\begin{equation*}\archiveformula{w = \frac{4 e^{2} \omega^{3}}{27} w_{i} \pmb {\sigma}^{2} w_{i} I^{2} = \frac{4 e^{2} \omega^{3}}{9} I^{2}.}\tag{2}\end{equation*}
+
+根据 \eqref{eq:35.4} 式, 我们有 (当 \(\varkappa = -1\) 时)
+\begin{equation*}\archiveformula{g = \frac{f^{\prime}}{\varepsilon + m + \alpha / r} \approx \frac{f^{\prime}}{2 m} - \left(\varepsilon - m + \frac{\alpha}{r}\right) \frac{R^{\prime}}{4 m^{2}};}\end{equation*}
+
+在第二项中, 精确函数 \(f\) 换成非相对论性的径向函数 \(R\). 如果取近似 \(g = R' / 2m\), 由于函数 \(R_{f}\) 和 \(R_{i}\) 正交, 积分为
+\begin{equation*}\archiveformula{I = \frac{1}{2 m} \int_{0}^{\infty} (R_{f} R_{i})^{\prime} r^{3} \mathrm{d} r = - \frac{3}{2 m} \int_{0}^{\infty} R_{f} R_{i} r^{2} \mathrm{d} r = 0}\tag{3}\end{equation*}
+
+% Source PDF p. 215
+在下一级近似中, 考虑到 (3), 我们求出
+\begin{equation*}\archiveformula{I = \frac{1}{2 m} \int_{0}^{\infty} (f_{f} f_{i})^{\prime} r^{3} \mathrm{d} r + \frac{1}{4 m^{2}} \int \left\{R_{f}^{\prime} R_{i} (\varepsilon_{i} - \varepsilon_{f}) - \frac{\alpha}{r} (R_{f} R_{i})^{\prime} \right\} r^{3} \mathrm{d} r.}\tag{4}\end{equation*}
+
+由精确函数 \(\psi_{i}\) 和 \(\psi_{f}\) 的正交性, 当 \(\varkappa_{i} = \varkappa_{f}\) 时, 我们有
+\begin{equation*}\archiveformula{\int_{0}^{\infty} (f_{i} f_{f} + g_{i} g_{f}) r^{2} \mathrm{d} r = 0,}\end{equation*}
+
+分部积分后，(4) 中的第一项可写成
+\begin{equation*}\archiveformula{- \frac{3}{2 m} \int_{0}^{\infty} f_{f} f_{i} r^{2} \mathrm{d} r = \frac{3}{2 m} \int_{0}^{\infty} g_{f} g_{i} r^{2} \mathrm{d} r \approx \frac{3}{8 m^{3}} \int_{0}^{\infty} R_{f}^{\prime} R_{i}^{\prime} r^{2} \mathrm{d} r.}\end{equation*}
+
+在计算积分中利用函数
+\begin{equation*}\archiveformula{R_{f} = 2 (m \alpha)^{3} \mathrm{e}^{- m \alpha r}, R_{i} = \frac{(m \alpha)^{3}}{\sqrt{2}} \left(1 - \frac{m \alpha r}{2}\right) \mathrm{e}^{- m \alpha r / 2}}\end{equation*}
+
+(参见第三卷 §36), 以及能量差
+\begin{equation*}\archiveformula{\omega = \varepsilon_{i} - \varepsilon_{f} = \frac{m \alpha^{2}}{2} \left(1 - \frac{1}{2^{2}}\right) = \frac{3}{8} m \alpha^{2}}\end{equation*}
+
+给出 \(I = 2^{3 / 2}\alpha^2 /9m.\) 因此跃迁概率为（用通常的单位）
+\begin{equation*}\archiveformula{\omega = \frac{2^{5} \alpha^{5} \hbar^{2} \omega^{3}}{3^{6} m^{2} c^{4}} = \frac{m c^{2} \alpha^{11}}{2^{4} \times 3^{3} \hbar} = 5. 6 \times 10^{- 6} \mathrm{s}^{- 1}.}\end{equation*}
+
+对应的 \(2s_{\frac{1}{2}}\) 态的寿命是很长的, 实际上, 同时发射两个光子的概率还要大得多 (参见 \hyperref[sec:59]{\S~59} 的注).

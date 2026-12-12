@@ -1,0 +1,135 @@
+## 题面
+
+> [中文第 5 卷 · §62 · 第 1 题 · 原书 PDF 第 177 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch05-ex-s62-problems.tex) / [英文第 5 卷 · §62 · 第 1 题 · 原书 PDF 第 200 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch05-ex-s62-problems.tex)
+
+对三维均匀理想玻色气体，求定容热容的温度导数 $\left(\partial C_V/\partial T\right)_{N,V}$ 在凝聚温度 $T=T_0$ 处的跃变。温度用能量单位表示。
+
+## 解答
+
+### 解题思路
+
+临界温度以下，化学势为零；以上，化学势须降到负值以保持粒子数不变。先求略高于 $T_0$ 时化学势的最低阶温度依赖，再从内能的二阶温度导数读出跃变。
+
+### 临界点上方的化学势
+
+取单粒子基态的能量为零，设 $m$ 为粒子质量，$g$ 为内部简并度。在热力学极限下，能量为 $\varepsilon=p^2/(2m)$ 的粒子具有态密度 $A\sqrt{\varepsilon}$，其中
+
+$$
+A=\frac{gVm^{3/2}}{\sqrt{2}\pi^2\hbar^3}.
+$$
+
+记 $N_0(T)$ 为在化学势 $\mu=0$ 时激发态所容纳的平均粒子数，因而 $N_0(T_0)=N$。用玻色积分可得
+
+$$
+N_0(T)=A\Gamma\!\left(\frac32\right)\zeta\!\left(\frac32\right)T^{3/2}
+=N\left(\frac{T}{T_0}\right)^{3/2},
+$$
+
+其中 $\Gamma$ 和 $\zeta$ 分别为伽马函数和黎曼泽塔函数。略高于 $T_0$ 时，令 $a=-\mu>0$。将实际粒子数与 $\mu=0$ 时的粒子数相减，
+
+$$
+N-N_0(T)
+=A\int_0^\infty\left[
+\frac{1}{e^{(\varepsilon+a)/T}-1}
+-\frac{1}{e^{\varepsilon/T}-1}
+\right]\sqrt{\varepsilon}\,d\varepsilon.
+$$
+
+在低能区，玻色占据数的主项为 $T/(\varepsilon+a)$ 或 $T/\varepsilon$。减去这一低能奇异部分后，剩余差值的积分为 $O(a)$。保留占主导的奇异部分，并令 $\varepsilon=ay^2$，得到
+
+$$
+N-N_0(T)
+=-ATa\int_0^\infty \frac{d\varepsilon}{\sqrt{\varepsilon}(\varepsilon+a)}+O(a)
+=-\pi AT\sqrt a+O(a).
+$$
+
+英文材料把分母误排成 $\sqrt{\varepsilon(\varepsilon+a)}$，那样积分在上限会发散。正确的分母来自对两个低能占据数直接相减。由于 $N_0'(T_0)=3N/(2T_0)$，可得
+
+$$
+-\mu=a
+=\left(\frac{N_0(T)-N}{\pi AT}\right)^2
++O\!\left((T-T_0)^3\right)
+=\frac{9N^2}{4\pi^2 A^2 T_0^4}(T-T_0)^2
++O\!\left((T-T_0)^3\right).
+$$
+
+### 内能曲率与跃变
+
+记 $E_0(T)$ 为 $\mu=0$ 时的能量。临界温度以下，多余粒子进入能量为零的凝聚态，故总内能就是 $E_0(T)$。对于三维非相对论理想气体，$E=\tfrac32 PV=-\tfrac32\Omega$。再用 $N=-(\partial\Omega/\partial\mu)_{T,V}$，得到
+
+$$
+\left(\frac{\partial E}{\partial\mu}\right)_{T,V}
+=\frac32N(T,\mu).
+$$
+
+在 $\mu=0$ 附近，$N(T,\mu)=N_0(T)+O(\sqrt{-\mu})$。从 $0$ 积分到实际的 $\mu$，得 $E=E_0(T)+\tfrac32N_0(T)\mu+O(|\mu|^{3/2})$。将上一步的 $\mu(T)$ 代入，并用 $N_0(T_0)=N$，得临界温度上方的内能
+
+$$
+E(T)=E_0(T)-\frac{27N^3}{8\pi^2 A^2T_0^4}(T-T_0)^2
++O\!\left((T-T_0)^3\right).
+$$
+
+二次修正使 $C_V=(\partial E/\partial T)_{N,V}$ 连续，却使其温度导数发生跃变。定义跃变为上侧极限减去下侧极限，利用 $N=A(\sqrt{\pi}/2)\zeta(3/2)T_0^{3/2}$，得到
+
+$$
+\boxed{
+\Delta\!\left(\frac{\partial C_V}{\partial T}\right)_{N,V}
+=-\frac{27N^3}{4\pi^2 A^2T_0^4}
+=-\frac{27}{16\pi}\zeta\!\left(\frac32\right)^2\frac{N}{T_0}
+\simeq -3.666\,\frac{N}{T_0}.
+}
+$$
+
+还可由 $E_0(T)=A\Gamma(5/2)\zeta(5/2)T^{5/2}$ 求出两侧的值。下侧为
+
+$$
+\left.\left(\frac{\partial C_V}{\partial T}\right)_{N,V}\right|_{T_0^-}
+=\frac{45}{8}\frac{\zeta(5/2)}{\zeta(3/2)}\frac N{T_0}
+\simeq 2.889\,\frac N{T_0}.
+$$
+
+加上跃变后，上侧约为 $-0.777\,N/T_0$。材料中的 $-3.66$ 和 $-0.77$ 是精度较低的近似值。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. To solve this problem we must determine the energy of the gas for small positive $T-T_{0}$ . The equation (56.5) is identical with
+
+$$
+N = N _ {0} (T) + \frac {g V m ^ {3 / 2}}{2 ^ {1 / 2} \pi^ {2} h ^ {3}} \int_ {0} ^ {\infty} \left[ \frac {1}{e ^ {(s - \mu) / T} - 1} - \frac {1}{e ^ {s / T} - 1} \right] \sqrt {\varepsilon} d \varepsilon ,
+$$
+
+where $N_{0}(T)$ is given by (62.1). Expanding the integrand and using the fact that $\mu$ is small near the point $T = T_{0}$ , and therefore the important part of the integral arises from the region where $\varepsilon$ is small, we find that the integral is equal to
+
+$$
+T \mu \int_ {0} ^ {\infty} \frac {\mathrm{d} \varepsilon}{\sqrt {\varepsilon (\varepsilon + | \mu |)}} = - \pi T \sqrt {| \mu |}.\tag{1}
+$$
+
+Substituting this value and then expressing $\mu$ in terms of $N-N_{0}$ , we have
+
+$$
+- \mu = \frac {2 \pi^ {2} \hbar^ {6}}{g ^ {2} m ^ {3}} \left(\frac {N _ {0} - N}{T V}\right) ^ {2}.
+$$
+
+To the same accuracy we can write
+
+$$
+\frac {\partial E}{\partial \mu} = - \frac {3}{2} \frac {\partial \Omega}{\partial \mu} = \frac {3}{2} N \cong \frac {3}{2} N _ {0},
+$$
+
+whence
+
+$$
+E = E _ {0} + \frac {3}{2} N _ {0} \mu = E _ {0} - \frac {3 \pi^ {2} \hbar^ {6}}{g ^ {2} m ^ {3}} N _ {0} \left(\frac {N _ {0} - N}{T V}\right) ^ {2},
+$$
+
+where $E_{0}=E_{0}(T)$ denotes the energy for $\mu=0$ , i.e. the function (62.5). The second derivative of the second term with respect to temperature will clearly give the required discontinuity. The result of the calculation is
+
+$$
+\Delta \left(\frac {\partial C _ {v}}{\partial T}\right) _ {V} = - \frac {6 \pi^ {2} \hbar^ {6}}{g ^ {2} m ^ {3} V ^ {2}} \left[ N _ {0} \left(\frac {1}{T} \frac {\partial N _ {0}}{\partial T}\right) ^ {2} \right] _ {T = T _ {0}} = - 3. 6 6 N / T _ {0}.\tag{2}
+$$
+
+The value of the derivative $(\partial C_v / \partial T)_V$ for $T = T_0 - 0$ is, from (62.5), $+2.89N / T_0$ , and for $T = T_0 + 0$ it is therefore $-0.77N / T_0$ .
+
+---

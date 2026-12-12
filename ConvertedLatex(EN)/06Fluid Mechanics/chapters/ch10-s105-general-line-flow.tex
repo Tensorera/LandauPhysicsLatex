@@ -1,0 +1,116 @@
+\setcounter{section}{104}\section{Arbitrary one-dimensional gas flow}\label{sec:105}
+
+% Source PDF p. 409
+Let us now consider the general problem of arbitrary one-dimensional isentropic gas flow (without shock waves). We shall first show that this problem can be reduced to the solution of a linear differential equation.
+
+Any one-dimensional flow (i.e. a flow depending on only one spatial coordinate) must be a potential flow, since any function \(v(x,t)\) can be written as a derivative: \(v(x,t) = \partial \phi (x,t) / \partial x\). We can therefore use, as a first integral of Euler's equation, Bernoulli's equation \eqref{eq:9.3}: \(\partial \phi /\partial t + \frac{1}{2} v^2 +w = 0\). From this, we find the differential
+\begin{equation*}\archiveformula{\begin{array}{r l} \mathrm{d} \phi & = \frac{\partial \phi}{\partial x} \mathrm{d} x + \frac{\partial \phi}{\partial t} \mathrm{d} t \\ & = v \mathrm{d} x - (\frac{1}{2} v^{2} + w) \mathrm{d} t. \end{array}}\end{equation*}
+
+% Source PDF p. 410
+Here the independent variables are \(x\) and \(t\); we now change to the independent variables \(v\) and \(w\). To do so, we use Legendre's transformation; putting
+\begin{equation*}\archiveformula{\mathrm{d} \phi = \mathrm{d} (x v) - x \mathrm{d} v - \mathrm{d} [ t (w + \frac{1}{2} v^{2}) ] + t \mathrm{d} (w + \frac{1}{2} v^{2})}\end{equation*}
+and replacing \(\phi\) by a new auxiliary function
+\begin{equation*}\archiveformula{\chi = \phi - x v + t (w + \frac{1}{2} v^{2}),}\end{equation*}
+we obtain
+\begin{equation*}\archiveformula{\mathrm{d} \chi = - x \mathrm{d} v + t \mathrm{d} (w + \frac{1}{2} v^{2}) = t \mathrm{d} w + (v t - x) \mathrm{d} v,}\end{equation*}
+where \(\chi\) is regarded as a function of \(v\) and \(w\). Comparing this relation with the equation \(\mathrm{d}\chi = (\partial \chi / \partial w) \,\allowbreak \mathrm{d}w + (\partial \chi / \partial v) \,\allowbreak \mathrm{d}v\), we have \(t = \partial \chi / \partial w\), \(vt - x = \partial \chi / \partial v\), or
+\begin{equation*}\archiveformula{t = \partial \chi / \partial w, \quad x = v \partial \chi / \partial w - \partial \chi / \partial v.}\tag{105.1}\label{eq:105.1}\end{equation*}
+
+If the function \(\chi(v, w)\) is known, these formulae determine \(v\) and \(w\) as functions of the coordinate \(x\) and the time \(t\).
+
+We now derive an equation for \(\chi\). To do so, we start from the equation of continuity, which has not yet been used:
+\begin{equation*}\archiveformula{\frac{\partial \rho}{\partial t} + \frac{\partial}{\partial x} (\rho v) \equiv \frac{\partial \rho}{\partial t} + v \frac{\partial \rho}{\partial x} + \rho \frac{\partial v}{\partial x} = 0.}\end{equation*}
+
+We transform this equation to one in terms of the variables \(v, w\). Writing the partial derivatives as Jacobians, we have
+\begin{equation*}\archiveformula{\frac{\partial(\rho , x)}{\partial(t , x)} + v \frac{\partial(t , \rho)}{\partial(t , x)} + \rho \frac{\partial(t , v)}{\partial(t , x)} = 0,}\end{equation*}
+or, multiplying by \(\partial(t, x)/\partial(w, v)\),
+\begin{equation*}\archiveformula{\frac{\partial(\rho , x)}{\partial(w , v)} + v \frac{\partial(t , \rho)}{\partial(w , v)} + \rho \frac{\partial(t , v)}{\partial(w , v)} = 0.}\end{equation*}
+
+To expand these Jacobians we must use the following result. According to the equation of state of the gas, \(\rho\) is a function of any two other independent thermodynamic quantities; for example, we may regard \(\rho\) as a function of \(w\) and \(s\). If \(s = \text{constant}\), we have simply \(\rho = \rho(w)\), and the density is independent of \(v\). Expanding the Jacobians, we therefore have
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \rho}{\mathrm{d} w} \frac{\partial x}{\partial v} - v \frac{\mathrm{d} \rho}{\mathrm{d} w} \frac{\partial t}{\partial v} + \rho \frac{\partial t}{\partial w} = 0.}\end{equation*}
+
+Substituting here the expressions \eqref{eq:105.1} for t and x, we obtain
+\begin{equation*}\archiveformula{\frac{1}{\rho} \frac{\mathrm{d} \rho}{\mathrm{d} w} \left(\frac{\partial \chi}{\partial w} - \frac{\partial^{2} \chi}{\partial v^{2}}\right) + \frac{\partial^{2} \chi}{\partial w^{2}} = 0.}\end{equation*}
+
+If \(s =\) constant, we have \(\mathrm{d}w = \mathrm{d}p / \rho\), whence \(\mathrm{d}\rho /\mathrm{d}w = (\mathrm{d}\rho /\mathrm{d}p)(\mathrm{d}p / \mathrm{d}w) = \rho /c^2\). We finally have for \(\chi\) the equation
+\begin{equation*}\archiveformula{c^{2} \frac{\partial^{2} \chi}{\partial w^{2}} - \frac{\partial^{2} \chi}{\partial v^{2}} + \frac{\partial \chi}{\partial w} = 0;}\tag{105.2}\label{eq:105.2}\end{equation*}
+here the velocity of sound \(c\) is to be regarded as a function of \(w\). The problem of integrating the non-linear equations of motion has thus been reduced to that of solving a linear equation.
+
+% Source PDF p. 411
+Let us apply this result to the case of a polytropic gas. We have \(c^2 = (\gamma - 1)w\), and the fundamental equation \eqref{eq:105.2} becomes
+\begin{equation*}\archiveformula{(\gamma - 1) w \frac{\partial^{2} \chi}{\partial w^{2}} - \frac{\partial^{2} \chi}{\partial v^{2}} + \frac{\partial \chi}{\partial w} = 0.}\tag{105.3}\label{eq:105.3}\end{equation*}
+
+This equation has an elementary general integral if \((3-\gamma)/(\gamma-1)\) is an even integer:
+\begin{equation*}\archiveformula{(3 - \gamma) / (\gamma - 1) = 2 n, \quad \text{ or } \quad \gamma = (3 + 2 n) / (2 n + 1), \quad n = 0, 1, 2, \dots .}\tag{105.4}\label{eq:105.4}\end{equation*}
+
+This condition is satisfied by monatomic \((\gamma = \frac{5}{3}, n = 1)\) and diatomic \((\gamma = \frac{7}{5}, n = 2)\) gases. Expressing \(\gamma\) in terms of \(n\), we can rewrite \eqref{eq:105.3} as
+\begin{equation*}\archiveformula{\frac{2}{2 n + 1} w \frac{\partial^{2} \chi}{\partial w^{2}} - \frac{\partial^{2} \chi}{\partial v^{2}} + \frac{\partial \chi}{\partial w} = 0.}\tag{105.5}\label{eq:105.5}\end{equation*}
+
+We denote by \(\chi_{n}\) a function which satisfies this equation for a given \(n\). For the function \(\chi_0\) we have
+\begin{equation*}\archiveformula{2 w \frac{\partial^{2} \chi_{0}}{\partial w^{2}} - \frac{\partial^{2} \chi_{0}}{\partial v^{2}} + \frac{\partial \chi_{0}}{\partial w} = 0.}\end{equation*}
+
+Introducing in place of \(w\) the variable \(u = \sqrt{(2w)}\), we obtain
+\begin{equation*}\archiveformula{\frac{\partial^{2} \chi_{0}}{\partial u^{2}} - \frac{\partial^{2} \chi_{0}}{\partial v^{2}} = 0.}\end{equation*}
+
+This is just the ordinary wave equation, whose general solution is
+\begin{equation*}\archiveformula{\chi_{0} = f_{1} (u + v) + f_{2} (u - v),}\end{equation*}
+
+\(f_{1}\) and \(f_{2}\) being arbitrary functions. Thus
+\begin{equation*}\archiveformula{\chi_{0} = f_{1} \left[ \sqrt{(2 w) + v} \right] + f_{2} \left[ \sqrt{(2 w) - v} \right].}\tag{105.6}\label{eq:105.6}\end{equation*}
+
+We shall now show that, if the function \(\chi_{n}\) is known, the function \(\chi_{n+1}\) can be obtained by differentiation. For, differentiating equation \eqref{eq:105.5} with respect to w, we easily find on rearrangement
+\begin{equation*}\archiveformula{\frac{2}{2 n + 1} w \frac{\partial^{2}}{\partial w^{2}} \left(\frac{\partial \chi_{n}}{\partial w}\right) + \frac{2 n + 3}{2 n + 1} \frac{\partial}{\partial w} \left(\frac{\partial \chi_{n}}{\partial w}\right) - \frac{\partial^{2}}{\partial v^{2}} \left(\frac{\partial \chi_{n}}{\partial w}\right) = 0.}\end{equation*}
+
+Putting \(v = v' \sqrt{[(2n + 1) / (2n + 3)]}\), we have for \(\partial \chi_n / \partial w\) the equation
+\begin{equation*}\archiveformula{\frac{2}{2 n + 3} w \frac{\partial^{2}}{\partial w^{2}} \left(\frac{\partial \chi_{n}}{\partial w}\right) + \frac{\partial}{\partial w} \left(\frac{\partial \chi_{n}}{\partial w}\right) - \frac{\partial^{2}}{\partial v^{\prime 2}} \left(\frac{\partial \chi_{n}}{\partial w}\right) = 0,}\end{equation*}
+which is equation \eqref{eq:105.5} for the function \(\chi_{n+1}(w, v')\). Thus we conclude that
+\begin{equation*}\archiveformula{\chi_{n + 1} (w, v^{\prime}) = \frac{\partial}{\partial w} \chi_{n} (w, v) = \frac{\partial}{\partial w} \chi_{n} \left(w, v^{\prime} \sqrt{\frac{2 n + 1}{2 n + 3}}\right).}\tag{105.7}\label{eq:105.7}\end{equation*}
+
+Using this formula \(n\) times and taking \(\chi_0\) from \eqref{eq:105.6}, we find that the general solution of
+% Source PDF p. 412
+equation \eqref{eq:105.5} is
+\begin{equation*}\archiveformula{\chi = \frac{\partial^{n}}{\partial w^{n}} \left\{f_{1} [ \sqrt{[ 2 (2 n + 1) w ] + v} ] + f_{2} [ \sqrt{[ 2 (2 n + 1) w ] - v} ] \right\},}\end{equation*}
+or
+\begin{equation*}\archiveformula{\chi = \frac{\partial^{n - 1}}{\partial w^{n - 1}} \left\{\frac{F_{1} [ \sqrt{[ 2 (2 n + 1) w ] + v ]} + F_{2} [ \sqrt{[ 2 (2 n + 1) w ] - v ]}}{\sqrt{w}} \right\},}\tag{105.8}\label{eq:105.8}\end{equation*}
+where \(F_{1}\) and \(F_{2}\) are again two arbitrary functions.
+
+If we express w in terms of the velocity of sound by \(w = c^{2}/(\gamma - 1) = \frac{1}{2}(2n + 1)c^{2}\), the solution \eqref{eq:105.8} becomes
+\begin{equation*}\archiveformula{\chi = \left(\frac{\partial}{c \partial c}\right)^{n - 1} \left\{\frac{1}{c} F_{1} \left(c + \frac{v}{2 n + 1}\right) + \frac{1}{c} F_{2} \left(c - \frac{v}{2 n + 1}\right) \right\}.}\tag{105.9}\label{eq:105.9}\end{equation*}
+
+The expressions \(c \pm v/(2n+1) = c \pm \frac{1}{2}(\gamma - 1)v\) which are the arguments of the arbitrary functions are just the Riemann invariants \eqref{eq:104.3}, which are constant along the characteristics.
+
+In applications it is often necessary to calculate the values of the function \(\chi(v, c)\) on a characteristic. The following formula† is useful for this purpose:
+\begin{equation*}\archiveformula{\left(\frac{\partial}{c \partial c}\right)^{n - 1} \left\{\frac{1}{c} F \left(c \pm \frac{v}{2 n + 1}\right) \right\} = \frac{1}{2^{n - 1}} \left(\frac{\partial}{\partial c}\right)^{n - 1} \frac{F (2 c + a)}{c^{n}},}\tag{105.10}\label{eq:105.10}\end{equation*}
+with \(\pm v / (2n + 1) = c + a\) (a being an arbitrary constant).
+
+Let us now ascertain the relation between the general solution just found and the solution of the equations of gas dynamics which describes a simple wave. The latter is distinguished by the property that in it v is a definite function of w: \(v = v(w)\), and therefore the Jacobian \(\Delta = \partial(v, w)/\partial(x, t)\) vanishes identically. In transforming to the variables v and w, however, we divided the equation of motion by this Jacobian, and the solution for which \(\Delta \equiv 0\) is therefore “lost”. Thus a simple wave cannot be directly obtained from the general integral of the equations of motion, but is a special integral of these equations.
+
+To understand the nature of this special integral, we must observe that it can be obtained from the general integral by a certain passage to a limit, which is closely related to the physical significance of the characteristics as the paths of propagation of small disturbances. Let us suppose that the region of the vw-plane in which the function \(\chi(v, w)\) is not zero becomes a very narrow strip along a characteristic. The derivatives of \(\chi\) in the direction transverse to the characteristic then take a very wide range of values, since \(\chi\) diminishes very rapidly in that direction. Such solutions \(\chi(v, w)\) of the equations of motion must exist. For, regarded as a perturbation in the vw-plane, they satisfy the conditions of geometrical acoustics, and are therefore non-zero along characteristics, as such perturbations must be.
+
+\archivenote{\(\dagger\) It is most simply derived by using Cauchy's theorem in the theory of functions of a complex variable. For an arbitrary function \(F(c + u)\) we have}
+
+\archivenote{\(\left(\frac{\partial}{c\partial c}\right)^{n - 1}\frac{F(c + u)}{c} = 2^{n - 1}\left(\frac{\partial}{\partial c^2}\right)^{n - 1}\frac{F(c + u)}{c}\\ = 2^{n - 1}\frac{(n - 1)!}{2\pi i}\oint \frac{F(\sqrt{z + u})}{\sqrt{z(z - c^2)^n}}\mathrm{d}z,\)}
+\archivenote{where the integral is taken along a contour in the complex \(z\) -plane which encloses the point \(z = c^2\). Putting now \(u = c + a\) and substituting in the integral \(\sqrt{z} = 2\zeta - c\), we obtain}
+
+\archivenote{\(\frac{1}{2^{n-1}} \frac{(n-1)!}{2\pi i} \oint \frac{F(2\zeta + a)}{\zeta^n (\zeta - c)^n} \mathrm{d}\zeta,\)}
+\archivenote{where the contour of integration encloses the point \(\zeta = c\); again applying Cauchy's theorem, we have the result \eqref{eq:105.10}.}
+
+% Source PDF p. 413
+It is clear from the foregoing that, for such a function \(\chi\), the time \(t = \partial \chi / \partial w\) will take an arbitrarily large range of values. The derivative of \(\chi\) along the characteristic, however, is finite. Along a characteristic (for instance, a characteristic \(\Gamma_{-}\) ) we have
+\begin{equation*}\archiveformula{\frac{\mathrm{d} J_{-}}{\mathrm{d} v} = 1 - \frac{1}{\rho c} \frac{\mathrm{d} p}{\mathrm{d} w} \frac{\mathrm{d} w}{\mathrm{d} v} = 1 - \frac{1}{c} \frac{\mathrm{d} w}{\mathrm{d} v} = 0.}\end{equation*}
+
+The derivative of \(\chi\) with respect to \(v\) along a characteristic, which we denote by \(-f(v)\), is therefore
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \chi}{\mathrm{d} v} = \frac{\partial \chi}{\partial v} + \frac{\partial \chi}{\partial w} \frac{\partial w}{\partial v} = \frac{\partial \chi}{\partial v} + c \frac{\partial \chi}{\partial w} = - f (v).}\end{equation*}
+
+Expressing the partial derivatives of \(\chi\) in terms of \(x\) and \(t\) by \eqref{eq:105.1}, we obtain the relation \(x = (v + c)t + f(v)\), i.e. the equation \eqref{eq:101.5} for a simple wave. The relation \eqref{eq:101.4}, which gives the relation between \(v\) and \(c\) in a simple wave, is necessarily satisfied, since \(J_{-}\) is constant along a characteristic \(\Gamma_{-}\).
+
+We have shown in \hyperref[sec:104]{\S~104} that, if the solution of the equations of motion reduces to constant flow in some part of the xt-plane, then there must be a simple wave in the adjoining regions. The motion described by the general solution \eqref{eq:105.8} must therefore be separated from a region of constant flow (in particular, a region of gas at rest) by a simple wave. The boundary between the simple wave and the general solution, like any boundary between two analytically different solutions, is a characteristic. In solving particular problems, the value of the function \(\chi(w,v)\) on this boundary characteristic must be determined.
+
+The joining condition at the boundary between the simple wave and the general solution is obtained by substituting the expressions \eqref{eq:105.1} for x and t in the equation of the simple wave \(x = (v \pm c)t + f(v)\); this gives
+\begin{equation*}\archiveformula{\frac{\partial \chi}{\partial v} \pm c \frac{\partial \chi}{\partial w} + f (v) = 0.}\end{equation*}
+
+Moreover, in a simple wave (and therefore on the boundary characteristic), we have \(\mathrm{d}v = \pm \mathrm{d}p / \rho c = \pm \mathrm{d}w / c\), or \(\pm c = \mathrm{d}w / \mathrm{d}v\). Substituting this in the above condition, we obtain
+\begin{equation*}\archiveformula{\frac{\partial \chi}{\partial v} + \frac{\partial \chi}{\partial w} \frac{\mathrm{d} w}{\mathrm{d} v} + f (v) = \frac{\mathrm{d} \chi}{\mathrm{d} v} + f (v) = 0,}\end{equation*}
+or, finally,
+\begin{equation*}\archiveformula{\chi = - \int f (v) d v,}\tag{105.11}\label{eq:105.11}\end{equation*}
+which determines the required boundary value of \(\chi\). In particular, if the simple wave has a centre at the origin, i.e. if \(f(v) \equiv 0\), then \(\chi = \text{constant}\); since the function \(\chi\) is defined only to within an additive constant, we can without loss of generality take \(\chi = 0\) on the boundary characteristic.

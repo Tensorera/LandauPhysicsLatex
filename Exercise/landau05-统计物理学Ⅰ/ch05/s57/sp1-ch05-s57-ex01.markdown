@@ -1,0 +1,53 @@
+## 题面
+
+> [中文第 5 卷 · §57 · 第 1 题 · 原书 PDF 第 164 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch05-ex-s57-problems.tex) / [英文第 5 卷 · §57 · 第 1 题 · 原书 PDF 第 186 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch05-ex-s57-problems.tex)
+
+求绝对零度下，非相对论性理想电子气每单位时间与单位面积器壁发生碰撞的次数。
+
+## 解答
+
+### 解题思路
+
+绝对零度下，电子占满费米球。碰壁次数是指向器壁的粒子通量，所以只取动量球中朝向器壁的半球，并用速度的法向分量加权。
+
+### 对入射半球积分
+
+记 $n=N/V$ 为电子数密度，$m$ 为电子质量，$p_{\mathrm F}$ 为费米动量。每个动量态有两个自旋态，故零温下
+
+$$
+n=\frac{2}{(2\pi\hbar)^3}\frac{4\pi p_{\mathrm F}^3}{3}
+=\frac{p_{\mathrm F}^3}{3\pi^2\hbar^3}.
+$$
+
+取壁面法线从气体指向器壁，令 $\theta$ 为动量与该法线的夹角。朝壁运动的电子满足 $0\le\theta<\pi/2$，法向速度为 $(p/m)\cos\theta$。在时间 $dt$ 内，这些电子中只有距壁面小于 $(p/m)\cos\theta\,dt$ 的能打到壁上。故单位面积、单位时间的碰撞次数为
+
+$$
+\begin{aligned}
+\nu
+&=\frac{2}{(2\pi\hbar)^3}
+\int_0^{p_{\mathrm F}}p^2\,dp
+\int_0^{\pi/2}2\pi\sin\theta\,d\theta\,\frac{p}{m}\cos\theta\\
+&=\frac{p_{\mathrm F}^4}{16\pi^2m\hbar^3}.
+\end{aligned}
+$$
+
+代入 $p_{\mathrm F}=\hbar(3\pi^2n)^{1/3}$，得到
+
+$$
+\boxed{\nu=\frac{3(3\pi^2)^{1/3}}{16}\frac{\hbar}{m}
+\left(\frac NV\right)^{4/3}.}
+$$
+
+$\hbar/m$ 的量纲为面积除以时间，乘以 $n^{4/3}$ 后，结果的量纲为单位面积、单位时间的碰撞次数。中文材料中插入的简并温度脚注与本题的粒子通量计算无关。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The number of electrons per unit volume with momenta in the interval dp at an angle to the normal to the wall in the interval $d\theta$ is $2\cdot2\pi\sin\theta d\theta p^{2}dp/(2\pi\hbar)^{3}$ . The required number of collisions v (per unit area of wall) is obtained by multiplying by $v\cos\theta(v=p/m)$ and integrating with respect to $\theta$ from 0 to $\frac{1}{2}\pi$ and with respect to p from 0 to $p_{F}$ . The result is
+
+$$
+v = \frac {3 (3 \pi^ {2}) ^ {1 / 3}}{1 6} \frac {\hbar}{m} \left(\frac {N}{V}\right) ^ {4 / 3}.
+$$
+
+---

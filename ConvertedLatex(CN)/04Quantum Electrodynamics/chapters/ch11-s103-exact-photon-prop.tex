@@ -1,0 +1,144 @@
+\setcounter{section}{102}\section{精确的光子传播子}\label{sec:103}
+
+% Source PDF p. 467
+精确传播子的概念在精确理论 (即没有按 \(e^{2}\) 级数展开) 的表述中起了中心作用.\footnote{这些概念是由 F. J. Dyson (1949) 引入的, 他还实质上发展了本章给出的整个处理.}
+
+精确的光子传播子 (用花体字母 D 标记) 定义为
+\begin{equation*}\archiveformula{\mathcal{D}_{\mu \nu} (x - x^{\prime}) = \mathrm{i} \langle 0 | \mathrm{T} A_{\mu} (x) A_{\nu} (x^{\prime}) | 0 \rangle ,}\tag{103.1}\label{eq:103.1}\end{equation*}
+其中 \(\widehat{A}_{\mu}(x)\) 为海森伯算符，与定义\eqref{eq:76.1}相对照：
+\begin{equation*}\archiveformula{D_{\mu \nu} (x - x^{\prime}) := i \langle 0 | T A_{\mu}^{i n t} (x) A_{\nu}^{i n t} (x^{\prime}) | 0 \rangle ,}\tag{103.2}\label{eq:103.2}\end{equation*}
+其中采用的是相互作用表象中的算符. 函数 \eqref{eq:103.2} 可称为自由 (或裸) - 光子传播子以便区别于精确传播子 \eqref{eq:103.1}.
+
+由于 \eqref{eq:103.1} 式中的平均值不可能精确计算, 因此不可能得到 \(\mathcal{D}_{\mu \nu}\) 的精确表示式, 尽管这个定义确实提供了这个函数一般性质的某些知识, 如我们将在 \hyperref[sec:111]{\S~111} 中讨论的; 这里我们将用费曼图技术通过微扰论来计算 \(\mathcal{D}_{\mu \nu}\). 为此, 我们必须对 \(\mathcal{D}_{\mu \nu}\) 采用相互作用表象中的算符来作展开.
+
+首先, 设 \(t > t'\). 利用 \(\widehat{A}(x)\) 与 \(\widehat{A}_{\mathrm{int}}(x)\) 之间的关系 (参见 \eqref{eq:102.14}), 我们可以写出
+\begin{equation*}\archiveformula{\begin{array}{r l} & {\mathcal{D}_{\mu \nu} (x - x^{\prime}) = \mathrm{i} \langle 0 | A_{\mu} (x) A_{\nu} (x^{\prime}) | 0 \rangle} \\ & {\qquad = \mathrm{i} \langle 0 | S (- \infty , t) A_{\mu}^{\mathrm{int}} (x) S (t, - \infty) S (- \infty , t^{\prime}) A_{\nu}^{\mathrm{int}} (x^{\prime}) S (t^{\prime}, - \infty) | 0 \rangle .} \end{array}}\end{equation*}
+
+按照 \eqref{eq:102.12} 我们可以作代换
+\begin{equation*}\archiveformula{\begin{array}{r} \widehat {S} (t, - \infty) \widehat {S} (- \infty , t^{\prime}) = \widehat {S} (t, t^{\prime}) \\ \widehat {S} (- \infty , t) = \widehat {S} (- \infty , + \infty) \widehat {S} (\infty , t). \end{array}}\end{equation*}
+
+于是
+\begin{equation*}\archiveformula{\mathcal{D}_{\mu \nu} (x - x^{\prime}) = \mathrm{i} \langle 0 | S^{- 1} [ S (\infty , t) A_{\mu}^{\mathrm{int}} (x) S (t, t^{\prime}) A_{\nu}^{\mathrm{int}} (x^{\prime}) S (t^{\prime}, - \infty) | 0 \rangle ,}\tag{103.3}\label{eq:103.3}\end{equation*}
+其中
+\begin{equation*}\archiveformula{\widehat {S} \equiv \widehat {S} (+ \infty , - \infty).}\tag{103.4}\label{eq:103.4}\end{equation*}
+
+由于按照定义\eqref{eq:102.11}， \(\widehat{S} (t_2,t_1)\) 只包含在 \(t_1\) 与 \(t_2\) 之间按时间顺序排列的算符，很明显，在(103.3）的括号中的所有算符因子从左到右是按时间递减的次序排列的. 如果将时间排序符号 T 放在这个括号前面, 我们可以用任何方式重新排列这些因子, 因为算符 T 将自动把它们按必需的顺序排列. 于是我们将括号写成
+% Source PDF p. 468
+\begin{equation*}\archiveformula{[ \dots ] = \mathrm{T} [ \widehat {A}_{\mu}^{\mathrm{int}} (x) \widehat {A}_{\nu}^{\mathrm{int}} (x^{\prime}) \widehat {S} (\infty , t) \widehat {S} (t, t^{\prime}) \widehat {S} (t^{\prime}, - \infty) ] = \mathrm{T} [ \widehat {A}_{\mu}^{\mathrm{int}} (x) \widehat {A}_{\nu}^{\mathrm{int}} (x^{\prime}) \widehat {S} ].}\end{equation*}
+
+因此
+\begin{equation*}\archiveformula{\mathcal{D}_{\mu \nu} (x - x^{\prime}) = \mathrm{i} \langle 0 | S^{- 1} \mathrm{T} [ A_{\mu}^{\mathrm{int}} (x) A_{\nu}^{\mathrm{int}} (x^{\prime}) S ] | 0 \rangle .}\tag{103.5}\label{eq:103.5}\end{equation*}
+
+通过类似的论证容易证明这个公式对 \(t < t'\) 也是成立的.
+
+现在我们将证明因子 \(\widehat{S}^{-1}\) 可以放到对真空平均的外面变为一个相因子. 为此, 我们回忆起海森伯真空波函数 \(\Phi\) 与同一状态在相互作用表象的波函数的值 \(\Phi_{\mathrm{int}}(-\infty)\) 是相同的 (见 \eqref{eq:102.9}). 由 \eqref{eq:72.8} 式,
+\begin{equation*}\archiveformula{\widehat {S} \Phi_{\mathrm{int}} (- \infty) \equiv \widehat {S} (+ \infty , - \infty) \Phi_{\mathrm{int}} (- \infty) = \Phi_{\mathrm{int}} (+ \infty).}\end{equation*}
+
+真空是一个严格的定态, 其中不可能发生产生粒子的自发过程. 换句话说, 在时间进程中真空保持为真空; 这意味着 \(\Phi_{\mathrm{int}}(+\infty)\) 与 \(\Phi_{\mathrm{int}}(-\infty)\) 只能相差一个相因子 \(\mathrm{e}^{\mathrm{i}\alpha}\). 因此
+\begin{equation*}\archiveformula{\widehat {S} \varPhi_{\mathrm{int}} (- \infty) = \mathrm{e}^{\mathrm{i} \alpha} \varPhi_{\mathrm{int}} (- \infty) = \langle 0 | S | 0 \rangle \varPhi_{\mathrm{int}} (- \infty),}\tag{103.6}\label{eq:103.6}\end{equation*}
+或者, 取复共轭并利用算符 \(\widehat{S}\) 的幺正性, 有
+\begin{equation*}\archiveformula{\varPhi_{\mathrm{int}}^{*} (- \infty) \widehat {S}^{- 1} = \langle 0 | S | 0 \rangle^{- 1} \varPhi_{\mathrm{int}}^{*} (- \infty).}\end{equation*}
+
+因此很清楚 \eqref{eq:103.5} 式可写成
+\begin{equation*}\archiveformula{\mathcal{D}_{\mu \nu} (x - x^{\prime}) = \mathrm{i} \frac{\langle 0 | \mathrm{T} A_{\mu}^{\mathrm{int}} (x) A_{\nu}^{\mathrm{int}} (x^{\prime}) S | 0 \rangle}{\langle 0 | S | 0 \rangle}.}\tag{103.7}\label{eq:103.7}\end{equation*}
+
+在分子与分母中代入对 \(\widehat{S}\) 的展开式 \eqref{eq:72.10} 并利用威克定理 (\hyperref[sec:77]{\S~77}) 进行平均运算, 我们得到 \(\mathcal{D}_{\mu \nu}\) 按 \(e^2\) 的级数展开.
+
+在 \eqref{eq:103.7} 式的分子中, 被平均的量与 \eqref{eq:77.1} 型的矩阵元的区别只是 “外” 光子产生与湮没算符换成了 \(\widehat{A}_{\mu}^{\mathrm{int}}(x)\) 与 \(\widehat{A}_{\nu}^{\mathrm{int}}(x')\). 由于在要平均的乘积中的所有因子前面有一个时间排序符号, 这些算符与 “内” 算符 \(\widehat{A}^{\mathrm{int}}(x_{1}),\allowbreak \widehat{A}^{\mathrm{int}}(x_{2}),\allowbreak \cdots\) 的成对收缩将给出光子传播子 \(D_{\mu\nu}\). 于是平均的结果可用一组有两个自由端的费曼图表示, 构造这些图采用 \hyperref[sec:77]{\S~77} 的规则, 不同的只是对应外 (和内) 光子线的不是实光子的振幅 e, 而是传播子 \(D_{\mu\nu}\). 在零级近似, \(\widehat{S}=1\), \eqref{eq:103.7} 式的分子简单地变成 \(D_{\mu \nu}(x - x')\). 下一级非零项将是 \(e^2\) 级. 它们由一组有两个自由端和两个顶点的图表示:
+
+% Source PDF p. 469
+\archiveimage{0.572}{p0469-2668.jpg}
+
+(103.8)
+
+这些图中的第二个由两个不连通的部分组成: 一条破折线 (对应于 \(-\mathrm{i}D_{\mu\nu}\) ) 与一个闭合圈. 图的部分分离意味着对应的解析表示分离成为两个独立的因子. 将零级图 (一条破折线) 加到图 (103.8) 上, 并 “放到括号外面”, 我们发现 \eqref{eq:103.7} 式的分子展开到二级项为,
+
+\archiveimage{0.657}{p0469-2671.jpg}
+
+\eqref{eq:103.7} 式的分母中的表示式 \(\langle 0|S|0\rangle\) 为从真空“跃迁”到真空的振幅. 因此其展开只包含没有自由端的图. 在零级近似, \(\langle 0|S|0\rangle = 1\), 展开到二级项我们有
+
+\archiveimage{0.218}{p0469-2673.jpg}
+
+当分子被分母除时, 到同一级, 我们得到表示式
+
+\archiveimage{0.566}{p0469-2675.jpg}
+
+因此带有闭合圈的图不出现在结果中. 这是一个普遍的定理. 注意到构成对应 \eqref{eq:103.7} 分子与分母的图的方法, 我们可容易看到, 分母 \(\langle 0|S|0\rangle\) 的作用简单地是保证在微扰论展开的所有级上, 精确传播子 \(\mathcal{D}_{\mu \nu}\) 将只用不包含分离部分的图表示.
+
+无自由端而形成闭合圈的图是没有物理意义的, 不需要加以考虑, 这和它们在传播子 \(\mathcal{D}\) 中不出现也无关系. 这样的圈图表示对真空-真空跃迁的 \(S\) 矩阵元的辐射修正; 但是, 按照 \eqref{eq:103.6}, 所有这些圈的求和, 与零级近似给出的 1 一起只是给出一个不重要的相因子, 而它是不可能对物理结果有任何影响的.
+
+从坐标表象到动量表象的变换是用通常的方式进行的. 比如, 在微扰论的二级近似, 传播子 \(-\mathrm{i}\mathcal{D}_{\mu \nu}(k)\), 用一根粗虚线表示, 为一个求和
+
+\archiveimage{0.737}{p0469-2679.jpg}
+
+(103.9)
+
+% Source PDF p. 470
+其中所有的图都采用在 \hyperref[sec:77]{\S~77} 给出的一般规则来计算, 只是因子 \(-\mathrm{i}D_{\mu \nu}(k)\) 指定为外以及内光子线. 因此用解析形式, 我们有\footnote{在推导时必须考虑从闭合电子圈来的因子 -1.}
+\begin{equation*}\archiveformula{\mathcal{D}_{\mu \nu} (k) \approx D_{\mu \nu} (k) + \mathrm{i} e^{2} D_{\mu \lambda} (k) \int \mathrm{tr} \gamma^{\lambda} G (p + k) \gamma^{\rho} G (p) \frac{\mathrm{d}^{4} p}{(2 \pi)^{4}} D_{\rho \nu} (k)}\tag{103.10}\label{eq:103.10}\end{equation*}
+
+(矩阵 \(\gamma\) 和 G 的双旋量指标如通常那样被省略了).
+
+下一级近似中的项用类似方式构造, 并用一团有两条外光子线和适当数目的顶点的图表示. 例如, \(e^4\) 级的项对应如下的四顶点图:
+
+\archiveimage{0.813}{p0470-2687.jpg}
+
+(103.11)
+
+图
+
+\archiveimage{0.253}{p0470-2690.jpg}
+
+也有四个顶点; 其上面的部分为一个由单 “自-闭合” 电子线形成的圈. 这种圈对应收缩 \(\widehat{\overline{\psi}}(x)\gamma\widehat{\psi}(x)\), 即流对真空的平均值: \(\langle0|j(x)|0\rangle\). 但是, 由真空的定义, 这个量必定恒等于零, 而且这个恒等于零不可能由于对圈图作任何进一步辐射修正而改变.\footnote{尽管由图的直接计算会导致发散积分.} 因此, 在任何近似中都不需要考虑有 “自闭合” 电子线的图.
+
+图中两个 (外或内) 光子线之间的部分称为光子自能部分. 一般情形下, 它本身可以分成由单光子线成对连接的部分, 即, 它有如下形式的结构
+
+\archiveimage{0.577}{p0470-2693.jpg}
+
+其中圆圈标记不可能用同样方式进一步分割的部分, 这样的部分称为是紧致的或正规的. 例如, 四阶自能部分 (103.11) 中的前三个图就是紧致的.
+
+用 \(\mathrm{i}\mathcal{P}_{\mu \nu} / (4\pi)\) 标记无穷多紧致自能部分的求和. 函数 \(\mathcal{P}_{\mu \nu}(k)\) 称为极化算符. 将费曼图用其所包含的紧致部分的数目分类, 精确传播子 \(\mathcal{D}_{\mu \nu}\) 即可写成如
+
+% Source PDF p. 471
+下级数形式
+
+\archiveimage{0.570}{p0471-2702.jpg}
+
+其中 \(\mathrm{i}\mathcal{P}_{\mu \nu} / (4\pi)\) 对应每个涂阴影的圈. 这个级数的解析形式为
+\begin{equation*}\archiveformula{\mathcal{D} = D + D \frac{\mathcal{P}}{4 \pi} D + D \frac{\mathcal{P}}{4 \pi} D \frac{\mathcal{P}}{4 \pi} D + \dots = D \left\{1 + \frac{\mathcal{P}}{4 \pi} \left[ D + D \frac{\mathcal{P}}{4 \pi} D + \dots \right] \right\}}\tag{103.12}\label{eq:103.12}\end{equation*}
+为简洁计其中的指标都已略去. 括号内的级数又是 \(\mathcal{D}\), 因此
+\begin{equation*}\archiveformula{\mathcal{D}_{\mu \nu} (k) = D_{\mu \nu} (k) + D_{\mu \lambda} (k) \frac{\mathcal{P}^{\lambda \rho} (k)}{4 \pi} \mathcal{D}_{\rho \nu} (k).}\tag{103.13}\label{eq:103.13}\end{equation*}
+
+将此方程左边乘以逆张量 \((D^{-1})^{\tau \mu}\) 而右边乘以 \((\mathcal{D}^{-1})^{\nu \sigma}\) 并对指标重新命名，我们就得到其等价形式
+\begin{equation*}\archiveformula{\mathcal{D}_{\mu \nu}^{- 1} = D_{\mu \nu}^{- 1} - \frac{\mathcal{P}^{\mu \nu}}{4 \pi}.}\tag{103.14}\label{eq:103.14}\end{equation*}
+
+必须强调指出, 将 \(\mathcal{D}\) 写成 \eqref{eq:103.12} 形式是假设了该图可以拆分成可用费曼图技术的一般规则计算的较简单的部分, 而且这些部分的组合给出整个图的正确表示. 允许费曼图的这种拆分是很重要的, 绝非图形技术的一个平凡性质, 它是由于图的整个数值因子不依赖于图的阶数这个事实产生的.
+
+同样的性质使我们得以用函数 \(\mathcal{D}\) (假设已知) 来简化对各种散射过程振幅的辐射修正: 不用每一次都重新去处理带有对内部光子线各种修正的图, 我们可以简单地将这些线变粗, 即在适当近似下指定它们为传播子 \(\mathcal{D}\) (而不是 \(D\) ).
+
+假如光子线对应一个实光子而不是虚光子, 即如果这是整个图的一个自由端, 那么对其应用所有的自能修正就给出所谓有效外线. 它对应于由 \eqref{eq:103.13} 将因子 \(D\) 换成实光子极化振幅得到的表示式:
+\begin{equation*}\archiveformula{e_{\mu} + \mathcal{D}_{\mu \rho} (k) \frac{\mathcal{P}^{\rho \lambda} (k)}{4 \pi} e_{\lambda}.}\tag{103.15}\label{eq:103.15}\end{equation*}
+
+对一个外场线, 此表示式中的 \(e_{\mu}\) 要换成 \(A_{\mu}^{(e)}\).
+
+在 \hyperref[sec:76]{\S~76} 中关于近似传播子 \(D_{\mu \nu}\) 的张量结构与规范不唯一性的讨论也可应用于精确函数 \(\mathcal{D}_{\mu \nu}\). 只考虑此函数的相对论不变表示, 我们可以将其写成一个普遍形式
+\begin{equation*}\archiveformula{\mathcal{D}_{\mu \nu} (k) = \mathcal{D} (k^{2}) \left(g_{\mu \nu} - \frac{k_{\mu} k_{\nu}}{k^{2}}\right) + \mathcal{D}^{(l)} (k^{2}) \frac{k_{\mu} k_{\nu}}{k^{2}};}\tag{103.16}\label{eq:103.16}\end{equation*}
+
+% Source PDF p. 472
+第一项对应朗道规范, 而在第二项中 \(\mathcal{D}^{(l)}\) 为一个任意规范函数. 近似传播子的对应形式为①
+\begin{equation*}\archiveformula{D_{\mu \nu (k)} = D (k^{2}) \left(g_{\mu \nu} - \frac{k_{\mu} k_{\nu}}{k^{2}}\right) + D^{(l)} (k^{2}) \frac{k_{\mu} k_{\nu}}{k^{2}}.}\tag{103.17}\label{eq:103.17}\end{equation*}
+
+传播子的纵向部分 \(\mathcal{D}^{(l)}\) 与四维矢势的纵向部分相联系, 后者没有物理意义. 因此, 在相互作用中不涉及它, 也不受后者的影响, 所以
+\begin{equation*}\archiveformula{\mathcal{D}^{(l)} (k^{2}) = D^{(l)} (k^{2}).}\tag{103.18}\label{eq:103.18}\end{equation*}
+
+按定义, 逆张量必须满足如下方程
+\begin{equation*}\archiveformula{\mathcal{D}_{\mu \nu}^{- 1} \mathcal{D}^{\lambda \nu} = \delta_{\mu}^{\lambda}, D_{\mu \nu}^{- 1} D^{\lambda \nu} = \delta_{\mu}^{\lambda}.}\end{equation*}
+
+当原始张量有 \eqref{eq:103.16} 或 \eqref{eq:103.17} 形式时, 由 \eqref{eq:103.18} 式, 逆张量为
+\begin{equation*}\archiveformula{\begin{array}{r} \mathcal{D}_{\mu \nu}^{- 1} (k) = \frac{1}{\mathcal{D}} \left(g_{\mu \nu} - \frac{k_{\mu} k_{\nu}}{k^{2}}\right) + \frac{1}{\mathcal{D}^{(l)}} \frac{k_{\mu} k_{\nu}}{k^{2}}, \\ D_{\mu \nu}^{- 1} (k) = \frac{1}{D} \left(g_{\mu \nu} - \frac{k_{\mu} k_{\nu}}{k^{2}}\right) + \frac{1}{D^{(l)}} \frac{k_{\mu} k_{\nu}}{k^{2}}. \end{array}}\tag{103.19}\label{eq:103.19}\end{equation*}
+由此得出, 极化算符 \(P_{\mu\nu}\) 是一个横向张量:
+\begin{equation*}\archiveformula{\mathcal{P}_{\mu \nu} = \mathcal{P} (k^{2}) \left(g_{\mu \nu} - \frac{k_{\mu} k_{\nu}}{k^{2}}\right),}\tag{103.20}\label{eq:103.20}\end{equation*}
+其中 \(\mathcal{P} = k^2 - 4\pi / \mathcal{D}\), 或
+\begin{equation*}\archiveformula{\mathcal{D} (k^{2}) = \frac{4 \pi}{k^{2} [ 1 - \mathcal{P} (k^{2}) / k^{2} ]}.}\tag{103.21}\label{eq:103.21}\end{equation*}
+
+因此极化张量, 和光子传播子本身不同, 是一个规范不变量.

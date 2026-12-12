@@ -1,0 +1,61 @@
+## 题面
+
+> [中文第 3 卷 · §100 · 第 1 题 · 原书 PDF 第 377 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch13-ex-s100-problems.tex) / [英文第 3 卷 · §100 · 第 1 题 · 原书 PDF 第 416 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch13-ex-s100-problems.tex)
+
+求氨分子 $\mathrm{NH}_3$ 的简正振动按点群不可约表示的分类。分子呈正三角锥形，氮原子在锥顶，三个氢原子在底面三角形的顶点，如图 41 所示。
+
+![原书图 41](<../../../../ConvertedLatex(CN)/03Quantum Mechanics/images/p0377-0844.jpg>)
+
+## 解答
+
+### 解题思路
+
+先求所有原子的位移表示，再从中扣掉整个分子的平动和转动。求位移表示的特征标时，只需数每个对称操作固定了哪些原子。
+
+### 从原子位移求振动表示
+
+分子点群为 $C_{3v}$。设点群操作在普通三维矢量上的矩阵为 $R$，它固定的原子数为 $N_{\mathrm{fix}}$。被移到另一位置的原子在整个位移矩阵中只贡献非对角块，每个固定原子则贡献 $\operatorname{tr}R$。平动按极矢量变换，转动按轴矢量变换，因此
+$$
+\chi_{\mathrm{位移}}=N_{\mathrm{fix}}\operatorname{tr}R,\qquad
+\chi_{\mathrm{振}}=\chi_{\mathrm{位移}}-\operatorname{tr}R
+-(\det R)\operatorname{tr}R.
+$$
+绕三重轴转 $120^\circ$ 时只有氮原子不动，且 $1+2\cos(120^\circ)=0$。每个竖直镜面固定氮原子和一个氢原子，反射矩阵的迹为 $1$。
+
+| 量 | $1$ | $2C_3$ | $3\sigma_v$ |
+|---|---:|---:|---:|
+| $N_{\mathrm{fix}}$ | 4 | 1 | 2 |
+| $\chi_{\mathrm{位移}}$ | 12 | 0 | 2 |
+| $\chi_{\mathrm{平动}}$ | 3 | 0 | 1 |
+| $\chi_{\mathrm{转动}}$ | 3 | 0 | $-1$ |
+| $\chi_{\mathrm{振}}$ | 6 | 0 | 2 |
+
+### 分解并确定简并度
+
+按表中的顺序，$A_1,A_2,E$ 的特征标分别是 $(1,1,1)$、$(1,1,-1)$、$(2,-1,0)$。按共轭类大小加权求内积，
+$$
+m_{A_1}=\frac{6+3\cdot2}{6}=2,\qquad
+m_{A_2}=\frac{6-3\cdot2}{6}=0,\qquad
+m_E=\frac{2\cdot6}{6}=2.
+$$
+因此
+$$
+\Gamma_{\mathrm{振}}=2A_1\oplus2E.
+$$
+两个 $A_1$ 模式都是非简并的全对称振动。两个 $E$ 模式各有一对相互混合的简正坐标，各为二重简并，共计 $2+2\cdot2=6$ 个振动自由度。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The point symmetry group of the molecule is $C_{1e}$ . Rotations about an axis of the third order leave only one atom (N) fixed, while reflections in planes each leave two atoms fixed (N and one H). From formulae (100.4), (100.6) we find the characters of the total vibrational representation:
+
+$$
+\begin{array}{c c c} E & 2 C _ {3} & 3 \sigma_ {v} \\ \hline 6 & 0 & 2 \end{array} .
+$$
+
+Decomposing this representation into irreducible parts, we find that it contains the representations $A_{1}$ and $E$ twice each. Thus there are two simple frequencies corresponding to vibrations of the type $A_{1}$ , which conserve the complete symmetry of the molecule (what are called totally symmetric vibrations), and two double frequencies with corresponding normal coordinates which are transformed into combinations of each other by the representation $E$ .
+
+[Source: Quantum Mechanics, §100, Problem 1, English PDF p. 416.]
+
+---

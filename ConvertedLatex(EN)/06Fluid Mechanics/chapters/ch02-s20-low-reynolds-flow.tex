@@ -1,0 +1,87 @@
+\setcounter{section}{19}\section{Flow with small Reynolds numbers}\label{sec:20}
+
+% Source PDF p. 70
+The Navier-Stokes equation is considerably simplified in the case of flow with small Reynolds numbers. For steady flow of an incompressible fluid, this equation is
+\begin{equation*}\archiveformula{(\mathbf{v} \cdot \mathbf{g r a d}) \mathbf{v} = - (1 / \rho) \mathbf{g r a d} p + (\eta / \rho) \triangle \mathbf{v}.}\end{equation*}
+
+The term \((\mathbf{v} \cdot \mathbf{grad})\mathbf{v}\) is of the order of magnitude of \(u^2 / l, u\) and \(l\) having the same meaning as in \hyperref[sec:19]{\S~19}. The quantity \((\eta / \rho) \triangleq \mathbf{v}\) is of the order of magnitude of \(\eta u / \rho l^2\). The ratio of the two is just the Reynolds number. Hence the term \((\mathbf{v} \cdot \mathbf{grad})\mathbf{v}\) may be neglected if the Reynolds number is small, and the equation of motion reduces to a linear equation
+\begin{equation*}\archiveformula{\eta \triangle \mathbf{v} - \mathbf{g r a d} p = 0.}\tag{20.1}\label{eq:20.1}\end{equation*}
+
+Together with the equation of continuity
+\begin{equation*}\archiveformula{\operatorname{div} \mathbf{v} = 0}\tag{20.2}\label{eq:20.2}\end{equation*}
+it completely determines the motion. It is useful to note also the equation
+\begin{equation*}\archiveformula{\triangle \operatorname{curl} v = 0,}\tag{20.3}\label{eq:20.3}\end{equation*}
+which is obtained by taking the curl of equation \eqref{eq:20.1}.
+
+% Source PDF p. 71
+As an example, let us consider rectilinear and uniform motion of a sphere in a viscous fluid (G. G. Stokes 1851). The problem of the motion of a sphere, it is clear, is exactly equivalent to that of flow past a fixed sphere, the fluid having a given velocity u at infinity. The velocity distribution in the first problem is obtained from that in the second problem by simply subtracting the velocity u; the fluid is then at rest at infinity, while the sphere moves with velocity -u. If we regard the flow as steady, we must, of course, speak of the flow past a fixed sphere, since, when the sphere moves, the velocity of the fluid at any point in space varies with time.
+
+Since \(\operatorname{div}(\mathbf{v} - \mathbf{u}) = \operatorname{div} \mathbf{v} = 0\), \(\mathbf{v} - \mathbf{u}\) can be expressed as the curl of some vector \(\mathbf{A}\):
+\begin{equation*}\archiveformula{\mathbf{v} - \mathbf{u} = \operatorname{curl} \mathbf{A},}\end{equation*}
+with curl A equal to zero at infinity. The vector A must be axial, in order for its curl to be polar, like the velocity. In flow past a sphere, a completely symmetrical body, there is no preferred direction other than that of u. This parameter u must appear linearly in A, because the equation of motion and its boundary conditions are linear. The general form of a vector function \(\mathbf{A}(\mathbf{r})\) satisfying all these requirements is \(\mathbf{A} = f'(r)\mathbf{n} \times \mathbf{u}\), where n is a unit vector parallel to the position vector r (the origin being taken at the centre of the sphere), and \(f'(r)\) is a scalar function of r. The product \(f'(r)\mathbf{n}\) can be represented as the gradient of another function \(f(r)\). We shall thus look for the velocity in the form
+\begin{equation*}\archiveformula{\mathbf{v} = \mathbf{u} + \operatorname{curl} (\operatorname{grad} f \times \mathbf{u}) = \mathbf{u} + \operatorname{curl} \operatorname{curl} (f \mathbf{u});}\tag{20.4}\label{eq:20.4}\end{equation*}
+the last expression is obtained by noting that u is constant.
+
+To determine the function \(f\), we use equation \eqref{eq:20.3}. Since
+\begin{equation*}\archiveformula{\begin{array}{r l} \operatorname{curl} \mathbf{v} = & \operatorname{curl} \operatorname{curl} \operatorname{curl} (f \mathbf{u}) = (\operatorname{grad} \operatorname{div} - \triangle) \operatorname{curl} (f \mathbf{u}) \\ & = - \triangle \operatorname{curl} (f \mathbf{u}), \end{array}}\end{equation*}
+
+\eqref{eq:20.3} takes the form \(\triangle^2\mathbf{curl}(f\mathbf{u}) = \triangle^2 (\mathbf{grad}f\times \mathbf{u}) = (\triangle^2\mathbf{grad}f)\times \mathbf{u} = 0\). It follows from this that
+\begin{equation*}\archiveformula{\triangle^{2} \mathbf{g r a d} f = 0.}\tag{20.5}\label{eq:20.5}\end{equation*}
+
+A first integration gives
+\begin{equation*}\archiveformula{\triangle^{2} f = \text{ constant }.}\end{equation*}
+
+It is easy to see that the constant must be zero, since the velocity difference v - u must vanish at infinity, and so must its derivatives. The expression \(\triangle^{2}f\) contains fourth derivatives of f, whilst the velocity is given in terms of the second derivatives of f. Thus we have
+\begin{equation*}\archiveformula{\triangle^{2} f \equiv \frac{1}{r^{2}} \frac{\mathrm{d}}{\mathrm{d} r} \left(r^{2} \frac{\mathrm{d}}{\mathrm{d} r}\right) \triangle f = 0.}\end{equation*}
+
+Hence
+\begin{equation*}\archiveformula{\triangle f = 2 a / r + c.}\end{equation*}
+
+The constant \(c\) must be zero if the velocity \(v - u\) is to vanish at infinity. From \(\triangle f = 2a / r\) we obtain
+\begin{equation*}\archiveformula{f = a r + b / r.}\tag{20.6}\label{eq:20.6}\end{equation*}
+
+The additive constant is omitted, since it is immaterial (the velocity being given by derivatives of f).
+
+% Source PDF p. 72
+Substituting in \eqref{eq:20.4}, we have after a simple calculation
+\begin{equation*}\archiveformula{\mathbf{v} = \mathbf{u} - a \frac{\mathbf{u} + \mathbf{n} (\mathbf{u} \cdot \mathbf{n})}{r} + b \frac{3 \mathbf{n} (\mathbf{u} \cdot \mathbf{n}) - \mathbf{u}}{r^{3}}.}\tag{20.7}\label{eq:20.7}\end{equation*}
+
+The constants \(a\) and \(b\) have to be determined from the boundary conditions: at the surface of the sphere \((r = R)\), \(\mathbf{v} = 0\), i.e.
+
+\begin{equation*}\archiveformula{- \mathbf{u} \left(\frac{a}{R} + \frac{b}{R^{3}} - 1\right) + \mathbf{n} (\mathbf{u} \cdot \mathbf{n}) \left(- \frac{a}{R} + \frac{3 b}{R^{3}}\right) = 0.}\end{equation*}
+
+Since this equation must hold for all \(\mathbf{n}\), the coefficients of \(\mathbf{u}\) and \(\mathbf{n}(\mathbf{u} \cdot \mathbf{n})\) must each vanish. Hence \(a = \frac{3}{4} R\), \(b = \frac{1}{4} R^3\). Thus we have finally
+\begin{equation*}\archiveformula{f = \frac{3}{4} R r + \frac{1}{4} R^{3} / r,}\tag{20.8}\label{eq:20.8}\end{equation*}
+\begin{equation*}\archiveformula{\mathbf{v} = - \frac{3}{4} R \frac{\mathbf{u} + \mathbf{n} (\mathbf{u} \cdot \mathbf{n})}{r} - \frac{1}{4} R^{3} \frac{\mathbf{u} - 3 \mathbf{n} (\mathbf{u} \cdot \mathbf{n})}{r^{3}} + \mathbf{u},}\tag{20.9}\label{eq:20.9}\end{equation*}
+or, in spherical polar components with the axis parallel to u,
+\begin{equation*}\archiveformula{\left. \begin{array}{l} v_{r} = u \cos \theta \left[ 1 - \frac{3 R}{2 r} + \frac{R^{3}}{2 r^{3}} \right], \\ v_{\theta} = - u \sin \theta \left[ 1 - \frac{3 R}{4 r} - \frac{R^{3}}{4 r^{3}} \right]. \end{array} \right\}}\tag{20.10}\label{eq:20.10}\end{equation*}
+
+This gives the velocity distribution about the moving sphere. To determine the pressure, we substitute \eqref{eq:20.4} in \eqref{eq:20.1}:
+\begin{equation*}\archiveformula{\begin{array}{r l} \mathbf{g r a d} p & = \eta \triangle \mathbf{v} = \eta \triangle \mathbf{c u r l} \mathbf{c u r l} (f \mathbf{u}) \\ & = \eta \triangle (\mathbf{g r a d} \operatorname{div} (f \mathbf{u}) - \mathbf{u} \triangle f). \end{array}}\end{equation*}
+
+But \(\triangle^2 f = 0\), and so
+\begin{equation*}\archiveformula{\operatorname{grad} p = \operatorname{grad} [ \eta \triangle \operatorname{div} (f \mathbf{u}) ] = \operatorname{grad} (\eta \mathbf{u} \cdot \operatorname{grad} \triangle f).}\end{equation*}
+
+Hence
+\begin{equation*}\archiveformula{p = \eta \mathbf{u} \cdot \mathbf{g r a d} \triangle f + p_{0},}\tag{20.11}\label{eq:20.11}\end{equation*}
+where \(p_0\) is the fluid pressure at infinity. Substitution for \(f\) leads to the final expression
+\begin{equation*}\archiveformula{p = p_{0} - \frac{3}{2} \eta \frac{\mathbf{u} \cdot \mathbf{n}}{r^{2}} R.}\tag{20.12}\label{eq:20.12}\end{equation*}
+
+Using the above formulae, we can calculate the force F exerted on the sphere by the moving fluid (or, what is the same thing, the drag on the sphere as it moves through the fluid). To do so, we take spherical polar coordinates with the axis parallel to u; by symmetry, all quantities are functions only of r and of the polar angle \(\theta\). The force F is evidently parallel to the velocity u. The magnitude of this force can be determined from \eqref{eq:15.14}. Taking from this formula the components, normal and tangential to the surface, of the force on an element of the surface of the sphere, and projecting these components on the direction of u, we find
+\begin{equation*}\archiveformula{F = \oint (- p \cos \theta + \sigma_{r r}^{\prime} \cos \theta - \sigma_{r \theta}^{\prime} \sin \theta) d f,}\tag{20.13}\label{eq:20.13}\end{equation*}
+where the integration is taken over the whole surface of the sphere.
+
+% Source PDF p. 73
+Substituting the expressions \eqref{eq:20.10} in the formulae
+\begin{equation*}\archiveformula{\sigma_{r r}^{\prime} = 2 \eta \frac{\partial v_{r}}{\partial r}, \quad \sigma_{r \theta}^{\prime} = \eta \left(\frac{1}{r} \frac{\partial v_{r}}{\partial \theta} + \frac{\partial v_{\theta}}{\partial r} - \frac{v_{\theta}}{r}\right)}\end{equation*}
+
+(see \eqref{eq:15.20}), we find that at the surface of the sphere
+\begin{equation*}\archiveformula{\sigma_{r r}^{\prime} = 0, \quad \sigma_{r \theta}^{\prime} = - (3 \eta / 2 R) u \sin \theta ,}\end{equation*}
+while the pressure \eqref{eq:20.12} is \(p = p_{0} - (3\eta/2R)u \cos \theta\). Hence the integral \eqref{eq:20.13} reduces to \(F = (3\eta u/2R) \oint df\). In this way we finally arrive at Stokes' formula for the drag on a sphere moving slowly in a fluid:†
+\begin{equation*}\archiveformula{F = 6 \pi \eta R u.}\tag{20.14}\label{eq:20.14}\end{equation*}
+
+The drag is proportional to the velocity and linear size of the body. This could have been foreseen from dimensional arguments: the fluid density \(\rho\) does not appear in the approximate equations \eqref{eq:20.1}, \eqref{eq:20.2}, and so the force F which they give must be expressed only in terms of \(\eta\), u and R; from these, only one combination with the dimensions of force can be formed, namely the product \(\eta Ru\).
+
+A similar dependence occurs for slowly moving bodies with other shapes. The direction of the drag on a body of arbitrary shape is not the same as that of the velocity; the general form of the dependence of \(\mathbf{F}\) on \(\mathbf{u}\) can be written
+\begin{equation*}\archiveformula{F_{i} = \eta a_{i k} u_{k},}\tag{20.15}\label{eq:20.15}\end{equation*}
+where \(a_{ik}\) is a tensor of rank two, independent of the velocity. It is important to note that this tensor is symmetrical, a result which holds in the linear approximation with respect to the velocity, and is a particular case of a general law valid for slow motion accompanied by dissipative processes (see SP1, §121).

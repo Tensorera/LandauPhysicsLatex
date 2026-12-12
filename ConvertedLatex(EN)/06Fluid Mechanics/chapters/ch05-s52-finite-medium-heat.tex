@@ -1,0 +1,88 @@
+\setcounter{section}{51}\section{Thermal conduction in a finite medium}\label{sec:52}
+
+% Source PDF p. 215
+In problems of thermal conduction in a finite medium, the initial temperature distribution does not suffice to determine a unique solution, and the boundary conditions at the surface of the medium must also be given.
+
+Let us consider thermal conduction in a half-space \((x > 0)\), beginning with the case where a given constant temperature is maintained on the bounding plane x = 0. We may arbitrarily take this temperature as zero, i.e. measure the temperature at other points relative to it. At the initial instant, the temperature distribution throughout the medium is given, as before. The boundary and initial conditions are therefore
+% Source PDF p. 216
+\begin{equation*}\archiveformula{T = 0 \quad \text{ for } \quad x = 0; \quad T = T_{0} (x, y, z) \quad \text{ for } \quad t = 0 \quad \text{ and } \quad x > 0.}\tag{52.1}\label{eq:52.1}\end{equation*}
+
+The solution of the thermal conduction equation with these conditions can, by means of the following device, be reduced to the solution for a medium infinite in all directions. We imagine the medium to extend on both sides of the plane x = 0, the temperature distribution for t = 0 and x < 0 being given by \(-T_{0}\). That is, the temperature distribution at the initial instant is given in all space by an odd function of x:
+\begin{equation*}\archiveformula{T_{0} (- x, y, z) = - T_{0} (x, y, z).}\tag{52.2}\label{eq:52.2}\end{equation*}
+
+It follows from equation \eqref{eq:52.2} that \(T_0(0, y, z) = -T_0(0, y, z) = 0\), i.e. the necessary boundary condition \eqref{eq:52.1} is automatically satisfied for \(t = 0\), and it is evident from symmetry that it will continue to be satisfied for all \(t\).
+
+Thus the problem is reduced to the solution of equation \eqref{eq:50.4} in an infinite medium with an initial function \(T_{0}(x, y, z)\) which satisfies \eqref{eq:52.2}, and without boundary conditions. Hence we can use the general formula \eqref{eq:51.2}. We divide the range of integration over \(x'\) in \eqref{eq:51.2} into two parts, from \(-\infty\) to 0 and from 0 to \(\infty\). Using the relation \eqref{eq:52.2}, we then have
+\begin{equation*}\archiveformula{\begin{array}{l} T (\mathbf{r}, t) = \frac{1}{8 (\pi \chi t)^{2}} \int_{- \infty}^{\infty} \int_{- \infty}^{\infty} \int_{0}^{\infty} T_{0} (\mathbf{r}^{\prime}) \times \\ \times \left\{\exp \left[ - (x - x^{\prime})^{2} / 4 \chi t \right] - \exp \left[ - (x + x^{\prime})^{2} / 4 \chi t \right] \right\} \times \\ \times \exp \left\{- [ (y - y^{\prime})^{2} + (z - z^{\prime})^{2} ] / 4 \chi t \right\} d x^{\prime} d y^{\prime} d z^{\prime}. \end{array}}\tag{52.3}\label{eq:52.3}\end{equation*}
+
+This formula gives the solution of the problem, since it determines the temperature throughout the medium.
+
+If the initial temperature distribution is a function of x only, formula \eqref{eq:52.3} becomes
+\begin{equation*}\archiveformula{T (x, t) = \frac{1}{2 \sqrt{(\pi \chi t)}} \int_{0}^{\infty} T_{0} (x^{\prime}) \left\{\exp \left[ - (x - x^{\prime})^{2} / 4 \chi t \right] - \exp \left[ - (x + x^{\prime})^{2} / 4 \chi t \right] \right\} d x^{\prime}.}\tag{52.4}\label{eq:52.4}\end{equation*}
+
+As an example, let us consider the case where the initial temperature is a given constant everywhere except at x = 0. Without loss of generality, this constant may be taken as -1. The temperature on the plane x = 0 is always zero. The appropriate solution is obtained at once by substituting \(T_{0}(x) = -1\) in \eqref{eq:52.4}. The integral in \eqref{eq:52.4} is the sum of two integrals, in each of which we change the variables as in \(\xi = (x' - x)/2\sqrt{(\chi t)}\). We then obtain for \(T(x, t)\) the expression
+\begin{equation*}\archiveformula{T (x, t) = \frac{1}{2} \left\{\operatorname{erf} [ - x / 2 \sqrt{(\chi t)} ] - \operatorname{erf} [ x / 2 \sqrt{(\chi t)} ] \right\},}\end{equation*}
+where the function erf \(x\) is defined as
+\begin{equation*}\archiveformula{\operatorname{erf} x = \frac{2}{\sqrt{\pi}} \int_{0}^{x} e^{- \xi^{2}} d \xi ,}\tag{52.5}\label{eq:52.5}\end{equation*}
+% Source PDF p. 217
+and is called the error function (we notice that \(\operatorname{erf} \infty = 1\) ). Since \(\operatorname{erf}(-x) = -\operatorname{erf} x\), we have finally
+\begin{equation*}\archiveformula{T (x, t) = - \operatorname{erf} [ x / 2 \sqrt{(\chi t)} ].}\tag{52.6}\label{eq:52.6}\end{equation*}
+
+\hyperref[fig:40]{Figure 40} shows a graph of the function erf x. The temperature distribution becomes more uniform in space in the course of time. This occurs in such a way that any given value of the temperature “moves” proportionally to \(\sqrt{t}\). This last result is obviously true. For the problem under consideration is characterized by only one parameter, the initial temperature difference \(T_{0}\) between the boundary plane and the remaining space; in the above discussion, this difference was arbitrarily taken as unity. From the parameters \(T_{0}\) and \(\chi\) and variables x and t at our disposal we can form only one dimensionless combination, \(x/\sqrt{\chi(t)}\); hence it is clear that the required temperature distribution must be given by a function having the form \(T = T_{0}f(x/\sqrt{\chi(t)})\).
+
+\phantomsection\label{fig:40}\archiveimage{0.703}{p0217-0968.jpg}\archivecaption{FIG. 40}
+
+Let us now consider a case where the surface bounding the medium is a thermal insulator. That is, there is no heat flux at the plane x = 0, so that we must have \(\partial T/\partial x = 0\). We thus have the following boundary and initial conditions:
+\begin{equation*}\archiveformula{\partial T / \partial x = 0 \text{   for   } x = 0; \quad T = T_{0} (x, y, z) \text{   for   } t = 0, x > 0.}\tag{52.7}\label{eq:52.7}\end{equation*}
+
+To find the solution we proceed as in the previous problem. That is, we again imagine the medium to extend on both sides of the plane x = 0, the initial temperature distribution being this time symmetrical about the plane. In other words, we now suppose that \(T_{0}(x, y, z)\) is an even function of x:
+\begin{equation*}\archiveformula{T_{0} (- x, y, z) = T_{0} (x, y, z).}\tag{52.8}\label{eq:52.8}\end{equation*}
+
+Then \(\partial T_0(x,\allowbreak y,\allowbreak z) / \partial x = -\partial T_0(-x,\allowbreak y,\allowbreak z) / \partial x\), and \(\partial T_0 / \partial x = 0\) for \(x = 0\). It is evident from symmetry that this condition will continue to be satisfied for all \(t\).
+
+Repeating the calculations given above, but using \eqref{eq:52.8} in place of \eqref{eq:52.2}, we have the general solution of the problem in a form which differs from \eqref{eq:52.3} or \eqref{eq:52.4} only in having the sum instead of the difference of the two exponentials.
+
+Let us now consider problems with boundary conditions of a different type, which also enable the equation of thermal conduction to be solved in a general form. Let a heat flux (a given function of time) enter a medium through its bounding plane \(x = 0\). The boundary and initial conditions are then
+% Source PDF p. 218
+\begin{equation*}\archiveformula{- \kappa \partial T / \partial x = q (t) \text{   for   } x = 0; T = 0 \text{   for   } t = - \infty , x > 0,}\tag{52.9}\label{eq:52.9}\end{equation*}
+where \(q(t)\) is a given function.
+
+We first solve an auxiliary problem, in which \(q(t) = \delta(t)\). It is easy to see that this problem is physically equivalent to that of the propagation of heat in an infinite medium from a point source which generates a given amount of heat. For the boundary condition \(-\kappa\partial T/\partial x = \delta(t)\) for x = 0 signifies physically that a unit of heat enters through each unit area of the plane x = 0 at the instant t = 0. In the problem where the condition is \(T = 2\delta(x)/\rho c_{p}\) for t = 0, an amount of heat
+\begin{equation*}\archiveformula{\int \rho c_{p} T \mathrm{d} x = 2}\end{equation*}
+is concentrated on this area at time t = 0; half of this is then propagated in the positive x-direction, and the other half in the negative x-direction. Hence it is clear that the solutions of the two problems are identical, and we find from \eqref{eq:51.7} \(\kappa T(x,\allowbreak t) = \sqrt{(\chi/\pi t)} \exp(-x^{2}/4\chi t)\).
+
+Since the equations are linear, the effects of the heat entering at different moments are simply additive, and therefore the required general solution of the equation of thermal conduction with the conditions \eqref{eq:52.9} is
+\begin{equation*}\archiveformula{\kappa T (x, t) = \int_{- \infty}^{t} \sqrt{\frac{\chi}{\pi (t - \tau)}} q (\tau) \exp [ - x^{2} / 4 \chi (t - \tau) ] d \tau .}\tag{52.10}\label{eq:52.10}\end{equation*}
+
+In particular, the temperature on the plane x = 0 varies according to
+\begin{equation*}\archiveformula{\kappa T (0, t) = \int_{- \infty}^{t} \sqrt{\frac{\chi}{\pi (t - \tau)}} q (\tau) d \tau .}\tag{52.11}\label{eq:52.11}\end{equation*}
+
+Using these results, we can obtain at once the solution of another problem, in which the temperature T on the plane x = 0 is a given function of time:
+\begin{equation*}\archiveformula{T = T_{0} (t) \text{   for   } x = 0; \quad T = 0 \text{   for   } t = - \infty , \quad x > 0.}\tag{52.12}\label{eq:52.12}\end{equation*}
+
+To do so, we notice that, if some function \(T(x,t)\) satisfies the equation of thermal conduction, then so does its derivative \(\partial T / \partial x\). Differentiating \eqref{eq:52.10} with respect to \(x\), we obtain
+\begin{equation*}\archiveformula{- \kappa \frac{\partial T (x , t)}{\partial x} = \int_{- \infty}^{t} \frac{x q (\tau)}{2 \sqrt{[ \pi \chi (t - \tau)^{3} ]}} \exp [ - x^{2} / 4 \chi (t - \tau) ] d \tau .}\end{equation*}
+
+This function satisfies the equation of thermal conduction and (by \eqref{eq:52.9}) its value for x = 0 is \(q(t)\); it therefore gives the required solution of the problem whose conditions are \eqref{eq:52.12}. Writing \(T(x, t)\) instead of \(-\kappa\partial T/\partial x\), and \(T_{0}(t)\) instead of \(q(t)\), we thus have
+\begin{equation*}\archiveformula{T (x, t) = \frac{x}{2 \sqrt{(\pi \chi)}} \int_{- \infty}^{t} \frac{T_{0} (\tau)}{(t - \tau)^{\frac{3}{2}}} \exp [ - x^{2} / 4 \chi (t - \tau) ] d \tau .}\tag{52.13}\label{eq:52.13}\end{equation*}
+
+% Source PDF p. 219
+The heat flux \(q = -\kappa \partial T / \partial x\) through the bounding plane \(x = 0\) is found by a simple calculation to be
+\begin{equation*}\archiveformula{q (t) = \frac{\kappa}{\sqrt{(\pi \chi)}} \int_{- \infty}^{t} \frac{\mathrm{d} T_{0} (\tau)}{\mathrm{d} \tau} \frac{\mathrm{d} \tau}{\sqrt{(t - \tau)}}.}\tag{52.14}\label{eq:52.14}\end{equation*}
+
+This formula is the inverse of \eqref{eq:52.11}.
+
+The solution is easily obtained for the important problem where the temperature on the bounding plane x = 0 is a given periodic function of time: \(T = T_{0} e^{-i\omega t}\) for x = 0. It is clear that the temperature distribution in all space will also depend on the time through a factor \(e^{-i\omega t}\). Since the one-dimensional equation of thermal conduction is formally identical with the equation \eqref{eq:24.3} which determines the motion of a viscous fluid above an oscillating plane, we can immediately write down the required temperature distribution by analogy with \eqref{eq:24.5}:
+\begin{equation*}\archiveformula{T = T_{0} \exp [ - x \sqrt{(\omega / 2 \chi)} ] \exp \left\{i [ x \sqrt{(\omega / 2 \chi) - \omega t} ] \right\}.}\tag{52.15}\label{eq:52.15}\end{equation*}
+
+We see that the oscillations of the temperature on the bounding surface are propagated from it as thermal waves which are rapidly damped in the interior of the medium.
+
+Another kind of thermal-conduction problem comprises those concerning the rate at which the temperature is equalized in a non-uniformly heated finite body whose surface is maintained in given conditions. To solve these problems by general methods, we seek a solution of the equation of thermal conduction in the form \(T = T_{n}(\mathbf{r})e^{-\lambda_{n}t}\), with \(\lambda_{n}\) a constant. For the function \(T_{n}\) we have the equation
+\begin{equation*}\archiveformula{\chi \triangle T_{n} = - \lambda_{n} T_{n}.}\tag{52.16}\label{eq:52.16}\end{equation*}
+
+This equation, with given boundary conditions, has non-zero solutions only for certain \(\lambda_{n}\), its eigenvalues. All the eigenvalues are real and positive, and the corresponding functions \(T_{n}(x,y,z)\) form a complete set of orthogonal functions. Let the temperature distribution at the initial instant be given by the function \(T_{0}(x,y,z)\). Expanding this as a series of functions \(T_{n}\),
+\begin{equation*}\archiveformula{T_{0} (\mathbf{r}) = \sum c_{n} T_{n} (\mathbf{r}),}\end{equation*}
+we obtain the required solution in the form
+\begin{equation*}\archiveformula{T (\mathbf{r}, t) = \sum c_{n} T_{n} (\mathbf{r}) \exp (- \lambda_{n} t).}\tag{52.17}\label{eq:52.17}\end{equation*}
+
+The rate of equalization of the temperature is evidently determined mainly by the term corresponding to the smallest \(\lambda_{n}\), which we call \(\lambda_{1}\). The “equalization time” may be defined as \(\tau = 1/\lambda_{1}\).

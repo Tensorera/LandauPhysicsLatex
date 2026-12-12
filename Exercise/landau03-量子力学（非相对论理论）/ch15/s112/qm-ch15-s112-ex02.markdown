@@ -1,0 +1,149 @@
+## 题面
+
+> [中文第 3 卷 · §112 · 第 2 题 · 原书 PDF 第 432 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch15-ex-s112-problems.tex) / [英文第 3 卷 · §112 · 第 2 题 · 原书 PDF 第 475 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch15-ex-s112-problems.tex)
+
+电子处在均匀磁场 $\mathbf H$ 和球对称浅势阱 $U(r)$ 中。设 $m$ 为电子质量，$a$ 为势阱中力的作用程，阱深满足 $|U|\ll \hbar^2/(ma^2)$。求电子束缚态的最低能级。（Ю. А. Бычков，1960）
+
+取磁场沿 $z$ 轴，采用高斯单位制。记 $e>0$ 为元电荷，$\omega_H=eH/(mc)$ 为回旋频率，$a_H=\sqrt{\hbar/(m\omega_H)}$ 为磁长度。最低朗道能量为 $\hbar\omega_H/2$，以下先求轨道能量。
+
+## 解答
+
+### 解题思路
+
+最低朗道态限制了电子的横向运动，因此先把三维势阱对横向概率分布取平均。沿磁场方向，束缚态从一维连续谱的下端产生，可用负能量的格林函数把束缚能与有效势阱的积分联系起来。
+
+### 投影到最低朗道能级
+
+在对称规范 $\mathbf A=\mathbf H\times\mathbf r/2$ 下，取最低朗道能级中轴向轨道角动量为零的态。设 $\rho=\sqrt{x^2+y^2}$，其径向波函数为
+
+$$
+R_{00}(\rho)=\frac{1}{a_H}\exp\!\left(-\frac{\rho^2}{4a_H^2}\right),
+\qquad
+\int_0^\infty R_{00}^2(\rho)\,\rho\,d\rho=1.
+$$
+
+把 $\psi=(2\pi)^{-1/2}R_{00}(\rho)\chi(z)$ 代入薛定谔方程，再对横向坐标取矩阵元。横向动能给出 $\hbar\omega_H/2$，纵向动能直接作用于 $\chi$，得到
+
+$$
+-\frac{\hbar^2}{2m}\chi''(z)+\overline U(z)\chi(z)=\varepsilon\chi(z),
+\qquad
+\varepsilon=E-\frac{\hbar\omega_H}{2},
+$$
+
+$$
+\overline U(z)=\int_0^\infty
+U\!\left(\sqrt{z^2+\rho^2}\right)R_{00}^2(\rho)\,\rho\,d\rho.
+$$
+
+这个投影保留浅阱的首阶有效势。若 $a_H\lesssim a$，阱深比朗道间隔小。若 $a_H\gg a$，朗道间隔虽可小于阱深，但比较的是阱区内的散射强度。更具体地说，扣除最低朗道通道后，其余通道的格林函数在阱区内仍以三维短程项 $m/(\hbar^2|\mathbf r-\mathbf r'|)$ 为尺度，距离达到 $a_H$ 的贡献量级为 $m/(\hbar^2a_H)$。在尺度为 $a$ 的阱内再插入一次 $U$，给首阶势带来的相对修正量级为 $m|U|a^2/\hbar^2$。
+
+### 求一维浅阱的束缚能
+
+令 $\varepsilon=-\hbar^2\kappa^2/(2m)$，其中 $\kappa>0$。算符 $-\partial_z^2+\kappa^2$ 的衰减格林函数为 $e^{-\kappa|z-z'|}/(2\kappa)$，所以
+
+$$
+\chi(z)=-\frac{m}{\hbar^2\kappa}
+\int_{-\infty}^{\infty}e^{-\kappa|z-z'|}
+\overline U(z')\chi(z')\,dz'.
+$$
+
+对于吸引势，基态可取为正。上式给出 $|\chi'|\leq\kappa\chi$，在波函数最大处还给出 $\kappa\leq (m/\hbar^2)\int|\overline U|\,dz$。由于 $\overline U$ 的深度至多与原阱同量级、纵向作用程约为 $a$，浅阱条件保证 $\kappa a\ll1$。因此在积分的主要区域内可用 $\chi(z')\simeq\chi(z)$ 和 $e^{-\kappa|z-z'|}\simeq1$。消去 $\chi(z)$ 得
+
+$$
+\kappa\simeq-\frac{m}{\hbar^2}\int_{-\infty}^{\infty}\overline U(z)\,dz.
+$$
+
+吸引势的积分为负，给出的 $\kappa$ 为正。于是该通道的能量为
+
+$$
+\boxed{
+E\simeq\frac{\hbar\omega_H}{2}
+-\frac{m}{2\hbar^2}
+\left[
+\int_{-\infty}^{\infty}dz\int_0^\infty
+U\!\left(\sqrt{z^2+\rho^2}\right)
+\frac{e^{-\rho^2/(2a_H^2)}}{a_H^2}\,\rho\,d\rho
+\right]^2
+}.
+$$
+
+### 比较最低朗道能级中的各个通道
+
+最低朗道能级还有其他轴向轨道角动量态。以 $k=|L_z|/\hbar=0,1,2,\ldots$ 标记这些通道，令 $t=\rho^2/(2a_H^2)$，则其归一化径向概率为 $e^{-t}t^k\,dt/k!$。轴对称势保持各通道独立，每个通道都可按上式求能移，只需改用相应的径向概率。最低能量来自 $\int\overline U_k(z)\,dz$ 最负的通道。
+
+对于通常的中心浅阱，即 $U(r)\leq0$ 且随 $r$ 单调上升到零，最低态在 $k=0$ 通道。因为 $k$ 每增加一，径向变量 $t$ 的分布就等价于再加一个正的指数分布变量，而 $U(\sqrt{z^2+2a_H^2t})$ 随 $t$ 上升。对每个 $z$，$k=0$ 的平均势因而最低。若题设中的势阱容许任意非单调的径向形状，则应使用上述通道比较。比如对集中在半径 $r_0$ 附近的薄球壳吸引势，令 $x=r_0^2/(2a_H^2)$。横向概率密度在球壳上的角平均，除去各通道共有的因子，为
+
+$$
+\frac{1}{2xk!}\int_0^x
+\frac{e^{-t}t^k}{\sqrt{1-t/x}}\,dt
+=\frac{1}{2x}\left[1+\frac{k+1}{2x}+O(x^{-2})\right]
+\qquad (x\gg1,\ k\ \text{固定}),
+$$
+
+此时 $k=1$ 通道的吸引就比 $k=0$ 更强。
+
+### 弱场和强场极限
+
+对通常的中心浅阱，弱场 $a_H\gg a$ 时，阱内可取 $R_{00}^2\simeq a_H^{-2}$。利用 $dV=2\pi\rho\,d\rho\,dz$ 和 $a_H^2=\hbar c/(eH)$，得到
+
+$$
+\boxed{
+\varepsilon\simeq-\frac{m e^2 H^2}{8\pi^2\hbar^4c^2}
+\left(\int U(r)\,dV\right)^2
+},
+\qquad
+\int U(r)\,dV=4\pi\int_0^\infty U(r)r^2\,dr.
+$$
+
+强场极限要求 $a_H\ll a$。横向概率集中在 $\rho\sim a_H$，因此可在主阶取 $U(\sqrt{z^2+\rho^2})\simeq U(|z|)$，再用径向归一化条件得到
+
+$$
+\boxed{
+\varepsilon\simeq-\frac{2m}{\hbar^2}
+\left(\int_0^\infty U(z)\,dz\right)^2
+}.
+$$
+
+仅有 $a_H<a$ 时仍可使用横向平均的积分式。若以 $U_0$ 表示典型阱深，令 $g=mU_0a^2/\hbar^2\ll1$，则弱场和强场下的 $|\varepsilon|/(\hbar\omega_H)$ 分别为 $g^2(a/a_H)^2$ 和 $g^2(a_H/a)^2$ 的量级。这里应比较束缚能的绝对值 $|\varepsilon|$。若计入非相对论自旋塞曼项，最低自旋分支的能量还要加上 $-\hbar\omega_H/2$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The condition stated for the field $U(r)$ ensures (in the absence of the magnetic field) that perturbation theory is applicable to it, and there are no bound states in the well (§45). When the magnetic field also is present, $U(r)$ can be regarded as a perturbation only for the motion in the plane transverse to $\mathbf{H}$ , the (discrete) nature of the energy spectrum of this motion is unaltered when $U$ is applied. The nature of the motion in the direction of $\mathbf{H}$ is altered, however, becoming (as we shall see) finite instead of infinite, i.e. the spectrum becomes discrete instead of continuous. Thus for this motion the field of the well cannot be treated by perturbation theory.
+
+Accordingly, when the variables are separated in Schrödinger's equation (equation (1) of Problem 1, with the added term $U\psi$ on the left), the radial functions $R(\rho)$ are taken in the previous form (2); the lowest level corresponds to the values $n_{p}=m=0$ of the quantum numbers. Substituting in Schrödinger's equation $\psi=R_{\mathrm{ee}}(\rho)\chi(z)$ , multiplying by $R_{\mathrm{ee}}(\rho)$ and integrating over $\rho d\rho$ , we obtain for $\chi(z)$ the equation
+
+$$
+- \frac {h ^ {2}}{2 m} x ^ {\prime \prime} + \bar {C} (z) _ {X} = \epsilon_ {X},\tag{3}
+$$
+
+where $\epsilon = E - \frac{1}{2}\hbar\omega,$
+
+$$
+\bar {U} (z) = \int_ {0} ^ {\infty} L (\sqrt {(z ^ {2} + \rho^ {2})}) R _ {0 0} ^ {2} (\rho) \rho d \rho .
+$$
+
+and $m$ is again the mass of the particle. This equation has the same form as Schrödinger's equation for one-dimensional motion in a potential well $U(z)$ , with $\epsilon$ the energy of this motion. We can therefore simply use the result of §45, Problem 1, according to which the discrete level is
+
+$$
+\begin{array}{r l} \epsilon = & - \frac {m}{2 h ^ {2}} \left[ \int_ {- \infty} ^ {\infty} \bar {U} (z) d z \right] ^ {2} \\ = & \frac {m}{2 h ^ {2}} \left[ \int_ {- \infty} ^ {\infty} \int_ {0} ^ {\infty} U (\nu (z ^ {2} + \rho^ {2})) R _ {0 0} ^ {2} (\rho) \rho d \rho d z \right] ^ {2}. \end{array}\tag{4}
+$$
+
+The wave function $R_{\infty}(\rho)$ is damped at distances $\rho \sim a_H$ . If the magnetic field is so weak that $a_H \gg a$ , the integral over $\rho$ is governed by the range $\rho \leqslant a$ , in which we can take $R_{\infty}(\rho) \approx R_{\infty}(0) = 1 / a_H$ . Then
+
+$$
+\epsilon = - \frac {m e ^ {2} H ^ {2}}{8 \pi^ {2} \hbar^ {4} \epsilon^ {2}} \left(\int U (r) d I ^ {\prime}\right) ^ {2};\tag{5}
+$$
+
+here $dV = 2\pi\rho \, d\rho \, dz \to 4\pi r^{2} dr$ . In the opposite case of a strong magnetic field, when $a_{H} \ll a$ , the integral in (4) is governed by the range $\rho \leq a_{H}$ , in which we can put $U(\sqrt{(z^{2} + \rho^{2})}) \approx U(z)$ . Then the integral over $\rho$ reduces to the normalization integral of the function $R_{00}$ and is equal to unity, so that
+
+$$
+\epsilon = - \frac {2 m}{\hbar^ {2}} \left(\int_ {0} ^ {\sigma} U (z) d z\right) ^ {2}.\tag{6}
+$$
+
+In either case, an estimate of the integral shows that $\epsilon \ll \hbar \omega_{H}$ .
+
+[Source: Quantum Mechanics, §112, Problem 2, English PDF pp. 475–476.]
+
+---

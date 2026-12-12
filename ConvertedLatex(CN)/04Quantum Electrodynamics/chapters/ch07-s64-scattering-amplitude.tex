@@ -1,0 +1,129 @@
+\setcounter{section}{63}\section{散射振幅}\label{sec:64}
+
+% Source PDF p. 264
+碰撞问题的一般提法是: 对给定的系统初态 (一组自由粒子), 求各种可能的终态 (另一组自由粒子) 的概率. 如果用符号 \(\left|i\right\rangle\) 标记初态, 碰撞结果可写成如下叠加:
+\begin{equation*}\archiveformula{\sum_{f} | f \rangle \langle f | S | i \rangle ,}\tag{64.1}\label{eq:64.1}\end{equation*}
+其中的求和对各种可能的终态 \(|f\rangle\) 进行. 这个展开式的系数 \(\langle f|S|i\rangle\) (更简单地写成 \(S_{fi}\) ) 组成散射矩阵或 \(S\) 矩阵\footnote{源自英文 Scattering 或德文 Streuung.}, 其平方 \(|S_{fi}|^2\) 就是跃迁到状态 \(|f\rangle\) 的概率.
+
+只要粒子之间没有相互作用, 系统的态就不会改变, 这种情况相当于单位 S 矩阵 (无散射情形). 在任何情形下, 总可以方便地把单位矩阵分离出来, 将散射矩阵写成如下形式:
+\begin{equation*}\archiveformula{S_{f i} = \delta_{f i} + \mathrm{i} (2 \pi)^{4} \delta^{(4)} (P_{f} - P_{i}) T_{f i},}\tag{64.2}\label{eq:64.2}\end{equation*}
+其中 \(T_{fi}\) 为另一矩阵. 在第二项中分出了一个表达四维动量守恒定律的四维 \(\delta\) 函数 \((P_i\) 和 \(P_f\) 分别为初态和终态中所有粒子的四维动量之和), 其余因子则是为以后方便而引入的. 在非对角矩阵元中, \eqref{eq:64.2} 式的第一项不再出现, 因而对于 \(i \to f\) 跃迁, \(S\) 矩阵元和 \(T\) 矩阵元之间有如下关系:
+\begin{equation*}\archiveformula{S_{f i} = \mathrm{i} (2 \pi)^{4} \delta^{(4)} (P_{f} - P_{i}) T_{f i}.}\tag{64.3}\label{eq:64.3}\end{equation*}
+
+% Source PDF p. 265
+分出 \(\delta\) 函数后剩下的矩阵元 \(T_{fi}\) 称为散射振幅.
+
+当取模 \(|S_{fi}|\) 的平方时会出现 \(\delta\) 函数的平方, 这可以做如下解释: \(\delta\) 函数来自积分
+\begin{equation*}\archiveformula{\delta^{(4)} (P_{f} - P_{i}) = \frac{1}{(2 \pi)^{4}} \int \mathrm{e}^{\mathrm{i} (P_{f} - P_{i}) x} \mathrm{d}^{4} x.}\tag{64.4}\label{eq:64.4}\end{equation*}
+
+如果对 \(P_{f} = P_{i}\) 计算另一个同样的积分 (由于已经有了一个 \(\delta\) 函数), 且积分遍及某个很大但又有限的体积 \(V\) 和时间间隔 \(t\), 我们将得到 \(Vt / (2\pi)^{4}\) 的结果.①于是, 我们可以写出
+\begin{equation*}\archiveformula{\left| S_{f i} \right|^{2} = (2 \pi)^{4} \delta^{(4)} \left(P_{f} - P_{i}\right) \left| T_{f i} \right|^{2} V t.}\end{equation*}
+
+此式除以 \(t\) ，就得到单位时间的跃迁概率
+\begin{equation*}\archiveformula{w_{i \rightarrow f} = (2 \pi)^{4} \delta^{(4)} (P_{f} - P_{i}) | T_{f i} |^{2} V.}\tag{64.5}\label{eq:64.5}\end{equation*}
+
+每个 (初态和终态的) 自由粒子都用其自己的波函数——振幅为 \(u\) 的平面波——描述 (对于电子 \(u\) 为双旋量; 对于光子则为四维矢量; 等等). 散射振幅 \(T_{fi}\) 的结构为如下形式
+\begin{equation*}\archiveformula{T_{f i} = u_{1}^{*} u_{2}^{*} \dots Q u_{1} u_{2} \dots ,}\tag{64.6}\label{eq:64.6}\end{equation*}
+其中左边为终态粒子波函数的振幅, 右边为初态粒子波函数的振幅; Q 为某个矩阵 (它与所有粒子波函数振幅的分量的下标相关).
+
+最重要的情形是初态只有一个粒子或两个粒子的情形. 第一种情形为衰变, 第二种情形则为两个粒子的碰撞.
+
+先研究一个粒子衰变成任意个动量为 \(p_{a}^{\prime}\) (在动量空间体积元 \(\Pi d^{3}p_{a}^{\prime}\) 中) 的粒子的情形; 其中下标 a 为终态粒子编号, 因此 \(\sum p_{a}^{\prime} = P_{f}\). 在这个体积元且在归一化体积 \(V^{②}\) 中的状态数为
+\begin{equation*}\archiveformula{\prod_{a} \frac{V \mathrm{d}^{3} p_{a}^{\prime}}{(2 \pi)^{3}}.}\end{equation*}
+
+表示式 \eqref{eq:64.5} 必须乘以此量得到:
+\begin{equation*}\archiveformula{\mathrm{d} \omega = (2 \pi)^{4} \delta^{(4)} (P_{f} - P_{i}) | T_{f i} |^{2} V \prod_{a} \frac{V \mathrm{d}^{3} p_{a}^{\prime}}{(2 \pi)^{3}}.}\tag{64.7}\label{eq:64.7}\end{equation*}
+
+① 这一点可以用另一种方法来证明: 首先在有限范围内计算 \eqref{eq:64.4} 式中每一个坐标的积分, 然后利用第三卷的 (42.4) 式, 取其趋于无限大时的极限:
+\begin{equation*}\archiveformula{\lim_{\xi \rightarrow \infty} \frac{\sin^{2} \alpha \xi}{\xi \alpha^{2}} = \pi \delta(\alpha).}\end{equation*}
+
+\archivenote{② 为使计算更直观起见, 在本节中我们不假设归一化体积等于1.}
+
+% Source PDF p. 266
+计算矩阵元时用到的所有粒子的波函数, 都应该归一化为 “体积 V 中有一个粒子”. 对于电子, 这就是平面波 \eqref{eq:23.1}; 对于自旋为 1 的粒子, 就是 \eqref{eq:14.12} 式; 对于光子则为 \eqref{eq:4.3} 式. 所有这些函数都含有因子 \(1/\sqrt{2\varepsilon V}\), \(\varepsilon\) 为一个粒子的能量. 但是, 为以后计算方便, 在粒子的波函数中都不写出这个因子, 而将其包含在概率的表示式中. 于是, 电子平面波为
+\begin{equation*}\archiveformula{\psi = u \mathrm{e}^{- \mathrm{i} p x}, \quad \overline{{u}} u = 2 m,}\tag{64.8}\label{eq:64.8}\end{equation*}
+
+光子波函数为
+\begin{equation*}\archiveformula{A = \sqrt{4 \pi} e \mathrm{e}^{- \mathrm{i} k x}, \quad e e^{*} = - 1, \quad e k = 0.}\tag{64.9}\label{eq:64.9}\end{equation*}
+
+用这些函数计算的散射振幅用 \(M_{fi}\) 表示 (以便和 \(T_{fi}\) 区别). 很明显,
+\begin{equation*}\archiveformula{T_{f i} = \frac{M_{f i}}{(2 \varepsilon_{1} V \cdots 2 \varepsilon_{1}^{\prime} V \cdots)^{1 / 2}};}\tag{64.10}\label{eq:64.10}\end{equation*}
+
+对每一个初态或终态粒子, 分母中都有一个因子 \(\sqrt{2\varepsilon V}\). 特别是, 我们可以将 \eqref{eq:64.7} 式的衰变概率写成
+\begin{equation*}\archiveformula{\mathrm{d} w = (2 \pi)^{4} \delta^{(4)} (P_{f} - P_{i}) | M_{f i} |^{2} \frac{1}{2 \varepsilon} \prod_{a} \frac{\mathrm{d}^{3} p_{a}^{\prime}}{(2 \pi)^{3} 2 \varepsilon_{a}^{\prime}},}\tag{64.11}\label{eq:64.11}\end{equation*}
+其中 \(\varepsilon\) 为衰变粒子的能量; 如我们所期待的, 归一化体积在此公式中不再出现. ①
+
+如果衰变产生两个粒子 (动量为 \(p_{1}^{\prime}, p_{2}^{\prime}\) ，能量为 \(\varepsilon_{1}^{\prime},\allowbreak \varepsilon_{2}^{\prime}\) )，\eqref{eq:64.11} 式可以通过消去 \(\delta\) 函数得到更确定的形式。在衰变粒子的静止参考系中， \(p_{1}^{\prime} = -p_{2}^{\prime} \equiv p^{\prime},\allowbreak \varepsilon_{1}^{\prime} + \varepsilon_{2}^{\prime} = m\) 。我们有
+\begin{equation*}\archiveformula{\mathrm{d} w = \frac{1}{(2 \pi)^{2}} | M_{f i} |^{2} \frac{1}{2 m} \frac{1}{4 \varepsilon_{1}^{\prime} \varepsilon_{2}^{\prime}} \delta(\pmb {p}_{1}^{\prime} + \pmb {p}_{2}^{\prime}) \delta(\varepsilon_{1}^{\prime} + \varepsilon_{2}^{\prime} - m) \mathrm{d}^{3} p_{1}^{\prime} \mathrm{d}^{3} p_{2}^{\prime}.}\end{equation*}
+
+第一个 \(\delta\) 函数在对 \(\mathrm{d}^3 p_2'\) 积分时消去; 微分 \(\mathrm{d}^3 p_1'\) 可改写成
+\begin{equation*}\archiveformula{\mathrm{d}^{3} p^{\prime} = \boldsymbol{p}^{\prime 2} \mathrm{d} | \boldsymbol{p}^{\prime} | \mathrm{d} o = | \boldsymbol{p}^{\prime} | \mathrm{d} o \frac{\varepsilon_{1}^{\prime} \varepsilon_{2}^{\prime} \mathrm{d} (\varepsilon_{1}^{\prime} + \varepsilon_{2}^{\prime})}{\varepsilon_{1}^{\prime} + \varepsilon_{2}^{\prime}}}\tag{64.12}\label{eq:64.12}\end{equation*}
+
+这个公式的正确性很容易从 \(\varepsilon_1^{\prime 2} - m_1^{\prime 2} = \varepsilon_2^{\prime 2} - m_2^{\prime 2} = p^{\prime 2}\) 看出. 对 \(\mathrm{d}(\varepsilon_1^{\prime 2} + \varepsilon_2^{\prime 2})\) 积分消去第二个 \(\delta\) 函数, 我们得到
+\begin{equation*}\archiveformula{\mathrm{d} w = \frac{1}{32 \pi^{2} m^{2}} | M_{f i} |^{2} | \pmb {p}^{\prime} | \mathrm{d} o^{\prime}.}\tag{64.13}\label{eq:64.13}\end{equation*}
+
+① 如果终态粒子中有 \(N\) 个是全同的, 为求总概率, 对它们的动量积分时应该引入因子 \(1 / N!\); 这个因子考虑了仅仅用粒子的交换来区别的态的全同性.
+
+% Source PDF p. 267
+现在我们来研究动量为 \(p_{1}, p_{2}\) 能量为 \(\varepsilon_{1}, \varepsilon_{2}\) 的两个粒子的碰撞, 碰撞的结果, 它们变成动量为 \(p_{a}^{\prime}\) 的一组任意数目的粒子. 代替 \eqref{eq:64.11} 式, 现在我们有
+\begin{equation*}\archiveformula{\mathrm{d} w = (2 \pi)^{4} \delta^{(4)} (P_{f} - P_{i}) | M_{f i} |^{2} \frac{1}{4 \varepsilon_{1} \varepsilon_{2} V} \prod_{a} \frac{\mathrm{d}^{3} p_{a}^{\prime}}{(2 \pi)^{3} 2 \varepsilon_{a}^{\prime}}.}\end{equation*}
+
+然而, 在此情形下我们感兴趣的量不是概率, 而是截面 \(d\sigma\). 对洛伦兹变换不变的截面可由 \(d\omega\) 除以量
+\begin{equation*}\archiveformula{j = \frac{I}{V \varepsilon_{1} \varepsilon_{2}}}\tag{64.14}\label{eq:64.14}\end{equation*}
+
+得到, 其中 I 表示四维标量
+\begin{equation*}\archiveformula{I = \sqrt{(p_{1} p_{2})^{2} - m_{1}^{2} m_{2}^{2}}}\tag{64.15}\label{eq:64.15}\end{equation*}
+
+(参见第二卷 §12). ① 在质心坐标系中 \((p_{1} = -p_{2} \equiv p)\),
+\begin{equation*}\archiveformula{I = | \pmb {p} | (\varepsilon_{1} + \varepsilon_{2}),}\tag{64.16}\label{eq:64.16}\end{equation*}
+
+因此
+\begin{equation*}\archiveformula{j = \frac{| \boldsymbol{p} |}{V} \left(\frac{1}{\varepsilon_{1}} + \frac{1}{\varepsilon_{2}}\right) = \frac{v_{1} + v_{2}}{V},}\tag{64.17}\label{eq:64.17}\end{equation*}
+
+这和碰撞粒子流密度的通常定义相同 \((v_{1}, v_{2}\) 为碰撞粒子的速度②). 这样一来, 我们就得到截面公式
+\begin{equation*}\archiveformula{\mathrm{d} \sigma = (2 \pi)^{4} \delta^{(4)} (P_{f} - P_{i}) | M_{f i} |^{2} \frac{1}{4 I} \prod_{a} \frac{\mathrm{d}^{3} p_{a}^{\prime}}{(2 \pi)^{3} 2 \varepsilon_{a}^{\prime}}.}\tag{64.18}\label{eq:64.18}\end{equation*}
+
+在终态也只有两个粒子的情形下, 由上式消去 \(\delta\) 函数, 可以将其写成最终形式. 我们在质心坐标系中研究这个过程. 设 \(\varepsilon = \varepsilon_1 + \varepsilon_2 = \varepsilon_1' + \varepsilon_2'\) 为总能量, \(p_1 = -p_2 \equiv p\) 与 \(p_1' = -p_2' \equiv p'\) 为初态动量与终态动量. 如同推导 \eqref{eq:64.13} 式那样消去 \(\delta\) 函数, 我们就得到结果为
+\begin{equation*}\archiveformula{\mathrm{d} \sigma = \frac{1}{64 \pi^{2}} | M_{f i} |^{2} \frac{| \boldsymbol{p}^{\prime} |}{| \boldsymbol{p} | \varepsilon^{2}} \mathrm{d} o^{\prime}}\tag{64.19}\label{eq:64.19}\end{equation*}
+
+①为今后引用方便, \(I\) 也可写成另一种形式:
+\begin{equation*}\archiveformula{I^{2} = 1 / 4 [ s - (m_{1} + m_{2})^{2} ] [ s - (m_{1} - m_{2})^{2} ],}\tag{64.15a}\label{eq:64.15a}\end{equation*}
+其中 \(s = (p_{1} + p_{2})^{2}\)
+
+② 在任意参考系中，
+\begin{equation*}\archiveformula{j = (1 / V) \sqrt{(\boldsymbol{v}_{1} - \boldsymbol{v}_{2})^{2} - (\boldsymbol{v}_{1} \times \boldsymbol{v}_{2})^{2}}.}\end{equation*}
+
+此式可化为 \(v_{1}\) 和 \(v_{2}\) 平行情形下的一般的流密度: \(j = |v_{1} - v_{2}| / V\).
+
+% Source PDF p. 268
+(在弹性散射的特殊情形, 碰撞中粒子的性质不变: \(|p'| = |p|\) ).
+
+这个公式还可以通过引入如下不变量改写成另一种形式:
+\begin{equation*}\archiveformula{\begin{array}{r} t \equiv (p_{1} - p_{1}^{\prime})^{2} = m_{1}^{2} + m_{1}^{\prime 2} - 2 (p_{1} p_{1}^{\prime}) \\ = m_{1}^{2} + m_{1}^{\prime 2} - 2 \varepsilon_{1} \varepsilon_{1}^{\prime} + 2 | \pmb {p}_{1} | | \pmb {p}_{1}^{\prime} | \cos \theta , \end{array}}\tag{64.20}\label{eq:64.20}\end{equation*}
+其中 \(\theta\) 为 \(p_1\) 和 \(p_1'\) 之间的夹角. 在质心坐标系中, 动量 \(|p_1| \equiv |p|\) 和 \(|p_1'| \equiv |p'|\) 仅由总能量 \(\varepsilon\) 决定, 并且当给定 \(\varepsilon\) 后, 我们有
+\begin{equation*}\archiveformula{\mathrm{d} t = 2 | \pmb {p} | | \pmb {p}^{\prime} | \mathrm{d} \cos \theta .}\tag{64.21}\label{eq:64.21}\end{equation*}
+
+因此, 在 \eqref{eq:64.19} 式中可作代换,
+\begin{equation*}\archiveformula{\mathrm{d} o^{\prime} = - \mathrm{d} \varphi \mathrm{d} \cos \theta = \frac{\mathrm{d} \varphi \mathrm{d} (- t)}{2 | p | | p^{\prime} |},}\end{equation*}
+其中 \(\varphi\) 为 \(p_{1}^{\prime}\) 对 \(p_{1}\) 的方位角\footnote{在此类情形中, 微分的正负号是显而易见的. 为简洁计, 我们将把 \(\mathrm{d}(-t)\) 简写成 \(\mathrm{dt}\), 等等.}. 于是,
+\begin{equation*}\archiveformula{\mathrm{d} \sigma = \frac{1}{64 \pi} | M_{f i} |^{2} \frac{\mathrm{d} t}{I^{2}} \frac{\mathrm{d} \varphi}{2 \pi}}\tag{64.22}\label{eq:64.22}\end{equation*}
+其中 \(I\) 为不变量 \eqref{eq:64.16}. 方位角 \(\varphi\) 以及截面 \eqref{eq:64.22} 在不改变粒子相对运动方向的洛伦兹变换下是不变的. 如果截面不依赖于方位角, \eqref{eq:64.22} 式将取特别简单的形式:
+\begin{equation*}\archiveformula{\mathrm{d} \sigma = \frac{1}{64 \pi} | M_{f i} |^{2} \frac{\mathrm{d} t}{I^{2}}.}\tag{64.23}\label{eq:64.23}\end{equation*}
+
+如果有一个碰撞粒子非常重 (其状态不因碰撞而改变), 那么它在碰撞过程中所起的作用就是一个不动的恒定场源, 另一个粒子就在这个场中被散射. 由于在恒定场中系统的能量 (不是动量) 守恒, 当散射过程可以这样处理时, 就可将 \(S\) 矩阵元写成:
+\begin{equation*}\archiveformula{S_{f i} = \mathrm{i} \cdot 2 \pi \delta(E_{f} - E_{i}) T_{f i}.}\tag{64.24}\label{eq:64.24}\end{equation*}
+
+在 \(|S_{fi}|^2\) 的表示式中，一维 \(\delta\) 函数的平方必须理解为
+\begin{equation*}\archiveformula{[ \delta(E_{f} - E_{i}) ]^{2} \rightarrow \frac{1}{2 \pi} \delta(E_{f} - E_{i}) t.}\end{equation*}
+
+然后 (如同推导 \eqref{eq:64.11} 式那样) 将 \(T_{fi}\) 换成 \(M_{fi}\), 就得到在恒定场中一个粒子被散射并在终态产生一定数目其它粒子的过程的概率:
+\begin{equation*}\archiveformula{\mathrm{d} w = 2 \pi \delta(E_{f} - \varepsilon) | M_{f i} |^{2} \frac{1}{2 \varepsilon V} \prod_{a} \frac{\mathrm{d}^{3} p_{a}^{\prime}}{(2 \pi)^{3} 2 \varepsilon_{a}^{\prime}}.}\end{equation*}
+% Source PDF p. 269
+这里, \(\varepsilon (= E_i)\) 仍为初态粒子的能量. \(\pmb{p}_a^\prime\) 与 \(\varepsilon_a^\prime\) 为终态粒子的动量与能量. 散射截面由 \(\mathrm{d}w\) 除以流密度 \(j = v / V\) 得到, \(v = |\pmb{p}| / \varepsilon\) 为散射粒子的速度. 最后, 从结果中消去归一化体积, 我们得到
+\begin{equation*}\archiveformula{\mathrm{d} \sigma = 2 \pi \delta(E_{f} - \varepsilon) | M_{f i} |^{2} \frac{1}{2 | \boldsymbol{p} |} \prod_{a} \frac{\mathrm{d}^{3} p_{a}^{\prime}}{(2 \pi)^{3} 2 \varepsilon_{a}^{\prime}}.}\tag{64.25}\label{eq:64.25}\end{equation*}
+
+在弹性散射的特殊情形下, 终态只有一个粒子, 且具有相同的动量 (数值上) 和相同的能量. 进行代换 \(\mathrm{d}^3 p' \to {p'}^2 \mathrm{d}|p'| \mathrm{d}o' = |p'| \varepsilon' \mathrm{d}\varepsilon' \mathrm{d}o'\), 并对 \(\mathrm{d}\varepsilon'\) 积分消去 \(\delta(\varepsilon' - \varepsilon)\), 我们得到截面
+\begin{equation*}\archiveformula{\mathrm{d} \sigma = \frac{1}{16 \pi^{2}} | M_{f i} |^{2} \mathrm{d} o^{\prime}.}\tag{64.26}\label{eq:64.26}\end{equation*}
+
+最后, 如果外场依赖于时间 (譬如说, 作给定运动的粒子系的场), \(S\) 矩阵中也就没有能量的 \(\delta\) 函数. 这时, \(S_{fi} = \mathrm{i}T_{fi}\), 将 \(T_{fi}\) 按 \eqref{eq:64.10} 式换成 \(M_{fi}\) 后, 场产生给定的一组粒子 (例如说) 过程的概率为
+\begin{equation*}\archiveformula{\mathrm{d} w = | M_{f i} |^{2} \prod_{a} \frac{\mathrm{d}^{3} p_{a}^{\prime}}{(2 \pi)^{3} 2 \varepsilon_{a}^{\prime}}.}\tag{64.27}\label{eq:64.27}\end{equation*}

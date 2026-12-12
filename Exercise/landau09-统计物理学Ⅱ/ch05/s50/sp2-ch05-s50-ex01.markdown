@@ -1,0 +1,53 @@
+## 题面
+
+> [中文第 9 卷 · §50 · 第 1 题 · 原书 PDF 第 207 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch05-ex-s50-problems.tex) / [英文第 9 卷 · §50 · 第 1 题 · 原书 PDF 第 217 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch05-ex-s50-problems.tex)
+
+一电路由电阻 $R$ 和带有隧道结的超导体串联而成，电路中施加电动势 $V_0$。写出电路中的电流方程。在 $V_0$ 足够小时，忽略超导体中的正常电流。
+
+## 解答
+
+### 解题思路
+
+串联电阻上的电压降由瞬时电流决定，结上的电压降则由相位差的变化率决定。把它们代入回路电压方程，再用约瑟夫森电流与相位差的关系，就得到一个闭合方程。
+
+### 电流的相位演化方程
+
+设 $\Phi_{21}$ 为结两端的超导相位差，$J_m$ 为结的临界电流。采用使结上电压降 $V_{21}$ 与 $\dot\Phi_{21}$ 同号的约定，两条约瑟夫森关系为
+
+$$
+J=J_m\sin\Phi_{21},
+\qquad
+V_{21}=\frac{\hbar}{2|e|}\frac{\mathrm d\Phi_{21}}{\mathrm dt}.
+$$
+
+回路中 $V_0=RJ+V_{21}$，因此决定瞬时电流 $J(t)$ 的方程为
+
+$$
+\boxed{
+\frac{\hbar}{2|e|}
+\frac{\mathrm d\Phi_{21}}{\mathrm dt}
+=V_0-RJ_m\sin\Phi_{21},
+\qquad
+J(t)=J_m\sin\Phi_{21}(t).
+}
+$$
+
+恒定电动势下，若 $|V_0|\le RJ_m$，方程允许相位恒定的解，此时 $J=V_0/R$。若 $|V_0|>RJ_m$，相位持续转动，电流随之周期变化。由于电阻上的电压降随瞬时电流变化，相位转速也随时间变化，因此这种周期电流一般具有非正弦波形。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The total voltage drop in the circuit is $V_{0} = RJ + V_{21}$ , where J is the current in the circuit and $V_{21}$ the potential difference across the contact. $^{\dagger}$ Substituting $J = J_{m} \sin \Phi_{21}$ ,
+
+$^{\dagger}$ We neglect the normal current in the superconductor, which is small if $V_{0}$ is small.
+
+and $V_{21}$ from (50.6), we find
+
+$$
+\frac {\hbar}{2 | e _ {i} |} \frac {\partial \Phi_ {2 1}}{\partial t} = V _ {0} - R J _ {m} \sin \Phi_ {2 1}.
+$$
+
+The variable current described by this equation is not sinusoidal.
+
+---

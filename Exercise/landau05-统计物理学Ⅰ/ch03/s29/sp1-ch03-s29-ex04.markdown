@@ -1,0 +1,53 @@
+## 题面
+
+> [中文第 5 卷 · §29 · 第 4 题 · 原书 PDF 第 89 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch03-ex-s29-problems.tex) / [英文第 5 卷 · §29 · 第 4 题 · 原书 PDF 第 104 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch03-ex-s29-problems.tex)
+
+设质量为 $m$ 的原子处于热平衡，其速度服从三维麦克斯韦分布。求原子动能 $\varepsilon=mv^2/2$ 的概率分布。取 $k_{\mathrm B}=1$。
+
+## 解答
+
+### 解题思路
+
+动能是速率 $v\ge 0$ 的单调函数。把速率分布中的 $v$ 换成 $\varepsilon$ 时，同时把区间宽度 $\mathrm dv$ 换成对应的能量区间宽度。
+
+### 将速率分布变换为动能分布
+
+三维麦克斯韦速率分布为
+
+$$
+\mathrm dw_v=
+4\pi\left(\frac{m}{2\pi T}\right)^{3/2}
+e^{-mv^2/(2T)}v^2\,\mathrm dv.
+$$
+
+由 $\varepsilon=mv^2/2$ 得 $\mathrm d\varepsilon=mv\,\mathrm dv$，所以
+
+$$
+v^2\,\mathrm dv=\frac{v}{m}\,\mathrm d\varepsilon
+=\frac{\sqrt{2\varepsilon}}{m^{3/2}}\,\mathrm d\varepsilon.
+$$
+
+代入速率分布，质量因子抵消，得到
+
+$$
+\boxed{
+\mathrm dw_\varepsilon
+=\frac{2}{\sqrt\pi\,T^{3/2}}\sqrt{\varepsilon}\,
+e^{-\varepsilon/T}\,\mathrm d\varepsilon,
+\qquad \varepsilon\ge 0.
+}
+$$
+
+负能量处的密度为零。令 $x=\varepsilon/T$，对正能量区间积分得 $2\Gamma(3/2)/\sqrt\pi=1$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION.
+
+$$
+\mathrm{d} w _ {\varepsilon} = \frac {2}{\sqrt {(\pi T ^ {3})}} e ^ {- \varepsilon / T} \sqrt {\varepsilon} \mathrm{d} \varepsilon .
+$$
+
+---

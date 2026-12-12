@@ -1,0 +1,78 @@
+## 题面
+
+> [中文第 5 卷 · §112 · 第 9 题 · 原书 PDF 第 319 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch12-ex-s112-problems.tex) / [英文第 5 卷 · §112 · 第 9 题 · 原书 PDF 第 362 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch12-ex-s112-problems.tex)
+
+一根长度为 $l$、平衡张力为 $F$ 的弦两端固定，在温度为 $T$ 的经典热平衡下做小幅横向涨落。求弦上两个不同点的同一横向位移分量之乘积的平均值。取 $k_{\mathrm B}=1$。
+
+## 解答
+
+### 解题思路
+
+固定两点的横向位移后，弦的最小功由三段直线的伸长共同决定。中间一段的伸长含有两个位移的乘积，所以要对整个二次型求逆，才能得到两点的协方差。
+
+### 两点位移的联合分布
+
+从同一固定端量起，令 $0<x_1<x_2<l$，两点的横向位移分别为 $y_1,y_2$。记三段平衡长度为
+
+$$
+a=x_1,\qquad b=x_2-x_1,\qquad c=l-x_2,
+\qquad a+b+c=l.
+$$
+
+给定 $y_1,y_2$ 时，最短弦形依次连接 $(0,0)$、$(x_1,y_1)$、$(x_2,y_2)$ 和 $(l,0)$。一段水平跨度为 $d$、端点高差为 $\delta y$ 的弦，在小斜率下增加的长度为 $(\delta y)^2/(2d)$。因而三段的最小功之和为
+
+$$
+R_{\min}=\frac F2
+\left(\frac{y_1^2}{a}+\frac{(y_2-y_1)^2}{b}+\frac{y_2^2}{c}\right).
+$$
+
+在每一段上，折线的斜率为常数，附加形变在该段的两端为零，所以二者在二次形变能中的交叉项为零。对附加形变积分后，$y_1,y_2$ 的联合分布正比于 $\exp[-R_{\min}/T]$。
+
+### 求协方差
+
+将最小功写成 $R_{\min}=\tfrac F2\boldsymbol y^{\mathsf T}M\boldsymbol y$，其中 $\boldsymbol y=(y_1,y_2)^{\mathsf T}$，则
+
+$$
+M=
+\begin{pmatrix}
+\dfrac1a+\dfrac1b & -\dfrac1b\\[4pt]
+-\dfrac1b & \dfrac1b+\dfrac1c
+\end{pmatrix}.
+$$
+
+这是均值为零的高斯分布，协方差矩阵为 $(T/F)M^{-1}$。矩阵的行列式与逆矩阵的非对角元分别为
+
+$$
+\det M
+=\frac1{ab}+\frac1{ac}+\frac1{bc}
+=\frac{l}{abc},
+\qquad
+(M^{-1})_{12}=\frac{1/b}{\det M}=\frac{ac}{l}.
+$$
+
+代回两点的位置，得到对任意次序均适用的结果
+
+$$
+\boxed{\langle y_1y_2\rangle
+=\frac{T}{Fl}\min(x_1,x_2)\bigl[l-\max(x_1,x_2)\bigr].}
+$$
+
+相关为正，因为两点同向移动可以减小中间弦段的高差。当两点并合时，结果化为单点方差 $Tx(l-x)/(Fl)$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. Let $y_{1}, y_{2}$ be the transverse movements of points at distances $x_{1}, x_{2}$ from one end of the string (with $x_{2} > x_{1}$ ). The equilibrium form for given $y_{1}, y_{2}$ consists of three straight segments, and the work is
+
+$$
+R _ {\min} = \frac {1}{2} F \left(y _ {1} ^ {2} \frac {x _ {2}}{x _ {1} (x _ {2} - x _ {1})} + y _ {2} ^ {2} \frac {l - x _ {1}}{(l - x _ {2}) (x _ {2} - x _ {1})} - 2 y _ {1} y _ {2} \frac {1}{x _ {2} - x _ {1}}\right);
+$$
+
+from formula (111.8) we then have
+
+$$
+\left\langle y _ {1} y _ {2} \right\rangle = (T / F l) x _ {1} (l - x _ {2}).
+$$
+
+---

@@ -1,0 +1,73 @@
+\setcounter{section}{18}\section{流密度}\label{sec:19}
+
+% Source PDF p. 63
+经典力学中, 一个粒子的速度 \(\pmb{v}\) 和其动量的关系为 \(p = mv\), 我们预料, 在量子力学中, 相应算符之间类似的关系式也能成立. 这一点不难证明, 只要根据算符对时间微商的一般公式\eqref{eq:9.2}, 算出算符 \(\hat{\pmb{v}} = \hat{\pmb{r}}\):
+\begin{equation*}\archiveformula{\hat{\boldsymbol{v}} = (\mathrm{i} / \hbar) (\hat{H} \boldsymbol{r} - \boldsymbol{r} \hat{H}).}\end{equation*}
+
+应用\eqref{eq:17.5}式的 \(\hat{H}\) 和\eqref{eq:16.5}式,便得
+\begin{equation*}\archiveformula{\hat{\boldsymbol{v}} = \hat{\boldsymbol{p}} / m.}\tag{19.1}\label{eq:19.1}\end{equation*}
+
+这个关系式,在速度与动量的本征值之间,以及这两个量在任一态中的平均值之间,显然都是成立的.
+
+一个粒子的速度和动量一样,不能和它的坐标同时具有定值.但是速度乘以无限短时间间隔 dt 后,等于 dt 时间内的粒子位移.故速度与坐标不能同时存在的含义为:如果粒子在某一时刻处于空间某一固定点,那么,该粒子即使在无限接近的随后时刻也不再具有确定的位置.
+
+\archivenote{① 这个论断对处于磁场中的系统来讲并不成立.}
+
+\archivenote{② 这里已经假定了势能 \(U\) 不显含时间: 该系统或则封闭或则处于(非磁场的)恒定外场中.}
+
+% Source PDF p. 64
+设 \(f(\pmb{r})\) 为粒子径矢量的一个函数, 我们来推导时间微商算符 \(\dot{f}\) 的一个有用表式. 注意 \(f\) 和 \(U(\pmb{r})\) 对易, 我们有
+\begin{equation*}\archiveformula{\hat{\dot{f}} = \left(\mathrm{i} / \hbar\right) \left(\hat{H} f - f \hat{H}\right) = \frac{\mathrm{i}}{2 m \hbar} (\hat{\pmb {p}}^{2} f - f \hat{\pmb {p}}^{2}),}\end{equation*}
+
+应用\eqref{eq:16.4}我们可以写出
+\begin{equation*}\archiveformula{\begin{array}{r} \hat{\pmb {p}}^{2} f = \hat{\pmb {p}} \cdot (f \hat{\pmb {p}} - \mathrm{i} \hbar \nabla f) \\ f \hat{\pmb {p}}^{2} = (\hat{\pmb {p}} f + \mathrm{i} \hbar \nabla f) \cdot \hat{\pmb {p}} \end{array}}\end{equation*}
+
+代入 \(\hat{\dot{f}}\) 的表式中，即得欲求的表式：
+\begin{equation*}\archiveformula{\hat{\dot{f}} = \frac{1}{2 m} (\hat{\boldsymbol{p}} \cdot \nabla f + \nabla f \cdot \hat{\boldsymbol{p}}).}\tag{19.2}\label{eq:19.2}\end{equation*}
+
+其次,我们来找加速度算符.得
+\begin{equation*}\archiveformula{\hat{\pmb {v}} = \frac{\mathrm{i}}{\hbar} (\hat{H} \hat{\pmb {v}} - \hat{\pmb {v}} \hat{H}) = \frac{\mathrm{i}}{m \hbar} (\hat{H} \hat{\pmb {p}} - \hat{\pmb {p}} \hat{H}) = \frac{\mathrm{i}}{m \hbar} (U \hat{\pmb {p}} - \hat{\pmb {p}} U)}\end{equation*}
+
+\([\hat{H}\) 中除 \(U(\pmb {r})\) 外所有各项都和 \(\hat{\pmb{p}}\) 对易].应用\eqref{eq:16.4}式，我们得
+\begin{equation*}\archiveformula{m \hat{\boldsymbol{v}} = - \nabla U.}\tag{19.3}\label{eq:19.3}\end{equation*}
+
+这个算符方程和经典力学中的运动方程(牛顿方程)具有完全相同的形式.
+
+\(\int |\Psi|^2 \mathrm{d}V\) 对某一有限体积 \(V\) 进行积分, 等于在该体积内发现粒子的概率. 现在来计算这种概率的时间微商. 我们有
+\begin{equation*}\archiveformula{\begin{array}{r l} \frac{\mathrm{d}}{\mathrm{d} t} \int_{V} | \symbf{\Psi} |^{2} \mathrm{d} V & = \int_{V} \left(\symbf{\Psi} \frac{\partial \symbf{\Psi}^{*}}{\partial t} + \symbf{\Psi}^{*} \frac{\partial \symbf{\Psi}}{\partial t}\right) \mathrm{d} V = \\ & = \frac{\mathrm{i}}{\hbar} \int_{V} (\symbf{\Psi} \hat{H}^{*} \symbf{\Psi}^{*} - \symbf{\Psi}^{*} \hat{H} \symbf{\Psi}) \mathrm{d} V. \end{array}}\end{equation*}
+
+用下式代入
+\begin{equation*}\archiveformula{\hat{H} = \hat{H}^{*} = - (\hbar^{2} / 2 m) \Delta + U (x, y, z),}\end{equation*}
+
+并应用下列恒等式
+\begin{equation*}\archiveformula{\Psi \Delta \Psi^{*} - \Psi^{*} \Delta \Psi = \operatorname{div} (\Psi \nabla \Psi^{*} - \Psi^{*} \nabla \Psi),}\end{equation*}
+可得
+\begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} \int_{V} | \symbf{\Psi} |^{2} \mathrm{d} V = - \int_{V} \operatorname{div} \boldsymbol{j} \mathrm{d} V,}\end{equation*}
+式中的 j 代表下列矢量\footnote{如把 \(\pmb{\Psi}\) 写成 \(|\Psi| \mathrm{e}^{\mathrm{i}\alpha}\), 则}
+\begin{equation*}\archiveformula{\boldsymbol{j} = \frac{\hbar}{m} | \symbf{\Psi} |^{2} \nabla \alpha}\tag{19.4a}\label{eq:19.4a}\end{equation*}
+% Source PDF p. 65
+\begin{equation*}\archiveformula{\boldsymbol{j} = \frac{\mathrm{i} \hbar}{2 m} (\symbf{\Psi} \nabla \symbf{\Psi}^{*} - \symbf{\Psi}^{*} \nabla \symbf{\Psi}) = \frac{1}{2 m} (\symbf{\Psi} \hat{\boldsymbol{p}}^{*} \symbf{\Psi}^{*} + \symbf{\Psi}^{*} \hat{\boldsymbol{p}} \symbf{\Psi})}\tag{19.4}\label{eq:19.4}\end{equation*}
+
+对 \(\operatorname{div} j\) 的积分可按高斯定理变换成为对封闭面 \(S\) (体积 \(V\) 的表面)的面积分：
+\begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} \int_{V} | \symbf{\Psi} |^{2} \mathrm{d} V = - \oint_{S} \boldsymbol{j} \cdot \mathrm{d} S.}\tag{19.5}\label{eq:19.5}\end{equation*}
+
+由上式可知矢量 \(j\) 可称为概率流密度矢量，或简称为流密度。这个矢量的面积分等于单位时间内粒子穿过该面积的概率。矢量 \(j\) 以及概率密度 \(|\Psi|^2\) 满足下列方程式：
+\begin{equation*}\archiveformula{\partial \mid \Psi \mid^{2} / \partial t + \operatorname{div} j = 0,}\tag{19.6}\label{eq:19.6}\end{equation*}
+
+这个方程和经典连续性方程相类似.
+
+自由运动的波函数[\eqref{eq:17.9}式的平面波]可以这样来归一化,使它所描述的粒子流具有单位流密度(每单位时间平均有一个粒子流过一单位截面).这样的波函数为
+\begin{equation*}\archiveformula{\symbf{\Psi} = \frac{1}{\sqrt{v}} \mathrm{e}^{- (i / \hbar) (E t - p \cdot r)},}\tag{19.7}\label{eq:19.7}\end{equation*}
+其中 v 为粒子速度, 因为把上式代入\eqref{eq:19.4}得 j = p / mv, 这是沿运动方向的单位矢量.
+
+值得指出的是,如何从薛定谔方程出发直接证明不同能级的状态波函数的相互正交性.设 \(\psi_{m}\) 和 \(\psi_{n}\) 为这样两个函数,分别满足以下方程:
+\begin{equation*}\archiveformula{\begin{array}{r l} & {- \left(\hbar^{2} / 2 m\right) \Delta \psi_{m} + U \psi_{m} = E_{m} \psi_{m},} \\ & {- \left(\hbar^{2} / 2 m\right) \Delta \psi_{n}^{*} + U \psi_{n}^{*} = E_{n} \psi_{n}^{*}.} \end{array}}\end{equation*}
+
+第一式乘以 \(\psi_{n}^{*}\) ，第二式乘以 \(\psi_{m}\) 后，相减，得
+\begin{equation*}\archiveformula{\begin{array}{r l} \left(E_{m} - E_{n}\right) \psi_{m} \psi_{n}^{*} & = \left(\hbar^{2} / 2 m\right) \left(\psi_{m} \Delta \psi_{n}^{*} - \psi_{n}^{*} \Delta \psi_{m}\right) = \\ & = \frac{\hbar^{2}}{2 m} \mathrm{div} \left(\psi_{m} \nabla \psi_{n}^{*} - \psi_{n}^{*} \nabla \psi_{m}\right). \end{array}}\end{equation*}
+
+上式两边如果对整个空间积分,右边用高斯定理变成面积分后等于零,我们就得
+\begin{equation*}\archiveformula{\left(E_{m} - E_{n}\right) \int \psi_{m} \psi_{n}^{*} \mathrm{d} V = 0,}\end{equation*}
+
+因已假定 \(E_{m} \neq E_{n}\), 故得欲求的正交关系式
+\begin{equation*}\archiveformula{\int \psi_{m} \psi_{n}^{*} \mathrm{d} V = 0.}\end{equation*}

@@ -1,0 +1,127 @@
+## 题面
+
+> [中文第 5 卷 · §30 · 第 1 题 · 原书 PDF 第 92 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch03-ex-s30-problems.tex) / [英文第 5 卷 · §30 · 第 1 题 · 原书 PDF 第 108 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch03-ex-s30-problems.tex)
+
+确定处于温度 $T$ 的热平衡中的一维量子简谐振子的坐标密度矩阵 $\rho(q,q')$。取 $k_{\mathrm B}=1$。
+
+## 解答
+
+### 解题思路
+
+从能量本征态的热权重出发，把两个坐标改写为中点 $r$ 和半差 $s$。坐标算符与坐标导数都只连接相邻能级，而相邻能级的权重之比固定，这使得关于 $r$ 和 $s$ 的导数能够分别写成关于 $\rho$ 的方程。
+
+### 写出热平衡核及相邻能级关系
+
+令 $q$ 为质量 $m$、角频率 $\omega$ 的振子的通常位移坐标。定义
+
+$$
+b=\frac{m\omega}{\hbar},\qquad
+z=e^{-\hbar\omega/T},\qquad
+\varepsilon_n=\hbar\omega\left(n+\frac12\right).
+$$
+
+由于 $Z=e^{-\hbar\omega/(2T)}/(1-z)$，第 $n$ 个能级的归一化概率为 $w_n=e^{-\varepsilon_n/T}/Z=(1-z)z^n$。取实的归一化本征波函数 $\psi_n$，则
+
+$$
+\rho(q,q')=\sum_{n=0}^{\infty}w_n\psi_n(q)\psi_n(q').
+$$
+
+设 $c_n=\sqrt{(n+1)/(2b)}$，并令 $c_{-1}=0$。由振子的升降算符，
+
+$$
+\begin{aligned}
+q\psi_n(q)&=c_n\psi_{n+1}(q)+c_{n-1}\psi_{n-1}(q),\\
+\frac{\mathrm d\psi_n(q)}{\mathrm dq}
+&=b\big[c_{n-1}\psi_{n-1}(q)-c_n\psi_{n+1}(q)\big].
+\end{aligned}
+$$
+
+### 求中点和半差方向上的变化
+
+令 $r=(q+q')/2$、$s=(q-q')/2$，并记 $A_n=\psi_{n+1}(q)\psi_n(q')$、$B_n=\psi_n(q)\psi_{n+1}(q')$。在逐项计算时，把含 $\psi_{n-1}$ 的项重新编号，就会出现 $w_{n+1}=zw_n$。例如，在 $(q-q')\rho$ 中，升阶项贡献 $w_nc_n(A_n-B_n)$，降阶项重新编号后贡献 $-w_{n+1}c_n(A_n-B_n)$。合并两组项得
+
+$$
+\begin{aligned}
+2s\rho
+&=(q-q')\rho=(1-z)\sum_{n=0}^{\infty}w_nc_n(A_n-B_n),\\
+\left(\frac{\partial\rho}{\partial s}\right)_r
+&=(\partial_q-\partial_{q'})\rho
+=-b(1+z)\sum_{n=0}^{\infty}w_nc_n(A_n-B_n).
+\end{aligned}
+$$
+
+题给中英解答的导数中间式均漏写了求和项里的玻尔兹曼权重。正是保留 $w_n$ 并利用 $w_{n+1}/w_n=z$，才能得到上面的两个系数。
+
+对坐标之和及导数之和，升阶和降阶项的组合给出
+
+$$
+\begin{aligned}
+2r\rho
+&=(q+q')\rho=(1+z)\sum_{n=0}^{\infty}w_nc_n(A_n+B_n),\\
+\left(\frac{\partial\rho}{\partial r}\right)_s
+&=(\partial_q+\partial_{q'})\rho
+=-b(1-z)\sum_{n=0}^{\infty}w_nc_n(A_n+B_n).
+\end{aligned}
+$$
+
+令 $u=\hbar\omega/(2T)$。消去各自的求和式，并用 $(1-z)/(1+z)=\tanh u$，得到
+
+$$
+\left(\frac{\partial\rho}{\partial s}\right)_r=-2bs\coth u\,\rho,
+\qquad
+\left(\frac{\partial\rho}{\partial r}\right)_s=-2br\tanh u\,\rho.
+$$
+
+### 归一化坐标密度矩阵
+
+积分两式得 $\rho=C\exp[-b(r^2\tanh u+s^2\coth u)]$。在对角线上 $s=0$、$r=q$，由 $\int_{-\infty}^{\infty}\rho(q,q)\,\mathrm dq=1$ 得 $C=\sqrt{b\tanh u/\pi}$。因此
+
+$$
+\boxed{
+\rho(q,q')=
+\left(\frac{m\omega}{\pi\hbar}\tanh u\right)^{1/2}
+\exp\!\left[
+-\frac{m\omega}{4\hbar}(q+q')^2\tanh u
+-\frac{m\omega}{4\hbar}(q-q')^2\coth u
+\right],
+\qquad u=\frac{\hbar\omega}{2T}.
+}
+$$
+
+题给表达式中的 $\omega/\hbar$ 对应于单位质量约定，或把 $\sqrt m\,q$ 作为坐标并按该坐标归一化密度矩阵。当 $T\to 0$ 时，两个双曲函数均趋于 $1$，上式化为基态投影 $\psi_0(q)\psi_0(q')$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The coordinate density matrix for an oscillator in statistical equilibrium is
+
+$$
+\varrho (q, q ^ {\prime}) = a \sum_ {n = 0} ^ {\infty} e ^ {- \varepsilon_ {n} / T} \psi_ {n} (q ^ {\prime}) \psi_ {n} (q);
+$$
+
+see the footnote following (5.4). We put $q = r + s$ , $q' = r - s$ , and calculate the derivative $(\partial \varrho / \partial s)_{r}$ . As in the similar calculation above, we find
+
+$$
+\begin{array}{l} \frac {\partial \varrho}{\partial s} = \frac {\partial \varrho}{\partial q} - \frac {\partial \varrho}{\partial q ^ {\prime}} \\ = - \frac {a \omega}{\hbar} (1 + e ^ {- \hbar \omega / T}) \sum_ {n = 0} ^ {\infty} q _ {n, n + 1} [ \psi_ {n + 1} (q) \psi_ {n} (q ^ {\prime}) - \psi_ {n} (q) \psi_ {n + 1} (q ^ {\prime}) ]. \end{array}
+$$
+
+On calculating $s\varrho = \frac{1}{2} (q - q')\varrho$ in the same way and comparing it with the derivative, we obtain
+
+$$
+(\partial \varrho / \partial s) _ {r} = - s \varrho (2 \omega / \hbar) \coth (\hbar \omega / 2 T),
+$$
+
+whence
+
+$$
+\varrho (q, q ^ {\prime}) = A (r) \exp \left(- s ^ {2} \frac {\omega}{\hbar} \coth \frac {\hbar \omega}{2 T}\right).
+$$
+
+The function $A(r)$ is determined by the condition that for $s = 0$ , i.e. $q = q' = r$ , the "diagonal elements" $\varrho(q, q)$ of the density matrix agree with (30.3). The final result is
+
+$$
+\varrho (q, q ^ {\prime}) = \left(\frac {\omega}{\pi \hbar} \tanh \frac {\hbar \omega}{2 T}\right) ^ {1 / 2} \exp \left\{- \frac {\omega (q + q ^ {\prime}) ^ {2}}{4 \hbar} \tanh \frac {\hbar \omega}{2 T} - \frac {\omega (q - q ^ {\prime}) ^ {2}}{4 \hbar} \coth \frac {\hbar \omega}{2 T} \right\}.
+$$
+
+---

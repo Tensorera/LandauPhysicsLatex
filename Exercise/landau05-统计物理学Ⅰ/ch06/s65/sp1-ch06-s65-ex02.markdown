@@ -1,0 +1,51 @@
+## 题面
+
+> [中文第 5 卷 · §65 · 第 2 题 · 原书 PDF 第 192 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch06-ex-s65-problems.tex) / [英文第 5 卷 · §65 · 第 2 题 · 原书 PDF 第 216 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch06-ex-s65-problems.tex)
+
+在体积不变的条件下，把一个处于高温区的固体从温度 $T$ 冷却到周围介质的温度 $T_0$。求这一过程中可能获得的最大功。把介质视为温度保持在 $T_0$ 的热库，固体的定容热容取为常数 $C_V=Nc$，其中 $N$ 是粒子数，$c$ 是每个粒子的定容热容。
+
+## 解答
+
+### 解题思路
+
+固体在降温过程中不断放热，但每一小份热量能转化为多少功，取决于放热时固体的温度。让热量经过一台在固体与热库之间工作的可逆热机，就可以逐段求出最大功。
+
+### 对整个降温过程积分
+
+设固体的瞬时温度为 $\theta$。当它降温 $\mathrm d\theta<0$ 时，热机从固体吸收的热量为 $\delta Q_{\mathrm h}=-Nc\,\mathrm d\theta$。可逆热机向热库放出的热量 $\delta Q_0$ 满足
+
+$$
+\frac{\delta Q_0}{T_0}=\frac{\delta Q_{\mathrm h}}{\theta}.
+$$
+
+这一关系来自可逆过程的熵平衡。若过程中产生了熵，热库就要接收更多热量，输出功便会减少。因此这一小步的最大输出功为
+
+$$
+\delta W_{\max}
+=\delta Q_{\mathrm h}-\delta Q_0
+=-Nc\left(1-\frac{T_0}{\theta}\right)\mathrm d\theta.
+$$
+
+从初温 $T$ 积分到终温 $T_0$，得到
+
+$$
+\begin{aligned}
+|R|_{\max}
+&=Nc\int_{T_0}^{T}\left(1-\frac{T_0}{\theta}\right)\mathrm d\theta\\
+&=Nc\left[T-T_0+T_0\ln\frac{T_0}{T}\right].
+\end{aligned}
+$$
+
+当 $T>T_0$ 时，被积函数为正。当 $T=T_0$ 时，温差消失，最大功为零。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. From formula (20.3) we have
+
+$$
+\left| R \right| _ {\max} = N c (T - T _ {0}) + N c T _ {0} \log \left(T _ {0} / T\right).
+$$
+
+---

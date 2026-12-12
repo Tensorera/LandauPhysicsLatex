@@ -1,0 +1,35 @@
+\archiveproblems{习题}
+
+% Source PDF p. 266
+1. 设竖直放置的柱状圆管内充满流体, 沿管轴方向维持恒定的温度梯度. 在以下情况下求流体中出现对流所对应的临界瑞利数: (a) 管壁理想传热; (b) 管壁绝热 (\(Γ\). A. 奥斯特罗乌莫夫, 1846).
+
+\noindent \textbf{解:} 我们寻求方程 \eqref{eq:57.2}—\eqref{eq:57.4} 的解, 使对流速度 v 处处指向管轴 (z 轴) 方向, 而整个流动图像沿管轴不变, 即 \(v_{z} = v, \tau, \partial w / \partial z\) 这些量只依赖于管道横截面上的坐标\footnote{方程还具有沿 \(z\) 轴的周期解, 其中包含因子 \(\mathbf{e}^{\mathrm{i}kz}\). 但是, 所有这些解都给出更高的临界值 \(Ra_{\mathrm{cr}}\). 我们注意到, 所考虑的解对应 \(k = 0\), 它还满足精确的 (非线性) 方程 \eqref{eq:57.10}, 因为非线性项 \((\pmb{v} \cdot \nabla)\pmb{v}\) 和 \(\pmb{v} \cdot \nabla \tau\) 恒等于零.}. 方程的形式为
+\begin{equation*}\archiveformula{\frac{\partial w}{\partial x} = 0, \quad \frac{\partial w}{\partial y} = 0, \quad \Delta_{2} v = - R a \tau + \frac{\partial w}{\partial z}, \quad \Delta_{2} \tau = v}\end{equation*}
+
+(瑞利数 \(R a = g \beta A R^{4} / \chi \nu\), 其中 \(R\) 是管道半径). 从前三个方程可知 \(\partial w / \partial z = \mathrm{const}\), 再利用其余方程消去 \(\tau\), 得到
+\begin{equation*}\archiveformula{\Delta_{2}^{2} v = R a v.}\end{equation*}
+
+在管壁上 \((r = 1)\) 应当成立条件 \(v = 0\) ，以及条件 \(\tau = 0\) （情况(a))或 \(\partial \tau /\partial r = 0\) （情况(b)).此外，通过管道横截面的总流量应当等于零.
+
+方程具有形如 \(\cos n\varphi \cdot \mathrm{J}_n(kr)\), \(\cos n\varphi \cdot \mathrm{I}_n(kr)\) 的解, 其中 \(\mathbf{J}_n, \mathbf{I}_n\) 是实变量贝塞尔函数和虚变量贝塞尔函数, \(k^4 = Ra\); \(r, \varphi\) 是管道横截面上的极坐标. 当对流开始出现时, 相应的解具有最小的 \(Ra\) 值. 结果表明, 这样的解对应 \(n = 1\):
+\begin{equation*}\archiveformula{\begin{array}{c} v = v_{0} \cos \varphi [ \mathrm{J}_{1} (k r) \mathrm{I}_{1} (k) - \mathrm{I}_{1} (k r) \mathrm{J}_{1} (k) ], \\ \tau = \frac{v_{0}}{R a^{1 / 2}} \cos \varphi [ \mathrm{J}_{1} (k r) \mathrm{I}_{1} (k) + \mathrm{I}_{1} (k r) \mathrm{J}_{1} (k) ] \end{array}}\end{equation*}
+
+\archivenote{① 这种具有栅格结构的定常周期对流称为贝纳尔对流. ——译者}
+
+\archivenote{② 理论分析指出，在略大于 \(R a_{\mathrm{cr}}\) 的区域内，只有这种结构相对于小扰动是稳定的；“三维”棱柱结构是不稳定的。实验结果特别依赖于实验条件（包括容器侧壁的形状和尺寸），并且不是单值的。在许多情况下观察到的三维六边形结构看来与上部自由面上表面张力的影响有关，也与流体黏度对温度的依赖关系有关（在上述理论中当然把黏度 \(\nu\) 当做常量）。}
+
+% Source PDF p. 267
+(并且梯度 \(\partial w / \partial z = 0\) ). 由这些公式描述的运动相对于通过管轴的一个竖直平面是反对称的, 这个平面把流动区域分为两部分: 流体在一部分区域中下降, 而在另一部分区域中上升. 上述解满足在 \(r = 1\) 处 \(v = 0\) 的条件. 在情况 (a) 中, 条件 \(\tau = 0\) 导致方程 \(J_1(k) = 0\), 它的最小根给出临界值 \(Ra_{\mathrm{cr}} = k^4 = 216\). 在情况 (b) 中, 条件 \(\partial \tau / \partial r = 0\) 导致方程
+\begin{equation*}\archiveformula{\frac{\mathrm{J}_{0} (k)}{\mathrm{J}_{1} (k)} + \frac{\mathrm{I}_{0} (k)}{\mathrm{I}_{1} (k)} = \frac{2}{k}.}\end{equation*}
+
+这个方程的最小根给出 \(Ra_{cr}=68\).
+
+2. 对于由方程 \eqref{eq:57.12} 确定的关于 \(R a\) 的本征值问题, 给出相应变分原理的表述.
+
+\noindent \textbf{解:} 为了让方程 \eqref{eq:57.12} 具有更对称的形式, 我们引入新函数 \(\widetilde{\tau} = \sqrt{Ra}\tau\) 来代替 \(\tau\), 即再次改变温度的度量单位. 于是,
+\begin{equation*}\archiveformula{\sqrt{R a} \widetilde {\tau} \boldsymbol{n} = \nabla w - \Delta \boldsymbol{v}, \quad \sqrt{R a} v_{z} = - \Delta \widetilde {\tau}, \quad \operatorname{div} \boldsymbol{v} = 0.}\end{equation*}
+
+采用推导 \eqref{eq:57.7} 的做法, 我们得到 \(\sqrt{Ra} = J / N\), 其中
+\begin{equation*}\archiveformula{J = \frac{1}{2} \int[ (\operatorname{rot} \boldsymbol{v})^{2} + (\nabla \widetilde {\tau})^{2} ] \mathrm{d} V, \quad N = \int v_{z} \widetilde {\tau} \mathrm{d} V}\end{equation*}
+
+(容易证明积分 \(N\) 为正, 只要把它化为 \(\sqrt{Ra} \int(\nabla \tilde{\tau})^2 \mathrm{d}V\) 的形式即可). 变分原理可以表述为: 在 \(\operatorname{div} v = 0\) 和 \(N = 1\) 的附加条件条件下求 \(J\) 的极值. \(J\) 的最小值给出 \(\sqrt{Ra}\) 的最小本征值.

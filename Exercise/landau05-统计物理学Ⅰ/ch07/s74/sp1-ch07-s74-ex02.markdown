@@ -1,0 +1,67 @@
+## 题面
+
+> [中文第 5 卷 · §74 · 第 2 题 · 原书 PDF 第 217 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch07-ex-s74-problems.tex) / [英文第 5 卷 · §74 · 第 2 题 · 原书 PDF 第 248 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch07-ex-s74-problems.tex)
+
+在给定温度和化学势下，同种气体若可视为理想气体，它应具有的压强 $P^*$ 称为该气体的逸度。求热力学势由式 (74.7) 给出的气体的逸度。式 (74.7) 在第二位力近似下给出 $\Phi=\Phi_{\mathrm{id}}+NB(T)P$，其中 $\Phi$ 是以温度 $T$、压强 $P$ 和粒子数 $N$ 为自变量的吉布斯自由能，$\Phi_{\mathrm{id}}$ 是同一 $T,P,N$ 下的理想气体值。采用 $k_{\mathrm B}=1$ 的单位制。
+
+## 解答
+
+### 解题思路
+
+逸度的定义要求比较同一温度下的两个化学势。先从 $\Phi$ 得到真实气体的化学势修正，再用理想气体化学势对压强的对数依赖求出 $P^*$，并按第二位力近似展开。
+
+### 用化学势确定逸度
+
+在固定 $T,P$ 时对 $N$ 求偏导。记 $B=B(T)$，则
+
+$$
+\mu=\mu_{\mathrm{id}}(T,P)+BP
+$$
+
+精确到压强的一阶修正。对同温度下的理想气体，由 $(\partial\mu_{\mathrm{id}}/\partial P)_T=V/N=T/P$ 可得
+
+$$
+\mu_{\mathrm{id}}(T,P^*)-\mu_{\mathrm{id}}(T,P)
+=T\ln\frac{P^*}{P}.
+$$
+
+按定义令 $\mu_{\mathrm{id}}(T,P^*)=\mu(T,P)$。在固定温度下展开到所需阶数，
+
+$$
+\ln\frac{P^*}{P}=\frac{BP}{T}+O(P^2),
+\qquad
+P^*=P+\frac{B}{T}P^2+O(P^3).
+$$
+
+### 改写为粒子数密度的函数
+
+令 $\rho=N/V$。第二位力近似给出 $P=\rho T[1+B\rho+O(\rho^2)]$，所以
+
+$$
+\begin{aligned}
+P^*
+&=\rho T\bigl[1+B\rho+O(\rho^2)\bigr]
+           \bigl[1+B\rho+O(\rho^2)\bigr]\\
+&=\frac{NT}{V}\left[1+\frac{2NB}{V}+O(\rho^2)\right].
+\end{aligned}
+$$
+
+密度修正中的两个 $B\rho$ 分别来自真实压强本身的位力修正，以及从真实压强换算到逸度的修正。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The chemical potential of the gas is (with $\mu_{id}$ given by (42.6))
+
+$$
+\mu = \mu_ {\mathrm{id}} + B P = T \log P + \chi (T) + B P.
+$$
+
+Equating this to $T \log P^{*} + \chi(T)$ by the definition of the fugacity, we have to the same accuracy as that of (74.7)
+
+$$
+P ^ {*} = P \left(1 + \frac {B P}{T}\right) = \frac {N T}{V} \left(1 + \frac {2 N B}{V}\right).
+$$
+
+---

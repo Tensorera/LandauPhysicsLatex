@@ -1,0 +1,88 @@
+## 题面
+
+> [中文第 3 卷 · §119 · 第 1 题 · 原书 PDF 第 464 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch16-ex-s119-problems.tex) / [英文第 3 卷 · §119 · 第 1 题 · 原书 PDF 第 510 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch16-ex-s119-problems.tex)
+
+用核固连坐标系中相对于核对称轴的四极矩 $Q_0$，表示转动核在实验室坐标系中的四极矩 $Q$（A. Bohr，1951）。
+
+## 解答
+
+### 解题思路
+
+将本征四极矩写成由核轴单位矢量构成的无迹张量。在给定 $J$ 的转动态内，用两个角动量分量构造同型张量，再将两者分别与 $\hat J_i\hat J_k$ 缩并，利用角动量在核轴上的投影 $\Omega$ 确定比例系数。
+
+### 从核固连张量求实验室四极矩
+
+令 $\boldsymbol n$ 为核对称轴的单位矢量，$\hat{\boldsymbol J}$ 以 $\hbar$ 为单位。轴对称性、零迹条件和核轴分量等于 $Q_0$ 这三项条件给出
+
+$$
+\hat Q_{ik}=\frac32 Q_0\left(n_i n_k-\frac13\delta_{ik}\right).
+$$
+
+英文 OCR 中的系数 $1/2$ 和 $\delta_{ik}$ 前的 $1/2$ 无法同时满足零迹及核轴分量等于 $Q_0$ 的条件。
+
+在给定 $J,\Omega$ 的转动多重态内，$\hat Q_{ik}$ 的投影必与下列秩二张量成比例，其中 $X=J(J+1)$：
+
+$$
+\hat S_{ik}=\frac12(\hat J_i\hat J_k+\hat J_k\hat J_i)-\frac13\delta_{ik}X.
+$$
+
+令该比例系数为 $b$。用重复指标求和，注意到 $\sum_i n_i[\hat J_i,n_k]=0$，可把 $n_i n_k\hat J_i\hat J_k$ 写成 $(\boldsymbol n\cdot\hat{\boldsymbol J})^2$。其本征值为 $\Omega^2$，故
+
+$$
+\hat Q_{ik}\hat J_i\hat J_k
+=\frac32 Q_0\left(\Omega^2-\frac X3\right)
+$$
+
+在该多重态中成立。另一方面，由角动量对易关系有 $\sum_i[\hat J_i,[\hat J_i,\hat J_k]]=2\hat J_k$，展开得 $\sum_i\hat J_i\hat J_k\hat J_i=(X-1)\hat J_k$，从而
+
+$$
+\hat S_{ik}\hat J_i\hat J_k
+=\frac12\bigl[X(X-1)+X^2\bigr]-\frac{X^2}{3}
+=\frac{X(4X-3)}6 .
+$$
+
+两式相除即得 $b$。实验室四极矩定义为 $M=J$ 态中的 $\langle\hat Q_{zz}\rangle$，此态有 $\langle\hat S_{zz}\rangle=J^2-X/3=J(2J-1)/3$，所以对 $J\ge 1$，
+
+$$
+\boxed{Q=Q_0\,\frac{3\Omega^2-J(J+1)}{(2J+3)(J+1)}.}
+$$
+
+对 $J=0$ 和 $J=1/2$，秩二张量在同一个 $J$ 多重态内没有矩阵元，故 $Q=0$。这也和上式在相应允许的 $\Omega$ 下给出的数值一致。
+
+### 基态取 $\Omega=J$ 时
+
+如果基态是 $J=\Omega$ 的带头，则
+
+$$
+\boxed{Q=Q_0\,\frac{J(2J-1)}{(2J+3)(J+1)}.}
+$$
+
+在 $J$ 很大时，$Q/Q_0=1-3/J+O(J^{-2})$，所以趋于 $1$ 的主要修正按 $1/J$ 衰减。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The operator of the quadrupole moment tensor of a rotating nucleus is given in terms of $Q_{0}$ by
+
+$$
+Q _ {i k} = \frac {1}{2} Q _ {0} (n _ {i} n _ {k} - \frac {1}{2} \delta_ {i k});
+$$
+
+this is a symmetrical tensor with zero trace, formed from the components of the unit vector $n$ along the axis of the nucleus, and $Q_{zz} = Q_0$ . The averaging with respect to the rotational state of the nucleus is effected similarly to the solution in §29, Problem (with the difference that $m_i\bar{J}_i = \Omega$ , not zero), and leads to an expression of the form (75.2) with
+
+$$
+Q = Q _ {0} \frac {3 \Omega^ {2} - J (J + 1)}{(2 J + 3) (J + 1)}.
+$$
+
+For the ground state of a nucleus with $\Omega = J$ we obtain
+
+$$
+Q = Q _ {0} \frac {(2 J - 1) J}{(2 J + 3) (J + 1)}.
+$$
+
+As J increases, the ratio $Q/Q_{0}$ tends to 1, but only slowly.
+
+[Source: Quantum Mechanics, §119, Problem 1, English PDF p. 510.]
+
+---

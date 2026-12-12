@@ -1,0 +1,49 @@
+\archiveproblems{习题}
+
+% Source PDF p. 293
+1. 设两个容器由一条又深又长的槽道相连, 槽道的侧壁是平行平面 (槽道的宽为 \(a\), 长为 \(l\) ). 容器和槽道中的液体表面被一层吸附膜覆盖, 并且两个容器中的吸附膜具有不同的表面浓度 \(\gamma_{1}\) 和 \(\gamma_{2}\), 从而导致槽道中液体表面附近出现运动. 求这种运动中的吸附膜物质输运量.
+
+\noindent \textbf{解:} 取槽道的一个侧壁平面为 \(xz\) 平面, 液体表面为 \(xy\) 平面, 并且 \(x\) 轴沿槽道长度方向, 液体所在区域对应 \(z < 0\). 因为没有压强梯度, 所以液体的定常流方程为 (见 \hyperref[sec:17]{\S~17})
+\begin{equation*}\archiveformula{\frac{\partial^{2} v}{\partial y^{2}} + \frac{\partial^{2} v}{\partial z^{2}} = 0,}\tag{1}\end{equation*}
+其中 \(v\) 是液体速度, 它显然沿 \(x\) 轴方向. 沿槽道长度方向有浓度梯度 \(\mathrm{d}\gamma/\mathrm{d}x\). 在槽道中液体的表面上成立边界条件
+\begin{equation*}\archiveformula{\text{ \text{在} } z = 0 \text{ \text{处} } \eta {\frac{\partial v}{\partial z}} = {\frac{\mathrm{d} \alpha}{\mathrm{d} x}}.}\tag{2}\end{equation*}
+
+液体在槽道壁面上必须静止，即
+\begin{equation*}\archiveformula{\text{ \text{在} } y = 0, a \text{ \text{处} } v = 0.}\tag{3}\end{equation*}
+
+我们认为槽道的深度为无穷大, 所以
+\begin{equation*}\archiveformula{\text{ \text{当} } z \rightarrow - \infty \text{ \text{时} } v = 0.}\tag{4}\end{equation*}
+
+方程 (1) 的以下特解满足条件 (3) 和 (4):
+\begin{equation*}\archiveformula{\mathrm{const} \cdot \sin \frac{(2 n + 1) \pi y}{a} \cdot \exp \frac{(2 n + 1) \pi z}{a},}\end{equation*}
+其中 \(n\) 为整数. 级数
+\begin{equation*}\archiveformula{v = \frac{4 a}{\eta \pi^{2}} \frac{\mathrm{d} \alpha}{\mathrm{d} x} \sum_{n = 0}^{\infty} \frac{\sin \frac{(2 n + 1) \pi y}{a} \cdot \exp \frac{(2 n + 1) \pi z}{a}}{(2 n + 1)^{2}}}\end{equation*}
+
+满足条件 (2). (单位时间内的) 吸附膜物质输运量等于
+\begin{equation*}\archiveformula{Q = \int_{0}^{a} \gamma v |_{z = 0} \mathrm{d} y = \frac{8 a^{2}}{\eta \pi^{3}} \left[ \sum_{n = 0}^{\infty} \frac{1}{(2 n + 1)^{3}} \right] \gamma \frac{\mathrm{d} \alpha}{\mathrm{d} x}}\end{equation*}
+
+(向 \(\alpha\) 增加的方向运动). \(Q\) 值沿槽道长度方向显然保持不变, 所以可以写出
+\begin{equation*}\archiveformula{\gamma \frac{\mathrm{d} \alpha}{\mathrm{d} x} = \mathrm{const} \equiv \frac{1}{l} \int_{0}^{l} \gamma \frac{\mathrm{d} \alpha}{\mathrm{d} x} \mathrm{d} x = \frac{1}{l} \int_{\alpha_{2}}^{\alpha_{1}} \gamma \mathrm{d} \alpha ,}\end{equation*}
+其中 \(\alpha_{1} = \alpha (\gamma_{1}),\alpha_{2} = \alpha (\gamma_{2})\) ，并且假设 \(\alpha_{1} > \alpha_{2}\) 因此，最后有
+\begin{equation*}\archiveformula{Q = \frac{8 a^{2}}{\eta l \pi^{3}} \left[ \sum_{n = 0}^{\infty} \frac{1}{(2 n + 1)^{3}} \right] \int_{\alpha_{2}}^{\alpha_{1}} \gamma \mathrm{d} \alpha = 0. 27 \frac{\alpha^{2}}{\eta l} \int_{\alpha_{2}}^{\alpha_{1}} \gamma \mathrm{d} \alpha .}\end{equation*}
+
+% Source PDF p. 294
+2. 设液体表面被吸附膜覆盖, 求表面张力波的阻尼系数.
+
+\noindent \textbf{解:} 如果液体的黏度不太大, 液体对吸附膜的 (切向) 拉伸力就不大, 所以可以把吸附膜看做不可压缩的.
+
+因此, 在计算能量耗散率时可以只局限于固壁附近, 即根据公式 \eqref{eq:24.14} 来计算. 写出形如
+\begin{equation*}\archiveformula{\varphi = \varphi_{0} \mathrm{e}^{\mathrm{i} (k x - \omega t)} \mathrm{e}^{- k z},}\end{equation*}
+的速度势, 我们得到单位面积表面上的耗散率:
+\begin{equation*}\archiveformula{\overline{{\dot{E}}}_{\mathrm{kin}} = - \sqrt{\frac{\rho \eta \omega}{8}} | k \varphi_{0} |^{2}.}\end{equation*}
+
+总能量为 (也折算到单位面积上)
+\begin{equation*}\archiveformula{\overline{{{E}}} = \rho \int \overline{{{v^{2}}}} \mathrm{d} z = \frac{\rho}{2 k} | k \varphi_{0} |^{2}.}\end{equation*}
+
+阻尼系数等于 (利用 \eqref{eq:62.3})
+\begin{equation*}\archiveformula{\gamma = \frac{\omega^{7 / 6} \eta^{1 / 2}}{2 \sqrt{2} \alpha^{1 / 3} \rho^{1 / 6}} = \frac{k^{7 / 4} \eta^{1 / 2} \alpha^{1 / 4}}{2 \sqrt{2} \rho^{3 / 4}}.}\end{equation*}
+
+这个量与没有吸附膜时的表面张力波阻尼系数 (\hyperref[sec:62]{\S~62} 习题 2) 之比等于
+\begin{equation*}\archiveformula{\frac{1}{4 \sqrt{2}} \left(\frac{\alpha \rho}{k \eta^{2}}\right)^{1 / 4},}\end{equation*}
+
+并且只要波长不是非常小, 这个比值就远大于 1. 因此, 在液体表面上存在吸附膜导致表面张力波的阻尼系数显著增大.

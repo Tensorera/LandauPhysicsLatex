@@ -1,0 +1,106 @@
+## 题面
+
+> [中文第 3 卷 · §118 · 第 5 题 · 原书 PDF 第 460 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch16-ex-s118-problems.tex) / [英文第 3 卷 · §118 · 第 5 题 · 原书 PDF 第 505 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch16-ex-s118-problems.tex)
+
+计算总角动量为 $j$ 的核子的附加磁矩，并用式 (118.6) 的自旋–轨道分裂表示结果（M. Göppert-Mayer、J. H. D. Jensen，1952）。
+
+## 解答
+
+### 解题思路
+
+附加磁矩算符的角部是矢量。在给定 $j$ 的多重态内，只需计算它与 $\hat{\boldsymbol j}$ 的标量积，就能求出最大磁量子数态中的磁矩。这个标量积可利用 $\boldsymbol n\cdot\hat{\boldsymbol l}=0$ 直接化简。
+
+### 附加磁矩的角向矩阵元
+
+以下角动量算符以 $\hbar$ 为单位。设 $\boldsymbol n=\boldsymbol r/r$，$\hat{\boldsymbol j}=\hat{\boldsymbol l}+\hat{\boldsymbol s}$，核子自旋为 $s=1/2$。取自旋–轨道项为 $-f(r)\hat{\boldsymbol l}\cdot\hat{\boldsymbol s}$，使正的径向平均 $\overline f$ 对应于 $j=l+1/2$ 支能量较低。式 (118.14) 所用的附加磁矩算符以核磁子 $\mu_N=e\hbar/(2m_pc)$ 为单位可写成
+
+$$
+\frac{\hat{\boldsymbol\mu}_{\rm add}}{\mu_N}
+=-\frac{m_p}{\hbar^2}r^2 f(r)\hat{\boldsymbol\sigma},
+\qquad
+\hat{\boldsymbol\sigma}
+=\hat{\boldsymbol s}-(\hat{\boldsymbol s}\cdot\boldsymbol n)\boldsymbol n .
+$$
+
+这个符号可由带正单位电荷时的最小耦合核对。在均匀磁场 $\boldsymbol B$ 中取 $\boldsymbol A=\boldsymbol B\times\boldsymbol r/2$，则 $\hat{\boldsymbol l}$ 增加的项为 $-e\,\boldsymbol r\times\boldsymbol A/(\hbar c)$。代入自旋–轨道项，利用 $\boldsymbol r\times(\boldsymbol B\times\boldsymbol r)=r^2[\boldsymbol B-(\boldsymbol B\cdot\boldsymbol n)\boldsymbol n]$，所得线性项为 $+ef(r)r^2\boldsymbol B\cdot\hat{\boldsymbol\sigma}/(2\hbar c)$。与 $-\hat{\boldsymbol\mu}_{\rm add}\cdot\boldsymbol B$ 比较即得上式。以下计算针对这一附加算符。
+
+在给定 $l,j$ 的多重态内，矢量算符 $\hat{\boldsymbol\sigma}$ 的投影等于 $a_j\hat{\boldsymbol j}$。由于 $\boldsymbol n\cdot\hat{\boldsymbol l}=0$，且自旋算符与 $\boldsymbol n$ 对易，
+
+$$
+\begin{aligned}
+\hat{\boldsymbol\sigma}\cdot\hat{\boldsymbol j}
+&=\hat{\boldsymbol s}\cdot\hat{\boldsymbol j}
+ -(\hat{\boldsymbol s}\cdot\boldsymbol n)(\boldsymbol n\cdot\hat{\boldsymbol j})\\
+&=\hat{\boldsymbol l}\cdot\hat{\boldsymbol s}
+  +\hat{\boldsymbol s}^{\,2}-(\hat{\boldsymbol s}\cdot\boldsymbol n)^2
+ =\hat{\boldsymbol l}\cdot\hat{\boldsymbol s}+\frac12 .
+\end{aligned}
+$$
+
+这里 $\hat{\boldsymbol s}^{\,2}=3/4$，沿任意单位方向的自旋分量平方为 $1/4$。这个计算也避开了 OCR 中受损的角平均式。该角平均涉及对称张量 $n_i n_k$，所以含两个轨道角动量算符的项应取对称乘积。矢量投影系数的分母则是 $j(j+1)$。
+
+令 $\lambda_j$ 为 $\hat{\boldsymbol l}\cdot\hat{\boldsymbol s}$ 的本征值，则
+
+$$
+\lambda_j=\frac{j(j+1)-l(l+1)-3/4}{2}
+=\begin{cases}
+l/2,&j=l+\tfrac12,\\
+-(l+1)/2,&j=l-\tfrac12 .
+\end{cases}
+$$
+
+因此 $a_j=(\lambda_j+1/2)/[j(j+1)]$。在磁矩所对应的 $m_j=j$ 态中，
+
+$$
+\langle\hat\sigma_z\rangle
+=\frac{\lambda_j+1/2}{j+1}
+=\begin{cases}
+\dfrac{2j+1}{4(j+1)},&j=l+\tfrac12,\\[4pt]
+-\dfrac{2j+1}{4(j+1)},&j=l-\tfrac12 .
+\end{cases}
+$$
+
+### 用自旋–轨道分裂表示磁矩
+
+径向平均原本是 $\overline{r^2f(r)}$。当 $f(r)$ 的贡献主要集中在核表面附近时，可取 $\overline{r^2f(r)}\simeq R^2\overline f$，其中 $R$ 为核半径。于是
+
+$$
+\frac{\mu_{\rm add}}{\mu_N}
+\simeq \mp \frac{m_pR^2}{\hbar^2}\,
+\frac{2j+1}{4(j+1)}\,\overline f,
+\qquad j=l\pm\tfrac12 .
+$$
+
+对于 $l\ge 1$，用同一未分裂径向轨道计算两支能量的一阶修正 $-\overline f\,\lambda_j$。定义带符号的分裂 $\Delta_{\rm so}=E_{l-1/2}-E_{l+1/2}$，则
+
+$$
+\Delta_{\rm so}=\frac{2l+1}{2}\overline f,
+\qquad
+\boxed{\frac{\mu_{\rm add}}{\mu_N}
+\simeq \mp\frac{m_pR^2\Delta_{\rm so}}{\hbar^2}
+\frac{2j+1}{2(2l+1)(j+1)},\qquad j=l\pm\tfrac12 .}
+$$
+
+$m_pR^2\Delta_{\rm so}/\hbar^2$ 无量纲。若 $l=0$，只有 $j=1/2$ 一支，仍可使用径向平均式计算该算符的矩阵元，但没有双重态分裂可用来消去 $\overline f$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The averaging of the angular part of the operator (118.14) (the expression in braces in that formula, which we denote by $\hat{\mathbf{a}}$ ) is effected by means of the formula derived in §29. Problem. The result is
+
+$$
+\begin{array}{r l} \tilde {\hat {\sigma}} & \equiv \overline {{\hat {s}}} - (\hat {s}. n) n \\ & = \frac {2}{3} \hat {s} + \frac {(\hat {s} . \hat {1}) \hat {1} - \hat {1} (\hat {s} . \hat {1}) - \frac {2}{3} l (l + 1) \hat {s}}{(2 l - 1) (2 l + 3)}. \end{array}\tag{2}
+$$
+
+After complete averaging with respect to the motion of the nucleon, the mean value of $\sigma$ can only be in the direction of $\mathbf{j}$ , i.e. $\hat{\vec{\sigma}} = \vec{c}\hat{\vec{j}}$ , whence $a = \hat{\vec{\sigma}}\cdot \hat{\vec{j}}\cdot \hat{\vec{j}}^2$ . Taking the component of the vector (2) in the direction of $\hat{\mathbf{j}}$ (noting that the operator $\hat{\mathbf{j}}$ commutes with $\hat{\mathbf{l}}\cdot \hat{\mathbf{s}}$ ), and taking eigenvalues of the quantities 1.s, 1 $^{2}$ etc., we easily find the following expression for the additional magnetic moment of the nucleon (in units of the nuclear magneton):
+
+$$
+\mu_ {\mathrm{add}} = \mp f (r) \frac {m _ {p} R ^ {2}}{\hbar^ {2}} \frac {2 j + 1}{4 (j + 1)} \quad \text { for } j = l \pm \frac {1}{2}.\tag{3}
+$$
+
+where $m_p$ is the nucleon mass and $R$ the radius of the nucleus. In the averaging of $r^2 f$ , the factor $r^2$ is replaced by $R^2$ owing to the rapid decrease of $f(r)$ inside the nucleus. The mean value $\overline{f}$ in (3) can be expressed in terms of the spin-orbit splitting by means of (118.6).
+
+[Source: Quantum Mechanics, §118, Problem 5, English PDF p. 505.]
+
+---

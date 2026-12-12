@@ -1,0 +1,48 @@
+\setcounter{section}{59}\section{流体中悬浮粒子的扩散}\label{sec:60}
+
+% Source PDF p. 277
+在流体分子运动的影响下, 流体中的悬浮粒子作无规则的布朗运动. 设一个这样的粒子在初始时刻位于某一点 (坐标原点). 可以把它在此后的运动看做扩散, 并且粒子在流体所占区域任意一个体微元内出现的概率起浓度的作用. 因此, 为了确定这个概率, 可以利用扩散方程的解 \eqref{eq:59.17}. 这时之所以能够这样处理, 是因为对于稀溶液中的扩散 (这时 \(c \ll 1\), 并且形如 \eqref{eq:59.16} 的扩散方程仅适用于这种情况), 溶质粒子几乎不发生相互作用, 因而可以独立地研究每个粒子的运动.
+
+设 \(w(r, t) \mathrm{d}r\) 是一个粒子在时刻 \(t\) 到原点的距离介于 \(r\) 与 \(r + \mathrm{d}r\) 之间的概率. 在 \eqref{eq:59.17} 中取 \(M / \rho = 1\) 并乘以球面薄层的体积 \(4\pi r^2 \mathrm{d}r\), 我们得到
+\begin{equation*}\archiveformula{w (r, t) \mathrm{d} r = \frac{1}{2 \sqrt{\pi D^{3} t^{3}}} \mathrm{e}^{- r^{2} / 4 D t} r^{2} \mathrm{d} r.}\tag{60.1}\label{eq:60.1}\end{equation*}
+
+我们来确定粒子在时间 \(t\) 内离开初始点的距离平方的平均值：
+\begin{equation*}\archiveformula{\overline{{{r^{2}}}} = \int_{0}^{\infty} r^{2} w (r, t) \mathrm{d} r.}\tag{60.2}\label{eq:60.2}\end{equation*}
+
+借助于 \eqref{eq:60.1} 的计算给出
+\begin{equation*}\archiveformula{\overline{{{r^{2}}}} = 6 D t.}\tag{60.3}\label{eq:60.3}\end{equation*}
+
+% Source PDF p. 278
+因此, 粒子经过某一段时间后所通过的平均距离与这段时间的平方根成正比.
+
+可以根据所谓迁移率来计算流体中悬浮粒子的扩散系数.
+
+假设有某个不变的外力 f (例如重力) 作用在这些粒子上. 在定常状态下, 作用在每个粒子上的外力应当与流体对运动粒子的阻力平衡. 在速度不太大时, 阻力与速度的一次方成正比. 把它写为 v/b 的形式, 其中 b 是常量, 再让它等于外力 f, 我们得到
+\begin{equation*}\archiveformula{\boldsymbol{v} = b \boldsymbol{f},}\tag{60.4}\label{eq:60.4}\end{equation*}
+即粒子在外力影响下获得与这个力成正比的速度. 常量 \(b\) 称为迁移率, 它在原则上可以借助于流体动力学方程来计算. 例如, 对于球形粒子 (半径为 \(R\) ), 阻力等于 \(6\pi \eta Rv\) (见 \eqref{eq:20.14}), 所以迁移率为
+\begin{equation*}\archiveformula{b = \frac{1}{6 \pi \eta R}.}\tag{60.5}\label{eq:60.5}\end{equation*}
+
+对于非球形粒子, 阻力与运动方向有关, 并可以写为 \(a_{ik}v_k\) 的形式, 其中 \(a_{ik}\) 是对称张量 (见 \eqref{eq:20.15}). 在计算迁移率时必须对粒子的所有方位取平均. 如果 \(a_1, a_2, a_3\) 是对称张量 \(a_{ik}\) 的主值, 我们就得到
+\begin{equation*}\archiveformula{b = \frac{1}{3} \left(\frac{1}{a_{1}} + \frac{1}{a_{2}} + \frac{1}{a_{3}}\right).}\tag{60.6}\label{eq:60.6}\end{equation*}
+
+迁移率 \(b\) 与扩散系数 \(D\) 之间有一个简单的关系. 为了得到这个关系, 我们写出扩散流 \(\pmb{i}\), 其中不仅包含与浓度梯度有关的普通项 \(-\rho D\nabla c\) (假设温度为常量), 还包含与粒子在外力影响下所获得的速度有关的一项, 这一项等于 \(\rho cv = \rho cbf\). 因此\footnote{这里可以把 \(c\) 定义为单位质量流体中的悬浮粒子数, 而把 \(\mathbf{i}\) 定义为悬浮粒子数流密度.},
+\begin{equation*}\archiveformula{\boldsymbol{i} = - \rho D \nabla c + \rho c b \boldsymbol{f}.}\tag{60.7}\label{eq:60.7}\end{equation*}
+
+我们把这个表达式改写为
+\begin{equation*}\archiveformula{\boldsymbol{i} = - \frac{\rho D}{(\partial \mu / \partial c)_{T , p}} \nabla \mu + \rho c b \boldsymbol{f},}\end{equation*}
+其中 \(\mu\) 是悬浮粒子的化学势 (悬浮粒子起溶质的作用). 化学势对浓度的依赖关系 (稀溶液) 可由表达式
+\begin{equation*}\archiveformula{\mu = T \ln c + \psi (p, T)}\end{equation*}
+
+给出 (见第五卷 §87), 所以
+\begin{equation*}\archiveformula{\boldsymbol{i} = - \frac{\rho D c}{T} \nabla \mu + \rho c b \boldsymbol{f}.}\end{equation*}
+
+% Source PDF p. 279
+在热力学平衡态下没有扩散, 所以扩散流 i 应为零. 另一方面, 当存在外力场时, 平衡条件要求悬浮粒子的化学势与它在该外力场中的势能之和 \(\mu + U\) 沿流体保持不变. 于是 \(\nabla \mu = -\nabla U = -f\), 这样从等式 i = 0 就得到
+\begin{equation*}\archiveformula{D = T b.}\tag{60.8}\label{eq:60.8}\end{equation*}
+
+这就是扩散系数与迁移率之间的待求关系式 (爱因斯坦关系式).
+
+把 \eqref{eq:60.5} 代入 \eqref{eq:60.8}, 我们求出球形粒子扩散系数的以下表达式:
+\begin{equation*}\archiveformula{D = \frac{T}{6 \pi \eta R}.}\tag{60.9}\label{eq:60.9}\end{equation*}
+
+除了悬浮粒子的平动布朗运动和平动扩散, 还可以研究它们的转动布朗运动和转动扩散. 就像通过阻力计算平动扩散系数那样, 可以通过流体中的转动粒子所受力矩来表示转动扩散系数.

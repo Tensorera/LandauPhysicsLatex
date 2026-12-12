@@ -1,0 +1,44 @@
+## 题面
+
+> [中文第 5 卷 · §112 · 第 4 题 · 原书 PDF 第 318 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch12-ex-s112-problems.tex) / [英文第 5 卷 · §112 · 第 4 题 · 原书 PDF 第 362 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch12-ex-s112-problems.tex)
+
+以体积 $V$ 和温度 $T$ 为独立热力学变量，求体积涨落与压强涨落的相关量 $\langle\Delta V\,\Delta P\rangle$。粒子数固定，取 $k_{\mathrm B}=1$。
+
+## 解答
+
+### 解题思路
+
+将压强涨落展开为体积项和温度项。乘上 $\Delta V$ 取平均后，温度项消失，剩下的定温压强导数恰好与体积方差中的定温体积导数互为倒数。
+
+### 用体积方差计算相关量
+
+各偏导取平衡值。由 $P=P(V,T)$ 的一阶展开，
+
+$$
+\langle\Delta V\,\Delta P\rangle
+=\left(\frac{\partial P}{\partial V}\right)_T
+\langle(\Delta V)^2\rangle
++\left(\frac{\partial P}{\partial T}\right)_V
+\langle\Delta V\,\Delta T\rangle.
+$$
+
+在 $(V,T)$ 变量下，涨落分布中的体积高斯因子为 $\exp[(\partial P/\partial V)_T(\Delta V)^2/(2T)]$，并且与温度因子相乘。因此 $\langle\Delta V\,\Delta T\rangle=0$，而 $\langle(\Delta V)^2\rangle=-T(\partial V/\partial P)_T$。代入得
+
+$$
+\boxed{
+\langle\Delta V\,\Delta P\rangle
+=-T\left(\frac{\partial P}{\partial V}\right)_T
+   \left(\frac{\partial V}{\partial P}\right)_T
+=-T.
+}
+$$
+
+负号来自机械稳定性。在固定温度时，体积增大使系统压强降低。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. $\left\langle\Delta V\Delta P\right\rangle=-T.$
+
+---

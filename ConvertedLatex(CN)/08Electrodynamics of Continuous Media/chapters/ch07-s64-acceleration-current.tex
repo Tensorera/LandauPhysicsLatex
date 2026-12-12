@@ -1,0 +1,56 @@
+\setcounter{section}{63}\section{加速度对电流的激发}\label{sec:64}
+
+% Source PDF p. 293
+在前一节中研究导体运动时, 我们忽略了加速度可能产生的影响 (如果这种影响存在的话). 其实, 金属的加速运动等价于出现一个作用在传导电子上的附加惯性力. 如果 \(\dot{\pmb{v}}\) 是导体的加速度, 而 \(m\) 是电子质量, 则这力等于 \(-m\dot{\pmb{v}}\). 它对电子的作用与强度为 \(\frac{m}{e}\dot{\pmb{v}}\) 的电场产生的作用相同, 其中 \(-e\) 是电子电荷. 因此, 作用在作加速运动的金属内的传导电子上的“有效”电场为
+\begin{equation*}\archiveformula{\pmb {E}^{\prime} = \pmb {E} + \frac{m}{e} \dot{\pmb {v}}.}\tag{64.1}\label{eq:64.1}\end{equation*}
+
+相应地, 电流密度为
+\begin{equation*}\archiveformula{\boldsymbol{j} = \sigma \boldsymbol{E}^{\prime} = \sigma \left(\boldsymbol{E} + \frac{m}{e} \dot{\boldsymbol{v}}\right).}\tag{64.2}\label{eq:64.2}\end{equation*}
+
+% Source PDF p. 294
+由 \eqref{eq:64.1} 式用 \(E'\) 表示 \(\pmb{E}\), 并代入方程
+\begin{equation*}\archiveformula{\operatorname{rot} \pmb {E} = - \frac{1}{c} \frac{\partial \pmb {H}}{\partial t}}\end{equation*}
+
+(假定处处 \(\mu = 1\) ), 于是有
+\begin{equation*}\archiveformula{\operatorname{rot} \pmb {E}^{\prime} = - \frac{1}{c} \frac{\partial \pmb {H}}{\partial t} + \frac{m}{e} \operatorname{rot} \dot{\pmb {v}}.}\tag{64.3}\label{eq:64.3}\end{equation*}
+
+把 v 写成相加的形式:
+\begin{equation*}\archiveformula{\boldsymbol{v} = \boldsymbol{u} + \symbf{\Omega} \times \boldsymbol{r},}\end{equation*}
+其中 \(\pmb{u}\) 为平动速度, 而 \(\Omega\) 为导体转动的角速度. 对时间取微商, 我们求得加速度为
+\begin{equation*}\archiveformula{\dot{\boldsymbol{v}} = \dot{\boldsymbol{u}} + \symbf{\Omega} \times \boldsymbol{v} + \dot{\symbf{\Omega}} \times \boldsymbol{r} = \dot{\boldsymbol{u}} + \symbf{\Omega} \times \boldsymbol{u} + \symbf{\Omega} \times (\symbf{\Omega} \times \boldsymbol{r}) + \dot{\symbf{\Omega}} \times \boldsymbol{r}.}\end{equation*}
+
+上式右端头两项与 r 无关, 因而在对坐标取微商时等于零. 第三项可以改写为
+\begin{equation*}\archiveformula{\symbf{\Omega} \times (\symbf{\Omega} \times \boldsymbol{r}) = - \frac{1}{2} \operatorname{grad} (\symbf{\Omega} \times \boldsymbol{r})^{2},}\end{equation*}
+
+因此, 它的旋度也变为零. 最后, \(\operatorname{rot}(\dot{\symbf{\Omega}} \times \boldsymbol{r}) = 2\dot{\symbf{\Omega}}\). 如此一来, 把 \(\dot{\boldsymbol{v}}\) 代入 \eqref{eq:64.3} 式后, 我们得到
+\begin{equation*}\archiveformula{\mathrm{rot} \pmb {E}^{\prime} = - \frac{1}{c} \frac{\partial \pmb {H}}{\partial t} + \frac{2 m}{e} \dot{\pmb {\Omega}}}\end{equation*}
+或者
+\begin{equation*}\archiveformula{\mathrm{rot} \pmb {E}^{\prime} = - \frac{1}{c} \frac{\partial \pmb {H}^{\prime}}{\partial t},}\tag{64.4}\label{eq:64.4}\end{equation*}
+其中引入了符号
+\begin{equation*}\archiveformula{\boldsymbol{H}^{\prime} = \boldsymbol{H} - \frac{2 m c}{e} \Omega .}\tag{64.5}\label{eq:64.5}\end{equation*}
+
+因为 \(\Omega\) 与坐标无关, 故而方程
+\begin{equation*}\archiveformula{\operatorname{rot} \pmb {H} = \frac{4 \pi}{c} \pmb {j}}\end{equation*}
+
+仍保持其形式不变, 若把其中的 H 用 \(H'\) 来表示:
+\begin{equation*}\archiveformula{\operatorname{rot} \pmb {H}^{\prime} = \frac{4 \pi}{c} \sigma \pmb {E}^{\prime}.}\tag{64.6}\label{eq:64.6}\end{equation*}
+
+从 \eqref{eq:64.4} 和 \eqref{eq:64.6} 式中消去 \(E'\), 我们得到 \(H'\) 的方程
+\begin{equation*}\archiveformula{\Delta \pmb {H}^{\prime} = \frac{4 \pi \sigma}{c^{2}} \frac{\partial \pmb {H}^{\prime}}{\partial t},}\tag{64.7}\label{eq:64.7}\end{equation*}
+
+它和静止导体内 H 满足的方程相同.
+
+% Source PDF p. 295
+在导体外, 磁场满足方程 \(\Delta H = 0\) (假定波长大于导体的尺度); 而 \(H'\) 也满足这一方程.
+
+最后, 在导体表面上和 \(\pmb{H}\) 一样, \(\pmb{H}'\) 也是连续的. 不同的只是在无穷远处的条件; 这时 \(\pmb{H}\) 趋近于零, 而 \(\pmb{H}'\) 趋近于有限的极限值 \(-2mc\frac{\Omega}{e}\).
+
+因此, 求非均匀转动的导体周围的交变磁场 H 的问题, 与求场强为
+\begin{equation*}\archiveformula{\mathfrak{H} = - \frac{2 m c}{e} \Omega}\tag{64.8}\label{eq:64.8}\end{equation*}
+的均匀外磁场内静止导体周围的磁场 \(H'\) 的问题完全等效. 由后一问题的解 \(H'\) 减去 \(\mathfrak{H}\) ，就可得到所求的导体外的磁场 \(H^{(e)}\).
+
+和任何交变磁场一样, 这样产生的磁场会在导体内感生出电流. 在单连通导体内, 这种电流表现为导体获得磁矩. 在非均匀转动圆环内, 这种效应表现为产生电动势 (称为斯图尔特-托尔曼效应) *.
+
+\eqref{eq:64.8} 式内包含角速度 \(\Omega\) 而不是它对时间的导数, 可能会产生误解. 因此必须提醒大家, 上面所有讨论以及对 \eqref{eq:64.8} 式所含物理量意义的解释, 只是对非均匀转动而言. 实际上, 当 \(\Omega\) 不变时, \(H' = \mathfrak{H}\) 恒满足 \eqref{eq:64.7} 式及其所要求的无穷远处边界条件; 此时由于 \eqref{eq:64.5} 式的定义, 我们有 \(H = 0\). 至于均匀转动时由于旋磁效应 (\hyperref[sec:36]{\S~36}) 而产生的磁场仅是一个小量, 此处不予考虑.
+
+还必须指出, 在推导中我们也略去了由于非均匀转动而产生的物体形变. 显然, 考虑这种形变并不对效应产生影响, 只要角速度改变的特征时间远大于传导电子在形变时的弛豫时间 (已假定如此). 实际上导体中的电流是由 \(\varphi + \zeta_0 / e\) 之和的梯度产生的, 其中 \(\varphi\) 为电场势, 而 \(\zeta_0\) 为传导电子的化学势 (参见 \hyperref[sec:26]{\S~26}). 非均匀形变产生 \(\zeta_0\) 的梯度, 但这个梯度被热力学平衡条件 \(e\varphi + \zeta_0 = \mathrm{const}\) 产生的电场所抵消.

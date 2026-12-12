@@ -1,0 +1,57 @@
+\setcounter{section}{41}\section{理想气体的物态方程}\label{sec:42}
+
+% Source PDF p. 120
+在 \hyperref[sec:38]{\S~38} 中已经指出,气体分子的平动总是准经典的,并且分子的能量可以写成形式
+\begin{equation*}\archiveformula{\varepsilon_{k} \left(p_{x}, p_{y}, p_{z}\right) = \frac{p_{x}^{2} + p_{y}^{2} + p_{z}^{2}}{2 m} + \varepsilon_{k}^{\prime},}\tag{42.1}\label{eq:42.1}\end{equation*}
+式中第一项是分子的平动动能，而 \(\varepsilon_{k}^{\prime}\) 代表与分子的转动和它的内部状态相对应的能级； \(\varepsilon_{k}^{\prime}\) 既与速度无关，也与分子质心的坐标无关（假定没有任何外场）.
+
+公式\eqref{eq:41.4}中对数号下的配分函数,现在应该用下式来代替:
+\begin{equation*}\archiveformula{\sum_{k} \iint \exp \left(- \frac{\varepsilon_{k} (p)}{T}\right) \frac{\mathrm{d}^{3} p}{(2 \pi \hbar)^{3}} \mathrm{d} V = V \left(\frac{m T}{2 \pi \hbar^{2}}\right)^{3 / 2} \sum_{k} \mathrm{e}^{- \varepsilon_{k} / T}}\tag{42.2}\label{eq:42.2}\end{equation*}
+
+\archivenote{① 参看 \hyperref[sec:31]{\S~31} 的第二个脚注.}
+
+\archivenote{② 这里重要的是, 在玻尔兹曼统计中包含有相同 \(\varepsilon_{k}\) 的项在\eqref{eq:41.2}式中所起的作用应可忽略不计.}
+
+% Source PDF p. 121
+(对 \(dV = dx dy dz\) 的积分是遍及气体的整个体积 V 来进行的). 于是我们得到自由能为:
+\begin{equation*}\archiveformula{F = - N T \ln \left[ \frac{\mathrm{e} V}{N} \left(\frac{m T}{2 \pi \hbar^{2}}\right)^{3 / 2} \sum_{k} \mathrm{e}^{- \varepsilon_{k}^{\prime} / T} \right].}\tag{42.3}\label{eq:42.3}\end{equation*}
+
+当然,如果对分子的性质不作任何假定,出现在上式中的和式是不可能以普遍形式计算出来的.但是值得注意的是:它只是温度的函数.因此自由能对体积的依赖关系可以由公式\eqref{eq:42.3}完全确定,这就使得我们可以从这个公式获得有关(不处于外场中的)理想气体性质的一系列重要的普遍结果.
+
+在\eqref{eq:42.3}中把包含体积的项分离出来,我们就可以把这个公式写成
+\begin{equation*}\archiveformula{F = - N T \ln \frac{\mathrm{e} V}{N} + N f (T),}\tag{42.4}\label{eq:42.4}\end{equation*}
+式中 \(f(T)\) 是温度的某个函数.
+
+由此可得气体的压强为
+\begin{equation*}\archiveformula{P = - \frac{\partial F}{\partial V} = \frac{N T}{V},}\end{equation*}
+或
+\begin{equation*}\archiveformula{P V = N T.}\tag{42.5}\label{eq:42.5}\end{equation*}
+
+这样,我们就得到了著名的理想气体物态方程(克拉珀龙方程).如是温度以开尔文(K)来量度,则\footnote{对于 1 摩尔分子的气体而言 \((N=6.023\times10^{23}/\mathrm{mol}\) 是阿伏伽德罗常量 \()\) ，乘积 R=Nk 称为气体常量：}
+\begin{equation*}\archiveformula{P V = N k T.}\tag{42.5a}\label{eq:42.5a}\end{equation*}
+
+知道了 F，也就可以求出其它的热力学量。例如，热力学势等于
+\begin{equation*}\archiveformula{\Phi = - N T \ln \frac{\mathrm{e} V}{N} + N f (T) + P V.}\end{equation*}
+
+根据\eqref{eq:42.5}用 \(P\) 和 \(T\) 来代替 \(V(\Phi\) 应该表示成 \(P\) 和 \(T\) 的函数), 并且引入一个新的温度函数 \(\chi(T) = f(T) - T \ln T\), 我们得到:
+\begin{equation*}\archiveformula{\Phi = N T \ln P + N \chi (T).}\tag{42.6}\label{eq:42.6}\end{equation*}
+
+熵被确定为
+\begin{equation*}\archiveformula{S = - \frac{\partial F}{\partial T} = N \ln \frac{e V}{N} - N f^{\prime} (T),}\tag{42.7}\label{eq:42.7}\end{equation*}
+或者表示为 \(P\) 和 \(T\) 的函数：
+\begin{equation*}\archiveformula{S = - \frac{\partial \Phi}{\partial T} = - N \ln P - N \chi^{\prime} (T).}\tag{42.8}\label{eq:42.8}\end{equation*}
+
+最后,能量等于
+
+\archivenote{\(R = 8.314 \times 10^{7} \mathrm{erg} / \mathrm{K} = 8.314 \mathrm{~J} / \mathrm{K}\).}
+
+% Source PDF p. 122
+\begin{equation*}\archiveformula{E = F + T S = N f (T) - N T f^{\prime} (T).}\tag{42.9}\label{eq:42.9}\end{equation*}
+
+我们看到,能量只是气体温度的函数(焓 \(W = E + PV = E + NT\) 也只是温度的函数). 其实,这个情况早就是很明显的——因为理想气体的分子被假定为彼此不相互作用的,所以在气体的总体积变化时,所引起的分子彼此间平均距离的变化不会影响气体的能量.
+
+与 \(E\) 和 \(W\) 一样，热容 \(C_v = \left(\frac{\partial E}{\partial T}\right)_V\) 和 \(C_p = \left(\frac{\partial W}{\partial T}\right)_P\) 也只是温度的函数。以后我们将更方便地使用属于一个分子的热容，并且用小写字母 \(c\) 来表示它们：
+\begin{equation*}\archiveformula{C_{v} = N c_{v}, \quad C_{p} = N c_{p}.}\tag{42.10}\label{eq:42.10}\end{equation*}
+
+对于理想气体,有 W - E = NT,所以差 \(c_{p} - c_{v}\) 为一普适常数 ①
+\begin{equation*}\archiveformula{\boldsymbol{c}_{p} - \boldsymbol{c}_{v} = 1.}\tag{42.11}\label{eq:42.11}\end{equation*}

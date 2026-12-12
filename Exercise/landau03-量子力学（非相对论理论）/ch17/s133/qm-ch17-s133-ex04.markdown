@@ -1,0 +1,79 @@
+## 题面
+
+> [中文第 3 卷 · §133 · 第 4 题 · 原书 PDF 第 521 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch17-ex-s133-problems.tex) / [英文第 3 卷 · §133 · 第 4 题 · 原书 PDF 第 573 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch17-ex-s133-problems.tex)
+
+有心势 $U(r)$ 在半径 $a$ 的球外为零。设 $\chi$ 是 $s$ 波约化径向波函数，按球外 $\chi=2\sin(kr+\delta_0)$ 归一化。试用相移 $\delta_0(k)$ 表示积分 $\int_0^a\chi^2\,\mathrm dr$。（G. Lüders，1955）
+
+## 解答
+
+### 解题思路
+
+对径向方程关于 $k$ 求导，方程便产生一个正比于 $\chi$ 的源项。将求导前后的方程交叉相减，就能把 $\chi^2$ 的体积分化成 $r=a$ 处的边界量，再代入已知的球外波函数。
+
+### 径向积分化为边界项
+
+设粒子质量为 $m$，波数为 $k=\sqrt{2mE}/\hbar>0$。记 $\dot\chi=\partial\chi/\partial k$，撇号表示对 $r$ 求导，则
+
+$$
+\chi''+\left(k^2-\frac{2mU}{\hbar^2}\right)\chi=0,\qquad
+\dot\chi''+\left(k^2-\frac{2mU}{\hbar^2}\right)\dot\chi=-2k\chi.
+$$
+
+第一式乘 $\dot\chi$，第二式乘 $\chi$，相减得到
+
+$$
+\frac{\mathrm d}{\mathrm dr}(\chi'\dot\chi-\chi\dot\chi')=2k\chi^2.
+$$
+
+正则性给出 $\chi(0)=\dot\chi(0)=0$，故
+
+$$
+\int_0^a\chi^2\,\mathrm dr
+=\frac{1}{2k}\bigl(\chi'\dot\chi-\chi\dot\chi'\bigr)_{r=a}.
+$$
+
+### 代入球外波函数
+
+令 $\Phi=kr+\delta_0(k)$，$\delta_{0,k}=\mathrm d\delta_0/\mathrm dk$。在 $r=a$ 处可取球外自由解的边界值。普通的有限势能跳变允许 $U(a^-)\ne0$，同时 $\chi,\chi'$ 仍连续。由 $\chi=2\sin\Phi$ 得
+
+$$
+\chi'=2k\cos\Phi,\qquad
+\dot\chi=2(r+\delta_{0,k})\cos\Phi,\qquad
+\dot\chi'=2\cos\Phi-2k(r+\delta_{0,k})\sin\Phi.
+$$
+
+因此 $\chi'\dot\chi-\chi\dot\chi'=4k(r+\delta_{0,k})-4\sin\Phi\cos\Phi$，所求积分为
+
+$$
+\boxed{\int_0^a\chi^2\,\mathrm dr
+=2\left(a+\frac{\mathrm d\delta_0}{\mathrm dk}\right)
+-\frac{1}{k}\sin\bigl[2(ka+\delta_0)\bigr]}.
+$$
+
+对非平凡的正则散射解，左侧严格为正，所以也得到 $\mathrm d\delta_0/\mathrm dk>-a+\sin[2(ka+\delta_0)]/(2k)$。两边各项都具有长度量纲。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. According to (128.10),
+
+$$
+\int_ {0} ^ {a} \chi^ {2} \mathrm{d} r = \frac {1}{2 k} \left[ \chi^ {\prime} \frac {\hat {c} \chi}{\hat {c} k} - \chi \left(\frac {\hat {c} \chi}{\hat {c} k}\right) ^ {\prime} \right] _ {r = a},
+$$
+
+where the prime denotes differentiation with respect to $r$ (and the derivatives with respect to $E$ in (128.10) are replaced by those with respect to $k = \sqrt{(2mE) / h}$ ). Since, at $r = a$ , there is no field, we can use on the right-hand side the wave function of free motion, $\chi = 2 \sin (kr + \delta_0)$ (normalized as in (33.20)). The result is
+
+$$
+\int_ {0} ^ {a} \chi^ {2} \mathrm{d} r = 2 \bigg (a + \frac {\mathrm{d} \delta_ {0}}{\mathrm{d} k} \bigg) - \frac {1}{k} \sin 2 (k a + \delta_ {0}) > 0,
+$$
+
+Since the integral of $\chi^{2}$ is certainly positive, the expression on the right must also be positive.†
+
+Original footnotes
+
+† This inequality had previously been derived in a different manner by Wigner (1955).
+
+[Source: Quantum Mechanics, §133, Problem 4, English PDF p. 573.]
+
+---

@@ -1,0 +1,80 @@
+\archiveproblems{Problems}
+
+% Source PDF p. 474
+\noindent \textbf{PROBLEM 1.} Find the wave functions of an electron in a uniform magnetic field in states in which it has definite values of the momentum and angular momentum in the direction of the field.
+
+\noindent \textbf{SOLUTION.} In cylindrical polar coordinates \(\rho, \phi, z\) with the \(z\) -axis, on the direction of the field, the vector potential has components \(A_{\phi} = \frac{1}{2} H\rho\), \(A_{z} = A_{p} = 0\), and Schrödinger's equation is
+\begin{equation*}\archiveformula{- \frac{\hbar^{2}}{2 M} \left[ \frac{1}{\rho} \frac{\partial}{\partial \rho} \left(\rho \frac{\partial \psi}{\partial \rho}\right) + \frac{\partial^{2} \psi}{\partial z^{2}} + \frac{1}{\rho^{2}} \frac{\partial^{2} \psi}{\partial \phi^{2}} \right] - \frac{1}{2} i \hbar \omega_{H} \frac{\partial \psi}{\partial \phi} + \frac{1}{\star} U \omega_{H}^{2} \rho^{2} \psi = E \psi}\tag{1}\end{equation*}
+
+We seek a solution in the form
+\begin{equation*}\archiveformula{\psi = \frac{1}{\sqrt{(2 \pi)}} R (\rho) e^{i m \phi} e^{i p_{z} z / \hbar},}\end{equation*}
+obtaining for the radial function the equation
+\begin{equation*}\archiveformula{\frac{\hbar^{2}}{2 M} \bigg(R^{\prime \prime} + \frac{R^{\prime}}{\rho} - \frac{m^{2} R}{\rho^{2}} \bigg) + \bigg[ E - \frac{p_{z}^{2}}{2 M} - \frac{1}{8} M \omega_{H}^{2} \rho^{2} - \frac{1}{2} h \omega_{H} m \bigg ] R = 0.}\end{equation*}
+
+† For, in classical motion in a circle of radius \(cmv_{t}/eH\) (where \(v_{t}\) is the projection of the velocity on the xy-plane; see Fields, \hyperref[sec:21]{\S~21}), we have
+\begin{equation*}\archiveformula{y_{0} = - c p_{z} / e H = - c m v_{z} / e H + y.}\end{equation*}
+
+It is evident from this that \(y_0\) is the \(y\) coordinate of the centre of the circle. The other coordinate is
+\begin{equation*}\archiveformula{x_{0} = c m v_{y} / e H + x = c p_{y} / e H + x.}\end{equation*}
+
+\archivenote{\(\dagger\) The electron charge is written as \(e = -|e|\), and the electron mass is denoted by \(M\) to distinguish it from the angular momentum \(m\). The spin term is unimportant in this problem, and is omitted.}
+
+% Source PDF p. 475
+Defining a new independent variable \(\xi = (M\omega_H / 2\hbar)\rho^2\), we can write this equation in the form
+\begin{equation*}\archiveformula{\xi R^{\prime \prime} + R^{\prime} + \left(- \frac{1}{4} \xi + \beta - \frac{m^{2}}{4 \xi}\right) R = 0,}\end{equation*}
+\begin{equation*}\archiveformula{\beta = \frac{1}{h \omega_{H}} \left(E - \frac{p_{z}^{2}}{2 M}\right) - \frac{1}{2} m.}\end{equation*}
+
+As \(\xi \to \infty\) the required function behaves as \(e^{-i\xi}\), and for \(\xi \to 0\) as \(\xi^{[m] / 2}\). Accordingly we seek a solution in the form
+\begin{equation*}\archiveformula{R (\xi) = e^{- \xi^{\prime 2}} \xi^{1 m^{\prime \prime} 2} w (\xi);}\end{equation*}
+the equation for \(w(\xi)\) is satisfied by the confluent hypergeometric function
+\begin{equation*}\archiveformula{w = F \{- (\beta - \frac{1}{2} | m | - \frac{1}{2}), | m | + 1, \xi \}.}\end{equation*}
+
+If the wave function is everywhere finite, the quantity \(\beta - \frac{1}{2} |m| - \frac{1}{2}\) must be a non-negative integer \(n_{\rho}\). The energy levels are then given by the formula
+\begin{equation*}\archiveformula{E = \hbar \omega_{H} (n_{\rho} + \frac{1}{2} | m | + \frac{1}{2} m + \frac{1}{2}) + \frac{p z^{2}}{2 M},}\end{equation*}
+which is equivalent to \eqref{eq:112.7}. The corresponding radial wave functions are
+\begin{equation*}\archiveformula{\begin{array}{r l} {R_{n \rho m} (\rho) = \frac{1}{a_{H}^{1 - 1 m !} | m | !} \bigg[ \frac{(| m | + n_{\rho}) !}{2^{1 m !} n_{\rho} !} \bigg ]^{1 / 2} \exp \bigg(- \frac{\rho^{2}}{4 a_{H}^{2}} \bigg) \rho^{1 m!} \times} & \\ {\times F (- n_{\rho}, | m | + 1, \rho^{2} 2 a_{H}^{- 2}),} & \end{array}}\tag{2}\end{equation*}
+where \(a_{H} = \sqrt{(\hbar / M\omega_{H})}\); these are normalized by the condition
+\begin{equation*}\archiveformula{\int_{0}^{\infty} R^{2} \rho d \rho = 1.}\end{equation*}
+
+The hypergeometric function is here a generalized Laguerre polynomial.
+
+\noindent \textbf{PROBLEM 2.} Find the lowest energy level corresponding to a bound state of an electron in a potential well \(U(r)\) of small depth ( \(|U| \ll h^2 / ma^2\), where \(a\) is the range of the forces in the well), with a uniform magnetic field superimposed (Yu. A. Bychkov 1960).
+
+\noindent \textbf{SOLUTION.} The condition stated for the field \(U(r)\) ensures (in the absence of the magnetic field) that perturbation theory is applicable to it, and there are no bound states in the well (\hyperref[sec:45]{\S~45}). When the magnetic field also is present, \(U(r)\) can be regarded as a perturbation only for the motion in the plane transverse to \(\mathbf{H}\), the (discrete) nature of the energy spectrum of this motion is unaltered when \(U\) is applied. The nature of the motion in the direction of \(\mathbf{H}\) is altered, however, becoming (as we shall see) finite instead of infinite, i.e. the spectrum becomes discrete instead of continuous. Thus for this motion the field of the well cannot be treated by perturbation theory.
+
+Accordingly, when the variables are separated in Schrödinger's equation (equation (1) of Problem 1, with the added term \(U\psi\) on the left), the radial functions \(R(\rho)\) are taken in the previous form (2); the lowest level corresponds to the values \(n_{p}=m=0\) of the quantum numbers. Substituting in Schrödinger's equation \(\psi=R_{\mathrm{ee}}(\rho)\chi(z)\), multiplying by \(R_{\mathrm{ee}}(\rho)\) and integrating over \(\rho d\rho\), we obtain for \(\chi(z)\) the equation
+\begin{equation*}\archiveformula{- \frac{h^{2}}{2 m} x^{\prime \prime} + \bar{C} (z)_{X} = \epsilon_{X},}\tag{3}\end{equation*}
+where \(\epsilon = E - \frac{1}{2}\hbar\omega,\)
+\begin{equation*}\archiveformula{\bar{U} (z) = \int_{0}^{\infty} L (\sqrt{(z^{2} + \rho^{2})}) R_{00}^{2} (\rho) \rho d \rho .}\end{equation*}
+% Source PDF p. 476
+and \(m\) is again the mass of the particle. This equation has the same form as Schrödinger's equation for one-dimensional motion in a potential well \(U(z)\), with \(\epsilon\) the energy of this motion. We can therefore simply use the result of \hyperref[sec:45]{\S~45}, Problem 1, according to which the discrete level is
+\begin{equation*}\archiveformula{\begin{array}{r l} \epsilon = & - \frac{m}{2 h^{2}} \left[ \int_{- \infty}^{\infty} \bar{U} (z) d z \right]^{2} \\ = & \frac{m}{2 h^{2}} \left[ \int_{- \infty}^{\infty} \int_{0}^{\infty} U (\nu (z^{2} + \rho^{2})) R_{00}^{2} (\rho) \rho d \rho d z \right]^{2}. \end{array}}\tag{4}\end{equation*}
+
+The wave function \(R_{\infty}(\rho)\) is damped at distances \(\rho \sim a_H\). If the magnetic field is so weak that \(a_H \gg a\), the integral over \(\rho\) is governed by the range \(\rho \leqslant a\), in which we can take \(R_{\infty}(\rho) \approx R_{\infty}(0) = 1 / a_H\). Then
+\begin{equation*}\archiveformula{\epsilon = - \frac{m e^{2} H^{2}}{8 \pi^{2} \hbar^{4} \epsilon^{2}} \left(\int U (r) d I^{\prime}\right)^{2};}\tag{5}\end{equation*}
+here \(dV = 2\pi\rho \,\allowbreak d\rho \,\allowbreak dz \to 4\pi r^{2} dr\). In the opposite case of a strong magnetic field, when \(a_{H} \ll a\), the integral in (4) is governed by the range \(\rho \leq a_{H}\), in which we can put \(U(\sqrt{(z^{2} + \rho^{2})}) \approx U(z)\). Then the integral over \(\rho\) reduces to the normalization integral of the function \(R_{00}\) and is equal to unity, so that
+\begin{equation*}\archiveformula{\epsilon = - \frac{2 m}{\hbar^{2}} \left(\int_{0}^{\sigma} U (z) d z\right)^{2}.}\tag{6}\end{equation*}
+
+In either case, an estimate of the integral shows that \(\epsilon \ll \hbar \omega_{H}\).
+
+\noindent \textbf{PROBLEM 3.} Find the energy levels of a hydrogen atom in a magnetic field that is so strong that \(a_{H} \ll a_{B}\), where \(a_{B}\) is the Bohr radius (R. J. Elliott and R. Loudon 1960).
+
+\noindent \textbf{SOLUTION.} With the condition stated, \(\hbar\omega_{H}\gg me^{4}/\hbar^{2}\), the influence of the Coulomb field of the nucleus on the motion of the electron in the plane transverse to H may be regarded as a small perturbation. We thus return to the situation considered in Problem 2, and equation (3) may be used, with
+\begin{equation*}\archiveformula{\bar{U} (z) = - e^{2} \int_{0}^{\infty} \frac{R_{00}^{2} (\rho) \rho}{\sqrt{(\rho^{2} + z^{2})}} d \rho .}\tag{7}\end{equation*}
+
+By writing the radial function \(R_{00}\) in this expression, we take only the energy levels of the longitudinal motion, pertaining to the zero Landau level ( \(\frac{1}{2}\hbar\omega_H\) ) of the transverse motion.
+
+The ground-state wave function \(\chi_{0}(z)\) extends to a distance \(|z|\leq a_{B}\) and varies slowly over this distance (without zeros, so that it does not vanish at \(z = 0\) ). Hence the ground level satisfies the conditions used in \hyperref[sec:45]{\S~45}, Problem 1, and we can use formula (6), which is based on the solution of that problem. The logarithmically divergent integral is "cut off" at an upper limit of distance \(|z|\sim a_{B}\) and at a lower limit \(|z|\sim a_{H}\) (where \(|z|\sim \rho\) and it is not permissible to replace \(\sqrt{(\rho^2 + z^2)}\) by \(|z|\) in (7)). The result is
+\begin{equation*}\archiveformula{\begin{array}{r l} \epsilon_{0} = & - \frac{2 m e^{4}}{\hbar^{2}} \log^{2} \frac{a_{B}}{a_{H}} \\ = & - \frac{m e^{4}}{2 \hbar^{2}} \log^{2} \frac{\hbar^{3} H}{m^{2} c | e |^{3}}. \end{array}}\tag{8}\end{equation*}
+
+This formula has what is called logarithmic accuracy. The assumption made is that not only the ratio \(a_B / a_H\) but also its logarithm is large. A numerical factor in the argument of the logarithm remains undetermined.
+
+The excited states of the discrete spectrum are obtained as solutions of Schrödinger's equation (3) with the field \(\tilde{U}(z)\approx-\epsilon^{2}/z\) (obtained from (7) with \(z\sim a_{B}\gg\rho\) ). But this equation
+% Source PDF p. 477
+can be brought, by the substitution \(\chi = z\phi(z)\), to the form
+\begin{equation*}\archiveformula{- \frac{\hbar^{2}}{2 m} \frac{1}{z^{2}} \frac{\mathrm{d}}{\mathrm{d} z} \left(z^{2} \frac{\mathrm{d} \phi}{\mathrm{d} z}\right) - \frac{e^{2} \phi}{z} = e \phi ,}\tag{9}\end{equation*}
+which is the same as the equation for the radial wave functions of s states in the three-dimensional Coulomb problem. The required levels are therefore given by \eqref{eq:36.10}:
+\begin{equation*}\archiveformula{\epsilon_{n} = - m e^{4 / 2 h^{2} n^{2}},}\tag{10}\end{equation*}
+with \(n = 1,\allowbreak 2,\allowbreak 3,\allowbreak \ldots\). This expression too has only logarithmic accuracy; the next correction term would be small in comparison with the principal term, but only in the ratio \(1 / \log (a_B / a_H)\).
+
+Equation (9) gives the wave function only for z>0. It can be continued into the region z<0 as \(\chi(-z)=\chi(z)\) or as \(\chi(-z)=-\chi(z)\). Accordingly, in this approximation the levels (10) are doubly degenerate. This degeneracy is, however, removed in higher approximations with respect to \(a_{H}/a_{B}\).

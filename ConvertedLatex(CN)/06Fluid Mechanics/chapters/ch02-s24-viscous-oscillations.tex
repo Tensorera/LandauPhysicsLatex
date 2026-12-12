@@ -1,0 +1,115 @@
+\setcounter{section}{23}\section{黏性流体的振动流动}\label{sec:24}
+
+% Source PDF p. 107
+如果浸没在黏性流体中的固体发生振动, 流体也会随之运动, 这样的流动具有许多特性. 为了研究这些特性, 从一个简单而典型的例子开始较为适宜 (G.G.斯托克斯, 1851). 设不可压缩流体以一个无穷大固体平板为边界, 该平板 (在自身所在平面内) 以频率 \(\omega\) 作简谐振动, 需要确定由此引起的流动. 取平板为 \(yz\) 平面, 流体所在区域对应 \(x > 0\), 而 \(y\) 轴方向与平板振动方向一致. 平板的振动速度 \(u\) 是时间的函数, 其形式为 \(A\cos (\omega t + \alpha)\). 把这样的函数写为复变量的实部较为方便: \(u = \mathrm{Re}(u_0\mathrm{e}^{-\mathrm{i}\omega t})\) (常数 \(u_0 = A\mathrm{e}^{-\mathrm{i}\alpha}\) 一般而言是复数; 适当选择时间的起点, 总可以使它成为实数).
+
+我们的计算直到现在仅仅涉及速度 \(u\) 的线性运算, 于是可以省略实部符号并把 \(u\) 当做复数进行运算, 最后取结果的实部即可. 因此, 我们写出
+\begin{equation*}\archiveformula{u_{y} = u = u_{0} \mathrm{e}^{\mathrm{i} \omega t}.}\tag{24.1}\label{eq:24.1}\end{equation*}
+
+\archivenote{① 然而，在充分强的射流中，流动其实会变为湍流 (\hyperref[sec:36]{\S~36}). 我们指出，对于所研究的射流，起雷诺数作用的是无量纲参数 \((P / \rho \nu^2)^{1/2}\).}
+
+\archivenote{② 见: Румер Ю. Б. Прикл. мат. мех. 1952, 16: 255.}
+
+\archivenote{我们还记得, 对于不可压缩黏性流体的任何定常轴对称运动, 如果速度随距离按照 \(1 / r\) 的规律减小, 则流体动力学方程可以化为一个二阶线性常微分方程. 见: Слезкин Н. А. Уч. зап. МГУ. 1934, 2; Прикл. мат. мех. 1954, 18: 764.}
+
+\archivenote{Л. Г. 洛强斯基研究了浸没层流旋转射流 (对管轴的动量矩不为零), 见: Лойцянский Л. Г. Прикл. мат. мех. 1953, 17: 3.}
+
+% Source PDF p. 108
+流体速度应当满足 \(x = 0\) 处的边界条件 \(\pmb{v} = \pmb{u}\), 即
+\begin{equation*}\archiveformula{v_{x} = v_{z} = 0, \quad v_{y} = u.}\end{equation*}
+
+由对称性显然可知, 所有的量只依赖于坐标 \(x\) (和时间 \(t\) ). 因此, 从连续性方程 \(\operatorname{div} \pmb{v} = 0\) 得到
+\begin{equation*}\archiveformula{\frac{\partial v_{x}}{\partial x} = 0,}\end{equation*}
+
+因而 \(v_{x} = \mathrm{const}\), 而根据边界条件, 该常量应为零, 即 \(v_{x} = 0\). 又因为所有的量均与坐标 \(y, z\) 无关, 所以有恒等式 \((\pmb{v} \cdot \nabla) \pmb{v} = 0\). 运动方程 \eqref{eq:15.7} 的形式变为
+\begin{equation*}\archiveformula{\frac{\partial \boldsymbol{v}}{\partial t} = - \frac{1}{\rho} \operatorname{grad} p + \nu \Delta \boldsymbol{v}.}\tag{24.2}\label{eq:24.2}\end{equation*}
+
+此方程是线性的, 其 \(x\) 分量给出 \(\partial p / \partial x = 0\), 即 \(p = \mathrm{const}\).
+
+由对称性显然还可以看出, 速度 \(\pmb{v}\) 的方向处处都与 \(y\) 轴方向一致. 对于 \(v_{y} = v\), 我们有方程
+\begin{equation*}\archiveformula{\frac{\partial v}{\partial t} = \nu \frac{\partial^{2} v}{\partial x^{2}}}\tag{24.3}\label{eq:24.3}\end{equation*}
+
+(其类型与一维导热方程相同). 我们来寻求关于 \(x\) 和 \(t\) 的以下形式的周期解:
+\begin{equation*}\archiveformula{v = u_{0} \mathrm{e}^{\mathrm{i} (k x - \omega t)},}\end{equation*}
+
+并且要求它在 \(x = 0\) 处满足条件 \(\pmb{v} = \pmb{u}\). 代入方程, 得到
+\begin{equation*}\archiveformula{\mathrm{i} \omega = \nu k^{2}, \quad k = \frac{1 + \mathrm{i}}{\delta}, \quad \delta = \sqrt{\frac{2 \nu}{\omega}},}\tag{24.4}\label{eq:24.4}\end{equation*}
+
+从而得到速度
+\begin{equation*}\archiveformula{v = u_{0} \mathrm{e}^{- x / \delta} \mathrm{e}^{\mathrm{i} (x / \delta - \omega t)}}\tag{24.5}\label{eq:24.5}\end{equation*}
+
+(在 \eqref{eq:24.4} 中应这样选取平方根 \(\sqrt{\mathrm{i}}\) 的符号, 使速度随流体深度增加而衰减).
+
+因此, 在黏性流体中能够存在横波: 速度 \(v_{y} = v\) 垂直于波的传播方向. 然而, 这种波在远离导致波动出现的振动平板时迅速衰减. 振幅的衰减按照指数规律进行, 穿透深度为 \(\delta^{①}\). 穿透深度随着频率的增大而减小, 随着流体黏度的增大而增大.
+
+作用于固体平板的摩擦力显然沿 y 轴方向. 单位面积上的摩擦力等于
+\begin{equation*}\archiveformula{\sigma_{x y} = \eta \left. \frac{\partial v_{y}}{\partial x} \right|_{x = 0} = \sqrt{\frac{\omega \eta \rho}{2}} (i - 1) u.}\tag{24.6}\label{eq:24.6}\end{equation*}
+
+\archivenote{① 在深度为 \(\delta\) 处, 振幅减小到原来的 \(1 / e\), 而在一个波长的深度上, 振幅减小到 \(1 / e^{2\pi} \approx 1 / 540\).}
+
+% Source PDF p. 109
+假设 \(u_0\) 是实数并分离 \eqref{eq:24.6} 的实部, 我们得到
+\begin{equation*}\archiveformula{\sigma_{x y} = - \sqrt{\omega \eta \rho} u_{0} \cos \left(\omega t + \frac{\pi}{4}\right).}\end{equation*}
+而振动平板的速度是 \(u = u_{0} \cos \omega t\) ，所以在速度与摩擦力之间存在相位差\footnote{当半无穷大平板振动时 (振动方向平行于其边缘), 会出现与边缘效应有关的附加摩擦力. 关于半无穷大平板振动时黏性流体运动的问题 (以及更一般的关于任意角度楔振动的问题), 都可以借助于方程 \(\Delta f + k^2 f = 0\) 的一类解来求解, 这类解曾被用于楔的衍射理论. 我们在这里仅仅指出以下结果: 半无穷大平板上由于边缘效应而增加的摩擦力, 可以描述为由于平板边缘移动了距离 \(\delta / 2\) 而使其面积增大的结果, 其中 \(\delta\) 由 \eqref{eq:24.4} 给出 (J. D. 朗道, 1947).}.
+
+还容易计算上述流动中的能量耗散的 (时间) 平均值. 可以按照一般公式 \eqref{eq:16.3} 计算, 但此时直接计算摩擦力的功从而得到所求耗散值更为简单. 其实, 单位面积振动平板上的能量耗散率等于力 \(\sigma_{xy}\) 与速度 \(u_y = u\) 的乘积的平均值:
+\begin{equation*}\archiveformula{- \overline{{\sigma_{x y} u}} = \frac{u_{0}^{2}}{2} \sqrt{\frac{\omega \rho \eta}{2}}.}\tag{24.7}\label{eq:24.7}\end{equation*}
+
+它与振动频率的平方根及流体黏度的平方根成正比.
+
+在一般问题中, 平板按照任意规律 \(u = u(t)\) (在自身平面内) 运动, 对于由此导致的流动也可以给出显式的解. 我们不打算在这里给出相应的计算, 因为方程 \eqref{eq:24.3} 的这种解与热传导理论中类似问题的解在形式上是相同的, 而后者将在 \hyperref[sec:52]{\S~52} 中研究 (其解由公式 \eqref{eq:52.15} 给出). 特别地, (单位面积) 平板所受的摩擦力可按照以下公式计算 (对比 \eqref{eq:52.14}):
+\begin{equation*}\archiveformula{\sigma_{x y} = \sqrt{\frac{\eta \rho}{\pi}} \int_{- \infty}^{t} \frac{\mathrm{d} u (\tau)}{\mathrm{d} \tau} \frac{\mathrm{d} \tau}{\sqrt{t - r}}.}\tag{24.8}\label{eq:24.8}\end{equation*}
+
+现在研究振动物体具有任意形状的一般情况. 在上述振动平板的情况下, 流体运动方程中的 \((\pmb{v} \cdot \nabla) \pmb{v}\) 这一项恒等于零. 对于任意形状的固体当然并非如此, 但我们将假设这一项远小于其余各项, 从而仍可忽略. 能够作此假设的必要条件将在后面阐述.
+
+因此, 我们仍将像前面一样从线性方程 \eqref{eq:24.2} 出发. 在该方程两边取旋度, 因为 rot grad p 恒等于零, 所以得到
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \operatorname{rot} \boldsymbol{v} = \nu \Delta \operatorname{rot} \boldsymbol{v},}\tag{24.9}\label{eq:24.9}\end{equation*}
+即 \(\operatorname{rot} v\) 满足热传导方程类型的方程.
+
+但是, 我们在前面已经看到, 这类方程所描述的量是按照指数规律衰减的. 所以我们能够断定, 涡量随着深度增加而衰减. 换言之, 由物体振动所引起的流运在物体周围某一层内是有旋流, 而经过较大距离后就迅速变为势流. 有旋流穿透深度的量级为 \(\delta\).
+
+% Source PDF p. 110
+因此, 可能有两个重要的极限情况. 量 \(\delta\) 可能远大于或远小于流体中的振动物体的尺寸. 设 \(l\) 是该尺寸的量级. 首先考虑 \(\delta \gg l\) 的情况, 这意味着, 应当成立条件 \(l^2\omega \ll \nu\). 除此之外, 我们还假设雷诺数很小. 如果 \(a\) 是物体的振幅, 则其速度的量级为 \(a\omega\), 所以这种流动的雷诺数是 \(\omega a / \nu\). 因此, 我们假设成立条件
+\begin{equation*}\archiveformula{l^{2} \omega \ll \nu , \quad \frac{\omega a l}{\nu} \ll 1.}\tag{24.10}\label{eq:24.10}\end{equation*}
+
+这是低频振动情况. 但是低频又意味着速度随时间缓慢地变化, 所以在一般的运动方程
+\begin{equation*}\archiveformula{\frac{\partial \pmb {v}}{\partial t} + (\pmb {v} \cdot \nabla) \pmb {v} = - \frac{1}{\rho} \nabla p + \nu \Delta \pmb {v}}\end{equation*}
+
+中可以忽略导数 \(\partial \pmb{v} / \partial t\). 还可以忽略项 \((\pmb{v} \cdot \nabla) \pmb{v}\), 因为雷诺数很小.
+
+在运动方程中没有项 \(\partial v / \partial t\), 这意味着定常流动. 因此, 当 \(\delta \gg l\) 时, 流动在每个给定时刻都可看做是定常的. 这表明, 每个给定时刻的流动就相当于物体以该时刻的速度作匀速运动所引起的流动. 例如, 如果讨论一个浸没在流体中的球体, 其振动频率满足不等式 \eqref{eq:24.10} (现在 \(l\) 是球体半径), 就可以下结论说, 球体所受阻力可由低雷诺数下球体匀速运动时的斯托克斯公式 \eqref{eq:20.14} 给出.
+
+现在研究相反的情况, 即 \(l \gg \delta\) 的情况. 为了仍然可以忽略项 \((\pmb{v} \cdot \nabla) \pmb{v}\), 这时还必须成立一个条件: 物体的振幅远小于其尺寸, 即
+\begin{equation*}\archiveformula{l^{2} \omega \gg \nu , \quad a \ll l}\tag{24.11}\label{eq:24.11}\end{equation*}
+
+(注意雷诺数此时根本不必很小). 其实, 我们来估计 \((\pmb{v} \cdot \nabla) \pmb{v}\). 算子 \((\pmb{v} \cdot \nabla)\) 表示沿速度方向的一种微分运算. 但在物体表面附近, 速度方向与切线方向基本一致, 而在这个方向上, 速度仅在物体尺寸量级的距离上才有显著变化, 所以 \((\pmb{v} \cdot \nabla) \pmb{v} \sim v^2 / l \sim a^2 \omega^2 / l\) (速度 \(v\) 本身的量级为 \(a\omega\) ). 导数 \(\partial v / \partial t \sim v\omega \sim a\omega^2\). 对比这两个表达式, 我们看出, 在 \(a \ll l\) 时确实有 \((\pmb{v} \cdot \nabla) \pmb{v} \ll \partial v / \partial t\). 还容易确认, 项 \(\partial v / \partial t\) 和 \(\nu \Delta v\) 此时具有相同的量级.
+
+现在讨论当条件 \eqref{eq:24.11} 成立时振动物体周围流动的性质. 在紧贴物体表面的薄层内, 流动是有旋的, 而对于薄层之外的流体, 流动是有势的\footnote{在平板振动的情况下, 经过距离 \(\delta\) 后不仅 \(\operatorname{rot} v\) 会衰减, 速度 \(v\) 本身也会衰减. 这是因为, 平板在振动时并不会排开流体, 于是距离平板较远的流体仍然保持静止. 在其他形状物体振动的情况下, 物体会排开流体, 流体因而运动起来, 其速度仅在与物体尺寸相当的距离上才有显著衰减.}. 所以,除了紧贴物体的薄层, 各处的流动都可由以下方程描述:
+% Source PDF p. 111
+\begin{equation*}\archiveformula{\operatorname{rot} \boldsymbol{v} = 0, \quad \operatorname{div} \boldsymbol{v} = 0.}\tag{24.12}\label{eq:24.12}\end{equation*}
+由此可知, 还有 \(\Delta v = 0\), 纳维-斯托克斯方程于是化为欧拉方程. 因此, 除了紧贴物体的薄层, 流体处处都像理想流体那样运动.
+
+因为紧贴物体的这一层很薄，所以在为了确定其余部分流体的运动而求解方程\eqref{eq:24.12}时，本来应当把物体表面上必须满足的条件——即流体速度等于物体速度的条件——作为边界条件。然而，理想流体运动方程的解无法满足这些条件，只能要求垂直于物体表面的流体速度分量满足这样的条件。
+
+虽然方程 \eqref{eq:24.12} 不适用于紧贴物体表面的流体层, 但因为从这两个方程解出的速度分布已经满足了法向速度分量所必须满足的边界条件, 所以该分量在物体表面附近的实际变化过程并不重要. 至于切向分量, 则通过求解方程 \eqref{eq:24.12}, 我们得到该分量的某个值, 它不等于物体速度的相应分量, 但这两个速度分量应当相等. 所以, 在紧贴物体的薄层内, 切向速度分量必定发生迅速的变化.
+
+容易确定这种变化的过程. 考虑物体表面的任何一部分, 其尺寸远大于 \(\delta\) 却远小于物体尺寸. 这部分表面可以近似视为平面, 从而可以对它使用关于平面情况的上述结果. 设 \(x\) 轴指向所讨论的这部分表面的法向, 而 \(y\) 轴指向其切向, 并且该方向与这部分表面的切向速度方向一致. 用 \(v_y\) 表示流体相对于物体的速度的切向分量. 在物体表面上, \(v_y\) 应为零. 最后, 设 \(v_0 e^{-i\omega t}\) 是通过求解方程 \eqref{eq:24.12} 而得到的 \(v_y\) 值. 根据本节最初所得结果可以下结论说, 在紧贴物体表面的薄层中, 量 \(v_y\) 在不断接近物体表面时将按照以下规律减小\footnote{速度分布 \eqref{eq:24.13} 是在使物体静止 (在 \(x = 0\) 处 \(v_{y} = 0\) ) 的参考系中写出的。所以, 应取静止物体有势绕流问题的解作为 \(v_{0}\) 。}:
+\begin{equation*}\archiveformula{v_{y} = v_{0} \mathrm{e}^{- \mathrm{i} \omega t} \left[ 1 - \mathrm{e}^{- (1 - \mathrm{i}) x \sqrt{\omega / 2 \nu}} \right].}\tag{24.13}\label{eq:24.13}\end{equation*}
+
+最后, 总的能量耗散率等于振动物体全部表面上的积分
+\begin{equation*}\archiveformula{\overline{{\dot{E}}}_{\mathrm{kin}} = - \frac{1}{2} \sqrt{\frac{\rho \eta \omega}{2}} \oint | v_{0} |^{2} \mathrm{d} f.}\tag{24.14}\label{eq:24.14}\end{equation*}
+
+本节习题计算了在黏性流体中振动的各种物体所受的阻力，这里对这些力作出以下一般说明。我们把物体的运动速度写为复数形式， \(u = u_{0}e^{-i\omega t}\) ，由此得到的阻力F正比于速度u，并且也具有复数形式 \(F = \beta u\) ，其中 \(\beta = \beta_{1} + i\beta_{2}\) 是复常数。该表达式可以写为分别正比于速度u和加速度u的两项之和：
+\begin{equation*}\archiveformula{F = (\beta_{1} + \mathrm{i} \beta_{2}) u = \beta_{1} u - \frac{\beta_{2}}{\omega} \dot{u},}\tag{24.15}\label{eq:24.15}\end{equation*}
+% Source PDF p. 112
+其中的系数是实数.
+
+能量耗散率的 (时间) 平均值可以通过阻力与速度乘积的平均值来计算. 当然, 此时首先应当取上述表达式的实部, 即
+\begin{equation*}\archiveformula{u = \frac{1}{2} (u_{0} \mathrm{e}^{- \mathrm{i} \omega t} + u_{0}^{*} \mathrm{e}^{\mathrm{i} \omega t}), F = \frac{1}{2} (u_{0} \beta \mathrm{e}^{- \mathrm{i} \omega t} + u_{0}^{*} \beta^{*} \mathrm{e}^{\mathrm{i} \omega t}).}\end{equation*}
+
+注意到 \(\mathrm{e}^{\pm 2\mathrm{i}\omega t}\) 的平均值等于零，我们得到
+\begin{equation*}\archiveformula{\overline{{{\dot{E}}}}_{\mathrm{kin}} = \overline{{{F u}}} = \frac{1}{4} (\beta + \beta^{*}) | u_{0} |^{2} = \frac{1}{2} \beta_{1} | u_{0} |^{2}.}\tag{24.16}\label{eq:24.16}\end{equation*}
+
+我们由此看出, 能量耗散只与量 \(\beta\) 的实部有关, 阻力 \eqref{eq:24.15} 的相应部分 (正比于速度的部分) 可以称为耗散部分. 阻力的另一部分 (由 \(\beta\) 的虚部确定的部分) 正比于加速度且不涉及能量耗散, 可以称为惯性部分.
+
+采用类似方法可以给出在黏性流体中作旋转振动的物体所受的力矩.

@@ -1,0 +1,105 @@
+\setcounter{section}{48}\section{一般传热方程}\label{sec:49}
+
+% Source PDF p. 226
+我们在 \hyperref[sec:2]{\S~2} 最后已经指出, 封闭的流体动力学方程组应当包含五个方程. 对于有热传导和内摩擦过程的流体, 连续性方程仍然是其中的一个方程, 欧拉方程则要换为纳维-斯托克斯方程. 至于第五个方程, 对于理想流体有熵守恒方程 \eqref{eq:2.6}, 但这个方程对于黏性流体当然并不成立, 因为在黏性流体中有不可逆的能量耗散过程.
+
+在理想流体中, 能量守恒定律可由方程 \eqref{eq:6.1} 表示:
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \left(\frac{\rho v^{2}}{2} + \rho \varepsilon\right) = - \operatorname{div} \left[ \rho v \left(\frac{v^{2}}{2} + w\right) \right].}\end{equation*}
+
+左边是单位体积流体的能量变化率, 右边是能流密度的散度. 在黏性流体中, 能量守恒定律当然也成立: 某区域内流体总能量的变化率仍然应当等于通过该区域边界面的总能流. 但是, 能流密度现在具有另外的形式. 首先, 除了与流动中的直接质量输运有关的能流 \(\rho v(v^2 / 2 + w)\), 还有与内摩擦过程有关的能流. 后者可由矢量 \(v \cdot \sigma'\) 表示, 其分量为 \(v_i \sigma_{ik}'\) (见 \hyperref[sec:16]{\S~16}). 不过, 这并未包括能流中的所有附加项.
+
+如果温度在流体所占区域中不是处处相同，则除了上述两种机理的能量输运，还有一种通过被称为热传导的方式发生的热量输运。这意味着分子能量从高温处向低温处的直接输运。这种输运与宏观运动无关，即使在静止流体中也会发生。
+
+我们用 q 表示由热传导引起的热流密度. 热流 q 与沿流体的温度变化有关. 在温度梯度不太大的情形下, 立即就可以写出这种关系. 我们实际所涉及的热传导现象恰恰几乎总是这样的情形. 于是, 我们可以把 q 展开为温度梯度的幂级数, 并且只取展开式中的一次项. 展开式中的常数项应当为零, 因为当 \(\nabla T\) 为零时 q 应当同时为零. 因此, 我们得到
+% Source PDF p. 227
+\begin{equation*}\archiveformula{\boldsymbol{q} = - \varkappa \nabla T.}\tag{49.1}\label{eq:49.1}\end{equation*}
+
+系数 \(\pmb{\varkappa}\) 称为热导率. 因为能流的方向应当从高温处指向低温处, 即 \(\pmb{q}\) 和 \(\nabla T\) 必须指向相反的方向, 所以由此立刻可以看出, 热导率总是正的. 一般而言, 系数 \(\pmb{\varkappa}\) 是温度和压强的函数.
+
+因此, 当存在黏性和热传导时, 流体中的总能流密度等于以下各项之和:
+\begin{equation*}\archiveformula{\rho \boldsymbol{v} \left(\frac{v^{2}}{2} + w\right) - \boldsymbol{v} \cdot \symbf{\sigma}^{\prime} - \varkappa \nabla T.}\end{equation*}
+与此相应, 一般的能量守恒定律可以由以下方程表示:
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \left(\frac{\rho v^{2}}{2} + \rho \varepsilon\right) = - \operatorname{div} \left[ \rho \boldsymbol{v} \left(\frac{v^{2}}{2} + w\right) - \boldsymbol{v} \cdot \symbf{\sigma}^{\prime} - \varkappa \nabla T \right].}\tag{49.2}\label{eq:49.2}\end{equation*}
+
+这个方程可以用来封闭黏性流体的流体动力学方程组. 不过, 利用运动方程把这个方程变换为另一种形式将更为方便. 为此, 我们从运动方程出发来计算单位体积流体的能量对时间的导数. 我们有
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \left(\frac{\rho v^{2}}{2} + \rho \varepsilon\right) = \frac{v^{2}}{2} \frac{\partial \rho}{\partial t} + \rho \boldsymbol{v} \cdot \frac{\partial \boldsymbol{v}}{\partial t} + \rho \frac{\partial \varepsilon}{\partial t} + \varepsilon \frac{\partial \rho}{\partial t}.}\end{equation*}
+
+由连续性方程消去 \(\partial\rho/\partial t\) ，由纳维-斯托克斯方程消去 \(\partial v/\partial t\) ，得到
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \left(\frac{\rho v^{2}}{2} + \rho \varepsilon\right) = - \frac{v^{2}}{2} \operatorname{div} (\rho \boldsymbol{v}) - \rho \boldsymbol{v} \cdot \nabla \frac{v^{2}}{2} - \boldsymbol{v} \cdot \nabla p + v_{i} \frac{\partial \sigma_{i k}^{\prime}}{\partial x_{k}} + \rho \frac{\partial \varepsilon}{\partial t} - \varepsilon \operatorname{div} (\rho \boldsymbol{v}).}\end{equation*}
+
+现在利用热力学关系式
+\begin{equation*}\archiveformula{\mathrm{d} \varepsilon = T \mathrm{d} s - p \mathrm{d} V = T \mathrm{d} s + \frac{p}{\rho^{2}} \mathrm{d} \rho ,}\end{equation*}
+
+于是
+\begin{equation*}\archiveformula{\frac{\partial \varepsilon}{\partial t} = T \frac{\partial s}{\partial t} + \frac{p}{\rho^{2}} \frac{\partial \rho}{\partial t} = T \frac{\partial s}{\partial t} - \frac{p}{\rho^{2}} \operatorname{div} (\rho \boldsymbol{v}).}\end{equation*}
+
+把它代入前一个等式并引入焓 \(w = \varepsilon + p / \rho\) ，我们求出
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \left(\frac{\rho v^{2}}{2} + \rho \varepsilon\right) = - \left(\frac{v^{2}}{2} + w\right) \operatorname{div} (\rho \boldsymbol{v}) - \rho \boldsymbol{v} \cdot \nabla \frac{v^{2}}{2} - \boldsymbol{v} \cdot \nabla p + \rho T \frac{\partial s}{\partial t} + v_{i} \frac{\partial \sigma_{i k}^{\prime}}{\partial x_{k}}.}\end{equation*}
+
+进一步, 由热力学关系式 \(\mathrm{d}w = T\mathrm{d}s + \mathrm{d}p / \rho\) 有
+\begin{equation*}\archiveformula{\nabla p = \rho \nabla w - \rho T \nabla s,}\end{equation*}
+% Source PDF p. 228
+所以等式右边最后一项可以写为以下形式:
+\begin{equation*}\archiveformula{v_{i} \frac{\partial \sigma_{i k}^{\prime}}{\partial x_{k}} = \frac{\partial}{\partial x_{k}} (v_{i} \sigma_{i k}^{\prime}) - \sigma_{i k}^{\prime} \frac{\partial v_{i}}{\partial x_{k}} \equiv \mathrm{div} (\pmb {v} \cdot \pmb {\sigma}^{\prime}) - \sigma_{i k}^{\prime} \frac{\partial v_{i}}{\partial x_{k}}.}\end{equation*}
+
+把这些表达式代入上面的等式, 然后先加上再减去 \(\operatorname{div}(\varkappa \nabla T)\), 就得到
+\begin{equation*}\archiveformula{\begin{array}{r l} \frac{\partial}{\partial t} \left(\frac{\rho v^{2}}{2} + \rho \varepsilon\right) = - \operatorname{div} \left[ \rho \boldsymbol{v} \left(\frac{v^{2}}{2} + w\right) - \boldsymbol{v} \cdot \symbf{\sigma}^{\prime} - \varkappa \nabla T \right] \\ & + \rho T \left(\frac{\partial s}{\partial t} + \boldsymbol{v} \cdot \nabla s\right) - \sigma_{i k}^{\prime} \frac{\partial v_{i}}{\partial x_{k}} - \operatorname{div} (\varkappa \nabla T). \end{array}}\tag{49.3}\label{eq:49.3}\end{equation*}
+
+把体积能对时间的导数的这个表达式与 \eqref{eq:49.2} 进行对比, 得到方程
+\begin{equation*}\archiveformula{\rho T \left(\frac{\partial s}{\partial t} + \pmb {v} \cdot \nabla s\right) = \sigma_{i k}^{\prime} \frac{\partial v_{i}}{\partial x_{k}} + \mathrm{div} (\pmb {\varkappa} \nabla T).}\tag{49.4}\label{eq:49.4}\end{equation*}
+
+我们将称这个方程为一般传热方程. 假如没有黏性和热传导, 其右边为零, 就得到理想流体的熵守恒方程 \eqref{eq:2.6}.
+
+需要注意关于方程 \eqref{eq:49.4} 的以下说明. 左边的表达式正好是质量熵对时间的全导数 \(\mathrm{ds} / \mathrm{dt}\) 乘以 \(\rho T\), 该全导数给出流体微元在空间中移动过程中的质量熵变化率. 因此, \(T \mathrm{ds} / \mathrm{dt}\) 是单位质量流体在单位时间内获得的热量, 而 \(\rho T \mathrm{ds} / \mathrm{dt}\) 是单位体积流体在单位时间内获得的热量. 所以我们从 \eqref{eq:49.4} 看出, 单位体积流体所获得的热量为
+\begin{equation*}\archiveformula{\sigma_{i k}^{\prime} \frac{\partial v_{i}}{\partial x_{k}} + \mathrm{div} (\varkappa \nabla T).}\end{equation*}
+这里第一项是由于黏性而耗散为热的能量，而第二项是通过热传导进入上述流体所占区域的热量.
+
+把 \(\sigma_{ik}^{\prime}\) 的表达式 \eqref{eq:15.3} 代入方程 \eqref{eq:49.4} 右边第一项并展开:
+\begin{equation*}\archiveformula{\sigma_{i k}^{\prime} \frac{\partial v_{i}}{\partial x_{k}} = \eta \frac{\partial v_{i}}{\partial x_{k}} \left(\frac{\partial v_{i}}{\partial x_{k}} + \frac{\partial v_{k}}{\partial x_{i}} - \frac{2}{3} \delta_{i k} \frac{\partial v_{l}}{\partial x_{l}}\right) + \zeta \frac{\partial v_{i}}{\partial x_{k}} \delta_{i k} \frac{\partial v_{l}}{\partial x_{l}}.}\end{equation*}
+
+容易验证, 第一项可以写为
+\begin{equation*}\archiveformula{\frac{\eta}{2} \left(\frac{\partial v_{i}}{\partial x_{k}} + \frac{\partial v_{k}}{\partial x_{i}} - \frac{2}{3} \delta_{i k} \frac{\partial v_{l}}{\partial x_{l}}\right)^{2}}\end{equation*}
+的形式, 对第二项则有
+\begin{equation*}\archiveformula{\zeta \frac{\partial v_{i}}{\partial x_{k}} \delta_{i k} \frac{\partial v_{l}}{\partial x_{l}} = \zeta \frac{\partial v_{i}}{\partial x_{i}} \frac{\partial v_{l}}{\partial x_{l}} \equiv \zeta (\operatorname{div} \boldsymbol{v})^{2}.}\end{equation*}
+
+因此, 方程 \eqref{eq:49.4} 的形式化为
+\begin{equation*}\archiveformula{\dot{\rho} T \left(\frac{\partial s}{\partial t} + \boldsymbol{v} \cdot \nabla s\right) = \operatorname{div} (\varkappa \nabla T) + \frac{\eta}{2} \left(\frac{\partial v_{i}}{\partial x_{k}} + \frac{\partial v_{k}}{\partial x_{i}} - \frac{2}{3} \delta_{i k} \frac{\partial v_{l}}{\partial x_{l}}\right)^{2} + \zeta (\operatorname{div} \boldsymbol{v})^{2}.}\tag{49.5}\label{eq:49.5}\end{equation*}
+
+% Source PDF p. 229
+经过不可逆的热传导过程和内摩擦过程, 流体的熵增加了. 这里所讨论的当然不是单独每个流体微元的熵, 而是整个流体的总熵, 它等于积分 \(\int \rho s \mathrm{d}V\). 单位时间内的熵变化率可由以下导数给出:
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \int \rho s \mathrm{d} V = \int \frac{\partial(\rho s)}{\partial t} \mathrm{d} V.}\end{equation*}
+
+利用连续性方程和方程 \eqref{eq:49.5}, 我们有
+\begin{equation*}\archiveformula{\begin{array}{r l} \frac{\partial(\rho s)}{\partial t} = & \rho \frac{\partial s}{\partial t} + s \frac{\partial \rho}{\partial t} = - s \operatorname{div} (\rho \boldsymbol{v}) - \rho \boldsymbol{v} \cdot \nabla s + \frac{1}{T} \operatorname{div} (\varkappa \nabla T) \\ & + \frac{\eta}{2 T} \left(\frac{\partial v_{i}}{\partial x_{k}} + \frac{\partial v_{k}}{\partial x_{i}} - \frac{2}{3} \delta_{i k} \frac{\partial v_{l}}{\partial x_{l}}\right)^{2} + \frac{\zeta}{T} (\operatorname{div} \boldsymbol{v})^{2}. \end{array}}\end{equation*}
+
+前面两项之和给出 \(-\mathrm{div}(\rho sv)\), 其体积分可以变换为熵流 \(\rho sv^{①}\) 的曲面积分. 如果研究在无穷远处静止的无界流体, 我们就可以让边界面移动至无穷远处, 这时曲面积分中的被积函数等于零, 所以积分也等于零. 第三项的积分可以变换如下:
+\begin{equation*}\archiveformula{\int \frac{1}{T} \operatorname{div} (\varkappa \nabla T) \mathrm{d} V = \int \operatorname{div} \frac{\varkappa \nabla T}{T} \mathrm{d} V + \int \frac{\varkappa (\nabla T)^{2}}{T^{2}} \mathrm{d} V.}\end{equation*}
+
+认为流体温度在无穷远处足够快地趋于一个常极限值, 我们把第一个积分变换为无穷远处曲面上的积分, 在该曲面上 \(\nabla T = 0\), 所以该积分为零.
+
+于是可以得到
+\begin{equation*}\archiveformula{\begin{array}{l} \frac{\partial}{\partial t} \int \rho s \mathrm{d} V = \int \frac{\varkappa (\nabla T)^{2}}{T^{2}} \mathrm{d} V + \int \frac{\eta}{2 T} \left(\frac{\partial v_{i}}{\partial x_{k}} + \frac{\partial v_{k}}{\partial x_{i}} - \frac{2}{3} \delta_{i k} \frac{\partial v_{l}}{\partial x_{l}}\right)^{2} \mathrm{d} V \\ + \int \frac{\zeta}{T} (\operatorname{div} \boldsymbol{v})^{2} \mathrm{d} V. \end{array}}\tag{49.6}\label{eq:49.6}\end{equation*}
+
+第一项是由热传导引起的熵增长率, 其他两项则是由内摩擦引起的熵增长率.
+
+熵只能增加, 即三项之和 \eqref{eq:49.6} 必须是正的. 另一方面, 其中每一项中的被积函数都有可能不为零, 即使其余两个积分为零时也是如此. 所以, 上述每
+\begin{equation*}\archiveformula{\frac{\partial(\rho s)}{\partial t} = - \operatorname{div} \left[ \rho s v - \frac{x \nabla T}{T} \right] + \frac{x (\nabla T)^{2}}{T^{2}} + \frac{\eta}{2 T} \left(\frac{\partial v_{i}}{\partial x_{k}} + \frac{\partial v_{k}}{\partial x_{i}} - \frac{2}{3} \delta_{i k} \frac{\partial v_{l}}{\partial x_{l}}\right)^{2} + \frac{\zeta}{T} (\operatorname{div} v)^{2}.}\end{equation*}
+
+\archivenote{① 再对这个方程右边第三项进行变换 (见下文), 则有}
+
+\archivenote{因此, 在考虑热传导时, 熵流不仅包括 \(\rho sv\), 而且包括 \(-(x\nabla T)/T\). 右边最后三项通常统称为熵产生, 分别表示由热传导、剪切黏性和体积黏性这三种不可逆因素引起的体积熵增长率. 熵流对体积熵的贡献可正可负, 但熵产生恒为正. ——译者}
+
+% Source PDF p. 230
+一个积分都是正的. 由此可知, 除了我们已经知道 \(\pmb{\varkappa}\) 和 \(\pmb{\eta}\) 是正的以外, 第二黏度 \(\zeta\) 也是正的.
+
+在推导公式 \eqref{eq:49.1} 时已经默认, 热流只取决于温度梯度, 而与压强梯度无关. 这个假设并不是从一开始就显而易见的, 现在可以用以下方法加以证明. 假如 \(q\) 包含正比于 \(\nabla p\) 的一项, 则在熵变化率表达式 \eqref{eq:49.6} 中还应当补充一项, 其中的被积函数包含乘积 \(\nabla p \cdot \nabla T\). 因为这一项可正可负, 所以熵对时间的导数不一定为正, 而这是不可能的.
+
+最后, 还必须对上述讨论作出以下详细说明. 严格地说, 具有速度梯度和温度梯度的流体是热力学非平衡的系统, 而在这样的系统中, 各热力学量的通常定义已经失去意义, 因而必须加以修正. 我们在这里默认采用的定义首先意味着, \(\rho, \varepsilon\) 和 \(\pmb{v}\) 的定义仍然与以前一样: \(\rho\) 和 \(\rho \varepsilon\) 是单位体积流体的质量和内能, \(\pmb{v}\) 是单位质量流体的动量. 有了这些定义, 其余热力学量就可以定义为 \(\rho\) 和 \(\varepsilon\) 的函数, 即它们在热平衡态下的相应函数①. 但是这样一来, 熵 \(s = s(\varepsilon, \rho)\) 已经不是真正的热力学熵: 严格地说, 积分 \(\int \rho s \mathrm{~d} V\) 不再是必定随时间而增加的量. 尽管如此, 还是容易看出, 当速度梯度和温度梯度很小时, \(s\) 在这里所采用的近似下就是真正的熵.
+
+其实, 如果存在某些梯度, 则一般而言, 在熵的表达式中会出现与这些梯度有关的一些附加项 (除了 \(s(\rho, \varepsilon)\) ). 不过, 只有梯度的线性项 (例如正比于标量 \(\operatorname{div} v\) 的项) 才会出现在上述结果中. 这些项本来可正可负, 但是因为熵的平衡值 \(s = s(\rho, \varepsilon)\) 是最大的可能值, 所以它们在本质上应当都是负的. 因此, 熵对各种小梯度的幂级数展开式只能包含 (除了零阶项以外) 二阶项和更高阶的项.
+
+从本质上讲, 在 \hyperref[sec:15]{\S~15} 中已经有类似的说明 (参看 52 页的脚注), 因为速度梯度的出现就已经是热力学非平衡现象. 的确, 黏性流体动量流密度张量表达式中的压强 \(p\) 应当被理解为热平衡下的函数 \(p = p(\rho, \varepsilon)\). 严格地说, 这时 \(p\) 已经不是通常意义下的压强, 即它不等于作用在面微元上的法向力. 与熵的上述情况不同, 二者在这里的区别在小梯度的一阶量上就已经表现出来: 我们已经看到, 除了 \(p\) 以外, 在法向力中还出现正比于 \(\operatorname{div} v\) 的一项 (对于不可压缩流体不存在这一项, 于是差别只是更高阶的量).
+
+因此, 在我们所考虑的并且一直采用的近似下 (即忽略速度、温度等量的更高阶导数时), 在考虑热传导的黏性流体运动方程组中出现的三个系数 \(\eta, \zeta, \varkappa\) 完全确定了这种流体的流体动力学性质. 在方程组中再引入任何附加项 (例如在质量流密度中引入正比于密度梯度或温度梯度的项) 都没有物理意义, 这在最好的情况下仅仅表示基本物理量的定义发生改变. 例如, 这将导致速度不再是单位质量流体的动量①.
+
+\archivenote{① 这相当于认为单独的流体微元处于热力学平衡态 (局域平衡假设). ——译者}

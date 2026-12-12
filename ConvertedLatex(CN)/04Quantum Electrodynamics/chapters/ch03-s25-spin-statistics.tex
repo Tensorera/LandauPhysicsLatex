@@ -1,0 +1,54 @@
+\setcounter{section}{24}\section{自旋和统计的联系}\label{sec:25}
+
+% Source PDF p. 111
+自旋 \(\frac{1}{2}\) 粒子的场 (旋量场) 的二次量子化采用和 \hyperref[sec:11]{\S~11} 中标量场二次量子化类似的方法进行.
+
+这里不重复推导过程, 我们直接写出和公式 \eqref{eq:11.2} 完全类似的场算符表示式:
+\begin{equation*}\archiveformula{\begin{array}{r l} & {\widehat {\psi} = \sum_{\pmb {p} \sigma} \frac{1}{\sqrt{2 \varepsilon}} (\widehat {a}_{\pmb {p} \sigma} u_{p \sigma} \mathrm{e}^{- \mathrm{i} p x} + \widehat {b}_{\pmb {p} \sigma}^{+} u_{- p - \sigma} \mathrm{e}^{\mathrm{i} p x}),} \\ & {\widehat {\overline{{\psi}}} \equiv \widehat {\psi}^{+} \gamma^{0} = \sum_{\pmb {p} \sigma} \frac{1}{\sqrt{2 \varepsilon}} (\widehat {a}_{\pmb {p} \sigma}^{+} \overline{{u}}_{p \sigma} \mathrm{e}^{\mathrm{i} p x} + \widehat {b}_{\pmb {p} \sigma} \overline{{u}}_{- p - \sigma} \mathrm{e}^{- \mathrm{i} p x});} \end{array}}\tag{25.1}\label{eq:25.1}\end{equation*}
+其中求和对动量 p 的所有值及 \(\sigma = \pm \frac{1}{2}\) 进行. 反粒子的湮没算符 \(\widehat{b}_{p\sigma}\) (和粒子的湮没算符 \(\widehat{a}_{p\sigma}\) 一样) 作为函数的系数出现, 此函数与坐标的依赖关系 \((\mathrm{e}^{\mathrm{i}p \cdot r})\) 对应一个动量为 p 的态\footnote{两个函数还都对应静止系中的同一自旋分量值 \(\sigma\); 对函数 \(\overline{\psi}_{-p - \sigma}\), 将在 \hyperref[sec:26]{\S~26} 中证明这一点 (参见 \eqref{eq:26.10}).}.
+
+为计算旋量场的哈密顿算符, 并不需要确定其能量动量张量 (如对标量场那样), 因为在这种情况下存在着一个粒子的哈密顿, 借助它就可导出波动方程 (狄拉克方程)\eqref{eq:21.12}. 这个粒子在波函数为 \(\psi\) 的状态中的平均能量为积分
+\begin{equation*}\archiveformula{\int \psi^{*} \widehat {H} \psi \mathrm{d}^{3} x = \mathrm{i} \int \psi^{*} \frac{\partial \psi}{\partial t} \mathrm{d}^{3} x = \mathrm{i} \int \overline{{{\psi}}} \gamma^{0} \frac{\partial \psi}{\partial t} \mathrm{d}^{3} x.}\tag{25.2}\label{eq:25.2}\end{equation*}
+
+% Source PDF p. 112
+值得注意的是，“能量密度”(被积函数)在这里不是一个正定的量.
+
+在 \eqref{eq:25.2} 式中将函数 \(\psi\) 和 \(\overline{\psi}\) 换成 \(\psi\) 算符, 利用不同 \(p\) 值或 \(\sigma\) 值的波函数的正交性, 并应用波幅的关系式 \(\overline{u}_{\pm p\sigma} \gamma^0 u_{\pm p\sigma} = 2\varepsilon\), 我们得到场的哈密顿算符为
+\begin{equation*}\archiveformula{\widehat {H} = \sum_{\boldsymbol{p} \sigma} \varepsilon (\widehat {a}_{\boldsymbol{p} \sigma}^{+} \widehat {a}_{\boldsymbol{p} \sigma} - \widehat {b}_{\boldsymbol{p} \sigma} \widehat {b}_{\boldsymbol{p} \sigma}^{+}).}\tag{25.3}\label{eq:25.3}\end{equation*}
+由此可见, 在此情形必须采用费米量子化:
+\begin{equation*}\archiveformula{\{\widehat {a}_{\pmb {p} \sigma}, \widehat {a}_{\pmb {p} \sigma}^{+} \}_{+} = 1, \quad \{\widehat {b}_{\pmb {p} \sigma}, \widehat {b}_{\pmb {p} \sigma}^{+} \}_{+} = 1,}\tag{25.4}\label{eq:25.4}\end{equation*}
+
+并且其余各对算符 \(\widehat{a},\widehat{a}^{+},\widehat{b},\widehat{b}^{+}\) 互相之间都是反对易的 (参见第三卷, §65), 实际上, 哈密顿算符 \eqref{eq:25.3} 这时可改写为
+\begin{equation*}\archiveformula{\widehat {H} = \sum_{\boldsymbol{p} \sigma} \varepsilon (\widehat {a}_{\boldsymbol{p} \sigma}^{+} \widehat {a}_{\boldsymbol{p} \sigma} + \widehat {b}_{\boldsymbol{p} \sigma}^{+} \widehat {b}_{\boldsymbol{p} \sigma} - 1),}\end{equation*}
+而能量本征值 (和通常一样, 略去无限大的相加常数) 为
+\begin{equation*}\archiveformula{E = \sum_{\boldsymbol{p} \sigma} \varepsilon (N_{\boldsymbol{p} \sigma} + \overline{{{{N}}}}_{\boldsymbol{p} \sigma}),}\tag{25.5}\label{eq:25.5}\end{equation*}
+
+它应该是, 也确实是一个正定的量. 而在玻色量子化时, 根据 \eqref{eq:25.3}, 我们将得到本征值
+\begin{equation*}\archiveformula{\sum \varepsilon (N_{\boldsymbol{p} \sigma} - \overline{{N}}_{\boldsymbol{p} \sigma}),}\end{equation*}
+
+它不是正定的量, 因此是没有意义的.
+
+对于系统的动量可得到一个与 \eqref{eq:25.5} 式类似的表示式, 即算符 \(\int \widehat{\psi}^{+}\widehat{p}\widehat{\psi}\mathrm{d}^{3}x\) 的本征值:
+\begin{equation*}\archiveformula{\boldsymbol{P} = \sum_{\boldsymbol{p} \sigma} \boldsymbol{p} (N_{\boldsymbol{p} \sigma} + \overline{{N}}_{\boldsymbol{p} \sigma})}\tag{25.6}\label{eq:25.6}\end{equation*}
+
+四维流算符为
+\begin{equation*}\archiveformula{\widehat {j}^{\mu} = \widehat {\overline{{\psi}}} \gamma^{\mu} \widehat {\psi},}\tag{25.7}\label{eq:25.7}\end{equation*}
+
+对场的“电荷”算符我们得到
+\begin{equation*}\archiveformula{\widehat {Q} = \int \widehat {\overline{{{\psi}}}} \gamma^{0} \widehat {\psi} \mathrm{d}^{3} x = \sum_{\boldsymbol{p} \sigma} (\widehat {a}_{\boldsymbol{p} \sigma}^{+} \widehat {a}_{\boldsymbol{p} \sigma} + \widehat {b}_{\boldsymbol{p} \sigma} \widehat {b}_{\boldsymbol{p} \sigma}^{+}) = \sum_{\boldsymbol{p} \sigma} (\widehat {a}_{\boldsymbol{p} \sigma}^{+} \widehat {a}_{\boldsymbol{p} \sigma} - \widehat {b}_{\boldsymbol{p} \sigma}^{+} \widehat {b}_{\boldsymbol{p} \sigma} + 1),}\tag{25.8}\label{eq:25.8}\end{equation*}
+
+其本征值为
+\begin{equation*}\archiveformula{Q = \sum_{\boldsymbol{p} \sigma} (N_{\boldsymbol{p} \sigma} - \overline{{{{N}}}}_{\boldsymbol{p} \sigma})}\tag{25.9}\label{eq:25.9}\end{equation*}
+
+% Source PDF p. 113
+这样, 我们再次遇到粒子与反粒子的概念, \hyperref[sec:11]{\S~11} 中对其的全部讨论在这里仍适用.
+
+然而, 零自旋粒子是玻色子, 而自旋 \(\frac{1}{2}\) 的粒子是费米子. 假如我们考察这种差别的形式上的起源, 就会看到这个差别的产生是由于标量场和旋量场的“能量密度”表示式的性质不同. 在标量场的情况下, 这个表示式是正定的, 因而哈密顿算符 \eqref{eq:11.3} 中的两项 \((\widehat{a}^{+}\widehat{a}\) 与 \(\widehat{b}^{+}\widehat{b})\) 都是正号, 为保证能量本征值是正的, \(\widehat{bb}^{+}\) 换成 \(\widehat{b}^{+}\widehat{b}\) 必须不变号, 即按照玻色对易法则进行. 而在旋量场的情形下, “能量密度”不是正定的量, 因而哈密顿算符 \eqref{eq:25.3} 中的项 \(\widehat{b}^{+}\widehat{b}\) 是负号; 为了得到正的本征值, \(\widehat{bb}^{+}\) 换成 \(\widehat{b}^{+}\widehat{b}\) 必须伴随符号的改变, 即按费米子对易法则进行.
+
+另一方面, 能量密度的形式直接依赖于波函数的变换性质与相对论不变性的要求. 在这个意义上可以说, 自旋与粒子所遵守的统计学的关系也是这些要求的直接结果.
+
+从自旋为 \(\frac{1}{2}\) 的粒子是费米子这一事实还可得出一个普遍的结论: 所有半整数自旋的粒子都是费米子, 而所有整数自旋的粒子都是玻色子 (包括零自旋粒子, 在 \hyperref[sec:11]{\S~11} 中曾证明)\footnote{粒子的自旋和它所遵守的统计学的关系的起源, 是泡利首先阐明的 (W. Pauli, 1940).}.
+
+这是很明显的, 因为自旋为 \(s\) 的粒子可以想象成是由 \(2s\) 个 \(\frac{1}{2}\) 自旋粒子“组成”的. 当 \(s\) 为半整数时, \(2s\) 为奇数, \(s\) 为整数时 \(2s\) 为偶数. 包含偶数个费米子的“复合”粒子是玻色子, 而包含奇数个费米子的“复合”粒子是费米子\footnote{这里假设所有自旋相同的粒子应服从相同的统计学 (不管它们是如何 “组成” 的). 这个假设的正确性可由如下论证看出. 例如, 若存在自旋为零的费米子, 那么, 由一个自旋为零的费米子和一个自旋为 \(\frac{1}{2}\) 的费米子将组成一个自旋为 \(\frac{1}{2}\) 的粒子, 它应该是玻色子, 这和对 \(\frac{1}{2}\) 自旋所证明过的一般结论相矛盾.}.
+
+如果一个系统由不同类型的粒子组成, 那么对各种粒子应该分开定义其产生算符与湮没算符. 这时, 属于不同玻色子的算符或属于玻色子与费米子的算符是互相对易的. 至于属于不同费米子的算符, 在非相对论性理论中, 可以认为它们或者是对易的, 或者是反对易的 (第三卷, §65). 在相对论性理论中, 允许粒子互相转变, 不同费米子的产生算符与湮没算符必须看成是反对易的, 如同属于同一费米子的不同状态一样.

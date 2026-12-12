@@ -1,0 +1,78 @@
+## 题面
+
+> [中文第 5 卷 · §42 · 第 2 题 · 原书 PDF 第 122 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s42-problems.tex) / [英文第 5 卷 · §42 · 第 2 题 · 原书 PDF 第 141 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s42-problems.tex)
+
+两个容器中装有同一种理想气体。两份气体的温度均为 $T$，各含 $N$ 个粒子，压强分别为 $P_1$ 和 $P_2$。现将两个容器连通，求气体达到新平衡时的熵变。
+
+## 解答
+
+### 解题思路
+
+先用总能量和总体积确定连通后的平衡温度与压强。因为两份气体属于同一种气体，求末态熵时应把它们作为含 $2N$ 个粒子的整体，并使用末态的每粒子体积。
+
+### 连通后的平衡状态
+
+按题意取两个容器刚性、连通管体积可忽略，并将连通过程视为对外无热量和功交换。温度取能量单位，即 $k_B=1$。初态的体积分别为
+
+$$
+V_1=\frac{NT}{P_1},\qquad V_2=\frac{NT}{P_2}.
+$$
+
+理想气体的内能只依赖温度和粒子数。同种气体的总内能守恒，粒子总数仍为 $2N$，因此末态温度仍为 $T$。设末态压强为 $P$，则
+
+$$
+\frac1P=\frac{V_1+V_2}{2NT}
+=\frac12\left(\frac1{P_1}+\frac1{P_2}\right),
+\qquad P=\frac{2P_1P_2}{P_1+P_2}.
+$$
+
+### 计算熵变
+
+在固定温度和粒子数 $N_*$ 下，理想气体满足 $(\partial S/\partial V)_T=(\partial P/\partial T)_V=N_*/V$。结合熵的广延性，可写成
+
+$$
+S(T,V,N_*)=N_*s_*(T)+N_*\ln\frac{V}{N_*v_*},
+$$
+
+其中 $v_*$ 为任取的参考体积，$s_*(T)$ 是同种气体共有的温度函数。初态熵是两份气体的熵之和。末态体积为 $V_1+V_2$，粒子数为 $2N$。作差后，温度项和参考体积抵消，
+
+$$
+\begin{aligned}
+\Delta S
+&=2N\ln\frac{V_1+V_2}{2Nv_*}
+-N\ln\frac{V_1}{Nv_*}-N\ln\frac{V_2}{Nv_*}\\
+&=N\ln\frac{(V_1+V_2)^2}{4V_1V_2}.
+\end{aligned}
+$$
+
+代入初态体积，得到
+
+$$
+\boxed{\Delta S=N\ln\frac{(P_1+P_2)^2}{4P_1P_2}}.
+$$
+
+由于 $(P_1+P_2)^2-4P_1P_2=(P_1-P_2)^2$，熵变非负。若初始压强相等，两侧原本就有相同的温度和密度，连通后熵变为零。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. Before the vessels are connected, the entropy of the two gases is equal to the sum of their entropies, $S_0 = -N \log (P_1 P_2) - 2N\chi'(T)$ . After the connection, the temperature of the gases remains the same (as follows from the conservation of energy for the two gases). The pressure is given by the relation
+
+$$
+\frac {1}{P} = \frac {V _ {1} + V _ {2}}{2 N T} = \frac {1}{2} \left(\frac {1}{P _ {1}} + \frac {1}{P _ {2}}\right).
+$$
+
+The entropy is now
+
+$$
+S = 2 N \log \frac {P _ {1} + P _ {2}}{2 P _ {1} P _ {2}} - 2 N \chi^ {\prime} (T).
+$$
+
+The change in entropy is therefore
+
+$$
+\Delta S = N \log \frac {(P _ {1} + P _ {2}) ^ {2}}{4 P _ {1} P _ {2}}.
+$$
+
+---

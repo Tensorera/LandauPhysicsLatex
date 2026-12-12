@@ -1,0 +1,96 @@
+## 题面
+
+> [中文第 3 卷 · §126 · 第 1 题 · 原书 PDF 第 485 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch17-ex-s126-problems.tex) / [英文第 3 卷 · §126 · 第 1 题 · 原书 PDF 第 533 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch17-ex-s126-problems.tex)
+
+在玻恩近似下求球形势阱的散射截面。势阱半径为 $a$，当 $r<a$ 时 $U(r)=-U_0$，当 $r>a$ 时 $U(r)=0$，其中 $U_0>0$。
+
+## 解答
+
+### 解题思路
+
+一阶玻恩振幅由势的傅里叶变换给出。球对称性可先消去位置积分中的两个角度，求总截面时再把散射角换成波矢转移的大小，便可直接在有限区间上积分。
+
+### 微分散射截面
+
+设粒子质量为 $m$，入射波数为 $k$，散射角为 $\theta$，波矢转移为 $\boldsymbol q=\boldsymbol k'-\boldsymbol k$。弹性散射有 $q=2k\sin(\theta/2)$。一阶玻恩振幅为
+
+$$
+f_{\rm B}(\boldsymbol q)
+=-\frac{m}{2\pi\hbar^2}\int U(r)e^{-\mathrm i\boldsymbol q\cdot\boldsymbol r}\,\mathrm d^3r
+=-\frac{2m}{\hbar^2}\int_0^\infty r^2U(r)\frac{\sin(qr)}{qr}\,\mathrm dr .
+$$
+
+代入方势阱后，径向积分只需计算
+
+$$
+\int_0^a r^2\frac{\sin(qr)}{qr}\,\mathrm dr
+=\frac1q\int_0^a r\sin(qr)\,\mathrm dr
+=\frac{\sin(qa)-qa\cos(qa)}{q^3}.
+$$
+
+令 $\eta=mU_0a^2/\hbar^2$，由 $\mathrm d\sigma=|f_{\rm B}|^2\,\mathrm d\Omega$ 得
+
+$$
+\boxed{\frac{\mathrm d\sigma}{\mathrm d\Omega}
+=4a^2\eta^2\frac{[\sin(qa)-qa\cos(qa)]^2}{(qa)^6}.}
+$$
+
+在 $q=0$ 处取连续极限，利用 $\sin x-x\cos x=x^3/3+O(x^5)$ 得 $\mathrm d\sigma/\mathrm d\Omega=4a^2\eta^2/9$。
+
+### 总截面及波数极限
+
+对方位角积分后，$\mathrm d\Omega=2\pi\sin\theta\,\mathrm d\theta=2\pi q\,\mathrm dq/k^2$。令 $x=qa$、$X=2ka$，则
+
+$$
+\sigma=\frac{8\pi\eta^2}{k^2}\int_0^X
+  \frac{(\sin x-x\cos x)^2}{x^5}\,\mathrm dx .
+$$
+
+所需原函数可由下面的导数核对
+
+$$
+\frac{\mathrm d}{\mathrm dx}
+\left(1-\frac1{x^2}+\frac{\sin 2x}{x^3}-\frac{\sin^2x}{x^4}\right)
+=4\frac{(\sin x-x\cos x)^2}{x^5}.
+$$
+
+括号内的组合在 $x\to0$ 时趋于零。代入上限即得
+
+$$
+\boxed{\sigma=\frac{2\pi\eta^2}{k^2}\left[
+1-\frac1{(2ka)^2}
++\frac{\sin(4ka)}{(2ka)^3}
+-\frac{\sin^2(2ka)}{(2ka)^4}\right].}
+$$
+
+当 $ka\ll1$ 时，所有角度都满足 $qa\ll1$，可将前面得到的常数微分截面乘以 $4\pi$，所以 $\sigma\simeq16\pi a^2\eta^2/9$。当 $ka\gg1$ 时，括号趋于 $1$，所以 $\sigma\simeq2\pi\eta^2/k^2$。两种结果的量纲均为面积。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The calculation of the integral in (126.12) gives
+
+$$
+\mathrm{d} \sigma = 4 a ^ {2} \left(\frac {m U _ {0} a ^ {2}}{\hbar^ {2}}\right) ^ {2} \frac {(\sin q a - q a \cos q a) ^ {2}}{(q a) ^ {6}} \mathrm{d} o.
+$$
+
+The integration over all angles (which is conveniently effected by using the variable $q = 2k \sin \frac{1}{2}\theta$ and replacing do by $2\pi q \, dq / k^2$ ) gives the total scattering cross-section
+
+$$
+\sigma = \frac {2 \pi}{k ^ {2}} \left(\frac {m U _ {0} a ^ {2}}{\hbar^ {2}}\right) ^ {2} \left[ 1 - \frac {1}{(2 k a) ^ {2}} + \frac {\sin 4 k a}{(2 k a) ^ {3}} - \frac {\sin^ {2} 2 k a}{(2 k a) ^ {4}} \right].
+$$
+
+In the limiting cases this formula gives
+
+$$
+\sigma = \frac {1 6 \pi a ^ {2}}{9} \left(\frac {m U _ {0} a ^ {2}}{\hbar^ {2}}\right) ^ {2} \quad \text { for } \quad k a \ll 1,
+$$
+
+$$
+\sigma = \frac {2 \pi}{k ^ {2}} \left(\frac {m U _ {0} a ^ {2}}{\hbar^ {2}}\right) ^ {2} \quad f o r \quad k a \gg 1.
+$$
+
+[Source: Quantum Mechanics, §126, Problem 1, English PDF p. 533.]
+
+---

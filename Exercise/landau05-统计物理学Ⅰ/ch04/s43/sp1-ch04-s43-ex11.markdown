@@ -1,0 +1,54 @@
+## 题面
+
+> [中文第 5 卷 · §43 · 第 11 题 · 原书 PDF 第 127 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s43-problems.tex) / [英文第 5 卷 · §43 · 第 11 题 · 原书 PDF 第 146 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s43-problems.tex)
+
+一定量的理想气体经历一个由两个等容过程和两个绝热过程组成的循环。各状态按下列顺序经过，括号内依次给出该状态已知的体积、熵和温度
+$$
+(V_1,S_1,T_1)
+\longrightarrow (V_1,S_2)
+\longrightarrow (V_2,S_2,T_2)
+\longrightarrow (V_2,S_1)
+\longrightarrow (V_1,S_1,T_1).
+$$
+求整个循环中外界对气体所做的净功，以及气体吸收的净热量。
+
+本节各题取 $k_{\mathrm B}=1$，温度以能量为单位，熵和能量中在求差时抵消的常数项可省略。
+
+## 解答
+
+### 解题思路
+
+等容段没有体积功，因此只需求两段绝热过程的功。用各段的等熵关系补出未知端点的温度，再由内能变化求功，最后用循环的能量收支求净热量。
+
+### 两段绝热功与循环热量
+
+记气体的粒子数为 $N$，每粒子的定容、定压热容分别为 $c_v$、$c_p$，并令 $\gamma=c_p/c_v$。在本题单位制下 $c_p-c_v=1$。由理想气体状态方程 $PV=NT$ 和热力学基本关系，
+$$
+\mathrm dS=Nc_v\frac{\mathrm dT}{T}+N\frac{\mathrm dV}{V}.
+$$
+题中两条绝热线上的熵分别恒为 $S_2$ 和 $S_1$。令 $\mathrm dS=0$ 并积分，利用 $1/c_v=\gamma-1$，得到 $TV^{\gamma-1}=\text{常数}$。以 $\tau_2$ 和 $\tau_4$ 表示循环中状态 2 和状态 4 的温度，则
+$$
+\tau_2=T_2\left(\frac{V_2}{V_1}\right)^{\gamma-1},
+\qquad
+\tau_4=T_1\left(\frac{V_1}{V_2}\right)^{\gamma-1}.
+$$
+取外界对气体做功为正。绝热段没有热交换，故 $R_{2\to3}=Nc_v(T_2-\tau_2)$，$R_{4\to1}=Nc_v(T_1-\tau_4)$。两段等容过程的功均为零，所以
+$$
+\boxed{
+R=Nc_vT_2\left[1-\left(\frac{V_2}{V_1}\right)^{\gamma-1}\right]
++Nc_vT_1\left[1-\left(\frac{V_1}{V_2}\right)^{\gamma-1}\right].
+}
+$$
+气体回到初态，整个循环的内能变化为零。由 $\Delta E=Q+R$，气体吸收的净热量为 $\boxed{Q=-R}$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. Using the result of Problem 2, we find
+
+$$
+R = N c _ {v} T _ {2} [ 1 - (V _ {2} / V _ {1}) ^ {\gamma - 1} ] + N c _ {v} T _ {1} [ 1 - (V _ {1} / V _ {2}) ^ {\gamma - 1} ].
+$$
+
+---

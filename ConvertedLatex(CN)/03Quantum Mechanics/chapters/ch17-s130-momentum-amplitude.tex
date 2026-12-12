@@ -1,0 +1,66 @@
+\setcounter{section}{129}\section{动量表象中的散射振幅}\label{sec:130}
+
+% Source PDF p. 499
+散射振幅的概念中只含有散射粒子的初末态动量的方向. 因此自然地也能在动量表象中表述散射问题, 在此表象中并不存在过程的空间分布问题. 下面我们来看怎样做到这一点.
+
+% Source PDF p. 500
+首先,我们取原来的薛定谔方程
+\begin{equation*}\archiveformula{- \frac{\hbar^{2}}{2 m} \nabla^{2} \psi (\boldsymbol{r}) + [ U (\boldsymbol{r}) - E ] \psi (\boldsymbol{r}) = 0,}\tag{130.1}\label{eq:130.1}\end{equation*}
+
+把坐标波函数变到动量表象,亦即变成它的傅里叶分量
+\begin{equation*}\archiveformula{a (\boldsymbol{q}) = \int \psi (\boldsymbol{r}) e^{- i \boldsymbol{q} \cdot \boldsymbol{r}} d V,}\tag{130.2}\label{eq:130.2}\end{equation*}
+
+反之有
+\begin{equation*}\archiveformula{\psi (\boldsymbol{r}) = \frac{1}{(2 \pi)^{3}} \int a (\boldsymbol{q}) e^{i \boldsymbol{q} \cdot \boldsymbol{r}} d^{3} q.}\tag{130.3}\label{eq:130.3}\end{equation*}
+
+\eqref{eq:130.1}式乘以 \(e^{-iq \cdot r}\) 并对 dV 积分. 第一项作两次分部积分后给出
+\begin{equation*}\archiveformula{\int \mathrm{e}^{- \mathrm{i} q \cdot r} \nabla^{2} \psi (\boldsymbol{r}) \mathrm{d} V = \int \psi (\boldsymbol{r}) \nabla^{2} \mathrm{e}^{- \mathrm{i} q \cdot r} \mathrm{d} V = - \boldsymbol{q}^{2} a (\boldsymbol{q}).}\end{equation*}
+
+第二项中, \(\psi(\boldsymbol{r})\) 用\eqref{eq:130.3}代入,我们得
+\begin{equation*}\archiveformula{\begin{array}{r l} \int U (\boldsymbol{r}) \psi (\boldsymbol{r}) \mathrm{e}^{- \mathrm{i} q \cdot r} \mathrm{d} V & = \int \int U (\boldsymbol{r}) \mathrm{e}^{- \mathrm{i} q \cdot r} a (\boldsymbol{q}^{\prime}) \mathrm{e}^{\mathrm{i} q^{\prime} \cdot r} \mathrm{d} V \frac{\mathrm{d}^{3} q^{\prime}}{(2 \pi)^{3}} = \\ & = \int U (\boldsymbol{q} - \boldsymbol{q}^{\prime}) a (\boldsymbol{q}^{\prime}) \frac{\mathrm{d}^{3} q^{\prime}}{(2 \pi)^{3}}, \end{array}}\end{equation*}
+式中的 \(U(\boldsymbol{q})\) 是场 \(U(\boldsymbol{r})\) 的傅里叶分量\footnote{为方便计,我们把 q 写成为傅里叶分量的宗量,不作下标处理.}:
+\begin{equation*}\archiveformula{U (\boldsymbol{q}) = \int U (\boldsymbol{r}) \mathrm{e}^{- \mathrm{i} \boldsymbol{q} \cdot \boldsymbol{r}} \mathrm{d} V,}\end{equation*}
+
+因此薛定谔方程在动量表象中变成
+\begin{equation*}\archiveformula{\left(\frac{\hbar^{2} q^{2}}{2 m} - E\right) a (\boldsymbol{q}) + \int U (\boldsymbol{q} - \boldsymbol{q}^{\prime}) a (\boldsymbol{q}^{\prime}) \frac{\mathrm{d}^{3} \boldsymbol{q}^{\prime}}{(2 \pi)^{3}} = 0,}\tag{130.4}\label{eq:130.4}\end{equation*}
+
+注意这是一个积分方程,不是微分方程.
+
+描述动量为 \(\hbar k\) 的粒子散射的波函数具有以下形式：
+\begin{equation*}\archiveformula{\psi_{k} (\boldsymbol{r}) = \mathrm{e}^{\mathrm{i} k \cdot r} + \chi_{k} (\boldsymbol{r}),}\tag{130.5}\label{eq:130.5}\end{equation*}
+式中的 \(\chi_k(r)\) 函数，它的渐近式 \((r\to \infty\) 时）是一个射出球面波.上式的傅里叶分量为
+\begin{equation*}\archiveformula{a_{k} (\boldsymbol{q}) = (2 \pi)^{3} \delta(\boldsymbol{q} - \boldsymbol{k}) + \chi_{k} (\boldsymbol{q})}\tag{130.6}\label{eq:130.6}\end{equation*}
+
+此式代入\eqref{eq:130.4}，得 \(\chi_{k}(q)\) 函数的以下方程\footnote{根据 \(\delta\) 函数的性质, 乘积 \((q^2 - k^2)\delta(\pmb {q} - \pmb{k})\) 乘任一函数 \(f(\pmb {q})\) (在 \(\pmb {q} = \pmb{k}\) 处无奇点)后对 \(\mathrm{d}^3 q\) 积分等于零. 在这个意义下, 可令 \((q^2 - k^2)\delta(\pmb {q} - \pmb{k})\equiv 0.\)} ：
+\begin{equation*}\archiveformula{\frac{\hbar^{2}}{2 m} \left(k^{2} - q^{2}\right) \chi_{k} (\boldsymbol{q}) = U (\boldsymbol{q} - \boldsymbol{k}) + \int U (\boldsymbol{q} - \boldsymbol{q}^{\prime}) \chi_{k} (\boldsymbol{q}^{\prime}) \frac{\mathrm{d}^{3} \boldsymbol{q}^{\prime}}{(2 \pi)^{3}}.}\tag{130.7}\label{eq:130.7}\end{equation*}
+
+用下式定义的未知函数代替 \(\chi_{k}(\pmb{q})\) ，对上式进行变换：
+% Source PDF p. 501
+\begin{equation*}\archiveformula{\chi_{k} (\boldsymbol{q}) = \frac{2 m}{\hbar^{2}} \frac{\boldsymbol{F} (\boldsymbol{k} , \boldsymbol{q})}{q^{2} - k^{2} - \mathrm{i} 0},}\tag{130.8}\label{eq:130.8}\end{equation*}
+
+这就消去了\eqref{eq:130.7}式系数中 \(q^2 = k^2\) 处的奇点，该式变成
+\begin{equation*}\archiveformula{F (\boldsymbol{k}, \boldsymbol{q}) = - U (\boldsymbol{q} - \boldsymbol{k}) - \frac{2 m}{\hbar^{2}} \int \frac{U (\boldsymbol{q} - \boldsymbol{q}^{\prime}) F (\boldsymbol{k} , \boldsymbol{q}^{\prime})}{q^{\prime 2} - k^{2} - \mathrm{i} 0} \frac{\mathrm{d}^{3} q^{\prime}}{(2 \pi)^{3}},}\tag{130.9}\label{eq:130.9}\end{equation*}
+其中的 i0 代表 \(\delta \rightarrow +0\) 时 \(i\delta\) 的极值, 它包括在定义 \eqref{eq:130.8} 中, 目的是使 \eqref{eq:130.9} 式的积分具有给定的意义, 因为它确立了绕过 \(q^2 = k^2\) 点的方式 (参考 \hyperref[sec:43]{\S~43}). 我们来证明, 这样的积分方式相当于使以下函数具有所需要的渐近形式:
+\begin{equation*}\archiveformula{\chi_{k} (\boldsymbol{r}) = \frac{2 m}{\hbar^{2}} \int \frac{F (\boldsymbol{k} , \boldsymbol{q}) \mathrm{e}^{\mathrm{i} q \cdot r}}{q^{2} - k^{2} - \mathrm{i} 0} \frac{\mathrm{d}^{3} q}{(2 \pi)^{3}}.}\tag{130.10}\label{eq:130.10}\end{equation*}
+为此，我们令 \(\mathrm{d}^3 q = q^2\mathrm{d}q\mathrm{d}o_q\) 并先对 \(\mathbf{do}_q\) 积分，即对矢量 \(q\) 相对于 \(r\) 的各个方向积分.这类积分早已在\eqref{eq:125.2}第一项的变换中做过；在 \(r\) 大的区域内，结果是
+\begin{equation*}\archiveformula{\chi_{k} (\boldsymbol{r}) = - \frac{2 m}{\hbar^{2}} \frac{2 \pi \mathrm{i}}{r} \int_{0}^{\infty} \frac{F (\boldsymbol{k} , q \boldsymbol{n}^{\prime}) \mathrm{e}^{\mathrm{i} q r} - F (\boldsymbol{k} , - q \boldsymbol{n}^{\prime}) \mathrm{e}^{- \mathrm{i} q r}}{q^{2} - k^{2} - \mathrm{i} 0} \frac{q \mathrm{d} q}{(2 \pi)^{3}}}\end{equation*}
+其中 \(n' = r/r\) ，或者
+\begin{equation*}\archiveformula{\chi_{k} (\boldsymbol{r}) = - \frac{\mathrm{i} m}{2 \pi^{2} \hbar^{2} r} \int_{- \infty}^{\infty} \frac{F (\boldsymbol{k} , q \boldsymbol{n}^{\prime}) \mathrm{e}^{\mathrm{i} q r} q \mathrm{d} q}{q^{2} - k^{2} - \mathrm{i} 0}.}\end{equation*}
+
+被积函数在 \(q = k + i0\) 和 q = -k - i0 处具有极点；q 复平面上的积分路线分别从下面和从上面绕过这两点。（图 48a）。这条积分路线可以稍为移动到上半平面内，用一条平行于实轴的直线和一个绕 q = k 极点的封闭圈来代替（图 48b）。
+
+\phantomsection\label{fig:48}\archiveimage{0.644}{p0501-0427.jpg}\archivecaption{\hyperref[fig:48]{图48}}
+
+沿直线的积分当 \(r \to \infty\) 时趋于零（因为被积函数中含有 \(\mathrm{e}^{-r\mathrm{i}\mathrm{m}q}\) 因子），沿封闭圈的积分等于被积函数在极点 \(q = k\) 处的留数乘以 \(2\pi \mathrm{i}\). 最后结果为
+\begin{equation*}\archiveformula{\chi_{k} (\boldsymbol{r}) = \frac{m}{2 \pi \hbar^{2}} \frac{\mathrm{e}^{\mathrm{i} k r}}{r} F (k \boldsymbol{n}, k \boldsymbol{n}^{\prime}),}\tag{130.11}\label{eq:130.11}\end{equation*}
+式中 \(\pmb{n}\) 为 \(\pmb{k}\) 方向的单位矢量. 我们已经导出了所需的波函数渐近式, 而散射振幅为
+\begin{equation*}\archiveformula{f (\boldsymbol{n}, \boldsymbol{n}^{\prime}) = \frac{m}{2 \pi \hbar^{2}} F (k \boldsymbol{n}, k \boldsymbol{n}^{\prime}).}\tag{130.12}\label{eq:130.12}\end{equation*}
+
+% Source PDF p. 502
+可见散射振幅由满足积分方程\eqref{eq:130.9}的 \(F(k,q)\) 函数在q=k点的值所决定.
+
+当微扰论能用时，\eqref{eq:130.9}式很易用叠代法求解. 一级近似中略去积分项，我们有 \(F(\pmb{k},\pmb{q}) = -U(\pmb{q} - \pmb{k})\). 下一级近似中我们把它代入积分项内，\eqref{eq:130.12}式的散射振幅就变成（稍改记号）
+\begin{equation*}\archiveformula{f (\boldsymbol{n}, \boldsymbol{n}^{\prime}) = - \frac{m}{2 \pi \hbar^{2}} \left\{U (\boldsymbol{k}^{\prime} - \boldsymbol{k}) + \frac{2 m}{\hbar^{2}} \int \frac{U (\boldsymbol{k}^{\prime} - \boldsymbol{k}^{\prime \prime}) U (\boldsymbol{k}^{\prime \prime} - \boldsymbol{k})}{k^{2} - k^{\prime \prime 2} + \mathrm{i} 0} \frac{\mathrm{d}^{3} k^{\prime \prime}}{(2 \pi)^{3}} \right\},}\tag{130.13}\label{eq:130.13}\end{equation*}
+其中 \(k = kn, k' = kn'\). 第一项与一级近似 \eqref{eq:126.4} 相同; 第二项表明二级近似对散射振幅的贡献①.
+
+从\eqref{eq:130.13}可得 \hyperref[sec:126]{\S~126} 中提到的一个结论:即使在二级近似中,散射振幅也已失去\eqref{eq:126.8}式的对称性.初看起来,\eqref{eq:130.13}的积分项对初末态的对调似乎也是对称的.实际不然,因为取复共轭表式后,积分路线及其绕过极点的方式已被改变.

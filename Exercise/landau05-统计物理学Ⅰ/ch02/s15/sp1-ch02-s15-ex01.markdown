@@ -1,0 +1,61 @@
+## 题面
+
+> [中文第 5 卷 · §15 · 第 1 题 · 原书 PDF 第 57 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch02-ex-s15-problems.tex) / [英文第 5 卷 · §15 · 第 1 题 · 原书 PDF 第 68 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch02-ex-s15-problems.tex)
+
+已知物体的自由能，怎样求组成物体的粒子的平均动能？
+
+## 解答
+
+### 解题思路
+
+把粒子质量 $m$ 看成哈密顿量中的可变参数。动能与 $m$ 成反比，因此对自由能求质量偏导，就能提取动能的热平均。
+
+### 对粒子质量求偏导
+
+设物体由 $N$ 个质量相同的粒子组成，粒子间的相互作用势能 $U(q)$ 不显含 $m$。在非相对论情形，哈密顿量为
+
+$$
+H(p,q;m)=K(p;m)+U(q),\qquad
+K(p;m)=\sum_{i=1}^{N}\frac{\mathbf p_i^2}{2m}.
+$$
+
+改变参数 $m$ 时，保持正则坐标和正则动量不变，因而
+
+$$
+\frac{\partial H}{\partial m}=-\frac{K}{m}.
+$$
+
+取 $k_{\mathrm B}=1$，使温度 $T$ 以能量为单位。在正则系综中，$F=-T\ln Z$。经典情形下，固定 $T,V,N$ 对配分函数求导，有
+
+$$
+\frac{\partial Z}{\partial m}
+=-\frac{1}{T}\int
+\frac{\partial H}{\partial m}e^{-H/T}\,\mathrm d\Gamma
+=-\frac{Z}{T}\left\langle\frac{\partial H}{\partial m}\right\rangle,
+$$
+
+其中相空间测度 $\mathrm d\Gamma$ 不随 $m$ 改变。量子情形下，$Z=\operatorname{Tr}e^{-\hat H/T}$。对指数算符的幂级数逐项求导时，迹的循环性使每一项中的 $\partial_m\hat H$ 都能移到同一位置，因此也有 $\partial_m Z=-T^{-1}\operatorname{Tr}[(\partial_m\hat H)e^{-\hat H/T}]$。两种情形都给出
+
+$$
+\boxed{\langle K\rangle=-m\left(\frac{\partial F}{\partial m}\right)_{T,V,N}.}
+$$
+
+这里 $\langle K\rangle$ 是所有粒子的总动能的平均值，平均到每个粒子为 $\langle K\rangle/N$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The Hamiltonian function (or, in the quantum case, the Hamiltonian operator) may be written in the form $E(p, q) = U(q) + K(p)$ , where $U(q)$ is the potential energy of interaction of the particles in the body, and $K(\rho)$ their kinetic energy. The latter is a quadratic function of the momenta, inversely proportional to the particle mass m (for a body consisting of identical particles). Regarding m as a parameter, we can therefore write
+
+$$
+\frac {\partial E (p , q ; m)}{\partial m} = - \frac {1}{m} K (p).
+$$
+
+Then, applying formula (15.11), we obtain the mean kinetic energy $K = \overline{K(p)}$ :
+
+$$
+K = - m (\partial F / \partial m) _ {T, V}.
+$$
+
+---

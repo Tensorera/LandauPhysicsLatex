@@ -1,0 +1,53 @@
+\setcounter{section}{8}\section{混合物的介电常量}\label{sec:9}
+
+% Source PDF p. 74
+如果物质是小颗粒分散混合物 (乳胶体、粉状混合物等), 那么我们可以研究对大于不均匀性线度的体积求得的平均电场. 对这种平均场来说, 混合物是均匀和各向同性的介质, 因而可以采用介电常量的有效值描写这种介质的特征, 我们把它表示为 \(\varepsilon_{\mathrm{mix}}\). 如果 \(\overline{\pmb{E}}\) 和 \(\overline{\pmb{D}}\) 是按上述方式求得的平均电场强度和平均电感应强度, 则按照 \(\varepsilon_{\mathrm{mix}}\) 的定义, 有
+\begin{equation*}\archiveformula{\overline{{D}} = \varepsilon_{\mathrm{mix}} \overline{{E}}.}\tag{9.1}\label{eq:9.1}\end{equation*}
+
+如果混合物的所有粒子都是各向同性的, 而它们的介电常量之差小于 \(\varepsilon\) 本身, 那么就可以在普遍形式下算出 \(\varepsilon_{\mathrm{mix}}\) 值, 其精确度达到上述差值的二阶项.
+
+现在把电场强度的局域值写成 \(E = \overline{E} + \delta E\) ，而介电常量的局域值写成 \(\overline{\varepsilon} + \delta \varepsilon\) ，其中
+\begin{equation*}\archiveformula{\overline{{\varepsilon}} = \frac{1}{V} \int \varepsilon \mathrm{d} V}\tag{9.2}\label{eq:9.2}\end{equation*}
+是对整个体积所求得的平均值. 于是电感应强度的平均值为
+\begin{equation*}\archiveformula{\overline{{\boldsymbol{D}}} = \overline{{(\overline{{\varepsilon}} + \delta \varepsilon) (\overline{{\boldsymbol{E}}} + \delta \boldsymbol{E})}} = \overline{{\varepsilon}} \overline{{\boldsymbol{E}}} + \overline{{\delta \varepsilon \delta \boldsymbol{E}}}}\tag{9.3}\label{eq:9.3}\end{equation*}
+
+(因为按照 \(\delta \varepsilon\) 和 \(\delta E\) 的定义, 它们的平均值等于零). 在零级近似下, \(\varepsilon_{\mathrm{mix}} = \overline{\varepsilon}\); 于是不为零的第一个修正项当然是 \(\delta \varepsilon\) 的二阶项, 如 \eqref{eq:9.3} 式所示.
+
+从未平均方程 \(\operatorname{div} D = 0\) ，精确到一阶小量项，我们得到
+\begin{equation*}\archiveformula{\operatorname{div} (\overline{{\varepsilon}} + \delta \varepsilon) (\overline{{\boldsymbol{E}}} + \delta \boldsymbol{E}) = \overline{{\varepsilon}} \operatorname{div} \delta \boldsymbol{E} + \overline{{\boldsymbol{E}}} \cdot \nabla \delta \varepsilon = 0.}\tag{9.4}\label{eq:9.4}\end{equation*}
+
+\eqref{eq:9.3} 式中对乘积 \(\delta \varepsilon \delta E\) 求平均值, 可分成两步进行. 首先按同一物质的粒子体积作平均, 也即是在给定的 \(\delta \varepsilon\) 值下求平均值. 从 \eqref{eq:9.4} 式很容易地得到这样做的 \(\delta E\) 的平均值. 也就是说, 由于混合物整个说来是各向同性的, 我们有
+\begin{equation*}\archiveformula{\frac{\partial}{\partial x} \overline{{\delta E_{x}}} = \frac{\partial}{\partial y} \overline{{\delta E_{y}}} = \frac{\partial}{\partial z} \overline{{\delta E_{z}}} = \frac{1}{3} \operatorname{div} \overline{{\delta E}}.}\end{equation*}
+
+% Source PDF p. 75
+如果, 比如说, 矢量 \(\overline{E}\) 的方向沿 x 轴, 则由 \eqref{eq:9.4} 式我们有
+\begin{equation*}\archiveformula{3 \overline{{\varepsilon}} \frac{\partial}{\partial x} \overline{{\delta E_{x}}} = - \overline{{E_{x}}} \frac{\partial \delta \varepsilon}{\partial x},}\end{equation*}
+由此得到
+\begin{equation*}\archiveformula{\overline{{\delta E_{x}}} = - \frac{\overline{{E_{x}}}}{3 \overline{{\varepsilon}}} \delta \varepsilon .}\end{equation*}
+
+由于 x 轴方向的选择是任意的, 这个等式可以写为矢量形式:
+\begin{equation*}\archiveformula{\overline{{{{\delta E}}}} = - \frac{\overline{{{{E}}}}}{3 \overline{{{{\varepsilon}}}}} \delta \varepsilon .}\end{equation*}
+
+将上式两侧乘以 \(\delta\varepsilon\) ，然后对混合物的各组分求平均值，我们得到
+\begin{equation*}\archiveformula{\overline{{\delta \varepsilon \delta E}} = - \frac{\overline{{E}}}{3 \overline{{\varepsilon}}} \overline{{(\delta \varepsilon)^{2}}}.}\end{equation*}
+
+最后, 把以上表达式代入 \eqref{eq:9.3} 式并和 \eqref{eq:9.1} 式比较, 就得到所求的结果:
+\begin{equation*}\archiveformula{\varepsilon_{\mathrm{mix}} = \overline{{\varepsilon}} - \frac{1}{3 \overline{{\varepsilon}}} \overline{{(\delta \varepsilon)^{2}}}.}\tag{9.5}\label{eq:9.5}\end{equation*}
+
+这个式子也可以表示为另一种形式, 只要我们注意到, 精确到二阶项,
+\begin{equation*}\archiveformula{\overline{{\varepsilon^{1 / 3}}} = \overline{{(\bar{\varepsilon} + \delta \varepsilon)^{1 / 3}}} = \bar{\varepsilon}^{1 / 3} \left(1 - \frac{\overline{{(\delta \varepsilon)^{2}}}}{9 \bar{\varepsilon}^{2}}\right).}\end{equation*}
+
+因此，
+\begin{equation*}\archiveformula{\varepsilon_{\mathrm{mix}}^{1 / 3} = \overline{{\varepsilon^{1 / 3}}}.}\tag{9.6}\label{eq:9.6}\end{equation*}
+
+因此可以说, 在所考虑的近似下 \(\varepsilon\) 的立方根是具有可加性的.
+
+另一个允许精确研究的极限情况是这样的一类乳胶体, 其介质的介电常量 \((\varepsilon_{1})\) 和分散相的介电常量 \((\varepsilon_{2})\) 之间的差别是任意的, 但分散相的浓度很小; 假设分散相粒子是球形粒子.
+
+在积分
+\begin{equation*}\archiveformula{\frac{1}{V} \int(\pmb {D} - \varepsilon_{1} \pmb {E}) \mathrm{d} V \equiv \overline{{\pmb {D}}} - \varepsilon_{1} \overline{{\pmb {E}}}}\end{equation*}
+
+中, 被积函数表达式只在乳胶体的粒子内部不为零. 因此, 它与乳胶体的体积浓度 \(c\) 成正比. 在计算这个积分时, 可以假定乳胶体粒子处于与平均电场强度 \(\overline{E}\) 相等的外电场内. 使用球形粒子的公式 \eqref{eq:8.2}, 我们得到 \(\overline{D}\) 和 \(\overline{E}\) 之间的比例系数为
+\begin{equation*}\archiveformula{\varepsilon_{\mathrm{mix}} = \varepsilon_{1} + c \frac{3 (\varepsilon_{2} - \varepsilon_{1}) \varepsilon_{1}}{\varepsilon_{2} + 2 \varepsilon_{1}}.}\tag{9.7}\label{eq:9.7}\end{equation*}
+
+这个式子精确到 \(c\) 的一次项是正确的. 在 \(\varepsilon_{1}\) 和 \(\varepsilon_{2}\) 接近的情况下, 它与 \(c\) 很小时由 \eqref{eq:9.5} 式所给出的结果相同 (精确到 \(c\) 的一次项和 \(\varepsilon_{2} - \varepsilon_{1}\) 的二次项).

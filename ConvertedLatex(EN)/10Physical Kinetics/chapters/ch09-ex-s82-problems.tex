@@ -1,0 +1,33 @@
+\archiveproblems{Problem}
+
+% Source PDF p. 361
+Calculate the thermoelectric coefficient \(\alpha\) for a metal with a closed Fermi surface at low temperatures, neglecting Umklapp processes.
+
+\noindent \textbf{SOLUTION.} The electron transport equation is
+\begin{equation*}\archiveformula{- e \mathbf{E} \cdot \frac{\partial n_{0}}{\partial p} - \frac{\epsilon - \mu}{T} \frac{\partial n_{0}}{\partial \epsilon} \mathbf{v}, \nabla T = C_{e, p h} (n).}\tag{1}\end{equation*}
+
+The phonon transport equation may be written
+\begin{equation*}\archiveformula{- \frac{\omega}{T} \frac{\partial N_{0}}{\partial \mathbf{k}} \cdot \nabla T = C_{\mathrm{ph}, e} (N),}\tag{2}\end{equation*}
+since
+\begin{equation*}\archiveformula{\mathbf{u} \frac{\partial N_{0}}{\partial T} = - \frac{\omega}{T} \frac{\partial N_{0}}{\partial \omega} \mathbf{u} = - \frac{\omega}{T} \frac{\partial N_{0}}{\partial \mathbf{k}}.}\end{equation*}
+
+Multiplying equations (1) and (2) by p and k respectively, and integrating them over \(2d^{3}pl(2\pi)^{3}\) and \(d^{3}kl(2\pi)^{3}\) respectively, we add them term by term; the right-hand side is zero, by the conservation of the total quasi-momentum of electrons and phonons in the absence of Umklapp processes. The result is
+\begin{equation*}\archiveformula{\int \epsilon {\bf E} \cdot \frac{\partial n_{0}}{\partial p} p \frac{2 d^{3} p}{(2 \pi)^{3}} + \frac{1}{3} \nabla T \int \frac{\epsilon - \mu}{T} \frac{\partial n_{0}}{\partial \epsilon} {\bf v} \cdot p \frac{2 d^{3} p}{(2 \pi)^{3}} + \frac{1}{3} \nabla T \int \frac{\omega}{T} \left(\frac{\partial N_{0}}{\partial{\bf k}} \cdot {\bf k}\right) \frac{d^{3} k}{(2 \pi)^{2}} = 0;}\tag{3}\end{equation*}
+the second and third integrals are written on the assumption that the crystal has cubic symmetry.
+
+The first integral in (3) is transformed as in the derivation of \eqref{eq:81.4}, and gives \(-e\mathbf{E}(N_e - N_h)\). The second integral is calculated as in the derivation of \eqref{eq:78.12}, and is \(-AT\nabla T\), where
+\begin{equation*}\archiveformula{A = \frac{\pi^{2}}{9} \left[ \frac{\partial}{\partial \epsilon} \int \mathbf{v} \cdot \mathbf{p} \frac{d S}{v (2 \pi)^{3}} \right]_{\epsilon = \epsilon_{F}};}\end{equation*}
+the integral is taken over a surface of constant energy \(\epsilon\). The third integral, after integration by parts, becomes
+\begin{equation*}\archiveformula{- \frac{\nabla T}{3 T} \int N_{0} (3 \omega + \mathbf{k}, \mathbf{u}) \frac{d^{3} \mathbf{k}}{(2 \pi)^{3}}:}\end{equation*}
+the integral over the faces of the reciprocal lattice cell is zero, because of the rapid decrease of \(N_{0}\) with increasing \(\omega\) at low temperatures. For long-wavelength acoustic phonons (the only ones that are important at low temperatures), the velocity u and the ratio \(k = k/\omega\) depend only on the directions of k, not on \(\omega\). Using for the integral with respect to \(\omega\) the usual expression, we find that the third integral in (3) is -BT \(^{WT}\), where
+\begin{equation*}\archiveformula{B = \frac{\pi^{4}}{15} \sum \int(1 + \frac{1}{2} \kappa , u) \kappa^{2} \frac{d c_{u}}{(2 \pi)^{3}},}\end{equation*}
+and the summation is over the three acoustic branches of the phonon spectrum.
+
+Equation (3) thus becomes
+\begin{equation*}\archiveformula{- \epsilon \mathbf{E} (N_{e} - N_{b}) = \nabla T (A T + B T^{3}).}\end{equation*}
+
+% Source PDF p. 362
+Comparison with \eqref{eq:78.1} (for j=0) gives the thermoelectric coefficient
+\begin{equation*}\archiveformula{\alpha = (A T + B T^{1}) / (N_{h} - N_{e}).}\tag{4}\end{equation*}
+
+The condition \(j = 0\) can be met by means of a suitably chosen term of the form \eqref{eq:81.1} in the solution of the transport equation. In accordance with the discussion in \hyperref[sec:81]{\S~81}, the expression (4) is finite for an uncompensated metal, but becomes infinite when \(N_{e} = N_{b}\).

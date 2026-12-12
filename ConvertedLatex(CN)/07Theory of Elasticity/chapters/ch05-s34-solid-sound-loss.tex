@@ -1,0 +1,90 @@
+\setcounter{section}{33}\section{固体中的声吸收}\label{sec:34}
+
+% Source PDF p. 168
+可以完全类似于在液体中所作的那样(参见本教程第六卷 §79)计算固体中的声吸收系数. 我们这里对各向同性固体进行相应的计算.
+
+物体中的机械能耗散由和式
+\begin{equation*}\archiveformula{\dot{E}_{\mathrm{mech}} = - \frac{\varkappa}{T} \int(\nabla T)^{2} \mathrm{d} V - 2 \int R \mathrm{d} V}\end{equation*}
+
+给出,其中第一项来源于热传导,第二项则来源于黏性.利用表达式\eqref{eq:33.5},我们得到公式
+\begin{equation*}\archiveformula{\dot{E}_{\text{ mech }} = - \frac{\varkappa}{T} \int(\nabla T)^{2} \mathrm{d} V - 2 \eta \int \left(v_{i k} - \frac{1}{3} \delta_{i k} v_{l l}\right)^{2} \mathrm{d} V - \zeta \int v_{l l}^{2} \mathrm{d} V.}\tag{34.1}\label{eq:34.1}\end{equation*}
+为了计算温度梯度,我们利用一级近似下声振动是绝热的这个事实.借助于熵表达式\eqref{eq:6.4},将绝热条件写作
+\begin{equation*}\archiveformula{S_{0} (T) + K \alpha u_{i i} = S_{0} (T_{0})}\end{equation*}
+的形式,其中 \(T_{0}\) 为未形变状态下的温度. 将差式 \(S_{0}(T)-S_{0}(T_{0})\) 展开为 \(T-T_{0}\) 的幂级数,准确到一阶项,我们得到:
+\begin{equation*}\archiveformula{S_{0} (T) - S_{0} \left(T_{0}\right) = \left(T - T_{0}\right) \frac{\partial S_{0}}{\partial T_{0}} = \frac{C_{v}}{T_{0}} \left(T - T_{0}\right)}\end{equation*}
+
+(熵的偏导数是在 \(u_{ii}=0\) ，亦即定容条件下取的). 这样我们就有
+% Source PDF p. 169
+\begin{equation*}\archiveformula{T - T_{0} = - \frac{T \alpha K}{C_{v}} u_{i i}.}\end{equation*}
+
+同时,利用关系式
+\begin{equation*}\archiveformula{K \equiv K_{\mathrm{iso}} = \frac{C_{v}}{C_{p}} K_{\mathrm{ad}}, \quad \frac{K_{\mathrm{ad}}}{\rho} = c_{l}^{2} - \frac{4}{3} c_{t}^{2},}\end{equation*}
+
+我们将以上表达式改写为
+\begin{equation*}\archiveformula{T - T_{0} = - \frac{T \alpha \rho}{C_{p}} \left(c_{l}^{2} - \frac{4}{3} c_{t}^{2}\right) u_{i i}}\tag{34.2}\label{eq:34.2}\end{equation*}
+的形式.
+
+我们首先研究横弹性波的吸收. 在所考虑的近似下, 热传导一般不可能导致这类波的吸收. 实际上, 横波中 \(u_{ii} = 0\), 因而根据 \eqref{eq:34.2} 式, 温度为常量. 选取波的传播方向为 \(x\) 轴, 此时
+\begin{equation*}\archiveformula{u_{x} = 0, \quad u_{y} = u_{0 y} \cos (k x - \omega t), \quad u_{z} = u_{0 z} \cos (k x - \omega t),}\end{equation*}
+
+且应变张量的分量中不为零的仅有
+\begin{equation*}\archiveformula{u_{x y} = - \frac{u_{0 y} k}{2} \sin (k x - \omega t), u_{x z} = - \frac{u_{0 z} k}{2} \sin (k x - \omega t).}\end{equation*}
+
+下面我们讨论物体单位体积的耗散能,由\eqref{eq:34.1}式我们得到这个量的时间平均值为
+\begin{equation*}\archiveformula{\overline{{E}}_{\text{ mech }} = - \frac{\eta \omega^{4}}{2 c_{t}^{2}} \left(u_{0 y}^{2} + u_{0 z}^{2}\right),}\end{equation*}
+这里我们令 \(k = \omega / c_t\) 。波的总平均能量等于平均动能的二倍，也在单位体积物体中计算此量，得
+\begin{equation*}\archiveformula{\bar{E} = \rho \overline{{{{\dot{\boldsymbol{u}}}}}}^{2} \equiv \frac{\rho \omega^{2}}{2} (u_{0 y}^{2} + u_{0 z}^{2}).}\end{equation*}
+
+将平均耗散能与波的二倍平均能流密度之比定义为声吸收系数 \(\gamma\) ，这个量确定波振幅正比于 \(e^{-\gamma x}\) 随距离衰减的规律。这样我们就找到横波吸收系数的如下表达式：
+\begin{equation*}\archiveformula{\gamma_{t} = \frac{\left| \overline{{\dot{E}}}_{\text{ mech }} \right|}{2 c_{t} \bar{E}} = \frac{\eta \omega^{2}}{2 \rho c_{t}^{3}}.}\tag{34.3}\label{eq:34.3}\end{equation*}
+
+在纵声波中， \(u_{x}=u_{0}\cos(kx-\omega t)\) ， \(u_{y}=u_{z}=0\) 。借助于公式\eqref{eq:34.1}和\eqref{eq:34.2}进行类似计算，所得结果为
+\begin{equation*}\archiveformula{\gamma_{l} = \frac{\omega^{2}}{2 \rho c_{l}^{3}} \left[ \left(\frac{4}{3} \eta + \zeta\right) + \frac{\varkappa T \alpha^{2} \rho^{2} c_{l}^{2}}{C_{p}^{2}} \left(1 - \frac{4 c_{t}^{2}}{3 c_{l}^{2}}\right)^{2} \right].}\tag{34.4}\label{eq:34.4}\end{equation*}
+
+严格说来,前面得到的这些公式仅适用于完全各向同性的非晶态物体.但就数量级而言,他们也可确定各向异性单晶体中的声吸收规律.
+
+% Source PDF p. 170
+多晶体中的声吸收有其独具的特点. 假如声波波长 \(\lambda\) 远小于单个微晶的尺度 \(a\), 则在每一微晶中声波依然如同在大晶体中那样被吸收, 且吸收系数正比于 \(\omega^2\).
+
+如果 \(\lambda \gg a\) ，则吸收特性发生改变.在这样的声波中，可以认为每一个微晶受到均匀分布压强的作用.然而由于微晶以及其接触表面上边界条件的各向异性，它们在此情况下所发生的形变是不均匀的.在微晶颗粒尺度的距离上，形变发生重大改变(与形变本身的数量级相同).这和在均匀物体中在一个波长距离上形变才发生显著变化不同.形变的变化速率和温度梯度的出现对声吸收有重要影响.其中形变变化速率具有通常的数量级，而温度梯度在每一微晶的范围内却反常地巨大.因此，由热传导引起的声吸收比与黏性相关的声吸收大得多，所以只需计算前者就够了.
+
+现在来研究两类极限情况. 在数量级为 \(a\) 的距离上, 热传导使温度达到相等所需的时间 (热传导弛豫时间) 约为 \(a^2 / \chi\) 量级. 首先, 我们假定 \(\omega \ll \chi / a^2\). 这表明弛豫时间小于波的振动周期, 因而在每一个微晶的范围内可在很大程度上来得及建立热平衡, 故我们在此讨论的是准等温振动.
+
+令 \(T'\) 为微晶中出现的温差, \(T_{0}'\) 为在绝热过程中出现的温差. 单位体积物体通过热传导散出的热量为
+\begin{equation*}\archiveformula{- \nabla \cdot \boldsymbol{q} = \varkappa \Delta T^{\prime} \sim \frac{\varkappa T^{\prime}}{a^{2}}.}\end{equation*}
+
+形变产生的热量为 \(T_{0}^{\prime}C \sim \omega T_{0}^{\prime}C\) 的量级 (C 为热容). 令这两个热量表达式相等, 即得
+\begin{equation*}\archiveformula{T^{\prime} \sim T_{0}^{\prime} \frac{\omega a^{2}}{\chi}.}\end{equation*}
+
+在微晶尺寸的范围内, 温度变化的量级约为 \(T'\), 因而温度梯度 \(\sim T'/a\). 最后, 我们从 \eqref{eq:34.2} 求得 \(T_{0}'\):
+\begin{equation*}\archiveformula{T_{0}^{\prime} \sim \frac{T \alpha \rho c \omega}{C} u,}\tag{34.5}\label{eq:34.5}\end{equation*}
+
+计算时我们令 \(u_{ii} \sim ku \sim u\omega/c\) (u 为位移矢量振幅). 在数量级估计中, 我们自然对不同的声速 c 不作区分. 借助于这些结果, 即可算出物体单位体积内的耗散能:
+\begin{equation*}\archiveformula{\overline{{{\dot{E}}}}_{\text{ mech }} \sim \frac{\varkappa}{T} (\nabla T)^{2} \sim \frac{\varkappa}{T} \left(\frac{T^{\prime}}{a}\right)^{2}.}\end{equation*}
+\begin{equation*}\archiveformula{\gamma \sim \frac{T \alpha^{2} \rho c a^{2}}{\chi C} \omega^{2} \quad \left(\omega \ll \frac{\chi}{a^{2}}\right)}\tag{34.6}\label{eq:34.6}\end{equation*}
+而且，将上式除以能流 \(c\bar{E}\sim c\rho \omega^2 u^2\) ，我们得到所要求的吸收系数
+
+% Source PDF p. 171
+(C. Zener, 1938). 将这个表达式与通常的表达式\eqref{eq:34.3}与\eqref{eq:34.4}比较, 我们可以认为在所研究的情况下, 多晶体对声的吸收就如同其具有黏度
+\begin{equation*}\archiveformula{\eta \sim \frac{T \alpha^{2} \rho^{2} c^{4} a^{2}}{\chi C}}\end{equation*}
+
+一样,这个黏度比组成它的微晶的真实黏度大得多.
+
+其次，我们来研究相反的极限情况，即 \(\omega >\chi /a^2\) 的情况.换句话说，这种极限情况指的是弛豫时间远大于波的振动周期，亦即在每一个振动周期内，形变产生的温差还来不及明显地变得均衡.然而，此时再把确定声吸收的温差梯度的数量级当作 \(T_0^{\prime} / a\) 就不对了，这是因为，这样做只考虑了每一微晶中的热传导过程.其实，在我们所讨论的问题中起主要作用的是相邻微晶间的热交换（M.A.Исакович,1948).假如微晶之间是相互绝热的，则在二者之间的边界上会建立起与单个微晶范围内温差同数量级的温差 \(T_0^\prime\).实际上，边界条件要求穿过微晶之间接触面时温度是连续的.因此，出现了由边界向微晶内部“传播”的“温度波”，其衰减距离\footnote{我们提醒,如果热传导介质以 x=0 的平面为边界,边界上过剩温度按 \(T'=T_{0}'e^{-i\omega t}\) 的规律周期性变化,则温度在介质中的分布用“温度波”}为
+\begin{equation*}\archiveformula{\delta \sim \left(\frac{\chi}{\omega}\right)^{1 / 2}.}\end{equation*}
+
+在所考虑情况中， \(\delta \ll a\) ，亦即基本温度梯度为 \(T_0' / \delta\) 量级，且其出现在小于微晶总尺度的距离上。与此相应的那部分微晶体积 \(\sim a^2\delta\) ，将之除以微晶总体积 \(\sim a^3\) ，得到平均耗散能：
+\begin{equation*}\archiveformula{\overline{\dot{E}}_{\max} \sim \frac{\varkappa}{T} \left(\frac{T_{0}^{\prime}}{\delta}\right)^{2} \frac{a^{2} \delta}{a^{3}} \approx \frac{\varkappa T_{0}^{\prime 2}}{T a \delta}.}\end{equation*}
+
+将 \(T_0^{\prime}\) 的表达式\eqref{eq:34.5}代入上式并除以 \(c\bar{E}\sim c\rho \omega^{2}u^{2}\) ，即得待求的吸收系数：
+\begin{equation*}\archiveformula{\gamma \sim \frac{T \alpha^{2} \rho c}{a C} \sqrt{\chi \omega} \left(\omega > > \frac{\chi}{a^{2}}\right).}\tag{34.7}\label{eq:34.7}\end{equation*}
+
+这个吸收系数与频率的平方根成正比\footnote{在接近固体壁的液体或气体(如在管道中的液体或气体)中传播的声波的吸收系数也具有这种频率特性,参见本教程第六卷§79.}.
+
+因此，多晶体中的声吸收系数在极小频率时 \((\omega \ll \chi / a^2)\) 以 \(\omega^2\) 方式变化，然后在 \(\chi / a^2 \ll \omega \ll c / a\) 范围内以正比于 \(\omega^{1/2}\) 的形式变化，而当 \(\omega \gg c / a\) 时，声吸收系数又重新正比于 \(\omega^2\).
+
+类似的考虑也适用于细杆与薄板中横波的阻尼. 如令 h 为杆或板的厚度, 则在 \(\lambda \gg h\) 的情况下, 横向温度梯度十分重要且阻尼主要由热传导引起(参见本节的习题). 如果此时满足不等式 \(\omega \ll \chi / h^2\) ，则可认为振动是等温的；因此，例如，在确定杆和板的固有振动频率时，必须使用等温弹性模量值.
+
+\archivenote{\(T^{\prime} = T_{0}^{\prime}\exp \left[-\mathrm{i}\omega t - (1 + \mathrm{i})x\sqrt{\omega / 2\chi}\right]\)}
+
+\archivenote{描述(参见本教程第六卷 § 52).}

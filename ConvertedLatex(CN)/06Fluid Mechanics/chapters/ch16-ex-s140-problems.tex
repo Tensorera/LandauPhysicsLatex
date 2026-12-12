@@ -1,0 +1,35 @@
+\archiveproblems{习题}
+
+% Source PDF p. 602
+对于不可压缩超流体, 把正常流动和超流流动的运动方程分离出来 (认为总的密度 \(\rho\) 和单独每一个密度 \(\rho_{\mathrm{s}}\) 和 \(\rho_{\mathrm{n}}\) 都是常量).
+
+\noindent \textbf{解：}熵方程中的耗散项是二阶小量，在该情况下可以忽略不计，于是 \(s = \mathrm{const}\) ，从方程\eqref{eq:139.3}和\eqref{eq:139.5}就有 \(\operatorname{div} \pmb{v}_{\mathrm{s}} = \operatorname{div} \pmb{v}_{\mathrm{n}} = 0\) 。在动量流张量中保留与正常流动黏度有关的速度梯度线性项：
+\begin{equation*}\archiveformula{\Pi_{i k}^{\prime} = - \eta \left(\frac{\partial v_{\mathrm{ni}}}{\partial x_{k}} + \frac{\partial v_{\mathrm{nk}}}{\partial x_{i}}\right).}\end{equation*}
+
+把这个表达式 (以及 \(\Pi_{ik}\) 的表达式 \eqref{eq:139.12}) 代入相应方程, 我们得到
+\begin{equation*}\archiveformula{\rho_{\mathrm{s}} \frac{\partial \boldsymbol{v}_{\mathrm{s}}}{\partial t} + \rho_{\mathrm{n}} \frac{\partial \boldsymbol{v}_{\mathrm{n}}}{\partial t} + \rho_{\mathrm{s}} (\boldsymbol{v}_{\mathrm{s}} \cdot \nabla) \boldsymbol{v}_{\mathrm{s}} + \rho_{\mathrm{n}} (\boldsymbol{v}_{\mathrm{n}} \cdot \nabla) \boldsymbol{v}_{\mathrm{n}} = - \nabla p + \eta \operatorname{div} \boldsymbol{v}_{\mathrm{n}},}\end{equation*}
+和
+\begin{equation*}\archiveformula{\rho_{\mathrm{n}} \frac{\partial \boldsymbol{v}_{\mathrm{n}}}{\partial t} + \rho_{\mathrm{n}} (\boldsymbol{v}_{\mathrm{n}} \cdot \nabla) \boldsymbol{v}_{\mathrm{n}} + \rho_{\mathrm{s}} \nabla \frac{v_{\mathrm{s}}^{2}}{2} + \rho_{\mathrm{s}} \nabla \frac{\partial \varphi_{\mathrm{s}}}{\partial t} = - \nabla p + \eta \operatorname{div} \boldsymbol{v}_{\mathrm{n}},}\end{equation*}
+其中已经按照 \(v_{s} = \nabla \varphi_{s}\) 引入了超流流动的速度势，还利用了 \((\boldsymbol{v}_{\mathrm{s}} \cdot \nabla) \boldsymbol{v}_{\mathrm{s}} = \nabla v_{\mathrm{s}}^{2}/2\) 。因为 div \(v_{s} = 0\) ，所以速度势 \(\varphi_{s}\) 满足拉普拉斯方程 \(\Delta \varphi_{s} = 0\) 。按照等式 \(p = p_{0} + p_{n} + p_{s}\) 引入正常流动和超流流动的“压强” \(p_{n}\) 和 \(p_{s}\) 作为两个辅助量，式中 \(p_{0}\) 是无穷远处的压强，而 \(p_{s}\) 由理想流体的普通公式给出：
+\begin{equation*}\archiveformula{p_{\mathrm{s}} = - \rho_{\mathrm{s}} \frac{\partial \varphi_{\mathrm{s}}}{\partial t} - \frac{\rho_{\mathrm{s}} v_{\mathrm{s}}^{2}}{2}.}\end{equation*}
+
+于是, 速度 \(v_{n}\) 的方程化为以下形式:
+\begin{equation*}\archiveformula{\frac{\partial \pmb {v}_{\mathrm{n}}}{\partial t} + (\pmb {v}_{\mathrm{n}} \cdot \nabla) \pmb {v}_{\mathrm{n}} = - \frac{1}{\rho_{\mathrm{n}}} \nabla p_{\mathrm{n}} + \frac{\eta}{\rho_{\mathrm{n}}} \Delta \pmb {v}_{\mathrm{n}},}\end{equation*}
+
+它在形式上与纳维-斯托克斯方程相同, 相应流体的密度为 \(\rho_{\mathrm{n}}\), 黏度为 \(\eta\).
+
+于是，不可压缩液氦 II 的流动问题化为普通流体动力学中关于理想流体流动和黏性流体流动的两个问题。超流流动可由拉普拉斯方程确定，其边界条件是对法向导数 \(\partial\varphi_{s}/\partial n\) 提出的，就像通常的理想流体有势绕流问题那样。正常流动可由纳维-斯托克斯方程确定，而 \(\pmb{v}_{\mathrm{n}}\) 的边界条件（壁面与流体之间没有热交换）与通常的黏性流体绕流问题中的边界条件相同。然后可以通过求和 \(p_0 + p_n + p_s\) 来计算压强分布。
+
+\archivenote{① 如果放弃这个条件, 则允许出现在耗散流中的项的种类将会大为增加 (且不说动理系数本身一般还将是 \(w\) 的函数). 例如, 在 \(\varphi'\) 中将出现形如 \(w \nabla T\) 和 \(w_i w_k \partial v_{ni} / \partial x_k\) 的项. 这时, 描述氦 II 中耗散的独立动理系数的总数为 13 (A. 克拉克, 1963). 关于这个问题, 可以参考: Putterman S. J. Superfluid Hydrodynamics. Amsterdam: North-Holland, 1974. 附录 VI.}
+
+\archivenote{有鉴于此, 我们指出, 在 \eqref{eq:140.5}, \eqref{eq:140.6} 中之所以写出带有 \(\operatorname{div}(\rho_s w)\) 的项, 是因为正是这样的导数组合才会自然地出现在精确的方程 \eqref{eq:140.5}, \eqref{eq:140.6} 中. 在这里所采用的精度下, 这些项在 \eqref{eq:140.5}, \eqref{eq:140.6} 中的更准确写法是 \(\rho_s \operatorname{div} w\).}
+
+% Source PDF p. 603
+为了确定温度分布, 我们在方程 \eqref{eq:139.6} ( \(\mu\) 的表达式为 \eqref{eq:139.14}) 中写出 \(\pmb{v}_{\mathrm{s}} = \nabla \varphi_{\mathrm{s}}\), 积分后求出
+\begin{equation*}\archiveformula{\mu (p, T) + \frac{v_{\mathrm{s}}^{2}}{2} - \frac{\rho_{\mathrm{n}}}{2 \rho} (\pmb {v}_{\mathrm{n}} - \pmb {v}_{\mathrm{s}})^{2} + \frac{\partial \varphi_{\mathrm{s}}}{\partial t} = \mathrm{const}.}\end{equation*}
+
+在不可压缩流体中，温度变化和压强变化都很小，于是在精确到一阶项时可以写出
+\begin{equation*}\archiveformula{\mu - \mu_{0} = - s (T - T_{0}) + \frac{1}{\rho} (p - p_{0})}\end{equation*}
+
+\((T_0, p_0\) 是无穷远处的温度和压强). 把这个表达式代入方程的上述积分并引入 \(p_n\) 和 \(p_s\), 得到
+\begin{equation*}\archiveformula{T - T_{0} = \frac{\rho_{\mathrm{n}}}{\rho s} \left[ \frac{p_{\mathrm{n}}}{\rho_{\mathrm{n}}} - \frac{p_{\mathrm{s}}}{\rho_{\mathrm{s}}} - \frac{(v_{\mathrm{n}} - v_{\mathrm{s}})^{2}}{2} \right].}\end{equation*}

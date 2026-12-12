@@ -1,0 +1,113 @@
+\setcounter{section}{91}\section{Green’s functions for a non-equilibrium system}\label{sec:92}
+
+% Source PDF p. 404
+Problems in physical kinetics always involve the consideration of non-equilibrium states. Nevertheless, the application of the method described in \hyperref[sec:91]{\S~91} allows, in some cases, the calculation of kinetic quantities to be reduced to that of Green's functions for systems in thermodynamic equilibrium, and this shows the possibility of using a diagram technique (e.g. the Matsubara) which is essentially applicable to equilibrium states. Of course, this possibility is always limited to physical problems relating to states not far from equilibrium.
+
+We will now proceed to set up a diagram technique that is in principle suitable for calculating the Green's functions of systems in any non-equilibrium states. The equations then obtained for the Green's functions are similar to the transport equations as regards their significance. As applied to equilibrium systems, however, the same technique makes it possible to obtain the Green's functions and the generalized susceptibilities (at non-zero temperatures) as functions of continuous real frequencies directly, without any need for analytical continuation; for this reason it may prove, in complex cases, more useful than the Matsubara technique.†
+
+Green's function for a non-equilibrium system is defined in the same way as in the equilibrium case:
+\begin{equation*}\archiveformula{\begin{array}{r l} i G_{\sigma_{1} \sigma_{2}} (X_{1}, X_{2}) & = \langle n | T \hat{\Psi}_{\sigma_{1}} (X_{1}) \hat{\Psi}_{\sigma_{2}}^{+} (X_{2}) | n \rangle \\ & = \left\{ \begin{array}{l l} \langle n | \hat{\Psi}_{\sigma_{1}} (X_{1}) \hat{\Psi}_{\sigma_{2}}^{+} (X_{2}) | n \rangle , & t_{1} > t_{2}; \\ \mp \langle n | \hat{\Psi}_{\sigma_{2}}^{+} (X_{2}) \hat{\Psi}_{\sigma_{1}} (X_{1}) | n \rangle , & t_{1} <   t_{2}. \end{array} \right. \end{array}}\tag{92.1}\label{eq:92.1}\end{equation*}
+
+The only difference is that the averaging (denoted by \(|n|\ldots|n|\) ) is now taken over any quantum state of the system, and not necessarily over the stationary state as in the equilibrium case. \(^{4}\) The upper sign here and below refers to Fermi statistics, and the lower sign to Bose statistics; in the latter case (for a system of spinless particles) the spin suffixes \(\sigma_{1}, \sigma_{2}\) must of course be omitted. In the case of Bose statistics it is assumed that there is no condensation. i.e. that the systems concerned either do not have a conserved number of particles (phonons or photons), or are at temperatures above the point at which condensation begins. In an inhomogeneous non-equilibrium system, the function \eqref{eq:92.1} depends on the pairs of variables \(X_{1}=(t_{1},\mathbf{r}_{1})\) and \(X_{2}=(t_{2},\mathbf{r}_{2})\) separately, and not only on their difference \(X_{1}-X_{2}\) as in the equilibrium case.
+
+\archivenote{\(^{†}\) This technique is due to L. V. Keldysh (1964). In some respects it resembles that developed by R. Mills (1962) for equilibrium states.}
+
+\archivenote{The definition of \(G\) in SP 2, §36, for an equilibrium system with \(T \neq 0\) also involved averaging over the Gibbs distribution. Let us here mention once more that, according to the fundamental principles of statistical physics, the result of a statistical averaging for an equilibrium system is independent of whether it is carried out with respect to the exact wave function of the stationary state of a closed system or by means of the Gibbs distribution for a system in a "thermostat". The only difference is that in the first case the result of the averaging is expressed in terms of the energy and number of particles in the system, and in the second case in terms of the temperature and the chemical potential.}
+
+% Source PDF p. 405
+The diagram technique should enable us to express the Green's function of a system of interacting particles in terms of the functions for an ideal gas. There is, however, a necessity to introduce other functions besides G. In order not to interrupt the subsequent analysis, the definitions and some properties of these functions will now be given.
+
+For reasons which will appear in \hyperref[sec:93]{\S~93}, it is appropriate to denote the function \eqref{eq:92.1} by \(G^{-}\): thus we write this definition in the form†
+\begin{equation*}\archiveformula{\begin{array}{r l} \mathrm{i} G_{12}^{-} & = \langle \mathrm{T} \hat{\Psi}_{1} \hat{\Psi}_{2}^{+} \rangle \\ & = \left\{ \begin{array}{l l} \langle \hat{\Psi}_{1} \hat{\Psi}_{2}^{+} \rangle , & t_{1} > t_{2}; \\ \mp \langle \hat{\Psi}_{2}^{+} \hat{\Psi}_{1} \rangle , & t_{1} <   t_{2}. \end{array} \right. \end{array}}\tag{92.2}\label{eq:92.2}\end{equation*}
+
+The definition
+\begin{equation*}\archiveformula{\begin{array}{r l} i G_{12}^{+ +} & = \langle \tilde{\mathrm{T}} \hat{\Psi}_{1} \hat{\Psi}_{2}^{+} \rangle \\ & = \left\{ \begin{array}{l l} \mp \langle \hat{\Psi}_{2}^{+} \hat{\Psi}_{1} \rangle , & t_{1} > t_{2}; \\ \langle \hat{\Psi}_{1} \hat{\Psi}_{2}^{+} \rangle , & t_{1} <   t_{2} \end{array} \right. \end{array}}\tag{92.3}\label{eq:92.3}\end{equation*}
+differs from \eqref{eq:92.2} in that T is replaced by \(\tilde{T}\), which signifies that the operator factors are arranged in the reverse of chronological order, with decreasing time from right to left.
+
+Two further functions are defined as the mean values of the products of \(\Psi\) -operators not in chronological order:
+\begin{equation*}\archiveformula{\begin{array}{c c} \text{s h o l o g e a r o u d e r .} & G^{-}, \\ i G_{12}^{+} = \langle \hat{\Psi}_{1} \hat{\Psi}_{2}^{+} \rangle , & i G_{12}^{- +} = \mp \langle \hat{\Psi}_{2}^{+} \hat{\Psi}_{1} \rangle . \end{array}}\tag{92.4}\label{eq:92.4}\end{equation*}
+
+The difference in the signs in these definitions for Fermi systems is due to the general rule that there must be a change of sign when \(\Psi\) -operators are interchanged.
+
+The second function \eqref{eq:92.4} with \(t_{1}=t_{2}=t\) is the same as the one-particle density matrix; written in full,
+\begin{equation*}\archiveformula{\mp i G^{- *} (t, \mathbf{r}_{1}; t, \mathbf{r}_{2}) = \mathcal{N} \rho (t, \mathbf{r}_{1}, \mathbf{r}_{2})}\tag{92.5}\label{eq:92.5}\end{equation*}
+
+(cf. SP 2 (7.17), (31.4)). Here it does not matter from which side \(t_2\) tends to the limit \(t_1\), since \(G^{-*}\) is continuous when \(t_2 = t_1\). The value of \(iG^{+*}\) with \(t_1 = t_2\) is related to that of \(iG^{-*}\) by
+\begin{equation*}\archiveformula{i \{G^{+ -} (t, \mathbf{r}_{1}; t, \mathbf{r}_{2}) - G^{- +} (t, \mathbf{r}_{1}; t, \mathbf{r}_{2}) \} = \delta(\mathbf{r}_{1} - \mathbf{r}_{2}),}\tag{92.6}\label{eq:92.6}\end{equation*}
+which follows from the commutation rule for Fermi or Bose \(\Psi\) -operators.
+
+\archivenote{To lighten the notation, we shall regard the spin suffixes as included in the variables \(X = (t, r, \sigma)\). Where no misunderstanding is possible, we shall also simplify by using suffixes to represent the arguments \(X: \Psi_1 = \Psi(X_0), G_1 = G(X_1, X_2)\), etc. Lastly, the averaging will be denoted by \((\ldots)\) simply, not by \((n| \ldots | n)\).}
+
+% Source PDF p. 406
+The four \(G\) functions thus defined are not independent. They are linearly related in a way that is obvious from their definitions:
+\begin{equation*}\archiveformula{G^{-} + G^{+ +} = G^{- +} + G^{+ -}}\tag{92.7}\label{eq:92.7}\end{equation*}
+
+The functions \(G^{-}\) and \(G^{4+}\) are also connected by the relation of “anti-Hermitian conjugacy” when their arguments are interchanged:
+\begin{equation*}\archiveformula{G_{12}^{- - } = - G_{21}^{+ + *}.}\tag{92.8}\label{eq:92.8}\end{equation*}
+
+The functions \(G^{-1}\) and \(G^{+1}\) are themselves anti-Hermitian:
+\begin{equation*}\archiveformula{G_{12}^{- +} = - G_{21}^{- + *}, \quad G_{12}^{+ -} = - G_{21}^{+ - *},}\tag{92.9}\label{eq:92.9}\end{equation*}
+
+The relation between these functions and the retarded or advanced Green's functions will be important in the following discussions. These latter functions are defined similarly to those in the equilibrium case (cf. SP 2, §36):
+\begin{equation*}\archiveformula{\begin{array}{l} i G_{12}^{R} = \left\{ \begin{array}{c c} \langle \hat{\Psi}_{1} \hat{\Psi}_{2}^{*} \pm \hat{\Psi}_{2}^{*} \hat{\Psi}_{1} \rangle , & t_{1} > t_{2}, \\ 0, & t_{1} <   t_{2}; \end{array} \right. \\ i G_{12}^{A} = \left\{ \begin{array}{c c} 0, & t_{1} > t_{2}, \\ - \langle \hat{\Psi}_{1} \hat{\Psi}_{2}^{*} \pm \hat{\Psi}_{2}^{*} \hat{\Psi}_{1} \rangle , & t_{1} <   t_{2}. \end{array} \right. \end{array}}\tag{92.10}\label{eq:92.10}\end{equation*}
+
+These two are Hermitian conjugates:
+\begin{equation*}\archiveformula{G_{12}^{A} = G_{21}^{R *}.}\tag{92.11}\label{eq:92.11}\end{equation*}
+
+Direct comparison of the definitions \eqref{eq:92.2}-\eqref{eq:92.4} and \eqref{eq:92.10} gives
+\begin{equation*}\archiveformula{\left. \begin{array}{l} G^{R} = G^{\cdot \cdot} - G^{- +} = G^{+ -} - G^{+ +}, \\ G^{A} = G^{-} - G^{+ -} = G^{- +} - G^{+ +}. \end{array} \right\}}\tag{92.12}\label{eq:92.12}\end{equation*}
+
+In the steady state with spatial homogeneity, when all functions depend only on the differences \(t = t_{1} - t_{2}\) and \(r = r_{1} - r_{2}\), they can be Fourier-expanded with respect to these variables. From \eqref{eq:92.8} and \eqref{eq:92.11} the Fourier components satisfy the equations
+\begin{equation*}\archiveformula{G^{- -} (\omega , \mathfrak{p}) = - [ G^{+ +} (\omega , \mathfrak{p}) ]^{*}, \quad G^{A} (\omega , \mathfrak{p}) = [ G^{R} (\omega , \mathfrak{p}) ]^{*},}\tag{92.13}\label{eq:92.13}\end{equation*}
+and it follows from \eqref{eq:92.9} that the Fourier components \(G^{*}(\omega, \mathfrak{p})\) and \(G^{-*}(\omega, \mathfrak{p})\) are imaginary.
+
+For a system of non-interacting particles the function \(G^{-\infty}\) satisfies the equation
+\begin{equation*}\archiveformula{\hat{G}_{01}^{- 1} G_{12}^{(0) - - } = \delta(X_{1} - X_{2}),}\tag{92.14}\label{eq:92.14}\end{equation*}
+% Source PDF p. 407
+where \(\hat{G}_{0}^{-1}\) denotes the differential operator
+\begin{equation*}\archiveformula{\hat{G}_{0}^{- 1} = i \frac{\partial}{\partial t} - \epsilon (- i \nabla) + \mu = i \frac{\partial}{\partial t} + \frac{\triangle}{2 m} + \mu ,}\tag{92.15}\label{eq:92.15}\end{equation*}
+
+\(\epsilon (\mathbf{p}) = \mathbf{p}^2 /2m\), and
+\begin{equation*}\archiveformula{\delta(X_{1} - X_{2}) = \delta_{\sigma_{1} \sigma_{2}} \delta(t_{1} - t_{2}) \delta(\mathbf{r}_{1} - \mathbf{r}_{2});}\tag{92.16}\label{eq:92.16}\end{equation*}
+the superscript (0) to \(G\) indicates that this function pertains to an ideal gas, and the suffix 1 to \(\hat{G}_0^{-1}\) indicates that the differentiation is with respect to the variables \(t_1\) and \(t_r\). The delta function on the right of \eqref{eq:92.14} arises from the discontinuity of the function \(G^{--}\) at \(t_1 = t_2\). The functions \(G^8\) and \(G^A\) have a similar discontinuity, and therefore \(G^{0R}\) and \(G^{0\text{IA}}\) satisfy a similar equation. The function \(G^{++}\) has a discontinuity of the opposite sign at \(t_1 = t_2\), and therefore
+\begin{equation*}\archiveformula{\hat{G}_{01}^{- 1} G_{12}^{(0) + +} = - \delta(X_{1} - X_{2}).}\tag{92.17}\label{eq:92.17}\end{equation*}
+
+Lastly, the functions \(G^{+ - }\) and \(G^{- + }\) are continuous at \(t_1 = t_2\), and so, for an ideal gas, they satisfy the equations‡
+\begin{equation*}\archiveformula{\hat{G}_{01}^{- 1} G_{12}^{(0) + -} = 0, \quad \hat{G}_{01}^{- 1} G_{12}^{(0) - 4} = 0.}\tag{92.18}\label{eq:92.18}\end{equation*}
+
+We shall calculate all G functions for a stationary homogeneous state of an ideal gas, with some (not necessarily the equilibrium) momentum distribution \(n_{p}\) of the particles. To simplify the formulae, we shall suppose that this distribution is independent of the spin. The spin dependence of the G functions (in Fermi statistics) then separates as a factor \(\delta_{\alpha_{1}\alpha_{2}}\), and we shall omit this factor together with the spin suffixes.
+
+The \(\Psi\) -operators for an ideal gas are written as ordinary expansions
+\begin{equation*}\archiveformula{\hat{\Psi}_{0} (t, \mathbf{r}) = \frac{1}{\sqrt{\mathcal{V}}} \sum_{\mathbf{p}} \hat{a}_{\mathbf{p}} \exp \{i [ \mathbf{p} \cdot \mathbf{r} - \epsilon (\mathbf{p}) t + \mu t ] \},}\tag{92.19}\label{eq:92.19}\end{equation*}
+and similarly for \(\dot{\Psi}_0^+\); see SP 2 (9.3). When these expressions are substituted in the definitions of the \(G\) functions, it must be remembered that the only non-zero diagonal matrix elements are those of products of particle annihilation and creation operators with the same p:
+\begin{equation*}\archiveformula{\langle \hat{a}_{\mathrm{p}}^{+} \hat{a}_{\mathrm{p}} \rangle = n_{\mathrm{p}}, \quad \langle \hat{a}_{\mathrm{p}} \hat{a}_{\mathrm{p}}^{+} \rangle = 1 \mp n_{\mathrm{p}}.}\end{equation*}
+
+†See SP 2, §9. The derivation given there does not depend on the assumed averaging over the ground state of the system, and remains valid for averaging over any quantum state.
+
+If the differentiation is with respect to the second, not the first, variables in the \(G\) functions, the sign of \(\mathrm{i}\partial/\partial t\) must be changed, i.e. the operator \(\hat{G}_{\alpha t}^{-1}\) must be replaced by \(\hat{G}_{\alpha t}^{1*}\);
+\begin{equation*}\archiveformula{\hat G_{02}^{-1*} G_{12}^{(0)--} = \delta(X_{1} - X_{2}),}\tag{92.14a}\label{eq:92.14a}\end{equation*}
+and so on.
+
+% Source PDF p. 408
+Thus we find, for example,
+\begin{equation*}\archiveformula{G^{(0) - 4} (t, \mathbf{r}) = \pm \frac{i}{\mathcal{V}} \int n_{p} \exp \{i \mathbf{p} \cdot \mathbf{r} - i \epsilon (\mathbf{p}) t + i \mu t \} \frac{\mathcal{V} d^{3} p}{(2 \pi)^{3}},}\end{equation*}
+where \(t = t_{1} - t_{2}\), \(r = r_{1} - r_{2}\). With an identical transformation of this expression into
+\begin{equation*}\archiveformula{G^{(0) \rightarrow +} (t, \mathbf{r}) = \pm 2 \pi i \int n_{p} \exp (\mathrm{i} p. r - i \omega t) \delta(\omega - \epsilon + \mu) d \omega d^{3} p / (2 \pi)^{4},}\end{equation*}
+we see that
+\begin{equation*}\archiveformula{G^{(0) - +} (\omega , \mathbf{p}) = \pm 2 \pi i n_{\mathrm{p}} \delta(\omega - \epsilon + \mu).}\tag{92.20}\label{eq:92.20}\end{equation*}
+
+Similarly,
+\begin{equation*}\archiveformula{G^{(0) + -} (\omega , \mathbf{p}) = - 2 \pi i (1 \mp n_{\mathrm{p}}) \delta(\omega - \epsilon + \mu).}\tag{92.21}\label{eq:92.21}\end{equation*}
+
+To calculate \(G^{R}\), it is most convenient to start directly from the equation
+\begin{equation*}\archiveformula{\left[ i \frac{\partial}{\partial t} - \epsilon (- i \nabla) + \mu \right] G^{(0) R} (t, r) = \delta(t) \delta(r),}\end{equation*}
+solve it by the Fourier method, and use the fact that \(G^R (\omega,\mathfrak{p})\) cannot have a singularity in the upper half of the \(\omega\) -plane. This gives immediately
+\begin{equation*}\archiveformula{G^{(0) R} (\omega , \mathfrak{p}) = [ \omega - \epsilon (\mathfrak{p}) + \mu + i 0 ]^{- 1};}\tag{92.22}\label{eq:92.22}\end{equation*}
+the function \(G^{(0)A}(\omega, \mathbf{p})\) is found from this, in accordance with \eqref{eq:92.13}, by simply taking the complex conjugate.
+
+Lastly, \eqref{eq:92.12} then gives
+\begin{equation*}\archiveformula{\begin{array}{r l} G^{(0) \cdot} (\omega , \mathbf{p}) & = [ \omega - \epsilon (\mathbf{p}) + \mu + i 0 ]^{- 1} \pm 2 \pi i n_{\mathfrak{p}} \delta(\omega - \epsilon + \mu) \\ & = P \frac{1}{\omega - \epsilon + \mu} + i \pi (\pm 2 n_{\mathfrak{p}} - 1) \delta(\omega - \epsilon + \mu). \end{array}}\tag{92.23}\label{eq:92.23}\end{equation*}
+
+Note that \eqref{eq:92.22} is independent of the properties of the state (i.e. of the distribution \(n_p\) ) over which the averaging is carried out. This property of \(G^{(0)R}\) (and of \(G^{(0)a}\) ) is not in fact dependent on the homogeneity and stationarity of the state of the system, which were assumed in the derivation of \eqref{eq:92.22}: the function \(G^{(0)bR}(X_1, X_2)\) is necessarily dependent only on the difference \(X_1 - X_2\).
+
+For an equilibrium system, \(n_{p}\) in \eqref{eq:92.21}–\eqref{eq:92.23} is to be taken as the Fermi or Bose distribution function. The G functions are then expressed in terms of T and \(\mu\); this achieves the change from averaging over a given stationary quantum state to averaging over the Gibbs distribution.

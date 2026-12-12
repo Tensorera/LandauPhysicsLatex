@@ -1,0 +1,67 @@
+\setcounter{section}{64}\section{二次量子化· 费米统计情形}\label{sec:65}
+
+% Source PDF p. 241
+对服从费米统计的全同粒子所组成的多粒子系统而言,二次量子化方法的基本理论全部保持不变,但是 \(\hat{a}_{i}\) 算符以及物理量的矩阵元公式自然有所不同.
+
+\(\Psi_{N_1N_2\dots}\) 波函数现在呈\eqref{eq:61.5}形式. 由于这个函数的反对称性, 首先就产生了正负号问题. 这个问题在玻色统计情形是没有的, 因为上节的波函数是对称波函数, 它的符号一旦选定后, 对粒子的所有置换均保持不变. 为了确定\eqref{eq:61.5}式函数的符号起见, 我们规定以下的选择方法. 我们把所有的 \(\psi_i\) 态编好号码. 然后令\eqref{eq:61.5}行列式中的各行按以下次序排列:
+\begin{equation*}\archiveformula{p_{1} <   p_{2} <   p_{3} <   \dots <   p_{N},}\tag{65.1}\label{eq:65.1}\end{equation*}
+
+这个行列式中的各列依次为 \(\xi_{1},\allowbreak \xi_{2},\allowbreak \cdots,\allowbreak \xi_{N}\) 等不同变量的函数. \(p_{1},\allowbreak p_{2},\allowbreak \cdots,\allowbreak p_{N}\) 中不能有两个数值相同, 不然, 该行列式将等于零. 换句话说, 占有数 \(N_{i}\) 的取值只能是零或 1.
+
+我们再来考虑\eqref{eq:64.1}形式的算符 \(\hat{F}^{(1)} = \sum_{a} \hat{f}_a^{(1)}\). 和 \hyperref[sec:64]{\S~64} 中的情形一样, 只有保持所有占有数不变的那些跃迁矩阵元, 以及使一个占有数 \((N_i)\) 减少一 (从 1 变到零) 另一个占有数 \((N_k)\) 增加一 (从零变到 1) 的那些跃迁矩阵元才不等于零. \(i < k\) 时, 容易求得
+\begin{equation*}\archiveformula{\left\langle 1_{i}, 0_{k} \mid F^{(1)} \mid 0_{i}, 1_{k} \right\rangle = f_{i k}^{(1)} (- 1)^{\sum(i + 1, k - 1)},}\tag{65.2}\label{eq:65.2}\end{equation*}
+其中 \(0_{i}, 1_{i}\) 代表 \(N_{i} = 0, N_{i} = 1\). 令符号 \(\sum(k, l)\) 代表第 \(k\) 个态到第 \(l\) 个态的所有占有数之和\footnote{\(i > k\) 时，\eqref{eq:65.2}式的幂次为 \(\sum(k + 1, i - 1)\) ，但当 \(i = k \pm 1\) 时，这个和式应令它等于零。}：
+\begin{equation*}\archiveformula{\sum(k, l) = \sum_{n = k}^{l} N_{n}.}\end{equation*}
+
+\archivenote{① 对一个具有给定粒子数的系统讲来, 这个论述是自明的, 这是自由粒子系统哈密顿量 \eqref{eq:64.19} 式的一种性质, 但推广到相对论理论中时, 会产生新的不再自明的结果 (参考第四卷, §11).}
+
+% Source PDF p. 242
+至于对角矩阵元,求得的结果就是以前的\eqref{eq:64.4}式:
+\begin{equation*}\archiveformula{\overline{{{F^{(1)}}}} = \sum_{i} f_{i i}^{(1)} N_{i}.}\tag{65.3}\label{eq:65.3}\end{equation*}
+为了把算符 \(\hat{F}^{(1)}\) 表成\eqref{eq:64.13}形式，算符 \(\hat{a}_i\) 必须按下列矩阵元来定义：
+\begin{equation*}\archiveformula{\left\langle 0_{i} \mid a_{i} \mid 1_{i} \right\rangle = \left\langle 1_{i} \mid a_{i}^{+} \mid 0_{i} \right\rangle = (- 1)^{\sum(1, i - 1)},}\tag{65.4}\label{eq:65.4}\end{equation*}
+
+以上两个矩阵相乘, 当 k > i 时可得
+\begin{equation*}\archiveformula{\begin{array}{r l} & {\langle 1_{i}, 0_{k} | a_{i}^{+} a_{k} | 0_{i}, 1_{k} \rangle = \langle 1_{i}, 0_{k} | a_{i}^{+} | 0_{i}, 0_{k} \rangle \langle 0_{i}, 0_{k} | a_{k} | 0_{i}, 1_{k} \rangle =} \\ & {= (- 1)^{\sum(1, i - 1)} (- 1)^{\sum(1, i - 1) + \sum(i + 1, k - 1)}.} \end{array}}\end{equation*}
+或
+
+\begin{equation*}\archiveformula{\langle 1_{i}, 0_{k} | a_{i}^{+} a_{k} | 0_{i}, 1_{k} \rangle = (- 1)^{\sum(i + 1, k - 1)}.}\tag{65.5}\label{eq:65.5}\end{equation*}
+
+如果 \(i = k, \hat{a}_i^* \hat{a}_i\) 矩阵为对角矩阵，它的矩阵元当 \(N_i = 1\) 时等于1，当 \(N_i = 0\) 时等于零；因此，可写成
+\begin{equation*}\archiveformula{\hat{a}_{i}^{+} \hat{a}_{i} = N_{i}.}\tag{65.6}\label{eq:65.6}\end{equation*}
+
+将以上两式代入\eqref{eq:64.13}式,确实得出\eqref{eq:65.2},\eqref{eq:65.3}式.
+
+将 \(\hat{a}_i^+\), \(\hat{a}_k\) 按相反次序相乘, 便得
+\begin{equation*}\archiveformula{\begin{array}{r l} \left\langle 1_{i}, 0_{k} \mid a_{k} a_{i}^{+} \mid 0_{i}, 1_{k} \right\rangle & = \left\langle 1_{i}, 0_{k} \mid a_{k} \mid 1_{i}, 1_{k} \right\rangle \left\langle 1_{i}, 1_{k} \mid a_{i}^{+} \mid 0_{i}, 1_{k} \right\rangle = \\ & = (- 1)^{\sum(1, i - 1) + \sum(i + 1, k - 1) + \sum(1, i - 1) + 1} \end{array}}\end{equation*}
+或
+\begin{equation*}\archiveformula{\left\langle 1_{i}, 0_{k} \mid a_{k} a_{i}^{+} \mid 0_{i}, 1_{k} \right\rangle = - (- 1)^{\sum(i + 1, k - 1)}.}\tag{65.7}\label{eq:65.7}\end{equation*}
+与\eqref{eq:65.7}和\eqref{eq:65.5}比较, 可知两式右边符号相反, 即
+\begin{equation*}\archiveformula{\hat{a}_{i}^{+} \hat{a}_{k} + \hat{a}_{k} \hat{a}_{i}^{+} = 0, \quad i \neq k.}\end{equation*}
+
+对于对角矩阵 \(\hat{a}_i\hat{a}_i^+\) ，我们求得
+\begin{equation*}\archiveformula{\hat{a}_{i} \hat{a}_{i}^{+} = 1 - N_{i},}\tag{65.8}\label{eq:65.8}\end{equation*}
+
+此式与\eqref{eq:65.6}式相加,得
+\begin{equation*}\archiveformula{\hat{a}_{i} \hat{a}_{i}^{+} + \hat{a}_{i}^{+} \hat{a}_{i} = 1.}\end{equation*}
+
+以上两式可合并写成
+\begin{equation*}\archiveformula{\hat{a}_{i} \hat{a}_{k}^{+} + \hat{a}_{k}^{+} \hat{a}_{i} = \delta_{i k}.}\tag{65.9}\label{eq:65.9}\end{equation*}
+
+经过同样的计算, 可证 \(\hat{a}_{i}\hat{a}_{k}\) 乘积满足下列关系式:
+\begin{equation*}\archiveformula{\hat{a}_{i} \hat{a}_{k} + \hat{a}_{k} \hat{a}_{i} = 0}\tag{65.10}\label{eq:65.10}\end{equation*}
+
+(特别有 \(\hat{a}_{i}\hat{a}_{i}=0\) ).
+
+由此可见， \(i \neq k\) 时， \(\hat{a}_i\) 和 \(\hat{a}_k\) （或 \(\hat{a}_k^+\) ）算符反对易，而在玻色统计情形，这两个算符彼此对易。这种差别是十分自然的。在玻色统计情形下，算符 \(\hat{a}_i\) 和 \(\hat{a}_k\) 是完全独立的；每一个算符 \(\hat{a}_i\) 只作用在一个单独的变量 \(N_i\) 上，作用的结果并不依赖于其它占有数的数值。但在费米统计情形下，根据\eqref{eq:65.4}式的定义，算符 \(\hat{a}_i\) 作用的结果不但与 \(N_i\) 本身有关，并且和该态之前的所有占有数有关。因此，各个算符
+
+% Source PDF p. 243
+\(\hat{a}_i, \hat{a}_k\) 的作用不能认为是彼此独立的.
+
+算符 \(\hat{a}_i\) 和 \(\hat{a}_i^+\) 的性质如此定义以后，留下的\eqref{eq:64.13}到\eqref{eq:64.18}的所有其它公式全部保持不变.用\eqref{eq:64.20}式定义的算符 \(\hat{\psi}\) 表出的物理量算符的\eqref{eq:64.23}到\eqref{eq:64.25}各式，也都很好地成立.但是\eqref{eq:64.21}，\eqref{eq:64.22}式中的对易关系，现在要改成
+\begin{equation*}\archiveformula{\hat{\psi}^{+} (\xi^{\prime}) \hat{\psi} (\xi) + \hat{\psi} (\xi) \hat{\psi}^{+} (\xi^{\prime}) = \delta(\xi - \xi^{\prime}),}\tag{65.11}\label{eq:65.11}\end{equation*}
+\begin{equation*}\archiveformula{\hat{\psi} \left(\xi^{\prime}\right) \hat{\psi} (\xi) + \hat{\psi} (\xi) \hat{\psi} \left(\xi^{\prime}\right) = 0.}\tag{65.12}\label{eq:65.12}\end{equation*}
+
+如果系统由两类粒子所组成,则对每类粒子可以引进它的二次量子化算符(已在上节之末提过).玻色子算符和费米子算符彼此对易.至于异类费米子的算符,则在非相对论的理论范围内可以假定或则对易或则反对易;这两种假定,在二次量子化方法中得出同一结果.
+
+但在相对论理论中,不同的粒子可以进行相互转变,为了今后在该理论中的应用起见,我们就应假定不同费米子的产生算符和湮灭算符相互反对易.如果把同一复合粒子的两个不同内态看作两个“不同”粒子,这个假定就变得很明显.

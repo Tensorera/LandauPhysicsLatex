@@ -1,0 +1,81 @@
+\setcounter{section}{70}\section{幺正性条件}\label{sec:71}
+
+% Source PDF p. 295
+散射矩阵必定是幺正的: \(\widehat{S}\widehat{S}^{+}=1\), 或用矩阵元表示为:
+\begin{equation*}\archiveformula{(S S^{+})_{f i} = \sum_{n} S_{f n} S_{i n}^{*} = \delta_{f i},}\tag{71.1}\label{eq:71.1}\end{equation*}
+其中下标 \(n\) 表示所有可能的中间态\footnote{当然, \eqref{eq:71.1} 中 \(\delta_{fi}\) 的实际意义与量子数的具体选择以及系统波函数的归一化有关. 后者应如此确定, 以便 \(\sum_{f} \delta_{if} = 1\).}. 这是 \(S\) 矩阵最普遍的性质, 它保证了状态的归一性和正交性在反应中得以保持 (比较第三卷 §125, \hyperref[sec:144]{\S~144}). 特别是, \eqref{eq:71.1} 式中的对角元简单地表达了如下事实: 由给定的初态到所有终态的跃迁概率之和等于 1, 即
+\begin{equation*}\archiveformula{\sum_{n} | S_{n i} |^{2} = 1.}\end{equation*}
+
+% Source PDF p. 296
+将 \eqref{eq:64.2} 形式的矩阵元代入 \eqref{eq:71.1}, 我们得到
+\begin{equation*}\archiveformula{\begin{array}{c} T_{f i} - T_{i f}^{*} = \mathrm{i} (2 \pi)^{4} \sum_{n} \delta^{(4)} (P_{f} - P_{n}) T_{f n} T_{i n}^{*} \\ = \mathrm{i} (2 \pi)^{4} \sum_{n} \delta^{(4)} (P_{f} - P_{n}) T_{n f}^{*} T_{n i}. \end{array}}\tag{71.2}\label{eq:71.2}\end{equation*}
+
+在等式右边我们写出幺正性条件的两种等价的形式, 分别为 \(\widehat{S}\widehat{S}^{+}=1\) 与 \(\widehat{S}^{+}\widehat{S}=1\), 即因子 \(\widehat{S}\) 和 \(\widehat{S}^{+}\) 的次序相反.
+
+应该注意到, 此等式的左边是 \(T\) 矩阵元的线性式, 而右边是二次式. 因此, 如果相互作用 (例如, 电磁相互作用) 包含一个小参数, 那么左边将是一级小量, 而右端是二级小量. 在一级近似中, 后者可略去; 于是有
+\begin{equation*}\archiveformula{T_{f i} = T_{i f}^{*},}\tag{71.3}\label{eq:71.3}\end{equation*}
+即矩阵 T 是厄米的.
+
+为使幺正性条件 \eqref{eq:71.2} 有更具体的形式, 必须弄清楚对 \(n\) 求和的含义. 我们对两个粒子的碰撞来研究此问题, 并假设守恒定律只容许弹性散射. 这时, \eqref{eq:71.2} 式中的所有中间态也都是“二粒子”态. 对它们的求和意味着对中间动量 \(\pmb{p}_{1}^{\prime \prime},\allowbreak \pmb{p}_{2}^{\prime \prime}\) 积分, 并对两个粒子的自旋量子数 (例如螺旋性) \(\lambda^{\prime \prime}\) 求和:
+\begin{equation*}\archiveformula{\sum_{n} \rightarrow \int \frac{V^{2} \mathrm{d}^{3} p_{1}^{\prime \prime} \mathrm{d}^{3} p_{2}^{\prime \prime}}{(2 \pi)^{6}} \sum_{\lambda^{\prime \prime}}.}\end{equation*}
+
+用 \hyperref[sec:64]{\S~64} 的相同方法消去 \(δ\) 函数, 便得到 “二粒子的” 幺正性条件
+\begin{equation*}\archiveformula{T_{f i} - T_{i f}^{*} = \frac{\mathrm{i} V^{2}}{(2 \pi)^{2}} \sum_{\lambda^{\prime \prime}} \frac{| \boldsymbol{p} |}{\varepsilon} \int T_{f n} T_{i n}^{*} \varepsilon_{1}^{\prime \prime} \varepsilon_{2}^{\prime \prime} \mathrm{d} o^{\prime \prime},}\end{equation*}
+其中 p 与 \(\varepsilon\) 为质心系中的动量与总能量. 按照 \eqref{eq:64.10} 式将振幅从 \(T_{fi}\) 变换成 \(M_{fi}\) 后, 归一化体积便不再出现:
+\begin{equation*}\archiveformula{M_{f i} - M_{i f}^{*} = \frac{\mathrm{i}}{(4 \pi)^{2}} \sum_{\lambda^{\prime \prime}} \frac{| p |}{\varepsilon} \int M_{f n} M_{i n}^{*} \mathrm{d} o^{\prime \prime}.}\tag{71.4}\label{eq:71.4}\end{equation*}
+
+我们这样来定义弹性散射振幅, 使得
+\begin{equation*}\archiveformula{\mathrm{d} \sigma = | \langle \pmb {n}^{\prime} \lambda^{\prime} | f | \pmb {n} \lambda \rangle |^{2} \mathrm{d} o^{\prime}}\tag{71.5}\label{eq:71.5}\end{equation*}
+其中 n 与 \(n'\) 分别为初态与终态动量的方向; \(\lambda\) 与 \(\lambda'\) 则分别为初态与终态的自旋量子数. 和 \eqref{eq:64.19} 式比较, 就可看出
+\begin{equation*}\archiveformula{\langle \boldsymbol{n}^{\prime} \lambda^{\prime} | f | \boldsymbol{n} \lambda \rangle = \frac{1}{8 \pi \varepsilon} M_{f i},}\tag{71.6}\label{eq:71.6}\end{equation*}
+
+% Source PDF p. 297
+幺正性条件 \eqref{eq:71.4} 变为
+\begin{equation*}\archiveformula{\begin{array}{l} \langle \boldsymbol{n}^{\prime} \lambda^{\prime} | f | \boldsymbol{n} \lambda \rangle - \langle \boldsymbol{n} \lambda | f | \boldsymbol{n}^{\prime} \lambda^{\prime} \rangle^{*} \\ = \frac{\mathrm{i} | \boldsymbol{p} |}{2 \pi} \sum_{\lambda^{\prime \prime}} \int \langle \boldsymbol{n}^{\prime} \lambda^{\prime} | f | \boldsymbol{n}^{\prime \prime} \lambda^{\prime \prime} \rangle \langle \boldsymbol{n} \lambda | f | \boldsymbol{n}^{\prime \prime} \lambda^{\prime \prime} \rangle^{*} \mathrm{d} o^{\prime \prime}, \end{array}}\tag{71.7}\label{eq:71.7}\end{equation*}
+
+此式是非相对论性理论中的常用公式 (第三卷 (125.8) 式) 的推广.
+
+零角度弹性散射的振幅是对角矩阵元 \(T_{ii}\) ，在此矩阵元中，粒子的终态与初态相同\footnote{必须强调指出, 我们所说的正是 \(T\) 的矩阵元, 而不是 \(S\) 的矩阵元, 即从 \(S\) 中减去单位矩阵以后的对角元素.} 。对此振幅，幺正性条件 \eqref{eq:71.2} 变为如下形式：
+\begin{equation*}\archiveformula{2 \mathrm{Im} T_{i i} = (2 \pi)^{4} \sum_{n} | T_{i n} |^{2} \delta^{(4)} (P_{i} - P_{n}).}\tag{71.8}\label{eq:71.8}\end{equation*}
+
+此式右边和给定初态 \(i\) 所有可能的散射过程的总截面只相差一个因子；我们将此总截面记作 \(\sigma_t\) 。事实上，概率 \eqref{eq:64.5} 对态 \(f\) 求和并除以流密度 \(j\) ，就得到
+\begin{equation*}\archiveformula{\sigma_{t} = \frac{(2 \pi)^{4} V}{j} \sum_{n} | T_{i n} |^{2} \delta^{(4)} (P_{i} - P_{n}),}\end{equation*}
+
+因此
+\begin{equation*}\archiveformula{\frac{2 V}{j} \mathrm{Im} T_{i i} = \sigma_{t}.}\end{equation*}
+
+通过取 \(T_{ii} = M_{ii} / (2\varepsilon_1V\cdot 2\varepsilon_2V)\) (其中 \(\varepsilon_{1},\varepsilon_{2}\) 为粒子在质心系中的能量), 并将\eqref{eq:64.17}的 \(j\) 代入, 消去归一化体积, 于是有
+\begin{equation*}\archiveformula{\operatorname{Im} M_{i i} = 2 | \boldsymbol{p} | \varepsilon \sigma_{t}.}\tag{71.9}\label{eq:71.9}\end{equation*}
+
+这个公式就是光学定理的表示. 如果采用弹性散射振幅 \eqref{eq:71.6}, 便得到光学定理通常的形式:
+\begin{equation*}\archiveformula{\operatorname{Im} \left\langle \boldsymbol{n} \lambda | f | \boldsymbol{n} \lambda \right\rangle = \frac{| \boldsymbol{p} |}{4 \pi} \sigma_{t}}\tag{71.10}\label{eq:71.10}\end{equation*}
+
+(比较第三卷 (142.10) 式).
+
+如果 \(S\) 矩阵是在动量表象中给出的 (分波振幅), 那么, 由于它对 \(J\) 是对角的, 幺正性条件可以对每一个 \(J\) 值分别写出.
+
+例如, 若只有弹性散射是可能的, 幺正性条件可写成如下形式:
+\begin{equation*}\archiveformula{\sum_{\lambda^{\prime \prime}} \langle \lambda^{\prime} | S^{J} | \lambda^{\prime \prime} \rangle \langle \lambda | S^{J} | \lambda^{\prime \prime} \rangle^{*} = \delta_{\lambda \lambda^{\prime}}.}\tag{71.11}\label{eq:71.11}\end{equation*}
+
+% Source PDF p. 298
+由于 \(T\) 不变性, 弹性散射矩阵是对称的 (比较 \eqref{eq:69.10} 式), 因此可化成对角形式. 这时, 幺正性条件要求对角元素的模等于 1, 因此, 通常可写成
+\begin{equation*}\archiveformula{S_{n}^{J} = \exp (2 \mathrm{i} \delta_{J n}),}\tag{71.12}\label{eq:71.12}\end{equation*}
+其中 \(\delta_{Jn}\) 为和能量有关的实常数, (下标 \(n\) 标记给定 \(J\) 的一个对角元素). 在一般情形下, 当独立振幅数 \(N\) 超过 (方) 矩阵 \(S^{J}\) 的阶数时, 使 \(S^{J}\) 对角化的变换系数依赖于 \(J\) 与 \(E\) (这些系数不仅包括矩阵的主值, 而且还包括和原始的 \(N\) 个量等价的独立量). 然而, 如果 \(N\) 等于矩阵 \(S^{J}\) 的阶数 (因而等于矩阵主值的数目), 则对角化系数是普适常数. 这时, 对角化状态具有确定的宇称 (当然, 没有确定的螺旋性).
+
+用分波振幅 \(\langle\lambda|f^{J}|\lambda^{\prime}\rangle\) 表示, 条件 \eqref{eq:71.11} 可写成
+\begin{equation*}\archiveformula{\langle \lambda^{\prime} | f^{J} | \lambda \rangle - \langle \lambda | f^{J} | \lambda^{\prime} \rangle^{*} = 2 \mathrm{i} | \pmb {p} | \sum_{\lambda^{\prime \prime}} \langle \lambda^{\prime} | f^{J} | \lambda^{\prime \prime} \rangle \lambda | f^{J} | \lambda^{\prime \prime} \rangle^{*},}\tag{71.13}\label{eq:71.13}\end{equation*}
+
+只要将展开式 \eqref{eq:68.13} 代入 \eqref{eq:71.7}, 并利用 \(D\) 函数的正交归一性, 就不难证明这一点. 如果存在 \(T\) 不变性, 矩阵 \(\langle \lambda' | f^J |\lambda\rangle\) 是对称的, \eqref{eq:71.13} 式就变成
+\begin{equation*}\archiveformula{\operatorname{Im} \left\langle \lambda^{\prime} | f^{J} | \lambda \right\rangle = | \boldsymbol{p} | \left\langle \lambda^{\prime} | f^{J} f^{J +} | \lambda \right\rangle .}\tag{71.14}\label{eq:71.14}\end{equation*}
+
+如将此矩阵对角化, 其对角元素就是
+\begin{equation*}\archiveformula{f_{n}^{J} = \frac{1}{2 \mathrm{i} | \pmb {p} |} (\exp (2 \mathrm{i} \delta_{J n}) - 1) = \frac{1}{| \pmb {p} |} \exp (\mathrm{i} \delta_{J n}) \sin \delta_{J n}.}\tag{71.15}\label{eq:71.15}\end{equation*}
+
+最后, 我们给出一些由幺正性条件和 CPT 不变性得到的结论. CPT 不变性给出:
+\begin{equation*}\archiveformula{T_{f i} = T_{\overline{{i}} \overline{{f}}},}\tag{71.16}\label{eq:71.16}\end{equation*}
+其中 \(\bar{i}\) 与 \(\bar{f}\) 态和 i 与 f 态的区别在于将所有的粒子都换成了它们的反粒子 (且在动量不变的条件下, 角动量矢量变号). 特别是, 对于对角元素,
+\begin{equation*}\archiveformula{T_{i i} = T_{\overline{{i}} \overline{{i}}}.}\end{equation*}
+
+因此, 由 \eqref{eq:71.8} 和 \eqref{eq:71.9} 得出, 对于粒子之间和反粒子之间的反应, 初态给定的所有可能过程的总截面都是相同的.
+
+特别是, 粒子和反粒子的总衰变概率 (即寿命) 相同. 这些结果连同粒子和反粒子质量相等 (\hyperref[sec:11]{\S~11}), 是由相互作用的 CPT 不变性得出的最重要的结果. 我们记得 (参见 \hyperref[sec:69]{\S~69} 末), 对每一可能的衰变道单独而言, 要类似的结论也成立, 则还要要求 CP 不变性也成立.

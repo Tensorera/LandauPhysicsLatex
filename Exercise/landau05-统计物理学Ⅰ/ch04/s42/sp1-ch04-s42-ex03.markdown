@@ -1,0 +1,118 @@
+## 题面
+
+> [中文第 5 卷 · §42 · 第 3 题 · 原书 PDF 第 123 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s42-problems.tex) / [英文第 5 卷 · §42 · 第 3 题 · 原书 PDF 第 142 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s42-problems.tex)
+
+一个半径为 $R$、高为 $l$ 的圆柱形容器以角速度 $\Omega$ 绕自身的轴转动。求容器内达到平衡的理想气体的能量。
+
+## 解答
+
+### 解题思路
+
+气体在共转系中受离心势作用，径向密度随之改变。先对圆柱体内的玻尔兹曼权重积分求共转自由能，再由它求角动量和共转能量，最后换算到静止参考系。
+
+### 共转能量与自由能
+
+设容器内有 $N$ 个分子，每个分子的质量为 $m$，温度 $T$ 取能量单位。记 $H$ 为静止参考系中的哈密顿量，$L_z$ 为绕容器轴的角动量。以固定角速度 $\boldsymbol\Omega$ 转动时，平衡分布的能量函数为 $H'=H-\Omega L_z$。对一个粒子的平动部分，利用 $L_z=(\mathbf r\times\mathbf p)_z$，可将动量配方为
+
+$$
+\frac{\mathbf p^2}{2m}-\boldsymbol\Omega\cdot(\mathbf r\times\mathbf p)
+=\frac{|\mathbf p-m\boldsymbol\Omega\times\mathbf r|^2}{2m}
+-\frac12m\Omega^2r^2,
+$$
+
+其中 $r$ 表示到转轴的距离。因此离心势为 $u(r)=-m\Omega^2r^2/2$，与向外的离心力 $-\mathrm du/\mathrm dr=m\Omega^2r$ 一致。中文材料中单列的势能漏了负号，英文材料中空间积分的指数应为 $m\Omega^2r^2/(2T)$。
+
+平移动量积分的变量不会改变积分值，所以每个粒子的空间积分由 $V=\pi R^2l$ 变为 $\int_V e^{-u/T}\,\mathrm dV$。理想气体的配分函数因此多出 $\bigl(V^{-1}\int_V e^{-u/T}\,\mathrm dV\bigr)^N$。令 $x=m\Omega^2R^2/(2T)$，则
+
+$$
+\frac1V\int_V e^{-u/T}\,\mathrm dV
+=\frac{2}{R^2}\int_0^R r\,e^{xr^2/R^2}\,\mathrm dr
+=\frac{e^x-1}{x}.
+$$
+
+设 $F_0$ 为相同 $N,V,T$ 下无整体转动时的自由能，则共转自由能为
+
+$$
+F'=F_0-NT\,\ell(x),\qquad \ell(x)=\ln\frac{e^x-1}{x}.
+$$
+
+### 角动量与两个参考系中的能量
+
+记 $M=\langle L_z\rangle$，$E'=\langle H'\rangle$，并以 $E_0$ 表示同温度下无整体转动的理想气体能量。采用固定 $N,V$ 的热力学导数，
+
+$$
+M=-\left(\frac{\partial F'}{\partial\Omega}\right)_T,\qquad
+E'=F'-T\left(\frac{\partial F'}{\partial T}\right)_\Omega.
+$$
+
+因为
+
+$$
+\ell'(x)=\frac{1}{1-e^{-x}}-\frac1x,\qquad
+\left(\frac{\partial x}{\partial\Omega}\right)_T=\frac{2x}{\Omega},
+\qquad
+\left(\frac{\partial x}{\partial T}\right)_\Omega=-\frac{x}{T},
+$$
+
+所以当 $\Omega\ne0$ 时，
+
+$$
+M=\frac{2NTx}{\Omega}\ell'(x)
+=\frac{Nm\Omega R^2}{1-e^{-x}}-\frac{2NT}{\Omega},
+\qquad
+E'=E_0-NTx\ell'(x)
+=E_0-\frac{Nm\Omega^2R^2}{2(1-e^{-x})}+NT.
+$$
+
+由 $H=H'+\Omega L_z$，静止参考系中的能量为
+
+$$
+\boxed{
+E=E'+\Omega M
+=E_0+\frac{Nm\Omega^2R^2}{2\bigl(1-e^{-m\Omega^2R^2/(2T)}\bigr)}-NT.
+}
+$$
+
+对经典单原子理想气体，$E_0=\tfrac32NT$。上式的增量也可写为 $E-E_0=\tfrac12\Omega M$，等于气体整体转动的动能，其中 $M=Nm\Omega\langle r^2\rangle$，$\langle r^2\rangle$ 按转动后的径向密度取平均。利用 $x/(1-e^{-x})=1+x/2+O(x^2)$，可见 $\Omega\to0$ 时 $E\to E_0$，弱转动的首项为 $\tfrac14Nm\Omega^2R^2$，对应均匀圆柱内的 $\langle r^2\rangle=R^2/2$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. According to § 34, the rotation is equivalent to the presence of an external "centrifugal" field with potential energy $u = -\frac{1}{2} m \Omega^2 r^2$ ( $r$ being the distance of a particle from the axis of rotation).
+
+When an external field is present, the integrand in (42.2) contains an extra factor $e^{-u/T}$ , and so in the argument of the logarithm in (42.3) the volume V is replaced by the integral $\int e^{-u/T} dV$ . Thus
+
+$$
+F = F _ {0} - N T \log \frac {1}{V} \int e ^ {- u / T} d V,
+$$
+
+where $F_{0}$ is the free energy of the gas in the absence of the external field.
+
+In the present case this formula for the free energy becomes (in a rotating coordinate system)
+
+$$
+\begin{array}{l} F ^ {\prime} = F _ {0} - N T \log \frac {1}{\pi R ^ {2} l} \int_ {0} ^ {l} \int_ {0} ^ {R} e ^ {m \Omega^ {2} r ^ {3 / 2} T} 2 \pi r d r d z \\ = F _ {0} - N T \log \left[ \frac {2 T}{m \Omega^ {2} R ^ {2}} (e ^ {m \Omega^ {2} R ^ {3 / 2} T} - 1) \right]. \end{array}
+$$
+
+The angular momentum of the gas is
+
+$$
+\begin{array}{r l} M & = - \partial F ^ {\prime} / \partial \Omega \\ & = - \frac {2 N T}{\Omega} + \frac {N m R ^ {2} \Omega}{1 - e ^ {- m \Omega^ {2} R ^ {2} / 2 T}}. \end{array}
+$$
+
+The energy in a system rotating with the body is
+
+$$
+E ^ {\prime} = F ^ {\prime} - T \partial F ^ {\prime} / \partial T = E _ {0} - \frac {N m \Omega^ {2} R ^ {2}}{2 (1 - e ^ {- m \Omega^ {2} R ^ {2} / 2 T})} + N T,
+$$
+
+and in a fixed system of coordinates (see (26.5))
+
+$$
+E = E ^ {\prime} + M \Omega = E _ {0} + \frac {N m \Omega^ {2} R ^ {2}}{2 (1 - e ^ {- m \Omega^ {2} R ^ {2} / 2 T})} - N T,
+$$
+
+where $E_{0}$ is the energy of the gas at rest.
+
+---

@@ -1,0 +1,92 @@
+## 题面
+
+> [中文第 9 卷 · §71 · 第 1 题 · 原书 PDF 第 288 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch07-ex-s71-problems.tex) / [英文第 9 卷 · §71 · 第 1 题 · 原书 PDF 第 308 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch07-ex-s71-problems.tex)
+
+计算温度 $T\ll\varepsilon(0)$ 时铁磁体热力学量的自旋波量子部分。考虑有有限能隙的立方铁磁体或“易磁化轴”型单轴铁磁体，$\varepsilon(0)$ 表示最小能隙。温度采用能量单位，即取 $k_{\mathrm B}=1$。
+
+## 解答
+
+### 解题思路
+
+低温下只有最小能隙附近的自旋波量子有显著的热占据。谱的最低区域在小 $k$ 且传播方向接近磁化轴的两端，分别对波数和偏离磁化轴的角度积分，就能确定玻尔兹曼指数前的温度幂次。
+
+### 最低能区的热占据数
+
+设 $M$ 为平衡磁化强度的大小，$K>0$ 为决定最小能隙的各向异性参数，$\beta$ 为磁矩参数，$V$ 为体积。记最小能隙和角向展开系数为
+
+$$
+\Delta=\varepsilon(0)=2\beta KM,\qquad B=4\pi\beta M.
+$$
+
+传播方向与磁化轴夹角为 $\theta$。在 $\theta\simeq0$ 附近，能谱展开为
+
+$$
+\varepsilon(\boldsymbol k)\simeq \Delta+A k^2+B\theta^2,
+$$
+
+其中立方晶体的 $A=2\beta M\alpha$，易磁化轴型单轴晶体的 $A=2\beta M\alpha_2$，$\alpha$、$\alpha_2$ 为相应的交换刚度参数。在 $\theta\simeq\pi$ 附近，角项换为 $B(\pi-\theta)^2$。两端贡献相等。
+
+当 $T\ll\Delta$ 时，占据数 $(e^{\varepsilon/T}-1)^{-1}\simeq e^{-\varepsilon/T}$。典型波数为 $\sqrt{T/A}$，典型偏角为 $\sqrt{T/B}$。以下取固定材料参数下的低温极限，使这两个尺度都落在上述谱展开的范围内。记热激发的自旋波量子总数为 $N_{\mathrm{mag}}$，把两个窄锥区的积分近似展开到无穷，有
+
+$$
+\frac{N_{\mathrm{mag}}}{V}
+\simeq \frac{2(2\pi)}{(2\pi)^3} e^{-\Delta/T}
+\int_0^\infty k^2e^{-Ak^2/T}\,dk
+\int_0^\infty \theta e^{-B\theta^2/T}\,d\theta.
+$$
+
+径向积分为 $\frac{\sqrt{\pi}}4(T/A)^{3/2}$，角积分为 $T/(2B)$，因而
+
+$$
+\frac{N_{\mathrm{mag}}}{V}
+\simeq \frac{T^{5/2}}{16\pi^{3/2}BA^{3/2}}e^{-\Delta/T}.
+$$
+
+### 内能、磁化和热容量
+
+每个热激发的自旋波量子能量在主阶上为 $\Delta$，于是
+
+$$
+\boxed{E_{\mathrm{mag}}\simeq\Delta N_{\mathrm{mag}}
+=\frac{VK T^{5/2}}{32\pi^{5/2}A^{3/2}}
+\exp\!\left(-\frac{2\beta KM}{T}\right)}.
+$$
+
+这里分母的 $32$ 即 OCR 拆开的“$3\ 2$”。每激发一个自旋波量子，沿平衡磁化方向的磁矩减少 $2\beta$，也可由最小能隙在沿磁化方向的弱外场中增加 $2\beta\mathfrak H$ 得到。因此磁化强度的热修正为
+
+$$
+\boxed{M_{\mathrm{mag}}\simeq-\frac{2\beta N_{\mathrm{mag}}}{V}
+=-\frac{E_{\mathrm{mag}}}{VKM}}.
+$$
+
+对 $E_{\mathrm{mag}}$ 求温度导数时，玻尔兹曼因子给出 $\Delta/T^2$，而前面的 $T^{5/2}$ 给出 $5/(2T)$，后者在 $T\ll\Delta$ 时较小。故热容量的主项为
+
+$$
+\boxed{C_{\mathrm{mag}}\simeq\frac{2\beta KM}{T^2}E_{\mathrm{mag}}}.
+$$
+
+在同一近似下，自由能的热修正为 $F_{\mathrm{mag}}\simeq -T N_{\mathrm{mag}}$，熵的主项为 $S_{\mathrm{mag}}\simeq E_{\mathrm{mag}}/T$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The important magnons are those with small quasi-momenta k propagated in a direction where the gap is least, i.e. near $\theta = 0$ or $\theta = \pi$ ; these two directions give equal contributions. For example, when $\theta$ is small we have, with the necessary accuracy,
+
+$$
+\varepsilon (\mathbf {k}) = 2 \beta K M + A k ^ {2} + 4 \pi \beta M \theta^ {2},
+$$
+
+where $A = 2\beta M\alpha$ for cubic crystals and $A = 2\beta M\alpha_{2}$ for uniaxial crystals of the "easy axis" type. The magnon distribution at these temperatures may be taken as a Boltzmann distribution (i.e. we may neglect unity in the denominators of the integrands) and $\varepsilon(k)$ may be replaced by $\varepsilon(0)$ everywhere in the coefficients of the exponentials. Integrations with respect to $k$ and $\theta$ are extended to infinity; the result is
+
+$$
+E _ {\mathrm{mag}} = V \frac {K T ^ {5 / 2}}{3 2 \pi^ {5 / 2} A ^ {3 / 2}} \exp \left(- \frac {2 \beta K M}{T}\right), \quad M _ {\mathrm{mag}} = - \frac {E _ {\mathrm{mag}}}{V K M}.
+$$
+
+In calculating the specific heat, only the exponential factor need be differentiated:
+
+$$
+C _ {\mathrm{mag}} = (2 \beta K M / T ^ {2}) E _ {\mathrm{mag}}.
+$$
+
+---

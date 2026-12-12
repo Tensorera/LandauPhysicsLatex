@@ -1,0 +1,120 @@
+## 题面
+
+> [中文第 9 卷 · §77 · 第 2 题 · 原书 PDF 第 318 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch08-ex-s77-problems.tex) / [英文第 9 卷 · §77 · 第 2 题 · 原书 PDF 第 334 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch08-ex-s77-problems.tex)
+
+一个小物体与周围稀薄、透明的介质处于温度为 $T$ 的热平衡。辐射波长以及两个观测点到物体的距离都远大于物体的线度。物体具有各向异性的磁极化率 $\alpha_{ik}(\omega)$。求物体对远处电磁场涨落的贡献。采用高斯单位制，温度用能量单位表示。
+
+具有磁极化率的物体未必由磁性材料组成。例如，趋肤效应也能把磁场从物体内部排挤出去。
+
+## 解答
+
+### 解题思路
+
+先求小物体引起的推迟格林函数修正，再用涨落耗散关系得到场的关联谱。从源点到物体，要对矢势取旋度得到激发磁偶极矩的磁场。从物体到观测点，磁偶极矩产生的矢势又带来一次旋度。
+
+### 从入射磁场到磁偶极矢势
+
+取物体中心为原点，源点为 $\boldsymbol r'$，观测点为 $\boldsymbol r$。记 $r=|\boldsymbol r|$、$r'=|\boldsymbol r'|$，取时间因子 $e^{-i\omega t}$，并定义
+
+$$
+q=\frac{\omega}{c},\qquad
+G(r)=\frac{e^{iqr}}{r},\qquad
+\operatorname{rot}_{il}=\epsilon_{ijl}\partial_j .
+$$
+
+这里 $\epsilon_{ijl}$ 是 Levi-Civita 符号，带撇的旋度对 $\boldsymbol r'$ 求导。稀薄介质中的传播按真空近似处理。沿用前题的格林函数归一化，无物体时的推迟格林函数在非重合点为
+
+$$
+D_{0,ik}^{R}(\omega;\boldsymbol r,\boldsymbol r')
+=-\hbar\left(\delta_{ik}+\frac{\partial_i\partial_k}{q^2}\right)
+G(|\boldsymbol r-\boldsymbol r'|).
+$$
+
+固定源的分量 $k$，先将 $D_{0,ik}^{R}$ 看作入射矢势的第 $i$ 个分量。物体处的入射磁场由 $\boldsymbol H=\nabla\times\boldsymbol A$ 得到。由于背景格林函数只依赖 $\boldsymbol r-\boldsymbol r'$，其两端的空间导数互为相反数。因此，原点处的感应磁偶极矩为
+
+$$
+m_i
+=\alpha_{il}\left.
+\operatorname{rot}_{lm}D_{0,mk}^{R}(\omega;\boldsymbol r,\boldsymbol r')
+\right|_{\boldsymbol r=0}
+=-\alpha_{il}\operatorname{rot}'_{lm}
+D_{0,mk}^{R}(\omega;\boldsymbol 0,\boldsymbol r').
+$$
+
+磁偶极矩 $\boldsymbol m$ 的电流密度为 $c\nabla\times[\boldsymbol m\,\delta^{(3)}(\boldsymbol r)]$。用出射核 $G$ 求矢势，分部积分把源上的旋度转移到传播核上，得到
+
+$$
+A_i(\boldsymbol r)
+=\operatorname{rot}_{il}\big[G(r)m_l\big].
+$$
+
+这个散射矢势就是给定源分量 $k$ 所产生的格林函数修正。代入 $\boldsymbol m$ 后得到
+
+$$
+\delta D_{ik}^{R}
+=-\big[\operatorname{rot}_{il}G(r)\big]\alpha_{lm}
+\operatorname{rot}'_{mn} D_{0,nk}^{R}(\omega;\boldsymbol 0,\boldsymbol r').
+$$
+
+右端的旋度消去 $D_0^R$ 中含 $\partial_n'\partial_k'$ 的一项，因为 $\epsilon_{mjn}\partial_j'\partial_n'=0$。于是
+
+$$
+\boxed{
+\delta D_{ik}^{R}(\omega;\boldsymbol r,\boldsymbol r')
+=\hbar\big[\operatorname{rot}_{il}G(r)\big]\,
+\alpha_{lm}(\omega)\,
+\big[\operatorname{rot}'_{mk}G(r')\big].
+}
+$$
+
+两端旋度各自作用于紧随其后的标量核。显式求导时，$\partial_jG(r)=\hat r_j(iq-1/r)G(r)$。题设保证点偶极近似成立，因此这里保留 $1/r$ 导数项，结果也适用于观测距离尚未远大于波长的情形。
+
+### 从格林函数得到场涨落
+
+记 $\delta C_{ik}^A(\omega;\boldsymbol r,\boldsymbol r')$ 为放入物体后两点间矢势对称关联谱的改变量。对 $\omega>0$，热平衡涨落耗散关系给出
+
+$$
+\boxed{
+\delta C_{ik}^A
+=-2\left(\frac12+\frac{1}{e^{\hbar\omega/T}-1}\right)
+\operatorname{Im}\delta D_{ik}^{R}.
+}
+$$
+
+在互易情形下，$\operatorname{Im}$ 可以按分量取虚部。一般情形下，它表示核的反厄米部分除以 $i$，即 $(\delta D^R-\delta D^{R\dagger})/(2i)$，其中厄米共轭同时交换分量指标和空间点。把上式加到无物体介质的关联谱上，即得总关联谱。
+
+在观测区域取 $\boldsymbol E(\omega)=i(\omega/c)\boldsymbol A(\omega)$，$\boldsymbol H(\omega)=\nabla\times\boldsymbol A(\omega)$。关联谱的第二个场取共轭，因此电场关联谱修正为 $(\omega/c)^2\delta C_{ik}^A$，磁场关联谱修正为 $\operatorname{rot}_{il}\operatorname{rot}'_{km}\delta C_{lm}^A$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. In this case we regard $\operatorname{curl}_a D_{\mathbf{t}}^R (\omega; \mathbf{r}, \mathbf{r}')$ as the magnetic field $H_t(\mathbf{r}, \mathbf{r}')$ created at the point r by a source at the point $r'$ ; an equation of the same form as for the function $D_{\mathbf{t}}^R$ is satisfied not by the field $H_t$ but by its potential $A_1$ . This field magnetizes the body, creating at $r = 0$ a magnetic moment
+
+$$
+m _ {i} = - \alpha_ {i l} \operatorname{curl} _ {l m} ^ {\prime} D _ {m k} ^ {R} (\omega ; 0, \mathbf {r} ^ {\prime});
+$$
+
+† The presence of a magnetic polarizability does not necessarily mean that the body consists of a magnetic material; for example, we may be considering the displacement of the magnetic field from the body because of the skin effect.
+
+the differentiation with respect to r is replaced by one with respect to r', using the fact that $D_{mk}^{R}$ depends only on the difference r-r'. The required change in the Green's function is equal to the vector potential of the magnetic field created by this magnetic moment at the point r.
+
+$$
+A _ {i} = \operatorname{curl} _ {i i} \left[ \frac {1}{r} m _ {i} e ^ {i \omega r / e} \right];
+$$
+
+see Fields, §72, Problem 1. Thus
+
+$$
+\delta D _ {i k} ^ {B} (\omega ; \mathbf {r}, \mathbf {r} ^ {\prime}) = - \left(\operatorname{curl} _ {i t} \frac {e ^ {i \omega r / a}}{r}\right) \alpha_ {l m} \operatorname{curl} _ {m n} ^ {\prime} D _ {n k} ^ {B} (\omega ; 0, \mathbf {r} ^ {\prime}).
+$$
+
+Lastly, substituting $D_{nk}^{R}$ from (77.6), we find
+
+$$
+\delta D _ {i k} ^ {R} (\omega ; \mathbf {r}, \mathbf {r} ^ {\prime}) = \hbar \left(\operatorname{curl} _ {i l} \frac {e ^ {i \omega r / e}}{r}\right) \alpha_ {l m} \operatorname{curl} _ {m k} ^ {\prime} \frac {e ^ {i \omega r ^ {\prime} / e}}{r ^ {\prime}},\tag{2}
+$$
+
+using the fact that $\operatorname{curl}_{mn} \nabla_n = e_{mn} \nabla_k \nabla_n \equiv 0$ .
+
+---

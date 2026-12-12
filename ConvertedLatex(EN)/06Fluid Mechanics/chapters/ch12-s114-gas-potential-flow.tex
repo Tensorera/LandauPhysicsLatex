@@ -1,0 +1,67 @@
+\setcounter{section}{113}\section{Potential flow of a gas}\label{sec:114}
+
+% Source PDF p. 447
+In what follows we shall meet with many important cases where the flow of a gas can be regarded as potential flow almost everywhere. Here we shall derive the general equations of potential flow and discuss the question of their validity.\footnote{In \hyperref[sec:114]{\S~114}, the flow is not yet assumed to be two-dimensional.}
+
+After passing through a shock wave, potential flow of a gas usually becomes rotational flow. An exception, however, is formed by cases where a steady potential flow passes through a shock wave whose intensity is constant over its area; such, for example, is the case where a uniform stream passes through a shock wave intersecting every streamline at the same angle.\footnote{We have already met with this situation in connection with supersonic flow past a wedge or cone (§\hyperref[sec:112]{\S~112}, 113).} The flow behind the shock wave is then potential flow also. To prove this, we use Euler's equation in the form
+\begin{equation*}\archiveformula{\frac{1}{2} \operatorname{grad} v^{2} - \mathbf{v} \times \operatorname{curl} \mathbf{v} = - (1 / \rho) \operatorname{grad} p}\end{equation*}
+
+(cf. \eqref{eq:2.10}), or
+\begin{equation*}\archiveformula{\mathbf{g r a d} \left(w + \frac{1}{2} v^{2}\right) - \mathbf{v} \times \mathbf{c u r l}   \mathbf{v} = T   \mathbf{g r a d}   s,}\end{equation*}
+where we have used the thermodynamic relation \(dw = T ds + dp/\rho\). In potential flow, however, \(w + \frac{1}{2} v^{2} = constant\) in front of the shock wave, and this quantity is continuous at the shock; it is therefore constant everywhere behind the shock wave, so that
+\begin{equation*}\archiveformula{\mathbf{v} \times \operatorname{curl} \mathbf{v} = - T \operatorname{grad} s.}\tag{114.1}\label{eq:114.1}\end{equation*}
+
+The potential flow in front of the shock wave is isentropic. In the general case of an arbitrary shock wave, for which the discontinuity of entropy varies over its surface, \(\mathtt{grad} s \neq 0\) in the region behind the shock, and \(\mathtt{curl} v\) is therefore also not zero. If, however, the shock wave is of constant intensity, then the discontinuity of entropy in it is constant, so that the flow behind the shock is also isentropic, i.e. \(\mathtt{grad} s = 0\). From this it follows that either \(\mathtt{curl} v = 0\) or the vectors v and \(\mathtt{curl} v\) are everywhere parallel. The latter, however, is impossible; at the shock wave, v always has a non-zero normal component, but the normal component of \(\mathtt{curl} v\) is always zero (since it is given by the tangential derivatives of the tangential velocity components, which are continuous).
+
+Another important case where potential flow continues despite the shock wave is that of a weak shock. We have seen (\hyperref[sec:86]{\S~86}) that in such a shock wave the discontinuity of entropy is of the third order relative to the discontinuity of pressure or velocity. We therefore see from \eqref{eq:114.1} that curl v behind the shock is also of the third order. This enables us to assume that we have potential flow behind the shock wave, the error being of a higher order of smallness.
+
+% Source PDF p. 448
+We shall now derive the general equation for the velocity potential in an arbitrary steady potential flow of a gas. To do so, we eliminate the density from the equation of continuity \(\operatorname{div}(\rho \mathbf{v}) \equiv \rho \operatorname{div} \mathbf{v} + \mathbf{v} \cdot \mathbf{grad} \rho = 0\), using Euler's equation
+\begin{equation*}\archiveformula{(\mathbf{v} \cdot \mathbf{g r a d}) \mathbf{v} = - (1 / \rho) \mathbf{g r a d} p = - (c^{2} / \rho) \mathbf{g r a d} \rho}\end{equation*}
+and obtaining
+\begin{equation*}\archiveformula{c^{2} \operatorname{div} \mathbf{v} - \mathbf{v} \cdot (\mathbf{v} \cdot \mathbf{g r a d}) \mathbf{v} = 0.}\end{equation*}
+
+Introducing the velocity potential by \(v = grad \phi\) and expanding in components, we obtain the equation
+\begin{equation*}\archiveformula{\begin{array}{c} (c^{2} - \phi_{x}^{2}) \phi_{x x} + (c^{2} - \phi_{y}^{2}) \phi_{y y} + (c^{2} - \phi_{z}^{2}) \phi_{z z} - \\ - 2 (\phi_{x} \phi_{y} \phi_{x y} + \phi_{y} \phi_{z} \phi_{y z} + \phi_{z} \phi_{x} \phi_{z x}) = 0, \end{array}}\tag{114.2}\label{eq:114.2}\end{equation*}
+where the suffixes here denote partial derivatives. In particular, for two-dimensional flow we have
+\begin{equation*}\archiveformula{(c^{2} - \phi_{x}^{2}) \phi_{x x} + (c^{2} - \phi_{y}^{2}) \phi_{y y} - 2 \phi_{x} \phi_{y} \phi_{x y} = 0.}\tag{114.3}\label{eq:114.3}\end{equation*}
+
+In these equations, the velocity of sound must itself be expressed in terms of the velocity; this can in principle be done by means of Bernoulli's equation, \(w + \frac{1}{2}v^{2} = constant\), and the isentropic equation, s = constant. For a polytropic gas, c as a function of v is given by formula \eqref{eq:83.18}.
+
+Equation \eqref{eq:114.2} is much simplified if the gas velocity nowhere differs greatly in magnitude or direction from that of the stream incident from infinity.\footnote{One such case was discussed in \hyperref[sec:113]{\S~113} (flow past a narrow cone), and others will be found in connection with gas flow past arbitrary thin bodies.} This implies that the shock waves (if any) are weak, and so the potential flow is not destroyed.
+
+We denote by \(v'\) the small difference between the gas velocity v at a given point and that of the main stream, \(v_{1}\). The potential \(\phi\) is replaced by that of the velocity \(v': v' = grad \phi'\). The equation for this potential is obtained from \eqref{eq:114.2} by substituting \(\phi = \phi' + xv_{1}\); we take the x-axis in the direction of the vector \(v_{1}\). We then regard \(\phi'\) as a small quantity, and omit all terms of order higher than the first, obtaining the following linear equation:
+\begin{equation*}\archiveformula{(1 - \mathbf{M}_{1}^{2}) \frac{\partial^{2} \phi^{\prime}}{\partial x^{2}} + \frac{\partial^{2} \phi^{\prime}}{\partial y^{2}} + \frac{\partial^{2} \phi^{\prime}}{\partial z^{2}} = 0,}\tag{114.4}\label{eq:114.4}\end{equation*}
+where \(\mathbf{M}_1 = v_1 / c_1\); the velocity of sound is, of course, given its value at infinity.
+
+The pressure at any point is determined in terms of the velocity in the same approximation, by a formula which can be obtained as follows. We regard p as a function of w (for given s), and use the fact that \((\partial w/\partial p)_{s}=1/\rho\), writing \(p-p_{1}\cong(\partial p/\partial w)_{s}(w-w_{1})=\rho_{1}(w-w_{1})\). From Bernoulli's equation we have
+\begin{equation*}\archiveformula{w - w_{1} = - \frac{1}{2} \left[ (\mathbf{v}_{1} + \mathbf{v})^{2} - \mathbf{v}_{1}^{2} \right] \cong - \frac{1}{2} (v_{y}^{2} + v_{z}^{2}) - v_{1} v_{x},}\end{equation*}
+so that
+\begin{equation*}\archiveformula{p - p_{1} = - \rho_{1} v_{1} v_{x} - \frac{1}{2} \rho_{1} (v_{y}^{2} + v_{z}^{2}).}\tag{114.5}\label{eq:114.5}\end{equation*}
+
+% Source PDF p. 449
+In this expression the term in the squared transverse velocity must in general be retained, since, in the region near the x-axis (and, in particular, on the surface of the body itself), the derivatives \(\partial\phi'/\partial y\), \(\partial\phi'/\partial z\) may be large compared with \(\partial\phi'/\partial x\).
+
+Equation \eqref{eq:114.4}, however, is not valid if the number \(M_{1}\) is very close to unity (transonic flow), so that the coefficient of the first term is small. It is clear that, in this case, terms of higher order in the x-derivatives of \(\phi\) must be retained. To derive the corresponding equation, we return to the original equation \eqref{eq:114.2}; when the terms which are certainly small are neglected, this becomes
+\begin{equation*}\archiveformula{\left(1 - \frac{\phi_{x} {}^{2}}{c^{2}}\right) \phi_{x x} + \phi_{y y} + \phi_{z z} = 0.}\tag{114.6}\label{eq:114.6}\end{equation*}
+
+In the present case, the velocity \(v_{x} \cong v\), and the velocity of sound c is close to the critical velocity \(c_{*}\). We can therefore put \(c - c_{*} = (v - c_{*})\) (dc/dv) \(v = c_{*}\), or \(c - v = (c_{*} - v)\) \([1 - (\mathrm{dc}/\mathrm{dv})_{v = c_{*}}]\). Using the fact that, for \(v = c = c_{*}\), we have by \eqref{eq:83.4} d \(\rho\) /dv = - \(\rho/c\), we put (for \(v = c_{*}\) )
+\begin{equation*}\archiveformula{\frac{\mathrm{d} c}{\mathrm{d} v} = \frac{\mathrm{d} c}{\mathrm{d} \rho} \frac{\mathrm{d} \rho}{\rho v} = - \frac{\rho}{c} \frac{\mathrm{d} c}{\mathrm{d} \rho},}\end{equation*}
+so that
+\begin{equation*}\archiveformula{c - v = \left[ (c_{*} - v) / c \right] d (\rho c) / d \rho = \alpha_{*} (c_{*} - v).}\tag{114.7}\label{eq:114.7}\end{equation*}
+
+We have here used the expression \eqref{eq:99.9} for the derivative \(\mathrm{d}(\rho c)/\mathrm{d}\rho\), while \(\alpha_{*}\) denotes the value of \(\alpha\) \eqref{eq:102.2} for \(v = c_{*}\); for a polytropic gas, \(\alpha\) is constant, so that \(\alpha_{*} = \alpha = \frac{1}{2} (\gamma + 1)\). To the same accuracy, this equation can be written as
+\begin{equation*}\archiveformula{v / c - 1 = \alpha_{*} (v / c_{*} - 1).}\tag{114.8}\label{eq:114.8}\end{equation*}
+
+This gives the general relation between the Mach numbers \(\mathbf{M}\) and \(\mathbf{M}_{*}\) in transonic flow. Using this formula, we can put
+\begin{equation*}\archiveformula{1 - \frac{v_{x}^{2}}{c^{2}} \cong 1 - \frac{v^{2}}{c^{2}} \cong 2 \left(1 - \frac{v}{c}\right) \cong 2 \alpha_{*} \left(1 - \frac{v}{c_{*}}\right).}\end{equation*}
+
+Finally, we introduce a new potential by the substitution \(\phi \to c_{*}(x + \phi)\), so that
+\begin{equation*}\archiveformula{\frac{\partial \phi}{\partial x} = \frac{v_{x}}{c_{*}} - 1, \quad \frac{\partial \phi}{\partial y} = \frac{v_{y}}{c_{*}}, \quad \frac{\partial \phi}{\partial z} = \frac{v_{z}}{c_{*}}.}\tag{114.9}\label{eq:114.9}\end{equation*}
+
+Substituting these formulae in \eqref{eq:114.6}, we obtain the following final equation for the velocity potential in a transonic flow (with the velocity everywhere almost parallel to the x-axis):
+\begin{equation*}\archiveformula{2 \alpha_{*} \frac{\partial \phi}{\partial x} \frac{\partial^{2} \phi}{\partial x^{2}} = \frac{\partial^{2} \phi}{\partial y^{2}} + \frac{\partial^{2} \phi}{\partial z^{2}}.}\tag{114.10}\label{eq:114.10}\end{equation*}
+
+The properties of the gas appear here only through the constant \(\alpha_{*}\). We shall see later that this constant governs the entire dependence of the properties of transonic flow on the nature of the gas.
+
+The linearized equation \eqref{eq:114.4} becomes invalid also in another limiting case, that of very large values of \(M_{1}\); however, the appearance of strong shock waves has the result that potential flow cannot actually occur for such values of \(M_{1}\) (see \hyperref[sec:127]{\S~127}).

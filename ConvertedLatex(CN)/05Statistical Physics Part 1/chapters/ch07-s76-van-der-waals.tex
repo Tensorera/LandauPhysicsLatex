@@ -1,0 +1,67 @@
+\setcounter{section}{75}\section{范德瓦尔斯公式}\label{sec:76}
+
+% Source PDF p. 220
+在气体中分子间的相互作用是非常微弱的. 随着相互作用的增强, 气体的性质愈来愈偏离理想气体, 最后气体变成凝聚体——液体. 液体中分子间相互作用很强, 并且这种相互作用的性质(从而液体的性质)强烈地依赖于液体的具体类型. 由于这种原因, 正如以前所指出的, 要建立起任何能够定量描述液体性质的普遍公式是不可能的.
+
+但是可以找到某种内插公式来定性地描述液体和气体之间的过渡. 这个公式在两种极限情形下应该给出正确的结果. 对于稀薄气体, 它应化为理想气体适用的公式. 随着密度的增加, 气体趋近于液体, 这时它应该考虑到物质的有限压缩率. 于是这样的公式也将定性地描述气体在中间区域内的行为.
+
+为了推导这样的公式,我们更详细地来研究气体在高温下对理想气体的偏离.像前两节一样,我们首先考虑单原子气体;根据与以前相同的理由,所得到的全部公式也同样适用于多原子气体.
+
+对于 \hyperref[sec:74]{\S~74} 中所描述的一类气体原子间相互作用(\hyperref[fig:11]{图 11})，我们有可能确定 \(B(T)\) 按倒温度幂次展开的前几项的形式；这里我们将认为比值 \(\frac{U_0}{T}\) 很小：
+\begin{equation*}\archiveformula{\frac{U_{0}}{T} \ll 1.}\tag{76.1}\label{eq:76.1}\end{equation*}
+
+注意到 \(U_{12}\) 只是原子间距离 \(r\) 的函数，在\eqref{eq:74.5}的积分中我们可以把 \(\mathrm{d}V\) 写成 \(\mathrm{d}V = 4\pi r^2\mathrm{d}r.\) 把对 \(\mathrm{d}r\) 积分的区域分成两部分，我们写出：
+\begin{equation*}\archiveformula{B (T) = 2 \pi \int_{0}^{2 r_{0}} \left(1 - e^{- U_{12} / T}\right) r^{2} d r + 2 \pi \int_{2 r_{0}}^{\infty} \left(1 - e^{- U_{12} / T}\right) r^{2} d r.}\end{equation*}
+
+但是当 \(r\) 的值在0和 \(2r_0\) 之间时，势能 \(U_{12}\) 一般非常大.因此在第一个积分中， \(\exp (-U_{12} / T)\) 项同1相比可略.于是这个积分等于正的量
+\begin{equation*}\archiveformula{b = \frac{16}{3} \pi r_{0}^{3}.}\end{equation*}
+
+(对于单原子气体,如果把 \(r_{0}\) 看成是原子的半径,那么b就是原子体积的四倍).
+
+\archivenote{① 在一级近似下， \(P = T\xi, N = V\xi\) ，从而 \(P = \frac{NT}{V} = P_{\mathrm{id}}\).在二级近似下，}
+
+\archivenote{\(P = T\xi \left(1 + \frac{J_2}{2}\xi\right),\allowbreak N = V\xi (1 + J_2\xi)\);}
+
+\archivenote{\(P = \frac{NT}{V} -\frac{N^2T}{2V^2} J_2\)}
+
+\archivenote{从这两个等式中消去 \(\xi\) ，（在同样的精确度下）我们得到：}
+
+\archivenote{同\eqref{eq:74.6}一致.}
+
+% Source PDF p. 221
+在第二个积分中,处处有 \(\frac{|U_{12}|}{T}\ll\frac{U_{0}}{T}\ll1\).因此可以把其中的被积式按 \(\frac{U_{12}}{T}\) 的幂次展开直至第一个非零项.那么第二个积分变成
+\begin{equation*}\archiveformula{- \frac{2 \pi}{T} \int_{2 r_{0}}^{\infty} | U_{12} | r^{2} \mathrm{d} r = - \frac{2 a}{T},}\end{equation*}
+式中 a 是正的常数. 因此, 我们求得:
+\begin{equation*}\archiveformula{B (T) = b - \frac{a}{T}.}\tag{76.2}\label{eq:76.2}\end{equation*}
+
+把它代入\eqref{eq:74.4}和\eqref{eq:74.7}，我们求出气体自由能为
+\begin{equation*}\archiveformula{F = F_{\mathrm{id}} + \frac{N^{2}}{V} (b T - a),}\tag{76.3}\label{eq:76.3}\end{equation*}
+而热力学势为：
+\begin{equation*}\archiveformula{\Phi = \Phi_{\mathrm{id}} + N P \left(b - \frac{a}{T}\right).}\tag{76.4}\label{eq:76.4}\end{equation*}
+
+所求的内插公式可以从公式\eqref{eq:76.3}求得,它本身并不满足必要的条件,因为它并没有考虑到有限的气体压缩率.我们把 \(F_{id}\) 的表达式\eqref{eq:42.4}代入\eqref{eq:76.3},于是我们得到:
+\begin{equation*}\archiveformula{F = N f (T) - N T \ln \frac{e}{N} - N T \left(\ln V - \frac{N b}{V}\right) - \frac{N^{2} a}{V}.}\tag{76.5}\label{eq:76.5}\end{equation*}
+
+在推导气体自由能公式\eqref{eq:74.4}时,我们假设虽然气体并未稀薄到可以认为是理想气体,但是毕竟还具有足够大的体积(以致可以忽略掉三个及更多分子的碰撞),也就是说分子间距比分子线度一般大得多.可以说,气体的体积 V 在任何情形下都比 Nb 大得多.于是,
+\begin{equation*}\archiveformula{\ln (V - N b) = \ln V + \ln \left(1 - \frac{N b}{V}\right) \approx \ln V - \frac{N b}{V}.}\end{equation*}
+所以，\eqref{eq:76.5}可以写成形式
+\begin{equation*}\archiveformula{\begin{array}{r l} F = N f (T) - N T \ln \frac{\mathrm{e}}{N} (V - N b) - \frac{N^{2} a}{V} & = \\ = F_{\mathrm{id}} - N T \ln \left(1 - \frac{N b}{V}\right) - \frac{N^{2} a}{V}. \end{array}}\tag{76.6}\label{eq:76.6}\end{equation*}
+
+在这样的形式下, 这个公式满足上面所提出的条件, 因为当 V 很大时, 它化为理想气体的自由能公式, 而当 V 很小时, 它显示出气体不能无限压缩 (V < Nb 时对数的宗量变为负).
+
+知道了自由能,就可以确定气体的压强:
+\begin{equation*}\archiveformula{P = - \frac{\partial F}{\partial V} = \frac{N T}{V - N b} - \frac{N^{2} a}{V^{2}}}\end{equation*}
+或
+% Source PDF p. 222
+\begin{equation*}\archiveformula{\left(P + \frac{N^{2} a}{V^{2}}\right) (V - N b) = N T.}\tag{76.7}\label{eq:76.7}\end{equation*}
+
+这就是所求的内插形式的实际气体物态方程即范德瓦尔斯方程. 当然, 它仅仅是满足上面所提出要求的无数个可能内插公式中的一个, 而可从其中选出一个的任何物理依据并不存在. 范德瓦尔斯公式只是最简单的和最方便的一个而已 ①.
+
+从\eqref{eq:76.6}可以求得气体的熵：
+\begin{equation*}\archiveformula{S = S_{\mathrm{id}} + N \ln \left(1 - \frac{N b}{V}\right),}\tag{76.8}\label{eq:76.8}\end{equation*}
+
+然后求得气体的能量 \(E = F + TS\):
+\begin{equation*}\archiveformula{E = E_{\mathrm{id}} - \frac{N^{2} a}{V}.}\tag{76.9}\label{eq:76.9}\end{equation*}
+由此可以看出: 范德瓦尔斯气体的热容 \(C_{v}=\left(\frac{\partial E}{\partial T}\right)_{V}\) 与理想气体的热容是一致的, 它只与温度有关, 特别是, 它可以是常数. 而热容 \(C_{p}\) 则很容易证明 (参看习题 1) 不仅与温度有关, 而且还与体积有关, 因而不可能化为常数.
+
+式\eqref{eq:76.9}中的第二项相当于气体分子的相互作用能;它自然是负的,因为分子间平均来讲吸引力占主导.

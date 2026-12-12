@@ -1,0 +1,61 @@
+\setcounter{section}{31}\section{Thermodynamic perturbation theory}\label{sec:32}
+
+% Source PDF p. 113
+In the actual calculation of thermodynamic quantities there occur cases where the energy \(E(p, q)\) of a body contains relatively small terms which may be neglected to a first approximation. These may be, for instance, the potential energy of the particles of the body in an external field. The conditions under which such terms may be regarded as small are discussed below.
+
+In these cases a kind of “perturbation theory” may be employed for the calculation of the thermodynamic quantities (R. E. Peierls, 1932). We shall first show how this is to be done when the classical Gibbs distribution is applicable.
+
+We write the energy \(E(p, q)\) in the form
+\begin{equation*}\archiveformula{E (p, q) = E_{0} (p, q) + V (p, q),}\tag{32.1}\label{eq:32.1}\end{equation*}
+where \(V\) represents the small terms. To calculate the free energy of the body, we put
+\begin{equation*}\archiveformula{\begin{array}{r l} e^{- F / T} & = \int^{\prime} e^{- [ E_{0} (p, q) + V (p, q) ] / T} \mathrm{d} \Gamma \\ & \cong \int^{\prime} e^{- E_{0} / T} \left(1 - \frac{V}{T} + \frac{V^{2}}{2 T^{2}}\right) \mathrm{d} \Gamma ; \end{array}}\tag{32.2}\label{eq:32.2}\end{equation*}
+in the expansion in powers of V we shall always omit terms above the second order, in order to calculate the corrections only to the first and second orders of approximation. Taking logarithms and again expanding in series, we have to the same accuracy
+\begin{equation*}\archiveformula{\begin{array}{l} F = F_{0} + \int^{\prime} \left(V - \frac{V^{2}}{2 T}\right) e^{[ F_{0} - E_{0} (p, q) ] / T} \mathrm{d} \Gamma \\ \quad + \frac{1}{2 T} \left[ \int^{\prime} V e^{[ F_{0} - E_{0} (p, q) ] / T} \mathrm{d} \Gamma \right]^{2}, \end{array}}\end{equation*}
+where \(F_{0}\) denotes the “unperturbed” free energy, calculated for V = 0.
+
+The resulting integrals are the mean values of the corresponding quantities over the “unperturbed” Gibbs distribution. Taking the averaging in this sense and noticing that \(\overline{V^{2}-\overline{V}^{2}}=\langle(V-\overline{V})^{2}\rangle\), we have finally
+\begin{equation*}\archiveformula{F = F_{0} + \vec{V} - \frac{1}{2 T} \langle (V - \vec{V})^{2} \rangle .}\tag{32.3}\label{eq:32.3}\end{equation*}
+
+Thus the first-order correction to the free energy is just the mean value of the energy perturbation V. The second-order correction is always negative, and is determined by the mean square of the deviation of V from its mean value. In particular, if the mean value V is zero, the perturbation reduces the free energy.
+
+% Source PDF p. 114
+A comparison of the terms of the second and first orders in \eqref{eq:32.3} enables us to ascertain the condition for this perturbation method to be applicable. Here it must be remembered that both the mean value \(\mathcal{V}\) and the mean square \(\langle (V - \mathcal{V})^2\rangle\) are roughly proportional to the number of particles; cf. the discussion in \hyperref[sec:2]{\S~2} concerning r.m.s. fluctuations of the thermodynamic quantities for macroscopic bodies. We can therefore formulate the desired condition by requiring that the perturbation energy per particle should be small in comparison with \(T\).
+
+Let us now carry out the corresponding calculations for the quantum case. Instead of \eqref{eq:32.1} we must now use the analogous expression for the Hamiltonian operator:
+\begin{equation*}\archiveformula{\hat{H} = \hat{H}_{0} + \hat{V}.}\end{equation*}
+
+According to the quantum perturbation theory (see Quantum Mechanics, § 38), the energy levels of the perturbed system are given, correct to the second-order terms, by
+\begin{equation*}\archiveformula{E_{n} = E_{n}^{(0)} + V_{n n} + \sum_{m}^{\prime} \frac{| V_{n m} |^{2}}{E_{n}^{(0)} - E_{m}^{(0)}},}\tag{32.4}\label{eq:32.4}\end{equation*}
+where the \(E_{n}^{(0)}\) are the unperturbed energy levels (assumed non-degenerate); the prime to the sum signifies that the term with m = n must be omitted.
+
+This expression is to be substituted in the formula
+\begin{equation*}\archiveformula{e^{- F / T} = \sum_{n} e^{- E_{n} / T}}\end{equation*}
+and expanded in the same way as above. We thus easily obtain
+\begin{equation*}\archiveformula{\begin{array}{l} F = F_{0} + \sum_{n} V_{n n} w_{n} + \sum_{n} \sum_{m}^{\prime} \frac{| V_{n m} |^{2} w_{n}}{E_{n}^{(0)} - E_{m}^{(0)}} \\ \qquad - \frac{1}{2 T} \sum_{n} V_{n n}^{2} w_{n} + \frac{1}{2 T} \left(\sum_{n} V_{n n} w_{n}\right)^{2}, \end{array}}\tag{32.5}\label{eq:32.5}\end{equation*}
+where \(w_{n} = \exp\left[(F_{0} - E_{n}^{(0)})/T\right]\) is the unperturbed Gibbs distribution.
+
+The diagonal matrix element \(V_{nn}\) is just the mean value of the perturbation energy V in the given (nth) quantum state. The sum
+\begin{equation*}\archiveformula{\sum_{n} V_{n n} w_{n} \equiv \vec{V}_{n n}}\end{equation*}
+is therefore the value of V averaged both over the quantum state of the body and over the (unperturbed) statistical distribution with respect to the various quantum states. This value gives the correction to the free energy in the first-order approximation, formally the same as the classical result above.
+
+\archivenote{† In expanding the integrand in \eqref{eq:32.2} we have, strictly speaking, expanded in terms of a quantity V/T, which is proportional to the number of particles and is therefore certainly not small, but the further expansion of the logarithm causes the large terms to cancel, and so a series in powers of a small quantity is obtained.}
+
+% Source PDF p. 115
+Formula \eqref{eq:32.5} may be rewritten as
+\begin{equation*}\archiveformula{F = F_{0} + \mathcal{V}_{n n} - \frac{1}{2} \sum_{n} \sum_{m}^{\prime} \frac{| V_{n m} |^{2} (w_{m} - w_{n})}{E_{n}^{(0)} - E_{m}^{(0)}} - \frac{1}{2 T} \langle (V_{n n} - \mathcal{V}_{n n})^{2} \rangle .}\tag{32.6}\label{eq:32.6}\end{equation*}
+
+All the second-order terms in this expression are negative, since \(w_{m}-w_{n}\) has the same sign as \(E_{n}^{(0)}-E_{m}^{(0)}\). Thus the correction to the free energy in the second-order approximation is negative in the quantum case also.
+
+As in the classical case, the condition for this method to be applicable is that the perturbation energy per particle should be small compared with T. On the other hand, the condition for the applicability of the ordinary quantum perturbation theory (leading to the expression \eqref{eq:32.4} for \(E_{n}\) ) is, as we know, that the matrix elements of the perturbation should be small compared with the separations of the corresponding energy levels; roughly speaking, the perturbation energy must be small compared with the separations of the energy levels between which allowed transitions can take place.\footnote{These are in general the transitions in which the states of only a small number of particles in the body are changed.}
+
+These two conditions are not the same, since the temperature is unrelated to the energy levels of the body. It may happen that the perturbation energy is small compared with T, but is not small, or indeed is even large, compared with the significant separations between energy levels. In such cases the “perturbation theory” for thermodynamic quantities, i.e. formula \eqref{eq:32.6}, will be applicable while the perturbation theory for the energy levels themselves, i.e. formula \eqref{eq:32.4}, is not; that is, the limits of convergence of the expansion represented by formula \eqref{eq:32.6} may be wider than those of \eqref{eq:32.4}, from which the former expansion has been derived.
+
+The converse case is, of course, also possible (at sufficiently low temperatures).
+
+Formula \eqref{eq:32.6} is considerably simplified if not only the perturbation energy but also the differences between energy levels are small in comparison with \(T\). Expanding the difference \(w_{m} - w_{n}\) in \eqref{eq:32.6} in powers of \((E_n^{(0)} - E_m^{(0)}) / T\), we find in this case
+\begin{equation*}\archiveformula{F = F_{0} + \bar{V}_{n n} - \frac{1}{2 T} \left\{\sum_{m}^{\prime} \langle | V_{n m} |^{2} \rangle + \langle (V_{n n} - \bar{V}_{n n})^{2} \rangle \right\}.}\end{equation*}
+
+The rule of matrix multiplication gives
+\begin{equation*}\archiveformula{\sum_{m}^{\prime} \left| V_{n m} \right|^{2} + V_{n n}^{2} = \sum_{m} \left| V_{n m} \right|^{2} = \sum_{m} V_{n m} V_{m n} = (V^{2})_{n n},}\end{equation*}
+% Source PDF p. 116
+and we obtain an expression which is formally exactly the same as formula \eqref{eq:32.3}. Thus in this case the quantum formula is in formal agreement with the classical formula. †

@@ -1,0 +1,139 @@
+## 题面
+
+> [中文第 9 卷 · §77 · 第 3 题 · 原书 PDF 第 318 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch08-ex-s77-problems.tex) / [英文第 9 卷 · §77 · 第 3 题 · 原书 PDF 第 335 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch08-ex-s77-problems.tex)
+
+一个小物体置于稀薄、透明的介质中，具有各向异性的电极化率 $\alpha_{ik}(\omega)$。辐射波长以及两个观测点到物体的距离都远大于物体的线度。介质温度远低于物体温度，求远处的电磁场涨落。采用高斯单位制，温度用能量单位表示。
+
+## 解答
+
+### 解题思路
+
+先以物体和介质同温时的关联谱为起点。降温会减少介质入射的黑体辐射，因此要算出入射场与散射场的交叉关联，再按介质温度扣除相应的热贡献。
+
+### 计算介质黑体辐射的散射项
+
+设物体位于原点，物体温度为 $T_{\mathrm b}$，介质温度为 $T_{\mathrm m}$。对 $\omega>0$，记
+
+$$
+n_{\mathrm b}=\frac{1}{e^{\hbar\omega/T_{\mathrm b}}-1},
+\qquad
+n_{\mathrm m}=\frac{1}{e^{\hbar\omega/T_{\mathrm m}}-1}.
+$$
+
+令 $D_j=D_0^R(\omega;\boldsymbol r_j)$，其中 $D_0^R$ 是物体不存在时从原点到 $\boldsymbol r_j$ 的矢势推迟格林张量，传播按真空近似处理。记 $\gamma=\omega^2/(\hbar c^2)$。用矩阵表示从 $\boldsymbol r_1$ 到 $\boldsymbol r_2$ 的矢势关联谱，第二个矢势取共轭。前题的同温结果给出物体造成的谱修正
+
+$$
+\delta C_{\mathrm{eq}}
+=2\gamma\left(\frac12+n_{\mathrm b}\right)
+\operatorname{Im}(D_1\alpha D_2).
+$$
+
+在互易情形下，$\operatorname{Im}$ 按分量取虚部。背景张量 $D_j$ 对称，且反转传播方向时保持相同。
+
+设无物体时的入射矢势为 $\boldsymbol A^{(0)}$。取时间因子 $e^{-i\omega t}$，则感应电偶极矩为
+
+$$
+\boldsymbol d
+=\alpha\boldsymbol E^{(0)}(\boldsymbol 0)
+=\frac{i\omega}{c}\alpha\boldsymbol A^{(0)}(\boldsymbol 0).
+$$
+
+极化率乘的是电场。若改用矢势表达，这一步需要因子 $i\omega/c$。振荡电偶极矩的电流为 $-i\omega\boldsymbol d\,\delta^{(3)}(\boldsymbol r)$，故按前题的格林函数归一化，它产生的散射矢势为
+
+$$
+\boldsymbol A^{(s)}(\boldsymbol r_j)
+=\frac{i\omega}{\hbar c}D_j\boldsymbol d
+=-\gamma D_j\alpha\boldsymbol A^{(0)}(\boldsymbol 0).
+$$
+
+保留极化率的一阶项。入射场自关联给出背景，散射场自关联为极化率的二阶项，散射对谱的一阶修正来自两项交叉关联。若入射场的热占据数为 $n$，其原点与观测点之间的热关联谱为 $-2n\,\operatorname{Im}D_j$。于是两个交叉关联之和为
+
+$$
+\delta C_s(n)
+=2\gamma n\left[
+D_1\alpha\,\operatorname{Im}D_2
++(\operatorname{Im}D_1)\alpha^\dagger D_2^*
+\right].
+$$
+
+介质降温后，黑体辐射的散射项由 $\delta C_s(n_{\mathrm b})$ 变为 $\delta C_s(n_{\mathrm m})$。零点占据因子始终为 $1/2$。
+
+### 分离物体自身的热辐射
+
+定义 $\alpha_{\mathrm{diss}}=(\alpha-\alpha^\dagger)/(2i)$。对原解所用的互易极化率 $\alpha=\alpha^{\mathsf T}$，它就是逐分量的 $\operatorname{Im}\alpha$。为使推导也适用于一般张量，两点谱的虚部按核取，即
+
+$$
+\operatorname{Im}(D_1\alpha D_2)
+=\frac{D_1\alpha D_2-D_1^*\alpha^\dagger D_2^*}{2i}.
+$$
+
+因为 $\operatorname{Im}D_j=(D_j-D_j^*)/(2i)$，从平衡热项中扣除同温入射辐射的散射项时，有
+
+$$
+\begin{aligned}
+&\operatorname{Im}(D_1\alpha D_2)
+-D_1\alpha\,\operatorname{Im}D_2
+-(\operatorname{Im}D_1)\alpha^\dagger D_2^*\\
+&\qquad=\frac{D_1\alpha D_2^*-D_1\alpha^\dagger D_2^*}{2i}
+=D_1\alpha_{\mathrm{diss}}D_2^*.
+\end{aligned}
+$$
+
+因此，在所保留的近似下，物体存在时相对于同一冷介质背景的关联谱修正为
+
+$$
+\boxed{
+\delta C
+=\gamma\,\operatorname{Im}(D_1\alpha D_2)
++2\gamma n_{\mathrm b}\,D_1\alpha_{\mathrm{diss}}D_2^*
++\delta C_s(n_{\mathrm m}).
+}
+$$
+
+第一项是零点修正，第二项是物体在温度 $T_{\mathrm b}$ 下发出的热辐射，第三项是介质剩余的黑体辐射被物体散射所给出的修正。冷介质近似取 $n_{\mathrm m}\to0$。若求总关联谱，还要加上无物体时介质的谱 $-2(1/2+n_{\mathrm m})\operatorname{Im}D_0^R(\omega;\boldsymbol r_1-\boldsymbol r_2)$。由 $\boldsymbol E=i(\omega/c)\boldsymbol A$ 和 $\boldsymbol H=\nabla\times\boldsymbol A$ 可得相应的场关联谱。
+
+在辐射区，$D_0^R(\omega;\boldsymbol r)\simeq-\hbar e^{i\omega r/c}P/r$，其中 $P_{ik}=\delta_{ik}-\hat r_i\hat r_k$ 是横向投影。物体热辐射项在同一点的电场谱迹正比于 $n_{\mathrm b}\operatorname{tr}(P\alpha_{\mathrm{diss}}P)/r^2$。对有吸收的被动物体，这一项在有辐射的方向上为正，对应流向周围冷介质的出射能流。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The field calculated in Problem 1 separates naturally, according to the two terms in the braces in (1), into zero-point fluctuations and thermal black-body radiation. The latter in turn consists of two parts; the thermal radiation of the body itself, and the field resulting from scattering of black-body radiation by the body. If the temperature of the medium is low, the second part does not appear. In solving the problem, we calculate that part separately and then subtract it from (1). Let $\mathbf{A}(\mathbf{r}) = \mathbf{A}^{(0)} + \mathbf{A}^{(t)}$ , where $\mathbf{A}^{(0)}$ is the fluctuational field in the absence of the body, and $\mathbf{A}^{(t)}$ the field scattered by the body. At large distances, where $\mathbf{A}^{(t)}$ is small, we can neglect the terms quadratic in $\mathbf{A}^{(t)}$ when calculating $\delta(A_{11}A_{22})_{w}$ . The scattering contribution is therefore
+
+$$
+\delta^ {(s)} (A _ {i 1} A _ {k 2}) _ {\omega} \approx \big (A _ {i 1} ^ {(s)} A _ {k 2} ^ {(0)} \big) _ {\omega} + \big (A _ {i 1} ^ {(0)} A _ {k 2} ^ {(s)} \big) _ {\omega} = \big (A _ {i 1} ^ {(s)} A _ {k 2} ^ {(0)} \big) _ {\omega} + \big (A _ {k 2} ^ {(s)} A _ {i 1} ^ {(0)} \big) _ {\omega} ^ {*}.
+$$
+
+The scattered field is again given by the formula in Fields, §72, but the dipole moment is now to be taken simply as that induced by the black-body radiation, $d_{i} = \alpha_{ik}A_{k}^{(0)}(0)$ . Again using the Green's function in the vacuum in the absence of the body, we have
+
+$$
+A _ {i} ^ {(s)} (\mathbf {r} _ {1}) = - \frac {\omega^ {2}}{\hbar c ^ {2}} D _ {i i} ^ {B} (\omega ; \mathbf {r} _ {1}) \alpha_ {l m} (\omega) A _ {m} ^ {(0)} (0),
+$$
+
+so that
+
+$$
+(A _ {l 1} ^ {(s)} A _ {k 2} ^ {(0)}) _ {\omega} = - \frac {\omega^ {2}}{\hbar c ^ {2}} D _ {u} ^ {E} (\omega ; \mathbf {r} _ {1}) \alpha_ {l m} \big (A _ {m} ^ {(0)} (0) A _ {k} ^ {(0)} (\mathbf {r} _ {2}) \big) _ {\omega}.
+$$
+
+The correlation function $(A_{m1}^{(0)}A_{k2}^{(0)})_{\omega}$ is again taken from (76.2). Since we are interested only in the thermal radiation, the zero-point oscillations in this formula are to be omitted, with the change
+
+$$
+\frac {1}{2} \coth \frac {\hbar \omega}{2 T} = \frac {1}{e ^ {\hbar \omega / T} - 1} + \frac {1}{2} \rightarrow \frac {1}{e ^ {\hbar \omega / T} - 1}.
+$$
+
+The result for the contribution of scattered black-body radiation to the correlation function is
+
+$$
+\delta^ {(\omega)} (A _ {i 1} A _ {k 2}) _ {\omega} = \frac {2 \omega^ {2}}{\hbar c ^ {2} (e ^ {\hbar \omega / T} - 1)} [ D _ {u} ^ {E} (\omega ; \mathbf {r} _ {1}) \alpha_ {l m} \mathrm{im} D _ {m k} ^ {E} (\omega ; \mathbf {r} _ {2}) + D _ {k l} ^ {E *} (\omega ; \mathbf {r} _ {2}) \alpha_ {l m} ^ {*} \mathrm{im} D _ {m l} ^ {E} (\omega ; \mathbf {r} _ {1}) ].\tag{3}
+$$
+
+Lastly, in order to find the fluctuational field in a cold medium, we must subtract (3) from (1). A simple rearrangement using the symmetry of the tensors $D_{ik}$ and $\alpha_{ik}$ gives
+
+$$
+\delta^ {(T)} (A _ {i 1} A _ {k 2}) _ {\omega} = \frac {2 \omega^ {2}}{\hbar c ^ {2} (e ^ {\hbar \omega / T} - 1)}   D _ {i l} ^ {\mathbb {R}} (\omega ; \mathbf {r} _ {1}) [ \mathrm{im}   \alpha_ {l m} (\omega) ]   D _ {m k} ^ {\mathbb {R} *} (\omega ; \mathbf {r} _ {2}),\tag{4}
+$$
+
+where T is the temperature of the body. Only the thermal term has been written here; the zero-point oscillation term in (1) remains unchanged. It should be noted that the expression (4) for the thermal radiation of the body depends only on the imaginary part of the polarizability. The energy flux calculated from (4) is not zero; it gives the intensity of thermal radiation from the heated body into the surrounding cold medium.
+
+---

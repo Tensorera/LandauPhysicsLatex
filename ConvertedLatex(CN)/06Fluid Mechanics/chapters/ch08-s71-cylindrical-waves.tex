@@ -1,0 +1,52 @@
+\setcounter{section}{70}\section{柱面波}\label{sec:71}
+
+% Source PDF p. 322
+现在研究一种声波, 其中所有量的分布沿某一个方向是均匀的 (我们取该方向为 \(z\) 轴), 并且相对于此轴具有完全的轴对称性. 这样的波称为柱面波. 在柱面波中有 \(\varphi = \varphi(R, t)\), 其中字母 \(R\) 表示到 \(z\) 轴的距离. 我们来确定波动方程的这种轴对称解的一般形式. 可以从球对称解的一般形式 \eqref{eq:70.2} 出发进行研究. 距离 \(R\) 与 \(r\) 的关系为 \(r^2 = R^2 + z^2\), 于是, 由公式 \eqref{eq:70.2} 给出的 \(\varphi\) 在 \(t\) 和 \(R\) 给定时还依赖于 \(z\). 取表达式 \eqref{eq:70.2} 对 \(z\) 从 \(-\infty\) 到 \(+\infty\) 或者从 0 到 \(\infty\) 的积分, 就可以得到仅依赖于 \(R\) 和 \(t\), 同时还满足波动方程的函数. 把对 \(z\) 的积分变换为对 \(r\) 的积分:
+\begin{equation*}\archiveformula{z = \sqrt{r^{2} - R^{2}}, \quad \mathrm{d} z = \frac{r \mathrm{d} r}{\sqrt{r^{2} - R^{2}}};}\end{equation*}
+
+当 \(z\) 从0变化到 \(\infty\) 时, \(r\) 从 \(R\) 变化到 \(\infty\). 于是, 我们最终求出轴对称解的一般形式:
+\begin{equation*}\archiveformula{\varphi = \int_{R}^{\infty} \frac{f_{1} (c t - r)}{\sqrt{r^{2} - R^{2}}} \mathrm{d} r + \int_{R}^{\infty} \frac{f_{2} (c t + r)}{\sqrt{r^{2} - R^{2}}} \mathrm{d} r,}\tag{71.1}\label{eq:71.1}\end{equation*}
+其中 \(f_{1}, f_{2}\) 为任意函数. 第一项是发散的柱面波, 第二项是汇聚的柱面波.
+
+在这些积分中作变量代换 \(ct \pm r = \xi\), 把公式 \eqref{eq:71.1} 改写为以下形式:
+\begin{equation*}\archiveformula{\varphi = \int_{- \infty}^{c t - R} \frac{f_{1} (\xi) \mathrm{d} \xi}{\sqrt{(c t - \xi)^{2} - R^{2}}} + \int_{c t + R}^{\infty} \frac{f_{2} (\xi) \mathrm{d} \xi}{\sqrt{(\xi - c t)^{2} - R^{2}}}.}\tag{71.2}\label{eq:71.2}\end{equation*}
+
+我们看到, 在发散的柱面波中, 速度势在 \(t\) 时刻 (在点 \(R\) ) 的值完全取决于函数 \(f_{1}(t)\) 在从 \(-\infty\) 到 \(t - R / c\) 的全部时间内的值. 类似地, 在汇聚波中, 函数 \(f_{2}(t)\) 在从 \(t + R / c\) 到 \(\infty\) 的全部时间内的值非常重要.
+
+如同球面波情形那样, 驻波是在 \(f_{1}(\xi) = -f_{2}(\xi)\) 时得到的. 可以证明, 柱面驻波也可以表示为以下形式:
+\begin{equation*}\archiveformula{\varphi = \int_{c t - R}^{c t + R} \frac{F (\xi) \mathrm{d} \xi}{\sqrt{R^{2} - (\xi - c t)^{2}}},}\tag{71.3}\label{eq:71.3}\end{equation*}
+% Source PDF p. 323
+其中 \(F(\xi)\) 仍是任意函数.
+
+我们来推导单色柱面波的速度势表达式. 在柱面坐标下, 速度势 \(\varphi(R, t)\) 的波动方程具有以下形式:
+\begin{equation*}\archiveformula{\frac{1}{R} \frac{\partial}{\partial R} \left(R \frac{\partial \varphi}{\partial R}\right) - \frac{1}{c^{2}} \frac{\partial^{2} \varphi}{\partial t^{2}} = 0.}\end{equation*}
+
+在单色波中 \(\varphi = \mathrm{e}^{-\mathrm{i}\omega t}f(R)\) ，而对于函数 \(f(R)\) ，我们得到方程
+\begin{equation*}\archiveformula{f^{\prime \prime} + \frac{1}{R} f^{\prime} + k^{2} f = 0.}\end{equation*}
+
+这是零阶贝塞尔方程. 在柱面驻波中, \(\varphi\) 在 \(R = 0\) 处应保持有限, 相应的解为 \(\mathrm{J}_0(kR)\), 其中 \(\mathrm{J}_0\) 是第一类贝塞尔函数. 因此, 在柱面驻波中
+\begin{equation*}\archiveformula{\varphi = A \mathrm{e}^{- \mathrm{i} \omega t} \mathrm{J}_{0} (k R).}\tag{71.4}\label{eq:71.4}\end{equation*}
+
+当 \(R = 0\) 时, 函数 \(\mathbf{J}_0\) 等于1, 波的振幅因而趋于有限值 \(A\). 在远距离的 \(R\) 处, 函数 \(\mathbf{J}_0\) 可以替换为它的已知渐近表达式, 结果得到以下形式的波:
+\begin{equation*}\archiveformula{\varphi = A \sqrt{\frac{2}{\pi}} \frac{\cos (k R - \pi / 4)}{\sqrt{k R}} \mathrm{e}^{- \mathrm{i} \omega t}.}\tag{71.5}\label{eq:71.5}\end{equation*}
+与发散的单色行波相对应的解为
+\begin{equation*}\archiveformula{\varphi = A \mathrm{e}^{- \mathrm{i} \omega t} \mathrm{H}_{0}^{(1)} (k R),}\tag{71.6}\label{eq:71.6}\end{equation*}
+其中 \(\mathrm{H}_0^{(1)}\) 为汉克尔函数. 当 \(R\to 0\) 时, 该表达式有一个对数奇点:
+\begin{equation*}\archiveformula{\varphi \approx A \frac{2 \mathrm{i}}{\pi} \ln (k R) \cdot \mathrm{e}^{- \mathrm{i} \omega t}}\tag{71.7}\label{eq:71.7}\end{equation*}
+
+在远处成立渐近公式
+\begin{equation*}\archiveformula{\varphi = A \sqrt{\frac{2}{\pi}} \frac{\exp [ \mathrm{i} (k R - \omega t - \pi / 4) ]}{\sqrt{k R}}.}\tag{71.8}\label{eq:71.8}\end{equation*}
+
+我们看到, 柱面波的振幅 (在远处) 按反比于到轴距离平方根的规律减小, 而强度按 \(1 / R\) 的规律减小. 这个结果是很自然的, 因为波的总能流是在圆柱面上分布的, 而随着波的传播, 相应圆柱面的面积按正比于 \(R\) 的规律增大.
+
+发散柱面波与球面波或平面波的重要差别在于，柱面波只有前波阵面而无后波阵面：声音扰动一旦到达空间中的给定点，就已经不会在那里中止，而是随着 \(t \to \infty\) 相对缓慢地按照一定渐近规律衰减。设\eqref{eq:71.2}的第一项中的函数 \(f_{1}(\xi)\) 仅在某个有限区间 \(\xi_{1} \leqslant \xi \leqslant \xi_{2}\) 内不等于零，则在满足 \(ct > R + \xi_{2}\) 的时刻，我们有
+\begin{equation*}\archiveformula{\varphi = \int_{\xi_{1}}^{\xi_{2}} \frac{f_{1} (\xi) \mathrm{d} \xi}{\sqrt{(c t - \xi)^{2} - R^{2}}}.}\end{equation*}
+
+% Source PDF p. 324
+当 \(t \to \infty\) 时, 这个表达式按照
+\begin{equation*}\archiveformula{\varphi = \frac{1}{c t} \int_{\xi_{1}}^{\xi_{2}} f_{1} (\xi) \mathrm{d} \xi}\end{equation*}
+的规律趋于零, 即 \(\varphi\) 与时间成反比.
+
+因此, 如果发散柱面波来自一个仅在有限时间内有效的声源, 则其速度势在 \(t \to \infty\) 时趋于零, 尽管趋于零的速度很慢. 与球面波情形一样, 这给出以下积分为零的结果:
+\begin{equation*}\archiveformula{\int_{- \infty}^{\infty} p^{\prime} \mathrm{d} t = 0.}\tag{71.9}\label{eq:71.9}\end{equation*}
+所以, 柱面波也像球面波那样, 必然包含稠密和稀疏两种状态.

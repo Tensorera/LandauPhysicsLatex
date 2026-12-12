@@ -1,0 +1,92 @@
+\setcounter{section}{47}\section{玻尔－索末菲量子化规则}\label{sec:48}
+
+% Source PDF p. 170
+属于离散谱且量子数 \(n\) 值很高的态全都是准经典态, 因为 \(n\) 是态的编号, 它给出了本征函数的节点数 (见 \hyperref[sec:21]{\S~21}), 而相邻节点的间距具有德布罗意波波长的数量级. \(n\) 大时, 这个间距小, 故其波长远小于运动区的尺度.
+
+我们来推导准经典情形中确定量子能级的一个条件. 为此, 我们考虑下列一维势阱中粒子的有限运动; 其经典通区 \(b \leqslant x \leqslant a\) 界于两个回点之间\footnote{经典力学中, 粒子在这样的场内将作周期运动, 其周期 (从 \(x = b\) 运动到 \(x = a\) 再折回到 \(b\) 点所需的时间) 为}.
+
+按规则\eqref{eq:47.5}，由 \(x = b\) 处的边界条件给出（此点右边的）波函数
+\begin{equation*}\archiveformula{\psi = \frac{C}{\sqrt{p}} \cos \left[ \frac{1}{\hbar} \int_{b}^{x} p \mathrm{d} x - \frac{1}{4} \pi \right],}\tag{48.1}\label{eq:48.1}\end{equation*}
+
+\archivenote{\(\pmb{v}\) 是粒子速度.}
+
+\archivenote{① 反向过渡是没有意义的,因为\eqref{eq:47.5}右边的波函数即使作很小的改变,也可能使式左的函数产生一个指数式增大的项.}
+
+\archivenote{\(T = 2\int_{b}^{a}\frac{\mathrm{d}x}{v} = 2m\int_{b}^{a}\frac{\mathrm{d}x}{p}\)}
+
+% Source PDF p. 171
+把此规则用于 \(x = a\) 点的左边，得同一函数，但具下列形式：
+\begin{equation*}\archiveformula{\psi = \frac{C^{\prime}}{\sqrt{p}} \cos \left[ \frac{1}{\hbar} \int_{x}^{a} p \mathrm{d} x - \frac{1}{4} \pi \right],}\end{equation*}
+为了使以上两式在整个区内相同,它们的相位相加起来(是一个常数)必须等于 \(\pi\) 的整倍数:
+\begin{equation*}\archiveformula{\frac{1}{\hbar} \int_{b}^{a} p \mathrm{d} x - \frac{1}{2} \pi = n \pi ,}\end{equation*}
+
+(这时 \(C = (-1)^{n} C'\) ). 由此得
+\begin{equation*}\archiveformula{\frac{1}{2 \pi \hbar} \oint p \mathrm{d} x = n + \frac{1}{2},}\tag{48.2}\label{eq:48.2}\end{equation*}
+其中 \(\oint p\mathrm{d}x = 2\int_{b}^{a}p\mathrm{d}x\) 是对粒子经典运动的整个周期积分.这就是准经典情形中确定粒子的各个定态的条件，相当于旧量子论中的玻尔-索末菲量子化规则
+
+\(I=\frac{1}{2\pi}\oint pdx\) 这个量称为浸渐不变量(参见《力学》, §49). 它使得量子化条件\eqref{eq:48.2}可以写成
+\begin{equation*}\archiveformula{I (E) = \hbar (n + 1 / 2)}\end{equation*}
+
+在 \hyperref[sec:41]{\S~41} 已经提到过, 当足够慢地, “浸渐地” 改变参量时, 系统留在给定的 \(n\) 态不变. 我们看到, 在准经典极限下, 这一断言同经典理论中当缓慢改变参量时浸渐不变量保持为常量这一点是一致的.
+
+很容易看出,整数 n 等于波函数的零点数,因而它是定态的编号.波函数\eqref{eq:48.1}中的相位从 x=b 处的 \(-\frac{1}{4}\pi\) 增加到 x=a 处的 \(\left(n+\frac{1}{4}\right)\pi\),从而使这个区内的余弦函数共有 n 次等于零(在区域 \(b \leqslant x \leqslant a\) 以外,波函数递减,而且在有限的距离内无零点)\footnote{严格来讲,零点数要用回点附近波函数的精确形式来计算.这样做的结果,肯定了此处的结论.}.
+
+如前所述,准经典情形中的 n 值是很大的.但应强调,保留\eqref{eq:48.2}中 n 上所加的 \(\frac{1}{2}\) 仍然是合理的:计及波函数相位的随后几个修正项后,\eqref{eq:48.2}的右边只多出一些 \(\sim\lambda/L\) 的项,它们要比 1 小得多;见 \hyperref[sec:46]{\S~46} 末尾的说明\footnote{某些情形下，由精确薛定谔方程得到的能级精确表式 \(E(n)\) （作为量子数 \(n\) 的函数）当 \(n \to \infty\) 时仍能保持其形式；例如库仑场中的能级和谐振子的能级，对于这些情形，本来只能对 \(n\) 大的值适用的\eqref{eq:48.2}式，能够给出函数 \(E(n)\) 的精确表式.}.
+
+把这些波函数归一化时， \(|\psi|^2\) 的积分可限制在区域 \(b \leqslant x \leqslant a\) 内，因为此区之外的 \(\psi\) 是指数式衰减的。由于\eqref{eq:48.1}中余弦函数的宗量是一个剧变函数，我们可以足够精确地把余弦函数的平方改成它的平均值 \(\frac{1}{2}\). 这就得出
+% Source PDF p. 172
+\begin{equation*}\archiveformula{\int | \psi |^{2} \mathrm{d} x \approx \frac{1}{2} C^{2} \int_{b}^{a} \frac{\mathrm{d} x}{p (x)} = \frac{\pi C^{2}}{2 m \omega} = 1,}\end{equation*}
+其中的 \(\omega = 2\pi / T\) 为经典周期运动的频率. 因此归一化的准经典函数为
+\begin{equation*}\archiveformula{\psi = \sqrt{\frac{2 \omega}{\pi v}} \cos \left(\frac{1}{\hbar} \int_{b}^{x} p d x - \frac{1}{4} \pi\right).}\tag{48.3}\label{eq:48.3}\end{equation*}
+
+应该注意,频率 \(\omega\) 一般说来随能级而异,它是能量的函数.
+
+对\eqref{eq:48.2}式还可作另一种解释. 积分值 \(\oint p\mathrm{d}x\) 等于该粒子的经典封闭相迹所包围的面积 (相迹是该粒子的相空间即 \(px\) 平面中的一条曲线). 把这个面积划分成若干格, 每格的面积为 \(2\pi \hbar\), 我们共得 \(n\) 格; 而数值 \(n\) 就等于能量不超过所给值 (对应于所考虑相迹的那个能量值) 的量子态总数. 因此我们可以这样说, 准经典情形下每一个量子态对应于相空间中面积为 \(2\pi \hbar\) 的一个相格. 换句话说, 相空间体积元 \(\Delta p\Delta x\) 中所属的态数为
+\begin{equation*}\archiveformula{\frac{\Delta p \Delta x}{2 \pi \hbar}.}\tag{48.4}\label{eq:48.4}\end{equation*}
+
+如果用波数 \(k = p / \hbar\) 代替动量，这个态数可写成 \(\Delta k\Delta x / 2\pi\) 。这个式子，正如我们所预期的那样，与波动场中熟知的本征振动数的表式完全相同（见《场论》，§52）。
+
+从量子化规则\eqref{eq:48.2}式出发,可以阐明能谱中能级分布的一般特征.令 \(\Delta E\) 为两个相邻能级的间距,即量子数n相差为1的两个能级的能量差.由于 \(\Delta E\) 比能级本身之值小得很多(当n很大时),故按\eqref{eq:48.2}式可写作
+\begin{equation*}\archiveformula{\Delta E \oint \frac{\partial p}{\partial E} \mathrm{d} x = 2 \pi \hbar ,}\end{equation*}
+
+但 \(\partial E / \partial p = v\) ，故
+\begin{equation*}\archiveformula{\oint \frac{\partial p}{\partial E} \mathrm{d} x = \oint \frac{\mathrm{d} x}{v} = T.}\end{equation*}
+
+因此得
+\begin{equation*}\archiveformula{\Delta E = \frac{2 \pi}{T} \hbar = \hbar \omega .}\tag{48.5}\label{eq:48.5}\end{equation*}
+由此可见两个相邻能级的间距等于 \(\hbar \omega\). 对一些相邻能级而言（这些能级的 \(n\) 值之差远小于 \(n\) 值本身），频率 \(\omega\) 可以近似地看作常数. 因此我们得出这样的结论，在能谱准经典部分的任一小段内，能级是等距分布的，其间距为 \(\hbar \omega\). 这个结论是预料中的事，因为在准经典情形下，不同能级间的跃迁频率应该是经典频率 \(\omega\) 的整数倍.
+
+% Source PDF p. 173
+任一物理量 \(f\) 的矩阵元在经典力学极限情形下变成什么, 这个问题值得研究. 为此我们从下列事实出发, 任一量子态中的平均值 \(\bar{f}\) 在极限情形下应该变成该量的经典值, 只要该态本身在这种极限情形下能够给出粒子沿一定轨道的运动. 和这种状态相对应的波包是由能量相近的一组定态叠加而成的 (见 \hyperref[sec:6]{\S~6}). 这种态的波函数呈以下形式:
+\begin{equation*}\archiveformula{\Psi = \sum_{n} a_{n} \Psi_{n},}\end{equation*}
+其中的 \(a_{n}\) 系数，只有在量子数 \(n\) 的某一区间 \(\Delta n\) 内（ \(1 \ll \Delta n \ll n\) ），才显著地不等于零； \(n\) 的数值假定为很大，因为定态是准经典的。按 \(f\) 的平均值定义有
+\begin{equation*}\archiveformula{\bar{f} = \int \Psi^{*} \hat{f} \Psi \mathrm{d} x = \sum_{n} \sum_{m} a_{m}^{*} a_{n} f_{m n} \mathrm{e}^{\mathrm{i} \omega_{m n} t},}\end{equation*}
+
+对 \(n, m\) 的求和可用对 \(n\) 与 \(s = m - n\) 的求和来代替：
+\begin{equation*}\archiveformula{\bar{f} = \sum_{n} \sum_{s} a_{n + s}^{*} a_{n} f_{n + s, n} e^{i \omega s t},}\end{equation*}
+
+按\eqref{eq:48.5}式,我们已令上式中的 \(\omega_{mn}=s\omega\).
+
+用准经典波函数算出的 \(f_{mn}\) 矩阵元, 其数值随 m-n 的增大而剧减, 同时它又是量子数 n 的一个缓变函数(当 m-n 给定后). 因此我们可以近似地写作
+\begin{equation*}\archiveformula{\bar{f} = \sum_{n} \sum_{s} a_{n}^{*} a_{n} f_{s} \mathrm{e}^{\mathrm{i} \omega s t} = \sum_{n} | a_{n} |^{2} \sum_{s} f_{s} \mathrm{e}^{\mathrm{i} \omega s t},}\end{equation*}
+其中引进了下列记号：
+\begin{equation*}\archiveformula{f_{s} = f_{\bar{n} + s, \bar{n}},}\end{equation*}
+
+\(\bar{n}\) 为量子数 \(n\) 在 \(\Delta n\) 区间内的某一平均值. 但是 \(\sum_{n} |a_{n}|^{2} = 1\); 故
+\begin{equation*}\archiveformula{\bar{f} = \sum_{s} f_{s} \mathrm{e}^{\mathrm{i} \omega s t}.}\end{equation*}
+
+所得的求和式呈通常的傅里叶级数形式. 由于 \(\bar{f}\) 在极限情形下应与经典量 \(f(t)\) 完全一致, 我们就得到这样的结论: 在极限情形下, 矩阵元 \(f_{mn}\) 变成经典函数 \(f(t)\) 的傅里叶展式中的 \(f_{m-n}\) 分量.
+
+同理, 连续谱状态间的跃迁矩阵元变成 \(f(t)\) 的傅里叶积分式中的展开式分量. 此时定态波函数应按能量除以 \(\hbar\) 的 \(\delta\) 函数归一化.
+
+以上所述的所有结果,可以直接推广到多自由度的系统中去,这个系统作着有限运动,并在(经典)力学中能用哈密顿-雅可比方法完全分离其变量(所谓条件周期运动见《力学》,§52).变量分离以后,每一个自由度归结于一个一维运动,其相应的量子化规则呈下列形式:
+\begin{equation*}\archiveformula{\oint p_{i} \mathrm{d} q_{i} = 2 \pi \hbar (n_{i} + r_{i}),}\tag{48.6}\label{eq:48.6}\end{equation*}
+其中的积分是取广义坐标 \(q_{i}\) 的整个变化周期， \(r_{i}\) 是数量级为1的一个数，其值依
+
+% Source PDF p. 174
+赖于所给自由度的边界条件的性质①.
+
+在任意多维运动(不是条件周期运动)的一般情形下,准经典量子化条件的表述要作更深远的考虑②.但是相空间中的“相格”概念仍然适用(在准经典近似下).根据它与给定空间体积元中的波动场本征振动数的前述关系,这一点是很明显的.在一般情形下,具有s个自由度的系统在相空间体积元中具有
+\begin{equation*}\archiveformula{\Delta N = \frac{\Delta q_{1} \cdots \Delta q_{s} \Delta p_{1} \cdots \Delta p_{s}}{(2 \pi \hbar)^{s}}}\tag{48.7}\label{eq:48.7}\end{equation*}
+
+个量子态③.

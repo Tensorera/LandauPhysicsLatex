@@ -1,0 +1,50 @@
+\setcounter{section}{125}\section{The operator form of the generalised susceptibility}\label{sec:126}
+
+% Source PDF p. 411
+The FDT can also be regarded from the opposite side, taking equation \eqref{eq:124.9} from right to left and writing \((x^{2})_{\omega}\), explicitly as the Fourier component of the correlation function:
+\begin{equation*}\archiveformula{\alpha^{\prime \prime} (\omega) = \frac{1}{2 \hbar} \tanh \frac{\hbar \omega}{2 T} \int_{- \infty}^{\infty} e^{i \omega t} \langle \hat{x} (0)   \hat{x} (t) + \hat{x} (t)   \hat{x} (0) \rangle   \mathrm{d} t.}\tag{126.1}\label{eq:126.1}\end{equation*}
+
+% Source PDF p. 412
+In this form, the equation in principle allows the function \(\alpha''(\omega)\) to be calculated from the microscopic properties of the system. Its disadvantage is that it gives directly only the imaginary part of \(\alpha(\omega)\), not the whole function. A similar formula can be obtained that does not suffer from this disadvantage. To derive it, we make a direct quantum-mechanical calculation of the mean value \(\bar{x}\) in the perturbed system, with the perturbation operator \eqref{eq:124.5}.\footnote{This is more direct than using Kramers and Kronig's relations to find \(\alpha'(\omega)\), and thence \(\alpha(\omega)\), from \(\alpha''(\omega)\).}
+
+Let \(\Psi_{n}^{(0)}\) be the wave functions of the unperturbed system. Following the general method (see Quantum Mechanics, § 40), we seek the wave functions of the perturbed system in the first approximation as
+\begin{equation*}\archiveformula{\Psi_{n} = \Psi_{n}^{(0)} + \sum_{m} a_{m n} \Psi_{m}^{(0)},}\tag{126.2}\label{eq:126.2}\end{equation*}
+where the coefficients \(a_{mn}\) satisfy the equations
+\begin{equation*}\archiveformula{i \hbar \frac{\mathrm{d} a_{m n}}{\mathrm{d} t} = V_{m n} e^{i \omega_{m n} t} = - \frac{1}{2} x_{m n} e^{i \omega_{m n} t} (f_{0} e^{- i \omega t} + f_{0}^{*} e^{i \omega t}).}\end{equation*}
+
+In solving this, we must assume that the perturbation is “adiabatically” applied until the time t from \(t = -\infty\) (cf. Quantum Mechanics, § 43); this means that we must put \(\omega \to \omega \mp i0\) in the factors \(e^{\pm i\omega t}\) (where i0 denotes \(i\delta\) with \(\delta \to +0\) ). Then
+\begin{equation*}\archiveformula{a_{m n} = \frac{1}{2 \hbar} x_{m n} e^{i \omega_{m n} t} \left[ \frac{f_{0} e^{- i \omega t}}{\omega_{m n} - \omega - i 0} + \frac{f_{0}^{*} e^{i \omega t}}{\omega_{m n} + \omega + i 0} \right].}\tag{126.3}\label{eq:126.3}\end{equation*}
+
+With the function \(\Psi_{n}\) thus found, we calculate the mean value \(\bar{x}\) as the corresponding diagonal matrix element of the operator \(\hat{x}\). In the same approximation,
+\begin{equation*}\archiveformula{\begin{array}{l} \bar{x} = \int \Psi_{n}^{*} \hat{x} \Psi_{n} d q \\ = \sum_{m} (a_{m n} x_{n m} e^{i \omega_{m n} t} + a_{m n}^{*} x_{m n} e^{i \omega_{m n} t}) \\ = \frac{1}{2 \hbar} \sum_{m} x_{m n} x_{n m} \left[ \frac{1}{\omega_{m n} - \omega - i 0} + \frac{1}{\omega_{m n} + \omega + i 0} \right] f_{0} e^{- i \omega t} \\ + \text{complex conjugate.} \end{array}}\end{equation*}
+
+Comparison of this result with the definition \eqref{eq:123.9} shows that
+\begin{equation*}\archiveformula{\alpha (\omega) = \frac{1}{\hbar} \sum_{m} | x_{m n} |^{2} \left[ \frac{1}{\omega_{m n} - \omega - i 0} + \frac{| 1}{\omega_{m n} + \omega + i 0} \right].}\tag{126.4}\label{eq:126.4}\end{equation*}
+
+% Source PDF p. 413
+The real and imaginary parts of this expression can be separated by means of the formula
+\begin{equation*}\archiveformula{\frac{1}{x \pm i 0} = P \frac{1}{x} \mp i \pi   \delta(x);}\tag{126.5}\label{eq:126.5}\end{equation*}
+see Quantum Mechanics, (43.10). For \(\alpha''(\omega)\) we recover, of course, the previous result \eqref{eq:124.8}.
+
+It is easy to see that the expression \eqref{eq:126.4} is the Fourier transform of the function
+\begin{equation*}\archiveformula{\alpha (t) = \left\{ \begin{array}{l l} (i / \hbar) \langle \hat{x} (t)   \hat{x} (0) - \hat{x} (0)   \hat{x} (t) \rangle , & t > 0, \\ 0, & t <   0 \end{array} \right.}\tag{126.6}\label{eq:126.6}\end{equation*}
+
+(as with the correlation function, this mean value depends, of course, only on the difference between the times at which the two operators \(\hat{x}(t)\) are taken). For, calculating the function \eqref{eq:126.6} as the diagonal matrix element with respect to the \(n\) th stationary state of the (unperturbed) system, we have for \(t > 0\)
+\begin{equation*}\archiveformula{\begin{array}{l} \alpha (t) = \frac{i}{\hbar} \sum_{m} [ x_{n m} (t) x_{m n} (0) - x_{n m} (0) x_{m n} (t) ] \\ = \frac{i}{\hbar} \sum_{m} | x_{n m} |^{2} [ e^{i \omega_{n m} t} - e^{i \omega_{m n} t} ], \end{array}}\end{equation*}
+where the change to time-independent matrix elements is made by the usual rule:
+\begin{equation*}\archiveformula{x_{n m} (t) = x_{n m} e^{i \omega_{n m} t}.}\end{equation*}
+
+Since the function \(\alpha(t)\) is zero except when \(t > 0\), its Fourier transform is calculated as
+\begin{equation*}\archiveformula{\int_{0}^{\infty} e^{i \omega t} \mathrm{d} t = \frac{i}{\omega + i 0},}\tag{126.7}\label{eq:126.7}\end{equation*}
+and is the same as \eqref{eq:126.4}.
+
+Thus we have as the final result
+\begin{equation*}\archiveformula{\alpha (\omega) = \frac{i}{\hbar} \int_{0}^{\infty} e^{i \omega t} \langle \hat{x} (t) \hat{x} (0) - \hat{x} (0) \hat{x} (t) \rangle d t}\tag{126.8}\label{eq:126.8}\end{equation*}
+
+(R. Kubo, 1956). Being valid for averaging over any given stationary state of the system, this formula also remains unchanged after averaging over the Gibbs distribution.
+
+\archivenote{† The integral is calculated by deflecting the contour of integration (in the complex t-plane) upwards or downwards according to the sign of \(\omega\), i.e. replacing t by \(t(1+i\delta\operatorname{sgn}\omega)\) and then making \(\delta\to+0\).}
+
+% Source PDF p. 414
+The generalised susceptibilities \(\alpha_{ik}(\omega)\) which determine the response of the system to a perturbation affecting several quantities \(x_{i}\) are given by a similar formula,
+\begin{equation*}\archiveformula{\alpha_{i k} (\omega) = \frac{i}{\hbar} \int_{0}^{\infty} e^{i \omega t} \left\langle x_{i} (t) x_{k} (0) - x_{k} (0) x_{i} (t) \right\rangle d t.}\tag{126.9}\label{eq:126.9}\end{equation*}

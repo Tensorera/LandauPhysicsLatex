@@ -1,0 +1,59 @@
+\setcounter{section}{110}\section{磁场中的薛定谔方程}\label{sec:111}
+
+% Source PDF p. 426
+具有自旋的粒子还有某种“内禀”磁矩 \(\mu\). 它的量子力学算符与自旋算符 \(\hat{s}\) 成正比, 可以写成
+\begin{equation*}\archiveformula{\hat{\boldsymbol{\mu}} = \frac{\boldsymbol{\mu}}{s} \hat{s}}\tag{111.1}\label{eq:111.1}\end{equation*}
+式中 \(s\) 是粒子的自旋值, \(\mu\) 是标志粒子的一个常数. 磁矩分量的本征值为 \(\mu_{z} = \mu \sigma / s\). 因此系数 \(\mu\) (通常把 \(\mu\) 称作磁矩值) 就是 \(\mu_{z}\) 的最大可能值, 当自旋分量 \(\sigma = s\) 时达到此值.
+
+\(\mu / \hbar s\) 给出了该粒子内禀磁矩和内禀角动量的比值（当两者都沿 \(z\) 轴时）。对于通常的（轨道）角动量，这个比值为 \(e / (2mc)\) （见《场论》，§44）。粒子的内禀磁矩和其自旋间的比例系数则不同，对于电子，它等于 \(-|e| / mc\) ，为通常值的二倍，理论上可从狄拉克相对论波动方程求出（见卷4，\hyperref[sec:33]{\S~33}）。电子 \(\left(\frac{1}{2}\right)\) 的内禀磁矩 \(-\mu_{B}\) 因此为
+\begin{equation*}\archiveformula{\mu_{\mathrm{B}} = \frac{| e | \hbar}{2 m c} = 9. 7 \times 10^{- 24} \mathrm{J/T}.}\tag{111.2}\label{eq:111.2}\end{equation*}
+
+\(\mu_{B}\) 称为玻尔磁子.
+
+重粒子的磁矩习惯上以核磁子为单位, 此单位的定义为 \(e\hbar/(2m_{p}c)\), \(m_{p}\) 为质子的质量. 实验上测得质子的内禀磁矩为 2.79 核磁子, 其方向与自旋平行. 中子的磁矩与自旋反向, 数值为 1.91 核磁子.
+
+应该注意的是，\eqref{eq:111.1}式两边的 \(\pmb{\mu}\) 和 \(s\) 应该是同一类型的矢量：都是轴矢量.电偶极矩的类似方程 \(d(d =\) 常数 \(\times s)\) 将和坐标系的反演对称性相矛盾：反演
+
+% Source PDF p. 427
+后式子两边的相对符号将会改变\footnote{这种方程(假如基本粒子存在一个电矩)也和时间反演对称性相矛盾:时间反号时 d 不变,但自旋变号(为明显起见,我们以这些量在轨道运动中的定义为例,此时 d 中只含坐标,但角动量中还含有粒子的速度).}.
+
+在非相对论量子力学中,磁场只看作外场.但粒子间的磁作用是一种相对论效应,需要用统一的相对论理论加以考虑.
+
+经典理论中,电磁场中带电粒子的哈密顿函数为
+\begin{equation*}\archiveformula{H = \frac{1}{2 m} \left(\boldsymbol{p} - \frac{e}{c} \boldsymbol{A}\right)^{2} + e \varphi ,}\end{equation*}
+
+\(\varphi\) 是场的标势, \(\pmb{A}\) 是矢势, \(\pmb{p}\) 是粒子的广义动量(见《场论》§16). 如果粒子无自旋, 可用通常方式过渡到量子力学: 广义动量必须改为算符 \(\hat{\pmb{p}} = -i\hbar \nabla\), 我们得哈密顿算符\footnote{广义动量在这里和普通动量采用同一符号 \(p\) (不用《场论》§16中的 \(P\) ), 是为了强调它们对应于同一个算符.}
+\begin{equation*}\archiveformula{\hat{H} = \frac{1}{2 m} \left(\hat{\boldsymbol{p}} - \frac{e}{c} \boldsymbol{A}\right)^{2} + e \varphi .}\tag{111.3}\label{eq:111.3}\end{equation*}
+
+另一方面, 如果粒子有自旋, 上述手续是不够的. 这是因为粒子的内禀磁矩直接与磁场相作用. 在经典的哈密顿函数中, 这种作用并不存在, 因为自旋是一种纯量子效应, 在经典力学极限下消失. 哈密顿量的正确表式是在\eqref{eq:111.3}中外加一项 \(-\hat{\mu} \cdot H\) 后得到的, 这一项相当于磁矩 \(\mu\) 在磁场 H 中的能量. 因此有自旋粒子的哈密顿算符为\footnote{磁场和哈密顿算符用同一字母不会混淆，因后者总加有“\textasciicircum{}”号.}
+\begin{equation*}\archiveformula{\hat{H} = \frac{1}{2 m} \left(\hat{\boldsymbol{p}} - \frac{e}{c} \boldsymbol{A}\right)^{2} - \hat{\mu} \cdot \boldsymbol{H} + e \varphi .}\tag{111.4}\label{eq:111.4}\end{equation*}
+
+展开平方项 \(\left(\hat{p} -\frac{e}{c}\boldsymbol{A}\right)^2\) 时，注意 \(\hat{p}\) 一般和矢量 \(\pmb{A}\) 不对易，后者是坐标的函数.我们必须写成
+\begin{equation*}\archiveformula{\hat{H} = \frac{\hat{\boldsymbol{p}}^{2}}{2 m} - \left(\frac{e}{2 m c}\right) (\boldsymbol{A} \cdot \hat{\boldsymbol{p}} + \hat{\boldsymbol{p}} \cdot \boldsymbol{A}) + \frac{e^{2}}{2 m c^{2}} \boldsymbol{A}^{2} - \frac{\mu}{s} \hat{\boldsymbol{s}} \cdot \boldsymbol{H} + e \varphi .}\tag{111.5}\label{eq:111.5}\end{equation*}
+
+根据动量算符和任意坐标函数的对易关系\eqref{eq:16.4}，我们有
+\begin{equation*}\archiveformula{\hat{\boldsymbol{p}} \cdot \boldsymbol{A} - \boldsymbol{A} \cdot \hat{\boldsymbol{p}} = - \mathrm{i} \hbar \operatorname{div} \boldsymbol{A}.}\tag{111.6}\label{eq:111.6}\end{equation*}
+故当 \(\operatorname{div} A \equiv 0\) 时 \(\hat{\pmb{p}}\) 和 \(A\) 对易. 这一点对均匀场成立, 它的矢势可表成下式:
+\begin{equation*}\archiveformula{\boldsymbol{A} = \frac{1}{2} \boldsymbol{H} \times \boldsymbol{r}.}\tag{111.7}\label{eq:111.7}\end{equation*}
+
+具有哈密顿算符\eqref{eq:111.4}的方程 \(i\hbar\partial\psi/\partial t=\hat{H}\psi\) 是存在磁场情形下的广义薛定谔方程. 这个方程中哈密顿算符所作用的波函数是一些 2s 秩的对称旋量.
+
+% Source PDF p. 428
+磁场中的粒子波函数不能唯一地定义,因为场势的选择不是唯一的,它们只能确定到相差一个规范变换为止(见《场论》,§18):
+\begin{equation*}\archiveformula{\boldsymbol{A} \rightarrow \boldsymbol{A} + \nabla f, \quad \varphi \rightarrow \varphi - \frac{1}{c} \frac{\partial f}{\partial t},}\tag{111.8}\label{eq:111.8}\end{equation*}
+其中 \(f\) 是坐标和时间的任意函数. 这种变换并不影响场强的值, 因此不会在实质上改变波动方程的解, 特别是, \(|\psi|^2\) 一定保持不变. 不难证明, 如果对哈密顿算符作\eqref{eq:111.8}式的变换同时对波函数作下列变换, 则原方程保持不变:
+\begin{equation*}\archiveformula{\psi \rightarrow \psi \exp \left(\frac{\mathrm{i} e}{\hbar c} f\right).}\tag{111.9}\label{eq:111.9}\end{equation*}
+
+波函数的这种非唯一性并不影响到任何一个具有物理意义的量(此量的定义中并不显含场势).
+
+经典力学中,粒子的广义动量和速度的关系为
+\begin{equation*}\archiveformula{m \boldsymbol{v} = \boldsymbol{p} - e \boldsymbol{A} / c.}\end{equation*}
+为了求出量子力学中的算符 \(\hat{\pmb{v}}\) ，需要求出矢量 \(\pmb{r}\) 和哈密顿算符的对易关系.简单计算后给出
+\begin{equation*}\archiveformula{m \hat{\boldsymbol{v}} = \hat{\boldsymbol{p}} - \frac{e}{c} \boldsymbol{A},}\tag{111.10}\label{eq:111.10}\end{equation*}
+
+这与经典表式完全类似. 至于速度的分量算符, 我们有下列对易关系
+\begin{equation*}\archiveformula{\left. \begin{array}{l} \{\hat{v}_{x}, \hat{v}_{y} \} = \mathrm{i} \frac{e \hbar}{m^{2} c} H_{x}, \\ \{\hat{v}_{y}, \hat{v}_{z} \} = \mathrm{i} \frac{e \hbar}{m^{2} c} H_{x}, \\ \{\hat{v}_{z}, \hat{v}_{x} \} = \mathrm{i} \frac{e \hbar}{m^{2} c} H_{y}, \end{array} \right\}}\tag{111.11}\label{eq:111.11}\end{equation*}
+
+上式很易直接验证. 我们看到, 在磁场中, (带电) 粒子的三个速度分量并不对易. 这意味着粒子三个方向的速度分量不能同时具有定值.
+
+当在磁场中运动时, 只有场 \(H\) (以及矢势 \(A\) ) 反号才能有时间反演对称性, 这意味着 (见 \hyperref[sec:18]{\S~18} 和 \hyperref[sec:60]{\S~60}), 薛定谔方程 \(\hat{H}\psi = E\psi\) 取复共轭并把 \(H\) 反号后, 其原有形式保持不变. 这可很明显地从哈密顿算符 \eqref{eq:111.4} 的所有各项 (除了 \(-\hat{s} \cdot H\) 这一项) 看出. 薛定谔方程中 \(-\hat{s} \cdot H\psi\) 这一项在上述变换下变成 \(\hat{s}^* \cdot H\psi^*\), 由于 \(\hat{s}^*\) 不同于 \(-\hat{s}\), 初看起来对称性被破坏了. 但应记住, 波函数实质上是一个旋量 \(\psi^{\lambda\mu\cdots}\), 时间反演下, 一个逆变旋量必须改为协变旋量 (见 \hyperref[sec:60]{\S~60}), 故在薛定谔方程中 \(-\hat{s} \cdot H\psi^{\lambda\mu\cdots}\) 变成 \(\hat{s}^* \cdot H\psi_{\lambda\mu\cdots}\). 利用定义 \eqref{eq:57.4}, \eqref{eq:57.5} 很易看出, 算符 \(\hat{s}^*\) 作用在协变旋量分量上的结果, 与算符 \(\hat{s}\) 作用在逆变旋量分量上的结果相差一个符号. 因此时间反演操作导致的分量 \(\psi_{\lambda\mu\cdots}\) 的薛定谔方程, 与原来的 \(\psi^{\lambda\mu\cdots}\) 的方程具有同一形式.

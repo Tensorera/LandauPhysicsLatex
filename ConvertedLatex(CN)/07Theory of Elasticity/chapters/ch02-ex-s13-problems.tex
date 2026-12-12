@@ -1,0 +1,91 @@
+\archiveproblems{习题}
+
+% Source PDF p. 67
+1. 平面圆盘绕通过盘中心并垂直于盘面的轴作匀速旋转,试确定其形变.
+
+\noindent \textbf{解：}待求的解与 \hyperref[sec:7]{\S~7} 习题 5 得到的旋转圆柱体平面应变解的区别只是常系数的值不同. 径向位移 \(u_r = u(r)\) 由下式给出：
+\begin{equation*}\archiveformula{u = \frac{\rho \Omega^{2} (1 - \sigma^{2})}{8 E} r \left(\frac{3 + \sigma}{1 + \sigma} R^{2} - r^{2}\right).}\end{equation*}
+
+该表达式是 \hyperref[sec:7]{\S~7} 习题 5 所得公式按式\eqref{eq:13.3}作代换得到的.
+
+2. 半无限大平板具有直线边界,试确定在板平面内对板边缘一点施加集中力影响下板的形变.
+
+\noindent \textbf{解：}引入极坐标，极角 \(\varphi\) 从施加力的作用方向算起，它的取值范围是从 \(-( \pi / 2 + \alpha)\) 到 \(\pi / 2 - \alpha\) ，其中 \(\alpha\) 是作用力方向与板边缘法线间的夹角（\hyperref[fig:6]{图6}).在自由边界上，除了外力作用点(坐标原点)外，所有的点都应满足条件 \(\sigma_{\varphi \varphi} = \sigma_{r\varphi} = 0.\) 利用 \hyperref[sec:7]{\S~7}习题11得到的应力\(\sigma_{\varphi \varphi}\) 和 \(\sigma_{r\varphi}\) 的表达式，得出这些应力函数必须满足的条件为：
+
+\phantomsection\label{fig:6}\archiveimage{0.367}{p0067-1154.jpg}\archivecaption{\hyperref[fig:6]{图6}}
+
+\archivenote{① 沿 \(z\) 轴的均匀形变，即在整个物体内 \(\sigma_{zx} = \sigma_{zy} = \sigma_{zz} = 0\) ，有时也称为平面应力状态，以区别于整个物体内 \(u_{zx} = u_{zy} = u_{zz} = 0\) 的平面形变.}
+
+% Source PDF p. 68
+\begin{equation*}\archiveformula{\frac{\partial \chi}{\partial r} = \mathrm{const}, \quad \frac{1}{r} \frac{\partial \chi}{\partial \varphi} = \mathrm{const} \quad \left(\varphi = \mp \frac{\pi}{2} - \alpha\right).}\end{equation*}
+
+如果 \(\chi = rf(\varphi)\) ，上面这两个条件都能满足。把它代入双调和方程
+\begin{equation*}\archiveformula{\left[ \frac{1}{r} \frac{\partial}{\partial r} \left(r \frac{\partial}{\partial r}\right) + \frac{\partial^{2}}{r^{2} \partial \varphi^{2}} \right]^{2} \chi = 0,}\end{equation*}
+即得 \(f(\varphi)\) 的形为 \(\sin \varphi,\allowbreak \cos \varphi,\allowbreak \varphi \sin \varphi,\allowbreak \varphi \cos \varphi\) 的解，其中前两个函数是非真实解，因为由它们推得的应力恒等于零。能给出作用于坐标原点的力的正确值的解为
+\begin{equation*}\archiveformula{\chi = - \frac{F}{\pi} r \varphi \sin \varphi , \quad \sigma_{r r} = - \frac{2 F}{\pi} \frac{\cos \varphi}{r}, \quad \sigma_{r \varphi} = \sigma_{\varphi \varphi} = 0}\tag{1}\end{equation*}
+
+(F 是在板单位厚度上作用的外力的大小). 实际上, 沿着以坐标原点为中心的小半圆周将应力在平行和垂直于力 F 方向上的分量积分(之后想象小圆的半径趋于零), 即可得到:
+\begin{equation*}\archiveformula{\int \sigma_{r r} r \cos \varphi \mathrm{d} \varphi = - F, \quad \int \sigma_{r r} r \sin \varphi \mathrm{d} \varphi = 0,}\end{equation*}
+
+就是说,这个积分值恰好与施加于坐标原点的外力相抵.
+
+公式(1)确定了待求应力的分布. 它们是纯径向的: 在任何一个垂直于半径的小面积上只作用有径向压力. 等应力线是通过坐标原点的 \(r = d\cos \varphi\) 的圆周, 这些圆周的圆心则在力 \(\pmb{F}\) 的作用线上(\hyperref[fig:6]{图6}).
+
+应变张量的分量为
+\begin{equation*}\archiveformula{u_{r r} = \frac{\sigma_{r r}}{E}, \quad u_{\varphi \varphi} = - \frac{\sigma}{E} \sigma_{r r}, \quad u_{r \varphi} = 0.}\end{equation*}
+由此借助对分量 \(u_{ik}\) 极坐标表达式\eqref{eq:1.8}的积分，即可求出位移矢量：
+\begin{equation*}\archiveformula{u_{r} = - \frac{2 F}{\pi E} \cos \varphi \ln \frac{r}{a} - \frac{(1 - \sigma) F}{\pi E} \varphi \sin \varphi ,}\end{equation*}
+\begin{equation*}\archiveformula{u_{\varphi} = \frac{2 \sigma F}{\pi E} \sin \varphi + \frac{2 F}{\pi E} \ln \frac{r}{a} \sin \varphi + \frac{(1 - \sigma) F}{\pi E} (\sin \varphi - \varphi \cos \varphi).}\end{equation*}
+这里,积分常数的选择方法为:在力的作用线上距离坐标原点 a 处选取一点并假定其没有位移,以消除板的整体位移(平移或转动).
+
+借助于所得到的解,可以构造在板边缘上作用有任意分布力的问题的解(与\hyperref[sec:8]{\S~8}比较).当然,在坐标原点的附近它们是不适用的.
+
+3. 作用力施加在无限楔形板(顶角 \(2\alpha\) )的顶部,试确定板的形变.
+
+\noindent \textbf{解:} 确定应力分布的公式与习题 2 所得结果只有规范上的差异. 如果力沿着楔形板的中间线作用(\hyperref[fig:7]{图 7} 上的力 \(F_{1}\) ), 则有
+\begin{equation*}\archiveformula{\sigma_{r r} = - \frac{F_{1} \cos \varphi}{r \left(\alpha + \frac{1}{2} \sin 2 \alpha\right)}, \quad \sigma_{r \varphi} = \sigma_{\varphi \varphi} = 0.}\end{equation*}
+
+% Source PDF p. 69
+如果力作用于中间线的垂直方向上(\hyperref[fig:7]{图7}上的力 \(F_{2}\) ),则
+\begin{equation*}\archiveformula{\sigma_{r r} = - \frac{F_{2} \cos \varphi}{r \left(\alpha - \frac{1}{2} \sin 2 \alpha\right)}.}\end{equation*}
+
+上述两种情形中, 角 \(\varphi\) 都是从相应力的作用方向起算的.
+
+\phantomsection\label{fig:7}\archiveimage{0.222}{p0069-1185.jpg}\archivecaption{\hyperref[fig:7]{图7}}
+
+\phantomsection\label{fig:8}\archiveimage{0.311}{p0069-1186.jpg}\archivecaption{\hyperref[fig:8]{图8}}
+
+4. 半径为 \(R\) 的圆盘受到在其直径两端施加的一对大小相等、方向相反的力 \(F\) 的压缩，试确定圆盘的形变(\hyperref[fig:8]{图8}).
+
+\noindent \textbf{解:} 这个问题的解可由三个分布内应力的叠加求得. 其中两个分布应力是
+\begin{equation*}\archiveformula{\sigma_{r_{1} r_{1}}^{(1)} = - \frac{2 F}{\pi} \frac{\cos \varphi_{1}}{r_{1}}, \quad \sigma_{r_{1} \varphi_{1}}^{(1)} = \sigma_{\varphi_{1} \varphi_{1}}^{(1)} = 0,}\end{equation*}
+\begin{equation*}\archiveformula{\sigma_{r_{2} r_{2}}^{(2)} = - \frac{2 F}{\pi} \frac{\cos \varphi_{2}}{r_{2}}, \quad \sigma_{r_{2} \varphi_{2}}^{(2)} = \sigma_{\varphi_{2} \varphi_{2}}^{(2)} = 0,}\end{equation*}
+式中的 \(r_1, \varphi_1\) 和 \(r_2, \varphi_2\) 是任意一点 \(P\) 分别对应于以 \(A\) 和 \(B\) 为原点的极坐标（上述这些应力是由施加于半平面边界一点上的法向力 \(F\) 产生的，见习题2). 第三个分布应力是给定强度的均匀拉伸：
+\begin{equation*}\archiveformula{\sigma_{i k}^{(3)} = \frac{F}{\pi R} \delta_{i k}.}\end{equation*}
+
+实际上，如 \(P\) 点位于圆板的周线上，则对于该点 \(r_1 = 2R\cos \varphi_1,\allowbreak r_2 = 2R\cos \varphi_2\) ，于是
+\begin{equation*}\archiveformula{\sigma_{r_{1} r_{1}}^{(1)} = \sigma_{r_{2} r_{2}}^{(2)} = - \frac{F}{\pi R}.}\end{equation*}
+
+因为在该点 \(r_1\) 和 \(r_2\) 的方向相互垂直, 我们看到, 前面两组应力在圆盘的边缘上是均匀压缩, 这些力正好抵消第三组应力的均匀拉伸. 于是圆盘的边缘理所当然地成为无应力的自由边界.
+
+% Source PDF p. 70
+5. 试确定带有圆孔(半径为 R)的无限板承受均匀拉伸时的应力分布.
+
+\noindent \textbf{解:}无孔连续板的均匀拉伸对应的应力是 \(\sigma_{xx}^{(0)} = T,\allowbreak \sigma_{yy}^{(0)} = \sigma_{xy}^{(0)} = 0\) ，其中 T 为拉伸力。它们相应的应力函数为
+\begin{equation*}\archiveformula{\chi^{(0)} = \frac{T}{2} y^{2} = \frac{T}{2} r^{2} \sin^{2} \varphi = \frac{1}{4} T r^{2} (1 - \cos 2 \varphi).}\end{equation*}
+
+存在圆孔(圆心在极坐标 \(r,\varphi\) 的原点)时,我们寻求形为下式的应力函数:
+\begin{equation*}\archiveformula{\chi = \chi^{(0)} + \chi^{(1)}, \quad \chi^{(1)} = f (r) + F (r) \cos 2 \varphi .}\end{equation*}
+
+双调和方程与 \(\varphi\) 无关的解为
+\begin{equation*}\archiveformula{f (r) = a r^{2} \ln r + b r^{2} + c \ln r.}\end{equation*}
+而在与 \(\cos 2\varphi\) 成正比的解中，有
+\begin{equation*}\archiveformula{F (r) = d r^{2} + e r^{4} + \frac{g}{r^{2}}.}\end{equation*}
+这里引入的常数由以下条件确定：当 \(r = \infty\) 时， \(\sigma_{ik}^{(1)} = 0\) ；当 \(r = R\) 时， \(\sigma_{rr} = \sigma_{r\varphi} = 0\) 。最后得到
+\begin{equation*}\archiveformula{\chi^{(1)} = \frac{T R^{2}}{2} \left[ - \ln r + \left(1 - \frac{R^{2}}{2 r^{2}}\right) \cos 2 \varphi \right].}\end{equation*}
+而应力分布由下式确定：
+\begin{equation*}\archiveformula{\sigma_{r r} = \frac{T}{2} \left(1 - \frac{R^{2}}{r^{2}}\right) \left[ 1 + \left(1 - \frac{3 R^{2}}{r^{2}}\right) \cos 2 \varphi \right],}\end{equation*}
+\begin{equation*}\archiveformula{\sigma_{\varphi \varphi} = \frac{T}{2} \left[ 1 + \frac{R^{2}}{r^{2}} - \left(1 + \frac{3 R^{4}}{r^{4}}\right) \cos 2 \varphi \right],}\end{equation*}
+\begin{equation*}\archiveformula{\sigma_{r \varphi} = - \frac{T}{2} \left[ 1 + \frac{2 R^{2}}{r^{2}} - \frac{3 R^{4}}{r^{4}} \right] \sin 2 \varphi .}\end{equation*}
+
+特别是，在孔边 \(\sigma_{\varphi \varphi} = T(1 - 2\cos 2\varphi)\) ，而在 \(\varphi = \pm \pi / 2\) 时， \(\sigma_{\varphi \varphi} = 3T\) ，即孔边应力是无限远处应力的3倍（比较 \hyperref[sec:7]{\S~7} 习题12）.

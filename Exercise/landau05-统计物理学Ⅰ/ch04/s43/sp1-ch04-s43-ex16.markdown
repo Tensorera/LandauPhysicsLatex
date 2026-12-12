@@ -1,0 +1,56 @@
+## 题面
+
+> [中文第 5 卷 · §43 · 第 16 题 · 原书 PDF 第 128 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s43-problems.tex) / [英文第 5 卷 · §43 · 第 16 题 · 原书 PDF 第 147 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch04-ex-s43-problems.tex)
+
+一定量的理想气体由初态温度 $T$、压强 $P$ 冷却到周围介质的温度 $T_0$，并通过膨胀使压强降到介质的压强 $P_0$。求这期间可取得的最大功，其中可取得的功是扣除气体对周围介质做的体积功后，留给外部装置的功。
+
+## 解答
+
+### 解题思路
+
+气体既能靠降温释放能量，也能通过体积变化做功。先用熵收支确定可逆过程交给介质的热量，再从气体的总输出中扣除推动介质所需的体积功。
+
+### 写出能量和熵的收支
+
+用 $\Delta$ 表示末态减初态，$Q$ 表示气体从介质吸收的热量，$R$ 表示外部装置取得的功。介质的压强恒为 $P_0$，因此
+$$
+\Delta E=Q-P_0\Delta V-R.
+$$
+气体和温度为 $T_0$ 的介质的总熵变为 $\Delta S-Q/T_0\ge 0$，所以 $Q\le T_0\Delta S$。可逆过程取等号，对应
+$$
+R_{\max}=-\Delta E+T_0\Delta S-P_0\Delta V.
+$$
+
+### 用温度和压强表示各项
+
+设 $N$ 为粒子数，$c_v$ 和 $c_p$ 分别为每粒子的定容和定压热容。由 $PV=NT$、$E=Nc_vT+\text{常数}$ 以及 $\mathrm dS=Nc_p\,\mathrm dT/T-N\,\mathrm dP/P$，得到
+$$
+\begin{aligned}
+\Delta E&=Nc_v(T_0-T),\\
+\Delta S&=Nc_p\ln\frac{T_0}{T}+N\ln\frac{P}{P_0},\\
+\Delta V&=N\left(\frac{T_0}{P_0}-\frac{T}{P}\right).
+\end{aligned}
+$$
+代回最大功公式，
+$$
+\boxed{
+R_{\max}
+=Nc_v(T-T_0)
++NT_0\ln\frac{P}{P_0}
++Nc_pT_0\ln\frac{T_0}{T}
++N\left(\frac{TP_0}{P}-T_0\right).
+}
+$$
+题中的膨胀要求末态体积 $NT_0/P_0$ 大于初态体积 $NT/P$，即 $P/P_0>T/T_0$。由于温度也在下降，只给出 $P>P_0$ 还不足以判定体积增加。若 $P/P_0=T/T_0$，初末体积相同，上式利用 $c_p-c_v=1$ 就化为等容冷却的结果。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION.
+
+$$
+R _ {\max} = N c _ {v} (T - T _ {0}) + N T _ {0} \log (P / P _ {0}) + N c _ {p} T _ {0} \log (T _ {0} / T) + N (T P _ {0} / P - T _ {0}).
+$$
+
+---

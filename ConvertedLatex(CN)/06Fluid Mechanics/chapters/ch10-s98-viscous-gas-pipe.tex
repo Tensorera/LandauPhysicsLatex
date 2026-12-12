@@ -1,0 +1,66 @@
+\setcounter{section}{97}\section{管道中的黏性可压缩气流}\label{sec:98}
+
+% Source PDF p. 428
+考虑足够长的 (等截面) 管道中的可压缩气流, 这时不能忽略气体对管壁的摩擦, 即不能忽略气体的黏性. 我们将假设管壁是绝热的, 所以气体与外部介质之间没有任何热交换.
+
+当流动速度达到声速量级或超过声速时 (这里只讨论这样的情况), 管道中的气流当然是湍流 (只要管道的直径不是太小). 湍流的重要性对我们在这里的问题而言只表现在一个方面. 确实, 我们在 \hyperref[sec:43]{\S~43} 中已经看到, 湍流流动的 (平均) 速度在管道的整个横截面上几乎处处相同, 仅在非常接近管壁的地方才迅速减小为零. 因此, 我们将认为流动速度 \(v\) 在管道的整个横截面上就是常量, 并且这样来定义 \(v\), 使乘积 \(S\rho v\) ( \(S\) 是横截面面积) 等于气体通过管道横截面的总流量.
+
+既然气体的总流量 \(S\rho v\) 沿整个管道保持不变, 并且假设 S 保持不变, 所以气体的质量流密度也应当保持不变:
+\begin{equation*}\archiveformula{j = \rho v = \text{ const }  .}\tag{98.1}\label{eq:98.1}\end{equation*}
+
+其次, 因为管道是绝热的, 所以由气体携带的通过管道横截面的总能流也应当保持不变. 该能流等于 \(\rho v S(w + v^2 / 2)\), 并且根据 \eqref{eq:98.1} 可以写出
+\begin{equation*}\archiveformula{w + \frac{v^{2}}{2} = w + \frac{j^{2} V^{2}}{2} = \mathrm{const}.}\tag{98.2}\label{eq:98.2}\end{equation*}
+
+至于气体的熵 \(s\), 由于存在内摩擦, 它当然根本不会保持不变, 而是随着气体沿管道向前运动而增加. 如果 \(x\) 是沿管轴的坐标, 并且 \(x\) 轴的正方向与流动方
+
+% Source PDF p. 429
+向一致, 则
+\begin{equation*}\archiveformula{\frac{\mathrm{d} s}{\mathrm{d} x} > 0.}\tag{98.3}\label{eq:98.3}\end{equation*}
+
+现在求关系式 \eqref{eq:98.2} 对 \(x\) 的导数. 我们还记得 \(\mathrm{d}w = T\mathrm{d}s + V\mathrm{d}p\), 所以有
+\begin{equation*}\archiveformula{T \frac{\mathrm{d} s}{\mathrm{d} x} + V \frac{\mathrm{d} p}{\mathrm{d} x} + j^{2} V \frac{\mathrm{d} V}{\mathrm{d} x} = 0.}\end{equation*}
+
+然后, 把
+\begin{equation*}\archiveformula{\frac{\mathrm{d} V}{\mathrm{d} x} = \left(\frac{\partial V}{\partial p}\right)_{s} \frac{\mathrm{d} p}{\mathrm{d} x} + \left(\frac{\partial V}{\partial s}\right)_{p} \frac{\mathrm{d} s}{\mathrm{d} x}}\tag{98.4}\label{eq:98.4}\end{equation*}
+
+代入此式, 得到
+\begin{equation*}\archiveformula{\left[ T + j^{2} V \left(\frac{\partial v}{\partial s}\right)_{p} \right] \frac{\mathrm{d} s}{\mathrm{d} x} = - V \left[ 1 + j^{2} \left(\frac{\partial V}{\partial p}\right)_{s} \right] \frac{\mathrm{d} p}{\mathrm{d} x}.}\tag{98.5}\label{eq:98.5}\end{equation*}
+
+根据熟知的热力学公式,
+\begin{equation*}\archiveformula{\left(\frac{\partial V}{\partial s}\right)_{p} = \frac{T}{c_{p}} \left(\frac{\partial V}{\partial T}\right)_{p}.}\end{equation*}
+
+气体的热膨胀系数是正的, 所以根据 \eqref{eq:98.3} 可以断定等式 \eqref{eq:98.5} 左边的整个表达式也是正的. 于是, 导数 dp/dx 的符号与表达式
+\begin{equation*}\archiveformula{- \left[ 1 + j^{2} \left(\frac{\partial V}{\partial p}\right)_{s} \right] = \frac{v^{2}}{c^{2}} - 1}\end{equation*}
+的符号相同. 我们看出,
+\begin{equation*}\archiveformula{\text{ \text{当} } v <   c \text{ \text{时} }, \frac{\mathrm{d} p}{\mathrm{d} x} <   0, \text{ \text{当} } v > c \text{ \text{时} }, \frac{\mathrm{d} p}{\mathrm{d} x} > 0.}\tag{98.6}\label{eq:98.6}\end{equation*}
+
+因此，在亚声速流动中，压强沿流动方向减小（与不可压缩流体的情形相同），而在超声速流动中，压强沿管道增加.
+
+用类似方法可以确定导数 \(\mathrm{d}v / \mathrm{d}x\) 的符号. 因为 \(j = v / V = \mathrm{const}\), 所以导数 \(\mathrm{d}v / \mathrm{d}x\) 的符号与 \(\mathrm{d}V / \mathrm{d}x\) 的符号相同. 利用 \eqref{eq:98.4}, \eqref{eq:98.5} 可以把后者通过正的导数 \(\mathrm{ds} / \mathrm{dx}\) 表示出来, 结果求出:
+\begin{equation*}\archiveformula{\text{\text{当}} v <   c \text{\text{时},} \frac{\mathrm{d} v}{\mathrm{d} x} > 0, \quad \text{\text{当}} v > c \text{\text{时},} \frac{\mathrm{d} v}{\mathrm{d} x} <   0,}\tag{98.7}\label{eq:98.7}\end{equation*}
+即在亚声速流动中, 速度沿流动方向增加, 而在超声速流动中, 速度沿流动方向减小.
+
+管道中气流的任何两个热力学量彼此互为函数, 这种函数关系与诸如管道阻力定律之类的因素完全无关. 这些函数依赖于作为参量的常量 \(j\), 并且由方程 \(w + j^2 V^2 / 2 = \mathrm{const}\) 所确定. 从气体的质量守恒方程和能量守恒方程中消去速度, 即可得到这个方程.
+
+% Source PDF p. 430
+我们以熵对压强的依赖关系为例，来说明这种函数曲线的性质。如果把\eqref{eq:98.5}改写为
+\begin{equation*}\archiveformula{\frac{\mathrm{d} s}{\mathrm{d} p} = V \frac{v^{2} / c^{2} - 1}{T + j^{2} V (\partial V / \partial s)_{p}}}\end{equation*}
+的形式, 我们就看出, 熵在 \(v = c\) 的点有极值. 容易看出, 该极值是最大值. 其实, 对于 \(s\) 对 \(p\) 的二阶导数在这个点的值, 我们有
+\begin{equation*}\archiveformula{\left. \frac{\mathrm{d}^{2} s}{\mathrm{d} p^{2}} \right|_{v = c} = - \frac{j^{2} V (\partial^{2} V / \partial p^{2})_{s}}{T + j^{2} V (\partial V / \partial s)_{p}} <   0}\end{equation*}
+
+(因为处处都假设导数 \((\partial^{2}V/\partial p^{2})_{s}\) 为正).
+
+因此, \(s\) 对 \(\pmb{p}\) 的依赖关系曲线具有如\hyperref[fig:73]{图73}所示的形状. 亚声速区位于最大值的右侧, 而超声速区位于左侧. 当参量 \(j\) 增加时, 曲线的位置越来越低. 其实, 在压强 \(\pmb{p}\) 保持不变的条件下取方程 \eqref{eq:98.2} 对 \(j\) 的导数, 我们得到
+\begin{equation*}\archiveformula{\frac{\mathrm{d} s}{\mathrm{d} j} = - \frac{j V^{2}}{T + j^{2} V (\partial V / \partial s)_{p}} <   0.}\end{equation*}
+
+根据上述结果, 可以得到一个有趣的结论. 设管道入口处的气体速度小于声速. 熵沿流动方向增加, 而压强沿流动方向降低, 这对应于沿曲线 \(s = s(p)\) 的右半段从 \(B\) 向 \(O\) 移动 (\hyperref[fig:73]{图73}). 但是, 这只能继续到熵达到其最大值为止. 沿曲线进一步向点 \(O\) 左边移动 (即进入超声速区) 是不可能的, 因为这对应于气体的熵将随气体沿管道的运动而减小. 从曲线的 \(BO\) 段过渡到 \(OA\) 段也不可
+
+能通过激波来实现, 因为 “流入” 激波的气体不可能具有亚声速的速度.
+
+于是, 我们得到结论: 如果管道入口处的气体速度小于声速, 则整个管道中的流动也都是亚声速的. 速度等于当地声速的情况 (如果能够出现的话), 只能出现在管道的出口端 (这要求出口端以外介质的压强足够小).
+
+为了在管道内实现超声速气流, 必须让气流在进入管道时就已经具有超声速的速度. 根据超声速气流的一般性
+
+\phantomsection\label{fig:73}\archiveimage{0.456}{p0430-2038.jpg}\archivecaption{\hyperref[fig:73]{图73}}
+
+质 (扰动不可能向上游传播), 进入管道后的气流与管道出口处的条件完全无关. 特别地, 熵将以完全确定的方式沿管轴增加, 并且在从入口处算起的一个确定的距离 \(x = l_{k}\) 处达到最大值. 如果管道的总长度 \(l < l_{k}\), 则整个管道内的流动都是超声速的 (与此相对应的是沿 \(AO\) 段从 \(A\) 向 \(O\) 移动). 如果 \(l > l_{k}\), 则流动不可能在整个管道内都是超声速的, 同时也不可能光滑地过渡到亚声速流动, 因为沿曲线的 \(OB\) 段移动只能向箭头所指方向进行. 所以, 在这种情形下必然形成一个激波, 使超声速流跃变到亚声速流. 这时压强增加, 我们不经过点 \(O\) 就从 \(AO\) 段过渡到 \(BO\) 段, 并且其余管道内的流动都是亚声速的.

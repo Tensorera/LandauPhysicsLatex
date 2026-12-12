@@ -1,0 +1,35 @@
+\setcounter{section}{57}\section{几何光学的极限}\label{sec:58}
+
+% Source PDF p. 174
+直接从单色平面波的定义可以知道，这种波的振幅无论在任何位置和任何时刻都是一样的。这样的波在空间的任何方向都无限延伸，而且在从 \(-\infty\) 到 \(+\infty\) 的整个时间范围内都存在。假如波的振幅在所有位置和所有时刻不保持为常量，那么，这种波最多只能是近乎于单色的。我们现在来讨论一个波的“非单色程度”的问题。
+
+% Source PDF p. 175
+让我们来考虑一个振幅为时间函数的电磁波. 换句话说, 在波经过的空间每一点, 波的振幅随着时间变化. 设 \(\omega_0\) 是波的某一平均频率. 这时, 波的场, 例如电场, 在一指定点有 \(E_0(t)\mathrm{e}^{-\mathrm{i}\omega_0t}\) 的形式. 这个场本身当然不是单色的, 然而可以展开为单色波, 即可以展开为傅里叶积分. 这个展开式中, 分量的振幅与积分
+\begin{equation*}\archiveformula{\int_{- \infty}^{+ \infty} \boldsymbol{E}_{0} (t) \mathrm{e}^{\mathrm{i} (\omega - \omega_{0}) t} \mathrm{d} t.}\end{equation*}
+
+成正比， \(\omega\) 是展开式的分量的频率。因子 \(\mathrm{e}^{\mathrm{i}(\omega - \omega_0)t}\) 是一个周期性函数，其平均值为零。如果 \(E_0\) 是常量，那么，对于所有 \(\omega \neq \omega_0\) 的角频率，积分就真正等于零了。如果 \(E_0(t)\) 是变量，但是在一个大小与 \(1 / |\omega - \omega_0|\) 同量级的时间间隔内变化很小，那么，这个积分就几乎等于零， \(E_0\) 的变化愈慢，积分就愈近于零。为了使积分与零有显著的不同， \(E_0(t)\) 在一个与 \(1 / |\omega - \omega_0|\) 同量级的时间间隔内必须有显著的变化。
+
+我们用 \(\Delta t\) 表示这样一个时间间隔的量级，在这个时间间隔内，波的振幅在空间一给定点的变化是显著的。从这些考虑，现在可以推断，那些在这个波的谱分解中有显著强度的、与 \(\omega_0\) 相差最大的频率将由 \(1 / |\omega - \omega_0| \sim \Delta t\) 这个条件决定。如果用 \(\Delta \omega\) 表示平均频率 \(\omega_0\) 附近的频率间隔，而这个频率间隔是在波的谱分解之内，那么，我们将有关系式
+\begin{equation*}\archiveformula{\Delta \omega \cdot \Delta t \sim 1.}\tag{58.1}\label{eq:58.1}\end{equation*}
+由此可见， \(\Delta t\) 愈大，波愈近于单色（亦即 \(\Delta \omega\) 愈小），也就是说，波在空间给定点的振幅变化也就愈慢.
+
+对于波矢也容易推导出与\eqref{eq:58.1}相似的关系. 设 \(\Delta x, \Delta y, \Delta z\) 是沿着 \(x, y, z\) 各轴的距离的数量级，在这些距离内，波的振幅有显著的变化. 在给定时刻，波的场作为坐标 \(x\) 的函数（ \(y\) 和 \(z\) 固定）有如下形式
+\begin{equation*}\archiveformula{\boldsymbol{E}_{0} (\boldsymbol{r}) \mathrm{e}^{\mathrm{i} \boldsymbol{k}_{0} \cdot \boldsymbol{r}},}\end{equation*}
+
+此处的 \(k_{0}\) 是波矢的某个平均值. 与推导\eqref{eq:58.1}式完全一样，我们可以求得波的傅里叶积分展开式中所含的间隔值 \(\Delta k\). 这时，我们得到
+\begin{equation*}\archiveformula{\Delta k_{x} \cdot \Delta x \sim 1, \quad \Delta k_{y} \cdot \Delta y \sim 1, \quad \Delta k_{z} \cdot \Delta z \sim 1.}\tag{58.2}\label{eq:58.2}\end{equation*}
+
+让我们来研究在有限时间间隔内辐射出去的波这个特例. 用 \(\Delta t\) 代表这个时间间隔的数量级. 波在空间给定点的振幅在波完全通过该点的时段 \(\Delta t\) 内有显著的变化. 根据\eqref{eq:58.1}式，我们现在可以说这样的波的“非单色性” \(\Delta \omega\) 不能小于 \(1 / \Delta t\) （大一些当然是可以的）：
+% Source PDF p. 176
+\begin{equation*}\archiveformula{\Delta \omega \gtrsim \frac{1}{\Delta t}.}\tag{58.3}\label{eq:58.3}\end{equation*}
+
+同样，如果 \(\Delta x, \Delta y, \Delta z\) 是波在空间延展的数量级，那么，对于在波的分解中的波矢分量值的分布，我们得到
+\begin{equation*}\archiveformula{\Delta k_{x} \gtrsim \frac{1}{\Delta x}, \quad \Delta k_{y} \gtrsim \frac{1}{\Delta y}, \quad \Delta k_{z} \gtrsim \frac{1}{\Delta z}.}\tag{58.4}\label{eq:58.4}\end{equation*}
+
+从这些公式可以断定，如果光束有有限的宽度，那么，在这样的光束中，光的传播方向不可能严格不变。取光束中光的（平均）方向作为 \(x\) 轴，我们得到
+\begin{equation*}\archiveformula{\theta_{y} \gtrsim \frac{1}{k \Delta y} \sim \frac{\lambda}{\Delta y},}\tag{58.5}\label{eq:58.5}\end{equation*}
+式中， \(\theta_y\) 是光束在 \(xy\) 平面内对其平均方向偏差的数量级， \(\lambda\) 是波长.
+
+另一方面，公式\eqref{eq:58.5}回答了光学成像清晰度的极限问题。按照几何光学，一束光束的所有光线都应相交在一点，而在实际上，所得的像并不是一个几何点，而是形成一个斑点。按照\eqref{eq:58.5}式，我们得到这个斑点的宽度 \(\Delta\)
+\begin{equation*}\archiveformula{\Delta \sim \frac{1}{k \theta} \sim \frac{\lambda}{\theta},}\tag{58.6}\label{eq:58.6}\end{equation*}
+其中, \(\theta\) 是光束的张角. 这些公式不但可以应用到像上, 而且也可以应用到物上. 就是说, 我们可以断定, 在观察从一个发光点出射的光束时, 不可能区别这个点与一个大小为 \(\lambda / \theta\) 的物体. 相应地, 公式 \eqref{eq:58.6} 决定显微镜的分辨能力的极限. \(\Delta\) 的最小值是 \(\lambda\) (在 \(\theta \sim 1\) 时达到), 这与如下事实完全符合, 即几何光学的极限是由光波的波长决定的.

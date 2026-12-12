@@ -1,0 +1,34 @@
+\archiveproblems{习题}
+
+% Source PDF p. 371
+空间某一区域在给定时刻 \((t = 0)\) 出现电磁扰动. 因没有外源维持, 该扰动将随时间衰减. 试求出决定这一衰减的衰减率,
+
+\noindent \textbf{解:} 将初始扰动展开为坐标的傅里叶积分并研究其任一具有波矢 k (实矢量!) 的分量. 这个分量对今后时间的依赖关系 (对于足够大的时间 t) 由因子 \(e^{-i\omega t}\) 给出, 其中 \(\omega\) 即为我们所要确定的复频率; 衰减率为 \(-Im\omega\).
+
+从方程
+\begin{equation*}\archiveformula{- c^{- 1} \dot{\boldsymbol{H}} = \operatorname{rot} \boldsymbol{E} = \mathrm{i} \boldsymbol{k} \times \boldsymbol{E}, \quad c^{- 1} \dot{\boldsymbol{D}} = \operatorname{rot} \boldsymbol{H} = \mathrm{i} \boldsymbol{k} \times \boldsymbol{H}}\end{equation*}
+
+中消去 \(\pmb{H}\) ，我们得到
+\begin{equation*}\archiveformula{c^{- 2} \ddot{\boldsymbol{D}} = \boldsymbol{k} \times (\boldsymbol{k} \times \boldsymbol{E}).}\tag{1}\end{equation*}
+
+我们选择 \(\pmb{k}\) 的方向为 \(x\) 轴. 由此对于扰动的纵向部分我们有 \(\ddot{D}_x = 0\), 因此 \(D_x = 0\).
+
+另一方面， \(D_{x}\) 与 \(E_{x}\) 的依赖关系由积分算符给出：
+\begin{equation*}\archiveformula{E_{x} (t) = \hat{\varepsilon}^{- 1} D_{x} = \int_{- \infty}^{t} F (t - \tau) D_{x} (\tau) \mathrm{d} \tau .}\tag{2}\end{equation*}
+
+由于当前情况下在 \(t > 0\) 时 \(D_{x}(t) = 0\) （这表明在 \(t > 0\) 时没有场源），于是
+\begin{equation*}\archiveformula{E_{x} (t) = \int_{- \infty}^{0} F (t - \tau) D_{x} (\tau) \mathrm{d} \tau .}\tag{3}\end{equation*}
+由此可见, 在 \(t\) 很大时, \(E_{x}\) 对时间的依赖关系基本上取决于函数 \(F(t)\) 对时间的依赖关系.
+
+对于单色场我们从 (3) 式有:
+\begin{equation*}\archiveformula{\frac{1}{\varepsilon (\omega)} = \int_{0}^{\infty} F (\tau) \mathrm{e}^{\mathrm{i} \omega \tau} \mathrm{d} \tau}\end{equation*}
+
+以及, 反过来,
+\begin{equation*}\archiveformula{F (t) = \int_{- \infty}^{+ \infty} \frac{1}{\varepsilon (\omega)} \mathrm{e}^{- \mathrm{i} \omega t} \frac{\mathrm{d} \omega}{2 \pi}.}\end{equation*}
+为了在 \(t\) 很大时对这个积分进行估值, 我们将积分路径移至 \(\omega\) 的下半平面, 在该处被积函数表达式快速衰减. 为此必须绕过函数 \(1 / \varepsilon (\omega)\) 的所有奇点, 亦即函数 \(\varepsilon (\omega)\) 的零点以及它的分支点. 结果积分基本上正比于 \(\mathrm{e}^{-\mathrm{i}\omega_0t}\), 其中 \(\omega_0\) 为前述奇点中离实轴最近的一个. 这就给出了对扰动的纵向部分问题的解.
+
+对于横向分量我们从 (1) 式有
+\begin{equation*}\archiveformula{\frac{1}{c^{2}} \ddot{D}_{y, z} + k^{2} E_{y, z} = 0.}\end{equation*}
+
+% Source PDF p. 372
+类似的研究给出的结论是, 现在情况下所寻求的频率 \(\omega_0\) 是函数 \(\omega^2\varepsilon (\omega) - c^2 k^2\) 离实轴最近的零点或分支点.

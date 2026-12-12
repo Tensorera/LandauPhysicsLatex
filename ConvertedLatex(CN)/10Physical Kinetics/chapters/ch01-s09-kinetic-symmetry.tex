@@ -1,0 +1,91 @@
+\setcounter{section}{8}\section{动理系数的对称性}\label{sec:9}
+
+% Source PDF p. 38
+对于稍微偏离平衡的系统,热导率和黏度属于控制其弛豫过程的量.这些量称为动理系数\footnote{本书从俄文版译为动理系数,通常称为输运系数.——译者注.},满足昂萨格对称原理\footnote{非平衡热力学中,一般称为唯象系数和昂萨格倒易关系.——译者注.}.这个原理可以一般形式予以确立,无需讨论特殊弛豫机理.然而,在根据动理方程对动理系数的特定计算中,对称原理并不产生强加于方程的求解的任何额外条件.在这种计算中,对称原理的必要条件必然是满足的.查看一下这个如何发生是有益的.
+
+在昂萨格原理的一般表述中(见第五卷, §120), 出现一组描述系统对平衡偏差的量 \(x_{a}\) 和一组与这些是“热力学共轭”的量 \(X_{a} = -\partial S / \partial x_{a}\) (其中 \(S\) 是系统的熵). 对于稍微偏离平衡的系统, 其弛豫过程由确定 \(x_{a}\) 的变率作为 \(X_{a}\) 的线性函数的方程组描述:
+\begin{equation*}\archiveformula{\dot{x}_{a} = - \sum_{b} \gamma_{a b} X_{b},}\tag{9.1}\label{eq:9.1}\end{equation*}
+其中 \(\gamma_{ab}\) 是动理系数. 根据昂萨格原理, 如果 \(x_{a}\) 和 \(x_{b}\) 在时间反演下表现相同, 则有
+\begin{equation*}\archiveformula{\gamma_{a b} = \gamma_{b a}.}\tag{9.2}\label{eq:9.2}\end{equation*}
+
+这时熵的变率给出为二次型：
+\begin{equation*}\archiveformula{\dot{S} = - \sum_{a} X_{a} \dot{x}_{a} = \sum_{a, b} \gamma_{a b} X_{a} X_{b}.}\tag{9.3}\label{eq:9.3}\end{equation*}
+
+这些表达式中的第一个对于确立 \(\dot{x}_{a}\) 和 \(X_{a}\) 之间的对应关系来说通常是方便的.
+
+对于热导率的情况,我们取(介质中任意给定点的)耗散热流矢量的分量 \(q'_{\alpha}\) 作为“速率” \(\dot{x}_{a}\);下标a于是与矢量下标 \(\alpha\) 相同.对应量 \(X_{a}\) 是导数 \(T^{-2}\partial T/\partial x_{a}\) (见第九卷,§88).方程\eqref{eq:9.1}对应于 \(q'_{\alpha}=-\kappa_{\alpha\beta}\partial T/\partial x_{\beta}\),所以动理系数 \(\gamma_{ab}\) 是量 \(T^{2}\kappa_{\alpha\beta}\).按照昂萨格原理,我们应该有 \(\kappa_{\alpha\beta}=\kappa_{\beta\alpha}\).
+
+类似地，对于黏度的情况，我们取黏性动量流张量的分量 \(\sigma'_{\alpha\beta}\) 作为 \(\dot{x}_a\) ；对应的 \(X_a\) 是 \(-V_{\alpha\beta}/T\) （这里下标 \(a\) 与张量下标对 \(\alpha\beta\) 一致）。方程\eqref{eq:9.1}对应于 \(\sigma'_{\alpha\beta} = \eta_{\alpha\beta\gamma\delta} V_{\gamma\delta}\) ，而动理系数是 \(T\eta_{\alpha\beta\gamma\delta}\) 。按照昂萨格原理，我们必须有 \(\eta_{\alpha\beta\gamma\delta} = \eta_{\gamma\delta\alpha\beta}\) 。
+
+在前两节中所考虑的气体的热传导和黏性的问题中，张量 \(\kappa_{\alpha\beta}\) 和 \(\eta_{\alpha\beta\gamma\delta}\) 的对称性已是介质各向同性的必然结果，不论动理方程的解如何。然而，我们将证明这种对称性也会从动理方程的解得出，而不论气体是否各向同性。
+
+对于微弱不均匀气体中的热传导和黏性问题,求解程序是寻求对平衡分布函数的下列形式的校正:
+\begin{equation*}\archiveformula{\chi = \sum_{a} g_{a} (\Gamma) X_{a},}\tag{9.4}\label{eq:9.4}\end{equation*}
+
+% Source PDF p. 39
+对函数 \(g_{a}\) 得到下列形式的方程：
+\begin{equation*}\archiveformula{L_{a} = I (g_{a}).}\tag{9.5}\label{eq:9.5}\end{equation*}
+
+关于量 \(L_{a}\) ，对热传导的情况是矢量的分量
+\begin{equation*}\archiveformula{T [ \varepsilon (\Gamma) - c_{p} T ] v_{a},}\end{equation*}
+而对黏性的情况,则是张量的分量
+\begin{equation*}\archiveformula{- T \left[ m v_{\alpha} v_{\beta} - \frac{\varepsilon (\Gamma)}{c_{v}} \delta_{\alpha \beta} \right]}\end{equation*}
+
+(比较\eqref{eq:6.19}). 方程\eqref{eq:9.5}的解还必须满足下列补充条件：
+\begin{equation*}\archiveformula{\int f_{0} g_{a} \mathrm{d} \Gamma = 0, \quad \int f_{0} g_{a} \varepsilon \mathrm{d} \Gamma = 0, \quad \int f_{0} g_{a} p \mathrm{d} \Gamma = 0.}\end{equation*}
+
+考虑到这些条件, 动理系数 \(\gamma_{ab}\) 可以写成下列积分形式:
+\begin{equation*}\archiveformula{T^{2} \gamma_{a b} = - \int f_{0} L_{a} g_{b} \mathrm{d} \Gamma .}\tag{9.6}\label{eq:9.6}\end{equation*}
+
+于是对称性 \(\gamma_{ab} = \gamma_{ba}\) 的证明归结为要证明下列积分等式：
+\begin{equation*}\archiveformula{\int f_{0} L_{a} g_{b} \mathrm{d} \Gamma = \int f_{0} L_{b} g_{a} \mathrm{d} \Gamma .}\tag{9.7}\label{eq:9.7}\end{equation*}
+
+这个证明根据于线性化算符 I 的“自共轭”性质, 它可得出如下.
+
+让我们考虑积分
+\begin{equation*}\archiveformula{\int f_{0} \varphi I (\psi) \mathrm{d} \Gamma = \int f_{0} f_{01} w^{\prime} \varphi \left(\psi^{\prime} + \psi_{1}^{\prime} - \psi - \psi_{1}\right) \mathrm{d}^{4} \Gamma ,}\end{equation*}
+其中 \(\psi(\Gamma)\) 和 \(\phi(\Gamma)\) 是变量 \(\Gamma\) 的任何两个函数。因为积分是对所有变量 \(\Gamma, \Gamma_1, \Gamma', \Gamma'_1\) 进行的，不管怎样给这些变量重新命名（如在 \hyperref[sec:4]{\S~4} 中所做那样）都不会影响积分的值。我们先作变换 \(\Gamma,\allowbreak \Gamma' \leftrightarrow \Gamma_1,\allowbreak \Gamma'_1\) ，然后在这样所得到的两个形式中，对每一个再作进一步的变换 \(\Gamma,\allowbreak \Gamma_1 \leftrightarrow \Gamma',\allowbreak \Gamma'_1\) 。所有这四个表达式之和给出
+\begin{equation*}\archiveformula{\begin{array}{r l} \int f_{0} \varphi I (\psi) \mathrm{d} \Gamma & = \frac{1}{4} \int f_{0} f_{01} [ w^{\prime} (\varphi + \varphi_{1}) - w (\varphi^{\prime} + \varphi_{1}^{\prime}) ] \times \\ & \times [ (\psi^{\prime} + \psi_{1}^{\prime}) - (\psi + \psi_{1}) ] \mathrm{d}^{4} \Gamma ; \end{array}}\tag{9.8}\label{eq:9.8}\end{equation*}
+
+记号 w 和 \(w'\) 如在\eqref{eq:3.5}中那样。现在让我们考虑一个类似积分；其中 \(\psi(\Gamma)\) 和 \(\varphi(\Gamma)\) 分别由 \(\varphi(\Gamma^{\mathrm{T}})\) 和 \(\psi(\Gamma^{\mathrm{T}})\) 代替 (w 和 \(w'\) 没有变化！)。在这个积分中进行变换 \(\Gamma^{T},\allowbreak \Gamma_{1}^{T},\allowbreak \cdots \to \Gamma,\allowbreak \Gamma_{1},\allowbreak \cdots\) ，并利用细致平衡原理\eqref{eq:2.3}，我们有
+\begin{equation*}\archiveformula{\begin{array}{r l} \int f_{0} \psi^{\mathrm{T}} I (\varphi^{\mathrm{T}}) \mathrm{d} \Gamma & = \frac{1}{4} \int f_{0} f_{01} [ w (\psi + \psi_{1}) - w^{\prime} (\psi^{\prime} + \psi_{1}^{\prime}) ] \times \\ & \times [ (\varphi^{\prime} + \varphi_{1}^{\prime}) - (\varphi + \varphi_{1}) ] \mathrm{d}^{4} \Gamma \end{array}}\tag{9.9}\label{eq:9.9}\end{equation*}
+
+(其中已经应用了 \(f_{0}(\Gamma^{\mathrm{T}})=f_{0}(\Gamma)\) ). 将\eqref{eq:9.8}和\eqref{eq:9.9}中的方括号展开,并对相应项进行比较,我们看到两个积分是相等的. 在进行比较时,必须考虑到么正性关系\eqref{eq:2.9},它给出,例如
+% Source PDF p. 40
+\begin{equation*}\archiveformula{\int f_{0} f_{01} w \left(\psi + \psi_{1}\right) \left(\varphi + \varphi_{1}\right) \mathrm{d}^{4} \Gamma = \int f_{0} f_{01} w^{\prime} \left(\psi + \psi_{1}\right) \left(\varphi + \varphi_{1}\right) \mathrm{d}^{4} \Gamma}\end{equation*}
+
+(这里将关系式\eqref{eq:2.9}应用到对变量 \(\Gamma'\) 和 \(\Gamma'_{1}\) 的积分, 被积表达式中仅有 w 和 \(w'\) 依赖于它们).
+
+因此我们得到等式
+\begin{equation*}\archiveformula{\int f_{0} \varphi I (\psi) \mathrm{d} \Gamma = \int f_{0} \psi^{\mathrm{T}} I (\varphi^{\mathrm{T}}) \mathrm{d} \Gamma .}\tag{9.10}\label{eq:9.10}\end{equation*}
+
+我们注意到,如果细致平衡原理以其简单形式\eqref{eq:2.8}, \(w=w'\) 成立,则\eqref{eq:9.10}简化至算符I的原义自共轭:
+\begin{equation*}\archiveformula{\int f_{0} \varphi I (\psi) \mathrm{d} \Gamma = \int f_{0} \psi I (\varphi) \mathrm{d} \Gamma ,}\tag{9.11}\label{eq:9.11}\end{equation*}
+其中两个积分都包含相同变量 \(\Gamma\) 的函数 \(\varphi\) 和 \(\psi\) （当 \(w = w'\) 时根据表达式\eqref{eq:9.8}这是立即显而易见的）.
+
+回到动理系数,我们在\eqref{eq:9.7}第一个积分中作变换 \(\Gamma\rightarrow\Gamma^{T}\),并注意到
+\begin{equation*}\archiveformula{L_{a} (\boldsymbol{\Gamma}^{\mathrm{T}}) = \pm L_{a} (\boldsymbol{\Gamma}),}\tag{9.12}\label{eq:9.12}\end{equation*}
+
+上面和下面的符号分别与黏度和热导率相对应．我们现在应用关系式\eqref{eq:9.5}和\eqref{eq:9.10}.在\eqref{eq:9.10}中，我们可以用对 \(\Gamma^{\mathrm{T}}\) 积分来代替对 \(\pmb{\Gamma}\) 的积分；这显然并不影响积分值．我们有
+\begin{equation*}\archiveformula{\begin{array}{r l} & {\int f_{0} g_{b} L_{a} \mathrm{d} \Gamma = \pm \int f_{0} g_{b}^{\mathrm{T}} I (g_{a}) \mathrm{d} \Gamma^{\mathrm{T}} =} \\ & {= \pm \int f_{0} g_{a}^{\mathrm{T}} I (g_{b}) \mathrm{d} \Gamma^{\mathrm{T}} = \pm \int f_{0} g_{a}^{\mathrm{T}} L_{b} (\Gamma) \mathrm{d} \Gamma^{\mathrm{T}}.} \end{array}}\end{equation*}
+
+现在在右边作变换 \(\Gamma^{\mathrm{T}}\rightarrow \Gamma\) ，并考虑到\eqref{eq:9.12}，我们就可得到所需求的结果\eqref{eq:9.7}.
+
+动理系数也必须满足从熵增加原理得出的条件；特别是，“对角”系数 \(\gamma_{aa}\) 必须为正。因为动理方程保证了熵增加，当动理系数是由该方程计算出时，自然就必定满足这些条件。
+
+熵增加可用不等式表达为
+\begin{equation*}\archiveformula{- \int \ln f \cdot C (f) \mathrm{d} \Gamma > 0}\end{equation*}
+
+(见 \hyperref[sec:4]{\S~4}). 这里用
+\begin{equation*}\archiveformula{f = f_{0} \left(1 + \frac{\chi}{T}\right), \quad C (f) = \frac{f_{0}}{T} I (\chi)}\end{equation*}
+
+代入,我们有
+\begin{equation*}\archiveformula{- \int \ln f_{0} C (f) \mathrm{d} \Gamma - \frac{1}{T} \int f_{0} \ln \left(1 + \frac{\chi}{T}\right) I (\chi) \mathrm{d} \Gamma > 0.}\end{equation*}
+
+第一个积分恒等于零；在第二个积分中，因为 \(\chi\) 很小， \(\ln (1 + \chi / T) \approx \chi / T\) ，所以我
+
+% Source PDF p. 41
+们求得
+\begin{equation*}\archiveformula{- \int f_{0} \chi I (\chi) \mathrm{d} \Gamma > 0.}\tag{9.13}\label{eq:9.13}\end{equation*}
+
+这个不等式保证了动理系数的必要性质．特别是，当 \(\chi = g_{a}\) 时，它表达了 \(\gamma_{aa}\) 为正的事实.

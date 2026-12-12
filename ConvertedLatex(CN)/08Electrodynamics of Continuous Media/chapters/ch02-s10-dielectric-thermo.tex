@@ -1,0 +1,101 @@
+\setcounter{section}{9}\section{电场内介电体的热力学关系式}\label{sec:10}
+
+% Source PDF p. 76
+对于导体来说并不发生由于电场的存在而使热力学性质改变的问题. 因为导体内部没有电场, 因而它的热力学量的全部变化, 简单地归结为在总能量上加上一项由导体在周围空间内所产生的场能\footnote{我们这里略去了电荷和导体物质的结合能, 这个能量我们将会在 \hyperref[sec:23]{\S~23} 中讨论.}. 这个量一般并不依赖于物体的热力学状态 (特别是温度), 因而, 比如说并不会影响到导体的熵.
+
+相反地, 电场透入到介电体内部时, 对它的热力学性质发生深刻的影响. 要研究这些性质, 首先必须求出介电体内的电场发生无穷小变化时对被热隔绝的介电体所做的功.
+
+必须设想介电体所在的电场是由某些带电的外部导体所产生的, 于是电场的改变可以看成是导体上电荷改变的结果\footnote{我们将要得到的最后表达式只包括介电体内的电场值, 因此与电场的起源无关. 由于这一原因, 当电场不是由带电导体产生, 而是例如由带到介电体内的外电荷或介电体的热释电极化 (参看 \hyperref[sec:13]{\S~13}) 所产生时, 我们无须预先对这些情况做出说明.}. 为简单起见, 我们假设只有一个导体, 它带的电荷为 e, 电势为 \(\varphi\). 于是使导体的电荷增加一个无穷小量 \(\delta e\) 必须做的功等于
+\begin{equation*}\archiveformula{\delta R = \varphi \delta e;}\tag{10.1}\label{eq:10.1}\end{equation*}
+
+这是把电荷 \(\delta e\) 从无穷远处 (该处电势等于零) 移到导体表面并因而通过电势差 \(\varphi\) 时, 电场对电荷 \(\delta e\) 所做的机械功. 我们现在把 \(\delta R\) 变换成用导体周围充满介电体的空间内的场值来表示的形式.
+
+如果 \(D_{n}\) 是电感应强度矢量在导体表面法线方向上的投影 (对介电体来说为外法线, 对导体说为内法线), 那么, 导体上的面电荷密度等于 \(-D_{n}/(4\pi)\), 于是
+\begin{equation*}\archiveformula{e = - \frac{1}{4 \pi} \oint D_{n} \mathrm{d} f = - \frac{1}{4 \pi} \oint \boldsymbol{D} \cdot \mathrm{d} \boldsymbol{f}.}\end{equation*}
+
+注意到在导体的全部表面上电势 \(\varphi\) 为恒定值, 于是我们可以写出
+\begin{equation*}\archiveformula{\delta R = \varphi \delta e = - \frac{1}{4 \pi} \int \varphi \delta D \cdot \mathrm{d} f = - \frac{1}{4 \pi} \int \operatorname{div} (\varphi \delta D) \mathrm{d} V.}\end{equation*}
+
+上式右面的最后一个积分对导体外的全部体积进行. 因为变分后的场和初始场一样满足场方程, 故 \(\operatorname{div} \delta D = 0\), 于是
+\begin{equation*}\archiveformula{\operatorname{div} (\varphi \delta D) = \varphi \operatorname{div} \delta D + \delta D \cdot \operatorname{grad} \varphi = - E \cdot \delta D.}\end{equation*}
+
+因此最后得到以下重要公式:
+\begin{equation*}\archiveformula{\delta R = \int \frac{\boldsymbol{E} \cdot \delta \boldsymbol{D}}{4 \pi} \mathrm{d} V.}\tag{10.2}\label{eq:10.2}\end{equation*}
+
+% Source PDF p. 77
+应强调指出, 这个公式内的积分对全部场进行, 其中也包括真空区域, 假如介电体没有充满导体外的全部空间的话.
+
+对被热隔绝的物体所做的功, 不外乎是熵保持恒定时物体能量的变化. 因此, 在确定物体总能量 (其中也包括电场能) 的无穷小变化的热力学关系式内, 必须添上我们所求得的 \eqref{eq:10.2} 式. 用 \(\mathcal{U}\) 表示这个能量, 于是我们有
+\begin{equation*}\archiveformula{\delta \mathcal{U} = T \delta \mathcal{S} + \frac{1}{4 \pi} \int \boldsymbol{E} \cdot \delta \boldsymbol{D} \mathrm{d} V}\tag{10.3}\label{eq:10.3}\end{equation*}
+
+(T 为温度, S 为物体的熵)\footnote{在 \eqref{eq:10.3} 和 \eqref{eq:10.4} 式中假定了物体的体积为常量. 然而应该注意到, 在电场内, 一般说来, 物体变成不均匀的, 因此体积不再能表征物体的状态.}. 相应地, 对于总自由能 \(F = U - T S\)\footnote{只有当物体内的温度为常量时,研究这个量才有意义.}, 我们得到
+\begin{equation*}\archiveformula{\delta \mathcal{F} = - \mathcal{S} \delta T + \frac{1}{4 \pi} \int \boldsymbol{E} \cdot \delta \boldsymbol{D} \mathrm{d} V.}\tag{10.4}\label{eq:10.4}\end{equation*}
+
+对物体单位体积内的物理量, 也可以写出类似的热力学关系式. 设 \(U, S\) 和 \(\rho\) 分别为物体单位体积的内能、熵和质量. 大家知道, 在给定体积内, 内能的通常热力学关系式 (不存在电场时) 为
+\begin{equation*}\archiveformula{\mathrm{d} U = T \mathrm{d} S + \zeta \mathrm{d} \rho ,}\end{equation*}
+其中 \(\zeta\) 是物质的化学势\footnote{参阅本教程第五卷 §24. 在那里我们采用了单位体积内的粒子数 \(N\) 代替质量密度: \(\rho = Nm\), 其中 \(m\) 是分子的质量; 因此, 单位质量的化学势 \(\zeta\) 与单个粒子的化学势 \(\mu\) 相差一个因子: \(\zeta = \mu / m\).}．如果介电体内存在电场, 则上式必须再添上取自\eqref{eq:10.3}式的被积函数表达式的一项, 即变成
+\begin{equation*}\archiveformula{\mathrm{d} U = T \mathrm{d} S + \zeta \mathrm{d} \rho + \frac{1}{4 \pi} \pmb {E} \cdot \mathrm{d} \pmb {D}.}\tag{10.5}\label{eq:10.5}\end{equation*}
+
+对于介电体单位体积内的自由能: F = U - TS, 相应地得到
+\begin{equation*}\archiveformula{\mathrm{d} F = - S \mathrm{d} T + \zeta \mathrm{d} \rho + \frac{1}{4 \pi} \pmb {E} \cdot \mathrm{d} \pmb {D}.}\tag{10.6}\label{eq:10.6}\end{equation*}
+这里求得的关系式构成了介电体热力学的基础.
+
+我们看到, 量 U 和 F 是分别相对变数 S, \(\rho\), D 和 T, \(\rho\), D 的热力学势. 特别是, 这些热力学势对矢量 D 的分量求微商, 可以得到电场强度
+\begin{equation*}\archiveformula{\boldsymbol{E} = 4 \pi \left(\frac{\partial U}{\partial \boldsymbol{D}}\right)_{S, \rho} = 4 \pi \left(\frac{\partial F}{\partial \boldsymbol{D}}\right)_{T, \rho}.}\tag{10.7}\label{eq:10.7}\end{equation*}
+\archivenote{这里采用同一个字母 \(\rho\) 表示物质质量密度和电荷密度不会引起误会, 因为这两个量永远不会在一起出现.}
+
+% Source PDF p. 78
+在这方面采用自由能更为方便, 因为求它的微商时应当保持温度不变, 然而求内能的微商时要用不大方便的量——熵来表示.
+
+除了 \(U\) 和 \(F\) 外, 引进这样的一些热力学势也是很有用的, 其中的独立变数是矢量 \(\pmb{E}\) 的分量, 而不是矢量 \(\pmb{D}\) 的分量. 这些热力学势是
+\begin{equation*}\archiveformula{\widetilde {U} = U - \frac{\boldsymbol{E} \cdot \boldsymbol{D}}{4 \pi}, \quad \widetilde {F} = F - \frac{\boldsymbol{E} \cdot \boldsymbol{D}}{4 \pi},}\tag{10.8}\label{eq:10.8}\end{equation*}
+
+它们的微分分别为
+\begin{equation*}\archiveformula{\left. \begin{array}{l} \mathrm{d} \widetilde {U} = T \mathrm{d} S + \zeta \mathrm{d} \rho - \frac{1}{4 \pi} \pmb {D} \cdot \mathrm{d} \pmb {E}, \\ \mathrm{d} \widetilde {F} = - S \mathrm{d} T + \zeta \mathrm{d} \rho - \frac{1}{4 \pi} \pmb {D} \cdot \mathrm{d} \pmb {E}. \end{array} \right\}}\tag{10.9}\label{eq:10.9}\end{equation*}
+由此, 我们特别得到
+\begin{equation*}\archiveformula{\pmb {D} = - 4 \pi \left(\frac{\partial \tilde{U}}{\partial \pmb {E}}\right)_{S, \rho} = - 4 \pi \left(\frac{\partial \tilde{F}}{\partial \pmb {E}}\right)_{T, \rho}.}\tag{10.10}\label{eq:10.10}\end{equation*}
+
+我们注意到, 带有 “\textbackslash{}\textasciitilde{}” 符号的字母所表示的热力学量和没有 “\textbackslash{}\textasciitilde{}” 符号的热力学量之间的关系, 正好对应于 \hyperref[sec:5]{\S~5} 内对真空内导体的静电场能量所引进的关系式. 实际上, 和我们在 \hyperref[sec:2]{\S~2} 开头所做的完全相似, 利用介电体体积内的方程 \(\operatorname{div} D = 0\) 和导体表面的边界条件 \(D_{n} = 4\pi \sigma\), 可以对积分 \(\int E \cdot D \mathrm{d} V\) 作以下变换:
+\begin{equation*}\archiveformula{\frac{1}{4 \pi} \int \pmb {E} \cdot \pmb {D} \mathrm{d} V = - \frac{1}{4 \pi} \int \mathrm{grad} \varphi \cdot \pmb {D} \mathrm{d} V = \frac{1}{4 \pi} \sum_{a} \int \varphi_{a} D_{n} \mathrm{d} f = \sum_{a} \varphi_{a} e_{a}.}\tag{10.11}\label{eq:10.11}\end{equation*}
+
+因此, 比如说, 得到内能为
+\begin{equation*}\archiveformula{\widetilde {\mathcal{U}} = \mathcal{U} - \int \frac{\boldsymbol{E} \cdot \boldsymbol{D}}{4 \pi} \mathrm{d} V = \mathcal{U} - \sum_{a} \varphi_{a} e_{a},}\tag{10.12}\label{eq:10.12}\end{equation*}
+
+这和 \eqref{eq:5.5} 式的定义完全一致.
+
+把用导体的电荷和电势 (场源) 所表示的这些量的无穷小变化公式加以比较, 也是很有益的. 例如, 自由能的变分 (在给定温度下), 我们有
+\begin{equation*}\archiveformula{(\delta \mathcal{F})_{T} = \delta R = \sum_{a} \varphi_{a} \delta e_{a}.}\tag{10.13}\label{eq:10.13}\end{equation*}
+而 \(\widetilde{\mathcal{F}}\) 的变分则为
+\begin{equation*}\archiveformula{(\delta \widetilde {\mathcal{F}})_{T} = (\delta \mathcal{F})_{T} - \delta \sum_{a} \varphi_{a} e_{a} = - \sum_{a} e_{a} \delta \varphi_{a}.}\tag{10.14}\label{eq:10.14}\end{equation*}
+
+% Source PDF p. 79
+可以说, 没有 “\textbackslash{}\textasciitilde{}” 符号的量是对于导体电荷而言的热力学势, 而带有 “\textbackslash{}\textasciitilde{}” 符号的量是对于导体电势而言的热力学势.
+
+由热力学可知, 各种不同的热力学势都具有一种性质, 即在热平衡状态下, 它们对物体状态的各种变化均为极小值. 在表述电场内的这些平衡条件时, 必须指明, 是研究导体的电荷不变还是电势不变 (场源) 时的状态变化. 例如, 在平衡状态下, 相对于导体的温度以及电荷或电势不变时所发生的状态变化, \(\mathcal{F}\) 或 \(\widetilde{\mathcal{F}}\) 分别具有极小值 (物体的熵不变时, 对 \(\mathcal{U}\) 和 \(\widetilde{\mathcal{U}}\) 的同样结论也正确).
+
+如果物体内可能发生与电场没有直接关系的某种过程 (例如, 化学反应), 那么, 对于这些过程而言的平衡条件是: 当物体的密度、温度和电感应强度 D 不变时 F 为极小值; 或当密度、温度和电场强度 E 不变时 \(\widetilde{F}\) 为极小值.
+
+到此为止, 关于 D 对 E 的依赖关系, 我们并没有作任何假设, 因此, 不论这种依赖关系的特征如何, 所得到的热力学关系式都是适用的. 现在把它们应用到具有线性关系 \(D = \varepsilon E\) 的各向同性的介电体上. 在这种情况下, 对关系式 \eqref{eq:10.5} 和 \eqref{eq:10.6} 进行积分, 得到
+\begin{equation*}\archiveformula{U = U_{0} (S, \rho) + \frac{D^{2}}{8 \pi \varepsilon}, \quad F = F_{0} (T, \rho) + \frac{D^{2}}{8 \pi \varepsilon},}\tag{10.15}\label{eq:10.15}\end{equation*}
+式中 \(U_{0}\) 和 \(F_{0}\) 是没有电场时的介电体的相应量. 由此可见, 在现在的情况下, 量
+\begin{equation*}\archiveformula{\frac{D^{2}}{8 \pi \varepsilon} = \frac{\varepsilon E^{2}}{8 \pi} = \frac{E D}{8 \pi}}\tag{10.16}\label{eq:10.16}\end{equation*}
+是由于电场存在而引起的介电体单位体积内的内能变化 (保持熵和密度固定) 或自由能的变化 (保持温度和密度固定).
+
+对热力学势 \(\widetilde{U}\) 和 \(\widetilde{F}\) 也得到类似的关系式：
+\begin{equation*}\archiveformula{\widetilde {U} = U_{0} (S, \rho) - \frac{\varepsilon E^{2}}{8 \pi}, \quad \widetilde {F} = F_{0} (T, \rho) - \frac{\varepsilon E^{2}}{8 \pi}.}\tag{10.17}\label{eq:10.17}\end{equation*}
+
+我们看到, 在这种情况下, 差值 \(U - U_0\) 和 \(\widetilde{U} - U_0\) 之间只有正负号之差, 如同真空中的电场出现的情况一样 (\hyperref[sec:5]{\S~5}). 但是, 在介电介质内, 只在 \(\pmb{D}\) 和 \(\pmb{E}\) 间存在线性关系时, 这种简单的关系式才是正确的.
+
+为以后参考起见, 我们写出物质的熵密度 \(S\) 和化学势 \(\zeta\) 的公式, 从 \eqref{eq:10.15} 式得到的这些公式为:
+\begin{equation*}\archiveformula{\begin{array}{c} S = - \left(\frac{\partial F}{\partial T}\right)_{\rho , D} = S_{0} (T, \rho) + \frac{D^{2}}{8 \pi \varepsilon^{2}} \left(\frac{\partial \varepsilon}{\partial T}\right)_{\rho} \\ = S_{0} (T, \rho) + \frac{E^{2}}{8 \pi} \left(\frac{\partial \varepsilon}{\partial T}\right)_{\rho}, \end{array}}\tag{10.18}\label{eq:10.18}\end{equation*}
+\begin{equation*}\archiveformula{\zeta = \left(\frac{\partial F}{\partial \rho}\right)_{T, D} = \zeta_{0} (T, \rho) - \frac{E^{2}}{8 \pi} \left(\frac{\partial \varepsilon}{\partial \rho}\right)_{T}.}\tag{10.19}\label{eq:10.19}\end{equation*}
+
+% Source PDF p. 80
+不言而喻, 只在介电体内部这两个量才不为零.
+
+将 \eqref{eq:10.15} 式对全空间积分, 就得到总自由能. 由于 \eqref{eq:10.11} 式我们有
+\begin{equation*}\archiveformula{\mathcal{F} - \mathcal{F}_{0} = \int \frac{\boldsymbol{E} \cdot \boldsymbol{D}}{8 \pi} \mathrm{d} V = \frac{1}{2} \sum_{a} e_{a} \varphi_{a}.}\tag{10.20}\label{eq:10.20}\end{equation*}
+
+此式最右端的表达式在形式上和真空内的导体静电场能量公式相同. 从导体的电荷发生无穷小变化时的自由能变分 \(\delta \mathcal{F}\) \eqref{eq:10.13} 出发, 也可以直接得到这一结果. 在现在的情况下, \(D\) 和 \(E\) 为线性关系, 于是全部场方程以及其边界条件也都是线性的. 因此, 导体的电势应为导体电荷的线性函数 (如同真空内的场一样), 对等式 \eqref{eq:10.13} 进行积分, 就得到 \eqref{eq:10.20} 式.
+
+这里我们强调, 在这些讨论中完全没有假设介电体充满导体外的全部空间. 如果是后一种情况, 那么利用 \hyperref[sec:7]{\S~7} 末所得到的结果, 还可以更进一步证明以下论断: 当导体的电荷不变时, 由于介电体的出现, 导体的电势和场能, 与真空内场的这些量比较, 都减小为原来的 \(1 / \varepsilon\). 如果导体的电势保持不变, 则电场能量和导体的电荷都增大为原来的 \(\varepsilon\) 倍.

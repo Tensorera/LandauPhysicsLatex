@@ -1,0 +1,73 @@
+## 题面
+
+> [中文第 5 卷 · §116 · 第 1 题 · 原书 PDF 第 327 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch12-ex-s116-problems.tex) / [英文第 5 卷 · §116 · 第 1 题 · 原书 PDF 第 371 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch12-ex-s116-problems.tex)
+
+确定均匀、经典的稀薄气体的密度关联函数按平均粒子数密度 $N/V$ 展开时的一次项。设两个粒子之间的相互作用能为 $U(r)$，其中 $r$ 为粒子间距。温度 $T$ 以能量为单位，即取 $k_{\mathrm B}=1$。
+
+## 解答
+
+### 解题思路
+
+把密度关联写成两粒子分布相对于均匀独立分布的偏差。密度趋于零时，固定一对粒子后，第三个粒子进入其相互作用范围的概率随密度减小，因此领先阶只需保留这一对的玻尔兹曼权重。
+
+### 两粒子分布与密度关联
+
+设 $\bar n=N/V$，$\hat n(\mathbf r)=\sum_i\delta^{(3)}(\mathbf r-\mathbf r_i)$ 为微观粒子数密度，$\Delta n(\mathbf r)=\hat n(\mathbf r)-\bar n$。定义归一化的两粒子分布 $g_2(r)$，使不同粒子对的密度为 $\bar n^2 g_2(r)$。在密度乘积中，把同一粒子与自身配对的项单独取出，便有
+
+$$
+\left\langle\Delta n(\mathbf r)\Delta n(\mathbf 0)\right\rangle
+=\bar n\,\delta^{(3)}(\mathbf r)+\bar n^2[g_2(r)-1].
+$$
+
+因此，按本节的归一化，去掉自关联后的函数为 $\nu(r)=\bar n[g_2(r)-1]$。
+
+固定两个粒子后，它们的相互作用给出权重 $\exp[-U(r)/T]$。其余粒子的构型积分中，与这两个固定粒子无关的部分在归一化时相消。第一项会改变这对粒子的相对权重的修正，至少涉及另外一个粒子，因而在通常的短程相互作用低密度展开中多带一阶 $\bar n$。在热力学极限下于是有
+
+$$
+g_2(r)=e^{-U(r)/T}+O(\bar n),
+\qquad
+\boxed{\nu(r)=\bar n\bigl[e^{-U(r)/T}-1\bigr]+O(\bar n^2).}
+$$
+
+这里展开的是密度。即使 $|U(r)|/T$ 较大，粒子对的玻尔兹曼因子仍应保留原形式。例如在硬核内部，$g_2(r)=0$，故 $\nu(r)=-\bar n$。
+
+### 由关联函数求领先阶能量修正
+
+经典粒子的动能部分仍等于理想气体的能量 $E_{\mathrm{id}}$。相互作用能是所有无序粒子对的势能之和，所以在均匀气体中
+
+$$
+E-E_{\mathrm{id}}
+=\frac{\bar n^2V}{2}\int U(r)g_2(r)\,\mathrm d^3r
+\simeq \frac{N^2}{2V}\int U(r)e^{-U(r)/T}\,\mathrm d^3r.
+$$
+
+前面的 $1/2$ 用于消除对同一粒子对的重复计数。也可从第二维里项检验这一系数和符号。令 $\beta=1/T$，该项给出
+
+$$
+\beta(F-F_{\mathrm{id}})
+\simeq -\frac{N^2}{2V}\int \bigl(e^{-\beta U(r)}-1\bigr)\,\mathrm d^3r.
+$$
+
+在固定 $N,V$ 下对 $\beta$ 求导，便得到上面的能量修正。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. We start from formula (79.2). In the first approximation, we can assume that all particles except for two specified ones are far apart and their interaction is negligible, so that the integration gives $V^{N-2}$ . To the same accuracy, $F = F_{id}$ . The result is
+
+$$
+\nu (r) = \bar {n} [ e ^ {- U (r) / T} - 1 ],
+$$
+
+where $U(r)$ is the interaction energy for two gas particles.
+
+It may be noted that substituting this expression in (79.1) gives as the energy of the gas
+
+$$
+\begin{array}{r l} E & = E _ {\mathrm{ld}} + \frac {N ^ {2}}{2 V ^ {2}} V \int U \left(1 + \frac {\nu}{\bar {n}}\right) \mathrm{d} V \\ & = E _ {\mathrm{ld}} + \frac {N ^ {2}}{2 V} \int U e ^ {- U / T} \mathrm{d} V. \end{array}
+$$
+
+This result is, of course, in agreement with formulae (74.4) and (74.5) for the free energy of a slightly non-ideal gas.
+
+---

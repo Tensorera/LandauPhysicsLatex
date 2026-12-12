@@ -1,0 +1,87 @@
+\setcounter{section}{43}\section{洛伦兹等离体}\label{sec:44}
+
+% Source PDF p. 176
+在计算等离体中对动理系数的电子贡献时,一般必须考虑到 ei 和 ee 两类碰撞.然而,如果离子电荷充分大,ei 碰撞的影响可能占优势.的确,ee 碰撞截面正比于 \((e^{2})^{2}\),而这种碰撞的频率 \(\nu_{ee}\) 还正比于电子密度 \(N_{e}\);类似地,ei 碰撞的频率正比于 \((ze^{2})^{2}N_{i}=e^{4}zN_{e}\),所以如果 z>>1 则有 \(\nu_{ei}>>\nu_{ee}\).一个等离体,当其中的 ee 碰撞与 ei 碰撞比较起来可以忽略时,称为洛伦兹等离体.虽然这不是一个很现实的情况,但就方法论上来说以及就对其他系统的可能应用\footnote{例如,一个弱电离气体,其中 ei 碰撞由电子与中性原子之间的碰撞所代替.}来说,这都是令人感兴趣的.
+
+因为离子速率远小于电子速率, 一级近似下可以忽略离子速率, 即可认为离子是静止的, 而且具有给定分布. 关于外电场中等离体行为的问题, 有一从尤方向——电场 E 的方向. 如果电子分布函数仅略不同于平衡形式, \(f = f_{0}(p) + \delta f\), 小校正项 \(\delta f\) 对电场是线性的, 即, 具有形式 \(\delta f = p \cdot Eg(p)\). 这些条件下的电子离子碰撞积分, 与 \hyperref[sec:11]{\S~11} 关于轻气体在重气体中扩散问题给出的碰撞积分形式上相同:
+\begin{equation*}\archiveformula{C (f) = - \nu_{\mathrm{ei}} (v) \delta f,}\tag{44.1}\label{eq:44.1}\end{equation*}
+
+带有与速率有关的有效碰撞频率：
+\begin{equation*}\archiveformula{\nu_{\mathrm{ei}} (v) = N_{\mathrm{i}} v \sigma_{\mathrm{t}}^{(\mathrm{ei})},}\tag{44.2}\label{eq:44.2}\end{equation*}
+而 \(\sigma_{\mathrm{t}}^{(\mathrm{ei})}\) 是电子被离子散射的输运截面. 用\eqref{eq:41.7}给出的 \(\sigma_{\mathrm{t}}^{(\mathrm{ei})}\) 和 \(zN_{\mathrm{i}} = N_{\mathrm{e}}\) ，我们求得
+\begin{equation*}\archiveformula{\nu_{\mathrm{ei}} (v) = \frac{4 \pi z e^{4} N_{\mathrm{e}} L}{m^{2} v^{3}}.}\tag{44.3}\label{eq:44.3}\end{equation*}
+
+本节余下部分我们将简单地写为 \(\nu(v)\) ，省略下标 ei.
+
+现在让我们来计算, 空间均匀 (波矢 \(k = 0\) ) 但周期性变化 ( \(\propto e^{-i\omega t}\) ) 的电场中, 洛伦兹等离体的电容率. 对平衡分布的校正 \(\delta f\) 以同样方式依赖于时间, 关于它的动理方程是
+\begin{equation*}\archiveformula{- \mathrm{i} \omega \delta f - e E \cdot \frac{\partial f_{0}}{\partial p} + \nu (v) \delta f = 0.}\tag{44.4}\label{eq:44.4}\end{equation*}
+
+还注意到 \(\partial f_0 / \partial p = -\pmb{v}f_0 / T\) ，由此我们求得
+\begin{equation*}\archiveformula{\delta f = - \frac{e}{T} \boldsymbol{E} \cdot \boldsymbol{v} \frac{f_{0}}{\nu (v) - i \omega}.}\tag{44.5}\label{eq:44.5}\end{equation*}
+
+电容率借助于关系式\eqref{eq:29.4}: \(-i\omega P = j\), 或者
+% Source PDF p. 177
+\begin{equation*}\archiveformula{- \mathrm{i} \omega \frac{\varepsilon - 1}{4 \pi} E = - e \int \pmb {v} \delta f \mathrm{d}^{3} p}\tag{44.6}\label{eq:44.6}\end{equation*}
+
+予以确定. 用\eqref{eq:44.5}代入并对 \(\pmb{v}\) 的方向平均（按 \(\langle v_{\alpha}v_{\beta}\rangle = \frac{1}{3}\delta_{\alpha \beta}v^2\) ），我们得到
+\begin{equation*}\archiveformula{\varepsilon (\omega) = 1 - \frac{4 \pi e^{2}}{3 \omega T} \int \frac{v^{2} f_{0} \mathrm{d}^{3} p}{\omega + \mathrm{i} \nu (v)}.}\tag{44.7}\label{eq:44.7}\end{equation*}
+
+在极限 \(\omega >>\nu^{①}\), 这个公式给出
+\begin{equation*}\archiveformula{\varepsilon (\omega) = 1 - \frac{4 \pi e^{2} N_{\mathrm{e}}}{m \omega^{2}} + \mathrm{i} \frac{4 \pi e^{2} N_{\mathrm{e}}}{3 \omega^{3} T} \left\langle v^{2} \nu (v) \right\rangle ,}\tag{44.8}\label{eq:44.8}\end{equation*}
+其中 \(\langle \rangle\) 是对电子的麦克斯韦分布求平均. 用\eqref{eq:44.3}的 \(\nu(v)\) 来计算平均值, 我们得到
+\begin{equation*}\archiveformula{\varepsilon (\omega) = 1 - \frac{\Omega_{e}^{2}}{\omega^{2}} + i \frac{4 \sqrt{2 \pi}}{3} \frac{z e^{4} L N_{e}}{T^{3 / 2} m^{1 / 2}} \frac{\Omega_{e}^{2}}{\omega^{3}} (\omega > > \nu).}\tag{44.9}\label{eq:44.9}\end{equation*}
+
+然而，这个公式的有效范围还有一个上限，由碰撞积分中使对数近似适用的一般条件\eqref{eq:41.14}给出， \(\omega<<v_{Te}/a_{e}=\Omega_{e}\) （频率必须远小于电子等离体频率）\footnote{对 \(\omega >>\Omega_{e}\) 时 \(\varepsilon''\) 的计算在 \hyperref[sec:48]{\S~48} 中讨论.}.
+
+公式\eqref{eq:44.9}具有特殊意义,因为它对任何(不仅大)z的值都是有效的.当 \(\omega>>\nu\) 时,碰撞仅引起小校正,因而ei和ee碰撞可以各自单独地处理.不存在离子时,均匀电场仅会引起电子整体的位移,这种系统中的碰撞不能引起耗散(由电容率的虚部 \(\varepsilon''\) 表示),在这些条件下,耗散仅归因于\eqref{eq:44.9}中考虑到的ei碰撞.
+
+在相反的极限情况, 当 \(\omega \ll \nu\) 时, 电容率是
+\begin{equation*}\archiveformula{\varepsilon = \mathrm{i} \frac{4 \pi \sigma}{\omega}, \quad \sigma = \frac{e^{2} N_{\mathrm{e}}}{3 T} \left\langle \frac{v^{2}}{\nu (v)} \right\rangle .}\tag{44.10}\label{eq:44.10}\end{equation*}
+
+这个极限表达式中的量 \(\sigma\) 是等离体的静电导率(见第八卷，§58).用\eqref{eq:44.3}的 \(\nu\) ，计算给出
+\begin{equation*}\archiveformula{\sigma = \frac{4 \sqrt{2}}{\pi^{3 / 2}} \frac{T^{3 / 2}}{z e^{2} L m^{1 / 2}}.}\tag{44.11}\label{eq:44.11}\end{equation*}
+
+当然,通过用\eqref{eq:44.5}的 \(\delta f\) (带有 \(\omega=0\) ) 直接计算电流密度
+\begin{equation*}\archiveformula{\boldsymbol{j} = - e \int \boldsymbol{v} \delta f d^{3} p}\end{equation*}
+
+也会得到同样结果.
+
+我们还将计算洛伦兹等离体的其他动理系数, 它们与恒定 \((\omega=0)\) 电场和温度梯度下等离体的行为有关. 让我们首先回想一下这些系数的定义(见第八卷,
+
+\archivenote{① 符号 \(\nu\) (不带自变量) 表示 \(v = v_{T}\) 时 \(\nu(v)\) 的值. 在现在的情况, \(\nu = 4\pi ze^{4}N_{e}L / (m^{1/2}T_{e}^{3/2})\).}
+
+% Source PDF p. 178
+\hyperref[sec:25]{\S~25}).
+
+大家知道, 热平衡的条件要求在整个介质内, 不仅温度是恒定的, 而且 \(\mu + U\) 也是恒定的, 其中 \(\mu\) 是粒子的化学势, 而 \(U\) 是外场中粒子的能量. 在目前情况下, 我们考虑的是对于电子的平衡, 所以 \(\mu\) 应理解为电子化学势, 而 \(U = -e\varphi\), 其中 \(\varphi\) 是电场势. 因此, 电流 \(j\) 和耗散能流 \(q'\) 仅当 \(T = \text{const}\) 和 \(\mu - e\varphi = \text{const}\), 即 \(\nabla T = 0, \nabla \mu + eE = 0\) 时, 才同时为零. 关于满足所述条件的 \(j\) 和 \(q'\) 的表达式写出如下:
+\begin{equation*}\archiveformula{E + \frac{1}{e} \nabla \mu = \frac{1}{\sigma} j + \alpha \nabla T,}\tag{44.12}\label{eq:44.12}\end{equation*}
+\begin{equation*}\archiveformula{\boldsymbol{q}^{\prime} = \boldsymbol{q} - \left(\varphi - \frac{\mu}{e}\right) \boldsymbol{j} = \alpha T \boldsymbol{j} - \kappa \nabla T.}\tag{44.13}\label{eq:44.13}\end{equation*}
+这里 \(\sigma\) 是介质的电导率, \(\kappa\) 是热导率, \(\alpha\) 是温差电系数; \eqref{eq:44.12} 中 \(\nabla T\) 前的系数与 \eqref{eq:44.13} 中 \(j\) 前的系数之间的关系是根据昂萨格原理得出的. 量 \((\varphi - \mu / e) j\) (从总能流减去的部分) 是运流能流密度\footnote{关系式\eqref{eq:44.12}和\eqref{eq:44.13}在第八卷，§25中是用不同记号写出的，其中用 \(\varphi\) 和 \(E\) 代表这里的 \(\varphi - \mu / e\) 和 \(E + \nabla \mu / e\). 在唯象方法中该定义是允许的. 但在动理学理论中是不适当的, 其中 \(-eE\) 必须理解为作用于电子的力.}.
+
+为计算动理系数,我们从动理方程
+\begin{equation*}\archiveformula{- e \boldsymbol{E} \cdot \frac{\partial f_{0}}{\partial \boldsymbol{p}} + \boldsymbol{v} \cdot \frac{\partial f_{0}}{\partial \boldsymbol{r}} = - \nu (v) \delta f}\tag{44.14}\label{eq:44.14}\end{equation*}
+
+出发. 用形式为\footnote{用相同字母 \(\varepsilon\) 来表示电容率和电子能量 \(\frac{1}{2} mv^2\) 两者，不会引起任何误解.}
+\begin{equation*}\archiveformula{f_{0} = \exp \left(\frac{\mu - \varepsilon}{T}\right)}\tag{44.15}\label{eq:44.15}\end{equation*}
+的平衡分布代入,我们求得
+\begin{equation*}\archiveformula{\delta f = - \frac{f_{0}}{T \nu (v)} (e E + \nabla \mu) \cdot \boldsymbol{v} + f_{0} \frac{\mu - \varepsilon}{T^{2} \nu (v)} \boldsymbol{v} \cdot \nabla T.}\tag{44.16}\label{eq:44.16}\end{equation*}
+
+温差电系数是在 \(E + \frac{1}{e}\nabla \mu = 0\) 条件下，由方程 \(\pmb {j} = -\alpha \sigma \nabla T\) 中的系数计算.我们写出
+\begin{equation*}\archiveformula{\boldsymbol{j} = - e \int \boldsymbol{v} \delta f \mathrm{d}^{3} p = - \frac{e}{T^{2}} \int f_{0} \frac{\mu - \varepsilon}{\nu (v)} \boldsymbol{v} (\boldsymbol{v} \cdot \nabla T) \mathrm{d}^{3} p,}\end{equation*}
+
+在对 \(\pmb{v}\) 的方向平均后求得
+\begin{equation*}\archiveformula{\alpha = \frac{N_{e} e}{3 \sigma T^{2}} \left\langle \frac{v^{2} (\mu - \varepsilon)}{\nu (v)} \right\rangle = \frac{1}{e T} \left\{\mu - \frac{\left\langle v^{2} \varepsilon / \nu (v) \right\rangle}{\left\langle v^{2} / \nu (v) \right\rangle} \right\}.}\tag{44.17}\label{eq:44.17}\end{equation*}
+
+% Source PDF p. 179
+用\eqref{eq:44.3}的 \(\nu(v)\) 计算给出①
+\begin{equation*}\archiveformula{\alpha = \frac{1}{e} \left(\frac{\mu}{T} - 4\right).}\tag{44.18}\label{eq:44.18}\end{equation*}
+为计算热导率,我们注意到对 j=0, 必须有 \(E + \nabla\mu/e = \alpha \nabla T\). 将这个值代入 \eqref{eq:44.16}, 同时用 \eqref{eq:44.18} 的 \(\alpha\), 给出
+\begin{equation*}\archiveformula{\delta f = \frac{f}{T \nu (v)} \left(4 - \frac{\varepsilon}{T}\right) \boldsymbol{v} \cdot \nabla T.}\end{equation*}
+
+用这个函数来计算能流
+\begin{equation*}\archiveformula{\boldsymbol{q} = \int \boldsymbol{v} \varepsilon \delta f d^{3} p,}\end{equation*}
+
+得到
+\begin{equation*}\archiveformula{\kappa = \frac{N_{\mathrm{e}}}{3 T^{2}} \left\langle \frac{v^{2} \varepsilon (4 T - \varepsilon)}{\nu (v)} \right\rangle ,}\tag{44.19}\label{eq:44.19}\end{equation*}
+和最后
+\begin{equation*}\archiveformula{\kappa = \frac{16 \sqrt{2}}{\pi^{3 / 2}} \frac{T^{5 / 2}}{z e^{4} L m^{1 / 2}}.}\tag{44.20}\label{eq:44.20}\end{equation*}

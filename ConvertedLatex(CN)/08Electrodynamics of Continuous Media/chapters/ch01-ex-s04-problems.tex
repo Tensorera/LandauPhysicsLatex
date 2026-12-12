@@ -1,0 +1,164 @@
+\archiveproblems{习题}
+
+% Source PDF p. 49
+1. 试确定用柱坐标表示的带电圆盘 (半径为 \(a\) ) 电场的表达式, 并求出圆盘上的电荷分布.
+
+\noindent \textbf{解：}通过在公式 \eqref{eq:4.16} 中取极限 \(c \to 0, z \to 0\) ，并按照 \eqref{eq:4.3} 式令比值 \(z / c = \sqrt{1 - r^2 / a^2}\) （其中 \(r^2 = x^2 + y^2\) ）即可得到电荷分布。由此得出
+\begin{equation*}\archiveformula{\sigma = \frac{\pmb {e}}{4 \pi a^{2}} \left(1 - \frac{r^{2}}{a^{2}}\right)^{- 1 / 2}.}\end{equation*}
+
+\archivenote{① 球和圆柱体的这些值, 当然和 \hyperref[sec:3]{\S~3} 中习题 1 和 2 所得到的结果是一致的.}
+
+% Source PDF p. 50
+整个空间内的电势由 \eqref{eq:4.19} 式 (其中令 \(c = 0\) ) 确定, 将 \(\xi\) 用 \(r\) 和 \(z\) 来表示并借助 \eqref{eq:4.1} 式 (其中令 \(c = 0, u = \xi, a = b\) ), 得到
+\begin{equation*}\archiveformula{\varphi = \frac{e}{a} \arctan \left\{\frac{2 a^{2}}{r^{2} + z^{2} - a^{2} + [ (r^{2} + z^{2} - a^{2})^{2} + 4 a^{2} z^{2} ]^{1 / 2}} \right\}^{1 / 2}.}\end{equation*}
+
+在圆盘边缘附近, 我们根据 \(z = \rho \sin \theta,\allowbreak r = a - \rho \cos \theta (\rho \ll a)\) (\hyperref[fig:10]{图10}) 引进坐标 \(\rho\) 和 \(\theta\) 代替 \(r\) 和 \(z\), 求得
+\begin{equation*}\archiveformula{\varphi \approx \frac{e}{a} \left(\frac{\pi}{2} - \sqrt{\frac{2 \rho}{a}} \sin \frac{\theta}{2}\right),}\end{equation*}
+
+这与 \hyperref[sec:3]{\S~3} 的习题 3 的普遍结果一致.
+
+\phantomsection\label{fig:10}\archiveimage{0.275}{p0050-0712.jpg}\archivecaption{\hyperref[fig:10]{图10}}
+
+2. 试确定带电椭球的电四极矩.
+
+\noindent \textbf{解:} 带电导体的四极矩张量定义为 \(D_{ik}=e(3\overline{x_{i}x_{k}}-\overline{r^{2}}\delta_{ik})\) ，其中 e 为它的总电荷，而横线表示按以下规律
+\begin{equation*}\archiveformula{\overline{{{{x_{i} x_{k}}}}} = \frac{1}{e} \oint x_{i} x_{k} \sigma \mathrm{d} f}\end{equation*}
+
+求得的平均值. 显然, 椭球轴同时是张量 \(D_{ik}\) 的主轴. 利用 \eqref{eq:4.16} 式表示 \(\sigma\), 并利用表达式
+\begin{equation*}\archiveformula{\mathrm{d} f = \frac{\mathrm{d} x \mathrm{d} y}{\nu_{z}} = \frac{\mathrm{d} x \mathrm{d} y}{z / c^{2}} \left(\frac{x^{2}}{a^{4}} + \frac{y^{2}}{b^{4}} + \frac{z^{2}}{c^{4}}\right)^{1 / 2}}\end{equation*}
+
+(其中 \(\nu\) 为椭球表面法线方向的单位矢量) 表示椭球表面面元, 我们得到
+\begin{equation*}\archiveformula{\overline{{z^{2}}} = \frac{c}{4 \pi a b} \int z \mathrm{d} x \mathrm{d} y = \frac{c^{2}}{3}}\end{equation*}
+
+(对 \(\mathrm{d}x\mathrm{d}y\) 的积分在被 \(xy\) 平面所切割出的椭球截面上进行两次). 因而
+\begin{equation*}\archiveformula{D_{x x} = \frac{e}{3} (2 a^{2} - b^{2} - c^{2}), \quad D_{y y} = \frac{e}{3} (2 b^{2} - a^{2} - c^{2}), \quad D_{z z} = \frac{e}{3} (2 c^{2} - a^{2} - b^{2}).}\end{equation*}
+
+% Source PDF p. 51
+3. 试求均匀外电场内未带电椭球表面上的电荷分布.
+
+\noindent \textbf{解:} 根据 \eqref{eq:1.9} 式, 我们有
+\begin{equation*}\archiveformula{\sigma = - \frac{1}{4 \pi} \frac{\partial \varphi}{\partial n} \Big |_{\xi = 0} = - \left(\frac{1}{4 \pi h_{1}} - \frac{\partial \varphi}{\partial \xi}\right)_{\xi = 0}}\end{equation*}
+
+(按照 \eqref{eq:4.5} 式, 沿椭球表面法线方向的长度元为 \(h_1 \mathrm{d}\xi\) ). 借助 \eqref{eq:4.24} 式, 并考虑到
+\begin{equation*}\archiveformula{\nu_{x} = \frac{1}{h_{1}} \frac{\partial x}{\partial \xi} \bigg |_{\xi = 0} = \frac{x}{2 a^{2} h_{1}} \bigg |_{\xi = 0},}\end{equation*}
+
+当外电场在椭球的 \(x\) 轴方向时, 我们得到
+\begin{equation*}\archiveformula{\sigma = \mathfrak{C} \frac{\nu_{x}}{4 \pi n^{(x)}}.}\end{equation*}
+
+当外电场相对于椭球的 \(x, y, z\) 轴取任意方向时，
+\begin{equation*}\archiveformula{\sigma = \frac{1}{4 \pi} \nu_{i} n_{i k}^{- 1} \mathfrak{C}_{k} = \frac{1}{4 \pi} \left[ \frac{\nu_{x}}{n^{(x)}} \mathfrak{C}_{x} + \frac{\nu_{y}}{n^{(y)}} \mathfrak{C}_{y} + \frac{\nu_{z}}{n^{(z)}} \mathfrak{C}_{z} \right].}\end{equation*}
+
+4. 试求均匀外电场内与场平行的未带电导体圆盘 (半径为 \(a\) ) 上的电荷分布①, 并确定圆盘的偶极矩.
+
+\noindent \textbf{解:} 我们把圆盘看作短半轴 c 趋近于零的旋转椭球的极限情况. 这时按照 \eqref{eq:4.34} 式得出的以下规律
+\begin{equation*}\archiveformula{n^{(z)} = 1 - \frac{\pi c}{2 a}, \quad n^{(x)} = n^{(y)} = \frac{\pi c}{4 a}}\end{equation*}
+
+沿该轴 \((z\) 轴) 的退极化系数趋于 1, 而沿 \(x\) 轴和 \(y\) 轴的退极化系数趋于零. 旋转椭球面法线方向的单位矢量的分量 \(\nu_{x}\) 按规律
+\begin{equation*}\archiveformula{\nu_{x} = \frac{x}{a^{2}} \left(\frac{x^{2} + y^{2}}{a^{4}} + \frac{z^{2}}{c^{4}}\right)^{- 1 / 2} \rightarrow \frac{x c^{2}}{a^{2} z} = \frac{x c}{a^{2}} \left(1 - \frac{x^{2} + y^{2}}{a^{2}}\right)^{- 1 / 2}}\end{equation*}
+
+趋于零. 因此, 电荷密度为
+\begin{equation*}\archiveformula{\sigma = \mathfrak{C} \frac{\nu_{x}}{4 \pi n^{(x)}} = \mathfrak{C} \frac{\rho \cos \varphi}{\pi^{2} \sqrt{a^{2} - p^{2}}},}\end{equation*}
+式中 \(\rho,\varphi\) 为圆盘平面内的极坐标.
+
+圆盘的电偶极矩由公式 \eqref{eq:4.26} 确定, 等于
+\begin{equation*}\archiveformula{\mathcal{P} = \frac{4 a^{3}}{3 \pi} \mathfrak{C}.}\end{equation*}
+
+① 对于垂直于电场放置的圆盘, 这个问题相当平庸; 在整个空间内场仍然保持均匀, 而在圆盘两侧感生出电荷 \(\sigma = \pm \mathfrak{C}/(4\pi)\).
+
+% Source PDF p. 52
+我们注意到, 它与 \(a^3\) 而不是与圆盘的“体积” \(a^2 c\) 成正比.
+
+5. 试确定未带电旋转椭球导体外的电势, 椭球的对称轴与均匀外场平行.
+
+\noindent \textbf{解:} 对于长旋转椭球 \((a > b = c,\) 场 C 在 x 轴方向 \()\), 计算 \eqref{eq:4.24} 式中的积分后, 我们得到
+\begin{equation*}\archiveformula{\varphi = - \mathfrak{C} x \left\{1 - \frac{\operatorname{artanh} \sqrt{\frac{a^{2} - b^{2}}{a^{2} + \xi}} - \sqrt{\frac{a^{2} - b^{2}}{a^{2} + \xi}}}{\operatorname{artanh} \sqrt{1 - \frac{b^{2}}{a^{2}}} - \sqrt{1 - \frac{b^{2}}{a^{2}}}} \right\}.}\end{equation*}
+
+坐标 \(\xi\) 与坐标 \(x\) 和 \(\rho = \sqrt{y^2 + z^2}\) 的关系式为
+\begin{equation*}\archiveformula{\frac{\rho^{2}}{b^{2} + \xi} + \frac{x^{2}}{a^{2} + \xi} = 1,}\end{equation*}
+而且在椭球外的空间内, \(0 \leqslant \xi \leqslant \infty\).
+
+对于扁椭球 \((a = b > c)\), 场 \(\mathfrak{C}\) 沿 \(z\) 轴方向. 为此, 在 \eqref{eq:4.24} 式的积分内必须用 \(s + c^2\) 代换 \(s + a^2\), 并取 \(\varphi_0 = -\mathfrak{C}z\), 结果得到
+\begin{equation*}\archiveformula{\varphi = - \mathfrak{C} z \left\{1 - \frac{\sqrt{\frac{a^{2} - c^{2}}{\xi + c^{2}}} - \arctan \sqrt{\frac{a^{2} - c^{2}}{\xi + c^{2}}}}{\sqrt{\frac{a^{2}}{c^{2}} - 1} - \arctan \sqrt{\frac{a^{2}}{c^{2}} - 1}} \right\},}\end{equation*}
+而且坐标 \(\xi\) 与坐标 \(z\) 和 \(\rho = \sqrt{x^2 + y^2}\) 的关系为
+\begin{equation*}\archiveformula{\frac{\rho^{2}}{a^{2} + \xi} + \frac{z^{2}}{c^{2} + \xi} = 1.}\end{equation*}
+
+6. 所求与上题相同, 但椭球的对称轴与外场垂直.
+
+\noindent \textbf{解:} 对于长椭球 (场在 z 轴方向):
+\begin{equation*}\archiveformula{\varphi = - \mathfrak{C} z \left\{1 - \frac{\frac{\sqrt{\xi + a^{2}}}{\xi + b^{2}} - \frac{1}{\sqrt{a^{2} - b^{2}}} \mathrm{artanh} \sqrt{\frac{a^{2} - b^{2}}{\xi + a^{2}}}}{\frac{a}{b^{2}} - \frac{1}{\sqrt{a^{2} - b^{2}}} \mathrm{artanh} \sqrt{1 - \frac{b^{2}}{a^{2}}}} \right\}.}\end{equation*}
+
+对于扁椭球 (场在 x 轴方向),
+\begin{equation*}\archiveformula{\varphi = - \mathfrak{C} x \left\{1 - \frac{\frac{1}{\sqrt{a^{2} - c^{2}}} \arctan \sqrt{\frac{a^{2} - c^{2}}{\xi + c^{2}}} - \frac{\sqrt{\xi + c^{2}}}{a^{2} + \xi}}{\frac{1}{\sqrt{a^{2} - c^{2}}} \arctan \sqrt{\frac{a^{2}}{c^{2}} - 1} - \frac{c}{a^{2}}} \right\}.}\end{equation*}
+
+% Source PDF p. 53
+7. 设沿 \(z\) 轴方向 (在半空间 \(z < 0\) 内) 的均匀电场 \(\mathfrak{C}\) 被一有圆孔的接地导电平面 \(z = 0\) 所限制. 试求导电平面上的场和电荷分布.
+
+\noindent \textbf{解：}我们把带有半径为 \(a\) 圆心在坐标原点处的圆孔的 \(xy\) 平面视为旋转单叶双曲面
+\begin{equation*}\archiveformula{\frac{\rho^{2}}{a^{2} - | \eta |} - \frac{z^{2}}{| \eta |} = 1, \quad \rho^{2} = x^{2} + y^{2}}\end{equation*}
+
+在 \(|\eta| \to 0\) 时的极限情况. 这些双曲面代表 \(c = 0\) 的扁椭球坐标系的坐标平面族中的一族平面, 按照 \eqref{eq:4.9} 式, 笛卡儿坐标 \(z\) 可用 \(\xi\) 和 \(\eta\) 表示为 \(z = \sqrt{\xi|\eta| / a}\), 而平方根 \(\sqrt{\xi}\) 则按照 \(z\) 处于上半空间或下半空间内分别取 + 号或 - 号.
+
+我们要寻求形式为 \(\varphi = -\mathfrak{C}zF(\xi)\) 的解, 并得到函数 \(F(\xi)\) 为
+\begin{equation*}\archiveformula{F (\xi) = \mathrm{const} \cdot \int \frac{\mathrm{d} \xi}{\xi^{3 / 2} (\xi + a^{2})} = \mathrm{const} \cdot \left(\frac{a}{\sqrt{\xi}} - \arctan \frac{a}{\sqrt{\xi}}\right)}\end{equation*}
+
+(根据 \(z \to \infty\), 即 \(\sqrt{\xi} \to +\infty\) 时 \(\varphi = 0\) 的条件, 我们假定积分常数等于零). 这时, 含有负宗量的arctan函数必须理解为是
+\begin{equation*}\archiveformula{\arctan \frac{a}{- \sqrt{\xi}} = \pi - \arctan \frac{a}{\sqrt{\xi}}}\end{equation*}
+而不是 \(-\arctan (a / \sqrt{\xi})\) 。否则在圆孔平面上 \((\xi = 0)\) 电势的连续性会遭到破坏。选择常系数使 \(z \to -\infty\) （即 \(\sqrt{\xi} \to -\infty\) 时， \(\arctan (a / \sqrt{\xi}) \to \pi\) ）时， \(\varphi = -\mathfrak{C}z\) ，最后我们得到
+\begin{equation*}\archiveformula{\varphi = - \mathfrak{C} \frac{z}{\pi} \left[ \arctan \frac{a}{\sqrt{\xi}} - \frac{a}{\sqrt{\xi}} \right] = - \mathfrak{C} \frac{\sqrt{| \eta |}}{\pi} \left[ \frac{\sqrt{\xi}}{a} \arctan \frac{a}{\sqrt{\xi}} - 1 \right].}\end{equation*}
+
+在导体表面 \(\eta=0\) ，如所预料，电势变为零。
+
+在离开小孔很大距离 \(r = \sqrt{z^2 + \rho^2}\) 处, 我们有 \(\xi \approx r^2\), 于是电势的形式 (在上半空间内) 为
+\begin{equation*}\archiveformula{\varphi \approx \mathfrak{C} \frac{a^{2}}{3 \pi} \frac{\sqrt{- \eta}}{\xi} = \mathfrak{C} \frac{a^{3} z}{3 \pi r^{3}},}\end{equation*}
+
+也即是电场是电偶极子型的场, 相应的电偶极矩为 \(P = C a^{3} / 3\pi\).
+
+场强随 \(r^{-3}\) 而减小, 因而通过无限远表面的电通量 (在上半空间 \(z > 0\) 内) 为零, 这表明, 穿过小圆孔的所有电力线在导体平面的上侧是闭合起来的.
+
+导电平面上的电荷分布用以下方式计算:
+\begin{equation*}\archiveformula{\sigma = \mp \frac{1}{4 \pi} \frac{\partial \varphi}{\partial z} \bigg |_{z = 0} = \mp \frac{a}{4 \pi \sqrt{\xi}} \frac{\partial \varphi}{\partial \sqrt{- \eta}} = \pm \mathfrak{C} \frac{1}{4 \pi^{2}} \left[ \arctan \frac{a}{\sqrt{\xi}} - \frac{a}{\sqrt{\xi}} \right],}\end{equation*}
+式中 \(\mp\) 号分别指平面的上侧和下侧. 根据联系 \(\xi\) 与 \(\rho, z\) 的公式
+\begin{equation*}\archiveformula{\frac{\rho^{2}}{a^{2} + \xi} + \frac{z^{2}}{\xi} = 1,}\end{equation*}
+
+% Source PDF p. 54
+在 \(z = 0\) 的平面上, 我们有 \(\sqrt{\xi} = \pm \sqrt{\rho^2 - a^2}\). 于是, 在导电平面下侧的电荷分布由公式
+\begin{equation*}\archiveformula{\sigma = - \mathfrak{C} \frac{1}{4 \pi^{2}} \left(\pi - \arcsin \frac{a}{\rho} + \frac{a}{\sqrt{\rho^{2} - a^{2}}}\right)}\end{equation*}
+
+给出. 当 \(\rho \to \infty\) 时, 我们有 \(\sigma = -\mathfrak{C} / 4\pi\), 这正是我们所预料的. 在导电平面上侧
+\begin{equation*}\archiveformula{\sigma = - \mathfrak{C} \frac{1}{4 \pi^{2}} \left(\frac{a}{\sqrt{\rho^{2} - a^{2}}} - \arcsin \frac{a}{\rho}\right).}\end{equation*}
+
+在平面上侧感生出的总电荷是有限的, 等于
+\begin{equation*}\archiveformula{e^{\prime} = \int_{a}^{\infty} \sigma \cdot 2 \pi \rho \mathrm{d} \rho = - \frac{a^{2}}{8} \mathfrak{C}.}\end{equation*}
+
+8. 所求与上题相同, 但导电平面上的小孔是宽度为 \(2b\) 的直狭缝.
+
+\noindent \textbf{解:} 我们把沿 \(x\) 轴方向具有狭缝的 \(xy\) 平面看作双曲柱面
+\begin{equation*}\archiveformula{\frac{y^{2}}{b^{2} - | \eta |} - \frac{z^{2}}{| \eta |} = 1}\end{equation*}
+
+在 \(|\eta| \to 0\) 时的极限情况. 这些双曲柱面代表 \(a \to \infty, c \to 0\) 时的椭球坐标面族中的一族表面. 笛卡儿坐标 \(z = \sqrt{\xi |\eta| / b}\).
+
+和习题7一样, 我们要寻求的解的形式为 \(\varphi = -\mathfrak{C}zF(\xi)\), 并得到函数 \(F(\xi)\) 为
+\begin{equation*}\archiveformula{F = \mathrm{const} \cdot \int \frac{\mathrm{d} \xi}{\xi^{3 / 2} \sqrt{\xi + b^{2}}}.}\end{equation*}
+这里的系数和积分常数分别由 \(z \to +\infty\) 和 \(z \to -\infty\) (亦即 \(\sqrt{\xi} \to +\infty\) 和 \(\sqrt{\xi} \to -\infty\) ) 时 \(F = 0\) 和 \(F = 1\) 的条件求出, 最后得到
+\begin{equation*}\archiveformula{\varphi = \mathfrak{C} \frac{1}{2 b} [ \sqrt{\xi + b^{2}} \mp \sqrt{\xi} ] \sqrt{| \eta |},}\end{equation*}
+
+在上式中, 我们把根 \(\sqrt{\xi}\) 理解为正值, 而“-”和“+”对应于区域 \(z > 0\) 和 \(z < 0\).
+
+在上半空间内离开狭缝很远处, 我们有 \(\xi \cong y^{2} + z^{2} = r^{2}\), 而电势为
+\begin{equation*}\archiveformula{\varphi \approx \mathfrak{C} \frac{b}{4} \sqrt{\frac{| \eta |}{\xi}} = \mathfrak{C} \frac{b^{2} z}{4 r^{2}},}\end{equation*}
+
+这即是单位长度狭缝具有电偶极矩 \(\mathfrak{C}b^2 / 8\) 的二维电偶极子型的场 (见 \hyperref[sec:3]{\S~3} 习题 2 中的公式).
+
+导电平面上的电荷分布由下式给出:
+\begin{equation*}\archiveformula{\sigma = - \mathfrak{C} \frac{1}{8 \pi} \left(\frac{| y |}{\sqrt{y^{2} - b^{2}}} \mp 1\right).}\end{equation*}
+
+% Source PDF p. 55
+在导体平面上侧感生的总电荷 (相对于单位长度狭缝) 等于
+\begin{equation*}\archiveformula{e^{\prime} = 2 \int_{b}^{\infty} \sigma d y = - \mathfrak{C} \frac{b}{4 \pi}.}\end{equation*}
+
+在狭缝边缘附近, 可以在 \(\varphi(\xi, \eta)\) 的表达式中令 \(\xi \to 0\), 且有
+\begin{equation*}\archiveformula{\eta \approx - 2 b \rho \sin^{2} {\frac{\theta}{2}},}\end{equation*}
+其中 \(\rho, \theta\) 为 \(yz\) 平面上的极坐标, 由狭缝边缘算起 \((y = b + \rho \cos \theta,\allowbreak z = \rho \sin \theta)\). 此时
+\begin{equation*}\archiveformula{\varphi \approx \mathfrak{C} \sqrt{\frac{b \rho}{2}} \sin \frac{\theta}{2},}\end{equation*}
+
+这个结果与 \hyperref[sec:3]{\S~3} 内习题 3 中 \(\theta_0 \ll 1\) 情况的结果相符.

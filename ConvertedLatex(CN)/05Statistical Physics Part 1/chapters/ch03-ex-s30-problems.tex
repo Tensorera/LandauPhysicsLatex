@@ -1,0 +1,22 @@
+\archiveproblems{习题}
+
+% Source PDF p. 92
+确定简谐振子的坐标密度矩阵.
+
+\noindent \textbf{解:}与统计平衡相应的振子坐标密度矩阵由如下公式确定
+\begin{equation*}\archiveformula{\rho (q, q^{\prime}) = a \sum_{n = 0}^{\infty} \mathrm{e}^{- \frac{\varepsilon_{n}}{T}} \psi_{n} (q^{\prime}) \psi_{n} (q)}\end{equation*}
+
+(与\eqref{eq:5.4}后的脚注相比较). 设 \(q = r + s, q' = r - s\) 并计算导数 \(\left(\frac{\partial \rho}{\partial s}\right)_r\). 如正文中作类似计算, 得到
+
+\archivenote{① 这是振子基态波函数的模平方.}
+
+% Source PDF p. 93
+\begin{equation*}\archiveformula{\begin{array}{r l} \frac{\partial \rho}{\partial s} & = \frac{\partial \rho}{\partial q} - \frac{\partial \rho}{\partial q^{\prime}} = \\ & = - \frac{a \omega}{\hbar} (1 + e^{- \frac{\hbar \omega}{T}}) \sum_{n = 0}^{\infty} q_{n, n + 1} [ \psi_{n + 1} (q) \psi_{n} (q^{\prime}) - \psi_{n} (q) \psi_{n + 1} (q^{\prime}) ]. \end{array}}\end{equation*}
+
+以同样的方法计算 \(s\rho = \frac{1}{2} (q - q^{\prime})\rho\) 并且与求出的导数相比较，我们得到
+\begin{equation*}\archiveformula{\left(\frac{\partial \rho}{\partial s}\right)_{r} = - s \rho \frac{2 \omega}{\hbar} \coth \frac{\hbar \omega}{2 T},}\end{equation*}
+由此得出
+\begin{equation*}\archiveformula{\rho (q, q^{\prime}) = A (r) \exp \left(- s^{2} \frac{\omega}{\hbar} \coth \frac{\hbar \omega}{2 T}\right).}\end{equation*}
+
+要求在 \(s = 0\) 即 \(q = q' = r\) 时密度矩阵的“对角元” \(\rho(q, q)\) 与\eqref{eq:30.3}一致，可确定函数 \(A(r)\). 最后我们有
+\begin{equation*}\archiveformula{\rho (q, q^{\prime}) = \left(\frac{\omega}{\pi \hbar} \tanh \frac{\hbar \omega}{2 T}\right)^{1 / 2} \exp \left\{- \frac{\omega (q + q^{\prime})^{2}}{4 \hbar} \tanh \frac{\hbar \omega}{2 T} - \frac{\omega (q - q^{\prime})^{2}}{4 \hbar} \coth \frac{\hbar \omega}{2 T} \right\}.}\end{equation*}

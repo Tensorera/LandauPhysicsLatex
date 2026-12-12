@@ -1,0 +1,52 @@
+\setcounter{section}{2}\section{形变热力学}\label{sec:3}
+
+% Source PDF p. 21
+考虑任意一个形变的物体,并假定其形变的变化方式是位移矢量 \(u_{i}\) 改变一个小量 \(\delta u_{i}\); 现在来确定内应力在这一变化时所作的功. 力 \(F_{i} = \partial \sigma_{ik} / \partial x_{k}\) 乘以位移变动 \(\delta u_{i}\) 并沿整个物体体积积分,有:
+\begin{equation*}\archiveformula{\int \delta R \mathrm{d} V = \int \frac{\partial \sigma_{i k}}{\partial x_{k}} \delta u_{i} \mathrm{d} V.}\end{equation*}
+这里我们用符号 \(\delta R\) 表示内应力在单位体积物体上所作的功. 作分部积分, 得到
+\begin{equation*}\archiveformula{\int \delta R \mathrm{d} V = \oint \sigma_{i k} \delta u_{i} \mathrm{d} f_{k} - \int \sigma_{i k} \frac{\partial \delta u_{i}}{\partial x_{k}} \mathrm{d} V.}\end{equation*}
+
+\archivenote{① 按照微观理论的普遍结果(对照本教程第二卷 §32).}
+
+% Source PDF p. 22
+考虑在无穷远处不发生形变的无限介质,我们把第一个积分的积分曲面推向无穷远处,在那里 \(\sigma_{ik}=0\), 所以积分值为零. 利用张量 \(\sigma_{ik}\) 的对称性, 第二个积分可以重新写为:
+\begin{equation*}\archiveformula{\begin{array}{r l} \int \delta R \mathrm{d} V & = - \frac{1}{2} \int \sigma_{i k} \left(\frac{\partial \delta u_{i}}{\partial x_{k}} + \frac{\partial \delta u_{k}}{\partial x_{i}}\right) \mathrm{d} V \\ & = - \frac{1}{2} \int \sigma_{i k} \delta \left(\frac{\partial u_{i}}{\partial x_{k}} + \frac{\partial u_{k}}{\partial x_{i}}\right) \mathrm{d} V \\ & = - \int \sigma_{i k} \delta u_{i k} \mathrm{d} V. \end{array}}\end{equation*}
+
+于是我们有
+\begin{equation*}\archiveformula{\delta R = - \sigma_{i k} \delta u_{i k}.}\tag{3.1}\label{eq:3.1}\end{equation*}
+
+这就是按照应变张量变化确定功 \(\delta R\) 的公式.
+
+如果物体的形变足够小,则在引起形变的外力停止作用后,物体将恢复到形变前的状态.这种形变称为弹性形变.在大形变时撤去外力并不能使形变完全消失,而是剩下使物体的状态不同于力作用以前状态的所谓的残余形变.这样的形变称为塑性形变.今后(除第四章外)我们将只考虑弹性形变.
+
+我们进而假定,形变的过程足够缓慢,以致每一瞬时在物体内都能够建立对应于物体所处外界条件的热平衡状态(实际上,这一假定几乎总是满足的).这样的过程称为热力学可逆过程.
+
+今后我们规定,所有的热力学量,如熵 S、内能 E 等等都是对物体的单位体积来说的,而不是像在流体力学中那样是对单位质量来说的,并且用相应的大写字母来表示.
+
+关于这一点, 有必要作以下的说明. 严格地讲, 必须对形变前后的单位体积加以区分; 因为一般说来它们包含有不同数量的物质. 除去第四章外, 我们今后在提到热力学量时, 总是对于形变前的单位体积来说的, 亦即相对于原来的体积中所含的物质数量说的, 这些物质在形变后可以占据与原来不一样的体积. 按照这个规定, 例如, 物体的总能量总是将 \(\mathcal{E}\) 沿未形变物体的体积积分得到的.
+
+内能的无限小变化 \(\mathrm{d}\mathcal{E}\), 等于单位体积物体获得的热量与内应力所作功 \(\mathrm{d}R\) 之差. 在可逆过程中热量等于 \(T\mathrm{d}S\), 这里 \(T\) 是温度. 这样, \(\mathrm{d}\mathcal{E} = T\mathrm{d}S - \mathrm{d}R\); 把式 \eqref{eq:3.1} 中的 \(\mathrm{d}R\) 代入, 就得到
+\begin{equation*}\archiveformula{\mathrm{d} \mathcal{E} = T \mathrm{d} S + \sigma_{i k} \mathrm{d} u_{i k}.}\tag{3.2}\label{eq:3.2}\end{equation*}
+
+这就是物体形变时的基本热力学关系.
+
+在物体各向均匀受压时,应力张量 \(\sigma_{ik} = -p\delta_{ik}(2.6)\). 这时
+\begin{equation*}\archiveformula{\sigma_{i k} \mathrm{d} u_{i k} = - p \delta_{i k} \mathrm{d} u_{i k} = - p \mathrm{d} u_{i i}.}\end{equation*}
+
+但我们知道(参看\eqref{eq:1.6})，应变张量对角分量之和 \(u_{ii}\) 是形变时体积的相对变化。如果考虑单位体积，则 \(u_{ii}\) 正好是这个体积的变化，而 \(du_{ii}\) 就是体元的变化dV。这时，热力学关系就表现为通常的形式
+% Source PDF p. 23
+\begin{equation*}\archiveformula{\mathrm{d} \mathcal{E} = T \mathrm{d} S - p \mathrm{d} V.}\tag{3.2a}\label{eq:3.2a}\end{equation*}
+
+在引进能量的同时,我们还要引进物体的自由能 \(F = E - TS\), 改写关系式 \eqref{eq:3.2} 为
+\begin{equation*}\archiveformula{\mathrm{d} F = - S \mathrm{d} T + \sigma_{i k} \mathrm{d} u_{i k}}\tag{3.3}\label{eq:3.3}\end{equation*}
+的形式. 最后, 物体的热力学势 \(\Phi\) 定义为
+\begin{equation*}\archiveformula{\Phi = \mathcal{E} - T S - \sigma_{i k} u_{i k} = F - \sigma_{i k} u_{i k}.}\tag{3.4}\label{eq:3.4}\end{equation*}
+
+这个式子即为通常的表达式 \(\Phi = \mathcal{E} - TS + pV\) 的推广①. 将式\eqref{eq:3.4}代入式\eqref{eq:3.3}，得
+\begin{equation*}\archiveformula{\mathrm{d} \Phi = - S \mathrm{d} T - u_{i k} \mathrm{d} \sigma_{i k}.}\tag{3.5}\label{eq:3.5}\end{equation*}
+
+在式\eqref{eq:3.2}与式\eqref{eq:3.3}中,独立变量分别是 \(S,u_{ik}\) 与 \(T,u_{ik}\).将E或F分别在熵S或温度T不变的条件下对应变张量的分量求导,即可以得到应力张量的分量:
+\begin{equation*}\archiveformula{\sigma_{i k} = \left(\frac{\partial \mathcal{E}}{\partial u_{i k}}\right)_{S} = \left(\frac{\partial F}{\partial u_{i k}}\right)_{T}.}\tag{3.6}\label{eq:3.6}\end{equation*}
+
+同样将 \(\Phi\) 对应力张量分量 \(\sigma_{ik}\) 求导, 即得应变张量分量 \(u_{ik}\):
+\begin{equation*}\archiveformula{u_{i k} = - \left(\frac{\partial \Phi}{\partial \sigma_{i k}}\right)_{T}.}\tag{3.7}\label{eq:3.7}\end{equation*}

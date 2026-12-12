@@ -1,0 +1,98 @@
+## 题面
+
+> [中文第 9 卷 · §71 · 第 3 题 · 原书 PDF 第 289 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch07-ex-s71-problems.tex) / [英文第 9 卷 · §71 · 第 3 题 · 原书 PDF 第 309 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch07-ex-s71-problems.tex)
+
+试确定绝对零度 $T=0$ 时，铁磁体的磁化强度与弱外磁场的关系。沿用本节的高斯单位制，考虑外场沿平衡磁化方向的情形。
+
+## 解答
+
+### 解题思路
+
+零温时没有热激发的自旋波量子，但磁偶极相互作用改变了自旋波的基态能量。先对磁场求导，算出基态贡献的微分磁化率，再找出产生对数的波数区间，就能得到磁化强度随外场的变化。
+
+### 基态能量与微分磁化率
+
+记外场为 $\mathfrak H>0$，以 $M_0$ 表示零场磁化强度，以 $\alpha$ 表示在所考察的色散式中取为常数的交换系数，以 $\beta$ 表示玻尔磁子。先忽略晶体各向异性。设 $\theta$ 为波矢 $\boldsymbol k$ 与磁化方向的夹角，并记
+
+$$
+X=\alpha M_0 k^2+\mathfrak H,\qquad
+B=4\pi M_0\sin^2\theta.
+$$
+
+含磁偶极相互作用的长波能谱为 $\varepsilon(\boldsymbol k)=2\beta\sqrt{X(X+B)}$，纯交换近似下为 $\varepsilon_{\rm ex}(\boldsymbol k)=2\beta X$。在对磁场求导时，$M_0$ 作为长波谱的零场参数固定。每个波矢的基态能量修正中，与磁场导数有关的部分是 $\tfrac12(\varepsilon-\varepsilon_{\rm ex})$。磁化强度是自由能密度对外场的负导数，所以磁化率由基态能量密度的负二阶导数给出。
+
+由于
+
+$$
+\frac{\partial^2}{\partial X^2}\sqrt{X(X+B)}
+=-\frac{B^2}{4[X(X+B)]^{3/2}},
+$$
+
+得到
+
+$$
+\frac{\partial M}{\partial\mathfrak H}
+=\int\frac{{\rm d}^3 k}{(2\pi)^3}
+\frac{4\pi^2\beta M_0^2\sin^4\theta}
+{\big[(\alpha M_0 k^2+\mathfrak H)
+(\alpha M_0 k^2+4\pi M_0\sin^2\theta+\mathfrak H)\big]^{3/2}}.
+$$
+
+分母中的两个因子都取 $3/2$ 次幂，这由平方根的二阶导数确定。直接用长波谱对基态能量修正积分会遇到大波数发散。事实上，$\sqrt{X(X+B)}-X=B/2-B^2/(8X)+\cdots$，即使减去与外场无关的 $B/2$，径向积分仍然发散。求磁场导数后可提取由长波部分决定的结果。
+
+### 弱场对数及其对磁化强度的贡献
+
+对一般方向，当 $\mathfrak H\ll4\pi M_0$ 时，产生对数的区间满足
+
+$$
+\mathfrak H\ll\alpha M_0 k^2\ll 4\pi M_0\sin^2\theta.
+$$
+
+在这个区间内，两个分母因子分别近似为 $\alpha M_0k^2$ 和 $4\pi M_0\sin^2\theta$。乘上体积元 $k^2{\rm d}k\,{\rm d}\Omega$ 后，积分化为
+
+$$
+\frac{\beta}{2\sqrt{\pi}\,\alpha^{3/2}M_0}
+\int\frac{{\rm d}\Omega}{(2\pi)^3}\sin\theta
+\int_{k_{\min}}^{k_{\max}}\frac{{\rm d}k}{k}.
+$$
+
+下截止为 $k_{\min}^2\sim\mathfrak H/(\alpha M_0)$，上截止为 $k_{\max}^2\sim4\pi\sin^2\theta/\alpha$。上截止中的 $\sin^2\theta$ 只产生有限的角积分，因为对数乘有角权重 $\sin\theta\,{\rm d}\Omega$。在极靠近磁化轴、上下截止相遇的方向上，这一角权重也使该区域不影响主对数系数。利用 $\int\sin\theta\,{\rm d}\Omega=\pi^2$，以对数精度得到
+
+$$
+\frac{\partial M}{\partial\mathfrak H}
+\simeq
+\frac{\beta}{32\sqrt{\pi}\,\alpha^{3/2}M_0}
+\ln\frac{4\pi M_0}{\mathfrak H}.
+$$
+
+因此，从零场积分到 $\mathfrak H$，磁化强度的主导变化为
+
+$$
+M(\mathfrak H)-M_0
+=
+\frac{\beta\,\mathfrak H}{32\sqrt{\pi}\,\alpha^{3/2}M_0}
+\ln\frac{4\pi M_0}{\mathfrak H}
++O(\mathfrak H).
+$$
+
+磁化率为正，并在该近似下随外场减小而对数增长。若存在提供正能隙的易轴各向异性 $K>0$，则在 $\mathfrak H\ll KM_0$ 时，$KM_0$ 代替 $\mathfrak H$ 成为对数的低端截止。只要 $KM_0\ll4\pi M_0$、仍有大的对数区间，便在同一精度下得到有限的零场磁化率，因而 $M(\mathfrak H)-M_0$ 在这一场强范围内与 $\mathfrak H$ 成正比。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. Differentiating the integral (71.11), with $e(\mathbf{k})$ from (71.10), with respect to $\mathfrak{H}$ , we obtain
+
+$$
+\frac {\partial M}{\partial \mathfrak {H}} = \int \frac {4 \pi^ {2} M _ {0} ^ {2} \beta \sin^ {4} \theta}{[ (\alpha M _ {0} k ^ {2} + 4 \pi M _ {0} \sin^ {2} \theta + \mathfrak {H}) (\alpha M _ {0} k ^ {2} + \mathfrak {H}) ] ^ {3 / 2}} \frac {d ^ {3} k}{(2 \pi) ^ {3}}.
+$$
+
+As $\mathfrak{H} \to 0$ , the integral over $dk$ diverges logarithmically for small $k$ . Hence, with logarithmic accuracy, we can put $k = 0$ , $\mathfrak{H} = 0$ in the first factor in the denominator, and $\mathfrak{H} = 0$ in the second factor, but cut off the integral below at $k^2 \sim \mathfrak{H}/\alpha M_0$ and above at $k^2 \sim 4\pi/\alpha$ . The result is
+
+$$
+\frac {\partial M}{\partial \mathfrak {H}} = \frac {\beta}{3 2 \sqrt {\pi M _ {0} \alpha^ {3 / 2}}} \log \frac {4 \pi M _ {0}}{\mathfrak {H}}.
+$$
+
+In (71.10), $K$ is neglected. When $\mathfrak{H} \ll KM$ , $\mathfrak{H}$ is replaced by $KM_0$ in the logarithm.
+
+---

@@ -1,0 +1,80 @@
+\setcounter{section}{79}\section{金属中的动理系数  高温}\label{sec:80}
+
+% Source PDF p. 327
+在高温下 \(T \gg \Theta\) ，晶体中所激发出的声子，具有一切可能的准动量，直至最大值与电子费米动量为相同量级： \(k_{max} \sim p_{F} \sim 1/d\) 。根据德拜温度的定义，最大声子能量 \(\omega_{max} \sim \Theta\) ，因而对所有声子 \(\omega \ll T\) 。
+
+因此,在这些条件下,声子能量远小于电子费米分布中漫变区宽度.这使我们能将声子发射和吸收当作电子的弹性散射来近似处理.散射角绝对不很小,因为电子和声子的准动量在这些条件下是相同数量级.
+
+在高温下,当声子态占有数很大时,声子气体每个体积元中平衡的建立(声子声子弛豫)很迅速. 因此, 当考虑金属的电导率和热导率时, 我们可以认为声子分布函数为平衡分布. 即, 在碰撞积分中取 \(\chi = 0\) (本节末尾将作出 \(\chi\) 的定量估计). 换句话说, 仅讨论电子的动理方程就够了.
+
+% Source PDF p. 328
+可以立即注意到,在假设电子散射为弹性的近似下,仅以此近似为基础的\hyperref[sec:78]{\S~78}的结果,包括给出比值 \(\sigma/\kappa\) 的维德曼-弗兰兹定律\eqref{eq:78.13},仍然适用.然而,为分别确定系数 \(\sigma\) 和 \(\kappa\) 对温度的依存关系,必须更仔细地考察电子声子碰撞积分\eqref{eq:79.9}.
+
+在所述条件下,这个积分大为简化.由于声子能量 \(\omega = \pm (\varepsilon' - \varepsilon)\) 很小,我们可以将差值 \(n_{0}' - n_{0}\) 展成 \(\omega\) 的幂展开式\footnote{考虑到这个差值中 \(\omega\) 的存在与电子散射是弹性的近似是一致的. 这是必须的, 因为在使碰撞积分变成\eqref{eq:79.9}的形式时, 我们应用了等式\eqref{eq:79.8}. 其右边当 \(\varepsilon = \varepsilon'\) 时变成不定的.}:
+\begin{equation*}\archiveformula{n_{0}^{\prime} - n_{0} \approx \pm \omega \frac{\partial n_{0}}{\partial \varepsilon}.}\end{equation*}
+
+然后我们可以在 \(\delta\) 函数的自变量中令 \(\omega = 0\) ，得到
+\begin{equation*}\archiveformula{I_{\mathrm{e,ph}} (\varphi) = 2 \int w \frac{\partial N_{0} \partial n_{0}}{\partial \omega \partial \varepsilon} \delta \left(\varepsilon^{\prime} - \varepsilon\right) \left(\varphi^{\prime} - \varphi\right) \omega \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}}.}\end{equation*}
+
+当 \(\omega << T\) 时，声子分布函数 \(N_0 \approx T / \omega\) ，所以 \(\partial N_0 / \partial \omega \approx -T / \omega^2\) 。导数 \(\partial n_0 / \partial \varepsilon \sim -1 / T\) 。积分由范围 \(k \sim k_{\max}\) 支配，其中 \(\omega \sim \Theta\) 。当考虑到 \(\delta\) 函数时，对 \(\mathrm{d}^3 k\) 的积分对积分的估计量引入因数 \(k_{\max}^2 / v_{\mathrm{F}}\) ：
+\begin{equation*}\archiveformula{I_{\mathrm{e,ph}} (\varphi) \sim - w \frac{T}{\Theta} \frac{k_{\max}^{2}}{v_{\mathrm{F}}} \frac{\varphi}{T}.}\end{equation*}
+
+利用\eqref{eq:79.17}的估计量 w，由此给出
+\begin{equation*}\archiveformula{I_{\mathrm{e,ph}} (\varphi) \sim - \varphi \sim - T \delta \tilde{n}.}\tag{80.1}\label{eq:80.1}\end{equation*}
+
+这意味着电子声子碰撞频率 \(\nu_{e,ph} \sim T\) (寻常单位中是 \(T/\hbar\) ). 平均自由程 \(l \sim v_{F}/T\) ，而 \eqref{eq:78.16} 给出电导率 (用寻常单位) 为\footnote{注意到电子能量的量子不确定度 \(\sim \hbar \nu_{\mathrm{e,ph}} \sim T\) 是电子分布中漫变区宽度的量级. 然而, 这个事实并不会使结果不适用, 理由类似于 \hyperref[sec:78]{\S~78} 末尾关于受杂质散射问题中所给出的. 由于晶格中原子振动相对很慢的性质, 以及电子散射的弹性性质, 该问题原则上可表述为在已变形晶格的给定势场中电子运动的问题.}：
+\begin{equation*}\archiveformula{\sigma \sim \frac{N e^{2} \hbar}{m^{*} T}.}\tag{80.2}\label{eq:80.2}\end{equation*}
+
+因此, 当 \(T \gg \Theta\) 时, 金属的电导率反比于温度. 于是维德曼－弗兰兹定律表明热导率是常量:
+\begin{equation*}\archiveformula{\kappa \sim \frac{N \hbar}{m^{*}}.}\tag{80.3}\label{eq:80.3}\end{equation*}
+% Source PDF p. 329
+为了证明在碰撞积分中忽略 \(\chi\) 是正确的, 现在让我们来估计电子和声子分布中的校正函数 \(\varphi\) 和 \(\chi\). 我们可以, 例如, 在有电场但没有温度梯度的情况下来作这个估计.
+
+因为电场并不影响声子的运动,声子的动理方程左边为零.因此,方程归结为声子与电子以及声子与声子的碰撞积分之和变为零:
+\begin{equation*}\archiveformula{I_{\mathrm{ph,e}}^{(1)} (\varphi) + I_{\mathrm{ph,e}}^{(2)} (\chi) + I_{\mathrm{ph,ph}} (\chi) = 0}\tag{80.4}\label{eq:80.4}\end{equation*}
+
+(上标(1)和(2)区别积分\eqref{eq:79.10}中的两部分,如在\eqref{eq:79.11}中以同样方式曾经作过的).
+
+积分 \(I_{ph,e}\) 可类似于上面对 \(I_{e,ph}\) 那样进行估计. 然而, 这里必须考虑到对电子准动量 p 的积分实际上仅在费米面附近具有厚度 \(\sim T/v_{F}\) 和面积 \(\sim p_{F}^{2}\) 的薄层体积中取. \(\delta\) 函数的存在还要在积分的估计量中引入因数 \(1/\varepsilon_{F}\). 结果是
+\begin{equation*}\archiveformula{\left. \begin{array}{r l} I_{\mathrm{ph}, \mathrm{e}}^{(2)} (\chi) & \sim - w \frac{\chi}{T} \frac{T}{\Theta} \frac{T p_{\mathrm{F}}^{2}}{v_{\mathrm{F}} \varepsilon_{\mathrm{F}}} \sim - \chi \frac{T}{\varepsilon_{\mathrm{F}}}, \\ & I_{\mathrm{ph}, \mathrm{e}}^{(1)} (\varphi) \sim - \varphi \frac{T}{\varepsilon_{\mathrm{F}}}. \end{array} \right\}}\tag{80.5}\label{eq:80.5}\end{equation*}
+
+声子声子碰撞积分估计为
+\begin{equation*}\archiveformula{I_{\mathrm{ph}, \mathrm{ph}} (\chi) \sim - \nu_{\mathrm{ph}, \mathrm{ph}} \delta N \sim - \nu_{\mathrm{ph}, \mathrm{ph}} \frac{T}{\Theta^{2}} \chi ,}\end{equation*}
+
+具有\eqref{eq:68.3}的有效碰撞频率：
+\begin{equation*}\archiveformula{\nu_{\mathrm{ph}, \mathrm{ph}} \sim \frac{T}{M u d} \sim T \sqrt{\frac{m^{*}}{M}}.}\end{equation*}
+
+因此，
+\begin{equation*}\archiveformula{I_{\mathrm{ph,ph}} (\chi) \sim - \frac{T^{2}}{\Theta^{2}} \sqrt{\frac{m^{*}}{M}} \chi \sim - \frac{T^{2}}{\Theta \varepsilon_{\mathrm{F}}} \chi .}\tag{80.6}\label{eq:80.6}\end{equation*}
+
+比较\eqref{eq:80.5}和\eqref{eq:80.6}，首先表明
+\begin{equation*}\archiveformula{I_{\mathrm{ph,e}}^{(2)} (\chi) / I_{\mathrm{ph,ph}} (\chi) \sim \Theta / T <   <   1;}\end{equation*}
+
+声子电子碰撞的有效频率(对平衡电子,即,当 \(\varphi=0\) 时)远小于声子声子碰撞频率.因此,我们可以忽略\eqref{eq:80.4}中第二项.剩下两项的比较给出
+\begin{equation*}\archiveformula{\chi / \varphi \sim \Theta / T <   <   1,}\tag{80.7}\label{eq:80.7}\end{equation*}
+
+这个证明了在电子声子碰撞积分中忽略 \(\chi\) 是正确的. 容易证实, 当温度梯度存在时也得到相同结果\eqref{eq:80.7}.
+
+然而，在论述温差电现象时，电子动理方程中忽略函数 \(\chi\) 可能是不允许的.
+
+根据公式\eqref{eq:78.12}(它的推导仅以电子弹性散射的假设为基础), 温差电系数是
+\begin{equation*}\archiveformula{\alpha^{1} \sim T / e \varepsilon_{\mathrm{F}}}\tag{80.8}\label{eq:80.8}\end{equation*}
+
+% Source PDF p. 330
+(上标“I”的意义将在以后解释). 这个量在下述意义上是“反常地”小: 公式\eqref{eq:78.8}中(第二项)积分的数量级减小一个比值 \(T/\varepsilon_{F}\) ，因为
+\begin{equation*}\archiveformula{\varphi^{1} = - \frac{\eta}{T} \boldsymbol{l} \cdot \nabla T}\tag{80.9}\label{eq:80.9}\end{equation*}
+是变量 \(\eta = \varepsilon - \mu\) 的奇函数. 这个情况在某种意义上是“偶然的”, 可能会有这样的结果, 归因于声子的非平衡而对 \(\varphi\) 的微小增加会产生与 \eqref{eq:80.8} 可比较的对 \(\alpha\) 的贡献.
+
+我们将寻求电子动理方程
+\begin{equation*}\archiveformula{\frac{\partial n_{0}}{\partial T} \boldsymbol{v} \cdot \nabla T = - \frac{\partial n_{0}}{\partial \varepsilon} \frac{\eta}{T} \boldsymbol{v} \cdot \nabla T = I_{\mathrm{e,ph}}^{(1)} (\varphi) + I_{\mathrm{e,ph}}^{(2)} (\chi)}\tag{80.10}\label{eq:80.10}\end{equation*}
+的解为下列形式的和: \(\varphi = \varphi^{\mathrm{I}} + \varphi^{\mathrm{II}}\), 其中 \(\varphi^{\mathrm{I}}\) 是 \eqref{eq:80.10} 右边没有第二项时方程的解, 而 \(\varphi^{\mathrm{II}}\) 是方程
+\begin{equation*}\archiveformula{I_{\mathrm{e,ph}}^{(1)} (\varphi) + I_{\mathrm{e,ph}}^{(2)} (\chi) = 0}\tag{80.11}\label{eq:80.11}\end{equation*}
+的解. 这里函数 \(\varphi^1\) 是函数 \(\varphi\) 的“主要”部分; 因为注意到算符 \(I_{\mathrm{e,ph}}^{(1)}\) 是变量 \(\eta\) 的偶函数 (\hyperref[sec:79]{\S~79}), 这个部分具有形式 \eqref{eq:80.9}, 是 \(\eta\) 的奇函数. 方程 \eqref{eq:80.11} 表明 \(\varphi^{\mathrm{II}} \sim \chi\), 因而
+\begin{equation*}\archiveformula{\varphi^{\mathrm{II}} / \varphi^{\mathrm{I}} \sim \chi / \varphi^{\mathrm{I}} \sim \Theta / T <   <   1.}\end{equation*}
+
+然而，与 \(\varphi^I\) 不同的是，当 \(\varepsilon = \mu\) 时， \(\varphi^II\) 绝不为零。因此，在计算对电流密度的相应贡献时，主导项没有相消，仅在 \(\varphi^II\) 为相对很小的意义上结果很小。这意味着后者对温差电系数的贡献是
+\begin{equation*}\archiveformula{\alpha^{\mathrm{II}} \sim \alpha^{\mathrm{I}} \frac{\varepsilon_{\mathrm{F}}}{T} \frac{\Theta}{T} \sim \frac{\Theta}{e T}.}\tag{80.12}\label{eq:80.12}\end{equation*}
+
+在所述温度范围的低端,那里 \(T \sim \Theta\),代替小量 \(e\alpha^{I} \sim \Theta/\varepsilon_{F}\) 我们有 \(e\alpha^{II} \sim 1\).
+
+因此,温差电系数由两个相加性部分组成.这些可能具有相同数量级,但它们随温度的变化不相同. \(\alpha\) 中第二项的物理来源是,晶体中的热传递引起声子流(“声子风”),它携带电子与之一起流动 ①.

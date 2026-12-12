@@ -1,0 +1,133 @@
+\setcounter{section}{20}\section{近理想费米气体格林函数}\label{sec:21}
+
+% Source PDF p. 83
+为了举例说明图技术的应用方法，在 \hyperref[sec:6]{\S~6} 中用通常的微扰论已经研究过 [B. M. Галицкий, 1958] 的模型框架内，本节将用图技术计算近理想费米气体的格林函数。注意这里所说的气体，是指粒子间具有斥力作用的气体，只要最终计算结果仅含散射幅，则 \hyperref[sec:6]{\S~6} 中描写的方法便允许将微扰论运用于这种相互作用。
+
+\hyperref[sec:14]{\S~14} 指出过,求格林函数归结为计算自能函数 \(\Sigma_{\alpha \beta}(P)\). 在微扰论的一级和二级近似下,自能函数由(14.9)和(14.10)图的集合给出. 在此,把它们画成如下形状:
+
+\archiveimage{0.389}{p0083-1497.jpg}\archivecaption{(a)}
+
+\archiveimage{0.227}{p0083-1498.jpg}
+
+\archiveimage{0.239}{p0083-1499.jpg}
+
+(21.1)
+
+\archiveimage{0.225}{p0083-1501.jpg}\archivecaption{(c)}
+
+\archivenote{① 有效质量公式\eqref{eq:2.11}可借助关系式\eqref{eq:17.17}以及等式\eqref{eq:19.11}和\eqref{eq:19.15}推导出来.}
+
+% Source PDF p. 84
+图(21.1a—b)包括一级图(14.10a)，(14.9a)和二级图(14.10b—c)，(14.9b—c)；后者与前者的区别，只在于对内实线的修正；这些实线在图(21.1a—b)中是以粗线表示的，因此它们所对应的不应是理想气体格林函数 \(G^{(0)}\) ，而应是修正到一级项的函数G。最后，(21.1c—d)是(14.10d—e)的二级图。所有的图经过变形，使其结构性质变得更为明显；这就是四外线图的“梯形”级数之前几项，在四外线图内有一对外线按不同方式相互“短路”。
+
+现在我们开始计算图(21.1a). 它的解析式为：
+\begin{equation*}\archiveformula{\begin{array}{r l} {[ - \mathrm{i} \Sigma (P) ]_{\mathrm{a}} = \int U (Q) G (P - Q) \frac{\mathrm{d}^{4} Q}{(2 \pi)^{4}},} \\ {Q = (q_{0}, q), P = (\omega , p)} \end{array}}\tag{21.2}\label{eq:21.2}\end{equation*}
+
+(其中省略了公共因子 \(\delta_{\alpha \beta}\) ). 我们首先对 \(\mathrm{d}q_0\) 求积分. 但是, 由于因子 \(U(Q) \equiv U(q)\) 与 \(q_0\) 无关, 而当 \(|q_0| \to \infty\) 时 \(G \propto 1 / q_0\), 所以必须预先明确积分方法. 为此, 需要回顾图(21.1a)的来源, 并注意图中的实线对应于同一个算符 \(\hat{V}\) 内一对 \(\psi\) 算符的收缩. 这就是说, \(\hat{\Psi}\) 和 \(\hat{\Psi}^+\) 取在同一时刻, 并且当收缩时 \(\hat{\Psi}^+\) 位于 \(\hat{\Psi}\) 的左边. 换言之, 在坐标表象中产生的 \(G\) 函数, 取在 \(t = t_1 - t_2 \to -0\). 在动量表象中, 这意味着对\eqref{eq:21.2}式中的被积式添加一个在 \(t \to -0\) 时取极限的因子 \(\exp(-\mathrm{i}q_0 t)\). 现在利用公式\eqref{eq:7.20}, 则得:
+\begin{equation*}\archiveformula{[ - \mathrm{i} \Sigma ]_{\mathrm{a}} = \mathrm{i} \int U (\boldsymbol{q}) N (\boldsymbol{p} - \boldsymbol{q}) \frac{\mathrm{d}^{3} q}{(2 \pi)^{3}},}\tag{21.3}\label{eq:21.3}\end{equation*}
+式中 \(N(\boldsymbol{p})\) 为粒子的分布函数.
+
+傅里叶分量 \(U(\pmb{q})\) ，只当 \(q \geqslant 1 / r_0\) 时才显著地依赖于 \(\pmb{q}\) 的大小，这里 \(r_0\) 为场 \(U(r)\) 的作用半径；这些 \(q\) 值（对于稀薄气体来说）显然比 \(p_{\mathrm{F}}\) 大得多，如果限于数值 \(|p - p_{\mathrm{F}}| << 1 / r_0\) ，则对于这些 \(\pmb{q}\) 值将有 \(N(\pmb{p} - \pmb{q}) \approx 0\) 。因此\eqref{eq:21.3}式中的 \(U(\pmb{q})\) 可以换成 \(U(0)\) ，并从积分号下提出来\footnote{于是不难看出，允许误差的相对数量级 \(\sim (p_{\mathrm{F}}r_0)^2\) ，因此就连对 \(p_{\mathrm{F}}r_0\) 下一个数量级的各项也影响不到.}。剩下的积分等于气体密度 \(n(\mu)\) 的一半（给定自旋投影值！），因此 \([\Sigma]_{\mathrm{a}} = -n(\mu)U(0)/2\) 。
+
+实线自身封闭的图(21.1b)给出了 \(\left[\Sigma\right]_{b}=n(\mu)U(0)\). 所以,两个图对 \(\Sigma\) 的贡献是:
+\begin{equation*}\archiveformula{[ \Sigma ]_{\mathrm{a,b}} = \frac{1}{2} n (\mu) U (0) = \frac{2 \pi}{m} n (\mu) a,}\tag{21.4}\label{eq:21.4}\end{equation*}
+式中 a 为根据\eqref{eq:6.2}式定义的散射长度.
+
+\eqref{eq:21.4}式中也含有全部一级效应．在这种近似下， \(n(\mu)\) 应理解为理想气体密度 \(n^{(0)}(\mu)\) ，因此，
+% Source PDF p. 85
+\begin{equation*}\archiveformula{\Sigma^{(1)} \equiv [ \Sigma ]_{\mathrm{a,b}}^{(1)} = \frac{2 \pi}{m} n^{(0)} (\mu) a.}\tag{21.5}\label{eq:21.5}\end{equation*}
+为了向前计算,我们引入作为辅助记号的函数 F,它由下列梯形图定义:
+\begin{equation*}\archiveformula{\begin{array}{c c} P_{3} \gamma & \text{ iF } \\ P_{4} \delta & \text{ P }_{2} \beta \end{array} = \begin{array}{c c} P_{1} \alpha & \\ & + \end{array}}\tag{21.6}\label{eq:21.6}\end{equation*}
+
+(照例, \(P_{1}+P_{2}=P_{3}+P_{4}\) ). 其解析形式为:
+\begin{equation*}\archiveformula{\mathrm{i} F_{\gamma \delta , \alpha \beta} (P_{3}, P_{4}; P_{1}, P_{2}) = \mathrm{i} \delta_{\alpha \gamma}, \delta_{\beta \delta} (F^{(1)} + F^{(2)}),}\tag{21.7}\label{eq:21.7}\end{equation*}
+其中
+\begin{equation*}\archiveformula{\mathrm{i} F^{(1)} = - \mathrm{i} U (P_{3} - P_{1}),}\tag{21.8}\label{eq:21.8}\end{equation*}
+\begin{equation*}\archiveformula{\mathrm{i} F^{(2)} = \int G^{(0)} (P^{\prime}) U (P_{1} - P^{\prime}) G^{(0)} (P_{1} + P_{2} - P^{\prime}) U (P^{\prime} - P_{3}) \frac{\mathrm{d}^{4} P^{\prime}}{(2 \pi)^{4}}.}\tag{21.9}\label{eq:21.9}\end{equation*}
+
+将两个图(21.1c—d)展开,并用 \(F^{(2)}\) 把它们表达出来,可得:
+\begin{equation*}\archiveformula{\begin{array}{r l} & [ - \mathrm{i} \Sigma (P) ]_{\mathrm{c,d}} = - \int G^{(0)} (Q) F^{(2)} (P, Q; Q, P) \frac{\mathrm{d}^{4} Q}{(2 \pi)^{4}} + \\ & + 2 \int G^{(0)} (Q) F^{(2)} (P, Q; P, Q) \frac{\mathrm{d}^{4} Q}{(2 \pi)^{4}} \end{array}}\tag{21.10}\label{eq:21.10}\end{equation*}
+
+[其中以 \(F^{(1)}\) 代替 \(F^{(2)}\) 后，由这两个积分可得出\eqref{eq:21.5}式]. 两个积分前符号的区别与图(21.1d)中封闭圈的存在有关；第一图中的 \(\delta\) 因子给出 \(\delta_{\alpha \gamma}\delta_{\gamma \beta} = \delta_{\alpha \beta}\) ，而第二图中的 \(\delta\) 因子给出 \(\delta_{\alpha \beta}\delta_{\gamma \gamma} = 2\delta_{\alpha \beta}\).
+
+现在来计算 \(F^{(2)}\) 。由于 \(U(Q)\) 与 \(q_{0}\) 无关，所以对 \(dp_{0}^{\prime}\) 求积分归结为
+\begin{equation*}\archiveformula{\int_{- \infty}^{\infty} G^{(0)} (P^{\prime}) G^{(0)} (P_{1} + P_{2} - P^{\prime}) \frac{\mathrm{d} p_{0}^{\prime}}{2 \pi}.}\end{equation*}
+
+将\eqref{eq:9.9}式 \(G^{(0)}\) 代入这里（并考虑到 \(|p_0'| \to \infty\) 时积分是收敛的），我们在复数 \(p_0'\) 的半平面上用无穷大的半圆圈来封闭积分围道；这时，只当两个函数 \(G^{(0)}\) 的极点位于不同的半平面上，积分才不为零，即
+\begin{equation*}\archiveformula{\operatorname{sign} \left(p^{\prime} - p_{F}\right) = \operatorname{sign} \left(\left| \boldsymbol{p}_{1} + \boldsymbol{p}_{2} - \boldsymbol{p}^{\prime} \right| - p_{F}\right),}\tag{21.11}\label{eq:21.11}\end{equation*}
+
+最后我们得到：
+\begin{equation*}\archiveformula{\begin{array}{l} F^{(2)} \left(P_{3}, P_{4}; P_{1}, P_{2}\right) = \\ = - \int \frac{U (\boldsymbol{p}_{1} - \boldsymbol{p}^{\prime}) U (\boldsymbol{p}^{\prime} - \boldsymbol{p}_{3}) \operatorname{sign} (p^{\prime} - p_{\mathrm{F}})}{\omega_{1} + \omega_{2} + 2 \mu - \frac{1}{2 m} [ \boldsymbol{p}^{\prime 2} + (\boldsymbol{p}_{1} + \boldsymbol{p}_{2} - \boldsymbol{p}^{\prime})^{2} ] + \mathrm{i0} \cdot \operatorname{sign} (p^{\prime} - p_{\mathrm{F}})} \frac{\mathrm{d}^{3} p^{\prime}}{(2 \pi)^{3}}, \end{array}}\tag{21.12}\label{eq:21.12}\end{equation*}
+
+(式中 \(\omega_{1}\equiv p_{10},\omega_{2}\equiv p_{20}\) ). 同时,为了自然地考虑到\eqref{eq:21.11}式的要求,在被积式的分子中应作如下代换:
+\begin{equation*}\archiveformula{\operatorname{sign} \left(p^{\prime} - p_{F}\right)\rightarrow 1 - \theta \left(\boldsymbol{p}^{\prime}\right) - \theta \left(\boldsymbol{p}_{1} + \boldsymbol{p}_{2} - \boldsymbol{p}^{\prime}\right)}\end{equation*}
+% Source PDF p. 86
+其中 \(\theta(\boldsymbol{p})\) 为阶跃函数\eqref{eq:1.10}.
+
+我们在 \hyperref[sec:16]{\S~16} 中已经看到, 梯形图级数确定(真空中)双粒子相互散射幅. 因此\eqref{eq:21.12}式包含对散射幅各一级项的修正. 将\eqref{eq:21.8}式的 \(F^{(1)}\) 作如下代换后, 就能计及这个修正:
+\begin{equation*}\archiveformula{U (\boldsymbol{p}_{3} - \boldsymbol{p}_{1}) \rightarrow - \frac{4 \pi}{m} \operatorname{Ref} (\boldsymbol{p}_{3}, \boldsymbol{p}_{1})}\end{equation*}
+
+(其中f为精确到二级的真空散射幅)\footnote{切勿将本节中的 \(f\) 与准粒子相互作用函数相混淆！} ，同时从 \(F^{(2)}\) 的表达式\eqref{eq:21.12}中减去它在真空中数值的实部，即当 \(p_{F}=0,\mu=0\) 时，数值 \(\omega_{1}=p_{1}^{2}/2m,\omega_{2}=p_{2}^{2}/2m\) ，它们分别相应于两个真实的碰撞粒子的能量（图的“物理”外线）。此后便可以用能量为零时的值，即用散射长度a，去代换- \(Re f^{②}\) 。所以将有：
+\begin{equation*}\archiveformula{\begin{array}{l} F^{(2)} \left(P_{3}, P_{4}; P_{1}, P_{2}\right) = \\ = - \left(\frac{4 \pi a}{m}\right)^{2} \int \left\{\frac{\left[ 1 - \theta \left(\boldsymbol{p}^{\prime}\right) - \theta \left(\boldsymbol{p}_{1} + \boldsymbol{p}_{2} + \boldsymbol{p}^{\prime}\right) \right]}{\omega_{1} + \omega_{2} + 2 \mu - \frac{1}{2 m} \left[ p^{\prime 2} + \left(\boldsymbol{p}_{1} + \boldsymbol{p}_{2} - \boldsymbol{p}^{\prime}\right)^{2} \right] + i 0 \cdot \operatorname{sign} \left(p^{\prime} - p_{\mathrm{F}}\right)} - \right. \\ \left. - \mathrm{P} \frac{2 m}{p_{1}^{2} + p_{2}^{2} - p^{\prime 2} - \left(\boldsymbol{p}_{1} + \boldsymbol{p}_{2} - \boldsymbol{p}^{\prime}\right)^{2}} \right\} \frac{\mathrm{d}^{3} p^{\prime}}{(2 \pi)^{3}}. \end{array}}\tag{21.13}\label{eq:21.13}\end{equation*}
+
+第二项中的记号 P, 表示取主值积分; 这是利用规则 \eqref{eq:8.11} 分离出积分实部的结果.
+
+因为\eqref{eq:21.13}式对 \(P_{1}\) 和 \(P_{2}\) 是对称的，\eqref{eq:21.10}式中的两个积分相等，因此
+\begin{equation*}\archiveformula{[ - \mathrm{i} \Sigma (P) ]_{\mathrm{c,d}} = \int G^{(0)} (Q) F^{(2)} (P, Q; P, Q) \frac{\mathrm{d}^{4} Q}{(2 \pi)^{4}}.}\end{equation*}
+
+将\eqref{eq:21.13}式的第一项代入上式时,如果
+\begin{equation*}\archiveformula{\operatorname{sign} \left(p^{\prime} - p_{F}\right) = - \operatorname{sign} \left(q - p_{F}\right),}\tag{21.14}\label{eq:21.14}\end{equation*}
+则对 \(\mathrm{d}q_0\) 的积分不等于零，因此被积式的两个极点重新处于 \(q_0\) 的不同的半平面上。将\eqref{eq:21.13}式的第二项代入时，只有因子 \(G_0(Q)\) 与 \(q_0\) 有关，利用公式\eqref{eq:7.23}可求出对 \(\mathrm{d}q_0\) 的积分，并给出 \(N^{(0)}(\pmb {q})\) ——理想气体粒子的分布函数，即阶跃函数 \(\theta (\pmb {q})\) 。将(21.1a—d)全部图的贡献汇聚起来，结果我们得到：
+\begin{equation*}\archiveformula{\Sigma (\omega , \boldsymbol{p}) = \frac{2 \pi}{m} n (\mu) a + \Sigma^{(2)} (\omega , \boldsymbol{p}),}\tag{21.15}\label{eq:21.15}\end{equation*}
+
+\archivenote{② 在\eqref{eq:21.12}式中不能进行这种代换, 因为 \(p'\) 很大时, 将使积分发散. 但施行了上述减法之后 (当 \(p' \sim p_F\) 时) 积分做该代换也已收敛, 因而可以进行这种代换. 只减去积分的实部 (相应地将 \(U\) 换成 \(\operatorname{Re} f\) ) 是为了避开与散射幅虚部有关的困难. 因为当动量很小时 \(\operatorname{Re} f\) 按动量的偶次幂展开, 而 \(\operatorname{Im} f\) 按动量的奇次幂展开 (见第三卷 §132). 所以考虑 \(f\) 的动量依赖关系时, 将得出相对数量级为 \((q_F a)^2\) 的修正, 即这个修正是可以忽略的. 而将 \(U\) 换成 \(-4\pi f / m\), 则需考虑 \(f\) 的虚部, 这时将得出相对数量级为 \(p_F a\) 的修正.}
+
+% Source PDF p. 87
+式中
+\begin{equation*}\archiveformula{\begin{array}{l} \Sigma^{(2)} (\omega , \boldsymbol{p}) = \left(\frac{4 \pi a}{m}\right)^{2} \int \left\{\frac{[ 1 - \theta (\boldsymbol{p}^{\prime}) - \theta (\boldsymbol{p} + \boldsymbol{q} - \boldsymbol{p}^{\prime}) ] [ \theta (\boldsymbol{q}) - \theta (\boldsymbol{p}^{\prime}) ]}{\omega + \mu + \frac{1}{2 m} [ q^{2} - p^{\prime 2} - (\boldsymbol{p} + \boldsymbol{q} - \boldsymbol{p}^{\prime})^{2} ] + i 0 \cdot \operatorname{sign} (p^{\prime} - p_{\mathrm{F}})} - \right. \\ \left. - P \frac{2 m \theta (\boldsymbol{q})}{p^{2} + q^{2} - p^{\prime 2} + (\boldsymbol{p} + \boldsymbol{q} - \boldsymbol{p}^{\prime})^{2}} \right\} \frac{\mathrm{d}^{3} q \mathrm{d}^{3} p^{\prime}}{(2 \pi)^{6}}. \end{array}}\tag{21.16}\label{eq:21.16}\end{equation*}
+
+[积分号下第一项分子中的因子 \(\theta(\boldsymbol{q}) - \theta(\boldsymbol{p}')\) ，当满足条件\eqref{eq:21.14}时则换成 \(-\operatorname{sign}(q - p_{\mathrm{F}})\) ].
+
+我们首先指出, \(\Sigma\) 具有虚部. 这个虚部可以借助规则\eqref{eq:8.11}从\eqref{eq:21.16}式中分解出来,并用下式表出:
+\begin{equation*}\archiveformula{\begin{array}{r l} \text{ Im } \Sigma (\omega , p) & = - \left(\frac{4 \pi a}{m}\right)^{2} \pi \int \{\theta (q) [ 1 - \theta (p^{\prime}) ] [ 1 - \theta (p + q - p^{\prime}) ] - \\ & - [ 1 - \theta (q) ] \theta (p^{\prime}) \theta (p + q - p^{\prime}) \} \times \\ & \times \delta \left[ \omega + \mu + \frac{1}{2 m} (q^{2} - p^{\prime 2} - (p + q - p^{\prime})^{2}) \right] \frac{\mathrm{d}^{3} q \mathrm{d}^{3} p^{\prime}}{(2 \pi)^{6}} \end{array}}\tag{21.17}\label{eq:21.17}\end{equation*}
+
+[考虑到 \(\theta^{2}(\boldsymbol{p})\equiv\theta(\boldsymbol{p})\) ，已对花括号中的表达式作了变换].
+
+准粒子能谱,可根据\eqref{eq:14.13}式计算出来,即
+\begin{equation*}\archiveformula{\varepsilon (\boldsymbol{p}) = \frac{p^{2}}{2 m} + \frac{2 \pi}{m} n (\mu) a + \Sigma^{(2)} \left(\frac{p^{2}}{2 m} - \mu , \boldsymbol{p}\right)}\tag{21.18}\label{eq:21.18}\end{equation*}
+
+(在 \(\Sigma^{(2)}\) 中, 按需要的精确度可取 \(\varepsilon \approx p^{2}/2m\) ). \(\Sigma\) 的复数性表示激发有衰减 (Im \(\varepsilon \neq 0\) ).
+
+出现这种衰减,表明准粒子是不稳定的,这种不稳定性与准粒子可能有实际裂变过程有关. 准粒子可以放出自己的部分能量,并靠它产生准粒子对(粒子和空穴). 作为例子,我们来考查\eqref{eq:21.17}式积分号下花括号中的第一项. 根据阶跃函数的性质,如果
+\begin{equation*}\archiveformula{p^{\prime} > p_{F}, \quad | \boldsymbol{q} + \boldsymbol{p} - \boldsymbol{p}^{\prime} | > p_{F}, \quad q <   p_{F},}\end{equation*}
+则这一项不等于零. 这几个不等式对应于这样一种过程: 在此过程中, 初动量为 \(p(p > p_{\mathrm{F}})\) 的准粒子转变为动量为 \(p'\) 的状态 \((p > p' > p_{\mathrm{F}})\), 并且有 \(p - p'\) 的动量传递给费米球内 (动量 \(q < p_{\mathrm{F}}\) ) 的粒子, 后者被激发到费米球外动量为 \(q + p - p'\) 的状态; 这种转变相当于出现了动量为 \(-q\) (空穴) 和 \(q + p - p'\) 的两个新的元激发. \eqref{eq:21.17} 式中的 \(\delta\) 函数, 表明在这个过程中遵从能量守恒定律, 其中 \(\omega + \mu\) 起着准粒子初始能量 \(\varepsilon(p)\) 的作用:
+\begin{equation*}\archiveformula{\varepsilon (\boldsymbol{p}) = \varepsilon (\boldsymbol{p}^{\prime}) + [ \varepsilon (\boldsymbol{q} + \boldsymbol{p} - \boldsymbol{p}^{\prime}) - \varepsilon (\boldsymbol{q}) ]}\end{equation*}
+
+（此处，在一级近似下，只要取 \(\varepsilon(p) = p^2 / 2m\) 就够了）。按照上面指出的意义，以该等式确定的能量 \(\varepsilon(p)\) ，确实相应于费米球外 \((\varepsilon > \mu)\) 的准粒子。
+
+与此类似，\eqref{eq:21.17}式花括号内的第二项，是准粒子对产生于空穴的过程.
+
+% Source PDF p. 88
+此项给出了能量为 \(\varepsilon < \mu\) 的元激发的衰减。用图技术语言来说，准粒子可能产生对，表现为可能通过截断三条实线（其中，两条同方向，第三条反方向）而将 \(G\) 函数图分成两部分。在图(21.1c—d)中，这种分割是在两条虚线之间进行的。
+
+弱非理想气体情况是特殊的（与任意费米液体的一般情况相比），原因在于，这种情况中的准粒子能谱，不仅在费米面附近而且在整个动量值域内都有意义：因为“气态参数” \(ap_{F}\) 本是一个很小的量，所以准粒子衰减(Im \(\varepsilon\) )相当小。但是，这里我们只对两种极端情况得出最终的计算结果。
+
+在费米面附近 \((|p-p_{\mathrm{F}}|<<p_{\mathrm{F}})\) ，得到：
+\begin{equation*}\archiveformula{\mathrm{Re} \varepsilon = \mu + (p - p_{\mathrm{F}}) p_{\mathrm{F}} / m^{*},}\end{equation*}
+其中 \(\mu\) 和 \(m^{*}\) 分别由\eqref{eq:6.14}和\eqref{eq:6.17}式决定．得出的准粒子衰减为：
+\begin{equation*}\archiveformula{\operatorname{Im} \varepsilon = - \frac{1}{\pi m} (p_{\mathrm{F}} a)^{2} (p - p_{\mathrm{F}})^{2} \operatorname{sign} (p - p_{\mathrm{F}}).}\tag{21.19}\label{eq:21.19}\end{equation*}
+
+此表达式与 \((p - p_{\mathrm{F}})^2\) 成比例具有明显的来源：所出现的一个因子 \(p - p_{\mathrm{F}}\) ，乃是动量空间一个区域（薄球壳）的厚度，准粒子对所由产生的准粒子，其动量即属于此区域．还有一个同样的因子，则是在其中产生准粒子对的壳层的厚度．我们顺便指出，这些见解对任何费米液体都是适用的，因此在费米面附近总有 \(\operatorname{Im} \varepsilon \propto (p - p_{\mathrm{F}})^2①\)
+
+在大动量的情况下， \(p \gg p_{\mathrm{F}}\) （但仍保持 \(pa \ll 1\) ），我们有：
+\begin{equation*}\archiveformula{\varepsilon = \left(\frac{p^{2}}{2 m} + \frac{2 p_{\mathrm{F}}^{2}}{3 \pi m} p_{\mathrm{F}} a\right) - \mathrm{i} \frac{p_{\mathrm{F}} p}{3 \pi m} (p_{\mathrm{F}} a)^{2}.}\tag{21.20}\label{eq:21.20}\end{equation*}
+
+在两种情况下, 比值 \(\operatorname{Im} \varepsilon / \operatorname{Re} \varepsilon\) 都小. 当 \(p \sim p_{\mathrm{F}}\) 时, 这个比值达到最大值, 即使在这里它 \(\sim (p_{\mathrm{F}} a)^2 << 1\).
+
+最后,我们引入弱非理想气体格林函数的重整化常数值.该常数可用如下公式算出:
+\begin{equation*}\archiveformula{\frac{1}{Z} = 1 - \frac{\partial \Sigma (\omega , p)}{\partial \omega} \Bigg |_{\omega = 0, p = p_{\mathrm{F}}},}\end{equation*}
+
+因而它等于
+\begin{equation*}\archiveformula{Z = 1 - \frac{8 \ln 2}{\pi^{2}} (p_{\mathrm{F}} a)^{2}.}\tag{21.21}\label{eq:21.21}\end{equation*}
+
+\archivenote{① 当温度不等于零时, 将这个量对热平衡分布求平均, 可得出准粒子衰减与 \(T^2\) 成比例的结果, 关于这一点已在 \hyperref[sec:1]{\S~1} 中讲过.}

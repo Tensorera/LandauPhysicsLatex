@@ -1,0 +1,31 @@
+\setcounter{section}{15}\section{Energy dissipation in an incompressible fluid}\label{sec:16}
+
+% Source PDF p. 62
+The presence of viscosity results in the dissipation of energy, which is finally transformed into heat. The calculation of the energy dissipation is especially simple for an incompressible fluid.
+
+The total kinetic energy of an incompressible fluid is
+\begin{equation*}\archiveformula{E_{\mathrm{kin}} = \frac{1}{2} \rho \int v^{2} \mathrm{d} V.}\end{equation*}
+
+We take the time derivative of this energy, writing \(\partial(\frac{1}{2}\rho v^2) / \partial t = \rho v_i\partial v_i / \partial t\) and substituting for \(\partial v_{i} / \partial t\) the expression for it given by the Navier-Stokes equation:
+\begin{equation*}\archiveformula{\frac{\partial v_{i}}{\partial t} = - v_{k} \frac{\partial v_{i}}{\partial x_{k}} - \frac{1}{\rho} \frac{\partial p}{\partial x_{i}} + \frac{1}{\rho} \frac{\partial \sigma_{i k}^{\prime}}{\partial x_{k}}.}\end{equation*}
+
+The result is
+\begin{equation*}\archiveformula{\begin{array}{l} \frac{\partial}{\partial t} (\frac{1}{2} \rho v^{2}) = - \rho \mathbf{v} \cdot (\mathbf{v} \cdot \mathbf{g r a d}) \mathbf{v} - \mathbf{v} \cdot \mathbf{g r a d} p + v_{i} \frac{\partial \sigma_{i k}^{\prime}}{\partial x_{k}} \\ = - \rho (\mathbf{v} \cdot \mathbf{g r a d}) \left(\frac{1}{2} v^{2} + \frac{p}{\rho}\right) + \operatorname{div} (\mathbf{v} \cdot \boldsymbol{\sigma}^{\prime}) - \sigma_{i k}^{\prime} \frac{\partial v_{i}}{\partial x_{k}}. \end{array} .}\end{equation*}
+
+Here \(\mathbf{v} \cdot \sigma'\) denotes the vector whose components are \(v_i \sigma'_{ik}\). Since \(\operatorname{div} \mathbf{v} = 0\) for an incompressible fluid, we can write the first term on the right as a divergence:
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \left(\frac{1}{2} \rho v^{2}\right) = - \operatorname{div} \left[ \rho \mathbf{v} \left(\frac{1}{2} v^{2} + \frac{p}{\rho}\right) - \mathbf{v} \cdot \boldsymbol{\sigma}^{\prime} \right] - \sigma_{i k}^{\prime} \frac{\partial v_{i}}{\partial x_{k}}.}\tag{16.1}\label{eq:16.1}\end{equation*}
+
+The expression in brackets is just the energy flux density in the fluid: the term \(\rho \mathbf{v}(\frac{1}{2} v^2 + p / \rho)\) is the energy flux due to the actual transfer of fluid mass, and is the same as the energy flux in an ideal fluid (see \eqref{eq:10.5}). The second term, \(\mathbf{v} \cdot \sigma'\), is the energy flux due to processes of internal friction. For the presence of viscosity results in a momentum flux \(\sigma'_{ik}\); a transfer of momentum, however, always involves a transfer of energy, and the energy flux is clearly equal to the scalar product of the momentum flux and the velocity.
+
+If we integrate \eqref{eq:16.1} over some volume \(V\), we obtain
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \int \frac{1}{2} \rho v^{2} \mathrm{d} V = - \oint \left[ \rho \mathbf{v} \left(\frac{1}{2} v^{2} + \frac{p}{\rho}\right) - \mathbf{v} \cdot \boldsymbol{\sigma}^{\prime} \right] \cdot \mathrm{d} \mathbf{f} - \int \sigma_{i k}^{\prime} \frac{\partial v_{i}}{\partial x_{k}} \mathrm{d} V.}\tag{16.2}\label{eq:16.2}\end{equation*}
+
+The first term on the right gives the rate of change of the kinetic energy of the fluid in V owing to the energy flux through the surface bounding V. The integral in the second term is consequently the decrease per unit time in the kinetic energy owing to dissipation.
+
+If the integration is extended to the whole volume of the fluid, the surface integral vanishes (since the velocity vanishes at infinity\footnote{We are considering the motion of the fluid in a system of coordinates such that the fluid is at rest at infinity. Here, and in similar cases, we speak, for the sake of definiteness, of an infinite volume of fluid, but this implies no loss of generality. For a fluid enclosed in a finite volume, the surface integral again vanishes, because the velocity at the surface vanishes.}), and we find the energy dissipated per unit time in the whole fluid to be
+\begin{equation*}\archiveformula{\dot{E}_{\mathrm{kin}} = - \int \sigma_{i k}^{\prime} \frac{\partial v_{i}}{\partial x_{k}} \mathrm{d} V = - \frac{1}{2} \int \sigma_{i k}^{\prime} \left(\frac{\partial v_{i}}{\partial x_{k}} + \frac{\partial v_{k}}{\partial x_{i}}\right) \mathrm{d} V,}\end{equation*}
+% Source PDF p. 63
+since the tensor \(\sigma_{ik}^{\prime}\) is symmetrical. In incompressible fluids, the tensor \(\sigma_{ik}^{\prime}\) is given by \eqref{eq:15.8}, so that we have finally for the energy dissipation in an incompressible fluid
+\begin{equation*}\archiveformula{\dot{E}_{\mathrm{kin}} = - \frac{1}{2} \eta \int \left(\frac{\partial v_{i}}{\partial x_{k}} + \frac{\partial v_{k}}{\partial x_{i}}\right)^{2} \mathrm{d} V.}\tag{16.3}\label{eq:16.3}\end{equation*}
+
+The dissipation leads to a decrease in the mechanical energy, i.e. we must have \(\dot{E}_{kin} < 0\). The integral in \eqref{eq:16.3}, however, is always positive. We therefore conclude that the viscosity coefficient \(\eta\) is always positive.

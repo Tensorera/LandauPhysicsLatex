@@ -1,0 +1,71 @@
+\setcounter{section}{62}\section{放大性与不透明性}\label{sec:63}
+
+% Source PDF p. 268
+迄今为止,我们分析了关于某个初始瞬间具有规定空间变化的微扰,随时间发展的不稳定性问题.这种微扰的傅里叶展式包括具有波矢k为实值的分量,它们与时间的依存关系由频率 \(\omega(k)\) 予以确定,这里 \(\omega(k)\) 是色散关系的复根.
+
+然而, 关于不稳定性问题还有另一种可能的提法, 其中我们考虑在某个空间区域建立起具有规定时间变化的一个微扰. 这种微扰的傅里叶展式包含具有实频率 \(\omega\) 的分量, 它们在空间的传播由波数 \(k(\omega)\) 予以确定, 这里 \(k(\omega)\) 由求解色散关系 (这次是给定 \(\omega\) 求 \(k\) ) 而得出; 相应地, 波数 (而非频率) 是复数 (如在上节中那样, 我们考虑一维问题, 因而写 \(k \equiv k_x\) 来代替波矢 \(k\). )
+
+波数是复数的事实可有各种含义。有些情况下它可能只不过意味着有关波不能在介质中传播(不透明性)；另外一些情况下它可能意味着当波从波源传播出时被介质所放大(放大性)。我们必须立刻强调 \(\operatorname{Im} k\) 的正负号显然不能成为区别这两种可能性的判据：波可以在正的和负的 \(x\) 方向传播，而传播方向的改变等价于 \(k\) 的正负号的改变。
+
+物理上很明显的是, 只有不稳定介质才能够具有放大性质. 因此, 例如, 预先很清楚的是, 对于等离体中具有色散关系 \(\omega^{2} = \Omega_{\mathrm{e}}^{2} + c^{2}k^{2}\) 的横电磁波 (见 \hyperref[sec:32]{\S~32}, 题1), 在频率 \(\omega < \Omega_{\mathrm{e}}\) 时有不透明性, 因为这时 \(k(\omega)\) 是虚数; 实际上, 这个方程所给出的函数 \(\omega(k)\) 对所有实 \(k\) 都是实数, 所以系统显然是稳定的.
+
+为了问题的严格表述,让我们考虑关于坐标 x 的一个点源(或所谓信号).它在 t=0 开始,从而产生一个单色(具有某个频率 \(\omega_{0}\) 的)微扰 \(\psi\) (系统对信号的响应).于是点源强度是
+\begin{equation*}\archiveformula{\begin{array}{r l r} {g (t, x) = 0  ,} & & {\text{\text{当}} t <   0  ,} \\ {g (t, x) = \mathrm{const} \cdot \delta(x)   \mathrm{e}^{- \mathrm{i} \omega_{0} t}  ,} & & {\text{\text{当}} t > 0.} \end{array}}\tag{63.1}\label{eq:63.1}\end{equation*}
+
+对于微扰 \(\psi\) 的物理本质以及同样这与源强度 g 的物理本质之间的关系, 我们将不作具体说明. 唯一要点是微扰的 \(\omega k\) 分量通过其源由下列形式的表达式
+\begin{equation*}\archiveformula{\psi_{\omega k} = g_{\omega k} / \Delta (\omega , k)}\tag{63.2}\label{eq:63.2}\end{equation*}
+
+予以确定．这种表达式是由系统的非齐次线性化“运动方程”推导得出的，在其中 \(g(t,x)\) 充当“右边”（正如\eqref{eq:62.4}一样，是具有初条件由函数 \(g(0,x)\) 所规定的齐次方程的解）。对于源\eqref{eq:63.1}有①
+% Source PDF p. 269
+\begin{equation*}\archiveformula{g_{\omega k} = \frac{\text{ const }}{\mathrm{i} (\omega - \omega_{0})}.}\tag{63.3}\label{eq:63.3}\end{equation*}
+
+于是函数 \(\psi (t,x)\) 由反演公式求出为
+\begin{equation*}\archiveformula{\psi (t, x) = \text{ const } \int_{- \infty + i \sigma}^{\infty + i \sigma} \Phi (\omega , x) \frac{\mathrm{e}^{- i \omega t}}{\mathrm{i} (\omega - \omega_{0})} \frac{\mathrm{d} \omega}{2 \pi},}\tag{63.4}\label{eq:63.4}\end{equation*}
+\begin{equation*}\archiveformula{\Phi (\omega , x) = \int_{- \infty}^{\infty} \frac{\mathrm{e}^{\mathrm{i} k x}}{\Delta (\omega , k)} \mathrm{d} k.}\tag{63.5}\label{eq:63.5}\end{equation*}
+
+这个表达式必须满足方程 \(\psi(t,x)=0\) （对 t<0），与问题的条件一致：仅在 t=0 源启动后微扰才出现.
+
+现在的问题是寻求定态条件下[即在微扰源开始起作用很长时间后 \((t\to\) \(\infty)\) ]远离源处 \((|x|\rightarrow \infty)\psi (t,x)\) 的渐近表达式．于是，如果当 \(x\to \pm \infty\) 时，微扰趋于零，则我们有不透明性.如果微扰在离源的一个方向或另一方向增加，则有放大性．两种情况我们都可显然说只有对流不稳定(或稳定)系统．对于绝对不稳定性，在空间每一点微扰都随时间无限增加，因此不可能达到稳定条件.
+
+转向寻求所需要的渐近形式,我们首先注意到 \(t \to \infty\) 的渐近极限必须在 \(|x| \to \infty\) 之前采取:因为在有限时间内微扰不能传播至无穷,对有限 t 当 \(|x| \to \infty\) 时 \(\psi \to 0\).
+
+如同在 \hyperref[sec:62]{\S~62} 中那样, 我们将\eqref{eq:63.4}中对 \(\omega\) 的积分围道向下移动, 以便得到 \(t \to \infty\) 时的渐近表达式. 函数 \(\Phi(\omega, x)\) 的解析性质与 \hyperref[sec:62]{\S~62} 中函数 \(\varphi(\omega, x)\) 的类似. 因为假设系统仅是对流不稳定的, 则 \(\Phi(\omega, x)\) 在 \(\omega\) 的上半平面没有任何奇点, 而\eqref{eq:63.4}中被积表达式的最高奇点是实轴上的极点 \(\omega = \omega_0\). 因此, 当 \(t \to \infty\) 时的渐近形式是
+\begin{equation*}\archiveformula{\psi (t, x) \propto e^{- i \omega_{0} t} \Phi (\omega_{0}, x).}\tag{63.6}\label{eq:63.6}\end{equation*}
+为寻求当 \(|x| \to \infty\) 时函数 \(\Phi(\omega_0, x)\) 的渐近形式，现在我们必须（对 \(x > 0\) 时）向上移动或（对 \(x < 0\) 时）向下移动对 \(k\) 的积分路径，直至它贴附于\eqref{eq:63.5}中被积表达式的极点上（即，方程 \(\Delta(\omega_0, k) = 0\) 的根上）.
+
+令 \(k_{+}(\omega)\) 和 \(k_{-}(\omega)\) 分别表示当 \(\operatorname{Im} \omega \to \infty\) 时位于 \(k\) 的上半平面和下半平面的极点。当 \(\operatorname{Im} \omega\) 减小时，极点移动，而对于实 \(\omega = \omega_0\) ，它们或者仍留在原先半平面，或者进入另外的半平面。在第一种情况， \(\Phi(\omega_0, x)\) 中的积分围道仍留在实轴上（如图22a所示）；而在第二种情况，围道变形如图22b所示绕过“跑”进另一半平面的极点 \(k_{+}(\omega_0)\) 和 \(k_{-}(\omega_0)\) （点A和C）。当积分围道移向上或移向下，两种情况下它都分别贴附于极点 \(k_{+}\) 和 \(k_{-}\). 当 \(x \to +\infty\) 时, 函数 \(\psi(t, x)\) 的渐近形式由来自最低极点 \(k_{+}(\omega_{0})\) 的贡献决定; 而当 \(x \to -\infty\) 时, 则由最高极点 \(k_{-}(\omega_{0})\) 决定. 换句话说, 这个极点是最接近实轴的 (如果给定一类的所有极点仍处于其原先半平面), 或者是最远离实轴的 (如果那些极点已移动进入另一半平面). 用这些 \(k_{+}\) 和 \(k_{-}\) 值, 我们有
+
+\archivenote{① 在计算 \(g_{\omega k}\) 时，必须记住反演变换公式中的积分是沿 \(\operatorname{Im} \omega > 0\) 的围道取的：因此当 \(t \to \infty\) 时 \(\mathrm{e}^{\mathrm{i}\omega t} \to 0.\)}
+% Source PDF p. 270
+\begin{equation*}\archiveformula{\left. \begin{array}{l} {{\psi (t, x) \propto \exp \{\mathrm{i} k_{+} (\omega_{0}) x - \mathrm{i} \omega_{0} t \},   \text{\text{当}}   x > 0  ,}} \\ {{\psi (t, x) \propto \exp \{\mathrm{i} k_{-} (\omega_{0}) x - \mathrm{i} \omega_{0} t \},   \text{\text{当}}   x <   0.}} \end{array} \right\}}\tag{63.7}\label{eq:63.7}\end{equation*}
+
+对于稳定系统, 当 \(\omega = \omega_{0}\) 时, 所有极点仍处于其原先半平面, 的确, 因为不存在 \(\mathrm{Im}\omega(k) > 0\) (对实 k) 的振荡分支意味着仅对 \(\mathrm{Im}\omega < 0\) 的极点才能穿过实轴. 因此, 在 \eqref{eq:63.7} 中
+\begin{equation*}\archiveformula{\operatorname{Im} k_{+} \left(\omega_{0}\right) > 0, \quad \operatorname{Im} k_{-} \left(\omega_{0}\right) <   0,}\end{equation*}
+所以发自源的波在两个方向都是阻尼的.
+
+在对流不稳定性的情况, \(k(\omega)\) 到达实轴具有 \(\mathrm{Im}\omega>0\) 。因此,显然有极点 \(k_{+}\) 或 \(k_{-}\) 已进入对 \(\omega=\omega_{0}\) 的另一半平面,即它们具有 \(\mathrm{Im}k_{+}(\omega_{0})<0\) 或 \(\mathrm{Im}k_{-}(\omega_{0})>0\) 。这种极点 \(k_{+}(\omega_{0})\) 或 \(k_{-}(\omega_{0})\) 的存在分别使波向源的右边或源的左边得到放大.
+
+总结上述论据,在对流不稳定的系统中,对于自源发出的频率为 \(\omega_{0}\) 的波,我们得出区分不透明性和放大性的下列判据:具有复 \(k(\omega_{0})\) 和实 \(\omega_{0}\) 的波,对给定 \(Re\omega = \omega_{0}\),当 \(Im\omega\) 从 \(+\infty\) 变至 0 时,如果 \(\mathrm{Im}k(\omega)\) 变号,则波被放大;如果 \(\mathrm{Im}k(\omega)\) 并不变号,则有不透明性.
+
+我们注意到, 这个判据起源于因果性的必要条件. 当源瞬时开始起作用时, 当 \(x \to \pm \infty\) 时, 微扰必需总是减小的, 这简单地因为在有限时间内它不能传播至无穷. 另一方面, 源的这种“无限快速地”突现能如 \(\mathrm{e}^{-\mathrm{i}\omega t}\) 那样发生, 带有 \(\operatorname{Im}\omega \to \infty\). 因此很明显, (对实 \(\omega\) ) 在离源的任一方向被放大的波, 当 \(\operatorname{Im}\omega \to \infty\) 时, 在该方向必然被阻尼, 这导致上面所表述的判据.
+
+所得到的结果还有另一方面，它使我们能决定具有吸收或放大的介质中波传播的方向。在不透明介质中（即，当 \(\omega\) 和 \(k\) 为实量），传播的物理方向是群速度矢量的方向。特别是在一维情况，具有正或负导数 \(\mathrm{d}\omega / \mathrm{d}k\) 的波分别在正或负 \(x\) 方向运动。然而，在具有吸收或放大的介质中，我们可以说 \(k_{+}\) 群和 \(k_{-}\) 群的波分别沿正向和负向传播。对于实 \(\omega\) 和 \(k\) 这个一般表述与前面的表述相同： \(\omega\) 和 \(k\) 的小变化由关系式
+\begin{equation*}\archiveformula{\delta k = \frac{\delta \omega}{\mathrm{d} \omega / \mathrm{d} k}}\end{equation*}
+
+相联系. 由此可见, 如果 \(\omega\) 有虚部 \(\operatorname{Im} \omega > 0, k\) 按 \(\mathrm{d}\omega / \mathrm{d}k > 0\) 或 \(< 0\) 而移入上半或下半平面.
+
+作为 \hyperref[sec:62]{\S~62} 和 \hyperref[sec:63]{\S~63} 中推导的判据的应用的简单例子, 让我们考虑 \hyperref[sec:61]{\S~61} 中讨
+
+% Source PDF p. 271
+论过的冷等离体中冷电子束的不稳定性．对于这个系统的色散关系是
+\begin{equation*}\archiveformula{\frac{\Omega_{\mathrm{e}}^{2}}{\omega^{2}} + \frac{\Omega_{\mathrm{e}}^{\prime 2}}{(\omega - k V)^{2}} = 1}\tag{63.8}\label{eq:63.8}\end{equation*}
+
+(见\eqref{eq:61.6};对于在束的方向传播的波, \(k\cdot V=kV\) ). 这个方程的根 \(k(\omega)\) ，当 \(|\omega|\to\infty\) 时，具有形式①
+\begin{equation*}\archiveformula{k = \left(\omega \pm \Omega_{\mathrm{e}}^{\prime}\right) / V.}\tag{63.9}\label{eq:63.9}\end{equation*}
+
+当 \(\operatorname{Im}\omega \to \infty\) 时，两个根是在相同（上）半平面，即，两者是在 \(k_{+}(\omega)\) 类。因此，在它们的运动中，当 \(\operatorname{Im}\omega\) 减小时，它们不能箍住 \(k\) 围道，所以不稳定性是对流性的。初始瞬间所产生的微扰的渐近行为由频率 \(\omega = \Omega_{\mathrm{e}}\) 予以确定，邻近该频率方程\eqref{eq:63.8}的根按
+\begin{equation*}\archiveformula{k^{2} = \frac{\Omega_{\mathrm{e}} \Omega_{\mathrm{e}}^{\prime 2}}{2 V^{2} (\omega - \Omega_{\mathrm{e}})}}\tag{63.10}\label{eq:63.10}\end{equation*}
+
+趋于无穷．因而，当 \(t\to \infty\) 时，微扰中仅留有未阻尼等离体波.
+
+对实值 \(\omega < \Omega_{\mathrm{e}}\) ，方程\eqref{eq:63.8}具有两个复共轭根 \(k(\omega)\).其中 \(\operatorname{Im}k(\omega) < 0\) 的一个已从上半平面移至下半平面．因而，当波由源以频率 \(\omega_0 < \Omega_{\mathrm{e}}\) 传播时，它们在 \(x > 0\) 的方向即“顺束流”方向是被放大的.

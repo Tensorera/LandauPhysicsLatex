@@ -1,0 +1,128 @@
+## 题面
+
+> [中文第 9 卷 · §73 · 第 1 题 · 原书 PDF 第 299 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch07-ex-s73-problems.tex) / [英文第 9 卷 · §73 · 第 1 题 · 原书 PDF 第 319 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch07-ex-s73-problems.tex)
+
+设自旋量子数 $S\gg1$。求简单立方铁磁晶格的磁化强度和热容量中由自旋波量子相互作用产生的修正。交换积分只在沿立方晶轴相邻的原子对之间非零。
+
+## 解答
+
+### 解题思路
+
+在低温自旋波近似中，先用自由自旋波的热平均求四次相互作用项对自由能的一阶修正。磁化强度要对外场求导，因此要在积分中暂时保留塞曼能隙，求导后再取零场极限。
+
+### 最近邻交换与相互作用自由能
+
+设晶格常数为 $a$，最近邻交换积分为 $J_0>0$，格点数为 $N=V/a^3$。每个格点有六个最近邻，故
+
+$$
+\begin{aligned}
+J(\boldsymbol k)&=2J_0\big(\cos k_xa+\cos k_ya+\cos k_za\big),\\
+J(\boldsymbol k)&=J_0\left[6-a^2k^2+\frac{a^4}{12}
+(k_x^4+k_y^4+k_z^4)+O(a^6k^6)\right].
+\end{aligned}
+$$
+
+常数项为 $6J_0$，由六个最近邻直接确定。取 $\Delta=2\beta\mathfrak H$ 为塞曼能隙，其中 $\beta$ 为玻尔磁子。自由自旋波能量为 $S[J(\boldsymbol 0)-J(\boldsymbol k)]+\Delta$。在 $T\ll SJ_0$ 的低温区，热激发的波矢满足 $ka\ll1$，首项计算可用
+
+$$
+\varepsilon_{\boldsymbol k}=Dk^2+\Delta,\qquad D=SJ_0a^2.
+$$
+
+为确定相互作用的计数因子，从每条只计一次的最近邻交换键 $-J_0\hat{\boldsymbol S}_i\cdot\hat{\boldsymbol S}_j$ 出发。取自旋量子化轴沿有序自旋方向，令 $\hat n_i=\hat a_i^\dagger\hat a_i$。在大 $S$ 展开中，$\hat S_i^z=S-\hat n_i$，$\hat S_i^+\simeq\sqrt{2S}(1-\hat n_i/(4S))\hat a_i$，$\hat S_i^-$ 为其厄米共轭。定义自由热平均
+
+$$
+\bar n=\langle\hat a_i^\dagger\hat a_i\rangle_0,\qquad
+g_\mu=\langle\hat a_i^\dagger\hat a_{i+a\boldsymbol e_\mu}\rangle_0
+=\frac1N\sum_{\boldsymbol k}\cos(k_\mu a)n_{\boldsymbol k},
+\qquad
+n_{\boldsymbol k}=\frac{1}{e^{(Dk^2+\Delta)/T}-1}.
+$$
+
+这里 $\boldsymbol e_\mu$ 为正向立方晶轴的单位矢量，$g_\mu$ 因波矢反演对称而为实数。纵向乘积的四次项为 $-J_0\hat n_i\hat n_j$，其平均为 $-J_0(\bar n^2+g_\mu^2)$。横向乘积中的四次项，例如 $\hat n_i\hat a_i\hat a_j^\dagger$，有两种玻色收缩，平均为 $2\bar n g_\mu$。计入 $\hat S_i^+\hat S_j^-$ 和 $\hat S_i^-\hat S_j^+$ 后，横向四次项共贡献 $2J_0\bar n g_\mu$。因此每条键的一阶自由能修正为 $-J_0(\bar n-g_\mu)^2$，全晶格给出
+
+$$
+F_{\rm int}=-NJ_0\sum_{\mu=x,y,z}(\bar n-g_\mu)^2.
+$$
+
+因为 $\bar n-g_\mu=N^{-1}\sum_{\boldsymbol k}[1-\cos(k_\mu a)]n_{\boldsymbol k}$，每个波矢的最低有效项都是二次的。令 $I_\mu=N^{-1}\sum_{\boldsymbol k}k_\mu^2 n_{\boldsymbol k}$，可得
+
+$$
+F_{\rm int}\simeq -\frac{NJ_0a^4}{4}\sum_\mu I_\mu^2.
+$$
+
+### 热积分与热力学导数
+
+令 $z=e^{-\Delta/T}$，$x=T/(4\pi SJ_0)$。用 $N^{-1}\sum_{\boldsymbol k}\to a^3\int{\rm d}^3k/(2\pi)^3$ 和玻色级数 $n_{\boldsymbol k}=\sum_{\ell=1}^{\infty}z^\ell e^{-\ell D k^2/T}$。高斯积分给出
+
+$$
+a^3\int\frac{{\rm d}^3k}{(2\pi)^3}k_\mu^2e^{-\ell Dk^2/T}
+=\frac{T}{2Da^0\ell}\,a^3
+\left(\frac{T}{4\pi\ell D}\right)^{3/2}
+=\frac{T}{2Da^0}x^{3/2}\ell^{-5/2}.
+$$
+
+因而 $I_\mu=(T/2D)x^{3/2}\operatorname{Li}_{5/2}(z)$，其中 $\operatorname{Li}_s(z)=\sum_{\ell\ge1}z^\ell/\ell^s$。代回得到
+
+$$
+F_{\rm int}\simeq-3\pi^2NJ_0x^5\operatorname{Li}_{5/2}^2(z).
+$$
+
+先用 $\partial_{\mathfrak H}\operatorname{Li}_{5/2}(z)=-(2\beta/T)\operatorname{Li}_{3/2}(z)$ 求磁化强度修正 $M_{\rm int}=-(1/V)\partial_{\mathfrak H}F_{\rm int}$，再令 $\mathfrak H\to0^+$。以饱和磁化强度 $M_{\rm sat}=2\beta NS/V$ 作分母，得到
+
+$$
+\frac{M_{\rm int}}{M_{\rm sat}}
+=-\frac{3\pi\,\zeta(3/2)\zeta(5/2)}{2S^2}
+\left(\frac{T}{4\pi SJ_0}\right)^4.
+$$
+
+在所保留的低温阶次，以零场总磁化强度作分母也给出相同的首项。热容量修正在零场由 $C_{\rm int}=-T\,\partial_T^2 F_{\rm int}$ 得到。此时 $\operatorname{Li}_{5/2}(1)=\zeta(5/2)$，且 $x^5\propto T^5$，所以
+
+$$
+C_{\rm int}
+=\frac{15\pi N\,\zeta^2(5/2)}{S}
+\left(\frac{T}{4\pi SJ_0}\right)^4.
+$$
+
+这里求得的是相互作用本身的贡献。自由自旋波色散中比 $Dk^2$ 更高次的项也会改变热力学量，其贡献来自自由能的另一部分。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. Each atom has six nearest neighbours. From the definition (73.7) we find
+
+$$
+J (\mathbf {k}) = 2 J _ {0} (\cos k _ {x} a + \cos k _ {y} a + \cos k _ {z} a),
+$$
+
+where $J_{0}$ is the exchange integral for a pair of adjacent atoms, and a the edge length of a cubic cell. For small k,
+
+$$
+J (\mathbf {k}) \approx J _ {0} [ 2 - a ^ {2} k ^ {2} + \frac {1}{1 2} a ^ {4} (k _ {x} ^ {4} + k _ {y} ^ {4} + k _ {z} ^ {4}) ].
+$$
+
+Hence
+
+$$
+U (\mathbf {k} _ {1}, \mathbf {k} _ {2}; \mathbf {k} _ {1}, \mathbf {k} _ {2}) = - \frac {a ^ {7} J _ {0}}{4 V} (k _ {1 x} ^ {2} k _ {2 x} ^ {2} + k _ {1 y} ^ {2} k _ {2 y} ^ {2} + k _ {1 z} ^ {2} k _ {2 z} ^ {2});
+$$
+
+the terms that are odd functions of $\mathbf{k}_1$ and $\mathbf{k}_2$ are omitted. The magnon energy is, according to (72.14),
+
+$$
+\varepsilon (\mathbf {k}) = S J _ {0} a ^ {2} k ^ {2} + 2 \beta \xi .
+$$
+
+The calculation of the integral (73.12) gives the results
+
+$$
+\frac {M _ {\mathrm{int}}}{M} = - \frac {3 \pi \zeta (3 / 2) \zeta (5 / 2)}{2 S ^ {2}} \left(\frac {T}{4 \pi S J _ {0}}\right) ^ {4},
+$$
+
+$$
+C _ {\mathrm{int}} = \frac {1 5 \pi \zeta^ {2} (5 / 2) N}{S} \left(\frac {T}{4 \pi S J _ {0}}\right) ^ {4},
+$$
+
+where $\zeta$ denotes the zeta function.
+
+---

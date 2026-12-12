@@ -1,0 +1,92 @@
+## 题面
+
+> [中文第 9 卷 · §89 · 第 2 题 · 原书 PDF 第 366 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch09-ex-s89-problems.tex) / [英文第 9 卷 · §89 · 第 2 题 · 原书 PDF 第 388 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch09-ex-s89-problems.tex)
+
+在无限液体中，某个内部参数的缓慢弛豫使第二黏滞系数 $\zeta(\omega)$ 很大，并随角频率 $\omega$ 变化。求液体的压强涨落关联函数。
+
+## 解答
+
+### 解题思路
+
+压强涨落通过密度涨落与纵向运动相联系。先用连续性方程消去纵向速度，求随机应力到密度的响应，再用涨落耗散关系把随机应力谱写成第二黏滞系数实部的函数。
+
+### 纵向响应与随机应力
+
+设 $\rho$ 为平衡质量密度，$\tau$ 为内部参数的弛豫时间。记 $u_0$ 为该参数始终能达到局部平衡时的声速，$u_\infty$ 为该参数在声振荡中保持不变时的声速，并令 $\Delta u^2=u_\infty^2-u_0^2$。采用平面波约定 $e^{\mathrm i(\mathbf k\cdot\mathbf r-\omega t)}$，单一弛豫过程给出的第二黏滞系数为
+
+$$
+\zeta(\omega)=\frac{\rho\tau\Delta u^2}{1-\mathrm i\omega\tau},
+\qquad
+\operatorname{Re}\zeta(\omega)=\frac{\rho\tau\Delta u^2}{1+\omega^2\tau^2}.
+$$
+
+取第二黏滞主导的近似，忽略剪切黏滞与热传导项。公式所求的 $\delta P$ 是按内部参数的局部平衡状态定义的热力学压强涨落。在所保留的绝热声学通道中，$\delta P=u_0^2\delta\rho$。内部参数偏离平衡产生的附加应力已计入 $\zeta(\omega)$ 项及其随机应力。记 $v_L$ 为沿 $\mathbf k$ 的速度分量，$\pi$ 为采用压强符号约定的随机应力，则线性连续性方程和纵向动量方程为
+
+$$
+-\mathrm i\omega\delta\rho+\mathrm i k\rho v_L=0,
+\qquad
+-\mathrm i\omega\rho v_L
+=-\mathrm i k\left(u_0^2\delta\rho-\mathrm i k\zeta(\omega)v_L+\pi\right).
+$$
+
+对 $k>0$，代入 $\rho v_L=(\omega/k)\delta\rho$，得到
+
+$$
+\left(u_0^2-\frac{\omega^2}{k^2}
+-\frac{\mathrm i\omega\zeta(\omega)}{\rho}\right)\delta\rho=-\pi.
+$$
+
+### 压强关联谱
+
+采用双边频谱约定，即对等时差关联的空间与时间变量作变换，变换核为 $e^{\mathrm i\omega t-\mathrm i\mathbf k\cdot\mathbf r}$。以能量为单位的温度记为 $T$。经典涨落耗散关系给出随机应力谱 $(\pi^2)_{\omega\mathbf k}=2T\operatorname{Re}\zeta(\omega)$，因为应变率与应力响应同相的部分决定耗散。由上式及 $\delta P=u_0^2\delta\rho$，
+
+$$
+(\delta P^2)_{\omega\mathbf k}
+=\frac{2T u_0^4\operatorname{Re}\zeta(\omega)}
+{\left|u_0^2-\omega^2/k^2-\mathrm i\omega\zeta(\omega)/\rho\right|^2}.
+$$
+
+把响应分母中的复数乘以 $1-\mathrm i\omega\tau$，可将两种声速分别显出：
+
+$$
+\begin{aligned}
+&(1-\mathrm i\omega\tau)
+\left(u_0^2-\frac{\omega^2}{k^2}
+-\frac{\mathrm i\omega\zeta(\omega)}{\rho}\right)\\
+&\qquad =
+u_0^2-\frac{\omega^2}{k^2}
+-\mathrm i\omega\tau\left(u_\infty^2-\frac{\omega^2}{k^2}\right).
+\end{aligned}
+$$
+
+取模平方后，产生的因子 $1+\omega^2\tau^2$ 与 $\operatorname{Re}\zeta(\omega)$ 中的同一因子抵消，得到
+
+$$
+\boxed{
+(\delta P^2)_{\omega\mathbf k}
+=
+\frac{2T\rho\tau\,u_0^4\left(u_\infty^2-u_0^2\right)}
+{\left(u_0^2-\omega^2/k^2\right)^2
++\omega^2\tau^2\left(u_\infty^2-\omega^2/k^2\right)^2}
+}.
+$$
+
+分子的 $u_0^4$ 来自将两个密度涨落分别换成压强涨落，英文材料中的 $u_1^4$ 应读作 $u_0^4$。若所测物理量是包含弛豫应力和随机应力的纵向总机械压强，则由动量与质量守恒，它的傅里叶分量等于 $(\omega^2/k^2)\delta\rho$。在上述近似下，该量的自关联谱相应将分子中的 $u_0^4$ 换成 $\omega^4/k^4$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The presence of slow relaxation processes causes a second viscosity of the form
+
+$$
+\zeta (\omega) = \frac {\tau \varrho}{1 - i \omega \tau} \left(u _ {\infty} ^ {2} - u _ {0} ^ {2}\right),
+$$
+
+where $\tau$ is the relaxation time, $u_{0}$ the equilibrium velocity of sound, and $u_{\infty}$ the velocity of sound for a constant value of the relaxation parameter; see FM, §78. Equations (89.20) and (89.21), and therefore (89.22), are valid also in the presence of dispersion. Putting $\zeta = \zeta(\omega)$ and neglecting the terms arising from $\eta$ and $\kappa$ , we obtain after some calculation
+
+$$
+(\delta P ^ {2}) _ {\omega k} = \frac {2 T \tau \varrho u _ {1} ^ {4} (u _ {\infty} ^ {2} - u _ {0} ^ {2})}{(u _ {0} ^ {2} - \omega^ {2} / k ^ {2}) ^ {2} + \omega^ {2} \tau^ {2} (u _ {\infty} ^ {2} - \omega^ {2} / k ^ {2}) ^ {2}}.
+$$
+
+---

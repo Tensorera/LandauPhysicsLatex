@@ -1,0 +1,41 @@
+\archiveproblems{ELECTROPHORETIC CORRECTION}
+
+% Source PDF p. 122
+Let us now go on to calculate the correction due to the movement of the solvent, formulating the problem as follows. We consider a particular ion in the solution, together with the screening cloud around it. This cloud carries an electric charge density \(\delta p = \Sigma z_{\mathrm{e}}\delta N_{\mathrm{e}}\) where \(\delta N_{\mathrm{e}}\) is the difference between the dens \(v\) of ions of type \(a\) in the cloud and the mean value \(N_{\mathrm{e}}\) in the solution. Thus forces with volume density \(\mathbf{I} = \mathbf{E}\delta p\) act on the liquid carrying this cloud, in the presence of an electric field E. These forces cause the liquid to move, which in turn carries along the central ion in question.
+
+The distribution of ions in the cloud is related to the field potential \(\varphi\) there by Boltzmann's formula:
+\begin{equation*}\archiveformula{\delta N_{a} = N_{a} [ e^{- z_{a} e \varphi / T} - 1 ] \approx - z_{a} e \varphi N_{a} / T.}\end{equation*}
+
+Since the field E is weak, we may neglect the deformation of the ion cloud in the present problem. In a spherically symmetrical cloud, the potential is
+\begin{equation*}\archiveformula{\varphi = (e z_{h} / r) e^{- r / a},}\end{equation*}
+where \(e_{z_{b}}\) is the charge on the central ion, and a is determined by \eqref{eq:26.14}; cf. SP 1, §78. The total charge density in the cloud is therefore
+\begin{equation*}\archiveformula{\delta \rho = - \frac{e^{2} \varphi}{T} \sum_{a} N_{a} z_{a}^{2} = - \frac{e z_{b}}{4 \pi a^{2}} \frac{e^{- r / a}}{r}.}\tag{26.24}\label{eq:26.24}\end{equation*}
+
+Since the motion caused by the field E is slow, the liquid may be regarded as incompressible, and so
+\begin{equation*}\archiveformula{\operatorname{div} \mathbf{v} = 0.}\tag{26.25}\label{eq:26.25}\end{equation*}
+
+For the same reason, the term quadratic in the velocity may be omitted from the Navier-Stokes equation, which then reduces (for a steady motion) to
+\begin{equation*}\archiveformula{\eta \Delta \mathbf{v} - \nabla P + \mathbf{f} = 0,}\tag{26.26}\label{eq:26.26}\end{equation*}
+where \(P\) is the pressure and \(\eta\) the viscosity of the solvent.
+
+% Source PDF p. 123
+Taking Fourier components in \eqref{eq:26.25} and \eqref{eq:26.26}, we have
+\begin{equation*}\archiveformula{\mathbf{k} \cdot \mathbf{v}_{\mathrm{k}} = 0, - \eta k^{2} \mathbf{v}_{\mathrm{k}} - i \mathbf{k} P_{\mathrm{k}} + \mathbf{E} \delta \rho_{\mathrm{k}} = 0.}\end{equation*}
+
+Multiplying the second equation scalarly by ik, we find \(P_{k} = -ik \cdot E\delta\rho_{k}/k^{2}\), and so
+\begin{equation*}\archiveformula{\mathbf{v}_{\mathrm{k}} = \frac{\delta \rho_{\mathrm{k}}}{\eta} \frac{k^{2} \mathbf{E} - \mathbf{k} (\mathbf{k} . \mathbf{E})}{k^{4}}.}\tag{26.27}\label{eq:26.27}\end{equation*}
+
+The Fourier component of the charge density \eqref{eq:26.24} is
+\begin{equation*}\archiveformula{\delta \rho_{k} = - e z_{h} / (a^{2} k^{2} + 1).}\tag{26.28}\label{eq:26.28}\end{equation*}
+
+The required velocity of the liquid at the point r=0, where the central ion is situated, is given by the integral
+\begin{equation*}\archiveformula{\mathbf{v} (0) = \int \mathbf{v}_{\mathrm{k}} d^{3} k / (2 \pi)^{3}.}\end{equation*}
+
+Substitution of \(v_{k}\) from \eqref{eq:26.27} and \eqref{eq:26.28}, and integration over the direction of k, gives
+\begin{equation*}\archiveformula{\mathbf{v} (0) = - \mathbf{E} \frac{e z_{b}}{(2 \pi)^{3} \eta} \frac{8 \pi}{3} \int_{0}^{\infty} \frac{d k}{k^{2} a^{2} + 1},}\end{equation*}
+and finally
+\begin{equation*}\archiveformula{\mathbf{v} (0) = - \left(e z_{b} / 6 \pi \eta a\right) \mathbf{E}.}\end{equation*}
+
+This velocity is added to the velocity \(ez_{b}b_{b}^{(0)}E\) acquired by the ion through the direct action of the field. It is therefore clear that the required electrophoretic correction to the mobility is
+\begin{equation*}\archiveformula{b_{\mathrm{el-ph}} = - 1 / 6 \pi a \eta ,}\tag{26.29}\label{eq:26.29}\end{equation*}
+the same for ions of all types. The total correction is given by the sum of the two expressions \eqref{eq:26.23} and \eqref{eq:26.29}. Both are negative, and through the factor 1/a are proportional to the square root of the concentration.

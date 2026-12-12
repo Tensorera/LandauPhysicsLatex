@@ -1,0 +1,88 @@
+\archiveproblems{习题}
+
+% Source PDF p. 54
+1. 设液体深度为 \(h\), 其表面无界, 求表面上的重力波的传播速度.
+
+\noindent \textbf{解：}在液体底部，速度的法向分量应为零，即
+\begin{equation*}\archiveformula{v_{z} = \frac{\partial \varphi}{\partial z} = 0.}\end{equation*}
+由此可以求出通解
+\begin{equation*}\archiveformula{\varphi = \left(A \mathrm{e}^{k z} + B \mathrm{e}^{- k z}\right) \cos (k x - \omega t)}\end{equation*}
+
+中的常数 \(A\) 和 \(B\) 之间的关系, 结果得到
+\begin{equation*}\archiveformula{\varphi = A \cos (k x - \omega t) \cosh [ k (z + h) ].}\end{equation*}
+
+从边界条件 \eqref{eq:12.5} 求出 \(k\) 和 \(\omega\) 之间的关系
+\begin{equation*}\archiveformula{\omega^{2} = g k \tanh (k h).}\end{equation*}
+
+波的传播速度为
+\begin{equation*}\archiveformula{U = \frac{1}{2} \sqrt{\frac{g}{k \tanh (k h)}} \left[ \tanh (k h) + \frac{k h}{\cosh^{2} (k h)} \right].}\end{equation*}
+
+当 \(kh \gg 1\) 时可以得到结果 \eqref{eq:12.10}, 而当 \(kh \ll 1\) 时可以得到结果 \eqref{eq:12.20}.
+
+2. 设有上下两层液体, 其密度和深度分别为 \(\rho'\), \(h'\) 和 \(\rho\), \(h\) (并且 \(\rho > \rho'\) ), 上层液体顶部和下层液体底部都以静止水平平板为边界. 求这两层液体分界面上的重力波的频率和波长之间的关系.
+
+% Source PDF p. 55
+\noindent \textbf{解:} 取两层液体平衡时的分界面为 \(xy\) 平面. 我们寻求在两层液体中分别具有以下形式的解:
+\begin{equation*}\archiveformula{\begin{array}{l} \varphi = A \cosh [ k (z + h) ] \cos (k x - \omega t), \\ \varphi^{\prime} = B \cosh [ k (z - h^{\prime}) ] \cos (k x - \omega t) \end{array}}\tag{1}\end{equation*}
+
+(这时上层液体顶部和下层液体底部的边界条件都能得到满足, 见习题 1 的解). 在两层液体的分界面 \(z = \zeta\) 上, 压强应当是连续的. 根据 \eqref{eq:12.2}, 这给出以下条件:
+\begin{equation*}\archiveformula{\rho g \zeta + \rho \frac{\partial \varphi}{\partial t} = \rho^{\prime} g \zeta + \rho^{\prime} \frac{\partial \varphi^{\prime}}{\partial t},}\end{equation*}
+即
+\begin{equation*}\archiveformula{\zeta = \frac{1}{g (\rho - \rho^{\prime})} \left(\rho^{\prime} \frac{\partial \varphi^{\prime}}{\partial t} - \rho \frac{\partial \varphi}{\partial t}\right).}\tag{2}\end{equation*}
+
+此外，两层液体在分界面上的速度分量 \(v_{z}\) 应当相同，这给出以下条件：
+\begin{equation*}\archiveformula{\text{\text{当}} z = 0 \text{\text{时},} \quad {\frac{\partial \varphi}{\partial z}} = {\frac{\partial \varphi^{\prime}}{\partial z}}.}\tag{3}\end{equation*}
+
+进一步，
+\begin{equation*}\archiveformula{v_{z} = \frac{\partial \varphi}{\partial z} = \frac{\partial \zeta}{\partial t},}\end{equation*}
+
+于是, 把 (2) 代入此式, 得到
+\begin{equation*}\archiveformula{g (\rho - \rho^{\prime}) \frac{\partial \varphi}{\partial z} = \rho^{\prime} \frac{\partial^{2} \varphi^{\prime}}{\partial t^{2}} - \rho \frac{\partial^{2} \varphi}{\partial t^{2}}.}\tag{4}\end{equation*}
+
+把 (1) 代入 (3) 和 (4), 我们得到两个关于 \(A\) 和 \(B\) 的齐次线性方程, 其相容条件给出
+\begin{equation*}\archiveformula{\omega^{2} = \frac{k g (\rho - \rho^{\prime})}{\rho \coth (k h) + \rho^{\prime} \coth (k h^{\prime})}.}\end{equation*}
+
+当 \(kh \gg 1, kh' \gg 1\) 时 (两种液体都很深)
+\begin{equation*}\archiveformula{\omega^{2} = k g \frac{\rho - \rho^{\prime}}{\rho + \rho^{\prime}},}\end{equation*}
+而当 \(kh \ll 1, kh' \ll 1\) 时 (长波)
+\begin{equation*}\archiveformula{\omega^{2} = k^{2} \frac{g (\rho - \rho^{\prime}) h h^{\prime}}{\rho h^{\prime} + \rho^{\prime} h}.}\end{equation*}
+
+最后, 如果 \(kh \gtrsim 1\), \(kh' \ll 1\), 则
+\begin{equation*}\archiveformula{\omega^{2} = k^{2} g h^{\prime} \frac{\rho - \rho^{\prime}}{\rho}.}\end{equation*}
+
+3. 设有两层液体, 下层液体 (密度为 \(\rho\) ) 无穷深, 上层液体 (密度为 \(\rho'\) ) 深度为 \(h'\), 其上表面为自由面. 求在两层液体的分界面和上表面上同时传播的重力波的频率与波长之间的关系.
+
+% Source PDF p. 56
+\noindent \textbf{解:} 取两层液体平衡时的分界面为 \(xy\) 平面. 我们寻求在下层液体和上层液体中分别具有以下形式的解:
+\begin{equation*}\archiveformula{\begin{array}{l} \varphi = A \mathrm{e}^{k z} \cos (k x - \omega t), \\ \varphi^{\prime} = (B \mathrm{e}^{- k z} + C \mathrm{e}^{k z}) \cos (k x - \omega t). \end{array}}\tag{1}\end{equation*}
+
+在两层液体的分界面上 (即当 \(z = 0\) 时) 成立条件 (见习题2)
+\begin{equation*}\archiveformula{\frac{\partial \varphi}{\partial z} = \frac{\partial \varphi^{\prime}}{\partial z}, g (\rho - \rho^{\prime}) \frac{\partial \varphi}{\partial z} = \rho^{\prime} \frac{\partial^{2} \varphi^{\prime}}{\partial t^{2}} - \rho \frac{\partial^{2} \varphi}{\partial t^{2}},}\tag{2}\end{equation*}
+而在上层液体的自由面上 (即当 \(z = h'\) 时) 有
+\begin{equation*}\archiveformula{\frac{\partial \varphi^{\prime}}{\partial z} + \frac{1}{g} \frac{\partial^{2} \varphi^{\prime}}{\partial t^{2}} = 0.}\tag{3}\end{equation*}
+
+把 (1) 代入 (2) 中的第一个方程, 由此给出 \(A = C - B\), 于是其余两个边界条件给出关于 \(B\) 和 \(C\) 的两个方程. 利用这两个方程的相容条件, 我们得到关于 \(\omega^2\) 的二次方程, 它的根是
+\begin{equation*}\archiveformula{\omega^{2} = k g \frac{(\rho - \rho^{\prime}) (1 - \mathrm{e}^{- 2 k h^{\prime}})}{\rho + \rho^{\prime} + (\rho - \rho^{\prime}) \mathrm{e}^{- 2 k h^{\prime}}}, \quad \omega^{2} = k g.}\end{equation*}
+
+当 \(h' \to \infty\) 时，这些根分别对应着在两层液体分界面和上层液体自由面上独立传播的波.
+
+4. 设宽为 \(a\) 长为 \(b\) 的矩形池中有深度为 \(h\) 的液体, 求液体振动的固有频率 (见 \hyperref[sec:69]{\S~69}).
+
+\noindent \textbf{解:} 沿水池两边取 x 轴和 y 轴. 我们寻求具有驻波形式的解:
+\begin{equation*}\archiveformula{\varphi = f (x, y) \cos \omega t \cosh [ k (z + h) ].}\end{equation*}
+
+对于 \(f\) 得到方程
+\begin{equation*}\archiveformula{\frac{\partial^{2} f}{\partial x^{2}} + \frac{\partial^{2} f}{\partial y^{2}} + k^{2} f = 0.}\end{equation*}
+
+同习题1一样，自由面上的条件给出关系式
+\begin{equation*}\archiveformula{\omega^{2} = g k \tanh (k h).}\end{equation*}
+
+选取关于 f 的方程的以下形式的解:
+\begin{equation*}\archiveformula{f = \cos p x \cos q y, \quad p^{2} + q^{2} = k^{2}.}\end{equation*}
+
+在水池侧壁上应当满足条件:
+\begin{equation*}\archiveformula{\begin{array}{l l} {{\text{\text{当}} x = 0, a \text{\text{时}},}} & {{v_{x} =  \frac{\partial \varphi}{\partial x} = 0;}} \\ {{\text{\text{当}} y = 0, b \text{\text{时}},}} & {{v_{y} =  \frac{\partial \varphi}{\partial y} = 0.}} \end{array}}\end{equation*}
+由此求出
+\begin{equation*}\archiveformula{p = \frac{m \pi}{a}, \quad q = \frac{n \pi}{b},}\end{equation*}
+其中 \(m, n\) 是整数. 因此, \(k^2\) 的可能取值为
+\begin{equation*}\archiveformula{k^{2} = \pi^{2} \left(\frac{m^{2}}{a^{2}} + \frac{n^{2}}{b^{2}}\right).}\end{equation*}

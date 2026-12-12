@@ -1,0 +1,67 @@
+## 题面
+
+> [中文第 5 卷 · §142 · 第 1 题 · 原书 PDF 第 404 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch14-ex-s142-problems.tex) / [英文第 5 卷 · §142 · 第 1 题 · 原书 PDF 第 468 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch14-ex-s142-problems.tex)
+
+设 $c$ 是二元固溶体中某一组分的原子浓度，$c_0$ 是该组分原子“本座”的浓度。当 $c\ne c_0$ 时，晶体不可能完全有序。假定 $c-c_0$ 很小，且晶体接近完全有序，求该组分原子占据“异座”的浓度 $\lambda$，并用同一压强 $P$ 和温度 $T$ 下 $c=c_0$ 时的异座浓度 $\lambda_0$ 表示结果。（C. Wagner、W. Schottky，1930 年）
+
+## 解答
+
+### 解题思路
+
+选定一种组分，分别统计跑到异座的原子和被另一组分占据的本座。两种缺陷浓度之差由原子数守恒确定，它们的乘积可用稀缺陷的质量作用定律确定。
+
+### 缺陷计数与平衡浓度
+
+设晶体总原子数为 $N$，选定的组分为 A，并以 $N$ 为分母定义所有浓度。A 的本座共有 $Nc_0$ 个，其中有 $N\lambda'$ 个被 B 占据。再加上位于异座的 $N\lambda$ 个 A 原子，便得到
+
+$$
+Nc=N(c_0-\lambda')+N\lambda,
+\qquad
+\lambda-\lambda'=c-c_0.
+$$
+
+一个位于异座的 A 原子与一个位于 A 本座的 B 原子交换位置，可同时消除两种缺陷。晶体接近完全有序时，两种缺陷都很稀，其活度分别正比于 $\lambda$ 和 $\lambda'$；两类正确占位的浓度则可取为各自接近完全有序时的值。质量作用定律因此给出
+
+$$
+\lambda\lambda'=K(P,T).
+$$
+
+在 $c=c_0$ 时，计数关系给出 $\lambda=\lambda'=\lambda_0$，故 $K=\lambda_0^2$。记 $\delta c=c-c_0$，将 $\lambda'=\lambda-\delta c$ 代入，取满足两种浓度均非负的解，得到
+
+$$
+\boxed{
+\lambda=\frac{\delta c+\sqrt{\delta c^2+4\lambda_0^2}}{2}
+},
+\qquad
+\lambda'=\frac{-\delta c+\sqrt{\delta c^2+4\lambda_0^2}}{2}.
+$$
+
+在 $\lambda_0\to0$ 的极限下，若 $\delta c>0$，过量的 A 原子占据异座，$\lambda\to\delta c$；若 $\delta c<0$，则 $\lambda'\to-\delta c$，相应数量的 A 本座由 B 占据。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. Considering throughout only the atoms of one component, we use the concentration $\lambda$ of atoms at other sites and the concentration $\lambda'$ of their own sites not occupied by these atoms; concentrations are defined with respect to the total number of all atoms in the crystal. Clearly
+
+$$
+c - c _ {0} = \lambda - \lambda^ {\prime}.\tag{1}
+$$
+
+We shall regard the crystal as a "solution" of atoms at other sites and of own sites not occupied by atoms, the "solvent" being represented by atoms at their "own" sites. The transition of atoms from "other" to their "own" sites can then be regarded as a "chemical reaction" between the "solutes" (with small concentrations $\lambda$ and $\lambda'$ ) to form the "solvent" (with concentration $\cong 1$ ). Applying to this "reaction" the law of mass action, we obtain $\lambda \lambda' = K$ , where $K$ depends only on $P$ and $T$ . For $c = c_0$ we must have $\lambda = \lambda' \equiv \lambda_0$ ; hence $K = \lambda_0^2$ , and so
+
+$$
+\lambda \lambda^ {\prime} = \lambda_ {0} ^ {2}.\tag{2}
+$$
+
+From (1) and (2) we find the required concentrations:
+
+$$
+\lambda = \frac {1}{2} \left[ (c - c _ {0}) + \sqrt {\{(c - c _ {0}) ^ {2} + 4 \lambda_ {0} ^ {2} \}} \right],
+$$
+
+$$
+\lambda^ {\prime} = \frac {1}{2} \left[ - (c - c _ {0}) + \sqrt {\{(c - c _ {0}) ^ {2} + 4 \lambda_ {0} ^ {2} \}} \right].
+$$
+
+---

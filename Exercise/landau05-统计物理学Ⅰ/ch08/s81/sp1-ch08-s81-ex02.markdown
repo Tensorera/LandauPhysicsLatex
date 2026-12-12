@@ -1,0 +1,48 @@
+## 题面
+
+> [中文第 5 卷 · §81 · 第 2 题 · 原书 PDF 第 239 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch08-ex-s81-problems.tex) / [英文第 5 卷 · §81 · 第 2 题 · 原书 PDF 第 273 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch08-ex-s81-problems.tex)
+
+求凝聚体向真空中蒸发的速率，即单位时间内从单位表面积逸出的粒子数。采用 $k_{\mathrm B}=1$ 的单位制。
+
+## 解答
+
+### 解题思路
+
+先让凝聚体和同温度的饱和蒸气达到平衡。这时表面逸出的粒子通量恰好等于蒸气分子撞击表面后被吸收的通量，后者可以从麦克斯韦速度分布算出。
+
+### 求饱和蒸气撞击表面的通量
+
+设凝聚体的表面温度为 $T$，饱和蒸气压为 $P_0(T)$，蒸气粒子质量为 $m$。在理想蒸气近似下，粒子数密度为 $n_0=P_0/T$。令表面的外法线沿 $z$ 方向，则只有 $v_z<0$ 的粒子能撞击表面。法向速度的麦克斯韦分布为
+
+$$
+f_z(v_z)=\sqrt{\frac{m}{2\pi T}}\,
+e^{-mv_z^2/(2T)}.
+$$
+
+在时间 $\mathrm dt$ 内，法向速度为 $v_z<0$ 的粒子只有在距表面 $|v_z|\mathrm dt$ 以内才能撞上去，所以通量积分中要乘以 $|v_z|$。由此得到
+
+$$
+\begin{aligned}
+J_{\mathrm{in}}
+&=n_0\int_{-\infty}^{0}|v_z|f_z(v_z)\,\mathrm dv_z\\
+&=n_0\sqrt{\frac{T}{2\pi m}}
+=\frac{P_0(T)}{\sqrt{2\pi mT}}.
+\end{aligned}
+$$
+
+### 用表面平衡确定真空中的蒸发率
+
+设 $R$ 是入射粒子按撞击通量平均后的反射系数，则撞击后附着的比例为 $1-R$。平衡时，凝聚体自身逸出的通量等于附着通量。若饱和蒸气足够稀薄，在相同表面温度和表面状态下，移去周围蒸气可以忽略对表面逸出过程的影响。真空中没有返回表面的入射通量，因此所求蒸发率为
+
+$$
+J_{\mathrm{vac}}
+=(1-R)\frac{P_0(T)}{\sqrt{2\pi mT}}.
+$$
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The rate of evaporation into a vacuum is determined by the number of particles which leave unit surface area of the body per unit time. Let us consider a body in equilibrium with its saturated vapour. Then the number of particles leaving the surface is equal to the number which strike and "adhere to" this surface in the same time, i.e. $P_0(1 - R) / \sqrt{(2\pi mT)}$ , where $P_0 = P_0(T)$ is the saturated vapour pressure, and $R$ a mean reflection coefficient for gas particles colliding with the surface (see (39.2)). If $P_0$ is not too large, the number of particles leaving the surface of the body is independent of whether there is vapour in the surrounding space, so that the above expression gives the required rate of evaporation into a vacuum.
+
+---

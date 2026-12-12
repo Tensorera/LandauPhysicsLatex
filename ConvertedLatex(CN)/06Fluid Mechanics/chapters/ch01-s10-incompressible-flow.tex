@@ -1,0 +1,110 @@
+\setcounter{section}{9}\section{不可压缩流体}\label{sec:10}
+
+% Source PDF p. 33
+在液体 (和气体) 流动的许多情况下, 可以认为其密度是常量, 即可以认为密度在全部流动区域中处处相同, 并且在全部流动过程中保持不变. 换言之, 流体这时不发生显著的压缩或膨胀. 这样的流动称为不可压缩流\footnote{更准确地, 应称为均匀不可压缩流. 不可压缩流一般指流体微元的密度保持不变的流动, 即满足 \eqref{eq:10.2} 的流动. ——译者}.
+
+对于不可压缩流体, 一般的流体动力学方程可以大大简化. 的确, 如果在欧拉方程 \eqref{eq:2.4} 中让 \(\rho = \mathrm{const}\), 则方程的形式并无变化, 只是 \(\rho\) 可以放到梯度
+
+\archivenote{① 通常称为拉格朗日积分. ——译者}
+
+% Source PDF p. 34
+算子之后:
+\begin{equation*}\archiveformula{\frac{\partial \boldsymbol{v}}{\partial t} + (\boldsymbol{v} \cdot \nabla) \boldsymbol{v} = - \nabla \frac{p}{\rho} + \boldsymbol{g}.}\tag{10.1}\label{eq:10.1}\end{equation*}
+
+但是, 连续性方程在 \(\rho = \mathrm{const}\) 时简化为
+\begin{equation*}\archiveformula{\operatorname{div} \boldsymbol{v} = 0.}\tag{10.2}\label{eq:10.2}\end{equation*}
+
+现在, 因为密度不再像一般情况那样是一个未知函数, 所以可以选取只包含速度的方程作为不可压缩流体的流体动力学基本方程组, 其中包括连续性方程 \eqref{eq:10.2} 和方程 \eqref{eq:2.11}:
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \operatorname{rot} \boldsymbol{v} = \operatorname{rot} (\boldsymbol{v} \times \operatorname{rot} \boldsymbol{v}).}\tag{10.3}\label{eq:10.3}\end{equation*}
+
+对于不可压缩流体, 伯努利方程也可以写为更简单的形式. 方程 \eqref{eq:10.1} 与一般的欧拉方程 \eqref{eq:2.9} 的区别在于, \(\nabla w\) 被替换为 \(\nabla(p/\rho)\). 所以, 我们只要用 \(p/\rho\) 代替 \eqref{eq:5.4} 中的焓, 立刻就可以写出伯努利方程:
+\begin{equation*}\archiveformula{\frac{v^{2}}{2} + \frac{p}{\rho} + g z = \mathrm{const}.}\tag{10.4}\label{eq:10.4}\end{equation*}
+
+对于不可压缩流体, 还可以把能流表达式 \eqref{eq:6.3} 中的 \(w\) 替换为 \(p / \rho\), 其形式就会变为
+\begin{equation*}\archiveformula{\rho \boldsymbol{v} \left(\frac{v^{2}}{2} + \frac{p}{\rho}\right).}\tag{10.5}\label{eq:10.5}\end{equation*}
+
+其实, 根据熟知的热力学关系式, 我们有内能变化的表达式 \(\mathrm{d}\varepsilon = T\mathrm{d}s - p\mathrm{d}V\), 所以在 \(s = \text{const}\) 和 \(V = 1 / \rho = \text{const}\) 时有 \(\mathrm{d}\varepsilon = 0\), 即 \(\varepsilon = \text{const}\). 由于能量表达式中的常数项无关紧要, 所以可以在 \(w = \varepsilon + p / \rho\) 中略去 \(\varepsilon\).
+
+不可压缩流体的势流方程特别简单. 当 \(\operatorname{rot} \pmb{v} = 0\) 时, 方程 \eqref{eq:10.3} 恒成立. 如果把 \(\pmb{v} = \operatorname{grad} \varphi\) 代入方程 \eqref{eq:10.2}, 它就变为
+\begin{equation*}\archiveformula{\Delta \varphi = 0,}\tag{10.6}\label{eq:10.6}\end{equation*}
+
+这是关于速度势 \(\varphi\) 的拉普拉斯方程\footnote{速度势 \(\varphi\) 最初是由欧拉引入的。对于这个量，他得到了形如 \eqref{eq:10.6} 的方程，这种方程后来被称为拉普拉斯方程。}. 除了这个方程, 还应给出流体与固体接触面上的边界条件: 在静止的固体表面上, 流体速度的法向分量 \(v_{n}\) 必须为零; 而在一般情况下, 在运动的固体表面上, \(v_{n}\) 必须等于固体运动速度在同样的法线方向上的分量 (该速度是时间的给定函数). 另一方面, 法向速度 \(v_{n}\) 等于速度势 \(\varphi\) 的法向导数: \(v_{n} = \partial \varphi / \partial n\). 因此, 一般的边界条件是, 边界上的 \(\partial \varphi / \partial n\) 是坐标和时间的给定函数.
+
+% Source PDF p. 35
+对于势流, 速度和压强是由方程 \eqref{eq:9.3} 相联系的. 在不可压缩流体中, 可以把这个方程中的 \(w\) 替换为 \(p / \rho\):
+\begin{equation*}\archiveformula{\frac{\partial \varphi}{\partial t} + \frac{v^{2}}{2} + \frac{p}{\rho} = f (t).}\tag{10.7}\label{eq:10.7}\end{equation*}
+
+我们在这里指出, 不可压缩流体的势流具有下述重要性质. 设任何一个固体在流体中运动, 如果由此导致的流动是势流, 则该势流在每一时刻只取决于运动固体在该时刻的速度. 例如, 它与固体的加速度无关. 其实, 方程 \eqref{eq:10.6} 本身不显含时间, 时间只能通过边界条件进入解的表达式中, 而边界条件只含有运动物体的速度.
+
+从伯努利方程
+\begin{equation*}\archiveformula{\frac{v^{2}}{2} + \frac{p}{\rho} = \mathrm{const}}\end{equation*}
+
+可以看出, 在不可压缩流体定常流中 (不考虑重力场), 压强的最大值出现在速度为零的点上. 这样的点通常位于被绕流物体的表面 (如\hyperref[fig:2]{图 2} 中的点 \(O\) ), 它称为驻点. 如果 \(u\) 是来流速度 (即无穷远处的流体速度), \(p_0\) 是无穷远处的压强,
+
+\phantomsection\label{fig:2}\archiveimage{0.270}{p0035-0514.jpg}\archivecaption{\hyperref[fig:2]{图2}}
+
+则驻点压强为
+\begin{equation*}\archiveformula{p_{\mathrm{max}} = p_{0} + \frac{\rho u^{2}}{2}.}\tag{10.8}\label{eq:10.8}\end{equation*}
+
+如果运动流体的速度分布只取决于两个坐标, 例如 \(x\) 和 \(y\), 并且速度处处平行于 \(xy\) 平面, 则这种流动叫做二维流或平面流. 为了求解不可压缩流体的二维流问题, 有时采用流函数来表示速度更为方便. 从连续性方程
+\begin{equation*}\archiveformula{\operatorname{div} \boldsymbol{v} = \frac{\partial v_{x}}{\partial x} + \frac{\partial v_{y}}{\partial y} = 0}\end{equation*}
+
+可以看出, 速度分量可以写为某个函数 \(\psi(x, y)\) 的导数
+\begin{equation*}\archiveformula{v_{x} = \frac{\partial \psi}{\partial y}, \quad v_{y} = - \frac{\partial \psi}{\partial x},}\tag{10.9}\label{eq:10.9}\end{equation*}
+
+这时连续性方程自动得到满足. 函数 \(\psi(x, y)\) 称为流函数. 把 \eqref{eq:10.9} 代入方程 \eqref{eq:10.3}, 就得到流函数应当满足的方程
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \Delta \psi - \frac{\partial \psi}{\partial x} \frac{\partial \Delta \psi}{\partial y} + \frac{\partial \psi}{\partial y} \frac{\partial \Delta \psi}{\partial x} = 0.}\tag{10.10}\label{eq:10.10}\end{equation*}
+
+知道了流函数, 就能直接给出定常流中的流线形状. 其实, (二维流的) 流线微分方程是
+\begin{equation*}\archiveformula{\frac{\mathrm{d} x}{v_{x}} = \frac{\mathrm{d} y}{v_{y}}, \quad \text{\text{即}} \quad v_{y}   \mathrm{d} x - v_{x}   \mathrm{d} y = 0,}\end{equation*}
+
+% Source PDF p. 36
+它表示流线的切线方向就是速度方向. 把 \eqref{eq:10.9} 代入此方程, 我们得到
+\begin{equation*}\archiveformula{\frac{\partial \psi}{\partial x} \mathrm{d} x + \frac{\partial \psi}{\partial y} \mathrm{d} y = \mathrm{d} \psi = 0,}\end{equation*}
+
+从而 \(\psi = \mathrm{const}\). 因此, 令流函数 \(\psi(x, y)\) 等于任意常数, 所得曲线族就是流线.
+
+如果在 \(xy\) 平面上的点1和点2之间引一条曲线, 则通过该曲线的质量流量 \(Q\) 等于流函数在这两点的取值之差, 它与曲线的形状无关. 其实, 如果 \(v_{n}\) 是曲线上给定点的法向速度分量, 则
+\begin{equation*}\archiveformula{Q = \rho \int_{1}^{2} v_{n} \mathrm{d} l = \rho \int_{1}^{2} (- v_{y} \mathrm{d} x + v_{x} \mathrm{d} y) = \rho \int_{1}^{2} \mathrm{d} \psi ,}\end{equation*}
+即
+\begin{equation*}\archiveformula{Q = \rho (\psi_{2} - \psi_{1}).}\tag{10.11}\label{eq:10.11}\end{equation*}
+
+解决不可压缩流体绕各种剖面形状物体流动的平面势流问题的一些有效方法与复变函数论的应用有关\footnote{在许多流体动力学教科书和专著中可以找到关于这些方法的详细论述和大量应用，那里给出了更多的数学理论。我们在这里仅限于解释该方法的基本思路。}, 其理论基础如下. 速度势、流函数与速度分量之间的关系为
+\begin{equation*}\archiveformula{v_{x} = \frac{\partial \varphi}{\partial x} = \frac{\partial \psi}{\partial y}, v_{y} = \frac{\partial \varphi}{\partial y} = - \frac{\partial \psi}{\partial x},}\end{equation*}
+而函数 \(\varphi\) 和 \(\psi\) 的导数之间的这种关系在数学上就是众所周知的柯西-黎曼条件. 这个条件表明, 复函数
+\begin{equation*}\archiveformula{w = \varphi + \mathrm{i} \psi}\tag{10.12}\label{eq:10.12}\end{equation*}
+是复变量 \(z = x + \mathrm{i}y\) 的解析函数, 即函数 \(w(z)\) 在每一点都有确定的导数
+\begin{equation*}\archiveformula{\frac{\mathrm{d} w}{\mathrm{d} z} = \frac{\partial \varphi}{\partial x} + \mathrm{i} \frac{\partial \psi}{\partial x} = v_{x} - \mathrm{i} v_{y}.}\tag{10.13}\label{eq:10.13}\end{equation*}
+
+函数 \(w\) 称为复势, \(\mathrm{d}w / \mathrm{d}z\) 称为复速度. 复速度的模和幅角给出了速度的大小 \(v\) 和速度方向与 \(x\) 轴之间的夹角 \(\theta\):
+\begin{equation*}\archiveformula{\frac{\mathrm{d} w}{\mathrm{d} z} = v \mathrm{e}^{- \mathrm{i} \theta}.}\tag{10.14}\label{eq:10.14}\end{equation*}
+
+在被绕流固体的边界上, 速度应当指向切线方向. 换言之, 表示固体边界的封闭曲线应当是一条流线, 亦即沿边界应有 \(\psi = \mathrm{const}\), 并且该常数可以取为零. 于是, 给定边界曲线的绕流问题归结为: 确定一个解析函数 \(w(z)\), 使它在给定边界上取实数值. 当流体有自由面时 (本节习题9提供了一道例题), 问题的提法更复杂一些.
+
+% Source PDF p. 37
+众所周知, 解析函数沿任何一条封闭曲线 \(C\) 的积分等于该函数在曲线 \(C\) 以内所有单极点的留数之和乘以 \(2\pi \mathrm{i}\), 所以
+\begin{equation*}\archiveformula{\oint w^{\prime} \mathrm{d} z = 2 \pi \mathrm{i} \sum_{k} A_{k},}\end{equation*}
+其中 \(A_{k}\) 为复速度的留数. 另一方面, 我们有
+\begin{equation*}\archiveformula{\oint w^{\prime} \mathrm{d} z = \oint (v_{x} - \mathrm{i} v_{y}) (\mathrm{d} x + \mathrm{i} \mathrm{d} y) = \oint (v_{x} \mathrm{d} x + v_{y} \mathrm{d} y) + \mathrm{i} \oint (v_{x} \mathrm{d} y - v_{y} \mathrm{d} x).}\end{equation*}
+
+在这个表达式中, 实部正好是沿曲线 \(C\) 的速度环量 \(\Gamma\), 而虚部乘以 \(\rho\) 就是通过曲线 \(C\) 的质量流量. 如果封闭曲线以内没有质量源, 则质量流量为零, 于是简单地有
+\begin{equation*}\archiveformula{\Gamma = 2 \pi \mathrm{i} \sum_{k} A_{k}}\tag{10.15}\label{eq:10.15}\end{equation*}
+
+(此时所有留数 \(A_{k}\) 都是纯虚数).
+
+最后, 我们来研究可以把一种流体看做不可压缩流体的条件. 在绝热过程中, 如果压强变化为 \(\Delta p\), 则密度变化为
+\begin{equation*}\archiveformula{\Delta \rho = \left(\frac{\partial \rho}{\partial p}\right)_{s} \Delta p.}\end{equation*}
+
+然而, 根据伯努利方程, 定常流中的压强变化 \(\Delta p\) 的数量级为 \(\rho v^2\). 导数 \((\partial p / \partial \rho)_s\) 是流体中的声速 \(c\) 的平方 (见 \hyperref[sec:64]{\S~64}). 因此, 我们得到估计值
+\begin{equation*}\archiveformula{\Delta \rho \sim \rho \frac{v^{2}}{c^{2}}.}\end{equation*}
+
+如果 \(\Delta \rho / \rho \ll 1\), 就可以认为流体是不可压缩的. 我们看到, 不可压缩流的一个必要条件是流体速度远小于声速:
+\begin{equation*}\archiveformula{v \ll c.}\tag{10.16}\label{eq:10.16}\end{equation*}
+
+不过, 这个条件仅对定常流才是充分的. 对于非定常流, 还必须满足一个条件. 设 \(\tau\) 和 \(l\) 是流体速度发生显著变化时的时间和距离的量级. 对比欧拉方程中 \(\partial v / \partial t\) 和 \((\nabla p) / \rho\) 这两项, 我们在量级上得到 \(v / \tau \sim \Delta p / l\rho\), 即 \(\Delta p \sim l\rho v / \tau\), 而 \(\rho\) 的相应变化 \(\Delta \rho \sim l\rho v / \tau c^2\). 现在, 对比连续性方程中 \(\partial \rho / \partial t\) 和 \(\rho \operatorname{div} v\) 这两项, 我们就得到, 导数 \(\partial \rho / \partial t\) 在 \(\Delta \rho / \tau \ll \rho v / l\) 即
+\begin{equation*}\archiveformula{\tau \gg \frac{l}{c}}\tag{10.17}\label{eq:10.17}\end{equation*}
+
+时可以忽略不计 (即可以认为 \(\rho = \mathrm{const}\) ).
+
+% Source PDF p. 38
+只要 \eqref{eq:10.16} 和 \eqref{eq:10.17} 这两个条件同时满足, 就可以认为流体是不可压缩的. 条件 \eqref{eq:10.17} 有一个明显的意义: 声音信号传播距离 \(l\) 所需要的时间 \(l / c\) 远远小于流动发生显著变化所需要的时间 \(\tau\). 于是, 这个条件使我们能够把流体中相互作用的传播过程看做瞬间完成的.

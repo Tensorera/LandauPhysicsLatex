@@ -1,0 +1,51 @@
+\setcounter{section}{125}\section{广义响应率的算符形式}\label{sec:126}
+
+% Source PDF p. 359
+涨落耗散定理也可以倒过来看,把等式\eqref{eq:124.9}从右边读到左边,并且把
+
+% Source PDF p. 360
+\((x^{2})_{\omega}\) 以显式写成关联函数的傅里叶分量：
+\begin{equation*}\archiveformula{\alpha^{\prime \prime} (\omega) = \frac{1}{2 \hbar} \tanh \frac{\hbar \omega}{2 T} \int_{- \infty}^{\infty} \mathrm{e}^{\mathrm{i} \omega t} \left\langle \hat{x} (0) \hat{x} (t) + \hat{x} (t) \hat{x} (0) \right\rangle \mathrm{d} t.}\tag{126.1}\label{eq:126.1}\end{equation*}
+
+在这种形式下,该公式表明原则上能够根据系统的微观性质计算出系数 \(\alpha''(\omega)\). 但是其不足之处在于它只能直接确定 \(\alpha(\omega)\) 的虚部,而不是整个函数. 可以得到没有这种缺点的类似公式. 为此,我们对微扰系统直接计算量子力学平均值 \(\bar{x}\) (用微扰算符\eqref{eq:124.5}\footnote{这种方法比使用克拉默斯－克勒尼希关系式根据 \(\alpha''(\omega)\) 来决定 \(\alpha'(\omega)\) （然后再决定整个 \(\alpha(\omega)\) ）更加直接.} ).
+
+设 \(\Psi_{n}^{(0)}\) 是未微扰系统的波函数. 我们按照普遍的方法 (参看第三卷 §40), 求微扰系统的一级近似波函数,
+\begin{equation*}\archiveformula{\Psi_{n} = \Psi_{n}^{(0)} + \sum_{m} a_{m n} \Psi_{m}^{(0)},}\tag{126.2}\label{eq:126.2}\end{equation*}
+式中系数 \(a_{mn}\) 满足方程
+\begin{equation*}\archiveformula{\mathrm{i} \hbar \frac{\mathrm{d} a_{m n}}{\mathrm{d} t} = V_{m n} \mathrm{e}^{\mathrm{i} \omega_{m n} t} = - \frac{1}{2} x_{m n} \mathrm{e}^{\mathrm{i} \omega_{m n} t} \left(f_{0} \mathrm{e}^{- \mathrm{i} \omega t} + f_{0}^{*} \mathrm{e}^{\mathrm{i} \omega t}\right).}\end{equation*}
+
+在解这个方程时应该把微扰看作是从 \(t = -\infty\) 到 \(t\) 时刻“浸渐地”加进来（参看第三卷 §43）；这意味着在因子 \(\mathrm{e}^{\pm \mathrm{i}\omega t}\) 中应该作代换 \(\omega \to \omega \mp \mathrm{i}0\) （式中符号 i0 表示 i\(δ\) 而 \(\delta \to 0 +\) ）。于是
+\begin{equation*}\archiveformula{a_{m n} = \frac{1}{2 \hbar} x_{m n} \mathrm{e}^{\mathrm{i} \omega_{m n} t} \left[ \frac{f_{0} \mathrm{e}^{- \mathrm{i} \omega t}}{\omega_{m n} - \omega - \mathrm{i} 0} + \frac{f_{0}^{*} \mathrm{e}^{\mathrm{i} \omega t}}{\omega_{m n} + \omega - \mathrm{i} 0} \right].}\tag{126.3}\label{eq:126.3}\end{equation*}
+
+借助于用这种方式得到的函数 \(\Psi_{n}\), 我们把平均值 \(\bar{x}\) 作为算符 \(\hat{x}\) 相应的对角矩阵元来计算. 在同样的近似下, 我们有
+\begin{equation*}\archiveformula{\begin{array}{r l} \bar{x} & = \int \Psi_{n}^{*} \hat{x} \Psi_{n} \mathrm{d} q = \sum_{m} (a_{m n} x_{n m} \mathrm{e}^{\mathrm{i} \omega_{n m} t} + a_{m n}^{*} x_{m n} \mathrm{e}^{\mathrm{i} \omega_{m n} t}) = \\ & = \frac{1}{2 \hbar} \sum_{m} x_{m n} x_{n m} \left[ \frac{1}{\omega_{m n} - \omega - \mathrm{i} 0} + \frac{1}{\omega_{m n} + \omega + \mathrm{i} 0} \right] f_{0} \mathrm{e}^{- \mathrm{i} \omega t} + \text{\text{复共轭项}} \end{array}}\end{equation*}
+
+把这个结果与定义\eqref{eq:123.9}相比较,我们求得
+\begin{equation*}\archiveformula{\alpha (\omega) = \frac{1}{\hbar} \sum_{m} | x_{m n} |^{2} \left[ \frac{1}{\omega_{m n} - \omega - \mathrm{i} 0} + \frac{1}{\omega_{m n} + \omega + \mathrm{i} 0} \right].}\tag{126.4}\label{eq:126.4}\end{equation*}
+
+借助于公式
+\begin{equation*}\archiveformula{\frac{1}{x \pm \mathrm{i} 0} = P \frac{1}{x} \mp \mathrm{i} \pi \delta(x)}\tag{126.5}\label{eq:126.5}\end{equation*}
+
+(参看第三卷(43.10)), 可把\eqref{eq:126.4}式分为实部和虚部. 当然, 对于 \(\alpha''(\omega)\) 我们回到先前的结果\eqref{eq:124.8}.
+
+% Source PDF p. 361
+容易看出,表示式\eqref{eq:126.4}是下面函数的傅里叶变换
+\begin{equation*}\archiveformula{\alpha (t) = \left\{ \begin{array}{l l} \frac{\mathrm{i}}{\hbar} \langle \hat{x} (t) \hat{x} (0) - \hat{x} (0) \hat{x} (t) \rangle , & t > 0, \\ 0, & t <   0 \end{array} \right.}\tag{126.6}\label{eq:126.6}\end{equation*}
+
+(正如关联函数一样, 这里的平均值当然只依赖于两个算符 \(\hat{x}(t)\) 所取时刻之差.)实际上, 如果将函数\eqref{eq:126.6}作为相对于未微扰系统第 \(n\) 个定态的对角矩阵元来计算, 在 \(t > 0\) 时, 有
+\begin{equation*}\archiveformula{\begin{array}{r l} \alpha (t) & = \frac{\mathrm{i}}{\hbar} \sum_{m} [ x_{n m} (t) x_{m n} (0) - x_{n m} (0) x_{m n} (t) ] \\ & = \frac{\mathrm{i}}{\hbar} \sum_{m} | x_{n m} |^{2} (\mathrm{e}^{\mathrm{i} \omega_{n m} t} - \mathrm{e}^{\mathrm{i} \omega_{m n} t}), \end{array}}\end{equation*}
+式中已按通常的规则
+\begin{equation*}\archiveformula{x_{n m} (t) = x_{n m} \mathrm{e}^{\mathrm{i} \omega_{n m} t}}\end{equation*}
+
+转为不含时的矩阵元. 因为函数 \(\alpha(t)\) 只是在 \(t > 0\) 时才不等于零, 它的傅里叶变换按照公式①
+\begin{equation*}\archiveformula{\int_{0}^{\infty} \mathrm{e}^{\mathrm{i} \omega t} \mathrm{d} t = \frac{\mathrm{i}}{\omega + \mathrm{i} 0}}\tag{126.7}\label{eq:126.7}\end{equation*}
+
+来计算,与\eqref{eq:126.4}一致.
+
+因此,最后得出下面结果:
+\begin{equation*}\archiveformula{\alpha (\omega) = \frac{\mathrm{i}}{\hbar} \int_{0}^{\infty} \mathrm{e}^{\mathrm{i} \omega t} \left\langle \hat{x} (t) \hat{x} (0) - \hat{x} (0) \hat{x} (t) x \right\rangle \mathrm{d} t}\tag{126.8}\label{eq:126.8}\end{equation*}
+
+(R. Kubo, 1956). 对系统任何给定定态求平均, 这个公式都适用, 因而在对吉布斯分布求平均以后, 公式保持不变.
+
+对于影响多个变量 \(x_{i}\) 的微扰,决定系统对微扰响应的广义响应率 \(\alpha_{ik}(\omega)\) 有完全类似的公式:
+\begin{equation*}\archiveformula{\alpha_{i k} (\omega) = \frac{\mathrm{i}}{\hbar} \int_{0}^{\infty} \mathrm{e}^{\mathrm{i} \omega t} \left\langle x_{i} (t) x_{k} (0) - x_{k} (0) x_{i} (t) \right\rangle \mathrm{d} t.}\tag{126.9}\label{eq:126.9}\end{equation*}

@@ -1,0 +1,38 @@
+\setcounter{section}{70}\section{四极辐射和磁偶极辐射}\label{sec:71}
+
+% Source PDF p. 223
+现在我们来研究与矢势（按体系尺度与波长之比 \(a / \lambda\) 的幂的）展开式中后几项相关的辐射. 因为假设 \(a / \lambda\) 很小，这些项一般也比第一（偶极）项小得多. 但是在电荷体系的偶极矩为零，以至偶极辐射不发生的情形下，它们就很重要了.
+
+% Source PDF p. 224
+将\eqref{eq:66.2}，即
+\begin{equation*}\archiveformula{\boldsymbol{A} = \frac{1}{c R_{0}} \int \boldsymbol{j}_{t^{\prime} + \frac{\boldsymbol{r} \cdot \boldsymbol{n}}{c}} \mathrm{d} V,}\end{equation*}
+
+中的被积函数展开为 \(r \cdot n/c\) 的幂级数，准确到一阶项，我们得到
+\begin{equation*}\archiveformula{\boldsymbol{A} = \frac{1}{c R_{0}} \int \boldsymbol{j}_{t^{\prime}} \mathrm{d} V + \frac{1}{c^{2} R_{0}} \frac{\partial}{\partial t^{\prime}} \int(\boldsymbol{r} \cdot \boldsymbol{n}) \boldsymbol{j}_{t^{\prime}} \mathrm{d} V.}\end{equation*}
+
+将 \(j = \rho v\) 代入，并改变到点电荷模型，我们得到：
+\begin{equation*}\archiveformula{\boldsymbol{A} = \frac{\sum e \boldsymbol{v}}{c R_{0}} + \frac{1}{c^{2} R_{0}} \frac{\partial}{\partial t} \sum e \boldsymbol{v} (\boldsymbol{r} \cdot \boldsymbol{n}).}\tag{71.1}\label{eq:71.1}\end{equation*}
+
+（从现在起，我们像在 \hyperref[sec:67]{\S~67} 一样，在所有量中略去指标 \(t'\) ）.
+
+在右边的第二个求和中，我们可以写
+\begin{equation*}\archiveformula{\begin{array}{r l} \boldsymbol{v} (\boldsymbol{r} \cdot \boldsymbol{n}) & = \frac{1}{2} \frac{\partial}{\partial t} \boldsymbol{r} (\boldsymbol{n} \cdot \boldsymbol{r}) + \frac{1}{2} \boldsymbol{v} (\boldsymbol{n} \cdot \boldsymbol{r}) - \frac{1}{2} \boldsymbol{r} (\boldsymbol{n} \cdot \boldsymbol{v}) \\ & = \frac{1}{2} \frac{\partial}{\partial t} \boldsymbol{r} (\boldsymbol{n} \cdot \boldsymbol{r}) + \frac{1}{2} (\boldsymbol{r} \times \boldsymbol{v}) \times \boldsymbol{n}. \end{array}}\end{equation*}
+
+于是，我们求得 \(\pmb{A}\) 的表达式
+\begin{equation*}\archiveformula{\boldsymbol{A} = \frac{\dot{\boldsymbol{d}}}{c R_{0}} + \frac{1}{2 c^{2} R_{0}} \frac{\partial^{2}}{\partial t^{2}} \sum e \boldsymbol{r} (\boldsymbol{n} \cdot \boldsymbol{r}) + \frac{1}{c R_{0}} (\dot{\mathfrak{m}} \times \boldsymbol{n}),}\tag{71.2}\label{eq:71.2}\end{equation*}
+式中， \(\pmb{d}\) 是这个体系的偶极矩，而 \(\mathfrak{m} = s\frac{1}{2c}\sum e\pmb{r} \times \pmb{v}\) 则是体系的磁矩。为了作更进一步的变换，我们注意到，将与 \(\pmb{n}\) 成比例的任意矢量加到 \(\pmb{A}\) 上并不改变场，因为按照公式\eqref{eq:66.3}， \(\pmb{H}\) 和 \(\pmb{E}\) 并不因此而改变。根据这个道理，我们可以将\eqref{eq:71.2}换为
+\begin{equation*}\archiveformula{\boldsymbol{A} = \frac{\dot{\boldsymbol{d}}}{c R_{0}} + \frac{1}{6 c^{2} R_{0}} \frac{\partial^{2}}{\partial t^{2}} \sum e [ 3 \boldsymbol{r} (\boldsymbol{n} \cdot \boldsymbol{r}) - \boldsymbol{n r}^{2} ] + \frac{1}{c R_{0}} \dot{\mathfrak{m}} \times \boldsymbol{n}.}\end{equation*}
+
+但是，在求和号后面的表达式正是矢量 \(\pmb{n}\) 和四极矩张量 \(D_{\alpha \beta} = \sum e(3x_{\alpha}x_{\beta} - \delta_{\alpha \beta}r^2)\) 的积 \(n_{\beta}D_{\alpha \beta}\) （参见 \hyperref[sec:41]{\S~41}）. 引入矢量 \(\pmb{D}\) ，其分量为 \(D_{\alpha} = D_{\alpha \beta}n_{\beta}\) ，我们便得到矢势的最终表达式：
+\begin{equation*}\archiveformula{\boldsymbol{A} = \frac{\dot{\boldsymbol{d}}}{c R_{0}} + \frac{1}{6 c^{2} R_{0}} \ddot{\boldsymbol{D}} + \frac{1}{c R_{0}} \dot{\mathfrak{m}} \times \boldsymbol{n}.}\tag{71.3}\label{eq:71.3}\end{equation*}
+
+知道了 A，利用一般公式\eqref{eq:66.3}，我们现在就可以确定辐射场 H 和 E
+\begin{equation*}\archiveformula{\begin{array}{r l} & {\pmb {H} = \frac{1}{c^{2} R_{0}} \left\{\ddot{\pmb {d}} \times \pmb {n} + \frac{1}{6 c} \stackrel {\dots} {\pmb {D}} \times \pmb {n} + (\stackrel {\dots} {\mathfrak{m}} \times \pmb {n}) \times \pmb {n} \right\},} \\ & {\pmb {E} = \frac{1}{c^{2} R_{0}} \left\{(\ddot{\pmb {d}} \times \pmb {n}) \times \pmb {n} + \frac{1}{6 c} (\stackrel {\dots} {\pmb {D}} \times \pmb {n}) \times \pmb {n} + \pmb {n} \times \stackrel {\dots} {\mathfrak{m}} \right\}.} \end{array}}\tag{71.4}\label{eq:71.4}\end{equation*}
+
+% Source PDF p. 225
+立体角 do 内的辐射强度 dI 可以用通式 \eqref{eq:66.6} 来决定. 现在我们来计算总辐射, 就是这个体系在单位时间内辐射到各个方向的能量. 为此, 我们按所有 n 的方向求 dI 的平均值; 总辐射显然就等于这个平均值乘以 \(4\pi\). 在求磁场平方的平均值时, 在 H 内的三项中, 任意两项互乘都是零, 因而只剩下每一项的方均值. 经过简单的计算 ① 就可得到下面的 I 的表达式:
+\begin{equation*}\archiveformula{I = \frac{2}{3 c^{3}} \ddot{\pmb {d}}^{2} + \frac{1}{180 c^{5}} \stackrel {\dots} {D}_{\alpha \beta}^{2} + \frac{2}{3 c^{3}} \ddot{\mathfrak{m}}^{2}.}\tag{71.5}\label{eq:71.5}\end{equation*}
+
+因此，总辐射包含三个独立部分；它们分别称为偶极辐射，四极辐射和磁偶极辐射.
+
+我们注意到，磁偶极辐射实际上在许多情况下是不存在的。例如，在一个体系中，假如所有运动粒子的荷质比都一样，磁偶极辐射就不存在（在这种情况下，偶极辐射也不存在，我们在 \hyperref[sec:67]{\S~67} 中已经证明过了）。事实上，在这样的体系中，磁矩与角动量成正比（参见 \hyperref[sec:44]{\S~44}），因为角动量是守恒的，所以 \(\dot{\mathfrak{m}} = 0\) 。同理，磁偶极辐射对于任何只包含两个粒子的体系也是不存在的（参见 \hyperref[sec:44]{\S~44} 的习题），但是，在这种情形下，我们得不到任何有关偶极辐射的结论。

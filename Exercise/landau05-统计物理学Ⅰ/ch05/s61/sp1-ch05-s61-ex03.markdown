@@ -1,0 +1,113 @@
+## 题面
+
+> [中文第 5 卷 · §61 · 第 3 题 · 原书 PDF 第 174 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch05-ex-s61-problems.tex) / [英文第 5 卷 · §61 · 第 3 题 · 原书 PDF 第 197 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch05-ex-s61-problems.tex)
+
+求相对论性完全简并理想电子气的物态方程。电子质量为 $m$，能量 $\varepsilon$ 和动量大小 $p$ 满足 $\varepsilon^2=c^2p^2+m^2c^4$，其中能量包含静止能。
+
+## 解答
+
+### 解题思路
+
+零温时，粒子数密度确定费米动量。先把单电子能量在费米球内求和，再利用固定粒子数时费米动量随体积的变化求压强；用双曲函数代换可以把密度、压强和能量密度写成同一参量的函数。
+
+### 费米动量、能量和压力
+
+记 $n=N/V$ 为电子数密度，$u=E/V$ 为能量密度。计入两个自旋态，占据态的计数给出
+
+$$
+n=\frac{2}{(2\pi\hbar)^3}\int_{|\mathbf p|\le p_{\mathrm F}}d^3p
+=\frac{p_{\mathrm F}^3}{3\pi^2\hbar^3},
+\qquad
+u=\frac{1}{\pi^2\hbar^3}\int_0^{p_{\mathrm F}}p^2\varepsilon(p)\,dp.
+$$
+
+对 $E=Vu$ 作体积微分时，固定粒子数 $N$ 和熵 $S=0$，所以 $\partial p_{\mathrm F}/\partial V=-p_{\mathrm F}/(3V)$。记 $\varepsilon_{\mathrm F}=\varepsilon(p_{\mathrm F})$，则
+
+$$
+P=-\left(\frac{\partial E}{\partial V}\right)_{N,S=0}
+=-u+\frac{p_{\mathrm F}}{3}\frac{du}{dp_{\mathrm F}}
+=n\varepsilon_{\mathrm F}-u.
+$$
+
+将 $u$ 的积分分部积分，边界项正好等于 $n\varepsilon_{\mathrm F}$，从而
+
+$$
+P=\frac{1}{3\pi^2\hbar^3}\int_0^{p_{\mathrm F}}p^3
+\frac{d\varepsilon}{dp}\,dp
+=\frac{c}{3\pi^2\hbar^3}\int_0^{p_{\mathrm F}}
+\frac{p^4\,dp}{\sqrt{p^2+m^2c^2}}.
+$$
+
+这个表达式直接给出 $P\ge0$。静止能对总能量的贡献是 $Nmc^2$，在固定 $N$ 的体积微分中不贡献压强。
+
+### 参量形式与化学势
+
+令 $p=mc\sinh t$，则 $\varepsilon=mc^2\cosh t$。定义 $t_{\mathrm F}=\operatorname{arsinh}(p_{\mathrm F}/mc)$ 与 $\xi=4t_{\mathrm F}$。代换后，
+
+$$
+u=\frac{m^4c^5}{\pi^2\hbar^3}\int_0^{t_{\mathrm F}}\sinh^2t\cosh^2t\,dt,\qquad
+P=\frac{m^4c^5}{3\pi^2\hbar^3}\int_0^{t_{\mathrm F}}\sinh^4t\,dt.
+$$
+
+由 $\sinh^2t\cosh^2t=(\cosh4t-1)/8$ 和 $\sinh^4t=(\cosh4t-4\cosh2t+3)/8$，得到物态方程
+
+$$
+\boxed{
+\begin{aligned}
+n&=\frac{1}{3\pi^2}\left(\frac{mc}{\hbar}\right)^3\sinh^3\!\frac{\xi}{4},\\
+P&=\frac{m^4c^5}{32\pi^2\hbar^3}
+\left(\frac{1}{3}\sinh\xi-\frac{8}{3}\sinh\!\frac{\xi}{2}+\xi\right),\\
+u&=\frac{m^4c^5}{32\pi^2\hbar^3}(\sinh\xi-\xi).
+\end{aligned}
+}
+$$
+
+括号的位置也可用量纲核对。英文材料中能量和压强的某些展开式误把量纲为动量四次方的 $(mc)^4$ 放进了量纲为动量平方的根号内。反双曲正弦来自积分后的独立项，根号内应为 $p_{\mathrm F}^2+m^2c^2$。
+
+在固定 $V$ 时加一个电子，零温下新增占据态位于费米面，故包含静止能的化学势为 $\mu=\varepsilon_{\mathrm F}$，且
+
+$$
+\boxed{
+n=\frac{1}{3\pi^2\hbar^3}
+\left(\frac{\mu^2}{c^2}-m^2c^2\right)^{3/2},
+\qquad \mu\ge mc^2.
+}
+$$
+
+在 $p_{\mathrm F}\ll mc$ 时，压力积分中的 $d\varepsilon/dp\simeq p/m$，给出 $P\simeq np_{\mathrm F}^2/(5m)$；在 $p_{\mathrm F}\gg mc$ 时，$\varepsilon\simeq cp$，给出 $P\simeq u/3$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The previous formulae (57.1) and (57.2) give the number of states and the limiting momentum, and the total energy is
+
+$$
+E = \frac {V c}{\pi^ {2} \hbar^ {3}} \int_ {0} ^ {p _ {F}} p ^ {2} \sqrt {(m ^ {2} c ^ {2} + p ^ {2})} d p,
+$$
+
+whence
+
+$$
+E = \frac {c V}{8 \pi^ {2} \hbar^ {3}} \left\{p _ {F} (2 p _ {F} ^ {2} + m ^ {2} c ^ {2}) \sqrt {(p _ {F} ^ {2} + m ^ {2} c ^ {2}) - (m c) ^ {4}} \sinh^ {- 1} (p _ {F} / m c) \right\}.
+$$
+
+The pressure $P = -(\partial E / \partial V)_{S = 0}$ is
+
+$$
+P = \frac {c}{8 \pi^ {2} \hbar^ {3}} \left\{p _ {F} \left(\frac {2}{3} p _ {F} ^ {2} - m ^ {2} c ^ {2}\right) \sqrt {(p _ {F} ^ {2} + m ^ {2} c ^ {2}) + (m c) ^ {4}} \sinh^ {- 1} (p _ {F} / m c) \right\}.
+$$
+
+These formulae are conveniently put in parametric form, using as parameter the quantity $\xi = 4\sinh^{-1}(p_F / mc)$ . Then
+
+$$
+\begin{array}{r l} N / V & = (m c / \hbar) ^ {3} \cdot (1 / 3 \pi^ {2}) \sinh^ {3} \frac {1}{4} \xi , \\ P & = (m ^ {4} c ^ {5} / 3 2 \pi^ {2} \hbar^ {3}) (\frac {1}{3} \sinh \xi - \frac {8}{3} \sinh \frac {1}{2} \xi + \xi), \\ E / V & = (m ^ {4} c ^ {5} / 3 2 \pi^ {2} \hbar^ {3}) (\sinh \xi - \xi). \end{array}
+$$
+
+The chemical potential $\mu$ of the gas (including the rest energy of the particle) is equal to the limiting energy $\varepsilon_{F} = \varepsilon(p_{F})$ . It is related to the density by
+
+$$
+\frac {N}{V} = \frac {1}{3 \pi^ {2} \hbar^ {3}} \left(\frac {\mu^ {2}}{c ^ {2}} - m ^ {2} c ^ {2}\right) ^ {3 / 2}.
+$$
+
+---

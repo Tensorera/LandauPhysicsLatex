@@ -1,0 +1,38 @@
+\archiveproblems{Problems}
+
+% Source PDF p. 266
+\noindent \textbf{PROBLEM 1.} Determine the velocity of sound in a nearly homogeneous two-phase system consisting of a vapour with small liquid droplets suspended in it (a "wet vapour"), or a liquid with small vapour bubbles in it. The wavelength of the sound is supposed large compared with the size of the inhomogeneities in the system.
+
+\noindent \textbf{SOLUTION} In a two-phase system, p and T are not independent variables, but are related by the equation of equilibrium of the phases. A compression or rarefaction of the system is accompanied by a change from one phase to the other. Let x be the fraction (by mass) of phase 2 in the system. We have
+\begin{equation*}\archiveformula{\left. \begin{array}{l} s = (1 - x) s_{1} + x s_{2}, \\ V = (1 - x) V_{1} + x V_{2}, \end{array} \right\}}\tag{1}\end{equation*}
+where the suffixes 1 and 2 distinguish quantities pertaining to the pure phases 1 and 2. To calculate the derivative \((\partial V / \partial p)_s\), we transform it from the variables \(p\), \(s\) to \(p\), \(x\), obtaining \((\partial V / \partial p)_s = (\partial V / \partial p)_x - (\partial V / \partial x)_p(\partial s / \partial p)_x / (\partial s / \partial x)_p\). The substitution (1) then gives
+\begin{equation*}\archiveformula{\left(\frac{\partial V}{\partial p}\right)_{s} = x \left[ \frac{\mathrm{d} V_{2}}{\mathrm{d} p} - \frac{V_{2} - V_{1}}{s_{2} - s_{1}} \frac{\mathrm{d} s_{2}}{\mathrm{d} p} \right] + (1 - x) \left[ \frac{\mathrm{d} V_{1}}{\mathrm{d} p} - \frac{V_{2} - V_{1}}{s_{2} - s_{1}} \frac{\mathrm{d} s_{1}}{\mathrm{d} p} \right].}\tag{2}\end{equation*}
+
+The velocity of sound is obtained from (1) and (2), using formula \eqref{eq:64.8}.
+
+Expanding the total derivatives with respect to the pressure, introducing the latent heat of the transition from phase I to phase 2 ( \(q = T(s_2 - s_1)\) ), and using the Clapeyron–Clausius equation for the derivative \(dp/dT\) along the curve of equilibrium ( \(dp/dT = q/T(V_2 - V_1)\); see SP1, §82), we obtain the expression in the first brackets in (2) in the form
+\begin{equation*}\archiveformula{\left(\frac{\partial V_{2}}{\partial p}\right)_{T} + \frac{2 T}{q} \left(\frac{\partial V_{2}}{\partial T}\right)_{p} (V_{2} - V_{1}) - \frac{T c_{p 2}}{q^{2}} (V_{2} - V_{1})^{2}.}\end{equation*}
+
+The second bracket is transformed similarly.
+
+Let phase 1 be the liquid and phase 2 the vapour; we suppose the latter to be a perfect gas, and neglect the specific volume \(V_{1}\) in comparison with \(V_{2}\). If \(x \ll 1\) (a liquid containing some bubbles of vapour), the velocity of sound is found to be
+\begin{equation*}\archiveformula{c = q \mu p V_{1} / R T \sqrt{(c_{p 1} T)},}\tag{3}\end{equation*}
+where R is the gas constant and \(\mu\) the molecular weight. This velocity is in general very small; thus, when vapour bubbles form in a liquid (cavitation), the velocity of sound undergoes a sudden sharp decrease.
+
+If \(1 - x \ll 1\) (a vapour containing some droplets of liquid), we obtain
+\begin{equation*}\archiveformula{\frac{1}{c^{2}} = \frac{\mu}{R T} - \frac{2}{q} + \frac{c_{p 2} T}{q^{2}}.}\tag{4}\end{equation*}
+
+Comparing this with the velocity of sound in the pure gas \eqref{eq:64.15}, we find that here also the addition of a second phase reduces the value of \(c\), though by no means so markedly.
+
+As x increases from 0 to 1, the velocity of sound increases monotonically from the value (3) to the value (4). For x = 0 and x = 1 it changes discontinuously as we go from a one-phase system to a two-phase system. This has the result that, for values of x very close to zero or unity, the usual linear theory of sound is no longer applicable, even when the amplitude of the sound wave is small; the compressions and rarefactions produced by the wave are in this case accompanied by a change between a one-phase and a two-phase system, and the essential assumption of a constant velocity of sound no longer holds good.
+
+% Source PDF p. 267
+\noindent \textbf{PROBLEM 2.} Determine the velocity of sound in a gas heated to such a high temperature that the pressure of equilibrium black-body radiation becomes comparable with the gas pressure.
+
+\noindent \textbf{SOLUTION.} The pressure is \(p = nT + \frac{1}{4}aT^{4}\), and the entropy is
+\begin{equation*}\archiveformula{s = (1 / m) \log (T^{\frac{3}{2}} / n) + a T^{3} / n.}\end{equation*}
+
+In these expressions the first terms relate to the particles, and the second terms to the radiation; \(n\) is the number density of particles, \(m\) their mass, and \(a = 4\pi^2 / 45h^3c^3\) (see SP1, §63).† The density of matter is not affected by the black-body radiation, so that \(\rho = mn\). The velocity of sound, denoted here by \(u\) to distinguish it from that of light, is given by
+\begin{equation*}\archiveformula{u^{2} = \frac{\partial(p , s)}{\partial(\rho , s)} = \frac{\partial(p , s)}{\partial(n , T)} / \frac{\partial(\rho , s)}{\partial(n , T)},}\end{equation*}
+where the derivatives have been written in Jacobian form. Evaluating the Jacobians, we have
+\begin{equation*}\archiveformula{u^{2} = \frac{5 T}{3 m} \left[ 1 + \frac{2 a^{2} T^{6}}{5 n (n + 2 a T^{3})} \right].}\end{equation*}

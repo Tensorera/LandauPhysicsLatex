@@ -1,0 +1,167 @@
+## 题面
+
+> [中文第 5 卷 · §117 · 第 2 题 · 原书 PDF 第 330 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch12-ex-s117-problems.tex) / [英文第 5 卷 · §117 · 第 2 题 · 原书 PDF 第 375 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch12-ex-s117-problems.tex)
+
+求三维理想费米气体在温度远低于简并温度时的密度关联函数。记费米动量为 $p_{\mathrm F}$，费米能为 $\varepsilon_{\mathrm F}=p_{\mathrm F}^2/(2m)$，其中 $m$ 为粒子质量。取 $k_{\mathrm B}=1$。低温计算中可先取 $\mu\simeq\varepsilon_{\mathrm F}$，对费米分布的径向积分分部积分，再在费米面附近线性化能量。
+
+## 解答
+
+### 解题思路
+
+理想费米气体在非零距离处的密度关联由单粒子密度矩阵的平方决定。先分部积分，让费米分布的导数选出费米面附近宽度约为 $T$ 的能区，再对这个窄峰做傅里叶变换，即可得到温度对空间关联的衰减作用。
+
+### 将关联写成费米分布的变换
+
+设 $\bar n$ 为平均粒子数密度，$g$ 为自旋简并度，$\nu(r)$ 按
+
+$$
+\langle\Delta n(\mathbf r)\Delta n(\mathbf 0)\rangle
+=\bar n\bigl[\delta^{(3)}(\mathbf r)+\nu(r)\bigr]
+$$
+
+定义。令 $K(r)$ 为每个自旋分量的单粒子密度矩阵。密度乘积中，相同自旋的交换项带负号，故对 $r>0$ 有
+
+$$
+\nu(r)=-\frac g{\bar n}|K(r)|^2,\qquad
+K(r)=\int e^{i\mathbf p\cdot\mathbf r/\hbar}
+f(p)\frac{\mathrm d^3p}{(2\pi\hbar)^3},
+\qquad
+f(p)=\frac1{e^{(p^2/2m-\mu)/T}+1}.
+$$
+
+对动量方向积分，令 $r=|\mathbf r|$，则
+
+$$
+K(r)=\frac{I(r)}{2\pi^2\hbar^2 r},
+\qquad
+I(r)=\int_0^\infty p\sin(pr/\hbar)f(p)\,\mathrm dp.
+$$
+
+先把正弦写成对 $r$ 的导数，再对 $p$ 分部积分。边界项在 $p=0$ 处因正弦为零而消失，在 $p\to\infty$ 处因 $f(p)$ 衰减而消失，得到
+
+$$
+\begin{aligned}
+I(r)
+&=-\hbar\frac{\mathrm d}{\mathrm dr}\int_0^\infty
+\cos(pr/\hbar)f(p)\,\mathrm dp\\
+&=\hbar^2\frac{\mathrm d}{\mathrm dr}
+\left[\frac1r\int_0^\infty\sin(pr/\hbar)f'(p)\,\mathrm dp\right].
+\end{aligned}
+$$
+
+### 求费米面热展宽的傅里叶变换
+
+取 $k_{\mathrm F}=p_{\mathrm F}/\hbar$，$v_{\mathrm F}=p_{\mathrm F}/m$，并定义
+
+$$
+x=\frac{v_{\mathrm F}(p-p_{\mathrm F})}{T},
+\qquad
+\lambda=\frac{T}{\hbar v_{\mathrm F}}
+=\frac{mT}{\hbar p_{\mathrm F}}.
+$$
+
+在 $T\ll\varepsilon_{\mathrm F}$ 时，可取 $\mu\simeq\varepsilon_{\mathrm F}$，在 $f'(p)$ 集中的区域用 $p^2/(2m)-\mu\simeq T x$，于是
+
+$$
+-f'(p)\,\mathrm dp\simeq w(x)\,\mathrm dx,
+\qquad
+w(x)=\frac1{(e^x+1)(e^{-x}+1)}.
+$$
+
+由于 $w(x)$ 为偶函数且随 $|x|$ 指数衰减，积分限可延至整个实轴。写 $a=\lambda r$，则
+
+$$
+I(r)\simeq-\hbar^2\frac{\mathrm d}{\mathrm dr}
+\left[\frac{\sin(k_{\mathrm F}r)}r\,J(a)\right],
+\qquad
+J(a)=\int_{-\infty}^{\infty}e^{iax}w(x)\,\mathrm dx.
+$$
+
+令 $u=(e^x+1)^{-1}$，则 $w(x)\mathrm dx=-\mathrm du$ 且 $e^x=(1-u)/u$。因此积分化为欧拉贝塔积分：
+
+$$
+J(a)=\int_0^1 u^{-ia}(1-u)^{ia}\,\mathrm du
+=B(1-ia,1+ia)=\frac{\pi a}{\sinh(\pi a)}.
+$$
+
+于是费米面线性化给出的径向积分为
+
+$$
+I(r)\simeq-\hbar^2\frac{\mathrm d}{\mathrm dr}
+\left[\frac{\pi\lambda\sin(k_{\mathrm F}r)}{\sinh(\pi\lambda r)}\right].
+$$
+
+导数前的负号来自 $f'(p)<0$，也可用零温极限核对。此时方括号趋于 $\sin(k_{\mathrm F}r)/r$，而对它求导并乘以 $-\hbar^2$，正好等于 $\int_0^{p_{\mathrm F}}p\sin(pr/\hbar)\,\mathrm dp$。给定材料在这一步末行漏掉了该负号，密度关联取平方后不受这个符号影响。
+
+### 大距离下的振荡与衰减
+
+当 $k_{\mathrm F}r\gg1$ 时，对快速振荡的正弦求导给出领先项。保留振荡，得到
+
+$$
+K(r)\simeq-\frac{mT}{2\pi\hbar^2r}
+\frac{\cos(k_{\mathrm F}r)}{\sinh(\pi\lambda r)}.
+$$
+
+在许多个费米波长上取局部空间平均时，缓慢变化的幅度可视为常数，$\cos^2(k_{\mathrm F}r)$ 的平均值为 $1/2$。用 $\bar n=g p_{\mathrm F}^3/(6\pi^2\hbar^3)$ 化简，得
+
+$$
+\boxed{
+\overline{\nu(r)}
+\simeq-\frac{3(mT)^2}{4\hbar p_{\mathrm F}^3r^2}
+\frac1{\sinh^2\!\left(\dfrac{\pi mTr}{\hbar p_{\mathrm F}}\right)}.
+}
+$$
+
+分母是双曲正弦的平方。固定 $r\gg k_{\mathrm F}^{-1}$ 令 $T\to0$，利用 $\sinh z\simeq z$，得到零温的平均尾部
+
+$$
+\overline{\nu(r)}\simeq-\frac{3\hbar}{4\pi^2p_{\mathrm F}r^4}.
+$$
+
+在低温近似内，当 $k_{\mathrm F}r\gg\varepsilon_{\mathrm F}/T$ 时，$\pi\lambda r\gg1$，利用 $\sinh z\simeq e^z/2$ 得
+
+$$
+\boxed{
+\overline{\nu(r)}
+\simeq-\frac{3(mT)^2}{\hbar p_{\mathrm F}^3r^2}
+\exp\!\left(-\frac{2\pi mTr}{\hbar p_{\mathrm F}}\right).
+}
+$$
+
+这个指数率保留了 $T/\varepsilon_{\mathrm F}$ 的领先阶。若在固定的非零 $T$ 下令 $r$ 无界增长，色散线性化造成的衰减率误差会在指数中累积。此时可将 $I(r)$ 写成全实轴上 $p f(p)e^{ipr/\hbar}$ 的积分除以 $2i$。把积分路径上移，最先遇到的费米分布极点在 $p=a+ib$ 和 $p=-a+ib$，其中 $a+ib=\sqrt{2m(\mu+i\pi T)}$，$a,b>0$。两极点给出 $K(r)$ 的领先振荡项，正比于 $e^{-br/\hbar}\cos(ar/\hbar)/r$。因此严格的远距关联衰减率为 $2b/\hbar$，其低温首项正是 $2\pi mT/(\hbar p_{\mathrm F})$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. In the integral in (117.8) we put $\mu \cong \varepsilon_{F} = p_{F}^{2}/2m$ and transform it as follows:
+
+$$
+I = \int_ {0} ^ {\infty} \frac {p \sin (p r / \hbar) \mathrm{d} p}{e ^ {(s - s _ {F}) / T} + 1} = - \hbar \frac {\partial}{\partial r} \int_ {0} ^ {\infty} \frac {\cos (p r / \hbar) \mathrm{d} p}{e ^ {(s - s _ {F}) T} + 1}.
+$$
+
+Integration by parts is followed by a change to the variable $x = p_{F}(p - p_{F}) / mT$ . Since T is small, the integrand decreases rapidly with increasing $|x|$ , and the integral over x can therefore be extended from $-\infty$ to $\infty$ :
+
+$$
+\begin{array}{l} I = - \hbar^ {2} \frac {\partial}{\partial r} \frac {1}{r} \int_ {- \infty} ^ {\infty} \sin \left(\frac {p _ {F} r}{\hbar} + \lambda x r\right) \frac {\mathrm{d} x}{(e ^ {x} + 1) (e ^ {- x} + 1)} \\ = - \hbar^ {2} \frac {\partial}{\partial r} \left\{\frac {\sin p _ {F} r / \hbar}{r} \int_ {- \infty} ^ {\infty} e ^ {i \lambda r x} \frac {\mathrm{d} x}{(e ^ {x} + 1) (e ^ {- x} + 1)} \right\}, \end{array}
+$$
+
+where $\lambda = mT/\hbar p_{F}$ . The resulting integral is transformed by the substitution $1/(e^{x}+1) = u$ into Euler's beta integral, giving
+
+$$
+I = \hbar^ {2} \frac {\partial}{\partial r} \left\{\frac {\pi \lambda}{\sinh \pi \lambda r} \sin \frac {p _ {F} r}{\hbar} \right\}.
+$$
+
+For distances $r \gg \hbar / p_F$ , averaging the rapidly varying squared cosine, we have finally
+
+$$
+\nu (r) = - \frac {3 (m T) ^ {2}}{4 \hbar p _ {F} ^ {3} r ^ {2}} \sinh^ {- 2} \left(\frac {\pi m T r}{\hbar p _ {F}}\right) ^ {2}.
+$$
+
+As $T \to 0$ , this becomes (117.11). In the asymptotic region, where $p_{F}r/\hbar$ is large compared with $\varepsilon_{F}/T$ as well as with unity, we find
+
+$$
+\nu (r) = - \frac {3 (m T) ^ {2}}{\hbar p _ {F} ^ {3} r ^ {2}} \exp \left(- \frac {2 \pi m T r}{\hbar p _ {F}}\right).
+$$
+
+---

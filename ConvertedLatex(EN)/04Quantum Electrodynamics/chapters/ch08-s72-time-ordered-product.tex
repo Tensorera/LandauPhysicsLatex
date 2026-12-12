@@ -1,0 +1,68 @@
+\setcounter{section}{71}\section{The chronological product}\label{sec:72}
+
+% Source PDF p. 297
+THE probabilities of various processes in collisions between particles whose interaction may be regarded as small are calculated by means of perturbation theory. In its ordinary form (in non-relativistic quantum mechanics), however, the formalism of this theory has the defect of not exhibiting explicitly the conditions of relativistic invariance. Although, when this formalism is applied to relativistic problems, the final result will satisfy these conditions, the calculations are considerably complicated by the non-invariant form of the intermediate expressions. The present chapter will deal with the development of a consistent relativistic perturbation theory free from this defect, first established by R. P. Feynman (1948–1949).
+
+With a view to a second-quantization description of the system, let \(\Phi\) denote its wave function in the “space” of occupation numbers for the various states of free particles. The Hamiltonian of the system is \(\hat{H} = \hat{H}_{0} + \hat{V}\), where \(\hat{V}\) is the interaction operator. Let \(\Phi_{n}\) be the eigenfunctions of the unperturbed Hamiltonian, each corresponding to certain definite values of all the occupation numbers. Any function \(\Phi\) can be expanded as \(\Phi = \Sigma C_{n}\Phi_{n}\). Then the exact wave equation
+\begin{equation*}\archiveformula{i \partial \Phi / \partial t = (\hat{H}_{0} + \hat{V}) \Phi}\tag{72.1}\label{eq:72.1}\end{equation*}
+becomes a set of equations for the coefficients \(C_{n}\):
+\begin{equation*}\archiveformula{i \dot{C}_{n} = \sum_{m} V_{n m} e^{i (E_{n} - E_{m}) t} C_{m},}\tag{72.2}\label{eq:72.2}\end{equation*}
+where \(V_{nm}\) are the time-independent matrix elements of the operator \(\hat{V}\), and \(E_{n}\) the energy levels of the unperturbed system (cf. QM, §40).
+
+By definition, the operator \(\hat{V}\) does not depend explicitly on the time. The quantities
+\begin{equation*}\archiveformula{V_{n m} (t) = V_{n m} e^{i \left(E_{n} - E_{m}\right) t},}\tag{72.3}\label{eq:72.3}\end{equation*}
+on the other hand, may be regarded as matrix elements of the time-dependent operator
+\begin{equation*}\archiveformula{\hat{V} (t) = e^{i \hat{H}_{0} t} \hat{V} e^{- i \hat{H}_{0} t}.}\tag{72.4}\label{eq:72.4}\end{equation*}
+
+This is said to be an operator in the interaction representation, as opposed to the original time-independent Schrödinger operator \(\hat{V}.\dagger\) Now denoting the wave function in this new representation by the same letter \(\Phi\), we can write equations \eqref{eq:72.2} symbolically as
+% Source PDF p. 298
+\begin{equation*}\archiveformula{i \dot{\Phi} = \hat{V} (t) \Phi .}\tag{72.5}\label{eq:72.5}\end{equation*}
+
+The change in the wave function in this representation is due entirely to the action of the perturbation, i.e. it corresponds to processes which result from the interaction of the particles.
+
+If \(\Phi(t)\) and \(\Phi(t + \delta t)\) are the values of \(\Phi\) at two successive instants, \eqref{eq:72.5} shows that
+\begin{equation*}\archiveformula{\begin{array}{r l} \Phi (t + \delta t) & = [ 1 - i \delta t \cdot \hat{V} (t) ] \Phi (t) \\ & = e^{- i \delta t \cdot \hat{V} (t)} \Phi (t). \end{array}}\end{equation*}
+
+Accordingly the value of \(\Phi\) at any instant \(t_f\) can be expressed in terms of its value at some initial instant \(t_i (< t_f)\) by
+\begin{equation*}\archiveformula{\Phi (t_{f}) = \left(\prod_{i}^{f} e^{- i \delta t_{\alpha} \hat{V} (t_{\alpha})}\right) \Phi (t_{i}),}\tag{72.6}\label{eq:72.6}\end{equation*}
+where the product \(\prod\) is the limit of the product over all the infinitesimal intervals \(\delta t_{\alpha}\) between \(t_{i}\) and \(t_{f}\). If \(V(t)\) were an ordinary function, this limit would reduce simply to
+\begin{equation*}\archiveformula{\exp \left(- i \int_{t_{i}}^{t_{f}} V (t) d t\right),}\end{equation*}
+but this result depends on the commutativity of the factors pertaining to different instants, which is assumed in changing from the product in \eqref{eq:72.6} to the summation in the exponent. For the operator \(\hat{V}(t)\) there is no such commutativity, and the reduction to an ordinary integral is not possible.
+
+We can write \eqref{eq:72.6} in the symbolic form
+\begin{equation*}\archiveformula{\Phi (t_{f}) = \mathrm{T} \exp \left\{- i \int_{t_{i}}^{t_{f}} \hat{V} (t) d t \right\} \Phi (t_{i}),}\tag{72.7}\label{eq:72.7}\end{equation*}
+where T is the chronological operator, implying a certain “chronological” sequence
+
+† It must be emphasized that the definition \eqref{eq:72.4} makes use of the unperturbed Hamiltonian \(\hat{H}_{0}\). In this it differs from the Heisenberg representation of operators, where
+\begin{equation*}\archiveformula{\hat{V}^{H} (t) = e^{i \hat{H} t} \hat{V} e^{- i \hat{H} t};}\end{equation*}
+see QM, §13.
+
+% Source PDF p. 299
+of time instants in the successive factors of the product \eqref{eq:72.6}. In particular, putting \(t_i \to -\infty\), \(t_f \to +\infty\), we have
+\begin{equation*}\archiveformula{\Phi (+ \infty) = \hat{S} \Phi (- \infty),}\tag{72.8}\label{eq:72.8}\end{equation*}
+where
+\begin{equation*}\archiveformula{\hat{S} = \mathrm{T} \exp \left\{- i \int_{- \infty}^{\infty} \hat{V} (t) d t \right\}.}\tag{72.9}\label{eq:72.9}\end{equation*}
+
+The significance of writing the formally exact solution of the wave equation in the form \eqref{eq:72.7}-\eqref{eq:72.9} is that it easily leads to the series in powers of the perturbation
+\begin{equation*}\archiveformula{\hat{S} = \sum_{k = 0}^{\infty} \frac{(- i)^{k}}{k !} \int_{- \infty}^{\infty} d t_{1} \int_{- \infty}^{\infty} d t_{2} \dots \int_{- \infty}^{\infty} d t_{k} \cdot T \{\hat{V} (t_{1}) \hat{V} (t_{2}) \dots \hat{V} (t_{k}) \}.}\tag{72.10}\label{eq:72.10}\end{equation*}
+
+Here, in each term, the kth power of the integral is written as a k-fold integral, and the symbol T signifies that in each range of values of the variables \(t_{1}, t_{2}, \ldots, t_{k}\) the corresponding operators must be put in chronological order, with the value of t increasing from right to left. †
+
+It is evident from the definition \eqref{eq:72.8} that, if the system was in a state \(\Phi_{i}\) (an assembly of free particles) before the collision, the probability amplitude for a transition to a state \(\Phi_{f}\) (another assembly of free particles) is the matrix element \(S_{fi}\). Thus these form the S-matrix.
+
+The electromagnetic interaction operator has already been given in \hyperref[sec:43]{\S~43}:
+\begin{equation*}\archiveformula{\hat{V} = e \int(\hat{j} \hat{A}) d^{3} x.}\tag{72.11}\label{eq:72.11}\end{equation*}
+
+Substitution of this in \eqref{eq:72.9} gives
+\begin{equation*}\archiveformula{\hat{S} = \mathrm{T} \exp \left\{- i e \int(\hat{j} \hat{A}) d^{4} x \right\}.}\tag{72.12}\label{eq:72.12}\end{equation*}
+
+It is important to note that the operator \eqref{eq:72.12} is relativistically invariant. This is seen from the facts that the integrand is a scalar, the integration over \(d^{4}x\) is invariant, and the time-ordering operation is invariant. The last point, however, needs further explanation.
+
+The order of two time instants \(t_{1}\) and \(t_{2}\), i.e. the sign of \(t_{2}-t_{1}\), is independent of the frame of reference chosen if these instants relate to world points \(x_{1}\) and \(x_{2}\) separated by a time-like interval: \((x_{2}-x_{1})^{2}>0\). In such a case the invariance of time-ordering necessarily follows. But if \((x_{2}-x_{1})^{2}<0\) (a space-like interval), we may have both \(t_{2}>t_{1}\) and \(t_{2}<t_{1}\) in different frames of reference. † Now two such points correspond to events between which there can be no causal connection. It is therefore evident that the operators of two physical quantities relating to such points must commute, since the non-commutativity of operators signifies, physically, that the corresponding quantities cannot be measured simultaneously, and this presupposes a physical connection between the two measurements. Thus the time-ordering of the product remains invariant in this case also: though a Lorentz transformation may reverse the sequence of time instants, the factors commute and can therefore be restored to their chronological order. ‡
+
+\archivenote{\(\dagger\) The derivation of the rules of relativistic perturbation theory by means of the expansion \eqref{eq:72.10} is due to F. J. Dyson (1949).}
+
+% Source PDF p. 300
+It is easy to see that the definition of the S-matrix given in this section necessarily satisfies the unitarity condition. Writing \(\hat{S}\) as the chronological product in \eqref{eq:72.6} and using the fact that \(\hat{V}\) is Hermitian, we find that \(\hat{S}^{+}\) is given by the product of similar factors, \(\exp[i\delta t_{\alpha}\cdot\hat{V}(t_{\alpha})]\) (with the opposite sign of the exponent), in the reverse of the chronological order. Thus all the factors cancel in pairs when \(\hat{S}\) is multiplied by \(\hat{S}^{+}\).
+
+It should be noted that the unitarity of the operator \(\hat{S}\) is ensured in this case because the Hamiltonian is Hermitian. The unitarity condition is actually more general than the assumptions on which the theory given here is based. It must be satisfied even in a quantum-mechanical description which makes no use of the concepts of the Hamiltonian and the wave functions.

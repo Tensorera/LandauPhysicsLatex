@@ -1,0 +1,58 @@
+\setcounter{section}{34}\section{磁场内的力}\label{sec:35}
+
+% Source PDF p. 179
+为求出磁场内物质所受的力, 我们几乎不需要进行新的计算, 这是因为它和电场情况完全相似. 这种相似性首先是因为磁场内热力学量表达式和电场内的表达式不同的地方, 只是分别用字母 \(H, B\) 代替了字母 \(E, D\) 而已. 在 \hyperref[sec:15]{\S~15} 内计算应力张量时, 我们利用了电场势 (是从方程 \(\operatorname{rot} E = 0\) 得到的结果). 但磁场满足方程
+\begin{equation*}\archiveformula{\operatorname{rot} \boldsymbol{H} = \frac{4 \pi}{c} \boldsymbol{j},}\tag{35.1}\label{eq:35.1}\end{equation*}
+
+只当传导电流不存在时才变成 \(\operatorname{rot} H = 0\). 但是计算应力张量时, 一般总是假定 \(j = 0\). 因为 \(j\) 含有磁场的导数, 因此, 计算应力张量时计及电流表明在应力张量 \(\sigma_{ik}\) 内加入了一个由磁场不均匀性所引起的极小的修正项 (参见 \hyperref[sec:15]{\S~15} 的第二个脚注).
+
+这样一来, \hyperref[sec:15]{\S~15} 和 \hyperref[sec:16]{\S~16} 内所得到的全部应力张量公式, 就可以直接移用到磁场上. 例如, 在具有 \(B = \mu H\) 线性关系的液体介质内, 我们得到
+\begin{equation*}\archiveformula{\sigma_{i k} = - P_{0} (\rho , T) \delta_{i k} - \frac{H^{2}}{8 \pi} \left[ \mu - \rho \left(\frac{\partial \mu}{\partial \rho}\right)_{T} \right] \delta_{i k} + \frac{\mu H_{i} H_{k}}{4 \pi}.}\tag{35.2}\label{eq:35.2}\end{equation*}
+% Source PDF p. 180
+由此可以根据 \(f_{i} = \partial \sigma_{ik} / \partial x_{k}\) 算出体积力. 如果介质是导电的且在其中有电流流过, 则计算和 \hyperref[sec:15]{\S~15} 的不同之处, 在于用方程 \eqref{eq:35.1} 代替了方程 \(\operatorname{rot} H = 0\).
+
+对 (35. 2)式求微商, 并考虑到恒等式 \(\operatorname{div} B = \operatorname{div} (\mu H) = 0\), 我们得到
+\begin{equation*}\archiveformula{\pmb {f} = - \nabla P_{0} + \frac{1}{8 \pi} \nabla \left[ H^{2} \rho \left(\frac{\partial \mu}{\partial \rho}\right)_{T} \right] - \frac{H^{2}}{8 \pi} \nabla \mu - \frac{\mu}{8 \pi} \nabla H^{2} + \frac{\mu}{4 \pi} (\pmb {H} \cdot \nabla) \pmb {H}.}\end{equation*}
+
+然而, 由熟知的矢量分析公式:
+\begin{equation*}\archiveformula{(\pmb {H} \cdot \nabla) \pmb {H} = \frac{1}{2} \mathrm{grad} H^{2} - \pmb {H} \times \mathrm{rot} \pmb {H} = \frac{1}{2} \mathrm{grad} H^{2} + \frac{4 \pi}{c} \pmb {j} \times \pmb {H},}\end{equation*}
+故最后有
+\begin{equation*}\archiveformula{\boldsymbol{f} = - \nabla P_{0} + \frac{1}{8 \pi} \operatorname{grad} \left[ H^{2} \rho \left(\frac{\partial \mu}{\partial \rho}\right)_{T} \right] - \frac{H^{2}}{8 \pi} \nabla \mu + \frac{\mu}{c} \boldsymbol{j} \times \boldsymbol{H}.}\tag{35.3}\label{eq:35.3}\end{equation*}
+与类似的公式 \eqref{eq:15.12} 比较, 这里增加了一项 (最后一项). 但是, 如果认为这一项的出现表明了在物理上可以从 \(f\) 内将传导电流产生的力与其他效应区分开来, 却是不正确的. 问题在于, 由于方程 \eqref{eq:35.1}, 电流 \(j\) 不可能与场的不均匀性分开, 而磁场对坐标的导数也包含在 \eqref{eq:35.3} 式其他项中. 因此, 当物质的磁导率显著地不同于 1 时, \eqref{eq:35.3} 式的各项一般说来为同一数量级.
+
+但是如果与通常一样, \(\mu\) 接近1, 则传导电流存在时, \eqref{eq:35.3}式的最后一项对力作出主要贡献, 而其余各项与它比较都不过是很小的修正. 此时计算磁场内的力可以假定 \(\mu = 1\), 我们立刻有
+\begin{equation*}\archiveformula{\pmb {f} = \frac{1}{c} \pmb {j} \times \pmb {H}}\tag{35.4}\label{eq:35.4}\end{equation*}
+
+(此处和以后, 我们对 \(-\nabla P_0\) 这一项都不感兴趣, 故将其略去). 当 \(\mu = 1\) 时, 物质的性质一般都不反映在磁现象中, 因此磁场内力的表达式 \eqref{eq:35.4} 无论对液态导体或固态导体都同样适用. 磁场中作用在通有电流的导体上的总力由以下积分得出:
+\begin{equation*}\archiveformula{\boldsymbol{F} = \frac{1}{c} \int \boldsymbol{j} \times \boldsymbol{H} \mathrm{d} V.}\tag{35.5}\label{eq:35.5}\end{equation*}
+
+当然, 直接根据熟知的洛伦兹力的表达式, 也可以非常简单地得到 \eqref{eq:35.4} 式. 磁场内静止物体所受的宏观力, 不外乎是由微观磁场 \(\pmb{h}\) 作用在构成物体的带电粒子上的洛伦兹力的平均值:
+\begin{equation*}\archiveformula{\boldsymbol{f} = \frac{1}{c} \overline{{\rho \boldsymbol{v} \times \boldsymbol{h}}}.}\end{equation*}
+
+但当 \(\mu = 1\) 时, 磁场 \(\pmb{h}\) 和平均磁场 \(\pmb{H}\) 相等, 而 \(\rho \pmb{v}\) 的平均值正好和传导电流密度相等.
+
+% Source PDF p. 181
+当导体运动时，\eqref{eq:35.4}式的力对导体做一定的机械功. 初看起来, 这好像和洛伦兹力不对运动电荷做功的事实有矛盾. 实际上当然不存在任何矛盾, 因为在运动导体内, 洛伦兹力所做的功不但包含机械功, 也包含导体运动时导体内所感应的电动势所做的功, 这两种功大小相等, 而正负号相反 (参见 \hyperref[sec:63]{\S~63} 第二个脚注).
+
+在 \eqref{eq:35.4} 式内, \(\pmb{H}\) 是外电源和受到 \eqref{eq:35.4} 式力作用的电流本身共同产生的磁场的真实值. 但是从 \eqref{eq:35.5} 式计算总力时, 我们可以把 \(\pmb{H}\) 仅理解为带有电流的导体所在的外磁场 \(\mathfrak{S}\). 该导体所产生的本征场, 由于动量守恒定律, 对导体所受到的总力没有贡献.
+
+对线导体而言, 力的计算尤其简单. 其物质磁性一般并不重要; 如果在介质内 \(\mu = 1\), 则作用在线导体上的总力由线积分
+\begin{equation*}\archiveformula{\boldsymbol{F} = \frac{J}{c} \oint \mathrm{d} \boldsymbol{l} \times \mathfrak{H}}\tag{35.6}\label{eq:35.6}\end{equation*}
+
+给出. 这个表达式也可以表示为对电流回路所围成面积的面积分形式. 按照斯托克斯定理, 用算符 \(\mathrm{d}\pmb{f} \times \nabla\) 代替 \(\mathrm{d}\pmb{l}\), 我们得到
+\begin{equation*}\archiveformula{\oint \mathrm{d} \boldsymbol{l} \times \mathfrak{H} = \int(\mathrm{d} \boldsymbol{f} \times \nabla) \times \mathfrak{H}}\end{equation*}
+
+其次, 我们写出
+\begin{equation*}\archiveformula{\begin{array}{r l} & {(\mathrm{d} \pmb {f} \times \nabla) \times \mathfrak{H} = - \mathrm{d} \pmb {f} \operatorname{div} \mathfrak{H} + \nabla (\mathrm{d} \pmb {f} \cdot \mathfrak{H})} \\ & {= - \mathrm{d} \pmb {f} \operatorname{div} \mathfrak{H} + \mathrm{d} \pmb {f} \times \operatorname{rot} \mathfrak{H} + (\mathrm{d} \pmb {f} \cdot \nabla) \mathfrak{H}.} \end{array}}\end{equation*}
+
+但是 \(\operatorname{div} \mathfrak{H} = 0\) ，而在电流之外的空间内， \(\operatorname{rot} \mathfrak{H} = 0\) ，因此
+\begin{equation*}\archiveformula{\boldsymbol{F} = \frac{J}{c} \int(\mathrm{d} \boldsymbol{f} \cdot \nabla) \boldsymbol{\mathfrak{H}}.}\tag{35.7}\label{eq:35.7}\end{equation*}
+
+特别是, 在准均匀外磁场内, 可以将 \(\mathfrak{H}\) 和算符 \(\nabla\) 一起从积分符号内提出. 按照 \eqref{eq:30.18} 式也引进电流的磁矩, 于是我们得到必然的结果:
+\begin{equation*}\archiveformula{\boldsymbol{F} = (\boldsymbol{\mathcal{M}} \cdot \nabla) \boldsymbol{\mathfrak{H}}.}\tag{35.8}\label{eq:35.8}\end{equation*}
+
+因为在这个公式内 \(\mathcal{M}\) 是常量, 因此也可以把 \(F\) 写成
+\begin{equation*}\archiveformula{\boldsymbol{F} = \nabla (\boldsymbol{\mathcal{M}} \cdot \boldsymbol{\mathfrak{H}})}\tag{35.9}\label{eq:35.9}\end{equation*}
+
+(和电流的能量表达式 \eqref{eq:33.17} 一致). 在准均匀场内, 电流所受到的力矩, 容易确认等于通常的表达式
+\begin{equation*}\archiveformula{\boldsymbol{K} = \boldsymbol{\mathcal{M}} \times \boldsymbol{\mathfrak{H}}.}\tag{35.10}\label{eq:35.10}\end{equation*}

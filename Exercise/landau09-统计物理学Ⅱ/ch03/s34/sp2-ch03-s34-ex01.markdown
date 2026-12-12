@@ -1,0 +1,135 @@
+## 题面
+
+> [中文第 9 卷 · §34 · 第 1 题 · 原书 PDF 第 136 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch03-ex-s34-problems.tex) / [英文第 9 卷 · §34 · 第 1 题 · 原书 PDF 第 144 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch03-ex-s34-problems.tex)
+
+求动量大小 $p$ 接近阈值 $p_{\mathrm c}$ 时，准粒子自发辐射一个声子的单位时间概率。在 $p=p_{\mathrm c}$ 处，准粒子的群速度达到声速 $u$。
+
+考虑声子沿初始动量方向附近辐射的情形。为此，取阈值附近的准粒子色散为
+
+$$
+\varepsilon(p)\simeq \varepsilon(p_{\mathrm c})
++u(p-p_{\mathrm c})+\alpha(p-p_{\mathrm c})^2,
+$$
+
+其中线性项取正号。提示：由能量守恒可判断辐射允许的一侧，并求出声子动量的范围。
+
+## 解答
+
+### 解题思路
+
+先用能量、动量守恒找出声子可以占据的相空间。阈值处，准粒子沿前向损失的线性能量恰好等于声子能量，因此必须保留色散的二次项来求声子动量的上限，再对单声子跃迁率积分。
+
+### 辐射的运动学条件
+
+设准粒子初、末动量分别为 $\boldsymbol p$、$\boldsymbol p'$，声子动量为 $\boldsymbol q$，其大小为 $q$，与 $\boldsymbol p$ 的夹角为 $\theta$。动量守恒给出 $\boldsymbol p'=\boldsymbol p-\boldsymbol q$。对能量差记
+
+$$
+D(q,\theta)=\varepsilon(p)-\varepsilon(|\boldsymbol p-\boldsymbol q|)-uq,
+\qquad \Delta=p-p_{\mathrm c}.
+$$
+
+在前向 $\theta=0$，由于 $q\ll p_{\mathrm c}$，有 $p'=p-q$，所以
+
+$$
+D(q,0)\simeq \alpha q(2\Delta-q).
+$$
+
+偏离前向会增大 $p'$，因而在 $\varepsilon'(p')\simeq u>0$ 的范围内降低 $D$。更具体地，利用
+
+$$
+|\boldsymbol p-\boldsymbol q|-(p-q)
+=\frac{2pq(1-\cos\theta)}
+{|\boldsymbol p-\boldsymbol q|+p-q}
+\simeq q(1-\cos\theta),
+$$
+
+得到角度很小时的能量条件
+
+$$
+D(q,\theta)\simeq q\bigl[\alpha(2\Delta-q)-u(1-\cos\theta)\bigr]=0.
+$$
+
+对题中考虑的正曲率阈值 $\alpha>0$，只有 $\Delta>0$ 时才有非零的辐射相空间，且声子动量的领先阶范围为 $0<q\leq 2\Delta$。上端点对应正前方辐射。在这一范围内，$1-\cos\theta$ 至多为 $2\alpha\Delta/u$，所以辐射角随 $\Delta\to0^+$ 而收窄。若 $\alpha<0$，二次近似给出的前向能量条件不再是上述开启条件，也不能据此得到这个积分上限。
+
+### 单声子矩阵元与总辐射率
+
+设液体的平衡质量密度为 $\rho$，$\boldsymbol v_{\mathrm s}$ 为声波引起的流速，$\delta\rho$ 为相应的密度扰动。准粒子能量在长波声场中的线性改变量来自局部流动和密度变化两项
+
+$$
+\delta\varepsilon
+=\boldsymbol p\cdot\boldsymbol v_{\mathrm s}
++\left(\frac{\partial\varepsilon}{\partial\rho}\right)_p\delta\rho.
+$$
+
+在归一化体积 $V$ 中，单声子产生所对应的纵向速度矩阵元大小为 $\sqrt{qu/(2\rho V)}$。这可由声波位移模的谐振子归一化得到：模频率为 $\omega=uq/\hbar$，速度矩阵元大小为 $\sqrt{\hbar\omega/(2\rho V)}$。线性连续性方程给出同一行波模的密度和纵向速度之比为 $\rho/u$。前向近似下，流动项中的动量投影可取 $p_{\mathrm c}$。于是满足动量守恒的矩阵元平方在领先阶为
+
+$$
+|V_{fi}|^2\simeq \frac{qu}{2\rho V}A^2,
+\qquad
+A=p_{\mathrm c}
++\frac{\rho}{u}
+\left.\left(\frac{\partial\varepsilon}{\partial\rho}\right)_p\right|_{p=p_{\mathrm c}}.
+$$
+
+每个 $\boldsymbol q$ 对应唯一的末态准粒子动量 $\boldsymbol p'$。用费米黄金法则和声子态计数 $V\,\mathrm d^3q/(2\pi\hbar)^3$，得到
+
+$$
+\mathrm dw
+=\frac{\pi qu A^2}{\hbar\rho}\,
+\delta\bigl(D(q,\theta)\bigr)\frac{\mathrm d^3q}{(2\pi\hbar)^3}.
+$$
+
+令 $\mu=\cos\theta$，则 $\mathrm d^3q=2\pi q^2\,\mathrm dq\,\mathrm d\mu$。能量守恒根处的雅可比为
+
+$$
+\frac{\partial D}{\partial\mu}
+=\varepsilon'(p')\frac{pq}{p'}\simeq uq.
+$$
+
+因此，对允许的 $q$，角积分 $\int_{-1}^1\delta(D)\,\mathrm d\mu$ 在领先阶等于 $1/(uq)$。把能量差写成 $-uq(1-\cos\theta)$ 只足以读出这个领先阶雅可比。确定根的位置以及动量积分的范围时，仍须保留 $\alpha q(2\Delta-q)$。
+
+$$
+w\simeq \frac{A^2}{4\pi\rho\hbar^4}\int_0^{2\Delta}q^2\,\mathrm dq
+=\boxed{\frac{2A^2}{3\pi\rho\hbar^4}(p-p_{\mathrm c})^3},
+\qquad p\to p_{\mathrm c}^{+}.
+$$
+
+对于所讨论的正曲率阈值，这个软声子辐射过程在阈值及其下方的邻域内无非零相空间。结果的量纲为时间的倒数。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The matrix element of the operator (34.11) is taken for the creation of one phonon (with momentum q) and the simultaneous transition of the quasi-particle between states (plane waves) with momenta p and p'. Near the threshold, the phonon momentum $q \ll p_{e}$ , and the direction of q is almost the same as that of p. $^{\dagger}$ We then find
+
+$$
+V _ {f i} = - i (2 \pi \hbar) ^ {3} \delta (\mathbf {p} - \mathbf {q} _ {1} - \mathbf {q} _ {2}) \frac {A}{V ^ {3 / 2}} \left(\frac {q u}{2 q}\right) ^ {1 / 2},
+$$
+
+where
+
+$$
+A = p _ {c} + \left[ \frac {\varrho}{u} \frac {\partial \varepsilon}{\partial \varrho} \right] _ {p - p _ {c}}.
+$$
+
+Hence the differential phonon emission probability is
+
+$$
+d w = \frac {\pi q u}{\hbar \varrho} A ^ {2} \delta [ \varepsilon (p) - \varepsilon (\mid \mathbf {p} - \mathbf {q} \mid) - u q ] \frac {d ^ {3} q}{(2 \pi \hbar) ^ {3}};
+$$
+
+the delta function of momenta is removed by the integration over $d^3 p'$ . Writing the argument of the delta function in the approximate form $-uq(1 - \cos \theta)$ and integrating over $d^3 q$ , we obtain
+
+$$
+w = 2 A ^ {2} (p - p _ {c}) ^ {3} / 3 \pi \varrho \hbar^ {4}.
+$$
+
+$^{\dagger}$ We are taking the particular case where the phonon is emitted in that direction (and not the opposite one). For this to be so, $\varepsilon(p)$ near the threshold must have the form
+
+$$
+\varepsilon (p) \approx \varepsilon (p _ {e}) + (p - p _ {e}) u + \alpha (p - p _ {e}) ^ {2},
+$$
+
+with a plus sign in the linear term. From the law of conservation of energy, we easily see that phonon emission is then possible if $\alpha > 0$ , and occurs when $p > p_{c}$ ; the momentum of the emitted phonon takes values in the range $0 \leqslant q \leqslant 2(p - p_{a})$ .
+
+---

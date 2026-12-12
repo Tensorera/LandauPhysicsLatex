@@ -1,0 +1,159 @@
+\setcounter{section}{50}\section{等离体中的涨落}\label{sec:51}
+
+% Source PDF p. 206
+等离体中的涨落理论,原则上可像寻常气体中的涨落理论(\hyperref[sec:19]{\S~19}和\hyperref[sec:20]{\S~20})那样,以相同的方法建立起来.异时关联函数,例如
+\begin{equation*}\archiveformula{\left\langle \delta f_{a} \left(t_{1}, r_{1}, p_{1}\right) \delta f_{b} \left(t_{2}, r_{2}, p_{2}\right) \right\rangle , \quad \left\langle \delta \varphi \left(t_{1}, r_{1}\right) \delta f_{a} \left(t_{2}, r_{2}, p_{2}\right) \right\rangle}\end{equation*}
+
+(其中 \(\varphi\) 是电场势, 而 a, b 区别粒子类型), 像分布函数 \(\bar{f}_{a}\) 和势 \(\bar{\varphi}\) 那样, (当 \(t = t_{1} - t_{2} > 0\) 时) 满足相同的方程组, 即线性化动理方程和线性化泊松方程. 为求解这些方程, 必须知道相应单时关联函数作为初始条件. 但是, 与中性粒子平衡气体大不相同, 等离体中由于粒子间的库仑相互作用并扩展至很大距离 ( \(\sim a\) ), 不同粒子的位置间有单时关联, 在平衡情况, 这个关联由第五卷, §79 中所计算的密度关联函数来描述. 在非平衡情况, 单时关联函数的确定是一个困难问题.
+
+然而，对于无碰撞等离体的情况，这个困难可以一般方式予以克服。我们注意到，正是对无碰撞等离体，以特别自然的方式提出关于定常非平衡态中的涨落问题；因为这种等离体中没有外场存在时，任何仅依赖于粒子动量的分布函数 \(\overline{f}_a(p)\) 都是动理方程的定常解。相对于这种分布的涨落的关联函数，与平衡情况一样，将仅通过差值 \(r = r_1 - r_2, t = t_1 - t_2\) 而依赖于两点的坐标和两个时间。等离体的无碰撞性，同时意味着所考虑的时间 \(t\) 远小于 \(1 / \nu\) ，其中 \(\nu\) 是有效碰撞频率。
+
+% Source PDF p. 207
+下面阐述的方法正好在这些条件下是适用的；等离体始终当作无碰撞的来处理。这个方法以严格涨落分布函数 \(f_{a}(t,r,p)\) 的乘积的直接平均为基础\footnote{这个方法归功于罗斯托克(N. Rostoker(1961))和克利蒙托维奇和西林(Ю. Л. Климонтович, В. П. Силин(1962)).}。
+
+这些函数满足方程
+\begin{equation*}\archiveformula{\frac{\mathrm{d} f_{a}}{\mathrm{d} t} = \frac{\partial f_{a}}{\partial t} + \boldsymbol{v} \cdot \frac{\partial f_{a}}{\partial \boldsymbol{r}} - e_{a} \frac{\partial \varphi}{\partial \boldsymbol{r}} \cdot \frac{\partial f_{a}}{\partial \boldsymbol{p}} = 0,}\tag{51.1}\label{eq:51.1}\end{equation*}
+其中 \(\varphi\) 是严格电场势, 它满足方程
+\begin{equation*}\archiveformula{\Delta \varphi = - 4 \pi \sum_{a} e_{a} \int f_{a} \mathrm{d}^{3} p.}\tag{51.2}\label{eq:51.2}\end{equation*}
+
+方程\eqref{eq:51.1}是刘维尔定理的类比.应强调的是,在这些严格方程中,碰撞尚未忽略.严格分布函数为
+\begin{equation*}\archiveformula{f_{a} (t, \boldsymbol{r}, \boldsymbol{p}) = \sum \delta[ \boldsymbol{r} - \boldsymbol{r}_{a} (t) ] \delta[ \boldsymbol{p} - \boldsymbol{p}_{a} (t) ]}\tag{51.3}\label{eq:51.3}\end{equation*}
+
+(对类型 a 的所有粒子求和). 考虑到粒子沿路径 \(\boldsymbol{r} = \boldsymbol{r}_{a}(t)\) 的运动, 它们是相互作用粒子运动方程的严格解. 方程 \eqref{eq:51.1} 容易通过对表达式 \eqref{eq:51.3} 的直接微分, 并应用自洽场中粒子的运动方程, 而予以证实.
+
+方程\eqref{eq:51.1}和\eqref{eq:51.2}本身不很有用,要应用\eqref{eq:51.3}形式的分布函数会意味着分别跟随每个粒子的运动.然而,如果它们是对物理无穷小体积的平均\footnote{或者, 等效地, 对严格力学问题的初始条件求平均, 相当于一个特定宏观态.},就得到寻常的动理方程:令 \(f_{a}=\overline{f}_{a}+\delta f_{a},\varphi=\overline{\varphi}+\delta\varphi\),并将方程(不作任何近似的)求平均,我们得到
+\begin{equation*}\archiveformula{\frac{\partial \bar{f}_{a}}{\partial t} + \boldsymbol{v} \cdot \frac{\partial \bar{f}_{a}}{\partial \boldsymbol{r}} - e_{a} \frac{\partial \bar{\varphi}}{\partial \boldsymbol{r}} \cdot \frac{\partial \bar{f}_{a}}{\partial \boldsymbol{p}} = e_{a} \left\langle \frac{\partial \delta \varphi}{\partial \boldsymbol{r}} \cdot \frac{\partial \delta f_{a}}{\partial \boldsymbol{p}} \right\rangle ,}\tag{51.4}\label{eq:51.4}\end{equation*}
+\begin{equation*}\archiveformula{\Delta \overline{{{\varphi}}} = - 4 \pi \sum e_{a} \int \overline{{{f}}}_{a} \mathrm{d}^{3} p.}\tag{51.5}\label{eq:51.5}\end{equation*}
+
+\eqref{eq:51.4}右边是碰撞积分\footnote{我们将在本节末尾再回到这个表达式,而目前仅注意到它相当于粒子具有库仑相互作用情况下方程\eqref{eq:16.7}的右边.}.
+
+从严格方程\eqref{eq:51.1}和\eqref{eq:51.2}分别减去\eqref{eq:51.4}和\eqref{eq:51.5}，我们得到关于分布函数和势的涨落部分的方程。动理方程中对 \(\delta \varphi\) 和 \(\delta f_{a}\) 为二次的项描述碰撞对涨落的影响。忽略这些项并考虑空间均匀的情况，即令
+\begin{equation*}\archiveformula{\overline{{{f}}}_{a} = \overline{{{f}}}_{a} (\pmb {p}), \quad \overline{{{\varphi}}} = 0,}\tag{51.6}\label{eq:51.6}\end{equation*}
+
+我们得到方程
+\begin{equation*}\archiveformula{\frac{\partial \delta f_{a}}{\partial t} + \boldsymbol{v} \cdot \frac{\partial \delta f_{a}}{\partial r} - e_{a} \frac{\partial \delta \varphi}{\partial r} \cdot \frac{\partial \overline{{f}}_{a}}{\partial p} = 0,}\tag{51.7}\label{eq:51.7}\end{equation*}
+% Source PDF p. 208
+\begin{equation*}\archiveformula{\Delta \delta \varphi = - 4 \pi \sum_{a} e_{a} \int \delta f_{a} d^{3} p.}\tag{51.8}\label{eq:51.8}\end{equation*}
+
+这些方程使我们能将任何瞬间 \(t\) 的函数 \(\delta f_{a}(t, r, p)\) ，用它们在某个初始瞬间 \(t = 0\) 的值来表达，从而能将关联函数
+\begin{equation*}\archiveformula{\left\langle \delta f_{a} (t_{1}, r_{1}, p_{1}) \delta f_{b} (t_{2}, r_{2}, p_{2}) \right\rangle}\tag{51.9}\label{eq:51.9}\end{equation*}
+
+用其 \(t_1 = t_2 = 0\) 时的值来表达. 关联函数的这个初值（我们用 \(g_{ab}(r_1 - r_2, p_1, p_2)\) 表示）很大程度上是（见下面）任意函数. 必须立即强调，这决不是同时关联函数，它（以及完全异时关联函数）是我们试图寻求的. 保证所论述方法的有效性的核心点是，以任意选择的函数 \(g\) ，由此所计算的关联函数\eqref{eq:51.9}，经过一定的时间（当 \(t_1\) 和 \(t_2\) 为朗道阻尼时间的量级时）归结于仅为差值 \(t = t_1 - t_2\) 的函数，而与 \(g\) 的选择无关. 问题从而被解出：这个极限函数是所寻求的异时关联函数，而其当 \(t_1 - t_2 = 0\) 时的值是同时关联函数.
+
+为完成上述程序,我们应用对于坐标的傅里叶展开和对于时间的单侧傅里叶展开的分量:
+\begin{equation*}\archiveformula{\delta f_{a \omega k}^{(+)} (\boldsymbol{p}) = \int \mathrm{d}^{3} x \int_{0}^{\infty} \mathrm{d} t \mathrm{e}^{- \mathrm{i} (k \cdot r - \omega t)} \delta f_{a} (t, \boldsymbol{r}, \boldsymbol{p}),}\tag{51.10}\label{eq:51.10}\end{equation*}
+
+以及关于 \(\varphi_{\omega k}^{(+)}\) 的类似表达式. 对方程\eqref{eq:51.7}和\eqref{eq:51.8}乘以 \(\mathrm{e}^{-\mathrm{i}(k\cdot r - \omega t)}\) 并对 \(\mathrm{d}t\) 从0至 \(\infty\) 积分和对 \(\mathrm{d}^3 x\) 积分，我们得到
+\begin{equation*}\archiveformula{\begin{array}{l} \mathrm{i} (\boldsymbol{k} \cdot \boldsymbol{v} - \omega) \delta f_{a \omega k}^{(+)} - \mathrm{i} e_{a} \boldsymbol{k} \cdot \frac{\partial \bar{f}_{a}}{\partial \boldsymbol{p}} \delta \varphi_{\omega k}^{(+)} = \delta f_{a k} (0, \boldsymbol{p}), \\ - k^{2} \delta \varphi_{\omega k}^{(+)} = 4 \pi \sum_{a} e_{a} \int \delta f_{a \omega k}^{(+)} \mathrm{d}^{3} p. \end{array}}\tag{51.11}\label{eq:51.11}\end{equation*}
+
+我们早已多次碰到过类似方程(比较\eqref{eq:34.10},\eqref{eq:34.11});由此求得
+\begin{equation*}\archiveformula{\delta \varphi_{\omega k}^{(+)} = - \frac{4 \pi}{k^{2} \varepsilon_{1} (\omega , k)} \sum_{a} e_{a} \int \frac{\delta f_{a k} (0 , p)}{\mathrm{i} (\boldsymbol{k} \cdot \boldsymbol{v} - \omega)} \mathrm{d}^{3} p,}\tag{51.12}\label{eq:51.12}\end{equation*}
+其中 \(\varepsilon_{1}\) 是具有分布 \(\overline{f}(p)\) 的等离体的电容率\footnote{仅仅为了简化后来的公式,我们将假设函数 \(\overline{f}(p)\) 是各向同性的,因此相应电容率张量 \(\varepsilon_{\alpha\beta}\) 简化为 \(\varepsilon_{1}\) 和 \(\varepsilon_{t}\).}. 两个这种表达式相乘, 接着求统计平均, 给出
+\begin{equation*}\archiveformula{\begin{array}{l} \left\langle \delta \varphi_{\omega k}^{(+)} \delta \varphi_{\omega^{\prime} k^{\prime}}^{(+)} \right\rangle = \frac{16 \pi^{2}}{k^{4} \varepsilon_{1} (\omega , k) \varepsilon_{1} (\omega^{\prime} , k^{\prime})} \times \\ \times \sum_{a, b} e_{a} e_{b} \int \frac{\left\langle \delta f_{a k} (0 , p) \delta f_{b k^{\prime}} (0 , p^{\prime}) \right\rangle}{\mathrm{i} (\boldsymbol{k} \cdot \boldsymbol{v} - \omega) \mathrm{i} (\boldsymbol{k}^{\prime} \cdot \boldsymbol{v}^{\prime} - \omega^{\prime})} \mathrm{d}^{3} p \mathrm{d}^{3} p^{\prime}. \end{array}}\tag{51.13}\label{eq:51.13}\end{equation*}
+
+被积表达式分子中的平均值与“初始”关联函数 \(g_{ab}(r_1 - r_2, p_1, p_2)\) 的傅里
+
+% Source PDF p. 209
+叶分量 \(g_{abk}(\pmb{p}_1,\pmb{p}_2)\) 由公式
+\begin{equation*}\archiveformula{\left\langle \delta f_{a k} (0, p) \delta f_{b k^{\prime}} (0, p^{\prime}) \right\rangle = (2 \pi)^{3} \delta(k + k^{\prime}) g_{a b k} (p_{1}, p_{2})}\end{equation*}
+
+相联系(比较\eqref{eq:19.13}). 跟任何同时关联函数一样, 初始关联函数必须包含一个 \(\delta\) 函数项, 它表达在重合相空间元中仅有一个粒子这种情况:
+\begin{equation*}\archiveformula{\delta_{a b} \overline{{f}} (p) \delta(\boldsymbol{r}_{1} - \boldsymbol{r}_{2}) \delta(\boldsymbol{p}_{1} - \boldsymbol{p}_{2})}\end{equation*}
+
+(见\eqref{eq:19.6}). 这项的傅里叶变换是 \(\delta_{ab} \overline{f}(p) \delta(p_1 - p_2)\). 因而我们必须在 \eqref{eq:51.13} 中令
+\begin{equation*}\archiveformula{\begin{array}{l} \left\langle \delta f_{a k} (0, p) \delta f_{b k^{\prime}} (0, p^{\prime}) \right\rangle = \\ = (2 \pi)^{3} \delta(\boldsymbol{k} + \boldsymbol{k}^{\prime}) [ \delta_{a b} \overline{{f}}_{a} (p) \delta(\boldsymbol{p} - \boldsymbol{p}^{\prime}) + \mu_{k} (\boldsymbol{p}, \boldsymbol{p}^{\prime}) ], \end{array}}\tag{51.14}\label{eq:51.14}\end{equation*}
+其中 \(\mu_{k}(\pmb{p},\pmb{p}^{\prime})\) 是一个任意光滑（对实 \(\pmb{p}\) 和 \(\pmb{p}^{\prime}\) 为非奇异的）函数，当 \(|\pmb{r}_1 - \pmb{r}_2| \to \infty\) 时趋于零的某个函数 \(\mu (\pmb{r}_1 - \pmb{r}_2,\allowbreak \pmb{p}_1,\allowbreak \pmb{p}_2)\) 的傅里叶换式.
+
+将\eqref{eq:51.14}代入\eqref{eq:51.13}后,包含这个任意函数的项给出
+\begin{equation*}\archiveformula{\frac{4 (2 \pi)^{5} \delta(\boldsymbol{k} + \boldsymbol{k}^{\prime})}{k^{4} \varepsilon_{1} (\omega , k) \varepsilon_{1} (\omega^{\prime} , k^{\prime})} \sum_{a, b} e^{a} e^{b} \int \frac{\mu_{k} (\boldsymbol{p} , \boldsymbol{p}^{\prime}) \mathrm{d}^{3} p \mathrm{d}^{3} p^{\prime}}{\mathrm{i} (\boldsymbol{k} \cdot \boldsymbol{v} - \omega) \mathrm{i} (\boldsymbol{k}^{\prime} \cdot \boldsymbol{v}^{\prime} - \omega^{\prime})}.}\tag{51.15}\label{eq:51.15}\end{equation*}
+
+我们将证明, 这个表达式相应于时间表示中的这样一个函数, 它随着 \(t\) 或 \(t'\) 的增加而迅速减小.
+
+从拉普拉斯换式 \(\langle \delta \varphi_{\omega k}^{(+)}\delta \varphi_{\omega 'k'}^{(+)}\rangle\) 向时间 \(t_2\) 和 \(t_1 = t_2 + t\) 的函数的变换（见128页脚注）通过公式
+\begin{equation*}\archiveformula{\left\langle \delta \varphi_{k} \left(t_{1}\right) \delta \varphi_{k^{\prime}} \left(t_{2}\right) \right\rangle = \int e^{- i \omega t_{1} - i \omega^{\prime} t_{2}} \left\langle \delta \varphi_{\omega k}^{(+)} \delta \varphi_{\omega^{\prime} k^{\prime}}^{(+)} \right\rangle \frac{d \omega d \omega^{\prime}}{(2 \pi)^{2}}}\tag{51.16}\label{eq:51.16}\end{equation*}
+
+作出, 其中积分是在复 \(\omega\) 和 \(\omega'\) 平面上沿被积表达式所有奇点上面通过的围道取的. 我们感兴趣的是当 \(t_1, t_2 \to \infty\) 时 \eqref{eq:51.16} 的渐近形式. 为求出这个形式, 我们必须将积分围道压低直至它们被奇点“挂”住为止; 例如, \(\omega = \omega_c\) 处的奇点给出对 \(\mathrm{d}\omega\) 积分的渐近时间依赖关系 \(\exp(-\mathrm{i}\omega_c t)\). 容易看出, 表达式 \eqref{eq:51.15} 仅在 \(\omega\) 或 \(\omega'\) 的下半平面 (而不是在这些变量的实轴上) 有奇点, 因而积分 \eqref{eq:51.16} 的渐近形式, 以 \eqref{eq:51.15} 作为 \(\langle \delta \varphi_{\omega k}^{(+)} \delta \varphi_{\omega'k'}^{(+)} \rangle\), 仅包括阻尼项.
+
+例如, 现在让我们考虑对于 \(\omega\) 的积分. \eqref{eq:51.15} 中的因子 \(1 / \varepsilon_{1}(\omega, k)\) 具有极点在 \(\varepsilon_{1}(\omega, k)\) 的零点处, 它们全在 \(\omega\) 平面的下半平面\footnote{假设分布 \(\overline{f}(p)\) 对应于等离体的稳定态，因而等离体波是阻尼的。显然，一般只有在这个情况，平稳涨落问题才有意义。}. \eqref{eq:51.15} 中对 \(\mathrm{d}^{3}p\) 的积分有类似性质: 它具有形式
+\begin{equation*}\archiveformula{\int \frac{\psi (z) \mathrm{d} z}{z - \omega / k - \mathrm{i} 0},}\end{equation*}
+其中 \(z \equiv p_x, p\) 沿 \(\pmb{k}\) 的分量，而因子 \(\psi(z)\) （根据函数 \(\mu_k(p, p')\) 的假定性质）仅对复\(z\) 值才能有奇点. 这种形式的积分早已在 \hyperref[sec:29]{\S~29} 末尾讨论过, 并曾证明它仅在 \(\omega\) 平面的下半平面可能有极点.
+
+% Source PDF p. 210
+因而我们希望确定的,关联函数的无阻尼部分,仅来自\eqref{eq:51.14}中第一项对积分\eqref{eq:51.13}的贡献:
+\begin{equation*}\archiveformula{\begin{array}{l} \left\langle \delta \varphi_{\omega k}^{(+)} \delta \varphi_{\omega^{\prime} k^{\prime}}^{(+)} \right\rangle = \\ = - \frac{4 (2 \pi)^{5} \delta(\boldsymbol{k} + \boldsymbol{k}^{\prime})}{k^{4} \varepsilon_{1} (\omega , k) \varepsilon_{1} (\omega^{\prime} , k^{\prime})} \sum_{a} e_{a}^{2} \int \frac{\overline{{f}}_{a} (p) d^{3} p}{(\omega - \boldsymbol{k} \cdot \boldsymbol{v} + i 0) (\omega^{\prime} + \boldsymbol{k} \cdot \boldsymbol{v} + i 0)}. \end{array}}\tag{51.17}\label{eq:51.17}\end{equation*}
+
+通过在被积表达式中令
+\begin{equation*}\archiveformula{\begin{array}{r l} & {\left[ (\omega - \boldsymbol{k} \cdot \boldsymbol{v} + \mathrm{i} 0) (\omega^{\prime} + \boldsymbol{k} \cdot \boldsymbol{v} + \mathrm{i} 0) \right]^{- 1} =} \\ & {\quad = \frac{1}{\omega + \omega^{\prime} + \mathrm{i} 0} \left[ \frac{1}{\omega - \boldsymbol{k} \cdot \boldsymbol{v} + \mathrm{i} 0} + \frac{1}{\omega^{\prime} + \boldsymbol{k} \cdot \boldsymbol{v} + \mathrm{i} 0} \right]} \end{array}}\end{equation*}
+而进行变换.\eqref{eq:51.16}中对 \(\omega'\) 的进一步积分, 当 \(t \to \infty\) 时不被阻尼的一项贡献来自极点 \(\omega' = -\omega - i0\) 处的残数, 这个极点可通过\hyperref[fig:14]{图14}中所示方式的积分围道而予以回避. 在这个意义上, 因子 \(1 / (\omega + \omega')\) 要理解为 \(-2\pi i\delta(\omega + \omega')\). 在随后对 \(\omega\) 的积分中, 因子 \(1 / (\omega \pm k \cdot v)\) 的意义由\eqref{eq:29.8}给出,
+
+\phantomsection\label{fig:14}\archiveimage{0.347}{p0210-1018.jpg}\archivecaption{\hyperref[fig:14]{图14}}
+
+根据该式有
+\begin{equation*}\archiveformula{\frac{1}{\omega - \boldsymbol{k} \cdot \boldsymbol{v} + \mathrm{i} 0} - \frac{1}{\omega - \boldsymbol{k} \cdot \boldsymbol{v} - \mathrm{i} 0} = - 2 \pi \mathrm{i} \delta(\omega - \boldsymbol{k} \cdot \boldsymbol{v})}\end{equation*}
+
+(这个记法含有这样的意思:对于 \(\omega\) 和 \(\omega'\) 的积分业已沿实轴进行).
+
+因此,为计算长时间 t 的渐近极限下的关联函数,我们必须在积分\eqref{eq:51.17}中作代换
+\begin{equation*}\archiveformula{[ (\omega - \boldsymbol{k} \cdot \boldsymbol{v} + \mathrm{i} 0) (\omega^{\prime} + \boldsymbol{k} \cdot \boldsymbol{v} + \mathrm{i} 0) ]^{- 1} \rightarrow - (2 \pi)^{2} \delta(\omega + \omega^{\prime}) \delta(\omega - \boldsymbol{k} \cdot \boldsymbol{v}).}\tag{51.18}\label{eq:51.18}\end{equation*}
+
+结果得到\footnote{为避免误解, 可以提及这不是完整表达式, 而仅是奇点在 \(\omega + \omega'\) 的部分, 它支配关联函数的渐近形式. 在完整表达式中, 并非所有项都包含 \(\delta(\omega + \omega')\), 因为 \(t_1\) 和 \(t_2\) 的相应函数对于大 \(t_1\) 和 \(t_2\) 仅渐近地依赖于差值 \(t = t_1 - t_2\).}
+\begin{equation*}\archiveformula{\left\langle \delta \varphi_{\omega k}^{(+)} \delta \varphi_{\omega^{\prime} k^{\prime}}^{(+)} \right\rangle = (2 \pi)^{4} \delta(\omega + \omega^{\prime}) \delta(\boldsymbol{k} + \boldsymbol{k}^{\prime}) (\delta \varphi^{2})_{\omega k},}\tag{51.19}\label{eq:51.19}\end{equation*}
+其中
+% Source PDF p. 211
+\begin{equation*}\archiveformula{\left(\delta \varphi^{2}\right)_{\omega k} = \frac{32 \pi^{3}}{k^{4} | \varepsilon_{1} (\omega , k) |^{2}} \sum_{a} e_{a}^{2} \int \bar{f}_{a} (p) \delta(\omega - k \cdot v) d^{3} p.}\tag{51.20}\label{eq:51.20}\end{equation*}
+
+由定义\eqref{eq:51.19}看出(比较\eqref{eq:19.13}), 量 \(\left(\delta\varphi^{2}\right)_{\omega k}\) 是所寻求的关联函数的傅里叶换式——谱关联函数. 从而公式\eqref{eq:51.20}给出所提出的关于势的涨落问题的解.
+
+其它关联函数可类似地确定. 例如, 将 \(\delta f_{a\omega'k'}^{(+)}\) 用 \eqref{eq:51.11} 的 \(\delta \varphi_{\omega'k'}^{(+)}\) 来表达, 乘以 \eqref{eq:51.12} 的 \(\delta \varphi_{\omega k}^{(+)}\) 并求平均, 我们得到关于势和分布函数的关联函数\footnote{注意到关于围道的回避规则，在第一项中 \((\omega - \mathrm{i}0\) 代替 \(\omega + \mathrm{i}0)\) 是相反的. 这是由于：对 \(\omega = -\omega'\) ， \(k = -k'\) ，我们有}:
+\begin{equation*}\archiveformula{\begin{array}{r l} \left(\delta \varphi \delta f_{a}\right)_{\omega k} & = \frac{e_{a} k}{k \cdot v - \omega + \mathrm{i} 0} \cdot \frac{\partial \overline{{f}}_{a}}{\partial p} \left(\delta \varphi^{2}\right)_{\omega k} + \\ & + \frac{8 \pi^{2} e_{a}}{k^{2} \varepsilon_{1} (\omega , k)} \overline{{f}}_{a} (p) \delta(\omega - k \cdot v). \end{array}}\tag{51.21}\label{eq:51.21}\end{equation*}
+
+\(\delta \varphi\) 和 \(\delta f_{a}\) 在 \((\delta \varphi \delta f_{a})_{\omega k}\) 中的次序是值得注意的：根据定义（比较第五卷，(122.11))，\eqref{eq:51.21}是时空关联函数
+\begin{equation*}\archiveformula{\langle \delta \varphi (t, r) \delta f_{a} (0, 0) \rangle}\end{equation*}
+的傅里叶换式. 然而, 如果关联函数定义为 \(\langle \delta f_{a}(t,r) \delta \varphi(0,0) \rangle\), 于是我们有
+\begin{equation*}\archiveformula{\left(\delta f_{a} \delta \varphi\right)_{\omega k} = \left(\delta \varphi \delta f_{a}\right)_{- \omega - k} = \left(\delta \varphi \delta f_{a}\right)_{\omega k}^{*}}\tag{51.22}\label{eq:51.22}\end{equation*}
+
+(比较第五卷,(122.13)).
+
+最后,分布函数的谱关联函数是
+\begin{equation*}\archiveformula{\begin{array}{l} \left(\delta f_{a} \delta f_{b}\right)_{\omega k} = 2 \pi \delta_{a b} \delta \left(\boldsymbol{p}_{1} - \boldsymbol{p}_{2}\right) \overline{{f}}_{a} \left(p_{1}\right) \delta \left(\omega - \boldsymbol{k} \cdot \boldsymbol{v}_{1}\right) + \\ + \frac{e_{a} e_{b} \left(\delta \varphi^{2}\right)_{\omega k}}{\left(\omega - \boldsymbol{k} \cdot \boldsymbol{v}_{1} + \mathrm{i0}\right) \left(\omega - \boldsymbol{k} \cdot \boldsymbol{v}_{2} - \mathrm{i0}\right)} \left(\boldsymbol{k} \cdot \frac{\partial \overline{{f}}_{a}}{\partial \boldsymbol{p}_{1}}\right) \left(\boldsymbol{k} \cdot \frac{\partial \overline{{f}}_{b}}{\partial \boldsymbol{p}_{2}}\right) - \\ - \frac{8 \pi^{2} e_{a} e_{b}}{k^{2}} \left\{\left(\boldsymbol{k} \cdot \frac{\partial \overline{{f}}_{a}}{\partial \boldsymbol{p}_{1}}\right) \overline{{f}}_{b} \frac{\delta(\omega - \boldsymbol{k} \cdot \boldsymbol{v}_{2})}{\varepsilon_{1} (\omega , k) (\omega - \boldsymbol{k} \cdot \boldsymbol{v}_{1} + \mathrm{i0})} + \right. \\ + \left. (\boldsymbol{k} \cdot \frac{\partial \overline{{f}}_{b}}{\partial \boldsymbol{p}_{2}}) \overline{{f}}_{a} \frac{\delta(\omega - \boldsymbol{k} \cdot \boldsymbol{v}_{1})}{\varepsilon_{1}^{*} (\omega , k) (\omega - \boldsymbol{k} \cdot \boldsymbol{v}_{2} - \mathrm{i0})} \right\}. \end{array}}\tag{51.23}\label{eq:51.23}\end{equation*}
+
+这是关联函数
+\begin{equation*}\archiveformula{\left\langle \delta f_{a} (t, r, p_{1}) \delta f_{b} (0, 0, p_{2}) \right\rangle}\end{equation*}
+的傅里叶换式.
+
+如果\eqref{eq:51.20}—\eqref{eq:51.23}中 \(\overline{f}_{a}\) 取为麦克斯韦函数 \(f_{0a}\) ，我们得到平衡无碰撞等离体中涨落的关联函数.
+
+例如,让我们考虑势的涨落.对于麦克斯韦等离体,纵向电容率的虚部可表达为
+
+\archivenote{\((k^{\prime}\cdot v - \omega^{\prime} - \mathrm{i}0)^{-1} = -(k\cdot v - \omega +\mathrm{i}0)^{-1}.\)}
+% Source PDF p. 212
+\begin{equation*}\archiveformula{\varepsilon_{1}^{\prime \prime} (\omega , k) = \frac{4 \pi^{2} \omega}{k^{2} T} \sum_{a} e_{a}^{2} \int f_{0 a} (p) \delta(\omega - \boldsymbol{k} \cdot \boldsymbol{v}) \mathrm{d}^{3} p}\tag{51.24}\label{eq:51.24}\end{equation*}
+
+(见\eqref{eq:30.1};对多种类型粒子的推广是明显的). 将这个表达式代入\eqref{eq:51.20}, 我们得到
+\begin{equation*}\archiveformula{\left(\delta \varphi^{2}\right)_{\omega k} = \frac{8 \pi T \varepsilon_{1}^{\prime \prime} (\omega , k)}{\omega k^{2} | \varepsilon_{1} (\omega , k) |^{2}}.}\tag{51.25}\label{eq:51.25}\end{equation*}
+
+纵向电场强度的关联函数是
+\begin{equation*}\archiveformula{\left(E_{\alpha} E_{\beta}\right)_{\omega k} = k_{\alpha} k_{\beta} \left(\delta \varphi^{2}\right)_{\omega k}.}\tag{51.26}\label{eq:51.26}\end{equation*}
+
+当然, 这个结果也能从第九卷, §75—\hyperref[sec:77]{\S~77} 所给出的平衡电磁涨落的一般宏观理论推导出来\footnote{等离体中的自洽场是一宏观量, 因而涨落的宏观理论对它是适用的. 然而, 分布函数不是宏观量, 因而它的涨落总需要用动理学方法处理.}. 根据该理论, 电场强度的谱关联函数可通过一个公式用推迟格林函数来表达, 在经典极限下 \((\hbar \omega \ll T)\) 它变成
+\begin{equation*}\archiveformula{\left(E_{\alpha} E_{\beta}\right)_{\omega k} = - \frac{2 \omega T}{\hbar c^{2}} \mathrm{Im} D_{\alpha \beta}^{\mathrm{R}} (\omega , k)}\tag{51.27}\label{eq:51.27}\end{equation*}
+
+(见第九卷, (76.3), \eqref{eq:77.2}). 在具有空间色散的介质中, 格林函数是\footnote{这个表达式是由第九卷，(75.20)通过将该表达式分成横向和纵向部分，并分别用 \(\varepsilon_{1}(\omega, k)\) 和 \(\varepsilon_{1}(\omega, k)\) 代替 \(\varepsilon\) 而求得的.}
+\begin{equation*}\archiveformula{D_{\alpha \beta}^{R} (\omega , k) = \frac{4 \pi \hbar}{\omega^{2} \varepsilon_{1} / c^{2} - k^{2}} \left(\delta_{\alpha \beta} - \frac{k_{\alpha} k_{\beta}}{k^{2}}\right) + \frac{4 \pi \hbar c^{2}}{\omega^{2} \varepsilon_{1}} \frac{k_{\alpha} k_{\beta}}{k^{2}}.}\tag{51.28}\label{eq:51.28}\end{equation*}
+
+将这个函数的纵向部分(第二项)代入\eqref{eq:51.27}给出\eqref{eq:51.25}和\eqref{eq:51.26}.
+
+最后,让我们回到方程\eqref{eq:51.4},并证明右边的表达式
+\begin{equation*}\archiveformula{e_{a} \frac{\partial}{\partial p} \cdot \left\langle \frac{\partial \delta \varphi (t , r)}{\partial r} \delta f_{a} (t, r, p) \right\rangle}\tag{51.29}\label{eq:51.29}\end{equation*}
+
+实际上与等离体中碰撞积分的熟知表达式相同. 量\eqref{eq:51.29}是由关联函数 \(\langle \delta \varphi(t,\allowbreak r) \delta f_a(0,\allowbreak 0) \rangle\) 通过对 \(r\) 求导数并跟着令 \(r = 0\) 而获得的. 因而我们求得
+\begin{equation*}\archiveformula{\begin{array}{r l} \left\langle \frac{\partial \delta \varphi}{\partial r} \delta f_{a} \right\rangle & = \int \mathrm{i} k (\delta \varphi \delta f_{a})_{\omega k} \frac{\mathrm{d} \omega \mathrm{d}^{3} k}{(2 \pi)^{4}} = \\ & = - \int k \operatorname{Im} (\delta \varphi \delta f_{a})_{\omega k} \frac{\mathrm{d} \omega \mathrm{d}^{3} k}{(2 \pi)^{4}} \end{array}}\tag{51.30}\label{eq:51.30}\end{equation*}
+
+(后一等式是借助于\eqref{eq:51.22}得出的). 而由\eqref{eq:51.21}, 并用\eqref{eq:51.20}和\eqref{eq:51.24}, 我们有
+\begin{equation*}\archiveformula{\begin{array}{r l} \operatorname{Im} (\delta \varphi \delta f_{a})_{\omega k} & = \left\{- \pi \boldsymbol{k} \cdot \frac{\partial \overline{{f}}_{a}}{\partial \boldsymbol{p}_{a}} (\delta \varphi^{2})_{\omega k} - \frac{8 \pi^{2} \varepsilon^{\prime \prime}}{k^{2} | \varepsilon |^{2}} \overline{{f}}_{a} \right\} e_{a} \delta(\omega - \boldsymbol{k} \cdot \boldsymbol{v}_{a}) = \\ & = - \frac{32 \pi e_{a}}{k^{4} | \varepsilon_{1} |^{2}} \sum_{b} e_{b}^{2} \int \boldsymbol{k} \cdot \left\{\frac{\partial \overline{{f}}_{a}}{\partial \boldsymbol{p}_{a}} \overline{{f}}_{b} - \overline{{f}}_{a} \frac{\partial \overline{{f}}_{b}}{\partial \boldsymbol{p}_{b}} \right\} \times \end{array}}\end{equation*}
+% Source PDF p. 213
+\begin{equation*}\archiveformula{\times \delta(\omega - \boldsymbol{k} \cdot \boldsymbol{v}_{b}) \mathrm{d}^{3} p_{b} \cdot \delta(\omega - \boldsymbol{k} \cdot \boldsymbol{v}_{a}).}\end{equation*}
+
+将这个表达式代入\eqref{eq:51.30}很容易将\eqref{eq:51.29}变换为巴列斯库-莱纳尔碰撞积分的形式(\hyperref[sec:47]{\S~47}).
+
+由于推导出的结论看来似乎奇怪的是,为了计算碰撞积分,只需考虑无碰撞等离体中的涨落就足够了.然而,这种情况的出现是由于等离体中碰撞时电场的重要傅里叶分量具有 \(k\geq1/a>>1/l\),以致碰撞可以忽略.这里的情况完全类似于推导玻尔兹曼动理方程中的情况(\hyperref[sec:16]{\S~16}):的确,方程\eqref{eq:16.10}正好也意味着忽略碰撞对对关联函数的影响.

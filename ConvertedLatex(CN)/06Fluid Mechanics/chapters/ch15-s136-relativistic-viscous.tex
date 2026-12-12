@@ -1,0 +1,52 @@
+\setcounter{section}{135}\section{黏性导热介质运动的相对论方程}\label{sec:136}
+
+% Source PDF p. 587
+当耗散过程 (黏性和热传导) 存在时, 相对论流体动力学方程的建立归结为确定能量动量张量和物质流密度矢量中相应附加项的形式的问题. 分别用 \(\tau_{ik}\) 和 \(\nu_{i}\) 来表示这些项, 我们写出
+\begin{equation*}\archiveformula{T_{i k} = - p g_{i k} + w u_{i} u_{k} + \tau_{i k},}\tag{136.1}\label{eq:136.1}\end{equation*}
+\begin{equation*}\archiveformula{n_{i} = n u_{i} + \nu_{i}.}\tag{136.2}\label{eq:136.2}\end{equation*}
+
+运动方程仍然包含于以下方程:
+\begin{equation*}\archiveformula{\frac{\partial T_{i}^{k}}{\partial x^{k}} = 0, \quad \frac{\partial n^{i}}{\partial x^{i}} = 0.}\end{equation*}
+
+但是, 首先出现的问题涉及速度 \(u^i\) 的概念本身, 我们需要更精确的定义. 在相对论力学中, 任何能流都不可避免地还与质量流有联系. 所以, 例如当存在热流时, 用质量流来定义速度 (像在非相对论流体动力学中那样) 就没有直接的意义. 在这里, 我们用以下条件来定义速度: 在每个给定流体微元的固有参考系中, 该流体微元的动量为零, 而其能量可以通过其他热力学量表示, 并且所用公式与没有耗散过程时的相应公式相同. 这意味着, 在上述参考系中, 张量 \(\tau_{ik}\) 的分量 \(\tau_{00}\) 和 \(\tau_{0\alpha}\) 应当为零. 因为在该参考系中还有 \(u^{\alpha} = 0\), 所以有张量关系式 (在任何其他参考系中同样成立)
+\begin{equation*}\archiveformula{\tau_{i k} u^{k} = 0.}\tag{136.3}\label{eq:136.3}\end{equation*}
+
+\archivenote{② 见: Thorne K. S. Astroph. J. 1973, 179: 897.}
+
+\archivenote{① 表达式 \eqref{eq:135.4} 则变为导数 \(-c^2[\mathrm{d}p / \mathrm{d}(wV^2)]_1\) 。在 \(\sigma V = \mathrm{const}\) 的条件下，利用热力学表达式 \(\mathrm{d}(eV) = -p\mathrm{d}V\) ， \(\mathrm{d}(wV) = V\mathrm{d}p\) 容易证明，该导数乘以 \(V_1^2\) 理所当然等于 \(u_1^2 / (1 - u_1^2)\) 。}
+
+% Source PDF p. 588
+矢量 \(\nu_{i}\) 应当满足类似的关系式
+\begin{equation*}\archiveformula{\nu_{i} u^{i} = 0,}\tag{136.4}\label{eq:136.4}\end{equation*}
+
+因为在固有参考系中, 四维粒子流矢量 \(n^i\) 的分量 \(n^0\) 按照定义必须等于粒子数密度 \(n\).
+
+根据熵增加原理的要求即可确定张量 \(\tau_{ik}\) 和矢量 \(\nu_{i}\) 的待求形式, 而这个原理应当包含在运动方程中 (类似地, 在 \hyperref[sec:134]{\S~134} 中从这些方程得到了理想流体的等熵条件). 通过简单的变换, 利用连续性方程容易得到以下方程:
+\begin{equation*}\archiveformula{u^{i} \frac{\partial T_{i}^{k}}{\partial x^{k}} = T \frac{\partial}{\partial x^{i}} (\sigma u^{i}) - \mu \frac{\partial \nu^{i}}{\partial x^{i}} + u^{i} \frac{\partial \tau_{i}^{k}}{\partial x^{k}},}\end{equation*}
+其中 \(\mu\) 是物质的相对论化学势, \(n\mu = w - T\sigma\), 这里还应用了其微分的热力学关系式:
+\begin{equation*}\archiveformula{\mathrm{d} \mu = \frac{1}{n} \mathrm{d} p - \frac{\sigma}{n} \mathrm{d} T.}\tag{136.5}\label{eq:136.5}\end{equation*}
+
+最后, 利用关系式 \eqref{eq:136.3}, 我们把这个方程改写为
+\begin{equation*}\archiveformula{\frac{\partial}{\partial x^{i}} \left(\sigma u^{i} - \frac{\mu}{T} \nu^{i}\right) = - \nu^{i} \frac{\partial}{\partial x^{i}} \frac{\mu}{T} + \frac{\tau_{i}^{k}}{T} \frac{\partial u^{i}}{\partial x^{k}}.}\tag{136.6}\label{eq:136.6}\end{equation*}
+
+左边的表达式应当是熵流的四维散度, 而右边的表达式应当是由耗散过程引起的熵增. 因此, 四维熵流密度矢量为
+\begin{equation*}\archiveformula{\sigma^{i} = \sigma u^{i} - \frac{\mu}{T} \nu^{i},}\tag{136.7}\label{eq:136.7}\end{equation*}
+而 \(\tau_{ik}\) 和 \(\nu^i\) 应当是速度梯度和各热力学量梯度的线性函数, 并且该函数能够保证方程 \eqref{eq:136.6} 的右边严格为正. 这个条件与条件 \eqref{eq:136.3}, \eqref{eq:136.4} 一起就唯一确定了对称的四维张量 \(\tau_{ik}\) 和四维矢量 \(\nu_i\) 的形式:
+\begin{equation*}\archiveformula{\tau_{i k} = - c \eta \left(\frac{\partial u_{i}}{\partial x_{k}} + \frac{\partial u^{k}}{\partial x^{i}} - u_{k} u^{l} \frac{\partial u_{i}}{\partial x^{l}} - u_{i} u^{l} \frac{\partial u_{k}}{\partial x^{l}}\right) - c \left(\zeta - \frac{2}{3} \eta\right) \frac{\partial u^{l}}{\partial x^{l}} (g_{i k} - u_{i} u_{k}),}\tag{136.8}\label{eq:136.8}\end{equation*}
+\begin{equation*}\archiveformula{\nu_{i} = - \frac{\varkappa}{c} \left(\frac{n T}{w}\right)^{2} \left[ \frac{\partial}{\partial x^{i}} \frac{\mu}{T} - u_{i} u^{k} \frac{\partial}{\partial x^{k}} \frac{\mu}{T} \right],}\tag{136.9}\label{eq:136.9}\end{equation*}
+其中 \(\eta, \zeta\) 是两个黏度, \(\kappa\) 是热导率, 它们符合非相对论情形中的定义. 在非相对论极限下, 分量 \(\tau_{\alpha \beta}\) 化为三维黏性应力张量的分量 \(\sigma'_{\alpha \beta}\), 见 \eqref{eq:15.3}.
+
+没有物质流时的能流对应于纯粹的热传导, 其条件是 \(nu^{\alpha} + \nu^{\alpha} = 0\). 这时, 四维速度的空间分量 \(u^{\alpha} = -\nu^{\alpha} / n\) 是梯度的一阶项. 因为表达式 \eqref{eq:136.8}, \eqref{eq:136.9} 只精确到梯度的一阶项, 所以应当认为四维速度的分量 \(u^{0}\) 等于 1:
+\begin{equation*}\archiveformula{u_{0}^{2} = 1 + u_{\alpha} u^{\alpha} = 1 + \nu_{\alpha} \nu^{\alpha} \approx 1.}\end{equation*}
+
+% Source PDF p. 589
+在这样的精度下, 应当忽略 \eqref{eq:136.9} 中方括号内的第二项. 于是, 对于能流密度 \(cT^{0\alpha} = -cT_{\alpha}^{0}\), 我们求出
+\begin{equation*}\archiveformula{- c T_{\alpha}^{0} = - c w u_{\alpha} u^{0} = \frac{c w}{n} \nu_{\alpha} = \frac{\varkappa n T^{2}}{w^{2}} \frac{\partial}{\partial x^{\alpha}} \frac{\mu}{T}.}\end{equation*}
+
+利用热力学关系式 \eqref{eq:136.5} 并把它改写为
+\begin{equation*}\archiveformula{\mathrm{d} \frac{\mu}{T} = - \frac{w}{n T^{2}} \mathrm{d} T + \frac{\mathrm{d} p}{n T},}\end{equation*}
+
+我们求出能流:
+\begin{equation*}\archiveformula{- \varkappa \left(\nabla T - \frac{T}{w} \nabla p\right).}\tag{136.10}\label{eq:136.10}\end{equation*}
+
+我们看出, 在考虑相对论效应的情况下, 由热传导造成的热流不是简单地与温度梯度成正比, 而是与温度梯度和压强梯度的确定组合成正比 (在非相对论极限下, \(w \approx nmc^2\), 所以应当忽略带有 \(\nabla p\) 的项).

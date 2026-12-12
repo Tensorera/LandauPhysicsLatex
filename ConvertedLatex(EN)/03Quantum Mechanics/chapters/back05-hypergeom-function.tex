@@ -1,0 +1,56 @@
+\section*{§e. The hypergeometric function}\phantomsection\addcontentsline{toc}{section}{§e. The hypergeometric function}
+
+% Source PDF p. 677
+The hypergeometric function is defined in the circle \(|z| < 1\) by the series
+\begin{equation*}\archiveformula{F (\alpha , \beta , \gamma , z) = 1 + \frac{\alpha \beta}{\gamma} \frac{z}{1 !} + \frac{\alpha (\alpha + 1) \beta (\beta + 1)}{\gamma (\gamma + 1)} \frac{z^{2}}{2 !} + \dots ,}\tag{e.1}\label{eq:e.1}\end{equation*}
+and for \(|z| > 1\) it is obtained by analytical continuation of this series (see (e.6)). The hypergeometric function is a particular integral of the differential equation
+\begin{equation*}\archiveformula{z (1 - z) u^{\prime \prime} + [ \gamma - (\alpha + \beta + 1) z ] u^{\prime} - \alpha \beta u = 0.}\tag{e.2}\label{eq:e.2}\end{equation*}
+
+The parameters \(\alpha\) and \(\beta\) are arbitrary, while \(\gamma \neq 0, -1, -2,\allowbreak \ldots\). The function \(F(\alpha,\allowbreak \beta,\allowbreak \gamma,\allowbreak z)\) is evidently symmetrical with respect to the parameters
+
+% Source PDF p. 678
+\(\alpha\) and \(\beta\).† The second independent solution of equation (e.2) is
+\begin{equation*}\archiveformula{z^{1 - \gamma} F (\beta - \gamma + 1, \alpha - \gamma + 1, 2 - \gamma , z);}\end{equation*}
+it has a singular point at z = 0.
+
+We shall give here for reference a number of relations obeyed by the hypergeometric function.
+
+The function \(F(\alpha,\allowbreak \beta,\allowbreak \gamma,\allowbreak z)\) can be represented for all \(z\), if \(\operatorname{re}(\gamma - \alpha) > 0\), as an integral:
+\begin{equation*}\archiveformula{F (\alpha , \beta , \gamma , z) = - \frac{1}{2 \pi i} \frac{\Gamma (1 - \alpha) \Gamma (\gamma)}{\Gamma (\gamma - \alpha)} \oint_{C^{\prime}} (- t)^{\alpha - 1} (1 - t)^{\gamma - \alpha - 1} (1 - t z)^{- \beta} d t,}\tag{e.3}\label{eq:e.3}\end{equation*}
+taken along the contour \(C'\) shown in Fig. 57. That this integral in fact satisfies equation (e.2) is easily seen by direct substitution; the constant factor is chosen so as to give unity for \(z = 0\).
+
+The substitution \(u = (1 - z)^{\gamma - \alpha - \beta} u_1\) in equation (e.2) leads to an equation of the same form, with parameters \(\gamma - \alpha, \gamma - \beta, \gamma\) in place of \(\alpha, \beta, \gamma\) respectively. Hence we have
+\begin{equation*}\archiveformula{F (\alpha , \beta , \gamma , z) = (1 - z)^{\gamma - \alpha - \beta} F (\gamma - \alpha , \gamma - \beta , \gamma , z);}\tag{e.4}\label{eq:e.4}\end{equation*}
+both sides of this equation satisfy the same equation, and they have the same value for z = 0.
+
+The substitution \(t \to t / (1 - z + zt)\) in the integral (e.3) leads to the following relation between hypergeometric functions with variables \(z\) and \(z / (z - 1)\):
+\begin{equation*}\archiveformula{F (\alpha , \beta , \gamma , z) = (1 - z)^{- \alpha} F (\alpha , \gamma - \beta , \gamma , z / (z - 1)).}\tag{e.5}\label{eq:e.5}\end{equation*}
+
+The value of the many-valued expression \((1-z)^{-\alpha}\) in this formula (and of similar expressions in all the following formulae) is determined by the condition that the complex quantity which is raised to a power is taken with the argument whose absolute value is least.
+
+Next we shall give, without proof, an important formula relating hyper-geometric functions with variables z and 1/z:
+\begin{equation*}\archiveformula{\begin{array}{r l} F (\alpha , \beta , \gamma , z) & = \frac{\Gamma (\gamma) \Gamma (\beta - \alpha)}{\Gamma (\beta) \Gamma (\gamma - \alpha)} (- z)^{- \alpha} F (\alpha , \alpha + 1 - \gamma , \alpha + 1 - \beta , 1 / z) + \\ & + \frac{\Gamma (\gamma) \Gamma (\alpha - \beta)}{\Gamma (\alpha) \Gamma (\gamma - \beta)} (- z)^{- \beta} F (\beta , \beta + 1 - \gamma , \beta + 1 - \alpha , 1 / z). \end{array}}\tag{e.6}\label{eq:e.6}\end{equation*}
+
+† The confluent hypergeometric function is obtained from \(F(\alpha,\allowbreak \beta,\allowbreak \gamma,\allowbreak z)\) by taking the limit
+\begin{equation*}\archiveformula{F (\alpha , \gamma , z) = \lim_{\beta \rightarrow \infty} F (\alpha , \beta , \gamma , z | \beta).}\end{equation*}
+
+\archivenote{The notation \(_{2}F_{1}(\alpha,\allowbreak \beta,\allowbreak \gamma,\allowbreak z)\) for the hypergeometric function and \(_{1}F_{1}(\alpha, \gamma, z)\) for the confluent hypergeometric function is also used in the literature. The subscripts to the left and right of \(F\) show the numbers of parameters in the numerators and denominators respectively of the terms in the series.}
+
+% Source PDF p. 679
+This formula expresses \(F(\alpha,\allowbreak \beta,\allowbreak \gamma,\allowbreak z)\) as a series which converges for \(|z| > 1\), i.e. it is the analytical continuation of the original series (e.1).
+
+The formula
+\begin{equation*}\archiveformula{\begin{array}{r l} F (\alpha , \beta , \gamma , z) & = \frac{\Gamma (\gamma) \Gamma (\gamma - \alpha - \beta)}{\Gamma (\gamma - \alpha) \Gamma (\gamma - \beta)} F (\alpha , \beta , \alpha + \beta + 1 - \gamma , 1 - z) + \\ & + \frac{\Gamma (\gamma) \Gamma (\alpha + \beta - \gamma)}{\Gamma (\alpha) \Gamma (\beta)} (1 - z)^{\gamma - \alpha - \beta} F (\gamma - \alpha , \gamma - \beta , \gamma + 1 - \alpha - \beta , 1 - z) \end{array}}\tag{e.7}\label{eq:e.7}\end{equation*}
+relates hypergeometric functions of \(z\) and \(1 - z\); again, the proof will not be given here. Combining (e.7) with (e.6), we obtain the relations
+\begin{equation*}\archiveformula{\begin{array}{l} F (\alpha , \beta , \gamma , z) = \frac{\Gamma (\gamma) \Gamma (\beta - \alpha)}{\Gamma (\beta) \Gamma (\gamma - \alpha)} (1 - z)^{- \alpha} F (\alpha , \gamma - \beta , \alpha + 1 - \beta , 1 / (1 - z)) + \\ + \frac{\Gamma (\gamma) \Gamma (\alpha - \beta)}{\Gamma (\alpha) \Gamma (\gamma - \beta)} (1 - z)^{- \beta} F (\beta , \gamma - \alpha , \beta + 1 - \alpha , 1 / (1 - z)), \end{array}}\tag{e.8}\label{eq:e.8}\end{equation*}
+\begin{equation*}\archiveformula{\begin{array}{l} F (\alpha , \beta , \gamma , z) = \frac{\Gamma (\gamma) \Gamma (\gamma - \alpha - \beta)}{\Gamma (\gamma - \beta) \Gamma (\gamma - \alpha)} z^{- \alpha} F \left(\alpha , \alpha + 1 - \gamma , \alpha + \beta + 1 - \gamma , \frac{z - 1}{z}\right) + \\ + \frac{\Gamma (\gamma) \Gamma (\alpha + \beta - \gamma)}{\Gamma (\alpha) \Gamma (\beta)} (1 - z)^{\gamma - \alpha - \beta} z^{\beta - \gamma} F \left(1 - \beta , \gamma - \beta , \gamma + 1 - \alpha - \beta , \frac{z - 1}{z}\right). \end{array}}\tag{e.9}\label{eq:e.9}\end{equation*}
+
+Each of the terms in the sums on the right of equations (e.6)-(e.9) is itself a solution of the hypergeometric equation.
+
+If \(\alpha\) (or \(\beta\) ) is a negative integer or zero, \(\alpha = -n\), the hypergeometric function reduces to a polynomial of the \(n\) th degree, and can be represented in the form
+\begin{equation*}\archiveformula{F (- n, \beta , \gamma , z) = \frac{z^{1 - \gamma} (1 - z)^{\gamma + n - \beta}}{\gamma (\gamma + 1) \dots (\gamma + n - 1)} \frac{\mathrm{d}^{n}}{\mathrm{d} z^{n}} [ z^{\gamma + n - 1} (1 - z)^{\beta - \gamma} ].}\tag{e.10}\label{eq:e.10}\end{equation*}
+
+These polynomials are the same, apart from a constant factor, as the Jacobi polynomials, defined by
+\begin{equation*}\archiveformula{\begin{array}{r l} P_{n}^{(a, b)} (z) & = \frac{(a + 1) (a + 2) \ldots (a + n)}{n !} F (- n, a + b + n + 1, a + 1, \frac{1}{2} - \frac{1}{2} z) \\ & = \frac{(- 1)^{n}}{2^{n} n !} (1 - z)^{- a} (1 + z)^{- b} \frac{\mathrm{d}^{n}}{\mathrm{d} z^{n}} [ (1 - z)^{a + n} (1 + z)^{b + n} ]. \end{array}}\tag{e.11}\label{eq:e.11}\end{equation*}
+
+For \(a = b = 0\), the Jacobi polynomials are the Legendre polynomials. For \(n = 0, P_0^{(a,b)} = 1\).

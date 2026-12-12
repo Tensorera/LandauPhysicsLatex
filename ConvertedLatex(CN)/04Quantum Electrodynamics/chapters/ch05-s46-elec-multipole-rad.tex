@@ -1,0 +1,122 @@
+\setcounter{section}{45}\section{电多极辐射}\label{sec:46}
+
+% Source PDF p. 185
+现在, 我们来研究角动量 \(j\) 及其在某个给定方向 \(z\) 上的分量 \(m\) 都具有确定值的光子的发射, 而不是研究在给定方向上 (即有给定动量的) 光子的发射. 在 \hyperref[sec:6]{\S~6} 中我们已经看到, 这样的光子可有两种类型——电型和磁型; 我们首先研究电型光子的发射. 我们仍假定辐射系统的线度比波长小.
+
+借助动量表象中的光子波函数 (即将四维矢量 \(A^{\mu}(\boldsymbol{r})\) 写成傅里叶积分的形式) 来进行计算比较方便. 这时, 矩阵元为
+\begin{equation*}\archiveformula{V_{f i} = e \int j_{f i}^{\mu} (\pmb {r}) A_{\mu}^{*} (\pmb {r}) \mathrm{d}^{3} x = e \int \mathrm{d}^{3} x \cdot j_{f i}^{\mu} (\pmb {r}) \int \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}} A^{*} (\pmb {k}) \mathrm{e}^{- \mathrm{i} \pmb {k} \cdot \pmb {r}}}\tag{46.1}\label{eq:46.1}\end{equation*}
+
+(为简化书写, 我们略去光子波函数的下标 \(\omega jm\) ).
+
+对于 \(Ej\) 型光子, 我们取 \eqref{eq:7.10} 式的波函数, 选取任意常数 \(C\) 等于
+\begin{equation*}\archiveformula{C = - \sqrt{\frac{j + 1}{j}}.}\end{equation*}
+
+这样选取的好处是可使波函数 \((\pmb{A})\) 的空间分量中含 \(j - 1\) 阶球函数的项能被消去 (如由公式\eqref{eq:7.16}式所可看到的). 这样, \(\pmb{A}\) 中将只含 \(j + 1\) 阶球函数, 因此和含较低的 \(j\) 阶球函数的分量 \(A^0 \equiv \Phi\) 相比, 对 \(V_{fi}\) 的贡献是 \(a / \lambda\) 的较高阶的小量 (这一点将从以下计算看出).
+
+因此, 我们设
+\begin{equation*}\archiveformula{A^{\mu} = (\Phi , 0), \quad \Phi = - \sqrt{\frac{j + 1}{j}} \frac{4 \pi^{2}}{\omega^{3 / 2}} \delta(| \boldsymbol{k} | - \omega) Y_{j m} (\boldsymbol{n})}\end{equation*}
+
+\((n = k / \omega)\). 将此式代入 \eqref{eq:46.1} 式并对 \(\mathrm{d}|\pmb{k}|\) 积分, 我们得到
+\begin{equation*}\archiveformula{V_{f i} = - e \sqrt{\frac{j + 1}{j}} \frac{\sqrt{\omega}}{2 \pi} \int \mathrm{d}^{3} x \cdot \rho_{f i} (\boldsymbol{r}) \int \mathrm{d} o_{\boldsymbol{n}} \mathrm{e}^{- \mathrm{i} \boldsymbol{k} \cdot \boldsymbol{r}} \mathrm{Y}_{j m}^{*} (\boldsymbol{n}).}\tag{46.2}\label{eq:46.2}\end{equation*}
+为计算其中的内部积分, 我们利用展开式 \eqref{eq:24.12}, 写成
+\begin{equation*}\archiveformula{\mathrm{e}^{\mathrm{i} \pmb {k} \cdot \pmb {r}} = 4 \pi \sum_{l = 0}^{\infty} \sum_{- l}^{l} \mathrm{i}^{l} g_{l} (k r) \mathrm{Y}_{l m}^{*} \left(\frac{\pmb {k}}{k}\right) \mathrm{Y}_{l m} \left(\frac{\pmb {r}}{r}\right),}\tag{46.3}\label{eq:46.3}\end{equation*}
+% Source PDF p. 186
+其中
+\begin{equation*}\archiveformula{g_{l} (k r) = \sqrt{\pi / (2 k r)} \mathrm{J}_{l + 1 / 2} (k r)}\tag{46.4}\label{eq:46.4}\end{equation*}
+
+(参见第三卷 (34.3) 式)\footnote{函数 \(g_{l}\) 的归一化是这样的: 当 \(kr \to \infty\) 时, 其渐近形式为}. 将此展开式代入 \eqref{eq:46.2} 式, 得到
+\begin{equation*}\archiveformula{\int \mathrm{e}^{- \mathrm{i} \pmb {k} \cdot \pmb {r}} \mathrm{Y}_{j m}^{*} (\pmb {n}) \mathrm{d} o_{\pmb {n}} = 4 \pi \mathrm{i}^{- j} g_{j} (k r) \mathrm{Y}_{j m}^{*} \left(\frac{\pmb {r}}{r}\right)}\end{equation*}
+
+(其余项由于球函数的正交性而等于零). 由于条件 \(a / \lambda \ll 1\), 对 \(\mathrm{d}^3 x\) 的积分中只有满足 \(kr \ll 1\) 的距离起作用. 因此, 在函数 \(g_j(kr)\) 展开为 \(kr\) 的幂级数中, 可以用其第一项:
+\begin{equation*}\archiveformula{g_{j} (k r) \approx \frac{(k r)^{j}}{(2 j + 1) ! !}}\tag{46.5}\label{eq:46.5}\end{equation*}
+
+来代替函数 \(g_{j}(kr)^{②}\).
+
+结果, 我们得到
+\begin{equation*}\archiveformula{V_{f i} = (- 1)^{m + 1} \mathrm{i}^{j} \sqrt{\frac{(2 j + 1) (j + 1)}{\pi j}} \frac{\omega^{j + 1 / 2}}{(2 j + 1) ! !} e (Q_{j, - m}^{(\mathrm{E})})_{f i},}\tag{46.6}\label{eq:46.6}\end{equation*}
+其中引入了标记
+\begin{equation*}\archiveformula{\left(Q_{j m}^{\mathrm{(E)}}\right)_{f i} = \sqrt{\frac{4 \pi}{2 j + 1}} \int \rho_{f i} (\boldsymbol{r}) r^{j} \mathrm{Y}_{j m} \left(\frac{\boldsymbol{r}}{r}\right) \mathrm{d}^{3} x}\tag{46.7}\label{eq:46.7}\end{equation*}
+
+(请记住: \(Y_{j,-m}=(-1)^{j-m}Y_{jm}^{*}\) ). 量 \eqref{eq:46.7} 称为系统的电 \(2^{j}\) 极跃迁矩, 它和对应的经典量相类似 (第二卷 §41) ③.
+
+对于外场中的一个电子， \(\rho_{fi} = \psi_f^*\psi_i\) ，于是量\eqref{eq:46.7}是作为经典量
+\begin{equation*}\archiveformula{Q_{j m}^{\mathrm{(E)}} = \sqrt{\frac{4 \pi}{2 j + 1}} r^{j} \mathrm{Y}_{j m}}\end{equation*}
+的矩阵元来计算的.
+
+在非相对论情形中 (对粒子速度而言), 对于 \(N\) 个相互作用粒子组成的任意系统, 跃迁矩原则上可以按类似的方法计算. 这时, 跃迁密度可通过系统的
+
+(46.4a)
+
+② \(kr\) 的幂次等于和 \(g_{j}\) 相乘的函数 \(\mathbf{Y}_{jm}\) 的阶数. 这就证明略去 \(\pmb{A}\) 中含较高阶球函数的项是正确的.
+
+③ 多极矩的定义中没有因子 \(e\), 这是由于本书关于流的定义中也没有这个电荷因子.
+
+\archivenote{\(g_{l}(kr)\approx \frac{\sin(kr - \pi l / 2)}{kr}.\)}
+\archivenote{kr}
+
+\archivenote{\(g_{j}\)}
+
+\archivenote{\(\mathrm{Y}_{jm}\)}
+\archivenote{e,}
+
+% Source PDF p. 187
+波函数表示:
+\begin{equation*}\archiveformula{\rho_{f i} (\boldsymbol{r}) = \int \psi_{f}^{*} (\boldsymbol{r}_{1}, \dots , \boldsymbol{r}_{N}) \psi_{i} (\boldsymbol{r}_{1}, \dots , \boldsymbol{r}_{N}) \sum_{n = 1}^{N} \delta(\boldsymbol{r} - \boldsymbol{r}_{n}) \cdot \mathrm{d}^{3} x_{1} \dots \mathrm{d}^{3} x_{N},}\tag{46.8}\label{eq:46.8}\end{equation*}
+其中积分对整个位形空间进行\footnote{可能会出现这样的情形: 根据近似选择定则, 跃迁概率为零, 但近似选择定则仅当忽略电子的自旋-轨道相互作用才是正确的. 这时, 要得到非零的结果, 我们必须采用考虑这种相互作用相对论修正的波函数.}.
+
+我们在这里所用的光子波函数, 如在 \eqref{eq:44.2} 式假设的一样, 对应于 (在坐标表象中) 归一化为按 \(\omega\) 标度的 \(\delta\) 函数. 将 \eqref{eq:46.6} 式代入, 我们得到 \(E_{j}\) 辐射的概率\footnote{乍看起来, 由于空间的各向同性, 光子发射的总概率应该不依赖于 \(m\) 的值. 但是, 这个结论是不对的, 只要注意到以下情形就不难理解: 对给定的初态, 不同的终态对应着发射有不同 \(m\) 值的光子; 和下面的法则 \eqref{eq:46.16} 比较.}
+\begin{equation*}\archiveformula{w_{j m}^{\mathrm{(E)}} = \frac{2 (2 j + 1) (j + 1)}{j [ (2 j + 1) ! ! ]^{2}} \omega^{2 j + 1} e^{2} | (Q_{j, - m}^{\mathrm{(E)}})_{f i} |^{2}.}\tag{46.9}\label{eq:46.9}\end{equation*}
+
+特别地, 对 j = 1, 我们有
+\begin{equation*}\archiveformula{w_{1 m}^{\mathrm{(E)}} = \frac{4 \omega^{3}}{3} e^{2} | (Q_{1, - m}^{\mathrm{(E)}})_{f i} |^{2}.}\tag{46.10}\label{eq:46.10}\end{equation*}
+
+量 \(Q_{1m}^{(\mathrm{E})}\) 和电偶极矩矢量的分量通过如下关系式相联系：
+\begin{equation*}\archiveformula{e Q_{10}^{\mathrm{(E)}} = \mathrm{i} d_{z}, \quad e Q_{1 \pm 1}^{\mathrm{(E)}} = \mp \frac{\mathrm{i}}{\sqrt{2}} (d_{x} \pm \mathrm{i} d_{y}).}\tag{46.11}\label{eq:46.11}\end{equation*}
+
+将 \eqref{eq:46.10} 式对 \(m\) 求和, 就自然得到熟知的偶极辐射总概率的公式 \eqref{eq:45.7}.
+
+多极辐射的角分布由公式 \eqref{eq:7.11} 给出. 将其归一化为总发射概率 \(\omega_{jm}\) 时, 我们有
+\begin{equation*}\archiveformula{d w_{j m} = | \mathbf{Y}_{j m}^{(\mathrm{E})} (\boldsymbol{n}) |^{2} w_{j m} \mathrm{d} o = \frac{w_{j m}}{j (j + 1)} | \nabla_{\boldsymbol{n}} \mathrm{Y}_{j m} |^{2} \mathrm{d} o.}\tag{46.12}\label{eq:46.12}\end{equation*}
+
+特别地, 对 j = 1,
+\begin{equation*}\archiveformula{\mathrm{Y}_{10} = \mathrm{i} \sqrt{\frac{3}{4 \pi}} \cos \theta , \quad \mathrm{Y}_{1, \pm 1} = \mp \mathrm{i} \sqrt{\frac{3}{8 \pi}} \sin \theta \cdot \mathrm{e}^{\pm \mathrm{i} \varphi},}\end{equation*}
+其中 \(\theta\) 与 \(\varphi\) 分别为方向 \(\pmb{n}\) 对 \(z\) 轴的极角与方位角. 计算梯度, 我们求出具有一定 \(m\) 值的偶极辐射的角分布为
+\begin{equation*}\archiveformula{\mathrm{d} w_{10} = w_{10} \frac{3}{8 \pi} \sin^{2} \theta \mathrm{d} o, \quad \mathrm{d} w_{1, \pm 1} = w_{1, \pm 1} \frac{3}{8 \pi} \frac{1 + \cos^{2} \theta}{2} \mathrm{d} o.}\tag{46.13}\label{eq:46.13}\end{equation*}
+
+当然, 这些表示式也可以由 \eqref{eq:45.6} 式得出: 先 (对 \(m = 0\) ) 设 \(d_x = d_y = 0\), \(d_z = d\); 然后 (对 \(m = \pm 1\) ) 设 \(d_y = \mp \mathrm{i}d_x = d / \sqrt{2}\), \(d_z = 0\).
+
+% Source PDF p. 188
+如果系统 (原子或原子核) 线度的数量级为 \(a\), 则电多极矩的数量级一般来说为 \(Q_{jm}^{(E)} \sim a^j\). 多极辐射的概率为
+\begin{equation*}\archiveformula{w_{j m}^{\mathrm{(E)}} \sim \alpha k (k a)^{2 j}.}\tag{46.14}\label{eq:46.14}\end{equation*}
+
+当极数增加 1 时, 辐射概率就要减小一个因子 \(\sim (ka)^{2}\).
+
+从角动量与宇称的守恒定律引出一定的选择定则, 它们限制了辐射系统状态可能发生的变化. 如果系统的初始角动量为 \(J_{i}\), 那么, 发射角动量为 \(j\) 的光子后, 系统的角动量只能取角动量加法法则 \((J_{i} - J = j)\) 所决定的那些 \(J_{f}\) 值:
+\begin{equation*}\archiveformula{\left| J_{i} - J_{f} \right| \leqslant j \leqslant J_{i} + J_{f}.}\tag{46.15}\label{eq:46.15}\end{equation*}
+
+对给定的 \(J_{i}\) 和 \(J_{f}\) 值, 光子角动量的可能值 \(j\) 由相同的法则 \eqref{eq:46.15} 决定. 但是, 由于辐射概率随 \(j\) 的增加而迅速衰减, 所以辐射基本上以最低可能的极数进行.
+
+角动量 \(J_{i}\) 与 \(J_{f}\) 的分量 \(M_{i}\) 与 \(M_{f}\) 和光子角动量的分量 m (根据同样的角动量加法法则) 满足关系
+\begin{equation*}\archiveformula{M_{i} - M_{f} = m.}\tag{46.16}\label{eq:46.16}\end{equation*}
+
+辐射系统的初态与终态的宇称 \(P_{i}\) 和 \(P_{f}\) 必须满足条件 \(P_{f}P_{\gamma} = P_{i}\), 其中 \(P_{\gamma}\) 为发射光子的宇称. 由于宇称只可能有 \(\pm 1\) 值, 这个条件也可写成
+\begin{equation*}\archiveformula{P_{i} P_{f} = P_{\gamma}.}\tag{46.17}\label{eq:46.17}\end{equation*}
+
+对于电型光子, \(P_{\gamma} = (-1)^{j}\), 因此电多极辐射的宇称选择定则为
+\begin{equation*}\archiveformula{P_{i} P_{f} = (- 1)^{j}.}\tag{46.18}\label{eq:46.18}\end{equation*}
+
+总角动量和宇称的选择定则是非常严格的, 任何系统在发射时都必须遵守. 与此同时, 还可能有另外一些较有限制的选择定则, 它们和特定辐射系统的某些结构特征相关. 这样的选择定则必定有一定程度的近似性质, 我们将在本章的后面几节中讨论.
+
+发射概率对量子数 \(m, M_i, M_f\) 的依赖关系完全由多极矩的张量性质决定. 具有给定 \(j\) 的量 \(Q_{jm}\) 构成 \(j\) 秩球张量, 其矩阵元对这些量子数的依赖关系由如下公式
+\begin{equation*}\archiveformula{| \langle n_{f} J_{f} M_{f} | Q_{j, - m} | n_{i} J_{i} M_{i} \rangle |^{2} = \left( \begin{array}{c c c} J_{f} & j & J_{i} \\ M_{f} & m & - M_{i} \end{array} \right)^{2} | \langle n_{f} J_{f} | | Q_{j} | | n_{i} J_{i} \rangle |^{2}}\tag{46.19}\label{eq:46.19}\end{equation*}
+
+% Source PDF p. 189
+给出 (参见第三卷 (107.6) 式), 其中字母 \(n\) 按惯例表示除了 \(J\) 与 \(M\) 以外系统状态的所有其余的量子数. 等式 \eqref{eq:46.19} 右边的约化矩阵元不依赖于量子数 \(m, M_i, M_f\). 将此式代入 \eqref{eq:46.9} 就得到所求的依赖关系, 它正比于
+\begin{equation*}\archiveformula{\left( \begin{array}{c c c} J_{f} & j & J_{i} \\ M_{f} & m & - M_{i} \end{array} \right)^{2}}\end{equation*}
+
+(这里自然假设辐射体不处于外场中, 所以跃迁频率 \(\omega\) 和 \(M_{i}\) 与 \(M_{f}\) 无关).
+
+将概率对所有的 \(M_{f}\) 值求和 (对给定的 \(M_{i}\) ), 我们就得到从系统的初态能级 \(n_{i}, J_{i}\) 发射给定频率光子的总概率. 很明显, 由于空间的各向同性, 这个量也必定和初值 \(M_{i}\) 无关. 这个求和用到如下公式
+\begin{equation*}\archiveformula{\sum_{M_{f}} | \langle n_{f} J_{f} M_{f} | Q_{j, - m} | n_{i} J_{i} M_{i} \rangle |^{2} = \frac{1}{2 J_{i} + 1} | \langle n_{f} J_{f} | | Q_{j} | | n_{i} J_{i} \rangle |^{2}}\tag{46.20}\label{eq:46.20}\end{equation*}
+
+(参见第三卷 (107.11)).

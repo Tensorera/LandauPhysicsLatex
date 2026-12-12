@@ -1,0 +1,35 @@
+\setcounter{section}{34}\section{高黏度液体}\label{sec:35}
+
+% Source PDF p. 175
+对于典型的液体, 只要流动周期远大于分子运动的特征时间, 纳维-斯托克斯方程就是适用的. 但此论断不适用于高黏度液体. 对于这种液体, 通常的流体动力学方程在运动周期非常大时已不再适用. 存在这样一些黏性流体, 它们在足够短的时间间隔内 (但仍大于分子运动的特征时间) 表现得像固体 (如甘油, 松香). 非晶态固体 (如玻璃) 可看作是这类黏度非常高的液体的极限情况.
+
+这类液体的性质可用由麦克斯韦提出来的以下办法来描述. 在很短的时间间隔内它们发生弹性形变, 形变停止之后, 这些液体中仍残留着随时间衰减的剪切应力. 需要经过很长的时间, 它们才会真正地达到实际上无任何内应力残留的状态. 令 \(\tau\) 为应力衰减所经历时间的数量级 ( \(\tau\) 有时被称为麦克斯韦弛豫时间). 我们假定, 液体受到某些频率为 \(\omega\) 的随时间周期性变化的外力的作用. 如果力的变化周期 \(1/\omega\) 远远大于弛豫时间 \(\tau\), 亦即 \(\omega\tau \ll 1\), 则所研究的液体表现得像通常黏性液体一样. 相反, 当频率 \(\omega\) 足够大时 ( \(\omega\tau \gg 1\) ), 液体就表现得如同非晶态固体.
+
+与所研究液体的这种“过渡”性质相对应，可同时用黏度 \(\eta\) 和某种“剪切模量” \(\mu\) 来表征这些液体。不难得到联系物理量 \(\eta, \mu\) 与弛豫时间 \(\tau\) 的数量级之间的关系。在具有足够小频率的周期力作用下，当液体表现得如同通常液体时，其应力张量由液体中黏性应力的通常表达式给出，即
+\begin{equation*}\archiveformula{\sigma_{i k} = 2 \eta \dot{u}_{i k} = - 2 \mathrm{i} \eta \omega u_{i k}.}\end{equation*}
+
+相反，在高频率的极限情况下，液体表现得像固体，且其内应力应按弹性理论的公式确定，亦即 \(\sigma_{ik} = 2\mu u_{ik}\) （我们这里所述指的都是“纯剪切形变”，因为我们假定 \(u_{ii} = 0, \sigma_{ii} = 0\) ）。当频率 \(\omega\) 的数量级为 \(1 / \tau\) 时，由前述两个表达式得出的应力应当在数量级上相等。于是我们有 \(\eta u / \lambda \tau \sim \mu u / \lambda\) ，由此得出
+% Source PDF p. 176
+\begin{equation*}\archiveformula{\eta \sim \tau \mu .}\tag{35.1}\label{eq:35.1}\end{equation*}
+
+这正是我们所要求的关系式.
+
+最后,我们来推导定性描述所考察液体行为的运动方程.为此,我们将假定运动停止之后内应力遵从最简单的衰减规律:确切地说,我们将认为应力是按照与方程
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \sigma_{i k}}{\mathrm{d} t} = - \frac{1}{\tau} \sigma_{i k}}\end{equation*}
+
+相对应的简单指数规律衰减的.从另一方面看,固体中应有 \(\sigma_{ik}=2\mu u_{ik}\),从而
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \sigma_{i k}}{\mathrm{d} t} = 2 \mu \frac{\mathrm{d} u_{i k}}{\mathrm{d} t}.}\end{equation*}
+
+容易看出，方程
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \sigma_{i k}}{\mathrm{d} t} + \frac{1}{\tau} \sigma_{i k} = 2 \mu \frac{\mathrm{d} u_{i k}}{\mathrm{d} t}}\tag{35.2}\label{eq:35.2}\end{equation*}
+
+在慢运动和快运动两个极限下都会得出正确的结果,因此它可以作为“过渡状态”情况的内插方程.
+
+于是,对于周期运动,在 \(u_{ik}\) 和 \(\sigma_{ik}\) 通过因子 \(e^{-i\omega t}\) 依赖于时间的情况下,由\eqref{eq:35.2}式我们有
+\begin{equation*}\archiveformula{- \mathrm{i} \omega \sigma_{i k} + \frac{1}{\tau} \sigma_{i k} = - 2 \mathrm{i} \omega \mu u_{i k},}\end{equation*}
+由此
+\begin{equation*}\archiveformula{\sigma_{i k} = \frac{2 \mu}{1 + \mathrm{i} / (\omega \tau)} u_{i k}.}\tag{35.3}\label{eq:35.3}\end{equation*}
+
+当 \(\omega \tau \gg 1\) 时，上式给出 \(\sigma_{ik} = 2\mu u_{ik}\) ，亦即固体的通常表达式；而当 \(\omega \tau \ll 1\) 时
+\begin{equation*}\archiveformula{\sigma_{i k} = - 2 \mathrm{i} \mu \tau \omega u_{i k} = 2 \mu \tau \dot{u}_{i k},}\end{equation*}
+为黏度为 \(\mu\tau\) 的液体的通常表达式.

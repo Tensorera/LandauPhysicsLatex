@@ -1,0 +1,91 @@
+\setcounter{section}{74}\section{辐射阻尼}\label{sec:75}
+
+% Source PDF p. 242
+在 \hyperref[sec:65]{\S~65} 中已经指出，通过将电荷体系的场的势展为 \(v / c\) 的幂级数所得到的拉格朗日量的二级近似式，可以完全描述电荷的运动（在该级近似中）。现在我们将场展开到更高次的项，并研究这些项所产生的效应。
+
+在标势
+\begin{equation*}\archiveformula{\varphi = \int \frac{1}{R} \rho_{t - R / c} \mathrm{d} V}\end{equation*}
+的展开式中的 \(1 / c\) 的三次方的项是
+\begin{equation*}\archiveformula{\varphi^{(3)} = - \frac{1}{6 c^{3}} \frac{\partial^{3}}{\partial t^{3}} \int R^{2} \rho \mathrm{d} V.}\tag{75.1}\label{eq:75.1}\end{equation*}
+
+按照\eqref{eq:65.3}之后的推导的同样理由，在展开矢势时，我们只需取 \(1 / c\) 的二次方的项，就是
+\begin{equation*}\archiveformula{\boldsymbol{A}^{(2)} = - \frac{1}{c^{2}} \frac{\partial}{\partial t} \int j \mathrm{d} V.}\tag{75.2}\label{eq:75.2}\end{equation*}
+
+我们将这些势作下列变换：
+\begin{equation*}\archiveformula{\varphi^{\prime} = \varphi - \frac{1}{c} \frac{\partial f}{\partial t}, \quad A^{\prime} = A + \operatorname{grad} f,}\end{equation*}
+
+% Source PDF p. 243
+并这样来选择函数 \(f\) ，使标势 \(\varphi^{(3)}\) 为零。为此，显然必须有
+\begin{equation*}\archiveformula{f = - \frac{1}{6 c^{2}} \frac{\partial^{2}}{\partial t^{2}} \int R^{2} \rho \mathrm{d} V.}\end{equation*}
+
+这时，新的矢势等于
+\begin{equation*}\archiveformula{\begin{array}{r l} \boldsymbol{A}^{\prime (2)} & = - \frac{1}{c^{2}} \frac{\partial}{\partial t} \int \boldsymbol{j} \mathrm{d} V - \frac{1}{6 c^{2}} \frac{\partial^{2}}{\partial t^{2}} \nabla \int R^{2} \rho \mathrm{d} V = \\ & = - \frac{1}{c^{2}} \frac{\partial}{\partial t} \int \boldsymbol{j} \mathrm{d} V - \frac{1}{3 c^{2}} \frac{\partial^{2}}{\partial t^{2}} \int \boldsymbol{R} \rho \mathrm{d} V. \end{array}}\end{equation*}
+
+将积分变为对各电荷的求和，则右边第一项变为 \(-\frac{1}{c^2}\sum e\dot{v}\) 。在右边第二项中，我们写出 \(R = R_0 - r\) ，此处的 \(R_0\) 和 \(r\) 的意义和平常一样（见 \hyperref[sec:66]{\S~66}）；这时， \(\dot{R} = -\dot{r} = -v\) ，而第二项则取 \(\frac{1}{3c^2}\sum e\dot{v}\) 的形式。因此，
+\begin{equation*}\archiveformula{\boldsymbol{A}^{\prime (2)} = - \frac{2}{3 c^{2}} \sum e \dot{\boldsymbol{v}}.}\tag{75.3}\label{eq:75.3}\end{equation*}
+与这个势相应的磁场为零 \((\pmb{H} = \mathrm{rot}\pmb{A}'^{(2)} = 0)\) ，因为 \(\pmb{A}'^{(2)}\) 并不显含坐标. 电场 \(\pmb{E} = -\dot{\pmb{A}}'(2) / c\) 等于
+\begin{equation*}\archiveformula{\boldsymbol{E} = \frac{2}{3 c^{3}} \stackrel {\dots} {\boldsymbol{d}},}\tag{75.4}\label{eq:75.4}\end{equation*}
+式中 d 是电荷体系的偶极矩.
+
+因此，场展开式的三次方的各项导致作用于电荷上的某些附加力，在拉格朗日量\eqref{eq:65.7}中是不包含这些力的；这些力和电荷加速度的时间导数有关.
+
+让我们考虑一个作稳定运动\footnote{更准确地说，是这样一种运动，尽管在略去辐射的情况下，它会是稳定的，但却在不断减慢.} 的电荷体系，并且计算场\eqref{eq:75.4}在单位时间内所做之功的平均值。作用于每个电荷 e 上的力是 f = eE，就是
+\begin{equation*}\archiveformula{\boldsymbol{f} = \frac{2 e}{3 c^{3}} \stackrel {\dots} {\boldsymbol{d}}.}\tag{75.5}\label{eq:75.5}\end{equation*}
+
+这个力在单位时间内所做的功是 \(f \cdot v\) ，所以在所有电荷上所做的总功就等于对所有电荷的叠加；
+\begin{equation*}\archiveformula{\sum \boldsymbol{f} \cdot \boldsymbol{v} = \frac{2}{3 c^{3}} \stackrel {\dots} {\boldsymbol{d}} \cdot \sum e \boldsymbol{v} = \frac{2}{3 c^{3}} \stackrel {\dots} {\boldsymbol{d}} \cdot \dot{\boldsymbol{d}} = \frac{2}{3 c^{3}} \frac{\mathrm{d}}{\mathrm{d} t} (\dot{\boldsymbol{d}} \cdot \ddot{\boldsymbol{d}}) - \frac{2}{3 c^{3}} (\ddot{\boldsymbol{d}})^{2}.}\end{equation*}
+
+在对时间求平均值时，第一项等于零，因此功的平均值等于
+\begin{equation*}\archiveformula{\sum \overline{{f \cdot v}} = - \frac{2}{3 c^{3}} \overline{{\ddot{d}^{2}}}.}\tag{75.6}\label{eq:75.6}\end{equation*}
+
+% Source PDF p. 244
+但是，右边的式子，如将正负号倒过来，恰恰是这个电荷体系在单位时间内辐射出去的平均能量（参见\eqref{eq:67.8}）。因此，在三级近似中出现的力\eqref{eq:75.5}描写辐射对电荷的反作用。这些力称为辐射阻尼，或称为洛伦兹摩擦力。
+
+与辐射的电荷体系损失能量的同时，也出现了角动量的一些损失。单位时间内角动量的减少， \(\mathrm{d}M / \mathrm{d}t\) ，利用阻尼力的表达式很容易算出。取角动量 \(M = \sum r \times p\) 对时间的导数，则得 \(\dot{M} = \sum r \times \dot{p}\) ，因为 \(\sum \dot{r} \times p = \sum m(v \times v) \equiv 0\) 。用作用于粒子上的摩擦力\eqref{eq:75.5}来代替粒子动量的时间导数，我们得到
+\begin{equation*}\archiveformula{\dot{\boldsymbol{M}} = \sum \boldsymbol{r} \times \boldsymbol{f} = \frac{2}{3 c^{3}} \sum e \boldsymbol{r} \times \stackrel {\dots} {\boldsymbol{d}} = \frac{2}{3 c^{3}} \boldsymbol{d} \times \stackrel {\dots} {\boldsymbol{d}}.}\end{equation*}
+
+正如以前我们感兴趣的是能量损失的时间平均值一样，我们所感兴趣的是稳定运动角动量损失的时间平均值. 写出
+\begin{equation*}\archiveformula{\boldsymbol{d} \times \stackrel {\dots} {\boldsymbol{d}} = \frac{\mathrm{d}}{\mathrm{d} t} (\boldsymbol{d} \times \ddot{\boldsymbol{d}}) - \dot{\boldsymbol{d}} \times \ddot{\boldsymbol{d}},}\end{equation*}
+而且注意到在求平均值时，对时间的导数（第一项）为零，则最后我们求得辐射体系的角动量的平均损失如下\footnote{与 \hyperref[sec:72]{\S~72} 习题 2 中得到的结果 (3) 一致.}：
+\begin{equation*}\archiveformula{\frac{\overline{{\mathrm{d} \pmb {M}}}}{\mathrm{d} t} = - \frac{2}{3 c^{3}} \overline{{\dot{\pmb {d}} \times \ddot{\pmb {d}}}}.}\tag{75.7}\label{eq:75.7}\end{equation*}
+
+单独的一个电荷在外场中运动时也发生辐射阻尼. 它等于
+\begin{equation*}\archiveformula{\boldsymbol{f} = \frac{2 e^{2}}{3 c^{3}} \ddot{\boldsymbol{v}}.}\tag{75.8}\label{eq:75.8}\end{equation*}
+
+对于单独的一个电荷，我们总可以选择这样一个参考系，在其中，这个电荷在给定时刻静止在坐标的原点。如果在这个参考系中我们计算出电荷产生的场展开式中的高次项，那么就会发现这些高次项有下述特性。当从电荷到观察点的径矢 \(\pmb{R}\) 趋近于零时，所有这些项都变为零。因此在单独一个电荷的情形里，公式\eqref{eq:75.8}在某种意义上，是电荷在其静止参考系中辐射反作用的准确公式。
+
+然而我们必须记着，利用阻尼力来描写电荷“对自己”的作用，一般说来是不能令人满意的，而且包含着矛盾。在没有外场存在时，仅有力\eqref{eq:75.8}作用于电荷上，电荷的运动方程为
+\begin{equation*}\archiveformula{m \dot{\pmb {v}} = \frac{2 e^{2}}{3 c^{3}} \ddot{\pmb {v}}.}\end{equation*}
+
+这个方程，除了平凡解 \(v = \mathrm{const}\) 外，还有另外一个解，其中加速度 \(\dot{\pmb{v}}\) 与 \(\exp (3mc^3 t / 2e^2)\) 成正比，即随时间无限制地增加.这就意味着，例如，一个电荷在经过任何场并从该场出射时，应该无限制地“自我加速”。这种荒谬的结果表明了公式\eqref{eq:75.8}的应用的局限性。
+
+% Source PDF p. 245
+我们可以提出这个问题，既然电动力学满足能量守恒定律，如何能够导出这样荒谬的结论，即一个自由电荷无限制地增加它的能量呢？实际上这个困难植根于前面（\hyperref[sec:37]{\S~37}）所提到的关于基本粒子有无限大的电磁“固有质量”之内。当我们在运动方程内写出电荷的有限质量时，我们在实质上已经形式地给电荷以负无限大的，而又是非电磁根源的“固有质量”，这个质量同电磁质量结合在一起，组成为粒子的有限质量。但是，因为从一个无限大减去另一个无限大不是一个完全正确的数学运算，这就导致一系列的额外困难，上面所提的就是这些困难之一。
+
+在一个电荷在其中速度甚小的坐标系中，包含辐射阻尼的运动方程有如下的形式：
+\begin{equation*}\archiveformula{m \dot{\pmb {v}} = e \pmb {E} + \frac{e}{c} \pmb {v} \times \pmb {H} + \frac{2}{3} \frac{e^{2}}{c^{3}} \ddot{\pmb {v}}.}\tag{75.9}\label{eq:75.9}\end{equation*}
+
+按照前面的讨论，这个方程只能应用到阻尼力比外场作用于电荷上的力小很多的范围内.
+
+为了明白这个条件的物理意义，我们作如下讨论。电荷在给定时刻静止的那个参考系中，速度对时间的二次导数，当略去阻尼力时，等于
+\begin{equation*}\archiveformula{\ddot{\pmb {v}} = \frac{e}{m} \dot{\pmb {E}} + \frac{e}{m c} \dot{\pmb {v}} \times \pmb {H}.}\end{equation*}
+
+在第二项中我们将 \(\dot{\pmb{v}} = e\pmb{E} / m\) 代入（精确到同样的量级）则得到
+\begin{equation*}\archiveformula{\ddot{\pmb {v}} = \frac{e}{m} \dot{\pmb {E}} + \frac{e^{2}}{m^{2} c} \pmb {E} \times \pmb {H}.}\end{equation*}
+与此相应，阻尼力包含两项：
+\begin{equation*}\archiveformula{\pmb {f} = \frac{2 e^{3}}{3 m c^{3}} \dot{\pmb {E}} + \frac{2 e^{4}}{3 m^{2} c^{4}} \pmb {E} \times \pmb {H}.}\tag{75.10}\label{eq:75.10}\end{equation*}
+
+如果 \(\omega\) 是运动的频率，那么， \(\dot{\pmb{E}}\) 就与 \(\omega \pmb{E}\) 成正比，因此，第一项与 \(\frac{e^3\omega}{mc^3} E\) 同数量级；第二项与 \(\frac{e^4}{m^2c^4} EH\) 同数量级。由此可见，从阻尼力比外场加在电荷上的力 \(eE\) 小很多的条件，首先得到
+\begin{equation*}\archiveformula{\frac{e^{2}}{m c^{3}} \omega \ll 1,}\end{equation*}
+或者，引入波长 \(\lambda \sim c / \omega\)
+\begin{equation*}\archiveformula{\lambda \gg \frac{e^{2}}{m c^{2}}.}\tag{75.11}\label{eq:75.11}\end{equation*}
+
+% Source PDF p. 246
+因此，辐射阻尼的公式\eqref{eq:75.8}仅仅当落在电荷上的辐射的波长比电荷的“半径” \(e^{2}/mc^{2}\) 大很多时方能应用。我们又一次看到，与 \(e^{2}/mc^{2}\) 同数量级的距离是电动力学导致内在矛盾的界限（参见 \hyperref[sec:37]{\S~37}）。
+
+其次，将阻尼力的第二项与力 \(eE\) 相比较，我们便得到下面的条件：
+\begin{equation*}\archiveformula{H \ll \frac{m^{2} c^{4}}{e^{3}}}\tag{75.12}\label{eq:75.12}\end{equation*}
+
+（或 \(c / \omega_H \gg e^2 / mc^2\) ，其中 \(\omega_H = eH / mc\) ）。因此，场本身也必须不太大。与 \(m^2 c^4 / e^3\) 同量级的场也是经典电动力学导致内在矛盾的界限。这里我们还必须记着，实际上，因为量子效应，电动力学对于相当小的场就已经不适用了①。
+
+为了避免误解，我们提醒读者，\eqref{eq:75.11}中的波长和\eqref{eq:75.12}中的场值是针对给定时刻粒子的静止系而言的.

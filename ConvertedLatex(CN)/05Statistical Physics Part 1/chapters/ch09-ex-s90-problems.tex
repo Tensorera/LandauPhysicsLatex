@@ -1,0 +1,55 @@
+\archiveproblems{习题}
+
+% Source PDF p. 254
+1. 试求出处于重力场中的溶液浓度随高度的变化.
+
+\noindent \textbf{解:}我们应用在外力场中的平衡条件\eqref{eq:85.3},并且把它对溶质写出: \(T\ln c+\psi(P,T)+mgz=\) 常数,因为溶质的分子在重力场中的势能是 \(mgz(z\) 是高度,m是分子的质量).我们把这个等式对高度求导数,同时考虑到温度是常数(这是平衡条件之一),得
+\begin{equation*}\archiveformula{\frac{T}{c} \frac{\mathrm{d} c}{\mathrm{d} z} + m g + \frac{\partial \psi}{\partial P} \frac{\mathrm{d} P}{\mathrm{d} z} = 0.}\end{equation*}
+
+因为溶液的体积等于
+\begin{equation*}\archiveformula{\frac{\partial \Phi}{\partial P} = N \frac{\partial \mu_{0}}{\partial P} + n \frac{\partial \psi}{\partial P}}\end{equation*}
+
+(我们把 \(\Phi\) 的表达式\eqref{eq:87.1}代入), 所以可以把 \(\frac{\partial\psi}{\partial P}\) 这个量称为一个溶质分子所占有的体积 \(v'\). 因此
+\begin{equation*}\archiveformula{\frac{T}{c} \frac{\mathrm{d} c}{\mathrm{d} z} + m g + v^{\prime} \frac{\mathrm{d} P}{\mathrm{d} z} = 0.}\end{equation*}
+为了求出 P 对 z 的依赖关系, 我们利用溶剂的平衡条件\footnote{在这个条件中涉及浓度的项 \(\left(-T\frac{\mathrm{d}c}{\mathrm{d}z}\right)\) 很小，可以忽略不计。（在溶质的平衡条件中，这一项在分母中含有 \(c\) ，因而并不小。）}:
+\begin{equation*}\archiveformula{v \frac{\mathrm{d} P}{\mathrm{d} z} + M g = 0,}\end{equation*}
+式中 \(v=\frac{\partial\mu_{0}}{\partial P}\) 是溶剂分子体积, M 是溶剂分子的质量. 把 \(\frac{dP}{dz}\) 代入前一条件, 我们就求出:
+\begin{equation*}\archiveformula{\frac{T}{c} \frac{\mathrm{d} c}{\mathrm{d} z} + m g - M g \frac{v^{\prime}}{v} = 0.}\end{equation*}
+
+如果溶液可以认为是不可压缩的, 即 v 和 \(v'\) 都是常数, 那么由此就求出公式
+\begin{equation*}\archiveformula{c = c_{0} \exp \left[ - \frac{g z}{T} \left(m - \frac{v^{\prime}}{v} M\right) \right]}\end{equation*}
+
+\archivenote{① 这里假定, 气体的分子以不变的形态进入溶液. 如果分子在溶解时分解 (如, 氢 \(\mathbf{H}_2\) 在某些金属中的溶解), 那么浓度对压强的依赖关系不同 (参看 \hyperref[sec:102]{\S~102}, 习题3).}
+
+% Source PDF p. 255
+\((c_{0}\) 是溶液在 \(z = 0\) 处的浓度), 这也就是根据阿基米德定律修正过的通常的气压计公式.
+
+2. 两种物质同时溶解在同一种溶剂中, 求它们溶解度的改变之间的关系\footnote{溶解度就是饱和溶液的浓度. 这里假设它仍然很小, 以致稀溶液理论的公式能够应用.}.
+
+\noindent \textbf{解:}两种溶质之间的相互作用由热力学势\eqref{eq:87.3}中的二次项(正比于 \(n_{1}n_{2}\) )刻画.溶质的化学势为
+\begin{equation*}\archiveformula{\mu_{1}^{\prime} = \frac{\partial \Phi}{\partial n_{1}} = T \ln c_{1} + \psi_{1} + c_{1} \beta_{11} + c_{2} \beta_{12},}\end{equation*}
+
+并且 \(\mu_2'\) 有类似的式子 \(\left(\text{\text{浓度}} c_1 = \frac{n_1}{N}, c_2 = \frac{n_2}{N}\right)\). 每一种溶质在没有其它溶质时的溶解度 \(c_{01}\) 和 \(c_{02}\) 取决于平衡条件
+\begin{equation*}\archiveformula{\begin{array}{l} \mu_{01}^{\prime} = T \ln c_{01} + \psi_{1} + c_{01} \beta_{11}, \\ \mu_{02}^{\prime} = T \ln c_{02} + \psi_{2} + c_{02} \beta_{22}, \end{array}}\tag{1}\end{equation*}
+式中 \(\mu_{01}^{\prime}, \mu_{02}^{\prime}\) 为纯溶质的化学势. 共溶解度 \(c_{01}^{\prime}, c_{02}^{\prime}\) 取决于条件
+\begin{equation*}\archiveformula{\begin{array}{l} \mu_{01}^{\prime} = T \ln c_{01}^{\prime} + \psi_{1} + c_{01}^{\prime} \beta_{11} + c_{02}^{\prime} \beta_{12}, \\ \mu_{02}^{\prime} = T \ln c_{02}^{\prime} + \psi_{2} + c_{02}^{\prime} \beta_{22} + c_{01}^{\prime} \beta_{12}. \end{array}}\tag{2}\end{equation*}
+
+从(2)中把(1)逐项相减并考虑到溶解度的改变相对微小 \((\delta c_{01} = c_{01}' - c_{01} \ll c_{01},\allowbreak \delta c_{02} \ll c_{02})\) ，我们求出
+\begin{equation*}\archiveformula{T \frac{\delta c_{01}}{c_{01}} = - c_{02} \beta_{12}, T \frac{\delta c_{02}}{c_{02}} = - c_{01} \beta_{12}.}\end{equation*}
+由此得出
+\begin{equation*}\archiveformula{\delta c_{01} = \delta c_{02},}\end{equation*}
+即两种物质溶解度的改变相同.
+
+3. 求两种溶质同时存在时它们饱和蒸气压的改变之间的关系.
+
+\noindent \textbf{解:} 单种物质的溶液的饱和蒸气压各自取决于平衡条件
+\begin{equation*}\archiveformula{\begin{array}{l} T \ln P_{1} + \chi_{1} (T) = T \ln c_{1} + \psi_{1} + c_{1} \beta_{11}, \\ T \ln P_{2} + \chi_{2} (T) = T \ln c_{2} + \psi_{2} + c_{2} \beta_{22} \end{array}}\end{equation*}
+
+(等号左边的表达式是蒸气状态下两种溶质的化学势). 混合溶液上的压强 \(P_{1}^{\prime}\) 和 \(P_{2}^{\prime}\) 来自条件
+\begin{equation*}\archiveformula{\begin{array}{l} T \ln P_{1}^{\prime} + \chi_{1} = T \ln c_{1} + \psi_{1} + c_{1} \beta_{11} + c_{2} \beta_{12}, \\ T \ln P_{2}^{\prime} + \chi_{2} = T \ln c_{2} + \psi_{2} + c_{2} \beta_{22} + c_{1} \beta_{12}, \end{array}}\end{equation*}
+由此，对于微小改变 \(\delta P_{1} = P_{1}^{\prime} - P_{1},\delta P_{2}\) ，我们求出
+\begin{equation*}\archiveformula{T \frac{\delta P_{1}}{P_{1}} = c_{2} \beta_{12}, \quad T \frac{\delta P_{2}}{P_{2}} = c_{1} \beta_{12},}\end{equation*}
+
+% Source PDF p. 256
+因此所求的关系为
+\begin{equation*}\archiveformula{\frac{\delta P_{1}}{P_{1}}: \frac{\delta P_{2}}{P_{2}} = c_{2}: c_{1}.}\end{equation*}

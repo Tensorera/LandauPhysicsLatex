@@ -1,0 +1,55 @@
+\archiveproblems{习题}
+
+% Source PDF p. 139
+1. 入射平面电磁波在一壁上反射（反射系数为 R），求作用于壁上的力.
+
+\noindent \textbf{解：}作用在该壁单位面积上的力 \(f\) 由穿过该面积的动量流给出，即它是一个矢量，分量为
+\begin{equation*}\archiveformula{f_{\alpha} = - \sigma_{\alpha \beta} N_{\beta} - \sigma_{\alpha \beta}^{\prime} N_{\beta},}\end{equation*}
+式中 N 是垂直于壁表面的矢量， \(\sigma_{\alpha\beta}\) 和 \(\sigma'_{\alpha\beta}\) 是入射和反射波的能量动量张量的分量。用\eqref{eq:47.6}，我们得到：
+\begin{equation*}\archiveformula{\boldsymbol{f} = W \boldsymbol{n} (\boldsymbol{N} \cdot \boldsymbol{n}) + W^{\prime} \boldsymbol{n}^{\prime} (\boldsymbol{N} \cdot \boldsymbol{n}^{\prime}).}\end{equation*}
+
+从反射系数的定义，我们有： \(W' = RW\) 。再引入入射角 \(\theta\) （等于反射角）并写出分量，我们就得到法向力（“光压”）
+\begin{equation*}\archiveformula{f_{\mathrm{N}} = W (1 + R) \cos^{2} \theta}\end{equation*}
+和切向力
+\begin{equation*}\archiveformula{f_{t} = W (1 - R) \sin \theta \cos \theta .}\end{equation*}
+
+2. 用哈密顿-雅可比方法求电荷在具有矢势 \(A[t - (x / c)]\) 的平面电磁波场中的运动.
+
+\noindent \textbf{解：}我们写出四维形式的哈密顿-雅可比方程：
+\begin{equation*}\archiveformula{g^{i k} \left(\frac{\partial S}{\partial x^{i}} + \frac{e}{c} A_{i}\right) \left(\frac{\partial S}{\partial x^{k}} + \frac{e}{c} A_{k}\right) = m^{2} c^{2}.}\tag{1}\end{equation*}
+
+场是平面波这一事实意味着， \(A^i\) 是一个独立变量的函数，该变量可以写成形式 \(\xi = k_{i}x^{i}\) ，式中 \(k^i\) 是一个其平方等于零，即 \(k_{i}k^{i} = 0\) 的常四维矢量（见下节）.我们让势满足洛伦兹条件：
+\begin{equation*}\archiveformula{\frac{\partial A^{i}}{\partial x^{i}} = \frac{\mathrm{d} A^{i}}{\mathrm{d} \xi} k_{i} = 0;}\end{equation*}
+
+对于可变的场，这等价于条件 \(A^i k_i = 0\)
+
+我们来求方程（1）如下形式的解
+\begin{equation*}\archiveformula{S = - f_{i} x^{i} + F (\xi),}\end{equation*}
+式中 \(f^i = (f^0, f)\) 是满足条件 \(f_i f^i = m^2 c^2\) 的常矢量 \((S = -f_i x^i\) 是哈密顿-雅可比方程对于具有四维动量 \(p^i = f^i\) 的自由粒子的解）. 代入（1），得到方程
+\begin{equation*}\archiveformula{\frac{e^{2}}{c^{2}} A_{i} A^{i} - 2 \gamma \frac{\mathrm{d} F}{\mathrm{d} \xi} - \frac{2 e}{c} f_{i} A^{i} = 0,}\end{equation*}
+% Source PDF p. 140
+式中常数 \(\gamma = k_{i}f^{i}\) 由此方程决定 \(F\) 后，我们得到
+\begin{equation*}\archiveformula{S = - f_{i} x^{i} - \frac{e}{c \gamma} \int f_{i} A^{i} \mathrm{d} \xi + \frac{e^{2}}{2 \gamma c^{2}} \int A_{i} A^{i} \mathrm{d} \xi .}\tag{2}\end{equation*}
+
+变到三维记号和固定参考系, 我们选择波的传播方向为 \(x\) 轴. 则 \(\xi = ct - x\), 而常数 \(\gamma = f^0 - f^1\). 将二维矢量 \(f_y, f_z\) 记为 \(\pmb{\varkappa}\), 我们从条件 \(f_i f^i = (f^0)^2 - (f^1)^2 - \pmb{\varkappa}^2 = m^2 c^2\) 得到
+\begin{equation*}\archiveformula{f^{0} + f^{1} = \frac{m^{2} c^{2} + \varkappa^{2}}{\gamma}.}\end{equation*}
+
+我们选择势时取这样的规范，其中 \(\varphi = 0\) ，而 \(A(\xi)\) 处于 \(yz\) 平面内.则方程(2)取形式：
+\begin{equation*}\archiveformula{S = \pmb {\varkappa} \cdot \pmb {r} - \frac{\gamma}{2} (c t + x) - \frac{m^{2} c^{2} + \pmb {\varkappa}^{2}}{2 \gamma} \xi + \frac{e}{c \gamma} \int \pmb {\varkappa} \cdot \pmb {A} \mathrm{d} \xi - \frac{e^{2}}{2 \gamma c^{2}} \int \pmb {A}^{2} \mathrm{d} \xi .}\end{equation*}
+
+按照一般法则（见本教程第一卷 §47），为了决定运动，我们必须令导数 \(\partial S / \partial \varkappa,\allowbreak \partial S / \partial \gamma\) 等于某些新常数，通过适当选择坐标原点和时间原点，这些常数可以变为零。于是我们得到了含 \(\xi\) 的参数方程：
+\begin{equation*}\archiveformula{\begin{array}{r l} & {y = \frac{1}{\gamma} \varkappa_{y} \xi - \frac{e}{c \gamma} \int A_{y} \mathrm{d} \xi , \quad z = \frac{1}{\gamma} \varkappa_{z} \xi - \frac{e}{c \gamma} \int A_{z} \mathrm{d} \xi ,} \\ & {x = \frac{1}{2} \left(\frac{m^{2} c^{2} + \varkappa^{2}}{\gamma^{2}} - 1\right) \xi - \frac{e}{c \gamma^{2}} \int \pmb {\varkappa} \cdot \pmb {A} \mathrm{d} \xi + \frac{e^{2}}{2 \gamma^{2} c^{2}} \int \pmb {A}^{2} \mathrm{d} \xi , \quad c t = \xi + x.} \end{array}}\end{equation*}
+
+广义动量 \(P = p + \frac{e}{c} A\) 和能量 \(\mathcal{E}\) 可通过将作用量对坐标和时间微分求得；这样就给出：
+\begin{equation*}\archiveformula{p_{y} = \varkappa_{y} - \frac{e}{c} A_{y}, \quad p_{z} = \varkappa_{z} - \frac{e}{c} A_{z},}\end{equation*}
+\begin{equation*}\archiveformula{\begin{array}{r} p_{x} = - \frac{\gamma}{2} + \frac{m^{2} c^{2} + \varkappa^{2}}{2 \gamma} - \frac{e}{c \gamma} \pmb {\varkappa} \cdot \pmb {A} + \frac{e^{2}}{2 \gamma c^{2}} \pmb {A}^{2}; \\ \mathcal{E} = (\gamma + p_{x}) c. \end{array}}\end{equation*}
+
+如果我们对这些量做时间平均，周期函数 \(A(\xi)\) 中的一次项将变为零。假定参考系已经做了这样的选择，使得粒子在其中平均说来处于静止，即它的平均动量为零。则
+\begin{equation*}\archiveformula{\pmb {\varkappa} = 0, \quad \gamma^{2} = m^{2} c^{2} + \frac{e^{2}}{c^{2}} \overline{{{{\pmb {A}^{2}}}}}.}\end{equation*}
+
+决定运动的最后公式具有形式：
+\begin{equation*}\archiveformula{x = \frac{e^{2}}{2 \gamma^{2} c^{2}} \int(\pmb {A}^{2} - \overline{{{\pmb {A}^{2}}}}) \mathrm{d} \xi , y = - \frac{e}{c \gamma} \int A_{y} \mathrm{d} \xi , z = - \frac{e}{c \gamma} \int A_{z} \mathrm{d} \xi ,}\end{equation*}
+% Source PDF p. 141
+\begin{equation*}\archiveformula{c t = \xi + \frac{e^{2}}{2 \gamma^{2} c^{2}} \int(A^{2} - \overline{{A^{2}}}) \mathrm{d} \xi ;}\tag{3}\end{equation*}
+\begin{equation*}\archiveformula{p_{x} = \frac{e^{2}}{2 \gamma c^{2}} (\boldsymbol{A}^{2} - \overline{{\boldsymbol{A}^{2}}}), \quad p_{y} = - \frac{e}{c} A_{y}, \quad p_{z} = - \frac{e}{c} A_{z},}\end{equation*}
+\begin{equation*}\archiveformula{\mathcal{E} = c \gamma + \frac{e^{2}}{2 \gamma c} (\boldsymbol{A}^{2} - \overline{{\boldsymbol{A}^{2}}}).}\tag{4}\end{equation*}

@@ -1,0 +1,71 @@
+## 题面
+
+> [中文第 3 卷 · §100 · 第 7 题 · 原书 PDF 第 378 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch13-ex-s100-problems.tex) / [英文第 3 卷 · §100 · 第 7 题 · 原书 PDF 第 417 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch13-ex-s100-problems.tex)
+
+求六氟化铀分子 $\mathrm{UF}_6$ 的简正振动按点群不可约表示的分类。铀原子在正八面体中心，六个氟原子在八面体顶点，如图 43e 所示。
+
+![原书图 43](<../../../../ConvertedLatex(CN)/03Quantum Mechanics/images/p0379-0875.jpg>)
+
+## 解答
+
+### 解题思路
+
+把六个氟原子放在三条坐标轴的正负方向上，便可直接数出各类旋转和反射的固定原子。得到振动特征标后，取旋转及其反演伙伴的半和与半差来区分宇称。
+
+### 计算八面体构型的特征标
+
+点群为 $O_h$。取 $C_4$ 轴为坐标轴，$C_2$ 为绕同类轴的半转，$C_2'$ 为绕对棱中点连线的半转。$C_4$ 和 $C_2$ 均固定轴上的两个氟原子及中心的铀原子。$C_3$ 和 $C_2'$ 只固定中心原子。$iC_2$ 是坐标平面反射，固定平面内的四个氟原子及铀原子。$iC_2'$ 是对角镜面反射，固定两个氟原子及铀原子。
+
+对正旋转 $R$，记 $t=\operatorname{tr}R$。位移特征标为 $N_{\mathrm{fix}}(R)t$，平动和转动共贡献 $2t$。对 $iR$，平动和转动的特征标和为零，位移特征标直接给出振动特征标 $-N_{\mathrm{fix}}(iR)t$。
+
+| 量 | $1$ | $8C_3$ | $6C_4$ | $3C_2$ | $6C_2'$ |
+|---|---:|---:|---:|---:|---:|
+| $t$ | 3 | 0 | 1 | $-1$ | $-1$ |
+| $N_{\mathrm{fix}}(R)$ | 7 | 1 | 3 | 3 | 1 |
+| $N_{\mathrm{fix}}(iR)$ | 1 | 1 | 1 | 5 | 3 |
+| $\chi_{\mathrm{振}}(R)$ | 15 | 0 | 1 | $-1$ | 1 |
+| $\chi_{\mathrm{振}}(iR)$ | $-3$ | 0 | $-1$ | 5 | 3 |
+
+### 分解偶、奇宇称振动
+
+半和与半差分别为
+$$
+\chi_g=(6,0,0,2,2),\qquad \chi_u=(9,0,1,-3,-1).
+$$
+用立方旋转群的不可约特征标逐列相加，
+$$
+\begin{aligned}
+\chi_g
+&=(1,1,1,1,1)+(2,-1,0,2,0)+(3,0,-1,-1,1)
+=\chi_{A_1}+\chi_E+\chi_{F_2},\\
+\chi_u
+&=2(3,0,1,-1,-1)+(3,0,-1,-1,1)
+=2\chi_{F_1}+\chi_{F_2}.
+\end{aligned}
+$$
+故
+$$
+\Gamma_{\mathrm{振}}=A_{1g}\oplus E_g\oplus2F_{1u}\oplus F_{2g}\oplus F_{2u}.
+$$
+共有一个非简并模式、一个二重简并模式和四个三重简并模式，合计 $1+2+4\cdot3=15$ 个振动自由度，等于 $3\cdot7-6$。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The symmetry of the molecule is $O_h$ . The vibrations are $1A_{1g}, 1E_g, 2F_{1u}, 1F_{2g}, 1F_{2u}$ .
+
+[Illustration, English PDF p. 418]
+
+(d) [English PDF p. 418]
+
+[Illustration, English PDF p. 418]
+
+(1) [English PDF p. 418]
+
+(g)
+Fig. 43 [English PDF p. 418]
+
+[Source: Quantum Mechanics, §100, Problem 7, English PDF pp. 417–418.]
+
+---

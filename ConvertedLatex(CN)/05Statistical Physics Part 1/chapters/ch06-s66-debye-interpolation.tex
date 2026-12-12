@@ -1,0 +1,69 @@
+\setcounter{section}{65}\section{德拜内插公式}\label{sec:66}
+
+% Source PDF p. 192
+由此可见，在两种极限——低温和高温——的情形下，对固体的热力学量进行足够完全的计算是可能的。在中间的温度范围内，这样的计算是不可能的，因为在\eqref{eq:64.1}中对频率的求和在很大程度上依赖于给定物体的整个振动频谱分布的具体形式。
+
+由于这个缘故,如果建立一个统一的内插公式,能够给出热力学量在两种极限情形下的正确值,那是很有意义的.当然,关于求得这种公式的问题的解不是唯一的.但是,应该希望:以合理的方式建立起来的内插公式,至少能够定性地正确描述物体在整个中间温度范围内的行为.
+
+固体的热力学量在低温下的形式由振动频谱分布\eqref{eq:64.4}所决定. 在高温下的情况是所有 \(3N\nu\) 个振动都被激发. 因此为了建立所求的内插公式自然要从这样一个模型出发: 在这个模型中, 在振动频谱的整个范围内频率是按定律\eqref{eq:64.4}分布的(实际上它只对于低频是正确的), 并且振动频谱是从 \(\omega = 0\) 开始, 到某一有限频率 \(\omega = \omega_{m}\) 为止; 决定后者的条件是振动的总数等于应有的值 \(3N\nu\):
+\begin{equation*}\archiveformula{\frac{3 V}{2 \pi^{2} \bar{u}^{3}} \int_{0}^{\omega_{m}} \omega^{2} d \omega = \frac{V \omega_{m}^{3}}{2 \pi^{2} \bar{u}^{3}} = 3 N \nu ,}\end{equation*}
+由此得出
+\begin{equation*}\archiveformula{\omega_{m} = \bar{u} \left(\frac{6 \pi^{2} N \nu}{V}\right)^{1 / 3}.}\tag{66.1}\label{eq:66.1}\end{equation*}
+由此可见，在所考虑的模型中，频率分布由公式
+\begin{equation*}\archiveformula{9 N \nu \frac{\omega^{2} \mathrm{d} \omega}{\omega_{m}^{3}} \quad (\omega \leqslant \omega_{m})}\tag{66.2}\label{eq:66.2}\end{equation*}
+
+% Source PDF p. 193
+给出,它表示频率在间隔 \(d\omega\) 内的振动数目(我们已用 \(\omega_{m}\) 来表示 \(\bar{u}\) ).
+
+在\eqref{eq:64.1}中把求和变换为积分,我们现在得到:
+\begin{equation*}\archiveformula{F = N \varepsilon_{0} + T \frac{9 N \nu}{\omega_{m}^{3}} \int_{0}^{\omega_{m}} \omega^{2} \ln (1 - e^{- \hbar \omega / T}) d \omega .}\end{equation*}
+
+我们引入物体的所谓德拜温度或特征温度 \(\Theta\) ，其定义为：
+\begin{equation*}\archiveformula{\Theta = \hbar \omega_{m}}\tag{66.3}\label{eq:66.3}\end{equation*}
+
+(当然, \(\Theta\) 是物体密度的函数).于是
+\begin{equation*}\archiveformula{F = N \varepsilon_{0} + 9 N \nu T \left(\frac{T}{\Theta}\right)^{3} \int_{0}^{\Theta / T} z^{2} \ln (1 - e^{- z}) d z.}\tag{66.4}\label{eq:66.4}\end{equation*}
+
+对它进行分部积分,并引入德拜函数
+\begin{equation*}\archiveformula{D (x) = \frac{3}{x^{3}} \int_{0}^{x} \frac{z^{3} \mathrm{d} z}{\mathrm{e}^{z} - 1},}\tag{66.5}\label{eq:66.5}\end{equation*}
+
+可以把自由能的公式改写成形式
+\begin{equation*}\archiveformula{F = N \varepsilon_{0} + N \nu T \left[ 3 \ln (1 - e^{- \Theta / T}) - D \left(\frac{\Theta}{T}\right) \right].}\tag{66.6}\label{eq:66.6}\end{equation*}
+由此得到能量 \(E = F - T\frac{\partial F}{\partial T}\) 为
+\begin{equation*}\archiveformula{E = N \varepsilon_{0} + 3 N \nu T D \left(\frac{\Theta}{T}\right),}\tag{66.7}\label{eq:66.7}\end{equation*}
+
+热容为
+\begin{equation*}\archiveformula{C = 3 N \nu \left[ D \left(\frac{\Theta}{T}\right) - \frac{\Theta}{T} D^{\prime} \left(\frac{\Theta}{T}\right) \right].}\tag{66.8}\label{eq:66.8}\end{equation*}
+
+\hyperref[fig:8]{图8}给出了 \(\frac{C}{3N\nu}\) 对 \(\frac{T}{\Theta}\) 的依赖关系的曲线.
+
+\phantomsection\label{fig:8}\archiveimage{0.424}{p0193-0621.jpg}\archivecaption{\hyperref[fig:8]{图8}}
+
+公式\eqref{eq:66.6}—\eqref{eq:66.8}就是所求的固体各热力学量的内插公式(P. Debye, 1912).
+
+很容易看到:在两种极限情形下这些公式确实给出了正确的结果. 在 \(T \ll \Theta\) (低温)时德拜函数的宗量 \(\frac{\Theta}{T}\) 很大. 在一级近似下, 在德拜函数 \(D(x)\) 的定义 \eqref{eq:66.5} 中可以把积分上限 x 用 \(\infty\) 代替; 所得到的定积分等于 \(\frac{\pi^{4}}{15}\), 因此①
+% Source PDF p. 194
+\begin{equation*}\archiveformula{D (x) \approx \frac{\pi^{4}}{5 x^{3}} \quad (x \gg 1).}\end{equation*}
+
+把它代入\eqref{eq:66.8}，我们得到：
+\begin{equation*}\archiveformula{C = \frac{12 N \nu \pi^{4}}{5} \left(\frac{T}{\Theta}\right)^{3},}\tag{66.9}\label{eq:66.9}\end{equation*}
+
+这同\eqref{eq:64.9}是一致的. 而在高温 \((T \gg \Theta)\) 时德拜函数的宗量很小; 当 \(x \ll 1\) 时, 在一级近似下 \(D(x) \approx 1^{②}\), 因而从\eqref{eq:66.8}我们有: \(C = 3N\nu\), 又同以前所得的结果\eqref{eq:65.5}完全一致\footnote{在高温下,热容精确到展开的下一项为}.
+
+值得指出: 函数 \(D(x)\) 的实际变化进程表明: 热容在两种极限情形下的定律能够适用的判据是 T 和 \(\frac{\Theta}{4}\) 的相对大小: 当 \(T \gg \frac{\Theta}{4}\) 时热容可以认为是常数, 而 \(T \ll \frac{\Theta}{4}\) 时热容与 \(T^{3}\) 成正比\footnote{举例来说,一些物质从热容数据所得到的 \(\Theta\) 值为: Pb 90K, Ag 210K, Al 400K, KBr 180K, NaCl 280K; 特别大的是金刚石的 \(\Theta\): 大约 2000K.}.
+
+根据德拜公式, 热容是比值 \(\frac{\Theta}{T}\) 的某个普适函数. 换句话说, 根据这个公式, 处于所谓“对应态”(即具有相同的 \(\frac{\Theta}{T}\) ) 中的不同物体的热容应该是相同的.
+
+德拜公式只对一些具有简单晶格的固体包括大多数元素和一些简单化合物如卤素盐类固体,才(在对内插公式所能要求的精确程度内)很好地表达了热容随温度变化的进程.对于结构很复杂的物体,实际上它是不适用的;这是很自然的,因为这些物体的振动谱非常复杂.
+
+\archivenote{① 用积分 \(\int_0^\infty -\int_x^\infty\) 代替 \(\int_0^x\) ，在第二个积分的被积式中把 \((\mathrm{e}^x -1)^{-1}\) 按 \(\mathbf{e}^{-x}\) 的幂次展开并逐项进行积分，我们求出：当 \(x\gg 1\) 时，}
+
+\archivenote{因此，在正文中所引用的值，除了未考虑指数小的项以外，是正确的。}
+
+\archivenote{\(D(x) = \frac{\pi^4}{5x^3} - 3e^{-x}\left[1 + O\left(\frac{1}{x}\right)\right].\)}
+
+\archivenote{② 当 \(x \ll 1\) 时，把被积式按 \(x\) 的幂次直接展开并逐项积分，就得出}
+
+\archivenote{\(D(x) = 1 - \frac{3}{8} x + \frac{1}{20} x^2 - \cdots.\)}
+
+\archivenote{\(C = 3N\nu \left[1 - \frac{1}{20}\left(\frac{\Theta}{T}\right)^{2}\right].\)}

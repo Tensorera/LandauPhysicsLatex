@@ -1,0 +1,113 @@
+## 题面
+
+> [中文第 9 卷 · §4 · 第 1 题 · 原书 PDF 第 28 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch01-ex-s04-problems.tex) / [英文第 9 卷 · §4 · 第 1 题 · 原书 PDF 第 28 页 · TeX](../../../../ConvertedLatex%28EN%29/09Statistical%20Physics%20Part%202/chapters/ch01-ex-s04-problems.tex)
+
+费米液体的相互作用函数为 $F=F_0+F_1\cos\vartheta$，其中 $\vartheta$ 是费米面上两个准粒子动量方向之间的夹角。求非轴对称零声波的传播速度。
+
+## 解答
+
+### 解题思路
+
+以传播方向为极轴，把费米面形变按方位角展开。$F_1\cos\vartheta$ 中依赖方位角差的部分只耦合 $m=\pm1$ 的非轴对称分量，因此可以先做方位角积分，再用剩下的极角积分确定波速。
+
+### 投影到非轴对称分量
+
+令波矢为 $q\hat{\boldsymbol z}$，$v_{\mathrm F}=p_{\mathrm F}/m^*$ 为费米速度，$s=\omega/(qv_{\mathrm F})$ 为无量纲相速度。以 $\nu(\theta,\varphi)$ 表示费米面形变的角分布，无碰撞零声方程为
+
+$$
+(s-\cos\theta)\nu(\theta,\varphi)
+=\cos\theta\int\frac{\mathrm d\Omega'}{4\pi}\,
+F(\vartheta)\nu(\theta',\varphi'),
+\qquad
+\mathrm d\Omega'=\sin\theta'\,\mathrm d\theta'\,\mathrm d\varphi'.
+$$
+
+这里 $\theta,\theta'$ 分别是两个动量方向与波矢的夹角，满足
+
+$$
+\cos\vartheta=\cos\theta\cos\theta'
++\sin\theta\sin\theta'\cos(\varphi-\varphi').
+$$
+
+取 $\nu=f(\theta)e^{i\varphi}$。$F_0$ 和 $F_1\cos\theta\cos\theta'$ 对 $\varphi'$ 的积分都为零，而
+
+$$
+\int_0^{2\pi}\cos(\varphi-\varphi')e^{i\varphi'}\,\mathrm d\varphi'
+=\pi e^{i\varphi}.
+$$
+
+因此
+
+$$
+(s-\cos\theta)f(\theta)
+=\frac{F_1}{4}\cos\theta\sin\theta
+\int_0^\pi\sin^2\theta'\,f(\theta')\,\mathrm d\theta'.
+$$
+
+对 $m=-1$，方位角积分给出 $\pi e^{-i\varphi}$，所以得到相同的极角方程和波速。英文材料展开 $F$ 时出现的 $\pm$ 与题给的 $+F_1\cos\vartheta$ 不一致。$m=\pm1$ 表示两个方位角谐波，相互作用项的符号仍由 $F_1$ 决定。
+
+### 求传播速度与存在条件
+
+取沿波矢正向传播的无阻尼模，要求 $s>1$，使波速超过准粒子沿传播方向的最大速度。上式右端的积分与 $\theta$ 无关，故非平凡解有
+
+$$
+f(\theta)=C\frac{\sin\theta\cos\theta}{s-\cos\theta},
+\qquad C\ne0.
+$$
+
+代回并约去 $C$，令 $x=\cos\theta$，得到
+
+$$
+\frac{4}{F_1}
+=I(s)
+=\int_{-1}^{1}\frac{x(1-x^2)}{s-x}\,\mathrm dx
+=2s^2-\frac43+s(1-s^2)\ln\frac{s+1}{s-1}.
+$$
+
+最后一步可将被积式拆成 $x^2+sx+s^2-1+s(1-s^2)/(s-x)$ 后逐项积分。把 $x$ 与 $-x$ 的贡献合并，还可写成
+
+$$
+I(s)=\int_0^1\frac{2x^2(1-x^2)}{s^2-x^2}\,\mathrm dx.
+$$
+
+这个式子表明 $I(s)$ 在 $s>1$ 严格递减，且 $I(1^+)=\int_0^1 2x^2\,\mathrm dx=2/3$，$I(\infty)=0$。因此，当且仅当 $F_1>6$ 时，存在唯一的 $s>1$ 满足上述方程，传播速度为
+
+$$
+\boxed{v_{\mathrm{ph}}=s\,v_{\mathrm F}}.
+$$
+
+$F_1=6$ 对应准粒子连续谱的边缘 $s=1$。零压液态 $^3\mathrm{He}$ 的给定估值 $F_1=6.3$ 略高于这一阈值。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. When
+
+$$
+F = F _ {0} \pm F _ {1} [ \cos \theta \cos \theta^ {\prime} + \sin \theta \sin \theta^ {\prime} \cos (\phi^ {\prime} - \phi) ],
+$$
+
+there can exist solutions with $\nu \circ e^{\pm i\phi}$ : putting $\nu = f(\theta)e^{i\phi}$ , substituting in (4.12) and integrating over $\phi'$ , we obtain
+
+$$
+(s - \cos \theta) f = \frac {1}{4} F _ {1} \cos \theta \sin \theta \int_ {0} ^ {\pi} \sin^ {2} \theta^ {\prime} f (\theta^ {\prime}) d \theta^ {\prime}.
+$$
+
+Hence
+
+$$
+\nu = \text { constant } \times \frac {\sin \theta \cos \theta}{s - \cos \theta} e ^ {i \phi}.
+$$
+
+Substituting this expression back into the equation, we get
+
+$$
+\int_ {0} ^ {\pi} \frac {\sin^ {3} \theta \cos \theta}{s - \cos \theta} d \theta = 4 / F _ {1},
+$$
+
+which gives the dependence of the velocity of propagation on $F_{1}$ . The integral on the left is a monotonically decreasing function of $s$ . Its greatest value therefore occurs when $s = 1$ . Calculating the integral for $s = 1$ , we find that an asymmetric wave of the type considered can be propagated if $F_{1} > 6$ .
+
+$^{\dagger}$ For liquid He $^{3}$ , $F_{0}$ and $F_{1}$ can be calculated from the known values of $m^{*}$ and $u^{2}$ by means of (2.12) and (2.17): $F_{0} = 10.8$ , $F_{1} = 6.3$ (at zero pressure).
+
+---

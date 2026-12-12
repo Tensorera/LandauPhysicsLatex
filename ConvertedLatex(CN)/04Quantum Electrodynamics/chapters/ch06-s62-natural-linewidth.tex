@@ -1,0 +1,87 @@
+\setcounter{section}{61}\section{谱线的自然宽度}\label{sec:62}
+
+% Source PDF p. 257
+迄今为止, 我们在研究光的辐射和散射时, 都将系统 (例如, 原子) 的所有能级看成是严格离散的. 但事实上激发能级由于发射而有一定的衰变概率, 所以其寿命是有限的. 按照量子力学的一般原理, 可以得出结论: 能级是准离散的, 具有某种有限 (当然是很小的) 的宽度 (参见第三卷 §134), 可写成 \(E - \mathrm{i}\Gamma / 2\) 的形式, \(\Gamma(\Gamma = \Gamma / \hbar)\) 为单位时间内该状态所有可能的“衰变”过程的总概率.
+
+我们来研究这个情形是如何影响辐射过程的 (V. Weisskopf, E. Wigner, 1930). 显然, 由于能级有一定的宽度, 因而发出的光不是严格单色的, 其频率是有一定范围的 \(\Delta \omega \sim \Gamma (= \Gamma / \hbar)\). 这时, 由于辐射系统初态的寿命是有限的, 自然就提出寻求发射给定频率光子的总概率的问题, 而不是单位时间内的发射概率, 首先, 我们对原子从某个激发能级
+\begin{equation*}\archiveformula{E_{1} - \frac{\mathrm{i}}{2} \Gamma_{1}}\end{equation*}
+
+到基态能级 \(E_{2}\) 的跃迁计算这个总概率. 基态能级 \(E_{2}\) 的寿命为无限大, 因此是严格离散的.
+
+设 \(\Psi\) 为原子和光子场的波函数, \(\widehat{H} = \widehat{H}^{(0)} + \widehat{V}\) 为这个系统的哈密顿算符, 而 \(\widehat{V}\) 为原子和光子场的相互作用算符. 我们来求解薛定谔方程:
+\begin{equation*}\archiveformula{\mathrm{i} \frac{\partial \Psi}{\partial t} = \left(\widehat {H}^{(0)} + \widehat {V}\right) \Psi}\tag{62.1}\label{eq:62.1}\end{equation*}
+
+写成按系统非微扰态波函数的展开的形式:
+\begin{equation*}\archiveformula{\Psi = \sum_{\nu} a_{\nu} (t) \varPsi_{\nu}^{(0)} = \sum_{\nu} a_{\nu} (t) \mathrm{e}^{- \mathrm{i} \mathcal{E}_{\nu} t} \psi_{\nu}^{(0)}.}\tag{62.2}\label{eq:62.2}\end{equation*}
+
+\archivenote{① 当然, 振动波函数的对称性质和振动势能的具体形式无关, 特别是和第三卷 §101 中有关振动为谐振动的假设无关.}
+
+% Source PDF p. 258
+对系数 \(a_{\nu}(t)\) ，我们得到如下方程组：
+\begin{equation*}\archiveformula{\mathrm{i} \frac{\partial a_{\nu}}{\partial t} = \sum_{\nu^{\prime}} \langle \nu | V | \nu^{\prime} \rangle a_{\nu^{\prime}} \exp \left\{\mathrm{i} \left(\mathcal{E}_{\nu} - \mathcal{E}_{\nu^{\prime}}\right) t \right\}.}\tag{62.3}\label{eq:62.3}\end{equation*}
+
+设 \(|\nu\rangle\) 为具有能量 \(E_{\nu}=E_{2}+\omega\) 的态, 在这个态中, 原子处于基态能级 \(E_{2}\), 且有一个确定频率 \(\omega\) 的光量子; 这个态我们用 \(|\omega2\rangle\) 表示. 在初始时刻, 系统处于 \(|1\rangle\) 态, 这个态是原子被激发到能级 \(E_{1}\), 且没有光子. 也就是说, 在 \(t=0\) 时我们必定有
+\begin{equation*}\archiveformula{a_{1} = 1, \quad a_{\nu^{\prime}} = 0   \text{\text{对}}   | \nu^{\prime} \rangle \neq | 1 \rangle .}\tag{62.4}\label{eq:62.4}\end{equation*}
+
+方程 \eqref{eq:62.3} 在此初始条件下的解 (波函数经适当的归一化) 给出 \(t\) 时刻原子产生跃迁 \(1 \to 2\) 并发射一个在频率间隔 \(\mathrm{d}\omega\) 内光子的概率:
+\begin{equation*}\archiveformula{\left| a_{\omega 2} (t) \right|^{2} \mathrm{d} \omega .}\end{equation*}
+
+我们感兴趣的是 \(t \to \infty\) 时的极限:
+\begin{equation*}\archiveformula{\mathrm{d} w = | a_{\omega 2} (\infty) |^{2} \mathrm{d} \omega .}\tag{62.5}\label{eq:62.5}\end{equation*}
+为使问题更为明确, 我们回顾一下: 在一级近似中求跃迁 \(1 \to 2\) 在单位时间内的通常发射概率 (忽略能级宽度) 时, 必须把方程 \eqref{eq:62.3} 右端所有的 \(a_{\nu'}(t)\) 换成 \eqref{eq:62.4} 的值, 然后将这样得到的解对大的 \(t\) 值进行检验 (比较第三卷 §42). 现在, 我们可以更准确地阐明这个方法: 它所涉及的时间比激发能级的寿命短; 而所谓大的 \(t\) 是指比时间 \(1 / (E_1 - E_2)\) 大, 但仍比 \(1 / \Gamma_1\) 小.
+
+在现在的情形下, 所考虑的时间可以和 \(1 / \Gamma_{1}\) 相近, 函数 \(a_{1}(t)\) 按如下规律随时间衰减:
+\begin{equation*}\archiveformula{a_{1} (t) = \mathrm{e}^{- \Gamma_{1} t / 2}.}\tag{62.6}\label{eq:62.6}\end{equation*}
+
+但是, 对于原子发射产生的态 \(|\nu'\rangle\), 函数 \(a_{\nu'}(t)\) 随时间递增. 如果从给定能级 \(E_1\) 不但能跃迁到能级 \(E_2\), 还能够跃迁到原子的各个不同能级, 那么将有很多递增函数 \(a_{\nu'}(t)\), 其中每一个都对应着一个态, 在这个态原子处于一定能级且有一个适当能量的光子. 然而, 在方程 \eqref{eq:62.3} 的右边仍只保留了一项 \((|\nu' \rangle = 1\) 项). 实际上, 非零矩阵元仅存在于这样的跃迁中: 其中有相同能量的光子数目改变 1. 因此, 若各个态包含能量不同的光子, 矩阵元必定等于零.
+
+这样, 对于 \(a_{\omega 2}(t)\), 我们有方程:
+\begin{equation*}\archiveformula{\mathrm{i} \frac{\mathrm{d} a_{\omega 2}}{\mathrm{d} t} = \langle \omega 2 | V | 1 \rangle \mathrm{e}^{\mathrm{i} (E_{2} + \omega - E_{1}) t} a_{1} = \langle \omega 2 | V | 1 \rangle \exp \left\{\mathrm{i} (\omega - \omega_{12}) t - \frac{\Gamma_{1}}{2} t \right\},}\tag{62.7}\label{eq:62.7}\end{equation*}
+% Source PDF p. 259
+其中 \(\omega_{12} = E_1 - E_2\) 。在 \(a_{\omega 2}(0) = 0\) 的初条件下积分，求得
+\begin{equation*}\archiveformula{a_{\omega 2} = \langle \omega 2 | V | 1 \rangle \frac{1 - \exp \{\mathrm{i} (\omega - \omega_{12}) t - \Gamma_{1} t / 2 \}}{\omega - \omega_{12} + \mathrm{i} \Gamma_{1} / 2}.}\tag{62.8}\label{eq:62.8}\end{equation*}
+
+因此概率 \(\mathrm{d}w\) \eqref{eq:62.5} 为:
+\begin{equation*}\archiveformula{\mathrm{d} w = | \langle \omega 2 | V | 1 \rangle |^{2} \frac{\mathrm{d} \omega}{(\omega - \omega_{12})^{2} + \Gamma_{1}^{2} / 4}.}\end{equation*}
+
+由于宽度 \(\Gamma_{1} \ll \omega_{12}\), 所以在因子 \(|\langle \omega 2|V|1\rangle^{2}\) 中可取 \(\omega = \omega_{12}\). 于是, 量 \(2\pi |\langle \omega 2|V|1\rangle^{2}\) 为发射频率为 \(\omega_{12}\) 的光子的通常概率 (单位时间内), 所发射的光子除频率外还有其它特征量, 如运动方向与极化, 为简洁计, 我们尚未提及这些量. 我们看到, 概率对这些特征量的依赖关系完全由因子 \(|\langle \omega 2|V|1\rangle^{2}\) 决定. 因此, 允许能级有宽度并不影响辐射的极化性质或角分布.
+
+对光子的极化与运动方向求和
+\begin{equation*}\archiveformula{\Gamma_{1 \rightarrow 2} = 2 \pi \sum | \langle \omega 2 | V | 1 \rangle |^{2},}\tag{62.9}\label{eq:62.9}\end{equation*}
+
+得到通常的总发射概率. 这也是能级 \(E_{1}\) 中由跃迁 \(1 \to 2\) 引起的宽度部分 (能级分宽度), 它和总宽度 \(\Gamma_{1}\) 不同, 总宽度 \(\Gamma_{1}\) 是由该准稳态所有可能的“衰变”方式的贡献而产生的①.
+
+对概率 \(\mathrm{d}w\) 进行类似的求和, 我们得到如下发射光频率分布的最后表示式:
+\begin{equation*}\archiveformula{\mathrm{d} w = w_{t} \frac{\Gamma_{1}}{2 \pi} \frac{\mathrm{d} \omega}{(\omega_{12} - \omega)^{2} + \Gamma_{1}^{2} / 4},}\tag{62.10}\label{eq:62.10}\end{equation*}
+其中 \(w_{t} = \Gamma_{1\rightarrow 2} / \Gamma_{1}\) 为跃迁 \(1\to 2\) 的总相对概率. 这是一种色散型分布.\eqref{eq:62.10}式所描写的谱线形状是孤立不动的原子所固有的, 称为自然形状②.
+
+现在设原子的能级 \(E_{2}\) 也是一个有有限宽度 \(\Gamma_{2}\) 的激发态能级. 为简单起见, 我们假设这个宽度是由于原子跃迁到基态 \(E_{0}\) 并发射一个光子而产生的 (最后结果 \eqref{eq:62.12} 将和此假设无关). 这时态 1 的衰变过程可以看成在 \hyperref[sec:59]{\S~59} 中研究过的双光子发射过程. 这个过程的矩阵元 (暂不考虑态 2 寿命有限) 由如下公式给出:
+\begin{equation*}\archiveformula{\langle \omega \omega^{\prime} 0 | V^{(2)} | 1 \rangle = \frac{\langle \omega \omega^{\prime} 0 | V | \omega 2 \rangle \langle \omega 2 | V | 1 \rangle}{E_{0} - E_{2} + \omega^{\prime} + \mathrm{i} 0}}\tag{62.11}\label{eq:62.11}\end{equation*}
+
+① 当然, 公式 \eqref{eq:62.6}, \eqref{eq:62.9} 还可通过对 \(a_1(t)\) 求解类似于 \eqref{eq:62.7} 的方程得出.
+
+我们看到, 跃迁到连续谱的态 (产生一个有限的能级宽度) 不一定有光子发射. 高激发 (X 射线) 能级在衰变时可以发射一个电子并形成一个处于基态的正离子 (俄歇效应).
+
+② 它不同于原子与其它原子相互作用所引起的增宽(碰撞增宽),或者由辐射源中原子的不同速度所引起的增宽(多普勒增宽).
+
+% Source PDF p. 260
+公式 \eqref{eq:59.2} 中的态 2 变为态 0, 在对 \(n\) 的求和中只剩下和态 2 的原子所对应的项, 当 \(\omega'\) 接近 \(E_2 - E_0\) 时由于共振, 这一项变得很大. 现在如果考虑到态 2 的寿命有限, 只需在 \eqref{eq:62.11} 中进行代换 \(E_2 \to E_2 - \mathrm{i}\Gamma_2 / 2\) 即可, 这就给出
+\begin{equation*}\archiveformula{\langle \omega \omega^{\prime} 0 | V^{(2)} 1 | \rangle = \frac{\langle \omega \omega^{\prime} 0 | V | \omega 2 \rangle \langle \omega 2 | V | 1 \rangle}{E_{0} - E_{2} + \omega^{\prime} + \mathrm{i} \Gamma_{2} / 2}.}\end{equation*}
+
+将此矩阵元值代入 \(a_{\omega \omega^{\prime}2}(t)\) 的方程(该方程和\eqref{eq:62.7}的差别只是符号不同)，经过和\eqref{eq:62.8}完全类似的推导，我们得到：
+\begin{equation*}\archiveformula{a_{\omega \omega^{\prime} 0} (\infty) = \frac{\langle \omega \omega^{\prime} 0 | V | \omega 2 \rangle \langle \omega 2 | V | 1 \rangle}{(\omega^{\prime} - \omega_{20} + \mathrm{i} \Gamma_{2} / 2) (\omega + \omega^{\prime} - \omega_{10} + \mathrm{i} \Gamma_{1} / 2)}.}\end{equation*}
+
+发射 \(\omega\) 与 \(\omega'\) 光子的概率为
+\begin{equation*}\archiveformula{\begin{array}{r l}&{\mathrm{d} w = | a_{\omega \omega^{\prime} 0} (\infty) |^{2} \mathrm{d} \omega \mathrm{d} \omega^{\prime}}\\&{\quad = \frac{\Gamma_{1 \rightarrow 2}}{2 \pi} \frac{\Gamma_{2 \rightarrow 0}}{2 \pi} \frac{\mathrm{d} \omega \mathrm{d} \omega^{\prime}}{[ (\omega^{\prime} - \omega_{20})^{2} + \Gamma_{2}^{2} / 4 ] [ (\omega + \omega^{\prime} - \omega_{10})^{2} + \Gamma_{1}^{2} / 4 ]}.}\end{array}}\tag{62.12}\label{eq:62.12}\end{equation*}
+
+此式当 \(\omega^{\prime}\approx \omega_{20}\) 与 \(\omega \approx \omega_{12}\) 时有尖锐的峰值，这也是应该期待的
+
+和跃迁 \(1 \to 2\) 对应的谱线形状可以由 \eqref{eq:62.12} 式对 \(\mathrm{d}\omega'\) 积分得到 (积分区域可以扩展为从 \(-\infty\) 到 \(+\infty\) ). 如果利用复变量 \(\omega'\) 在复平面上半部的无限大半圆封闭积分路径, 则积分的计算变得非常简单, 其结果由被积函数在极点
+\begin{equation*}\archiveformula{\omega^{\prime} = \omega_{20} + \frac{\mathrm{i} \varGamma_{2}}{2} \text{\text{和}} \omega^{\prime} = \omega_{10} - \omega + \frac{\mathrm{i} \varGamma_{1}}{2}}\end{equation*}
+的留数之和决定. 结果为
+\begin{equation*}\archiveformula{\mathrm{d} w = w_{t} \frac{\Gamma_{1} + \Gamma_{2}}{2 \pi} \frac{\mathrm{d} \omega}{(\omega - \omega_{12})^{2} + (\Gamma_{1} + \Gamma_{2})^{2} / 4},}\tag{62.13}\label{eq:62.13}\end{equation*}
+其中 \(w_{t} = \Gamma_{1\to 2}\Gamma_{2\to 0} / \Gamma_{1}\Gamma_{2}\) 为二重跃迁 \(1\to 2\to 0\) 的总概率\footnote{在更复杂的情形下, \(w_{t}\) 为从跃迁 \(1\to2\) 开始并在能级0上结束的所有级联跃迁的总概率.}.
+
+谱线形状 \eqref{eq:62.13} 和 \eqref{eq:62.10} 的区别只是作了一个代换 \(\Gamma_{1} \rightarrow \Gamma_{1} + \Gamma_{2}\): 谱线宽度等于初态和终态宽度之和.
+
+一般来说, 谱线宽度不等于跃迁 \(1 \to 2\) 本身的概率 \(\Gamma_{1 \to 2}\), 也就是说, 它并不与谱线强度成正比 (如在经典理论中那样). 由于 \(\Gamma_{1} + \Gamma_{2} > \Gamma_{1 \to 2}\), 因此, 谱线可以有较大的宽度, 而强度相对较小.

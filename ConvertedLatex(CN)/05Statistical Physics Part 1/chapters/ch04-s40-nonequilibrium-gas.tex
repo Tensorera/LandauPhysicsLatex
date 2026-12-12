@@ -1,0 +1,48 @@
+\setcounter{section}{39}\section{非平衡的理想气体}\label{sec:40}
+
+% Source PDF p. 117
+玻尔兹曼分布还可以用另一种完全不同的方法推导出来,即把整个气体看作为一个闭合系统而从它所有的熵应为极大值的条件推导出来.这种推导具有极为重要的独特意义,因为它所依据的方法使我们能够把处于任何非平衡宏观状态的气体的熵计算出来.
+
+理想气体的任何宏观状态可以用下述方式来表征. 我们把气体中单个粒子的全部量子态分成许多组, 每一组包含许多邻近的状态 (例如能量相近的状态), 并且每组中的状态数和处于这些状态中的粒子数都非常大. 我们把这些状态组用号码 \(j = 1,2,\dots\) 来进行编号, 设 \(G_{j}\) 是第 \(j\) 组中的状态数, \(N_{j}\) 是在这些状态中的粒子数. 于是, 数 \(N_{j}\) 的集合完全表征了气体的宏观状态.
+
+计算气体的熵的问题归结为确定该宏观状态的统计权重 \(\Delta\Gamma\) 的问题,也就是确定这个宏观状态可能以多少种微观方式来实现的问题.把 \(N_{j}\) 个粒子所组成的每一组看成是一个独立系统,并用 \(\Delta\Gamma_{j}\) 来代表它的统计权重,我们就可以写出:
+\begin{equation*}\archiveformula{\Delta \Gamma = \prod_{j} \Delta \Gamma_{j}.}\tag{40.1}\label{eq:40.1}\end{equation*}
+由此可见，问题归结为计算 \(\Delta\Gamma_{j}\)
+
+在玻尔兹曼统计中,所有量子态的平均占有数比1小得多.这就意味着:粒子数 \(N_{j}\) 应当比状态数 \(G_{j}\) 小得多 \((N_{j}\ll G_{j})\),但是它本身当然还是很大的.在\hyperref[sec:37]{\S~37}中已经阐明,由于平均占有数很小,可以认为所有的粒子彼此完全独立地分布在各个不同的状态中.把 \(N_{j}\) 个粒子中的每一个粒子都放到 \(G_{j}\) 个状态中的任何一个状态中去,我们总共得到 \(G_{j}^{N_{j}}\) 种可能的分布,但是其中有许多种分布是等同的,区别仅仅在于粒子的不同排列(所有的粒子都是等同的). \(N_{j}\) 个粒子的排列数目是 \(N_{j}!\),因此, \(N_{j}\) 个粒子在 \(G_{j}\) 个状态中分布的统计权重等于
+% Source PDF p. 118
+\begin{equation*}\archiveformula{\Delta \Gamma_{j} = \frac{G_{j}^{N_{j}}}{N_{j} !}.}\tag{40.2}\label{eq:40.2}\end{equation*}
+
+取统计权重的对数,就算出气体的熵:
+\begin{equation*}\archiveformula{S = \ln \Delta \Gamma = \sum_{j} \ln \Delta \Gamma_{j}.}\end{equation*}
+
+把\eqref{eq:40.2}代入,我们有:
+\begin{equation*}\archiveformula{S = \sum_{j} (N_{j} \ln G_{j} - \ln N_{j}!).}\end{equation*}
+
+注意到 \(N_{j}\) 这些数都很大, 对 \(\ln N_{j}!\) 可以运用近似公式\footnote{当 N 很大时, 可以近似地用积分 \(\int_{0}^{N}\ln x dx\) 代替和式 \(\ln N! = \ln 1 + \ln 2 + \cdots + \ln N\), 由此得到 \eqref{eq:40.3}.}
+\begin{equation*}\archiveformula{\ln N! \approx N \ln \left(\frac{N}{e}\right)}\tag{40.3}\label{eq:40.3}\end{equation*}
+
+得到
+\begin{equation*}\archiveformula{S = \sum_{j} N_{j} \ln \frac{\mathrm{e} G_{j}}{N_{j}}}\tag{40.4}\label{eq:40.4}\end{equation*}
+
+这个公式确定了处于任意宏观状态(由 \(N_{j}\) 这些数的集合来确定)的理想气体的熵, 因而也就解决了上面所提出的问题. 我们用 \(\bar{n}_{j}\) 来代表第 \(j\) 组中每个量子态中的平均粒子数: \(\bar{n}_{j} = \frac{N_{j}}{G_{j}}\), 就可以把\eqref{eq:40.4}式改写为
+\begin{equation*}\archiveformula{S = \sum_{j} G_{j} \bar{n}_{j} \ln \frac{\mathrm{e}}{\bar{n}_{j}}.}\tag{40.5}\label{eq:40.5}\end{equation*}
+
+如果粒子的运动是准经典的,则在这个公式中可以变换到粒子在相空间内的分布.我们把粒子的相空间分成许多个区域 \(\Delta p^{(j)}\Delta q^{(j)}\),每一个区域都很小,但是仍旧包含着很多粒子.“包含”在这些区域中的量子态的数目等于
+\begin{equation*}\archiveformula{G_{j} = \frac{\Delta p^{(j)} \Delta q^{(j)}}{(2 \pi \hbar)^{r}} = \Delta \tau^{(j)}}\tag{40.6}\label{eq:40.6}\end{equation*}
+
+(r 是粒子的自由度数目), 而在这些状态中的粒子数可以写成形式 \(N_{j} = n(p, q) \Delta \tau^{(j)}\), 其中 \(n(p, q)\) 是粒子在相空间中的分布密度. 我们把这些表达式代入 \eqref{eq:40.5}, 注意到 \(\Delta \tau^{(j)}\) 这些区域都很小而它们的数目很大, 我们就可以把对 \(j\) 的求和用遍及粒子的整个相空间的积分来代替:
+\begin{equation*}\archiveformula{S = \int n \ln \frac{e}{n} d \tau .}\tag{40.7}\label{eq:40.7}\end{equation*}
+
+在平衡状态,熵应该具有极大值(在应用于理想气体时,这个论断有时称为玻尔兹曼 H 定理). 我们来表明: 从这个要求出发怎样来求出气体粒子在统计平衡状态的分布函数. 问题在于寻求这样的 \(\bar{n}_{j}\) 值: 在这种 \(\bar{n}_{j}\) 值下, 和式 \eqref{eq:40.5} 具有在
+% Source PDF p. 119
+\begin{equation*}\archiveformula{\begin{array}{r l} \sum_{j} N_{j} & = \sum_{j} G_{j} \bar{n}_{j} = N, \\ \sum_{j} \varepsilon_{j} N_{j} & = \sum_{j} \varepsilon_{j} G_{j} \bar{n}_{j} = E \end{array}}\end{equation*}
+
+这两个附加条件下所可能的极大值, 这两个附加条件表示粒子总数 N 和气体的总能量 E 都是常数. 根据熟知的拉格朗日不定乘子法, 我们应该令如下导数等于零:
+\begin{equation*}\archiveformula{\frac{\partial}{\partial \bar{n}_{j}} (S + \alpha N + \beta E) = 0,}\tag{40.8}\label{eq:40.8}\end{equation*}
+式中 \(\alpha, \beta\) 是常数. 进行微分后我们求得
+\begin{equation*}\archiveformula{G_{j} (- \ln \bar{n}_{j} + \alpha + \beta \varepsilon_{j}) = 0,}\end{equation*}
+由此得出 \(\ln \bar{n}_j = \alpha +\beta \varepsilon_j\) ，即
+\begin{equation*}\archiveformula{\overline{{{n}}}_{j} = \mathrm{e}^{\alpha + \beta \varepsilon_{j}}.}\end{equation*}
+
+这不是别的,而就是我们熟知的玻尔兹曼分布,并且常数 \(\alpha\) 和 \(\beta\) 通过关系式 \(\alpha = \frac{\mu}{T}\) 和 \(\beta = -\frac{1}{T}\) ①同 T 和 \(\mu\) 联系着.

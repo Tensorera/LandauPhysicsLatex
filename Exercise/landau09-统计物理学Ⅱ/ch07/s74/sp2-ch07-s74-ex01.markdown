@@ -1,0 +1,67 @@
+## 题面
+
+> [中文第 9 卷 · §74 · 第 1 题 · 原书 PDF 第 304 页 · TeX](../../../../ConvertedLatex%28CN%29/09Statistical%20Physics%20Part%202/chapters/ch07-ex-s74-problems.tex)
+
+求易磁化面型（$K<0$）单轴反铁磁体中自旋波量子的能谱。
+
+## 解答
+
+### 解题思路
+
+把平衡反铁磁矢量取在易磁化面内，再分别考察面内转动和向面外倾斜。两种扰动的交换回复力相同，但只有面外扰动增加各向异性能，因此可用同一组线性运动方程求出两条支。
+
+### 线性方程与两种偏振
+
+取晶体对称轴为 $z$ 轴，平衡反铁磁矢量为 $\boldsymbol L_0=L\boldsymbol e_x$。记其小偏离为 $\boldsymbol l$，总磁化强度的小偏离为 $\boldsymbol m$。在线性阶，二者均垂直于 $\boldsymbol L_0$。各向异性能密度的二次项为
+
+$$
+U_{\rm an}=\frac{|K|}{2}l_z^2.
+$$
+
+因此它对反铁磁矢量的有效场贡献为 $-|K|l_z\boldsymbol e_z$。令 $\boldsymbol n=\boldsymbol k/k$，交换梯度项贡献为 $-\alpha(\boldsymbol n)k^2\boldsymbol l$。再以 $A>0$ 表示均匀横向磁能密度 $\tfrac12 A\boldsymbol m^2$ 的系数，即在 $\boldsymbol m$ 为物理磁化强度的归一化下，$A$ 为横向磁化率的倒数。设 $\gamma$ 为旋磁比，平面波按 $e^{i(\boldsymbol k\cdot\boldsymbol r-\omega t)}$ 变化。在线性长波近似下，两组耦合方程为
+
+$$
+\begin{aligned}
+-i\omega\boldsymbol l
+&=-\gamma LA(\boldsymbol m\times\boldsymbol e_x),\\
+-i\omega\boldsymbol m
+&=-\gamma L\alpha(\boldsymbol n)k^2(\boldsymbol l\times\boldsymbol e_x)
+-\gamma L|K|l_z\boldsymbol e_y .
+\end{aligned}
+$$
+
+第一式表明 $l_y$ 与 $m_z$ 耦合，$l_z$ 与 $m_y$ 耦合。将第二式的相应分量代回第一式，得到
+
+$$
+\begin{aligned}
+\omega^2l_y&=\gamma^2L^2A\,\alpha(\boldsymbol n)k^2l_y,\\
+\omega^2l_z&=\gamma^2L^2A\,[\alpha(\boldsymbol n)k^2+|K|]l_z.
+\end{aligned}
+$$
+
+所以两种偏振的自旋波量子能量分别为
+
+$$
+\begin{aligned}
+\varepsilon_y(\boldsymbol k)&=\hbar|\gamma|L
+\sqrt{A\,\alpha(\boldsymbol n)k^2},\\
+\varepsilon_z(\boldsymbol k)&=\hbar|\gamma|L
+\sqrt{A\,[\alpha(\boldsymbol n)k^2+|K|]}.
+\end{aligned}
+$$
+
+面内偏振保持式 (74.13) 的线性色散，因为均匀转动 $\boldsymbol L_0$ 在易磁化面内不耗费各向异性能。面外偏振相当于在式 (74.13) 中将 $\alpha(\boldsymbol n)k^2$ 换成 $\alpha(\boldsymbol n)k^2+|K|$，其零波数能隙为 $\hbar|\gamma|L\sqrt{A|K|}$。在 $K\to0^-$ 时两支恢复简并。
+
+## 原始解答
+
+> 本题按中文版收录，以下为中文原解的扫描识别文本。 公式和符号可对照上方原页链接核查。
+
+解: 现在, 平衡反铁磁矢量 $L_{0}$ 处于与晶体对称轴 (z 轴) 相垂的平面. 选 $L_{0}$ 的方向为 x 轴. 各向异性能 $U_{\text{异}} = |K| (n_{z} l)^{2}/2$ , 这里 $n_{z}$ , 以及后面提到的 $n_{y}$ 分别是 z, y 轴的单位矢. $H_{L}$ 的表达式中出现附加项 $-|K| (n_{z} \cdot l) n_{z}$ . 于是 (74.11) 中第一方程与方程 (74.12) 保持不变, 而 (74.11) 中第二方程具有如下形式
+
+$$
+- \mathrm{i} \omega \boldsymbol {m} = - \gamma L \alpha (\boldsymbol {n}) k ^ {2} (\boldsymbol {l} \times \boldsymbol {\nu}) - \gamma L | K | (\boldsymbol {n} _ {z} \cdot \boldsymbol {l}) \boldsymbol {n} _ {y}.
+$$
+
+结果, 对矢量 l 沿 y 轴极化的自旋波量子, 其色散律的形式不变, 为 (74.13) 式; 而对 l 沿 z 轴极化的, 则在公式 (74.13) 中将 $\alpha k^{2}$ 换成 $\alpha k^{2} + |K|$ . 此时, 各向异性消除了对极化的简并.
+
+---

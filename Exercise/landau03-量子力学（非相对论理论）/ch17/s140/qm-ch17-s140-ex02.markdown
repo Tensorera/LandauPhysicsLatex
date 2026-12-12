@@ -1,0 +1,97 @@
+## 题面
+
+> [中文第 3 卷 · §140 · 第 2 题 · 原书 PDF 第 547 页 · TeX](../../../../ConvertedLatex%28CN%29/03Quantum%20Mechanics/chapters/ch17-ex-s140-problems.tex) / [英文第 3 卷 · §140 · 第 2 题 · 原书 PDF 第 602 页 · TeX](../../../../ConvertedLatex%28EN%29/03Quantum%20Mechanics/chapters/ch17-ex-s140-problems.tex)
+
+对于两个相同核子的散射，求自旋散射振幅中各系数作为散射角 $\theta$ 的函数所满足的交换对称条件。$\theta$ 是质心系中初、末相对动量之间的夹角。（R. Oehme，1955）
+
+## 解答
+
+### 解题思路
+
+先把振幅按自旋单态和三重态分组，才能用费米反对称性确定各组所需的空间交换符号。交换两个出射核子时，散射角和振幅中的几何矢量会同时改变，系数的角度对称性由两种符号共同决定。
+
+### 分离单态和三重态振幅
+
+记 $\boldsymbol n,\boldsymbol n'$ 为质心系中入射、出射相对动量的单位矢量，取 $\boldsymbol\nu=\boldsymbol n\times\boldsymbol n'/|\boldsymbol n\times\boldsymbol n'|$。自旋算符 $\hat{\boldsymbol s}_i$ 以 $\hbar$ 为单位。将振幅写成
+
+$$
+\begin{aligned}
+\hat f={}&
+a\left(\hat{\boldsymbol s}_1\cdot\hat{\boldsymbol s}_2-\frac14\right)
++b\left(\hat{\boldsymbol s}_1\cdot\hat{\boldsymbol s}_2+\frac34\right)\\
+&+c\left[\frac14+
+(\hat{\boldsymbol s}_1\cdot\boldsymbol\nu)
+(\hat{\boldsymbol s}_2\cdot\boldsymbol\nu)\right]\\
+&+d\left[
+(\hat{\boldsymbol s}_1\cdot\boldsymbol n)
+(\hat{\boldsymbol s}_2\cdot\boldsymbol n')
++(\hat{\boldsymbol s}_1\cdot\boldsymbol n')
+(\hat{\boldsymbol s}_2\cdot\boldsymbol n)\right]\\
+&+e(\hat{\boldsymbol s}_1+\hat{\boldsymbol s}_2)\cdot\boldsymbol\nu,
+\end{aligned}
+$$
+
+其中 $a,b,c,d,e$ 均为 $\theta$ 的函数。$\hat{\boldsymbol s}_1\cdot\hat{\boldsymbol s}_2$ 在单态、三重态上的本征值分别为 $-3/4,1/4$，所以 $a$ 项只作用在单态，$b$ 项只作用在三重态。
+
+其余三个自旋算符均在自旋交换下不变，因而不混合单态和三重态。在单态上有
+
+$$
+\bigl\langle
+(\hat{\boldsymbol s}_1\cdot\boldsymbol u)
+(\hat{\boldsymbol s}_2\cdot\boldsymbol v)
+\bigr\rangle_{S=0}
+=-\frac14\,\boldsymbol u\cdot\boldsymbol v.
+$$
+
+所以 $c$ 项中的两部分相消。对题给的 $d$ 项，两部分的单态矩阵元之和为 $-\boldsymbol n\cdot\boldsymbol n'/2=-\cos\theta/2$。材料中声称该项本身只作用在三重态，与式中采用的入射、出射方向不符。为按其意图分组，可在 $d$ 的括号中加上 $(\cos\theta/2)\Pi_0$，其中 $\Pi_0=1/4-\hat{\boldsymbol s}_1\cdot\hat{\boldsymbol s}_2$，并同时把单态系数改为 $a_{\mathrm s}=a+d\cos\theta/2$。这样振幅保持相同，新的 $d$ 项在单态上为零。$e$ 项含总自旋算符，也湮灭单态。
+
+### 交换出射核子并确定系数的奇偶性
+
+对于 $pp$ 或 $nn$，同位旋态为对称的 $T=1$。自旋单态反对称，故在该通道空间振幅必须对称。自旋三重态对称，故空间振幅必须反对称。
+
+交换两个出射核子相当于 $\boldsymbol n'\to-\boldsymbol n'$，于是 $\theta\to\pi-\theta$、$\boldsymbol\nu\to-\boldsymbol\nu$。$a_{\mathrm s},b$ 所乘的算符不含这些矢量，$c$ 项含两个 $\boldsymbol\nu$，三者的算符均不变。$d$ 项每个乘积含一个 $\boldsymbol n'$，且补入的 $\cos\theta$ 也变号，故整个算符变号。$e$ 项含一个 $\boldsymbol\nu$，也变号。因此按总自旋分组的系数满足
+
+$$
+\boxed{
+\begin{aligned}
+a_{\mathrm s}(\pi-\theta)&=a_{\mathrm s}(\theta),\\
+b(\pi-\theta)&=-b(\theta),\qquad
+c(\pi-\theta)=-c(\theta),\\
+d(\pi-\theta)&=d(\theta),\qquad
+e(\pi-\theta)=e(\theta).
+\end{aligned}}
+$$
+
+若保留题给振幅中未经重组的 $d$ 项，偶函数条件应施加在 $a+d\cos\theta/2$ 上，等价地有 $a(\pi-\theta)=a(\theta)+d(\theta)\cos\theta$。若把单态系数直接记为 $a$，则上框第一式就是 $a(\pi-\theta)=a(\theta)$。
+
+### 同位旋通道
+
+在强相互作用满足同位旋不变性的近似下，$nn$、$pp$ 和 $T=1$ 的 $np$ 通道具有相同的散射振幅。$np$ 还可处在反对称的 $T=0$ 态，此时自旋单态要求空间振幅反对称，自旋三重态要求空间振幅对称，所以各系数的交换奇偶性与上框相反。含两个同位旋通道的 $np$ 振幅一般没有一套共同的角度奇偶性。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. We regroup the terms in (140.12) in such a way that each is non-zero only for singlet $(S = 0)$ or triplet $(S = 1)$ states of the system of two ucleons:
+
+$$
+\begin{array}{r l} f = a (\hat {s} _ {1} \cdot \hat {s} _ {2} - \frac {1}{4}) + b (\hat {s} _ {1} \cdot \hat {s} _ {2} + \frac {3}{4}) + c [ \frac {1}{4} + (\hat {s} _ {1} \cdot \mathbf {v}) (\hat {s} _ {2} \cdot \mathbf {v}) ] + \\ & + d [ (\hat {s} _ {1} \cdot \mathbf {n}) (\hat {s} _ {2} \cdot \mathbf {n} ^ {\prime}) + (\hat {s} _ {1} \cdot \mathbf {n} ^ {\prime}) (\hat {s} _ {2} \cdot \mathbf {n}) ] + e (\hat {s} _ {1} + \hat {s} _ {2}) \cdot \mathbf {v}. \end{array}\tag{1}
+$$
+
+Using formulae (117.4), we easily see that the first term is non-zero only for $S = 0$ and the remainder only for $S = 1$ . Owing to the identity of the particles, the scattering amplitude must be symmetric with respect to interchange of the particle coordinates for $S = 0$ , and antisymmetric for $S = 1$ . This transformation is equivalent to $\theta \to \pi - J$ , or to a change in
+
+$$
+R e g g e p o l e s
+$$
+
+sign of one of the vectors $\mathbf{n}$ and $\mathbf{n}'$ (cf. §137). From these conditions we obtain the relations
+
+$$
+\begin{array}{r} a (\pi - \theta) = a (\theta), \qquad b (\pi - \theta) = - b (\theta), \qquad c (\pi - \theta) = - c (\theta), \\ d (\pi - \theta) = d (\theta), \qquad e (\pi - \theta) = e (\theta). \end{array}\tag{2}
+$$
+
+Owing to isotopic invariance, the scattering amplitude is the same for $nn$ and $pp$ scattering and for $np$ scattering in the isotopic state with $T = 1$ . For the $np$ system, however, the state with $T = 0$ is also possible, and the $np$ scattering amplitude is therefore described by other coefficients $a, b, \ldots$ in (1), which do not possess the symmetry properties (2).
+
+[Source: Quantum Mechanics, §140, Problem 2, English PDF pp. 602–603.]
+
+---

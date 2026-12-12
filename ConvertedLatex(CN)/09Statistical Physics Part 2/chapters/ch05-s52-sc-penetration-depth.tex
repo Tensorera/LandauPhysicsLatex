@@ -1,0 +1,38 @@
+\setcounter{section}{51}\section{磁场对超导体的穿透深度}\label{sec:52}
+
+% Source PDF p. 214
+现在我们把上一节得出的结论应用于外磁场对超导体的穿透问题(这一问题的伦敦近似情况曾在 \hyperref[sec:44]{\S~44} 讨论过).
+
+设超导体的界限为占据 \(x > 0\) 半空间的平面，而外场 \(\mathfrak{S}\) （随之也有超导体内的磁感应强度 \(\pmb{B}\) )平行于表面并沿 \(z\) 轴方向.于是所有的量只与坐标 \(x\) 有关，此时电流 \(\pmb{j}\) 和矢势 \(\pmb{A}\) （在 \(\nabla \cdot \pmb {A} = 0\) 规范内）都沿 \(y\) 轴方向.麦克斯韦方程 \(\nabla \times \pmb {B} = -\Delta A = 4\pi j / c\) 归结为
+\begin{equation*}\archiveformula{A^{\prime \prime} (x) = - \frac{4 \pi}{c} j (x), \quad x > 0.}\tag{52.1}\label{eq:52.1}\end{equation*}
+式中的“/”表示对 x 的微商.
+
+对于入射到金属表面的电子而言, 这个方程的边界条件与金属表面的物理性质有关. 最简单的情况, 是电子从金属表面作镜面反射. 显然, 遵从这种反射定律时, 半空间问题等价于无界介质问题, 在这个问题中, 场 \(A(x)\) 沿 \(x = 0\) 平面的两边对称分布 \([A(x) = A(-x)]\). 这时, 作为 \(x\) 奇函数的微商 \(A'(x)\), 当 \(x = 0\) 时不连续, 并当 \(x\) 通过零时改变符号. 换言之, 无界介质问题中半空间平面上的条件 \(B = A' = \mathfrak{S}\) 对应于条件
+\begin{equation*}\archiveformula{A^{\prime} (+ 0) - A^{\prime} (- 0) = 2 \mathfrak{H}.}\tag{52.2}\label{eq:52.2}\end{equation*}
+
+将方程\eqref{eq:52.1}乘以 \(\mathrm{e}^{-ikx}\), 并将它在从 \(-\infty\) 到 \(\infty\) 的界限内对 \(\mathrm{dx}\) 积分. 在方程的左端写出
+\begin{equation*}\archiveformula{\int_{- \infty}^{\infty} A^{\prime \prime} \mathrm{e}^{- \mathrm{i} k x} \mathrm{d} x = \int_{- \infty}^{0} \left(A^{\prime} \mathrm{e}^{- \mathrm{i} k x}\right)^{\prime} \mathrm{d} x + \int_{0}^{\infty} \left(A^{\prime} \mathrm{e}^{- \mathrm{i} k x}\right)^{\prime} \mathrm{d} x + \mathrm{i} k \cdot \int_{- \infty}^{\infty} A^{\prime} \mathrm{e}^{- \mathrm{i} k x} \mathrm{d} x.}\end{equation*}
+
+头两项积分共同给出 \(-2\mathfrak{S}\), 而末项已经可以简单地分部积分, 因为函数 \(A(x)\) 在 \(x = 0\) 处连续. 结果我们得出等式
+\begin{equation*}\archiveformula{2 \mathfrak{S} + k^{2} A (k) = \frac{4 \pi}{c} j (k),}\end{equation*}
+式中 \(A(k)\) 和 \(j(k)\) 分别是定义在整个空间中的函数 \(A(x)\) 和 \(j(x)\) 的傅里叶分量. 因此可用关系式 \(j(k) = -Q(k)A(k)\) 把这两个量联系起来, 这里 \(Q(k)\) 由上一节中得出的公式给出. 所以, 我们求得场的傅里叶分量
+\begin{equation*}\archiveformula{A (k) = - \frac{2 \mathfrak{S}}{k^{2} + 4 \pi Q (k) / c}.}\tag{52.3}\label{eq:52.3}\end{equation*}
+
+% Source PDF p. 215
+穿透深度 \(\delta\) 定义为①:
+\begin{equation*}\archiveformula{\delta = \frac{1}{\mathfrak{H}} \int_{0}^{\infty} B (x) \mathrm{d} x = - \frac{A (x = 0)}{\mathfrak{H}}.}\tag{52.4}\label{eq:52.4}\end{equation*}
+
+将 \(A(x = 0)\) 用傅里叶分量 \(A(k)\) 表达出来，并将\eqref{eq:52.3}式的 \(A(k)\) 代入，我们有
+\begin{equation*}\archiveformula{\delta = - \frac{1}{\mathfrak{H}} \int_{- \infty}^{\infty} A (k) \frac{\mathrm{d} k}{2 \pi} = \frac{1}{\pi} \int_{- \infty}^{\infty} \frac{\mathrm{d} k}{k^{2} + 4 \pi Q (| k |) / c}.}\tag{52.5}\label{eq:52.5}\end{equation*}
+
+在这个积分中， \(k^{2}\sim4\pi Q/c\) 的 k 的值域起主要作用。在伦敦情况（当 \(\delta_{L}>>\xi_{0}\) 时），这些值很小，即当 \(k\xi_{0}<<1\) 。这时 \(Q(k)\) 由与 k 无关的表达式\eqref{eq:51.8}给出，因而求\eqref{eq:52.5}式的积分自然得出 \(\delta=\delta_{L}\) 。
+
+相反，在皮帕德情况（当 \(\delta_{\mathrm{L}} <   <   \xi_0\) 时），重要的是积分中 \(k >> 1 / \xi_0\) 的值.这里， \(Q(k)\) 由表达式\eqref{eq:51.21}给出，于是求\eqref{eq:52.5}式的积分得：
+\begin{equation*}\archiveformula{\delta = \delta_{p} = 4 / 3^{3 / 2} \beta^{1 / 3},}\tag{52.6}\label{eq:52.6}\end{equation*}
+
+考虑到\eqref{eq:51.22}式,因此我们求得皮帕德穿透深度
+\begin{equation*}\archiveformula{\delta_{p} \sim \left(\delta_{L}^{2} \xi_{0}\right)^{1 / 3}.}\tag{52.7}\label{eq:52.7}\end{equation*}
+
+上述计算都属于电子由金属表面作镜面反射的情况. 但是, 在伦敦情况下穿透深度根本与电子的反射定律无关, 这一点只要从 \hyperref[sec:44]{\S~44} 中的 \(\delta_{\mathrm{L}}\) 值的推导来看就清楚了; 当 \(\delta >> \xi_0\) 时, 金属表面结构的细节是无关紧要的.
+
+但就在皮帕德情况下,穿透深度对反射定律的依赖实际上也很不显著.例如,在与镜面反射相反的漫反射的情况下(这时电子以任何方向入射,反射电子的速度方向,都是各向同性的), \(\delta_{p}\) 值只不过是镜反射时的9/8倍.

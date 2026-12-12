@@ -1,0 +1,66 @@
+\archiveproblems{习题}
+
+% Source PDF p. 72
+1. 在无限深的方势阱中, 求一基态粒子的各种动量值的概率分布.
+
+\noindent \textbf{解:}\eqref{eq:22.8}式的 \(\psi_{1}\) 函数按动量本征函数展开后的展开系数 \(a(p)\) 为
+\begin{equation*}\archiveformula{a (p) = \int \psi_{p}^{*} \psi_{1} d x = \sqrt{\frac{2}{a}} \int_{0}^{a} \sin \left(\frac{\pi}{a} x\right) e^{- (i / \hbar) p x} d x.}\end{equation*}
+
+做出积分后,再求其模量平方,即得下列概率分布:
+\begin{equation*}\archiveformula{\mid a (p) \mid^{2} \frac{\mathrm{d} p}{2 \pi \hbar} = \frac{4 \pi h^{3} a}{\left(p^{2} a^{2} - \pi^{2} \hbar^{2}\right)^{2}} \cos^{2} \frac{p a}{2 \hbar} \mathrm{d} p}\end{equation*}
+
+2. 求\hyperref[fig:2]{图 2} 中势阱的能级.
+
+\noindent \textbf{解:}我们考虑 \(E < U_{1}\) 的离散谱. x < 0 区域内的波函数为
+
+\(\psi=c_{1}e^{\kappa_{1}x}\) ，其中 \(\kappa_{1}=\frac{1}{\hbar}\sqrt{2m(U_{1}-E)}\)
+
+\(x > a\) 区域内有
+
+\(\psi=c_{2}e^{-\kappa_{2}x}\) ，其中 \(\kappa_{2}=\frac{1}{\hbar}\sqrt{2m(U_{2}-E)}\).
+
+\archiveimage{0.297}{p0072-1188.jpg}
+
+势阱内 \((0 < x < a)\) 的 \(\psi\) 可取下列形式：
+
+\(\psi = c\sin(kx + \delta)\) ，其中 \(k = \frac{\sqrt{2mE}}{\hbar}\).
+
+\hyperref[fig:2]{图2}
+
+根据势阱边上 \(\psi^{\prime}/\psi\) 的连续性条件, 得
+\begin{equation*}\archiveformula{k \cot \delta = \kappa_{1} = \sqrt{\frac{2 m}{\hbar^{2}} U_{1} - k^{2}}, \quad k \cot (a k + \delta) = - \kappa_{2} = - \sqrt{\frac{2 m}{\hbar^{2}} U_{2} - k^{2}},}\end{equation*}
+或
+\begin{equation*}\archiveformula{\sin \delta = \frac{k \hbar}{\sqrt{2 m U_{1}}}, \quad \sin (k a + \delta) = - \frac{k \hbar}{\sqrt{2 m U_{2}}}.}\end{equation*}
+
+消去 \(\delta\) 后，得下列超越方程：
+% Source PDF p. 73
+\begin{equation*}\archiveformula{k a = n \pi - \arcsin \frac{k \hbar}{\sqrt{2 m U_{1}}} - \arcsin \frac{k \hbar}{\sqrt{2 m U_{2}}}}\tag{1}\end{equation*}
+
+(其中 \(n=1,2,3,\cdots\), 反正弦函数所取之值介于 0 到 \(\frac{1}{2}\pi\) 之间), 上式之根确定了能级 \(E=k^{2}\hbar^{2}/2m\). 对每一个 n 一般来讲只有一个根; n 值按能级的递增次序编号.
+
+由于反正弦函数的宗量不能超过1, k值显然只能介于0到 \(\sqrt{2mU_{1}}/\hbar\) 之间. (1)式的左边随k单调地增大,该式的右边却随k单调地减小. 因此(1)式有根的必要条件为 \(k=\sqrt{2mU_{1}}/\hbar\) 时,式右应该小于式左. 特别是,由n=1所得的下列不等式
+\begin{equation*}\archiveformula{a \frac{\sqrt{2 m U_{1}}}{\hbar} \geqslant \frac{\pi}{2} - \arcsin \sqrt{\frac{U_{1}}{U_{2}}},}\tag{2}\end{equation*}
+
+给出了阱中至少存在一个能级的条件. 由此可见, 给定了不相等的 \(U_{1}\) 和 \(U_{2}\) 后, 总可以找到一个很窄的阱宽 \(a\), 使得该阱中不能存在离散能级. 对 \(U_{1} = U_{2}\) 而言, 条件(2)总能得到满足.
+
+\(U_{1} = U_{2}\equiv U_{0}\) （一个对称势阱）时，(1)式可化成
+\begin{equation*}\archiveformula{\arcsin \frac{\hbar k}{\sqrt{2 m U_{0}}} = \frac{1}{2} (n \pi - k a).}\tag{3}\end{equation*}
+
+引进变量 \(\xi = \frac{1}{2} ka\) ，当 \(n\) 为奇数时，得下列方程：
+\begin{equation*}\archiveformula{\cos \xi = \pm \gamma \xi , \quad \text{\text{其中}} \gamma = \frac{\hbar}{a} \sqrt{\frac{2}{m U_{0}}},}\tag{4}\end{equation*}
+
+上式应取 \(\tan \xi > 0\) 的根. 当 \(n\) 为偶数时, 可得
+\begin{equation*}\archiveformula{\sin \xi = \pm \gamma \xi}\tag{5}\end{equation*}
+
+我们应取 \(\tan \xi < 0\) 的根. 这两个方程式的根确定了 \(E = 2\xi^2\hbar^2 /ma^2\) 能级, \(\gamma \neq 0\) 时能级的总数为有限.
+
+特别是对于 \(U_0 \ll \hbar^2 / ma^2\) 的浅势阱, 我们有 \(\gamma >> 1\), (5) 式根本无解. (4) 式有一个根 (式右取 + 号), 等于 \(\xi \approx \frac{1}{\gamma} \left(1 - \frac{1}{2\gamma^2}\right)\). 因此, 阱中只包含有一个能级
+\begin{equation*}\archiveformula{E_{0} \approx U_{0} - \frac{m a^{2}}{2 \hbar^{2}} U_{0}^{2},}\end{equation*}
+
+处于阱“口”附近.
+
+3. 粒子在一直角“势箱”中运动, 求箱壁所受的压强.
+
+\noindent \textbf{解:}作用于垂直于 x 轴的箱壁上的力,等于 \(-\partial H/\partial a\) (粒子的哈密顿函数对沿 x 轴的箱长的微商) 的平均值;此力除以该壁面积 bc 后即得压强.根据\eqref{eq:11.16}式,欲求的平均值可从\eqref{eq:22.9}式能量本征值的微商得到.结果压强为
+% Source PDF p. 74
+\begin{equation*}\archiveformula{p^{(x)} = \frac{\pi^{2} \hbar^{2}}{m a^{3} b c} n_{1}^{2}.}\end{equation*}

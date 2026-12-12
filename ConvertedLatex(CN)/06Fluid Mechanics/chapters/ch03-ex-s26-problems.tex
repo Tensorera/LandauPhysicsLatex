@@ -1,0 +1,22 @@
+\archiveproblems{习题}
+
+% Source PDF p. 125
+推导基本流与叠加于其上的扰动流之间的能量守恒方程, 不假设后者很弱.
+
+\noindent \textbf{解:} 把 \eqref{eq:26.2} 代入方程 \eqref{eq:26.1}, 但不忽略 \(v_{1}\) 的二阶项, 我们有
+\begin{equation*}\archiveformula{\frac{\partial \boldsymbol{v}_{1}}{\partial t} + (\boldsymbol{v}_{0} \cdot \nabla) \boldsymbol{v}_{1} + (\boldsymbol{v}_{1} \cdot \nabla) \boldsymbol{v}_{0} + (\boldsymbol{v}_{1} \cdot \nabla) \boldsymbol{v}_{1} = - \nabla p_{1} + R e^{- 1} \Delta \boldsymbol{v}_{1}}\tag{1}\end{equation*}
+
+(假设所有量都化为无量纲形式, 详见 \hyperref[sec:19]{\S~19}). 用 \(\pmb{v}_{1}\) 乘此方程, 并用等式 \(\operatorname{div} \pmb{v}_{0} = \operatorname{div} \pmb{v}_{1} = 0\) 进行变换, 得到
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \frac{v_{1}^{2}}{2} = - v_{1 i} v_{1 k} \frac{\partial v_{0 i}}{\partial x_{k}} - R e^{- 1} \frac{\partial v_{1 i}}{\partial x_{k}} \frac{\partial v_{1 i}}{\partial x_{k}} + \frac{\partial}{\partial x_{k}} \left[ - \frac{v_{1}^{2}}{2} (v_{0 k} + v_{1 k}) - p_{1} v_{1 k} + R e^{- 1} v_{1 i} \frac{\partial v_{1 i}}{\partial x_{k}} \right].}\end{equation*}
+
+根据流动区域边界上的固壁条件或无穷远条件 \(v_{0}=v_{1}=0\) ，方程右侧最后一项在对全部流动区域积分后消失，从而得到所求关系式：
+\begin{equation*}\archiveformula{\dot{E}_{1} = T - R e^{- 1} D,}\tag{2}\end{equation*}
+式中
+\begin{equation*}\archiveformula{E_{1} = \int \frac{v_{1}^{2}}{2} \mathrm{d} V, \quad T = - \int v_{1 i} v_{1 k} \frac{\partial v_{0 i}}{\partial x_{k}} \mathrm{d} V, \quad D = \int \left(\frac{\partial v_{1 i}}{\partial x_{k}}\right)^{2} \mathrm{d} V.}\tag{3}\end{equation*}
+
+泛函 \(T\) 描述基本流与扰动之间的能量交换, 它可以具有两种符号. 泛函 \(D\) 是能量耗散率, 恒有 \(D > 0\). 我们注意到, (1) 中关于 \(\pmb{v}_{1}\) 的非线性项对关系式 (2) 没有贡献.
+
+利用关系式(2)能够求出临界雷诺数 \(Re_{\mathrm{cr}}\) 的下方估值(O.雷诺,1894;W.奥尔,1907):如果 \(Re < Re_{E}\), 其中
+\begin{equation*}\archiveformula{R e_{E} = \min \left(\frac{D}{T}\right),}\tag{4}\end{equation*}
+
+并且泛函的极小值是对满足边界条件和方程 \(\operatorname{div} v_1 = 0\) 的函数 \(v_1\) 取的，则导数 \(\mathrm{d}E_1 / \mathrm{d}t\) 必定为负，即扰动随时间而衰减。有限极小值的存在性在数学上与泛函 \(T\) 和 \(D\) 的同次（二次）齐次性有关。这样就证明了（关于 \(Re\) 的）亚稳定性下界是存在的。在此下界之下，基本流对任何扰动都是稳定的。然而，由式(4)给出的估值（人们称之为能量估值）在大多数情况下是严重低估的。

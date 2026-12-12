@@ -1,0 +1,59 @@
+\section*{§a. Hermite polynomials}\phantomsection\addcontentsline{toc}{section}{§a. Hermite polynomials}
+
+% Source PDF p. 665
+The equation
+\begin{equation*}\archiveformula{y^{\prime \prime} - 2 x y^{\prime} + 2 n y = 0}\tag{a.1}\label{eq:a.1}\end{equation*}
+belongs to a class which can be solved by what is called Laplace's method.\footnote{See, for instance, E. Goursat, Cours d'Analyse Mathématique, Vol. II, Gauthier-Villars, Paris; V. I. Smirnov. Course of Higher Mathematics, Vol. III, Part 2, Pergamon, Oxford, 1964.} This method is applicable to any linear equation of the form
+\begin{equation*}\archiveformula{\sum_{m = 0}^{n} \left(a_{m} + b_{m} x\right) \frac{\mathrm{d}^{m} y}{\mathrm{d} x^{m}} = 0,}\end{equation*}
+whose coefficients are of degree in x not higher than the first, and consists in the following procedure. We form the polynomials
+\begin{equation*}\archiveformula{P (t) = \sum_{m = 0}^{n} a_{m} t^{m}, \quad Q (t) = \sum_{m = 0}^{n} b_{m} t^{m},}\end{equation*}
+and from them the function
+\begin{equation*}\archiveformula{Z (t) = (1 / Q) e^{\int(P / Q) d t},}\end{equation*}
+which is determined to within a constant factor. Then the solution of the equation under consideration can be expressed as a complex integral:
+\begin{equation*}\archiveformula{y = \int_{C} Z (t) e^{x t} \mathrm{d} t,}\end{equation*}
+where the path of integration \(C\) is taken so that the integral is finite and nonzero, and the function
+\begin{equation*}\archiveformula{V = e^{x t} Q Z}\end{equation*}
+returns to its original value when t describes the contour C (which may be either closed or open).
+
+In the case of equation (a.1) we have
+\begin{equation*}\archiveformula{P = t^{2} + 2 n, \quad Q = - 2 t, \quad Z = - \frac{1}{2 t^{n + 1}} e^{- t^{n} / 4}, \quad V = \frac{1}{t^{n}} e^{x t - t^{n} / 4},}\end{equation*}
+so that its solution is
+\begin{equation*}\archiveformula{y = \int e^{x t - t^{2} / 4} d t / t^{n + 1}.}\tag{a.2}\label{eq:a.2}\end{equation*}
+
+% Source PDF p. 666
+For physical applications we need only consider values \(n > -\frac{1}{2}\). For these values the contour of integration can be taken as \(C_1\) or \(C_2\) (\hyperref[fig:52]{Fig. 52}); these satisfy the required conditions\footnote{These paths will not serve for negative integral n, since the integral (a.2) along them then vanishes identically.}, since the function \(V\) vanishes at their ends ( \(t = +\infty\) or \(t = -\infty\) ).
+
+\archiveimage{0.333}{p0666-0495.jpg}
+
+\phantomsection\label{fig:52}\archiveimage{0.339}{p0666-0496.jpg}\archivecaption{\hyperref[fig:52]{Fig. 52}}
+
+Let us find the values of the parameter \(n\) for which equation (a.1) has solutions finite for all finite \(x\), which tend to infinity, as \(x \to \pm \infty\), not more rapidly than every finite power of \(x\). First, we consider non-integral values of \(n\). The integrals (a.2) along \(C_1\) and \(C_2\) then give two independent solutions of equation (a.1). We transform the integral along \(C_1\) by introducing the variable \(u\) such that \(t = 2(x - u)\). Omitting a constant factor, we find
+\begin{equation*}\archiveformula{y = e^{z^{*}} \int_{C_{i}^{\prime}} e^{- u^{*}} \mathrm{d} u / (u - x)^{n + 1},}\tag{a.3}\label{eq:a.3}\end{equation*}
+where the integration is taken over the contour \(C_1'\) in the complex plane of \(u\), as shown in \hyperref[fig:53]{Fig. 53}.
+
+\archiveimage{0.384}{p0666-0500.jpg}
+
+\phantomsection\label{fig:53}\archiveimage{0.384}{p0666-0501.jpg}\archivecaption{\hyperref[fig:53]{Fig. 53}}
+
+As \(x \to +\infty\), the whole path of integration \(C_1'\) moves to infinity, and the integral in (a.3) tends to zero as \(e^{-x}\). As \(x \to -\infty\), however, the path of integration extends along the whole of the real axis, and the integral in (a.3) does not tend exponentially to zero, so that the function \(y(x)\) becomes infinite essentially as \(e^{x}\). Similarly, it is easy to see that the integral (a.2) along the contour \(C_2\) diverges exponentially as \(x \to +\infty\).
+
+% Source PDF p. 667
+For positive integral \(n\) (including zero), on the other hand, the integrals along the straight parts of the path of integration cancel, and the two integrals (a.3), along \(C_1'\) and \(C_2'\), reduce to an integral along a closed path round the point \(u = x\). Thus we have the solution
+\begin{equation*}\archiveformula{y (x) = e^{x^{*}} \oint e^{- u^{*}} \mathrm{d} u / (u - x)^{n + 1},}\end{equation*}
+which satisfies the conditions stated. According to Cauchy's well-known formula for the derivatives of an analytic function,
+\begin{equation*}\archiveformula{f^{(n)} (x) = \frac{n !}{2 \pi i} \oint \frac{f (t)}{(t - x)^{n + 1}} d t,}\end{equation*}
+
+\(y(x)\) is, apart from a constant factor, an Hermite polynomial:
+\begin{equation*}\archiveformula{H_{n} (x) = (- 1)^{n} e^{x^{n}} \frac{\mathrm{d}^{n}}{\mathrm{d} x^{n}} e^{- x^{n}}.}\tag{a.4}\label{eq:a.4}\end{equation*}
+
+The polynomial \(H_{n}\), expanded in decreasing powers of x, has the open form
+\begin{equation*}\archiveformula{H_{n} (x) = (2 x)^{n} - \frac{n (n - 1)}{1} (2 x)^{n - 2} + \frac{n (n - 1) (n - 2) (n - 3)}{1 . 2} (2 x)^{n - 4} - \dots .}\tag{a.5}\label{eq:a.5}\end{equation*}
+
+It contains only powers of \(x\) which are of the same parity as \(n\). We may write out here the first few Hermite polynomials:
+\begin{equation*}\archiveformula{H_{0} = 1, \quad H_{1} = 2 x, \quad H_{2} = 4 x^{2} - 2, \quad H_{3} = 8 x^{3} - 12 x, \quad H_{4} = 16 x^{4} - 48 x^{2} + 12.}\tag{a.6}\label{eq:a.6}\end{equation*}
+
+To calculate the normalization integral, we replace \(e^{-x^*}H_n\) by its expression in (a.4) and integrate \(n\) times by parts:
+\begin{equation*}\archiveformula{\begin{array}{r l} \int_{- \infty}^{\infty} e^{- x^{2}} H_{n}^{2} (x) \mathrm{d} x & = \int_{- \infty}^{\infty} (- 1)^{n} H_{n} (x) \frac{\mathrm{d}^{n}}{\mathrm{d} x^{n}} e^{- x^{2}} \mathrm{d} x \\ & = \int_{- \infty}^{\infty} e^{- x^{2}} \frac{\mathrm{d}^{n}}{\mathrm{d} x^{n}} H_{n} \mathrm{d} x. \end{array}}\end{equation*}
+
+But \(d^n H_n / dx^n\) is a constant, \(2^{n}n!\). Thus
+\begin{equation*}\archiveformula{\int_{- \infty}^{\infty} e^{- x^{2}} H_{n}^{2} (x) \mathrm{d} x = 2^{n} n! \sqrt{\pi}.}\tag{a.7}\label{eq:a.7}\end{equation*}

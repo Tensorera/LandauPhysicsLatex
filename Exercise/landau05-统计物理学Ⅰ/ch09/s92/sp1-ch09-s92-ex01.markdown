@@ -1,0 +1,95 @@
+## 题面
+
+> [中文第 5 卷 · §92 · 第 1 题 · 原书 PDF 第 260 页 · TeX](../../../../ConvertedLatex%28CN%29/05Statistical%20Physics%20Part%201/chapters/ch09-ex-s92-problems.tex) / [英文第 5 卷 · §92 · 第 1 题 · 原书 PDF 第 297 页 · TeX](../../../../ConvertedLatex%28EN%29/05Statistical%20Physics%20Part%201/chapters/ch09-ex-s92-problems.tex)
+
+在给定温度和压强下，向第一种强电解质的饱和溶液中加入一定量的第二种电解质。第二种电解质的所有离子都与第一种的离子不同。设第一种强电解质的溶解度很小，求加入第二种电解质后它的溶解度变化。
+
+## 解答
+
+### 解题思路
+
+第一种电解质达到饱和时，纯固体的化学势等于它所产生的各离子化学势按化学计量数加权的和。加入的离子通过总离子强度改变这个和，把加入前后的饱和条件相减即可求溶解度的变化。
+
+### 建立加入前后的饱和方程
+
+取 $k_{\mathrm B}=1$，用高斯静电单位制，$e$ 为元电荷，$\varepsilon$ 为溶剂的介电常数。设 $N$ 为溶剂分子数，$v$ 为溶剂的每分子体积，稀溶液的体积约为 $Nv$。对第一种电解质，每个化学式单位产生 $\nu_a$ 个 $a$ 类离子，其电荷为 $z_ae$。定义
+
+$$
+A=\sum_a\nu_a z_a^2,\qquad B=\sum_a\nu_a,\qquad
+x=\frac{1}{N}\sum_{b\,\text{为加入的离子}}n_bz_b^2.
+$$
+
+这里 $n_b$ 是加入后溶液中第 $b$ 类外加离子的数目。设加入前的溶解度为 $c_0$，加入后的溶解度为 $c$。由于两种电解质无共同离子，第一种电解质的各类离子满足 $n_a/N=\nu_a c$，而溶液中所有离子的电荷平方加权浓度为 $Ac+x$。
+
+在德拜–许克尔极限近似下，$a$ 类离子的化学势为
+
+$$
+\mu_a=\psi_a+T\ln(\nu_a c)-\frac{z_a^2e^2}{2\varepsilon}\kappa,
+\qquad
+\kappa^2=\frac{4\pi e^2}{\varepsilon v T}(Ac+x),
+$$
+
+其中 $\psi_a$ 是固定温度和压强下与浓度无关的项，$\kappa$ 是屏蔽长度的倒数。设第一种纯固态电解质的化学势为 $\mu_s$。由 $\mu_s=\sum_a\nu_a\mu_a$ 得
+
+$$
+\mu_s=\sum_a\nu_a\bigl[\psi_a+T\ln(\nu_a c)\bigr]
+-\frac{e^3}{\varepsilon^{3/2}}
+\sqrt{\frac{\pi}{vT}}\,A\sqrt{Ac+x}.
+$$
+
+将加入前的条件 $c=c_0,\ x=0$ 相减，并定义 $C=e^3\sqrt{\pi}/(\varepsilon^{3/2}\sqrt v\,T^{3/2})$，得
+
+$$
+\boxed{\ln\frac{c}{c_0}
+=\frac{CA}{B}\left(\sqrt{Ac+x}-\sqrt{Ac_0}\right)}.
+$$
+
+只要加入后的溶液也处于德拜–许克尔极限适用的稀溶液范围，这个隐式方程就给出该近似下任意加入量所对应的饱和浓度。
+
+### 求小加入量引起的溶解度变化
+
+设 $\delta c_0=c-c_0$，并取 $x\ll Ac_0$、$|\delta c_0|\ll c_0$。展开对数和平方根得
+
+$$
+\frac{\delta c_0}{c_0}
+\simeq \frac{CA}{2B\sqrt{Ac_0}}\bigl(A\delta c_0+x\bigr).
+$$
+
+平方根中的 $A\delta c_0$ 来自第一种电解质额外溶解所产生的离子。解出线性响应，
+
+$$
+\delta c_0\simeq
+\frac{C\sqrt{Ac_0}}{2B}
+\frac{x}{1-\dfrac{CA}{2B}\sqrt{Ac_0}}.
+$$
+
+在极稀条件下，分母中的修正相对于 $1$ 很小。保留最低阶，并写回粒子数，令 $S_0=\sum_a n_{a,0}z_a^2=NAc_0$，$\delta S_{\mathrm{add}}=\sum_{b\,\text{为加入的离子}}n_bz_b^2=Nx$，则
+
+$$
+\boxed{\delta c_0\simeq
+\frac{\sqrt{\pi}\,e^3\sqrt{S_0}}
+{2\varepsilon^{3/2}\sqrt v\,T^{3/2}N^{3/2}\sum_a\nu_a}
+\,\delta S_{\mathrm{add}}}.
+$$
+
+这里变分只计入外加离子，因为在这一阶已略去额外溶解对离子强度的反馈。$\delta S_{\mathrm{add}}>0$，所以溶解度增加。外加离子使原有离子的静电化学势降低，需要更高的溶解浓度才能恢复与固相的平衡。
+
+## 原始解答
+
+> 英文版原解，按扫描识别文本保留。 公式和符号可对照上方原页链接核查。
+
+SOLUTION. The solubility (i.e. the concentration of a saturated solution) of the strong electrolyte is given by the equation
+
+$$
+\begin{array}{l} \mu_ {s} (P, T) = \sum_ {a} v _ {a} \mu_ {a} = T \sum_ {a} v _ {a} \log (n _ {a} / N) + \sum_ {a} v _ {a} v _ {a} \\ - \frac {e ^ {3}}{\varepsilon^ {3 / 2}} \left(\frac {\pi}{N v T}\right) ^ {1 / 2} \left(\sum_ {a} v _ {a} z _ {a} ^ {2}\right) \left(\sum_ {b} n _ {b} z _ {b} ^ {2}\right) ^ {1 / 2}. \end{array}\tag{1}
+$$
+
+Here $\mu_{s}$ is the chemical potential of the pure solid electrolyte, and $\nu_{a}$ the number of ions of the $ath$ kind per molecule of the electrolyte. When other ions are added to the solution, the chemical potentials of the original ions are changed because of the change in the sum $\sum n_{b}z_{b}^{2}$ , which must include all ions present in the solution. Having defined the solubility $c_{0}$ by $n_{a}/N = \nu_{a}c_{0}$ , we find the change in it by varying the expression (1) for given $P$ and $T$ :
+
+$$
+\delta c _ {0} = \frac {\pi^ {1 / 2} e ^ {3} (\Sigma n _ {b} z _ {b} ^ {2}) ^ {1 / 2}}{2 \varepsilon^ {3 / 2} v ^ {1 / 2} T ^ {3 / 2} N ^ {3 / 2} \Sigma \nu_ {a}}   \delta (\Sigma n _ {b} z _ {b} ^ {2}).
+$$
+
+The sum following $\delta$ includes only the added kinds of ion. It should be noted that the solubility is raised under the conditions assumed.
+
+---

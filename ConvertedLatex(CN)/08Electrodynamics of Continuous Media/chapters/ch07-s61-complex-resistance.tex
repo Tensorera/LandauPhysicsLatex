@@ -1,0 +1,117 @@
+\setcounter{section}{60}\section{复电阻}\label{sec:61}
+
+% Source PDF p. 279
+只要交变电流的频率很小, 线性回路内的电流强度瞬时值 \(J(t)\) 就可由同一时刻的电动势 \(\mathcal{E}(t)\) 求出:
+\begin{equation*}\archiveformula{\mathcal{E} (t) = R J (t),}\tag{61.1}\label{eq:61.1}\end{equation*}
+其中 R 是导线对恒定电流的电阻.
+
+但是在任意频率下, 没有任何理由期望同一时刻的 \(\mathcal{E}\) 值和 \(J\) 值之间存在直接关系. 我们只能断言, \(J(t)\) 值必须为所有过往时刻内 \(\mathcal{E}(t)\) 值的线性函数. 这种线性关系可用符号表示为 \(J = \hat{Z}^{-1}\mathcal{E}\), 或者写成逆关系式:
+\begin{equation*}\archiveformula{\mathcal{E} = \hat{Z} J,}\tag{61.2}\label{eq:61.2}\end{equation*}
+其中 \(\hat{Z}\) 为某种线性算符\footnote{我们不在此详细地讨论这个算符的普遍性质, 因为它和将在 \hyperref[sec:77]{\S~77} 和 \hyperref[sec:82]{\S~82} 内详细说明的 \(\hat{\varepsilon}\) 算符的性质完全相似.}. 如果将函数 \(\mathcal{E}(t)\) 和 \(J(t)\) 展开为傅里叶级数, 则对于其中的每一“单色”分量 (与时间的关系由因子 \(\mathrm{e}^{-\mathrm{i}\omega t}\) 表示), 由于算符 \(\hat{Z}\) 是线性的, 算符 \(\hat{Z}\) 作用的结果归结为乘上某一个与频率值有关的量 \(Z\):
+\begin{equation*}\archiveformula{\mathcal{E} = Z (\omega) J.}\tag{61.3}\label{eq:61.3}\end{equation*}
+
+函数 \(Z(\omega)\) 一般说来是复数, 称为导体的复电阻或复阻抗.
+
+通过比较 \eqref{eq:61.3} 与 \eqref{eq:61.1} 式可清楚地看出, 通常的电阻 \(R\) 是函数 \(Z(\omega)\) 按 \(\omega\) 的幂级数展开的零次项. 要确定其下一项除了考虑 \(R\) 外, 还必须考虑导体的自感 \(L^{②}\).
+
+我们来研究有交变电动势 \(\mathcal{E}(t)\) 作用的线性回路. 按照电动势的定义, 1 秒时间内电场对导体内运动电荷所做的功为 \(\mathcal{E}J\). 这个功一部分转变为焦耳热, 一部分消耗于电流的磁场能的改变. 按照 R 和 L 的定义, 1 秒时间内导线内放出的焦耳热为 \(RJ^{2}\), 而电流产生的磁能为 \(\frac{LJ^{2}}{2c^{2}}\). 因此, 能量守恒定律表示为
+\begin{equation*}\archiveformula{\mathcal{E} J = R J^{2} + \frac{\mathrm{d}}{\mathrm{d} t} \frac{L J^{2}}{2 c^{2}} = R J^{2} + \frac{1}{c^{2}} L J \frac{\mathrm{d} J}{\mathrm{d} t}}\end{equation*}
+或者
+\begin{equation*}\archiveformula{\mathcal{E} = R J + \frac{1}{c^{2}} L \frac{\mathrm{d} J}{\mathrm{d} t}.}\tag{61.4}\label{eq:61.4}\end{equation*}
+为了运用二次表达式 \((\mathcal{E}J, J^2)\), 必须把 \(\mathcal{E}\) 和 \(J\) 写成实函数形式. 但是, 在导出线性方程 \eqref{eq:61.4} 以后, 我们可以转用复数形式的单色分量: \(\mathcal{E} = \mathcal{E}_0\mathrm{e}^{-\mathrm{i}\omega t}\),
+
+\archivenote{② 这里和今后我们把 R 和 L 理解为相对于恒定电流的量.}
+
+% Source PDF p. 280
+\(J = J_{0}\mathrm{e}^{-\mathrm{i}\omega t}\).于是\eqref{eq:61.4}式归结为代数关系式：
+\begin{equation*}\archiveformula{\mathcal{E} = Z J, \quad Z = R - \frac{\mathrm{i}}{c^{2}} \omega L.}\tag{61.5}\label{eq:61.5}\end{equation*}
+
+在关系式 \(J = \mathcal{E} / Z\) 中分出实数部分, 我们得到
+\begin{equation*}\archiveformula{J (t) = \frac{\mathcal{E}_{0}}{\sqrt{R^{2} + \omega^{2} L^{2} / c^{4}}} \cos (\omega t - \varphi), \quad \tan \varphi = \frac{\omega L}{c^{2} R},}\tag{61.6}\label{eq:61.6}\end{equation*}
+
+电流的振幅和电流与电动势之间的相位差由以上两式确定.
+
+\eqref{eq:61.5} 式的实部和决定电路内能量耗散的电阻 R 相同. 容易看出, 在 \(Z(\omega)\) 为任意依赖关系的普遍情况下, 在 ReZ 和能量耗散之间也存在类似关系 (在给定电流强度情况下).
+
+将电路内维持周期电流所消耗的功率 \(\mathcal{E}J\) 对时间求平均值, 我们得到周期性地补偿耗散损失的那部分功率. 于是, 回路在 \(1\mathrm{s}\) 内的能量耗散 \(Q\) 为
+\begin{equation*}\archiveformula{Q = \frac{1}{2} \mathrm{Re} \{\mathcal{E} J^{*} \},}\end{equation*}
+其中 \(\mathcal{E}\) 和 \(J\) 表示为复数形式 (试与 \hyperref[sec:59]{\S~59} 最后一个脚注对照). 将 \(\mathcal{E} = ZJ\) 代入, 分别将 \(Z\) 的实部和虚部表示为 \(Z'\) 和 \(Z''\)\footnote{有时称它们为有效电阻和电抗.}:
+\begin{equation*}\archiveformula{Z = Z^{\prime} + \mathrm{i} Z^{\prime \prime},}\tag{61.7}\label{eq:61.7}\end{equation*}
+
+我们得到
+\begin{equation*}\archiveformula{Q = \frac{1}{2} Z^{\prime} | J |^{2}}\end{equation*}
+或者利用实函数 \(J(t)\),
+\begin{equation*}\archiveformula{Q = Z^{\prime} (\omega) \overline{{{J^{2}}}},}\tag{61.8}\label{eq:61.8}\end{equation*}
+
+这就给出了所求关系式.
+
+我们注意到, 因 \(Q\) 必须取正实值, 故 \(Z'\) 也始终为正:
+\begin{equation*}\archiveformula{Z^{\prime} > 0.}\tag{61.9}\label{eq:61.9}\end{equation*}
+
+下面我们来计算圆截面导线在任意频率 (当然仍满足准静态条件) 情况下的 \(Z(\omega)\), 亦即此时不忽略趋肤效应. 为此我们再次利用能量守恒定律, 但把它写成另一种形式.
+
+把功率 \(\mathcal{E}J\) ( \(\mathcal{E}\) 和 \(J\) 是实数式) 分为两项, 其中一项表示导线外的磁场能变化, 而另一项表示导线内所消耗的总能量 (包括场能变化以及热量放出). 第二部分可以作为 1 s 时间内通过导体表面流入导体内的总能量流来计算. 于是我们得到
+% Source PDF p. 281
+\begin{equation*}\archiveformula{J \mathcal{E} = \frac{\mathrm{d}}{\mathrm{d} t} \frac{L_{\mathrm{e}} J^{2}}{2 c^{2}} + \frac{c E H}{4 \pi} 2 \pi a l = \frac{L_{\mathrm{e}}}{c^{2}} J \frac{\mathrm{d} J}{\mathrm{d} t} + \frac{1}{2} c E H a l,}\end{equation*}
+其中 \(L_{\mathrm{e}}\) 是导线自感的外部部分, \(E\) 和 \(H\) 分别是导线表面的电场强度和磁场强度, \(a\) 为导线半径, \(l\) 为导线长度. 磁场 \(H\) 与电流 \(J\) 的关系为 \(H = \frac{2J}{ca}\). 因此, 用 \(J\) 除上面的等式, 我们得到
+\begin{equation*}\archiveformula{\mathcal{E} = \frac{1}{c^{2}} L_{\mathrm{e}} \frac{\mathrm{d} J}{\mathrm{d} t} + E l.}\end{equation*}
+
+这个方程是线性的, 因此可以化为复数形式表示. 于是
+\begin{equation*}\archiveformula{\mathcal{E} = Z J = - \frac{\mathrm{i} \omega}{c^{2}} L_{\mathrm{e}} J + E l,}\end{equation*}
+由此得
+\begin{equation*}\archiveformula{Z = - \frac{\mathrm{i} \omega}{c^{2}} L_{\mathrm{e}} + \frac{l E}{J} = - \frac{\mathrm{i} \omega}{c^{2}} L_{\mathrm{e}} + \frac{2 E l}{c a H}.}\tag{61.10}\label{eq:61.10}\end{equation*}
+
+在任意频率时, 必须将 \eqref{eq:60.2} 和 \eqref{eq:60.4} 式内的 \(E\) 和 \(H\) 代入上式, 于是得到
+\begin{equation*}\archiveformula{Z = - \frac{\mathrm{i} \omega}{c^{2}} L_{\mathrm{e}} + R \frac{a k}{2} \frac{\mathrm{J}_{0} (a k)}{\mathrm{J}_{1} (a k)}}\tag{61.11}\label{eq:61.11}\end{equation*}
+其中 \(R = l / (\pi a^2\sigma)\). 在弱趋肤效应情况下, 我们利用展开式 \eqref{eq:60.5}, 计算精确到 \((a / \delta)^4\) 阶项并取实部, 我们得到
+\begin{equation*}\archiveformula{Z^{\prime} = R \left[ 1 + \frac{1}{48} \left(\frac{a}{\delta}\right)^{4} \right] = R \left[ 1 + \frac{1}{12} \left(- \frac{\pi \sigma \omega a^{2}}{c^{2}}\right)^{2} \right].}\tag{61.11a}\label{eq:61.11a}\end{equation*}
+
+在强趋肤效应的相反情况下, 利用 \eqref{eq:60.7} 式, 我们得到
+\begin{equation*}\archiveformula{\begin{array}{l} {Z^{\prime} = R \frac{a}{2 \delta} = \frac{l}{a c} \sqrt{\frac{\omega}{2 \pi \sigma}},} \\ {Z^{\prime \prime} = - \frac{\omega}{c^{2}} \left[ L_{\mathrm{e}} + L_{\mathrm{i}} \frac{2 \delta}{a} \right] = - \frac{\omega}{c^{2}} \left[ L_{\mathrm{e}} + \frac{l c}{a \sqrt{2 \pi \sigma \omega}} \right].} \end{array}}\tag{61.12}\label{eq:61.12}\end{equation*}
+
+从 \eqref{eq:61.11a} 式看出, 当 \((\pi \sigma \omega a^2 / c^2)^2 \ll 12\) 时, 可以认为 \(Z' = R\), 同时
+\begin{equation*}\archiveformula{\frac{Z^{\prime \prime}}{Z^{\prime}} = \frac{\omega L}{c^{2} R} = \left(\frac{\pi \sigma \omega a^{2}}{c^{2}}\right)^{2} 2 \ln \frac{l}{a}}\end{equation*}
+
+此处的 \(L\) 由 \eqref{eq:34.1} 式给出. 与上面给出的不等式比较, 我们看到, 应当使用
+
+% Source PDF p. 282
+\eqref{eq:61.5} 式 (不略去其中自感) 的频率范围取决于比值 \(\frac{l}{a}\) 且比较狭窄.
+
+但是实际上, 最重要的情况是电路内自感的主要负载者为接入电路内的线圈, 它的自感比拉伸开的导线的自感大得多 (参见 \hyperref[sec:34]{\S~34}). 在这种电路内应当使用 \eqref{eq:61.5} 式 (亦即 \(R\) 和 \(L\) 为常量的 \eqref{eq:61.4} 式) 的频率区域是相当宽的.
+
+我们来研究处于外加交变磁场 \(H_{e}\) 中的回路, 交变磁场可用任何方式产生. 我们采用 \(E_{e}\) 标记导体不存在时由交变磁场 \(H_{e}\) 所感生的电场. 无论是 \(H_{e}\) 还是 \(E_{e}\), 二者在细导线厚度范围内的变化都非常小 (不像导线内流过的电流产生的自身磁场那样). 因此可以研究 \(E_{e}\) 沿电流回路的环量, 而不必精确表示出回路通过导线的位置. 这个环量也即是外加交变磁场在回路内所感生的电动势 E. 按照麦克斯韦方程的积分形式, 我们有
+\begin{equation*}\archiveformula{\mathcal{E} = \oint \boldsymbol{E}_{\mathrm{e}} \cdot \mathrm{d} \boldsymbol{l} = - \frac{1}{c} \frac{\partial}{\partial t} \int \boldsymbol{H}_{\mathrm{e}} \cdot \mathrm{d} \boldsymbol{f} = - \frac{1}{c} \frac{\mathrm{d} \Phi_{\mathrm{e}}}{\mathrm{d} t},}\tag{61.13}\label{eq:61.13}\end{equation*}
+式中 \(\Phi_{\mathrm{e}}\) 是外磁场通过所研究回路的磁通量. 把这个表达式代入方程 \eqref{eq:61.4}, 我们得到
+\begin{equation*}\archiveformula{R J + \frac{1}{c^{2}} L \frac{\mathrm{d} J}{\mathrm{d} t} = - \frac{1}{c} \frac{\mathrm{d} \bar{\Phi_{\mathrm{e}}}}{\mathrm{d} t}.}\end{equation*}
+
+如果把含有自感的项移到等式右端, 方程可以写为
+\begin{equation*}\archiveformula{R J = - \frac{1}{c} \frac{\mathrm{d} \Phi_{\mathrm{e}}}{\mathrm{d} t} - \frac{L}{c^{2}} \frac{\mathrm{d} J}{\mathrm{d} t} = - \frac{1}{c} \frac{\mathrm{d} \Phi}{\mathrm{d} t},}\tag{61.14}\label{eq:61.14}\end{equation*}
+式中 \(\Phi = \Phi_{\mathrm{e}} + \frac{1}{c} LJ,\) 是外磁场和电流自身磁场的总磁通量. 这种形式的方程表示整个电路的欧姆定律, 亦即在电路内 \(RJ\) 等于总电动势.
+
+表示欧姆定律的 \eqref{eq:61.14} 式的表述方式, 也可以推广到导电线路形状随时间变化的情况. 这时自感 \(L\) 为时间的函数, 而 \eqref{eq:61.14} 式应当写成
+\begin{equation*}\archiveformula{R J = - \frac{1}{c^{2}} \frac{\mathrm{d}}{\mathrm{d} t} (L J) - \frac{1}{c} \frac{\mathrm{d} \varPhi_{\mathrm{e}}}{\mathrm{d} t}.}\tag{61.15}\label{eq:61.15}\end{equation*}
+
+从能量守恒定律推导这个公式时, 还必须考虑到导体发生形变所消耗的功.
+
+如果有若干个互相靠近的电流为 \(J_{a}\) 的回路, 则对每一回路而言, \eqref{eq:61.14} 式中的 \(\Phi_{\mathrm{e}}\) 为其余各回路 (以及外磁场, 如果存在的话) 所产生的磁通量之和. 由电流 \(J_{b}\) 所产生的通过电流为 \(J_{a}\) 的回路的磁通量为 \(L_{ab} \frac{J_{b}}{c}\), 式中 \(L_{ab}\) 是两回路的互感系数. 因此, 我们得到回路内交变电流的方程组为
+\begin{equation*}\archiveformula{R_{a} J_{a} + \frac{1}{c} \sum_{b} L_{a b} \frac{\mathrm{d} J_{b}}{\mathrm{d} t} = \mathcal{E}_{a}.}\tag{61.16}\label{eq:61.16}\end{equation*}
+
+对 \(b\) 求和也包含了自感项 \((b = a)\), 而 \(\mathcal{E}_a\) 为在所研究的电流系统外的场源在第 \(a\) 个回路内所产生的电动势.
+
+% Source PDF p. 283
+对周期性电流 (单色电流) 而言, 微分方程组 \eqref{eq:61.16} 变为代数方程组:
+\begin{equation*}\archiveformula{\sum_{b} Z_{a b} J_{b} = \mathcal{E}_{a},}\tag{61.17}\label{eq:61.17}\end{equation*}
+式中量
+\begin{equation*}\archiveformula{Z_{a b} = \delta_{a b} R_{a} - \frac{\mathrm{i} \omega}{\mathbf{c}^{2}} L_{a b}}\tag{61.18}\label{eq:61.18}\end{equation*}
+
+构成“阻抗矩阵”. 和 \eqref{eq:61.5} 式类似, \eqref{eq:61.18} 式是函数 \(Z_{ab}(\omega)\) 展开为频率的幂级数的头两项.
+
+我们注意到, 在这种近似下没有回路对阻抗实部的相互影响. 这种影响是通过一个导体内的交变电流磁场在另一个导体内激发傅科电流从而产生附加的能量耗散而实现的. 对线导体, 这种效应可忽略不计. 但是在线导体附近存在大块导体时, 这种效应可能很显著.
+
+最后, 我们来研究这样一个问题, 即本节所得到的线性电路内交变电流方程和任意导体内交变磁场的普遍方程如何联系的问题. 我们从一个最简单的电流的例子来探索这种联系, 即跟踪 \(t = 0\) 时从电路内移去恒定电动势 \(\mathcal{E}_0\) 所产生的电流的演化. 从 \eqref{eq:61.4} 式, 我们有①
+\begin{equation*}\archiveformula{\begin{array}{l l} {{J =  \frac{\mathcal{E}_{0}}{R}}} & {{\text{\text{当}} t <   0,}} \\ {{J =  \frac{\mathcal{E}_{0}}{R} \exp \left(-  \frac{c^{2} R}{L} t\right)}} & {{\text{\text{当}} t > 0.}} \end{array}}\tag{61.19}\label{eq:61.19}\end{equation*}
+
+我们看出, 在电动势移去以后, 电流按指数规律随时间衰减, 其衰减系数为
+\begin{equation*}\archiveformula{\gamma = \frac{c^{2} R}{L}}\tag{61.20}\label{eq:61.20}\end{equation*}
+
+从精确表述问题的观点看来, 这个 \(\gamma\) 值是由解给定导体的精确方程 \eqref{eq:58.10} 所得到的 \(\gamma_{m}\) 值中的最小值. 在线性导体的 \(\gamma_{m}\) 值中有一个最小值, 量级为其他值的 \(1 / \ln (l / a)\); 这也就是 \eqref{eq:61.20} 的值.

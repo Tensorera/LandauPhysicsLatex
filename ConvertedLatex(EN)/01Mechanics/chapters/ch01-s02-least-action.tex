@@ -1,0 +1,56 @@
+\setcounter{section}{1}\section{The principle of least action}\label{sec:2}
+
+% Source PDF p. 29
+The most general formulation of the law governing the motion of mechanical systems is the principle of least action or Hamilton's principle, according to which every mechanical system is characterised by a definite function \(L(q_1,\allowbreak q_2,\allowbreak \ldots,\allowbreak q_s,\allowbreak \dot{q}_1,\allowbreak \dot{q}_2,\allowbreak \ldots,\allowbreak \dot{q}_s,\allowbreak t)\), or briefly \(L(q, \dot{q}, t)\), and the motion of the system is such that a certain condition is satisfied.
+
+Let the system occupy, at the instants \(t_1\) and \(t_2\), positions defined by two sets of values of the co-ordinates, \(q^{(1)}\) and \(q^{(2)}\). Then the condition is that the system moves between these positions in such a way that the integral
+\begin{equation*}\archiveformula{S = \int_{t_{1}}^{t_{2}} L (q, \dot{q}, t) \mathrm{d} t}\tag{2.1}\label{eq:2.1}\end{equation*}
+takes the least possible value.\footnote{It should be mentioned that this formulation of the principle of least action is not always valid for the entire path of the system, but only for any sufficiently short segment of the path. The integral \eqref{eq:2.1} for the entire path must have an extremum, but not necessarily a minimum. This fact, however, is of no importance as regards the derivation of the equations of motion, since only the extremum condition is used.} The function \(L\) is called the Lagrangian of the system concerned, and the integral \eqref{eq:2.1} is called the action.
+
+The fact that the Lagrangian contains only \(q\) and \(\dot{q}\), but not the higher derivatives \(\ddot{q}, \dddot{q}, \text{etc.}\), expresses the result already mentioned, that the mechanical state of the system is completely defined when the co-ordinates and velocities are given.
+
+Let us now derive the differential equations which solve the problem of minimising the integral \eqref{eq:2.1}. For simplicity, we shall at first assume that the system has only one degree of freedom, so that only one function \(q(t)\) has to be determined.
+
+Let \(q = q(t)\) be the function for which \(S\) is a minimum. This means that \(S\) is increased when \(q(t)\) is replaced by any function of the form
+\begin{equation*}\archiveformula{q (t) + \delta q (t),}\tag{2.2}\label{eq:2.2}\end{equation*}
+where \(\delta q(t)\) is a function which is small everywhere in the interval of time from \(t_1\) to \(t_2\); \(\delta q(t)\) is called a variation of the function \(q(t)\). Since, for \(t = t_1\) and for \(t = t_2\), all the functions \eqref{eq:2.2} must take the values \(q^{(1)}\) and \(q^{(2)}\) respectively, it follows that
+\begin{equation*}\archiveformula{\delta q (t_{1}) = \delta q (t_{2}) = 0.}\tag{2.3}\label{eq:2.3}\end{equation*}
+
+% Source PDF p. 30
+The change in \(S\) when \(q\) is replaced by \(q + \delta q\) is
+\begin{equation*}\archiveformula{\int_{t_{1}}^{t_{2}} L (q + \delta q, \dot{q} + \delta \dot{q}, t) \mathrm{d} t - \int_{t_{1}}^{t_{2}} L (q, \dot{q}, t) \mathrm{d} t.}\end{equation*}
+
+When this difference is expanded in powers of \(\delta q\) and \(\delta \dot{q}\) in the integrand, the leading terms are of the first order. The necessary condition for \(S\) to have a minimum\footnote{Or, in general, an extremum.} is that these terms (called the first variation, or simply the variation, of the integral) should be zero. Thus the principle of least action may be written in the form
+\begin{equation*}\archiveformula{\delta S = \delta \int_{t_{1}}^{t_{2}} L (q, \dot{q}, t) \mathrm{d} t = 0,}\tag{2.4}\label{eq:2.4}\end{equation*}
+or, effecting the variation,
+\begin{equation*}\archiveformula{\int_{t_{1}}^{t_{2}} \left(\frac{\partial L}{\partial q} \delta q + \frac{\partial L}{\partial \dot{q}} \delta \dot{q}\right) \mathrm{d} t = 0.}\end{equation*}
+
+Since \(\delta \dot{q} = \mathrm{d}\delta q/\mathrm{d}t\), we obtain, on integrating the second term by parts,
+\begin{equation*}\archiveformula{\delta S = \left[ \frac{\partial L}{\partial \dot{q}} \delta q \right]_{t_{1}}^{t_{2}} + \int_{t_{1}}^{t_{2}} \left(\frac{\partial L}{\partial q} - \frac{\mathrm{d}}{\mathrm{d} t} \frac{\partial L}{\partial \dot{q}}\right) \delta q \mathrm{d} t = 0.}\tag{2.5}\label{eq:2.5}\end{equation*}
+
+The conditions \eqref{eq:2.3} show that the integrated term in \eqref{eq:2.5} is zero. There remains an integral which must vanish for all values of \(\delta q\). This can be so only if the integrand is zero identically. Thus we have
+\begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} \left(\frac{\partial L}{\partial \dot{q}}\right) - \frac{\partial L}{\partial q} = 0.}\end{equation*}
+
+When the system has more than one degree of freedom, the \(s\) different functions \(q_{i}(t)\) must be varied independently in the principle of least action. We then evidently obtain \(s\) equations of the form
+\begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d}t} \left(\frac{\partial L}{\partial \dot{q}_{i}}\right) - \frac{\partial L}{\partial q_{i}} = 0 (i = 1, 2, \dots , s).}\tag{2.6}\label{eq:2.6}\end{equation*}
+
+These are the required differential equations, called in mechanics Lagrange's equations.‡ If the Lagrangian of a given mechanical system is known, the equations \eqref{eq:2.6} give the relations between accelerations, velocities and coordinates, i.e. they are the equations of motion of the system.
+
+\archivenote{\(\ddagger\) In the calculus of variations they are Euler's equations for the formal problem of determining the extrema of an integral of the form \eqref{eq:2.1}.}
+
+% Source PDF p. 31
+Mathematically, the equations \eqref{eq:2.6} constitute a set of \(s\) second-order equations for \(s\) unknown functions \(q_{i}(t)\). The general solution contains \(2s\) arbitrary constants. To determine these constants and thereby to define uniquely the motion of the system, it is necessary to know the initial conditions which specify the state of the system at some given instant, for example the initial values of all the co-ordinates and velocities.
+
+Let a mechanical system consist of two parts \(A\) and \(B\) which would, if closed, have Lagrangians \(L_{A}\) and \(L_{B}\) respectively. Then, in the limit where the distance between the parts becomes so large that the interaction between them may be neglected, the Lagrangian of the whole system tends to the value
+\begin{equation*}\archiveformula{\lim L = L_{A} + L_{B}.}\tag{2.7}\label{eq:2.7}\end{equation*}
+
+This additivity of the Lagrangian expresses the fact that the equations of motion of either of the two non-interacting parts cannot involve quantities pertaining to the other part.
+
+It is evident that the multiplication of the Lagrangian of a mechanical system by an arbitrary constant has no effect on the equations of motion. From this, it might seem, the following important property of arbitrariness can be deduced: the Lagrangians of different isolated mechanical systems may be multiplied by different arbitrary constants. The additive property, however, removes this indefiniteness, since it admits only the simultaneous multiplication of the Lagrangians of all the systems by the same constant. This corresponds to the natural arbitrariness in the choice of the unit of measurement of the Lagrangian, a matter to which we shall return in \hyperref[sec:4]{\S~4}.
+
+One further general remark should be made. Let us consider two functions \(L'(q, \dot{q}, t)\) and \(L(q, \dot{q}, t)\), differing by the total derivative with respect to time of some function \(f(q, t)\) of co-ordinates and time:
+\begin{equation*}\archiveformula{L^{\prime} (q, \dot{q}, t) = L (q, \dot{q}, t) + \frac{\mathrm{d}}{\mathrm{d} t} f (q, t).}\tag{2.8}\label{eq:2.8}\end{equation*}
+
+The integrals \eqref{eq:2.1} calculated from these two functions are such that
+\begin{equation*}\archiveformula{S^{\prime} = \int_{t_{1}}^{t_{2}} L^{\prime} (q, \dot{q}, t) \mathrm{d} t = \int_{t_{1}}^{t_{2}} L (q, \dot{q}, t) \mathrm{d} t + \int_{t_{1}}^{t_{2}} \frac{\mathrm{d} f}{\mathrm{d} t} \mathrm{d} t = S + f (q^{(2)}, t_{2}) - f (q^{(1)}, t_{1}),}\end{equation*}
+i.e. they differ by a quantity which gives zero on variation, so that the conditions \(\delta S' = 0\) and \(\delta S = 0\) are equivalent, and the form of the equations of motion is unchanged. Thus the Lagrangian is defined only to within an additive total time derivative of any function of co-ordinates and time.

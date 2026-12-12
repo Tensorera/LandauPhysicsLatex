@@ -1,0 +1,55 @@
+\setcounter{section}{50}\section{Thermal conduction in an infinite medium}\label{sec:51}
+
+% Source PDF p. 212
+Let us consider thermal conduction in an infinite medium at rest. The most general problem of this kind is as follows. The temperature distribution is given in all space at the initial instant t = 0:
+\begin{equation*}\archiveformula{T = T_{0} (\mathbf{r}) \text{   for   } t = 0,}\end{equation*}
+where \(T_0(\mathbf{r})\) is a given function of the coordinates. It is required to determine the temperature distribution at all subsequent instants.
+
+We expand the required function \(T(\mathbf{r}, t)\) as a Fourier integral with respect to the coordinates:
+\begin{equation*}\archiveformula{T (\mathbf{r}, t) = \int T_{\mathbf{k}} (t) \exp (i \mathbf{k} \cdot \mathbf{r}) d^{3} k / (2 \pi)^{3}, \quad T_{\mathbf{k}} (t) = \int T (\mathbf{r}, t) \exp (- i \mathbf{k} \cdot \mathbf{r}) d^{3} x.}\tag{51.1}\label{eq:51.1}\end{equation*}
+
+For each Fourier component \(T_{k}\) exp (ik·r), equation \eqref{eq:50.4} gives
+\begin{equation*}\archiveformula{\mathrm{d} T_{\mathbf{k}} / \mathrm{d} t + k^{2} \chi T_{\mathbf{k}} = 0.}\end{equation*}
+
+This equation gives \(T_{\mathbf{k}}\) as a function of time:
+\begin{equation*}\archiveformula{T_{\mathbf{k}} = \exp (- k^{2} \chi t) T_{0 \mathbf{k}}.}\end{equation*}
+
+Since we must have \(T = T_{0}(\mathbf{r})\) for t = 0, it is clear that the \(T_{0k}\) are the expansion coefficients of the function \(T_{0}\) as a Fourier integral:
+\begin{equation*}\archiveformula{T_{0 \mathbf{k}} = \int T_{0} (\mathbf{r}^{\prime}) \exp (- i \mathbf{k} \cdot \mathbf{r}^{\prime}) d^{3} x^{\prime}.}\end{equation*}
+
+Thus
+\begin{equation*}\archiveformula{T = \iint T_{0} (\mathbf{r}^{\prime}) \exp (- k^{2} \chi t) \exp [ i \mathbf{k} \cdot (\mathbf{r} - \mathbf{r}^{\prime}) ] d^{3} x^{\prime} d^{3} k / (2 \pi)^{3}.}\end{equation*}
+
+The integral over \(k\) is the product of three simple integrals, each having the form
+\begin{equation*}\archiveformula{\int_{- \infty}^{\infty} \exp (- \alpha \xi^{2}) \cos \beta \xi d \xi = \sqrt{(\pi / \alpha)} \exp (- \beta^{2} / 4 \alpha),}\end{equation*}
+where \(\xi\) is one component of \(\mathbf{k}\); the similar integral with sin in place of cos is zero, since the sine function is odd. Thus we have finally
+\begin{equation*}\archiveformula{T (\mathbf{r}, t) = \frac{1}{8 (\pi \chi t)^{\frac{3}{2}}} \int T_{0} (\mathbf{r}^{\prime}) \exp \left\{- [ (\mathbf{r} - \mathbf{r}^{\prime})^{2} ] / 4 \chi t \right\} d^{3} x^{\prime}.}\tag{51.2}\label{eq:51.2}\end{equation*}
+
+This formula gives the complete solution of the problem; it determines the temperature distribution at any instant in terms of the given initial distribution.
+
+If the initial temperature distribution is a function of only one coordinate, \(x\), then we can integrate over \(y'\) and \(z'\) in \eqref{eq:51.2} and obtain
+\begin{equation*}\archiveformula{T (x, t) = \frac{1}{2 \sqrt{(\pi \chi t)}} \int_{- \infty}^{\infty} T_{0} (x^{\prime}) \exp [ - (x - x^{\prime})^{2} / 4 \chi t ] d x^{\prime}.}\tag{51.3}\label{eq:51.3}\end{equation*}
+
+% Source PDF p. 213
+At time t = 0, let the temperature be zero in all space except for one point (the origin), where it is infinite in such a way that the total quantity of heat (proportional to \(\int T_{0}(\mathbf{r})\mathrm{d}^{3}x\) ) is finite. Such a distribution can be represented by a delta function:
+\begin{equation*}\archiveformula{T_{0} (\mathbf{r}) = \text{ constant } \times \delta(\mathbf{r}).}\tag{51.4}\label{eq:51.4}\end{equation*}
+
+The integration in formula \eqref{eq:51.2} then amounts to replacing \(r'\) by zero, the result of which is
+\begin{equation*}\archiveformula{T (\mathbf{r}, t) = \text{ constant } \times \frac{1}{8 (\pi \chi t)^{\frac{3}{2}}} \exp (- r^{2} / 4 \chi t).}\tag{51.5}\label{eq:51.5}\end{equation*}
+
+In the course of time, the temperature at the point \(r = 0\) decreases as \(t^{-\frac{1}{2}}\). The temperature in the surrounding space rises correspondingly, and the region where the temperature is appreciably different from zero expands (\hyperref[fig:39]{Fig. 39}). The manner of this expansion is determined principally by the exponential factor in \eqref{eq:51.5}. The order of magnitude \(l\) of the dimension of this region is given by
+\begin{equation*}\archiveformula{l \sim \sqrt{(\chi t)},}\tag{51.6}\label{eq:51.6}\end{equation*}
+i.e. \(l\) increases as the square root of the time.
+
+\phantomsection\label{fig:39}\archiveimage{0.247}{p0213-0893.jpg}\archivecaption{FIG. 39}
+
+Similarly, if at the initial instant a finite amount of heat is concentrated on the plane \(x = 0\), the subsequent temperature distribution is
+\begin{equation*}\archiveformula{T (x, t) = \text{ constant } \times \frac{1}{2 \sqrt{(\pi \chi t)}} \exp (- x^{2} / 4 \chi t).}\tag{51.7}\label{eq:51.7}\end{equation*}
+
+% Source PDF p. 214
+Formula \eqref{eq:51.6} can also be interpreted in a somewhat different way. Let l be the order of magnitude of the dimension of a body. Then we can say that, if the body is heated non-uniformly, the order of magnitude \(\tau\) of the time required for the temperature to become more or less the same throughout the body is
+\begin{equation*}\archiveformula{\tau \sim l^{2} / \chi .}\tag{51.8}\label{eq:51.8}\end{equation*}
+
+The time \(\tau\), which may be called the relaxation time for thermal conduction, is proportional to the square of the dimension of the body, and inversely proportional to the thermometric conductivity.
+
+The thermal conduction process described by the formulae obtained above has the property that the effect of any perturbation is propagated instantaneously through all space. It is seen from formula \eqref{eq:51.5} that the heat from a point source is propagated in such a manner that, even at the next instant, the temperature of the medium is zero only at infinity. This property holds also for a medium in which the thermometric conductivity \(\chi\) depends on the temperature, provided that \(\chi\) does not vanish anywhere. If, however, \(\chi\) is a function of temperature which vanishes when T = 0, the propagation of heat is retarded, and at each instant the effect of a given perturbation extends only to a finite region of space (we suppose that the temperature outside this region can be taken as zero). This result, as well as the solution of the following Problems, is due to Ya. B. Zel'dovich and A. S. Kompaneets (1950).
