@@ -13,32 +13,27 @@
 
 % Source PDF p. 58
 \begin{equation*}\archiveformula{u_{x}^{(0)} = u_{y}^{(0)} = 0, \quad u_{z}^{(0)} = \zeta (x, y).}\tag{11.1}\label{eq:11.1}\end{equation*}
+
 为了更进一步的计算, 必须对形变板内作用的应力作以下说明. 因为是薄板, 故为了使它弯曲, 只需对它的表面作用不大的力. 在任何情况下, 这些力与形变板内部因其各部分发生拉伸和压缩所引起的内应力相比是很小的. 因此, 在边界条件\eqref{eq:2.9}中可忽略力 \(P_{i}\), 只剩下 \(\sigma_{ik} n_{k} = 0\). 因板的弯曲小, 故可假设法向矢量 \(n\) 沿 \(z\) 轴方向. 这样一来, 在板的两个表面上应有
 \begin{equation*}\archiveformula{\sigma_{x z} = \sigma_{y z} = \sigma_{z z} = 0.}\end{equation*}
-
 因为板的厚度小，在板的两个侧表面上这些量都等于零，所以它们在板的内部也应该是小的。因而我们可以得出结论：在整个板内， \(\sigma_{xz}, \sigma_{yz}, \sigma_{zz}\) 远小于应力张量的其余分量。据此，我们可以假定它们都等于零。并且根据这些条件来确定应变张量的分量。
 
 根据一般公式\eqref{eq:5.13}，我们有
 \begin{equation*}\archiveformula{\left. \begin{array}{l} \sigma_{z x} = \frac{E}{1 + \sigma} u_{z x}, \quad \sigma_{z y} = \frac{E}{1 + \sigma} u_{z y}, \\ \sigma_{z z} = \frac{E}{(1 + \sigma) (1 - 2 \sigma)} [ (1 - \sigma) u_{z z} + \sigma (u_{x x} + u_{y y}) ]. \end{array} \right\}}\tag{11.2}\label{eq:11.2}\end{equation*}
-
 令这些表达式等于零,求出
 \begin{equation*}\archiveformula{\frac{\partial u_{x}}{\partial z} = - \frac{\partial u_{z}}{\partial x}, \quad \frac{\partial u_{y}}{\partial z} = - \frac{\partial u_{z}}{\partial y}, \quad u_{z z} = - \frac{\sigma}{1 - \sigma} \left(u_{x x} + u_{y y}\right).}\end{equation*}
-
 在前两个方程中，用 \(\zeta(x, y)\) 代换 \(u_z\) 已足够精确：
 \begin{equation*}\archiveformula{\frac{\partial u_{x}}{\partial z} = - \frac{\partial \zeta}{\partial x}, \quad \frac{\partial u_{y}}{\partial z} = - \frac{\partial \zeta}{\partial y}.}\end{equation*}
 由此
 \begin{equation*}\archiveformula{u_{x} = - z \frac{\partial \zeta}{\partial x}, \quad u_{y} = - z \frac{\partial \zeta}{\partial y}.}\tag{11.3}\label{eq:11.3}\end{equation*}
-
 上式中置积分常数等于零，是因为当 \(z = 0\) 时，有 \(u_{x} = u_{y} = 0.\) 知道 \(u_{x}, u_{y}\) 后，就可以确定应变张量的所有分量：
 \begin{equation*}\archiveformula{\begin{array}{l} u_{x x} = - z \frac{\partial^{2} \zeta}{\partial x^{2}}, \quad u_{y y} = - z \frac{\partial^{2} \zeta}{\partial y^{2}}, \quad u_{x y} = - z \frac{\partial^{2} \zeta}{\partial x \partial y}, \\ u_{x z} = u_{y z} = 0, \quad u_{z z} = \frac{\sigma}{1 - \sigma} z \left(\frac{\partial^{2} \zeta}{\partial x^{2}} + \frac{\partial^{2} \zeta}{\partial y^{2}}\right). \end{array}}\tag{11.4}\label{eq:11.4}\end{equation*}
 
 现在可以利用一般公式\eqref{eq:5.10}计算板的体积自由能 F. 经过简单计算, 得到它的表达式为
 \begin{equation*}\archiveformula{F = z^{2} \frac{E}{1 + \sigma} \left\{\frac{1}{2 (1 - \sigma)} \left(\frac{\partial^{2} \zeta}{\partial x^{2}} + \frac{\partial^{2} \zeta}{\partial y^{2}}\right)^{2} + \left[ \left(\frac{\partial^{2} \zeta}{\partial x \partial y}\right)^{2} - \frac{\partial^{2} \zeta}{\partial x^{2}} \frac{\partial^{2} \zeta}{\partial y^{2}} \right] \right\}.}\tag{11.5}\label{eq:11.5}\end{equation*}
-
 取上式在板的整个体积上积分上,可得板的总自由能.沿 z 积分时,积分限由\(-h / 2\) 到 \(+h / 2\) ，其中 \(h\) 为板的厚度；而沿 \(x\) 和 \(y\) 积分时，积分域是整个板面.最后求出形变板的总自由能 \(F_{\mathrm{pl}} = \int F\mathrm{d}V\) 的形式：
 % Source PDF p. 59
 \begin{equation*}\archiveformula{F_{\mathrm{pl}} = \frac{E h^{3}}{24 (1 - \sigma^{2})} \iint \left\{\left(\frac{\partial^{2} \zeta}{\partial x^{2}} + \frac{\partial^{2} \zeta}{\partial y^{2}}\right)^{2} + 2 (1 - \sigma) \left[ \left(\frac{\partial^{2} \zeta}{\partial x \partial y}\right)^{2} - \frac{\partial^{2} \zeta}{\partial x^{2}} \frac{\partial^{2} \zeta}{\partial y^{2}} \right] \right\} \mathrm{d} x \mathrm{d} y}\tag{11.6}\label{eq:11.6}\end{equation*}
-
 (鉴于形变是小量,将面元简写为 dxdy 已足够精确).
 
 因为我们关心的只是在作用力影响下板的形状而不是板内形变的分布，在得到自由能表达式之后，就可把板当作没有厚度的几何面来研究. 量 \(\zeta\) 是作为曲面的板弯曲时其上各点的位移.

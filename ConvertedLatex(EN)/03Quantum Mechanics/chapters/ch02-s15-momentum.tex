@@ -1,13 +1,12 @@
 \setcounter{section}{14}\section{Momentum}\label{sec:15}
 
 % Source PDF p. 55
-Let us consider a closed system of particles not in an external field. Since all positions in space of such a system as a whole are equivalent, we can say, in particular, that the Hamiltonian of the system does not vary when the system undergoes a parallel displacement over any distance. It is sufficient that this condition should be fulfilled for an arbitrary small displacement.
+Let us consider a closed system of particles not in an external field. Since all positions in space of such a system as a whole are equivalent, we can say, in particular, that the Hamiltonian of the system does not vary when the system undergoes a parallel displacement over any distance. It is sufficient that this condition should be fulfilled for all sufficiently small displacements.
 
 An infinitely small parallel displacement over a distance \(\delta\mathbf{r}\) signifies a transformation under which the radius vectors \(\mathbf{r}_a\) of all the particles ( \(a\) being the number of the particle) receive the same increment \(\delta\mathbf{r}:\mathbf{r}_a\to\mathbf{r}_a+\delta\mathbf{r}\). An
 % Source PDF p. 56
 arbitrary function \(\psi(\mathbf{r}_{1},\mathbf{r}_{2},\ldots)\) of the coordinates of the particles, under such a transformation, becomes the function
-\begin{equation*}\archiveformula{\begin{array}{r l} \psi (\mathbf{r}_{1} + \delta \mathbf{r}, \mathbf{r}_{2} + \delta \mathbf{r}, \dots) & = \psi (\mathbf{r}_{1}, \mathbf{r}_{2}, \dots) + \delta \mathbf{r} \cdot \sum_{a} \nabla_{a} \psi \\ & = (1 + \delta \mathbf{r} \cdot \sum_{a} \nabla_{a}) \psi (\mathbf{r}_{1}, \mathbf{r}_{2}, \dots) \end{array}}\end{equation*}
-
+\begin{equation*}\archiveformula{\begin{array}{r l} \psi (\mathbf{r}_{1} + \delta \mathbf{r}, \mathbf{r}_{2} + \delta \mathbf{r}, \dots) &\simeq \psi (\mathbf{r}_{1}, \mathbf{r}_{2}, \dots) + \delta \mathbf{r} \cdot \sum_{a} \nabla_{a} \psi \\ & = (1 + \delta \mathbf{r} \cdot \sum_{a} \nabla_{a}) \psi (\mathbf{r}_{1}, \mathbf{r}_{2}, \dots) \end{array}}\end{equation*}
 \((\nabla_{a}\) denotes the operator of differentiation with respect to \(\mathbf{r}_{a})\). The expression
 \begin{equation*}\archiveformula{1 + \delta \mathbf{r} \cdot \sum_{a} \nabla_{a}}\end{equation*}
 is the operator of an infinitely small displacement, which converts the function \(\psi(\mathbf{r}_{1},\mathbf{r}_{2},\ldots)\) into the function
@@ -17,92 +16,75 @@ The statement that some transformation does not change the Hamiltonian means tha
 \begin{equation*}\archiveformula{\hat{O} \hat{H} - \hat{H} \hat{O} = 0,}\end{equation*}
 i.e. the Hamiltonian must commute with the operator \(\hat{O}\).
 
-In the case considered, the operator \(\hat{O}\) is the operator of an infinitely small displacement. Since the unit operator (the operator of multiplying by unity) commutes, of course, with any operator, and the constant factor \(\delta r\) can be taken in front of \(\hat{H}\), the condition \(\hat{O}\hat{H} -\hat{H}\hat{O} = 0\) reduces here to
-\begin{equation*}\archiveformula{(\Sigma_{a} \nabla_{a}) \hat{H} - \hat{H} (\Sigma_{a} \nabla_{a}) = 0.}\tag{15.1}\label{eq:15.1}\end{equation*}
+In the case considered, the operator \(\hat{O}\) is the operator of an infinitely small displacement. Since the unit operator (the operator of multiplying by unity) commutes, of course, with any operator, and the constant factor \(\delta\mathbf r\) can be taken in front of \(\hat{H}\), the condition \(\hat{O}\hat{H} -\hat{H}\hat{O} = 0\) reduces here to
+\begin{equation*}\archiveformula{(\sum_a \nabla_{a}) \hat{H} - \hat{H} (\sum_a \nabla_{a}) = 0.}\tag{15.1}\label{eq:15.1}\end{equation*}
 
-As we know, the commutability of an operator (not containing the time explicitly) with \(\vec{H}\) means that the physical quantity corresponding to that operator is conserved. The quantity whose conservation for a closed system follows from the homogeneity of space is the momentum of the system (cf. Mechanics, §7). Thus the relation \eqref{eq:15.1} expresses the law of conservation of momentum in quantum mechanics; the operator \(\Sigma \nabla_{a}\) must correspond, apart from a constant factor, to the total momentum of the system, and each term \(\nabla_{a}\) of the sum to the momentum of an individual particle.
+As we know, the commutability of an operator (not containing the time explicitly) with \(\hat H\) means that the physical quantity corresponding to that operator is conserved. The quantity whose conservation for a closed system follows from the homogeneity of space is the momentum of the system (cf. Mechanics, §7). Thus the relation \eqref{eq:15.1} expresses the law of conservation of momentum in quantum mechanics; the operator \(\sum_a\nabla_a\) must correspond, apart from a constant factor, to the total momentum of the system, and each term \(\nabla_{a}\) of the sum to the momentum of an individual particle.
 
 The coefficient of proportionality between the operator \(\hat{p}\) of the momentum of a particle and the operator \(\nabla\) can be determined by means of the passage to the limit of classical mechanics, and is \(-i\hbar\):
 \begin{equation*}\archiveformula{\hat{\mathbf{p}} = - i \hbar \nabla ,}\tag{15.2}\label{eq:15.2}\end{equation*}
 or, in components,
 \begin{equation*}\archiveformula{\hat{p}_{x} = - i \hbar \partial / \partial x, \quad \hat{p}_{y} = - i \hbar \partial / \partial y, \quad \hat{p}_{z} = - i \hbar \partial / \partial z.}\end{equation*}
-
 Using the limiting expression \eqref{eq:6.1} for the wave function, we have
-\begin{equation*}\archiveformula{\hat{\mathbf{p}}^{\Psi} = - i \hbar (i / \hbar) \Psi^{*} \nabla S = \Psi^{*} \nabla S,}\end{equation*}
+\begin{equation*}\archiveformula{\hat{\mathbf p}\Psi\simeq-i\hbar(i/\hbar)\Psi\nabla S=\Psi\nabla S,}\end{equation*}
 % Source PDF p. 57
 i.e. in the classical approximation the effect of the operator \(\hat{p}\) reduces to multiplication by \(\nabla S\). The gradient \(\nabla S\) of the action is the classical momentum p of the particle (see Mechanics, §43).
 
-It is easy to see that the operator \eqref{eq:15.2} is Hermitian, as it should be. For, with arbitrary functions \(\psi(x)\) and \(\phi(x)\) which vanish at infinity, we have
+Integration by parts verifies symmetry of \eqref{eq:15.2} on smooth functions of compact support. For, with arbitrary functions \(\psi(x)\) and \(\phi(x)\) which vanish at infinity, we have
 \begin{equation*}\archiveformula{\int \phi \hat{p}_{x} \psi \mathrm{d} x = - i \hbar \int \phi \frac{\partial \psi}{\partial x} \mathrm{d} x = i \hbar \int \psi \frac{\partial \phi}{\partial x} \mathrm{d} x = \int \psi \hat{p}_{x}^{*} \phi \mathrm{d} x,}\end{equation*}
-and this is the condition that the operator should be Hermitian.
+On the whole line the momentum operator is self-adjoint on the corresponding first-order Sobolev domain, as is also seen by Fourier transformation.
 
 Since the result of differentiating functions with respect to two different variables is independent of the order of differentiation, it is clear that the operators of the three components of momentum commute with one another:
-\begin{equation*}\archiveformula{\hat{p}_{x} \hat{p}_{v} - \hat{p}_{v} \hat{p}_{x} = 0, \quad \hat{p}_{x} \hat{p}_{z} - \hat{p}_{z} \hat{p}_{x} = 0, \quad \hat{p}_{v} \hat{p}_{z} - \hat{p}_{z} \hat{p}_{v} = 0.}\tag{15.3}\label{eq:15.3}\end{equation*}
-
+\begin{equation*}\archiveformula{\hat{p}_{x} \hat p_y - \hat p_y \hat{p}_{x} = 0, \quad \hat{p}_{x} \hat{p}_{z} - \hat{p}_{z} \hat{p}_{x} = 0, \quad \hat p_y \hat{p}_{z} - \hat{p}_{z} \hat p_y = 0.}\tag{15.3}\label{eq:15.3}\end{equation*}
 This means that all three components of the momentum of a particle can simultaneously have definite values.
 
 Let us find the eigenfunctions and eigenvalues of the momentum operators. They are determined by the vector equation
 \begin{equation*}\archiveformula{- i \hbar \nabla \psi = \mathbf{p} \psi .}\tag{15.4}\label{eq:15.4}\end{equation*}
-
 The solutions are of the form
-\begin{equation*}\archiveformula{\psi = C e^{(i / \hbar) p. r},}\tag{15.5}\label{eq:15.5}\end{equation*}
+\begin{equation*}\archiveformula{\psi = C e^{(i/\hbar)\mathbf p\cdot\mathbf r},}\tag{15.5}\label{eq:15.5}\end{equation*}
 where C is a constant. If all three components of the momentum are given simultaneously, we see that this completely determines the wave function of the particle. In other words, the quantities \(p_{x}, p_{y}, p_{z}\) form one of the possible complete sets of physical quantities for a particle. Their eigenvalues form a continuous spectrum extending from \(-\infty\) to \(+\infty\).
 
-According to the rule \eqref{eq:5.4} for normalizing the eigenfunctions of a continuous spectrum, the integral \(\int \psi_{\mathbf{p}}^{\star}\psi_{\mathbf{p}}dV\) taken over all space \((\mathrm{d}V = \mathrm{d}x\) dy \(dz)\) must be equal to the delta function \(\delta(\mathbf{p}^{\prime} - \mathbf{p})\). However, for reasons that will become clear from subsequent applications, it is more natural to normalize the eigenfunctions of the particle momentum by the delta function of the momentum difference divided by \(2\pi \hbar\):
-\begin{equation*}\archiveformula{\int \psi_{\mathbf{p}}.^{*} \psi_{\mathbf{p}} \mathrm{d} V = \delta \left(\frac{\mathbf{P}^{\prime} - \mathbf{P}}{2 \pi \hbar}\right),}\end{equation*}
+According to the rule \eqref{eq:5.4} for normalizing the eigenfunctions of a continuous spectrum, the integral \(\int\psi_{\mathbf p^\prime}^*\psi_{\mathbf p}\,dV\) taken over all space \((\mathrm{d}V = \mathrm{d}x\) dy \(dz)\) is normalized to \(\delta(\mathbf p^\prime-\mathbf p)\).\footnote{In three dimensions \(\delta(\mathbf a)=\delta(a_x)\delta(a_y)\delta(a_z)\).} However, for reasons that will become clear from subsequent applications, it is more natural to normalize the eigenfunctions of the particle momentum by the delta function of the momentum difference divided by \(2\pi \hbar\):
+\begin{equation*}\archiveformula{\int \psi_{\mathbf p^\prime}^*\psi_{\mathbf p} \mathrm{d} V = \delta \left(\frac{\mathbf p^\prime-\mathbf p}{2 \pi \hbar}\right),}\end{equation*}
 or, equivalently,
-\begin{equation*}\archiveformula{\int \psi_{\mathbf{p}^{\prime}} * \psi_{\mathbf{p}} d V = (2 \pi \hbar)^{3} \delta(\mathbf{p}^{\prime} - \mathbf{p})}\tag{15.6}\label{eq:15.6}\end{equation*}
-
-(since each of the three factors in the three-dimensional delta function is \(\delta[(p'_x - p_x)] / 2\pi\hbar] = 2\pi\hbar \delta(p'_x - p_x)\), and so on).
-
-\archivenote{† The three-dimensional function \(\delta(\mathbf{a})\) of a vector \(\mathbf{a}\) is defined as a product of delta functions of the components of the vector \(\mathbf{a}\): \(\delta(\mathbf{a}) = \delta(a_x)\delta(a_y)\delta(a_z)\).}
+\begin{equation*}\archiveformula{\int \psi_{\mathbf p^\prime}^*\psi_{\mathbf p} d V = (2 \pi \hbar)^{3} \delta(\mathbf{p}^{\prime} - \mathbf{p})}\tag{15.6}\label{eq:15.6}\end{equation*}
+(since each of the three factors in the three-dimensional delta function is \(\delta[(p_x^\prime-p_x)/(2\pi\hbar)] = 2\pi\hbar \delta(p'_x - p_x)\), and so on).
+% The three-dimensional delta function is defined in the attached footnote.
 
 % Source PDF p. 58
-The integration is effected by means of the formula\footnote{The conventional meaning of this formula is that the function on the left-hand side has the property \eqref{eq:5.8} of the delta function. Substituting \(\delta(x-a)\) in the form \eqref{eq:15.7}, we obtain from \eqref{eq:5.8} the well-known Fourier integral formula}
+The integration is effected by means of the formula\footnote{The left-hand side is understood as a distribution. Inserting the representation into the sifting identity \eqref{eq:5.8} gives the Fourier inversion formula \(f(a)=(2\pi)^{-1}\iint f(x)e^{i\xi(x-a)}\,dx\,d\xi\) in its usual sense.}
 \begin{equation*}\archiveformula{\frac{1}{2 \pi} \int_{- \infty}^{\infty} e^{i \alpha \xi} d \xi = \delta(\alpha).}\tag{15.7}\label{eq:15.7}\end{equation*}
-
-This shows that the constant in \eqref{eq:15.5} is equal to unity if the normalization is according to \eqref{eq:15.6}:‡
+This shows that the constant in \eqref{eq:15.5} can be chosen equal to unity with the normalization \eqref{eq:15.6}.\footnote{This convention gives \(|\psi_{\mathbf p}|^2=1\), sometimes called normalization to one particle per unit volume. The plane wave is a generalized eigenstate (see the last footnote to \hyperref[sec:48]{\S~48}).}
 \begin{equation*}\archiveformula{\psi_{\mathbf{p}} = e^{(i / \hbar) \mathbf{p} \cdot \mathbf{r}}.}\tag{15.8}\label{eq:15.8}\end{equation*}
 
-The expansion of an arbitrary wave function \(\psi(\mathbf{r})\) of a particle in terms of the eigenfunctions \(\psi_{p}\) of its momentum operator is simply the expansion as a Fourier integral:
-\begin{equation*}\archiveformula{\psi (\mathbf{r}) = \int a (\mathbf{p}) \psi_{p} (\mathbf{r}) \frac{\mathrm{d}^{3} p}{(2 \pi \hbar)^{3}} = \int a (\mathbf{p}) e^{(i / \hbar) \mathbf{p} \cdot \mathbf{r}} \frac{\mathrm{d}^{3} p}{(2 \pi \hbar)^{3}}}\tag{15.9}\label{eq:15.9}\end{equation*}
-
+The expansion of an arbitrary wave function \(\psi(\mathbf{r})\) of a particle in terms of the eigenfunctions \(\psi_{\mathbf p}\) of its momentum operator is simply the expansion as a Fourier integral:
+\begin{equation*}\archiveformula{\psi (\mathbf{r}) = \int a (\mathbf{p}) \psi_{\mathbf p} (\mathbf{r}) \frac{\mathrm{d}^{3} p}{(2 \pi \hbar)^{3}} = \int a (\mathbf{p}) e^{(i / \hbar) \mathbf{p} \cdot \mathbf{r}} \frac{\mathrm{d}^{3} p}{(2 \pi \hbar)^{3}}}\tag{15.9}\label{eq:15.9}\end{equation*}
 (where \(\mathrm{d}^3 p = \mathrm{d}p_x\mathrm{d}p_y\mathrm{d}p_z\) ). The expansion coefficients \(a(\mathbf{p})\) are, according to formula \eqref{eq:5.3},
-\begin{equation*}\archiveformula{a (\mathbf{p}) = \int \psi (\mathbf{r}) \psi_{p}^{*} (\mathbf{r}) d V = \int \psi (\mathbf{r}) e^{- (i / \hbar) \mathbf{p} \cdot \mathbf{r}} d V.}\tag{15.10}\label{eq:15.10}\end{equation*}
+\begin{equation*}\archiveformula{a (\mathbf{p}) = \int \psi (\mathbf{r}) \psi_{\mathbf p}^{*} (\mathbf{r}) d V = \int \psi (\mathbf{r}) e^{- (i / \hbar) \mathbf{p} \cdot \mathbf{r}} d V.}\tag{15.10}\label{eq:15.10}\end{equation*}
 
 The function \(a(\mathbf{p})\) can be regarded (see \hyperref[sec:5]{\S~5}) as the wave function of the particle in the "momentum representation"; \(|a(\mathbf{p})|^2 d^3 p / (2\pi \hbar)^3\) is the probability that the momentum has a value in the interval \(d^3 p\).
 
 Just as the operator \(\hat{p}\) corresponds to the momentum, determining its eigenfunctions in the coordinate representation, we can introduce the operator \(\hat{r}\) of the coordinates of the particle in the momentum representation. It must be defined so that the mean value of the coordinates can be represented in the form
 \begin{equation*}\archiveformula{\bar{\mathbf{r}} = \int a^{*} (\mathbf{p}) \hat{\mathbf{r}} a (\mathbf{p}) \frac{\mathrm{d}^{3} p}{(2 \pi \hbar)^{3}}.}\tag{15.11}\label{eq:15.11}\end{equation*}
-
 On the other hand, this mean value is determined from the wave function \(\psi (\mathbf{r})\) by
 \begin{equation*}\archiveformula{\bar{\mathbf{r}} = \int \psi^{*} \mathbf{r} \psi d V.}\end{equation*}
-
-\archivenote{\(f(a) = \int_{-\infty}^{\infty}\int f(x)e^{i\xi (x - a)}\mathrm{d}x\mathrm{d}\xi /2\pi\)}
-
-\archivenote{\(\dagger\) Note that with this normalization the probability density \(|\psi|^2 = 1\), i.e. the function is normalized to "one particle per unit volume". This agreement of normalizations is, of course, no accident; see the last footnote to \hyperref[sec:48]{\S~48}.}
-
+% Fourier inversion is explained in the footnote to (15.7).
+% The plane-wave convention is explained in the footnote to (15.8).
 % Source PDF p. 59
 Substituting \(\psi (\mathbf{r})\) in the form \eqref{eq:15.9} we have (integrating by parts)
-\begin{equation*}\archiveformula{\begin{array}{r l} \mathbf{r} \psi (\mathbf{r}) & = (2 \pi \hbar)^{- 3} \int \mathbf{r} a (\mathbf{p}) e^{(i / \hbar) \mathbf{p}. \mathbf{r}} \mathrm{d}^{3} p \\ & = (2 \pi \hbar)^{- 3} \int i \hbar e^{(i / \hbar) \mathbf{p}. \mathbf{r}} [ \partial a (\mathbf{p}) / \partial \mathbf{p} ] \mathrm{d}^{3} p. \end{array}}\end{equation*}
-
+\begin{equation*}\archiveformula{\begin{array}{r l} \mathbf{r} \psi (\mathbf{r}) & = (2 \pi \hbar)^{- 3} \int \mathbf{r} a (\mathbf{p}) e^{(i / \hbar) \mathbf p\cdot\mathbf r} \mathrm{d}^{3} p \\ & = (2 \pi \hbar)^{- 3} \int i \hbar e^{(i / \hbar) \mathbf p\cdot\mathbf r} [ \partial a (\mathbf{p}) / \partial \mathbf{p} ] \mathrm{d}^{3} p. \end{array}}\end{equation*}
 Using this expression and \eqref{eq:15.10}, we find
-\begin{equation*}\archiveformula{\begin{array}{r l} \overline{{\mathbf{r}}} & = (2 \pi \hbar)^{- 3} \iint \psi^{*} (\mathbf{r}) i \hbar [ \partial a (\mathbf{p}) / \partial \mathbf{p} ] e^{i (\hbar) \mathbf{p} \cdot \mathbf{r}} d^{3} p d V \\ & = \int i \hbar a^{*} (\mathbf{p}) [ \partial a (\mathbf{p}) / \partial \mathbf{p} ] \frac{d^{3} p}{(2 \pi \hbar)^{3}}. \end{array}}\end{equation*}
-
+\begin{equation*}\archiveformula{\begin{array}{r l} \overline{{\mathbf{r}}} & = (2 \pi \hbar)^{- 3} \iint \psi^{*} (\mathbf{r}) i \hbar [ \partial a (\mathbf{p}) / \partial \mathbf{p} ] e^{(i/\hbar)\mathbf p\cdot\mathbf r} d^{3} p d V \\ & = \int i \hbar a^{*} (\mathbf{p}) [ \partial a (\mathbf{p}) / \partial \mathbf{p} ] \frac{d^{3} p}{(2 \pi \hbar)^{3}}. \end{array}}\end{equation*}
 Comparing with \eqref{eq:15.11}, we see that the radius vector operator in the momentum representation is
 \begin{equation*}\archiveformula{\hat{\mathbf{r}} = i \hbar \partial / \partial \mathbf{p}.}\tag{15.12}\label{eq:15.12}\end{equation*}
-
-The momentum operator in this representation reduces simply to multiplication by p.
+The momentum operator in this representation is multiplication by \(\mathbf p\).
 
 Finally, we shall express in terms of \(\hat{p}\) the operator of a parallel displacement in space over any finite (not only infinitesimal) distance a. By the definition of this operator \((\hat{T}_{\mathbf{a}})\) we must have
-\begin{equation*}\archiveformula{\hat{T}_{s} \psi (\mathbf{r}) = \psi (\mathbf{r} + \mathbf{a}).}\end{equation*}
-
-Expanding the function \(\psi (\mathbf{r} + \mathbf{a})\) in a Taylor series, we have
-\begin{equation*}\archiveformula{\psi (\mathbf{r} + \mathbf{a}) = \psi (\mathbf{r}) + \mathbf{a}. \partial \psi (\mathbf{r}) / \partial \mathbf{r} + \dots ,}\end{equation*}
+\begin{equation*}\archiveformula{\hat T_{\mathbf a} \psi (\mathbf{r}) = \psi (\mathbf{r} + \mathbf{a}).}\end{equation*}
+For analytic \(\psi\) and displacements within the radius of convergence, the Taylor series gives
+\begin{equation*}\archiveformula{\psi (\mathbf{r} + \mathbf{a}) = \psi (\mathbf{r}) + \mathbf a\cdot\partial \psi (\mathbf{r}) / \partial \mathbf{r} + \dots ,}\end{equation*}
 or, introducing the operator \(\hat{\mathbf{p}} = -i\hbar\nabla\),
 \begin{equation*}\archiveformula{\psi (\mathbf{r} + \mathbf{a}) = \left[ 1 + \frac{i}{\hbar} \mathbf{a} \cdot \hat{\mathbf{p}} + \frac{1}{2} \left(\frac{i}{\hbar} \mathbf{a} \cdot \hat{\mathbf{p}}\right)^{2} + \dots \right] \psi (\mathbf{r}).}\end{equation*}
-
 The expression in brackets is the operator
-\begin{equation*}\archiveformula{\hat{T}_{\mathbf{a}} = e^{(i / \hbar) \mathbf{a}} \cdot \hat{\mathbf{p}}.}\tag{15.13}\label{eq:15.13}\end{equation*}
-
-This is the required operator of the finite displacement.
+\begin{equation*}\archiveformula{\hat{T}_{\mathbf{a}} = e^{(i/\hbar)\mathbf a\cdot\hat{\mathbf p}}.}\tag{15.13}\label{eq:15.13}\end{equation*}
+This is the required operator of the finite displacement on every square-integrable state. Indeed, in the momentum representation both the exponential operator and translation multiply \(a(\mathbf p)\) by \(e^{(i/\hbar)\mathbf a\cdot\mathbf p}\).

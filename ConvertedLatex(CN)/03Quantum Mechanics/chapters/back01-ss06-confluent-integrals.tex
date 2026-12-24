@@ -3,15 +3,12 @@
 % Source PDF p. 615
 让我们考虑下列积分式
 \begin{equation*}\archiveformula{\mathrm{J}_{\alpha \gamma}^{\nu} = \int_{0}^{\infty} \mathrm{e}^{- \lambda z} z^{\nu} \mathrm{F} (\alpha , \gamma , k z) \mathrm{d} z,}\tag{f.1}\label{eq:f.1}\end{equation*}
-
 假定它是收敛的,那么,必须使 \(\operatorname{Re} \nu > -1\) 和 \(\operatorname{Re} \lambda > |\operatorname{Re} k|\); 如果 \(\alpha\) 是一个负整数,后一条件可用 \(\operatorname{Re} \lambda > 0\) 代替.
 
 应用 \(F(\alpha,\gamma,kz)\) 的积分表式(d.9)，并把围线积分和与 dz 的积分对调，容易得出：
 \begin{equation*}\archiveformula{\begin{array}{l} \mathrm{J}_{\alpha \gamma}^{\nu} = - \frac{1}{2 \pi \mathrm{i}} \frac{\Gamma (1 - \alpha) \Gamma (\gamma)}{\Gamma (\gamma - \alpha)} \oint_{C^{\prime}} \int_{0}^{\infty} \mathrm{e}^{- (\lambda - k t) z} z^{\nu} (- t)^{\alpha - 1} (1 - t)^{\gamma - \alpha - 1} \mathrm{d} t \mathrm{d} z = \\ = - \frac{1}{2 \pi \mathrm{i}} \frac{\Gamma (1 - \alpha) \Gamma (\gamma)}{\Gamma (\gamma - \alpha)} \lambda^{- \nu - 1} \Gamma (\nu + 1) \oint_{C^{\prime}} (- t)^{\alpha - 1} (1 - t)^{\gamma - \alpha - 1} (1 - k t / \lambda)^{- \nu - 1} \mathrm{d} t. \end{array}}\end{equation*}
-
 考虑到(e.3)式,我们最后得
 \begin{equation*}\archiveformula{J_{\alpha \gamma}^{\nu} = \Gamma (\nu + 1) \lambda^{- \nu - 1} F (\alpha , \nu + 1, \gamma , k / \lambda)}\tag{f.2}\label{eq:f.2}\end{equation*}
-
 当 \(\mathrm{F}(\alpha,\allowbreak \nu + 1,\allowbreak \gamma,\allowbreak k / \lambda)\) 函数变成一个多项式时，积分 \(\mathrm{J}_{\alpha \gamma}^{\nu}\) 可用初等函数表示出来：
 \begin{equation*}\archiveformula{J_{\alpha \gamma}^{\nu + n - 1} = (- 1)^{n} \Gamma (\gamma) \frac{\mathrm{d}^{n}}{\mathrm{d} \lambda^{n}} [ \lambda^{\alpha - \gamma} (\lambda - k)^{- \alpha} ],}\tag{f.3}\label{eq:f.3}\end{equation*}
 \begin{equation*}\archiveformula{J_{- n, \gamma}^{\nu} = (- 1)^{n} \frac{\Gamma (\nu + 1) (\lambda - k)^{\gamma + n - \nu - 1}}{\gamma (\gamma + 1) \cdots (\gamma + n - 1)} \frac{\mathrm{d}^{n}}{\mathrm{d} \lambda^{n}} [ \lambda^{- \nu - 1} (\lambda - k)^{\nu - \gamma + 1} ],}\tag{f.4}\label{eq:f.4}\end{equation*}
@@ -23,44 +20,34 @@
 \begin{equation*}\archiveformula{\mathrm{J}_{\nu} = \int_{0}^{\infty} \mathrm{e}^{- k z} z^{\nu - 1} [ \mathrm{F} (- n, \gamma , k z) ]^{2} \mathrm{d} z,}\tag{f.6}\label{eq:f.6}\end{equation*}
 其中 \(n\) 是一个正整数，并且 \(\operatorname{Re} \nu > 0\) 。为了计算这个积分式，我们从一个更普遍的积分式出发，被积函数中的 \(\mathrm{e}^{-kz}\) 因子改成 \(\mathrm{e}^{-\lambda z}\) 。其中一个 \(\mathrm{F}(-n, \gamma, kz)\) 函数可写成围线积分(d.9)，然后应用(f.3)式对 \(\mathrm{dz}\) 积分：
 \begin{equation*}\archiveformula{\begin{array}{r l} & {\int_{0}^{\infty} \mathrm{e}^{- \lambda z} z^{\nu - 1} [ \mathrm{F} (- n, \gamma , k z) ]^{2} \mathrm{d} z = - \frac{1}{2 \pi \mathrm{i}} \frac{\Gamma (1 + n) \Gamma (\gamma)}{\Gamma (\gamma + n)} \times} \\ & {\qquad \times \int_{0}^{\infty} \oint_{c^{\prime}} (- t)^{- n - 1} (1 - t)^{\gamma + n - 1} \mathrm{e}^{- (\lambda - k t) z} z^{\nu - 1} \mathrm{F} (- n, \gamma , k z) \mathrm{d} t \mathrm{d} z =} \\ & {\qquad = - \frac{1}{2 \pi \mathrm{i}} (- 1)^{n} \frac{\Gamma (1 + n) \Gamma^{2} (\gamma) \Gamma (\nu)}{\Gamma^{2} (\gamma + n)} \times \oint_{c^{\prime}} (\lambda - k t - k)^{\gamma + n - \nu} (- t)^{- n - 1} \times} \\ & {\qquad \times (1 - t)^{\gamma + n - 1} \frac{\mathrm{d}^{n}}{\mathrm{d} \lambda^{n}} [ (\lambda - k t)^{- \nu} (\lambda - k t - k)^{\nu - \gamma} ] \mathrm{d} t.} \end{array}}\end{equation*}
-
 \(\lambda\) 的 \(n\) 次导数显然可用 \(t\) 的 \(n\) 次导数来代替；然后再令 \(\lambda = k\) ，就回到积分 \(\mathbf{J}_{\nu}\)
 \begin{equation*}\archiveformula{\begin{array}{l} \mathrm{J}_{\nu} = - \frac{1}{2 \pi \mathrm{i}} \frac{\Gamma (n + 1) \Gamma (\nu) \Gamma^{2} (\gamma)}{\Gamma^{2} (\gamma + n) k^{\nu}} \times \\ \times \oint_{C^{\prime}} (- t)^{\gamma - \nu - 1} (1 - t)^{\gamma + n - 1} \frac{\mathrm{d}^{n}}{\mathrm{d} t^{n}} [ (1 - t)^{- \nu} (- t)^{\nu - \gamma} ] \mathrm{d} t. \end{array}}\end{equation*}
-
 分部积分 \(n\) 次后. \(\mathrm{d}^n / \mathrm{d}t^n\) 算符就转移到表式 \((-t)^{\gamma - \nu - 1}(1 - t)^{\gamma + n - 1}\) 身上，然后用莱布尼茨公式展开此导数. 结果得到许多积分式之和，其中的每一个积分式都能化成熟知的欧拉积分式. 最后可得所求积分的下列表式：
 \begin{equation*}\archiveformula{\begin{array}{l} \mathrm{J}_{\nu} = \frac{\Gamma (\nu) n !}{k^{\nu} \gamma (\gamma + 1) \cdots (\gamma + n - 1)} \times \\ \times \left\{1 + \sum_{s = 0}^{n - 1} \frac{n (n - 1) \cdots (n - s) (\gamma - \nu - s - 1) (\gamma - \nu - s) \cdots (\gamma - \nu + s)}{\left[ (s + 1) ! \right]^{2} \gamma (\gamma + 1) \cdots (\gamma + s)} \right\} \end{array}}\tag{f.7}\label{eq:f.7}\end{equation*}
-
 容易看出 \(\mathbf{J}_{\nu}\) 积分间具有下列关系式
 \begin{equation*}\archiveformula{\mathrm{J}_{\gamma + p} = \frac{(\gamma - p - 1) (\gamma - p) \cdots (\gamma + p - 1)}{k^{2 p + 1}} \mathrm{J}_{\gamma - 1 - p},}\tag{f.8}\label{eq:f.8}\end{equation*}
 其中 \(p\) 是任意整数.
 
 同样地可计算积分
 \begin{equation*}\archiveformula{J = \int_{0}^{\infty} e^{- \lambda z} z^{\gamma - 1} F (\alpha , \gamma , k z) F (\alpha^{\prime}, \gamma , k^{\prime} z) d z,}\tag{f.9}\label{eq:f.9}\end{equation*}
-
 我们把 \(\mathrm{F}(\alpha',\gamma, k'z)\) 函数表成围线积分 (d.9)，然后利用 \(n = 0\) 的 (f.3) 式对 \(\mathrm{dz}\) 积分：
 % Source PDF p. 617
 \begin{equation*}\archiveformula{\begin{array}{r l} \mathrm{J} & = - \frac{1}{2 \pi \mathrm{i}} \frac{\Gamma (1 - \alpha^{\prime}) \Gamma (\gamma)}{\Gamma (\gamma - \alpha^{\prime})} \oint_{C^{\prime}} \int_{0}^{\infty} (- t)^{\alpha^{\prime} - 1} (1 - t)^{\gamma - \alpha^{\prime} - 1} z^{\gamma - 1} \mathrm{e}^{- z (\lambda - k^{\prime} t)} \times \\ & \quad \times \mathrm{F} (\alpha , \gamma , k z) \mathrm{d} z \mathrm{d} t \\ & = - \frac{1}{2 \pi \mathrm{i}} \frac{\Gamma (1 - \alpha^{\prime}) \Gamma^{2} (\gamma)}{\Gamma (\gamma - \alpha^{\prime})} \oint_{C^{\prime}} (- t)^{\alpha^{\prime} - 1} (1 - t)^{\gamma - \alpha^{\prime} - 1} (\lambda - k^{\prime} t)^{\alpha - \gamma} \times \\ & \quad \times (\lambda - k^{\prime} t - k)^{- \alpha} \mathrm{d} t. \end{array}}\end{equation*}
 
 作替换 \(t \to \lambda t / (k't + \lambda - k')\) ，这个积分变成(e.3)形式，结果得
 \begin{equation*}\archiveformula{J = \Gamma (\gamma) \lambda^{\alpha + \alpha^{\prime} - \gamma} (\lambda - k)^{- \alpha} (\lambda - k^{\prime})^{- \alpha^{\prime}} F \left(\alpha , \alpha^{\prime}, \gamma , \frac{k k^{\prime}}{(\lambda - k) (\lambda - k^{\prime})}\right).}\tag{f.10}\label{eq:f.10}\end{equation*}
-
 如果 \(\alpha\) （或 \(\alpha^{\prime}\) ）是负整数， \(\alpha = -n\) ，上式可用(e.7)式改写成
 \begin{equation*}\archiveformula{\begin{array}{r l} \mathrm{J} & = \frac{\Gamma^{2} (\gamma) \Gamma (\gamma + n - \alpha^{\prime})}{\Gamma (\gamma + n) \Gamma (\gamma - \alpha^{\prime})} \lambda^{- n + \alpha^{\prime} - \gamma} (\lambda - k)^{n} (\lambda - k^{\prime})^{- \alpha^{\prime}} \times \\ & \quad \times \mathrm{F} (- n, \alpha^{\prime}, - n + \alpha^{\prime} + 1 - \gamma , \frac{\lambda (\lambda - k - k^{\prime})}{(\lambda - k) (\lambda - k^{\prime})}). \end{array}}\tag{f.11}\label{eq:f.11}\end{equation*}
 
 最后,让我们考虑下列形式的积分
 \begin{equation*}\archiveformula{J_{\gamma}^{s p} (\alpha , \alpha^{\prime}) = \int_{0}^{\infty} e^{- \frac{1}{2} (k + k^{\prime}) z} z^{\gamma - 1 + s} F (\alpha , \gamma , k z) F (\alpha^{\prime}, \gamma - p, k^{\prime} z) d z.}\tag{f.12}\label{eq:f.12}\end{equation*}
-
 假定参量值使该积分绝对收敛； \(s\) 和 \(p\) 都是正整数.应用(f.10)，其中最简单的积分式 \(\mathrm{J}_{\gamma}^{00}(\alpha, \alpha')\) 为
 \begin{equation*}\archiveformula{\begin{array}{r l} \mathrm{J}_{\gamma}^{00} (\alpha , \alpha^{\prime}) & = 2^{\gamma} \Gamma (\gamma) (k + k^{\prime})^{\alpha + \alpha^{\prime} - \gamma} (k^{\prime} - k)^{- \alpha} (k - k^{\prime})^{- \alpha^{\prime}} \times \\ & \quad \times \mathrm{F} [ \alpha , \alpha^{\prime}, \gamma , \frac{- 4 k k^{\prime}}{(k^{\prime} - k)^{2}} ], \end{array}}\tag{f.13}\label{eq:f.13}\end{equation*}
-
 如果 \(\alpha\) (或 \(\alpha'\) ) 是一个负整数, \(\alpha = -n\), 应用 (f.11) 式, 我们还可写成
 \begin{equation*}\archiveformula{\begin{array}{r l} \mathrm{J}_{\gamma}^{00} (- n, \alpha^{\prime}) & = 2^{\gamma} \frac{\Gamma (\gamma) (\gamma - \alpha^{\prime}) (\gamma - \alpha^{\prime} + 1) \cdots (\gamma - \alpha^{\prime} + n - 1)}{\gamma (\gamma + 1) \cdots (\gamma + n - 1)} \times \\ & \quad \times (- 1)^{n} (k + k^{\prime})^{- n + \alpha^{\prime} - \gamma} (k - k^{\prime})^{n - \alpha^{\prime}} \mathrm{F} \left[ - n, \alpha^{\prime}, \alpha^{\prime} + 1 - n - \gamma , \left(\frac{k + k^{\prime}}{k - k^{\prime}}\right)^{2} \right]. \end{array}}\tag{f.14}\label{eq:f.14}\end{equation*}
-
 \(J_{\gamma}^{sp}(\alpha,\alpha')\) 的一般公式也可以推导出来,但是它过于复杂不便应用.更方便的办法是应用递推公式,它可以把 \(J_{\gamma}^{sp}(\alpha,\alpha')\) 的积分式化成 s=p=0 的积分式.我们把它写出来,不加证明\footnote{具体推导见 W. Gordon, Annalen der Physik[5]2,1031,1929.}.公式
 \begin{equation*}\archiveformula{\mathrm{J}_{\gamma}^{s p} (\alpha , \alpha^{\prime}) = \frac{\gamma - 1}{k} \left\{\mathrm{J}_{\gamma - 1}^{s, p - 1} (\alpha , \alpha^{\prime}) - \mathrm{J}_{\gamma - 1}^{s, p - 1} (\alpha - 1, \alpha^{\prime}) \right\},}\tag{f.15}\label{eq:f.15}\end{equation*}
-
 % Source PDF p. 618
 可使 \(\mathrm{J}_{\gamma}^{sp}(\alpha, \alpha')\) 化成 \(p = 0\) 的积分式. 然后, 公式
 \begin{equation*}\archiveformula{\begin{array}{r l} \mathrm{J}_{\gamma}^{s + 1, 0} (\alpha , \alpha^{\prime}) & = \frac{4}{k^{2} - k^{\prime 2}} \left\{\left[ \frac{\gamma}{2} (k - k^{\prime}) - k \alpha + k^{\prime} \alpha^{\prime} - k^{\prime} s \right] \mathrm{J}_{\gamma}^{s 0} (\alpha , \alpha^{\prime}) + \right. \\ & \quad \left. + s (\gamma - 1 + s - 2 \alpha^{\prime}) \mathrm{J}_{\gamma}^{s - 1, 0} (\alpha , \alpha^{\prime}) + 2 \alpha^{\prime} s \mathrm{J}_{\gamma}^{s - 1, 0} (\alpha , \alpha^{\prime} + 1) \right\} \end{array}}\tag{f.16}\label{eq:f.16}\end{equation*}
-
 最后可使 \(\mathrm{J}_{\gamma}^{sp}(\alpha,\alpha^{\prime})\) 化成 s=p=0 的积分式.

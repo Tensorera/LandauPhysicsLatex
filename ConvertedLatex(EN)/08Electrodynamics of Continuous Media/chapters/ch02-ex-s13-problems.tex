@@ -3,39 +3,35 @@
 % Source PDF p. 70
 \noindent \textbf{PROBLEM 1.} Determine the field of a pyroelectric sphere in a vacuum.
 
-\noindent \textbf{SOLUTION.} The field inside the sphere is uniform, and the field and induction are related by \(2E = -D\) (as follows from \eqref{eq:8.1} when \(\mathfrak{E} = 0\), i.e. when there is no applied external field). Substituting in \eqref{eq:13.1}, we obtain the equation \(2E_{t} + \varepsilon_{\mathrm{a}}E_{k} = -D_{0t}\). We take the coordinate axes to be the principal axes of the tensor \(\varepsilon_{\mathrm{a}}\). Then this equation gives \(E_{i} = -D_{0i}/(2 + e^{i\theta})\). The polarization of the sphere is \(P_{i} = (D_{i} - E_{i})/4\pi = 3D_{0i}/4\pi(2 + e^{i\theta})\). The field outside the sphere is that of an electric dipole with moment \(\mathcal{P} = \mathbf{PV}\).
+\noindent \textbf{SOLUTION.} The field inside the sphere is uniform, and the field and induction are related by \(2E = -D\) (as follows from \eqref{eq:8.1} when \(\mathfrak{E} = 0\), i.e. when there is no applied external field). Substituting in \eqref{eq:13.1}, we obtain the equation \(2E_{i} + \varepsilon_{ik}E_{k} = -D_{0i}\). We take the coordinate axes to be the principal axes of the tensor \(\varepsilon_{ik}\). Then this equation gives \(E_{i} = -D_{0i}/(2 + \varepsilon^{(i)})\). The polarization of the sphere is \(P_{i} = (D_{i} - E_{i})/4\pi = 3D_{0i}/4\pi(2 + \varepsilon^{(i)})\). The field outside the sphere is that of an electric dipole with moment \(\mathcal{P} = \mathbf{P}V\).
 
 \noindent \textbf{PROBLEM 2.} Determine the field of a point charge in a homogeneous anisotropic medium.\footnote{In Problems 2–6 the anisotropic dielectric is assumed to be non-pyroelectric.}
 
 \noindent \textbf{SOLUTION.} The field of a point charge is given by the equation div \(\mathbf{D} = 4\pi e\delta(\mathbf{r})\) (the charge being at the origin). In an anisotropic medium \(D_{i} = \varepsilon_{ik}E_{k} = -\varepsilon_{ik}\partial \phi /\partial x_{k}\); taking the coordinate axes \(x,y,z\) along the principal axes of the tensor \(\varepsilon_{ik}\), we obtain for the potential the equation
-\begin{equation*}\archiveformula{\varepsilon^{(x)} \partial^{2} \phi / \partial x^{2} + \varepsilon^{(y)} \partial^{2} \phi / \partial y^{2} + \varepsilon^{(z)} \partial^{2} \phi / \partial z^{2} = - 4 \pi e \hat{c} (\mathbf{r}).}\end{equation*}
-
-\archivenote{† In referring to symmetry conditions, we are regarding the crystal as an infinite medium. For a finite crystal, the exact value of the total dipole moment may depend (in an ionic crystal) on which crystal planes form its faces and whether these planes contain ions of only one sign or are electrically neutral. However, in macroscopic electrodynamics, which implies averaging over physically infinitesimal volumes, it is reasonable to consider that the position of the faces relative to the crystal lattice is averaged also. In consequence of this averaging, D \(_{0}\) vanishes in any non-pyroelectric finite crystal, and in a pyroelectric one is independent of the face configuration.}
-
+\begin{equation*}\archiveformula{\varepsilon^{(x)} \partial^{2} \phi / \partial x^{2} + \varepsilon^{(y)} \partial^{2} \phi / \partial y^{2} + \varepsilon^{(z)} \partial^{2} \phi / \partial z^{2} = - 4 \pi e \delta (\mathbf{r}).}\end{equation*}
+% Note attached at its original reference.
 % Source PDF p. 71
 By the introduction of new variables
-\begin{equation*}\archiveformula{x^{\prime} = x / \sqrt{\varepsilon^{(x)}}, \qquad y^{\prime} = y / \sqrt{\varepsilon^{(y)}}, \qquad z^{\prime} = z \sqrt{\varepsilon^{(z)}},}\tag{1}\end{equation*}
+\begin{equation*}\archiveformula{x^{\prime} = x / \sqrt{\varepsilon^{(x)}}, \qquad y^{\prime} = y / \sqrt{\varepsilon^{(y)}}, \qquad z^{\prime} = z / \sqrt{\varepsilon^{(z)}},}\tag{1}\end{equation*}
 this becomes
-\begin{equation*}\archiveformula{\angle^{\prime} \phi = - \frac{4 \pi e}{\sqrt{\left(\varepsilon^{(x)} \varepsilon^{(y)} \varepsilon^{(z)}\right)}} \delta(\mathbf{r}^{\prime})}\end{equation*}
-which formally differs from the equation for the field in a vacuum only in that \(e\) is replaced by \(e' = e_i / \sqrt{e^{(x)}e^{(y)}e^{(z)}}\). Hence
+\begin{equation*}\archiveformula{\Delta^{\prime} \phi = - \frac{4 \pi e}{\sqrt{\left(\varepsilon^{(x)} \varepsilon^{(y)} \varepsilon^{(z)}\right)}} \delta(\mathbf{r}^{\prime})}\end{equation*}
+which formally differs from the equation for the field in a vacuum only in that \(e\) is replaced by \(e' = e / \sqrt{\varepsilon^{(x)}\varepsilon^{(y)}\varepsilon^{(z)}}\). Hence
 \begin{equation*}\archiveformula{\phi = \frac{e^{\prime}}{r^{\prime}} = \frac{e}{\sqrt{\left(\varepsilon^{(x)} \varepsilon^{(y)} \varepsilon^{(z)}\right)}} \left[ \frac{x^{2}}{\varepsilon^{(x)}} + \frac{y^{2}}{\varepsilon^{(y)}} + \frac{z^{2}}{\varepsilon^{(z)}} \right]^{- \frac{1}{2}}.}\end{equation*}
-
 In tensor notation, independent of the system of coordinates chosen, we have
 \begin{equation*}\archiveformula{\phi = e / \sqrt{(| \varepsilon | \varepsilon^{- 1} {}_{i k} x_{i} x_{k})},}\end{equation*}
 where \(|\varepsilon|\) is the determinant of the tensor \(\varepsilon_{ik}\).
 
 \noindent \textbf{PROBLEM 3.} Determine the capacitance of a conducting sphere, with radius \(a\), in an anisotropic dielectric medium.
 
-\noindent \textbf{SOLUTION.} By the transformation shown in Problem 2, the determination of the field of a sphere with charge \(e\) in an anisotropic medium reduces to the determination of the field in a vacuum due to a charge \(e'\) distributed over the surface of the ellipsoid \(\varepsilon_{ik} x_i' x_k' = \varepsilon^{(x)} x^2 + \varepsilon^{(y)} y^2 + \varepsilon^{(z)} z^2 = a^2\). Using formula \eqref{eq:4.14} for the potential due to an ellipsoid, we find the required capacitance to be given by
+\noindent \textbf{SOLUTION.} By the transformation shown in Problem 2, the determination of the field of a sphere with charge \(e\) in an anisotropic medium reduces to the determination of the field in a vacuum due to a charge \(e'\) distributed over the surface of the ellipsoid \(\varepsilon_{ik} x_i' x_k' = \varepsilon^{(x)} x'^{2} + \varepsilon^{(y)} y'^{2} + \varepsilon^{(z)} z'^{2} = a^2\). Using formula \eqref{eq:4.14} for the potential due to an ellipsoid, we find the required capacitance to be given by
 \begin{equation*}\archiveformula{\frac{1}{C} = \frac{1}{2 \sqrt{\left(\varepsilon^{(x)} \varepsilon^{(y)} \varepsilon^{(z)}\right)}} \int_{0}^{\infty} \left[ \left(\xi + \frac{a^{2}}{\varepsilon^{(x)}}\right) \left(\xi + \frac{a^{2}}{\varepsilon^{(y)}}\right) \left(\xi + \frac{a^{2}}{\varepsilon^{(z)}}\right) \right]^{- \frac{1}{2}} d \xi .}\end{equation*}
 
 \noindent \textbf{PROBLEM 4.} Determine the field in a flat anisotropic plate in a uniform external field \(\mathfrak{E}\).
 
-\noindent \textbf{SOLUTION.} From the condition of continuity of the tangential component of the field it follows that \(\mathbf{E} = \mathbf{C} + A\mathbf{n}\), where \(\mathbf{E}\) is the uniform field inside the plate, a unit vector normal to its surface, and \(A\) a constant. The constant is determined from the condition of continuity of the normal component of the induction, \(\mathbf{n} \cdot \mathbf{D} = \mathbf{n} \cdot \mathbf{C}\), or \(n_i e_{ik} E_k = n_i e_{ik} \mathbf{E}_k + A e_{ik} n_i n_k = \mathbf{C}_i n_i\). Hence \(A = -(e_{ik} - \delta_{ik}) n_i \mathbf{E}_k / e_{im} n_i n_m\). In fact,
+\noindent \textbf{SOLUTION.} From the condition of continuity of the tangential component of the field it follows that \(\mathbf{E} = \mathfrak{E} + A\mathbf{n}\), where \(\mathbf{E}\) is the uniform field inside the plate, \(\mathbf n\) a unit vector normal to its surface, and \(A\) a constant. The constant is determined from the condition of continuity of the normal component of the induction, \(\mathbf{n} \cdot \mathbf{D} = \mathbf{n} \cdot \mathfrak{E}\), or \(n_i \varepsilon_{ik} E_k = n_i \varepsilon_{ik} \mathfrak{E}_k + A \varepsilon_{ik} n_i n_k = \mathfrak{E}_i n_i\). Hence \(A = -(\varepsilon_{ik} - \delta_{ik}) n_i \mathfrak{E}_k / \varepsilon_{im} n_i n_m\). In fact,
 
 In particular, if the external field is along the normal to the plate (the z-direction), we have
-\begin{equation*}\archiveformula{A = \mathfrak{C} (1 - \varepsilon_{z z}) / \varepsilon_{z z}.}\end{equation*}
-
+\begin{equation*}\archiveformula{A = \mathfrak{E} (1 - \varepsilon_{z z}) / \varepsilon_{z z}.}\end{equation*}
 If it is parallel to the plate and in the \(x\) -direction, then
 \begin{equation*}\archiveformula{A = - \mathfrak{E} \varepsilon_{z x} / \varepsilon_{z z}.}\end{equation*}
 
@@ -43,16 +39,14 @@ If it is parallel to the plate and in the \(x\) -direction, then
 
 \noindent \textbf{SOLUTION.} According to \eqref{eq:8.2} we have for the field inside the sphere \(E_{x} = 3\mathfrak{E}_{x} / (\varepsilon^{(x)} + 2)\), and similarly for \(E_{y}\), \(E_{z}\). Here the axes of \(x, y, z\) are taken to be the principal axes of the tensor \(\varepsilon_{ik}\). Hence the components of the dipole moment of the sphere are
 \begin{equation*}\archiveformula{\mathcal{P}_{x} = \frac{4}{3} \pi a^{3} P_{x} = \frac{\varepsilon^{(x)} - 1}{\varepsilon^{(x)} + 2} a^{3} \mathfrak{E}_{x}, \text{ etc. }}\end{equation*}
-
 The components of the torque on the sphere are
 \begin{equation*}\archiveformula{K_{z} = (\mathcal{P} \times \mathfrak{E})_{z} = 3 a^{3} \mathfrak{E}_{x} \mathfrak{E}_{y} (\varepsilon^{(x)} - \varepsilon^{(y)}) / (\varepsilon^{(x)} + 2) (\varepsilon^{(y)} + 2),}\end{equation*}
 and similarly for \(K_{x}, K_{y}\).
 
 \noindent \textbf{PROBLEM 6.} An infinite anisotropic medium contains a spherical cavity with radius \(a\). Express the field in the cavity in terms of the uniform field \(E^{(e)}\) far from the cavity.
+% Duplicate permittivity list; retained in the solution below.
 
-\archivenote{\(1 / \varepsilon^{(x)},\allowbreak 1 / \varepsilon^{(y)},\allowbreak 1 / \varepsilon^{(z)}\)}
-
-\noindent \textbf{SOLUTION.} The transformation (1) of Problem 2 reduces the equation for the field potential in the medium to Laplace's equation for the field in a vacuum. The equation for the field potential in the cavity is transformed into that for the potential in a medium with permittivities \(1 / \varepsilon^{(s)}\), \(1 / \varepsilon^{(t)}\), \(1 / \varepsilon^{(z)}\). Moreover, the sphere is transformed into
+\noindent \textbf{SOLUTION.} The transformation (1) of Problem 2 reduces the equation for the field potential in the medium to Laplace's equation for the field in a vacuum. The equation for the field potential in the cavity is transformed into that for the potential in a medium with permittivities \(1 / \varepsilon^{(x)}\), \(1 / \varepsilon^{(y)}\), \(1 / \varepsilon^{(z)}\). Moreover, the sphere is transformed into
 % Source PDF p. 72
 an ellipsoid with semiaxes \(a / \sqrt{\varepsilon^{(x)}}\), \(a / \sqrt{\varepsilon^{(y)}}\), \(a / \sqrt{\varepsilon^{(z)}}\). Let \(n^{(x)}, n^{(y)}, n^{(z)}\) be the depolarizing factors of such an ellipsoid (given by formulae \eqref{eq:4.25}). Applying formula \eqref{eq:8.7} to the field of this ellipsoid, we obtain the relation
 \begin{equation*}\archiveformula{(1 - n^{(x)}) \frac{\partial \phi^{(i)}}{\partial x^{\prime}} + \frac{n^{(x)}}{\varepsilon^{(x)}} \frac{\partial \phi^{(i)}}{\partial x^{\prime}} = \frac{\partial \phi^{(e)}}{\partial x^{\prime}},}\end{equation*}

@@ -1,10 +1,9 @@
 \setcounter{section}{29}\section{快速振动场中的运动}\label{sec:30}
 
 % Source PDF p. 109
-我们研究同时受定常势场 \(U\) 和随时间变化的高频力
+我们研究同时受定常势场 \(U\) 和随时间变化的高频\termEN{high frequency}力
 \begin{equation*}\archiveformula{f = f_{1} \cos \omega t + f_{2} \sin \omega t}\tag{30.1}\label{eq:30.1}\end{equation*}
-
-作用的质点的运动, 其中 \(f_{1}, f_{2}\) 仅是坐标的函数. 高频是指频率满足条件 \(\omega \gg 1/T\), 其中 T 与质点仅在定常场 U 中运动的周期有相同的数量级. 从大小上讲, 并不假设 f 比场 U 相应的力弱. 但是我们将假设这个力引起的质点振动位移 (下文用 \(\xi\) 表示) 很小.
+作用的质点的运动, 其中 \(f_{1}, f_{2}\) 仅是坐标的函数. 高频是指频率满足条件 \(\omega \gg 1/T\), 其中 T 与质点仅在定常场\termEN{time-independent field} U 中运动的周期有相同的数量级. 从大小上讲, 并不假设 f 比场 U 相应的力弱. 但是我们将假设这个力引起的质点振动位移 (下文用 \(\xi\) 表示) 很小.
 
 为了简化计算,我们首先研究在仅依赖于空间坐标 x 的力场中的一维运动.那么质点运动方程为\footnote{坐标 \(x\) 不一定是笛卡儿坐标, 因而系数 \(m\) 不一定是质点的质量, 也不一定像在\eqref{eq:30.2}中那样假设是常数. 但是, 这个假设并不影响最后的结果 (见本节最后一个脚注).}
 \begin{equation*}\archiveformula{m \ddot{x} = - \frac{\mathrm{d} U}{\mathrm{d} x} + f.}\tag{30.2}\label{eq:30.2}\end{equation*}
@@ -17,29 +16,23 @@
 
 将\eqref{eq:30.3}代入\eqref{eq:30.2}并按 \(\xi\) 的幂展开,精确到一阶项,得
 \begin{equation*}\archiveformula{m \ddot{X} + m \ddot{\xi} = - \frac{\mathrm{d} U}{\mathrm{d} X} - \xi \frac{\mathrm{d}^{2} U}{\mathrm{d} X^{2}} + f (X, t) + \xi \frac{\partial f}{\partial X}.}\tag{30.4}\label{eq:30.4}\end{equation*}
-
 在这个方程中出现了不同性质的项,即振动项和平稳项.显然,方程两边它们应该分别对应相等.对于振动项,只需写出
 \begin{equation*}\archiveformula{m \ddot{\xi} = f (X, t),}\tag{30.5}\label{eq:30.5}\end{equation*}
-
 其它项包含小量 \(\xi\) ，因此是高阶小量(但是导数 \(\ddot{\xi}\) 正比于大的量 \(\omega^2\) ，因而不是小
-
 % Source PDF p. 110
 量). 将\eqref{eq:30.1}代入\eqref{eq:30.5}, 积分(这时将 X 看作常数)得
 \begin{equation*}\archiveformula{\xi = - \frac{f}{m \omega^{2}}.}\tag{30.6}\label{eq:30.6}\end{equation*}
-
 现在,我们将方程\eqref{eq:30.4}对时间平均(按上面所指的意思).因为 f 和 \(\xi\) 的一次幂的平均值为零,可得方程
 \begin{equation*}\archiveformula{m \ddot{X} = - \frac{\mathrm{d} U}{\mathrm{d} X} + \overline{{\xi \frac{\partial f}{\partial X}}} = - \frac{\mathrm{d} U}{\mathrm{d} X} - \frac{1}{m \omega^{2}} \overline{{f \frac{\partial f}{\partial X}}},}\end{equation*}
-
 该方程只包含函数 \(X(t)\).方程可以重新写为
 \begin{equation*}\archiveformula{m \ddot{X} = - \frac{\mathrm{d} U_{\text{ eff }}}{\mathrm{d} X},}\tag{30.7}\label{eq:30.7}\end{equation*}
-其中“有效势能”定义为①
+其中“有效势能”定义为\footnote{在 \(m\) 依赖于 \(x\) 的情况下，经过较长的计算可以证明，公式\eqref{eq:30.7}和\eqref{eq:30.8}还是成立的.}
 \begin{equation*}\archiveformula{U_{\mathrm{eff}} = U + \frac{1}{2 m \omega^{2}} \overline{{{f^{2}}}} = U + \frac{1}{4 m \omega^{2}} (f_{1}^{2} + f_{2}^{2}).}\tag{30.8}\label{eq:30.8}\end{equation*}
-
 比较此式和\eqref{eq:30.6}可见,附加到场 U 中的项不是别的,正是振动动能的平均值
 \begin{equation*}\archiveformula{U_{\text{ eff }} = U + \frac{m}{2} \overline{{\dot{\xi}^{2}}}.}\tag{30.9}\label{eq:30.9}\end{equation*}
 
 可见,对振动平均后的质点的运动,与在定常势场 U 加上正比于变场幅值平方的定常场中的运动相同.
 
-所得的结果很容易推广到用广义坐标 \(q_{t}\) 描述的任意自由度系统. 有效势能表达式不是\eqref{eq:30.8}, 而是
+所得的结果很容易推广到用广义坐标 \(q_{i}\) 描述的任意自由度系统. 有效势能表达式不是\eqref{eq:30.8}, 而是
 \begin{equation*}\archiveformula{U_{\text{ eff }} = U + \frac{1}{2 \omega^{2}} \sum_{i, k} a_{i k}^{- 1} \overline{{f_{i} f_{k}}} = U + \sum_{i, k} \frac{a_{i k}}{2} \overline{{\dot{\xi}_{i} \dot{\xi}_{k}}},}\tag{30.10}\label{eq:30.10}\end{equation*}
-其中量 \(a_{ik}^{-1}\) (一般来说为坐标的函数) 是系统的动能\eqref{eq:5.5}的系数 \(a_{ik}\) 构成的矩阵之逆矩阵的元素.
+其中量 \(a_{ik}^{-1}\) (一般来说为坐标的函数) 是系统的动能\eqref{eq:5.5}的系数 \(a_{ik}\) 构成的矩阵之逆矩阵\termEN{matrix inverse}的元素.

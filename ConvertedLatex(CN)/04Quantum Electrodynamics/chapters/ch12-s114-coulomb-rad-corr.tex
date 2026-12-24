@@ -5,64 +5,50 @@
 
 如果忽略修正, 固定中心 (有电荷 \(e_1\) ) 的场由库仑标势 \(\Phi \equiv A_0^{(e)} = e_1 / r\) 给出. 其三维傅里叶展开的分量为
 \begin{equation*}\archiveformula{\Phi (\pmb {k}) \equiv A_{0}^{(e)} (\pmb {k}) = 4 \pi e_{1} / \pmb {k}^{2}.}\end{equation*}
-
 在将辐射修正包括进来时, 这个场可用 “有效场” 代替
 \begin{equation*}\archiveformula{\mathcal{A}_{0}^{(e)} = A_{0}^{(e)} + \mathcal{D}_{0 \rho} \frac{\mathcal{P}^{\rho \lambda}}{4 \pi} A_{\lambda}^{(e)} = A_{0}^{(e)} + \frac{1}{4 \pi} \mathcal{P D} A_{0}^{(e)}}\tag{114.1}\label{eq:114.1}\end{equation*}
-
-\archivenote{① 这样得到的解析延拓, 如应该的那样, 是割线上边界的延拓, 因为 \(\xi\) 平面上的半圆对应 \(t\) 的上半平面.}
-
+% 原注已归入引用处。
 % Source PDF p. 510
 (参见 \eqref{eq:103.15} 式). 第二项给出我们要求解的标势的改变. 在对 \(\mathcal{P}(k^2)\) 微扰论的一级近似, 我们必须取 \hyperref[sec:113]{\S~113} 推出的表示式, 并将 \(\mathcal{D}(k^2)\) 用零级近似代替:
 \begin{equation*}\archiveformula{\mathcal{D} (k^{2}) \approx D (k^{2}) = - 4 \pi / k^{2}.}\end{equation*}
-
 于是对势的辐射修正为
 \begin{equation*}\archiveformula{\delta \Phi (\boldsymbol{k}) = - \frac{4 \pi e_{1}}{(\boldsymbol{k}^{2})^{2}} \mathcal{P} (- \boldsymbol{k}^{2}).}\tag{114.2}\label{eq:114.2}\end{equation*}
+
 为了确定这个修正在坐标表象中的表示, 我们必须作逆傅里叶变换:
 \begin{equation*}\archiveformula{\delta \Phi (\pmb {r}) = \int \mathrm{e}^{\mathrm{i} \pmb {k} \cdot \pmb {r}} \delta \Phi (\pmb {k}) \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}}.}\tag{114.3}\label{eq:114.3}\end{equation*}
-
 由于 \(\delta\Phi(\boldsymbol{k})\) 只是 \(t=-k^{2}\) 的函数, 对角度的积分给出
 \begin{equation*}\archiveformula{\delta \Phi (r) = \frac{1}{4 \pi^{2}} \int_{0}^{\infty} \delta \Phi (t) \frac{\sin (r \sqrt{- t})}{r} \mathrm{d} (- t) = \frac{1}{4 \pi^{2} r} \mathrm{Im} \int_{- \infty}^{\infty} \delta \Phi (- y^{2}) \mathrm{e}^{\mathrm{i} r y} y \mathrm{d} y}\end{equation*}
-
 在最后的变换中, 我们用到被积函数是 \(y = \sqrt{-t}\) 的偶函数这个事实. 积分回路可以被移到 \(y\) 的上半平面, 并使之与函数 \(\mathcal{P}(-y^2)\) 的割线一致 (\hyperref[fig:20]{图 20}).
 
 \phantomsection\label{fig:20}\archiveimage{0.206}{p0510-0501.jpg}\archivecaption{\hyperref[fig:20]{图20}}
-
-这条割线从点 \(2\mathrm{im}\) 开始沿虚轴向上延伸, 物理叶对应这条割线的左边. 将 \(y\) 换成新的变量, \(y = \mathrm{i}x\), 我们得到
+\noindent 这条割线从点 \(2\mathrm{im}\) 开始沿虚轴向上延伸, 物理叶对应这条割线的左边. 将 \(y\) 换成新的变量, \(y = \mathrm{i}x\), 我们得到
 \begin{equation*}\archiveformula{\delta \Phi (r) = \frac{1}{2 \pi^{2} r} \int_{2 m}^{\infty} \mathrm{Im} \delta \Phi (x^{2}) \mathrm{e}^{- r x} x \mathrm{d} x.}\end{equation*}
-
 最后, 回到对 \(t = x^2\) 的积分, 我们有
 \begin{equation*}\archiveformula{\delta \Phi (r) = \frac{1}{4 \pi^{2} r} \int_{4 m^{2}}^{\infty} \mathrm{Im} \delta \Phi (t) \mathrm{e}^{- r \sqrt{t}} \mathrm{d} t.}\tag{114.4}\label{eq:114.4}\end{equation*}
-
 虚部
 \begin{equation*}\archiveformula{\mathrm{Im} \delta \Phi (t) = - \frac{4 \pi e}{t^{2}} \mathrm{Im} \mathcal{P} (t)}\end{equation*}
-
 % Source PDF p. 511
 取自 \eqref{eq:113.8} 式, 并在作明显的变量变换后, 我们有
 \begin{equation*}\archiveformula{\Phi (r) = \frac{e_{1}}{r} + \delta \Phi (r) = \frac{e_{1}}{r} \left\{1 + \frac{2 \alpha}{3 \pi} \int_{1}^{\infty} \mathrm{e}^{- 2 m r \zeta} \left(1 + \frac{1}{2 \zeta^{2}}\right) \frac{\sqrt{\zeta^{2} - 1}}{\zeta^{2}} \mathrm{d} \zeta \right\}}\tag{114.5}\label{eq:114.5}\end{equation*}
-
 (E. A. Uehling, R. Serber, 1935).
 
 这个积分可以在两个极限情形计算. 我们先取小 \(r\) 的极限 \((mr \ll 1)\), 将括号中的第一项的积分分成两部分:
 \begin{equation*}\archiveformula{I = \int_{1}^{\infty} \mathrm{e}^{- 2 m r \zeta} \frac{\sqrt{\zeta^{2} - 1}}{\zeta^{2}} \mathrm{d} \zeta = \int_{1}^{\zeta_{1}} \dots \mathrm{d} \zeta + \int_{\zeta_{1}}^{\infty} \dots \mathrm{d} \zeta \equiv I_{1} + I_{2},}\end{equation*}
 其中选取 \(\zeta_{1}\) 使得 \(1 / mr\gg \zeta_1\gg 1\).结果,在第一个积分中我们可以取 \(r = 0\) ，因此
 \begin{equation*}\archiveformula{I_{1} \approx \int_{1}^{\zeta_{1}} \frac{\sqrt{\zeta^{2} - 1}}{\zeta^{2}} \mathrm{d} \zeta \approx \ln 2 \zeta_{1} - 1.}\end{equation*}
-
 另一方面, 在 \(I_{2}\) 中, 可以从 \(\zeta^2 - 1\) 中将 1 略去:
 \begin{equation*}\archiveformula{I_{2} \approx \int_{\zeta_{1}}^{\infty} \mathrm{e}^{- 2 m r \zeta} \frac{\mathrm{d} \zeta}{\zeta} = - \ln \zeta_{1} \cdot \mathrm{e}^{- 2 m r \zeta_{1}} + 2 m r \int_{\zeta_{1}}^{\infty} \mathrm{e}^{- 2 m r \zeta} \ln \zeta \mathrm{d} \zeta .}\end{equation*}
-
 在指数及积分的下限中, 允许取 \(\zeta_{1} = 0\). 于是, 做变量变换 \(2mr\zeta = x\) 后, 我们有
 \begin{equation*}\archiveformula{I_{2} = - \ln (2 \zeta_{1}) + \ln \frac{1}{m r} + \int_{0}^{\infty} \mathrm{e}^{- x} \ln x \mathrm{d} x = - \ln (2 \zeta_{1}) + \ln \frac{1}{m r} - C,}\end{equation*}
 其中 \(C = 0.577 \cdots\) 为欧拉常数.
 
 在 \eqref{eq:114.5} 式第二项的积分中, 我们可以直接取 \(r = 0\):
 \begin{equation*}\archiveformula{I_{3} \approx \frac{1}{2} \int_{1}^{\infty} \frac{\sqrt{\zeta^{2} - 1}}{\zeta^{4}} \mathrm{d} \zeta = \frac{1}{6}.}\end{equation*}
-
 将这三个积分相加后, \(\zeta_{1}\) 消失, 留下
 \begin{equation*}\archiveformula{\Phi (r) = \frac{e_{1}}{r} \left[ 1 + \frac{2 \alpha}{3 \pi} \left(\ln \frac{1}{m r} - C - \frac{5}{6}\right) \right], \quad r \ll \frac{1}{m}.}\tag{114.6}\label{eq:114.6}\end{equation*}
 
 当 \(mr \gg 1\) 时, 在积分中范围 \(\zeta - 1 \sim 1 / mr \ll 1\) 是重要的. 作变量变换 \(\zeta = 1 + \xi\), 所用的变换将其简化为
 \begin{equation*}\archiveformula{\mathrm{e}^{- 2 m r} \int_{0}^{\infty} \mathrm{e}^{- 2 m r \xi} \cdot \frac{3}{2} \sqrt{2 \xi} \mathrm{d} \xi = \frac{3}{8 (m r)^{3 / 2}} \sqrt{\pi} \mathrm{e}^{- 2 m r}.}\end{equation*}
-
 因此, 在此情形,\footnote{在 \(\delta \Phi(r)\) 中因子 \(e^{-2mr}\) 的来源从初始积分 \eqref{eq:114.4} 的形式看是很明显的: 当 \(r\) 大时, 重要的 \(t\) 值在靠近积分下限处. 因此指数由函数 \(\delta \Phi(t)\) 的第一个奇点位置决定.}
 \begin{equation*}\archiveformula{\Phi (r) = \frac{e_{1}}{r} \left(1 + \frac{\alpha}{4 \sqrt{\pi}} \frac{\mathrm{e}^{- 2 m r}}{(m r)^{3 / 2}}\right), \quad r \gg \frac{1}{m}.}\tag{114.7}\label{eq:114.7}\end{equation*}
 

@@ -3,46 +3,36 @@
 % Source PDF p. 218
 在上节中所得到的物态方程\eqref{eq:74.6}实质上是压强按 \(\frac{1}{V}\) 幂次的展开式中的头两项：
 \begin{equation*}\archiveformula{P = \frac{N T}{V} \left(1 + \frac{N B (T)}{V} + \frac{N^{2} C (T)}{V^{2}} + \dots\right).}\tag{75.1}\label{eq:75.1}\end{equation*}
-
 展开式的第一项与理想气体相对应,第二项是考虑到一对分子的相互作用时得到的,而以后各项必然涉及三个、四个等多个分子的相互作用\footnote{展开所用的无量纲小参量,实际上是单分子“体积” \(v_{0}\) 与一个分子所占气体体积 \(\frac{V}{N}\) 之比即 \(\frac{Nv_{0}}{V}\).}.
 
 展开式\eqref{eq:75.1}中的系数 \(B, C, \cdots\) 称为第二、第三、…位力系数。为了确定这些量，从计算势 \(\Omega\) 着手比自由能方便。我们仍旧考虑单原子气体，并从普遍公式\eqref{eq:35.5}出发，将之应用于同种粒子构成的气体得到：
 \begin{equation*}\archiveformula{\mathrm{e}^{- \Omega / T} = \sum_{N = 0}^{\infty} \frac{1}{N !} \mathrm{e}^{\mu N / T} \int \mathrm{e}^{- E_{N} (p, q) / T} \mathrm{d} \Gamma_{N}.}\tag{75.2}\label{eq:75.2}\end{equation*}
-
 我们引入了因子 \(\frac{1}{N!}\), 之后, 积分就可简单地遍及 \(N\) 粒子系统的整个相空间取 (参看\eqref{eq:31.7}).
 
 在对 N 求和的依次各项中, 能量 \(E_{N}(p,q)\) 具有如下的形式. 当 N=0 时, 当然 \(E_{0}(p,q)\equiv0\). 当 N=1 时, 它就是一个原子的动能:
 \begin{equation*}\archiveformula{E_{1} (p, q) = \frac{p^{2}}{2 m}.}\end{equation*}
-
 当 \(N = 2\) 时，它由两个原子的动能以及它们的相互作用能组成：
 \begin{equation*}\archiveformula{E_{2} (p, q) = \sum_{a = 1}^{2} \frac{P_{a}^{2}}{2 m} + U_{12}.}\end{equation*}
-
 类似地，
 \begin{equation*}\archiveformula{E_{3} (p, q) = \sum_{a = 1}^{3} \frac{p_{a}^{2}}{2 m} + U_{123},}\end{equation*}
 式中 \(U_{123}\) 是三个原子的相互作用能（一般来讲，它不能归结为和式 \(U_{12} + U_{13} + U_{23}\) ).其余类推.
-
 % Source PDF p. 219
 把这些表达式代入\eqref{eq:75.2}，并引进记号
 \begin{equation*}\archiveformula{\xi = \frac{\mathrm{e}^{\mu / T}}{(2 \pi \hbar)^{3}} \int \mathrm{e}^{- p^{2} / 2 m T} \mathrm{d}^{3} p = \left(\frac{m T}{2 \pi \hbar^{2}}\right)^{3 / 2} \mathrm{e}^{\mu / T}.}\tag{75.3}\label{eq:75.3}\end{equation*}
-
 以后我们将看到:这个表达式不是别的,而就是
 \begin{equation*}\archiveformula{\xi = \frac{P_{\mathrm{id}}}{T},}\end{equation*}
 式中 \(P_{\mathrm{id}}\) 是理想气体在给定的 \(T\) 和 \(V\) 下的压强. 我们得到：
 \begin{equation*}\archiveformula{\begin{array}{l} \Omega = - T \ln \left(1 + \xi V + \frac{\xi^{2}}{2 !} \iint \mathrm{e}^{- U_{12} / T} \mathrm{d} V_{1} \mathrm{d} V_{2} + \right. \\ \left. + \frac{\xi^{3}}{3 !} \iiint \mathrm{e}^{- U_{123} / T} \mathrm{d} V_{1} \mathrm{d} V_{2} \mathrm{d} V_{3} + \dots\right). \end{array}}\end{equation*}
-
 \(U_{12}, U_{123} \cdots\) 中的每一个都只是原子间相对距离的函数；因此，采用原子相对坐标（如相对于第一个原子），积分的重数可降低一次，同时有附加因子 V：
 \begin{equation*}\archiveformula{\begin{array}{r l} \Omega = - P V & = - T \ln \left(1 + \xi V + \frac{\xi^{2} V}{2 !} \int \mathrm{e}^{- U_{12} / T} \mathrm{d} V_{2} + \right. \\ & \left. + \frac{\xi^{3} V}{3 !} \iint \mathrm{e}^{- U_{123} / T} \dot{\mathrm{d}} V_{2} \mathrm{d} V_{3} + \dots\right). \end{array}}\end{equation*}
-
 最后,把这个表达式按 \(\xi\) 的幂次展开;所得到的级数可以表示成形式
 \begin{equation*}\archiveformula{P = T \sum_{n = 1}^{\infty} \frac{J_{n}}{n !} \xi^{n},}\tag{75.4}\label{eq:75.4}\end{equation*}
 式中
 \begin{equation*}\archiveformula{\begin{array}{r l} J_{1} & = 1, \quad J_{2} = \int(\mathrm{e}^{- U_{12} / T} - 1) \mathrm{d} V_{2}, \\ J_{3} & = \iint (\mathrm{e}^{- U_{123} / T} - \mathrm{e}^{- U_{12} / T} - \mathrm{e}^{- U_{13} / T} - \mathrm{e}^{- U_{23} / T} + 2) \mathrm{d} V_{2} \mathrm{d} V_{3} \end{array}}\tag{75.5}\label{eq:75.5}\end{equation*}
-
 等等. 积分 \(J_{n}\) 的构成规则很明显: 只有在 \(n\) 个原子彼此很接近时, 也就是在 \(n\) 个原子相互碰撞时, \(J_{n}\) 中的被积式才显著地不等于零.
 
 把\eqref{eq:75.4}式对 \(\mu\) 求导数,我们就得到气体中的粒子数,因为
 \begin{equation*}\archiveformula{N = - \left(\frac{\partial \Omega}{\partial \mu}\right)_{T, V} = V \left(\frac{\partial P}{\partial \mu}\right)_{T, V}.}\end{equation*}
-
 注意到据定义\eqref{eq:75.3}有 \(\frac{\partial\xi}{\partial\mu}=\frac{\xi}{T}\) ，我们得到：
 \begin{equation*}\archiveformula{N = V \sum_{n = 1}^{\infty} \frac{J_{n}}{(n - 1) !} \xi^{n}.}\tag{75.6}\label{eq:75.6}\end{equation*}
 

@@ -1,51 +1,45 @@
-\archiveproblems{Problems‡}
+\archiveproblems{Problems}
 
 % Source PDF p. 125
-\noindent \textbf{PROBLEM 1.} Determine the scalar potential of the magnetic field of a closed linear current.
+\noindent \textbf{PROBLEM 1.} Determine the scalar potential of the magnetic field of a closed linear current.\footnote{In Problems 1–4, \(\mu\) = 1.}
 
 \noindent \textbf{SOLUTION.} We transform the curvilinear integral into one over a surface bounded by the curve, obtaining
-\begin{equation*}\archiveformula{\begin{array}{l} \mathbf{A} = \frac{J}{c} \oint \frac{\mathrm{d} \mathbf{1}}{R} = \frac{J}{c} \int \mathrm{d} \mathbf{f} \times \operatorname{grad} \frac{1}{R}, \\ \mathbf{B} = \operatorname{curl} \mathbf{A} = - \frac{J}{c} \int(\mathrm{d} \mathbf{f} \cdot \operatorname{grad}) \operatorname{grad} \frac{1}{R} \end{array}}\end{equation*}
-
-\archivenote{† See Fields, \hyperref[sec:44]{\S~44}. In the derivation there given, we use explicitly the idea of a current as the result of the motion of individual charged particles. Such a derivation is, of course, quite general, but formula \eqref{eq:30.16} can also be obtained by macroscopic arguments (see Problem 4).}
-
-\archivenote{‡ In Problems 1–4, \(μ\) = 1.}
-
+\begin{equation*}\archiveformula{\begin{array}{l} \mathbf{A} = \frac{J}{c} \oint \frac{\mathrm{d} \mathbf{l}}{R} = \frac{J}{c} \int \mathrm{d} \mathbf{f} \times \operatorname{grad} \frac{1}{R}, \\ \mathbf{B} = \operatorname{curl} \mathbf{A} = - \frac{J}{c} \int(\mathrm{d} \mathbf{f} \cdot \operatorname{grad}) \operatorname{grad} \frac{1}{R} \end{array}}\end{equation*}
+% Note attached at its original reference.
+% Note attached at its original reference.
 % Source PDF p. 126
 (where we have used the fact that \(\triangle (1 / R) = 0\) ). Since \(\mathbf{B} = -\mathrm{grad}\psi\), we have for the scalar potential
 \begin{equation*}\archiveformula{\psi = \frac{J}{c} \int \mathrm{d} \mathbf{f} \cdot \operatorname{grad} \frac{1}{R} = - \frac{J}{c} \int \frac{\mathrm{d} \mathbf{f} \cdot \mathbf{R}}{R^{3}}.}\end{equation*}
-
 The integral is, geometrically, the solid angle \(\Omega\) subtended by the closed contour at the point considered. The above-mentioned many-valuedness of the potential is seen from the fact that, as this point describes a closed path embracing the wire, the angle \(\Omega\) changes suddenly from \(2\pi\) to \(-2\pi\).
 
 \noindent \textbf{PROBLEM 2.} Find the magnetic field of a linear current flowing in a circle with radius \(a\).
 
 \noindent \textbf{SOLUTION.} We take the origin of cylindrical polar coordinates \(r, \phi, z\) at the centre of the circle, with the angle \(\phi\) measured from the plane which passes through the \(z\) -axis and the point at which the field is calculated. The vector potential has only one component, \(A_{\phi} = A(r,z)\), and by formula \eqref{eq:30.14} we have
-\begin{equation*}\archiveformula{\begin{array}{l} A_{\phi} = \frac{J}{c} \oint \frac{\cos \phi \mathrm{d} l}{R} \\ = \frac{2 J}{c} \int_{0}^{n} \frac{a \cos \phi \mathrm{d} \phi}{\sqrt{(a^{2} + r^{2} + z^{2} - 2 a r \cos \phi)}}. \end{array}}\end{equation*}
-
+\begin{equation*}\archiveformula{\begin{array}{l} A_{\phi} = \frac{J}{c} \oint \frac{\cos \phi \mathrm{d} l}{R} \\ = \frac{2 J}{c} \int_{0}^{\pi} \frac{a \cos \phi \mathrm{d} \phi}{\sqrt{(a^{2} + r^{2} + z^{2} - 2 a r \cos \phi)}}. \end{array}}\end{equation*}
 Putting \(\theta = \frac{1}{2} (\phi -\pi)\), we find
 \begin{equation*}\archiveformula{A_{\phi} = \frac{4 J}{c k} \sqrt{\frac{a}{r}} [ (1 - \frac{1}{2} k^{2}) K - E ],}\end{equation*}
 where \(k^2 = 4ar / [(a + r)^2 + z^2]\), and \(K\) and \(E\) are complete elliptic integrals of the first and second kinds:
 \begin{equation*}\archiveformula{K = \int_{0}^{\frac{1}{2} \pi} \frac{\mathrm{d} \theta}{\sqrt{(1 - k^{2} \sin^{2} \theta)}}, E = \int_{0}^{\frac{1}{2} \pi} \sqrt{(1 - k^{2} \sin^{2} \theta) \mathrm{d} \theta}.}\end{equation*}
-
 The components of the induction are
 \begin{equation*}\archiveformula{B_{\phi} = 0,}\end{equation*}
 \begin{equation*}\archiveformula{B_{r} = - \frac{\partial A_{\phi}}{\partial z} = \frac{J}{c} \frac{2 z}{r \sqrt{[ (a + r)^{2} + z^{2} ]}} \left[ - K + \frac{a^{2} + r^{2} + z^{2}}{(a - r)^{2} + z^{2}} E \right],}\end{equation*}
-\begin{equation*}\archiveformula{B_{\mathrm{g}} = \frac{1}{r} \frac{\partial}{\partial r} (r A_{\phi}) = \frac{J}{c} \frac{2}{\sqrt{[ (a + r)^{2} + z^{2} ]}} \left[ K + \frac{a^{2} - r^{2} - z^{2}}{(a - r)^{2} + z^{2}} E \right].}\end{equation*}
-
+\begin{equation*}\archiveformula{B_{z} = \frac{1}{r} \frac{\partial}{\partial r} (r A_{\phi}) = \frac{J}{c} \frac{2}{\sqrt{[ (a + r)^{2} + z^{2} ]}} \left[ K + \frac{a^{2} - r^{2} - z^{2}}{(a - r)^{2} + z^{2}} E \right].}\end{equation*}
 Here we have used the easily verified formulae
 \begin{equation*}\archiveformula{\frac{\partial K}{\partial k} = \frac{E}{k (1 - k^{2})} - \frac{K}{k}, \quad \frac{\partial E}{\partial k} = \frac{E - K}{k}.}\end{equation*}
-
 On the axis \((r = 0)\) we have \(B_{r} = 0\), \(B_{z} = 2\pi a^{2}J / c(a^{2} + z^{2})^{3 / 2}\), as can also be found by a straightforward calculation.
 
 \noindent \textbf{PROBLEM 3.} Determine the magnetic field in a cylindrical hole in a cylindrical conductor of infinite length carrying a current uniformly distributed over its cross-section (\hyperref[fig:18]{Fig. 18}).
 
-\noindent \textbf{SOLUTION.} If there were no hole, the field in the cylinder would be given by \(H_{y}^{\prime} = -2\pi jy / c\), \(H_{y}^{\prime} = 2\pi jx / c\). The dimensions and axes are as shown in \hyperref[fig:18]{Fig. 18}. If a current with density \(-j\) were to flow in the inner cylinder, it would produce a field \(H_{y}^{\prime} = 2\pi jy' / c\), \(H_{y}^{\prime} = -2\pi jx' / c\). The required field in the hole is obtained by superposing these two fields. Since \(x - x' = OO' = h\), and \(y = y'\), we have \(H_{x} = 0\), \(H_{y} = 2\pi jh / c = 2hJ / (b^{2} - a^{2})\), i.e., a uniform field in the \(y\) -direction.
+\phantomsection\label{fig:18}\archiveimage{0.537}{p0127-2391.jpg}\archivecaption{FIG. 18}
+
+\noindent \textbf{SOLUTION.} If there were no hole, the field in the cylinder would be given by \(H_x = -2\pi jy / c\), \(H_y = 2\pi jx / c\). The dimensions and axes are as shown in \hyperref[fig:18]{Fig. 18}. If a current with density \(-j\) were to flow in the inner cylinder, it would produce a field \(H_{x}^{\prime} = 2\pi jy' / c\), \(H_{y}^{\prime} = -2\pi jx' / c\). The required field in the hole is obtained by superposing these two fields. Since \(x - x' = OO' = h\), and \(y = y'\), we have \(H_{x} = 0\), \(H_{y} = 2\pi jh / c = 2hJ / [c(b^{2} - a^{2})]\), i.e., a uniform field in the \(y\) -direction.
 
 \noindent \textbf{PROBLEM 4.} Derive from \eqref{eq:30.12} the formula \eqref{eq:30.16} for the vector potential of the field far from the currents.
 
-\noindent \textbf{SOLUTION.} We write \(\mathbf{R} = \mathbf{R}_0 - \mathbf{r}\), where \(\mathbf{R}_0\) and \(\mathbf{r}\) are the radius vectors from the origin (situated somewhere among the currents) to the point considered and to the volume element \(dV\) respectively. Expanding the integrand in powers of r and using the fact that \(\int j\,dV\equiv0\), we have \(A_{j}\cong(R_{k}/cR^{3})\int x_{k}j_{i}\,dV\). The suffix 0 to R is omitted. Integrating by parts the identity \(\int x_{i}x_{k}\,div\,j\,dV=0\) gives \(\int(j_{i}x_{k}+j_{k}x_{i})\,dV=0\). Hence we can write
+\noindent \textbf{SOLUTION.} We write \(\mathbf{R} = \mathbf{R}_0 - \mathbf{r}\), where \(\mathbf{R}_0\) and \(\mathbf{r}\) are the radius vectors from the origin (situated somewhere among the currents) to the point considered and to the volume element \(dV\) respectively. Expanding the integrand in powers of r and using the fact that \(\int j\,dV\equiv0\), we have \(A_{i}\cong(R_{k}/cR^{3})\int x_{k}j_{i}\,dV\). The suffix 0 to R is omitted. Integrating by parts the identity \(\int x_{i}x_{k}\,div\,j\,dV=0\) gives \(\int(j_{i}x_{k}+j_{k}x_{i})\,dV=0\). Hence we can write
 
 % Source PDF p. 127
-\phantomsection\label{fig:18}\archiveimage{0.537}{p0127-2391.jpg}\archivecaption{FIG. 18}
+% Fig. 18 placed with Problem 3.
 
 \begin{equation*}\archiveformula{A_{i} = (R_{k} / 2 c R^{3}) \int(x_{k} j_{i} - x_{i} j_{k}) \mathrm{d} V,}\end{equation*}
 which agrees with \eqref{eq:30.16}.
@@ -54,12 +48,12 @@ which agrees with \eqref{eq:30.16}.
 
 \noindent \textbf{SOLUTION.} In the anisotropic medium surrounding the conductor we have
 \begin{equation*}\archiveformula{\mathrm{div} \mathbf{B} = \mu_{i k} \partial H_{k} / \partial x_{i} = 0,}\tag{1}\end{equation*}
-where \(\mu_{\mathrm{a}}\) is the magnetic permeability tensor of the medium. Instead of introducing the vector potential by B = curl A, we use another vector C defined by
-\begin{equation*}\archiveformula{H_{i} = e_{i k i} \mu_{k m} \partial C_{l} / \partial x_{m},}\tag{2}\end{equation*}
-where \(e_{\mathrm{M}}\) is the antisymmetrical unit tensor. Then equation (1) is again satisfied identically. We can also impose on the vector \(\mathbf{C}\) thus defined the condition
-\begin{equation*}\archiveformula{\operatorname{div} \mathbb{C} \equiv \partial C_{l} / \partial x_{l} = 0.}\tag{3}\end{equation*}
+where \(\mu_{ik}\) is the magnetic permeability tensor of the medium. Instead of introducing the vector potential by B = curl A, we use another vector C defined by
+\begin{equation*}\archiveformula{H_{i} = e_{i k l} \mu_{k m} \partial C_{l} / \partial x_{m},}\tag{2}\end{equation*}
+where \(e_{ikl}\) is the antisymmetrical unit tensor. Then equation (1) is again satisfied identically. We can also impose on the vector \(\mathbf{C}\) thus defined the condition
+\begin{equation*}\archiveformula{\operatorname{div} \mathbf{C} \equiv \partial C_{l} / \partial x_{l} = 0.}\tag{3}\end{equation*}
 
-Substituting (2) in curl \(\mathbf{H} = 4\pi \mathrm{j} / c\), we obtain \(e_{ikl}\partial H_l / \partial x_k = -\mu_{kp}\partial^2 C_l / \partial x_k\partial x_p = 4\pi j_l / c\) (using the condition (3) and the fact that \(e_{ikl}e_{lmn} = \delta_{lm}\delta_{kn} - \delta_{in}\delta_{km}\) ). The equation thus obtained for \(\mathbf{C}\) is the same in form as that for the electric field potential resulting from charges in an anisotropic medium (\hyperref[sec:13]{\S~13}, Problem 2). The solution is
+Substituting (2) in curl \(\mathbf{H} = 4\pi \mathrm{j} / c\), we obtain \(e_{ikl}\partial H_l / \partial x_k = -\mu_{kp}\partial^2 C_i / \partial x_k\partial x_p = 4\pi j_i / c\) (using the condition (3) and the fact that \(e_{ikl}e_{lmn} = \delta_{im}\delta_{kn} - \delta_{in}\delta_{km}\) ). The equation thus obtained for \(\mathbf{C}\) is the same in form as that for the electric field potential resulting from charges in an anisotropic medium (\hyperref[sec:13]{\S~13}, Problem 2). The solution is
 \begin{equation*}\archiveformula{\mathbf{C} = \frac{1}{c} \int \frac{\mathbf{j} \mathrm{d} V}{\sqrt{(| \mu | \mu^{- 1} {}_{i k} R_{i} R_{k})}},}\end{equation*}
 where \(|\mu|\) is the determinant of the tensor \(\mu_{\mathrm{ik}}\), and \(\mathbf{R}\) the radius vector from the point considered to \(\mathrm{d}V\). For a linear current we have
 \begin{equation*}\archiveformula{\mathbf{C} = \frac{J}{c \sqrt{| \mu |}} \oint \frac{\mathrm{d} \mathbf{l}}{\sqrt{(\mu^{- 1} {}_{i k} R_{i} R_{k})}}.}\end{equation*}

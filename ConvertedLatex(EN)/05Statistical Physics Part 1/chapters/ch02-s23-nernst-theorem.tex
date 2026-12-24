@@ -1,46 +1,41 @@
 \setcounter{section}{22}\section{Nernst's theorem}\label{sec:23}
 
 % Source PDF p. 86
-The fact that the specific heat \(C_{v}\) is positive means that the energy is a monotonically increasing function of the temperature. Conversely, when the temperature falls the energy decreases monotonically, and therefore, when the temperature has its least possible value, i.e. at absolute zero, a body must be in the state of least possible energy. If we regard the energy of a body as the sum of the energies of the parts into which it may be imagined to be divided, we can say that each of these parts will also be in the state of least energy; it is clear that the minimum value of the sum must correspond to the minimum value of each term.
+The fact that the specific heat \(C_{v}\) is positive means that the energy is a monotonically increasing function of the temperature. Conversely, when the temperature falls the energy decreases monotonically, and therefore, when the temperature has its least possible value, i.e. at absolute zero, a body must be in the state of least possible energy. This conclusion concerns the ground state of the whole body, including interactions among its parts.
 
-Thus at absolute zero any part of the body must be in a particular quantum state, the ground state. In other words, the tsatistical weights of these parts are equal to unity, and therefore so is their product, i.e. the statistical weight of the macroscopic state of the body as a whole. The entropy of the body, being the logarithm of its statistical weight, is therefore zero.
+At absolute zero the equilibrium distribution lies in the ground-state subspace. For a unique ground state its statistical weight is unity and its entropy is zero. With \(g_0\) equally weighted degenerate ground states the remaining entropy is \(\log g_0\). A subextensive degeneracy gives a vanishing entropy per particle in the thermodynamic limit.
 
 % Source PDF p. 87
-We consequently reach the important result that the entropy of any body vanishes at the absolute zero of temperature. This is called Nernst's theorem (W. Nernst, 1906).\footnote{To avoid misunderstandings we should emphasise that this refers to the temperature tending to zero with other conditions remaining unchanged—say at constant volume, or at constant pressure. If, on the other hand, the temperature of a gas tends to zero while its density decreases without limit, for example, the entropy need not tend to zero.}
+For an equilibrium phase with a nondegenerate ground state the entropy vanishes at absolute zero. The Nernst heat theorem states that the entropy difference between equilibrium states reached by changing a mechanical parameter tends to zero with temperature, on a regular branch with a parameter-independent limiting entropy. This is associated with Nernst's theorem (W. Nernst, 1906).\footnote{To avoid misunderstandings we should emphasise that this refers to the temperature tending to zero with other conditions remaining unchanged—say at constant volume, or at constant pressure. If, on the other hand, the temperature of a gas tends to zero while its density decreases without limit, for example, the entropy need not tend to zero.}
 
 It should be emphasised that this theorem is a deduction from quantum statistics, in which the concept of discrete quantum states is of essential importance. The theorem cannot be proved in purely classical statistics, where the entropy is determined only to within an arbitrary additive constant (see \hyperref[sec:7]{\S~7}).
 
 Nernst's theorem enables us to draw conclusions also concerning the behaviour of certain other thermodynamic quantities as \(T \rightarrow 0\).
 
-For instance, it is easy to see that for \(T = 0\) the specific heats \(C_p\) and \(C_v\) both vanish:
-\begin{equation*}\archiveformula{C_{p} = C_{v} = 0 \quad \text{ for } \quad T = 0.}\tag{23.1}\label{eq:23.1}\end{equation*}
-
-This follows immediately from the definition of the specific heat in the form
+For a regular low-temperature equilibrium phase, the heat capacities \(C_p\) and \(C_v\) tend to zero:
+\begin{equation*}\archiveformula{\lim_{T\to0^+}C_p=\lim_{T\to0^+}C_v=0.}\tag{23.1}\label{eq:23.1}\end{equation*}
+To see the limiting argument, use the heat capacity in the form
 \begin{equation*}\archiveformula{\begin{array}{r l} C & = T \partial S / \partial T \\ & = \partial S / \partial \log T. \end{array}}\end{equation*}
-
-When \(T \rightarrow 0\), \(\log T \rightarrow -\infty\), and since S tends to a finite limit, namely zero, it is clear that the derivative tends to zero.
+When \(T\to0^+\), \(\log T\to-\infty\). If the derivative has a limit and \(S\) tends to a finite value, the derivative limit must be zero. The regular low-temperature power law below supplies this behaviour.
 
 The thermal expansion coefficient also tends to zero:
 \begin{equation*}\archiveformula{(\partial V / \partial T)_{P} = 0 \quad \text{ for } \quad T = 0.}\tag{23.2}\label{eq:23.2}\end{equation*}
-
-For this derivative is equal to the derivative \(-(\partial S/\partial P)_{T}\) (see \eqref{eq:16.4}), which vanishes for T=0, since S=0 for T=0 and any pressure.
+For this derivative is equal to the derivative \(-(\partial S/\partial P)_{T}\) (see \eqref{eq:16.4}), which tends to zero when the limiting entropy is constant in pressure and the pressure derivative converges to that of the limit. The same regularity is assumed for the volume derivative.
 
 Similarly, we can see that
 \begin{equation*}\archiveformula{(\partial P / \partial T)_{V} = 0 \quad \text{ for } \quad T = 0.}\tag{23.3}\label{eq:23.3}\end{equation*}
 
-The entropy usually vanishes, for \(T \rightarrow 0\), according to a power law, i.e. as \(S = aT^{n}\), where a is a function of pressure or volume. In this case, clearly, the specific heats and \((\partial V/\partial T)_{P}, (\partial P/\partial T)_{V}\) will tend to zero in the same way (with the same value of n).
+The entropy usually vanishes, for \(T \rightarrow 0\), according to a power law, i.e. as \(S=S_0+aT^n+o(T^n)\) with \(n>0\) and constant \(S_0\), where a is a function of pressure or volume. In this case, clearly, the specific heats and \((\partial V/\partial T)_{P}, (\partial P/\partial T)_{V}\) will tend to zero in the same way (with the same value of n).
 
 % Source PDF p. 88
 Finally, it may be seen that the difference \(C_{p}-C_{v}\) tends to zero more rapidly than the specific heats themselves, i.e.
 
-\begin{equation*}\archiveformula{(C_{p} - C_{v}) / C_{p} = 0 \quad \text{ for } \quad T = 0.}\tag{23.4}\label{eq:23.4}\end{equation*}
-
+\begin{equation*}\archiveformula{\lim_{T\to0^+}\frac{C_p-C_v}{C_p}=0.}\tag{23.4}\label{eq:23.4}\end{equation*}
 For let the entropy tend to zero as \(S \propto T^n\) for \(T \to 0\). From formula \eqref{eq:16.9} we then see that \(C_p - C_v \propto T^{2n+1}\), so that \((C_p - C_v)/C_p \propto T^{n+1}\); it should be borne in mind that the compressibility \((\partial V/\partial P)_T\) is in general finite and not zero when \(T = 0\).
 
 If the specific heat of a body is known for all temperatures, the entropy can be calculated by integration, and Nernst's theorem gives the value of the constant of integration. For example, the dependence of the entropy on temperature for a given pressure is determined by
-\begin{equation*}\archiveformula{S = \int_{0}^{T} (C_{p} / T) d T.}\tag{23.5}\label{eq:23.5}\end{equation*}
-
+\begin{equation*}\archiveformula{S=S_0+\int_0^T\frac{C_p(T^\prime)}{T^\prime}\,\mathrm dT^\prime.}\tag{23.5}\label{eq:23.5}\end{equation*}
 The corresponding formula for the heat function is
-\begin{equation*}\archiveformula{W = W_{0} + \int_{0}^{T} C_{p} \mathrm{d} T,}\tag{23.6}\label{eq:23.6}\end{equation*}
+\begin{equation*}\archiveformula{W=W_0+\int_0^T C_p(T^\prime)\,\mathrm dT^\prime,}\tag{23.6}\label{eq:23.6}\end{equation*}
 where \(W_{0}\) is the value of the heat function for T = 0. Similarly, for the thermodynamic potential \(\Phi = W - TS\) we have
-\begin{equation*}\archiveformula{\Phi = W_{0} + \int_{0}^{T} C_{p} \mathrm{d} T - T \int_{0}^{T} \frac{C_{p}}{T} \mathrm{d} T.}\tag{23.7}\label{eq:23.7}\end{equation*}
+\begin{equation*}\archiveformula{\Phi=W_0-TS_0+\int_0^T C_p(T^\prime)\,\mathrm dT^\prime-T\int_0^T\frac{C_p(T^\prime)}{T^\prime}\,\mathrm dT^\prime.}\tag{23.7}\label{eq:23.7}\end{equation*}

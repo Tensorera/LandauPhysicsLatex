@@ -1,14 +1,14 @@
 \setcounter{section}{13}\section{The wave equation for a particle with spin one}\label{sec:14}
 
 % Source PDF p. 64
-A particle with spin one is described in its rest frame by a three-component wave function, a three-dimensional vector; such a particle is often called a vector particle. The four-dimensional origin of this vector may be as the three spatial components of the space-like 4-vector \(\psi^{\mu}\) or the mixed components of the antisymmetric 4-tensor \(\psi^{\mu\nu}\) of rank two; the time component \(\psi^{0}\) and the space components \(\psi^{ik}\) are zero in the rest frame. †
+A particle with spin one is described in its rest frame by a three-component wave function, a three-dimensional vector; such a particle is often called a vector particle. The four-dimensional origin of this vector may be as the three spatial components of the space-like 4-vector \(\psi^{\mu}\) or the mixed components of the antisymmetric 4-tensor \(\psi^{\mu\nu}\) of rank two; the time component \(\psi^{0}\) and the space components \(\psi^{ik}\) are zero in the rest frame.\footnote{The 4-vector and antisymmetric tensor correspond to the mixed spinor \(\zeta^{\alpha\dot\beta}\) and the symmetric spinors \(\xi^{\alpha\beta}\), \(\eta_{\dot\alpha\dot\beta}\). Spatial inversion exchanges the latter two (\hyperref[sec:19]{\S~19}).}
 
 The wave equation is a differential relation between the quantities \(\psi^{\mu}\) and \(\psi^{\mu\nu}\), and will be written as the equations
 \begin{equation*}\archiveformula{i \psi_{\mu \nu} = \hat{p}_{\mu} \psi_{\nu} - \hat{p}_{\nu} \psi_{\mu},}\tag{14.1}\label{eq:14.1}\end{equation*}
 \begin{equation*}\archiveformula{i m^{2} \psi_{\mu} = \hat{p}^{\nu} \psi_{\mu \nu},}\tag{14.2}\label{eq:14.2}\end{equation*}
 with \(\hat{p}=i\partial\) (A. Proca, 1936). Applying the operator \(\hat{p}^{\mu}\) to both sides of equation \eqref{eq:14.2}, we have
 \begin{equation*}\archiveformula{\hat{p}^{\mu} \psi_{\mu} = 0,}\tag{14.3}\label{eq:14.3}\end{equation*}
-since \(\psi_{\mu \nu}\) is antisymmetric.
+for \(m\ne0\), since \(\psi_{\mu\nu}\) is antisymmetric.
 
 By substituting \eqref{eq:14.1} in \eqref{eq:14.2} to eliminate \(\psi_{\mu \nu}\), and using \eqref{eq:14.3}, we obtain
 \begin{equation*}\archiveformula{(\hat{p}^{2} - m^{2}) \psi_{\mu} = 0,}\tag{14.4}\label{eq:14.4}\end{equation*}
@@ -21,35 +21,30 @@ A particle with spin one can have different internal parities, according as \(\p
 and in the latter case
 \begin{equation*}\archiveformula{\hat{P} \psi^{\mu} = (- \psi^{0}, \psi^{i}).}\end{equation*}
 
-† Anticipating, we may mention that the ensemble of the 4-vector \(\psi_{\mu}\) and the 4-tensor \(\psi^{\mu\nu}\) corresponds to that of the 4-dimensional spinors of rank two \(\xi^{\alpha\beta}\), \(\eta_{\dot{\alpha}\dot{\beta}}\), \(\zeta^{\alpha\beta}\), where \(\xi^{\alpha\beta}\) and \(\eta_{\dot{\alpha}\dot{\beta}}\) are symmetrical spinors changed into each other on inversion (\hyperref[sec:19]{\S~19}).
+% The spinor decomposition accompanies the auxiliary fields.
 
 % Source PDF p. 65
-Equations \eqref{eq:14.1}, \eqref{eq:14.2} can be derived from the variational principle, using the Lagrangian
+Equations \eqref{eq:14.1}, \eqref{eq:14.2} can be derived from the variational principle, using the Lagrangian\footnote{One may also eliminate the auxiliary \(\psi_{\mu\nu}\) first. Variation of the resulting second-order Lagrangian gives the same Proca equation. Its divergence gives \(m^2\partial_\mu\psi^\mu=0\), hence \eqref{eq:14.3} for \(m\ne0\).}
 \begin{equation*}\archiveformula{L = \frac{1}{2} \psi_{\mu \nu} \psi^{\mu \nu *} - \frac{1}{2} \psi^{\mu \nu *} (\partial_{\mu} \psi_{\nu} - \partial_{\nu} \psi_{\mu}) - \frac{1}{2} \psi^{\mu \nu} (\partial_{\mu} \psi_{\nu}^{*} - \partial_{\nu} \psi_{\mu}^{*}) + m^{2} \psi_{\mu} \psi^{\mu *}.}\tag{14.5}\label{eq:14.5}\end{equation*}
+The independent generalized coordinates are here represented by \(\psi_{\mu},\psi_{\mu}^{*},\psi_{\mu\nu},\psi_{\mu\nu}^{*}\).
 
-The independent generalized coordinates are here represented by \(\psi_{\mu},\psi_{\mu}^{*},\psi_{\mu\nu},\psi_{\mu\nu}^{*}\). To find the energy-momentum tensor, formula \eqref{eq:10.11} is not entirely suitable here, since it would lead to an unsymmetrical tensor requiring further symmetrization. Instead, we can use the formula
-\begin{equation*}\archiveformula{\frac{1}{2} T_{\mu \nu} \vee - g = - \frac{\partial}{\partial x^{\lambda}} \frac{\partial(L \vee - g)}{\partial g^{\mu \nu , \lambda}} + \frac{\partial(L \vee - g)}{\partial g^{\mu \nu}},}\tag{14.6}\label{eq:14.6}\end{equation*}
-in which \(L\) is assumed to be expressed in a form appropriate to any curvilinear coordinates (see Fields, \hyperref[sec:94]{\S~94}). If \(L\) contains only the components of the metric tensor \(g_{\mu \nu}\), and not their derivatives with respect to the coordinates, the formula becomes simply
+To find the energy-momentum tensor, formula \eqref{eq:10.11} is not entirely suitable here, since it would lead to an unsymmetrical tensor requiring further symmetrization. Instead, we can use the formula
+\begin{equation*}\archiveformula{\frac{1}{2} T_{\mu \nu} \sqrt{-g} = - \frac{\partial}{\partial x^{\lambda}} \frac{\partial(L \sqrt{-g})}{\partial (\partial_\lambda g^{\mu\nu})} + \frac{\partial(L \sqrt{-g})}{\partial g^{\mu \nu}},}\tag{14.6}\label{eq:14.6}\end{equation*}
+in which \(L\) is assumed to be expressed in a form appropriate to any curvilinear coordinates (see Fields, §94). If \(L\) contains only the components of the metric tensor \(g_{\mu \nu}\), and not their derivatives with respect to the coordinates, the formula becomes simply
 \begin{equation*}\archiveformula{T_{\mu \nu} = \frac{2}{\sqrt{- g}} \frac{\partial(L \sqrt{- g})}{\partial g^{\mu \nu}} = 2 \frac{\partial L}{\partial g^{\mu \nu}} - g_{\mu \nu} L}\end{equation*}
-
-(since \(d\log g = -g_{\mu \nu}dg^{\mu \nu}\) ).
+(since \(\mathrm d\log(-g) = -g_{\mu \nu}dg^{\mu \nu}\) ).
 
 Since the differentiation in formula \eqref{eq:14.6} is not with respect to the quantities \(\psi_{\mu}, \psi_{\mu\nu}\), these quantities need not be regarded as independent when applying the formula; we may immediately make use of the relationship \eqref{eq:14.1} to rewrite the Lagrangian \eqref{eq:14.5} as
 \begin{equation*}\archiveformula{{\cal L} = - \frac{1}{2} \psi_{\mu \nu} \psi_{\lambda \rho}^{*} g^{\mu \lambda} g^{\nu \rho} + m^{2} \psi_{\mu} \psi_{\nu}^{*} g^{\mu \nu}.}\tag{14.7}\label{eq:14.7}\end{equation*}
-
 Then
 \begin{equation*}\archiveformula{T_{\mu \nu} = - \psi_{\mu \lambda} \psi_{\nu}^{\lambda *} - \psi_{\mu \lambda}^{*} \psi_{\nu}^{\lambda} + m^{2} (\psi_{\mu}^{*} \psi_{\nu} + \psi_{\nu}^{*} \psi_{\mu}) + g_{\mu \nu} (\frac{1}{2} \psi_{\lambda \rho} \psi^{\lambda \rho *} - m^{2} \psi_{\lambda}^{*} \psi^{\lambda}).}\tag{14.8}\label{eq:14.8}\end{equation*}
-
 In particular, the energy density is given by the essentially positive expression
 \begin{equation*}\archiveformula{T_{00} = \frac{1}{2} \psi_{i k} \psi_{i k}^{*} + \psi_{0 i} \psi_{0 i}^{*} + m^{2} (\psi_{0} \psi_{0}^{*} + \psi_{i} \psi_{i}^{*}).}\tag{14.9}\label{eq:14.9}\end{equation*}
 
 The conserved current density 4-vector is given by
 \begin{equation*}\archiveformula{j^{\mu} = i \left(\psi^{\mu \nu *} \psi_{\nu} - \psi^{\mu \nu} \psi_{\nu}^{*}\right).}\tag{14.10}\label{eq:14.10}\end{equation*}
-
 This can be obtained, in accordance with \eqref{eq:12.12}, by differentiating the Lagrangian
-
-\archivenote{\(\dagger\) If the variation were made with respect to \(\psi_{\mu}\) only (assuming \(\psi_{\mu\nu}\) already expressed in terms of \(\psi_{\mu}\) by \eqref{eq:14.1}), equation \eqref{eq:14.3} would have to be imposed as an additional condition unrelated to the variational principle.}
-
+% Equivalence of the two variational forms is noted at the Lagrangian.
 % Source PDF p. 66
 \eqref{eq:14.5} with respect to the derivative \(\partial_{\mu}\psi_{\nu}\). In particular
 \begin{equation*}\archiveformula{j^{0} = i \left(\psi^{0 k *} \psi_{k} - \psi^{0 k} \psi_{k}^{*}\right)}\tag{14.11}\label{eq:14.11}\end{equation*}
@@ -59,34 +54,30 @@ A plane wave normalized to one particle in the volume V = 1 is
 \begin{equation*}\archiveformula{\psi_{\mu} = \frac{1}{\sqrt{(2 \varepsilon)}} u_{\mu} e^{- i p x}, \quad u_{\mu} u^{\mu *} = - 1,}\tag{14.12}\label{eq:14.12}\end{equation*}
 where \(u_{\mu}\) is the unit polarization 4-vector, which, by \eqref{eq:14.3}, satisfies the condition of four-dimensional transversality,
 \begin{equation*}\archiveformula{u_{\mu} p^{\mu} = 0.}\tag{14.13}\label{eq:14.13}\end{equation*}
-
 For, on substituting the function \eqref{eq:14.12} in \eqref{eq:14.9} and \eqref{eq:14.11}, we obtain
 \begin{equation*}\archiveformula{T_{00} = - 2 \varepsilon^{2} \psi_{\mu} \psi^{\mu *} = \varepsilon , \quad j^{0} = 1.}\end{equation*}
 
-Unlike the photon, a vector particle with non-zero mass has three independent directions of polarization. The corresponding amplitudes are given in \eqref{eq:16.21}.
+Unlike the photon, a vector particle with non-zero mass has three independent directions of polarization. Two polarization 4-vectors may be taken as \((0,\mathbf e_\perp)\). The third is \(u_L^\mu=(|\mathbf p|/m,\varepsilon\mathbf p/(m|\mathbf p|))\) for \(\mathbf p\ne0\). All three satisfy \eqref{eq:14.13} and have norm \(-1\).
 
 The density matrix for partially polarized vector particles is defined so that in a pure state it reduces to the product
 \begin{equation*}\archiveformula{\rho_{\mu \nu} = u_{\mu} u_{\nu}^{*}}\end{equation*}
-
 (similarly to \eqref{eq:8.7} for photons). According to \eqref{eq:14.12} and \eqref{eq:14.13}, it satisfies the conditions
 \begin{equation*}\archiveformula{p^{\mu} \rho_{\mu \nu} = 0, \quad \rho_{\mu}^{\mu} = - 1.}\tag{14.14}\label{eq:14.14}\end{equation*}
-
 For unpolarized particles, \(\rho_{\mu\nu}\) must have the form \(ag_{\mu\nu} + bp_{\mu}p_{\nu}\). When the coefficients a and b are found from \eqref{eq:14.14}, the result is
 \begin{equation*}\archiveformula{\rho_{\mu \nu} = - \frac{1}{3} (g_{\mu \nu} - p_{\mu} p_{\nu} / m^{2}).}\tag{14.15}\label{eq:14.15}\end{equation*}
 
 The quantization of the vector particle field is entirely analogous to the scalar case, and there is no need to repeat the arguments. The \(\psi\) -operators of the vector field are
-\begin{equation*}\archiveformula{\left. \begin{array}{l} \hat{\psi}_{\mu} = \sum_{\mathfrak{p}, \alpha} \frac{1}{\sqrt{(2 \varepsilon)}} (\hat{a}_{\mathfrak{p} \alpha} u_{\mu}^{(\alpha)} e^{- i p x} + \hat{b}_{\mathfrak{p} \alpha}^{+} u_{\mu}^{(\alpha) *} e^{i p x}), \\ \hat{\psi}_{\mu}^{+} = \sum_{\mathfrak{p}, \alpha} \frac{1}{\sqrt{(2 \varepsilon)}} (\hat{a}_{\mathfrak{p} \alpha}^{+} u_{\mu}^{(\alpha) *} e^{i p x} + \hat{b}_{\mathfrak{p} \alpha} u_{\mu}^{(\alpha)} e^{- i p x}), \end{array} \right\}}\tag{14.16}\label{eq:14.16}\end{equation*}
+\begin{equation*}\archiveformula{\left. \begin{array}{l} \hat{\psi}_{\mu} = \sum_{\mathbf p, \alpha} \frac{1}{\sqrt{(2 \varepsilon)}} (\hat{a}_{\mathbf p \alpha} u_{\mu}^{(\alpha)} e^{- i p x} + \hat{b}_{\mathbf p \alpha}^{+} u_{\mu}^{(\alpha) *} e^{i p x}), \\ \hat{\psi}_{\mu}^{+} = \sum_{\mathbf p, \alpha} \frac{1}{\sqrt{(2 \varepsilon)}} (\hat{a}_{\mathbf p \alpha}^{+} u_{\mu}^{(\alpha) *} e^{i p x} + \hat{b}_{\mathbf p \alpha} u_{\mu}^{(\alpha)} e^{- i p x}), \end{array} \right\}}\tag{14.16}\label{eq:14.16}\end{equation*}
 where the suffix \(\alpha\) labels the three independent polarizations.
 
 % Source PDF p. 67
 As in the scalar case, Bose quantization is necessary because the expression \eqref{eq:14.9} for \(T_{00}\) is positive definite and the expression \eqref{eq:14.11} for \(j^0\) is not.
 
 There is a close connection between the properties of strictly neutral vector and electromagnetic fields. The neutral vector field is described by an Hermitian \(\psi\) -operator:
-\begin{equation*}\archiveformula{\hat{\psi}_{\mu} = \sum_{\mathfrak{p}, \alpha} \frac{1}{\sqrt{(2 \varepsilon)}} \left(\hat{c}_{\mathfrak{p} \alpha} u_{\mu}^{(\alpha)} e^{- i p x} + \hat{c}_{\mathfrak{p} \alpha}^{+} u_{\mu}^{(\alpha) *} e^{i p x}\right).}\tag{14.17}\label{eq:14.17}\end{equation*}
-
+\begin{equation*}\archiveformula{\hat{\psi}_{\mu} = \sum_{\mathbf p, \alpha} \frac{1}{\sqrt{(2 \varepsilon)}} \left(\hat{c}_{\mathbf p \alpha} u_{\mu}^{(\alpha)} e^{- i p x} + \hat{c}_{\mathbf p \alpha}^{+} u_{\mu}^{(\alpha) *} e^{i p x}\right).}\tag{14.17}\label{eq:14.17}\end{equation*}
 The Lagrangian of this field is
 \begin{equation*}\archiveformula{\hat{L} = \frac{1}{4} \hat{\psi}_{\mu \nu} \hat{\psi}^{\mu \nu} - \frac{1}{2} \hat{\psi}^{\mu \nu} (\partial_{\mu} \hat{\psi}_{\nu} - \partial_{\nu} \hat{\psi}_{\mu}) + \frac{1}{2} m^{2} \hat{\psi}_{\mu} \hat{\psi}^{\mu}.}\tag{14.18}\label{eq:14.18}\end{equation*}
 
-The electromagnetic field corresponds to m = 0. The 4-vector \(\psi^{\mu}\) then becomes the 4-potential \(A^{\mu}\), and the 4-tensor \(\psi^{\mu\nu}\) becomes the field tensor \(F^{\mu\nu}\), which is related to the potential by the definition \eqref{eq:14.1}. Equation \eqref{eq:14.2} becomes \(\partial^{\nu}\psi_{\mu\nu} = 0\), corresponding to the second pair of Maxwell's equations. This does not imply the condition \eqref{eq:14.3}, which therefore is no longer obligatory. Since the extra condition has disappeared, there is no need to regard \(\hat{\psi}_{\mu}\) and \(\hat{\psi}_{\mu\nu}\) as independent “coordinates” in the Lagrangian, and \eqref{eq:14.18} becomes
+The electromagnetic field corresponds to m = 0. The 4-vector \(\psi^\mu\) plays the role of the 4-potential and \(\psi^{\mu\nu}\) that of its field tensor, which is related to the potential by the definition \eqref{eq:14.1}. Equation \eqref{eq:14.2} becomes \(\partial^{\nu}\psi_{\mu\nu} = 0\), corresponding to the second pair of Maxwell's equations. This does not imply the condition \eqref{eq:14.3}, which therefore is no longer obligatory. As for the massive field, one may eliminate the auxiliary tensor and write the Lagrangian in terms of the potential. In the resulting variational principle one need not regard \(\hat{\psi}_{\mu}\) and \(\hat{\psi}_{\mu\nu}\) as independent “coordinates” in the Lagrangian, and \eqref{eq:14.18} becomes
 \begin{equation*}\archiveformula{\hat{L} = - \frac{1}{4} \hat{\psi}_{\mu \nu} \hat{\psi}^{\mu \nu},}\tag{14.19}\label{eq:14.19}\end{equation*}
-in agreement with the familiar classical expression for the Lagrangian of the electromagnetic field. This Lagrangian, like the tensor \(\hat{\psi}_{\mu\nu}\), is invariant under any gauge transformation of the “potentials” \(\psi_{\mu}\). There is an evident connection between this property and the zero mass: the Lagrangian \eqref{eq:14.18} does not possess the property, because of the term \(m^{2}\hat{\psi}_{\mu}\hat{\psi}^{\mu}\).
+This is the Maxwell Lagrangian in field normalization \(\psi_\mu\). The Gaussian potential used in \hyperref[sec:2]{\S~2} is \(A_\mu=\sqrt{4\pi}\,\psi_\mu\). This Lagrangian, like the tensor \(\hat{\psi}_{\mu\nu}\), is invariant under any gauge transformation of the “potentials” \(\psi_{\mu}\). There is an evident connection between this property and the zero mass: the Lagrangian \eqref{eq:14.18} does not possess the property, because of the term \(m^{2}\hat{\psi}_{\mu}\hat{\psi}^{\mu}\).

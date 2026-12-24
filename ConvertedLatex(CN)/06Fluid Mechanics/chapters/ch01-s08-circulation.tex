@@ -3,40 +3,34 @@
 % Source PDF p. 28
 沿一条封闭曲线的积分
 \begin{equation*}\archiveformula{\Gamma = \oint \boldsymbol{v} \cdot \mathrm{d} \boldsymbol{l}}\end{equation*}
-
 称为沿该曲线的速度环量.
 
 考虑某时刻在流体中选定的一条封闭曲线. 我们将把它看做物质线, 即认为它是由位于该曲线的流体点组成的. 随着时间的推移, 这些流体点发生移动, 整条物质线也随之移动. 我们来研究速度环量这时如何变化. 换言之, 我们来计算对时间的导数
 \begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} \oint \boldsymbol{v} \cdot \mathrm{d} \boldsymbol{l}.}\end{equation*}
-
 我们在这里写出的是对时间的全导数\footnote{原文如此. 其实, 此处 \(\mathrm{d} / \mathrm{d}t\) 相当于对时间 \(t\) 的一元函数求导 (被微分的表达式不是 \(x, y, z\) 的函数). 因为积分是沿物质线计算的, 所以如果把 \(\mathrm{d} / \mathrm{d}t\) 放在积分号以内, 其含义自然就变为对时间的全导数 (物质导数). 如果积分是沿空间中的固定曲线计算的, \(\mathrm{d} / \mathrm{d}t\) 放在积分号以内就变为 \(\partial / \partial t\). 类似地, \eqref{eq:1.1}, \eqref{eq:6.2}, \eqref{eq:7.3}, \eqref{eq:16.2} 等公式中的 \(\partial / \partial t\) 也可以写为 \(\mathrm{d} / \mathrm{d}t\). ——译者} ，因为我们要计算沿运动的物质线的速度环量的变化，而不是沿空间中的静止曲线的速度环量的变化。
 
 为避免混淆, 我们暂时用符号 \(\delta\) 表示对坐标的微分, 用符号 \(d\) 表示对时间的微分. 此外, 我们指出, 封闭曲线的微元 \(dl\) 可以写为该线微元两端点径矢 \(\pmb{r}\) 之差 \(\delta r\). 于是, 我们把速度环量写为
 \begin{equation*}\archiveformula{\oint \boldsymbol{v} \cdot \delta \boldsymbol{r}.}\end{equation*}
-
 在计算这个积分对时间的导数时应当注意, 不仅速度是变化的, 封闭曲线本身 (即它的形状) 也是变化的. 所以, 如果把对时间的微分算子放在积分号以内, 它不仅应当作用于 v, 而且应当作用于 \(\delta r\):
 \begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} \oint \boldsymbol{v} \cdot \delta \boldsymbol{r} = \oint \frac{\mathrm{d} \boldsymbol{v}}{\mathrm{d} t} \cdot \delta \boldsymbol{r} + \oint \boldsymbol{v} \cdot \frac{\mathrm{d} \delta \boldsymbol{r}}{\mathrm{d} t}.}\end{equation*}
 
 因为速度 \(\pmb{v}\) 正好是径矢 \(\pmb{r}\) 对时间的导数, 所以
 \begin{equation*}\archiveformula{\boldsymbol{v} \cdot \frac{\mathrm{d} \delta \boldsymbol{r}}{\mathrm{d} t} = \boldsymbol{v} \cdot \delta \frac{\mathrm{d} \boldsymbol{r}}{\mathrm{d} t} = \boldsymbol{v} \cdot \delta \boldsymbol{v} = \delta \frac{v^{2}}{2}.}\end{equation*}
-
 然而, 全微分在一条封闭曲线上的积分等于零, 所以上述第二个积分消失, 结果得到
 \begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} \oint \boldsymbol{v} \cdot \delta \boldsymbol{r} = \oint \frac{\mathrm{d} \boldsymbol{v}}{\mathrm{d} t} \cdot \delta \boldsymbol{r}.}\end{equation*}
 
 % Source PDF p. 29
 现在剩下的工作就是根据方程 \eqref{eq:2.9} 把加速度 \(\mathrm{d}\pmb{v} / \mathrm{d}t\) 的表达式
 \begin{equation*}\archiveformula{{\frac{\mathrm{d} \pmb {v}}{\mathrm{d} t}} = - \operatorname{grad} w}\end{equation*}
-
 代入以上等式. 利用斯托克斯公式即有 (因为 \(\operatorname{rot} \operatorname{grad} w \equiv 0\) )
 \begin{equation*}\archiveformula{\oint \frac{\mathrm{d} \boldsymbol{v}}{\mathrm{d} t} \cdot \delta \boldsymbol{r} = \int \operatorname{rot} \frac{\mathrm{d} \boldsymbol{v}}{\mathrm{d} t} \cdot \delta \boldsymbol{f} = 0.}\end{equation*}
-
-于是, 回到前面的符号, 我们最终得到①
+于是, 回到前面的符号, 我们最终得到\footnote{此结果在均匀重力场中仍然有效, 因为 \(\operatorname{rot} g \equiv 0\).}
 \begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} \oint \boldsymbol{v} \cdot \mathrm{d} \boldsymbol{l} = 0,}\end{equation*}
 即
 \begin{equation*}\archiveformula{\oint \boldsymbol{v} \cdot \mathrm{d} \boldsymbol{l} = \text{ const }  .}\tag{8.1}\label{eq:8.1}\end{equation*}
 
-我们得出结论: 在理想流体中, 沿一条封闭物质线的速度环量不随时间变化. 这个结论称为汤姆孙定理 (W. 汤姆孙, 1869) 或速度环量守恒定律. 我们强调, 它是用形如 \eqref{eq:2.9} 的欧拉方程得到的, 所以其中包含等熵流假设. 对于非等熵流, 该定律不成立②.
+我们得出结论: 在理想流体中, 沿一条封闭物质线的速度环量不随时间变化. 这个结论称为汤姆孙定理 (W. 汤姆孙, 1869) 或速度环量守恒定律. 我们强调, 它是用形如 \eqref{eq:2.9} 的欧拉方程得到的, 所以其中包含等熵流假设. 对于非等熵流, 该定律不成立\footnote{从数学观点看, 在 \(p\) 与 \(\rho\) 之间必须存在单值关系 (对于等熵流, 方程 \(s(p, \rho) = \mathrm{const}\) 确定了这样的关系). 此时, \(-\nabla p / \rho\) 可以写为某个函数的梯度, 而这正是推导汤姆孙定理所需要的.}.
 
 对无穷小封闭物质线 \(\delta C\) 应用汤姆孙定理, 再根据斯托克斯定理对积分进行变换, 我们得到
 \begin{equation*}\archiveformula{\oint \boldsymbol{v} \cdot \mathrm{d} \boldsymbol{l} = \int \operatorname{rot} \boldsymbol{v} \cdot \mathrm{d} \boldsymbol{f} \approx \delta \boldsymbol{f} \cdot \operatorname{rot} \boldsymbol{v} = \text{ const },}\tag{8.2}\label{eq:8.2}\end{equation*}
-式中 df 是张于封闭物质线 \(\delta C\) 的物质面微元. 矢量 rot v 常称为流动在给定点的涡量 \(^{③④}\). 乘积 \eqref{eq:8.2} 的含义可以直观地解释为: 涡量与运动流体一起移动 ⑤.
+式中 df 是张于封闭物质线 \(\delta C\) 的物质面微元. 矢量 rot v 常称为流动在给定点的涡量 \(^{③④}\). 乘积 \eqref{eq:8.2} 的含义可以直观地解释为: 涡量与运动流体一起移动 \footnote{在汤姆孙定理的条件下，涡线和涡面（即涡量的矢量线和矢量面）是保持的，即组成涡线或涡面的流体点在任意时刻仍然组成涡线或涡面。——译者}.

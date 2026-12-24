@@ -5,23 +5,19 @@
 
 先从指向矢的方程开始. 如果向列相处于平衡(以致 \(h = 0\) )且以常速度在空间作整体运动, 则这个方程应当表述的是 \(\pmb{n}\) 的值在空间内以同样的速度移动这一简单事实. 换句话说, 是每一液体质点带着自己的 \(\pmb{n}\) 值在空间移动. 这一事实应当以 \(\pmb{n}\) 对时间的全导数(或称随体导数)等于零来表示, 即
 \begin{equation*}\archiveformula{\frac{\mathrm{d} \pmb {n}}{\mathrm{d} t} = \frac{\partial \pmb {n}}{\partial t} + (\pmb {v} \cdot \nabla) \pmb {n} = 0.}\tag{40.1}\label{eq:40.1}\end{equation*}
-
 在任意运动的一般情况下,方程右端会出现与 h 以及速度对坐标的导数有关的项;在一级流体力学近似中,不消失的仅限于这些量的线性项.导数 \(\partial v_{i}/\partial x_{k}\) 组成的张量可分为如下对称部分和反对称部分:
 \begin{equation*}\archiveformula{v_{i k} = \frac{1}{2} \left(\partial_{i} v_{k} + \partial_{k} v_{i}\right), \quad \Omega_{i k} = \frac{1}{2} \left(\partial_{i} v_{k} - \partial_{k} v_{i}\right).}\tag{40.2}\label{eq:40.2}\end{equation*}
 为了确定对 \(\Omega_{ik}\) 的依赖关系,仅需注意到向列相液晶以角速度 \(\Omega\) 作整体匀速转动时,所有的场 \(\boldsymbol{n}(\boldsymbol{r})\) 也将以同样的速度转动.这样的转动由以下方程描述:
 \begin{equation*}\archiveformula{\frac{\mathrm{d} \pmb {n}}{\mathrm{d} t} = \frac{1}{2}   \nabla \times \pmb {v} \times \pmb {n} \quad \text{\text{或}} \quad \frac{\mathrm{d} n_{i}}{\mathrm{d} t} = \Omega_{k i} n_{k}.}\end{equation*}
-
 整体转动的物体上点的速度为 \(v = \Omega \times r\) ，此时 \(\nabla \times v = 2\Omega\) ，同时，对指向矢的变化速率也得到表示式 \(dn/dt = \Omega \times n\) 。与 \(v_{ik}\) 有关的各项的组成受到从 \(n^{2} = 1\) 得出的 \(n \cdot dn/dt = 0\) 的限制，因此，我们得到指向矢运动方程的如下一般形式：
 \begin{equation*}\archiveformula{\frac{\mathrm{d} n_{i}}{\mathrm{d} t} = \Omega_{k i} n_{k} + \lambda (\delta_{i l} - n_{i} n_{l}) n_{k} v_{k l} + N_{i},}\tag{40.3}\label{eq:40.3}\end{equation*}
 其中\footnote{引进符号 \(N\) 的目的, 一是为了将后面某些公式表示得更清楚, 二是为了在 \hyperref[sec:43]{\S~43} 中作进一步推广.}
 % Source PDF p. 194
 \begin{equation*}\archiveformula{N = \frac{h}{\gamma}.}\tag{40.4}\label{eq:40.4}\end{equation*}
-
 式\eqref{eq:40.3}中 N 这一项表示指向矢 n 在分子场作用下向平衡态的弛豫, 而第二项表示速度梯度对指向矢的定向作用. 这些项的系数 \(\gamma\) (具有黏度的量纲) 和 \(\lambda\) (无量纲) 具有动理学(而非热力学)本质\footnote{方程\eqref{eq:40.3}右端没有密度梯度和熵(或温度)梯度,这与方程对于空间反演以及 n 反号的不变性有关.关于这点详见 \hyperref[sec:43]{\S~43}.}.
 
 液体密度的时间导数的方程是连续性方程：
 \begin{equation*}\archiveformula{\frac{\partial \rho}{\partial t} + \nabla \cdot (\rho \boldsymbol{v}) = 0.}\tag{40.5}\label{eq:40.5}\end{equation*}
-
 我们注意到,这个方程实质上是把流体力学速度当作单位质量流体所携带的物质流密度来确定的.
 
 速度的时间导数的方程是动力学方程：
@@ -34,18 +30,14 @@
 
 最后还剩下一个熵的方程. 不存在耗散过程时, 液体运动应当是绝热的, 而且在每一液体元中都是绝热的, 这些液体元携带着自己的恒定的熵值移动. 表示熵守恒的方程可直接写为熵的连续性方程:
 \begin{equation*}\archiveformula{\frac{\partial S}{\partial t} + \nabla \cdot (S \pmb {v}) = 0,}\end{equation*}
-其中 S 为体积熵, 而 vS 为熵流密度\footnote{这个方程可表示为其等价形式}. 考虑耗散过程时, 熵方程的形式为:
+其中 S 为体积熵, 而 vS 为熵流密度\footnote{这个方程可表示为其等价形式\(\frac{\mathrm{d}}{\mathrm{d}t}\frac{S}{\rho} = \frac{\partial}{\partial t}\frac{S}{\rho} + (\boldsymbol{v} \cdot \nabla)\frac{S}{\rho} = 0.\)方程所表示的是单位质量流体粒子所携带的熵为常量.}. 考虑耗散过程时, 熵方程的形式为:
 \begin{equation*}\archiveformula{\frac{\partial S}{\partial t} + \nabla \cdot \left(S \boldsymbol{v} + \frac{\boldsymbol{q}}{T}\right) = \frac{2 R}{T}.}\tag{40.8}\label{eq:40.8}\end{equation*}
 其中 R 为所谓耗散函数,2R/T 确定熵增加率\footnote{如同在 \hyperref[sec:33]{\S~33} 中一样, 函数 \(2R\) 本身给出机械能耗散率 (参见本教程第六卷 §79).},这个量是由张量 \(v_{ik}\) 的分量以及矢量 h 和温度梯度 \(\nabla T\) 组成的二次型.而矢量 q 则是与热传导有关的热流密度.
-
-\archivenote{\(\frac{\mathrm{d}}{\mathrm{d}t}\frac{S}{\rho} = \frac{\partial}{\partial t}\frac{S}{\rho} + (\boldsymbol{v} \cdot \nabla)\frac{S}{\rho} = 0.\)}
-
-\archivenote{方程所表示的是单位质量流体粒子所携带的熵为常量.}
-
+% 原注续文已归入引用处。
+% 原注续文已归入引用处。
 % Source PDF p. 195
 热流密度的各分量是温度梯度矢量各分量的线性函数：
 \begin{equation*}\archiveformula{q_{i} = - \varkappa_{i k} \partial_{k} T.}\tag{40.9}\label{eq:40.9}\end{equation*}
-
 在向列相中，热导率张量 \(\kappa_{ik}\) 有两个独立分量并可表示为
 \begin{equation*}\archiveformula{\varkappa_{i k} = \varkappa_{\parallel} n_{i} n_{k} + \varkappa_{\perp} \left(\delta_{i k} - n_{i} n_{k}\right)}\tag{40.10}\label{eq:40.10}\end{equation*}
 的形式,其中 \(\kappa_{\parallel},\kappa_{\perp}\) 分别描述纵向和横向(相对于 n 方向而言)的热导率.
@@ -63,10 +55,8 @@
 
 我们来单独考察一下上式中最后一项. 引入式\eqref{eq:36.6}中的记号 \(\pi_{ki}\), 我们写出
 \begin{equation*}\archiveformula{\begin{array}{r l} \left(\frac{\partial E_{d}}{\partial t}\right)_{\rho , s} & = \left(\frac{\partial E_{d}}{\partial n_{i}}\right)_{\rho , s} \frac{\partial n_{i}}{\partial t} + \pi_{k i} \partial_{k} \frac{\partial n_{i}}{\partial t} = \\ & = \left\{\frac{\partial E_{d}}{\partial n_{i}} - \partial_{k} \pi_{k i} \right\} \frac{\partial n_{i}}{\partial t} + \partial_{k} \left(\pi_{k i} \frac{\partial n_{i}}{\partial t}\right) = - h \cdot \frac{\partial n}{\partial t} + \partial_{k} \left(\pi_{k i} \frac{\partial n_{i}}{\partial t}\right) \end{array}}\end{equation*}
-
 (这里我们用 h 取代了 H, 因等式 \(n \cdot \partial n / \partial t = 0\) 成立, H 的纵向部分自动消失). 将式 \eqref{eq:40.3} 中的 \(\partial n / \partial t\) 代入上式后, 我们写出
 \begin{equation*}\archiveformula{\left(\frac{\partial E_{\mathrm{d}}}{\partial t}\right)_{\rho , s} = \left(v_{k} \partial_{k} n_{i} + \Omega_{i k} n_{k} - \lambda v_{i k} n_{k}\right) h_{i} - N \cdot h + \nabla \cdot (\dots).}\end{equation*}
-
 从中再分出一个散度项后,得
 % Source PDF p. 196
 \begin{equation*}\archiveformula{\left(\frac{\partial E_{d}}{\partial t}\right)_{\rho , S} = - \boldsymbol{G} \cdot \boldsymbol{v} - \frac{1}{\gamma} h^{2} + \nabla \cdot (\dots),}\tag{40.13}\label{eq:40.13}\end{equation*}
@@ -78,7 +68,6 @@
 \begin{equation*}\archiveformula{G_{i} = \partial_{k} \sigma_{i k}^{(r)} + (\partial_{i} E_{\mathrm{d}})_{\rho , S}}\tag{40.15}\label{eq:40.15}\end{equation*}
 的形式,其中
 \begin{equation*}\archiveformula{\sigma_{i k}^{(r)} = - \pi_{k l} \partial_{i} n_{l} - \frac{\lambda}{2} \left(n_{i} h_{k} + n_{k} h_{i}\right) + \frac{1}{2} \left(n_{i} h_{k} - n_{k} h_{i}\right).}\tag{40.16}\label{eq:40.16}\end{equation*}
-
 在作此一变换时,使用了等式
 \begin{equation*}\archiveformula{\left(\partial_{i} E_{\mathrm{d}}\right)_{\rho , S} = \frac{\partial E_{\mathrm{d}}}{\partial n_{k}} \partial_{i} n_{k} + \pi_{l k} \partial_{i} \partial_{l} n_{k}.}\end{equation*}
 
@@ -89,7 +78,6 @@
 
 最后,将式\eqref{eq:40.5},\eqref{eq:40.7},\eqref{eq:40.8}以及式\eqref{eq:40.17}中出现的时间导数代入式\eqref{eq:40.12},同时根据
 \begin{equation*}\archiveformula{\partial_{i} E = \left(\partial_{i} E\right)_{\rho , S} + \mu \partial_{i} \rho + T \partial_{i} S,}\end{equation*}
-
 将 E 的( \(\rho\) 及 S 保持不变时的)偏导数用全导数表示. 经过一系列变换(分出散度项)之后, 结果得到:
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} \left[ \frac{\rho \boldsymbol{v}^{2}}{2} + E \right] = - \sigma_{i k}^{\prime} v_{i k} - N \cdot \boldsymbol{h} + \frac{1}{T} \boldsymbol{q} \cdot \nabla T + 2 R + \nabla \cdot (\dots),}\tag{40.18}\label{eq:40.18}\end{equation*}
 其中 \(\sigma_{ik}^{\prime}\) 与 \(\sigma_{ik}\) 之间的关系为
@@ -97,53 +85,40 @@
 \begin{equation*}\archiveformula{\sigma_{i k} = - p \delta_{i k} + \sigma_{i k}^{(r)} + \sigma_{i k}^{\prime}.}\tag{40.19}\label{eq:40.19}\end{equation*}
 而压强则是根据其热力学定义
 \begin{equation*}\archiveformula{p = \rho \mu - E + T S}\tag{40.20}\label{eq:40.20}\end{equation*}
-
 引入的 \((\rho \mu = \Phi\) 为体积热力学势，即体积吉布斯自由能），理所当然，它确定应力张量的各向同性部分.
 
 将式\eqref{eq:40.18}与能量守恒方程\eqref{eq:40.11}比较后,我们看到
 \begin{equation*}\archiveformula{2 R = \sigma_{i k}^{\prime} v_{i k} + N \cdot h - \frac{1}{T} q \cdot \nabla T.}\tag{40.21}\label{eq:40.21}\end{equation*}
-
 这个函数确定由耗散过程引起的熵增加. 因此十分清楚, 在式\eqref{eq:40.19}中引入的张量 \(\sigma_{ik}^{\prime}\) 代表应力张量的耗散(黏性)部分. 方程\eqref{eq:40.21}中不含 \(\sigma_{ik}^{(r)}\), 它代表向列相液晶所特有(与普通液体不同的)的应力张量的(除去与压强有关部分外的)非耗散部分\footnote{有时称其为无功(reactive)部分(因此我们将这个张量符号的上标定为(r)).}.
 
 我们也注意到,耗散函数中不含系数 \(\lambda\). 尽管此无量纲量所描写的效应具有明显的动理学(而非热力学)特性,但它不是耗散性的\footnote{这种情况不是唯一的，试回想电动力学中导体的霍尔效应，该效应也与耗散无关.}.
 
 运动向列相介质中的体积力密度为
 \begin{equation*}\archiveformula{F_{i} = - \partial_{i} p + \partial_{k} \sigma_{i k}^{(r)} + \partial_{k} \sigma_{i k}^{\prime} \equiv - \partial_{i} p + F_{i}^{(r)} + F_{i}^{\prime}.}\end{equation*}
-
 在静止的平衡(尽管是有形变的)介质中 \(F' = 0\) ，而按照平衡条件\eqref{eq:36.7}，也有 h = 0。根据式\eqref{eq:40.14}和\eqref{eq:40.15}，在此情况下力
 \begin{equation*}\archiveformula{\boldsymbol{F}^{(r)} = - \left(\nabla E_{\mathrm{d}}\right)_{\rho , S}, \quad \boldsymbol{F} = - \nabla p - \left(\nabla E_{\mathrm{d}}\right)_{\rho , S}.}\end{equation*}
-
 如果认为弹性模量是不依赖于量 \(\rho\) 与 \(S\) 的常量，则有 \((\nabla E_{\mathrm{d}})_{\rho,S} = \nabla E_{\mathrm{d}}\) ，此时 \(F = -\nabla (p + E_{\mathrm{d}})\).而在平衡时，应当有 \(F = 0\).由此得出，在前述假设下，压强在平衡的向列相介质中的分布由公式
 \begin{equation*}\archiveformula{p = \mathrm{const} - E_{\mathrm{d}}}\tag{40.22}\label{eq:40.22}\end{equation*}
-
 给出\footnote{如果不作上述假定，则可将恒定温度下的力 \(\pmb{F}\) 写为 \(F = -\rho \nabla \mu\) 的形式，以使平衡条件归结为通常的 \(\mu = \mathrm{const}\). 其实，对压强的表达式\eqref{eq:40.20}求导并计及热力学关系 \(\mathrm{d}E = T\mathrm{d}S + \mu \mathrm{d}p + (\mathrm{d}E_{\mathrm{d}})_{\rho,S}\) ，我们求得 \(-\nabla p = -\rho \nabla \mu - S \nabla T + (\nabla E_{\mathrm{d}})_{\rho,S}\) ，由此，在 \(T = \mathrm{const}\) 情况下得到上述 \(\pmb{F}\) 的表达式.}.
 
 现在我们进行前面提到过的将张量 \(\sigma_{ik}^{(r)}\) 对称化的操作. 首先, 我们以显式计算这个张量的反对称部分. 在差 \(\sigma_{ik}^{(r)} - \sigma_{ki}^{(r)}\) 的计算中, 必须考虑表达式
 \begin{equation*}\archiveformula{B_{i k} = \frac{\partial E_{\mathrm{d}}}{\partial n_{i}} n_{k} + \pi_{l i} \partial_{l} n_{k} - \pi_{k l} \partial_{i} n_{l}}\end{equation*}
-
 对于指标 \(i, k\) 是对称的. 直接验证这个对称性并不容易. 利用能量 \(E_{\mathrm{d}}\) 为标量从而相对于坐标系的任意转动不变的事实作间接证明要简单些. 对于无限小转动
-
 % Source PDF p. 198
 \(\delta \varphi\) 的坐标变换为
 \begin{equation*}\archiveformula{\boldsymbol{r}^{\prime} = \boldsymbol{r} + \delta \boldsymbol{r}, \quad \delta \boldsymbol{r} = \delta \boldsymbol{\varphi} \times \boldsymbol{r},}\end{equation*}
-
 亦即
 \begin{equation*}\archiveformula{\delta x_{i} = \varepsilon_{i k} x_{k}, \quad \varepsilon_{i k} = e_{i l k} \delta \varphi_{l} = - \varepsilon_{k i}.}\end{equation*}
-
 矢量 \(\pmb{n}\) 和张量 \(\partial_k n_i\) 的改变分别为
 \begin{equation*}\archiveformula{\delta n_{i} = \varepsilon_{i l} n_{l}, \quad \delta(\partial_{k} n_{i}) = \varepsilon_{i l} \partial_{k} n_{l} + \varepsilon_{k l} \partial_{l} n_{i}.}\end{equation*}
-
 函数 \(E_{\mathrm{d}}\) 在此转动下的不变性意味着 \(B_{ik}\varepsilon_{ik} = 0.\) 因为 \(\varepsilon_{ik}\) 是任意反对称张量，由此必然得出 \(B_{ik}\) 是对称张量的结论，这正是我们要证明的.
 
 知道了这个结论后,容易将 \(\sigma_{ik}^{(r)}\) 写成\eqref{eq:2.11}的形式,其中张量 \(\varphi_{ikl}\) 为
 \begin{equation*}\archiveformula{\varphi_{i k l} = n_{i} \pi_{l k} - n_{k} \pi_{l i}.}\end{equation*}
-
 此后即可直接按公式\eqref{eq:2.13}得出对称张量 \(\sigma_{ik}^{(r)}\).经过若干推导后得：
 \begin{equation*}\archiveformula{\begin{array}{r l} \sigma_{i k}^{(r)} & = - \frac{\lambda}{2} (n_{i} h_{k} + n_{k} h_{i}) - \frac{1}{2} (\pi_{k l} \partial_{i} n_{l} + \pi_{i l} \partial_{k} n_{l}) - \\ & - \frac{1}{2} \partial_{l} [ (\pi_{i k} + \pi_{k i}) n_{l} - \pi_{k l} n_{i} - \pi_{i l} n_{k} ]. \end{array}}\tag{40.23}\label{eq:40.23}\end{equation*}
-
 我们注意到这个表达式实际上只包含张量 \(\pi_{ik}\) 的横向（相对于指标 \(k\) ）分量. 如果将 \(\pi_{ik}\) 表示为以下形式：
 \begin{equation*}\archiveformula{\pi_{i k} = \pi_{i k}^{(t)} + \pi_{i l} n_{k} n_{l}}\end{equation*}
-
 (因而 \(\pi_{ik}^{(t)}n_{k}=0\) )，则在式\eqref{eq:40.23}中就只剩下含 \(\pi_{ik}^{(t)}\) 的项.
 
 最后,我们回过头来处理那些散度项,至今我们还一直没有把它们写出来.比较式\eqref{eq:40.18}与式\eqref{eq:40.11},我们看到在散度算符“ \(\nabla\cdot\) ”内所有项的总和定义了能流密度.因此把所得的最后结果整理成:

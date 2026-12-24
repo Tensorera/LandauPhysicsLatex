@@ -3,33 +3,26 @@
 % Source PDF p. 216
 平行平面磁畴在不改变磁化强度方向的情况下向铁磁体表面垂直伸展(\hyperref[fig:23]{图 23}(a)),试确定铁磁体表面附近的磁场能.
 
-\noindent \textbf{解:} 求这一表面附近磁场的问题等价于如下静电学问题: 一平面以带状方式交错地带有面密度为 \(\sigma = \pm M\) 的负电荷和正电荷, 试求该带电平面所产生的电场.
+\textbf{解:} 求这一表面附近磁场的问题等价于如下静电学问题: 一平面以带状方式交错地带有面密度为 \(\sigma = \pm M\) 的负电荷和正电荷, 试求该带电平面所产生的电场.
 
 令物体表面与平面 \(z = 0\) 重合，并选 \(x\) 轴垂直于磁畴平面。“面电荷密度” \(\sigma(x)\) 是周期为 \(2a\) 的周期函数 ( \(a\) 为磁畴宽度)，它在一个周期内的取值等于：
 \begin{equation*}\archiveformula{\sigma = - M (\text{\text{当}} - a <   x <   0 \text{\text{时}}), \quad \sigma = + M (\text{\text{当}} 0 <   x <   a \text{\text{时}}).}\end{equation*}
-
 函数的傅里叶级数展开为
 \begin{equation*}\archiveformula{\sigma (x) = \sum_{n = 0}^{\infty} c_{n} \sin \frac{(2 n + 1) \pi x}{a}, \quad c_{n} = \frac{4 M}{\pi (2 n + 1)}.}\end{equation*}
-
 场的势满足拉普拉斯方程
 \begin{equation*}\archiveformula{\frac{\partial^{2} \varphi}{\partial x^{2}} + \frac{\partial^{2} \varphi}{\partial z^{2}} = 0.}\end{equation*}
-
 我们来寻求以下形式的级数解
 \begin{equation*}\archiveformula{\varphi (x, z) = \sum_{n = 0}^{\infty} b_{n} \sin \frac{(2 n + 1)}{a} \pi x \exp \left\{\mp (2 n + 1) \frac{\pi z}{a} \right\}}\end{equation*}
 
-① 这一论断的建立类似于通常的相平衡条件——两种相的化学势相等的推导, 其中温度和压强是独立变量, 它们在两种相里是相同的 (参见本教程第五卷 §81).
+% 原注已归入引用处。
 
 % Source PDF p. 217
 (式中指数的正负号分别对应于 z > 0 与 z < 0 的半空间). 系数 \(b_{n}\) 由边界条件
 \begin{equation*}\archiveformula{- \frac{\partial \varphi}{\partial z} \bigg |_{z = + 0} + \frac{\partial \varphi}{\partial z} \bigg |_{z = - 0} = 4 \pi \sigma}\end{equation*}
-
 确定, 由此得到
 \begin{equation*}\archiveformula{b_{n} = \frac{2 a}{2 n + 1} c_{n}.}\end{equation*}
-
 所要求的场能可以用在“带电平面”的积分 \(\frac{1}{2} \int \sigma \varphi \mathrm{d}f\) 得出, 单位表面面积的能量为
 \begin{equation*}\archiveformula{\frac{1}{2} \cdot \frac{1}{2 a} \left. \int_{- a}^{a} (\sigma \varphi) \right|_{z = 0} \mathrm{d} x = \frac{1}{4} \sum_{n = 0}^{\infty} c_{n} b_{n} = \frac{8 a M^{2}}{\pi^{2}} \sum_{n = 0}^{\infty} (2 n + 1)^{- 3} = \frac{7 a M^{2}}{\pi^{3}} \zeta (3).}\end{equation*}
-
 由 \(\zeta\) 函数之值 \(\zeta(3) = 1.202\), 我们得到单位表面积的能量为 \(0.852M^2a\). 板内磁畴的宽度由能量和
 \begin{equation*}\archiveformula{1. 7 M^{2} a + M^{2} \frac{\Delta l}{a}}\end{equation*}
-
 取极小值确定, 其中第一项为板上下两面的突现能, 第二项为表面能. 由此得到 \(a = 0.8\sqrt{\Delta l}\) (C. 基特尔, 1946).

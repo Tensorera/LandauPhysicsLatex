@@ -1,21 +1,17 @@
 \archiveproblems{Problem}
 
 % Source PDF p. 25
-Show that, in flow which is not isentropic, any moving particle carries with it a constant value of the product \((1 / \rho)\) grad \(s\cdot \mathrm{curl}\mathbf{v}\) (H. Ertel 1942).
-
-\archivenote{† This result remains valid in a uniform gravitational field, since in that case curl \(g \equiv 0\).}
-
-\archivenote{\(\dagger\) Mathematically, it is necessary that there should be a one-to-one relation between p and \(\rho\) (which for isentropic flow is \(s(p,\rho)=\text{constant}\) ); then \(-(1/\rho)\text{grad }p\) can be written as the gradient of some function, a result which is needed in deriving Kelvin's theorem.}
+Show that, in flow which is not isentropic, any moving particle carries with it a constant value of the product \(\rho^{-1}\operatorname{grad}s\cdot\operatorname{curl}\mathbf v\) (H. Ertel 1942).
+% The gravitational-field note is attached to Kelvin’s theorem.
+% The barotropic condition is attached to Kelvin’s theorem.
 
 % Source PDF p. 26
 \noindent \textbf{SOLUTION.} When the flow is not isentropic, the right-hand side of Euler's equation \eqref{eq:2.3} cannot be replaced by -grad w, and \eqref{eq:2.11} becomes
-\begin{equation*}\archiveformula{\partial \omega / \partial t = \operatorname{curl} (\mathbf{v} \times \omega) + (1 / \rho^{2}) \operatorname{grad} \rho \times \operatorname{grad} p,}\end{equation*}
-where for brevity \(\omega = \text{curl} v\). We multiply scalarly by \(\text{grad } s\); since \(s = s(p, \rho)\), \(\text{grad } s\) is a linear function of \(\text{grad } p\) and \(\text{grad } \rho\), and \(\text{grad } s \cdot (\text{grad } \rho \times \text{grad } p) = 0\). The expression on the right-hand side can then be transformed as follows:
-\begin{equation*}\archiveformula{\begin{array}{r l} \operatorname{grad} s \cdot \partial \omega / \partial t & = \operatorname{grad} s \cdot \operatorname{curl} (\mathbf{v} \times \omega) \\ & = - \operatorname{div} [ \operatorname{grad} s \times (\mathbf{v} \times \omega) ] \\ & = - \operatorname{div} [ \mathbf{v} (\omega \cdot \operatorname{grad} s) ] + \operatorname{div} [ \omega (\mathbf{v} \cdot \operatorname{grad} s) ] \\ & = - (\omega \cdot \operatorname{grad} s) \operatorname{div} \mathbf{v} - \mathbf{v} \cdot \operatorname{grad} (\omega \cdot \operatorname{grad} s) + \omega \cdot \operatorname{grad} (\mathbf{v} \cdot \operatorname{grad} s). \end{array}}\end{equation*}
-
-From \eqref{eq:2.6}, \(\mathbf{v} \cdot \mathbf{grad} s = -\partial s / \partial t\), and therefore
-\begin{equation*}\archiveformula{\frac{\partial}{\partial t} (\omega \cdot \operatorname{grad} s) + \mathbf{v} \cdot \operatorname{grad} (\omega \cdot \operatorname{grad} s) + (\omega \cdot \operatorname{grad} s) \operatorname{div} \mathbf{v} = 0.}\end{equation*}
-
-The first two terms can be combined as \(\mathrm{d}(\omega \cdot \mathrm{grad}s) / \mathrm{d}t\), where \(\mathrm{d} / \mathrm{d}t = \partial / \partial t + \mathbf{v} \cdot \mathrm{grad}\); in the last term, we put from \eqref{eq:1.3} \(\rho \operatorname{div} \mathbf{v} = -\mathrm{d}\rho / \mathrm{d}t\). The result is
-\begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} \left(\frac{\omega \cdot \operatorname{grad} s}{\rho}\right) = 0,}\end{equation*}
+\begin{equation*}\archiveformula{\partial\boldsymbol\omega/\partial t = \operatorname{curl} (\mathbf{v} \times\boldsymbol\omega) + (1 / \rho^{2}) \operatorname{grad} \rho \times \operatorname{grad} p,}\end{equation*}
+where for brevity \(\boldsymbol\omega=\operatorname{curl}\mathbf v\). We multiply scalarly by \(\text{grad } s\); since \(s = s(p, \rho)\), \(\text{grad } s\) is a linear function of \(\text{grad } p\) and \(\text{grad } \rho\), and \(\text{grad } s \cdot (\text{grad } \rho \times \text{grad } p) = 0\). The expression on the right-hand side can then be transformed as follows:
+\begin{equation*}\archiveformula{\begin{array}{r l} \operatorname{grad} s \cdot \partial\boldsymbol\omega/\partial t & = \operatorname{grad} s \cdot \operatorname{curl} (\mathbf{v} \times\boldsymbol\omega) \\ & = - \operatorname{div} [ \operatorname{grad} s \times (\mathbf{v} \times\boldsymbol\omega) ] \\ & = - \operatorname{div} [ \mathbf{v} (\boldsymbol\omega\cdot \operatorname{grad} s) ] + \operatorname{div} [ \boldsymbol\omega (\mathbf{v} \cdot \operatorname{grad} s) ] \\ & = - (\boldsymbol\omega\cdot \operatorname{grad} s) \operatorname{div} \mathbf{v} - \mathbf{v} \cdot \operatorname{grad} (\boldsymbol\omega\cdot \operatorname{grad} s) + \boldsymbol\omega\cdot \operatorname{grad} (\mathbf{v} \cdot \operatorname{grad} s). \end{array}}\end{equation*}
+From \eqref{eq:2.6}, \(\mathbf{v} \cdot \operatorname{grad}s = -\partial s / \partial t\), and therefore
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} (\boldsymbol\omega\cdot \operatorname{grad} s) + \mathbf{v} \cdot \operatorname{grad} (\boldsymbol\omega\cdot \operatorname{grad} s) + (\boldsymbol\omega\cdot \operatorname{grad} s) \operatorname{div} \mathbf{v} = 0.}\end{equation*}
+The first two terms can be combined as \(\mathrm{d}(\boldsymbol\omega\cdot \mathrm{grad}s) / \mathrm{d}t\), where \(\mathrm{d} / \mathrm{d}t = \partial / \partial t + \mathbf{v} \cdot \mathrm{grad}\); in the last term, we put from \eqref{eq:1.3} \(\rho \operatorname{div} \mathbf{v} = -\mathrm{d}\rho / \mathrm{d}t\). The result is
+\begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} \left(\frac{\boldsymbol\omega\cdot \operatorname{grad} s}{\rho}\right) = 0,}\end{equation*}
 which gives the required conservation law.

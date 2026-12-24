@@ -3,25 +3,20 @@
 % Source PDF p. 342
 我们用通常的傅里叶展开公式引入涨落量 \(x(t)\) 的谱分解：
 \begin{equation*}\archiveformula{x_{\omega} = \int_{- \infty}^{\infty} x (t) e^{i \omega t} d t,}\tag{122.1}\label{eq:122.1}\end{equation*}
-
 反之
 \begin{equation*}\archiveformula{x (t) = \int_{- \infty}^{\infty} x_{\omega} \mathrm{e}^{- \mathrm{i} \omega t} \frac{\mathrm{d} \omega}{2 \pi}.}\tag{122.2}\label{eq:122.2}\end{equation*}
-
 应该注意:积分\eqref{eq:122.1}实际上是发散的,因为当 \(|t|\to\infty\) 时, \(x(t)\) 并不趋于零.但是这种情况对于进一步的形式演算并不重要,因为演算的目的在于计算肯定有限的均方值\footnote{我们按照 C. M. Рытов 引入了涨落谱分解方法.}.
 
 把\eqref{eq:122.2}代入关联函数的定义\eqref{eq:118.1}中,我们得到
 \begin{equation*}\archiveformula{\varphi (t^{\prime} - t) = \left\langle x (t^{\prime}) x (t) \right\rangle = \iint_{- \infty}^{\infty} \left\langle x_{\omega} x_{\omega^{\prime}} \right\rangle \mathrm{e}^{- \mathrm{i} (\omega t + \omega^{\prime} t^{\prime})} \frac{\mathrm{d} \omega \mathrm{d} \omega^{\prime}}{(2 \pi)^{2}}.}\tag{122.3}\label{eq:122.3}\end{equation*}
 为使等式右边的积分只是差 \(t - t'\) 的函数，被积式应该含 \(\omega + \omega'\) 的 \(\delta\) 函数，即应该为
 \begin{equation*}\archiveformula{\left\langle x_{\omega} x_{\omega^{\prime}} \right\rangle = 2 \pi \left(x^{2}\right)_{\omega} \delta \left(\omega + \omega^{\prime}\right).}\tag{122.4}\label{eq:122.4}\end{equation*}
-
 这个关系式应该看成是在这里用符号 \((x^{2})_{\omega}\) 来表示的这个量的定义．虽然量 \(x_{\omega}\) 是复数，但是 \((x^{2})_{\omega}\) 显然是实数．实际上，表达式\eqref{eq:122.4}只是在 \(\omega^{\prime} = -\omega\) 时才不等于零，而且关于 \(\omega\) 和 \(\omega^{\prime}\) 互换是对称的，因此 \((x^{2})_{\omega} = (x^{2})_{-\omega}\) ；而 \(\omega\) 变号等价于取复共轭.
 
 把\eqref{eq:122.4}代入\eqref{eq:122.3}，并通过对 \(\mathrm{d}\omega\) 积分消去 \(\delta\) 函数，得
 \begin{equation*}\archiveformula{\varphi (t) = \int_{- \infty}^{\infty} \left(x^{2}\right)_{\omega} e^{- i \omega t} \frac{d \omega}{2 \pi}.}\tag{122.5}\label{eq:122.5}\end{equation*}
-
 特别是, \(\varphi(0)\) 就是涨落量的均方值:
 \begin{equation*}\archiveformula{\left\langle x^{2} \right\rangle = \int_{- \infty}^{\infty} \left(x^{2}\right)_{\omega} \frac{\mathrm{d} \omega}{2 \pi} = \int_{0}^{\infty} 2 \left(x^{2}\right)_{\omega} \frac{\mathrm{d} \omega}{2 \pi}.}\tag{122.6}\label{eq:122.6}\end{equation*}
-
 我们看到,均方涨落的谱密度恰好就等于 \((x^{2})_{\omega}\) （或者 \(2(x^{2})_{\omega}\) ，如果积分只对正频率求）。根据\eqref{eq:122.5}，这个量就是关联函数的傅里叶分量。反过来，
 \begin{equation*}\archiveformula{\left(x^{2}\right)_{\omega} = \int_{- \infty}^{\infty} \varphi (t) e^{i \omega t} d t.}\tag{122.7}\label{eq:122.7}\end{equation*}
 
@@ -31,25 +26,20 @@
 
 对于单个量准定态涨落的关联函数,在 \hyperref[sec:118]{\S~118} 中已得到表达式\eqref{eq:118.8}.用初等积分可以得出其谱分解的如下结果:
 \begin{equation*}\archiveformula{\left(x^{2}\right)_{\omega} = \frac{1}{\beta} \left(\frac{1}{\lambda - \mathrm{i} \omega} + \frac{1}{\lambda + \mathrm{i} \omega}\right) = \frac{2 \lambda}{\beta \left(\omega^{2} + \lambda^{2}\right)}.}\tag{122.9}\label{eq:122.9}\end{equation*}
-
 根据准定态涨落所作近似的物理含义,该表达式所适用的频率,与非完全平衡态建立时间的倒数相比应小很多.
 
 凭借 \hyperref[sec:118]{\S~118} 末尾引入的随机力 \(y(t)\) ，涨落量 \(x\) 的时间依赖关系可由方程 \(\dot{x} = -\lambda x + y\) 描述。把它用 \(e^{i\omega t}\) 相乘并对 \(dt\) 从 \(-\infty\) 积到 \(+\infty\) （对 \(\dot{x}e^{i\omega t}\) 项作分部积分\footnote{这时含 \(x(\pm \infty)\) 的项应略去；它们的出现与前面提到的积分\eqref{eq:122.1}实际上发散的情况有关。形式上看，这些项在计算平均值 \(\langle y_{\omega}y_{\omega^{\prime}}\rangle\) 时不重要，因为在 \(\omega^{\prime} = -\omega\) 时有限，而与带 \(\delta\) 函数的主值项相比可略。}），我们得到 \((\lambda - i\omega)x_{\omega} = y_{\omega}\) 。由此显然应该令
 \begin{equation*}\archiveformula{\left(y^{2}\right)_{\omega} = \left(\omega^{2} + \lambda^{2}\right) \left(x^{2}\right)_{\omega} = \frac{2 \lambda}{\beta}.}\tag{122.10}\label{eq:122.10}\end{equation*}
-
 当然, 这个式子也能从\eqref{eq:118.10}直接得到. 在\eqref{eq:118.10}中存在 \(\delta\) 函数 \(\delta(t)\) 相应于在\eqref{eq:122.10}中 \((y^{2})_{\omega}\) 与 \(\omega\) 无关.
 
 所写的这些公式可以直接推广到几个热力学量 \(x_{1}, x_{2}, \cdots\) 的同时涨落。相应的关联函数 \(\varphi_{ik}(t)\) 已在 \hyperref[sec:119]{\S~119} 中定义。它们的谱分解分量取决于
 \begin{equation*}\archiveformula{\left(x_{i} x_{k}\right)_{\omega} = \int_{- \infty}^{\infty} \varphi_{i k} (t) \mathrm{e}^{\mathrm{i} \omega t} \mathrm{d} t \equiv \int_{- \infty}^{\infty} \left\langle x_{i} (t) x_{k} (0) \right\rangle \mathrm{e}^{\mathrm{i} \omega t} \mathrm{d} t,}\tag{122.11}\label{eq:122.11}\end{equation*}
-
 代替\eqref{eq:122.4}，现在我们有：
 \begin{equation*}\archiveformula{\left\langle x_{i \omega} x_{k \omega^{\prime}} \right\rangle = 2 \pi \left(x_{i} x_{k}\right)_{\omega} \delta \left(\omega + \omega^{\prime}\right)}\tag{122.12}\label{eq:122.12}\end{equation*}
-
 (在记号 \((x_{i}x_{k})_{\omega}\) 中,因子的次序很重要).
 
 时间变号等价于在谱分解中替换 \(\omega \rightarrow -\omega\) ，而这又对应于取 \((x_{i}x_{k})_{\omega}\) 的复共轭。所以等式\eqref{eq:119.2} \(\varphi_{ik}(t) = \varphi_{ki}(-t)\) 表明
 \begin{equation*}\archiveformula{\left(x_{i} x_{k}\right)_{\omega} = \left(x_{k} x_{i}\right)_{- \omega} = \left(x_{k} x_{i}\right)_{\omega}^{*}.}\tag{122.13}\label{eq:122.13}\end{equation*}
-
 由等式\eqref{eq:119.3}或\eqref{eq:119.4}表示的涨落时间反演对称性,用谱分解写出,为
 \begin{equation*}\archiveformula{\left(x_{i} x_{k}\right)_{\omega} = \pm \left(x_{i} x_{k}\right)_{- \omega} = \pm \left(x_{i} x_{k}\right)_{\omega}^{*},}\tag{122.14}\label{eq:122.14}\end{equation*}
 式中 + 号或 - 号分别相应于 \(x_{i}\) 和 \(x_{k}\) 时间反演行为相同或不同的情形；因此，在第一种情况下， \((x_{i}x_{k})_{\omega}\) 是实的，而且关于指标 i, k 对称，而在第二种情况下，它是虚的且反对称的。
@@ -61,9 +51,7 @@
 \begin{equation*}\archiveformula{- \varphi_{i l} (0) - \mathrm{i} \omega \left(x_{i} x_{l}\right)_{\omega}^{(+)} = - \lambda_{i k} \left(x_{k} x_{l}\right)_{\omega}^{(+)},}\end{equation*}
 这里引入记号
 \begin{equation*}\archiveformula{\left(x_{i} x_{l}\right)_{\omega}^{(+)} = \int_{0}^{\infty} \varphi_{i l} (t) \mathrm{e}^{\mathrm{i} \omega t} \mathrm{d} t.}\tag{122.15}\label{eq:122.15}\end{equation*}
-
 值 \(\varphi_{il}(0)\) 取决于“初始条件”\eqref{eq:119.9}; 所以
-
 或者
 \begin{equation*}\archiveformula{\begin{array}{l} \left(\lambda_{i k} - \mathrm{i} \omega \delta_{i k}\right) \left(x_{k} x_{l}\right)_{\omega}^{(+)} = \beta_{i l}^{- 1} \\ \left(\zeta_{i k} - \mathrm{i} \omega \beta_{i k}\right) \left(x_{k} x_{l}\right)_{\omega}^{(+)} = \delta_{i l}, \end{array}}\end{equation*}
 式中取代系数 \(\lambda_{ik}\) 引入了更方便（由于对称性）的动理学系数 \(\zeta_{ik} = \beta_{il}\lambda_{lk}\) （参看\eqref{eq:120.13}).这个代数方程组的解为
@@ -72,15 +60,12 @@
 
 另一方面，谱分解\eqref{eq:122.11}中我们感兴趣的分量，可通过“单边”展开\eqref{eq:122.15}的分量表示为
 \begin{equation*}\archiveformula{\left(x_{i} x_{k}\right)_{\omega} = \left(x_{i} x_{k}\right)_{\omega}^{(+)} + \left(x_{k} x_{i}\right)_{\omega}^{(+) *};}\tag{122.16}\label{eq:122.16}\end{equation*}
-
 这一点很容易证实, 只要把从 \(-\infty\) 到 \(+\infty\) 的积分表示成两个积分 (从 \(-\infty\) 到 0 和从 0 到 \(+\infty\) ) 之和的形式, 对其中第一个积分作代换 \(t \to -t\), 并用上对称性质 \eqref{eq:119.2}. 这样, 最后求得
 \begin{equation*}\archiveformula{\left(x_{i} x_{k}\right)_{\omega} = \left(\zeta - \mathrm{i} \omega \beta\right)_{i k}^{- 1} + \left(\zeta + \mathrm{i} \omega \beta\right)_{k i}^{- 1}.}\tag{122.17}\label{eq:122.17}\end{equation*}
-
 由于矩阵 \(\zeta_{ik}\) 和 \(\beta_{ik}\) 的对称性质, 量\eqref{eq:122.17} 自动地具有性质\eqref{eq:122.14}\footnote{量 \(\beta_{ik}\) 的矩阵总是对称的. 但是, 如果 \(x_{i}\) 和 \(x_{k}\) 在时间反演下表现相反, 则相应的 \(\beta_{ik} = 0\). 这是因为 \(\beta_{ik}\) 是二次型\eqref{eq:111.1}中乘积 \(x_{i}x_{k}\) 的系数, 这个二次型决定偏离平衡时熵的变化. 因为熵在时间反演下不变, 而乘积 \(x_{i}x_{k}\) 变号, 所以熵不能含这样的项, 即应当有 \(\beta_{ik} = 0\).}.
 
 如果像在 \hyperref[sec:118]{\S~118} 末尾对于单涨落量所做的那样, 在弛豫方程中引入“随机力”, 上述所得结果也可以表示为另外一种形式. 如果随机力通过以热力学共轭量写的像 \eqref{eq:120.5} 或 \eqref{eq:120.13} 那样的方程引入, 这时随机力的关联性质取特别简单的形式. 这样, 在方程式 \eqref{eq:120.13} 中引进随机力 \(Y_{i}\) 后可写成
 \begin{equation*}\archiveformula{\dot{X}_{i} = - \zeta_{i k} x_{k} + Y_{i};}\tag{122.18}\label{eq:122.18}\end{equation*}
-
 当 \(x_{i}\) 变得比自己的平均涨落更大时，可以忽略 \(Y_{i}\). 完全类似于在推导\eqref{eq:122.10}中所做的，经过简单计算后，我们得到随机力关联函数的如下谱分解公式：
 \begin{equation*}\archiveformula{\left(Y_{i} Y_{k}\right)_{\omega} = \zeta_{i k} + \zeta_{k i}.}\tag{122.19}\label{eq:122.19}\end{equation*}
 与\eqref{eq:122.10}一样,这些量与频率无关.
@@ -90,7 +75,6 @@
 \begin{equation*}\archiveformula{\dot{x}_{i} = - \gamma_{i k} X_{k} + y_{i},}\tag{122.20}\label{eq:122.20}\end{equation*}
 则它们的关联函数有类似的公式
 \begin{equation*}\archiveformula{\left(y_{i} y_{k}\right)_{\omega} = \gamma_{i k} + \gamma_{k i}.}\tag{122.21}\label{eq:122.21}\end{equation*}
-
 这个公式无须进一步计算就很清楚, 只要再次留意 \(x_{i}\) 和 \(X_{i}\) 之间的互逆对应关系 (参看 \hyperref[sec:111]{\S~111} 第二个脚注). 公式 \eqref{eq:122.19} 和 \eqref{eq:122.21} 的优越性就在于其中只含有矩阵本身的分量, 而不含逆分量\footnote{表达式\eqref{eq:122.19}和\eqref{eq:122.21}与频率无关,表明相关函数 \(\langle Y_{i}(t)Y_{k}(0)\rangle\) 和 \(\langle y_{i}(t)y_{k}(0)\rangle\) 本身含有时间的8函数,如同单涨落量的公式\eqref{eq:122.10}一样.这样}.
 
 作为以上所得公式的应用例子,我们研究一维振子的涨落,即考虑可在平衡位置 \((Q=0)\) 上静止的一个物体,但是它能够沿某个宏观坐标Q作小振动.由于涨落现象,坐标Q实际上偏离开Q=0的值.这种偏离的均方值直接取决于物体在偏离时所受到的准弹性力的系数.
@@ -107,22 +91,17 @@
 \begin{equation*}\archiveformula{\dot{P} = - m \omega_{0}^{2} Q - \gamma \frac{P}{m},}\tag{122.24}\label{eq:122.24}\end{equation*}
 式中 \(-\gamma \frac{P}{m} = -\gamma \dot{Q}\) 是摩擦力. 在 \hyperref[sec:121]{\S~121} 节中已经解释过, 如果把 \(Q\) 和 \(P\) 看成变量 \(x_{1}\) 和 \(x_{2}\), 那么相应的 \(X_{1}\) 和 \(X_{2}\) 为 \(\frac{m}{T} \omega_{0}^{2} Q\) 和 \(\frac{P}{m T}\). 这时方程式 \eqref{eq:122.23}, \eqref{eq:122.24} 起着关系式 \(\dot{x}_{i} = -\gamma_{ik} X_{k}\) 的作用, 因此
 \begin{equation*}\archiveformula{\gamma_{11} = 0, \quad \gamma_{12} = - \gamma_{21} = - T, \quad \gamma_{22} = \gamma T.}\end{equation*}
+
 为了把这些方程用于涨落,我们把\eqref{eq:122.24}改写成
 \begin{equation*}\archiveformula{\dot{P} = - m \omega_{0}^{2} Q - \frac{\gamma}{m} P + y,}\tag{122.25}\label{eq:122.25}\end{equation*}
-
 在方程的右边引入了随机力 y. 而方程式\eqref{eq:122.23}是动量的定义,应该保持不
-
 \archivenote{\(\langle y_{i}(t)y_{k}(0)\rangle = (\gamma_{ik} + \gamma_{ki})\delta(t).\)}
-
 \archivenote{(122.21a)}
-
 % Source PDF p. 346
 变. 根据公式\eqref{eq:122.21}, 我们直接得到随机力涨落的谱密度
 \begin{equation*}\archiveformula{\left(\gamma^{2}\right)_{\omega} = 2 \gamma_{22} = 2 \gamma T.}\tag{122.26}\label{eq:122.26}\end{equation*}
-
 最后，为了获得待求的 \((Q^2)_\omega\) ，我们把 \(P = m\dot{Q}\) 代入\eqref{eq:122.25}，把它写成
 \begin{equation*}\archiveformula{m \ddot{Q} + \gamma \dot{Q} + m \omega_{0}^{2} Q = y.}\tag{122.27}\label{eq:122.27}\end{equation*}
-
 把这个方程乘以 \(e^{i\omega t}\) 并对时间积分, 我们求出
 \begin{equation*}\archiveformula{\left(- m \omega^{2} - \mathrm{i} \omega \gamma + m \omega_{0}^{2}\right) Q_{\omega} = y_{\omega},}\end{equation*}
 由此最后得

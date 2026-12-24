@@ -3,62 +3,51 @@
 % Source PDF p. 74
 1. 求环形截面管道中的流动 (管道的内、外半径为 \(R_{1}, R_{2}\) ).
 
-\noindent \textbf{解:} 当 \(r = R_{1}\) 和 \(r = R_{2}\) 时 \(v = 0\), 由此条件确定通解 \eqref{eq:17.8} 中的常量 \(a\) 和 \(b\), 我们求出
+\textbf{解:} 当 \(r = R_{1}\) 和 \(r = R_{2}\) 时 \(v = 0\), 由此条件确定通解 \eqref{eq:17.8} 中的常量 \(a\) 和 \(b\), 我们求出
 \begin{equation*}\archiveformula{v = \frac{\Delta p}{4 \eta l} \left[ R_{2}^{2} - r^{2} + \frac{R_{2}^{2} - R_{1}^{2}}{\ln (R_{2} / R_{1})} \ln \frac{r}{R_{2}} \right].}\end{equation*}
-
 流量等于
 \begin{equation*}\archiveformula{Q = \frac{\pi \Delta p}{8 \nu l} \left[ R_{2}^{4} - R_{1}^{4} - \frac{(R_{2}^{2} - R_{1}^{2})^{2}}{\ln (R_{2} / R_{1})} \right].}\end{equation*}
 
 2. 求椭圆截面管道中的流动.
 
-\noindent \textbf{解:} 对于方程 \eqref{eq:17.7}, 我们寻求形如
+\textbf{解:} 对于方程 \eqref{eq:17.7}, 我们寻求形如
 \begin{equation*}\archiveformula{v = A y^{2} + B z^{2} + C}\end{equation*}
 的解, 并按照以下要求确定常量 \(A, B, C\): 这个表达式应满足方程和椭圆截面边界上的边界条件 \(v = 0\) (即方程 \(Ay^2 + Bz^2 + C = 0\) 应与边界方程 \(y^2 / a^2 + z^2 / b^2 = 1\) 相同, 其中 \(a\) 和 \(b\) 是椭圆的半轴). 结果得到
 \begin{equation*}\archiveformula{v = \frac{\Delta p}{2 \eta l} \frac{a^{2} b^{2}}{a^{2} + b^{2}} \left(1 - \frac{y^{2}}{a^{2}} - \frac{z^{2}}{b^{2}}\right).}\end{equation*}
-
 对于流量, 我们得到
 \begin{equation*}\archiveformula{Q = \frac{\pi \Delta p}{4 \nu l} \frac{a^{3} b^{3}}{a^{2} + b^{2}}.}\end{equation*}
 
 3. 求等边三角形截面管道中的流动 (三角形的边长为 a).
 
-\noindent \textbf{解:} 方程 \eqref{eq:17.7} 的解
+\textbf{解:} 方程 \eqref{eq:17.7} 的解
 \begin{equation*}\archiveformula{v = \frac{\Delta p}{l} \frac{2}{\sqrt{3} a \eta} h_{1} h_{2} h_{3}}\end{equation*}
-
 在三角形截面边界上等于零, 其中 \(h_1, h_2, h_3\) 是由三角形中给定点到三个边的垂线的长度. 其实, \(\Delta h_1, \Delta h_2, \Delta h_3\) (其中 \(\Delta = \partial^2 / \partial y^2 + \partial^2 / \partial z^2\) ) 中的每个表达式都等于零. 这是因为, 例如, 每条垂线的长度 \(h_1, h_2, h_3\) 都可取为坐标 \(y\) 或 \(z\), 而拉普拉斯算子作用于坐标的结果是零. 所以
 \begin{equation*}\archiveformula{\Delta (h_{1} h_{2} h_{3}) = 2 (h_{1} \nabla h_{2} \cdot \nabla h_{3} + h_{2} \nabla h_{3} \cdot \nabla h_{1} + h_{3} \nabla h_{1} \cdot \nabla h_{2}).}\end{equation*}
-
-\archivenote{① 由此公式表示的 \(Q\) 对 \(\Delta p\) 和 \(R\) 的依赖关系是由哈根 (G. 哈根, 1839) 和泊肃叶 (J. L. M. 泊肃叶, 1840) 通过实验建立起来的, 理论上的解释则由斯托克斯 (G. G. 斯托克斯, 1845) 给出.}
-
-\archivenote{在文献中, 黏性流体在静止管道中的平行流经常直接称为泊肃叶流, 而情形 \eqref{eq:17.4} 称为平面泊肃叶流.}
-
+% 原注已归入引用处。
+% 原注已归入引用处。
 % Source PDF p. 75
 但
 \begin{equation*}\archiveformula{\nabla h_{1} = \boldsymbol{n}_{1}, \quad \nabla h_{2} = \boldsymbol{n}_{2}, \quad \nabla h_{3} = \boldsymbol{n}_{3},}\end{equation*}
 其中 \(n_1, n_2, n_3\) 是沿着垂线 \(h_1, h_2, h_3\) 的单位矢量。因为 \(n_1, n_2, n_3\) 中任意两个的夹角都是 \(2\pi / 3\) ，所以
 \begin{equation*}\archiveformula{\nabla h_{1} \cdot \nabla h_{2} = \boldsymbol{n}_{1} \cdot \boldsymbol{n}_{2} = \cos \frac{2 \pi}{3} = - \frac{1}{2}, \quad \dots ,}\end{equation*}
-
 于是我们得到关系式
 \begin{equation*}\archiveformula{\Delta (h_{1} h_{2} h_{3}) = - (h_{1} + h_{2} + h_{3}) = - \frac{\sqrt{3}}{2} a,}\end{equation*}
-
 从而断定方程 \eqref{eq:17.7} 得到满足. 流量等于
 \begin{equation*}\archiveformula{Q = \frac{\sqrt{3} a^{4} \Delta p}{320 \nu l}.}\end{equation*}
 
 4. 设半径为 \(R_{1}\) 的圆柱面以速度 \(u\) 在半径为 \(R_{2}\) 的同轴圆柱面内沿轴线方向运动, 圆柱面之间充满流体, 求相应流动.
 
-\noindent \textbf{解:} 取柱面坐标, 其 z 轴沿圆柱面轴线. 速度处处指向 z 轴方向, 且只依赖于 r (压强亦然):
+\textbf{解:} 取柱面坐标, 其 z 轴沿圆柱面轴线. 速度处处指向 z 轴方向, 且只依赖于 r (压强亦然):
 \begin{equation*}\archiveformula{v_{z} = v (r).}\end{equation*}
-
 对于 \(v\), 我们得到方程
 \begin{equation*}\archiveformula{\Delta v = \frac{1}{r} \frac{\mathrm{d}}{\mathrm{d} r} \left(r \frac{\mathrm{d} v}{\mathrm{d} r}\right) = 0}\end{equation*}
-
 (项 \((\pmb{v} \cdot \nabla) \pmb{v} = v \partial \pmb{v} / \partial z\) 恒等于零). 利用边界条件: 当 \(r = R_{1}\) 时 \(v = u\), 当 \(r = R_{2}\) 时 \(v = 0\), 得
 \begin{equation*}\archiveformula{v = u \frac{\ln (r / R_{2})}{\ln (R_{1} / R_{2})}.}\end{equation*}
-
 对于每个圆柱面, 单位长度上的摩擦力都等于 \(2\pi \eta u / \ln (R_2 / R_1)\).
 
 5. 在倾角为 \(\alpha\) 的静止斜面上有一层流体, 其厚度为 \(h\), 上边界为自由面. 求该流体层在重力作用下的流动.
 
-\noindent \textbf{解：}取静止斜面为 \(xy\) 平面， \(x\) 轴指向流动方向， \(z\) 轴垂直于 \(xy\) 平面 (\hyperref[fig:6]{图6}). 我们寻求只依赖于 \(z\) 的解. 在重力场中，若 \(v_x = v(z)\) ，则纳维-斯托克斯方程是：
+\textbf{解：}取静止斜面为 \(xy\) 平面， \(x\) 轴指向流动方向， \(z\) 轴垂直于 \(xy\) 平面 (\hyperref[fig:6]{图6}). 我们寻求只依赖于 \(z\) 的解. 在重力场中，若 \(v_x = v(z)\) ，则纳维-斯托克斯方程是：
 
 \phantomsection\label{fig:6}\archiveimage{0.261}{p0075-1320.jpg}\archivecaption{\hyperref[fig:6]{图6}}
 
@@ -69,20 +58,17 @@
 
 \((p_0\) 是大气压). 在 \(z = 0\) 处应有 \(v = 0\). 满足这些条件的解是
 \begin{equation*}\archiveformula{p = p_{0} + \rho g (h - z) \cos \alpha , \quad v = \frac{\rho g \sin \alpha}{2 \eta} z (2 h - z).}\end{equation*}
-
 对 \(y\) 方向上单位长度的流体层而言，流量为
 \begin{equation*}\archiveformula{Q = \rho \int_{0}^{h} v \mathrm{d} z = \frac{\rho g h^{3} \sin \alpha}{3 \nu}.}\end{equation*}
 
 % Source PDF p. 76
 6. 求黏性理想气体沿圆截面管道的等温流动的压强降 (注意理想气体的动力黏度 \(\eta\) 与压强无关).
 
-\noindent \textbf{解:} 在每一段不长的管道内, 可以认为气体是不可压缩的 (只要压强梯度不是太大), 从而可以应用公式 \eqref{eq:17.10}, 于是有
+\textbf{解:} 在每一段不长的管道内, 可以认为气体是不可压缩的 (只要压强梯度不是太大), 从而可以应用公式 \eqref{eq:17.10}, 于是有
 \begin{equation*}\archiveformula{- \frac{\mathrm{d} p}{\mathrm{d} x} = \frac{8 \eta Q}{\pi \rho R^{4}}.}\end{equation*}
 
 但是, \(\rho\) 在较大的距离上要发生变化, 所以压强不是 \(x\) 的线性函数. 根据克拉珀龙方程, 气体密度 \(\rho = mp / T\) ( \(m\) 是分子质量), 所以
 \begin{equation*}\archiveformula{- \frac{\mathrm{d} p}{\mathrm{d} x} = \frac{8 \eta Q T}{\pi m R^{4}} \cdot \frac{1}{p}}\end{equation*}
-
 (无论气体是否为不可压缩的, 气体通过管道所有横截面的流量 Q 显然都相同). 由此得到
 \begin{equation*}\archiveformula{p_{2}^{2} - p_{1}^{2} = \frac{16 \eta Q T}{\pi m R^{4}} l}\end{equation*}
-
 \((p_{1}, p_{2}\) 是长度为 l 的管道两端的压强).

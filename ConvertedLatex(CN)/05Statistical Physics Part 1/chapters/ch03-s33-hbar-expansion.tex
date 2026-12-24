@@ -4,10 +4,8 @@
 公式\eqref{eq:31.5}实质上是自由能的量子力学表达式\eqref{eq:31.3}在准经典情形下按 \(\hbar\) 幂次展开的级数的第一项,也是主要的一项.计算展开式中下一个不等于零的项也很有意义(E.Wigner,G.E.Uhlenbeck,L.Gropper,1932).
 
 计算自由能的问题归结为计算配分函数. 为此目的, 我们利用配分函数就是算符 \(\mathbf{e}^{-\beta \hat{\beta}}\) 的迹这一事实 (参看 \eqref{eq:31.4}); 为了简化繁复的表达式的书写, 我们引入符号 \(\beta = 1 / T\). 计算算符的迹可以借助于任何一个完全的正交归一化波函数系来进行. 为方便起见, 我们可以选择 \(N\) 个彼此不相互作用的粒子所构成的系统在某个很大的 (但是是有限的) 体积 \(V\) 中的自由运动的波函数来作为这样的波函数系.
-
-\archivenote{① 一般来讲, 这是一些使得物体中只有少数粒子的状态发生变化的跃迁.}
-
-\archivenote{② 更强的方法是所谓图技术,它能考虑热力学量的整个微扰论级数,将在本教程的第九卷叙述.}
+% 原注已归入引用处。
+% 原注已归入引用处。
 
 % Source PDF p. 100
 这种波函数具有形式
@@ -22,20 +20,17 @@
 
 引入符号
 \begin{equation*}\archiveformula{I = \exp \left(- \frac{\mathrm{i}}{\hbar} \sum p_{i} q_{i}\right) \exp (- \beta \hat{H}) \exp \left(\frac{\mathrm{i}}{\hbar} \sum p_{i} q_{i}\right).}\tag{33.2}\label{eq:33.2}\end{equation*}
-
 把它对所有的坐标进行积分就得到我们所感兴趣的矩阵元：
 \begin{equation*}\archiveformula{\left(\mathrm{e}^{- \beta \hat{H}}\right)_{p p} = \frac{1}{V^{N}} \int I \mathrm{d} q.}\tag{33.3}\label{eq:33.3}\end{equation*}
 由此再对动量进行积分,就得到所求的配分函数.
 
 因此,我们应该把 \(I\) 遍及整个相空间进行积分,更确切地说,应该遍及相空间内对应于物体的物理上不同状态的区域进行积分,其理由已在 \hyperref[sec:31]{\S~31} 中说明;
-
 % Source PDF p. 101
 如同在 \hyperref[sec:31]{\S~31} 中一样,我们用积分号上加一撇来表明这种情况
 \begin{equation*}\archiveformula{Z \equiv \sum_{n} e^{- \beta E_{n}} = \int^{\prime} I d \Gamma .}\tag{33.4}\label{eq:33.4}\end{equation*}
 
 我们首先来计算 I 这个量, 方法如下. 求导数
 \begin{equation*}\archiveformula{\frac{\partial I}{\partial \beta} = - \exp \left(- \frac{\mathrm{i}}{\hbar} \sum p_{i} q_{i}\right) \hat{H} \exp \left(\frac{\mathrm{i}}{\hbar} \sum p_{i} q_{i}\right) I}\end{equation*}
-
 (算符 \(\hat{H}\) 作用在位于它右边的所有因子上). 展开上式的右边, 并利用物体哈密顿算符的明确表式
 \begin{equation*}\archiveformula{\hat{H} = \sum_{i} \frac{\hat{p}_{i}^{2}}{2 m_{i}} + U = - \frac{\hbar^{2}}{2} \sum_{i} \frac{1}{m_{i}} \frac{\partial^{2}}{\partial q_{i}^{2}} + U,}\tag{33.5}\label{eq:33.5}\end{equation*}
 式中 \(U = U(q_{1}, q_{2}, \cdots, q_{s})\) 是物体中所有粒子的相互作用势能. 借助于 \eqref{eq:33.5}, 并经过简单的计算后, 我们得到关于 I 的如下方程:
@@ -46,20 +41,15 @@
 
 当 \(\beta = 0\) 时显然有 \(I = 1\) ，上述方程应该在这个条件下求解.将
 \begin{equation*}\archiveformula{I = \mathrm{e}^{- \beta E (p, q)} \chi}\tag{33.7}\label{eq:33.7}\end{equation*}
-
 代入,方程化为以下形式:
 \begin{equation*}\archiveformula{\begin{array}{r l} \frac{\mathrm{d} \chi}{\mathrm{d} \beta} & = \sum_{i} \frac{\hbar}{2 m_{i}} \left[ - \frac{2 \mathrm{i} \beta p_{i} \partial U}{\hbar \partial q_{i}} \chi + \frac{2 \mathrm{i} p_{i} \partial \chi}{\hbar \partial q_{i}} - \right. \\ & \left. - \beta \chi \frac{\partial^{2} U}{\partial q_{i}^{2}} + \beta^{2} \chi \left(\frac{\partial U}{\partial q_{i}}\right)^{2} - 2 \beta \frac{\partial \chi \partial U}{\partial q_{i} \partial q_{i}} + \frac{\partial^{2} \chi}{\partial q_{i}^{2}} \right], \end{array}}\tag{33.8}\label{eq:33.8}\end{equation*}
-
 其边界条件为: 当 \(\beta=0\) 时, \(\chi=1\).
 
 为求得依 \(\hbar\) 幂的级数展开, 我们用逐次近似法来解方程\eqref{eq:33.8}:
 \begin{equation*}\archiveformula{\chi = 1 + \hbar \chi_{1} + \hbar^{2} \chi_{2} + \dots ,}\tag{33.9}\label{eq:33.9}\end{equation*}
-
 当 \(\beta=0\) 时式中的 \(\chi_{1},\chi_{2},\cdots\) 都等于零. 把这个展开式代入方程\eqref{eq:33.8}，并且把 \(\hbar\) 的不同幂次的项分离出来，得到方程
 \begin{equation*}\archiveformula{\begin{array}{l} \frac{\partial \chi_{1}}{\partial \beta} = - \mathrm{i} \beta \sum_{i} \frac{p_{i}}{m_{i}} \frac{\partial U}{\partial q_{i}}, \\ \frac{\partial \chi_{2}}{\partial \beta} = \sum_{i} \frac{1}{2 m_{i}} \left[ - 2 \mathrm{i} \beta p_{i} \frac{\partial U}{\partial q_{i}} \chi_{1} + 2 \mathrm{i} p_{i} \frac{\partial \chi_{1}}{\partial q_{i}} - \beta \frac{\partial^{2} U}{\partial q_{i}^{2}} + \beta^{2} \left(\frac{\partial U}{\partial q_{i}}\right)^{2} \right]. \end{array}}\end{equation*}
-
 从第一个方程确定出 \(\chi_{1}\), 然后从第二个方程确定出 \(\chi_{2}\). 经过简单的计算后, 我们
-
 % Source PDF p. 102
 得到
 \begin{equation*}\archiveformula{\begin{array}{l} \chi_{1} = - \frac{\mathrm{i} \beta^{2}}{2} \sum_{i} \frac{p_{i}}{m_{i}} \frac{\partial U}{\partial q_{i}}, \\ \chi_{2} = - \frac{\beta^{4}}{8} \left(\sum_{i} \frac{p_{i}}{m_{i}} \frac{\partial U}{\partial q_{i}}\right)^{2} + \frac{\beta^{3}}{6} \sum_{i} \sum_{k} \frac{p_{i}}{m_{i}} \frac{p_{k}}{m_{k}} \frac{\partial^{2} U}{\partial q_{i} \partial q_{k}} + \\ + \frac{\beta^{3}}{6} \sum_{i} \frac{1}{m_{i}} \left(\frac{\partial U}{\partial q_{i}}\right)^{2} - \frac{\beta^{2}}{4} \sum_{i} \frac{1}{m_{i}} \frac{\partial^{2} U}{\partial q_{i}^{2}}. \end{array}}\tag{33.10}\label{eq:33.10}\end{equation*}
@@ -71,7 +61,6 @@
 \begin{equation*}\archiveformula{Z = (1 + \hbar^{2} \bar{\chi}_{2}) \int^{\prime} \mathrm{e}^{- \beta E (p, q)} \mathrm{d} \Gamma ,}\end{equation*}
 式中我们引入了依经典吉布斯分布的平均值 \(\bar{\chi}_2\) ：
 \begin{equation*}\archiveformula{\bar{\chi}_{2} = \frac{\int^{\prime} \chi_{2} \mathrm{e}^{- \beta E (p , q)} \mathrm{d} \Gamma}{\int^{\prime} \mathrm{e}^{- \beta E (p , q)} \mathrm{d} \Gamma}.}\end{equation*}
-
 把配分函数的这个表达式代入公式\eqref{eq:31.3}，求得自由能为：
 \begin{equation*}\archiveformula{F = F_{\mathrm{cl}} - \frac{1}{\beta} \ln \left(1 + \hbar^{2} \bar{\chi}_{2}\right),}\end{equation*}
 或者在同样的精度下，
@@ -83,48 +72,37 @@
 我们剩下的问题是计算平均值 \(\bar{\chi}_2\). 在 \hyperref[sec:29]{\S~29} 中我们看到: 在经典统计学中坐标的概率分布与动量的概率分布是相互独立的. 因此对动量的平均和对坐标的平均可以分别进行.
 
 显然,两个不同的动量的乘积其平均值等于零,而平方 \(p_{i}^{2}\) 的平均值等于 \(\frac{m_{i}}{\beta}\).
-
 % Source PDF p. 103
 因此可以写成
 \begin{equation*}\archiveformula{\left\langle p_{i} p_{k} \right\rangle = \frac{m_{i}}{\beta} \delta_{i k},}\end{equation*}
 式中当 \(i = k\) 时， \(\delta_{ik} = 1\) ；当 \(i \neq k\) 时， \(\delta_{ik} = 0\) 。利用该式对动量进行平均时得到
 \begin{equation*}\archiveformula{\bar{\chi}_{2} = \frac{\beta^{3}}{24} \sum_{i} \frac{1}{m_{i}} \left\langle \left(\frac{\partial U}{\partial q_{i}}\right)^{2} \right\rangle - \frac{\beta^{2}}{12} \sum_{i} \frac{1}{m_{i}} \left\langle \frac{\partial^{2} U}{\partial q_{i}^{2}} \right\rangle .}\tag{33.13}\label{eq:33.13}\end{equation*}
-
 在这里,两项可以合并为一项,因为其中包含的平均值由如下关系式相联系:
 \begin{equation*}\archiveformula{\left\langle \frac{\partial^{2} U}{\partial q_{i}^{2}} \right\rangle = \beta \left\langle \left(\frac{\partial U}{\partial q_{i}}\right)^{2} \right\rangle .}\tag{33.14}\label{eq:33.14}\end{equation*}
-
 很容易证明这个等式的正确性,只要注意到
 \begin{equation*}\archiveformula{\int \frac{\partial^{2} U}{\partial q_{i}^{2}} e^{- \beta U} d q_{i} = \frac{\partial U}{\partial q_{i}} e^{- \beta U} + \beta \int \left(\frac{\partial U}{\partial q_{i}}\right)^{2} e^{- \beta U} d q_{i}.}\end{equation*}
-
 右边的第一项给出代表表面效应的表达式,第二项给出体积效应;由于物体的宏观性,第一项与第二项比较起来完全可以忽略不计.
 
 把这样得到的 \(\bar{\chi}_{2}\) 的表达式代入公式\eqref{eq:33.12}并以1/T代替 \(\beta\) ，最后求得自由能的表达式为
 \begin{equation*}\archiveformula{F = F_{\mathrm{cl}} + \frac{\hbar^{2}}{24 T^{2}} \sum_{i} \frac{1}{m_{i}} \left\langle \left(\frac{\partial U}{\partial q_{i}}\right)^{2} \right\rangle .}\tag{33.15}\label{eq:33.15}\end{equation*}
-
 我们看到,对经典值的修正项总是一个正的量,它由作用到粒子上的力的均方值来决定.这个修正项随着粒子质量的增加以及温度的升高而减小.
 
 根据以上所述,在这里所推导出来的展开式的下一项应该是四次项.这个情况使我们可以完全独立地计算 \(\hbar^{3}\) 项;该项在自由能中的出现,起因于量子力学粒子全同性导致的动量求和的某些特点.这一项在形式上与对理想气体进行类似计算时出现的修正项相同,因而(对于由 N 个相同粒子构成的物体)由公式\eqref{eq:56.14}:
 \begin{equation*}\archiveformula{F^{(3)} = \pm \frac{\pi^{3 / 2}}{2 g} \frac{N^{2} \hbar^{3}}{V T^{1 / 2} m^{3 / 2}}}\tag{33.16}\label{eq:33.16}\end{equation*}
-
 所确定. 正号属于费米统计的情形, 负号属于玻色统计的情形; g 是关于电子和核二者角动量取向的总简并度.
 
 所得到的这些公式也可以用于求出物体内的原子坐标与动量概率分布函数中的修正项. 根据在 \hyperref[sec:5]{\S~5} 中得到的普遍结果, 把 \(I\) 对 \(\mathrm{d}q\) 积分后就得到动量的概率分布 (参看\eqref{eq:5.10})
 \begin{equation*}\archiveformula{\mathrm{d} w_{_ p} = \text{\text{常数}} \cdot \mathrm{d} p \int I \mathrm{d} q.}\end{equation*}
-
 在 \(I\) 中的 \(\chi_{1}\mathrm{e}^{-\beta E(p,q)}\) 一项含有对坐标的全微商，对坐标积分后它给出的量代表表
-
 % Source PDF p. 104
 面效应,可以忽略不计.因此有:
 \begin{equation*}\archiveformula{\mathrm{d} w_{_ p} = \text{\text{常数}} \cdot \exp \Big(- \beta \sum_{_ i} \frac{p_{_ i}^{^ 2}}{2 m_{_ i}} \Big) \mathrm{d} p \int(1 + \hbar^{^ 2} \chi_{_ 2}) \mathrm{e}^{- \beta U} \mathrm{d} q.}\end{equation*}
-
 在 \(\chi_{2}\) 的表达式\eqref{eq:33.10}中的第三项和第四项在对坐标积分后给出一个微小的常数项(不包含动量)，它在这一近似下可以忽略不计. 把因子 \(\int e^{-\beta U} \mathrm{d}g\) 也归并到常系数中去，得到：
 \begin{equation*}\archiveformula{\begin{array}{r l} {\mathrm{d} w_{_{p}}} & {= \text{\text{常数}} \cdot \exp \Big(- \beta  \sum_{_{i}} \frac{p_{_{i}}^{2}}{2 m_{_{i}}} \Big) \Big[ 1 - \hbar^{2} \frac{\beta^{4}}{8}  \sum_{_{i, k}} \frac{p_{_{i}} p_{_{k}}}{m_{_{i}} m_{_{k}}} \Big \langle \frac{\partial U}{\partial q_{_{i}}} \frac{\partial U}{\partial q_{_{k}}} \Big \rangle +} \\ & {\quad +   \hbar^{2} \frac{\beta^{3}}{6}  \sum_{_{i, k}} \frac{p_{_{i}} p_{_{k}}}{m_{_{i}} m_{_{k}}} \Big \langle \frac{\partial^{2} U}{\partial q_{_{i}} \partial q_{_{k}}} \Big \rangle   \Big ] \mathrm{d} p.} \end{array}}\end{equation*}
 式中所包含的平均值由如下关系式(类似于\eqref{eq:33.14})相联系：
 \begin{equation*}\archiveformula{\left\langle \frac{\partial^{2} U}{\partial q_{i} \partial q_{k}} \right\rangle = \beta \left\langle \frac{\partial U}{\partial q_{i}} \frac{\partial U}{\partial q_{k}} \right\rangle .}\end{equation*}
-
 因此有：
 \begin{equation*}\archiveformula{\mathbf{d} w_{_ p} = \text{\text{常数}} \cdot \exp \Big(- \beta \sum_{_ i} \frac{p_{_ i}^{^ 2}}{2 m_{_ i}} \Big) \Big[ 1 - \frac{\hbar^{^ 2} \beta^{^ 4}}{24} \sum_{_{i, k}} \frac{p_{_ i} p_{_ k}}{m_{_ i} m_{_ k}} \Big \langle \frac{\partial U}{\partial q_{_ i}} \frac{\partial U}{\partial q_{_ k}} \Big \rangle \Big ] \mathbf{d} p.}\tag{33.17}\label{eq:33.17}\end{equation*}
-
 用同样精度的指数式代替\eqref{eq:33.17}中方括号项,该表达式可以很方便地改写成如下形式:
 \begin{equation*}\archiveformula{\mathrm{d} w_{p} = \text{\text{常数}} \cdot \exp \Bigl \{- \frac{1}{T} \Bigl[ \sum_{i} \frac{p_{i}^{2}}{2 m_{i}} - \frac{\hbar^{2}}{24 T^{3}} \sum_{i, k} \frac{p_{i} p_{k}}{m_{i} m_{k}} \Bigl \langle \frac{\partial U}{\partial q_{i}} \frac{\partial U}{\partial q_{k}} \Bigr \rangle \Bigr ] \Bigr \} \mathrm{d} p.}\tag{33.18}\label{eq:33.18}\end{equation*}
 
@@ -132,13 +110,11 @@
 
 如果我们想求对于任意一个动量 \(p_i\) 的概率分布, 就必须把\eqref{eq:33.17}对所有其余的动量进行积分. 这时, 所有带平方 \(p_k^2 (k \neq i)\) 的项给出一些常数, 它们比 1 小得多而可以忽略不计, 而所有带不同动量乘积的项积分后变为零. 重新变为指数形式后, 最后求得
 \begin{equation*}\archiveformula{\mathrm{d} w_{p_{i}} = \text{\text{常数}} \cdot \exp \Big \{- \frac{p_{i}^{2}}{2 m_{i} T} \Big[ 1 - \frac{\hbar^{2}}{12 m_{i} T^{3}} \Big \langle \Big(\frac{\partial U}{\partial q_{i}} \Big)^{2} \Big \rangle \Big ] \Big \} \mathrm{d} p_{i}.}\tag{33.19}\label{eq:33.19}\end{equation*}
-
 我们看到,得到的分布与麦克斯韦分布的差别只在于用某个较高的“有效温度”去代替真正的温度 T:
 \begin{equation*}\archiveformula{T_{\text{ eff }} = T + \frac{\hbar^{2}}{12 m_{i} T^{2}} \left\langle \left(\frac{\partial U}{\partial q_{i}}\right)^{2} \right\rangle .}\end{equation*}
 
 % Source PDF p. 105
 用类似的方法可以计算出修正的坐标分布函数. 在把 \(I\) 对动量积分后就得到坐标的分布函数：
 \begin{equation*}\archiveformula{\mathrm{d} w_{_{q}} = \text{\text{常数}} \cdot \mathrm{d} q \int I \mathrm{d} p.}\end{equation*}
-
 利用类似于获得表达式\eqref{eq:33.13}的计算,得到如下结果:
 \begin{equation*}\archiveformula{\begin{array}{r l} {\mathbf{d} w_{_ q}} & {= \text{\text{常数}} \cdot \exp \Big \{- \frac{1}{T} \left[ U - \frac{\hbar^{2}}{24 T^{2}} \sum_{_ i} \frac{1}{m_{_ i}} \Big(\frac{\partial U}{\partial q_{_ i}} \Big)^{2} + \right.} \\ & {\qquad \left. + \frac{\hbar^{2}}{12 T} \sum_{_ i} \frac{1}{m_{_ i}} \frac{\partial^{2} U}{\partial q_{_ i}^{2}} \right] \Big \} \mathbf{d} q.} \end{array}}\tag{33.20}\label{eq:33.20}\end{equation*}

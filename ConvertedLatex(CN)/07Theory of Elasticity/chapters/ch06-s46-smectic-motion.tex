@@ -10,7 +10,6 @@
 
 单位质量物质的体积为 \(1/\rho\) ，因此能量微分的热力学关系为
 \begin{equation*}\archiveformula{\mathrm{d} \varepsilon = T \mathrm{d} s - p \mathrm{d} V = T \mathrm{d} s + \frac{p}{\rho^{2}} \mathrm{d} \rho ,}\end{equation*}
-
 从而介质中的压强可通过对\eqref{eq:46.1}求导得到：
 \begin{equation*}\archiveformula{p = \rho^{2} \left(\frac{\partial \varepsilon}{\partial \rho}\right)_{s} \approx A (\rho - \rho_{0}) + \rho_{0} C \frac{\partial u}{\partial z}.}\tag{46.2}\label{eq:46.2}\end{equation*}
 
@@ -18,27 +17,21 @@
 
 连续性方程具有通常的形式\footnote{尽管最终我们感兴趣的仅是线性化的运动方程,但为了不增加公式书写的复杂性,我们将不在推导的每一步对方程作线性化.}
 \begin{equation*}\archiveformula{\frac{\partial \rho}{\partial t} + \nabla \cdot (\rho \boldsymbol{v}) = 0.}\tag{46.3}\label{eq:46.3}\end{equation*}
-
 速度的动力学方程应当具有以下形式：
 \begin{equation*}\archiveformula{\rho \frac{\mathrm{d} v_{i}}{\mathrm{d} t} = \partial_{k} \sigma_{i k}}\tag{46.4}\label{eq:46.4}\end{equation*}
-
 (参见式 \eqref{eq:40.7} ),应力张量的形式留待以后确定.
 
 与附加变量有关的另一个方程表示 \(v_{z}\) 与 \(\partial u / \partial t\) 的差别
 \begin{equation*}\archiveformula{\frac{\partial u}{\partial t} - v_{z} = N,}\tag{46.5}\label{eq:46.5}\end{equation*}
-
 % Source PDF p. 219
 量 N 代表液体相对于一维晶格的运动的“逾渗”速率, 这个速率具有动理学本质, 其具体表示形式也将在下面确定.
 
 最后,涉及介质中耗散过程的熵方程具有式\eqref{eq:40.8}的形式:
 \begin{equation*}\archiveformula{\frac{\partial S}{\partial t} + \nabla \cdot \left(S \boldsymbol{v} + \frac{\boldsymbol{q}}{T}\right) = \frac{2 R}{T}.}\tag{46.6}\label{eq:46.6}\end{equation*}
-
 同在 \hyperref[sec:40]{\S~40} 中一样,我们来计算出现在能量守恒方程\eqref{eq:40.11}中的单位体积介质总能量对时间的导数.区别仅出现在式\eqref{eq:40.12}最后一项的形式不同.现在我们有\footnote{此处及后文中,我们均略去弹性模量在介质中的变化.}
 \begin{equation*}\archiveformula{\begin{array}{r l} \left(\frac{\partial E_{\mathrm{d}}}{\partial t}\right)_{\rho , s} & = \left(\frac{\partial E_{\mathrm{d}}}{\partial(\partial_{z} u)}\right)_{\rho , s} \frac{\partial}{\partial z} \frac{\partial u}{\partial t} + K_{1} (\Delta_{\perp} u) \left(\Delta_{\perp} \frac{\partial u}{\partial t}\right) \\ & = - h \frac{\partial u}{\partial t} + \nabla \cdot \{\dots \} \end{array}}\tag{46.7}\label{eq:46.7}\end{equation*}
-
 如在 \hyperref[sec:40]{\S~40} 中一样,我们没有写出散度符号下各项的具体形式.上式中引入了符号
 \begin{equation*}\archiveformula{h = \frac{\partial}{\partial z} \left(\frac{\partial E_{d}}{\partial(\partial_{z} u)}\right)_{\rho , s} - K_{1} \Delta_{\perp}^{2} u = \rho_{0} B \frac{\partial^{2} u}{\partial z^{2}} + C \frac{\partial(\rho - \rho_{0})}{\partial z} - K_{1} \Delta_{\perp}^{2} u.}\tag{46.8}\label{eq:46.8}\end{equation*}
-
 如果把 \(h\) 看作矢量 \(\pmb{h} = \pmb{n}\pmb{h}\) ( \(n\) 为沿 \(z\) 轴的单位矢量) 的 \(z\) 分量, 则容易判定, 此一矢量可以表示为散度形式
 \begin{equation*}\archiveformula{h_{i} = \partial_{k} \sigma_{i k}^{\mathrm{(r)}},}\tag{46.9}\label{eq:46.9}\end{equation*}
 其中对称张量 \(\sigma_{ik}^{(r)}\) 具有以下分量：
@@ -46,7 +39,6 @@
 
 将方程\eqref{eq:46.5}中的 \(\partial u/\partial t\) 代入式\eqref{eq:46.7}，并从其中一项中分出一个散度项来，我们写出
 \begin{equation*}\archiveformula{\begin{array}{r l} \left(\frac{\partial E_{d}}{\partial t}\right)_{\rho , s} & = - h N - v_{i} \partial_{k} \sigma_{i k}^{(r)} + \nabla \cdot \{\dots \} = \\ & = - h N + v_{i k} \partial_{k} \sigma_{i k}^{(r)} + \nabla \cdot \{\dots \}. \end{array}}\end{equation*}
-
 这个表达式与式\eqref{eq:40.17}的区别仅在于符号 h 和 N 的意义不同\footnote{还有一个区别是这里缺少了一项 \(v_{i}(\partial_{i}E)_{\rho,s}\) ，但是在给定情况下这一项是一个三阶小量，与二阶小量相比可以忽略不计.}. 进一步完成 \hyperref[sec:40]{\S~40} 中所解释过的处理步骤, 我们得到耗散函数原有的表达式\eqref{eq:40.21}:
 \begin{equation*}\archiveformula{2 R = \sigma_{i k}^{\prime} v_{i k} + N \cdot h - \frac{q}{T} \cdot \nabla T,}\tag{46.11}\label{eq:46.11}\end{equation*}
 % Source PDF p. 220
@@ -58,13 +50,11 @@
 
 黏性应力张量 \(\sigma_{ik}^{\prime}\), 热流 \(q\) 以及逾渗速率 \(N\) (“热力学流”)通常被表示为“热力学力” \(-v_{ik}/T, T^{-2} \partial_{i} T\) 和 \(-h/T\) 的线性函数, 同时这些表达式中的系数之间存在由昂萨格原理确定的关系. 这里我们不再重复已经在 \hyperref[sec:41]{\S~41} 和 \hyperref[sec:43]{\S~43} 中进行过的讨论而直接写出结果. 在这样做时, 我们假定层状相液晶像通常那样具有反演中心(此前我们未作过此假定). 此时与在向列相液晶中一样, 由公式\eqref{eq:41.4}给出黏性应力张量, 同时应把 \(n\) 理解为 \(z\) 轴方向. 热流与逾渗速率由表达式
 \begin{equation*}\archiveformula{q_{z} = - \varkappa_{\parallel} \frac{\partial T}{\partial z} + \mu h, \quad q_{\perp} = - \varkappa_{\perp} \nabla_{\perp} T, \quad N = \lambda_{p} h - \frac{\mu}{T} \frac{\partial T}{\partial z}}\tag{46.14}\label{eq:46.14}\end{equation*}
-
 给出,同时耗散函数恒为正值的条件要求不等式
 \begin{equation*}\archiveformula{\varkappa_{/ /}, \quad \varkappa_{\perp}, \quad \lambda_{p} > 0, \quad \mu^{2} <   T \lambda_{p} \varkappa_{/ /}}\tag{46.15}\label{eq:46.15}\end{equation*}
-
 得以满足.
 
 逾渗现象使得在层状相液晶中可能存在类似于 \hyperref[sec:43]{\S~43} 结尾处对胆甾相液晶描述过的效应. 如果以某种方法将层状相液晶的周期结构在空间固定, 则有可能存在沿 \(z\) 轴的均匀稳恒流. 由式\eqref{eq:46.13}式可知, 对于这一稳恒流, \(\mathrm{dp} / \mathrm{dz} = h\), 而从含有式\eqref{eq:46.14}所得到的 \(N\) 的式\eqref{eq:46.5}可以给出:
 \begin{equation*}\archiveformula{v_{z} = - \lambda_{p} h = - \lambda_{p} \frac{\mathrm{d} p}{\mathrm{d} z}.}\tag{46.16}\label{eq:46.16}\end{equation*}
 
-对于前面提及的层状相液晶的动理学系数,此处应作一重要说明.在动理学现象中,已经在\hyperref[sec:45]{\S~45}中提起过的层状相液晶中的涨落发散表现得特别强烈,以致于可从根本上改变这些系数的特征①.
+对于前面提及的层状相液晶的动理学系数,此处应作一重要说明.在动理学现象中,已经在\hyperref[sec:45]{\S~45}中提起过的层状相液晶中的涨落发散表现得特别强烈,以致于可从根本上改变这些系数的特征\footnote{参见 Kaç E H, Лебедев В В. ЖЭТФ, 1983, 85:2019.}.

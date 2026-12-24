@@ -10,17 +10,17 @@ We shall consider a one-dimensional case (motion in a field \(U(x)\) ), and supp
 \phantomsection\label{fig:17}\archiveimage{0.376}{p0200-0725.jpg}\archivecaption{\hyperref[fig:17]{Fig. 17}}
 
 According to \eqref{eq:47.5}, the wave function \(\psi_{1}\) in the regions on both sides of the turning-point \(x = a_{1}\), but not in its immediate neighbourhood, is of the form
-\begin{equation*}\archiveformula{\text{ for   } x <   a_{1}, \quad \psi_{1} = \frac{C_{1}}{2 \sqrt{| p_{1} |}} \exp \left[ - \frac{1}{\hbar} \int_{a_{1}}^{x} p_{1}   \mathrm{d} x \right],}\tag{51.2}\label{eq:51.2}\end{equation*}
-\begin{equation*}\archiveformula{\text{ for } x > a_{1}, \quad \psi_{1} = \frac{C_{1}}{\sqrt{p_{1}}} \cos \left(\frac{1}{\hbar} \int_{a_{1}}^{z} p_{1} d x - \frac{1}{4} \pi\right),}\end{equation*}
+\begin{equation*}\archiveformula{\psi_1=\begin{cases}\dfrac{C_1}{2\sqrt{|p_1|}}\exp\left[-\dfrac1\hbar\int_x^{a_1}|p_1|\,dx^\prime\right],&x<a_1,\\[6pt]\dfrac{C_1}{\sqrt{p_1}}\cos\left(\dfrac1\hbar\int_{a_1}^x p_1\,dx^\prime-\dfrac\pi4\right),&x>a_1,\end{cases}}\tag{51.2}\label{eq:51.2}\end{equation*}
+% The two regions are grouped together in (51.2), as in the original.
 and similarly for \(\psi_{2}\) (replacing the suffix 1 by 2).
 
 However, the calculation of the integral \eqref{eq:51.1} by substituting in it these asymptotic expressions for the wave functions would not give the correct result. The reason is, as we shall see below, that this integral is an exponentially small quantity, whereas the integrand is not itself small. Hence even a relatively small change in the integrand will in general change the order of magnitude of the integral. This difficulty can be circumvented as follows.
 
-We represent the function \(\psi_{2}\) as a sum \(\psi_{2} = \psi_{3}^{+} + \psi_{3}^{-}\), expressing the cosine (in the region \(x > a_{2}\) ) as the sum of two exponentials. According to \eqref{eq:50.2}, we have
-\begin{equation*}\archiveformula{\text{ for   } x <   a_{2}, \quad \psi_{2}^{+} = \frac{- i C_{2}}{2 \sqrt{| p_{2} |}} \exp \left[ \frac{1}{\hbar} \left| \int_{a_{1}}^{z} p_{2}   \mathrm{d} x \right| \right],}\tag{51.3}\label{eq:51.3}\end{equation*}
-\begin{equation*}\archiveformula{\text{ for } x > a_{2}, \quad \psi_{2}^{+} = \frac{C_{2}}{2 \sqrt{p_{2}}} \exp \left[ \frac{i}{\hbar} \int_{a_{1}}^{x} p_{2} d x - \frac{1}{4} i \pi \right];}\end{equation*}
+We represent the function \(\psi_{2}\) as a sum \(\psi_2=\psi_2^++\psi_2^-\), expressing the cosine (in the region \(x > a_{2}\) ) as the sum of two exponentials. According to \eqref{eq:50.2}, we have
+\begin{equation*}\archiveformula{\psi_2^+=\begin{cases}\dfrac{-iC_2}{2\sqrt{|p_2|}}\exp\left[\dfrac1\hbar\int_x^{a_2}|p_2|\,dx^\prime\right],&x<a_2,\\[6pt]\dfrac{C_2}{2\sqrt{p_2}}\exp\left[\dfrac i\hbar\int_{a_2}^x p_2\,dx^\prime-\dfrac{i\pi}4\right],&x>a_2,\end{cases}}\tag{51.3}\label{eq:51.3}\end{equation*}
+% The two regions are grouped together in (51.3), as in the original.
 % Source PDF p. 201
-the function \(\psi_{2}^{-}\) is the complex conjugate of \(\psi_{2}^{+}:\psi_{2}^{-} = (\psi_{2}^{+})^{\bullet}\).
+the function \(\psi_{2}^{-}\) is the complex conjugate of \(\psi_{2}^{+}:\psi_{2}^{-} = (\psi_2^+)^*\).
 
 The integral \eqref{eq:51.1} is also divided into the sum of two complex conjugate integrals \(f_{12} = f_{12}^{+} + f_{12}^{-}\), which we shall proceed to calculate. First of all, we note that the integral
 \begin{equation*}\archiveformula{f_{12}^{+} = \int_{- \infty}^{\infty} \psi_{1} f \psi_{2}^{+} d x}\end{equation*}
@@ -28,30 +28,28 @@ converges. For, although the function \(\psi_{2}^{+}\) increases exponentially i
 
 We shall regard the coordinate \(x\) as a complex variable, and displace the path of integration off the real axis into the upper half-plane. When \(x\) receives a positive imaginary increment, an increasing term appears in the function \(\psi_1\) (in the region \(x > a_1\) ), but the function \(\psi_2^+\) decreases still more rapidly, since we have \(p_2 > p_1\) everywhere in the region \(x > a_1\). Hence the integrand decreases.
 
-The displaced path of integration does not pass through the points \(x = a_{1}\), \(a_{2}\) on the real axis, near which the quasi-classical approximation is inapplicable. Hence we can use for \(\psi_{1}\) and \(\psi_{3}^{+}\), over the whole path, the functions which are their asymptotic expressions in the upper half-plane. These are
-\begin{equation*}\archiveformula{\left. \begin{array}{l} \psi_{1} = \frac{C_{1}}{2 [ 2 m (U - E_{1}) ]^{1 / 4}} \exp \biggl[ \frac{1}{\hbar} \int_{a_{1}}^{\pi} \sqrt{\{2 m (U - E_{1}) \}} \mathrm{d} x \biggr ], \\ \psi_{2}^{+} = \frac{- i C_{2}}{2 [ 2 m (U - E_{2}) ]^{1 / 4}} \exp \biggl[ - \frac{1}{\hbar} \int_{a_{1}}^{\pi} \sqrt{\{2 m (U - E_{2}) \}} \mathrm{d} x \biggr ], \end{array} \right\}}\tag{51.4}\label{eq:51.4}\end{equation*}
-where the roots are taken so as to be positive on the real axis for \(x < a_1, a_2\). In the integral
-\begin{equation*}\archiveformula{\begin{array}{r l} f_{12}^{+} = & \frac{- i C_{1} C_{2}}{4 \sqrt{(2 m)}} \int \exp \left[ \frac{1}{\hbar} \int_{\alpha_{1}}^{\pi} \sqrt{\{2 m (U - E_{1}) \}} \mathrm{d} x - \frac{1}{\hbar} \int_{\alpha_{2}}^{\pi} \sqrt{\{2 m (U - E_{2}) \}} \mathrm{d} x \right] \times \\ & \times \frac{f (x) \mathrm{d} x}{[ (U - E_{1}) (U - E_{2}) ]^{1 / 4}} \end{array}}\tag{51.5}\label{eq:51.5}\end{equation*}
-we desire to displace the path of integration in such a way that the exponential factor is diminished as much as possible. The exponent has an extreme value only where \(U(x) = \infty\) (for \(E_1 \neq E_n\), its derivative with respect to \(x\) vanishes at no other point). Hence the displacement of the contour of integration into the upper half-plane is restricted only by the necessity of passing round the singular points of the function \(U(x)\); according to the general theory of linear differential equations, these coincide with the singular points of the wave function \(\psi(x)\). The actual choice of the contour depends on the actual form
+The displaced path of integration does not pass through the points \(x = a_{1}\), \(a_{2}\) on the real axis, near which the quasi-classical approximation is inapplicable. Hence we can use for \(\psi_1\) and \(\psi_2^+\), over the whole path, the functions which are their asymptotic expressions in the upper half-plane. These are
+\begin{equation*}\archiveformula{\begin{aligned}\psi_1&=\frac{C_1}{2[2m(U-E_1)]^{1/4}}\exp\left[\frac1\hbar\int_{a_1}^x\sqrt{2m(U-E_1)}\,dx^\prime\right],\\\psi_2^+&=\frac{-iC_2}{2[2m(U-E_2)]^{1/4}}\exp\left[-\frac1\hbar\int_{a_2}^x\sqrt{2m(U-E_2)}\,dx^\prime\right].\end{aligned}}\tag{51.4}\label{eq:51.4}\end{equation*}
+where the roots are taken so as to be positive on the real axis for \(x < a_1, a_2\).
+
+
+In the integral
+\begin{equation*}\archiveformula{f_{12}^+=\frac{-iC_1C_2}{4\sqrt{2m}}\int\exp\left[\frac1\hbar\int_{a_1}^x\sqrt{2m(U-E_1)}\,dx^\prime-\frac1\hbar\int_{a_2}^x\sqrt{2m(U-E_2)}\,dx^\prime\right]\frac{f(x)\,dx}{[(U-E_1)(U-E_2)]^{1/4}}}\tag{51.5}\label{eq:51.5}\end{equation*}
+we desire to displace the path of integration in such a way that the exponential factor is diminished as much as possible. The exponent has an extreme value only where \(U(x) = \infty\) (for \(E_1\ne E_2\), its derivative with respect to \(x\) vanishes at no other point). Hence the displacement of the contour of integration into the upper half-plane is restricted only by the necessity of passing round the singular points of the function \(U(x)\); according to the general theory of linear differential equations, these coincide with the singular points of the wave function \(\psi(x)\). The actual choice of the contour depends on the actual form
 % Source PDF p. 202
 of the field \(U(x)\). Thus, if the function \(U(x)\) has only one singular point \(x = x_0\) in the upper half-plane, the integration can be effected along the type of path shown in \hyperref[fig:18]{Fig. 18}. The immediate neighbourhood of the singular point plays the important part in the integral, so that the matrix element \(f_{12} = 2\operatorname{re}f_{12}^{+}\) required is practically proportional to an exponentially small expression of the form
 \begin{equation*}\archiveformula{f_{12} \sim \exp \left\{- \frac{1}{\hbar} \mathrm{im} \left[ \int^{x_{0}} \sqrt{[ 2 m (E_{2} - U) ]} \mathrm{d} x - \int^{x_{0}} \sqrt{[ 2 m (E_{1} - U) ]} \mathrm{d} x \right] \right\}}\tag{51.6}\label{eq:51.6}\end{equation*}
-
 (L. D. Landau 1932).\footnote{In deriving formulae \eqref{eq:51.5} and \eqref{eq:51.6}, we have replaced the wave functions by their asymptotic expressions, since, in the integral taken along the contour shown in \hyperref[fig:18]{Fig. 18} (p. 188), the order of magnitude of the integral is determined by that of the integrand; hence a relatively small change in the latter does not have any great effect on the value of the integral.}
 
 \phantomsection\label{fig:18}\archiveimage{0.273}{p0202-0753.jpg}\archivecaption{\hyperref[fig:18]{Fig. 18}}
 
-The lower limits of the integrals may be any points in the classically accessible regions; their particular values evidently do not affect the imaginary parts of the integrals. If the function \(U(x)\) has several singular points in the upper half-plane, \(x_{0}\) in \eqref{eq:51.6} must be taken as that for which the exponent is smallest in absolute value. ‡
+The lower limits of the integrals may be any points in the classically accessible regions; their particular values evidently do not affect the imaginary parts of the integrals. If the function \(U(x)\) has several singular points in the upper half-plane, \(x_{0}\) in \eqref{eq:51.6} must be taken as that for which the exponent is smallest in absolute value.\footnote{We assume that \(f(x)\) itself has no singular points in the region of deformation.}\footnote{The estimate \eqref{eq:51.6} assumes a coefficient of ordinary magnitude. For \(f(x)=\text{constant}\), the matrix element is zero by orthogonality.}
 
 Formula \eqref{eq:51.6} becomes simpler when the energies \(E_{1}\) and \(E_{2}\) are almost the same, so that the matrix element reduces, according to the results in \hyperref[sec:48]{\S~48}, to the Fourier time component of the classical quantity \(f[x(t)]\). Putting \(E_{2,1} = E \pm \frac{1}{2}\hbar \omega_{21}\) and expanding in powers of \(\hbar \omega_{21}\), we find
 \begin{equation*}\archiveformula{f_{12} \sim \exp \left(- \omega_{21} \operatorname{im} \int^{x_{0}} \sqrt{\frac{m}{2 (E - U)}} \mathrm{d} x\right) = \exp (- \omega_{21} \operatorname{im} \tau).}\tag{51.6a}\label{eq:51.6a}\end{equation*}
-
 The quantity
-
-\archivenote{We assume that the quantity \(f(x)\) itself has no singular points.}
-
-\archivenote{The estimate \eqref{eq:51.6} for the matrix element presupposes a “normal” order of magnitude for the coefficient of the exponential. There can of course be cases where the nature of the problem makes this coefficient unusually small. The simplest example is when \(f(x)=\text{constant}\). The matrix element is then zero because the wave functions are orthogonal; this is not shown by \eqref{eq:51.6}.}
-
+% The analyticity assumption is attached to the contour discussion.
+% The prefactor qualification is attached to the contour discussion.
 % Source PDF p. 203
 \begin{equation*}\archiveformula{\tau = \int^{x_{0}} \sqrt{\frac{m}{2 (E - U)}} \mathrm{d} x = \int^{x_{0}} \mathrm{d} x / v (x)}\end{equation*}
 can be regarded as the complex time at which the particle reaches the point \(x_0\) in the complex \(x\) -plane. The quantity
@@ -60,14 +58,12 @@ is the corresponding complex velocity. It is easily seen that \eqref{eq:51.6a} i
 
 The quasi-classical matrix elements for motion in a centrally symmetric field must be calculated by the same method. However, we must now replace \(U(r)\) by the effective potential energy (the sum of the potential energy and the centrifugal energy), which will be different for states with different \(l\). In view of further applications of the method in question, we shall write the effective potential energies in the two states in a general form, as \(U_{1}(r)\) and \(U_{2}(r)\). Then the exponent in the exponential factor in the integrand in \eqref{eq:51.5} has an extreme value not only at the points where \(U_{1}(r)\) or \(U_{2}(r)\) becomes infinite, but also at those where
 \begin{equation*}\archiveformula{U_{2} (r) - U_{1} (r) = E_{2} - E_{1}.}\tag{51.7}\label{eq:51.7}\end{equation*}
-
 Hence, in the formula
 \begin{equation*}\archiveformula{f_{12} \sim \exp \left\{- \frac{1}{\hbar} \mathrm{im} \left[ \int^{r_{0}} \sqrt{[ 2 m (E_{2} - U_{2}) ]} \mathrm{d} r - \int^{r_{0}} \sqrt{[ 2 m (E_{1} - U_{1}) ]} \mathrm{d} r \right] \right\}}\tag{51.8}\label{eq:51.8}\end{equation*}
 the possible values of \(r_{0}\) include not only the singular points of \(U_{1}(r)\) and \(U_{2}(r)\), but also the roots of equation \eqref{eq:51.7}.
 
 The centrally symmetric case differs also in that the integration over r in \eqref{eq:51.1} is taken from 0 (and not from \(-\infty\) ) to \(\infty\):
 \begin{equation*}\archiveformula{f_{12} = \int_{0}^{\infty} \chi_{1} f \chi_{2} d r.}\end{equation*}
+Here two cases must be distinguished. If the integrand is an even function of \(r\), twice the integral is obtained by extending it to the whole range from \(-\infty\) to \(\infty\), so that there is no difference from the previous case. This may occur if \(U_1(r)\) and \(U_2(r)\) are even functions of \(r\), with \(U(-r)=U(r)\). Then the wave functions \(\chi_1(r)\) and \(\chi_2(r)\) are either even or odd functions\footnote{For even \(U(r)\), the radial wave function \(R(r)\) is even (or odd) when \(l\) is even (or odd), as is seen from its behaviour for small \(r\) (where \(R \sim r^l\) ).} (see \hyperref[sec:21]{\S~21}), and, if the function \(f(r)\) is also even or odd, the product \(\chi_1f\chi_2\) may be even.
 
-Here two cases must be distinguished. If the integrand is an even function of \(r\), the integration can be formally extended to the whole range from \(-\infty\) to \(\infty\), so that there is no difference from the previous case. This may occur if \(U_1(r)\) and \(U_2(r)\) are even functions of \(r[U(-r) = U(r)]\). Then the wave functions \(x_1(r)\) and \(x_2(r)\) are either even or odd functions\footnote{For even \(U(r)\), the radial wave function \(R(r)\) is even (or odd) when \(l\) is even (or odd), as is seen from its behaviour for small \(r\) (where \(R \sim r^l\) ).} (see \hyperref[sec:21]{\S~21}), and, if the function \(f(r)\) is also even or odd, the product \(x_1f_{x_2}\) may be even.
-
-If, on the other hand, the integrand is not even (as always happens if \(U(r)\) is not even), the start of the path of integration cannot be moved away from the point \(r = 0\), and this point must be included among the possible values of \(r_0\) in \eqref{eq:51.8}.
+If, on the other hand, the integrand is not even the start of the path of integration cannot be moved away from the point \(r = 0\), and this point must be included among the possible values of \(r_0\) in \eqref{eq:51.8}.

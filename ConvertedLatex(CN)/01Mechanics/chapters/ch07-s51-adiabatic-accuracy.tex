@@ -5,7 +5,6 @@
 
 函数 \(S_0(q, I; \lambda)\) 不是 \(q\) 的单值函数，当坐标变化回到初始值时， \(S_0\) 增加 \(2\pi I\) 的整数倍。然而，导数\eqref{eq:50.9}是单值函数，因为求导是在 \(I\) 为常值时进行的， \(S_0\) 的增量不出现于求导结果中。像任何单值函数一样，当 \(\Lambda\) 用角变量 \(\omega\) 表示时是一个周期函数。周期函数的导数 \(\partial \Lambda / \partial \omega\) 对周期的平均值等于零。所以对方程\eqref{eq:50.10}取平均并将 \(\dot{\lambda}\) 移出平均值之外（当 \(\lambda\) 仅缓慢变化时），可得
 \begin{equation*}\archiveformula{\overline{{\dot{I}}} = - \overline{{\left(\frac{\partial \Lambda}{\partial w}\right)_{I}}} \dot{\lambda} = 0,}\tag{51.1}\label{eq:51.1}\end{equation*}
-
 于是结论得证\footnote{角变量 \(w\) 在浸渐过程中的行为由 J. Hannay 给出，现称为 Hannay 角。参见 Hannay J. Angle variable holonomy in adiabatic excursion of an integrable Hamiltonian. J. Phys. A: Math. Gen, 1985, 18: 221; Berry M V. Classical adiabatic angles and quantum adiabatic phase. J. Phys. A: Math. Gen, 1985, 18: 15. ——译校者注}.
 
 % Source PDF p. 179
@@ -13,17 +12,15 @@
 
 由方程\eqref{eq:50.10}有
 \begin{equation*}\archiveformula{\Delta I = - \int_{- \infty}^{+ \infty} \frac{\partial \Lambda}{\partial w} \dot{\lambda} d t.}\tag{51.2}\label{eq:51.2}\end{equation*}
-
-前面已经证明过 \(\Lambda\) 是变量 \(w\) 的周期函数(周期为 \(2\pi\) ), 我们将它展开为傅里叶级数:
+前面已经证明过 \(\Lambda\) 是变量 \(w\) 的周期函数(周期为 \(2\pi\) ), 我们将它展开为傅里叶级数\termEN{Fourier series}:
 \begin{equation*}\archiveformula{\Lambda = \sum_{l = - \infty}^{\infty} \mathrm{e}^{i l w} \Lambda_{l}}\tag{51.3}\label{eq:51.3}\end{equation*}
-
 由于 \(\Lambda\) 为实数，展开式的系数满足关系 \(\Lambda_{-l} = \Lambda_l^*\) 。由此得
 \begin{equation*}\archiveformula{\frac{\partial \Lambda}{\partial w} = \sum_{l = - \infty}^{\infty} \mathrm{i} l \mathrm{e}^{\mathrm{i} l w} \Lambda_{l} = 2 \operatorname{Re} \sum_{l = 1}^{\infty} \mathrm{i} l \mathrm{e}^{\mathrm{i} l w} \Lambda_{l}.}\tag{51.4}\label{eq:51.4}\end{equation*}
 
-当 \(\dot{\lambda}\) 足够小时，导数 \(\dot{w}\) 是正的（它的符号与 \(\omega\) 的符号相同，参见\eqref{eq:50.11})，即 \(w\) 是时间 \(t\) 的单调函数。因此在将\eqref{eq:51.2}从对 \(t\) 积分变换为对 \(w\) 积分时，积分限不变，即
+当 \(\dot{\lambda}\) 足够小时，导数 \(\dot{w}\) 是正的（它的符号与 \(\omega\) 的符号相同，参见\eqref{eq:50.11})，即 \(w\) 是时间 \(t\) 的单调函数\termEN{monotonic function}。因此在将\eqref{eq:51.2}从对 \(t\) 积分变换为对 \(w\) 积分时，积分限不变，即
 \begin{equation*}\archiveformula{\Delta I = - \int_{- \infty}^{+ \infty} \frac{\partial \Lambda}{\partial w} \frac{\mathrm{d} \lambda}{\mathrm{d} t} \frac{\mathrm{d} t}{\mathrm{d} w} \mathrm{d} w.}\tag{51.5}\label{eq:51.5}\end{equation*}
 
-将\eqref{eq:51.4}代入此式并将 w 在形式上看作复变量来进行积分变换. 假设被积函数对于实的 w 没有奇点, 将积分路径从实轴移到该复变量 w 的上半平面. 这时回路绕过被积函数的奇点“连接”, 形成围绕奇点的环路, 如图 56 所示.
+将\eqref{eq:51.4}代入此式并将 w 在形式上看作复变量来进行积分变换. 假设被积函数对于实的 w 没有奇点\termEN{singularity}, 将积分路径\termEN{path of integration}从实轴\termEN{real axis}移到该复变量 w 的上半平面\termEN{upper half-plane}. 这时回路绕过被积函数的奇点“连接”, 形成围绕奇点的环路, 如图 56 所示.
 
 设 \(w_{0}\) 是最接近实轴的奇点，即有最小（正的）虚部的奇点.在积分\eqref{eq:51.5}中这个点的邻域的贡献是主要的，并且级数\eqref{eq:51.4}的每一项给出包含因子 \(\exp (-l\mathrm{Im}w_0)\) 的贡献.又仅保留负指数有最小量值的项（即 \(l = 1\) 的项），可得\footnote{在特殊情况下，展开式\eqref{eq:51.4}中可能不包含 \(l = 1\) 的项（例如，参见本节习题1），在任何情况下都必须取级数中出现的 \(l\) 为最小值的项.}
 
@@ -33,23 +30,18 @@ w
 \begin{equation*}\archiveformula{\Delta I \sim \exp (- \operatorname{Im} w_{0}).}\tag{51.6}\label{eq:51.6}\end{equation*}
 
 设 \(t_0\) 是相应于奇点 \(\omega_0\) 的时刻(复数！)： 图56
-
-\(w(t_0) = w_0\). 一般来说， \(|t_0|\) 的量级与系统参数变化的特征时间相同，我们用 \(\tau\)
-
+\(w(t_0) = w_0\). 一般来说， \(|t_0|\) 的量级与系统参数变化的特征时间\termEN{characteristic time}相同，我们用 \(\tau\)
 % Source PDF p. 180
-表示这个时间 ①. 在\eqref{eq:51.6}中指数的量级为
+表示这个时间 \footnote{如果参数 \(\lambda\) 变化的缓慢性仅可通过比值 \(\xi = t / \tau\) 表示为对时间 \(t\) 的依赖关系，其中 \(\tau\) 很大，则 \(t_0 = \tau \xi_0\) ，其中 \(\xi_0\) 是函数 \(\lambda (\xi)\) 不依赖于 \(\tau\) 的奇点.}. 在\eqref{eq:51.6}中指数的量级为
 \begin{equation*}\archiveformula{\operatorname{Im} w_{0} \sim \omega \tau \sim \tau / T.}\tag{51.7}\label{eq:51.7}\end{equation*}
-
-按照假设, \(\tau\gg T\),因此这个指数很大.于是差值 \(I_{+}-I_{-}\) 随着系统参数的变化率减小而指数衰减 ②.
+按照假设, \(\tau\gg T\),因此这个指数很大.于是差值 \(I_{+}-I_{-}\) 随着系统参数的变化率减小而指数衰减 \footnote{应该注意,如果函数 \(\lambda(t)\) 的初值和终值相等 \((\lambda_{-}=\lambda_{+})\), 则不仅差 \(\Delta I\) 是指数小量, 而且能量的终值和初值之差 \(\Delta E=E_{+}-E_{-}\) 也是指数小量, 根据公式\eqref{eq:49.9}, 在这种情况下 \(\Delta E=\omega\Delta I\).}.
 
 为了确定关于 \(T / \tau\) 的一阶近似下的 \(\omega_0\) （即在指数中只保留 \((T / \tau)^{-1}\) 量级的项），可以在方程\eqref{eq:50.11}中略去含 \(\dot{\lambda}\) 的小量项，即写成
 \begin{equation*}\archiveformula{\frac{\mathrm{d} w}{\mathrm{d} t} = \omega (I, \lambda (t)),}\tag{51.8}\label{eq:51.8}\end{equation*}
-
 并且将函数 \(\omega (I,\lambda (t))\) 的自变量 \(I\) 取为一个常数值，比如 \(I_{-}\).那么
 \begin{equation*}\archiveformula{w_{0} = \int^{t_{0}} \omega (I, \lambda (t)) d t}\tag{51.9}\label{eq:51.9}\end{equation*}
-
-(积分下限可以取任意实数值 t，因为它对所要求的 \(w_{0}\) 的虚部没有影响) ③.
+(积分下限可以取任意实数值 t，因为它对所要求的 \(w_{0}\) 的虚部没有影响) \footnote{这些论点的更详细的证明以及\eqref{eq:51.6}中指数的系数的计算可参见论文: Слуцкин А. А. // ЖЭТФ. - 1963. - Т.45. - С.978. Slutskin A A. Motion of a one-dimensional nonlinear oscillator under adiabatic conditions. Soviet Physics JETP, 1964, 18:676.}.
 
 由\eqref{eq:51.8}得到的 \(\dot{w}\) (并取级数\eqref{eq:51.4}中的一项作为 \(\partial \Lambda / \partial w\) ), 积分\eqref{eq:51.5}变为
 \begin{equation*}\archiveformula{\Delta I \sim \operatorname{Re} \int \mathrm{ie}^{\mathrm{i} w} \frac{\dot{\lambda} \mathrm{d} w}{\omega (I , \lambda)}.}\tag{51.10}\label{eq:51.10}\end{equation*}
-由此可见，关于最接近实轴而需要考虑的奇点是函数 \(\lambda\) 和 \(1 / \omega (t)\) 的奇点（极点、支点).这里需要记住的是， \(\Delta I\) 为指数小量的结论是与上述函数没有实奇点的假设相关的.
+由此可见，关于最接近实轴而需要考虑的奇点是函数 \(\lambda\) 和 \(1 / \omega (t)\) 的奇点（极点、支点\termEN{branch points}).这里需要记住的是， \(\Delta I\) 为指数小量的结论是与上述函数没有实奇点的假设相关的.

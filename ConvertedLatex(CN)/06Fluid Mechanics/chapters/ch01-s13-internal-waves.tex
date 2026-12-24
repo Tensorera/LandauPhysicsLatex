@@ -3,7 +3,7 @@
 % Source PDF p. 57
 有一种特殊的重力波能够在不可压缩流体内部传播，传播过程与流体的不均匀性有关，而这种不均匀性是由重力场引起的。流体的压强（同时还有熵 \(s\) ）必然随高度变化，所以一部分流体在高度方向上的任何位移都将导致力学平衡的破坏，从而引起振动。其实，由于运动是绝热的，这一部分流体在移动到新位置后仍然具有原来的熵 \(s\) ，但它不同于熵在新位置上的平衡值。
 
-下面, 我们将假设波长远远小于能够让密度因重力场的作用而发生显著改变的距离\footnote{密度梯度与压强梯度之间的关系为}. 同时, 我们将把流体本身看做不可压缩的, 这意味着可以忽略由于波中压强变化而引起的密度变化. 由热膨胀引起的密度变化绝对不可忽略, 因为正是它决定了整个现象.
+下面, 我们将假设波长远远小于能够让密度因重力场的作用而发生显著改变的距离\footnote{密度梯度与压强梯度之间的关系为\begin{equation*}\archiveformula{\nabla p = \left(\frac{\partial p}{\partial \rho}\right)_{s} \nabla \rho = c^{2} \nabla \rho ,}\end{equation*}式中 \(c\) 是流体中的声速. 所以, 从流体静力学方程 \(\nabla p = \rho g\) 有 \(\nabla \rho = \rho g / c^2\). 由此可见, 在重力场中, 在 \(l \approx c^2 / g\) 的距离上才会有显著的密度变化. 对于空气, \(l \approx 10 \mathrm{~km}\); 对于水, \(l \approx 200 \mathrm{~km}\).}. 同时, 我们将把流体本身看做不可压缩的, 这意味着可以忽略由于波中压强变化而引起的密度变化. 由热膨胀引起的密度变化绝对不可忽略, 因为正是它决定了整个现象.
 
 我们来写出所研究的运动的流体动力学方程组. 设下标 0 表示各物理量在力学平衡时的值, 撇号表示它们在波动过程中对平衡值的微小偏离, 则熵 \(s = s_0 + s'\) 的守恒方程在精确到一阶小量时可以写为
 \begin{equation*}\archiveformula{\frac{\partial s^{\prime}}{\partial t} + \boldsymbol{v} \cdot \nabla s_{0} = 0,}\tag{13.1}\label{eq:13.1}\end{equation*}
@@ -11,50 +11,40 @@
 
 其次, 仍然忽略欧拉方程中 \((\pmb{v} \cdot \nabla) \pmb{v}\) 这一项 (因为是小振动), 再考虑到平衡态下的压强分布满足方程 \(\nabla p_0 = \rho_0 \pmb{g}\), 我们在同样的精度下得到
 \begin{equation*}\archiveformula{\frac{\partial \pmb {v}}{\partial t} = - \frac{\nabla p}{\rho} + \pmb {g} = - \frac{\nabla p^{\prime}}{\rho_{0}} + \frac{\nabla p_{0}}{\rho_{0}^{2}} \rho^{\prime}.}\end{equation*}
-
 如上所述, 密度变化只与熵变化有关, 但与压强变化无关, 所以可以写出
 \begin{equation*}\archiveformula{\rho^{\prime} = \left(\frac{\partial \rho_{0}}{\partial s_{0}}\right)_{p} s^{\prime},}\end{equation*}
-
 这样就得到以下形式的欧拉方程:
 \begin{equation*}\archiveformula{\frac{\partial \boldsymbol{v}}{\partial t} = \frac{\boldsymbol{g}}{\rho_{0}} \left(\frac{\partial \rho_{0}}{\partial s_{0}}\right)_{p} s^{\prime} - \nabla \frac{p^{\prime}}{\rho_{0}}.}\tag{13.2}\label{eq:13.2}\end{equation*}
 这里之所以可以把 \(\rho_0\) 移入梯度算子, 是因为平衡密度在与波长相当的距离上的变化根据前面的论述终归是可以忽略的. 基于同样的原因, 在连续性方程中
-\begin{equation*}\archiveformula{\nabla p = \left(\frac{\partial p}{\partial \rho}\right)_{s} \nabla \rho = c^{2} \nabla \rho ,}\end{equation*}
-\archivenote{式中 \(c\) 是流体中的声速. 所以, 从流体静力学方程 \(\nabla p = \rho g\) 有 \(\nabla \rho = \rho g / c^2\). 由此可见, 在重力场中, 在 \(l \approx c^2 / g\) 的距离上才会有显著的密度变化. 对于空气, \(l \approx 10 \mathrm{~km}\); 对于水, \(l \approx 200 \mathrm{~km}\).}
-
+% 原注续文已归入引用处。
+% 原注续文已归入引用处。
 % Source PDF p. 58
 也可以认为密度是常量, 这时连续性方程就变为\footnote{其实, “不可压缩流体” 本身就意味着 div v = 0 (见 20 页的脚注). ——译者}
 \begin{equation*}\archiveformula{\operatorname{div} \boldsymbol{v} = 0.}\tag{13.3}\label{eq:13.3}\end{equation*}
 
 我们来寻求方程组 \eqref{eq:13.1}—\eqref{eq:13.3} 的平面波解:
 \begin{equation*}\archiveformula{\boldsymbol{v} = \text{ const } \cdot \mathrm{e}^{\mathrm{i} (\boldsymbol{k} \cdot \boldsymbol{r} - \omega t)},}\end{equation*}
-
 对 \(s'\) 和 \(p'\) 有类似的表达式. 代入连续性方程 \eqref{eq:13.3} 就给出
 \begin{equation*}\archiveformula{\boldsymbol{v} \cdot \boldsymbol{k} = 0,}\tag{13.4}\label{eq:13.4}\end{equation*}
 即流体速度处处垂直于波矢 k (横波). 方程 \eqref{eq:13.1} 和 \eqref{eq:13.2} 给出
 \begin{equation*}\archiveformula{\mathrm{i} \omega s^{\prime} = \pmb {v} \cdot \nabla s_{0}, - \mathrm{i} \omega \pmb {v} = \frac{1}{\rho_{0}} \bigg(\frac{\partial \rho_{0}}{\partial s_{0}} \bigg)_{p} s^{\prime} \pmb {g} - \frac{\mathrm{i} \pmb {k}}{\rho_{0}} p^{\prime},}\end{equation*}
-
 对第二个方程使用条件 \eqref{eq:13.4}, 得到
 \begin{equation*}\archiveformula{\mathrm{i} k^{2} p^{\prime} = \left(\frac{\partial \rho_{0}}{\partial s_{0}}\right)_{p} s^{\prime} (\boldsymbol{g} \cdot \boldsymbol{k}).}\end{equation*}
-
 再从这两个方程消去 \(\pmb{v}\) 和 \(s'\) ，就得到所需的色散关系——频率与波矢之间的关系：
 \begin{equation*}\archiveformula{\omega^{2} = \omega_{0}^{2} \sin^{2} \theta ,}\tag{13.5}\label{eq:13.5}\end{equation*}
 其中
 \begin{equation*}\archiveformula{\omega_{0}^{2} = - \frac{g}{\rho} \left(\frac{\partial \rho}{\partial s}\right)_{p} \frac{\mathrm{d} s}{\mathrm{d} z}.}\tag{13.6}\label{eq:13.6}\end{equation*}
-
 在这里和以后, 我们省略表示热力学量平衡值的下标 0, 并且规定 \(z\) 轴竖直向上, 而 \(\theta\) 是 \(z\) 轴与 \(\pmb{k}\) 方向之间的夹角. \(s(z)\) 的平衡分布的稳定性条件 (不发生对流的条件, 见 \hyperref[sec:4]{\S~4}) 保证了表达式 \eqref{eq:13.6} 的右侧大于零.
 
 我们看到, 频率仅仅依赖于波矢的方向而与其大小无关. 当 \(\theta = 0\), \(\pi\) 时可以得到 \(\omega = 0\). 这表明, 这种类型的波在波矢指向竖直方向时是根本不可能存在的.
 
 如果流体不仅处于力学平衡态, 而且处于完全的热力学平衡态, 则它的温度处处相同, 于是可以写出:
 \begin{equation*}\archiveformula{\frac{\mathrm{d} s}{\mathrm{d} z} = \left(\frac{\partial s}{\partial p}\right)_{T} \frac{\mathrm{d} p}{\mathrm{d} z} = - \rho g \left(\frac{\partial s}{\partial p}\right)_{T}.}\end{equation*}
-
 % Source PDF p. 59
 最后, 利用熟知的热力学关系式
 \begin{equation*}\archiveformula{\left(\frac{\partial s}{\partial p}\right)_{T} = \frac{1}{\rho^{2}} \bigg(\frac{\partial \rho}{\partial T} \bigg)_{p}, \quad \left(\frac{\partial \rho}{\partial s}\right)_{p} = \frac{T}{c_{p}} \bigg(\frac{\partial \rho}{\partial T} \bigg)_{p}}\end{equation*}
-
 \((c_{p}\) 是流体的质量热容), 我们得到
 \begin{equation*}\archiveformula{\omega_{0} = \frac{g}{\rho} \sqrt{\frac{T}{c_{p}}} \left| \left(\frac{\partial \rho}{\partial T}\right)_{p} \right|.}\tag{13.7}\label{eq:13.7}\end{equation*}
-
 例如, 对于热力学意义上的理想气体, 这个公式给出
 \begin{equation*}\archiveformula{\omega_{0} = \frac{g}{\sqrt{c_{p} T}}.}\tag{13.8}\label{eq:13.8}\end{equation*}
 

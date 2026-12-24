@@ -5,17 +5,14 @@ In the preceding section we derived an expression for the energy of the electrom
 \begin{equation*}\archiveformula{S = \int \Lambda \left(q, \frac{\partial q}{\partial x^{i}}\right) d V d t = \frac{1}{c} \int \Lambda d \Omega ,}\tag{32.1}\label{eq:32.1}\end{equation*}
 where \(\Lambda\) is some function of the quantities q, describing the state of the system, and of their first derivatives with respect to coordinates and time (for the electromagnetic field the components of the four-potential are the quantities q); for brevity we write here only one of the q's. We note that the space integral \(\int\Lambda dV\) is the Lagrangian of the system, so that \(\Lambda\) can be considered as the Lagrangian “density”. The mathematical expression of the fact that the system is closed is the absence of any explicit dependence of \(\Lambda\) on the \(x^{i}\), similarly to the situation for a closed system in mechanics, where the Lagrangian does not depend explicitly on the time.
 
-The “equations of motion” (i.e. the field equations, if we are dealing with some field) are obtained in accordance with the principle of least action by varying S. We have (for brevity we write \(q_{i} \equiv \partial q / \partial x^{i}\) ),
-\begin{equation*}\archiveformula{\begin{array}{l} \delta S = \frac{1}{c} \int \left(\frac{\partial \Lambda}{\partial q} \delta q + \frac{\partial \Lambda}{\partial q_{, i}} \delta q_{, i}\right) d \Omega \\ = \frac{1}{c} \int \left[ \frac{\partial \Lambda}{\partial q} \delta q + \frac{\partial}{\partial x^{i}} \left(\frac{\partial \Lambda}{\partial q_{, i}} \delta q\right) - \delta q \frac{\partial \quad \partial \Lambda}{\partial x^{i} \partial q_{, i}} \right] d \Omega = 0. \end{array}}\end{equation*}
-
-The second term in the integrand, after transformation by Gauss' theorem, vanishes upon integration over all space, and we then find the following "equations of motion":
+The “equations of motion” (i.e. the field equations, if we are dealing with some field) are obtained in accordance with the principle of least action by varying S. We have (for brevity we write \(q_{,i}\equiv\partial q/\partial x^i\) ),
+\begin{equation*}\archiveformula{\begin{array}{l} \delta S = \frac{1}{c} \int \left(\frac{\partial \Lambda}{\partial q} \delta q + \frac{\partial \Lambda}{\partial q_{, i}} \delta q_{, i}\right) d \Omega \\ = \frac{1}{c} \int \left[ \frac{\partial \Lambda}{\partial q} \delta q + \frac{\partial}{\partial x^{i}} \left(\frac{\partial \Lambda}{\partial q_{, i}} \delta q\right) - \delta q \frac{\partial}{\partial x^i}\left(\frac{\partial\Lambda}{\partial q_{,i}}\right) \right] d \Omega = 0. \end{array}}\end{equation*}
+The second term gives a vanishing boundary integral by Gauss’ theorem, since the variation is fixed to zero at the endpoints in time and vanishes at spatial infinity, and we then find the following "equations of motion":
 \begin{equation*}\archiveformula{\frac{\partial}{\partial x^{i}} \frac{\partial \Lambda}{\partial q_{, i}} - \frac{\partial \Lambda}{\partial q} = 0}\tag{32.2}\label{eq:32.2}\end{equation*}
-
 (it is, of course, understood that we sum over any repeated index).
 
 The remainder of the derivation is similar to the procedure in mechanics for deriving the conservation of energy. Namely, we write:
 \begin{equation*}\archiveformula{\frac{\partial \Lambda}{\partial x^{i}} = \frac{\partial \Lambda}{\partial q} \frac{\partial q}{\partial x^{i}} + \frac{\partial \Lambda}{\partial q_{, k}} \frac{\partial q_{, k}}{\partial x^{i}}.}\end{equation*}
-
 Substituting \eqref{eq:32.2} and noting that \(q_{,k,i} = q_{,i,k}\), we find
 \begin{equation*}\archiveformula{\frac{\partial \Lambda}{\partial x^{i}} = \frac{\partial}{\partial x^{k}} \left(\frac{\partial \Lambda}{\partial q_{, k}}\right) q_{, i} + \frac{\partial \Lambda}{\partial q_{, k}} \frac{\partial q_{, i}}{\partial x^{k}} = \frac{\partial}{\partial x^{k}} \left(q_{, i} \frac{\partial \Lambda}{\partial q_{, k}}\right).}\end{equation*}
 
@@ -30,7 +27,7 @@ we can express the relation in the form
 We note that if there is not one but several quantities \(q^{(l)}\), then in place of \eqref{eq:32.3} we must write
 \begin{equation*}\archiveformula{T_{i}^{k} = \sum_{l} q_{, i}^{(l)} \frac{\partial \Lambda}{\partial q_{, k}^{(l)}} - \delta_{i}^{k} \Lambda .}\tag{32.5}\label{eq:32.5}\end{equation*}
 
-But in \hyperref[sec:29]{\S~29} we saw that an equation of the form \(\partial A^k / \partial x^k = 0\), i.e. the vanishing of the four-divergence of a vector, is equivalent to the statement that the integral \(\int A^k dS_k\) of the vector over a hypersurface which contains all of three-dimensional space is conserved. It is clear that an analogous result holds for the divergence of a tensor; the equation \eqref{eq:32.4} asserts that the vector \(P^i = \text{const} \int T^{ik} dS_k\) is conserved.
+But in \hyperref[sec:29]{\S~29} we saw that an equation of the form \(\partial A^k / \partial x^k = 0\), i.e. the vanishing of the four-divergence of a vector, is equivalent to the statement that the integral \(\int A^k dS_k\) of the vector is the same on any complete spacelike slice when the flux at spatial infinity vanishes. It is clear that an analogous result holds for the divergence of a tensor; the equation \eqref{eq:32.4} asserts that the vector \(P^i = \text{const} \int T^{ik} dS_k\) is conserved.
 
 This vector must be identified with the four-vector of momentum of the system. We choose the constant factor in front of the integral so that, in accord with our previous definition, the time component \(P^{0}\) is equal to the energy of the system multiplied by 1/c. To do this we note that
 \begin{equation*}\archiveformula{P^{0} = \text{ const } \int T^{0 k} d S_{k} = \text{ const } \int T^{00} d V}\end{equation*}
@@ -39,14 +36,13 @@ if the integration is extended over the hyperplane \(x^0 =\) const. On the other
 
 Comparing with the usual formulas relating the energy and the Lagrangian, we see that this quantity must be considered as the energy density of the system, and therefore \(\int T^{00}dV\) is the total energy of the system. Thus we must set const = 1/c, and we get finally for the four-momentum of the system the expression
 \begin{equation*}\archiveformula{P^{i} = \frac{1}{c} \int T^{i k} d S_{k}.}\tag{32.6}\label{eq:32.6}\end{equation*}
-
 The tensor \(T^{ik}\) is called the energy-momentum tensor of the system.
 
 It is necessary to point out that the definition of the tensor \(T^{ik}\) is not unique. In fact, if \(T^{ik}\) is defined by \eqref{eq:32.3}, then any other tensor of the form
 \begin{equation*}\archiveformula{T^{i k} + \frac{\partial}{\partial x^{l}} \psi^{i k l}, \quad \psi^{i k l} = - \psi^{i l k}}\tag{32.7}\label{eq:32.7}\end{equation*}
 will also satisfy equation \eqref{eq:32.4}, since we have identically \(\partial^{2}\psi^{ikl}/\partial x^{k}\partial x^{l}=0\). The total four-momentum of the system does not change, since according to \eqref{eq:6.17} we can write
-\begin{equation*}\archiveformula{\int \frac{\partial \psi^{i k l}}{\partial x^{l}} d S_{k} = \frac{1}{2} \int \left(d S_{k} \frac{\partial \psi^{i k l}}{\partial x^{l}} - d S_{l} \frac{\partial \psi^{i k l}}{\partial x^{k}}\right) = \frac{1}{2} \int \psi^{i k l} d f_{k i}^{*},}\end{equation*}
-where the integration on the right side of the equation is extended over the (ordinary) surface which “bounds” the hypersurface over which the integration on the left is taken. This surface is clearly located at infinity in the three-dimensional space, and since neither field nor particles are present at infinity this integral is zero. Thus the four-momentum of the system is, as it must be, a uniquely determined quantity. To define the tensor \(T^{ik}\) uniquely we can use the
+\begin{equation*}\archiveformula{\int \frac{\partial \psi^{i k l}}{\partial x^{l}} d S_{k} = \frac{1}{2} \int \left(d S_{k} \frac{\partial \psi^{i k l}}{\partial x^{l}} - d S_{l} \frac{\partial \psi^{i k l}}{\partial x^{k}}\right) = \frac{1}{2} \int \psi^{i k l} \mathrm{d}f_{kl}^{*},}\end{equation*}
+where the integration on the right side of the equation is extended over the (ordinary) surface which “bounds” the hypersurface over which the integration on the left is taken. This surface is clearly located at infinity in the three-dimensional space, and since neither field nor particles are present at infinity this integral is zero. Thus the four-momentum of the system is, as it must be, a uniquely determined quantity. To choose a symmetric tensor \(T^{ik}\), we can use the
 % Source PDF p. 91
 requirement that the four-tensor of angular momentum (see \hyperref[sec:14]{\S~14}) of the system be expressed in terms of the four-momentum by
 \begin{equation*}\archiveformula{M^{i k} = \int(x^{i} d P^{k} - x^{k} d P^{i}) = \frac{1}{c} \int(x^{i} T^{k l} - x^{k} T^{i l}) d S_{l},}\tag{32.8}\label{eq:32.8}\end{equation*}
@@ -54,7 +50,6 @@ that is its “density” is expressed in terms of the “density” of momentum
 
 It is easy to determine what conditions the energy-momentum tensor must satisfy in order that this be valid. We note that the law of conservation of angular momentum can be expressed, as we already know, by setting equal to zero the divergence of the expression under the integral sign in \(M^{ik}\). Thus
 \begin{equation*}\archiveformula{\frac{\partial}{\partial x^{l}} \left(x^{i} T^{k l} - x^{k} T^{i l}\right) = 0.}\end{equation*}
-
 Noting that \(\partial x^{i} / \partial x^{l} = \delta_{l}^{i}\) and that \(\partial T^{kl} / \partial x^l = 0\), we find from this
 \begin{equation*}\archiveformula{\delta_{l}^{i} T^{k l} - \delta_{l}^{k} T^{i l} = T^{k i} - T^{i k} = 0}\end{equation*}
 or
@@ -63,7 +58,7 @@ that is, the energy-momentum tensor must be symmetric.
 
 We note that \(T^{ik}\), defined by formula \eqref{eq:32.5}, is generally speaking not symmetric, but can be made so by transformation \eqref{eq:32.7} with suitable \(\psi^{ikl}\). Later on (\hyperref[sec:94]{\S~94}) we shall see that there is a direct method for obtaining a symmetric tensor \(T^{ik}\).
 
-As we mentioned above, if we carry out the integration in \eqref{eq:32.6} over the hyperplane \(x^0 = \text{const}\), then \(\mathbf{P}^i\) takes on the form
+As we mentioned above, if we carry out the integration in \eqref{eq:32.6} over the hyperplane \(x^0 = \text{const}\), then \(P^i\) takes on the form
 \begin{equation*}\archiveformula{P^{i} = \frac{1}{c} \int T^{i 0} d V,}\tag{32.10}\label{eq:32.10}\end{equation*}
 where the integration extends over the whole (three-dimensional) space. The space components of \(P^{i}\) form the three-dimensional momentum vector of the system and the time component is its energy multiplied by 1/c. Thus the vector with components
 \begin{equation*}\archiveformula{\frac{1}{c} T^{10}, \quad \frac{1}{c} T^{20}, \quad \frac{1}{c} T^{30}}\end{equation*}
@@ -73,7 +68,6 @@ the “energy density”.
 
 To clarify the meaning of the remaining components of \(T^{ik}\), we separate the conservation equation \eqref{eq:32.4} into space and time parts:
 \begin{equation*}\archiveformula{\frac{1}{c} \frac{\partial T^{00}}{\partial t} + \frac{\partial T^{0 \alpha}}{\partial x^{\alpha}} = 0, \quad \frac{1}{c} \frac{\partial T^{\alpha 0}}{\partial t} + \frac{\partial T^{\alpha \beta}}{\partial x^{\beta}} = 0.}\tag{32.11}\label{eq:32.11}\end{equation*}
-
 We integrate these equations over a volume \(V\) in space. From the first equation
 \begin{equation*}\archiveformula{\frac{1}{c} \frac{\partial}{\partial t} \int T^{00} d V + \int \frac{\partial T^{0 \alpha}}{\partial x^{\alpha}} d V = 0}\end{equation*}
 or, transforming the second integral by Gauss' theorem,
@@ -81,12 +75,11 @@ or, transforming the second integral by Gauss' theorem,
 % Source PDF p. 92
 where the integral on the right is taken over the surface surrounding the volume V ( \(df_{x}\), \(df_{y}\), \(df_{z}\) are the components of the three-vector of the surface element df). The expression on the left is the rate of change of the energy contained in the volume V; from this it is clear that the expression on the right is the amount of energy transferred across the boundary of the volume V, and the vector S with components
 \begin{equation*}\archiveformula{c T^{01}, \quad c T^{02}, \quad c T^{03}}\end{equation*}
-is its flux density—the amount of energy passing through unit surface in unit time. Thus we arrive at the important conclusion that the requirements of relativistic invariance, as expressed by the tensor character of the quantities \(T^{ik}\), automatically lead to a definite connection between the energy flux and the momentum flux: the energy flux density is equal to the momentum flux density multiplied by \(c^{2}\).
+is its flux density—the amount of energy passing through unit surface in unit time. Thus we arrive at the important conclusion that the requirements of relativistic invariance, as expressed by the tensor character of the quantities \(T^{ik}\), automatically lead to a definite connection between energy flux density and momentum density. For the symmetric tensor, \(T^{0\alpha}=T^{\alpha0}\), so the energy flux density \(cT^{0\alpha}\) equals \(c^2\) times the momentum density \(T^{\alpha0}/c\).
 
 From the second equation in \eqref{eq:32.11} we find similarly:
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} \int \frac{1}{c} T^{\alpha 0} d V = - \oint T^{\alpha \beta} d f_{\beta}.}\tag{32.13}\label{eq:32.13}\end{equation*}
-
 On the left is the change of the momentum of the system in volume V per unit time, therefore \(\oint T^{\alpha\beta} df_{\beta}\) is the momentum emerging from the volume V per unit time. Thus the components \(T^{\alpha\beta}\) of the energy-momentum tensor constitute the three-dimensional tensor of momentum flux density—the so-called stress tensor; we denote it by \(\sigma_{\alpha\beta} (\alpha,\allowbreak \beta = x,\allowbreak y,\allowbreak z)\). The energy flux density is a vector; the density of flux of momentum, which is itself a vector, must obviously be a tensor (the component \(\sigma_{\alpha\beta}\) of this tensor is the amount of the \(\alpha\) -component of the momentum passing per unit time through unit surface perpendicular to the \(x^{\beta}\) axis).
 
 We give a table indicating the meanings of the individual components of the energy-momentum tensor:
-\begin{equation*}\archiveformula{T_{4}^{i k} = \left( \begin{array}{c c c c} W & S_{x} / c & S_{y} / c & S_{z} / c \\ S_{x} / c & \sigma_{x x} & \sigma_{x y} & \sigma_{x z} \\ S_{y} / c & \sigma_{y x} & \sigma_{y y} & \sigma_{y z} \\ S_{z} / c & \sigma_{z x} & \sigma_{z y} & \sigma_{z z} \end{array} \right).}\tag{32.14}\label{eq:32.14}\end{equation*}
+\begin{equation*}\archiveformula{T^{ik}=\left( \begin{array}{c c c c} W & S_{x} / c & S_{y} / c & S_{z} / c \\ S_{x} / c & \sigma_{x x} & \sigma_{x y} & \sigma_{x z} \\ S_{y} / c & \sigma_{y x} & \sigma_{y y} & \sigma_{y z} \\ S_{z} / c & \sigma_{z x} & \sigma_{z y} & \sigma_{z z} \end{array} \right).}\tag{32.14}\label{eq:32.14}\end{equation*}

@@ -8,19 +8,18 @@
 % Source PDF p. 352
 根据上述关系,我们最好把群元 G 看成是作用在函数 \(\psi_{i}\) 上的算符,从而可写作:
 \begin{equation*}\archiveformula{\hat{G} \psi_{i} = \sum_{k} G_{k i} \psi_{k}.}\tag{94.1}\label{eq:94.1}\end{equation*}
-
 函数组 \(\psi_{i}\) 总可以选成是正交归一化的函数组. 此时变换矩阵的概念就和 \hyperref[sec:11]{\S~11} 中所定义的算符矩阵概念相一致, 它的矩阵元为:
 \begin{equation*}\archiveformula{G_{i k} = \int \psi_{i}^{*} \hat{G} \psi_{k} \mathrm{d} q.}\tag{94.2}\label{eq:94.2}\end{equation*}
 
 两个群元 \(G\) 和 \(H\) 的乘积, 对应于矩阵 \(G\) 和矩阵 \(H\) 用通常的矩阵乘法法则 \eqref{eq:11.12} 相乘后所得的矩阵:
 \begin{equation*}\archiveformula{(G H)_{i k} = \sum_{l} G_{i l} H_{l k}.}\tag{94.3}\label{eq:94.3}\end{equation*}
+
 与所有的群元分别对应的各矩阵的集合,称为该群的一个表示.定义这些矩阵时所用的函数 \(\psi_{1},\cdots,\psi_{f}\) 称为这个表示的基函数.这些函数的总数 f 称为该表示的维数.
 
 我们来考虑积分 \(\int \psi_i^*\psi_k\mathrm{d}q.\) 由于积分延及整个空间，积分值对坐标系的任意旋转或反射显然保持不变，这就是说，对称变换不会破坏基函数的正交归一化性质，从而 \(\hat{G}\) 都是么正算符\footnote{这个论断中重要的是, 积分值或者为零 ( \(i \neq k\) 时) 或者肯定不为零 (i = k 时), 因为被积函数 \(\left|\psi_{i}\right|^{2}\) 是正的.}（见 \hyperref[sec:12]{\S~12}），因此，在以正交归一化函数组为基的一个表示中，代表群元的矩阵也都是幺正矩阵.
 
 假定对函数组 \(\psi_{1},\cdots,\psi_{f}\) 施行下列线性幺正变换：
 \begin{equation*}\archiveformula{\psi_{i}^{\prime} = \hat{S} \psi_{i},}\tag{94.4}\label{eq:94.4}\end{equation*}
-
 所得的新函数组 \(\psi_{1}^{\prime},\cdots,\psi_{f}^{\prime}\) 仍然是正交归一化的(参考 \hyperref[sec:12]{\S~12})\footnote{按\eqref{eq:12.12}式,变换的么正性使得基函数组的模量平方之和在变换中保持不变.}. 如果现在取函数组 \(\psi_{i}^{\prime}\) 为表示的基函数组, 我们得到一个维数相同的新表示. 这种通过基函数组的相互线性变换而得到的表示, 称为等价表示. 这些相互等价的表示显然没有本质的区别.
 
 等价表示的矩阵可以简单地相互表达. 根据\eqref{eq:12.7}式, 算符 \(\hat{G}\) 在新表示中的矩阵, 等于下列算符在旧表示中的矩阵:
@@ -46,20 +45,16 @@
 \begin{equation*}\archiveformula{\sum_{G} G_{i k}^{(\alpha)} G_{l m}^{(\beta) *} = 0,}\tag{94.7}\label{eq:94.7}\end{equation*}
 式中的 \(\alpha \neq \beta\) 区别两个不可约表示， \(\sum_{G}\) 代表对该群的所有元求和。对于同一个不可约表示，下式成立：
 \begin{equation*}\archiveformula{\sum_{G} G_{i k}^{(\alpha)} G_{l m}^{(\alpha) *} = \frac{g}{f_{\alpha}} \delta_{i l} \delta_{k m},}\tag{94.8}\label{eq:94.8}\end{equation*}
-
 也就是说,只有矩阵元的模量平方和才不等于零:
 \begin{equation*}\archiveformula{\sum_{G} \left| G_{i k}^{(\alpha)} \right|^{2} = \frac{g}{f_{\alpha}}.}\end{equation*}
-
 % Source PDF p. 354
 \eqref{eq:94.7} 和 \eqref{eq:94.8} 式可以合并写成下列形式：
 \begin{equation*}\archiveformula{\sum_{G} G_{i k}^{(\alpha)} G_{l m}^{(\beta) *} = \frac{g}{f_{\alpha}} \delta_{\alpha \beta} \delta_{i l} \delta_{k m}.}\tag{94.9}\label{eq:94.9}\end{equation*}
 
 特别是,从上式出发可求出不可约表示特征标的一个重要的正交关系. \eqref{eq:94.9}式两边对 i=k, l=m 的各个值求和后可得
 \begin{equation*}\archiveformula{\sum_{G} \chi^{(\alpha)} (G) \chi^{(\beta)} (G)^{*} = g \delta_{\alpha \beta},}\tag{94.10}\label{eq:94.10}\end{equation*}
-
 \(\alpha = \beta\) 时有
 \begin{equation*}\archiveformula{\sum_{G} \left| \chi^{(\alpha)} (G) \right|^{2} = g.}\end{equation*}
-
 这就是说,一个不可约表示的特征标的模量平方和等于该群的阶数.要注意的是,上式可以作为一个判据,用来判断一个表示是不是不可约表示.对于一个可约表示,上式右边的和总是大于 \(g\) (例如等于 \(ng,n\) 是该可约表示中所含的不可约表示数).
 
 由\eqref{eq:94.10}式还可得出,两个不可约表示具有相同的特征标不但是这两个表示为等价的必要条件而且也是充分条件.
@@ -72,16 +67,13 @@
 
 根据对第一个下标的正交式
 \begin{equation*}\archiveformula{\sum_{C} f_{\alpha C} f_{\beta C}^{*} = \delta_{\alpha \beta},}\end{equation*}
-
 可以自动得出对第二个下标的正交式
 \begin{equation*}\archiveformula{\sum_{\alpha} f_{\alpha C} f_{\alpha C^{\prime}}^{*} = \delta_{C C^{\prime}}.}\end{equation*}
-
 因此除了\eqref{eq:94.11}式以外,还有
 \begin{equation*}\archiveformula{\sum_{\alpha} \chi^{(\alpha)} (C) \chi^{(\alpha)} \left(C^{\prime}\right)^{*} = \frac{g}{g_{c}} \delta_{c c^{\prime}}.}\tag{94.12}\label{eq:94.12}\end{equation*}
 
 任一个群的各种不可约表示中,总是存在一个平凡的不可约表示,它只有一个基函数,这个函数在群的所有变换下保持不变.这个一维表示称为单位表示,该表示中的所有特征标都等于1.如果正交关系\eqref{eq:94.10}或\eqref{eq:94.11}中有一个是单位表示,则对另一个表示有
 \begin{equation*}\archiveformula{\sum_{G} \chi^{(\alpha)} (G) = \sum_{C} g_{C} \chi^{(\alpha)} (C) = 0.}\tag{94.13}\label{eq:94.13}\end{equation*}
-
 % Source PDF p. 355
 这就是说,对于每一个不可约表示,所有群元的特征标之和等于零.
 
@@ -89,7 +81,6 @@
 \begin{equation*}\archiveformula{\sum_{\beta = 1}^{r} a^{(\beta)} f_{\beta} = f,}\tag{94.14}\label{eq:94.14}\end{equation*}
 式中 \(f_{\beta}\) 是不可约表示的维数. 特征标 \(\chi(G)\) 则可写成
 \begin{equation*}\archiveformula{\chi (G) = \sum_{\beta = 1}^{r} a^{(\beta)} \chi^{(\beta)} (G).}\tag{94.15}\label{eq:94.15}\end{equation*}
-
 上式乘以 \(\chi^{(\alpha)*}(G)\) 并对所有的 \(G\) 求和，根据\eqref{eq:94.10}式得
 \begin{equation*}\archiveformula{a^{(\alpha)} = \frac{1}{g} \sum_{G} \chi (G) \chi^{(\alpha)} (G)^{*}.}\tag{94.16}\label{eq:94.16}\end{equation*}
 
@@ -101,10 +92,8 @@
 
 实际上,我们可以通过下式把一个正规表示分解成不可约部分:
 \begin{equation*}\archiveformula{\psi_{i}^{(\alpha)} = \frac{f_{a}}{g} \sum_{G} G_{i k}^{(\alpha) *} \hat{G} \psi .}\tag{94.18}\label{eq:94.18}\end{equation*}
-
 很易验证，上式中具有给定 k 值的函数组 \(\psi_{i}^{(\alpha)}(i=1,2,\cdots,f_{\alpha})\) 按下式变换：
 \begin{equation*}\archiveformula{\hat{G} \psi_{i}^{(\alpha)} = \sum_{e} G_{l i}^{(\alpha)} \psi_{l}^{(\alpha)},}\end{equation*}
-
 也就是说, 它们是第 \(\alpha\) 个不可约表示的基. 给予各种不同的 \(k\) 值, 我们可以对每一个不可约表示得到 \(f_{\alpha}\) 套不同的基函数 \(\psi_{i}^{(\alpha)}\), 这和正规表示中每个不可约表示出现 \(f_{\alpha}\) 次的事实相一致.
 
 % Source PDF p. 356
@@ -112,14 +101,12 @@
 \begin{equation*}\archiveformula{\psi = \sum_{\alpha} \sum_{i} \psi_{i}^{(\alpha)}, \quad \psi_{i}^{(\alpha)} = \frac{f_{\alpha}}{g} \sum_{G} G_{i i}^{(\alpha) *} \hat{G} \psi .}\tag{94.19}\label{eq:94.19}\end{equation*}
 为了证明这一点,我们把第二式代入第一式并对 i 求和,得到
 \begin{equation*}\archiveformula{\psi = \frac{1}{g} \sum_{\alpha} f_{\alpha} \chi^{(\alpha) *} (G) \hat{G} \psi .}\tag{94.20}\label{eq:94.20}\end{equation*}
-
 由于维数 \(f_{\alpha}\) 等于群的单位元的特征标 \(\chi^{(\alpha)}(E)\) ，我们可用正交关系\eqref{eq:94.12}证明，\eqref{eq:94.20}的求和中仅当 \(G\) 是单位元时才不等于零（而等于 \(g\) ）。因此\eqref{eq:94.20}式的右边恒等于 \(\psi\) 。
 
 我们来考虑两组不同的函数 \(\psi_{1}^{(\alpha)},\cdots,\psi_{f_{\alpha}}^{(\alpha)}\) 和 \(\psi_{1}^{(\beta)},\cdots,\psi_{f_{\beta}}^{(\beta)}\) ，它们构成一个群的两个不可约表示。作乘积 \(\psi_{i}^{(\alpha)}\psi_{k}^{(\beta)}\) ，我们可得 \(f_{\alpha}f_{\beta}\) 个新函数，它们可以作为 \(f_{\alpha}f_{\beta}\) 维的一个新表示的基。这个新表示称为前两个表示的直积或克罗内克（Kronecker）积，只有 \(f_{\alpha}\) 或 \(f_{\beta}\) 等于 1 时它才是不可约的。容易证明，直积的特征标等于构成它的那两个表示的特征标的乘积。实际上，如果
 \begin{equation*}\archiveformula{\hat{G} \psi_{i}^{(\alpha)} = \sum_{l} G_{l i}^{(\alpha)} \psi_{l}^{(\alpha)}, \quad \hat{G} \psi_{k.}^{(\beta)} = \sum_{m} G_{m k}^{(\beta)} \psi_{m}^{(\beta)},}\end{equation*}
 则有
 \begin{equation*}\archiveformula{\hat{G} \psi_{i}^{(\alpha)} \psi_{k}^{(\beta)} = \sum_{l, m} G_{l i}^{(\alpha)} G_{m k}^{(\beta)} \psi_{l}^{(\alpha)} \psi_{m}^{(\beta)}.}\end{equation*}
-
 对特征标而言,我们把它记作 \((\chi^{(\alpha)}\times\chi^{(\beta)})\) (G),可得
 \begin{equation*}\archiveformula{\left(\chi^{(\alpha)} \times \chi^{(\beta)}\right) (G) = \sum_{i, k} G_{i i}^{(\alpha)} G_{k k}^{(\beta)} = \sum_{i} G_{i i}^{(\alpha)} \sum_{k} G_{k k}^{(\beta)},}\end{equation*}
 即
@@ -127,18 +114,14 @@
 
 相乘的这两个不可约表示在特殊情况下也可以是相同的,此时有两组不同的函数 \(\psi_{1},\cdots,\psi_{f}\) 和 \(\varphi_{1},\cdots,\varphi_{f}\) 给出同一个不可约表示,而这个表示与自身的直积是由 \(f^{2}\) 个函数 \(\psi_{i}\varphi_{k}\) 给出的,并且具有以下的特征标:
 \begin{equation*}\archiveformula{(\chi \times \chi) (G) = [ \chi (G) ]^{2}.}\end{equation*}
-
 这个可约表示可以立即分解成两个维数较小的表示(这两个表示一般讲来仍是可约的):一个表示是由 \(\frac{1}{2}f(f+1)\) 个 \(\psi_{i}\varphi_{k}+\psi_{k}\varphi_{i}\) 函数给出的;另一个表示是由 \(\frac{1}{2}f(f-1)\) 个 \(\psi_{i}\varphi_{k}-\psi_{k}\varphi_{i}\) 函数 \((i\neq k)\) 给出的.显然,这两组函数中的每一组只能变换成本组各函数的线性组合.前一个表示称为不可约表示自身的对称乘积,它的特征标记作 \([\chi^{2}]\) (G);后一个表示称为反对称乘积,它的特征标记作 \(\{\chi^{2}\}(G)\).为了求出对称乘积的特征标,我们写出
 % Source PDF p. 357
 \begin{equation*}\archiveformula{\begin{array}{r l} \hat{G} (\psi_{i} \varphi_{k} + \psi_{k} \varphi_{i}) & = \sum_{l, m} G_{l i} G_{m k} (\psi_{l} \varphi_{m} + \psi_{m} \varphi_{l}) = \\ & = \frac{1}{2} \sum_{l, m} (G_{l i} G_{m k} + G_{m i} G_{l k}) (\psi_{l} \varphi_{m} + \psi_{m} \varphi_{l}), \end{array}}\end{equation*}
-
 因此特征标为
 \begin{equation*}\archiveformula{\left[ \chi^{2} \right] (G) = \frac{1}{2} \sum_{i, k} \left(G_{i i} G_{k k} + G_{i k} G_{k i}\right).}\end{equation*}
-
 但是 \(\sum_{i}G_{ii} = \chi (G),\sum_{i,k}G_{ik}G_{ki} = \chi (G^2)\) ，因此最后得到下列表式
 \begin{equation*}\archiveformula{\left[ \chi^{2} \right] (G) = \frac{1}{2} \left\{\left[ \chi (G) \right]^{2} + \chi (G^{2}) \right\}.}\tag{94.22}\label{eq:94.22}\end{equation*}
-
-根据上式我们就可从群表示的特征标出发算出它的对称乘积的特征标. 应用完全相同的方法, 还可求出反对称乘积的特征标①:
+根据上式我们就可从群表示的特征标出发算出它的对称乘积的特征标. 应用完全相同的方法, 还可求出反对称乘积的特征标\footnote{值得指出的是,对于两维表示,特征标 \(\{\chi^{2}\}(G)\) 等于线性变换G的行列式,这很易通过直接计算证明.}:
 \begin{equation*}\archiveformula{\{\chi^{2} \} (G) = \frac{1}{2} \left\{\left[ \chi (G) \right]^{2} - \chi (G^{2}) \right\}.}\tag{94.23}\label{eq:94.23}\end{equation*}
 
 如果函数组 \(\psi_{i}\) 和 \(\varphi_{i}\) 相同，显然只能求得它们的对称乘积，它由 \(\psi_{i}^{2}\) 和 \(i \neq k\) 的乘积 \(\psi_{i}\psi_{k}\) 给出。实际应用中还可能碰到更高次的对称乘积，它们的特征标可以用类似的方法求出。
@@ -147,5 +130,4 @@
 
 最后, 我们来讲一下关于两个群的直积群的不可约表示问题 (不要和同一个群的两个表示的直积混淆起来). 如果函数组 \(\psi_{i}^{(\alpha)}\) 给出了群 \(A\) 的一个不可约表示, 函数组 \(\psi_{k}^{(\beta)}\) 给出了群 \(B\) 的一个不可约表示, 那么它们的乘积 \(\psi_{k}^{(\beta)}\psi_{i}^{(\alpha)}\) 就是群 \(A \times B\) 的一个 \(f_{\alpha}f_{\beta}\) 维表示的基, 而且这个表示是不可约的. 这个表示的特征标可以用原来两个表示的特征标相乘而得 [参考 \eqref{eq:94.21} 式的推导]. 群 \(A \otimes B\) 中的元素 \(C = AB\) 所对应的特征标为
 \begin{equation*}\archiveformula{\chi (C) = \chi^{(\alpha)} (A) \chi^{(\beta)} (B).}\tag{94.24}\label{eq:94.24}\end{equation*}
-
 按此方式把群 A 和 B 的所有不可约表示互乘, 即得群 \(A \otimes B\) 的所有不可约表示.

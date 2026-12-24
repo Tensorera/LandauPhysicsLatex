@@ -3,7 +3,7 @@
 % Source PDF p. 456
 \noindent \textbf{PROBLEM 1.} From the photon-electron scattering cross-section, find the bremsstrahlung cross-section in a collision between a fast electron and a nucleus.
 
-\noindent \textbf{SOLUTION.} In the frame of reference \(K_{1}\) in which the electron is at rest before the collision, the process may be regarded as the scattering by the electron of the equivalent photons of the field of the nucleus. † According to \eqref{eq:86.10} the cross-section for scattering of a photon by an electron in the frame \(K_{1}\) is
+\noindent \textbf{SOLUTION.} In the frame of reference \(K_{1}\) in which the electron is at rest before the collision, the process may be regarded as the scattering by the electron of the equivalent photons of the field of the nucleus.\footnote{In the nucleus rest frame, scattering of equivalent photons by the nucleus itself has a small cross-section owing to its large mass.} According to \eqref{eq:86.10} the cross-section for scattering of a photon by an electron in the frame \(K_{1}\) is
 \begin{equation*}\archiveformula{d \sigma_{\mathrm{sc}} (\omega_{1}, \omega_{1}^{\prime}) = \pi r_{e}^{2} \frac{m d \omega_{1}^{\prime}}{\omega_{1}^{2}} \left[ \frac{\omega_{1}}{\omega_{1}^{\prime}} + \frac{\omega_{1}^{\prime}}{\omega_{1}} + \left(\frac{m}{\omega_{1}^{\prime}} - \frac{m}{\omega_{1}}\right)^{2} - 2 m \left(\frac{1}{\omega_{1}^{\prime}} - \frac{1}{\omega_{1}}\right) \right],}\tag{1}\end{equation*}
 where \(\omega_{1}\) and \(\omega_{1}^{\prime}\) are the initial and final energies of the photon in this frame. The bremsstrahlung cross-section in the frame \(K_{1}\) is
 \begin{equation*}\archiveformula{d \sigma_{\mathrm{br}} (\omega_{1}^{\prime}) = \int d \omega_{1} \cdot n (\omega_{1}) d \sigma_{\mathrm{sc}} (\omega_{1}, \omega_{1}^{\prime}),}\tag{2}\end{equation*}
@@ -12,20 +12,18 @@ where \(n(\omega_{1})\) is the function \eqref{eq:99.16}. Since the cross-sectio
 where \(\theta_{1}\) is the scattering angle in the frame \(K_{1}\). The same angle relates \(\omega_{1}^{\prime}\) and \(\omega_{1}\) according to \eqref{eq:86.8}:
 \begin{equation*}\archiveformula{\frac{1}{\omega_{1}^{\prime}} - \frac{1}{\omega_{1}} = \frac{1}{m} (1 - \cos \theta_{1}).}\tag{4}\end{equation*}
 
-From (3) and (4) we have
-\begin{equation*}\archiveformula{\omega_{1}^{\prime} = \omega_{1} \varepsilon^{\prime} / \varepsilon ,}\tag{5}\end{equation*}
+For the angles that dominate the integral, \(1-\cos\theta_1\gg1-v\). Equations (3) and (4) then give
+\begin{equation*}\archiveformula{\omega_1^\prime\simeq\omega_1\varepsilon^\prime/\varepsilon ,}\tag{5}\end{equation*}
 where \(\varepsilon (= m\gamma)\) and \(\varepsilon'\) are the initial and final energies of the electron in the frame \(K\) ( \(\varepsilon - \varepsilon' = \omega'\) ). Substituting (5) in (1), we find
 \begin{equation*}\archiveformula{d \sigma_{\mathrm{sc}} = \pi r_{e}^{2} \frac{m d \omega^{\prime}}{\varepsilon \omega_{1}} \left(\frac{\varepsilon^{\prime}}{\varepsilon} + \frac{\varepsilon}{\varepsilon^{\prime}} + \frac{m^{2} \omega^{\prime 2}}{\varepsilon^{\prime 2} \omega_{1}^{2}} - \frac{2 m \omega^{\prime}}{\omega_{1} \varepsilon^{\prime}}\right).}\end{equation*}
+This expression is to be substituted in (2) and the integration over \(d\omega_{1}\) carried out with \(\omega'\) (i.e. \(\varepsilon'\) ) fixed, the range being from \(\omega_{1,\min}=m\omega'/2\varepsilon'\) to \(\omega_{1,\max}=2\varepsilon\omega'/m\); these values follow from (3) and (4) at \(\theta_1=\pi\) and \(0\), respectively. At the forward endpoint the term \(1-v\) in (3) must be kept. Because the integral converges rapidly for large \(\omega_{1}\), the main contribution to it comes
 
-This expression is to be substituted in (2) and the integration over \(d\omega_{1}\) carried out with \(\omega'\) (i.e. \(\varepsilon'\) ) fixed, the range being from \(\omega_{1,\min}=m\omega'/2\varepsilon'\) to \(\omega_{1,\max}=2\varepsilon\omega'/m\); these values are given by (3) and (4) with \(\theta_{1}=0\) and \(\theta_{1}=\pi\). Because the integral converges rapidly for large \(\omega_{1}\), the main contribution to it comes
-
-† The scattering of virtual photons by the nucleus (in the rest frame of the nucleus) is excluded by the large mass of the latter: the scattering cross-section tends to zero with increasing mass of the scattering particle.
-
+% The large-mass note accompanies the first solution.
 % Source PDF p. 457
-from the range of \(\omega_{1}\) near the lower limit, i.e. we may put \(\omega_{1,\max} \to \infty\). Calculating the integral with logarithmic accuracy†, we have
-\begin{equation*}\archiveformula{d \sigma_{\mathrm{br}} = 4 r_{e}^{2} \alpha Z \frac{d \omega^{\prime}}{\omega^{\prime}} \frac{\varepsilon^{\prime}}{\varepsilon} \left(\frac{\varepsilon}{\varepsilon^{\prime}} + \frac{\varepsilon^{\prime}}{\varepsilon} - \frac{2}{3}\right) \log \frac{\varepsilon \varepsilon^{\prime}}{m \omega^{\prime}}.}\end{equation*}
+from the range of \(\omega_{1}\) near the lower limit, i.e. we may put \(\omega_{1,\max} \to \infty\). At fixed finite photon fraction, calculating the integral with logarithmic accuracy gives\footnote{Integration by parts separates the large logarithm from terms without it. To this accuracy it can be evaluated at \(\omega_1=\omega_{1,\min}\) and taken outside the integral.}
+\begin{equation*}\archiveformula{d \sigma_{\mathrm{br}} = 4r_e^2\alpha Z^2\frac{d \omega^{\prime}}{\omega^{\prime}} \frac{\varepsilon^{\prime}}{\varepsilon} \left(\frac{\varepsilon}{\varepsilon^{\prime}} + \frac{\varepsilon^{\prime}}{\varepsilon} - \frac{2}{3}\right) \log \frac{\varepsilon \varepsilon^{\prime}}{m \omega^{\prime}}.}\end{equation*}
 
-For this result to be valid, besides the condition \(\varepsilon \gg m\) (ultra-relativistic electron), the condition \eqref{eq:99.11} must also be satisfied: the frequencies \(\omega_{1} \sim \omega_{1,\min}\) important in the integration must be \(\ll \varepsilon\). Hence \(\varepsilon - \varepsilon' = \omega' \ll \varepsilon\varepsilon'/m\). Under these conditions the result agrees (to logarithmic accuracy) with \eqref{eq:93.17}, as it should.
+For this result to be valid, besides the condition \(\varepsilon \gg m\) (ultra-relativistic electron), the condition \eqref{eq:99.11} must also be satisfied: the frequencies \(\omega_{1} \sim \omega_{1,\min}\) important in the integration must be \(\ll \varepsilon\). Hence \(\varepsilon - \varepsilon' = \omega' \ll \varepsilon\varepsilon'/m\). At fixed finite \(\omega^\prime/\varepsilon\) the cutoff of order \(m\) gives the logarithm in \eqref{eq:93.17}. If the photon fraction is parametrically small, the cutoff needs separate analysis. The soft limit is treated in \hyperref[sec:98]{\S~98}.
 
 \noindent \textbf{PROBLEM 2.} The same as Problem 1, but for electron-electron bremsstrahlung.
 
@@ -34,8 +32,7 @@ For this result to be valid, besides the condition \(\varepsilon \gg m\) (ultra-
 The scattering of virtual photons by the recoil electron gives a cross-section
 \begin{equation*}\archiveformula{d \sigma_{\mathrm{br}}^{(2)} = \int d \omega \cdot n (\omega) d \sigma_{\mathrm{sc}} (\omega , \omega^{\prime}),}\end{equation*}
 with \(d\sigma_{\mathrm{sc}}(\omega,\omega')\) given by (1) with the appropriate change of notation for the frequencies. The range of values of \(\omega\) for given \(\omega'\) is (cf. (4))
-\begin{equation*}\archiveformula{\begin{array}{l l} \omega^{\prime} \leqslant \omega \leqslant \infty & \text{ for } \omega^{\prime} > \frac{1}{2} m, \\ \omega^{\prime} \leqslant \omega \leqslant \omega^{\prime} / (m - 2 \omega^{\prime}) & \text{ for } \omega^{\prime} <   \frac{1}{2} m. \end{array}}\end{equation*}
-
+\begin{equation*}\archiveformula{\begin{array}{l l} \omega^{\prime} \leqslant \omega \leqslant \infty & \text{ for } \omega^{\prime} > \frac{1}{2} m, \\ \omega^{\prime} \leqslant \omega \leqslant m\omega^\prime/(m-2\omega^\prime) & \text{ for } \omega^{\prime} <   \frac{1}{2} m. \end{array}}\end{equation*}
 When \(\omega' < \frac{1}{2} m\), integration with respect to \(\omega\) gives
 \begin{equation*}\archiveformula{d \sigma_{\mathrm{br}}^{(2)} = \frac{16}{3} \alpha r_{e}^{2} \frac{d \omega^{\prime}}{\omega^{\prime}} \left(1 - \frac{\omega^{\prime}}{m} + \frac{\omega^{\prime 2}}{m^{2}}\right) \log \frac{\varepsilon}{\omega^{\prime}},}\end{equation*}
 in agreement with \eqref{eq:97.4}. But when \(\omega' > \frac{1}{2} m\) we must distinguish the cases \(\omega' \sim m\) and \(\omega' \sim \varepsilon \gg m\). In the former case,
@@ -46,19 +43,15 @@ in agreement with \eqref{eq:97.3}; in the argument of the logarithm we have, wit
 
 \noindent \textbf{SOLUTION.} The energy of the photon in the rest frame K of the nucleus is \(\omega \gg m\). If we change to a frame \(K_{0}\) in which the nucleus moves to meet the photon at a speed \(v_{0}\) such that \(1/\sqrt{(1 - v_{0}^{2})} = \frac{1}{2}\omega/m\), then in this frame the photon energy is
 \begin{equation*}\archiveformula{\omega_{0} = \omega \frac{1 - v_{0}}{\sqrt{(1 - v_{0}^{2})}} \approx \frac{1}{2} \omega \sqrt{(1 - v_{0}^{2})} = m.}\end{equation*}
-
 The required cross-section \(\sigma\) is calculated in the frame \(K_{0}\) as the pair production cross-section in collisions between an incident photon \(\omega_{0}\) and the equivalent photons of the nucleus, whose energy we denote by \(\omega'\):
 \begin{equation*}\archiveformula{\sigma = \int \sigma_{\gamma \gamma} n (\omega^{\prime}) d \omega^{\prime},}\end{equation*}
 
-† This means that, by one integration by parts, the term containing the large logarithm is separated and the remaining terms then neglected. This operation is equivalent to taking the logarithm \(\log(\varepsilon/\omega_{1})\) outside the integral, with \(\omega_{1}=\omega_{1,\min}\).
-
+% The integration note accompanies the first result.
 % Source PDF p. 458
-where \(\sigma_{\gamma \gamma}\) is the cross-section for pair production by two photons and is given by §\hyperref[sec:88]{\S~88}, Problem, formula (1), with
+where \(\sigma_{\gamma \gamma}\) is the cross-section for pair production by two photons and is given by \hyperref[sec:88]{\S~88}, Problem, formula (1), with
 \begin{equation*}\archiveformula{v = \sqrt{(1 - m^{2} / \omega_{0} \omega^{\prime})} = \sqrt{(1 - m / \omega^{\prime})}.}\end{equation*}
-
 Changing to the variable v instead of \(\omega'\), we have
-\begin{equation*}\archiveformula{\sigma = 2 r_{e}^{2} \alpha Z \int_{0}^{1} v \log [ \omega (1 - v^{2}) / m ] \left\{(3 - v^{4}) \log \frac{1 + v}{1 - v} - 2 v (2 - v^{2}) \right\} d v.}\end{equation*}
-
-Because of the convergence at the upper limit, the integral may be taken over the whole range from the reaction threshold \(\omega' = m\) ( \(v = 0\) ) to \(\omega' = \infty\) ( \(v = 1\) ) and with logarithmic accuracy (replacing \(\log[\omega(1 - v^2)/m]\) by its value for \(v = 0\) and taking it outside the integral). The result is
+\begin{equation*}\archiveformula{\sigma=2r_e^2\alpha Z^2\int_{0}^{1} v \log[\gamma_0(1-v^2)] \left\{(3 - v^{4}) \log \frac{1 + v}{1 - v} - 2 v (2 - v^{2}) \right\} d v.}\end{equation*}
+Here \(\gamma_0=\omega/(2m)\). Because of the convergence at the upper limit, the integral may be taken over the whole range from the reaction threshold \(\omega' = m\) ( \(v = 0\) ) to \(\omega' = \infty\) ( \(v = 1\) ) and with logarithmic accuracy (replacing \(\log[\gamma_0(1-v^2)]\) by its value for \(v = 0\) and taking it outside the integral). The result is
 \begin{equation*}\archiveformula{\sigma = \frac{28}{9} \alpha Z^{2} r_{e}^{2} \log (\omega / m),}\end{equation*}
 in agreement with \eqref{eq:94.6}; this formula is valid when \(\log(\omega/m) \gg 1\).

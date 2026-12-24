@@ -1,9 +1,9 @@
 \setcounter{section}{39}\section{Perturbations depending on time}\label{sec:40}
 
 % Source PDF p. 156
-Let us now go on to study perturbations depending explicitly on time. We cannot speak in this case of corrections to the eigenvalues, since, when the Hamiltonian is time-dependent (as will be the perturbed operator \(\hat{H} = R_0 + \hat{V}(t)\) ), the energy is not conserved, so that there are no stationary states. The problem here consists in approximately calculating the wave functions from those of the stationary states of the unperturbed system.
+Let us now go on to study perturbations depending explicitly on time. We cannot speak in this case of corrections to the eigenvalues, since, when the Hamiltonian is time-dependent (as will be the perturbed operator \(\hat H=\hat H_0+\hat V(t)\) ), the energy generally varies with time and the stationary-state construction no longer applies. The problem here consists in approximately calculating the wave functions from those of the stationary states of the unperturbed system.
 
-To do this, we shall apply a method analogous to the well-known method of varying the constants to solve linear differential equations (P. A. M. Dirac 1926). Let \(\Psi_{k}^{(0)}\) be the wave functions (including the time factor) of the stationary states of the unperturbed system. Then an arbitrary solution of the unperturbed wave equation can be written in the form of a sum \(\Psi' = \Sigma a_k \Psi_k^{(0)}\). We shall now seek the solution of the perturbed equation
+To do this, we shall apply a method analogous to the well-known method of varying the constants to solve linear differential equations (P. A. M. Dirac 1926). Let \(\Psi_{k}^{(0)}\) be the wave functions (including the time factor) of the stationary states of the unperturbed system. Then an arbitrary solution of the unperturbed wave equation can be written in the form of a sum \(\Psi=\sum_k a_k\Psi_k^{(0)}\). We shall now seek the solution of the perturbed equation
 \begin{equation*}\archiveformula{i \hbar \partial \Psi / \partial t = (\hat{H}_{0} + \hat{V}) \Psi}\tag{40.1}\label{eq:40.1}\end{equation*}
 in the form of a sum
 \begin{equation*}\archiveformula{\Psi = \sum_{k} a_{k} (t) \Psi_{k}^{(0)},}\tag{40.2}\label{eq:40.2}\end{equation*}
@@ -11,55 +11,46 @@ where the expansion coefficients are functions of time. Substituting \eqref{eq:4
 \begin{equation*}\archiveformula{i \hbar \partial \Psi_{k}^{(0)} / \partial t = \hat{H}_{0} \Psi_{k}^{(0)},}\end{equation*}
 we obtain
 \begin{equation*}\archiveformula{i \hbar \sum_{k} \Psi_{k}^{(0)} \frac{\mathrm{d} a_{k}}{\mathrm{d} t} = \sum_{k} a_{k} \hat{V} \Psi_{k}^{(0)}.}\end{equation*}
-
 Multiplying both sides of this equation on the left by \(\Psi_{m}^{(0)*}\) and integrating, we have
-\begin{equation*}\archiveformula{\iota \hbar \frac{\mathrm{d} a_{m}}{\mathrm{d} t} = \sum_{k} V_{m k} (t) a_{k},}\tag{40.3}\label{eq:40.3}\end{equation*}
+\begin{equation*}\archiveformula{i\hbar \frac{\mathrm{d} a_{m}}{\mathrm{d} t} = \sum_{k} V_{m k} (t) a_{k},}\tag{40.3}\label{eq:40.3}\end{equation*}
 % Source PDF p. 157
 where
-\begin{equation*}\archiveformula{\begin{array}{r l} V_{m k} (t) & = \int \Psi_{m}^{(0) *} \hat{V} \Psi_{k}^{(0)} \mathrm{d} q \\ & = V_{m k} e^{i \omega_{m k} t}, \quad \omega_{m k} = \frac{E_{m}^{(0)} - E_{k}^{(0)}}{\hbar}, \end{array}}\end{equation*}
-are the matrix elements of the perturbation, including the time factor (and it must be borne in mind that, when V depends explicitly on time, the quantities \(V_{mk}\) also are functions of time).
+\begin{equation*}\archiveformula{\begin{array}{r l} V_{m k} (t) & = \int \Psi_{m}^{(0) *} \hat{V} \Psi_{k}^{(0)} \mathrm{d} q \\ & = V_{mk}^{\mathrm S}(t)e^{i\omega_{mk}t}, \quad \omega_{m k} = \frac{E_{m}^{(0)} - E_{k}^{(0)}}{\hbar}, \end{array}}\end{equation*}
+are the matrix elements of the perturbation, including the time factor (and it must be borne in mind that, \(V_{mk}^{\mathrm S}(t)=\langle\psi_m^{(0)}|\hat V(t)|\psi_k^{(0)}\rangle\) may itself vary with time).
 
-As the unperturbed wave function we take the wave function of the \(n\) th stationary state, for which the corresponding values of the coefficients in \eqref{eq:40.2} are \(a_{k}^{(0)} = 1\), \(a_{k}^{(0)} = 0\) for \(k \neq n\). To find the first approximation, we seek \(a_{k}\) in the form \(a_{k} = a_{k}^{(0)} + a_{k}^{(1)}\), substituting \(a_{k} = a_{k}^{(0)}\) on the right-hand side of equation \eqref{eq:40.3}, which already contains the small quantities \(V_{mk}\). This gives
+As the unperturbed wave function we take the wave function of the \(n\) th stationary state, for which the corresponding values of the coefficients in \eqref{eq:40.2} are \(a_n^{(0)}=1\) and \(a_k^{(0)}=0\) for \(k\ne n\). To find the first approximation, we seek \(a_{k}\) in the form \(a_{k} = a_{k}^{(0)} + a_{k}^{(1)}\), substituting \(a_{k} = a_{k}^{(0)}\) on the right-hand side of equation \eqref{eq:40.3}, which already contains the small quantities \(V_{mk}\). This gives
 \begin{equation*}\archiveformula{i \hbar   \mathrm{d} a_{k}^{(1)} / \mathrm{d} t = V_{k n} (t).}\tag{40.4}\label{eq:40.4}\end{equation*}
-
 In order to show the unperturbed function to which the correction is being calculated, we introduce a second suffix in the coefficients \(a_{k}\), writing
 \begin{equation*}\archiveformula{\Psi_{n} = \sum_{k} a_{k n} (t) \Psi_{k}^{(0)}.}\end{equation*}
-
 Accordingly, we write the result of integrating equation \eqref{eq:40.4} in the form
-\begin{equation*}\archiveformula{a_{k n}^{(1)} = - (i / \hbar) \int V_{k n} (t) \mathrm{d} t = - (i / \hbar) \int V_{k n} e^{i \omega_{k n} t} \mathrm{d} t.}\tag{40.5}\label{eq:40.5}\end{equation*}
-
-This determines the wave functions in the first approximation.
+\begin{equation*}\archiveformula{a_{k n}^{(1)} = - (i / \hbar) \int V_{k n} (t) \mathrm{d} t = - (i / \hbar) \int V_{kn}^{\mathrm S}(t)e^{i\omega_{kn}t} \mathrm{d} t.}\tag{40.5}\label{eq:40.5}\end{equation*}
+This determines the first-order correction once the integration constants are fixed.\footnote{Integration constants encode the initial state. For preparation in the bare state at a finite time \(t_0\), integrate from \(t_0\) to \(t\). The harmonic expressions below choose the off-resonant particular solution, which also follows from adiabatic switching from the remote past.}
 
 Let us now consider in more detail the important case of a perturbation which is periodic with respect to time, of the form
 \begin{equation*}\archiveformula{\hat{V} = \hat{F} e^{- i \omega t} + \hat{G} e^{i \omega t},}\tag{40.6}\label{eq:40.6}\end{equation*}
 where \(\hat{F}\) and \(\hat{G}\) are operators independent of time. Since \(\hat{V}\) is Hermitian, we must have
 \begin{equation*}\archiveformula{\hat{F} e^{- i \omega t} + \hat{G} e^{i \omega t} = \hat{F}^{+} e^{i \omega t} + \hat{G}^{+} e^{- i \omega t},}\end{equation*}
-whence \(\hat{G} = F^{+}\), i.e.
+whence \(\hat G=\hat F^+\) for \(\omega\ne0\), i.e.
 
 \begin{equation*}\archiveformula{G_{n m} = F_{m n}^{*}.}\tag{40.7}\label{eq:40.7}\end{equation*}
-
 This relation shows that
-\begin{equation*}\archiveformula{V_{k n} (t) = V_{k n} e^{i \omega_{k n} t} = F_{k n} e^{i (\omega_{k n} - \omega) t} + F_{n k} * e^{i (\omega_{k n} + \omega) t},}\tag{40.8}\label{eq:40.8}\end{equation*}
-
+\begin{equation*}\archiveformula{V_{kn}(t)=V_{kn}^{\mathrm S}(t)e^{i\omega_{kn}t} = F_{k n} e^{i (\omega_{k n} - \omega) t} + F_{nk}^* e^{i (\omega_{k n} + \omega) t},}\tag{40.8}\label{eq:40.8}\end{equation*}
 % Source PDF p. 158
-Substituting in \eqref{eq:40.5} and integrating, we obtain the following expression for the expansion coefficients of the wave functions:
-\begin{equation*}\archiveformula{a_{k n}^{(1)} = - \frac{F_{k n} e^{i (\omega_{k n} - \omega) t}}{\hbar (\omega_{k n} - \omega)} - \frac{F_{n k} * e^{i (\omega_{k n} + \omega) t}}{\hbar (\omega_{k n} + \omega)}.}\tag{40.9}\label{eq:40.9}\end{equation*}
-
+Substituting in \eqref{eq:40.5} and integrating, we choose the off-resonant particular solution for the expansion coefficients
+\begin{equation*}\archiveformula{a_{k n}^{(1)} = - \frac{F_{k n} e^{i (\omega_{k n} - \omega) t}}{\hbar (\omega_{k n} - \omega)} - \frac{F_{nk}^* e^{i (\omega_{k n} + \omega) t}}{\hbar (\omega_{k n} + \omega)}.}\tag{40.9}\label{eq:40.9}\end{equation*}
 These expressions are applicable if none of the denominators vanishes,\footnote{More precisely, if none is so small that the quantities \(a_{kn}^{(1)}\) are no longer small compared with unity.} i.e. if for all k (and the given n)
 \begin{equation*}\archiveformula{E_{k}^{(0)} - E_{n}^{(0)} \neq \pm \hbar \omega .}\tag{40.10}\label{eq:40.10}\end{equation*}
 
 In a number of applications it is useful to have expressions for the matrix elements of an arbitrary quantity f, defined with respect to the perturbed wave functions. In the first approximation we have
-\begin{equation*}\archiveformula{\begin{array}{c} f_{n m} (t) = f_{n m}^{(0)} (t) + f_{n m}^{(1)} (t), \\ \mid \end{array}}\end{equation*}
+\begin{equation*}\archiveformula{f_{nm}(t)=f_{nm}^{(0)}(t)+f_{nm}^{(1)}(t),}\end{equation*}
 where
 \begin{equation*}\archiveformula{\begin{array}{r l} & {f_{n m}^{(0)} (t) = \int \Psi_{n}^{(0) *} \hat{f} \Psi_{m}^{(0)} \mathrm{d} q = f_{n m}^{(0)} e^{i \omega_{n m} t},} \\ & {f_{n m}^{(1)} (t) = \int \left[ \Psi_{n}^{(0) *} \hat{f} \Psi_{m}^{(1)} + \Psi_{n}^{(1) *} \hat{f} \Psi_{m}^{(0)} \right] \mathrm{d} q.} \end{array}}\end{equation*}
+Substituting here \(\Psi_n^{(1)}=\sum_k a_{kn}^{(1)}\Psi_k^{(0)}\), with \(a_{kn}^{(1)}\) determined by formula \eqref{eq:40.9}, it is easy to obtain the required expression
+\begin{equation*}\archiveformula{\begin{array}{r l} f_{n m}^{(1)} (t) = - e^{i \omega_{n m} t} \sum_{k} & \left\{\left[ \frac{f_{n k}^{(0)} F_{k m}}{\hbar (\omega_{k m} - \omega)} + \frac{f_{k m}^{(0)} F_{n k}}{\hbar (\omega_{k n} + \omega)} \right] e^{- i \omega t}\right. \\ & \left. + \left[ \frac{f_{n k}^{(0)} F_{m k}^{*}}{\hbar (\omega_{k m} + \omega)} + \frac{f_{km}^{(0)} F_{kn}^{*}}{\hbar (\omega_{k n} - \omega)} \right] e^{i \omega t} \right\}. \end{array}}\tag{40.11}\label{eq:40.11}\end{equation*}
+This formula is applicable if none of its terms becomes large, i.e. if the driven terms remain perturbatively small at both detunings. For a static perturbation, absorb the diagonal energy shifts into the stationary phases and recover the matrix element correction \eqref{eq:38.12}.
 
-Substituting here \(\Psi_{n}^{(1)} = \Sigma a_{kn}^{(1)}\Psi_{k}^{(0)}\), with \(a_{kn}^{(1)}\) determined by formula \eqref{eq:40.9}, it is easy to obtain the required expression
-\begin{equation*}\archiveformula{\begin{array}{r l} f_{n m}^{(1)} (t) = - e^{i \omega_{n m} t} \sum_{k} & \left\{\left[ \frac{f_{n k}^{(0)} F_{k m}}{\hbar (\omega_{k m} - \omega)} + \frac{f_{k m}^{(0)} F_{n k}}{\hbar (\omega_{k n} + \omega)} \right] e^{- i \omega t} + \right. \\ & \left. + \left[ \frac{f_{n k}^{(0)} F_{m k}^{*}}{\hbar (\omega_{k m} + \omega)} + \frac{f_{k m}^{(0)} F_{n k}^{*}}{\hbar (\omega_{k n} - \omega)} \right] e^{i \omega t} \right\}. \end{array}}\tag{40.11}\label{eq:40.11}\end{equation*}
-
-This formula is applicable if none of its terms becomes large, i.e. if none of the frequencies \(\omega_{kn}\), \(\omega_{km}\) is too close to \(\omega\). For \(\omega = 0\) we return to formula \eqref{eq:38.12}.
-
-In all the formulae given here, it is understood that there is only a discrete spectrum of unperturbed energy levels. However, these formulae can be immediately generalized to the case where there is also a continuous spectrum (as before, we are concerned with the perturbation of states of the discrete spectrum); this is done by simply adding to the sums over the levels of the discrete spectrum the corresponding integrals over the continuous spectrum. Here it is necessary for the denominators \(\omega_{k\pm}\pm\omega\) in formulae \eqref{eq:40.9}, \eqref{eq:40.11} to be non-zero when the energy \(E_{k}^{(a)}\) takes all values, not only of the discrete but also of the continuous spectrum. If, as usually happens, the continuous
+In all the formulae given here, it is understood that there is only a discrete spectrum of unperturbed energy levels. However, these formulae can be immediately generalized to the case where there is also a continuous spectrum (as before, we are concerned with the perturbation of states of the discrete spectrum); this is done by simply adding to the sums over the levels of the discrete spectrum the corresponding integrals over the continuous spectrum. Here it is necessary for the denominators \(\omega_{kn}\pm\omega\text{ and }\omega_{km}\pm\omega\) in formulae \eqref{eq:40.9}, \eqref{eq:40.11} to be non-zero when the energy \(E_k^{(0)}\) takes all values, not only of the discrete but also of the continuous spectrum. If, as usually happens, the continuous
 % Source PDF p. 159
 spectrum lies above all the levels of the discrete spectrum, then, for instance, the condition \eqref{eq:40.10} must be supplemented by the condition
 \begin{equation*}\archiveformula{E_{\min}^{(0)} - E_{n}^{(0)} > \hbar \omega ,}\tag{40.12}\label{eq:40.12}\end{equation*}
-where \(E_{\min}^{(0)}\) is the energy of the lowest level of the continuous spectrum.
+where \(E_{\min}^{(0)}\) is the lower threshold of the continuous spectrum.

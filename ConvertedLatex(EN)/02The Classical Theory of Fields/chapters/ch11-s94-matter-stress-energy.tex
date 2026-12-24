@@ -3,79 +3,63 @@
 % Source PDF p. 280
 In \hyperref[sec:32]{\S~32} the general rule was given for calculating the energy-momentum tensor of any physical system whose action is given in the form of an integral \eqref{eq:32.1} over four-space. In curvilinear coordinates this integral must be written in the form
 \begin{equation*}\archiveformula{S = \frac{1}{c} \int \Lambda \sqrt{- g} d \Omega}\tag{94.1}\label{eq:94.1}\end{equation*}
-
 (in galilean coordinates \(g = -1\), and \(S\) goes over into \(\int \Lambda dV dt\) ). The integration extends over all the three-dimensional space and over the time between two given moments, i.e., over the infinite region of four-space contained between two hypersurfaces.
 
 As already discussed in \hyperref[sec:32]{\S~32}, the energy-momentum tensor, calculated from the formula \eqref{eq:32.5}, is generally not symmetric, as it should be. In order to symmetrize it, we had to add
-
-\archivenote{† We must emphasize, however, that everything we have said has no effect on the derivation of the field equations from the principle of least action (\hyperref[sec:95]{\S~95}). These equations are already obtained as a result of the requirement that the action be an extremum (i.e., vanishing of the first derivative), and not necessarily a minimum. Therefore in deriving them we can vary all of the \(g_{ik}\) independently.}
-
+% This note belongs to the gravitational action discussion on the same original page.
 % Source PDF p. 281
 to \eqref{eq:32.5} suitable terms of the form \((\partial/\partial x^{l})\psi_{ikl}\), where \(\psi_{ikl} = -\psi_{ilk}\). We shall now give another method of calculating the energy-momentum tensor which has the advantage of leading at once to the correct expression.
 
-In \eqref{eq:94.1} we carry out a transformation from the coordinates \(x^i\) to the coordinates \({x'}^i = x^i + \xi^i\), where the \(\xi^i\) are small quantities. Under this transformation the \(g^{ik}\) are transformed according to the formulas:
+In \eqref{eq:94.1} we carry out a transformation from the coordinates \(x^i\) to the coordinates \({x'}^i = x^i + \xi^i\), where the \(\xi^i\) are infinitesimal and have compact support in the integration region. Under this transformation the \(g^{ik}\) are transformed according to the formulas:
 \begin{equation*}\archiveformula{\begin{array}{r l} g^{\prime i k} (x^{\prime l}) & = g^{l m} (x^{l}) \frac{\partial x^{\prime i}}{\partial x^{l}} \frac{\partial x^{\prime k}}{\partial x^{m}} = g^{l m} \left(\delta_{l}^{i} + \frac{\partial \xi^{i}}{\partial x^{l}}\right) \left(\delta_{m}^{k} + \frac{\partial \xi^{k}}{\partial x^{m}}\right) \\ & \approx g^{i k} (x^{l}) + g^{i m} \frac{\partial \xi^{k}}{\partial x^{m}} + g^{k l} \frac{\partial \xi^{i}}{\partial x^{l}}. \end{array}}\end{equation*}
-
 Here the tensor \({g'}^{ik}\) is a function of the \({x'}^{l}\), while the tensor \(g^{ik}\) is a function of the original coordinates \(x^{l}\). In order to represent all terms as functions of one and the same variables, we expand \({g'}^{ik}(x^{l}+\xi^{l})\) in powers of \(\xi^{l}\). Furthermore, if we neglect terms of higher order in \(\xi^{l}\), we can in all terms containing \(\xi^{l}\), replace \({g'}^{ik}\) by \(g^{ik}\). Thus we find
 \begin{equation*}\archiveformula{g^{\prime i k} (x^{l}) = g^{i k} (x^{l}) - \xi^{l} \frac{\partial g^{i k}}{\partial x^{l}} + g^{i l} \frac{\partial \xi^{k}}{\partial x^{l}} + g^{k l} \frac{\partial \xi^{i}}{\partial x^{l}}.}\end{equation*}
 
 It is easy to verify by direct trial that the last three terms on the right can be written as a sum \(\xi^{i;k} + \xi^{k;i}\) of contravariant derivatives of the \(\xi^i\). Thus we finally obtain the transformation of the \(g^{ik}\) in the form
 \begin{equation*}\archiveformula{g^{\prime i k} = g^{i k} + \delta g^{i k}, \quad \delta g^{i k} = \xi^{i; k} + \xi^{k; i}.}\tag{94.2}\label{eq:94.2}\end{equation*}
-
 For the covariant components, we have:
 \begin{equation*}\archiveformula{g_{i k}^{\prime} = g_{i k} + \delta g_{i k}, \quad \delta g_{i k} = - \xi_{i; k} - \xi_{k; i}}\tag{94.3}\label{eq:94.3}\end{equation*}
+(so that, to terms of first order we satisfy the condition \(g_{il}^{\prime}g^{\prime kl}=\delta_i^k\)).\footnote{The Killing equation \(\xi^{i;k}+\xi^{k;i}=0\) describes an infinitesimal isometry.}
 
-(so that, to terms of first order we satisfy the condition \(g_{il}{g'}^{kl} = \delta_i^k\) ).†
+Since the action S is a scalar, it does not change under a transformation of coordinates. On the other hand, the change \(\delta S\) in the action under a transformation of coordinates can be written in the following form. As in \hyperref[sec:32]{\S~32}, let q denote the quantities defining the physical system to which the action S applies. Under coordinate transformation the quantities q change by \(\delta q\). In calculating \(\delta S\) we need not write terms containing the changes in q. All such terms must cancel each other by virtue of the “equations of motion” of the physical system, since these equations are obtained by equating to zero the variation of S with respect to the quantities q. Therefore it is sufficient to write the terms associated with changes in the \(g_{ik}\). For the matter Lagrangians considered here, integrate the terms with derivatives of \(\delta g^{ik}\) by parts. The variations have compact support. This gives\footnote{The notation \(\partial F/\partial g_{ik}\) is defined by contraction with the symmetric variation \(\mathrm{d}F=(\partial F/\partial g_{ik})\mathrm{d}g_{ik}\). For \(i\ne k\), this contraction includes both \(ik\) and \(ki\). The derivative with respect to a single independent off-diagonal entry is twice the component in the contraction.}
 
-Since the action S is a scalar, it does not change under a transformation of coordinates. On the other hand, the change \(\delta S\) in the action under a transformation of coordinates can be written in the following form. As in \hyperref[sec:32]{\S~32}, let q denote the quantities defining the physical system to which the action S applies. Under coordinate transformation the quantities q change by \(\delta q\). In calculating \(\delta S\) we need not write terms containing the changes in q. All such terms must cancel each other by virtue of the “equations of motion” of the physical system, since these equations are obtained by equating to zero the variation of S with respect to the quantities q. Therefore it is sufficient to write the terms associated with changes in the \(g_{ik}\). Using Gauss’ theorem, and setting \(\delta g^{ik} = 0\) at the integration limits, we find \(\delta S\) in the form‡
+% The Killing equation is attached to the metric variation.
+% The same footnote states the equation.
+% End of the original isometry note.
 
-† We note that the equations
-\begin{equation*}\archiveformula{\xi^{i; k} + \xi^{k; i} = 0}\end{equation*}
-determine the infinitesimal coordinate transformations that do not change the metric. In the literature these are often called the Killing equations.
-
-‡ It is necessary to emphasize that the notation of differentiation with respect to the components of the symmetric tensor \(g_{ik}\), which we introduce here, has in a certain sense a symbolic character. Namely, the derivative \(\partial F/\partial g_{ik}\) (F is some function of the \(g_{ik}\) ) actually has a meaning only as the expression of the fact that \(dF = (\partial F/\partial g_{ik})dg_{ik}\). But in the sum \((\partial F/\partial g_{ik})dg_{ik}\), the terms with differentials \(dg_{ik}\), of components with \(i \neq k\), appear twice. Therefore in differentiating the actual expression for F with respect to any definite component \(g_{ik}\) with \(i \neq k\), we would obtain a value which is twice as large as that which we denote by \(\partial F/\partial g_{ik}\). This remark must be kept in mind if we assign definite values to the indices i, k, in formulas in which the derivatives with respect to \(g_{ik}\) appear.
+% The differentiation convention is attached to the variational formula.
 
 % Source PDF p. 282
 \begin{equation*}\archiveformula{\begin{array}{r l} \delta S & = \frac{1}{c} \int \left\{\frac{\partial \sqrt{- g} \Lambda}{\partial g^{i k}} \delta g^{i k} + \frac{\partial \sqrt{- g} \Lambda}{\partial \frac{\partial g^{i k}}{\partial x^{l}}} \delta \frac{\partial g^{i k}}{\partial x^{l}} \right\} d \Omega \\ & = \frac{1}{c} \int \left\{\frac{\partial \sqrt{- g} \Lambda}{\partial g^{i k}} - \frac{\partial}{\partial x^{l}} \frac{\partial \sqrt{- g} \Lambda}{\partial \frac{\partial g^{i k}}{\partial x^{l}}} \right\} \delta g^{i k} d \Omega . \end{array}}\end{equation*}
-
 Here we introduce the notation
 \begin{equation*}\archiveformula{\frac{1}{2} \sqrt{- g} T_{i k} = \frac{\partial \sqrt{- g} \Lambda}{\partial g^{i k}} - \frac{\partial}{\partial x^{l}} \frac{\partial \sqrt{- g} \Lambda}{\partial \frac{\partial g^{i k}}{\partial x^{l}}}}\tag{94.4}\label{eq:94.4}\end{equation*}
-
 Then \(\delta S\) takes the form\footnote{In the case we are considering, the ten quantities \(\delta g_{ik}\) are not independent, since they are the result of a transformation of the coordinates, of which there are only four. Therefore from the vanishing of \(\delta S\) it does not follow that \(T_{ik}=0!\)}
 \begin{equation*}\archiveformula{\delta S = \frac{1}{2 c} \int T_{i k} \delta g^{i k} \sqrt{- g} d \Omega = - \frac{1}{2 c} \int T^{i k} \delta g_{i k} \sqrt{- g} d \Omega}\tag{94.5}\label{eq:94.5}\end{equation*}
-
 (note that \(g^{ik} \delta g_{lk} = -g_{lk} \delta g^{ik}\), and therefore \(T^{ik} \delta g_{ik} = -T_{ik} \delta g^{ik}\) ). Substituting for \(\delta g^{ik}\) the expression \eqref{eq:94.2}, we have, making use of the symmetry of the tensor \(T_{ik}\),
 \begin{equation*}\archiveformula{\delta S = \frac{1}{2 c} \int T_{i k} (\xi^{i; k} + \xi^{k; i}) \sqrt{- g} d \Omega = \frac{1}{c} \int T_{i k} \xi^{i; k} \sqrt{- g} d \Omega .}\end{equation*}
-
 Furthermore, we transform this expression in the following way:
 \begin{equation*}\archiveformula{\delta S = \frac{1}{c} \int(T_{i}^{k} \xi^{i})_{; k} \sqrt{- g} d \Omega - \frac{1}{c} \int T_{i; k}^{k} \xi^{i} \sqrt{- g} d \Omega .}\tag{94.6}\label{eq:94.6}\end{equation*}
-
 Using \eqref{eq:86.9}, the first integral can be written in the form
 \begin{equation*}\archiveformula{\frac{1}{c} \int \frac{\partial}{\partial x^{k}} (\sqrt{- g} T_{i}^{k} \xi^{i}) d \Omega ,}\end{equation*}
 and transformed into an integral over a hypersurface. Since the \(\xi^{i}\) vanish at the limits of integration, this integral drops out.
 
 Thus, equating \(\delta S\) to zero, we find
 \begin{equation*}\archiveformula{\delta S = - \frac{1}{c} \int T_{i; k}^{k} \xi^{i} \sqrt{- g} d \Omega = 0.}\end{equation*}
-
 Because of the arbitrariness of the \(\xi^{i}\) it then follows that
 \begin{equation*}\archiveformula{T_{i; k}^{k} = 0.}\tag{94.7}\label{eq:94.7}\end{equation*}
-
-Comparing this with equation \eqref{eq:32.4} \(\partial T_{ik}/\partial x^{k}=0\), valid in galilean coordinates, we see that the tensor \(T_{ik}\), defined by formula \eqref{eq:94.4}, must be identical with the energy-momentum tensor—at least to within a constant factor. It is easy to verify, carrying out, for example, the calculation from formula \eqref{eq:94.4} for the electromagnetic field
+In Galilean coordinates this conservation equation reduces to \eqref{eq:32.4}. Equation \eqref{eq:94.4} defines the symmetric energy-momentum tensor as the response to a variation of the metric. Conservation alone allows the addition of identically conserved terms. For the electromagnetic action, evaluating the variation for
 \begin{equation*}\archiveformula{\left(\Lambda = - \frac{1}{16 \pi} F_{i k} F^{i k} = - \frac{1}{16 \pi} F_{i k} F_{l m} g^{i l} g^{k m}\right),}\end{equation*}
-that this factor is equal to unity.
+gives the conventional normalization in \eqref{eq:33.1}.
 
 % Source PDF p. 283
 Thus, formula \eqref{eq:94.4} enables us to calculate the energy-momentum tensor by differentiating the function \(\Lambda\) with respect to the components of the metric tensor (and their derivatives). The tensor \(T_{ik}\) obtained in this way is symmetric. Formula \eqref{eq:94.4} is convenient for calculating the energy-momentum tensor not only in the case of the presence of a gravitational field, but also in its absence, in which case the metric tensor has no independent significance and the transition to curvilinear coordinates occurs formally as an intermediate step in the calculation of \(T_{ik}\).
 
 The expression \eqref{eq:33.1} for the energy-momentum tensor of the electromagnetic field must be written in curvilinear coordinates in the form
 \begin{equation*}\archiveformula{T_{i k} = \frac{1}{4 \pi} \left(- F_{i l} F_{k}^{l} + \frac{1}{4} F_{l m} F^{l m} g_{i k}\right).}\tag{94.8}\label{eq:94.8}\end{equation*}
-
 For a macroscopic body the energy-momentum tensor is
 \begin{equation*}\archiveformula{T_{i k} = (p + \varepsilon) u_{i} u_{k} - p g_{i k}.}\tag{94.9}\label{eq:94.9}\end{equation*}
-
-We note that the quantity \(T_{00}\) is always positive:†
+For an observer with timelike fixed-coordinate world line, \(T_{00}\) is nonnegative for the electromagnetic field and for a perfect fluid with \(\varepsilon\ge0\) and \(\varepsilon+p\ge0\).\footnote{For the fluid, \(u_0=g_{0i}u^i\) and \(u_0^2=g_{00}[1+(\mathrm{d}l/\mathrm{d}s)^2]\) by \eqref{eq:88.13}. Thus \(T_{00}=g_{00}[\varepsilon+(\varepsilon+p)(\mathrm{d}l/\mathrm{d}s)^2]\). For the electromagnetic field, the rest frame of the fixed-coordinate observer measures energy density \((E^2+H^2)/(8\pi)\). Its product with \(g_{00}\) is \(T_{00}\).}
 \begin{equation*}\archiveformula{T_{00} \geqslant 0.}\tag{94.10}\label{eq:94.10}\end{equation*}
-
 (No general statement can be made about the mixed component \(T_{0}^{0}\).)
 
-† We have \(T_{00} = \varepsilon u_0^2 + p(u_0^2 - g_{00})\). The first term is always positive. In the second term we write
+% The nonnegative energy density is justified in the footnote at (94.10).

@@ -7,24 +7,17 @@
 
 把所求的函数 \(T(\boldsymbol{r}, t)\) 展开为坐标的傅里叶积分:
 \begin{equation*}\archiveformula{T (\boldsymbol{r}, t) = \int T_{\boldsymbol{k}} (t) \mathrm{e}^{\mathrm{i} \boldsymbol{k} \cdot \boldsymbol{r}} \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}}, \quad T_{\boldsymbol{k}} (t) = \int T (\boldsymbol{r}, t) \mathrm{e}^{- \mathrm{i} \boldsymbol{k} \cdot \boldsymbol{r}} \mathrm{d}^{3} x.}\tag{51.1}\label{eq:51.1}\end{equation*}
-
 对于温度的每一个傅里叶分量 \(T_{k}\mathrm{e}^{\mathrm{i}k\cdot r}\) ，方程\eqref{eq:50.4}给出
 \begin{equation*}\archiveformula{\frac{\mathrm{d} T_{k}}{\mathrm{d} t} + k^{2} \chi T_{k} = 0,}\end{equation*}
-
-\archivenote{① 当 \(\lambda < \lambda_{\mathrm{cr}}\) 时, 在方程 (1) 的两个根中, 只有较小的根对应于稳定的温度分布.}
-
+% 原注已归入引用处。
 \archivenote{② 对于球状区域 (其半径作为长度 \(l\) ), 类似的值等于 \(\lambda_{\mathrm{cr}} = 3.32\), \(\tau_{0\mathrm{cr}} = 1.47\), 而对于无穷长的柱状区域, \(\lambda_{\mathrm{cr}} = 2.00\), \(\tau_{0\mathrm{cr}} = 1.36\).}
-
 % Source PDF p. 236
 由此求出 \(T_{k}\) 对时间的依赖关系：
 \begin{equation*}\archiveformula{T_{k} = T_{0 k} \mathrm{e}^{- k^{2} \chi t}.}\end{equation*}
-
 因为当 \(t = 0\) 时应当有 \(T = T_0(\pmb{r})\), 所以 \(T_{0k}\) 显然是函数 \(T_0\) 的傅里叶展开式的系数:
 \begin{equation*}\archiveformula{T_{0 k} = \int T_{0} (\boldsymbol{r}^{\prime}) \mathrm{e}^{- \mathrm{i} \boldsymbol{k} \cdot \boldsymbol{r}^{\prime}} \mathrm{d}^{3} x^{\prime}.}\end{equation*}
-
 因此, 我们求出
 \begin{equation*}\archiveformula{T (\boldsymbol{r}, t) = \int T_{0} \left(\boldsymbol{r}^{\prime}\right) \mathrm{e}^{- k^{2} \chi t} \mathrm{e}^{\mathrm{i} \boldsymbol{k} \cdot \left(\boldsymbol{r} - \boldsymbol{r}^{\prime}\right)} \mathrm{d}^{3} x^{\prime} \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}}.}\end{equation*}
-
 对 \(k\) 的积分可以分解为形如
 \begin{equation*}\archiveformula{\int_{- \infty}^{\infty} \mathrm{e}^{- \alpha \xi^{2}} \cos \beta \xi \mathrm{d} \xi = \left(\frac{\pi}{\alpha}\right)^{1 / 2} \mathrm{e}^{- \beta^{2} / 4 \alpha}}\end{equation*}
 的三个同样积分的乘积, 其中 \(\xi\) 是矢量 \(k\) 的一个分量 (如果把积分中的 \(\cos\) 替换为 \(\sin\), 则类似的积分为零, 因为函数 \(\sin\) 是奇函数). 最后得到以下表达式:
@@ -37,14 +30,11 @@
 
 设在 \(t = 0\) 时, 温度在一个点 (坐标原点) 是无穷大, 而在整个空间中的其余各点均为零, 并且从该点释放出的总热量是有限的, 它正比于 \(\int T_0(\pmb{r})\mathrm{d}^3 x\). 这样的温度分布可以用 \(\delta\) 函数来表示:
 \begin{equation*}\archiveformula{T_{0} (\boldsymbol{r}) = \operatorname{const} \cdot \delta(\boldsymbol{r}).}\tag{51.4}\label{eq:51.4}\end{equation*}
-
 于是, 在计算公式 \eqref{eq:51.2} 中的积分时, 只要令 \(r'\) 为零即可, 结果得到
 \begin{equation*}\archiveformula{T (\boldsymbol{r}, t) = \mathrm{const} \cdot \frac{1}{8 (\pi \chi t)^{3 / 2}} \mathrm{e}^{- r^{2} / 4 \chi t}.}\tag{51.5}\label{eq:51.5}\end{equation*}
-
 在点 r=0 处，温度随时间按 \(t^{-3/2}\) 的方式减小，而周围空间的温度同时升高，并且温度显著不为零的区域逐渐扩展（\hyperref[fig:39]{图 39}）。这种扩展过程主要取决于\eqref{eq:51.5} 中的指数因子: 该区域尺度的量级 \(l\) 由表达式
 % Source PDF p. 237
 \begin{equation*}\archiveformula{l \sim \sqrt{\chi t}}\tag{51.6}\label{eq:51.6}\end{equation*}
-
 给出, 即 \(l\) 按照正比于时间的平方根的方式随时间而增加.
 
 \phantomsection\label{fig:39}\archiveimage{0.273}{p0237-1306.jpg}\archivecaption{\hyperref[fig:39]{图39}}
@@ -54,9 +44,7 @@
 
 可以用稍微不同的观点来解释公式 \eqref{eq:51.6}. 设 \(l\) 是物体尺寸的量级, 则可以下结论说, 如果这个物体被非均匀加热, 则使物体各点的温度变得基本相同所需时间的量级 \(\tau\) 等于
 \begin{equation*}\archiveformula{\tau \sim \frac{l^{2}}{\chi}.}\tag{51.8}\label{eq:51.8}\end{equation*}
-
 时间 \(\tau\) 可以称为热传导过程的弛豫时间, 它与物体尺寸的平方成正比, 与温导率成反比.
 
 由上述公式所描述的热传导过程有这样的性质: 任何热扰动的影响在瞬间就传遍整个空间. 例如, 从公式 \eqref{eq:51.5} 可见, 从点源释放出的热量在顷刻之间就能传到很远的地方, 使介质的温度只有在无穷远处才
-
 渐近地等于零. 对于温导率 \(\chi\) 与温度有关的介质, 只要这种关系不会导致 \(\chi\) 在某个空间区域中为零, 这个性质就同样成立. 但是, 如果 \(\chi\) 是温度的递减函数, 并且当温度为零时该函数也为零, 这就会减缓热传导过程, 使得任何热扰动在每一个时刻只能影响空间中的某个有限的区域. 在这里所讨论的热传导问题中, 可以认为介质的温度 (在受影响的区域以外) 等于零 (Я. Б. 泽尔道维奇, А. С. 康帕涅茨, 1950; 下面两道习题的解是他们得到的).

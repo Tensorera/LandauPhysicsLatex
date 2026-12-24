@@ -5,29 +5,20 @@
 
 为此我们预先推导出一个普遍的量子力学方程,它确定任何(闭合)系统的统计矩阵对时间的微商\footnote{在上一节中我们所讨论的是子系统的密度矩阵,并考虑到它的基本的统计应用.当然,密度矩阵也可以用来描述处于混合态的闭合系统.}.仿照上节所用的方法,先假定系统处于纯态,其波函数由级数形式\eqref{eq:5.1}表示.由于系统的闭合性,它的波函数在以后任何时刻都将具有同样的形式,并且只有系数 \(c_{n}\) 是时间的函数,正比于因子 \(\exp(-\mathrm{i}E_{n}t/\hbar)\),因此有
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} c_{n}^{*} c_{m} = \frac{\mathrm{i}}{\hbar} (E_{n} - E_{m}) c_{n}^{*} c_{m}.}\end{equation*}
-
 现在用 \(w_{mn}\) 代替 \(c_n^* c_m\) 以过渡到混合态的一般情况下的统计矩阵.这样一来，我们就得到所求的方程式
 \begin{equation*}\archiveformula{\dot{w}_{m n} = \frac{\mathrm{i}}{\hbar} (E_{n} - E_{m}) w_{m n}.}\tag{6.1}\label{eq:6.1}\end{equation*}
 
 这个方程式可以改写为一般的算符形式,只要注意到
-
-\archivenote{① 由于 \(I(q, p)\) 没有直接的物理意义, 当然具有所述性质的函数的定义不唯一. 例如, \(q\) 和 \(p\) 的分布可用同样的方法从如下函数得到}
-
-\archivenote{\(I_{\mathbb{W}}(q,p) = \int_{-\infty}^{\infty}\rho \left(q + \frac{\xi}{2},q - \frac{\xi}{2}\right)\psi_p^*\left(q + \frac{\xi}{2}\right)\psi_p\left(q - \frac{\xi}{2}\right)\mathrm{d}\xi,\)}
-
-\archivenote{(5.10a)}
-
-\archivenote{式中 \(\xi\) 表示所有辅助变量 \(\xi_{1},\cdots,\xi_{s}\) 的集合，而 \(d\xi=d\xi_{1}\cdots d\xi_{s}\) (E. Wigner, 1932). 因为}
-
-\archivenote{\(\int \psi_p^*\left(q + \frac{\xi}{2}\right)\psi_p\left(q - \frac{\xi}{2}\right)\mathrm{d}p = \delta \left(q + \frac{\xi}{2} -q + \frac{\xi}{2}\right) = \delta(\xi),\)}
-
-\archivenote{积分 \(\int I_{\mathbb{W}}\mathrm{d}p = \rho (q,q^{\prime})\).积分 \(\int I_{\mathbb{W}}\mathrm{d}q\) 在变量代换 \(q + \xi /2\to q,q - \xi /2\to q^{\prime}\) 后与积分 \(\int I\mathrm{d}q\) 完全一致.与 \(I(q,p)\) 不同，函数 \(I_{\mathbb{W}}(q,p)\) 是实的（考虑矩阵 \(\rho (q,q^{\prime})\) 的厄米性容易证明这一点），但是，并非处处都是正的.}
-
+% 原注已归入引用处。
+% 原注已归入引用处。
+% 原注已归入引用处。
+% 原注已归入引用处。
+% 原注已归入引用处。
+% 原注已归入引用处。
 % Source PDF p. 33
 \begin{equation*}\archiveformula{\left(E_{n} - E_{m}\right) w_{m n} = \sum_{l} \left(w_{m l} H_{l n} - H_{m l} w_{l n}\right),}\end{equation*}
 其中 \(H_{mn}\) 是系统的哈密顿算符 \(\hat{H}\) 的矩阵元，它在我们所取的能量表象中是对角化了的.因此，
 \begin{equation*}\archiveformula{\hat{\dot{w}} = \frac{\mathrm{i}}{\hbar} (\hat{w} \hat{H} - \hat{H} \hat{w}).}\tag{6.2}\label{eq:6.2}\end{equation*}
-
 （应当注意这个式子与通常量子力学中物理量对时间微商的算符表示式差了一个符号.）
 
 我们看到:要使统计矩阵对时间的微商等于零,算符 \(\hat{w}\) 必须与系统的哈密顿算符可以对易.该结果正是刘维尔定理在量子力学中的对应:在经典力学中对分布函数稳定性的要求导致 w 是运动积分;而任意物理量的算符与哈密顿算符的可对易性则恰恰就是该物理量守恒的量子力学条件.
@@ -36,24 +27,20 @@
 
 类似于在 \hyperref[sec:3]{\S~3} 中所做过的,现在我们可以把上面所得到的结果应用于准闭合系统,只要在所考虑的时间间隔内子系统的行为可以足够精确地看成是闭合的.因为根据统计平衡本身的定义,子系统的统计分布(在这里是统计矩阵)必须是稳定的,所以我们首先得出结论:所有子系统的矩阵 \(w_{mn}\) 都是对角化的\footnote{因为这一论断在一定程度上是与忽略子系统彼此间的相互作用相联系的, 所以可以更精确地说: 非对角线元 \(w_{mn}\) 随着这些相互作用的相对重要性的减弱而趋于零, 因而随着子系统中粒子数的增加而趋于零.}.因此,确定统计分布的问题归结为计算出概率 \(w_{n}=w_{nn}\),它们就是量子统计学中的“分布函数”.任意物理量f的平均值公式\eqref{eq:5.4}就简化为
 \begin{equation*}\archiveformula{\bar{f} = \sum_{n} w_{n} f_{n n},}\tag{6.3}\label{eq:6.3}\end{equation*}
-
 现在公式中只包含对角矩阵元 \(f_{nn}\).
 
 其次,考虑到 w 必须是量子力学的运动积分,并利用子系统的准独立性,我们就可以完全类似于公式\eqref{eq:4.5}的推导而求出子系统的分布函数的对数必须具有形式
 \begin{equation*}\archiveformula{\ln w_{n}^{(a)} = \alpha^{(a)} + \beta E_{n}^{(a)}}\tag{6.4}\label{eq:6.4}\end{equation*}
-
 (角标 a 用来区别不同的子系统). 这样, 概率 \(w_{n}\) 可以表示为只与能级有关的函数: \(w_{n} = w(E_{n})\).
 
 最后, 在 \hyperref[sec:4]{\S~4} 中所述的有关可加性运动积分(特别是能量)在确定闭合系统的全部统计性质的问题上所起的作用, 所有那些讨论现在仍旧是完全有效的.
-
 % Source PDF p. 34
 这就使得我们对于闭合系统仍旧有可能构成一个简单的分布函数,用来描述系统的统计性质,虽然它并不是真正的分布函数(像经典的情形那样).
 
-为了用数学表述这种“量子的微正则分布”，必须用下述方法。考虑到宏观物体的能谱“几乎是连续的”，我们引入闭合系统“处于”能量值的某个无限小间隔内的量子态数目这一概念①。我们用 \(\mathrm{d}\Gamma\) 表示这个数目，它在这里所起的作用类似于相空间体积元 \(\mathrm{dpdq}\) 在经典情形下所起的作用。
+为了用数学表述这种“量子的微正则分布”，必须用下述方法。考虑到宏观物体的能谱“几乎是连续的”，我们引入闭合系统“处于”能量值的某个无限小间隔内的量子态数目这一概念\footnote{必须记住,我们已经约定(\hyperref[sec:4]{\S~4})完全不考虑整个系统的动量和角动量,为此只要设想系统被封闭到一个刚体的“匣子”中,并且我们是用相对匣子为静止的坐标系来研究的.}。我们用 \(\mathrm{d}\Gamma\) 表示这个数目，它在这里所起的作用类似于相空间体积元 \(\mathrm{dpdq}\) 在经典情形下所起的作用。
 
 如果把闭合系统当成由许多子系统构成的,同时忽略子系统之间的相互作用,则整个系统的每一个状态都可以通过给定所有各个子系统的状态来表示,因而闭合系统的状态数 \(d\Gamma\) 可以表示为各个子系统的量子态数 \(d\Gamma_{a}\) 的乘积:
 \begin{equation*}\archiveformula{\mathrm{d} \Gamma = \prod_{a} \mathrm{d} \Gamma_{a}}\tag{6.5}\label{eq:6.5}\end{equation*}
-
 (但是必须使得所有的子系统的能量总和恰好是在整个闭合系统所被考虑的能量值间隔之内).
 
 现在我们可以把微正则分布表述为类似于经典的\eqref{eq:4.6}式的形式,即把系统处于 \(d\Gamma\) 个状态中的任一状态的概率dw写成下式

@@ -9,11 +9,8 @@
 
 首先,我们验证通常晶体满足这个条件.用 \(\boldsymbol{u}(x,y,z)\) 记坐标为 x,y,z 的小块的涨落位移矢量,并把它表示为傅里叶级数
 \begin{equation*}\archiveformula{\boldsymbol{u} = \sum_{k} \boldsymbol{u}_{k} \mathrm{e}^{\mathrm{i} k \cdot r};}\tag{137.1}\label{eq:137.1}\end{equation*}
-
 矢量 \(\pmb{k}\) 的分量同时取正负值，因为 \(\pmb{u}\) 是实的，系数 \(\pmb{u}_k\) 有关系式 \(\pmb{u}_{-k} = \pmb{u}_k^*\). 级数\eqref{eq:137.1}中将只出现波矢不太大的项 \((k \lesssim 1 / d, d\) 是发生位移的小块的线度). 我们考虑恒定温度下的涨落;其概率这时取决于公式
-
-\archivenote{① 这一类群的例子可以在 \hyperref[sec:137]{\S~137} 所引的 \(Γ\). Л. Бир 和 \(Γ\). Е. Пикус 的书中找到.}
-
+% 原注已归入引用处。
 % Source PDF p. 391
 \begin{equation*}\archiveformula{w \propto \exp \left(\frac{- \Delta F_{1}}{T}\right),}\tag{137.2}\label{eq:137.2}\end{equation*}
 式中
@@ -22,13 +19,14 @@
 
 为了计算 \(\Delta F_{1}\), 必须把 \(F - \bar{F}\) 按位移的幂次展开. 这时进入展开式中的并非函数 \(\pmb{u}(x, y, z)\) 本身, 而只是它的导数, 因为差 \(F - \bar{F}\) 在 \(\pmb{u} =\) 常数时应该为零, 这时对应于物体的整体简单平移. 很显然, 在展开式中不可能有导数的线性项: 否则, \(F\) 不可能在 \(\pmb{u} = 0\) 时有极小值. 其次, 由于波矢量 \(\pmb{k}\) 很小, 如果忽略含高阶导数的项, 自由能的展开式只需限于 \(\pmb{u}\) 的一阶导数的二次项. 结果我们求得 \(\Delta F_{1}\) 形为
 \begin{equation*}\archiveformula{\Delta F_{t} = \frac{1}{2} V \sum_{k} u_{i k} u_{l k}^{*} \varphi_{i l} \left(k_{x}, k_{y}, k_{z}\right),}\tag{137.4}\label{eq:137.4}\end{equation*}
-式中实张量元 \(\varphi_{il}(i,l\) 是求和所遍及的张量指标)是矢量 \(\pmb{k}\) 分量的二次函数\footnote{含乘积 \(u_{ik} u_{lk'} \exp[i(k + k') \cdot r]\) 的诸项，当 \(k' \neq -k\) 时在对体积积分后消失.}.根据\eqref{eq:111.9}，由此得位移矢量傅里叶分量的均方涨落：
+式中实张量元 \(\varphi_{il}(i,l\) 是求和所遍及的张量指标)是矢量 \(\pmb{k}\) 分量的二次函数\footnote{含乘积 \(u_{ik} u_{lk'} \exp[i(k + k') \cdot r]\) 的诸项，当 \(k' \neq -k\) 时在对体积积分后消失.}.
+
+根据\eqref{eq:111.9}，由此得位移矢量傅里叶分量的均方涨落：
 \begin{equation*}\archiveformula{\left\langle u_{i k} u_{l k}^{*} \right\rangle = \frac{T}{V} \varphi_{i l}^{- 1} (k_{x}, k_{y}, k_{z}), \quad \left\langle u_{i k} u_{l k^{\prime}} \right\rangle = 0 \quad \text{\text{当}} k^{\prime} \neq - k,}\tag{137.5}\label{eq:137.5}\end{equation*}
 式中 \(\varphi_{il}^{-1}\) 是张量 \(\varphi_{il}\) 的逆张量的分量\footnote{为确定\eqref{eq:137.5}中共同的数值系数,必须考虑到每个乘积 \(u_{ik}u_{lk}^{*}\) 有两次( \(\mp k\) )出现在\eqref{eq:137.4}中,给出 \(2\mathrm{Re}(u_{ik}u_{lk}^{*})\) 而乘积 \(u_{ik}u_{lk}^{*}\) 的实部本身是两个独立乘积之和.}. 为更加明确起见, 把该式表示为
 \begin{equation*}\archiveformula{\left\langle u_{i k} u_{l k}^{*} \right\rangle = \frac{T}{V} \frac{A_{i l} (\boldsymbol{n})}{k^{2}},}\tag{137.6}\label{eq:137.6}\end{equation*}
 式中量 \(A_{il}\) 仅与矢量 \(\pmb{k}\) 的方向有关 \((\pmb{n} = \pmb{k} / k)\). 平均值 \(\langle u_i u_l \rangle\) 从\eqref{eq:137.6}式由对 \(\pmb{k}\) 求和得到; 用通常的方式把对 \(\pmb{k}\) 求和转化为积分, 例如对均方位移矢量求得
 \begin{equation*}\archiveformula{\langle \boldsymbol{u}^{2} \rangle = T \int \frac{A_{u} (\boldsymbol{n})}{k^{2}} \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}} = T \int A_{u} (\boldsymbol{n}) \frac{\mathrm{d} k \mathrm{d} o}{(2 \pi)^{3}}.}\tag{137.7}\label{eq:137.7}\end{equation*}
-
 该积分在下限 \((k\to 0)\) 收敛于 \(k\) 的一次幂\footnote{值得提醒,所写的被积式形式只适于不太大的 k 值.}.因此，位移涨落的均方值理所当然是与物体体积无关的有限值
 
 下一步,我们考虑具有密度函数 \(\rho = \rho(x)\) 的物体.因为在这样的物体中在 \(y\) 轴和 \(z\) 轴方向上 \(\rho =\) 常数,所以沿这些轴的任何位移都不能“抹平”密度函数而不在考虑之列.于是,只需要考虑位移 \(u_{x}\).容易看出,一阶导数 \(\frac{\partial u_x}{\partial y},\frac{\partial u_x}{\partial z}\) 通常不会出现在自由能的展开式中:如果物体整体绕 y 轴或 z 轴转动,则这些导数变化,然而自由能显然保持不变.这样一来,在展开式 \(F - \bar{F}\) 中需要考虑下列的位移二次项:
@@ -42,7 +40,6 @@
 \begin{equation*}\archiveformula{\Delta F_{t} = \frac{1}{2} V \sum_{k} | u_{x k} |^{2} \varphi (k_{x}, x^{2}),}\tag{137.8}\label{eq:137.8}\end{equation*}
 式中 \(\varphi\) 是变量 \(k_{x}\) 和 \(\varkappa^2\) 的二次函数. 代替\eqref{eq:137.7}现在有
 \begin{equation*}\archiveformula{\left\langle u_{x}^{2} \right\rangle = T \int \frac{1}{\varphi \left(k_{x} , x^{2}\right)} \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}} = - \frac{T}{8 \pi^{2}} \int \frac{\mathrm{d} k_{x} \left(x^{2}\right)}{\varphi \left(k_{x} , x^{2}\right)}.}\tag{137.9}\label{eq:137.9}\end{equation*}
-
 但是，在 \(k \to 0\) 时该积分对数发散。均方位移发散意味着，具有特定值 \(\rho(x)\) 的某点可大距离移动；换而言之，密度 \(\rho(x)\) 在整个物体中“抹平”，因此除了平凡的 \(\rho =\) 常数，任何函数 \(\rho(x)\) 都不可能。
 
 对于物体具有 \(\rho=\rho(x,y)\) 的情况, 类似的讨论导致均方位移的如下表示式:
@@ -52,7 +49,6 @@
 直到目前为止，在本节已论及的都是三维物体，只是其中原子排列的有序性设想为二维(或一维)的。现在我们讨论在二维系统中原子整齐排列的可能性问题，在这种系统中原子只占据某个表面\footnote{如位于两个各向同性相界面上的单分子吸附膜(参看 \hyperref[sec:159]{\S~159}).}。普通固态晶体的二维相似体是薄膜，其中的原子以规则的方式排列在平面晶格点上。这种排列能够用密度函数 \(\rho(x, y)\) 来描述（与前面所考虑的情况相比，现在有另外的意义，因为只考虑原子在 \(z =\) 常数的一个表面上）。然而，容易看出，热涨落“抹平”这种晶体，因此唯一的可能性是 \(\rho =\) 常数。实际上，涨落位移 \(\pmb{u}\) （在 \(xy\) 平面）分量的乘积的平均值仍取决于形为\eqref{eq:137.6}，\eqref{eq:137.7}的公式，只是现在积分遍及二维 \(\pmb{k}\) 空间：
 % Source PDF p. 393
 \begin{equation*}\archiveformula{\langle u_{i} u_{l} \rangle = T \int \frac{A_{i l} (\boldsymbol{n})}{k^{2}} \frac{\mathrm{d} k_{x} \mathrm{d} k_{y}}{(2 \pi)^{2}},}\tag{137.11}\label{eq:137.11}\end{equation*}
-
 并且 \(k \rightarrow 0\) 时积分对数性发散.
 
-但是,在这里必须作下列附带说明.严格地说,所得的结果只意味着:二维系统的尺度(面积)无限增大时,涨落位移成为无穷大(而允许考虑任意小的波矢).但是,由于积分发散的缓慢性(对数性)特征,涨落还很小时薄膜的尺度可以已经很大①.在这种情况下,有限大小的薄膜在实际上可能显现“固态晶体”的性质,并且对于它可以近似地讨论二维晶格.在下节我们会看到,二维系统的这种性质低温下表现得更突出.
+但是,在这里必须作下列附带说明.严格地说,所得的结果只意味着:二维系统的尺度(面积)无限增大时,涨落位移成为无穷大(而允许考虑任意小的波矢).但是,由于积分发散的缓慢性(对数性)特征,涨落还很小时薄膜的尺度可以已经很大\footnote{具有一维周期性的三维物体也类似,这时积分\eqref{eq:137.9}对数发散.}.在这种情况下,有限大小的薄膜在实际上可能显现“固态晶体”的性质,并且对于它可以近似地讨论二维晶格.在下节我们会看到,二维系统的这种性质低温下表现得更突出.

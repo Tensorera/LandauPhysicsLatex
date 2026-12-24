@@ -1,72 +1,62 @@
 \setcounter{section}{18}\section{The current density}\label{sec:19}
 
 % Source PDF p. 69
-In classical mechanics the velocity \(\mathbf{v}\) of a particle is related to its momentum by \(\mathbf{p} = mv\). A similar relation holds between the corresponding operators in quantum mechanics, as we should expect. This is easily shown by calculating the operator \(\hat{\mathbf{v}} = \hat{\mathbf{r}}\) by the general rule \eqref{eq:9.2} for the differentiation of operators with respect to time:
+In classical mechanics the velocity \(\mathbf{v}\) of a particle is related to its momentum by \(\mathbf p=m\mathbf v\). A similar relation holds between the corresponding operators in quantum mechanics, as we should expect. This is easily shown by calculating the operator \(\hat{\mathbf v}=\widehat{\dot{\mathbf r}}\) by the general rule \eqref{eq:9.2} for the differentiation of operators with respect to time:
 \begin{equation*}\archiveformula{\hat{\mathbf{v}} = (i / \hbar) (\hat{H} \mathbf{r} - \mathbf{r} \hat{H}).}\end{equation*}
-
-\archivenote{† These assertions are not valid for systems in a magnetic field}
-
-\archivenote{\(\dagger\) It is assumed that the potential energy \(U\) does not depend explicitly on the time: the system is either closed or in a constant (non-magnetic) field.}
-
+% Magnetic-field qualification attached to the preceding section.
+% Time-independence qualification attached to the preceding section.
 % Source PDF p. 70
 Using the expression \eqref{eq:17.5} for \(\hat{H}\) and formula \eqref{eq:16.5}, we obtain
-\begin{equation*}\archiveformula{\hat{\mathbf{v}} = \hat{\mathbf{p}}_{j} m.}\tag{19.1}\label{eq:19.1}\end{equation*}
-
+\begin{equation*}\archiveformula{\hat{\mathbf{v}} = \hat{\mathbf p}/m.}\tag{19.1}\label{eq:19.1}\end{equation*}
 Similar relations will clearly hold between the eigenvalues of the velocity and momentum, and between their mean values in any state.
 
-The velocity, like the momentum of a particle, cannot have a definite value simultaneously with the coordinates. But the velocity multiplied by an infinitely short time interval dt gives the displacement of the particle in the time dt. Hence the fact that the velocity cannot exist at the same time as the coordinates means that, if the particle is at a definite point in space at some instant, it has no definite position at an infinitely close subsequent instant.
+Position and the same component of velocity obey the uncertainty relation of \hyperref[sec:16]{\S~16}, with \(\hat{\mathbf v}=\hat{\mathbf p}/m\). A sharply localized packet therefore has a broad velocity distribution, and under free evolution it spreads.
 
-We may notice a useful formula for the operator \(\hat{f}\) of the derivative, with respect to time, of some quantity \(f(\mathbf{r})\) which is a function of the radius vector of the particle. Bearing in mind that \(f\) commutes with \(U(\mathbf{r})\), we find
-\begin{equation*}\archiveformula{\hat{f} = (i / \hbar) (\hat{H} f - f \hat{H}) = (i^{\prime} 2 m \hbar) (\hat{\mathbf{p}}^{2} f - f \hat{\mathbf{p}}^{2}).}\end{equation*}
-
+We may notice a useful formula for the operator \(\widehat{\dot f}\) of the derivative, with respect to time, of some quantity \(f(\mathbf{r})\) which is a function of the radius vector of the particle. Bearing in mind that \(f\) commutes with \(U(\mathbf{r})\), we find
+\begin{equation*}\archiveformula{\widehat{\dot f}= (i / \hbar) (\hat{H} f - f \hat{H}) = (i/(2m\hbar)) (\hat{\mathbf{p}}^{2} f - f \hat{\mathbf{p}}^{2}).}\end{equation*}
 Using \eqref{eq:16.4}, we can write
-\begin{equation*}\archiveformula{\begin{array}{c} \hat{\mathbf{p}}^{2} f = \hat{\mathbf{p}} \cdot (f \hat{\mathbf{p}} - i \hbar \nabla f). \\ f \hat{\mathbf{p}}^{2} = (\hat{\mathbf{p}} f + i \hbar \nabla f). \hat{\mathbf{p}}. \end{array}}\end{equation*}
-
+\begin{equation*}\archiveformula{\begin{array}{c} \hat{\mathbf{p}}^{2} f = \hat{\mathbf{p}} \cdot (f \hat{\mathbf{p}} - i \hbar \nabla f). \\ f \hat{\mathbf{p}}^{2} = (\hat{\mathbf{p}} f + i \hbar \nabla f)\cdot\hat{\mathbf p}. \end{array}}\end{equation*}
 Thus we obtain the required expression:
-\begin{equation*}\archiveformula{\hat{f} = (1 / 2 m) (\hat{\mathbf{p}} \cdot \nabla f + \nabla f \cdot \hat{\mathbf{p}}).}\tag{19.2}\label{eq:19.2}\end{equation*}
+\begin{equation*}\archiveformula{\widehat{\dot f}= (1 / 2 m) (\hat{\mathbf{p}} \cdot \nabla f + \nabla f \cdot \hat{\mathbf{p}}).}\tag{19.2}\label{eq:19.2}\end{equation*}
 
 Next, let us find the acceleration operator. We have
-\begin{equation*}\archiveformula{\hat{\mathbf{v}} = (i / \hbar) (\hat{H} \hat{\mathbf{v}} - \hat{\mathbf{v}} \hat{H}) = (i / m \hbar) (\hat{H} \hat{\mathbf{p}} - \hat{\mathbf{p}} \hat{H}) = (i / m \hbar) (U \hat{\mathbf{p}} - \hat{\mathbf{p}} U).}\end{equation*}
+\begin{equation*}\archiveformula{\widehat{\dot{\mathbf v}}=(i/\hbar) (\hat{H} \hat{\mathbf{v}} - \hat{\mathbf{v}} \hat{H}) = (i / m \hbar) (\hat{H} \hat{\mathbf{p}} - \hat{\mathbf{p}} \hat{H}) = (i / m \hbar) (U \hat{\mathbf{p}} - \hat{\mathbf{p}} U).}\end{equation*}
 
 Using formula \eqref{eq:16.4}, we find
-\begin{equation*}\archiveformula{m \hat{\mathbf{v}} = - \nabla U.}\tag{19.3}\label{eq:19.3}\end{equation*}
-
+\begin{equation*}\archiveformula{m\widehat{\dot{\mathbf v}}=-\nabla U.}\tag{19.3}\label{eq:19.3}\end{equation*}
 This operator equation is exactly the same in form as the equation of motion (Newton's equation) in classical mechanics.
 
 The integral \(\int|\Psi|^{2}dV\), taken over some finite volume V, is the probability of finding the particle in this volume. Let us calculate the derivative of this probability with respect to time. We have
 \begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} \int | \Psi |^{2} \mathrm{d} V = \int \left(\Psi \frac{\partial \Psi^{*}}{\partial t} + \Psi^{*} \frac{\partial \Psi}{\partial t}\right) \mathrm{d} V = \frac{i}{\hbar} \int(\Psi \hat{H}^{*} \Psi^{*} - \Psi^{*} \hat{H} \Psi) \mathrm{d} V.}\end{equation*}
-
 Substituting here
 \begin{equation*}\archiveformula{\hat{H} = \hat{H}^{*} = - (\hbar^{2} / 2 m) \triangle + U (x, y, z)}\end{equation*}
 and using the identity
-\begin{equation*}\archiveformula{\Psi_{\triangle} \Psi^{*} - \Psi^{*} \triangle \Psi = \operatorname{div} (\Psi \nabla \Psi^{*} - \Psi^{*} \nabla \Psi),}\end{equation*}
+\begin{equation*}\archiveformula{\Psi\triangle\Psi^* - \Psi^{*} \triangle \Psi = \operatorname{div} (\Psi \nabla \Psi^{*} - \Psi^{*} \nabla \Psi),}\end{equation*}
 % Source PDF p. 71
-\begin{equation*}\archiveformula{\text{ The   current   density }}\end{equation*}
+% Original running head.
 we obtain
 \begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} \int | \Psi |^{2} \mathrm{d} V = - \int \operatorname{div} \mathbf{j} \mathrm{d} V,}\end{equation*}
-where j denotes the vector\footnote{If \(\psi\) is written as \(|\psi|e^{ia}\), then}
+where \(\mathbf j\) denotes the vector
 \begin{equation*}\archiveformula{\begin{array}{r l} \mathbf{j} & = (i \hbar / 2 m) (\Psi \nabla \Psi^{*} - \Psi^{*} \nabla \Psi). \\ & = \frac{1}{2 m} (\Psi \hat{\mathbf{p}}^{*} \Psi^{*} + \Psi^{*} \hat{\mathbf{p}} \Psi). \end{array}}\tag{19.4}\label{eq:19.4}\end{equation*}
-
+Writing \(\Psi=|\Psi|e^{i\alpha}\), this is also
+\begin{equation*}\archiveformula{\mathbf j=(\hbar/m)|\Psi|^2\nabla\alpha.}\tag{19.4a}\label{eq:19.4a}\end{equation*}
 The integral of div j can be transformed by Gauss's theorem into an integral over the closed surface which bounds the volume V:
-\begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} \int | \Psi |^{2} \mathrm{d} V = - \oint \mathbf{j}. \mathrm{df}.}\tag{19.5}\label{eq:19.5}\end{equation*}
-
-It is seen from this that the vector j may be called the probability current density vector, or simply the current density. The integral of this vector over a surface is the probability that the particle-will cross the surface during unit time. The vector j and the probability density \(|\Psi|^{2}\) satisfy the equation
+\begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} \int | \Psi |^{2} \mathrm{d} V = -\oint\mathbf j\cdot d\mathbf f.}\tag{19.5}\label{eq:19.5}\end{equation*}
+It is seen from this that the vector j may be called the probability current density vector, or simply the current density. Its outward surface integral is the net outward probability flux per unit time. The vector j and the probability density \(|\Psi|^{2}\) satisfy the equation
 \begin{equation*}\archiveformula{\partial | \Psi |^{2} / \partial t + \operatorname{div} \mathbf{j} = 0,}\tag{19.6}\label{eq:19.6}\end{equation*}
 which is analogous to the classical equation of continuity.
 
 The wave function of free motion (the plane wave \eqref{eq:17.9}) can be normalized so as to describe a flow of particles with unit current density (in which, on average, one particle crosses a unit cross-section of the flow per unit time). This function is then
 \begin{equation*}\archiveformula{\Psi = \frac{1}{\sqrt{v}} e^{- (i / \hbar) (E t - \mathbf{p} \cdot \mathbf{r})},}\tag{19.7}\label{eq:19.7}\end{equation*}
-where v is the velocity of the particle, since substitution of this in \eqref{eq:19.4} gives \(j = p/mv\), i.e. a unit vector in the direction of the motion.
+where \(v=|\mathbf p|/m\) is the speed of the particle, since substitution of this in \eqref{eq:19.4} gives \(\mathbf j=\mathbf p/(mv)\), i.e. a unit vector in the direction of the motion.
 
 It is useful to show how the orthogonality of the wave functions of states with different energies follows immediately from Schrödinger's equation. Let \(\psi_{m}\) and \(\psi_{n}\) be two such functions; they satisfy the equations
 \begin{equation*}\archiveformula{\begin{array}{l} - (\hbar^{2} / 2 m) \triangle \psi_{m} + U \psi_{m} = E_{m} \psi_{m}, \\ - (\hbar^{2} / 2 m) \triangle \psi_{n}^{*} + U \psi_{n}^{*} = E_{n} \psi_{n}^{*}. \end{array}}\end{equation*}
-
-We multiply the first of these by \(\psi_{n}^{\bullet}\) and the second by \(\psi_{m}\) and subtract corresponding terms; this gives
-\begin{equation*}\archiveformula{\begin{array}{r l} (E_{m} - E_{n}) \psi_{m} \psi_{n}^{*} & = (\hbar^{2} / 2 m) (\psi_{m} \triangle \psi_{n}^{*} - \psi_{n}^{*} \triangle \psi_{m}) \\ & = (\hbar^{2} / 2 m) \operatorname{div} (\psi_{m} \bigtriangledown \psi_{n}^{*} - \psi_{n}^{*} \bigtriangledown \psi_{m}). \end{array}}\end{equation*}
-\begin{equation*}\archiveformula{\mathbf{j} = (h / m) | \psi |^{2} \nabla \mathbf{x}.}\tag{19.4a}\label{eq:19.4a}\end{equation*}
-
+We multiply the first of these by \(\psi_n^*\) and the second by \(\psi_{m}\) and subtract corresponding terms; this gives
+\begin{equation*}\archiveformula{\begin{array}{r l} (E_{m} - E_{n}) \psi_{m} \psi_{n}^{*} & = (\hbar^{2} / 2 m) (\psi_{m} \triangle \psi_{n}^{*} - \psi_{n}^{*} \triangle \psi_{m}) \\ & = (\hbar^{2} / 2 m) \operatorname{div} (\psi_{m} \nabla \psi_{n}^{*} - \psi_{n}^{*} \nabla \psi_{m}). \end{array}}\end{equation*}
+% The phase-gradient form (19.4a) follows equation (19.4).
 % Source PDF p. 72
-If we now integrate both sides of this equation over all space, the right-hand side, on transformation by Gauss's theorem, reduces to zero, and we obtain
+If we now integrate both sides of this equation over all space, the right-hand side vanishes by Gauss's theorem for bound states with vanishing boundary term, and we obtain
 \begin{equation*}\archiveformula{(E_{m} - E_{n}) \int \psi_{m} \psi_{n}^{*} \mathrm{d} V = 0,}\end{equation*}
 whence, by the hypothesis \(E_{m} \neq E_{n}\), there follows the required orthogonality relation
 \begin{equation*}\archiveformula{\int \psi_{m} \psi_{n}^{*} d V = 0.}\end{equation*}

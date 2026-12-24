@@ -7,7 +7,6 @@
 \begin{equation*}\archiveformula{f (0, \boldsymbol{r}, \boldsymbol{p}) = f_{0} (\boldsymbol{p}) + g (\boldsymbol{r}, \boldsymbol{p}),}\tag{34.1}\label{eq:34.1}\end{equation*}
 其中 \(f_{0}(p)\) 是平衡(麦克斯韦)分布，而 \(g \ll f_{0}\). 当然，在随后瞬间，扰动仍很小，使得方程可以线性化，我们将寻求分布函数的下列形式：
 \begin{equation*}\archiveformula{f (t, \boldsymbol{r}, \boldsymbol{p}) = f_{0} (p) + \delta f (t, \boldsymbol{r}, \boldsymbol{p}).}\tag{34.2}\label{eq:34.2}\end{equation*}
-
 对于小校正 \(\delta f\) 和自洽场的势 \(\varphi(t,r)\) （同量级小量），我们求得包括动理方程
 \begin{equation*}\archiveformula{\frac{\partial \delta f}{\partial t} + \boldsymbol{v} \cdot \frac{\partial \delta f}{\partial \boldsymbol{r}} + e \nabla \varphi \cdot \frac{\partial f_{0}}{\partial \boldsymbol{p}} = 0}\tag{34.3}\label{eq:34.3}\end{equation*}
 和泊松方程
@@ -20,12 +19,11 @@
 的解就够了. 对于这类解, 方程\eqref{eq:34.3}和\eqref{eq:34.4}变成
 \begin{equation*}\archiveformula{\frac{\partial f_{k}}{\partial t} + \mathrm{i} k \cdot v f_{k} + \mathrm{i} e \varphi_{k} k \cdot \frac{\partial f_{0}}{\partial p} = 0,}\tag{34.6}\label{eq:34.6}\end{equation*}
 \begin{equation*}\archiveformula{k^{2} \varphi_{k} = - 4 \pi e \int f_{k} \mathrm{d}^{3} p.}\tag{34.7}\label{eq:34.7}\end{equation*}
+
 为求解这些方程,方便的是应用单侧傅里叶变换,函数 \(f_{k}(t,p)\) 的变换 \(f_{\omega k}^{(+)}(p)\) 定义为
 \begin{equation*}\archiveformula{f_{\omega k}^{(+)} (\boldsymbol{p}) = \int_{0}^{\infty} \mathrm{e}^{\mathrm{i} \omega t} f_{k} (t, \boldsymbol{p}) \mathrm{d} t.}\tag{34.8}\label{eq:34.8}\end{equation*}
-
 逆变换由公式
 \begin{equation*}\archiveformula{f_{k} (t, \boldsymbol{p}) = \int_{- \infty + \mathrm{i} \sigma}^{\infty + \mathrm{i} \sigma} \mathrm{e}^{- \mathrm{i} \omega t} f_{\omega k}^{(+)} (\boldsymbol{p}) \frac{\mathrm{d} \omega}{2 \pi}}\tag{34.9}\label{eq:34.9}\end{equation*}
-
 给出,其中积分路径取沿复 \(\omega\) 平面中的一条直线,它平行于实轴并位于其上 \((\sigma>0)\),而且还是从 \(f_{\omega k}^{(+)}\) 的所有奇点以上通过\footnote{变换\eqref{eq:34.8}，\eqref{eq:34.9}正好是熟知的拉普拉斯变换}.
 
 我们用 \(e^{i\omega t}\) 乘\eqref{eq:34.6}两边, 并对 t 积分. 注意到
@@ -39,17 +37,14 @@
 \begin{equation*}\archiveformula{\varphi_{\omega k}^{(+)} = - \frac{4 \pi e}{k^{2} \varepsilon_{1} (\omega , k)} \int \frac{g_{k} (p) \mathrm{d}^{3} p}{\mathrm{i} (\boldsymbol{k} \cdot \boldsymbol{v} - \omega)},}\tag{34.12}\label{eq:34.12}\end{equation*}
 其中的纵向电容率 \(\varepsilon_{1}\) 是按\eqref{eq:29.9}引进的. 如 \hyperref[sec:29]{\S~29} 中那样, 再次应用沿 \(\pmb{k}\) 的动量分量 \(p_{x} = mv_{x}\), 我们可将这个公式重新写成
 \begin{equation*}\archiveformula{\varphi_{\omega k}^{(+)} = - \frac{4 \pi e}{k^{2} \varepsilon_{1} (\omega , k)} \int_{- \infty}^{\infty} \frac{g_{k} (p_{x}) \mathrm{d} p_{x}}{\mathrm{i} (k v_{x} - \omega)},}\tag{34.13}\label{eq:34.13}\end{equation*}
-
 \archivenote{\(f_{p} = \int_{0}^{\infty}f(t)\mathrm{e}^{-pt}\mathrm{d}t,\quad f(t) = \frac{1}{2\pi\mathrm{i}}\int_{-\mathrm{i}\infty +\sigma}^{\mathrm{i}\infty +\sigma}f_{p}\mathrm{e}^{pt}\mathrm{d}p,\)}
-
 \archivenote{其中 \(p\) 用 \(-\mathrm{i}\omega\) 代替，而在用其换式 \(f_{p}\) 给出函数 \(f(t)\) 的表达式中积分路径相应地改变.}
-
 % Source PDF p. 142
 其中
 \begin{equation*}\archiveformula{g_{k} (p_{x}) = \int g_{k} (\boldsymbol{p}) \mathrm{d} p_{y} \mathrm{d} p_{x}.}\end{equation*}
+
 为了通过反演公式
 \begin{equation*}\archiveformula{\varphi_{k} (t) = \frac{1}{2 \pi} \int_{- \infty + i \sigma}^{\infty + i \sigma} \mathrm{e}^{- \mathrm{i} \omega t} \varphi_{\omega k}^{(+)} \mathrm{d} \omega}\tag{34.14}\label{eq:34.14}\end{equation*}
-
 进一步决定势对时间的依存性,必须首先确立 \(\varphi_{\omega k}\) 作为复变量 \(\omega\) 的函数的解析性质.
 
 形式为
@@ -59,21 +54,19 @@
 在 \hyperref[sec:31]{\S~31} 中曾经注意到, 麦克斯韦等离体的电容率 \(\varepsilon_{1}\) 也是 \(\omega\) 的整函数. 因此, 函数 \(\varphi_{\omega k}\), 在整个 \(\omega\) 平面上解析, 是两个整函数的商. 由此可见 \(\varphi_{\omega k}\) 的唯一奇点 (极点) 是其分母的零点, 即 \(\varepsilon_{1}(\omega, k)\) 的零点.
 
 这些论据使能确定当时间 \(t\) 很大时势 \(\varphi_{k}(t)\) 衰减的渐近形式. 在反演公式 \eqref{eq:34.14} 中, 积分路径沿 \(\omega\) 平面中的水平线. 然而, 如果理解 \(\varphi_{\omega k}\) 是上述方式定义的整个平面上的整函数, 我们可以这样来将积分路径移动到下半平面, 以致使得不穿过函数的任何极点. 令 \(\omega_{k} = \omega_{k}^{\prime} + \mathrm{i}\omega_{k}^{\prime \prime}\) 为方程 \(\varepsilon_{1}(\omega, k) = 0\) 的根中具有 (数量上) 最小虚部 (即位于最邻近实轴处) 的根. \eqref{eq:34.14} 中的积分将沿这样的路径进
-
 行, 它被移动到在点 \(\omega = \omega_{k}\) 以下充分远处并且如\hyperref[fig:9]{图9}中所示那样绕过此点 (以及绕过位于其上的其他极点). 于是, (当 \(t\) 很大时) 积分中仅有对于极点 \(\omega_{k}\) 处的残数是重要的, 积分的剩余部分, 也包括沿路径水平部分的积分在内与该残数比较起来是指数式小量, 因为被积表达式中存在因子 \(\mathrm{e}^{-\mathrm{i}\omega t}\), 它随 \(|\operatorname{Im}\omega|\) 的增加而迅速减小. 因此, 势衰减的渐近形式由以下表达式
 \begin{equation*}\archiveformula{\varphi_{k} (t) \sim \mathrm{e}^{- i \omega_{k}^{\prime} t} \mathrm{e}^{- | \omega_{k}^{\prime \prime} | t}}\tag{34.15}\label{eq:34.15}\end{equation*}
 
 \phantomsection\label{fig:9}\archiveimage{0.337}{p0142-2645.jpg}\archivecaption{\hyperref[fig:9]{图9}}
-
 % Source PDF p. 143
-给出，即在时间进程中，场微扰以阻尼率 \(\gamma_{k} = |\omega_{k}^{\prime \prime}|\) 指数式衰减①.
+\noindent 给出，即在时间进程中，场微扰以阻尼率 \(\gamma_{k} = |\omega_{k}^{\prime \prime}|\) 指数式衰减\footnote{如果初始函数 \(g_{k}(p_{x})\) 有一奇点，相竞争的 \(\omega\) 值不仅包括 \(\varepsilon_{1}(\omega, k)\) 的零点，而且还包括由\eqref{eq:34.13}中积分的奇点引起的 \(\varphi_{\omega k}\) 的奇点。尤其是，如果 \(g_{k}\) 在实轴上有一奇点（例如折点），于是 \(\varphi_{\omega k}\) 将有在实值 \(\omega = k\nu_{x}\) 处的一个奇点。这种微扰（无碰撞等离体中！）一般并不受阻尼。}.
 
 对于长波微扰 \((ka_{e}<<1)\) ，频率 \(\omega_{k}^{\prime}\) 和阻尼率 \(\gamma_{k}\) 像对等离体波那样由公式\eqref{eq:32.5}和\eqref{eq:32.6}给出。这类微扰的阻尼率是指数式小量。在短波微扰的相反情况，当 \(ka_{e}\sim1\) 时，阻尼渐渐变得很强，阻尼率 \(\gamma_{k}\) 甚至可能远大于 \(\omega_{k}^{\prime②}\) 。
 
 最后, 让我们详细论述电子分布函数本身的性质. 所寻求函数 \(f_{k}(t, \pmb{p})\) 可通过将\eqref{eq:34.10}代入积分\eqref{eq:34.9}而求得. 除起源于 \(\varphi_{\omega k}\) 的下半平面中的极点外, 被积表达式在实轴上点 \(\omega = k \cdot v\) 处还有一极点. 正是这个极点将确定积分在大 \(t\) 时的渐近行为. 按那里的残数求得
 \begin{equation*}\archiveformula{f_{k} (t, p) \propto \mathrm{e}^{- i k \cdot v t}.}\tag{34.16}\label{eq:34.16}\end{equation*}
 
-这样一来, 分布函数的微扰并不随着时间的推移而衰减. 然而, 分布变为速度的愈来愈迅速振荡的函数 (振荡周期按速度为 \(\sim 1 / (kt)\) ). 所以, 密度微扰 (即积分 \(\int f_k \mathrm{d}^3 p\) ) 像势 \(\varphi_k\) 那样被阻尼③.
+这样一来, 分布函数的微扰并不随着时间的推移而衰减. 然而, 分布变为速度的愈来愈迅速振荡的函数 (振荡周期按速度为 \(\sim 1 / (kt)\) ). 所以, 密度微扰 (即积分 \(\int f_k \mathrm{d}^3 p\) ) 像势 \(\varphi_k\) 那样被阻尼\footnote{然而,我们可预先注意到,大 \(t\) 时分布函数的振荡性质导致有效库仑碰撞数的大量增加,从而加速了微扰的最终被阻尼(见 \hyperref[sec:41]{\S~41} 习题).}.
 
 当场被认为是阻尼场时,分布函数按照\eqref{eq:34.16}随时间变化;这个公式不过相当于粒子各以其恒定速度自由飞散.的确,下列形式的函数
 \begin{equation*}\archiveformula{f (t, \boldsymbol{r}, \boldsymbol{p}) = g (\boldsymbol{p}) \mathrm{e}^{\mathrm{i} (\boldsymbol{k} \cdot \boldsymbol{r} - \boldsymbol{k} \cdot v t)}}\tag{34.17}\label{eq:34.17}\end{equation*}

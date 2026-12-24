@@ -22,13 +22,11 @@
 
 在不考虑物体的尺度时，我们应当把物质的能量动量张量写为形式\eqref{eq:33.4}，\eqref{eq:33.5}. 在曲线坐标中，这个表达式重新写为
 \begin{equation*}\archiveformula{T^{i k} = \sum_{a} \frac{m_{a} c}{\sqrt{- g}} \frac{\mathrm{d} x^{i}}{\mathrm{d} s} \frac{\mathrm{d} x^{k}}{\mathrm{d} t} \delta(\boldsymbol{r} - \boldsymbol{r}_{a})}\tag{106.4}\label{eq:106.4}\end{equation*}
-
 （关于因子 \(1 / \sqrt{-g}\) 的出现，参见\eqref{eq:90.4}中类似的过渡）；求和遍历系统中所有的物体.
 
 % Source PDF p. 389
 分量
 \begin{equation*}\archiveformula{T_{00} = \sum_{a} \frac{m_{a} c^{3}}{\sqrt{- g}} g_{00}^{2} \frac{\mathrm{d} t}{\mathrm{d} s} \delta(\boldsymbol{r} - \boldsymbol{r}_{a})}\end{equation*}
-
 在（伽利略度规 \(g_{ik}\) 的）一级近似中等于 \(\sum_{a} m_{a} c^{2} \delta(\boldsymbol{r} - \boldsymbol{r}_{a})\) ；在下一级近似中， \(g_{ik}\) 由\eqref{eq:106.3}代替，经简单计算后得到：
 \begin{equation*}\archiveformula{T_{00} = \sum_{a} m_{a} c^{2} \left(1 + \frac{5 \varphi_{\alpha}}{c^{2}} + \frac{v_{a}^{2}}{2 c^{2}}\right) \delta(\boldsymbol{r} - \boldsymbol{r}_{a}),}\tag{106.5}\label{eq:106.5}\end{equation*}
 式中 \(\pmb{v}\) 是普通的三维速度 \((v^{\alpha} = \mathrm{d}x^{\alpha} / \mathrm{d}t)\) ，而 \(\varphi_{a}\) 是场在点 \(\pmb{r}_{a}\) 的势（我们暂时不对 \(\varphi_{a}\) 中含有的无穷大部分——粒子 \(m_{a}\) 自场的势——加以关注；关于这一点，见下。）
@@ -38,21 +36,17 @@
 
 下面来计算张量 \(R_{ik}\) 的分量. 利用公式 \(R_{ik} = g^{lm} R_{limk}\) 来作这个计算是很方便的, 式中 \(R_{limk}\) 由 \eqref{eq:92.1} 给出. 这里必须记住, \(h_{\alpha \beta}\) 和 \(h_{00}\) 不含低于 \(1 / c^2\) 阶的项, 而 \(h_{0\alpha}\) 不含低于 \(1 / c^3\) 阶的项; 对 \(x^0 = ct\) 微分将量小的程度提高一阶.
 
-\(R_{00}\) 中的主项为 \(1/c^{2}\) 阶；除此之外我们还须保留接下去非零的 \(1/c^{4}\) 阶项。简单的计算给出结果：
+\(R_{00}\) 中的主项\termEN{leading terms}为 \(1/c^{2}\) 阶；除此之外我们还须保留接下去非零的 \(1/c^{4}\) 阶项。简单的计算给出结果：
 \begin{equation*}\archiveformula{\begin{array}{l} R_{00} = \frac{1}{c} \frac{\partial}{\partial t} \left(\frac{\partial h_{0}^{\alpha}}{\partial x^{\alpha}} - \frac{1}{2 c} \frac{\partial h_{\alpha}^{\alpha}}{\partial t}\right) + \frac{1}{2} \Delta h_{00} + \frac{1}{2} h^{\alpha \beta} \frac{\partial^{2} h_{00}}{\partial x^{\alpha} \partial x^{\beta}} - \\ - \frac{1}{4} \left(\frac{\partial h_{00}}{\partial x^{\alpha}}\right)^{2} - \frac{1}{4} \frac{\partial h_{00}}{\partial x^{\beta}} \left(2 \frac{\partial h_{\beta}^{\alpha}}{\partial x^{\alpha}} - \frac{\partial h_{\alpha}^{\alpha}}{\partial x^{\beta}}\right). \end{array}}\end{equation*}
-
 在这个计算中还没有对量 \(h_{ik}\) 使用任何附加条件. 利用这个自由, 我们现在施加条件
 \begin{equation*}\archiveformula{\frac{\partial h_{0}^{\alpha}}{\partial x^{\alpha}} - \frac{1}{2 c} \frac{\partial h_{\alpha}^{\alpha}}{\partial t} = 0,}\tag{106.7}\label{eq:106.7}\end{equation*}
-
 其结果是 \(R_{00}\) 中所有含 \(h_{0\alpha}\) 的项都去掉了. 在余下的项中代入
 \begin{equation*}\archiveformula{h_{\alpha}^{\beta} = - \frac{2}{c^{2}} \varphi \delta_{\alpha}^{\beta}, \quad h_{00} = \frac{2}{c^{2}} \varphi + O \left(\frac{1}{c^{4}}\right),}\end{equation*}
-
 准确到需要的精度，得到
 \begin{equation*}\archiveformula{R_{00} = \frac{1}{2} \Delta h_{00} + \frac{2}{c^{4}} \varphi \Delta \varphi - \frac{2}{c^{4}} (\nabla \varphi)^{2},}\tag{106.8}\label{eq:106.8}\end{equation*}
 % Source PDF p. 390
 这里我们已经转到三维表示。在计算分量 \(R_{0\alpha}\) 时，保留到第一个非零阶—— \(1 / c^3\) 阶的项就够了。以类似的方式，我们得到：
 \begin{equation*}\archiveformula{R_{0 \alpha} = \frac{1}{2 c} \frac{\partial^{2} h_{\alpha}^{\beta}}{\partial t \partial x^{\beta}} + \frac{1}{2} \frac{\partial^{2} h_{0}^{\beta}}{\partial x^{\alpha} \partial x^{\beta}} - \frac{1}{2 c} \frac{\partial^{2} h_{\beta}^{\beta}}{\partial t \partial x^{\alpha}} + \frac{1}{2} \Delta h_{0 \alpha},}\end{equation*}
-
 然后，用条件\eqref{eq:106.7}：
 \begin{equation*}\archiveformula{R_{0 \alpha} = \frac{1}{2} \Delta h_{0 \alpha} + \frac{1}{2 c^{3}} \frac{\partial^{2} \varphi}{\partial t \partial x^{\alpha}}.}\tag{106.9}\label{eq:106.9}\end{equation*}
 
@@ -61,37 +55,29 @@
 
 方程\eqref{eq:106.10}的时间分量给出：
 \begin{equation*}\archiveformula{\Delta h_{00} + \frac{4}{c^{4}} \varphi \Delta \varphi - \frac{4}{c^{4}} (\nabla \varphi)^{2} = \frac{8 \pi k}{c^{4}} \sum_{a} m_{a} c^{2} \left(1 + \frac{5 \varphi_{a}}{c^{2}} + \frac{3 v_{a}^{2}}{2 c^{2}}\right) \delta(\pmb {r} - \pmb {r}_{a});}\end{equation*}
-
 用恒等式
 \begin{equation*}\archiveformula{4 (\nabla \varphi)^{2} = 2 \Delta (\varphi^{2}) - 4 \varphi \Delta \varphi}\end{equation*}
 和牛顿势的方程
 \begin{equation*}\archiveformula{\Delta \varphi = 4 \pi k \sum_{a} m_{a} \delta(\boldsymbol{r} - \boldsymbol{r}_{a}),}\tag{106.11}\label{eq:106.11}\end{equation*}
-
 我们重新把这个方程写为形式
 \begin{equation*}\archiveformula{\Delta \left(h_{00} - \frac{2}{c^{4}} \varphi^{2}\right) = \frac{8 \pi k}{c^{2}} \sum_{a} m_{a} \left(1 + \frac{\varphi_{a}^{\prime}}{c^{2}} + \frac{3 v_{a}^{2}}{2 c^{2}}\right) \delta(\pmb {r} - \pmb {r}_{a}).}\tag{106.12}\label{eq:106.12}\end{equation*}
-
 在完成所有的计算后，我们已将\eqref{eq:106.12}右边的 \(\varphi_{a}\) 换为
 \begin{equation*}\archiveformula{\varphi_{a}^{\prime} = - k \sum_{b}^{\prime} \frac{m_{b}}{\left| \boldsymbol{r}_{a} - \boldsymbol{r}_{b} \right|},}\end{equation*}
 即除物体 \(m_{a}\) 外所有物体产生的场在 \(r_{a}\) 点的势. 物体无穷大自势的去除（在我们把物体看做类点的方法中），相应于将它们的质量“重正化”，其结果是，它们获得了自己的真值，计及了物体本身产生的场\footnote{实际上，如果总共只有一个静止物体，方程右边就只有 \((8\pi k / c^2)m_a\delta(\pmb {r} - \pmb{r}_a)\) ，而这个方程就正确地决定了（在二级近似下）该物体产生的场.}.
 
 利用熟悉的关系式\eqref{eq:36.9}：
 \begin{equation*}\archiveformula{\Delta \frac{1}{r} = - 4 \pi \delta(\boldsymbol{r}),}\end{equation*}
-
 % Source PDF p. 391
 可以立刻得到\eqref{eq:106.12}的解. 于是我们有：
 \begin{equation*}\archiveformula{h_{00} = \frac{2 \varphi}{c^{2}} + \frac{2 \varphi^{2}}{c^{4}} - \frac{2 k}{c^{4}} \sum_{a} \frac{m_{a} \varphi_{a}^{\prime}}{| \boldsymbol{r} - \boldsymbol{r}_{a} |} - \frac{3 k}{c^{4}} \sum_{a} \frac{m_{a} v_{a}^{2}}{| \boldsymbol{r} - \boldsymbol{r}_{a} |},}\tag{106.13}\label{eq:106.13}\end{equation*}
-
 方程\eqref{eq:106.10}的混合分量给出：
 \begin{equation*}\archiveformula{\Delta h_{0 \alpha} = - \frac{16 \pi k}{c^{3}} \sum_{a} m_{a} v_{a \alpha} \delta(\boldsymbol{r} - \boldsymbol{r}_{a}) - \frac{1}{c^{3}} \frac{\partial^{2} \varphi}{\partial t \partial x^{\alpha}},}\tag{106.14}\label{eq:106.14}\end{equation*}
-
-这个线性方程的解是①
+这个线性方程的解是\footnote{在稳态情形下，方程\eqref{eq:106.14}右边第二项不存在。在离物体远距离处，它的解通过与方程\eqref{eq:43.4}的解\eqref{eq:44.3}类比，可以立刻写出\begin{equation*}\archiveformula{h_{0 \alpha} = \frac{2 k}{c^{3} r^{2}} (M \times n)_{\alpha}}\end{equation*}（式中 \(M = \int r \times \mu v dV = \Sigma m_{a} r_{a} \times v_{a}\) 是系统的角动量），与公式\eqref{eq:105.19}一致.}
 \begin{equation*}\archiveformula{h_{0 \alpha} = \frac{4 k}{c^{3}} \sum_{a} \frac{m_{a} v_{a \alpha}}{| \pmb {r} - \pmb {r}_{a} |} - \frac{1}{c^{3}} \frac{\partial^{2} f}{\partial t \partial x^{\alpha}},}\end{equation*}
 式中 \(f\) 是如下辅助方程的解
 \begin{equation*}\archiveformula{\Delta f = \varphi = - \sum_{a} \frac{k m_{a}}{| \boldsymbol{r} - \boldsymbol{r}_{a} |}.}\end{equation*}
-
 利用关系 \(\Delta r = 2 / r\) ，我们得到：
 \begin{equation*}\archiveformula{f = - \frac{k}{2} \sum_{a} m_{a} | \boldsymbol{r} - \boldsymbol{r}_{a} |,}\end{equation*}
-
 然后，经过简单的计算，我们得到：
 \begin{equation*}\archiveformula{h_{0 \alpha} = \frac{k}{2 c^{3}} \sum_{a} \frac{m_{a}}{| \boldsymbol{r} - \boldsymbol{r}_{a} |} [ 7 v_{a \alpha} + (\boldsymbol{v}_{a} \cdot \boldsymbol{n}_{a}) n_{a \alpha} ],}\tag{106.15}\label{eq:106.15}\end{equation*}
 式中 \(n_{a}\) 是沿矢量 \(r - r_{a}\) 方向的单位矢量.
@@ -101,11 +87,9 @@
 在其他物体产生并且假设是已知的引力场中，单个物体的拉格朗日函数是
 \begin{equation*}\archiveformula{L_{a} = - m_{a} c \frac{\mathrm{d} s}{\mathrm{d} t} = - m_{a} c^{2} \left(1 + h_{00} + 2 h_{0 \alpha} \frac{v_{a}^{\alpha}}{c} - \frac{v_{a}^{2}}{c^{2}} + h_{\alpha \beta} \frac{v_{a}^{\alpha} v_{a}^{\beta}}{c^{2}}\right)^{1 / 2}.}\end{equation*}
 
-① 在稳态情形下，方程\eqref{eq:106.14}右边第二项不存在。在离物体远距离处，它的解通过与方程\eqref{eq:43.4}的解\eqref{eq:44.3}类比，可以立刻写出
-\begin{equation*}\archiveformula{h_{0 \alpha} = \frac{2 k}{c^{3} r^{2}} (M \times n)_{\alpha}}\end{equation*}
-
-（式中 \(M = \int r \times \mu v dV = \Sigma m_{a} r_{a} \times v_{a}\) 是系统的角动量），与公式\eqref{eq:105.19}一致.
-
+% 原注已归入引用处。
+% 原注已归入引用处。
+% 原注已归入引用处。
 % Source PDF p. 392
 展开平方根并略去不重要的常数项 \(-m_{a}c^{2}\) ，我们按所需精度将这个表达式重新写为
 \begin{equation*}\archiveformula{L_{a} = \frac{m_{a} v_{a}^{2}}{2} + \frac{m_{a} v_{a}^{4}}{8 c^{2}} - m_{a} c^{2} \left(\frac{h_{00}}{2} + h_{0 \alpha} \frac{v_{a}^{\alpha}}{c} + \frac{1}{2 c^{2}} h_{\alpha \beta} v_{a}^{\alpha} v_{a}^{\beta} - \frac{h_{00}^{2}}{8} + \frac{h_{00}}{4 c^{2}} v_{a}^{2}\right).}\tag{106.16}\label{eq:106.16}\end{equation*}
@@ -113,9 +97,8 @@
 
 进一步的计算过程如下. 系统的总拉格朗日函数 \(L\) 当然不等于个别物体拉格朗日函数 \(L_{a}\) 之和, 但应当这样来构造, 在其他物体运动已知的情形下, 使它得出作用于每个物体上力 \(\pmb{f}_{a}\) 的正确值. 为此目的, 我们通过微分拉格朗日函数 \(L_{a}\) 来计算力 \(\pmb{f}_{a}\):
 \begin{equation*}\archiveformula{\boldsymbol{f}_{a} = \left(\frac{\partial L_{a}}{\partial \boldsymbol{r}}\right)_{\boldsymbol{r} = \boldsymbol{r}_{a}}}\end{equation*}
-
 （微分是对 \(h_{ik}\) 表达式中“场点”的巡行坐标 \(\pmb{r}\) 进行的）. 然后构造总拉格朗日函数 \(L\) 就容易了，由此通过求偏导数 \(\partial L / \partial r_a\) 就得到所有的力 \(\pmb{f}_a\).
 
-略去简单的中间计算，我们直接给出拉格朗日函数的最后结果 ① ：
+略去简单的中间计算，我们直接给出拉格朗日函数的最后结果 \footnote{相应于这个拉格朗日函数的运动方程首先是由 A. Einstein, L. Infeld, B. Hoffmann (1938) 和 A. Eddington, G. Clark (1938) 得到的.} ：
 \begin{equation*}\archiveformula{\begin{array}{l} L = \sum_{a} \frac{m_{a} v_{a}^{2}}{2} + \sum_{a} \sum_{b}^{\prime} \frac{3 k m_{a} m_{b} v_{a}^{2}}{2 c^{2} r_{a b}} + \sum_{a} \frac{m_{a} v_{a}^{4}}{8 c^{2}} + \sum_{a} \sum_{b}^{\prime} \frac{k m_{a} m_{b}}{2 r_{a b}} - \\ - \sum_{a} \sum_{b}^{\prime} \frac{k m_{a} m_{b}}{4 c^{2} r_{a b}} [ 7 (\boldsymbol{v}_{a} \cdot \boldsymbol{v}_{b}) + (\boldsymbol{v}_{a} \cdot \boldsymbol{n}_{a b}) (\boldsymbol{v}_{b} \cdot \boldsymbol{n}_{a b}) ] \\ - \sum_{a} \sum_{b}^{\prime} \sum_{c}^{\prime} \frac{k^{2} m_{a} m_{b} m_{c}}{2 c^{2} r_{a b} r_{a c}}, \end{array}}\tag{106.17}\label{eq:106.17}\end{equation*}
 式中 \(r_{ab} = |\pmb{r}_a - \pmb{r}_b|\), \(\pmb{n}_{ab}\) 是沿方向 \(\pmb{r}_a - \pmb{r}_b\) 的单位矢量, 求和符号上带撇的意思是应当去掉 \(b = a\) 或 \(c = a\) 的项.

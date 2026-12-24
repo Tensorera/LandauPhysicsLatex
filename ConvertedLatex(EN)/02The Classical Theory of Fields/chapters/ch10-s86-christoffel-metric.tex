@@ -1,17 +1,14 @@
 \setcounter{section}{85}\section{The relation of the Christoffel symbols to the metric tensor}\label{sec:86}
 
 % Source PDF p. 253
-Let us show that the covariant derivative of the metric tensor \(g_{ik}\) is zero. To do this we note that the relation
+The parallel transport used here preserves the metric inner product. Vector–covector identification by the metric therefore commutes with this transport. In particular
 \begin{equation*}\archiveformula{D A_{i} = g_{i k} D A^{k}}\end{equation*}
 is valid for the vector \(DA_{i}\), as for any vector. On the other hand, \(A_{i} = g_{ik}A^{k}\), so that
 \begin{equation*}\archiveformula{D A_{i} = D (g_{i k} A^{k}) = g_{i k} D A^{k} + A^{k} D g_{i k}.}\end{equation*}
-
 Comparing with \(DA_{i}=g_{ik}DA^{k}\), and remembering that the vector \(A^{k}\) is arbitrary,
 \begin{equation*}\archiveformula{D g_{i k} = 0.}\end{equation*}
-
 Therefore the covariant derivative
 \begin{equation*}\archiveformula{g_{i k; l} = 0.}\tag{86.1}\label{eq:86.1}\end{equation*}
-
 Thus \(g_{ik}\) may be considered as a constant during covariant differentiation.
 
 The equation \(g_{ik;l}=0\) can be used to express the Christoffel symbols \(\Gamma_{kl}^{i}\) in terms of the metric tensor \(g_{ik}\). To do this we write in accordance with the general definition \eqref{eq:85.14}:
@@ -19,26 +16,21 @@ The equation \(g_{ik;l}=0\) can be used to express the Christoffel symbols \(\Ga
 
 Thus the derivatives of \(g_{ik}\) are expressed in terms of the Christoffel symbols.\footnote{Choosing a locally-geodesic system of coordinates therefore means that at the given point all the first derivatives of the components of the metric tensor vanish.} We write the values of the derivatives of \(g_{ik}\), permuting the indices i, k, l:
 \begin{equation*}\archiveformula{\begin{array}{l} \frac{\partial g_{i k}}{\partial x^{l}} = \Gamma_{k, i l} + \Gamma_{i, k l}, \\ \frac{\partial g_{l i}}{\partial x^{k}} = \Gamma_{i, k l} + \Gamma_{l, i k}, \\ - \frac{\partial g_{k l}}{\partial x^{i}} = - \Gamma_{l, k i} - \Gamma_{k, l i}. \end{array}}\end{equation*}
-
 Taking half the sum of these equations, we find (remembering that \(\Gamma_{i,kl} = \Gamma_{i,lk}\) )
 \begin{equation*}\archiveformula{\Gamma_{i, k l} = \frac{1}{2} \left(\frac{\partial g_{i k}}{\partial x^{l}} + \frac{\partial g_{i l}}{\partial x^{k}} - \frac{\partial g_{k l}}{\partial x^{i}}\right).}\tag{86.2}\label{eq:86.2}\end{equation*}
-
 From this we have for the symbols \(\Gamma_{kl}^{i} = g^{im}\Gamma_{m,kl}\),
 \begin{equation*}\archiveformula{\Gamma_{k l}^{i} = \frac{1}{2} g^{i m} \left(\frac{\partial g_{m k}}{\partial x^{l}} + \frac{\partial g_{m l}}{\partial x^{k}} - \frac{\partial g_{k l}}{\partial x^{m}}\right).}\tag{86.3}\label{eq:86.3}\end{equation*}
 
 These formulas give the required expressions for the Christoffel symbols in terms of the metric tensor.
 
-We now derive an expression for the contracted Christoffel symbol \(\Gamma_{ki}^{i}\) which will be important later on. To do this we calculate the differential dg of the determinant g made up from the components of the tensor \(g_{ik}\); dg can be obtained by taking the differential of each component of the tensor \(g_{ik}\) and multiplying it by its coefficient in the determinant, i.e. by the corresponding minor. On the other hand, the components of the tensor \(g^{ik}\) reciprocal to \(g_{ik}\) are equal to the minors of the determinant of the \(g_{ik}\), divided by the determinant.
-
+We now derive an expression for the contracted Christoffel symbol \(\Gamma_{ki}^{i}\) which will be important later on. To do this we calculate the differential dg of the determinant g made up from the components of the tensor \(g_{ik}\); dg can be obtained by taking the differential of each component of the tensor \(g_{ik}\) and multiplying it by its coefficient in the determinant, that is, by the corresponding cofactor. On the other hand, the components of the tensor \(g^{ik}\) reciprocal to \(g_{ik}\) are given by the transposed cofactor matrix divided by the determinant. Here the matrix is symmetric.
 % Source PDF p. 254
-Therefore the minors of the determinant g are equal to \(gg^{ik}\). Thus,
+The cofactors of the metric matrix are therefore \(gg^{ik}\). Thus,
 \begin{equation*}\archiveformula{d g = g g^{i k} d g_{i k} = - g g_{i k} d g^{i k}}\tag{86.4}\label{eq:86.4}\end{equation*}
-
 (since \(g_{ik}g^{ik} = \delta_i^i = 4\), \(g^{ik}dg_{ik} = -g_{ik}dg^{ik}\) ).
 
 From \eqref{eq:86.3}, we have
 \begin{equation*}\archiveformula{\Gamma_{k i}^{i} = \frac{1}{2} g^{i m} \left(\frac{\partial g_{m k}}{\partial x^{i}} + \frac{\partial g_{m i}}{\partial x^{k}} - \frac{\partial g_{k i}}{\partial x^{m}}\right).}\end{equation*}
-
 Changing the positions of the indices \(m\) and \(i\) in the third and first terms in parentheses, we see that these two terms cancel each other, so that
 \begin{equation*}\archiveformula{\Gamma_{k i}^{i} = \frac{1}{2} g^{i m} \frac{\partial g_{i m}}{\partial x^{k}},}\end{equation*}
 or, according to \eqref{eq:86.4},
@@ -46,13 +38,11 @@ or, according to \eqref{eq:86.4},
 
 It is useful to note also the expression for the quantity \(g^{kl}\Gamma_{kl}^{i}\); we have
 \begin{equation*}\archiveformula{g^{k l} \Gamma_{k l}^{i} = \frac{1}{2} g^{k l} g^{i m} \left(\frac{\partial g_{m k}}{\partial x^{l}} + \frac{\partial g_{l m}}{\partial x^{k}} - \frac{\partial g_{k l}}{\partial x^{m}}\right) = g^{k l} g^{i m} \left(\frac{\partial g_{m k}}{\partial x^{l}} - \frac{1}{2} \frac{\partial g_{k l}}{\partial x^{m}}\right).}\end{equation*}
-
 With the help of \eqref{eq:86.4} this can be transformed to
 \begin{equation*}\archiveformula{g^{k l} \Gamma_{k l}^{i} = - \frac{1}{\sqrt{- g}} \frac{\partial(\sqrt{- g} g^{i k})}{\partial x^{k}}.}\tag{86.6}\label{eq:86.6}\end{equation*}
 
 For various calculations it is important to remember that the derivatives of the contravariant tensor \(g^{ik}\) are related to the derivatives of \(g_{ik}\) by the relations
 \begin{equation*}\archiveformula{g_{i l} \frac{\partial g^{l k}}{\partial x^{m}} = - g^{l k} \frac{\partial g_{i l}}{\partial x^{m}}}\tag{86.7}\label{eq:86.7}\end{equation*}
-
 (which are obtained by differentiating the equality \(g_{il}g^{lk} = \delta_{i}^{k}\) ). Finally we point out that the derivatives of \(g^{ik}\) can also be expressed in terms of the quantities \(\Gamma_{kl}^{i}\). Namely, from the identity \(g^{ik}_{;l} = 0\) it follows directly that
 \begin{equation*}\archiveformula{\frac{\partial g^{i k}}{\partial x^{l}} = - \Gamma_{m l}^{i} g^{m k} - \Gamma_{m l}^{k} g^{i m}.}\tag{86.8}\label{eq:86.8}\end{equation*}
 
@@ -63,30 +53,26 @@ or, finally,
 
 We can derive an analogous expression for the divergence of an antisymmetric tensor \(A^{ik}\). From \eqref{eq:85.12}, we have
 \begin{equation*}\archiveformula{A_{; k}^{i k} = \frac{\partial A^{i k}}{\partial x^{k}} + \Gamma_{m k}^{i} A^{m k} + \Gamma_{m k}^{k} A^{i m}.}\end{equation*}
-
 % Source PDF p. 255
 But, since \(A^{mk} = -A^{km}\),
 \begin{equation*}\archiveformula{\Gamma_{m k}^{i} A^{m k} = - \Gamma_{k m}^{i} A^{k m} = 0.}\end{equation*}
-
 Substituting the expression \eqref{eq:86.5} for \(\Gamma_{mk}^{k}\), we obtain
 \begin{equation*}\archiveformula{A_{; k}^{i k} = \frac{1}{\sqrt{- g}} \frac{\partial(\sqrt{- g} A^{i k})}{\partial x^{k}}.}\tag{86.10}\label{eq:86.10}\end{equation*}
 
 Now suppose \(A_{ik}\) is a symmetric tensor; we calculate the expression \(A_{i;k}^{k}\) for its mixed components. We have
 \begin{equation*}\archiveformula{A_{i; k}^{k} = \frac{\partial A_{i}^{k}}{\partial x^{k}} + \Gamma_{l k}^{k} A_{i}^{l} - \Gamma_{i k}^{l} A_{l}^{k} = \frac{1}{\sqrt{- g}} \frac{\partial(A_{i}^{k} \sqrt{- g})}{\partial x^{k}} - \Gamma_{k i}^{l} A_{l}^{k}.}\end{equation*}
-
 The last term here is equal to
 \begin{equation*}\archiveformula{- \frac{1}{2} \left(\frac{\partial g_{i l}}{\partial x^{k}} + \frac{\partial g_{k l}}{\partial x^{i}} - \frac{\partial g_{i k}}{\partial x^{l}}\right) A^{k l}.}\end{equation*}
-
 Because of the symmetry of the tensor \(A^{kl}\), two of the terms in parentheses cancel each other, leaving
 \begin{equation*}\archiveformula{A_{i; k}^{k} = \frac{1}{\sqrt{- g}} \frac{\partial(\sqrt{- g} A_{i}^{k})}{\partial x^{k}} - \frac{1}{2} \frac{\partial g_{k l}}{\partial x^{i}} A^{k l}.}\tag{86.11}\label{eq:86.11}\end{equation*}
 
 In cartesian coordinates, \(\partial A_{i} / \partial x^{k} - \partial A_{k} / \partial x^{i}\) is an antisymmetric tensor. In curvilinear coordinates this tensor is \(A_{i;k} - A_{k;i}\). However, with the help of the expression for \(A_{i;k}\) and since \(\Gamma_{kl}^{i} = \Gamma_{lk}^{i}\), we have
 \begin{equation*}\archiveformula{A_{i; k} - A_{k; i} = \frac{\partial A_{i}}{\partial x^{k}} - \frac{\partial A_{k}}{\partial x^{i}}.}\tag{86.12}\label{eq:86.12}\end{equation*}
 
-Finally, we transform to curvilinear coordinates the sum \(\partial^2\phi/\partial x_i\partial x^i\) of the second derivatives of a scalar \(\phi\). It is clear that in curvilinear coordinates this sum goes over into \(\phi_{;i}^{i}\). But \(\phi_{;i}=\partial\phi/\partial x^{i}\), since covariant differentiation of a scalar reduces to ordinary differentiation. Raising the index \(i\), we have
+Finally, we transform to curvilinear coordinates the sum \(\partial^2\phi/\partial x_i\partial x^i\) of the second derivatives of a scalar \(\phi\). It is clear that in curvilinear coordinates this sum goes over into \(\nabla_i\nabla^i\phi\). But \(\phi_{;i}=\partial\phi/\partial x^{i}\), since covariant differentiation of a scalar reduces to ordinary differentiation. Raising the index \(i\), we have
 \begin{equation*}\archiveformula{\phi^{; i} = g^{i k} \frac{\partial \phi}{\partial x^{k}},}\end{equation*}
 and using formula \eqref{eq:86.9}, we find
-\begin{equation*}\archiveformula{\phi_{; i}^{; i} = \frac{1}{\sqrt{- g}} \frac{\partial}{\partial x^{i}} \left(\sqrt{- g} g^{i k} \frac{\partial \phi}{\partial x^{k}}\right).}\tag{86.13}\label{eq:86.13}\end{equation*}
+\begin{equation*}\archiveformula{\nabla_i\nabla^i\phi= \frac{1}{\sqrt{- g}} \frac{\partial}{\partial x^{i}} \left(\sqrt{- g} g^{i k} \frac{\partial \phi}{\partial x^{k}}\right).}\tag{86.13}\label{eq:86.13}\end{equation*}
 
 It is important to note that Gauss' theorem \eqref{eq:83.17} for the transformation of the integral of a vector over a hypersurface into an integral over a four-volume can, in view of \eqref{eq:86.9}, be written as
 \begin{equation*}\archiveformula{\oint A^{i} \sqrt{- g} d S_{i} = \int A_{; i}^{i} \sqrt{- g} d \Omega .}\tag{86.14}\label{eq:86.14}\end{equation*}

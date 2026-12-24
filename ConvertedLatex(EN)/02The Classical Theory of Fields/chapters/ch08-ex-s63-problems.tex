@@ -1,18 +1,14 @@
 \archiveproblems{Problem}
 
 % Source PDF p. 175
-Derive the Lienard–Wiechert potentials by integrating (62.9–10).
+Derive the Lienard–Wiechert potentials by integrating \eqref{eq:62.9} and \eqref{eq:62.10}.
 
-\noindent \textbf{Solution:} We write formula \eqref{eq:62.8} in the form:
-\begin{equation*}\archiveformula{\phi (\mathbf{r}, t) = \int \int \frac{\varrho (\mathbf{r}^{\prime} , t)}{| \mathbf{r} - \mathbf{r}^{\prime} |} \delta \left(\tau - t + \frac{1}{c} | \mathbf{r} - \mathbf{r}^{\prime} |\right) d \tau d V^{\prime}}\end{equation*}
-
+\noindent \textbf{Solution:} For the retarded part of \eqref{eq:62.8} we write
+\begin{equation*}\archiveformula{\phi (\mathbf{r}, t) = \int \int \frac{\varrho(\mathbf r^{\prime},\tau)}{| \mathbf{r} - \mathbf{r}^{\prime} |} \delta \left(\tau - t + \frac{1}{c} | \mathbf{r} - \mathbf{r}^{\prime} |\right) d \tau d V^{\prime}}\end{equation*}
 (and similarly for \(\mathbf{A}(\mathbf{r},t)\) ), introducing the additional delta function and thus eliminating the implicit arguments in the function \(\varrho\). For a point charge, moving in a trajectory \(\mathbf{r} = \mathbf{r}_0(t)\), we have:
 \begin{equation*}\archiveformula{\varrho (\mathbf{r}^{\prime}, \tau) = e \delta[ \mathbf{r}^{\prime} - \mathbf{r}_{0} (\tau) ].}\end{equation*}
-
 Substituting this expression and integrating over \(dV'\), we get:
 \begin{equation*}\archiveformula{\phi (\mathbf{r}, t) = e \int \frac{d \tau}{| \mathbf{r} - \mathbf{r}_{0} (\tau) |} \delta \left[ \tau - t + \frac{1}{c} | \mathbf{r} - \mathbf{r}_{0} (\tau) | \right].}\end{equation*}
-
 The \(\tau\) integration is done using the formula
-\begin{equation*}\archiveformula{\delta[ F (\tau) ] = \frac{\delta(\tau - t^{\prime})}{F^{\prime} (t^{\prime})}}\end{equation*}
-
-[where \(t'\) is the root of \(F(t') = 0\) ], and gives formula \eqref{eq:63.5}.
+\begin{equation*}\archiveformula{\delta[ F (\tau) ] = \frac{\delta(\tau - t^{\prime})}{\lvert F^{\prime}(t^{\prime})\rvert}}\end{equation*}
+where \(t^{\prime}\) is the root of \(F(t^{\prime})=0\) and \(F^{\prime}(t^{\prime})=1-\mathbf n\cdot\mathbf v/c>0\). This gives \eqref{eq:63.5}; the vector-potential integral inserts \(\mathbf v/c\) at the same retarded time.

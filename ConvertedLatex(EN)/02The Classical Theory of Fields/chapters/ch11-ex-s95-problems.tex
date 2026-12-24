@@ -3,36 +3,31 @@
 % Source PDF p. 289
 Write the equations for a constant gravitational field, expressing all the operations of differentiation with respect to the space coordinates as covariant derivatives in a space with the metric \(\gamma_{\alpha \beta}\) \eqref{eq:84.7}.
 
-\noindent \textbf{Solution:} We introduce the notation \(g_{00} = h\), \(g_{0\alpha} = -hg_{\alpha}\) \eqref{eq:88.11} and the three-dimensional velocity \(v^{\alpha}\) (89.10). In the following all operations of raising and lowering indices and of covariant differentiation are carried out in the three-dimensional space with the metric \(\gamma_{\alpha \beta}\), on the three-dimensional vectors \(g_{\alpha}, v^{\alpha}\) and the three-dimensional scalar \(h\).
+\noindent \textbf{Solution:} We introduce the notation \(g_{00} = h\), \(g_{0\alpha} = -hg_{\alpha}\) \eqref{eq:88.11} and the three-dimensional velocity \(v^\alpha\) from \eqref{eq:88.10}. In the following all operations of raising and lowering indices and of covariant differentiation are carried out in the three-dimensional space with the metric \(\gamma_{\alpha \beta}\), on the three-dimensional vectors \(g_{\alpha}, v^{\alpha}\) and the three-dimensional scalar \(h\).
 
 The desired equations must be invariant with respect to the transformation
-\begin{equation*}\archiveformula{x^{\alpha} \rightarrow x^{\alpha}, \quad x^{0} \rightarrow x^{0} + f (x^{\alpha}),}\tag{1}\end{equation*}
-which does not change the stationary character of the field. But under such a transformation, as is easily shown (see the footnote on p. 247), \(g_{\alpha} \to g_{\alpha} - \partial f / \partial x^{\alpha}\), while the scalar \(h\) and the tensor \(\gamma_{\alpha \beta} = -g_{\alpha \beta} + hg_{\alpha}g_{\beta}\) are unchanged. It is therefore clear that the required equations, when expressed in terms of \(\gamma_{\alpha \beta}\), \(h\) and \(g_{\alpha}\), can contain \(g_{\alpha}\) only in the form of combinations of derivatives that constitute a three-dimensional antisymmetric tensor:
+\begin{equation*}\archiveformula{x^{\prime\alpha}=x^\alpha,\qquad x^{\prime0}=x^0-f(x^\alpha),}\tag{1}\end{equation*}
+which does not change the stationary character of the field. But under this transformation (see \hyperref[sec:88]{§~88}, printed p. 247), \(g_{\alpha} \to g_{\alpha} - \partial f / \partial x^{\alpha}\), while the scalar \(h\) and the tensor \(\gamma_{\alpha \beta} = -g_{\alpha \beta} + hg_{\alpha}g_{\beta}\) are unchanged. It is therefore clear that the required equations, when expressed in terms of \(\gamma_{\alpha \beta}\), \(h\) and \(g_{\alpha}\), can contain \(g_{\alpha}\) only in the form of combinations of derivatives that constitute a three-dimensional antisymmetric tensor:
 \begin{equation*}\archiveformula{f_{\alpha \beta} = g_{\beta ; \alpha} - g_{\alpha ; \beta} = \frac{\partial g_{\beta}}{\partial x^{\alpha}} - \frac{\partial g_{\alpha}}{\partial x^{\beta}},}\tag{2}\end{equation*}
-which is invariant under such transformations. Taking this fact into account, we can drastically simplify the computations by setting (after computing all the derivatives appearing in \(R_{ik}\) ) \(g_{\alpha}=0\) and \(g_{\alpha;\beta}+g_{\beta;\alpha}=0.\dagger\)
+which is invariant under such transformations. Taking this fact into account, we can drastically simplify the computations by setting (after computing all the derivatives appearing in \(R_{ik}\) ) \(g_\alpha=0\) and \(g_{\alpha;\beta}+g_{\beta;\alpha}=0\) at the point of evaluation.\footnote{The transformation of time origin changes some coordinate components of \(R_{ik}\). The combinations \(R_{00}/h\), \(R_0{}^\alpha/\sqrt h\) and \(R^{\alpha\beta}\) in (3)–(5) are invariant under this change and can be evaluated in the stated local gauge.}
 
-The Christoffel symbols are:
+Write \(f_\beta{}^\alpha=\gamma^{\alpha\delta}f_{\beta\delta}\). The needed Christoffel symbols are
 \begin{equation*}\archiveformula{\Gamma_{00}^{0} = \frac{1}{2} g^{\alpha} h_{; \alpha},}\end{equation*}
 \begin{equation*}\archiveformula{\Gamma_{00}^{\alpha} = \frac{1}{2} h^{; \alpha},}\end{equation*}
-\begin{equation*}\archiveformula{\Gamma_{\alpha 0}^{0} = \frac{h}{2 h} h_{; \alpha} + \frac{h}{2} g^{\beta} f_{\alpha \beta} + \dots ,}\end{equation*}
+\begin{equation*}\archiveformula{\Gamma^0_{\alpha0}=\frac{h_{;\alpha}}{2h} + \frac{h}{2} g^{\beta} f_{\alpha \beta} + \dots ,}\end{equation*}
 \begin{equation*}\archiveformula{\Gamma_{0 \beta}^{\alpha} = \frac{h}{2} f_{\beta}^{\alpha} - \frac{1}{2} g_{\beta} h^{; \alpha},}\end{equation*}
-\begin{equation*}\archiveformula{\Gamma_{\alpha \beta}^{0} = - \frac{1}{2} \left(\frac{\partial g_{\alpha}}{\partial x^{\beta}} + \frac{\partial g_{\beta}}{\partial x^{\alpha}}\right) - \frac{1}{2 h} (g_{\alpha} h_{; \beta} - g_{\beta} h_{; \alpha}) + g_{\gamma} \lambda_{\alpha \beta}^{\gamma} + \dots ,}\end{equation*}
+\begin{equation*}\archiveformula{\Gamma_{\alpha \beta}^{0} = - \frac{1}{2} \left(\frac{\partial g_{\alpha}}{\partial x^{\beta}} + \frac{\partial g_{\beta}}{\partial x^{\alpha}}\right) - \frac{1}{2 h} (g_\alpha h_{;\beta}+g_\beta h_{;\alpha}) + g_{\gamma} \lambda_{\alpha \beta}^{\gamma} + \dots ,}\end{equation*}
 \begin{equation*}\archiveformula{\Gamma_{\beta \gamma}^{\alpha} = \lambda_{\beta \gamma}^{\alpha} - \frac{h}{2} (g_{\beta} f_{\gamma}^{\alpha} + g_{\gamma} f_{\beta}^{\alpha}) + \dots .}\end{equation*}
-
-The terms omitted (indicated by the dots) are quadratic in the components of \(g_{\alpha}\); these terms do drop out when we set \(g_{\alpha}=0\) after performing the differentiations in \(R_{ik}\) \eqref{eq:92.10}. In the calculations one uses formulas \eqref{eq:84.9}, (84.12–13); the \(\lambda_{\beta\gamma}^{\alpha}\) are three-dimensional Christoffel symbols constructed from the metric \(\gamma_{\alpha\beta}\).
-
-\archivenote{† To avoid any misunderstanding we emphasize that this simplified method for making the computations, which gives the correct field equations, would not be applicable to the calculation of arbitrary components of the \(R_{tk}\) itself, since they are not invariant under the transformation (1). In equations (3)–(5) on the left are given those components of the Ricci tensor which are actually equal to the expressions given. These components are invariant under (1).}
-
-\archivenote{C.T.F.}
+The terms omitted (indicated by the dots) are quadratic in the components of \(g_{\alpha}\); these terms do drop out when we set \(g_{\alpha}=0\) after performing the differentiations in \(R_{ik}\) \eqref{eq:92.10}. In the calculations one uses formulas \eqref{eq:84.9}, \eqref{eq:84.12} and \eqref{eq:84.13}; the \(\lambda_{\beta\gamma}^{\alpha}\) are three-dimensional Christoffel symbols constructed from the metric \(\gamma_{\alpha\beta}\).
+% The locally evaluated projections are identified in the footnote.
+% The printing signature is outside the text.
 
 % Source PDF p. 290
 The tensor \(T_{ik}\) is calculated using formula \eqref{eq:94.9} with the \(u^i\) from \eqref{eq:88.14} (where again we set \(g_{\alpha} = 0\) ).
 
 As a result of the calculations, we obtain the following equations from \eqref{eq:95.8}:
-\begin{equation*}\archiveformula{\frac{1}{h} R_{00} = \frac{1}{\sqrt{h}} (\sqrt{h})_{; \alpha}^{; \alpha} + \frac{h}{4} f_{\alpha \beta} f^{\alpha \beta} = \frac{8 \pi k}{c^{4}} \left(\frac{\varepsilon + p}{1 - \frac{v^{2}}{c^{2}}} - \frac{\varepsilon - p}{2}\right),}\tag{3}\end{equation*}
-\begin{equation*}\archiveformula{\frac{1}{\sqrt{h}} R_{0}^{\alpha} = - \frac{\sqrt{h}}{2} f^{\alpha \beta};_{\beta} - \frac{3}{2} f^{\alpha \beta} (\sqrt{h});_{\beta} = \frac{8 \pi k}{c^{4}} \frac{p + \varepsilon}{1 - \frac{v^{2}}{c^{2}}} \frac{v^{\alpha}}{c},}\tag{4}\end{equation*}
-\begin{equation*}\archiveformula{R^{\alpha \beta} = P^{\alpha \beta} + \frac{h}{2} f^{\alpha \gamma} f_{\gamma}^{\beta} - \frac{1}{\sqrt{h}} (\sqrt{h})^{: \alpha ; \beta} = \frac{8 \pi k}{c^{4}} \left[ \frac{(p + \varepsilon) v^{\alpha} v^{\beta}}{c^{2} \left(1 - \frac{v^{2}}{c^{2}}\right)} + \frac{\varepsilon - p}{2} \gamma^{\alpha \beta} \right].}\tag{5}\end{equation*}
-
-Here \(P^{\alpha\beta}\) is a three-dimensional tensor constructed from the \(\gamma_{\alpha\beta}\) in the same way as \(R^{ik}\) is constructed from the \(g_{ik}.\dagger\)
-
-\archivenote{† The Einstein equations can also be written in an analogous way for the general case of a time-dependent metric. In addition to space derivatives they will also contain time derivatives of the quantities \(\gamma_{\alpha\beta}\), \(g_{\alpha}\), and h. See A. L. Zel'manov, Doklady Acad. Sci., U.S.S.R. 107, 815 (1956).}
+\begin{equation*}\archiveformula{\frac{1}{h} R_{00} = \frac{1}{\sqrt{h}} \nabla_\alpha\nabla^\alpha\sqrt h + \frac{h}{4} f_{\alpha \beta} f^{\alpha \beta} = \frac{8 \pi k}{c^{4}} \left(\frac{\varepsilon + p}{1 - \frac{v^{2}}{c^{2}}} - \frac{\varepsilon - p}{2}\right),}\tag{3}\end{equation*}
+\begin{equation*}\archiveformula{\frac{1}{\sqrt{h}} R_{0}^{\alpha} = - \frac{\sqrt{h}}{2} \nabla_\beta f^{\alpha\beta} - \frac{3}{2} f^{\alpha\beta}\nabla_\beta\sqrt h = \frac{8 \pi k}{c^{4}} \frac{p + \varepsilon}{1 - \frac{v^{2}}{c^{2}}} \frac{v^{\alpha}}{c},}\tag{4}\end{equation*}
+\begin{equation*}\archiveformula{R^{\alpha \beta} = P^{\alpha \beta} + \frac{h}{2} \gamma_{\gamma\delta}f^{\alpha\gamma}f^{\beta\delta} - \frac{1}{\sqrt{h}} \nabla^\alpha\nabla^\beta\sqrt h = \frac{8 \pi k}{c^{4}} \left[ \frac{(p + \varepsilon) v^{\alpha} v^{\beta}}{c^{2} \left(1 - \frac{v^{2}}{c^{2}}\right)} + \frac{\varepsilon - p}{2} \gamma^{\alpha \beta} \right].}\tag{5}\end{equation*}
+Here \(P^{\alpha\beta}\) is a three-dimensional tensor constructed from the \(\gamma_{\alpha\beta}\) in the same way as \(R^{ik}\) is constructed from the \(g_{ik}\).\footnote{For a time-dependent metric the corresponding decomposition also contains time derivatives of \(\gamma_{\alpha\beta}\), \(g_\alpha\) and \(h\). See A. L. Zel’manov, \emph{Doklady Acad. Sci., U.S.S.R.} 107, 815 (1956).}
+% The time-dependent generalization is cited at the original callout.

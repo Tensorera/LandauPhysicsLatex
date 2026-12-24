@@ -1,43 +1,37 @@
 \setcounter{section}{33}\section{The virial theorem}\label{sec:34}
 
 % Source PDF p. 96
-Since the sum of the diagonal terms of the energy-momentum tensor of the electromagnetic field is equal to zero, the sum \(T_{i}^{i}\) for any system of interacting particles reduces to the trace of the energy-momentum tensor for the particles alone. Using \eqref{eq:33.5}, we therefore have:
+Since the electromagnetic tensor is traceless, \(T_i{}^i\) for particles interacting electromagnetically is the trace of the particle contribution alone. Using \eqref{eq:33.5}, we therefore have:
 \begin{equation*}\archiveformula{T_{i}^{i} = T_{i}^{(p) i} = \mu c u_{i} u^{i} \frac{d s}{d t} = \mu c \frac{d s}{d t} = \mu c^{2} \sqrt{1 - \frac{v^{2}}{c^{2}}}.}\end{equation*}
-
 Let us rewrite this result, shifting to a summation over the particles, i.e. writing \(\mu\) as the sum \eqref{eq:33.4}. We then get finally:
 \begin{equation*}\archiveformula{T_{i}^{i} = \sum_{a} m_{a} c^{2} \sqrt{1 - \frac{v_{a}^{2}}{c^{2}}} \delta(\mathbf{r} - \mathbf{r}_{a}).}\tag{34.1}\label{eq:34.1}\end{equation*}
 
-We note that, according to this formula, we have for every system:
+We note that, according to this formula, we have for this class of systems
 \begin{equation*}\archiveformula{T_{i}^{i} \geqslant 0,}\tag{34.2}\label{eq:34.2}\end{equation*}
-where the equality sign holds only for the electromagnetic field without charges.
+with strict positivity where massive particles are present and zero trace for the electromagnetic field alone.
 
-Let us consider a closed system of charged particles carrying out a finite motion, in which all the quantities (coordinates, momenta) characterizing the system vary over finite ranges.\footnote{Here we also assume that the electromagnetic field of the system also vanishes at infinity. This means that, if there is a radiation of electromagnetic waves by the system, it is assumed that special “reflecting walls” prevent these waves from going off to infinity.}
+Let us consider a closed system of charged particles carrying out a finite motion, in which all the quantities (coordinates, momenta) characterizing the system vary over finite ranges.\footnote{The field must decay so that the boundary flux and stress terms in this argument vanish. If reflecting walls are used to confine radiation, their energy and stress must be included in the tensor of the closed system.}
 
 We average the equation
 \begin{equation*}\archiveformula{\frac{1}{c} \frac{\partial T^{\alpha 0}}{\partial t} + \frac{\partial T^{\alpha \beta}}{\partial x^{\beta}} = 0}\end{equation*}
-
-[see \eqref{eq:32.11}] with respect to the time. The average of the derivative \(\partial T^{\alpha0}/\partial t\), like the average of the derivative of any bounded quantity, is zero. ‡ Therefore we get
-\begin{equation*}\archiveformula{\frac{\partial}{\partial x^{\beta}} \overline{{{T_{\alpha}^{\beta}}}} = 0.}\end{equation*}
-
+[see \eqref{eq:32.11}] with respect to the time. The average of the derivative \(\partial T^{\alpha0}/\partial t\), like the average of the derivative of any bounded quantity, is zero.\footnote{For a bounded function \(f\), the time average of its derivative is \(\overline{\mathrm{d}f/\mathrm{d}t}=[f(T)-f(0)]/T\) over \([0,T]\). The numerator remains bounded, so this average tends to zero as \(T\to\infty\).} Therefore we get
+\begin{equation*}\archiveformula{\frac{\partial}{\partial x^{\beta}} \overline{T_\alpha{}^\beta} = 0.}\end{equation*}
 We multiply this equation by \(x^{\alpha}\) and integrate over all space. We transform the integral by Gauss' theorem, keeping in mind that at infinity \(T_{\alpha}^{\beta}=0\), and so the surface integral vanishes:
-\begin{equation*}\archiveformula{\int x^{\alpha} \frac{\overline{{{\partial T_{\alpha}^{\beta}}}}}{\partial x^{\beta}} d V = - \int \frac{\partial x^{\alpha}}{\partial x^{\beta}} \overline{{{T_{\alpha}^{\beta}}}} d V = - \int \delta_{\beta}^{\alpha} \overline{{{T_{\alpha}^{\beta}}}} d V = 0,}\end{equation*}
+\begin{equation*}\archiveformula{\int x^{\alpha} \frac{\partial\overline{T_\alpha{}^\beta}}{\partial x^{\beta}} d V = - \int \frac{\partial x^{\alpha}}{\partial x^{\beta}} \overline{T_\alpha{}^\beta} d V = - \int \delta_{\beta}^{\alpha} \overline{T_\alpha{}^\beta} d V = 0,}\end{equation*}
 or finally,
-\begin{equation*}\archiveformula{\int \overline{{{T}}}_{\alpha}^{\alpha} d V = 0.}\tag{34.3}\label{eq:34.3}\end{equation*}
+\begin{equation*}\archiveformula{\int \overline{T_\alpha{}^\alpha} d V = 0.}\tag{34.3}\label{eq:34.3}\end{equation*}
 
 On the basis of this equality we can write for the integral of \(\overline{T_{i}^{i}}=\overline{T_{\alpha}^{\alpha}}+\overline{T_{0}^{0}}\):
-\begin{equation*}\archiveformula{\int \overline{{{T}}}_{i}^{i} d V = \int \overline{{{T_{0}^{0}}}} d V = \mathcal{E},}\end{equation*}
-where E is the total energy of the system.
-
-\archivenote{\(\ddagger\) Let \(f(t)\) be such a quantity. Then the average value of the derivative \(df/dt\) over a certain time interval \(T\) is}
-
-\archivenote{\(\frac{\overline{df}}{dt} = \frac{1}{T}\int_{0}^{T}\frac{df}{dt} dt = \frac{f(T) - f(0)}{T}.\)}
-
-\archivenote{Since \(f(t)\) varies only within finite limits, then as \(T\) increases without limit, the average value of \(df / dt\) clearly goes to zero.}
+\begin{equation*}\archiveformula{\int \overline{T_i{}^i} d V = \int \overline{{{T_{0}^{0}}}} d V = \mathcal{E},}\end{equation*}
+where \(\mathcal E\) is the total energy of the system.
+% The bounded-derivative note is attached at its source-page marker.
+%
+%
 
 % Source PDF p. 97
 Finally, substituting \eqref{eq:34.1} we get:
-\begin{equation*}\archiveformula{\mathcal{E} = \sum_{a} m_{a} c^{2} \sqrt{1 - \frac{v_{a}^{2}}{c^{2}}}.}\tag{34.4}\label{eq:34.4}\end{equation*}
+\begin{equation*}\archiveformula{\mathcal E=\sum_a m_ac^2\overline{\sqrt{1-\frac{v_a^2}{c^2}}}.}\tag{34.4}\label{eq:34.4}\end{equation*}
 
-This relation is the relativistic generalization of the virial theorem of classical mechanics.† For low velocities, it becomes
+This relation is the relativistic generalization of the virial theorem of classical mechanics.\footnote{See \emph{Mechanics}, §\,10.} For low velocities, it becomes
 \begin{equation*}\archiveformula{\mathcal{E} - \sum_{a} m_{a} c^{2} = - \sum_{a} \frac{\overline{{m_{a} v_{a}^{2}}}}{2},}\end{equation*}
 that is, the total energy (minus the rest energy) is equal to the negative of the average value of the kinetic energy—in agreement with the result given by the classical virial theorem for a system of charged particles (interacting according to the Coulomb law).

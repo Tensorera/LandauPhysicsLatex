@@ -5,16 +5,14 @@ Determine the coordinate density matrix for a harmonic oscillator.
 
 \noindent \textbf{SOLUTION.} The coordinate density matrix for an oscillator in statistical equilibrium is
 \begin{equation*}\archiveformula{\varrho (q, q^{\prime}) = a \sum_{n = 0}^{\infty} e^{- \varepsilon_{n} / T} \psi_{n} (q^{\prime}) \psi_{n} (q);}\end{equation*}
-see the footnote following \eqref{eq:5.4}. We put \(q = r + s\), \(q' = r - s\), and calculate the derivative \((\partial \varrho / \partial s)_{r}\). As in the similar calculation above, we find
-\begin{equation*}\archiveformula{\begin{array}{l} \frac{\partial \varrho}{\partial s} = \frac{\partial \varrho}{\partial q} - \frac{\partial \varrho}{\partial q^{\prime}} \\ = - \frac{a \omega}{\hbar} (1 + e^{- \hbar \omega / T}) \sum_{n = 0}^{\infty} q_{n, n + 1} [ \psi_{n + 1} (q) \psi_{n} (q^{\prime}) - \psi_{n} (q) \psi_{n + 1} (q^{\prime}) ]. \end{array}}\end{equation*}
-
+see the coordinate kernel in the note following \eqref{eq:5.5}. We put \(q = r + s\), \(q' = r - s\), and calculate the derivative \((\partial \varrho / \partial s)_{r}\). As in the similar calculation above, we find
+\begin{equation*}\archiveformula{\begin{array}{l} \frac{\partial \varrho}{\partial s} = \frac{\partial \varrho}{\partial q} - \frac{\partial \varrho}{\partial q^{\prime}} \\ = - \frac{a \omega}{\hbar} (1 + e^{- \hbar \omega / T}) \sum_{n = 0}^{\infty} q_{n, n + 1} [ \psi_{n + 1} (q) \psi_{n} (q^{\prime}) - \psi_{n} (q) \psi_{n+1}(q^\prime)]e^{-\varepsilon_n/T}. \end{array}}\end{equation*}
 On calculating \(s\varrho = \frac{1}{2} (q - q')\varrho\) in the same way and comparing it with the derivative, we obtain
 \begin{equation*}\archiveformula{(\partial \varrho / \partial s)_{r} = - s \varrho (2 \omega / \hbar) \coth (\hbar \omega / 2 T),}\end{equation*}
 whence
 \begin{equation*}\archiveformula{\varrho (q, q^{\prime}) = A (r) \exp \left(- s^{2} \frac{\omega}{\hbar} \coth \frac{\hbar \omega}{2 T}\right).}\end{equation*}
-
-† This is the squared modulus of the wave function of the ground state of the oscillator.
-
+%
+% The original note belongs to the preceding section.
 % Source PDF p. 109
 The function \(A(r)\) is determined by the condition that for \(s = 0\), i.e. \(q = q' = r\), the "diagonal elements" \(\varrho(q, q)\) of the density matrix agree with \eqref{eq:30.3}. The final result is
 \begin{equation*}\archiveformula{\varrho (q, q^{\prime}) = \left(\frac{\omega}{\pi \hbar} \tanh \frac{\hbar \omega}{2 T}\right)^{1 / 2} \exp \left\{- \frac{\omega (q + q^{\prime})^{2}}{4 \hbar} \tanh \frac{\hbar \omega}{2 T} - \frac{\omega (q - q^{\prime})^{2}}{4 \hbar} \coth \frac{\hbar \omega}{2 T} \right\}.}\end{equation*}

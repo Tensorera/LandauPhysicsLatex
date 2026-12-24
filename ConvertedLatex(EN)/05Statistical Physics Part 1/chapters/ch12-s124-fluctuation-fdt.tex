@@ -3,7 +3,7 @@
 % Source PDF p. 402
 Let us now proceed to calculations which are designed to relate the fluctuations of a quantity x to the generalised susceptibility defined in \hyperref[sec:123]{\S~123}.
 
-Let a body to which the quantity x refers be in a particular (nth) stationary state. The mean value \eqref{eq:122.8} is calculated as the corresponding diagonal matrix element
+Let the body initially be in its \(n\)th stationary state. The symmetrized spectrum is obtained from the corresponding diagonal matrix element in \eqref{eq:122.8}:
 \begin{equation*}\archiveformula{\frac{1}{2} (\hat{x}_{\omega} \hat{x}_{\omega^{\prime}} + \hat{x}_{\omega^{\prime}} \hat{x}_{\omega})_{n n} = \frac{1}{2} \sum_{m} [ (x_{\omega})_{n m} (x_{\omega^{\prime}})_{m n} + (x_{\omega^{\prime}})_{n m} (x_{\omega})_{m n} ],}\tag{124.1}\label{eq:124.1}\end{equation*}
 where the summation is over the whole spectrum of energy levels; since the operator \(\hat{x}_{\omega}\) is complex, the two terms in the brackets are not equal.
 
@@ -11,20 +11,18 @@ The time dependence of the operator \(\hat{x}(t)\) means that its matrix element
 \begin{equation*}\archiveformula{(x_{\omega})_{n m} = \int_{- \infty}^{\infty} x_{n m} e^{i (\omega_{n m} + \omega) t} d t = 2 \pi x_{n m} \delta(\omega_{n m} + \omega),}\tag{124.2}\label{eq:124.2}\end{equation*}
 where \(x_{nm}\) is the ordinary time-independent matrix element of the operator \(\hat{x}\), expressed in terms of the coordinates of the particles of the body, and \(\omega_{nm} = (E_n - E_m)/\hbar\) is the frequency of the transition between the states n and m. Thus
 \begin{equation*}\archiveformula{\begin{array}{r l} \frac{1}{2} (\hat{x}_{\omega} \hat{x}_{\omega^{\prime}} + \hat{x}_{\omega^{\prime}} \hat{x}_{\omega})_{n n} = & 2 \pi^{2} \sum_{m} | x_{n m} |^{2} [ \delta(\omega_{n m} + \omega) \delta(\omega_{m n} + \omega^{\prime}) \\ & + \delta(\omega_{n m} + \omega^{\prime}) \delta(\omega_{m n} + \omega) ], \end{array}}\end{equation*}
-where we have used the fact that \(x_{nm} = x_{mn}^{*}\), since x is real. The products of delta functions in the brackets can clearly be written as
+where we have used the fact that \(x_{nm} = x_{mn}^{*}\), since \(\hat x\) is Hermitian. The products of delta functions in the brackets can clearly be written as
 \begin{equation*}\archiveformula{\delta(\omega_{n m} + \omega) \delta(\omega + \omega^{\prime}) + \delta(\omega_{m n} + \omega) \delta(\omega + \omega^{\prime}).}\end{equation*}
-
 A comparison with \eqref{eq:122.8} then gives
 \begin{equation*}\archiveformula{(x^{2})_{\omega} = \pi \sum_{m} | x_{n m} |^{2} [ \delta(\omega + \omega_{n m}) + \delta(\omega + \omega_{m n}) ].}\tag{124.3}\label{eq:124.3}\end{equation*}
 
 The following comment may be made concerning the way in which this expression is written. Although the energy levels of a macroscopic body are, strictly speaking, discrete, they are so close together that in practice they form a continuous spectrum. Formula \eqref{eq:124.3} may be written without the delta functions if it is averaged over small frequency intervals (which nevertheless contain many levels). If \(\Gamma(E)\) is the number of energy levels less than E, then
 % Source PDF p. 403
-\begin{equation*}\archiveformula{(x^{2})_{\omega} = \pi \hbar | x_{n m} |^{2} \left[ \frac{\mathrm{d} \Gamma}{\mathrm{d} E_{m}} + \frac{\mathrm{d} \Gamma}{\mathrm{d} E_{m}^{\prime}} \right],}\tag{124.4}\label{eq:124.4}\end{equation*}
-where \(E_{m}=E_{n}+\hbar\omega\), \(E_{m}^{\prime}=E_{n}-\hbar\omega\).
+\begin{equation*}\archiveformula{(x^2)_\omega=\pi\hbar\left[|x_{nm_+}|^2\left.\frac{\mathrm d\Gamma}{\mathrm dE}\right|_{E_{m_+}}+|x_{nm_-}|^2\left.\frac{\mathrm d\Gamma}{\mathrm dE}\right|_{E_{m_-}}\right].}\tag{124.4}\label{eq:124.4}\end{equation*}
+Here \(E_{m_\pm}=E_n\pm\hbar\omega\), and the squared matrix elements are understood as averages over the respective narrow energy windows.
 
 Let us now assume that the body is subject to a periodic perturbation (with frequency \(\omega\) ), described by the operator
 \begin{equation*}\archiveformula{\hat{V} = - f \hat{x} = - \frac{1}{2} (f_{0} e^{- i \omega t} + f_{0}^{*} e^{i \omega t}) \hat{x}.}\tag{124.5}\label{eq:124.5}\end{equation*}
-
 Under the effect of the perturbation the system makes transitions, and the probability (per unit time) of the transition \(n \rightarrow m\) is given by
 \begin{equation*}\archiveformula{w_{m n} = \frac{\pi | f_{0} |^{2}}{2 \hbar^{2}} | x_{m n} |^{2} \left\{\delta(\omega + \omega_{m n}) + \delta(\omega + \omega_{n m}) \right\};}\tag{124.6}\label{eq:124.6}\end{equation*}
 see Quantum Mechanics, § 42. The two terms in this formula correspond to those in \eqref{eq:124.5}. In each transition the system absorbs or emits a quantum \(\hbar\omega_{mn}\). The sum
@@ -32,7 +30,7 @@ see Quantum Mechanics, § 42. The two terms in this formula correspond to those 
 is the mean energy absorbed by the body per unit time; this energy is supplied by the external perturbation, and after absorption in the body it is dissipated there. Substitution of \eqref{eq:124.6} gives
 \begin{equation*}\archiveformula{Q = \frac{\pi}{2 \hbar} | f_{0} |^{2} \sum_{m} | x_{n m} |^{2} \left\{\delta(\omega + \omega_{m n}) + \delta(\omega + \omega_{n m}) \right\} \omega_{m n}}\end{equation*}
 or, since the delta functions are zero except when their argument is zero,
-\begin{equation*}\archiveformula{Q = \frac{\pi}{2 \hbar} \omega | f_{0} |^{2} \sum_{m} | x_{n m} |^{2} \left\{\delta(\omega + \omega_{n m}) - \delta(\omega + \omega_{m r}) \right\}.}\tag{124.7}\label{eq:124.7}\end{equation*}
+\begin{equation*}\archiveformula{Q = \frac{\pi}{2 \hbar} \omega | f_{0} |^{2} \sum_{m} | x_{n m} |^{2} \left\{\delta(\omega + \omega_{n m}) - \delta(\omega + \omega_{mn}) \right\}.}\tag{124.7}\label{eq:124.7}\end{equation*}
 
 Comparison of \eqref{eq:124.7} and \eqref{eq:123.11} gives
 \begin{equation*}\archiveformula{\alpha^{\prime \prime} (\omega) = \frac{\pi}{\hbar} \sum_{m} | x_{n m} |^{2} \left\{\delta \left(\omega + \omega_{n m}\right) - \delta \left(\omega + \omega_{m n}\right) \right\}.}\tag{124.8}\label{eq:124.8}\end{equation*}
@@ -44,16 +42,13 @@ where for brevity we have put \(\varrho_{n}=e^{(F-E_{n})/T}\), \(E_{n}\) denotin
 \begin{equation*}\archiveformula{\begin{array}{r l} (x^{2})_{\omega} & = \pi \sum_{m, n} (\varrho_{n} + \varrho_{m}) | x_{n m} |^{2} \delta(\omega + \omega_{n m}) \\ & = \pi \sum_{m, n} \varrho_{n} (1 + e^{\hbar \omega_{n m} / T}) | x_{n m} |^{2} \delta(\omega + \omega_{n m}) \end{array}}\end{equation*}
 or, because of the delta function in the summand,
 \begin{equation*}\archiveformula{(x^{2})_{\omega} = \pi (1 + e^{- \hbar \omega / T}) \sum_{m, n} \varrho_{n} | x_{n m} |^{2} \delta(\omega + \omega_{n m}).}\end{equation*}
-
 In an exactly similar manner we obtain
 \begin{equation*}\archiveformula{\alpha^{\prime \prime} = \frac{\pi}{\hbar} (1 - e^{- \hbar \omega / T}) \sum_{m, n} \varrho_{n} | x_{n m} |^{2} \delta(\omega + \omega_{n m}).}\end{equation*}
 
-A comparison of these two expressions gives
+At nonzero frequencies the ratio of the two expressions gives the FDT. A strictly time-independent fluctuation can give a separate \(\delta(\omega)\) term in the correlation spectrum, for which the ratio alone is insufficient. For relaxing variables without such an elastic component,
 \begin{equation*}\archiveformula{(x^{2})_{\omega} = \hbar \alpha^{\prime \prime} \coth \frac{\hbar \omega}{2 T} = 2 \hbar \alpha^{\prime \prime} \left\{\frac{1}{2} + \frac{1}{e^{\hbar \omega / T} - 1} \right\}.}\tag{124.9}\label{eq:124.9}\end{equation*}
-
 The mean square of the fluctuating quantity itself is given by the integral
 \begin{equation*}\archiveformula{\langle x^{2} \rangle = \frac{\hbar}{\pi} \int_{0}^{\infty} \alpha^{\prime \prime} (\omega) \coth \frac{\hbar \omega}{2 T} d \omega .}\tag{124.10}\label{eq:124.10}\end{equation*}
-
 These important formulae constitute the fluctuation-dissipation theorem (FDT), established by H. B. Callen and T. A. Welton (1951). They relate the fluctuations of physical quantities to the dissipative properties of the system when it is subject to an external interaction. It should be noted that the factor in the braces in \eqref{eq:124.9} is the mean energy (in units of \(\hbar\omega\) ) of an oscillator at temperature \(T\); the term \(\frac{1}{2}\) corresponds to the zero-point oscillations.
 
 As at the end of \hyperref[sec:118]{\S~118} the results obtained above can be written in a different form by formally regarding the spontaneous fluctuations of the quantity x as due to the action of some fictitious random forces. It is convenient to write the formulae in terms of the Fourier components \(x_{\omega}\) and \(f_{\omega}\) as if x were a classical quantity. The relation between them is
@@ -63,29 +58,24 @@ similarly to \eqref{eq:123.3}, and the mean square fluctuations can then be writ
 % Source PDF p. 405
 or with the spectral densities of fluctuations, by the definition \eqref{eq:122.4}:
 \begin{equation*}\archiveformula{\begin{array}{r l} (x^{2})_{\omega} & = \alpha (\omega) \alpha (- \omega) (f^{2})_{\omega} \\ & = | \alpha (\omega) |^{2} (f^{2})_{\omega}. \end{array}}\end{equation*}
-
 The spectral density of the mean square of the random force is accordingly, from \eqref{eq:124.9},
 \begin{equation*}\archiveformula{(f^{2})_{\omega} = \frac{\hbar \alpha^{\prime \prime} (\omega)}{| \alpha (\omega) |^{2}} \coth \frac{\hbar \omega}{2 T}.}\tag{124.12}\label{eq:124.12}\end{equation*}
-
 This treatment may offer certain advantages in particular applications of the theory.
 
 The derivation of the FDT is based on regarding the external interaction \eqref{eq:124.5} as a small perturbation; this also ensures that the response of the system is linear (there is a linear relation between \(\bar{x}\) and the force f). It should be emphasised, however, that this does not imply any physical restrictions on the permissible values of the mean fluctuation of x itself. The smallness of the interaction can always be achieved by making sufficiently small the auxiliary quantity f, which does not appear in the final formulation of the FDT. Thus, for the class of physical quantities x under consideration, the properties of their fluctuations (in a system in thermodynamic equilibrium) are entirely determined by the response of the system to an infinitesimal external interaction.
 
 At temperatures \(T \gg \hbar \omega\) we have \(\coth (\hbar \omega / 2T) \approx 2T / \hbar \omega\), and formula \eqref{eq:124.9} becomes
 \begin{equation*}\archiveformula{(x^{2})_{\omega} = (2 T / \omega) \alpha^{\prime \prime} (\omega).}\tag{124.13}\label{eq:124.13}\end{equation*}
-
 The constant \(\hbar\) no longer appears, in accordance with the fact that under these conditions the fluctuations are classical.
 
 If the inequality \(T \gg \hbar \omega\) is valid for all frequencies of importance (those for which \(\alpha''(\omega)\) is significantly different from zero), then we can take the classical limit in the integral formula \eqref{eq:124.10} also:
 \begin{equation*}\archiveformula{\langle x^{2} \rangle = \frac{2 T}{\pi} \int_{0}^{\infty} \frac{\alpha^{\prime \prime} (\omega)}{\omega} d \omega .}\end{equation*}
-
-But from \eqref{eq:123.17} this integral can be expressed in terms of the static value \(\alpha'(0) = \alpha(0)\), and hence †
+But from \eqref{eq:123.17} this integral can be expressed in terms of the static value \(\alpha'(0) = \alpha(0)\), and hence\footnote{The static classical formula also follows from the Gibbs weight proportional to \(\exp[-(E-fx)/T]\). Differentiating the normalized mean gives \(\partial_f\bar x=(\overline{x^2}-\bar x^2)/T\). At \(f=0\) we have chosen \(\bar x=0\).}
 \begin{equation*}\archiveformula{\langle x^{2} \rangle = T \alpha (0).}\tag{124.14}\label{eq:124.14}\end{equation*}
 
-† This expression can also be derived directly from the Gibbs distribution in classical statistics. Let \(x = x(q, p)\) be a classical quantity. With a term -xf (f constant) in the energy of the system, the mean value of x is
-\begin{equation*}\archiveformula{\bar{x} = \int x (q, p) \exp \left\{\frac{F - E (q , p) + x (q , p) f}{T} \right\} d q d p.}\end{equation*}
-
-By definition, \(\alpha(0) = \mathrm{d}\bar{x}/\mathrm{d}f\) when \(f \to 0\); differentiating the above expression, we
+% The static Gibbs calculation accompanies the result.
+%
+%
 
 % Source PDF p. 406
 Lastly, let us consider the relationship between these results and the theory of quasi-stationary fluctuations (\hyperref[sec:118]{\S~118}). First of all, we note that, if x is such that its fluctuations are small in the sense implied in \hyperref[sec:110]{\S~110} (i.e. the expansion \eqref{eq:110.3} of the entropy is permissible), the mean square \(\langle x^{2}\rangle = 1/\beta\). A comparison with \eqref{eq:124.14} shows that for such a quantity
@@ -95,23 +85,21 @@ Next, let x be a quantity of the class whose fluctuations are quasi-stationary. 
 \begin{equation*}\archiveformula{\dot{x} = - \lambda (x - f / \beta T),}\tag{124.16}\label{eq:124.16}\end{equation*}
 which differs from \(\dot{x} = -\lambda x\) \eqref{eq:118.5} in that \(\dot{x}\) is zero not when \(x = 0\) but when \(x = f / \beta T\).
 
-Equation \eqref{eq:124.16} may be regarded as valid also when the body is subject to the action of a time-dependent perturbation, provided that the period of variation of the force \(f(t)\) is large compared with the time for the establishment of the partial equilibrium corresponding to any given value of x. If \(f(t)\) is a periodic function of time with frequency \(\omega\), the macroscopic value of \(x(t)\) will vary with the same frequency. Substituting in equation \eqref{eq:124.16} \(f(t)\) and \(x(t)\) in the form \eqref{eq:123.8}, \eqref{eq:123.9} and separating the terms in \(e^{-lot}\) and \(e^{lot}\), we obtain
+Equation \eqref{eq:124.16} may be regarded as valid also when the body is subject to the action of a time-dependent perturbation, provided that the period of variation of the force \(f(t)\) is large compared with the time for the establishment of the partial equilibrium corresponding to any given value of x. If \(f(t)\) is a periodic function of time with frequency \(\omega\), the macroscopic value of \(x(t)\) will vary with the same frequency. Substituting in equation \eqref{eq:124.16} \(f(t)\) and \(x(t)\) in the form \eqref{eq:123.8}, \eqref{eq:123.9} and separating the terms in \(e^{-i\omega t}\) and \(e^{i\omega t}\), we obtain
 \begin{equation*}\archiveformula{- i \omega \alpha (\omega) f_{0} = - \lambda \alpha (\omega) f_{0} + (\lambda / \beta T) f_{0},}\end{equation*}
 whence
-\begin{equation*}\archiveformula{\alpha (\omega) = \lambda / \beta T (\lambda - i \omega).}\tag{124.17}\label{eq:124.17}\end{equation*}
+\begin{equation*}\archiveformula{\alpha (\omega) = \frac{\lambda}{\beta T(\lambda-i\omega)}.}\tag{124.17}\label{eq:124.17}\end{equation*}
 
 According to the FDT \eqref{eq:124.9}, we then have
 \begin{equation*}\archiveformula{(x^{2})_{\omega} = \frac{2 \lambda}{\beta (\lambda^{2} + \omega^{2})} \frac{\hbar \omega}{2 T} \coth \frac{\hbar \omega}{2 T}.}\tag{124.18}\label{eq:124.18}\end{equation*}
-\archivenote{find}
-
-\archivenote{\(\alpha (0) = \frac{1}{T}\int x^{2}\exp \left(\frac{F - E}{T}\right)\mathrm{d}q\mathrm{d}p = \frac{1}{T}\langle x^{2}\rangle;\)}
-\archivenote{the free energy \(F\) also depends on \(f\), but the term in the derivative \(\partial F / \partial f\) disappears when we put \(f = 0\), i.e. \(\bar{x} = 0\).}
-
+%
+%
+%
 % Source PDF p. 407
 This result generalises formula \eqref{eq:122.9}, which relates to fluctuations of a classical quantity. The expression \eqref{eq:124.18} differs from \eqref{eq:122.9} by a factor
 \begin{equation*}\archiveformula{\frac{\hbar \omega}{2 T} \coth \frac{\hbar \omega}{2 T},}\tag{124.19}\label{eq:124.19}\end{equation*}
 which tends to unity in the classical limit ( \(\hbar\omega \ll T\) ).
 
-Equation \eqref{eq:124.16} can also be viewed in another way: not as the macroscopic equation of motion of a system far from equilibrium (under an external interaction), but as the equation for the fluctuations of the quantity \(x(t)\) in an equilibrium closed system under the action of the random force f. In this interpretation, it corresponds to equation \eqref{eq:118.9}, and the two definitions of the random force differ only by a factor: \(y = \lambda f / T \beta\). The spectral density \((y^{2})_{\omega}\) is found by substituting \eqref{eq:124.17} in \eqref{eq:124.12}:
+Equation \eqref{eq:124.16} can also be viewed in another way: not as the macroscopic equation of motion of a system far from equilibrium (under an external interaction), but as the equation for the fluctuations of the quantity \(x(t)\) in an equilibrium closed system under the action of the random force f. In this interpretation, it corresponds to equation \eqref{eq:118.9}, and the two definitions of the random force differ only by a factor: \(y=\lambda f/(T\beta)\). The spectral density \((y^{2})_{\omega}\) is found by substituting \eqref{eq:124.17} in \eqref{eq:124.12}:
 \begin{equation*}\archiveformula{(y^{2})_{\omega} = \frac{2 \lambda}{\beta} \frac{\hbar \omega}{2 T} \coth \frac{\hbar \omega}{2 T},}\tag{124.20}\label{eq:124.20}\end{equation*}
 which differs from the previous expression \eqref{eq:122.10} by the same factor \eqref{eq:124.19}.

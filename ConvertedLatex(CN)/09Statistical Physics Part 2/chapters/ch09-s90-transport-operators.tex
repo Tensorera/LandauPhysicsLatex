@@ -5,30 +5,25 @@
 
 首先需要考虑, 在空间不同地点, 能量和动量的“随机”流涨落之间不存在关联, (公式(88.20—88.21)中的 \(\delta\) 函数 \(\delta(r_1 - r_2)\) ) 乃是流体动力学的近似结果; 这种近似只在波矢量取小值时才正确. 为了将此条件表为显形式, 我们将公式按空间坐标展为傅里叶分量[这归结为用1代替 \(\delta(r_1 - r_2)\) 因子]并过渡到 \(k \to 0\) 的极限. 例如, 将一对指标 \(i, k\) 缩并后的公式\eqref{eq:88.20}
 \begin{equation*}\archiveformula{\left(\boldsymbol{g}^{(1)} \boldsymbol{g}^{(2)}\right)_{\omega} = 3 \delta \left(\boldsymbol{r}_{1} - \boldsymbol{r}_{2}\right) \hbar \omega T \coth \frac{\hbar \omega}{2 T} \cdot \operatorname{Re} \kappa (\omega)}\end{equation*}
-
 写成如下形式
 \begin{equation*}\archiveformula{\operatorname{Re} \kappa (\omega) = \frac{1}{3 \hbar \omega T} \tanh \frac{\hbar \omega}{2 T} \lim_{k \rightarrow 0} (g^{2})_{\omega k}.}\tag{90.1}\label{eq:90.1}\end{equation*}
 
 容易看出,这样描写时,在此公式中可以用 Q 表征的总能流代替“随机”热流 g. 从流体动力学知道, Q 由对流迁移能流和热流 q 所构成:
 \begin{equation*}\archiveformula{Q = \left(\frac{v^{2}}{2} + w\right) \rho \boldsymbol{v} + \boldsymbol{q} \approx \rho w \boldsymbol{v} - \kappa \nabla T + \boldsymbol{g}}\tag{90.2}\label{eq:90.2}\end{equation*}
-
 (w 是液体单位质量的热函数; 最后表达式中忽略了速度 v 涨落的高次幂项). 但在小 k 时, 真实物理量 \((v, T, \rho\) 等等) 的涨落比随机流涨落, 多包含 k 的幂次, 因此, 在 \(k \to 0\) 的极限时, g 的涨落与 Q 的涨落一致. 这一点从下列事实中立即明了, 即在流体动力学涨落的运动方程式 (88.6—88.8) 中, 流 g 及 \(s_{ik}\) 只在空间微商下出现, 而上述真实物理量也以对时间微商的形式出现; 因此, 变成傅里叶分量后, 对空间微商的傅里叶分量与对时间微商的傅里叶分量之比的数量级为 \(k/\omega\).
 
 与 g 不同, 总能流 Q 是有直接力学意义的量, 因而, 它对应于用介质粒子的动力学变量算符所表征的、确定的量子力学算符 \(\hat{Q}(t, r)\). 回忆以相应量的(海森伯)算符来表述的关联函数定义. 于是, 我们获得下列公式
 \begin{equation*}\archiveformula{\operatorname{Re} \kappa (\omega) = \frac{1}{6 \hbar \omega T} \tanh \frac{\hbar \omega}{2 T} \times}\end{equation*}
 % Source PDF p. 368
 \begin{equation*}\archiveformula{\times \lim_{k \rightarrow 0} \iint_{- \infty}^{\infty} \mathrm{e}^{\mathrm{i} (\omega t - k \cdot r)} \left\langle \hat{\boldsymbol{Q}} (t, \boldsymbol{r}) \hat{\boldsymbol{Q}} (0, 0) + \hat{\boldsymbol{Q}} (0, 0) \hat{\boldsymbol{Q}} (t, \boldsymbol{r}) \right\rangle \mathrm{d} t \mathrm{d}^{3} x}\tag{90.3}\label{eq:90.3}\end{equation*}
-
 (M. S. Green, 1954).
 
 然而,如果利用相应算符对易关系表述的关联函数公式,就能为函数 \(\kappa(\omega)\) 得到更合适的表述法.
 
 如果 \(x_{a}(\pmb {r}), x_{b}(\pmb {r})\) 是两个涨落量（在平衡态等于零，并且在时间反演中的行为相同），那么它们的关联函数，根据\eqref{eq:76.1}和\eqref{eq:75.11}，可以表为如下形式
 \begin{equation*}\archiveformula{\left(x_{a}^{(1)} x_{b}^{(2)}\right)_{\omega} = \coth \frac{\hbar \omega}{2 T} \mathrm{Re} \int_{0}^{\infty} \mathrm{e}^{\mathrm{i} \omega t} \big \langle \{\hat{x}_{a} (t, r_{1}), \hat{x}_{b} (0, r_{2}) \} \big \rangle \mathrm{d} t,}\end{equation*}
-
 此处括号 \(\{\cdots\}\) 表示对易子. 按坐标 \(r=r_{1}-r_{2}\) 进行傅里叶展开后, 我们得到公式
 \begin{equation*}\archiveformula{\left(x_{a} x_{b}\right)_{\omega k} = \coth \frac{\hbar \omega}{2 T} \cdot \operatorname{Re} \iint_{0}^{\infty} \mathrm{e}^{\mathrm{i} (\omega t - k \cdot r)} \left\langle \left\{\hat{x}_{a} (t, r), \hat{x}_{b} (0, 0) \right\} \right\rangle \mathrm{d} t \mathrm{d}^{3} x.}\tag{90.4}\label{eq:90.4}\end{equation*}
-
 将此式应用到关联函数 \((Q^2)_{\omega k}\) 并代入\eqref{eq:90.1}后，我们得到
 \begin{equation*}\archiveformula{\operatorname{Re} \kappa (\omega) = \frac{1}{3 \omega T_{k \rightarrow 0}} \lim_{\infty} \operatorname{Re} \iint_{0}^{\infty} \mathrm{e}^{\mathrm{i} (\omega t - k \cdot r)} \left\langle \{\hat{\boldsymbol{Q}} (t, r), \hat{\boldsymbol{Q}} (0, 0) \} \right\rangle \mathrm{d} t \mathrm{d}^{3} x.}\end{equation*}
 
@@ -40,5 +35,4 @@
 
 如果引入总动量流 \(\sigma_{ik} = -P\delta_{ik} + \sigma'_{ik}[(88.9)\) 中的 \(\sigma_{ik}]\) ，那么在 \(k \to 0\) 的极限时，除 \(s_{ik}\) 外的一切项的涨落都趋于零，所以在此极限可以用 \((\sigma_{ik}\sigma_{lm})_{\omega k}\) 代替关联函数 \((s_{ik}s_{lm})_{\omega k}\). 结果我们得出公式
 \begin{equation*}\archiveformula{\begin{array}{l}\eta (\omega) \left(\delta_{i l} \delta_{k m} + \delta_{i m} \delta_{k l} - \frac{2}{3} \delta_{i k} \delta_{l m}\right) + \zeta (\omega) \delta_{i k} \delta_{l m} =\\= \frac{1}{\omega} \lim_{k \rightarrow 0} \iint_{0}^{\infty} e^{i (\omega t - k \cdot r)} \langle \{\hat{\sigma}_{i k} (t, r), \hat{\sigma}_{l m} (0, 0) \} \rangle d t d^{3} x.\end{array}}\tag{90.6}\label{eq:90.6}\end{equation*}
-
 此处 \(\hat{\sigma}_{ik}(t,r)\) 是动量流密度算符（H.Mori,1958），将此等式按两对指标 \(i,k\) 和 \(l\) ， \(m\) 或 \(i,l\) 和 \(k,m\) 缩并，我们分别得到相应于 \(9\zeta\) 或 \(10\eta +3\zeta\) 的独立表达式.

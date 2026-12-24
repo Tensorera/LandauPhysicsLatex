@@ -3,61 +3,50 @@
 % Source PDF p. 180
 求光线与焦散面相切的切点附近的光强度分布.
 
-\noindent \textbf{解：}为了解决这个问题，我们利用公式\eqref{eq:59.2}，其中的积分面可以用任意的一个波面，但这个波面离开光线同焦散面的切点要足够得远。在\hyperref[fig:10]{图10}中， \(ab\) 是这个波面的一段，而 \(a'b'\) 是焦散面的一段； \(a'b'\) 是曲线 \(ab\) 的渐屈线。我们所要研究的是光线 \(QO\) 与焦散面的切点 \(O\) 附近的光强度分布；假设光线 \(QO\) 段的长度 \(D\) 足够大。我们用 \(x\) 代表从 \(O\) 点沿着焦散面的法线的距离，并认为在法线上的点的 \(x\) 值向着曲率中心的方向为正。
+\textbf{解：}为了解决这个问题，我们利用公式\eqref{eq:59.2}，其中的积分面可以用任意的一个波面，但这个波面离开光线同焦散面的切点要足够得远。在\hyperref[fig:10]{图10}中， \(ab\) 是这个波面的一段，而 \(a'b'\) 是焦散面的一段； \(a'b'\) 是曲线 \(ab\) 的渐屈线。我们所要研究的是光线 \(QO\) 与焦散面的切点 \(O\) 附近的光强度分布；假设光线 \(QO\) 段的长度 \(D\) 足够大。我们用 \(x\) 代表从 \(O\) 点沿着焦散面的法线的距离，并认为在法线上的点的 \(x\) 值向着曲率中心的方向为正。
 
 \phantomsection\label{fig:10}\archiveimage{0.344}{p0180-0301.jpg}\archivecaption{\hyperref[fig:10]{图10}}
 
 \eqref{eq:59.2} 式中的被积函数是距离 \(R\) 的函数, \(R\) 是从波面上任意一点 \(Q'\) 到 \(P\) 点的距离. 按照熟知的渐屈线的性质, 弧 \(OO'\) 的长与线段 \(Q'O'\) 的长之和 ( \(Q'O'\) 切于 \(O'\) 点) 等于线段 \(QO\) 之长 ( \(QO\) 切于 \(O\) 点). 对于互相邻近的点 \(O\) 与 \(O'\), 我们有 \(OO' = \theta\rho\) ( \(\rho\) 是焦散面在 \(O\) 点的曲率半径). 因此 \(Q'O' = D - \theta\rho\). 距离 \(Q'O\) (沿直线) 近似地等于 (假设 \(\theta\) 角很小):
 \begin{equation*}\archiveformula{Q^{\prime} O \approx Q^{\prime} O^{\prime} + \rho \sin \theta = D - \theta \rho + \rho \sin \theta \approx D - \frac{\rho \theta^{3}}{6}.}\end{equation*}
-
 最后，距离 \(R = Q'P\) 是 \(R \approx Q'O - x\sin \theta \approx Q'O - x\theta\) ，即
 \begin{equation*}\archiveformula{R \approx D - x \theta - \frac{1}{6} \rho \theta^{3}.}\end{equation*}
 
 % Source PDF p. 181
 将上式代入\eqref{eq:59.2}，我们得到
 \begin{equation*}\archiveformula{u_{P} \sim \int_{- \infty}^{+ \infty} \exp \left(- \mathrm{i} k x \theta - \frac{\mathrm{i} k \rho}{6} \theta^{3}\right) \mathrm{d} \theta = 2 \int_{0}^{\infty} \cos \left(k x \theta + \frac{k \rho}{6} \theta^{3}\right) \mathrm{d} \theta}\end{equation*}
-
 （被积函数内的 \(1 / D\) 的变化是很慢的，因而比起指数因子来就不重要了，所以我们假设它是常数）. 引入新积分变量 \(\xi = (k\rho /2)^{1 / 3}\theta\) ，我们得到
 \begin{equation*}\archiveformula{u_{P} \sim \Phi \left(x \sqrt[ 3 ]{\frac{2 k^{2}}{\rho}}\right),}\end{equation*}
-式中， \(\Phi(t)\) 即所谓艾里函数①.
+式中， \(\Phi(t)\) 即所谓艾里函数\termEN{Airy function}\footnote{艾里函数 \(\Phi(t)\) 的定义是\begin{equation*}\archiveformula{\Phi (t) = \frac{1}{\sqrt{\pi}} \int_{0}^{\infty} \cos \left(\frac{\xi^{3}}{3} + \xi t\right) \mathrm{d} \xi}\tag{1}\end{equation*}(见本教程第三卷 §b). 当函数的自变量是大的正值时, \(\Phi(t)\) 的渐近式\termEN{asymptotic form}是\begin{equation*}\archiveformula{\Phi (t) \approx \frac{1}{2 t^{1 / 4}} \exp \left(- \frac{2}{3} t^{3 / 2}\right).}\tag{2}\end{equation*}就是说 \(\Phi(t)\) 按照指数式趋近于零. 当 \(t\) 是大的负值时, \(\Phi(t)\) 按规律\begin{equation*}\archiveformula{\Phi (t) \approx \frac{1}{(- t)^{1 / 4}} \sin \left[ \frac{2}{3} (- t)^{3 / 2} + \frac{\pi}{4} \right].}\tag{3}\end{equation*}作减幅振荡.艾里函数与 1/3 阶麦克唐纳函数\termEN{MacDonald function}（变型汉克尔函数\termEN{Hankel function}）的关系为：\begin{equation*}\archiveformula{\Phi (t) = \sqrt{\frac{t}{3 \pi}} K_{1 / 3} \left(\frac{2}{3} t^{3 / 2}\right).}\tag{4}\end{equation*}公式（2）对应于 \(K_{\nu}(t)\) 的渐进展开：\begin{equation*}\archiveformula{K_{\nu} (t) \approx \sqrt{\frac{\pi}{2 t}} \mathrm{e}^{- t}.}\end{equation*}}.
 
 对于强度 \(I \sim |u_P|^2\) ，我们可写出
 \begin{equation*}\archiveformula{I = 2 A \left(\frac{2 k^{2}}{\rho}\right)^{1 / 6} \Phi^{2} \left(x \sqrt[ 3 ]{\frac{2 k^{2}}{\rho}}\right)}\end{equation*}
-
 (关于常数因子的选择，见下).
 
-当 \(x\) 是大的正值时，我们由此得到渐近公式
+当 \(x\) 是大的正值时，我们由此得到渐近公式\termEN{asymptotic formula}
 \begin{equation*}\archiveformula{I \approx \frac{A}{2 \sqrt{x}} \exp \left(- \frac{4 x^{3 / 2}}{3} \sqrt{\frac{2 k^{2}}{\rho}}\right),}\end{equation*}
 
-① 艾里函数 \(\Phi(t)\) 的定义是
-\begin{equation*}\archiveformula{\Phi (t) = \frac{1}{\sqrt{\pi}} \int_{0}^{\infty} \cos \left(\frac{\xi^{3}}{3} + \xi t\right) \mathrm{d} \xi}\tag{1}\end{equation*}
+% 已合并至对应原文。
+% 已合并至对应原文。
+% 已合并至对应原文。
+% 已合并至对应原文。
+% 已合并至对应原文。
+% 已合并至对应原文。
+% 已合并至对应原文。
 
-(见本教程第三卷 §b). 当函数的自变量是大的正值时, \(\Phi(t)\) 的渐近式是
-\begin{equation*}\archiveformula{\Phi (t) \approx \frac{1}{2 t^{1 / 4}} \exp \left(- \frac{2}{3} t^{3 / 2}\right).}\tag{2}\end{equation*}
-
-就是说 \(\Phi(t)\) 按照指数式趋近于零. 当 \(t\) 是大的负值时, \(\Phi(t)\) 按规律
-\begin{equation*}\archiveformula{\Phi (t) \approx \frac{1}{(- t)^{1 / 4}} \sin \left[ \frac{2}{3} (- t)^{3 / 2} + \frac{\pi}{4} \right].}\tag{3}\end{equation*}
-
-作减幅振荡.
-
-艾里函数与 1/3 阶麦克唐纳函数（变型汉克尔函数）的关系为：
-\begin{equation*}\archiveformula{\Phi (t) = \sqrt{\frac{t}{3 \pi}} K_{1 / 3} \left(\frac{2}{3} t^{3 / 2}\right).}\tag{4}\end{equation*}
-
-公式（2）对应于 \(K_{\nu}(t)\) 的渐进展开：
-\begin{equation*}\archiveformula{K_{\nu} (t) \approx \sqrt{\frac{\pi}{2 t}} \mathrm{e}^{- t}.}\end{equation*}
-
+% 已合并至对应原文。
+% 已合并至对应原文。
+% 已合并至对应原文。
+% 已合并至对应原文。
 % Source PDF p. 182
 就是说强度按指数规律下降（影区）. 当 \(x\) 是大的负值时，我们有
 \begin{equation*}\archiveformula{I \approx \frac{2 A}{\sqrt{- x}} \sin^{2} \left[ \frac{2 (- x)^{3 / 2}}{3} \sqrt{\frac{2 k^{2}}{\rho}} + \frac{\pi}{4} \right],}\end{equation*}
-
 就是说强度快速地振荡；强度在振荡时的平均值是
 \begin{equation*}\archiveformula{\overline{{{I}}} = \frac{A}{\sqrt{- x}}.}\end{equation*}
 由此显见常数 \(A\) 的意义——它是忽略衍射效应时从几何光学得到的远离焦散面的强度.
 
 函数 \(\Phi(t)\) 在 \(t = -1.02\) 达到其最大值 0.949，因而在 \(x(2k^2/\rho)^{1/3} = -1.02\) 达到最大强度
 \begin{equation*}\archiveformula{I = 2. 03 A k^{1 / 3} \rho^{- 1 / 6}.}\end{equation*}
-
 在光线与焦散面相切那一点 \((x = 0)\) ，我们有
 \begin{equation*}\archiveformula{I = 0. 89 A k^{1 / 3} \rho^{- 1 / 6}}\end{equation*}
-
 （因为 \(\Phi(0) = 0.629\) ）。所以在焦散面附近，光强度正比于 \(k^{1/3}\) ，即正比于 \(\lambda^{-1/3}\) （ \(\lambda\) 是波长）。当 \(\lambda \to 0\) 时，光强度趋向无穷大，正如它所应该的那样（见 \hyperref[sec:54]{\S~54}）。

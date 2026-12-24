@@ -4,14 +4,11 @@
 \noindent \textbf{PROBLEM 1.} Express the amplitude for elastic scattering of a fast particle by a deuteron in terms of those for the proton and the neutron (R. J. Glauber 1955).
 
 \noindent \textbf{SOLUTION.} According to \eqref{eq:152.11}, the amplitude for elastic scattering by a deuteron is
-\begin{equation*}\archiveformula{f^{(d)} (\mathbf{q}) = \frac{k}{2 \pi i} \int | \psi_{d} (\mathbf{R}) |^{2} \{\exp [ 2 i \delta_{n} (\rho - \frac{1}{2} \mathbf{R}_{\perp}) + 2 i \delta_{\rho} (\rho + \frac{1}{2} \mathbf{R}_{\perp}) ] - 1 \} \times e^{- i \mathbf{q} \cdot \mathbf{r}} d^{3} R d^{2} \rho}\tag{1}\end{equation*}
-
+\begin{equation*}\archiveformula{\begin{aligned}f^{(d)}(\mathbf q)&=\frac{k}{2\pi i}\int |\psi_d(\mathbf R)|^2\big\{\exp[2i\delta_n(\boldsymbol\rho-\mathbf R_\perp/2)\\&\qquad{}+2i\delta_p(\boldsymbol\rho+\mathbf R_\perp/2)]-1\big\}e^{-i\mathbf q\cdot\boldsymbol\rho}\,\mathrm d^3R\,\mathrm d^2\rho.\end{aligned}}\tag{1}\end{equation*}
 Here \(\psi_d(\mathbf{R})\) is the wave function of the relative motion of the neutron \((n)\) and the proton \((p)\) in the deuteron; \(\mathbf{R} = \mathbf{R}_n - \mathbf{R}_p\), and \(\mathbf{R}_{\perp}\) is the component of \(\mathbf{R}\) in the plane perpendicular to the wave vector \(\mathbf{k}\) of the incident particle. The difference in the braces in (1) may be written
-\begin{equation*}\archiveformula{\exp (2 i \delta_{n} + 2 i \delta_{p}) - 1 = (\varepsilon^{2 i \delta_{n}} - 1) + (\varepsilon^{2 i \delta_{p}} - 1) + (\varepsilon^{2 i \delta_{n}} - 1) (\varepsilon^{2 i \delta_{p}} - 1).}\end{equation*}
-
+\begin{equation*}\archiveformula{\exp (2 i \delta_{n} + 2 i \delta_{p}) - 1 = (e^{2 i \delta_{n}} - 1) + (e^{2 i \delta_{p}} - 1) + (e^{2 i \delta_{n}} - 1) (e^{2 i \delta_{p}} - 1).}\end{equation*}
 The integrals can then be transformed, using the definition of the scattering amplitudes for the neutron \(f^{(n)}\) and the proton \(f^{(p)}\), according to \eqref{eq:152.10} and the converse formulae
-\begin{equation*}\archiveformula{\exp [ 2 i \delta_{a} (\rho) ] - 1 = \frac{2 \pi i}{k} \int f^{(a)} (q) e^{i q \cdot r} d^{2} q / (2 \pi)^{2}.}\end{equation*}
-
+\begin{equation*}\archiveformula{\exp [ 2 i \delta_{a} (\rho) ] - 1 = \frac{2 \pi i}{k} \int f^{(a)} (q) e^{i\mathbf q\cdot\boldsymbol\rho} d^{2} q / (2 \pi)^{2}.}\end{equation*}
 The result is
 \begin{equation*}\archiveformula{\begin{array}{l} f^{(d)} (\mathbf{q}) = f^{(n)} (\mathbf{q}) F (\mathbf{q}) + f^{(p)} (\mathbf{q}) F (- \mathbf{q}) \\ - \frac{1}{2 \pi i k} \int F (2 \mathbf{q}^{\prime}) f^{(n)} (\frac{1}{2} \mathbf{q} + \mathbf{q}^{\prime}) f^{(p)} (\frac{1}{2} \mathbf{q} - \mathbf{q}^{\prime}) d^{2} q^{\prime}. \end{array}}\tag{2}\end{equation*}
 where
@@ -19,48 +16,43 @@ where
 is the deuteron form factor.
 
 Putting in (2) q = 0 (with \(F(0) = 1\) ) and using the optical theorem \eqref{eq:142.10}, we find the total deuteron scattering cross-section:
-\begin{equation*}\archiveformula{\sigma_{t}^{(d)} = \sigma_{t}^{(n)} + \sigma_{t}^{(p)} + \frac{2}{k^{2}} \operatorname{re} \int F (2 q) f^{(n)} (q) f^{(p)} (- q) d^{2} q.}\tag{3}\end{equation*}
+\begin{equation*}\archiveformula{\sigma_{t}^{(d)} = \sigma_{t}^{(n)} + \sigma_{t}^{(p)} + \frac{2}{k^{2}} \operatorname{Re} \int F (2 q) f^{(n)} (q) f^{(p)} (- q) d^{2} q.}\tag{3}\end{equation*}
 
 \noindent \textbf{PROBLEM 2.} Determine the cross-section for disintegration of a fast deuteron into a separate neutron and proton in scattering by a heavy absorbing nucleus whose radius \(R_0\) is large compared with the deuteron wavelength ( \(kR_0 \gg 1\), where \(\hbar k\) is the deuteron momentum) and the deuteron radius (E. L. Feinberg 1954; R. J. Glauber 1955; A. I. Akhiezer and A. G. Sitenko 1955).
 
-\noindent \textbf{SOLUTION.} With regard to the incident deuteron plane wave, the large \((R_{\mathrm{e}} \gg 1)\) absorbing nucleus acts as an opaque screen at which the wave is diffracted. The wave function of the incident deuterons is \(i\mathbf{e}^{i\mathbf{x} - \mathbf{r}_{\mathrm{e}}\cdot \mathbf{r}_{\mathrm{e}}(\mathbf{R})}\), where \(\phi (\mathbf{R})\) is the internal wave function of the deuteron \((R = R_{\mathrm{e}} - R_{\mathrm{p}})\) is the radius vector between the neutron and the proton in it, \(\mathbf{r} = \frac{1}{2}(R_{\mathrm{e}} + R_{\mathrm{p}})\) that of their centre of mass). The presence of the absorbing nucleus "removes" a part of this function corresponding to transverse coordinates of the neutron and the proton \((p_{\mathrm{e}}\) and \(p_{\mathrm{f}})\) that lie in the "shadow" of the nucleus, i.e. within a circle of radius \(R_{\mathrm{e}}\). Thus the wave function becomes
-\begin{equation*}\archiveformula{\psi = e^{i k_{n}} S (\rho_{n}, \rho_{p}) \psi_{d} (R),}\end{equation*}
-where \(S = 1\) for \(\rho_{n},\rho_{p}\geqslant R_{0}\) and \(S = 0\) if either \(\rho_{n}\) or \(\rho_{p}\) is less than \(R_0.\dagger\) This function,
+\noindent \textbf{SOLUTION.} For the incident plane wave, the large absorbing nucleus acts as an opaque screen at which the wave is diffracted. The incident wave is \(e^{i\mathbf k\cdot\mathbf r}\psi_d(\mathbf R)\), where \(\mathbf R=\mathbf R_n-\mathbf R_p\) is the separation vector and \(\mathbf r=(\mathbf R_n+\mathbf R_p)/2\) is the centre-of-mass vector. The screen removes the part for which either transverse position \(\boldsymbol\rho_n\) or \(\boldsymbol\rho_p\) lies in the shadow of radius \(R_0\). The wave is then
+\begin{equation*}\archiveformula{\psi = e^{i\mathbf k\cdot\mathbf r} S (\rho_{n}, \rho_{p}) \psi_{d} (R),}\end{equation*}
+where \(S = 1\) for \(\rho_{n},\rho_{p}\geqslant R_{0}\) and \(S = 0\) if either \(\rho_{n}\) or \(\rho_{p}\) is less than \(R_0\).\footnote{The Coulomb interaction of the deuteron with the nucleus is neglected.} This function,
 
-† The Coulomb interaction of the deuteron with the nucleus is neglected.
-
+% The Coulomb qualification accompanies the opaque-screen assumption.
 % Source PDF p. 663
-without the factor \(\psi_{d}\), corresponds to the expression for the incident wave in the form \eqref{eq:131.5} (it neglects the curvature of the rays by diffraction), and the factor \(S\) therefore has the same significance as in §\hyperref[sec:131]{\S~131} and 152.
+without the factor \(\psi_{d}\), corresponds to the expression for the incident wave in the form \eqref{eq:131.5} (it neglects the curvature of the rays by diffraction), and the factor \(S\) therefore has the same significance as in \hyperref[sec:131]{\S~131} and \hyperref[sec:152]{\S~152}.
 
-Analogously to \eqref{eq:152.13} and \eqref{eq:152.14}, the total deuteron scattering cross-section \(\sigma_{\varepsilon}\) (including all inelastic processes) and the elastic scattering cross-section \(\sigma_{\varepsilon}\) are
+Analogously to \eqref{eq:152.13} and \eqref{eq:152.14}, the total deuteron scattering cross-section \(\sigma_t\) (including all inelastic processes) and the elastic scattering cross-section \(\sigma_e\) are
 \begin{equation*}\archiveformula{\sigma_{t} = 2 \int(1 - \bar{S}) d^{2} \rho , \quad \sigma_{e} = \int(\bar{S} - 1)^{2} d^{2} \rho ,}\end{equation*}
-where \(\boldsymbol{p}=\frac{1}{2}(\rho_{n}+\rho_{p})\) and we have used the fact that S is real; the averaging of S is with respect to the ground state of the deuteron,
-\begin{equation*}\archiveformula{\tilde{S} (\rho) = \int S \psi_{d^{2}} d^{3} R.}\end{equation*}
-
-For \(\psi_{a}\), it is sufficient to use the function
+where \(\boldsymbol\rho=\frac{1}{2}(\rho_{n}+\rho_{p})\) and we have used the fact that S is real; the averaging of S is with respect to the ground state of the deuteron,
+\begin{equation*}\archiveformula{\bar S(\boldsymbol\rho)=\int S|\psi_d|^2 d^{3} R.}\end{equation*}
+For \(\psi_d\), it is sufficient to use the function
 \begin{equation*}\archiveformula{\psi_{d} = \sqrt{\frac{\kappa}{2 \pi}} \frac{e^{- \kappa R}}{R},}\end{equation*}
-which is valid for distances \(R\) beyond the range of the nuclear forces between the neutron and the proton (cf. \eqref{eq:133.14}; \(\kappa = \sqrt{m|\epsilon|} / h\), where \(|\epsilon|\) is the deuteron binding energy and \(m\) the nucleon mass). From the definition of \(S\), \(1 - S\) is not zero if one or both of the nucleons come within the circle of radius \(R_0\) and are absorbed by the nucleus; hence
+which is valid for distances \(R\) beyond the range of the nuclear forces between the neutron and the proton (cf. \eqref{eq:133.14}; \(\kappa = \sqrt{m|\epsilon|} /\hbar\), where \(|\epsilon|\) is the deuteron binding energy and \(m\) the nucleon mass). From the definition of \(S\), \(1 - S\) is not zero if one or both of the nucleons come within the circle of radius \(R_0\) and are absorbed by the nucleus; hence
 \begin{equation*}\archiveformula{\sigma_{\mathrm{capt}} = \int(1 - \bar{S}) \mathrm{d}^{2} \rho = \frac{1}{2} \sigma_{t}}\tag{1}\end{equation*}
 is the cross-section for the capture of one or both nucleons. On the other hand, \(\sigma_{t} = \sigma_{capt} + \sigma_{e} + \sigma_{dis}\), where \(\sigma_{dis}\) is the required cross-section for “diffractive” disintegration of the deuteron. Hence
 \begin{equation*}\archiveformula{\sigma_{\mathrm{dis}} = \frac{1}{2}\sigma_t - \sigma_e = \int \bar{S} (1 - \bar{S}) d^{2} \rho .}\tag{2}\end{equation*}
 
-When \(R_{0} \propto 1\), the important distances from the edge of the nucleus are those which are small and \(\sim 1/\kappa\); then the integration along the edge gives a factor \(2\pi R_{0}\), and the integration in the perpendicular direction can be carried out as if the shadow region were bounded by a straight line. Taking the latter as the y-axis, and the x-axis outwards from the shadow, we have
+When \(\kappa R_0\gg1\), the important distances from the edge of the nucleus are those which are small and \(\sim 1/\kappa\); then the integration along the edge gives a factor \(2\pi R_{0}\), and the integration in the perpendicular direction can be carried out as if the shadow region were bounded by a straight line. Taking the latter as the y-axis, and the x-axis outwards from the shadow, we have
 \begin{equation*}\archiveformula{\sigma_{\mathrm{dis}} = 2 \pi R_{0} \int_{0}^{\infty} \bar{S} (x) [ 1 - \bar{S} (x) ] \mathrm{d} x,}\end{equation*}
 with the integral
-\begin{equation*}\archiveformula{\bar{S} (x) = \int_{- \infty}^{\infty} \int_{- \infty}^{\infty} \int_{- 2 s}^{2 s} \psi_{d}^{2} (R) d X d Y d Z, \quad R = \sqrt{(X^{2} + Y^{2} + Z^{2})},}\end{equation*}
+\begin{equation*}\archiveformula{\bar S(x)=\int_{-2x}^{2x}\!\int_{-\infty}^{\infty}\!\int_{-\infty}^{\infty}|\psi_d(R)|^2\,\mathrm dZ\,\mathrm dY\,\mathrm dX,\qquad R=\sqrt{X^2+Y^2+Z^2}.}\end{equation*}
 taken over the region \(X_{n}, X_{p} \geqslant 0\) for a given \(x = \frac{1}{2}(X_{n} + X_{p})\) or, what is the same thing, over the region \(|X| = |X_{n} - X_{p}| \leqslant 2x\). The integral is transformed by changing to the variables \(X\) and \(R\) and to the polar angle in the YZ-plane (with \(\mathrm{d}Y\mathrm{d}Z \to 2\pi R\mathrm{d}R\) ), becoming
 \begin{equation*}\archiveformula{\bar{S} (x) = 1 - e^{- 4 \kappa x} + 4 \kappa x \int_{4 \kappa x}^{\infty} \frac{e^{- \xi}}{\xi} d \xi .}\tag{3}\end{equation*}
+The integral (2) with this function \(\bar S(x)\) is calculated by repeated integration by parts, using the formula
 \begin{equation*}\archiveformula{\int_{0}^{\infty} \left(e^{- \xi} - e^{- 2 \xi}\right) \frac{\mathrm{d} \xi}{\xi} = \log 2.}\end{equation*}
-
-The integral (2) with this function \(\tilde{S}(x)\) is calculated by repeated integration by parts, using the formula
-
 % Source PDF p. 664
-The result is†
+The result is\footnote{For \(\kappa R_0\gg1\), \(\sigma_{\rm capt}=\pi R_0^2+\pi R_0/(4\kappa)\) to the order retained. The region \(\rho<R_0\) contributes \(\pi R_0^2\) and the region \(\rho>R_0\) is integrated using (3). This includes capture of the whole deuteron and stripping of a single nucleon with the other escaping. Averaging the impact area for one nucleon alone in the shadow over \(|\psi_d|^2\) gives \(\sigma_{{\rm capt},n}=\sigma_{{\rm capt},p}=\pi R_0/(4\kappa)\) (R. Serber, 1947).}
 \begin{equation*}\archiveformula{\sigma_{d i s} = \frac{\pi}{3 \kappa} R_{0} (\log 2 - \frac{1}{4}).}\end{equation*}
 
-† With the same condition \(\kappa R_{0} \gg 1\), the capture cross-section is
-\begin{equation*}\archiveformula{\sigma_{\mathrm{capt}} = \pi R_{0}^{2} + \pi R_{0, 1} 4 \kappa ;}\end{equation*}
-the integral (1) over the region \(\rho > R_0\) is calculated by means of (3), and that over the region \(\rho < R_0\) gives \(\pi R_0^2\). This cross-section includes both capture of the whole deuteron and capture of one nucleon with release of the other (stripping reaction). The cross-section for the latter reaction is calculated as the impact area (averaged with respect to \(\psi_d^2\) ) corresponding to the incidence of only one nucleon on the shadow region, and is
-\begin{equation*}\archiveformula{\sigma_{\mathrm{capt}, n} = \sigma_{\mathrm{capt}, p} = \pi R_{0} / 4 \kappa}\end{equation*}
-
-(R. Serber 1947).
+% The capture result is a note to the disintegration result.
+% The capture cross-section is included in the same note.
+% The edge calculation is included in the same note.
+% The two stripping cross-sections are included in the same note.
+% The attribution is included in the same note.

@@ -5,33 +5,27 @@
 
 我们将在与流体一起运动的坐标系中研究问题. 众所周知, 这时在力学运动方程中应当引入两种附加的力——离心力和科里奥利力. 因此, 在欧拉方程右侧也应当补充上这些力 (质量力). 离心力可以用梯度 \(\nabla (\Omega \times r)^{2} / 2\) 的形式表示出来, 式中 \(\Omega\) 是流体转动的角速度矢量. 如果引入表观压强
 \begin{equation*}\archiveformula{P = p - \rho (\symbf{\Omega} \times \boldsymbol{r})^{2},}\tag{14.1}\label{eq:14.1}\end{equation*}
-
 % Source PDF p. 60
 就可以把离心力与力 \(-\nabla p/\rho\) 合并在一起. 科里奥利力等于 \(2v \times \Omega\), 它仅在流体相对于转动坐标系运动时才会出现 (v 是该坐标系中的速度). 把这一项移动到欧拉方程的左侧, 我们写出以下形式的欧拉方程:
 \begin{equation*}\archiveformula{\frac{\partial \boldsymbol{v}}{\partial t} + (\boldsymbol{v} \cdot \nabla) \boldsymbol{v} + 2 \symbf{\Omega} \times \boldsymbol{v} = - \frac{1}{\rho} \nabla P.}\tag{14.2}\label{eq:14.2}\end{equation*}
-
 连续性方程仍然具有原来的形式. 对于不可压缩流体, 该方程化为 \(\operatorname{div} \pmb{v} = 0\).
 
 我们仍然认为波的振幅很小并忽略方程 \eqref{eq:14.2} 中的速度平方项, 于是该方程的形式变为
 \begin{equation*}\archiveformula{\frac{\partial \pmb {v}}{\partial t} + 2 \pmb {\Omega} \times \pmb {v} = - \frac{1}{\rho} \nabla p^{\prime},}\tag{14.3}\label{eq:14.3}\end{equation*}
 其中 \(p'\) 是压强在波动过程中发生变化的部分, 而 \(\rho = \text{const}\). 在方程 \eqref{eq:14.3} 的两侧取旋度 rot, 立刻就能消掉压强, 因为方程的右侧变为零. 在方程的左侧, 考虑到流体的不可压缩性, 我们有
 \begin{equation*}\archiveformula{\operatorname{rot} (\symbf{\Omega} \times \boldsymbol{v}) = \symbf{\Omega} \operatorname{div} \boldsymbol{v} - (\symbf{\Omega} \cdot \nabla) \boldsymbol{v} = - (\symbf{\Omega} \cdot \nabla) \boldsymbol{v}.}\end{equation*}
-
 让 \(z\) 轴指向 \(\Omega\) 的方向, 我们把所得方程写为以下形式:
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} \operatorname{rot} \boldsymbol{v} = 2 \Omega \frac{\partial \boldsymbol{v}}{\partial z}.}\tag{14.4}\label{eq:14.4}\end{equation*}
 
 我们寻求平面波解
 \begin{equation*}\archiveformula{\boldsymbol{v} = \boldsymbol{A} \mathrm{e}^{\mathrm{i} (\boldsymbol{k} \cdot \boldsymbol{r} - \omega t)},}\tag{14.5}\label{eq:14.5}\end{equation*}
-
 并让它满足横波条件 (根据方程 \(\operatorname{div} \pmb{v} = 0\) )
 \begin{equation*}\archiveformula{\boldsymbol{k} \cdot \boldsymbol{A} = 0.}\tag{14.6}\label{eq:14.6}\end{equation*}
-
 把 \eqref{eq:14.5} 代入方程 \eqref{eq:14.4}, 得出
 \begin{equation*}\archiveformula{\omega \boldsymbol{k} \times \boldsymbol{v} = 2 \mathrm{i} \Omega k_{z} \boldsymbol{v}.}\tag{14.7}\label{eq:14.7}\end{equation*}
 
 从这个矢量方程消去 \(\pmb{v}\), 就可以得到波的色散关系. 用 \(\pmb{k}\) 在方程的两侧进行矢量乘运算, 我们把结果改写为
 \begin{equation*}\archiveformula{- \omega k^{2} \boldsymbol{v} = 2 \mathrm{i} \Omega k_{z} \boldsymbol{k} \times \boldsymbol{v},}\end{equation*}
-
 再对比这两个等式, 就得到所需的函数关系 \(\omega(k)\):
 \begin{equation*}\archiveformula{\omega = 2 \Omega \frac{k_{z}}{k} = 2 \Omega \cos \theta ,}\tag{14.8}\label{eq:14.8}\end{equation*}
 式中 \(\theta\) 是 k 与 \(\Omega\) 之间的夹角.
@@ -41,7 +35,6 @@
 \begin{equation*}\archiveformula{\boldsymbol{n} \times \boldsymbol{v} = \mathrm{i} \boldsymbol{v},}\end{equation*}
 式中 \(n = k / k\). 如果把波的振幅表示为复数形式 \(\pmb{A} = \pmb{a} + \mathrm{i}\pmb{b}\), 其中 \(\pmb{a}\) 和 \(\pmb{b}\) 是实矢量, 则由此可知 \(\pmb{n} \times \pmb{v} = \pmb{a}\), 即矢量 \(\pmb{a}\) 和 \(\pmb{b}\) (它们位于垂直于矢量 \(\pmb{k}\) 的平面内) 互相垂直并具有相同的大小. 选取这两个方向作为 \(x\) 轴和 \(y\) 轴的方向, 然后分离 \eqref{eq:14.5} 的实部和虚部, 我们得到
 \begin{equation*}\archiveformula{v_{x} = a \cos (\omega t - \boldsymbol{k} \cdot \boldsymbol{r}), \quad v_{y} = - a \sin (\omega t - \boldsymbol{k} \cdot \boldsymbol{r}).}\end{equation*}
-
 因此, 波具有圆偏振性: 在空间的每一点, 矢量 v 随时间而旋转, 其大小保持不变\footnote{注意, 这里研究的是相对于转动坐标系的运动! 相对于静止坐标系而言, 这种运动还要叠加上全部流体作为一个整体的转动.}.
 
 波的传播速度为
@@ -62,5 +55,4 @@
 % Source PDF p. 62
 式中 \(x, y\) 是与旋转轴垂直的平面上的笛卡儿坐标. 由此可见, \(P\) 与纵向坐标 \(z\) 无关, \(v_x, v_y\) 因而也与坐标 \(z\) 无关. 此外, 从前两个方程消去 \(P\), 得到
 \begin{equation*}\archiveformula{\frac{\partial v_{x}}{\partial x} + \frac{\partial v_{y}}{\partial y} = 0,}\end{equation*}
-
 再从连续性方程 \(\operatorname{div} \pmb{v} = 0\) 即可看出 \(\partial v_{z} / \partial z = 0\). 因此, 在快速旋转的流体中, (相对于旋转坐标系的) 定常运动是两种独立运动的叠加: 一是与旋转轴垂直的平面上的平面运动, 二是与坐标 \(z\) 无关的轴对称运动 (J. 普劳德曼, 1916).

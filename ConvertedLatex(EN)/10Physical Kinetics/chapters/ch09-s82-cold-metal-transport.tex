@@ -5,45 +5,41 @@ In the quantitative study of transport phenomena at low temperatures, we shall h
 
 First of all, we shall show that relaxation in the phonon system takes place (when \(T \ll \Theta\) ) mainly by phonon-electron (not phonon-phonon) collisions.
 
-To estimate the phonon-electron collision integral \eqref{eq:79.10}, we note that at low temperatures \(\omega \sim T\), \(\epsilon - \mu \sim T\), and therefore \(N_0 \sim n_0 \sim 1\), \(\partial N_d / \partial \omega \sim 1/T\). The integration over \(d^3 p\) is taken over the volume of a layer with thickness \(\sim T / v_F\) along the Fermi surface. Since \(k / p\) is small, the argument of the delta function can be expressed as
-\begin{equation*}\archiveformula{\epsilon (\mathbf{p}) - \epsilon (\mathbf{p} - \mathbf{k}) - \omega (\mathbf{k}) \approx \mathbf{k}. \partial \epsilon / \partial \mathbf{p} - \omega \approx \mathbf{v}_{F}. \mathbf{k} - \omega .}\tag{82.1}\label{eq:82.1}\end{equation*}
-
-The delta function is removed by integration over the directions of p (or, equivalently, over those of \(v_{F}\) ) for a given k, adding a factor \(l/v_{I}k\) to the integrand. Lastly, w is estimated by means of \eqref{eq:79.18}. The result is
-\begin{equation*}\archiveformula{I_{\mathrm{ph}, \epsilon} (\chi) \sim - \chi (m^{*} / M)^{1 / 2} \sim - T (m^{*} / M)^{1 / 2} \delta n,}\end{equation*}
+To estimate the phonon-electron collision integral \eqref{eq:79.10}, we note that at low temperatures \(\omega \sim T\), \(\epsilon - \mu \sim T\), and therefore \(N_0 \sim n_0 \sim 1\), \(\partial N_0 / \partial \omega \sim 1/T\). The integration over \(d^3 p\) is taken over the volume of a layer with thickness \(\sim T / v_F\) along the Fermi surface. Since \(k / p\) is small, the argument of the delta function can be expressed as
+\begin{equation*}\archiveformula{\epsilon (\mathbf{p}) - \epsilon (\mathbf{p} - \mathbf{k}) - \omega (\mathbf{k}) \approx \mathbf{k}\cdot \partial \epsilon / \partial \mathbf{p} - \omega \approx \mathbf{v}_{F}\cdot \mathbf{k} - \omega .}\tag{82.1}\label{eq:82.1}\end{equation*}
+The delta function is removed by integration over the directions of p (or, equivalently, over those of \(v_{F}\) ) for a given k, adding a factor \(1/(v_F k)\) to the integrand. Lastly, w is estimated by means of \eqref{eq:79.18}. The result is
+\begin{equation*}\archiveformula{I_{\mathrm{ph}, e} (\chi) \sim - \chi (m^{*} / M)^{1 / 2} \sim - T (m^{*} / M)^{1 / 2} \delta N,}\end{equation*}
 so that the effective collision frequency is
-\begin{equation*}\archiveformula{\nu_{\mathrm{ph}, \varepsilon} \sim T \sqrt{(m^{*} / M)}.}\tag{82.2}\label{eq:82.2}\end{equation*}
+\begin{equation*}\archiveformula{\nu_{\mathrm{ph}, e} \sim T \sqrt{(m^{*} / M)}.}\tag{82.2}\label{eq:82.2}\end{equation*}
 
 The effective frequency of phonon-phonon collisions at low temperatures is, according to the estimate \eqref{eq:69.15},
-\begin{equation*}\archiveformula{\nu_{\mathrm{ph,gh}} \sim T \sqrt{(m^{*} / M) (T / \Theta)^{4}} \ll \nu_{\mathrm{ph,} \theta}}\tag{82.3}\label{eq:82.3}\end{equation*}
+\begin{equation*}\archiveformula{\nu_{\mathrm{ph,ph}} \sim T \sqrt{(m^{*} / M)} (T / \Theta)^{4} \ll \nu_{\mathrm{ph,} e}}\tag{82.3}\label{eq:82.3}\end{equation*}
 and this proves the above statement.
 
 We shall henceforward neglect phonon-phonon collisions. The phonon transport equation is then
-\begin{equation*}\archiveformula{\mathbf{u} \cdot \frac{\partial N_{0}}{\partial \mathbf{r}} = - \frac{\omega}{T} \frac{\partial N_{0}}{\partial \omega} \mathbf{u}. \nabla T = I_{\mathrm{ph}, \epsilon} (\chi , \varphi).}\tag{82.4}\label{eq:82.4}\end{equation*}
-
+\begin{equation*}\archiveformula{\mathbf{u} \cdot \frac{\partial N_{0}}{\partial \mathbf{r}} = - \frac{\omega}{T} \frac{\partial N_{0}}{\partial \omega} \mathbf{u}\cdot \nabla T = I_{\mathrm{ph}, e} (\chi , \varphi).}\tag{82.4}\label{eq:82.4}\end{equation*}
 This equation can be solved explicitly for the phonon function \(\chi\). Since \(\mathbf{k}\) in this equation is given, \(\chi_{\mathbf{k}}\) can be taken outside the integral, and we find
-\begin{equation*}\archiveformula{\chi_{k} = - \frac{\omega}{T \nu_{\mathrm{ph} , \epsilon}} u. \nabla T + \frac{1}{\nu_{\mathrm{ph} , \epsilon}} \int w (n_{0}^{\prime} - n_{0}) \delta(\epsilon - \epsilon^{\prime} - \omega) (\varphi - \varphi^{\prime}) \frac{2 d^{3} p}{(2 \pi)^{3}} \equiv \chi_{1} + \chi_{2},}\tag{82.5}\label{eq:82.5}\end{equation*}
+\begin{equation*}\archiveformula{\chi_{k} = - \frac{\omega}{T \nu_{\mathrm{ph} , e}} \mathbf u\cdot \nabla T + \frac{1}{\nu_{\mathrm{ph} , e}} \int w (n_{0}^{\prime} - n_{0}) \delta(\epsilon - \epsilon^{\prime} - \omega) (\varphi - \varphi^{\prime}) \frac{2 d^{3} p}{(2 \pi)^{3}} \equiv \chi_{1} + \chi_{2},}\tag{82.5}\label{eq:82.5}\end{equation*}
 where
-\begin{equation*}\archiveformula{\nu_{p h, t} = \int w (n_{0}^{\prime} - n_{0}) \delta(\epsilon - \epsilon^{\prime} - \omega) . 2 d^{3} p / (2 \pi)^{3}.}\tag{82.6}\label{eq:82.6}\end{equation*}
+\begin{equation*}\archiveformula{\nu_{ph, e} = \int w (n_{0}^{\prime} - n_{0}) \delta(\epsilon - \epsilon^{\prime} - \omega) . 2 d^{3} p / (2 \pi)^{3}.}\tag{82.6}\label{eq:82.6}\end{equation*}
 
 % Source PDF p. 356
 It is easy to see that \(\chi_{2} \gg \chi_{1}\): from the definition of \(\chi_{2}\), it follows that \(\chi_{2} \sim \varphi\) (the integrals in the numerator and denominator differ only by the factor \(\varphi - \varphi'\) in the integrand), and the order of magnitude of \(\varphi\) is governed by the electron transport equation,
-\begin{equation*}\archiveformula{\mathbf{v} \cdot \nabla T \partial n_{0} / \partial T = I_{\epsilon , \mathrm{ph}} (\varphi) \sim - \nu_{\epsilon , \mathrm{ph}} \delta \tilde{n} \sim - \nu_{\epsilon , \mathrm{ph}} \varphi / T,}\end{equation*}
+\begin{equation*}\archiveformula{\mathbf{v} \cdot \nabla T \partial n_{0} / \partial T = I_{e , \mathrm{ph}} (\varphi) \sim - \nu_{e , \mathrm{ph}} \delta \tilde{n} \sim - \nu_{e , \mathrm{ph}} \varphi / T,}\end{equation*}
 whence
 \begin{equation*}\archiveformula{\varphi \sim v_{F} | \nabla T | / \nu_{e, p h},}\end{equation*}
-
-The effective electron-phonon collision frequency is estimated in the same way as \(\nu_{ph,e}\) above, the only difference being that the integration over \(d^{3}k\) in \(I_{egh}\) is taken over a volume \(\sim(T/u)^{3}\) in momentum space, instead of \(\sim p_{r}^{2}T/v_{F}\) in the integration over \(d^{3}p\) in \(I_{ph,e}\):
+The effective electron-phonon collision frequency is estimated in the same way as \(\nu_{ph,e}\) above, the only difference being that the integration over \(d^{3}k\) in \(I_{e,ph}\) is taken over a volume \(\sim(T/u)^{3}\) in momentum space, instead of \(\sim p_F^{2}T/v_{F}\) in the integration over \(d^{3}p\) in \(I_{ph,e}\):
 \begin{equation*}\archiveformula{\nu_{e, \mathrm{ph}} \sim T^{3} / \Theta^{2}.}\tag{82.7}\label{eq:82.7}\end{equation*}
-
 Finally, since \(\chi_{1} \sim |\nabla T|u / \nu_{\mathrm{ph},e}\), we have
-\begin{equation*}\archiveformula{\chi_{1} / \chi_{2} \sim u \nu_{\epsilon , \mathrm{ph}} / v_{F} \nu_{\mathrm{ph}, \epsilon} \sim T^{2} / \Theta^{2} \ll 1,}\tag{82.8}\label{eq:82.8}\end{equation*}
+\begin{equation*}\archiveformula{\chi_{1} / \chi_{2} \sim u \nu_{e , \mathrm{ph}} / v_{F} \nu_{\mathrm{ph}, e} \sim T^{2} / \Theta^{2} \ll 1,}\tag{82.8}\label{eq:82.8}\end{equation*}
 as was to be proved.
 
-In calculating the electrical and thermal conductivities (but not the thermoelectric coefficient; see below) we can neglect the small quantity \(\chi_{t}\). Substituting therefore \(\chi \approx \chi_{2}\) from \eqref{eq:82.5} in the linearized electron–phonon collision integral in the form \eqref{eq:79.11}, we find
+In calculating the electrical and thermal conductivities (but not the thermoelectric coefficient; see below) we can neglect the small quantity \(\chi_1\). Substituting therefore \(\chi \approx \chi_{2}\) from \eqref{eq:82.5} in the linearized electron–phonon collision integral in the form \eqref{eq:79.11}, we find
 \begin{equation*}\archiveformula{I_{e, \mathrm{ph}} (\varphi , \chi) = I_{e, \mathrm{ph}}^{(1)} (\varphi) + I_{e, \mathrm{ph}, e} (\varphi),}\tag{82.9}\label{eq:82.9}\end{equation*}
-where \(I_{c,\mathrm{ph},\varepsilon}(\varphi)\) denotes the result of substituting \(\chi_{2}\) in the integral \(I_{c,\mathrm{ph}}^{(2)}(\chi)\). The first term in \eqref{eq:82.9} is the collision integral for electrons and equilibrium phonons; the second term may be called the collision integral between electrons via phonons.
+where \(I_{e,\mathrm{ph},e}(\varphi)\) denotes the result of substituting \(\chi_{2}\) in the integral \(I_{e,\mathrm{ph}}^{(2)}(\chi)\). The first term in \eqref{eq:82.9} is the collision integral for electrons and equilibrium phonons; the second term may be called the collision integral between electrons via phonons.
 
 As in \hyperref[sec:79]{\S~79}, we take as independent variables in the function \(\varphi(\mathbf{p})\) the quantity \(\eta = \epsilon - \mu\) and the vector \(\mathbf{p}_F\) which has the direction of \(\mathbf{p}\) and ends on the Fermi surface. Both terms in \eqref{eq:82.9} have in their integrands the difference
-\begin{equation*}\archiveformula{\varphi (\eta , \mathbf{p}_{F}) - \varphi (\eta^{\prime}, \mathbf{p}_{H}^{\prime}),}\tag{82.10}\label{eq:82.10}\end{equation*}
+\begin{equation*}\archiveformula{\varphi (\eta , \mathbf{p}_{F}) - \varphi (\eta^{\prime}, \mathbf{p}_F^{\prime}),}\tag{82.10}\label{eq:82.10}\end{equation*}
 with
 \begin{equation*}\archiveformula{\eta - \eta^{\prime} = \pm \omega , \quad \mathbf{p}_{F} - \mathbf{p}_{F}^{\prime} = \kappa ,}\end{equation*}
 where \(\kappa\) is the projection of k on the tangent plane to the Fermi surface at the point \(p_{F}\).
@@ -51,90 +47,74 @@ where \(\kappa\) is the projection of k on the tangent plane to the Fermi surfac
 With regard to the variable \(\mathbf{p}_F\), the function \(\varphi(\eta, \mathbf{p}_F)\) varies considerably over ranges \(\sim p_F\); the difference \(\kappa \sim k \ll p_F\). In this sense, \(\varphi\) varies slowly with \(\mathbf{p}_F\), and in a first approximation we can take \(p_{F}^{\prime}=p_{F}\) in the difference \eqref{eq:82.10}, i.e. replace it by
 % Source PDF p. 357
 \begin{equation*}\archiveformula{\varphi (\eta , \mathbf{p}_{F}) - \varphi (\eta^{\prime}, \mathbf{p}_{F}).}\tag{82.11}\label{eq:82.11}\end{equation*}
-
 The dependence on \(\eta\), however, is strong, in the sense that \(|\eta - \eta'| = \omega \sim T\) is of the same order of magnitude as the range over which \(\varphi\) varies considerably.
 
 Let \(L_0\) be the operator obtained from \(I_{e,ph}\) \eqref{eq:82.9} on replacing \eqref{eq:82.10} by \eqref{eq:82.11}; then
 \begin{equation*}\archiveformula{I_{e, \mathrm{ph}} (\varphi) = L_{0} (\varphi) + L_{1} (\varphi),}\end{equation*}
 and \(L_0 \gg L_1\). The electron transport equation (in the presence of both an electric field and a temperature gradient) is
 \begin{equation*}\archiveformula{- \left(e \mathbf{E} + \frac{\eta}{T} \nabla T\right) \cdot \mathbf{v} \frac{\partial n_{0}}{\partial \epsilon} = L_{0} (\varphi) + L_{1} (\varphi).}\tag{82.12}\label{eq:82.12}\end{equation*}
-
 The two terms on the right have quite different physical meanings: the first causes rapid energy relaxation, the second causes slow diffusive relaxation with respect to the direction of the quasi-momentum.
 
 There are two obvious properties of the operator \(L_{0}\). First, it is zero for any function of \(p_{F}\) only, since the difference \eqref{eq:82.11} is zero. Second, the integral
 \begin{equation*}\archiveformula{\int L_{0} (\varphi) d \eta = 0;}\tag{82.13}\label{eq:82.13}\end{equation*}
-
 \(L_{0}\) describes collisions in which only the energy changes, and \eqref{eq:82.13} simply states the conservation of the number of electrons having a given direction of p.
 
 We shall seek the solution of the transport equation in the form
 \begin{equation*}\archiveformula{\varphi (\eta , \mathbf{p}_{F}) = a (\mathbf{p}_{F}) + b (\eta , \mathbf{p}_{F}),}\tag{82.14}\label{eq:82.14}\end{equation*}
 where \(a(\mathbf{p}_F)\) is a function of \(\mathbf{p}_F\) only, and \(|a|\gg |b|\). The fact that \(a\) (for which the part \(L_0\) of the collision integral is zero) is large expresses the rapidity of the energy relaxation. Substituting \eqref{eq:82.14} in \eqref{eq:82.12} and neglecting the relatively small term \(L_{1}(b)\), we find
 \begin{equation*}\archiveformula{- \left(e \mathbf{E} + \frac{\eta}{T} \nabla T\right) \cdot \mathbf{v} \frac{\partial n_{0}}{\partial \epsilon} = L_{0} (b) + L_{1} (a).}\tag{82.15}\label{eq:82.15}\end{equation*}
-
-The two terms on the right are in general of the same order of magnitude. However, in the calculation of electrical or thermal conductivity, only one of these terms is important, as can be seen by means of the fact that the linearized electron–phonon operator \(I_{qgh}\) (and therefore \(L_{0}\) and \(L_{1}\) ) acting on the function \(\varphi(\eta, p_{F})\) does not change its parity with respect to \(\eta\uparrow\). We therefore divide \(\varphi\) into parts \(\varphi_{g}\) and \(\varphi_{u}\) even and odd with respect to \(\eta\):
-
-\archivenote{\(^{7}\) This has been shown in \hyperref[sec:79]{\S~79} for \(I_{eph}^{(1)}\). We shall not pause to give the exactly similar proof for \(I_{eph,e}\).}
-
+The two terms on the right are in general of the same order of magnitude. However, in the calculation of electrical or thermal conductivity, only one of these terms is important, as can be seen by means of the fact that the linearized electron–phonon operator \(I_{e,ph}\) (and therefore \(L_{0}\) and \(L_{1}\) ) acting on the function \(\varphi(\eta, p_{F})\) does not change its parity with respect to \(\eta\).\footnote{This has been shown in \hyperref[sec:79]{\S~79} for \(I_{eph}^{(1)}\). We shall not pause to give the exactly similar proof for \(I_{eph,e}\).} We therefore divide \(\varphi\) into parts \(\varphi_{g}\) and \(\varphi_{u}\) even and odd with respect to \(\eta\):
+% Note attached at its original reference.
 % Source PDF p. 358
 \begin{equation*}\archiveformula{\varphi_{g} = a + b_{g}, \quad \varphi_{u} = b_{u}}\end{equation*}
-
 (the function \(a\) independent of \(\eta\) is obviously even). Substitution of \(\varphi = \varphi_{\mathrm{g}} + \varphi_{\mathrm{u}}\) in \eqref{eq:82.15}, followed by separation of the terms odd and even in \(\eta\), gives two equations:
-\begin{equation*}\archiveformula{- \frac{\eta}{T} \frac{\partial n_{0}}{\partial \epsilon} \mathbf{v}_{F}. \nabla T = L_{0} (b_{u}),}\tag{82.16}\label{eq:82.16}\end{equation*}
-\begin{equation*}\archiveformula{- \frac{\partial n_{0}}{\partial \epsilon} e \mathbf{E}. \mathbf{v}_{F} = L_{0} (b_{g}) + L_{1} (a);}\tag{82.17}\label{eq:82.17}\end{equation*}
+\begin{equation*}\archiveformula{- \frac{\eta}{T} \frac{\partial n_{0}}{\partial \epsilon} \mathbf{v}_{F}\cdot \nabla T = L_{0} (b_{u}),}\tag{82.16}\label{eq:82.16}\end{equation*}
+\begin{equation*}\archiveformula{- \frac{\partial n_{0}}{\partial \epsilon} e \mathbf{E}\cdot \mathbf{v}_{F} = L_{0} (b_{g}) + L_{1} (a);}\tag{82.17}\label{eq:82.17}\end{equation*}
 on the left-hand sides, the velocity v has been replaced, with sufficient accuracy, by the velocity \(v_{F}\) on the Fermi surface, which is independent of \(\eta\). Integration of the second equation with respect to \(\eta\) gives
 \begin{equation*}\archiveformula{e \mathbf{E} \cdot \mathbf{v}_{F} = \int L_{1} (a) d \eta ,}\tag{82.18}\label{eq:82.18}\end{equation*}
 since by \eqref{eq:82.13} the \(L_{0}\) term disappears.
 
-The heat flux (for E=0) is entirely determined by the solution of equation \eqref{eq:82.16}, which contains only the operator \(L_{q}\): as we should expect, it depends on the electron energy relaxation processes. It is calculated from that solution as the integral
-\begin{equation*}\archiveformula{\mathbf{q}^{\prime} = \int \mathbf{v} \eta \delta \bar{n}. 2 d^{3} p / (2 \pi)^{3} \approx - \int \mathbf{v}_{F} \eta \frac{\partial n_{0}}{\partial \eta} b_{u} \frac{2 d^{3} p}{(2 \pi)^{3}};}\tag{82.19}\label{eq:82.19}\end{equation*}
+The heat flux (for E=0) is entirely determined by the solution of equation \eqref{eq:82.16}, which contains only the operator \(L_0\): as we should expect, it depends on the electron energy relaxation processes. It is calculated from that solution as the integral
+\begin{equation*}\archiveformula{\mathbf{q}^{\prime} = \int \mathbf{v} \eta \delta \tilde n\, 2 d^{3} p / (2 \pi)^{3} \approx - \int \mathbf{v}_{F} \eta \frac{\partial n_{0}}{\partial \eta} b_{u} \frac{2 d^{3} p}{(2 \pi)^{3}};}\tag{82.19}\label{eq:82.19}\end{equation*}
 the part of \(\varphi\) that is even in \(\eta\) makes no contribution, because the resulting integrand is an odd function.
 
-The operator \(L_{a}\) is the principal part of the electron–phonon collision integral. The corresponding effective collision frequency is therefore \(\nu_{cfb}\) from \eqref{eq:82.7}; more precisely, this quantity is the effective collision frequency as regards energy exchange. The corresponding electron mean free path is \(I - v_{F}/v_{eff}\). The thermal conductivity can be estimated from the formula \eqref{eq:7.10} in the kinetic theory of gases: \(\kappa \sim c\bar{c}IN\). In the present case, \(N\) is the number density of electrons, \(c\) the electronic part of the specific heat (per conduction electron) and \(\vec{v} \sim v_{F}\). The quantities \(N\) and \(v_{F}\) are independent of the temperature; the specific heat of an electron Fermi liquid is proportional to \(T\), and from \eqref{eq:82.7} the mean free path \(l \propto T^{-2}\). Since the heat flux thus calculated refers to \(\mathbf{E} = 0\), the coefficient in it is not the thermal conductivity \(\kappa\) itself but \(\kappa' = \kappa + T\sigma\alpha'\); see \eqref{eq:78.3}. Thus \(\kappa' \propto T^{-2}\). The term \(T\sigma\alpha^2\) is small in comparison with \(\kappa'\) (see the next-but-one footnote), and so \(\kappa \propto T^{-2}\). Putting, for a rough estimate, \(c \sim m^{*}p_{F}I/Nh^3\) in ordinary units (SP 2, (1.15)), we find
+The operator \(L_0\) is the principal part of the electron–phonon collision integral. The corresponding effective collision frequency is therefore \(\nu_{e,ph}\) from \eqref{eq:82.7}; more precisely, this quantity is the effective collision frequency as regards energy exchange. The corresponding electron mean free path is \(l\sim v_F/\nu_{e,ph}\). The thermal conductivity can be estimated from the formula \eqref{eq:7.10} in the kinetic theory of gases: \(\kappa \sim c\bar v l N\). In the present case, \(N\) is the number density of electrons, \(c\) the electronic part of the specific heat (per conduction electron) and \(\bar v \sim v_{F}\). The quantities \(N\) and \(v_{F}\) are independent of the temperature; the specific heat of an electron Fermi liquid is proportional to \(T\), and from \eqref{eq:82.7} the mean free path \(l \propto T^{-3}\). Since the heat flux thus calculated refers to \(\mathbf{E} = 0\), the coefficient in it is not the thermal conductivity \(\kappa\) itself but \(\kappa' = \kappa + T\sigma\alpha^2\); see \eqref{eq:78.3}. Thus \(\kappa' \propto T^{-2}\). The term \(T\sigma\alpha^2\) is small in comparison with \(\kappa'\) (see the next-but-one footnote), and so \(\kappa \propto T^{-2}\). Putting, for a rough estimate, \(c \sim m^{*}p_F T/(N\hbar^3)\) in ordinary units (SP 2, (1.15)), we find
 \begin{equation*}\archiveformula{\kappa \sim (\epsilon_{F} p_{F} / \hbar^{2}) \Theta^{2} / T^{2}.}\tag{82.20}\label{eq:82.20}\end{equation*}
 
 % Source PDF p. 359
-The electrical conductivity is obtained by solving the equation \eqref{eq:82.18}, which contains only the operator \(L_{i}\): as is to be expected, the electric current depends on the processes of relaxation with respect to directions of the electron quasi-momentum. It has been noted at the beginning of \hyperref[sec:81]{\S~81} that these processes are of the nature of diffusion along the Fermi surface. We shall show in \hyperref[sec:83]{\S~83} how the transport equation \eqref{eq:82.18} can in fact be put into the form of a diffusion equation. The temperature dependence of the electrical conductivity, however, can be ascertained from the following simple arguments.
+The electrical conductivity is obtained by solving the equation \eqref{eq:82.18}, which contains only the operator \(L_1\): as is to be expected, the electric current depends on the processes of relaxation with respect to directions of the electron quasi-momentum. It has been noted at the beginning of \hyperref[sec:81]{\S~81} that these processes are of the nature of diffusion along the Fermi surface. We shall show in \hyperref[sec:83]{\S~83} how the transport equation \eqref{eq:82.18} can in fact be put into the form of a diffusion equation. The temperature dependence of the electrical conductivity, however, can be ascertained from the following simple arguments.
 
-The movement along the Fermi surface takes place in small jumps \(k \sim T / u\); this acts as the "mean free path" \(l_{\mathrm{p}}\) in momentum space, and the frequency of "scattering events" is the same as the electron-phonon collision frequency \(\nu_{\mathrm{cgb}}\). The diffusion coefficient along the Fermi surface can be estimated by the formula \(D \sim li \sim l^2\nu\) from the kinetic theory of gases, with \(l\) and \(\nu\) replaced by \(l_{\mathrm{p}}\) and \(\nu_{\mathrm{cgb}}\). We thus have (in ordinary units)
+The movement along the Fermi surface takes place in small jumps \(k \sim T / u\); this acts as the "mean free path" \(l_{\mathrm{p}}\) in momentum space, and the frequency of "scattering events" is the same as the electron-phonon collision frequency \(\nu_{\mathrm{e,ph}}\). The diffusion coefficient along the Fermi surface can be estimated by the formula \(D \sim l\bar v \sim l^2\nu\) from the kinetic theory of gases, with \(l\) and \(\nu\) replaced by \(l_{\mathrm{p}}\) and \(\nu_{\mathrm{e,ph}}\). We thus have (in ordinary units)
 \begin{equation*}\archiveformula{D_{p} \sim (p_{F}^{2} \Theta / \hbar) (T / \Theta)^{5}.}\tag{82.21}\label{eq:82.21}\end{equation*}
 
-From this we can find the relaxation time which is to appear in the estimate of the electrical conductivity according to (78,16): \(\sigma \sim e^{\prime}N\sigma \gamma /p_{F}\). It is the time in which the electron quasi-momentum changes by an amount of the order of itself. That is, in the time \(\tau\) the electron must diffuse a distance \(\sim p_F\) along the Fermi surface. In a diffusional motion, the mean square of the displacement is proportional to the time (and to the diffusion coefficient). We thus find \(p_F^2\sim D_\tau \pi\), and for the conductivity (in ordinary units)
+From this we can find the relaxation time which is to appear in the estimate of the electrical conductivity according to \eqref{eq:78.16}: \(\sigma \sim e^2Nv_F\tau /p_{F}\). It is the time in which the electron quasi-momentum changes by an amount of the order of itself. That is, in the time \(\tau\) the electron must diffuse a distance \(\sim p_F\) along the Fermi surface. In a diffusional motion, the mean square of the displacement is proportional to the time (and to the diffusion coefficient). We thus find \(p_F^2\sim D_p\tau\), and for the conductivity (in ordinary units)
 \begin{equation*}\archiveformula{\sigma \sim (\hbar e^{2} N / m^{*} \Theta) (\Theta / T)^{5}.}\tag{82.22}\label{eq:82.22}\end{equation*}
-
-At low temperatures, therefore, the conductivity is proportional to \(T^{-5}\).†
+At low temperatures, therefore, the conductivity is proportional to \(T^{-5}\).\footnote{This result was first derived by F. Bloch (1929).}
 
 Let us now consider the thermoelectric coefficient. Here the position is similar to that at high temperatures. If the current j is calculated from the function \(b_{u}\), the solution of \eqref{eq:82.16}, then, since this is an odd function of \(\eta\), the integral is zero in the first approximation, and a non-zero result is obtained only when we include the next term in \(\eta/\epsilon_{F}\) in the expansion of the integrand. As when \(T \gg \Theta\), this gives the thermoelectric coefficient (in ordinary units)
-\begin{equation*}\archiveformula{\alpha^{1} \sim T / e \epsilon_{F},}\tag{82.23}\label{eq:82.23}\end{equation*}
-instead of the "normal" order of magnitude \(\alpha \sim 1 / e.\dagger\)
+\begin{equation*}\archiveformula{\alpha^{I} \sim T / e \epsilon_{F},}\tag{82.23}\label{eq:82.23}\end{equation*}
+instead of the "normal" order of magnitude \(\alpha \sim 1 / e\).\footnote{From the estimates \eqref{eq:82.20}-\eqref{eq:82.23} we see that \(T\alpha^{2}\sigma/\kappa\sim (\Theta/\epsilon_{F})^{2}\ll1\), and this justifies the approximation used in deriving \eqref{eq:82.20}.}
 
-Another contribution to the thermoelectric coefficient arises from the term \(\chi_{t}\), neglected in \eqref{eq:82.5}, in the phonon function \(\chi\): this contribution is due to the phonon drag acting on the electrons. If this term is retained, the collision integral \eqref{eq:82.9}
-
-\archivenote{\(^{†}\) This result was first derived by F. Bloch (1929).}
-
-\archivenote{\(\dagger\) From the estimates \eqref{eq:82.20}-\eqref{eq:82.23} we see that \(T\alpha^{2}\sigma/\kappa-(\Theta/\epsilon_{F})^{2}\ll1\), and this justifies the approximation used in deriving \eqref{eq:82.21}.}
-
+Another contribution to the thermoelectric coefficient arises from the term \(\chi_1\), neglected in \eqref{eq:82.5}, in the phonon function \(\chi\): this contribution is due to the phonon drag acting on the electrons. If this term is retained, the collision integral \eqref{eq:82.9}
+% Note attached at its original reference.
+% Note attached at its original reference.
 % Source PDF p. 360
 contains a further term
-\begin{equation*}\archiveformula{I_{\epsilon \phi \mathrm{h}}^{(2)} (\chi_{1}) \sim \nu_{\epsilon \phi \mathrm{h}} \chi_{1} \partial N_{0} / \partial \omega \sim - \nu_{\epsilon \phi \mathrm{h}} u | \nabla T | / \nu_{\mathrm{ph}, e} T,}\tag{82.24}\label{eq:82.24}\end{equation*}
+\begin{equation*}\archiveformula{I_{e,\mathrm{ph}}^{(2)} (\chi_{1}) \sim \nu_{e,\mathrm{ph}} \chi_{1} \partial N_{0} / \partial \omega \sim - \nu_{e,\mathrm{ph}} u | \nabla T | / \nu_{\mathrm{ph}, e} T,}\tag{82.24}\label{eq:82.24}\end{equation*}
 which may then be taken to the left-hand side of the transport equation \eqref{eq:82.12}, where it is to be compared with the term
-\begin{equation*}\archiveformula{- \frac{\partial n_{0}}{\partial T} \frac{\eta}{T} \mathbf{v}. \nabla T.}\tag{82.25}\label{eq:82.25}\end{equation*}
-
+\begin{equation*}\archiveformula{- \frac{\partial n_{0}}{\partial \epsilon} \frac{\eta}{T} \mathbf{v}\cdot \nabla T.}\tag{82.25}\label{eq:82.25}\end{equation*}
 The term \eqref{eq:82.24} is small in comparison with \eqref{eq:82.25}, in the ratio \(T^{2}/\Theta^{2}\): the estimate is analogous to \eqref{eq:82.8}. The inclusion of it, however, gives a term proportional to \(\nabla T\) in the solution \(\varphi\) of the transport equation, and this is not an odd function of \(\eta\). Hence, in calculating the relevant contribution to the current, there is no further small factor, and the thermoelectric coefficient contains a term
-\begin{equation*}\archiveformula{\alpha^{\mathrm{u}} \sim T^{2} / e \Theta^{2}}\tag{82.26}\label{eq:82.26}\end{equation*}
-
-(L. É. Gurevich, 1946).†
+\begin{equation*}\archiveformula{\alpha^{II} \sim T^{2} / e \Theta^{2}}\tag{82.26}\label{eq:82.26}\end{equation*}
+(L. É. Gurevich, 1946).\footnote{Here, the following comment is necessary. Since the phonon quasi-momentum is small, the law of conservation of energy gives \(\epsilon(p)-\epsilon(p-k)\simeq\mathbf v_F\cdot\mathbf k=\omega(k)\), from which we see that the angle \(\theta\) between \(v_F\) and \(k\) is almost \(\pi/2:\cos\theta\sim\omega/(v_F k)\sim u/v_F\ll1\). In the isotropic case the quasi-momentum \(k\) and the velocity \(u\) of the phonon are in the same direction, and so the product \(u \cdot v_F\) is also small. A similar product occurs in the integral which gives the current in terms of the function \(\varphi\) proportional to \(u \cdot \nabla T\); this would cause, in the isotropic case, an additional small factor in \(\alpha^{II}\). In an anisotropic crystal, however, including those with cubic symmetry, there is in general no reason for such a small factor to occur.}
 
 As the temperature decreases, so does the electron-phonon collision frequency, and ultimately the collisions between electrons and impurity atoms become predominant in causing the electrical and thermal resistance. Because of the different temperature dependence, the transition to "residual thermal resistance" takes place later than that to residual electrical resistance.
 
 In very pure metals, there can exist a range of temperatures in which the transport properties of the metal are governed by collisions between electrons. The corresponding mean free path in the electron liquid in a metal, as in any Fermi liquid, varies with the temperature as \(T^{-2}\), and the small expansion parameter is the ratio \(T/\epsilon_{F}\) (see \hyperref[sec:75]{\S~75}). When \(T \sim \epsilon_{F}\), this mean free path must become \(\sim d\), and so
-\begin{equation*}\archiveformula{l_{r e} \sim d (\epsilon_{F} / T)^{2}.}\tag{82.27}\label{eq:82.27}\end{equation*}
-
+\begin{equation*}\archiveformula{l_{ee} \sim d (\epsilon_{F} / T)^{2}.}\tag{82.27}\label{eq:82.27}\end{equation*}
 The temperature dependence of the electrical and thermal conductivities is then
 \begin{equation*}\archiveformula{\sigma \propto T^{- 2}, \kappa \propto T^{- 1}}\tag{82.28}\label{eq:82.28}\end{equation*}
-
-(L. D. Landau and I. Ya. Pomeranchuk 1936). When the temperature falls, the effective electron-electron collision frequency \(\nu_{\mathrm{cr}}\) decreases more slowly than the electron-phonon collision frequency \(\nu_{\mathrm{c.ph}}\). However, since the small parameter in \(\nu_{\mathrm{cr}}\) is \(T/\epsilon_{F}\), and not \(T/\Theta\) as in \(\nu_{e,\phi}\), electron–electron collisions can play a predominant role only at very low temperatures.
-
-\archivenote{\(^{1}\) Here, the following comment is necessary. Since the phonon quasi-momentum is small, the law of conservation of energy gives \(e(p) = e(p-k) = v_{R}\), \(k = x_0(k)\), from which we see that the angle \(\theta\) between \(v_{r}\) and \(k\) is almost \(i: \cos \theta - u_i v_k \sim u_i v_r \sim t_1\). In the isotropic case the quasi-momentum \(k\) and the velocity \(u\) of the phonon are in the same direction, and so the product \(u \cdot v_{r}\) is also small. A similar product occurs in the integral which gives the current in terms of the function \(\varphi\) proportional to \(u \cdot v_T\); this would cause, in the isotropic case, an additional small factor in \(a^B\). In an anisotropic crystal, however, including these with cubic symmetry, there is in general no reason for such a small factor to occur.}
+(L. D. Landau and I. Ya. Pomeranchuk 1936). When the temperature falls, the effective electron-electron collision frequency \(\nu_{\mathrm{ee}}\) decreases more slowly than the electron-phonon collision frequency \(\nu_{\mathrm{e,ph}}\). However, since the small parameter in \(\nu_{\mathrm{ee}}\) is \(T/\epsilon_{F}\), and not \(T/\Theta\) as in \(\nu_{e,ph}\), electron–electron collisions can play a predominant role only at very low temperatures.
+% Note attached at its original reference.
 
 % Source PDF p. 361
 Note also that the laws \eqref{eq:82.28} can in principle relate to cases with either open or closed Fermi surfaces. Since the electron quasi-momenta are large, the necessary existence of Umklapp processes does not in general give rise to any additional small factor for closed Fermi surfaces.

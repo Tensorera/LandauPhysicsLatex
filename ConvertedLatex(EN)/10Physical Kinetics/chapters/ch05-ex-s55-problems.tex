@@ -3,37 +3,31 @@
 % Source PDF p. 239
 \noindent \textbf{PROBLEM 1.} Find the permittivity tensor for a magnetoactive plasma at \(\omega \lesssim |k_{e}|v_{Te}\); the conditions \eqref{eq:55.4} also are assumed satisfied.
 
-\noindent \textbf{SOLUTION.} In the zero-order approximation with respect to the small parameter \(k_{\mathrm{L}}v_{\mathrm{Td}} / \omega_{\mathrm{Bt}}\), the distribution function for this case (the \(s = 0\) term in the Fourier series \eqref{eq:53.14}, \eqref{eq:53.15}) is
+\noindent \textbf{SOLUTION.} In the zero-order approximation with respect to the small parameter \(k_{\perp}v_{\mathrm{Te}} / \omega_{\mathrm{Be}}\), the distribution function for this case (the \(s = 0\) term in the Fourier series \eqref{eq:53.14}, \eqref{eq:53.15}) is
 \begin{equation*}\archiveformula{\delta f = Q_{0} \omega_{B e} / i (k_{z} v_{z} - \omega),}\end{equation*}
 where
-\begin{equation*}\archiveformula{Q_{0} = - \frac{e f_{0}}{\omega_{\mathrm{Be}} T} \frac{1}{2 \pi} \int_{0}^{2 \pi} E. v d \tau = - \frac{e v_{t} E_{t}}{\omega_{\mathrm{Be}} T} f_{0}.}\end{equation*}
+\begin{equation*}\archiveformula{Q_{0} = - \frac{e f_{0}}{\omega_{\mathrm{Be}} T} \frac{1}{2 \pi} \int_{0}^{2 \pi} \mathbf E\cdot\mathbf v d \tau = - \frac{e v_{z} E_{z}}{\omega_{\mathrm{Be}} T} f_{0}.}\end{equation*}
 
-† In the limit \(B_{0}\rightarrow0\), the damping of course reappears because of electrons that satisfy the condition \(\omega=k_{1}v=k_{2}v_{1}\).
-
+% Restored original note.
 % Source PDF p. 240
 With this function \(\delta f\), the polarization vector \(P\) is in the \(z\) -direction, and the only non-zero component of the tensor \(\epsilon_{op} - \delta_{op}\) is
-\begin{equation*}\archiveformula{\epsilon_{m} - 1 = \frac{4 \pi e^{2}}{\omega T} \int \frac{f_{0} (p) v_{z}^{2} d^{3} p}{k_{z} v_{z} - \omega - i 0}.}\end{equation*}
-
+\begin{equation*}\archiveformula{\epsilon_{zz} - 1 = \frac{4 \pi e^{2}}{\omega T} \int \frac{f_{0} (p) v_{z}^{2} d^{3} p}{k_{z} v_{z} - \omega - i 0}.}\end{equation*}
 After the identical transformation
 \begin{equation*}\archiveformula{v_{z}^{2} = \frac{1}{k_{z}} (k_{z} v_{z} - \omega) v_{z} + \frac{\omega}{k_{z}} v_{z},}\end{equation*}
 the integral of the first term over \(dp_{2}\) gives zero, and the second term yields the result
-\begin{equation*}\archiveformula{\epsilon_{z} = 1 = \frac{\Omega_{e}^{2}}{k_{z}^{2} v_{f e}^{2}} [ F (\omega / \sqrt{2} | k_{z} | v_{f e}) + 1 ],}\end{equation*}
-
+\begin{equation*}\archiveformula{\epsilon_{zz} - 1 = \frac{\Omega_{e}^{2}}{k_{z}^{2} v_{T e}^{2}} [ F (\omega / \sqrt{2} | k_{z} | v_{T e}) + 1 ],}\end{equation*}
 The imaginary part of this is
-\begin{equation*}\archiveformula{\epsilon_{x z}^{u} = \frac{\pi^{1 / 2} \omega \Omega_{e}^{2}}{2^{1 / 2} | k_{z} |^{3} v_{T e}^{3}} \exp (- \omega^{2} / 2 k_{z}^{2} v_{T e}^{2}).}\end{equation*}
+\begin{equation*}\archiveformula{\epsilon_{zz}^{\prime\prime} = \frac{\pi^{1 / 2} \omega \Omega_{e}^{2}}{2^{1 / 2} | k_{z} |^{3} v_{T e}^{3}} \exp (- \omega^{2} / 2 k_{z}^{2} v_{T e}^{2}).}\end{equation*}
 
 \noindent \textbf{PROBLEM 2.} Find the anti-Hermitian part of the permittivity tensor for an ultra-relativistic magnetoactive electron plasma in the limit \(k \rightarrow 0\).
 
 \noindent \textbf{SOLUTION.} In the relativistic case, the transport equation \eqref{eq:53.5} remains unchanged, but in the transformation to \eqref{eq:53.6} the relativistic relation \(p = \epsilon v / c^2\) (where \(\epsilon\) is the electron energy) in place of \(p = mv\) replaces \(e_{\alpha \beta}\), by \(e_{\alpha \beta} m c^1 / c\); the subsequent formulae in \hyperref[sec:53]{\S~53}, with this change, then remain valid. When \(k = 0\), damping arises only from the simple cyclotron resonance. Hence, to calculate the anti-Hermitian part of \(e_{\alpha \beta}\), it is sufficient to take the term with \(s = 1\) in \eqref{eq:53.14} and \eqref{eq:53.15}. Analogously to \eqref{eq:55.5} and \eqref{eq:55.6}, we find
-\begin{equation*}\archiveformula{\delta f = - \frac{i e p_{1} c^{2} e^{n} f_{0}}{2 T \epsilon (\omega - \omega_{\mathrm{Br}} m c^{2} / \epsilon)} (E_{x} - i E_{y}).}\end{equation*}
-
-The ultra-relativistic \((T \gg mc^2)\) function \(f_0\) is†
-\begin{equation*}\archiveformula{f_{0} = (N_{e} c^{3} / 8 \pi T^{3}) e^{- a / T}.}\end{equation*}
-
+\begin{equation*}\archiveformula{\delta f = - \frac{i e p_{\perp} c^{2} e^{i\varphi} f_{0}}{2 T \epsilon (\omega - \omega_{\mathrm{Be}} m c^{2} / \epsilon)} (E_{x} - i E_{y}).}\end{equation*}
+The ultra-relativistic \((T \gg mc^2)\) function \(f_0\) is\footnote{In this expression, the normalization factor is written with ultra-relativistic accuracy; we cannot put \(\epsilon \approx cp\), on account of the subsequent integration with respect to p from 0 to \(\infty\).}
+\begin{equation*}\archiveformula{f_{0} = (N_{e} c^{3} / 8 \pi T^{3}) e^{- \epsilon / T}.}\end{equation*}
 The polarization vector is calculated as
-\begin{equation*}\archiveformula{P = \frac{e}{i \omega} \int(p c^{2} / \epsilon) \delta f d^{\prime} p,}\end{equation*}
+\begin{equation*}\archiveformula{P = \frac{e}{i \omega} \int(p c^{2} / \epsilon) \delta f d^{3} p,}\end{equation*}
 where \(d^3 p\) is to be expressed as \(p^2 dp do = p\epsilon d\epsilon do / c^2\). The integration over \(do\), with \(cp = (\epsilon^2 - m^2 c^4)^{10}\), gives
-\begin{equation*}\archiveformula{\begin{array}{r l} \epsilon_{i 1} - 1 & = \epsilon_{j j} - 1 = i \epsilon_{i j} \\ & = - \frac{\Omega_{e}^{2} m c^{2}}{12 \omega^{2} T^{2}} \int_{m^{2}}^{\infty} \frac{(\epsilon^{2} - m^{2} c^{4})^{3 / 2} e^{- \alpha T} d \epsilon}{\epsilon - \omega_{0} m c^{2} / \omega + i 0}. \end{array}}\end{equation*}
-
-The integral has an imaginary part if the pole \(\epsilon = \omega n, mc^2 l_{\omega}\) lies in the range of integration, i.e. if \(\omega < \omega_{\mathrm{B}}\). In this case the final result is
-\begin{equation*}\archiveformula{\epsilon_{x x}^{\prime \prime} = \epsilon_{y y}^{\prime \prime} = \epsilon_{x y}^{\prime} = \frac{\pi \Omega_{e}^{2} \omega^{3}}{12 \omega^{3}} \left(1 - \frac{\omega^{2}}{\omega_{B e}^{2}}\right)^{3 / 2} \exp \left(- \frac{m c^{2} \omega_{B e}}{\omega T}\right).}\end{equation*}
+\begin{equation*}\archiveformula{\begin{array}{r l} \epsilon_{x x} - 1 & = \epsilon_{y y} - 1 = i \epsilon_{x y} \\ & = - \frac{\Omega_{e}^{2} m c^{2}}{12 \omega^{2} T^{4}} \int_{mc^2}^{\infty} \frac{(\epsilon^{2} - m^{2} c^{4})^{3 / 2} e^{- \epsilon/T} d \epsilon}{\epsilon - \omega_{Be} m c^{2} / \omega + i 0}. \end{array}}\end{equation*}
+The integral has an imaginary part if the pole \(\epsilon = \omega_{Be}mc^2/\omega\) lies in the range of integration, i.e. if \(\omega < \omega_{\mathrm{Be}}\). In this case the final result is
+\begin{equation*}\archiveformula{\epsilon_{x x}^{\prime \prime} = \epsilon_{y y}^{\prime \prime} = \epsilon_{x y}^{\prime} = \frac{\pi \Omega_{e}^{2} \omega_{Be}^{3}}{12 \omega^{5}}\left(\frac{mc^2}{T}\right)^4 \left(1 - \frac{\omega^{2}}{\omega_{B e}^{2}}\right)^{3 / 2} \exp \left(- \frac{m c^{2} \omega_{B e}}{\omega T}\right).}\end{equation*}

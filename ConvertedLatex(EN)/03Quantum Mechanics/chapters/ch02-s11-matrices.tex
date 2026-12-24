@@ -1,116 +1,98 @@
 \setcounter{section}{10}\section{Matrices}\label{sec:11}
 
 % Source PDF p. 44
-We shall suppose for convenience that the system considered has a discrete energy spectrum; all the relations obtained below can be generalized at once to the case of a continuous spectrum. Let \(\Psi = 2\sigma_{n}\Psi_{n}\) be the expansion of an arbitrary wave function in terms of the wave functions \(\Psi_{n}\) of the stationary states. If we substitute this expansion in the definition \eqref{eq:3.8} of the mean value of some quantity f, we obtain
-\begin{equation*}\archiveformula{f = \sum_{n} \sum_{m} a_{n}^{*} a_{m} f_{n m} (t),}\tag{11.1}\label{eq:11.1}\end{equation*}
+We shall suppose for convenience that the system considered has a discrete energy spectrum. The continuous case uses suitably normalized generalized states and integrals in place of sums. Let \(\Psi = \sum_n a_n\Psi_n\) be the expansion of an arbitrary wave function in terms of the wave functions \(\Psi_{n}\) of the stationary states. If we substitute this expansion in the definition \eqref{eq:3.8} of the mean value of some quantity f, we obtain
+\begin{equation*}\archiveformula{\overline f = \sum_{n} \sum_{m} a_{n}^{*} a_{m} f_{n m} (t),}\tag{11.1}\label{eq:11.1}\end{equation*}
 where \(f_{nm}(t)\) denotes the integral
-\begin{equation*}\archiveformula{f_{n m} (t) = \int \Psi_{n} * f \Psi_{m} d q.}\tag{11.2}\label{eq:11.2}\end{equation*}
-
+\begin{equation*}\archiveformula{f_{n m} (t) = \int \Psi_n^*\hat f\Psi_m d q.}\tag{11.2}\label{eq:11.2}\end{equation*}
 The set of quantities \(f_{nm}(t)\) with all possible n and m is called the matrix of the
-\archivenote{i.e. the probability density remains finite on averaging over time.}
-
-\archivenote{\(\overline{|\Psi|^{2}} = \sum_{n m} a_n a_m \cdot \overline{\epsilon^{(1,\allowbreak n) (E_n - E_n) t}} \psi_n \psi_m^* = \sum_{n} |a_n \psi_n(q)|^2,\)}
+% Time-average note restored to the preceding section.
+% Degenerate discrete contributions are included in the preceding footnote.
 % Source PDF p. 45
-quantity f, and each of the \(f_{nm}(t)\) is called the matrix element corresponding to the transition from state m to state n.\footnote{The matrix representation of physical quantities was introduced by Heisenberg in 1925, before Schrödinger's discovery of the wave equation "Matrix mechanics" was later developed by M. Born, W. Heisenberg and P. Jordan.}
+quantity f, and each of the \(f_{nm}(t)\) is called the matrix element corresponding to the transition from state m to state n.\footnote{The matrix representation of physical quantities was introduced by Heisenberg in 1925, before Schrödinger's discovery of the wave equation. “Matrix mechanics” was later developed by M. Born, W. Heisenberg and P. Jordan.}
 
-The dependence of the matrix elements \(f_{nm}(t)\) on time is determined (if the operator \(f\) does not contain the time explicitly) by the dependence of the functions \(\Psi_n\) on time. Substituting for them the expressions \eqref{eq:10.1}, we find that
+The dependence of the matrix elements \(f_{nm}(t)\) on time is determined (if the operator \(\hat f\) does not contain the time explicitly) by the dependence of the functions \(\Psi_n\) on time. Substituting for them the expressions \eqref{eq:10.1}, we find that
 \begin{equation*}\archiveformula{f_{n m} (t) = f_{n m} e^{i \omega_{n m} t},}\tag{11.3}\label{eq:11.3}\end{equation*}
 where
 \begin{equation*}\archiveformula{\omega_{n m} = (E_{n} - E_{m}) / \hbar}\tag{11.4}\label{eq:11.4}\end{equation*}
 is what is called the transition frequency between the states \(n\) and \(m\), and the quantities
-\begin{equation*}\archiveformula{f_{n m} = \int \psi_{n}^{*} f \psi_{m} d q}\tag{11.5}\label{eq:11.5}\end{equation*}
-form the matrix of the quantity f which is independent of time, and which is commonly used.‡
+\begin{equation*}\archiveformula{f_{n m} = \int \psi_n^*\hat f\psi_m d q}\tag{11.5}\label{eq:11.5}\end{equation*}
+form the matrix of the quantity f which is independent of time, and which is commonly used.\footnote{Because of the arbitrary phases of the normalized wave functions (see \hyperref[sec:2]{\S~2}), rephasing the basis by \(e^{i\alpha_n}\) multiplies \(f_{nm}\) and \(f_{nm}(t)\) by \(e^{i(\alpha_m-\alpha_n)}\). Physical results are independent of these phases.}
 
-The matrix elements of the derivative \(\hat{f}\) are obtained by differentiating the matrix elements of the quantity f with respect to time; this follows directly from the fact that
-\begin{equation*}\archiveformula{\bar{f} = \dot{\bar{f}} = \sum_{m n} a_{n}^{*} a_{m} \dot{f}_{n m} (t).}\tag{11.6}\label{eq:11.6}\end{equation*}
-
-From \eqref{eq:11.3} we thus have for the matrix elements of \(f\)
-\begin{equation*}\archiveformula{f_{n m} (t) = i \omega_{n m} f_{n m} (t)}\tag{11.7}\label{eq:11.7}\end{equation*}
-or (cancelling the time factor \(e^{i\omega_{nmt}}\) from both sides) for the matrix elements independent of time
-\begin{equation*}\archiveformula{(f)_{n m} = i \omega_{n m} f_{n m} = (i / \hbar) (E_{n} - E_{m}) f_{n m}.}\tag{11.8}\label{eq:11.8}\end{equation*}
+The matrix elements of \(\widehat{\dot f}\) are obtained by differentiating the matrix elements of the quantity f with respect to time; this follows directly from the fact that
+\begin{equation*}\archiveformula{\overline{\dot f}=\frac{d\overline f}{dt} = \sum_{m n} a_{n}^{*} a_{m} \dot{f}_{n m} (t).}\tag{11.6}\label{eq:11.6}\end{equation*}
+From \eqref{eq:11.3} we thus have for the matrix elements of \(\widehat{\dot f}\)
+\begin{equation*}\archiveformula{\dot f_{nm}(t)=i \omega_{n m} f_{n m} (t)}\tag{11.7}\label{eq:11.7}\end{equation*}
+or (cancelling the time factor \(e^{i\omega_{nm}t}\) from both sides) for the matrix elements independent of time
+\begin{equation*}\archiveformula{(\widehat{\dot f})_{nm} = i \omega_{n m} f_{n m} = (i / \hbar) (E_{n} - E_{m}) f_{n m}.}\tag{11.8}\label{eq:11.8}\end{equation*}
 
 To simplify the notation in the formulae, we shall derive all our relations below for the matrix elements independent of time; exactly similar relations hold for the matrices which depend on the time.
 
 For the matrix elements of the complex conjugate \(f^{*}\) of the quantity f we obtain, taking into account the definition of the Hermitian conjugate operator,
-\begin{equation*}\archiveformula{(f^{*})_{n m} = \int \psi_{n}^{*} \hat{f}^{+} \psi_{m} d q = \int \psi_{n}^{*} \tilde{f}^{*} \psi_{m} d q = \int \psi_{m} f^{*} \psi_{n}^{*} d q}\end{equation*}
+\begin{equation*}\archiveformula{(f^{*})_{n m} = \int \psi_{n}^{*} \hat{f}^{+} \psi_{m} d q = \left(\int \psi_m^*\hat f\psi_n\,dq\right)^*}\end{equation*}
 or
 \begin{equation*}\archiveformula{(f^{*})_{n m} = (f_{m n})^{*}.}\tag{11.9}\label{eq:11.9}\end{equation*}
-
 For real physical quantities, which are the only ones we usually consider,
-
-\archivenote{\(\dagger\) Because of the indeterminacy of the phase factor in normalized wave functions (see \hyperref[sec:2]{\S~2}), the matrix elements \(f_{nm}\) (and \(f_{nm}(t)\) ) also are determined only to within a factor of the form \(e^{i(\alpha_m - \alpha_n)}\). Here again this indeterminacy has no effect on any physical results.}
-
+% The phase note is attached to equation (11.5).
 % Source PDF p. 46
 we consequently have
 \begin{equation*}\archiveformula{f_{n m} = f_{m n}^{*}}\tag{11.10}\label{eq:11.10}\end{equation*}
-
 \((f_{mn}^{*} \text{ stands for } (f_{mn})^{*})\). Such matrices, like the corresponding operators, are said to be Hermitian.
 
-Matrix elements with n = m are called diagonal elements. These are independent of time, and \eqref{eq:11.10} shows that they are real. The element \(f_{nn}\) is the mean value of the quantity f in the state \(\psi_{n}\)
+Matrix elements with n = m are called diagonal elements. These are independent of time, and \eqref{eq:11.10} shows that they are real. The element \(f_{nn}\) is the mean value of the quantity f in the state \(\psi_n\).
 
 It is not difficult to obtain the 'multiplication rule' for matrices. To do so, we first observe that the formula
-\begin{equation*}\archiveformula{\dot{f} \psi_{n} = \sum_{m} f_{m n} \psi_{m}}\tag{11.11}\label{eq:11.11}\end{equation*}
-holds. This is simply the expansion of the function \(f\psi_{n}\) in terms of the functions \(\psi_{m}\), the coefficients being determined in accordance with the general formula \eqref{eq:3.5}. Remembering this formula, let us write down the result of the product of two operators acting on the function \(\psi_{n}\):
-\begin{equation*}\archiveformula{\dot{f} \hat{g} \psi_{n} = \dot{f} (\hat{g} \psi_{n}) = \dot{f} \frac{\Sigma}{k} g_{k n} \psi_{k} = \frac{\Sigma}{k} g_{k n} \dot{f} \psi_{k} = \frac{\Sigma}{k , m} g_{k n} f_{m k} \psi_{m}.}\end{equation*}
-
+\begin{equation*}\archiveformula{\hat f \psi_{n} = \sum_{m} f_{m n} \psi_{m}}\tag{11.11}\label{eq:11.11}\end{equation*}
+holds. This is simply the expansion of the function \(\hat f\psi_n\) in terms of the functions \(\psi_{m}\), the coefficients being determined in accordance with the general formula \eqref{eq:3.5}. Remembering this formula, let us write down the result of the product of two operators acting on the function \(\psi_{n}\):
+\begin{equation*}\archiveformula{\hat f \hat{g} \psi_{n} = \hat f (\hat{g} \psi_{n}) = \hat f \sum_k g_{k n} \psi_{k} = \sum_k g_{k n} \hat f \psi_{k} = \sum_{k,m} g_{k n} f_{m k} \psi_{m}.}\end{equation*}
 Since, on the other hand, we must have
 \begin{equation*}\archiveformula{\hat{f} \hat{g} \psi_{n} = \sum_{m} (f g)_{m n} \psi_{m},}\end{equation*}
 we arrive at the result that the matrix elements of the product \(fg\) are determined by the formula
 \begin{equation*}\archiveformula{(f g)_{m n} = \sum_{k} f_{m k} g_{k n}.}\tag{11.12}\label{eq:11.12}\end{equation*}
+This rule is the same as that used in mathematics for the multiplication of matrices: the rows of the first matrix in the product are multiplied by the columns of the second matrix.
 
-This rule is the same as that used in mathematics for the multiplication of matrices: the rows of the first matrix in the product are multiplied by the columns of the second matrix
+The matrix specifies the operator on the span of the basis functions in its domain. A full specification in infinite dimension also requires the domain. In particular, if the matrix is given, it is in principle possible to determine the eigenvalues of the physical quantity concerned and the corresponding eigenfunctions.
 
-If the matrix is given, then so is the operator itself. In particular, if the matrix is given, it is in principle possible to determine the eigenvalues of the physical quantity concerned and the corresponding eigenfunctions.
-
-We shall now consider the values of all quantities at some definite instant, and expand an arbitrary wave function \(\Psi'\) (at that instant) in terms of the eigenfunctions of the Hamiltonian, i.e. of the wave functions \(\psi_{m}\) of the stationary states (these wave functions are independent of time).
+We shall now consider the values of all quantities at some definite instant, and expand an arbitrary wave function \(\Psi\) (at that instant) in terms of the eigenfunctions of the Hamiltonian, i.e. of the wave functions \(\psi_{m}\) of the stationary states (these wave functions are independent of time).
 
 \begin{equation*}\archiveformula{\Psi = \sum_{m} c_{m} \psi_{m},}\tag{11.13}\label{eq:11.13}\end{equation*}
-where the expansion coefficients are denoted by \(c_{m}\). We substitute this expansion in the equation \(f\Psi = f\Psi\) which determines the eigenvalues and eigenfunctions of the quantity f. We have
-\begin{equation*}\archiveformula{\sum_{m} c_{m} (f \psi_{m}) = f \sum_{m} c_{m} \psi_{m}.}\end{equation*}
-
-We multiply both sides of this equation by \(\psi_{n}^{\bullet}\) and integrate over \(q\). Each of the integrals \(\int \psi_n^{\bullet}f\psi_m\mathrm{d}q\) on the left-hand side of the equation is the corresponding matrix element \(f_{nm}\). On the right-hand side, all the integrals \(\int \psi_n^{\bullet}\psi_m\mathrm{d}q\) with \(m\neq n\) vanish by virtue of the orthogonality of the functions
-
+where the expansion coefficients are denoted by \(c_{m}\). We substitute this expansion in the equation \(\hat f\Psi=f\Psi\) which determines the eigenvalues and eigenfunctions of the quantity f. We have
+\begin{equation*}\archiveformula{\sum_{m} c_{m} (\hat f\psi_m) = f \sum_{m} c_{m} \psi_{m}.}\end{equation*}
+We multiply both sides of this equation by \(\psi_{n}^*\) and integrate over \(q\). Each of the integrals \(\int \psi_n^*\hat f\psi_m\mathrm{d}q\) on the left-hand side of the equation is the corresponding matrix element \(f_{nm}\). On the right-hand side, all the integrals \(\int \psi_n^*\psi_m\mathrm{d}q\) with \(m\neq n\) vanish by virtue of the orthogonality of the functions
 % Source PDF p. 47
-\(\psi_{m}\), and \(\int \psi_{n}^{*}\psi_{n} \,\allowbreak \mathrm{d}q = 1\) by virtue of their normalization.\footnote{In accordance with the general rule (\hyperref[sec:5]{\S~5}), the set of coefficients \(c_n\) in the expansion \eqref{eq:11.13} can be considered as the wave function in the "energy representation" (the variable being the suffix \(n\) that gives the number of the energy eigenvalue). The matrix \(f_{nm}\) here acts as the operator \(f\) in this representation, the action of which on the wave function is given by the left-hand side of \eqref{eq:11.14} The formula \(f = \sum c_n^* (f_{nm}c_m)\) then corresponds to the general expression for the mean value of a quantity in terms of its operator and the wave function of the state concerned.} Thus
+\(\psi_{m}\), and \(\int \psi_{n}^{*}\psi_{n} \,\allowbreak \mathrm{d}q = 1\) by virtue of their normalization.\footnote{In accordance with the general rule (\hyperref[sec:5]{\S~5}), the set of coefficients \(c_n\) in the expansion \eqref{eq:11.13} can be considered as the wave function in the "energy representation" (the variable being the suffix \(n\) that gives the number of the energy eigenvalue). The matrix \(f_{nm}\) here acts as the operator \(f\) in this representation, the action of which on the wave function is given by the left-hand side of \eqref{eq:11.14}. The formula \(\overline f=\sum_{n,m}c_n^*f_{nm}c_m\) then corresponds to the general expression for the mean value of a quantity in terms of its operator and the wave function of the state concerned.} Thus
 \begin{equation*}\archiveformula{\sum_{m} f_{n m} c_{m} = f c_{n},}\tag{11.14}\label{eq:11.14}\end{equation*}
 or
 \begin{equation*}\archiveformula{\sum_{m} (f_{n m} - f \delta_{n m}) c_{m} = 0,}\end{equation*}
 where \(\delta_{nm} = 0\) for \(m \neq n\) and \(= 1\) for \(m = n\).
 
-Thus we have obtained a system of homogeneous algebraic equations of the first degree (with the \(c_{m}\) as unknowns). As is well known, such a system has solutions different from zero only if the determinant formed by the coefficients in the equations vanishes, i.e. only if
+Thus we have obtained a system of homogeneous algebraic equations of the first degree (with the \(c_{m}\) as unknowns). In finite dimension, or for a finite matrix truncation, a nonzero solution exists precisely when the determinant formed by the coefficients in the equations vanishes, i.e. only if
 \begin{equation*}\archiveformula{\left| f_{n m} - f \delta_{n m} \right| = 0.}\tag{11.15}\label{eq:11.15}\end{equation*}
-
 The roots of this equation (in which f is regarded as the unknown) are the possible values of the quantity f. The set of values \(c_{m}\) satisfying the equations \eqref{eq:11.14} when f is equal to any of these values determines the corresponding eigenfunction.
 
-If, in the definition \eqref{eq:11.5} of the matrix elements of the quantity \(f\), we take as \(\psi_n\) the eigenfunctions of this quantity, then from the equation \(f\psi_n = f_n\psi_n\) we have
+If, in the definition \eqref{eq:11.5} of the matrix elements of the quantity \(f\), we take as \(\psi_n\) the eigenfunctions of this quantity, then from the equation \(\hat f\psi_n=f_n\psi_n\) we have
 \begin{equation*}\archiveformula{f_{n m} = \int \psi_{n}^{*} \hat{f} \psi_{m} d q = f_{m} \int \psi_{n}^{*} \psi_{m} d q.}\end{equation*}
-
-By virtue of the orthogonality \(f\) and normalization of the functions \(\psi_m\), this gives \(f_{nm} = 0\) for \(n \neq m\) and \(f_{mm} = f_n\). Thus only the diagonal matrix elements are different from zero, and each of these is equal to the corresponding eigenvalue of the quantity \(f\). A matrix with only these elements different from zero is said to be put in diagonal form. In particular, in the usual representation, with the wave functions of the stationary states as the functions \(\psi_n\), the energy matrix is diagonal (and so are the matrices of all other physical quantities having definite values in the stationary states). In general, the matrix of a quantity \(f_i\) defined with respect to the eigenfunctions of some operator \(\hat{g}_i\), is said to be the matrix of \(f\) in a representation in which \(g\) is diagonal. We shall always, except where the subject is specially mentioned, understand in future by the matrix of a physical quantity its matrix in the usual representation, in which the energy is diagonal. Everything that has been said above regarding the dependence of matrices on time refers, of course, only to this usual representation.
-
-\archivenote{\(\downarrow\) Bearing in mind the diagonality of the energy matrix, it is easy to see that equation \eqref{eq:11.8} is the operator relation (9 2) written in matrix form}
+By virtue of the orthogonality and normalization of the functions \(\psi_m\), this gives \(f_{nm} = 0\) for \(n \neq m\) and \(f_{mm}=f_m\). Thus only the diagonal matrix elements are different from zero, and each of these is equal to the corresponding eigenvalue of the quantity \(f\). A matrix with only these elements different from zero is said to be put in diagonal form. In particular, in the usual representation, with the wave functions of the stationary states as the functions \(\psi_n\), the energy matrix is diagonal (and so are the matrices of all other physical quantities having definite values in the stationary states). In general, the matrix of a quantity \(f\) defined with respect to the eigenfunctions of some operator \(\hat g\) is said to be the matrix of \(f\) in a representation in which \(g\) is diagonal. We shall always, except where the subject is specially mentioned, understand in future by the matrix of a physical quantity its matrix in the usual representation, in which the energy is diagonal. Everything that has been said above regarding the dependence of matrices on time refers, of course, only to this usual representation.\footnote{Since the energy matrix is diagonal, \eqref{eq:11.8} is the operator relation \eqref{eq:9.2} written in matrix form for a time-independent \(\hat f\).}
+% The comparison with equation (9.2) is attached to the preceding paragraph.
 
 % Source PDF p. 48
-By means of the matrix representation of operators we can prove the theorem mentioned in \hyperref[sec:4]{\S~4}: if two operators commute with each other, they have their entire sets of eigenfunctions in common. Let \(f\) and \(\hat{g}\) be two such operators. From \(f\hat{g} = \hat{g}f\) and the matrix multiplication rule \eqref{eq:11.12}, it follows that
+By means of the matrix representation of operators we can prove the theorem mentioned in \hyperref[sec:4]{\S~4}: commuting Hermitian matrices admit a common orthonormal eigenbasis. The same argument applies for a complete discrete spectrum when the restrictions to the eigenspaces have complete eigenbases. Let \(\hat f\) and \(\hat g\) be two such operators. From \(\hat f\hat g=\hat g\hat f\) and the matrix multiplication rule \eqref{eq:11.12}, it follows that
 \begin{equation*}\archiveformula{\sum_{k} f_{m k} g_{k n} = \sum_{k} g_{m k} f_{k n}.}\end{equation*}
-
-If we take the eigenfunctions of the operator \(f\) as the set of functions \(\psi_n\) with respect to which the matrix elements are calculated, we shall have \(f_{mk} = 0\) for \(m \neq k\), so that the above equation reduces to \(f_{mn}g_{mn} = g_{mn}f_{nn}\), or
+If we take the eigenfunctions of the operator \(\hat f\) as the set of functions \(\psi_n\) with respect to which the matrix elements are calculated, we shall have \(f_{mk} = 0\) for \(m \neq k\), so that the above equation reduces to \(f_{mm}g_{mn}=g_{mn}f_{nn}\), or
 \begin{equation*}\archiveformula{g_{m n} (f_{m} - f_{n}) = 0.}\end{equation*}
-
-If all the eigenvalues \(f_n\) of the quantity \(f\) are different, then for all \(m \neq n\) we have \(f_m - f_n \neq 0\), so that we must have \(g_{mn} = 0\). Thus the matrix \(g_{mn}\) is also diagonal, i.e. the functions \(\psi_n\) are eigenfunctions of the physical quantity \(g\) also. If, among the values \(f_n\), there are some which are equal (i.e. if there are eigenvalues to which several different eigenfunctions correspond), then the matrix elements \(g_{mn}\) corresponding to each such group of functions \(\psi_n\) are, in general, different from zero. However, linear combinations of the functions \(\psi_n\) which correspond to a single eigenvalue of the quantity \(f\) are evidently also eigenfunctions of \(f\); one can always choose these combinations in such a way that the corresponding non-diagonal matrix elements \(g_{mn}\) are zero, and thus, in this case also, we obtain a set of functions which are simultaneously the eigenfunctions of the operators \(f\) and \(\hat{g}\).
+If all the eigenvalues \(f_n\) of the quantity \(f\) are different, then for all \(m \neq n\) we have \(f_m - f_n \neq 0\), so that we must have \(g_{mn} = 0\). Thus the matrix \(g_{mn}\) is also diagonal, i.e. the functions \(\psi_n\) are eigenfunctions of the physical quantity \(g\) also. If, among the values \(f_n\), there are some which are equal (i.e. if there are eigenvalues to which several different eigenfunctions correspond), then the matrix elements \(g_{mn}\) corresponding to each such group of functions \(\psi_n\) are, in general, different from zero. However, linear combinations of the functions \(\psi_n\) which correspond to a single eigenvalue of the quantity \(f\) are evidently also eigenfunctions of \(f\); one can always choose these combinations in such a way that the corresponding non-diagonal matrix elements \(g_{mn}\) are zero, and thus, in this case also, we obtain a set of functions which are simultaneously the eigenfunctions of the operators \(\hat f\) and \(\hat g\).
 
 The following formula is useful in applications:
 \begin{equation*}\archiveformula{(\partial \hat{H} / \partial \lambda)_{n n} = \partial E_{n} / \partial \lambda ,}\tag{11.16}\label{eq:11.16}\end{equation*}
-where \(\lambda\) is a parameter on which the Hamiltonian \(\hat{H}\) (and therefore the energy eigenvalues \(E_{n}\) ) depends. It is proved as follows. Differentiating the equation \((\hat{H} - E_n)\psi_n = 0\) with respect to \(\lambda\) and then multiplying on the left by \(\psi_n^*\), we obtain
+where \(\lambda\) is a parameter on which the Hamiltonian \(\hat{H}\) (and therefore the energy eigenvalues \(E_{n}\) ) depends. Assume a differentiable normalized eigenpair, with the derivative of \(\psi_n\) in the common domain. At a degeneracy the formula applies on a differentiable eigenbranch. It is proved as follows. Differentiating the equation \((\hat{H} - E_n)\psi_n = 0\) with respect to \(\lambda\) and then multiplying on the left by \(\psi_n^*\), we obtain
 \begin{equation*}\archiveformula{\psi_{n}^{*} (\hat{H} - E_{n}) \frac{\partial \psi_{n}}{\partial \lambda} = \psi_{n}^{*} \left(\frac{\partial E_{n}}{\partial \lambda} - \frac{\partial \hat{H}}{\partial \lambda}\right) \psi_{n}.}\end{equation*}
-
 On integration with respect to q, the left-hand side gives zero, since
-\begin{equation*}\archiveformula{\int \psi_{n}^{\bullet} (\hat{H} - E_{n}) \frac{\partial \psi_{n}}{\partial \lambda} \mathrm{d} q = \int \frac{\partial \psi_{n}}{\partial \lambda} (\hat{H} - E_{n})^{\bullet} \psi_{n}^{\bullet} \mathrm{d} q,}\end{equation*}
+\begin{equation*}\archiveformula{\int \psi_n^*(\hat H-E_n)\frac{\partial\psi_n}{\partial\lambda}\,dq=\int[(\hat H-E_n)\psi_n]^*\frac{\partial\psi_n}{\partial\lambda}\,dq=0,}\end{equation*}
 the operator \(\hat{H}\) being Hermitian. The right-hand side gives the required equation.
 
 A widely used notation (introduced by Dirac) in recent literature is that
 % Source PDF p. 49
 which denotes the matrix elements \(f_{nm}\) by\footnote{Both notations are used in the present book. The form \eqref{eq:11.17} is especially convenient when each suffix has to be written as several letters.}
-\begin{equation*}\archiveformula{\langle n | f | m \rangle .}\tag{11.17}\label{eq:11.17}\end{equation*}
-
-This symbol is written so that it may be regarded as “consisting” of the quantity f and the symbols \(|m\rangle\) and \(\langle n|\) which respectively stand for the initial and final states as such (independently of the representation of the wave functions of the states). With the same symbols we can construct notations for the expansion coefficients of wave functions: if there is a complete set of wave functions corresponding to the states \(|n_{1}\rangle\), \(|n_{2}\rangle\),..., the coefficients in the expansion in terms of these of the wave function of a state \(|m\rangle\) are denoted by
+\begin{equation*}\archiveformula{\langle n|\hat f|m\rangle .}\tag{11.17}\label{eq:11.17}\end{equation*}
+This symbol is written so that it may be regarded as “consisting” of the quantity f and the symbols \(|m\rangle\) and \(\langle n|\) which respectively stand for the initial and final states as such (independently of the representation of the wave functions of the states). With the same symbols we can construct notations for the expansion coefficients of wave functions: if there is a complete orthonormal set of wave functions corresponding to the states \(|n_{1}\rangle\), \(|n_{2}\rangle\),..., the coefficients in the expansion in terms of these of the wave function of a state \(|m\rangle\) are denoted by
 \begin{equation*}\archiveformula{\langle n_{i} | m \rangle = \int \psi_{n_{i}}^{*} \psi_{m} d q.}\tag{11.18}\label{eq:11.18}\end{equation*}

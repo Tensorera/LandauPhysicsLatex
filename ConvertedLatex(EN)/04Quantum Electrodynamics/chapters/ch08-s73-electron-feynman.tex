@@ -3,27 +3,23 @@
 % Source PDF p. 300
 We shall show by means of specific examples how the scattering matrix elements are calculated. These examples will facilitate the subsequent formulation of the general rules of invariant perturbation theory.
 
-The current operator \(\hat{j}\) contains the product of two electron \(\psi\) -operators. Hence processes might occur in the first order of perturbation theory which involve (in the initial and final states) only three particles: two electrons (the operator \(\hat{j}\) ) and one photon (the operator \(\hat{A}\) ). It is easily seen, however, that such processes cannot occur between free particles, being forbidden by the laws of conservation of energy and momentum. If \(p_1\) and \(p_2\) are the 4-momenta of the electrons, and \(k\) that of the photon, the conservation of 4-momentum would be represented by \(k = p_2 - p_1\) or \(k = p_2 + p_1\). But such equations are impossible, since for a photon \(k^2 = 0\), whereas the square \((p_2 \pm p_1)^2\) is certainly not zero: if we calculate this invariant in the rest frame of one of the electrons, we have
-
-\archivenote{\(\dagger\) Instead of using the terms “time-like” and “space-like”, we often refer briefly to regions respectively inside and outside the light cone: all points x separated from a point \(x'\) by an interval such that \((x - x')^2 > 0\) lie within a double cone having its vertex at \(x'\); points for which \((x - x')^2 < 0\) lie outside this cone.}
-
-\archivenote{\(\ddagger\) This statement needs refinement to avoid misunderstanding in its application to the product \(\hat{V}(t_1)\hat{V}(t_2)\ldots\). Since the operator \(\hat{V}\) itself is not gauge-invariant (it varies with \(\hat{A}\) ), the factors \(\hat{V}(t_1),\hat{V}(t_2),\ldots\), though commuting in one gauge of the potential, may be non-commutative in some other gauge. The statements made above must therefore be formulated as asserting the possibility of choosing a gauge for the potential in which \(\hat{V}(t_1)\) and \(\hat{V}(t_2)\) commute outside the light cone. This reservation clearly has no effect on the invariance of the \(S\) -matrix: the scattering amplitudes, which are actual physical quantities, cannot depend on the gauge of the potential, a result which formally follows from the gauge invariance of the action integral (\hyperref[sec:43]{\S~43}).}
-
+The current operator \(\hat{j}\) contains the product of two electron \(\psi\) -operators. Hence processes might occur in the first order of perturbation theory which involve (in the initial and final states) only three particles: two charged fermion lines (the operator \(\hat{j}\) ) and one photon (the operator \(\hat{A}\) ). It is easily seen, however, that such processes cannot occur between free particles, being forbidden by the laws of conservation of energy and momentum. If \(p_1\) and \(p_2\) are the 4-momenta of the electrons, and \(k\ne0\) that of a real photon, the conservation of 4-momentum would be represented by \(k = p_2 - p_1\) or \(k = p_2 + p_1\). But such equations are impossible, since for a photon \(k^2 = 0\), whereas the square \((p_2 \pm p_1)^2\) is certainly not zero: if we calculate this invariant in the rest frame of one of the electrons, we have
+% The light-cone note belongs to section 72.
+% The gauge note belongs to section 72.
 % Source PDF p. 301
 \begin{equation*}\archiveformula{\begin{array}{r l} (p_{2} \pm p_{1})^{2} & = 2 (m^{2} \pm p_{1} p_{2}) \\ & = 2 (m^{2} \pm \varepsilon_{1} \varepsilon_{2} \mp \mathbf{p}_{1} \cdot \mathbf{p}_{2}) \\ & = 2 m (m \pm \varepsilon_{2}), \end{array}}\end{equation*}
-and, since \(\varepsilon_{2} > m\), it follows that
+and, for distinct on-shell momenta, \(\varepsilon_2>m\) in the rest frame of particle 1. Hence
 \begin{equation*}\archiveformula{(p_{2} + p_{1})^{2} > 0, \quad (p_{2} - p_{1})^{2} <   0.}\tag{73.1}\label{eq:73.1}\end{equation*}
 
 Thus the first non-vanishing (non-diagonal) elements of the S-matrix can appear only in the second order of perturbation theory. All the relevant processes are comprised in the second-order operator obtained by expanding the expression \eqref{eq:72.12}:
 \begin{equation*}\archiveformula{\hat{S}^{(2)} = - \frac{e^{2}}{2 !} \int \int d^{4} x d^{4} x^{\prime} \cdot \mathrm{T} (\hat{j}^{\mu} (x) \hat{A}_{\mu} (x) \hat{j}^{\nu} (x^{\prime}) \hat{A}_{\nu} (x^{\prime})).}\end{equation*}
-
 Since the electron and photon operators commute, the T product can be resolved into two:
 \begin{equation*}\archiveformula{\hat{S}^{(2)} = - \frac{e^{2}}{2 !} \int \int d^{4} x d^{4} x^{\prime} \cdot \mathrm{T} (\hat{j}^{\mu} (x) \hat{j}^{\nu} (x^{\prime})) \mathrm{T} (\hat{A}_{\mu} (x) \hat{A}_{\nu} (x^{\prime})).}\tag{73.2}\label{eq:73.2}\end{equation*}
 
 As a first example, let us consider elastic scattering of two electrons. In the initial state there are two electrons with 4-momenta \(p_1\) and \(p_2\), in the final state two electrons with other 4-momenta \(p_3\) and \(p_4\). It is also assumed that all the electrons are in definite spin states; the spin variable indices will be everywhere omitted, for brevity.
 
 Since there are no photons in either state, the required matrix element of the \(T\) product of the photon operators is the diagonal element \(\langle 0|\ldots |0\rangle\), where \(|0\rangle\) denotes the photon vacuum state. This value of the \(T\) product averaged over the vacuum is (for each pair of indices \(\mu, \nu\) ) a definite function of the coordinates of the two points \(x\) and \(x'\). Since 4-space is homogeneous, the coordinates can appear only as the difference \(x - x'\). The tensor
-\begin{equation*}\archiveformula{D_{\mu \nu} (x - x^{\prime}) = i \langle 0 | \mathrm{TA}_{\mu} (x) \mathrm{A}_{\nu} (x^{\prime}) | 0 \rangle}\tag{73.3}\label{eq:73.3}\end{equation*}
+\begin{equation*}\archiveformula{D_{\mu \nu} (x - x^{\prime}) = i \langle 0 | \mathrm T\hat A_\mu(x)\hat A_\nu(x^{\prime}) | 0 \rangle}\tag{73.3}\label{eq:73.3}\end{equation*}
 is called the photon propagation function or photon propagator. It will be calculated in \hyperref[sec:76]{\S~76}.
 
 For the T product of the electron operators, we have to calculate the matrix element
@@ -37,16 +33,14 @@ the indices 1, 2,... being abbreviations for \(p_1, p_2, \ldots\).
 
 Each of the two current operators is a product, \(\hat{j} = \hat{\bar{\psi}}\gamma \hat{\psi}\), and each of the \(\psi\) -operators is a sum:
 \begin{equation*}\archiveformula{\hat{\psi} = \sum_{\mathbf{p}} \left(\hat{a}_{\mathbf{p}} \psi_{p} + \hat{b}_{\mathbf{p}}^{+} \psi_{- p}\right), \quad \hat{\bar{\psi}} = \sum_{\mathbf{p}} \left(\hat{a}_{\mathbf{p}}^{+} \bar{\psi}_{p} + \hat{b}_{\mathbf{p}} \bar{\psi}_{- p}\right);}\tag{73.6}\label{eq:73.6}\end{equation*}
-the second term in each expression contains the positron operators, which in the present case “do not act”. Hence the product \(\hat{j}^{\mu}(x)\hat{j}^{\nu}(x')\) is a sum of terms, each containing the product of two operators \(\hat{a}_{p}\) and two \(\hat{a}_{p}^{+}\). These operators must annihilate electrons 1 and 2, and create electrons 3 and 4. They must therefore be the operators \(\hat{a}_{1},\allowbreak \hat{a}_{2},\allowbreak \hat{a}_{3}^{+},\allowbreak \hat{a}_{4}^{+}\), which are said to contract with the “external” operators \(\hat{a}_{1}^{+},\allowbreak \hat{a}_{2}^{+},\allowbreak \hat{a}_{3},\allowbreak \hat{a}_{4}\) in \eqref{eq:73.5} and cancel according to the equations
+For the connected two-electron matrix element at this order, all four fermion operators attach to external electron states. The positron terms therefore give no contribution to it. Hence the product \(\hat{j}^{\mu}(x)\hat{j}^{\nu}(x')\) is a sum of terms, each containing the product of two operators \(\hat{a}_{p}\) and two \(\hat{a}_{p}^{+}\). These operators must annihilate electrons 1 and 2, and create electrons 3 and 4. They must therefore be the operators \(\hat{a}_{1},\allowbreak \hat{a}_{2},\allowbreak \hat{a}_{3}^{+},\allowbreak \hat{a}_{4}^{+}\), which are said to contract with the “external” operators \(\hat{a}_{1}^{+},\allowbreak \hat{a}_{2}^{+},\allowbreak \hat{a}_{3},\allowbreak \hat{a}_{4}\) in \eqref{eq:73.5} and cancel according to the equations
 \begin{equation*}\archiveformula{\langle 0 | a_{\mathbf{p}} a_{\mathbf{p}}^{+} | 0 \rangle = 1.}\tag{73.7}\label{eq:73.7}\end{equation*}
 
-Four terms result, according to the \(\psi\) -operators from which \(\hat{a}_1\), \(\hat{a}_2\), \(\hat{a}_3^+\), \(\hat{a}_4^+\) in \eqref{eq:73.5} are taken:
-\begin{equation*}\archiveformula{\begin{array}{r l} (73. 5) & = \underbrace {a_{3} a_{4} (\bar{\psi} \gamma^{\mu} \psi) (\bar{\psi}^{\prime} \gamma^{\nu} \psi^{\prime}) a_{2}^{+}}_{+} a_{1}^{+} + \underbrace {a_{3} a_{4} (\bar{\psi} \gamma^{\mu} \psi) (\bar{\psi}^{\prime} \gamma^{\nu} \psi^{\prime}) a_{2}^{+}}_{+} a_{1}^{+} + \\ & \quad + \underbrace {a_{3} a_{4} (\bar{\psi} \gamma^{\mu} \psi) (\bar{\psi}^{\prime} \gamma^{\nu} \psi^{\prime}) a_{2}^{+}}_{+} a_{1}^{+} + \underbrace {a_{3} a_{4} (\bar{\psi} \gamma^{\mu} \psi)} (\bar{\psi}^{\prime} \gamma^{\nu} \psi^{\prime}) a_{2}^{+} a_{1}^{+}, \end{array}}\tag{73.8}\label{eq:73.8}\end{equation*}
-where \(\psi = \psi(x)\), \(\psi' = \psi(x')\), and the brackets join operators which contract, i.e. those from which a pair of operators \(\hat{a}\), \(\hat{a}^{+}\) is taken for the cancellation according to \eqref{eq:73.7}. In each term we can bring the conjugate operators together in pairs ( \(\hat{a}_{1}\hat{a}_{1}^{+}\), etc.) by successive interchanges of \(\hat{a}_{1}\), \(\hat{a}_{2}\),..., and the mean value of their product is then equal to the product of the mean values \eqref{eq:73.7}. Since all these operators anticommute (1, 2, 3, 4 being different states),† we find that the matrix element \eqref{eq:73.4} is
+Four terms result, according to the \(\psi\) -operators from which \(\hat{a}_1\), \(\hat{a}_2\), \(\hat{a}_3^+\), \(\hat{a}_4^+\) in \eqref{eq:73.5} are taken. Write \(J_{ab}^\mu=\bar\psi_a(x)\gamma^\mu\psi_b(x)\) and \(J_{ab}^{\prime\nu}=\bar\psi_a(x^{\prime})\gamma^\nu\psi_b(x^{\prime})\). For distinct external modes the four connected assignments are\footnote{In the displayed connected contribution all four external modes are distinct. Each retained vertex contains two fermionic operators, so interchanging the two retained vertices gives an even number of interchanges.}
+\begin{equation*}\archiveformula{\begin{aligned}&\langle34|\mathrm T\hat j^\mu(x)\hat j^\nu(x^{\prime})|12\rangle\\&\quad=\langle0|a_3a_4\bigl[J_{42}^\mu J_{31}^{\prime\nu}a_4^\dagger a_2 a_3^\dagger a_1\\&\qquad+J_{31}^\mu J_{42}^{\prime\nu}a_3^\dagger a_1 a_4^\dagger a_2\\&\qquad+J_{32}^\mu J_{41}^{\prime\nu}a_3^\dagger a_2 a_4^\dagger a_1\\&\qquad+J_{41}^\mu J_{32}^{\prime\nu}a_4^\dagger a_1 a_3^\dagger a_2\bigr]a_2^\dagger a_1^\dagger|0\rangle.\end{aligned}}\tag{73.8}\label{eq:73.8}\end{equation*}
+In each term the conjugate mode operators can be brought together by fermionic anticommutation. The first two assignments yield positive vacuum expectations and the last two negative ones in this ordering. The connected matrix element is
 \begin{equation*}\archiveformula{\begin{array}{r l} \langle 34 | \mathrm{Tj}^{\mu} (x) j^{\nu} (x^{\prime}) | 12 \rangle & = (\bar{\psi}_{4} \gamma^{\mu} \psi_{2}) (\bar{\psi}_{3}^{\prime} \gamma^{\nu} \psi_{1}^{\prime}) + (\bar{\psi}_{3} \gamma^{\mu} \psi_{1}) (\bar{\psi}_{4}^{\prime} \gamma^{\nu} \psi_{2}^{\prime}) - \\ & - (\bar{\psi}_{3} \gamma^{\mu} \psi_{2}) (\bar{\psi}_{4}^{\prime} \gamma^{\nu} \psi_{1}^{\prime}) - (\bar{\psi}_{4} \gamma^{\mu} \psi_{1}) (\bar{\psi}_{3}^{\prime} \gamma^{\nu} \psi_{2}^{\prime}). \end{array}}\tag{73.9}\label{eq:73.9}\end{equation*}
-
-\archivenote{\(\dagger\) Because of this anticommutativity, the operators \(\hat{j}(x)\) and \(\hat{j}(x')\) may here be considered to commute (in the calculation of the matrix element), and the \(T\) product symbol may therefore be omitted.}
-
+% The connected-vertex time ordering is explained above.
 % Source PDF p. 303
 The sign of the entire sum is arbitrary, and depends on the order of the “external” electron operators in \eqref{eq:73.5}. This is in accordance with the fact that the sign of the matrix element for scattering of identical fermions is itself arbitrary. The relative sign of the various terms in \eqref{eq:73.9}, of course, does not depend on the order of the external operators.
 
@@ -57,52 +51,48 @@ the factor \(\frac{1}{2}\) has now disappeared.
 The electron wave functions are the plane waves \eqref{eq:64.8}. The expression in the braces is therefore
 \begin{equation*}\archiveformula{\begin{array}{l} \{\ldots \} = (\bar{u}_{4} \gamma^{\mu} u_{2}) (\bar{u}_{3} \gamma^{\nu} u_{1}) e^{- i (p_{2} - p_{4}) x - i (p_{1} - p_{3}) x^{\prime}} - \\ \qquad - (\bar{u}_{4} \gamma^{\mu} u_{1}) (\bar{u}_{3} \gamma^{\nu} u_{2}) e^{- i (p_{1} - p_{4}) x - i (p_{2} - p_{3}) x^{\prime}} \\ \qquad = \{(\bar{u}_{4} \gamma^{\mu} u_{2}) (\bar{u}_{3} \gamma^{\nu} u_{1}) e^{- i [ (p_{2} - p_{4}) + (p_{3} - p_{1}) ] \xi / 2} - \\ \qquad - (\bar{u}_{4} \gamma^{\mu} u_{1}) (\bar{u}_{3} \gamma^{\nu} u_{2}) e^{- i [ (p_{1} - p_{4}) + (p_{3} - p_{2}) ] \xi / 2} \} e^{- i (p_{1} + p_{2} - p_{3} - p_{4}) X}, \end{array}}\end{equation*}
 where \(X = \frac{1}{2}(x + x')\), \(\xi = x - x'\). The integration over \(d^4 x d^4 x'\) is replaced by one over \(d^4\xi d^4X\). The integral over \(d^4 X\) gives a delta function, so that \(p_1 + p_2 = p_3 + p_4\). Then, changing from the matrix \(S\) to the matrix \(M\) (\hyperref[sec:64]{\S~64}), we have finally for the scattering amplitude
-\begin{equation*}\archiveformula{M_{f i} = e^{2} \left\{\left(\bar{u}_{4} \gamma^{u} u_{2}\right) D_{\mu \nu} \left(p_{4} - p_{2}\right) \left(\bar{u}_{3} \gamma^{\nu} u_{1}\right) - \left(\bar{u}_{4} \gamma^{\mu} u_{1}\right) D_{\mu \nu} \left(p_{4} - p_{1}\right) \left(\bar{u}_{3} \gamma^{\nu} u_{2}\right) \right\}.}\tag{73.11}\label{eq:73.11}\end{equation*}
-
+\begin{equation*}\archiveformula{M_{f i} = e^{2} \left\{\left(\bar{u}_{4} \gamma^{\mu} u_{2}\right) D_{\mu \nu} \left(p_{4} - p_{2}\right) \left(\bar{u}_{3} \gamma^{\nu} u_{1}\right) - \left(\bar{u}_{4} \gamma^{\mu} u_{1}\right) D_{\mu \nu} \left(p_{4} - p_{1}\right) \left(\bar{u}_{3} \gamma^{\nu} u_{2}\right) \right\}.}\tag{73.11}\label{eq:73.11}\end{equation*}
 Here we have used the photon propagation function in the momentum representation:
 \begin{equation*}\archiveformula{D_{\mu \nu} (k) = \int D_{\mu \nu} (\xi) e^{i k \xi} d^{4} \xi .}\tag{73.12}\label{eq:73.12}\end{equation*}
 
 Each of the two terms in the amplitude \eqref{eq:73.11} can be symbolically represented by means of a Feynman diagram: the first term by
-\begin{equation*}\archiveformula{e^{2} \left(\bar{u}_{4} \gamma^{\prime i} u_{2}\right) D_{i^{\nu}} (k) \left(\bar{u}_{3} \gamma^{\prime \nu} u_{1}\right) = = \begin{array}{c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c c} p_{3} & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & \\ \hline & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & & \\ \hline & & & & & & & & & & & & & & & & & & & & & & & & & & & & \\ \hline k & & & & & & & & & \\ p_{4} & & & & & & & & & p_{2} \end{array}}\tag{73.13}\label{eq:73.13}\end{equation*}
-
+\begin{equation*}\vcenter{\hbox{\includegraphics[width=0.61\linewidth]{p0303-feynman-73-13.png}}}\tag{73.13}\label{eq:73.13}\end{equation*}
 % Source PDF p. 304
 Each point of intersection of lines (a vertex of the diagram) has a corresponding factor \(\gamma\). The “incoming” continuous lines towards a vertex represent the initial electrons, which are associated with the factors u, the bispinor amplitudes of the corresponding electron states. The “outgoing” continuous lines leaving a vertex are the final electrons, and correspond to the factors \(\bar{u}\). When the diagram is “read”, these factors are written from left to right in the order of movement along the continuous lines against the direction of the arrows. The two vertices are joined by a broken line which represents a virtual (intermediate) photon “emitted” at one vertex and “absorbed” at the other, and corresponds to the factor \(-iD_{\mu\nu}(k)\). The 4-momentum of the virtual photon k is determined by the “conservation of 4-momentum” at the vertex: the total momenta of the incoming and outgoing lines are equal. In this case \(k = p_{1} - p_{3} = p_{4} - p_{2}\). As well as the factors mentioned, the whole diagram is also assigned a factor \((-ie)^{2}\) (the exponent being the number of vertices in the diagram), and then represents a term in \(iM_{fi}\). Similarly, the second term in \eqref{eq:73.11} is represented by the diagram
 
-\archiveimage{0.596}{p0304-2642.jpg}
+\begin{equation*}\vcenter{\hbox{\includegraphics[width=0.596\linewidth]{p0304-2642.jpg}}}\tag{73.14}\label{eq:73.14}\end{equation*}
+%
+% The printed number is in the display.
+\noindent with \(k' = p_1 - p_4 = p_3 - p_2\). It does not matter whether the diagram is read from the end of \(p_3\) or from that of \(p_4\). The resulting expressions are equal, because the tensor \(D_{\mu \nu}\) is symmetrical. The choice of direction for the virtual photon line is also immaterial: a change in its direction simply reverses the sign of \(k\), which does not matter, since the functions \(D_{\mu \nu}(k)\) are even (see \hyperref[sec:76]{\S~76}).
 
-(73.14)
-with \(k' = p_1 - p_4 = p_3 - p_2\). It does not matter whether the diagram is read from the end of \(p_3\) or from that of \(p_4\). The resulting expressions are equal, because the tensor \(D_{\mu \nu}\) is symmetrical. The choice of direction for the virtual photon line is also immaterial: a change in its direction simply reverses the sign of \(k\), which does not matter, since the functions \(D_{\mu \nu}(k)\) are even (see \hyperref[sec:76]{\S~76}).
-
-The lines corresponding to the initial and final particles are called the external lines or free ends of the diagram. The diagrams \eqref{eq:73.13} and (73.14) differ by the interchange of two electron free ends ( \(p_{3}\) and \(p_{4}\) ). This interchange of two fermions reverses the sign of the diagram, in accordance with the fact that the two terms appear with opposite signs in the amplitude \eqref{eq:73.11}.
+The lines corresponding to the initial and final particles are called the external lines or free ends of the diagram. The diagrams \eqref{eq:73.13} and \eqref{eq:73.14} differ by the interchange of two electron free ends ( \(p_{3}\) and \(p_{4}\) ). This interchange of two fermions reverses the sign of the diagram, in accordance with the fact that the two terms appear with opposite signs in the amplitude \eqref{eq:73.11}.
 
 We shall everywhere use Feynman diagrams in this momentum representation, but they can also be associated with the terms in the scattering amplitude in the original coordinate representation (the integrals \eqref{eq:73.10}). Here the electron amplitudes are replaced by the corresponding coordinate wave functions, and the propagators are in the coordinate representation. Each vertex corresponds to one of the variables of integration ( \(x\) or \(x'\) in \eqref{eq:73.10}); the factors assigned to the lines that meet at a vertex are taken as functions of the corresponding variable.
 
 Let us now consider the mutual scattering of an electron and a positron; their initial momenta will be denoted by \(p_{-}\) and \(p_{+}\) respectively, and their final momenta by \(p_{-}^{\prime}\) and \(p_{+}^{\prime}\).
 
-The positron creation and annihilation operators appear in the \(\psi\) -operators \eqref{eq:73.6} together with the electron annihilation and creation operators respectively. Whereas in the previous case the operator \(\hat{\psi}\) annihilated the two initial particles and \(\hat{\psi}\) created the two final particles, here these operators act oppositely with regard to electrons and positrons. The conjugate function \(\bar{\psi}(-p_{+})\) will therefore now describe the initial positron, and \(\psi(-p_{+}^{\prime})\) the final positron, both being functions of the 4-momentum with reversed sign. Taking account of this difference, we obtain the scattering amplitude †
+The positron creation and annihilation operators appear in the \(\psi\) -operators \eqref{eq:73.6} together with the electron annihilation and creation operators respectively. Whereas in the previous case the operator \(\hat{\psi}\) annihilated the two initial particles and \(\hat{\bar\psi}\) created the two final particles, here these operators act oppositely with regard to electrons and positrons. The conjugate function \(\bar{\psi}(-p_{+})\) will therefore now describe the initial positron, and \(\psi(-p_{+}^{\prime})\) the final positron, both being functions of the 4-momentum with reversed sign. Taking account of this difference, we obtain the scattering amplitude\footnote{Use the same external-state ordering in the initial and final electron–positron states, for example \(\langle0|a^{\prime}b^{\prime}\cdots b^\dagger a^\dagger|0\rangle\). The scattering term then has the attractive Coulomb sign in the nonrelativistic limit (\hyperref[sec:81]{\S~81}).}
 % Source PDF p. 305
 \begin{equation*}\archiveformula{\begin{array}{l} M_{f i} = - e^{2} (\bar{u} (p_{-}^{\prime}) \gamma^{\mu} u (p_{-})) D_{\mu \nu} (p_{-} - p_{-}^{\prime}) (\bar{u} (- p_{+}) \gamma^{\nu} u (- p_{+}^{\prime})) + \\ \qquad + e^{2} (\bar{u} (- p_{+}) \gamma^{\mu} u (p_{-})) D_{\mu \nu} (p_{-} + p_{+}) (\bar{u} (p_{-}^{\prime}) \gamma^{\nu} u (- p_{+}^{\prime})). \end{array}}\tag{73.15}\label{eq:73.15}\end{equation*}
 
 The two terms in this expression are represented by the following diagrams:
 
-\archiveimage{0.672}{p0305-2655.jpg}
+\begin{equation*}\vcenter{\hbox{\includegraphics[width=0.672\linewidth]{p0305-2655.jpg}}}\tag{73.16}\label{eq:73.16}\end{equation*}
+%
+% The printed number is in the display.
+\noindent The rules for constructing the diagrams are altered only as regards the positrons. The incoming and outgoing continuous lines are again associated with factors \(u\) and \(\bar{u}\) respectively. Now, however, the incoming lines correspond to final positrons and the outgoing lines to initial positrons, the momenta of all the positrons being taken with reversed sign.
 
-(73.16)
+The difference between the two diagrams \eqref{eq:73.16} should be noted. In the first diagram, lines of the initial and final electrons meet at one vertex, and those of the two positrons at the other. In the second diagram, initial electron and positron lines meet at one vertex, and final lines at the other. The upper vertex represents annihilation of a pair with emission of a virtual photon; the lower vertex represents the creation of a pair from this photon.
 
-The rules for constructing the diagrams are altered only as regards the positrons. The incoming and outgoing continuous lines are again associated with factors \(u\) and \(\bar{u}\) respectively. Now, however, the incoming lines correspond to final positrons and the outgoing lines to initial positrons, the momenta of all the positrons being taken with reversed sign.
-
-The difference between the two diagrams (73.16) should be noted. In the first diagram, lines of the initial and final electrons meet at one vertex, and those of the two positrons at the other. In the second diagram, initial electron and positron lines meet at one vertex, and final lines at the other. The upper vertex represents annihilation of a pair with emission of a virtual photon; the lower vertex represents the creation of a pair from this photon.
-
-This difference affects the properties of the virtual photons in the two diagrams. In the first diagram (“scattering” type), the 4-momentum of the virtual photon is the difference between those of the two electrons (or positrons); hence \(k^{2}<0\) (cf. \eqref{eq:73.1}). In the second diagram (“annihilation” type), \(k^{\prime}=p_{-}+p_{+}\), and hence \(k^{\prime2}>0\). Here it should be noted that for a virtual photon we always have \(k^{2}\neq0\), unlike a real photon, for which \(k^{2}=0\).
+This difference affects the properties of the virtual photons in the two diagrams. In the first diagram (“scattering” type), the 4-momentum of the virtual photon is the difference between those of the two electrons (or positrons); hence \(k^{2}<0\) (cf. \eqref{eq:73.1}). In the second diagram (“annihilation” type), \(k^{\prime}=p_{-}+p_{+}\), and hence \(k^{\prime2}>0\). For nonzero momentum transfer in the first diagram and for a massive pair in the second, the exchanged photon is off shell.
 
 If the colliding particles are not identical and also not a particle and its antiparticle (for instance, an electron and a muon), then the scattering amplitude is represented by a single diagram:
 
-\archiveimage{0.266}{p0305-2661.jpg}
+\begin{equation*}\vcenter{\hbox{\includegraphics[width=0.266\linewidth]{p0305-2661.jpg}}}\tag{73.17}\label{eq:73.17}\end{equation*}
+%
+% The printed number is in the display.
 
-(73.17)
-
-† The sign of the whole amplitude is definite in the scattering of non-identical particles, being determined by the fact that in \eqref{eq:73.5} the “external” operators must be arranged so that the two electron operators are both at the ends: \(\langle0|a'b'\ldots b^{+}a^{+}|0\rangle\) (or both in the middle); this condition ensures the “same sign” of the initial and final vacuum states. The sign of the amplitude can also be verified from the non-relativistic limit: we shall see later (\hyperref[sec:81]{\S~81}) that, in this limit, the second term in \eqref{eq:73.15} tends to zero, and the first term tends to the Born amplitude of Rutherford scattering.
-
+% The external-state convention is attached to (73.15).
 % Source PDF p. 306
 There can be no annihilation or exchange type diagram in this case. The same result can be obtained analytically by writing the current operator as the sum of electron and muon currents:
 \begin{equation*}\archiveformula{\begin{array}{r l} & {\hat{j} = \hat{j}^{(e)} + \hat{j}^{(\mu)}} \\ & {\quad = (\hat{\bar{\psi}}^{(e)} \gamma \hat{\psi}^{(e)}) + (\hat{\bar{\psi}}^{(\mu)} \gamma \hat{\psi}^{(\mu)})} \end{array}}\end{equation*}
@@ -110,13 +100,13 @@ and taking, in the product \(\hat{j}^{(\mu)}(x)\hat{j}^{(\nu)}(x')\), the matrix
 
 Let us now consider first-order processes, which, as mentioned at the beginning of this section, are forbidden by the conservation of 4-momentum. The matrix elements of the operator
 \begin{equation*}\archiveformula{\hat{S}^{(1)} = - i e \int \hat{j} (x) \hat{A} (x) d^{4} x}\tag{73.18}\label{eq:73.18}\end{equation*}
-for such transitions correspond to the creation or annihilation of three real particles (two electrons and one photon) at “the same point x”. They occur by the contraction of the operators \(\hat{\psi}(x)\) and \(\hat{\bar{\psi}}(x)\) at the same point, and are expressed, for example in the case of photon emission, by integrals of the form
-\begin{equation*}\archiveformula{S_{f i} = - i e \int \bar{\psi}_{2} (x) \psi_{1} (x) (\gamma A^{*} (x)) d^{4} x,}\end{equation*}
-which vanish because the integrand includes the factor \(\exp[-i(p_{1}-p_{2}-k)x]\) with a non-zero exponent. In the language of Feynman diagrams, this means that diagrams with three free ends such as
+for such transitions correspond to the creation or annihilation of three real particles (two electrons and one photon) at “the same point x”. At the vertex the field operators connect to the three external wave functions at \(x\), and are expressed, for example in the case of photon emission, by integrals of the form
+\begin{equation*}\archiveformula{S_{f i} = - i e \int \bar\psi_2(x)\gamma^\mu\psi_1(x)A_\mu^*(x) d^{4} x,}\end{equation*}
+The phase \(\exp[-i(p_1-p_2-k)\cdot x]\) yields a four-momentum delta function. Its conservation condition has no solution for the on-shell external momenta. In the language of Feynman diagrams, this means that diagrams with three free ends such as
 
-\archiveimage{0.190}{p0306-2675.jpg}
+\begin{equation*}\vcenter{\hbox{\includegraphics[width=0.19\linewidth]{p0306-2675.jpg}}}\tag{73.19}\label{eq:73.19}\end{equation*}
+%
+% The printed number is in the display.
+\noindent are zero.
 
-(73.19)
-are zero.
-
-For the same reason, second-order processes involving six particles in the initial state (or in the final state) are impossible. In the matrix element \(S_{fi}\) for such a transition, the integral over \(d^{4}x\;d^{4}x'\) would separate into a product of two vanishing integrals over \(d^{4}x\) and \(d^{4}x'\) of products of three wave functions taken at the same point. In other words, the corresponding diagram would separate into two independent diagrams of the type (73.19).
+For the same reason, second-order processes involving six particles in the initial state (or in the final state) are impossible. In the matrix element \(S_{fi}\) for such a transition, the integral over \(d^{4}x\;d^{4}x'\) would separate into a product of two vanishing integrals over \(d^{4}x\) and \(d^{4}x'\) of products of three wave functions taken at the same point. In other words, the corresponding diagram would separate into two independent diagrams of the type \eqref{eq:73.19}.

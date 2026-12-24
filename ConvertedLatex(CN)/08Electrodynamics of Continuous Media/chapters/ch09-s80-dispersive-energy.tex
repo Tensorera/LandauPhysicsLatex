@@ -3,12 +3,10 @@
 % Source PDF p. 355
 能流密度公式
 \begin{equation*}\archiveformula{\pmb {S} = \frac{\pmb {c}}{4 \pi} \pmb {E} \times \pmb {H}}\tag{80.1}\label{eq:80.1}\end{equation*}
-
 对于任何交变电磁场, 甚至在存在色散的情况下, 仍然是适用的. 在 \hyperref[sec:30]{\S~30} 末给出的论证已说的十分清楚: 鉴于 E 和 H 切向分量的连续性, 从 S 的法向分量在物体边界上连续的条件可单值地得出 \eqref{eq:80.1} 式, 而且这个公式也适用于物体外的真空.
 
 集中在物体单位体积内的能量在单位时间内的改变可由 div S 算出. 借助麦克斯韦方程, 这个表达式可表为以下形式:
 \begin{equation*}\archiveformula{- \operatorname{div} \boldsymbol{S} = \frac{1}{4 \pi} \left(\boldsymbol{E} \cdot \frac{\partial \boldsymbol{D}}{\partial t} + \boldsymbol{H} \cdot \frac{\partial \boldsymbol{B}}{\partial t}\right)}\tag{80.2}\label{eq:80.2}\end{equation*}
-
 (参见 \eqref{eq:75.15}). 在没有色散的介电体内, 当 \(\varepsilon\) 和 \(\mu\) 为实常量时, 这个量可以看成是电磁能
 \begin{equation*}\archiveformula{U = \frac{1}{8 \pi} (\varepsilon \pmb {E}^{2} + \mu \pmb {H}^{2})}\tag{80.3}\label{eq:80.3}\end{equation*}
 % Source PDF p. 356
@@ -20,10 +18,8 @@
 
 由于表达式 \eqref{eq:80.2} 是场强的二次式, 故在计算时其所有量必须写为实数形式. 如果出于在单色场中方便将 E 和 H 用复数表示, 则必须将在 \eqref{eq:80.2} 式中的 E 和 \(\partial D/\partial t\) 分别用表达式
 \begin{equation*}\archiveformula{\frac{1}{2} (\pmb {E} + \pmb {E}^{*}) \text{\text{和}} \frac{1}{2} (- \mathrm{i} \omega \varepsilon \pmb {E} + \mathrm{i} \omega \varepsilon^{*} \pmb {E}^{*})}\end{equation*}
-
 代换, 并对 H 和 \(\partial B/\partial t\) 也作类似代换. 在作时间平均时, 含有因子 \(e^{\mp2i\omega t}\) 的乘积 \(E \cdot E\) 和 \(E^{*} \cdot E^{*}\) 等于零; 只剩下
 \begin{equation*}\archiveformula{Q = \frac{\mathrm{i} \omega}{16 \pi} \left\{\left(\varepsilon^{*} - \varepsilon\right) \boldsymbol{E} \cdot \boldsymbol{E}^{*} + \left(\mu^{*} - \mu\right) \boldsymbol{H} \cdot \boldsymbol{H}^{*} \right\} = \frac{\omega}{8 \pi} \left(\varepsilon^{\prime \prime} | \boldsymbol{E} |^{2} + \mu^{\prime \prime} | \boldsymbol{H} |^{2}\right).}\tag{80.4}\label{eq:80.4}\end{equation*}
-
 这个表达式也可写为以下形式:
 \begin{equation*}\archiveformula{Q = \frac{\omega}{4 \pi} (\varepsilon^{\prime \prime} \overline{{{\boldsymbol{E}^{2}}}} + \mu^{\prime \prime} \overline{{{\boldsymbol{H}^{2}}}}),}\tag{80.5}\label{eq:80.5}\end{equation*}
 其中 E 和 H 为实数场强, 横杠表示时间平均 (与 \hyperref[sec:59]{\S~59} 最后一个脚注比较).
@@ -34,22 +30,17 @@
 \begin{equation*}\archiveformula{\boldsymbol{E} (t) = \int_{- \infty}^{\infty} \boldsymbol{E}_{\omega} \mathrm{e}^{- \mathrm{i} \omega t} \frac{\mathrm{d} \omega}{2 \pi}, \quad \frac{\partial \boldsymbol{D} (t)}{\partial t} = - \mathrm{i} \int_{- \infty}^{\infty} \omega \varepsilon (\omega) \boldsymbol{E}_{\omega} \mathrm{e}^{- \mathrm{i} \omega t} \frac{\mathrm{d} \omega}{2 \pi},}\end{equation*}
 其中 \(E_{-\omega} = E_{\omega}^{*}\). 将这些量的乘积写为二重积分的形式, 然后对时间积分, 我们有
 \begin{equation*}\archiveformula{\frac{1}{4 \pi} \int_{- \infty}^{\infty} \boldsymbol{E} \cdot \frac{\partial \boldsymbol{D}}{\partial t} \mathrm{d} t = - \frac{\mathrm{i}}{4 \pi} \int_{- \infty}^{\infty} \omega \varepsilon (\omega) \boldsymbol{E}_{\omega} \cdot \boldsymbol{E}_{\omega^{\prime}} \mathrm{e}^{- \mathrm{i} (\omega + \omega^{\prime}) t} \frac{\mathrm{d} \omega \mathrm{d} \omega^{\prime}}{(2 \pi)^{2}} \mathrm{d} t.}\end{equation*}
-
 % Source PDF p. 357
 对 \(t\) 的积分用公式
 \begin{equation*}\archiveformula{\int_{- \infty}^{\infty} \mathrm{e}^{- \mathrm{i} (\omega + \omega^{\prime}) t} \mathrm{d} t = 2 \pi \delta(\omega + \omega^{\prime})}\end{equation*}
-
 来实现, 此后用对 \(\omega'\) 的积分来消除 \(\delta\) 函数. 结果我们得到
 \begin{equation*}\archiveformula{- \frac{\mathbf{i}}{4 \pi} \int_{- \infty}^{\infty} \omega \varepsilon (\omega) | \pmb {E}_{\omega} |^{2} \frac{\mathrm{d} \omega}{2 \pi}.}\end{equation*}
-
 代入 \(\varepsilon = \varepsilon' + \mathrm{i}\varepsilon''\) 后, 含 \(\varepsilon'(\omega)\) 的项由于被积函数表达式为 \(\omega\) 的奇函数而积分等于零. 与类似的磁场表达式一起, 我们最后求得
 \begin{equation*}\archiveformula{\int_{- \infty}^{\infty} Q \mathrm{d} t = \frac{1}{4 \pi} \int_{- \infty}^{\infty} \omega [ \varepsilon^{\prime \prime} (\omega) | \pmb {E}_{\omega} |^{2} + \mu^{\prime \prime} (\omega) | \pmb {H}_{\omega} |^{2} ] \frac{\mathrm{d} \omega}{2 \pi}}\tag{80.6}\label{eq:80.6}\end{equation*}
-
 (从 \(-\infty\) 到 \(\infty\) 的积分可代换为二倍从 0 到 \(\infty\) 的积分).
 
-求得的公式表明, 能量的吸收 (耗散) 是由 \(\varepsilon\) 和 \(\mu\) 的虚部决定的; \eqref{eq:80.5} 式中的两项分别被称作电损失与磁损失. 因为熵增加定律, 这些损失有确定的符号: 能量耗散伴随着热量的释放, 亦即永远有 \(Q > 0\). 由此得出, \(\varepsilon\) 和 \(\mu\) 的虚部始终为正. 对于所有物质以及在一切 (正的) 频率下①, 都有
+求得的公式表明, 能量的吸收 (耗散) 是由 \(\varepsilon\) 和 \(\mu\) 的虚部决定的; \eqref{eq:80.5} 式中的两项分别被称作电损失与磁损失. 因为熵增加定律, 这些损失有确定的符号: 能量耗散伴随着热量的释放, 亦即永远有 \(Q > 0\). 由此得出, \(\varepsilon\) 和 \(\mu\) 的虚部始终为正. 对于所有物质以及在一切 (正的) 频率下\footnote{这一论断适用于在没有交变场时处于热力学平衡态的物体, 我们假定这个条件能得以保持. 如果物体本身已不处于热平衡态, 则 \(Q\) 在原则上可以为负. 热力学第二定律只是要求因交变电磁场的影响以及由与场的存在无关的热力学非平衡性引起的总熵的增加. 这样的物体的例子是所有原子被人为地激发 (即不是在自发热激发影响下而是由外场“泵浦”) 到激发态的物质.}, 都有
 \begin{equation*}\archiveformula{\varepsilon^{\prime \prime} > 0, \quad \mu^{\prime \prime} > 0.}\tag{80.7}\label{eq:80.7}\end{equation*}
-
 \(\varepsilon\) 和 \(\mu\) 的实部 \((\omega \neq 0\) 时)不受任何物理条件的限制, 所以 \(\varepsilon'\) 和 \(\mu'\) 既可为正, 也可为负.
 
 真实物质中的任何非定常过程在一定程度上都是热力学不可逆的. 因此交变电磁场中在某种 (即使很小) 程度上总是有电损失和磁损失. 换句话说, 函数 \(\varepsilon''(\omega)\) 和 \(\mu''(\omega)\) 在任何异于零的频率值下都不会严格等于零. 在下一节中, 我们将会看到这一论断具有极重要的原则性意义, 尽管我们一点也不排除损失变得相对非常小的频率区存在的可能性.
@@ -59,39 +50,32 @@
 只研究单色场不足以确定这个量,因为由于单色场的严格周期性,其中不发生电磁能的任何系统积累.所以,我们来研究围绕平均频率 \(\omega_{0}\) 的狭窄频率区间内的单色分量的集合所代表的场.这种场的强度可以写为
 \begin{equation*}\archiveformula{\pmb {E} = \pmb {E}_{0} (t) \mathrm{e}^{- \mathrm{i} \omega_{0} t}, \quad \pmb {H} = \pmb {H}_{0} (t) \mathrm{e}^{- \mathrm{i} \omega_{0} t},}\tag{80.8}\label{eq:80.8}\end{equation*}
 
-① 这一论断适用于在没有交变场时处于热力学平衡态的物体, 我们假定这个条件能得以保持. 如果物体本身已不处于热平衡态, 则 \(Q\) 在原则上可以为负. 热力学第二定律只是要求因交变电磁场的影响以及由与场的存在无关的热力学非平衡性引起的总熵的增加. 这样的物体的例子是所有原子被人为地激发 (即不是在自发热激发影响下而是由外场“泵浦”) 到激发态的物质.
-
+% 原注已归入引用处。
 % Source PDF p. 358
 其中 \(E_{0}(t)\), \(H_{0}(t)\) 为时间的慢变 (与因子 \(\exp(-\mathrm{i}\omega_{0}t)\) 相比) 函数. 应当将这些表达式的实部代入 \eqref{eq:80.2} 式右端, 之后我们以周期 \(2\pi/\omega_{0}\) 进行时间平均, 周期 \(2\pi/\omega_{0}\) 较因子 \(E_{0}\) 和 \(H_{0}\) 的变化时间小.
 
 \eqref{eq:80.2} 式的第一项在转换为 E 的复数表示后, 形式为
 \begin{equation*}\archiveformula{\frac{1}{4 \pi} \frac{\pmb {E} + \pmb {E}^{*}}{2} \cdot \frac{\dot{\pmb {D}} + \dot{\pmb {D}}^{*}}{2}}\end{equation*}
-
 (第二项也有类似的形式). 乘积 \(\pmb{E} \cdot \dot{\pmb{D}}\) 和 \(\pmb{E}^{*} \cdot \dot{\pmb{D}}^{*}\) 在进行时间平均时消失, 因此一般不必研究它们. 这样一来就只留下
 \begin{equation*}\archiveformula{\frac{1}{16 \pi} \left(\boldsymbol{E} \cdot \frac{\partial \boldsymbol{D}^{*}}{\partial t} + \boldsymbol{E}^{*} \cdot \frac{\partial \boldsymbol{D}}{\partial t}\right).}\tag{80.9}\label{eq:80.9}\end{equation*}
 
 将导数 \(\partial D/\partial t\) 改写为 \(\hat{f}E\) 的形式, 其中 \(\hat{f}\) 表示算符
 \begin{equation*}\archiveformula{\hat{f} = \frac{\partial}{\partial t} \hat{\varepsilon},}\end{equation*}
-
 我们下面说明, 这个算符作用到形如 \eqref{eq:80.8} 的函数后会有什么结果. 如果 \(E_0\) 是常量, 则我们径直有
 \begin{equation*}\archiveformula{\hat{f} \boldsymbol{E} = f (\omega) \boldsymbol{E}, \quad f (\omega) = - \mathrm{i} \omega \varepsilon (\omega).}\end{equation*}
 
 在当前情况下, 我们要将 \(E_{0}(t)\) 作傅里叶级数展开, 将其表示为形如 \(E_{0\alpha}e^{-i\alpha t}\) 的分量相加的形式, 其中 \(E_{0\alpha}\) 为常量. \(E_{0}(t)\) 的缓变性意味着, 这个展开中只含 \(\alpha \ll \omega_{0}\) 的分量. 注意到这一点, 我们写出
 \begin{equation*}\archiveformula{\begin{array}{r l} & {\hat{f} \pmb {E}_{0 \alpha} \mathrm{e}^{- \mathrm{i} (\omega_{0} + \alpha) t} = f (\alpha + \omega_{0}) \pmb {E}_{0 \alpha} \mathrm{e}^{- \mathrm{i} (\omega_{0} + \alpha) t}} \\ & {\qquad \approx \left[ f (\omega_{0}) + \alpha \frac{\mathrm{d} f (\omega_{0})}{\mathrm{d} \omega_{0}} \right] \pmb {E}_{0 \alpha} \mathrm{e}^{- \mathrm{i} (\omega_{0} + \alpha) t}.} \end{array}}\end{equation*}
-
 对傅里叶分量求和, 我们得到
 \begin{equation*}\archiveformula{\hat{f} \pmb {E}_{0} (t) \mathrm{e}^{- \mathrm{i} \omega_{0} t} = f (\omega_{0}) \pmb {E}_{0} \mathrm{e}^{- \mathrm{i} \omega_{0} t} + \mathrm{i} \frac{\mathrm{d} f (\omega_{0})}{\mathrm{d} \omega_{0}} \frac{\partial \pmb {E}_{0}}{\partial t} \mathrm{e}^{- \mathrm{i} \omega_{0} t}.}\end{equation*}
 
 去掉 \(\omega_0\) 的下标0,于是我们有
 \begin{equation*}\archiveformula{\frac{\partial \boldsymbol{D}}{\partial t} = - \mathrm{i} \omega \varepsilon (\omega) \boldsymbol{E} + \frac{\mathrm{d} (\omega \varepsilon)}{\mathrm{d} \omega} \frac{\partial \boldsymbol{E}_{0}}{\partial t} \mathrm{e}^{- \mathrm{i} \omega t}.}\tag{80.10}\label{eq:80.10}\end{equation*}
-
 将这个表达式代入 \eqref{eq:80.9} 式并记住要略去 \(\varepsilon(\omega)\) 的虚部, 我们得到
 \begin{equation*}\archiveformula{\frac{1}{16 \pi} \frac{\mathrm{d} (\omega \varepsilon)}{\mathrm{d} \omega} \left(\boldsymbol{E}_{0}^{*} \cdot \frac{\partial \boldsymbol{E}_{0}}{\partial t} + \boldsymbol{E}_{0} \cdot \frac{\partial \boldsymbol{E}_{0}^{*}}{\partial t}\right) = \frac{1}{16 \pi} \frac{\mathrm{d} (\omega \varepsilon)}{\mathrm{d} \omega} \frac{\partial}{\partial t} (\boldsymbol{E} \cdot \boldsymbol{E}^{*})}\end{equation*}
-
 % Source PDF p. 359
 (乘积 \(E_{0} \cdot E_{0}^{*}\) 与 \(E \cdot E^{*}\) 相同). 加上类似的有关磁场的表达式后, 我们得到的结论是: 单位体积介质的系统能量改变率由导数 dU/dt 给出, 其中
 \begin{equation*}\archiveformula{\overline{{U}} = \frac{1}{16 \pi} \left[ \frac{\mathrm{d} (\omega \varepsilon)}{\mathrm{d} \omega} \pmb {E} \cdot \pmb {E}^{*} + \frac{\mathrm{d} (\omega \mu)}{\mathrm{d} \omega} \pmb {H} \cdot \pmb {H}^{*} \right].}\tag{80.11}\label{eq:80.11}\end{equation*}
-
 借助于实数场强 E 和 H, 这一表达式可以写为
 \begin{equation*}\archiveformula{\overline{{U}} = \frac{1}{8 \pi} \left[ \frac{\mathrm{d} (\omega \varepsilon)}{\mathrm{d} \omega} \overline{{\boldsymbol{E}^{2}}} + \frac{\mathrm{d} (\omega \mu)}{\mathrm{d} \omega} \overline{{\boldsymbol{H}^{2}}} \right]}\tag{80.12}\label{eq:80.12}\end{equation*}
 的形式 (L. 布里渊, 1921).
@@ -100,7 +84,6 @@
 
 如果禁止从外部向物体供给电磁能, 则实际上始终存在的非常小的吸收最终会把所有的能量 \(\overline{U}\) 转化为热量. 因为根据熵增加定律, 这一热量只能释放而不能吸收, 于是必须有 \(\overline{U} > 0\). 按照公式 \eqref{eq:80.11}, 为此必须满足不等式
 \begin{equation*}\archiveformula{\frac{\mathrm{d} (\omega \varepsilon)}{\mathrm{d} \omega} > 0, \quad \frac{\mathrm{d} (\omega \mu)}{\mathrm{d} \omega} > 0.}\tag{80.13}\label{eq:80.13}\end{equation*}
-
 实际上, 作为函数 \(\varepsilon(\omega)\) 和 \(\mu(\omega)\) 在透明区内必须始终满足的更为严苛的条件 (参见 \hyperref[sec:84]{\S~84} 的第一个脚注) 的结果, 这些条件是自动满足的.
 
 我们再次强调, 表达式 \eqref{eq:80.12} 是在振幅 \(E_0(t)\) 的变化频率 \(\alpha\) 的一阶近似下得到的. 所以它仅对振幅随时间变化足够慢的场才适用 (这一评论也与下一节中所要进行的应力张量计算有关).

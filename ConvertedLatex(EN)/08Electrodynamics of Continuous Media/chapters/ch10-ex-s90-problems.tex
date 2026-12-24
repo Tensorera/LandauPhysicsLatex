@@ -3,18 +3,19 @@
 % Source PDF p. 326
 \noindent \textbf{PROBLEM 1.} Determine the eigenfrequencies of a cuboidal resonator with perfectly conducting walls.
 
-\noindent \textbf{SOLUTION.} We take the axes of \(x, y, z\) along three concurrent edges of the cuboid; let the lengths of these edges be \(a_1, a_2, a_3\). The solutions of equations \eqref{eq:90.3} and \eqref{eq:90.4} which satisfy the boundary condition \(E_r = 0\) are
+\noindent \textbf{SOLUTION.} We take the axes of \(x, y, z\) along three concurrent edges of the cuboid; let the lengths of these edges be \(a_1, a_2, a_3\). The solutions of equations \eqref{eq:90.3} and \eqref{eq:90.4} which satisfy the boundary condition \(E_t = 0\) are
 \begin{equation*}\archiveformula{E_{x} = A_{1} \cos k_{x} x \sin k_{y} y \sin k_{z} z \cdot e^{- i \omega t}}\tag{1}\end{equation*}
 and similarly for \(E_{y}, E_{z}\), where
 \begin{equation*}\archiveformula{k_{x} = n_{1} \pi / a_{1}, \qquad k_{y} = n_{2} \pi / a_{2}, \qquad k_{z} = n_{3} \pi / a_{3}}\tag{2}\end{equation*}
-
 \((n_{1}, n_{2}, n_{3}\) being positive integers\().\) The constants \(A_{1}, A_{2}, A_{3}\) are related by
 \begin{equation*}\archiveformula{A_{1} k_{x} + A_{2} k_{y} + A_{3} k_{z} = 0,}\tag{3}\end{equation*}
 and the eigenfrequencies are \(\omega^2 = c^2 (k_x^2 + k_y^2 + k_z^2)\).
 
 The magnetic field is calculated from (1):
-\begin{equation*}\archiveformula{H_{x} = - (i c / \omega) (A_{3} k_{y} - A_{2} k_{z}) \sin k_{x} x \cos k, y \cos k_{z} z \cdot e^{- i \omega t},}\end{equation*}
-and similarly for \(H_y, H_z\). If two or all of the numbers \(n_1, n_2, n_3\) are zero, \(E = 0\). Hence the lowest frequency corresponds to an oscillation in which one of these numbers is 0 and the other two are 1.
+\begin{equation*}\archiveformula{H_{x} = - (i c / \omega) (A_{3} k_{y} - A_{2} k_{z}) \sin k_{x} x \cos k_y y \cos k_{z} z \cdot e^{- i \omega t},}\end{equation*}
+and similarly for \(H_y, H_z\).
+
+If two or all of the numbers \(n_1, n_2, n_3\) are zero, \(E = 0\). Hence the lowest frequency corresponds to an oscillation in which one of these numbers is 0 and the other two are 1.
 
 Since the relation (3) holds, the solution (1) (with given non-zero \(n_1, n_2, n_3\) ) involves only two independent arbitrary constants, i.e. each eigenfrequency is doubly degenerate. The frequencies for which one of \(n_1, n_2, n_3\) is zero are not degenerate.
 
@@ -27,8 +28,7 @@ where \(\mathbf{b}\) is a constant vector and \(k = \omega /c\) (see Fields, \hy
 % Source PDF p. 327
 In a stationary spherical magnetic dipole wave, we have
 \begin{equation*}\archiveformula{\mathbf{E} = i k e^{- i \omega t} \operatorname{curl} \left(\frac{\sin k r}{r} \mathbf{b}\right), \quad \mathbf{H} = e^{- i \omega t} \operatorname{curl} \operatorname{curl} \left(\frac{\sin k r}{r} \mathbf{b}\right).}\end{equation*}
-
-The boundary condition on \(\mathbb{E}\) gives the equation \(\tan ka = ka\), whose smallest root is \(ka = 4.49\).
+The boundary condition on \(\mathbf{E}\) gives the equation \(\tan ka = ka\), whose smallest root is \(ka = 4.49\).
 
 \noindent \textbf{PROBLEM 3.} A small sphere with electric and magnetic polarizabilities \(\alpha_{e}\) and \(\alpha_{m}\) is placed in a resonator. Determine the resulting shift in the resonator eigenfrequency.
 
@@ -36,13 +36,12 @@ The boundary condition on \(\mathbb{E}\) gives the equation \(\tan ka = ka\), wh
 \begin{equation*}\archiveformula{\operatorname{curl} \mathbf{E}_{1} = i \omega_{1} \mathbf{H}_{1} / c, \quad \operatorname{curl} \mathbf{H}_{1} = 4 \pi \mathbf{j}_{1} / c - i \omega_{1} \mathbf{E}_{1} / c,}\tag{1}\end{equation*}
 where \(j_{1}\) is the current density in the sphere. We multiply the first of these equations by \(H^{*}\), the second by \(-E^{*}\), take the complex conjugates of equations \eqref{eq:90.1}, and multiply them by \(H_{1}\) and \(-E_{1}\) respectively. Addition of all four equations then gives
 \begin{equation*}\archiveformula{\operatorname{div} \left[ \mathbf{E}_{1} \times \mathbf{H}^{*} + \mathbf{E}^{*} \times \mathbf{H}_{1} \right] = i \delta \omega (\mathbf{H}_{1} \cdot \mathbf{H}^{*} + \mathbf{E}_{1} \cdot \mathbf{E}^{*}) / c - 4 \pi \mathrm{j}_{1} \cdot \mathbf{E}^{*} / c,}\end{equation*}
-where \(\delta\omega=\omega_{1}-\omega\) is the required frequency shift. This equation is next integrated over the volume of the resonator. The left-hand side is zero, by Gauss's theorem, since at the wall \(\mathbf{E}_{4}=\mathbf{E}_{14}=0\). Since the sphere is small, the main contribution to the integral of the first term on the right arises at large distances from the sphere; at such distances, however, the field perturbation due to the sphere is small, and so we can put \(\mathbf{E}_{1}\cong\mathbf{E},\mathbf{H}_{1}\cong\mathbf{H}\). The integral of the second term is transformed as in \hyperref[sec:89]{\S~89} (and Problem 1 there), giving
+where \(\delta\omega=\omega_{1}-\omega\) is the required frequency shift. This equation is next integrated over the volume of the resonator. The left-hand side is zero, by Gauss's theorem, since at the wall \(\mathbf{E}_{t}=\mathbf{E}_{1t}=0\). Since the sphere is small, the main contribution to the integral of the first term on the right arises at large distances from the sphere; at such distances, however, the field perturbation due to the sphere is small, and so we can put \(\mathbf{E}_{1}\cong\mathbf{E},\mathbf{H}_{1}\cong\mathbf{H}\). The integral of the second term is transformed as in \hyperref[sec:89]{\S~89} (and Problem 1 there), giving
 \begin{equation*}\archiveformula{\begin{array}{r} \int \mathbf{j}_{1} \cdot \mathbf{E}^{*} \mathrm{d} V = - i \omega (\mathcal{P} \cdot \mathbf{E}_{0}^{*} + \mathcal{M} \cdot \mathbf{H}_{0}^{*}) \\ = - i \omega V_{0} (\alpha_{e} | \mathbf{E}_{0} |^{2} + \alpha_{m} | \mathbf{H}_{0} |^{2}), \end{array}}\end{equation*}
 where \(\mathbf{E}_0\equiv \mathbf{E}(\mathbf{r}_0),H_0\equiv H(\mathbf{r}_0),\mathbf{r}_0\) is the position of the sphere, and \(V_{0}\) is its volume; the sphere is supposed to be so small that the fields \(\mathbf{E}\) and \(\pmb{H}\) do not vary appreciably across it.
 
 Thus, with \eqref{eq:90.5}, we find the frequency shift
 \begin{equation*}\archiveformula{\frac{\delta \omega}{\omega} = - \frac{\alpha_{e} | \mathbf{E}_{0} |^{2} + \alpha_{m} | \mathbf{H}_{0} |^{2}}{\int | \mathbf{H} |^{2} \mathrm{d} V / 2 \pi} V_{0}.}\end{equation*}
-
 If the polarizabilities are complex, this formula gives both the frequency shift and the damping of the characteristic oscillations.
 
 \noindent \textbf{PROBLEM 4.} A resonator is filled with a dispersionless transparent dielectric having permittivity \(\varepsilon_0\). Determine the change in the eigenfrequency due to a small change \(\delta \varepsilon (\mathbf{r})\) in the permittivity.
@@ -51,7 +50,6 @@ If the polarizabilities are complex, this formula gives both the frequency shift
 \begin{equation*}\archiveformula{\begin{array}{r} \mathrm{div} [ (\mathbf{E} \times \mathbf{H}_{0}^{*}) + (\mathbf{E}_{0}^{*} \times \mathbf{H}) ] = i (\omega_{0} \delta \varepsilon + \varepsilon_{0} \delta \omega) \mathbf{E} \cdot \mathbf{E}_{0}^{*} / c + i \delta \omega \mathbf{H} \cdot \mathbf{H}_{0}^{*} / c \\ \cong i (\omega_{0} \delta \varepsilon + \varepsilon_{0} \delta \omega) \mathbf{E}_{0} \cdot \mathbf{E}_{0}^{*} / c + i \delta \omega \mathbf{H}_{0} \cdot \mathbf{H}_{0}^{*} / c \end{array}}\end{equation*}
 whence
 \begin{equation*}\archiveformula{\delta \omega / \omega_{0} = - \int | \mathbf{E}_{0} |^{2} \delta \varepsilon d V / 2 \varepsilon_{0} \int | \mathbf{E}_{0} |^{2} d V.}\end{equation*}
-
 In deriving the last expression, we have used the fact that for a dielectric-filled resonator the relation \eqref{eq:90.5} becomes
 \begin{equation*}\archiveformula{\int | \mathbf{H}_{0} |^{2} \mathrm{d} V = \varepsilon_{0} \int | \mathbf{E}_{0} |^{2} \mathrm{d} V,}\end{equation*}
 as is clear from \eqref{eq:90.9}.

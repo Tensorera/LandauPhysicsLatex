@@ -5,13 +5,13 @@
 
 \noindent \textbf{SOLUTION.} The required amount of heat \(Q\) is given by the integral
 \begin{equation*}\archiveformula{Q = \int \mathbf{j} \cdot \mathbf{E} d V = - \int \mathbf{j} \cdot \operatorname{grad} \phi d V = - \int \operatorname{div} (\phi \mathbf{j}) d V,}\end{equation*}
+
 taken over the volume of the medium. We transform this into a surface integral, using the fact that \(j_{n} = 0\) at the outer boundary of the medium, while on the surfaces of the electrodes \(\phi = \text{constant} \equiv \phi_{a}\). The result is \(Q = \Sigma \phi_{a} J_{a}\).
 
 \noindent \textbf{PROBLEM 2.} Determine the potential distribution in a conducting sphere with a current \(J\) entering at a point \(O\) and leaving at the point \(O'\) diametrically opposite to \(O\).
 
 \noindent \textbf{SOLUTION.} Near \(O\) and \(O'\) (\hyperref[fig:15]{Fig. 15}) the potential must be of the forms \(\phi = J / 2\pi \sigma R_1\) and \(\phi = -J / 2\pi \sigma R_2\) respectively, \(R_1\) and \(R_2\) being the distances from \(O\) and \(O'\). These functions satisfy Laplace's equation, and the integrals \(-\sigma \int \mathrm{grad}\phi \cdot \mathrm{d}f\) over infinitesimal caps about \(O\) and \(O^{\prime}\) are equal to \(\pm J\). We seek the potential at an arbitrary point \(P\) in the sphere in the form
-
-\archivenote{† It is assumed that \(x_{a}\) and \(x_{b}\) behave in the same way under time reversal.}
+% Note attached at its original reference.
 
 % Source PDF p. 103
 \phantomsection\label{fig:15}\archiveimage{0.397}{p0103-1899.jpg}\archivecaption{FIG. 15}
@@ -21,17 +21,15 @@ where \(\psi\) is a solution of Laplace's equation having no poles in or on the 
 
 On the surface of the sphere \((r = a)\) we must have \(\partial \phi / \partial r = 0\). Differentiating, we find the boundary condition on \(\psi\):
 \begin{equation*}\archiveformula{\frac{\partial \psi}{\partial r} = \frac{1}{2 a} \left(\frac{1}{R_{1}} - \frac{1}{R_{2}}\right) \text{ for } r = a.}\end{equation*}
-
 If \(f(r, \theta)\) is any solution of Laplace's equation, then the function
 \begin{equation*}\archiveformula{\int_{0}^{r} \frac{f (r , \theta)}{r} \mathrm{d} r}\end{equation*}
 is also a solution.\footnote{This is easily seen either by direct calculation or from the fact that any solution \(f(r, \theta)\) of Laplace's equation depending only on r and \(\theta\) can be written \(f = \Sigma c_{n} r^{n} P_{n} (\cos \theta)\), where the \(c_{n}\) are constants and the \(P_{n}\) are Legendre polynomials.} Comparing this with the above boundary condition, we see that the condition is met by the solution
 \begin{equation*}\archiveformula{\psi = \frac{1}{2} \int_{0}^{r} \left(\frac{1}{R_{1}} - \frac{1}{R_{2}}\right) \frac{\mathrm{d} r}{r}.}\end{equation*}
-
-Substituting \(R_{1,2} = \sqrt{(a^2 + r^2 + 2ar\cos\theta)}\) and effecting the integration, we have finally
+Substituting \(R_{1,2} = \sqrt{(a^2 + r^2 \mp 2ar\cos\theta)}\) and effecting the integration, we have finally
 \begin{equation*}\archiveformula{\phi = \frac{J}{2 \pi \sigma} \left\{\frac{1}{R_{1}} - \frac{1}{R_{2}} + \frac{1}{2 a} \left(\sinh^{- 1} \frac{a + r \cos \theta}{r \sin \theta} - \sinh^{- 1} \frac{a - r \cos \theta}{r \sin \theta}\right) \right\},}\end{equation*}
 if \(\phi = 0\) when \(r = 0\).
 
 \noindent \textbf{PROBLEM 3.} Show that the current distribution in a conductor is such that the energy dissipated is a minimum.
 
 % Source PDF p. 104
-\noindent \textbf{SOLUTION} The minimum concerned is that of the integral \(\int \mathbf{j} \cdot \mathbf{E} \,\allowbreak dV = \int(j^3 / \sigma) \,\allowbreak dV\), with the subsidiary condition \(\operatorname{div} \mathbf{j} = 0\) (conservation of charge). Varying with respect to \(\mathbf{j}\) the integral \(\int[(j^3 / \sigma) - 2\phi \operatorname{div} \mathbf{j}] \,\allowbreak dV\), where \(2\phi\) is an undetermined Lagrange multiplier, and equating the result to zero, we obtain the equation \(\mathbf{j} = -\sigma \operatorname{grad} \phi\) or \(\operatorname{curl} (\mathbf{j} / \sigma) = 0\), which is the same as \eqref{eq:21.2} and \eqref{eq:21.3}.
+\noindent \textbf{SOLUTION} The minimum concerned is that of the integral \(\int \mathbf{j} \cdot \mathbf{E} \,\allowbreak dV = \int(j^2 / \sigma) \,\allowbreak dV\), with the subsidiary condition \(\operatorname{div} \mathbf{j} = 0\) (conservation of charge). Varying with respect to \(\mathbf{j}\) the integral \(\int[(j^2 / \sigma) - 2\phi \operatorname{div} \mathbf{j}] \,\allowbreak dV\), where \(2\phi\) is an undetermined Lagrange multiplier, and equating the result to zero, we obtain the equation \(\mathbf{j} = -\sigma \operatorname{grad} \phi\) or \(\operatorname{curl} (\mathbf{j} / \sigma) = 0\), which is the same as \eqref{eq:21.2} and \eqref{eq:21.3}.

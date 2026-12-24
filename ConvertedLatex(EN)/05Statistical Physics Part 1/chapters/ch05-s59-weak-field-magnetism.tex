@@ -2,11 +2,9 @@
 
 % Source PDF p. 189
 The magnetisation of an electron gas in weak magnetic fields is made up of two independent parts: a paramagnetic part due to the intrinsic (spin) magnetic moment of the electrons (the Pauli paramagnetism: W. Pauli, 1927) and a diamagnetic part due to the quantisation of the orbital motion of the electrons in the magnetic field (the Landau diamagnetism: L. D.
-
-\archivenote{† The suffix v or p to the specific heat is omitted, since \(C_{v}\) and \(C_{p}\) are the same in this approximation. We have seen in \hyperref[sec:23]{\S~23} that, if S tends to zero as \(T^{n}\) when \(T \to 0\), the difference \(C_{p} - C_{v}\) tends to zero as \(T^{2n+1}\), and so in this case \(C_{p} - C_{v} \sim T^{3}\).}
-
+% The heat-capacity note belongs to the preceding section.
 % Source PDF p. 190
-Landau, 1930). Let us calculate the corresponding magnetic susceptibilities, assuming the gas to be degenerate (the temperature \(T \ll \varepsilon_{F}\) ). The condition for the magnetic field to be weak is (see below) \(\beta H \ll T\), where \(\beta = |e|\hbar/2mc\) is the Bohr magneton. †
+Landau, 1930). Let us calculate the corresponding magnetic susceptibilities, assuming the gas to be degenerate (the temperature \(T \ll \varepsilon_{F}\) ). The condition for the magnetic field to be weak is (see below) \(\beta H \ll T\), where \(\beta = |e|\hbar/2mc\) is the Bohr magneton\footnote{For \(T\gg\varepsilon_F\), the Boltzmann value is \(\chi_{\rm para}=N\beta^2/(VT)\), from \eqref{eq:52.8} with \(g=2\) and \(J=1/2\).}.
 
 For a degenerate gas, the thermodynamic calculations are more conveniently performed with T, V and \(\mu\) as independent variables (instead of T, V and N). Accordingly, in place of \eqref{eq:52.1} for the magnetic moment of a Boltzmann gas we shall use the derivative
 \begin{equation*}\archiveformula{\mathfrak{M} = - (\partial \Omega / \partial \mathbf{H})_{T, V, \mu}}\tag{59.1}\label{eq:59.1}\end{equation*}
@@ -18,11 +16,10 @@ where \(\Omega_{0}(\mu)\) is the potential in the absence of the field (the argu
 
 Expanding \eqref{eq:59.2} in powers of \(\beta H\), we have
 \begin{equation*}\archiveformula{\Omega (\mu) \cong \Omega_{0} (\mu) + \frac{1}{2} \beta^{2} H^{2} \partial^{2} \Omega_{0} (\mu) / \partial \mu^{2},}\tag{59.3}\label{eq:59.3}\end{equation*}
-and the magnetic moment is therefore \(\Re = -H\beta^{2}\partial^{2}\Omega_{0}/\partial\mu^{2}\). The derivative \(\partial\Omega_{0}/\partial\mu = -N\), and the paramagnetic susceptibility, which in this section is taken relative to unit volume of the gas, is
+and the magnetic moment is therefore \(\mathfrak M=-H\beta^{2}\partial^{2}\Omega_{0}/\partial\mu^{2}\). The derivative \(\partial\Omega_{0}/\partial\mu = -N\), and the paramagnetic susceptibility, which in this section is taken relative to unit volume of the gas, is
 \begin{equation*}\archiveformula{\chi_{\text{ para }} = - \frac{\beta^{2}}{V} \frac{\partial^{2} \Omega_{0}}{\partial \mu^{2}} = \frac{\beta^{2}}{V} \left(\frac{\partial N}{\partial \mu}\right)_{T, V}.}\tag{59.4}\label{eq:59.4}\end{equation*}
 
-† In the opposite case of high temperatures \((T \gg \varepsilon_{F})\), the electrons form a Boltzmann gas, and the paramagnetic part of the susceptibility per unit volume is \(\chi_{para} = N\beta^{2}/VT\) (formula \eqref{eq:52.8} with g = 2, \(J = \frac{1}{2}\) ).
-
+% The Boltzmann limit accompanies the weak-field conditions.
 % Source PDF p. 191
 Neglecting the temperature effect, which is small when \(T \ll \mu\), i.e. assuming the gas to be completely degenerate, we have from \eqref{eq:57.3}
 \begin{equation*}\archiveformula{N = V \frac{(2 m \mu)^{3 / 2}}{3 \pi^{2} \hbar^{3}},}\end{equation*}
@@ -37,34 +34,28 @@ the factor 2 taking account of the two directions of the spin. The expression \e
 \begin{equation*}\archiveformula{\Omega = 2 \beta H \sum_{n = 0}^{\infty} f [ \mu - (2 n + 1) \beta H ],}\tag{59.8}\label{eq:59.8}\end{equation*}
 \begin{equation*}\archiveformula{f (\mu) = - \frac{T m V}{2 \pi^{2} \hbar^{3}} \int_{- \infty}^{\infty} \log \left[ 1 + \exp \left(\frac{\mu}{T} - \frac{p_{z}^{2}}{2 m T}\right) \right] d p_{z}.}\tag{59.9}\label{eq:59.9}\end{equation*}
 
-The sum \eqref{eq:59.8} can be calculated to the necessary accuracy by means of the formula †
+The sum \eqref{eq:59.8} can be calculated to the necessary accuracy by means of the formula\footnote{The first Euler–Maclaurin correction for a smooth, decaying \(F\) is\begin{equation*}\archiveformula{\frac12F(a)+\sum_{n=1}^\infty F(a+n)\simeq\int_a^\infty F(x)\,\mathrm dx-\frac1{12}F^\prime(a).}\tag{59.10a}\label{eq:59.10a}\end{equation*}Setting \(a=1/2\) and expanding the endpoint terms about zero gives \eqref{eq:59.10}.}
 \begin{equation*}\archiveformula{\sum_{n = 0}^{\infty} F \left(n + \frac{1}{2}\right) \cong \int_{0}^{\infty} F (x) d x + \frac{1}{24} F^{\prime} (0).}\tag{59.10}\label{eq:59.10}\end{equation*}
 
-† According to the familiar Euler–Maclaurin sum formula,
-\begin{equation*}\archiveformula{\frac{1}{2} F (a) + \sum_{n = 1}^{\infty} F (a + n) \cong \int_{a}^{\infty} F (x) \mathrm{d} x - \frac{1}{12} F^{\prime} (a).}\tag{59.10a}\label{eq:59.10a}\end{equation*}
-
-Formula \eqref{eq:59.10} is obtained from this by putting \(a = \frac{1}{2}\) and representing the function \(F(x)\) in the range \(0 < x < \frac{1}{2}\) by \(F(x) \cong F(0) + xF'(0)\).
-
+% The Euler–Maclaurin approximation is given in the note.
+% Equation (59.10a) is included in the note.
+% The origin of the midpoint correction is given in the note.
 % Source PDF p. 192
-The condition for this to be applicable is that the relative change of \(F\) in one step \((n \to n + 1)\) is small. In respect of the function \eqref{eq:59.9}, the condition is \(\beta H \ll T\).\footnote{Otherwise, the condition is violated in the “dangerous” range of values of n where \(\mu-(2n+1)\beta H\) is close to zero. This range causes (see \hyperref[sec:60]{\S~60}) the occurrence in \(\Omega\) of terms that oscillate rapidly as functions of H. These terms disappear if the series \eqref{eq:59.8} is averaged over a range \(\Delta H\) such that the change of the argument \(\mu-2\beta nH\) near the point where it is zero is much greater than the difference of its two neighbouring values:}
+The condition for this to be applicable is that the relative change of \(F\) in one step \((n \to n + 1)\) is small. In respect of the function \eqref{eq:59.9}, the condition is \(\beta H \ll T\).\footnote{Near the last occupied Landau level, a stronger field can produce oscillations in \(\Omega\), described in \hyperref[sec:60]{\S~60}. A field average over \(\beta H/\mu\ll\Delta H/H\ll1\) spans many oscillations. After this averaging, the smooth result holds for \(\beta H\ll\mu\).}
 
 Applying \eqref{eq:59.10} to the sum \eqref{eq:59.8}, we have
-\begin{equation*}\archiveformula{\begin{array}{r l} \Omega & = 2 \beta H \int_{0}^{\infty} f (\mu - 2 \beta H x) \mathrm{d} x + \frac{2 \beta H}{24} \left[ \frac{\partial f (\mu - 2 n \beta H)}{\partial n} \right]_{x = 0} \\ & = \int_{- \infty}^{\mu} f (x) \mathrm{d} x - \frac{(2 \beta H)^{2}}{24} \frac{\partial f (\mu)}{\partial \mu}. \end{array}}\end{equation*}
-
+\begin{equation*}\archiveformula{\begin{array}{r l} \Omega & = 2 \beta H \int_{0}^{\infty} f (\mu - 2 \beta H x) \mathrm{d} x + \frac{2 \beta H}{24} \left[ \frac{\partial f(\mu-2x\beta H)}{\partial x} \right]_{x = 0} \\ & = \int_{- \infty}^{\mu} f (x) \mathrm{d} x - \frac{(2 \beta H)^{2}}{24} \frac{\partial f (\mu)}{\partial \mu}. \end{array}}\end{equation*}
 The first term does not contain H, i.e. it is the potential \(\Omega_{0}(\mu)\) of the gas in the absence of the field. Thus
 \begin{equation*}\archiveformula{\Omega = \Omega_{0} (\mu) - \frac{1}{6} \beta^{2} H^{2} \frac{\partial^{2} \Omega_{0} (\mu)}{\partial \mu^{2}},}\tag{59.11}\label{eq:59.11}\end{equation*}
 and hence the susceptibility is\footnote{This relation is valid for any degree of degeneracy of the gas.}
 \begin{equation*}\archiveformula{\chi_{\mathrm{dia}} = \frac{\beta^{2}}{3 V} \frac{\partial^{2} \Omega_{0}}{\partial \mu^{2}} = - \frac{1}{3} \chi_{\mathrm{para}}.}\tag{59.12}\label{eq:59.12}\end{equation*}
 
-Altogether, the gas is paramagnetic, with susceptibility \(\chi = 2\chi_{\mathrm{para}} / 3\). Here we have calculated its two parts separately in order to clarify their origin. It would, of course, be possible to calculate the total susceptibility \(\chi\) directly. To do so, we should have to write the electron energy levels in the form \(\varepsilon = p_s^2 / 2m + (2n + 1)\beta H \pm \beta H\), obtained by adding the spin magnetic energy \(\pm \beta H\) to \eqref{eq:59.6}. This set of values of \(\varepsilon\) may also be written
+Altogether, the gas is paramagnetic, with susceptibility \(\chi = 2\chi_{\mathrm{para}} / 3\). Here we have calculated its two parts separately in order to clarify their origin. It would, of course, be possible to calculate the total susceptibility \(\chi\) directly. To do so, we should have to write the electron energy levels in the form \(\varepsilon = p_z^2 / 2m + (2n + 1)\beta H \pm \beta H\), obtained by adding the spin magnetic energy \(\pm \beta H\) to \eqref{eq:59.6}. This set of values of \(\varepsilon\) may also be written
 \begin{equation*}\archiveformula{\varepsilon = \frac{p_{z}^{2}}{2 m} + 2 n \beta H, \quad n = 0, 1, 2, \dots ,}\tag{59.13}\label{eq:59.13}\end{equation*}
 each value with \(n \neq 0\) occurring twice, and that with n = 0 once; in other words, the number density of states with \(n \neq 0\) is given by the same formula \eqref{eq:59.7}, and that with \(n = 0\) by half the amount. The potential \(\Omega\) is then given by the sum
-
-\archivenote{\(\beta H \ll n\beta \Delta H \sim \mu \Delta H / H, \quad \text{or} \quad \Delta H / H \gg \beta H / \mu.\)}
-
-\archivenote{Formula \eqref{eq:59.10} then becomes again valid, and the result given by it is subject only to the condition \(\beta H \ll \mu\).}
-
+% The field range is given in the oscillation note.
+% The smooth approximation is given in the oscillation note.
 % Source PDF p. 193
 \begin{equation*}\archiveformula{\Omega = 2 \beta H \left\{\frac{1}{2} f (\mu) + \sum_{n = 1}^{\infty} f (\mu - 2 \beta H n) \right\},}\tag{59.14}\label{eq:59.14}\end{equation*}
-and is calculated by means of the formula †
-\begin{equation*}\archiveformula{\frac{1}{2} F (0) + \sum_{n = 1}^{\infty} F (n) = \int_{0}^{\infty} F (x) d x - \frac{1}{12} F^{\prime} (0).}\tag{59.15}\label{eq:59.15}\end{equation*}
+and is calculated by means of the formula\footnote{Set \(a=0\) in the Euler–Maclaurin approximation \eqref{eq:59.10a}.}
+\begin{equation*}\archiveformula{\frac{1}{2} F (0) + \sum_{n = 1}^{\infty} F(n)\simeq\int_{0}^{\infty} F (x) d x - \frac{1}{12} F^{\prime} (0).}\tag{59.15}\label{eq:59.15}\end{equation*}

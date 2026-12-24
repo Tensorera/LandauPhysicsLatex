@@ -4,30 +4,27 @@
 The processes of heat transfer in a fluid are more complex than those in solids, because the fluid may be in motion. A heated body immersed in a moving fluid cools considerably more rapidly than one in a fluid at rest, where the heat transfer is accomplished only by conduction. The motion of a non-uniformly heated fluid is called convection.
 
 We shall suppose that the temperature differences in the fluid are so small that its physical properties may be supposed independent of temperature, but are at the same time so large that we can neglect in comparison with them the temperature changes caused by the heat from the energy dissipation by internal friction (see \hyperref[sec:55]{\S~55}). Then the viscosity term in equation \eqref{eq:50.2} may be omitted, leaving
-\begin{equation*}\archiveformula{\partial T / \partial t + \mathbf{v} \cdot \mathbf{g r a d} T = \chi \triangle T,}\tag{53.1}\label{eq:53.1}\end{equation*}
+\begin{equation*}\archiveformula{\partial T / \partial t + \mathbf{v} \cdot \operatorname{grad} T = \chi \triangle T,}\tag{53.1}\label{eq:53.1}\end{equation*}
 where \(\chi = \kappa/\rho c_{p}\) is the thermometric conductivity. This equation, together with the Navier–Stokes equation and the equation of continuity, completely determines the convection in the conditions considered.
 
 In what follows we shall be interested only in steady convective flow.\footnote{In order that the convection can be steady, it is, strictly speaking, necessary that the solid bodies adjoining the fluid should contain sources of heat which maintain these bodies at a constant temperature.} Then all the time derivatives are zero, and we have the following fundamental equations:
 \begin{equation*}\archiveformula{\mathbf{v} \cdot \operatorname{grad} T = \chi \triangle T,}\tag{53.2}\label{eq:53.2}\end{equation*}
-\begin{equation*}\archiveformula{(\mathbf{v} \cdot \mathbf{g r a d}) \mathbf{v} = - \mathbf{g r a d} (p / \rho) + v \triangle \mathbf{v}, \quad \operatorname{div} \mathbf{v} = 0.}\tag{53.3}\label{eq:53.3}\end{equation*}
-
-This system of equations, in which the unknown functions are v, T and \(p/\rho\), contains only two constant parameters, v and \(\chi\). Furthermore, the solution of these equations depends also, through the boundary conditions, on some characteristic length l, velocity U, and temperature difference \(T_{1} - T_{0}\). The first two of these are given as usual by the dimension of the solid bodies which appear in the problem and the velocity of the main stream, while the third is given by the temperature difference between the fluid and these bodies.
+\begin{equation*}\archiveformula{(\mathbf{v} \cdot \operatorname{grad}) \mathbf{v} = - \operatorname{grad} (p / \rho) +\nu\triangle \mathbf{v}, \quad \operatorname{div} \mathbf{v} = 0.}\tag{53.3}\label{eq:53.3}\end{equation*}
+This system of equations, in which the unknown functions are v, T and \(p/\rho\), contains only two constant parameters, \(\nu\) and \(\chi\). Furthermore, the solution of these equations depends also, through the boundary conditions, on some characteristic length l, velocity U, and temperature difference \(T_{1} - T_{0}\). The first two of these are given as usual by the dimension of the solid bodies which appear in the problem and the velocity of the main stream, while the third is given by the temperature difference between the fluid and these bodies.
 
 In forming dimensionless quantities from the parameters at our disposal, the question arises of the dimensions to be ascribed to the temperature. To resolve this, we notice that the temperature is determined by equation \eqref{eq:53.2}, which is linear and homogeneous in T. Hence the temperature can be multiplied by any constant and still satisfy the equations. In other words, the unit of measurement of temperature can be chosen arbitrarily. The possibility of this transformation of the temperature can be formally allowed for by giving it a dimension of its own, unrelated to those of the other quantities. This can be measured in degrees, the usual unit of temperature.
 
 % Source PDF p. 221
-Thus convection in the above-mentioned conditions is characterized by five parameters, whose dimensions are \(v = \chi = cm^{2}/sec\), U = cm/sec, l = cm, \(T_{1} - T_{0} = deg\). From these we can form two independent dimensionless combinations. These may be the Reynolds number R = Ul/v and the Prandtl number, defined as
-\begin{equation*}\archiveformula{\mathbf{P} = v / \chi .}\tag{53.4}\label{eq:53.4}\end{equation*}
-
+Thus convection in the above-mentioned conditions is characterized by five parameters, whose dimensions are \([\nu]=[\chi]=\mathrm{cm^2/s}\), U = cm/sec, l = cm, \(T_{1} - T_{0} = deg\). From these we can form two independent dimensionless combinations. These may be the Reynolds number \(R=Ul/\nu\) and the Prandtl number, defined as
+\begin{equation*}\archiveformula{P=\nu/\chi .}\tag{53.4}\label{eq:53.4}\end{equation*}
 Any other dimensionless combination can be expressed in terms of R and P.\footnote{The Péclet number is sometimes used; it is defined as \(Ul / \chi = \mathbf{RP}\).}
 
 The Prandtl number is just a constant of the material, and does not depend on the properties of the flow. For gases it is always of the order of unity. The value of P for liquids varies more widely. For very viscous liquids, it may be very large. The following are values of P at \(20^{\circ}\) C for various substances:
 
-\archiveimage{0.438}{p0221-1047.jpg}
+\begin{center}\begin{tabular}{lr}Air & 0.733\\ Water & 6.75\\ Alcohol & 16.6\\ Glycerine & 7250\\ Mercury & 0.044\end{tabular}\end{center}
 
 As in \hyperref[sec:19]{\S~19}, we can now conclude that, in steady convection (of the type described), the temperature and velocity distributions have the form
 \begin{equation*}\archiveformula{\frac{T - T_{0}}{T_{1} - T_{0}} = f \left(\frac{\mathbf{r}}{l}, \mathbf{R}, \mathbf{P}\right), \quad \frac{\mathbf{v}}{U} = \mathbf{f} \left(\frac{\mathbf{r}}{l}, \mathbf{R}\right).}\tag{53.5}\label{eq:53.5}\end{equation*}
-
 The dimensionless function which gives the temperature distribution depends on both R and P as parameters, but the velocity distribution depends only on R, since it is determined by equations \eqref{eq:53.3}, which do not involve the conductivity. Two convective flows are similar if their Reynolds and Prandtl numbers are the same.
 
 The heat transfer between solid bodies and the fluid is usually characterized by the heat transfer coefficient \(\alpha\), defined by
@@ -36,11 +33,10 @@ where q is the heat flux density through the surface and \(T_{1}-T_{0}\) is a ch
 
 The heat transfer coefficient is not a dimensionless quantity. A dimensionless quantity which characterizes the heat transfer is the Nusselt number:
 \begin{equation*}\archiveformula{\mathbf{N} = \alpha l / \kappa .}\tag{53.7}\label{eq:53.7}\end{equation*}
-
 % Source PDF p. 222
 It follows from similarity arguments that, for any given type of convective flow, the Nusselt number is a definite function of the Reynolds and Prandtl numbers only:
 \begin{equation*}\archiveformula{\mathbf{N} = f (\mathbf{R}, \mathbf{P}).}\tag{53.8}\label{eq:53.8}\end{equation*}
 
-This function is very simple for convection at sufficiently small Reynolds numbers. These correspond to small velocities. Hence, in the first approximation, we can neglect the velocity term in equation \eqref{eq:53.2}, so that the temperature distribution is determined by the equation \(\triangle T = 0\), i.e. the ordinary equation of steady thermal conduction in a medium at rest. The heat transfer coefficient can then depend on neither the velocity nor the viscosity, and so we must have simply
+This function is very simple for sufficiently small Péclet number \(RP\), when thermal diffusion dominates advection. Hence, in the first approximation, we can neglect the velocity term in equation \eqref{eq:53.2}, so that the temperature distribution is determined by the equation \(\triangle T = 0\), i.e. the ordinary equation of steady thermal conduction in a medium at rest. The heat transfer coefficient can then depend on neither the velocity nor the viscosity, and so we must have simply
 \begin{equation*}\archiveformula{\mathbf{N} = \text{ constant },}\tag{53.9}\label{eq:53.9}\end{equation*}
 and in calculating the constant the fluid may be supposed at rest.

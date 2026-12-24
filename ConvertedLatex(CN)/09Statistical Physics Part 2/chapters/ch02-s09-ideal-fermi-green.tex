@@ -2,35 +2,29 @@
 
 % Source PDF p. 46
 为了举例说明上一节所讨论的普遍关系,我们来计算理想费米气体的格林函数.
-
 \archivenote{① 应当注意，在准粒子能量 \(\varepsilon_{m}^{(-)}\) 的定义中，系统激发能级是带负号的。与此相关还有：这些准粒子的动量 \(p = -P_{m}\) ，这一点由展开式\eqref{eq:8.7}的相应项的 \(\delta\) 函数 \(\delta(p + P_m)\) 中便可看出。}
 
 % Source PDF p. 47
 薛定谔费米 \(\psi\) 算符，总可以按函数 \(\psi_{p\alpha}(\boldsymbol{r},\sigma)\) 的完全集合展成如下形式：
 \begin{equation*}\archiveformula{\hat{\psi}_{\alpha} (\boldsymbol{r}) = \sum_{p \sigma} \hat{a}_{p \sigma} \psi_{p \alpha} (\boldsymbol{r}, \sigma).}\tag{9.1}\label{eq:9.1}\end{equation*}
-
 函数 \(\psi_{p\alpha}(r,\sigma)\) 是动量为 p，自旋投影为 \(\sigma\) 的自由粒子的自旋波函数，即按平面波
 \begin{equation*}\archiveformula{\psi_{p \alpha} (\boldsymbol{r}, \sigma) = V^{- 1 / 2} u_{\alpha} (\sigma) e^{i p \cdot r}}\tag{9.2}\label{eq:9.2}\end{equation*}
 的集合展开 \([u_{\alpha}(\sigma)\) 是用条件 \(u_{\alpha}u_{\alpha}^{*} = 1\) 归一化了的自旋幅]；这样选取的函数 \(\psi_{p\alpha}\) 与系统中粒子的真实相互作用无关.
 
 但是, 对于无相互作用的粒子系统, 也可以把海森伯 \(\psi\) 算符写成显形式. 在这种情况下, 由薛定谔绘景过渡到海森伯绘景, 可归结为对\eqref{eq:9.1}中求和式的每一项引入相应的时间因子:
 \begin{equation*}\archiveformula{\hat{\Psi}_{\alpha} (t, \boldsymbol{r}) = \sum_{p \sigma} a_{p \sigma} \psi_{p \alpha} (\boldsymbol{r}, \sigma) \exp \left[ - \mathrm{i} \left(\frac{p^{2}}{2 m} - \mu\right) t \right].}\tag{9.3}\label{eq:9.3}\end{equation*}
-
 这一点是不难证实的，只要注意到海森伯算符的矩阵元对 \(\mathrm{i}\rightarrow f\) 的任何跃迁都应包含因子 \(\exp [-\mathrm{i}(E_i' - E_f')t]\) ，这里 \(E_{i}^{\prime},E_{f}^{\prime}\) 分别为初态和末态的能量（在这种情况下，就是哈密顿量 \(\hat{H}^{\prime} = \hat{H} -\mu \hat{N}\) 的本征值）。对于在 \(\pmb {\alpha}\) 态中粒子数减少1的跃迁，能量差 \(E_{i}^{\prime} - E_{f}^{\prime} = p^{2} / 2m - \mu\) ，因此上述要求便得到满足。
 
 但是,更为方便的不是按定义\eqref{eq:7.10}并用\eqref{eq:9.3}式来直接计算格林函数,而是首先将这个定义归之与其等价的微分方程.为此,将函数 \(G_{\alpha\beta}(X_1 - X_2)\) 对 \(t_1\) 微商,此时要考虑该函数在 \(t_1 = t_2\) 点是不连续的.实际上根据定义\eqref{eq:7.10},函数的跃变
 \begin{equation*}\archiveformula{\begin{array}{l} \left[ G_{\alpha \beta} \right] \equiv G_{\alpha \beta} \mid_{t_{1} = t_{2} + 0} - G_{\alpha \beta} \mid_{t_{1} = t_{2} - 0} = \\ = - \mathrm{i} \left\langle \hat{\Psi}_{\alpha} \left(t_{1}, r_{1}\right) \hat{\Psi}_{\beta}^{+} \left(t_{1}, r_{2}\right) + \hat{\Psi}_{\beta}^{+} \left(t_{1}, r_{2}\right) \hat{\Psi}_{\alpha} \left(t_{1}, r_{1}\right) \right\rangle . \end{array}}\end{equation*}
 或由于\eqref{eq:7.3}式\footnote{我们强调一下,这个跃变的大小根本与粒子的相互作用无关!}
 \begin{equation*}\archiveformula{[ G_{\alpha \beta} ] = - \mathrm{i} \delta_{\alpha \beta} \delta(\boldsymbol{r}_{1} - \boldsymbol{r}_{2}).}\tag{9.4}\label{eq:9.4}\end{equation*}
-
 在求微商时，由于存在跃变将出现 \([G_{\alpha \beta}]\delta(t_1 - t_2)\) 的项．所以
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} G_{\alpha \beta} = - \mathrm{i} \left\langle T \frac{\partial \hat{\Psi}_{\alpha} (X_{1})}{\partial t_{1}} \hat{\Psi}_{\beta}^{+} (X_{2}) \right\rangle - \mathrm{i} \delta_{\alpha \beta} \delta(r_{1} - r_{2}) \delta(t_{1} - t_{2}).}\tag{9.5}\label{eq:9.5}\end{equation*}
 
 对于自由粒子系统,海森伯 \(\psi\) 算符满足方程
 \begin{equation*}\archiveformula{\mathrm{i} \frac{\partial \hat{\Psi}_{\alpha}}{\partial t} = - \frac{1}{2 m} \Delta \hat{\Psi}_{\alpha} - \mu \hat{\Psi}_{\alpha}}\end{equation*}
-
 [对照\eqref{eq:7.8}式]. 将这个微商代入\eqref{eq:9.5}式, 并再运用定义\eqref{eq:7.10}, 我们便得到
-
 % Source PDF p. 48
 格林函数的方程：
 \begin{equation*}\archiveformula{\left(\mathrm{i} \frac{\partial}{\partial t} + \frac{\Delta}{2 m} + \mu\right) G^{(0)} (t, r) = \delta(t) \delta(r).}\tag{9.6}\label{eq:9.6}\end{equation*}
@@ -38,18 +32,16 @@
 
 现在我们对此方程进行傅里叶变换：
 \begin{equation*}\archiveformula{\left(\omega - \frac{\boldsymbol{p}^{2}}{2 m} + \mu\right) G^{(0)} (\omega , \boldsymbol{p}) = 1.}\end{equation*}
+
 由此确定格林函数时,应给 \(\omega\) 增加一个无限小的虚部,以使 G 的虚部具有正确的符号[适应于\eqref{eq:8.14}式]:
 \begin{equation*}\archiveformula{G^{(0)} (\omega , \boldsymbol{p}) = \left[ \omega - \frac{\boldsymbol{p}^{2}}{2 m} + \mu + \mathrm{i} 0 \cdot \operatorname{sign} \omega \right]^{- 1}.}\tag{9.7}\label{eq:9.7}\end{equation*}
-
 这个表达式的极点是在 \(\omega + \mu = \varepsilon(p) = p^2 / 2m\) 的附近，其根据是：在理想气体中，准粒子与真实粒子是一致的。理想费米气体的化学势 \(\mu = p_{\mathrm{F}}^2 / 2m\) 。对于弱激发态， \(p\) 近似于 \(p_{\mathrm{F}}\) ，因此可使 \(p^2 / 2m \approx \mu + v_{\mathrm{F}}(p - p_{\mathrm{F}})\) （其中 \(v_{\mathrm{F}} = p_{\mathrm{F}} / m\) ），于是对这些态可将格林函数重写成如下形式：
 \begin{equation*}\archiveformula{G^{(0)} (\omega , \boldsymbol{p}) = [ \omega - v_{\mathrm{F}} (p - p_{\mathrm{F}}) + \mathrm{i} 0 \cdot \operatorname{sign} \omega ]^{- 1}.}\tag{9.8}\label{eq:9.8}\end{equation*}
 
 当函数 \(G^{(0)}\) 参与任何积分时，其分母存在无限小的虚部只当接近极点[即当 \(\omega \approx v_{\mathrm{F}}(p - p_{\mathrm{F}})\) ]时才重要.在这个意义上，可以把\eqref{eq:9.7}式中的sign \(\omega\) 换成 \(\operatorname{sign}(p - p_{\mathrm{F}})\) ，并将 \(G^{(0)}\) 写成如下形式：
 \begin{equation*}\archiveformula{G^{(0)} (\omega , \boldsymbol{p}) = [ \omega - p^{2} / 2 m + \mu + \mathrm{i} 0 \cdot \operatorname{sign} (p - p_{\mathrm{F}}) ]^{- 1}.}\tag{9.9}\label{eq:9.9}\end{equation*}
-
 这种代换的重要性在于在\eqref{eq:9.9}式中 \(G^{(0)}\) 是复变数 \(\omega\) 在整个平面内唯一解析的函数，并且可以运用解析函数论方法去计算积分.
 
 这样,为了计算积分\eqref{eq:7.23}(粒子按动量的分布),在不等于零的负t情况下,我们用上半平面内无限远的半圆周来封闭积分路线( \(\omega\) 的实轴)(之后可以取t=0).积分
 \begin{equation*}\archiveformula{N (\boldsymbol{p}) = - \frac{\mathrm{i}}{2 \pi} \int \frac{\mathrm{d} \omega}{\omega - p^{2} / 2 m + \mu + \mathrm{i} 0 \cdot \operatorname{sign} (p - p_{\mathrm{F}})}}\end{equation*}
-
 现在可以用被积式在上半平面内极点的留数来决定. 当 \(p > p_{\mathrm{F}}\) 时, 这种极点就不存在了, 因此 \(N(\pmb{p}) = 0\). 如果 \(p < p_{\mathrm{F}}\), 则我们求得 \(N(\pmb{p}) = 1\) ——对于理想费米气体的基态, 本应是这样.

@@ -3,190 +3,153 @@
 % Source PDF p. 337
 1. 设一个以频率 \(\omega\) 作平动小幅 (简谐) 振动的球体辐射出声波, 并且波长与球半径 R 大小相当, 求声辐射总强度.
 
-\noindent \textbf{解:} 把球体速度写为 \(u = u_{0} e^{-i\omega t}\) 的形式. 这时, \(\varphi\) 对时间的依赖关系也由因子 \(e^{-i\omega t}\) 给出, 并且 \(\varphi\) 满足方程 \(\Delta\varphi + k^{2}\varphi = 0\), 其中 \(k = \omega/c\). 寻求形如 \(\varphi = u \cdot \nabla f(r)\) 的解 (选取球心在给定时刻所在位置为坐标原点). 对于 f, 我们得到方程 \((\boldsymbol{u} \cdot \nabla)(\Delta f + k^{2}f) = 0\), 所以 \(\Delta f + k^{2}f = const\). 准确到相差一个无关紧要的常量, 由此得到 \(f = A e^{ikr}/r\), 而常量 A 可从以下条件求出: 当 r = R 时 \(\partial\varphi/\partial r = u_{r}\). 结果得到
+\textbf{解:} 把球体速度写为 \(u = u_{0} e^{-i\omega t}\) 的形式. 这时, \(\varphi\) 对时间的依赖关系也由因子 \(e^{-i\omega t}\) 给出, 并且 \(\varphi\) 满足方程 \(\Delta\varphi + k^{2}\varphi = 0\), 其中 \(k = \omega/c\). 寻求形如 \(\varphi = u \cdot \nabla f(r)\) 的解 (选取球心在给定时刻所在位置为坐标原点). 对于 f, 我们得到方程 \((\boldsymbol{u} \cdot \nabla)(\Delta f + k^{2}f) = 0\), 所以 \(\Delta f + k^{2}f = const\). 准确到相差一个无关紧要的常量, 由此得到 \(f = A e^{ikr}/r\), 而常量 A 可从以下条件求出: 当 r = R 时 \(\partial\varphi/\partial r = u_{r}\). 结果得到
 \begin{equation*}\archiveformula{\varphi = \boldsymbol{u} \cdot \boldsymbol{r} e^{i k (r - R)} \left(\frac{R}{r}\right)^{3} \frac{i k r - 1}{2 - 2 i k R - k^{2} R^{2}}.}\end{equation*}
-
 这是偶极发射. 在离球体足够远的地方, 1 与 \(ikr\) 相比可以忽略不计, 于是 \(\varphi\) 的形式变为 \eqref{eq:74.11}, 其中矢量 \(\dot{A}\) 等于
 \begin{equation*}\archiveformula{\dot{\boldsymbol{A}} = - \boldsymbol{u} \mathrm{e}^{\mathrm{i} k (r - R)} R^{3} \frac{\mathrm{i} \omega}{2 - 2 \mathrm{i} k R - k^{2} R^{2}}.}\end{equation*}
-
 % Source PDF p. 338
 注意到 \(\overline{(\mathrm{Re}\ddot{\boldsymbol{A}})^2} = \overline{|\ddot{\boldsymbol{A}}|^2} / 2,\) 根据\eqref{eq:74.13}就得到声辐射总强度
 \begin{equation*}\archiveformula{I = \frac{2 \pi \rho}{3 c^{3}} | \boldsymbol{u}_{0} |^{2} \frac{R^{6} \omega^{4}}{4 + \omega^{4} R^{4} / c^{4}}.}\end{equation*}
-
 当 \(\omega R / c\ll 1\) 时，这个表达式变为
 \begin{equation*}\archiveformula{I = \frac{\pi \rho R^{6}}{6 c^{3}} | u_{0} |^{2} \omega^{4}}\end{equation*}
-
 (把 \hyperref[sec:11]{\S~11} 的习题 1 中的表达式 \(A = uR^3 / 2\) 直接代入 \eqref{eq:74.13}, 也能得到这个结果). 当 \(\omega R / c \gg 1\) 时, 我们有
 \begin{equation*}\archiveformula{I = \frac{2 \pi \rho c}{3} R^{2} | \boldsymbol{u}_{0} |^{2},}\end{equation*}
-
 它与公式 \eqref{eq:74.4} 相对应.
 
 在球面上对压力 \((p' = -\rho \dot{\varphi}'|_{r = R})\) 在 \(\pmb{u}\) 方向的分量进行积分，可以得到流体对球体的阻力，它等于
 \begin{equation*}\archiveformula{\boldsymbol{F} = \frac{4 \pi}{3} \rho \omega R^{3} \boldsymbol{u} \frac{- k^{3} R^{3} + \mathrm{i} (2 + k^{2} R^{2})}{4 + k^{4} R^{4}}}\end{equation*}
-
 (关于复数阻力的意义, 见 \hyperref[sec:24]{\S~24} 最后).
 
 2. 题目同上, 但设球半径 \(R\) 与 \(\sqrt{\nu / \omega}\) 大小相当 (同时 \(\lambda \gg R\) ).
 
-\noindent \textbf{解:} 如果物体尺寸并非远大于 \(\sqrt{\nu/\omega}\) ，则为了确定辐射出的声波，不应使用方程 \(\Delta\varphi=0\) ，而应使用不可压缩黏性流体的运动方程。对于球体绕流问题，该方程的解由 \hyperref[sec:24]{\S~24} 习题 5 中的公式 (1)，(2) 给出。在远处可以忽略 (1) 中的第一项，因为它按指数规律随 r 的增大而减小。第二项给出速度
+\textbf{解:} 如果物体尺寸并非远大于 \(\sqrt{\nu/\omega}\) ，则为了确定辐射出的声波，不应使用方程 \(\Delta\varphi=0\) ，而应使用不可压缩黏性流体的运动方程。对于球体绕流问题，该方程的解由 \hyperref[sec:24]{\S~24} 习题 5 中的公式 (1)，(2) 给出。在远处可以忽略 (1) 中的第一项，因为它按指数规律随 r 的增大而减小。第二项给出速度
 \begin{equation*}\archiveformula{\boldsymbol{v} = - b (\boldsymbol{u} \cdot \nabla) \nabla \frac{1}{r}.}\end{equation*}
 与 \eqref{eq:74.6} 的对比表明
 \begin{equation*}\archiveformula{\boldsymbol{A} = - b \boldsymbol{u} = \frac{R^{3}}{2} \left[ 1 - \frac{3}{(\mathrm{i} - 1) \varkappa} - \frac{3}{2 \mathrm{i} \varkappa^{2}} \right] \boldsymbol{u},}\end{equation*}
 其中 \(\kappa = R\sqrt{\omega/2\nu}\) ，即 A 与理想流体情况下相应表达式的区别在于方括号内的因子。结果得到
 \begin{equation*}\archiveformula{I = \frac{\pi \rho R^{6}}{6 c^{3}} \omega^{4} \left(1 + \frac{3}{\varkappa} + \frac{9}{2 \varkappa^{2}} + \frac{9}{2 \varkappa^{3}} + \frac{9}{4 \varkappa^{4}}\right) | u_{0} |^{2}.}\end{equation*}
-
 当 \(\varkappa \gg 1\) 时, 这个表达式就变为习题1中得到的公式, 而当 \(\varkappa \ll 1\) 时则有
 \begin{equation*}\archiveformula{I = \frac{3 \pi \rho R^{2} \nu^{2}}{2 c^{3}} \omega^{2} | \pmb {u}_{0} |^{2},}\end{equation*}
 即声辐射总强度正比于频率的二次幂, 而不是四次幂.
 
 3. 设一个球体以任意频率作小幅 (简谐) 振动, 求声辐射总强度.
 
-\noindent \textbf{解：}寻求以下形式的声波：
+\textbf{解：}寻求以下形式的声波：
 \begin{equation*}\archiveformula{\varphi = \frac{a u}{r} \mathrm{e}^{\mathrm{i} k (r - R)}}\end{equation*}
-
 (R 是球体的平衡半径), 并根据以下条件来确定常量 a:
 \begin{equation*}\archiveformula{\left. \frac{\partial \varphi}{\partial r} \right|_{r = R} = u = u_{0} \mathrm{e}^{- \mathrm{i} \omega t},}\end{equation*}
 % Source PDF p. 339
 其中 u 是球面上的点的径向速度. 由此得到
 \begin{equation*}\archiveformula{a = \frac{R^{2}}{\mathrm{i} k R - 1}.}\end{equation*}
-
 声辐射总强度为
 \begin{equation*}\archiveformula{I = 2 \pi \rho c | u_{0} |^{2} \frac{k^{2} R^{4}}{1 + k^{2} R^{2}}.}\end{equation*}
-
 当 \(kR \ll 1\) 时
 \begin{equation*}\archiveformula{I = \frac{2 \pi \rho}{c} \omega^{2} R^{4} | u_{0} |^{2},}\end{equation*}
-
 这符合 \eqref{eq:74.10}, 而当 \(kR \gg 1\) 时
 \begin{equation*}\archiveformula{I = 2 \pi \rho c R^{2} | u_{0} |^{2},}\end{equation*}
-
 这符合 \eqref{eq:74.4}.
 
 4. 设一个球体 (半径为 \(R\) ) 作小幅振动, 其表面上各点的径向速度是时间的任意函数 \(u(t)\), 求此球体所辐射的声波.
 
-\noindent \textbf{解：}寻求形如 \(\varphi = f(t') / r\) 的解，其中 \(t' = t - (r - R) / c,\) 并根据边界条件
+\textbf{解：}寻求形如 \(\varphi = f(t') / r\) 的解，其中 \(t' = t - (r - R) / c,\) 并根据边界条件
 \begin{equation*}\archiveformula{\left. \frac{\partial \varphi}{\partial r} \right|_{r = R} = u (t)}\end{equation*}
-
 来确定 \(f\) ，该条件给出方程
 \begin{equation*}\archiveformula{\frac{\mathrm{d} f}{\mathrm{d} t} + \frac{c f (t)}{R} = - R c u (t).}\end{equation*}
-
 解出这个线性方程, 再把解中的自变量 \(t\) 换为 \(t'\), 我们得到
 \begin{equation*}\archiveformula{\varphi (r, t^{\prime}) = - \frac{c R}{r} \mathrm{e}^{- c t^{\prime} / R} \int_{- \infty}^{t^{\prime}} u (\tau) \mathrm{e}^{c \tau / R} \mathrm{d} \tau .}\tag{1}\end{equation*}
-
 如果在某一时刻, 例如在时刻 \(t = 0\), 球体停止振动 (即当 \(\tau > 0\) 时 \(u(\tau) = 0\) ), 则在距离球心为 \(r\) 处, 速度势对时间的函数关系从时刻 \(t = (r - R)/c\) 开始将具有 \(\varphi = \mathrm{const} \cdot \mathrm{e}^{-ct/R}\) 的形式, 即运动按指数规律衰减.
 
 设 \(T\) 为速度 \(u(t)\) 发生显著变化所需要的时间. 如果 \(T \gg R / c\) (即所辐射声波的波长 \(\lambda\) 满足条件 \(\lambda \sim cT \gg R\) ), 在 (1) 中就可以把缓慢变化的因子 \(u(\tau)\) 放到积分号之外并写为 \(u(t')\). 于是, 在 \(r \gg R\) 的距离上得到
 \begin{equation*}\archiveformula{\varphi = - \frac{R^{2}}{r} u \left(t - \frac{r}{c}\right),}\end{equation*}
-
 这与公式 \eqref{eq:74.8} 一致. 如果 \(T \ll R / c\), 则类似地得到
 \begin{equation*}\archiveformula{\varphi = - \frac{c R}{r} \int_{- \infty}^{t^{\prime}} u (\tau) \mathrm{d} \tau , v = \frac{\partial \varphi}{\partial r} = \frac{R}{r} u (t^{\prime}),}\end{equation*}
-
 这符合公式 \eqref{eq:73.4}.
 
 % Source PDF p. 340
 5. 设一个半径为 \(R\) 的球体在理想可压缩流体中任意平动 (运动速度远小于声速), 求由此导致的流动.
 
-\noindent \textbf{解:} 寻求以下形式的解:
+\textbf{解:} 寻求以下形式的解:
 \begin{equation*}\archiveformula{\varphi = \operatorname{div} \frac{\boldsymbol{f} (t^{\prime})}{r}}\tag{1}\end{equation*}
-
 (r 是到坐标原点的距离, 原点位于球心在时刻 \(t' = t - (r - R)/c\) 所在的点; 因为球体速度 u 远小于声速, 所以坐标原点移动的效应可以忽略不计). 流体的速度为
 \begin{equation*}\archiveformula{\boldsymbol{v} = \operatorname{grad} \varphi = \frac{3 (\boldsymbol{f} \cdot \boldsymbol{n}) \boldsymbol{n} - \boldsymbol{f}}{r^{3}} + \frac{3 (\boldsymbol{f}^{\prime} \cdot \boldsymbol{n}) \boldsymbol{n} - \boldsymbol{f}^{\prime}}{c r^{2}} + \frac{(\boldsymbol{f}^{\prime \prime} \cdot \boldsymbol{n}) \boldsymbol{n}}{c^{2} r}}\tag{2}\end{equation*}
-
 (n 是 r 方向上的单位矢量, 撒号表示 f 对其自变量的导数). 边界条件为: 当 r = R 时 \(v_{r} = u \cdot n\), 于是
 \begin{equation*}\archiveformula{\boldsymbol{f}^{\prime \prime} (t) + \frac{2 c}{R} \boldsymbol{f}^{\prime} (t) + \frac{2 c^{2}}{R^{2}} \boldsymbol{f} (t) = R c^{2} \boldsymbol{u} (t).}\end{equation*}
-
 用常数变易法求解这个方程, 得到函数 \(f(t)\) 的一般表达式:
 \begin{equation*}\archiveformula{\boldsymbol{f} (t) = c R^{2} \mathrm{e}^{- c t / R} \int_{- \infty}^{t} \boldsymbol{u} (\tau) \sin \frac{c (t - \tau)}{R} \mathrm{e}^{c \tau / R} \mathrm{d} \tau .}\tag{3}\end{equation*}
-
 在代入 (1) 时, 应把 \(t\) 写为 \(t'\). 这里之所以选取 \(-\infty\) 为积分下限, 是为了在 \(t = -\infty\) 时有 \(\pmb{f} = 0\).
 
 6. 设一个半径为 \(R\) 的球体在 \(t = 0\) 时开始以常速度 \(u_0\) 运动, 求在运动初始时刻出现的声辐射.
 
-\noindent \textbf{解：}在习题5的公式(3)中，令
+\textbf{解：}在习题5的公式(3)中，令
 \begin{equation*}\archiveformula{\boldsymbol{u} (\tau) = \left\{ \begin{array}{l l} 0, & \tau <   0, \\ \boldsymbol{u}_{0}, & \tau > 0, \end{array} \right.}\end{equation*}
-
 然后代入公式(2)(仅保留最后一项,它随距离的增加而减小得最慢),从而求出远离球体处的流体运动速度:
 \begin{equation*}\archiveformula{\boldsymbol{v} = - \boldsymbol{n} (\boldsymbol{n} \cdot \boldsymbol{u}_{0}) \frac{R \sqrt{2}}{r} \mathrm{e}^{- c t^{\prime} / R} \sin \left(\frac{c t^{\prime}}{R} - \frac{\pi}{4}\right) (t^{\prime} > 0).}\end{equation*}
-
 声辐射总强度按照以下规律随时间衰减：
 \begin{equation*}\archiveformula{I = \frac{8 \pi}{3} c \rho R^{2} u_{0}^{2} \mathrm{e}^{- 2 c t^{\prime} / R} \sin^{2} \left(\frac{c t^{\prime}}{R} - \frac{\pi}{4}\right).}\end{equation*}
-
 全部时间内辐射出的总能量为
 \begin{equation*}\archiveformula{\frac{\pi}{3} \rho R^{3} u_{0}^{2}.}\end{equation*}
 
 7. 设一个作简谐振动的无穷长圆柱体 (半径为 R) 辐射出声波, 波长 \(\lambda \gg R\), 求声辐射强度.
 
-\noindent \textbf{解:} 首先根据公式 \eqref{eq:74.14} 求出, 在 \(r \ll \lambda\) 的距离上 (习题 7, 8 中的 \(r\) 是到圆柱轴线的距离), 速度势为
+\textbf{解:} 首先根据公式 \eqref{eq:74.14} 求出, 在 \(r \ll \lambda\) 的距离上 (习题 7, 8 中的 \(r\) 是到圆柱轴线的距离), 速度势为
 \begin{equation*}\archiveformula{\varphi = R u \ln k r,}\end{equation*}
 % Source PDF p. 341
 其中 \(u = u_0\mathrm{e}^{-\mathrm{i}\omega t}\) 是圆柱体表面各点的速度.与公式(71.7）和(71.8）进行对比，就求出速度势在远处的形式为
 \begin{equation*}\archiveformula{\varphi = - R u \sqrt{\frac{\mathrm{i} \pi}{2 k r}} \mathrm{e}^{\mathrm{i} k r}.}\end{equation*}
-
 于是，速度为
 \begin{equation*}\archiveformula{\boldsymbol{v} = R u \sqrt{\frac{\pi k}{2 \mathrm{i} r}} \boldsymbol{n} \mathrm{e}^{\mathrm{i} k r}}\end{equation*}
-
 (n 是垂直于圆柱轴线的单位矢量), 声辐射强度 (对单位长度圆柱体而言) 为
 \begin{equation*}\archiveformula{I = \frac{\pi^{2}}{2} \rho \omega R^{2} u_{0}^{2}.}\end{equation*}
 
 8. 设一个圆柱体在垂直于其轴线的方向上作平动简谐振动, 求由该圆柱体发出的声辐射.
 
-\noindent \textbf{解：}在 \(r \ll \lambda\) 的距离上有
+\textbf{解：}在 \(r \ll \lambda\) 的距离上有
 \begin{equation*}\archiveformula{\varphi = - \operatorname{div} (R^{2} u \ln k r)}\end{equation*}
-
 (参看公式 \eqref{eq:74.18} 和 \hyperref[sec:10]{\S~10} 的习题 3). 由此得到的结论是, 在远处有
 \begin{equation*}\archiveformula{\varphi = R^{2} \sqrt{\frac{\mathrm{i} \pi}{2 k}} \operatorname{div} \frac{\mathrm{e}^{\mathrm{i} k r} \boldsymbol{u}}{\sqrt{r}} = - R^{2} \boldsymbol{u} \cdot \boldsymbol{n} \sqrt{\frac{\pi k}{2 \mathrm{i} r}} \mathrm{e}^{\mathrm{i} k r},}\end{equation*}
 所以速度为
 \begin{equation*}\archiveformula{\boldsymbol{v} = - k R^{2} \sqrt{\frac{\mathrm{i} \pi k}{2 r}} \boldsymbol{n} (\boldsymbol{u} \cdot \boldsymbol{n}) \mathrm{e}^{\mathrm{i} k r}.}\end{equation*}
-
 声辐射强度正比于振动方向与辐射方向之间夹角的余弦的平方. 总强度为
 \begin{equation*}\archiveformula{I = \frac{\pi^{2}}{4 c^{2}} \rho \omega^{3} R^{4} | u_{0} |^{2}.}\end{equation*}
 
 9. 设一块平板的表面温度发生周期性变化, 其频率 \(\omega \ll c^2 / \chi\), 式中 \(\chi\) 是流体的热导率, 求该平板的声辐射强度.
 
-\noindent \textbf{解:} 设表面温度变化为 \(T_{0}^{\prime}e^{-i\omega t}\). 这种温度振动使流体中产生一种衰减的热波 \eqref{eq:52.15}:
+\textbf{解:} 设表面温度变化为 \(T_{0}^{\prime}e^{-i\omega t}\). 这种温度振动使流体中产生一种衰减的热波 \eqref{eq:52.15}:
 \begin{equation*}\archiveformula{T^{\prime} = T_{0}^{\prime} \mathrm{e}^{- \mathrm{i} \omega t} \mathrm{e}^{- (1 - \mathrm{i}) \sqrt{\omega / 2 \chi} x},}\end{equation*}
-
 流体密度因而也发生振动：
 \begin{equation*}\archiveformula{\rho^{\prime} = \left(\frac{\partial \rho}{\partial T}\right)_{p} T^{\prime} = - \rho \beta T^{\prime},}\end{equation*}
 其中 \(\beta\) 为定压体膨胀系数. 这本身又引起一种运动, 它可由连续性方程来确定:
 \begin{equation*}\archiveformula{\rho \frac{\partial v}{\partial x} = - \frac{\partial \rho^{\prime}}{\partial t} = - \mathrm{i} \omega \rho \beta T^{\prime}.}\end{equation*}
-
 在平板表面上, 速度 \(v_{x} = v = 0\), 而在远离平板处, 速度趋于极限值
 \begin{equation*}\archiveformula{v = - \mathrm{i} \omega \beta \int_{0}^{\infty} T^{\prime} \mathrm{d} x = \frac{1 - \mathrm{i}}{\sqrt{2}} \beta \sqrt{\omega \chi} T_{0}^{\prime} \mathrm{e}^{- \mathrm{i} \omega t}.}\end{equation*}
-
 % Source PDF p. 342
 在大约 \(\sqrt{\chi / \omega}\) 的距离上可以达到这个值, 该距离远小于 \(c / \omega\). 此极限值可作为所产生的声波的一个边界条件. 由此求出单位面积平板表面上的声辐射强度:
 \begin{equation*}\archiveformula{I = \frac{1}{2} c \rho \beta^{2} \omega \chi | T_{0}^{\prime} |^{2}.}\end{equation*}
 
 10. 设流体充满以固壁为界的半空间，在流体中有一个辐射球面声波的点源，它到固壁的距离为 \(l\) ，并且固壁能够完全反射声波。求该点源的声辐射总强度与同样的点源在流体
-
 充满整个空间时的声辐射总强度之比, 以及远离点源处的声辐射强度对方向的依赖关系.
 
-\noindent \textbf{解：}直射波和来自固壁的反射波的叠加，可由波动方程的解来描述，这个解应满足在壁面上法向速度 \(v_{n} = \partial \varphi / \partial n\) 为零的条件。这样的解为
+\textbf{解：}直射波和来自固壁的反射波的叠加，可由波动方程的解来描述，这个解应满足在壁面上法向速度 \(v_{n} = \partial \varphi / \partial n\) 为零的条件。这样的解为
 
 \archiveimage{0.285}{p0342-0412.jpg}
 
 \begin{equation*}\archiveformula{\varphi = \left(\frac{\mathrm{e}^{\mathrm{i} k r}}{r} + \frac{\mathrm{e}^{\mathrm{i} k r^{\prime}}}{r^{\prime}}\right) \mathrm{e}^{- \mathrm{i} \omega t}}\end{equation*}
 
 图49
-
-(为简单起见, 我们省略了常数因子), 其中 \(r\) 是到点源 \(O\) 的距离 (见图 49), 而 \(r'\) 是到点 \(O\) 相对于固壁的对称点 \(O'\) 的距离. 在远离点源处, 我们有 \(r' \approx r - 2l \cos \theta\), 所以
+\noindent (为简单起见, 我们省略了常数因子), 其中 \(r\) 是到点源 \(O\) 的距离 (见图 49), 而 \(r'\) 是到点 \(O\) 相对于固壁的对称点 \(O'\) 的距离. 在远离点源处, 我们有 \(r' \approx r - 2l \cos \theta\), 所以
 \begin{equation*}\archiveformula{\varphi = \frac{\mathrm{e}^{\mathrm{i} (k r - \omega t)}}{r} (1 + \mathrm{e}^{- 2 \mathrm{i} k l \cos \theta}).}\end{equation*}
-
 声辐射强度对方向的依赖关系在这里取决于因子 \(\cos^{2}(kl\cos\theta)\).
 
 为了求出声辐射总强度, 我们把能流 (见 \eqref{eq:65.4})
 \begin{equation*}\archiveformula{\overline{{{{q}}}} = \overline{{{{p^{\prime} v}}}} = - \overline{{{{\rho \dot{\varphi} \nabla \varphi}}}}}\end{equation*}
-
 在半径任意小且以点 \(O\) 为中心的球面上积分. 这给出
 \begin{equation*}\archiveformula{2 \pi \rho k \omega \left(1 + \frac{\sin 2 k l}{2 k l}\right).}\end{equation*}
-
 在流体充满整个空间的情况下, 我们只有球面波 \(\varphi = e^{i(kr - \omega t)} / r\), 其总能流为 \(2\pi \rho k\omega\). 因此, 所求的声辐射总强度之比等于
 \begin{equation*}\archiveformula{1 + \frac{\sin 2 k l}{2 k l}.}\end{equation*}
 
 11. 题目同上, 但流体边界为自由面.
 
-\noindent \textbf{解:} 在自由面上应当成立条件 \(p' = -\rho \dot{\varphi} = 0\), 这在单色波中等价于 \(\varphi = 0\) 的要求. 波动方程的相应解为
+\textbf{解:} 在自由面上应当成立条件 \(p' = -\rho \dot{\varphi} = 0\), 这在单色波中等价于 \(\varphi = 0\) 的要求. 波动方程的相应解为
 \begin{equation*}\archiveformula{\varphi = \left(\frac{\mathrm{e}^{\mathrm{i} k r}}{r} - \frac{\mathrm{e}^{\mathrm{i} k r^{\prime}}}{r^{\prime}}\right) \mathrm{e}^{- \mathrm{i} \omega t}.}\end{equation*}
-
 在远离声源处, 声辐射强度取决于因子 \(\sin^2(kl\cos\theta)\). 所求的强度之比为
 \begin{equation*}\archiveformula{1 - \frac{\sin 2 k l}{2 k l}.}\end{equation*}

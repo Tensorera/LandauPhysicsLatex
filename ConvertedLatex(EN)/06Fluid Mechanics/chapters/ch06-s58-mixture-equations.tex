@@ -1,7 +1,7 @@
 \setcounter{section}{57}\section{The equations of fluid dynamics for a mixture of fluids}\label{sec:58}
 
 % Source PDF p. 239
-Throughout the above discussion it has been assumed that the fluid is completely homogeneous. If we are concerned with a mixture of fluids whose composition is different at different points, then the equations of fluid dynamics are considerably modified.
+Throughout the above discussion we have considered a fluid of uniform composition. If we are concerned with a mixture of fluids whose composition is different at different points, then the equations of fluid dynamics are considerably modified.
 
 We shall discuss here only mixtures with two components. The composition of the mixture is described by the concentration \(c\), defined as the ratio of the mass of one component to the total mass of the fluid in a given volume element.
 
@@ -11,12 +11,11 @@ Secondly, a change in composition can occur by the molecular transfer of the com
 
 We denote by \(\rho\) the total density of the fluid. The equation of continuity for the total mass of the fluid is, as before,
 \begin{equation*}\archiveformula{\partial \rho / \partial t + \operatorname{div} (\rho \mathbf{v}) = 0.}\tag{58.1}\label{eq:58.1}\end{equation*}
-
 It signifies that the total mass of fluid in any volume can vary only by the movement of fluid into or out of that volume. It must be emphasized that, strictly speaking, the concept of velocity itself must be redefined for a mixture of fluids. By writing the equation of continuity in the form \eqref{eq:58.1}, we have defined the velocity, as before, as the total momentum of unit mass of fluid.
 
 The Navier-Stokes equation \eqref{eq:15.5} is also unchanged. We shall now derive the remaining equations of fluid dynamics for a mixture of fluids.
 
-In the absence of diffusion, the composition of any given fluid element would remain unchanged as it moved about. This means that the total derivative dc/dt would be zero, i.e. the equation \(dc/dt = \partial c/\partial t + v \cdot grad c = 0\) would hold. This equation can be written, using \eqref{eq:58.1}, as
+In the absence of diffusion, the composition of any given fluid element would remain unchanged as it moved about. This means that the total derivative dc/dt would be zero, i.e. the equation \(dc/dt = \partial c/\partial t+\mathbf v\cdot\operatorname{grad}c = 0\) would hold. This equation can be written, using \eqref{eq:58.1}, as
 \begin{equation*}\archiveformula{\partial(\rho c) / \partial t + \operatorname{div} (\rho c \mathbf{v}) = 0,}\end{equation*}
 % Source PDF p. 240
 i.e. as an equation of continuity for one of the components of the mixture ( \(\rho c\) being the mass of that component in unit volume). In the integral form
@@ -27,45 +26,37 @@ When diffusion occurs, besides the flux \(\rho cv\) of the component in question
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} \int \rho c d V = - \oint \rho c \mathbf{v} \cdot d \mathbf{f} - \oint \mathbf{i} \cdot d \mathbf{f},}\end{equation*}
 or, in differential form,
 \begin{equation*}\archiveformula{\partial(\rho c) / \partial t = - \operatorname{div} (\rho c \mathbf{v}) - \operatorname{div} \mathbf{i}.}\tag{58.2}\label{eq:58.2}\end{equation*}
-
 Using \eqref{eq:58.1}, we can rewrite this equation of continuity for one component in the form
-\begin{equation*}\archiveformula{\rho (\partial c / \partial t + \mathbf{v} \cdot \mathbf{g r a d} c) = - \operatorname{div} \mathbf{i}.}\tag{58.3}\label{eq:58.3}\end{equation*}
+\begin{equation*}\archiveformula{\rho (\partial c / \partial t + \mathbf{v} \cdot \operatorname{grad} c) = - \operatorname{div} \mathbf{i}.}\tag{58.3}\label{eq:58.3}\end{equation*}
 
-To derive another equation, we repeat the arguments given in \hyperref[sec:49]{\S~49}, bearing in mind that the thermodynamic quantities for the fluid are now functions of the concentration also. In calculating the derivative \(\partial(\frac{1}{2}\rho v^2 +\rho \varepsilon) / \partial t\) (in \hyperref[sec:49]{\S~49}) by means of the equations of motion, we had to transform the terms \(\rho \partial \varepsilon /\partial t\) and \(-\mathbf{v}\cdot \mathbf{grad}p\). This transformation must now be modified, because the thermodynamic relations for the energy and the heat function now contain an additional term involving the differential of the concentration:
+To derive another equation, we repeat the arguments given in \hyperref[sec:49]{\S~49}, bearing in mind that the thermodynamic quantities for the fluid are now functions of the concentration also. In calculating the derivative \(\partial(\frac{1}{2}\rho v^2 +\rho \varepsilon) / \partial t\) (in \hyperref[sec:49]{\S~49}) by means of the equations of motion, we had to transform the terms \(\rho \partial \varepsilon /\partial t\) and \(-\mathbf{v}\cdot \operatorname{grad}p\). This transformation must now be modified, because the thermodynamic relations for the energy and the heat function now contain an additional term involving the differential of the concentration:
 \begin{equation*}\archiveformula{\begin{array}{l} \mathrm{d} \varepsilon = T \mathrm{d} s + (p / \rho^{2}) \mathrm{d} \rho + \mu \mathrm{d} c, \\ \mathrm{d} w = T \mathrm{d} s + (1 / \rho) \mathrm{d} p + \mu \mathrm{d} c, \end{array}}\end{equation*}
-where \(\mu\) is an appropriately defined chemical potential of the mixture. ‡ Accordingly, an additional term \(\rho \mu \partial c / \partial t\) appears in the derivative \(\rho \partial \varepsilon / \partial t\). Writing the second thermodynamic relation in the form
-
-\archivenote{\(\dagger\) It is known from thermodynamics (see SP 1, §85) that, for a mixture of two substances,}
-
-\archivenote{\(\mathrm{d}\varepsilon = T\mathrm{d}s - p\mathrm{d}V + \mu_1\mathrm{d}n_1 + \mu_2\mathrm{d}n_2,\)}
-\archivenote{where \(n_{1}, n_{2}\) are the numbers of particles of the two substances in unit mass of the mixture, and \(\mu_{1}, \mu_{2}\) are the chemical potentials of the substances. The numbers \(n_{1}, n_{2}\) satisfy the relation \(n_{1}m_{1} + n_{2}m_{2} = 1\), where \(m_{1}\) and \(m_{2}\) are the masses of the two kinds of particle. If we introduce as a variable the concentration \(c = n_{1}m_{1}\), we have}
-
-\archivenote{\(\mu = \frac{\mu_1}{m_1} -\frac{\mu_2}{m_2}.\)}
-
-\archivenote{\(\mathrm{d}\varepsilon = T\mathrm{d}s - p\mathrm{d}V + \left(\frac{\mu_1}{m_1} -\frac{\mu_2}{m_2}\right)\mathrm{d}c.\)}
-
-\archivenote{Comparing this with the relation given in the text, we see that the chemical potential \(\mu\) is related to \(\mu_{1}\) and \(\mu_{2}\) by}
+where \(\mu\) is an appropriately defined chemical-potential difference per unit component mass\footnote{For a two-component mixture, \(\mathrm d\varepsilon=T\,\mathrm ds-p\,\mathrm dV+\mu_1\,\mathrm dn_1+\mu_2\,\mathrm dn_2\) (see \textit{Statistical Physics}, Part 1, \S~85). The particle numbers per unit mass satisfy \(n_1m_1+n_2m_2=1\). With \(c=n_1m_1\), the concentration coefficient is \(\mu=\mu_1/m_1-\mu_2/m_2\).}. Accordingly, an additional term \(\rho \mu \partial c / \partial t\) appears in the derivative \(\rho \partial \varepsilon / \partial t\). Writing the second thermodynamic relation in the form
+% The original note is attached to its passage.
+% The original note is attached to its passage.
+% The original note is attached to its passage.
+% The original note is attached to its passage.
+% The original note is attached to its passage.
+% The original note is attached to its passage.
 % Source PDF p. 241
 \begin{equation*}\archiveformula{\mathrm{d} p = \rho \mathrm{d} w - \rho T \mathrm{d} s - \rho \mu \mathrm{d} c,}\end{equation*}
-we see that the term \(-\mathbf{v} \cdot \operatorname{grad} p\) will contain an additional term \(\rho \mu \nu \cdot \operatorname{grad} c\).
+we see that the term \(-\mathbf{v} \cdot \operatorname{grad} p\) will contain an additional term \(\rho\mu\,\mathbf v\cdot\operatorname{grad}c\).
 
-Thus we must add \(\rho \mu (\partial c / \partial t + \mathbf{v}\cdot \mathbf{grad}c) = -\mu\) divi to the expression \eqref{eq:49.3}. The result is
-\begin{equation*}\archiveformula{\begin{array}{l} \frac{\partial}{\partial t} (\frac{1}{2} \rho v^{2} + \rho \varepsilon) = - \operatorname{div} [ \rho \mathbf{v} (\frac{1}{2} v^{2} + w) - \mathbf{v} \cdot \boldsymbol{\sigma}^{\prime} + \mathbf{q} ] + \\ \qquad + \rho T \left(\frac{\partial s}{\partial t} + \mathbf{v} \cdot \mathbf{g r a d} s\right) - \sigma_{i k}^{\prime} \frac{\partial v_{i}}{\partial x_{k}} + \operatorname{div} \mathbf{q} - \mu \operatorname{div} \mathbf{i}. \end{array}}\tag{58.4}\label{eq:58.4}\end{equation*}
-
-We have replaced \(-\kappa\) grad T by a heat flux q, which may depend not only on the temperature gradient but also on the concentration gradient (see the next section). The sum of the last two terms on the right can be written
+Thus we must add \(\rho \mu (\partial c / \partial t + \mathbf{v}\cdot \operatorname{grad}c) =-\mu\operatorname{div}\mathbf i\) to the expression \eqref{eq:49.3}. The result is
+\begin{equation*}\archiveformula{\begin{array}{l} \frac{\partial}{\partial t} (\frac{1}{2} \rho v^{2} + \rho \varepsilon) = - \operatorname{div} [ \rho \mathbf{v} (\frac{1}{2} v^{2} + w) - \mathbf{v} \cdot \boldsymbol{\sigma}^{\prime} + \mathbf{q} ] + \\ \qquad + \rho T \left(\frac{\partial s}{\partial t} + \mathbf{v} \cdot \operatorname{grad} s\right) - \sigma_{i k}^{\prime} \frac{\partial v_{i}}{\partial x_{k}} + \operatorname{div} \mathbf{q} - \mu \operatorname{div} \mathbf{i}. \end{array}}\tag{58.4}\label{eq:58.4}\end{equation*}
+We have replaced \(-\kappa\) grad T by the nonadvective energy flux \(\mathbf q\), which may depend not only on the temperature gradient but also on the concentration gradient (see the next section). The sum of the last two terms on the right can be written
 \begin{equation*}\archiveformula{\operatorname{div} \mathbf{q} - \mu \operatorname{div} \mathbf{i} = \operatorname{div} (\mathbf{q} - \mu \mathbf{i}) + \mathbf{i} \cdot \operatorname{grad} \mu .}\end{equation*}
 
 The expression \(\rho \mathbf{v}(\frac{1}{2} v^2 + w) - \mathbf{v} \cdot \boldsymbol{\sigma}' + \mathbf{q}\) which is the operand of the divergence operator in \eqref{eq:58.4} is, by the definition of \(\mathbf{q}\), the total energy flux in the fluid. The first term is the reversible energy flux, due simply to the movement of the fluid as a whole, while the sum \(-\mathbf{v} \cdot \boldsymbol{\sigma}' + \mathbf{q}\) is the irreversible flux. When there is no macroscopic motion, the viscosity flux \(\mathbf{v} \cdot \boldsymbol{\sigma}'\) is zero, and the heat flux is simply \(\mathbf{q}\).
 
 The equation of conservation of energy is
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} \left(\frac{1}{2} \rho v^{2} + \rho \varepsilon\right) = - \operatorname{div} \left[ \rho \mathbf{v} \left(\frac{1}{2} v^{2} + w\right) - \mathbf{v} \cdot \boldsymbol{\sigma}^{\prime} + \mathbf{q} \right].}\tag{58.5}\label{eq:58.5}\end{equation*}
-
-Subtracting from \eqref{eq:58.4}, we obtain the required equation
-\begin{equation*}\archiveformula{\rho T \left(\frac{\partial s}{\partial t} + \mathbf{v} \cdot \mathbf{g r a d} s\right) = \sigma_{i k}^{\prime} \frac{\partial v_{i}}{\partial x_{k}} - \operatorname{div} (\mathbf{q} - \mu \mathbf{i}) - \mathbf{i} \cdot \mathbf{g r a d} \mu ,}\tag{58.6}\label{eq:58.6}\end{equation*}
+Subtracting \eqref{eq:58.5} from \eqref{eq:58.4}, we obtain the required equation
+\begin{equation*}\archiveformula{\rho T \left(\frac{\partial s}{\partial t} + \mathbf{v} \cdot \operatorname{grad} s\right) = \sigma_{i k}^{\prime} \frac{\partial v_{i}}{\partial x_{k}} - \operatorname{div} (\mathbf{q} - \mu \mathbf{i}) - \mathbf{i} \cdot \operatorname{grad} \mu ,}\tag{58.6}\label{eq:58.6}\end{equation*}
 which is a generalization of \eqref{eq:49.4}.
 
 We have thus obtained a complete system of equations of fluid dynamics for a mixture of fluids. The number of equations in this system is one more than for a single fluid, since there is one more unknown function, namely the concentration. The equations are the equation of continuity \eqref{eq:58.1}, the Navier–Stokes equations, the equation of continuity \eqref{eq:58.2} for one component, and equation \eqref{eq:58.6}, which determines the change in entropy. It must be noticed that equations \eqref{eq:58.2} and \eqref{eq:58.6} as they stand determine only the form of the corresponding equations of fluid dynamics, since they involve the undetermined fluxes i and q. These equations become determinate only when i and q are replaced by expressions in terms of the gradients of concentration and temperature. The corresponding expressions will be obtained in \hyperref[sec:59]{\S~59}.
 
-For the rate of change of the total entropy of the fluid, a calculation entirely similar to that of \hyperref[sec:49]{\S~49}, but using \eqref{eq:58.6} in place of \eqref{eq:49.4}, gives the result
-\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \int \rho s d V = - \int \frac{(\mathbf{q} - \mu \mathbf{i}) \cdot \mathbf{g r a d} T}{T^{2}} d V - \int \frac{\mathbf{i} \cdot \mathbf{g r a d} \mu}{T} d V + \dots ,}\tag{58.7}\label{eq:58.7}\end{equation*}
+For the rate of change of the total entropy of the fluid, a calculation entirely similar to that of \hyperref[sec:49]{\S~49}, but using \eqref{eq:58.6} in place of \eqref{eq:49.4} and assuming vanishing entropy flux at the boundary, gives
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \int \rho s d V = - \int \frac{(\mathbf{q} - \mu \mathbf{i}) \cdot \operatorname{grad} T}{T^{2}} d V - \int \frac{\mathbf{i} \cdot \operatorname{grad} \mu}{T} d V + \dots ,}\tag{58.7}\label{eq:58.7}\end{equation*}
 where we have omitted, for brevity, the viscosity terms.

@@ -6,18 +6,17 @@
 \noindent \textbf{Solution:} We choose the plane of the slit as the \(yz\) plane, with the \(z\) axis along the slit (\hyperref[fig:13]{Fig. 13} shows a section of the screen). For normally incident light, the plane of the slit is one of the wave surfaces, and we choose it as the surface of integration in \eqref{eq:61.1}. Since the slit is infinitely long, the light is deflected only in the \(xy\) plane [since the integral \eqref{eq:61.1} becomes zero for \(q_z \neq 0\) ].
 
 Therefore the field should be expanded only in the y coordinate:
-\begin{equation*}\archiveformula{u_{q} = u_{0} \int_{- a}^{a} e^{- t q y} d y = \frac{2 u_{0}}{q} \sin q a.}\end{equation*}
+\begin{equation*}\archiveformula{u_{q} = u_{0} \int_{- a}^{a} e^{-iqy} d y = \frac{2 u_{0}}{q} \sin q a.}\end{equation*}
 
 % Source PDF p. 168
 \phantomsection\label{fig:13}\archiveimage{0.314}{p0168-0128.jpg}\archivecaption{\hyperref[fig:13]{Fig. 13}.}
-
 The intensity of the diffracted light in the angular range \(d\theta\) is
 \begin{equation*}\archiveformula{d I = \frac{I_{0}}{2 a} \left| \frac{u_{q}}{u_{0}} \right|^{2} \frac{d q}{2 \pi} = \frac{I_{0} \sin^{2} k a \theta}{\pi a k \theta^{2}} d \theta ,}\end{equation*}
-where \(k = \omega/c\), and \(I_{0}\) is the total intensity of the light incident on the slit.
+where \(k = \omega/c\), and \(I_0\) is the incident power per unit length of the slit.
 
-\(dI/d\theta\) as a function of diffraction angle has the form shown in \hyperref[fig:14]{Fig. 14}. As \(\theta\) increases toward either side from \(\theta=0\), the intensity goes through a series of maxima with rapidly decreasing height. The successive maxima are separated by minima at the points \(\theta=n\pi/ka\) (where \(n\) is an integer); at the minima, the intensity falls to zero.
+\(dI/d\theta\) as a function of diffraction angle has the form shown in \hyperref[fig:14]{Fig. 14}. As \(\theta\) increases toward either side from \(\theta=0\), the intensity goes through a series of maxima with rapidly decreasing height. The successive maxima are separated by minima at the points \(\theta=n\pi/ka\) (where \(n\) is a nonzero integer); at the minima, the intensity falls to zero.
 
-\phantomsection\label{fig:14}\archiveimage{0.304}{p0168-0133.jpg}\archivecaption{FIG. 14.}
+\phantomsection\label{fig:14}\archiveimage{0.304}{p0168-0133.jpg}\archivecaption{Fig. 14.}
 
 2. Calculate the Fraunhofer diffraction by a diffraction grating—a plane screen in which are cut a series of identical parallel slits (the width of the slits is 2a, the width of opaque screen between neighboring slits is 2b, and the number of slits is N).
 
@@ -25,35 +24,29 @@ where \(k = \omega/c\), and \(I_{0}\) is the total intensity of the light incide
 \begin{equation*}\archiveformula{u_{q} = u_{q}^{\prime} \sum_{n = 0}^{N - 1} e^{- 2 i n q d} = u_{q}^{\prime} \frac{1 - e^{- 2 i N q d}}{1 - e^{- 2 i q d}},}\end{equation*}
 where \(d = a + b\), and \(u_{q}^{\prime}\) is the result of the integration over a single slit. Using the results of problem 1, we get:
 \begin{equation*}\archiveformula{d I = \frac{I_{0} a}{N \pi} \left(\frac{\sin N q d}{\sin q d}\right)^{2} \left(\frac{\sin q a}{q a}\right)^{2} d q = \frac{I_{0}}{N \pi a k} \left(\frac{\sin N k \theta d}{\sin k \theta d}\right)^{2} \frac{\sin^{2} k a \theta}{\theta^{2}} d \theta}\end{equation*}
-
-\((I_{0}\) is the total intensity of the light passing through all the slits).
+(\(I_0\) is the total transmitted power per unit length of the grating).
 
 % Source PDF p. 169
-For the case of a large number of slits \((N\to\infty)\), this formula can be written in another form. For values \(q=\pi n/d\), where n is an integer, dI/dq has a maximum; near such a maximum (i.e. for \(qd=n\pi+\varepsilon\), with \(\varepsilon\) small)
+For the case of a large number of slits \((N\to\infty)\), this formula can be written in another form. The grating factor has maxima at \(q=n\pi/d\), with integer \(n\). The single-slit envelope can weaken or cancel those orders. Near such an order (for \(qd=n\pi+\varepsilon\), with \(\varepsilon\) small)
 \begin{equation*}\archiveformula{d I = I_{0} a \left(\frac{\sin q a}{q a}\right)^{2} \frac{\sin^{2} N \varepsilon}{\pi N \varepsilon^{2}} d q.}\end{equation*}
-
-But for \(N\to \infty\), we have the formula†
+For \(N\to\infty\) the peak factor has the distributional limit\footnote{The limit is in the sense of distributions. For each \(x\ne0\) the kernel tends to zero. With \(u=Nx\) and \(\int_{-\infty}^{\infty}\sin^2u/u^2\,\mathrm{d}u=\pi\), one finds \(\lim_{N\to\infty}\pi^{-1}\int_{-a}^a f(x)\sin^2(Nx)/(Nx^2)\,\mathrm{d}x=f(0)\) for \(a>0\) and continuous \(f\), as in the \hyperref[sec:28]{delta-function footnote on p.~70}.}
 \begin{equation*}\archiveformula{\lim_{N \rightarrow \infty} \frac{\sin^{2} N x}{\pi N x^{2}} = \delta(x).}\end{equation*}
-
 We therefore have, in the neighborhood of each maximum:
 \begin{equation*}\archiveformula{d I = I_{0} \frac{a}{d} \left(\frac{\sin q a}{q a}\right)^{2} \delta(\varepsilon) d \varepsilon ,}\end{equation*}
 i.e., in the limit the widths of the maxima are infinitely narrow and the total light intensity in the \(n\) 'th maximum is
-\begin{equation*}\archiveformula{I^{(n)} = I_{0} \frac{d}{\pi^{2} a} \frac{\sin^{2} (n \pi a / d)}{n^{2}}.}\end{equation*}
+\begin{equation*}\archiveformula{I^{(n)}=I_0\frac ad\left[\frac{\sin(n\pi a/d)}{n\pi a/d}\right]^2,\qquad I^{(0)}=I_0\frac ad.}\end{equation*}
 
 3. Find the distribution of intensity over direction for the diffraction of light which is incident normal to the plane of a circular aperture of radius a.
 
 \noindent \textbf{Solution:} We introduce cylindrical coordinates z, r, \(\phi\) with the z axis passing through the center of the aperture and perpendicular to its plane. It is obvious that the diffraction is symmetric about the z axis, so that the vector q has only a radial component \(q_{r} = q = k\theta\). Measuring the angle \(\phi\) from the direction q, and integrating in \eqref{eq:61.1} over the plane of the aperture, we find:
 \begin{equation*}\archiveformula{u_{q} = u_{0} \int_{0}^{a} \int_{0}^{2 \pi} e^{- i q r \cos \phi} r d \phi d r = 2 \pi u_{0} \int_{0}^{a} J_{0} (q r) r d r,}\end{equation*}
-where \(J_0\) is the zero'th order Bessel function. Using the well-known formula
+where \(J_0\) is the Bessel function of order zero. Using the well-known formula
 \begin{equation*}\archiveformula{\int_{0}^{a} J_{0} (q r) r d r = \frac{a}{q} J_{1} (a q),}\end{equation*}
 we then have
 \begin{equation*}\archiveformula{u_{q} = 2 \pi \frac{u_{0} a}{q} J_{1} (a q),}\end{equation*}
 and according to \eqref{eq:61.4} we obtain for the intensity of the light diffracted into the element of solid angle \(do\):
 \begin{equation*}\archiveformula{d I = I_{0} \frac{J_{1}^{2} (a k \theta)}{\pi \theta^{2}} d o,}\end{equation*}
-where \(I_{0}\) is the total intensity of the light incident on the aperture.
-
-\archivenote{\(\lim_{N\to \infty}\left(\frac{1}{\pi}\int_{-a}^{a}f(x)\frac{\sin^2Nx}{Nx^2} dx\right) = f(0).\)}
-
-\archivenote{\(\dagger\) For \(x \neq 0\) the function on the left side of the equation is zero, while according to a well-known formula of the theory of Fourier series,}
-
-\archivenote{From this we see that the properties of this function actually coincide with those of the \(\delta\) -function (see the footnote on p. 7).}
+where \(I_0\) is the total incident power on the aperture. The central value is the continuous limit as \(\theta\to0\).
+% The delta-sequence proof is attached at its source-page marker.
+%
+%

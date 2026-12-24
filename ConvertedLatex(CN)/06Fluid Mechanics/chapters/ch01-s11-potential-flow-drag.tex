@@ -8,15 +8,12 @@
 \begin{equation*}\archiveformula{\varphi = - \frac{a}{r} + \boldsymbol{A} \cdot \nabla \frac{1}{r} + \dots ,}\end{equation*}
 其中 \(a, A\) 与坐标无关, 略去的项含有 \(1 / r\) 的高阶导数. 容易看出, 常数 \(a\) 必须为零. 其实, 速度势 \(\varphi = -a / r\) 给出速度
 \begin{equation*}\archiveformula{\boldsymbol{v} = - \nabla \frac{a}{r} = \frac{a r}{r^{3}}.}\end{equation*}
-
 我们来计算通过任何一个封闭曲面的流量, 例如通过半径为 \(R\) 的球面的流量. 速度在球面上处处相同并等于 \(a / R^2\), 所以总流量是 \(\rho(a / R^2) \cdot 4\pi R^2 = 4\pi \rho a\). 然而, 不可压缩流体通过任何封闭曲面的流量显然必须为零, 所以我们下结论说, 应有 \(a = 0\).
 
 于是, \(\varphi\) 只含有 \(1 / r^2\) 和更高阶的项. 因为我们在求远处的速度, 所以可以忽略高阶项, 从而得到
 \begin{equation*}\archiveformula{\varphi = \boldsymbol{A} \cdot \nabla \frac{1}{r} = - \frac{\boldsymbol{A} \cdot \boldsymbol{n}}{r^{2}},}\tag{11.1}\label{eq:11.1}\end{equation*}
-
 对于速度 \(\pmb{v} = \mathrm{grad}\varphi\) 则有
 \begin{equation*}\archiveformula{\boldsymbol{v} = (\boldsymbol{A} \cdot \nabla) \nabla \frac{1}{r} = \frac{3 (\boldsymbol{A} \cdot \boldsymbol{n}) \boldsymbol{n} - \boldsymbol{A}}{r^{3}}}\tag{11.2}\label{eq:11.2}\end{equation*}
-
 (n 是指向 r 方向的单位矢量). 我们看到, 速度在远处像 \(1/r^{3}\) 那样减小. 矢量 A 取决于物体的实际形状和运动速度. 要想确定这个量, 必须考虑运动物体表面上的相应边界条件, 并在全部区域中完全求解方程 \(\Delta\varphi = 0\).
 
 在 \eqref{eq:11.2} 中出现的矢量 \(\mathbf{A}\) 与绕固体流动的流体的总动量和总能量之间存在着一定的关系. 流体的总动能 (不可压缩流体具有不变的内能) 为
@@ -25,15 +22,12 @@
 \begin{equation*}\archiveformula{\int v^{2} \mathrm{d} V = \int u^{2} \mathrm{d} V + \int(\boldsymbol{v} + \boldsymbol{u}) \cdot (\boldsymbol{v} - \boldsymbol{u}) \mathrm{d} V,}\end{equation*}
 式中 \(\pmb{u}\) 是物体的速度. 因为 \(\pmb{u}\) 是与坐标无关的量, 所以右边第一个积分显然等于 \(u^2 (V - V_0)\), 其中 \(V_{0}\) 是物体的体积. 在第二个积分中, 把 \(\pmb{v} + \pmb{u}\) 写为 \(\nabla (\varphi +\pmb {u}\cdot \pmb {r})\) ，再利用连续性方程 \(\operatorname{div}\pmb {v} = 0\) 以及 \(\operatorname{div}\pmb {u}\equiv 0,\) 我们有
 \begin{equation*}\archiveformula{\int v^{2} \mathrm{d} V = u^{2} (V - V_{0}) + \int \operatorname{div} \left\{\left(\varphi + \boldsymbol{u} \cdot \boldsymbol{r}\right) (\boldsymbol{v} - \boldsymbol{u}) \right\} \mathrm{d} V.}\end{equation*}
-
 % Source PDF p. 46
 把第二个积分变换为在球面 S 和物体表面 \(S_{0}\) 上的曲面积分:
 \begin{equation*}\archiveformula{\int v^{2} \mathrm{d} V = u^{2} (V - V_{0}) + \oint_{S + S_{0}} (\varphi + \boldsymbol{u} \cdot \boldsymbol{r}) (\boldsymbol{v} - \boldsymbol{u}) \cdot \mathrm{d} \boldsymbol{f}.}\end{equation*}
-
 根据边界条件, 在物体表面上, \(\pmb{v}\) 和 \(\pmb{u}\) 的法向分量相等, 而矢量 \(\mathrm{d}f\) 正好指向表面的法线方向, 所以 \(S_0\) 上的积分显然恒等于零. 在计算远处曲面 \(S\) 上的积分时, 我们把 \(\varphi\) 和 \(\pmb{v}\) 的表达式 \eqref{eq:11.1}, \eqref{eq:11.2} 代入, 并略去那些当 \(R \to \infty\) 时变为零的项. 把球面 \(S\) 上的面微元写为 \(\mathrm{d}f = nR^2\mathrm{d}o\), 其中 \(\mathrm{d}o\) 是立体角微元, 我们得到
 \begin{equation*}\archiveformula{\int v^{2} \mathrm{d} V = u^{2} \left(\frac{4 \pi}{3} R^{3} - V_{0}\right) + \int \left\{3 (\boldsymbol{A} \cdot \boldsymbol{n}) (\boldsymbol{u} \cdot \boldsymbol{n}) - (\boldsymbol{u} \cdot \boldsymbol{n})^{2} R^{3} \right\} \mathrm{d} o.}\end{equation*}
-
-最后, 完成积分运算\footnote{对 do 进行积分等价于计算被积函数在所有矢量 n 的方向上的平均值, 然后再乘以 \(4\pi\). 为了计算形如 \((A \cdot n)(B \cdot n) \equiv A_{i}n_{i}B_{k}n_{k}\) 的表达式的平均值 \((A, B\) 为常矢量), 我们有} 并乘以 \(\rho/2\), 我们得到流体总能量的以下表达式:
+最后, 完成积分运算\footnote{对 do 进行积分等价于计算被积函数在所有矢量 n 的方向上的平均值, 然后再乘以 \(4\pi\). 为了计算形如 \((A \cdot n)(B \cdot n) \equiv A_{i}n_{i}B_{k}n_{k}\) 的表达式的平均值 \((A, B\) 为常矢量), 我们有\(\overline{(\boldsymbol{A} \cdot \boldsymbol{n})(\boldsymbol{B} \cdot \boldsymbol{n})} = A_i B_k \overline{n_i n_k} = \frac{1}{3} \delta_{ik} A_i B_k = \frac{1}{3} \boldsymbol{A} \cdot \boldsymbol{B}\).} 并乘以 \(\rho/2\), 我们得到流体总能量的以下表达式:
 \begin{equation*}\archiveformula{E = \frac{\rho}{2} (4 \pi \boldsymbol{A} \cdot \boldsymbol{u} - V_{0} u^{2}).}\tag{11.3}\label{eq:11.3}\end{equation*}
 
 前面已经指出, 为了准确地计算矢量 \(\pmb{A}\), 需要在具体的物体表面边界条件下完全求解方程 \(\Delta \varphi = 0\). 然而, \(\pmb{A}\) 对物体速度 \(\pmb{u}\) 的依赖关系的一般性质, 却可以直接从下述事实中获得: \(\varphi\) 的方程是线性的, 并且这个方程的边界条件也是线性的 (对于 \(\varphi\) 和 \(\pmb{u}\) 都是如此). 由此可知, \(\pmb{A}\) 应当是矢量 \(\pmb{u}\) 的分量的线性函数. 因此, 由公式 \eqref{eq:11.3} 给出的能量 \(E\) 是矢量 \(\pmb{u}\) 的分量的二次函数, 可以写为以下形式:
@@ -42,23 +36,17 @@
 
 知道了能量 E, 就可以得到流体总动量 P 的表达式. 为此, 我们指出, E 和 P 的无穷小变化之间存在以下关系\footnote{其实, 设物体在任何一种外力 \(\pmb{F}\) 的作用下加速运动, 流体的动量因而增加. 设在 \(\mathrm{d}t\) 时间内, 动量增量为 \(\mathrm{d}P\). 这个增量与力的关系为 \(\mathrm{d}P = F \mathrm{d}t\), 乘以速度 \(\pmb{u}\) 之后得到 \(\pmb{u} \cdot \mathrm{d}P = F \cdot \pmb{u} \mathrm{d}t\), 这就是力 \(\pmb{F}\) 在路程 \(\pmb{u} \mathrm{d}t\) 上的功, 而它本身应当等于流体能量的增量 \(\mathrm{d}E\).}:
 \begin{equation*}\archiveformula{\mathrm{d} E = \boldsymbol{u} \cdot \mathrm{d} \boldsymbol{P}.}\end{equation*}
-
-\archivenote{\(\overline{(\boldsymbol{A} \cdot \boldsymbol{n})(\boldsymbol{B} \cdot \boldsymbol{n})} = A_i B_k \overline{n_i n_k} = \frac{1}{3} \delta_{ik} A_i B_k = \frac{1}{3} \boldsymbol{A} \cdot \boldsymbol{B}\).}
-
+% 原注续文已归入引用处。
 \archivenote{应当注意, 直接采用对流体所占全部区域的积分 \(\int \rho v \, \mathrm{d}V\) 来计算动量是不可行的, 因为这个积分 (速度 \(v\) 按照 \eqref{eq:11.2} 分布) 在下述意义上发散. 这时, 积分结果虽然是有限值, 这个值却与积分方法有关: 当我们在尺度随后趋于无穷大的区域中进行积分时, 所得结果与区域的形状 (球形、圆柱形等) 有关. 我们在这里使用的计算方法以关系式 \(u \cdot \mathrm{d}P = \mathrm{d}E\) 为基础, 最终给出一个完全确定的结果 (由公式 \eqref{eq:11.6} 表示), 它显然满足动量变化率与物体上的作用力之间的物理关系.}
-
 % Source PDF p. 47
 由此可见, 如果 E 由 \eqref{eq:11.4} 表示, P 的分量就应当具有以下形式:
 \begin{equation*}\archiveformula{P_{i} = m_{i k} u_{k}.}\tag{11.5}\label{eq:11.5}\end{equation*}
-
 最后, 比较公式 \eqref{eq:11.3}—\eqref{eq:11.5}, 结果表明, P 可以用 A 表示为
 \begin{equation*}\archiveformula{\boldsymbol{P} = 4 \pi \rho \boldsymbol{A} - \rho V_{0} \boldsymbol{u}.}\tag{11.6}\label{eq:11.6}\end{equation*}
-
 必须注意, 流体的总动量是一个完全确定的有限值.
 
 单位时间内由物体传递给流体的动量为 \(\mathrm{d}P / \mathrm{d}t\) 。显然, 这个量取相反的符号就给出流体的反作用力 \(F\), 即作用在物体上的力:
 \begin{equation*}\archiveformula{\boldsymbol{F} = - \frac{\mathrm{d} \boldsymbol{P}}{\mathrm{d} t}.}\tag{11.7}\label{eq:11.7}\end{equation*}
-
 力 F 平行于物体速度的分量称为阻力, 而垂直于物体速度的分量称为升力.
 
 当物体在理想流体中匀速运动时, 假如有可能出现有势绕流, 则总动量 P 保持不变 (因为 u = const), 从而 F = 0. 换言之, 这时既不存在阻力, 也不存在升力, 即流体对物体的压力相互抵消 (这个结果称为达朗贝尔佯谬). 对阻力而言, 产生这个佯谬的原因特别明显. 其实, 如果在物体匀速运动过程中存在阻力, 这就意味着为了维持运动, 必须有外力连续不断地做功, 并且这种功或者耗散于流体内部, 或者转变为流体的动能, 结果导致在运动流体中一直有能量被输运向无穷远处. 但是, 按照定义, 在理想流体中没有任何能量耗散, 并且对于由物体引起的流动, 流体速度在远离物体时迅速减小, 所以在无穷远处并不存在任何能流.
@@ -67,14 +55,11 @@
 
 假设一个物体在外力 f 的作用下发生振动\footnote{力 f 不包括流体对物体的作用力. ——译者}. 如果前一节中讨论的那些条件成立, 物体周围的流体的运动就是有势的, 所以可以使用上述关系式来推导物体的运动方程. 力 f 应当等于系统总动量对时间的导数, 而总动量等于物体动量 Mu (M 是物体的质量) 与流体动量 P 之和:
 \begin{equation*}\archiveformula{M \frac{\mathrm{d} \pmb {u}}{\mathrm{d} t} + \frac{\mathrm{d} \pmb {P}}{\mathrm{d} t} = \pmb {f}.}\end{equation*}
-
 利用 \eqref{eq:11.5}, 由此得到
 \begin{equation*}\archiveformula{M \frac{\mathrm{d} u_{i}}{\mathrm{d} t} + m_{i k} \frac{\mathrm{d} u_{k}}{\mathrm{d} t} = f_{i},}\end{equation*}
-
 % Source PDF p. 48
 还可以把它写为
 \begin{equation*}\archiveformula{\frac{\mathrm{d} u_{k}}{\mathrm{d} t} (M \delta_{i k} + m_{i k}) = f_{i}.}\tag{11.8}\label{eq:11.8}\end{equation*}
-
 这就是浸没于理想流体中的物体的运动方程.
 
 现在, 我们来考虑某种意义上的反问题. 设流体本身在任何一些外部因素 (不包括浸没于流体中的物体的作用) 的影响下发生振动. 在这种振动的影响下, 物体也开始运动\footnote{例如, 可以考虑有声波传播的流体中的物体的运动, 并且要求声波的波长远大于物体的尺寸.}. 我们来推导物体的运动方程.
@@ -83,11 +68,8 @@
 
 可以用以下方法确定使物体运动的力. 假如物体被流体完全带动起来 (即假如 \(\pmb{v} = \pmb{u}\) ), 则作用在物体上的力等于假定物体不存在时作用在物体所占区域中的流体上的力. 这部分流体的动量是 \(\rho V_0\pmb{v}\), 所以它受到作用力 \(\rho V_0\mathrm{d}\pmb{v} / \mathrm{d}t\). 不过, 实际上物体并非完全与流体一起运动, 物体有相对于流体的运动, 而流体本身也因此产生某种附加运动, 与此相关的附加动量等于 \(m_{ik}(u_k - v_k)\) (在表达式 \eqref{eq:11.5} 中, 现在必须把 \(\pmb{u}\) 替换为物体相对于流体的速度 \(\pmb{u} - \pmb{v}\) ). 该动量随时间变化, 所以物体上的附加作用力等于 \(-m_{ik}\mathrm{d}(u_k - v_k) / \mathrm{d}t\). 因此, 作用在物体上的合力等于
 \begin{equation*}\archiveformula{\rho V_{0} \frac{\mathrm{d} v_{i}}{\mathrm{d} t} - m_{i k} \frac{\mathrm{d}}{\mathrm{d} t} (u_{k} - v_{k}).}\end{equation*}
-
 这个力必须等于物体动量对时间的导数, 于是得到以下运动方程:
 \begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} (M u_{i}) = \rho V_{0} \frac{\mathrm{d} v_{i}}{\mathrm{d} t} - m_{i k} \frac{\mathrm{d}}{\mathrm{d} t} (u_{k} - v_{k}).}\end{equation*}
-
 对时间积分, 得到
 \begin{equation*}\archiveformula{(M \delta_{i k} + m_{i k}) u_{k} = (m_{i k} + \rho V_{0} \delta_{i k}) v_{k}.}\tag{11.9}\label{eq:11.9}\end{equation*}
-
 积分常数取为零, 因为物体运动是由流体引起的, 当流体速度 \(\pmb{v}\) 等于零时, 物体速度 \(\pmb{u}\) 也应当等于零. 根据所得关系式, 可以从流体的速度确定物体的速度. 如果物体的密度等于流体的密度 \((M = \rho V_0)\), 则 \(\pmb{u} = \pmb{v}\), 而这正是我们预期的结果.

@@ -16,7 +16,7 @@ In the presence of dispersion, no such simple interpretation is possible. Moreov
 To determine this dissipation, let us consider a monochromatic electromagnetic field. By averaging with respect to time the expression \eqref{eq:80.2}, we find the steady inflow of energy per unit time and volume from the external sources which maintain the field. Since the amplitude of the field is assumed constant, all of this energy goes to compensate the dissipation. Under the conditions stated, therefore, the time average of \eqref{eq:80.2} is the mean quantity \(Q\) of heat evolved per unit time and volume.
 
 % Source PDF p. 287
-Since the expression \eqref{eq:80.2} is quadratic in the fields, all quantities must be written in real form. If, as is convenient for a monochromatic field, we take E and H to be complex, then in \eqref{eq:80.2} we must substitute for E and \(\partial D/\partial t\) respectively \(\frac{1}{2}(E+E^{*})\) and \(\frac{1}{2}(-i\omega\varepsilon E+i\omega\varepsilon^{*}E^{*})\), and similarly for H and \(\partial B/\partial t\). On averaging with respect to time, the products \(E\cdot E\) and \(E^{*}\cdot E^{*}\), which contain factors \(e^{\mp2\omega t}\), give zero, leaving
+Since the expression \eqref{eq:80.2} is quadratic in the fields, all quantities must be written in real form. If, as is convenient for a monochromatic field, we take E and H to be complex, then in \eqref{eq:80.2} we must substitute for E and \(\partial D/\partial t\) respectively \(\frac{1}{2}(E+E^{*})\) and \(\frac{1}{2}(-i\omega\varepsilon E+i\omega\varepsilon^{*}E^{*})\), and similarly for H and \(\partial B/\partial t\). On averaging with respect to time, the products \(E\cdot E\) and \(E^{*}\cdot E^{*}\), which contain factors \(e^{\mp2i\omega t}\), give zero, leaving
 \begin{equation*}\archiveformula{Q = \frac{i \omega}{16 \pi} [ (\varepsilon^{*} - \varepsilon) \mathbf{E} \cdot \mathbf{E}^{*} + (\mu^{*} - \mu) \mathbf{H} \cdot \mathbf{H}^{*} ] = \frac{\omega}{8 \pi} (\varepsilon^{\prime \prime} | \mathbf{E} |^{2} + \mu^{\prime \prime} | \mathbf{H} |^{2}).}\tag{80.4}\label{eq:80.4}\end{equation*}
 
 This expression can also be written
@@ -25,17 +25,16 @@ where E and H are the real fields, and the bar denotes an average with respect t
 
 It is easy to derive also a formula for the energy dissipation in a non-monochromatic field which tends sufficiently rapidly to zero as \(t \to \pm \infty\). In this case it is appropriate to consider the dissipation not per unit time but over the whole duration of the existence of the field.
 
-Expanding the field \(\mathbb{E}(t)\) as a Fourier integral, we write
+Expanding the field \(\mathbf{E}(t)\) as a Fourier integral, we write
 \begin{equation*}\archiveformula{\mathbf{E} (t) = \int_{- \infty}^{\infty} \mathbf{E}_{\omega} e^{- i \omega t} \mathrm{d} \omega / 2 \pi ,}\end{equation*}
 \begin{equation*}\archiveformula{\frac{\partial \mathbf{D} (t)}{\partial t} = - i \int_{- \infty}^{\infty} \omega \varepsilon (\omega) \mathbf{E}_{\omega} e^{- i \omega t} d \omega / 2 \pi ,}\end{equation*}
 with \(\mathbf{E}_{-\omega} = \mathbf{E}_{\omega}^{*}\). Writing the products of these quantities as a double integral and then integrating with respect to time, we have
-\begin{equation*}\archiveformula{\frac{1}{4 \pi} \int_{- \infty}^{\infty} \mathbf{E} \cdot \frac{\partial \mathbf{D}}{\partial t} = - \frac{i}{4 \pi} \int_{- \infty}^{\infty} \omega \varepsilon (\omega) \mathbf{E}_{\omega} \cdot \mathbf{E}_{\omega^{\prime}} e^{- i (\omega + \omega^{\prime}) t} \frac{\mathrm{d} \omega \mathrm{d} \omega^{\prime}}{(2 \pi)^{2}} \mathrm{d} t.}\end{equation*}
+\begin{equation*}\archiveformula{\frac{1}{4 \pi} \int_{- \infty}^{\infty} \mathbf{E} \cdot \frac{\partial \mathbf{D}}{\partial t}\,\mathrm{d}t = - \frac{i}{4 \pi} \int_{- \infty}^{\infty} \omega \varepsilon (\omega) \mathbf{E}_{\omega} \cdot \mathbf{E}_{\omega^{\prime}} e^{- i (\omega + \omega^{\prime}) t} \frac{\mathrm{d} \omega \mathrm{d} \omega^{\prime}}{(2 \pi)^{2}} \mathrm{d} t.}\end{equation*}
 
 The integration with respect to \(t\) is effected by means of the formula
-\begin{equation*}\archiveformula{\int_{- \infty}^{\infty} e^{- \nu (\omega + \omega^{\prime}) t} \mathrm{d} t = 2 \pi \delta(\omega + \omega^{\prime}),}\end{equation*}
+\begin{equation*}\archiveformula{\int_{- \infty}^{\infty} e^{- i (\omega + \omega^{\prime}) t} \mathrm{d} t = 2 \pi \delta(\omega + \omega^{\prime}),}\end{equation*}
 and the delta function is then eliminated by the integration over \(\omega'\). The result is
 \begin{equation*}\archiveformula{- \frac{i}{4 \pi} \int_{- \infty}^{\infty} \omega \varepsilon (\omega) | \mathbf{E}_{\omega} |^{2} \frac{\mathrm{d} \omega}{2 \pi}.}\end{equation*}
-
 % Source PDF p. 288
 On substituting \(\varepsilon = \varepsilon' + i\varepsilon''\), the term in \(\varepsilon'(\omega)\) vanishes in the integration, since the integrand is an odd function of \(\omega\). With a similar expression for the magnetic field, we have finally
 \begin{equation*}\archiveformula{\int_{- \infty}^{\infty} Q \mathrm{d} t = \frac{1}{4 \pi} \int_{- \infty}^{\infty} \omega \left[ \varepsilon^{\prime \prime} (\omega) | \mathbf{E}_{\omega} |^{2} + \mu^{\prime \prime} (\omega) | \mathbf{H}_{\omega} |^{2} \right] \frac{\mathrm{d} \omega}{2 \pi};}\tag{80.6}\label{eq:80.6}\end{equation*}
@@ -56,7 +55,7 @@ and similarly for the second term. The products \(\mathbf{E} \cdot \dot{\mathbf{
 over time, and can therefore be ignored, leaving
 \begin{equation*}\archiveformula{\frac{1}{16 \pi} \left(\mathbf{E} \cdot \frac{\partial \mathbf{D}^{*}}{\partial t} + \mathbf{E}^{*} \cdot \frac{\partial \mathbf{D}}{\partial t}\right).}\tag{80.9}\label{eq:80.9}\end{equation*}
 
-We write the derivative \(\partial \mathbf{D} / \partial t\) as \(f\mathbf{E}\), where \(\hat{f}\) is the operator \(\partial \varepsilon /\partial t\), and ascertain the effect of this operator on a function of the form \eqref{eq:80.8}. If \(\mathbf{E}_0\) were a constant, we should have simply \(\hat{f}\mathbf{E} = f(\omega)\mathbf{E}\), where \(f(\omega) = -i\omega \varepsilon (\omega)\). We expand the function \(\mathbf{E}_0(t)\) as a series of Fourier components \(\mathbf{E}_{0\alpha}e^{-i\alpha t}\), with constant \(\mathbf{E}_{0\alpha}\). Since \(\mathbf{E}_0(t)\) varies only slowly, this series will include only components with \(\alpha \ll \omega_0\). We can therefore put
+We write the derivative \(\partial \mathbf{D} / \partial t\) as \(\hat f\mathbf{E}\), where \(\hat{f}\) is the operator \(\partial \hat{\varepsilon} /\partial t\), and ascertain the effect of this operator on a function of the form \eqref{eq:80.8}. If \(\mathbf{E}_0\) were a constant, we should have simply \(\hat{f}\mathbf{E} = f(\omega)\mathbf{E}\), where \(f(\omega) = -i\omega \varepsilon (\omega)\). We expand the function \(\mathbf{E}_0(t)\) as a series of Fourier components \(\mathbf{E}_{0\alpha}e^{-i\alpha t}\), with constant \(\mathbf{E}_{0\alpha}\). Since \(\mathbf{E}_0(t)\) varies only slowly, this series will include only components with \(\alpha \ll \omega_0\). We can therefore put
 \begin{equation*}\archiveformula{\begin{array}{r l r} & & {\hat{f} \mathbf{E}_{0 \alpha} e^{- i (\omega_{0} + \alpha) t} = f (\alpha + \omega_{0}) \mathbf{E}_{0 \alpha} e^{- i (\omega_{0} + \alpha) t}} \\ & & {\cong f (\omega_{0}) \mathbf{E}_{0 \alpha} e^{- i (\omega_{0} + \alpha) t} + \alpha \frac{\mathrm{d} f (\omega_{0})}{\mathrm{d} \omega_{0}} \mathbf{E}_{0 \alpha} e^{- i (\omega_{0} + \alpha) t}.} \end{array}}\end{equation*}
 
 Summing the Fourier components, we have

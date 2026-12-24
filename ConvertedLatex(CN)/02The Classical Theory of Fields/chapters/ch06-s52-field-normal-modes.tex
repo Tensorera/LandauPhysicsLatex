@@ -1,109 +1,88 @@
-\setcounter{section}{51}\section{场的本征振动}\label{sec:52}
+\setcounter{section}{51}\section[场的本征振动]{场的本征振动\termEN{characteristic vibrations of the field}}\label{sec:52}
 
 % Source PDF p. 154
-我们来考虑空间一有限体积内的电磁场（不存在电荷）。为了简化以后的计算，假设这个体积的形状是一个长方体，其边是 \(A, B, C\) 。这时我们可以将场的所有特征量在这个长方体内展开为三重傅里叶级数（按三个坐标）。这个展开式可以写成（例如对于矢势）：
+我们来考虑空间一有限体积内的电磁场（不存在电荷）。为了简化以后的计算，假设这个体积的形状是一个长方体，其边是 \(A, B, C\) 。这时我们可以将场的所有特征量在这个长方体内展开为三重傅里叶级数\termEN{triple Fourier series}（按三个坐标）。这个展开式可以写成（例如对于矢势）：
 \begin{equation*}\archiveformula{\boldsymbol{A} = \sum_{\boldsymbol{k}} \boldsymbol{A}_{\boldsymbol{k}} \mathrm{e}^{\mathrm{i} \boldsymbol{k} \cdot \boldsymbol{r}}.}\tag{52.1}\label{eq:52.1}\end{equation*}
-
 求和应对矢量 k 的所有可能值进行，矢量 k 的分量可取
 \begin{equation*}\archiveformula{k_{x} = \frac{2 \pi n_{x}}{A}, \quad k_{y} = \frac{2 \pi n_{y}}{B}, \quad k_{z} = \frac{2 \pi n_{z}}{C}}\tag{52.2}\label{eq:52.2}\end{equation*}
-
 各值， \(n_{x}, n_{y}, n_{z}\) 是正整数或负整数.
 
 % Source PDF p. 155
 因为 \(\pmb{A}\) 必须为实，展开式\eqref{eq:52.1}的系数必须满足关系式 \(A_{-k} = A_k^*\). 从 \(\operatorname{div} A = 0\) 这个方程，对于每一个 \(k\) ，我们有
 \begin{equation*}\archiveformula{\boldsymbol{k} \cdot \boldsymbol{A}_{\boldsymbol{k}} = 0,}\tag{52.3}\label{eq:52.3}\end{equation*}
-
 就是说，复矢量 \(A_{k}\) 垂直于其相应的波矢量 \(\pmb{k}\). 矢量 \(A_{k}\) 当然是时间的函数；从波动方程\eqref{eq:46.7}可知，它们满足方程
 \begin{equation*}\archiveformula{\ddot{A}_{k} + c^{2} k^{2} A_{k} = 0.}\tag{52.4}\label{eq:52.4}\end{equation*}
 
 如果体积的边 \(A, B, C\) 足够大，那么， \(k_x, k_y, k_z\) 的相邻的值（它们的 \(n_x, n_y, n_z\) 相差1）彼此几乎相等。在这种情形下，我们可以讨论 \(k_x, k_y, k_z\) 在小间隔 \(\Delta k_x, \Delta k_y, \Delta k_z\) 中的可能值的数目。既然与 \(k_x\) 邻近值相应的 \(n_x\) 相差1，那么，在间隔 \(\Delta k_x\) 内 \(k_x\) 可能值的数目 \(\Delta n_x\) 就简单地等于 \(n_x\) 之值的相应的间隔。因此，得到
 \begin{equation*}\archiveformula{\Delta n_{x} = \frac{A}{2 \pi} \Delta k_{x}, \quad \Delta n_{y} = \frac{B}{2 \pi} \Delta k_{y}, \quad \Delta n_{z} = \frac{C}{2 \pi} \Delta k_{z}.}\end{equation*}
-
 分量在间隔 \(\Delta k_{x},\Delta k_{y},\Delta k_{z}\) 内的矢量 \(\pmb{k}\) 的可能值的总数 \(\Delta n\) 等于 \(\Delta n_x\Delta n_y\Delta n_z\) 即
 \begin{equation*}\archiveformula{\Delta n = \Delta n_{x} \Delta n_{y} \Delta n_{z} = \frac{V}{(2 \pi)^{3}} \Delta k_{x} \Delta k_{y} \Delta k_{z},}\tag{52.5}\label{eq:52.5}\end{equation*}
 式中，V = ABC 是场的体积。由此很容易决定其绝对值在间隔 \(\Delta k\) 内，而其方向在立体角元 \(\Delta o\) 内的波矢量可能值的数目。为此，我们只需在“k 空间”内变换到球坐标，并且用这个坐标表示的体积元来代替 \(\Delta k_{x}\Delta k_{y}\Delta k_{z}\) 。因此，
 \begin{equation*}\archiveformula{\Delta n = \frac{V}{(2 \pi)^{3}} k^{2} \Delta k \Delta o.}\tag{52.6}\label{eq:52.6}\end{equation*}
-
 以 \(4\pi\) 代 \(\Delta o\) ，绝对值在间隔 \(\Delta k\) 内而方向任意的波矢量 \(k\) 值的总数就是 \(\Delta n = Vk^2\Delta k / 2\pi^2\).
 
 我们来计算场在体积 \(V\) 内的总能量
 \begin{equation*}\archiveformula{\mathcal{E} = \frac{1}{8 \pi} \int(\boldsymbol{E}^{2} + \boldsymbol{H}^{2}) \mathrm{d} V,}\end{equation*}
-
 把它表示为量 \(A_{k}\) 的函数. 对于电场和磁场, 我们有
 \begin{equation*}\archiveformula{\begin{array}{c} \boldsymbol{E} = - \frac{1}{c} \dot{\boldsymbol{A}} = - \frac{1}{c} \sum_{k} \dot{\boldsymbol{A}}_{k} \mathrm{e}^{\mathrm{i} k \cdot r}, \\ \boldsymbol{H} = \operatorname{rot} \boldsymbol{A} = - \mathrm{i} \sum_{k} (\boldsymbol{k} \times \boldsymbol{A}_{k}) \mathrm{e}^{\mathrm{i} k \cdot r}. \end{array}}\tag{52.7}\label{eq:52.7}\end{equation*}
-
 % Source PDF p. 156
 当求这些和的平方时，必须记着，所有含波矢量 k 和 \(k'(k \neq k')\) 项的乘积在整个体积内积分时为零。事实上，这样的项含有形如 \(\mathrm{e}^{\mathrm{i}(k+k')\cdot r}\) 的因子，而积分，例如
 \begin{equation*}\archiveformula{\int_{0}^{A} \exp \left(\mathrm{i} \frac{2 \pi}{A} n_{x} x\right) \mathrm{d} x}\end{equation*}
-
 当 \(n_x\) 是不为零的整数时，等于零. 在含有 \(\pmb{k}' = -\pmb{k}\) 的项中，指数为零，对 \(\mathrm{d}V\) 的积分恰恰等于体积 \(V\).
 
 结果，我们求得
 \begin{equation*}\archiveformula{\mathcal{E} = \frac{V}{8 \pi} \sum_{\boldsymbol{k}} \left\{\frac{1}{c^{2}} \dot{\boldsymbol{A}}_{\boldsymbol{k}} \cdot \dot{\boldsymbol{A}}_{\boldsymbol{k}}^{*} + (\boldsymbol{k} \times \boldsymbol{A}_{\boldsymbol{k}}) \cdot (\boldsymbol{k} \times \boldsymbol{A}_{\boldsymbol{k}}^{*}) \right\}.}\end{equation*}
-
 从\eqref{eq:52.3}，我们有
 \begin{equation*}\archiveformula{\left(\boldsymbol{k} \times \boldsymbol{A}_{\boldsymbol{k}}\right) \cdot \left(\boldsymbol{k} \times \boldsymbol{A}_{\boldsymbol{k}}^{*}\right) = k^{2} \boldsymbol{A}_{\boldsymbol{k}} \cdot \boldsymbol{A}_{\boldsymbol{k}}^{*},}\end{equation*}
-
 于是我们最后得到
 \begin{equation*}\archiveformula{\mathcal{E} = \frac{V}{8 \pi c^{2}} \sum_{\boldsymbol{k}} \left\{\dot{\boldsymbol{A}}_{\boldsymbol{k}} \cdot \dot{\boldsymbol{A}}_{\boldsymbol{k}}^{*} + k^{2} c^{2} \boldsymbol{A}_{\boldsymbol{k}} \cdot \boldsymbol{A}_{\boldsymbol{k}}^{*} \right\}.}\tag{52.8}\label{eq:52.8}\end{equation*}
-
 这个和中的每一项对应于展开式\eqref{eq:52.1}中的一项.
 
-由于\eqref{eq:52.4}，矢量 \(A_{k}\) 是时间的调和函数，频率 \(\omega_{k} = ck\) 仅取决于波矢的绝对值。依赖于这些函数的选择，展开式\eqref{eq:52.1}中的项可以表示平面驻波或行波。我们将场的展开式写成这样的形式，使它描述平面行波。为此，我们将它写成形式
+由于\eqref{eq:52.4}，矢量 \(A_{k}\) 是时间的调和函数，频率 \(\omega_{k} = ck\) 仅取决于波矢的绝对值。依赖于这些函数的选择，展开式\eqref{eq:52.1}中的项可以表示平面驻波或行波\termEN{travelling wave}。我们将场的展开式写成这样的形式，使它描述平面行波。为此，我们将它写成形式
 \begin{equation*}\archiveformula{\boldsymbol{A} = \sum_{\boldsymbol{k}} \left(\boldsymbol{a}_{\boldsymbol{k}} \mathrm{e}^{\mathrm{i} \boldsymbol{k} \cdot \boldsymbol{r}} + \boldsymbol{a}_{\boldsymbol{k}}^{*} \mathrm{e}^{- \mathrm{i} \boldsymbol{k} \cdot \boldsymbol{r}}\right)}\tag{52.9}\label{eq:52.9}\end{equation*}
-
 (这个形式明白地显出 A 为实)，并且每一个 \(a_{k}\) 按以下规律依赖于时间：
 \begin{equation*}\archiveformula{\boldsymbol{a}_{\boldsymbol{k}} \sim \mathrm{e}^{- \mathrm{i} \omega_{\boldsymbol{k}} t}, \quad \omega_{\boldsymbol{k}} = c \boldsymbol{k}.}\tag{52.10}\label{eq:52.10}\end{equation*}
 和式\eqref{eq:52.9}内的每一项都仅是差 \(\pmb{k} \cdot \pmb{r} - \omega_k t\) 的函数，它与在矢量 \(\pmb{k}\) 方向传播的波相应.
 
 比较展开式\eqref{eq:52.9}和\eqref{eq:52.1}，我们发现，它们的系数通过公式
 \begin{equation*}\archiveformula{A_{k} = a_{k} + a_{- k}^{*}}\end{equation*}
-
 相关联，而从\eqref{eq:52.10}可见，时间导数通过
 \begin{equation*}\archiveformula{\dot{A}_{k} = - \mathrm{i} c k (a_{k} - a_{k}^{*})}\end{equation*}
-
 % Source PDF p. 157
 相关联．代入\eqref{eq:52.8}，我们用展开式\eqref{eq:52.9}的系数表示出场的能量．带有形式 \(a_{k} \cdot a_{-k}\) 或 \(a_{k}^{*} \cdot a_{-k}^{*}\) 乘积的项彼此相消；也注意到，和式 \(\sum a_{k} \cdot a_{k}^{*}\) 和 \(\sum a_{-k} \cdot a_{-k}^{*}\) 的差别仅在于求和指标的记号，因而彼此相同，最后得到：
 \begin{equation*}\archiveformula{\mathcal{E} = \sum_{\boldsymbol{k}} \mathcal{E}_{\boldsymbol{k}}, \quad \mathcal{E}_{\boldsymbol{k}} = \frac{k^{2} V}{2 \pi} \boldsymbol{a}_{\boldsymbol{k}} \cdot \boldsymbol{a}_{\boldsymbol{k}}^{*}.}\tag{52.11}\label{eq:52.11}\end{equation*}
-
 因此，场的总能量是用能量 \(\mathcal{E}_k\) 之和来表示的，而 \(\mathcal{E}_k\) 又与每一单个的平面波相联系.
 
 用同样的方法，我们可以计算场的总动量.
 
 \begin{equation*}\archiveformula{\frac{1}{c^{2}} \int \boldsymbol{S} \mathrm{d} V = \frac{1}{4 \pi c} \int \boldsymbol{E} \times \boldsymbol{H} \mathrm{d} V,}\end{equation*}
-
 并且得到
 \begin{equation*}\archiveformula{\sum_{k} \frac{k}{k} \frac{\mathcal{E}_{k}}{c}.}\tag{52.12}\label{eq:52.12}\end{equation*}
-
 从平面波的能量与动量的关系（见 \hyperref[sec:47]{\S~47}），也可以预料到这个结果.
 
-展开式\eqref{eq:52.9}是用不连续的变量序列（矢量 \(a_{k}\) ）来实现场的描述，而不是用连续的变量序列来描述，后者实际上是给空间各点以势 \(A(x, y, z, t)\) 。我们现在将变量 \(a_{k}\) 作一个变换，使场方程变为与力学中正则方程（哈密顿方程）相似的形式。
+展开式\eqref{eq:52.9}是用不连续的变量序列（矢量 \(a_{k}\) ）来实现场的描述，而不是用连续的变量序列来描述，后者实际上是给空间各点以势 \(A(x, y, z, t)\) 。我们现在将变量 \(a_{k}\) 作一个变换，使场方程变为与力学中正则方程\termEN{canonical equations}（哈密顿方程\termEN{Hamilton equations}）相似的形式。
 
-引入实“正则变量” \(Q_{k}\) 及 \(P_{k}\) ，其关系如下：
+引入实“正则变量”\termEN{canonical variables} \(Q_{k}\) 及 \(P_{k}\) ，其关系如下：
 \begin{equation*}\archiveformula{\begin{array}{l} Q_{k} = \sqrt{\frac{V}{4 \pi c^{2}}} (a_{k} + a_{k}^{*}), \\ P_{k} = - \mathrm{i} \omega_{k} \sqrt{\frac{V}{4 \pi c^{2}}} (a_{k} - a_{k}^{*}) = \dot{Q}_{k}. \end{array}}\tag{52.13}\label{eq:52.13}\end{equation*}
 
-将这些关系代入能量表达式\eqref{eq:52.11}，就得到场的哈密顿量：
+将这些关系代入能量表达式\eqref{eq:52.11}，就得到场的哈密顿量\termEN{Hamiltonian of the field}：
 \begin{equation*}\archiveformula{\mathcal{H} = \sum_{\boldsymbol{k}} \mathcal{H}_{\boldsymbol{k}} = \sum_{\boldsymbol{k}} \frac{1}{2} (\boldsymbol{P}_{\boldsymbol{k}}^{2} + \omega_{k}^{2} \boldsymbol{Q}_{\boldsymbol{k}}^{2}).}\tag{52.14}\label{eq:52.14}\end{equation*}
-
 于是哈密顿方程 \(\partial \mathcal{H} / \partial P_k = \dot{Q}_k\) 与 \(P_{k} = \dot{Q}_{k}\) 相符，因此它是运动方程的推论（通过适当选择\eqref{eq:52.13}中的系数就可以实现这一点）。运动方程 \(\partial \mathcal{H} / \partial Q_k = -P_k\) 则变为
 \begin{equation*}\archiveformula{\ddot{Q}_{k} + \omega_{k}^{2} Q_{k} = 0,}\tag{52.15}\label{eq:52.15}\end{equation*}
-
 就是说，它们同场方程完全一样了.
 
 % Source PDF p. 158
 矢量 \(P_{k}\) 及 \(Q_{k}\) 中的每一个都垂直于波矢 \(\pmb{k}\) ，即有两个独立分量。这些矢量的方向决定其相应行波的偏振方向。用 \(Q_{kj}, j = 1,2\) ，代表矢量 \(Q_{k}\) 的两个分量（在与 \(\pmb{k}\) 垂直的平面内），我们就有
 \begin{equation*}\archiveformula{Q_{k}^{2} = \sum_{j} Q_{k j}^{2},}\end{equation*}
-
 对于 \(P_{k}\) ，我们也可以得到相似的式子.于是，
 \begin{equation*}\archiveformula{\mathcal{H} = \sum_{\boldsymbol{k j}} \mathcal{H}_{\boldsymbol{k j}}, \quad \mathcal{H}_{\boldsymbol{k j}} = \frac{1}{2} (P_{\boldsymbol{k j}}^{2} + \omega_{k}^{2} Q_{\boldsymbol{k j}}^{2}).}\tag{52.16}\label{eq:52.16}\end{equation*}
-由此可见，哈密顿量分解为若干独立项 \(\mathcal{H}_{kj}\) 之和，每项仅含一对量 \(Q_{kj}\) 及 \(P_{kj}\). 每个这样的项与一个有一定波矢量及偏振的行波相对应. 量 \(\mathcal{H}_{kj}\) 具有作简谐振动的一维“振子”的哈密顿量的形式. 因为这个理由，我们有时说用振子来展开场.
+
+由此可见，哈密顿量分解为若干独立项 \(\mathcal{H}_{kj}\) 之和，每项仅含一对量 \(Q_{kj}\) 及 \(P_{kj}\). 每个这样的项与一个有一定波矢量及偏振的行波相对应. 量 \(\mathcal{H}_{kj}\) 具有作简谐振动\termEN{simple harmonic vibration}的一维“振子”的哈密顿量的形式. 因为这个理由，我们有时说用振子来展开场.
 
 我们来写出显含变量 \(P_{k}, Q_{k}\) 的场的表达式. 从\eqref{eq:52.13}得到
 \begin{equation*}\archiveformula{\boldsymbol{a}_{\boldsymbol{k}} = \frac{\mathrm{i}}{k} \sqrt{\frac{\pi}{V}} (\boldsymbol{P}_{\boldsymbol{k}} - \mathrm{i} \omega_{k} \boldsymbol{Q}_{\boldsymbol{k}}), \quad \boldsymbol{a}_{\boldsymbol{k}}^{*} = - \frac{\mathrm{i}}{k} \sqrt{\frac{\pi}{V}} (\boldsymbol{P}_{\boldsymbol{k}} + \mathrm{i} \omega_{k} \boldsymbol{Q}_{\boldsymbol{k}}).}\tag{52.17}\label{eq:52.17}\end{equation*}
-
 将这些式子代入\eqref{eq:52.1}，我们得到场的矢势
 \begin{equation*}\archiveformula{\boldsymbol{A} = 2 \sqrt{\frac{\pi}{V}} \sum_{\boldsymbol{k}} \frac{1}{k} (c k \boldsymbol{Q}_{\boldsymbol{k}} \cos \boldsymbol{k} \cdot \boldsymbol{r} - \boldsymbol{P}_{\boldsymbol{k}} \sin \boldsymbol{k} \cdot \boldsymbol{r}).}\tag{52.18}\label{eq:52.18}\end{equation*}
-
 对于电场与磁场，我们求得
 \begin{equation*}\archiveformula{\boldsymbol{E} = - 2 \sqrt{\frac{\pi}{V}} \sum_{\boldsymbol{k}} (c k \boldsymbol{Q}_{\boldsymbol{k}} \sin \boldsymbol{k} \cdot \boldsymbol{r} + \boldsymbol{P}_{\boldsymbol{k}} \cos \boldsymbol{k} \cdot \boldsymbol{r}),}\end{equation*}
 \begin{equation*}\archiveformula{\boldsymbol{H} = - 2 \sqrt{\frac{\pi}{V}} \sum_{\boldsymbol{k}} \frac{1}{k} \left\{c k (\boldsymbol{k} \times \boldsymbol{Q}_{\boldsymbol{k}}) \sin \boldsymbol{k} \cdot \boldsymbol{r} + (\boldsymbol{k} \times \boldsymbol{P}_{\boldsymbol{k}}) \cos \boldsymbol{k} \cdot \boldsymbol{r} \right\}.}\tag{52.19}\label{eq:52.19}\end{equation*}

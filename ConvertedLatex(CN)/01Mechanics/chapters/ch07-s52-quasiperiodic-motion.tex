@@ -1,7 +1,7 @@
 \setcounter{section}{51}\section{条件周期运动}\label{sec:52}
 
 % Source PDF p. 181
-我们研究多自由度封闭系统的有限运动(所有坐标都是有限的).并假设用哈密顿-雅可比方法变量可以完全分离.这就是说,适当选择坐标可以使简约作用量写为如下函数之和的形式
+我们研究多自由度封闭系统的有限运动(所有坐标都是有限的).并假设用哈密顿-雅可比方法\termEN{Hamilton-Jacobi treatment}变量可以完全分离.这就是说,适当选择坐标可以使简约作用量写为如下函数之和的形式
 \begin{equation*}\archiveformula{S_{0} = \sum_{i} S_{i} (q_{i}),}\tag{52.1}\label{eq:52.1}\end{equation*}
 其中每个函数都仅依赖于一个坐标.
 
@@ -9,32 +9,27 @@
 \begin{equation*}\archiveformula{p_{i} = \frac{\partial S_{0}}{\partial q_{i}} = \frac{\mathrm{d} S_{i}}{\mathrm{d} q_{i}},}\end{equation*}
 所以每个函数 \(S_{i}\) 都可以写成
 \begin{equation*}\archiveformula{S_{i} = \int p_{i} \mathrm{d} q_{i}.}\tag{52.2}\label{eq:52.2}\end{equation*}
-
 % Source PDF p. 182
 这些函数是多值函数. 根据运动有限性, 每个坐标都只能在有限范围内取值. 当 \(q_{i}\) 在此范围内“向前”和“向后”变化时, 作用量获得增量为
 \begin{equation*}\archiveformula{\Delta S_{0} = \Delta S_{i} = 2 \pi I_{i},}\tag{52.3}\label{eq:52.3}\end{equation*}
-其中 \(I_{i}\) 是沿着刚提到的 \(q_{i}\) 变化计算的积分\footnote{但是，应该强调指出，这里所指的是坐标 \(q_{t}\) 在其整个允许值范围内形式上的变化，不是像一维运动情况那样在实际运动周期内的变化。多自由度系统实际的有限运动，在一般情况下不仅整个运动不是周期的，而且甚至每个坐标单独随时间的变化也不是周期的（见下文）。}
+其中 \(I_{i}\) 是沿着刚提到的 \(q_{i}\) 变化计算的积分\footnote{但是，应该强调指出，这里所指的是坐标 \(q_{i}\) 在其整个允许值范围内形式上的变化，不是像一维运动情况那样在实际运动周期内的变化。多自由度系统实际的有限运动，在一般情况下不仅整个运动不是周期的，而且甚至每个坐标单独随时间的变化也不是周期的（见下文）。}
 \begin{equation*}\archiveformula{I_{i} = \frac{1}{2 \pi} \oint p_{i} \mathrm{d} q_{i}.}\tag{52.4}\label{eq:52.4}\end{equation*}
 
 现在进行类似于 \hyperref[sec:50]{\S~50} 对于一个自由度系统所做的正则变换. 新变量是“作用变量” \(I_{i}\) 和“角变量”
 \begin{equation*}\archiveformula{w_{i} = \frac{\partial S_{0} (q , I)}{\partial I_{i}} = \sum_{k} \frac{\partial S_{k} (q_{k} , I)}{\partial I_{i}},}\tag{52.5}\label{eq:52.5}\end{equation*}
 其中母函数还是表示为坐标和 \(I_{i}\) 的函数形式的作用量.这些变量的运动方程是
 \begin{equation*}\archiveformula{\dot{I}_{i} = 0, \quad \dot{w}_{i} = \frac{\partial E (I)}{\partial I_{i}}}\end{equation*}
-
 它们给出
 \begin{equation*}\archiveformula{I_{i} = \mathrm{const},}\tag{52.6}\label{eq:52.6}\end{equation*}
 \begin{equation*}\archiveformula{w_{i} = \frac{\partial E (I)}{\partial I_{i}} t + \text{ const. }}\tag{52.7}\label{eq:52.7}\end{equation*}
 
 类似\eqref{eq:50.7}也可得,坐标 \(q_{i}\) 的完整变化(“向前”和“向后”)对应于 \(w_{i}\) 变化 \(2\pi\):
 \begin{equation*}\archiveformula{\Delta w_{i} = 2 \pi .}\tag{52.8}\label{eq:52.8}\end{equation*}
-
 也就是说， \(w_{i}(q,I)\) 是坐标的多值函数，当坐标变化并回到初值时， \(w_{i}\) 可能改变了 \(2\pi\) 的整数倍.这个性质也可以表达为用坐标和动量表示的函数 \(w_{i}(p,q)\) 在系统的相空间中的性质.既然用 \(q,p\) 表示的 \(I_{i}\) 是这些变量的单值函数，则将 \(I_{i}(p,q)\) 代入 \(w_{i}(q,I)\) 可得函数 \(w_{i}(p,q)\) ，在相空间中沿着任意封闭曲线绕行一周，它可能改变 \(2\pi\) 的整数(或者零)倍.
 
-由此可见，系统状态的任何单值函数 \(F(p,q)^{②}\) ，如果用正则变量 \(I, w\) 表示，是角变量的周期函数，并且对每个变量的周期均为 \(2\pi\) 。这个函数可以展开成多重傅里叶级数
+由此可见，系统状态的任何单值函数 \(F(p,q)\)\footnote{因为相差 \(2\pi\) 整数倍的 \(\varphi\) 对应于系统的同一个状态，所以“转动坐标” \(\varphi\) （参见 \hyperref[sec:49]{\S~49} 的第二个脚注）与系统状态的关系不是一一对应的。因此，如果在坐标 \(q\) 中有这样的角 \(\varphi\) ，则在函数 \(F(q, p)\) 中所包含的 \(\varphi\) ，只能是形如 \(\sin \varphi\) 或者 \(\cos \varphi\) 的表达式，这样的表达式与系统状态之间的关系是一一对应的。} ，如果用正则变量 \(I, w\) 表示，是角变量的周期函数，并且对每个变量的周期均为 \(2\pi\) 。这个函数可以展开成多重傅里叶级数
 \begin{equation*}\archiveformula{F = \sum_{l_{1} = - \infty}^{\infty} \dots \sum_{l_{s} = - \infty}^{\infty} A_{l_{1} l_{2} \dots l_{s}} \exp [ i (l_{1} w_{1} + \dots + l_{s} w_{s}) ]}\end{equation*}
-
-\archivenote{② 因为相差 \(2\pi\) 整数倍的 \(\varphi\) 对应于系统的同一个状态，所以“转动坐标” \(\varphi\) （参见 \hyperref[sec:49]{\S~49} 的第二个脚注）与系统状态的关系不是一一对应的。因此，如果在坐标 \(q\) 中有这样的角 \(\varphi\) ，则在函数 \(F(q, p)\) 中所包含的 \(\varphi\) ，只能是形如 \(\sin \varphi\) 或者 \(\cos \varphi\) 的表达式，这样的表达式与系统状态之间的关系是一一对应的。}
-
+% 原注已归入引用处。
 % Source PDF p. 183
 \((l_{1}, l_{2}, \cdots, l_{s}\) 是整数). 将作为时间函数的角变量代入, 可得 F 对时间的依赖关系, 由下面形式的和给出
 \begin{equation*}\archiveformula{F = \sum_{l_{1} = - \infty}^{\infty} \dots \sum_{l_{s} = - \infty}^{\infty} A_{l_{1} l_{2} \dots l_{s}} \exp \left\{\mathrm{i} t \left(l_{1} \frac{\partial E}{\partial I_{1}} + l_{2} \frac{\partial E}{\partial I_{2}} + \dots + l_{s} \frac{\partial E}{\partial I_{s}}\right) \right\}.}\tag{52.9}\label{eq:52.9}\end{equation*}
@@ -45,28 +40,26 @@
 \begin{equation*}\archiveformula{\omega_{i} = \frac{\partial E}{\partial I_{i}}}\tag{52.11}\label{eq:52.11}\end{equation*}
 的整数倍之和. 既然所有频率\eqref{eq:52.10}一般不是某一个频率的整数(或有理数)倍, 则整个和\eqref{eq:52.9}不是严格的周期函数. 特别地, 系统的坐标 \(q\) 和 \(p\) 本身也不是周期函数.
 
-因此,系统的运动,无论作为整体还是对任一坐标,一般不是严格周期的.这就是说,如果系统经过某个状态,那么系统在有限时间内都不会重新经过这个状态.但是可以肯定,在足够长的时间内,系统会任意接近这个状态.由于这个性质,这种运动称为条件周期运动.
+因此,系统的运动,无论作为整体还是对任一坐标,一般不是严格周期的.这就是说,如果系统经过某个状态,那么系统在有限时间内都不会重新经过这个状态.但是可以肯定,在足够长的时间内,系统会任意接近这个状态.由于这个性质,这种运动称为条件周期运动\termEN{conditionally periodic motion}.
 
 在很多特殊情况下,基频 \(\omega_{i}\) 中有两个(或更多个)在 \(I_{i}\) 取任意值时是可公度的,这称之为简并.如果所有 s 个频率是可公度的,则系统的运动称为完全简并.显然,在后一种情况下,运动是严格周期的,所有质点的轨道都是封闭的.
 
-首先,存在简并导致系统能量所依赖的独立变量 \((I_{t})\) 的数量减少.设两个频率 \(\omega_{1}\) 和 \(\omega_{2}\) 满足关系式
+首先,存在简并导致系统能量所依赖的独立变量 \((I_{i})\) 的数量减少.设两个频率 \(\omega_{1}\) 和 \(\omega_{2}\) 满足关系式
 \begin{equation*}\archiveformula{n_{1} \frac{\partial E}{\partial I_{1}} = n_{2} \frac{\partial E}{\partial I_{2}},}\tag{52.12}\label{eq:52.12}\end{equation*}
 其中 \(n_1\) 和 \(n_2\) 是整数，则由此可见， \(I_1\) 和 \(I_2\) 仅以和 \(n_2I_1 + n_1I_2\) 的形式出现在能量中.
 
-简并运动最重要的特性是,单值的运动积分数目与有相同自由度的一般非简并系统的运动积分数目相比增加了.在非简并情况下,在 \((2s-1)\) 个运动积分中仅有s个系统状态函数是单值的,例如s个 \(I_{t}\) 可以是这样的单值运动积分,其余的s-1个积分可以写成差的形式
+简并运动\termEN{degenerate motion}最重要的特性是,单值的运动积分\termEN{one-valued integrals of the motion}数目与有相同自由度的一般非简并系统\termEN{non-degenerate system}的运动积分数目相比增加了.在非简并情况下,在 \((2s-1)\) 个运动积分中仅有s个系统状态函数是单值的,例如s个 \(I_{i}\) 可以是这样的单值运动积分,其余的s-1个积分可以写成差的形式
 \begin{equation*}\archiveformula{w_{i} \frac{\partial E}{\partial I_{k}} - w_{k} \frac{\partial E}{\partial I_{i}}.}\tag{52.13}\label{eq:52.13}\end{equation*}
-
 由公式\eqref{eq:52.7}直接可以得出这些差是常数,但是由于角变量的非单值性,这些差不是系统状态的单值函数.
 
 存在简并时情况就不同了.例如,根据关系式\eqref{eq:52.12},积分
 % Source PDF p. 184
 \begin{equation*}\archiveformula{w_{1} n_{1} - w_{2} n_{2}}\tag{52.14}\label{eq:52.14}\end{equation*}
-
 尽管不是单值的,但是多值性仅归结为增加 \(2\pi\) 的任意整数倍.所以只要取这些量的三角函数就可以得到新的单值运动积分.
 
 在场 \(U = -\alpha / r\) 中的运动(见本节习题)就是简并运动的例子. 正是存在简并导致系统出现新的为此场所特有的单值运动积分\eqref{eq:15.17}, 而系统的两个(因为运动是二维平面运动)通常的单值运动积分, 即角动量 \(M\) 和能量 \(E\), 是任何有心力场中的运动都有的.
 
-我们也应该注意到,出现附加单值积分反过来使简并运动具有一个特性:简并运动允许不只是在一种确定的坐标选择下,而是在多种不同的坐标选择下可以完全分离变量\footnote{这时我们不考虑形如 \(q_{1}^{\prime} = q_{1}^{\prime}(q_{2}),\allowbreak q_{2}^{\prime} = q_{2}^{\prime}(q_{1})\) 的简单变换.}.事实上,用可以分离变量的坐标表示的 \(I_{t}\) 是单值运动积分.但是存在运动简并时,单值运动积分数大于s,所以所需 \(I_{t}\) 的选择不是唯一的.
+我们也应该注意到,出现附加单值积分反过来使简并运动具有一个特性:简并运动允许不只是在一种确定的坐标选择下,而是在多种不同的坐标选择下可以完全分离变量\footnote{这时我们不考虑形如 \(q_{1}^{\prime} = q_{1}^{\prime}(q_{2}),\allowbreak q_{2}^{\prime} = q_{2}^{\prime}(q_{1})\) 的简单变换.}.事实上,用可以分离变量的坐标表示的 \(I_{i}\) 是单值运动积分.但是存在运动简并时,单值运动积分数大于s,所以所需 \(I_{i}\) 的选择不是唯一的.
 
 仍以开普勒运动为例,它在球坐标和抛物线坐标下都可以分离变量.
 

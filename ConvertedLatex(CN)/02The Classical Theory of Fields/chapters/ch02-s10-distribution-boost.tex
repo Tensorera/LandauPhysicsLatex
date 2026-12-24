@@ -1,42 +1,38 @@
 \setcounter{section}{9}\section{分布函数的变换}\label{sec:10}
 
 % Source PDF p. 45
-在许多物理问题中我们都要处理粒子动量的分布函数： \(f(\pmb{p})\mathrm{d}p_{x}\mathrm{d}p_{y}\mathrm{d}p_{z}\) 是动量分量在给定间隔 \(dp_{x},dp_{y},dp_{z}\) 内的粒子数（或者，简言之，在“动量空间”给定体积元 \(d^{3}p\equiv dp_{x}dp_{y}dp_{z}\) 内的粒子数）。于是当我们从一个参考系变换到另一个参考系时，就面临着寻找分布函数 \(f(\pmb{p})\) 变换规律的问题。
+在许多物理问题中我们都要处理粒子动量的分布函数\termEN{distribution function}： \(f(\pmb{p})\mathrm{d}p_{x}\mathrm{d}p_{y}\mathrm{d}p_{z}\) 是动量分量在给定间隔 \(dp_{x},dp_{y},dp_{z}\) 内的粒子数\termEN{number of particles}（或者，简言之，在“动量空间”\termEN{momentum space}给定体积元 \(d^{3}p\equiv dp_{x}dp_{y}dp_{z}\) 内的粒子数）。于是当我们从一个参考系变换到另一个参考系时，就面临着寻找分布函数 \(f(\pmb{p})\) 变换规律的问题。
 
 % Source PDF p. 46
 为了解决这个问题，我们先来确定“体积元” \(dp_{x}dp_{y}dp_{z}\) 在洛伦兹变换下的性质。如果我们引入一个四维坐标系，在其轴上标以粒子的四维动量的分量，则 \(dp_{x}dp_{y}dp_{z}\) 可以看作是由方程 \(p^{i}p_{i}=m^{2}c^{2}\) 定义的超曲面元的零分量。这个超曲面元是沿该超曲面法线指向的四维矢量；在这种情况下，该法线的方向显然与四维矢量 \(p_{i}\) 的方向一致。由此可知，比值
 \begin{equation*}\archiveformula{\frac{\mathrm{d} p_{x} \mathrm{d} p_{y} \mathrm{d} p_{z}}{\mathcal{E}}}\tag{10.1}\label{eq:10.1}\end{equation*}
-是一个不变量，因为它是两个平行四维矢量的对应分量的比值. ①
+是一个不变量\termEN{invariant}，因为它是两个平行四维矢量的对应分量的比值. \footnote{对体积元\eqref{eq:10.1}的积分可以借助 \(\delta\) 函数（参见 \hyperref[sec:28]{\S~28} 第一个脚注）在四维形式中表示为对\begin{equation*}\archiveformula{\frac{2}{c} \delta(p^{i} p_{i} - m^{2} c^{2}) \mathrm{d}^{4} p, \quad \mathrm{d}^{4} p = \mathrm{d} p^{0} \mathrm{d} p^{1} \mathrm{d} p^{2} \mathrm{d} p^{3}.}\tag{10.1a}\label{eq:10.1a}\end{equation*}的积分. 4 个分量 \(p^i\) 被看做独立变量\termEN{independent variables} ( \(p^0\) 只取正值). \eqref{eq:10.1a} 式显然来自其中出现的 \(\delta\) 函数的下列表示:\begin{equation*}\archiveformula{\delta \left(p^{i} p_{i} - m^{2} c^{2}\right) = \delta \left(p_{0}^{2} - \frac{\mathcal{E}^{2}}{c^{2}}\right) = \frac{c}{2 \mathcal{E}} \left[ \delta \left(p_{0} + \frac{\mathcal{E}}{c}\right) + \delta \left(p_{0} - \frac{\mathcal{E}}{c}\right) \right],}\tag{10.1b}\label{eq:10.1b}\end{equation*}式中 \(\mathcal{E} = c\sqrt{p^2 + m^2c^2}\) ，而这个公式则来自该脚注中的公式（5）.}
 
 粒子数 \(f\mathrm{d}p_x\mathrm{d}p_y\mathrm{d}p_z\) 显然也是一个不变量，因为它不依赖于参考系的选择.将其写为形式
 \begin{equation*}\archiveformula{f (\boldsymbol{p}) \mathcal{E} \frac{\mathrm{d} p_{x} \mathrm{d} p_{y} \mathrm{d} p_{z}}{\mathcal{E}},}\end{equation*}
-
 并应用比值\eqref{eq:10.1}的不变性，我们得出乘积 \(f(\pmb{p})\mathcal{E}\) 是不变量。于是 \(K'\) 系中的分布函数与 \(K\) 系中的分布函数通过下式联系起来
 \begin{equation*}\archiveformula{f^{\prime} (\boldsymbol{p}^{\prime}) = \frac{f (\boldsymbol{p}) \mathcal{E}}{\mathcal{E}^{\prime}},}\tag{10.2}\label{eq:10.2}\end{equation*}
 式中 p 和 E 必须用变换公式 \eqref{eq:9.15} 通过 \(p'\) 和 \(E'\) 表示.
 
-现在再回到不变表达式\eqref{eq:10.1}. 如果我们在动量空间引入“球坐标”，则体积元 \(\mathrm{dp}_x\mathrm{dp}_y\mathrm{dp}_z\) 变为 \(p^2\mathrm{dpdo}\) ，式中 \(\mathrm{do}\) 是围绕矢量 \(\pmb{p}\) 方向的立体角元. 注意到 \(p\mathrm{dp} = \mathcal{E}\mathrm{d}\mathcal{E} / c^2\) （由\eqref{eq:9.6}），我们有：
+现在再回到不变表达式\eqref{eq:10.1}. 如果我们在动量空间引入“球坐标”\termEN{spherical coordinates}，则体积元 \(\mathrm{dp}_x\mathrm{dp}_y\mathrm{dp}_z\) 变为 \(p^2\mathrm{dpdo}\) ，式中 \(\mathrm{do}\) 是围绕矢量 \(\pmb{p}\) 方向的立体角元\termEN{element of solid angle}. 注意到 \(p\mathrm{dp} = \mathcal{E}\mathrm{d}\mathcal{E} / c^2\) （由\eqref{eq:9.6}），我们有：
 \begin{equation*}\archiveformula{\frac{p^{2} \mathrm{d} p \mathrm{d} o}{\mathcal{E}} = \frac{p \mathrm{d} \mathcal{E} \mathrm{d} o}{c^{2}}.}\end{equation*}
-
 于是我们发现
 \begin{equation*}\archiveformula{p d \mathcal{E} d o}\tag{10.3}\label{eq:10.3}\end{equation*}
-
 也是不变量.
 
-在气体动理论中，分布函数的概念表现为另一种形式：乘积 \(f(\boldsymbol{r},\boldsymbol{p})\mathrm{d}p_{x}\mathrm{d}p_{y}\mathrm{d}p_{z}\mathrm{d}V\) 是体积元 \(\mathrm{d}V\) 中动量在间隔 \(\mathrm{d}p_x,\mathrm{d}p_y,\mathrm{d}p_z\) 内的粒子数.函数 \(f(\boldsymbol{r},\boldsymbol{p})\) 称为相空间（粒子的坐标和动量空间）中的分布函数，微分乘积 \(\mathrm{d}\tau = \mathrm{d}^3 p\mathrm{d}V\) 是这个空间的体积元.我们将寻求这个函数的变换法则
+在气体动理论\termEN{kinetic theory of gases}中，分布函数的概念表现为另一种形式：乘积 \(f(\boldsymbol{r},\boldsymbol{p})\mathrm{d}p_{x}\mathrm{d}p_{y}\mathrm{d}p_{z}\mathrm{d}V\) 是体积元 \(\mathrm{d}V\) 中动量在间隔 \(\mathrm{d}p_x,\mathrm{d}p_y,\mathrm{d}p_z\) 内的粒子数.函数 \(f(\boldsymbol{r},\boldsymbol{p})\) 称为相空间（粒子的坐标和动量空间）中的分布函数，微分乘积 \(\mathrm{d}\tau = \mathrm{d}^3 p\mathrm{d}V\) 是这个空间的体积元.我们将寻求这个函数的变换法则
 
-① 对体积元\eqref{eq:10.1}的积分可以借助 \(\delta\) 函数（参见 \hyperref[sec:28]{\S~28} 第一个脚注）在四维形式中表示为对
-\begin{equation*}\archiveformula{\frac{2}{c} \delta(p^{i} p_{i} - m^{2} c^{2}) \mathrm{d}^{4} p, \quad \mathrm{d}^{4} p = \mathrm{d} p^{0} \mathrm{d} p^{1} \mathrm{d} p^{2} \mathrm{d} p^{3}.}\tag{10.1a}\label{eq:10.1a}\end{equation*}
-的积分. 4 个分量 \(p^i\) 被看做独立变量 ( \(p^0\) 只取正值). \eqref{eq:10.1a} 式显然来自其中出现的 \(\delta\) 函数的下列表示:
-\begin{equation*}\archiveformula{\delta \left(p^{i} p_{i} - m^{2} c^{2}\right) = \delta \left(p_{0}^{2} - \frac{\mathcal{E}^{2}}{c^{2}}\right) = \frac{c}{2 \mathcal{E}} \left[ \delta \left(p_{0} + \frac{\mathcal{E}}{c}\right) + \delta \left(p_{0} - \frac{\mathcal{E}}{c}\right) \right],}\tag{10.1b}\label{eq:10.1b}\end{equation*}
-式中 \(\mathcal{E} = c\sqrt{p^2 + m^2c^2}\) ，而这个公式则来自该脚注中的公式（5）.
+% 原注已归入引用处。
+% 原注已归入引用处。
+% 原注已归入引用处。
+% 原注已归入引用处。
+% 原注已归入引用处。
 
 % Source PDF p. 47
 除了参考系 K 和 \(K^{\prime}\) 外，我们也引入具有给定动量的粒子在其中处于静止的参考系 \(K_{0}\) ；粒子占据的体积元的固有体积 \(dV_{0}\) 就是相对于该参考系定义的。按照定义，K 和 \(K^{\prime}\) 系相对于 \(K_{0}\) 系的速度与这些粒子在 K 和 \(K^{\prime}\) 系中的速度 v 和 \(v^{\prime}\) 一致。因此，按照\eqref{eq:4.6}式，我们有：
 \begin{equation*}\archiveformula{\mathrm{d} V = \mathrm{d} V_{0} \sqrt{1 - \frac{v^{2}}{c^{2}}}, \quad \mathrm{d} V^{\prime} = \mathrm{d} V_{0} \sqrt{1 - \frac{v^{\prime 2}}{c^{2}}},}\end{equation*}
 由此，
 \begin{equation*}\archiveformula{\frac{\mathrm{d} V}{\mathrm{d} V^{\prime}} = \frac{\mathcal{E}^{\prime}}{\mathcal{E}}.}\end{equation*}
-
 将此式乘以 \(\mathrm{d}^3 p / \mathrm{d}^3 p' = \mathcal{E} / \mathcal{E}'\) 式，我们得到
 \begin{equation*}\archiveformula{\mathrm{d} \tau = \mathrm{d} \tau^{\prime},}\tag{10.4}\label{eq:10.4}\end{equation*}
 即相空间的体积元是不变量. 因为粒子数 \(fd\tau\) 按定义也是不变量, 我们得出结论: 相空间的分布函数是不变量:

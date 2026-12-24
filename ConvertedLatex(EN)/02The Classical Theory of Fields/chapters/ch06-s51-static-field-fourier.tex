@@ -3,34 +3,29 @@
 % Source PDF p. 136
 The field produced by charges can also be formally expanded in plane waves (in a Fourier integral). This expansion, however, is essentially different from the expansion of electromagnetic waves in vacuum, for the field produced by charges does not satisfy the homogeneous wave equation, and therefore each term of this expansion does not satisfy the equation. From this it follows that for the plane waves into which the field of charges can be expanded, the relation \(k^{2} = \omega^{2}/c^{2}\), which holds for plane monochromatic electromagnetic waves, is not fulfilled.
 
-In particular, if we formally represent the electrostatic field as a superposition of plane waves, then the “frequency” of these waves is clearly zero, since the field under consideration does not depend on the time. The wave vectors themselves are, of course, different from zero.
+In particular, if we formally represent the electrostatic field as a superposition of plane waves, then the “frequency” of these waves is clearly zero, since the field under consideration does not depend on the time. The expansion contains spatial modes with nonzero wave vector.
 
 We consider the field produced by a point charge \(e\), located at the origin of coordinates. The potential \(\phi\) of this field is determined by the equation (see \hyperref[sec:36]{\S~36})
 \begin{equation*}\archiveformula{\Delta \phi = - 4 \pi e \delta(\mathbf{r}).}\tag{51.1}\label{eq:51.1}\end{equation*}
 
-We expand \(\phi\) in a Fourier integral, i.e., we represent it in the form
-\begin{equation*}\archiveformula{\phi = \int_{- \infty}^{+ \infty} e^{i \mathbf{k} \cdot \mathbf{r}} \phi_{\mathbf{k}} \frac{d^{3} k}{(2 \pi)^{3}}}\tag{51.2}\label{eq:51.2}\end{equation*}
-where \(d^{3}k\) denotes \(dk_{x}dk_{y}dk_{z}\). In this formula \(\phi_{k}=\int\phi(\mathbf{r})e^{-\mathbf{i}\mathbf{k}\cdot\mathbf{r}}dV\). Applying the Laplace operator to both sides of \eqref{eq:51.2}, we obtain
-\begin{equation*}\archiveformula{\Delta \phi = - \int_{- \infty}^{+ \infty} k^{2} e^{i \mathbf{k} \cdot \mathbf{r}} \phi_{\mathbf{k}} \frac{d^{3} k}{(2 \pi)^{3}},}\end{equation*}
+With the potential tending to zero at infinity, we write its spatial Fourier representation in the distributional sense
+\begin{equation*}\archiveformula{\phi=\int_{\mathbb R^3} e^{i\mathbf k \cdot \mathbf{r}} \phi_{\mathbf{k}} \frac{d^{3} k}{(2 \pi)^{3}}}\tag{51.2}\label{eq:51.2}\end{equation*}
+where \(\mathrm{d}^3k\) denotes \(\mathrm{d}k_x\,\mathrm{d}k_y\,\mathrm{d}k_z\). Our convention is \(\phi_{\mathbf k}=\int_{\mathbb R^3}\phi(\mathbf r)e^{-i\mathbf k\cdot\mathbf r}\,\mathrm{d}V\). Applying the Laplace operator to both sides of \eqref{eq:51.2}, we obtain
+\begin{equation*}\archiveformula{\Delta\phi=-\int_{\mathbb R^3} k^{2} e^{i \mathbf{k} \cdot \mathbf{r}} \phi_{\mathbf{k}} \frac{d^{3} k}{(2 \pi)^{3}},}\end{equation*}
 % Source PDF p. 137
 so that the Fourier component of the expression \(\Delta \phi\) is
-\begin{equation*}\archiveformula{(\triangle \phi)_{\mathbf{k}} = - k^{2} \phi_{\mathbf{k}}.}\end{equation*}
+\begin{equation*}\archiveformula{(\Delta\phi)_{\mathbf k} = - k^{2} \phi_{\mathbf{k}}.}\end{equation*}
 
 On the other hand, we can find \((\Delta\phi)_{k}\) by taking Fourier components of both sides of equation \eqref{eq:51.1},
-\begin{equation*}\archiveformula{(\triangle \phi)_{\mathbf{k}} = - \int_{- \infty}^{+ \infty} 4 \pi e \delta(\mathbf{r}) e^{- i \mathbf{k} \cdot \mathbf{r}} d V = - 4 \pi e.}\end{equation*}
-
+\begin{equation*}\archiveformula{(\Delta\phi)_{\mathbf k} = -\int_{\mathbb R^3}4\pi e\delta(\mathbf r) e^{- i \mathbf{k} \cdot \mathbf{r}} d V = - 4 \pi e.}\end{equation*}
 Equating the two expressions obtained for \((\Delta \phi)_{\mathbf{k}}\), we find
 \begin{equation*}\archiveformula{\phi_{\mathbf{k}} = \frac{4 \pi e}{k^{2}}.}\tag{51.3}\label{eq:51.3}\end{equation*}
-
 This formula solves our problem.
 
 Just as for the potential \(\phi\), we can expand the field
-\begin{equation*}\archiveformula{\mathbf{E} = \int_{- \infty}^{+ \infty} \mathbf{E}_{\mathbf{k}} e^{i \mathbf{k} \cdot \mathbf{r}} \frac{d^{3} k}{(2 \pi)^{3}}.}\tag{51.4}\label{eq:51.4}\end{equation*}
-
+\begin{equation*}\archiveformula{\mathbf E=\int_{\mathbb R^3}\mathbf E_{\mathbf k} e^{i \mathbf{k} \cdot \mathbf{r}} \frac{d^{3} k}{(2 \pi)^{3}}.}\tag{51.4}\label{eq:51.4}\end{equation*}
 With the aid of \eqref{eq:51.2}, we have
-\begin{equation*}\archiveformula{\mathbf{E} = - \operatorname{grad} \int_{- \infty}^{+ \infty} \phi_{\mathbf{k}} e^{i \mathbf{k} \cdot \mathbf{r}} \frac{d^{3} k}{(2 \pi)^{3}} = - \int i \mathbf{k} \phi_{\mathbf{k}} e^{i \mathbf{k} \cdot \mathbf{r}} \frac{d^{3} k}{(2 \pi)^{3}}.}\end{equation*}
-
+\begin{equation*}\archiveformula{\mathbf{E} = -\operatorname{grad}\int_{\mathbb R^3} \phi_{\mathbf{k}} e^{i \mathbf{k} \cdot \mathbf{r}} \frac{d^{3} k}{(2 \pi)^{3}} = - \int i \mathbf{k} \phi_{\mathbf{k}} e^{i \mathbf{k} \cdot \mathbf{r}} \frac{d^{3} k}{(2 \pi)^{3}}.}\end{equation*}
 Comparing with \eqref{eq:51.4}, we obtain
 \begin{equation*}\archiveformula{\mathbf{E}_{\mathbf{k}} = - i \mathbf{k} \phi_{\mathbf{k}} = - i \frac{4 \pi e \mathbf{k}}{k^{2}}.}\tag{51.5}\label{eq:51.5}\end{equation*}
-
-From this we see that the field of the waves, into which we have resolved the Coulomb field, is directed along the wave vector. Therefore these waves can be said to be longitudinal.
+From this we see that the field of the waves, into which we have resolved the Coulomb field, is directed along the wave vector. These longitudinal Fourier components represent the static field.

@@ -1,68 +1,60 @@
 \setcounter{section}{44}\section{Canonical transformations}\label{sec:45}
 
 % Source PDF p. 170
-The choice of the generalised co-ordinates \(q\) is subject to no restriction; they may be any \(s\) quantities which uniquely define the position of the system in space. The formal appearance of Lagrange's equations \eqref{eq:2.6} does not depend on this choice, and in that-sense the equations may be said to be invariant with respect to a transformation from the co-ordinates \(q_1, q_2, \ldots\) to any other independent quantities \(Q_1, Q_2, \ldots\). The new co-ordinates \(Q\) are functions of \(q\), and we shall assume that they may explicitly depend on the time, i.e. that the transformation is of the form
+The choice of the generalised co-ordinates \(q\) is subject to no restriction; they may be any \(s\) quantities which uniquely define the position of the system in space. The formal appearance of Lagrange's equations \eqref{eq:2.6} does not depend on this choice, and in that sense the equations may be said to be invariant with respect to a transformation from the co-ordinates \(q_1, q_2, \ldots\) to any other independent quantities \(Q_1, Q_2, \ldots\). The new co-ordinates \(Q\) are functions of \(q\), and we shall assume that they may explicitly depend on the time, i.e. that the transformation is of the form
 \begin{equation*}\archiveformula{Q_{i} = Q_{i} (q, t)}\tag{45.1}\label{eq:45.1}\end{equation*}
+(sometimes called a \emph{point transformation}).
 
-(sometimes called a point transformation).
-
-Since Lagrange's equations are unchanged by the transformation \eqref{eq:45.1}, Hamilton's equations \eqref{eq:40.4} are also unchanged. The latter equations, however, in fact allow a much wider range of transformations. This is, of course, because in the Hamiltonian treatment the momenta \(p\) are variables independent of and on an equal footing with the co-ordinates \(q\). Hence the transformation may be extended to include all the 2s independent variables \(p\) and \(q\):
+Since Lagrange's equations are unchanged by the transformation \eqref{eq:45.1}, Hamilton's equations \eqref{eq:40.4} are also unchanged. The latter equations, however, in fact allow a much wider range of transformations. This is, of course, because in the Hamiltonian treatment the momenta \(p\) are variables independent of and on an equal footing with the co-ordinates \(q\). Hence the transformation may be extended to include all the \(2s\) independent variables \(p\) and \(q\):
 \begin{equation*}\archiveformula{Q_{i} = Q_{i} (p, q, t), \quad P_{i} = P_{i} (p, q, t).}\tag{45.2}\label{eq:45.2}\end{equation*}
-
 This enlargement of the class of possible transformations is one of the important advantages of the Hamiltonian treatment.
 
 The equations of motion do not, however, retain their canonical form under all transformations of the form \eqref{eq:45.2}. Let us derive the conditions which must be satisfied if the equations of motion in the new variables \(P, Q\) are to be of the form
-\begin{equation*}\archiveformula{\dot{Q}_{i} = \partial H^{\prime} / \partial P_{i}, \quad P_{i} = - \partial H^{\prime} / \partial Q_{i}}\tag{45.3}\label{eq:45.3}\end{equation*}
-with some Hamiltonian \(H'(P, Q)\). Among these transformations, there is a particularly important class called canonical transformations.
+\begin{equation*}\archiveformula{\dot{Q}_{i} = \partial H^{\prime} / \partial P_{i}, \quad\dot P_i=-\partial H^{\prime}/\partial Q_i}\tag{45.3}\label{eq:45.3}\end{equation*}
+with some Hamiltonian \(H'(P, Q)\). Among these transformations, there is a particularly important class called \emph{canonical transformations}.
 
 The formulae for canonical transformations can be obtained as follows. It has been shown at the end of \hyperref[sec:43]{\S~43} that Hamilton's equations can be derived from the principle of least action in the form
 \begin{equation*}\archiveformula{\delta \int(\sum_{i} p_{i} \mathrm{d} q_{i} - H \mathrm{d} t) = 0,}\tag{45.4}\label{eq:45.4}\end{equation*}
 % Source PDF p. 171
-in which the variation is applied to all the co-ordinates and momenta independently. If the new variables P and Q also satisfy Hamilton's equations, the principle of least action
+in which the variation is applied to all the co-ordinates and momenta independently. If the new variables \(P\) and \(Q\) also satisfy Hamilton's equations, the principle of least action
 \begin{equation*}\archiveformula{\delta \int(\sum_{i} P_{i} \mathrm{d} Q_{i} - H^{\prime} \mathrm{d} t) = 0}\tag{45.5}\label{eq:45.5}\end{equation*}
 must hold. The two forms \eqref{eq:45.4} and \eqref{eq:45.5} are certainly equivalent if their integrands are the same apart from the total differential of some function \(F\) of co-ordinates, momenta and time. The difference between the two integrals is then a constant, namely the difference of the values of \(F\) at the limits of integration, which does not affect the variation. Thus we will take
 \begin{equation*}\archiveformula{\sum p_{i} \mathrm{d} q_{i} - H \mathrm{d} t = \sum P_{i} \mathrm{d} Q_{i} - H^{\prime} \mathrm{d} t + \mathrm{d} F.}\end{equation*}
-
-Transformations which satisfy this condition are said to be canonical.\footnote{The canonical form of the equations of motion is preserved not only by the canonical transformations but also by transformations in which the integrands in \eqref{eq:45.4} and \eqref{eq:45.5} differ by a constant factor. An example is the transformation \(P_{t} = ap_{o}, Q_{t} = q_{o}, H' = aH\), with any constant \(a\).} Each canonical transformation is characterised by a particular function \(F\), called the generating function of the transformation.
+Transformations which satisfy this condition are said to be canonical.\footnote{The canonical form of the equations of motion is preserved not only by the canonical transformations but also by transformations in which the integrands in \eqref{eq:45.4} and \eqref{eq:45.5} differ by a constant factor. An example is the transformation \(P_i=ap_i,\ Q_i=q_i, H' = aH\), with any constant \(a\).} Each canonical transformation is characterised by a particular function \(F\), called the \emph{generating function} of the transformation.
 
 Writing this relation as
 \begin{equation*}\archiveformula{\mathrm{d} F = \sum p_{i} \mathrm{d} q_{i} - \sum P_{i} \mathrm{d} Q_{i} + (H^{\prime} - H) \mathrm{d} t,}\tag{45.6}\label{eq:45.6}\end{equation*}
 we see that
-\begin{equation*}\archiveformula{\hat{p}_{i} = \partial F / \partial q_{i}, \quad P_{i} = - \partial F / \partial Q_{i}, \quad H^{\prime} = H + \partial F / \partial t;}\tag{45.7}\label{eq:45.7}\end{equation*}
+\begin{equation*}\archiveformula{p_i = \partial F / \partial q_{i}, \quad P_{i} = - \partial F / \partial Q_{i}, \quad H^{\prime} = H + \partial F / \partial t;}\tag{45.7}\label{eq:45.7}\end{equation*}
 here it is assumed that the generating function is given as a function of the old and new co-ordinates and the time: \(F = F(q, Q, t)\). When \(F\) is known, formulae \eqref{eq:45.7} give the relation between \(p, q\) and \(P, Q\) as well as the new Hamiltonian.
 
 It may be convenient to express the generating function not in terms of the variables \(q\) and \(Q\) but in terms of the old co-ordinates \(q\) and the new momenta \(P\). To derive the formulae for canonical transformations in this case, we must effect the appropriate Legendre's transformation in \eqref{eq:45.6}, rewriting it as
 \begin{equation*}\archiveformula{\mathrm{d} (F + \sum P_{i} Q_{i}) = \sum p_{i} \mathrm{d} q_{i} + \sum Q_{i} \mathrm{d} P_{i} + (H^{\prime} - H) \mathrm{d} t.}\end{equation*}
-
-The argument of the differential on the left-hand side, expressed in terms of the variables \(q\) and \(P\), is a new generating function \(\Phi(q, P, t)\), say. Then ‡
-\begin{equation*}\archiveformula{\hat{p}_{i} = \partial \Phi / \partial q_{i}, \quad Q_{i} = \partial \Phi / \partial P_{i}, \quad H^{\prime} = H + \partial \Phi / \partial t.}\tag{45.8}\label{eq:45.8}\end{equation*}
+The argument of the differential on the left-hand side, expressed in terms of the variables \(q\) and \(P\), is a new generating function \(\Phi(q, P, t)\), say. Then\footnote{If the generating function is \(\Phi=\sum f_i(q,t)P_i\), where the \(f_i\) are arbitrary functions, we obtain a transformation in which the new co-ordinates are \(Q_i=f_i(q,t)\), i.e. are expressed in terms of the old co-ordinates only (and not the momenta). This is a \emph{point transformation}, and is of course a particular canonical transformation.}
+\begin{equation*}\archiveformula{p_i = \partial \Phi / \partial q_{i}, \quad Q_{i} = \partial \Phi / \partial P_{i}, \quad H^{\prime} = H + \partial \Phi / \partial t.}\tag{45.8}\label{eq:45.8}\end{equation*}
 
 We can similarly obtain the formulae for canonical transformations involving generating functions which depend on the variables \(p\) and \(Q\), or \(p\) and \(P\).
-
-\archivenote{\(\dagger\) If the generating function is \(\Phi = \Sigma f_i(q, t)P_i\), where the \(f_i\) are arbitrary functions, we obtain a transformation in which the new co-ordinates are \(Q_i = f_i(q, t)\), i.e. are expressed in terms of the old co-ordinates only (and not the momenta). This is a point transformation, and is of course a particular canonical transformation.}
+% The point-transformation note is attached at its source-page marker.
 
 % Source PDF p. 172
 The relation between the two Hamiltonians is always of the same form: the difference \(H' - H\) is the partial derivative of the generating function with respect to time. In particular, if the generating function is independent of time, then \(H' = H\), i.e. the new Hamiltonian is obtained by simply substituting for \(p, q\) in \(H\) their values in terms of the new variables \(P, Q\).
 
-The wide range of the canonical transformations in the Hamiltonian treatment deprives the generalised co-ordinates and momenta of a considerable part of their original meaning. Since the transformations \eqref{eq:45.2} relate each of the quantities \(P\), \(Q\) to both the co-ordinates \(q\) and the momenta \(p\), the variables \(Q\) are no longer purely spatial co-ordinates, and the distinction between \(Q\) and \(P\) becomes essentially one of nomenclature. This is very clearly seen, for example, from the transformation\footnote{Whose generating function is \(F = \Sigma q_{i}Q_{i}\)} \(Q_{t} = p_{t}\), \(P_{t} = -q_{t}\), which obviously does not affect the canonical form of the equations and amounts simply to calling the co-ordinates momenta and vice versa.
+The wide range of the canonical transformations in the Hamiltonian treatment deprives the generalised co-ordinates and momenta of a considerable part of their original meaning. Since the transformations \eqref{eq:45.2} relate each of the quantities \(P\), \(Q\) to both the co-ordinates \(q\) and the momenta \(p\), the variables \(Q\) are no longer purely spatial co-ordinates, and the distinction between \(Q\) and \(P\) becomes essentially one of nomenclature. This is very clearly seen, for example, from the transformation\footnote{Whose generating function is \(F=\sum q_iQ_i\).} \(Q_i=p_i\), \(P_i=-q_i\), which obviously does not affect the canonical form of the equations and amounts simply to calling the co-ordinates momenta and \emph{vice versa}.
 
-On account of this arbitrariness of nomenclature, the variables \(p\) and \(q\) in the Hamiltonian treatment are often called simply canonically conjugate quantities. The conditions relating such quantities can be expressed in terms of Poisson brackets. To do this, we shall first prove a general theorem on the invariance of Poisson brackets with respect to canonical transformations.
+On account of this arbitrariness of nomenclature, the variables \(p\) and \(q\) in the Hamiltonian treatment are often called simply \emph{canonically conjugate quantities}. The conditions relating such quantities can be expressed in terms of Poisson brackets. To do this, we shall first prove a general theorem on the invariance of Poisson brackets with respect to canonical transformations.
 
-Let \([f,g]_{p,q}\) be the Poisson bracket, for two quantities \(f\) and \(g\), in which the differentiation is with respect to the variables \(p\) and \(q\), and \([f,g]_{P,q}\) that in which the differentiation is with respect to \(P\) and \(Q\). Then
+Let \([f,g]_{p,q}\) be the Poisson bracket, for two quantities \(f\) and \(g\), in which the differentiation is with respect to the variables \(p\) and \(q\), and \([f,g]_{P,Q}\) that in which the differentiation is with respect to \(P\) and \(Q\). Then
 \begin{equation*}\archiveformula{[ f, g ]_{p, q} = [ f, g ]_{P, Q}.}\tag{45.9}\label{eq:45.9}\end{equation*}
-
 The truth of this statement can be seen by direct calculation, using the formulae of the canonical transformation. It can also be demonstrated by the following argument.
 
-First of all, it may be noticed that the time appears as a parameter in the canonical transformations \eqref{eq:45.7} and \eqref{eq:45.8}. It is therefore sufficient to prove \eqref{eq:45.9} for quantities which do not depend explicitly on time. Let us now formally regard \(g\) as the Hamiltonian of some fictitious system. Then, by formula \eqref{eq:42.1}, \([f,g]_{p,q} = -df/dt\). The derivative \(df/dt\) can depend only on the properties of the motion of the fictitious system, and not on the particular choice of variables. Hence the Poisson bracket \([f,g]\) is unaltered by the passage from one set of canonical variables to another.
+First of all, it may be noticed that the time appears as a parameter in the canonical transformations \eqref{eq:45.7} and \eqref{eq:45.8}. It is therefore sufficient to prove \eqref{eq:45.9} for quantities which do not depend explicitly on time. Let us now formally regard \(g\) as the Hamiltonian of some fictitious system. Then, by formula \eqref{eq:42.1}, \([f,g]_{p,q} =-\mathrm{d}f/\mathrm{d}t\). The derivative \(\mathrm{d}f/\mathrm{d}t\) can depend only on the properties of the motion of the fictitious system, and not on the particular choice of variables. Hence the Poisson bracket \([f,g]\) is unaltered by the passage from one set of canonical variables to another.
 
 Formulae \eqref{eq:42.13} and \eqref{eq:45.9} give
 \begin{equation*}\archiveformula{[ Q_{i}, Q_{k} ]_{p, q} = 0, [ P_{i}, P_{k} ]_{p, q} = 0, [ P_{i}, Q_{k} ]_{p, q} = \delta_{i k}.}\tag{45.10}\label{eq:45.10}\end{equation*}
-
 These are the conditions, written in terms of Poisson brackets, which must be satisfied by the new variables if the transformation \(p, q \to P, Q\) is canonical.
 
-It is of interest to observe that the change in the quantities p, q during the motion may itself be regarded as a series of canonical transformations. The meaning of this statement is as follows. Let \(q_{t}\), \(p_{t}\) be the values of the canonical
+It is of interest to observe that the change in the quantities \(p,q\) during the motion may itself be regarded as a series of canonical transformations. The meaning of this statement is as follows. Let \(q_{t}\), \(p_{t}\) be the values of the canonical
 % Source PDF p. 173
-variables at time t, and \(q_{t+\tau}\), \(p_{t+\tau}\) their values at another time \(t+\tau\). The latter are some functions of the former (and involve \(\tau\) as a parameter):
-\begin{equation*}\archiveformula{q_{t + \tau} = q (q_{t}, p_{t}, t, \tau), \quad p_{t + \tau} = a p (q_{t}, p_{t}, t, \tau).}\end{equation*}
-
-If these formulae are regarded as a transformation from the variables \(q_{t}, p_{t}\) to \(q_{t + \tau}, p_{t + \tau}\), then this transformation is canonical. This is evident from the expression \(\mathrm{d}S = \Sigma (p_{t + \tau}|\mathrm{d}q_{t + \tau} - p_{\mathrm{t}}|\mathrm{d}q_{\mathrm{t}}) - (H_{t + \tau} - H_t)\mathrm{d}t\) for the differential of the action \(S(q_{t + \tau}, q_t, t, \tau)\), taken along the true path, passing through the points \(q_{t}\) and \(q_{t + \tau}\) at times \(t\) and \(t + \tau\) for a given \(\tau\) (cf. \eqref{eq:43.7}). A comparison of this formula with \eqref{eq:45.6} shows that \(-S\) is the generating function of the transformation.
+variables at time \(t\), and \(q_{t+\tau}\), \(p_{t+\tau}\) their values at another time \(t+\tau\). The latter are some functions of the former (and involve \(\tau\) as a parameter):
+\begin{equation*}\archiveformula{q_{t + \tau} = q (q_{t}, p_{t}, t, \tau), \quad p_{t+\tau}=p (q_{t}, p_{t}, t, \tau).}\end{equation*}
+If these formulae are regarded as a transformation from the variables \(q_{t}, p_{t}\) to \(q_{t + \tau}, p_{t + \tau}\), then this transformation is canonical. This is evident from the expression \(\mathrm{d}S = \sum(p_{t+\tau}\,\mathrm{d}q_{t+\tau}-p_t\,\mathrm{d}q_t) - (H_{t + \tau} - H_t)\mathrm{d}t\) for the differential of the action \(S(q_{t + \tau}, q_t, t, \tau)\), taken along the true path, passing through the points \(q_{t}\) and \(q_{t + \tau}\) at times \(t\) and \(t + \tau\) for a given \(\tau\) (cf. \eqref{eq:43.7}). A comparison of this formula with \eqref{eq:45.6} shows that \(-S\) is the generating function of the transformation.

@@ -8,16 +8,12 @@
 
 欧拉方程和连续性方程的形式为
 \begin{equation*}\archiveformula{\begin{array}{c} {v_{x} \frac{\partial v_{x}}{\partial x} + v_{y} \frac{\partial v_{x}}{\partial y} = - \frac{1}{\rho} \frac{\partial p}{\partial x},} \\ {v_{x} \frac{\partial v_{y}}{\partial x} + v_{y} \frac{\partial v_{y}}{\partial y} = - \frac{1}{\rho} \frac{\partial p}{\partial y};} \\ {\frac{\partial}{\partial x} (\rho v_{x}) + \frac{\partial}{\partial y} (\rho v_{y}) = 0.} \end{array}}\end{equation*}
-
 把偏导数写成雅可比行列式的形式, 我们把这些方程改写为
 \begin{equation*}\archiveformula{\begin{array}{c} v_{x} \frac{\partial(v_{x} , y)}{\partial(x , y)} - v_{y} \frac{\partial(v_{x} , x)}{\partial(x , y)} = - \frac{1}{\rho} \frac{\partial(p , y)}{\partial(x , y)}, \\ v_{x} \frac{\partial(v_{y} , y)}{\partial(x , y)} - v_{y} \frac{\partial(v_{y} , x)}{\partial(x , y)} = \frac{1}{\rho} \frac{\partial(p , x)}{\partial(x , y)}; \\ \frac{\partial(\rho v_{x} , y)}{\partial(x , y)} - \frac{\partial(\rho v_{y} , x)}{\partial(x , y)} = 0. \end{array}}\end{equation*}
-
 现在取 \(x, p\) 为自变量. 为了实现相应变换, 只要让上述方程乘以 \(\partial(x, y) / \partial(x, p)\) 即可, 所得方程在形式上完全不变, 只是所有雅可比行列式中的分母 \(\partial(x, y)\) 都要改为 \(\partial(x, p)\). 我们来展开这些雅可比行列式, 这时应当注意, 在自变量 \(x\) 和 \(p\) 下, 所有的量 \(\rho, v_x, v_y\) 都被假设为只与 \(p\) 有关的函数, 所以它们对 \(x\) 的偏导数等于零. 于是得到
 \begin{equation*}\archiveformula{\begin{array}{c} {\left(v_{y} - v_{x} \frac{\partial y}{\partial x}\right) \frac{\mathrm{d} v_{x}}{\mathrm{d} p} = \frac{1}{\rho} \frac{\partial y}{\partial x},} \\ {\left(v_{y} - v_{x} \frac{\partial y}{\partial x}\right) \frac{\mathrm{d} v_{y}}{\mathrm{d} p} = - \frac{1}{\rho};} \\ {\left(v_{y} - v_{x} \frac{\partial y}{\partial x}\right) \frac{\mathrm{d} \rho}{\mathrm{d} p} + \rho \left(\frac{\mathrm{d} v_{y}}{\mathrm{d} p} - \frac{\partial y}{\partial x} \frac{\partial v_{x}}{\mathrm{d} p}\right) = 0} \end{array}}\end{equation*}
-
 (其中 \(\partial y / \partial x\) 表示 \((\partial y / \partial x)_p)\). 在这些方程中, 除了 \(\partial y / \partial x\), 其余所有的量按上述假设都只是 \(p\) 的函数, 而不显含 \(x\). 根据这些方程首先可以断定, \(\partial y / \partial x\) 也只是 \(p\) 的函数:
 \begin{equation*}\archiveformula{\left(\frac{\partial y}{\partial x}\right)_{p} = f_{1} (p),}\end{equation*}
-
 % Source PDF p. 506
 从而
 \begin{equation*}\archiveformula{y = x f_{1} (p) + f_{2} (p),}\tag{115.1}\label{eq:115.1}\end{equation*}
@@ -48,13 +44,10 @@
 
 特征线方程可以写为以下形式:
 \begin{equation*}\archiveformula{y = x \tan (\varphi_{*} - \varphi) + F (\varphi).}\tag{115.6}\label{eq:115.6}\end{equation*}
-
 根据剖面的给定形状, 可以用以下方法确定任意函数 \(F(\varphi)\). 设剖面形状由方程 \(Y = Y(X)\) 给出, 式中 \(X\) 和 \(Y\) 为剖面上的点的坐标. 在物体表面上, 气体的速度指向切线方向, 即
 \begin{equation*}\archiveformula{\tan \theta = \frac{\mathrm{d} Y}{\mathrm{d} X}.}\tag{115.7}\label{eq:115.7}\end{equation*}
-
 通过点 \(X, Y\) 并且与 \(x\) 轴的夹角为 \(\varphi_{*} - \varphi\) 的直线, 其方程为
 \begin{equation*}\archiveformula{y - Y = (x - X) \tan (\varphi_{*} - \varphi).}\end{equation*}
-
 如果取
 \begin{equation*}\archiveformula{F (\varphi) = Y - X \tan (\varphi_{*} - \varphi),}\tag{115.8}\label{eq:115.8}\end{equation*}
 则上述方程与 \eqref{eq:115.6} 相同. 从所给的方程 \(Y = Y(X)\) 和方程 \eqref{eq:115.7} 出发, 用参数方程 \(X = X(\theta), Y = Y(\theta)\) 表示剖面形状, 其参数是剖面切线的倾角 \(\theta\). 按照 \eqref{eq:115.4} 把 \(\theta\) 通过 \(\varphi\) 表示出来, 再把所得表达式代入参数方程, 我们得到 \(X\) 和 \(Y\) 对 \(\varphi\) 的函数关系. 最后, 把它们代入 \eqref{eq:115.8}, 就得到待求的函数 \(F(\varphi)\).
@@ -62,15 +55,12 @@
 在绕凸曲面的流动中, 速度矢量与 \(x\) 轴之间的夹角 \(\theta\) 沿下游方向越来越小 (\hyperref[fig:115]{图115}), 特征线与 \(x\) 轴的夹角 \(\varphi_{*} - \varphi\) 同时也单调减小 (这里处处都在讨论从物体表面发出的特征线). 所以, 特征线 (在流动区域内) 互不相交. 因此, 既然特征线 \(OA\) 是弱间断线, 则在其下游区域中, 我们有连续的 (无激波的) 越来越稀疏的流动.
 
 在绕凹曲面的流动中, 情况则有所不同. 这时, 剖面切线的倾角 \(\theta\) 沿下游方向越来越大, 特征线的倾角也逐渐增加. 于是, 特征线 (在流动区域中) 彼此相交. 但在互不平行的不同特征线上, 所有的量 (速度、压强等) 有不同的值,所有这些函数在特征线的交点上就成为多值函数, 而这在物理上是荒谬的. 在非定常一维简单压缩波中 (\hyperref[sec:101]{\S~101}), 我们已经遇到类似的现象. 就像在那种情况下一样, 这意味着实际上会形成激波. 根据所讨论的解不能完全确定该间断面
-
 % Source PDF p. 508
 的位置, 因为这个解是在没有间断面的假设下求出的. 唯一能够确定的结果, 是激波的起始位置 (\hyperref[fig:116]{图 116} 中的点 \(O\), 实线 \(OB\) 表示激波). 这是特征线的一个交点, 并且过该交点的流线最靠近物体表面. 在点 \(O\) 下方 (即更靠近物体表面) 的流线上, 解处处是单值的, 其多值性从点 \(O\) 才开始. 对于一维非定常简单波, 用来确定间断面形成时间和位置的方程组已经求出, 采用与此相同的方法即可求出用来确定点 \(O\) 坐标 \(x_0, y_0\) 的方程组.
 
 \phantomsection\label{fig:116}\archiveimage{0.346}{p0508-0438.jpg}\archivecaption{\hyperref[fig:116]{图116}}
-
-如果把特征线的倾角看做特征线上的点的坐标 \(x, y\) 的函数，则当 \(x\) 和 \(y\) 超过某些确定值 \(x_0, y_0\) 时，这个函数就变成多值的。我们在 \hyperref[sec:101]{\S~101} 中遇到过函数 \(v(x, t)\) 的类似情况，因而不必再重复那里的讨论就立即写出方程
+\noindent 如果把特征线的倾角看做特征线上的点的坐标 \(x, y\) 的函数，则当 \(x\) 和 \(y\) 超过某些确定值 \(x_0, y_0\) 时，这个函数就变成多值的。我们在 \hyperref[sec:101]{\S~101} 中遇到过函数 \(v(x, t)\) 的类似情况，因而不必再重复那里的讨论就立即写出方程
 \begin{equation*}\archiveformula{\left(\frac{\partial y}{\partial \varphi}\right)_{x} = 0, \quad \left(\frac{\partial^{2} y}{\partial \varphi^{2}}\right)_{x} = 0,}\tag{115.9}\label{eq:115.9}\end{equation*}
-
 它们在这里确定了激波形成的位置. 从数学上讲, 这是直线特征线族包络线的尖点 (请对比 \hyperref[sec:103]{\S~103}).
 
 在绕凹曲面的流动中, 对于点 \(O\) 上方的流线, 直到它们与激波相交以前, 沿流线都存在简单波. 点 \(O\) 下方的流线根本不与激波相交, 但不能由此下结论说, 这里所讨论的解在这些流线上处处有效. 其实, 这里出现的激波对沿这些流线流动的气体也有扰动, 从而破坏不存在激波时的流动状态. 但是, 根据超声速流的性质, 这些扰动只能影响 (第二族) 特征线 \(OA\) 下游的气体, 该特征线来自激波的起始点. 因此, 这里所讨论的解适用于曲线 \(AOB\) 左边的整个区域. 至于曲线 \(OA\) 本身, 这是一条弱间断线. 我们看到, 在绕凹曲面的流动中, 不可能存在类似于绕凸曲面流动中的简单稀疏波那样的处处连续 (没有激波) 的简单压缩波.

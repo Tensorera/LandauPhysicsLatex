@@ -2,52 +2,38 @@
 
 % Source PDF p. 356
 黏性和热传导的存在导致声波能量的耗散, 所以声音会被吸收, 即声音的强度会逐渐减弱. 为了计算能量耗散率 \(\dot{E}_{\mathrm{mech}}\), 我们使用下述一般方法. 机械能无非就是从给定的非平衡态转变到热力学平衡态的过程中所能获得的最大功\footnote{原文如此. 这里的 \(E_{\mathrm{mech}}\) 其实表示一个系统在从给定的非平衡态转变到与环境状态相同的热力学平衡态的过程中能够向外提供的最大功 (可以参考第五卷 §20), \(\dot{E}_{\mathrm{mech}}\) 表示不可逆效应所导致的这种做功能力的损失率, 这就是通常所说的能量耗散率的本质含义. 耗散导致做功能力下降. 在现代热力学中, 上述意义下的最大功称为一个系统的烟 (exergy). 详见: B.M. 布罗章斯基. 烟方法及其应用. 王加璇编译. 北京: 中国电力出版社, 1996. Szargut J. Exergy Method: Technical and Ecological Applications. Southampton: WIT Press, 2005.}. 由热力学可知, 如果转变过程是可逆的 (即熵不发生变化), 就得到最大
-
 \archivenote{对于声波的能量耗散, 如果认为无穷远处流体静止且无温度梯度, 则由此立刻得到 (79.1'). ——译者}
-
 \archivenote{根据烟分析理论 (也可参考第五卷 §20), 设静止参考环境的压强为 \(p_0\), 温度为 \(T_0\) (均为常量), 则在不考虑重力等质量力的情况下, 单位质量流体的烟 \(e\) 的微分为:}
-
 \archivenote{\(\mathrm{d}e = \mathrm{d}\left(\frac{v^2}{2} +\varepsilon\right) + p_0\mathrm{d}\frac{1}{\rho} -T_0\mathrm{d}s.\)}
-
 \archivenote{其中 \(v, \varepsilon, \rho\) 和 \(s\) 分别为流体的速度、内能、密度和熵。利用连续性方程和能量方程 \eqref{eq:49.2}，由此可得}
-
 \archivenote{\(\frac{\partial(\rho e)}{\partial t} = \mathrm{div}(p_0\pmb {v} - p\pmb {v} + \pmb {v}\cdot \pmb{\sigma}' + \pmb {\varkappa}\nabla T - \rho e\pmb {v} - T_0\rho s\pmb {v}) - T_0\frac{\partial(\rho s)}{\partial t}.\)}
-
 % Source PDF p. 357
 功, 所以
 \begin{equation*}\archiveformula{E_{\mathrm{mech}} = E_{0} - E (S),}\end{equation*}
 其中 \(E_{0}\) 是系统在初始态的给定初始能量, \(E(S)\) 为系统在平衡态的能量, 而系统的熵 S 与其初始值相同. 对时间求导, 得到
 \begin{equation*}\archiveformula{\dot{E}_{\mathrm{mech}} = - \dot{E} (S) = - \left(\frac{\partial E}{\partial S}\right) \dot{S}.}\end{equation*}
-
 能量对熵的导数是温度, 所以 \(\partial E / \partial S\) 是假设系统处于热力学平衡态 (且具有给定的熵值) 时所应具有的温度. 用 \(T_{0}\) 表示此温度, 则有
 \begin{equation*}\archiveformula{\dot{E}_{\mathrm{mech}} = - T_{0} \dot{S}.}\tag{79.1'}\label{eq:79.1'}\end{equation*}
 
 我们应用 \(\dot{S}\) 的表达式 \eqref{eq:49.6}, 其中既包含由热传导引起的熵变化率, 也包含由黏性引起的熵变化率. 因为流体中的温度 \(T\) 变化很小, 而且与 \(T_{0}\) 相差甚微, 所以可以把 \(T\) 移到积分号之外, 并用它来代替 \(T_{0}\):
 \begin{equation*}\archiveformula{\dot{E}_{\text{ mech }} = - \frac{\varkappa}{T} \int(\nabla T)^{2} \mathrm{d} V - \frac{\eta}{2} \int \left(\frac{\partial v_{i}}{\partial x_{k}} + \frac{\partial v_{k}}{\partial x_{i}} - \frac{2}{3} \delta_{i k} \frac{\partial v_{l}}{\partial x_{l}}\right)^{2} \mathrm{d} V - \zeta \int(\operatorname{div} \boldsymbol{v})^{2} \mathrm{d} V.}\tag{79.1}\label{eq:79.1}\end{equation*}
-
 这个公式把公式 \eqref{eq:16.3} 推广到了存在热传导的可压缩流体的情形.
 
 设 \(x\) 轴方向与声波的传播方向一致, 则
 \begin{equation*}\archiveformula{v_{x} = v_{0} \cos (k x - \omega t), \quad v_{y} = v_{z} = 0.}\end{equation*}
-
 \eqref{eq:79.1} 中的后两项给出
 \begin{equation*}\archiveformula{- \left(\frac{4}{3} \eta + \zeta\right) \int \left(\frac{\partial v_{x}}{\partial x}\right)^{2} \mathrm{d} V = - k^{2} \left(\frac{4}{3} \eta + \zeta\right) v_{0}^{2} \int \sin^{2} (k x - \omega t) \mathrm{d} V.}\end{equation*}
-
 我们关心的当然是时间平均值；对时间的平均化运算给出
 \begin{equation*}\archiveformula{- k^{2} \left(\frac{4}{3} \eta + \zeta\right) \cdot \frac{1}{2} v_{0}^{2} V_{0}}\end{equation*}
-
 \((V_{0}\) 是流体的体积 \().\)
 
 然后, 我们来计算 \eqref{eq:79.1} 中的第一项. 在声波中, 温度对其平衡值的偏离 \(T'\) 与速度的关系为 \eqref{eq:64.13}, 所以温度梯度等于
 \begin{equation*}\archiveformula{\frac{\partial T}{\partial x} = \frac{\beta c T}{c_{p}} \frac{\partial v}{\partial x} = - \frac{\beta c T}{c_{p}} v_{0} k \sin (k x - \omega t).}\end{equation*}
-
 对于 \eqref{eq:79.1} 中第一项的时间平均值, 我们得到
 \begin{equation*}\archiveformula{- \frac{\varkappa c^{2} T \beta^{2}}{2 c_{p}^{2}} v_{0}^{2} k^{2} V_{0}.}\end{equation*}
-
 % Source PDF p. 358
 利用已有的热力学公式
 \begin{equation*}\archiveformula{c_{p} - c_{v} = T \beta^{2} \left(\frac{\partial p}{\partial \rho}\right)_{T} = T \beta^{2} \frac{c_{v}}{c_{p}} \left(\frac{\partial p}{\partial \rho}\right)_{s} = T \beta^{2} c^{2} \frac{c_{v}}{c_{p}}}\tag{79.2}\label{eq:79.2}\end{equation*}
-
 可以把上面的表达式改写为
 \begin{equation*}\archiveformula{- \frac{\varkappa}{2} \left(\frac{1}{c_{v}} - \frac{1}{c_{p}}\right) k^{2} v_{0}^{2} V_{0}.}\end{equation*}
 
@@ -59,35 +45,29 @@
 
 在 \hyperref[sec:25]{\S~25} 中引入的波的阻尼系数确定了强度随时间衰减的规律. 但是, 对于声音, 通常会遇到问题的另一种提法, 这时声波在流体中传播, 其强度随着它所通过的距离 \(x\) 增加而衰减. 显然, 这种衰减将按照 \(\mathrm{e}^{-2\gamma x}\) 的规律进行, 而振幅则按 \(\mathrm{e}^{-\gamma x}\) 衰减, 其中的吸收系数 \(\gamma\) 定义为
 \begin{equation*}\archiveformula{\gamma = \frac{\left| \overline{{{{\dot{E}}}}}_{\mathrm{mech}} \right|}{2 c \overline{{{{E}}}}}.}\tag{79.5}\label{eq:79.5}\end{equation*}
-
 把 \eqref{eq:79.3} 和 \eqref{eq:79.4} 代入此式, 我们就求出吸收系数的以下表达式:
 \begin{equation*}\archiveformula{\gamma = \frac{\omega^{2}}{2 \rho c^{3}} \left[ \left(\frac{4}{3} \eta + \zeta\right) + \varkappa \left(\frac{1}{c_{v}} - \frac{1}{c_{p}}\right) \right] \equiv a \omega^{2}.}\tag{79.6}\label{eq:79.6}\end{equation*}
-
 我们注意到, 它与声音频率的平方成正比\footnote{当声音在一种二相介质——乳状液中传播时，应当存在一种特殊的吸收机理 (M.A.伊萨科维奇, 1948). 由于乳状液两种组元的热力学性质不同，它们在声波通过时的温度变化一般也不同，由此产生的两种组元之间的热交换就导致一种附加的吸收. 由于这种热交换相对较慢，相对较早就会发生显著的声色散.}.
 
 只要由此求出的吸收系数很小, 就可以应用这个公式; 这要求在波长量级的距离上, 振幅的相对减小必须很小 (即应有 \(\gamma c / \omega \ll 1\) ). 上述推导在本质上正是基于这个假设, 因为我们在计算能量耗散时利用了无衰减声波的表达式. 对于气体, 这个条件实际上总是满足的. 例如, 我们来考虑 \eqref{eq:79.6} 中的第一项. 条件 \(\gamma c / \omega \ll 1\) 表明, 应有 \(\nu \omega / c^2 \ll 1\). 但是, 由气体动理学理论可知, 气体的运动黏度 \(\nu\) 的量级相当于分子平均自由程 \(l\) 与分子平均热运动速度的乘积的量级. 后者与气体中的声速量级相同, 从而 \(\nu \sim lc\). 所以, 我们有
 % Source PDF p. 359
 \begin{equation*}\archiveformula{\frac{\nu \omega}{c^{2}} \sim \frac{l \omega}{c} \sim \frac{l}{\lambda} \ll 1,}\tag{79.7}\label{eq:79.7}\end{equation*}
-
 因为已知 \(l \ll \lambda\). \eqref{eq:79.6} 中含有热导率的项也给出同样的结果, 因为 \(\chi \sim \nu\).
 
 对于液体, 如果声吸收问题的上述提法有意义, 则吸收系数小的条件总能得到满足. 只有当黏性力与物质受压缩时产生的压力相当时, (波长距离上的) 声吸收才会变大. 但在这样的条件下, 纳维-斯托克斯方程 (其中两种黏度与频率无关) 本身已经不再成立, 此时会因为内摩擦过程而产生显著的声色散\footnote{声音能够被强烈吸收并且可以用通常方法来研究的一种特殊情况是：气体由于一些外因而具有异常大的热导率（与黏度相比）。例如，极高温度下的辐射传热就会导致这样的情况（见本节习题3）。}.
 
 当存在声吸收时, 波数与频率的关系显然可以写为
 \begin{equation*}\archiveformula{k = \frac{\omega}{c} + \mathrm{i} a \omega^{2}}\tag{79.8}\label{eq:79.8}\end{equation*}
-
 (a 是 \eqref{eq:79.6} 中的系数). 由此容易看出, 要想考虑声吸收效应, 应当如何修正声波 (行波) 方程. 我们指出, 以压强为例, 当不存在声吸收时, 对 \(p' = p'(x - ct)\) 可以写出以下形式的微分方程:
 \begin{equation*}\archiveformula{\frac{\partial p^{\prime}}{\partial x} = - \frac{1}{c} \frac{\partial p^{\prime}}{\partial t},}\end{equation*}
 而解为函数 \(\mathrm{e}^{\mathrm{i}(kx - \omega t)}\) 且 \(k\) 由\eqref{eq:79.8}确定的那个方程显然应当写为以下形式：
 \begin{equation*}\archiveformula{\frac{\partial p^{\prime}}{\partial x} = - \frac{1}{c} \frac{\partial p^{\prime}}{\partial t} + a \frac{\partial^{2} p^{\prime}}{\partial t^{2}}.}\tag{79.9}\label{eq:79.9}\end{equation*}
-
 如果引入变量 \(\tau = t - x / c\) 来代换 \(t\), 这个方程就变为
 \begin{equation*}\archiveformula{\frac{\partial p^{\prime}}{\partial x} = a \frac{\partial^{2} p^{\prime}}{\partial \tau^{2}},}\end{equation*}
 即一维热传导方程类型的方程. 该方程的通解可以写为 (见 \hyperref[sec:51]{\S~51})
 \begin{equation*}\archiveformula{p^{\prime} (x, \tau) = \frac{1}{2 \sqrt{\pi a x}} \int p_{0}^{\prime} (\tau^{\prime}) \exp \left[ - \frac{(\tau^{\prime} - \tau)^{2}}{4 a x} \right] \mathrm{d} \tau^{\prime},}\tag{79.10}\label{eq:79.10}\end{equation*}
 其中 \(p_0'(\tau) = p'(0, \tau)\). 如果声波是在有限时间间隔内发出的, 则在距离声源足够远的地方, 此表达式变为
 \begin{equation*}\archiveformula{p^{\prime} (x, \tau) = \frac{1}{2 \sqrt{\pi a x}} \exp \left(- \frac{\tau^{2}}{4 a x}\right) \int p_{0}^{\prime} (\tau^{\prime}) \mathrm{d} \tau^{\prime}.}\tag{79.11}\label{eq:79.11}\end{equation*}
-
 % Source PDF p. 360
 换言之, 远处的波形由高斯曲线给出. 波的宽度的量级为 \((ax)^{1/2}\), 即宽度按正比于波所通过的距离的平方根的规律增大, 而波的振幅则像 \(x^{-1/2}\) 那样减小. 由此容易断定, 波的总能量也按照 \(x^{-1/2}\) 的规律减小.
 
@@ -98,4 +78,4 @@
 
 当声波被固壁反射时, 必定发生强烈的吸收. 此现象的原因如下 (K.F. 赫茨菲尔德, 1938; B.II. 康斯坦丁诺夫, 1939).
 
-在声波中, 温度也像密度和压强那样在其平均值附近作周期性振动. 因此, 在固壁附近, 即使流体的平均温度等于壁面温度, 在流体与壁面之间也存在周期性变化的温差. 与此同时, 固壁的温度应当等于紧贴固壁的流体的温度. 于是, 在紧贴固壁的流体薄层内就会形成很大的温度梯度, 温度会从它在声波中的值迅速变为固壁的温度值. 很大的温度梯度会通过热传导引起很强的能量耗散. 按照类似的理由, 当声波斜射至固壁时, 流体的黏性也会引起强吸收. 这时, 声波中的流体速度 (指向声波的传播方向) 具有与壁面相切的非零分量. 但是, 壁面上的流体应当完全 “黏附” 于壁面, 所以在壁面附近的流体薄层内就会产生很大的切向速度梯度①, 这样就会出现由黏性引起的很强的能量耗散 (见习题 1).
+在声波中, 温度也像密度和压强那样在其平均值附近作周期性振动. 因此, 在固壁附近, 即使流体的平均温度等于壁面温度, 在流体与壁面之间也存在周期性变化的温差. 与此同时, 固壁的温度应当等于紧贴固壁的流体的温度. 于是, 在紧贴固壁的流体薄层内就会形成很大的温度梯度, 温度会从它在声波中的值迅速变为固壁的温度值. 很大的温度梯度会通过热传导引起很强的能量耗散. 按照类似的理由, 当声波斜射至固壁时, 流体的黏性也会引起强吸收. 这时, 声波中的流体速度 (指向声波的传播方向) 具有与壁面相切的非零分量. 但是, 壁面上的流体应当完全 “黏附” 于壁面, 所以在壁面附近的流体薄层内就会产生很大的切向速度梯度\footnote{至于法向速度分量, 则无论流体有无黏性, 边界条件都要求在壁面上该分量为零.}, 这样就会出现由黏性引起的很强的能量耗散 (见习题 1).

@@ -16,7 +16,6 @@
 
 现在我们来求一个矢量围绕任何无限小的闭合回路平行移动时所生变化的普遍公式. 这个变化 \(\Delta A_{k}\) 显然可以写成 \(\oint \delta A_{k}\) 的形式, 此处的积分是沿着一给定回路而取的. 用表达式 \eqref{eq:85.5} 代替 \(\delta A_{k}\), 我们就有
 \begin{equation*}\archiveformula{\Delta A_{k} = \oint \Gamma_{k l}^{i} A_{i} \mathrm{d} x^{l};}\tag{91.1}\label{eq:91.1}\end{equation*}
-
 被积函数中的矢量 \(A_{i}\) 在沿回路移动时是变化的.
 
 为了对这个积分作进一步的变换，有必要指出以下内容。在回路内的各个点上矢量 \(A_{i}\) 的值并不是唯一的，它们依赖于我们到达该点所经过的路径。但是根据后面得到的结果，我们将看到这个非唯一性与二阶小量有关。因此准确到该变换足够的一阶精度，可以将无限小回路内的点上的矢量 \(A_{i}\) 的分量看做是由回路上的矢量值自身所唯一决定的，其关系式是 \(\delta A_{i} = \Gamma_{il}^{n}A_{n}\mathrm{d}x^{l}\) ，也就是说，由以下导数关系决定：
@@ -24,24 +23,20 @@
 
 现在对积分\eqref{eq:91.1}使用斯托克斯定理\eqref{eq:6.19}，并考虑到所研究的回路包围的表面的面积是无限小量 \(\Delta f^{lm}\) ，我们得到
 \begin{equation*}\archiveformula{\begin{array}{l} \Delta A_{k} = \frac{1}{2} \left[ \frac{\partial(\Gamma_{k m}^{i} A_{i})}{\partial x^{l}} - \frac{\partial(\Gamma_{k l}^{i} A_{i})}{\partial x^{m}} \right] \Delta f^{l m} = \\ = \frac{1}{2} \left[ \frac{\partial \Gamma_{k m}^{i}}{\partial x^{l}} A_{i} - \frac{\partial \Gamma_{k l}^{i}}{\partial x^{m}} A_{i} + \Gamma_{k m}^{i} \frac{\partial A_{i}}{\partial x^{l}} - \Gamma_{k l}^{i} \frac{\partial A_{i}}{\partial x^{m}} \right] \Delta f^{l m}. \end{array}}\end{equation*}
-
 将从\eqref{eq:91.2}式求出的导数代入上式，最终求得：
 \begin{equation*}\archiveformula{\Delta A_{k} = \frac{1}{2} R^{i}_{k l m} A_{i} \Delta f^{l m},}\tag{91.3}\label{eq:91.3}\end{equation*}
 % Source PDF p. 303
-式中， \(R^{i}_{klm}\) 是一个四阶张量：
+式中， \(R^{i}_{klm}\) 是一个四阶张量\termEN{tensor of the fourth rank}：
 \begin{equation*}\archiveformula{R_{k l m}^{i} = \frac{\partial \Gamma_{k m}^{i}}{\partial x^{l}} - \frac{\partial \Gamma_{k l}^{i}}{\partial x^{m}} + \Gamma_{n l}^{i} \Gamma_{k m}^{n} - \Gamma_{n m}^{i} \Gamma_{k l}^{n}.}\tag{91.4}\label{eq:91.4}\end{equation*}
-
-\eqref{eq:91.3} 式的左边的 \(\Delta A_{k}\) 是在同一点的矢量值之差，是一个矢量，由此可见， \(R^{i}_{klm}\) 是一个张量。张量 \(R^{i}_{klm}\) 称为曲率张量，或称为黎曼张量。
+\eqref{eq:91.3} 式的左边的 \(\Delta A_{k}\) 是在同一点的矢量值之差，是一个矢量，由此可见， \(R^{i}_{klm}\) 是一个张量。张量 \(R^{i}_{klm}\) 称为曲率张量\termEN{curvature tensor}，或称为黎曼张量。
 
 逆变矢量 \(A^k\) 的类似公式是容易求得的。为此，我们注意到，既然在平行移动时标量不改变，因此 \(\Delta(A^k B_k) = 0\) ，此处的 \(B_k\) 是某一协变矢量。利用\eqref{eq:91.3}，我们有
 \begin{equation*}\archiveformula{\begin{array}{r l} & {\Delta (A^{k} B_{k}) = A^{k} \Delta B_{k} + B_{k} \Delta A^{k} = \frac{1}{2} A^{k} B_{i} R^{i}_{k l m} \Delta f^{l m} + B_{k} \Delta A^{k} =} \\ & {\qquad = B_{k} \left(\Delta A^{k} + \frac{1}{2} A^{i} R^{k}_{i l m} \Delta f^{l m}\right) = 0,} \end{array}}\end{equation*}
-
 因为矢量 \(B_{k}\) 是任意的，所以
 \begin{equation*}\archiveformula{\Delta A^{k} = - \frac{1}{2} R_{i l m}^{k} A^{i} \Delta f^{l m}.}\tag{91.5}\label{eq:91.5}\end{equation*}
 
 假如我们将矢量 \(A_{i}\) 对 \(x^{k}\) 和 \(x^{l}\) 进行两次协变微分，那么，一般来说，与普通微分的情况不同，所得结果会与微分的次序有关。结果证明， \(A_{i;k;l} - A_{i;l;k}\) 这个差将为我们上面所介绍的同一张量所决定。就是说，我们有公式
 \begin{equation*}\archiveformula{A_{i; k; l} - A_{i; l; k} = A_{m} R^{m}_{i k l},}\tag{91.6}\label{eq:91.6}\end{equation*}
-
 在局域测地坐标系里直接计算就可以验证这个公式. 同理, 对于逆变矢量\footnote{公式\eqref{eq:91.7}可以从\eqref{eq:91.6}通过升高指标 \(i\) 和使用张量 \(R_{iklm}\) 的对称性（\hyperref[sec:92]{\S~92}）直接得到.},
 \begin{equation*}\archiveformula{A^{i}_{; k; l} - A^{i}_{; l; k} = - A^{m} R^{i}_{m k l}.}\tag{91.7}\label{eq:91.7}\end{equation*}
 

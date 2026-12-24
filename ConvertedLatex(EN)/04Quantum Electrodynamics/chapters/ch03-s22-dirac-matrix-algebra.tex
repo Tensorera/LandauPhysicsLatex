@@ -1,7 +1,7 @@
 \setcounter{section}{21}\section{Algebra of Dirac matrices}\label{sec:22}
 
 % Source PDF p. 94
-In calculations using Dirac's equation, the matrices \(\gamma\) occur repeatedly without reference to their specific form in any particular representation. The rules of operation with these matrices are entirely given by the commutation relations
+In calculations using Dirac's equation, the matrices \(\gamma\) occur repeatedly without reference to their specific form in any particular representation. The rules of operation with these matrices are entirely given by the anticommutation relations
 \begin{equation*}\archiveformula{\gamma^{\mu} \gamma^{\nu} + \gamma^{\nu} \gamma^{\mu} = 2 g^{\mu \nu} (\mu , \nu = 0, 1, 2, 3),}\tag{22.1}\label{eq:22.1}\end{equation*}
 which determine all their general properties.
 
@@ -10,13 +10,10 @@ In this section we shall give various formulae and rules of the algebra of these
 
 The “scalar product” of the matrices \(\gamma\) with themselves is \(g_{\mu\nu}\gamma^{\mu}\gamma^{\nu}=4\). For brevity we use the notation \(\gamma_{\mu}=g_{\mu\nu}\gamma^{\nu}\) by analogy with the covariant components of 4-vectors. Then
 \begin{equation*}\archiveformula{\gamma_{\mu} \gamma^{\mu} = 4.}\tag{22.2}\label{eq:22.2}\end{equation*}
-
 If the matrices \(\gamma_{\mu}\) and \(\gamma^{\mu}\) are separated by one or more factors \(\gamma\), then they can be brought to adjoining positions by one or more interchanges using the rule \eqref{eq:22.1}, and the summation over \(\mu\) is then carried out by means of \eqref{eq:22.2}. This yields the formulae
 \begin{equation*}\archiveformula{\left. \begin{array}{c} \gamma_{\mu} \gamma^{\nu} \gamma^{\mu} = - 2 \gamma^{\nu}, \\ \gamma_{\mu} \gamma^{\lambda} \gamma^{\nu} \gamma^{\mu} = 4 g^{\lambda \nu}, \\ \gamma_{\mu} \gamma^{\lambda} \gamma^{\nu} \gamma^{\rho} \gamma^{\mu} = - 2 \gamma^{\rho} \gamma^{\nu} \gamma^{\lambda}, \\ \gamma_{\mu} \gamma^{\lambda} \gamma^{\nu} \gamma^{\rho} \gamma^{\sigma} \gamma^{\mu} = 2 (\gamma^{\sigma} \gamma^{\lambda} \gamma^{\nu} \gamma^{\rho} + \gamma^{\rho} \gamma^{\nu} \gamma^{\lambda} \gamma^{\sigma}). \end{array} \right\}}\tag{22.3}\label{eq:22.3}\end{equation*}
-
 The factors \(\gamma^{\mu}\), etc., usually appear in combination with various 4-vectors as “scalar products” with the latter,\footnote{In this edition, no special notation is used for such products. Letters with circumflexes or with strokes through them are often found with this meaning in the literature.}
 \begin{equation*}\archiveformula{\gamma a \equiv \gamma^{\mu} a_{\mu}.}\tag{22.4}\label{eq:22.4}\end{equation*}
-
 For such products, formulae \eqref{eq:22.1} become
 \begin{equation*}\archiveformula{\left. \begin{array}{c} (a \gamma) (b \gamma) + (b \gamma) (a \gamma) = 2 (a b), \\ (a \gamma) (a \gamma) = a^{2}, \end{array} \right\}}\tag{22.5}\label{eq:22.5}\end{equation*}
 and formulae \eqref{eq:22.3} become
@@ -24,21 +21,18 @@ and formulae \eqref{eq:22.3} become
 
 A frequent operation is taking the trace of the product of a number of matrices \(\gamma\). Let us consider the quantities
 \begin{equation*}\archiveformula{T^{\mu_{1} \mu_{2} \dots \mu_{n}} \equiv \frac{1}{4} \operatorname{tr} \left(\gamma^{\mu_{1}} \gamma^{\mu_{2}} \dots \gamma^{\mu_{n}}\right).}\tag{22.7}\label{eq:22.7}\end{equation*}
-
 On account of a familiar property of the trace of a product of matrices, this tensor is symmetrical with respect to cyclic permutations of the indices \(\mu_{1}, \mu_{2}, \ldots, \mu_{n}\).
 
 % Source PDF p. 96
 Since the matrices \(\gamma\) have the same form in any frame of reference, the quantities \(T\) are also independent of this frame, and they therefore form a tensor which can be expressed entirely in terms of the metric tensor \(g_{\mu \nu}\), which has this property.
 
-From the tensor \(g_{\mu\nu}\) of rank two, however, only tensors of even rank can be constructed. Hence it follows immediately that the trace of the product of any odd number of factors \(\gamma\) is zero. In particular, the trace of each \(\gamma\) is zero:†
+From the tensor \(g_{\mu\nu}\) of rank two, however, only tensors of even rank can be constructed. Hence it follows immediately that the trace of the product of any odd number of factors \(\gamma\) is zero. In particular, the trace of each \(\gamma\) is zero\footnote{The trace is invariant under \(\gamma\mapsto U\gamma U^{-1}\). In the spinor representation the vanishing trace follows directly from \eqref{eq:21.3}.}:
 \begin{equation*}\archiveformula{\operatorname{tr} \gamma^{\mu} = 0.}\tag{22.8}\label{eq:22.8}\end{equation*}
 
-The trace of a unit four-rowed matrix (which is implied on the right-hand side of the commutation rule \eqref{eq:22.1}) is 4. Thus, if we take the trace of both sides of \eqref{eq:22.1}, we find
+The trace of a unit four-rowed matrix (which is implied on the right-hand side of the anticommutation rule \eqref{eq:22.1}) is 4. Thus, if we take the trace of both sides of \eqref{eq:22.1}, we find
 \begin{equation*}\archiveformula{T^{\mu \nu} = g^{\mu \nu}.}\tag{22.9}\label{eq:22.9}\end{equation*}
-
 The trace of the four-matrix product is
 \begin{equation*}\archiveformula{T^{\lambda \mu \nu \rho} = g^{\lambda \mu} g^{\nu \rho} - g^{\lambda \nu} g^{\mu \rho} + g^{\lambda \rho} g^{\mu \nu}.}\tag{22.10}\label{eq:22.10}\end{equation*}
-
 This formula may be derived, for instance, by “pulling” the factor \(\gamma^{\lambda}\) in tr \(\gamma^{\lambda}\gamma^{\mu}\gamma^{\nu}\gamma^{\rho}\) to the right by means of the relation \eqref{eq:22.1}; after each interchange one of the terms in \eqref{eq:22.10} appears:
 \begin{equation*}\archiveformula{\begin{array}{r l} T^{\lambda \mu \nu \rho} & = 2 g^{\lambda \mu} T^{\nu \rho} - T^{\mu \lambda \nu \rho} \\ & = 2 g^{\lambda \mu} g^{\nu \rho} - T^{\mu \lambda \nu \rho} \end{array}}\end{equation*}
 and so on. After all the interchanges there remains on the right \(-T^{\mu\nu\rho\lambda} = -T^{\lambda\mu\nu\rho}\), which we take to the left-hand side. The trace of a product of six \(\gamma\) can similarly be reduced to the traces of four-factor products, and so on. For instance,
@@ -50,23 +44,25 @@ All the traces \(T^{\lambda\mu,\cdots}\) are real, and they are non-zero only if
 As already mentioned, the factors \(\gamma\) usually appear as “scalar” products with various 4-vectors. In such cases, formulae \eqref{eq:22.9} and \eqref{eq:22.10}, for example, become
 \begin{equation*}\archiveformula{\left. \begin{array}{c} \frac{1}{4} \operatorname{tr} (a \gamma) (b \gamma) = a b, \\ \frac{1}{4} \operatorname{tr} (a \gamma) (b \gamma) (c \gamma) (d \gamma) = (a b) (c d) - (a c) (b d) + (a d) (b c). \end{array} \right\}}\tag{22.13}\label{eq:22.13}\end{equation*}
 
-† The trace of a matrix is invariant under the transformations \(\gamma = U\gamma U^{-1}\). Thus the result \eqref{eq:22.8} is also evident from the expressions \eqref{eq:21.3} for the matrices.
+% The trace footnote follows the vanishing trace statement.
 
 % Source PDF p. 97
 The product \(\gamma^0\gamma^1\gamma^2\gamma^3\) is of particular importance. There is a special notation for it which is customarily used:
 \begin{equation*}\archiveformula{\gamma^{5} = - i \gamma^{0} \gamma^{1} \gamma^{2} \gamma^{3}.}\tag{22.14}\label{eq:22.14}\end{equation*}
-
 It is easily seen that
 \begin{equation*}\archiveformula{\gamma^{5} \gamma^{\mu} + \gamma^{\mu} \gamma^{5} = 0, \quad (\gamma^{5})^{2} = 1,}\tag{22.15}\label{eq:22.15}\end{equation*}
 i.e. the matrix \(\gamma^5\) anticommutes with all the \(\gamma^\mu\). For the matrices \(\alpha\) and \(\beta\), the rules are
 \begin{equation*}\archiveformula{\alpha \gamma^{5} - \gamma^{5} \alpha = 0, \quad \beta \gamma^{5} + \gamma^{5} \beta = 0;}\tag{22.16}\label{eq:22.16}\end{equation*}
-the commutability with \(\alpha\) follows because \(\alpha = \gamma^{0}\gamma\) is a product of two matrices \(\gamma^{\mu}\). The matrix \(\gamma^{5}\) is Hermitian, since
+the commutability with \(\alpha\) follows because \(\alpha = \gamma^{0}\gamma\) is a product of two matrices \(\gamma^{\mu}\).
+
+The matrix \(\gamma^{5}\) is Hermitian, since
 \begin{equation*}\archiveformula{\gamma^{5 +} = i \gamma^{3 +} \gamma^{2 +} \gamma^{1 +} \gamma^{0 +} = - i \gamma^{3} \gamma^{2} \gamma^{1} \gamma^{0},}\end{equation*}
 and hence
 \begin{equation*}\archiveformula{\gamma^{5 +} = \gamma^{5},}\tag{22.17}\label{eq:22.17}\end{equation*}
-because the sequence 3210 is changed to 0123 by an even number of transpositions. The form of this matrix in two particular representations is:
-\begin{equation*}\archiveformula{\left. \begin{array}{c} \text{ spinor } \quad \gamma^{5} = \left( \begin{array}{c c} - 1 & 0 \\ 0 & 1 \end{array} \right), \\ \text{ standard } \quad \gamma^{5} = \left( \begin{array}{c c} 0 & - 1 \\ - 1 & 0 \end{array} \right). \end{array} \right\}}\tag{22.18}\label{eq:22.18}\end{equation*}
+because the sequence 3210 is changed to 0123 by an even number of transpositions.
 
+The form of this matrix in two particular representations is:
+\begin{equation*}\archiveformula{\left. \begin{array}{c} \text{ spinor } \quad \gamma^{5} = \left( \begin{array}{c c} - 1 & 0 \\ 0 & 1 \end{array} \right), \\ \text{ standard } \quad \gamma^{5} = \left( \begin{array}{c c} 0 & - 1 \\ - 1 & 0 \end{array} \right). \end{array} \right\}}\tag{22.18}\label{eq:22.18}\end{equation*}
 The trace of the matrix \(\gamma^{5}\) is zero:
 \begin{equation*}\archiveformula{\operatorname{tr} \gamma^{5} = 0,}\tag{22.19}\label{eq:22.19}\end{equation*}
 as can be seen directly from \eqref{eq:22.18}. The traces of the products \(\gamma^{5}\gamma^{\mu}\gamma^{\nu}\) are also zero. For the products of \(\gamma^{5}\) with four factors \(\gamma^{\mu}\) we have
@@ -78,5 +74,5 @@ which is valid for mutually normal 4-vectors \(a, b, c\):
 \begin{equation*}\archiveformula{a b = a c = b c = 0.}\end{equation*}
 
 % Source PDF p. 98
-In some cases (for problems involving non-relativistic particles), it may be necessary to calculate the traces of products which involve \(\gamma^{0}\) and the three-dimensional “vector” \(\gamma\) separately. The only non-zero traces are those of products containing even numbers of factors \(\gamma^{0}\) and \(\gamma\). All the factors \(\gamma^{0}\) become unity, and the traces of products with two and four factors \(\gamma\) are respectively
+In some cases (for problems involving non-relativistic particles), it may be necessary to calculate the traces of products which involve \(\gamma^{0}\) and the three-dimensional “vector” \(\gamma\) separately. The only non-zero traces are those of products containing even numbers of factors \(\gamma^{0}\) and \(\gamma\). After moving the \(\gamma^0\) factors together, each pair gives the identity. Each interchange with a spatial factor contributes a minus sign. The traces of products with two and four factors \(\gamma\) are respectively
 \begin{equation*}\archiveformula{\left. \begin{array}{c} \frac{1}{4} \operatorname{tr} (\mathbf{a} \cdot \boldsymbol{\gamma}) (\mathbf{b} \cdot \boldsymbol{\gamma}) = - \mathbf{a} \cdot \mathbf{b}, \\ \frac{1}{4} \operatorname{tr} (\mathbf{a} \cdot \boldsymbol{\gamma}) (\mathbf{b} \cdot \boldsymbol{\gamma}) (\mathbf{c} \cdot \boldsymbol{\gamma}) (\mathbf{d} \cdot \boldsymbol{\gamma}) = (\mathbf{a} \cdot \mathbf{b}) (\mathbf{c} \cdot \mathbf{d}) - (\mathbf{a} \cdot \mathbf{c}) (\mathbf{b} \cdot \mathbf{d}) + (\mathbf{a} \cdot \mathbf{d}) (\mathbf{b} \cdot \mathbf{c}). \end{array} \right\}}\tag{22.22}\label{eq:22.22}\end{equation*}

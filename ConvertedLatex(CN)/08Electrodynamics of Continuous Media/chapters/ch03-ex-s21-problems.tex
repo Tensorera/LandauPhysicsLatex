@@ -3,14 +3,14 @@
 % Source PDF p. 133
 1. 电势保持为 \(\varphi_{a}\) 的电极系统浸入导电介质内, 每一电极通过电流 \(J_{a}\), 试求 \(1\mathrm{s}\) 时间内介质中所放出的总焦耳热.
 
-\noindent \textbf{解：}所求的焦耳热 \(Q\) 由以下积分得出
+\textbf{解：}所求的焦耳热 \(Q\) 由以下积分得出
 \begin{equation*}\archiveformula{Q = \int \boldsymbol{j} \cdot \boldsymbol{E} \mathrm{d} V = - \int \boldsymbol{j} \cdot \nabla \varphi \mathrm{d} V = - \int \operatorname{div} (\varphi \boldsymbol{j}) \mathrm{d} V.}\end{equation*}
 式中积分对介质整个体积进行. 把这个积分变换成面积分, 并考虑到在介质外边界上, \(j_{n} = 0\), 而在电极的表面, \(\varphi =\) 常数 \(\equiv \varphi_{a}\). 结果我们得到
 \begin{equation*}\archiveformula{Q = \sum_{a} \varphi_{a} J_{a}.}\end{equation*}
 
 2. 设有电流 \(J\) 从导电球的一极流入, 从相对的另一极流出, 试确定导电球内的电势分布.
 
-\noindent \textbf{解:} 在极点 O 和 \(O'\) 附近 (\hyperref[fig:15]{图 15}), 电势分别应为
+\textbf{解:} 在极点 O 和 \(O'\) 附近 (\hyperref[fig:15]{图 15}), 电势分别应为
 \begin{equation*}\archiveformula{\varphi = \frac{J}{2 \pi \sigma R_{1}} \quad \text{\text{和}} \quad \varphi = - \frac{J}{2 \pi \sigma R_{2}},}\end{equation*}
 式中 \(R_{1}, R_{2}\) 是由观察点 \(P\) 至两极点的距离. 这些函数满足拉普拉斯方程, 对包围 \(O\) 和 \(O'\) 点的无限小半球作积分, 积分 \(-\sigma \int \nabla \varphi \cdot \mathrm{d}f\) 等于 \(\pm J\). 我们要寻求的球内任意点 \(P\) 处电势的形式为
 \begin{equation*}\archiveformula{\varphi = \frac{J}{2 \pi \sigma} \left\{\frac{1}{R_{1}} - \frac{1}{R_{2}} + \psi \right\},}\end{equation*}
@@ -22,26 +22,21 @@
 在球面上 \((r = a)\), 必须有 \(\partial \varphi / \partial r = 0\). 取微商后, 由此求得 \(\psi\) 的边界条件为:
 
 当 \(r = a\) 时： \(\frac{\partial\psi}{\partial r} = \frac{1}{2a}\left(\frac{1}{R_1} -\frac{1}{R_2}\right).\)
-
-如果 \(f(r, \theta)\) 是拉普拉斯方程的某一个解, 则函数 \(\int_{0}^{r} r^{-1} f(r,\allowbreak \theta) \mathrm{d}r\) 也是它的一个解①. 与上述边界条件比较, 容易得出, 满足它的解为
+如果 \(f(r, \theta)\) 是拉普拉斯方程的某一个解, 则函数 \(\int_{0}^{r} r^{-1} f(r,\allowbreak \theta) \mathrm{d}r\) 也是它的一个解\footnote{无论利用直接验算, 或者根据下列情况, 即拉普拉斯方程的任何只与变数 \(r\) 和 \(\theta\) 有关的解 \(f(r, \theta)\) 都可表示为以下形式:\begin{equation*}\archiveformula{f = \sum_{n} c_{n} r^{n} P_{n} (\cos \theta),}\end{equation*}其中 \(c_{n}\) 为常数, 而 \(P_{n}\) 为勒让德多项式, 都可以很容易地证明这一点.}. 与上述边界条件比较, 容易得出, 满足它的解为
 \begin{equation*}\archiveformula{\psi = \frac{1}{2} \int_{0}^{r} \left(\frac{1}{R_{1}} - \frac{1}{R_{2}}\right) \frac{\mathrm{d} r}{r}.}\end{equation*}
-
 代入 \(R_{1,2} = (a^2 + r^2 \mp 2ar\cos \theta)^{1/2}\), 并进行积分后, 最终我们得到
 \begin{equation*}\archiveformula{\varphi = \frac{J}{2 \pi \sigma} \left\{\frac{1}{R_{1}} - \frac{1}{R_{2}} + \frac{1}{2 a} \left(\operatorname{arsinh} \frac{a + r \cos \theta}{r \sin \theta} - \operatorname{arsinh} \frac{a - r \cos \theta}{r \sin \theta}\right) \right\}}\end{equation*}
-
 \((\varphi \text{ \text{是按} } r=0 \text{ \text{时} } \varphi=0 \text{ \text{计算的}}).\)
 
 3. 试证明导电介质内的电流分布对应于能量的极小耗散.
 
-\noindent \textbf{解：}这里所指的是在表示电荷守恒的附加条件 \(\operatorname{div} j = 0\) 下积分 \(\int j \cdot E \mathrm{d} V = \int \frac{j^2}{\sigma} \mathrm{d} V\) 的极小值. 将积分
+\textbf{解：}这里所指的是在表示电荷守恒的附加条件 \(\operatorname{div} j = 0\) 下积分 \(\int j \cdot E \mathrm{d} V = \int \frac{j^2}{\sigma} \mathrm{d} V\) 的极小值. 将积分
 \begin{equation*}\archiveformula{\int \left(\frac{\boldsymbol{j}^{2}}{\sigma} - 2 \varphi \operatorname{div} \boldsymbol{j}\right) \mathrm{d} V}\end{equation*}
 
-① 无论利用直接验算, 或者根据下列情况, 即拉普拉斯方程的任何只与变数 \(r\) 和 \(\theta\) 有关的解 \(f(r, \theta)\) 都可表示为以下形式:
-\begin{equation*}\archiveformula{f = \sum_{n} c_{n} r^{n} P_{n} (\cos \theta),}\end{equation*}
-其中 \(c_{n}\) 为常数, 而 \(P_{n}\) 为勒让德多项式, 都可以很容易地证明这一点.
-
+% 原注已归入引用处。
+% 原注已归入引用处。
+% 原注已归入引用处。
 % Source PDF p. 135
 (2\(φ\) 是拉格朗日不定乘子) 对 j 取变分并令变分等于零. 我们得到方程 \(j = -\sigma \nabla \varphi\), 或者
 \begin{equation*}\archiveformula{\mathrm{rot} \frac{\pmb {j}}{\sigma} = 0,}\end{equation*}
-
 这两个表达式分别与 \eqref{eq:21.2} 和 \eqref{eq:21.3} 式相同.

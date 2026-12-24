@@ -1,14 +1,12 @@
 \setcounter{section}{14}\section{The two-particle Green’s function}\label{sec:15}
 
 % Source PDF p. 66
-Other important concepts in the diagram technique are reached by considering the T product of four Heisenberg \(\psi\) operators, averaged with respect to the ground state:\footnote{We are again using the simplified notation in which the suffixes 1,2,... denote the 4-coordinates together with the spin index: \(X_{1}\alpha\), \(X_{2}\beta\),...; cf. the second footnote to \hyperref[sec:13]{\S~13}. The full notation is shown by}
+Other important concepts in the diagram technique are reached by considering the T product of four Heisenberg \(\psi\) operators, averaged with respect to the ground state:\footnote{We are again using the simplified notation in which the suffixes 1,2,... denote the 4-coordinates together with the spin index: \(X_{1}\alpha\), \(X_{2}\beta\),...; cf. the second footnote to \hyperref[sec:13]{\S~13}. The full notation is shown by \(K_{34,12} \equiv K_{\gamma \delta,\allowbreak \alpha \beta}(X_3,\allowbreak X_4; X_1,\allowbreak X_2)\).}
 \begin{equation*}\archiveformula{K_{34, 12} = \langle \mathrm{T} \hat{\Psi}_{3} \hat{\Psi}_{4} \hat{\Psi}_{1}^{+} \hat{\Psi}_{2}^{+} \rangle .}\tag{15.1}\label{eq:15.1}\end{equation*}
-
 This is called the two-particle Green's function (as distinct from the single-particle Green's function \eqref{eq:7.9}).
 
 To apply perturbation theory and set up the diagram technique, we must again change to \(\psi\) operators in the interaction representation. As with the function \(G\), this leads to the appearance of the factor \(\hat{S}\) in the T product:
 \begin{equation*}\archiveformula{K_{34, 12} = \frac{1}{\langle \hat{S} \rangle} \left\langle T \Psi_{03} \Psi_{04} \Psi_{01}^{+} \Psi_{02}^{+} \hat{S} \right\rangle .}\tag{15.2}\label{eq:15.2}\end{equation*}
-
 In the zero-order approximation (i.e. when \(\hat{S} = 1\) ) this expression becomes a sum of products of two contractions expressible in terms of \(G^{(0)}\) functions:
 \begin{equation*}\archiveformula{K_{34, 12}^{(0)} = G_{31}^{(0)} G_{42}^{(0)} - G_{32}^{(0)} G_{41}^{(0)}.}\tag{15.3}\label{eq:15.3}\end{equation*}
 
@@ -16,12 +14,9 @@ The subsequent discussion of the properties of the two-particle Green's function
 
 For a homogeneous system, \(K_{34,12}\) in fact depends only on three independent differences of the arguments, for example \(X_{3}-X_{2}\), \(X_{4}-X_{2}\), \(X_{1}-X_{2}\). In the momentum representation, this property has the consequence that the Fourier component with respect to all the variables \(X_{1}, \ldots, X_{4}\) contains a delta function:
 \begin{equation*}\archiveformula{\begin{array}{l} \int K_{34, 12} \exp \left\{i (P_{3} X_{3} + P_{4} X_{4} - P_{1} X_{1} - P_{2} X_{2}) \right\} d^{4} X_{1} \dots d^{4} X_{4} \\ = (2 \pi)^{4} \delta^{(4)} (P_{3} + P_{4} - P_{1} - P_{2}) K_{\gamma \delta , \alpha \beta} (P_{3}, P_{4}; P_{1}, P_{2}). \end{array}}\tag{15.4}\label{eq:15.4}\end{equation*}
-
 This is easily seen by noting that
 \begin{equation*}\archiveformula{\begin{array}{l} P_{3} X_{3} + P_{4} X_{4} - P_{1} X_{1} - P_{2} X_{2} \\ = P_{3} (X_{3} - X_{2}) + P_{4} (X_{4} - X_{2}) - P_{1} (X_{1} - X_{2}) - X_{2} (P_{1} + P_{2} - P_{3} - P_{4}), \end{array}}\end{equation*}
-
-\archivenote{\(K_{34,12} \equiv K_{\gamma \delta,\allowbreak \alpha \beta}(X_3,\allowbreak X_4; X_1,\allowbreak X_2)\).}
-
+% Full notation in the first note.
 % Source PDF p. 67
 and changing to integration over \(X_{3}-X_{4},\allowbreak X_{4}-X_{2},\allowbreak X_{1}-X_{2},\allowbreak X_{2}\). It may be noted in passing that the inverse Fourier transform may be written
 \begin{equation*}\archiveformula{\begin{array}{c} K_{34, 12} = \int K_{\gamma \delta , \alpha \beta} (P_{3}, P_{4}; P_{1}, P_{3} + P_{4} - P_{1}) \times \\ \times \exp \left\{- i [ P_{3} (X_{3} - X_{2}) + P_{4} (X_{4} - X_{2}) - P_{1} (X_{1} - X_{2}) ] \right\} \frac{d^{4} P_{1} d^{4} P_{3} d^{4} P_{4}}{(2 \pi)^{12}}. \end{array}}\tag{15.5}\label{eq:15.5}\end{equation*}
@@ -34,8 +29,7 @@ In the zero-order approximation, in agreement with \eqref{eq:15.3}, we have
 i.e. \(K\) reduces to a sum of two products of single-particle Green's functions.
 
 In higher approximations of perturbation theory, terms appear which amount to corrections to these single-particle functions, together with terms that do not form products of G functions. This part of the two-particle Green's function is of independent interest. To derive it, we put K in the form
-\begin{equation*}\archiveformula{\begin{array}{l} K_{\alpha_{2} \alpha_{4}, \alpha_{1} \alpha_{2}} (P_{3}, P_{4}; P_{1}, P_{2}) \\ = (2 \pi)^{4} [ \delta^{(4)} (P_{1} - P_{3}) G_{\alpha_{2} \alpha_{1}} (P_{1}) G_{\alpha_{4} \alpha_{3}} (P_{2}) - \\ - \delta^{(4)} (P_{1} - P_{4}) G_{\alpha_{2} \alpha_{4}} (P_{2}) G_{\alpha_{4} \alpha_{5}} (P_{1}) ] + \\ + G_{\alpha_{2} \beta_{3}} (P_{3}) G_{\alpha_{4} \beta_{4}} (P_{4}) i \Gamma_{\beta_{3} \beta_{4}, \beta_{1} \beta_{2}} (P_{3}, P_{4}; P_{1}, P_{2}) G_{\beta_{1} \alpha_{1}} (P_{1}) G_{\beta_{2} \alpha_{2}} (P_{2}). \end{array}}\tag{15.7}\label{eq:15.7}\end{equation*}
-
+\begin{equation*}\archiveformula{\begin{array}{l} K_{\alpha_{3} \alpha_{4}, \alpha_{1} \alpha_{2}} (P_{3}, P_{4}; P_{1}, P_{2}) = (2 \pi)^{4} [ \delta^{(4)} (P_{1} - P_{3}) G_{\alpha_{3} \alpha_{1}} (P_{1}) G_{\alpha_{4} \alpha_{2}} (P_{2}) \\ - \delta^{(4)} (P_{1} - P_{4}) G_{\alpha_{3} \alpha_{2}} (P_{2}) G_{\alpha_{4} \alpha_{1}} (P_{1}) ] \\ + G_{\alpha_{3} \beta_{3}} (P_{3}) G_{\alpha_{4} \beta_{4}} (P_{4}) \mathrm{i} \Gamma_{\beta_{3} \beta_{4}, \beta_{1} \beta_{2}} (P_{3}, P_{4}; P_{1}, P_{2}) G_{\beta_{1} \alpha_{1}} (P_{1}) G_{\beta_{2} \alpha_{2}} (P_{2}). \end{array}}\tag{15.7}\label{eq:15.7}\end{equation*}
 The function \(\Gamma\) thus defined is called a vertex function.
 
 According to the definition \eqref{eq:15.1}, a two-particle Green's function in the space-time representation is antisymmetric with respect to interchanges of arguments (together with the spin suffixes) in the first or second pair: 1 and 2, or 3 and 4. Hence we have the analogous symmetry property for the Green's function and the vertex function in the momentum representation:
@@ -44,7 +38,7 @@ According to the definition \eqref{eq:15.1}, a two-particle Green's function in 
 The reason for separating the four \(G\) factors in the definition of \(\Gamma\) (the last term in \eqref{eq:15.7}) becomes clear if we trace back the nature of the diagrams that arise when the expression \eqref{eq:15.2} for the two-particle Green's function is expanded. The analysis below again assumes a pair interaction between particles.
 
 In the zero-order approximation, the function K is assigned diagrams
-\begin{equation*}\archiveformula{\begin{array}{l l} P_{3} = P_{1} & P_{4} = P_{1} \\ \longleftarrow & \longleftarrow \\ P_{4} = P_{2} & P_{3} = P_{2} \end{array}}\end{equation*}
+\begin{equation*}\archiveformula{\begin{array}{l l} P_{3} = P_{1} & P_{4} = P_{1} \\ \longleftarrow & \longleftarrow \\[-.5em] \longleftarrow & \longleftarrow \\ P_{4} = P_{2} & P_{3} = P_{2} \end{array}}\end{equation*}
 % Source PDF p. 68
 corresponding to the terms in \eqref{eq:15.6}. In first-order perturbation theory, diagrams appear of the types\footnote{As for the single-particle Green's function, the factor \(\langle\hat{S}\rangle^{-1}\) in the definition \eqref{eq:15.2} leads to the vanishing of diagrams that contain detached closed loops of continuous lines.}
 
@@ -52,54 +46,49 @@ corresponding to the terms in \eqref{eq:15.6}. In first-order perturbation theor
 
 representing corrections to each of the factors in \eqref{eq:15.6}. There also appear diagrams that do not separate into two parts:
 
-\archiveimage{0.714}{p0068-1134.jpg}
+\begin{equation*}\archiveformula{\vcenter{\hbox{\includegraphics[width=0.714\linewidth]{p0068-1134.jpg}}}}\tag{15.9}\label{eq:15.9}\end{equation*}
 
-(15.9)
-
-The four arrows \(P_{1}, \ldots, P_{4}\) correspond to the four G factors in the last term in \eqref{eq:15.7}, and the internal part of the diagrams determines (in first order) the vertex function, the circle on the left of the diagram equation (15.9). Writing these diagrams in analytical form, we have
+% Number attached to diagram 15.9
+\noindent The four arrows \(P_{1}, \ldots, P_{4}\) correspond to the four G factors in the last term in \eqref{eq:15.7}, and the internal part of the diagrams determines (in first order) the vertex function, the circle on the left of the diagram equation (15.9). Writing these diagrams in analytical form, we have
 \begin{equation*}\archiveformula{\Gamma_{\gamma \delta , \alpha \beta}^{(1)} (P_{3}, P_{4}; P_{1}, P_{2}) = - \delta_{\alpha \gamma} \delta_{\beta \delta} U (P_{1} - P_{3}) + \delta_{\alpha \delta} \delta_{\beta \gamma} U (P_{1} - P_{4}).}\end{equation*}
 
 The diagrams of higher orders contain corrections of three types: (1) further corrections to two unconnected continuous lines, (2) corrections of self-energy type to external lines in the diagrams (15.9), (3) corrections forming a figure that replaces the broken line in the diagrams (15.9); the sum of all possible such figures gives the exact vertex function \(i\Gamma\). In the graphical representation of the two-particle Green's function by a sum of skeleton diagrams,
 
-\archiveimage{0.532}{p0068-1139.jpg}
+\begin{equation*}\archiveformula{\vcenter{\hbox{\includegraphics[width=0.532\linewidth]{p0068-1139.jpg}}}}\tag{15.10}\label{eq:15.10}\end{equation*}
 
-(15.10)
-the thick lines represent exact \(G\) functions, and the circle conventionally represents the vertex function.
+% Number attached to diagram 15.10
+\noindent the thick lines represent exact \(G\) functions, and the circle conventionally represents the vertex function.
 
 The calculation of the vertex function in various orders of perturbation theory must be made by means of the diagram technique rules formulated in \hyperref[sec:13]{\S~13}, and diagrams with four external lines are to be considered (rather than those with two as in the calculation of \(G\) ). Rule (3), which gives the sign of the whole diagram, is to be supplemented by the following point; if external lines
-
 % Source PDF p. 69
 1 and 4, and 2 and 3, are joined by sequences of continuous lines (instead of 1 and 3, and 2 and 4), the sign of the diagram is reversed.
 
 As an example, the following are all the diagrams that determine the vertex function in second-order perturbation theory:
 
-\archiveimage{0.220}{p0069-1150.jpg}
+\begin{equation*}\archiveformula{\begin{array}{ccc}\vcenter{\hbox{\includegraphics[width=0.220\linewidth]{p0069-1150.jpg}}}&\vcenter{\hbox{\includegraphics[width=0.190\linewidth]{p0069-1151.jpg}}}&\vcenter{\hbox{\includegraphics[width=0.211\linewidth]{p0069-1152.jpg}}}\\ &\text{(a)}&\\\vcenter{\hbox{\includegraphics[width=0.190\linewidth]{p0069-1153.jpg}}}&\vcenter{\hbox{\includegraphics[width=0.225\linewidth]{p0069-1154.jpg}}}&\vcenter{\hbox{\includegraphics[width=0.292\linewidth]{p0069-1156.jpg}}}\end{array}}\tag{15.11}\label{eq:15.11}\end{equation*}
 
-\archiveimage{0.190}{p0069-1151.jpg}\archivecaption{(a)}
+% Part of diagram (15.11), previous line 70
 
-\archiveimage{0.211}{p0069-1152.jpg}
+% Part of diagram (15.11), previous line 72
 
-\archiveimage{0.190}{p0069-1153.jpg}
+% Part of diagram (15.11), previous line 74
 
-\archiveimage{0.225}{p0069-1154.jpg}
+% Part of diagram (15.11), previous line 76
 
-(15.11)
+% Part of diagram (15.11), previous line 78
 
-\archiveimage{0.292}{p0069-1156.jpg}
+% Part of diagram (15.11), previous line 80
 
-The self-energy function \(\Sigma\) and the vertex function \(\Gamma\) are not independent; they are related by a certain integral equation called Dyson's equation. \(^{+}\)
+The self-energy function \(\Sigma\) and the vertex function \(\Gamma\) are not independent; they are related by a certain integral equation called Dyson's equation.\footnote{It is analogous to Dyson's equation in quantum electrodynamics (see RQT, §104).}
 
 To derive this, we use equation \eqref{eq:9.5}, which is valid (as mentioned in \hyperref[sec:9]{\S~9}) even when the interaction of the particles is taken into account. There is a difference from the derivation in \hyperref[sec:9]{\S~9}, however, in that the \(\psi\) operator now satisfies equation \eqref{eq:7.8}. Omitting in the latter the term containing the external field, and substituting from it the derivative \(\partial^{\hat{Y}} / \partial t_{1}\) in \eqref{eq:9.5}, we obtain
-\begin{equation*}\archiveformula{\begin{array}{r l} & {\left(i \frac{\partial}{\partial t_{1}} + \frac{\triangle_{1}}{2 m} + \mu\right) G_{\alpha \beta} (X_{1} - X_{2}) - \delta_{\alpha \beta} \delta^{(4)} (X_{1} - X_{2})} \\ & {\quad = - i \int \langle T \hat{\Psi}_{\gamma}^{+} (X_{3}) U (X_{1} - X_{2}) \hat{\Psi}_{\gamma} (X_{3}) d^{4} X_{3}. \hat{\Psi}_{\alpha} (X_{1}) \hat{\Psi}_{\beta}^{+} (X_{2}) \rangle} \\ & {\quad = - i \int K_{\gamma z, \gamma \beta} (X_{3}, X_{1}; X_{3}, X_{2}) U_{13} d^{4} X_{3}.} \end{array}}\tag{15.12}\label{eq:15.12}\end{equation*}
-
+\begin{equation*}\archiveformula{\begin{array}{r l} & {\left(i \frac{\partial}{\partial t_{1}} + \frac{\triangle_{1}}{2 m} + \mu\right) G_{\alpha \beta} (X_{1} - X_{2}) - \delta_{\alpha \beta} \delta^{(4)} (X_{1} - X_{2})} \\ & {\quad = - i \int \langle T \hat{\Psi}_{\gamma}^{+} (X_{3}) U (X_{1} - X_{3}) \hat{\Psi}_{\gamma} (X_{3}) \hat{\Psi}_{\alpha} (X_{1}) \hat{\Psi}_{\beta}^{+} (X_{2}) \rangle\, d^4 X_3} \\ & {\quad = - i \int K_{\gamma \alpha, \gamma \beta} (X_{3}, X_{1}; X_{3}, X_{2}) U_{13} d^{4} X_{3}.} \end{array}}\tag{15.12}\label{eq:15.12}\end{equation*}
 This equation solves the problem in principle, since \(K\) is expressed in terms of \(I'\) by \eqref{eq:15.7}. We have only to change to the momentum representation. To do so, we multiply \eqref{eq:15.12} by \(\exp [iP(X_1 - X_2)]\) and integrate over \(d^4 (X_1 - X_2)\), taking \(K_{31,32}\) in the form \eqref{eq:15.5} and \(U_{13}\) in the form \eqref{eq:13.9}. Then the integration with respect to 4-coordinates gives delta functions, which are removed by the integration with respect to 4-momenta. The result is
-\begin{equation*}\archiveformula{\begin{array}{l} \left[ G^{(0) - 1} (P) G (P) - 1 \right] \delta_{\alpha \beta} \\ = - i \int K_{\gamma z, \gamma \beta} (P_{3}, P_{4}; P_{3} + P_{4} - P, P) U (P - P_{4}) \frac{d^{4} P_{3} d^{4} P_{4}}{(2 \pi)^{8}}, \end{array}}\tag{15.13}\label{eq:15.13}\end{equation*}
+\begin{equation*}\archiveformula{\begin{array}{l} \left[ G^{(0) - 1} (P) G (P) - 1 \right] \delta_{\alpha \beta} \\ = - i \int K_{\gamma \alpha, \gamma \beta} (P_{3}, P_{4}; P_{3} + P_{4} - P, P) U (P - P_{4}) \frac{d^{4} P_{3} d^{4} P_{4}}{(2 \pi)^{8}}, \end{array}}\tag{15.13}\label{eq:15.13}\end{equation*}
 with \(G^{(0)}(P)\) from \eqref{eq:9.7}.
-
-\archivenote{\(^{+}\) It is analogous to Dyson's equation in quantum electrodynamics (see RQT, §104).}
+% Note attached at its original reference.
 
 % Source PDF p. 70
 It now remains to express \(K\) in terms of \(\Gamma\). Substituting \eqref{eq:15.7} in \eqref{eq:15.13}, we finally obtain Dyson's equation in the form
 \begin{equation*}\archiveformula{\begin{array}{l} \delta_{\alpha \beta} [ G^{(0) - 1} (P) - G^{- 1} (P) ] = \delta_{\alpha \beta} \Sigma (P) \\ = U (0) n (\mu) \delta_{\alpha \beta} + i \delta_{\alpha \beta} \int U (P - P_{1}) G (P_{1}) \frac{d^{4} P_{1}}{(2 \pi)^{4}} \\ + \int \Gamma_{\gamma \alpha , \gamma \beta} (P_{3}, P_{4}; P_{3} + P_{4} - P, P) G (P_{3}) G (P_{4}) G (P_{3} + P_{4} - P) \times \\ \times U (P - P_{4}) \frac{d^{4} P_{3} d^{4} P_{4}}{(2 \pi)^{8}}. \end{array}}\tag{15.14}\label{eq:15.14}\end{equation*}
-
 Here \(n(\mu)\) is the exact density of the system as a function of its chemical potential; this factor comes from the integration of \(G\) by formula \eqref{eq:7.24}, together with the fact that the \(G\) function arose from a contraction in which \(\hat{\Psi}^{+}\) is to the left of \(\hat{\Psi}\). The first term on the right of \eqref{eq:15.14} is \(\Sigma_{a}\) \eqref{eq:14.11}.

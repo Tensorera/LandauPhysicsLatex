@@ -2,42 +2,37 @@
 
 % Source PDF p. 68
 In studying the motion of viscous fluids we can obtain a number of important results from simple arguments concerning the dimensions of various physical quantities. Let us consider any particular type of motion, for instance the motion of a body of some definite shape through a fluid. If the body is not a sphere, its direction of motion must also be specified: e.g. the motion of an ellipsoid in the direction of its greatest or least axis. Alternatively, we may be considering flow in a region with boundaries having a definite form (a pipe with given cross-section, etc.).
-
-\archivenote{† The solution of the more complex problem of the motion of a viscous fluid in a narrow space between cylinders whose axes are parallel but not coincident may be found in: N. E. Kochin, I. A. Kibel' and N. V. Roze. Theoretical Hydromechanics (Teoreticheskaya gidromekhanika), Part 2, p. 534, Moscow 1963; A. Sommerfeld, Mechanics of Deformable Bodies, \hyperref[sec:36]{\S~36}, New York 1950.}
+% The coaxial-cylinder reference is attached to section 18.
 
 % Source PDF p. 69
 In such a case we say that bodies of the same shape are geometrically similar; they can be obtained from one another by changing all linear dimensions in the same ratio. Hence, if the shape of the body is given, it suffices to specify any one of its linear dimensions (the radius of a sphere or of a cylindrical pipe, one semi-axis of a spheroid with given eccentricity, and so on) in order to determine its dimensions completely.
 
 We shall at present consider steady flow. If, for example, we are discussing flow past a solid body (which case we shall take below, for definiteness), the velocity of the main stream must therefore be constant. We shall suppose the fluid incompressible.
 
-Of the parameters which characterize the fluid itself, only the kinematic viscosity \(v = \eta/\rho\) appears in the equations of hydrodynamics (the Navier–Stokes equations); the unknown functions which have to be determined by solving the equations are the velocity v and the ratio \(p/\rho\) of the pressure p to the constant density \(\rho\). Moreover, the flow depends, through the boundary conditions, on the shape and dimensions of the body moving through the fluid and on its velocity. Since the shape of the body is supposed given, its geometrical properties are determined by one linear dimension, which we denote by l. Let the velocity of the main stream be u. Then any flow is specified by three parameters, v, u and l. These quantities have the following dimensions:
-\begin{equation*}\archiveformula{v = \mathrm{cm}^{2} / \sec , \quad l = \mathrm{cm}, \quad u = \mathrm{cm} / \sec .}\end{equation*}
-
-It is easy to verify that only one dimensionless quantity can be formed from the above three, namely ul/v. This combination is called the Reynolds number and is denoted by R:
-\begin{equation*}\archiveformula{\mathbf{R} = \rho u l / \eta = u l / v.}\tag{19.1}\label{eq:19.1}\end{equation*}
-
+Of the parameters which characterize the fluid itself, only the kinematic viscosity \(\nu=\eta/\rho\) appears in the equations of hydrodynamics (the Navier–Stokes equations); the unknown functions which have to be determined by solving the equations are the velocity v and the ratio \(p/\rho\) of the pressure p to the constant density \(\rho\). Moreover, the flow depends, through the boundary conditions, on the shape and dimensions of the body moving through the fluid and on its velocity. Since the shape of the body is supposed given, its geometrical properties are determined by one linear dimension, which we denote by l. Let the velocity of the main stream be u. Then any flow is specified by three parameters \(\nu,u,l\) for this choice of geometry and boundary data. These quantities have the following dimensions:
+\begin{equation*}\archiveformula{\nu:\ \mathrm{cm^2\,s^{-1}},\qquad l:\ \mathrm{cm},\qquad u:\ \mathrm{cm\,s^{-1}} .}\end{equation*}
+It is easy to verify that only one dimensionless quantity can be formed from the above three, namely \(ul/\nu\). This combination is called the Reynolds number and is denoted by R:
+\begin{equation*}\archiveformula{R = \rho u l / \eta =ul/\nu.}\tag{19.1}\label{eq:19.1}\end{equation*}
 Any other dimensionless parameter can be written as a function of R.
 
 We shall now measure lengths in terms of l, and velocities in terms of u, i.e. we introduce the dimensionless quantities \((\mathbf{r}/l, \mathbf{v}/u)\). Since the only dimensionless parameter is the Reynolds number, it is evident that the velocity distribution obtained by solving the equations of incompressible flow is given by a function having the form
-\begin{equation*}\archiveformula{\mathbf{v} = u \mathbf{f} (\mathbf{r} / l, \mathbf{R}).}\tag{19.2}\label{eq:19.2}\end{equation*}
-
+\begin{equation*}\archiveformula{\mathbf{v} = u \mathbf{f} (\mathbf{r} / l, R).}\tag{19.2}\label{eq:19.2}\end{equation*}
 It is seen from this expression that, in two different flows of the same type (for example, flow past spheres with different radii by fluids with different viscosities), the velocities v/u are the same functions of the ratio r/l if the Reynolds number is the same for each flow. Flows which can be obtained from one another by simply changing the unit of measurement of coordinates and velocities are said to be similar. Thus flows of the same type with the same Reynolds number are similar. This is called the law of similarity (O. Reynolds 1883).
 
-A formula similar to \eqref{eq:19.2} can be written for the pressure distribution in the fluid. To do so, we must construct from the parameters v, l, u some quantity with the dimensions of pressure divided by density; this quantity can be \(u^{2}\), for example. Then we can say that \(p/\rho u^{2}\) is a function of the dimensionless variable r/l and the dimensionless parameter R. Thus
-\begin{equation*}\archiveformula{p = \rho u^{2} f (\mathbf{r} / l, \mathbf{R}).}\tag{19.3}\label{eq:19.3}\end{equation*}
+A formula similar to \eqref{eq:19.2} can be written for the pressure distribution in the fluid. To do so, we must construct from the parameters \(\nu,l,u\) some quantity with the dimensions of pressure divided by density; this quantity can be \(u^{2}\), for example. Here \(p_{\mathrm{ref}}\) fixes the additive pressure reference. We can say that \((p-p_{\mathrm{ref}})/(\rho u^2)\) is a function of the dimensionless variable r/l and the dimensionless parameter R. Thus
+\begin{equation*}\archiveformula{p-p_{\mathrm{ref}}=\rho u^2f (\mathbf{r} / l, R).}\tag{19.3}\label{eq:19.3}\end{equation*}
 
 % Source PDF p. 70
-Finally, similar considerations can also be applied to quantities which characterize the flow but are not functions of the coordinates. Such a quantity is, for instance, the drag force F acting on the body. We can say that the dimensionless ratio of F to some quantity formed from v, u, l, \(\rho\) and having the dimensions of force must be a function of the Reynolds number alone. Such a combination of v, u, l, \(\rho\) can be \(\rho u^{2}l^{2}\), for example. Then
-\begin{equation*}\archiveformula{F = \rho u^{2} l^{2} f (\mathbf{R}).}\tag{19.4}\label{eq:19.4}\end{equation*}
+Finally, similar considerations can also be applied to quantities which characterize the flow but are not functions of the coordinates. Such a quantity is, for instance, the drag force F acting on the body. We can say that the dimensionless ratio of F to some quantity formed from \(\nu,u,l,\rho\) and having the dimensions of force must be a function of the Reynolds number alone. Such a combination of \(\nu,u,l,\rho\) can be \(\rho u^{2}l^{2}\), for example. Then
+\begin{equation*}\archiveformula{F = \rho u^{2} l^{2} f (R).}\tag{19.4}\label{eq:19.4}\end{equation*}
 
-If the force of gravity has an important effect on the flow, then the latter is determined not by three but by four parameters, l, u, v and the acceleration g due to gravity. From these parameters we can construct not one but two independent dimensionless quantities. These can be, for instance, the Reynolds number and the Froude number, which is
-\begin{equation*}\archiveformula{\mathbf{F} = u^{2} / l g.}\tag{19.5}\label{eq:19.5}\end{equation*}
-
+If the force of gravity has an important effect on the flow, then the latter is determined not by three but by four parameters, \(l,u,\nu\) and the acceleration \(g\) due to gravity. From these parameters we can construct not one but two independent dimensionless quantities. These can be, for instance, the Reynolds number and the Froude number, in the squared-speed convention used here:
+\begin{equation*}\archiveformula{F=u^2/(lg).}\tag{19.5}\label{eq:19.5}\end{equation*}
 In formulae \eqref{eq:19.2}-\eqref{eq:19.4} the function \(f\) will now depend on not one but two parameters (R and F), and two flows will be similar only if both these numbers have the same values.
 
-Finally, we may say a little regarding non-steady flows. A non-steady flow of a given type is characterized not only by the quantities v, u, l but also by some time interval \(\tau\) characteristic of the flow, which determines the rate of change of the flow. For instance, in oscillations, according to a given law, of a solid body, of a given shape, immersed in a fluid, \(\tau\) may be the period of oscillation. From the four quantities v, u, l, \(\tau\) we can again construct two independent dimensionless quantities, which may be the Reynolds number and the number
-\begin{equation*}\archiveformula{\mathbf{S} = u \tau / l,}\tag{19.6}\label{eq:19.6}\end{equation*}
-sometimes called the Strouhal number. Similar motion takes place in these cases only if both these numbers have the same values.
+Finally, we may say a little regarding non-steady flows. A non-steady flow of a given type is characterized not only by the quantities \(\nu,u,l\) but also by some time interval \(\tau\) characteristic of the flow, which determines the rate of change of the flow. For instance, in oscillations, according to a given law, of a solid body, of a given shape, immersed in a fluid, \(\tau\) may be the period of oscillation. From the four quantities \(\nu,u,l,\tau\) we can again construct two independent dimensionless quantities, which may be the Reynolds number and the number
+\begin{equation*}\archiveformula{S = u \tau / l,}\tag{19.6}\label{eq:19.6}\end{equation*}
+the reciprocal of the Strouhal number \(l/(u\tau)\) when \(\tau\) is the period. Similar motion takes place in these cases only if both these numbers have the same values.
 
 If the oscillations of the fluid occur spontaneously (and not under the action of a given external exciting force), then for motion of a given type S will be a definite function of R:
-\begin{equation*}\archiveformula{\mathbf{S} = f (\mathbf{R}).}\end{equation*}
+\begin{equation*}\archiveformula{S = f (R).}\end{equation*}

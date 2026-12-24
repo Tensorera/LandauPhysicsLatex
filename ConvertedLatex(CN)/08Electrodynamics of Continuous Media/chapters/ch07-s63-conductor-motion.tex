@@ -7,23 +7,19 @@
 \begin{equation*}\archiveformula{\pmb {E}^{\prime} = \pmb {E} + \frac{1}{c} \pmb {v} \times \pmb {B},}\tag{63.1}\label{eq:63.1}\end{equation*}
 式中的 v 为坐标系 \(K'\) 相对于坐标系 K 的速度, 亦即在现在情况下为导体的速度 (自然, 我们假定它小于光速). 这样一来, 我们得到
 \begin{equation*}\archiveformula{\boldsymbol{j} = \sigma \left(\boldsymbol{E} + \frac{1}{c} \boldsymbol{v} \times \boldsymbol{B}\right).}\tag{63.2}\label{eq:63.2}\end{equation*}
-
 这也就是确定运动导体内的电流与电场关系的公式. 对于它的推导还必须作如下的说明. 从一坐标系变换到另一坐标系, 我们只是变换了场, 而电流 \(j\) 则保持不变. 当 \(v \ll c\) 时, 电流密度的变换可能导致出现高阶小量的附加项. 但在 \eqref{eq:63.2} 式内, 由场变换产生的第二项, 一般说来不小于第一项, 虽然它包含有因子 \(v / c\). 例如, 如果电场是由交变磁场的电磁感应而产生的, 则它的数量级与磁场比较将多含一个 \(1 / c\) 因子.
 
 当导体内有给定电流流过时, 导体内的能量耗散当然不可能依赖于导体的运动. 因此, 运动导体单位时间内所放出的焦耳热密度用电流密度的表示,是由和静止导体相同的公式 \(j^{2}/\sigma\) 给出的. 但代替乘积 \(j \cdot E\), 我们现在得到 ①
-
 \archivenote{① 参见本教程第二卷 §24. 电场强度和磁场强度的微观值被它们的平均值 \(\overline{\mathbf{e}} = \mathbf{E},\allowbreak \overline{\mathbf{h}} = \mathbf{B}\) 所代替.}
-
 % Source PDF p. 289
 \begin{equation*}\archiveformula{\frac{j^{2}}{\sigma} = \boldsymbol{j} \cdot \left(\boldsymbol{E} + \frac{1}{c} \boldsymbol{v} \times \boldsymbol{B}\right).}\end{equation*}
+
 由此可见, 在运动导体内和式 \(E + \frac{1}{c}(\boldsymbol{v} \times \boldsymbol{B})\) 扮演产生传导电流的 “有效” 电场强度的角色. 因此, 作用于闭合线性电路 C 内的电动势由以下积分给出:
 \begin{equation*}\archiveformula{\mathcal{E} = \oint_{C} \left(\boldsymbol{E} + \frac{1}{c} \boldsymbol{v} \times \boldsymbol{B}\right) \cdot \mathrm{d} \boldsymbol{l}.}\tag{63.3}\label{eq:63.3}\end{equation*}
-
 我们按以下方式来变换上式. 根据麦克斯韦方程 \(\operatorname{rot} E = -\frac{1}{c} \frac{\partial B}{\partial t}\), 我们有
 \begin{equation*}\archiveformula{\oint_{C} \boldsymbol{E} \cdot \mathrm{d} \boldsymbol{l} = \int_{S} \mathrm{rot} \boldsymbol{E} \cdot \mathrm{d} \boldsymbol{f} = - \frac{1}{c} \frac{\partial}{\partial t} \int_{S} \boldsymbol{B} \cdot \mathrm{d} \boldsymbol{f},}\end{equation*}
 或者, 我们用 \(\Phi\) 标记通过覆盖电流回路 C 的 S 表面的磁通量, 则
 \begin{equation*}\archiveformula{\oint_{C} \boldsymbol{E} \cdot \mathrm{d} \boldsymbol{l} = - \frac{1}{c} \left(\frac{\partial \Phi}{\partial t}\right)_{\boldsymbol{v} = 0}.}\end{equation*}
-
 带下角标 v=0 的时间导数表示回路 C 的位置不变时由磁场变化所引起的磁通量变化.
 
 在 \eqref{eq:63.3} 式右端第二项内, 我们写出 \(\boldsymbol{v} = \frac{\mathrm{d}\boldsymbol{u}}{\mathrm{d}t}\), 其中 \(\mathrm{d}\boldsymbol{u}\) 为回路元的无穷小位移. 于是
@@ -47,25 +43,20 @@
 
 运动导体内的电磁场由下列方程组确定:
 \begin{equation*}\archiveformula{\begin{array}{c} \operatorname{rot} \boldsymbol{E} = - \frac{1}{c} \frac{\partial \boldsymbol{B}}{\partial t}, \\ \operatorname{rot} \boldsymbol{H} = \frac{4 \pi}{c} \boldsymbol{j} = \frac{4 \pi \sigma}{c} \left(\boldsymbol{E} + \frac{1}{c} \boldsymbol{v} \times \boldsymbol{B}\right), \\ \operatorname{div} \boldsymbol{B} = 0. \end{array}}\tag{63.5}\label{eq:63.5}\end{equation*}
-
 通过第二个方程将 E 用 H 表示, 并代入第一个方程, 我们得到
 \begin{equation*}\archiveformula{\frac{\partial \boldsymbol{B}}{\partial t} - \operatorname{rot} (\boldsymbol{v} \times \boldsymbol{B}) = - \frac{c^{2}}{4 \pi} \operatorname{rot} \left(\frac{\operatorname{rot} \boldsymbol{H}}{\sigma}\right).}\tag{63.6}\label{eq:63.6}\end{equation*}
-
 在电导率 \(\sigma\) 和磁化率 \(\mu\) 为常数的均匀导体内, 我们有
 \begin{equation*}\archiveformula{\frac{\partial \boldsymbol{H}}{\partial t} - \operatorname{rot} (\boldsymbol{v} \times \boldsymbol{H}) = \frac{c^{2}}{4 \pi \sigma \mu} \Delta \boldsymbol{H}, \quad \operatorname{div} \boldsymbol{H} = 0.}\tag{63.7}\label{eq:63.7}\end{equation*}
-
 这些方程推广了 \hyperref[sec:58]{\S~58} 中得到的方程.
 
 % Source PDF p. 291
 不过应该指出, 如果只有一个导体整体地 (即没有形变地) 在外磁场中运动, 则采用与导体刚性连结的坐标系可使问题的解答大为简化. 在这种坐标系内, 导体是静止的, 而外磁场随时间按给定规律变化, 于是我们又回到了 \hyperref[sec:59]{\S~59} 内研究过的傅科电流类型的问题. 但是这种转换的可能性与伽利略 (或爱因斯坦) 的相对性原理无关, 因为一般说来, 新坐标系不是惯性系. 这两个问题的等价性是由于上面所指出过的电磁感应与引起磁通量变化的原因无关的结果. 用纯粹数学方法可以证明这一点. 为此, 我们展开 \(\operatorname{rot}(\boldsymbol{v} \times \boldsymbol{B})\), 并考虑到 \(\operatorname{div} \boldsymbol{B} = 0\), 而导体整体地运动时也有 \(\operatorname{div} \boldsymbol{v} = 0\) (这个等式表示导体的“不可压缩性”). 于是 \eqref{eq:63.6} 式左端的形式为
 \begin{equation*}\archiveformula{\frac{\partial \boldsymbol{B}}{\partial t} + (\boldsymbol{v} \cdot \nabla) \boldsymbol{B} - (\boldsymbol{B} \cdot \nabla) \boldsymbol{v}}\tag{63.8}\label{eq:63.8}\end{equation*}
-
 但是这三项之和不是别的, 乃是 B 对时间的导数, 它确定 B 相对于转动物体的变化. 实际上, 头两项之和为对时间的物质导数 \(\frac{dB}{dt}\), 这个导数给出 B 在以速度 v 运动的点处的变化. 第三项为 B 的取向相对于导体的变化: 在导体作纯粹平动时 (v = 常数), 它等于零, 当导体转动时 ( \(v = \Omega \times r\), 其中 \(\Omega\) 为角速度), 它等于 \(-\Omega \times B\).
 
 最后, 我们来研究磁化导体转动时所发生的独特现象, 称为单极感应现象. 其实质是, 如果利用两个滑动接头 (\hyperref[fig:39]{图 39} 上的 \(A\) 和 \(B\) ) 将一根静止导线接到转动磁体上, 导线内就会有电流流过. 计算产生这种电流的电动势并不困难. 为此, 我们首先变换到与磁体一道转动的坐标系. 如果 \(\Omega\) 是磁体转动的角速度, 则在新坐标系内导线转动的角速度为 \(-\Omega\) (而磁体静止). 这样一来, 我们遇到的是在由静止磁体所产生的已知静磁场 \(B\) 内运动的导体; 导线本身所引起的场畸变, 我们略去不计. 按照 \eqref{eq:63.3} 式, 作用在导线两端间的电动势由以下对导线长度进行的积分
 \begin{equation*}\archiveformula{\mathcal{E} = \frac{1}{c} \int_{A C B} \boldsymbol{v} \times \boldsymbol{B} \cdot \mathrm{d} \boldsymbol{l} = \frac{1}{c} \int_{A C B} \boldsymbol{B} \times (\boldsymbol{r} \times \symbf{\Omega}) \cdot \mathrm{d} \boldsymbol{l}}\tag{63.9}\label{eq:63.9}\end{equation*}
 
 \phantomsection\label{fig:39}\archiveimage{0.229}{p0291-2245.jpg}\archivecaption{\hyperref[fig:39]{图39}}
-
 % Source PDF p. 292
-给出. 由这个公式就可以求出所提问题的解.
+\noindent 给出. 由这个公式就可以求出所提问题的解.

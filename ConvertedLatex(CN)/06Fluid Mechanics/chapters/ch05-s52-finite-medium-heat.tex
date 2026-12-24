@@ -18,7 +18,6 @@
 
 我们把 \eqref{eq:51.2} 中沿 \(x'\) 的积分域分为从 \(-\infty\) 到 0 和从 0 到 \(\infty\) 这两部分，并利用关系式 \eqref{eq:52.2}，于是得到
 \begin{equation*}\archiveformula{\begin{array}{r l} T (\boldsymbol{r}, t) = & \frac{1}{8 (\pi \chi t)^{3 / 2}} \int_{- \infty}^{\infty} \int_{- \infty}^{\infty} \int_{0}^{\infty} T_{0} (\boldsymbol{r}^{\prime}) \exp \left[ - \frac{(y - y^{\prime})^{2} + (z - z^{\prime})^{2}}{4 \chi t} \right] \\ & \times \left\{\exp \left[ - \frac{(x - x^{\prime})^{2}}{4 \chi t} \right] - \exp \left[ - \frac{(x + x^{\prime})^{2}}{4 \chi t} \right] \right\} d x^{\prime} d y^{\prime} d z^{\prime}. \end{array}}\tag{52.3}\label{eq:52.3}\end{equation*}
-
 这个公式确定了整个介质中的温度, 从而完整地给出了所提问题的解.
 
 如果初始温度分布只依赖于 \(x\) ，则公式\eqref{eq:52.3}的形式变为
@@ -28,10 +27,8 @@
 \begin{equation*}\archiveformula{T (x, t) = \frac{1}{2} \left[ \operatorname{erf} \left(- \frac{x}{2 \sqrt{\chi t}}\right) - \operatorname{erf} \left(\frac{x}{2 \sqrt{\chi t}}\right) \right],}\end{equation*}
 其中函数 \(\operatorname{erf} x\) 定义为
 \begin{equation*}\archiveformula{\operatorname{erf} x = \frac{2}{\sqrt{\pi}} \int_{0}^{x} \mathrm{e}^{- \xi^{2}} \mathrm{d} \xi}\tag{52.5}\label{eq:52.5}\end{equation*}
-
 并称为误差函数 (注意 \(\operatorname{erf} \infty = 1\) ). 因为 \(\operatorname{erf}(-x) = -\operatorname{erf} x\), 我们最后得到
 \begin{equation*}\archiveformula{T (x, t) = - \operatorname{erf} \left(\frac{x}{2 \sqrt{\chi t}}\right).}\tag{52.6}\label{eq:52.6}\end{equation*}
-
 % Source PDF p. 241
 在\hyperref[fig:40]{图40}中画出了函数 \(\operatorname{erf} \xi\) 的图像. 空间中的温度分布随时间而趋于均匀. 在这个过程中, 任何给定温度值都按照正比于 \(\sqrt{t}\) 的规律向右移动. 最后这个结果显然可以预先得到. 其实, 所讨论的问题仅仅取决于一个参量——边界平面与其余空间之间的初始温度差 \(T_0\) (已被取为1). 从我们所掌握的参量 \(T_0, \chi\) 和变量 \(x, t\) 只能构成一个无量纲组合 \(x / \sqrt{\chi t}\), 于是所求温度分布显然应当由形如 \(T = T_0 f(x / \sqrt{\chi t})\) 的函数给出.
 
@@ -42,12 +39,11 @@
 因此, 我们现在有以下边界条件和初始条件:
 
 \begin{equation*}\archiveformula{\text{\text{在} }x=0\text{ \text{处} }\frac{\partial T}{\partial x}=0;\qquad\text{\text{当} }t=0\text{ \text{时}，\text{在} }x>0\text{ \text{处} }T=T_0(x,y,z).}\tag{52.7}\label{eq:52.7}\end{equation*}
+
 为了求解, 我们仿照上一个情形下的做法, 仍然设想介质在平面 \(x = 0\) 的两边都是无穷大的, 但初始时刻的温度分布现在相对于平面 \(x = 0\) 是对称的. 换言之, 现在假设函数 \(T_0(x, y, z)\) 相对于 \(x\) 是偶函数:
 \begin{equation*}\archiveformula{T_{0} (- x, y, z) = T_{0} (x, y, z).}\tag{52.8}\label{eq:52.8}\end{equation*}
-
 于是，
 \begin{equation*}\archiveformula{\frac{\partial T_{0} (x , y , z)}{\partial x} = - \frac{\partial T_{0} (- x , y , z)}{\partial x},}\end{equation*}
-
 并且在 \(x = 0\) 处有 \(\partial T_0 / \partial x = 0\). 根据对称性显然可知, 这个条件在所有后续时刻都将自动成立. 重复以前的计算, 但是用 \eqref{eq:52.8} 代替 \eqref{eq:52.2}, 我们就得到所提问题的通解, 相应公式与 \eqref{eq:52.3} 或 \eqref{eq:52.4} 的区别仅仅在于, 花括号中的两项之差现在是两项之和.
 
 我们再来研究具有另一类型边界条件的问题, 这时也能得到热传导方程的通解. 考虑以平面 \(x = 0\) 为边界的介质, 有热流从外部通过该边界面进入介质, 并且热流是时间的给定函数. 换言之, 我们有边界条件和初始条件:
@@ -61,7 +57,6 @@
 
 因为方程是线性的, 所以在不同时刻流入的热量的影响可以简单地叠加在一起, 于是在条件 \eqref{eq:52.9} 下, 所求的热传导方程通解为
 \begin{equation*}\archiveformula{\varkappa T (x, t) = \int_{- \infty}^{t} \sqrt{\frac{\chi}{\pi (t - \tau)}} q (\tau) \exp \left[ - \frac{x^{2}}{4 \chi (t - \tau)} \right] \mathrm{d} \tau .}\tag{52.10}\label{eq:52.10}\end{equation*}
-
 特别地, 平面 \(x = 0\) 上的温度变化规律为
 \begin{equation*}\archiveformula{\varkappa T (0, t) = \int_{- \infty}^{t} \sqrt{\frac{\chi}{\pi (t - \tau)}} q (\tau) d \tau .}\tag{52.11}\label{eq:52.11}\end{equation*}
 
@@ -69,19 +64,15 @@
 \begin{equation*}\archiveformula{\text{ \text{在} } x = 0 \text{ \text{处} } T = T_{0} (t); \quad \text{ \text{当} } t = - \infty \text{ \text{时} }, \text{ \text{在} } x > 0 \text{ \text{处} } T = 0.}\tag{52.12}\label{eq:52.12}\end{equation*}
 为此我们指出, 如果某个函数 \(T(x, t)\) 满足热传导方程, 则导数 \(\partial T / \partial x\) 也满足该方程. 另一方面, 计算表达式 \eqref{eq:52.10} 对 \(x\) 的导数, 我们得到
 \begin{equation*}\archiveformula{- \varkappa \frac{\partial T (x , t)}{\partial x} = \int_{- \infty}^{t} \frac{x q (\tau)}{2 (\pi \chi)^{1 / 2} (t - \tau)^{3 / 2}} \exp \left[ - \frac{x^{2}}{4 \chi (t - \tau)} \right] \mathrm{d} \tau .}\end{equation*}
-
 这个函数满足热传导方程, 并且 \(q(t)\) 是它在 \(x = 0\) 处的值 (根据 \eqref{eq:52.9}); 显然, 这个函数正好给出具有条件 \eqref{eq:52.12} 的问题的解. 用 \(T(x, t)\) 代替 \(-\kappa \partial T / \partial x\), 用 \(T_0(t)\) 代替 \(q(t)\), 于是得到
 \begin{equation*}\archiveformula{T (x, t) = \frac{x}{2 (\pi \chi)^{1 / 2}} \int_{- \infty}^{t} \frac{T_{0} (\tau)}{(t - \tau)^{3 / 2}} \exp \left[ - \frac{x^{2}}{4 \chi (t - \tau)} \right] \mathrm{d} \tau .}\tag{52.13}\label{eq:52.13}\end{equation*}
-
 对于通过边界面 \(x = 0\) 的热流值 \(q = -\varkappa \partial T / \partial x,\) 经过简单的变换，我们得到
 \begin{equation*}\archiveformula{q (t) = \frac{\varkappa}{\sqrt{\pi \chi}} \int_{- \infty}^{t} \frac{\mathrm{d} T_{0} (\tau)}{\mathrm{d} \tau} \frac{\mathrm{d} \tau}{\sqrt{(t - \tau)}}.}\tag{52.14}\label{eq:52.14}\end{equation*}
-
 % Source PDF p. 243
 这个公式是积分公式 \eqref{eq:52.11} 的逆变换.
 
 很容易求解带有周期性边界条件的一个重要问题, 这时边界面 \(x = 0\) 上的温度在全部时间内都是给定的周期函数:
 \begin{equation*}\archiveformula{\text{ \text{在} } x = 0 \text{ \text{处} } T = T_{0} \mathrm{e}^{- \mathrm{i} \omega t}.}\end{equation*}
-
 显然，整个空间中的温度分布对时间的依赖关系也表现为同样的因子 \(e^{-i\omega t}\). 一维热传导方程在形式上与方程 \eqref{eq:24.3} 相同，后者确定了黏性流体在振动平面上的运动. 所以，我们立即可以模仿公式 \eqref{eq:24.5} 写出所求的温度分布，其形式为
 \begin{equation*}\archiveformula{T = T_{0} \exp \left(- x \sqrt{\frac{\omega}{2 \chi}}\right) \exp \left(\mathrm{i} x \sqrt{\frac{\omega}{2 \chi}} - \mathrm{i} \omega t\right).}\tag{52.15}\label{eq:52.15}\end{equation*}
 
@@ -94,7 +85,6 @@
 
 在给定的边界条件下, 这个方程仅对一些特定的 \(\lambda_{n}\) 才有非零解, 这些 \(\lambda_{n}\) 是方程的本征值. 所有本征值都是正的实数, 而相应函数 \(T_{n}(x, y, z)\) 构成完备的正交函数系. 设初始时刻的温度分布由函数 \(T_{0}(x, y, z)\) 给出. 只要把它按函数系 \(T_{n}\) 展开:
 \begin{equation*}\archiveformula{T_{0} (\boldsymbol{r}) = \sum_{n} c_{n} T_{n} (\boldsymbol{r}),}\end{equation*}
-
 我们就得到所提问题的解, 其形式为
 \begin{equation*}\archiveformula{T (\boldsymbol{r}, t) = \sum_{n} c_{n} T_{n} (\boldsymbol{r}) \mathrm{e}^{- \lambda_{n} t}.}\tag{52.17}\label{eq:52.17}\end{equation*}
 

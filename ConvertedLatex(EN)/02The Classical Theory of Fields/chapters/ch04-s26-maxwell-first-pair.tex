@@ -5,10 +5,8 @@ From the expressions
 \begin{equation*}\archiveformula{\mathbf{H} = \operatorname{curl} \mathbf{A}, \quad \mathbf{E} = - \frac{1}{c} \frac{\partial \mathbf{A}}{\partial t} - \operatorname{grad} \phi}\end{equation*}
 it is easy to obtain equations containing only E and H. To do this we find curl E:
 \begin{equation*}\archiveformula{\operatorname{curl} \mathbf{E} = - \frac{1}{c} \frac{\partial}{\partial t} \operatorname{curl} \mathbf{A} - \operatorname{curl} \operatorname{grad} \phi .}\end{equation*}
-
 But the curl of any gradient is zero. Consequently,
 \begin{equation*}\archiveformula{\operatorname{curl} \mathbf{E} = - \frac{1}{c} \frac{\partial \mathbf{H}}{\partial t}.}\tag{26.1}\label{eq:26.1}\end{equation*}
-
 Taking the divergence of both sides of the equation \(\operatorname{curl} \mathbf{A} = \mathbf{H}\), and recalling that \(\operatorname{div} \operatorname{curl} = 0\), we find
 \begin{equation*}\archiveformula{\operatorname{div} \mathbf{H} = 0.}\tag{26.2}\label{eq:26.2}\end{equation*}
 
@@ -18,7 +16,6 @@ Equations \eqref{eq:26.1} and \eqref{eq:26.2} can be written in integral form. A
 \begin{equation*}\archiveformula{\int \operatorname{div} \mathbf{H} d V = \oint \mathbf{H} \cdot d \mathbf{f},}\end{equation*}
 where the integral on the right goes over the entire closed surface surrounding the volume over which the integral on the left is extended. On the basis of \eqref{eq:26.2}, we have
 \begin{equation*}\archiveformula{\oint \mathbf{H} \cdot d \mathbf{f} = 0.}\tag{26.3}\label{eq:26.3}\end{equation*}
-
 The integral of a vector over a surface is called the flux of the vector through the surface. Thus the flux of the magnetic field through every closed surface is zero.
 
 According to Stokes' theorem,
@@ -27,16 +24,14 @@ where the integral on the right is taken over the closed contour bounding the su
 % Source PDF p. 79
 which the left side is integrated. From \eqref{eq:26.1} we find, integrating both sides for any surface,
 \begin{equation*}\archiveformula{\oint \mathbf{E} \cdot d \mathbf{l} = - \frac{1}{c} \frac{\partial}{\partial t} \int \mathbf{H} \cdot d \mathbf{f}.}\tag{26.4}\label{eq:26.4}\end{equation*}
-
-The integral of a vector over a closed contour is called the circulation of the vector around the contour. The circulation of the electric field is also called the electromotive force in the given contour. Thus the electromotive force in any contour is equal to minus the time derivative of the magnetic flux through a surface bounded by this contour.
+The integral of a vector over a closed contour is called the circulation of the vector around the contour. The circulation of the electric field is also called the electromotive force in the given contour. Thus the electromotive force in any contour is equal to \(-1/c\) times the time derivative of the magnetic flux through a fixed surface bounded by this contour.
 
 The Maxwell equations \eqref{eq:26.1} and \eqref{eq:26.2} can be expressed in four-dimensional notation. Using the definition of the electromagnetic field tensor
 \begin{equation*}\archiveformula{F_{i k} = \partial A_{k} / \partial x^{i} - \partial A_{i} / \partial x^{k},}\end{equation*}
 it is easy to verify that
 \begin{equation*}\archiveformula{\frac{\partial F_{i k}}{\partial x^{l}} + \frac{\partial F_{k l}}{\partial x^{i}} + \frac{\partial F_{l i}}{\partial x^{k}} = 0.}\tag{26.5}\label{eq:26.5}\end{equation*}
-
-The expression on the left is a tensor of third rank, which is antisymmetric in all three indices. The only components which are not identically zero are those with \(i \neq k \neq l\). Thus there are altogether four different equations which we can easily show [by substituting from \eqref{eq:23.5}] coincide with equations \eqref{eq:26.1} and \eqref{eq:26.2}.
+The expression on the left is a tensor of third rank, which is antisymmetric in all three indices. The only components which are not identically zero are those for which \(i,k,l\) are all distinct. Thus there are altogether four different equations which we can easily show [by substituting from \eqref{eq:23.5}] coincide with equations \eqref{eq:26.1} and \eqref{eq:26.2}.
 
 We can construct the four-vector which is dual to this antisymmetric four-tensor of rank three by multiplying the tensor by \(e^{iklm}\) and contracting on three pairs of indices (see \hyperref[sec:6]{\S~6}). Thus \eqref{eq:26.5} can be written in the form
 \begin{equation*}\archiveformula{e^{i k l m} \frac{\partial F_{l m}}{\partial x^{k}} = 0,}\tag{26.6}\label{eq:26.6}\end{equation*}
-which shows explicitly that there are only three independent equations.
+which gives four component equations. Three describe the time evolution of \(\mathbf H\). Their divergence shows that \(\operatorname{div}\mathbf H\) is independent of time, so the fourth equation is a constraint on the initial field.

@@ -1,7 +1,7 @@
 \setcounter{section}{59}\section{Fresnel diffraction}\label{sec:60}
 
 % Source PDF p. 162
-If the light source and the point P at which we determine the intensity of the light are located at finite distances from the screen, then in determining the intensity at the point P, only those points are important which lie in a small region of the wave surface over which we integrate in \eqref{eq:59.2} —the region which lies near the line joining the source and the point P. In fact, since the deviations from geometrical optics are small, the intensity of the light arriving at P from various points of the wave surface decreases very rapidly as we move away from this line. Diffraction phenomena in which only a small portion of the wave surface plays a role are called Fresnel diffraction phenomena.
+If the light source and the point P at which we determine the intensity of the light are located at finite distances from the screen, then in determining the intensity at the point P, only those points are important which lie in a small region of the wave surface over which we integrate in \eqref{eq:59.2} —the region which lies near the line joining the source and the point P. Away from this line, the phase varies rapidly over the integration surface, so contributions there largely cancel. Diffraction phenomena in which only a small portion of the wave surface plays a role are called Fresnel diffraction phenomena.
 
 Let us consider the Fresnel diffraction by a screen. From what we have just said, for a given point P only a small region at the edge of the screen is important for this diffraction. But over sufficiently small regions, the edge of the screen can always be considered to be a straight line. We shall therefore, from now on, understand the edge of the screen to mean just such a small straight line segment.
 
@@ -16,19 +16,15 @@ We now determine the distribution of light intensity on the screen near the edge
 
 As the surface of integration in \eqref{eq:59.2} we choose the half-plane passing through the line of the edge of the screen and perpendicular to the XY plane. The coordinates x and y of points on this surface are related by the equation x = y tan \(\alpha\) ( \(\alpha\) is the angle between the line of the edge of the screen and the Y axis), and the z-coordinate is positive. The field of the wave produced by the source Q, at the distance \(R_{q}\) from it, is proportional to the factor \(e^{ikR_{q}}\). Therefore the field u on the surface of integration is proportional to
 \begin{equation*}\archiveformula{u \sim \exp \left\{i k \sqrt{y^{2} + z^{2} + (D_{q} + y \tan \alpha)^{2}} \right\}.}\end{equation*}
-
 In the integral \eqref{eq:59.2} we must now substitute for \(R\),
-\begin{equation*}\archiveformula{R = \sqrt{y^{2} + (z - d)^{2} + (D_{p} - y \tan \alpha)^{2}}.}\end{equation*}
-
+\begin{equation*}\archiveformula{R=R_p=\sqrt{y^2+(z-d)^2+(D_p-y\tan\alpha)^2}.}\end{equation*}
 The slowly varying factors in the integrand are unimportant compared with the exponential. Therefore we may consider 1/R constant, and write dy dz in place of \(df_{n}\). We then find that the field at the point P is
-\begin{equation*}\archiveformula{\begin{array}{l} u_{p} \sim \int_{- \infty}^{+ \infty} \int_{0}^{\infty} \exp \left\{i k (\sqrt{(D_{q} + y \tan \alpha)^{2} + y^{2} + z^{2}} \right. \\ \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad \qquad + \sqrt{(D_{p} - y \tan \alpha)^{2} + (z - d)^{2} + y^{2}}) \bigg \} d y d z. \end{array}}\tag{60.1}\label{eq:60.1}\end{equation*}
+\begin{equation*}\archiveformula{u_P\sim\int_{-\infty}^{+\infty}\mathrm{d}y\int_0^\infty\mathrm{d}z\,e^{ik(R_q+R_p)}.}\tag{60.1}\label{eq:60.1}\end{equation*}
 
 As we have already said, the light passing through the point P comes mainly from points of the plane of integration which are in the neighborhood of O. Therefore in the integral \eqref{eq:60.1} only values of y and z which are small (compared with \(D_{q}\) and \(D_{p}\) ) are important. For this reason we can write
-\begin{equation*}\archiveformula{\begin{array}{c} \sqrt{(D_{q} + y \tan \alpha)^{2} + y^{2} + z^{2}} \simeq D + \frac{y^{2} \sec^{2} \alpha + z^{2}}{2 D_{q}} + y \tan \alpha , \\ \sqrt{(D_{p} - y \tan \alpha)^{2} + (z - d)^{2} + y^{2}} \simeq D_{p} + \frac{(z - d)^{2} + y^{2} \sec^{2} \alpha}{2 D_{p}} - y \tan \alpha . \end{array}}\end{equation*}
-
+\begin{equation*}\archiveformula{\begin{array}{c} \sqrt{(D_{q} + y \tan \alpha)^{2} + y^{2} + z^{2}} \simeq D_q+y\tan\alpha+\frac{y^2+z^2}{2D_q} , \\ \sqrt{(D_{p} - y \tan \alpha)^{2} + (z - d)^{2} + y^{2}} \simeq D_p-y\tan\alpha+\frac{y^2+(z-d)^2}{2D_p} . \end{array}}\end{equation*}
 We substitute this in \eqref{eq:60.1}. Since we are interested only in the field as a function of the distance d, the constant factor \(\exp\left\{ik(D_{p}+D_{q})\right\}\) can be omitted; the integral over y also gives an expression not containing d, so we omit it also. We then find
 \begin{equation*}\archiveformula{u_{p} \sim \int_{0}^{\infty} \exp \left\{i k \left(\frac{1}{2 D_{q}} z^{2} + \frac{1}{2 D_{p}} (z - d)^{2}\right) \right\} d z.}\end{equation*}
-
 This expression can also be written in the form
 \begin{equation*}\archiveformula{u_{p} \sim \exp \left\{i k \frac{d^{2}}{2 (D_{p} + D_{q})} \right\} \int_{0}^{\infty} \exp \left\{i k \frac{\frac{1}{2} \left[ \left(\frac{1}{D_{p}} + \frac{1}{D_{q}}\right) z - \frac{d}{D_{p}} \right]^{2}}{\frac{1}{D_{p}} + \frac{1}{D_{q}}} \right\} d z.}\tag{60.2}\label{eq:60.2}\end{equation*}
 
@@ -37,34 +33,27 @@ The light intensity is determined by the square of the field, that is, by the sq
 \begin{equation*}\archiveformula{u_{p} \sim \int_{- w}^{\infty} e^{i \eta^{2}} d \eta ,}\tag{60.3}\label{eq:60.3}\end{equation*}
 where
 \begin{equation*}\archiveformula{w = d \sqrt{\frac{k D_{q}}{2 D_{p} (D_{q} + D_{p})}}.}\tag{60.4}\label{eq:60.4}\end{equation*}
-
 Thus, the intensity I at the point P is:
-\begin{equation*}\archiveformula{I = \frac{I_{0}}{2} \left| \sqrt{\frac{2}{\pi}} \int_{- w}^{\infty} e^{i \eta^{2}} d \eta \right|^{2} = \frac{I_{0}}{2} \left\{\left(C (w^{2}) + \frac{1}{2}\right)^{2} + \left(S (w^{2}) + \frac{1}{2}\right)^{2} \right\},}\tag{60.5}\label{eq:60.5}\end{equation*}
+\begin{equation*}\archiveformula{I = \frac{I_{0}}{2} \left| \sqrt{\frac{2}{\pi}} \int_{- w}^{\infty} e^{i \eta^{2}} d \eta \right|^{2} = \frac{I_{0}}{2} \left\{\left(C(w) + \frac{1}{2}\right)^{2} + \left(S(w) + \frac{1}{2}\right)^{2} \right\},}\tag{60.5}\label{eq:60.5}\end{equation*}
 where
-\begin{equation*}\archiveformula{C (z) = \sqrt{\frac{2}{\pi}} \int_{0}^{\sqrt{z}} \cos \eta^{2} d \eta , \quad S (z) = \sqrt{\frac{2}{\pi}} \int_{0}^{\sqrt{z}} \sin \eta^{2} d \eta}\end{equation*}
-are called the Fresnel integrals. Formula \eqref{eq:60.5} solves our problem of determining the light intensity as a function of d. The quantity \(I_{0}\) is the intensity in the illuminated region at points not too near the edge of the shadow; more precisely, at those points with \(w \gg 1\) ( \(C(\infty) = S(\infty) = \frac{1}{2}\) in the limit \(w \to \infty\) ).
+\begin{equation*}\archiveformula{C (z) = \sqrt{\frac{2}{\pi}} \int_0^z \cos \eta^{2} d \eta , \quad S (z) = \sqrt{\frac{2}{\pi}} \int_0^z \sin \eta^{2} d \eta}\end{equation*}
+are the Fresnel integrals in the signed argument \(z\), and hence are odd functions. Formula \eqref{eq:60.5} solves our problem of determining the light intensity as a function of d. The quantity \(I_{0}\) is the intensity in the illuminated region at points not too near the edge of the shadow; more precisely, at those points with \(w \gg 1\) ( \(C(\infty) = S(\infty) = \frac{1}{2}\) in the limit \(w \to \infty\) ).
 
 The region of geometrical shadow corresponds to negative w. It is easy to find the asymptotic form of the function \(I(w)\) for large negative values of w. To do this we proceed as follows. Integrating by parts, we have
 \begin{equation*}\archiveformula{\int_{| w |}^{\infty} e^{i \eta^{2}} d \eta = - \frac{1}{2 i | w |} e^{i w^{2}} + \frac{1}{2 i} \int_{| w |}^{\infty} e^{i \eta^{2}} \frac{d \eta}{\eta^{2}}.}\end{equation*}
-
 Integrating by parts once more on the right side of the equation and repeating this process, we obtain an expansion in powers of \(1/|w|\):
-\begin{equation*}\archiveformula{\int_{| w |}^{\infty} e^{i \eta^{2}} d \eta = e^{i w^{2}} \left[ - \frac{1}{2 i | w |} + \frac{1}{4 | w |^{3}} - \dots \right].}\tag{60.6}\label{eq:60.6}\end{equation*}
-
+\begin{equation*}\archiveformula{\int_{\lvert w\rvert}^{\infty}e^{i\eta^2}\,\mathrm{d}\eta\sim e^{iw^2}\left[ - \frac{1}{2 i | w |} + \frac{1}{4 | w |^{3}} - \dots \right].}\tag{60.6}\label{eq:60.6}\end{equation*}
 Although an infinite series of this type does not converge, nevertheless, because the successive terms decrease very rapidly for large values of \(|w|\), the first term already gives a good representation of the function on the left for sufficiently large \(|w|\) (such a series is said to be asymptotic). Thus, for the intensity \(I(w)\), \eqref{eq:60.5}, we obtain the following asymptotic formula, valid for large negative values of w:
-\begin{equation*}\archiveformula{I = \frac{I_{0}}{4 \pi w^{2}}.}\tag{60.7}\label{eq:60.7}\end{equation*}
-
+\begin{equation*}\archiveformula{I\simeq\frac{I_0}{4\pi w^2}.}\tag{60.7}\label{eq:60.7}\end{equation*}
 We see that in the region of geometric shadow, far from its edge, the intensity goes to zero as the inverse square of the distance from the edge of the shadow.
 
 % Source PDF p. 165
 We now consider positive values of w, that is, the region above the XY plane. We write
 \begin{equation*}\archiveformula{\int_{- w}^{\infty} e^{i \eta^{2}} d \eta = \int_{- \infty}^{+ \infty} e^{i \eta^{2}} d \eta - \int_{- \infty}^{- w} e^{i \eta^{2}} d \eta = (1 + i) \sqrt{\frac{\pi}{2}} - \int_{w}^{\infty} e^{i \eta^{2}} d \eta .}\end{equation*}
-
 For sufficiently large \(w\), we can use an asymptotic representation for the integral standing on the right side of the equation, and we have
 \begin{equation*}\archiveformula{\int_{- w}^{\infty} e^{i \eta^{2}} d \eta \cong (1 + i) \sqrt{\frac{\pi}{2}} + \frac{1}{2 i w} e^{i w^{2}}.}\tag{60.8}\label{eq:60.8}\end{equation*}
-
 Substituting this expression in \eqref{eq:60.5}, we obtain
-\begin{equation*}\archiveformula{I = I_{0} \left(1 + \sqrt{\frac{1}{\pi}} \frac{\sin \left(w^{2} - \frac{\pi}{4}\right)}{w}\right).}\tag{60.9}\label{eq:60.9}\end{equation*}
-
+\begin{equation*}\archiveformula{I\simeq I_0\left(1+\frac1{\sqrt\pi} \frac{\sin \left(w^{2} - \frac{\pi}{4}\right)}{w}\right).}\tag{60.9}\label{eq:60.9}\end{equation*}
 Thus in the illuminated region, far from the edge of the shadow, the intensity has an infinite sequence of maxima and minima, so that the ratio \(I/I_{0}\) oscillates on both sides of unity. With increasing w, the amplitude of these oscillations decreases inversely with the distance from the edge of the geometric shadow, and the positions of the maxima and minima steadily approach one another.
 
 For small w, the function \(I(w)\) has qualitatively this same character (\hyperref[fig:12]{Fig. 12}). In the region of the geometric shadow, the intensity decreases monotonically as we move away from the boundary of the shadow. (On the boundary itself, \(I/I_{0} = \frac{1}{4}\).) For positive w, the intensity has alternating maxima and minima. At the first (largest) maximum, \(I/I_{0} = 1.37\).

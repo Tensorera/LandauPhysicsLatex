@@ -3,19 +3,15 @@
 % Source PDF p. 62
 1. 设不可压缩流体作为整体绕轴转动，试确定沿该轴传播的轴对称波 (W. 汤姆孙, 1880).
 
-\noindent \textbf{解：}沿角速度矢量 \(\Omega\) 取 \(z\) 轴并引入柱面坐标 \(r, \varphi, z\). 在轴对称波中，所有的量都与角度 \(\varphi\) 无关. 对时间和坐标 \(z\) 的函数关系可由形如 \(\mathrm{e}^{\mathrm{i}(kz - \omega t)}\) 的因子给出. 用分量形式写出方程 \eqref{eq:14.3}, 我们有
+\textbf{解：}沿角速度矢量 \(\Omega\) 取 \(z\) 轴并引入柱面坐标 \(r, \varphi, z\). 在轴对称波中，所有的量都与角度 \(\varphi\) 无关. 对时间和坐标 \(z\) 的函数关系可由形如 \(\mathrm{e}^{\mathrm{i}(kz - \omega t)}\) 的因子给出. 用分量形式写出方程 \eqref{eq:14.3}, 我们有
 \begin{equation*}\archiveformula{- \mathrm{i} \omega v_{r} - 2 \Omega v_{\varphi} = - \frac{1}{\rho} \frac{\partial p^{\prime}}{\partial r},}\tag{1}\end{equation*}
 \begin{equation*}\archiveformula{- \mathrm{i} \omega v_{\varphi} + 2 \Omega v_{r} = 0, - \mathrm{i} \omega v_{z} = - \frac{\mathrm{i} k}{\rho} p^{\prime}.}\tag{2}\end{equation*}
-
 此外，还应当写出连续性方程
 \begin{equation*}\archiveformula{\frac{1}{r} \frac{\partial}{\partial r} (r v_{r}) + \mathrm{i} k v_{z} = 0.}\tag{3}\end{equation*}
-
 令速度分量 \(v_{r}\) 对 r 的函数关系为
 \begin{equation*}\archiveformula{v_{r} = F (r) \mathrm{e}^{\mathrm{i} (k z - \omega t)}.}\end{equation*}
-
 利用 (2) 和 (3) 把 \(v_{\varphi}\) 和 \(p'\) 通过 \(v_{r}\) 表示出来, 再把它们代入 (1), 我们就得到函数 \(F(r)\) 的方程
 \begin{equation*}\archiveformula{\frac{\mathrm{d}^{2} F}{\mathrm{d} r^{2}} + \frac{1}{r} \frac{\mathrm{d} F}{\mathrm{d} r} + \left[ \frac{4 \Omega^{2} k^{2}}{\omega^{2}} - k^{2} - \frac{1}{r^{2}} \right] F = 0.}\tag{4}\end{equation*}
-
 该方程的解是
 \begin{equation*}\archiveformula{F = \mathrm{const} \cdot \mathrm{J}_{1} \left(k r \sqrt{\frac{4 \Omega^{2}}{\omega^{2}} - 1}\right),}\tag{5}\end{equation*}
 式中 \(\mathbf{J}_1\) 是一阶贝塞尔函数. 这个解在 \(r = 0\) 时等于零.
@@ -29,26 +25,21 @@
 
 如果发生转动的流体位于半径为 R 的圆柱形壁面以内, 就应当考虑该壁面上的条件 \(v_{r}=0\), 从而得到关系式
 \begin{equation*}\archiveformula{k R \sqrt{\frac{4 \Omega^{2}}{\omega^{2}} - 1} = x_{n}.}\end{equation*}
-
 当 \(n\) 的值已经给定时 (即当流体中已经给出同轴圆柱面的数目时), 它给出 \(\omega\) 与 \(k\) 之间的关系.
 
 2. 试推导描述旋转流体中任意的压强小扰动的方程.
 
-\noindent \textbf{解:} 用分量形式写出方程 \eqref{eq:14.3},
+\textbf{解:} 用分量形式写出方程 \eqref{eq:14.3},
 \begin{equation*}\archiveformula{\frac{\partial v_{x}}{\partial t} - 2 \Omega v_{y} = - \frac{1}{\rho} \frac{\partial p^{\prime}}{\partial x}, \quad \frac{\partial v_{y}}{\partial t} + 2 \Omega v_{x} = - \frac{1}{\rho} \frac{\partial p^{\prime}}{\partial y}, \quad \frac{\partial v_{z}}{\partial t} = - \frac{1}{\rho} \frac{\partial p^{\prime}}{\partial z}.}\tag{1}\end{equation*}
-
 分别取这三个方程对 \(x, y, z\) 的导数并把结果相加，根据方程 \(\operatorname{div} \pmb{v} = 0\) 得到
 \begin{equation*}\archiveformula{\frac{1}{\rho} \Delta p^{\prime} = 2 \Omega \left(\frac{\partial v_{y}}{\partial x} - \frac{\partial v_{x}}{\partial y}\right).}\end{equation*}
-
 取这个方程对 \(t\) 的导数, 再利用方程 (1), 结果是
 \begin{equation*}\archiveformula{\frac{1}{\rho} \frac{\partial}{\partial t} \Delta p^{\prime} = 4 \Omega^{2} \frac{\partial v_{z}}{\partial z}.}\end{equation*}
-
 再次对 \(t\) 求导, 最终给出方程
 \begin{equation*}\archiveformula{\frac{\partial^{2}}{\partial t^{2}} \Delta p^{\prime} + 4 \Omega^{2} \frac{\partial^{2} p^{\prime}}{\partial z^{2}} = 0.}\tag{2}\end{equation*}
 
 对于频率为 \(\omega\) 的周期性扰动，此方程化为
 \begin{equation*}\archiveformula{\frac{\partial^{2} p^{\prime}}{\partial x^{2}} + \frac{\partial^{2} p^{\prime}}{\partial y^{2}} + \left(1 - \frac{4 \Omega^{2}}{\omega^{2}}\right) \frac{\partial^{2} p^{\prime}}{\partial z^{2}} = 0.}\tag{3}\end{equation*}
-
 若波具有\eqref{eq:14.5}的形式，则由此显然可知，色散关系就是前面已经得到的\eqref{eq:14.8}，并且 \(\omega < 2\Omega\) ，而方程(3)中 \(\partial^2 p' / \partial z^2\) 的系数小于零．源自一点的扰动沿一个圆锥的表面传播，该圆锥以 \(\pmb{\Omega}\) 为轴，以 \(2\theta\) 为孔径角，其中 \(\sin \theta = \omega / 2\Omega\)
 
 当 \(\omega > 2\Omega\) 时, 方程 (3) 中 \(\partial^2 p' / \partial z^2\) 的系数大于零, 并且只要沿 \(z\) 轴进行显而易见的尺度变换, 就可以把这个方程化为拉普拉斯方程. 这时, 源自一点的扰动对全部流体都有影响, 它按照到扰动源距离的幂次规律衰减.

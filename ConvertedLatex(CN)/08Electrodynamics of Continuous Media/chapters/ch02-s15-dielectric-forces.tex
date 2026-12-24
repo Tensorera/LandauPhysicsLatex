@@ -7,7 +7,6 @@
 
 大家知道, 作用在物体某有限体积上的力, 可以化为作用于该体积表面上的力 (参阅本教程第七卷 §2). 这一情况是动量守恒定律的结果. 体积 dV 内物质所受到的力是单位时间内它的动量的变化, 这个动量变化必须等于相同时间内经过表面进入该体积内的动量. 如果用 \(-\sigma_{ik}\) 表示动量流张量, 则\footnote{注意不要将力的分量 \(f_{i}\) 与表面积分量 \(df_{k}\) 相混淆.}
 \begin{equation*}\archiveformula{\int f_{i} \mathrm{d} V = \oint \sigma_{i k} \mathrm{d} f_{k},}\tag{15.1}\label{eq:15.1}\end{equation*}
-
 等式右端的积分对体积 V 的表面进行. 张量 \(\sigma_{ik}\) 称为应力张量. 显然
 \begin{equation*}\archiveformula{\sigma_{i k} \mathrm{d} f_{k} = \sigma_{i k} n_{k} \mathrm{d} f}\end{equation*}
 是作用于面积元 \(\mathrm{d}f\) 上的力的第 \(i\) 个分量 ( \(n\) 是表面法线方向的单位矢量, 指向体积外).
@@ -17,10 +16,8 @@
 % Source PDF p. 96
 把 \eqref{eq:15.1} 式的面积分变换为体积分, 我们得到
 \begin{equation*}\archiveformula{\int f_{i} \mathrm{d} V = \int \frac{\partial \sigma_{i k}}{\partial x_{k}} \mathrm{d} V,}\end{equation*}
-
 由于积分体积是任意的, 由此得到
 \begin{equation*}\archiveformula{f_{i} = \frac{\partial \sigma_{i k}}{\partial x_{k}}.}\tag{15.2}\label{eq:15.2}\end{equation*}
-
 这是用应力张量表示体积力的熟知公式.
 
 现在我们来计算应力张量. 表面上任一小区域均可以视为平面, 而这一小区域附近的物体性质及电场也可以看成是均匀的. 为了使推导简化, 不失普遍性, 我们可以研究处于均匀电场中的均匀 (指成分、密度和温度) 物质平行平面层 (层厚 \(h\) )\footnote{出于同样的理由, 我们在应力张量内略去了那些可能与温度、电场等的梯度有关的项. 不过这些项与未包含导数的项相比几乎为零, 就如同在 D 与 E 的关系中可能出现的含有导数的那些小项一样.}. 这个电场可以设想为由加在物质层表面上的导电平面 (电容器极板) 所产生的.
@@ -47,18 +44,14 @@
 \begin{equation*}\archiveformula{\begin{array}{r l} \sigma_{i k} \xi_{i} n_{k} & = \frac{1}{4 \pi} (\boldsymbol{n} \cdot \boldsymbol{D}) (\symbf{\xi} \cdot \boldsymbol{E}) - (\symbf{\xi} \cdot \boldsymbol{n}) \rho \frac{\partial \widetilde {F}}{\partial \rho} + (\symbf{\xi} \cdot \boldsymbol{n}) \widetilde {F} \\ & = \left\{\frac{E_{i} D_{k}}{4 \pi} - \rho \frac{\partial \widetilde {F}}{\partial \rho} \delta_{i k} + \widetilde {F} \delta_{i k} \right\} \xi_{i} n_{k}. \end{array}}\end{equation*}
 由此终于得到应力张量的表达式:
 \begin{equation*}\archiveformula{\sigma_{i k} = \left[ \widetilde {F} - \rho \left(\frac{\partial \widetilde {F}}{\partial \rho}\right)_{\boldsymbol{E}, T} \right] \delta_{i k} + \frac{E_{i} D_{k}}{4 \pi}.}\tag{15.7}\label{eq:15.7}\end{equation*}
-
 在各向同性介质内, 即本节研究的情况, E 和 D 的方向重合. 因此, \(E_{i}D_{k} = E_{k}D_{i}\), 张量 \eqref{eq:15.7} 理所当然地是对称张量\footnote{在上述推导中, E 的方向与 n 的方向相同这一事实并不重要, 因为 \(\sigma_{ik}\) 显然只依赖于 E 的方向, 而不依赖于 n 的方向.}.
 
 在 \(D = \varepsilon E\) 的线性关系下, 我们有
 \begin{equation*}\archiveformula{\widetilde {F} = F_{0} (\rho , T) - \frac{\varepsilon E^{2}}{8 \pi}}\tag{15.8}\label{eq:15.8}\end{equation*}
-
 (见 \eqref{eq:10.17} 式). \(F_{0}\) 是电场不存在时物质单位体积内的自由能. 按照熟知的热力学关系式, 单位质量物质的自由能对比体积的导数等于压强:
 \begin{equation*}\archiveformula{\left(\frac{\partial}{\partial(1 / \rho)} \frac{F_{0}}{\rho}\right)_{T} = F_{0} - \rho \left(\frac{\partial F_{0}}{\partial \rho}\right)_{T} = - P_{0};}\end{equation*}
-
 \(P_{0} = P_{0}(\rho, T)\) 是电场不存在时 \(\rho\) 和 \(T\) 值保持给定值的介质内的压强. 因此, 把 \eqref{eq:15.8} 式代入 \eqref{eq:15.7} 式后, 我们得到
 \begin{equation*}\archiveformula{\sigma_{i k} = - P_{0} (\rho , T) \delta_{i k} - \frac{E^{2}}{8 \pi} \left[ \varepsilon - \rho \left(\frac{\partial \varepsilon}{\partial \rho}\right)_{T} \right] \delta_{i k} + \frac{\varepsilon E_{i} E_{k}}{4 \pi}.}\tag{15.9}\label{eq:15.9}\end{equation*}
-
 在真空内, 这个式子转换成众所周知的电场的麦克斯韦应力张量\footnote{见 \hyperref[sec:5]{\S~5} 的第一个脚注.}:
 
 % Source PDF p. 98
@@ -67,32 +60,25 @@
 
 在两种各向同性介质的交界面上, 力的切向分量相等的条件恒满足. 实际上, 把 \eqref{eq:15.7} 式代入 \eqref{eq:15.10} 式, 并取出切向分量, 我们得到
 \begin{equation*}\archiveformula{\pmb {E}_{t} D_{n} = \pmb {E}_{t}^{\prime} D_{n}^{\prime}.}\end{equation*}
-
 但是, 由于 \(\pmb{E}_t\) 和 \(D_n\) 的连续性的边界条件, 这个等式已被满足. 由力的法向分量相等的条件, 可以得到施加在两种介质内的压强差上的非平庸条件.
 
 例如, 我们来研究液体和大气间的交界面 (可以假定后者的 \(\varepsilon = 1\) ). 我们用撇来标记大气中的量, 并利用 \(\sigma_{ik}\) 的表示式 \eqref{eq:15.9}, 我们得到
 \begin{equation*}\archiveformula{- P_{0} (\rho , T) + \frac{E^{2}}{8 \pi} \rho \left(\frac{\partial \varepsilon}{\partial \rho}\right)_{T} + \frac{\varepsilon}{8 \pi} (E_{n}^{2} - E_{t}^{2}) = - P_{\mathrm{atm}} + \frac{1}{8 \pi} (E_{n}^{\prime 2} - E_{t}^{\prime 2}).}\end{equation*}
-
 考虑到边界条件; \(E_{t} = E_{t}^{\prime},\allowbreak D_{n} = \varepsilon E_{n} = D_{n}^{\prime} = E_{n}^{\prime}\), 可以将以上等式改写成
 \begin{equation*}\archiveformula{P_{0} (\rho , T) - P_{\mathrm{atm}} = \frac{\rho E^{2}}{8 \pi} \left(\frac{\partial \varepsilon}{\partial \rho}\right)_{T} - \frac{\varepsilon - 1}{8 \pi} (\varepsilon E_{n}^{2} + E_{t}^{2}).}\tag{15.11}\label{eq:15.11}\end{equation*}
-
 应当把这个关系式理解为由液体内的电场强度确定液面附近液体密度 \(\rho\) 的方程式.
 
 现在我们来求出作用于介电介质内的体积力, 按照 \eqref{eq:15.2} 式对 \eqref{eq:15.9} 式求微商, 我们得到
 \begin{equation*}\archiveformula{f_{i} = \frac{\partial}{\partial x_{i}} \left[ - P_{0} + \frac{E^{2}}{8 \pi} \rho \left(\frac{\partial \varepsilon}{\partial \rho}\right)_{T} \right] - \frac{E^{2}}{8 \pi} \frac{\partial \varepsilon}{\partial x_{i}} + \frac{1}{4 \pi} \left[ - \frac{\varepsilon}{2} \frac{\partial}{\partial x_{i}} E^{2} + \frac{\partial}{\partial x_{k}} (E_{i} D_{k}) \right].}\end{equation*}
-
 考虑到方程 \(\operatorname{div} D \equiv \partial D_k / \partial x_k = 0\) ，上式右端后一个方括号内的表达式变为以下两项之和：
 \begin{equation*}\archiveformula{- \varepsilon E_{k} \frac{\partial E_{k}}{\partial x_{i}} + D_{k} \frac{\partial E_{i}}{\partial x_{k}} = - D_{k} \left(\frac{\partial E_{k}}{\partial x_{i}} - \frac{\partial E_{i}}{\partial x_{k}}\right),}\end{equation*}
-
 但由于 \(\operatorname{rot} E = 0\), 这个表达式变为零. 于是我们得到
 \begin{equation*}\archiveformula{\boldsymbol{f} = - \operatorname{grad} P_{0} (\rho , T) + \frac{1}{8 \pi} \operatorname{grad} \left[ E^{2} \rho \left(\frac{\partial \varepsilon}{\partial \rho}\right)_{T} \right] - \frac{E^{2}}{8 \pi} \operatorname{grad} \varepsilon}\tag{15.12}\label{eq:15.12}\end{equation*}
-
 (H. 亥姆霍兹, 1881)
 
 % Source PDF p. 99
 如果介电体内有体密度为 \(\rho_{\mathrm{ex}}\) 的外电荷, 那么, 在 \(\pmb{f}\) 力上还必须加上一项 \(E \operatorname{div} D / 4\pi\), 因为 \(\operatorname{div} D = 4\pi \rho_{\mathrm{ex}}\), 因而这一项等于
 \begin{equation*}\archiveformula{\rho_{\mathrm{ex}} \pmb {E};}\tag{15.13}\label{eq:15.13}\end{equation*}
-
 但是不能认为这一结果是不证自明的 (参见 \hyperref[sec:16]{\S~16} 习题 3).
 
 如在 \hyperref[sec:7]{\S~7} 中曾提到的, 在气体中可认为 \(\varepsilon - 1\) 之差与密度成正比. 此时 \(\rho \partial \varepsilon / \partial \rho = \varepsilon - 1\), 且 \eqref{eq:15.12}式取更为简单的形式:
@@ -100,20 +86,16 @@
 
 \eqref{eq:15.12} 式无论对于组分均匀的或非均匀的介质都适用. 在非均匀介质内, \(\varepsilon\) 不仅是 \(\rho\) 和 \(T\) 的函数, 而且也是沿介质而变化的混合物浓度的函数. 但在组分均匀的介质内, \(\varepsilon\) 只是 \(\rho\) 和 \(T\) 的函数, 而 \(\operatorname{grad} \varepsilon\) 可以展开为
 \begin{equation*}\archiveformula{\nabla \varepsilon = \left(\frac{\partial \varepsilon}{\partial T}\right)_{\rho} \nabla T + \left(\frac{\partial \varepsilon}{\partial \rho}\right)_{T} \nabla \rho .}\end{equation*}
-
 于是 \eqref{eq:15.12} 式取以下形式:
 \begin{equation*}\archiveformula{\pmb {f} = - \nabla P_{0} (\rho , T) + \frac{\rho}{8 \pi} \nabla \left[ E^{2} \left(\frac{\partial \varepsilon}{\partial \rho}\right)_{T} \right] - \frac{E^{2}}{8 \pi} \left(\frac{\partial \varepsilon}{\partial T}\right)_{\rho} \nabla T.}\tag{15.15}\label{eq:15.15}\end{equation*}
-
 如果物体内的温度为常量, 那么第三项变为零, 而在第一项内, 可以用 \(\rho\nabla\zeta_{0}\) 代替 \(\nabla P_{0}\) (根据无电场时的熟知的化学势的热力学关系: \(\rho d\zeta_{0} = dP_{0} - S_{0}dT\) ), 从而
 \begin{equation*}\archiveformula{\boldsymbol{f} = - \rho \nabla \left[ \zeta_{0} - \frac{E^{2}}{8 \pi} \left(\frac{\partial \varepsilon}{\partial \rho}\right)_{T} \right] = - \rho \nabla \zeta ,}\tag{15.16}\label{eq:15.16}\end{equation*}
 式中 \(\zeta\) 为电场内物质的化学势 (见 \eqref{eq:10.19} 式).
 
 特别是, 当温度为常量时, 力学平衡条件 f = 0 为
 \begin{equation*}\archiveformula{\zeta = \zeta_{0} - \frac{E^{2}}{8 \pi} \left(\frac{\partial \varepsilon}{\partial \rho}\right)_{T} = \mathrm{const}}\tag{15.17}\label{eq:15.17}\end{equation*}
-
 这与普遍的热力学平衡条件一致. 这个条件通常可写为更简单的形式. 在电场作用下, 介质密度的变化与 \(E^2\) 成正比. 因此, 如果没有电场时的介质密度是均匀的, 那么即使在存在电场的情况下, 在 \eqref{eq:15.15} 式后面的两项内也应该令 \(\rho =\) 常数; 在假定线性关系 \(D = \varepsilon E\) 成立的公式内计及 \(\rho\) 的变化超出了这些公式的精确度. 此时由 \eqref{eq:15.15} 式的 \(f\) 等于零, 我们得到当温度为常量时的平衡条件的形式为
 \begin{equation*}\archiveformula{P_{0} (\rho , T) - \frac{\rho E^{2}}{8 \pi} \left(\frac{\partial \varepsilon}{\partial \rho}\right)_{T} = \mathrm{const},}\tag{15.18}\label{eq:15.18}\end{equation*}
-
 % Source PDF p. 100
 这个表达式和 \eqref{eq:15.17} 式的差别是用 \(P_{0}/\rho\) 代替了 \(\zeta_{0}\).
 
@@ -123,8 +105,6 @@
 \begin{equation*}\archiveformula{\varepsilon (\boldsymbol{r} - \boldsymbol{u}) - \varepsilon (\boldsymbol{r}) = - \boldsymbol{u} \cdot \nabla \varepsilon ,}\end{equation*}
 和 (2) 来自与 \(r\) 点物质密度改变有关的变化
 \begin{equation*}\archiveformula{- \left(\frac{\partial \varepsilon}{\partial \rho}\right)_{T} \rho \operatorname{div} \boldsymbol{u},}\end{equation*}
-
 我们知道 (参见本教程第七卷 §1) div u 是体积元的相对变化, 因此密度变化是 \(\delta\rho = -\rho \operatorname{div} u\). 这样一来, 自由能的变分为
 \begin{equation*}\archiveformula{\begin{array}{r l} & {\delta \mathcal{F} = \delta \mathcal{F}_{0} - \int \delta \varepsilon \frac{E^{2}}{8 \pi} \mathrm{d} V} \\ & {\qquad = - \int P_{0} \operatorname{div} \pmb {u} \mathrm{d} V + \int \frac{E^{2}}{8 \pi} \left[ \pmb {u} \cdot \nabla \varepsilon + \left(\frac{\partial \varepsilon}{\partial \rho}\right)_{T} \rho \operatorname{div} \pmb {u} \right] \mathrm{d} V} \end{array}}\tag{15.19}\label{eq:15.19}\end{equation*}
-
 (上式右端第一项是无电场时的自由能变分). 对 \eqref{eq:15.19} 式中带 \(\operatorname{div} \boldsymbol{u}\) 的项进行分部积分, 并与通过力 \(\boldsymbol{f}\) 所做功表示的自由能变分表达式 \(\delta \mathcal{F} = -\int \boldsymbol{u} \cdot \boldsymbol{f} \mathrm{d}V\) 比较, 就可得到公式 \eqref{eq:15.12}.

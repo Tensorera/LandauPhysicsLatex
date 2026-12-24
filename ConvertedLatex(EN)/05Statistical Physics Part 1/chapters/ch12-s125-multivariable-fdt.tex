@@ -5,25 +5,21 @@ The FDT can easily be generalised to the case where several fluctuating quantiti
 \begin{equation*}\archiveformula{\hat{V} = - \hat{x}_{i} f_{i} (t),}\tag{125.1}\label{eq:125.1}\end{equation*}
 and are the coefficients in the linear relation between the Fourier components of the mean values \(\overline{x}_{i}(t)\) and the generalised forces \(f_{i}(t)\):
 \begin{equation*}\archiveformula{\overline{{{x_{i \omega}}}} = \alpha_{i k} (\omega) f_{k \omega}.}\tag{125.2}\label{eq:125.2}\end{equation*}
-
 The change in the energy of the system is expressed in terms of the external perturbation by
 \begin{equation*}\archiveformula{\dot{E} = - \dot{f}_{i} \overline{{{x_{i}}}}.}\tag{125.3}\label{eq:125.3}\end{equation*}
-
 This formula, like \eqref{eq:123.10}, is generally used in particular applications of the theory to establish the actual relationship between the quantities \(x_{i}\) and \(f_{i}\).
 
 The spectral densities of fluctuations are defined in terms of the mean values of the symmetrised operator products:
-\begin{equation*}\archiveformula{\frac{1}{2} \langle \hat{x}_{i \omega} \hat{x}_{k \omega^{\prime}} + \hat{x}_{k \omega^{\prime}} \hat{x}_{l \omega} \rangle = 2 \pi (x_{i} x_{k})_{\omega} \delta(\omega + \omega^{\prime}),}\tag{125.4}\label{eq:125.4}\end{equation*}
+\begin{equation*}\archiveformula{\frac{1}{2} \langle \hat{x}_{i \omega} \hat{x}_{k \omega^{\prime}} + \hat{x}_{k \omega^{\prime}} \hat x_{i\omega} \rangle = 2 \pi (x_{i} x_{k})_{\omega} \delta(\omega + \omega^{\prime}),}\tag{125.4}\label{eq:125.4}\end{equation*}
 % Source PDF p. 408
 which generalise the expression \eqref{eq:122.8}. A calculation of this mean value as the diagonal (nn) matrix element, as in the derivation of \eqref{eq:124.3}, gives the result
 \begin{equation*}\archiveformula{\begin{array}{r l} (x_{i} x_{k})_{\omega} & = \pi \sum_{m} \{(x_{i})_{n m} (x_{k})_{m n} \delta(\omega + \omega_{n m}) \\ & \quad + (x_{k})_{n m} (x_{i})_{m n} \delta(\omega + \omega_{m n}) \}. \end{array}}\tag{125.5}\label{eq:125.5}\end{equation*}
-
 Let a periodic perturbation with
 \begin{equation*}\archiveformula{f_{i} (t) = \frac{1}{2} (f_{0 i} e^{- i \omega t} + f_{0 i}^{*} e^{i \omega t})}\tag{125.6}\label{eq:125.6}\end{equation*}
 act on the system. The response is
 \begin{equation*}\archiveformula{\overline{{{x_{i}}}} (t) = \frac{1}{2} [ \alpha_{i k} (\omega) f_{0 k} e^{- i \omega t} + \alpha_{i k}^{*} (\omega) f_{0 k}^{*} e^{i \omega t} ].}\tag{125.7}\label{eq:125.7}\end{equation*}
-
 Substituting these two equations in \eqref{eq:125.3} and averaging over the period of the perturbation, we obtain instead of \eqref{eq:123.11} the following expression for the energy dissipation:
-\begin{equation*}\archiveformula{Q = \frac{1}{4} i \omega (\alpha_{i k}^{*} - \alpha_{k l}) f_{0 l} f_{0 k}^{*}.}\tag{125.8}\label{eq:125.8}\end{equation*}
+\begin{equation*}\archiveformula{Q = \frac{1}{4} i \omega (\alpha_{ik}^*-\alpha_{ki})f_{0i}f_{0k}^*.}\tag{125.8}\label{eq:125.8}\end{equation*}
 
 On the other hand, a calculation similar to the derivation of \eqref{eq:124.7} gives
 \begin{equation*}\archiveformula{\begin{array}{l} Q = \frac{\pi}{2 \hbar} \omega \sum_{m} f_{0 i} f_{0 k}^{*} [ (x_{i})_{m n} (x_{k})_{n m} \delta(\omega + \omega_{n m}) \\ - (x_{i})_{n m} (x_{k})_{m n} \delta(\omega + \omega_{m n}) ], \end{array}}\end{equation*}
@@ -31,69 +27,61 @@ and a comparison with \eqref{eq:125.8} shows that
 \begin{equation*}\archiveformula{\begin{array}{r l} \alpha_{i k}^{*} - \alpha_{k i} = & - \frac{2 \pi i}{\hbar} \sum_{m} [ (x_{i})_{m n} (x_{k})_{n m} \delta(\omega + \omega_{n m}) \\ & - (x_{i})_{n m} (x_{k})_{m n} \delta(\omega + \omega_{m n}) ]. \end{array}}\tag{125.9}\label{eq:125.9}\end{equation*}
 
 Finally, averaging \eqref{eq:125.5} and \eqref{eq:125.9} over the Gibbs distribution as in \hyperref[sec:124]{\S~124}, we find the following generalisation of the FDT \eqref{eq:124.9}:
-\begin{equation*}\archiveformula{(x_{i} x_{k})_{\omega} = \frac{1}{2} i \hbar (\alpha_{k l}^{*} - \alpha_{i k}) \coth (\hbar \omega / 2 T).}\tag{125.10}\label{eq:125.10}\end{equation*}
+\begin{equation*}\archiveformula{(x_{i} x_{k})_{\omega} = \frac{1}{2} i \hbar (\alpha_{ki}^*-\alpha_{ik}) \coth (\hbar \omega / 2 T).}\tag{125.10}\label{eq:125.10}\end{equation*}
 
 As in formulae \eqref{eq:124.11} and \eqref{eq:124.12}, we can express \eqref{eq:125.10} in terms of fictitious random forces whose action would give a result equivalent to the spontaneous fluctuations of the \(x_{i}\). To do so, we write
-\begin{equation*}\archiveformula{x_{i \omega} = \alpha_{i k} f_{k \omega}, \quad f_{i \omega} = \alpha_{i k}^{- 1} x_{k \omega}}\tag{125.11}\label{eq:125.11}\end{equation*}
+\begin{equation*}\archiveformula{x_{i \omega} = \alpha_{i k} f_{k \omega}, \quad f_{i \omega} = (\alpha^{-1})_{ik}x_{k\omega}}\tag{125.11}\label{eq:125.11}\end{equation*}
 and
-\begin{equation*}\archiveformula{(f_{i} f_{k})_{\omega} = \alpha^{- 1}_{l l} \alpha^{- 1}_{k m} (x_{l} x_{m})_{\omega}.}\end{equation*}
-
+\begin{equation*}\archiveformula{(f_if_k)_\omega=(\alpha^{-1})_{il}(\alpha^{-1})_{km}^*(x_lx_m)_\omega.}\end{equation*}
 Substitution of \eqref{eq:125.10} gives
 \begin{equation*}\archiveformula{(f_{i} f_{k})_{\omega} = \frac{1}{2} i \hbar (\alpha^{- 1}_{i k} - \alpha^{- 1 *}_{k i}) \coth (\hbar \omega / 2 T).}\tag{125.12}\label{eq:125.12}\end{equation*}
 
 % Source PDF p. 409
-From these results we can draw some conclusions concerning the symmetry properties of the generalised susceptibilities \(\alpha_{ik}(\omega)\) (H. B. Callen, M. L. Barasch, J.L. Jackson and R.F. Greene, 1952). Let us first suppose that the quantities \(x_{i}\) and \(x_{k}\) are invariant under time reversal; then their operators \(\hat{x}_{i}\) and \(\hat{x}_{k}\) are real. We shall also suppose that the body has no magnetic structure (see the first footnote to \hyperref[sec:128]{\S~128}) and is not in an external magnetic field; then the wave functions of its stationary states are also real,\footnote{The exact energy levels of a system of interacting particles can be degenerate only with respect to the directions of the total angular momentum of the system. This source of degeneracy can be eliminated by assuming the body to be enclosed in a vessel with immovable walls. The energy levels of the body will not then be degenerate, and so the corresponding exact wave functions can be taken as real.} and consequently so are the matrix elements of the quantities \(x\). Since the matrices \(x_{nm}\) are Hermitian, we have \(x_{nm} = x_{mn}^{*} = x_{mn}\). Then the right-hand side of \eqref{eq:125.9}, and consequently the left-hand side, are symmetrical in the suffixes \(i\) and \(k\). Hence \(\alpha_{ik}^{*} - \alpha_{kl} = \alpha_{kl}^{*} - \alpha_{ik}\) or \(\alpha_{ik} + \alpha_{ik}^{*} = \alpha_{kl} + \alpha_{kl}^{*}\), i.e. we conclude that the real part of \(\alpha_{ik}\) is symmetric.
+Time reversal constrains the susceptibilities \(\alpha_{ik}(\omega)\) (H. B. Callen, M. L. Barasch, J. L. Jackson and R. F. Greene, 1952). First consider time-even \(x_i,x_k\) in a time-reversal-invariant system. In a real representation the Hermitian matrix elements of these operators obey \(x_{nm}=x_{mn}\). This makes the right-hand side of \eqref{eq:125.9} symmetric under exchange of \(i,k\), so \(\operatorname{Re}\alpha_{ik}=\operatorname{Re}\alpha_{ki}\). The same argument applies after summing over time-reversed partners in the presence of degeneracy.
 
 But the real and imaginary parts \((\alpha_{ik}^{\prime}\) and \(\alpha_{ik}^{\prime\prime})\) of each \(\alpha_{ik}\) are related by linear integral equations, namely Kramers and Kronig's formulae. Hence the symmetry of \(\alpha_{ik}^{\prime}\) implies that of \(\alpha_{ik}^{\prime\prime}\) and therefore that of \(\alpha_{ik}\) itself. Our final result is therefore
 \begin{equation*}\archiveformula{\alpha_{i k} (\omega) = \alpha_{k i} (\omega).}\tag{125.13}\label{eq:125.13}\end{equation*}
-
 These relationships are somewhat modified if the body is in an external magnetic field H. The wave functions of a system in a magnetic field are not real, but have the property \(\psi^{*}(\mathbf{H}) = \psi(-\mathbf{H})\). Accordingly the matrix elements of the quantities x are such that \(x_{nm}(\mathbf{H}) = x_{mn}(-\mathbf{H})\), and the expression on the right of \eqref{eq:125.9} is unchanged, when the suffixes i and k are transposed, only if the sign of H is simultaneously changed. We therefore obtain the relation
 \begin{equation*}\archiveformula{\alpha_{i k}^{*} (\mathbf{H}) - \alpha_{k i} (\mathbf{H}) = \alpha_{k i}^{*} (- \mathbf{H}) - \alpha_{i k} (- \mathbf{H}).}\end{equation*}
 
 Another relation is given by Kramers and Kronig's formula \eqref{eq:123.14}, according to which
 \begin{equation*}\archiveformula{\alpha_{k i} = i \hat{J} (\alpha_{k i}),}\end{equation*}
 where \(\hat{J}\) is a real linear operator. Adding this to the Hermitian conjugate equation \(\alpha_{ik}^{*} = -i\hat{J} (\alpha_{ik}^{*})\), we obtain
-\begin{equation*}\archiveformula{\alpha_{i k}^{*} + \alpha_{k l} = - i \hat{J} (\alpha_{i k}^{*} - \alpha_{k l});}\end{equation*}
-here all the \(\alpha_{lk}\) are, of course, taken for a fixed value of H. Hence we see that, if the difference \(\alpha_{lk}^{*} - \alpha_{kl}\) has a particular symmetry property, then so has the sum \(\alpha_{ik}^{*} + \alpha_{ki}\), and therefore \(\alpha_{ik}\) itself. Thus
+\begin{equation*}\archiveformula{\alpha_{i k}^{*} + \alpha_{ki} = - i \hat{J} (\alpha_{i k}^{*} - \alpha_{ki});}\end{equation*}
+here all the \(\alpha_{ik}\) are, of course, taken for a fixed value of H. Hence we see that, if the difference \(\alpha_{ik}^{*} - \alpha_{kl}\) has a particular symmetry property, then so has the sum \(\alpha_{ik}^{*} + \alpha_{ki}\), and therefore \(\alpha_{ik}\) itself. Thus
 % Source PDF p. 410
 \begin{equation*}\archiveformula{\alpha_{i k} (\omega ; \mathbf{H}) = \alpha_{k i} (\omega ; - \mathbf{H}).}\tag{125.14}\label{eq:125.14}\end{equation*}
 
-Finally, let the quantities x include some which change sign under time reversal. The operator corresponding to such a quantity is purely imaginary, and so \(x_{mn} = x_{mn}^{*} = -x_{mn}\). If the two quantities \(x_{i}, x_{k}\) are both of this kind, the derivation of \eqref{eq:125.13} is unaffected, but if only one of them changes sign under time reversal, the right-hand side of equation \eqref{eq:125.9} changes sign when the suffixes i, k are interchanged. Accordingly \eqref{eq:125.13} becomes
+Finally, let the quantities x include some which change sign under time reversal. The operator corresponding to such a quantity is purely imaginary, and so \(x_{mn}^*=-x_{mn}\). If the two quantities \(x_{i}, x_{k}\) are both of this kind, the derivation of \eqref{eq:125.13} is unaffected, but if only one of them changes sign under time reversal, the right-hand side of equation \eqref{eq:125.9} changes sign when the suffixes i, k are interchanged. Accordingly \eqref{eq:125.13} becomes
 \begin{equation*}\archiveformula{\alpha_{i k} (\omega) = - \alpha_{k i} (\omega).}\tag{125.15}\label{eq:125.15}\end{equation*}
-
 For a body in a magnetic field we have
 \begin{equation*}\archiveformula{\alpha_{i k} (\omega ; \mathbf{H}) = - \alpha_{k i} (\omega ; - \mathbf{H}).}\tag{125.16}\label{eq:125.16}\end{equation*}
 
-All these relations can, of course, be derived also from formula \eqref{eq:125.10} as a consequence of the symmetry of the fluctuations with respect to time. For example, if the two quantities \(x_{l}\) and \(x_{k}\) behave in the same way under time reversal, then the symmetry mentioned implies that \((x_{l}, x_{k})_{\omega}\) is real and symmetric in the suffixes \(i\) and \(k\) (see \hyperref[sec:122]{\S~122}). Then the right-hand side of \eqref{eq:125.10} must also be symmetric in these suffixes, and we return to the result \eqref{eq:125.13}. This derivation of the symmetry properties of the generalised susceptibilities is analogous to that of the principle of the symmetry of the kinetic coefficients in \hyperref[sec:120]{\S~120}; we shall see below that formulae \eqref{eq:125.13}-\eqref{eq:125.16} may be regarded as a generalisation of that principle.
+All these relations can, of course, be derived also from formula \eqref{eq:125.10} as a consequence of the symmetry of the fluctuations with respect to time. For example, if the two quantities \(x_i\) and \(x_k\) behave in the same way under time reversal, then the symmetry mentioned implies that \((x_ix_k)_\omega\) is real and symmetric in the suffixes \(i\) and \(k\) (see \hyperref[sec:122]{\S~122}). Then the right-hand side of \eqref{eq:125.10} must also be symmetric in these suffixes, and we return to the result \eqref{eq:125.13}. This derivation of the symmetry properties of the generalised susceptibilities is analogous to that of the principle of the symmetry of the kinetic coefficients in \hyperref[sec:120]{\S~120}; we shall see below that formulae \eqref{eq:125.13}-\eqref{eq:125.16} may be regarded as a generalisation of that principle.
 
 The relation between the generalised susceptibilities and the kinetic coefficients is shown by comparing the FDT with the theory of quasi-stationary fluctuations of several variables. We shall give the relevant formulae without reiterating all the arguments similar to those at the end of \hyperref[sec:124]{\S~124} for the case of a single variable.
 
-The static values of the susceptibilities are related to the entropy expansion coefficients \(\beta_{lk}\) by
+The static values of the susceptibilities are related to the entropy expansion coefficients \(\beta_{ik}\) by
 \begin{equation*}\archiveformula{T \alpha_{i k} (0) = \beta^{- 1}_{i k}.}\end{equation*}
-
 The displacement of the equilibrium state when static forces \(f_{k}\) act on the system is therefore given by
 \begin{equation*}\archiveformula{\overline{{{x_{i}}}} = \alpha_{i k} (0) f_{k} = \beta^{- 1}_{i k} f_{k} / T, \quad \overline{{{X_{i}}}} = \beta_{i k} \overline{{{x_{k}}}} = f_{i} / T.}\end{equation*}
-
 The macroscopic equations of motion of a non-equilibrium system under the action of quasi-static forces \(f_{k}(t)\) may be written
 \begin{equation*}\archiveformula{\dot{x}_{i} = - \gamma_{i k} (X_{k} - f_{k} / T),}\tag{125.17}\label{eq:125.17}\end{equation*}
 which differs from \eqref{eq:120.5} in that \(X_{k}\) is replaced by \(X_{k}-f_{k}/T\).
 
 % Source PDF p. 411
 Substituting in \eqref{eq:125.17} \(x_{i}(t)\) and \(f_{i}(t)\) as the periodic functions \eqref{eq:125.6}, \eqref{eq:125.7} (with the \(X_{k}\) written as the linear combinations \(X_{k} = \beta_{kl}x_{l}\) ), we obtain
-\begin{equation*}\archiveformula{- i \omega \alpha_{l m} f_{0 m} = - \gamma_{i k} \beta_{k l} \alpha_{l m} f_{0 m} + \frac{1}{T} \gamma_{i m} f_{0 m},}\end{equation*}
+\begin{equation*}\archiveformula{-i\omega\alpha_{im} f_{0 m} = - \gamma_{i k} \beta_{k l} \alpha_{l m} f_{0 m} + \frac{1}{T} \gamma_{i m} f_{0 m},}\end{equation*}
 whence, since the \(f_{0m}\) are arbitrary, we have the relations
-\begin{equation*}\archiveformula{- i \omega \alpha_{l m} + \gamma_{i k} \beta_{k l} \alpha_{l m} = \frac{1}{T} \gamma_{i m}}\end{equation*}
+\begin{equation*}\archiveformula{-i\omega\alpha_{im} + \gamma_{i k} \beta_{k l} \alpha_{l m} = \frac{1}{T} \gamma_{i m}}\end{equation*}
 or
 \begin{equation*}\archiveformula{\alpha_{i k} = \frac{1}{T} (\beta - i \omega \gamma^{- 1})_{i k}^{- 1}.}\tag{125.18}\label{eq:125.18}\end{equation*}
-
 These are the required relations between the \(\alpha_{lk}\) and the kinetic coefficients \(\gamma_{lk}\).
 
 The quantities \(\beta_{ik}\) are by definition symmetric with respect to their suffixes (being the derivatives \(-\partial^2 S / \partial x_i \partial x_k\) ). Hence the symmetry of the \(\alpha_{ik}\) implies that of the \(\gamma_{ik}\), i.e. the ordinary principle of the symmetry of the kinetic coefficients.
 
 Regarding the \(f_{k}\) in equations \eqref{eq:125.17} as random forces, and substituting \eqref{eq:125.18} in \eqref{eq:125.12}, we obtain
-\begin{equation*}\archiveformula{(f_{i} f_{k})_{\omega} = \frac{\hbar \omega T}{2} (\gamma^{- 1}_{i k} + \gamma^{- 1}_{k l}) \coth \frac{\hbar \omega}{2 T}.}\end{equation*}
-
+\begin{equation*}\archiveformula{(f_{i} f_{k})_{\omega} = \frac{\hbar \omega T}{2} (\gamma^{- 1}_{i k} + \gamma^{-1}_{ki}) \coth \frac{\hbar \omega}{2 T}.}\end{equation*}
 If the random forces \(y_{i}\) are defined as in \eqref{eq:122.20}, then \(y_{i} = \gamma_{ik} f_{k} / T\), and their spectral distribution is
 \begin{equation*}\archiveformula{(y_{i} y_{k})_{\omega} = \frac{\hbar \omega}{2 T} (\gamma_{i k} + \gamma_{k i}) \coth \frac{\hbar \omega}{2 T}.}\tag{125.19}\label{eq:125.19}\end{equation*}
-
 This relation differs from formula \eqref{eq:122.21} by the same factor \eqref{eq:124.19}, which tends to unity in the classical limit.

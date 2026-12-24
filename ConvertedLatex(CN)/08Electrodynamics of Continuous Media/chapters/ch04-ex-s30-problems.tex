@@ -3,47 +3,38 @@
 % Source PDF p. 160
 1. 试求闭合线电流的磁场的标势.
 
-\noindent \textbf{解:} 把回路积分变换为对回路所围成面积的积分, 我们得到
+\textbf{解:} 把回路积分变换为对回路所围成面积的积分, 我们得到
 \begin{equation*}\archiveformula{\pmb {A} = \frac{J}{c} \oint \frac{\mathrm{d} \pmb {l}}{R} = \frac{J}{c} \int \mathrm{d} \pmb {f} \times \nabla \frac{1}{R}, \quad \pmb {B} = \operatorname{rot} \pmb {A} = - \frac{J}{c} \int(\mathrm{d} \pmb {f} \cdot \nabla) \nabla \frac{1}{R}}\end{equation*}
-
 (变换时必须考虑到 \(\Delta (1 / R) = 0\) ), 与 \(B = -\mathrm{grad}\psi\) 比较, 我们求得标势为
 \begin{equation*}\archiveformula{\psi = \frac{J}{c} \int \mathrm{d} \boldsymbol{f} \cdot \nabla \frac{1}{R} = - \frac{J}{c} \int \frac{\mathrm{d} \boldsymbol{f} \cdot \boldsymbol{R}}{R^{3}}.}\end{equation*}
-
 从几何上说, 上式中积分代表从场的观察点处看到的闭合回路所张的立体角 \(\Omega\). 上面正文中提到标势的多值性表现为, 当观察点沿着环绕导线的闭合线路移动时, 立体角 \(\Omega\) 达到 \(2\pi\) 后改变符号, 变成 \(-2\pi\).
-
 \archivenote{\(\mu = 1\)}
-
 \archivenote{① 在习题 1-4 内假定处处 \(\mu = 1\).}
 
 % Source PDF p. 161
 2. 试求半径为 a 的圆形线电流的磁场.
 
-\noindent \textbf{解：}选择柱面坐标系 \(r, \varphi, z\) 的原点在圆心上，而且 \(\varphi\) 角从穿过 \(z\) 轴和场的观察点的平面算起。于是矢势只有分量 \(A_{\varphi} = A(r, z)\) ，根据 \eqref{eq:30.14} 式我们写出
+\textbf{解：}选择柱面坐标系 \(r, \varphi, z\) 的原点在圆心上，而且 \(\varphi\) 角从穿过 \(z\) 轴和场的观察点的平面算起。于是矢势只有分量 \(A_{\varphi} = A(r, z)\) ，根据 \eqref{eq:30.14} 式我们写出
 \begin{equation*}\archiveformula{A_{\varphi} = \frac{J}{c} \oint \frac{\cos \varphi \mathrm{d} l}{R} = \frac{2 J}{c} \int_{0}^{\pi} \frac{a \cos \varphi \mathrm{d} \varphi}{(a^{2} + r^{2} + z^{2} - 2 a r \cos \varphi)^{1 / 2}}.}\end{equation*}
-
 由 \(\varphi = \pi + 2\theta\) 引进新变数 \(\theta\), 于是可以把以上表达式改写为以下形式
 \begin{equation*}\archiveformula{A_{\varphi} = \frac{4 J}{c k} \sqrt{\frac{a}{r}} \left[ \left(1 - \frac{k^{2}}{2}\right) K - E \right],}\end{equation*}
 其中
 \begin{equation*}\archiveformula{k^{2} = \frac{4 a r}{(a + r)^{2} + z^{2}},}\end{equation*}
 而 K 和 E 是第一类和第二类完全椭圆积分:
 \begin{equation*}\archiveformula{K = \int_{0}^{\pi / 2} \frac{\mathrm{d} \theta}{\sqrt{1 - k^{2} \sin^{2} \theta}}, E = \int_{0}^{\pi / 2} \sqrt{1 - k^{2} \sin^{2} \theta} \mathrm{d} \theta .}\end{equation*}
-
 于是我们求得磁感应强度的分量为
 \begin{equation*}\archiveformula{B_{\varphi} = 0, \quad B_{r} = - \frac{\partial A_{\varphi}}{\partial z} = \frac{J}{c} \frac{2 z}{r \sqrt{(a + r)^{2} + z^{2}}} \left[ - K + \frac{a^{2} + r^{2} + z^{2}}{(a - r)^{2} + z^{2}} E \right],}\end{equation*}
 \begin{equation*}\archiveformula{B_{z} = \frac{1}{r} \frac{\partial}{\partial r} (r A_{\varphi}) = \frac{J}{c} \frac{2}{\sqrt{(a + r)^{2} + z^{2}}} \left[ K + \frac{a^{2} - r^{2} - z^{2}}{(a - r)^{2} + z^{2}} E \right],}\end{equation*}
 其中我们使用了很容易验证的公式:
 \begin{equation*}\archiveformula{\frac{\partial K}{\partial k} = \frac{E}{k (1 - k^{2})} - \frac{K}{k}, \quad \frac{\partial E}{\partial k} = \frac{E - K}{k}.}\end{equation*}
-
 在坐标轴上 \((r = 0)\)
 \begin{equation*}\archiveformula{B_{r} = 0, \quad B_{z} = \frac{2 \pi a^{2} J}{c (a^{2} + z^{2})^{3 / 2}},}\end{equation*}
-
 这两个公式用直接的初等计算也可以得到.
 
 3. 试确定无限长柱形导体中柱形小孔内的磁场, 沿导体流过的电流均匀地分布于导体截面上 (\hyperref[fig:18]{图 18}).
 
-\noindent \textbf{解:} 如果柱体没有小孔, 则柱体内的磁场等于
+\textbf{解:} 如果柱体没有小孔, 则柱体内的磁场等于
 \begin{equation*}\archiveformula{H_{x}^{\prime} = - \frac{2 \pi j y}{c}, H_{y}^{\prime} = \frac{2 \pi j x}{c}}\end{equation*}
-
 (柱及孔的尺度以及坐标轴的标记符号如\hyperref[fig:18]{图 18} 所示).
 
 % Source PDF p. 162
@@ -51,44 +42,36 @@
 
 如果内柱体上流过的电流密度为 \(-j\) ，则它在同一观察点处所产生的磁场为
 \begin{equation*}\archiveformula{H_{x}^{\prime \prime} = \frac{2 \pi j y^{\prime}}{c}, H_{y}^{\prime \prime} = - \frac{2 \pi j x^{\prime}}{c}.}\end{equation*}
-
 把这两个场叠加起来, 就得到小孔内的场. 注意到 \(x - x' = OO' = h, y = y'\), 我们求得
 \begin{equation*}\archiveformula{H_{x} = 0, \quad H_{y} = \frac{2 \pi j h}{c} = \frac{2 h J}{(b^{2} - a^{2}) c},}\end{equation*}
-
 也即是所求磁场是沿 \(y\) 轴方向的均匀磁场.
 
 4. 试从 \eqref{eq:30.12} 式推导距离电流很远处场的矢势公式 \eqref{eq:30.16}.
 
-\noindent \textbf{解:} 设 \(R = R_{0} - r\), 其中 \(R_{0}\) 和 r 是从电流区域内某处的坐标原点分别至观察点和体积元 dV 的径矢. 把被积函数表达式展开成 r 的幂级数, 并注意到 \(\int j dV \equiv 0\), 我们得到
+\textbf{解:} 设 \(R = R_{0} - r\), 其中 \(R_{0}\) 和 r 是从电流区域内某处的坐标原点分别至观察点和体积元 dV 的径矢. 把被积函数表达式展开成 r 的幂级数, 并注意到 \(\int j dV \equiv 0\), 我们得到
 \begin{equation*}\archiveformula{A_{i} \approx \frac{R_{k}}{c R^{3}} \int x_{k} j_{i} \mathrm{d} V}\end{equation*}
-
 (略去了 \(R\) 的下角标0). 分部积分恒等式
 \begin{equation*}\archiveformula{\int x_{i} x_{k} \operatorname{div} \boldsymbol{j} \mathrm{d} V = 0,}\end{equation*}
-
 我们得到
 \begin{equation*}\archiveformula{\int(j_{i} x_{k} + j_{k} x_{i}) \mathrm{d} V = 0.}\end{equation*}
-
 因此, 可以把 \(A_{i}\) 改写成
 \begin{equation*}\archiveformula{A_{i} = \frac{R_{k}}{2 c R^{3}} \int(x_{k} j_{i} - x_{i} j_{k}) \mathrm{d} V,}\end{equation*}
-
 这和 \eqref{eq:30.16} 式相同.
 
 % Source PDF p. 163
-5. 试求线电流在磁各向异性介质内所产生的磁场 (A. C. 维格林, 1954). 解: 在导体周围的各向异性介质内, 我们有
+5. 试求线电流在磁各向异性介质内所产生的磁场 (A. C. 维格林, 1954).
+
+解: 在导体周围的各向异性介质内, 我们有
 \begin{equation*}\archiveformula{\operatorname{div} \boldsymbol{B} = \mu_{i k} \frac{\partial H_{k}}{\partial x_{i}} = 0,}\tag{1}\end{equation*}
 其中 \(\mu_{ik}\) 为介质的磁导率张量. 我们不通过 \(B = \operatorname{rot} A\) 引进矢势, 而是引入另一个矢量 \(C\), 它由等式
 \begin{equation*}\archiveformula{H_{i} = e_{i k l} \mu_{k m} \frac{\partial C_{l}}{\partial x_{m}}}\tag{2}\end{equation*}
-
 \((e_{ikl}\) 是反对称单位张量) 定义. 表达式 (2) 也恒满足方程 (1). 对这样求得的矢量 \(\pmb{C}\), 我们还可以加上附加条件
 \begin{equation*}\archiveformula{\operatorname{div} \pmb {C} \equiv \frac{\partial C_{l}}{\partial x_{l}} = 0.}\tag{3}\end{equation*}
-
 把 (2) 式代入方程 \(\operatorname{rot} H = \frac{4\pi}{c} j\) ，我们得到
 \begin{equation*}\archiveformula{e_{i k l} \frac{\partial H_{l}}{\partial x_{k}} = - \mu_{k p} \frac{\partial^{2} C_{i}}{\partial x_{k} \partial x_{p}} = \frac{4 \pi \boldsymbol{j}_{i}}{c}}\end{equation*}
-
 (变换时利用了等式
 \begin{equation*}\archiveformula{e_{i k l} e_{l m n} = \delta_{i m} \delta_{k n} - \delta_{i n} \delta_{k m}}\end{equation*}
 和条件 (3)). 这样求得的 \(C\) 的方程, 在形式上和各向异性介质内电荷所产生的电场势的方程相同 (\hyperref[sec:13]{\S~13}, 习题2). 其解的形式为
 \begin{equation*}\archiveformula{C = \frac{1}{c} \int \frac{\boldsymbol{j} \mathrm{d} V}{\sqrt{| \mu | \mu_{i k}^{- 1} R_{i} R_{k}}}}\end{equation*}
-
 \((|\mu|\) 为张量 \(\mu_{ik}\) 的行列式, \(R\) 为观察点和 \(\mathrm{d}V\) 之间的径矢). 转换到线电流情况, 我们最后得到
 \begin{equation*}\archiveformula{\boldsymbol{C} = \frac{J}{c \sqrt{| \mu |}} \oint \frac{\mathrm{d} \boldsymbol{l}}{\sqrt{\mu_{i k}^{- 1}} R_{i} R_{k}}.}\end{equation*}

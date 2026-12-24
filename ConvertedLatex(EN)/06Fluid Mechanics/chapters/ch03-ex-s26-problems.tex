@@ -4,17 +4,15 @@
 Derive the equation for the energy balance between the unperturbed flow and a superimposed perturbation, without assuming that the latter is weak.
 
 \noindent \textbf{SOLUTION.} Substituting \eqref{eq:26.2} in \eqref{eq:26.1}, but not omitting the term of the second order in \(v_{1}\), we have
-\begin{equation*}\archiveformula{\partial \mathbf{v}_{1} / \partial t + (\mathbf{v}_{0} \cdot \mathbf{g r a d}) \mathbf{v}_{1} + (\mathbf{v}_{1} \cdot \mathbf{g r a d}) \mathbf{v}_{0} + (\mathbf{v}_{1} \cdot \mathbf{g r a d}) \mathbf{v}_{1} = - \mathbf{g r a d} p_{1} + (1 / R) \triangle \mathbf{v}_{1};}\tag{1}\end{equation*}
+\begin{equation*}\archiveformula{\partial \mathbf{v}_{1} / \partial t + (\mathbf{v}_{0} \cdot \operatorname{grad}) \mathbf{v}_{1} + (\mathbf{v}_{1} \cdot \operatorname{grad}) \mathbf{v}_{0} + (\mathbf{v}_{1} \cdot \operatorname{grad}) \mathbf{v}_{1} = - \operatorname{grad} p_{1} + (1 / R) \triangle \mathbf{v}_{1};}\tag{1}\end{equation*}
 % Source PDF p. 111
 all quantities are assumed to be brought to dimensionless form, as described in \hyperref[sec:19]{\S~19}. Taking the scalar product of this equation with \(\mathbf{v}_1\) and using the equations \(\operatorname{div} \mathbf{v}_0 = 0\), \(\operatorname{div} \mathbf{v}_1 = 0\), we obtain
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} \left(\frac{1}{2} v_{1}^{2}\right) = - v_{1 i} v_{1 k} \frac{\partial v_{0 i}}{\partial x_{k}} - \frac{1}{R} \frac{\partial v_{1 i}}{\partial x_{k}} \frac{\partial v_{1 i}}{\partial x_{k}} + \frac{\partial}{\partial x_{k}} \left\{- \frac{1}{2} v_{1}^{2} \left(v_{0 k} + v_{1 k}\right) - p_{1} v_{1 k} + \frac{1}{R} v_{1 i} \frac{\partial v_{1 i}}{\partial x_{k}} \right\}.}\end{equation*}
-
-The last term on the right gives zero on integration over the whole region of the flow, since \(v_{0} = v_{1} = 0\) on the boundary surfaces of the region or at infinity. This gives as the required relation
+The last term on the right gives zero on integration over the whole region of the flow, if \(\mathbf v_1=0\) at the walls and the perturbation decays sufficiently rapidly at infinity. This gives as the required relation
 \begin{equation*}\archiveformula{\dot{E}_{1} = T - D / \mathbf{R},}\tag{2}\end{equation*}
 \begin{equation*}\archiveformula{E_{1} = \int \frac{1}{2} v_{1}^{2} \mathrm{d} V, \quad T = - \int v_{1 i} v_{1 k} \frac{\partial v_{0 i}}{\partial x_{k}} \mathrm{d} V, \quad D = \int \left(\frac{\partial v_{1 i}}{\partial x_{k}}\right)^{2} \mathrm{d} V.}\tag{3}\end{equation*}
-
 The functional T represents the energy exchange between the unperturbed flow and the perturbation, and may have either sign. The functional D is the dissipative energy loss, and D > 0 always. Note that the term in (1) nonlinear in \(v_{1}\) does not contribute to the relation (2).
 
-The relation (2) provides a lower limit of \(R_{\alpha}\) (O. Reynolds 1894; W. M'F. Orr 1907): the derivative \(dE_{1}/dt\) must be negative, i.e. the perturbation decreases with time, if \(R < R_{E}\), where
-\begin{equation*}\archiveformula{\mathbf{R}_{E} = \min (D / T),}\tag{4}\end{equation*}
-the minimum of the functional being taken with respect to functions \(v_{1}(r)\) which satisfy the boundary conditions and the equation div \(v_{1}=0\). The existence of a finite minimum arises mathematically from the fact that T and D are both second-order homogeneous functionals. This proves the existence of a lower limit of R for metastability, below which the unperturbed flow is stable with respect to any perturbations. The “energy estimate” given by (4) is, however, much too low in the majority of cases.
+The relation (2) provides a lower bound on the onset of instability (O. Reynolds 1894; W. M'F. Orr 1907): the derivative \(dE_{1}/dt\) must be negative, i.e. the perturbation decreases with time, if \(R < R_{E}\), where
+\begin{equation*}\archiveformula{R_E=\inf_{T>0}(D/T),}\tag{4}\end{equation*}
+the minimum of the functional being taken with respect to functions \(v_{1}(r)\) which satisfy the boundary conditions and the equation div \(v_{1}=0\). The ratio is independent of perturbation amplitude. On a bounded no-slip domain, the Poincaré inequality and bounded base shear give a positive lower bound for this infimum. This proves the existence of a sufficient energy-stability range, below which every admissible perturbation decays in energy. The “energy estimate” given by (4) is, however, much too low in the majority of cases.

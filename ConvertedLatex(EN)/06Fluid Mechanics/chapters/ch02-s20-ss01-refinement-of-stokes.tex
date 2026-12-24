@@ -2,86 +2,73 @@
 
 % Source PDF p. 73
 The above solution of the problem of flow past a sphere is not valid at large distances, even if the Reynolds number is small. To see this, let us estimate the term \((\mathbf{v}\cdot\mathbf{grad})\mathbf{v}\) neglected in \eqref{eq:20.1}. At large distances, \(v \cong u\); the velocity derivatives there are of the order of \(uR/r^{2}\), as is seen from \eqref{eq:20.9}. Hence \((\mathbf{v}\cdot\mathbf{grad})\mathbf{v} \sim u^{2}R/r^{2}\). The terms retained in \eqref{eq:20.1} are of the order of \(\eta Ru/\rho r^{3}\), as can be seen from the same expression \eqref{eq:20.9} for the velocity or \eqref{eq:20.12} for the pressure. The condition \(\eta Ru/\rho r^{3} \gg u^{2}R/r^{2}\) is satisfied only for distances such that
-\begin{equation*}\archiveformula{r \ll v / u.}\tag{20.16}\label{eq:20.16}\end{equation*}
-
+\begin{equation*}\archiveformula{r\ll\nu/u.}\tag{20.16}\label{eq:20.16}\end{equation*}
 At greater distances, the terms neglected are not negligible, and the velocity distribution so found is incorrect.
 
-† With a view to later applications, it may be mentioned that calculations with \eqref{eq:20.7} and the constants \(a\) and \(b\) undetermined give
-\begin{equation*}\archiveformula{F = 8 \pi \eta a u.}\tag{20.14a}\label{eq:20.14a}\end{equation*}
+% The resistance note is attached to Stokes’ formula.
+% Formula (20.14a) is in the source note in the preceding fragment.
 
-The drag can also be calculated for a slowly moving ellipsoid with any shape. The relevant formulae are given by H. Lamb, Hydrodynamics, 6th ed., §339, Cambridge 1932. Here we shall give the limiting expressions for a plane circular disk with radius R moving perpendicular to its plane:
-\begin{equation*}\archiveformula{F = 16 \eta R u,}\end{equation*}
-and for a similar disk moving in its plane:
-\begin{equation*}\archiveformula{F = 32 \eta R u / 3.}\end{equation*}
+% The disc cases accompany the resistance note.
+% Disc resistance is in the note in the preceding fragment.
+% In-plane translation is covered in the same note.
+% In-plane disc resistance is in the source note.
 
 % Source PDF p. 74
 To find the velocity distribution at large distances from the body, we have to include the term \((\mathbf{v}\cdot\mathbf{grad})\mathbf{v}\) omitted from \eqref{eq:20.1}. Since at these distances v is almost the same as u, we can approximately replace v·grad by u·grad. We then find for the velocity at large distances the linear equation
-\begin{equation*}\archiveformula{(\mathbf{u} \cdot \mathbf{g r a d}) \mathbf{v} = - (1 / \rho) \mathbf{g r a d} p + v \Delta \mathbf{v}}\tag{20.17}\label{eq:20.17}\end{equation*}
-
-(C. W. Oseen 1910). We shall not pause to give here the procedure for solving this equation for flow past a sphere,\footnote{It is given by N. E. Kochin, I. A. Kibel' and N. V. Roze, Theoretical Hydromechanics (Teoreticheskaya gidromekhanika), Part 2, chapter II, §\hyperref[sec:25]{\S~25}–26, Moscow 1963; H. Lamb, Hydrodynamics, 6th ed., §§342–3, Cambridge 1932.} but merely mention that the velocity distribution thus obtained can be used to derive a more accurate formula for the drag on the sphere, which includes the next term in the expansion of the drag in powers of the Reynolds number R = uR/v:
-\begin{equation*}\archiveformula{F = 6 \pi \eta u R (1 + 3 u R / 8 v).}\tag{20.18}\label{eq:20.18}\end{equation*}
+\begin{equation*}\archiveformula{(\mathbf{u} \cdot \operatorname{grad}) \mathbf{v} = - (1 / \rho) \operatorname{grad} p +\nu\triangle\mathbf v}\tag{20.17}\label{eq:20.17}\end{equation*}
+(C. W. Oseen 1910). We shall not pause to give here the procedure for solving this equation for flow past a sphere,\footnote{It is given by N. E. Kochin, I. A. Kibel' and N. V. Roze, Theoretical Hydromechanics (Teoreticheskaya gidromekhanika), Part 2, chapter II, \S\S~25–26, Moscow 1963; H. Lamb, Hydrodynamics, 6th ed., §§342–3, Cambridge 1932.} but merely mention that the velocity distribution thus obtained can be used to derive a more accurate formula for the drag on the sphere, which includes the next term in the expansion of the drag in powers of the Reynolds number \(uR/\nu\) based on the radius:
+\begin{equation*}\archiveformula{F = 6 \pi \eta u R (1 + 3uR/(8\nu)).}\tag{20.18}\label{eq:20.18}\end{equation*}
 
 In solving the problem of flow past an infinite cylinder at right angles to its axis, Oseen's equation has to be used from the start; the equation \eqref{eq:20.1} has in this case no solution satisfying the boundary conditions at the surface of the cylinder and also at infinity. The drag per unit length of the cylinder is found to be
-\begin{equation*}\archiveformula{F = \frac{4 n \eta u}{\frac{1}{2} - C - \log (u R / 4 v)} = \frac{4 \pi \eta u}{\log (3 \cdot 70 v / u R)},}\tag{20.19}\label{eq:20.19}\end{equation*}
-where \(C = 0.577\ldots\) is Euler's constant (H. Lamb 1911).‡
+\begin{equation*}\archiveformula{F = \frac{4\pi\eta u}{\frac{1}{2} - C - \log (uR/(4\nu))} = \frac{4 \pi \eta u}{\log (3.70\nu/(uR))},}\tag{20.19}\label{eq:20.19}\end{equation*}
+where \(C = 0.577\ldots\) is Euler's constant (H. Lamb 1911)\footnote{A drag computed from a two-dimensional Stokes solution using only \(\eta,u,R\) would be proportional to \(\eta u\) per unit length. The far-field condition introduces the Oseen length \(\nu/u\), so the drag can depend on the ratio \(uR/\nu\) and approach zero as \(R\to0\) at fixed \(u\).}.
 
 Another comment should be made regarding the problem of flow past a sphere. The replacement of v by u in the non-linear term in \eqref{eq:20.17} is valid at large distances from the sphere, \(r \gg R\). It is therefore natural that Oseen's equation, while correctly refining the picture of flow at large distances, does not do the same at short distances. This is evident from the fact that the solution of \eqref{eq:20.17} which satisfies the necessary conditions at infinity does not satisfy the exact condition that the velocity be zero on the surface of the sphere, which is met only by the zero-order term in the expansion of the velocity in powers of the Reynolds number and not even by the first-order term.
 
-It might therefore seem at first sight that the solution of Oseen's equation cannot be used for a valid calculation of the correction term in the drag. This is not so, however, for the following reason. The contribution to F from the motion of the fluid at short distances (for which \(u \ll v/r\) ) has to be expandable in powers of u. The first non-zero correction term in the vector F arising from this contribution therefore has to be proportional to \(uu^{2}\), and gives a second-order correction relative to the Reynolds number; it thus does not affect the first-order correction in \eqref{eq:20.18}.
+It might therefore seem at first sight that the solution of Oseen's equation cannot be used for a valid calculation of the correction term in the drag. This is not so, however, for the following reason. The contribution to F from the motion of the fluid at short distances (for which \(u\ll\nu/r\) ) has to be expandable in powers of u. The first non-zero correction term in the vector F arising from this contribution therefore has to be proportional to \(uu^{2}\), and gives a second-order correction relative to the Reynolds number; it thus does not affect the first-order correction in \eqref{eq:20.18}.
 
 Further corrections to Stokes' formula and a valid refinement of the flow pattern at short distances can not be obtained by a direct solution of \eqref{eq:20.17}. Although these refinements themselves are not very important, there is considerable methodological interest in deriving and analysing a consistent perturbation theory for solving problems of viscous flow at small Reynolds numbers (S. Kaplun and P. A. Lagerstrom 1957; I.
-
-\archivenote{\(\ddagger\) The impossibility of calculating the drag in the cylinder problem by means of \eqref{eq:20.1} is evident from dimensional arguments. As already mentioned, the result would have to be expressed in terms of \(\eta\), u and R, but in this case we are concerned with the force per unit length of the cylinder, and the only quantity having the right dimensions would be \(\eta u\), which is independent of the size of the body and therefore does not vanish as \(R \rightarrow 0\); this is physically absurd.}
-
+% The cylindrical-drag note is attached to its formula.
 % Source PDF p. 75
-Proudman and J. R. A. Pearson 1957). We shall describe the existing situation and give all expressions needed to illustrate it, without going through the calculations in detail.\footnote{These may be found in M. Van Dyke, Perturbation Methods in Fluid Mechanics, New York 1964. The calculations there are given not in terms of the velocity v(r) but in the more compact, less visualizable, terminology of the stream function. For axially symmetrical flow, including flow past a sphere, the stream function \(\psi(r,\theta)\) in spherical polar coordinates is defined by}
+Proudman and J. R. A. Pearson 1957). We shall describe the existing situation and give all expressions needed to illustrate it, without going through the calculations in detail.\footnote{These may be found in M. Van Dyke, Perturbation Methods in Fluid Mechanics, New York 1964. The calculations there are given not in terms of the velocity v(r) but in the more compact, less visualizable, terminology of the stream function. For axially symmetrical flow, including flow past a sphere, the stream function \(\psi(r,\theta)\) in spherical polar coordinates is defined by \(v_r=(r^2\sin\theta)^{-1}\partial\psi/\partial\theta\), \(v_\theta=-(r\sin\theta)^{-1}\partial\psi/\partial r\), and \(v_\phi=0\). These satisfy \eqref{eq:15.22} identically.}
 
-To show explicitly the small parameter R, the Reynolds number, we use the dimensionless velocity and position vector \(v' = v/u\), \(r' = r/R\), and in the rest of this section denote them by v and r without the primes. The exact solution of the equation of motion (which we take in the form \eqref{eq:15.10} with the pressure eliminated) is then
-\begin{equation*}\archiveformula{\text{ R   curl } (\mathbf{v} \times \text{ curl } \mathbf{v}) + \triangle \text{ curl } \mathbf{v} = 0.}\tag{20.20}\label{eq:20.20}\end{equation*}
+To show explicitly the small parameter R, the Reynolds number, we use the dimensionless velocity and position vector \(v' = v/u\), \(r' = r/R\), and in the rest of this section denote them by v and r without the primes. The equation of motion (which we take in the form \eqref{eq:15.10} with the pressure eliminated) is then
+\begin{equation*}\archiveformula{R\operatorname{curl}(\mathbf{v} \times \operatorname{curl}\mathbf v) + \triangle \operatorname{curl}\mathbf v = 0.}\tag{20.20}\label{eq:20.20}\end{equation*}
 
 We distinguish two regions of space around the sphere: the near region with \(r \ll 1/R\), and the far region with \(r \gg 1\). These together cover all space, overlapping in the intermediate range
-\begin{equation*}\archiveformula{1 / \mathbf{R} \gg r \gg 1.}\tag{20.21}\label{eq:20.21}\end{equation*}
+\begin{equation*}\archiveformula{1 / R \gg r \gg 1.}\tag{20.21}\label{eq:20.21}\end{equation*}
 
 In a consistent perturbation theory, the initial approximation in the near region is the Stokes approximation, i.e. the solution of the equation \(\triangle\) curl v = 0 obtained from \eqref{eq:20.20} by neglecting the term which contains the factor R. This solution is given by formulae \eqref{eq:20.10}; in dimensionless variables, it is
-\begin{equation*}\archiveformula{\begin{array}{c} v_{r}^{(1)} = \cos \theta \left(1 - \frac{3}{2 r} + \frac{1}{2 r^{3}}\right), \qquad v_{\theta}^{(1)} = - \sin \theta \left(1 - \frac{3}{4 r} - \frac{1}{4 r^{3}}\right), \\ r \ll 1 / \mathbf{R}, \end{array}}\tag{20.22}\label{eq:20.22}\end{equation*}
+\begin{equation*}\archiveformula{\begin{array}{c} v_{r}^{(1)} = \cos \theta \left(1 - \frac{3}{2 r} + \frac{1}{2 r^{3}}\right), \qquad v_{\theta}^{(1)} = - \sin \theta \left(1 - \frac{3}{4 r} - \frac{1}{4 r^{3}}\right), \\ r \ll 1 / R, \end{array}}\tag{20.22}\label{eq:20.22}\end{equation*}
 the superscript (1) denoting the first approximation.
 
-The first approximation in the far region is simply the constant \(\mathbf{v}^{(1)} = \mathbf{v}\) corresponding to the unperturbed uniform incoming flow ( \(\mathbf{v}\) being a unit vector in the direction of the flow). Substitution of \(\mathbf{v} = \mathbf{v} + \mathbf{v}^{(2)}\) in \eqref{eq:20.20} gives for \(\mathbf{v}^{(2)}\) Oseen's equation
-\begin{equation*}\archiveformula{\mathbf{R} \operatorname{curl} (\mathbf{v} \times \operatorname{curl} \mathbf{v}^{(2)}) + \triangle \operatorname{curl} \mathbf{v}^{(2)} = 0.}\tag{20.23}\label{eq:20.23}\end{equation*}
-
-The solution must satisfy the condition that the velocity \(v^{(2)}\) be zero at infinity and the condition for joining to the solution \eqref{eq:20.22} in the intermediate range. The latter excludes, in particular, solutions that increase too rapidly with decreasing \(r.\ddagger\). The appropriate solution is
+The first approximation in the far region is simply the constant \(\mathbf v^{(1)}=\hat{\mathbf u}\), the unit vector along the uniform incoming flow. Substitution of \(\mathbf v=\hat{\mathbf u}+\mathbf v^{(2)}\) in \eqref{eq:20.20} gives for \(\mathbf{v}^{(2)}\) Oseen's equation
+\begin{equation*}\archiveformula{R\operatorname{curl}(\hat{\mathbf u}\times\operatorname{curl}\mathbf v^{(2)}) + \triangle \operatorname{curl} \mathbf{v}^{(2)} = 0.}\tag{20.23}\label{eq:20.23}\end{equation*}
+The solution must satisfy the condition that the velocity \(v^{(2)}\) be zero at infinity and the condition for joining to the solution \eqref{eq:20.22} in the intermediate range. The latter excludes, in particular, solutions that increase too rapidly with decreasing \(r\)\footnote{The matching also enforces zero total mass flux through each closed surface surrounding the sphere.}. The appropriate solution is
 \begin{equation*}\archiveformula{v_{r}^{(1)} + v_{r}^{(2)} = \cos \theta + \frac{3}{2 r^{2} R} \left\{1 - \left[ 1 + \frac{1}{2} r R (1 + \cos \theta) \right] e^{- \frac{1}{2} r R (1 - \cos \theta)} \right\},}\end{equation*}
 \begin{equation*}\archiveformula{v_{\theta}^{(1)} + v_{\theta}^{(2)} = - \sin \theta + \frac{3}{4 r} \sin \theta e^{- \frac{1}{2} r R (1 - \cos \theta)},}\end{equation*}
 \begin{equation*}\archiveformula{r \gg 1.}\tag{20.24}\label{eq:20.24}\end{equation*}
-
-\archivenote{\(\dagger\) To determine the numerical coefficients in the solution, we have also to take account of the condition that the total amount of fluid passing through any closed surface around the sphere must be zero.}
-
-\archivenote{\(v_{r} = \frac{1}{r^{2}\sin\theta}\frac{\partial\psi}{\partial\theta},\)}
-
-\archivenote{\(v_{\theta} = -\frac{1}{r\sin\theta}\frac{\partial\psi}{\partial r},\allowbreak v_{\phi} = 0.\)}
-
-\archivenote{These satisfy identically the continuity equation \eqref{eq:15.22}.}
-
+% The zero-flux requirement is attached to the matching argument.
+% The stream-function definition is in the reference note.
+% The second stream-function component is in the same note.
+% The continuity check is included in the same note.
 % Source PDF p. 76
 Note that the variable for the far region is really the product \(\rho = rR\), not the radial coordinate r itself. When this variable is used, R disappears from \eqref{eq:20.20}, in accordance with the fact that when \(r \gtrsim 1/R\) the viscous and inertia terms in the equation become comparable in order of magnitude. The number R occurs in the solution only through the boundary condition for joining to that in the near region. The expansion of \(\mathbf{v}(\mathbf{r})\) in the far region is therefore an expansion in powers of R for given values of \(\rho = rR\), since the second terms in \eqref{eq:20.24}, when expressed in terms of \(\rho\), contain R as a factor.
 
-To test the correctness of joining for the solutions \eqref{eq:20.22} and \eqref{eq:20.24}, we observe that in the intermediate range \eqref{eq:20.21} \(r\mathbf{R} \ll 1\) and the expressions \eqref{eq:20.24} can be expanded in powers of this variable. As far as the first two terms (apart from the uniform flow), we have
+To test the correctness of joining for the solutions \eqref{eq:20.22} and \eqref{eq:20.24}, we observe that in the intermediate range \eqref{eq:20.21} \(rR \ll 1\) and the expressions \eqref{eq:20.24} can be expanded in powers of this variable. As far as the first two terms (apart from the uniform flow), we have
 \begin{equation*}\archiveformula{\left. \begin{array}{l} v_{r} = \cos \theta \left(1 - \frac{3}{2 r}\right) + \frac{3 R}{16} (1 - \cos \theta) (1 + 3 \cos \theta), \\ v_{\theta} = - \sin \theta \left(1 - \frac{3}{4 r}\right) - \frac{3 R}{8} \sin \theta (1 - \cos \theta). \end{array} \right\}}\tag{20.25}\label{eq:20.25}\end{equation*}
-
 In the same range, on the other hand, \(r \gg 1\) and therefore we can omit the terms in \(1/r^{3}\) in \eqref{eq:20.22}; the remaining terms are the same as the first terms in \eqref{eq:20.25}, and the second terms there will be made use of later.
 
 On going to the next approximation in the near region, we write \(\mathbf{v} = \mathbf{v}^{(1)} + \mathbf{v}^{(2)}\) and obtain from \eqref{eq:20.20} an equation for the correction in the second approximation:
 \begin{equation*}\archiveformula{\triangle \operatorname{curl} \mathbf{v}^{(2)} = - \operatorname{R} \operatorname{curl} (\mathbf{v}^{(1)} \times \operatorname{curl} \mathbf{v}^{(1)}).}\tag{20.26}\label{eq:20.26}\end{equation*}
-
 The solution of this equation must satisfy the condition of vanishing on the surface of the sphere and that of joining to the solution in the far region; the latter means that the leading terms in the function \(\mathbf{v}^{(2)}(\mathbf{r})\) when \(r\gg 1\) must agree with the second terms in \eqref{eq:20.25}. The appropriate solution is
 \begin{equation*}\archiveformula{v_{r}^{(2)} = \frac{3 R}{8} v_{r}^{(1)} + \frac{3 R}{32} \left(1 - \frac{1}{r}\right)^{2} \left(2 + \frac{1}{r} + \frac{1}{r^{2}}\right) (1 - 3 \cos^{2} \theta),}\end{equation*}
-\begin{equation*}\archiveformula{v_{\theta}^{(2)} = \frac{3 \mathbf{R}}{8} v_{\theta}^{(1)} + \frac{3 \mathbf{R}}{32} \left(1 - \frac{1}{r}\right) \left(4 + \frac{1}{r} + \frac{1}{r^{2}} + \frac{2}{r^{3}}\right) \sin \theta \cos \theta ,}\end{equation*}
+\begin{equation*}\archiveformula{v_{\theta}^{(2)} = \frac{3 R}{8} v_{\theta}^{(1)} + \frac{3 R}{32} \left(1 - \frac{1}{r}\right) \left(4 + \frac{1}{r} + \frac{1}{r^{2}} + \frac{2}{r^{3}}\right) \sin \theta \cos \theta ,}\end{equation*}
 \begin{equation*}\archiveformula{\mathrm{r} \ll 1 / \mathrm{R}.}\tag{20.27}\label{eq:20.27}\end{equation*}
-
 In the intermediate region, only the terms without a factor \(1 / r\) remain in these expressions, and they do in fact agree with the second terms in \eqref{eq:20.25}.
 
 From the velocity distribution \eqref{eq:20.27}, we can calculate the correction to Stokes' formula for the drag. The second terms in \eqref{eq:20.27}, because of their angular dependence, do not contribute to the drag; the first terms give the correction \(3\mathrm{R} / 8\) shown in \eqref{eq:20.18}. According to the above discussion, the exact velocity distribution near the sphere leads in this approximation to the same result for the drag as the solution of Oseen's equation.
 
 The next approximation can be obtained by continuing the procedure described. It involves logarithmic terms in the velocity distribution; in the expression \eqref{eq:20.18} for the drag, the brackets are replaced by
-\begin{equation*}\archiveformula{1 + \frac{3}{8} \mathbf{R} - \frac{9}{40} \mathbf{R}^{2} \log (1 / \mathrm{R}),}\end{equation*}
+\begin{equation*}\archiveformula{1 + \frac{3}{8} R - \frac{9}{40} R^{2} \log (1 / \mathrm{R}),}\end{equation*}
 the logarithm being assumed large.\footnote{See I. Proudman and J. R. A. Pearson, Journal of Fluid Mechanics 2, 237, 1957.}

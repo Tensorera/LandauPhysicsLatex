@@ -3,18 +3,15 @@
 % Source PDF p. 563
 \noindent \textbf{PROBLEM 1.} Determine the scattering cross-section for slow particles in a spherical square potential well of depth \(U_0\) and radius \(a\).
 
-\noindent \textbf{SOLUTION.} The wave number of the particle is assumed to satisfy the conditions \(ka \ll 1\) and \(k \ll \kappa\), where \(\kappa = \sqrt{(2mU_0) / \hbar}\). We are interested only in the phase \(\delta_0\). Hence we put \(l = 0\) in equation \eqref{eq:132.1}, and obtain for the function \(\chi(r) = rR_0(r)\) the equation
+\noindent \textbf{SOLUTION.} The wave number of the particle is assumed to satisfy the conditions \(ka \ll 1\) and \(k \ll \kappa\), where \(\kappa = \sqrt{2mU_0}/\hbar\). We are interested only in the phase \(\delta_0\). Hence we put \(l = 0\) in equation \eqref{eq:132.1}, and obtain for the function \(\chi(r) = rR_0(r)\) the equation
 \begin{equation*}\archiveformula{\chi^{\prime \prime} + \kappa^{2} \chi = 0 \text{   for   } r <   a.}\end{equation*}
-
 The solution which vanishes at r = 0 ( \(\chi/r\) must be finite at r = 0) is
 \begin{equation*}\archiveformula{\chi = A \sin \kappa r \quad (r <   a).}\end{equation*}
-
 For \(r > a\), the function \(\chi\) satisfies the equation \(\chi'' + k^2\chi = 0\) (i.e. equation \eqref{eq:132.4} with \(l = 0\) ), whence
 \begin{equation*}\archiveformula{\chi = B \sin (k r + \delta_{0}) \quad (r > a).}\end{equation*}
-
 From the continuity of \(\chi^{\prime}/\chi\) at r = a, we obtain the equation
 \begin{equation*}\archiveformula{\kappa \cot \kappa a = k \cot (k a + \delta_{0}) \approx k / (k a + \delta_{0}),}\end{equation*}
-from which we determine \(\delta_{0}\). As a result, we have for the scattering amplitude ‡
+from which we determine \(\delta_{0}\). As a result, we have for the scattering amplitude\footnote{Near \(\kappa a=(n+\tfrac12)\pi\), the scattering length is large and the constant-amplitude approximation requires \(k|\alpha|\ll1\). The well is at the threshold for an additional bound state. See the problem in \hyperref[sec:33]{\S~33} and the resonance formula in \hyperref[sec:133]{\S~133}.}
 \begin{equation*}\archiveformula{f = \frac{\tan \kappa a - \kappa a}{\kappa}.}\end{equation*}
 
 For \(\kappa a \ll 1\) (i.e. \(U_0 \ll \hbar^2 / ma^2\) ) this formula gives \(\sigma = (4\pi a^2 / 9)(\kappa a)^4\), in accordance with the result of the Born approximation (see \hyperref[sec:126]{\S~126}, Problem 1).
@@ -23,102 +20,89 @@ For \(\kappa a \ll 1\) (i.e. \(U_0 \ll \hbar^2 / ma^2\) ) this formula gives \(\
 
 \noindent \textbf{SOLUTION.} The solution is obtained from that of Problem 1 if we change the sign of \(U_0\) (which means replacing \(\kappa\) by \(i\kappa\) ), and obtain for the scattering amplitude
 \begin{equation*}\archiveformula{f = \frac{\tanh \kappa a - \kappa a}{\kappa}.}\end{equation*}
-
 In the limit \(\kappa a \gg 1\) we have
 \begin{equation*}\archiveformula{f = - a, \sigma = 4 \pi a^{2}.}\end{equation*}
-
-\archivenote{\(^{1}\) This formula becomes inapplicable if the width and depth of the well are such that \(\kappa\alpha\) is close to an odd multiple of \(\frac{1}{2}\pi\). For such values of \(\kappa\alpha\) the discrete spectrum of negative energy levels includes one which is close to zero (see \hyperref[sec:33]{\S~33}, Problem 1), and the scattering is described by formulae which we shall derive in the next section.}
-
+% The threshold qualification follows the square-well amplitude.
 % Source PDF p. 564
-This corresponds to scattering from an impenetrable sphere of radius \(a\); we note that classical mechanics would give a result four times smaller ( \(a = \pi a^2\) ).
+This corresponds to scattering from an impenetrable sphere of radius \(a\); we note that classical mechanics would give a result four times smaller ( \(\sigma=\pi a^2\) ).
 
 \noindent \textbf{PROBLEM 3.} Determine the scattering cross-section for particles of low energy in a field \(U = \alpha / r^n\), \(\alpha > 0\), \(n > 3\).
 
 \noindent \textbf{SOLUTION.} Equation \eqref{eq:132.1} with l = 0 is
-\begin{equation*}\archiveformula{\chi^{*} - \gamma^{2} \chi / r^{n} = 0, \quad \gamma = \nu (2 m x) / \hbar .}\end{equation*}
-
+\begin{equation*}\archiveformula{\chi^{\prime\prime} - \gamma^{2} \chi / r^{n} = 0, \quad \gamma=\sqrt{2m\alpha}/\hbar .}\end{equation*}
 By the substitutions
-\begin{equation*}\archiveformula{\chi = \phi \sqrt{r}, \qquad r = [ 2 \gamma_{l} (n - 2) x ]^{2 / (n - 3)}}\end{equation*}
+\begin{equation*}\archiveformula{\chi = \phi \sqrt{r}, \qquad x=\frac{2\gamma}{n-2}r^{-(n-2)/2}}\end{equation*}
 it can be brought to the form
 \begin{equation*}\archiveformula{\frac{\mathrm{d}^{2} \phi}{\mathrm{d} x^{2}} + \frac{1}{x} \frac{\mathrm{d} \phi}{\mathrm{d} x} - \left(1 + \frac{1}{(n - 2)^{2} x^{2}}\right) \phi = 0,}\end{equation*}
 i.e. Bessel's equation of order \(1/(n-2)\), with imaginary argument \(ix\). The solution which vanishes at \(r=0\) (i.e. \(x=\infty\) ) is, apart from a constant factor,
 \begin{equation*}\archiveformula{\chi = \sqrt{r} H_{1 / (n - 2)}^{(1)} (2 i \gamma r^{- (n - 2) / 2} / (n - 2)).}\end{equation*}
-
 Using the well-known formulae
-\begin{equation*}\archiveformula{\begin{array}{r} H_{p}^{(1)} (z) = i [ e^{- i p s} J_{p} (z) - J_{- p} (z) ] / \sin p \pi , \\ J_{p} (z) \approx z^{p} / 2^{p} \Gamma (p + 1) \qquad (z \ll 1), \end{array}}\end{equation*}
-we obtain for the function \(\chi\) at large distances ( \(\gamma \ll r \ll 1/k\) ) the expression \(\chi = \text{constant} \times (c_1 r + c_2)\), and from the ratio \(c_2/c_1\) we find the scattering amplitude
+\begin{equation*}\archiveformula{\begin{array}{r} H_{p}^{(1)} (z) = i [ e^{-ip\pi} J_{p} (z) - J_{- p} (z) ] / \sin p \pi , \\ J_{p} (z) \approx \frac{(z/2)^p}{\Gamma(p+1)} \qquad (z \ll 1), \end{array}}\end{equation*}
+we obtain for the function \(\chi\) at large distances ( \((2\gamma/(n-2))^{2/(n-2)}\ll r\ll1/k\) ) the expression \(\chi = \text{constant} \times (c_1 r + c_2)\), and from the ratio \(c_2/c_1\) we find the scattering amplitude
 \begin{equation*}\archiveformula{f = - \left(\frac{\gamma}{n - 2}\right)^{2 / (n - 2)} \frac{\Gamma [ (n - 3) / (n - 2) ]}{\Gamma [ (n - 1) / (n - 2) ]}.}\end{equation*}
 
 \noindent \textbf{PROBLEM 4.} Determine the scattering amplitude for slow particles in a field which decreases at large distances as \(U \approx \beta r^{-n}\) with \(2 < n \leqslant 3\).
 
-\noindent \textbf{SOLUTION.} The principal term in the scattering amplitude is given by the expression \eqref{eq:132.14}, in which the lower limit in the integral can be replaced by zero. The calculation of the integral leads to the result
+\noindent \textbf{SOLUTION.} The principal term in the scattering amplitude is given by the expression \eqref{eq:132.14}, with the lower limit set to zero for \(2<n<3\). For \(n=3\) it provides the logarithmic cutoff. The calculation of the integral leads to the result
 \begin{equation*}\archiveformula{f = \frac{\pi m \beta}{\hbar^{2}} \frac{q^{n - 3}}{\Gamma (n - 1) \cos \frac{1}{2} \pi n}, \quad 2 <   n <   3,}\tag{1}\end{equation*}
 and for \(n = 3\)
 \begin{equation*}\archiveformula{f = - \frac{2 m \beta}{\hbar^{2}} \log \frac{\text{ constant }}{q}.}\tag{2}\end{equation*}
 
-Expanding (1) in Legendre polynomials, we obtain the partial scattering amplitudes (defined in accordance with \eqref{eq:123.14}:
-\begin{equation*}\archiveformula{f_{l} = - \frac{\sqrt{\pi m} \beta}{2 \hbar^{2}} \frac{\Gamma (\frac{1}{2} n - \frac{1}{2}) \Gamma (l - \frac{1}{2} n + \frac{3}{2})}{\Gamma (\frac{1}{2} n) \Gamma (\frac{1}{2} n + \frac{1}{2} + l)} k^{n - 3}.}\tag{3}\end{equation*}
+Expanding (1) in Legendre polynomials, we obtain the partial scattering amplitudes (defined in accordance with \eqref{eq:123.14})
+\begin{equation*}\archiveformula{f_{l} = - \frac{\sqrt\pi\,m\beta}{2 \hbar^{2}} \frac{\Gamma (\frac{1}{2} n - \frac{1}{2}) \Gamma (l - \frac{1}{2} n + \frac{3}{2})}{\Gamma (\frac{1}{2} n) \Gamma (\frac{1}{2} n + \frac{1}{2} + l)} k^{n - 3}.}\tag{3}\end{equation*}
 
-For n > 3 the same formula (1) determines the “anomalous” part of the scattering amplitude. In the partial amplitudes the quantity (3) is always the principal part for values of l such that 2l > n - 3, and instead of \eqref{eq:132.8} we then have \(f_{l} \sim k^{n-3}\).
+For \(n>3\), analytic continuation of formula (1) determines the nonanalytic part after subtracting regular powers. At odd integral \(n\) the corresponding term is proportional to \(q^{n-3}\log q\). In the partial amplitudes the quantity (3) is always the principal part for values of l such that 2l > n - 3, and instead of \eqref{eq:132.8} we then have \(f_{l} \sim k^{n-3}\).
 
 \noindent \textbf{PROBLEM 5.} Determine the scattering amplitude for slow particles in a field \(U(r) = -U_0 \exp(-r/a), U_0 > 0\).
 
 \noindent \textbf{SOLUTION.} After the change of variable
-\begin{equation*}\archiveformula{x = 2 a \kappa e^{- r / 2 a}, \quad \kappa = \sqrt{(2 m U_{0}) / h},}\end{equation*}
+\begin{equation*}\archiveformula{x = 2 a \kappa e^{- r / 2 a}, \quad \kappa = \sqrt{2mU_0}/\hbar,}\end{equation*}
 % Source PDF p. 565
 equation \eqref{eq:132.1} for the function \(\chi = rR_0\) becomes
 \begin{equation*}\archiveformula{\frac{\mathrm{d}^{2} \chi}{\mathrm{d} x^{2}} + \frac{1}{x} \frac{\mathrm{d} \chi}{\mathrm{d} x} + \chi = 0.}\end{equation*}
-
 The general solution of this equation is
 \begin{equation*}\archiveformula{\chi = A J_{0} (x) + B N_{0} (x),}\end{equation*}
 where \(J_{0}\) and \(N_{0}\) are the Bessel functions of the first and second kinds. The condition \(\chi = 0\) for r = 0 gives
 \begin{equation*}\archiveformula{A / B = - N_{0} (2 \kappa a) / J_{0} (2 \kappa a).}\end{equation*}
-
-The region \(a \ll r \ll 1 / k\) corresponds to \(x \ll 1\) (it is assumed, of course, that \(a \kappa \exp(-1 / ak) \ll 1\); here
-\begin{equation*}\archiveformula{\chi \approx A + B \frac{2}{\pi} \log \frac{1}{2} \gamma x = A + \frac{2 B}{\pi} \log \kappa a \gamma - \frac{B r}{\pi a},}\end{equation*}
+The region \(a \ll r \ll 1 / k\) corresponds to \(x \ll 1\) (it is assumed, of course, that \(a \kappa \exp[-1/(2ak)] \ll 1\); here
+\begin{equation*}\archiveformula{\chi \approx A + B \frac{2}{\pi} \log(\gamma x/2) = A + \frac{2 B}{\pi} \log \kappa a \gamma - \frac{B r}{\pi a},}\end{equation*}
 where \(\gamma = e^{C} = 1.78 \ldots\) (C is Euler's constant). This expression corresponds to formula \eqref{eq:132.3}, and from the values of \(c_{1}\) and \(c_{2}\) thus obtained we find the scattering amplitude
 \begin{equation*}\archiveformula{\begin{array}{l} f = - a \left(\frac{\pi A}{B} + 2 \log \kappa a \gamma\right) \\ = \frac{a \pi}{J_{0} (2 \kappa a)} \left[ N_{0} (2 \kappa a) - \frac{2}{\pi} \log \kappa a \gamma J_{0} (2 \kappa a) \right]. \end{array}}\end{equation*}
-
-In the limit \(\kappa a \ll 1\), \(f = 2a^3\kappa^2\), in accordance with the Born approximation \eqref{eq:126.14}. For \(\kappa a \gg 1\) we have \(f = -2a \log \kappa a\gamma\).
+In the limit \(\kappa a \ll 1\), \(f = 2a^3\kappa^2\), in accordance with the Born approximation \eqref{eq:126.14}. For \(\kappa a \gg 1\) we have the logarithm gives the leading term \(f\simeq-2a\log(\kappa a\gamma)\) away from the zeros of \(J_0(2\kappa a)\).
 
 \noindent \textbf{PROBLEM 6.} Determine, in the second approximation of perturbation theory, the scattering amplitude in the limit of low energies (I. Ya Pomeranchuk 1948).
 
 \noindent \textbf{SOLUTION.} For \(k \rightarrow 0\) the integral in the second term of \eqref{eq:130.13} becomes
-\begin{equation*}\archiveformula{\begin{array}{r l} - \int \frac{U_{- \mathbf{k}^{\prime \prime}} U_{\mathbf{k}^{\prime \prime}}}{k^{\prime \prime 2}} d^{3} k^{\prime \prime} & = - \iint U (\mathbf{r}) U (\mathbf{r}^{\prime}) e^{i \mathbf{k}^{\prime \prime} (r - r^{\prime})} \frac{d^{3} k^{\prime \prime}}{k^{\prime \prime 2}} d V d V^{\prime} \\ & = - 2 \pi^{2} \iint \frac{U (\mathbf{r}) U (\mathbf{r}^{\prime})}{| \mathbf{r} - \mathbf{r}^{\prime} |} d V d V^{\prime}; \end{array}}\end{equation*}
+\begin{equation*}\archiveformula{\begin{array}{r l} - \int \frac{U_{- \mathbf{k}^{\prime \prime}} U_{\mathbf{k}^{\prime \prime}}}{k^{\prime \prime 2}} d^{3} k^{\prime \prime} & = - \iint U (\mathbf{r}) U (\mathbf{r}^{\prime}) e^{i \mathbf k^{\prime\prime}\cdot(\mathbf r-\mathbf r^\prime)} \frac{d^{3} k^{\prime \prime}}{k^{\prime \prime 2}} d V d V^{\prime} \\ & = - 2 \pi^{2} \iint \frac{U (\mathbf{r}) U (\mathbf{r}^{\prime})}{| \mathbf{r} - \mathbf{r}^{\prime} |} d V d V^{\prime}; \end{array}}\end{equation*}
 here we have used the formula
-\begin{equation*}\archiveformula{\int e^{i \mathbf{k} \cdot (r - r^{\prime})} \frac{4 \pi}{k^{2}} \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}} = \frac{1}{| \mathbf{r} - \mathbf{r}^{\prime} |};}\end{equation*}
-see Fields, \hyperref[sec:51]{\S~51}. Thus the scattering amplitude is
-\begin{equation*}\archiveformula{f = - \frac{m}{2 \pi \hbar^{2}} \int U d V + \left(\frac{m}{2 \pi \hbar}\right)^{2} \iint \frac{U (\mathbf{r}) U (\mathbf{r}^{\prime})}{| \mathbf{r} - \mathbf{r}^{\prime} |} d V d V^{\prime}.}\tag{1}\end{equation*}
-
+\begin{equation*}\archiveformula{\int e^{i \mathbf k\cdot(\mathbf r-\mathbf r^\prime)} \frac{4 \pi}{k^{2}} \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}} = \frac{1}{| \mathbf{r} - \mathbf{r}^{\prime} |};}\end{equation*}
+see \textit{Fields}, §51. Thus the scattering amplitude is
+\begin{equation*}\archiveformula{f = - \frac{m}{2 \pi \hbar^{2}} \int U d V + \left(\frac{m}{2\pi\hbar^2}\right)^{2} \iint \frac{U (\mathbf{r}) U (\mathbf{r}^{\prime})}{| \mathbf{r} - \mathbf{r}^{\prime} |} d V d V^{\prime}.}\tag{1}\end{equation*}
 For a central field, this formula gives
-\begin{equation*}\archiveformula{f = - \frac{2 m}{\hbar^{2}} \int U r^{2} \mathrm{d} r + \frac{8 m^{2}}{\hbar^{4}} \iint U (r) U (r^{\prime}) r^{2} \mathrm{d} r. r^{\prime} \mathrm{d} r^{\prime}.}\end{equation*}
+\begin{equation*}\archiveformula{f = - \frac{2 m}{\hbar^{2}} \int U r^{2} \mathrm{d} r + \frac{4m^2}{\hbar^4}\int_0^\infty\int_0^\infty\frac{U(r)U(r^\prime)r^2r^{\prime 2}}{\max(r,r^\prime)}\,\mathrm dr\,\mathrm dr^\prime.}\end{equation*}
 
-The second term in (1) is always positive (as is clear from the original form of the integral in k-space). In a repulsive field \(U > 0\), the first Born approximation therefore always gives too high a value, and in an attractive field \(U < 0\) too low a value, for the scattering cross-section at low energies.
+The second term in (1) is always positive (as is clear from the original form of the integral in k-space). Where the expansion converges, the correction lowers the cross-section for weak repulsion and raises it for weak attraction.
 
 \noindent \textbf{PROBLEM 7.} Determine the energy dependence of the scattering amplitude for slow particles in the two-dimensional case.
 
-\noindent \textbf{SOLUTION.} The wave function at large distances in the two-dimensional case is given by (1) in \hyperref[sec:124]{\S~124}. Problem. Arguments similar to those for the three-dimensional case show that the main contribution to the scattering at low energies comes from the state with \(m = 0\), so that the scattering
+\noindent \textbf{SOLUTION.} The wave function at large distances in the two-dimensional case is given by (1) of the problem in \hyperref[sec:123]{\S~123}. Arguments similar to those for the three-dimensional case show that the main contribution to the scattering at low energies comes from the state with \(m = 0\), so that the scattering
 % Source PDF p. 566
-amplitude \(f\) is independent of the scattering angle \(\phi\). The wave function can then be represented at all distances \(\rho \gg a\) by simply replacing \(e^{a\phi} / \sqrt{\rho}\) by the exact solution of Schrödinger's equation for free motion, which has the same asymptotic form; see the first footnote on page 161 and \hyperref[sec:126]{\S~126}, Problem 6. Thus
+amplitude \(f\) is independent of the scattering angle \(\phi\). The wave function can then be represented at all distances \(\rho \gg a\) by simply replacing \(e^{ik\rho}/\sqrt{-i\rho}\) by the exact solution of Schrödinger's equation for free motion, which has the same asymptotic form; see the second footnote to \hyperref[sec:45]{\S~45} and \hyperref[sec:126]{\S~126}, Problem 6. Thus
 \begin{equation*}\archiveformula{\psi = e^{i k z} + f \sqrt{\left(\frac{1}{2} \pi k\right)} \cdot i H_{0}^{(1)} (k \rho).}\tag{1}\end{equation*}
-
 Here we take small distances \(\rho \ll 1 / k\), using the approximate expression for \(H_0^{(1)}(x)\) when \(x\) is small:
 \begin{equation*}\archiveformula{H_{0}^{(1)} (x) \approx - (2 i / \pi) \log (2 i / \gamma x), \quad | x | \ll 1,}\end{equation*}
-where \(\gamma = e^{G}\) and \(C\) is Euler's constant. The result is
-\begin{equation*}\archiveformula{\psi \approx [ 1 + f \sqrt{(2 k / \pi) \log (2 i / \gamma k)} ] - f \sqrt{(2 k / \pi) \log \rho}.}\tag{2}\end{equation*}
-
+where \(\gamma=e^C\) and \(C\) is Euler's constant. The result is
+\begin{equation*}\archiveformula{\psi \approx 1+f\sqrt{2k/\pi}\log\!\left(\frac{2i}{\gamma k\rho}\right).}\tag{2}\end{equation*}
 This agrees, as it should, with the general solution of the equation
 \begin{equation*}\archiveformula{- \frac{\hbar^{2}}{2 m} \frac{1}{\rho} \frac{\mathrm{d}}{\mathrm{d} \rho} \left(\rho \frac{\mathrm{d} \psi}{\mathrm{d} \rho}\right) = 0}\end{equation*}
-valid in the range \(1 / k \gg \rho \gg a\) where the \(U(x)\) and \(E\) terms in Schrödinger's equation are negligible:
-\begin{equation*}\archiveformula{\psi \approx c_{1} + c_{2} \log \rho .}\end{equation*}
-
-As in \eqref{eq:132.3} and \eqref{eq:132.9}, the ratio of constants \(c_{1}/c_{2}\) is given by the solution of Schrödinger's equation with E=0 in the range \(\rho\sim a\). This ratio is real and independent of the energy. With the notation
-\begin{equation*}\archiveformula{c_{1} / c_{2} = - \log r_{0},}\tag{3}\end{equation*}
-where \(r_{0}\) is a constant having the dimensions of length, a comparison of (2) and (3) gives
+valid in the range \(1 / k \gg \rho \gg a\) where the \(U(\boldsymbol\rho)\) and \(E\) terms in Schrödinger's equation are negligible:
+\begin{equation*}\archiveformula{\psi\simeq c_2\log(\rho/r_0) .}\end{equation*}
+As in \eqref{eq:132.3} and \eqref{eq:132.9}, the zero of the extrapolated logarithmic solution is determined by Schrödinger's equation with E=0 in the range \(\rho\sim a\). The constant \(r_0>0\) is independent of the energy at this order. If the wave function is written as \(c_1+c_2\log(\rho/L)\) with a fixed reference length \(L\),
+\begin{equation*}\archiveformula{c_1/c_2=-\log(r_0/L),}\tag{3}\end{equation*}
+and matching (2) to the logarithmic solution gives
 \begin{equation*}\archiveformula{f = - \sqrt{(\pi / 2 k)} \frac{1}{\log (2 i / \gamma k r_{0})},}\end{equation*}
 whence the cross-section is
 \begin{equation*}\archiveformula{\sigma = 2 \pi | f |^{2} = (\pi^{2} / k) \frac{1}{\log^{2} (2 / \gamma k r_{0}) + \frac{1}{4} \pi^{2}}.}\tag{4}\end{equation*}
-
 We see that in the two-dimensional case, unlike the three-dimensional one, the cross-section increases with decreasing energy.
 
 For scattering by an infinitely high cylindrical potential barrier with radius a, the constant \(r_{0}\) in (3) is equal to a.

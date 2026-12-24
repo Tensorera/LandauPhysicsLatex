@@ -3,50 +3,42 @@
 % Source PDF p. 113
 Let us consider the magnetic field produced by charges which perform a finite motion, in which the particles are always within a finite region of space and the momenta also always remain finite. Such a motion has a “stationary” character, and it is of interest to consider
 % Source PDF p. 114
-the time average magnetic field \(\overline{\mathbf{H}}\), produced by the charges; this field will now be a function only of the coordinates and not of the time, that is, it will be constant.
+the long-time average magnetic field \(\overline{\mathbf{H}}\), produced by the charges; this field will now be a function only of the coordinates and not of the time, that is, it will be constant.
 
 In order to find equations for the average magnetic field \(\overline{\mathbf{H}}\), we take the time average of the Maxwell equations
 \begin{equation*}\archiveformula{\operatorname{div} \mathbf{H} = 0, \operatorname{curl} \mathbf{H} = \frac{1}{c} \frac{\partial \mathbf{E}}{\partial t} + \frac{4 \pi}{c} \mathbf{j}.}\end{equation*}
-
 The first of these gives simply
-\begin{equation*}\archiveformula{\operatorname{div} \overline{{{\mathbf{H}}}} = 0.}\tag{43.1}\label{eq:43.1}\end{equation*}
+\begin{equation*}\archiveformula{\operatorname{div} \overline{\mathbf H} = 0.}\tag{43.1}\label{eq:43.1}\end{equation*}
+In the second equation the average value of the derivative \(\partial \mathbf{E} / \partial t\), like the derivative of any quantity which varies over a finite range, is zero (cf. the \hyperref[sec:34]{footnote on p.~84}). Therefore the second Maxwell equation becomes
+\begin{equation*}\archiveformula{\operatorname{curl} \overline{\mathbf H} = \frac{4 \pi}{c} \overline{\mathbf j}.}\tag{43.2}\label{eq:43.2}\end{equation*}
+These equations determine the constant field \(\overline{\mathbf H}\) when suitable boundary conditions are specified.
 
-In the second equation the average value of the derivative \(\partial \mathbf{E} / \partial t\), like the derivative of any quantity which varies over a finite range, is zero (cf. the footnote on p. 84). Therefore the second Maxwell equation becomes
-\begin{equation*}\archiveformula{\operatorname{curl} \overline{{{\mathbf{H}}}} = \frac{4 \pi}{c} \mathbf{\bar{j}}.}\tag{43.2}\label{eq:43.2}\end{equation*}
-
-These two equations determine the constant field \(\overline{\mathbf{H}}\).
-
-We introduce the average vector potential \(\overline{A}\) in accordance with
-\begin{equation*}\archiveformula{\operatorname{curl} \overline{{{\mathbf{A}}}} = \overline{{{\mathbf{H}}}}.}\end{equation*}
-
+We introduce the average vector potential \(\overline{\mathbf A}\) in accordance with
+\begin{equation*}\archiveformula{\operatorname{curl} \overline{\mathbf A} = \overline{\mathbf H}.}\end{equation*}
 We substitute this in equation \eqref{eq:43.2}. We find
-\begin{equation*}\archiveformula{\operatorname{grad} \operatorname{div} \overline{{{\mathbf{A}}}} - \triangle \overline{{{\mathbf{A}}}} = \frac{4 \pi}{c} \mathbf{j}.}\end{equation*}
-
-But we know that the vector potential of a field is not uniquely defined, and we can impose an arbitrary auxiliary condition on it. On this basis, we choose the potential \(\overline{A}\) so that
-\begin{equation*}\archiveformula{\operatorname{div} \overline{{{\mathbf{A}}}} = 0.}\tag{43.3}\label{eq:43.3}\end{equation*}
-
+\begin{equation*}\archiveformula{\operatorname{grad} \operatorname{div} \overline{\mathbf A} -\Delta\overline{\mathbf A}=\frac{4\pi}{c}\overline{\mathbf j}.}\end{equation*}
+But we know that the vector potential of a field is not uniquely defined, and we can impose an arbitrary auxiliary condition on it. On this basis, we choose the potential \(\overline{\mathbf A}\) so that
+\begin{equation*}\archiveformula{\operatorname{div} \overline{\mathbf A} = 0.}\tag{43.3}\label{eq:43.3}\end{equation*}
 Then the equation defining the vector potential of the constant magnetic field becomes
-\begin{equation*}\archiveformula{\triangle \overline{{{\mathbf{A}}}} = - \frac{4 \pi}{c} \mathbf{\bar{j}}.}\tag{43.4}\label{eq:43.4}\end{equation*}
+\begin{equation*}\archiveformula{\Delta\overline{\mathbf A} = - \frac{4 \pi}{c} \overline{\mathbf j}.}\tag{43.4}\label{eq:43.4}\end{equation*}
 
-It is easy to find the solution of this equation by noting that \eqref{eq:43.4} is completely analogous to the Poisson equation \eqref{eq:36.4} for the scalar potential of a constant electric field, where in place of the charge density \(\varrho\) we here have the current density j/c. By analogy with the solution \eqref{eq:36.8} of the Poisson equation, we can write
-\begin{equation*}\archiveformula{\overline{{{{\mathbf{A}}}}} = \frac{1}{c} \int \frac{\bar{\mathbf{J}}}{R} d V,}\tag{43.5}\label{eq:43.5}\end{equation*}
-where R is the distance from the field point to the volume element dV.
+It is easy to find the solution of this equation by noting that \eqref{eq:43.4} is completely analogous to the Poisson equation \eqref{eq:36.4} for the scalar potential of a constant electric field, where in place of the charge density \(\varrho\) we here have the average current density divided by \(c\), \(\overline{\mathbf j}/c\). By analogy with the solution \eqref{eq:36.8} of the Poisson equation, we can write
+\begin{equation*}\archiveformula{\overline{\mathbf A}=\frac1c\int\frac{\overline{\mathbf j}}R\,\mathrm{d}V,}\tag{43.5}\label{eq:43.5}\end{equation*}
+where \(R\) is the distance from the field point to the volume element \(\mathrm{d}V\). The potential is chosen to vanish at infinity for localized currents.
 
-In formula \eqref{eq:43.5} we can go over from the integral to a sum over the charges, by substituting in place of j the product \(\varrho v\), and recalling that all the charges are pointlike. In this we must keep in mind that in the integral \eqref{eq:43.5}, R is simply an integration variable, and is therefore not subject to the averaging process. If we write in place of the integral
+In formula \eqref{eq:43.5} we can go over from the integral to a sum over the charges, by substituting in place of j the product \(\varrho\mathbf v\), and recalling that all the charges are pointlike. In this we must keep in mind that in the integral \eqref{eq:43.5}, R is simply an integration variable, and is therefore not subject to the averaging process. If we write in place of the integral
 \begin{equation*}\archiveformula{\int \frac{\mathbf{j}}{R} d V, \text{   the   sum   } \sum \frac{e_{a} \mathbf{v}_{a}}{R_{a}},}\end{equation*}
-then \(R_{a}\) here are the radius vectors of the various particles, which change during the motion of the charges. Therefore we must write \textbackslash{}\_\textbackslash{}\_\textbackslash{}\_\textbackslash{}\_
-\begin{equation*}\archiveformula{\overline{{{\mathbf{A}}}} = \frac{1}{c} \sum \frac{e_{a} \mathbf{v}_{a}}{R_{a}},}\tag{43.6}\label{eq:43.6}\end{equation*}
+then \(R_a\) here is the distance from particle \(a\) to the field point, which changes as the particle moves. Therefore we must write
+\begin{equation*}\archiveformula{\overline{\mathbf A}=\frac1c\sum_a\overline{\frac{e_a\mathbf v_a}{R_a}},}\tag{43.6}\label{eq:43.6}\end{equation*}
 where we average the whole expression under the summation sign.
 
 % Source PDF p. 115
-Knowing \(\overline{A}\), we can also find the magnetic field,
-\begin{equation*}\archiveformula{\overline{{{{\mathbf{H}}}}} = \operatorname{curl} \overline{{{{\mathbf{A}}}}} = \operatorname{curl} \frac{1}{c} \int \frac{\overline{{{{\mathbf{j}}}}}}{R} d V.}\end{equation*}
-
-The curl operator refers to the coordinates of the field point. Therefore the curl can be brought under the integral sign and j can be treated as constant in the differentiation. Applying the well known formula
+Knowing \(\overline{\mathbf A}\), we can also find the magnetic field,
+\begin{equation*}\archiveformula{\overline{\mathbf H} = \operatorname{curl} \overline{\mathbf A} = \operatorname{curl} \frac{1}{c} \int \frac{\overline{\mathbf j}}{R} d V.}\end{equation*}
+The curl operator refers to the coordinates of the field point. Therefore the curl can be brought under the integral sign and \(\overline{\mathbf j}\) at the source point can be held fixed in the differentiation. Applying the well known formula
 \begin{equation*}\archiveformula{\operatorname{curl} f \mathbf{a} = f \operatorname{curl} \mathbf{a} + \operatorname{grad} f \times \mathbf{a},}\end{equation*}
-where \(f\) and \(\mathbf{a}\) are an arbitrary scalar and vector, to the product \(\mathbf{j}\). \(1 / R\), we get
-\begin{equation*}\archiveformula{\operatorname{curl} \frac{\mathbf{j}}{R} = \operatorname{grad} \frac{1}{R} \times \mathbf{j} = \frac{\mathbf{j} \times \mathbf{R}}{R^{3}},}\end{equation*}
+where \(f\) and \(\mathbf{a}\) are an arbitrary scalar and vector, to the product \(\overline{\mathbf j}/R\), we get
+\begin{equation*}\archiveformula{\operatorname{curl}\frac{\overline{\mathbf j}}R=\operatorname{grad}\frac1R\times\overline{\mathbf j}=\frac{\overline{\mathbf j}\times\mathbf R}{R^3},}\end{equation*}
 and consequently,
-\begin{equation*}\archiveformula{\overline{{{{\mathbf{H}}}}} = \frac{1}{c} \int \frac{\mathbf{j} \times \mathbf{R}}{R^{3}} d V}\tag{43.7}\label{eq:43.7}\end{equation*}
-
+\begin{equation*}\archiveformula{\overline{\mathbf H} = \frac{1}{c} \int\frac{\overline{\mathbf j}\times\mathbf R}{R^3}\,\mathrm{d}V}\tag{43.7}\label{eq:43.7}\end{equation*}
 (the radius vector R is directed from dV to the field point). This is the law of Biot and Savart.

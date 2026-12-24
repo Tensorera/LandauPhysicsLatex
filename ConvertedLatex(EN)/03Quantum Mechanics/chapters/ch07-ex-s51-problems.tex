@@ -5,8 +5,8 @@
 
 \noindent \textbf{SOLUTION.} \(U(x)\) becomes infinite only for \(x \to -\infty\). Accordingly, we put \(x_0 = -\infty\) in \eqref{eq:51.6}. We can extend the integration to \(+\infty\).
 
-Each of the integrals diverges at the lower limit. Hence we first calculate them from \(-x\) to \(\infty\), and then pass to the limit \(x \to \infty\). We find
-\begin{equation*}\archiveformula{f_{12} \sim e^{- (\pi m / a N) (v_{3} - v_{4})},}\end{equation*}
+Each of the integrals diverges at the endpoint \(x_0=-\infty\). Hence we first calculate them from \(-x\) to \(\infty\), and then pass to the limit \(x \to \infty\). We find
+\begin{equation*}\archiveformula{f_{12}\sim\exp\left[-\frac{\pi m}{\alpha\hbar}(v_2-v_1)\right],}\end{equation*}
 where \(v_{1} = \sqrt{(2E_{1}/m)}\), \(v_{2} = \sqrt{(2E_{2}/m)}\) are the velocities of the particle at infinity ( \(x \to \infty\) ), where the motion is free.
 
 \noindent \textbf{PROBLEM 2.} The same as Problem 1, but in a Coulomb field \(U = \alpha / r\), for transitions between states with \(l = 0\).
@@ -18,21 +18,16 @@ where \(v_{1} = \sqrt{(2E_{1}/m)}\), \(v_{2} = \sqrt{(2E_{2}/m)}\) are the veloc
 \begin{equation*}\archiveformula{\hbar \omega \ll E_{1}, E_{2} \ll m^{2} \omega^{4} / \beta .}\tag{1}\end{equation*}
 
 \noindent \textbf{SOLUTION.} The generalization of the analysis given in the text to the case of finite motion shows that \eqref{eq:51.6} remains valid. As \(x_{0}\) we must take the points \(x \to \pm\infty\), both of which give contributions of the same order. Then
-\begin{equation*}\archiveformula{f_{12} \sim \exp \left(- \frac{1}{\hbar} \left[ \int_{e_{2}}^{- \pi} \sqrt{[ 2 m (U - E_{2}) ]} d x - \int_{a_{1}}^{- \pi} \sqrt{[ 2 m (U - E_{1}) ]} d x \right]\right).}\end{equation*}
-
+\begin{equation*}\archiveformula{f_{12} \sim \exp \left(- \frac{1}{\hbar} \left[ \int_{a_2}^{-\infty} \sqrt{[ 2 m (U - E_{2}) ]} d x - \int_{a_1}^{-\infty} \sqrt{[ 2 m (U - E_{1}) ]} d x \right]\right).}\end{equation*}
 With the condition (1), the main contribution comes from the range
 \begin{equation*}\archiveformula{\sqrt{\left(E_{1} / m \omega^{2}\right)}, \quad \sqrt{\left(E_{2} / m \omega^{2}\right)} \ll | x | \ll \sqrt{(m \omega^{2} / \beta)},}\tag{2}\end{equation*}
 in which
 \begin{equation*}\archiveformula{\frac{1}{2} m \omega^{2} x^{2} \gg E_{1}, E_{2}, \beta x^{4}.}\end{equation*}
-
-Expanding the exponent in powers of \(E_{12} / U\) (the zero-order terms cancel) and neglecting \(\beta x^4\), we have
+Expanding the exponent in powers of \(E_{1,2}/U\) (the zero-order terms cancel) and neglecting \(\beta x^4\), we have
 \begin{equation*}\archiveformula{f_{12} \sim \exp \left(- \frac{E_{2}}{\hbar \omega} \int \frac{\mathrm{d} | x |}{| x |} + \frac{E_{1}}{\hbar \omega} \int \frac{\mathrm{d} | x |}{| x |}\right).}\end{equation*}
-
 The logarithmically divergent integrals are to be cut off at the ends of the range (2): \(x \sim \sqrt{(m\omega^2 / \beta)}\) above and \(x \sim a_2 \sim \sqrt{E_2 / m\omega^2}\), \(x \sim a_1 \sim \sqrt{E_1 / m\omega^2}\) below. The result is
 \begin{equation*}\archiveformula{f_{12} \sim \exp \left(- \frac{E_{2}}{2 \hbar \omega} \log \frac{m^{2} \omega^{4}}{\beta E_{2}} + \frac{E_{1}}{2 \hbar \omega} \log \frac{m^{2} \omega^{4}}{\beta E_{1}}\right).}\end{equation*}
-
-With the state numbers \(n_1 \approx (E_1 / \hbar \omega_1,\allowbreak n_2 \approx (E_2 / \hbar \omega_2)\), we can write this as
-\begin{equation*}\archiveformula{f_{12} \sim \frac{n_{2}^{n_{1} - 2}}{n_{1}^{n_{1} - 2}} \left(\frac{\beta \hbar}{m \omega^{3}}\right)^{n_{1} - n_{2} - 2}}\end{equation*}
-
+With the state numbers \(n_1\simeq E_1/(\hbar\omega)\) and \(n_2\simeq E_2/(\hbar\omega)\), we can write this as
+\begin{equation*}\archiveformula{f_{12}\sim\frac{n_2^{n_2/2}}{n_1^{n_1/2}}\left(\frac{\beta\hbar}{m^2\omega^3}\right)^{(n_2-n_1)/2}.}\end{equation*}
 % Source PDF p. 205
 Since large values of x are important in the solution, the result is valid if \(f(x)\) does not increase too rapidly at infinity. If \(f(x)\) is a polynomial, its degree must be much less than \(n_{2}-n_{1}\).

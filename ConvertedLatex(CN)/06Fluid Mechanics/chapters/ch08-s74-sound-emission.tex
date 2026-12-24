@@ -7,34 +7,26 @@
 
 在任意形状物体以任意方式振动的一般情况下, 应当按下述方法求解声辐射问题. 取速度势 \(\varphi\) 为基本量, 它满足波动方程
 \begin{equation*}\archiveformula{\Delta \varphi - \frac{1}{c^{2}} \frac{\partial^{2} \varphi}{\partial t^{2}} = 0.}\tag{74.1}\label{eq:74.1}\end{equation*}
-
 在物体的表面上, 流体速度的法向分量应当等于物体速度 u 的相应分量:
 \begin{equation*}\archiveformula{\frac{\partial \varphi}{\partial n} = u_{n}.}\tag{74.2}\label{eq:74.2}\end{equation*}
-
 在远离物体的地方, 声波应当变为发散的球面波. 方程 \eqref{eq:74.1} 的满足这些边界条件和无穷远条件的解, 即确定了物体所辐射的声波.
 
 我们来更详细地研究两种极限情形. 首先假设物体的振动频率足够大, 使得所辐射的声波的波长远小于物体的尺寸 \(l\):
 \begin{equation*}\archiveformula{\lambda \ll l.}\tag{74.3}\label{eq:74.3}\end{equation*}
-
 在这种情形下, 可以把物体表面划分为若干部分, 每一部分的尺寸从一方面讲很小, 从而可以近似地把它们看做平面, 从另一方面讲又很大, 远大于波长. 这样就可以认为, 这样的每一部分表面在其运动过程中都辐射出平面波, 并且波中的流体速度简单地等于这部分表面的法向速度分量 \(u_{n}\). 而在平面波中, 平均能流等于 \(c\rho \overline{v^{2}}\) (见 \hyperref[sec:65]{\S~65}), 其中 \(v\) 是波中的流体速度. 把 \(v = u_{n}\) 代入其中并沿物体全部表面积分, 就得到物体在单位时间内以声波形式辐射出的平均能量, 即声辐射总强度, 其结果为
-
 \archivenote{① 一般而言，还要假设振幅远小于物体的尺寸，否则物体附近的流动不是势流（见 \hyperref[sec:9]{\S~9}）。只有纯脉冲振动才不需要这个条件，下面所用到的解 \eqref{eq:74.7} 即属于这种情况，它在本质上是连续性方程的直接推论。}
-
 % Source PDF p. 333
 \begin{equation*}\archiveformula{I = c \rho \oint \overline{{{u_{n}^{2}}}} \mathrm{d} f.}\tag{74.4}\label{eq:74.4}\end{equation*}
-
 (当速度振幅给定时) 它与振动频率无关.
 
 现在考虑相反的极限情形, 这时所辐射的声波的波长远大于物体的尺寸:
 \begin{equation*}\archiveformula{\lambda \gg l.}\tag{74.5}\label{eq:74.5}\end{equation*}
-
 在这种情形下, 在物体附近 (在远小于波长的距离上) 可以忽略一般方程 \eqref{eq:74.1} 中的 \(c^{-2} \partial^2 \varphi / \partial t^2\) 这一项. 其实, 在所考虑的区域中, 它的量级为 \(\omega^2 \varphi / c^2 \sim \varphi / \lambda^2\), 而对坐标的二阶导数项的量级为 \(\varphi / l^2\).
 
 于是, 物体附近的流动可由拉普拉斯方程 \(\Delta \varphi = 0\) 来确定, 而这是不可压缩流体的势流方程. 因此, 在所考虑的情形下, 物体附近的流体像不可压缩流体一样运动. 声波本身, 即压缩膨胀波, 只出现于远离物体的地方.
 
 在物体尺寸量级的距离或更小的距离上, 方程 \(\Delta \varphi = 0\) 的待求的解不能写为一般形式, 它与振动物体的具体形状有关. 而在远大于 \(l\) 但远小于 \(\lambda\) (使方程 \(\Delta \varphi = 0\) 仍然适用) 的距离上, 就可以求出解的一般形式, 因为 \(\varphi\) 应当随着距离的增大而减小. 我们已经在 \hyperref[sec:11]{\S~11} 中讨论过拉普拉斯方程的这种解. 按照那里的结果, 我们把解的一般形式写为
 \begin{equation*}\archiveformula{\varphi = - \frac{a}{r} + \boldsymbol{A} \cdot \nabla \frac{1}{r}}\tag{74.6}\label{eq:74.6}\end{equation*}
-
 (r 是到坐标原点的距离, 原点选在物体内任何一点). 当然, 这里重要的是, 所讨论的距离仍然远大于物体的尺寸. 仅仅根据这个理由, 就可以在 \(\varphi\) 的表达式中只考虑随 \(r\) 增大而减小得最慢的几项. 我们在 \eqref{eq:74.6} 中保留了写出的两项, 但要注意, 第一项并非在所有情况下都会出现 (参看下文).
 
 我们来说明, 在哪些情况下 \(-a / r\) 这一项不等于零. 在 \hyperref[sec:11]{\S~11} 中已经指出, 如果一个封闭曲面把物体包围在内, 则速度势 \(-a / r\) 所对应的通过该封闭曲面的流量不等于零, 而等于 \(4\pi \rho a\). 但在不可压缩流体中, 仅在封闭曲面内的流体总体积发生变化的情况下才有可能出现这样的流量. 换言之, 物体的体积应有变化, 从而导致流体从所考虑的空间区域中排出, 或者相反, 导致流体被“吸入”该区域. 因此, 如果发出辐射的物体在振动的同时还伴随有体积的变化, \eqref{eq:74.6} 中的第一项就会出现.
@@ -42,16 +34,12 @@
 % Source PDF p. 334
 假设存在这一项, 我们来确定声辐射总强度. 单位时间内流过封闭曲面的流体体积 \(4\pi a\), 应当等于物体体积 V 在单位时间内的变化, 即导数 dV/dt (体积 V 是时间的给定函数):
 \begin{equation*}\archiveformula{4 \pi a = \dot{V}.}\end{equation*}
-
 因此, 在满足条件 \(l \ll r \ll \lambda\) 的距离 \(r\) 上, 流动由函数
 \begin{equation*}\archiveformula{\varphi = - \frac{\dot{V} (t)}{4 \pi r}}\end{equation*}
-
 描述. 另一方面, 在 \(r \gg \lambda\) 的距离上 (在声波区中), \(\varphi\) 应当代表一个发散的球面波, 即 \(\varphi\) 的形式应当为
 \begin{equation*}\archiveformula{\varphi = - \frac{f (t - r / c)}{r}.}\tag{74.7}\label{eq:74.7}\end{equation*}
-
 我们因而下结论说, 在 (远大于 \(l\) 的) 所有距离上, 辐射出的声波具有以下形式:
 \begin{equation*}\archiveformula{\varphi = - \frac{\dot{V} (t - r / c)}{4 \pi r},}\tag{74.8}\label{eq:74.8}\end{equation*}
-
 它是用 t-r/c 代换 \(\dot{V}(t)\) 中的自变量 t 而得到的.
 
 速度 \(v = \operatorname{grad} \varphi\) 在每一点都指向径矢方向, 其大小为 \(v = \partial \varphi / \partial r\). 在计算 \eqref{eq:74.8} 的导数时 (在 \(r \gg \lambda\) 的距离上), 只计算分子的导数即可, 因为对分母部分求导将给出 \(1 / r\) 的高阶项, 而这些项应忽略不计. 又因为
@@ -61,10 +49,8 @@
 
 取决于速度平方的辐射强度在这里与辐射方向无关，即辐射对所有方向都是对称的。单位时间内所辐射的总能量的平均值为
 \begin{equation*}\archiveformula{I = \rho c \oint \overline{{{v^{2}}}} \mathrm{d} f = \frac{\rho}{16 c \pi^{2}} \oint \frac{\overline{{{\ddot{V}^{2}}}}}{r^{2}} \mathrm{d} f,}\end{equation*}
-
 积分域为一个包围原点的封闭曲面. 取半径为 \(r\) 的球面作为该封闭曲面, 并注意到被积函数只依赖于到原点的距离, 最后得到
 \begin{equation*}\archiveformula{I = \frac{\rho \overline{{\ddot{V}^{2}}}}{4 \pi c}.}\tag{74.10}\label{eq:74.10}\end{equation*}
-
 这就是声辐射总强度. 我们看到, 它取决于物体体积对时间的二阶导数的平方.
 
 % Source PDF p. 335
@@ -72,25 +58,19 @@
 
 现在研究没有体积变化的振动物体的声辐射. 此时, 在 \eqref{eq:74.6} 中只剩下第二项, 我们把它的形式写为
 \begin{equation*}\archiveformula{\varphi = \operatorname{div} \left[ \boldsymbol{A} (t) \frac{1}{r} \right].}\end{equation*}
-
 就像前一种情形那样, 我们推断, 在 \(r \gg l\) 的所有距离上, 解的一般形式为
 \begin{equation*}\archiveformula{\varphi = \operatorname{div} \frac{\boldsymbol{A} (t - r / c)}{r}.}\end{equation*}
-
 此表达式确实是波动方程的解, 因为函数 \(A(t - r / c) / r\) 满足该方程, 它对坐标的各阶导数从而也满足该方程. 仍然只对分子进行微分, 我们得到 (在 \(r \gg \lambda\) 的距离上)
 \begin{equation*}\archiveformula{\varphi = - \frac{\dot{\boldsymbol{A}} (t - r / c) \cdot \boldsymbol{n}}{c r}.}\tag{74.11}\label{eq:74.11}\end{equation*}
-
 在计算速度 \(\pmb{v} = \nabla \varphi\) 时, 还是只要对 \(\pmb{A}\) 进行微分即可. 所以, 根据矢量分析中众所周知的标量自变量函数微分法则, 我们有
 \begin{equation*}\archiveformula{\boldsymbol{v} = - \frac{\ddot{\boldsymbol{A}} (t - r / c) \cdot \boldsymbol{n}}{c^{2} r} \nabla \left(t - \frac{r}{c}\right),}\end{equation*}
-
 再把 \(\nabla (t - r / c) = -\nabla r / c = -\pmb {n} / c\) 代入此式，最后得到
 \begin{equation*}\archiveformula{\boldsymbol{v} = \frac{1}{c^{2} r} \boldsymbol{n} (\boldsymbol{n} \cdot \ddot{\boldsymbol{A}}).}\tag{74.12}\label{eq:74.12}\end{equation*}
 
 辐射强度现在正比于辐射方向 (n 方向) 与矢量 \(\ddot{A}\) 之间夹角的余弦的平方 (这样的辐射称为偶极辐射). 声辐射总强度等于积分
 \begin{equation*}\archiveformula{I = \frac{\rho}{c^{3}} \oint \overline{{\frac{(\pmb {n} \cdot \pmb {\ddot{A}})^{2}}{r^{2}}}} \mathrm{d} f.}\end{equation*}
-
 仍然选取半径为 r 的球面作为积分曲面, 并引入球面坐标, 让极轴指向矢量 \(\ddot{A}\) 的方向. 简单的积分运算给出最后的声辐射总强度公式:
 \begin{equation*}\archiveformula{I = \frac{4 \pi \rho}{3 c^{3}} \overline{{{\ddot{\boldsymbol{A}}}^{2}}}.}\tag{74.13}\label{eq:74.13}\end{equation*}
-
 矢量 \(\pmb{A}\) 的分量是物体速度 \(\pmb{u}\) 的分量的线性函数 (见 \hyperref[sec:11]{\S~11}). 因此, 这里的声辐射强度是物体速度分量对时间的二阶导数的二次函数.
 
 % Source PDF p. 336
@@ -102,19 +82,15 @@
 \begin{equation*}\archiveformula{\varphi = \frac{\dot{S} (t)}{2 \pi} \ln f r,}\tag{74.14}\label{eq:74.14}\end{equation*}
 其中 \(f(t)\) 是时间的函数 \((\ln fr\) 的系数之所以这样选取, 是为了得到通过共轴圆柱面的正确流量值). 根据发散柱面波的速度势公式 (公式 \eqref{eq:71.2} 的第一项), 现在我们有, 速度势在 \(r \gg l\) 的所有距离上均可由以下表达式确定:
 \begin{equation*}\archiveformula{\varphi = - \frac{c}{2 \pi} \int_{- \infty}^{t - r / c} \frac{\dot{S} (t^{\prime}) \mathrm{d} t^{\prime}}{\sqrt{c^{2} (t - t^{\prime})^{2} - r^{2}}}.}\tag{74.15}\label{eq:74.15}\end{equation*}
-
 当 \(r \to 0\) 时, 此表达式的主项与 \eqref{eq:74.14} 相同, 并且 \eqref{eq:74.14} 中的函数 \(f(t)\) 也可以自动确定下来 (假设导数 \(\dot{S}(t)\) 在 \(t \to -\infty\) 时足够快地趋于零). 对于非常大的 \(r\) 值 (在声波区中), \(t - t' \sim r / c\) 的那些值在积分 \eqref{eq:74.15} 中起主要作用, 所以在被积函数的分母中可以取
 \begin{equation*}\archiveformula{\left(t - t^{\prime}\right)^{2} - \frac{r^{2}}{c^{2}} \approx \frac{2 r}{c} \left(t - t^{\prime} - \frac{r}{c}\right),}\end{equation*}
-
 于是得到
 \begin{equation*}\archiveformula{\varphi = - \frac{c}{2 \pi \sqrt{2 r}} \int_{- \infty}^{t - r / c} \frac{\dot{S} (t^{\prime}) \mathrm{d} t^{\prime}}{\sqrt{c (t - t^{\prime}) - r}}.}\tag{74.16}\label{eq:74.16}\end{equation*}
 
 最后, 在积分中作代换 \(t - t' - r / c = \xi\):
 \begin{equation*}\archiveformula{\varphi = - \frac{1}{2 \pi} \sqrt{\frac{c}{2 r}} \int_{0}^{\infty} \frac{\dot{S} (t - r / c - \xi)}{\sqrt{\xi}} \mathrm{d} \xi ,}\end{equation*}
-
 使积分的上下限中都不包含 \(r\) ，这样才便于通过微分运算求速度 \(v = \partial \varphi / \partial r\). 不必计算积分之前的因式 \(r^{-1/2}\) 的导数，因为这将给出 \(1/r\) 的高阶项. 在积分号下进行微分，然后再回到变量 \(t'\) ，得到
 \begin{equation*}\archiveformula{v = \frac{1}{2 \pi \sqrt{2 r}} \int_{- \infty}^{t - r / c} \frac{\ddot{S} (t^{\prime}) \mathrm{d} t^{\prime}}{\sqrt{c (t - t^{\prime}) - r}}.}\tag{74.17}\label{eq:74.17}\end{equation*}
-
 % Source PDF p. 337
 声辐射强度取决于乘积 \(2\pi r\rho cv^2\) 。我们注意，与球面波的情况不同，这里的声辐射强度在任何时刻都取决于函数 \(S(t)\) 在从 \(-\infty\) 到 \(t - r / c\) 的全部时间内的变化过程。
 
@@ -125,5 +101,4 @@
 
 作为结束语, 还必须作出以下说明. 我们在这里完全忽略了流体黏性的影响, 因而认为所辐射的声波是有势的. 然而, 在振动物体附近的厚度为 \((\nu / \omega)^{1/2}\) 的一层流体内, 流动其实不是势流 (见 \hyperref[sec:24]{\S~24}). 因此, 为了应用以上所有公式, 这一层流体的厚度必须远小于物体的尺寸 \(l\):
 \begin{equation*}\archiveformula{\left(\frac{\nu}{\omega}\right)^{1 / 2} \ll l.}\tag{74.20}\label{eq:74.20}\end{equation*}
-
 当频率过低或者物体尺寸过小时, 这个条件不一定成立.

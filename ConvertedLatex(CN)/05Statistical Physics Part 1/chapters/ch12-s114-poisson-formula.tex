@@ -3,7 +3,6 @@
 % Source PDF p. 321
 知道了气体给定体积内粒子数的均方涨落\eqref{eq:113.1}后,我们就可以对粒子数涨落的概率写出相应的高斯分布:
 \begin{equation*}\archiveformula{w (N) \mathrm{d} N = \frac{1}{\sqrt{(2 \pi \bar{N})}} \exp \left\{- \frac{(N - \bar{N})^{2}}{2 \bar{N}} \right\} \cdot \mathrm{d} N}\tag{114.1}\label{eq:114.1}\end{equation*}
-
 但是这个公式只适用于小涨落. \(N - \bar{N}\) 之差必须比粒子数 \(\bar{N}\) 本身小得多.
 
 如果气体中所选定的体积 V 足够小,那么其中的粒子数也不大,也值得考虑 \(N - \bar{N}\) 同 \(\bar{N}\) 可比的大涨落.应当注意:这个问题只对玻尔兹曼气体有意义,因为在费米气体或玻色气体中,这样的涨落的概率只有当体积小到量子涨落占优势的时候才变得显著起来.
@@ -15,16 +14,12 @@
 在我们感兴趣的情形中， \(V \ll V_0\) ，而粒子数 \(N\) 虽然可能与它的平均值 \(\bar{N}\) 相差很大,但比起气体中的粒子总数 \(N_0\) 来自然还是小得多.因此我们可以令 \(N_0!\) \(\approx (N_0 - N)!\) \(N_0^N\),并略去幂指数中的 \(N\),于是得到:
 % Source PDF p. 322
 \begin{equation*}\archiveformula{w_{N} = \frac{1}{N !} \left(\frac{N_{0} V}{V_{0}}\right)^{N} \left(1 - \frac{V}{V_{0}}\right)^{N_{0}}.}\end{equation*}
-
 但是 \(\frac{N_0V}{V_0}\) 并不是别的，而就是体积 \(V\) 内粒子数的平均值 \(\bar{N}\). 因此我们有：
 \begin{equation*}\archiveformula{w_{N} = \frac{\bar{N}^{N}}{N !} \left(1 - \frac{\bar{N}}{N_{0}}\right)^{N_{0}}.}\end{equation*}
-
 最后借助于熟知的公式
 \begin{equation*}\archiveformula{\lim_{n \rightarrow \infty} \left(1 - \frac{x}{n}\right)^{n} = \mathrm{e}^{- x},}\end{equation*}
-
-将 \(\left(1 - \frac{\bar{N}}{N_0}\right)^{N_0}\) 在大 \(N_{0}\) 下用 \(\mathbf{e}^{-\overline{N}}\) 代替，最后得所求的概率分布如下式\footnote{对于小涨落 \((|N - \bar{N}| \ll \bar{N}\), 且 \(\bar{N}\) 很大), 这个公式自然地过渡到公式\eqref{eq:114.1}. 看出这一点很容易, 只要对大数 \(N\) 的阶乘应用斯特林渐近公式}
+将 \(\left(1 - \frac{\bar{N}}{N_0}\right)^{N_0}\) 在大 \(N_{0}\) 下用 \(\mathbf{e}^{-\overline{N}}\) 代替，最后得所求的概率分布如下式\footnote{对于小涨落 \((|N - \bar{N}| \ll \bar{N}\), 且 \(\bar{N}\) 很大), 这个公式自然地过渡到公式\eqref{eq:114.1}. 看出这一点很容易, 只要对大数 \(N\) 的阶乘应用斯特林渐近公式\(N! = \sqrt{2\pi N} \cdot N^{N} e^{-N}\),并把 \(\ln w_{N}\) 按 \(N - \overline{N}\) 的幂次展开.}
 \begin{equation*}\archiveformula{w_{N} = \frac{\bar{N}^{N} \mathrm{e}^{- \bar{N}}}{N !}.}\tag{114.3}\label{eq:114.3}\end{equation*}
-
 这就是所谓泊松公式. 容易看出, 它满足归一条件
 \begin{equation*}\archiveformula{\sum_{N = 0}^{\infty} w_{N} = 1.}\end{equation*}
 
@@ -32,21 +27,15 @@
 \begin{equation*}\archiveformula{\begin{array}{r l} \langle N^{2} \rangle & = \sum_{N = 0}^{\infty} N^{2} w_{N} = e^{- \bar{N}} \sum_{N = 1}^{\infty} \frac{\bar{N}^{N} N}{(N - 1) !} = \\ & = e^{- \bar{N}} \sum_{N = 2}^{\infty} \frac{\bar{N}^{N}}{(N - 2) !} + e^{- \bar{N}} \sum_{N = 1}^{\infty} \frac{\bar{N}^{N}}{(N - 1) !} = \bar{N}^{2} + \bar{N}. \end{array}}\end{equation*}
 由此，所求的涨落仍有以前的值：
 \begin{equation*}\archiveformula{\left\langle \left(\Delta N\right)^{2} \right\rangle = \left\langle N^{2} \right\rangle - \bar{N}^{2} = \bar{N}.}\tag{114.4}\label{eq:114.4}\end{equation*}
-
 因此，不仅对很大的 \(\bar{N}\) ，而且一般对任何 \(\bar{N}\) 值，粒子数的均方涨落都等于 \(\bar{N}\).
 
 应当注意:公式\eqref{eq:114.3}也可以直接从吉布斯分布得出.根据吉布斯分布,气体 N 个粒子同时按不同量子态的分布由下式确定:
-
-\archivenote{\(N! = \sqrt{2\pi N} \cdot N^{N} e^{-N}\),}
-
-\archivenote{并把 \(\ln w_{N}\) 按 \(N - \overline{N}\) 的幂次展开.}
-
+% 原注续文已归入引用处。
+% 原注续文已归入引用处。
 % Source PDF p. 323
 \begin{equation*}\archiveformula{\exp \frac{\Omega + \mu N - \sum \varepsilon_{k}}{T},}\end{equation*}
 式中 \(\sum \varepsilon_{k}\) 是各个粒子能量之和. 为了获得所求的概率 \(w_{N}\), 必须把这个表达式对分配到这个体积 \(V\) 中的粒子所有状态求和. 如果对每一个粒子的状态独立求和, 得到的结果必须除以 \(N!\) (参看 \hyperref[sec:41]{\S~41}), 于是得:
 \begin{equation*}\archiveformula{w_{N} = \frac{\mathrm{e}^{\Omega / T}}{N !} \left(\sum_{k} \exp \frac{\mu - \varepsilon_{k}}{T}\right)^{N} = \frac{\mathrm{e}^{\Omega / T}}{N !} \left(\sum_{k} \bar{n}_{k}\right)^{N}.}\end{equation*}
-
 但是这里的和式不是别的,而就是该体积内粒子数的平均值.因此我们求出:
 \begin{equation*}\archiveformula{w_{N} = \text{\text{常数}} \cdot \frac{\bar{N}^{N}}{N !},}\end{equation*}
-
-然后归一化条件给出: 常数 = e \(^{-N}\) ①, 重新回到公式 \eqref{eq:114.3}.
+然后归一化条件给出: 常数 = e \(^{-N}\) \footnote{这就是说, \(\Omega=-PV=-\bar{N}T\),与理想气体的状态方程一致.}, 重新回到公式 \eqref{eq:114.3}.

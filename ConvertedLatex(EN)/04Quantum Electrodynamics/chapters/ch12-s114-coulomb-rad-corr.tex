@@ -2,77 +2,65 @@
 
 % Source PDF p. 518
 Let us apply the formulae derived above to the problem of the radiative corrections to Coulomb's law. These corrections may be intuitively described as resulting from the polarization of the vacuum around a point charge.
-
-\archivenote{\(\dagger\) The analytical continuation thus obtained is, as it should be, a continuation on the upper edge of the cut, since the semicircle in the \(\xi\) -plane corresponds to the upper half-plane of \(t\).}
+% The analytic-continuation note accompanies (113.12).
 
 % Source PDF p. 519
 If corrections are neglected, the field of a fixed centre (with charge \(e_1\) ) is given by the Coulomb scalar potential \(\Phi \equiv A_0^{(e)} = e_1 / r\). The components of its three-dimensional Fourier expansion are
 \begin{equation*}\archiveformula{\Phi (\mathbf{k}) \equiv A_{0}^{(e)} (\mathbf{k}) = 4 \pi e_{1} / \mathbf{k}^{2}.}\end{equation*}
-
 When the radiative corrections are included, this field is replaced by the “effective field”
 \begin{equation*}\archiveformula{\mathcal{A}_{0}^{(e)} = A_{0}^{(e)} + \mathcal{D}_{0 \rho} \frac{\mathcal{P}^{\rho \lambda}}{4 \pi} A_{\lambda}^{(e)} = A_{0}^{(e)} + \frac{1}{4 \pi} \mathcal{P D} A_{0}^{(e)};}\tag{114.1}\label{eq:114.1}\end{equation*}
 cf. \eqref{eq:103.15}. The second term gives the required change in the scalar potential. In the first approximation of perturbation theory for \(\mathcal{P}(k^{2})\), we must take the expression derived in \hyperref[sec:113]{\S~113} and replace \(\mathcal{D}(k^{2})\) by the zero-order approximation:
-\begin{equation*}\archiveformula{\mathscr{D} (k^{2}) \approx D (k^{2}) = - 4 \pi / k^{2}.}\end{equation*}
-
+\begin{equation*}\archiveformula{\mathcal D(k^2)\simeq D(k^2)=\frac{4\pi}{k^2+i0}=-\frac{4\pi}{|\mathbf k|^2}\quad(k^0=0).}\end{equation*}
 Thus the radiative correction to the field potential is
 \begin{equation*}\archiveformula{\delta \Phi (\mathbf{k}) = - \frac{4 \pi e_{1}}{(\mathbf{k}^{2})^{2}} \mathcal{P} (- \mathbf{k}^{2}).}\tag{114.2}\label{eq:114.2}\end{equation*}
 
 To determine the form of this correction in the coordinate representation, we must take the inverse Fourier transform:
 \begin{equation*}\archiveformula{\delta \Phi (\mathbf{r}) = \int e^{i \mathbf{k} \cdot \mathbf{r}} \delta \Phi (\mathbf{k}) d^{3} k / (2 \pi)^{3}.}\tag{114.3}\label{eq:114.3}\end{equation*}
-
 Since \(\delta \Phi (\mathbf{k})\) is a function of \(t = -\mathbf{k}^2\) only, integration over angles gives
-\begin{equation*}\archiveformula{\begin{array}{r l} \delta \Phi (r) & = \frac{1}{4 \pi^{2}} \int_{0}^{\infty} \delta \Phi (t) \frac{\sin (r \sqrt{- t})}{r} d (- t) \\ & = \frac{1}{4 \pi^{2} r} \mathrm{im} \int_{- \infty}^{\infty} \delta \Phi (- y^{2}) e^{i r y} y d y; \end{array}}\end{equation*}
-in the last transformation, we use the fact that the integrand is an even function of \(y = \sqrt{-t}\). The contour of integration can now be moved into the upper half-plane of \(y\), and made to coincide with the cut of the function \(\mathcal{P}(-y^2)\) (\hyperref[fig:20]{Fig. 20}). This cut extends upwards along the imaginary axis from the point \(2im\), the physical sheet corresponding to the left side of the cut. Replacing \(y\) by a new variable, \(y = ix\), we get
+\begin{equation*}\archiveformula{\begin{array}{r l} \delta \Phi (r) & = \frac{1}{4 \pi^{2}} \int_{0}^{\infty} \delta \Phi (t) \frac{\sin (r \sqrt{- t})}{r} d (- t) \\ & = \frac{1}{4 \pi^{2} r} \operatorname{Im} \int_{- \infty}^{\infty} \delta \Phi (- y^{2}) e^{i r y} y d y; \end{array}}\end{equation*}
+in the last transformation, we use the evenness of \(\delta\Phi(-y^2)\) and of \(y\sin(ry)\) in \(y = \sqrt{-t}\). The contour of integration can now be moved into the upper half-plane of \(y\), and made to coincide with the cut of the function \(\mathcal{P}(-y^2)\) (\hyperref[fig:20]{Fig. 20}). This cut extends upwards along the imaginary axis from the point \(2im\), the physical sheet corresponding to the left side of the cut. Replacing \(y\) by a new variable, \(y = ix\), we get
 
 \phantomsection\label{fig:20}\archiveimage{0.251}{p0519-0681.jpg}\archivecaption{FIG. 20.}
 
 % Source PDF p. 520
-\begin{equation*}\archiveformula{\delta \Phi (r) = \frac{1}{2 \pi^{2} r} \int_{2 m}^{\infty} \mathrm{im} \delta \Phi (x^{2}) e^{- r x} x d x.}\end{equation*}
-
+\begin{equation*}\archiveformula{\delta \Phi (r) = \frac{1}{2 \pi^{2} r} \int_{2 m}^{\infty} \operatorname{Im} \delta \Phi (x^{2}) e^{- r x} x d x.}\end{equation*}
 Finally, on returning to the integration over \(t = x^{2}\), we have
-\begin{equation*}\archiveformula{\delta \Phi (r) = \frac{1}{4 \pi^{2} r} \int_{4 m^{2}}^{\infty} \mathrm{im} \delta \Phi (t) e^{- r \sqrt{t}} d t.}\tag{114.4}\label{eq:114.4}\end{equation*}
-
+\begin{equation*}\archiveformula{\delta \Phi (r) = \frac{1}{4 \pi^{2} r} \int_{4 m^{2}}^{\infty} \operatorname{Im} \delta \Phi (t) e^{- r \sqrt{t}} d t.}\tag{114.4}\label{eq:114.4}\end{equation*}
 The imaginary part
-\begin{equation*}\archiveformula{\mathrm{im} \delta \Phi (t) = - \frac{4 \pi e}{t^{2}} \mathrm{im} \mathcal{P} (t)}\end{equation*}
+\begin{equation*}\archiveformula{\operatorname{Im} \delta \Phi (t) = -\frac{4\pi e_1}{t^2} \operatorname{Im} \mathcal{P} (t)}\end{equation*}
 is taken from \eqref{eq:113.8}, and after an obvious change of variable we have
 \begin{equation*}\archiveformula{\Phi (r) = \frac{e_{1}}{r} + \delta \Phi (r) = \frac{e_{1}}{r} \left\{1 + \frac{2 \alpha}{3 \pi} \int_{1}^{\infty} e^{- 2 m r \zeta} \left(1 + \frac{1}{2 \zeta^{2}}\right) \frac{\sqrt{(\zeta^{2} - 1)}}{\zeta^{2}} d \zeta \right\}}\tag{114.5}\label{eq:114.5}\end{equation*}
-
 (E. A. Uehling and R. Serber, 1935).
 
 The integral can be evaluated in two limiting cases. Let us first take that of small \(r\) ( \(mr \ll 1\) ), and divide the integral of the first term in the parenthesis into two parts:
 \begin{equation*}\archiveformula{\begin{array}{l} I = \int_{1}^{\infty} e^{- 2 m r \zeta} \frac{\sqrt{(\zeta^{2} - 1)}}{\zeta^{2}} d \zeta \\ = \int_{1}^{\zeta_{1}} \dots d \zeta + \int_{\zeta_{1}}^{\infty} \dots d \zeta \\ \equiv I_{1} + I_{2}, \end{array}}\end{equation*}
 with \(\zeta_{1}\) chosen so that \(1 / mr \gg \zeta_{1} \gg 1\). Consequently, we can take \(r = 0\) in the first integral, so that
 \begin{equation*}\archiveformula{\begin{array}{l} I_{1} \approx \int_{1}^{\zeta_{1}} \frac{\sqrt{(\zeta^{2} - 1)}}{\zeta^{2}} d \zeta \\ \approx \log 2 \zeta_{1} - 1. \end{array}}\end{equation*}
-
 % Source PDF p. 521
 In \(I_{2}\), on the other hand, unity may be omitted from \(\zeta^2 - 1\):
 \begin{equation*}\archiveformula{\begin{array}{l} I_{2} \approx \int_{\zeta_{1}}^{\infty} e^{- 2 m r \zeta} \frac{d \zeta}{\zeta} \\ = - \log \zeta_{1} \cdot e^{- 2 m r \zeta_{1}} + 2 m r \int_{\zeta_{1}}^{\infty} e^{- 2 m r \zeta} \log \zeta d \zeta . \end{array}}\end{equation*}
-
-In the exponential and the lower limit, it is permissible to put \(\zeta_{1}=0\). Then, with the change of variable \(2mr\zeta=x\), we have
+In the first term replace \(e^{-2mr\zeta_1}\) by 1, and extend the lower limit of the remaining integral to zero. Then, with the change of variable \(2mr\zeta=x\), we have
 \begin{equation*}\archiveformula{\begin{array}{r l} I_{2} & = - \log 2 \zeta_{1} + \log \frac{1}{m r} + \int_{0}^{\infty} e^{- x} \log x d x \\ & = - \log 2 \zeta_{1} + \log \frac{1}{m r} - C, \end{array}}\end{equation*}
 where \(C = 0.577 \ldots\) is Euler's constant.
 
 In the integral of the second term in \eqref{eq:114.5} we can immediately put \(r = 0\):
 \begin{equation*}\archiveformula{I_{3} \approx \frac{1}{2} \int_{1}^{\infty} \frac{\sqrt{(\zeta^{2} - 1)}}{\zeta^{4}} d \zeta = \frac{1}{6}.}\end{equation*}
-
 When the three integrals are added, \(\zeta_{1}\) disappears, leaving
 \begin{equation*}\archiveformula{\Phi (r) = \frac{e_{1}}{r} \left[ 1 + \frac{2 \alpha}{3 \pi} \left(\log \frac{1}{m r} - C - \frac{5}{6}\right) \right], \quad r \ll 1 / m.}\tag{114.6}\label{eq:114.6}\end{equation*}
 
 When \(mr \gg 1\), the range \(\zeta - 1 \sim 1/mr \ll 1\) is important in the integral. The change of variable \(\zeta = 1 + \xi\) and appropriate transformations reduce it to
 \begin{equation*}\archiveformula{e^{- 2 m r} \int_{0}^{\infty} e^{- 2 m r \xi} \frac{3}{2} \sqrt{(2 \xi)} d \xi = \frac{3}{8 (m r)^{3 / 2}} \sqrt{\pi} e^{- 2 m r}.}\end{equation*}
-
-In this case, therefore,†
+In this case, therefore,\footnote{At large \(r\), the integral \eqref{eq:114.4} is dominated by its lower endpoint. The first one-loop singularity at \(4m^2\) gives the exponential \(e^{-2mr}\).}
 \begin{equation*}\archiveformula{\Phi (r) = \frac{e_{1}}{r} \left(1 + \frac{\alpha}{4 \sqrt{\pi}} \frac{e^{- 2 m r}}{(m r)^{3 / 2}}\right), \quad r \gg 1 / m.}\tag{114.7}\label{eq:114.7}\end{equation*}
 
-We see that the polarization of the vacuum alters the Coulomb field of a point charge in a region \(r \sim 1/m (= \hbar/mc)\), where m is the electron mass. Outside this region, the change in the field decreases exponentially.
-
-\archivenote{\(\dagger\) The origin of the factor \(e^{-2mr}\) in \(\delta\Phi(r)\) is evident from the form of the initial integral \eqref{eq:114.4}: when r is large, the important values of t are those near the lower limit. Thus the exponent is determined by the position of the first singularity of the function \(\delta\Phi(t)\).}
+We see that the polarization of the vacuum alters the Coulomb field of a point charge in a region \(r \sim 1/m (= \hbar/mc)\), where m is the electron mass. At larger distances the one-loop correction decreases exponentially.
+% The exponential tail note accompanies (114.7).
 
 % Source PDF p. 522
-One further general comment may be made. Hitherto we have implicitly assumed that the radiative corrections arise from the interaction between the photon field and the electron–positron field. Thus, by associating the internal closed loops in the photon self-energy diagrams with the electrons, we have taken into account the interaction of the photon with the “electron vacuum”. But the photon also interacts with the fields of other particles; the interaction with the “vacua” of these fields is described by similar self-energy diagrams, in which the internal loops are associated with the appropriate particles. The contributions of these diagrams differ in order of magnitude from those of the electron diagrams by several factors of \(m_{e}/m\), where m is the mass of the particle concerned and \(m_{e}\) the electron mass.
+One further general comment may be made. Hitherto we have implicitly assumed that the radiative corrections arise from the interaction between the photon field and the electron–positron field. Thus, by associating the internal closed loops in the photon self-energy diagrams with the electrons, we have taken into account the interaction of the photon with the “electron vacuum”. But the photon also interacts with the fields of other particles; the interaction with the “vacua” of these fields is described by similar self-energy diagrams, in which the internal loops are associated with the appropriate particles. For \(|k^2|\ll m^2\), a pointlike charged fermion of mass \(m\) contributes at order \(1/m^2\) to the first term of the low-momentum expansion.
 
-The particles whose mass is closest to that of the electron are the muons and the pions. The numerical ratios \(m_{e}/m_{\mu}\) and \(m_{e}/m_{\pi}\) are close to \(\alpha\). The radiative corrections from these particles would therefore have to be taken into account together with the electron corrections of higher orders. For muons, the radiative corrections can in principle be calculated by means of the existing theory, but for pions (which are strongly interacting particles) they cannot.
+The particles whose mass is closest to that of the electron are the muons and the pions. The numerical ratios \(m_{e}/m_{\mu}\) and \(m_{e}/m_{\pi}\) are close to \(\alpha\). The radiative corrections from these particles would therefore have to be taken into account together with the electron corrections of higher orders. For muons, the radiative corrections can in principle be calculated by means of the existing theory, whereas a hadronic contribution also needs information about strong interactions.
 
 This places a fundamental limitation on exact calculations of specific effects in present-day quantum electrodynamics. The use of arbitrarily high-order corrections from the photon–electron interaction alone would be an invalid exaggeration of the attainable accuracy.
 
-The radiative corrections to Coulomb's law discussed in this section are, as we have seen, valid even at distances \(r \leqslant 1 / m_e\). We can now add that the formulae obtained cease to be valid at distances \(r < 1 / m_{\mu}\) (or \(1 / m_{\pi}\) ), where polarization of the vacua of other particles becomes significant.
+The radiative corrections to Coulomb's law discussed in this section are, as we have seen, valid even at distances \(r \leqslant 1 / m_e\). We can now add that the formulae obtained describe the electron contribution. At distances of order \(1/m_\mu\) or \(1/m_\pi\) and smaller, additional vacuum-polarization contributions become relevant.

@@ -7,12 +7,12 @@ As we know from mechanics, the Hamiltonian (the energy) of a system consisting o
 \begin{equation*}\archiveformula{E (p, q) = \frac{1}{2} \sum_{\alpha} (p_{\alpha}^{2} + \omega_{\alpha}^{2} q_{\alpha}^{2}),}\end{equation*}
 where \(q_{\alpha}\) are what are called the normal coordinates of the oscillations (equal to zero at points of equilibrium), \(p_{\alpha} = \dot{q}_{\alpha}\) are the corresponding generalised momenta, and \(\omega_{\alpha}\) are the oscillation frequencies. In other words, \(E(p, q)\) is a sum of independent terms, each corresponding to a separate normal oscillation (or, as we say, to an oscillator). In quantum mechanics the same is true of the Hamiltonian operator of the system, so that each oscillator is independently quantised and the energy levels of the system are given by the sums
 \begin{equation*}\archiveformula{\sum_{\alpha} \hbar \omega_{\alpha} (n_{\alpha} + \frac{1}{2}),}\end{equation*}
-the \(n_{\alpha}\) being integers.
+with \(n_\alpha=0,1,2,\ldots\) for each positive-frequency mode.
 
 As a result of these facts the Gibbs distribution for the whole system is a product of independent factors, each giving the statistical distribution for a separate oscillator. In consequence we shall consider a single oscillator in what follows.
 
 Let us determine the probability distribution for the coordinate q of an oscillator;\footnote{The normal coordinate has the dimensions cm·g \(^{1/2}\).} the suffix \(\alpha\) which gives the number of the oscillator will be omitted henceforward. In classical statistics the solution to this problem would be very simple: since the potential energy of the oscillator is \(\frac{1}{2}\omega^{2}q^{2}\), the probability distribution is
-\begin{equation*}\archiveformula{\mathrm{d} w_{q} = A e^{- \omega^{2} q^{3 / 2 T}} \mathrm{d} q,}\end{equation*}
+\begin{equation*}\archiveformula{\mathrm{d} w_{q} = A e^{-\omega^2q^2/(2T)} \mathrm{d} q,}\end{equation*}
 % Source PDF p. 106
 or, determining A from the normalisation condition,
 \begin{equation*}\archiveformula{\mathrm{d} w_{q} = \frac{\omega}{\sqrt{(2 \pi T)}} e^{- \omega^{2} q^{2} / 2 T} \mathrm{d} q;}\tag{30.1}\label{eq:30.1}\end{equation*}
@@ -24,48 +24,40 @@ Let us now consider the solution of this problem in the quantum case. Let \(\psi
 If the oscillator is in the \(n\) th state, the quantum probability distribution for its coordinate is given by \(\psi_n^2\) (in the present case the functions \(\psi_n\) are real, and so we write simply \(\psi_n^2\) instead of the squared modulus \(|\psi_n|^2\) ). The required statistical probability distribution is obtained by multiplying \(\psi_n^2\) by the probability \(w_n\) of finding the oscillator in the \(n\) th state, and then summing over all possible states.
 
 According to the Gibbs distribution,
-\begin{equation*}\archiveformula{w_{n} = a e^{- e_{n} / T},}\end{equation*}
+\begin{equation*}\archiveformula{w_{n} = a e^{-\varepsilon_n/T},}\end{equation*}
 where \(a\) is a constant. Thus we have the formula
 \begin{equation*}\archiveformula{\mathrm{d} w_{q} = a \mathrm{d} q \sum_{n = 0}^{\infty} e^{- \varepsilon_{n} / T} \psi_{n}^{2},}\tag{30.2}\label{eq:30.2}\end{equation*}
 which is, of course, entirely in agreement with the general formula \eqref{eq:5.8}.
 
 To calculate the sum, we can proceed as follows. With the notation \(dw_{q} = \varrho_{q} dq\), we form the derivative
-\begin{equation*}\archiveformula{\frac{\mathrm{d} \varrho_{q}}{\mathrm{d} q} = 2 a \sum_{n = 0}^{\infty} e^{- e_{n} / T} \psi_{n} \frac{\mathrm{d} \psi_{n}}{\mathrm{d} q}.}\end{equation*}
-
-Using the momentum operator \(\hat{p} = i\hbar \mathrm{d} / \mathrm{d}q\) and the fact that the oscillator momentum has non-zero matrix elements (see Quantum Mechanics, § 23) only for transitions with \(n\to n\pm 1\), we can write
+\begin{equation*}\archiveformula{\frac{\mathrm{d} \varrho_{q}}{\mathrm{d} q} = 2 a \sum_{n = 0}^{\infty} e^{-\varepsilon_n/T} \psi_{n} \frac{\mathrm{d} \psi_{n}}{\mathrm{d} q}.}\end{equation*}
+Using the momentum operator \(\hat p=-i\hbar\,\mathrm d/\mathrm dq\) and the fact that the oscillator momentum has non-zero matrix elements (see Quantum Mechanics, § 23) only for transitions with \(n\to n\pm 1\), we can write
 \begin{equation*}\archiveformula{\begin{array}{r l} \frac{\mathrm{d} \psi_{n}}{\mathrm{d} q} & = \frac{i}{\hbar} \hat{p} \psi_{n} \\ & = \frac{i}{\hbar} (p_{n - 1, n} \psi_{n - 1} + p_{n + 1, n} \psi_{n + 1}) \\ & = \frac{\omega}{\hbar} (q_{n - 1, n} \psi_{n - 1} - q_{n + 1, n} \psi_{n + 1}). \end{array}}\end{equation*}
-
 % Source PDF p. 107
 Here we have used the relations
 \begin{equation*}\archiveformula{p_{n - 1, n} = - i \omega q_{n - 1, n}, \quad p_{n + 1, n} = i \omega q_{n + 1, n}}\end{equation*}
 between the momentum and coordinate matrix elements. Thus
 \begin{equation*}\archiveformula{\frac{\mathrm{d} \varrho_{q}}{\mathrm{d} q} = \frac{2 a \omega}{\hbar} \left\{\sum_{n = 0}^{\infty} q_{n - 1, n} \psi_{n} \psi_{n - 1} e^{- \varepsilon_{n} / T} - \sum_{n = 0}^{\infty} q_{n + 1, n} \psi_{n} \psi_{n + 1} e^{- \varepsilon_{n} / T} \right\}.}\end{equation*}
-
 In the first sum we change the summation suffix from \(n\) to \(n + 1\) and use the relations
 \begin{equation*}\archiveformula{\varepsilon_{n + 1} = \varepsilon_{n} + \hbar \omega , \quad q_{n + 1, n} = q_{n, n + 1}, \quad q_{- 1, 0} = 0,}\end{equation*}
 obtaining
 \begin{equation*}\archiveformula{\frac{\mathrm{d} \varrho_{q}}{\mathrm{d} q} = - \frac{2 a \omega}{\hbar} (1 - e^{- \hbar \omega / T}) \sum_{n = 0}^{\infty} q_{n, n + 1} \psi_{n} \psi_{n + 1} e^{- \varepsilon_{n} / T}.}\end{equation*}
-
 In an exactly similar manner we can prove that
 \begin{equation*}\archiveformula{q \varrho_{q} = a (1 + e^{- \hbar \omega / T}) \sum_{n = 0}^{\infty} q_{n, n + 1} \psi_{n} \psi_{n + 1} e^{- \varepsilon_{n} / T}.}\end{equation*}
-
 A comparison of the two equations gives
 \begin{equation*}\archiveformula{\frac{\mathrm{d} \varrho_{q}}{\mathrm{d} q} = - \left(\frac{2 \omega}{\hbar} \tanh \frac{\hbar \omega}{2 T}\right) q \varrho_{q},}\end{equation*}
 whence
 \begin{equation*}\archiveformula{\varrho_{q} = \text{ constant } \times \exp \left\{- q^{2} \frac{\omega}{\hbar} \tanh \frac{\hbar \omega}{2 T} \right\}.}\end{equation*}
-
 Determining the constant from the normalisation condition, we finally obtain the formula
 \begin{equation*}\archiveformula{\mathrm{d} w_{q} = \left(\frac{\omega}{\pi \hbar} \tanh \frac{\hbar \omega}{2 T}\right)^{1 / 2} \exp \left\{- q^{2} \frac{\omega}{\hbar} \tanh \frac{\hbar \omega}{2 T} \right\} \mathrm{d} q}\tag{30.3}\label{eq:30.3}\end{equation*}
-
 (F. Bloch, 1932). Thus in the quantum case also the probabilities of various values of the coordinate of an oscillator are distributed according to a law of the form \(\exp (-\alpha q^2)\), but the coefficient \(\alpha\) differs from that in the classical case. In the limit \(\hbar \omega \ll T\), where the quantisation is unimportant, formula \eqref{eq:30.3} becomes \eqref{eq:30.1}, as we should expect.
 
 In the opposite limiting case \(\hbar\omega \gg T\), formula \eqref{eq:30.3} becomes
 \begin{equation*}\archiveformula{\mathrm{d} w_{q} = \sqrt{\frac{\omega}{\pi \hbar}} \exp (- q^{2} \omega / \hbar) \mathrm{d} q,}\end{equation*}
 % Source PDF p. 108
-i.e. the purely quantum probability distribution for the coordinate in the ground state of the oscillator. † This corresponds to the fact that when \(T \ll \hbar\omega\) the oscillations are hardly excited at all.
+i.e. the purely quantum probability distribution for the coordinate in the ground state of the oscillator\footnote{This is the squared modulus of the oscillator ground-state wave function.}. This corresponds to the fact that when \(T \ll \hbar\omega\) the oscillations are hardly excited at all.
 
-The probability distribution for the momentum of the oscillator can be written by analogy with \eqref{eq:30.3} without repeating the calculation. The reason is that the problem of quantisation of the oscillator is completely symmetrical as regards the coordinate and the momentum, and the oscillator wave functions in the \(p\) representation are the same as its ordinary coordinate wave functions ( \(q\) being replaced by \(p / \omega\); see Quantum Mechanics, § 23, Problem 1. The required distribution is therefore
+The probability distribution for the momentum of the oscillator can be written by analogy with \eqref{eq:30.3} without repeating the calculation. The reason is that the problem of quantisation of the oscillator is completely symmetrical as regards the coordinate and the momentum, and the oscillator wave functions in the \(p\) representation are the same as its ordinary coordinate wave functions ( \(q\) being replaced by \(p / \omega\); see Quantum Mechanics, § 23, Problem 1). The required distribution is therefore
 \begin{equation*}\archiveformula{\mathrm{d} w_{p} = \left(\frac{1}{\pi \hbar \omega} \tanh \frac{\hbar \omega}{2 T}\right)^{1 / 2} \exp \left\{- \frac{p^{2}}{\hbar \omega} \tanh \frac{\hbar \omega}{2 T} \right\} \mathrm{d} p.}\tag{30.4}\label{eq:30.4}\end{equation*}
-
 In the limit of classical mechanics ( \(\hbar\omega \ll T\) ) this becomes the usual Maxwellian distribution:
-\begin{equation*}\archiveformula{\mathrm{d} w_{p} = (2 \pi T)^{- 1 / 2} e^{- p^{3 / 2 T}} \mathrm{d} p.}\tag{30.5}\label{eq:30.5}\end{equation*}
+\begin{equation*}\archiveformula{\mathrm{d} w_{p} = (2 \pi T)^{- 1 / 2} e^{-p^2/(2T)} \mathrm{d} p.}\tag{30.5}\label{eq:30.5}\end{equation*}

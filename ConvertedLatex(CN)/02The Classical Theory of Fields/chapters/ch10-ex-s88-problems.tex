@@ -3,73 +3,64 @@
 % Source PDF p. 293
 1. 求恒定引力场中作用在粒子上的力.
 
-\noindent \textbf{解：}针对我们需要的分量 \(\Gamma_{kl}^{i}\) 找到下列表达式
+\textbf{解：}针对我们需要的分量 \(\Gamma_{kl}^{i}\) 找到下列表达式
 \begin{equation*}\archiveformula{\Gamma_{00}^{\alpha} = \frac{1}{2} h^{; \alpha},}\end{equation*}
 \begin{equation*}\archiveformula{\Gamma_{0 \beta}^{\alpha} = \frac{h}{2} (g_{; \beta}^{\alpha} - g_{\beta}^{; \alpha}) - \frac{1}{2} g_{\beta} h^{; \alpha},}\tag{1}\end{equation*}
 \begin{equation*}\archiveformula{\Gamma_{\beta \gamma}^{\alpha} = \lambda_{\beta \gamma}^{\alpha} + \frac{h}{2} [ g_{\beta} (g_{\gamma}^{; \alpha} - g_{; \gamma}^{\alpha}) + g_{\gamma} (g_{\beta}^{; \alpha} - g_{; \beta}^{\alpha}) ] + \frac{1}{2} g_{\beta} g_{\gamma} h^{; \alpha}.}\end{equation*}
 
-在这些表达式中所有的张量运算（协变微分，指标的上移和下移）都在带有度规 \(\gamma_{\alpha \beta}\) 的三维空间里针对三维矢量 \(g^{\alpha}\) 和三维标量 \(h\) \eqref{eq:88.11} 进行； \(\lambda_{\beta \gamma}^{\alpha}\) 是三维克里斯托夫符号，由张量 \(\gamma_{\alpha \beta}\) 的分量构成，如同 \(g_{ik}\) 的分量构成 \(\Gamma_{kl}^{i}\) 那样；在计算时使用公式 \eqref{eq:84.9}—\eqref{eq:84.12}.
+在这些表达式中所有的张量运算（协变微分，指标的上移和下移）都在带有度规 \(\gamma_{\alpha \beta}\) 的三维空间里针对三维矢量 \(g^{\alpha}\) 和三维标量 \(h\) \eqref{eq:88.11} 进行； \(\lambda_{\beta \gamma}^{\alpha}\) 是三维克里斯托夫符号\termEN{three-dimensional Christoffel symbol}，由张量 \(\gamma_{\alpha \beta}\) 的分量构成，如同 \(g_{ik}\) 的分量构成 \(\Gamma_{kl}^{i}\) 那样；在计算时使用公式 \eqref{eq:84.9}—\eqref{eq:84.12}.
 
 将（1）代入运动方程
 \begin{equation*}\archiveformula{\frac{\mathrm{d} u^{\alpha}}{\mathrm{d} s} = - \Gamma_{00}^{\alpha} (u^{0})^{2} - 2 \Gamma_{0 \beta}^{\alpha} u^{0} u^{\beta} - \Gamma_{\beta \gamma}^{\alpha} u^{\beta} u^{\gamma},}\end{equation*}
-
 % Source PDF p. 294
 对四维速度的分量应用公式\eqref{eq:88.14}，经过简单的变换得到
 \begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} s} \frac{v^{\alpha}}{c \sqrt{1 - \frac{v^{2}}{c^{2}}}} = - \frac{h^{; \alpha}}{2 h \left(1 - \frac{v^{2}}{c^{2}}\right)} - \frac{\sqrt{h} (g_{; \beta}^{\alpha} - g_{\beta}^{; \alpha}) v^{\beta}}{c \left(1 - \frac{v^{2}}{c^{2}}\right)} - \frac{\lambda_{\beta \gamma}^{\alpha} v^{\beta} v^{\gamma}}{c^{2} \left(1 - \frac{v^{2}}{c^{2}}\right)}.}\tag{2}\end{equation*}
 
 作用在粒子上的力 f 是它的动量 p 对（校准的）固有时的导数，可利用三维协变微分来确定：
 \begin{equation*}\archiveformula{f^{\alpha} = c \sqrt{1 - \frac{v^{2}}{c^{2}}} \frac{\mathrm{D} p^{\alpha}}{\mathrm{d} s} = c \sqrt{1 - \frac{v^{2}}{c^{2}}} \frac{\mathrm{d}}{\mathrm{d} s} \frac{m v^{\alpha}}{\sqrt{1 - \frac{v^{2}}{c^{2}}}} + \lambda_{\beta \gamma}^{\alpha} \frac{m v^{\beta} v^{\gamma}}{\sqrt{1 - \frac{v^{2}}{c^{2}}}}.}\end{equation*}
-
 因此从（2）我们得到（为了便利将指标 \(\alpha\) 下移）
 \begin{equation*}\archiveformula{f_{\alpha} = \frac{m c^{2}}{\sqrt{1 - \frac{v^{2}}{c^{2}}}} \left\{- \frac{\partial}{\partial x^{\alpha}} \ln \sqrt{h} + \sqrt{h} \left(\frac{\partial g_{\beta}}{\partial x^{\alpha}} - \frac{\partial g_{\alpha}}{\partial x^{\beta}}\right) \frac{v^{\beta}}{c} \right\},}\end{equation*}
-或者采用一般的三维的矢量表示方法 ①
+或者采用一般的三维的矢量表示方法 \footnote{在三维曲线坐标中单位反对称张量如下定义\begin{equation*}\archiveformula{\eta_{\alpha \beta \gamma} = \sqrt{\gamma} e_{\alpha \beta \gamma}, \quad \eta^{\alpha \beta \gamma} = \frac{1}{\sqrt{\gamma}} e^{\alpha \beta \gamma},}\end{equation*}其中 \(e_{123} = e^{123} = 1\) ，而当两个指标互换位置时会改变符号（对比\eqref{eq:83.13}，\eqref{eq:83.14}）。与此相应，与反对称张量 \(c_{\beta \gamma} = a_{\beta}b_{\gamma} - a_{\gamma}b_{\beta}\) 对偶的矢量 \(\pmb {c} = \pmb {a}\times \pmb{b}\) 具有分量\begin{equation*}\archiveformula{c_{\alpha} = \frac{1}{2} \sqrt{\gamma} e_{\alpha \beta \gamma} c^{\beta \gamma} = \sqrt{\gamma} e_{\alpha \beta \gamma} a^{\beta} b^{\gamma}, \quad c^{\alpha} = \frac{1}{2 \sqrt{\gamma}} e^{\alpha \beta \gamma} c_{\beta \gamma} = \frac{1}{\sqrt{\gamma}} e^{\alpha \beta \gamma} a_{\beta} b_{\gamma}.}\end{equation*}反过来\begin{equation*}\archiveformula{c_{\alpha \beta} = \sqrt{\gamma} e_{\alpha \beta \gamma} c^{\gamma}, \quad c^{\alpha \beta} = \frac{1}{\sqrt{\gamma}} e^{\alpha \beta \gamma} c_{\gamma}.}\end{equation*}特别地，rot a 在这个意义上应该理解为和张量 \(a_{\beta;\alpha}-a_{\alpha;\beta}=\frac{\partial a_{\beta}}{\partial x^{\alpha}}-\frac{\partial a_{\alpha}}{\partial x^{\beta}}\) 对偶的矢量，于是它的逆变分量\begin{equation*}\archiveformula{(\operatorname{rot} \boldsymbol{a})^{\alpha} = \frac{1}{2 \sqrt{\gamma}} e^{\alpha \beta \gamma} \left(\frac{\partial a_{\gamma}}{\partial x^{\beta}} - \frac{\partial a_{\beta}}{\partial x^{\gamma}}\right).}\end{equation*}与之相关我们还应提到，矢量的三维散度\begin{equation*}\archiveformula{\operatorname{div} \boldsymbol{a} = \frac{1}{\sqrt{\gamma}} \frac{\partial}{\partial x^{\alpha}} (\sqrt{\gamma} a^{\alpha})}\end{equation*}(对比 \eqref{eq:86.9}).和正交曲线坐标中三维矢量运算经常使用的公式（例如，见本教程第八卷附录）进行比较时，为了避免误解我们指出，在这些公式中矢量的分量指的是 \(\sqrt{g_{11}} A^1 (= \sqrt{A_1A^1}),\sqrt{g_{22}} A^2,\sqrt{g_{33}} A^3\) 各量.}
 \begin{equation*}\archiveformula{\boldsymbol{f} = \frac{m c^{2}}{\sqrt{1 - \frac{v^{2}}{c^{2}}}} \left\{- \operatorname{grad} \ln \sqrt{h} + \sqrt{h} \frac{\boldsymbol{v}}{c} \times (\operatorname{rot} \boldsymbol{g}) \right\}.}\tag{3}\end{equation*}
 
-① 在三维曲线坐标中单位反对称张量如下定义
-\begin{equation*}\archiveformula{\eta_{\alpha \beta \gamma} = \sqrt{\gamma} e_{\alpha \beta \gamma}, \quad \eta^{\alpha \beta \gamma} = \frac{1}{\sqrt{\gamma}} e^{\alpha \beta \gamma},}\end{equation*}
-其中 \(e_{123} = e^{123} = 1\) ，而当两个指标互换位置时会改变符号（对比\eqref{eq:83.13}，\eqref{eq:83.14}）。与此相应，与反对称张量 \(c_{\beta \gamma} = a_{\beta}b_{\gamma} - a_{\gamma}b_{\beta}\) 对偶的矢量 \(\pmb {c} = \pmb {a}\times \pmb{b}\) 具有分量
-\begin{equation*}\archiveformula{c_{\alpha} = \frac{1}{2} \sqrt{\gamma} e_{\alpha \beta \gamma} c^{\beta \gamma} = \sqrt{\gamma} e_{\alpha \beta \gamma} a^{\beta} b^{\gamma}, \quad c^{\alpha} = \frac{1}{2 \sqrt{\gamma}} e^{\alpha \beta \gamma} c_{\beta \gamma} = \frac{1}{\sqrt{\gamma}} e^{\alpha \beta \gamma} a_{\beta} b_{\gamma}.}\end{equation*}
+% 原注已归入引用处。
+% 原注已归入引用处。
+% 原注已归入引用处。
+% 原注已归入引用处。
+% 原注已归入引用处。
+% 原注已归入引用处。
 
-反过来
-\begin{equation*}\archiveformula{c_{\alpha \beta} = \sqrt{\gamma} e_{\alpha \beta \gamma} c^{\gamma}, \quad c^{\alpha \beta} = \frac{1}{\sqrt{\gamma}} e^{\alpha \beta \gamma} c_{\gamma}.}\end{equation*}
+% 原注已归入引用处。
+% 原注已归入引用处。
+% 原注已归入引用处。
+% 原注已归入引用处。
+% 原注已归入引用处。
 
-特别地，rot a 在这个意义上应该理解为和张量 \(a_{\beta;\alpha}-a_{\alpha;\beta}=\frac{\partial a_{\beta}}{\partial x^{\alpha}}-\frac{\partial a_{\alpha}}{\partial x^{\beta}}\) 对偶的矢量，于是它的逆变分量
-\begin{equation*}\archiveformula{(\operatorname{rot} \boldsymbol{a})^{\alpha} = \frac{1}{2 \sqrt{\gamma}} e^{\alpha \beta \gamma} \left(\frac{\partial a_{\gamma}}{\partial x^{\beta}} - \frac{\partial a_{\beta}}{\partial x^{\gamma}}\right).}\end{equation*}
-与之相关我们还应提到，矢量的三维散度
-\begin{equation*}\archiveformula{\operatorname{div} \boldsymbol{a} = \frac{1}{\sqrt{\gamma}} \frac{\partial}{\partial x^{\alpha}} (\sqrt{\gamma} a^{\alpha})}\end{equation*}
-
-(对比 \eqref{eq:86.9}).
-
-和正交曲线坐标中三维矢量运算经常使用的公式（例如，见本教程第八卷附录）进行比较时，为了避免误解我们指出，在这些公式中矢量的分量指的是 \(\sqrt{g_{11}} A^1 (= \sqrt{A_1A^1}),\sqrt{g_{22}} A^2,\sqrt{g_{33}} A^3\) 各量.
+% 原注已归入引用处。
 
 % Source PDF p. 295
-我们指出，如果物体静止，那么作用在它上面的力（(3)式中的第一项）具有势。在运动速度很小的时候（3）式中的第二项具有类似于科里奥利力的形式 \(mc\sqrt{h}v\times(\mathrm{rot}g)\) ，后者产生于以如下角速度旋转的坐标系（没有场）中：
+我们指出，如果物体静止，那么作用在它上面的力（(3)式中的第一项）具有势。在运动速度很小的时候（3）式中的第二项具有类似于科里奥利力\termEN{Coriolis force}的形式 \(mc\sqrt{h}v\times(\mathrm{rot}g)\) ，后者产生于以如下角速度旋转的坐标系（没有场）中：
 \begin{equation*}\archiveformula{\pmb {\Omega} = \frac{c}{2} \sqrt{h} \mathrm{rot} \pmb {g}.}\end{equation*}
 
 2. 导出光线在恒定引力场中传播的费马原理.
 
-\noindent \textbf{解：}费马原理（见 \hyperref[sec:53]{\S~53}）的内容是
+\textbf{解：}费马原理（见 \hyperref[sec:53]{\S~53}）的内容是
 \begin{equation*}\archiveformula{\delta \int k_{\alpha} \mathrm{d} x^{\alpha} = 0,}\end{equation*}
 其中的积分是沿着光线而取的，而被积函数必须以频率 \(\omega_0\) （ \(\omega_0\) 沿光线是常数）和坐标的微分来表示。注意到 \(k_0 = -\partial \psi / \partial x^0 = \omega_0 / c\) ，我们可写出
 \begin{equation*}\archiveformula{\frac{\omega_{0}}{c} = k_{0} = g_{0 i} k^{i} = g_{00} k^{0} + g_{0 \alpha} k^{\alpha} = h (k^{0} - g_{\alpha} k^{\alpha}).}\end{equation*}
-
 将此式代入 \(k_{i}k^{i} = g_{ik}k^{i}k^{k} = 0\) ，并写成
 \begin{equation*}\archiveformula{h (k^{0} - g_{\alpha} k^{\alpha})^{2} - \gamma_{\alpha \beta} k^{\alpha} k^{\beta} = 0,}\end{equation*}
-
 我们便得到
 \begin{equation*}\archiveformula{\frac{1}{h} \left(\frac{\omega_{0}}{c}\right)^{2} - \gamma_{\alpha \beta} k^{\alpha} k^{\beta} = 0.}\end{equation*}
-
 又根据矢量 \(k^{\alpha}\) 应当与矢量 \(\mathrm{d}x^{\alpha}\) 同方向的事实，我们便求得
 \begin{equation*}\archiveformula{k^{\alpha} = \frac{\omega_{0}}{c \sqrt{h}} \frac{\mathrm{d} x^{\alpha}}{\mathrm{d} l},}\end{equation*}
 其中， \(\mathrm{d}l\) \eqref{eq:84.6}是沿着光线的空间距离元。为了求 \(k_{\alpha}\) 的表达式，我们写出
 \begin{equation*}\archiveformula{k^{\alpha} = g^{\alpha i} k_{i} = g^{\alpha 0} k_{0} + g^{\alpha \beta} k_{\beta} = - g^{\alpha} \frac{\omega_{0}}{c} - \gamma^{\alpha \beta} k_{\beta},}\end{equation*}
 由此
 \begin{equation*}\archiveformula{k_{\alpha} = - \gamma_{\alpha \beta} \left(k^{\beta} + \frac{\omega_{0}}{c} g^{\beta}\right) = - \frac{\omega_{0}}{c} \left(\frac{\gamma_{\alpha \beta}}{\sqrt{h}} \frac{\mathrm{d} x^{\beta}}{\mathrm{d} l} + g_{\alpha}\right).}\end{equation*}
-
 最后，乘之以 \(\mathrm{d}x^{\alpha}\) ，我们得到下面形式的费马原理（略去常数因子 \(\omega_0 / c\) ）：
 \begin{equation*}\archiveformula{\delta \int \left(\frac{\mathrm{d} l}{\sqrt{h}} + g_{\alpha} \mathrm{d} x^{\alpha}\right) = 0.}\end{equation*}
 
 在静态场中，我们简单地得到
 \begin{equation*}\archiveformula{\delta \int \frac{\mathrm{d} l}{\sqrt{h}} = 0.}\end{equation*}
-
 请注意这个事实，在引力场中，光线并非沿着空间最短的线传播，因为沿着空间的最短的线应该由方程 \(\delta \int \mathrm{d}l = 0\) 确定.

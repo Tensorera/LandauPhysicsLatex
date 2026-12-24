@@ -1,31 +1,28 @@
 \archiveproblems{Problems}
 
 % Source PDF p. 272
-\noindent \textbf{PROBLEM 1.} In the drift approximation, determine the Hall coefficient \(\mathcal{R}\) and the transverse conductivity \(\sigma_{1}\) of the plasma (S. T. Belyaev, 1955).
+\noindent \textbf{PROBLEM 1.} In the drift approximation, determine the Hall coefficient \(\mathcal{R}\) and the transverse conductivity \(\sigma_\perp\) of the plasma (S. T. Belyaev, 1955).
 
-\noindent \textbf{SOLUTION.} Considering a plasma with an electron density gradient (but with no electric field or temperature gradient), we assume the distribution function \(f\), Maxwellian in \eqref{eq:60.16} and \eqref{eq:60.21}, obtaining
-\begin{equation*}\archiveformula{\mathbf{j} = (c T / B) \mathbf{b} \times \nabla N_{e} + e D_{1} \nabla_{1} N_{e},}\end{equation*}
+\noindent \textbf{SOLUTION.} Considering a plasma with an electron density gradient (but with no electric field or temperature gradient), we assume the distribution function \(f_e\) Maxwellian in \eqref{eq:60.16} and \eqref{eq:60.21}, obtaining
+\begin{equation*}\archiveformula{\mathbf{j} = (c T / B) \mathbf{b} \times \nabla N_{e} + e D_\perp \nabla_\perp N_{e},}\end{equation*}
 the transverse diffusion coefficient being
-\begin{equation*}\archiveformula{D = \frac{1}{4} N \overline{{\langle (\Delta R_{1})^{2} \rangle}},}\end{equation*}
+\begin{equation*}\archiveformula{D_\perp = \frac{1}{4} N_i \overline{{\langle (\Delta R_\perp)^{2} \rangle}},}\end{equation*}
 where the bar denotes averaging over the Maxwellian distribution of the electrons. On comparing with the general expression \eqref{eq:58.13}, we find in the first approximation with respect to \(1/B\) the previous expression \eqref{eq:59.8} for \(\mathcal{R}\). In the next approximation,
-\begin{equation*}\archiveformula{\sigma_{z} = T \hbar e^{2} N_{c} \mathcal{R} B^{2} D_{z}.}\tag{1}\end{equation*}
-
-In range II (see \eqref{eq:60.17}), we take \((\Delta R_{1})^{2}\) from \eqref{eq:60.34}. With logarithmic accuracy,
-\begin{equation*}\archiveformula{\begin{array}{r l} \widehat {| v |^{- 1}} & = (m / 2 \pi T)^{n / 2} \int_{- x}^{x} \exp (- m v_{1}^{2} / 2 T) d v_{3} / | v_{1} | \\ & = 2 (m / 2 \pi T)^{n / 2} \log (v_{T e} / v_{\infty}), \end{array}}\end{equation*}
-where \(v_{mn}\) is determined by one of the mechanisms mentioned at the end of the section. For example, putting \(v_{mn} - v_{Tn}\) we find
-\begin{equation*}\archiveformula{D_{z}^{01} = [ (2 \pi m)^{1 / 2} z^{2} e^{2} c^{2} N_{d} / T^{- 1 / 2} B^{2} ] \log (M / m) \log (a / r_{\mathrm{Be}}).}\tag{2}\end{equation*}
-
+\begin{equation*}\archiveformula{\sigma_\perp = T/(e^2 N_e \mathcal R^2 B^2 D_\perp).}\tag{1}\end{equation*}
+In range II (see \eqref{eq:60.17}), we take \((\Delta R_\perp)^{2}\) from \eqref{eq:60.34}. With logarithmic accuracy,
+\begin{equation*}\archiveformula{\begin{array}{r l} \overline {| v_\parallel |^{- 1}} & = (m / 2 \pi T)^{1 / 2} \int_{-\infty}^{\infty} \exp (- m v_\parallel^{2} / 2 T) d v_\parallel / | v_\parallel | \\ & = 2 (m / 2 \pi T)^{1 / 2} \log (v_{T e} / v_{\min}), \end{array}}\end{equation*}
+where \(v_{\min}\) is determined by one of the mechanisms mentioned at the end of the section. For example, putting \(v_{\min} \sim v_{Ti}\) we find
+\begin{equation*}\archiveformula{D_\perp^{\mathrm{II}} = [ (2 \pi m)^{1 / 2} z^{2} e^{2} c^{2} N_i / T^{ 1 / 2} B^{2} ] \log (M / m) \log (a / r_{\mathrm{Be}}).}\tag{2}\end{equation*}
 % Source PDF p. 273
-Similarly, taking \(\langle (\Delta R_1)^2\rangle\) from \eqref{eq:60.27}, we find the contribution to the diffusion coefficient from range 1:
-\begin{equation*}\archiveformula{D_{1}^{1} = [ 4 (2 \pi m)^{1 / 2} z^{2} e^{2} c^{2} N_{i} / 3 T^{1 / 2} B^{2} ] \log (m v_{r e}^{1} / z e^{2} \omega_{b r}).}\tag{3}\end{equation*}
+Similarly, taking \(\langle (\Delta R_\perp)^2\rangle\) from \eqref{eq:60.27}, we find the contribution to the diffusion coefficient from range I:
+\begin{equation*}\archiveformula{D_\perp^{\mathrm I} = [ 4 (2 \pi m)^{1 / 2} z^{2} e^{2} c^{2} N_{i} / 3 T^{1 / 2} B^{2} ] \log (m v_{Te}^3 / z e^{2} \omega_{B e}).}\tag{3}\end{equation*}
 
-If the inequality \eqref{eq:59.10} opposite to \eqref{eq:60.1} is assumed to be satisfied, then range II does not exist, and the logarithm in (3) is replaced by its ordinary Coulomb value \eqref{eq:41.10}. Then substitution of (3) in (1) gives formula \eqref{eq:59.15} for \(\alpha\).
+If the inequality \eqref{eq:59.10} opposite to \eqref{eq:60.1} is assumed to be satisfied, then range II does not exist, and the logarithm in (3) is replaced by its ordinary Coulomb value \eqref{eq:41.10}. Then substitution of (3) in (1) gives formula \eqref{eq:59.15} for \(\sigma_\perp\).
 
-\noindent \textbf{PROBLEM 2.} Determine the transverse diffusion coefficient \(D\), for collisions between electrons and neutral atoms.
+\noindent \textbf{PROBLEM 2.} Determine the transverse diffusion coefficient \(D_\perp\) for collisions between electrons and neutral atoms.
 
-\noindent \textbf{SOLUTION.} Because the electron-atom interaction is short-range, there is only range 1, in which \(a\) is to be taken as the size of the atom. Formula \eqref{eq:60.26} also remains valid, but we must now substitute in it the cross-section for electron scattering by a neutral atom. After integration over angles, \(D\) is expressed in terms of the transport cross-section \(a_{1}\) for this scattering:
-\begin{equation*}\archiveformula{D_{1} = \frac{1}{4} N_{n} \overline{{((\Delta R_{1})^{2})}} = (N_{n} / 2 \omega_{\mathrm{Re}}^{2}) \overline{{\mathrm{e}^{1} \sigma_{t}}},}\end{equation*}
-\begin{equation*}\archiveformula{D = \frac{2}{3 \sqrt{\pi}} \left(\frac{2 \Gamma}{m}\right)^{w} \frac{N_{s} m}{\omega_{b c}^{2}}.}\end{equation*}
-where \(N_{e}\) is the number density of atoms. With the cross-section \(\alpha_{i}\) independent of the electron speed, we have on averaging over the Maxwellian distribution
-
-\archivenote{\(^{†}\) There may be some doubt as to the applicability of the collision integral \eqref{eq:60.12} for scattering by a short-range potential, which of course occurs with angles of the order of unity. It is easy to see, however, that in this problem only the change in position of the orbit centre, \(\Delta R_{2} \sim r_{B}\), need be small in comparison with the characteristic distances over which the electron density varies; this corresponds to the condition for the equation of transverse diffusion to be applicable (cf. the end of \hyperref[sec:59]{\S~59}).}
+\noindent \textbf{SOLUTION.} Because the electron-atom interaction is short-range, there is only range I, in which \(a\) is to be taken as the size of the atom. Formula \eqref{eq:60.26} also remains valid, but we must now substitute in it the cross-section for electron scattering by a neutral atom.\footnote{There may be some doubt as to the applicability of the collision integral \eqref{eq:60.12} for scattering by a short-range potential, which of course occurs with angles of the order of unity. It is easy to see, however, that in this problem only the change in position of the orbit centre, \(\Delta R_\perp \sim r_{B}\), need be small in comparison with the characteristic distances over which the electron density varies; this corresponds to the condition for the equation of transverse diffusion to be applicable (cf. the end of \hyperref[sec:59]{\S~59}).} After integration over angles, \(D_\perp\) is expressed in terms of the transport cross-section \(\sigma_t\) for this scattering:
+\begin{equation*}\archiveformula{D_\perp = \frac{1}{4} N_a \overline{{\langle(\Delta R_\perp)^2\rangle}} = (N_a / 2 \omega_{\mathrm{Be}}^2\rangle \overline{{v^3 \sigma_{t}}},}\end{equation*}
+where \(N_a\) is the number density of atoms. With the cross-section \(\sigma_t\) independent of the electron speed, we have on averaging over the Maxwellian distribution
+\begin{equation*}\archiveformula{D = \frac{2}{3 \sqrt{\pi}} \left(\frac{2 T}{m}\right)^{3/2} \frac{N_a \sigma_t}{\omega_{Be}^{2}}.}\end{equation*}
+% Note attached at its original reference.

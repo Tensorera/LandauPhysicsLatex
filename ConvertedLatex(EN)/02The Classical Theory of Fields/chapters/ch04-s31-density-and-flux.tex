@@ -11,7 +11,6 @@ we rewrite this relation in the form
 \begin{equation*}\archiveformula{\frac{1}{2 c} \frac{\partial}{\partial t} (E^{2} + H^{2}) = - \frac{4 \pi}{c} \mathbf{j} \cdot \mathbf{E} - \operatorname{div} (\mathbf{E} \times \mathbf{H})}\end{equation*}
 or
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} \left(\frac{E^{2} + H^{2}}{8 \pi}\right) = - \mathbf{j} \cdot \mathbf{E} - \operatorname{div} \mathbf{S}.}\tag{31.1}\label{eq:31.1}\end{equation*}
-
 The vector
 \begin{equation*}\archiveformula{\mathbf{S} = \frac{c}{4 \pi} \mathbf{E} \times \mathbf{H}}\tag{31.2}\label{eq:31.2}\end{equation*}
 is called the Poynting vector.
@@ -19,14 +18,15 @@ is called the Poynting vector.
 We integrate \eqref{eq:31.1} over a volume and apply Gauss' theorem to the second term on the right. Then we obtain
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} \int \frac{E^{2} + H^{2}}{8 \pi} d V = - \int \mathbf{j} \cdot \mathbf{E} d V - \oint \mathbf{S} \cdot d \mathbf{f}.}\tag{31.3}\label{eq:31.3}\end{equation*}
 
-If the integral extends over all space, then the surface integral vanishes (the field is zero at infinity). Furthermore, we can express the integral \(\int j \cdot EdV\) as a sum \(\Sigma ev \cdot E\) over all the charges, and substitute from \eqref{eq:17.7}:
+If the integral extends over all space and the fields decay fast enough for the Poynting flux at infinity to vanish, the surface integral disappears. Furthermore, we can express the integral \(\int j \cdot EdV\) as a sum \(\Sigma ev \cdot E\) over all the charges, and substitute from \eqref{eq:17.7}:
 \begin{equation*}\archiveformula{e \mathbf{v} \cdot \mathbf{E} = \frac{d}{d t} \mathcal{E}_{\mathrm{kin}}.}\end{equation*}
-
-Then \eqref{eq:31.3} becomes
+Then \eqref{eq:31.3} becomes\footnote{For an unregularized point charge the field energy diverges at its position. See the discussion of self-energy in \hyperref[sec:37]{\S~37}.}
 \begin{equation*}\archiveformula{\frac{d}{d t} \left\{\int \frac{E^{2} + H^{2}}{8 \pi} d V + \sum \mathcal{E}_{\mathrm{kin}} \right\} = 0.}\tag{31.4}\label{eq:31.4}\end{equation*}
 
-Thus for the closed system consisting of the electromagnetic field and particles present in it, the quantity in brackets in this equation is conserved. The second term in this expression is the kinetic energy (including the rest energy of all the particles; see the footnote on p. 48), the first term is consequently the energy of the field itself. We can therefore call the quantity
+Thus for the closed system consisting of the electromagnetic field and particles present in it, the quantity in brackets in this equation is conserved. The second term in this expression is the kinetic energy (including the rest energy of all the particles; see the \hyperref[sec:17]{footnote on p.~48}), the first term is consequently the energy of the field itself. We can therefore call the quantity
 \begin{equation*}\archiveformula{W = \frac{E^{2} + H^{2}}{8 \pi}}\tag{31.5}\label{eq:31.5}\end{equation*}
-the energy density of the electromagnetic field; it is the energy per unit volume of the field. If we integrate over any finite volume, then the surface integral in \eqref{eq:31.3} generally does not vanish, so that we can write the equation in the form
+the energy density of the electromagnetic field; it is the energy per unit volume of the field.
+
+If we integrate over any finite volume, then the surface integral in \eqref{eq:31.3} generally does not vanish, so that we can write the equation in the form
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} \left\{\int \frac{E^{2} + H^{2}}{8 \pi} d V + \sum \mathcal{E}_{\mathrm{kin}} \right\} = - \oint \mathbf{S} \cdot d \mathbf{f},}\tag{31.6}\label{eq:31.6}\end{equation*}
-where now the second term in the brackets is summed only over the particles present in the volume under consideration. On the left stands the change in the total energy of field and particles per unit time. Therefore the integral \(\oint S \cdot df\) must be interpreted as the flux of field energy across the surface bounding the given volume, so that the Poynting vector S is this flux density—the amount of field energy passing through unit area of the surface in unit time.\footnote{We assume that at the given moment there are no charges on the surface itself. If this were not the case, then on the right we would have to include the energy flux transported by particles passing through the surface.}
+where now the second term in the brackets is summed only over the particles present in the volume under consideration. On the left stands the change in the total energy of field and particles per unit time. Therefore the integral \(\oint S \cdot df\) must be interpreted as the flux of field energy across the surface bounding the given volume, so that the Poynting vector S is this flux density—the field energy per unit time through a unit area perpendicular to that vector. At a tilted surface it is the normal component that gives the flux.\footnote{We assume that at the given moment there are no charges on the surface itself. If this were not the case, then on the right we would have to include the energy flux transported by particles passing through the surface.}

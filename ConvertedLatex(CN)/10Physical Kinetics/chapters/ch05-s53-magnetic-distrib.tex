@@ -8,7 +8,6 @@
 
 设等离体处于一个任意强度的恒定均匀磁场 \(B_{0}\) 以及一个可变弱电磁场 E， \(B'\) 中，而
 \begin{equation*}\archiveformula{\boldsymbol{E}, \boldsymbol{B}^{\prime} \sim \mathrm{e}^{\mathrm{i} (\boldsymbol{k} \cdot \boldsymbol{r} - \omega t)}.}\tag{53.2}\label{eq:53.2}\end{equation*}
-
 % Source PDF p. 218
 同时，由麦克斯韦方程，有
 \begin{equation*}\archiveformula{\frac{\omega}{c} \boldsymbol{B}^{\prime} = \boldsymbol{k} \times \boldsymbol{E}.}\tag{53.3}\label{eq:53.3}\end{equation*}
@@ -19,32 +18,28 @@
 
 令 \(v_{z}\) 和 \(k_{z}\) 表示矢量 \(\pmb{v}\) 和 \(\pmb{k}\) 沿场 \(B_{0}\) 的分量， \(\pmb{v}_{\perp}\) 和 \(\pmb{k}_{\perp}\) 表示在垂直于 \(B_{0}\) 的平面内的分量； \(\varphi\) 为 \(\pmb{v}_{\perp}\) 与 \(\pmb{k}_{\perp}, B_{0}\) 的平面之间的夹角（以螺旋沿 \(B_{0}\) 旋进的转动方向量度）。变量 \(v_{z}, v_{\perp}\) 和 \(\varphi\) 是 \(\pmb{v}\) 空间中的柱面坐标。采用这些变量，方程\eqref{eq:53.5}变成
 \begin{equation*}\archiveformula{\begin{array}{l} \mathrm{i} (k_{z} v_{z} + k_{\perp} v_{\perp} \cos \varphi - \omega) \delta f + \omega_{B e} \frac{\partial \delta f}{\partial \varphi} = \\ = e \left\{\boldsymbol{E} + \frac{1}{\omega} \boldsymbol{v} \times (\boldsymbol{k} \times \boldsymbol{E}) \right\} \cdot \frac{\partial f_{0}}{\partial p}. \end{array}}\tag{53.6}\label{eq:53.6}\end{equation*}
-
 由方程\eqref{eq:53.4}可以得到 \(\partial f_{0}/\partial\varphi=0\) ，即， \(f_{0}\) 可以仅仅是 \(p_{z}\) 和 \(p_{\perp}\) 的任何函数：
 \begin{equation*}\archiveformula{f_{0} = f_{0} (p_{z}, p_{\perp})}\tag{53.7}\label{eq:53.7}\end{equation*}
+(对于无碰撞等离体, 这是显然的结果. 因为 \(p_{z}\) 和 \(p_{\perp}\) 是不受磁场影响的变量).
 
-(对于无碰撞等离体, 这是显然的结果. 因为 \(p_{z}\) 和 \(p_{\perp}\) 是不受磁场影响的变量). 为简化公式, 我们应用记号
+为简化公式, 我们应用记号
 \begin{equation*}\archiveformula{\alpha = \frac{k_{z} v_{z} - \omega}{\omega_{B e}}, \quad \beta = \frac{k_{\perp} v_{\perp}}{\omega_{B e}},}\tag{53.8}\label{eq:53.8}\end{equation*}
 \begin{equation*}\archiveformula{Q (v_{z}, v_{\perp}, \varphi) = \frac{e}{\omega_{B e}} \frac{\partial f_{0}}{\partial p} \cdot \left\{E + \frac{1}{\omega} \boldsymbol{v} \times (\boldsymbol{k} \times E) \right\}.}\tag{53.9}\label{eq:53.9}\end{equation*}
-
 如果 \(f_{0}\) 仅依赖于电子能量 \(\varepsilon = p^{2} / 2m\) ，则导数 \(\partial f_0 / \partial p = v\mathrm{d}f_0 / \mathrm{d}\varepsilon\) ，而它与大括号中第二项的乘积为零，因此
 \begin{equation*}\archiveformula{Q = \frac{e}{\omega_{B e}} \frac{\mathrm{d} f_{0}}{\mathrm{d} \varepsilon} \boldsymbol{v} \cdot \boldsymbol{E}.}\tag{53.10}\label{eq:53.10}\end{equation*}
 
 用这些记号,方程\eqref{eq:53.6}变成
 \begin{equation*}\archiveformula{\frac{\partial \delta f}{\partial \varphi} + \mathrm{i} (\alpha + \beta \cos \varphi) \delta f = Q (\varphi)}\tag{53.11}\label{eq:53.11}\end{equation*}
-
 % Source PDF p. 219
 (这里省略了 Q 的自变量 \(v_{z}\) 和 \(v_{\perp}\) ). 上式的解是
 \begin{equation*}\archiveformula{\delta f = \mathrm{e}^{- \mathrm{i} (\alpha \varphi + \beta \sin \varphi)} \int_{C}^{\varphi} \mathrm{e}^{\mathrm{i} (\alpha \varphi^{\prime} + \beta \sin \varphi^{\prime})} Q (\varphi^{\prime}) \mathrm{d} \varphi^{\prime},}\end{equation*}
 或者，变换积分变量 \(\varphi' = \varphi - \tau\) ，
 \begin{equation*}\archiveformula{\delta f = \mathrm{e}^{- \mathrm{i} \beta \sin \varphi} \int_{0}^{\varphi - C} \mathrm{e}^{\mathrm{i} \beta \sin (\varphi - \tau) - \mathrm{i} \alpha \tau} Q (\varphi - \tau) \mathrm{d} \tau .}\end{equation*}
-
 常量 \(C\) 由下列条件确定: 函数 \(\delta f\) 是 \(\varphi\) 的以 \(2\pi\) 为周期的函数. 因为积分的被积函数和积分前的系数是 \(\varphi\) 的周期函数, 如果积分限不依赖于 \(\varphi\), 这个条件是满足的, 为此我们必须取 \(C = \infty\) 或 \(C = -\infty\). 这两种可能性之间的选择由朗道围道定则 \eqref{eq:29.6} 决定: 积分应在 \(\omega \to \omega + i0\), 即 \(\alpha \to \alpha - i0\) 下作出. 这种积分仅对 \(C = -\infty\) 为收敛\footnote{这个结论依赖于指数中 \(\omega\) 的正负号。对于离子，电荷 \(-e\) 要用 \(ze\) 来代替，因此 \(\omega_{Bc} \to -\omega_{Bi}\) 。于是当 \(\omega \to \omega + i0\) 时 \(\alpha \to \alpha + i0\) ，而 \(C\) 必须取作 \(\infty\) 。}. 最后结果是
 \begin{equation*}\archiveformula{\begin{array}{r l} \delta f & = \mathrm{e}^{- \mathrm{i} \beta \sin \varphi} \int_{0}^{\infty} \mathrm{e}^{\mathrm{i} \beta \sin (\varphi - \tau) - \mathrm{i} \alpha \tau} Q (\varphi - \tau) \mathrm{d} \tau = \\ & = \int_{0}^{\infty} \exp \left\{- \mathrm{i} \alpha \tau - 2 \mathrm{i} \beta \cos \left(\varphi - \frac{\tau}{2}\right) \sin \frac{\tau}{2} \right\} Q (\varphi - \tau) \mathrm{d} \tau . \end{array}}\tag{53.12}\label{eq:53.12}\end{equation*}
 
 在极限 \(B_0 \to 0\) ，这个表达式应该变成\eqref{eq:29.2}。为了取极限，我们注意到对 \(\alpha >> 1\) 积分中的重要范围是 \(\tau << 1\) 。于是 \(\sin (\varphi - \tau) \approx \sin \varphi - \tau \cos \varphi\) ，而积分变成
 \begin{equation*}\archiveformula{\delta f = Q (\varphi) \int_{0}^{\infty} \mathrm{e}^{- \mathrm{i} (\alpha + \beta \cos \varphi) \tau} \mathrm{d} \tau = Q (\varphi) \int_{0}^{\infty} \exp \left\{- \mathrm{i} \tau \frac{\boldsymbol{k} \cdot \boldsymbol{v} - \omega}{\omega_{B e}} \right\} \mathrm{d} \tau .}\end{equation*}
-
 用 \(\omega \rightarrow \omega +\mathrm{i}0\) 进行积分，我们得到所需求的结果
 \begin{equation*}\archiveformula{\delta f = \frac{Q \omega_{B e}}{\mathrm{i} (\boldsymbol{k} \cdot \boldsymbol{v} - \omega)}.}\tag{53.13}\label{eq:53.13}\end{equation*}
 
@@ -52,23 +47,19 @@
 
 在\eqref{eq:53.11}中进行变换
 \begin{equation*}\archiveformula{\delta f = \mathrm{e}^{- \mathrm{i} \beta \sin \varphi} g,}\tag{53.14}\label{eq:53.14}\end{equation*}
-
 我们得到关于函数 \(g\) 的方程
 \begin{equation*}\archiveformula{\frac{\partial g}{\partial \varphi} + \mathrm{i} \alpha g = \mathrm{e}^{\mathrm{i} \beta \sin \varphi} Q (v_{z}, v_{\perp}, \varphi).}\end{equation*}
-
 要寻求傅里叶级数形式的解：
 % Source PDF p. 220
 \begin{equation*}\archiveformula{g = \sum_{s = - \infty}^{\infty} \mathrm{e}^{\mathrm{i} s \varphi} g_{s} (v_{z}, v_{\perp}),}\tag{53.15}\label{eq:53.15}\end{equation*}
 而系数 \(g_{s}\) 求得为
 \begin{equation*}\archiveformula{\begin{array}{r l} g_{s} & = Q_{s} / \mathrm{i} (\alpha + s), \\ Q_{s} (v_{z}, v_{\perp}) & = \frac{1}{2 \pi} \int_{0}^{2 \pi} \mathrm{e}^{\mathrm{i} (\beta \sin \tau - s \tau)} Q (v_{z}, v_{\perp}, \tau) \mathrm{d} \tau . \end{array}}\tag{53.16}\label{eq:53.16}\end{equation*}
-
 展开式\eqref{eq:53.15}自动地使 \(\delta f\) 为 \(\varphi\) 的周期性函数.
 
 首先,我们注意到表达式 \(\delta f\) 的级数形式\eqref{eq:53.14},\eqref{eq:53.15},允许直接表述关于空间色散可以忽略的条件. 在级数项中,波矢是通过参量
 \begin{equation*}\archiveformula{\beta = k_{\perp} v_{\perp} / \omega_{B}, \quad \alpha + s = - (\omega - s \omega_{B} - k_{z} v_{z}) / \omega_{B}}\end{equation*}
 而出现的．等离体的电容率由速率 \(v\sim v_{T}\) 处的分布函数确定．如果
 \begin{equation*}\archiveformula{k_{\perp} v_{\perp} <   <   \omega_{B}, \quad | \omega - s \omega_{B} | > > | k_{z} | v_{T},}\tag{53.17}\label{eq:53.17}\end{equation*}
-
 这个函数中并不出现波矢.\eqref{eq:53.17}的第一个不等式和对具有s=0的第二个不等式与条件\eqref{eq:52.17}相同.我们看到,除这些条件之外,频率 \(\omega\) 还必须不太靠近任何回旋共振频率.
 
 在这些回旋共振的近邻,分布函数在一定条件下可以用傅里叶级数的单个项来表示;这些条件就是

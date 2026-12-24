@@ -5,33 +5,24 @@
 
 我们引入熵 \(S(x_{1},\cdots,x_{n})\) 作为所考虑各量 \(x_{1},x_{2},\cdots,x_{n}\) 的函数，并且用 \eqref{eq:110.1} 的 w 把概率分布写成
 \begin{equation*}\archiveformula{w \mathrm{d} x_{1} \mathrm{d} x_{2} \dots \mathrm{d} x_{n}.}\end{equation*}
-
 我们把 S 按 \(x_{i}\) 的幂次展开；取到二次项，差 \(S - S_{0}\) 可以表示为负定二次型的形式
 \begin{equation*}\archiveformula{S - S_{0} = - \frac{1}{2} \sum_{i, k = 1}^{n} \beta_{i k} x_{i} x_{k}.}\end{equation*}
-
 显然 \(\beta_{ik} = \beta_{ki}\). 在本节中以后我们将省略求和号, 而总是约定对重复出现两次的
-
-\archivenote{① 当然, 这里假定了对于 \(x \sim \sqrt{\langle x^2 \rangle}\) 的取值函数 \(\varphi(x)\) 改变很小, 而且在 \(x = 0\) 处导数 \(\frac{\mathrm{d}\varphi}{\mathrm{d}x}\) 不为零.}
-
+% 原注已归入引用处。
 % Source PDF p. 311
 角标求和(遍及从1到n的所有值).于是我们记：
 \begin{equation*}\archiveformula{S - S_{0} = - \frac{1}{2} \beta_{i k} x_{i} x_{k}.}\tag{111.1}\label{eq:111.1}\end{equation*}
-
 把这个式子代入\eqref{eq:110.1}，我们就得到所求的概率分布的表达式
 \begin{equation*}\archiveformula{w = A \exp \left(- \frac{1}{2} \beta_{i k} x_{i} x_{k}\right).}\tag{111.2}\label{eq:111.2}\end{equation*}
 
 常数 \(A\) 取决于归一化条件 \(\int w\mathrm{d}x_1\dots \mathrm{d}x_n = 1\) ，其中（根据和 \hyperref[sec:110]{\S~110} 中同样的理由）对所有 \(x_{i}\) 的积分都可以从 \(-\infty\) 取到 \(\infty\).积分可计算如下.我们对上述各量 \(x_{i}\) 作线性变换
 \begin{equation*}\archiveformula{x_{i} = a_{i k} x_{k}^{\prime},}\tag{111.3}\label{eq:111.3}\end{equation*}
-
 它把二次型 \(\beta_{ik}x_{i}x_{k}\) 化为平方和 \(x_{i}^{\prime}x_{i}^{\prime}\). 为了满足
 \begin{equation*}\archiveformula{\beta_{i k} x_{i} x_{k} = x_{i}^{\prime} x_{i}^{\prime} \equiv x_{i}^{\prime} x_{k}^{\prime} \delta_{i k},}\end{equation*}
-
 变换系数 \(a_{ik}\) 应满足
 \begin{equation*}\archiveformula{\beta_{i k} a_{i l} a_{k m} = \delta_{l m}.}\tag{111.4}\label{eq:111.4}\end{equation*}
-
 这个等式的左边量的矩阵行列式等于行列式 \(\beta = |\beta_{ik}|\) 和两个行列式 \(a = |a_{ik}|\) 的乘积. 然而, 行列式 \(|\delta_{ik}| = 1\), 所以由上述关系式得出
 \begin{equation*}\archiveformula{\beta a^{2} = 1.}\tag{111.5}\label{eq:111.5}\end{equation*}
-
 从变量 \(x_{i}\) 到变量 \(x_{i}^{\prime}\) 的线性变换的雅可比式是常量即行列式 \(a\). 所以变换以后归一化的积分分解成 \(n\) 个相同积分的乘积, 考虑到\eqref{eq:111.5}就得到
 \begin{equation*}\archiveformula{A a \left[ \int_{- \infty}^{\infty} \exp \left(- \frac{1}{2} x^{\prime 2}\right) \mathrm{d} x^{\prime} \right]^{n} = \frac{A}{\sqrt{\beta}} (2 \pi)^{n / 2} = 1.}\end{equation*}
 
@@ -40,28 +31,20 @@
 
 我们引入
 \begin{equation*}\archiveformula{X_{i} = - \frac{\partial S}{\partial x_{i}} = \beta_{i k} x_{k},}\tag{111.7}\label{eq:111.7}\end{equation*}
-
 称之为量 \(x_{i}\) 的热力学共轭量\footnote{值得注意, 在线性关系\eqref{eq:111.7}下, 共轭性是双向的: 如果同一个熵 \(S\) 用 \(X_{i}\) 各量表示, 则}. 乘积 \(x_{i}X_{k}\) 的平均值由下式确定：
-
 \(\langle x_{i}X_{k}\rangle = \frac{\sqrt{\beta}}{(2\pi)^{n / 2}}\int \dots \int x_{i}\beta_{kl}x_{l}\exp \Big(-\frac{1}{2}\beta_{ik}x_{i}x_{k}\Big)\mathrm{d}x_{1}\dots \mathrm{d}x_{n}.\) 为了求出这个积分，我
 
 (111.7a)
-
 \archivenote{\(\mathrm{d}S = -X_k\mathrm{d}x_k = -\beta_{ki}x_i\mathrm{d}x_k = -x_i\mathrm{d}(\beta_{ik}x_k) = -x_i\mathrm{d}X_i.\)}
-
 \archivenote{\(x_{i} = -\frac{\partial S}{\partial X_{i}}.\)}
-
 \archivenote{实际上,利用\eqref{eq:111.7}我们有}
-
 % Source PDF p. 312
 们暂时假设: 平均值 \(\bar{x}_{i}\) 不等于 0, 而等于某一有限值 \(x_{i0}\). 于是在 \eqref{eq:111.6} 中我们必须把 \(x_{i}\) 写成 \(x_{i}-x_{i0}\), 并且按平均值的定义我们得到:
 \begin{equation*}\archiveformula{\bar{x}_{i} = \frac{\sqrt{\beta}}{(2 \pi)^{n / 2}} \int \dots \int x_{i} \exp \left[ - \frac{1}{2} \beta_{i k} \left(x_{i} - x_{i 0}\right) \left(x_{k} - x_{k 0}\right) \right] d x_{1} \dots d x_{n} = x_{i 0}.}\end{equation*}
-
 这个等式对 \(x_{k0}\) 微分，随后重新令所有的 \(x_{10}, \cdots, x_{n0}\) 都等于 0，于是在右边得到 \(\delta_{ik}\) ，而在左边正好得所求的积分.
 
 因此我们得到：
 \begin{equation*}\archiveformula{\left\langle x_{i} X_{k} \right\rangle = \delta_{i k}.}\tag{111.8}\label{eq:111.8}\end{equation*}
-
 把\eqref{eq:111.7}式代入上式得到：
 \begin{equation*}\archiveformula{\beta_{k l} \left\langle x_{l} x_{i} \right\rangle = \delta_{i k},}\end{equation*}
 由此得出
@@ -78,9 +61,7 @@
 
 事实上,两个量 \(x_{1}\) 和 \(x_{2}\) 的概率分布 \(w_{12}\), 可通过把分布函数\eqref{eq:111.6}对所有其余的 \(x_{i}\) 积分而得到; 这样得到的表达式形式为
 \begin{equation*}\archiveformula{w_{12} = \text{\text{常数}} \cdot \exp \Bigl \{- \frac{1}{2} \beta_{11}^{\prime} x_{1}^{2} - \beta_{12}^{\prime} x_{1} x_{2} - \frac{1}{2} \beta_{22}^{\prime} x_{2}^{2} \Bigr \}}\end{equation*}
-
-(式中系数 \(\beta_{ik}^{\prime}\) 一般不等于相应的矩阵元 \(\beta_{ik}\) ). 把 \eqref{eq:111.9} 式应用于这个分布, 我们就求出: \(\left\langle x_{1}x_{2}\right\rangle=\beta^{\prime-1}_{12}\). 如果 \(\left\langle x_{1}x_{2}\right\rangle=0\), 则 \(\beta^{\prime-1}_{12}=0\). 但是对于一个二秩矩阵来讲, 逆矩阵元 \(\beta^{\prime-1}_{12}\) 为零意味着原矩阵元 \(\beta_{12}^{\prime}\) 为零\footnote{对于一个二秩矩阵,我们有:}. 结果, \(w_{12}\) 分解成关于 \(x_{1}\) 和
-\begin{equation*}\archiveformula{\beta_{12}^{- 1} = \frac{\beta_{12}}{\beta_{12}^{2} - \beta_{11} \beta_{22}}.}\end{equation*}
-
+(式中系数 \(\beta_{ik}^{\prime}\) 一般不等于相应的矩阵元 \(\beta_{ik}\) ). 把 \eqref{eq:111.9} 式应用于这个分布, 我们就求出: \(\left\langle x_{1}x_{2}\right\rangle=\beta^{\prime-1}_{12}\). 如果 \(\left\langle x_{1}x_{2}\right\rangle=0\), 则 \(\beta^{\prime-1}_{12}=0\). 但是对于一个二秩矩阵来讲, 逆矩阵元 \(\beta^{\prime-1}_{12}\) 为零意味着原矩阵元 \(\beta_{12}^{\prime}\) 为零\footnote{对于一个二秩矩阵,我们有:\begin{equation*}\archiveformula{\beta_{12}^{- 1} = \frac{\beta_{12}}{\beta_{12}^{2} - \beta_{11} \beta_{22}}.}\end{equation*}}. 结果, \(w_{12}\) 分解成关于 \(x_{1}\) 和
+% 原注续文已归入引用处。
 % Source PDF p. 313
 \(x_{2}\) 的两个独立高斯分布之积，这也就是说它们是统计独立的.

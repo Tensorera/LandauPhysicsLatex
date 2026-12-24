@@ -1,67 +1,52 @@
 \setcounter{section}{97}\section{爱因斯坦方程的标架表示}\label{sec:98}
 
 % Source PDF p. 338
-对某些特殊形式的度规而言，确定里奇张量的分量（并进而写出爱因斯坦方程），一般说来需要相当繁杂的计算。因此考虑使用各种公式，使得在某些情况下可以简化这些计算，并且以更加直观的形式把结果表达出来，是十分重要的。以标架形式来表达曲率张量就属于这些公式之列。
+对某些特殊形式的度规而言，确定里奇张量的分量（并进而写出爱因斯坦方程），一般说来需要相当繁杂的计算。因此考虑使用各种公式，使得在某些情况下可以简化这些计算，并且以更加直观的形式把结果表达出来，是十分重要的。以标架\termEN{frame}形式来表达曲率张量就属于这些公式之列。
 
 % Source PDF p. 339
 引入四个线性独立的四维基准矢量 \(e_{(a)}^{i}\) （用指标 \(\pmb{a}\) 编号）的集合*，只需满足下列要求
 \begin{equation*}\archiveformula{e_{(a)}^{i} e_{(b) i} = \eta_{a b},}\tag{98.1}\label{eq:98.1}\end{equation*}
-其中 \(\eta_{ab}\) 是给定的带有号差 \(+ - - -\) 的恒定对称矩阵； \(\eta_{ab}\) 的逆矩阵用 \(\eta^{\alpha \beta}\) 表示 \((\eta^{ac}\eta_{cb} = \delta_b^a)^{①}\) 。和矢量 \(e_{(a)}^i\) 的标架同时引入与之互逆的矢量 \(e^{(a)i}\) 的标架（用上方标架指标编号），按照下面的条件确定
+其中 \(\eta_{ab}\) 是给定的带有号差 \(+ - - -\) 的恒定对称矩阵； \(\eta_{ab}\) 的逆矩阵用 \(\eta^{\alpha \beta}\) 表示 \((\eta^{ac}\eta_{cb} = \delta_b^a)\)\footnote{在本节中头几个拉丁字母 \(a, b, c, \cdots\) 将用来表示给基准矢量编号的指标（以下称标架指标）；四维张量的指标还按照以前那样用字母 \(i, k, l, \cdots\) 表示。在文献中标架指标习惯上用括号中的字母（或数字）表示。为了避免公式的书写过于烦琐，我们将仅在标架指标和四维张量指标一起出现（或相齐）时才使用括号，而在表示自定义的仅具有标架指标（例如， \(\eta_{ab}\) 和接下来的 \(\gamma_{abc}, \lambda_{abc}\) ）的量时我们将省略括号。两次重复的标架指标（如同张量指标一样）在任何地方都表示求和。} 。和矢量 \(e_{(a)}^i\) 的标架同时引入与之互逆的矢量 \(e^{(a)i}\) 的标架（用上方标架指标编号），按照下面的条件确定\vspace{-1pt}
 \begin{equation*}\archiveformula{e_{i}^{(a)} e_{(b)}^{i} = \delta_{b}^{a},}\tag{98.2}\label{eq:98.2}\end{equation*}
 即， \(e_i^{(a)}\) 中的每一个矢量正交于三个矢量 \(e_{(b)}^i\) ，其中 \(b\neq a\).等式\eqref{eq:98.2}乘以 \(e_{(a)}^{k}\) ，得到 \((e_{(a)}^{k}e_{i}^{(a)})e_{(b)}^{i} = e_{(b)}^{k}\) ，由此可见，和\eqref{eq:98.2}同时自动地成立等式
 \begin{equation*}\archiveformula{e_{i}^{(a)} e_{(a)}^{k} = \delta_{i}^{k}.}\tag{98.3}\label{eq:98.3}\end{equation*}
-
 等式 \(e_{(a)}^{i}e_{(c)i} = \eta_{ac}\) 两边同乘以 \(\eta^{bc}\) ，得到：
 \begin{equation*}\archiveformula{e_{(a)}^{i} (\eta^{b c} e_{(c) i}) = \delta_{a}^{b};}\end{equation*}
 与\eqref{eq:98.2}相比较，我们求得
 \begin{equation*}\archiveformula{e_{i}^{(b)} = \eta^{b c} e_{(c) i}, \quad e_{(b) i} = \eta_{b c} e_{i}^{(c)}.}\tag{98.4}\label{eq:98.4}\end{equation*}
-
 这样一来，标架指标的上移和下移可以利用矩阵 \(\eta^{bc}\) 和 \(\eta_{bc}\) 来实现.
 
-用这种方式引入的标架矢量的意义在于，度规张量可以经过它们来表达。实际上，按照四维矢量的协变分量和逆变分量之间的联系的定义，我们有 \(e_{i}^{(a)} = g_{il}e^{(a)l}\) ；这个等式乘以 \(e_{(a)k}\) 并且使用\eqref{eq:98.3}和\eqref{eq:98.4}，我们求得：
+用这种方式引入的标架矢量\termEN{frame vectors}的意义在于，度规张量可以经过它们来表达。实际上，按照四维矢量的协变分量和逆变分量之间的联系的定义，我们有 \(e_{i}^{(a)} = g_{il}e^{(a)l}\) ；这个等式乘以 \(e_{(a)k}\) 并且使用\eqref{eq:98.3}和\eqref{eq:98.4}，我们求得：
 \begin{equation*}\archiveformula{g_{i k} = e_{(a) i} e_{k}^{(a)} = \eta_{a b} e_{i}^{(a)} e_{k}^{(b)}.}\tag{98.5}\label{eq:98.5}\end{equation*}
-
 带有度规张量\eqref{eq:98.5}的线元的平方具有形式
 \begin{equation*}\archiveformula{\mathrm{d} s^{2} = \eta_{a b} (e_{i}^{(a)} \mathrm{d} x^{i}) (e_{k}^{(b)} \mathrm{d} x^{k}).}\tag{98.6}\label{eq:98.6}\end{equation*}
 
-至于任意给出的矩阵 \(\eta_{ab}\) ，最自然的选择就是“伽利略”形式（即带有元素为 1, -1, -1, -1 的对角矩阵）；在这种情况下标架矢量按照\eqref{eq:98.1}是相互正交的，并且其中之一是类时的，而其他三个是类空的①．然而这里强调一下，这样的选择绝不是必须的，可能存在这样的情形，由于这样或那样的原因（例如，按照度规的对称性质）适合选择非正交的标架②．
-
+至于任意给出的矩阵 \(\eta_{ab}\) ，最自然的选择就是“伽利略”形式（即带有元素为 1, -1, -1, -1 的对角矩阵）；在这种情况下标架矢量按照\eqref{eq:98.1}是相互正交的，并且其中之一是类时的，而其他三个是类空的\footnote{选择线性形式 \(\mathrm{d}x^{(a)} = e_i^{(a)}\mathrm{d}x^i\) 作为给定的四维空间单元（取“伽利略” \(\eta_{ab}\) ）里的坐标轴的线段，我们因此在这个单元里将度规转化为伽利略形式。再次强调一下， \(\mathrm{d}x^{(a)}\) 的形式一般说来不是坐标的某个函数的全微分。}．然而这里强调一下，这样的选择绝不是必须的，可能存在这样的情形，由于这样或那样的原因（例如，按照度规的对称性质）适合选择非正交的标架\footnote{标架的合适的选择可以遵循以前将 \(\mathrm{ds}^2\) 化为形式\eqref{eq:98.6}的办法。因此，形如\eqref{eq:88.13}的 \(\mathrm{ds}^2\) 表达式相应于标架矢量}．
 \archivenote{* 称为标架，故基准矢量亦称标架矢量. ——中译注}
-
-\archivenote{① 在本节中头几个拉丁字母 \(a, b, c, \cdots\) 将用来表示给基准矢量编号的指标（以下称标架指标）；四维张量的指标还按照以前那样用字母 \(i, k, l, \cdots\) 表示。在文献中标架指标习惯上用括号中的字母（或数字）表示。为了避免公式的书写过于烦琐，我们将仅在标架指标和四维张量指标一起出现（或相齐）时才使用括号，而在表示自定义的仅具有标架指标（例如， \(\eta_{ab}\) 和接下来的 \(\gamma_{abc}, \lambda_{abc}\) ）的量时我们将省略括号。两次重复的标架指标（如同张量指标一样）在任何地方都表示求和。}
+% 已合并至对应原文。
 
 % Source PDF p. 340
 四维矢量 \(A^{i}\) 的标架分量（对于任意阶的四维张量也类似）定义为它在四维标架矢量上的“投影”：
 \begin{equation*}\archiveformula{A_{(a)} = e_{(a)}^{i} A_{i}, \quad A^{(a)} = e_{i}^{(a)} A^{i} = \eta^{a b} A_{(b)}.}\tag{98.7}\label{eq:98.7}\end{equation*}
-
 反过来：
 \begin{equation*}\archiveformula{A_{i} = e_{i}^{(a)} A_{(a)}, \quad A^{i} = e_{(a)}^{i} A^{(a)}.}\tag{98.8}\label{eq:98.8}\end{equation*}
-
 我们以这种方式来定义“沿着 \(a\) 方向”的微分运算：
 \begin{equation*}\archiveformula{\varphi_{, (a)} = e_{(a)}^{i} \frac{\partial \varphi}{\partial x^{i}}.}\end{equation*}
 
 引入接下来需要的量\footnote{\(\gamma_{abc}\) 称做里奇旋度系数.}:
 \begin{equation*}\archiveformula{\gamma_{a b c} = e_{(a) i; k} e_{(b)}^{i} e_{(c)}^{k}}\tag{98.9}\label{eq:98.9}\end{equation*}
-
 以及它们的线性组合
 \begin{equation*}\archiveformula{\begin{array}{r l} \lambda_{a b c} & = \gamma_{a b c} - \gamma_{a c b} = \\ & = (e_{(a) i; k} - e_{(a) k; i}) e_{(b)}^{i} e_{(c)}^{k} = (e_{(a) i, k} - e_{(a) k, i}) e_{(b)}^{i} e_{(c)}^{k}. \end{array}}\tag{98.10}\label{eq:98.10}\end{equation*}
-
 \eqref{eq:98.10} 中的最后一个等式由 \eqref{eq:86.12} 导出；我们指出， \(\lambda_{abc}\) 的值可以通过对标架矢量进行普通的微分来计算.
 
 反过来用 \(\lambda_{abc}\) 来表达 \(\gamma_{abc}\):
 \begin{equation*}\archiveformula{\gamma_{a b c} = \frac{1}{2} (\lambda_{a b c} + \lambda_{b c a} - \lambda_{c a b}).}\tag{98.11}\label{eq:98.11}\end{equation*}
-
 这些量具有对称性质：
 \begin{equation*}\archiveformula{\begin{array}{l} \gamma_{a b c} = - \gamma_{b a c}, \\ \lambda_{a b c} = - \lambda_{a c b}. \end{array}}\tag{98.12}\label{eq:98.12}\end{equation*}
-
-\archivenote{① 选择线性形式 \(\mathrm{d}x^{(a)} = e_i^{(a)}\mathrm{d}x^i\) 作为给定的四维空间单元（取“伽利略” \(\eta_{ab}\) ）里的坐标轴的线段，我们因此在这个单元里将度规转化为伽利略形式。再次强调一下， \(\mathrm{d}x^{(a)}\) 的形式一般说来不是坐标的某个函数的全微分。}
-
-\archivenote{② 标架的合适的选择可以遵循以前将 \(\mathrm{ds}^2\) 化为形式\eqref{eq:98.6}的办法。因此，形如\eqref{eq:88.13}的 \(\mathrm{ds}^2\) 表达式相应于标架矢量}
-
+% 已合并至对应原文。
+% 已合并至对应原文。
 \archivenote{\(e_{i}^{(0)} = (\sqrt{h}, -\sqrt{h} g),\allowbreak \quad e_{i}^{(a)} = (0,\allowbreak e^{(a)}),\)}
-
 \archivenote{\(\gamma_{abc}\)}
-
 \archivenote{这里 \(e^{(a)}\) 的选择依赖于空间形式 \(dl^{2}\).}
 
 % Source PDF p. 341
@@ -69,10 +54,9 @@
 \begin{equation*}\archiveformula{e_{(a) i; k; l} - e_{(a) i; l; k} = e_{(a)}^{m} R_{m i k l}}\end{equation*}
 或者
 \begin{equation*}\archiveformula{R_{(a) (b) (c) (d)} = \left(e_{(a) i; k; l} - e_{(a) i; l; k}\right) e_{(b)}^{i} e_{(c)}^{k} e_{(d)}^{l}.}\end{equation*}
-
 这个式子可以容易地用量 \(\gamma_{abc}\) 来表示. 我们写出
 \begin{equation*}\archiveformula{e_{(a) i; k} = \gamma_{a b c} e_{i}^{(b)} e_{k}^{(c)},}\end{equation*}
-而在下一个协变微分之后，标架矢量的导数再次以同样的方式表达；在这种条件下标量 \(\gamma_{abc}\) 的协变导数与它的普通导数相同\footnote{为便于参考, 我们列出采用类似方法变换过的任意四维矢量和四维张量的协变导数的表达式}.结果得到：
+而在下一个协变微分之后，标架矢量的导数再次以同样的方式表达；在这种条件下标量 \(\gamma_{abc}\) 的协变导数与它的普通导数相同\footnote{为便于参考, 我们列出采用类似方法变换过的任意四维矢量和四维张量的协变导数的表达式\(A_{i;k}e^{i}_{(a)}e^{k}_{(b)} = A_{(a),(b)} - A^{(d)}\gamma_{dab},\)\(A_{ik;l}e^{i}_{(a)}e^{k}_{(b)}e^{l}_{(c)} = A_{(a),(b),(c)} - A^{(d)}{}_{(b)}\gamma_{dac} + A_{(a)}^{(d)}\gamma_{abc},\)等等.}.结果得到：
 \begin{equation*}\archiveformula{R_{(a) (b) (c) (d)} = \gamma_{a b c, d} - \gamma_{a b d, c} + \gamma_{a b f} (\gamma^{f}_{c d} - \gamma^{f}_{d c}) + \gamma_{a f c} \gamma^{f}_{b d} - \gamma_{a f d} \gamma^{f}_{b c},}\tag{98.13}\label{eq:98.13}\end{equation*}
 其中按照一般规则， \(\gamma^{a}_{bc} = \eta^{ad}\gamma_{abc}\) ，等等.
 
@@ -80,9 +64,6 @@
 \begin{equation*}\archiveformula{\begin{array}{r l} R_{(a) (b)} = & - \frac{1}{2} (\lambda_{a b}^{c},_{c} + \lambda_{b a}^{c},_{c} + \lambda^{c}_{c a, b} + \lambda^{c}_{c b, a} + \\ & + \lambda^{c d}_{b} \lambda_{c d a} + \lambda^{c d}_{b} \lambda_{d c a} - \frac{1}{2} \lambda_{b}^{c d} \lambda_{a c d} + \lambda^{c}_{c d} \lambda_{a b}^{d} + \lambda^{c}_{c d} \lambda_{b a}^{d}). \end{array}}\tag{98.14}\label{eq:98.14}\end{equation*}
 
 最后，我们提请大家注意，上面讲述的这些理论计算实质上和度规的四维特性没有任何联系。因此得到的结果也可以应用于三维度规上的三维黎曼张量和里奇张量的计算。在这种情况下，自然而然，代替四维矢量的标架，我们将应对三维矢量的标架，而矩阵 \(\eta_{ab}\) 应具有号差 \(++\) （我们将在 \hyperref[sec:116]{\S~116} 遇到这种应用）。
-
-\archivenote{等等.}
-
-\archivenote{\(A_{i;k}e^{i}_{(a)}e^{k}_{(b)} = A_{(a),(b)} - A^{(d)}\gamma_{dab},\)}
-
-\archivenote{\(A_{ik;l}e^{i}_{(a)}e^{k}_{(b)}e^{l}_{(c)} = A_{(a),(b),(c)} - A^{(d)}{}_{(b)}\gamma_{dac} + A_{(a)}^{(d)}\gamma_{abc},\)}
+% 原注续文已归入引用处。
+% 原注续文已归入引用处。
+% 原注续文已归入引用处。

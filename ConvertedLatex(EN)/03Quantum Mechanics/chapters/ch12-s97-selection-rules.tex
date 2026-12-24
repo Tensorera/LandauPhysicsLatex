@@ -3,45 +3,38 @@
 % Source PDF p. 399
 Group theory not only enables us to carry out a classification of the terms of any symmetrical physical system, but also gives us a simple method of finding the selection rules for the matrix elements of the various quantities which characterize the system.
 
-This method is based on the following general theorem. Let \(\psi_{i}^{(a)}\) be one of the base functions of an irreducible (non-unit) representation of a symmetry group. Then the integral of this function over all space\footnote{That is, the configuration space of the physical system concerned} vanishes identically:
+This method is based on the following general theorem. Let \(\psi_i^{(\alpha)}\) be an integrable basis function of an irreducible (non-unit) representation of a symmetry group. Then the integral of this function over all space\footnote{That is, the configuration space of the physical system concerned} vanishes identically:
 \begin{equation*}\archiveformula{\int \psi_{i}^{(\alpha)} d q = 0.}\tag{97.1}\label{eq:97.1}\end{equation*}
-
-The proof is based on the evident fact that the integral over all space is invariant with respect to any transformation of the coordinate system, including any symmetry transformation. Hence
+The proof is based on the evident fact that the integral over all space is invariant under the measure-preserving transformations of the symmetry group. Hence
 \begin{equation*}\archiveformula{\int \psi_{i}^{(\alpha)} \mathrm{d} q = \int \hat{G} \psi_{i}^{(\alpha)} \mathrm{d} q = \int \sum_{k} G_{k i}^{(\alpha)} \psi_{k}^{(\alpha)} \mathrm{d} q.}\end{equation*}
-
 We sum this equation over all the elements of the group. The integral on the left is simply multiplied by g, the order of the group, and we have
 \begin{equation*}\archiveformula{g \int \psi_{i}^{(\alpha)} d q = \sum_{k} \int \psi_{k}^{(\alpha)} \sum_{G} G_{k i}^{(\alpha)} d q.}\end{equation*}
-
 However, for any non-unit irreducible representation we have identically
-\begin{equation*}\archiveformula{\sum_{G} G_{k i}^{(a)} = 0;}\end{equation*}
+\begin{equation*}\archiveformula{\sum_{G} G_{ki}^{(\alpha)} = 0;}\end{equation*}
 this is a particular case of the orthogonality relations \eqref{eq:94.7}, when one of the irreducible representations is the unit representation. This proves the theorem.
 
 % Source PDF p. 400
-If \(\psi\) is a function belonging to the basis of some reducible representation of a group, the integral \(\int \psi \, \mathrm{d}q\) will be zero except when this representation contains the unit representation. This theorem is a direct consequence of the previous one.
+For a reducible representation, the integral receives contributions only from components in its invariant subspace.
 
 The matrix elements of a physical quantity f are given by the integrals
-\begin{equation*}\archiveformula{\langle \beta k | f | \alpha i \rangle = \int \psi_{k}^{(\beta)} \hat{f} \psi_{i}^{(\alpha)} d q,}\tag{97.2}\label{eq:97.2}\end{equation*}
-where the indices \(\alpha\) and \(\beta\) distinguish different energy levels of the system, and the suffixes \(i\), \(k\) denumerate wave functions belonging to the same degenerate level.\footnote{Since the base functions can be taken as real when "physically irreducible" representations are used, we do not distinguish in \eqref{eq:97.2} between the wave functions and their complex conjugates.} We denote the irreducible representations of the symmetry group of the system concerned that are given by the functions \(\psi_{i}^{(n)}\) and \(\psi_{k}^{(n)}\) by the symbols \(D^{(n)}\) and \(D^{(h)}\), and by \(D_{f}\) the representation of the same group that corresponds to the symmetry of the quantity \(f\); this representation depends on the tensor character of \(f\). For example, if \(f\) is a true scalar, then its operator \(f\) is invariant under all the symmetry transformations, and \(D_{f}\) is the unit representation. The same occurs for a pseudoscalar quantity if the group contains only axes of symmetry, but if there are also reflections, \(D_{f}\) is not the unit representation, though its dimension is unity. If \(f\) is a vector, then \(D_{f}\) is a representation given by the three vector components that are transformed into combinations of each other; this representation is in general different for polar and axial vectors.
+\begin{equation*}\archiveformula{\langle \beta k | f | \alpha i \rangle = \int\bigl(\psi_k^{(\beta)}\bigr)^*\,\hat f\,\psi_i^{(\alpha)}\,\mathrm dq,}\tag{97.2}\label{eq:97.2}\end{equation*}
+Here \(i,k\) label basis states within the irreducible multiplets \(\alpha,\beta\). Write \(D^{(\alpha)},D^{(\beta)}\) for their representations and \(D_f\) for the representation of the operator components. For a true scalar \(D_f\) is the unit representation. A pseudoscalar transforms with the determinant of the spatial operation, so its sign is reversed by reflection or inversion. The components of a polar or axial vector transform in their corresponding vector representation.\footnote{For the real basis used in the time-reversal argument below, the conjugated basis functions coincide with the basis functions.}
 
-The products \(\psi_k^{(B)}\hat{f}_k^{(B)}\) give the representation that is the direct product \(D^{(B)}\times D_f\times D^{(B)}\). The matrix elements are non-zero if this representation contains the unit representation or, equivalently, if the direct product \(D^{(B)}\times D^{(B)}\) contains \(D_f\). In practice, it is more convenient to decompose into irreducible parts the product \(D^{(B)}\times D_f\); this gives us immediately all the types \(D^{(B)}\) of states for transitions into which (from a state of the type \(D^{(B)})\) the matrix elements are not zero.
+The matrix element transforms in \(D^{(\beta)*}\otimes D_f\otimes D^{(\alpha)}\). Symmetry permits a nonzero matrix element only if this product contains the unit representation. Equivalently, the possible final representations \(D^{(\beta)}\) occur in \(D_f\otimes D^{(\alpha)}\).
 
-In the simplest case of a scalar quantity, for which \(D_{i}\) is the unit representation, it then follows immediately that the matrix elements are non-zero only for transitions between states of the same type: the direct product \(D^{(i)} \times D^{(b)}\) of two different irreducible representations does not contain the unit representation, but the latter is always present in the direct product of an irreducible representation with itself. This is most general statement of a theorem of which particular cases have already been met with.
+For a scalar, the possible final irreducible representation is the same as the initial one. This is the general selection rule for scalar quantities.
 
-The matrix elements diagonal with respect to energy, i.e. those for transitions between states belonging to the same term (as opposed to transitions between states belonging to two different terms of the same type), need special treatment. In this case we have only one set of functions \(\psi_1^{(a)},\psi_2^{(a)},\ldots,\) not two different ones. The selection rules here are found by different methods, depending on the behaviour of the quantity \(f\) under time reversal.
+Matrix elements within a single multiplet can be further restricted by time reversal. We consider a time-reversal invariant system with a basis in which time reversal acts by complex conjugation. This applies to the spinless cases here. Each Hermitian component of \(f\) has a definite time-reversal parity.
 
 % Source PDF p. 401
-Let us consider a state described by a wave function of the form \(\psi = \Sigma c_i\psi_i^{(2)}\). The mean value of \(f\) in this state is given by the sum
+Let us consider a state described by a wave function of the form \(\psi=\sum_i c_i\psi_i^{(\alpha)}\). The mean value of \(f\) in this state is given by the sum
 \begin{equation*}\archiveformula{\bar{f} = \sum_{i, k} c_{k}^{*} c_{i} \langle \alpha k | f | \alpha i \rangle .}\end{equation*}
-
-In the state with the complex conjugate wave function \(\psi^{*} = \Sigma c_{i}^{*}\psi_{i}^{(s)}\), we have
+In the state with the complex conjugate wave function \(\psi^*=\sum_i c_i^*\psi_i^{(\alpha)}\), we have
 \begin{equation*}\archiveformula{\begin{array}{r} \bar{f} = \sum_{i, k} c_{k} c_{i}^{*} \langle \alpha k | f | \alpha i \rangle \\ = \sum_{i, k} c_{i} c_{k}^{*} \langle \alpha i | f | \alpha k \rangle . \end{array}}\end{equation*}
-
 If \(f\) is invariant under time reversal, the two states not only belong to the same energy level but must also have the same value of \(\bar{f}\). Since the coefficients \(c_i\) are arbitrary, this means that
 \begin{equation*}\archiveformula{\langle \alpha k | f | \alpha i \rangle = \langle \alpha i | f | \alpha k \rangle .}\end{equation*}
-
-Hence, in order to find the selection rules, we must consider not the direct product \(D^{(a)} \times D^{(a)}\) as a whole, but only its symmetric part \([D^{(a)2}]\); there are non-zero matrix elements if \([D^{(a)2}]\) contains \(D_f\).
+Hence, in order to find the selection rules, we must consider not the direct product \(D^{(a)} \times D^{(a)}\) as a whole, but only its symmetric part \([D^{(\alpha)2}]\). Symmetry allows matrix elements when this symmetric square contains \(D_f\).\footnote{For a real orthogonal representation, its symmetric square contains the invariant metric. Scalar operators can have matrix elements within a multiplet and between equivalent multiplets.}
 
 If, however, \(f\) changes sign under time reversal, the change from \(\psi\) to \(\psi^*\) has to be accompanied by a change in the sign of \(f\). Hence we find by the same method that
 \begin{equation*}\archiveformula{\langle \alpha k | f | \alpha i \rangle = - \langle \alpha i | f | \alpha k \rangle .}\end{equation*}
-
-In this case, therefore, the selection rules are determined by the decomposition of the antisymmetric part of the direct product, \(\{D^{(a)2}\}\).
+In this case, therefore, the selection rules are determined by the decomposition of the antisymmetric part of the direct product, \(\{D^{(\alpha)2}\}\).

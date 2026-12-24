@@ -3,67 +3,57 @@
 % Source PDF p. 182
 We consider the field produced by a system of moving charges at distances large compared with the dimensions of the system.
 
-We choose the origin of coordinates O anywhere in the interior of the system of charges. The radius vector from O to the point P, where we determine the field, we denote by \(R_{0}\), and the unit vector in this direction by n. Let the radius vector of the charge element \(de = \varrho dV\) be r, and the radius vector from de to the point P be R. Obviously \(R = R_{0} - r\).
+We choose the origin of coordinates O anywhere in the interior of the system of charges. Let \(\mathbf R_0\) run from \(O\) to the observation point \(P\), and let \(\mathbf n=\mathbf R_0/R_0\). If \(\mathbf r\) is the position of the charge element \(\mathrm{d}e=\varrho\,\mathrm{d}V\), then the displacement from the element to \(P\) is \(\mathbf R=\mathbf R_0-\mathbf r\).
 
 At large distances from the system of charges, \(R_0 \gg r\), and we have approximately,
 \begin{equation*}\archiveformula{R = \left| \mathbf{R}_{0} - \mathbf{r} \right| \cong R_{0} - \mathbf{r} \cdot \mathbf{n}.}\end{equation*}
-
 We substitute this in formulas \eqref{eq:62.9}, \eqref{eq:62.10} for the retarded potentials. In the denominator of the integrands we can neglect \(\mathbf{r} \cdot \mathbf{n}\) compared with \(R_0\). In \(t - (R / c)\), however, this is generally not possible; whether it is possible to neglect these terms is determined not by the relative values of \(R_0 / c\) and \(\mathbf{r} \cdot (\mathbf{n} / c)\), but by how much the quantities \(\varrho\) and \(\mathbf{j}\) change during the time \(\mathbf{r} \cdot (\mathbf{n} / c)\). Since \(R_0\) is constant in the integration and can be taken out from under the integral sign, we get for the potentials of the field at large distances from the system of charges the expressions:
 \begin{equation*}\archiveformula{\phi = \frac{1}{R_{0}} \int \varrho_{t - \frac{R_{0}}{c} + \mathbf{r} \cdot \frac{\mathbf{n}}{c}} d V,}\tag{66.1}\label{eq:66.1}\end{equation*}
 \begin{equation*}\archiveformula{\mathbf{A} = \frac{1}{c R_{0}} \int \mathbf{j}_{t - \frac{R_{0}}{c} + \mathbf{r} \cdot \frac{\mathbf{n}}{c}} d V.}\tag{66.2}\label{eq:66.2}\end{equation*}
 
 At sufficiently large distances from the system of charges, the field over small regions of space can be considered to be a plane wave. For this it is necessary that the distance be large compared not only with the dimensions of the system, but also with the wavelength of the electromagnetic waves radiated by the system. We refer to this region of space as the wave zone of the radiation.
 
-In a plane wave, the fields E and H are related to each other by \eqref{eq:47.4}, \(E = H \times n\). Since H = curl A, it is sufficient for a complete determination of the field in the wave zone to calculate only the vector potential. In a plane wave we have \(\mathbf{H} = (1/c)\mathring{\mathbf{A}} \times \mathbf{n}\) [see \eqref{eq:47.3}], where the dot indicates differentiation with respect to time. † Thus, knowing A, we find H
-
-\archivenote{\(\dagger\) In the present case, this formula is easily verified also by direct computation of the curl of the expression \eqref{eq:66.2}, and dropping terms in \(1/R_{0}^{2}\) in comparison with terms \(\sim 1/R_{0}\).}
-
+In a plane wave, the fields E and H are related to each other by \eqref{eq:47.4}, \(E = H \times n\). Since H = curl A, it is sufficient for a complete determination of the field in the wave zone to calculate only the vector potential. In a plane wave we have \(\mathbf H=c^{-1}\dot{\mathbf A}\times\mathbf n\) [see \eqref{eq:47.3}], where the dot indicates differentiation with respect to time.\footnote{This also follows by taking the curl of \eqref{eq:66.2} and keeping the terms of order \(R_0^{-1}\).} Thus, knowing \(\mathbf A\), we find \(\mathbf H\)
+% The original footnote appears on its callout above.
 % Source PDF p. 183
 and E from the formulas:\footnote{The formula \(E = -(1/c)\dot{A}\) [see \eqref{eq:47.3}] is here not applicable to the potentials \(\phi\), A, since they do not satisfy the same auxiliary condition as was imposed on them in \hyperref[sec:47]{\S~47}.}
 \begin{equation*}\archiveformula{\mathbf{H} = \frac{1}{c} \dot{\mathbf{A}} \times \mathbf{n}, \quad \mathbf{E} = \frac{1}{c} (\dot{\mathbf{A}} \times \mathbf{n}) \times \mathbf{n}.}\tag{66.3}\label{eq:66.3}\end{equation*}
 
 We note that the field at large distances is inversely proportional to the first power of the distance \(R_0\) from the radiating system. We also note that the time \(t\) enters into the expressions \eqref{eq:66.1} to \eqref{eq:66.3} always in the combination \(t - (R_0 / c)\).
 
-For the radiation produced by a single arbitrarily moving point charge, it turns out to be convenient to use the Lienard–Wiechert potentials. At large distances, we can replace the radius vector R in formula \eqref{eq:63.5} by the constant vector \(R_{0}\), and in the condition \eqref{eq:63.1} determining \(t'\), we must set \(R = R_{0} - \mathbf{r}_{0} \cdot \mathbf{n}(\mathbf{r}_{0}(t))\) is the radius vector of the charge). Thus,
+For the radiation produced by a single arbitrarily moving point charge, it turns out to be convenient to use the Lienard–Wiechert potentials. At large distances, we replace \(\mathbf R\) in the denominator of \eqref{eq:63.5} by \(\mathbf R_0\). In \eqref{eq:63.1}, which determines the retarded time, we keep \(R\simeq R_0-\mathbf n\cdot\mathbf r_0(t^{\prime})\), where \(\mathbf r_0\) is the position of the charge. Thus,\footnote{In \eqref{eq:63.8} this approximation keeps the acceleration term, which falls as \(R^{-1}\).}
 \begin{equation*}\archiveformula{\mathbf{A} = \frac{e \mathbf{v} (t^{\prime})}{c R_{0} \left(1 - \frac{\mathbf{n} \cdot \mathbf{v} (t^{\prime})}{c}\right)},}\tag{66.4}\label{eq:66.4}\end{equation*}
 where \(t'\) is determined from the equality
 \begin{equation*}\archiveformula{t^{\prime} - \frac{\mathbf{r}_{0} (t^{\prime})}{c} \cdot \mathbf{n} = t - \frac{R_{0}}{c}.}\tag{66.5}\label{eq:66.5}\end{equation*}
 
 The radiated electromagnetic waves carry off energy. The energy flux is given by the Poynting vector which, for a plane wave, is
 \begin{equation*}\archiveformula{\mathbf{S} = c \frac{H^{2}}{4 \pi} \mathbf{n}.}\end{equation*}
-
-The intensity dI of radiation into the element of solid angle do is defined as the amount of energy passing in unit time through the element \(df = R_{0}^{2}\) do of the spherical surface with center at the origin and radius \(R_{0}\). This quantity is clearly equal to the energy flux density S multiplied by df, i.e.
-
+The intensity dI of radiation into the element of solid angle do is defined as the amount of energy passing in unit time through the element \(\mathrm{d}f=R_0^2\,\mathrm{d}o\) of the spherical surface with center at the origin and radius \(R_{0}\). This quantity is clearly equal to the energy flux density S multiplied by df, i.e.
+%
 \begin{equation*}\archiveformula{d I = c \frac{H^{2}}{4 \pi} R_{0}^{2} d o.}\tag{66.6}\label{eq:66.6}\end{equation*}
-
 Since the field \(H\) is inversely proportional to \(R_0\), we see that the amount of energy radiated by the system in unit time into the element of solid angle \(do\) is the same for all distances (if the values of \(t - (R_0 / c)\) are the same for them). This is, of course, as it should be, since the energy radiated from the system spreads out with velocity \(c\) into the surrounding space, not accumulating or disappearing anywhere.
 
-We derive the formulas for the spectral resolution of the field of the waves radiated by the system. These formulas can be obtained directly from those in \hyperref[sec:64]{\S~64}. Substituting in \eqref{eq:64.2} \(R = R_0 - \mathbf{r} \cdot \mathbf{n}\) (in which we can set \(R = R_0\) in the denominator of the integrand), we get for the Fourier components of the vector potential:
+We derive the formulas for the spectral resolution of the field of the waves radiated by the system. These formulas can be obtained directly from those in \hyperref[sec:64]{\S~64}. Substituting in \eqref{eq:64.2} \(R\simeq R_0-\mathbf r\cdot\mathbf n\) in the phase and setting \(R=R_0\) in the denominator (for a source of size \(a\), the omitted phase is of order \(ka^2/R_0\)), we get for the Fourier components of the vector potential:
 \begin{equation*}\archiveformula{\mathbf{A}_{\omega} = \frac{e^{i k R_{0}}}{c R_{0}} \int \mathbf{j}_{\omega} e^{- i \mathbf{k} \cdot \mathbf{r}} d V}\tag{66.7}\label{eq:66.7}\end{equation*}
-
 (where \(\mathbf{k} = kn\) ). The components \(\mathbf{H}_{\omega}\) and \(\mathbf{E}_{\omega}\) are determined using formula \eqref{eq:66.3}. Substituting in it for \(\mathbf{H}\), \(\mathbf{E}\), \(\mathbf{A}\), respectively, \(\mathbf{H}_{\omega}e^{-i\omega t}\), \(\mathbf{E}_{\omega}e^{-i\omega t}\), \(\mathbf{A}_{\omega}e^{-i\omega t}\), and then dividing by
-
-\archivenote{‡ In formula \eqref{eq:63.8} for the electric field, the present approximation corresponds to dropping the first term in comparison with the second.}
-
+% The original footnote appears with the point-charge approximation above.
 % Source PDF p. 184
 \(e^{-i\omega t}\), we find
 \begin{equation*}\archiveformula{\mathbf{H}_{\omega} = i \mathbf{k} \times \mathbf{A}_{\omega}, \quad \mathbf{E}_{\omega} = \frac{i c}{\omega} (\mathbf{k} \times \mathbf{A}_{\omega}) \times \mathbf{k}.}\tag{66.8}\label{eq:66.8}\end{equation*}
 
-When speaking of the spectral distribution of the intensity of radiation, we must distinguish between expansions in Fourier series and Fourier integrals. We deal with the expansion into a Fourier integral in the case of the radiation accompanying the collision of charged particles. In this case the quantity of interest is the total amount of energy radiated during the time of the collision (and correspondingly lost by the colliding particles). Suppose \(dE_{n\omega}\) is the energy radiated into the element of solid angle do in the form of waves with frequencies in the interval \(d\omega\). According to the general formula \eqref{eq:49.8}, the part of the total radiation lying in the frequency interval \(d\omega/2\pi\) is obtained from the usual formula for the intensity by replacing the square of the field by the square modulus of its Fourier component and multiplying by 2. Therefore we have in place of \eqref{eq:66.6}:
+When speaking of the spectral distribution of the intensity of radiation, we must distinguish between expansions in Fourier series and Fourier integrals. We deal with the expansion into a Fourier integral in the case of the radiation accompanying the collision of charged particles. In this case the quantity of interest is the total amount of energy radiated during the time of the collision (and correspondingly lost by the colliding particles). Suppose \(dE_{n\omega}\) is the energy radiated into the element of solid angle do in the form of waves with frequencies in the interval \(d\omega\). According to the general formula \eqref{eq:49.8}, the part of the total radiation lying in the positive-frequency interval \(\mathrm{d}\omega\), with Fourier measure \(\mathrm{d}\omega/(2\pi)\), is obtained from the usual formula for the intensity by replacing the square of the field by the square modulus of its Fourier component and multiplying by 2. Therefore we have in place of \eqref{eq:66.6}:
 \begin{equation*}\archiveformula{d \mathcal{E}_{\mathbf{n} \omega} = \frac{c}{2 \pi} \left| \mathbf{H}_{\omega} \right|^{2} R_{0}^{2} d o \frac{d \omega}{2 \pi}.}\tag{66.9}\label{eq:66.9}\end{equation*}
 
-If the charges carry out a periodic motion, then the radiation field must be expanded in a Fourier series. According to the general formula \eqref{eq:49.4} the intensities of the various components of the Fourier resolution are obtained from the usual formula for the intensity by replacing the field by the Fourier components and then multiplying by two. Thus the intensity of the radiation into the element of solid angle do, with frequency \(\omega = n\omega_{0}\) equals
+If the charges carry out a periodic motion, then the radiation field must be expanded in a Fourier series. According to the general formula \eqref{eq:49.4} the intensities of the various components of the Fourier resolution are obtained from the usual formula for the intensity by replacing the squared field by the squared modulus of its Fourier coefficient and multiplying by two for each positive harmonic. Thus the intensity of the radiation into the element of solid angle do, with frequency \(\omega = n\omega_{0}\) equals
 \begin{equation*}\archiveformula{d I_{n} = \frac{c}{2 \pi} \left| \mathbf{H}_{n} \right|^{2} R_{0}^{2} d o.}\tag{66.10}\label{eq:66.10}\end{equation*}
 
-Finally, we give the formulas for determining the Fourier components of the radiation field directly from the given motion of the radiating charges. For the Fourier integral expansion, we have:
+Finally, we give the formulas for determining the Fourier components of the radiation field directly from the given motion of the radiating charges. For the Fourier integral expansion, we have
 \begin{equation*}\archiveformula{\mathbf{j}_{\omega} = \int_{- \infty}^{\infty} \mathbf{j} e^{i \omega t} d t.}\end{equation*}
-
+%
 Substituting this in \eqref{eq:66.7} and changing from the continuous distribution of currents to a point charge moving along a trajectory \(\mathbf{r}_{0} = \mathbf{r}_{0}(t)\) (see \hyperref[sec:64]{\S~64}), we obtain:
 \begin{equation*}\archiveformula{\mathbf{A}_{\omega} = \frac{e^{i k R_{0}}}{c R_{0}} \int_{- \infty}^{+ \infty} e \mathbf{v} (t) e^{i [ \omega t - \mathbf{k} \cdot \mathbf{r}_{0} (t) ]} d t,}\tag{66.11}\label{eq:66.11}\end{equation*}
-
 Since \(\mathbf{v} = d\mathbf{r}_0 / dt\), \(\mathbf{v}dt = d\mathbf{r}_0\) and this formula can also be written in the form of a line integral taken along the trajectory of the charge:
 \begin{equation*}\archiveformula{\mathbf{A}_{\omega} = e \frac{e^{i k R_{0}}}{c R_{0}} \int e^{i (\omega t - \mathbf{k} \cdot \mathbf{r}_{0})} d \mathbf{r}_{0}.}\tag{66.12}\label{eq:66.12}\end{equation*}
-
 According to \eqref{eq:66.8}, the Fourier components of the magnetic field have the form:
 \begin{equation*}\archiveformula{\mathbf{H}_{\omega} = e \frac{i \omega e^{i k R_{0}}}{c^{2} R_{0}} \int e^{i (\omega t - \mathbf{k} \cdot \mathbf{r}_{0})} \mathbf{n} \times d \mathbf{r}_{0}.}\tag{66.13}\label{eq:66.13}\end{equation*}
 
@@ -71,5 +61,4 @@ If the charge carries out a periodic motion in a closed trajectory, then the fie
 % Source PDF p. 185
 the period T of the motion (see \hyperref[sec:49]{\S~49}). For the Fourier component of the magnetic field with frequency \(\omega = n\omega_{0} = n(2\pi/T)\), we have
 \begin{equation*}\archiveformula{\begin{array}{r l} \mathbf{H}_{n} & = e \frac{2 \pi i n e^{i k R_{0}}}{c^{2} T^{2} R_{0}} \int_{0}^{T} e^{i [ n \omega_{0} t - \mathbf{k} \cdot \mathbf{r}_{0} (t) ]} \mathbf{n} \times \mathbf{v} (t) d t \\ & = e \frac{2 \pi i n e^{i k R_{0}}}{c^{2} T^{2} R_{0}} \oint e^{i (n \omega_{0} t - \mathbf{k} \cdot \mathbf{r}_{0})} \mathbf{n} \times d \mathbf{r}_{0}. \end{array}}\tag{66.14}\label{eq:66.14}\end{equation*}
-
 In the second integral, the integration goes over the closed orbit of the particle.

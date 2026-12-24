@@ -1,7 +1,7 @@
 \setcounter{section}{34}\section{Fall of a particle to the centre}\label{sec:35}
 
 % Source PDF p. 128
-To reveal certain properties of quantum-mechanical motion it is useful to examine a case which, it is true, has no direct physical meaning: the motion of a particle in a field where the potential energy becomes infinite at some point (the origin) according to the law \(U(r) \approx -\beta/r^{2}, \beta > 0\); the form of the
+To reveal certain properties of quantum-mechanical motion it is useful to examine an idealized singular potential the motion of a particle in a field where the potential energy becomes infinite at some point (the origin) according to the law \(U(r) \approx -\beta/r^{2}, \beta > 0\); the form of the
 % Source PDF p. 129
 field at large distances from the origin is here immaterial. We have seen in \hyperref[sec:18]{\S~18} that this is a case intermediate between those where there are ordinary stationary states and those where a “fall” of the particle to the origin takes place.
 
@@ -16,49 +16,43 @@ Let us seek \(R\) in the form \(R \sim r^s\); we then obtain for \(s\) the quadr
 which has the two roots
 \begin{equation*}\archiveformula{s_{1} = - \frac{1}{2} + \sqrt{\left(\frac{1}{4} - \gamma\right)}, s_{2} = - \frac{1}{2} - \sqrt{\left(\frac{1}{4} - \gamma\right)}.}\tag{35.3}\label{eq:35.3}\end{equation*}
 
-For further investigations it is convenient to proceed as follows. We draw a small region of radius \(r_{0}\) round the origin, and replace the function \(-\gamma/r^{2}\) in this region by the constant \(-\gamma/r_{0}^{2}\). After determining the wave functions in this “cut off” field, we then examine the result of passing to the limit \(r_{0} \to 0\).
+For further investigations it is convenient to proceed as follows. We draw a small region of radius \(r_{0}\) round the origin, and replace the effective radial term \(-\gamma/r^2\) in the reduced equation in this region by the constant \(-\gamma/r_{0}^{2}\). After determining the wave functions in this “cut off” field, we then examine the result of passing to the limit \(r_{0} \to 0\).
 
-Let us first suppose that \(\gamma < \frac{1}{4}\). Then \(s_1\) and \(s_2\) are real negative quantities, and \(s_1 > s_2\). For \(r > r_0\), the general solution of Schrödinger's equation has the form (always restricting ourselves to small \(r\) ),
+Let us first suppose that \(\gamma < \frac{1}{4}\). Then \(s_1\) and \(s_2\) are real and \(s_1>s_2\). Both are negative only when \(0<\gamma<1/4\). For \(r > r_0\), the general solution of Schrödinger's equation has the form (always restricting ourselves to small \(r\) ),
 \begin{equation*}\archiveformula{R = A r^{s_{1}} + B r^{s_{2}},}\tag{35.4}\label{eq:35.4}\end{equation*}
-
 A and B being constants. For \(r < r_{0}\), the solution of the equation
 \begin{equation*}\archiveformula{R^{\prime \prime} + 2 R^{\prime} / r + \gamma R / r_{0}^{2} = 0}\end{equation*}
 which is finite at the origin has the form
 \begin{equation*}\archiveformula{R = C \frac{\sin k r}{r}, \quad k = \sqrt{\gamma} / r_{0}.}\tag{35.5}\label{eq:35.5}\end{equation*}
-
-For \(r = r_0\), the function \(R\) and its derivative \(R'\) must be continuous. It is convenient to write one of the conditions as a condition of continuity of the logarithmic derivative of \(rR\). This gives the equation
+For \(\gamma<0\), interpret the sine by analytic continuation as a hyperbolic sine with a real normalization. For \(\gamma=0\), the regular interior solution is constant. At \(r=r_0\), the function \(R\) and its derivative \(R'\) must be continuous. It is convenient to write one of the conditions as a condition of continuity of the logarithmic derivative of \(rR\). This gives the equation
 \begin{equation*}\archiveformula{\frac{A (s_{1} + 1) r_{0}^{s_{1}} + B (s_{2} + 1) r_{0}^{s_{2}}}{A r_{0}^{s_{1} + 1} + B r_{0}^{s_{2} + 1}} = k \cot k r_{0},}\end{equation*}
 % Source PDF p. 130
 or
 \begin{equation*}\archiveformula{\frac{A (s_{1} + 1) r_{0}^{s_{1}} + B (s_{2} + 1) r_{0}^{s_{2}}}{A r_{0}^{s_{1}} + B r_{0}^{s_{2}}} = \sqrt{\gamma} \cot \sqrt{\gamma}.}\end{equation*}
-
 On solving for the ratio B/A, this equation gives an expression of the form
-\begin{equation*}\archiveformula{B / A = \text{ constant } \times r_{0}^{\delta_{1} - \delta_{2}}.}\tag{35.6}\label{eq:35.6}\end{equation*}
+\begin{equation*}\archiveformula{B / A = \text{ constant } \times r_0^{s_1-s_2}.}\tag{35.6}\label{eq:35.6}\end{equation*}
 
-Passing now to the limit \(r_{0} \rightarrow 0\), we find that \(B/A \rightarrow 0\) (recalling that \(s_{1} > s_{2}\) ). Thus, of the two solutions of Schrödinger's equation \eqref{eq:35.1} which diverge at the origin, we must choose that which becomes infinite less rapidly:
-\begin{equation*}\archiveformula{R = A / r^{| s_{i} |}.}\tag{35.7}\label{eq:35.7}\end{equation*}
+This cutoff selects \(B/A\to0\) as \(r_0\to0\). The limiting radial behaviour is therefore
+\begin{equation*}\archiveformula{R=A r^{s_1}.}\tag{35.7}\label{eq:35.7}\end{equation*}
 
-Next, let \(\gamma > \frac{1}{4}\). Then \(s_1\) and \(s_2\) are complex:
+At \(\gamma=1/4\) the two powers coincide, and the independent behaviours are \(r^{-1/2}\) and \(r^{-1/2}\log(r/r_*)\), with \(r_*\) an arbitrary reference length. The same cutoff selects the branch without the logarithm. For \(\gamma<1/4\), the more singular branch may also be square-integrable; the choice in \eqref{eq:35.7} specifies the regular realization. Next, for \(\gamma>1/4\), the exponents are complex
 \begin{equation*}\archiveformula{s_{1} = - \frac{1}{2} + i \sqrt{\left(\gamma - \frac{1}{4}\right)}, \quad s_{2} = s_{1}^{*}.}\end{equation*}
-
 Repeating the above analysis, we again arrive at equation \eqref{eq:35.6}, which, on substituting the values of \(s_{1}\) and \(s_{2}\), gives
 \begin{equation*}\archiveformula{B / A = \text{ constant } \times r_{0}^{i \sqrt{(4 \gamma - 1)}}.}\tag{35.8}\label{eq:35.8}\end{equation*}
-
 On passing to the limit \(r_{0} \rightarrow 0\), this expression does not tend to any definite limit, so that a direct passage to the limit is not possible. Using \eqref{eq:35.8}, the general form of the real solution can be written
-\begin{equation*}\archiveformula{R = \text{ constant } \times r^{- 1 / 2} \cos (\sqrt{(y - \frac{1}{4})} \log (r / r_{0}) + \text{ constant }).}\tag{35.9}\label{eq:35.9}\end{equation*}
+\begin{equation*}\archiveformula{R = \text{ constant } \times r^{- 1 / 2} \cos (\sqrt{\gamma-\tfrac14} \log (r / r_{0}) + \text{ constant }).}\tag{35.9}\label{eq:35.9}\end{equation*}
 
-This function has a number of zeros which increases without limit as \(r_0\) decreases. Since, on the one hand, the expression \eqref{eq:35.9} is valid for the wave function (when \(r\) is sufficiently small) with any finite value of the energy \(E\) of the particle, and, on the other hand, the wave function of the normal state can have no zeros, we can infer that the "normal state" of a particle in the field considered corresponds to the energy \(E = -\infty\). In every state of a discrete spectrum, however, the particle is mainly in a region of space where \(E > U\). Hence, for \(E \to -\infty\), the particle is in an infinitely small region round the origin, i.e. the particle falls to the centre.
+The zeros accumulate toward the origin. The absence of a lower energy bound follows directly from the radial quadratic form. Let \(x=\log(r/r_*)\) for a reference length \(r_*\) and take \(\chi=rR=\sqrt r\,f(x)\) with smooth compactly supported \(f\). In units \(\hbar^2/(2m)\), the radial form for the pure inverse-square term is \(\int[|f^\prime|^2+(1/4-\gamma)|f|^2]\,dx\). A sufficiently broad profile gives a negative value. Scaling the normalized radial packet toward the origin then drives its energy to \(-\infty\). Hence there is no normalizable ground state.
 
-The “critical” field \(\dot{U}_{\sigma}\) for which the fall of a particle to the centre becomes possible corresponds to the value \(\gamma = \frac{1}{4}\). The smallest value of the coefficient of \(-1/r^{2}\) is obtained for l = 0, i.e.
+The critical field \(U_{\mathrm{cr}}\) for which the fall of a particle to the centre becomes possible corresponds to the value \(\gamma = \frac{1}{4}\). The smallest value of the coefficient of \(-1/r^{2}\) is obtained for l = 0, i.e.
 
-\begin{equation*}\archiveformula{U_{\mathrm{cr}} = - \hbar^{2} / 8 m r^{2}.}\tag{35.10}\label{eq:35.10}\end{equation*}
-
-It is seen from formula \eqref{eq:35.3} (for \(s_1\) ) that the permissible solution of Schrödinger's equation (near the point where \(U \sim 1 / r^2\) ) diverges, as \(r \to 0\), not more rapidly than \(1 / \sqrt{r}\). If the field becomes infinite, as \(r \to 0\), more slowly than \(1 / r^2\), we can neglect \(U(r)\), in Schrödinger's equation near the origin, in comparison with the other terms, and we obtain the same solutions
+\begin{equation*}\archiveformula{U_{\mathrm{cr}} = -\frac{\hbar^2}{8mr^2}.}\tag{35.10}\label{eq:35.10}\end{equation*}
+For the regular realization at a subcritical or exactly critical inverse-square singularity, the radial function grows at most as \(r^{-1/2}\) for the pure inverse-square term. For weaker singularities satisfying the power bound in \hyperref[sec:32]{\S~32},
 % Source PDF p. 131
-as for free motion, i.e. \(\psi \sim r^{l}\) (see \hyperref[sec:33]{\S~33}). Finally, if the field becomes infinite more rapidly than \(1 / r^2\) (as \(-1 / r^s\) with \(s > 2\) ), the wave function near the origin is proportional to \(r^{l + s - 1}\) (see \hyperref[sec:49]{\S~49}, Problem). In all these cases the product \(r\psi\) tends to zero at \(r = 0\).
+the regular solution has \(R\sim r^l\), as in free motion. For \(U(r)\sim-\beta/r^s\) with \(s>2\), the semiclassical envelope is \(R\propto r^{s/4-1}\) times a rapidly oscillating factor (\hyperref[sec:49]{\S~49}). Indeed the local radial momentum is proportional to \(r^{-s/2}\), making the amplitude of \(rR\) proportional to \(r^{s/4}\). In each of these cases \(rR\) tends to zero.
 
-Next, let us investigate the properties of the solutions of Schrödinger's equation in a field which diminishes at large distances according to the law \(U \approx -\beta / r^2\), and has any form at small distances. We first suppose that \(\gamma < \frac{1}{4}\). It is easy to see that in this case only a finite number of negative energy levels can exist. For with energy \(E = 0\) Schrödinger's equation at large distances has the form \eqref{eq:35.1}, with the general solution \eqref{eq:35.4}. The function \eqref{eq:35.4}, however, has no zeros (for \(r \neq 0\) ); hence all zeros of the required radial wave function lie at finite distances from the origin, and their number is always finite. In other words, the ordinal number of the level \(E = C\) which terminates the discrete spectrum is finite.
+Now suppose \(U(r)\sim-\beta/r^2\) at infinity, with a stable short-distance Hamiltonian.\footnote{The short-distance Hamiltonian is assumed to be stable, with a specified regular boundary condition.} For \(\gamma<1/4\), the zero-energy radial equation is eventually nonoscillatory. For the exact inverse-square tail, the two powers in \eqref{eq:35.4} permit at most one zero beyond the start of the tail. A strict subcritical bound on the scaled potential gives the same nonoscillation by comparison. The oscillation theorem then gives finitely many negative eigenvalues.
 
-If \(\gamma > \frac{1}{4}\), on the other hand, the discrete spectrum contains an infinite number of negative energy levels. For the wave function of the state with E = 0 has, at large distances, the form \eqref{eq:35.9}, with an infinite number of zeros, so that its ordinal number is always infinite.
+For \(\gamma>1/4\), the zero-energy radial solution oscillates indefinitely as in \eqref{eq:35.9}, giving infinitely many negative energy levels accumulating at zero. At the critical asymptotic coefficient \(\gamma=1/4\), subleading terms matter.
 
-Finally, let the field be \(U = -\beta / r^2\) in all space. Then, for \(\gamma > \frac{1}{4}\), the particle falls, but if \(\gamma < \frac{1}{4}\) there are no negative energy levels. For the wave function of the state with \(E = 0\) is of the form \eqref{eq:35.7} in all space; it has no zeros at finite distances, i.e. it corresponds to the lowest energy level (for the given \(l\) ).
+Finally, for the exact potential \(U=-\beta/r^2\) throughout space, the supercritical case is unbounded below. For \(\gamma\le1/4\), the regular realization has nonnegative energy because Hardy\textquotesingle{}s inequality bounds \(\int|\chi^\prime|^2dr\) below by \(\tfrac14\int|\chi|^2/r^2\,dr\). Zero is the threshold of the continuum.

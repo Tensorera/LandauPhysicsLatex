@@ -1,10 +1,8 @@
 \setcounter{section}{84}\section{Covariant differentiation}\label{sec:85}
 
 % Source PDF p. 248
-In galilean coordinates§ the differentials \(dA_{i}\) of a vector \(A_{i}\) form a vector, and the derivatives \(\partial A_{i}/\partial x^{k}\) of the components of a vector with respect to the coordinates form a tensor. In curvilinear coordinates this is not so; \(dA_{i}\) is not a vector, and \(\partial A_{i}/\partial x^{k}\) is not a
-
-\archivenote{§ In general, whenever the quantities \(g_{ik}\) are constant.}
-
+In Galilean coordinates\footnote{The same statements apply in coordinates where the metric components are constant.} the differentials \(dA_{i}\) of a vector \(A_{i}\) form a vector, and the derivatives \(\partial A_{i}/\partial x^{k}\) of the components of a vector with respect to the coordinates form a tensor. In curvilinear coordinates this is not so; \(dA_{i}\) is not a vector, and \(\partial A_{i}/\partial x^{k}\) is not a
+% The constant-metric note appears at the start of the section.
 % Source PDF p. 249
 tensor. This is due to the fact that \(dA_{i}\) is the difference of vectors located at different (infinitesimally separated) points of space; at different points in space vectors transform differently, since the coefficients in the transformation formulas \eqref{eq:83.2}, \eqref{eq:83.4} are functions of the coordinates.
 
@@ -13,7 +11,7 @@ It is also easy to verify these statements directly. To do this we determine the
 therefore
 \begin{equation*}\archiveformula{d A_{i} = \frac{\partial x^{\prime k}}{\partial x^{i}} d A_{k}^{\prime} + A_{k}^{\prime} d \frac{\partial x^{\prime k}}{\partial x^{i}} = \frac{\partial x^{\prime k}}{\partial x^{i}} d A_{k}^{\prime} + A_{k}^{\prime} \frac{\partial^{2} x^{\prime k}}{\partial x^{i} \partial x^{l}} d x^{l}.}\end{equation*}
 
-Thus \(dA_{i}\) does not transform at all like a vector (the same also applies, of course, to the differential of a contravariant vector). Only if the second derivatives \(\partial^{2}x^{\prime k}/\partial x^{i}\partial x^{l}=0\), i.e. if the \(x^{\prime k}\) are linear functions of the \(x^{k}\), do the transformation formulas have the form
+Thus \(dA_{i}\) does not transform at all like a vector (the same also applies, of course, to the differential of a contravariant vector). For all covectors the extra term vanishes when the second coordinate derivatives vanish. Under affine transformations on a coordinate domain, the formula is
 \begin{equation*}\archiveformula{d A_{i} = \frac{\partial x^{\prime k}}{\partial x^{i}} d A_{k}^{\prime},}\end{equation*}
 that is, \(dA_{i}\) transforms like a vector.
 
@@ -29,9 +27,8 @@ The change \(\delta A^{i}\) in the components of a vector under an infinitesimal
 \begin{equation*}\archiveformula{\delta A^{i} = - \Gamma_{k l}^{i} A^{k} d x^{l},}\tag{85.2}\label{eq:85.2}\end{equation*}
 where the \(\Gamma_{kl}^{i}\) are certain functions of the coordinates. Their form depends, of course, on the coordinate system; for a galilean coordinate system \(\Gamma_{kl}^{i} = 0\).
 
-From this it is already clear that the quantities \(\Gamma_{kl}^{i}\) do not form a tensor, since a tensor which is equal to zero in one coordinate system is equal to zero in every other one. In a curvilinear space it is, of course, impossible to make all the \(\Gamma_{kl}^{i}\) vanish over all of space. But we can choose a coordinate system for which the \(\Gamma_{kl}^{i}\) become zero over a given infinitesimal region (see the end of this section\footnote{This is precisely the coordinate system which we have in mind in arguments where we, for brevity's sake, speak of a “galilean” system; still all the proofs remain applicable not only to flat, but also to curved space.}). The quantities \(\Gamma_{kl}^{i}\) are called Christoffel symbols. In addition to the quantities \(\Gamma_{kl}^{i}\) we shall later also use quantities \(\Gamma_{i,kl\ddagger}\) defined as follows:
+Equation \eqref{eq:85.17} shows that \(\Gamma_{kl}^i\) has an inhomogeneous transformation term. Nonzero curvature precludes making all of these coefficients vanish throughout a region. For the connection used here, they can all be made zero at a chosen point, as shown below.\footnote{This local choice allows the same pointwise argument in flat and curved spacetime.} The quantities \(\Gamma_{kl}^{i}\) are called Christoffel symbols. In addition to the quantities \(\Gamma_{kl}^{i}\) we shall later also use quantities \(\Gamma_{i,kl}\)\footnote{The alternative symbols are \(\left\{\begin{smallmatrix}kl\\i\end{smallmatrix}\right\}\) and \(\left[\begin{smallmatrix}kl\\i\end{smallmatrix}\right]\), respectively.} defined by
 \begin{equation*}\archiveformula{\Gamma_{i, k l} = g_{i m} \Gamma_{k l}^{m}.}\tag{85.3}\label{eq:85.3}\end{equation*}
-
 Conversely,
 \begin{equation*}\archiveformula{\Gamma_{k l}^{i} = g^{i m} \Gamma_{m, k l}.}\tag{85.4}\label{eq:85.4}\end{equation*}
 
@@ -41,35 +38,28 @@ Let \(A_{i}\) and \(B^{i}\) be any covariant and contravariant vectors. Then fro
 \begin{equation*}\archiveformula{B^{i} \delta A_{i} = - A_{i} \delta B^{i} = \Gamma_{k l}^{i} B^{k} A_{i} d x^{l}}\end{equation*}
 or, changing the indices,
 \begin{equation*}\archiveformula{B^{i} \delta A_{i} = \Gamma_{i l}^{k} A_{k} B^{i} d x^{l}.}\end{equation*}
-
 From this, in view of the arbitrariness of the \(B^i\),
 \begin{equation*}\archiveformula{\delta A_{i} = \Gamma_{i l}^{k} A_{k} d x^{l},}\tag{85.5}\label{eq:85.5}\end{equation*}
 which determines the change in a covariant vector under a parallel displacement.
 
 Substituting \eqref{eq:85.2} and \(dA^i = (\partial A^i / \partial x^l) dx^l\) in \eqref{eq:85.1}, we have
 \begin{equation*}\archiveformula{D A^{i} = \left(\frac{\partial A^{i}}{\partial x^{l}} + \Gamma_{k l}^{i} A^{k}\right) d x^{l}.}\tag{85.6}\label{eq:85.6}\end{equation*}
-
 Similarly, we find for a covariant vector,
 \begin{equation*}\archiveformula{D A_{i} = \left(\frac{\partial A_{i}}{\partial x^{l}} - \Gamma_{i l}^{k} A_{k}\right) d x^{l}.}\tag{85.7}\label{eq:85.7}\end{equation*}
 
 The expressions in parentheses in \eqref{eq:85.6} and \eqref{eq:85.7} are tensors, since when multiplied by the vector \(dx^{i}\) they give a vector. Clearly, these are the tensors which give the desired generalization of the concept of a derivative to curvilinear coordinates. These tensors are called the covariant derivatives of the vectors \(A^{i}\) and \(A_{i}\) respectively. We shall denote them by \(A^{i}_{;k}\) and \(A_{i;k}\). Thus,
 \begin{equation*}\archiveformula{D A^{i} = A_{; l}^{i} d x^{l}; \quad D A_{i} = A_{i; l} d x^{l},}\tag{85.8}\label{eq:85.8}\end{equation*}
-
-\archivenote{\(\ddagger\) In place of \(\Gamma_{kl}^{i}\) and \(\Gamma_{i,kl}\), the symbols \(\begin{cases} kl \\ i \end{cases}\) and \(\begin{bmatrix} kl \\ i \end{bmatrix}\) are sometimes used.}
-
+% The alternative Christoffel symbols are given in the footnote above.
 % Source PDF p. 251
 while the covariant derivatives themselves are:
 \begin{equation*}\archiveformula{A_{; l}^{i} = \frac{\partial A^{i}}{\partial x^{l}} + \Gamma_{k l}^{i} A^{k},}\tag{85.9}\label{eq:85.9}\end{equation*}
 \begin{equation*}\archiveformula{A_{i; l} = \frac{\partial A_{i}}{\partial x^{l}} - \Gamma_{i l}^{k} A_{k}.}\tag{85.10}\label{eq:85.10}\end{equation*}
-
 In galilean coordinates, \(\Gamma_{kl}^{i}=0\), and covariant differentiation reduces to ordinary differentiation.
 
 It is also easy to calculate the covariant derivative of a tensor. To do this we must determine the change in the tensor under an infinitesimal parallel displacement. For example, let us consider any contravariant tensor, expressible as a product of two contravariant vectors \(A^{i}B^{k}\). Under parallel displacement,
 \begin{equation*}\archiveformula{\delta(A^{i} B^{k}) = A^{i} \delta B^{k} + B^{k} \delta A^{i} = - A^{i} \Gamma_{l m}^{k} B^{l} d x^{m} - B^{k} \Gamma_{l m}^{i} A^{l} d x^{m}.}\end{equation*}
-
 By virtue of the linearity of this transformation we must also have, for an arbitrary tensor \(A^{ik}\),
 \begin{equation*}\archiveformula{\delta A^{i k} = - (A^{i m} \Gamma_{m l}^{k} + A^{m k} \Gamma_{m l}^{i}) d x^{l}.}\tag{85.11}\label{eq:85.11}\end{equation*}
-
 Substituting this in
 \begin{equation*}\archiveformula{D A^{i k} = d A^{i k} - \delta A^{i k} \equiv A_{; l}^{i k} d x^{l},}\end{equation*}
 we get the covariant derivative of the tensor \(A^{ik}\) in the form
@@ -81,43 +71,37 @@ In completely similar fashion we obtain the covariant derivative of the mixed te
 
 One can similarly determine the covariant derivative of a tensor of arbitrary rank. In doing this one finds the following rule of covariant differentiation. To obtain the covariant derivative of the tensor \(A \cdots\) with respect to \(x^l\), we add to the ordinary derivative \(\partial A \cdots / \partial x^l\) for each covariant index \(i(A \cdot i \cdot)\) a term \(-\Gamma_{il}^k A \cdot k \cdot\), and for each contravariant index \(i(A \cdot i \cdot)\) a term \(+\Gamma_{kl}^i A \cdot k \cdot\).
 
-One can easily verify that the covariant derivative of a product is found by the same rule as for ordinary differentiation of products. In doing this we must consider the covariant derivative of a scalar \(\phi\) as an ordinary derivative, that is, as the covariant vector \(\phi_{k} = \partial\phi/\partial x^{k}\), in accordance with the fact that for a scalar \(\delta\phi = 0\), and therefore \(D\phi = d\phi\). For example, the covariant derivative of the product \(A_{i}B_{k}\) is
-\begin{equation*}\archiveformula{(A_{i} B_{k});_{l} = A_{i; l} B_{k} + A_{i} B_{k; l}.}\end{equation*}
+One can easily verify that the covariant derivative of a product is found by the same rule as for ordinary differentiation of products. In doing this we must consider the covariant derivative of a scalar \(\phi\) as an ordinary derivative, that is, as the covariant vector \(\phi_{;k}=\partial\phi/\partial x^k\), in accordance with the fact that for a scalar \(\delta\phi = 0\), and therefore \(D\phi = d\phi\). For example, the covariant derivative of the product \(A_{i}B_{k}\) is
+\begin{equation*}\archiveformula{(A_i B_k)_{;l} = A_{i; l} B_{k} + A_{i} B_{k; l}.}\end{equation*}
 
 If in a covariant derivative we raise the index signifying the differentiation, we obtain the so-called contravariant derivative. Thus,
 \begin{equation*}\archiveformula{A_{i}^{; k} = g^{k l} A_{i; l}, \quad A^{i; k} = g^{k l} A_{; l}^{i}.}\end{equation*}
 
-We prove that the Christoffel symbols \(\Gamma_{kl}^{i}\) are symmetric in the subscripts. Since the covariant derivative of a vector \(A_{i;k}\) is a tensor, the difference \(A_{i;k}-A_{k;i}\) is also a tensor.
-
+We use the torsion-free connection, characterized by the symmetry of the second covariant derivatives of any scalar. To see how this fixes the lower-index symmetry, consider a covector \(A_i\). Since the covariant derivative of a vector \(A_{i;k}\) is a tensor, the difference \(A_{i;k}-A_{k;i}\) is also a tensor.
 % Source PDF p. 252
 Let the vector \(A_{i}\) be the gradient of a scalar, that is, \(A_{i} = \partial \phi / \partial x^{i}\). Since \(\partial A_{i} / \partial x^{k} = \partial^{2}\phi / \partial x^{k}\partial x^{i} = \partial A_{k} / \partial x^{i}\), with the help of \eqref{eq:85.10} we have
 \begin{equation*}\archiveformula{A_{k; i} - A_{i; k} = \left(\Gamma_{i k}^{l} - \Gamma_{k i}^{l}\right) \frac{\partial \phi}{\partial x^{l}}.}\end{equation*}
-
-In a galilean coordinate system the covariant derivative reduces to the ordinary derivative, and therefore the left side of our equation becomes zero. But since \(A_{k;i}-A_{i;k}\) is a tensor, then being zero in one system it must also be zero in any coordinate system. Thus we find that
+The left side vanishes under the torsion-free condition. The gradient of the scalar at a point is arbitrary, so the lower indices of the Christoffel symbol are symmetric. Thus
 \begin{equation*}\archiveformula{\Gamma_{k l}^{i} = \Gamma_{l k}^{i}.}\tag{85.15}\label{eq:85.15}\end{equation*}
-
 Clearly, also,
 \begin{equation*}\archiveformula{\Gamma_{i, k l} = \Gamma_{i, l k}.}\tag{85.16}\label{eq:85.16}\end{equation*}
-
 In general, there are altogether forty different quantities \(\Gamma_{kl}^{i}\); for each of the four values of the index i there are ten different pairs of values of the indices k and l (counting pairs obtained by interchanging k and l as the same).
 
 In concluding this section we present the formulas for transforming the Christoffel symbols from one coordinate system to another. These formulas can be obtained by comparing the laws of transformation of the two sides of the equations defining the covariant derivatives, and requiring that these laws be the same for both sides. A simple calculation gives
 \begin{equation*}\archiveformula{\Gamma_{k l}^{i} = \Gamma_{n p}^{\prime m} \frac{\partial x^{i}}{\partial x^{\prime m}} \frac{\partial x^{\prime n}}{\partial x^{k}} \frac{\partial x^{\prime p}}{\partial x^{l}} + \frac{\partial^{2} x^{\prime m}}{\partial x^{k} \partial x^{l}} \frac{\partial x^{i}}{\partial x^{\prime m}}.}\tag{85.17}\label{eq:85.17}\end{equation*}
+From this formula it is clear that the coefficients \(\Gamma_{kl}^i\) transform homogeneously under affine coordinate transformations [for which the second term in \eqref{eq:85.17} drops out].
 
-From this formula it is clear that the quantity \(\Gamma_{kl}^{i}\) behaves like a tensor only under linear transformations [for which the second term in \eqref{eq:85.17} drops out].
-
-Formula \eqref{eq:85.17} enables us to prove easily the assertion made above that it is always possible to choose a coordinate system in which all the \(\Gamma_{kl}^{i}\) become zero at a previously assigned point (such a system is said to be locally-geodesic (see \hyperref[sec:87]{\S~87}).†
+Formula \eqref{eq:85.17} enables us to prove easily the assertion made above that it is always possible to choose a coordinate system in which all the \(\Gamma_{kl}^{i}\) become zero at a previously assigned point (such a system is said to be locally geodesic (see \hyperref[sec:87]{\S~87}).\footnote{For a smooth regular curve one can make the connection vanish along a sufficiently short embedded segment. Along a geodesic, this can be done in coordinates in which the curve itself is a straight coordinate line.}
 
 In fact, let the given point be chosen as the origin of coordinates, and let the values of the \(\Gamma_{kl}^{i}\) at it be initially (in the coordinates \(x^{i}\) ) equal to \((\Gamma_{kl}^{i})_{0}\). In the neighborhood of this point, we now make the transformation
 \begin{equation*}\archiveformula{x^{\prime i} = x^{i} + \frac{1}{2} (\Gamma_{k l}^{i})_{0} x^{k} x^{l}.}\tag{85.18}\label{eq:85.18}\end{equation*}
-
 Then
 \begin{equation*}\archiveformula{\left(\frac{\partial^{2} x^{\prime m}}{\partial x^{k} \partial x^{l}} \frac{\partial x^{i}}{\partial x^{\prime m}}\right)_{0} = (\Gamma_{k l}^{i})_{0}}\end{equation*}
 and according to \eqref{eq:85.17}, all the \(\Gamma_{np}^{\prime m}\) become equal to zero.
 
-We note that for the transformation \eqref{eq:85.18}.
-
+For the transformation \eqref{eq:85.18}, we have
+%
 \begin{equation*}\archiveformula{\left(\frac{\partial x^{\prime i}}{\partial x^{k}}\right)_{0} = \delta_{k}^{i},}\end{equation*}
 so that it does not change the value of any tensor (including the tensor \(g_{ik}\) ) at the given point, so that we can make the Christoffel symbols vanish at the same time as we bring the \(g_{ik}\) to galilean form.
 
-† It can also be shown that, by a suitable choice of the coordinate system, one can make all the \(\Gamma_{kl}^{i}\) go to zero not just at a point but all along a given curve.
+% The normal-coordinate footnote also discusses a curve.

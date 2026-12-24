@@ -3,13 +3,11 @@
 % Source PDF p. 188
 1. 计算垂直入射在无限长狭缝（宽度为 \(2a\) ）上的平面波的夫琅禾费衍射，狭缝的平行边在不透明的屏上切出.
 
-\noindent \textbf{解：}我们选择狭缝的平面为 \(yz\) 平面， \(z\) 轴沿着狭缝（\hyperref[fig:13]{图13}表示该屏的截面）。对于垂直入射光，狭缝的平面是波面之一。我们选择它作为\eqref{eq:61.1}中积分的面。因为狭缝是无限长的，光只在 \(xy\) 平面内偏折（积分\eqref{eq:61.1}对于 \(q_z \neq 0\) 等于零）。
+\textbf{解：}我们选择狭缝的平面为 \(yz\) 平面， \(z\) 轴沿着狭缝（\hyperref[fig:13]{图13}表示该屏的截面）。对于垂直入射光，狭缝的平面是波面之一。我们选择它作为\eqref{eq:61.1}中积分的面。因为狭缝是无限长的，光只在 \(xy\) 平面内偏折（积分\eqref{eq:61.1}对于 \(q_z \neq 0\) 等于零）。
 
 \phantomsection\label{fig:13}\archiveimage{0.262}{p0188-0429.jpg}\archivecaption{\hyperref[fig:13]{图13}}
-
-因而场只应当在 \(y\) 坐标中展开：
+\noindent 因而场只应当在 \(y\) 坐标中展开：
 \begin{equation*}\archiveformula{u_{q} = u_{0} \int_{- a}^{a} \mathrm{e}^{- \mathrm{i} q y} \mathrm{d} y = \frac{2 u_{0}}{q} \sin q a.}\end{equation*}
-
 在角范围 \(\mathrm{d}\theta\) 内衍射光的强度是
 \begin{equation*}\archiveformula{\mathrm{d} I = \frac{I_{0}}{2 a} \left| \frac{u_{q}}{u_{0}} \right|^{2} \frac{\mathrm{d} q}{2 \pi} = \frac{I_{0}}{\pi a k} \frac{\sin^{2} k a \theta}{\theta^{2}} \mathrm{d} \theta ,}\end{equation*}
 式中， \(k=\omega/c\) ， \(I_{0}\) 是入射到狭缝上的光的总强度.
@@ -21,40 +19,34 @@
 
 2. 计算衍射光栅的夫琅禾费衍射. 衍射光栅是一个平面屏上面刻了一系列完全一样的平行狭缝, 狭缝的宽度为 \(2a\), 相邻狭缝之间不透明屏的宽度为 \(2b\), 狭缝的总数为 \(N\).
 
-\noindent \textbf{解：}我们选定光栅的平面作为 \(yz\) 平面， \(z\) 轴与狭缝平行。衍射只发生在 \(xy\) 平面内，将\eqref{eq:61.1}积分得到：
+\textbf{解：}我们选定光栅的平面作为 \(yz\) 平面， \(z\) 轴与狭缝平行。衍射只发生在 \(xy\) 平面内，将\eqref{eq:61.1}积分得到：
 \begin{equation*}\archiveformula{u_{q} = u_{q}^{\prime} \sum_{n = 0}^{N - 1} \mathrm{e}^{- 2 \mathrm{i} n q d} = u_{q}^{\prime} \frac{1 - \mathrm{e}^{- 2 \mathrm{i} N q d}}{1 - \mathrm{e}^{- 2 \mathrm{i} q d}},}\end{equation*}
 式中， \(d = a + b\) ，而 \(u_{q}^{\prime}\) 则是沿一条狭缝积分的结果.利用习题1的结果，我们得到：
 \begin{equation*}\archiveformula{\mathrm{d} I = \frac{I_{0} a}{N \pi} \left(\frac{\sin N q d}{\sin q d}\right)^{2} \left(\frac{\sin q a}{q a}\right)^{2} \mathrm{d} q = \frac{I_{0}}{N \pi a k} \left(\frac{\sin N k \theta d}{\sin k \theta d}\right)^{2} \frac{\sin^{2} k a \theta}{\theta^{2}} \mathrm{d} \theta}\end{equation*}
-
 \((I_{0}\) 是经过所有狭缝的总光强度 \()\).
 
 在有很多狭缝的情形下，就是当 \(N \to \infty\) 时，这个公式可以写成另一形式。对于 \(q = \pi n / d\) 的值（ \(n\) 是整数）， \(\mathrm{d}I / \mathrm{d}q\) 有一极大值；在这些极大值的近旁（即 \(qd = n\pi + \varepsilon, \varepsilon\) 很小）：
 \begin{equation*}\archiveformula{\mathrm{d} I = I_{0} a \left(\frac{\sin q a}{q a}\right)^{2} \frac{\sin^{2} N \varepsilon}{\pi N \varepsilon^{2}} \mathrm{d} q.}\end{equation*}
-
-但是当 \(N \to \infty\) 时，下面的公式成立①：
+但是当 \(N \to \infty\) 时，下面的公式成立\footnote{对于 \(x \neq 0\) ，方程左边的函数为零，而按照傅里叶级数理论中熟知的公式\begin{equation*}\archiveformula{\lim_{N \rightarrow \infty} \left(\frac{1}{\pi} \int_{- a}^{a} f (x) \frac{\sin^{2} N x}{N x^{2}} \mathrm{d} x\right) = f (0).}\end{equation*}由此可见，函数的特性实际上与 \(\delta\) 函数的特性相合（见 \hyperref[sec:28]{\S~28} 的脚注）.}：
 \begin{equation*}\archiveformula{\lim_{N \rightarrow \infty} \frac{\sin^{2} N x}{\pi N x^{2}} = \delta(x).}\end{equation*}
 
-① 对于 \(x \neq 0\) ，方程左边的函数为零，而按照傅里叶级数理论中熟知的公式
-\begin{equation*}\archiveformula{\lim_{N \rightarrow \infty} \left(\frac{1}{\pi} \int_{- a}^{a} f (x) \frac{\sin^{2} N x}{N x^{2}} \mathrm{d} x\right) = f (0).}\end{equation*}
-由此可见，函数的特性实际上与 \(\delta\) 函数的特性相合（见 \hyperref[sec:28]{\S~28} 的脚注）.
-
+% 原注已归入引用处。
+% 原注已归入引用处。
+% 原注已归入引用处。
 % Source PDF p. 190
 因而在每个极大值近旁，我们得到：
 \begin{equation*}\archiveformula{\mathrm{d} I = I_{0} \frac{a}{d} \left(\frac{\sin q a}{q a}\right)^{2} \delta(\varepsilon) \mathrm{d} \varepsilon ,}\end{equation*}
-
 就是说，在极大值宽度无限窄的极限下，第 \(n\) 个极大值的总光强是
 \begin{equation*}\archiveformula{I^{(n)} = I_{0} \frac{d}{\pi^{2} a} \frac{\sin^{2} (n \pi a / d)}{n^{2}}.}\end{equation*}
 
 3. 光垂直射入半径为 \(a\) 的圆孔径的平面，求衍射光强度随方向的分布.
 
-\noindent \textbf{解：}我们引入柱坐标 \(z, r, \varphi, z\) 轴经过圆孔径的中心并垂直于圆孔径的平面。显然衍射是绕 \(z\) 轴对称的，所以矢量 \(\pmb{q}\) 只有径向分量 \(q_r = q = k\theta\) 。从方向 \(\pmb{q}\) 测量角 \(\varphi\) ，在\eqref{eq:61.1}中沿孔径平面进行积分，我们得到：
+\textbf{解：}我们引入柱坐标\termEN{cylindrical coordinates} \(z, r, \varphi, z\) 轴经过圆孔径的中心并垂直于圆孔径的平面。显然衍射是绕 \(z\) 轴对称的，所以矢量 \(\pmb{q}\) 只有径向分量 \(q_r = q = k\theta\) 。从方向 \(\pmb{q}\) 测量角 \(\varphi\) ，在\eqref{eq:61.1}中沿孔径平面进行积分，我们得到：
 \begin{equation*}\archiveformula{u_{q} = u_{0} \int_{0}^{a} \int_{0}^{2 \pi} \mathrm{e}^{- \mathrm{i} q r \cos \varphi} r \mathrm{d} \varphi \mathrm{d} r = 2 \pi u_{0} \int_{0}^{a} \mathrm{J}_{0} (q r) r \mathrm{d} r,}\end{equation*}
 式中， \(J_{0}\) 是零阶的贝塞耳函数，用熟知的公式
 \begin{equation*}\archiveformula{\int_{0}^{a} \mathrm{J}_{0} (q r) r \mathrm{d} r = \frac{a}{q} \mathrm{J}_{1} (a q),}\end{equation*}
-
 我们于是得到
 \begin{equation*}\archiveformula{u_{q} = \frac{2 \pi u_{0} a}{q} \mathrm{J}_{1} (a q),}\end{equation*}
-
 按照\eqref{eq:61.4}，我们得出衍射到立体角do内光的强度
 \begin{equation*}\archiveformula{\mathrm{d} I = I_{0} \frac{\mathrm{J}_{1}^{2} (a k \theta)}{\pi \theta^{2}} \mathrm{d} o,}\end{equation*}
 式中， \(I_{0}\) 是入射到孔径上光的总强度.

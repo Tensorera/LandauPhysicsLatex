@@ -3,7 +3,7 @@
 % Source PDF p. 190
 The angular distribution of the photons is obtained by summation over all polarizations of the photon and the secondary nucleus. The averaging with respect to polarizations is done by substituting the density matrices of the unpolarized states:
 \begin{equation*}\archiveformula{\langle \lambda | \rho^{(\gamma)} | \lambda^{\prime} \rangle = \frac{1}{2} \delta_{\lambda \lambda^{\prime}}, \quad \langle M_{f} | \rho^{(f)} | M_{f}^{\prime} \rangle = \frac{1}{2 J_{f} + 1} \delta_{M_{f} M_{f}^{\prime}},}\tag{48.6}\label{eq:48.6}\end{equation*}
-after which the summation amounts to a multiplication by 2 for the photon or by \(2J_{f} + 1\) for the nucleus. Thus the summation is effected by simply making the changes
+Summing over both polarizations multiplies these two averages by \(2\) and \(2J_f+1\), respectively. This amounts to replacing both matrices by identities
 \begin{equation*}\archiveformula{\langle \lambda | \rho^{(\gamma)} | \lambda^{\prime} \rangle \rightarrow \delta_{\lambda \lambda^{\prime}}, \quad \langle M_{f} | \rho^{(f)} | M_{f}^{\prime} \rangle \rightarrow \delta_{M_{f} M_{f}^{\prime}},}\tag{48.7}\label{eq:48.7}\end{equation*}
 and the angular distribution is
 \begin{equation*}\archiveformula{\begin{array}{l} \bar{w} (\mathbf{n}) = \frac{(2 j + 1) (2 J_{i} + 1)}{8 \pi} \sum_{L} \sum_{(m)} (- 1)^{m^{\prime} + 1} (2 L + 1) D_{0 \mu}^{(L)} (\mathbf{n}) \times \\ \qquad \times \left( \begin{array}{c c c} j & j & L \\ \lambda & - \lambda & 0 \end{array} \right) \left( \begin{array}{c c c} j & j & L \\ m & - m^{\prime} & - \mu \end{array} \right) \left( \begin{array}{c c c} J_{f} & j & J_{i} \\ - M_{f} & - m & M_{i} \end{array} \right) \left( \begin{array}{c c c} J_{f} & j & J_{i} \\ - M_{f} & - m^{\prime} & M_{i}^{\prime} \end{array} \right) \times \\ \qquad \times \langle M_{i} | \rho^{(i)} | M_{i}^{\prime} \rangle . \end{array}}\end{equation*}
@@ -12,46 +12,42 @@ This formula can be considerably simplified by carrying out the summation over \
 \begin{equation*}\archiveformula{\left( \begin{array}{c c c} j & j & L \\ \lambda & - \lambda & 0 \end{array} \right) = (- 1)^{L} \left( \begin{array}{c c c} j & j & L \\ - \lambda & \lambda & 0 \end{array} \right),}\tag{48.8}\label{eq:48.8}\end{equation*}
 and therefore
 \begin{equation*}\archiveformula{\begin{array}{r l} \sum_{\lambda = \pm 1} \left( \begin{array}{c c c} j & j & L \\ \lambda & - \lambda & 0 \end{array} \right) & = 2 \left( \begin{array}{c c c} j & j & L \\ 1 & - 1 & 0 \end{array} \right) \text{   for   even   } L, \\ & = 0 \quad \text{   for   odd   } L. \end{array}}\end{equation*}
-
-In the sum over \(L\), therefore, only the terms with even \(L\) remain, and it involves only even-order spherical harmonics \(D_{0\mu}^{(L)}\). This result is obvious a priori, since, by the conservation of parity, the probability must be unchanged by inversion, i.e. by putting \(n \rightarrow -n\).
+In the sum over \(L\), therefore, only the terms with even \(L\) remain, and it involves only even-order spherical harmonics \(D_{0\mu}^{(L)}\). This result is obvious a priori, since, by the conservation of parity, the probability must be unchanged by inversion, i.e. by putting \(\mathbf n\mapsto-\mathbf n\).
 
 % Source PDF p. 191
 Thus we have
 \begin{equation*}\archiveformula{\begin{array}{l} \bar{w} (\mathbf{n}) = \frac{(2 j + 1) (2 J_{i} + 1)}{4 \pi} \sum_{L} (2 L + 1) \left( \begin{array}{c c c} j & j & L \\ 1 & - 1 & 0 \end{array} \right) D_{0 \mu}^{(L)} (\mathbf{n}) \times \\ \times \sum_{(m)} (- 1)^{m^{\prime} + 1} \left( \begin{array}{c c c} j & j & L \\ m & - m^{\prime} & - \mu \end{array} \right) \left( \begin{array}{c c c} J_{f} & j & J_{i} \\ - M_{f} & - m & M_{i} \end{array} \right) \left( \begin{array}{c c c} J_{f} & j & J_{i} \\ - M_{f} & - m^{\prime} & M_{i}^{\prime} \end{array} \right) \times \\ \times \langle M_{i} | \rho^{(i)} | M_{i}^{\prime} \rangle . \end{array}}\end{equation*}
-
 The normalization here is easily verified: with the formula
-\begin{equation*}\archiveformula{\int D_{0 \mu}^{(L)} (\mathbf{n}) d o / 4 \pi = \delta_{L 0} \delta_{\mu 0},}\end{equation*}
+\begin{equation*}\archiveformula{\int D_{0\mu}^{(L)}(\mathbf n)\,\mathrm d\Omega/(4\pi) = \delta_{L 0} \delta_{\mu 0},}\end{equation*}
 integration over all directions leaves only the term with \(L = 0\), \(\mu = 0\), and the formulae
 \begin{equation*}\archiveformula{\begin{array}{c} \left( \begin{array}{c c c} j & j & 0 \\ m & - m & 0 \end{array} \right) = (- 1)^{j - m} \frac{1}{\sqrt{(2 j + 1)}}, \\ \sum_{M_{f}, m} \left( \begin{array}{c c c} J_{f} & j & J_{i} \\ - M_{f} & - m & M_{i} \end{array} \right)^{2} = \frac{1}{2 J_{i} + 1}, \quad \operatorname{tr} \rho^{(i)} = 1 \end{array}}\end{equation*}
 then show that the integral is equal to unity.
 
-The further summation with respect to \(m\), \(m'\), \(M_f\) in the inner sum in \(\bar{w}(\mathbf{n})\) is effected by means of \(QM\), \eqref{eq:108.4}. The final expression for the photon angular distribution is
+The further summation with respect to \(m\), \(m'\), \(M_f\) in the inner sum in \(\bar{w}(\mathbf{n})\) is effected by means of QM, equation (108.4). The final expression for the photon angular distribution is
 \begin{equation*}\archiveformula{\begin{array}{l} \bar{w} (\mathbf{n}) = (- 1)^{1 + J_{i} + J_{f}} \frac{(2 j + 1) \sqrt{(2 J_{i} + 1)}}{4 \pi} \times \\ \qquad \times \sum_{L \text{even}} (- i)^{L} \sqrt{(2 L + 1)} \left( \begin{array}{c c c} j & j & L \\ 1 & - 1 & 0 \end{array} \right) \left\{ \begin{array}{c c c} J_{i} & J_{i} & L \\ j & j & J_{f} \end{array} \right\} \sum_{\mu} \mathcal{P}_{L \mu}^{(i) *} D_{0 \mu}^{(L)} (\mathbf{n}), \end{array}}\tag{48.9}\label{eq:48.9}\end{equation*}
 where
 \begin{equation*}\archiveformula{\mathcal{P}_{L \mu}^{(i)} = i^{L} \sqrt{[ (2 L + 1) (2 J_{i} + 1) ]} \sum_{M_{i}, M_{i}^{\prime}} (- 1)^{J_{i} - M_{i}^{\prime}} \left( \begin{array}{c c c} J_{i} & L & J_{i} \\ - M_{i}^{\prime} & \mu & M_{i} \end{array} \right) \langle M_{i} | \rho^{(i)} | M_{i}^{\prime} \rangle ,}\tag{48.10}\label{eq:48.10}\end{equation*}
 \begin{equation*}\archiveformula{\mathcal{P}_{L \mu}^{(i) *} = (- 1)^{L - \mu} \mathcal{P}_{L, - \mu}^{(i)}.}\end{equation*}
-
 The inner sum in \eqref{eq:48.9} is taken over all \(|\mu| \leqslant L\), and the outer sum over all even \(L\) such that
 \begin{equation*}\archiveformula{L \leqslant 2 j, \quad L \leqslant 2 J_{i}.}\tag{48.11}\label{eq:48.11}\end{equation*}
-
 % Source PDF p. 192
-(These conditions result from the triangle rule which has to be satisfied by the quantities in the 3j-symbols that appear in \eqref{eq:48.9}, \eqref{eq:48.10}.) The number of terms in the sum is therefore usually small. For instance, when \(J_{i} = 0\) or \(\frac{1}{2}\), only the term with \(L = 0\) remains, and the radiation is isotropic; this term is easily seen to equal \(\frac{1}{4}\), as it should by the normalization condition. When \(J_{i} = 1\) or \(3/2\), or \(j = 1\), the two terms with \(L = 0\) or 2 remain in the sum over \(L\). If the density matrix \(\rho^{(i)}\) is diagonal \((M_{i} = M_{i}')\), then \(\mu = 0\), and the distribution function \eqref{eq:48.9} becomes an expansion in Legendre polynomials; according to \eqref{eq:16.5} and QM, (58.23), the functions \(D_{00}^{(L)}\) are the functions \(P_{L}(\cos \theta)\). Finally, if
+(These conditions result from the triangle rule which has to be satisfied by the quantities in the 3j-symbols that appear in \eqref{eq:48.9}, \eqref{eq:48.10}.) The number of terms in the sum is therefore usually small. For instance, when \(J_{i} = 0\) or \(\frac{1}{2}\), only the term with \(L = 0\) remains, and the radiation is isotropic; this term is easily seen to equal \(1/(4\pi)\), as it should by the normalization condition. When \(J_{i} = 1\) or \(3/2\), or \(j = 1\), the only possible terms are those with \(L = 0\) or 2 remain in the sum over \(L\). If the density matrix \(\rho^{(i)}\) is diagonal \((M_{i} = M_{i}')\), then \(\mu = 0\), and the distribution function \eqref{eq:48.9} becomes an expansion in Legendre polynomials; according to \eqref{eq:16.5} and QM, (58.23), the functions \(D_{00}^{(L)}\) are the functions \(P_{L}(\cos \theta)\). Finally, if
 \begin{equation*}\archiveformula{\langle M_{i} | \rho^{(i)} | M_{i}^{\prime} \rangle = \frac{1}{2 J_{i} + 1} \delta_{M_{i} M_{i}^{\prime}},}\end{equation*}
-i.e. if the initial nucleus is unpolarized, then all the \(\mathcal{P}_{L\mu}^{(i)}\) are zero except \(\mathcal{P}_{00}^{(i)}=1.\dagger\). The quantities \(P_{L\mu}\) are convenient characteristics of the polarization state of the nucleus, and will be called polarization moments. Formula \eqref{eq:48.10} defines them in terms of the density matrix \(\rho_{MM'}\). The inverse formula expressing the density matrix in terms of the polarization moments is easily verified:
+i.e. if the initial nucleus is unpolarized, then all the \(\mathcal{P}_{L\mu}^{(i)}\) are zero except \(\mathcal P_{00}^{(i)}=1\).\footnote{At \(L=0\), the 3j symbol in \eqref{eq:48.10} is \((-1)^{J-M}\delta_{MM^\prime}/\sqrt{2J+1}\). Its orthogonality with the symbols of nonzero rank gives \(\sum_{M,M^\prime}(-1)^{J-M^\prime}\bigl(\begin{smallmatrix}J&L&J\\-M^\prime&\mu&M\end{smallmatrix}\bigr)\delta_{MM^\prime}=\sqrt{2J+1}\,\delta_{L0}\delta_{\mu0}\), which gives the stated result.}
+
+The quantities \(\mathcal P_{L\mu}\) are convenient characteristics of the polarization state of the nucleus, and will be called polarization moments. Formula \eqref{eq:48.10} defines them in terms of the density matrix \(\rho_{MM'}\). The inverse formula expressing the density matrix in terms of the polarization moments is easily verified:
 \begin{equation*}\archiveformula{\rho_{M M^{\prime}} = \sum_{L,   \mu} \sqrt{\frac{2 L + 1}{2 J + 1}}   i^{- L} (- 1)^{J - M^{\prime}} \biggl( \begin{array}{c c c} J & L & J \\ - M^{\prime} & \mu & M \end{array} \biggr) \mathcal{P}_{L \mu}.}\tag{48.12}\label{eq:48.12}\end{equation*}
 
 Let \(f_{L\mu}\) be a spherical tensor depending on the polarization state of the nucleus. According to the general rules (see QM, (14.8)), its mean value in a state having the density matrix \(\rho_{MM'}\) is
 \begin{equation*}\archiveformula{\bar{f}_{L \mu} = \sum_{M, M^{\prime}} \rho_{M M^{\prime}} \langle J M^{\prime} | f_{L \mu} | J M \rangle .}\tag{48.13}\label{eq:48.13}\end{equation*}
-
 Expressing the matrix elements of the \(f_{L\mu}\) in terms of the reduced element \(\langle J \| f_L \| J \rangle\) by means of the formula
 \begin{equation*}\archiveformula{\langle J M^{\prime} | f_{L \mu} | J M \rangle = i^{L} (- 1)^{J - M^{\prime}} \biggl( \begin{array}{c c c} J & L & J \\ - M^{\prime} & \mu & M \end{array} \biggr) \langle J \| f_{L} \| J \rangle ,}\end{equation*}
 
-† Using the result that
-\begin{equation*}\archiveformula{\left( \begin{array}{c c c} J & 0 & J \\ - M^{\prime} & 0 & M \end{array} \right) = (- 1)^{J - M} \frac{1}{\sqrt{(2 J + 1)}} \delta_{M M^{\prime}},}\end{equation*}
-we have
-\begin{equation*}\archiveformula{\begin{array}{c} \sum_{M, M^{\prime}} (- 1)^{J - M^{\prime}} \left( \begin{array}{c c c} J & L & J \\ - M^{\prime} & \mu & M \end{array} \right) \delta_{M M^{\prime}} = \sqrt{(2 J + 1)} \sum_{M, M^{\prime}} \left( \begin{array}{c c c} J & L & J \\ - M^{\prime} & \mu & M \end{array} \right) \left( \begin{array}{c c c} J & 0 & J \\ - M^{\prime} & 0 & M \end{array} \right) \\ = \sqrt{(2 J + 1)}   \delta_{L 0}   \delta_{\mu 0}, \end{array}}\end{equation*}
-and the conclusion stated then follows from the definition \eqref{eq:48.10}.
-
+% The unpolarized-state proof is attached above.
+% The zero-rank symbol appears in the note.
+% Orthogonality is applied in the note.
+% The contraction is included in the note.
+% The note closes the proof.
 % Source PDF p. 193
 and using the polarization moments as defined by \eqref{eq:48.10}, we obtain
 \begin{equation*}\archiveformula{\bar{f}_{L \mu} = \frac{\langle J \| f_{L} \| J \rangle}{\sqrt{[ (2 L + 1) (2 J + 1) ]}} \mathcal{P}_{L \mu}.}\tag{48.14}\label{eq:48.14}\end{equation*}

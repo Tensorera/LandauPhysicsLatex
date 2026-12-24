@@ -3,46 +3,37 @@
 % Source PDF p. 486
 We shall now derive the quantum-mechanical expression for the current density when a charged particle moves in a magnetic field.
 
-We start from the formula\footnote{In this section, j denotes the electric current density, i.e. the particle flux density multiplied by the particle charge e.}
-\begin{equation*}\archiveformula{\delta H = - (1 / c) \int \mathbf{j}. \delta \mathbf{A} d V;}\tag{115.1}\label{eq:115.1}\end{equation*}
-this determines the change in the Hamilton's function of charges distributed in space when the vector potential is varied. In quantum mechanics this formula must be applied to the mean value of the Hamiltonian of the charged particle:
-\begin{equation*}\archiveformula{\vec{H} = \int \Psi^{*} [ (\hat{\mathbf{p}} - e \mathbf{A} / c)^{2} / 2 m - (\mu / s) \mathbf{H} . \hat{\mathbf{s}} ] \Psi^{*} \mathrm{d} V.}\tag{115.2}\label{eq:115.2}\end{equation*}
+We start from the formula\footnote{Here \(\mathbf j\) is the electric current density. Its transport part is the particle flux density times the charge.}
+\begin{equation*}\archiveformula{\delta H=-\frac1c\int\mathbf j\cdot\delta\mathbf A\,\mathrm dV;}\tag{115.1}\label{eq:115.1}\end{equation*}
+this determines the change in the Hamilton's function of charges distributed in space when the vector potential is varied.\footnote{The field-dependent part of the classical Lagrangian contains \(e\mathbf v\cdot\mathbf A/c\) for each charge. The total variation is \(\delta L=\int\mathbf j\cdot\delta\mathbf A\,\mathrm dV/c\). At fixed canonical momentum the Legendre transform gives \(\delta H=-\delta L\) (see \emph{Mechanics}, \S~40).} In quantum mechanics this formula must be applied to the mean value of the Hamiltonian of the charged particle, with the scalar potential held fixed. The terms needed here are
+\begin{equation*}\archiveformula{\overline H=\int\Psi^\dagger\left[\frac{(\hat{\mathbf p}-e\mathbf A/c)^2}{2m}-\frac{\mu}{s}\mathbf H\cdot\hat{\mathbf s}\right]\Psi\,\mathrm dV.}\tag{115.2}\label{eq:115.2}\end{equation*}
 
-Effecting the variation and bearing in mind that \(\delta H = \text{curl} \delta A\), we find
-\begin{equation*}\archiveformula{\delta \hat{H} = \int \Psi^{*} \left[ - \frac{\epsilon}{2 m c} (\hat{\mathbf{p}}. \delta \mathbf{A} + \delta \mathbf{A}. \hat{\mathbf{p}}) + \frac{\epsilon^{2}}{m c^{2}} \mathbf{A}. \delta \mathbf{A} \right] \Psi^{*} d V - (\mu / s) \int \operatorname{curl} \delta \mathbf{A}. \Psi^{*} \S \Psi^{*} d V.}\tag{115.3}\label{eq:115.3}\end{equation*}
-
-The term in \(\hat{p}\). \(\delta A\) is transformed by integration by parts:
-\begin{equation*}\archiveformula{\begin{array}{r l} \int \Psi^{*} \hat{\mathbf{p}}. \delta \mathbf{A} \Psi^{*} \mathrm{d} V & = - i \hbar \int \Psi^{*} \bigtriangledown (\delta \mathbf{A}. \Psi) \mathrm{d} V \\ & = i \hbar \int \delta \mathbf{A}. \Psi \bigtriangledown \Psi^{*} \mathrm{d} V \end{array}}\end{equation*}
-
-\archivenote{An infinitely small change in Hamilton's function is, however, equal to the change in Lagrange's function, taken with the opposite sign (see Mechanics, §40).}
-
-\archivenote{\(\dagger\) Lagrange's function for a charge in a magnetic field contains a term \(eV\). A/c, or, if the charge is distributed in space, \((1/c)\int j \cdot A dV\).}
-
-\archivenote{The change in the Lagrange's function when A is varied is therefore}
-
-\archivenote{\(\delta L = (1 / c)\int \mathbf{j}.\delta \mathbf{A}\mathrm{d}V.\)}
-
+Effecting the variation and bearing in mind that \(\delta\mathbf H=\nabla\times\delta\mathbf A\), we find
+\begin{equation*}\archiveformula{\begin{aligned} \delta\overline H={}&\int\Psi^\dagger\Bigl[-\frac{e}{2mc}(\hat{\mathbf p}\cdot\delta\mathbf A+\delta\mathbf A\cdot\hat{\mathbf p})\\ &\quad+\frac{e^2}{mc^2}\mathbf A\cdot\delta\mathbf A\Bigr]\Psi\,\mathrm dV\\ &-\frac{\mu}{s}\int(\nabla\times\delta\mathbf A)\cdot(\Psi^\dagger\hat{\mathbf s}\Psi)\,\mathrm dV. \end{aligned}}\tag{115.3}\label{eq:115.3}\end{equation*}
+The term in which \(\hat{\mathbf p}\) acts on \(\delta\mathbf A\,\Psi\) is transformed by integration by parts:
+\begin{equation*}\archiveformula{\begin{aligned} \int\Psi^\dagger\hat{\mathbf p}\cdot(\delta\mathbf A\,\Psi)\,\mathrm dV&=-i\hbar\int\Psi^\dagger\nabla\cdot(\delta\mathbf A\,\Psi)\,\mathrm dV\\ &=i\hbar\int\delta\mathbf A\cdot[(\nabla\Psi^\dagger)\Psi]\,\mathrm dV \end{aligned}}\end{equation*}
+% The variational derivation accompanies (115.1).
+% The classical coupling is given in the variational note.
+% The variation formula is given in the preceding note.
+% The variation formula is given in the preceding note.
 % Source PDF p. 487
 (the integral over an infinitely distant surface vanishing in the usual way). The integration by parts is also used in the last term in \eqref{eq:115.3}, together with the well-known formula of vector analysis
-\begin{equation*}\archiveformula{\mathbf{a}. \operatorname{curl} \mathbf{b} = - \operatorname{div} (\mathbf{a} \times \mathbf{b}) + \mathbf{b}. \operatorname{curl} \mathbf{a}.}\end{equation*}
-
+\begin{equation*}\archiveformula{\mathbf a\cdot(\nabla\times\mathbf b)=-\nabla\cdot(\mathbf a\times\mathbf b)+\mathbf b\cdot(\nabla\times\mathbf a).}\end{equation*}
 The integral of the div term vanishes, so that we have
-\begin{equation*}\archiveformula{\int \Psi^{*} \hat{\mathbf{s}} \Psi . \operatorname{curl} \delta \mathbf{A} d V = \int \delta \mathbf{A}. \operatorname{curl} (\Psi^{*} \hat{\mathbf{s}} \Psi) d V.}\end{equation*}
-
+\begin{equation*}\archiveformula{\int(\nabla\times\delta\mathbf A)\cdot(\Psi^\dagger\hat{\mathbf s}\Psi)\,\mathrm dV=\int\delta\mathbf A\cdot\nabla\times(\Psi^\dagger\hat{\mathbf s}\Psi)\,\mathrm dV.}\end{equation*}
 The final result is
-\begin{equation*}\archiveformula{\begin{array}{r l} \delta \tilde{H} = & - \frac{i e \hbar}{2 m c} \int \delta \mathbf{A}. (\Psi \nabla \Psi^{*} - \Psi^{*} \nabla \Psi) d V + \frac{e^{2}}{m c^{2}} \int \mathbf{A}. \delta \mathbf{A} \Psi \Psi^{*} d V - \\ & - (\mu / s) \int \delta \mathbf{A}. \operatorname{curl} (\Psi^{*} \mathbb{S} \Psi) d V. \end{array}}\end{equation*}
+\begin{equation*}\archiveformula{\begin{aligned} \delta\overline H={}&-\frac{ie\hbar}{2mc}\int\delta\mathbf A\cdot[(\nabla\Psi^\dagger)\Psi-\Psi^\dagger\nabla\Psi]\,\mathrm dV\\ &+\frac{e^2}{mc^2}\int\mathbf A\cdot\delta\mathbf A\,\Psi^\dagger\Psi\,\mathrm dV\\ &-\frac{\mu}{s}\int\delta\mathbf A\cdot\nabla\times(\Psi^\dagger\hat{\mathbf s}\Psi)\,\mathrm dV. \end{aligned}}\end{equation*}
 
 Comparing this expression with \eqref{eq:115.1}, we find the following expression for the current density:
-\begin{equation*}\archiveformula{\mathbf{j} = \frac{i e \hbar}{2 m} [ (\nabla \Psi^{*}) \Psi - \Psi^{*} \nabla \Psi ] - \frac{e^{2}}{m c} \mathbf{A} \Psi^{*} \Psi + (\mu / s) c \operatorname{curl} (\Psi^{*} \hat{\mathbf{s}} \Psi).}\tag{115.4}\label{eq:115.4}\end{equation*}
-
+\begin{equation*}\archiveformula{\begin{aligned} \mathbf j={}&\frac{ie\hbar}{2m}[(\nabla\Psi^\dagger)\Psi-\Psi^\dagger\nabla\Psi]-\frac{e^2}{mc}\mathbf A\,\Psi^\dagger\Psi\\ &+\frac{\mu c}{s}\nabla\times(\Psi^\dagger\hat{\mathbf s}\Psi). \end{aligned}}\tag{115.4}\label{eq:115.4}\end{equation*}
 We emphasize that, though this expression contains the vector potential explicitly, it is nevertheless one-valued, as it should be. This is easily seen by direct calculation, recalling that the transformation \eqref{eq:111.8} of the vector potential must be accompanied by the transformation \eqref{eq:111.9} of the wave function.
 
 It is also easy to verify that the current \eqref{eq:115.4} and the charge density \(\rho = e|\Psi|^{2}\) satisfy, as they should, the continuity equation
 \begin{equation*}\archiveformula{\partial \rho / \partial t + \operatorname{div} \mathbf{j} = 0.}\end{equation*}
 
 The last term in \eqref{eq:115.4} gives the contribution of the magnetic moment of the particle to the current density. It is c curl m, where
-\begin{equation*}\archiveformula{\mathbf{m} = (\mu / s) \Psi^{*} \hat{\mathbf{s}} \Psi = \Psi^{*} \hat{\mu} \Psi}\tag{115.5}\label{eq:115.5}\end{equation*}
+\begin{equation*}\archiveformula{\mathbf m=\frac{\mu}{s}\Psi^\dagger\hat{\mathbf s}\Psi=\Psi^\dagger\hat{\boldsymbol\mu}\Psi}\tag{115.5}\label{eq:115.5}\end{equation*}
 is the spatial density of the magnetic moment.
 
-The expression \eqref{eq:115.4} is the mean value of the current. It may be regarded as a diagonal matrix element of the current density operator \(\hat{\mathbf{j}}\). This operator is most simply written in the second quantization form, with \(\Psi^+\) and \(\Psi^{*}\) replaced by operators \(\Psi\) and \(\Psi^{+}\) (and, according to the general rule, with \(\Psi^{+}\) on the left of \(\Psi\) in each term). The non-diagonal matrix elements of this operator can be determined also:
-\begin{equation*}\archiveformula{\begin{array}{r l} \mathbf{j}_{n m} & = \frac{i e \hbar}{2 m} [ (\nabla \Psi_{n}^{*}) \Psi_{m} - \Psi_{n}^{*} \nabla \Psi_{m} ] - \frac{e^{2}}{m c} \mathbf{A} \Psi_{n}^{*} \Psi_{m} + \\ & \quad + (\mu / s) c \operatorname{curl} (\Psi_{n}^{*} \mathfrak{g} \Psi_{m}). \end{array}}\tag{115.6}\label{eq:115.6}\end{equation*}
+The expression \eqref{eq:115.4} is the mean value of the current. It may be regarded as a diagonal matrix element of the current density operator \(\hat{\mathbf{j}}\). This operator is most simply written in the second quantization form, with \(\Psi\) and \(\Psi^\dagger\) replaced by the annihilation and creation fields \(\hat\Psi\) and \(\hat\Psi^\dagger\), with the creation field on the left in each term. The non-diagonal matrix elements of this operator can be determined also:
+\begin{equation*}\archiveformula{\begin{aligned} \mathbf j_{nm}={}&\frac{ie\hbar}{2m}[(\nabla\Psi_n^\dagger)\Psi_m-\Psi_n^\dagger\nabla\Psi_m]-\frac{e^2}{mc}\mathbf A\,\Psi_n^\dagger\Psi_m\\ &+\frac{\mu c}{s}\nabla\times(\Psi_n^\dagger\hat{\mathbf s}\Psi_m). \end{aligned}}\tag{115.6}\label{eq:115.6}\end{equation*}

@@ -5,32 +5,31 @@ Let us consider some physical quantity f which characterizes the state of a quan
 
 The values which a given physical quantity can take are called in quantum mechanics its eigenvalues, and the set of these is referred to as the spectrum of eigenvalues of the given quantity. In classical mechanics, generally speaking, quantities run through a continuous series of values. In quantum mechanics also there are physical quantities (for instance, the coordinates) whose eigenvalues occupy a continuous range; in such cases we speak of a continuous spectrum of eigenvalues. As well as such quantities, however, there exist in quantum mechanics others whose eigenvalues form some discrete set; in such cases we speak of a discrete spectrum.
 
-We shall suppose for simplicity that the quantity \(f\) considered here has a discrete spectrum; the case of a continuous spectrum will be discussed in \hyperref[sec:5]{\S~5}. The eigenvalues of the quantity \(f\) are denoted by \(f_n\), where the suffix \(n\) takes the value 0, 1, 2, 3,... We also denote the wave function of the system, in the state where the quantity \(f\) has the value \(f_n\), by \(\Psi_n\). The wave functions \(\Psi_n\) are called the eigenfunctions of the given physical quantity \(f\). Each of these functions is supposed normalized, so that
+We shall suppose for simplicity that the quantity \(f\) considered here has a discrete spectrum; the case of a continuous spectrum will be discussed in \hyperref[sec:5]{\S~5}. The eigenvalues of the quantity \(f\) are denoted by \(f_n\), where the suffix \(n\) takes the value 0, 1, 2, 3,... We also denote the wave function of the system, in the state where the quantity \(f\) has the value \(f_n\), by \(\Psi_n\). The wave functions \(\Psi_n\) are called the eigenfunctions of the given physical quantity \(f\). For now suppose the eigenvalues are nondegenerate and the eigenfunctions form a complete basis. Each eigenfunction is normalized, so that
 \begin{equation*}\archiveformula{\int | \Psi_{n} |^{2} d q = 1.}\tag{3.1}\label{eq:3.1}\end{equation*}
 
 If the system is in some arbitrary state with wave function \(\Psi\), a measurement of the quantity \(f\) carried out on it will give as a result one of the eigenvalues \(f_{n}\). In accordance with the principle of superposition, we can assert that the wave function \(\Psi\) must be a linear combination of those eigenfunctions \(\Psi_{n}\) which correspond to the values \(f_{n}\) that can be obtained, with probability different from zero, when a measurement is made on the system and it is in the state considered. Hence, in the general case of an arbitrary state, the function \(\Psi\) can be represented in the form of a series
-\begin{equation*}\archiveformula{\Psi = \Sigma a_{n} \Psi_{n},}\tag{3.2}\label{eq:3.2}\end{equation*}
+\begin{equation*}\archiveformula{\Psi=\sum_n a_n\Psi_n,}\tag{3.2}\label{eq:3.2}\end{equation*}
 where the summation extends over all n, and the \(a_{n}\) are some constant coefficients.
 
 Thus we reach the conclusion that any wave function can be, as we say, expanded in terms of the eigenfunctions of any physical quantity. A set of functions in terms of which such an expansion can be made is called a complete (or closed) set.
 
 The expansion \eqref{eq:3.2} makes it possible to determine the probability of
 % Source PDF p. 23
-finding (i.e. the probability of getting the corresponding result on measurement), in a system in a state with wave function \(\Psi\), any given value \(f_n\) of the quantity \(f\). For, according to what was said in the previous section, these probabilities must be determined by some expressions bilinear in \(\Psi\) and \(\Psi^{\bullet}\), and therefore must be bilinear in \(a_n\) and \(a_n^{\bullet}\). Furthermore, these expressions must, of course, be positive. Finally, the probability of the value \(f_n\) must become unity if the system is in a state with wave function \(\Psi = \Psi^n\), and must become zero if there is no term containing \(\Psi_n\) in the expansion \eqref{eq:3.2} of the wave function \(\Psi\). The only essentially positive quantity satisfying these conditions is the square of the modulus of the coefficient \(a_n\). Thus we reach the result that the squared modulus \(|a_n|^2\) of each coefficient in the expansion \eqref{eq:3.2} determines the probability of the corresponding value \(f_n\) of the quantity \(f\) in the state with wave function \(\Psi\). The sum of the probabilities of all possible values \(f_n\) must be equal to unity; in other words, the relation
+finding the value \(f_n\) by measurement. The probability is a nonnegative quadratic form in the amplitudes by \eqref{eq:2.1}. It vanishes on every state with \(a_n=0\). Positivity then excludes all cross terms with the subspace \(a_n=0\), and the probability is unity for \(\Psi=\Psi_n\). It therefore equals \(|a_n|^2\). For a degenerate value, sum the probabilities over an orthonormal basis of its eigenspace. Normalization requires
 \begin{equation*}\archiveformula{\sum_{n} | a_{n} |^{2} = 1}\tag{3.3}\label{eq:3.3}\end{equation*}
 must hold.
 
-If the function \(\Psi\) were not normalized, then the relation \eqref{eq:3.3} would not hold either. The sum \(\Sigma |a_n|^2\) would then be given by some expression bilinear in \(\Psi'\) and \(\Psi^*\), and becoming unity when \(\Psi\) was normalized. Only the integral \(\int \Psi^*\mathrm{d}q\) is such an expression. Thus the equation
+For an unnormalized nonzero wave function we apply \eqref{eq:3.3} to \(\Psi/\sqrt{\int |\Psi|^2dq}\). Thus the expansion obeys
 \begin{equation*}\archiveformula{\sum_{n} a_{n} a_{n}^{*} = \int \Psi \Psi^{*} \mathrm{d} q}\tag{3.4}\label{eq:3.4}\end{equation*}
 must hold.
 
-On the other hand, multiplying by \(\Psi\) the expansion \(\Psi^{*} = \Sigma a_{n}^{*}\Psi_{n}^{*}\) of the function \(\Psi^{*}\) (the complex conjugate of \(\Psi\) ), and integrating, we obtain
+On the other hand, multiplying by \(\Psi\) the expansion \(\Psi^*=\sum_n a_n^*\Psi_n^*\) of the function \(\Psi^{*}\) (the complex conjugate of \(\Psi\) ), and integrating, we obtain
 \begin{equation*}\archiveformula{\int \Psi \Psi^{*} \mathrm{d} q = \sum_{n} a_{n}^{*} \int \Psi_{n}^{*} \Psi \mathrm{d} q.}\end{equation*}
-
 Comparing this with \eqref{eq:3.4}, we have
 \begin{equation*}\archiveformula{\sum_{n} a_{n} a_{n}^{*} = \sum_{n} a_{n}^{*} \int \Psi_{n}^{*} \Psi d q,}\end{equation*}
-from which we derive the following formula determining the coefficients \(a_{n}\) in the expansion of the function \(\Psi\) in terms of the eigenfunctions \(\Psi_{n}\):
-\begin{equation*}\archiveformula{a_{n} = \int \Psi^{*} \Psi_{n}^{*} \mathrm{d} q.}\tag{3.5}\label{eq:3.5}\end{equation*}
+This identity holds for all choices of coefficients. Polarizing the norm identity \eqref{eq:3.4} gives the corresponding inner-product identity, and hence the following formula for the coefficients \(a_{n}\) in the expansion of the function \(\Psi\) in terms of the eigenfunctions \(\Psi_{n}\):
+\begin{equation*}\archiveformula{a_n=\int\Psi_n^*\Psi \mathrm{d} q.}\tag{3.5}\label{eq:3.5}\end{equation*}
 
 If we substitute here from \eqref{eq:3.2}, we obtain
 \begin{equation*}\archiveformula{a_{n} = \sum_{m} a_{m} \int \Psi_{m} \Psi_{n}^{*} d q,}\end{equation*}
@@ -39,82 +38,68 @@ from which it is evident that the eigenfunctions must satisfy the conditions
 % Source PDF p. 24
 where \(\delta_{nm} = 1\) for \(n = m\) and \(\delta_{nm} = 0\) for \(n \neq m\). The fact that the integrals of the products \(\Psi_m \Psi_n^*\) with \(m \neq n\) vanish is called the orthogonality of the functions \(\Psi_n\). Thus the set of eigenfunctions \(\Psi_n\) forms a complete set of normalized and orthogonal (or, for brevity, orthonormal) functions.
 
-We shall now introduce the concept of the mean value f of the quantity f in the given state. In accordance with the usual definition of mean values, we define f as the sum of all the eigenvalues \(f_{n}\) of the given quantity, each multiplied by the corresponding probability \(|a_{n}|^{2}\). Thus
-\begin{equation*}\archiveformula{\tilde{f} = \sum_{n} f_{n} | a_{n} |^{2}.}\tag{3.7}\label{eq:3.7}\end{equation*}
+We shall now introduce the concept of the mean value \(\overline f\) of the quantity \(f\) in the given state. In accordance with the usual definition of mean values, we define \(\overline f\) as the sum of all the eigenvalues \(f_{n}\) of the given quantity, each multiplied by the corresponding probability \(|a_{n}|^{2}\). Thus
+\begin{equation*}\archiveformula{\overline f=\sum_n f_n | a_{n} |^{2}.}\tag{3.7}\label{eq:3.7}\end{equation*}
 
-We shall write \(f\) in the form of an expression which does not contain the coefficients \(a_n\) in the expansion of the function \(\Psi\), but this function itself. Since the products \(a_n, a_n^*\) appear in \eqref{eq:3.7}, it is clear that the required expression must be bilinear in \(\Psi\) and \(\Psi^*\). We introduce a mathematical operator, which we denote\footnote{By convention, we shall always denote operators by letters with circumflexes.} by \(f\) and define as follows. Let \((f\Psi)\) denote the result of the operator \(f\) acting on the function \(\Psi\). We define \(f\) in such a way that the integral of the product of \((f\Psi)\) and the complex conjugate function \(\Psi^*\) is equal to the mean value \(f\):
-\begin{equation*}\archiveformula{f = \int \Psi^{*} (f \Psi) d q.}\tag{3.8}\label{eq:3.8}\end{equation*}
+We shall write \(\overline f\) in the form of an expression which does not contain the coefficients \(a_n\) in the expansion of the function \(\Psi\), but this function itself. Since the products \(a_n, a_n^*\) appear in \eqref{eq:3.7}, it is clear that the required expression must be bilinear in \(\Psi\) and \(\Psi^*\). We introduce a mathematical operator, which we denote\footnote{By convention, we shall always denote operators by letters with circumflexes.} by \(\hat f\) and define as follows. Let \((\hat f\Psi)\) denote the result of the operator \(\hat f\) acting on the function \(\Psi\). We define \(\hat f\) in such a way that the integral of the product of \((\hat f\Psi)\) and the complex conjugate function \(\Psi^*\) is equal to the mean value \(\overline f\):
+\begin{equation*}\archiveformula{\overline f=\int\Psi^*(\hat f\Psi) d q.}\tag{3.8}\label{eq:3.8}\end{equation*}
 
-It is easily seen that, in the general case, the operator \(f\) is a linear integral operator. For, using the expression \eqref{eq:3.5} for \(a_{n}\), we can rewrite the definition \eqref{eq:3.7} of the mean value in the form
-\begin{equation*}\archiveformula{\tilde{f} = \sum_{n} f_{n} a_{n} a_{n}^{*} = \int \Psi^{*} (\sum_{n} a_{n} f_{n} \Psi_{n}) d q.}\end{equation*}
-
-Comparing this with \eqref{eq:3.8}, we see that the result of the operator \(f\) acting on the function \(\Psi\) has the form
-\begin{equation*}\archiveformula{(f \Psi) = \sum_{n} a_{n} f_{n} \Psi_{n}.}\tag{3.9}\label{eq:3.9}\end{equation*}
-
-If we substitute here the expression \eqref{eq:3.5} for \(a_{n}\), we find that \(f\) is an integral operator of the form
-\begin{equation*}\archiveformula{(f \Psi) = \int K (q, q^{\prime}) \Psi (q^{\prime}) d q^{\prime},}\tag{3.10}\label{eq:3.10}\end{equation*}
+It is easily seen that, in the general case, the operator \(\hat f\) can be represented as a linear integral operator\footnote{Linearity means \(\hat f(\Psi_1+\Psi_2)=\hat f\Psi_1+\hat f\Psi_2\) and \(\hat f(a\Psi)=a\hat f\Psi\) for vectors in the domain and scalars \(a\).} with a possibly distributional kernel. For, using the expression \eqref{eq:3.5} for \(a_{n}\), we can rewrite the definition \eqref{eq:3.7} of the mean value in the form
+\begin{equation*}\archiveformula{\overline f=\sum_n f_n a_{n} a_{n}^{*} = \int \Psi^{*} (\sum_{n} a_{n} f_{n} \Psi_{n}) d q.}\end{equation*}
+Comparing this with \eqref{eq:3.8}, we see that the result of the operator \(\hat f\) acting on the function \(\Psi\) has the form
+\begin{equation*}\archiveformula{(\hat f\Psi) = \sum_{n} a_{n} f_{n} \Psi_{n}.}\tag{3.9}\label{eq:3.9}\end{equation*}
+If we substitute here the expression \eqref{eq:3.5} for \(a_{n}\), we find that \(\hat f\) is represented by an integral operator of the form
+\begin{equation*}\archiveformula{(\hat f\Psi) = \int K (q, q^{\prime}) \Psi (q^{\prime}) d q^{\prime},}\tag{3.10}\label{eq:3.10}\end{equation*}
 where the function \(K(q, q')\) (called the kernel of the operator) is
 \begin{equation*}\archiveformula{K (q, q^{\prime}) = \sum_{n} f_{n} \Psi_{n}^{*} (q^{\prime}) \Psi_{n} (q).}\tag{3.11}\label{eq:3.11}\end{equation*}
 
 Thus, for every physical quantity in quantum mechanics, there is a definite corresponding linear operator.
 
 It is seen from \eqref{eq:3.9} that, if the function \(\Psi\) is one of the eigenfunctions \(\Psi_{n}\)
-
-\archivenote{\(\dagger\) An operator is said to be linear if it has the properties}
-
-\archivenote{\(f(\Psi_{1} + \Psi_{2}) = f\Psi_{1} + f\Psi_{2}\) and \(f(a\Psi) = a\hat{f}\Psi\)}
-\archivenote{where \(\Psi_{1}\) and \(\Psi_{2}\) are arbitrary functions and a is an arbitrary constant.}
-
+% The definition of linearity is attached at its first use.
+% Both defining identities are attached to the linearity footnote.
+% Domain and scalar qualifications are in the linearity footnote.
 % Source PDF p. 25
-(so that all the \(a_{n}\) except one are zero), then, when the operator \(f\) acts on it, this function is simply multiplied by the corresponding eigenvalue \(f_{n}\):
+(so that all the \(a_{n}\) except one are zero), then, when the operator \(\hat f\) acts on it, this function is simply multiplied by the corresponding eigenvalue \(f_{n}\):
 \begin{equation*}\archiveformula{\hat{f} \Psi_{n} = f_{n} \Psi_{n}.}\tag{3.12}\label{eq:3.12}\end{equation*}
-
-(In what follows we shall always omit the parentheses in the expression \((f^{\Psi})\), where this cannot cause any misunderstanding; the operator is taken to act on the expression which follows it.) Thus we can say that the eigenfunctions of the given physical quantity \(f\) are the solutions of the equation
+(In what follows we shall always omit the parentheses in the expression \((\hat f\Psi)\), where this cannot cause any misunderstanding; the operator is taken to act on the expression which follows it.) Thus we can say that the eigenfunctions of the given physical quantity \(f\) are the solutions of the equation
 \begin{equation*}\archiveformula{\hat{f} \Psi = f \Psi ,}\end{equation*}
-where \(f\) is a constant, and the eigenvalues are the values of this constant for which the above equation has solutions satisfying the required conditions. As we shall see below, the form of the operators for various physical quantities can be determined from direct physical considerations, and then the above property of the operators enables us to find the eigenfunctions and eigenvalues by solving the equations \(f^{\mathrm{Y}} = f^{\mathrm{Y}}\).
+where \(f\) is a constant, and the eigenvalues are the values of this constant for which the above equation has solutions satisfying the required conditions. As we shall see below, the form of the operators for various physical quantities can be determined from direct physical considerations, and then the above property of the operators enables us to find the eigenfunctions and eigenvalues by solving the equations \(\hat f\Psi=f\Psi\).
 
 Both the eigenvalues of a real physical quantity and its mean value in every state are real. This imposes a restriction on the corresponding operators. Equating the expression \eqref{eq:3.8} to its complex conjugate, we obtain the relation
-\begin{equation*}\archiveformula{\int \Psi^{*} (\hat{f} \Psi) \mathrm{d} q = \int \Psi (f^{*} \Psi^{*}) \mathrm{d} q,}\tag{3.13}\label{eq:3.13}\end{equation*}
-where \(f^*\) denotes the operator which is the complex conjugate of \(f\).† This relation does not hold in general for an arbitrary linear operator, so that it is a restriction on the form of the operator \(f\). For an arbitrary operator \(f\) we can find what is called the transposed operator \(f\), defined in such a way that
-\begin{equation*}\archiveformula{\int \Phi (\hat{f} \Psi) \mathrm{d} q = \int \Psi (\tilde{f} \Phi) \mathrm{d} q,}\tag{3.14}\label{eq:3.14}\end{equation*}
-where \(\Psi\) and \(\Phi\) are two different functions. If we take, as the function \(\Phi\), the function \(\Psi^{*}\) which is the complex conjugate of \(\Psi\), then a comparison with \eqref{eq:3.13} shows that we must have
-\begin{equation*}\archiveformula{\vec{f} = \vec{f}^{*}.}\tag{3.15}\label{eq:3.15}\end{equation*}
+\begin{equation*}\archiveformula{\int \Psi^{*} (\hat{f} \Psi) \mathrm{d} q = \int \Psi(\hat f^*\Psi^*) \mathrm{d} q,}\tag{3.13}\label{eq:3.13}\end{equation*}
+where \(\hat f^*\) denotes the complex-conjugate operator.\footnote{If \(\hat f\psi=\phi\), then \(\hat f^*\psi^*=\phi^*\) defines the complex-conjugate operator in this representation.} This relation does not hold in general for an arbitrary linear operator, so that it is a restriction on the form of the operator \(\hat f\). For an operator \(\hat f\) we can find what is called the transposed operator \(\widetilde{\hat f}\), defined in such a way that
+\begin{equation*}\archiveformula{\int \Phi (\hat{f} \Psi) \mathrm{d} q = \int \Psi (\widetilde{\hat f}\Phi) \mathrm{d} q,}\tag{3.14}\label{eq:3.14}\end{equation*}
+where \(\Psi\) and \(\Phi\) are two different functions. If we take, as the function \(\Phi\), the function \(\Psi^{*}\) which is the complex conjugate of \(\Psi\), then a comparison with \eqref{eq:3.13} and polarization of the resulting quadratic form shows that
+\begin{equation*}\archiveformula{\widetilde{\hat f}=\hat f^*.}\tag{3.15}\label{eq:3.15}\end{equation*}
+This is formal Hermiticity.\footnote{For the operator in \eqref{eq:3.10}, the Hermitian condition is \(K(q,q^\prime)=K^*(q^\prime,q)\).} On a specified Hilbert-space domain it states symmetry. An observable represented by an unbounded operator requires a self-adjoint realization, including its domain.
 
-Operators satisfying this condition are said to be Hermitian. † Thus the operators corresponding, in the mathematical formalism of quantum mechanics, to real physical quantities must be Hermitian.
-
-We can formally consider complex physical quantities also, i.e. those whose eigenvalues are complex. Let \(f\) be such a quantity. Then we can introduce its complex conjugate quantity \(f^*\), whose eigenvalues are the complex conjugates of those of \(f\). We denote by \(f^+\) the operator corresponding to the quantity \(f^*\). It is called the Hermitian conjugate of the operator \(f\) and,
-
-\archivenote{† By definition, if for the operator \(f\) we have \(f\psi = \phi\), then the complex conjugate operator \(f^{*}\) is that for which we have \(f^{*}\psi^{*} = \phi^{*}\)}
-
-\archivenote{\(\dagger\) For a linear integral operator of the form \eqref{eq:3.10}, the Hermitian condition means that the kernel of the operator must be such that \(K(q, q') = K^{*}(q', q)\).}
-
+For a complex operator \(\hat f\), its adjoint \(\hat f^+\) has matrix elements obtained by conjugating and transposing those of \(\hat f\). In particular, for an operator diagonal in an orthonormal basis its adjoint has complex-conjugate eigenvalues. In the same state \(\Psi\), the expectation of the adjoint is
+% Complex conjugation is explained at equation (3.13).
+% Hermitian kernel condition attached to the text.
 % Source PDF p. 26
-in general, will be different from the definition of the operator \(f^{*}\): the mean value of the quantity \(f^{*}\) in a state \(\Psi^{*}\) is
-\begin{equation*}\archiveformula{\overline{{f^{*}}} = \int \Psi^{*} \hat{f} + \Psi^{\cdot} d q.}\end{equation*}
-
+% The adjoint expectation continues the paragraph above.
+\begin{equation*}\archiveformula{\left\langle\hat f^+\right\rangle_\Psi=\int\Psi^*(\hat f^+\Psi)\,dq.}\end{equation*}
 We also have
-\begin{equation*}\archiveformula{\begin{array}{r l} (\overline{{f}})^{*} & = [ \int \Psi^{*} f \Psi^{*} d q ]^{*} \\ & = \int \Psi f^{*} \Psi^{*} d q \\ & = \int \Psi^{*} \widetilde {f}^{*} \Psi^{*} d q. \end{array}}\end{equation*}
-
+\begin{equation*}\archiveformula{(\overline f)^*=\left[\int\Psi^*(\hat f\Psi)\,dq\right]^*=\int\Psi(\hat f^*\Psi^*)\,dq=\int\Psi^*((\widetilde{\hat f})^*\Psi)\,dq.}\end{equation*}
 Equating these two expressions gives
-\begin{equation*}\archiveformula{\hat{f}^{+} = \tilde{\hat{f}}^{*},}\tag{3.16}\label{eq:3.16}\end{equation*}
-from which it is clear that \(f^{+}\) is in general not the same as \(f^{*}\).
+\begin{equation*}\archiveformula{\hat{f}^{+} = (\widetilde{\hat f})^*,}\tag{3.16}\label{eq:3.16}\end{equation*}
+from which it is clear that \(\hat f^+\) generally differs from \(\hat f^*\).
 
-The condition (3 15) can now be written
-\begin{equation*}\archiveformula{\hat{f} = \hat{f}^{-},}\tag{3.17}\label{eq:3.17}\end{equation*}
+The condition \eqref{eq:3.15} can now be written
+\begin{equation*}\archiveformula{\hat{f} = \hat f^+,}\tag{3.17}\label{eq:3.17}\end{equation*}
 i.e. the operator of a real physical quantity is the same as its Hermitian conjugate (Hermitian operators are also called self-conjugate).
 
-We shall show how the orthogonality of the eigenfunctions of an Hermitian operator corresponding to different eigenvalues can be directly proved. Let \(f_{n}\) and \(f_{m}\) be two different eigenvalues of the real quantity \(f\), and \(\Psi_{n}^{*}, \Psi_{m}^{*}\) the corresponding eigenfunctions:
+We shall show how the orthogonality of the eigenfunctions of an Hermitian operator corresponding to different eigenvalues can be directly proved. Let \(f_{n}\) and \(f_{m}\) be two different eigenvalues of the real quantity \(f\), and \(\Psi_n,\Psi_m\) the corresponding eigenfunctions:
 \begin{equation*}\archiveformula{\hat{f} \Psi_{n} = f_{n} \Psi_{n}, \quad \hat{f} \Psi_{m} = f_{m} \Psi_{m}.}\end{equation*}
 
 Multiplying both sides of the first of these equations by \(\Psi_{m}^{*}\), and both sides of the complex conjugate of the second by \(\Psi_{n}\), and subtracting corresponding terms, we find
-\begin{equation*}\archiveformula{\Psi_{m}^{*} \hat{f} \Psi_{n} - \Psi_{n} \hat{f}^{*} \Psi_{m}^{*} = (f_{n} - f_{m}) \Psi_{n} \Psi_{m}^{*}.}\end{equation*}
-
-We integrate both sides of this equation over \(q\). Since \(f^* = \tilde{f}\), by \eqref{eq:3.14} the integral on the left-hand side of the equation is zero, so that we have
+\begin{equation*}\archiveformula{\Psi_{m}^{*} \hat{f} \Psi_{n} - \Psi_n(\hat f^*\Psi_m^*) = (f_{n} - f_{m}) \Psi_{n} \Psi_{m}^{*}.}\end{equation*}
+We integrate both sides of this equation over \(q\). Since \(\hat f^*=\widetilde{\hat f}\), by \eqref{eq:3.14} the integral on the left-hand side of the equation is zero, so that we have
 \begin{equation*}\archiveformula{(f_{n} - f_{m}) \int \Psi_{n} \Psi_{m}^{*} d q = 0,}\end{equation*}
 whence, since \(f_{n} \neq f_{m}\), we obtain the required orthogonality property of the functions \(\Psi_{n}\) and \(\Psi_{m}\).
 
 We have spoken here of only one physical quantity f, whereas, as we said at the beginning of this section, we should have spoken of a complete set of simultaneously measurable physical quantities. We should then have found that to each of these quantities f, g,... there corresponds its operator
-
 % Source PDF p. 27
 \(\hat{f}, \hat{g}, \ldots\). The eigenfunctions \(\Psi_{n}\) then correspond to states in which all the quantities concerned have definite values, i.e. they correspond to definite sets of eigenvalues \(f_{n}, g_{n}, \ldots\), and are simultaneous solutions of the system of equations
 \begin{equation*}\archiveformula{\hat{f} \Psi = f \Psi , \hat{g} \Psi = g \Psi , \dots .}\end{equation*}

@@ -7,19 +7,15 @@
 
 设间断面受到微弱扰动, 并且所有的量——间断面本身的点的坐标、流体的压强和速度——都是正比于 \(\mathrm{e}^{\mathrm{i}(kx - \omega t)}\) 的周期函数. 我们来研究速度为 \(\pmb{v}\) 的这一侧流体, 并用 \(v'\) 表示发生扰动后速度的微小变化. 根据方程 \eqref{eq:26.4} (其中 \(v_0 = v\) 为常量, \(\nu = 0\) ), 对扰动 \(v'\) 有以下方程组:
 \begin{equation*}\archiveformula{\operatorname{div} \boldsymbol{v}^{\prime} = 0, \quad \frac{\partial \boldsymbol{v}^{\prime}}{\partial t} + (\boldsymbol{v} \cdot \nabla) \boldsymbol{v}^{\prime} = - \frac{\nabla p^{\prime}}{\rho}.}\end{equation*}
-
 因为 \(\pmb{v}\) 指向 \(x\) 轴方向, 所以第二个方程可改写为
 \begin{equation*}\archiveformula{\frac{\partial \boldsymbol{v}^{\prime}}{\partial t} + v \frac{\partial \boldsymbol{v}^{\prime}}{\partial x} = - \frac{\nabla p^{\prime}}{\rho}.}\tag{29.1}\label{eq:29.1}\end{equation*}
-
-\archivenote{① 见: Куликовский А. Г. Прикл. мат. и мех. 1968, 32(1): 112 (Kulikovskii A. G. J. Appl. Math. Mech. 1968, 32(1): 100).}
-
+% 原注已归入引用处。
 % Source PDF p. 134
 如果在此方程两边取散度, 则根据第一个方程可知左边为零, 于是 \(p'\) 应当满足拉普拉斯方程
 \begin{equation*}\archiveformula{\Delta p^{\prime} = 0.}\tag{29.2}\label{eq:29.2}\end{equation*}
 
 设 \(\zeta = \zeta(x, t)\) 是发生扰动后间断面上的点沿 \(z\) 轴的位移. 导数 \(\partial \zeta / \partial t\) 是间断面坐标 \(\zeta\) 在坐标 \(x\) 给定时的变化率. 因为流体速度在间断面法向的分量等于间断面本身的移动速度, 所以在所需近似下有
 \begin{equation*}\archiveformula{\frac{\partial \zeta}{\partial t} = v_{z}^{\prime} - v \frac{\partial \zeta}{\partial x}}\tag{29.3}\label{eq:29.3}\end{equation*}
-
 (对于 \(v_{z}^{\prime}\) ，当然应当取它在间断面本身上的值).
 
 我们寻求形如
@@ -28,19 +24,15 @@
 \begin{equation*}\archiveformula{\frac{\mathrm{d}^{2} f}{\mathrm{d} z^{2}} - k^{2} f = 0,}\end{equation*}
 所以 \(f = \mathrm{const} \cdot \mathrm{e}^{\pm kz}\). 在间断面的两侧中, 设所研究的这一侧 (侧 1) 对应 \(z\) 的正值, 于是我们应取 \(f = \mathrm{const} \cdot \mathrm{e}^{-kz}\), 所以
 \begin{equation*}\archiveformula{p^{\prime} = \mathrm{const} \cdot \mathrm{e}^{\mathrm{i} (k x - \omega t)} \mathrm{e}^{- k z}.}\tag{29.4}\label{eq:29.4}\end{equation*}
-
 把这个表达式代入方程 \eqref{eq:29.1} 的 \(z\) 分量方程, 求出\footnote{虽然 \(kv = \omega\) 的情形在原则上是可能的, 但我们对此不感兴趣, 因为不稳定性只可能源自复频率 \(\omega\), 而不可能源自实频率.}
 \begin{equation*}\archiveformula{v_{z}^{\prime} = \frac{k p_{1}^{\prime}}{\mathrm{i} \rho_{1} (k v - \omega)}.}\tag{29.5}\label{eq:29.5}\end{equation*}
 
 我们用同样的形式寻求位移 \(\zeta\) ，它也正比于同一个指数因子 \(\mathrm{e}^{\mathrm{i}(kx - \omega t)}\) ，于是从 \eqref{eq:29.3} 得到
 \begin{equation*}\archiveformula{v_{z}^{\prime} = \mathrm{i} \zeta (k v - \omega).}\end{equation*}
-
 这与 \eqref{eq:29.5} 一起给出
 \begin{equation*}\archiveformula{p_{1}^{\prime} = - \zeta \frac{\rho_{1} (k v - \omega)^{2}}{k}.}\tag{29.6}\label{eq:29.6}\end{equation*}
-
 用这样的公式也可以表示间断面另一侧的压强 \(p_2'\) ，只不过现在应取 \(v = 0\) ，此外还应改变符号（因为在这个区域中 \(z < 0\) ，所有的量应正比于 \(\mathrm{e}^{kz}\) 而非 \(\mathrm{e}^{-kz}\) ）。因此，
 \begin{equation*}\archiveformula{p_{2}^{\prime} = \zeta \frac{\rho_{2} \omega^{2}}{k}.}\tag{29.7}\label{eq:29.7}\end{equation*}
-
 % Source PDF p. 135
 我们之所以在这里写出不同的密度 \(\rho_{1}\) 和 \(\rho_{2}\), 是为了把分界面两边是互不混合的两种不同流体的情形也包括在内.
 
@@ -49,6 +41,6 @@
 由此求出待求的 \(\omega\) 与 k 之间的关系:
 \begin{equation*}\archiveformula{\omega = k v \frac{\rho_{1} \pm \mathrm{i} \sqrt{\rho_{1} \rho_{2}}}{\rho_{1} + \rho_{2}}.}\tag{29.8}\label{eq:29.8}\end{equation*}
 
-我们看到, \(\omega\) 是复数, 并且总是存在虚部为正的 \(\omega\). 因此, 切向间断面即使对无限小扰动也是不稳定的①. 在这种形式下, 这个结论对于黏性任意小的流体同样成立. 这时, 区别对流不稳定性与绝对不稳定性是没有意义的, 因为当 \(k\) 增加时, \(\omega\) 的虚部无限增加, 而这导致扰动的放大系数在其移动过程中能够变为无穷大.
+我们看到, \(\omega\) 是复数, 并且总是存在虚部为正的 \(\omega\). 因此, 切向间断面即使对无限小扰动也是不稳定的\footnote{如果 (在 \(xy\) 平面上) 波矢 \(\pmb{k}\) 的方向与 \(\pmb{v}\) 的方向不一致, 它们之间的夹角为 \(\varphi\), 则在 \eqref{eq:29.8} 中应把 \(\pmb{v}\) 替换为 \(v \cos \varphi\). 其原因明显在于, 在原始的线性化欧拉方程中, 未受扰动的速度仅出现于组合 \((\pmb{v} \cdot \nabla)\) 中. 显然, 这样的扰动也是不稳定的.}. 在这种形式下, 这个结论对于黏性任意小的流体同样成立. 这时, 区别对流不稳定性与绝对不稳定性是没有意义的, 因为当 \(k\) 增加时, \(\omega\) 的虚部无限增加, 而这导致扰动的放大系数在其移动过程中能够变为无穷大.
 
-在考虑有限的黏性时, 切向间断面会丧失其不连续性, 速度会在有限厚度的一层流体中从一个值变为另一个值. 这种流动的稳定性问题, 在数学上完全类似于层流边界层中速度剖面具有拐点时的流动稳定性问题 (\hyperref[sec:41]{\S~41}). 实验结果和数值计算表明, 不稳定性在这种情况下很快就会出现, 甚至总是会出现②.
+在考虑有限的黏性时, 切向间断面会丧失其不连续性, 速度会在有限厚度的一层流体中从一个值变为另一个值. 这种流动的稳定性问题, 在数学上完全类似于层流边界层中速度剖面具有拐点时的流动稳定性问题 (\hyperref[sec:41]{\S~41}). 实验结果和数值计算表明, 不稳定性在这种情况下很快就会出现, 甚至总是会出现\footnote{设平面流动中的速度在 \(\pm v_0\) 之间变化，并且速度剖面满足诸如 \(v = v_0 \tanh(z/h)\) 的某种规律，则关于这种流动的稳定性已有一些数值计算（这时 \(Re = v_0 h / \nu\) 起雷诺数的作用）。在平面 \(k, Re\) 上，中性曲线通过坐标原点，所以对于每一个 \(Re\) 值都存在 \(k\) 值的一个区间（随 \(Re\) 的增加而增大），流动在这个区间上是不稳定的。}.

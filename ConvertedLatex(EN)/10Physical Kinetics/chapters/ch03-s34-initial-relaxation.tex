@@ -7,83 +7,74 @@ We shall also suppose that the initial perturbation is small: the initial electr
 \begin{equation*}\archiveformula{f (0, \mathbf{r}, \mathbf{p}) = f_{0} (p) + g (\mathbf{r}, \mathbf{p}),}\tag{34.1}\label{eq:34.1}\end{equation*}
 where \(f_{0}(p)\) is the equilibrium (Maxwellian) distribution, and \(g \ll f_{0}\). The perturbation remains small at subsequent instants, of course, so that the equations may be linearized; we shall seek the distribution function in the form
 \begin{equation*}\archiveformula{f (t, \mathbf{r}, \mathbf{p}) = f_{0} (p) + \delta f (t, \mathbf{r}, \mathbf{p}).}\tag{34.2}\label{eq:34.2}\end{equation*}
-
 For the small correction \(\delta f\) and the potential \(\varphi(t,r)\) of the self-consistent field (a quantity of the same order of smallness) we find a set of equations comprising the transport equation
 \begin{equation*}\archiveformula{\frac{\partial \delta f}{\partial t} + \mathbf{v} \cdot \frac{\partial \delta f}{\partial \mathbf{r}} + e \nabla \varphi \cdot \frac{\partial f_{0}}{\partial \mathbf{p}} = 0}\tag{34.3}\label{eq:34.3}\end{equation*}
 and Poisson's equation
 \begin{equation*}\archiveformula{\triangle \varphi = 4 \pi e \int \delta f d^{3} p}\tag{34.4}\label{eq:34.4}\end{equation*}
-
 (the equilibrium electron charge is compensated by the ion charge).
 
 Since these equations are linear and do not explicitly involve the coordinates, the required functions \(\delta f\) and \(\varphi\) may be expanded as Fourier integrals with respect to the coordinates, and equations may be written for each Fourier component separately. That is, it suffices to consider solutions having the form
 \begin{equation*}\archiveformula{\left. \begin{array}{c} \delta f (t, \mathbf{r}, \mathbf{p}) = f_{\mathbf{k}} (t, \mathbf{p}) e^{i \mathbf{k} \cdot \mathbf{r}}, \\ \varphi (t, \mathbf{r}) = \varphi_{\mathbf{k}} (t) e^{i \mathbf{k} \cdot \mathbf{r}}. \end{array} \right\}.}\tag{34.5}\label{eq:34.5}\end{equation*}
-
 For such solutions, equations \eqref{eq:34.3} and \eqref{eq:34.4} become
-\begin{equation*}\archiveformula{\partial f_{k} / \partial t + i k. v f_{k} + i e \varphi_{k} k \cdot \partial f_{0} / \partial p = 0,}\tag{34.6}\label{eq:34.6}\end{equation*}
+\begin{equation*}\archiveformula{\partial f_{k} / \partial t + i \mathbf k\cdot\mathbf v f_{k} + i e \varphi_{k} \mathbf k \cdot \partial f_{0} / \partial\mathbf p = 0,}\tag{34.6}\label{eq:34.6}\end{equation*}
 \begin{equation*}\archiveformula{k^{2} \varphi_{\mathrm{k}} = - 4 \pi e \int f_{\mathrm{k}} d^{3} p.}\tag{34.7}\label{eq:34.7}\end{equation*}
 
 To solve these equations, it is sufficient to use a one-sided Fourier transformation, the transform \(f_{\omega k}^{(+)}(\mathbf{p})\) of the function \(f_{k}(t,\mathbf{p})\) being defined as
-\begin{equation*}\archiveformula{f_{\omega \mathbf{k}}^{(+ l)} (\mathbf{p}) = \int_{0}^{\infty} e^{i \omega t} f_{\mathbf{k}} (t, \mathbf{p}) d t.}\tag{34.8}\label{eq:34.8}\end{equation*}
-
+\begin{equation*}\archiveformula{f_{\omega \mathbf{k}}^{(+)} (\mathbf{p}) = \int_{0}^{\infty} e^{i \omega t} f_{\mathbf{k}} (t, \mathbf{p}) d t.}\tag{34.8}\label{eq:34.8}\end{equation*}
 % Source PDF p. 148
 The inverse transformation is given by
 \begin{equation*}\archiveformula{f_{\mathbf{k}} (t, \mathbf{p}) = \int_{- \infty + i \sigma}^{\infty + i \sigma} e^{- i \omega t} f_{\omega \mathbf{k}}^{(+)} (\mathbf{p}) \frac{d \omega}{2 \pi},}\tag{34.9}\label{eq:34.9}\end{equation*}
-where the integral is taken along a straight line in the complex \(\omega\) -plane, parallel to and above the real axis ( \(\sigma > 0\) ), and also passing above all singularities of \(f_{\omega k}.\)
+where the integral is taken along a straight line in the complex \(\omega\) -plane, parallel to and above the real axis ( \(\sigma > 0\) ), and also passing above all singularities of \(f_{\omega k}.\)\footnote{The transformation \eqref{eq:34.8}, \eqref{eq:34.9} is just the familiar Laplace transformation \begin{equation*}\archiveformula{f_{p} = \int_{0}^{\infty} f (t) e^{- p t} d t, \quad f (t) = \frac{1}{2 \pi i} \int_{- i \infty + \sigma}^{i \infty + \sigma} f_{p} e^{p t} d p,}\end{equation*} in which \(p\) has been replaced by \(-i\omega\) and the contour of integration correspondingly changed in the expression giving the function \(f(t)\) in terms of its transform \(f_p\).}
 
 We multiply both sides of \eqref{eq:34.6} by \(e^{-net}\) and integrate with respect to t. Noting that
 \begin{equation*}\archiveformula{\begin{array}{r l} \int_{0}^{\infty} \frac{\partial f_{k}}{\partial t} e^{i \omega t} d t & = [ f_{k} e^{i \omega t} ]_{0}^{\infty} - i \omega \int_{0}^{\infty} f_{k} e^{i \omega t} d t \\ & = - g_{k} - i \omega f_{\omega k}^{(+)}, \end{array}}\end{equation*}
-where \(g_{k}(p)=f_{k}(0,p)\), and dividing both sides of the equation by \(i(\mathbf{k},\mathbf{v}-\omega)\), we find
-\begin{equation*}\archiveformula{f_{\omega \mathbf{k}}^{(+)} = \frac{1}{\mathrm{i} (\mathbf{k} , \mathbf{v} - \omega)} \left(g_{\mathbf{k}} - \mathrm{i} e \varphi_{\omega \mathbf{k}}^{(+)} \mathbf{k} \cdot \frac{\partial f_{0}}{\partial \mathbf{p}} \right].}\tag{34.10}\label{eq:34.10}\end{equation*}
-
+where \(g_{k}(p)=f_{k}(0,p)\), and dividing both sides of the equation by \(i(\mathbf{k}\cdot\mathbf{v}-\omega)\), we find
+\begin{equation*}\archiveformula{f_{\omega \mathbf{k}}^{(+)} = \frac{1}{\mathrm{i} (\mathbf{k}\cdot\mathbf{v} - \omega)} \left(g_{\mathbf{k}} - \mathrm{i} e \varphi_{\omega \mathbf{k}}^{(+)} \mathbf{k} \cdot \frac{\partial f_{0}}{\partial \mathbf{p}} \right).}\tag{34.10}\label{eq:34.10}\end{equation*}
 Similarly, from \eqref{eq:34.7}.
 
 \begin{equation*}\archiveformula{k^{2} \varphi_{\omega \mathbf{k}}^{(+)} = - 4 \pi e \int f_{\omega \mathbf{k}}^{(+)} (p) d^{3} p.}\tag{34.11}\label{eq:34.11}\end{equation*}
 
 Substitution of \(f_{\omega k}^{(+)}\) from \eqref{eq:34.10} in \eqref{eq:34.11} gives an equation for \(\varphi_{\omega k}^{(+)}\) alone, which yields the result
-\begin{equation*}\archiveformula{\varphi_{\omega \mathbf{k}}^{(+)} = - \frac{4 \pi e}{k^{2} \epsilon_{l} (\omega , k)} \int \frac{g_{\mathbf{k}} (\mathbf{p}) d^{3} p}{i (\mathbf{k} . \mathbf{v} - \omega)},}\tag{34.12}\label{eq:34.12}\end{equation*}
-with the longitudinal permittivity \(\epsilon_{\mathrm{f}}\) from \eqref{eq:29.9}. Again using the momentum component \(p_{x} = mv_{x}\) along \(\mathbf{k}\), as in \hyperref[sec:29]{\S~29}, we can rewrite this formula as
+\begin{equation*}\archiveformula{\varphi_{\omega \mathbf{k}}^{(+)} = - \frac{4 \pi e}{k^{2} \epsilon_{l} (\omega , k)} \int \frac{g_{\mathbf{k}} (\mathbf{p}) d^{3} p}{i (\mathbf{k}\cdot\mathbf{v} - \omega)},}\tag{34.12}\label{eq:34.12}\end{equation*}
+with the longitudinal permittivity \(\epsilon_{l}\) from \eqref{eq:29.9}. Again using the momentum component \(p_{x} = mv_{x}\) along \(\mathbf{k}\), as in \hyperref[sec:29]{\S~29}, we can rewrite this formula as
 \begin{equation*}\archiveformula{\varphi_{\omega k}^{(+)} = - \frac{4 \pi e}{k^{2} \epsilon_{l} (\omega , k)} \int_{- \infty}^{\infty} \frac{g_{k} (p_{x}) d p_{x}}{i (k v_{x} - \omega)},}\tag{34.13}\label{eq:34.13}\end{equation*}
 where
 \begin{equation*}\archiveformula{g_{k} (p_{x}) = \int g_{k} (\mathbf{p}) d p_{y} d p_{z}.}\end{equation*}
 
-†The transformation \eqref{eq:34.8}, \eqref{eq:34.9} is just the familiar Laplace transformation
-\begin{equation*}\archiveformula{f_{p} = \int_{\pi}^{\infty} f (t) e^{- r t} d t, \quad f (t) = \frac{1}{2 \pi i} \int_{- i \pi + \sigma}^{i \pi + \sigma} f_{p} e^{r t} d p,}\end{equation*}
-in which \(p\) has been replaced by \(-i\omega\) and the contour of integration correspondingly changed in the expression giving the function \(f(t)\) in terms of its transform \(f_p\).
+% Laplace transform note.
+% Laplace transform note.
+% Laplace transform note.
 
 % Source PDF p. 149
 In order to determine the time dependence of the potential by means of the inversion formula
-\begin{equation*}\archiveformula{\varphi_{\mathbf{k}} (t) = \frac{1}{2 \pi} \int_{- \mathbf{x} + \mathbf{k r}}^{\nu + l_{r}} e^{- l \omega t} \varphi_{\omega \mathbf{k}}^{(+)} d \omega ,}\tag{34.14}\label{eq:34.14}\end{equation*}
+\begin{equation*}\archiveformula{\varphi_{\mathbf{k}} (t) = \frac{1}{2 \pi} \int_{-\infty+i\sigma}^{\infty+i\sigma} e^{-i \omega t} \varphi_{\omega \mathbf{k}}^{(+)} d \omega ,}\tag{34.14}\label{eq:34.14}\end{equation*}
 it is necessary first to establish the analytical properties of \(\varphi_{uk}\) as a function of the complex variable \(\omega\).
 
 An expression of the form
 \begin{equation*}\archiveformula{\varphi_{\omega \mathbf{k}}^{(+)} = \int_{0}^{\infty} \varphi_{\mathbf{k}} (t) e^{\mathrm{i} \omega t} d t}\end{equation*}
-as a function of the complex variable \(\omega\) is meaningful only in the upper half-plane. The same applies correspondingly to the expression \eqref{eq:34.13}, where the integration is along a contour (the real \(p_{i}\) -axis) which passes below the pole \(p_{i} = m\omega /k\). We have seen in \hyperref[sec:29]{\S~29} that the function of the variable \(\omega\) defined by such an integral, when analytically continued into the lower half-plane, has singularities only at singularities of \(g_{d}(p_{i})\). We shall assume that \(g_{d}(p_{i})\) as a function of the complex variable \(p_{i}\) is an entire function (i.e. has no singularity at finite \(p_{i}\) ); then the integral under consideration also defines an entire function of \(\omega\).
+as a function of the complex variable \(\omega\) is meaningful only in the upper half-plane. The same applies correspondingly to the expression \eqref{eq:34.13}, where the integration is along a contour (the real \(p_{x}\) -axis) which passes below the pole \(p_{x} = m\omega /k\). We have seen in \hyperref[sec:29]{\S~29} that the function of the variable \(\omega\) defined by such an integral, when analytically continued into the lower half-plane, has singularities only at singularities of \(g_{k}(p_{x})\). We shall assume that \(g_{k}(p_{x})\) as a function of the complex variable \(p_{x}\) is an entire function (i.e. has no singularity at finite \(p_{x}\) ); then the integral under consideration also defines an entire function of \(\omega\).
 
 It has been noted in \hyperref[sec:31]{\S~31} that the permittivity \(\epsilon_{\mathrm{i}}\) of a Maxwellian plasma is again an entire function of \(\omega\). Thus the function \(\varphi_{\omega k}\), analytic throughout the \(\omega\) -plane, is the quotient of two entire functions. Hence it follows that the only singularities (poles) of \(\varphi_{\omega k}\) are the zeros of its denominator, i.e. of \(\epsilon_{\mathrm{i}}(\omega, k)\).
 
-These arguments lead to the asymptotic form in which the potential \(\varphi_{(t)}\) decreases for large values of the time \(t\). In the inversion formula (34,14), the integration is taken along a horizontal line in the \(\omega\) -plane. However, if \(\varphi_{\omega k}\) is taken to be the analytic function thus defined in the whole plane, we can move the contour of integration into the lower half-plane in such a way as not to cross any of the poles of the function. Let \(\omega_{0} = \omega_{1} + \omega_{0}'\) be the root of \(\epsilon_0(\omega, k) = 0\) that has the smallest (in magnitude) imaginary part, i.e. that lies nearest the real axis. The integration in (34,14) is taken along a contour moved sufficiently far beneath the point \(\omega = \omega_{0}\) and passing round this point (and round other poles lying above it) in the manner shown in \hyperref[fig:9]{Fig. 9}. Then only the residue at the pole \(\omega_{k}\) is important in the integral (when \(t\) is large); the remaining parts of the integral, including that along the horizontal part of the contour, are exponentially small in comparison with that residue, Since the integrand contains a factor \(e^{-\omega t}\) which decreases rapidly with increasing \(\lim |\omega|.\) Thus the asymptotic law of decrease of the potential is given by
-\begin{equation*}\archiveformula{\varphi_{\bf k} (t) \propto e^{- i \omega_{k} t} e^{- | \omega_{k}^{*} | t},}\tag{34.15}\label{eq:34.15}\end{equation*}
-i.e. the field perturbation is exponentially damped in the course of time, with damping rate \(\gamma_{k}=|\omega_{k}^{n}|.\dagger\)
-
-\archivenote{If the initial function \(g_{k}(p_{x})\) has a singularity, the competing values of \(\omega\) include not only the zeros of \(\sigma(\omega, k)\) but also the singularities of \(\varphi_{\mathrm{vh}}\) that result from the singularity of the integral in \eqref{eq:34.13}. In particular, if \(g_{k}(p_{x})\) has a singularity, for instance a break, on the real axis, then \(\varphi_{\mathrm{vh}}\) will have a singularity at a real value of \(\omega = k v_{x}\). Such a perturbation is not damped at all in a collisionless plasma.}
+These arguments lead to the asymptotic form in which the potential \(\varphi_k(t)\) decreases for large values of the time \(t\). In the inversion formula \eqref{eq:34.14}, the integration is taken along a horizontal line in the \(\omega\) -plane. However, if \(\varphi_{\omega k}\) is taken to be the analytic function thus defined in the whole plane, we can move the contour of integration into the lower half-plane in such a way as not to cross any of the poles of the function. Let \(\omega_k=\omega_k'+i\omega_k''\) be the root of \(\epsilon_l(\omega, k) = 0\) that has the smallest (in magnitude) imaginary part, i.e. that lies nearest the real axis. The integration in \eqref{eq:34.14} is taken along a contour moved sufficiently far beneath the point \(\omega = \omega_{k}\) and passing round this point (and round other poles lying above it) in the manner shown in \hyperref[fig:9]{Fig. 9}. Then only the residue at the pole \(\omega_{k}\) is important in the integral (when \(t\) is large); the remaining parts of the integral, including that along the horizontal part of the contour, are exponentially small in comparison with that residue, since the integrand contains a factor \(e^{-i\omega t}\) which decreases rapidly with increasing \(|\operatorname{Im}\omega|.\) Thus the asymptotic law of decrease of the potential is given by
+\begin{equation*}\archiveformula{\varphi_{\bf k} (t) \propto e^{- i \omega_{k}' t} e^{- | \omega_{k}'' | t},}\tag{34.15}\label{eq:34.15}\end{equation*}
+i.e. the field perturbation is exponentially damped in the course of time, with damping rate \(\gamma_{k}=|\omega_{k}''|\).\footnote{If the initial function \(g_{k}(p_{x})\) has a singularity, the competing values of \(\omega\) include not only the zeros of \(\epsilon_l(\omega, k)\) but also the singularities of \(\varphi_{\omega k}\) that result from the singularity of the integral in \eqref{eq:34.13}. In particular, if \(g_{k}(p_{x})\) has a singularity, for instance a break, on the real axis, then \(\varphi_{\omega k}\) will have a singularity at a real value of \(\omega = k v_{x}\). Such a perturbation is not damped at all in a collisionless plasma.}
+% Note attached at its original reference.
 
 % Source PDF p. 150
-\phantomsection\label{fig:9}\archiveimage{0.519}{p0150-2617.jpg}\archivecaption{\hyperref[fig:9]{Fig. 9}.}
+\phantomsection\label{fig:9}\archiveimage{0.519}{p0150-2617.jpg}\archivecaption{Fig. 9.}
 
-For long-wavelength perturbations ( \(ka_{e} \ll 1\) ), the frequency \(\omega_{i}^{*}\) and the damping rate \(\gamma_{k}\) are the same as for plasma waves, and are given by \eqref{eq:32.5} and \eqref{eq:32.6}. The damping rate for such perturbations is exponentially small. In the opposite case of short-wavelength perturbations, when \(ka_{e} \sim 1\), the damping is very strong, and \(\gamma_{k}\) may even be much larger than \(\omega_{i}^{*}\).
+For long-wavelength perturbations ( \(ka_{e} \ll 1\) ), the frequency \(\omega_{k}'\) and the damping rate \(\gamma_{k}\) are the same as for plasma waves, and are given by \eqref{eq:32.5} and \eqref{eq:32.6}. The damping rate for such perturbations is exponentially small. In the opposite case of short-wavelength perturbations, when \(ka_{e} \sim 1\), the damping is very strong, and \(\gamma_{k}\) may even be much larger than \(\omega_{k}'\).\footnote{The question may be raised of the source of the large damping when the "phase velocity" \(\omega / k\) lies outside the main range of thermal speeds. In fact, however, the ratio \(\omega' / k\) cannot be called the phase velocity when \(\gamma > \omega'\). If we again expand a function of the form \(e^{-i\omega't} e^{-\gamma t}\) as a Fourier integral, it will contain components with all frequencies from 0 to \(\gamma\), and accordingly with "phase velocities" from 0 to \(\sim \gamma / k\).}
 
-Lastly, let us consider the properties of the electron distribution function itself. The required function \(f_{s}(t, \mathbf{p})\) is found by substituting \eqref{eq:34.10} in the integral \eqref{eq:34.9}. Besides the poles in the lower half-plane that arise from \(\varphi_{\omega \omega}\), the integrand has a pole at the point \(\omega = \mathbf{k}, \mathbf{v}\) on the real axis. This pole determines the asymptotic behaviour of the integral for large \(t\). The residue there gives
-\begin{equation*}\archiveformula{f_{k} (t, p) \propto e^{- i k, n}.}\tag{34.16}\label{eq:34.16}\end{equation*}
+Lastly, let us consider the properties of the electron distribution function itself. The required function \(f_{k}(t, \mathbf{p})\) is found by substituting \eqref{eq:34.10} in the integral \eqref{eq:34.9}. Besides the poles in the lower half-plane that arise from \(\varphi_{\omega k}\), the integrand has a pole at the point \(\omega = \mathbf{k}\cdot \mathbf{v}\) on the real axis. This pole determines the asymptotic behaviour of the integral for large \(t\). The residue there gives
+\begin{equation*}\archiveformula{f_{k} (t, p) \propto e^{- i \mathbf k\cdot\mathbf v\,t}.}\tag{34.16}\label{eq:34.16}\end{equation*}
 
-Thus the perturbation of the distribution function is not damped in the course of time, but the distribution becomes a more and more rapidly oscillating function of the velocity, the period of oscillation being \(\sim 1 / kt\). Hence the density perturbation, i.e. the integral \(\int f_{k}d^{3}p\), is damped, like the potential \(\varphi_{k,\ddagger}\)
+Thus the perturbation of the distribution function is not damped in the course of time, but the distribution becomes a more and more rapidly oscillating function of the velocity, the period of oscillation being \(\sim 1 / kt\). Hence the density perturbation, i.e. the integral \(\int f_{k}d^{3}p\), is damped, like the potential \(\varphi_{k}\).\footnote{We may anticipate, however, by noting that the oscillatory nature of the distribution function for large \(t\) causes a large increase in the effective number of Coulomb collisions and thus accelerates the ultimate damping of the perturbation; see \hyperref[sec:41]{\S~41}, Problem.}
 
 The variation of the distribution function in accordance with \eqref{eq:34.16} pertains to times when the field may be regarded as damped; this formula corresponds simply to the free dispersal of the particles, each with its constant velocity. A function of the form
-\begin{equation*}\archiveformula{f (t, \mathbf{r}, \mathbf{p}) = g (\mathbf{p}) e^{i 0 (\mathbf{k}, \mathbf{r} - \mathbf{k}, \mathbf{v} t)}}\tag{34.17}\label{eq:34.17}\end{equation*}
-
-\archivenote{The question may be raised of the source of the large damping when the "phase velocity" \(\omega / k\) lies outside the main range of thermal speeds. In fact, however, the ratio \(\omega' / k\) cannot be called the phase velocity when \(\gamma > \omega'\). If we again expand a function of the form \(e^{-\omega'} e^{-\gamma'}\) as a Fourier integral, it will contain components with all frequencies from 0 to \(\gamma\), and accordingly with "phase velocities" from 0 to \(\sim \gamma / k\).}
-
-\archivenote{We may anticipate, however, by noting that the oscillatory nature of the distribution function for large 1 causes a large increase in the effective number of Coulomb collisions and thus accelerates the ultimate damping of the perturbation; see \hyperref[sec:41]{\S~41}, Problem.}
-
+\begin{equation*}\archiveformula{f (t, \mathbf{r}, \mathbf{p}) = g (\mathbf{p}) e^{i (\mathbf{k}\cdot \mathbf{r} - \mathbf{k}\cdot \mathbf{v} t)}}\tag{34.17}\label{eq:34.17}\end{equation*}
+% Note attached at its original reference.
+% Note attached at its original reference.
 % Source PDF p. 151
 is the solution of the free-particle transport equation
 \begin{equation*}\archiveformula{\frac{\partial f}{\partial t} + \mathbf{v} \cdot \frac{\partial f}{\partial \mathbf{r}} = 0}\tag{34.18}\label{eq:34.18}\end{equation*}

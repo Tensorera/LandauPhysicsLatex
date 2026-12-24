@@ -6,85 +6,78 @@ It is known from macroscopic electrodynamics that an alternating electromagnetic
 The quasi-steady electromagnetic field in the metal satisfies Maxwell's equations
 \begin{equation*}\archiveformula{\operatorname{curl} \mathbf{E} = - (1 / c) \partial \mathbf{B} / \partial t,}\tag{86.1}\label{eq:86.1}\end{equation*}
 \begin{equation*}\archiveformula{\operatorname{curl} \mathbf{B} = 4 \pi \mathbf{j} / c, \quad \operatorname{div} \mathbf{B} = 0;}\tag{86.2}\label{eq:86.2}\end{equation*}
-the metal is assumed non-magnetic, so that H = B in it. Here, of course, we assume that the general condition for validity of the macroscopic equations is satisfied: the distances \(\delta\) over which the field varies significantly are large in comparison with atomic dimensions. If moreover these distances are large in comparison with the conduction electron mean free path l, then the relation between the current density j and the field E is given by linear expressions connecting their values at one point in space: \(j_{0} = \sigma_{eq} E_{p}\), where \(\sigma_{eq}\) is the conductivity tensor. The skin effect is then said to be normal. In discussing this case, we shall assume the medium isotropic, or else a crystal with cubic symmetry; the tensor \(\sigma_{eq}\) then reduces to a scalar, and \(j = \sigma E\).
+the metal is assumed non-magnetic, so that H = B in it. Here, of course, we assume that the general condition for validity of the macroscopic equations is satisfied: the distances \(\delta\) over which the field varies significantly are large in comparison with atomic dimensions. If moreover these distances are large in comparison with the conduction electron mean free path l, then the relation between the current density j and the field E is given by linear expressions connecting their values at one point in space: \(j_\alpha = \sigma_{\alpha\beta} E_\beta\), where \(\sigma_{\alpha\beta}\) is the conductivity tensor. The skin effect is then said to be normal. In discussing this case, we shall assume the medium isotropic, or else a crystal with cubic symmetry; the tensor \(\sigma_{\alpha\beta}\) then reduces to a scalar, and \(j = \sigma E\).
 
 Let us take a simple geometry in which the metal occupies the half-space x > 0 bounded by the plane x = 0. A uniform external electric field is applied, parallel to the surface of the metal and varying in time with frequency \(\omega\). Equations \eqref{eq:86.1} and \eqref{eq:86.2} become
 \begin{equation*}\archiveformula{\operatorname{curl} \mathbf{E} = \mathrm{i} \omega \mathbf{B} / c, \quad \operatorname{curl} \mathbf{B} = 4 \pi \sigma \mathbf{E} / c, \quad \operatorname{div} \mathbf{B} = 0.}\tag{86.3}\label{eq:86.3}\end{equation*}
+The symmetry of the problem shows that the distributions of all quantities in the metal are functions of the coordinate x only. The first equation \eqref{eq:86.3} then shows that the magnetic field B is everywhere parallel to the boundary plane. We can satisfy all the equations by supposing that the electric field E is everywhere in that plane also. This also fulfils automatically the necessary boundary condition that the current component normal to the surface of the metal is zero: from \(E_{x}=0\), it follows that \(j_{x}=0\) everywhere.\footnote{The situation is different in an anisotropic medium. To satisfy this condition there, an electric field normal to the surface would have to be present, as well as the tangential one.}
 
-The symmetry of the problem shows that the distributions of all quantities in the metal are functions of the coordinate x only. The first equation \eqref{eq:86.3} then shows that the magnetic field B is everywhere parallel to the boundary plane. We can satisfy all the equations by supposing that the electric field E is everywhere in that plane also. This also fulfils automatically the necessary boundary condition that the current component normal to the surface of the metal is zero: from \(E_{x}=0\), it follows that \(j_{x}=0\) everywhere. †
-
-†The situation is different in an anisotropic medium. To satisfy this condition there, an electric field normal to the surface would have to be present, as well as the tangential one.
+% Note attached at its original reference.
 
 % Source PDF p. 378
 Eliminating B from the first two equations \eqref{eq:86.3}, we find
 \begin{equation*}\archiveformula{\operatorname{curl} \operatorname{curl} \mathbf{E} = \operatorname{grad} \operatorname{div} \mathbf{E} - \Delta \mathbf{E} = 4 \pi i \omega \sigma \mathbf{E} / c^{2}.}\end{equation*}
-
 For the tangential field, which depends only on x, div E = 0, and this equation becomes
 \begin{equation*}\archiveformula{\mathbf{E}^{\prime \prime} = - 4 \pi i \omega \sigma \mathbf{E} / c^{2},}\tag{86.4}\label{eq:86.4}\end{equation*}
 the prime denoting differentiation with respect to x. The solution which tends to zero as \(x \to \infty\) is
-\begin{equation*}\archiveformula{\mathbf{E} = \mathbf{E}_{0} e^{- i \omega t e (u^{*} - 1) x / 8},}\tag{86.5}\label{eq:86.5}\end{equation*}
+\begin{equation*}\archiveformula{\mathbf{E} = \mathbf{E}_{0} e^{- i \omega t + (i - 1)x/\delta},}\tag{86.5}\label{eq:86.5}\end{equation*}
 where \(E_{0}\) is the field amplitude at the surface of the metal, and
 \begin{equation*}\archiveformula{\delta = c / \sqrt{(2 \pi \sigma \omega)}.}\tag{86.6}\label{eq:86.6}\end{equation*}
-
 The quantity \(\delta\) is called the field penetration depth; it decreases with increasing frequency of the field. The magnetic field in the metal decreases according to the same law; it follows from \eqref{eq:86.3} that E and B are everywhere related by \(E = \zeta B \times n\), where n is a unit vector normal to the surface and into the metal, i.e. in the positive x-direction, with
 \begin{equation*}\archiveformula{\zeta = (1 - i) \omega \delta / 2 c = (1 - i) \sqrt{(\omega / 8 \pi \sigma)}.}\tag{86.7}\label{eq:86.7}\end{equation*}
-
 In particular, this relation exists between the values of the fields at the surface of the metal:
 \begin{equation*}\archiveformula{\mathbf{E}_{0} = \zeta \mathbf{B}_{0} \times \mathbf{n}.}\tag{86.8}\label{eq:86.8}\end{equation*}
-
 The quantity \(\zeta\) is called the surface impedance of the metal. Its real part governs the field energy dissipation in the metal (ECM, §67).
 
-In order that the relation \(\mathbf{j} = \sigma E\) should hold between the current and the field at the same point and the same time, the electron mean free path \(l\) and mean free time \(\tau \sim l / \eta_{\mathrm{W}}\) must satisfy the conditions \(l < \delta\) and \(\tau \omega \ll 1\), i.e. \(l\) must be small in comparison with the characteristic distance \(\delta\) over which the field varies, and \(\tau\) small in comparison with the field period. When the first of these conditions is not satisfied, the relation between the field and the current is no longer local and there is a spatial dispersion of the conductivity. When the second condition is not satisfied, there is a frequency dispersion of the conductivity. The transport equation is then needed to determine the relation between the current and the field.
+In order that the relation \(\mathbf{j} = \sigma E\) should hold between the current and the field at the same point and the same time, the electron mean free path \(l\) and mean free time \(\tau \sim l / v_F\) must satisfy the conditions \(l \ll \delta\) and \(\tau \omega \ll 1\), i.e. \(l\) must be small in comparison with the characteristic distance \(\delta\) over which the field varies, and \(\tau\) small in comparison with the field period. When the first of these conditions is not satisfied, the relation between the field and the current is no longer local and there is a spatial dispersion of the conductivity. When the second condition is not satisfied, there is a frequency dispersion of the conductivity. The transport equation is then needed to determine the relation between the current and the field.
 
 The nature of the skin effect thus depends on the relative magnitude of the three characteristic dimensions \(\delta\), \(l\), and \(v_{F}/\omega\). The normal skin effect described by \eqref{eq:86.5}-\eqref{eq:86.8} corresponds to the lowest range of frequencies, such that
 \begin{equation*}\archiveformula{l \ll \delta , \quad l \ll v_{F} / \omega .}\tag{86.9}\label{eq:86.9}\end{equation*}
-
 % Source PDF p. 379
 As the field frequency increases, or the mean free path increases (with decreasing temperature of the metal), the penetration depth decreases. In metals, the condition \(l \ll \delta\) is usually the first to be violated, and the current-field relation becomes non-local; the skin effect is then said to be anomalous. In this section, we shall consider the limiting case where
 \begin{equation*}\archiveformula{\delta \ll l, \quad \delta \ll v_{F} / \omega .}\tag{86.10}\label{eq:86.10}\end{equation*}
-
-There may be any relation between \(l\) and \(v_{F} / \omega.\dagger\)
+There may be any relation between \(l\) and \(v_{F} / \omega\).\footnote{The equality \(\delta\sim l\) is reached when \(\omega\sim c^{2}/(\sigma l^{2})\), i.e. (with the estimate \(\sigma\sim le^{2}N/p_F\) ) when \(\omega\sim c^{2}p_F/(e^2l^3N)\). This is compatible with the inequality \(\delta\sim l\ll v_F/\omega\) if \(l\gg c/\Omega\), where \(\Omega\sim(Ne^{2}/m^{*})^{1/2}\) is the plasma frequency of the metal ( \(m^{*}\sim p_F/v_F\) being the effective mass of the conduction electrons). For ordinary metals, \(\Omega\sim 10^{15}-10^{16}s^{-1}\).}
 
 The solution of the boundary problem of the skin effect begins from the auxiliary problem of the relation in an infinite metal between the current and the electric field
-\begin{equation*}\archiveformula{\mathbf{E} = \mathbf{E}_{0} e^{i (\mathbf{k}, t - \omega t)}}\end{equation*}
+\begin{equation*}\archiveformula{\mathbf{E} = \mathbf{E}_{0} e^{i (\mathbf{k}\cdot\mathbf r - \omega t)}}\end{equation*}
 variable in time and space. The wave vector of the field is assumed to satisfy the inequalities
 \begin{equation*}\archiveformula{1 / k \ll l, \quad 1 / k \ll v_{F} / \omega ,}\tag{86.11}\label{eq:86.11}\end{equation*}
 corresponding to \eqref{eq:86.10}. The change \(\delta n\) in the electron distribution varies in the same manner as the field.
 
-Since \(v_{t}k \gg v_{F}/l \sim 1/\tau\), the collision integral \(C(n) \sim \delta n/\tau\) in the transport equation may be neglected in comparison with the spatial derivative term v. \(\partial n/\partial r \sim v_{t}k\delta n\). Since \(kv_{T} \gg \omega\), we can also neglect the time derivative \(\partial n/\partial t \sim \omega\delta n\).
+Since \(v_Fk \gg v_{F}/l \sim 1/\tau\), the collision integral \(C(n) \sim \delta n/\tau\) in the transport equation may be neglected in comparison with the spatial derivative term v. \(\partial n/\partial r \sim v_Fk\delta n\). Since \(kv_F \gg \omega\), we can also neglect the time derivative \(\partial n/\partial t \sim \omega\delta n\).
 
-With the latter approximation, the transport equation for the quasi-particles in an electron Fermi liquid again reduces to the equation for a gas when the distribution function is redefined, \(\delta n\) being replaced by \(\delta \bar{n}\) from \eqref{eq:74.13}. In the present case, these approximations bring the transport equation to the simple form
-\begin{equation*}\archiveformula{\mathbf{v}. \partial \delta \tilde{n} / \partial \mathbf{r} - e \mathbf{E}. \partial n_{0} / \partial \mathbf{p} = 0.}\end{equation*}
-
+With the latter approximation, the transport equation for the quasi-particles in an electron Fermi liquid again reduces to the equation for a gas when the distribution function is redefined, \(\delta n\) being replaced by \(\delta \tilde{n}\) from \eqref{eq:74.13}. In the present case, these approximations bring the transport equation to the simple form
+\begin{equation*}\archiveformula{\mathbf{v}\cdot \partial \delta \tilde{n} / \partial \mathbf{r} - e \mathbf{E}\cdot \partial n_{0} / \partial \mathbf{p} = 0.}\end{equation*}
 Putting
-\begin{equation*}\archiveformula{\partial \delta \bar{n} / \partial \mathbf{r} = \mathbf{i k} \delta \bar{n}, \quad \partial n_{0} / \partial \mathbf{p} = \mathbf{v} \partial n_{0} / \partial \epsilon ,}\end{equation*}
+\begin{equation*}\archiveformula{\partial \delta \tilde{n} / \partial \mathbf{r} = \mathbf{i k} \delta \tilde{n}, \quad \partial n_{0} / \partial \mathbf{p} = \mathbf{v} \partial n_{0} / \partial \epsilon ,}\end{equation*}
 we then find
-\begin{equation*}\archiveformula{\delta \tilde{n} = - \mathrm{i} (e \mathbf{E}. \mathbf{v} / \mathbf{k}. \mathbf{v}) \partial n_{0} / \partial \epsilon .}\tag{86.12}\label{eq:86.12}\end{equation*}
+\begin{equation*}\archiveformula{\delta \tilde{n} = - \mathrm{i} (e \mathbf{E}\cdot \mathbf{v} / \mathbf{k}\cdot \mathbf{v}) \partial n_{0} / \partial \epsilon .}\tag{86.12}\label{eq:86.12}\end{equation*}
 
 This expression has a pole at k.v=0. To calculate the current
-\begin{equation*}\archiveformula{\mathbf{j} = - e \int \mathbf{v} \delta \vec{n}. 2 d^{3} p / (2 \pi \hbar)^{3},}\end{equation*}
+\begin{equation*}\archiveformula{\mathbf{j} = - e \int \mathbf{v} \delta \tilde n\, 2 d^{3} p / (2 \pi \hbar)^{3},}\end{equation*}
 
-The equality \(\delta\sim l\) is reached when \(\omega\sim c^{2}/c l^{2}\), i.e. (with the estimate \(\sigma\sim le^{2}N/p_{r}\) ) when \(\omega\sim c^{2}p_{l}le^{2}l^{3}N\). This is compatible with the inequality \(\delta\sim l\ll v_{s}/\omega\) if \(l\gg c/l\Omega\), where \(\Omega\sim(Ne^{2}/m^{*})^{1/2}\) is the plasma frequency of the metal ( \(m^{*}\sim p_{l}/v_{r}\) being the effective mass of the conduction electrons). For ordinary metals, \(\Omega\sim 10^{15}-10^{16}s^{-1}\).
+% Note attached at its original reference.
 
 % Source PDF p. 380
-this pole must be a.oided by writing k.v\(→\)k.v-i0:†
-\begin{equation*}\archiveformula{\mathbf{j} = i e^{2} \int \frac{\mathbf{v} (\mathbf{E} . \mathbf{v})}{\mathbf{k} . \mathbf{v} - i 0} \frac{\partial n_{0}}{\partial \epsilon} \frac{2 d^{3} p}{(2 \pi \hbar)^{3}}.}\tag{86.13}\label{eq:86.13}\end{equation*}
+this pole must be avoided by writing \(\mathbf k\cdot\mathbf v\to\mathbf k\cdot\mathbf v-i0\):\footnote{This corresponds to the usual \(\omega\to\omega+i0\) in \(\omega=\mathbf k\cdot\mathbf v.\)}
+\begin{equation*}\archiveformula{\mathbf{j} = i e^{2} \int \frac{\mathbf{v} (\mathbf{E} \cdot \mathbf{v})}{\mathbf{k} \cdot \mathbf{v} - i 0} \frac{\partial n_{0}}{\partial \epsilon} \frac{2 d^{3} p}{(2 \pi \hbar)^{3}}.}\tag{86.13}\label{eq:86.13}\end{equation*}
 
-Neglecting as usual the thermal blurring of the equilibrium distribution function, we write \(u_0\partial e = -\delta(\varepsilon - \varepsilon)\) and transform the integral over \(d^{\prime}p\) into one over the Fermi surface by \eqref{eq:74.20}. According to the usual formula of differential geometry, the area element is \(dS = d_{0}/J_{K}\), where \(d_{0}\) is a solid-angle element for the direction of the normal \(v\) to the surface and \(K\) is the Gaussian curvature of the surface, i.e. \(K = 1|R_{s}R_{b}\), the reciprocal of the product of its principal radii of curvature at the point concerned. Noting also that the direction of the normal at any point on the Fermi surface is the same as that of the velocity \(v = \partial e/\partial p\), we find
-\begin{equation*}\archiveformula{\mathrm{j} = - \frac{2 i e^{2}}{(2 \pi \hbar)^{3}} \int \frac{\nu (\mathbf{E} . \nu)}{K (\nu)} \frac{d o_{\nu}}{\mathrm{k} . \nu - i 0}.}\tag{86.14}\label{eq:86.14}\end{equation*}
+Neglecting as usual the thermal blurring of the equilibrium distribution function, we write \(\partial n_0/\partial\epsilon=-\delta(\epsilon-\epsilon_F)\) and transform the integral over \(d^3p\) into one over the Fermi surface by \eqref{eq:74.20}. According to the usual formula of differential geometry, the area element is \(dS = do_\nu/K\), where \(do_\nu\) is a solid-angle element for the direction of the normal \(\nu\) to the surface and \(K\) is the Gaussian curvature of the surface, i.e. \(K = 1/(R_1 R_2)\), the reciprocal of the product of its principal radii of curvature at the point concerned. Noting also that the direction of the normal at any point on the Fermi surface is the same as that of the velocity \(v = \partial \epsilon/\partial p\), we find
+\begin{equation*}\archiveformula{\mathrm{j} = - \frac{2 i e^{2}}{(2 \pi \hbar)^{3}} \int \frac{\nu (\mathbf{E} \cdot \nu)}{K (\nu)} \frac{d o_{\nu}}{\mathrm{k} \cdot \nu - i 0}.}\tag{86.14}\label{eq:86.14}\end{equation*}
+If the direction of \(\pmb{\nu}\) is specified by the azimuthal and polar angles \(\varphi\) and \(\theta\) relative to the direction of k as polar axis, \(\mathbf k\cdot \pmb{\nu} = k\cos \theta\) and \(do_{\nu} = \sin \theta d\varphi d\theta\).
 
-If the direction of \(\pmb{\nu}\) is specified by the azimuthal and polar angles \(\varphi\) and \(\theta\) relative to the direction of k as polar axis, k. \(\pmb{\nu} = k\cos \theta\) and \(do_{\nu} = \sin \theta d\varphi d\theta\).
+The integration in \eqref{eq:86.14} with respect to the variable \(\mu = \cos \theta\) is taken over the segment \(-1 \leq \mu \leq 1\) of the real axis, passing along a semicircle below the pole \(\mu = 0\). It is easy to see that the integral along the straight segments (i.e. the principal value) is then zero, leaving only the contribution from the semicircle. To prove this, we note that the function \(\epsilon(p)\) is even, and therefore the Fermi surface \(\epsilon(p) = \epsilon_F\) is unchanged when \(p \to -p\); since a change in the sign of \(p\) changes the sign of the normal vector \(\nu\), it follows that \(K(-\nu) = K(\nu)\). The integral in \eqref{eq:86.14} can therefore be written as
+\begin{equation*}\archiveformula{\frac{1}{2} \left\{\int \frac{\nu (\mathbf{E} \cdot \nu) d o_{\nu}}{K (\nu) (\mathbf{k} \cdot \nu - i 0)} - \int \frac{\nu (\mathbf{E} \cdot \nu) d o_{\nu}}{K (\nu) (\mathbf{k} \cdot \nu + i 0)} \right\},}\end{equation*}
+where the braces contain the sum of the integrals obtained from each other by the change of variable of integration \(\nu\rightarrow-\nu\); the statement made above is then obvious.
 
-The integration in \eqref{eq:86.14} with respect to the variable \(\mu = \cos \theta\) is taken over the segment \(-1 \leq \mu \leq 1\) of the real axis, passing along a semicircle below the pole \(\mu = 0\). It is easy to see that the integral along the straight segments (i.e. the principal value) is then zero, leaving only the contribution from the semicircle. To prove this, we note that the function \(\epsilon(p)\) is even, and therefore the Fermi surface \(\epsilon(p) = \epsilon_{\varphi}\) is unchanged when \(p \to -p\); since a change in the sign of \(p\) changes the sign of the normal vector \(\nu\), it follows that \(K(-\nu) = K(\nu)\). The integral in \eqref{eq:86.14} can therefore be written as
-\begin{equation*}\archiveformula{\frac{1}{2} \left\{\int \frac{\nu (\mathbf{E} . \nu) d o_{\nu}}{K (\nu) (\mathbf{k} . \nu - i 0)} - \int \frac{\nu (\mathbf{E} . \nu) d o_{\nu}}{K (\nu) (\mathbf{k} . \nu + i 0)} \right\},}\end{equation*}
-where the braces contain the sum of the integrals obtained from each other by the change of variable of integration \(\nu\rightarrow\nu\); the statement made above is then obvious.
-
-At the pole of the integrand, k. \(\nu = k \cos \theta = 0\), i.e. the normal \(\nu\) is perpendicular to the given direction of the wave vector k. The residue with respect to the variable \(\cos \theta\) is therefore the integral
+At the pole of the integrand, \(\mathbf k\cdot \nu = k \cos \theta = 0\), i.e. the normal \(\nu\) is perpendicular to the given direction of the wave vector k. The residue with respect to the variable \(\cos \theta\) is therefore the integral
 \begin{equation*}\archiveformula{\int \frac{\nu (\mathbf{E} , \nu)}{k K (\nu)} d \varphi}\end{equation*}
-taken along the geometric locus of points on the Fermi surface for which \(\nu\perp k\). Thus we have finally the relation between the current and the field in the form
-\begin{equation*}\archiveformula{\dot{j}_{\alpha} = \sigma_{\alpha \beta} (\mathbf{k}) E_{\beta},}\tag{86.15}\label{eq:86.15}\end{equation*}
+taken along the geometric locus of points on the Fermi surface for which \(\nu\perp k\).
 
-\(^{+}\) This corresponds to the usual \(\omega\to\omega+i0\) in \(\omega=k.v.\)
+Thus we have finally the relation between the current and the field in the form
+\begin{equation*}\archiveformula{j_{\alpha} = \sigma_{\alpha \beta} (\mathbf{k}) E_{\beta},}\tag{86.15}\label{eq:86.15}\end{equation*}
+
+% Note attached at its original reference.
 % Source PDF p. 381
 where
 \begin{equation*}\archiveformula{\sigma_{\alpha \beta} (\mathbf{k}) = 2 \pi e^{2} A_{\alpha \beta} / (2 \pi \hbar)^{3} k, A_{\alpha \beta} = \int_{0}^{2 \pi} [ \nu_{\alpha} \nu_{\beta} / K (\varphi) ] d \varphi}\tag{86.16}\label{eq:86.16}\end{equation*}
@@ -96,77 +89,68 @@ Let us now go on to the subject of field penetration in the anomalous skin effec
 
 Specular reflection corresponds to the following boundary condition on the distribution function:
 \begin{equation*}\archiveformula{\delta \tilde{n} (v_{x}, v_{y}, v_{z}) = \delta \tilde{n} (- v_{x}, v_{y}, v_{z}) \quad \text{ for } \quad x = 0.}\tag{86.17}\label{eq:86.17}\end{equation*}
-
 With this condition, the half-space problem is equivalent to that of an infinite medium in which the field distribution is symmetrical about the plane \(x = 0\): \(\mathbf{E}(t,x) = \mathbf{E}(t, - x)\). Electrons reflected from the boundary in the half-space ( \(x > 0\) ) problem correspond to electrons passing freely through the plane \(x = 0\) from the side \(x = 0\) in the infinite-medium problem.
 
-In the problem of the extreme anomalous skin effect, we can suppose that the field E (which depends only on the one coordinate x) is everywhere parallel to the plane x = 0. According to \eqref{eq:86.15}, the current vector j lies in the same plane, and so the condition of zero current component normal to the metal surface at all points on the surface is necessarily satisfied.†
-
-\archivenote{In subsequent approximations, when the finiteness of the ratio \(\delta / l\) is taken into account, there are components \(\sigma_{\alpha}\) and \(\sigma_{xz}\) of the conductivity tensor as well as \(\sigma_{\alpha \beta}\). To satisfy the boundary condition \(j_{x} = 0\), we must then include the field \(E_{x}\) normal to the surface, as already noted in the first footnote to this section.}
+In the problem of the extreme anomalous skin effect, we can suppose that the field E (which depends only on the one coordinate x) is everywhere parallel to the plane x = 0. According to \eqref{eq:86.15}, the current vector j lies in the same plane, and so the condition of zero current component normal to the metal surface at all points on the surface is necessarily satisfied.\footnote{In subsequent approximations, when the finiteness of the ratio \(\delta / l\) is taken into account, there are components \(\sigma_{xy}\) and \(\sigma_{xz}\) of the conductivity tensor as well as \(\sigma_{\alpha \beta}\). To satisfy the boundary condition \(j_{x} = 0\), we must then include the field \(E_{x}\) normal to the surface, as already noted in the first footnote to this section.}
+% Note attached at its original reference.
 
 % Source PDF p. 382
 Without the assumption that \(j = \sigma E\), we have for the two-dimensional vector E, in place of \eqref{eq:86.4},
 \begin{equation*}\archiveformula{\mathbf{E}^{\prime \prime} = - 4 \pi i \omega \mathbf{j} / c^{2}.}\tag{86.18}\label{eq:86.18}\end{equation*}
-
 We shall leave the time factor \(e^{-i\omega t}\) implicit in the subsequent formulae, so that E, j, etc., will be functions of \(x\) only.
 
 The function \(\mathbf{E}(x)\), continued symmetrically into the range x<0, is continuous at x=0, but the derivative \(\mathbf{E}'(x)\), being an odd function of x, has a discontinuity there, changing sign as x passes through zero. According to \eqref{eq:86.1}, these derivatives are related to the magnetic field by
-\begin{equation*}\archiveformula{\mathbf{E}^{\prime} = i \omega \mathbf{B} \times \mathbf{u} / c,}\end{equation*}
-where u is again a unit vector in the x-direction. In the half-space problem, the condition at x=0 would therefore be \(E'=i\omega B_{0}\times u/c\), where \(B_{0}\) is the field at the boundary of the metal. In the infinite-medium problem, this corresponds to
-\begin{equation*}\archiveformula{\mathbf{E}^{\prime} (+ 0) - \mathbf{E}^{\prime} (- 0) = 2 i \omega \mathbf{B}_{0} \times \mathbf{u} / c.}\end{equation*}
+\begin{equation*}\archiveformula{\mathbf{E}^{\prime} = i \omega \mathbf{B} \times \mathbf{n} / c,}\end{equation*}
+where n is again a unit vector in the x-direction. In the half-space problem, the condition at x=0 would therefore be \(E'=i\omega B_{0}\times n/c\), where \(B_{0}\) is the field at the boundary of the metal. In the infinite-medium problem, this corresponds to
+\begin{equation*}\archiveformula{\mathbf{E}^{\prime} (+ 0) - \mathbf{E}^{\prime} (- 0) = 2 i \omega \mathbf{B}_{0} \times \mathbf{n} / c.}\end{equation*}
 
 We multiply both sides of \eqref{eq:86.18} by \(e^{-ikx}\) and integrate with respect to \(x\) from \(-\infty\) to \(\infty\).\footnote{The subsequent calculations are formally identical with those in the problem of magnetic field penetration into a superconductor (SP 2, §52).} On the left-hand side, we write
 \begin{equation*}\archiveformula{\int_{- \infty}^{\infty} \mathbf{E}^{\prime \prime} e^{- i k x} d x = \int_{- \infty}^{0} (\mathbf{E}^{\prime} e^{- i k x})^{\prime} d x + \int_{0}^{\infty} (\mathbf{E}^{\prime} e^{- i k x})^{\prime} d x + i k \int_{- \infty}^{\infty} \mathbf{E}^{\prime} e^{- i k x} d x.}\end{equation*}
-
 Since the field \(\mathbf{E}(x)\) is zero at infinity, the first two integrals give just the difference \(\mathbf{E}'(-0) - \mathbf{E}'(+0)\). In the last term we can simply integrate by parts, since \(\mathbf{E}(x)\) itself is continuous. The result is
-\begin{equation*}\archiveformula{2 i \omega \mathbf{B}_{0} \times \mathbf{u} / c + k^{2} \mathbf{E} (k) = 4 \pi i \omega \mathbf{j} (k) / c^{2},}\end{equation*}
+\begin{equation*}\archiveformula{2 i \omega \mathbf{B}_{0} \times \mathbf{n} / c + k^{2} \mathbf{E} (k) = 4 \pi i \omega \mathbf{j} (k) / c^{2},}\end{equation*}
 where \(\mathbf{E}(k)\) and \(\mathbf{j}(k)\) are the Fourier transforms of \(\mathbf{E}(x)\) and \(\mathbf{j}(x)\).
 
 According to \eqref{eq:86.15}, these transforms are related by \(j_{\alpha}(k)=\sigma_{\alpha\beta}(k)E_{\beta}(k)\). We then find the expression
-\begin{equation*}\archiveformula{E_{\alpha} (k) = \zeta_{\alpha \beta} (k) (\mathbf{B}_{0} \times \mathbf{u})_{\beta},}\tag{86.19}\label{eq:86.19}\end{equation*}
+\begin{equation*}\archiveformula{E_{\alpha} (k) = \zeta_{\alpha \beta} (k) (\mathbf{B}_{0} \times \mathbf{n})_{\beta},}\tag{86.19}\label{eq:86.19}\end{equation*}
 where \(\zeta_{\alpha \beta}(k)\) is a two-dimensional tensor specified by means of its inverse:
 \begin{equation*}\archiveformula{\zeta_{\alpha \beta}^{- 1} (k) = - \frac{c}{2 i \omega} \left[ k^{2} \delta_{\alpha \beta} - \frac{4 \pi i \omega}{c^{2}} \sigma_{\alpha \beta} (| k |) \right].}\tag{86.20}\label{eq:86.20}\end{equation*}
-
 The argument of \(\sigma_{\alpha \beta}\) is written as \(|k|\), as a reminder that it is the magnitude of the vector \(k\).
 
 % Source PDF p. 383
 The function \(\mathbf{E}(x)\) itself is obtained from (86,19) on multiplying by \(e^{ikx}\) and integrating over \(dk / 2\pi\). Since \(\zeta_{ab}(k)\) is even, we have
-\begin{equation*}\archiveformula{E_{\alpha} (x) = \frac{1}{\pi} \int_{0}^{\alpha} \zeta_{\alpha \beta} (k) \cos k x d k. (\mathbf{B}_{0} \times \mathbf{u})_{\beta}.}\tag{86.21}\label{eq:86.21}\end{equation*}
-
+\begin{equation*}\archiveformula{E_{\alpha} (x) = \frac{1}{\pi} \int_{0}^{\infty} \zeta_{\alpha \beta} (k) \cos k x d k\, (\mathbf{B}_{0} \times \mathbf{n})_{\beta}.}\tag{86.21}\label{eq:86.21}\end{equation*}
 In particular, the field at the boundary of the metal is
-\begin{equation*}\archiveformula{E_{0 \alpha} = \zeta_{\alpha \beta} (\mathbf{B}_{0} \times \mathfrak{n})_{\beta}, \quad \zeta_{\alpha \beta} = \frac{1}{\pi} \int_{0}^{\infty} \zeta_{\alpha \beta} (k) d k.}\tag{86.22}\label{eq:86.22}\end{equation*}
+\begin{equation*}\archiveformula{E_{0 \alpha} = \zeta_{\alpha \beta} (\mathbf{B}_{0} \times \mathbf{n})_{\beta}, \quad \zeta_{\alpha \beta} = \frac{1}{\pi} \int_{0}^{\infty} \zeta_{\alpha \beta} (k) d k.}\tag{86.22}\label{eq:86.22}\end{equation*}
 
 For an actual calculation of the surface impedance, we take the principal axes of the symmetrical tensor \(\sigma_{\alpha\beta}(k)\) as the y and z axes. The tensor \(\zeta_{\alpha\beta}\) is brought to principal axes along with \(\sigma_{\alpha\beta}\), and its principal values are
 \begin{equation*}\archiveformula{\zeta^{(a)} = - \frac{2 i \omega}{\pi c} \int_{0}^{\infty} \frac{d k}{k^{2} - i b^{(a)} / k}, \quad b^{(a)} = \frac{\omega e^{2} A^{(a)}}{\pi c^{2} \hbar^{3}},}\end{equation*}
-where the \(A^{(\alpha)}\) are the principal values of the tensor \(A_{\alpha \beta}\). The integration gives†
+where the \(A^{(a)}\) are the principal values of the tensor \(A_{\alpha \beta}\). The integration gives\footnote{The contour of integration (the right-hand half of the real axis) can be turned through \(-\pi /6\) in the complex \(k\) -plane without crossing any poles of the integrand. Integration along the line \(k = u e^{-i\pi/6}\) gives \begin{equation*}\archiveformula{I = \int_{0}^{\infty} \frac{k d k}{k^{3} - i b} = e^{i\pi/6} \int_{0}^{\infty} \frac{u d u}{u^{3} + b},}\end{equation*} and on substituting \(u^3 + b = b / \xi\), \begin{equation*}\archiveformula{\begin{array}{r l} I & = \frac{e^{i\pi/6}}{3 b^{1 / 3}} \int_{0}^{1} \xi^{- 2 / 3} (1 - \xi)^{- 1 / 3} d \xi \\ & = \frac{\Gamma (1 / 3) \Gamma (2 / 3)}{3 b^{1 / 3} \Gamma (1)} e^{i\pi/6} \\ & = \frac{\pi (\sqrt{3} + i)}{3^{3 / 2} b^{1 / 3}}. \end{array}}\end{equation*}}
 \begin{equation*}\archiveformula{\zeta^{(a)} = (1 - i \sqrt{3}) \frac{2 \pi^{1 / 3} \hbar}{3^{3 / 2}} \left(\frac{\omega^{2}}{c e^{2} A^{(a)}}\right)^{1 / 3}.}\tag{86.23}\label{eq:86.23}\end{equation*}
-
-The quantities \(A^{(w)}\) depend only on the shape and size of the Fermi surface. The impedance \eqref{eq:86.23} does not depend at all on the electron mean free path. For an order-of-magnitude estimate, we can assume that the radii of curvature of the Fermi surface are \(\sim p_{F}\); then \(A \sim p_{F}^{2}\), and
+The quantities \(A^{(a)}\) depend only on the shape and size of the Fermi surface. The impedance \eqref{eq:86.23} does not depend at all on the electron mean free path. For an order-of-magnitude estimate, we can assume that the radii of curvature of the Fermi surface are \(\sim p_{F}\); then \(A \sim p_{F}^{2}\), and
 \begin{equation*}\archiveformula{\zeta \sim (\hbar^{3} \omega^{2} / c e^{2} p_{F}^{2})^{1 / 3}.}\tag{86.24}\label{eq:86.24}\end{equation*}
 
-The real part of the impedance determines the dissipation of the field energy in the metal. In the approximation concerned (where electron collisions are ignored) this dissipation is of the Landau-damping type.‡
+The real part of the impedance determines the dissipation of the field energy in the metal. In the approximation concerned (where electron collisions are ignored) this dissipation is of the Landau-damping type.\footnote{The phenomena which are the essence of the anomalous skin effect were first noted by H. London (1940). The qualitative theory of the effect is due to A. B. Pippard (1947), and the quantitative theory given here is due to G. E. H. Reuter and E. H. Sondheimer (1948).}
 
-The contour of integration (the right-hand half of the real axis) can be turned through \(-\pi /6\) in the complex \(k\) -plane without crossing any poles of the integrand. Integration along the line \(k = u e^{-i\omega k}\) gives
-\begin{equation*}\archiveformula{I = \int_{0}^{\infty} \frac{k d k}{k^{3} - i b} = e^{i m b} \int_{0}^{\infty} \frac{u d u}{u^{3} + b},}\end{equation*}
-and on substituting \(u^3 + b = b / \xi\),
-\begin{equation*}\archiveformula{\begin{array}{r l} I & = \frac{e^{i \pi b}}{3 b^{1 / 2}} \int_{0}^{1} \xi^{- 2 / 3} (1 - \xi)^{- 4 / 3} d \xi \\ & = \frac{\Gamma (1 / 3) \Gamma (2 / 3)}{3 b^{1 / 2} \Gamma (1)} e^{i \pi b} \\ & = \frac{\pi (\sqrt{3 + i})}{3^{1 / 2} b^{1 / 2}}. \end{array}}\end{equation*}
+% Note attached at its original reference.
+% Note attached at its original reference.
+% Note attached at its original reference.
+% Note attached at its original reference.
 
-The phenomena which are the essence of the anomalous skin effect were first noted by H. London (1940). The qualitative theory of the effect is due to A. B. Pippard (1947), and the quantitative theory given here is due to G. E. H. Reuter and E. H. Sondheimer (1948).
+% Note attached at its original reference.
 
 % Source PDF p. 384
-The law of damping of the electric field within the metal in the anomalous skin effect is not exponential, and so the concept of the penetration depth has not the same literal significance as in \eqref{eq:86.5}. Since the integrand in \eqref{eq:86.21} contains the oscillating factor cos kx, the integral for any given x is mainly governed by the range \(k \sim 1/x\). A considerable decrease of the function \(\mathbf{E}(x)\) occurs when these \(k \gg b^{10}\). The penetration depth \(\delta\) is therefore of the order of \(b^{-10}\), or
+The law of damping of the electric field within the metal in the anomalous skin effect is not exponential, and so the concept of the penetration depth has not the same literal significance as in \eqref{eq:86.5}. Since the integrand in \eqref{eq:86.21} contains the oscillating factor cos kx, the integral for any given x is mainly governed by the range \(k \sim 1/x\). A considerable decrease of the function \(\mathbf{E}(x)\) occurs when these \(k\sim b^{1/3}\). The penetration depth \(\delta\)\footnote{When \(x \gg \delta\), the integral \eqref{eq:86.21} is governed by \(k \ll b^{1/3}\). Then \(\zeta(k) \propto k\), and the field \(\mathbf{E}(x)\) decreases as \(x^{-2}\).} is therefore of the order of \(b^{-1/3}\), or
 \begin{equation*}\archiveformula{\delta \sim (c^{2} \hbar^{3} / \omega e^{2} A)^{1 / 3} \sim (c^{2} \hbar^{3} / \omega e^{2} p_{F}^{2})^{1 / 3}.}\tag{86.25}\label{eq:86.25}\end{equation*}
+As the frequency increases, this depth continues to decrease, but more slowly than for the normal effect. The values given by \eqref{eq:86.6} and \eqref{eq:86.25}, which we denote by \(\delta_{\mathrm{n}}\) and \(\delta_{\mathrm{a}}\), are comparable in order of magnitude when \(\delta \sim l\). Since one of them decreases as \(\omega^{-1/2}\) and the other as \(\omega^{-1/3}\), it is clear that for a given value of \(\omega\) we have \(\delta_{\mathrm{a}}^{3} \sim \delta_{\mathrm{n}}^{2}l\).
 
-As the frequency increases, this depth continues to decrease, but more slowly than for the normal effect. The values given by (86,6) and (86,25), which we denote by \(\delta_{\mathrm{e}}\) and \(\delta_{\mathrm{e}}\), are comparable in order of magnitude when \(\delta \sim l\). Since one of them decreases as \(\omega^{-1/2}\) and the other as \(\omega^{-1/3}\), it is clear that for a given value of \(\omega\) we have \(\delta_{\mathrm{a}}^{3} \sim \delta_{\mathrm{g}}^{2}l\).
-
-Lastly, some comments about the nature of electron reflection from the metal boundary. If the surface is ideal (free from defects) and coincides with a crystallographic plane, the configuration of atoms in it has the periodicity corresponding to the translational symmetry of the crystal lattice. In that case, the reflection of an electron conserves not only the energy but also the tangential components \(p_{s}\) and \(p_{s}\) of the electron quasi-momentum. The normal component \(p_{s}^{*}\) of the quasi-momentum of the reflected electron is determined from the value \(p_{s}\) for the incident electron by means of the equation
+Lastly, some comments about the nature of electron reflection from the metal boundary. If the surface is ideal (free from defects) and coincides with a crystallographic plane, the configuration of atoms in it has the periodicity corresponding to the translational symmetry of the crystal lattice. In that case, the reflection of an electron conserves not only the energy but also the tangential components \(p_y\) and \(p_z\) of the electron quasi-momentum. The normal component \(p'_x\) of the quasi-momentum of the reflected electron is determined from the value \(p_x\) for the incident electron by means of the equation
 \begin{equation*}\archiveformula{\epsilon (p_{x}^{\prime}, p_{y}, p_{z}) = \epsilon (p_{x}, p_{y}, p_{z}),}\tag{86.26}\label{eq:86.26}\end{equation*}
 and we must have \(v_{x}^{\prime}=\partial\epsilon/\partial p_{x}^{\prime}>0\), the reflected electron moving away from the boundary (the velocity of the incident electron is \(v_{x}=\partial\epsilon/\partial p_{x}<0\) ). Equation \eqref{eq:86.26} may have several such solutions, and in general \(v_{x}^{\prime}\neq-v_{x}\).
 
-For electrons at glancing incidence, however, these solutions always include one that corresponds to a small change in the quasi-momentum, with \(v_{i}^{\prime} = -v_{i}\), (i.e. the reflection is literally specular): an electron moving almost parallel to the boundary has a small \(v_{i} = \partial e/\partial p_{i}\), and this means that the electron corresponds to a point P on the constant-energy surface in p-space that is near the extremum of \(\epsilon\) as a function of \(p_{x}\) (where \(\partial e/\partial p_{x} = 0\) ). Near such a point, on the other side of the extremum, there is always a point \(P^{\prime}\) where the derivative \(\partial e/\partial p_{x}\) differs only in sign from its value at P.
+For electrons at glancing incidence, however, these solutions always include one that corresponds to a small change in the quasi-momentum, with \(v_x^{\prime} = -v_x\), (i.e. the reflection is literally specular): an electron moving almost parallel to the boundary has a small \(v_x = \partial \epsilon/\partial p_x\), and this means that the electron corresponds to a point P on the constant-energy surface in p-space that is near the extremum of \(\epsilon\) as a function of \(p_{x}\) (where \(\partial \epsilon/\partial p_{x} = 0\) ). Near such a point, on the other side of the extremum, there is always a point \(P^{\prime}\) where the derivative \(\partial \epsilon/\partial p_{x}\) differs only in sign from its value at P.
 
-It can be shown that the reflection of such an electron takes place, with very high probability, with this change of quasi-momentum. Moreover, the statement remains true for reflection from an imperfect surface having roughness of atomic dimensions, when there is, strictly speaking, no conservation of the tangential components of the quasi-momentum. An intuitive explanation is that the wave function of the electron varies slowly in the x-direction and so does not “notice” the atomic roughnesses of the surface.†
-
-\archivenote{\(^{4}\) When \(x \gg \delta\), the integral \eqref{eq:86.21} is governed by \(k \ll b^{u_{3}}\). Then \(\zeta(k) - k\), and the field \(\mathbf{E}(x)\) decreases as \(x^{-2}\).}
+It can be shown that the reflection of such an electron takes place, with very high probability, with this change of quasi-momentum. Moreover, the statement remains true for reflection from an imperfect surface having roughness of atomic dimensions, when there is, strictly speaking, no conservation of the tangential components of the quasi-momentum. An intuitive explanation is that the wave function of the electron varies slowly in the x-direction and so does not “notice” the atomic roughnesses of the surface.\footnote{These statements are proved in the review article by A. F. Andreev, Soviet Physics Uspekhi 14, 609, 1972.}
+% Note attached at its original reference.
 
 % Source PDF p. 385
-It is noteworthy that the value of the surface impedance in the highly anomalous skin effect is in fact fairly insensitive to the nature of the electron reflection. For example, in diffuse reflection (when all directions of the reflected electron are equally probable, whatever the angle of incidence), the value of the impedance differs from \eqref{eq:86.23} only by a factor 9/8. The boundary condition for diffuse reflection from a plane surface is \(\delta\bar{a}(u_0 > 0, u_1, u_2) = 0\) for \(x = 0\). Here, however, the Fourier method is unsuitable, and the problem has to be solved by what is called the Wiener-Hopf method. ‡
+It is noteworthy that the value of the surface impedance in the highly anomalous skin effect is in fact fairly insensitive to the nature of the electron reflection. For example, in diffuse reflection (when all directions of the reflected electron are equally probable, whatever the angle of incidence), the value of the impedance differs from \eqref{eq:86.23} only by a factor 9/8. The boundary condition for diffuse reflection from a plane surface is \(\delta\tilde n(v_x>0,v_y,v_z) = 0\) for \(x = 0\). Here, however, the Fourier method is unsuitable, and the problem has to be solved by what is called the Wiener-Hopf method.\footnote{See G. E. H. Reuter and E. H. Sondheimer, Proceedings of the Royal Society A, 195, 336, 1948.}

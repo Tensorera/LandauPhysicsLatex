@@ -1,7 +1,7 @@
 \setcounter{section}{3}\section{Zero sound}\label{sec:4}
 
 % Source PDF p. 23
-Non-equilibrium states of a Fermi liquid are described by quasi-particle distribution functions that depend not only on the momenta but also on the coordinates and time. These functions \(\hat{A}(\mathbf{p},\mathbf{r},t)\) satisfy a transport equation
+Non-equilibrium states of a Fermi liquid are described by quasi-particle distribution functions that depend not only on the momenta but also on the coordinates and time.\footnote{This section assumes familiarity with the transport equation and in that respect goes outside the scope of the book. However, the theory of Fermi liquids would be incompletely formulated without the transport equation (and its application in \hyperref[sec:4]{\S~4} and 5). We shall here need only the equation without the collision integral; problems involving the specific form of that integral will be discussed in another volume which deals with physical kinetics.} These functions \(\hat{n}(\mathbf{p},\mathbf{r},t)\) satisfy a transport equation
 \begin{equation*}\archiveformula{d \hat{n} / d t = I (\hat{n}),}\tag{4.1}\label{eq:4.1}\end{equation*}
 where \(I(\hat{n})\) is the collision integral, giving the change in the number of quasi-particles in a given element of phase volume because of collisions between them. \(^{2}\)
 
@@ -9,112 +9,94 @@ The total time derivative in \eqref{eq:4.1} includes both the explicit dependenc
 
 For distributions \(\hat{n}\) that differ only slightly from the equilibrium distribution \(n_0\), we write
 \begin{equation*}\archiveformula{\hat{n} (\mathbf{p}, \mathbf{r}, t) = n_{0} (\mathbf{p}) + \delta \hat{n} (\mathbf{p}, \mathbf{r}, t).}\tag{4.2}\label{eq:4.2}\end{equation*}
-
-\archivenote{† For He \(^{8}\), \(\vec{G} \approx -2/3\).}
-
-\archivenote{\(^{2}\) This section assumes familiarity with the transport equation and in that respect goes outside the scope of the book. However, the theory of Fermi liquids would be incompletely formulated without the transport equation (and its application in §\hyperref[sec:4]{\S~4} and 5). We shall here need only the equation without the collision integral; problems involving the specific form of that integral will be discussed in another volume which deals with physical kinetics.}
-
+% Note attached at its original reference.
+% Note attached at its original reference.
 % Source PDF p. 24
 The quasi-particle energy is then \(\hat{\varepsilon} = \varepsilon_0 + \delta \hat{\varepsilon}\), where \(\varepsilon_0\) is the energy corresponding to the equilibrium distribution, and \(\delta \hat{\varepsilon}\) is given by \eqref{eq:2.1}, so that
 \begin{equation*}\archiveformula{\frac{\partial \hat{\varepsilon}}{\partial \mathbf{r}} = \frac{\partial \delta \hat{\varepsilon}}{\partial \mathbf{r}} = \operatorname{tr}^{\prime} \int \hat{f} (\mathbf{p}, \mathbf{p}^{\prime}) \frac{\partial \delta \hat{n} (\mathbf{p}^{\prime})}{\partial \mathbf{r}} d \tau^{\prime}.}\tag{4.3}\label{eq:4.3}\end{equation*}
-
 If there is no external magnetic field, \(\varepsilon_{0}\) and \(n_{0}\) are independent of the spin.
 
 The explicit time-dependence of \(\hat{n}\) gives a term in \(d\hat{n}/dt\)
 \begin{equation*}\archiveformula{\partial \hat{n} / \partial t = \partial \delta \hat{n} / \partial t.}\end{equation*}
-
 The dependence through the coordinates and momentum gives terms
 \begin{equation*}\archiveformula{\frac{\partial n}{\partial \mathbf{r}} \cdot \hat{\mathbf{r}} + \frac{\partial n}{\partial \mathbf{p}} \cdot \hat{\mathbf{p}}.}\end{equation*}
-
 The quasi-particle energy \(\hat{\varepsilon}\) plays the role of the Hamiltonian. From Hamilton's equations,
-\begin{equation*}\archiveformula{\hat{\mathbf{r}} = \partial \hat{\varepsilon} / \partial \mathbf{p}, \quad \hat{\mathbf{p}} = - \partial \hat{\varepsilon} / \partial \mathbf{r}.}\end{equation*}
-
+\begin{equation*}\archiveformula{\dot{\mathbf{r}} = \partial \hat{\varepsilon} / \partial \mathbf{p}, \quad \dot{\mathbf{p}} = - \partial \hat{\varepsilon} / \partial \mathbf{r}.}\end{equation*}
 Hence we have, as far as the terms of the first order in \(\delta\hat{n}\),
 \begin{equation*}\archiveformula{\frac{\partial \delta \hat{n}}{\partial \mathbf{r}} \cdot \frac{\partial \varepsilon_{0}}{\partial \mathbf{p}} - \frac{\partial n_{0}}{\partial \mathbf{p}} \cdot \frac{\partial \delta \hat{\varepsilon}}{\partial \mathbf{r}}.}\end{equation*}
-
 Finally, the time variation of the function \(\hat{n}\) as an operator with regard to the spin variables is given, according to the general rules of quantum mechanics, by the commutator
 \begin{equation*}\archiveformula{(i / \hbar) [ \hat{\varepsilon}, \hat{n} ].}\tag{4.4}\label{eq:4.4}\end{equation*}
-
 However, when \(n_{0}\) and \(\varepsilon_{0}\) are independent of the spin, there are no terms of the first order in \(\delta\bar{n}\) in this commutator.
 
 Collecting the various terms, we obtain the equation
 \begin{equation*}\archiveformula{\frac{\partial \delta \hat{n}}{\partial t} + \frac{\partial \varepsilon_{0}}{\partial \mathbf{p}} \cdot \frac{\partial \delta \hat{n}}{\partial \mathbf{r}} - \frac{\partial \delta \hat{\varepsilon}}{\partial \mathbf{r}} \cdot \frac{\partial n_{0}}{\partial \mathbf{p}} = I (\hat{n}).}\tag{4.5}\label{eq:4.5}\end{equation*}
 
-Before going on to apply the transport equation, let us discuss the conditions for it to be valid. By using the equations classical with regard to coordinates and momentum, we have assumed the motion of the quasi-particles to be quasi-classical; essentially the same assumption already underlies the description of the liquid by a distribution function that depends on both the coordinates and the momenta of the quasi-particles. The condition for quasi-classical motion is that the quasi-particle de Broglie wavelength \(\hbar / p_F\) be small compared with the characteristic length \(L\) over which \(n\) varies considerably. Using instead of \(L\) the "wave number" of the inhomogeneity, \(k \sim 1/L\), we can write this condition as†
+Before going on to apply the transport equation, let us discuss the conditions for it to be valid. By using the equations classical with regard to coordinates and momentum, we have assumed the motion of the quasi-particles to be quasi-classical; essentially the same assumption already underlies the description of the liquid by a distribution function that depends on both the coordinates and the momenta of the quasi-particles. The condition for quasi-classical motion is that the quasi-particle de Broglie wavelength \(\hbar / p_F\) be small compared with the characteristic length \(L\) over which \(n\) varies considerably. Using instead of \(L\) the "wave number" of the inhomogeneity, \(k \sim 1/L\), we can write this condition as\footnote{According to the definition \eqref{eq:1.1}, \(\hbar/p_{F}\) is of the order of the interatomic distances, so that the condition \eqref{eq:4.6} is very weak.}
 \begin{equation*}\archiveformula{\hbar k \ll p_{F}.}\tag{4.6}\label{eq:4.6}\end{equation*}
 
-† According to the definition \eqref{eq:1.1}, \(h/p_{F}\) is of the order of the interatomic distances, so that the condition \eqref{eq:4.6} is very weak.
-
+% Attached at original reference 34.
 % Source PDF p. 25
 The frequency \(\omega\) of the distribution function variation that is established for a given k is of the order of \(v_{F}k\), and automatically satisfies the condition
 \begin{equation*}\archiveformula{\hbar \omega \ll \varepsilon_{F}.}\tag{4.7}\label{eq:4.7}\end{equation*}
-
 There may be any relation between \(\hbar\omega\) and the temperature \(T\). If \(\hbar\omega \gg T\), the width of the transitional zone of the distribution function is \(\hbar\omega\); then \eqref{eq:4.7} is the condition necessary for the entire theory to be valid, ensuring that the quantum uncertainty in the quasi-particle energy (due to their collisions) is small compared with \(\hbar\omega\).
 
 Let us now apply the transport equation to investigate vibrational motion in a Fermi liquid.
 
 At low (but non-zero) temperatures, collisions occur between quasi-particles in a Fermi liquid, and the mean free time \(\tau \propto T^{-2}\). The nature of the waves propagated in the liquid essentially depends on the value of \(\omega\tau\).
 
-When \(\omega\tau\ll1\) (which is effectively the condition for the quasi-particle mean free path l to be small compared with the wavelength \(\lambda\) ), the collisions are able to bring about thermodynamic equilibrium in each volume element (small compared with \(\lambda\) ) in the liquid. This means that we have ordinary hydrodynamical sound waves propagated with velocity \(u=\sqrt{(\partial P/\partial\theta)}\). The absorption of sound waves is small when \(\omega\tau\ll1\), but increases with \(\omega\tau\), and for \(\omega\tau\sim1\) becomes very strong, so that the propagation of sound waves becomes impossible. †
+When \(\omega\tau\ll1\) (which is effectively the condition for the quasi-particle mean free path l to be small compared with the wavelength \(\lambda\) ), the collisions are able to bring about thermodynamic equilibrium in each volume element (small compared with \(\lambda\) ) in the liquid. This means that we have ordinary hydrodynamical sound waves propagated with velocity \(u=\sqrt{(\partial P/\partial\theta)}\). The absorption of sound waves is small when \(\omega\tau\ll1\), but increases with \(\omega\tau\), and for \(\omega\tau\sim1\) becomes very strong, so that the propagation of sound waves becomes impossible. \footnote{When \(\omega\tau\ll1\), the sound absorption coefficient \(\gamma\sim\omega^{2}\eta/\rho u^{3}\), where \(\eta\) is the viscosity of the liquid. In order of magnitude, \(u\sim v_{F},\eta/\rho\sim v_{F}l\sim v_F^2\tau\), where \(v_{F}\) is the quasi-particle velocity (independent of the temperature), so that \(\eta\propto T^{-2}\) (I. Ya. Pomeranchuk 1950). Then \(\gamma u/\omega\sim\omega\tau\propto\omega T^{-2}\).}
 
 When \(\omega\tau\) increases further to \(\omega\tau \gg 1\), wave propagation again becomes possible in the Fermi liquid, but the waves have a different physical character. In these vibrations, collisions of quasi-particles are unimportant, and thermodynamic equilibrium is not established in each volume element. The process may be regarded as occurring at absolute zero of temperature. These waves are called zero sound.
 
 According to the above discussion, the collision integral in the transport equation can be omitted when \(\omega\tau\gg1\); then
-\begin{equation*}\archiveformula{\frac{\partial \delta \hat{n}}{\partial t} + \mathbf{v}. \frac{\partial \delta \hat{n}}{\partial \mathbf{r}} - \frac{\partial n_{0}}{\partial \mathbf{p}}. \frac{\partial \delta \hat{\varepsilon}}{\partial \mathbf{r}} = 0,}\tag{4.8}\label{eq:4.8}\end{equation*}
-where \(v = \partial\varepsilon/\partial p\) is the quasi-particle velocity calculated from the unperturbed energy \(\varepsilon(\mathbf{v} = v_{F}\mathbf{n})\), where n is a unit vector in the direction of p); the suffix 0 is omitted from \(\varepsilon\) here and henceforward.
+\begin{equation*}\archiveformula{\frac{\partial \delta \hat{n}}{\partial t} + \mathbf{v}\cdot \frac{\partial \delta \hat{n}}{\partial \mathbf{r}} - \frac{\partial n_{0}}{\partial \mathbf{p}}\cdot \frac{\partial \delta \hat{\varepsilon}}{\partial \mathbf{r}} = 0,}\tag{4.8}\label{eq:4.8}\end{equation*}
+where \(v = \partial\varepsilon/\partial p\) is the quasi-particle velocity calculated from the unperturbed energy \(\varepsilon\) (\(\mathbf{v} = v_{F}\mathbf{n}\), where n is a unit vector in the direction of p); the suffix 0 is omitted from \(\varepsilon\) here and henceforward.
 
 When \(T = 0\), the equilibrium distribution function \(n_0\) is a step function \(\theta(p)\) cut off at the limiting momentum \(p = p_F\). Its derivative is
 \begin{equation*}\archiveformula{\partial n_{0} / \partial \mathbf{p} = - \mathbf{n} \delta(p - p_{F}) = - \mathbf{v} \delta(\varepsilon - \varepsilon_{F}).}\end{equation*}
 
-† When \(\omega\tau\ll1\), the sound absorption coefficient \(\gamma\sim\omega^{2}\eta/\omega^{3}\), where \(\eta\) is the viscosity of the liquid. In order of magnitude, \(u\sim v_{F},\eta/\rho\sim v_{F}l\sim\frac{v_{F}}{2}\pi\), where \(v_{F}\) is the quasi-particle velocity (independent of the temperature), so that \(\eta\propto T^{-2}\) (1. Ya. Pomeranchuk 1950). Then \(\gamma u/\omega\sim\omega\tau\propto\omega T^{2}\).
+% Attached at original reference 47.
 
 % Source PDF p. 26
 Assuming that the time and coordinate dependence of \(\delta\hat{n}\) in the wave is given by the factor \(\exp[i(\mathbf{k},\mathbf{r}-\omega t)]\), we shall seek the solution of the transport equation in the form
-\begin{equation*}\archiveformula{\delta \hat{n} = \delta(\varepsilon - \varepsilon_{F}) \hat{\nu} (\mathbf{n}) e^{i (\mathbf{k}. \mathbf{r} - \omega t)}.}\tag{4.9}\label{eq:4.9}\end{equation*}
-
+\begin{equation*}\archiveformula{\delta \hat{n} = \delta(\varepsilon - \varepsilon_{F}) \hat{\nu} (\mathbf{n}) e^{i (\mathbf{k}\cdot \mathbf{r} - \omega t)}.}\tag{4.9}\label{eq:4.9}\end{equation*}
 Then \eqref{eq:4.8}, with \(\partial \delta \hat{\varepsilon} / \partial \mathbf{r}\) from \eqref{eq:4.3}, becomes
-\begin{equation*}\archiveformula{(\omega - v_{F} \mathbf{n}. \mathbf{k}) \hat{\nu} (\mathbf{n}) = \mathbf{n}. \mathbf{k} \frac{p_{F}^{2}}{(2 \pi \hbar)^{3}} \operatorname{tr}^{\prime} \int f (\mathbf{n}, \mathbf{n}^{\prime}) \hat{\nu} (\mathbf{n}^{\prime}) d o,}\tag{4.10}\label{eq:4.10}\end{equation*}
+\begin{equation*}\archiveformula{(\omega - v_{F} \mathbf{n}\cdot \mathbf{k}) \hat{\nu} (\mathbf{n}) = \mathbf{n}\cdot \mathbf{k} \frac{p_{F}^{2}}{(2 \pi \hbar)^{3}} \operatorname{tr}^{\prime} \int \hat f (\mathbf{n}, \mathbf{n}^{\prime}) \hat{\nu} (\mathbf{n}^{\prime}) d o^{\prime},}\tag{4.10}\label{eq:4.10}\end{equation*}
 where n and \(n'\) are unit vectors in the directions of p and \(p'\), and the integration is over the directions of \(n'\).
 
 Let us consider (zero sound) vibrations which do not affect the spin properties of the liquid. This means that both the equilibrium distribution function and also its "perturbation" \(\delta n\) are independent of the spin variables. In such a wave, the change in the distribution function during the vibrations amounts to a deformation of the limiting Fermi surface (a sphere in the unperturbed distribution), which remains a sharp boundary between the occupied and unoccupied quasi-particle states. The function \(\nu(n)\) is the displacement (in units of energy) of this surface in a given direction \(n\).
 
-Since \(v(\mathbf{n}')\) is independent of the spin variables, the operation \(\mathrm{tr}'\) in \eqref{eq:4.10} applies only to \(\hat{f}\). Writing \(\hat{f}\) in the form \eqref{eq:2.4}, we have \(\mathrm{tr}' f = (2\pi^2 h^3 / p_F m^*) F(\vartheta)\). Thus the operator \(\sigma\) no longer appears in the equation, which now becomes
-\begin{equation*}\archiveformula{(\omega - \mathbf{k}. \mathbf{v})   v (\mathbf{n}) = \mathbf{k}. \mathbf{v} \int F (\vartheta)   v (\mathbf{n}^{\prime})   d o^{\prime} / 4 \pi .}\tag{4.11}\label{eq:4.11}\end{equation*}
+Since \(\nu(\mathbf{n}')\) is independent of the spin variables, the operation \(\mathrm{tr}'\) in \eqref{eq:4.10} applies only to \(\hat{f}\). Writing \(\hat{f}\) in the form \eqref{eq:2.4}, we have \(\mathrm{tr}' f = (2\pi^2 \hbar^3 / p_F m^*) F(\vartheta)\). Thus the operator \(\sigma\) no longer appears in the equation, which now becomes
+\begin{equation*}\archiveformula{(\omega - \mathbf{k}\cdot \mathbf{v})   \nu (\mathbf{n}) = \mathbf{k}\cdot \mathbf{v} \int F (\vartheta)   \nu (\mathbf{n}^{\prime})   d o^{\prime} / 4 \pi .}\tag{4.11}\label{eq:4.11}\end{equation*}
 
 We take the direction of k as the polar axis, and define the direction of n by angles \(\theta\) and \(\phi\). Introducing the wave propagation velocity \(u_{0} = \omega / k\) and the notation \(s = u_{0} / v_{F}\), we can write the equation in the final form
-\begin{equation*}\archiveformula{(s - \cos \theta) v (\theta , \phi) = \cos \theta \int F (\vartheta) v \left(\theta^{\prime}, \phi^{\prime}\right) d o^{\prime} / 4 \pi .}\tag{4.12}\label{eq:4.12}\end{equation*}
+\begin{equation*}\archiveformula{(s - \cos \theta) \nu (\theta , \phi) = \cos \theta \int F (\vartheta) v \left(\theta^{\prime}, \phi^{\prime}\right) d o^{\prime} / 4 \pi .}\tag{4.12}\label{eq:4.12}\end{equation*}
 
 This integral equation determines, in principle, the wave propagation velocity and the function \(\nu(\mathbf{n}^{\prime})\) in the waves. We see at once that, for undamped vibrations (the only ones considered here), s must exceed unity, i.e.
 
 \begin{equation*}\archiveformula{u_{0} > v_{F}.}\tag{4.13}\label{eq:4.13}\end{equation*}
-
 The origin of this inequality can be understood if we rewrite \eqref{eq:4.12} as
 \begin{equation*}\archiveformula{\tilde{\nu} (\theta , \phi) = \cos \theta \int F (\vartheta) \frac{\tilde{\nu} (\theta^{\prime} , \phi^{\prime})}{s - \cos \theta^{\prime}} \frac{d o^{\prime}}{4 \pi},}\end{equation*}
-where v has been replaced by another unknown function \(\tilde{v} = (s - \cos \theta)v\). When \(s = \omega / k v_{F} < 1\), the integrand has a pole at \(\cos \theta' = s\), and in order to make the integral meaningful this pole in the plane of the complex variable \(\cos \theta'\) must be avoided by some definite rule. This adds an imaginary part to the integral; the frequency \(\omega\) therefore also acquires an imaginary part (for a given real k), and the wave is damped. The physical significance of the equation \(\cos\theta = u_{0}/v_{F}\), corresponding to the pole, is that this is the condition for the quasi-particles to emit Cherenkov waves of zero sound. †
+where \(\nu\) has been replaced by another unknown function \(\tilde{\nu} = (s - \cos \theta)\nu\). When \(s = \omega / k v_{F} < 1\), the integrand has a pole at \(\cos \theta' = s\), and in order to make the integral meaningful this pole in the plane of the complex variable \(\cos \theta'\) must be avoided by some definite rule. This adds an imaginary part to the integral; the frequency \(\omega\) therefore also acquires an imaginary part (for a given real k), and the wave is damped. The physical significance of the equation \(\cos\theta = u_{0}/v_{F}\), corresponding to the pole, is that this is the condition for the quasi-particles to emit Cherenkov waves of zero sound.\footnote{This is called Landau damping; it will be discussed in detail in connection with plasma oscillations, in the last volume of the course. The rule for avoiding the pole in the integral is given by replacing \(\omega\) by \(\omega + i0\) (i.e. \(s \rightarrow s + i0\) ); this signifies that the perturbation is made finite at all previous times (including \(t \rightarrow -\infty\) ).}
 
 % Source PDF p. 27
 As an example, let us consider the case where \(F(\vartheta)\) is a constant \(F_{0}\). The integral on the right of \eqref{eq:4.12} is then independent of the angles \(\theta\) and \(\phi\), and the required function v is therefore
-\begin{equation*}\archiveformula{v = \text{ constant } \times \frac{\cos \theta}{s - \cos \theta}.}\tag{4.14}\label{eq:4.14}\end{equation*}
-
-The Fermi surface thus becomes a surface of revolution elongated in the forward direction of wave propagation and flattened in the opposite direction. This anisotropy is a consequence of the non-equilibrium state of the liquid in each of its volume elements: in equilibrium, all properties of the liquid must be isotropic, and the Fermi surface must therefore be spherical. For comparison, it may be mentioned that an ordinary sound wave corresponds to a spherical Fermi surface with oscillating radius (the limiting momentum \(p_{F}\) varies with the density of the liquid), shifted as a whole by an amount depending on the velocity of the liquid in the wave; the corresponding function v is \(v = \delta p_{F} + \frac{1}{2} \times \cos \theta\).
+\begin{equation*}\archiveformula{\nu = \text{ constant } \times \frac{\cos \theta}{s - \cos \theta}.}\tag{4.14}\label{eq:4.14}\end{equation*}
+The Fermi surface thus becomes a surface of revolution elongated in the forward direction of wave propagation and flattened in the opposite direction. This anisotropy is a consequence of the non-equilibrium state of the liquid in each of its volume elements: in equilibrium, all properties of the liquid must be isotropic, and the Fermi surface must therefore be spherical. For comparison, it may be mentioned that an ordinary sound wave corresponds to a spherical Fermi surface with oscillating radius (the limiting momentum \(p_{F}\) varies with the density of the liquid), shifted as a whole by an amount depending on the velocity of the liquid in the wave; the corresponding function \(\nu\) is \(\nu = \delta p_{F} + \text{constant} \times \cos \theta\).
 
 To find the zero sound wave propagation velocity \(u_{0}\), we substitute \eqref{eq:4.14} in \eqref{eq:4.12}:
 \begin{equation*}\archiveformula{F_{0} \int_{0}^{\pi} \frac{\cos \theta}{s - \cos \theta} \frac{2 \pi \sin \theta d \theta}{4 \pi} = 1.}\end{equation*}
-
 On integrating, we get an equation which implicitly determines \(u_0\) for a given value of \(F_0\):
 \begin{equation*}\archiveformula{\frac{1}{2} s \log \frac{s + 1}{s - 1} - 1 = 1 / F_{0}.}\tag{4.15}\label{eq:4.15}\end{equation*}
-
 The function on the left decreases from infinity to zero when s varies from 1 to \(\infty\), and is always positive. Hence it follows that the waves concerned can exist only when \(F_{0} > 0\). It should be emphasized that the possibility of propagation of zero sound thus depends on the properties of the interaction of the quasi-particles in the Fermi liquid.
 
 When \(F_0 \to 0\), \eqref{eq:4.15} shows that \(s\) tends to unity:
 \begin{equation*}\archiveformula{s - 1 \approx \frac{2}{e^{2}} e^{- 2 / F_{0}}.}\tag{4.16}\label{eq:4.16}\end{equation*}
-
-\archivenote{† This is called Landau damping; it will be discussed in detail in connection with plasma oscillations, in the last volume of the course. The rule for avoiding the pole in the integral is given by replacing \(\omega\) by \(\omega + i0\) (i.e. \(s \rightarrow s + i0\) ); this signifies that the perturbation is made finite at all previous times (including \(t \rightarrow -\infty\) ).}
-
+% Note attached at its original reference.
 % Source PDF p. 28
-This case has more general significance than \eqref{eq:4.15} (in which it is assumed that \(F\) is a constant \(\equiv F_0\) ): it corresponds to zero sound in an almost ideal Fermi gas for any function \(F(\vartheta)\). An almost ideal gas has \(F(\vartheta)\) small in magnitude. It is seen from \eqref{eq:4.12} that \(s\) is then close to 1, and \(v\) is appreciably different from zero only for small angles \(\theta\). Hence, considering only the range of small angles, we can replace \(F(\vartheta)\) on the right of \eqref{eq:4.12} by its value when \(\vartheta = 0\) (which corresponds to \(\theta = \theta' = 0\) ). We then return to \eqref{eq:4.14} and \eqref{eq:4.16}, with the constant \(F_0\) replaced by \(F(0)^+\). In a slightly non-ideal gas, the velocity of zero sound exceeds that of ordinary sound by a factor \(\sqrt{3}\): for the former \(u_0 \approx v_F\), and for the latter \eqref{eq:2.17} gives (with \(F\) neglected and \(m \approx m^*\) ) \(u^2 \approx p_F^2 / 3m^{*2} = v_F^2 / 3\).
+This case has more general significance than \eqref{eq:4.15} (in which it is assumed that \(F\) is a constant \(\equiv F_0\) ): it corresponds to zero sound in an almost ideal Fermi gas for any function \(F(\vartheta)\). An almost ideal gas has \(F(\vartheta)\) small in magnitude. It is seen from \eqref{eq:4.12} that \(s\) is then close to 1, and \(\nu\) is appreciably different from zero only for small angles \(\theta\). Hence, considering only the range of small angles, we can replace \(F(\vartheta)\) on the right of \eqref{eq:4.12} by its value when \(\vartheta = 0\) (which corresponds to \(\theta = \theta' = 0\) ). We then return to \eqref{eq:4.14} and \eqref{eq:4.16}, with the constant \(F_0\) replaced by \(F(0)\)\footnote{Vibrations corresponding to zero sound in a slightly non-ideal Fermi gas were first discussed by Yu. L. Klimontovich and V. P. Silin (1952).}. In a slightly non-ideal gas, the velocity of zero sound exceeds that of ordinary sound by a factor \(\sqrt{3}\): for the former \(u_0 \approx v_F\), and for the latter \eqref{eq:2.17} gives (with \(F\) neglected and \(m \approx m^*\) ) \(u^2 \approx p_F^2 / 3m^{*2} = v_F^2 / 3\).
 
-In the general case of an arbitrary function \(F(\theta)\), the solution of \eqref{eq:4.12} is not unique. The equation, in principle, allows the existence of various types of zero sound differing in the angular dependence of the amplitude \(v(\theta, \phi)\) and propagated at various velocities. As well as the axially symmetrical solutions \(v(\theta)\), there can also exist asymmetric solutions in which \(v\) contains azimuthal factors \(e^{\pm im\phi}\) with integral \(m\) (see Problem). For all such solutions, the integral \(\int v \, do = 0\), i.e. the volume within the Fermi surface is fixed. This means that the vibrations do not alter the density of the liquid.
+In the general case of an arbitrary function \(F(\vartheta)\), the solution of \eqref{eq:4.12} is not unique. The equation, in principle, allows the existence of various types of zero sound differing in the angular dependence of the amplitude \(\nu(\theta, \phi)\) and propagated at various velocities. As well as the axially symmetrical solutions \(\nu(\theta)\), there can also exist asymmetric solutions in which \(\nu\) contains azimuthal factors \(e^{\pm im\phi}\) with integral \(m\) (see Problem). For all such solutions, the integral \(\int \nu \, do = 0\), i.e. the volume within the Fermi surface is fixed. This means that the vibrations do not alter the density of the liquid.
 
 The possibility of wave propagation in a Fermi liquid at absolute zero implies that its energy spectrum may contain a branch corresponding to elementary excitations with momentum \(p = \hbar k\) and energy \(\varepsilon = \hbar\omega = u_{0}p\), which are "quanta of zero sound". The fact that zero sound (with any k) can have an arbitrary (small) intensity means, in terms of the elementary excitations, that these can occupy their quantum states in any numbers; that is, they obey Bose statistics and form what is called the Bose branch of the spectrum of the Fermi liquid. It must be stressed, however, that in the Landau theory it would be improper to apply the corrections, corresponding to this branch, to the thermodynamic quantities for the Fermi liquid, since these contain higher powers of the temperature ( \(T^{3}\) in the specific heat) than even the first corrections to the approximate theory given above.
 

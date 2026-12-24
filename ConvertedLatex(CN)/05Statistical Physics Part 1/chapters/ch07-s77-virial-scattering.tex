@@ -5,14 +5,11 @@
 
 在我们感兴趣的近似下,在确定热力学势 \(\Omega\) 的公式\eqref{eq:35.3}中只要保留对 N 求和的前三项
 \begin{equation*}\archiveformula{\Omega = - T \ln \left[ 1 + \sum_{n} \mathrm{e}^{\left(\mu - E_{1 n}\right) / T} + \sum_{n} \mathrm{e}^{\left(2 \mu - E_{2 n}\right) / T} \right].}\tag{77.1}\label{eq:77.1}\end{equation*}
-
 在这里 \(E_{1n}\) 代表单个原子的能级，而 \(E_{2n}\) 代表两个相互作用的原子所构成系统的能级。我们的目的只在于计算由原子直接相互作用而引起的那些热力学量修正项；量子力学交换效应引起的修正项在理想气体中就已经有，决定于公式\eqref{eq:56.15}，根据这一公式，第二位力系数的交换部分（在玻色统计的情形下）等于
 \begin{equation*}\archiveformula{B_{\mathrm{exch}} = - \frac{1}{2} \left(\frac{\pi \hbar^{2}}{m T}\right)^{3 / 2}.}\tag{77.2}\label{eq:77.2}\end{equation*}
 由此可见,我们的问题归结为计算和式
 \begin{equation*}\archiveformula{Z^{(2)} = \sum_{n} \exp \frac{2 \mu - E_{2 n}}{T},}\end{equation*}
-
 \archivenote{① 在 \(P \to 0\) 时的上反转点 \(T_{\mathrm{inv}} = \frac{2a}{b}\) 对应于 \hyperref[sec:74]{\S~74} 末尾所考虑的情形. 小压强下的气体下反转点可能由于气体凝聚为液体而不存在.}
-
 % Source PDF p. 224
 并且从中应该减去对于两个无相互作用原子会得到的表达式.
 
@@ -21,34 +18,27 @@
 
 如果用 \(Z_{int}\) 表示和式 \(Z^{(2)}\) 中与粒子相互作用相关的部分,那么我们就可以把 \(\Omega\) 写成形式
 \begin{equation*}\archiveformula{\Omega = \Omega_{\mathrm{id}} - T V \mathrm{e}^{2 \mu / T} \left(\frac{m T}{\pi \hbar^{2}}\right)^{3 / 2} Z_{\mathrm{int}}.}\end{equation*}
-
 把第二项考虑为对第一项的微小增量，并（借助理想气体的化学势公式\eqref{eq:45.5})用 \(T, V\) 和 \(N\) 来表示它，我们就得到自由能的表达式
 \begin{equation*}\archiveformula{F = F_{\mathrm{id}} - T \frac{8 N^{2}}{V} \left(\frac{\pi \hbar^{2}}{m T}\right)^{3 / 2} Z_{\mathrm{int}}.}\end{equation*}
-
 求对 V 的导数, 就得到压强, 位力系数中我们所感兴趣的由原子相互作用引起的部分等于
 \begin{equation*}\archiveformula{B_{\mathrm{int}} (T) = - 8 \left(\frac{\pi \hbar^{2}}{m T}\right)^{3 / 2} Z_{\mathrm{int}}.}\tag{77.3}\label{eq:77.3}\end{equation*}
 
 能级 \(\varepsilon\) 的谱由负值的离散谱（对应于原子的有限相对运动）和正值的连续谱（无限运动）组成。前者我们用 \(\varepsilon_{n}\) 来代表；后者可以写成 \(\frac{p^2}{m}\) 的形式，其中 \(p\) 是彼此相距很远的原子的相对运动动量。对离散谱的求和
 \begin{equation*}\archiveformula{\sum_{n} \mathrm{e}^{\left| \varepsilon_{n} \right| / T}}\end{equation*}
-
 整个包含在 \(Z_{\mathrm{int}}\) 内. 而对连续谱的积分中必须把对应于无相互作用粒子的自由运动的那一部分分离出来. 为此, 我们采用以下的方法.
 
 轨道角动量为 \(l\) 且有正能量 \(\frac{p^2}{m}\) 的定态波函数在距离 \(r\) 很大时具有渐近形式
 \begin{equation*}\archiveformula{\psi = \frac{\text{\text{常数}}}{r} \mathrm{sin} \Big(\frac{p}{\hbar} r - \frac{l \pi}{2} + \delta_{l} \Big),}\end{equation*}
 式中相移 \(\delta_{l} = \delta_{l}(p)\) 依赖于势场 \(U_{12}(r)\) 的具体形式（参看本教程第三卷 §33）. 我们形式地假定：距离 \(r\) 的变化区域限制在一个很大的但有限的数值 \(R\) 以内.
-
 % Source PDF p. 225
 于是动量 p 只能取一系列离散的值, 它们由要求当 r = R 时, \(\psi\) 变为 0 的边界条件予以确定:
 \begin{equation*}\archiveformula{\frac{p}{\hbar} R - \frac{l \pi}{2} + \delta_{l} = s \pi ,}\end{equation*}
 式中 \(s\) 是整数. 但是当 \(R\) 很大时, 这一系列 \(p\) 值非常稠密, 和式
 \begin{equation*}\archiveformula{\sum_{p} \mathrm{e}^{- p^{2} / m T}}\end{equation*}
-
 可以变换为积分. 为此, 将给定 \(l\) 的求和项乘以
 \begin{equation*}\archiveformula{\mathrm{d} s = \frac{1}{\pi} \left(\frac{R}{\hbar} + \frac{\mathrm{d} \delta_{l}}{\mathrm{d} p}\right) \mathrm{d} p,}\end{equation*}
-
 并对 dp 积分, 然后还应该把结果乘以 \(2l + 1\) (轨道角动量取向的简并度), 再对 l 求和:
 \begin{equation*}\archiveformula{\sum_{p} \mathrm{e}^{- p^{2} / m T} = \frac{1}{\pi} \sum_{l} (2 l + 1) \int_{0}^{\infty} \left(\frac{R}{\hbar} + \frac{\mathrm{d} \delta_{l}}{\mathrm{d} p}\right) \mathrm{e}^{- p^{2} / m T} \mathrm{d} p.}\end{equation*}
-
 遵循玻色统计且无自旋的粒子,其波函数的坐标部分应该是对称的;这就意味着只允许偶数的 l,因此对 l 的求和只对所有偶数求.
 
 自由运动时所有的相移 \(\delta_{l}=0\). 因此, \(\delta_{l}=0\) 时仍留下的表达式是和式中与原子相互作用无关的部分, 应去除. 于是, 我们得到所求的 \(Z_{int}\) 的表达式如下:
@@ -60,7 +50,6 @@
 \begin{equation*}\archiveformula{f (\theta) = \frac{\hbar}{2 \mathrm{i} p} \sum_{l} (2 l + 1) \left(\mathrm{e}^{2 \mathrm{i} \delta_{l}} - 1\right) \mathrm{P}_{l} (\cos \theta),}\end{equation*}
 式中 \(P_{l}\) 是勒让德多项式, \(\theta\) 是入射方向和散射方向之间的夹角; 在这里的情形下, 求和对所有偶数值 l 求. 因而, 有可能用散射振幅表示 \eqref{eq:77.4} 中的积分. 具体地说, 直接把 \(f(\theta)\) 的表达式代入, 很容易验证有如下的关系式成立:
 \begin{equation*}\archiveformula{\begin{array}{r l} \sum_{l} (2 l + 1) \frac{\mathrm{d} \delta_{l}}{\mathrm{d} p} & = \frac{1}{2 \hbar} \frac{\mathrm{d}}{\mathrm{d} p} \left\{p [ f (0) + f^{*} (0) ] \right\} + \\ & + \frac{\mathrm{i}}{4 \pi \hbar^{2}} \int p^{2} \left(f \frac{\partial f^{*}}{\partial p} - f^{*} \frac{\partial f}{\partial p}\right) \mathrm{d} o. \end{array}}\end{equation*}
-
 上式左边的和式正好出现在\eqref{eq:77.4}的被积式中,将上式代入\eqref{eq:77.4},并对其中一项作分部积分,结果我们得到:
 % Source PDF p. 226
 \begin{equation*}\archiveformula{\begin{array}{l} Z_{\text{int}} = \sum_{n} \mathrm{e}^{| \varepsilon_{n} | / T} + \frac{1}{\pi \hbar m T} \int_{0}^{\infty} p^{2} \mathrm{e}^{- p^{2} / m T} [ f (0) + f^{*} (0) ] \mathrm{d} p + \\ + \frac{\mathrm{i}}{(2 \pi \hbar)^{2}} \iint p^{2} \mathrm{e}^{- p^{2} / m T} \left(f \frac{\partial f^{*}}{\partial p} - f^{*} \frac{\partial f}{\partial p}\right) \mathrm{d} p \mathrm{d} o. \end{array}}\tag{77.6}\label{eq:77.6}\end{equation*}

@@ -7,49 +7,43 @@ The diffusion equations are the equations of continuity for the electrons (e) an
 \begin{equation*}\archiveformula{\left. \begin{array}{l} \partial N_{e} / \partial t + \operatorname{div} i_{e} = 0, \\ \partial N_{i} / \partial t + \operatorname{div} i_{i} = 0, \end{array} \right\}}\tag{25.1}\label{eq:25.1}\end{equation*}
 the fluxes being expressed in terms of the number densities of particles and their gradients by
 \begin{equation*}\archiveformula{\left. \begin{array}{l} \mathbf{i}_{e} = - N_{e} b_{e} e \mathbf{E} - D_{e} \nabla N_{e}, \\ \mathbf{i}_{i} = \quad N_{i} b_{i} e \mathbf{E} - D_{i} \nabla N_{i}, \end{array} \right\}}\tag{25.2}\label{eq:25.2}\end{equation*}
-where \(D_{e}\) and \(D_{i}\) are the diffusion coefficients and \(b_{e}\) and \(b_{i}\) the mobilities of the electrons and ions. † These are related by the Einstein formulae
+where \(D_{e}\) and \(D_{i}\) are the diffusion coefficients and \(b_{e}\) and \(b_{i}\) the mobilities of the electrons and ions.\footnote{The ion charge is taken to be \(z_{i} = 1\), as is usually true when the degree of ionization of the gas is small.} These are related by the Einstein formulae
 \begin{equation*}\archiveformula{D_{e} = T b_{e}, \quad D_{i} = T b_{i},}\tag{25.3}\label{eq:25.3}\end{equation*}
 which express the condition for the fluxes \eqref{eq:25.2} to be zero in equilibrium. Using these relations and expressing the field in terms of its potential by \(E = -\nabla \varphi\), we can rewrite equations \eqref{eq:25.1} as
-\begin{equation*}\archiveformula{\partial N_{c} / \partial t = D_{r} \operatorname{div} [ \nabla N_{c} - (e N_{c} / T) \nabla \varphi ],}\tag{25.4}\label{eq:25.4}\end{equation*}
+\begin{equation*}\archiveformula{\partial N_{e} / \partial t = D_{e} \operatorname{div} [ \nabla N_{e} - (e N_{e} / T) \nabla \varphi ],}\tag{25.4}\label{eq:25.4}\end{equation*}
 \begin{equation*}\archiveformula{\partial N_{i} / \partial t = D_{i} \operatorname{div} [ \nabla N_{i} + (e N_{i} / T) \nabla \varphi ].}\tag{25.5}\label{eq:25.5}\end{equation*}
-
 To these we must add Poisson's equation for the potential:
-\begin{equation*}\archiveformula{\Delta \varphi = - 4 \pi e (N_{i} - N_{\epsilon}).}\tag{25.6}\label{eq:25.6}\end{equation*}
+\begin{equation*}\archiveformula{\Delta \varphi = - 4 \pi e (N_{i} - N_{e}).}\tag{25.6}\label{eq:25.6}\end{equation*}
 
-†The ion charge is taken to be \(z_{i} = 1\), as is usually true when the degree of ionization of the gas is small.
+% Note restored.
 
 % Source PDF p. 116
-The equations \eqref{eq:25.4}-\eqref{eq:25.6} are considerably simplified if the densities \(N_{\epsilon}\) and \(N_{i}\) have almost homogeneous distributions. We can then put \(N_{\epsilon} \approx N_{i} \approx \text{constant} \equiv N_{0}\) in the coefficients of \(\nabla \varphi\) in \eqref{eq:25.4} and \eqref{eq:25.5}, and eliminate \(\varphi\) by means of \eqref{eq:25.6}. The result is
+The equations \eqref{eq:25.4}-\eqref{eq:25.6} are considerably simplified if the densities \(N_{e}\) and \(N_{i}\) have almost homogeneous distributions. We can then put \(N_{e} \approx N_{i} \approx \text{constant} \equiv N_{0}\) in the coefficients of \(\nabla \varphi\) in \eqref{eq:25.4} and \eqref{eq:25.5}, and eliminate \(\varphi\) by means of \eqref{eq:25.6}. The result is
 \begin{equation*}\archiveformula{\frac{\partial N_{e}}{\partial t} = D_{e} \left[ \Delta N_{e} - \frac{N_{e} - N_{i}}{a^{2}} \right],}\tag{25.7}\label{eq:25.7}\end{equation*}
 \begin{equation*}\archiveformula{\frac{\partial N_{i}}{\partial t} = D_{i} \left[ \triangle N_{i} + \frac{N_{e} - N_{i}}{a^{2}} \right],}\tag{25.8}\label{eq:25.8}\end{equation*}
 where \(a^{-2}=4\pi e^{2}N_{0}/T\), and a is the Debye length for electrons or ions; see \hyperref[sec:31]{\S~31} below.
 
 Although the electron and ion scattering cross-sections are in general of the same order of magnitude, their diffusion coefficients are quite different, because of the difference in their mean thermal speeds \(v_{T}\):
-\begin{equation*}\archiveformula{D_{c} / D_{i} \sim v_{T c} / v_{T i} \sim \sqrt{(M / m)},}\tag{25.9}\label{eq:25.9}\end{equation*}
-so that \(D_{c} \gg D_{i}\). This results in some unusual features of the diffusion process.
+\begin{equation*}\archiveformula{D_{e} / D_{i} \sim v_{T e} / v_{T i} \sim \sqrt{(M / m)},}\tag{25.9}\label{eq:25.9}\end{equation*}
+so that \(D_{e} \gg D_{i}\). This results in some unusual features of the diffusion process.
 
 Let us consider the variation with time of a slight perturbation of the electron and ion densities, whose characteristic dimensions \(L \gg a\). In the initial stage of the process, when the variable parts of the densities are \(|\delta N_e| \sim |\delta N_i| \sim |\delta N_e - \delta N_i|\), the first terms on the right of equations \eqref{eq:25.7} and \eqref{eq:25.8} are small in comparison with the second terms:
-\begin{equation*}\archiveformula{\Delta N_{\epsilon} \sim \delta N_{\epsilon} / L^{2} \ll (\delta N_{\epsilon} - \delta N_{1}) / a^{2}.}\tag{25.10}\label{eq:25.10}\end{equation*}
-
+\begin{equation*}\archiveformula{\Delta N_{e} \sim \delta N_{e} / L^{2} \ll (\delta N_{e} - \delta N_{i}) / a^{2}.}\tag{25.10}\label{eq:25.10}\end{equation*}
 Noting also that from \eqref{eq:25.9} \(|\partial N_i / \partial t| \ll |\partial N_e / \partial t|\), we have
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} (\delta N_{e} - \delta N_{i}) = - (D_{e} / a^{2}) (\delta N_{e} - \delta N_{i}),}\end{equation*}
 whence
 \begin{equation*}\archiveformula{\delta N_{e} - \delta N_{i} = (\delta N_{e} - \delta N_{i})_{0} \exp (- D_{e} t / a^{2}).}\tag{25.11}\label{eq:25.11}\end{equation*}
-
 From this, we see that in a time \(\tau_{e1} \sim a^2 / D_e\) the difference \(|\delta N_e - \delta N_i|\) becomes small in comparison with \(\delta N_e\) and \(\delta N_i\) themselves, i.e. the gas becomes quasi-neutral.
 
 The next stage of the process consists in the development of the electron distribution to reach the equilibrium form (for a given ion distribution), determined by the condition for the right-hand side of \eqref{eq:25.7} to be zero:
 \begin{equation*}\archiveformula{\delta N_{e} - \delta N_{i} = a^{2} \triangle N_{e} \approx a^{2} \triangle N_{i} \sim (a^{2} / L^{2}) \delta N_{i}.}\tag{25.12}\label{eq:25.12}\end{equation*}
-
 This stage follows the diffusion equation \eqref{eq:25.7}, with the characteristic time \(\tau_{e2}\sim L^{2}/D_{e}\), which is small compared with the characteristic ion diffusion time \(\tau_{i}\sim L^{2}/D_{i}\); the ion distribution may therefore still be regarded as unaltered.
 
 % Source PDF p. 117
 The final relaxation of the electron and ion density perturbations takes place according to \eqref{eq:25.8}, which after the substitution of \eqref{eq:25.12} becomes
 \begin{equation*}\archiveformula{\partial N_{i} / \partial t = 2 D_{i} \Delta N_{i}.}\tag{25.13}\label{eq:25.13}\end{equation*}
-
 Thus, during a time \(\sim\tau_{n}\), the electrons and ions diffuse together ( \(\delta N_{e}\approx\delta N_{i}\) ) with a diffusion coefficient twice that of the ions; this process is called ambipolar diffusion. Half of the coefficient is due to the intrinsic diffusion of the ions, and half to the electric field resulting from the accelerating electrons.
 
 Lastly, let us note that equation \eqref{eq:25.13} has a broader range of applicability than follows from the proof given. Even if the perturbation is not weak, the movement of the electrons quickly gives them a Boltzmann distribution in the field and equalizes the electron and ion densities, i.e. leads to quasi-neutrality. Then
-\begin{equation*}\archiveformula{N_{e} = N_{i} = N_{0} e^{e c / T}, \quad e \varphi = T \log (N_{i} / N_{0}).}\tag{25.14}\label{eq:25.14}\end{equation*}
-
+\begin{equation*}\archiveformula{N_{e} = N_{i} = N_{0} e^{e \varphi / T}, \quad e \varphi = T \log (N_{i} / N_{0}).}\tag{25.14}\label{eq:25.14}\end{equation*}
 Substitution of \eqref{eq:25.14} in \eqref{eq:25.5} again gives \eqref{eq:25.13}, but without the assumption that the perturbation is small.

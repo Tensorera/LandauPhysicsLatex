@@ -5,14 +5,11 @@
 
 D 对 E 的线性依赖关系, 在介电体为各向同性这一最重要的情况下, 具有特别简单的形式. 显然, 在各向同性的介电体内, 矢量 D 和 E 的方向应该相同. 因此, 它们之间的线性关系归结为简单的比例关系\footnote{假定 D 与 E 同时变为零的这种依赖关系, 严格说来, 只有在物理性质 (组分、温度等) 为均匀的介电体内才是正确的. 在非均匀物体内即使 E = 0, D 的值也可以不为零, 其值由随物体位置变化的热力学量的梯度来决定. 不过这些项总是很小, 因此我们今后甚至在不均匀物体内也将用 \eqref{eq:7.1} 式.}:
 \begin{equation*}\archiveformula{\boldsymbol{D} = \varepsilon \boldsymbol{E},}\tag{7.1}\label{eq:7.1}\end{equation*}
-
 系数 \(\varepsilon\) 称为物质的介电常量, 它是物质的热力学状态的函数.
 
 和电感应强度一样, 极化强度也和电场成正比:
 \begin{equation*}\archiveformula{\boldsymbol{P} = \varkappa \boldsymbol{E} \equiv \frac{\varepsilon - 1}{4 \pi} \boldsymbol{E}.}\tag{7.2}\label{eq:7.2}\end{equation*}
-
-\archivenote{① 也就是指相互接触物体的组分、温度等. 如果介电体是晶体, 则表面应是晶面.}
-
+% 原注已归入引用处。
 % Source PDF p. 65
 量 \(\varkappa\) 称为物质的极化系数 (或物质的介电极化率). 下面 (\hyperref[sec:14]{\S~14}) 将证明. 介电常量总是大于 1; 因而极化率也永远是正的. 可以认为, 稀疏介电体 (气体) 的极化率与其密度成正比.
 
@@ -22,13 +19,10 @@ D 对 E 的线性依赖关系, 在介电体为各向同性这一最重要的情�
 
 在均匀介电体内, \(\varepsilon = \mathrm{const}\), 于是从方程 \(\operatorname{div} D = 0\) 得出 \(\operatorname{div} P = 0\). 根据 \eqref{eq:6.3} 式的定义, 这表明这种物体内不存在体电荷密度 (面电荷密度\eqref{eq:6.4}, 一般说来并不为零). 相反地, 如果介电体不是均匀的, 我们就得到不为零的体电荷密度:
 \begin{equation*}\archiveformula{\overline{{\rho}} = - \operatorname{div} \boldsymbol{P} = - \operatorname{div} \frac{\varepsilon - 1}{4 \pi \varepsilon} \boldsymbol{D} = - \frac{\boldsymbol{D}}{4 \pi} \cdot \mathrm{grad} \frac{\varepsilon - 1}{\varepsilon} = - \frac{\boldsymbol{E}}{4 \pi \varepsilon} \cdot \mathrm{grad} \varepsilon .}\end{equation*}
-
 如果按照 \(E = -\mathrm{grad}\varphi\) 引入电势, 则方程 \eqref{eq:6.1} 自动满足, 而方程 \(\operatorname{div} D = \operatorname{div} \varepsilon E = 0\) 给出
 \begin{equation*}\archiveformula{\operatorname{div} (\varepsilon \operatorname{grad} \varphi) = 0.}\tag{7.4}\label{eq:7.4}\end{equation*}
-
 这个方程只在均匀介电体内才变成通常的拉普拉斯方程. 边界条件 \eqref{eq:7.3} 可以改写成如下的电势条件:
 \begin{equation*}\archiveformula{\left. \begin{array}{c} \varphi_{1} = \varphi_{2}, \\ \varepsilon_{1} \frac{\partial \varphi_{1}}{\partial n} = \varepsilon_{2} \frac{\partial \varphi_{2}}{\partial n}, \end{array} \right\}}\tag{7.5}\label{eq:7.5}\end{equation*}
-
 (电势的切向导数连续性条件与 \(\varphi\) 本身的连续性条件完全等价).
 
 在分块均匀的介电体内, 对每一均匀部分, 方程 \eqref{eq:7.4} 都约化成拉普拉斯方程 \(\Delta \varphi = 0\), 于是介电常量只是通过条件 \eqref{eq:7.5} 出现在问题的解内. 但是这些条件只包含互相接触的两种介质的介电常量之比. 特别是, 求解被介电常量为 \(\varepsilon_{1}\) 的介电体所包围的介电常量为 \(\varepsilon_{2}\) 的介电体的静电学问题, 就归结为求解真空内介电常量为 \(\varepsilon_{2} / \varepsilon_{1}\) 的介电体的静电学问题.
@@ -36,6 +30,6 @@ D 对 E 的线性依赖关系, 在介电体为各向同性这一最重要的情�
 现在我们来研究一个问题: 如果导体不是在真空内, 而是处于各向同性均匀介电体包围之中, 前一节所得到的关于导体静电场的结果应如何改变? 在两种情况下, 电势的分布都可用方程 \(\Delta \varphi = 0\) 来描写, 其边界条件仍为在导体表面 \(\varphi\) 保持不变, 所不同的只是原来的电场法向分量与面电荷密度的关系式 \(E_{n} = -\partial \varphi / \partial n = 4\pi \sigma\), 现在换成了
 \begin{equation*}\archiveformula{D_{n} = - \varepsilon \frac{\partial \varphi}{\partial n} = 4 \pi \sigma .}\tag{7.6}\label{eq:7.6}\end{equation*}
 % Source PDF p. 66
-由此可见, 真空内带电导体的电场问题的解, 可通过对电势和电荷作形式代换: \(\varphi \rightarrow \varepsilon \varphi\), \(e \rightarrow e\), 或者 \(\varphi \rightarrow \varphi\), \(e \rightarrow e / \varepsilon\), 转换成介电体内相同问题的解. 当导体的电荷给定时, 电势和电场强度与它们在真空内的数值比较, 减小为原来的 \(1 / \varepsilon\): 场的这种减小可以直观地解释为导体上的电荷被邻接的极化介电体上的面电荷所部分“屏蔽”的结果. 如果导体的电势保持不变, 则电场也保持不变, 但导体的电荷增加为原来的 \(\varepsilon\) 倍①.
+由此可见, 真空内带电导体的电场问题的解, 可通过对电势和电荷作形式代换: \(\varphi \rightarrow \varepsilon \varphi\), \(e \rightarrow e\), 或者 \(\varphi \rightarrow \varphi\), \(e \rightarrow e / \varepsilon\), 转换成介电体内相同问题的解. 当导体的电荷给定时, 电势和电场强度与它们在真空内的数值比较, 减小为原来的 \(1 / \varepsilon\): 场的这种减小可以直观地解释为导体上的电荷被邻接的极化介电体上的面电荷所部分“屏蔽”的结果. 如果导体的电势保持不变, 则电场也保持不变, 但导体的电荷增加为原来的 \(\varepsilon\) 倍\footnote{特别是由此得出, 在电容器中充满介电体的情况下, 电容器的电容增加为原来的 \(\varepsilon\) 倍.}.
 
 最后应该指出, 在静电学中, 可以形式地把导体 (未带电的) 看作为介电常量为无限大的物体, 这也就是说导体对外电场的影响和 \(\varepsilon \to \infty\) 的介电体 (相同形状的) 所产生的影响相同. 实际上, 由于电感应强度 \(D\) 的边界条件是有限的, 因此在物体内部, 即使在 \(\varepsilon \to \infty\) 时, 电感应强度也必须保持为有限, 表明在这种场内 \(E = 0\), 这和导体的性质是一致的.

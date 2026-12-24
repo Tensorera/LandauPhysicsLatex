@@ -5,52 +5,43 @@ In \hyperref[sec:17]{\S~17}, we derived the equation of motion of a charge in a 
 
 The principle of least action states
 \begin{equation*}\archiveformula{\delta S = \delta \int_{a}^{b} \left(- m c d s - \frac{e}{c} A_{i} d x^{i}\right) = 0.}\tag{23.1}\label{eq:23.1}\end{equation*}
-
 Noting that \(ds = \sqrt{dx_i dx^i}\), we find (the limits of integration \(a\) and \(b\) are omitted for brevity):
 \begin{equation*}\archiveformula{\delta S = - \int \left(m c \frac{d x_{i} d \delta x^{i}}{d s} + \frac{e}{c} A_{i} d \delta x^{i} + \frac{e}{c} \delta A_{i} d x^{i}\right) = 0.}\end{equation*}
 
 We integrate the first two terms in the integrand by parts. Also, in the first term we set \(dx_{i}/ds = u_{i}\), where \(u_{i}\) are the components of the four-velocity. Then
 \begin{equation*}\archiveformula{\int \left(m c d u_{i} \delta x^{i} + \frac{e}{c} \delta x^{i} d A_{i} - \frac{e}{c} \delta A_{i} d x^{i}\right) - \left[ \left(m c u_{i} + \frac{e}{c} A_{i}\right) \delta x^{i} \right] = 0.}\tag{23.2}\label{eq:23.2}\end{equation*}
-
 The second term in this equation is zero, since the integral is varied with fixed coordinate values at the limits. Furthermore:
 \begin{equation*}\archiveformula{\delta A_{i} = \frac{\partial A_{i}}{\partial x^{k}} \delta x^{k}, \quad d A_{i} = \frac{\partial A_{i}}{\partial x^{k}} d x^{k},}\end{equation*}
 and therefore
 \begin{equation*}\archiveformula{\int \left(m c d u_{i} \delta x^{i} + \frac{e}{c} \frac{\partial A_{i}}{\partial x^{k}} \delta x^{i} d x^{k} - \frac{e}{c} \frac{\partial A_{i}}{\partial x^{k}} d x^{i} \delta x^{k}\right) = 0.}\end{equation*}
-
 In the first term we write \(du_{i} = (du_{i} / ds)ds\), in the second and third, \(dx^{i} = u^{i}ds\). In addition, in the third term we interchange the indices \(i\) and \(k\) (this changes nothing since the indices \(i\) and \(k\) are summed over). Then
 \begin{equation*}\archiveformula{\int \left[ m c \frac{d u_{i}}{d s} - \frac{e}{c} \left(\frac{\partial A_{k}}{\partial x^{i}} - \frac{\partial A_{i}}{\partial x^{k}}\right) u^{k} \right] \delta x^{i} d s = 0.}\end{equation*}
-
 % Source PDF p. 73
-In view of the arbitrariness of \(\delta x^{t}\), it follows that the integrand is zero, that is,
+In view of the arbitrariness of \(\delta x^i\), it follows that the integrand is zero, that is,
 \begin{equation*}\archiveformula{m c \frac{d u_{i}}{d s} = \frac{e}{c} \left(\frac{\partial A_{k}}{\partial x^{i}} - \frac{\partial A_{i}}{\partial x^{k}}\right) u^{k}.}\end{equation*}
-
 We now introduce the notion
 \begin{equation*}\archiveformula{F_{i k} = \frac{\partial A_{k}}{\partial x^{i}} - \frac{\partial A_{i}}{\partial x^{k}}.}\tag{23.3}\label{eq:23.3}\end{equation*}
-
-The antisymmetric tensor \(F_{ik}\) is called the electromagnetic field tensor. The equation of motion then takes the form:
+The antisymmetric tensor \(F_{ik}\) is called the \emph{electromagnetic field tensor}. The equation of motion then takes the form:
 \begin{equation*}\archiveformula{m c \frac{d u^{i}}{d s} = \frac{e}{c} F^{i k} u_{k}.}\tag{23.4}\label{eq:23.4}\end{equation*}
 
 These are the equations of motion of a charge in four-dimensional form.
 
-The meaning of the individual components of the tensor \(F_{ik}\) is easily seen by substituting the values \(A_{i} = (\phi, -\mathbf{A})\) in the definition \eqref{eq:23.3}. The result can be written as a matrix in which the index i = 0, 1, 2, 3 labels the rows, and the index k the columns:
-\begin{equation*}\archiveformula{F_{i k} = \left( \begin{array}{c c c c} 0 & E_{x} & E_{y} & E_{z} \\ - E_{x} & 0 & - H_{z} & H_{y} \\ - E_{y} & H_{z} & 0 & - H_{x} \\ - E_{z} & - H_{y} & H_{x} & 0 \end{array} \right), \qquad F^{\mathrm{i} k} = \left( \begin{array}{c c c c} 0 & - E_{x} & - E_{y} & - E_{z} \\ E_{x} & 0 & - H_{z} & H_{y} \\ E_{y} & H_{z} & 0 & - H_{x} \\ E_{z} & - H_{y} & H_{x} & 0 \end{array} \right).}\tag{23.5}\label{eq:23.5}\end{equation*}
-
+The meaning of the individual components of the tensor \(F_{ik}\) is easily seen by substituting the values \(A_{i} = (\phi, -\mathbf{A})\) in the definition \eqref{eq:23.3}. The result can be written as a matrix in which the index \(i=0,1,2,3\) labels the rows, and the index \(k\) the columns:
+\begin{equation*}\archiveformula{F_{i k} = \left( \begin{array}{c c c c} 0 & E_{x} & E_{y} & E_{z} \\ - E_{x} & 0 & - H_{z} & H_{y} \\ - E_{y} & H_{z} & 0 & - H_{x} \\ - E_{z} & - H_{y} & H_{x} & 0 \end{array} \right), \qquad F^{ik} = \left( \begin{array}{c c c c} 0 & - E_{x} & - E_{y} & - E_{z} \\ E_{x} & 0 & - H_{z} & H_{y} \\ E_{y} & H_{z} & 0 & - H_{x} \\ E_{z} & - H_{y} & H_{x} & 0 \end{array} \right).}\tag{23.5}\label{eq:23.5}\end{equation*}
 More briefly, we can write (see \hyperref[sec:6]{\S~6}):
 \begin{equation*}\archiveformula{F_{i k} = (\mathbf{E}, \mathbf{H}), \quad F^{i k} = (- \mathbf{E}, \mathbf{H}).}\end{equation*}
 
 Thus the components of the electric and magnetic field strengths are components of the same electromagnetic field four-tensor.
 
-Changing to three-dimensional notation, it is easy to verify that the three space components \((i=1,2,3)\) of \eqref{eq:23.4} are identical with the vector equation of motion \eqref{eq:17.5}, while the time component \((i=0)\) gives the work equation \eqref{eq:17.7}. The latter is a consequence of the equations of motion; the fact that only three of the four equations are independent can also easily be found directly by multiplying both sides of \eqref{eq:23.4} by \(u^{i}\). Then the left side of the equation vanishes because of the orthogonality of the four-vectors \(u^{i}\) and \(du_{i}/ds\), while the right side vanishes because of the antisymmetry of \(F_{ik}\).
+Changing to three-dimensional notation, it is easy to verify that the three space components \((i=1,2,3)\) of \eqref{eq:23.4} are identical with the vector equation of motion \eqref{eq:17.5}, while the time component \((i=0)\) gives the work equation \eqref{eq:17.7}. The latter is a consequence of the equations of motion; the fact that only three of the four equations are independent can also easily be found directly by contracting both sides of \eqref{eq:23.4} with \(u_i\). Then the left side of the equation vanishes because of the orthogonality of the four-velocity and four-acceleration, while the right side vanishes because of the antisymmetry of \(F_{ik}\).
 
-If we admit only possible trajectories when we vary S, the first term in \eqref{eq:23.2} vanishes identically. Then the second term, in which the upper limit is considered as variable, gives the differential of the action as a function of the coordinates. Thus
+If we restrict the variation of \(S\) to trajectories satisfying the equations of motion, the first term in \eqref{eq:23.2} vanishes identically. Then the second term, in which the upper limit is considered as variable, gives the differential of the action as a function of the coordinates. Thus
 \begin{equation*}\archiveformula{\delta S = - \left(m c u_{i} + \frac{e}{c} A_{i}\right) \delta x^{i}.}\tag{23.6}\label{eq:23.6}\end{equation*}
-
 Then
 \begin{equation*}\archiveformula{- \frac{\partial S}{\partial x^{i}} = m c u_{i} + \frac{e}{c} A_{i} = p_{i} + \frac{e}{c} A_{i}.}\tag{23.7}\label{eq:23.7}\end{equation*}
 
 The four-vector \(-\partial S/\partial x^{i}\) is the four-vector \(P_{i}\) of the generalized momentum of the particle. Substituting the values of the components \(p_{i}\) and \(A_{i}\), we find that
 \begin{equation*}\archiveformula{P^{i} = \left(\frac{\mathcal{E}_{\mathrm{kin}} + e \phi}{c}, \quad \mathbf{p} + \frac{e}{c} \mathbf{A}\right).}\tag{23.8}\label{eq:23.8}\end{equation*}
-
 As expected, the space components of the four-vector form the three-dimensional
 % Source PDF p. 74
 generalized momentum vector \eqref{eq:16.5}, while the time component is \(\mathcal{E} / c\), where \(\mathcal{E}\) is the total energy of the charge in the field.

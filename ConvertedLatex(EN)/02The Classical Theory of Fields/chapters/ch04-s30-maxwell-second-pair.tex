@@ -6,60 +6,48 @@ In finding the field equations with the aid of the principle of least action we 
 % Source PDF p. 86
 Therefore the variation of the first term in \eqref{eq:28.6} is zero, and in the second we must not vary the current \(j^{i}\). Thus,
 \begin{equation*}\archiveformula{\delta S = - \int \frac{1}{c} \left\{\frac{1}{c} j^{i} \delta A_{i} + \frac{1}{8 \pi} F^{i k} \delta F_{i k} \right\} d \Omega = 0.}\end{equation*}
-
 (where we have used the fact that \(F^{ik}\delta F_{ik} \equiv F_{ik}\delta F^{ik}\) ). Substituting \(F_{ik} = \partial A_k / \partial x^i - \partial A_i / \partial x^k\) we have
 \begin{equation*}\archiveformula{\delta S = - \int \frac{1}{c} \left\{\frac{1}{c} j^{i} \delta A_{i} + \frac{1}{8 \pi} F^{i k} \frac{\partial}{\partial x^{i}} \delta A_{k} - \frac{1}{8 \pi} F^{i k} \frac{\partial}{\partial x^{k}} \delta A_{i} \right\} d \Omega .}\end{equation*}
-
 In the second term we interchange the indices i and k, over which the expressions are summed, and in addition replace \(F^{ik}\) by \(-F^{ik}\). Then we obtain
 \begin{equation*}\archiveformula{\delta S = - \int \frac{1}{c} \left\{\frac{1}{c} j^{i} \delta A_{i} - \frac{1}{4 \pi} F^{i k} \frac{\partial}{\partial x^{k}} \delta A_{i} \right\} d \Omega .}\end{equation*}
-
 The second of these integrals we integrate by parts, that is, we apply Gauss' theorem:
-\begin{equation*}\archiveformula{\delta S = - \frac{1}{c} \int \left\{\frac{1}{c} j^{i} + \frac{1}{4 \pi} \frac{\partial F^{i k}}{\partial x^{k}} \right\} \delta A_{i} d \Omega - \frac{1}{4 \pi c} \int F^{i k} \delta A_{i} d S_{k} \Bigg |.}\tag{30.1}\label{eq:30.1}\end{equation*}
-
-In the second term we must insert the values at the limits of integration. The limits for the coordinates are at infinity, where the field is zero. At the limits of the time integration, that is, at the given initial and final time values, the variation of the potentials is zero, since in accord with the principle of least action the potentials are given at these times. Thus the second term in \eqref{eq:30.1} is zero, and we find
+\begin{equation*}\archiveformula{\delta S = - \frac{1}{c} \int \left\{\frac{1}{c} j^{i} + \frac{1}{4 \pi} \frac{\partial F^{i k}}{\partial x^{k}} \right\} \delta A_{i} d \Omega +\frac{1}{4\pi c}\oint F^{ik}\delta A_i\,\mathrm{d}S_k.}\tag{30.1}\label{eq:30.1}\end{equation*}
+The second term is a flux over the oriented boundary of the integration region. We take the perturbations at spatial infinity to vanish, or to decay sufficiently rapidly for the flux there to vanish. At the limits of the time integration, that is, at the given initial and final time values, the variation of the potentials is zero, since in accord with the principle of least action the potentials are given at these times. Thus the second term in \eqref{eq:30.1} is zero, and we find
 \begin{equation*}\archiveformula{\int \left(\frac{1}{c} j^{i} + \frac{1}{4 \pi} \frac{\partial F^{i k}}{\partial x^{k}}\right) \delta A_{i} d \Omega = 0.}\end{equation*}
-
 Since according to the principle of least action, the variations \(\delta A_{i}\) are arbitrary, the coefficients of the \(\delta A_{i}\) must be set equal to zero:
 \begin{equation*}\archiveformula{\frac{\partial F^{i k}}{\partial x^{k}} = - \frac{4 \pi}{c} j^{i}.}\tag{30.2}\label{eq:30.2}\end{equation*}
 
 Let us express these four \((i = 0,1,2,3)\) equations in three-dimensional form. For \(i = 1\):
 \begin{equation*}\archiveformula{\frac{\partial F^{11}}{\partial x} + \frac{\partial F^{12}}{\partial y} + \frac{\partial F^{13}}{\partial z} + \frac{1}{c} \frac{\partial F^{10}}{\partial t} = - \frac{4 \pi}{c} j^{1}.}\end{equation*}
-
 Substituting the values for the components of \(F^{ik}\), we find
 \begin{equation*}\archiveformula{\frac{\partial H_{z}}{\partial y} - \frac{\partial H_{y}}{\partial z} - \frac{1}{c} \frac{\partial E_{x}}{\partial t} = \frac{4 \pi}{c} j_{x}.}\end{equation*}
-
 This together with the two succeeding equations \((i = 2,3)\) can be written as one vector equation:
 \begin{equation*}\archiveformula{\operatorname{curl} \mathbf{H} = \frac{1}{c} \frac{\partial \mathbf{E}}{\partial t} + \frac{4 \pi}{c} \mathbf{j}.}\tag{30.3}\label{eq:30.3}\end{equation*}
-
 Finally, the fourth equation \((i = 0)\) gives
 \begin{equation*}\archiveformula{\operatorname{div} \mathbf{E} = 4 \pi \varrho .}\tag{30.4}\label{eq:30.4}\end{equation*}
 
 Equations \eqref{eq:30.3} and \eqref{eq:30.4} are the second pair of Maxwell equations.\footnote{The Maxwell equations in a form applicable to point charges in the electromagnetic field in vacuum were formulated by Lorentz.} Together with the
 % Source PDF p. 87
-first pair of Maxwell equations they completely determine the electromagnetic field, and are the fundamental equations of the theory of such fields, i.e. of electrodynamics.
+first pair of Maxwell equations they determine the electromagnetic field for given sources and suitable initial and boundary data. They are the fundamental equations of electrodynamics.
 
 Let us write these equations in integral form. Integrating \eqref{eq:30.4} over a volume and applying Gauss' theorem
 \begin{equation*}\archiveformula{\int \operatorname{div} \mathbf{E} d V = \oint \mathbf{E} \cdot d \mathbf{f},}\end{equation*}
 we get
 \begin{equation*}\archiveformula{\oint \mathbf{E} \cdot d \mathbf{f} = 4 \pi \int \varrho d V.}\tag{30.5}\label{eq:30.5}\end{equation*}
-
 Thus the flux of the electric field through a closed surface is equal to \(4\pi\) times the total charge contained in the volume bounded by the surface.
 
 Integrating \eqref{eq:30.3} over an open surface and applying Stokes' theorem
 \begin{equation*}\archiveformula{\int \operatorname{curl} \mathbf{H} \cdot d \mathbf{f} = \oint \mathbf{H} \cdot d \mathbf{l},}\end{equation*}
 we find
 \begin{equation*}\archiveformula{\oint \mathbf{H} \cdot d \mathbf{l} = \frac{1}{c} \frac{\partial}{\partial t} \int \mathbf{E} \cdot d \mathbf{f} + \frac{4 \pi}{c} \int \mathbf{j} \cdot d \mathbf{f}.}\tag{30.6}\label{eq:30.6}\end{equation*}
-
 The quantity
-\begin{equation*}\archiveformula{\frac{1 \partial \mathbf{E}}{4 \pi \partial t}}\tag{30.7}\label{eq:30.7}\end{equation*}
+\begin{equation*}\archiveformula{\frac{1}{4\pi}\frac{\partial\mathbf E}{\partial t}}\tag{30.7}\label{eq:30.7}\end{equation*}
 is called the “displacement current”. From \eqref{eq:30.6} written in the form
 \begin{equation*}\archiveformula{\oint \mathbf{H} \cdot d \mathbf{l} = \frac{4 \pi}{c} \int \left(\mathbf{j} + \frac{1}{4 \pi} \frac{\partial \mathbf{E}}{\partial t}\right) \cdot d \mathbf{f},}\tag{30.8}\label{eq:30.8}\end{equation*}
 we see that the circulation of the magnetic field around any contour is equal to \(4\pi / c\) times the sum of the true current and displacement current passing through a surface bounded by this contour.
 
 From the Maxwell equations we can obtain the already familiar continuity equation \eqref{eq:29.3}. Taking the divergence of both sides of \eqref{eq:30.3}, we find
 \begin{equation*}\archiveformula{\operatorname{div} \operatorname{curl} \mathbf{H} = \frac{1}{c} \frac{\partial}{\partial t} \operatorname{div} \mathbf{E} + \frac{4 \pi}{c} \operatorname{div} \mathbf{j}.}\end{equation*}
-
 But \(\operatorname{div}\operatorname{curl} \mathbf{H} = 0\) and \(\operatorname{div} \mathbf{E} = 4\pi \varrho\), according to \eqref{eq:30.4}. Thus we arrive once more at equation \eqref{eq:29.3}. In four-dimensional form, from \eqref{eq:30.2}, we have:
 \begin{equation*}\archiveformula{\frac{\partial^{2} F^{i k}}{\partial x^{i} \partial x^{k}} = - \frac{4 \pi}{c} \frac{\partial j^{i}}{\partial x^{i}}.}\end{equation*}
-
 But when the operator \(\partial^2/\partial x^i\partial x^k\), which is symmetric in the indices \(i\) and \(k\), is applied to the antisymmetric tensor \(F^{ik}\), it gives zero identically and we arrive at the continuity equation \eqref{eq:29.4} expressed in four-dimensional form.

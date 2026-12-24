@@ -7,13 +7,10 @@
 \begin{equation*}\archiveformula{R_{l}^{\prime \prime} + \frac{2}{r} R_{l}^{\prime} - \frac{l (l + 1)}{r^{2}} R_{l} = \frac{2 m}{\hbar^{2}} U (r) R_{l}.}\tag{132.1}\label{eq:132.1}\end{equation*}
 而在 \(a \ll r \ll 1 / k\) 范围内，还可以略去 \(U(r)\) 项，留下
 \begin{equation*}\archiveformula{R_{l}^{\prime \prime} + \frac{2}{r} R_{l}^{\prime} - \frac{l (l + 1)}{r^{2}} R_{l} = 0.}\tag{132.2}\label{eq:132.2}\end{equation*}
-
 这个方程的通解是
 \begin{equation*}\archiveformula{R_{l} = c_{1} r^{l} + \frac{c_{2}}{r^{l + 1}},}\tag{132.3}\label{eq:132.3}\end{equation*}
-
 常数 \(c_{1}\) 和 \(c_{2}\) 的值原则上只能通过对具体的函数 \(U(r)\) 来求解\eqref{eq:132.1}式得到. 当然, 对不同的 \(l\) 它们是不同的. 在更远的距离 \(r \sim 1 / k\) 处, 薛定谔方程中的 \(U(r)\) 项可以略去, 但 \(k^{2}\) 项不能略去, 因此有
 \begin{equation*}\archiveformula{R_{l}^{\prime \prime} + \frac{2}{r} R_{l}^{\prime} + \left[ k^{2} - \frac{l (l + 1)}{r^{2}} \right] R_{l} = 0,}\tag{132.4}\label{eq:132.4}\end{equation*}
-
 这就是自由运动的方程. 它的解为(见 \hyperref[sec:33]{\S~33})
 % Source PDF p. 509
 \begin{equation*}\archiveformula{\begin{array}{r l} R_{l} & = c_{1} (- 1)^{l} \frac{(2 l + 1) ! !}{k^{2 l + 1}} r^{l} \left(\frac{\mathrm{d}}{r \mathrm{d} r}\right)^{l} \frac{\sin k r}{r} + \\ & \quad + c_{2} (- 1)^{l} \frac{r^{l}}{(2 l - 1) ! !} \left(\frac{\mathrm{d}}{r \mathrm{d} r}\right) \frac{\cos k r}{r}, \end{array}}\tag{132.5}\label{eq:132.5}\end{equation*}
@@ -21,25 +18,21 @@
 
 最后, 当 \(kr >> 1\) 时, 解 \eqref{eq:132.5} 呈以下渐近形式 (\hyperref[sec:33]{\S~33}):
 \begin{equation*}\archiveformula{R_{l} \approx \frac{c_{1} (2 l + 1) ! !}{r k^{l + 1}} \sin \left(k r - \frac{\pi l}{2}\right) + \frac{c_{2} k^{l}}{(2 l - 1) ! ! r} \cos \left(k r - \frac{\pi l}{2}\right).}\end{equation*}
-
 上式中两项之和可以表成以下形式：
 \begin{equation*}\archiveformula{R_{l} \approx \text{ \text{常数} } \times \frac{1}{r} \mathrm{sin} \left(k r - \frac{\pi l}{2} + \delta_{l}\right).}\tag{132.6}\label{eq:132.6}\end{equation*}
-
 相位 \(\delta_{l}\) 由下式确定：
 \begin{equation*}\archiveformula{\tan \delta_{l} \approx \delta_{l} = \frac{c_{2}}{c_{1} (2 l - 1) ! ! (2 l + 1) ! !} k^{2 l + 1}}\tag{132.7}\label{eq:132.7}\end{equation*}
-
 (由于 k 很小, 所有的相位 \(\delta_{l}\) 都很小).
 
 根据\eqref{eq:123.15}式,分波散射振幅为
 \begin{equation*}\archiveformula{f_{l} = \frac{1}{2 \mathrm{i} k} \left(\mathrm{e}^{2 \mathrm{i} \delta_{l}} - 1\right) \approx \frac{\delta_{l}}{k}.}\end{equation*}
 由此得出结论,在低能极限情形下有
 \begin{equation*}\archiveformula{f_{l} \sim k^{2 l}.}\tag{132.8}\label{eq:132.8}\end{equation*}
+
 由此可见,所有 \(l \neq 0\) 的分波振幅都小于 l = 0 的散射振幅(称为 s 波散射). 把它们略去后,总振幅为
 \begin{equation*}\archiveformula{f (\theta) \approx f_{0} = \frac{\delta_{0}}{k} = \frac{c_{2}}{c_{1}} = - \alpha ,}\tag{132.9}\label{eq:132.9}\end{equation*}
-
 因而 \(\mathrm{d}\sigma = \alpha^2\mathrm{d}\sigma\) ，而总截面
 \begin{equation*}\archiveformula{\sigma = 4 \pi \alpha^{2}.}\tag{132.10}\label{eq:132.10}\end{equation*}
-
 上式表明,低速时的散射是各向同性的,而且截面和粒子的能量无关\footnote{电子被原子散射时，与 \(1 / k\) 相比较的作用半径 \(a\) （条件 \(ka << 1\) ）可用原子半径作代表，对复杂原子， \(a\) 值可达几个玻尔半径（几个 \(\hbar^2 / me^2\) ）。由于这个半径很大，只有当电子能量差不多等于几分之一电子伏特时（满足 \(ka << 1\) ），有效截面才是一个常数。当电子能量超过这个数值时，截面对能量就有显著的依赖关系（这个现象称为冉邵尔（Ramsauer）效应）。}.常数 \(\alpha\) 称为散射长度,其值可正可负.
 
 以上的讨论中我们默认了场 \(U(r)\) 在远距离处 \((r >> a)\) 衰减得足够快，使得以上所作的忽略是合理的。这个场究竟要衰减得多快，这是很容易弄清的。当 \(r\) 很大时，\eqref{eq:132.3}式 \(R_{l}\) 函数中的第二项远小于第一项，为了保持这一项的合理性起见，\eqref{eq:132.2}式中保留的小项 \(\sim c_2 / r^{l + 1}r^2\) 应该仍大于\eqref{eq:132.1}变到\eqref{eq:132.2}时所略去的项 \(UR_{l}\sim Uc_{1}r^{l}\).由此可见，如果\eqref{eq:132.8}式对分波振幅 \(f_{l}\) 的结果是成立的，则 \(U(r)\) 的衰减必须快于 \(1 / r^{2l + 3}\).特别是 \(f_{0}\) 值的计算，以及与能量无关的各向同性散射式\eqref{eq:132.9}，只有当 \(U(r)\) 在远距处衰减得快于 \(1 / r^3\) 时才成立.
@@ -47,36 +40,30 @@
 % Source PDF p. 510
 如果场 \(U(r)\) 在远处按指数规律衰减, 可对振幅 \(f_{l}\) 按 \(k\) 的幂次展开的下几项作出一定的判断. 我们在 \hyperref[sec:128]{\S~128} 中已看到, 这种情形下的振幅 \(f_{l}\) 作为复变量 \(E\) 的函数, 当 \(E\) 为负实数时是一个实量①. 因此对 \eqref{eq:125.15} 式中的函数 \(g_{l}(E)\) 讲来也有同样的情况:
 \begin{equation*}\archiveformula{f_{l} = \frac{1}{g_{l} - \mathrm{i} k}}\end{equation*}
-
 \((E < 0\) 时 \(\mathbf{i}k\) 是实数). 另一方面, 函数 \(g_{l}(E)\) 当 \(E > 0\) 时也是一个实量 (根据它的定义). 由此可见, 函数 \(g_{l}(E)\) 对所有的实 \(E\) 值都是实的, 因此可按 \(E\) 的整数次幂展开, 也就是按 \(k\) 的偶次幂展开. 因此对振幅 \(f_{l}(k)\) 本身讲来, 它就可以按 \(\mathbf{i}k\) 的整数次幂展开; \(k\) 的所有偶次幂项都是实的, \(k\) 的奇次幂项都是虚的. 根据 \eqref{eq:132.8} 式, \(f_{l}(k)\) 的展开式是从 \(\sim \delta_{l} / k \sim k^{2l}\) 项开始的; 与此相应, \(g_{l}(k)\) 的展开式是从正比于 \(k^{-2l}\) 的项开始的.
 
 当场在远处按 \(U \approx \beta r^{-n}\) 的幂次律衰减而 \(n < 3\) 时, 我们已经讲过, 振幅为常数的 \eqref{eq:132.9} 式不再成立.
 
 现在来研究各种不同 \(n\) 值的情形. 当 \(n \leqslant 1\) 而速度足够小时, 碰撞参量 \(\rho\) 的所有值实际上都能满足以下条件:
 \begin{equation*}\archiveformula{\rho \mid U (\rho) \mid > > \hbar v,}\tag{132.11}\label{eq:132.11}\end{equation*}
-
 因此散射可以用经典公式描述[参考条件\eqref{eq:127.9}].
 
 当 \(1 < n < 2\) 时，对不太大的 \(\rho\) 值，不等式\eqref{eq:132.11}在一个相当的范围内仍能得到满足；与此相应，对于不太小的角度其散射是经典的。同时还存在着这样的一个 \(\rho\) 值区域，它满足
 \begin{equation*}\archiveformula{\rho | U (\rho) | <   <   \hbar v,}\tag{132.12}\label{eq:132.12}\end{equation*}
-
 也就是微扰论的适用条件得到满足[见\eqref{eq:126.2}].
 
 当 \(n > 2\) 时，在远距处以下不等式成立：
 \begin{equation*}\archiveformula{\mid U \mid <   <   \frac{\hbar^{2}}{m r^{2}},}\tag{132.13}\label{eq:132.13}\end{equation*}
-
 因此在这个距离范围内,相互作用对散射的贡献可以用微扰论计算(而在较近的距离内,微扰论的适用条件可能不再满足)①. 假定 \(r_0\) 是这样的一个值, 当 \(r >> r_0\) 时不等式\eqref{eq:132.13}成立, 同时又有 \(r_0 << 1 / k\). 根据\eqref{eq:126.12}式, \(r >> r_0\) 区域对散射振幅的贡献由以下的积分给出:
-
 \archivenote{① 当 \(E\) 很小时，即令 \(U\) 是按 \(\mathrm{e}^{-r / a}\) 规律衰减，条件\eqref{eq:128.6}也能得到满足.}
-
 % Source PDF p. 511
 \begin{equation*}\archiveformula{- \frac{2 m \beta}{\hbar^{2}} \int_{r_{0}}^{\infty} \frac{1}{r^{n}} \frac{\sin q r}{q r} r^{2} d r = - \frac{2 m \beta}{\hbar^{2}} q^{n - 3} \int_{q r_{0}}^{\infty} \frac{\sin \xi}{\xi^{n - 1}} d \xi .}\tag{132.14}\label{eq:132.14}\end{equation*}
 
 当 \(2 < n < 3\) 时，上述积分在其下限是收敛的，低速时 \((kr_0 << 1)\) 可以把这个下限改作零，因此积分和 \(q^{-(3-n)}\) 成正比，也就是和速度的负幂次成正比.此时这一项对散射振幅就是主要贡献，从而有
 \begin{equation*}\archiveformula{f \sim q^{- (3 - n)}, \quad 2 <   n <   3.}\tag{132.15}\label{eq:132.15}\end{equation*}
-
 此式确定了散射截面与粒子速度以及与散射角的依赖关系.
 
 n=3 时,积分\eqref{eq:132.14}在其下限为对数发散.它仍是散射振幅的主要部分,因此有
 \begin{equation*}\archiveformula{f \sim \ln {\frac{\text{\text{常数}}}{q}}, \qquad n = 3.}\tag{132.16}\label{eq:132.16}\end{equation*}
-n>3 时, \(r>>r_{0}\) 区域的贡献随着 \(k\to0\) 而减小,散射则由\eqref{eq:132.9}式的常数振幅所确定.但是\eqref{eq:132.14}式的贡献,不管它相对讲来比较小,由于属于“反常”而仍有一定的意义.“正常”情况是,当 \(U(r)\) 衰减得足够快时, \(f(k)\) 可按k的整数次幂展开,并且展式中所有的实项都和k的偶次幂成正比.当把积分\eqref{eq:132.14}分部积分若干次后(降低分母中 \(\xi\) 的幂次),我们可从中分离出含有k的偶次幂的部分剩下一个 \(qr_{0}\to0\) 时为收敛的积分,它与 \(k^{n-3}\) 成正比,一般讲来它并不是偶次幂②.
+
+n>3 时, \(r>>r_{0}\) 区域的贡献随着 \(k\to0\) 而减小,散射则由\eqref{eq:132.9}式的常数振幅所确定.但是\eqref{eq:132.14}式的贡献,不管它相对讲来比较小,由于属于“反常”而仍有一定的意义.“正常”情况是,当 \(U(r)\) 衰减得足够快时, \(f(k)\) 可按k的整数次幂展开,并且展式中所有的实项都和k的偶次幂成正比.当把积分\eqref{eq:132.14}分部积分若干次后(降低分母中 \(\xi\) 的幂次),我们可从中分离出含有k的偶次幂的部分剩下一个 \(qr_{0}\to0\) 时为收敛的积分,它与 \(k^{n-3}\) 成正比,一般讲来它并不是偶次幂\footnote{如果 \(n\) 是一个奇数 \(2p + 1\), 则 \(n - 3 = 2p - 2\) 是一个偶数, 但在这种情形下积分 \eqref{eq:132.14} 仍有一个“反常”部分, 它对散射振幅的贡献是和 \(q^{2p - 2} \ln q\) 成正比的.}.

@@ -5,81 +5,70 @@
 
 \noindent \textbf{SOLUTION.} The potential energy of the oscillator in the uniform field (which exerts a force F on it) is
 \begin{equation*}\archiveformula{\begin{array}{r l} {U (x) = \frac{1}{2} m \omega^{2} x^{2} - F x} & \\ {= \frac{1}{2} m \omega^{2} (x - x_{0})^{2} + \mathrm{constant}} & \end{array}}\end{equation*}
-
-(where \(x_0 = F m\omega^2\) ), i.e. has still the pure oscillator form but with the equilibrium position shifted. Hence the wave functions of the stationary states of the perturbed oscillator are \(\psi_h(x - x_0)\), where \(\psi_h(x)\) are the oscillator functions \eqref{eq:23.12}; the initial wave function is \(\psi_0(x)\) \eqref{eq:23.13}. Using these functions and the expression \eqref{eq:23.11} for the Hermite polynomials, we find
-\begin{equation*}\archiveformula{\int_{- \infty}^{\infty} \psi_{0}^{(0)} \psi_{k}   \mathrm{d} x = \frac{(- 1)^{k}}{(2^{k} \pi k !)} e^{- i s t} \int_{- \infty}^{\infty} e^{- \xi i s} \frac{\mathrm{d}^{k}}{\mathrm{d}_{5}^{\xi k}} e^{- \xi t - 2 i s t} \mathrm{d}_{5}^{\xi},}\end{equation*}
-with the notation \(\xi_0 = x_0\sqrt{(m\omega h)}\). On integrating \(h\) times by parts, the integral on the right becomes
-\begin{equation*}\archiveformula{\xi_{0}^{k} \int_{- \infty}^{\infty} e^{- \xi + \xi \xi_{0}} d \xi = \xi_{0}^{k} \chi \pi e^{\xi_{0} x, 4},}\end{equation*}
-
+(where \(x_0=F/(m\omega^2)\) ), i.e. has still the pure oscillator form but with the equilibrium position shifted. Hence the wave functions of the stationary states of the perturbed oscillator are \(\psi_k(x - x_0)\), where \(\psi_k(x)\) are the oscillator functions \eqref{eq:23.12}; the initial wave function is \(\psi_0(x)\) \eqref{eq:23.13}. Using these functions and the expression \eqref{eq:23.11} for the Hermite polynomials, we find
+\begin{equation*}\archiveformula{\int\psi_0(x)\psi_k(x-x_0)\,dx=\frac{(-1)^ke^{-\xi_0^2/2}}{\sqrt{\pi 2^k k!}}\int_{-\infty}^\infty e^{-\xi_0\xi}\frac{d^k}{d\xi^k}e^{-\xi^2}\,d\xi.}\end{equation*}
+with the notation \(\xi_0=x_0\sqrt{m\omega/\hbar}\) and \(\xi=(x-x_0)\sqrt{m\omega/\hbar}\). On integrating \(k\) times by parts, the integral on the right becomes
+\begin{equation*}\archiveformula{\xi_0^k\int_{-\infty}^\infty e^{-\xi^2-\xi_0\xi}\,d\xi=\xi_0^k\sqrt\pi\,e^{\xi_0^2/4}.}\end{equation*}
 Thus the transition probability \eqref{eq:41.6} is
-\begin{equation*}\archiveformula{w_{0 k} = \frac{\bar{k}^{k}}{k !} e^{- \bar{k}}, \bar{k} = \frac{1}{2} \xi_{0}^{2} = F^{2} / 2 m \hbar \omega^{3}.}\end{equation*}
-
-As a function of the number k it represents a Poisson distribution for which the mean value of k is k.
+\begin{equation*}\archiveformula{w_{k0} = \frac{\bar{k}^{k}}{k !} e^{- \bar{k}}, \bar{k} = \frac{1}{2} \xi_{0}^{2} = F^2/(2m\hbar\omega^3).}\end{equation*}
+As a function of the number k it represents a Poisson distribution for which the mean value is \(\bar k\).
 
 Perturbation theory is applicable when \(F\) is small, so that \(\bar{k} \ll 1\). Then the excitation probabilities are small, and decrease rapidly with increasing \(k\). The largest is \(w_{10} \approx \bar{k}\).
 
-In the opposite case of large \(F(k \gg 1)\), excitation of the oscillator occurs with very high probability: the probability that the oscillator will remain in the normal state is \(w_{00} = e^{-k}\).
+In the opposite case of large \(F\) (\(\bar k\gg1\)), excitation of the oscillator occurs with very high probability: the probability that the oscillator will remain in the normal state is \(w_{00}=e^{-\bar k}\).
 
-\noindent \textbf{PROBLEM 2.} The nucleus of an atom in the normal state receives an impulse which gives it a velocity v; the duration r of the impulse is assumed short in comparison both with the electron periods and with a/v, where a is the dimension of the atom. Determine the probability of excitation of the atom under the influence of such a "jolt" (A. B. Migdal 1939).
+\noindent \textbf{PROBLEM 2.} The nucleus of an atom in the normal state receives an impulse which gives it a velocity \(\mathbf v\). The duration \(\tau\) of the impulse is short compared with the electronic periods and with \(a/v\), where \(a\) is the size of the atom. Determine the probability of excitation of the atom under the influence of such a "jolt" (A. B. Migdal 1939).
 
-\noindent \textbf{SOLUTION.} We use a frame of reference \(K'\) moving with the nucleus after the impact. By virtue of the condition \(r \ll q / v\), the nucleus may be regarded as practically stationary during the impact, so that the coordinates of the electrons in \(K'\) and in the original frame \(K\) immediately after the perturbation are the same. The initial wave function in \(K'\) is
-\begin{equation*}\archiveformula{\psi_{0}^{\prime} = \psi_{0} \exp (- i \mathbf{q} \cdot \sum_{a} \mathbf{r}_{a}), \quad \mathbf{q} = m \mathbf{v}_{j} h,}\end{equation*}
+\noindent \textbf{SOLUTION.} We use a frame of reference \(K'\) moving with the nucleus after the impact. By virtue of the condition \(\tau\ll a/v\), the nucleus may be regarded as practically stationary during the impact, so that the coordinates of the electrons in \(K'\) and in the original frame \(K\) immediately after the perturbation are the same. The initial wave function in \(K'\) is
+\begin{equation*}\archiveformula{\psi_{0}^{\prime} = \psi_{0} \exp (- i \mathbf{q} \cdot \sum_{a} \mathbf{r}_{a}), \quad \mathbf{q} = m\mathbf v/\hbar,}\end{equation*}
 where \(\psi_0\) is the wave function of the normal state with the nucleus at rest, and the summation in the exponent is over all \(Z\) electrons in the atom. The required probability of transition to the \(k\) th excited state is now given, according to \eqref{eq:41.6}, by
-\begin{equation*}\archiveformula{w_{k 0} = | \langle k | \exp (- i \mathbf{q}. \sum_{a} \mathbf{r}_{a}) | 0 \rangle |^{2}.}\end{equation*}
-
-In particular, if \(qa \ll 1\), then by expanding the exponential factor in the integrand and noting that the integral of \(\psi_k * \psi_0\) is zero because the functions \(\psi_0\) and \(\psi_k\) are orthogonal, we obtain
-\begin{equation*}\archiveformula{w_{k 0} = | \langle k | (\mathbf{q} \cdot \sum_{a} r_{a}) | 0 \rangle |^{2}.}\end{equation*}
+\begin{equation*}\archiveformula{w_{k 0} = | \langle k | \exp (- i \mathbf q\cdot \sum_{a} \mathbf{r}_{a}) | 0 \rangle |^{2}.}\end{equation*}
+In particular, if \(qa \ll 1\), then by expanding the exponential factor in the integrand and noting that the integral of \(\psi_k^*\psi_0\) is zero because the functions \(\psi_0\) and \(\psi_k\) are orthogonal, we obtain
+\begin{equation*}\archiveformula{w_{k 0} = | \langle k | (\mathbf{q} \cdot \sum_a\mathbf r_a) | 0 \rangle |^{2}.}\end{equation*}
 
 % Source PDF p. 164
 \noindent \textbf{PROBLEM 3.} Determine the total probability of excitation and ionization of an atom of hydrogen which receives a sudden "jolt" (see Problem 2).
 
 \noindent \textbf{SOLUTION.} The required probability can be calculated as the difference
-\begin{equation*}\archiveformula{1 - t v_{00} = 1 - \left| \int \psi_{0}^{2} e^{- i q. r} d V \right|^{2},}\end{equation*}
-where \(w_{00}\) is the probability that the atom will remain in the ground state ( \(\psi_0 = (\pi a^2)^{-1/2} e^{-r/\theta}\) being the wave function of the ground state of the hydrogen atom, with \(a\) the Bohr radius) Calculation of the integral gives
+\begin{equation*}\archiveformula{1-w_{00} = 1 - \left| \int \psi_{0}^{2} e^{-i\mathbf q\cdot\mathbf r} d V \right|^{2},}\end{equation*}
+where \(w_{00}\) is the probability that the atom will remain in the ground state ( \(\psi_0 = (\pi a^3)^{-1/2}e^{-r/a}\) being the wave function of the ground state of the hydrogen atom, with \(a\) the Bohr radius). Calculation of the integral gives
 \begin{equation*}\archiveformula{1 - w_{00} = 1 - 1 / (1 + \frac{1}{4} q^{2} a^{2})^{4},}\end{equation*}
-
 In the limiting case \(qa \ll 1\) this probability tends to zero as \(q^2 a^2\), while for \(qa \gg 1\) it tends to unity as \(1 - (2 / qa)^8\).
 
 \noindent \textbf{PROBLEM 4.} Determine the probability that an electron will leave the K-shell of an atom with large atomic number Z when the nucleus undergoes \(β\)-decay. The velocity of the \(β\)-particle is assumed large in comparison with that of the K-electron (A. B. Migdal and E. L. Feinberg 1941).
 
-\noindent \textbf{SOLUTION.}\footnote{In Problems 4 and 5, atomic units are used.} In the conditions stated the time taken by the \(\beta\) -particle to pass through the \(K\) -shell is small compared with the period of revolution of the electron, so that the change in the nuclear charge can be regarded as instantaneous. The perturbation is here represented by the change \(V = 1/r\) in the field of the nucleus when the change in its charge is small (1 compared with Z). According to \eqref{eq:41.5} the transition probability for one of the two \(K\) -shell electrons with energy \(E_0 = -\frac{1}{2}Z^*\) (here and below we use the fact that the state of the \(K\) -electrons is hydrogen-like; see \hyperref[sec:74]{\S~74}) to a state of the continuous spectrum with energy \(E = \frac{1}{2}k^2\) in the range \(\mathrm{d}E = k\mathrm{d}\mathrm{i}\) is
-\begin{equation*}\archiveformula{\mathrm{d} w = 2 \frac{4 | V_{0 k} |^{2}}{(k^{2} + Z^{2})^{2}} \mathrm{d} k.}\end{equation*}
+\noindent \textbf{SOLUTION.}\footnote{In Problems 4 and 5, atomic units are used.} In the conditions stated the time taken by the \(\beta\) -particle to pass through the \(K\) -shell is small compared with the period of revolution of the electron, so that the change in the nuclear charge can be regarded as instantaneous. The perturbation is here represented by \(V=-\Delta Z/r\), with a unit charge change \(|\Delta Z|=1\ll Z\). According to \eqref{eq:41.5} the leading probability summed over the two \(K\) -shell electrons with energy \(E_0=-Z^2/2\) (here and below we use the fact that the state of the \(K\) -electrons is hydrogen-like; see \hyperref[sec:74]{\S~74}) to a state of the continuous spectrum with energy \(E = \frac{1}{2}k^2\) in the range \(dE=k\,dk\) is
+\begin{equation*}\archiveformula{dw=2\frac{4|V_{k0}|^2}{(k^2+Z^2)^2}\,\frac{dk}{2\pi}.}\end{equation*}
 
-In the range which determines the matrix element \(V_{0k}\), the important part is that of short distances ( \(\sim 1/Z\) ) from the nucleus, in which the hydrogen-like expression can again be used for the wave function of a state of the continuous spectrum. The final state of the electron must have angular momentum \(l = 0\) (the same as that of the initial state). By means of the functions \(R_{10}\), and \(R_{20}\) (normalized on the \(k/2\pi\) scale), derived in \hyperref[sec:36]{\S~36} and formula (f.3) in the Mathematical Appendices we find‡
-\begin{equation*}\archiveformula{\binom {1} {-}_{r} = \frac{4 \sqrt{(2 \pi k)}}{\sqrt{(1 - e^{- 2 \pi Z / k})}} \frac{(1 + i k / Z)^{i Z / k} (1 - i k / Z)^{- i Z / k}}{1 + k^{2} / Z^{2}}}\end{equation*}
+In the range which determines the matrix element \(V_{k0}\), the important part is that of short distances ( \(\sim 1/Z\) ) from the nucleus, in which the hydrogen-like expression can again be used for the wave function of a state of the continuous spectrum. The final state of the electron must have angular momentum \(l = 0\) (the same as that of the initial state). By means of the functions \(R_{10}\) and \(R_{k0}\) (normalized on the \(k/2\pi\) scale), derived in \hyperref[sec:36]{\S~36} and \eqref{eq:f.3}, we find\footnote{The radial integral is convenient in Coulomb units. Convert back to atomic units in the result.}
+\begin{equation*}\archiveformula{|V_{k0}|= \frac{4 \sqrt{(2 \pi k)}}{\sqrt{(1 - e^{- 2 \pi Z / k})}} \frac{(1 + i k / Z)^{i Z / k} (1 - i k / Z)^{- i Z / k}}{1 + k^{2} / Z^{2}}}\end{equation*}
 and, since
-\begin{equation*}\archiveformula{| (1 + i \alpha)^{t / \alpha} |^{2} = \exp [ - (2 / \alpha) \tan^{- 1} \alpha ],}\end{equation*}
+\begin{equation*}\archiveformula{| (1+i\alpha)^{i/\alpha} |^{2} = \exp [ - (2 / \alpha) \tan^{- 1} \alpha ],}\end{equation*}
 we obtain finally
 \begin{equation*}\archiveformula{\mathrm{d} w = \frac{2^{7}}{Z^{4} (1 + k^{2} / Z^{2})^{4}} f (k / Z) k \mathrm{d} k,}\end{equation*}
 with
 \begin{equation*}\archiveformula{f (\alpha) = \frac{1}{1 - e^{- 2 \pi / \alpha}} \exp [ - (4 / \alpha) \tan^{- 1} \alpha ]}\end{equation*}
+The limiting values of the function \(f(\alpha)\) are \(e^{-4}\) for \(\alpha \ll 1\) and \(\alpha/(2\pi)\) for \(\alpha \gg 1\).
 
-The limiting values of the function \(f(\alpha)\) are \(e^{-4}\) for \(\alpha \ll 1\) and \(\alpha / 2\pi\) for \(\alpha \gg 1\).
-
-The thinning values of the function \(y(2)\) are \(w = 0.15 - 0.45\) and \(w = 0.3\). The total probability of ionization of the \(K\) -shell is obtained by integration of \(dw\) over all energies of the emergent electron. A numerical evaluation gives \(w = 0.65Z^{-2}\).
+The total probability of ionization from the K-shell is the integral of \(dw\) over the outgoing electron’s momentum. Numerically \(w\simeq0.65Z^{-2}\).
 
 \noindent \textbf{PROBLEM 5.} Determine the probability of emergence of an electron from the K-shell of an atom with large Z in \(α\)-decay of the nucleus. The velocity of the \(α\)-particle is small
-
-\archivenote{In the calculation it is convenient to use Coulomb units and then return to atomic units in the final result.}
-
+% This note is attached to the radial integral in Problem 4.
 % Source PDF p. 165
 compared with that of the K-electron, but the time which it takes to leave the nucleus is small in comparison with the time of revolution of the electron (A. B. Migdal 1941, J. S. Levinger 1953).
 
-\noindent \textbf{SOLUTION.} After the emergence of the \(\alpha\) -particle, the perturbation acting on the electron is adiabatic. The required effect is therefore determined essentially by the interval of time close to the "instant of application" of the perturbation which destroys the adiabaticity, when the \(\alpha\) -particle, leaving the nucleus and moving freely, is still at a distance small compared with the radius of the \(K\) -orbit. The perturbation \(V\) which causes the ionization of the atom is much more sensitive than that of the combined field of the nucleus and the \(\alpha\) -particle from the purely Coulomb field \(Z/r\). The dipole moment of two particles with atomic weights 4 and \(A-4\), and charges 2 and \(Z-2\), at a distance of apart (where \(v\) is the relative velocity of the nucleus and the \(\alpha\) -particle), is
+\noindent \textbf{SOLUTION.} After the emergence of the \(\alpha\) -particle, the perturbation acting on the electron is adiabatic. The required effect is therefore determined essentially by the interval of time close to the "instant of application" of the perturbation which destroys the adiabaticity, when the \(\alpha\) -particle, leaving the nucleus and moving freely, is still at a distance small compared with the radius of the \(K\) -orbit. The perturbation is the deviation of the combined nuclear and \(\alpha\)-particle field from the original Coulomb field \(Z/r\). The dipole moment of two particles with atomic weights 4 and \(A-4\), and charges 2 and \(Z-2\), at a distance \(vt\) apart (where \(v\) is the relative velocity of the nucleus and the \(\alpha\) -particle), is
 \begin{equation*}\archiveformula{\frac{2 (A - 4) - (Z - 2) 4}{A} v t = \frac{2 (A - 2 Z)}{A} v t.}\end{equation*}
-
-Hence the dipole term in the field of the nucleus and the \(\alpha\) -particle is\footnote{If the difference A-2Z is small, it may be necessary to take account of the next (quadrupole) term also.}
-\begin{equation*}\archiveformula{V = \frac{2 (A - 2 Z)}{A} v t \frac{z}{r^{3}}.}\end{equation*}
+Hence the electron’s dipole potential energy is\footnote{If the difference A-2Z is small, it may be necessary to take account of the next (quadrupole) term also.}
+\begin{equation*}\archiveformula{V=-\frac{2(A-2Z)}{A} v t \frac{z}{r^{3}}.}\end{equation*}
 where the z-axis is in the direction of the velocity v. The matrix element of this perturbation reduces to that of z: taking the matrix element of the equation of motion of the electron \(\ddot{z} = -Zz/r^{3}\), we obtain
 \begin{equation*}\archiveformula{(z / r^{3})_{0 k} = (E - E_{0})^{2} z_{0 k} / Z.}\end{equation*}
+For two occupied K-shell states the leading probability is twice the single-electron result. By \eqref{eq:41.2},
 
-The required transition probability for one of the two electrons in the K-shell is, by \eqref{eq:41.2}.
-
-\begin{equation*}\archiveformula{\begin{array}{r l} \mathrm{d} \pi & = 2 | \int_{0}^{\infty} I_{0 k} e^{i t E_{k} - E_{k}} \mathrm{d} t |^{2} \mathrm{d} k \\ & = \frac{8 (A - 2 Z)^{2} v^{2}}{A^{2} Z^{2}} | z_{0 k} |^{2} \frac{\mathrm{d} k}{2 \pi}; \end{array}}\end{equation*}
+\begin{equation*}\archiveformula{\begin{aligned}dw&=2\left|\int_0^\infty V_{k0}(t)e^{i(E_k-E_0)t}\,dt\right|^2\frac{dk}{2\pi}\\&=\frac{8(A-2Z)^2v^2}{A^2Z^2}|z_{k0}|^2\frac{dk}{2\pi}.\end{aligned}}\end{equation*}
 to calculate the integral, we include in the integrand an additional damping factor \(e^{-\lambda t}\) with \(\lambda > 0\), and then make \(\lambda \to 0\) in the result. To calculate the matrix element of \(z = r \cos \theta\), we note that, since the orbital angular momentum in the initial state is \(l = 0\), \(\cos \theta\) has a nonzero matrix element only for the transition to a state with \(l = 1\), and
-and
+% Continued in the following angular matrix elements.
 \begin{equation*}\archiveformula{\begin{array}{r l} & {| (\cos \theta)_{01} |^{2} = \frac{1}{3}} \\ & {| z_{0 k} |^{2} = \cdot \frac{1}{3} | r_{0 k} |^{2}.} \end{array}}\end{equation*}
-
-Calculating \(r_{0k}\) by means of the radial functions \(R_{00}\) and \(R_{k1}\), we find
-\begin{equation*}\archiveformula{\mathrm{d} w = \frac{2^{11} (A - 2 Z)^{2} v^{2}}{3 A^{2} Z^{6} (1 + k^{2} / Z^{-})^{5}} f (k / Z) k \mathrm{d} k,}\end{equation*}
+Calculating \(r_{0k}\) by means of the radial functions \(R_{10}\) and \(R_{k1}\), we find
+\begin{equation*}\archiveformula{\mathrm{d} w = \frac{2^{11} (A - 2 Z)^{2} v^{2}}{3 A^{2} Z^{6} (1 + k^2/Z^2)^{5}} f (k / Z) k \mathrm{d} k,}\end{equation*}
 the function f being as in Problem 4.

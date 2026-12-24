@@ -3,37 +3,26 @@
 % Source PDF p. 140
 \noindent \textbf{PROBLEM 1.} Determine the probability distribution of various values of the momentum in the ground state of the hydrogen atom.
 
-. SOLUTION.\footnote{The “accidental” degeneracy of levels with different values of \(l\) occurs also for motion in a centrally symmetric field \(U = \frac{1}{2} m\omega^{2}\tau^{2}\) (a three-dimensional oscillator; see \hyperref[sec:33]{\S~33}, Problem 4). This degeneracy is likewise due to the extra symmetry of the Hamiltonian. In this case, the symmetry arises because in \(\hat{H} = \hat{\beta}^2 / 2m + \frac{1}{2} m\omega^{2}\tau^{2}\) both the operators \(\hat{p}_i\) and the coordinates \(x_i\) occur as sums of squares. If they are replaced by the operators} The wave function of the ground state is \(\psi = R_{10}Y_{00} = (1/\sqrt{\pi})e^{-r}\). The wave function of this state in the p representation is then given by the integral
+\noindent\textbf{SOLUTION.}\footnote{Problems 1 and 2 use atomic units.} The ground-state function is \(\psi=R_{10}Y_{00}=e^{-r}/\sqrt\pi\). In the momentum representation it has the Fourier amplitude
 \begin{equation*}\archiveformula{a (\mathbf{p}) = \int \psi (\mathbf{r}) e^{- i \mathbf{p} \cdot \mathbf{r}} d V}\end{equation*}
-
 (see \eqref{eq:15.10}). The integral is calculated by changing to spherical polar coordinates with the polar axis along p; the result is
-
-\archivenote{\(\hat{a}_i = \frac{m\omega x_i + i\hat{p}_i}{\sqrt{(2mh\omega)}}\)}
-
-\archivenote{\(\hat{a}_i = \frac{m\omega x_i - i\hat{p}_i}{\sqrt{(2m\hbar\omega)}}.\)}
-
-\archivenote{‡ In Problems 1 and 2, atomic units are used.}
-
-\archivenote{we obtain}
-
-\archivenote{\(\hat{H} = h\omega [\hat{\mathbf{a}}^{+},\hat{\mathbf{a}} +\frac{1}{2} ].\)}
-
-\archivenote{This is invariant under any unitary transformations of the operators \(\hat{a}_i^+\) and \(\hat{a}_i\) forming a group that is wider than that of the three-dimensional rotations (under which the particle Hamiltonian is invariant in any centrally symmetric field).}
-
-\archivenote{The specific property of the Coulomb and oscillator fields in quantum mechanics (presence of accidental degeneracy) is in correspondence with the fact that in classical mechanics closed particle trajectories exist in these (and only these) fields.}
-
+% Oscillator annihilation operator is in the preceding section’s footnote.
+% Oscillator creation operator is in the preceding section’s footnote.
+% Atomic units are stated at Problem 1.
+% The oscillator formula continues in the preceding section’s footnote.
+% The oscillator Hamiltonian is in the preceding section’s footnote.
+% Unitary symmetry is described in the preceding section’s footnote.
+% The comparison to classical bounded orbits is in the preceding footnote.
 % Source PDF p. 141
 \begin{equation*}\archiveformula{a (\mathbf{p}) = \frac{8 \sqrt{\pi}}{(1 + p^{2})^{2}}.}\end{equation*}
-and the probability density in p-space is \(|a(\mathbf{p})|^{2}/(2\pi)^{2}\).
+and the probability density in p-space is \(|a(\mathbf p)|^2/(2\pi)^3\).
 
 \noindent \textbf{PROBLEM 2.} Determine the mean potential of the field created by the nucleus and the electron in the ground state of the hydrogen atom.
 
-\noindent \textbf{SOLUTION.} The mean potential \(\phi_{r}\) created by an "electron cloud" at an arbitrary point \(r\) is most simply found as the spherically symmetric solution of Poisson's equation with charge density \(\rho = -|\psi|^2\):
-\begin{equation*}\archiveformula{\frac{1}{r} \frac{\mathrm{d}^{2}}{\mathrm{d} r^{2}} (r \phi_{r}) = 4 r^{- 2 r}}\end{equation*}
-
-Integrating this equation, and choosing the constants so that \(\phi_{\varepsilon}(0)\) is finite and \(\phi_{\varepsilon}(\infty)=0\), and adding the potential of the field of the nucleus, we obtain
+\noindent \textbf{SOLUTION.} The mean potential \(\phi_e(r)\) created by an "electron cloud" at an arbitrary point \(r\) is most simply found as the spherically symmetric solution of Poisson's equation with charge density \(\rho = -|\psi|^2\):
+\begin{equation*}\archiveformula{\frac{1}{r} \frac{\mathrm{d}^{2}}{\mathrm{d} r^{2}} (r \phi_e) = 4e^{-2r}}\end{equation*}
+Integrating this equation, and choosing the constants so that \(\phi_e(0)\) is finite and \(\phi_e(\infty)=0\), and adding the potential of the field of the nucleus, we obtain
 \begin{equation*}\archiveformula{\phi = \frac{1}{r} + \phi_{e} (r) = \left(\frac{1}{r} + 1\right) e^{- 2 r}.}\end{equation*}
-
 For \(r \ll 1\) we have \(\phi \approx 1 / r\) (the field of the nucleus), and for \(r \gg 1\) the potential \(\phi \approx e^{-2r}\) (the nucleus is screened by the electron).
 
 \phantomsection\label{fig:11}\archiveimage{0.356}{p0141-2527.jpg}\archivecaption{\hyperref[fig:11]{Fig. 11}}
@@ -41,39 +30,36 @@ For \(r \ll 1\) we have \(\phi \approx 1 / r\) (the field of the nucleus), and f
 \noindent \textbf{PROBLEM 3.} Determine the energy levels of a particle moving in a centrally symmetric field with potential energy \(U = A / r^2 - B / r\) (\hyperref[fig:11]{Fig. 11}).
 
 \noindent \textbf{SOLUTION.} The spectrum of positive energy levels is continuous, while that of negative levels is discrete; we shall consider the latter. Schrödinger's equation for the radial function is
-\begin{equation*}\archiveformula{\frac{\mathrm{d}^{2} R}{\mathrm{d} r^{2}} + \frac{2}{r} \frac{\mathrm{d} R}{\mathrm{d} r} + \frac{2 m}{h^{2}} \left(E - \frac{h^{2}}{2 m} l (l + 1) \frac{1}{r^{2}} - \frac{A}{r^{2}} + \frac{B}{r}\right) R = 0.}\tag{1}\end{equation*}
-
+\begin{equation*}\archiveformula{\frac{\mathrm{d}^{2} R}{\mathrm{d} r^{2}} + \frac{2}{r} \frac{\mathrm{d} R}{\mathrm{d} r} + \frac{2m}{\hbar^2} \left(E - \frac{\hbar^2}{2m} l (l + 1) \frac{1}{r^{2}} - \frac{A}{r^{2}} + \frac{B}{r}\right) R = 0.}\tag{1}\end{equation*}
 We introduce the new variable
-\begin{equation*}\archiveformula{\rho = 2 \sqrt{(- 2 m E) r / \hbar},}\end{equation*}
+\begin{equation*}\archiveformula{\rho=2r\sqrt{-2mE}/\hbar,}\end{equation*}
 and the notation
-\begin{equation*}\archiveformula{2 m A / h^{2} + l (l + 1) = s (s + 1),}\tag{2}\end{equation*}
-\begin{equation*}\archiveformula{B \setminus^{\prime} (m / - 2 E): h = n.}\tag{3}\end{equation*}
-
+\begin{equation*}\archiveformula{2mA/\hbar^2 + l (l + 1) = s (s + 1),}\tag{2}\end{equation*}
+\begin{equation*}\archiveformula{n=(B/\hbar)\sqrt{m/(-2E)}.}\tag{3}\end{equation*}
 Then equation (1) takes the form
 \begin{equation*}\archiveformula{R^{\prime \prime} + \frac{2}{\rho} R^{\prime} + \left(- \frac{1}{4} + \frac{n}{\rho} - \frac{s (s + 1)}{\rho^{2}}\right) R = 0,}\end{equation*}
 % Source PDF p. 142
 which is formally identical with \eqref{eq:36.4}. Hence we can at once conclude that the solution satisfying the necessary conditions is
-\begin{equation*}\archiveformula{R = \rho^{s} e^{- s / 2} F (- n + s + 1, 2 s + 2, \rho),}\end{equation*}
+\begin{equation*}\archiveformula{R = \rho^{s} e^{-\rho/2} F (- n + s + 1, 2 s + 2, \rho),}\end{equation*}
 where n-s-1 = p must be a positive integer (or zero), and s must be taken as the positive root of equation (2). From the definition (3) we consequently obtain the energy levels
 \begin{equation*}\archiveformula{- E_{p} = \frac{2 B^{2} m}{\hbar^{2}} [ 2 p + 1 + \sqrt{(2 l + 1)^{2} + 8 m A / \hbar^{2}} ]^{- 2}}\end{equation*}
 
-\noindent \textbf{PROBLEM 4.} The same as Problem 3, but with \(U = A / r^2 + Br^2\) (Fig. 12). SOLUTION. There is only a discrete spectrum. Schrödinger's equation is
+\noindent \textbf{PROBLEM 4.} The same as Problem 3, but with \(U=A/r^2+Br^2\) (\hyperref[fig:12]{Fig. 12}).
+
+\noindent \textbf{SOLUTION.} There is only a discrete spectrum. Schrödinger's equation is
 \begin{equation*}\archiveformula{\frac{\mathrm{d}^{2} R}{\mathrm{d} r^{2}} + \frac{2}{r} \frac{\mathrm{d} R}{\mathrm{d} r} + \frac{2 m}{\hbar^{2}} \left[ E - \frac{\hbar^{2} l (l + 1)}{2 m r^{2}} - \frac{A}{r^{2}} - B r^{2} \right] R = 0.}\end{equation*}
-
 Introducing the variable
+\begin{equation*}\archiveformula{\xi=\sqrt{2mB}\,r^2/\hbar}\end{equation*}
 
-\archiveimage{0.418}{p0142-2548.jpg}
-
-and the notation
+\phantomsection\label{fig:12}\par\medskip{\centering\includegraphics[width=.418\linewidth,height=.68\textheight,keepaspectratio,trim=0 0 0 24bp,clip]{p0142-2548.jpg}\par}\smallskip
+\noindent and the notation
 \begin{equation*}\archiveformula{\begin{array}{r l} {l (l + 1) + 2 m A / \hbar^{2}} & {= 2 s (2 s + 1),} \\ {\sqrt{(2 m / B)} E / \hbar} & {= 4 (n + s) + 3,} \end{array}}\end{equation*}
 we obtain the equation
 \begin{equation*}\archiveformula{\xi R^{\prime \prime} + \frac{3}{2} R^{\prime} + [ n + s + \frac{3}{4} - \frac{1}{4} \xi - s (s + \frac{1}{2}) / \xi ] R = 0.}\end{equation*}
-
-The solution required behaves asymptotically as \(e^{-\frac{i}{2}t}\) when \(\xi \to \infty\), while for small \(\xi\) it is proportional to \(\xi^s\), where \(s\) must be taken as the positive quantity
-\begin{equation*}\archiveformula{s = \frac{1}{4} [ - 1 + \sqrt{\{(2 l + 1)^{2} + 8 m A / h^{2} \}} ].}\end{equation*}
-
+The solution required behaves asymptotically as \(e^{-\xi/2}\) when \(\xi \to \infty\), while for small \(\xi\) it is proportional to \(\xi^s\), where \(s\) must be taken as the positive quantity
+\begin{equation*}\archiveformula{s = \frac{1}{4} [ - 1 + \sqrt{\{(2 l + 1)^{2} + 8mA/\hbar^2 \}} ].}\end{equation*}
 Hence we seek a solution in the form
-\begin{equation*}\archiveformula{R = e^{- t / 2} \xi^{s} w,}\end{equation*}
+\begin{equation*}\archiveformula{R=e^{-\xi/2} \xi^{s} w,}\end{equation*}
 obtaining for w the equation
 \begin{equation*}\archiveformula{\xi w^{\prime \prime} + \left(2 s + \frac{3}{2} - \xi\right) w^{\prime} + n w = 0,}\end{equation*}
 % Source PDF p. 143

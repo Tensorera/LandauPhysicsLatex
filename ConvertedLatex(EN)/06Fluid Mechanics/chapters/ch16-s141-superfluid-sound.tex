@@ -6,19 +6,15 @@ Let us apply the equations of fluid dynamics for helium II to the propagation of
 \begin{equation*}\archiveformula{\partial(\rho s) / \partial t + \rho s \operatorname{div} \mathbf{v}_{n} = 0,}\tag{141.2}\label{eq:141.2}\end{equation*}
 \begin{equation*}\archiveformula{\partial \mathbf{j} / \partial t + \mathbf{g r a d} p = 0,}\tag{141.3}\label{eq:141.3}\end{equation*}
 \begin{equation*}\archiveformula{\partial \mathbf{v}_{s} / \partial t + \mathbf{g r a d}   \mu = 0.}\tag{141.4}\label{eq:141.4}\end{equation*}
-
 Differentiating \eqref{eq:141.1} with respect to time and substituting \eqref{eq:141.3}, we obtain
 \begin{equation*}\archiveformula{\partial^{2} \rho / \partial t^{2} = \triangle p.}\tag{141.5}\label{eq:141.5}\end{equation*}
-
 By the thermodynamic relation \(\mathrm{d}\mu = -s\mathrm{d}T + \mathrm{d}p / \rho\), we have grad \(p = \rho s\) grad \(T\)
 
 % Source PDF p. 539
-\textbackslash{}+ \(\rho\) grad \(\mu\). Substituting grad \(p\) from \eqref{eq:141.3} and grad \(\mu\) from \eqref{eq:141.4}, we obtain
++ \(\rho\) grad \(\mu\). Substituting grad \(p\) from \eqref{eq:141.3} and grad \(\mu\) from \eqref{eq:141.4}, we obtain
 \begin{equation*}\archiveformula{\rho_{n} \frac{\partial}{\partial t} \left(\mathbf{v}_{n} - \mathbf{v}_{s}\right) + \rho s \text{   grad   } T = 0.}\end{equation*}
-
 We take the divergence of this equation, substituting for \(\operatorname{div}(\mathbf{v}_{s}-\mathbf{v}_{n})\) the expression \((\rho/s\rho_{s})\partial s/\partial t\), which follows from the equation
 \begin{equation*}\archiveformula{\begin{array}{r l} \frac{\partial s}{\partial t} & = \frac{1}{\rho} \frac{\partial(\rho s)}{\partial t} - \frac{s}{\rho} \frac{\partial \rho}{\partial t} \\ & = - s \operatorname{div} \mathbf{v}_{n} + (s / \rho) \operatorname{div} \mathbf{j} \\ & = (s \rho_{s} / \rho) \operatorname{div} (\mathbf{v}_{s} - \mathbf{v}_{n}). \end{array}}\end{equation*}
-
 The result is
 \begin{equation*}\archiveformula{\partial^{2} s / \partial t^{2} = (\rho_{s} s^{2} / \rho_{n}) \triangle T.}\tag{141.6}\label{eq:141.6}\end{equation*}
 
@@ -31,36 +27,30 @@ and the equations \eqref{eq:141.5} and \eqref{eq:141.6} become
 
 We seek a solution of these equations in the form of a plane wave, in which \(p'\) and \(T'\) are proportional to a factor \(e^{-i\omega(t-x/u)}\) (the velocity of sound being here denoted by u). The condition of compatibility of the two equations is
 \begin{equation*}\archiveformula{u^{4} \frac{\partial(s , \rho)}{\partial(T , p)} - u^{2} \left(\frac{\partial s}{\partial T} + \frac{\rho_{s} s^{2}}{\rho_{n}} \frac{\partial \rho}{\partial p}\right) + \frac{\rho_{s} s^{2}}{\rho_{n}} = 0,}\end{equation*}
-where \(\partial(s,\rho) / \partial(T,p)\) denotes the Jacobian of the transformation from \(s,\rho\) to \(T,p\). By a simple transformation, using the thermodynamic relations, this equation can be reduced to
+where \(\partial(s,\rho) / \partial(T,p)\) denotes the Jacobian of the transformation from \(T,p\) to \(s,\rho\). By a simple transformation, using the thermodynamic relations, this equation can be reduced to
 \begin{equation*}\archiveformula{u^{4} - u^{2} \left[ \left(\frac{\partial p}{\partial \rho}\right)_{s} + \frac{\rho_{s} T s^{2}}{\rho_{n} c_{v}} \right] + \frac{\rho_{s} T s^{2}}{\rho_{n} c_{v}} \left(\frac{\partial p}{\partial \rho}\right)_{T} = 0,}\tag{141.7}\label{eq:141.7}\end{equation*}
-
 \(c_{v}\) being the specific heat per unit mass. This quadratic equation in \(u^{2}\) gives the two velocities of propagation of sound in helium II. For \(\rho_{s} = 0\), one root is zero, and we obtain, as we should expect, only the ordinary velocity of sound \(u = \sqrt{(\partial p / \partial\rho)}_s\).
 
 % Source PDF p. 540
 The specific heats \(c_{p}\) and \(c_{v}\) of helium II are actually very nearly the same at all temperatures far from the \(\lambda\) -point (since the coefficient of thermal expansion is small). By a well-known thermodynamic formula, the isothermal and adiabatic compressibilities are then very nearly the same also: \((\partial p/\partial\rho)_{T} = (\partial p/\partial\rho)_{s}c_{v}/c_{p} \cong (\partial p/\partial\rho)_{s}\). Denoting the common value of \(c_{p}\) and \(c_{v}\) by c, and that of \((\partial p/\partial\rho)_{T}\) and \((\partial p/\partial\rho)_{s}\) by \(\partial p/\partial\rho\), we obtain from equation \eqref{eq:141.7} the following expressions for the velocities of sound:
 \begin{equation*}\archiveformula{u_{1} = \sqrt{(\partial p / \partial \rho)}, \quad u_{2} = \sqrt{(T s^{2} \rho_{s} / c \rho_{n})}.}\tag{141.8}\label{eq:141.8}\end{equation*}
-
 One of these, \(u_{1}\), is almost constant, while the other, \(u_{2}\), depends markedly on temperature, vanishing with \(\rho_{s}\) at the \(\lambda\) -point.\footnote{The problem of sound propagation in mixtures of liquid He \(^{4}\) and He \(^{3}\) is discussed in chapter XIII of Khalatnikov's book cited at the end of \hyperref[sec:139]{\S~139}.}
 
 Near the \(\lambda\) -point, however, the thermal expansion coefficient is not small, and the difference between \(c_{p}\) and \(c_{v}\) cannot be neglected. To derive an expression for \(u_{2}\) in this case, we must omit the second term in the square brackets in \eqref{eq:141.7}, which contains \(\rho_{s}\), and the \(u^{4}\) term, which in this case is small, since \(u_{2}\) tends to zero. Also, we have to put \(\rho_{n} \cong \rho\). The result is
 \begin{equation*}\archiveformula{u_{2} = \sqrt{(T s^{2} \rho_{s} / c_{p} \rho)}.}\tag{141.9}\label{eq:141.9}\end{equation*}
-
 For \(u_{1}\), we get \eqref{eq:141.8}, where \(\partial p / \partial \rho\) is to be taken as \((\partial p / \partial \rho)_s\), i.e. the ordinary formula for the velocity of sound.
 
 Regarding the derivation of \eqref{eq:141.9}, it is to be noted that this is valid only at sufficiently low frequencies, the upper limit of frequency decreasing as the \(\lambda\) -point is approached. The reason is that, as already mentioned in the penultimate footnote to \hyperref[sec:139]{\S~139}, the order parameter relaxation time \(\tau\) increases indefinitely near the \(\lambda\) -point; but formula \eqref{eq:141.9}, which does not take account of sound dispersion and absorption, is valid only when \(\omega\tau \ll 1\). For \(u_{1}\) there is an additional damping near the \(\lambda\) -point because of order parameter relaxation, in accordance with the general statements in \hyperref[sec:81]{\S~81}.
 
-At very low temperatures, where nearly all the elementary excitations in the fluid are phonons, the quantities \(\rho_{n}\), c and s are related by \(\frac{1}{2}c = 3s\), \(\rho_{n} = cTp/3u_{1}^{2}\), and \(\rho_{s} \cong \rho\). Substituting these expressions in formula \eqref{eq:141.8} for \(u_{2}\), we find \(u_{2} = u_{1}/\sqrt{3}\). Thus, as the temperature tends to zero, the velocities \(u_{1}\) and \(u_{2}\) tend to finite limits, and their ratio tends to \(\sqrt{3}\).
+At very low temperatures, where nearly all the elementary excitations in the fluid are phonons, the quantities \(\rho_{n}\), c and s are related by \(c=3s\), \(\rho_{n} = cT\rho/(3u_1^2)\), and \(\rho_s\simeq\rho\).\footnote{These formulae are easily derived from those for the thermodynamic quantities of helium II (SP 2, \S\S~22, 23).} Substituting these expressions in formula \eqref{eq:141.8} for \(u_{2}\), we find \(u_{2} = u_{1}/\sqrt{3}\). Thus, as the temperature tends to zero, the velocities \(u_{1}\) and \(u_{2}\) tend to finite limits, and their ratio tends to \(\sqrt{3}\).
 
 In order to elucidate more clearly the physical nature of the two kinds of sound wave in helium II, let us consider a plane sound wave (E. M. Lifshitz 1944). In such a wave, the velocities \(\mathbf{v}_n\), \(\mathbf{v}_s\) and the variable parts \(T'\), \(p'\) of the temperature and pressure are proportional to one another. We introduce proportionality coefficients by
 \begin{equation*}\archiveformula{\mathbf{v}_{n} = a \mathbf{v}_{s}, \quad p^{\prime} = b v_{s}, \quad T^{\prime} = c v_{s}.}\tag{141.10}\label{eq:141.10}\end{equation*}
-
 A simple calculation, using equations \eqref{eq:141.1}-\eqref{eq:141.6}, and working to the necessary accuracy, gives
 \begin{equation*}\archiveformula{a_{1} = 1 + \frac{\beta \rho}{\rho_{s} s} \frac{u_{1}^{2} u_{2}^{2}}{\left(u_{1}^{2} - u_{2}^{2}\right)}, \quad b_{1} = \rho u_{1}, \quad c_{1} = \frac{\beta T u_{1}^{3}}{c \left(u_{1}^{2} - u_{2}^{2}\right)},}\end{equation*}
 and
 \begin{equation*}\archiveformula{a_{2} = - \frac{\rho_{s}}{\rho_{n}} + \frac{\beta \rho}{\rho_{n} s} \frac{u_{1}^{2} u_{2}^{2}}{\left(u_{1}^{2} - u_{2}^{2}\right)}, \quad b_{2} = \frac{\beta \rho u_{1}^{2} u_{2}^{3}}{s \left(u_{1}^{2} - u_{2}^{2}\right)}, \quad c_{2} = - u_{2} / s.}\tag{141.11}\label{eq:141.11}\end{equation*}
-
-\archivenote{\(\dagger\) These formulae are easily derived from those for the thermodynamic quantities of helium II (SP 2, §\hyperref[sec:22]{\S~22}, 23).}
-
+% Original note attached to its reference.
 % Source PDF p. 541
 Here \(\beta = -(1 / \rho)\partial \rho /\partial T\) is the coefficient of thermal expansion; since it is small, the quantities which involve \(\beta\) are small in comparison with those which do not.
 
@@ -77,7 +67,7 @@ and in equation \eqref{eq:141.5} we write \(\rho' = p'\partial\rho/\partial p\),
 
 These properties of sound waves in helium II are closely related to the various methods of generating them (E. M. Lifshitz 1944). The usual mechanical methods of generating sound by means of oscillating solid bodies are extremely unsuitable for producing second sound, since the resulting sound intensity is negligibly small in comparison with that of the ordinary sound emitted at the same time. In helium II, however, there are also specific means of sound generation. These include the use of solid surfaces with a periodically varying temperature; the emitted second-sound intensity is in that case much greater than that of first sound, as is to be expected in view of the above-mentioned difference in the nature of the temperature oscillations in these waves (see Problems 1 and 2).
 
-When a second-sound wave with high amplitude is propagated, its profile is gradually deformed by the non-linearity, and this ultimately causes discontinuities, as in the case of ordinary sound in ordinary fluids (cf. §\hyperref[sec:101]{\S~101}, 102). Let us consider these effects for a one-dimensional travelling second-sound wave (I. M. Khalatnikov 1952).
+When a second-sound wave with high amplitude is propagated, its profile is gradually deformed by the non-linearity, and this ultimately causes discontinuities, as in the case of ordinary sound in ordinary fluids (cf. \hyperref[sec:101]{\S~101}, \hyperref[sec:102]{\S~102}). Let us consider these effects for a one-dimensional travelling second-sound wave (I. M. Khalatnikov 1952).
 
 In a one-dimensional travelling wave, all quantities \((\rho, p, T, v_{s}, v_{n})\) can be expressed as functions of one parameter, which may be taken, for example, as any one of these ( \hyperref[sec:101]{\S~101} ). The velocity U of a point in the wave profile is dx/dt taken for a particular value of this parameter. The coordinate and time derivatives of each quantity are related by \(\partial/\partial t = -U\partial/\partial x\).
 
@@ -86,22 +76,20 @@ Instead of \(v_{s}\) and \(v_{n}\), it will be more convenient to use \(v = j/\r
 \begin{equation*}\archiveformula{- U \frac{\partial \rho}{\partial p} p^{\prime} - U \rho^{2} \frac{\partial}{\partial p} \left(\frac{\rho_{n}}{\rho}\right) w w^{\prime} + \rho v^{\prime} = 0,}\tag{141.14}\label{eq:141.14}\end{equation*}
 \begin{equation*}\archiveformula{p^{\prime} + 2 (\rho_{s} \rho_{n} / \rho) w w^{\prime} - U \rho v^{\prime} = 0,}\tag{141.15}\label{eq:141.15}\end{equation*}
 \begin{equation*}\archiveformula{\left[ - \rho U \frac{\partial s}{\partial T} + w \frac{\partial}{\partial T} (\rho_{s} s) \right] T^{\prime} + s w \frac{\partial \rho_{s}}{\partial p} p^{\prime} + \left[ \rho_{s} s - U w \frac{\partial \rho_{n}}{\partial T} \right] w^{\prime} = 0,}\tag{141.16}\label{eq:141.16}\end{equation*}
-\begin{equation*}\archiveformula{\left[ - \rho s + U w \frac{\partial \rho_{n}}{\partial T} \right] T^{\prime} + \left[ 1 + U w p \frac{\partial}{\partial p} \left(\frac{\rho_{n}}{\rho}\right) \right] p^{\prime} + [ \rho_{n} U - (\rho_{n} \rho_{s} / \rho) w ] w^{\prime} - [ U \rho + w \rho_{n} ] v^{\prime} = 0.}\tag{141.17}\label{eq:141.17}\end{equation*}
-
+\begin{equation*}\archiveformula{\left[ - \rho s + U w \frac{\partial \rho_{n}}{\partial T} \right] T^{\prime} + \left[ 1+Uw\rho\frac{\partial}{\partial p} \left(\frac{\rho_{n}}{\rho}\right) \right] p^{\prime} + [ \rho_{n} U - (\rho_{n} \rho_{s} / \rho) w ] w^{\prime} - [ U \rho + w \rho_{n} ] v^{\prime} = 0.}\tag{141.17}\label{eq:141.17}\end{equation*}
 Here, all terms above the second order of smallness are omitted, and also all terms containing the thermal-expansion coefficient; the prime everywhere denotes differentiation with respect to the parameter.\footnote{Not the variable part of oscillatory quantities, as it did earlier in this section.}
 
 In the second-sound wave, the relative amplitude of the oscillations of p and v is much less than those of T and w; we can therefore also omit the terms in \(wp'\) and \(wv'\). To determine U, it is sufficient to consider \eqref{eq:141.16} and the difference of \eqref{eq:141.15} and \eqref{eq:141.17}. The compatibility condition for the two linear equations thus obtained for \(T'\) and \(w'\) gives the quadratic
 \begin{equation*}\archiveformula{\rho_{n} U^{2} \frac{\partial s}{\partial T} - U w \left[ \frac{4 \rho_{s} \rho_{n}}{\rho} \frac{\partial s}{\partial T} - 2 s \frac{\partial \rho_{n}}{\partial T} \right] - \rho_{s} s^{2} = 0,}\end{equation*}
 whence
 \begin{equation*}\archiveformula{U = u_{2} + w \left(\frac{2 \rho_{s}}{\rho} - \frac{s T}{\rho_{n} c} \frac{\partial \rho_{n}}{\partial T}\right).}\end{equation*}
-
 Here, \(u_{2}\) is the local value of the second-sound velocity, varying from point to point in the wave profile together with the difference \(\delta T\) between the temperature and its equilibrium value. Expanding \(u_{2}\) in powers of \(\delta T\), we find
 \begin{equation*}\archiveformula{u_{2} = u_{20} + (\partial u_{2} / \partial T) \delta T = u_{20} + (\partial u_{2} / \partial T) \rho_{n} u_{2} w / \rho s,}\end{equation*}
 where \(u_{20}\) is the equilibrium value of \(u_{2}\). The final result is
 \begin{equation*}\archiveformula{U = u_{20} + w \frac{\rho_{s} s T}{\rho c} \frac{\partial}{\partial T} \log \frac{u_{20}^{3} c}{T}.}\tag{141.18}\label{eq:141.18}\end{equation*}
 
 When the wave profile distortion is sufficiently great, discontinuities are formed (cf. \hyperref[sec:102]{\S~102}), in this case temperature discontinuities. Their velocity of propagation is the mean of the velocities \(U\) on either side of the discontinuity:
-\begin{equation*}\archiveformula{c_{20} + \frac{1}{2} (w_{1} + w_{2}) (\rho_{s} s T / \rho c) \partial \log {(u_{20}^{3} c / T)} / \partial T,}\tag{141.19}\label{eq:141.19}\end{equation*}
+\begin{equation*}\archiveformula{u_{20} + \frac{1}{2} (w_{1} + w_{2}) (\rho_{s} s T / \rho c) \partial \log {(u_{20}^{3} c / T)} / \partial T,}\tag{141.19}\label{eq:141.19}\end{equation*}
 where \(w_{1}\) and \(w_{2}\) are the values of w on either side.
 
 The coefficient of w in \eqref{eq:141.18} may be either positive or negative. The points where w is greater may accordingly either lead or lag behind those where it is less, and the discontinuity correspondingly arises at either the forward or the backward front of the wave, unlike ordinary sound, where the shock wave is always formed at the forward front.

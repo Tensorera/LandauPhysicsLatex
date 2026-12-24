@@ -3,8 +3,8 @@
 % Source PDF p. 219
 \noindent \textbf{PROBLEM 1.} Determine the temperature distribution around a spherical surface (with radius R) whose temperature is a given function \(T_{0}(t)\) of time.
 
-\noindent \textbf{SOLUTION.} The thermal-conduction equation for a centrally symmetrical temperature distribution is, in spherical polar coordinates, \(\partial T / \partial t = (\chi r)\partial^{2}(rT) / \partial r^{2}\). The substitution \(rT(r,t) = F(r,t)\) reduces this to \(\partial F / \partial t = \chi \partial^{2}F / \partial r^{2}\), which is the ordinary one-dimensional thermal-conduction equation. Hence the required solution can be found at once from \eqref{eq:52.13}, and is
-\begin{equation*}\archiveformula{T (r, t) = \frac{R (r - R)}{2 r \sqrt{(\pi \chi)}} \oint_{- \infty}^{t} \frac{T_{0} (\tau)}{(t - \tau)^{\frac{1}{2}}} \exp [ - (r - R)^{2} / 4 \chi (t - \tau) ] d \tau .}\end{equation*}
+\noindent \textbf{SOLUTION.} The thermal-conduction equation for a centrally symmetrical temperature distribution is, in spherical polar coordinates, \(\partial T / \partial t = (\chi/r)\partial^2(rT)/\partial r^2\). The substitution \(rT(r,t) = F(r,t)\) reduces this to \(\partial F / \partial t = \chi \partial^{2}F / \partial r^{2}\), which is the ordinary one-dimensional thermal-conduction equation. Hence the required solution can be found at once from \eqref{eq:52.13}, and is
+\begin{equation*}\archiveformula{T (r, t) = \frac{R (r - R)}{2 r \sqrt{(\pi \chi)}} \int_{-\infty}^{t} \frac{T_{0} (\tau)}{(t-\tau)^{3/2}} \exp [ - (r - R)^{2} / 4 \chi (t - \tau) ] d \tau .}\end{equation*}
 
 % Source PDF p. 220
 \noindent \textbf{PROBLEM 2.} The same as Problem 1, but for the case where the temperature of the spherical surface is \(T_0 e^{-i\omega t}\).
@@ -16,9 +16,8 @@
 
 \noindent \textbf{SOLUTION.} In case (a) the smallest value of \(\lambda\) is given by the following solution of equation \eqref{eq:52.16}:
 \begin{equation*}\archiveformula{T_{1} = \sin (\pi x / a) \sin (\pi y / a) \sin (\pi z / a)}\end{equation*}
-
-(the origin being at one corner of the cube), when \(\tau = 1 / \lambda_1 = a^2 /3\pi^2\chi\): In case (b) we have \(T_{1} = \cos (\pi x / a)\) (or the same function of \(y\) or \(z\) ), when \(\tau = a^2 /\pi^2\chi\).
+(the origin being at one corner of the cube), when \(\tau = 1 / \lambda_1 = a^2/(3\pi^2\chi)\). In case (b), after subtracting the constant mode, we have \(T_{1} = \cos (\pi x / a)\) (or the same function of \(y\) or \(z\) ), when \(\tau=a^2/(\pi^2\chi)\).
 
 \noindent \textbf{PROBLEM 4.} The same as Problem 3, but for a sphere with radius R.
 
-\noindent \textbf{SOLUTION.} The smallest value of \(\lambda\) is given by the centrally symmetrical solution of \eqref{eq:52.16} \(T_{1} = (1/r)\sin kr\); in case (a), \(k = \pi/R\), and \(\tau = 1/\chi k^{2} = R^{2}/\chi\pi^{2}\). In case (b) k is the smallest non-zero root of the equation \(kR = \tan kR\), whence we find \(kR = 4\cdot493\) and \(\tau = 0\cdot050 R^{2}/\chi\).
+\noindent \textbf{SOLUTION.} In case (a), the slowest mode is the spherically symmetric function \(T_1(r)=\sin(kr)/r\), with \(k=\pi/R\) and \(\tau=R^2/(\chi\pi^2)\). In case (b), the constant mode is subtracted. The first nonconstant radial mode has \(\tan(kR)=kR\), giving \(kR\simeq4.493\) and \(\tau\simeq0.050R^2/\chi\), as in the radial calculation in the original text. For a general initial temperature field, the slowest modes have angular degree one. The surface condition is \(j_1^\prime(kR)=0\), where \(j_1(s)=\sin(s)/s^2-\cos(s)/s\). Its first root is \(kR\simeq2.082\), giving \(\tau\simeq0.231R^2/\chi\).

@@ -3,24 +3,17 @@
 % Source PDF p. 19
 对于均匀重力场中的静止流体, 欧拉方程 \eqref{eq:2.4} 的形式为
 \begin{equation*}\archiveformula{\operatorname{grad} p = \rho g.}\tag{3.1}\label{eq:3.1}\end{equation*}
-
 这个方程描述流体的力学平衡. (如果根本不存在外力, 平衡方程就是 \(\nabla p = 0\),
-
-\archivenote{① 如果考虑表面张力, 可以参考第七章. ——译者}
-
+% 原注已归入引用处。
 \archivenote{② 虽然这些变量通常称为拉格朗日变量，但是利用这些变量表示的流体运动方程其实最初是由L.欧拉在得到基本方程\eqref{eq:2.3}时同时得到的.}
-
 \archivenote{③ 拉格朗日坐标是用来区别不同流体点的变量，以这些变量和时间为独立自变量来描述运动的观点称为拉格朗日观点。此题是拉格朗日观点的简单例子，其中在拉格朗日坐标不变的条件下对时间的导数其实就是物质导数。相应地，以空间坐标和时间为独立自变量来描述运动的观点称为欧拉观点，这种观点在流体动力学中更为常用。\hyperref[sec:1]{\S~1} 中利用空间区域（即控制体，其表面为控制面）推导连续性方程的方法和 \hyperref[sec:2]{\S~2} 中利用由流体组成的区域（即物质体，其表面为物质面）推导欧拉方程的方法，都是在欧拉观点下推导基本方程的典型方法。——译者}
-
 % Source PDF p. 20
 即 \(p = \mathrm{const}\) ，这意味着流体中的压强处处相同.)
 
 如果可以认为流体的密度在流体所占区域中处处都保持不变, 换言之, 如果流体在外力作用下不发生明显压缩, 就能直接对方程 \eqref{eq:3.1} 进行积分. 让 \(z\) 轴竖直向上, 我们有
 \begin{equation*}\archiveformula{\frac{\partial p}{\partial x} = \frac{\partial p}{\partial y} = 0, \quad \frac{\partial p}{\partial z} = - \rho g,}\end{equation*}
-
 从而
 \begin{equation*}\archiveformula{p = - \rho g z + \mathrm{const}.}\end{equation*}
-
 如果静止流体具有自由面 (位于高度 \(h\) ), 即处处作用着相同的外部压强 \(p_0\) 的表面, 则该自由面必为水平平面 \(z = h\). 根据 \(z = h\) 时 \(p = p_0\) 的条件, 我们有
 \begin{equation*}\archiveformula{\mathbf{c o n s t} = p_{0} + \rho g h,}\end{equation*}
 所以
@@ -32,31 +25,25 @@
 \begin{equation*}\archiveformula{\mathrm{d} \Phi = V \mathrm{d} p = \frac{\mathrm{d} p}{\rho}.}\end{equation*}
 由此可见，表达式 \((\nabla p) / \rho\) 这时可以写为 \(\nabla \Phi\) ，平衡方程(3.1）因而具有以下形式：
 \begin{equation*}\archiveformula{\nabla \Phi = \boldsymbol{g}.}\end{equation*}
-
 当常矢量 g 指向 z 轴的负方向时, 成立等式
 \begin{equation*}\archiveformula{\boldsymbol{g} = - \nabla (g z).}\end{equation*}
-
 因此，
 \begin{equation*}\archiveformula{\nabla (\Phi + g z) = 0,}\end{equation*}
 由此得到, 在整个流体中应有
 \begin{equation*}\archiveformula{\Phi + g z = \mathrm{const},}\tag{3.3}\label{eq:3.3}\end{equation*}
-
 % Source PDF p. 21
 \(gz\) 是流体在重力场中的质量势能. 我们在统计物理学中已经知道, 条件 \eqref{eq:3.3} 正是处于外力场中的系统达到热力学平衡的条件.
 
 我们在这里再指出方程 \eqref{eq:3.1} 的一个简单推论. 如果液体或气体 (如大气) 在重力场中处于力学平衡, 则其中的压强只能是高度 \(z\) 的函数 (在给定高度上, 假如不同位置上的压强不同, 就会产生运动). 于是, 从 \eqref{eq:3.1} 可知, 密度
 \begin{equation*}\archiveformula{\rho = - \frac{1}{g} \frac{\mathrm{d} p}{\mathrm{d} z}}\tag{3.4}\label{eq:3.4}\end{equation*}
-
 也只是 \(z\) 的函数. 而压强和密度单值地决定给定点的温度, 所以温度必定也只是 \(z\) 的函数. 因此, 对于在重力场中处于力学平衡的流体, 其压强、密度和温度的分布只依赖于高度. 如果温度在同样高度的不同位置上有所不同, 流体就不可能处于力学平衡.
 
 最后, 我们来推导质量极为巨大的一团流体 (如恒星) 的平衡方程. 这时, 流体各部分由于万有引力而结合在一起. 设 \(\varphi\) 是由流体产生的引力场的牛顿引力势, 它满足微分方程
 \begin{equation*}\archiveformula{\Delta \varphi = 4 \pi G \rho ,}\tag{3.5}\label{eq:3.5}\end{equation*}
 式中 \(G\) 为牛顿引力常量. 引力场强度等于 \(-\operatorname{grad} \varphi\), 所以作用在质量 \(\rho\) 上的引力为 \(-\rho \operatorname{grad} \varphi\). 因此, 平衡条件是
 \begin{equation*}\archiveformula{\operatorname{grad} p = - \rho \operatorname{grad} \varphi .}\end{equation*}
-
 等式两边除以 \(\rho\) 并取散度, 再利用方程 \eqref{eq:3.5}, 最终得到以下形式的平衡方程:
 \begin{equation*}\archiveformula{\operatorname{div} \left(\frac{1}{\rho} \operatorname{grad} p\right) = - 4 \pi G \rho .}\tag{3.6}\label{eq:3.6}\end{equation*}
-
 我们强调, 这里只讨论力学平衡. 对于方程 \eqref{eq:3.6}, 绝对不必假设存在完全的热平衡.
 
 如果星体不发生旋转, 则它在平衡状态下呈球形, 密度和压强的分布也是球对称的. 这时, 方程 \eqref{eq:3.6} 在球面坐标下的形式为

@@ -10,8 +10,7 @@ where the \(q_{i}\) are the Cartesian coordinates of the particles and the \(p_{
 The subsequent calculations apply equally to systems containing identical particles (atoms) and to those where the particles are different. In order to allow in a general manner for a possible difference between the particles, we shall add to the particle mass a suffix indicating the degree of freedom: \(m_{i}\). Of course the three \(m_{i}\) corresponding to any one particle are always equal.
 
 The existence of identical particles in a body means that, in the quantum theory, exchange effects must be taken into account. This means, first of all, that the wave functions \eqref{eq:33.1} must be made symmetrical or antisymmetrical in the particle coordinates, depending on the statistics obeyed by the particles. It is found, however, that this effect leads only to exponentially small terms in the free energy, and so is of no interest. Secondly, the identity of particles in quantum mechanics affects the manner in which the summation over different values of the particle momenta must be carried out. We shall meet this later, for example in calculating partition functions for an ideal quantum gas. The effect produces a term of the third order in \(\hbar\) in the free energy (as shown later) and so again does not affect the terms of order \(\hbar^2\) which we shall calculate here. Thus the exchange effects can be ignored in the calculation.
-
-\archivenote{† The more powerful methods of the “diagram technique”, allowing the whole perturbation theory series to be considered for thermodynamic quantities, will be described in Part 2.}
+% The original note belongs to the preceding section.
 
 % Source PDF p. 117
 In each of the wave functions \eqref{eq:33.1} the momenta \(p_i\) have definite constant values. The possible values of each \(p_i\) form a dense discrete set (the distances between neighbouring values being inversely proportional to the linear dimensions of the volume occupied by the system). The summation of the matrix elements \(\exp(-\beta\hat{H})_{pp}\) with respect to all possible values of the momenta may therefore be replaced by integration with respect to \(p\) ( \(dp = dp_1 dp_2 \ldots dp_s\) ), bearing in mind that the number of quantum states “belonging” to the volume \(V^N dp\) of phase space (all values of the coordinates of each particle in the volume \(V\) and values of the momenta in \(dp\) ) is
@@ -19,13 +18,11 @@ In each of the wave functions \eqref{eq:33.1} the momenta \(p_i\) have definite 
 
 We shall use the notation
 \begin{equation*}\archiveformula{I = \exp \left[ - (i / \hbar) \sum_{i} p_{i} q_{i} \right] \exp (- \beta \hat{H}) \exp \left[ (i / \hbar) \sum_{i} p_{i} q_{i} \right].}\tag{33.2}\label{eq:33.2}\end{equation*}
-
-The required matrix elements are obtained by integrating with respect to all the coordinates:
+In \eqref{eq:33.2}, \(\exp(-\beta\hat H)\) acts on the factor on its right. The required matrix elements are obtained by integrating with respect to all the coordinates:
 \begin{equation*}\archiveformula{\exp (- \beta \hat{H})_{p p} = \frac{1}{V^{N}} \int I d q.}\tag{33.3}\label{eq:33.3}\end{equation*}
-
 The partition function is then obtained by integration with respect to the momenta.
 
-Altogether, therefore, we must integrate \(I\) over all phase space, or more precisely over those of its regions which correspond to physically different states of the body, as explained in \hyperref[sec:31]{\S~31}. This is again denoted by a prime to the integral sign:
+At the order considered, with exchange contributions omitted, we integrate \(I\) over phase space, or more precisely over those of its regions which correspond to physically different states of the body, as explained in \hyperref[sec:31]{\S~31}. This is again denoted by a prime to the integral sign:
 \begin{equation*}\archiveformula{Z \equiv \sum_{n} e^{- \beta E_{n}} = \int^{\prime} I d \Gamma .}\tag{33.4}\label{eq:33.4}\end{equation*}
 
 Let us first calculate \(I\) by means of the following procedure. We take the derivative
@@ -50,25 +47,21 @@ In order to obtain an expansion in powers of \(\hbar\), we solve equation \eqref
 with \(\chi_{1} = 0, \chi_{2} = 0, \ldots\) for \(\beta = 0\). Substituting this expansion in equation \eqref{eq:33.8} and separating terms in different powers of \(\hbar\), we obtain the equations
 \begin{equation*}\archiveformula{\frac{\partial \chi_{1}}{\partial \beta} = - i \beta \sum_{i} \frac{p_{i}}{m_{i}} \frac{\partial U}{\partial q_{i}},}\end{equation*}
 \begin{equation*}\archiveformula{\frac{\partial \chi_{2}}{\partial \beta} = \sum_{i} \frac{1}{2 m_{i}} \left[ - 2 i \beta p_{i} \frac{\partial U}{\partial q_{i}} \chi_{1} + 2 i p_{i} \frac{\partial \chi_{1}}{\partial q_{i}} - \beta \frac{\partial^{2} U}{\partial q_{i}^{2}} + \beta^{2} \left(\frac{\partial U}{\partial q_{i}}\right)^{2} \right].}\end{equation*}
-
 % Source PDF p. 119
 The first equation gives \(\chi_{1}\), and then the second equation gives \(\chi_{2}\). A simple calculation leads to the results
 \begin{equation*}\archiveformula{\begin{array}{l} \chi_{1} = - \frac{1}{2} i \beta^{2} \sum_{i} \frac{p_{i}}{m_{i}} \frac{\partial U}{\partial q_{i}}, \\ \chi_{2} = - \frac{1}{8} \beta^{4} \left(\sum_{i} \frac{p_{i}}{m_{i}} \frac{\partial U}{\partial q_{i}}\right)^{2} + \frac{1}{6} \beta^{3} \sum_{i} \sum_{k} \frac{p_{i}}{m_{i}} \frac{p_{k}}{m_{k}} \frac{\partial^{2} U}{\partial q_{i} \partial q_{k}} \\ \qquad + \frac{1}{6} \beta^{3} \sum_{i} \frac{1}{m_{i}} \left(\frac{\partial U}{\partial q_{i}}\right)^{2} - \frac{1}{4} \beta^{2} \sum_{i} \frac{1}{m_{i}} \frac{\partial^{2} U}{\partial q_{i}^{2}}. \end{array}}\tag{33.10}\label{eq:33.10}\end{equation*}
 
 The required partition function \eqref{eq:33.4} is
 \begin{equation*}\archiveformula{Z = \int^{\prime} (1 + \hbar \chi_{1} + \hbar^{2} \chi_{2}) e^{- \beta E (p, q)} d \Gamma .}\tag{33.11}\label{eq:33.11}\end{equation*}
-
 The term of the first order in \(\hbar\) in this integral is easily seen to be zero, since the integrand \(\chi_{1}e^{-\beta E(p,q)}\) in that term is an odd function of the momenta \((E(p,q)\) being quadratic in the momenta and \(\chi_{1}\), by \eqref{eq:33.10}, linear), and so the result on integrating with respect to momenta is zero. Thus we can write \eqref{eq:33.11} as
 \begin{equation*}\archiveformula{Z = (1 + \hbar^{2} \overline{{{\chi_{2}}}}) \int^{\prime} e^{- \beta E (p, q)} d \Gamma ,}\end{equation*}
 where \(\overline{\chi_{2}}\) is the value of \(\chi_{2}\) averaged over the classical Gibbs distribution:
 \begin{equation*}\archiveformula{\overline{{{{\chi_{2}}}}} = \frac{\int^{\prime} \chi_{2} e^{- \beta E (p , q)} \mathrm{d} \Gamma}{\int^{\prime} e^{- \beta E (p , q)} \mathrm{d} \Gamma}.}\end{equation*}
-
 Substituting this expression for the partition function in formula \eqref{eq:31.3}, we have for the free energy
 \begin{equation*}\archiveformula{F = F_{\mathrm{cl}} - \frac{1}{\beta} \log (1 + \hbar^{2} \overline{{\chi_{2}}}),}\end{equation*}
 or, to the same accuracy,
 \begin{equation*}\archiveformula{F = F_{\mathrm{cl}} - \hbar^{2} \overline{{\chi_{2}}} / \beta .}\tag{33.12}\label{eq:33.12}\end{equation*}
-
-Here \(F_{el}\) is the free energy in classical statistics (formula \eqref{eq:31.5}).
+Here \(F_{\mathrm{cl}}\) is the free energy in classical statistics (formula \eqref{eq:31.5}).
 
 Thus the next term after the classical expression in the expansion of the free energy is of the second order in \(\hbar\). This is not accidental: in equation \eqref{eq:33.8}, solved here by the method of successive approximations, the quantum constant appears only as \(i\hbar\), and so the resulting expansion is one in powers of \(i\hbar\); but the free energy, being a real quantity, can contain only powers of \(i\hbar\) which are real. Thus this expansion of the free energy (ignoring exchange effects) is an expansion in even powers of \(\hbar\).
 
@@ -78,55 +71,45 @@ It remains to calculate the mean value \(\overline{\chi_{2}}\). We have seen in 
 The mean value of the product of two different momenta is clearly zero. The mean value of the square \(p_{i}^{2}\) is \(m_{i}/\beta\). We can therefore write
 \begin{equation*}\archiveformula{\langle p_{i} p_{k} \rangle = (m_{i} / \beta) \delta_{i k},}\end{equation*}
 where \(\delta_{ik}=1\) for i=k and 0 for \(i\neq k\). Having averaged with respect to momenta by means of this formula, we obtain
-\begin{equation*}\archiveformula{\overline{{{{\chi_{2}}}}} = \frac{\beta^{3}}{24} \sum_{i} \frac{1}{m_{i}} \overline{{\left(\frac{\partial U}{\partial q_{i}}\right)^{2}}} - \frac{\beta^{2}}{12} \sum_{i} \frac{1}{m_{i}} \frac{\overline{{{{\partial^{2} U}}}}}{\partial q_{i}^{2}}.}\tag{33.13}\label{eq:33.13}\end{equation*}
-
+\begin{equation*}\archiveformula{\overline{{{{\chi_{2}}}}} = \frac{\beta^{3}}{24} \sum_{i} \frac{1}{m_{i}} \overline{{\left(\frac{\partial U}{\partial q_{i}}\right)^{2}}} - \frac{\beta^{2}}{12} \sum_{i} \frac{1}{m_{i}} \overline{\frac{\partial^2U}{\partial q_i^2}}.}\tag{33.13}\label{eq:33.13}\end{equation*}
 The two terms here may be combined, since the mean values are related by the formula
-\begin{equation*}\archiveformula{\frac{\overline{{\partial^{2} U}}}{\partial q_{i}^{2}} = \beta \overline{{\left(\frac{\partial U}{\partial q_{i}}\right)^{2}}}.}\tag{33.14}\label{eq:33.14}\end{equation*}
-
+\begin{equation*}\archiveformula{\overline{\frac{\partial^2U}{\partial q_i^2}} = \beta \overline{{\left(\frac{\partial U}{\partial q_{i}}\right)^{2}}}.}\tag{33.14}\label{eq:33.14}\end{equation*}
 This is easily seen by noticing that
-\begin{equation*}\archiveformula{\int \frac{\partial^{2} U}{\partial q_{i}^{2}} e^{- \beta U} \mathrm{d} q_{i} = \frac{\partial U}{\partial q_{i}} e^{- \beta U} + \beta \int \left(\frac{\partial U}{\partial q_{i}}\right)^{2} e^{- \beta U} \mathrm{d} q_{i}.}\end{equation*}
-
+\begin{equation*}\archiveformula{\int \frac{\partial^{2} U}{\partial q_{i}^{2}} e^{- \beta U} \mathrm{d} q_{i} = \left[\frac{\partial U}{\partial q_i}e^{-\beta U}\right]_{\text{boundary}}+\beta \int \left(\frac{\partial U}{\partial q_{i}}\right)^{2} e^{- \beta U} \mathrm{d} q_{i}.}\end{equation*}
 The first term on the right-hand side gives only a surface effect, and since the body is macroscopic this effect may be neglected in comparison with the second term.
 
 Substituting the resulting expression for \(\overline{\chi_{2}}\) in formula \eqref{eq:33.12}, and replacing \(\beta\) by 1/T, we find the following final expression for the free energy:
-\begin{equation*}\archiveformula{F = F_{c 1} + \frac{\hbar^{2}}{24 T^{2}} \sum_{i} \frac{1}{m_{i}} \overline{{\left(\frac{\partial U}{\partial q_{i}}\right)^{2}}}.}\tag{33.15}\label{eq:33.15}\end{equation*}
+\begin{equation*}\archiveformula{F = F_{\mathrm{cl}} + \frac{\hbar^{2}}{24 T^{2}} \sum_{i} \frac{1}{m_{i}} \overline{{\left(\frac{\partial U}{\partial q_{i}}\right)^{2}}}.}\tag{33.15}\label{eq:33.15}\end{equation*}
+We see that the bulk correction to the classical value in this formula is nonnegative, and is determined by the mean squares of the forces acting on the particles. Its explicit prefactor decreases with particle mass and temperature, with additional temperature dependence through the mean square forces.
 
-We see that the correction to the classical value is always positive, and is determined by the mean squares of the forces acting on the particles. This correction decreases with increasing particle mass and increasing temperature.
-
-According to the above discussion, the next term in the expansion given here would be of the fourth order. This enables us to calculate quite independently the term of order \(\hbar^{3}\) which occurs in the free energy because of the peculiarities of the summation over momenta resulting from the identity of particles in quantum mechanics. The term in question is formally the same as the correction term which appears in a similar calculation for an ideal gas, and is given by formula \eqref{eq:56.14}:
+According to the above discussion, the next term in the expansion given here would be of the fourth order. This enables us to calculate quite independently the term of order \(\hbar^{3}\) which occurs in the free energy because of the peculiarities of the summation over momenta resulting from the identity of particles in quantum mechanics. For an ideal gas the exchange term is given by \eqref{eq:56.14}:
 \begin{equation*}\archiveformula{F^{(3)} = \pm \frac{\pi^{3 / 2}}{2 g} \frac{N^{2} \hbar^{3}}{V T^{1 / 2} m^{3 / 2}}}\tag{33.16}\label{eq:33.16}\end{equation*}
 % Source PDF p. 121
-for a body consisting of N identical particles. The upper sign applies for Fermi statistics and the lower sign for Bose statistics; g is the total degree of degeneracy with respect to the directions of the electron and nuclear angular momenta.
+for \(N\) identical particles in that ideal gas. For interacting particles the corresponding exchange contribution can depend on the interaction. The upper sign applies for Fermi statistics and the lower sign for Bose statistics; g is the total degree of degeneracy with respect to the directions of the electron and nuclear angular momenta.
 
 From these formulae we can also obtain the correction terms in the probability distribution functions for the coordinates and momenta of the atoms of the body. According to the general results in \hyperref[sec:5]{\S~5}, the momentum probability distribution is given by the integral of \(I\) with respect to \(q\) (see \eqref{eq:5.10}):
 \begin{equation*}\archiveformula{\mathrm{d} w_{p} = \text{ constant } \times \mathrm{d} p \int I   \mathrm{d} q.}\end{equation*}
-
 The term \(\chi_{1}e^{-\beta E(p,q)}\) in \(I\) contains a total derivative with respect to the coordinates, and the integral of it gives a surface effect which can be neglected. Thus we have
 \begin{equation*}\archiveformula{\mathrm{d} w_{p} = \text{ constant } \times \exp \left(- \beta \sum_{i} p_{i}^{2} / 2 m_{i}\right) \mathrm{d} p \int(1 + \hbar^{2} \chi_{2}) e^{- \beta U} \mathrm{d} q.}\end{equation*}
-
-The third and fourth terms in the expression \eqref{eq:33.10} for \(\chi_{2}\) give a small constant (not involving the momenta) on integration, and this can be neglected in the same approximation. Taking out also the factor \(\int e^{-\beta U} dq\) and including it in the constant coefficient, we have
-\begin{equation*}\archiveformula{\begin{array}{l} \mathrm{d} w_{p} = \text{ constant } \times \exp \left(- \beta \sum_{i} p_{i}^{2} / 2 m_{i}\right) \left[ 1 - \hbar^{2} \frac{\beta^{4}}{8} \sum_{i} \sum_{k} \frac{p_{i} p_{k}}{m_{i} m_{k}} \overline{{\frac{\partial U}{\partial q_{i}}}} \frac{\partial U}{\partial q_{k}} + \hbar^{2} \frac{\beta^{3}}{6} \sum_{i} \sum_{k} \frac{p_{i} p_{k}}{m_{i} m_{k}} \overline{{\frac{\partial^{2} U}{\partial q_{i} \partial q_{k}}}} \right] \mathrm{d} p. \end{array}}\end{equation*}
-
+The third and fourth terms in the expression \eqref{eq:33.10} for \(\chi_{2}\) give a constant independent of the momenta, which can be absorbed into the normalization to this order. Taking out also the factor \(\int e^{-\beta U} dq\) and including it in the constant coefficient, we have
+\begin{equation*}\archiveformula{\begin{aligned}\mathrm dw_p={}&\text{constant}\times\exp\left(-\beta\sum_i\frac{p_i^2}{2m_i}\right)\biggl[1-\frac{\hbar^2\beta^4}{8}\sum_{i,k}\frac{p_ip_k}{m_im_k}\overline{\frac{\partial U}{\partial q_i}\frac{\partial U}{\partial q_k}}\\&\quad+\frac{\hbar^2\beta^3}{6}\sum_{i,k}\frac{p_ip_k}{m_im_k}\overline{\frac{\partial^2U}{\partial q_i\partial q_k}}\biggr]\,\mathrm dp.\end{aligned}}\end{equation*}
 The mean values which appear here are related by
-\begin{equation*}\archiveformula{\overline{{\frac{\partial^{2} U}{\partial q_{i} \partial q_{k}}}} = \beta \overline{{\frac{\partial U}{\partial q_{i}}}} \overline{{\frac{\partial U}{\partial q_{k}}}},}\end{equation*}
+\begin{equation*}\archiveformula{\overline{{\frac{\partial^{2} U}{\partial q_{i} \partial q_{k}}}} =\beta \overline{\frac{\partial U}{\partial q_i}\frac{\partial U}{\partial q_k}},}\end{equation*}
 similarly to \eqref{eq:33.14}. Hence
-\begin{equation*}\archiveformula{\mathrm{d} w_{p} = \text{ constant } \times \exp \left(- \beta \sum_{i} p_{i}^{2} / 2 m_{i}\right) \left[ 1 + \frac{\hbar^{2} \beta^{4}}{24} \sum_{k} \frac{p_{i} p_{k}}{m_{i} m_{k}} \overline{{\frac{\partial U}{\partial q_{i}}}} \overline{{\frac{\partial U}{\partial i q_{k}}}} \right] \mathrm{d} p.}\tag{33.17}\label{eq:33.17}\end{equation*}
-
+\begin{equation*}\archiveformula{\mathrm dw_p=\text{constant}\times \exp\left(-\beta\sum_i\frac{p_i^2}{2m_i}\right)\left[1+\frac{\hbar^2\beta^4}{24}\sum_{i,k}\frac{p_ip_k}{m_im_k}\overline{\frac{\partial U}{\partial q_i}\frac{\partial U}{\partial q_k}}\right]\mathrm dp.}\tag{33.17}\label{eq:33.17}\end{equation*}
 This expression can be conveniently rewritten in the following final form:
-\begin{equation*}\archiveformula{\mathrm{d} w_{p} = \text{ constant } \times \exp \left\{- \frac{1}{T} \left[ \sum_{l} \frac{p_{i}^{2}}{2 m_{i}} - \frac{\hbar^{2}}{24 T^{3}} \sum_{l} \sum_{k} \frac{p_{l} p_{k}}{m_{i} m_{k}} \overline{{\frac{\partial U}{\partial q_{i}}}} \overline{{\frac{\partial U}{\partial q_{k}}}} \right] \right\} \mathrm{d} p,}\tag{33.18}\label{eq:33.18}\end{equation*}
+\begin{equation*}\archiveformula{\mathrm dw_p=\text{constant}\times \exp\left\{-\frac{1}{T}\left[\sum_i\frac{p_i^2}{2m_i}-\frac{\hbar^2}{24T^3}\sum_{i,k}\frac{p_ip_k}{m_im_k}\overline{\frac{\partial U}{\partial q_i}\frac{\partial U}{\partial q_k}}\right]\right\}\mathrm dp,}\tag{33.18}\label{eq:33.18}\end{equation*}
 the bracket in \eqref{eq:33.17} being replaced by an exponential function to the same degree of accuracy.
 
 % Source PDF p. 122
 Thus we see that the correction to the classical distribution function for the momenta is equivalent to adding to the kinetic energy in the exponent an expression quadratic in the momenta, with coefficients depending on the law of interaction between the particles in the body.
 
-If it is desired to find the probability distribution for any one momentum \(p_i\), then \eqref{eq:33.17} must be integrated with respect to all the other momenta. All the terms involving the squares \(p_k^2 (k \neq i)\) will then give constants negligible compared with unity, while the terms containing products of different momenta give zero. The result is, again in exponential form,
+If it is desired to find the probability distribution for any one momentum \(p_i\), then \eqref{eq:33.17} must be integrated with respect to all the other momenta. All the terms involving the squares \(p_k^2 (k \neq i)\) will then give constants absorbed into the normalization to this order, while the terms containing products of different momenta give zero. The result is, again in exponential form,
 \begin{equation*}\archiveformula{\mathrm{d} w_{p_{i}} = \text{ constant } \times \exp \left\{- \frac{p_{i}^{2}}{2 m_{i} T} \left[ 1 - \frac{\hbar^{2}}{12 T^{3} m_{i}} \overline{{\left(\frac{\partial U}{\partial q_{i}}\right)^{2}}} \right] \right\} \mathrm{d} p_{i}.}\tag{33.19}\label{eq:33.19}\end{equation*}
-
 Thus the distribution obtained differs from the Maxwellian only in that the true temperature T is replaced by a somewhat higher “effective temperature”:
-\begin{equation*}\archiveformula{T_{\mathrm{eff}} = T + \frac{\hbar^{2}}{12 T^{2} m_{i}} \overline{{\left(\frac{\partial U}{\partial q_{l}}\right)^{2}}}.}\end{equation*}
+\begin{equation*}\archiveformula{T_{\mathrm{eff}} = T + \frac{\hbar^{2}}{12 T^{2} m_{i}} \overline{{\left(\frac{\partial U}{\partial q_i}\right)^{2}}}.}\end{equation*}
 
 Similarly we can calculate the corrected coordinate distribution function by integrating I with respect to the momenta:
 \begin{equation*}\archiveformula{\mathrm{d} w_{q} = \text{ constant } \times \mathrm{d} q \int I   \mathrm{d} p.}\end{equation*}
-
 The same calculations as led to \eqref{eq:33.13} give
-\begin{equation*}\archiveformula{\mathrm{d} w_{q} = \text{ constant } \times \exp \left\{- \frac{1}{T} \left[ U - \frac{\hbar^{2}}{24 T^{2}} \sum_{T} \frac{1}{m_{i}} \left(\frac{\partial U}{\partial q_{i}}\right)^{2} + \frac{\hbar^{2}}{12 T} \sum_{T} \frac{1}{m_{i}} \frac{\partial^{2} U}{\partial q_{i}^{2}} \right] \right\} \mathrm{d} q.}\tag{33.20}\label{eq:33.20}\end{equation*}
+\begin{equation*}\archiveformula{\mathrm{d} w_{q} = \text{ constant } \times \exp \left\{- \frac{1}{T} \left[ U - \frac{\hbar^{2}}{24 T^{2}} \sum_i \frac{1}{m_{i}} \left(\frac{\partial U}{\partial q_{i}}\right)^{2} + \frac{\hbar^{2}}{12 T} \sum_i \frac{1}{m_{i}} \frac{\partial^{2} U}{\partial q_{i}^{2}} \right] \right\} \mathrm{d} q.}\tag{33.20}\label{eq:33.20}\end{equation*}

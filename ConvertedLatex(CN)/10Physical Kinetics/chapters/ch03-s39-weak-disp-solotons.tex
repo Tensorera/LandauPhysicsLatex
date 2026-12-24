@@ -7,7 +7,6 @@
 
 令 \(u_0\) 为忽略色散时线性近似下的波传播速率. 在这个近似下, 对平行于 \(x\) 轴方向上的一维波传播, 所有量仅以组合形式 \(\xi = x - u_0 t\) 而依赖于 \(x\) 和 \(t\). 这个性质可以用微分方程形式
 \begin{equation*}\archiveformula{\frac{\partial b}{\partial t} + u_{0} \frac{\partial b}{\partial x} = 0}\end{equation*}
-
 来表达,其中 b 表示波中任一振荡量.
 
 恒定速率 \(u_{0}\) 对应于色散关系为 \(\omega = u_0k\) 的波. 在色散介质中, 这个关系正好是函数 \(\omega(k)\) 用小量 \(k\) 作幂展开式的第一项. 考虑到下一项, 我们有\footnote{\(\omega(k)\) 可以被展成 \(k\) 的奇次幂这事实, 是物理量必须为实数这样的考虑得出的. 对于介质的原始物理运动方程组仅含有实物理量和参量. 虚数单位 i 只是通过在这些方程中代入正比于 \(\exp(-\mathrm{i}\omega t + \mathrm{i}kx)\) 的解时才出现. 因此由于这个代换得出的色散关系确定 \(\mathrm{i}\omega\) 为 \(\mathrm{i}k\) 的具有实系数的函数; 这种函数的展开必须仅包括 \(\mathrm{i}k\) 的奇次幂. 在耗散介质的一般情况, \(\omega(k)\) 是复数 \((\omega = \omega' + \mathrm{i}\omega'')\), 因此所作陈述指频率的实部 \(\omega'(k)\). 根据同样理由, \(\omega''(k)\) 的展开式将仅包含 \(k\) 的偶次幂.}
@@ -25,33 +24,26 @@
 
 为简化这个方程,我们用新变量 \(\xi\) 代替 x,用一新未知函数 a 代替 b,它们的定义为
 \begin{equation*}\archiveformula{\xi = x - u_{0} t, \quad a = \alpha b.}\tag{39.3}\label{eq:39.3}\end{equation*}
-
 于是我们得到
 \begin{equation*}\archiveformula{\frac{\partial a}{\partial t} + a \frac{\partial a}{\partial \xi} + \beta \frac{\partial^{3} a}{\partial \xi^{3}} = 0.}\tag{39.4}\label{eq:39.4}\end{equation*}
-
 这种形式的方程称为 KdV 方程\footnote{这是科尔特威格和德弗里斯(D. J. Korteweg, G. de Vries(1895))对浅水表面波推导出来的.} ，为明确起见，我们将首先选用 \(\beta > 0\) 的特殊情况.
 
 我们感兴趣的是描述具有定常轮廓波的解. 在这类解中, 函数 \(a(t, \xi)\) 仅依赖于差值 \(\xi - v_0 t\), 其中 \(v_0\) 是某个常量:
 \begin{equation*}\archiveformula{a = a \left(\xi - v_{0} t\right);}\tag{39.5}\label{eq:39.5}\end{equation*}
 而波的传播速率是
 \begin{equation*}\archiveformula{u = u_{0} + v_{0}.}\tag{39.6}\label{eq:39.6}\end{equation*}
-
 将\eqref{eq:39.5}代入\eqref{eq:39.4}并用撇号来表示对 \(\xi\) 的求导, 我们得到方程
 \begin{equation*}\archiveformula{\beta a^{\prime \prime \prime} + a a^{\prime} - v_{0} a^{\prime} = 0.}\tag{39.7}\label{eq:39.7}\end{equation*}
-
 我们注意到它对下列变换
 \begin{equation*}\archiveformula{a \longrightarrow a + V, \quad v_{0} \longrightarrow v_{0} + V}\tag{39.8}\label{eq:39.8}\end{equation*}
 是不变式,其中 V 是任意常量.
 
 方程\eqref{eq:39.7}的第一积分是
 \begin{equation*}\archiveformula{\beta a^{\prime \prime} + \frac{1}{2} a^{2} - v_{0} a = \frac{c_{1}}{2}.}\end{equation*}
-
 乘以 \(2a'\) 并再作一次积分给出
 \begin{equation*}\archiveformula{\beta a^{\prime 2} = - \frac{a^{3}}{3} + v_{0} a^{2} + c_{1} a + c_{2}.}\tag{39.9}\label{eq:39.9}\end{equation*}
-
 方便的是用\eqref{eq:39.9}右边三次方程的三个根来代替三个常量 \(v_{0}, c_{1}, c_{2}\). 如果用 \(a_{1}, a_{2}, a_{3}\) 来表示这三个根, 于是
 \begin{equation*}\archiveformula{\beta a^{\prime 2} = - \frac{1}{3} (a - a_{1}) (a - a_{2}) (a - a_{3}).}\tag{39.10}\label{eq:39.10}\end{equation*}
-
 % Source PDF p. 157
 常量 \(v_{0}\) 与新常量的关系是
 \begin{equation*}\archiveformula{v_{0} = \frac{1}{3} \left(a_{1} + a_{2} + a_{3}\right).}\tag{39.11}\label{eq:39.11}\end{equation*}
@@ -60,13 +52,10 @@
 
 因此常量 \(a_1, a_2, a_3\) 必须是实数；令它们按次序使 \(a_1 > a_2 > a_3\) 。因为方程\eqref{eq:39.10}右边的表达式必须为正，函数 \(a(\xi)\) 只能在 \(a_1 \geqslant a \geqslant a_2\) 范围内变化。不失一般性，我们可以令 \(a_3 = 0\) ；通过\eqref{eq:39.8}类型的变换总可以达到这一点。用这种选择，我们将方程\eqref{eq:39.10}重写成
 \begin{equation*}\archiveformula{\beta a^{\prime 2} = \frac{1}{3} (a_{1} - a) (a - a_{2}) a.}\tag{39.12}\label{eq:39.12}\end{equation*}
-
 这个方程的解在 \(a_2 = 0\) 和 \(a_2 \neq 0\) 的两种不同情况下具有不同性质. 在第一种情况 \((a_2 = 0, a_1 > 0)\) 下, 方程的积分给出
 \begin{equation*}\archiveformula{a (\xi) = a_{1} \mathrm{ch}^{- 2} \left(\frac{\xi}{2} \sqrt{\frac{a_{1}}{3 \beta}}\right);}\tag{39.13}\label{eq:39.13}\end{equation*}
-
 \(\xi\) 的零点取在函数的极大值处（这里和今后，为简化记号，我们将波轮廓写成某给定瞬间 \(t = 0\) 时 \(\xi (= x)\) 的函数). 这个解描述孤波（或孤子）：当 \(\xi \to \pm \infty\) 时，函数 \(a(\xi)\) 与其导数一起成为零. 常量 \(a_{1}\) 给出孤子振幅，而其宽度随振幅增加而按 \(a_{1}^{-1/2}\) 减小. 按照\eqref{eq:39.11}有 \(v_{0} = \frac{1}{3} a_{1}\) ，因此孤子的速率是
 \begin{equation*}\archiveformula{u = u_{0} + a_{1} / 3.}\tag{39.14}\label{eq:39.14}\end{equation*}
-
 这速率 \(u > u_{0}\) 而且随振幅增加.
 
 这里再次提醒,对于由 KdV 方程所描述的过程,假设了非线性很弱.这个条件具有明显意义:例如,如果 a 是介质密度的改变,这个改变必须远小于未受扰密度.同时,这些过程的“非线性程度”还由另外的量纲为 1 的参量 \(L(a_{1}/\beta)^{1/2}\) 来描述,其中 L 是一特征长度而 \(a_{1}\) 是微扰的振幅.这个参量定义非线性和色散的相对重要性,它可以或者小(如果色散占优势)或者大(如果非线性占优势).对于孤子,其宽度 \(L \sim (\beta/a_{1})^{1/2}\),该参量是 1 的量级.
@@ -76,15 +65,12 @@
 其中 \(F(s,\varphi)\) 是第一类椭圆积分：
 % Source PDF p. 158
 \begin{equation*}\archiveformula{\mathrm{F} (s, \varphi) = \int_{0}^{\varphi} \frac{\mathrm{d} \varphi}{(1 - s^{2} \sin^{2} \varphi)^{1 / 2}},}\tag{39.16}\label{eq:39.16}\end{equation*}
-
 具有\footnote{为了避免与波数混淆,椭圆积分的通常参量 k 用 s 代替来表示.}
 \begin{equation*}\archiveformula{\sin \varphi = \sqrt{\frac{a_{1} - a}{a_{1} - a_{2}}}, \quad s = \sqrt{1 - \frac{a_{2}}{a_{1}}};}\tag{39.17}\label{eq:39.17}\end{equation*}
-
 \(\xi\) 的零点取在函数 \(a(\xi)\) 的一个最大值处.
 
 利用雅可比椭圆函数对公式\eqref{eq:39.15}求逆,我们有
 \begin{equation*}\archiveformula{a = a_{1} \mathrm{dn}^{2} \left(\sqrt{\frac{a_{1}}{12 \beta}} \xi , s\right).}\tag{39.18}\label{eq:39.18}\end{equation*}
-
 这是一个周期函数,按坐标 x 的周期(波长)是
 \begin{equation*}\archiveformula{\lambda = 4 \sqrt{\frac{3 \beta}{a_{1}}} \mathrm{F} \left(\frac{\pi}{2}, s\right) = 4 \sqrt{\frac{3 \beta}{a_{1}}} \mathrm{K} (s),}\tag{39.19}\label{eq:39.19}\end{equation*}
 其中 \(\mathbf{K}(s)\) 是第一类完全椭圆积分. 函数\eqref{eq:39.18}在一个周期内的平均值是
@@ -94,19 +80,15 @@
 
 小振幅振荡 \(a_1 - a_2\) 对应于参量值 \(s << 1\). 应用近似表达式
 \begin{equation*}\archiveformula{\mathrm{dn} (z, s) \approx 1 - \frac{s^{2}}{4} + \frac{s^{2}}{4} \cos 2 z, \quad s <   <   1,}\end{equation*}
-
 我们发现在这个情况下,解\eqref{eq:39.18}正该变成谐波
 \begin{equation*}\archiveformula{a = \frac{a_{1} + a_{2}}{2} + \frac{a_{1} - a_{2}}{2} \cos k x, \quad k = \sqrt{\frac{a_{1}}{3 \beta}}.}\end{equation*}
-
 速率\eqref{eq:39.21}变成 \(u = u_{0} - \frac{1}{3}a_{1} = u_{0} - \beta k^{2}\) ，与\eqref{eq:39.1}一致.
 
 大振幅的相反极限情况(在所考虑的波模型中)相当于 \(a_{2}\rightarrow0\) 和 \(s\rightarrow1\).用极限公式
 \begin{equation*}\archiveformula{\mathrm{K} (s) \approx \frac{1}{2} \ln \frac{16}{1 - s^{2}}, \quad s^{2} \rightarrow 1,}\end{equation*}
-
 我们发现在这个极限,波长对数式增长
 % Source PDF p. 159
 \begin{equation*}\archiveformula{\lambda = \sqrt{\frac{12 \beta}{a_{1}}} \ln \frac{16 a_{1}}{a_{2}}.}\tag{39.22}\label{eq:39.22}\end{equation*}
-
 换句话说, 相继的波腹进一步互相分离开. 借助于 \(s = 1\) 时函数 \(\mathrm{dn}z\) 的极限表达式 (它对有限 \(z\) 是有效的) \(\mathrm{dn}z = 1 / \mathrm{ch}z\), 由 \eqref{eq:39.18} 可获得每个波腹附近的波轮廓, 结果又回到公式 \eqref{eq:39.13}. 因此, 在极限 \(s \to 1\), 周期波分成相距很远的一连串孤子.
 
 迄今我们假设 \(\beta > 0\). 对于 \(\beta < 0\) 的情况并不需要专门考虑, 因为在方程 \eqref{eq:39.4} 中 \(\beta\) 的变号相当于变换 \(\xi \rightarrow -\xi, a \rightarrow -a\). 因为这样的变换将 \eqref{eq:39.5} 中的自变量 \(\xi - v_0 t\) 变成 \(-\xi - v_0 t\), 波传播速率变成 \(u = u_0 - v_0\). 例如, 对孤子的上述结果的改变仅是 \(a(\xi)\) 变为负, 而孤子的速率 \(u < u_0\).
@@ -115,14 +97,12 @@ KdV 方程具有某些特征,导致若干一般定理.这些是以 KdV 方程与
 
 让我们考虑方程
 \begin{equation*}\archiveformula{\frac{\partial^{2} \psi}{\partial \xi^{2}} + \left[ \frac{1}{6 \beta} a (t, \xi) + \varepsilon \right] \psi = 0;}\tag{39.23}\label{eq:39.23}\end{equation*}
-
 再次选用 \(\beta > 0\) 的特殊情况. 这个方程具有薛定谔方程的形式, 带有 \(-a(t, \xi)\) 作为势能, 它还依赖于参量 \(t\). 令函数 \(a(t, \xi)\) 在 \(\xi\) 的某个范围为正, 而当 \(\xi \to \pm \infty\) 时, 它趋于零. 于是方程 \eqref{eq:39.23} 具有本征值 \(\varepsilon\) 相当于“在势阱 \(-a(t, \xi)\) 中的有限运动”, 因为 \(a\) 依赖于 \(t\), 这些本征值一般也依赖于 \(t\).
 
 我们将证明,如果函数 \(a(\xi,t)\) 满足 KdV 方程\eqref{eq:39.4},则本征值 \(\varepsilon\) 并不依赖于 t.
 
 按\eqref{eq:39.23}将 \(a\) 表达为
 \begin{equation*}\archiveformula{a = - 6 \beta \left(\frac{\psi^{\prime \prime}}{\psi} + \varepsilon\right),}\end{equation*}
-
 并代入\eqref{eq:39.4}，我们通过直接计算后求得
 \begin{equation*}\archiveformula{\psi^{2} \frac{\mathrm{d} \varepsilon}{\mathrm{d} t} = \left(\psi^{\prime} A - \psi A^{\prime}\right)^{\prime},}\tag{39.24}\label{eq:39.24}\end{equation*}
 其中
@@ -136,10 +116,8 @@ KdV 方程具有某些特征,导致若干一般定理.这些是以 KdV 方程与
 \begin{equation*}\archiveformula{\psi^{\prime \prime} + \left(\frac{U_{0}}{\operatorname{ch}^{2} (\alpha \xi)} + \varepsilon\right) \psi = 0,}\tag{39.26}\label{eq:39.26}\end{equation*}
 其中
 \begin{equation*}\archiveformula{U_{0} = \frac{a_{1}}{6 \beta}, \quad \alpha = \left(\frac{a_{1}}{12 \beta}\right)^{1 / 2}.}\tag{39.27}\label{eq:39.27}\end{equation*}
-
 方程\eqref{eq:39.26}的离散本征值由下列公式
 \begin{equation*}\archiveformula{\begin{array}{r l} \varepsilon_{n} = & - \alpha^{2} (s - n)^{2}, \quad s = \frac{1}{2} \left(- 1 + \sqrt{1 + \frac{4 U_{0}}{\alpha^{2}}}\right), \\ & n = 0, 1, 2, \dots , \end{array}}\end{equation*}
-
 给出, 其中我们必须有 \(n < s\) (见第三卷, §23, 题4). 对于\eqref{eq:39.27}的参量值有 \(s = 1\), 所以只有一个本征值,
 \begin{equation*}\archiveformula{\varepsilon = - \frac{a_{1}}{12 \beta}.}\tag{39.28}\label{eq:39.28}\end{equation*}
 
@@ -152,6 +130,5 @@ KdV 方程具有某些特征,导致若干一般定理.这些是以 KdV 方程与
 占据空间有限区域并按 KdV 方程演化的任何正的 \((a>0)\) 初始扰动，最终将分裂成单独孤子的总体，其振幅不依赖于时间。这些孤子振幅和孤子数，原则上可以通过确定方程\eqref{eq:39.23}在以初始分布 \(a(0,\xi)\) 作为“势”下的离散本征值谱而求得。然而，如果初始扰动还包括 a<0 的区域，其演化将产生一个波包，它逐渐扩展开而并不分裂成孤子。
 
 然而,为避免误解,我们将更精确地规定所谓 KdV 方程中初始扰动的意思.介质中某个瞬间所形成的一个实际扰动,在其(某种意义上由按时间为二阶的完全波方程所描述的)演化过程中,一般地分开成分别沿正 x 方向和沿负 x 方向
-
 % Source PDF p. 161
 传播的两个扰动. 因此, 一旦分成两个扰动后, 我们立即选取其中一个作为 KdV 方程的“初始”扰动.

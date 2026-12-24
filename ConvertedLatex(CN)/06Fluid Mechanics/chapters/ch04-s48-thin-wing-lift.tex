@@ -9,29 +9,26 @@
 
 乎处处平行于 \(y\) 轴. 在这些条件下可以认为, 由于存在机翼而引起的流体速度扰动 \(\pmb{v}\) 处处远小于来流速度 \(U\) (只有机翼圆钝前缘附近很小的区域是例外). 机翼表面的边界条件为
 \begin{equation*}\archiveformula{\text{ \text{在} } y = \zeta \text{ \text{处} }, \frac{v_{y}}{U} = \zeta^{\prime}.}\end{equation*}
-
 根据上述假设, 可以要求这个条件在 \(y = 0\) 处成立, 而不是在 \(y = \zeta\) 处成立. 于是, 在横坐标轴上以 \(x = 0\) 和 \(x = l_x \equiv a\) 为端点的线段上, 应当有
 \begin{equation*}\archiveformula{v_{y} = \left\{ \begin{array}{l l} U \zeta_{2}^{\prime} (x), & y \to + 0, \\ U \zeta_{1}^{\prime} (x), & y \to - 0. \end{array} \right.}\tag{48.1}\label{eq:48.1}\end{equation*}
+
 为了应用复变函数论方法，我们引入复速度： \(\mathrm{d}w/\mathrm{d}z=v_{x}-\mathrm{i}v_{y}\) （见 \hyperref[sec:10]{\S~10}），它是变量 \(z=x+\mathrm{i}y\) 的解析函数。在现在的情况下，该函数在横坐标轴的线段 \((0,a)\) 上应当满足条件
 \begin{equation*}\archiveformula{\operatorname{Im} \frac{\mathrm{d} w}{\mathrm{d} z} = \left\{\begin{array}{l l}- U \zeta_{2}^{\prime} (x),&y \rightarrow + 0,\\- U \zeta_{1}^{\prime} (x),&y \rightarrow - 0.\end{array}\right.}\tag{48.2}\label{eq:48.2}\end{equation*}
+
 为了求解所提问题, 我们首先把待求速度场 \(v(x, y)\) 表示为两个速度分布之和的形式:
 \begin{equation*}\archiveformula{\boldsymbol{v} = \boldsymbol{v}^{+} + \boldsymbol{v}^{-},}\end{equation*}
-
 它们具有以下对称性:
 \begin{equation*}\archiveformula{\begin{array}{l l} v_{x}^{-} (x, - y) = v_{x}^{-} (x, y), & v_{y}^{-} (x, - y) = - v_{y}^{-} (x, y), \\ v_{x}^{+} (x, - y) = - v_{x}^{+} (x, y), & v_{y}^{+} (x, - y) = v_{y}^{+} (x, y). \end{array}}\tag{48.3}\label{eq:48.3}\end{equation*}
-
 % Source PDF p. 224
 这些性质 (对于单独每一个速度分布 \(v^{-}\) 和 \(v^{+}\) ) 与连续性方程和势流方程没有矛盾, 并且因为问题是线性的, 所以可以独立地求出这两个分布.
 
 复速度也可以相应地表示为和的形式:
 \begin{equation*}\archiveformula{w^{\prime} = w_{+}^{\prime} + w_{-}^{\prime},}\end{equation*}
-
 并且这两项在线段 \((0, a)\) 上的边界条件是
 \begin{equation*}\archiveformula{\begin{array}{l} \operatorname{Im} w_{+}^{\prime} \big |_{y \to + 0} = \operatorname{Im} w_{+}^{\prime} \big |_{y \to - 0} = - \frac{U}{2} (\zeta_{1}^{\prime} + \zeta_{2}^{\prime}), \\ \operatorname{Im} w_{-}^{\prime} \big |_{y \to + 0} = - \operatorname{Im} w_{-}^{\prime} \big |_{y \to - 0} = \frac{U}{2} (\zeta_{1}^{\prime} - \zeta_{2}^{\prime}). \end{array}}\tag{48.4}\label{eq:48.4}\end{equation*}
 
 利用柯西公式可以确定函数 \(w'\):
 \begin{equation*}\archiveformula{w_{-}^{\prime} (z) = \frac{1}{2 \pi \mathrm{i}} \oint_{L} \frac{w_{-}^{\prime} (\xi)}{\xi - z} \mathrm{d} \xi ,}\end{equation*}
-
 积分是沿复平面 \(\xi\) 上的一个小半径圆 \(L\) 进行的，圆心位于点 \(\xi = z\) (图38). 圆 \(L\) 可以替换为一个无穷大半径的圆 \(C'\) 和一条按照顺时针方向环绕的封闭曲线 \(C\) ，后者可以收缩至两次通过的线段 \((0, a)\). 沿 \(C'\) 的积分等于零，因为 \(w'(z)\) 在无穷远处等于零. 沿 \(C\) 的积分给出以下表达式：
 \begin{equation*}\archiveformula{w_{-}^{\prime} = - \frac{U}{2 \pi} \int_{0}^{a} \frac{\zeta_{2}^{\prime} (\xi) - \zeta_{1}^{\prime} (\xi)}{\xi - z} \mathrm{d} \xi .}\tag{48.5}\label{eq:48.5}\end{equation*}
 这里利用了 \(w_{-}^{\prime}\) 的虚部在线段 \((0, a)\) 上的边界条件 \eqref{eq:48.4}, 以及 \(w_{-}^{\prime}\) 的实部在这条线段上没有间断的条件, 即对称条件 \eqref{eq:48.3}.
@@ -40,13 +37,11 @@
 \begin{equation*}\archiveformula{g (z) = \sqrt{\frac{z}{z - a}},}\end{equation*}
 
 \archiveimage{0.315}{p0224-1087.jpg}
-
-并且当 \(z = x > a\) 时，根式取正号. 在实轴的线段 \((0, a)\) 上，函数 \(g(z)\) 是纯虚的，并且有间断：
+\noindent 并且当 \(z = x > a\) 时，根式取正号. 在实轴的线段 \((0, a)\) 上，函数 \(g(z)\) 是纯虚的，并且有间断：
 \begin{equation*}\archiveformula{g (x + \mathrm{i} 0) = - g (x - \mathrm{i} 0) = - \mathrm{i} \sqrt{\frac{x}{a - x}}.}\end{equation*}
 
 图38
-
-根据函数 \(g(z)\) 的这些性质显然可知, 乘积 \(gw_{+}^{\prime}\) 的虚部在线段 \((0, a)\) 上有间断, 而实部是连续的, 这类似于函数 \(w_{-}^{\prime}\). 所以, 完全类似于公式 \eqref{eq:48.5} 的推导, 我们得到
+\noindent 根据函数 \(g(z)\) 的这些性质显然可知, 乘积 \(gw_{+}^{\prime}\) 的虚部在线段 \((0, a)\) 上有间断, 而实部是连续的, 这类似于函数 \(w_{-}^{\prime}\). 所以, 完全类似于公式 \eqref{eq:48.5} 的推导, 我们得到
 \begin{equation*}\archiveformula{w_{+}^{\prime} (z) g (z) = - \frac{U}{2 \pi} \int_{0}^{a} \frac{\zeta_{1}^{\prime} (\xi) + \zeta_{2}^{\prime} (\xi)}{\xi - z} g (\xi + \mathrm{i} 0) \mathrm{d} \xi .}\end{equation*}
 
 % Source PDF p. 225
@@ -57,10 +52,8 @@
 
 公式 \eqref{eq:48.6} 使我们能够确定绕机翼剖面的速度环量 \(\Gamma\). 根据一般规则 (见 \hyperref[sec:10]{\S~10}), \(\Gamma\) 可由函数 \(w'(z)\) 在单极点 \(z = 0\) 的留数给出. 容易求出所需的留数, 它等于 \(w'(z)\) 在无穷远点的幂级数展开式中 \(1/z\) 的系数:
 \begin{equation*}\archiveformula{\frac{\mathrm{d} w}{\mathrm{d} z} = \frac{\Gamma}{2 \pi \mathrm{i} z} + \dots ,}\end{equation*}
-
 并且对于 \(\Gamma\) 可以得到一个简单的公式:
 \begin{equation*}\archiveformula{\Gamma = U \int_{0}^{a} (\zeta_{1}^{\prime} + \zeta_{2}^{\prime}) \sqrt{\frac{\xi}{a - \xi}} d \xi .}\tag{48.7}\label{eq:48.7}\end{equation*}
-
 我们指出, 这里出现的只是函数 \(\zeta_{1}\) 与 \(\xi_{2}\) 之和. 可以说, 如果把薄翼改为一个形状由函数 \((\zeta_{1} + \zeta_{2}) / 2\) 给出的弯曲薄板, 则升力不变.
 
 例如, 对于形如平板的无穷大翼展机翼, 在小攻角 \(\alpha\) 下有 \(\zeta_{1} = \zeta_{2} = \alpha (a - x)\), 因而公式 \eqref{eq:48.7} 给出 \(\Gamma = -\pi \alpha a U\). 该机翼的升力因子等于

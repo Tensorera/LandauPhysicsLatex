@@ -1,32 +1,28 @@
 \setcounter{section}{6}\section{The momentum flux}\label{sec:7}
 
 % Source PDF p. 23
-We shall now give a similar series of arguments for the momentum of the fluid. The momentum of unit volume is \(\rho v\). Let us determine its rate of change, \(\partial(\rho v)/\partial t\). We shall use tensor notation. We have
+We shall now give a similar series of arguments for the momentum of the fluid. The momentum of unit volume is \(\rho\mathbf v\). Let us determine its rate of change, \(\partial(\rho\mathbf v)/\partial t\). We shall use tensor notation. We have
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} (\rho v_{i}) = \rho \frac{\partial v_{i}}{\partial t} + \frac{\partial \rho}{\partial t} v_{i}.}\end{equation*}
-
 Using the equation of continuity \eqref{eq:1.2} in the form
 \begin{equation*}\archiveformula{\frac{\partial \rho}{\partial t} = - \frac{\partial(\rho v_{k})}{\partial x_{k}},}\end{equation*}
 and Euler's equation \eqref{eq:2.3} in the form
 \begin{equation*}\archiveformula{\frac{\partial v_{i}}{\partial t} = - v_{k} \frac{\partial v_{i}}{\partial x_{k}} - \frac{1}{\rho} \frac{\partial p}{\partial x_{i}},}\end{equation*}
 we obtain
 \begin{equation*}\archiveformula{\begin{array}{r l} \frac{\partial}{\partial t} (\rho v_{i}) & = - \rho v_{k} \frac{\partial v_{i}}{\partial x_{k}} - \frac{\partial p}{\partial x_{i}} - v_{i} \frac{\partial(\rho v_{k})}{\partial x_{k}} \\ & = - \frac{\partial p}{\partial x_{i}} - \frac{\partial}{\partial x_{k}} (\rho v_{i} v_{k}). \end{array}}\end{equation*}
-
 We write the first term on the right in the form
 \begin{equation*}\archiveformula{\frac{\partial p}{\partial x_{i}} = \delta_{i k} \frac{\partial p}{\partial x_{k}},}\end{equation*}
 and finally obtain
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} (\rho v_{i}) = - \frac{\partial \Pi_{i k}}{\partial x_{k}},}\tag{7.1}\label{eq:7.1}\end{equation*}
 where the tensor \(\Pi_{ik}\) is defined as
 \begin{equation*}\archiveformula{\Pi_{i k} = p \delta_{i k} + \rho v_{i} v_{k}.}\tag{7.2}\label{eq:7.2}\end{equation*}
-
 This tensor is clearly symmetrical.
 
 To see the meaning of the tensor \(\Pi_{ik}\), we integrate equation \eqref{eq:7.1} over some volume:
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} \int \rho v_{i} \mathrm{d} V = - \int \frac{\partial \Pi_{i k}}{\partial x_{k}} \mathrm{d} V.}\end{equation*}
-
 The integral on the right is transformed into a surface integral by Green's formula:\footnote{The rule for transforming an integral over a closed surface into one over the volume bounded by that surface can be formulated as follows: the surface element \(d f_{i}\) must be replaced by the operator \(d V \cdot \partial/\partial x_{i}\), which is to be applied to the whole of the integrand.}
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} \int \rho v_{i} \mathrm{d} V = - \oint \Pi_{i k} \mathrm{d} f_{k}.}\tag{7.3}\label{eq:7.3}\end{equation*}
 
-The left-hand side is the rate of change of the ith component of the momentum contained in the volume considered. The surface integral on the right is therefore the amount of momentum flowing out through the bounding surface in unit time. Consequently, \(\Pi_{ik}df_{k}\) is the ith component of the momentum flowing through the surface element df. If we write \(df_{k}\) in the form \(n_{k}df\), where df is the area of the surface element, and n is a unit vector along the outward normal, we find that \(\Pi_{ik}n_{k}\) is the flux of the ith component of momentum through unit surface area. We may notice that, according to \eqref{eq:7.2}, \(\Pi_{ik}n_{k}=pn_{i}+\rho v_{i}v_{k}n_{k}\). This expression can be written in vector form
+The left-hand side is the rate of change of the ith component of the momentum contained in the volume considered. The oriented integral \(\oint\Pi_{ik}\,\mathrm df_k\) is the rate at which that momentum component flows out through the bounding surface. Consequently, \(\Pi_{ik}df_{k}\) is the ith component of the momentum flowing through the surface element df. If we write \(df_{k}\) in the form \(n_{k}df\), where df is the area of the surface element, and n is a unit vector along the outward normal, we find that \(\Pi_{ik}n_{k}\) is the flux of the ith component of momentum through unit surface area. We may notice that, according to \eqref{eq:7.2}, \(\Pi_{ik}n_{k}=pn_{i}+\rho v_{i}v_{k}n_{k}\). This expression can be written in vector form
 % Source PDF p. 24
 \begin{equation*}\archiveformula{p \mathbf{n} + \rho \mathbf{v} (\mathbf{v} \cdot \mathbf{n}).}\tag{7.4}\label{eq:7.4}\end{equation*}
 

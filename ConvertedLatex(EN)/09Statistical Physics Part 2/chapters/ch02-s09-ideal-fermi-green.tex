@@ -12,14 +12,12 @@ where \(u_{\alpha}\) is the spinor amplitude normalized by the condition \(u_{\a
 
 For a system of non-interacting particles, the Heisenberg \(\psi\) operator can also be written in an explicit form. In this case, the change from the Schrödinger to the Heisenberg representation consists in placing in each term of the sum in \eqref{eq:9.1} the corresponding time factor:
 \begin{equation*}\archiveformula{\hat{\Psi}_{\alpha} (t, \mathbf{r}) = \sum_{\mathbf{p}, \sigma} \hat{a}_{\mathbf{p} \sigma} \psi_{\mathbf{p} \alpha} (\mathbf{r}, \sigma) \exp \left[ - i \left(\frac{p^{2}}{2 m} - \mu\right) t \right].}\tag{9.3}\label{eq:9.3}\end{equation*}
-
 This is easily seen if we note that the matrix elements of the Heisenberg operator for every transition \(i \to f\) must contain factors \(\exp\left[-i(E_i' - E_f')t\right]\), where \(E_i'\) and \(E_f'\) are the energies of the initial and final states (in this case, eigenvalues of the Hamiltonian \(\hat{H}' = \hat{H} - \mu \hat{N}\) ). For a transition with decrease in the number of particles in the state \(\mathbf{p}\), \(\alpha\) by one, the difference \(E_i' - E_f' = p^2 / 2m - \mu\), so that the condition stated is satisfied.
 
-However, instead of directly calculating the Green's function by means of \eqref{eq:9.3} from the definition \eqref{eq:7.10}, it is more convenient to begin by converting this definition into an equivalent differential equation. To do so, we differentiate \(G_{\alpha}(X_{1}-X_{2})\) with respect to \(t_{1}\). It is necessary to take account of the discontinuity of this function at \(t_{1}=t_{2}\): according to the definition \eqref{eq:7.10}, the amount of the discontinuity is
-\begin{equation*}\archiveformula{\begin{array}{r l} [ G_{\alpha \beta} ] & \equiv [ G_{\alpha \beta} ]_{t_{1} = t_{2} + 0} - [ G_{\alpha \beta} ]_{t_{1} = t_{2} - 0} \\ & = - i \langle \hat{\Psi}_{\alpha} (t_{1}, \mathbf{r}_{1}) \hat{\Psi}_{\beta^{+}} (t_{1}, \mathbf{r}_{2}) + \hat{\Psi}_{\beta^{+}} (t_{1}, \mathbf{r}_{2}) \hat{\Psi}_{\alpha} (t_{1}, \mathbf{r}_{1}) \rangle \end{array}}\end{equation*}
+However, instead of directly calculating the Green's function by means of \eqref{eq:9.3} from the definition \eqref{eq:7.10}, it is more convenient to begin by converting this definition into an equivalent differential equation. To do so, we differentiate \(G_{\alpha\beta}(X_{1}-X_{2})\) with respect to \(t_{1}\). It is necessary to take account of the discontinuity of this function at \(t_{1}=t_{2}\): according to the definition \eqref{eq:7.10}, the amount of the discontinuity is
+\begin{equation*}\archiveformula{\begin{array}{r l} [ G_{\alpha \beta} ] & \equiv [ G_{\alpha \beta} ]_{t_{1} = t_{2} + 0} - [ G_{\alpha \beta} ]_{t_{1} = t_{2} - 0} \\ & = - i \langle \hat{\Psi}_{\alpha} (t_{1}, \mathbf{r}_{1}) \hat{\Psi}_{\beta}^{+} (t_{1}, \mathbf{r}_{2}) + \hat{\Psi}_{\beta}^{+} (t_{1}, \mathbf{r}_{2}) \hat{\Psi}_{\alpha} (t_{1}, \mathbf{r}_{1}) \rangle \end{array}}\end{equation*}
 or, from \eqref{eq:7.3},\footnote{It must be emphasized that the magnitude of the discontinuity does not depend on the interaction of the particles.}
 \begin{equation*}\archiveformula{[ G_{\alpha \beta} ] = - i \delta_{\alpha \beta} \delta(\mathbf{r}_{1} - \mathbf{r}_{2}).}\tag{9.4}\label{eq:9.4}\end{equation*}
-
 The presence of the discontinuity gives rise to a term \([G_{\alpha\beta}]\delta(t_{1}-t_{2})\) on differentiation. Hence
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t_{1}} G_{\alpha \beta} = - i \left\langle T \frac{\partial \hat{\Psi}_{\alpha} (X_{1})}{\partial t_{1}} \hat{\Psi}_{\beta}^{+} (X_{2}) \right\rangle - i \delta_{\alpha \beta} \delta(\mathbf{r}_{1} - \mathbf{r}_{2}) \delta(t_{1} - t_{2}).}\tag{9.5}\label{eq:9.5}\end{equation*}
 
@@ -32,19 +30,16 @@ where we have put \(G_{\alpha\beta}^{(0)} = \delta_{\alpha\beta}G^{(0)}\); the s
 
 This equation has the Fourier transform
 \begin{equation*}\archiveformula{\left(\omega - \frac{p^{2}}{2 m} + \mu\right) G^{(0)} (\omega , \mathbf{p}) = 1.}\end{equation*}
-
 In determining the Green's function from this, we must add to \(\omega\) an infinitesimal imaginary part in such a way that the imaginary part of \(G\) has the correct sign in accordance with \eqref{eq:8.14}:.
 
-\begin{equation*}\archiveformula{G^{(0)} (\omega , \mathbf{p}) = \left[ \omega - \frac{p^{2}}{2 m} + \mu + i 0. \operatorname{sgn} \omega \right]^{- 1}.}\tag{9.7}\label{eq:9.7}\end{equation*}
-
+\begin{equation*}\archiveformula{G^{(0)} (\omega , \mathbf{p}) = \left[ \omega - \frac{p^{2}}{2 m} + \mu + i 0\,\operatorname{sgn} \omega \right]^{- 1}.}\tag{9.7}\label{eq:9.7}\end{equation*}
 The pole of this expression is at \(\omega + \mu = \varepsilon(\mathbf{p}) = p^2/2m\), in accordance with the fact that in an ideal gas the quasi-particles are the same as the actual particles. The chemical potential of an ideal Fermi gas is \(\mu = p_F^2/2m\). For weakly excited states, \(p\) is close to \(p_F\), so that we can put \(p^2/2m \approx \mu + v_F(p - p_F)\), where \(v_F = p_F/m\), and write the Green's function for such states in the form
-\begin{equation*}\archiveformula{G^{(0)} (\omega , \mathbf{p}) = [ \omega - v_{F} (p - p_{F}) + i 0. \operatorname{sgn} \omega ]^{- 1}.}\tag{9.8}\label{eq:9.8}\end{equation*}
+\begin{equation*}\archiveformula{G^{(0)} (\omega , \mathbf{p}) = [ \omega - v_{F} (p - p_{F}) + i 0\,\operatorname{sgn} \omega ]^{- 1}.}\tag{9.8}\label{eq:9.8}\end{equation*}
 
 In all integrations involving the function \(G^{(0)}\), the presence of the infinitesimal imaginary part in its denominator is important only near the pole, when \(\omega \approx v_{F}(p - p_{F})\). In this sense, \(\operatorname{sgn} \omega\) in \eqref{eq:9.7} may be replaced by \(\operatorname{sgn}(p - p_{F})\), and \(G^{(0)}\) written as
-\begin{equation*}\archiveformula{G^{(0)} (\omega , \mathbf{p}) = [ \omega^{2} - p^{2} / 2 m + \mu + i 0. \operatorname{sgn} (p - p_{F}) ]^{- 1}.}\tag{9.9}\label{eq:9.9}\end{equation*}
-
+\begin{equation*}\archiveformula{G^{(0)} (\omega , \mathbf{p}) = [ \omega - p^{2} / 2 m + \mu + i 0\,\operatorname{sgn} (p - p_{F}) ]^{- 1}.}\tag{9.9}\label{eq:9.9}\end{equation*}
 This change is important in that \(G^{(0)}\) in the form \eqref{eq:9.9} is a single function of the complex variable \(\omega\), analytic throughout the plane, and the methods of the theory of analytic functions can be used to calculate the integrals.
 
 For instance, to calculate the integral \eqref{eq:7.23} (the particle momentum distribution) for a non-zero negative t, we close the contour of integration (the real \(\omega\) -axis) by an infinite semicircle in the upper half-plane (and can then put t = 0). The integral
-\begin{equation*}\archiveformula{N (\mathbf{p}) = - \frac{i}{2 \pi} \int \frac{d \omega}{\omega - p^{2} / 2 m + \mu + i 0 . \operatorname{sgn} (p - p_{F})}}\end{equation*}
+\begin{equation*}\archiveformula{N (\mathbf{p}) = - \frac{i}{2 \pi} \int \frac{d \omega}{\omega - p^{2} / 2 m + \mu + i 0\,\operatorname{sgn} (p - p_{F})}}\end{equation*}
 is now determined by the residue of the integrand at the pole in the upper half-plane. When \(p > p_F\) there is no such pole, and \(N(\mathbf{p}) = 0\). If \(p < p_F\), however, we find \(N(\mathbf{p}) = 1\), as it should be for the ground state of an ideal Fermi gas.

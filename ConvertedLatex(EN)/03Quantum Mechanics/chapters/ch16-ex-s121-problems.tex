@@ -1,29 +1,26 @@
 \archiveproblems{Problems}
 
 % Source PDF p. 514
-\noindent \textbf{PROBLEM 1.} Calculate the hyperfine splitting (due to magnetic interaction) for an atom containing (outside closed shells) one electron with orbital angular momentum i (E. Fermi 1930).
+\noindent \textbf{PROBLEM 1.} Calculate the hyperfine splitting (due to magnetic interaction) for an atom containing (outside closed shells) one electron with nonzero orbital angular momentum \(l\) (E. Fermi 1930).
 
 % Source PDF p. 515
 \noindent \textbf{SOLUTION.} The vector potential and the magnetic field strength due to the magnetic moment \(\mu\) of the nucleus are
-\begin{equation*}\archiveformula{\mathbf{A} = \frac{\mu \times \mathbf{n}}{r^{2}}, \quad \mathbf{H} = \frac{3 \mathbf{n} (\mu . \mathbf{n}) - \mu}{r^{3}}}\end{equation*}
-
-(div A = 0). Using these expressions, we can write the interaction operator in the form
-\begin{equation*}\archiveformula{\frac{| e |}{m c} \mathbf{A}. \hat{\mathbf{p}} + \frac{| e | \hbar}{m c} \hat{\mathbf{H}}. \hat{\mathbf{s}} = \frac{2 \mu_{B}}{r^{3}} \hat{\boldsymbol{\mu}}. [ \hat{\mathbf{l}} + 3 (\hat{\mathbf{s}}, \mathbf{n}) \mathbf{n} - \hat{\mathbf{s}} ].}\end{equation*}
-
-After averaging over a state with a given value of j, the expression in the brackets is in the direction of j. We can therefore write
-\begin{equation*}\archiveformula{\hat{V}_{i j} = 2 \mu_{B} \hat{\mu}. \hat{\mathbf{j}} [ \hat{1}. \hat{\mathbf{j}} + 3 (\hat{\mathbf{s}}. \overline{{\mathbf{n}}}) (\overline{{\mathbf{n}}} \cdot \hat{\mathbf{j}}) - \hat{\mathbf{s}}. \hat{\mathbf{j}} ] \overline{{r^{- 3}}} / j (j + 1).}\end{equation*}
-
+\begin{equation*}\archiveformula{\mathbf A=\frac{\boldsymbol\mu\times\mathbf n}{r^2},\qquad\mathbf H=\frac{3\mathbf n(\boldsymbol\mu\cdot\mathbf n)-\boldsymbol\mu}{r^3}.}\end{equation*}
+Here \(\nabla\cdot\mathbf A=0\), and \(e>0\). Using these expressions, we can write the interaction operator in the form
+\begin{equation*}\archiveformula{\frac{e}{mc}\mathbf A\cdot\hat{\mathbf p}+\frac{e\hbar}{mc}\mathbf H\cdot\hat{\mathbf s}=\frac{2\mu_B}{r^3}\hat{\boldsymbol\mu}\cdot[\hat{\mathbf l}+3(\hat{\mathbf s}\cdot\mathbf n)\mathbf n-\hat{\mathbf s}].}\end{equation*}
+In the subspace of given \(j\), the vector in brackets projects onto \(\hat{\mathbf j}\). We can therefore write
+\begin{equation*}\archiveformula{\hat V_{ij}=\frac{2\mu_B\overline{r^{-3}}}{j(j+1)}(\hat{\boldsymbol\mu}\cdot\hat{\mathbf j})[\hat{\mathbf l}\cdot\hat{\mathbf j}+3\hat s_a\overline{n_an_b}\hat j_b-\hat{\mathbf s}\cdot\hat{\mathbf j}].}\end{equation*}
 The mean value of \(n_{i}n_{k}\) has been calculated in \hyperref[sec:29]{\S~29}, Problem. Using this and taking eigenvalues, we find
-\begin{equation*}\archiveformula{\frac{2 \mu_{B} \mu}{i} \mathbf{i}. \mathbf{j} \left[ \mathbf{l}. \mathbf{j} + \frac{2 l (I + 1) \mathbf{s . j} - 6 (\mathbf{s . l}) (\mathbf{j . l})}{(2 I - 1) (2 I + 3)} \right] r^{- 2} f_{j} (j + 1),}\end{equation*}
-whence, after a simple calculation, we have finally
-\begin{equation*}\archiveformula{\frac{\mu_{B} \mu}{i} \frac{l (l + 1)}{j (j + 1)} F (F + 1) \overline{{r^{- 3}}},}\end{equation*}
-where \(F = j + i\), and \(j = l \pm \frac{1}{2}\). The averaging of \(r^{-3}\) is with respect to the radial part of the electron wave function.
+\begin{equation*}\archiveformula{\frac{2\mu_B\mu}{i}\frac{\hat{\mathbf i}\cdot\hat{\mathbf j}}{j(j+1)}\left[\mathbf l\cdot\mathbf j+\frac{2l(l+1)\mathbf s\cdot\mathbf j-6(\mathbf s\cdot\mathbf l)(\mathbf j\cdot\mathbf l)}{(2l-1)(2l+3)}\right]\overline{r^{-3}},}\end{equation*}
+where the scalar products in the square bracket stand for their eigenvalues. For \(s=\tfrac12\) and \(j=l\pm\tfrac12\) the bracket is \(l(l+1)\). The \(F\)-dependent part of the energy is therefore
+\begin{equation*}\archiveformula{\frac{\mu_B\mu}{i}\frac{l(l+1)}{j(j+1)}F(F+1)\overline{r^{-3}},}\end{equation*}
+where \(\hat{\mathbf F}=\hat{\mathbf j}+\hat{\mathbf i}\), and \(j = l \pm \frac{1}{2}\). The averaging of \(r^{-3}\) is with respect to the radial part of the electron wave function.
 
 \noindent \textbf{PROBLEM 2.} Determine the Zeeman splitting of the components of the hyperfine structure of an atomic level (S. A. Goudsmit and R. F. Bacher 1930).
 
-\noindent \textbf{SOLUTION.} In formula \eqref{eq:113.4} (the field being assumed so weak that the splitting which it causes is small in comparison with the hyperfine structure intervals), the averaging must be effected not only with respect to the electron state but also with respect to the directions of the nuclear spin. From the first averaging we get \(\Delta E = \mu ngJ_{2}H\), with the same \(g_{j}\) \eqref{eq:113.7}. The second averaging gives, analogously to \eqref{eq:113.5}.
+\noindent \textbf{SOLUTION.} In formula \eqref{eq:113.4} (the field being assumed so weak that the splitting which it causes is small in comparison with the hyperfine structure intervals), the averaging must be effected not only with respect to the electron state but also with respect to the directions of the nuclear spin. From the first averaging we get \(\Delta E=\mu_Bg_JJ_zH\), with \(g_J\) from \eqref{eq:113.7}. This neglects the direct nuclear Zeeman energy. The second averaging gives, for \(F>0\), analogously to \eqref{eq:113.5},
 
-\begin{equation*}\archiveformula{J_{z} = (\mathbf{J}. \mathbf{F}) M_{F} / \mathbf{F}^{2}.}\end{equation*}
-
+\begin{equation*}\archiveformula{\overline{J_z}=\frac{F(F+1)+J(J+1)-i(i+1)}{2F(F+1)}M_F.}\end{equation*}
 Thus we have finally
 \begin{equation*}\archiveformula{\Delta E = \mu_{B} g_{F} H. M_{F}, \quad g_{F} = g_{J} \frac{F (F + 1) + J (J + 1) - i (i + 1)}{2 F (F + 1)}.}\end{equation*}
+For \(F=0\), the first-order Zeeman shift is zero.

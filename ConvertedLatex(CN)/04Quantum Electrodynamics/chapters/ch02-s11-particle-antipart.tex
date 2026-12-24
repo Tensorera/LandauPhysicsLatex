@@ -3,7 +3,6 @@
 % Source PDF p. 58
 按照二次量子化方法的一般步骤, 我们必须把任意波函数按一个自由粒子可能状态完备集合的本征函数展开, 例如, 按平面波 \(\psi_{p}\) 展开:
 \begin{equation*}\archiveformula{\psi = \sum_{\boldsymbol{p}} a_{\boldsymbol{p}} \psi_{p}, \quad \psi^{*} = \sum_{\boldsymbol{p}} a_{\boldsymbol{p}}^{*} \psi_{p}^{*}.}\end{equation*}
-
 然后将系数 \(a_{p}, a_{p}^{*}\) 理解为粒子在相应状态的湮没算符 \(\hat{a}_{p}\) 与产生算符 \(\hat{a}_{p}^{+①}\).
 
 但是, 这里立即碰到和非相对论性理论相比较一个原理上的不同之处. 在作为方程 \eqref{eq:10.5} 的解的平面波中, 能量 \(\varepsilon\) (对给定的动量 \(\pmb{p}\) ) 只需要满足条件 \(\varepsilon^2 = p^2 + m^2\), 即它可能有两个值: \(\pm \sqrt{p^2 + m^2}\). 只有正的 \(\varepsilon\) 值才有作为自由粒子的能量的物理意义. 但是, 负值不能简单地略去: 因为波动方程的通解只有通过将其全部独立的特解叠加才能得到. 这表明, 在二次量子化方法中, 对 \(\psi\) 和 \(\psi^*\) 的展开系数必须作某种不同的解释.
@@ -11,9 +10,7 @@
 我们把这个展开写成
 \begin{equation*}\archiveformula{\psi = \sum_{\pmb {p}} \frac{1}{\sqrt{2 \varepsilon}} a_{\pmb {p}}^{(+)} \mathrm{e}^{\mathrm{i} (\pmb {p} \cdot \pmb {r} - \varepsilon t)} + \sum_{\pmb {p}} \frac{1}{\sqrt{2 \varepsilon}} a_{\pmb {p}}^{(-)} \mathrm{e}^{\mathrm{i} (\pmb {p} \cdot \pmb {r} + \varepsilon t)},}\tag{11.1}\label{eq:11.1}\end{equation*}
 其中第一个求和包含按照 \eqref{eq:10.16} 式归一化的正“频率”平面波, 而第二个求和则包含负“频率”平面波, \(\varepsilon\) 总表示正量 \(+\sqrt{p^2 + m^2}\). 在二次量子化时, 第一个求和中的系数 \(a_{\pmb{p}}^{(+)}\) 通常换成粒子的湮没算符 \(\hat{a}_{\pmb{p}}\). 在第二个求和中, 我们强调指出, 在随后导出矩阵元时将会看到, 各项与时间的依赖关系将对应的是粒子的产生, 而不是粒子的湮没: 因子 \(\mathrm{e}^{\mathrm{i}\varepsilon t} = (\mathrm{e}^{-\mathrm{i}\varepsilon t})^{*}\) 对应终态中一个额外的能量为 \(\varepsilon\) 的粒子 (和 \hyperref[sec:2]{\S~2} 末相比较). 相应地, 系数 \(a_{p}^{(-)}\) 换成某种其它粒子的产生算符 \(\widehat{b}_{-p}^{+}\). 如果将 \eqref{eq:11.1} 中第二个求和的求和变量 \(p\) 换成 \(-p\), 以便使指数因子具有 \(\mathrm{e}^{-\mathrm{i}(p \cdot r - \varepsilon t)}\) 的形式, 就得到如下形式的 \(\psi\) 算符:
-
 \archivenote{① 这里我们用四维动量 \(p\) 作为 \(\psi\) 函数的下标, 因为后面我们要将“负频率”的函数记作 \(\psi_{-p}\). 算符 \(\hat{a}\) 与 \(\hat{a}^{+}\) 则用三维动量 \(p\) 作为下标, 因为它能够完全决定实际粒子的状态.}
-
 % Source PDF p. 59
 \begin{equation*}\archiveformula{\begin{array}{r l} & {\widehat {\psi} = \sum_{p} \frac{1}{\sqrt{2 \varepsilon}} (\widehat {a}_{p} \mathrm{e}^{- \mathrm{i} p x} + \widehat {b}_{p}^{+} \mathrm{e}^{\mathrm{i} p x}),} \\ & {\widehat {\psi}^{+} = \sum_{p} \frac{1}{\sqrt{2 \varepsilon}} (\widehat {a}_{p}^{+} \mathrm{e}^{\mathrm{i} p x} + \widehat {b}_{p} \mathrm{e}^{- \mathrm{i} p x}).} \end{array}}\tag{11.2}\label{eq:11.2}\end{equation*}
 
@@ -37,19 +34,15 @@
 
 容易看出,要使这个哈密顿算符的本征值得到合理的结果,只有当算符满足玻色对易关系才有可能:
 \begin{equation*}\archiveformula{\{\widehat {a}_{\pmb {p}}, \widehat {a}_{\pmb {p}}^{+} \}_{-} = \{\widehat {b}_{\pmb {p}}, \widehat {b}_{\pmb {p}}^{+} \}_{-}}\tag{11.4}\label{eq:11.4}\end{equation*}
-
 (所有其余对算符都互相对易, 包括每个粒子算符 \(\widehat{a}_{\pmb{p}},\allowbreak \widehat{a}_{\pmb{p}}^{+}\) 以及每个反粒子算符 \(\widehat{b}_{\pmb{p}},\allowbreak \widehat{b}_{\pmb{p}}^{+}\) ). 在此情形下,
 \begin{equation*}\archiveformula{\widehat {H} = \sum_{\boldsymbol{p}} \varepsilon (\widehat {a}_{\boldsymbol{p}}^{+} \widehat {a}_{\boldsymbol{p}} + \widehat {b}_{\boldsymbol{p}}^{+} \widehat {b}_{\boldsymbol{p}} + 1).}\end{equation*}
-
 乘积 \(\widehat{a}_{p}^{+}\widehat{a}_{p}\) 与 \(\widehat{b}_{p}^{+}\widehat{b}_{p}\) 的本征值分别等于正整数 \(N_{p}\) 与 \(\overline{N}_p\) (粒子数与反粒子数).无限大的相加常数 \(\sum \varepsilon\) (“真空的能量”)仍可略去:
 \begin{equation*}\archiveformula{E = \sum_{\boldsymbol{p}} \varepsilon (N_{\boldsymbol{p}} + \overline{{N}}_{\boldsymbol{p}})}\tag{11.5}\label{eq:11.5}\end{equation*}
-
 (和 \eqref{eq:3.1} 式及其注解比较). 这个表示式是恒正的, 对应存在两类实际粒子的概念. 类似地, 我们得到粒子系统的总动量
 \begin{equation*}\archiveformula{\boldsymbol{P} = \sum_{\boldsymbol{p}} \boldsymbol{p} (N_{\boldsymbol{p}} + \overline{{N}}_{\boldsymbol{p}}).}\tag{11.6}\label{eq:11.6}\end{equation*}
 
 如果不采用 \eqref{eq:11.4} 式, 而采用费米对易关系 (即用反对易子代替对易子), 我们将得到
 \begin{equation*}\archiveformula{\widehat {H} = \sum_{\pmb {p}} \varepsilon (\widehat {a}_{\pmb {p}}^{+} \widehat {a}_{\pmb {p}} - \widehat {b}_{\pmb {p}}^{+} \widehat {b}_{\pmb {p}} + 1),}\end{equation*}
-
 % Source PDF p. 61
 这时, 替代 \eqref{eq:11.5} 式的就变为物理上没有意义的表示式 \(\sum \varepsilon(N_{\pmb{p}} - \overline{N}_{\pmb{p}})\), 这个表示式不是正定的, 因此不可能表示自由粒子系统的能量.
 
@@ -57,10 +50,8 @@
 
 下面我们来考虑积分 \(Q\) \eqref{eq:10.19} 式. 用算符 \(\widehat{\psi}\) 与 \(\widehat{\psi}^{+}\) 代替 \(j^{0}\) 中的函数 \(\psi\) 与 \(\psi^{*}\), 并进行积分, 我们得到
 \begin{equation*}\archiveformula{\widehat {Q} = \sum_{\boldsymbol{p}} (\widehat {a}_{\boldsymbol{p}}^{+} \widehat {a}_{\boldsymbol{p}} - \widehat {b}_{\boldsymbol{p}} \widehat {b}_{\boldsymbol{p}}^{+}) = \sum_{\boldsymbol{p}} (\widehat {a}_{\boldsymbol{p}}^{+} \widehat {a}_{\boldsymbol{p}} - \widehat {b}_{\boldsymbol{p}}^{+} \widehat {b}_{\boldsymbol{p}} - 1).}\tag{11.7}\label{eq:11.7}\end{equation*}
-
 这个算符的本征值 (略去无关紧要的相加常数 \(\sum 1\) ) 为
 \begin{equation*}\archiveformula{Q = \sum_{p} (N_{p} - \overline{{{{N}}}}_{p}),}\tag{11.8}\label{eq:11.8}\end{equation*}
-
 并因此等于粒子总数和反粒子总数之差.
 
 只要我们考虑的是自由粒子且不考虑它们之间的任何作用, 量 \(Q\) 的守恒定律当然在很大程度上是可信的 (就像总能量 \eqref{eq:11.5} 和总动量 \eqref{eq:11.6} 守恒定律一样): 实际上守恒的不仅是总和 \(Q\), 而且数 \(N_{p}\) 和 \(\overline{N}_{p}\) 也分别都守恒. 相互作用的性质决定量 \(Q\) 是否仍然守恒. 如果 \(Q\) 守恒 (即算符 \(\widehat{Q}\) 和相互作用的哈密顿算符对易), 则表示 \eqref{eq:11.8} 式给出了这个守恒定律对粒子数的可能改变所加的限制: 只可能是“粒子-反粒子”成对地产生或湮没.

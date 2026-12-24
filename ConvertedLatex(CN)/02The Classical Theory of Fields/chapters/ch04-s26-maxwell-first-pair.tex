@@ -3,44 +3,34 @@
 % Source PDF p. 87
 从场 \(\pmb{E}\) 及 \(\pmb{H}\) 的表达式
 \begin{equation*}\archiveformula{\boldsymbol{H} = \operatorname{rot} \boldsymbol{A}, \quad \boldsymbol{E} = - \frac{1}{c} \frac{\partial \boldsymbol{A}}{\partial t} - \operatorname{grad} \varphi ,}\end{equation*}
-
 很容易得到仅含有 E 及 H 的方程. 为了做到这一点, 我们来求 rot E:
 \begin{equation*}\archiveformula{\operatorname{rot} \boldsymbol{E} = - \frac{1}{c} \frac{\partial}{\partial t} \operatorname{rot} \boldsymbol{A} - \operatorname{rot} \operatorname{grad} \varphi .}\end{equation*}
-
-但是任何梯度的旋度都为零，所以，
+但是任何梯度的旋度\termEN{curl}都为零，所以，
 \begin{equation*}\archiveformula{\operatorname{rot} \boldsymbol{E} = - \frac{1}{c} \frac{\partial \boldsymbol{H}}{\partial t}.}\tag{26.1}\label{eq:26.1}\end{equation*}
-
 取方程 \(\operatorname{rot} A = H\) 两边的散度，并且记起旋度的散度等于零，我们便得到
 \begin{equation*}\archiveformula{\operatorname{div} \boldsymbol{H} = 0.}\tag{26.2}\label{eq:26.2}\end{equation*}
 
-方程\eqref{eq:26.1}及\eqref{eq:26.2}称为第一对麦克斯韦方程\footnote{麦克斯韦方程组（电动力学的基本方程）是麦克斯韦在 1860 年首先建立的.}. 我们要注意，这两个方程还不能完全确定场的特性. 这一点可以从这个事实清楚地看出来，即它们决定了磁场对时间的变化（即导数 \(\partial H/\partial t\) ），但是并没有决定导数 \(\partial E/\partial t\).
+方程\eqref{eq:26.1}及\eqref{eq:26.2}称为第一对麦克斯韦方程\termEN{first pair of Maxwell's equations}\footnote{麦克斯韦方程组\termEN{Maxwell's equations}（电动力学\termEN{electrodynamics}的基本方程）是麦克斯韦在 1860 年首先建立的.}. 我们要注意，这两个方程还不能完全确定场的特性. 这一点可以从这个事实清楚地看出来，即它们决定了磁场对时间的变化（即导数 \(\partial H/\partial t\) ），但是并没有决定导数 \(\partial E/\partial t\).
 
 方程\eqref{eq:26.1}及\eqref{eq:26.2}可以写成积分形式. 按照高斯定理，
 \begin{equation*}\archiveformula{\int \operatorname{div} \boldsymbol{H} \mathrm{d} V = \oint \boldsymbol{H} \cdot \mathrm{d} \boldsymbol{f},}\end{equation*}
-
-此式右边的面积分是沿着包围着左边体积分所涉及之体积的封闭曲面而取的. 基于\eqref{eq:26.2}，我们得到
+此式右边的面积分\termEN{surface integral}是沿着包围着左边体积分所涉及之体积的封闭曲面\termEN{closed surface}而取的. 基于\eqref{eq:26.2}，我们得到
 \begin{equation*}\archiveformula{\oint \boldsymbol{H} \cdot \mathrm{d} \boldsymbol{f} = 0.}\tag{26.3}\label{eq:26.3}\end{equation*}
-
 % Source PDF p. 88
-一个矢量在一个曲面上的积分称为通过该曲面的矢量的通量. 因此, 磁场通过每个封闭曲面的通量为零.
+一个矢量在一个曲面上的积分称为通过该曲面的矢量的通量\termEN{flux}. 因此, 磁场通过每个封闭曲面的通量为零.
 
 按照斯托克斯定理，
 \begin{equation*}\archiveformula{\int \operatorname{rot} \boldsymbol{E} \cdot \mathrm{d} \boldsymbol{f} = \oint \boldsymbol{E} \cdot \mathrm{d} \boldsymbol{l},}\end{equation*}
-
-此式右边的线积分是沿着包围左边面积分所涉及之曲面的闭合回路而取的. 沿着任一曲面积分\eqref{eq:26.1}式的两边，我们便求得
+此式右边的线积分是沿着包围左边面积分所涉及之曲面的闭合回路\termEN{closed contour}而取的. 沿着任一曲面积分\eqref{eq:26.1}式的两边，我们便求得
 \begin{equation*}\archiveformula{\oint \boldsymbol{E} \cdot \mathrm{d} \boldsymbol{l} = - \frac{1}{c} \frac{\partial}{\partial t} \int \boldsymbol{H} \cdot \mathrm{d} \boldsymbol{f}.}\tag{26.4}\label{eq:26.4}\end{equation*}
+一个矢量沿着一条闭合回路的积分，称为该矢量沿该闭合回路的环流\termEN{circulation}。电场强度的环流也称为该回路内的电动势\termEN{electromotive force}。所以任何回路内的电动势，等于穿过由该回路所包围的曲面的磁场强度通量\termEN{magnetic flux}的时间导数的负值。
 
-一个矢量沿着一条闭合回路的积分，称为该矢量沿该闭合回路的环流。电场强度的环流也称为该回路内的电动势。所以任何回路内的电动势，等于穿过由该回路所包围的曲面的磁场强度通量的时间导数的负值。
-
-麦克斯韦方程\eqref{eq:26.1}及\eqref{eq:26.2}可以写成四维形式. 用电磁场张量的定义
+麦克斯韦方程\termEN{Maxwell equations}\eqref{eq:26.1}及\eqref{eq:26.2}可以写成四维形式. 用电磁场张量的定义
 \begin{equation*}\archiveformula{F_{i k} = \frac{\partial A_{k}}{\partial x^{i}} - \frac{\partial A_{i}}{\partial x^{k}},}\end{equation*}
-
 很容易验证
 \begin{equation*}\archiveformula{\frac{\partial F_{i k}}{\partial x^{l}} + \frac{\partial F_{k l}}{\partial x^{i}} + \frac{\partial F_{l i}}{\partial x^{k}} = 0.}\tag{26.5}\label{eq:26.5}\end{equation*}
-
-左边的表达式是一个三阶张量，它对所有三个指标都是反对称的。只有那些 \(i \neq k \neq l\) 的分量才不等于零。将\eqref{eq:23.5}式代入，很容易验证这四个方程正好就是方程\eqref{eq:26.1}及\eqref{eq:26.2}。
+左边的表达式是一个三阶张量\termEN{tensor of third rank}，它对所有三个指标都是反对称的。只有那些 \(i \neq k \neq l\) 的分量才不等于零。将\eqref{eq:23.5}式代入，很容易验证这四个方程正好就是方程\eqref{eq:26.1}及\eqref{eq:26.2}。
 
 将这个三阶反对称四维矢量乘以 \(e^{iklm}\) 并就三对指标缩并，我们可以构造与其对偶的四维矢量（见 \hyperref[sec:6]{\S~6}）。因此\eqref{eq:26.5}可以写成形式
 \begin{equation*}\archiveformula{e^{i k l m} \frac{\partial F_{l m}}{\partial x^{k}} = 0,}\tag{26.6}\label{eq:26.6}\end{equation*}
-
 这明示独立的方程只有四个.

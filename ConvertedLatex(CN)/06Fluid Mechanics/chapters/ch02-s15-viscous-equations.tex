@@ -11,12 +11,9 @@
 
 因此, 如果在“理想”动量流表达式 \eqref{eq:7.2} 中补充上表示流体中不可逆“黏性”动量输运的一项 \(\sigma_{ik}^{\prime}\), 就可以得到黏性流体的运动方程. 于是, 我们把黏性流体的动量流密度张量写为以下形式:
 \begin{equation*}\archiveformula{\Pi_{i k} = p \delta_{i k} + \rho v_{i} v_{k} - \sigma_{i k}^{\prime} = - \sigma_{i k} + \rho v_{i} v_{k}.}\tag{15.1}\label{eq:15.1}\end{equation*}
-
 张量
 \begin{equation*}\archiveformula{\sigma_{i k} = - p \delta_{i k} + \sigma_{i k}^{\prime}}\tag{15.2}\label{eq:15.2}\end{equation*}
-
 称为应力张量, 而 \(\sigma_{ik}^{\prime}\) 称为黏性应力张量. 张量 \(\sigma_{ik}^{\prime}\) 代表与流体质量输运所伴
-
 % Source PDF p. 65
 随的直接动量输运无关的那部分动量流\footnote{下面我们将看到, \(\sigma_{ik}^{\prime}\) 包含与 \(\delta_{ik}\) 成正比的一项, 即与 \(p\delta_{ik}\) 形式相同的项. 因此, 严格地说, 当动量流张量的形式这样变化后, 应当更明确地解释压强 \(p\) 有何含义. 见 \hyperref[sec:49]{\S~49} 最后关于这个问题的说明.}.
 
@@ -31,43 +28,34 @@
 
 现在, 只要在欧拉方程
 \begin{equation*}\archiveformula{\rho \left(\frac{\partial v_{i}}{\partial t} + v_{k} \frac{\partial v_{i}}{\partial x_{k}}\right) = - \frac{\partial p}{\partial x_{i}}}\end{equation*}
-
 右边加上 \(\partial \sigma_{ik}^{\prime} / \partial x_{k}\) 的表达式, 直接就得到黏性流体的运动方程. 于是, 我们有
 \begin{equation*}\archiveformula{\rho \bigg(\frac{\partial v_{i}}{\partial t} + v_{k} \frac{\partial v_{i}}{\partial x_{k}} \bigg) = - \frac{\partial p}{\partial x_{i}} + \frac{\partial}{\partial x_{k}} \left[ \eta \bigg(\frac{\partial v_{i}}{\partial x_{k}} + \frac{\partial v_{k}}{\partial x_{i}} - \frac{2}{3} \delta_{i k} \frac{\partial v_{l}}{\partial x_{l}} \bigg) \right] + \frac{\partial}{\partial x_{i}} \bigg(\zeta \frac{\partial v_{l}}{\partial x_{l}} \bigg)}\tag{15.5}\label{eq:15.5}\end{equation*}
-
 这是黏性流体运动方程最一般的形式. 量 \(\eta\) 和 \(\zeta\) 一般是压强和温度的函数. 在一般情况下, \(p\) 和 \(T\) 在整个流体内并非处处相同, \(\eta\) 和 \(\zeta\) 因而也是如此, 所以 \(\eta\) 和 \(\zeta\) 不能移到微分算子之外.
-
 \archivenote{② 系数 \(\eta\) 也称为剪切黏度, \(\zeta\) 也称为体积黏度. ——译者}
 
 % Source PDF p. 66
 不过, 在大多数情况下, 流体中的黏度只有很小的变化, 所以可以认为它们是常量. 于是, 方程 \eqref{eq:15.5} 可以写为矢量形式:
 \begin{equation*}\archiveformula{\rho \left[ \frac{\partial \pmb {v}}{\partial t} + (\pmb {v} \cdot \nabla) \pmb {v} \right] = - \mathrm{grad} p + \eta \Delta \pmb {v} + \left(\zeta + \frac{\eta}{3}\right) \mathrm{grad} \mathrm{div} \pmb {v}.}\tag{15.6}\label{eq:15.6}\end{equation*}
-
 此方程称为纳维-斯托克斯方程.
 
 如果可以认为流体是不可压缩的, 则方程 \eqref{eq:15.6} 大为简化. 这时 \(\operatorname{div} \pmb{v} = 0\), 该方程右边的最后一项消失. 在研究黏性流体时, 我们实际上将总是认为它是不可压缩的, 因而将使用以下形式的运动方程\footnote{方程 \eqref{eq:15.7} 首先是由纳维根据一些模型概念提出的 (C.L. 纳维, 1827). 斯托克斯也得到了方程 \eqref{eq:15.6}, \eqref{eq:15.7} (不含带有 \(\zeta\) 的项), 其推导方式很接近现代方式 (G.G. 斯托克斯, 1845).}:
 \begin{equation*}\archiveformula{\frac{\partial \boldsymbol{v}}{\partial t} + (\boldsymbol{v} \cdot \nabla) \boldsymbol{v} = - \frac{1}{\rho} \operatorname{grad} p + \frac{\eta}{\rho} \Delta \boldsymbol{v}.}\tag{15.7}\label{eq:15.7}\end{equation*}
-
 不可压缩流体中的应力张量也取简单的形式:
 \begin{equation*}\archiveformula{\sigma_{i k} = - p \delta_{i k} + \eta \left(\frac{\partial v_{i}}{\partial x_{k}} + \frac{\partial v_{k}}{\partial x_{i}}\right).}\tag{15.8}\label{eq:15.8}\end{equation*}
 
 我们看到, 不可压缩流体的黏性只由一个系数描述. 因为在实际应用中经常可以认为流体是不可压缩的, 所以通常正是这个黏度 \(\eta\) 有重要作用. 比值
 \begin{equation*}\archiveformula{\nu = \frac{\eta}{\rho}}\tag{15.9}\label{eq:15.9}\end{equation*}
-
 称为运动黏度, 系数 \(\eta\) 称为动力黏度. 我们在下表中列出某些流体的 \(\eta\) 和 \(\nu\) 值 (温度为 \(20^{\circ}\mathrm{C}\) ). 我们指出, 在给定温度下, 气体的动力黏度与压强无关, 而运动黏度与压强成反比.
 
 \archiveimage{0.724}{p0066-1146.jpg}
 
 可以从方程 \eqref{eq:15.7} 中消去压强, 所用方法与前面从欧拉方程中消去压强的方法相同. 在方程两边取旋度, 我们得到
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} \operatorname{rot} \boldsymbol{v} = \operatorname{rot} (\boldsymbol{v} \times \operatorname{rot} \boldsymbol{v}) + \nu \Delta \operatorname{rot} \boldsymbol{v}}\end{equation*}
-
 (请与理想流体的方程 \eqref{eq:2.11} 进行对比). 因为这里在讨论不可压缩流体, 所以只要按照矢量运算法则展开此方程右边第一项, 再利用等式 \(\operatorname{div} \pmb{v} = 0\), 就可以把它写为另外的形式:
 % Source PDF p. 67
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} \operatorname{rot} \boldsymbol{v} + (\boldsymbol{v} \cdot \nabla) \operatorname{rot} \boldsymbol{v} - (\operatorname{rot} \boldsymbol{v} \cdot \nabla) \boldsymbol{v} = \nu \Delta \operatorname{rot} \boldsymbol{v}.}\tag{15.10}\label{eq:15.10}\end{equation*}
-
 在已知速度分布时, 可以通过求解泊松方程类型的方程
 \begin{equation*}\archiveformula{\Delta p = - \rho \frac{\partial v_{i}}{\partial x_{k}} \frac{\partial v_{k}}{\partial x_{i}} = - \rho \frac{\partial^{2} v_{i} v_{k}}{\partial x_{k} \partial x_{i}}}\tag{15.11}\label{eq:15.11}\end{equation*}
-
 来计算流体中的压强分布. 对方程 \eqref{eq:15.7} 取散度即可得到这个方程.
 
 我们在这里还列出不可压缩黏性流体二维流动的流函数 \(\psi(x, y)\) 所满足的方程. 把 \eqref{eq:10.9} 代入方程 \eqref{eq:15.10}, 即可得到这个方程:
@@ -75,28 +63,22 @@
 
 还必须写出黏性流体运动方程的边界条件. 在固体表面与任何黏性流体之间总存在着分子引力, 这些力使紧贴固体表面的一层流体完全静止, 就像黏附在那里一样. 因此, 黏性流体运动方程的边界条件要求流体速度在静止固体表面上为零\footnote{该条件称为黏附条件或无滑移条件. ——译者}:
 \begin{equation*}\archiveformula{\boldsymbol{v} = 0.}\tag{15.13}\label{eq:15.13}\end{equation*}
-
 我们强调, 这里要求速度的法向和切向分量都等于零, 而理想流体运动方程的边界条件只要求 \(v_{n}\) 为零\footnote{我们指出, 欧拉方程的解无法满足切向速度为零这一 (与理想流体的情况相比) 额外的边界条件. 在数学上这是因为, 与 (二阶的) 纳维-斯托克斯方程相比, 欧拉方程是更低阶的 (一阶) 方程, 其中只含有对坐标的一阶导数.}.
 
 在运动物体的一般情况下, 速度 v 必须等于该物体表面的速度.
 
 容易写出与流体接触的固体表面所受作用力的表达式. 某面微元所受作用力就是通过该面微元的动量流, 而通过面微元 df 的动量流是
 \begin{equation*}\archiveformula{\Pi_{i k} \mathrm{d} f_{k} = (\rho v_{i} v_{k} - \sigma_{i k}) \mathrm{d} f_{k}.}\end{equation*}
-
 把 \(\mathrm{df}_k\) 写为 \(\mathrm{df}_k = n_k\mathrm{df}\) 的形式, 其中 \(\pmb{n}\) 是表面的单位法向矢量, 再考虑到在固体表面上 \(\pmb {v} = 0^{③}\), 我们求出, 单位面积表面所受作用力 \(\pmb{P}\) 为
 \begin{equation*}\archiveformula{P_{i} = - \sigma_{i k} n_{k} = p n_{i} - \sigma_{i k}^{\prime} n_{k}.}\tag{15.14}\label{eq:15.14}\end{equation*}
-
 \archivenote{③ 在确定固体表面所受作用力时, 应当在使相应表面微元静止的参考系中加以考虑. 作用力仅在表面静止的情况下才等于动量流.}
-
 % Source PDF p. 68
 第一项是普通的流体压力, 而第二项是由黏性导致的作用于固体表面的摩擦力. 我们强调, \eqref{eq:15.14} 中的 \(n\) 是流体边界面上的单位外法向矢量, 对固体表面而言则是单位内法向矢量.
 
 如果我们有不发生混合的两种液体（或一种液体与一种气体）的分界面，则分界面上的条件是两种流体的速度必须相等，并且流体之间的相互作用力必须大小相等而方向相反。第二个条件可以写为以下形式：
 \begin{equation*}\archiveformula{n_{k}^{(1)} \sigma_{i k}^{(1)} + n_{k}^{(2)} \sigma_{i k}^{(2)} = 0,}\end{equation*}
-
 上标 1 和 2 分别指两种流体. 法向矢量 \(\boldsymbol{n}^{(1)}\) 和 \(\boldsymbol{n}^{(2)}\) 方向相反, \(\boldsymbol{n}^{(1)} = -\boldsymbol{n}^{(2)} \equiv \boldsymbol{n}\), 所以可以写出
 \begin{equation*}\archiveformula{n_{i} \sigma_{i k}^{(1)} = n_{i} \sigma_{i k}^{(2)}.}\tag{15.15}\label{eq:15.15}\end{equation*}
-
 在液体的自由面上应成立条件
 \begin{equation*}\archiveformula{\sigma_{i k} n_{k} \equiv \sigma_{i k}^{\prime} n_{k} - p n_{i} = 0.}\tag{15.16}\label{eq:15.16}\end{equation*}
 
@@ -104,27 +86,21 @@
 
 在柱面坐标系 \(r, \varphi, z\) 中，应力张量的分量为
 \begin{equation*}\archiveformula{\begin{array}{l l} \sigma_{r r} = - p + 2 \eta \frac{\partial v_{r}}{\partial r}, & \sigma_{r \varphi} = \eta \left(\frac{1}{r} \frac{\partial v_{r}}{\partial \varphi} + \frac{\partial v_{\varphi}}{\partial r} - \frac{v_{\varphi}}{r}\right), \\ \sigma_{\varphi \varphi} = - p + 2 \eta \left(\frac{1}{r} \frac{\partial v_{\varphi}}{\partial \varphi} + \frac{v_{r}}{r}\right), & \sigma_{\varphi z} = \eta \left(\frac{\partial v_{\varphi}}{\partial z} + \frac{1}{r} \frac{\partial v_{z}}{\partial \varphi}\right), \\ \sigma_{z z} = - p + 2 \eta \frac{\partial v_{z}}{\partial z}, & \sigma_{z r} = \eta \left(\frac{\partial v_{z}}{\partial r} + \frac{\partial v_{r}}{\partial z}\right). \end{array}}\tag{15.17}\label{eq:15.17}\end{equation*}
-
 纳维-斯托克斯方程的三个分量方程具有以下形式:
 \begin{equation*}\archiveformula{\begin{array}{r l} & {\frac{\partial v_{r}}{\partial t} + (\pmb {v} \cdot \nabla) v_{r} - \frac{v_{\varphi}^{2}}{r} = - \frac{1}{\rho} \frac{\partial p}{\partial r} + \nu \bigg(\Delta v_{r} - \frac{v_{r}}{r^{2}} - \frac{2}{r^{2}} \frac{\partial v_{\varphi}}{\partial \varphi} \bigg),} \\ & {\frac{\partial v_{\varphi}}{\partial t} + (\pmb {v} \cdot \nabla) v_{\varphi} + \frac{v_{r} v_{\varphi}}{r} = - \frac{1}{\rho r} \frac{\partial p}{\partial \varphi} + \nu \bigg(\Delta v_{\varphi} - \frac{v_{\varphi}}{r^{2}} + \frac{2}{r^{2}} \frac{\partial v_{r}}{\partial \varphi} \bigg),} \\ & {\frac{\partial v_{z}}{\partial t} + (\pmb {v} \cdot \nabla) v_{z} = - \frac{1}{\rho} \frac{\partial p}{\partial z} + \nu \Delta v_{z},} \end{array}}\tag{15.18}\label{eq:15.18}\end{equation*}
-
 并且算子 \((\pmb{v} \cdot \nabla)\) 和 \(\Delta\) 由以下公式定义:
 \begin{equation*}\archiveformula{(\pmb {v} \cdot \nabla) f = v_{r} \frac{\partial f}{\partial r} + \frac{v_{\varphi}}{r} \frac{\partial f}{\partial \varphi} + v_{z} \frac{\partial f}{\partial z},}\end{equation*}
 \begin{equation*}\archiveformula{\Delta f = \frac{1}{r} \frac{\partial}{\partial r} \left(r \frac{\partial f}{\partial r}\right) + \frac{1}{r^{2}} \frac{\partial^{2} f}{\partial \varphi^{2}} + \frac{\partial^{2} f}{\partial z^{2}}.}\end{equation*}
-
 % Source PDF p. 69
 连续性方程可写为
 \begin{equation*}\archiveformula{\frac{1}{r} \frac{\partial r v_{r}}{\partial r} + \frac{1}{r} \frac{\partial v_{\varphi}}{\partial \varphi} + \frac{\partial v_{z}}{\partial z} = 0.}\tag{15.19}\label{eq:15.19}\end{equation*}
 
 在球面坐标系 \(r, \varphi, \theta\) 中, 对于应力张量, 我们有
 \begin{equation*}\archiveformula{\begin{array}{l} \sigma_{r r} = - p + 2 \eta \frac{\partial v_{r}}{\partial r}, \\ \sigma_{\varphi \varphi} = - p + 2 \eta \left(\frac{1}{r \sin \theta} \frac{\partial v_{\varphi}}{\partial \varphi} + \frac{v_{r}}{r} + \frac{v_{\theta} \cot \theta}{r}\right), \\ \sigma_{\theta \theta} = - p + 2 \eta \left(\frac{1}{r} \frac{\partial v_{\theta}}{\partial \theta} + \frac{v_{r}}{r}\right), \\ \sigma_{r \theta} = \eta \left(\frac{1}{r} \frac{\partial v_{r}}{\partial \theta} + \frac{\partial v_{\theta}}{\partial r} - \frac{v_{\theta}}{r}\right), \\ \sigma_{\theta \varphi} = \eta \left(\frac{1}{r \sin \theta} \frac{\partial v_{\theta}}{\partial \varphi} + \frac{1}{r} \frac{\partial v_{\varphi}}{\partial \theta} - \frac{v_{\varphi} \cot \theta}{r}\right), \\ \sigma_{\varphi r} = \eta \left(\frac{\partial v_{\varphi}}{\partial r} + \frac{1}{r \sin \theta} \frac{\partial v_{r}}{\partial \varphi} - \frac{v_{\varphi}}{r}\right). \end{array}}\tag{15.20}\label{eq:15.20}\end{equation*}
-
 纳维-斯托克斯方程为
 \begin{equation*}\archiveformula{\begin{array}{r l} & {\frac{\partial v_{r}}{\partial t} + (\pmb {v} \cdot \nabla) v_{r} - \frac{v_{\theta}^{2} + v_{\varphi}^{2}}{r}} \\ & {\qquad = - \frac{1}{\rho} \frac{\partial p}{\partial r} + \nu \bigg[ \Delta v_{r} - \frac{2 v_{r}}{r^{2}} - \frac{2}{r^{2} \sin^{2} \theta} \frac{\partial(v_{\theta} \sin \theta)}{\partial \theta} - \frac{2}{r^{2} \sin \theta} \frac{\partial v_{\varphi}}{\partial \varphi} \bigg ],} \\ & {\frac{\partial v_{\theta}}{\partial t} + (\pmb {v} \cdot \nabla) v_{\theta} + \frac{v_{r} v_{\theta}}{r} - \frac{v_{\varphi}^{2} \cot \theta}{r}} \\ & {\qquad = - \frac{1}{\rho r} \frac{\partial p}{\partial \theta} + \nu \bigg[ \Delta v_{\theta} + \frac{2}{r^{2}} \frac{\partial v_{r}}{\partial \theta} - \frac{v_{\theta}}{r^{2} \sin^{2} \theta} - \frac{2 \cos \theta}{r^{2} \sin^{2} \theta} \frac{\partial v_{\varphi}}{\partial \varphi} \bigg ],} \\ & {\frac{\partial v_{\varphi}}{\partial t} + (\pmb {v} \cdot \nabla) v_{\varphi} + \frac{v_{r} v_{\varphi}}{r} + \frac{v_{\theta} v_{\varphi} \cot \theta}{r}} \\ & {\qquad = - \frac{1}{\rho r \sin \theta} \frac{\partial p}{\partial \varphi} + \nu \bigg[ \Delta v_{\varphi} + \frac{2}{r^{2} \sin \theta} \frac{\partial v_{r}}{\partial \varphi} + \frac{2 \cos \theta}{r^{2} \sin^{2} \theta} \frac{\partial v_{\theta}}{\partial \varphi} - \frac{v_{\varphi}}{r^{2} \sin^{2} \theta} \bigg ],} \end{array}}\tag{15.21}\label{eq:15.21}\end{equation*}
-
 并且
 \begin{equation*}\archiveformula{\begin{array}{c} (\pmb {v} \cdot \nabla) f = v_{r} \frac{\partial f}{\partial r} + \frac{v_{\theta}}{r} \frac{\partial f}{\partial \theta} + \frac{v_{\varphi}}{r \sin \theta} \frac{\partial f}{\partial \varphi}, \\ \Delta f = \frac{1}{r^{2}} \frac{\partial}{\partial r} \left(r^{2} \frac{\partial f}{\partial r}\right) + \frac{1}{r^{2} \sin \theta} \frac{\partial}{\partial \theta} \left(\sin \theta \frac{\partial f}{\partial \theta}\right) + \frac{1}{r^{2} \sin^{2} \theta} \frac{\partial^{2} f}{\partial \varphi^{2}}. \end{array}}\end{equation*}
-
 % Source PDF p. 70
 连续性方程为
 \begin{equation*}\archiveformula{\frac{1}{r^{2}} \frac{\partial(r^{2} v_{r})}{\partial r} + \frac{1}{r \sin \theta} \frac{\partial(v_{\theta} \sin \theta)}{\partial \theta} + \frac{1}{r \sin \theta} \frac{\partial v_{\varphi}}{\partial \varphi} = 0.}\tag{15.22}\label{eq:15.22}\end{equation*}

@@ -1,45 +1,39 @@
-\archiveproblems{Problems†}
+\archiveproblems{Problems}
 
 % Source PDF p. 137
-\noindent \textbf{PROBLEM 1.} Determine the self-inductance of a closed circuit of thin wire of circular cross-section.
+\noindent \textbf{PROBLEM 1.} Determine the self-inductance of a closed circuit of thin wire of circular cross-section.\footnote{In Problems 1–6 we assume \(\mu_{e}=1\).}
 
 \noindent \textbf{SOLUTION.} The magnetic field in the wire can be taken to be the same as that inside an infinite straight cylinder: \(H = 2Jr / ca^2\), where \(r\) is the distance from the axis of the wire and \(a\) its radius. Hence we find the internal part of the self-inductance:
 \begin{equation*}\archiveformula{L_{i} = \frac{2 c^{2}}{J^{2}} \frac{\mu_{i}}{8 \pi} \int H^{2} \mathrm{d} V = \frac{1}{2} l \mu_{i},}\tag{1}\end{equation*}
 where l is the length of the wire.
 
-To calculate \(I_{e}\), we notice that the field outside a thin wire is independent of the distribution of current over its cross-section. In particular, the energy \(\mathcal{F}_e\) of the external magnetic field is unchanged if we assume that the current flows only on the surface of the wire. The field inside the wire is then zero, and \(\mathcal{F}_e\) may be calculated as the total energy from formula \eqref{eq:33.2}. On account of the assumed surface distribution of the current, the integral in this formula becomes a line integral along the axis of the wire, and sothe external part of the self-inductance is
+To calculate \(L_{e}\), we notice that the field outside a thin wire is independent of the distribution of current over its cross-section. In particular, the energy \(\mathcal{F}_e\) of the external magnetic field is unchanged if we assume that the current flows only on the surface of the wire. The field inside the wire is then zero, and \(\mathcal{F}_e\) may be calculated as the total energy from formula \eqref{eq:33.2}. On account of the assumed surface distribution of the current, the integral in this formula becomes a line integral along the axis of the wire, and so the external part of the self-inductance is
 \begin{equation*}\archiveformula{L_{e} = \frac{2 c^{2}}{J^{2}} \frac{J}{2 c} \oint [ \mathbf{A} ]_{r = a} \cdot d \mathbf{l},}\end{equation*}
 where the value of A in the integrand is taken at the surface of the wire. In obtaining this formula we also use the fact that, in the approximation used here, the field is constant along the perimeter of a cross-section.
 
 Having reduced the problem to that of calculating A for \(r = a\), we now make a different assumption concerning the current distribution, namely that the whole current \(J\) flows along the axis of the wire. The field on the surface of the wire is, in the approximation considered, unchanged by this assumption (nor would it be changed for a straight wire of circular cross-section). Then, by formula \eqref{eq:30.14}, we have
 \begin{equation*}\archiveformula{[ \mathrm{A} ]_{r = a} = \frac{J}{c} \left[ \oint \frac{\mathrm{d} \mathbf{l}}{R} \right]_{r = a},}\end{equation*}
-where \(R\) is the distance from the element d1 of the axis to a given point on the surface of the wire. We divide the integral into two parts, one for which \(R > \Delta\) and the other for which \(R < \Delta\), where \(\Delta\) is a distance small compared with the dimension of the circuit but large compared with the radius \(\alpha\) of the wire. In the integral where \(R > \Delta\), a may be neglected and \(R\) taken simply as the distance between two points on the circuit. The vector integral where \(R < \Delta\) may be assumed to be along the tangent at the point considered. Denoting by t the unit vector in that direction, we have
+where \(R\) is the distance from the element \(\mathrm d\mathbf l\) of the axis to a given point on the surface of the wire. We divide the integral into two parts\footnote{A similar procedure was used to calculate the capacitance of a thin ring in \hyperref[sec:2]{\S~2}, Problem 4.}, one for which \(R > \Delta\) and the other for which \(R < \Delta\), where \(\Delta\) is a distance small compared with the dimension of the circuit but large compared with the radius \(a\) of the wire. In the integral where \(R > \Delta\), a may be neglected and \(R\) taken simply as the distance between two points on the circuit. The vector integral where \(R < \Delta\) may be assumed to be along the tangent at the point considered. Denoting by t the unit vector in that direction, we have
 \begin{equation*}\archiveformula{\begin{array}{r l} & {\left[ \int_{R <   \Delta} \frac{\mathrm{d} \mathbf{l}}{R} \right]_{r = a} \cong \mathfrak{t} \int_{- \Delta}^{\Delta} \frac{\mathrm{d} l}{\sqrt{(a^{2} + l^{2})}} = 2 \mathfrak{t} \sinh^{- 1} (\Delta / a)} \\ & {\qquad \cong 2 \mathfrak{t} \log (2 \Delta / a),} \end{array}}\end{equation*}
-
-\archivenote{‡ A similar procedure was used to calculate the capacitance of a thin ring in \hyperref[sec:2]{\S~2}, Problem 4.}
-
-\archivenote{\(\dagger\) In Problems 1–6 we assume \(\mu_{e}=1\).}
-
+% Note attached at its original reference.
+% Note attached at its original reference.
 % Source PDF p. 138
 This expression can be written as the integral
-\begin{equation*}\archiveformula{\int_{\Delta > R > \frac{1}{2} a} \mathrm{d} 1 / R,}\end{equation*}
+\begin{equation*}\archiveformula{\int_{\Delta > R > \frac{1}{2} a} \mathrm{d} \mathbf l / R,}\end{equation*}
 where \(R\) is again the distance between points on the circuit. Adding the two integrals for \(R > \Delta\) and \(R < \Delta\), we obtain
-\begin{equation*}\archiveformula{[ \mathrm{A} ]_{r = a} = \frac{J}{c} \int_{R > \frac{1}{2} a} \frac{\mathrm{d} \mathbf{I}}{R},}\end{equation*}
+\begin{equation*}\archiveformula{[ \mathrm{A} ]_{r = a} = \frac{J}{c} \int_{R > \frac{1}{2} a} \frac{\mathrm{d} \mathbf{l}}{R},}\end{equation*}
 from which the arbitrary parameter \(\Delta\) has disappeared, as it should.
 
 The final result is therefore
-\begin{equation*}\archiveformula{L_{e} = \iint_{R > \frac{1}{2} a} \frac{\mathrm{d} 1 \cdot \mathrm{d} 1^{\prime}}{R}.}\tag{2}\end{equation*}
-
+\begin{equation*}\archiveformula{L_{e} = \iint_{R > \frac{1}{2} a} \frac{\mathrm{d} \mathbf l \cdot \mathrm{d} \mathbf l^{\prime}}{R}.}\tag{2}\end{equation*}
 The integration here extends over all pairs of points on the circuit whose distance apart exceeds \(\frac{1}{2} a\).
 
 \noindent \textbf{PROBLEM 2.} Determine the self-inductance of a thin wire ring (with radius \(b\) ) of circular cross-section (with radius \(a\) ).
 
 \noindent \textbf{SOLUTION.} The integrand in (2), Problem 1, depends only on the central angle \(\phi\) subtended by the chord \(R\) and \(R = 2b\sin \frac{1}{2}\phi\), while \(\mathrm{d}\mathbf{l} \cdot \mathrm{d}\mathbf{l}' = \mathrm{d}l\mathrm{d}l' \cos \phi\). Hence
-\begin{equation*}\archiveformula{L_{e} = 2 \int_{\phi_{0}}^{n} \frac{\cos \phi \cdot 2 \pi b \cdot b \mathrm{d} \phi}{2 b \sin \frac{1}{2} \phi} = 4 \pi b [ - \log \tan \frac{1}{4} \phi_{0} - 2 \cos \frac{1}{2} \phi_{0} ].}\end{equation*}
-
+\begin{equation*}\archiveformula{L_{e} = 2 \int_{\phi_{0}}^{\pi} \frac{\cos \phi \cdot 2 \pi b \cdot b \mathrm{d} \phi}{2 b \sin \frac{1}{2} \phi} = 4 \pi b [ - \log \tan \frac{1}{4} \phi_{0} - 2 \cos \frac{1}{2} \phi_{0} ].}\end{equation*}
 The lower limit of integration is determined from \(2b\sin \frac{1}{2}\phi_0 = \frac{1}{2} a\), whence \(\phi_0 \cong a / 2b\). Substituting this value and adding \(L_i = \pi b\mu_i\), we have to the required accuracy
 \begin{equation*}\archiveformula{{\cal L} = 4 \pi b [ \log (8 b / a) - 2 + \frac{1}{4} \mu_{i} ].}\end{equation*}
-
 In particular, for \(\mu_{i} = 1\) we obtain
 \begin{equation*}\archiveformula{L = 4 \pi b [ \log (8 b / a) - (7 / 4) ].}\end{equation*}
 
@@ -47,33 +41,29 @@ In particular, for \(\mu_{i} = 1\) we obtain
 
 \noindent \textbf{SOLUTION.} The internal stresses parallel and perpendicular to the axis are, by \eqref{eq:33.16}, given by
 \begin{equation*}\archiveformula{\pi a^{2} \sigma_{\parallel} = \frac{J^{2}}{2 c^{2}} \frac{\partial L}{\partial(2 \pi b)}, 2 \pi a b \sigma_{\perp} = \frac{J^{2}}{2 c^{2}} \frac{\partial L}{\partial a}.}\end{equation*}
-
 Substituting L from Problem 2, we have
 \begin{equation*}\archiveformula{\sigma_{\parallel} = \frac{J^{2}}{\pi a^{2} c^{2}} \left[ \log \frac{8 b}{a} - \frac{3}{4} \right], \quad \sigma_{\perp} = - \frac{J^{2}}{a^{2} c^{2}}.}\end{equation*}
-
 Hence the required relative extension of the ring is
 \begin{equation*}\archiveformula{\frac{\Delta b}{b} = \frac{1}{E} (\sigma_{\parallel} - 2 \sigma \sigma_{\perp}) = \frac{J^{2}}{\pi a^{2} c^{2} E} \left(\log \frac{8 b}{a} - \frac{3}{4} + 2 \pi \sigma\right).}\end{equation*}
 where \(E\) is Young's modulus and \(\sigma\) Poisson's ratio for the wire; see \(TE\), \hyperref[sec:5]{\S~5}.
 
-\noindent \textbf{PROBLEM 4.} Determine the self-inductance per unit length of a system of two parallel straight wires (with \(\mu_{s} = 1\) ) having circular cross-sections of radii \(a\) and \(b\), with their axes a distance \(h\) apart, and carrying equal currents \(J\) in opposite directions (\hyperref[fig:19]{Fig. 19}).
+\noindent \textbf{PROBLEM 4.} Determine the self-inductance per unit length of a system of two parallel straight wires (with \(\mu_{i} = 1\) ) having circular cross-sections of radii \(a\) and \(b\), with their axes a distance \(h\) apart, and carrying equal currents \(J\) in opposite directions (\hyperref[fig:19]{Fig. 19}).
 
 \noindent \textbf{SOLUTION} The vector potential of the magnetic field of each current is parallel to the axes of the wires, and so the two vector potentials can be added algebraically. For the magnetic field of wire 1, with a uniformly distributed
 
 % Source PDF p. 139
 \phantomsection\label{fig:19}\archiveimage{0.627}{p0139-2627.jpg}\archivecaption{FIG. 19}
-
-current + J, we have in cylindrical polar coordinates
+\noindent current + J, we have in cylindrical polar coordinates
 \begin{equation*}\archiveformula{A_{z} = \frac{J}{c} \left(C - \frac{r^{2}}{a^{2}}\right) \text{   for   } r <   a,}\end{equation*}
 \begin{equation*}\archiveformula{A_{z} = \frac{J}{c} \left(C - 1 - 2 \log \frac{r}{a}\right) \text{ for } r > a,}\end{equation*}
-where \(C\) is an arbitrary constant; \(A_{\tau}\) is continuous at the surface of the wire. The formulae for wire 2 are obtained by substituting \(b\) for \(a\) and changing the sign of \(J\). Integration over the cross-section of wire 1 in formula \eqref{eq:33.2} gives
+where \(C\) is an arbitrary constant; \(A_z\) is continuous at the surface of the wire. The formulae for wire 2 are obtained by substituting \(b\) for \(a\) and changing the sign of \(J\). Integration over the cross-section of wire 1 in formula \eqref{eq:33.2} gives
 \begin{equation*}\archiveformula{\begin{array}{l} \frac{J^{2}}{2 c^{2} \pi a^{2}} \int \left\{\left(C - \frac{r_{1}^{2}}{a^{2}}\right) - \left(C - 1 - 2 \log \frac{r_{2}}{b}\right) \right\} d f_{1} \\ = \frac{J^{2}}{2 c^{2} \pi a^{2}} \int_{0}^{a} \int_{0}^{2 \pi} \left\{1 - \frac{r_{1}^{2}}{a^{2}} + \log \frac{h^{2} + r_{1}^{2} - 2 h r_{1} \cos \phi}{b^{3}} \right\} r_{1} d \phi d r_{1} = \frac{J^{2}}{2 c^{2}} \left(\frac{1}{2} + 2 \log \frac{h}{b}\right). \end{array}}\end{equation*}
-
 The integration over the cross-section of wire 2 gives the same thing with \(a\) in place of \(b\). The required self-inductance per unit length of the double wire is therefore
 \begin{equation*}\archiveformula{L = 1 + 2 \log (h^{2} / a b).}\end{equation*}
 
 \noindent \textbf{PROBLEM 5.} Determine the self-inductance of a toroidal solenoid.
 
-\noindent \textbf{SOLUTION.} We regard the solenoid as a toroidal conducting surface carrying surface currents with density \(g = NJ / 2\pi r\), where \(N\) is the total number of turns and \(J\) the current; the coordinates and dimensions are as shown in \hyperref[fig:20]{Fig. 20} (p. 126). The magnetic field outside the solenoid is zero, and inside the solenoid \(H_{tr} = H_{iz} = 0\), \(H_{4t} = 2NJ / cr\), where \(r, z, \phi\) are cylindrical polar coordinates; for this solution satisfies the equations \(\mathrm{div}\mathbf{H} = 0\), \(\mathrm{curl}\mathbf{H} = 0\) and the boundary condition \eqref{eq:34.2}.\footnote{It is valid also for an annular solenoid with any cross-section.} The energy of the magnetic field in the solenoid is
+\noindent \textbf{SOLUTION.} We regard the solenoid as a toroidal conducting surface carrying surface currents with density \(g = NJ / 2\pi r\), where \(N\) is the total number of turns and \(J\) the current; the coordinates and dimensions are as shown in \hyperref[fig:20]{Fig. 20} (p. 126). The magnetic field outside the solenoid is zero, and inside the solenoid \(H_{ir} = H_{iz} = 0\), \(H_{i\phi} = 2NJ / cr\), where \(r, z, \phi\) are cylindrical polar coordinates; for this solution satisfies the equations \(\mathrm{div}\mathbf{H} = 0\), \(\mathrm{curl}\mathbf{H} = 0\) and the boundary condition \eqref{eq:34.2}.\footnote{It is valid also for an annular solenoid with any cross-section.} The energy of the magnetic field in the solenoid is
 \begin{equation*}\archiveformula{\int(H_{i}^{2} / 8 \pi) \mathrm{d} V = (N^{2} J^{2} / c^{2}) \oint z \mathrm{d} r / r,}\end{equation*}
 where the integration is taken along the perimeter of the cross-section, and is easily effected by putting \(z = a\sin \theta\), \(r = b + a\cos \theta\). The self-inductance is found to be
 \begin{equation*}\archiveformula{L = 4 \pi N^{2} [ b - \sqrt{(b^{2} - a^{2})} ].}\end{equation*}
@@ -95,4 +85,4 @@ and finally
 
 \noindent \textbf{PROBLEM 7.} Determine the factor by which the self-inductance of a plane circuit changes when it is placed on the surface of a half-space of magnetic permeability \(\mu_{e}\). The internal part of the self-inductance is neglected.
 
-\noindent \textbf{SOLUTION.} It is evident from symmetry that, in the absence of the half-space, the magnetic field of the current is symmetrical about the plane of the circuit, and the lines of magnetic force cross that plane normally. Let this field be \(\mathbf{H}_0\). We can satisfy the field equations and the boundary conditions on the surface of the half-space by putting \(\mathbf{H} = 2\mu_{\mathrm{s}}\mathbf{H}_{0}/(\mu_{\mathrm{s}} + 1)\) in the vacuum and \(\mathbf{B} = \mu_{\mathrm{s}}\mathbf{H} = 2\mu_{\mathrm{s}}\mathbf{H}_{0}/(\mu_{\mathrm{s}} + 1)\) in the medium: \(\mathbf{B}_{\mathrm{s}}\) and \(\mathbf{H}_{\mathrm{s}}\) are then continuous at the boundary, and the circulation of \(\mathbf{H}\) along any line of force is equal to that of \(\mathbf{H}_{0}\). Hence we easily see that, when the medium is present, the total energy of the field, and therefore the self-inductance of the circuit are multiplied by \(2\mu_{\mathrm{s}}/(\mu_{\mathrm{s}} + 1)\).
+\noindent \textbf{SOLUTION.} It is evident from symmetry that, in the absence of the half-space, the magnetic field of the current is symmetrical about the plane of the circuit, and the lines of magnetic force cross that plane normally. Let this field be \(\mathbf{H}_0\). We can satisfy the field equations and the boundary conditions on the surface of the half-space by putting \(\mathbf{H} = 2\mu_{e}\mathbf{H}_{0}/(\mu_{e} + 1)\) in the vacuum and \(\mathbf{B} = \mu_{e}\mathbf{H} = 2\mu_{e}\mathbf{H}_{0}/(\mu_{e} + 1)\) in the medium: \(B_n\) and \(H_t\) are then continuous at the boundary, and the circulation of \(\mathbf{H}\) along any line of force is equal to that of \(\mathbf{H}_{0}\). Hence we easily see that, when the medium is present, the total energy of the field, and therefore the self-inductance of the circuit are multiplied by \(2\mu_{e}/(\mu_{e} + 1)\).

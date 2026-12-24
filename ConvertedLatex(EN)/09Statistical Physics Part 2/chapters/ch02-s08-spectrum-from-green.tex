@@ -7,9 +7,8 @@ The time dependence is given by the usual exponential factor:
 \begin{equation*}\archiveformula{\langle n \mid \hat{\Psi}_{\alpha} (t, \mathbf{r}) \mid m \rangle = e^{i \omega_{n m} t} \langle n \mid \hat{\psi}_{\alpha} (\mathbf{r}) \mid m \rangle ,}\tag{8.1}\label{eq:8.1}\end{equation*}
 but, since the Heisenberg \(\psi\) operator is defined by means of the Hamiltonian \(\hat{H}'\), we have
 \begin{equation*}\archiveformula{\begin{array}{r l} \omega_{n m} & = E_{n}^{\prime} - E_{m}^{\prime} \\ & = E_{n} - E_{m} - \mu (N_{n} - N_{m}). \end{array}}\end{equation*}
-
 % Source PDF p. 44
-According to the general properties of \(\psi\) operators, \(\hat{\Psi}'\) decreases (and \(\hat{\Psi}'^{+}\) increases) by one the number of particles in the system. Hence \(N_{n} = N_{m} - 1\) in the matrix element \eqref{eq:8.1}, so that
+According to the general properties of \(\psi\) operators, \(\hat{\Psi}\) decreases (and \(\hat{\Psi}^{+}\) increases) by one the number of particles in the system. Hence \(N_{n} = N_{m} - 1\) in the matrix element \eqref{eq:8.1}, so that
 \begin{equation*}\archiveformula{\omega_{n m} = E_{n} (N) - E_{m} (N + 1) + \mu ,}\tag{8.2}\label{eq:8.2}\end{equation*}
 where the arguments are the numbers of particles in the corresponding states.
 
@@ -17,17 +16,16 @@ To determine the dependence on the coordinates, we note that, since the system i
 \begin{equation*}\archiveformula{\hat{T} (- \mathbf{r}) = e^{- i \mathbf{r}. \hat{\mathbf{P}}},}\end{equation*}
 where \(\hat{P}\) is the operator of the total momentum of the system; see QM, (15.13). These operations return the point of observation to its original position, but it remains shifted by r relative to the system. The invariance of the matrix elements under this transformation is expressed by
 \begin{equation*}\archiveformula{\langle n \mid \hat{\psi}_{\alpha} (0) \mid m \rangle = \langle n \mid e^{i \mathbf{r}. \hat{\mathbf{P}}} \hat{\psi}_{\alpha} (\mathbf{r}) e^{- i \mathbf{r}. \hat{\mathbf{P}}} \mid m \rangle .}\tag{8.3}\label{eq:8.3}\end{equation*}
-
 If the system has definite momenta \(\mathbf{P}_n\) and \(\mathbf{P}_m\) in the states \(n\) and \(m\), then
 \begin{equation*}\archiveformula{\langle n \mid \hat{\psi}_{\alpha} (0) \mid m \rangle = e^{i k_{n m} \cdot r} \langle n \mid \hat{\psi}_{\alpha} (\mathbf{r}) \mid m \rangle ,}\end{equation*}
 whence
-\begin{equation*}\archiveformula{\left. \begin{array}{l} \langle n | \hat{\Psi}_{\alpha} (t, \mathbf{r}) | m \rangle = e^{i (\omega_{n m} t - k_{n m}, \mathbf{r})} \langle n | \hat{\psi}_{\alpha} (0) | m \rangle , \\ \langle n | \hat{\Psi}_{\alpha}^{+} (t, \mathbf{r}) | m \rangle = \langle m | \hat{\Psi}_{\alpha} (t, \mathbf{r}) | n \rangle^{*}, \end{array} \right\}}\tag{8.4}\label{eq:8.4}\end{equation*}
+\begin{equation*}\archiveformula{\left. \begin{array}{l} \langle n | \hat{\Psi}_{\alpha} (t, \mathbf{r}) | m \rangle = e^{i (\omega_{n m} t - \mathbf k_{n m}\cdot \mathbf{r})} \langle n | \hat{\psi}_{\alpha} (0) | m \rangle , \\ \langle n | \hat{\Psi}_{\alpha}^{+} (t, \mathbf{r}) | m \rangle = \langle m | \hat{\Psi}_{\alpha} (t, \mathbf{r}) | n \rangle^{*}, \end{array} \right\}}\tag{8.4}\label{eq:8.4}\end{equation*}
 where \(k_{nm} = P_{n} - P_{m}\)
 
 Using these formulae, we can deduce an important expansion of the Green's function in momentum space, which clarifies its physical significance.
 
-Because of the “discontinuous” definition of the function \(G(t, \mathbf{r})\), in calculating \(G(\omega, \mathbf{p})\) we must separate the integral over t in \eqref{eq:7.22} into two, from \(-\infty\) to 0 and from 0 to \(\infty\). In the second (i.e. when \(t = t_{1} - t_{2} > 0\) ), we expand the definition \eqref{eq:7.10} by the matrix multiplication rule and find
-\begin{equation*}\archiveformula{G (t, \mathbf{r}) = \frac{1}{2} i G_{\alpha x} = - \frac{1}{2} i \sum_{m} \langle 0 | \hat{\Psi}_{\alpha}^{\prime} (X_{1}) | m \rangle \langle m | \hat{\Psi}_{\alpha}^{+} (X_{2}) | 0 \rangle ,}\end{equation*}
+Because of the “discontinuous” definition of the function \(G(t, \mathbf{r})\), in calculating \(G(\omega, \mathbf{p})\) we must separate the integral over t in \eqref{eq:7.22} into two, from \(-\infty\) to 0 and from 0 to \(\infty\). In the second (i.e. when \(t = t_{1} - t_{2} > 0\) ), we expand the definition \eqref{eq:7.10} by the matrix multiplication rule and find\footnote{This procedure is analogous to the method of calculating Green's functions in quantum electrodynamics (cf. RQT, §76).}
+\begin{equation*}\archiveformula{G (t, \mathbf{r}) = \frac{1}{2} G_{\alpha\alpha} = - \frac{1}{2} i \sum_{m} \langle 0 | \hat{\Psi}_{\alpha} (X_{1}) | m \rangle \langle m | \hat{\Psi}_{\alpha}^{+} (X_{2}) | 0 \rangle ,}\end{equation*}
 with summation over all quantum states of the system. Substituting \eqref{eq:8.4} and noting that \(P_{0} = 0\) in the ground state, we have
 \begin{equation*}\archiveformula{G (t, \mathbf{r}) = - \frac{1}{2} i \sum_{m} | \langle 0 | \hat{\psi}_{\alpha} (0) | m \rangle |^{2} e^{i (\omega_{0 m} t + \mathbf{P}_{m} \cdot \mathbf{r})},}\tag{8.5}\label{eq:8.5}\end{equation*}
 where \(\omega_{0m} = E_0(N) - E_m(N + 1) + \mu\).
@@ -37,51 +35,42 @@ The spatial integration in \eqref{eq:7.22}, with \(G(t, \mathbf{r})\) from \eqre
 \begin{equation*}\archiveformula{\int_{0}^{\infty} \int G (t, \mathbf{r}) e^{i (\omega t - \mathbf{p} \cdot \mathbf{r})} d^{3} x d t = \frac{1}{2} (2 \pi)^{3} \sum_{m} | \langle 0 | \hat{\psi}_{\alpha} (0) | m \rangle |^{2} \frac{\delta(\mathbf{p} - \mathbf{P}_{m})}{\omega + \omega_{0 m} + i 0}.}\end{equation*}
 
 The integral over \(t\) from \(-\infty\) to 0 is calculated similarly. For \(t < 0\) we have instead of \eqref{eq:8.5}
-\begin{equation*}\archiveformula{G (t, \mathbf{r}) = \frac{1}{2} i \sum_{m} | \langle m | \hat{\psi}_{\alpha} (0) | 0 \rangle |^{2} e^{i (\omega_{m 0} t - \mathbf{P}_{m}. \mathbf{r})},}\tag{8.6}\label{eq:8.6}\end{equation*}
+\begin{equation*}\archiveformula{G (t, \mathbf{r}) = \frac{1}{2} i \sum_{m} | \langle m | \hat{\psi}_{\alpha} (0) | 0 \rangle |^{2} e^{i (\omega_{m 0} t - \mathbf{P}_{m}\cdot \mathbf{r})},}\tag{8.6}\label{eq:8.6}\end{equation*}
 where \(\omega_{m0}=E_{m}(N-1)-E_{0}(N)+\mu\). Now, calculating the integral from \(-\infty\) to 0 and adding it to the other, we obtain
-\begin{equation*}\archiveformula{\begin{array}{l} G (\omega , \mathbf{p}) = \frac{1}{2} (2 \pi)^{3} \sum_{m} \left\{\frac{A_{m} \delta(\mathbf{p} - \mathbf{P}_{m})}{\omega + \mu + E_{0} (N) - E_{m} (N + 1) + i 0} + \right. \\ \left. + \frac{B_{m} \delta(\mathbf{p} + \mathbf{P}_{m})}{\omega + \mu + E_{m} (N - 1) - E_{0} (N) - i 0} \right\}, \end{array}}\tag{8.7}\label{eq:8.7}\end{equation*}
+\begin{equation*}\archiveformula{\begin{array}{l} G (\omega , \mathbf{p}) = \frac{1}{2} (2 \pi)^{3} \sum_{m} \left\{\frac{A_{m} \delta(\mathbf{p} - \mathbf{P}_{m})}{\omega + \mu + E_{0} (N) - E_{m} (N + 1) + i 0} \right. \\ \left. + \frac{B_{m} \delta(\mathbf{p} + \mathbf{P}_{m})}{\omega + \mu + E_{m} (N - 1) - E_{0} (N) - i 0} \right\}, \end{array}}\tag{8.7}\label{eq:8.7}\end{equation*}
 with the notation
 \begin{equation*}\archiveformula{A_{m} = | \langle 0 | \hat{\psi}_{\alpha} (0) | m \rangle |^{2}, \quad B_{m} = | \langle m | \hat{\psi}_{\alpha} (0) | 0 \rangle |^{2}.}\tag{8.8}\label{eq:8.8}\end{equation*}
-
-This is the required expansion. \(^{‡}\)
+This is the required expansion.\footnote{The corresponding expansion in quantum field theory is the Källén–Lehmann expansion (cf. RQT, §§101 and 108).}
 
 We shall use the notation
 \begin{equation*}\archiveformula{\varepsilon_{m}^{(+)} = E_{m} (N + 1) - E_{0} (N), \quad \varepsilon_{m}^{(-)} = E_{0} (N) - E_{m} (N - 1)}\tag{8.9}\label{eq:8.9}\end{equation*}
 for the excitation energies given by the differences between the excited level of the system with a particular number of particles and the ground state of the system with one particle more or fewer. The superscripts (+) and (-) indicate the inequalities
 \begin{equation*}\archiveformula{\varepsilon_{m}^{(+)} > \mu , \quad \varepsilon_{m}^{(-)} <   \mu .}\tag{8.10}\label{eq:8.10}\end{equation*}
-
 For, since \(E_0(N + 1) - E_0(N) \approx \partial E_0 / \partial N = \mu\), the chemical potential at \(T = 0\), we can write, for instance,
 \begin{equation*}\archiveformula{\begin{array}{r l} \varepsilon_{m}^{(+)} & = E_{m} (N + 1) - E_{0} (N + 1) + E_{0} (N + 1) - E_{0} (N) \\ & \approx [ E_{m} (N + 1) - E_{0} (N + 1) ] + \mu . \end{array}}\end{equation*}
-
-\archivenote{† This procedure is analogous to the method of calculating Green's functions in quantum electrodynamics (cf. RQT, §76).}
-
-\archivenote{‡ The corresponding expansion in quantum field theory is the Källén–Lehmann expansion (cf. RQT, §§101 and 108).}
-
+% Note attached at its original reference.
+% Note attached at its original reference.
 % Source PDF p. 46
 The difference in the square brackets (where both energies relate to systems with the same number of particles) is positive by the definition of the ground state; hence \(e_{m}^{(+)} > \mu\). The significance of the definition \eqref{eq:8.9} will be discussed again below.
 
-The displacement of the poles of the terms in the sum (as functions of \(\omega\) ), expressed by the terms \(\pm i0\) in their denominators, is equivalent to the presence of delta-function imaginary parts according to †
+The displacement of the poles of the terms in the sum (as functions of \(\omega\) ), expressed by the terms \(\pm i0\) in their denominators, is equivalent to the presence of delta-function imaginary parts according to\footnote{See QM (43.10). The symbol P denotes that in the integration of expressions of the form \(f(x)/(x\pm i0)\) the integral is to be taken as a principal value: \begin{equation*}\archiveformula{\int_{- \infty}^{\infty} \frac{f (x)}{x \pm i 0} d x = \mathrm{P} \int_{- \infty}^{\infty} \frac{f (x)}{x} d x \mp i \pi f (0).}\end{equation*}}
 \begin{equation*}\archiveformula{\frac{1}{x \pm i 0} = \mathrm{P} \frac{1}{x} \mp i \pi \delta(x).}\tag{8.11}\label{eq:8.11}\end{equation*}
-
 Applying this to \eqref{eq:8.7}, we find as the real part of the Green's function
 \begin{equation*}\archiveformula{\operatorname{re} G (\omega , \mathbf{p}) = 4 \pi^{3} \sum_{m} \mathrm{P} \left[ \frac{A_{m} \delta(\mathbf{p} - \mathbf{P}_{m})}{\omega + \mu - \varepsilon_{m}^{(+)}} + \frac{B_{m} \delta(\mathbf{p} + \mathbf{P}_{m})}{\omega + \mu - \varepsilon_{m}^{(-)}} \right],}\tag{8.12}\label{eq:8.12}\end{equation*}
 and its imaginary part (since each difference \(\varepsilon_{m}^{(+)} - \mu > 0\), and each difference \(\varepsilon_{m}^{(-)} - \mu < 0\) )
 \begin{equation*}\archiveformula{\operatorname{im} G (\omega , \mathbf{p}) = \left\{ \begin{array}{c c} - 4 \pi^{4} \sum_{m} A_{m} \delta(\mathbf{p} - \mathbf{P}_{m}) \delta(\omega + \mu - \varepsilon_{m}^{(+)}) & \text{ for } \quad \omega > 0, \\ 4 \pi^{4} \sum_{m} B_{m} \delta(\mathbf{p} + \mathbf{P}_{m}) \delta(\omega + \mu - \varepsilon_{m}^{(-)}) & \text{ for } \quad \omega <   0. \end{array} \right\}}\tag{8.13}\label{eq:8.13}\end{equation*}
-
 Hence we always have
 \begin{equation*}\archiveformula{\operatorname{sgn} \operatorname{im} G (\omega , \mathbf{p}) = - \operatorname{sgn} \omega .}\tag{8.14}\label{eq:8.14}\end{equation*}
 
 We may also notice the asymptotic behaviour of the function \(G(\omega, \mathbf{p})\) as \(\omega \to \infty\). From \eqref{eq:8.7},
 \begin{equation*}\archiveformula{G (\omega , \mathbf{p}) \approx \frac{4 \pi^{3}}{\omega} \sum_{m} [ A_{m} \delta(\mathbf{p} - \mathbf{P}_{m}) + B_{m} \delta(\mathbf{p} + \mathbf{P}_{m}) ].}\end{equation*}
-
 The coefficient of \(1 / \omega\) is easily seen to be the Fourier component with respect to \(\mathbf{r}_1 - \mathbf{r}_2\) of
 \begin{equation*}\archiveformula{\frac{1}{2} \left\{\hat{\Psi}_{\alpha} (t, \mathbf{r}_{1}) \hat{\Psi}_{\alpha}^{+} (t, \mathbf{r}_{2}) + \hat{\Psi}_{\alpha}^{+} (t, \mathbf{r}_{2}) \hat{\Psi}_{\alpha} (t, \mathbf{r}_{1}) \right\} = \delta(\mathbf{r}_{1} - \mathbf{r}_{2}),}\end{equation*}
 i.e. unity. Thus
 \begin{equation*}\archiveformula{G (\omega , \mathbf{p}) \rightarrow 1 / \omega \quad \text{ as } \quad | \omega | \rightarrow \infty .}\tag{8.15}\label{eq:8.15}\end{equation*}
 
-† See QM (43.10). The symbol P denotes that in the integration of expressions of the form \(f(x)/(x\pm i0)\) the integral is to be taken as a principal value:
-\begin{equation*}\archiveformula{\int_{- \infty}^{\infty} \frac{f (x)}{x \pm i 0} d x = \mathrm{P} \int_{- \infty}^{\infty} \frac{f (x)}{x} d x \mp i \pi f (0).}\end{equation*}
-
+% Note attached from line 72.
+% Note attached from line 73.
 The second term comes from the passage round the pole x = -i0 or x = i0 along a semicircle above or below it respectively.
 
 % Source PDF p. 47
@@ -93,7 +82,6 @@ If the momentum p is made up of the momenta of more than one quasi-particle, the
 
 Thus the quasi-particle dispersion relation is determined by the equation
 \begin{equation*}\archiveformula{G^{- 1} (\varepsilon - \mu , \mathbf{p}) = 0}\tag{8.16}\label{eq:8.16}\end{equation*}
-
 (V. L. Bonch-Bruevich 1955).
 
 It should be emphasized that the definition of the excitation energy as in \eqref{eq:8.9} in fact corresponds to the definition of the quasi-particle energy in the Landau theory: the difference \(\varepsilon_{m}^{(+)}\) is the change in the energy of the system when one particle is added to it, and if the whole of this change is ascribed to one quasi-particle we have \(\varepsilon\) defined in accordance with \eqref{eq:1.3}. Similarly, \(-\varepsilon_{m}^{(-)}\) is the change in energy when one particle is removed, and so \(\varepsilon_{m}^{(-)}\) is the energy of the quasi-particle removed. It is therefore natural that \(\varepsilon_{m}^{(-)} < \mu\), since in the Landau theory a quasi-particle can be removed only from within the Fermi sphere.\footnote{It should be noted that the excited level \(E_m\) of the system appears with the negative sign in the definition of the quasi-particle energy \(\varepsilon_{\mathrm{m}}^{(\infty)}\). This is the reason why the momentum of these quasi-particles \(\mathbf{p} = -\mathbf{P}_m\), as is seen from the delta function \(\delta(\mathbf{p} + \mathbf{P}_m)\) in the corresponding terms of the expansion \eqref{eq:8.7}.}
@@ -101,13 +89,12 @@ It should be emphasized that the definition of the excitation energy as in \eqre
 Since all the excited states that occur in the expansion \eqref{eq:8.7} are obtained from the ground state by adding or removing one particle with spin \(\frac{1}{2}\), it is clear that, for a system of fermions, the poles of the Green's function determine only the spectrum of Fermi-type elementary excitations. It will be shown in \hyperref[sec:18]{\S~18} how the Bose branch is determined.
 
 % Source PDF p. 48
-The description of the spectrum of a macroscopic system by means of the concept of quasi-particles with a definite dependence of \(\varepsilon\) on \(\mathbf{p}\) is an approximate one, whose accuracy diminishes with increasing \(|\varepsilon - \mu|\). The departure from the picture of independent quasi-particles is shown by the shift of the Green's function pole into the complex domain, \(\varepsilon(\mathbf{p})\) becoming complex. According to the general principles of quantum mechanics (see QM, §134), complex energy levels signify a finite lifetime \(\tau\) of the excited state of the system: \(\tau \sim 1/|\mathrm{im} \varepsilon|\). The quantity im \(\varepsilon\) itself represents the degree of "broadening" of the quasi-particle energy values (the level width). Of course, this treatment is meaningful only if the imaginary part is sufficiently small, \(|\mathrm{im} \varepsilon| \ll |\varepsilon - \mu|\). As explained in \hyperref[sec:1]{\S~1}, this condition is in fact satisfied for weakly excited states of the system, since \(|\mathrm{im} \varepsilon| \sim 1/\tau \propto (p - p_F)^2\), whereas \(\operatorname{re}(\varepsilon - \mu) \propto \infty |p - p_F|\).
+The description of the spectrum of a macroscopic system by means of the concept of quasi-particles with a definite dependence of \(\varepsilon\) on \(\mathbf{p}\) is an approximate one, whose accuracy diminishes with increasing \(|\varepsilon - \mu|\). The departure from the picture of independent quasi-particles is shown by the shift of the Green's function pole into the complex domain, \(\varepsilon(\mathbf{p})\) becoming complex. According to the general principles of quantum mechanics (see QM, §134), complex energy levels signify a finite lifetime \(\tau\) of the excited state of the system: \(\tau \sim 1/|\mathrm{im} \varepsilon|\). The quantity im \(\varepsilon\) itself represents the degree of "broadening" of the quasi-particle energy values (the level width). Of course, this treatment is meaningful only if the imaginary part is sufficiently small, \(|\mathrm{im} \varepsilon| \ll |\varepsilon - \mu|\). As explained in \hyperref[sec:1]{\S~1}, this condition is in fact satisfied for weakly excited states of the system, since \(|\mathrm{im} \varepsilon| \sim 1/\tau \propto (p - p_F)^2\), whereas \(\operatorname{re}(\varepsilon - \mu) \propto |p - p_F|\).
 
 The required sign of im \(\varepsilon\) is ensured by the fixed sign of the imaginary part of the Green's function: near its pole, this function has the form
 \begin{equation*}\archiveformula{G (\omega , \mathbf{p}) \approx Z / [ \omega + \mu - \varepsilon (\mathbf{p}) ],}\tag{8.17}\label{eq:8.17}\end{equation*}
 and the constant Z > 0, as follows from the fact that the coefficients \(A_{m}\) and \(B_{m}\) in the expansion \eqref{eq:8.7} are positive; Z is often called the renormalization constant (by analogy with quantum electrodynamics). The imaginary part of the Green's function is
 \begin{equation*}\archiveformula{\operatorname{im} G \approx Z \operatorname{im} \varepsilon / | \omega + \mu - \varepsilon |^{2}.}\end{equation*}
-
 Since this expression relates to values of \(\omega \approx \varepsilon - \mu\), we find, on comparing its sign with the rule \eqref{eq:8.14}, that
 \begin{equation*}\archiveformula{\left. \begin{array}{l l} \text{ im   } \varepsilon <   0 & \text{ when   } \text{ re   } \varepsilon > \mu , \\ \text{ im   } \varepsilon > 0 & \text{ when   } \text{ re   } \varepsilon <   \mu , \end{array} \right\}}\tag{8.18}\label{eq:8.18}\end{equation*}
 as it should be: this sign of im \(\varepsilon\) corresponds in both cases ( \(\varepsilon_{m}^{(+)}\) and \(\varepsilon_{m}^{(-)}\) in \eqref{eq:8.9}) to the correct negative imaginary increment to the energy \(E_{m}\) of the excited state.

@@ -3,18 +3,16 @@
 % Source PDF p. 330
 1. 确定费米气体在 \(T = 0\) 时密度涨落的低波数 \((k \ll \frac{p_{\mathrm{F}}}{\hbar})\) 傅里叶分量的均方值.
 
-\noindent \textbf{解:}\eqref{eq:117.9}中的被积式只有在 \(\bar{n}_{p}=1,\bar{n}_{p+hk}=0\) 的各点才不等于0(而等于1)，这些点在以原点为中心以 \(p_{F}\) 为半径的球内，同时在中心移了 \(\hbar k\) 而半径相同的球以外。在 \(\hbar k\ll p_{F}\) 下求出这个区域的体积，得到
+\textbf{解:}\eqref{eq:117.9}中的被积式只有在 \(\bar{n}_{p}=1,\bar{n}_{p+hk}=0\) 的各点才不等于0(而等于1)，这些点在以原点为中心以 \(p_{F}\) 为半径的球内，同时在中心移了 \(\hbar k\) 而半径相同的球以外。在 \(\hbar k\ll p_{F}\) 下求出这个区域的体积，得到
 \begin{equation*}\archiveformula{\langle | \Delta n_{k} |^{2} \rangle = \frac{\pi g k p_{\mathrm{F}}^{2}}{(2 \pi)^{3} \hbar^{2} V} = \frac{3 k \hbar}{4 p_{\mathrm{F}}} \frac{\bar{n}}{V}.}\end{equation*}
 
 2. 确定费米气体在比简并温度低得多的温度下的关联函数.
 
-\noindent \textbf{解:} 在\eqref{eq:117.8}的积分中设 \(\mu \approx \varepsilon_{F} = \frac{p_{F}^{2}}{2m}\) ，并作如下变换：
+\textbf{解:} 在\eqref{eq:117.8}的积分中设 \(\mu \approx \varepsilon_{F} = \frac{p_{F}^{2}}{2m}\) ，并作如下变换：
 \begin{equation*}\archiveformula{I = \int_{0}^{\infty} \frac{p \sin (p r / \hbar) \mathrm{d} p}{\mathrm{e}^{(\varepsilon - \varepsilon_{\mathrm{F}}) / T} + 1} = - \hbar \frac{\partial}{\partial r} \int_{0}^{\infty} \frac{\cos (p r / \hbar) \mathrm{d} p}{\mathrm{e}^{(\varepsilon - \varepsilon_{\mathrm{F}}) / T} + 1}.}\end{equation*}
-
 分部积分,之后引入新变量 \(x=\frac{p_{\mathrm{F}}(p-p_{\mathrm{F}})}{mT}\). 由于 T 很小,被积式随着 \(|x|\) 的增加而很快地减小,对 dx 的积分可以扩展为从 \(-\infty\) 到 \(+\infty\):
 % Source PDF p. 331
 \begin{equation*}\archiveformula{\begin{array}{r l} I & = - \hbar^{2} \frac{\partial}{\partial r} \frac{1}{r} \int_{- \infty}^{\infty} \sin \left(\frac{p_{\mathrm{F}}}{\hbar} r + \lambda x r\right) \frac{\mathrm{d} x}{(\mathrm{e}^{x} + 1) (\mathrm{e}^{- x} + 1)} = \\ & = - \hbar^{2} \frac{\partial}{\partial r} \left[ \frac{\sin (p_{\mathrm{F}} r / \hbar)}{r} \int_{- \infty}^{\infty} \mathrm{e}^{i \lambda r x} \frac{\mathrm{d} x}{(\mathrm{e}^{x} + 1) (\mathrm{e}^{- x} + 1)} \right] \end{array}}\end{equation*}
-
 \(\left( \text{\text{式中} } \lambda = \frac{mT}{\hbar p_{\mathrm{F}}} \right)\). 所得到的积分用 \((\mathrm{e}^{x} + 1)^{-1} = u\) 代入化为欧拉 B 积分, 结果得到
 \begin{equation*}\archiveformula{I = \hbar^{2} \frac{\partial}{\partial r} \left[ \frac{\pi \lambda}{\sinh (\pi \lambda r)} \sin \frac{p_{\mathrm{F}} r}{\hbar} \right].}\end{equation*}
 
@@ -26,34 +24,27 @@
 
 3. 对于玻色气体, 在稍稍高于玻色-爱因斯坦凝聚起始点 \(T_{0}\) 的温度下, 求其大距离 \((r \gg \hbar / \sqrt{mT})\) 的关联函数.
 
-\noindent \textbf{解:} 在 \(T_{0}\) 点附近化学势 \(\left|\mu\right|\) 很小 (参看 \hyperref[sec:62]{\S~62} 习题). 这时 \eqref{eq:117.7} 中的积分 (记作 I) 取决于小 p 值区: \(\frac{\varepsilon}{T} \sim \frac{p^{2}}{mT} \sim \frac{\left|\mu\right|}{T} \ll 1\). 因此, 被积表达式按 \(\varepsilon\) 和 \(\mu\) 展开, 求得\footnote{此处用了傅里叶变换公式}
+\textbf{解:} 在 \(T_{0}\) 点附近化学势 \(\left|\mu\right|\) 很小 (参看 \hyperref[sec:62]{\S~62} 习题). 这时 \eqref{eq:117.7} 中的积分 (记作 I) 取决于小 p 值区: \(\frac{\varepsilon}{T} \sim \frac{p^{2}}{mT} \sim \frac{\left|\mu\right|}{T} \ll 1\). 因此, 被积表达式按 \(\varepsilon\) 和 \(\mu\) 展开, 求得\footnote{此处用了傅里叶变换公式\(\int \frac{\mathrm{e}^{-xr}}{r}\mathrm{e}^{-ik\cdot r}\mathrm{d}V = \frac{4\pi}{x^2 + k^2},\quad \int \frac{\mathrm{e}^{ik\cdot r}}{x^2 + k^2}\frac{\mathrm{d}^3k}{(2\pi)^3} = \frac{\mathrm{e}^{-xr}}{4\pi r}.\)得出该式的最简单方法如下. 注意到函数 \(\varphi = e^{-xT} / r\) 满足微分方程\(\Delta \varphi - x^2 \varphi = -4\pi \delta(r)\),方程两边乘以 \(\mathbf{e}^{-\mathrm{i}\pmb{k}\cdot \pmb{r}}\) 并在整个空间积分（并且对 \(\mathbf{e}^{-\mathrm{i}\pmb{k}\cdot \pmb{r}}\Delta \varphi\) 作两次分部积分），就得到所要的结果.}
 \begin{equation*}\archiveformula{I \approx T \int \frac{\mathrm{e}^{\mathrm{i} p \cdot r / \hbar}}{p^{2} / 2 m + | \mu |} \frac{\mathrm{d}^{3} p}{(2 \pi \hbar^{2})^{3}} = \frac{m T}{2 \pi \hbar^{2} r} \exp \left[ - r \frac{(2 m | \mu |)^{1 / 2}}{\hbar} \right].}\end{equation*}
-
 最后，
 \begin{equation*}\archiveformula{\nu (r) = \frac{g m^{2} T^{2}}{4 \pi^{2} \bar{n} \hbar^{4} r^{2}} \exp \left[ - r \frac{2 (2 m | \mu |)^{1 / 2}}{\hbar} \right].}\end{equation*}
 
 4. 求玻色气体在 \(T < T_{0}\) 时的相关函数.
-
-\archivenote{\(\int \frac{\mathrm{e}^{-xr}}{r}\mathrm{e}^{-ik\cdot r}\mathrm{d}V = \frac{4\pi}{x^2 + k^2},\quad \int \frac{\mathrm{e}^{ik\cdot r}}{x^2 + k^2}\frac{\mathrm{d}^3k}{(2\pi)^3} = \frac{\mathrm{e}^{-xr}}{4\pi r}.\)}
-
-\archivenote{得出该式的最简单方法如下. 注意到函数 \(\varphi = e^{-xT} / r\) 满足微分方程}
-
-\archivenote{\(\Delta \varphi - x^2 \varphi = -4\pi \delta(r)\),}
-
-\archivenote{方程两边乘以 \(\mathbf{e}^{-\mathrm{i}\pmb{k}\cdot \pmb{r}}\) 并在整个空间积分（并且对 \(\mathbf{e}^{-\mathrm{i}\pmb{k}\cdot \pmb{r}}\Delta \varphi\) 作两次分部积分），就得到所要的结果.}
+% 原注续文已归入引用处。
+% 原注续文已归入引用处。
+% 原注续文已归入引用处。
+% 原注续文已归入引用处。
 
 % Source PDF p. 332
-\noindent \textbf{解:} 在 \(T < T_{0}\) 下, 有限比例的粒子数处于 p = 0 (凝聚) 的状态. 重新回到表达式 \eqref{eq:117.4}, 应该 (在化求和为积分以前) 预先分出 p 或 \(p'\) 等于零的项, 并考虑到这时在每一个 p = 0 的量子态中的粒子数: \(n_{p=0} = \frac{N_{\varepsilon=0}}{g}\). 此后, 化求和为积分如正文所述, 相应于 \eqref{eq:117.7} 结果我们求得
+\textbf{解:} 在 \(T < T_{0}\) 下, 有限比例的粒子数处于 p = 0 (凝聚) 的状态. 重新回到表达式 \eqref{eq:117.4}, 应该 (在化求和为积分以前) 预先分出 p 或 \(p'\) 等于零的项, 并考虑到这时在每一个 p = 0 的量子态中的粒子数: \(n_{p=0} = \frac{N_{\varepsilon=0}}{g}\). 此后, 化求和为积分如正文所述, 相应于 \eqref{eq:117.7} 结果我们求得
 \begin{equation*}\archiveformula{\nu (r) = \frac{2 n_{0}}{\bar{n}} I + \frac{g}{\bar{n}} I^{2}, \quad I = \int \mathrm{e}^{\mathrm{i} p \cdot r / \hbar} \bar{n}_{p} \frac{\mathrm{d}^{3} p}{(2 \pi \hbar)^{3}},}\end{equation*}
 式中 \(n_0 = \frac{N_{\varepsilon = 0}}{g}\) 并且 \(\bar{n}_p\) 由 \(\mu = 0\) 的玻色分布公式给出：
 \begin{equation*}\archiveformula{\bar{n}_{p} = \frac{1}{\mathrm{e}^{\varepsilon / T} - 1}.}\end{equation*}
 
 在距离 \(r \gg \hbar / \sqrt{mT}\) 时，积分 \(I = mT / (2\pi \hbar^2 r)\) （从上题中公式取在 \(\mu = 0\) ），因此，
 \begin{equation*}\archiveformula{\nu (r) = \frac{m T n_{0}}{\pi \bar{n} \hbar^{2} r} + \frac{g m^{2} T^{2}}{4 \pi \bar{n} \hbar^{4} r^{2}};}\end{equation*}
-
 如果 \(T\) 不太接近 \(T_{0}\) （因此 \(n_0\) 不是太小），第二项可略。在相反的情况下，距离 \(r \ll \hbar / \sqrt{mT}\) ，积分
 \begin{equation*}\archiveformula{I \approx \int \bar{n}_{p} \frac{\mathrm{d}^{3} p}{(2 \pi \hbar)^{3}} = \frac{\bar{n} - n_{0}}{g},}\end{equation*}
-
 因此
 \begin{equation*}\archiveformula{\nu (r) \approx \nu (0) = \frac{\bar{n}^{2} - n_{0}^{2}}{g \bar{n}}.}\end{equation*}
 

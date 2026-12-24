@@ -4,45 +4,39 @@
 \noindent \textbf{PROBLEM 1.} Reduce to the solution of ordinary differential equations the determination of the Nusselt number for free convection on a flat vertical wall. It is assumed that the velocity and the temperature differences are appreciably different from zero only in a thin boundary layer adjoining the surface of the wall (E. Pohlhausen 1921).
 
 \noindent \textbf{SOLUTION.} We take the origin on the lower edge of the wall, the x-axis vertical, and the y-axis perpendicular to the wall. The pressure in the boundary layer does not vary along the y-axis (cf. \hyperref[sec:39]{\S~39}), and therefore is everywhere equal to the hydrostatic pressure \(p_{0}(x)\), i.e. \(p' = 0\). With the usual accuracy of boundary-layer theory, equations \eqref{eq:56.6}–\eqref{eq:56.8} become
-\begin{equation*}\archiveformula{\left. \begin{array}{c} v_{x} \frac{\partial v_{x}}{\partial x} + v_{y} \frac{\partial v_{x}}{\partial y} = v \frac{\partial^{2} v_{x}}{\partial y^{2}} + \beta g (T - T_{0}), \\ v_{x} \frac{\partial T}{\partial x} + v_{y} \frac{\partial T}{\partial y} = \chi \frac{\partial^{2} T}{\partial y^{2}}, \\ \frac{\partial v_{x}}{\partial x} + \frac{\partial v_{y}}{\partial y} = 0, \end{array} \right\}}\end{equation*}
+\begin{equation*}\archiveformula{\begin{aligned}v_x\partial_xv_x+v_y\partial_yv_x&=\nu\partial_y^2 v_x+\beta g(T-T_0),\\v_x\partial_xT+v_y\partial_yT&=\chi\partial_y^2T,\\\partial_xv_x+\partial_yv_y&=0.\end{aligned}}\tag{1}\end{equation*}
 
-(1)
-with the boundary conditions \(v_{x} = v_{y} = 0\) and \(T = T_{1}\) for \(y = 0\) ( \(T_{1}\) being the temperature of the wall), \(v_{x} = 0\) and \(T = T_{0}\) for \(y = \infty\) ( \(T_{0}\) being the fluid temperature at a great distance). These equations can be converted into ordinary differential equations by introducing as the independent variable
-\begin{equation*}\archiveformula{\xi = \mathbf{G}^{\frac{1}{4}} y / (4 x h^{3})^{\frac{1}{4}}, \quad \mathbf{G} = \beta g (T_{1} - T_{0}) h^{3} / v^{2},}\tag{2}\end{equation*}
+% The printed equation number is carried by the display.
+\noindent with the boundary conditions \(v_{x} = v_{y} = 0\) and \(T = T_{1}\) for \(y = 0\) ( \(T_{1}\) being the temperature of the wall), \(v_{x} = 0\) and \(T = T_{0}\) for \(y = \infty\) ( \(T_{0}\) being the fluid temperature at a great distance). These equations can be converted into ordinary differential equations by introducing as the independent variable
+\begin{equation*}\archiveformula{\xi = \mathbf{G}^{\frac{1}{4}} y / (4 x h^{3})^{\frac{1}{4}}, \quad \mathbf{G} = \beta g (T_1-T_0)h^3/\nu^2,}\tag{2}\end{equation*}
 where \(h\) is the height of the wall. We put
-\begin{equation*}\archiveformula{\left. \begin{array}{c} v_{x} = (2 v / h^{3 / 2}) \sqrt{(\mathbf{G} x) \phi^{\prime} (\xi)}, \\ T - T_{0} = (T_{1} - T_{0}) \theta (\xi). \end{array} \right\}}\tag{3}\end{equation*}
-
+\begin{equation*}\archiveformula{\left. \begin{array}{c} v_{x} = \frac{2\nu\sqrt{Gx}}{h^{3/2}}\,\phi^\prime(\xi), \\ T - T_{0} = (T_{1} - T_{0}) \theta (\xi). \end{array} \right\}}\tag{3}\end{equation*}
 The last equation (1) then gives
-\begin{equation*}\archiveformula{v_{y} = v \mathbf{G}^{\frac{1}{4}} (\xi \phi^{\prime} - 3 \phi) / (4 x h^{3})^{\frac{1}{4}},}\end{equation*}
+\begin{equation*}\archiveformula{v_y=\nu G^{\frac{1}{4}} (\xi \phi^{\prime} - 3 \phi) / (4 x h^{3})^{\frac{1}{4}},}\end{equation*}
 and the first two give equations for \(\phi (\xi)\) and \(\theta (\xi)\):
 \begin{equation*}\archiveformula{\phi^{\prime \prime \prime} + 3 \phi \phi^{\prime \prime} - 2 \phi^{\prime 2} + \theta = 0, \quad \theta^{\prime \prime} + 3 \mathbf{P} \phi \theta^{\prime} = 0.}\tag{4}\end{equation*}
-
-\archivenote{† The Grashof number \(G = \beta g \Theta h^{3} / v^{2} = R / P\) is also sometimes used.}
-
+% The original note is attached to its passage.
 % Source PDF p. 232
-It follows from (3) and (4) that the boundary layer thickness \(\delta \sim (xh^3 / G)^4\). The condition \(\delta \ll h\) for the solution to be valid is satisfied when \(G\) is sufficiently large.
+It follows from (3) and (4) that the boundary layer thickness \(\delta\sim(xh^3/G)^{1/4}\). The condition \(\delta \ll h\) for the solution to be valid is satisfied when \(G\) is sufficiently large.
 
 The total heat flux per unit area of the wall is
-\begin{equation*}\archiveformula{\begin{array}{l} q = - \frac{1}{h} \int_{0}^{h} \kappa \left(\frac{\partial T}{\partial y}\right)_{y = 0} \mathrm{d} x \\ = - \frac{4}{3} \kappa \theta^{\prime} (0, P) (T_{1} - T_{0}) (G / 4 h)^{\frac{1}{2}}. \end{array}}\end{equation*}
-
+\begin{equation*}\archiveformula{\begin{array}{l} q = - \frac{1}{h} \int_{0}^{h} \kappa \left(\frac{\partial T}{\partial y}\right)_{y = 0} \mathrm{d} x \\ = - \frac{4}{3} \kappa \theta^{\prime} (0, P) (T_{1} - T_{0}) (G/4)^{1/4}/h. \end{array}}\end{equation*}
 The Nusselt number is
 \begin{equation*}\archiveformula{\mathbf{N} = f (\mathbf{P}) \mathbf{G}^{\frac{1}{4}},}\end{equation*}
 where \(f(\mathbf{P})\) is determined by solving the equations (4).
 
 \noindent \textbf{PROBLEM 2.} A hot turbulent submerged jet of gas is bent round by a gravitational field; find its shape (G. N. Abramovich 1938).
 
-\noindent \textbf{SOLUTION.} Let \(T'\) be some mean value (over the cross-section of the jet) of the temperature difference between the jet and the surrounding gas, \(u\) some mean velocity of the gas in the jet, and \(l\) the distance along the jet from its point of entry; \(l\) is supposed large compared with the dimensions of the aperture by which the jet enters. The condition of constant heat flux \(Q\) along the jet is \(Q \sim \rho c_p T'u R^2 = \text{constant and}\), since the radius of a turbulent jet is proportional to \(l\) (cf. \hyperref[sec:36]{\S~36}), we have
+\noindent \textbf{SOLUTION.} Let \(T'\) be some mean value (over the cross-section of the jet) of the temperature difference between the jet and the surrounding gas, \(u\) some mean velocity of the gas in the jet, and \(l\) the distance along the jet from its point of entry; \(l\) is supposed large compared with the dimensions of the aperture by which the jet enters. The condition of constant heat flux \(Q\) along the jet is \(Q \sim \rho c_p T'u R^2 = \text{constant}\), since the radius of a turbulent jet is proportional to \(l\) (cf. \hyperref[sec:36]{\S~36}), we have
 \begin{equation*}\archiveformula{T^{\prime} u l^{2} = \text{ constant } \sim Q / \rho c_{p};}\tag{1}\end{equation*}
-we notice that, in the absence of the gravitational field, \(u \propto 1 / l\) (see \eqref{eq:36.3}) and it then follows from (1) that \(T' \propto 1 / l\).
+we notice that, in the absence of the gravitational field, \(u \propto 1 / l\) (see \eqref{eq:36.4}) and it then follows from (1) that \(T' \propto 1 / l\).
 
 The momentum flux vector through the cross-section of the jet is proportional to \(\rho u^{2} R^{2} n \sim \rho u^{2} l^{2} n\), where n is a unit vector along the jet. Its horizontal component is constant along the jet:
 \begin{equation*}\archiveformula{u^{2} l^{2} \cos \theta = \text{ constant },}\tag{2}\end{equation*}
 where \(\theta\) is the angle between n and the horizontal, while the change in the vertical component is due to the “lift force” on the jet. This force is proportional to
 \begin{equation*}\archiveformula{\rho \beta g T^{\prime} R^{2} \sim \rho \beta g T^{\prime} l^{2} \sim \beta g Q / c_{p} u.}\end{equation*}
-
 Hence we have
 \begin{equation*}\archiveformula{\mathrm{d} (l^{2} u^{2} \sin \theta) / \mathrm{d} l \sim \beta g Q / \rho c_{p} u.}\tag{3}\end{equation*}
-
 It then follows from (2) that \(\mathrm{d}(\tan \theta) / \mathrm{d}l = \text{constant} \times l \cos^{\frac{1}{2}}\theta\), whence we obtain finally
 \begin{equation*}\archiveformula{\int_{\theta_{0}}^{\theta} \frac{\mathrm{d} \theta}{\cos^{5 / 2} \theta} = \text{ constant } \times l^{2},}\tag{4}\end{equation*}
 where \(\theta_0\) gives the direction of the emergent jet.
@@ -51,8 +45,8 @@ In particular, if \(\theta\) does not vary appreciably along the jet, (4) gives 
 
 \noindent \textbf{PROBLEM 3.} A turbulent jet of heated gas (i.e. one with a large Rayleigh number) rises from a fixed hot body. Determine the variation of the velocity and temperature in the jet with height (Ya. B. Zel'dovich 1937).
 
-\noindent \textbf{SOLUTION.} As in the preceding case, the radius of the jet is proportional to the distance from its source, and we have, analogously to (1) of Problem 2, \(T'uz^2 = \text{constant}\), and instead of (3) \(\mathrm{d}(z^2 u^2)/\mathrm{d}z = \text{constant}/u\), where \(z\) is the height above the body, supposed large compared with the dimension of the body. Integrating, we find \(u \propto z^{-3}\), and for the temperature \(T' \propto z^{-5/3}\).
+\noindent \textbf{SOLUTION.} As in the preceding case, the radius of the jet is proportional to the distance from its source, and we have, analogously to (1) of Problem 2, \(T'uz^2 = \text{constant}\), and instead of (3) \(\mathrm{d}(z^2 u^2)/\mathrm{d}z = \text{constant}/u\), where \(z\) is the height above the body, supposed large compared with the dimension of the body. Integrating, we find \(u\propto z^{-1/3}\), and for the temperature \(T' \propto z^{-5/3}\).
 
 \noindent \textbf{PROBLEM 4.} The same as Problem 3, but for a laminar convective jet rising freely (Ya. B. Zel'dovich 1937).
 
-\noindent \textbf{SOLUTION.} Together with the relation \(T'uR^{2}=\) constant, which expresses the constancy of the heat flux, we have \(u^{2}/z\sim vu/R^{2}\sim\beta gT'\), which follows from equation \eqref{eq:56.6}. From these relations we find the following variation of the radius, velocity and temperature with height: \(R\propto\sqrt{z}\), u=constant, \(T'\propto1/z\). It may be noticed that the number \(R\propto T'R^{3}\propto\sqrt{z}\), i.e. increases with height, and the jet must therefore become turbulent at a certain altitude.
+\noindent \textbf{SOLUTION.} Together with the relation \(T'uR^{2}=\) constant, which expresses the constancy of the heat flux, we have \(u^{2}/z\sim\nu u/R^2\sim\beta gT'\), which follows from equation \eqref{eq:56.6}. From these relations we find the following variation of the radius, velocity and temperature with height: \(R\propto\sqrt{z}\), u=constant, \(T'\propto1/z\). It may be noticed that the local Rayleigh number \(\mathcal R\propto T^\prime R^3\propto\sqrt z\), i.e. increases with height, and the jet must therefore become turbulent at a certain altitude.

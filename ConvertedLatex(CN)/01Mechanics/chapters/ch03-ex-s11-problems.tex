@@ -1,41 +1,37 @@
 \archiveproblems{习题}
 
 % Source PDF p. 39
-\noindent \textbf{习题1} 试求平面单摆(质量为 \(m\) ，摆长为 \(l\) ，在重力场中运动)振动周期和振幅之间的函数关系.
+\textbf{习题1} 试求平面单摆(质量为 \(m\) ，摆长为 \(l\) ，在重力场中运动)振动周期和振幅之间的函数关系.
 
-\noindent \textbf{解:} 单摆的能量为
+\textbf{解:} 单摆的能量为
 \begin{equation*}\archiveformula{E = \frac{m l^{2} \dot{\varphi}^{2}}{2} - m g l \cos \varphi = - m g l \cos \varphi_{0},}\end{equation*}
 其中 \(\varphi\) 为绳与竖直方向夹角， \(\varphi_0\) 是最大摆角。周期等于 \(\varphi\) 从零到 \(\varphi_0\) 运动时间
-
 % Source PDF p. 40
 的4倍：
 \begin{equation*}\archiveformula{T = 4 \sqrt{\frac{l}{2 g}} \int_{0}^{\varphi_{0}} \frac{\mathrm{d} \varphi}{\sqrt{\cos \varphi - \cos \varphi_{0}}} = 2 \sqrt{\frac{l}{g}} \int_{0}^{\varphi_{0}} \frac{\mathrm{d} \varphi}{\sqrt{\sin^{2} (\varphi_{0} / 2) - \sin^{2} (\varphi / 2)}}.}\end{equation*}
-
 令 \(\sin (\varphi /2) / \sin (\varphi_0 / 2) = \sin \xi\) ，上面的积分写成
 \begin{equation*}\archiveformula{T = 4 \sqrt{\frac{l}{g}} K \left(\sin \frac{\varphi_{0}}{2}\right),}\end{equation*}
 其中
 \begin{equation*}\archiveformula{K (k) = \int_{0}^{\pi / 2} \frac{\mathrm{d} \xi}{\sqrt{1 - k^{2} \sin^{2} \xi}}}\end{equation*}
-
-称为第一类完全椭圆积分. 当 \(\sin (\varphi_0 / 2) \approx \varphi_0 / 2 << 1\) (微振动) 时, 展开函数 \(K(k)\) 可得
+称为第一类完全椭圆积分\termEN{complete elliptic integral of the first kind}. 当 \(\sin (\varphi_0 / 2) \approx \varphi_0 / 2 << 1\) (微振动) 时, 展开函数 \(K(k)\) 可得
 \begin{equation*}\archiveformula{T = 2 \pi \sqrt{\frac{l}{g}} \left(1 + \frac{1}{16} \varphi_{0}^{2} + \dots\right).}\end{equation*}
-
 这个展开式的第一项就是大家都知道的基本公式.
 
-\noindent \textbf{习题 2} 试求质量为 m 的质点振动周期对能量的依赖关系, 其中质点所处力场的势能为:
+\textbf{习题 2} 试求质量为 m 的质点振动周期对能量的依赖关系, 其中质点所处力场的势能为:
+
 a. \(U = A \mid x \mid^{n}\).
 
-\noindent \textbf{解：}
+\textbf{解：}
 \begin{equation*}\archiveformula{T = 2 \sqrt{2 m} \int_{0}^{(E / A)^{1 / n}} \frac{\mathrm{d} x}{\sqrt{E - A x^{n}}} = \frac{2 \sqrt{2 m} E^{1 / n - 1 / 2}}{A^{1 / n}} \int_{0}^{1} \frac{\mathrm{d} y}{\sqrt{1 - y^{n}}}.}\end{equation*}
-
 令 \(y^n = u\) ，这个积分式化为用 \(\Gamma\) 函数表示的 B-欧拉积分，
 \begin{equation*}\archiveformula{T = \frac{2 \sqrt{2 \pi m} \Gamma (1 / n)}{n A^{1 / n} \Gamma (1 / n + 1 / 2)} E^{1 / n - 1 / 2}.}\end{equation*}
-
 T 和 E 的关系符合力学相似律\eqref{eq:10.2}和\eqref{eq:10.3}.
 
 \begin{equation*}\archiveformula{\mathrm{b.} U = - U_{0} / \cosh^{2} \alpha x, \quad - U_{0} <   E <   0.}\end{equation*}
 
 答案：
 \begin{equation*}\archiveformula{T = \frac{\pi \sqrt{2 m}}{\alpha \sqrt{| E |}}.}\end{equation*}
+
 c. \(U = U_{0} \tan^{2} \alpha x\).
 
 答案：

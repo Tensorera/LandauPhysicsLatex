@@ -5,7 +5,6 @@
 
 在 \(n\) 维状态空间中, \(n - 1\) 个倍增因子决定了所研究的一条周期轨道附近的轨道在 \(n - 1\) 个不同方向上的性质 (这些方向不同于所研究轨道本身在每一点的切线方向). 设接近 \(\pm 1\) 的倍增因子对应着编号为 \(l\) 的某个方向. 因为其余 \(n - 2\) 个倍增因子的模很小, 所以随着时间的增加, 所有轨道将沿相应的 \(n - 2\) 个方向靠近某二维曲面 (记为 \(\Sigma\) ), 并且方向 \(l\) 和上述切线方向均属于曲面 \(\Sigma\). 可以说, 在极限环附近, 状态空间在 \(t \to \infty\) 时是几乎二维的 (它不可能是严格二维的, 因为轨道可以位于曲面 \(\Sigma\) 的两侧, 并且可以从曲面的一侧到达另一侧). 我们把 \(\Sigma\) 附近的轨道用某曲面 \(\sigma\) 截断. 每一条轨道与 \(\sigma\) 的一个交点 \(x_{j}\) 和该轨道再次返回时的交点 \(x_{j + 1}\) 形成对应关系 \(x_{j + 1} = f(x_{j}; Re)\), 我们称之为庞加莱映射 (或首次回归映射). 它与参数 \(Re\) 有关 (这里的 \(Re\) 为雷诺数\footnote{如果讨论热对流问题 (\hyperref[sec:56]{\S~56})，则该映射与瑞利数有关.}), 该参数值确定接近分岔的程度, 即接近周期流所导致的失稳的程度. 因为所有轨道都紧靠曲面 \(\Sigma\), 所以曲面 \(\sigma\) 与各轨道的交点集合是几乎一维的, 从而可以用一条曲线来近似地逼近它. 于是, 庞加莱映射化为一维变换
 \begin{equation*}\archiveformula{x_{j + 1} = f (x_{j}; R e),}\tag{32.1}\label{eq:32.1}\end{equation*}
-
 并且 \(x\) 是上述曲线上的坐标\footnote{本节中的记号 x 自然与物理空间中的坐标毫无关系！}. 离散变量 \(j\) 起时间的作用, 其单位与运动周期的单位相同.
 
 对于接近分岔的流动, 映射 \eqref{eq:32.1} 给出确定流动特性的另一种方法. 与周期流本身相对应的是变换 \eqref{eq:32.1} 的不动点——在映射中不变的点 \(x_{j} = x_{*}\), 即满足 \(x_{j+1} = x_{j}\) 的点. 导数 \(\mu = \mathrm{d}x_{j+1}/\mathrm{d}x_{j}\) 在点 \(x_{j} = x_{*}\) 的值起倍增因子的作用. 点 \(x_{*}\) 邻域内的点 \(x_{j} = x_{*} + \xi\) 被映射到点 \(x_{j+1} \approx x_{*} + \mu\xi\). 如果 \(|\mu| < 1\), 则不动点是稳定的 (它是映射的吸引子), 因为从点 \(x_{*}\) 的邻域内任何一点开始重复应用 (迭代) 映射, 我们都将渐近地接近点 \(x_{*}\) (按照 \(|\mu|^r\) 的规律, 其中 \(r\) 是迭代次数). 相反, 不动点在 \(|\mu| > 1\) 时不稳定.
@@ -19,23 +18,19 @@
 
 两次迭代变换 \eqref{eq:32.2} (精确到小量 \(x_{j}\) 和 \(Re - Re_{1}\) ), 得到映射
 \begin{equation*}\archiveformula{x_{j + 2} = x_{j} + 2 (R e - R e_{1}) x_{j} - 2 (1 + \beta) \beta x_{j}^{3}.}\tag{32.3}\label{eq:32.3}\end{equation*}
-
 它总有一个不动点 \(x_{*} = 0\) 当 \(Re < Re_{1}\) 时, 该不动点是唯一的和稳定的 (倍增
 
 \phantomsection\label{fig:20}\archiveimage{0.456}{p0147-2609.jpg}\archivecaption{\hyperref[fig:20]{图20}}
 
 因子 \(|\mathrm{d}x_{j + 1} / \mathrm{d}x_j| < 1)\); 对于周期为1(以 \(T_0\) 为单位)的运动, 时间间隔2也是周期. 当 \(Re = Re_{1}\) 时, 倍增因子等于 \(+1\), 而当 \(Re > Re_{1}\) 时, 不动点 \(x_{*} = 0\) 变为不稳定的. 在这个时刻产生一对稳定的不动点
 \begin{equation*}\archiveformula{x_{*}^{(1), (2)} = \pm \left(\frac{R e - R e_{1}}{1 + \beta}\right)^{1 / 2},}\tag{32.4}\label{eq:32.4}\end{equation*}
-
 它们对应稳定的倍周期极限环\footnote{或者, 为简洁起见, 我们称之为 2-极限环. 相应不动点将称为极限环基元.}；变换\eqref{eq:32.3}使这两个点中的每一个点都保持
-
 不变, 而变换 \eqref{eq:32.2} 则把其中的每一个点变换为另一个点. 我们强调, 单位周期极限环在上述分岔中并未消失, 它还是运动方程的解, 只不过是不稳定的.
 
 在接近分岔时, 流动仍然是“几乎周期的”, 其周期为 1: 轨道连续两次在交点 \(x_{*}^{(1)}\) 和 \(x_{*}^{(2)}\) 返回截面, 这两点相距很近. 差值 \(x_{*}^{(1)} - x_{*}^{(2)}\) 可用来度量振幅, 相应的振动周期为 2. 在参数临界值之上, 振幅像 \((Re - Re_1)^{1/2}\) 一样增长, 这类似于定常流失稳后在失稳处所产生的周期流的振幅增长规律 \eqref{eq:26.10}.
 
-倍周期分岔的多次重复开辟了产生湍流的一条可能途径. 在这种方案中, 分岔次数是无穷大, 这些分岔 (随着 \(Re\) 的增加) 依次发生在越来越小的区间上. 临界值序列 \(Re_{1}, Re_{2}, \cdots\) 趋于一个有限的极限, 而在此极限之外, 周期性则完全消失, 在状态空间中出现复杂的无周期吸引子, 它在这个方案中与湍流的产生相伴. 我们看到, 这个方案具有极好的普适性和尺度不变性 (M.J. 费根鲍姆, 1978) ①.
-
-\archivenote{① 按照相应方式重新定义 \(Re\), 即可让 \(Re - Re_1\) 的系数等于 1; 重新定义 \(x_j\), 即可让 \(x_j^2\) 的系数等于 +1 (在 \eqref{eq:32.2} 中已经这样假设).}
+倍周期分岔的多次重复开辟了产生湍流的一条可能途径. 在这种方案中, 分岔次数是无穷大, 这些分岔 (随着 \(Re\) 的增加) 依次发生在越来越小的区间上. 临界值序列 \(Re_{1}, Re_{2}, \cdots\) 趋于一个有限的极限, 而在此极限之外, 周期性则完全消失, 在状态空间中出现复杂的无周期吸引子, 它在这个方案中与湍流的产生相伴. 我们看到, 这个方案具有极好的普适性和尺度不变性 (M.J. 费根鲍姆, 1978) \footnote{按照相应方式重新定义 \(Re\), 即可让 \(Re - Re_1\) 的系数等于 1; 重新定义 \(x_j\), 即可让 \(x_j^2\) 的系数等于 +1 (在 \eqref{eq:32.2} 中已经这样假设).}.
+% 原注已归入引用处。
 
 % Source PDF p. 148
 下面阐述的定量理论具有以下前提条件: 随着 Re 的增加, 分岔依次发生得如此之快, 使得状态空间中诸多轨道所占区域甚至在各分岔之间仍然是几乎二维的, 并且全部分岔序列都可以通过只与一个参数有关的一维庞加莱映射来描述.
@@ -48,27 +43,21 @@
 
 重复变换 \eqref{eq:32.5} 两次, 得到
 \begin{equation*}\archiveformula{x_{j + 2} = 1 - \lambda + 2 \lambda^{2} x_{j}^{2} - \lambda^{3} x_{j}^{4}.}\tag{32.6}\label{eq:32.6}\end{equation*}
-
 \archivenote{① 倍周期分岔序列 (下面用序号 1, 2, … 为其编号) 不一定必须始于周期流的第一次分岔。它原则上也可以始于最初若干次分岔之后，这时已经出现不可公度频率，并且由于在 \hyperref[sec:30]{\S~30} 中研究过的机理，已经发生锁频。}
-
 % Source PDF p. 149
 忽略最后一项, 即 \(x_{j}\) 的四次项, 再应用尺度变换\footnote{在 \(\lambda = 1\) 时不可能进行这个变换 (这时, 映射 \eqref{eq:32.6} 的不动点就是中心极值 \(x_{*} = 0\) ). 然而, \(\lambda\) 的这个值根本不是我们所关注的下一个临界值 \(\Lambda_{2}\).}
 \begin{equation*}\archiveformula{x_{j} \rightarrow \frac{x_{j}}{\alpha_{0}}, \quad \alpha_{0} = \frac{1}{1 - \lambda},}\end{equation*}
 则变换 \eqref{eq:32.6} 化为
 \begin{equation*}\archiveformula{x_{j + 2} = 1 - \lambda_{1} x_{j}^{2},}\end{equation*}
-
 它与 \eqref{eq:32.5} 的区别仅仅在于参数 \(\lambda\) 被替换为
 \begin{equation*}\archiveformula{\lambda_{1} = \varphi (\lambda) \equiv 2 \lambda^{2} (\lambda - 1).}\tag{32.7}\label{eq:32.7}\end{equation*}
-
 重复这个过程, 取尺度因子 \(\alpha_{1}=1/(1-\lambda_{1}),\cdots\), 就得到同样形式的映射序列:
 \begin{equation*}\archiveformula{x_{j + 2^{m}} = 1 - \lambda_{m} x_{j}^{2}, \quad \lambda_{m} = \varphi (\lambda_{m - 1}).}\tag{32.8}\label{eq:32.8}\end{equation*}
-
 映射 \eqref{eq:32.8} 的不动点对应 \(2^{m}\) -极限环\footnote{为了避免误解, 我们强调, 在上述尺度变换之后, 应当在扩大的区间 \(|x| \leqslant |\alpha_0 \alpha_1 \cdots \alpha_{m-1}|\) 上 (而不是像 \eqref{eq:32.5}, \eqref{eq:32.6} 那样在区间 \(|x| \leqslant 1\) 上) 确定映射 \eqref{eq:32.8}. 不过, 根据所作近似, 表达式 \eqref{eq:32.8} 其实只能描述映射函数中心极值点附近的区域.}. 因为所有这些映射都具有与 \eqref{eq:32.5} 相同的形式, 所以立即可以断定, \(2^{m}\) -极限环 \((m = 1, 2, 3, \cdots)\) 在 \(\lambda_{m} = \Lambda_{1} = 3/4\) 时不稳定. 初始参数 \(\lambda\) 的相应临界值 \(\Lambda_{m}\) 得自链式方程
 
 \phantomsection\label{fig:21}\archiveimage{0.403}{p0149-2647.jpg}\archivecaption{\hyperref[fig:21]{图21}}
 
 \begin{equation*}\archiveformula{\begin{array}{c} \Lambda_{1} = \varphi (\Lambda_{2}), \quad \Lambda_{2} = \varphi (\Lambda_{3}), \quad \dots , \\ \Lambda_{m - 1} = \varphi (\Lambda_{m}), \end{array}}\end{equation*}
-
 解的结构如\hyperref[fig:21]{图21}所示. 显然, 当 \(m \to \infty\) 时, 该数列趋于有限的极限 \(\Lambda_{\infty}\), 即方程 \(\Lambda_{\infty} = \varphi(\Lambda_{\infty})\) 的根 \(\Lambda_{\infty} = (1 + \sqrt{3})/2 = 1.37\). 尺度因子也趋于有限的极限: \(\alpha_{m} \to \alpha\), 其中 \(\alpha = 1/(1 - \Lambda_{\infty}) = -2.8\).
 
 当 \(m\) 很大时, 容易求出 \(\Lambda_{m}\) 接近 \(\Lambda_{\infty}\) 的规律. 如果 \(\Lambda_{\infty} - \Lambda_{m}\) 很小, 则从方程 \(\Lambda_{m} = \varphi(\Lambda_{m+1})\) 求出
@@ -89,22 +78,17 @@
 
 考虑由函数 \(f(x)\) (函数 \(f(x; \lambda)\), 其中 \(\lambda\) 已经选定, 见下) 和归一化条件 \(f(0) = 1\) 所给出的映射. 两次应用该映射, 得到函数 \(f(f(x))\). 同时改变该函数本身和变量 \(x\) 的尺度为原来的 \(\alpha_0 = 1 / f(1)\) 倍, 这样就得到新函数
 \begin{equation*}\archiveformula{f_{1} (x) = \alpha_{0} f \left(f \left(\frac{x}{\alpha_{0}}\right)\right),}\end{equation*}
-
 \archivenote{① \(\Lambda_{\infty}\) 的值具有某些附带条件, 因为它与初始映射 \(f(x; \lambda)\) 中引入参数的方法有关 (而 \(\delta\) 和 \(\alpha\) 的值与此毫无关系).}
-
 % Source PDF p. 151
 它也满足 \(f_{1}(0) = 1\) 。重复这种做法，我们得到一个函数序列，其递推关系为\footnote{我们指出, 这种做法明显类似于前面推导 \eqref{eq:32.8} 时的做法.}
 \begin{equation*}\archiveformula{f_{m + 1} (x) = \alpha_{m} f_{m} \left(f_{m} \left(\frac{x}{\alpha_{m}}\right)\right) \equiv \widehat {T} f_{m}, \quad \alpha_{m} = \frac{1}{f_{m} (1)}.}\tag{32.12}\label{eq:32.12}\end{equation*}
-
 如果该序列在 \(m \to \infty\) 时趋于某确定的极限函数 \(f_{\infty}(x) \equiv g(x)\), 则该函数应当是在 \eqref{eq:32.12} 中定义的算子 \(\widehat{T}\) 的“不动函数”, 即应当满足函数方程\footnote{方程 \eqref{eq:32.13} 称为茨维塔诺维奇-费根鲍姆方程. ——译者}
 \begin{equation*}\archiveformula{g (x) = \widehat {T} g \equiv \alpha g \left(g \left(\frac{x}{\alpha}\right)\right), \quad \alpha = \frac{1}{g (1)}, \quad g (0) = 1.}\tag{32.13}\label{eq:32.13}\end{equation*}
-
 根据关于容许函数 \(f(x)\) 的性质的上述假设, 函数 \(g(x)\) 应是光滑的, 并且在点 \(x = 0\) 具有二次极值. 关于函数 \(f(x)\) 的具体形式, 在方程 \eqref{eq:32.13} 以及对它的解提出的各种条件中都没有留下任何其他信息. 我们强调, 经过上述尺度变换 \((|\alpha_{m}| > 1)\), 对自变量 \(x\) 从 \(-\infty\) 到 \(+\infty\) 的全部值都可以求出方程的解 (而不是仅在区间 \(-1 \leqslant x \leqslant 1\) 上才有解). 函数 \(g(x)\) 自然是 \(x\) 的偶函数; 它理应如此, 因为容许函数 \(f(x)\) 包括偶函数, 而偶映射经过任何次迭代必定还是偶映射.
 
 对于方程 \eqref{eq:32.13}, 这样的解确实存在, 并且是唯一的 (尽管不能用解析形式构造出来); 它是一个无界函数, 具有无穷多个极值; 常数 \(\alpha\) 可与函数 \(g(x)\) 本身一同求出. 实际上只要在区间 \([-1, 1]\) 上构造出该函数即可, 然后可以通过对算子 \(\widehat{T}\) 的迭代把它延拓到该区间之外. 我们注意到, 在对 \eqref{eq:32.12} 中的 \(\widehat{T}\) 进行迭代时, 函数 \(f_{m+1}(x)\) 在区间 \([-1, 1]\) 上的值可以通过函数 \(f_m(x)\) 在该区间更小部分上的值求出, 并且每一步迭代都使这部分区间缩小至 \(1/|\alpha_m| \approx 1/|\alpha|\) 倍. 这意味着, 为了在区间 \([-1, 1]\) 上 (从而进一步在全部 \(x\) 轴上) 确定函数 \(g(x)\), 初始函数在其极大值附近越来越小的部分在多次迭代的极限下至关重要; 这就是上述普适性的根源\footnote{根据计算机模拟, 我们相信方程 \eqref{eq:32.13} 的唯一解存在. 可以 (在区间 \([-1, 1]\) 上) 寻求形如 \(x^2\) 的高次多项式的解; 如果想通过对 \(\widehat{T}\) 的迭代把函数延拓到越大范围的 \(x\) 值 (在上述区间之外), 就应当要求越高的模拟精度. 函数 \(g(x)\) 在区间 \([-1, 1]\) 上有一个极大值, 在极大值附近 \(g(x) = 1 - 1.528x^2\) (如果认为极值是极大值; 因为方程 \eqref{eq:32.13} 在 \(g\) 改变符号后保持不变, 所以这个选择是有附带条件的).}.
 
 无穷多次周期加倍导致无周期吸引子的产生, 其结构可由函数 \(g(x)\) 确定. 但是, 这是在函数 \(f(x; \lambda)\) 具有完全确定参数值 \(\lambda = \Lambda_{\infty}\) 的条件下进行的, 所以通过变换 \eqref{eq:32.12} 的多次迭代从 \(f(x; \lambda)\) 得到的函数显然仅对这个孤立的 \(\lambda\) 值才真正收敛到 \(g(x)\). 由此同样可知, 如果参数 \(\lambda\) 的值略微偏离 \(\Lambda_{\infty}\), 使算子 \(\widehat{T}\) 的不动函数发生微小变化, 则该不动函数对这种微小变化是不稳定的. 对这种不稳定性进行研究, 就能够确定普适常数 \(\delta\), 而这仍然与函数 \(f(x)\) 的具体形
-
 % Source PDF p. 152
 式没有任何关系\footnote{见原始文献：Feigenbaum M. J. J. Stat. Phys. 1978, 19: 25; 1979, 21: 669.}.
 
@@ -114,10 +98,8 @@
 
 我们把 \(2^{m+1}\) -极限环的全部基元按照它们被环绕的先后顺序排列，并把它们记为 \(x_{m+1}(t)\) ，其中时间 t（以基本周期 \(T_{0}\) 为单位）取整数值，即 \(t/T_{0}=1,2,\cdots,2^{m+1}\) 。这些基元是因为 \(2^{m}\) -极限环的各个基元都发生分裂而成对出现的，并且每一对基元之间的距离由差值
 \begin{equation*}\archiveformula{\xi_{m + 1} (t) = x_{m + 1} (t) - x_{m + 1} (t + T_{m})}\tag{32.14}\label{eq:32.14}\end{equation*}
-
 给出, 其中 \(T_{m} = 2^{m} T_{0} = T_{m+1} / 2\) 是 \(2^{m}\) -极限环的周期, 即 \(2^{m+1}\) -极限环的半周期. 引入函数 \(\sigma_{m}(t)\), 即从一个极限环转变为下一个极限环时确定距离 \eqref{eq:32.14} 的尺度因子\footnote{因为这两个极限环分别对应参数 \(\lambda\) 值的不同区间 \((\Lambda_{m-1}, \Lambda_m)\) 和 \((\Lambda_m, \Lambda_{m+1})\) ，并且量\eqref{eq:32.14}在这些区间上有显著变化，所以需要更准确地表述它们在定义\eqref{eq:32.15}中的含义。我们将把它们理解为在参数值 \(\lambda\) 使极限环“超稳定”（见135页的脚注）时的取值。在每一个极限环的存在域中都各有一个这样的取值。}:
 \begin{equation*}\archiveformula{\frac{\xi_{m + 1} (t)}{\xi_{m} (t)} = \sigma_{m} (t).}\tag{32.15}\label{eq:32.15}\end{equation*}
-
 显然，
 \begin{equation*}\archiveformula{\xi_{m + 1} (t + T_{m}) = - \xi_{m + 1} (t),}\tag{32.16}\label{eq:32.16}\end{equation*}
 % Source PDF p. 153
@@ -133,22 +115,17 @@
 \begin{equation*}\archiveformula{x_{m + 1} (t) = \frac{1}{2} [ \xi_{m + 1} (t) + \eta_{m + 1} (t) ],}\end{equation*}
 其中 \(\xi_{m + 1}\) 是两项之差\eqref{eq:32.14}，而
 \begin{equation*}\archiveformula{\eta_{m + 1} (t) = x_{m + 1} (t) + x_{m + 1} (t + T_{m}).}\end{equation*}
-
 \(\eta_{m+1}(t)\) 的谱展开式只包含频率 \(k\omega_{m}\). 分频的傅里叶分量
 \begin{equation*}\archiveformula{\frac{1}{T_{m + 1}} \int_{0}^{T_{m + 1}} \eta_{m + 1} (t) \mathrm{e}^{\mathrm{i} \pi l t / T_{m}} \mathrm{d} t = \frac{1}{2 T_{m + 1}} \int_{0}^{T_{m}} [ \eta_{m + 1} (t) - \eta_{m + 1} (t + T_{m}) ] \mathrm{e}^{\mathrm{i} \pi l t / T_{m}} \mathrm{d} t}\end{equation*}
-
 等于零, 因为等式 \(\eta_{m+1}(t + T_m) = \eta_{m+1}(t)\) 成立. 另一方面, 在一阶近似下, 量 \(\eta_m(t)\) 在分岔中保持不变: \(\eta_{m+1}(t) \approx \eta_m(t)\). 这意味着, 频率为 \(k\omega_m\) 的振动, 其强度也保持不变.
 
 与此不同的是, 量 \(\xi_{m+1}(t)\) 的谱展开式只包含分频 \(l\omega_m/2\), 它们是第 \(m+1\) 次周期加倍时出现的新频率. 这些谱分量的总强度由以下积分给出:
 \begin{equation*}\archiveformula{I_{m + 1} = \frac{1}{T_{m + 1}} \int_{0}^{T_{m + 1}} \xi_{m + 1}^{2} (t) \mathrm{d} t.}\tag{32.19}\label{eq:32.19}\end{equation*}
-
 用 \(\xi_{m}(t)\) 表示 \(\xi_{m + 1}(t)\), 则有
 \begin{equation*}\archiveformula{I_{m + 1} = \frac{2}{2 T_{m}} \int_{0}^{T_{m}} \sigma_{m}^{2} (t) \xi_{m}^{2} (t) \mathrm{d} t.}\end{equation*}
-
 % Source PDF p. 154
 根据 \eqref{eq:32.16}—\eqref{eq:32.18}, 我们有
 \begin{equation*}\archiveformula{I_{m + 1} = \frac{1}{2} \left(\frac{1}{\alpha^{2}} + \frac{1}{\alpha^{4}}\right) \frac{1}{T_{m}} \int_{0}^{T_{m}} \xi_{m}^{2} (t) \mathrm{d} t = \frac{1}{2} \left(\frac{1}{\alpha^{2}} + \frac{1}{\alpha^{4}}\right) I_{m},}\end{equation*}
-
 最终得到
 \begin{equation*}\archiveformula{\frac{I_{m}}{I_{m + 1}} = 10. 8.}\tag{32.20}\label{eq:32.20}\end{equation*}
 
@@ -160,8 +137,7 @@
 
 当 \(\lambda > \Lambda_{\infty}\) 时, 吸引子成为奇怪吸引子——有吸引作用的不稳定轨道集合. 在区间 \([-1, 1]\) 上, 属于吸引子的点充满诸多线段, 其总长度不为零. 这些线段是一条环绕多周并自我封闭的连续二维带子在横截曲面 \(\sigma\) 上的痕迹. 因此, 我们再次注意一维模型的近似性. 其实, 这条带子具有很小的但有限的厚度, 所以其横截面是有限宽度的窄条. 奇怪吸引子沿该宽度方向具有分层的康托尔结构, 如上一节所述\footnote{吸引子在这个方向上的维数远小于 1. 不过, 它不是普适的, 依赖于映射的具体形式.}. 由于下文并不关心这种结构, 我们仍然在一维庞加莱映射的范围内进行研究.
 
-当 \(\lambda\) 大于 \(A_{\infty}\) 并继续增加时, 奇怪吸引子性质的变化具有以下一般特点. 对于给定的值 \(\lambda > A_{\infty}\), 吸引子充满区间 \([-1, 1]\) 上的诸多线段, 这些线段之间的区域是吸引子的吸引域, 而具有某周期 \(2^{m}\) 或更小周期的不稳定极限环的基元就位于该吸引域中. 当 \(\lambda\) 增加时, 奇怪吸引子中的各条轨道更快地发散, 吸引子依次吸收周期为 \(2^{m}, 2^{m+1}, \cdots\) 的极限环并不断“膨胀”。这时，包含吸引子的那些线段的数目变小，但其总长度增加。换言之，上述二维带子的环绕周数在每一步都减半，而其宽度增加。这样一来，吸引子仿佛被逐级简化。不稳定的 \(2^{m}\) -极限环被吸引子吸收的过程称为倍周期逆分岔。\hyperref[fig:22]{图22}展示了这种逆分岔过程的最后两步。在\hyperref[fig:22]{图22}(a)中，带子环绕四周，而逆分岔把它变为环绕两周的带子(\hyperref[fig:22]{图22}(b))；最终，最后一次逆分岔把它变为只环绕一周就立刻扭转并自我封闭的带子(\hyperref[fig:22]{图22}(c))。
-
+当 \(\lambda\) 大于 \(\Lambda_{\infty}\) 并继续增加时, 奇怪吸引子性质的变化具有以下一般特点. 对于给定的值 \(\lambda > \Lambda_{\infty}\), 吸引子充满区间 \([-1, 1]\) 上的诸多线段, 这些线段之间的区域是吸引子的吸引域, 而具有某周期 \(2^{m}\) 或更小周期的不稳定极限环的基元就位于该吸引域中. 当 \(\lambda\) 增加时, 奇怪吸引子中的各条轨道更快地发散, 吸引子依次吸收周期为 \(2^{m}, 2^{m+1}, \cdots\) 的极限环并不断“膨胀”。这时，包含吸引子的那些线段的数目变小，但其总长度增加。换言之，上述二维带子的环绕周数在每一步都减半，而其宽度增加。这样一来，吸引子仿佛被逐级简化。不稳定的 \(2^{m}\) -极限环被吸引子吸收的过程称为倍周期逆分岔。\hyperref[fig:22]{图22}展示了这种逆分岔过程的最后两步。在\hyperref[fig:22]{图22}(a)中，带子环绕四周，而逆分岔把它变为环绕两周的带子(\hyperref[fig:22]{图22}(b))；最终，最后一次逆分岔把它变为只环绕一周就立刻扭转并自我封闭的带子(\hyperref[fig:22]{图22}(c))。
 \archivenote{② 见: Grassberger P. J. Stat. Phys. 1981, 26: 173.}
 
 % Source PDF p. 155
@@ -169,7 +145,7 @@
 
 \archiveimage{0.215}{p0155-2760.jpg}
 
-\phantomsection\label{fig:22}\archiveimage{0.224}{p0155-2761.jpg}\archivecaption{\hyperref[fig:22]{图22}}
+\phantomsection\label{fig:22}\archiveimage{0.224}{p0155-2761.jpg}\archivecaption{\hyperref[fig:22]{图22}}\vspace{-2pt}
 
 我们用 \(\overline{\Lambda}_{m+1}\) 表示倍周期逆分岔序列所对应的参数值 \(\lambda\), 并按 \(\overline{\Lambda}_m > \overline{\Lambda}_{m+1}\) 的顺序排列. 我们来证明, 这些参数值组成等比数列, 并且普适指数 \(\delta\) 与相应正分岔序列情况下的值相同.
 
@@ -181,16 +157,14 @@
 \begin{equation*}\archiveformula{\overline{{{\Lambda}}}_{m + 1} - \Lambda_{\infty} = \frac{1}{\delta} (\overline{{{\Lambda}}}_{m} - \Lambda_{\infty}).}\tag{32.21}\label{eq:32.21}\end{equation*}
 
 % Source PDF p. 156
-当 \(\lambda > A_{\infty}\) 时, 奇怪吸引子性质的变化伴随着强度频谱的相应变化. 流动混沌化的表现是, 在频谱中出现“噪声”, 其强度与吸引子宽度共同增加. 在这样的噪声背景下存在一些离散的峰值, 它们对应不稳定极限环的基本频率及其谐频和分谐频. 当逆分岔依次发生时, 相应的分谐频则依次消失, 其顺序正好与它们当初在正分岔序列中出现的顺序相反. 这些频率是由不稳定极限环引起的, 频谱峰值区域变宽就是这种不稳定性的表现.
+当 \(\lambda > \Lambda_{\infty}\) 时, 奇怪吸引子性质的变化伴随着强度频谱的相应变化. 流动混沌化的表现是, 在频谱中出现“噪声”, 其强度与吸引子宽度共同增加. 在这样的噪声背景下存在一些离散的峰值, 它们对应不稳定极限环的基本频率及其谐频和分谐频. 当逆分岔依次发生时, 相应的分谐频则依次消失, 其顺序正好与它们当初在正分岔序列中出现的顺序相反. 这些频率是由不稳定极限环引起的, 频谱峰值区域变宽就是这种不稳定性的表现.
 
 通过间歇向湍流转变. 最后, 我们来研究倍增因子穿过值 \(\mu = +1\) 的情况下周期流的破坏.
 
 这种类型的分岔 (在一维庞加莱映射的范围内) 可由函数 \(x_{j+1} = f(x_j; Re)\) 来描述, 它在参数 (雷诺数) 取确定值 \(Re = Re_{\mathrm{cr}}\) 时与直线 \(x_{j+1} = x_j\) 相切. 取切点为 \(x_j = 0\), 我们在它附近把映射函数展开为以下形式\footnote{用适当方式定义 \(Re\) 和 \(x_{j}\), 就可以让 \(Re - Re_{\mathrm{cr}}\) 的系数和 \(x_{j}^{2}\) 的 (正) 系数等于 1, 就像在 \eqref{eq:32.22} 中所假设的那样.}:
 \begin{equation*}\archiveformula{x_{j + 1} = \left(R e - R e_{\mathrm{cr}}\right) + x_{j} + x_{j}^{2}.}\tag{32.22}\label{eq:32.22}\end{equation*}
-
 当 \(Re < Re_{\mathrm{cr}}\) 时(\hyperref[fig:23]{图23})存在两个不动点
 \begin{equation*}\archiveformula{x_{*}^{(1), (2)} = \mp (R e_{\mathrm{cr}} - R e)^{1 / 2}.}\end{equation*}
-
 一个不动点 \((x_{*}^{(1)})\) 对应稳定周期流, 另一个不动点 \((x_{*}^{(2)})\) 对应不稳定周期流. 当 \(Re = Re_{\mathrm{cr}}\) 时, 倍增因子在这两个点都等于 \(+1\), 两种周期流连接在一起, 它们在 \(Re > Re_{\mathrm{cr}}\) 时消失 (不动点进入复数域).
 
 当雷诺数稍微超过临界值时, 曲线 \eqref{eq:32.22} 与直线 \(x_{j+1} = x_j\) 之间的距离很小 (在 \(x_j = 0\) 附近的区域内). 因此, 在 \(x\) 值的这部分区间上, 映射 \eqref{eq:32.22} 的每一次迭代仅仅导致轨道痕迹的微小移动, 从而需要多次迭代才能让它通过全部区间. 换言之, 在相对较大的时间间隔内, 状态空间中的轨道是规则的和几乎周期的. 在物理空间中与这样的轨道相对应的是规则的流动 (层流). 这样就又出现了一种在原则上可能的湍流产生方案 (P. 马纳维尔, Y. 波莫, 1980).
@@ -202,13 +176,10 @@
 % Source PDF p. 157
 尽管我们还无法对湍流状态的持续时间作出任何一般结论, 但容易给出层流状态的持续时间对雷诺数与临界雷诺数之差的依赖关系. 为此, 我们把差分方程 \eqref{eq:32.22} 写为微分方程的形式. 考虑到 \(x_{j}\) 经过一次映射后变化很小, 我们把差值 \(x_{j+1} - x_{j}\) 替换为对某个连续变量 \(t\) 的导数 \(\mathrm{d}x / \mathrm{d}t\):
 \begin{equation*}\archiveformula{\frac{\mathrm{d} x}{\mathrm{d} t} = (R e - R e_{\mathrm{cr}}) + x^{2}.}\tag{32.23}\label{eq:32.23}\end{equation*}
-
 设一条线段的端点 \(x_{1}\) 和 \(x_{2}\) 到点 \(x = 0\) 的距离远大于 \((Re - Re_{\mathrm{cr}})^{1 / 2}\) 并分别位于该点的两侧，但它们仍然属于能够应用展开式(32.22）的区域.我们来计算通过该线段所需的时间 \(\tau\).我们有
 \begin{equation*}\archiveformula{\tau = (R e - R e_{\mathrm{cr}})^{- 1 / 2} \arctan \left[ x (R e - R e_{\mathrm{cr}})^{- 1 / 2} \right] \big |_{x_{1}}^{x_{2}},}\end{equation*}
-
 从而
 \begin{equation*}\archiveformula{\tau \sim (R e - R e_{\mathrm{cr}})^{- 1 / 2},}\tag{32.24}\label{eq:32.24}\end{equation*}
-
 这给出待求的依赖关系. 层流状态的持续时间随雷诺数与临界值之差的增加而降低.
 
 在这个方案中, 无论是关于上述流动如何开始的问题, 还是关于由此产生的湍流有何本质的问题, 都是未解决的.

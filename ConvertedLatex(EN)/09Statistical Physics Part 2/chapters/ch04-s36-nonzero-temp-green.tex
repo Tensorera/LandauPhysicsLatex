@@ -1,29 +1,25 @@
 \setcounter{section}{35}\section{Green’s functions at non-zero temperatures}\label{sec:36}
 
 % Source PDF p. 151
-THE definition of the Green's function of a macroscopic system at non-zero temperatures differs from that at zero temperature only in that the averaging with respect to the ground state of a closed system is replaced by an averaging over the Gibbs distribution: the symbol \(\langle \ldots \rangle\) now denotes
+THE definition of the Green's function of a macroscopic system at non-zero temperatures\footnote{In \hyperref[sec:36]{\S~36}–38, the units used are such that \(\hbar=1\).} differs from that at zero temperature only in that the averaging with respect to the ground state of a closed system is replaced by an averaging over the Gibbs distribution: the symbol \(\langle \ldots \rangle\) now denotes
 \begin{equation*}\archiveformula{\langle \dots \rangle = \sum_{n} w_{n} \langle n | \dots | n \rangle , \quad w_{n} = \exp \left(\frac{\Omega - E_{n}^{\prime}}{T}\right),}\tag{36.1}\label{eq:36.1}\end{equation*}
 where the summation is over all states of the system (distinguished both by the energy \(E_{n}\) and by the particle number \(N_{n}\) ), \(E_{n}' = E_{n} - \mu N_{n}\), and \(\langle n| \ldots |n\rangle\) is the diagonal matrix element with respect to the \(n\) th state. The mean values thus defined are functions of the thermodynamic variables \(T, \mu\) and \(V\).
 
-In the study of the analytical properties of Green's functions at non-zero temperatures (L. D. Landau 1958) it is convenient to use what are called retarded and advanced Green's functions, whose analytical properties are simpler. We shall take the particular case of Fermi systems.
+In the study of the analytical properties of Green's functions at non-zero temperatures (L. D. Landau 1958) it is convenient to use what are called retarded and advanced Green's functions,\footnote{These functions are customarily denoted by indices R and A respectively.} whose analytical properties are simpler. We shall take the particular case of Fermi systems.
 
 The retarded Green's function is defined by
 \begin{equation*}\archiveformula{i G_{\alpha \beta}^{R} (X_{1}, X_{2}) = \left\{ \begin{array}{c c} \langle \hat{\Psi}_{\alpha} (X_{1}) \hat{\Psi}_{\beta}^{+} (X_{2}) + \hat{\Psi}_{\beta}^{+} (X_{2}) \hat{\Psi}_{\alpha} (X_{1}) \rangle , & t_{1} > t_{2}, \\ 0, & t_{1} <   t_{2}. \end{array} \right\}}\tag{36.2}\label{eq:36.2}\end{equation*}
-
-For a microscopically homogeneous non-ferromagnetic system, in the absence of an external field, this function (like the ordinary \(G_{\alpha\beta}\) ) reduces to a scalar function depending only on the difference \(X = \dot{X}_{1} - X_{2}\):
+For a microscopically homogeneous non-ferromagnetic system, in the absence of an external field, this function (like the ordinary \(G_{\alpha\beta}\) ) reduces to a scalar function depending only on the difference \(X = X_{1} - X_{2}\):
 \begin{equation*}\archiveformula{G_{\alpha \beta}^{R} (X_{1}, X_{2}) = \delta_{\alpha \beta} G^{R} (X), \quad G^{R} = \frac{1}{2} G_{\alpha \alpha}^{R}.}\tag{36.3}\label{eq:36.3}\end{equation*}
 
 The change to the momentum representation is made in the usual way. But, since \(G^{R}(t,\mathbf{r})=0\) for t<0, in the definition
-\begin{equation*}\archiveformula{G^{R} (\omega , \mathbf{p}) = \int_{0}^{\infty} \int_{0}^{\infty} e^{i (\omega t - \mathbf{p}, \mathbf{r})} G^{R} (t, \mathbf{r}) d t d^{3} x}\tag{36.4}\label{eq:36.4}\end{equation*}
-
-\archivenote{† In §\hyperref[sec:36]{\S~36}–38, the units used are such that h = 1.}
-
-\archivenote{\(\ddagger\) These functions are customarily denoted by indices R and A respectively.}
-
+\begin{equation*}\archiveformula{G^{R} (\omega , \mathbf{p}) = \int_{\mathbb R^3}\int_{0}^{\infty} e^{i (\omega t - \mathbf{p}\cdot\mathbf{r})} G^{R} (t, \mathbf{r}) d t d^{3} x}\tag{36.4}\label{eq:36.4}\end{equation*}
+% Note attached at its original reference.
+% Note attached at its original reference.
 % Source PDF p. 152
 the integration with respect to \(t\) is actually taken only from 0 to \(\infty\). The displacement of the variable \(\omega\) into the upper half-plane simply improves the convergence of such an integral. Hence the integral \eqref{eq:36.4} defines an analytic function without singularities in the upper half-plane of \(\omega\). In the lower half-plane, where the function \(G^R\) is defined by analytical continuation, it has poles (see below).
 
-We can obtain for \(G^{R}\) an expansion similar to \eqref{eq:8.7} for G at T = 0. Expanding the matrix element \(\langle n | \ldots, n \rangle\) of the product of \(\psi\) operators by the matrix multiplication rule and expressing the matrix elements in the form \eqref{eq:8.4}, we have
+We can obtain for \(G^{R}\) an expansion similar to \eqref{eq:8.7} for G at T = 0. Expanding the matrix element \(\langle n | \ldots | n \rangle\) of the product of \(\psi\) operators by the matrix multiplication rule and expressing the matrix elements in the form \eqref{eq:8.4}, we have
 \begin{equation*}\archiveformula{\begin{array}{r l} i G^{R} (t, \mathbf{r}) & = \frac{1}{2} \sum_{n, m} w_{n} \bigl \{e^{- i (\omega_{m n} t - \mathbf{k}_{m n} \cdot \mathbf{r})} \langle n | \hat{\psi}_{\alpha} (0) | m \rangle \langle m | \hat{\psi}_{\alpha}^{+} (0) | n \rangle \\ & \quad + e^{i (\omega_{m n} t - \mathbf{k}_{m n} \cdot \mathbf{r})} \langle n | \hat{\psi}_{\alpha}^{+} (0) | m \rangle \langle m | \hat{\psi}_{\alpha} (0) | n \rangle \bigr \}, \end{array}}\end{equation*}
 where \(\omega_{mn}=E_{m}^{\prime}-E_{n}^{\prime}\), \(k_{mn}=P_{m}-P_{n}\). The summation over n and m has slightly different meanings for the two terms in the braces: in the first term, the numbers of particles in the states n and m are related by \(N_{m}=N_{n}+1\), and in the second term by \(N_{m}=N_{n}-1\). In order to eliminate this difference, we interchange the suffixes m and n in the second sum. Noting also that
 \begin{equation*}\archiveformula{\langle n \mid \hat{\psi}_{\alpha} (0) \mid m \rangle \langle m \mid \hat{\psi}_{\alpha}^{+} (0) \mid n \rangle = | \langle n \mid \hat{\psi}_{\alpha} (0) \mid m \rangle |^{2} \equiv A_{m n},}\end{equation*}
@@ -32,73 +28,59 @@ we can write the whole expression as
 
 Lastly, in calculating the integral \eqref{eq:36.4} we replace \(\omega\) (as in \hyperref[sec:8]{\S~8}) by \(\omega + i0\), obtaining finally
 \begin{equation*}\archiveformula{G^{R} (\omega , \mathbf{p}) = \frac{1}{2} (2 \pi)^{3} \sum_{m, n} w_{n} \frac{A_{m n} \delta(\mathbf{p} - \mathbf{k}_{m n})}{\omega - \omega_{m n} + i 0} (1 + e^{- \omega_{m n} / T}).}\tag{36.6}\label{eq:36.6}\end{equation*}
-
 It should be noted that all the poles of this expression lie (in accordance with the above analysis) below the real axis, in the lower half-plane of \(\omega\).
 
-The latter property is sufficient to establish a certain relation between the real and imaginary parts of the function, called the Kramers–Kronig relation or the dispersion relation:
+The latter property is sufficient to establish a certain relation between the real and imaginary parts of the function, called the Kramers–Kronig relation or the dispersion relation:\footnote{Compare the analogous discussion for the function \(\alpha(\omega)\) in Part 1, §123. The correspondence of the analytical properties of the functions \(G^{R}\) and \(\alpha\) is, of course, not due to chance. From Part 1, (126.8), \(\alpha\) is expressed similarly in terms of a certain operator commutator.}
 \begin{equation*}\archiveformula{\operatorname{re} G^{R} (\omega , \mathbf{p}) = \frac{1}{\pi} \mathrm{P} \int_{- \infty}^{\infty} \frac{\operatorname{im} G^{R} (u , \mathbf{p})}{u - \omega} d u;}\tag{36.7}\label{eq:36.7}\end{equation*}
 compare the similar relation for \(\alpha(\omega)\) in Part 1, §123. The validity of this can also be verified directly, by separating the real and imaginary parts in \eqref{eq:36.6}
-
-\archivenote{† Compare the analogous discussion for the function \(\alpha(\omega)\) in Part 1, §123. The correspondence of the analytical properties of the functions \(G^{R}\) and \(\alpha\) is, of course, not due to chance. From Part 1, (126.8), \(\alpha\) is expressed similarly in terms of a certain operator commutator.}
-
+% Note attached at its original reference.
 % Source PDF p. 153
 through the use of \eqref{eq:8.11}. It may also be noted that the latter formula allows \eqref{eq:36.7} to be rewritten as
 \begin{equation*}\archiveformula{G^{R} (\omega , \mathbf{p}) = \frac{1}{\pi} \int_{- \infty}^{\infty} \frac{\varrho (u , \mathbf{p})}{u - \omega - i 0} d u,}\tag{36.8}\label{eq:36.8}\end{equation*}
 where
 \begin{equation*}\archiveformula{\varrho (u, \mathbf{p}) = - 4 \pi^{4} \sum_{m, n} w_{n} A_{m n} \delta(u - \omega_{m n}) \delta(\mathbf{p} - \mathbf{k}_{m n}) (1 + e^{- \omega_{m n} / T}).}\end{equation*}
-
 For real \(\omega, \varrho = \operatorname{im} G^{R}\).
 
 The representation \eqref{eq:36.8} acquires a deeper significance if we take the “macroscopic limit” \(V \to \infty\) (for a given ratio N/V). In this limit, the poles \(\omega_{mn}\) coalesce, and \(\varrho(u)\) becomes non-zero for all u, and is not just a sum of delta functions at discrete points. Then formula \eqref{eq:36.8} determines \(G^{R}(\omega)\) directly in the upper half-plane of \(\omega\) and on the real axis. To determine \(G^{R}(\omega)\) in the lower half-plane of \(\omega\), it is necessary to make an analytical continuation of the integral, and this requires the contour of integration to be deformed in such a way that it always passes below the point \(u = \omega\). Here \(G^{R}(\omega)\) may have singularities in the lower half-plane (at a finite distance from the real axis), and the contour of integration is then “pinched” between the pole \(u = \omega\) and the singularity of the numerator.
 
 The advanced Green's function is defined similarly by
 \begin{equation*}\archiveformula{i G_{\alpha \beta}^{A} (X_{1}, X_{2}) = \left\{ \begin{array}{c c} 0, & t_{1} > t_{2}, \\ - \langle \hat{\Psi}_{\alpha} (X_{1}) \hat{\Psi}_{\beta}^{+} (X_{2}) + \hat{\Psi}_{\beta}^{+} (X_{2}) \hat{\Psi}_{\alpha} (X_{1}) \rangle , & t_{1} <   t_{2}. \end{array} \right\}}\tag{36.9}\label{eq:36.9}\end{equation*}
-
 The function \(G^{A}(\omega, \mathbf{p})\) in the momentum representation is an analytical function of the variable \(\omega\), without singularities in the lower half-plane. Its expansion differs from \eqref{eq:36.6} by a change of sign of \(i0\) in the denominators. This means that on the real axis \(G^{A}(\omega) = G^{R*}(\omega)\), and throughout the \(\omega\) -plane
 \begin{equation*}\archiveformula{G^{A} (\omega^{*}) = G^{R *} (\omega).}\tag{36.10}\label{eq:36.10}\end{equation*}
-
 As \(\omega \to \infty\), \(G^{R}\) and \(G^{A}\) tend to zero in the same way as \(G\):
 \begin{equation*}\archiveformula{G^{R}, G^{A} \rightarrow 1 / \omega \quad \text{ as } \quad | \omega | \rightarrow \infty .}\tag{36.11}\label{eq:36.11}\end{equation*}
-
 The coefficient unity in this asymptotic expression is determined (see the derivation of \eqref{eq:8.15}) by the discontinuity of the function at \(t_{2} = t_{1}\), which is independent of temperature and is the same for all three functions \(G^{R}, G^{A}, G\), as is clear from their definitions.
 
 To establish the relation between the functions \(G^R\) and \(G^A\) thus defined and the ordinary Green's function
 \begin{equation*}\archiveformula{i G_{\alpha \beta} (X_{1}, X_{2}) = \langle \mathrm{T} \hat{\Psi}_{\alpha} (X_{1}) \hat{\Psi}_{\beta}^{+} (X_{2}) \rangle ,}\tag{36.12}\label{eq:36.12}\end{equation*}
 % Source PDF p. 154
 we obtain for the latter an expansion analogous to \eqref{eq:36.5}. Calculations exactly similar to those above give the result\footnote{In changing to the momentum representation, the integral with respect to t is divided into two parts, from \(-\infty\) to 0 and from 0 to \(\infty\); in one of these, the summation suffixes m and n are interchanged.}
-\begin{equation*}\archiveformula{\begin{array}{l} G (\omega , \mathbf{p}) = - \frac{1}{2} (2 \pi)^{3} \sum_{m, n} w_{n} A_{m n} \delta(\mathbf{p} - \mathbf{k}_{m n}) \times \\ \qquad \qquad \qquad \times \left\{\frac{1}{\omega_{m n} - \omega} (1 + e^{- \omega_{m n} / T}) + i \pi \delta(\omega - \omega_{m n}) (1 - e^{- \omega_{m n} / T}) \right\}. \end{array}}\tag{36.13}\label{eq:36.13}\end{equation*}
-
+\begin{equation*}\archiveformula{\begin{array}{l} G (\omega , \mathbf{p}) = - \frac{1}{2} (2 \pi)^{3} \sum_{m, n} w_{n} A_{m n} \delta(\mathbf{p} - \mathbf{k}_{m n}) \\ \qquad \qquad \qquad \times \left\{\frac{1}{\omega_{m n} - \omega} (1 + e^{- \omega_{m n} / T}) + i \pi \delta(\omega - \omega_{m n}) (1 - e^{- \omega_{m n} / T}) \right\}. \end{array}}\tag{36.13}\label{eq:36.13}\end{equation*}
 Comparison of \eqref{eq:36.13} and \eqref{eq:36.6} shows that
 \begin{equation*}\archiveformula{\left. \begin{array}{l} G^{R} (\omega , \mathbf{p}) \\ G^{A} (\omega , \mathbf{p}) \end{array} \right\} = \operatorname{re} G (\omega , \mathbf{p}) \pm i \coth (\omega / 2 T) \operatorname{im} G (\omega , \mathbf{p}).}\tag{36.14}\label{eq:36.14}\end{equation*}
-
 The same expression \eqref{eq:36.13} also shows that
 \begin{equation*}\archiveformula{\operatorname{sgn} \operatorname{im} G (\omega , \mathbf{p}) = - \operatorname{sgn} \omega .}\tag{36.15}\label{eq:36.15}\end{equation*}
+It should be noted that \(G\), unlike \(G^R\) and \(G^A\), is not an analytic function of \(\omega\).
 
-It should be noted that \(G\), unlike \(G^R\) and \(G^A\), is not an analytic function of \(\omega\). As \(T \to 0\), \(\coth (\omega / 2T) \to \operatorname{sgn} \omega\), it follows from \eqref{eq:36.14} that on the real axis
+As \(T \to 0\), \(\coth (\omega / 2T) \to \operatorname{sgn} \omega\), it follows from \eqref{eq:36.14} that on the real axis
 \begin{equation*}\archiveformula{G = \left\{ \begin{array}{l l} G^{R}, & \omega > 0, \\ G^{A}, & \omega <   0. \end{array} \right.}\tag{36.16}\label{eq:36.16}\end{equation*}
-
 Thus the function \(G(\omega)\) for \(T = 0\) is equal, on the two halves of the real axis of \(\omega\), to the limits (as \(|\mathrm{im}\omega| \to 0\) ) of two different analytic functions: \(G^R (\omega)\) on the right half and \(G^A (\omega)\) on the left half.
 
 It is easy to write down expressions for \(G^{R}\) and \(G^{A}\) in an ideal Fermi gas. We need only observe that they satisfy the same equation \eqref{eq:9.6}, the derivation of which used only the magnitude of the discontinuity of the function at \(t_{1}=t_{2}\). The method of passing round the pole is known from the fact that the pole must be below the real axis for \(G^{(0)R}\) and above it for \(G^{(0)A}\). Hence
 \begin{equation*}\archiveformula{G^{(0) R, A} (\omega , \mathbf{p}) = \left[ \omega - \frac{p^{2}}{2 m} + \mu \pm i 0 \right]^{- 1},}\tag{36.17}\label{eq:36.17}\end{equation*}
 which is valid at both zero and non-zero temperatures. For the function \(G^{(0)}\), we find, according to \eqref{eq:36.14},
-\begin{equation*}\archiveformula{G^{(0)} (\omega , \mathbf{p}) = P \frac{1}{\omega - p^{2} / 2 m + \mu} - i \pi \tanh \frac{\omega}{2 T}. \delta \left(\omega - \frac{p^{2}}{2 m} + \mu\right).}\tag{36.18}\label{eq:36.18}\end{equation*}
-
+\begin{equation*}\archiveformula{G^{(0)} (\omega , \mathbf{p}) = P \frac{1}{\omega - p^{2} / 2 m + \mu} - i \pi \tanh \frac{\omega}{2 T}\,\delta \left(\omega - \frac{p^{2}}{2 m} + \mu\right).}\tag{36.18}\label{eq:36.18}\end{equation*}
 As \(T \to 0\), we return to formula \eqref{eq:9.7}, which differs from \eqref{eq:36.17} in that \(\pm i0\) is replaced by \(i0\). sgn \(\omega\).
 
 % Source PDF p. 155
 The corresponding formulae for a Bose system are as follows. The retarded and advanced Green's functions are defined by
 \begin{equation*}\archiveformula{\left.\begin{aligned} iG^R(X_1,X_2) &= \left\{\begin{array}{cl} \phantom{-}\langle\hat{\Psi}(X_1)\hat{\Psi}^{+}(X_2)-\hat{\Psi}^{+}(X_2)\hat{\Psi}(X_1)\rangle, & t_1>t_2, \\ 0, & t_1<t_2; \end{array}\right. \\ iG^A(X_1,X_2) &= \left\{\begin{array}{cl} 0, & t_1>t_2, \\ -\langle\hat{\Psi}(X_1)\hat{\Psi}^{+}(X_2)-\hat{\Psi}^{+}(X_2)\hat{\Psi}(X_1)\rangle, & t_1<t_2. \end{array}\right. \end{aligned}\right\}}\tag{36.19}\label{eq:36.19}\end{equation*}
-
-For temperatures above the \(\lambda\) -point, these definitions involve complete \(\psi\) operators; below the \(\lambda\) -point, they relate to above-condensate operators. Instead of \eqref{eq:36.6} we now have
+For temperatures above the \(\lambda\)-point, these definitions involve complete \(\psi\) operators; below the \(\lambda\)-point, they relate to above-condensate operators. Instead of \eqref{eq:36.6} we now have
 \begin{equation*}\archiveformula{G^{R} (\omega , \mathbf{p}) = (2 \pi)^{3} \sum_{m, n} w_{n} \frac{A_{m n} \delta(\mathbf{p} - \mathbf{k}_{m n})}{\omega - \omega_{m n} + i 0} (1 - e^{- \omega_{m n} / T}).}\tag{36.20}\label{eq:36.20}\end{equation*}
-
 This function is related to \(G\) by
-\begin{equation*}\archiveformula{G^{R} (\omega , \mathbf{p}) = \operatorname{re} G (\omega , \mathbf{p}) + i \tanh (\omega / 2 T). \operatorname{im} G (\omega , \mathbf{p}).}\tag{36.21}\label{eq:36.21}\end{equation*}
-
+\begin{equation*}\archiveformula{G^{R} (\omega , \mathbf{p}) = \operatorname{re} G (\omega , \mathbf{p}) + i \tanh (\omega / 2 T)\,\operatorname{im} G (\omega , \mathbf{p}).}\tag{36.21}\label{eq:36.21}\end{equation*}
 On the real axis,
 \begin{equation*}\archiveformula{\operatorname{im} G (\omega , \mathbf{p}) <   0;}\tag{36.22}\label{eq:36.22}\end{equation*}
-
 G is defined, according to \eqref{eq:31.1}, with averaging over the Gibbs distribution instead of averaging with respect to the ground state. For an ideal Bose gas, the function \(G^{R}\) is given by the same formula \eqref{eq:36.17}, and G is
 \begin{equation*}\archiveformula{G^{(0)} (\omega , \mathbf{p}) = \mathrm{P} \frac{1}{\omega - p^{2} / 2 m + \mu} - i \pi \coth \frac{\omega}{2 T} \delta \left(\omega - \frac{p^{2}}{2 m} + \mu\right).}\tag{36.23}\label{eq:36.23}\end{equation*}
 

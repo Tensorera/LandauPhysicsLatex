@@ -6,22 +6,20 @@ The Boltzmann transport equation gives a microscopic description of the way in w
 It has already been mentioned that the integral
 \begin{equation*}\archiveformula{N (t, \mathbf{r}) = \int f (t, \mathbf{r}, \Gamma) d \Gamma}\tag{5.1}\label{eq:5.1}\end{equation*}
 is the spatial distribution density of gas molecules; the product \(\rho = mN\) is correspondingly the mass density of the gas. The macroscopic velocity of the gas is denoted by V (in contrast to the microscopic velocities v of the molecules); it is defined as the mean
-
-\archivenote{† The proof of the law of increase of entropy by means of the transport equation is due to Boltzmann, and was the first microscopic proof of that law. As applied to gases, the law is often called the H theorem, since Boltzmann used the symbol H for the entropy.}
-
+% Note attached at its original reference.
 % Source PDF p. 23
 \begin{equation*}\archiveformula{\mathbf{V} = \bar{\mathbf{v}} = \frac{1}{N} \int \mathbf{v} f d \Gamma .}\tag{5.2}\label{eq:5.2}\end{equation*}
 
 Collisions do not alter either the number of colliding particles or their total energy and momentum. It is therefore clear that the collisional part of the change in the distribution function also cannot affect the macroscopic quantities in each volume element of the gas—its density, internal energy, and macroscopic velocity V: the collisional parts of the change in the total number, energy and momentum of the molecules in unit volume of the gas are given by the zero integrals
 \begin{equation*}\archiveformula{\int C (f) d \Gamma = 0, \quad \int \epsilon C (f) d \Gamma = 0, \quad \int \mathbf{p} C (f) d \Gamma = 0.}\tag{5.3}\label{eq:5.3}\end{equation*}
+These equations are easily derived by applying to the integrals the transformation \eqref{eq:4.4} with \(\varphi = 1\), \(\epsilon\) and p respectively; the first integral is zero identically, the other two are zero by virtue of the conservation of energy and momentum in collisions.
 
-These equations are easily derived by applying to the integrals the transformation \eqref{eq:4.4} with \(\varphi = 1\), \(\epsilon\) and p respectively; the first integral is zero identically, the other two are zero by virtue of the conservation of energy and momentum in collisions. Let us now take the transport equation
+Let us now take the transport equation
 \begin{equation*}\archiveformula{\frac{\partial f}{\partial t} + \frac{\partial}{\partial x_{\alpha}} (v_{\alpha} f) = C (f)}\tag{5.4}\label{eq:5.4}\end{equation*}
 and integrate over \(d\Gamma\) after first multiplying by \(m, p_{\beta}\) or \(\epsilon\). In every case, the right-hand side is zero, and we have the equations
 \begin{equation*}\archiveformula{\partial \rho / \partial t + \operatorname{div} \rho \mathbf{V} = 0,}\tag{5.5}\label{eq:5.5}\end{equation*}
 \begin{equation*}\archiveformula{\partial(\rho V_{\alpha}) / \partial t + \partial \Pi_{\alpha \beta} / \partial x_{\beta} = 0,}\tag{5.6}\label{eq:5.6}\end{equation*}
 \begin{equation*}\archiveformula{\partial(N \bar{\epsilon}) / \partial t + \operatorname{div} \mathbf{q} = 0.}\tag{5.7}\label{eq:5.7}\end{equation*}
-
 The first of these is the usual continuity equation of fluid mechanics, expressing the conservation of mass of the gas. The second equation expresses the conservation of momentum; the tensor \(\Pi_{\alpha\beta}\) is defined as
 \begin{equation*}\archiveformula{\Pi_{\alpha \beta} = \int m v_{\alpha} v_{\beta} f d \Gamma}\tag{5.8}\label{eq:5.8}\end{equation*}
 and is the momentum flux tensor; its component \(\Pi_{\alpha \beta}\) is the \(\alpha\) -component of the momentum transferred in unit time by molecules across unit area perpendicular to the \(x_{\beta}\) -axis. Lastly, \eqref{eq:5.7} is the equation of conservation of energy; the vector \(\mathbf{q}\) is defined as
@@ -38,8 +36,7 @@ the terms \(V_{\alpha}v_{\beta}^{\prime}\) and \(V_{\beta}v_{\alpha}^{\prime}\) 
 the mean square of the thermal velocity is \(\langle {v'}^2\rangle = 3T / m\), where \(T\) is the temperature of the gas. Finally, since \(NT\) is equal to the gas pressure \(P\), we find
 \begin{equation*}\archiveformula{\Pi_{\alpha \beta} = \rho V_{\alpha} V_{\beta} + \delta_{\alpha \beta} P,}\tag{5.11}\label{eq:5.11}\end{equation*}
 the familiar expression for the momentum flux tensor in an ideal fluid; with this tensor, equation \eqref{eq:5.6} is equivalent to Euler's equation in fluid mechanics (FM, §7). In order to transform the integral \eqref{eq:5.9}, we note that the energy \(\epsilon\) of a molecule in the frame \(K\) is related to its energy \(\epsilon'\) in the frame \(K'\) by
-\begin{equation*}\archiveformula{\epsilon = \epsilon^{\prime} + m \mathbf{V}. \mathbf{v}^{\prime} + \frac{1}{2} m \mathbf{V}^{2}.}\end{equation*}
-
+\begin{equation*}\archiveformula{\epsilon = \epsilon^{\prime} + m \mathbf{V}\cdot \mathbf{v}^{\prime} + \frac{1}{2} m \mathbf{V}^{2}.}\end{equation*}
 Substituting this and \(\mathbf{v} = \mathbf{v}' + \mathbf{V}\) in \(\mathbf{q} = N\overline{\epsilon\mathbf{v}}\), we have
 \begin{equation*}\archiveformula{\begin{array}{r l} \mathbf{q} & = N \mathbf{V} [ \frac{1}{2} m V^{2} + \frac{1}{3} m \overline{{v^{\prime 2}}} + \overline{{\epsilon^{\prime}}} ] \\ & = \mathbf{V} (\frac{1}{2} \rho V^{2} + P + N \overline{{\epsilon^{\prime}}}), \end{array}}\end{equation*}
 % Source PDF p. 25
@@ -49,14 +46,12 @@ in agreement with the known expression for the energy flux in the dynamics of an
 
 Lastly, let us consider the law of conservation of angular momentum in the transport equation. This law should apply exactly only to the total angular momentum of the gas, made up of the orbital angular momentum of the molecules in their translational motion and their intrinsic rotational angular momenta M; the total angular momentum density is given by the sum
 \begin{equation*}\archiveformula{\int \mathbf{r} \times \mathbf{p} f d \Gamma + \int \mathbf{M} f d \Gamma .}\tag{5.13}\label{eq:5.13}\end{equation*}
+These two terms, however, have different orders of magnitude. The orbital angular momentum of the relative motion of two molecules at a mean distance \(\bar{r}\) apart is of the order of \(m\bar{v}\bar{r}\), but the intrinsic angular momentum \(M \sim m\bar{v}d\), which is small in comparison, since we always have \(d \ll \bar{r}\).
 
-These two terms, however, have different orders of magnitude. The orbital angular momentum of the relative motion of two molecules at a mean distance \(\vec{r}\) apart is of the order of \(m\vec{v}\vec{r}\), but the intrinsic angular momentum \(M \sim m\vec{v}d\), which is small in comparison, since we always have \(d \ll \vec{r}\).
-
-Naturally, therefore, the Boltzmann transport equation, which corresponds to the first non-vanishing approximation with respect to the small quantity \(d\Gamma\), cannot take account of the small changes in the orbital angular momentum due to the exchange between the two parts of the total angular momentum \eqref{eq:5.13}. This has the result that the Boltzmann equation conserves the total orbital angular momentum of the gas: the equation \(\int \mathbf{p}C(f)d\Gamma = 0\) which expresses the conservation of momentum necessarily implies that
+Naturally, therefore, the Boltzmann transport equation, which corresponds to the first non-vanishing approximation with respect to the small quantity \(d/\bar r\), cannot take account of the small changes in the orbital angular momentum due to the exchange between the two parts of the total angular momentum \eqref{eq:5.13}. This has the result that the Boltzmann equation conserves the total orbital angular momentum of the gas: the equation \(\int \mathbf{p}C(f)d\Gamma = 0\) which expresses the conservation of momentum necessarily implies that
 \begin{equation*}\archiveformula{\int \mathbf{r} \times \mathbf{p} C (f) d \Gamma = \mathbf{r} \times \int \mathbf{p} C (f) d \Gamma = 0.}\tag{5.14}\label{eq:5.14}\end{equation*}
-
 The reason for this property is evident: since, in the Boltzmann equation, collisions are regarded as taking place at a point, the sum of the orbital angular momenta of the colliding molecules is conserved, as well as the sum of their momenta. In order to derive an equation for the change in the orbital angular momentum, it would be necessary to take account of terms of the next higher order in \(d / \bar{r}\), arising from the fact that the molecules are at a finite distance apart at the time of collision.
 
 However, the actual process of angular momentum exchange between the translational and rotational degrees of freedom can be described in terms of the Boltzmann equation by a relation of the form
 \begin{equation*}\archiveformula{d \mathfrak{M} / d t = \int \mathbf{M} C (f) d \Gamma ,}\tag{5.15}\label{eq:5.15}\end{equation*}
-where M is the intrinsic angular momentum density of the molecules. Since the sum of the intrinsic angular momenta of two molecules need not be conserved in a collision, the integral on the right of \eqref{eq:5.15} is in general not zero, and gives the rate of change of \(\mathfrak{M}\). If a non-zero angular momentum density is created in the gas by some means, its subsequent relaxation is described by \eqref{eq:5.15}.
+where \(\mathfrak M\) is the intrinsic angular momentum density of the molecules. Since the sum of the intrinsic angular momenta of two molecules need not be conserved in a collision, the integral on the right of \eqref{eq:5.15} is in general not zero, and gives the rate of change of \(\mathfrak{M}\). If a non-zero angular momentum density is created in the gas by some means, its subsequent relaxation is described by \eqref{eq:5.15}.

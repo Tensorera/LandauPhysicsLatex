@@ -4,7 +4,7 @@
 In the theory of systems consisting of a large number of identical particles, there is a widely used method of considering the problem, known as second quantization. This method is especially necessary in relativistic theory, where we have to deal with systems in which the number of particles is itself variable.\footnote{The method of second quantization was developed by P. A. M. Dirac (1927) for photons in radiation theory, and later extended to fermions by E. Wigner and P. Jordan (1928).}
 
 % Source PDF p. 256
-Let \(\psi_1(\xi), \psi_2(\xi), \ldots\) be some complete set of orthogonal and normalized wave functions of stationary states of a single particle.\footnote{As in \hyperref[sec:61]{\S~61}, \(\xi\) denotes the set of the coordinates and the spin projection \(\sigma\) of the particle, and integration with respect to \(\xi\) is taken to mean integration over the coordinates and summation over \(\sigma\).} These may be states of a particle in some arbitrarily chosen external field, but are usually taken to be simply plane waves, i.e. the wave functions of a free-particle having definite values of the momentum (and spin projection). In order to make the spectrum of states discrete, we shall consider the motion of particles in a large but finite region, for which the eigenvalues of the momentum components form a discrete series, the intervals between adjacent values being inversely proportional to the linear dimensions of the region and tending to zero as these increase.
+Let \(\psi_1(\xi), \psi_2(\xi), \ldots\) be some complete set of orthogonal and normalized wave functions of stationary states of a single particle.\footnote{As in \hyperref[sec:61]{\S~61}, \(\xi\) denotes the set of the coordinates and the spin projection \(\sigma\) of the particle, and integration with respect to \(\xi\) is taken to mean integration over the coordinates and summation over \(\sigma\).} These may be states of a particle in some arbitrarily chosen external field, but are usually taken to be simply plane waves, i.e. the wave functions of a free-particle having definite values of the momentum (and spin projection). In order to make the spectrum of states discrete, we shall consider the motion of particles in a large periodic box, for which the eigenvalues of the momentum components form a discrete series, the intervals between adjacent values being inversely proportional to the linear dimensions of the region and tending to zero as these increase.
 
 In a system of free particles, the particle momenta are separately conserved. The occupation numbers of the states are therefore also conserved, i.e. the numbers \(N_{1}, N_{2}, \ldots\) which show how many particles are in each of the states \(\psi_{1}, \psi_{2}, \ldots\). In a system of interacting particles, the momentum of each particle is not conserved, and so the occupation numbers are not conserved. For such a system we can consider only the probability distribution of the various values of the occupation numbers. Let us seek to construct a mathematical formalism in which the occupation numbers (and not the coordinates and spin projections of the particles) play the part of independent variables.
 
@@ -16,41 +16,33 @@ Let us first consider systems of particles obeying Bose statistics. Let \(f^{(1)
 \begin{equation*}\archiveformula{\hat{F}^{(1)} = \sum_{a} f_{a}^{(1)},}\tag{64.1}\label{eq:64.1}\end{equation*}
 which is symmetrical with respect to all the particles (the summation being over all particles), and determine its matrix elements with respect to the wave functions \eqref{eq:61.3}. First of all, it is easy to see that the matrix elements will
 % Source PDF p. 257
-be different from zero only for transitions which leave the numbers \(N_{1}, N_{2}, \ldots\) unchanged (diagonal elements) and for transitions where one of these numbers is increased, and another decreased, by unity. For, since each of the operators \(f^{(1)}_a\) acts only on one function in the product \(\psi_p(\xi_1)\psi_p(\xi_2)\ldots\psi_p(\xi_n)\), its matrix elements can be different from zero only for transitions whereby the state of a single particle is changed; this, however, means that the number of particles in one state is diminished by unity, while the number in another state is correspondingly increased. The calculation of these matrix elements is in principle very simple; it is easier to do it oneself than to follow an account of it. Hence we shall give only the result of this calculation. The non-diagonal elements are
+be different from zero only for transitions which leave the numbers \(N_{1}, N_{2}, \ldots\) unchanged (diagonal elements) and for transitions where one of these numbers is increased, and another decreased, by unity. For, since each of the operators \(f^{(1)}_a\) acts only on one function in the product \(\psi_{p_1}(\xi_1)\psi_{p_2}(\xi_2)\cdots\psi_{p_N}(\xi_N)\), its matrix elements can be different from zero only for transitions whereby the state of a single particle is changed; this, however, means that the number of particles in one state is diminished by unity, while the number in another state is correspondingly increased. The calculation of these matrix elements is in principle very simple; it is easier to do it oneself than to follow an account of it. Hence we shall give only the result of this calculation. The non-diagonal elements are
 \begin{equation*}\archiveformula{\langle N_{i}, N_{k} - 1 | F^{(1)} | N_{i} - 1, N_{k} \rangle = f^{(1)}_{i k} \sqrt{(N_{i} N_{k})}.}\tag{64.2}\label{eq:64.2}\end{equation*}
-
 We shall indicate only those suffixes with respect to which the matrix element is non-diagonal, omitting the remainder for brevity. Here \(f^{(1)}_{ik}\) is the matrix element
-\begin{equation*}\archiveformula{\langle i \mid f^{(n)} \mid v \rangle = f_{i k}^{(1)} = \int \psi_{i}^{*} (\xi) f^{(1)} \psi_{k} (\xi) d \xi ;}\tag{64.3}\label{eq:64.3}\end{equation*}
+\begin{equation*}\archiveformula{\langle i|\hat f^{(1)}|k\rangle = f_{i k}^{(1)} = \int \psi_{i}^{*} (\xi) f^{(1)} \psi_{k} (\xi) d \xi ;}\tag{64.3}\label{eq:64.3}\end{equation*}
 since the operators \(f^{(1)}{}_{a}\) differ only in the naming of the variables on which they act, the integrals \eqref{eq:64.3} are independent of \(a\), which is therefore omitted. The diagonal matrix elements of \(F^{(1)}\) are the mean values of the quantity \(F^{(1)}\) in the states \(\psi_{N_1N_2}\). Calculation gives
 \begin{equation*}\archiveformula{\overline{{F^{(1)}}} = \sum_{i} f_{i i}^{(1)} N_{i}.}\tag{64.4}\label{eq:64.4}\end{equation*}
 
-We now introduce the operators \(\hat{a}_i\), which play a leading part in the method of second quantization; they act, not on functions of the coordinates, but on functions of the occupation numbers. By definition, the operator \(\hat{a}_i\) acting on the function \(|N_1, N_2, \ldots\rangle\) decreases the value of the variable \(N_i\) by unity, and at the same time it multiplies the function by \(\sqrt{N_i}\).
+We now introduce the operators \(\hat{a}_i\), which play a leading part in the method of second quantization; they act, not on functions of the coordinates, but on functions of the occupation numbers. By definition, the operator \(\hat{a}_i\) acting on the function \(|N_1, N_2, \ldots\rangle\) decreases the value of the variable \(N_i\) by unity, and at the same time it multiplies the ket by \(\sqrt{N_i}\).\footnote{The ket \(\hat a|m\rangle\) denotes the result of applying \(\hat a\) to the state \(|m\rangle\).}
 
-\begin{equation*}\archiveformula{\hat{a}_{i} | N_{1}, N_{2}, \dots , N_{i}, \dots > = \vee | N_{1}, N_{2}, \dots , N_{i} - 1, \dots >.}\tag{64.5}\label{eq:64.5}\end{equation*}
-
-We can say that the operator \(\hat{a}_{i}\) diminishes by one the number of particles in the ith state; it is therefore called a particle annihilation operator. It can be represented in the form of a matrix whose only non-zero element is
+\begin{equation*}\archiveformula{\hat a_i|N_1,N_2,\ldots,N_i,\ldots\rangle=\sqrt{N_i}|N_1,N_2,\ldots,N_i-1,\ldots\rangle \quad (N_i>0).}\tag{64.5}\label{eq:64.5}\end{equation*}
+The operator \(\hat a_i\) annihilates a ket with \(N_i=0\). Otherwise it reduces \(N_i\) by one, so it is called a particle annihilation operator. Its nonzero matrix elements, with all other occupation numbers fixed, have the form
 \begin{equation*}\archiveformula{\langle N_{i} - 1 | a_{i} | N_{i} \rangle = \sqrt{N_{i}}.}\tag{64.6}\label{eq:64.6}\end{equation*}
 
 The operator \(\hat{a}_i^+\) which is the Hermitian conjugate of \(\hat{a}_i\) is, by definition (see \eqref{eq:11.9}), represented by a matrix whose only non-zero element is
 \begin{equation*}\archiveformula{\langle N_{i} | a_{i}^{+} | N_{i} - 1 \rangle = \langle N_{i} - 1 | a_{i} | N_{i} \rangle^{*} = \sqrt{N_{i}}.}\tag{64.7}\label{eq:64.7}\end{equation*}
-
-\archivenote{†Here we use the notation \(\hat{a}|m>\) with the natural sense of the result of the operator \(\hat{a}\) acting on the state wave function \(|m>\)}
-
+% Ket notation is explained in the footnote to (64.5).
 % Source PDF p. 258
-This means that, when acting on the function \(\Phi(N_{1}, N_{2}, \ldots)\), it increases the number \(N_{i}\) by unity:
-\begin{equation*}\archiveformula{\hat{a}_{i} | N_{1}, N_{2}, \dots , N_{i}, \dots > = \sqrt{(N_{i} + 1)} | N_{1}, N_{2}, \dots , N_{i} + 1, \dots >.}\tag{64.8}\label{eq:64.8}\end{equation*}
-
+This means that, when acting on the occupation ket, it increases the number \(N_{i}\) by unity:
+\begin{equation*}\archiveformula{\hat a_i^+|N_1,N_2,\ldots,N_i,\ldots\rangle=\sqrt{N_i+1}|N_1,N_2,\ldots,N_i+1,\ldots\rangle.}\tag{64.8}\label{eq:64.8}\end{equation*}
 In other words, the operator \(\hat{a}_{i}^{+}\) increases by one the number of particles in the ith state, and is therefore called a particle creation operator.
 
-The product of the operators \(\hat{a}_{t}^{+}\hat{a}_{t}\), acting on the wave function, must multiply it by a constant simply, leaving unchanged all the variables \(N_{1}, N_{2}, \ldots\): the operator \(\hat{a}_{t}\) diminishes \(N_{t}\) by unity, and \(\hat{a}_{t}^{+}\) then restores it to its original value. Direct multiplication of the matrices \eqref{eq:64.6} and \eqref{eq:64.7} shows that \(\hat{a}_{t}^{+}\hat{a}_{t}\) is represented, as we should expect, by a diagonal matrix whose diagonal elements are \(N_{t}\). We can write
-\begin{equation*}\archiveformula{\hat{a}_{i}^{+} \hat{a}_{i} = N_{i}.}\tag{64.9}\label{eq:64.9}\end{equation*}
-
+The product of the operators \(\hat a_i^{+}\hat a_i\), acting on the wave function, must multiply it by a constant simply, leaving unchanged all the variables \(N_{1}, N_{2}, \ldots\): the operator \(\hat a_i\) diminishes \(N_i\) by unity, and \(\hat a_i^{+}\) then restores it to its original value. Direct multiplication of the matrices \eqref{eq:64.6} and \eqref{eq:64.7} shows that \(\hat a_i^{+}\hat a_i\) is represented, as we should expect, by a diagonal matrix whose diagonal elements are \(N_i\). We can write
+\begin{equation*}\archiveformula{\hat a_i^+\hat a_i=\hat N_i.}\tag{64.9}\label{eq:64.9}\end{equation*}
 Similarly, we find that
-\begin{equation*}\archiveformula{\hat{a}_{i} \hat{a}_{i}^{+} = N_{i} + 1.}\tag{64.10}\label{eq:64.10}\end{equation*}
-
+\begin{equation*}\archiveformula{\hat a_i\hat a_i^+=\hat N_i+1.}\tag{64.10}\label{eq:64.10}\end{equation*}
 The difference of these equations gives the commutation rule for the operators \(\hat{a}_{i}\) and \(\hat{a}_{i}^{+}\):
 \begin{equation*}\archiveformula{\hat{a}_{i} \hat{a}_{i}^{+} - \hat{a}_{i}^{+} \hat{a}_{i} = 1.}\tag{64.11}\label{eq:64.11}\end{equation*}
-
 The operators with \(i\) and \(k\) different act on different variables \((N_{i}\) and \(N_{k})\), and commute:
 \begin{equation*}\archiveformula{\hat{a}_{i} \hat{a}_{k} - \hat{a}_{k} \hat{a}_{i} = 0, \quad \hat{a}_{i} \hat{a}_{k}^{+} - \hat{a}_{k}^{+} \hat{a}_{i} = 0 (i \neq k).}\tag{64.12}\label{eq:64.12}\end{equation*}
 
@@ -65,37 +57,33 @@ where \(f^{(2)}_{ab}\) is the operator of a physical quantity pertaining to two 
 at once, and hence acts on functions of \(\xi_{a}\) and \(\xi_{b}\). Similar calculations show that this operator can be expressed in terms of the operators \(\hat{a}_{i}, \hat{a}_{i}^{+}\) by
 \begin{equation*}\archiveformula{\hat{F}^{(2)} = \frac{1}{2} \sum_{i, k, l, m} \langle i k | f^{(2)} | l m \rangle \hat{a}_{i}^{+} \hat{a}_{k}^{+} \hat{a}_{m} \hat{a}_{l},}\tag{64.15}\label{eq:64.15}\end{equation*}
 where
-\begin{equation*}\archiveformula{\langle i k | f^{(2)} | l m \rangle = \iint \psi_{t}^{*} (\xi_{1}) \psi_{k}^{*} (\xi_{2}) \hat{f}^{(2)} \psi_{l} (\xi_{1}) \psi_{m} (\xi_{2}) d \xi_{1} d \xi_{2}.}\end{equation*}
-
+\begin{equation*}\archiveformula{\langle i k | f^{(2)} | l m \rangle = \iint \psi_i^*(\xi_1) \psi_{k}^{*} (\xi_{2}) \hat{f}^{(2)} \psi_{l} (\xi_{1}) \psi_{m} (\xi_{2}) d \xi_{1} d \xi_{2}.}\end{equation*}
 The generalization of these formulae to operators of any other form symmetrical with respect to all the particles (of the form \(\hat{F}^{(3)} = \Sigma \hat{f}^{(3)}_{abc}\), etc.) is obvious.
 
 These formulae can be used to express, in terms of the operators \(\hat{a}_i\) and \(\hat{a}_i^+\), the Hamiltonian of the physical system of \(N\) identical interacting particles that is being considered. The Hamiltonian of such a system is, of course, symmetrical with respect to all the particles. In the non-relativistic approximation,\footnote{In the absence of a magnetic field.} it is independent of the spins of the particles, and can be represented in a general form as follows:
 \begin{equation*}\archiveformula{\hat{H} = \sum_{a} \hat{H}_{a}^{(1)} + \sum_{a > b} U^{(2)} (\mathbf{r}_{a}, \mathbf{r}_{b}) + \sum_{a > b > c} U^{(3)} (\mathbf{r}_{a}, \mathbf{r}_{b}, \mathbf{r}_{c}) + \dots .}\tag{64.16}\label{eq:64.16}\end{equation*}
-
 Here \(\hat{H}^{(1)}_{a}\) is the part of the Hamiltonian which depends on the coordinates of the \(a\) th particle only:
 \begin{equation*}\archiveformula{\hat{H}_{a}^{(1)} = - (\hbar^{2} / 2 m) \triangle_{a} + U^{(1)} (\mathbf{r}_{a}),}\tag{64.17}\label{eq:64.17}\end{equation*}
 where \(U^{(1)}(\mathbf{r}_{a})\) is the potential energy of a single particle in the external field. The remaining terms in \eqref{eq:64.16} correspond to the mutual interaction energy of the particles; the terms depending on the coordinates of two, three, etc. particles have been separated.
 
 This representation of the Hamiltonian enables us to apply formulae \eqref{eq:64.13}, \eqref{eq:64.15} and their analogues directly. Thus
 \begin{equation*}\archiveformula{\hat{H} = \sum_{i, k} H_{i k}^{(1)} \hat{a}_{i}^{+} \hat{a}_{k} + \frac{1}{2} \sum_{i, k, l, m} \langle i k | U^{(2)} | l m \rangle \hat{a}_{i}^{+} \hat{a}_{k}^{+} \hat{a}_{m} \hat{a}_{l} + \dots .}\tag{64.18}\label{eq:64.18}\end{equation*}
-
 This gives the required expression for the Hamiltonian in the form of an operator acting on functions of the occupation numbers.
 
 For a system of non-interacting particles, only the first term in the expression \eqref{eq:64.18} remains:
 \begin{equation*}\archiveformula{\hat{H} = \sum_{i, k} H_{i k}^{(1)} \hat{a}_{i}^{+} \hat{a}_{k}.}\tag{64.19}\label{eq:64.19}\end{equation*}
-
 If the functions \(\psi_{i}\) are taken to be the eigenfunctions of the Hamiltonian \(\hat{H}^{(1)}\) of an individual particle, the matrix \(H^{(1)}_{ik}\) is diagonal, and its diagonal elements are the eigenvalues \(\epsilon_{i}\) of the energy of the particle. Thus
-\begin{equation*}\archiveformula{\hat{H} = \sum_{i} \epsilon_{i} \hat{a}_{i} + \hat{a}_{i};}\end{equation*}
+\begin{equation*}\archiveformula{\hat{H} = \sum_{i} \epsilon_i\hat a_i^+\hat a_i;}\end{equation*}
 % Source PDF p. 260
 replacing the operator \(\hat{a}_{i}^{+}\hat{a}_{i}\) by its eigenvalues \eqref{eq:64.9}, we have for the energy levels of the system the expression
 \begin{equation*}\archiveformula{E = \sum_{i} \epsilon_{i} N_{i},}\end{equation*}
 a trivial result which could have been foreseen.
 
-The formalism which we have developed can be put in a more compact form by introducing the \(\psi\) -operators†
+The formalism which we have developed can be put in a more compact form by introducing the \(\psi\)-operators\footnote{Compare the one-particle expansion \(\psi=\sum_i a_i\psi_i\). In second quantization the coefficients are operators on the space of occupation-number states.}
 \begin{equation*}\archiveformula{\hat{\psi} (\xi) = \sum_{i} \psi_{i} (\xi) \hat{a}_{i}, \quad \hat{\psi}^{+} (\xi) = \sum_{i} \psi_{i}^{*} (\xi) \hat{a}_{i}^{+},}\tag{64.20}\label{eq:64.20}\end{equation*}
-where the variables \(\xi\) are regarded as parameters. By what has been said above concerning the operators \(\hat{a}_t\), \(\hat{a}_t^+\), it is clear that the operator \(\hat{\psi}\) decreases the total number of particles in the system by one, while \(\hat{\psi}^+\) increases it by one.
+where the variables \(\xi\) are regarded as parameters. By what has been said above concerning the operators \(\hat a_i\), \(\hat a_i^+\), it is clear that the operator \(\hat{\psi}\) decreases the total number of particles in the system by one, while \(\hat{\psi}^+\) increases it by one.
 
-It is easy to see that the operator \(\hat{\psi}^{*}(\xi_{0})\) creates a particle at the point \(\xi_{0}\). For the result of the action of the operator \(\hat{a}_{i}^{+}\) is to create a particle in a state with wave function \(\psi_{i}(\xi)\). Hence it follows that the result of the action of the operator \(\hat{\psi}^{*}(\xi_{0})\) is to create a particle in a state with wave function \(\Sigma \psi_{i}^{*}(\xi)\psi_{i}(\xi_{0}) = \delta(\xi -\xi_{0})\), which corresponds to a particle with definite values of the coordinates (and spin). Here we have used formula \eqref{eq:5.12}. †
+The operator \(\hat\psi^+(\xi_0)\) creates a particle localized at \(\xi_0\) in the distributional sense. By \eqref{eq:64.20}, the added one-particle wave function is \(\sum_i\psi_i(\xi)\psi_i^*(\xi_0)=\delta(\xi-\xi_0)\), by completeness \eqref{eq:5.12}.\footnote{\(\delta(\xi-\xi_0)=\delta^{(3)}(\mathbf r-\mathbf r_0)\delta_{\sigma\sigma_0}\).}
 
 The commutation rules for the \(\psi\) operators are obtained at once from those for the operators \(\hat{a}_{i}, \hat{a}_{i}^{+}\):
 \begin{equation*}\archiveformula{\hat{\psi} (\xi) \hat{\psi} (\xi^{\prime}) - \hat{\psi} (\xi^{\prime}) \hat{\psi} (\xi) = 0,}\tag{64.21}\label{eq:64.21}\end{equation*}
@@ -104,26 +92,21 @@ The commutation rules for the \(\psi\) operators are obtained at once from those
 The second-quantized operator \(\hat{F}^{(1)}\) can be written by means of the \(\psi\) operators in the form
 \begin{equation*}\archiveformula{\hat{F}^{(1)} = \int \hat{\psi}^{+} (\xi) \hat{f}^{(1)} \hat{\psi} (\xi) d \xi}\tag{64.23}\label{eq:64.23}\end{equation*}
 where it is understood that the operator \(f^{(1)}\) acts on functions of the parameters \(\xi\) in \(\hat{\psi}(\xi)\). For, substituting \(\hat{\psi}\) and \(\hat{\psi}^{+}\) in the form \eqref{eq:64.20} and using the definition \eqref{eq:64.3}, we return to \eqref{eq:64.13}. Similarly, \eqref{eq:64.15} becomes
-\begin{equation*}\archiveformula{\hat{F}^{(2)} = \frac{1}{2} \iint \hat{\psi}^{+} (\xi) \hat{\psi}^{+} (\xi^{\prime}) \hat{f}^{(2)} \hat{\psi} (\xi^{\prime}) \hat{\psi} (\xi) d \xi d \xi^{\prime}.}\tag{64.24}\label{eq:64.24}\end{equation*}
-
-\archivenote{\(\psi = \Sigma a_{i}\psi_{i}\)}
-
-\archivenote{† Note the analogy between \eqref{eq:64.20} and the expansion}
-
-\archivenote{\(\delta(x - x_0)\delta(y - y_0)\delta(z - z_0)\delta_{\infty}\)}
-\archivenote{of any wave function in terms of a complete set of functions. Here it is "re-quantized", and this is the reason for the term second quantization method.}
-
-\archivenote{‡ \(δ\)(\(ξ\)-\(ξ\)₀) conventionally denotes the product}
+\begin{equation*}\archiveformula{\hat{F}^{(2)} = \frac{1}{2} \iint \hat{\psi}^{+} (\xi) \hat\psi^+(\xi^\prime)\hat f^{(2)}[\hat\psi(\xi^\prime)\hat\psi(\xi)] d \xi d \xi^{\prime}.}\tag{64.24}\label{eq:64.24}\end{equation*}
+% The one-particle expansion is in the attached footnote.
+% The second-quantization analogy is in the attached footnote.
+% The spin-resolved delta function is in the attached footnote.
+% The expansion interpretation is in the attached footnote.
+% The delta function convention is in the attached footnote.
 
 % Source PDF p. 261
 In particular, the Hamiltonian of the system, expressed in terms of the \(\psi\) operators, is
-\begin{equation*}\archiveformula{\begin{array}{r l} & {\hat{H} = \int \left\{- \frac{\hbar^{2}}{2 m} \hat{\psi}^{+} (\xi) \triangle \hat{\psi} (\xi) + \hat{\psi}^{+} (\xi) U^{(1)} (\xi) \hat{\psi} (\xi) \right\} \mathrm{d} \xi} \\ & {\quad + \frac{1}{2} \iint \hat{\psi}^{+} (\xi^{\prime}) \psi^{+} (\xi^{\prime}) U^{(2)} (\xi , \xi^{\prime}) \hat{\psi} (\xi^{\prime}) \hat{\psi} (\xi) \mathrm{d} \xi \mathrm{d} \xi^{\prime} + \dots .} \end{array}}\tag{64.25}\label{eq:64.25}\end{equation*}
+\begin{equation*}\archiveformula{\begin{aligned}\hat H&=\int \hat\psi^+(\xi)\left[-\frac{\hbar^2}{2m}\Delta+U^{(1)}(\xi)\right]\hat\psi(\xi)\,d\xi\\&\quad+\frac12\iint\hat\psi^+(\xi)\hat\psi^+(\xi^\prime)U^{(2)}(\xi,\xi^\prime)\hat\psi(\xi^\prime)\hat\psi(\xi)\,d\xi\,d\xi^\prime+\cdots.\end{aligned}}\tag{64.25}\label{eq:64.25}\end{equation*}
 
-The operator \(\hat{\psi}^{*}(\xi)\hat{\psi}(\xi)\), constructed from the \(\psi\) operators by analogy with the product \(\psi^{*}\psi\) which determines the probability density for a particle in a state with wave function \(\psi\), is called the particle density operator. The integral
+The operator \(\hat\psi^+(\xi)\hat\psi(\xi)\), constructed from the \(\psi\) operators by analogy with the product \(\psi^{*}\psi\) which determines the probability density for a particle in a state with wave function \(\psi\), is called the particle density operator. The integral
 \begin{equation*}\archiveformula{\hat{N} = \int \hat{\psi}^{+} \hat{\psi} d \xi}\tag{64.26}\label{eq:64.26}\end{equation*}
 represents in the second-quantization formalism the operator of the total number of particles in the system. For, substituting the \(\psi\) operators in the form \eqref{eq:64.20} and using the normalization and the orthogonality of the wave functions, we have
-\begin{equation*}\archiveformula{\hat{N} = \Sigma \hat{a}_{i} + \hat{a}_{i}.}\end{equation*}
-
+\begin{equation*}\archiveformula{\hat N=\sum_i \hat a_i^+\hat a_i.}\end{equation*}
 Each term in this sum is the operator of the number of particles in the ith state; according to \eqref{eq:64.9}, its eigenvalues are equal to the occupation numbers \(N_{i}\), and the sum of all these numbers is the total number of particles in the system.\footnote{For systems containing a specified number of particles these statements are trivial, as are the properties of the Hamiltonian \eqref{eq:64.19} of a system of free particles. Their generalization in the relativistic theory, however, yields new results that are by no means trivial (cf. RQT, §11)}
 
 Lastly, if the system consists of bosons of various kinds, operators \(\hat{a}\) and \(\hat{a}^{+}\) for each kind of particle must be defined in the second quantization method. It is evident that operators pertaining to particles of different kinds commute.

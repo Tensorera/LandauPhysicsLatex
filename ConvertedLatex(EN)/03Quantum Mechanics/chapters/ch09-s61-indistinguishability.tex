@@ -13,7 +13,7 @@ where \(\alpha\) is some real constant. By repeating the interchange, we return 
 \begin{equation*}\archiveformula{\psi (\xi_{1}, \xi_{2}) = \pm \psi (\xi_{2}, \xi_{1}).}\end{equation*}
 
 % Source PDF p. 242
-We thus reach the result that there are only two possibilities: the wave function is either symmetrical (i.e. it is unchanged when the particles are interchanged) or antisymmetrical (i.e. it changes sign when this interchange is made). It is obvious that the wave functions of all the states of a given system must have the same symmetry; otherwise, the wave function of a state which was a superposition of states of different symmetry would be neither symmetrical nor antisymmetrical.
+There are two scalar exchange symmetries. The wave function can be symmetric, with eigenvalue \(+1\), or antisymmetric, with eigenvalue \(-1\). All physical states of the given system of bosons or fermions have the same exchange symmetry, so superposition within its physical state space preserves that symmetry.
 
 This result can be immediately generalized to systems consisting of any number of identical particles. For it is clear from the identity of the particles that, if any pair of them has the property of being described by, say, symmetrical wave functions, any other pair of such particles has the same property. Hence the wave function of identical particles must either be unchanged when any pair of particles are interchanged (and hence when the particles are permuted in any manner), or change sign when any pair are interchanged. In the first case we speak of a symmetrical wave function, and in the second case of an antisymmetrical one.
 
@@ -23,32 +23,28 @@ From the laws of relativistic quantum mechanics it can be shown (see RQT, §25) 
 
 The statistics of complex particles is determined by the parity of the number of elementary fermions entering into their composition. For an interchange of two identical complex particles is equivalent to the simultaneous interchange of several pairs of identical elementary particles. The interchange of bosons does not change the wave function, while the interchange of fermions changes its sign. Hence complex particles containing an odd number of elementary fermions obey Fermi statistics, while those containing an even number obey Bose statistics. This result is, of course, in agreement with the above rule, since a complex particle has an integral or a half-integral spin according as the number of particles with half-integral spin entering into its composition is even or odd.
 
-Thus atomic nuclei of odd atomic weight (i.e. containing an odd number of neutrons and protons) obey Fermi statistics, and those of even atomic weight obey Bose statistics. For atoms, which contain both nuclei and electrons, the statistics is evidently determined by the parity of the sum of the atomic weight and the atomic number.
+Thus atomic nuclei of odd mass number (i.e. containing an odd number of neutrons and protons) obey Fermi statistics, and those of even mass number obey Bose statistics. For neutral atoms, which contain both a nucleus and electrons, the statistics is evidently determined by the parity of the sum of the mass number and the atomic number.
 
 % Source PDF p. 243
 Let us consider a system composed of \(N\) identical particles, whose mutual interaction can be neglected. Let \(\psi_1, \psi_2, \ldots\) be the wave functions of the various stationary states which each of the particles separately may occupy. The state of the system as a whole can be defined by giving the numbers of the states which the individual particles occupy. The question arises how the wave function \(\psi\) of the whole system should be constructed from the functions \(\psi_1, \psi_2, \ldots\)
 
 Let \(p_{1},\allowbreak p_{2},\allowbreak \ldots,\allowbreak p_{N}\) be the numbers of the states occupied by the individual particles (some of these numbers may be the same). For a system of bosons, the wave function \(\psi(\xi_{1},\allowbreak \xi_{2},\allowbreak \ldots,\allowbreak \xi_{N})\) is given by a sum of products of the form
-\begin{equation*}\archiveformula{\psi_{p_{1}} (\xi_{1}) \psi_{p_{2}} (\xi_{2}) \dots \psi_{p_{y}} (\xi_{N}),}\tag{61.1}\label{eq:61.1}\end{equation*}
-with all possible permutations of the different suffixes \(p_1, p_2, \ldots\); this sum clearly possesses the required symmetry property. For example, for a system of two particles in different states ( \(p_1 \neq p_2\) ),
-\begin{equation*}\archiveformula{\psi (\xi_{1}, \xi_{2}) = [ \psi_{p_{1}} (\xi_{1}) \psi_{p_{1}} (\xi_{2}) + \psi_{p_{1}} (\xi_{2}) \psi_{p_{1}} (\xi_{1}) ] / \sqrt{2}.}\tag{61.2}\label{eq:61.2}\end{equation*}
-
+\begin{equation*}\archiveformula{\psi_{p_{1}} (\xi_{1}) \psi_{p_{2}} (\xi_{2}) \dots \psi_{p_N}(\xi_N),}\tag{61.1}\label{eq:61.1}\end{equation*}
+with all distinct assignments of the suffixes \(p_1, p_2, \ldots\); this sum clearly possesses the required symmetry property. For example, for a system of two particles in different states ( \(p_1 \neq p_2\) ),
+\begin{equation*}\archiveformula{\psi(\xi_1,\xi_2)=\frac{\psi_{p_1}(\xi_1)\psi_{p_2}(\xi_2)+\psi_{p_1}(\xi_2)\psi_{p_2}(\xi_1)}{\sqrt2}.}\tag{61.2}\label{eq:61.2}\end{equation*}
 The factor \(1/\sqrt{2}\) is introduced for normalization purposes; all the functions \(\psi_{1}, \psi_{2}, \ldots\) are orthogonal and are supposed normalized.
 
 In the general case of a system containing an arbitrary number \(N\) of particles, the normalized wave function is
-\begin{equation*}\archiveformula{\psi_{N_{1} N_{2}} \dots = \left(\frac{N_{1} ! N_{2} ! \dots}{N !}\right)^{1 / 2} \Sigma \psi_{p_{i}} (\xi_{1}) \psi_{p_{i}} (\xi_{2}) \dots \psi_{p_{N}} (\xi_{N}),}\tag{61.3}\label{eq:61.3}\end{equation*}
-where the sum is taken over all permutations of the different suffixes \(p_1,\allowbreak p_2,\allowbreak \ldots,\allowbreak p_N\) and the numbers \(N_i\) show how many of these suffixes have the same value \(i\) (with \(\Sigma N_i = N\) ). In the integration of \(|\psi|^2\) over \(\xi_1,\allowbreak \xi_2,\allowbreak \ldots,\allowbreak \xi_N\), all terms vanish except the squared modulus of each term of the sum: since the total number of terms in the sum \eqref{eq:61.3} is evidently \(N! / N_1! N_2!\), the normalization factor in \eqref{eq:61.3} is obtained.
+\begin{equation*}\archiveformula{\psi_{N_1N_2\cdots}=\left(\frac{N_1!N_2!\cdots}{N!}\right)^{1/2}\sum_{(q_1,\ldots,q_N)}\prod_{i=1}^{N}\psi_{q_i}(\xi_i),}\tag{61.3}\label{eq:61.3}\end{equation*}
+where the sum is taken over distinct permutations of the entire list of suffixes \(p_1,\allowbreak p_2,\allowbreak \ldots,\allowbreak p_N\) and the numbers \(N_i\) show how many of these suffixes have the same value \(i\) (with \(\Sigma N_i = N\) ). In the integration of \(|\psi|^2\) over \(\xi_1,\allowbreak \xi_2,\allowbreak \ldots,\allowbreak \xi_N\)\footnote{Integration over \(\xi\) includes coordinate integration and summation over the spin projection \(\sigma\), here and in \hyperref[sec:63]{\S~63}–\hyperref[sec:65]{\S~65}.}, all terms vanish except the squared modulus of each term of the sum: since the total number of terms in the sum \eqref{eq:61.3} is evidently \(N!/(N_1!N_2!\cdots)\), the normalization factor in \eqref{eq:61.3} is obtained.
 
 For a system of fermions, the wave function \(\psi\) is an antisymmetrical combination of the products \eqref{eq:61.1}. For a system of two particles we have
-\begin{equation*}\archiveformula{\psi (\xi_{1}, \xi_{2}) = [ \psi_{p_{i}} (\xi_{1}) \psi_{p_{i}} (\xi_{2}) - \psi_{p_{i}} (\xi_{2}) \psi_{p_{i}} (\xi_{1}) ] / \sqrt{2}.}\tag{61.4}\label{eq:61.4}\end{equation*}
-
+\begin{equation*}\archiveformula{\psi(\xi_1,\xi_2)=\frac{\psi_{p_1}(\xi_1)\psi_{p_2}(\xi_2)-\psi_{p_1}(\xi_2)\psi_{p_2}(\xi_1)}{\sqrt2}.}\tag{61.4}\label{eq:61.4}\end{equation*}
 For the general case of \(N\) particles, the wave function can be written in the
-
-\archivenote{† The integration over \(\xi\) is conventionally understood in §\hyperref[sec:63]{\S~63}–65 as including integration over the coordinates and summation over \(\sigma\)}
+% The coordinate and spin integration convention is attached above.
 % Source PDF p. 244
 form of a determinant
-\begin{equation*}\archiveformula{\psi_{N_{1} N_{2}} \ldots = \frac{1}{\sqrt{N !}} \left| \begin{array}{c c c c} \psi_{p_{1}} (\xi_{1}) & \psi_{p_{1}} (\xi_{2}) & \dots & \psi_{p_{1}} (\xi_{N}) \\ \psi_{p_{2}} (\xi_{1}) & \psi_{p_{2}} (\xi_{2}) & \dots & \psi_{p_{2}} (\xi_{N}) \\ \dots & \dots & \dots \\ \psi_{p_{N}} (\xi_{1}) & \psi_{p_{N}} (\xi_{2}) & \dots & \psi_{p_{N}} (\xi_{N}) \end{array} \right|.}\tag{61.5}\label{eq:61.5}\end{equation*}
-
+\begin{equation*}\archiveformula{\psi_{N_{1} N_{2}} \ldots = \frac{1}{\sqrt{N !}} \left| \begin{array}{c c c c} \psi_{p_{1}} (\xi_{1}) & \psi_{p_{1}} (\xi_{2}) & \dots & \psi_{p_{1}} (\xi_{N}) \\ \psi_{p_{2}} (\xi_{1}) & \psi_{p_{2}} (\xi_{2}) & \dots & \psi_{p_{2}} (\xi_{N}) \\ \vdots & \vdots & \ddots & \vdots \\ \psi_{p_N} (\xi_{1}) & \psi_{p_{N}} (\xi_{2}) & \dots & \psi_{p_{N}} (\xi_{N}) \end{array} \right|.}\tag{61.5}\label{eq:61.5}\end{equation*}
 Here an interchange of two particles corresponds to an interchange of two columns of the determinant, as a result of which the latter changes sign.
 
 The following important result is a consequence of the expression \eqref{eq:61.5}. If among the numbers \(p_1, p_2, \ldots\) two are the same, two rows of the determinant are the same, and it therefore vanishes identically. It will be different from zero only when all the numbers \(p_1, p_2, \ldots\) are different. Thus, in a system consisting of identical fermions, no two (or more) particles can be in the same state at the same time. This is called Pauli's principle (1925).

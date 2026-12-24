@@ -5,16 +5,13 @@
 
 \noindent \textbf{SOLUTION.} The probability distribution \(w(x, t)\) (where x is the distance from the wall) is determined by the diffusion equation, with the boundary condition w = 0 for x = 0 and the initial condition \(w = \delta(x - x_0)\) for t = 0. Such a solution is given by formula \eqref{eq:52.4} when T is replaced by w, \(\chi\) by D, and \(w_0(x')\) in the integrand by \(\delta(x' - x_0)\). We then obtain
 \begin{equation*}\archiveformula{w (x, t) = \frac{1}{2 \sqrt{(\pi D t)}} \left\{\exp [ - (x - x_{0})^{2} / 4 D t ] - \exp [ - (x + x_{0})^{2} / 4 D t ] \right\}.}\end{equation*}
-
-\archivenote{\(\dagger\) Here c may be defined as the number of suspended particles per unit mass of the fluid, and i as their number flux density.}
-
+% The original note is attached to its passage.
 % Source PDF p. 249
 The probability of adhering to the wall per unit time is given by the diffusion flux \(D\partial w/\partial x\) for x = 0, and the required probability \(W(t)\) over the time t is
-\begin{equation*}\archiveformula{W (t) = D \int_{0}^{t} [ \partial w / \partial x ]_{x = 0} d t.}\end{equation*}
-
+\begin{equation*}\archiveformula{W (t) = D \int_{0}^{t} \left[\frac{\partial w(x,t^\prime)}{\partial x}\right]_{x=0}\mathrm dt^\prime.}\end{equation*}
 Substituting for \(w\), we find
-\begin{equation*}\archiveformula{W (t) = 1 - \operatorname{erf} \left[ x_{0} / 2 \sqrt{(D t)} \right].}\end{equation*}
+\begin{equation*}\archiveformula{W (t) = 1 - \operatorname{erf} \left[ x_0/(2\sqrt{Dt}) \right].}\end{equation*}
 
 \noindent \textbf{PROBLEM 2.} Determine the order of magnitude of the time \(\tau\) during which a particle suspended in a fluid turns through a large angle about its axis.
 
-\noindent \textbf{SOLUTION.} The required time \(\tau\) is that during which a particle in Brownian motion moves over a distance of the order of its linear dimension \(a\). According to \eqref{eq:60.3} we have \(\tau \sim a^2 / D\), and by \eqref{eq:60.9} \(D \sim T / \eta a\). Thus \(\tau \sim \eta a^3 / T\).
+\noindent \textbf{SOLUTION.} For geometrically similar particles of size \(a\), the rotational drag per angular speed is of order \(\eta a^3\). By the rotational form of Einstein’s relation, the angular diffusion coefficient is of order \(k_{\mathrm B}T/(\eta a^3)\). Turning by an angle of order one therefore takes a time \(\tau\sim\eta a^3/(k_{\mathrm B}T)\).

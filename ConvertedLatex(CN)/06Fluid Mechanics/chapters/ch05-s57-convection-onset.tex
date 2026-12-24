@@ -10,17 +10,14 @@
 \begin{equation*}\archiveformula{T^{\prime} = T_{0}^{\prime} + \tau , \quad p^{\prime} = p_{0}^{\prime} + \rho w}\tag{57.1}\label{eq:57.1}\end{equation*}
 的形式, 其中 \(T_0'\) 和 \(p_0'\) 是静止流体的相应参量, 而 \(\tau\) 和 \(w\) 是扰动. \(T_0'\) 和 \(p_0'\) 满足方程
 \begin{equation*}\archiveformula{\Delta T_{0}^{\prime} = \frac{\mathrm{d}^{2} T_{0}^{\prime}}{\mathrm{d} z^{2}} = 0, \quad \frac{\mathrm{d} p_{0}^{\prime}}{\mathrm{d} z} = \rho g \beta T_{0}^{\prime}.}\end{equation*}
-
 从第一个方程得到 \(T_0' = -Az\) ，其中 \(A\) 是常量；在我们所关心的从下部加热流体的情况下，该常量 \(A > 0\) 。
 
 在方程 \eqref{eq:56.4}, \eqref{eq:56.5} 中, \(\pmb{v}\) (未受扰动的速度为零), \(\tau\) 和 \(w\) 是小量. 忽略二次项并认为扰动对时间的依赖关系表现为 \(\mathrm{e}^{-\mathrm{i}\omega t}\), 我们得到方程
 \begin{equation*}\archiveformula{\begin{array}{c} - \mathrm{i} \omega \boldsymbol{v} = - \nabla w + \nu \Delta \boldsymbol{v} - \beta \tau \boldsymbol{g}, \\ - \mathrm{i} \omega \tau - A v_{z} = \chi \Delta \tau , \\ \operatorname{div} \boldsymbol{v} = 0. \end{array}}\end{equation*}
-
 最好把这些方程写为无量纲形式，为此引入其中所有量的度量单位：对于长度、频率、速度、压强和温度，这分别是 \(h, \nu / h^2, \nu / h, \rho \nu^2 / h^2\) 和 \(Ah\nu / \chi\) 。在本节下文中（包括习题），所有字母均表示相应的无量纲量。方程的形式变为
 \begin{equation*}\archiveformula{- \mathrm{i} \omega \boldsymbol{v} = - \nabla w + \Delta \boldsymbol{v} + R a \tau \boldsymbol{n},}\tag{57.2}\label{eq:57.2}\end{equation*}
 \begin{equation*}\archiveformula{- \mathrm{i} \omega \tau P r = \Delta \tau + v_{z},}\tag{57.3}\label{eq:57.3}\end{equation*}
 \begin{equation*}\archiveformula{\operatorname{div} \boldsymbol{v} = 0}\tag{57.4}\label{eq:57.4}\end{equation*}
-
 (n 是 z 轴方向上的单位矢量, 它竖直向上). 这里明显出现无量纲参数 Ra 和 Pr. 如果与流体接触的固体表面保持恒定的温度, 则在这部分表面上应当成立条件\footnote{我们考虑与理想传热壁面相对应的最简单的边界条件. 当壁面的热导率有限时, 在方程组中还应当补充壁面中的热传导方程. 我们也不考虑流体具有自由面的情况. 在这样的情况下, 严格地说, 应当考虑由扰动导致的自由面变形, 以及由此产生的表面张力.}
 \begin{equation*}\archiveformula{\boldsymbol{v} = 0, \quad \tau = 0.}\tag{57.5}\label{eq:57.5}\end{equation*}
 
@@ -29,23 +26,16 @@
 
 静止流体的对流不稳定性问题具有以下特征：所有本征值 \(i\omega\) 都是实数，使得扰动单调衰减或增强，没有振荡。所以，静止流体失稳所导致的稳定运动是定常的。对于流体充满封闭带状区域并且在壁面上满足边界条件 \eqref{eq:57.5} 的情况，我们来证明这个结论\footnote{我们按照 B. C. 索罗金 (1953) 的结果给出这个推导过程和下面的变分原理表述.} 。
 
-让方程 \eqref{eq:57.2} 和 \eqref{eq:57.3} 分别乘以 \(v^{*}\) 和 \(\tau^{*}\), 然后沿带状区域积分. 对 \(v^{*} \cdot \Delta v\) 和 \(\tau^{*} \Delta \tau\) 这两项作分部积分②, 并注意到边界条件使区域边界上的积分为零, 我们得到
+让方程 \eqref{eq:57.2} 和 \eqref{eq:57.3} 分别乘以 \(v^{*}\) 和 \(\tau^{*}\), 然后沿带状区域积分. 对 \(v^{*} \cdot \Delta v\) 和 \(\tau^{*} \Delta \tau\) 这两项作分部积分\footnote{利用等式\(\begin{array}{r}\pmb {v}^{*}\cdot \Delta \pmb {v} = -\pmb{v}^{*}\cdot \operatorname{rot}\operatorname{rot}\pmb {v} = \operatorname{div}(\pmb {v}^{*}\times \operatorname{rot}\pmb {v}) - |\operatorname{rot}\pmb {v}|^{2},\\ \tau^{*}\Delta \tau = \operatorname{div}(\tau^{*}\nabla \tau) - |\nabla \tau |^{2},\\ \pmb {v}\cdot \nabla \pmb {w} = \operatorname{div}(\pmb {w}\pmb {v}). \end{array}\)}, 并注意到边界条件使区域边界上的积分为零, 我们得到
 \begin{equation*}\archiveformula{\begin{array}{l} - \mathrm{i} \omega \int | \boldsymbol{v} |^{2} \mathrm{d} V = \int(- | \operatorname{rot} \boldsymbol{v} |^{2} + R a \tau v_{z}^{*}) \mathrm{d} V, \\ - \mathrm{i} \omega P r \int | \tau |^{2} \mathrm{d} V = \int(- | \nabla \tau |^{2} + \tau^{*} v_{z}) \mathrm{d} V. \end{array}}\tag{57.6}\label{eq:57.6}\end{equation*}
-
 取这些等式的复共轭并与原来的等式相减, 我们求出
 \begin{equation*}\archiveformula{\begin{array}{l} - \mathrm{i} (\omega + \omega^{*}) \int | \boldsymbol{v} |^{2} \mathrm{d} V = R a \int(\tau v_{z}^{*} - \tau^{*} v_{z}) \mathrm{d} V, \\ - \mathrm{i} (\omega + \omega^{*}) P r \int | \tau |^{2} \mathrm{d} V = - \int(\tau v_{z}^{*} - \tau^{*} v_{z}) \mathrm{d} V. \end{array}}\end{equation*}
-
 最后, 第二个等式乘以 \(R a\) 并与第一个等式相加, 得到
 \begin{equation*}\archiveformula{\operatorname{Re} \omega \int(| \boldsymbol{v} |^{2} + R a P r | \tau |^{2}) \mathrm{d} V = 0.}\end{equation*}
-
 因为积分恒为正, 这就是所需结果 \(\mathbf{Re}\omega = 0^{③}\). 我们指出, \(A < 0\) (流体受热上
-
-\archivenote{② 利用等式}
-
-\archivenote{\(\begin{array}{r}\pmb {v}^{*}\cdot \Delta \pmb {v} = -\pmb{v}^{*}\cdot \operatorname{rot}\operatorname{rot}\pmb {v} = \operatorname{div}(\pmb {v}^{*}\times \operatorname{rot}\pmb {v}) - |\operatorname{rot}\pmb {v}|^{2},\\ \tau^{*}\Delta \tau = \operatorname{div}(\tau^{*}\nabla \tau) - |\nabla \tau |^{2},\\ \pmb {v}\cdot \nabla \pmb {w} = \operatorname{div}(\pmb {w}\pmb {v}). \end{array}\)}
-
+% 原注已归入引用处。
+% 原注已归入引用处。
 \archivenote{③ 从数学观点看，上述推导归结为证明方程组 \eqref{eq:57.2}—\eqref{eq:57.4} 的自共轭性。从物理观点看，可以用以下方法来解释导致这个结果的原因。设一个流体微元受到扰动后开始移动，例如向上移动。它在移动到周围流体温度稍低的地方后会因为热传导而冷却，但仍然比周围介质更热。所以，作用在流体微元上的浮力指向上方，它将继续沿原方向运动。至于究竟是减速运动还是加速运动，则取决于温度梯度与各种耗散系数之间的关系。无论那一种情况，都不会出现振动，因为没有“回复力”。我们指出，当存在自由面时，回复力会由于表面张力而出现，因为表面张力使已经变形的表面有变平的趋势，而在考虑这种力时，上述结论已经不再成立。}
-
 % Source PDF p. 263
 升) 在形式上对应着 \(R a < 0\), 这时积分可以为零, 于是 \(\mathrm{i}\omega\) 可以是复数.
 
@@ -53,7 +43,6 @@
 \begin{equation*}\archiveformula{- \gamma = \frac{J}{N},}\tag{57.7}\label{eq:57.7}\end{equation*}
 其中 \(J\) 和 \(N\) 表示积分
 \begin{equation*}\archiveformula{\begin{array}{l} {J = \int[ (\mathrm{rot} \pmb {v})^{2} + R a (\nabla \tau)^{2} - 2 R a \tau v_{z} ] \mathrm{d} V,} \\ {N = \int(\pmb {v}^{2} + R a P r \tau^{2}) \mathrm{d} V} \end{array}}\tag{57.8}\label{eq:57.8}\end{equation*}
-
 (假设 \(\pmb{v}\) 和 \(\tau\) 是实函数). 众所周知, 自共轭线性微分算子的本征值问题具有变分表述, 这种表述恰好基于形如 \eqref{eq:57.7}, \eqref{eq:57.8} 的表达式. 把 \(J\) 和 \(N\) 看做函数 \(\pmb{v}\) 和 \(\tau\) 的泛函, 要求 \(J\) 在 \(\operatorname{div} \pmb{v} = 0\) 和 \(N = 1\) 的附加条件下具有极值, 后者起“归一化条件”的作用. 按照变分学一般法则, 我们组成变分方程
 \begin{equation*}\archiveformula{\delta J + \gamma \delta N - \int 2 w \delta(\operatorname{div} \boldsymbol{v}) \mathrm{d} V = 0,}\tag{57.9}\label{eq:57.9}\end{equation*}
 其中的常量 \(\gamma\) 和函数 \(w(r)\) 起待定的拉格朗日乘子的作用. 如果计算其中的变分 (这时要进行分部积分并考虑边界条件 \eqref{eq:57.5}), 再让独立变分 \(\delta v\) 和 \(\delta \tau\) 的相应表达式为零, 则确实得到方程 \eqref{eq:57.2}, \eqref{eq:57.3}. 从这样提出的变分问题计算出 \(J\) 值后, 按照 \eqref{eq:57.7} 就得出 \(-\gamma = -\gamma_1\) 的最小值, 即增强 (或衰减——这取决于 \(\gamma\) 的符号) 速度最快的扰动的增长率.
@@ -62,57 +51,42 @@
 
 对于有限扰动, 运动方程应当写为以下形式:
 \begin{equation*}\archiveformula{\begin{array}{l} \frac{\partial \boldsymbol{v}}{\partial t} = - \nabla w + \Delta \boldsymbol{v} + R a \tau \boldsymbol{n} - (\boldsymbol{v} \cdot \nabla) \boldsymbol{v}, \\ P r \frac{\partial \tau}{\partial t} = \Delta \tau + v_{z} - P r \boldsymbol{v} \cdot \nabla \tau , \end{array}}\tag{57.10}\label{eq:57.10}\end{equation*}
-
 它们与 \eqref{eq:57.2}, \eqref{eq:57.3} 的区别在于非线性项. 对于这些方程, 我们可以完全重复从方程 \eqref{eq:57.2}, \eqref{eq:57.3} 推导关系式 \eqref{eq:57.6}, \eqref{eq:57.7} 的上述过程. 根据等式 \(\operatorname{div} \pmb{v} = 0\),
-
 % Source PDF p. 264
 非线性项化为散度形式:
 \begin{equation*}\archiveformula{\boldsymbol{v} \cdot (\boldsymbol{v} \cdot \nabla) \boldsymbol{v} = \operatorname{div} \left(\frac{v^{2}}{2} \boldsymbol{v}\right), \quad \tau \boldsymbol{v} \cdot \nabla \tau = \operatorname{div} \left(\frac{\tau^{2}}{2} \boldsymbol{v}\right),}\end{equation*}
-
 从而在积分后消失. 所以, 我们最后得到关系式
 \begin{equation*}\archiveformula{\frac{1}{2} \frac{\mathrm{d} N}{\mathrm{d} t} = - J,}\end{equation*}
-
 它与等式 \eqref{eq:57.7} \(\gamma N = -J\) 的区别仅仅在于, 乘积 \(\gamma N\) 现在被改为对时间的导数. 根据上述变分原理, 对于任何函数 \(\pmb{v}\) 和 \(\tau\) 都有 \(-J \leqslant \gamma_1 N\), 所以
 \begin{equation*}\archiveformula{\frac{\mathrm{d} N (t)}{\mathrm{d} t} \leqslant 2 \gamma_{1} N (t),}\end{equation*}
-
 从而
 \begin{equation*}\archiveformula{N (t) \leqslant N (0) \mathrm{e}^{2 \gamma_{1} t}.}\tag{57.11}\label{eq:57.11}\end{equation*}
-
 但是, 在临界值以下 \((Ra < Ra_{\mathrm{cr}})\), 根据线性理论得到的包括最大增长率 \(\gamma_1\) 在内的所有增长率都是负的. 所以从 \eqref{eq:57.11} 可知, 当 \(t \to \infty\) 时 \(N(t) \to 0\), 又因为 \(N\) 中的被积函数严格为正, 所以函数 \(\pmb{v}\) 和 \(\tau\) 本身也趋于零.
 
 回到计算 \(R a_{\mathrm{cr}}\) 的问题. 因为所有本征值 \(\mathbf{i}\omega\) 都是实数, 所以当 \(R a = R a_{\mathrm{cr}}\) 时成立的等式 \(\gamma = 0\) 意味着 \(\omega = 0\). 于是, 临界值 \(R a_{\mathrm{cr}}\) 可以定义为方程组
 \begin{equation*}\archiveformula{\begin{array}{l} \Delta \boldsymbol{v} - \nabla w + R a \tau \boldsymbol{n} = 0, \\ \Delta \tau = - v_{z}, \\ \operatorname{div} \boldsymbol{v} = 0 \end{array}}\tag{57.12}\label{eq:57.12}\end{equation*}
-
 中的参数 \(R a\) 的最小本征值 (这个问题也有变分表述, 见习题 2). 我们注意到, 无论是方程 \eqref{eq:57.12} 本身, 还是它们的边界条件, 都不含有普朗特数 \(P r\). 所以, 对于具有相对给定位置的流体和固体, 由这些方程和条件确定的临界瑞利数也不依赖于组成流体的物质.
 
 最简单同时在理论上又很重要的一个问题，是关于两块无穷大水平平板之间的流体层在平板温度维持恒定且上板温度更低条件下的稳定性问题\footnote{这个问题最先是由贝纳尔通过实验提出的 (H. 贝纳尔, 1900), 瑞利也从理论上研究过 (瑞利, 1916).}.
 
 为了求解这个问题, 最好把方程组 \eqref{eq:57.12} 化为一个方程\footnote{珀柳和索思韦尔证明了这个问题中的 \(i\omega\) 是实数 (A. 珀柳, R. V. 索思韦尔, 1940).}. 对第一个方程应用算子 \(\operatorname{rot} \operatorname{rot} = \nabla \operatorname{div} - \Delta\), 然后取其 \(z\) 分量并使用其余两个方程, 得到
 \begin{equation*}\archiveformula{\Delta^{3} \tau = R a \Delta_{2} \tau}\tag{57.13}\label{eq:57.13}\end{equation*}
-
 % Source PDF p. 265
 (其中 \(\Delta_{2}=\partial^{2}/\partial x^{2}+\partial^{2}/\partial y^{2}\) 是二维拉普拉斯算子). 两块平板上的边界条件为:
 \begin{equation*}\archiveformula{\text{ \text{在} } z = 0, 1 \text{ \text{处} }, \quad \tau = 0, \quad v_{z} = 0, \quad {\frac{\partial v_{z}}{\partial z}} = 0}\end{equation*}
-
 (根据连续性方程, 后者等价于条件: 对于所有 \(x, y\) 均有 \(v_x = v_y = 0\) ). 根据 \eqref{eq:57.12} 中的第二个方程, 关于 \(v_z\) 的条件可以替换为关于 \(\tau\) 的高阶导数的条件:
 \begin{equation*}\archiveformula{\frac{\partial^{2} \tau}{\partial z^{2}} = 0, \quad \frac{\partial^{3} \tau}{\partial z^{3}} - k^{2} \frac{\partial \tau}{\partial z} = 0.}\end{equation*}
 
 我们寻求以下形式的 \(\tau\):
 \begin{equation*}\archiveformula{\tau = f (z) \varphi (x, y), \quad \varphi = \mathrm{e}^{\mathrm{i} k \cdot r}}\tag{57.14}\label{eq:57.14}\end{equation*}
-
 (其中 k 是 xy 平面上的矢量), 并且对于 \(f(z)\) 得到方程
 \begin{equation*}\archiveformula{\left(\frac{\mathrm{d}^{2}}{\mathrm{d} z^{2}} - k^{2}\right)^{3} f + R a k^{2} f = 0.}\end{equation*}
-
 这个方程的通解为函数 \(\cosh \mu z\) 和 \(\sinh \mu z\) 的线性组合, 这里
 \begin{equation*}\archiveformula{\mu^{2} = k^{2} - R a^{1 / 3} k^{2 / 3} 1^{1 / 3},}\end{equation*}
+并且取三个不同的根 \(1^{1/3}\). 该线性组合的系数取决于边界条件, 由此引出一组代数方程, 其相容条件给出一个超越方程, 它的根就定出依赖关系 \(k = k_n(Ra)\), \(n = 1, 2, \cdots\). 反函数 \(Ra = Ra_n(k)\) 在 \(k\) 取某些确定值时有极小值, 这些极小值中的最小值即给出临界值 \(Ra_{cr}\)\footnote{在以下书中可以找到计算细节：Гершуни Г.З., Жуховицкий Е.М. Конвективная устойчивость несжимаемой жидкости. Москва: Наука, 1972 (Gershuni G. Z., Zhukhovitskii E. M. Convective Stability of Incompressible Fluids. Jerusalem: Keter, 1976). 还可以参考在 114 页提到的钱德拉塞卡的书以及德拉津和雷德的书.}. 它等于 1708, 并且以 \(1/h\) 为度量单位时的相应波数值为 \(k_{cr} = 3.12\) (H. 杰弗里斯, 1928).
 
-并且取三个不同的根 \(1^{1/3}\). 该线性组合的系数取决于边界条件, 由此引出一组代数方程, 其相容条件给出一个超越方程, 它的根就定出依赖关系 \(k = k_n(Ra)\), \(n = 1, 2, \cdots\). 反函数 \(Ra = Ra_n(k)\) 在 \(k\) 取某些确定值时有极小值, 这些极小值中的最小值即给出临界值 \(Ra_{cr}^{①}\). 它等于 1708, 并且以 \(1/h\) 为度量单位时的相应波数值为 \(k_{cr} = 3.12\) (H. 杰弗里斯, 1928).
-
-因此, 如果厚度为 \(h\) 的水平流体层具有向下的温度梯度 \(A\), 则这层流体在以下条件下是不稳定的②:
-\begin{equation*}\archiveformula{\frac{g \beta A h^{3}}{\nu \chi} > 1708.}\tag{57.15}\label{eq:57.15}\end{equation*}
-
-当 \(R a > R a_{\mathrm{cr}}\) 时，在流体中会出现定常对流，这种运动在 \(xy\) 平面上是周期性的. 两块平板之间的全部空间分为诸多互相靠近的同样的单元, 每个单元内的流动都沿封闭迹线进行, 流体不会从一个单元流进另一个单元. 这些单元在边界面上形成某种栅格①. 临界值 \(k_{\mathrm{cr}}\) 确定了栅格的周期, 而不是它的对称图案. 线性运动方程允许 \eqref{eq:57.14} 中的函数 \(\varphi(x, y)\) 具有任何形式, 只要它满足方程 \((\Delta_2 - k^2)\varphi = 0\). 在线性理论的范围内无法消除这种不确定性. 看来, 应当实现某种“二维”运动结构, 使得在 \(xy\) 平面上只有一维周期性——在该平面上只有一族平行条带②.
-
-\archivenote{① 在以下书中可以找到计算细节：Гершуни Г.З., Жуховицкий Е.М. Конвективная устойчивость несжимаемой жидкости. Москва: Наука, 1972 (Gershuni G. Z., Zhukhovitskii E. M. Convective Stability of Incompressible Fluids. Jerusalem: Keter, 1976). 还可以参考在 114 页提到的钱德拉塞卡的书以及德拉津和雷德的书.}
-
-\archivenote{② 当 \(A\) 给定时, 该条件对于足够大的 \(h\) 总是成立的. 为了避免误解, 应当注意这里所讨论的厚度 \(h\) 应当使得由重力场造成的流体密度变化无关紧要. 所以, 这个判据不适用于较高的流体柱. 在这种情况下应当使用在 \hyperref[sec:4]{\S~4} 中得到的判据. 从这个判据可以看出, 只要温度梯度不是过大, 则无论流体柱高度如何, 都不会出现对流.}
+因此, 如果厚度为 \(h\) 的水平流体层具有向下的温度梯度 \(A\), 则这层流体在以下条件下是不稳定的\footnote{当 \(A\) 给定时, 该条件对于足够大的 \(h\) 总是成立的. 为了避免误解, 应当注意这里所讨论的厚度 \(h\) 应当使得由重力场造成的流体密度变化无关紧要. 所以, 这个判据不适用于较高的流体柱. 在这种情况下应当使用在 \hyperref[sec:4]{\S~4} 中得到的判据. 从这个判据可以看出, 只要温度梯度不是过大, 则无论流体柱高度如何, 都不会出现对流.}:
+\begin{equation*}\archiveformula{\frac{g \beta A h^{4}}{\nu \chi} > 1708.}\tag{57.15}\label{eq:57.15}\end{equation*}
+当 \(R a > R a_{\mathrm{cr}}\) 时，在流体中会出现定常对流，这种运动在 \(xy\) 平面上是周期性的. 两块平板之间的全部空间分为诸多互相靠近的同样的单元, 每个单元内的流动都沿封闭迹线进行, 流体不会从一个单元流进另一个单元. 这些单元在边界面上形成某种栅格\footnote{这种具有栅格结构的定常周期对流称为贝纳尔对流. ——译者}. 临界值 \(k_{\mathrm{cr}}\) 确定了栅格的周期, 而不是它的对称图案. 线性运动方程允许 \eqref{eq:57.14} 中的函数 \(\varphi(x, y)\) 具有任何形式, 只要它满足方程 \((\Delta_2 - k^2)\varphi = 0\). 在线性理论的范围内无法消除这种不确定性. 看来, 应当实现某种“二维”运动结构, 使得在 \(xy\) 平面上只有一维周期性——在该平面上只有一族平行条带\footnote{理论分析指出，在略大于 \(R a_{\mathrm{cr}}\) 的区域内，只有这种结构相对于小扰动是稳定的；“三维”棱柱结构是不稳定的。实验结果特别依赖于实验条件（包括容器侧壁的形状和尺寸），并且不是单值的。在许多情况下观察到的三维六边形结构看来与上部自由面上表面张力的影响有关，也与流体黏度对温度的依赖关系有关（在上述理论中当然把黏度 \(\nu\) 当做常量）。}.
+% 已合并至对应原文。
+% 已合并至对应原文。

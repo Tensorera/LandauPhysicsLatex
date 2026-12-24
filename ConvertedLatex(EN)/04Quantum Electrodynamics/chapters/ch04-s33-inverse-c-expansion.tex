@@ -1,81 +1,67 @@
 \setcounter{section}{32}\section{Expansion in powers of 1/c}\label{sec:33}
 
 % Source PDF p. 136
-We have seen in \hyperref[sec:21]{\S~21} that, in the non-relativistic limit \((v\to 0)\),
+In this section we keep the factors of \(c\) and \(\hbar\).\footnote{This section uses ordinary units.} In \hyperref[sec:21]{\S~21} we found that, in the non-relativistic limit \((v\to 0)\),
 two components \((\chi)\) of the bispinor \(\psi = \binom{\phi}{\chi}\) vanish.
-
-Hence \(\chi\ll\phi\) when the electron velocity is small. This leads to an approximate equation involving only the two-component quantity \(\phi\), obtained by a formal expansion of the wave function in powers of 1/c.
+Hence \(\|\chi\|\ll\|\phi\|\) when the electron velocity is small. This leads to an approximate equation involving only the two-component quantity \(\phi\), obtained by a formal expansion of the wave function in powers of 1/c.
 
 Dirac's equation for an electron in an external field may be written
 \begin{equation*}\archiveformula{i \hbar \frac{\partial \psi}{\partial t} = \left\{c \boldsymbol{\alpha} \cdot \left(\hat{\mathbf{p}} - \frac{e}{c} \mathbf{A}\right) + \beta m c^{2} + e \Phi \right\} \psi .}\tag{33.1}\label{eq:33.1}\end{equation*}
-
 The relativistic energy of the particle includes also its rest energy \(mc^{2}\). This must be excluded in arriving at the non-relativistic approximation, and we therefore replace \(\psi\) by a function \(\psi'\) defined as follows:
 \begin{equation*}\archiveformula{\psi = \psi^{\prime} e^{- i m c^{2} t / \hbar}.}\end{equation*}
-
 Then
 \begin{equation*}\archiveformula{\left(i \hbar \frac{\partial}{\partial t} + m c^{2}\right) \psi^{\prime} = \left\{c \boldsymbol{\alpha} \cdot \left(\hat{\mathbf{p}} - \frac{e}{c} \mathbf{A}\right) + \beta m c^{2} + e \Phi \right\} \psi^{\prime}.}\end{equation*}
-
 Substituting \(\psi' = \binom{\phi'}{\chi'}\), we obtain the equations
 \begin{equation*}\archiveformula{\left(i \hbar \frac{\partial}{\partial t} - e \Phi\right) \phi^{\prime} = c \boldsymbol{\sigma} \cdot \left(\hat{\mathbf{p}} - \frac{e}{c} \mathbf{A}\right) \chi^{\prime},}\tag{33.2}\label{eq:33.2}\end{equation*}
 \begin{equation*}\archiveformula{\left(i \hbar \frac{\partial}{\partial t} - e \Phi + 2 m c^{2}\right) \chi^{\prime} = c \boldsymbol{\sigma} \cdot \left(\hat{\mathbf{p}} - \frac{e}{c} \mathbf{A}\right) \phi^{\prime}.}\tag{33.3}\label{eq:33.3}\end{equation*}
-
 The primes to \(\phi\) and \(\chi\) will henceforth be omitted; this will cause no misunderstanding, since only the transformed function \(\psi'\) is used in the present section.
-
-\archivenote{† In this section, ordinary units are used.}
+% The unit convention is stated at the beginning of the section.
 
 % Source PDF p. 137
 In the first approximation, only the term \(2mc^2\chi\) is retained on the left-hand side of \eqref{eq:33.3}, which gives
 \begin{equation*}\archiveformula{\chi = \frac{1}{2 m c} \boldsymbol{\sigma} \cdot \left(\hat{\mathbf{p}} - \frac{e}{c} \mathbf{A}\right) \phi}\tag{33.4}\label{eq:33.4}\end{equation*}
-
 (thus \(\chi \sim \phi / c\) ). Substitution of this in \eqref{eq:33.2} gives
 \begin{equation*}\archiveformula{\left(i \hbar \frac{\partial}{\partial t} - e \Phi\right) \phi = \frac{1}{2 m} \left(\boldsymbol{\sigma} \cdot \left(\hat{\mathbf{p}} - \frac{e}{c} \mathbf{A}\right)\right)^{2} \phi .}\end{equation*}
 
 For the Pauli matrices we have the relation
 \begin{equation*}\archiveformula{(\boldsymbol{\sigma} \cdot \mathbf{a}) (\boldsymbol{\sigma} \cdot \mathbf{b}) = \mathbf{a} \cdot \mathbf{b} + i \boldsymbol{\sigma} \cdot \mathbf{a} \times \mathbf{b},}\tag{33.5}\label{eq:33.5}\end{equation*}
-where a and b are arbitrary vectors (see \eqref{eq:20.9}). In the present case, \(a = b = \hat{p} - eA/c\), but the vector product \(a \times b\) is not zero, since \(\hat{p}\) and A do not commute:
-\begin{equation*}\archiveformula{\begin{array}{r l} \left[ \left(\hat{\mathbf{p}} - \frac{e}{c} \mathbf{A}\right) \times \left(\hat{\mathbf{p}} - \frac{e}{c} \mathbf{A}\right) \right] \phi & = i \frac{e \hbar}{c} \{\mathbf{A} \times \nabla + \nabla \times \mathbf{A} \} \phi \\ & = i \frac{e \hbar}{c} \operatorname{curl} \mathbf{A} \cdot \phi . \end{array}}\end{equation*}
-
+by \eqref{eq:20.9}, with operator products in the displayed order. Here \(\mathbf a=\mathbf b=\boldsymbol\pi=\hat{\mathbf p}-e\mathbf A/c\). The components of \(\boldsymbol\pi\) need not commute, so their cross product is
+\begin{equation*}\archiveformula{\bigl[(\boldsymbol\pi\times\boldsymbol\pi)_k\bigr]\phi=\tfrac12\epsilon_{kij}[\pi_i,\pi_j]\phi=\tfrac{ie\hbar}{c}H_k\phi.}\end{equation*}
 Thus
 \begin{equation*}\archiveformula{\left(\boldsymbol{\sigma} \cdot \left(\hat{\mathbf{p}} - \frac{e}{c} \mathbf{A}\right)\right)^{2} = \left(\hat{\mathbf{p}} - \frac{e}{c} \mathbf{A}\right)^{2} - \frac{e \hbar}{c} \boldsymbol{\sigma} \cdot \mathbf{H},}\tag{33.6}\label{eq:33.6}\end{equation*}
-where H = curl A is the magnetic field, and for \(\phi\) we obtain the equation
+where \(\mathbf H=\nabla\times\mathbf A\) is the magnetic field, and for \(\phi\) we obtain the equation
 \begin{equation*}\archiveformula{i \hbar \frac{\partial \phi}{\partial t} = \hat{H} \phi = \left[ \frac{1}{2 m} \left(\hat{\mathbf{p}} - \frac{e}{c} \mathbf{A}\right)^{2} + e \Phi - \frac{e \hbar}{2 m c} \boldsymbol{\sigma} \cdot \mathbf{H} \right] \phi .}\tag{33.7}\label{eq:33.7}\end{equation*}
 
 This is Pauli's equation. It differs from the non-relativistic Schrödinger's equation by the last term in the Hamiltonian, which has the form of the potential energy of a magnetic dipole in the external field (cf. QM, §111). Thus, in the first approximation (with respect to \(1/c\) ), the electron behaves as a particle having both a charge and a magnetic moment
 \begin{equation*}\archiveformula{\boldsymbol{\mu} = \frac{e}{m c} \hbar \mathbf{s}.}\tag{33.8}\label{eq:33.8}\end{equation*}
-
-The gyromagnetic ratio e/mc is twice its value for a magnetic moment due to orbital motion. †
-
-\archivenote{\(\dagger\) This remarkable result was first derived by P. A. M. Dirac in 1928. The two-component wave function satisfying equation \eqref{eq:33.7} was introduced by W. Pauli (1927), before Dirac's discovery of his equation.}
+The gyromagnetic ratio e/mc is twice its value for a magnetic moment due to orbital motion.\footnote{P. A. M. Dirac derived this factor in 1928. W. Pauli introduced the two-component wave function in 1927.}
+% The historical note now follows the gyromagnetic ratio.
 
 % Source PDF p. 138
-The density \(\rho = \psi^{*}\psi = \phi^{*}\phi +\chi^{*}\chi\). The second term must be omitted in the first approximation, so that \(\rho = |\phi |^2\), as would be expected for Schrödinger's equation.
+The density is \(\rho = \psi^{*}\psi = \phi^{*}\phi +\chi^{*}\chi\). The second term must be omitted in the first approximation, so that \(\rho = |\phi |^2\), as would be expected for Schrödinger's equation.
 
 The current density is
 \begin{equation*}\archiveformula{\begin{array}{r l} \mathbf{j} & = c \psi^{*} \boldsymbol{\alpha} \psi \\ & = c (\phi^{*} \boldsymbol{\sigma} \chi + \chi^{*} \boldsymbol{\sigma} \phi). \end{array}}\end{equation*}
-
 We substitute here, from \eqref{eq:33.4},
 \begin{equation*}\archiveformula{\chi = \frac{1}{2 m c} \boldsymbol{\sigma} \cdot \left(- i \hbar \nabla - \frac{e}{c} \mathbf{A}\right) \phi ,}\end{equation*}
 \begin{equation*}\archiveformula{\chi^{*} = \frac{1}{2 m c} \left(i \hbar \nabla - \frac{e}{c} \mathbf{A}\right) \phi^{*} \cdot \boldsymbol{\sigma},}\end{equation*}
 and transform the products containing two factors \(\sigma\) by means of \eqref{eq:33.5} in the form
 \begin{equation*}\archiveformula{(\boldsymbol{\sigma} \cdot \mathbf{a}) \boldsymbol{\sigma} = \mathbf{a} + i \boldsymbol{\sigma} \times \mathbf{a}, \quad \boldsymbol{\sigma} (\boldsymbol{\sigma} \cdot \mathbf{a}) = \mathbf{a} + i \mathbf{a} \times \boldsymbol{\sigma}.}\tag{33.9}\label{eq:33.9}\end{equation*}
-
 The result is
-\begin{equation*}\archiveformula{\mathbf{j} = \frac{i \hbar}{2 m} (\phi \nabla \phi^{*} - \phi^{*} \nabla \phi) - \frac{e}{m c} \mathbf{A} \phi^{*} \phi + \frac{\hbar}{2 m} \operatorname{curl} (\phi^{*} \sigma \phi),}\tag{33.10}\label{eq:33.10}\end{equation*}
+\begin{equation*}\archiveformula{\mathbf j=\frac{i\hbar}{2m}\bigl[(\nabla\phi^*)\phi-\phi^*\nabla\phi\bigr]-\frac{e}{mc}\mathbf A\,\phi^*\phi+\frac{\hbar}{2m}\nabla\times(\phi^*\boldsymbol\sigma\phi).}\tag{33.10}\label{eq:33.10}\end{equation*}
 in agreement with the expression in the non-relativistic theory, QM (115.4).
 
-Let us now derive\footnote{The method used here is due to V. B. Berestetskiř and L. D. Landau (1949).} the second approximation, continuing the expansion as far as terms of order \(1/c^{2}\), and assuming that there is only an electric external field \((\mathbf{A}=0)\).
+Let us now derive\footnote{The method used here is due to V. B. Berestetskiĭ and L. D. Landau (1949).} the second approximation, continuing the expansion as far as terms of order \(1/c^{2}\), and assuming that there is only an electric external field \((\mathbf{A}=0)\).
 
 First, we note that, when terms \(\sim1/c^{2}\) are included, the density is
 \begin{equation*}\archiveformula{\rho = | \phi |^{2} + | \chi |^{2} = | \phi |^{2} + \frac{\hbar^{2}}{4 m^{2} c^{2}} | \boldsymbol{\sigma} \cdot \nabla \phi |^{2}.}\end{equation*}
-
-This differs from the Schrödinger expression. In order to find (in the second approximation) the wave equation corresponding to Schrödinger's equation, we must replace \(\phi\) by another (two-component) function \(\phi_{Sch}\), for which the time-independent integral would be of the form \(\int|\phi_{Sch}|^{2}d^{3}x\), as it should be for Schrödinger's equation.
+This differs from the Schrödinger expression. In order to find (in the second approximation) the wave equation corresponding to Schrödinger's equation, we must replace \(\phi\) by another (two-component) function \(\phi_{\mathrm{Sch}}\), for which the time-independent integral would be of the form \(\int|\phi_{\mathrm{Sch}}|^{2}d^{3}x\), as it should be for Schrödinger's equation.
 
 To obtain the required transformation, we write the condition
 \begin{equation*}\archiveformula{\int \phi_{\mathrm{Sch}}^{*} \phi_{\mathrm{Sch}} d^{3} x = \int \left\{\phi^{*} \phi + \frac{\hbar^{2}}{4 m^{2} c^{2}} (\nabla \phi^{*} \cdot \boldsymbol{\sigma}) (\boldsymbol{\sigma} \cdot \nabla \phi) \right\} d^{3} x}\end{equation*}
 % Source PDF p. 139
 and integrate by parts:
 \begin{equation*}\archiveformula{\begin{array}{r l} \int(\nabla \phi^{*} \cdot \pmb {\sigma}) (\pmb {\sigma} \cdot \nabla \phi) d^{3} x & = - \int \phi^{*} (\pmb {\sigma} \cdot \nabla) (\pmb {\sigma} \cdot \nabla) \phi d^{3} x \\ & = - \int \phi^{*} \triangle \phi d^{3} x \end{array}}\end{equation*}
-
 (or the same with \(\phi\) and \(\phi^{*}\) interchanged). Thus
 \begin{equation*}\archiveformula{\int \phi_{\mathrm{Sch}}^{*} \phi_{\mathrm{Sch}} d^{3} x = \int \left\{\phi^{*} \phi - \frac{\hbar^{2}}{8 m^{2} c^{2}} (\phi^{*} \triangle \phi + \phi \triangle \phi^{*}) \right\} d^{3} x,}\end{equation*}
 whence it is evident that
@@ -83,21 +69,21 @@ whence it is evident that
 
 To simplify the notation we shall assume a stationary state, replacing the operator \(i\hbar \partial /\partial t\) by the energy \(\varepsilon\) (with the rest energy subtracted). In the next approximation after \eqref{eq:33.4} we have from \eqref{eq:33.3}
 \begin{equation*}\archiveformula{\chi = \frac{1}{2 m c} \left(1 - \frac{\varepsilon - e \Phi}{2 m c^{2}}\right) (\boldsymbol{\sigma} \cdot \hat{\mathbf{p}}) \phi .}\end{equation*}
-
 This is to be substituted in \eqref{eq:33.2} and \(\phi\) then replaced by \(\phi_{\mathrm{Sch}}\) according to \eqref{eq:33.11}, omitting all terms of higher order than \(1 / c^2\). A simple calculation leads to an equation for \(\phi_{\mathrm{Sch}}\) in the form \(\varepsilon \phi_{\mathrm{Sch}} = \hat{H}\phi_{\mathrm{Sch}}\), where the Hamiltonian is
 \begin{equation*}\archiveformula{\hat{H} = \frac{\hat{\mathbf{p}}^{2}}{2 m} + e \Phi - \frac{\hat{\mathbf{p}}^{4}}{8 m^{3} c^{2}} + \frac{e}{4 m^{2} c^{2}} \left\{\left(\boldsymbol{\sigma} \cdot \hat{\mathbf{p}}\right) \Phi \left(\boldsymbol{\sigma} \cdot \hat{\mathbf{p}}\right) - \frac{1}{2} \left(\hat{\mathbf{p}}^{2} \Phi + \Phi \hat{\mathbf{p}}^{2}\right) \right\}.}\end{equation*}
-
 The expression in the braces is transformed by means of the formulae
-\begin{equation*}\archiveformula{\begin{array}{r l} (\boldsymbol{\sigma} \cdot \hat{\mathbf{p}}) \Phi (\boldsymbol{\sigma} \cdot \hat{\mathbf{p}}) & = \Phi \hat{\mathbf{p}}^{2} + (\boldsymbol{\sigma} \cdot \hat{\mathbf{p}} \Phi) (\boldsymbol{\sigma} \cdot \hat{\mathbf{p}}) \\ & = \Phi \hat{\mathbf{p}}^{2} + i \hbar (\boldsymbol{\sigma} \cdot \mathbf{E}) (\boldsymbol{\sigma} \cdot \hat{\mathbf{p}}), \end{array}}\end{equation*}
-\begin{equation*}\archiveformula{\hat{\mathbf{p}}^{2} \boldsymbol{\Phi} - \boldsymbol{\Phi} \hat{\mathbf{p}}^{2} = - \hbar^{2} \triangle \boldsymbol{\Phi} + 2 i \hbar \mathbf{E} \cdot \hat{\mathbf{p}},}\end{equation*}
+\begin{equation*}\archiveformula{\begin{array}{r l} (\boldsymbol{\sigma} \cdot \hat{\mathbf{p}}) \Phi (\boldsymbol{\sigma} \cdot \hat{\mathbf{p}}) & = \Phi \hat{\mathbf{p}}^{2} + [\boldsymbol\sigma\cdot\hat{\mathbf p},\Phi](\boldsymbol\sigma\cdot\hat{\mathbf p}) \\ & = \Phi \hat{\mathbf{p}}^{2} + i \hbar (\boldsymbol{\sigma} \cdot \mathbf{E}) (\boldsymbol{\sigma} \cdot \hat{\mathbf{p}}), \end{array}}\end{equation*}
+\begin{equation*}\archiveformula{\hat{\mathbf{p}}^{2} \Phi - \Phi \hat{\mathbf{p}}^{2} = - \hbar^{2} \triangle \Phi + 2 i \hbar \mathbf{E} \cdot \hat{\mathbf{p}},}\end{equation*}
 where \(E = -\nabla\Phi\) is the electric field. The final expression for the Hamiltonian is
 \begin{equation*}\archiveformula{\hat{H} = \frac{\hat{\mathbf{p}}^{2}}{2 m} + e \Phi - \frac{\hat{\mathbf{p}}^{4}}{8 m^{3} c^{2}} - \frac{e \hbar}{4 m^{2} c^{2}} \boldsymbol{\sigma} \cdot \mathbf{E} \times \hat{\mathbf{p}} - \frac{e \hbar^{2}}{8 m^{2} c^{2}} \operatorname{div} \mathbf{E}.}\tag{33.12}\label{eq:33.12}\end{equation*}
 
-The last three terms are the required corrections of order \(1/c^{2}\). The first of these three terms is due to the relativistic dependence of the kinetic energy on the momentum (the expansion of the difference \(c\sqrt{(\mathbf{p}^{2}+m^{2}c^{2})-mc^{2}}\) ). The second, which may be called the spin-orbit interaction energy, is the energy of the interaction of the moving magnetic moment with the electric field.† The last is zero except at points where there are charges creating the external field (for instance, in the Coulomb field of a point charge \(Ze\), \(\Delta\Phi = -4\pi Ze\delta(\mathbf{r})\) ) (C. G. Darwin, 1928).
+The last three terms are the required corrections of order \(1/c^{2}\). The first of these three terms is due to the relativistic dependence of the kinetic energy on the momentum (the expansion of the difference \(c\sqrt{\mathbf p^2+m^2c^2}-mc^2\) ). The second, which may be called the spin-orbit interaction energy, is the energy of the
+% Source PDF p. 140
+interaction of the moving magnetic moment with the electric field.\footnote{Using \eqref{eq:33.8} and \(\mathbf v=\mathbf p/m\), this term is \(-\boldsymbol\mu\cdot(\mathbf E\times\mathbf v)/(2c)\). The instantaneous rest-frame magnetic field is \(\mathbf H=\mathbf E\times\mathbf v/c\) to this order. The additional factor \(\tfrac12\) results from the Thomas precession of the instantaneous rest frame combined with the Dirac magnetic moment. See \hyperref[sec:41]{\S~41} (L. H. Thomas, 1926).} The last is zero except at points where there are charges creating the external field (for instance, in the Coulomb field of a point charge \(Ze\), \(\Delta\Phi = -4\pi Ze\delta(\mathbf{r})\) ) (C. G. Darwin, 1928).
 
 % Source PDF p. 140
 If the electric field is centrally symmetric, then
 \begin{equation*}\archiveformula{\mathbf{E} = - \frac{\mathbf{r}}{r} \frac{d \Phi}{d r},}\end{equation*}
 and the spin-orbit interaction operator can be put in the form
 \begin{equation*}\archiveformula{\frac{e \hbar}{4 m^{2} c^{2} r} \boldsymbol{\sigma} \cdot \mathbf{r} \times \hat{\mathbf{p}} \frac{d \Phi}{d r} = \frac{\hbar^{2}}{2 m^{2} c^{2} r} \frac{d U}{d r} \hat{\mathbf{l}} \cdot \hat{\mathbf{s}},}\tag{33.13}\label{eq:33.13}\end{equation*}
-where \(\hat{I}\) is the orbital angular momentum operator, \(\hat{s}=\frac{1}{2}\sigma\) is the electron spin operator, and \(U=e\Phi\) is the potential energy of the electron in the field.
+where \(\hat{\mathbf l}=\mathbf r\times\hat{\mathbf p}/\hbar\) is the orbital angular momentum in units of \(\hbar\), \(\hat{\mathbf s}=\tfrac12\boldsymbol\sigma\) is the electron spin operator, and \(U=e\Phi\) is the potential energy of the electron in the field.

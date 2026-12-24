@@ -1,77 +1,66 @@
 \setcounter{section}{94}\section{爱因斯坦方程}\label{sec:95}
 
 % Source PDF p. 320
-现在我们可以来推导引力场方程．这些方程可以从最小作用量原理 \(\delta(S_{\mathrm{m}} + S_{\mathrm{g}}) = 0\) 求得，此处的 \(S_{\mathrm{g}}\) 和 \(S_{\mathrm{m}}\) 分别是引力场的作用量与物质的作用量\footnote{引力场的变分原理由希尔伯特指出（D. Hilbert, 1915）.}.现在我们来对引力场，即 \(g_{ik}\) 诸量，进行变分.
+现在我们可以来推导引力场方程．这些方程可以从最小作用量原理 \(\delta(S_{\mathrm{m}} + S_{\mathrm{g}}) = 0\) 求得，此处的 \(S_{\mathrm{g}}\) 和 \(S_{\mathrm{m}}\) 分别是引力场的作用量\termEN{action function for the gravitational field}与物质的作用量\termEN{action of the matter}\footnote{引力场的变分原理由希尔伯特指出（D. Hilbert, 1915）.}.现在我们来对引力场，即 \(g_{ik}\) 诸量，进行变分.
 
 先来计算变分 \(\delta S_{\mathrm{g}}\).我们有
 \begin{equation*}\archiveformula{\begin{array}{r l} & {\delta \int R \sqrt{- g} \mathrm{d} \Omega = \delta \int g^{i k} R_{i k} \sqrt{- g} \mathrm{d} \Omega =} \\ & {\qquad = \int(R_{i k} \sqrt{- g} \delta g^{i k} + R_{i k} g^{i k} \delta \sqrt{- g} + g^{i k} \sqrt{- g} \delta R_{i k}) \mathrm{d} \Omega .} \end{array}}\end{equation*}
-
 从公式\eqref{eq:86.4}，我们得到
 \begin{equation*}\archiveformula{\delta \sqrt{- g} = - \frac{1}{2 \sqrt{- g}} \delta g = - \frac{1}{2} \sqrt{- g} g_{i k} \delta g^{i k},}\end{equation*}
-
 将它代入前一个方程，我们求得
 \begin{equation*}\archiveformula{\delta \int R \sqrt{- g} \mathrm{d} \Omega = \int \left(R_{i k} - \frac{1}{2} g_{i k} R\right) \delta g^{i k} \sqrt{- g} \mathrm{d} \Omega + \int g^{i k} \delta R_{i k} \sqrt{- g} \mathrm{d} \Omega .}\tag{95.1}\label{eq:95.1}\end{equation*}
+
 为了计算 \(\delta R_{ik}\) ，我们指出，虽然 \(\Gamma_{kl}^{i}\) 并不构成一个张量，但是它们的变分 \(\delta \Gamma_{kl}^{i}\) 却构成一个张量，这是因为 \(\Gamma_{il}^{k} A_{k} \mathrm{d}x^{l}\) 是一个矢量从某一点 \(P\) 平行移动到一个与之相距无限近的一点 \(P'\) 的变化（见\eqref{eq:85.5}式）。因此， \(\delta \Gamma_{il}^{k} A_{k} \mathrm{d}x^{l}\) 是两个矢量之差，这两个矢量是从 \(P\) 到 \(P'\) 的两次平行移动的结果（一次平行移动有不变的 \(\Gamma_{kl}^{i}\) ，另一次有变化的 \(\Gamma_{kl}^{i}\) ）。在同一点的两个矢量之差是一个矢量，所以 \(\delta \Gamma_{kl}^{i}\) 是一个张量。
 
 我们应用局域测地坐标系. 这时, 在给定的点, 所有的 \(\Gamma_{kl}^{i} = 0\). 利用 \(R_{ik}\) 的表达式 \eqref{eq:92.7}, 我们有 (记着, \(g^{ik}\) 的一阶导数现在为零)
 \begin{equation*}\archiveformula{g^{i k} \delta R_{i k} = g^{i k} \left\{\frac{\partial}{\partial x^{l}} \delta \Gamma_{i k}^{l} - \frac{\partial}{\partial x^{k}} \delta \Gamma_{i l}^{l} \right\} = g^{i k} \frac{\partial}{\partial x^{l}} \delta \Gamma_{i k}^{l} - g^{i l} \frac{\partial}{\partial x^{l}} \delta \Gamma_{i k}^{k} = \frac{\partial w^{l}}{\partial x^{l}},}\end{equation*}
 式中
 \begin{equation*}\archiveformula{w^{l} = g^{i k} \delta \Gamma_{i k}^{l} - g^{i l} \delta \Gamma_{i k}^{k}.}\end{equation*}
-
 既然 \(w^l\) 是一个矢量，我们可以把所得的关系在任意坐标系中写成如下形式
 \begin{equation*}\archiveformula{g^{i k} \delta R_{i k} = \frac{1}{\sqrt{- g}} \frac{\partial}{\partial x^{l}} (\sqrt{- g} w^{l})}\end{equation*}
-
 % Source PDF p. 321
 （用 \(w_{;l}^{l}\) 代替 \(\partial w^l /\partial x^l\) ，并利用\eqref{eq:86.9}式）.因此，(95.1）式右边的第二个积分等于
 \begin{equation*}\archiveformula{\int g^{i k} \delta R_{i k} \sqrt{- g} \mathrm{d} \Omega = \int \frac{\partial \sqrt{- g} w^{l}}{\partial x^{l}} \mathrm{d} \Omega ,}\end{equation*}
-
-利用高斯定理，可以变为 \(w^{l}\) 在包围整个四维体积的超曲面上的积分。既然场的变分在积分边界上为零，那么这一项应该为零。因此，变分 \(\delta S_{g}\) 等于 ①
+利用高斯定理，可以变为 \(w^{l}\) 在包围整个四维体积的超曲面上的积分。既然场的变分在积分边界上为零，那么这一项应该为零。因此，变分 \(\delta S_{g}\) 等于 \footnote{在此，我们指出一个有趣的情况。假如我们将 \(\Gamma_{kl}^{i}\) 作为独立变量， \(g_{ik}\) 作为常数，然后用 \(\Gamma_{kl}^{i}\) 的表达式\eqref{eq:86.3}来计算变分 \(\delta \int R\sqrt{-g}\mathrm{d}\Omega\) （用\eqref{eq:92.7}式的 \(R_{ik}\) ），则容易验证，其结果恒为零。反之，如果要求上述变分等于零，则也可以确定 \(\Gamma_{kl}^{i}\) 和度规张量间的关系。}
 \begin{equation*}\archiveformula{\delta S_{\mathrm{g}} = - \frac{c^{3}}{16 \pi k} \int \left(R_{i k} - \frac{1}{2} g_{i k} R\right) \delta g^{i k} \sqrt{- g} \mathrm{d} \Omega .}\tag{95.2}\label{eq:95.2}\end{equation*}
 
 我们指出，假如从场的作用量的表达式
 \begin{equation*}\archiveformula{S_{\mathrm{g}} = - \frac{c^{3}}{16 \pi k} \int G \sqrt{- g} \mathrm{d} \Omega}\end{equation*}
-
 出发，那么，我们就会得到
 \begin{equation*}\archiveformula{\delta S_{\mathrm{g}} = - \frac{c^{3}}{16 \pi k} \int \left\{\frac{\partial(G \sqrt{- g})}{\partial g^{i k}} - \frac{\partial}{\partial x^{l}} \frac{\partial(G \sqrt{- g})}{\partial \frac{\partial g^{i k}}{\partial x^{l}}} \right\} \delta g^{i k} \mathrm{d} \Omega .}\end{equation*}
-
 将此式与\eqref{eq:95.2}比较，我们得到下面的关系式：
 \begin{equation*}\archiveformula{R_{i k} - \frac{1}{2} g_{i k} R = \frac{1}{\sqrt{- g}} \left\{\frac{\partial(G \sqrt{- g})}{\partial g^{i k}} - \frac{\partial}{\partial x^{l}} \frac{\partial(G \sqrt{- g})}{\partial \frac{\partial g^{i k}}{\partial x^{l}}} \right\}.}\tag{95.3}\label{eq:95.3}\end{equation*}
 
 对于物质的作用量的变分，根据\eqref{eq:94.5}式立即可以写出
 \begin{equation*}\archiveformula{\delta S_{\mathrm{m}} = \frac{1}{2 c} \int T_{i k} \delta g^{i k} \sqrt{- g} \mathrm{d} \Omega ,}\tag{95.4}\label{eq:95.4}\end{equation*}
-式中， \(T_{ik}\) 是物质（包括电磁场在内）的能量动量张量。由于引力常数太小，只有对于质量足够大的物体，引力相互作用才起作用。因此，在研究引力场时，我们通常应该讨论宏观物体。与此相应，对于 \(T_{ik}\) ，我们通常应当用表达式\eqref{eq:94.9}。
+式中， \(T_{ik}\) 是物质（包括电磁场在内）的能量动量张量。由于引力常数太小，只有对于质量足够大的物体，引力相互作用\termEN{gravitational interaction}才起作用。因此，在研究引力场时，我们通常应该讨论宏观物体。与此相应，对于 \(T_{ik}\) ，我们通常应当用表达式\eqref{eq:94.9}。
 
 因此，从最小作用量原理 \(\delta S_{\mathrm{m}} + \delta S_{\mathrm{g}} = 0\) ，我们求得：
 \begin{equation*}\archiveformula{- \frac{c^{3}}{16 \pi k} \int \left(R_{i k} - \frac{1}{2} g_{i k} R - \frac{8 \pi k}{c^{4}} T_{i k}\right) \delta g^{i k} \sqrt{- g} \mathrm{d} \Omega = 0,}\end{equation*}
 
-① 在此，我们指出一个有趣的情况。假如我们将 \(\Gamma_{kl}^{i}\) 作为独立变量， \(g_{ik}\) 作为常数，然后用 \(\Gamma_{kl}^{i}\) 的表达式\eqref{eq:86.3}来计算变分 \(\delta \int R\sqrt{-g}\mathrm{d}\Omega\) （用\eqref{eq:92.7}式的 \(R_{ik}\) ），则容易验证，其结果恒为零。反之，如果要求上述变分等于零，则也可以确定 \(\Gamma_{kl}^{i}\) 和度规张量间的关系。
-
+% 原注已归入引用处。
 % Source PDF p. 322
 由于 \(\delta g^{ik}\) 的任意性，从此得到：
 \begin{equation*}\archiveformula{R_{i k} - \frac{1}{2} g_{i k} R = \frac{8 \pi k}{c^{4}} T_{i k},}\tag{95.5}\label{eq:95.5}\end{equation*}
 或者，写成混合分量的形式，
 \begin{equation*}\archiveformula{R_{i}^{k} - \frac{1}{2} \delta_{i}^{k} R = \frac{8 \pi k}{c^{4}} T_{i}^{k}.}\tag{95.6}\label{eq:95.6}\end{equation*}
-
-这就是所求的引力场方程——广义相对论的基本方程。它们被称做爱因斯坦方程。
+这就是所求的引力场方程——广义相对论的基本方程。它们被称做爱因斯坦方程\termEN{Einstein equations}。
 
 将\eqref{eq:95.6}对于指标 \(i\) 和 \(k\) 缩并，我们求得
 \begin{equation*}\archiveformula{R = - \frac{8 \pi k}{c^{4}} T}\tag{95.7}\label{eq:95.7}\end{equation*}
-
 \((T = T_{i}^{i})\).因此场方程也可以写成
 \begin{equation*}\archiveformula{R_{i k} = \frac{8 \pi k}{c^{4}} \left(T_{i k} - \frac{1}{2} g_{i k} T\right).}\tag{95.8}\label{eq:95.8}\end{equation*}
 
-爱因斯坦方程是非线性方程. 因此, 对于引力场, 叠加原理是不适用的, 这个原理只在弱场近似时才成立, 这种条件下允许对爱因斯坦方程进行线性化 (尤其适用于经典的牛顿极限下的引力场, 参见 \hyperref[sec:99]{\S~99}).
+爱因斯坦方程是非线性方程\termEN{nonlinear equations}. 因此, 对于引力场, 叠加原理是不适用的, 这个原理只在弱场近似时才成立, 这种条件下允许对爱因斯坦方程进行线性化 (尤其适用于经典的牛顿极限下的引力场, 参见 \hyperref[sec:99]{\S~99}).
 
 在真空中， \(T_{ik}=0\) ，引力场的方程化为方程
 \begin{equation*}\archiveformula{R_{i k} = 0.}\tag{95.9}\label{eq:95.9}\end{equation*}
-
 我们提醒，这绝不意味着，在真空中时空是平直的；要为平直的，就必须满足更为严格的条件 \(R_{iklm} = 0\)
 
 电磁场的能量动量张量有 \(T_{i}^{i}=0\) 的特性（见\eqref{eq:33.2}式）。从\eqref{eq:95.7}可知，在仅有电磁场出现而没有任何质量的情形下，时空的曲率标量为零。
 
 如我们所知道的，能量动量张量的散度为零：
 \begin{equation*}\archiveformula{T_{i; k}^{k} = 0.}\tag{95.10}\label{eq:95.10}\end{equation*}
-
 因此方程\eqref{eq:95.6}的左边的散度应当为零. 按照恒等式\eqref{eq:92.13}实际上正是如此.
 
 因此，方程\eqref{eq:95.10}实质上已经包含在场方程\eqref{eq:95.6}之内。另一方面，方程\eqref{eq:95.10}表示能量守恒定律和动量守恒定律，还包含我们所研究的能量动量张量所属的物理体系的运动方程（即物质粒子的运动方程或第二对麦克斯韦方程）。
@@ -81,28 +70,25 @@
 
 我们注意到这种情况和电磁场情况的原则性区别. 电磁场的方程（麦克斯韦方程）仅仅包含总电荷守恒的方程（连续性方程），但是不包含建立场的电荷的运动方程. 因此电荷的分布和电荷的运动可以任意规定，只假设总电荷不变就行了，给定电荷分布，借助于麦克斯韦方程，就决定了电荷所产生的场.
 
-然而必须指出，在爱因斯坦引力场方程的情形，为了完全决定物质的分布和运动，还必须引入物态方程（当然并不包含在场方程中），即联系物质压强与密度的方程，该方程应该与场方程同时给出 ①.
+然而必须指出，在爱因斯坦引力场方程的情形，为了完全决定物质的分布和运动，还必须引入物态方程（当然并不包含在场方程中），即联系物质压强与密度的方程，该方程应该与场方程同时给出 \footnote{实际上物态方程联系着不是两个，而是三个热力学量，例如物质的压强、密度和温度。但是在引力理论的应用中，这点并不重要，因为这里使用的近似的物态方程事实上与温度无关（例如，针对稀薄物质的方程 \(p = 0\) ，针对强烈压缩物质的极端相对论方程 \(p = \varepsilon / 3\) 以及其他类似情形）。}.
 
-四个坐标 \(x^i\) 可以接受任意的变换. 用这些变换, 我们可以给张量 \(g_{ik}\) 的十个分量中任意四个赋值. 因此 \(g_{ik}\) 的各分量中未知的独立函数只有六个. 此外, 在物质的能量动量张量中出现的四维速度 \(u^i\) 的分量, 彼此之间有 \(u_i u^i = 1\) 的关系存在, 因而, 它们之中只有三个是独立的. 因此, 我们相应地有十个场方程 \eqref{eq:95.5}, 它们确定十个未知数: 六个 \(g_{ik}\) 的分量, 三个 \(u^i\) 的分量和物质密度 \(\varepsilon / c^2\) (或它的压强 \(p\) ). 真空中的引力场一共存在六个未知量 ( \(g_{ik}\) 的分量), 并且相应地, 独立场方程的数量也会减少: 十个方程 \(R_{ik} = 0\) 由四个恒等式 \eqref{eq:92.10} 联系起来. 我们指出爱因斯坦方程的结构的几个特殊性. 他们是二阶偏微分方程组. 但并非十个分量 \(g_{ik}\) 对时间的二阶导数全部都包含在方程中. 实际上, 从 \eqref{eq:92.1} 可以看出, 对时间的二阶导数只包含在曲率张量的分量 \(R_{0\alpha 0\beta}\) 中, 它们表现为 \(-\ddot{g}_{\alpha \beta} / 2\) 的形式 (圆点表示对 \(x^0\) 微分); 度规张量的分量 \(g_{0\alpha}\) 和 \(g_{00}\) 的二阶导数一般不出现. 因此可以明白, 通过对曲率张量进行缩并而得到的张量 \(R_{ik}\), 以及方程 \eqref{eq:95.5} 同样只包含六个空间分量 \(g_{\alpha \beta}\) 对时间的二阶导数.
+四个坐标 \(x^i\) 可以接受任意的变换. 用这些变换, 我们可以给张量 \(g_{ik}\) 的十个分量中任意四个赋值. 因此 \(g_{ik}\) 的各分量中未知的独立函数只有六个. 此外, 在物质的能量动量张量中出现的四维速度 \(u^i\) 的分量, 彼此之间有 \(u_i u^i = 1\) 的关系存在, 因而, 它们之中只有三个是独立的. 因此, 我们相应地有十个场方程 \eqref{eq:95.5}, 它们确定十个未知数: 六个 \(g_{ik}\) 的分量, 三个 \(u^i\) 的分量和物质密度\termEN{matter density} \(\varepsilon / c^2\) (或它的压强 \(p\) ). 真空中的引力场一共存在六个未知量 ( \(g_{ik}\) 的分量), 并且相应地, 独立场方程的数量也会减少: 十个方程 \(R_{ik} = 0\) 由四个恒等式 \eqref{eq:92.10} 联系起来. 我们指出爱因斯坦方程的结构的几个特殊性. 他们是二阶偏微分方程组. 但并非十个分量 \(g_{ik}\) 对时间的二阶导数全部都包含在方程中. 实际上, 从 \eqref{eq:92.1} 可以看出, 对时间的二阶导数只包含在曲率张量的分量 \(R_{0\alpha 0\beta}\) 中, 它们表现为 \(-\ddot{g}_{\alpha \beta} / 2\) 的形式 (圆点表示对 \(x^0\) 微分); 度规张量的分量 \(g_{0\alpha}\) 和 \(g_{00}\) 的二阶导数一般不出现. 因此可以明白, 通过对曲率张量进行缩并而得到的张量 \(R_{ik}\), 以及方程 \eqref{eq:95.5} 同样只包含六个空间分量 \(g_{\alpha \beta}\) 对时间的二阶导数.
 
 同样容易看到，这些导数只包含在 \(\beta_{\alpha}\) 方程\eqref{eq:95.6}中，就是说，在下列方程中
 \begin{equation*}\archiveformula{R_{\alpha}^{\beta} - \frac{1}{2} \delta_{\alpha}^{\beta} R = \frac{8 \pi k}{c^{4}} T_{\alpha}^{\beta},}\tag{95.11}\label{eq:95.11}\end{equation*}
-
 方程 \(\begin{array}{l}0\\ 0\end{array}\) 和 \(\begin{array}{l}0\\ \alpha \end{array}\) ，即方程
 \begin{equation*}\archiveformula{R_{0}^{0} - \frac{1}{2} R = \frac{8 \pi k}{c^{4}} T_{0}^{0}, \quad R_{\alpha}^{0} = \frac{8 \pi k}{c^{4}} T_{\alpha}^{0},}\tag{95.12}\label{eq:95.12}\end{equation*}
 
-① 实际上物态方程联系着不是两个，而是三个热力学量，例如物质的压强、密度和温度。但是在引力理论的应用中，这点并不重要，因为这里使用的近似的物态方程事实上与温度无关（例如，针对稀薄物质的方程 \(p = 0\) ，针对强烈压缩物质的极端相对论方程 \(p = \varepsilon / 3\) 以及其他类似情形）。
-
+% 原注已归入引用处。
 % Source PDF p. 324
 仅包含对时间的一阶导数. 在这种情况下经检验可以确认, 通过对 \(R_{iklm}\) 进行缩并来构造量 \(R_{\alpha}^{0}\) 和 \(R_{0}^{0} - \frac{1}{2} R = \frac{1}{2}(R_{0}^{0} - R_{\alpha}^{\alpha})\) 时, \(R_{0\alpha 0\beta}\) 形式的分量的确消掉了. 从恒等式 \eqref{eq:92.10} 可以更容易地看出这一点, 将其写成如下形式:
 \begin{equation*}\archiveformula{\left(R_{i}^{0} - \frac{1}{2} \delta_{i}^{0} R\right)_{; 0} = - \left(R_{i}^{\alpha} - \frac{1}{2} \delta_{i}^{\alpha} R\right)_{; \alpha}}\tag{95.13}\label{eq:95.13}\end{equation*}
-
 \((i = 0,1,2,3)\). 包含在这个等式右边的对时间的高阶导数是二阶导数（正是出现在量 \(R_{i}^{\alpha}\), \(R\) 里的）。由于\eqref{eq:95.13}是恒等式，那么它的左边应该相应地包含不高于二阶的对时间的导数。但对时间的一阶求导已经在其中以显式的形式出现；因此表达式 \(R_{i}^{0} - (\delta_{i}^{0}R) / 2\) 本身能够包含不高于一阶的对时间的导数。
 
 不仅如此，方程\eqref{eq:95.12}的左边也不包含一阶导数 \(\dot{g}_{0\alpha}\) 和 \(\dot{g}_{00}\) （而仅包含导数 \(\dot{g}_{\alpha \beta}\) ）。实际上，在所有的 \(\Gamma_{i,kl}\) 里，只有 \(\Gamma_{\alpha,00}\) 和 \(\Gamma_{0,00}\) 包含这些导数，而这些量照样也只包含在 \(R_{0\alpha 0\beta}\) 形式的曲率张量的分量里面，这些分量，正如我们知道的那样，在对方程\eqref{eq:95.12}的左边进行构造的时候被消掉了。
 
 如果有兴趣求解给定初始（按时间）条件下的爱因斯坦方程，那么就会出现这样一个问题，能够任意给定多少个量的初始空间分布.
 
-二阶方程的初始条件应该包括被微分量本身，以及它们对时间的一阶导数的初始分布。但是由于在当前条件下方程只包含六个 \(g_{\alpha \beta}\) 的二阶导数，因此在初始条件里不能任意给定所有的 \(g_{ik}\) 和 \(\dot{g}_{ik}\) 。于是，可以给出（除了物质的速度和密度外）函数 \(g_{\alpha \beta}\) 和 \(\dot{g}_{\alpha \beta}\) 的初值，在这之后从4个方程\eqref{eq:95.12}确定 \(g_{0\alpha}\) 和 \(g_{00}\) 允许的初值；在方程\eqref{eq:95.11}里 \(\dot{g}_{0\alpha}\) 和 \(\dot{g}_{00}\) 的初值仍然是任意的。
+二阶方程的初始条件应该包括被微分量本身，以及它们对时间的一阶导数的初始分布\termEN{initial distribution}。但是由于在当前条件下方程只包含六个 \(g_{\alpha \beta}\) 的二阶导数，因此在初始条件里不能任意给定所有的 \(g_{ik}\) 和 \(\dot{g}_{ik}\) 。于是，可以给出（除了物质的速度和密度外）函数 \(g_{\alpha \beta}\) 和 \(\dot{g}_{\alpha \beta}\) 的初值，在这之后从4个方程\eqref{eq:95.12}确定 \(g_{0\alpha}\) 和 \(g_{00}\) 允许的初值；在方程\eqref{eq:95.11}里 \(\dot{g}_{0\alpha}\) 和 \(\dot{g}_{00}\) 的初值仍然是任意的。
 
-在以这种方式给定的初始条件中包含一些函数，其任意性只和四维坐标系选取的任意性有关。然而只有那些不能通过任何的参考系选取而减少其数量的“物理上不同”的任意函数才具有现实的物理涵义。从物理上的理解容易看到，这个数目等于8：初始条件应该给出物质密度及其速度的三个分量的分布，以及表征（不存在物质情形下）自由引力场的四个量（参见后面的\hyperref[sec:107]{\S~107}）；对于真空中的自由引力场，初始条件只应给出最后四个量。
+在以这种方式给定的初始条件中包含一些函数，其任意性只和四维坐标系选取的任意性有关。然而只有那些不能通过任何的参考系选取而减少其数量的“物理上不同”的任意函数才具有现实的物理涵义。从物理上的理解容易看到，这个数目等于8：初始条件应该给出物质密度及其速度的三个分量的分布，以及表征（不存在物质情形下）自由引力场\termEN{free gravitational field}的四个量（参见后面的\hyperref[sec:107]{\S~107}）；对于真空中的自由引力场，初始条件只应给出最后四个量。

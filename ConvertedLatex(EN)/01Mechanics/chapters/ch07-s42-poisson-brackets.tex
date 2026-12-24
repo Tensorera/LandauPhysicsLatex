@@ -3,34 +3,28 @@
 % Source PDF p. 162
 Let \(f(p, q, t)\) be some function of co-ordinates, momenta and time. Its total time derivative is
 \begin{equation*}\archiveformula{\frac{\mathrm{d} f}{\mathrm{d} t} = \frac{\partial f}{\partial t} + \sum_{k} \left(\frac{\partial f}{\partial q_{k}} \dot{q}_{k} + \frac{\partial f}{\partial p_{k}} \dot{p}_{k}\right).}\end{equation*}
-
 Substitution of the values of \(\dot{q}_k\) and \(\dot{p}_k\) given by Hamilton's equations \eqref{eq:40.4} leads to the expression
 \begin{equation*}\archiveformula{\mathrm{d} f / \mathrm{d} t = \partial f / \partial t + [ H, f ],}\tag{42.1}\label{eq:42.1}\end{equation*}
 where
 \begin{equation*}\archiveformula{[ H, f ] \equiv \sum_{k} \left(\frac{\partial H}{\partial p_{k}} \frac{\partial f}{\partial q_{k}} - \frac{\partial H}{\partial q_{k}} \frac{\partial f}{\partial p_{k}}\right).}\tag{42.2}\label{eq:42.2}\end{equation*}
+This expression is called the \emph{Poisson bracket} of the quantities \(H\) and \(f\).
 
-This expression is called the Poisson bracket of the quantities \(H\) and \(f\).
-
-Those functions of the dynamical variables which remain constant during the motion of the system are, as we know, called integrals of the motion. We see from \eqref{eq:42.1} that the condition for the quantity f to be an integral of the motion \(\left(\mathrm{df}/\mathrm{dt}=0\right)\) can be written
+Those functions of the dynamical variables which remain constant during the motion of the system are, as we know, called \emph{integrals of the motion}. We see from \eqref{eq:42.1} that the condition for the quantity \(f\) to be an integral of the motion \(\left(\mathrm{d}f/\mathrm{d}t=0\right)\) can be written
 \begin{equation*}\archiveformula{\partial f / \partial t + [ H, f ] = 0.}\tag{42.3}\label{eq:42.3}\end{equation*}
-
 If the integral of the motion is not explicitly dependent on the time, then
 \begin{equation*}\archiveformula{[ H, f ] = 0,}\tag{42.4}\label{eq:42.4}\end{equation*}
 i.e. the Poisson bracket of the integral and the Hamiltonian must be zero.
 
 For any two quantities \(f\) and \(g\), the Poisson bracket is defined analogously to \eqref{eq:42.2}:
 \begin{equation*}\archiveformula{[ f, g ] \equiv \sum_{k} \left(\frac{\partial f}{\partial p_{k}} \frac{\partial g}{\partial q_{k}} - \frac{\partial f}{\partial q_{k}} \frac{\partial g}{\partial p_{k}}\right).}\tag{42.5}\label{eq:42.5}\end{equation*}
-
 The Poisson bracket has the following properties, which are easily derived from its definition.
 
-If the two functions are interchanged, the bracket changes sign; if one of the functions is a constant c, the bracket is zero:
+If the two functions are interchanged, the bracket changes sign; if one of the functions is a constant \(c\), the bracket is zero:
 \begin{equation*}\archiveformula{[ f, g ] = - [ g, f ],}\tag{42.6}\label{eq:42.6}\end{equation*}
 \begin{equation*}\archiveformula{[ f, c ] = 0.}\tag{42.7}\label{eq:42.7}\end{equation*}
-
 Also
 \begin{equation*}\archiveformula{[ f_{1} + f_{2}, g ] = [ f_{1}, g ] + [ f_{2}, g ],}\tag{42.8}\label{eq:42.8}\end{equation*}
 \begin{equation*}\archiveformula{[ f_{1} f_{2}, g ] = f_{1} [ f_{2}, g ] + f_{2} [ f_{1}, g ].}\tag{42.9}\label{eq:42.9}\end{equation*}
-
 Taking the partial derivative of \eqref{eq:42.5} with respect to time, we obtain
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} [ f, g ] = \left[ \frac{\partial f}{\partial t}, g \right] + \left[ f, \frac{\partial g}{\partial t} \right].}\tag{42.10}\label{eq:42.10}\end{equation*}
 
@@ -38,15 +32,13 @@ Taking the partial derivative of \eqref{eq:42.5} with respect to time, we obtain
 If one of the functions \(f\) and \(g\) is one of the momenta or co-ordinates, the Poisson bracket reduces to a partial derivative:
 \begin{equation*}\archiveformula{[ f, q_{k} ] = \partial f / \partial p_{k},}\tag{42.11}\label{eq:42.11}\end{equation*}
 \begin{equation*}\archiveformula{[ f, p_{k} ] = - \partial f / \partial q_{k}.}\tag{42.12}\label{eq:42.12}\end{equation*}
-
 Formula \eqref{eq:42.11}, for example, may be obtained by putting \(g = q_k\) in \eqref{eq:42.5}; the sum reduces to a single term, since \(\partial q_k / \partial q_l = \delta_{kl}\) and \(\partial q_k / \partial p_l = 0\). Putting in \eqref{eq:42.11} and \eqref{eq:42.12} the function \(f\) equal to \(q_i\) and \(p_i\) we have, in particular,
 \begin{equation*}\archiveformula{[ q_{i}, q_{k} ] = 0, [ p_{i}, p_{k} ] = 0, [ p_{i}, q_{k} ] = \delta_{i k}.}\tag{42.13}\label{eq:42.13}\end{equation*}
 
 The relation
 \begin{equation*}\archiveformula{[ f, [ g, h ] ] + [ g, [ h, f ] ] + [ h, [ f, g ] ] = 0,}\tag{42.14}\label{eq:42.14}\end{equation*}
-known as Jacobi's identity, holds between the Poisson brackets formed from three functions \(f\), \(g\) and \(h\). To prove it, we first note the following result. According to the definition \eqref{eq:42.5}, the Poisson bracket \([f,g]\) is a bilinear homogeneous function of the first derivatives of \(f\) and \(g\). Hence the bracket \([h,[f,g]]\), for example, is a linear homogeneous function of the second derivatives of \(f\) and \(g\). The left-hand side of equation \eqref{eq:42.14} is therefore a linear homogeneous function of the second derivatives of all three functions \(f\), \(g\) and \(h\). Let us collect the terms involving the second derivatives of \(f\). The first bracket contains no such terms, since it involves only the first derivatives of \(f\). The sum of the second and third brackets may be symbolically written in terms of the linear differential operators \(D_{1}\) and \(D_{2}\), defined by \(D_{1}(\phi) = [g,\phi]\), \(D_{2}(\phi) = [h,\phi]\). Then
+known as \emph{Jacobi’s identity}, holds between the Poisson brackets formed from three functions \(f\), \(g\) and \(h\). To prove it, we first note the following result. According to the definition \eqref{eq:42.5}, the Poisson bracket \([f,g]\) is a bilinear homogeneous function of the first derivatives of \(f\) and \(g\). Hence the bracket \([h,[f,g]]\), for example, is a linear homogeneous function of the second derivatives of \(f\) and \(g\). The left-hand side of equation \eqref{eq:42.14} is therefore a linear homogeneous function of the second derivatives of all three functions \(f\), \(g\) and \(h\). Let us collect the terms involving the second derivatives of \(f\). The first bracket contains no such terms, since it involves only the first derivatives of \(f\). The sum of the second and third brackets may be symbolically written in terms of the linear differential operators \(D_{1}\) and \(D_{2}\), defined by \(D_{1}(\phi) = [g,\phi]\), \(D_{2}(\phi) = [h,\phi]\). Then
 \begin{equation*}\archiveformula{\begin{array}{r l} {[ g, [ h, f ] ] + [ h, [ f, g ] ]} & {= [ g, [ h, f ] ] - [ h, [ g, f ] ]} \\ & {= D_{1} [ D_{2} (f) ] - D_{2} [ D_{1} (f) ]} \\ & {= (D_{1} D_{2} - D_{2} D_{1}) f.} \end{array}}\end{equation*}
-
 It is easy to see that this combination of linear differential operators cannot involve the second derivatives of \(f\). The general form of the linear differential operators is
 \begin{equation*}\archiveformula{D_{1} = \sum_{k} \xi_{k} \frac{\partial}{\partial x_{k}}, \quad D_{2} = \sum_{k} \eta_{k} \frac{\partial}{\partial x_{k}},}\end{equation*}
 where \(\xi_{k}\) and \(\eta_{k}\) are arbitrary functions of the variables \(x_{1}, x_{2}, \ldots\). Then
@@ -54,22 +46,19 @@ where \(\xi_{k}\) and \(\eta_{k}\) are arbitrary functions of the variables \(x_
 \begin{equation*}\archiveformula{D_{2} D_{1} = \sum_{k, l} \eta_{k} \xi_{l} \frac{\partial^{2}}{\partial x_{k} \partial x_{l}} + \sum_{k, l} \eta_{k} \frac{\partial \xi_{l}}{\partial x_{k}} \frac{\partial}{\partial x_{l}},}\end{equation*}
 and the difference of these,
 % Source PDF p. 164
-\begin{equation*}\archiveformula{D_{1} D_{2} - D_{2} D_{1} = \sum_{k, l^{*}} \biggl(\xi_{k} \frac{\partial \eta_{l}}{\partial x_{k}} - \eta_{k} \frac{\partial \xi_{l}}{\partial x_{k}} \biggr) \frac{\partial}{\partial x_{l}},}\end{equation*}
-is again an operator involving only single differentiations. Thus the terms in the second derivatives of f on the left-hand side of equation \eqref{eq:42.14} cancel and, since the same is of course true of g and h, the whole expression is identically zero.
+\begin{equation*}\archiveformula{D_{1} D_{2} - D_{2} D_{1} = \sum_{k,l} \biggl(\xi_{k} \frac{\partial \eta_{l}}{\partial x_{k}} - \eta_{k} \frac{\partial \xi_{l}}{\partial x_{k}} \biggr) \frac{\partial}{\partial x_{l}},}\end{equation*}
+is again an operator involving only single differentiations. Thus the terms in the second derivatives of \(f\) on the left-hand side of equation \eqref{eq:42.14} cancel and, since the same is of course true of \(g\) and \(h\), the whole expression is identically zero.
 
 An important property of the Poisson bracket is that, if \(f\) and \(g\) are two integrals of the motion, their Poisson bracket is likewise an integral of the motion:
 \begin{equation*}\archiveformula{[ f, g ] = \text{ constant }.}\tag{42.15}\label{eq:42.15}\end{equation*}
-
-This is Poisson's theorem. The proof is very simple if \(f\) and \(g\) do not depend explicitly on the time. Putting \(h = H\) in Jacobi's identity, we obtain
+This is \emph{Poisson’s theorem}. The proof is very simple if \(f\) and \(g\) do not depend explicitly on the time. Putting \(h = H\) in Jacobi's identity, we obtain
 \begin{equation*}\archiveformula{[ H, [ f, g ] ] + [ f, [ g, H ] ] + [ g, [ H, f ] ] = 0.}\end{equation*}
-
 Hence, if \([H,g] = 0\) and \([H,f] = 0\), then \([H,[f,g]] = 0\), which is the required result.
 
 If the integrals \(f\) and \(g\) of the motion are explicitly time-dependent, we put, from \eqref{eq:42.1},
 \begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} [ f, g ] = \frac{\partial}{\partial t} [ f, g ] + [ H, [ f, g ] ].}\end{equation*}
-
 Using formula \eqref{eq:42.10} and expressing the bracket \([H, [f, g]]\) in terms of two others by means of Jacobi's identity, we find
-\begin{equation*}\archiveformula{\begin{array}{r l} \frac{\mathrm{d}}{\mathrm{d} t} [ f, g ] & = \left[ \frac{\partial f}{\partial t}, g \right] + \left[ f, \frac{\partial g}{\partial t} \right] - [ f, [ g, H ] ] - [ g, [ H, f) ] \\ & = \left[ \frac{\partial f}{\partial t} + [ H, f ], g \right] + \left[ f, \frac{\partial g}{\partial t} + [ H, g ] \right] \\ & = \left[ \frac{\mathrm{d} f}{\mathrm{d} t}, g \right] + \left[ f, \frac{\mathrm{d} g}{\mathrm{d} t} \right], \end{array}}\tag{42.16}\label{eq:42.16}\end{equation*}
+\begin{equation*}\archiveformula{\begin{array}{r l} \frac{\mathrm{d}}{\mathrm{d} t} [ f, g ] & = \left[ \frac{\partial f}{\partial t}, g \right] + \left[ f, \frac{\partial g}{\partial t} \right] - [ f, [ g, H ] ] - [ g, [ H, f ] ] \\ & = \left[ \frac{\partial f}{\partial t} + [ H, f ], g \right] + \left[ f, \frac{\partial g}{\partial t} + [ H, g ] \right] \\ & = \left[ \frac{\mathrm{d} f}{\mathrm{d} t}, g \right] + \left[ f, \frac{\mathrm{d} g}{\mathrm{d} t} \right], \end{array}}\tag{42.16}\label{eq:42.16}\end{equation*}
 which evidently proves Poisson's theorem.
 
-Of course, Poisson's theorem does not always supply further integrals of the motion, since there are only 2s-1 of these (s being the number of degrees of freedom). In some cases the result is trivial, the Poisson bracket being a constant. In other cases the integral obtained is simply a function of the original integrals \(f\) and \(g\). If neither of these two possibilities occurs, however, then the Poisson bracket is a further integral of the motion.
+Of course, Poisson's theorem does not always supply further integrals of the motion, since there are only \(2s-1\) of these (\(s\) being the number of degrees of freedom). In some cases the result is trivial, the Poisson bracket being a constant. In other cases the integral obtained is simply a function of the original integrals \(f\) and \(g\). If neither of these two possibilities occurs, however, then the Poisson bracket is a further integral of the motion.

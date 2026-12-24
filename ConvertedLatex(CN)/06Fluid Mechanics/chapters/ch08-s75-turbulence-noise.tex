@@ -5,21 +5,16 @@
 
 我们首先推导一个一般方程, 它不仅考虑声波中的运动, 而且考虑湍流区中的运动. 与 \hyperref[sec:64]{\S~64} 中的推导过程相比, 不同之处仅仅在于这里必须保留非线性项 \((\pmb{v} \cdot \nabla) \pmb{v}\). 尽管速度 \(v\) 与 \(c\) 相比很小, 但它远大于声波中的流体速度. 所以, 取代 \eqref{eq:64.3} 的方程是
 \begin{equation*}\archiveformula{\frac{\partial \boldsymbol{v}}{\partial t} + (\boldsymbol{v} \cdot \nabla) \boldsymbol{v} + \frac{1}{\rho_{0}} \nabla p^{\prime} = 0.}\end{equation*}
-
 对此方程取散度, 再利用方程 \eqref{eq:64.5}
 \begin{equation*}\archiveformula{\frac{\partial p^{\prime}}{\partial t} + \rho_{0} c^{2} \operatorname{div} \pmb {v} = 0,}\end{equation*}
-
 我们得到
 \begin{equation*}\archiveformula{\frac{1}{c^{2}} \frac{\partial^{2} p^{\prime}}{\partial t^{2}} - \Delta p^{\prime} = \rho_{0} \frac{\partial}{\partial x_{i}} \left(v_{k} \frac{\partial v_{i}}{\partial x_{k}}\right).}\end{equation*}
-
 利用连续性方程 \(\operatorname{div} \pmb{v} = 0\) 可以变换这个方程的右边 (我们把湍流看做不可压缩的!)：对 \(x_{k}\) 求导的微分算子可以移动到括号之外。最终我们有
 \begin{equation*}\archiveformula{\frac{1}{c^{2}} \frac{\partial^{2} p^{\prime}}{\partial t^{2}} - \Delta p^{\prime} = \rho \frac{\partial^{2} T_{i k}}{\partial x_{i} \partial x_{k}}, T_{i k} = v_{i} v_{k}}\tag{75.1}\label{eq:75.1}\end{equation*}
-
 (我们又省略了 \(\rho_0\) 的下标). 在湍流区之外, 这个方程右边的表达式是二阶小量, 所以可以忽略不计, 我们于是回到声音传播的波动方程. 而在区域 \(V_0\) 中, 方程右边不为零, 它起着声源的作用. 在该区域中, \(\pmb{v}\) 是湍流速度.
 
 方程 \eqref{eq:75.1} 属于延迟势方程的类型. 这个方程的解是\footnote{请注意前提条件, 该积分解的所有后续结果仅在该条件得到满足时才有意义. ——译者}
 \begin{equation*}\archiveformula{p^{\prime} (\boldsymbol{r}, t) = \frac{\rho}{4 \pi} \int \left. \frac{\partial^{2} T_{i k} (\boldsymbol{r}_{1} , t)}{\partial x_{1 i} \partial x_{1 k}} \right|_{t - R / c} \frac{\mathrm{d} V_{1}}{R}}\tag{75.2}\label{eq:75.2}\end{equation*}
-
 (见第二卷 §62), 它描述从声源发出的声辐射. 这里 \(\pmb{r}\) 为观察点的径矢, \(\pmb{r}_1\) 为积分域中各点的径矢, \(R = |\pmb{r} - \pmb{r}_1|\); 被积函数的值取在“发生延迟的”时刻 \(t - R / c\). 在 \eqref{eq:75.2} 中, 实际积分域是区域 \(V_0\), 因为被积函数在这个区域内才不等于零.
 
 湍流运动的能量主要集中在频率 u/l 附近, 这些频率对应着湍流的基本尺度 \(l\), 而 \(u\) 是湍流的特征速度 (见 \hyperref[sec:33]{\S~33}). 在声辐射的波谱中, 基本频率显然也集中于此, 相应的波长 \(\lambda \sim cl / u \gg l\).
@@ -28,25 +23,17 @@
 为了确定声辐射强度, 只要在远大于波长 \(\lambda\) 的距离上 (在声波区内) 研究声场即可, 此距离还应远大于作为声源的湍流区的尺寸\footnote{在讨论各量的量级时, 我们并不考虑基本尺度 \(l\) 与湍流区尺寸之间的差别, 尽管后者可能显著大于前者.}. 在此区域中, 被积表达式中的因子 \(1 / R\) 可以替换为因子 \(1 / r\) 并移到积分号之外 ( \(r\) 是观察点到坐标原点的距离, 而坐标原点位于声源区内的任何一个选定的点). 于是, 我们忽略掉比 \(1 / r\) 下降得更快的那些项, 因为它们反正也对辐射向无穷远处的声波的强度没有贡献. 因此,
 \begin{equation*}\archiveformula{p^{\prime} (\boldsymbol{r}, t) = \frac{\rho}{4 \pi r} \int \left. \frac{\partial^{2} T_{i k} (\boldsymbol{r}_{1} , t)}{\partial x_{1 i} \partial x_{1 k}} \right|_{t - R / c} \mathrm{d} V_{1}.}\tag{75.3}\label{eq:75.3}\end{equation*}
 
-对于被积表达式中的导数, 运算顺序是先求导, 再取它们在时刻 \(t - R / c\) 的值, 即微分运算只涉及计算函数 \(T_{ik}(\pmb{r}_1, t)\) 对第一个自变量的导数. 这些导数可以借助于函数 \(T_{ik}(\pmb{r}_1, t - R / c)\) 对两个自变量的导数来表示, 在相关表达式中每次都要减去含有对第二个自变量的导数的项. 对第一个自变量的导数具有全散度的形式, 其积分为零, 因为这些积分可以变换为远处封闭曲面上的积分, 而在湍流区之外 \(T_{ik} = 0\). 函数 \(T_{ik}(\pmb{r}_1, t - R / c)\) 通过自变量 \(t - R / c\) 对积分坐标 \(\pmb{r}_1\) 也有依赖关系, 它对 \(\pmb{r}_1\) 的相应导数可以通过对观察点坐标 \(\pmb{r}\) 的导数表示出来, 因为 \(\pmb{r}\) 和 \(\pmb{r}_1\) 只以二者之差的形式 \(R = |\pmb{r} - \pmb{r}_1|\) 出现. 结果得到表达式\footnote{此段原文语焉不详, 译文略有改写. 其实, 令 \(t' = t - R / c\), 则可以把 \eqref{eq:75.3} 中的被积表达式通过复合函数 \(T_{ik} = T_{ik}(r_1, t'(t, r_1, r))\) 对其自变量的导数表示出来. 我们有}
+对于被积表达式中的导数, 运算顺序是先求导, 再取它们在时刻 \(t - R / c\) 的值, 即微分运算只涉及计算函数 \(T_{ik}(\pmb{r}_1, t)\) 对第一个自变量的导数. 这些导数可以借助于函数 \(T_{ik}(\pmb{r}_1, t - R / c)\) 对两个自变量的导数来表示, 在相关表达式中每次都要减去含有对第二个自变量的导数的项. 对第一个自变量的导数具有全散度的形式, 其积分为零, 因为这些积分可以变换为远处封闭曲面上的积分, 而在湍流区之外 \(T_{ik} = 0\). 函数 \(T_{ik}(\pmb{r}_1, t - R / c)\) 通过自变量 \(t - R / c\) 对积分坐标 \(\pmb{r}_1\) 也有依赖关系, 它对 \(\pmb{r}_1\) 的相应导数可以通过对观察点坐标 \(\pmb{r}\) 的导数表示出来, 因为 \(\pmb{r}\) 和 \(\pmb{r}_1\) 只以二者之差的形式 \(R = |\pmb{r} - \pmb{r}_1|\) 出现. 结果得到表达式\footnote{此段原文语焉不详, 译文略有改写. 其实, 令 \(t' = t - R / c\), 则可以把 \eqref{eq:75.3} 中的被积表达式通过复合函数 \(T_{ik} = T_{ik}(r_1, t'(t, r_1, r))\) 对其自变量的导数表示出来. 我们有\(\frac{\partial T_{ik}}{\partial x_{1j}} = \left(\frac{\partial T_{ik}}{\partial x_{1j}}\right)_{t'} + \left(\frac{\partial T_{ik}}{\partial t'}\right)_{r_1}\frac{\partial t'}{\partial x_{1j}},\quad \frac{\partial T_{ik}}{\partial x_j} = \left(\frac{\partial T_{ik}}{\partial t'}\right)_{r_1}\frac{\partial t'}{\partial x_j},\quad \frac{\partial t'}{\partial x_{1j}} = -\frac{\partial t'}{\partial x_j},\)所以\(\left(\frac{\partial T_{ik}}{\partial x_{1j}}\right)_{t'} = \frac{\partial T_{ik}}{\partial x_{1j}} + \frac{\partial T_{ik}}{\partial x_j}\).对于二阶导数，\(\left(\frac{\partial^2T_{ik}}{\partial x_{1i}\partial x_{1k}}\right)_{t'} = \frac{\partial^2T_{ik}}{\partial x_{1i}\partial x_{1k}} +\frac{\partial^2T_{ik}}{\partial x_{1i}\partial x_k} +\frac{\partial^2T_{ik}}{\partial x_i\partial x_{1k}} +\frac{\partial^2T_{ik}}{\partial x_i\partial x_k},\)由此即得 \eqref{eq:75.4}. ——译者}
 \begin{equation*}\archiveformula{p^{\prime} (\boldsymbol{r}, t) = \frac{\rho}{4 \pi r} \frac{\partial^{2}}{\partial x_{i} \partial x_{k}} \int T_{i k} \left(\boldsymbol{r}_{1}, t - \frac{R}{c}\right) d V_{1}.}\tag{75.4}\label{eq:75.4}\end{equation*}
 
 时间 \(t - R / c\) 与 \(t - r / c\) 相差约 \(l / c\), 但该时间间隔远小于基本的湍流涨落周期 \(l / u\). 这就允许我们把被积表达式中的自变量 \(t - R / c\) 替换为 \(t - r / c \equiv \tau^{③}\).
-
-\archivenote{\(\frac{\partial T_{ik}}{\partial x_{1j}} = \left(\frac{\partial T_{ik}}{\partial x_{1j}}\right)_{t'} + \left(\frac{\partial T_{ik}}{\partial t'}\right)_{r_1}\frac{\partial t'}{\partial x_{1j}},\quad \frac{\partial T_{ik}}{\partial x_j} = \left(\frac{\partial T_{ik}}{\partial t'}\right)_{r_1}\frac{\partial t'}{\partial x_j},\quad \frac{\partial t'}{\partial x_{1j}} = -\frac{\partial t'}{\partial x_j},\)}
-
+% 原注续文已归入引用处。
 \archivenote{③ 这时, 我们不再考虑声辐射的频谱组成, 而仅限于研究决定其总强度的一些基本频率. 我们还指出, 对于前一步变换, 在 \eqref{eq:75.3} 中不能应用上述代换, 否则积分等于零.}
-
-\archivenote{所以}
-
-\archivenote{\(\left(\frac{\partial T_{ik}}{\partial x_{1j}}\right)_{t'} = \frac{\partial T_{ik}}{\partial x_{1j}} + \frac{\partial T_{ik}}{\partial x_j}\).}
-
-\archivenote{\(\left(\frac{\partial^2T_{ik}}{\partial x_{1i}\partial x_{1k}}\right)_{t'} = \frac{\partial^2T_{ik}}{\partial x_{1i}\partial x_{1k}} +\frac{\partial^2T_{ik}}{\partial x_{1i}\partial x_k} +\frac{\partial^2T_{ik}}{\partial x_i\partial x_{1k}} +\frac{\partial^2T_{ik}}{\partial x_i\partial x_k},\)}
-
-\archivenote{对于二阶导数，}
-
-\archivenote{由此即得 \eqref{eq:75.4}. ——译者}
-
+% 原注续文已归入引用处。
+% 原注续文已归入引用处。
+% 原注续文已归入引用处。
+% 原注续文已归入引用处。
+% 原注续文已归入引用处。
 % Source PDF p. 345
 此后, 在积分号内完成微分运算, 并注意到 \(\partial r / \partial x_{i} = n_{i}\) ( \(n\) 是指向 \(r\) 方向的单位矢量), 我们得到
 \begin{equation*}\archiveformula{p^{\prime} (\boldsymbol{r}, t) = \frac{\rho}{4 \pi c^{2} r} n_{i} n_{k} \int \ddot{T}_{i k} (\boldsymbol{r}_{1}, \tau) d V_{1},}\tag{75.5}\label{eq:75.5}\end{equation*}
@@ -56,25 +43,19 @@
 \begin{equation*}\archiveformula{\ddot{T}_{i k} = \left(\ddot{T}_{i k} - \frac{1}{3} \ddot{T}_{l l} \delta_{i k}\right) + \frac{1}{3} \ddot{T}_{l l} \delta_{i k} \equiv Q_{i k} + Q \delta_{i k},}\tag{75.6}\label{eq:75.6}\end{equation*}
 其中 \(Q_{ik}\) 是迹为零的“不可简化”张量, 而 \(Q\) 是标量. 于是, 球面波 \eqref{eq:75.5} 可分为两项之和:
 \begin{equation*}\archiveformula{p^{\prime} (\boldsymbol{r}, t) = \frac{\rho}{4 \pi c^{2} r} \left[ \int Q (\boldsymbol{r}_{1}, \tau) \mathrm{d} V_{1} + n_{i} n_{k} \int Q_{i k} (\boldsymbol{r}_{1}, \tau) \mathrm{d} V_{1} \right],}\tag{75.7}\label{eq:75.7}\end{equation*}
-
 第一项是单极子声源辐射, 第二项是四极子声源辐射.
 
-我们来计算声辐射总强度. 在声波区中, 声能流密度在每一点都指向 \(\pmb{n}\) 的方向, 而其大小等于 \(q = p^{\prime 2} / c\rho\). 让 \(\pmb{q}\) 乘以 \(r^2\mathrm{d}\sigma\), 再对所有的 \(\pmb{n}\) 方向积分\footnote{在对各个 \(n\) 方向进行积分时, 可以利用以下表达式来计算矢量 \(n\) 的两个或四个分量之积的平均值:}, 即可得到声辐射总强度. 然而, 我们所关心的实际上并不是有涨落的瞬时强度值, 而是其时间平均值 (这时假设湍流是“定常的”). 我们把积分的平方写为二重积分的形式, 并在积分号下取平均值 (用尖括号表示), 从而完成最后这一步运算. 结果得到:
+我们来计算声辐射总强度. 在声波区中, 声能流密度在每一点都指向 \(\pmb{n}\) 的方向, 而其大小等于 \(q = p^{\prime 2} / c\rho\). 让 \(\pmb{q}\) 乘以 \(r^2\mathrm{d}\sigma\), 再对所有的 \(\pmb{n}\) 方向积分\footnote{在对各个 \(n\) 方向进行积分时, 可以利用以下表达式来计算矢量 \(n\) 的两个或四个分量之积的平均值:\(\overline{n_i n_k} = \frac{1}{3}\delta_{ik},\allowbreak \quad \overline{n_i n_k n_l n_m} = \frac{1}{15} (\delta_{ik}\delta_{lm} + \delta_{il}\delta_{km} + \delta_{im}\delta_{kl}).\)}, 即可得到声辐射总强度. 然而, 我们所关心的实际上并不是有涨落的瞬时强度值, 而是其时间平均值 (这时假设湍流是“定常的”). 我们把积分的平方写为二重积分的形式, 并在积分号下取平均值 (用尖括号表示), 从而完成最后这一步运算. 结果得到:
 \begin{equation*}\archiveformula{\begin{array}{l} I = \frac{\rho_{0}}{60 \pi c^{5}} \iint \langle Q (\boldsymbol{r}_{1}, \tau) Q (\boldsymbol{r}_{2}, \tau) \rangle \mathrm{d} V_{1} \mathrm{d} V_{2} \\ + \frac{\rho_{0}}{30 \pi c^{5}} \iint \langle Q_{i k} (\boldsymbol{r}_{1}, \tau) Q_{i k} (\boldsymbol{r}_{2}, \tau) \rangle \mathrm{d} V_{1} \mathrm{d} V_{2}. \end{array}}\tag{75.8}\label{eq:75.8}\end{equation*}
-
 \eqref{eq:75.7} 中两项的“交叉”乘积在对各方向积分时就消失了，于是总强度等于单极子辐射强度与四极子辐射强度之和。在这种情况下，这两部分一般而言具有相同的量级。
 
 我们来估计这个量级 (更准确地讲, 我们来阐明 \(I\) 对湍流运动参量的依赖关系). 张量分量 \(T_{ik} \sim u^2\), 其中 \(u\) 是湍流运动的特征速度. 对时间每微分一次, 这个量级都要乘以特征频率 \(u / l\), 所以 \(Q \sim u^4 / l^2\). 在量级为 \(l\) 的距离上, 不同点的湍流涨落速度之间具有相关性. 所以, 处于湍流状态的单位质量介质在单
-
-\archivenote{\(\overline{n_i n_k} = \frac{1}{3}\delta_{ik},\allowbreak \quad \overline{n_i n_k n_l n_m} = \frac{1}{15} (\delta_{ik}\delta_{lm} + \delta_{il}\delta_{km} + \delta_{im}\delta_{kl}).\)}
-
+% 原注续文已归入引用处。
 % Source PDF p. 346
 位时间内以声音的形式辐射出的能量
 \begin{equation*}\archiveformula{\varepsilon_{\mathrm{sound}} \sim \frac{1}{c^{5}} \frac{u^{8}}{l^{4}} l^{3} = \frac{u^{8}}{c^{5} l}.}\tag{75.9}\label{eq:75.9}\end{equation*}
-
 因此, 声辐射总强度正比于湍流运动速度的八次幂.
 
 湍流运动依靠某外部能量源提供功率才能维持，该功率在“定常”情况下等于单位时间内所耗散的能量。对于单位质量介质，这部分能量 \(\varepsilon_{diss} \sim u^{3}/l^{①}\) 。发声效率可以定义为声辐射功率与能量耗散率之比：
 \begin{equation*}\archiveformula{\frac{\varepsilon_{\text{ sound }}}{\varepsilon_{\text{ diss }}} \sim \left(\frac{u}{c}\right)^{5}.}\tag{75.10}\label{eq:75.10}\end{equation*}
-
 在这里, 比值 \(u / c\) 的指数较大, 所以当 \(u / c \ll 1\) 时, 湍流作为声源是非常低效的.

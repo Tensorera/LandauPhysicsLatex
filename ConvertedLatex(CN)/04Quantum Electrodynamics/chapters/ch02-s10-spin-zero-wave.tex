@@ -17,7 +17,6 @@
 
 我们知道, 动量守恒定律与能量守恒定律和空间与时间的均匀性相联系, 也就是说, 和对四维坐标系的任何平移的对称性相联系. 在量子描述中, 这个对称性的要求意味着, 在四维坐标平移变换下, 给定四维动量的粒子的波函数只能乘以一个相因子 (模为 1). 满足这个要求的波函数只能是指数为对四维坐标线性的指数函数. 因此, 具有给定四维动量 \(p^{\mu} = (\varepsilon, \pmb{p})\) 的自由粒子的波函数必定是平面波:
 \begin{equation*}\archiveformula{\mathrm{const} \cdot \mathrm{e}^{- \mathrm{i} p x}, \quad p x = \varepsilon t - \pmb {p} \cdot \pmb {r}}\tag{10.2}\label{eq:10.2}\end{equation*}
-
 (在相对论性理论中指数上的符号选取是任意的, 这里的取法和非相对论情形保持一致).
 
 对于满足条件 \eqref{eq:10.1} 的任意四维矢量 \(p\), 波动方程应该有函数 \eqref{eq:10.2} 作为其特解. 方程必须是线性的, 因为根据叠加原理: 函数 \eqref{eq:10.2} 的任意线性组合也描述粒子可能的状态, 因而也必定是方程的解. 最后, 方程的阶应该尽可能低; 任何较高的阶会产生多余的解.
@@ -28,22 +27,18 @@
 
 对一个自由粒子, 唯一能出现在波动方程中的算符为四维动量算符 \(\hat{p}\), 其分量为对坐标与时间的微分算符:
 \begin{equation*}\archiveformula{\widehat {p}^{\mu} = \mathrm{i} \partial^{\mu} = \left(\mathrm{i} \frac{\partial}{\partial t}, - \mathrm{i} \nabla\right).}\tag{10.3}\label{eq:10.3}\end{equation*}
-
 \archivenote{① 我们用 \(\varepsilon\) 表示一个粒子的能量, 以区别粒子系统的能量 E.}
-
 \archivenote{②与此类似,较高秩四维张量的时间分量也是其“来源”;但这会导致较高阶的方程.}
 
 % Source PDF p. 56
 波动方程必须是量 \(\psi\) 与 \(\psi_{\mu}\) 之间通过算符 \(\hat{p}\) 相联系的一个微分关系. 这个关系当然必须由相对论不变的表示式给出. 这种表示式为
 \begin{equation*}\archiveformula{m \psi_{\mu} = \widehat {p}_{\mu} \psi , \quad \widehat {p}^{\mu} \psi_{\mu} = m \psi ,}\tag{10.4}\label{eq:10.4}\end{equation*}
-其中 m 为粒子有量纲的特征常量 ①.
+其中 m 为粒子有量纲的特征常量 \footnote{\eqref{eq:10.4} 式中引入的常数 \(m\) 应使 \(\psi_{\mu}\) 和 \(\psi\) 有相同量纲. 在这两个方程中引入不同的常数 \(m_{1}\) 和 \(m_{2}\) 是没有意义的, 因为通过重新定义 \(\psi\) 和 \(\psi_{\mu}\) 总可以使它们相同.}.
 
 将 \eqref{eq:10.4} 式的第一个方程中的 \(\psi_{\mu}\) 代入第二个方程, 我们得到
 \begin{equation*}\archiveformula{(\widehat {p}^{2} - m^{2}) \psi = 0}\tag{10.5}\label{eq:10.5}\end{equation*}
-
 (O. Klein, B. A. Фок, 1926; W. Gordon, 1927), 这个方程的明显形式为
 \begin{equation*}\archiveformula{- \partial_{\mu} \partial^{\mu} \psi \equiv \left(- \frac{\partial^{2}}{\partial^{2} t} + \Delta\right) \psi = m^{2} \psi .}\tag{10.6}\label{eq:10.6}\end{equation*}
-
 将平面波 \eqref{eq:10.2} 作为 \(\psi\) 代入, 给出 \(p^2 = m^2\), 由此看出, \(m\) 为粒子的质量. 我们看到, 方程 \eqref{eq:10.5} 的形式在任何情形下都是显而易见的, 因为 \(\widehat{p}^2\) 是由 \(\widehat{p}\) 组成的唯一可能的标量算符 (由于同样原因, 对具有任意自旋的粒子, 其波函数的每一个分量都满足类似的方程, 我们在后面将多次看到这点).
 
 因此, 零自旋粒子实质上可用一个满足二阶方程 \eqref{eq:10.5} 的单一 (四维) 标量 \(\psi\) 描述. 在一阶方程 \eqref{eq:10.4} 中, 波函数用量 \(\psi\) 与 \(\psi_{\mu}\) 的组合表示, 四维矢量 \(\psi_{\mu}\) 为标量 \(\psi\) 的四维梯度. 在静止参考系中, 粒子的波函数和 (空间) 坐标无关, 因而四维矢量 \(\psi_{\mu}\) 的空间分量为零 (应该如此).
@@ -53,36 +48,29 @@
 
 按照场论的一般步骤 (参见第二卷 §32), 我们先写出能导出方程 \eqref{eq:10.5} 的变分原理. 变分原理要求, 对某个实四维标量 \(L\) 场的拉格朗日函数密度\footnote{相应的二次量子化算符 \(\widehat{L}\) 叫做场的拉格朗日量. 为简化术语, 不管是对量子化的还是对非量子化的拉格朗日函数密度, 我们都将用拉格朗日量这个术语.}的作用量积分
 \begin{equation*}\archiveformula{S = \int L \mathrm{d}^{4} x}\tag{10.8}\label{eq:10.8}\end{equation*}
-
 应取最小值. 用标量 \(\psi\) (和算符 \(\partial^{\mu}\) ) 可以组成实双线性标量表示
 \begin{equation*}\archiveformula{L = \partial_{\mu} \psi^{*} \cdot \partial^{\mu} \psi - m^{2} \psi^{*} \psi ,}\tag{10.9}\label{eq:10.9}\end{equation*}
 
-① \eqref{eq:10.4} 式中引入的常数 \(m\) 应使 \(\psi_{\mu}\) 和 \(\psi\) 有相同量纲. 在这两个方程中引入不同的常数 \(m_{1}\) 和 \(m_{2}\) 是没有意义的, 因为通过重新定义 \(\psi\) 和 \(\psi_{\mu}\) 总可以使它们相同.
-
+% 原注已归入引用处。
 % Source PDF p. 57
 其中 \(m\) 为一个有量纲的常数. 将 \(\psi\) 和 \(\psi^{*}\) 看成描写场的独立变量 (场的“广义坐标” \(q\) ), 我们容易看出拉格朗日方程
 \begin{equation*}\archiveformula{\frac{\partial}{\partial x^{\mu}} \frac{\partial L}{\partial q ,_{\mu}} = \frac{\partial L}{\partial q}}\tag{10.10}\label{eq:10.10}\end{equation*}
-
 (其中 \(q_{, \mu} \equiv \partial_{\mu} q\) ) 实际上和对 \(\psi\) 和 \(\psi^{*}\) 的方程 \eqref{eq:10.5} 相同, 并且 \(m\) 为粒子的质量. 我们还看到, 表示式 \eqref{eq:10.9} 中的符号取法应使对时间微商的平方 \(|\partial \psi / \partial t|^2\) 在 \(L\) 中以正号出现; 否则, 作用量不可能取最小值 (参见第二卷 §27). \(L\) 中数值因子的选择是任意的 (仅影响 \(\psi\) 的归一化因子).
 
 能量动量张量则可根据以下公式计算
 \begin{equation*}\archiveformula{T_{\mu}^{\nu} = \sum q_{, \mu} \frac{\partial L}{\partial q_{, \mu}} - L \delta_{\mu}^{\nu}}\tag{10.11}\label{eq:10.11}\end{equation*}
-
 求和对所有的 \(q\) 进行. 将 \eqref{eq:10.9} 式代入给出
 \begin{equation*}\archiveformula{T_{\mu \nu} = \partial_{\mu} \psi^{*} \cdot \partial_{\nu} \psi + \partial_{\nu} \psi^{*} \cdot \partial_{\mu} \psi - L g_{\mu \nu}}\tag{10.12}\label{eq:10.12}\end{equation*}
-
 这些量都是实的 (应该如此), 因为 \(L\) 是实的. 特别是,
 \begin{equation*}\archiveformula{T_{00} = 2 \frac{\partial \psi^{*}}{\partial t} \frac{\partial \psi}{\partial t} - L = \frac{\partial \psi^{*}}{\partial t} \frac{\partial \psi}{\partial t} + \nabla \psi^{*} \cdot \nabla \psi + m^{2} \psi^{*} \psi ,}\tag{10.13}\label{eq:10.13}\end{equation*}
 \begin{equation*}\archiveformula{T_{i 0} = \frac{\partial \psi^{*}}{\partial t} \frac{\partial \psi}{\partial x^{i}} + \frac{\partial \psi^{*}}{\partial x^{i}} \frac{\partial \psi}{\partial t}.}\tag{10.14}\label{eq:10.14}\end{equation*}
 
 场的四维动量由积分
 \begin{equation*}\archiveformula{P_{\mu} = \int T_{\mu 0} \mathrm{d}^{3} x}\tag{10.15}\label{eq:10.15}\end{equation*}
-
 给出, 也就是说, \(T_{00}\) 与 \(T_{0i}\) 起着能量密度与动量密度的作用. 我们看到, 量 \(T_{00}\) 必定是正的.
 
 公式 \eqref{eq:10.13} 可用于波函数的归一化. 归一为 “在体积 V = 1 中有一个粒子” 的平面波是:
 \begin{equation*}\archiveformula{\psi_{p} = \frac{1}{\sqrt{2 \varepsilon}} \mathrm{e}^{- \mathrm{i} p x}.}\tag{10.16}\label{eq:10.16}\end{equation*}
-
 实际上, 对此函数 \(T_{00} = \varepsilon\), 因此 \(V = 1\) 的体积中的总能量等于一个粒子的能量.
 
 角动量, 其守恒由于空间的各向同性, 也可表示成空间积分的形式, 但是我们并不需要这种形式.
@@ -92,7 +80,6 @@
 % Source PDF p. 58
 其中
 \begin{equation*}\archiveformula{j_{\mu} = m \left(\psi^{*} \psi_{\mu} + \psi_{\mu}^{*} \psi\right) = \mathrm{i} \left[ \psi^{*} \partial_{\mu} \psi - \left(\partial_{\mu} \psi^{*}\right) \psi \right].}\tag{10.18}\label{eq:10.18}\end{equation*}
-
 因此, \(j^{\mu}\) 起着四维流密度矢量的作用, 并且 \eqref{eq:10.17} 式就是连续性方程, 它表示量
 \begin{equation*}\archiveformula{Q = \int j_{0} \mathrm{d}^{3} x}\tag{10.19}\label{eq:10.19}\end{equation*}
 的守恒定律, 其中

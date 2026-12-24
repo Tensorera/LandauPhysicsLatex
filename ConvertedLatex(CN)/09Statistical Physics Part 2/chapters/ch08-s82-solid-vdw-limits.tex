@@ -5,70 +5,56 @@
 
 由于被积式的分母有指数函数因子, 在按 \(dp\) 积分时重要的是 \(p \zeta l / c \sim 1\) 的区域. 此时, \(p >> 1\), 所以在确定积分的主要项时可设 \(s_1 \approx s_2 \approx p\). 在此近似下, \eqref{eq:81.10} 花括号中的第一项变为零. 第二项在引入 \(x = 2p \zeta l / c\) 的积分变量后给出
 \begin{equation*}\archiveformula{F (l) = \frac{\hbar}{16 \pi^{2} l^{3}} \int_{0}^{\infty} \int_{0}^{\infty} x^{2} \left[ \frac{(\varepsilon_{1} + 1) (\varepsilon_{2} + 1)}{(\varepsilon_{1} - 1) (\varepsilon_{2} - 1)} e^{x} - 1 \right]^{- 1} d x d \zeta}\tag{82.1}\label{eq:82.1}\end{equation*}
-
 (在此近似下 dx 积分的下限用零来代替)\footnote{当 \(a\) 由 \(\infty\) 变到1时，下述积分}.
 
 在此情况下力与距离的三次方成反比, 不过, 我们期望, 这对应于两个原子间范德瓦耳斯力通常的规律 (见 324 页的底注). 函数 \(\varepsilon(\mathrm{i}\zeta) - 1\) 随 \(\zeta\) 的增加而单调减少并趋于零. 因此, 从某个 \(\zeta \sim \zeta_0\) 开始, \(\zeta\) 值在积分中就不再提供主要的贡献: \(l\) 小的条件表明必须有 \(l << c / \zeta_0\).
 
 我们证明:如何能由宏观公式\eqref{eq:82.1}过渡到真空中的个别原子之间的相互作用.为此,我们形式地假设两个物体都足够稀薄.从宏观的观点来看,这意味着它们的电容率接近于1,也就是差 \(\varepsilon_{1}-1\) 和 \(\varepsilon_{2}-1\) 都小.则从\eqref{eq:82.1}得出所需精度的公式
 \begin{equation*}\archiveformula{\begin{array}{r l} F & = \frac{\hbar}{64 \pi^{2} l^{3}} \int_{0}^{\infty} \int_{0}^{\infty} x^{2} \mathrm{e}^{- x} (\varepsilon_{1} - 1) (\varepsilon_{2} - 1) \mathrm{d} x \mathrm{d} \zeta = \\ & = \frac{\hbar}{32 \pi^{2} l^{3}} \int_{0}^{\infty} [ \varepsilon_{1} (\mathrm{i} \zeta) - 1 ] [ \varepsilon_{2} (\mathrm{i} \zeta) - 1 ] \mathrm{d} \zeta . \end{array}}\end{equation*}
-
 在实轴 \(\omega\) 上将 \(\varepsilon (\mathrm{i}\zeta)\) 通过 \(\operatorname{Im}\varepsilon (\omega)\) 表达出来，根据\eqref{eq:80.18}得
 \begin{equation*}\archiveformula{\frac{a}{2} \int_{0}^{\infty} \frac{x^{2} \mathrm{d} x}{a \mathrm{e}^{x} - 1}}\end{equation*}
-
 \archivenote{量 \(\overline{\omega}\) 对于两个物体的吸收谱来说起着某种特征频率的作用.}
-
 \archivenote{的变化不大:由1到1.2.因此实际上可以足够精确地将公式\eqref{eq:82.1}写为下列形式}
-
 \archivenote{\(F = \frac{\hbar\overline{\omega}}{8\pi^2l^3},\overline{\omega} = \int_0^\infty \frac{[\varepsilon_1(\mathrm{i}\zeta) - 1][\varepsilon_2(\mathrm{i}\zeta) - 1]}{[\varepsilon_1(\mathrm{i}\zeta) + 1][\varepsilon_2(\mathrm{i}\zeta) + 1]}\mathrm{d}\zeta,\)}
 % Source PDF p. 335
 \begin{equation*}\archiveformula{\begin{array}{l} F = \frac{\hbar}{8 \pi^{4} l^{3}} \iiint_{0}^{\infty} \frac{\omega_{1} \omega_{2} \operatorname{Im} \varepsilon_{1} (\omega_{1}) \operatorname{Im} \varepsilon_{2} (\omega_{2})}{(\omega_{1}^{2} + \zeta^{2}) (\omega_{2}^{2} + \zeta^{2})} \mathrm{d} \zeta \mathrm{d} \omega_{1} \mathrm{d} \omega_{2} = \\ = \frac{\hbar}{16 \pi^{3} l^{3}} \iint_{0}^{\infty} \frac{\operatorname{Im} \varepsilon_{1} (\omega_{1}) \operatorname{Im} \varepsilon_{2} (\omega_{2})}{\omega_{1} + \omega_{2}} \mathrm{d} \omega_{1} \mathrm{d} \omega_{2}. \end{array}}\tag{82.2}\label{eq:82.2}\end{equation*}
 
 这个力相当于原子以如下的能量相互作用着，
 \begin{equation*}\archiveformula{U (r) = - \frac{3 \hbar}{8 \pi^{4} n_{1} n_{2} r^{6}} \iint \frac{\operatorname{Im} \varepsilon_{1} (\omega_{1}) \operatorname{Im} \varepsilon_{2} (\omega_{2})}{\omega_{1} + \omega_{2}} \mathrm{d} \omega_{1} \mathrm{d} \omega_{2}.}\tag{82.3}\label{eq:82.3}\end{equation*}
-
 此处 \(r\) 是原子间的距离； \(n_1, n_2\) 是两个物体的原子数密度\footnote{如果原子1和原子2的相互作用势能是 \(U(r) = -ar^{-6}\), 那么被宽为 \(l\) 的空隙所分开的两个半空间中, 所有原子的成对相互作用总能量等于 \(U_{\text{\text{总}}} = \frac{-a\pi n_1 n_2}{12l^2}\). 力是 \(F = \frac{\mathrm{d}U_{\text{\text{总}}}}{\mathrm{d}l} = \frac{a\pi n_1 n_2}{6l^3}\). 这就是公式\eqref{eq:82.2}和\eqref{eq:82.3}的对应关系.}. 这个公式与普通微扰论应用于双原子偶极相互作用而得出的著名的量子力学伦敦公式一致（见第三卷 §89，习题）. 在对比中应考虑到 \(\varepsilon(\omega)\) 的虚部与“振子力”的谱密度 \(f(\omega)\) 有如下的关系
 \begin{equation*}\archiveformula{\omega \mathrm{Im} \varepsilon (\omega) = \frac{2 \pi^{2} e^{2}}{m} n f (\omega)}\end{equation*}
-
 (e, m 是电子的电荷和质量; 见第八卷 §62); 振子力用已知的方法通过原子偶极矩的矩阵元的平方来表述 [见第三卷 (149.10)].
 
 我们来研究相反的“大”距离情况： \(l \gg \lambda_{0}\). 然而，此时我们认为距离仍然不致大到打破不等式 \(lT/\hbar c \ll 1\) 的程度.
 
 在公式\eqref{eq:81.10}中重新引入新的积分变量 \(x = 2pl\zeta / c\) ，但作为第二个变量的不是 \(\zeta\) ，而是 \(p\) 。则 \(\varepsilon_1\) 和 \(\varepsilon_2\) 是宗量 \(i\zeta = ixc / 2pl\) 的函数。但由于在被积式的分母中存在 \(e^x\) ，在按 \(dx\) 的积分中，有意义的是 \(x \sim 1\) 的各值，因为 \(p \geqslant 1\) ，则在大值 \(l\) 情况下，函数 \(\varepsilon\) 的宗量在变量的一切重要区域都接近于零。与此相应，我们可以简单地将 \(\varepsilon_1, \varepsilon_2\) 以它在 \(\zeta = 0\) 的值，也就是用静电电容率 \(\varepsilon_{10}, \varepsilon_{20}\) 来代替。这样一来，最后
 \begin{equation*}\archiveformula{\begin{array}{r l} F & = \frac{\hbar c}{32 \pi^{2} l^{4}} \int_{0}^{\infty} \int_{1}^{\infty} \frac{x^{3}}{p^{2}} \left\{\left[ \frac{(s_{10} + p) (s_{20} + p)}{(s_{10} - p) (s_{20} - p)} e^{x} - 1 \right]^{- 1} + \right. \\ & \quad \left. + \left[ \frac{(s_{10} + p \varepsilon_{10}) (s_{20} + p \varepsilon_{20})}{(s_{10} - p \varepsilon_{10}) (s_{20} - p \varepsilon_{20})} e^{x} - 1 \right]^{- 1} \right\} d p d x, \\ & s_{10} = \sqrt{\varepsilon_{10} - 1 + p^{2}}, \quad s_{20} = \sqrt{\varepsilon_{20} - 1 + p^{2}}. \end{array}}\tag{82.4}\label{eq:82.4}\end{equation*}
-
 力随距离(如 \(l^{-4}\) ) 增加而减少的规律, 在此情况下对应于两原子间范德瓦耳斯力因计及推迟而减少的规律(见下面).
 
 % Source PDF p. 336
 当两物体是金属时, 公式\eqref{eq:82.4}归之为十分简单的表达式. 对于金属, 当 \(\zeta \to 0\) 时, 函数 \(\varepsilon (\mathrm{i}\zeta)\rightarrow \infty\); 因此, 对于金属应认为 \(\varepsilon_0 = \infty\). 取 \(\varepsilon_{10} = \varepsilon_{20} = \infty\), 我们得到
 \begin{equation*}\archiveformula{F = \frac{\hbar c}{16 \pi^{2} l^{4}} \int_{0}^{\infty} \int_{1}^{\infty} \frac{x^{3} \mathrm{d} p \mathrm{d} x}{p^{2} (\mathrm{e}^{x} - 1)} = \frac{\pi^{2} \hbar c}{240 l^{4}}}\tag{82.5}\label{eq:82.5}\end{equation*}
-
 (H. B. G. Casimir, 1948). 这个力根本与金属的种类无关[这性质在小距离处不出现, 此处相互作用力不仅在 \(\zeta = 0\), 而且在所有 \(\zeta\) 值的情况下都依赖于函数 \(\varepsilon(i\zeta)\) 的行为].
 
 \hyperref[fig:18]{图 18} 是函数 \(\phi_{\mathrm{II}}(\varepsilon_{0})\) 的图, 此函数确定两个相同电介质 \((\varepsilon_{10} = \varepsilon_{20} = \varepsilon_{0})\) 之间的引力. 公式 \eqref{eq:82.4} 的形式如下
 \begin{equation*}\archiveformula{F = \frac{\pi^{2} \hbar c}{240 l^{4}} \left(\frac{\varepsilon_{0} - 1}{\varepsilon_{0} + 1}\right)^{2} \phi_{\mathrm{II}} (\varepsilon_{0})}\tag{82.6}\label{eq:82.6}\end{equation*}
 
 \phantomsection\label{fig:18}\archiveimage{0.437}{p0336-0270.jpg}\archivecaption{\hyperref[fig:18]{图18}}
+\noindent 在这个图上还给出函数 \(\phi_{\mathrm{IM}}\) 的图. 此函数根据下列公式\footnote{当 \(\varepsilon_0 \to 1\) 时，函数 \(\phi_{\mathrm{II}}\) 和 \(\phi_{\mathrm{IM}}\) 值分别趋近于 0.35 和 0.46。这与极限规律 \eqref{eq:82.8} 以及本节习题 (1) 式相对应。当 \(\varepsilon_0 \to \infty\) 时，两个函数趋近于与公式 \eqref{eq:82.5} 相应的数值 1。}确定电介质和金属 \((\varepsilon_{10} = \varepsilon_0,\allowbreak \varepsilon_{20} = \infty)\) 之间的引力.
 
-在这个图上还给出函数 \(\phi_{\mathrm{IM}}\) 的图. 此函数根据下列公式\footnote{当 \(\varepsilon_0 \to 1\) 时，函数 \(\phi_{\mathrm{II}}\) 和 \(\phi_{\mathrm{IM}}\) 值分别趋近于 0.35 和 0.46。这与极限规律 \eqref{eq:82.8} 以及本节习题 (1) 式相对应。当 \(\varepsilon_0 \to \infty\) 时，两个函数趋近于与公式 \eqref{eq:82.5} 相应的数值 1。}确定电介质和金属 \((\varepsilon_{10} = \varepsilon_0,\allowbreak \varepsilon_{20} = \infty)\) 之间的引力.
-
-\begin{equation*}\archiveformula{F = \frac{\pi^{2} \hbar c \varepsilon_{0} - 1}{240 l^{4} \varepsilon_{0} + 1} \phi_{\mathrm{IM}} (\varepsilon_{0}).}\tag{82.7}\label{eq:82.7}\end{equation*}
+\begin{equation*}\archiveformula{F = \frac{\pi^{2} \hbar c \varepsilon_{0} - 1}{240 l^{4} \varepsilon_{0} + 1} \phi_{\mathrm{IM}} (\varepsilon_{0}).}\tag{82.7}\label{eq:82.7}\end{equation*}\vspace{-3pt}
 
 类似于以前\eqref{eq:82.1}所做的,我们在\eqref{eq:84.4}中,过渡到个别原子间的相互作用.在 \(\varepsilon_{0}-1\) 很小的情况下,我们有
 % Source PDF p. 337
 \begin{equation*}\archiveformula{s_{0} - p \approx \frac{\varepsilon_{0} - 1}{2 p}, \quad s_{0} - p \varepsilon_{0} \approx (\varepsilon_{0} - 1) \left(- p + \frac{1}{2 p}\right),}\end{equation*}
-
 积分\eqref{eq:82.4}取下列形式
 \begin{equation*}\archiveformula{F = \frac{\hbar c}{32 \pi^{2} l^{4}} \left(\varepsilon_{10} - 1\right) \left(\varepsilon_{20} - 1\right) \int_{0}^{\infty} x^{3} e^{- x} d x \int_{1}^{\infty} \frac{1 - 2 p^{2} + 2 p^{4}}{8 p^{6}} d p,}\end{equation*}
 由此得
 \begin{equation*}\archiveformula{F = \frac{\hbar c}{l^{4}} \frac{23}{640 \pi^{2}} (\varepsilon_{10} - 1) (\varepsilon_{20} - 1).}\tag{82.8}\label{eq:82.8}\end{equation*}
-
 这个力相当于两个原子以能量
 \begin{equation*}\archiveformula{U (r) = - \frac{23 \hbar c}{4 \pi r^{7}} \alpha_{1} \alpha_{2}}\tag{82.9}\label{eq:82.9}\end{equation*}
-
 相互作用, 此处 \(\alpha_{1}, \alpha_{2}\) 是原子静极化系数 \((\varepsilon_{0} = 1 + 4\pi n\alpha)\). 公式\eqref{eq:82.9}和量子电动力学在足够大的距离上 (此时推迟效应已甚为重要), 对两个原子间引力的计算结果相一致 (见第四卷 §85).
 
 最后, 我们研究使不等式 \(lT / \hbar c >> 1\) 成立的大距离, 这与可能忽视温度影响的要求相反. 在此情况下 \eqref{eq:81.9} 的所有求和项中只需保留第一项. 然而, 其中不可一开始就取 \(n = 0\), 因为这要产生不确定性: (因子 \(\zeta_{n}^{3}\) 变为零, 但对 \(\mathrm{d}p\) 积分是发散的). 如果开头就用新的积分变量 \(x = 2p\zeta_{n}l / c\) 来代替 \(p\), 这个困难就可避免 (从而因子 \(\zeta_{n}^{3}\) 消失). 然后取 \(\zeta_{n} = 0\), 我们得到
 \begin{equation*}\archiveformula{F = \frac{T}{16 \pi l^{3}} \int_{0}^{\infty} x^{2} \left[ \frac{\left(\varepsilon_{10} + 1\right) \left(\varepsilon_{20} + 1\right)}{\left(\varepsilon_{10} - 1\right) \left(\varepsilon_{20} - 1\right)} \mathrm{e}^{x} - 1 \right]^{- 1} \mathrm{d} x}\tag{82.10}\label{eq:82.10}\end{equation*}
-
 这样一来，在足够大的距离上，引力减小得慢了，又重新出现规律 \(l^{-3}\). 但系数与温度有关[\eqref{eq:81.9}求和中的一切后续项都随 l 增大而作指数衰减]. 条件 \(lT/\hbar c >> 1\) 本质上是经典性的条件( \(\hbar\omega << T\) ，此处 \(\omega \sim c/l\) ). 因此，自然地，\eqref{eq:82.10}中不包含 \(\hbar^{①}\).

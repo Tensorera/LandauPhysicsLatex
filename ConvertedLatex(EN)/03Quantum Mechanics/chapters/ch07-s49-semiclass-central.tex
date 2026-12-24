@@ -7,70 +7,59 @@ The dependence of the angular wave function on the angle \(\phi\) (determined by
 % Source PDF p. 190
 approximate formulae for it does not arise. The dependence on the polar angle \(\theta\) is, according to the general rule, quasi-classical if the corresponding quantum number \(l\) is large (this condition will be more precisely formulated below).
 
-We shall here confine ourselves to deriving the quasi-classical expression for the angular function for the case (the most important one in applications) of states whose magnetic quantum number is zero \((m = 0)\). This function is, apart from a constant factor, the Legendre polynomial \(P_{i}(\cos \theta)\) (see \eqref{eq:28.8}), and satisfies the differential equation
+We shall here confine ourselves to deriving the quasi-classical expression for the angular function for the case (the most important one in applications) of states whose magnetic quantum number is zero \((m=0)\).\footnote{The states with \(|m|=l\) concentrate near the equatorial plane as \(l\to\infty\), since \(P_l^l(\cos\theta)\) is proportional to \(\sin^l\theta\).} This function is, apart from a constant factor, the Legendre polynomial \(P_l(\cos\theta)\) (see \eqref{eq:28.8}), and satisfies the differential equation
 \begin{equation*}\archiveformula{\mathrm{d}^{2} P_{l} / \mathrm{d} \theta^{2} + \cot \theta \mathrm{d} P_{l} / \mathrm{d} \theta + l (l + 1) \mathrm{P}_{l} = 0.}\tag{49.1}\label{eq:49.1}\end{equation*}
-
 The substitution
-\begin{equation*}\archiveformula{P_{t} (\cos \theta) = \chi (\theta) / \sqrt{\sin \theta}}\tag{49.2}\label{eq:49.2}\end{equation*}
+\begin{equation*}\archiveformula{P_l(\cos\theta) = \chi (\theta) / \sqrt{\sin \theta}}\tag{49.2}\label{eq:49.2}\end{equation*}
 reduces this to
-\begin{equation*}\archiveformula{\chi^{\prime \prime} + [ (l + \frac{1}{2})^{2} + \frac{1}{4} \sec^{2} \theta ] \chi = 0,}\tag{49.3}\label{eq:49.3}\end{equation*}
+\begin{equation*}\archiveformula{\chi^{\prime \prime} + [ (l + \frac{1}{2})^{2} + \frac{1}{4} \csc^2\theta ] \chi = 0,}\tag{49.3}\label{eq:49.3}\end{equation*}
 which does not contain the first derivative and is similar in appearance to the one-dimensional Schrödinger's equation.
 
 In equation \eqref{eq:49.3}, the part of the de Broglie wavelength is played by
-\begin{equation*}\archiveformula{\lambda = 2 \pi [ (l + \frac{1}{2})^{2} + \frac{1}{4} \sec^{2} \theta ]^{- 1 / 2}.}\end{equation*}
-
-The requirement that the derivative \(d(\lambda/2\pi)/dx\) is small (the condition \eqref{eq:46.6}) gives the inequalities
+\begin{equation*}\archiveformula{\lambda = 2 \pi [ (l + \frac{1}{2})^{2} + \frac{1}{4} \csc^2\theta ]^{- 1 / 2}.}\end{equation*}
+The requirement that the derivative \(d(\lambda/2\pi)/d\theta\) is small (the condition \eqref{eq:46.6}) gives the inequalities
 \begin{equation*}\archiveformula{\theta l \gg 1, \quad (\pi - \theta) l \gg 1,}\tag{49.4}\label{eq:49.4}\end{equation*}
 which are the conditions that the angular part of the wave function is quasi-classical. For large l these conditions hold for almost all values of \(\theta\), excluding only a range of angles very close to 0 or \(\pi\).
 
 When the conditions \eqref{eq:49.4} are satisfied, we can neglect the second term in the brackets in \eqref{eq:49.3} compared with the first:
 \begin{equation*}\archiveformula{\chi^{\prime \prime} + (l + \frac{1}{2})^{2} \chi = 0.}\end{equation*}
-
 The solution of this equation is
-\begin{equation*}\archiveformula{\chi = \sqrt{\sin \theta} P_{l} (\cos \theta) = A \sin [ (l + \frac{1}{2}) \theta + \alpha ],}\tag{49.5}\label{eq:49.5}\end{equation*}
+\begin{equation*}\archiveformula{\chi=\sqrt{\sin\theta} P_l(\cos\theta)\simeq A \sin [ (l + \frac{1}{2}) \theta + \alpha ],}\tag{49.5}\label{eq:49.5}\end{equation*}
 where A and \(\alpha\) are constants.
 
-For \(\arg\theta \ll 1\), we can put in equation \eqref{eq:49.1} \(\cos\theta \approx 1/\theta\); replacing also \(l(l+1)\) by the approximation \((l+\frac{1}{2})^2\), we obtain the equation
+For \(\theta\ll1\), we can put in equation \eqref{eq:49.1} \(\cot\theta\simeq1/\theta\); replacing also \(l(l+1)\) by the approximation \((l+\frac{1}{2})^2\), we obtain the equation
 \begin{equation*}\archiveformula{\frac{\mathrm{d}^{2} P_{l}}{\mathrm{d} \theta^{2}} + \frac{1}{\theta} \frac{\mathrm{d} P_{l}}{\mathrm{d} \theta} + (l + \frac{1}{2})^{2} P_{l} = 0,}\end{equation*}
-
-\archivenote{† The opposite case, \(m = l\), must correspond in the limit to motion in a classical orbit lying in the equatorial plane \(\theta = \frac{1}{2}\pi\), since \(P_l^l(\cos \theta) = \text{constant} \times \sin^l \theta\), and as \(l \to \infty\) this function (and therefore \(|\psi|^2\) ) tends to zero for all \(\theta \neq \frac{1}{2}\pi\).}
-
+% The equatorial limit is described in the attached footnote.
 % Source PDF p. 191
 which has as solution the Bessel function of zero order:
-\begin{equation*}\archiveformula{P_{l} (\cos \theta) = J_{0} [ (l + \frac{1}{2}) \theta ], \quad \theta \ll 1.}\tag{49.6}\label{eq:49.6}\end{equation*}
-
+\begin{equation*}\archiveformula{P_l(\cos\theta)\simeq J_0 [ (l + \frac{1}{2}) \theta ], \quad \theta \ll 1.}\tag{49.6}\label{eq:49.6}\end{equation*}
 The constant factor is put equal to unity, since we must have \(P_{l} = 1\) for \(\theta = 0\). The approximate expression \eqref{eq:49.6} for \(P_{l}\) is valid for all angles \(\theta \ll 1\). In particular, it can be applied for angles in the range \(1 / l \ll \theta \ll 1\), where it must agree with the expression \eqref{eq:49.5}, which holds for all \(\theta \gg 1 / l\). For \(\theta l \gg 1\) the Bessel function can be replaced by its asymptotic expression for large values of the argument, and we obtain
 \begin{equation*}\archiveformula{P_{l} \approx \sqrt{\frac{2}{\pi l}} \frac{\sin [ (l + \frac{1}{2}) \theta + \frac{1}{4} \pi ]}{\sqrt{\theta}}}\end{equation*}
-
-(we can neglect \(\frac{1}{2}\) in the coefficient compared with \(l\) ). On comparison with \eqref{eq:49.5}, we find that \(A = \sqrt{(2 / \pi l)},\allowbreak \alpha = \frac{1}{2}\pi\). Thus we obtain finally the following expression for \(P_{i}(\cos \theta)\), applicable in the quasi-classical case:\footnote{Note that, as a result of replacing \(l(l+1)\) by \((l+\frac{1}{2})^2\), we have obtained an expression which is multiplied by \((-1)^l\) when \(\theta\) is replaced by \(\pi - \theta\); this is as it should be for the function \(P_l(\cos \theta)\)}
+(we can neglect \(\frac{1}{2}\) in the coefficient compared with \(l\) ). On comparison with \eqref{eq:49.5}, we find that \(A = \sqrt{(2 / \pi l)},\allowbreak \alpha=\pi/4\). Thus we obtain finally the following expression for \(P_l(\cos\theta)\), applicable in the quasi-classical case:\footnote{Note that, as a result of replacing \(l(l+1)\) by \((l+\frac{1}{2})^2\), we have obtained an expression which is multiplied by \((-1)^l\) when \(\theta\) is replaced by \(\pi - \theta\); this is as it should be for the function \(P_l(\cos \theta)\)}
 \begin{equation*}\archiveformula{P_{l} (\cos \theta) \approx \sqrt{\frac{2}{\pi l}} \frac{\sin [ (l + \frac{1}{2}) \theta + \frac{1}{4} \pi ]}{\sqrt{\sin \theta}}.}\tag{49.7}\label{eq:49.7}\end{equation*}
-
-The normalized spherical harmonic function \(Y_{10}\) is obtained from this as (cf. \eqref{eq:28.8})
+The normalized spherical harmonic function \(Y_{l0}\) is obtained from this as (cf. \eqref{eq:28.8})
 \begin{equation*}\archiveformula{Y_{l 0} \approx \frac{i^{l}}{\pi} \frac{\sin [ (l + \frac{1}{2}) \theta + \frac{1}{4} \pi ]}{\sqrt{\sin \theta}}.}\tag{49.8}\label{eq:49.8}\end{equation*}
 
-Let us now turn to the radial part of the wave function. It has been shown in \hyperref[sec:32]{\S~32} that the function \(\chi(\boldsymbol{r}) = rR(\boldsymbol{r})\) satisfies an equation identical with the one-dimensional Schrödinger's equation, with the potential energy
+Let us now turn to the radial part of the wave function. It has been shown in \hyperref[sec:32]{\S~32} that the function \(\chi(r)=rR(r)\) satisfies an equation identical with the one-dimensional Schrödinger's equation, with the potential energy
 \begin{equation*}\archiveformula{U_{l} (r) = U (r) + \frac{\hbar^{2}}{2 m} \frac{l (l + 1)}{r^{2}}.}\end{equation*}
+Hence we can apply the results obtained in the previous sections, if the potential energy is understood to be the function \(U_l(r)\).
 
-Hence we can apply the results obtained in the previous sections, if the potential energy is understood to be the function \(U_{i}(r)\).
-
-The case \(l = 0\) is the simplest. The centrifugal energy vanishes and, if the field \(U(r)\) satisfies the necessary condition \eqref{eq:46.6}, the radial wave function will be quasi-classical in all space. For \(r = 0\) we must have \(\chi = 0\), and hence the quasi-classical function \(\chi(r)\) is determined by formulae \eqref{eq:47.6}.
+The case \(l = 0\) is the simplest. The centrifugal energy vanishes and, if the field \(U(r)\) satisfies the necessary condition \eqref{eq:46.6}, the radial wave function is quasi-classical in the region where that condition holds. At a regular origin with nonzero radial momentum, \(\chi(0)=0\), and hence the quasi-classical function \(\chi(r)\) is determined by formulae \eqref{eq:47.6}.
 
 If \(l \neq 0\), the centrifugal energy also must satisfy the condition \eqref{eq:46.6}. In the region of small \(r\), where the centrifugal energy is of the same order as the total energy, the wavelength \(\lambda = 2\pi \hbar / p \sim r / l\), and the condition \eqref{eq:46.6} gives \(l \gg 1\). Thus, if \(l\) is small, the quasi-classical condition is violated by the
 % Source PDF p. 192
-centrifugal energy in the region of small r. It is easily seen that we obtain the correct value of the phase of the quasi-classical wave function \(\chi(r)\) by calculating it from the formulae for one-dimensional motion, replacing the coefficient \(l(l+1)\) in the potential energy \(U_{l}(r)\) by \((l+\frac{1}{2})^{2}:\dagger\)
+centrifugal energy at small \(r\). Set \(x=\log(r/r_*)\) and \(\chi=\sqrt r\,w(x)\). In the exact equation for \(w\), the factor is \(2mr^2(E-U)/\hbar^2-(l+1/2)^2\). Applying one-dimensional quasi-classical theory in \(x\) and expressing the phase integral in \(r\) gives the Langer effective potential\footnote{For free motion this gives the large-radius phase \(kr-l\pi/2\) in \eqref{eq:33.12}.}
 \begin{equation*}\archiveformula{U_{l} (r) = U (r) + \frac{\hbar^{2}}{2 m} \frac{(l + \frac{1}{2})^{2}}{r^{2}}.}\tag{49.9}\label{eq:49.9}\end{equation*}
 
-The question of the applicability of the quasi-classical approximation to a Coulomb field \(U = \pm \alpha r\) requires special consideration. The most important part of the whole region of the motion is that corresponding to distances \(r\) for which \(|U| \sim |E|\), i.e. \(r \sim \alpha / |E|\). The condition for quasi-classical motion in this region amounts to the requirement that the wavelength \(\lambda \sim \hbar / \sqrt{(2m|E|)}\) is small compared with the dimensions \(\alpha / |E|\) of the region; this gives
+The question of the applicability of the quasi-classical approximation to a Coulomb field \(U=\pm\alpha/r\) requires special consideration. The most important part of the whole region of the motion is that corresponding to distances \(r\) for which \(|U| \sim |E|\), i.e. \(r \sim \alpha / |E|\). The condition for quasi-classical motion in this region amounts to the requirement that the wavelength \(\lambda \sim \hbar / \sqrt{(2m|E|)}\) is small compared with the dimensions \(\alpha / |E|\) of the region; this gives
 \begin{equation*}\archiveformula{| E | \ll m \alpha^{2} / \hbar^{2},}\tag{49.10}\label{eq:49.10}\end{equation*}
 i.e. the absolute value of the energy must be small compared with the energy of the particle in the first Bohr orbit. This condition can also be written in the form
 \begin{equation*}\archiveformula{\alpha / \hbar v \gg 1,}\tag{49.11}\label{eq:49.11}\end{equation*}
 where \(v \sim \sqrt{(|E|/m)}\) is the velocity of the particle. It should be noticed that this condition is the opposite of the condition \eqref{eq:45.7} for the applicability of perturbation theory to a Coulomb field.
 
-The region of small distances \((|U(r)| \gg E)\) is without interest in a repulsive Coulomb field, since for U > E the quasi-classical wave functions diminish exponentially. In an attractive field, however, when i is small it is possible for the particle to penetrate into the region where \(|U| \gg E\), so that we have to consider the limits of applicability of the quasi-classical approximation in this case. We use the general condition \eqref{eq:46.7}, putting there
+The region of small distances \((|U(r)| \gg E)\) is without interest in a repulsive Coulomb field, since for U > E the quasi-classical wave functions diminish exponentially. In an attractive field, however, when \(l\) is small it is possible for the particle to penetrate into the region where \(|U| \gg E\), so that we have to consider the limits of applicability of the quasi-classical approximation in this case. We use the general condition \eqref{eq:46.7}, putting there
 \begin{equation*}\archiveformula{F = - \mathrm{d} U / \mathrm{d} r = - \alpha / r^{2}, p \approx \sqrt{(2 m | U |)} \sim \sqrt{(m \alpha / r)}.}\end{equation*}
-
 As a result, we find that the region of applicability of the quasi-classical approximation is restricted to distances such that
-\begin{equation*}\archiveformula{r \gg \hbar^{2} / m \alpha ,}\tag{49.12}\label{eq:49.12}\end{equation*}
+\begin{equation*}\archiveformula{r \gg \hbar^2/(m\alpha) ,}\tag{49.12}\label{eq:49.12}\end{equation*}
 i.e. distances large in comparison with the "radius" of the first Bohr orbit.
-
-\archivenote{† For example, in the simple case of free motion (U = 0) the phase of the function calculated from formula \eqref{eq:48.1} with \(U_{t}\) from \eqref{eq:49.9} will be the same as the phase of \eqref{eq:33.12} for large r, as it should be.}
+% The free-motion check is attached to the effective potential.

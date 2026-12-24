@@ -1,45 +1,37 @@
 \setcounter{section}{15}\section{场的四维势}\label{sec:16}
 
 % Source PDF p. 63
-一个在给定电磁场中运动粒子的作用量由两部分组成：一项是自由粒子的作用量\eqref{eq:8.1}，另一项描述粒子与场的相互作用。后者必定包括表征粒子的量和表征场的量。
-
-\archivenote{① 量子力学在这种情况下做出了根本的改变，但相对论在这里再次使引入任何非点的相互作用变得极其困难.}
+一个在给定电磁场中运动粒子的作用量由两部分组成：一项是自由粒子的作用量\eqref{eq:8.1}，另一项描述粒子与场的相互作用。后者必定包括表征粒子的量和表征场的量。\vspace{-1pt}
+% 原注已归入引用处。
 
 % Source PDF p. 64
-事实表明\footnote{下面的论断在一定程度上可以看成是实验数据的推论. 粒子在电磁场中作用量的形式不能只基于一般的考虑（例如像相对论不变性的要求）来确定. 后者会允许 \eqref{eq:16.1} 式中出现 \(\int A\mathrm{d}s\) 形式的量, 式中 \(A\) 是一个标量函数.} ，粒子同电磁场相互作用的性质由一个量所决定。这个量称为粒子的电荷 e。电荷可以为正，也可以为负（也可以为零）。场的性质由一个四维矢量 \(A_{i}\) ——四维势表征，其分量是坐标和时间的函数。这些量借助式子
+事实表明\footnote{下面的论断在一定程度上可以看成是实验数据的推论. 粒子在电磁场中作用量的形式不能只基于一般的考虑（例如像相对论不变性\termEN{relativistic invariance}的要求）来确定. 后者会允许 \eqref{eq:16.1} 式中出现 \(\int A\mathrm{d}s\) 形式的量, 式中 \(A\) 是一个标量函数.} ，粒子同电磁场相互作用的性质由一个量所决定。这个量称为粒子的电荷\termEN{charge} e。电荷可以为正，也可以为负（也可以为零）。场的性质由一个四维矢量 \(A_{i}\) ——四维势\termEN{four-potential}表征，其分量是坐标和时间的函数。这些量借助式子
 \begin{equation*}\archiveformula{- \frac{e}{c} \int_{a}^{b} A_{i} \mathrm{d} x^{i}}\end{equation*}
-
 出现在作用量里，式中函数 \(A_{i}\) 取值于粒子世界线上的点. 因子 \(1 / c\) 是为方便引入的. 应当指出，只要我们还没有把电荷或势同已知的量联系起来的公式，测量这些新量的单位就可以任意选取\footnote{关于这些单位的建立，参见 \hyperref[sec:27]{\S~27}.}.
 
 因此，电磁场中电荷的作用量将有如下的形式：
 \begin{equation*}\archiveformula{S = \int_{a}^{b} \left(- m c \mathrm{d} s - \frac{e}{c} A_{i} \mathrm{d} x^{i}\right).}\tag{16.1}\label{eq:16.1}\end{equation*}
 
-四维矢量 \(A^i\) 的三个空间分量构成一个三维空间矢量 \(\pmb{A}\) ，称为场的矢势，时间分量称为标势；我们记之为 \(A^0 = \varphi\) 。因此，
+四维矢量 \(A^i\) 的三个空间分量构成一个三维空间矢量 \(\pmb{A}\) ，称为场的矢势\termEN{vector potential}，时间分量称为标势\termEN{scalar potential}；我们记之为 \(A^0 = \varphi\) 。因此，
 \begin{equation*}\archiveformula{A^{i} = (\varphi , \boldsymbol{A}).}\tag{16.2}\label{eq:16.2}\end{equation*}
 所以作用量积分可以写为下式：
 \begin{equation*}\archiveformula{S = \int_{a}^{b} \left(- m c \mathrm{d} s + \frac{e}{c} \boldsymbol{A} \cdot \mathrm{d} \boldsymbol{r} - e \varphi \mathrm{d} t\right).}\end{equation*}
-
 引入 \(v = dr/dt\) ，并变为对 t 积分：
 \begin{equation*}\archiveformula{S = \int_{t_{1}}^{t_{2}} \left(- m c^{2} \sqrt{1 - \frac{v^{2}}{c^{2}}} + \frac{e}{c} \boldsymbol{A} \cdot \boldsymbol{v} - e \varphi\right) d t.}\tag{16.3}\label{eq:16.3}\end{equation*}
-
-被积函数正是一个电荷在电磁场中的拉格朗日量：
+被积函数正是一个电荷在电磁场中的拉格朗日量\termEN{Lagrangian}：
 \begin{equation*}\archiveformula{L = - m c^{2} \sqrt{1 - \frac{v^{2}}{c^{2}}} + \frac{e}{c} \pmb {A} \cdot \pmb {v} - e \varphi .}\tag{16.4}\label{eq:16.4}\end{equation*}
-
 这个函数与自由粒子的拉格朗日量\eqref{eq:8.2}相差之项是 \((e / c)\mathbf{A}\cdot \mathbf{v} - e\varphi\) ，该项描述电荷与场的相互作用.
-
 \archivenote{为了避免任何误解，我们再次指出，我们现在考虑的是经典（而非量子）理论，因而不包括与粒子自旋有关的效应.}
 
 % Source PDF p. 65
-导数 \(\partial L / \partial v\) 是粒子的广义动量；我们用 \(P\) 来代表它. 微分可得
+导数 \(\partial L / \partial v\) 是粒子的广义动量\termEN{generalized momentum}；我们用 \(P\) 来代表它. 微分可得
 \begin{equation*}\archiveformula{\boldsymbol{P} = \frac{m \boldsymbol{v}}{\sqrt{1 - \frac{v^{2}}{c^{2}}}} + \frac{e}{c} \boldsymbol{A} = \boldsymbol{p} + \frac{e}{c} \boldsymbol{A}.}\tag{16.5}\label{eq:16.5}\end{equation*}
 这里我们用 p 代表这个粒子的普通动量，以后我们简称之为动量.
 
 由拉格朗日量，按照熟知的通式
 \begin{equation*}\archiveformula{\mathcal{H} = \boldsymbol{v} \cdot \frac{\partial L}{\partial \boldsymbol{v}} - L,}\end{equation*}
-
 我们可以求出粒子在场内的哈密顿量. 将\eqref{eq:16.4}代入，我们得到
 \begin{equation*}\archiveformula{\mathcal{H} = \frac{m c^{2}}{\sqrt{1 - \frac{v^{2}}{c^{2}}}} + e \varphi .}\tag{16.6}\label{eq:16.6}\end{equation*}
-
 但是，哈密顿量不应该用速度来表示，而应该用粒子的广义动量来表示.
 
 从\eqref{eq:16.5}和\eqref{eq:16.6}显见， \(\mathcal{H} - e\varphi\) 与 \(P - (e / c)A\) 之间的关系同场不存在时 \(\mathcal{H}\) 和 \(\pmb{p}\) 之间的关系一样，即
@@ -49,10 +41,8 @@
 
 对于低速情况，即是说在经典力学中，拉格朗日量\eqref{eq:16.4}化为
 \begin{equation*}\archiveformula{L = \frac{m v^{2}}{2} + \frac{e}{c} \pmb {A} \cdot \pmb {v} - e \varphi .}\tag{16.9}\label{eq:16.9}\end{equation*}
-
 在这种近似下，
 \begin{equation*}\archiveformula{\boldsymbol{p} = m \boldsymbol{v} = \boldsymbol{P} - \frac{e}{c} \boldsymbol{A},}\end{equation*}
-
 并且我们可求得哈密顿量的表达式：
 \begin{equation*}\archiveformula{\mathcal{H} = \frac{1}{2 m} \left(\boldsymbol{P} - \frac{e}{c} \boldsymbol{A}\right)^{2} + e \varphi .}\tag{16.10}\label{eq:16.10}\end{equation*}
 

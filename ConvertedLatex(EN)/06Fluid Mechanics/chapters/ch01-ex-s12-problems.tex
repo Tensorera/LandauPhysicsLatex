@@ -1,21 +1,17 @@
 \archiveproblems{Problems}
 
 % Source PDF p. 47
-\noindent \textbf{PROBLEM 1.} Determine the velocity of propagation of gravity waves on an unbounded surface of liquid with depth h.
+\noindent \textbf{PROBLEM 1.} Determine the group velocity of gravity waves on an unbounded surface of liquid with depth h.
 
 \noindent \textbf{SOLUTION.} At the bottom of the liquid, the normal velocity component must be zero, i.e. \(v_{z} = \partial \phi / \partial z = 0\) for z = -h. From this condition we find the ratio of the constants A and B in the general solution
 \begin{equation*}\archiveformula{\phi = \left[ A e^{k z} + B e^{- k z} \right] \cos (k x - \omega t).}\end{equation*}
-
 The result is
 \begin{equation*}\archiveformula{\phi = A \cos (k x - \omega t) \cosh k (z + h).}\end{equation*}
-
 From the boundary condition \eqref{eq:12.5} we find the relation between \(k\) and \(\omega\) to be
 \begin{equation*}\archiveformula{\omega^{2} = g k \tanh k h.}\end{equation*}
-
 % Source PDF p. 48
-The velocity of propagation of the wave is
+The group velocity is
 \begin{equation*}\archiveformula{U = \frac{1}{2} \sqrt{\frac{g}{k \tanh k h}} \left[ \tanh k h + \frac{k h}{\cosh^{2} k h} \right].}\end{equation*}
-
 For \(kh \gg 1\) we have the result \eqref{eq:12.10}, and for \(kh \ll 1\) the result \eqref{eq:12.20}.
 
 \noindent \textbf{PROBLEM 2.} Determine the relation between frequency and wavelength for gravity waves on the surface separating two liquids, the upper liquid being bounded above by a fixed horizontal plane, and the lower liquid being similarly bounded below. The density and depth of the lower liquid are \(\rho\) and \(h\), those of the upper liquid are \(\rho'\) and \(h'\), and \(\rho > \rho'\).
@@ -26,55 +22,44 @@ so that the conditions at the upper and lower boundaries are satisfied; see the 
 \begin{equation*}\archiveformula{\rho g \zeta + \rho \frac{\partial \phi}{\partial t} = \rho^{\prime} g \zeta + \rho^{\prime} \frac{\partial \phi^{\prime}}{\partial t} \quad \text{ for } \quad z = \zeta ,}\end{equation*}
 or
 \begin{equation*}\archiveformula{\zeta = \frac{1}{g (\rho - \rho^{\prime})} \left(\rho^{\prime} \frac{\partial \phi^{\prime}}{\partial t} - \rho \frac{\partial \phi}{\partial t}\right).}\tag{2}\end{equation*}
-
 Moreover, the velocity component \(v_{z}\) must be the same for each liquid at the surface of separation. This gives the condition
 \begin{equation*}\archiveformula{\partial \phi / \partial z = \partial \phi^{\prime} / \partial z \quad \text{ for } \quad z = 0.}\tag{3}\end{equation*}
-
 Now \(v_{z} = \partial \phi / \partial z = \partial \zeta / \partial t\) and, substituting (2), we have
 \begin{equation*}\archiveformula{g (\rho - \rho^{\prime}) \frac{\partial \phi}{\partial z} = \rho^{\prime} \frac{\partial^{2} \phi^{\prime}}{\partial t^{2}} - \rho \frac{\partial^{2} \phi}{\partial t^{2}}.}\tag{4}\end{equation*}
-
 Substituting (1) in (3) and (4) gives two homogeneous linear equations for \(A\) and \(B\), and the condition of compatibility gives
 \begin{equation*}\archiveformula{\omega^{2} = \frac{k g (\rho - \rho^{\prime})}{\rho \coth k h + \rho^{\prime} \coth k h^{\prime}}.}\end{equation*}
-
 For \(kh \gg 1\), \(kh' \gg 1\) (both liquids very deep),
 \begin{equation*}\archiveformula{\omega^{2} = k g \frac{\rho - \rho^{\prime}}{\rho + \rho^{\prime}},}\end{equation*}
 while for \(kh \ll 1\), \(kh' \ll 1\) (long waves),
 \begin{equation*}\archiveformula{\omega = k \sqrt{\frac{g (\rho - \rho^{\prime}) h h^{\prime}}{\rho h^{\prime} + \rho^{\prime} h}}.}\end{equation*}
-
-Lastly, if \(kh \gtrsim 1\) and \(kh' \ll 1\),
-\begin{equation*}\archiveformula{\omega^{2} = k^{2} g h^{\prime} (\rho - \rho^{\prime}) / \rho .}\end{equation*}
+Lastly, if \(kh\gtrsim1\) and \(kh'\ll 1\) at a fixed positive density ratio,
+\begin{equation*}\archiveformula{\omega^2\simeq k^2g h^\prime\,\frac{\rho-\rho^\prime}{\rho^\prime},}\end{equation*}
+where the limit uses \(\rho^\prime/(kh^\prime)\gg\rho\coth(kh)\).
 
 \noindent \textbf{PROBLEM 3.} Determine the relation between frequency and wavelength for gravity waves propagated simultaneously on the surface of separation and on the upper surface of two liquid layers, the lower (density \(\rho\) ) being infinitely deep, and the upper (density \(\rho'\) ) having depth \(h'\) and a free upper surface.
 
 \noindent \textbf{SOLUTION.} We take the xy-plane as the equilibrium plane of separation of the two liquids. Let us seek a solution having in the two liquids the forms
 \begin{equation*}\archiveformula{\left. \begin{array}{c} \phi = A e^{k z} \cos (k x - \omega t), \\ \phi^{\prime} = [ B e^{- k z} + C e^{k z} ] \cos (k x - \omega t). \end{array} \right\}}\tag{1}\end{equation*}
-
 % Source PDF p. 49
 At the surface of separation, i.e. for \(z = 0\), we have the conditions (see Problem 2)
 \begin{equation*}\archiveformula{\frac{\partial \phi}{\partial z} = \frac{\partial \phi^{\prime}}{\partial z}, \quad g (\rho - \rho^{\prime}) \frac{\partial \phi}{\partial z} = \rho^{\prime} \frac{\partial^{2} \phi^{\prime}}{\partial t^{2}} - \rho \frac{\partial^{2} \phi}{\partial t^{2}},}\tag{2}\end{equation*}
 and at the upper surface, i.e. for \(z = h'\), the condition
 \begin{equation*}\archiveformula{\frac{\partial \phi^{\prime}}{\partial z} + \frac{1}{g} \frac{\partial^{2} \phi^{\prime}}{\partial t^{2}} = 0.}\tag{3}\end{equation*}
-
 The first equation (2), on substitution of (1), gives A = C - B, and the remaining two conditions then give two equations for B and C; from the condition of compatibility we obtain a quadratic equation for \(\omega^{2}\), whose roots are
 \begin{equation*}\archiveformula{\omega^{2} = k g \frac{\left(\rho - \rho^{\prime}\right) \left(1 - e^{- 2 k h^{\prime}}\right)}{\rho + \rho^{\prime} + \left(\rho - \rho^{\prime}\right) e^{- 2 k h^{\prime}}}, \quad \omega^{2} = k g.}\end{equation*}
-
 For \(h' \to \infty\) these roots correspond to waves propagated independently on the surface of separation and on the upper surface.
 
 \noindent \textbf{PROBLEM 4.} Determine the characteristic frequencies of oscillation (see \hyperref[sec:69]{\S~69}) of a liquid with depth h in a rectangular tank with width a and length b.
 
 \noindent \textbf{SOLUTION.} We take the x and y axes along two sides of the tank. Let us seek a solution in the form of a stationary wave:
 \begin{equation*}\archiveformula{\phi = f (x, y) \cosh k (z + h) \cos \omega t.}\end{equation*}
-
 We obtain for \(f\) the equation
 \begin{equation*}\archiveformula{\frac{\partial^{2} f}{\partial x^{2}} + \frac{\partial^{2} f}{\partial y^{2}} + k^{2} f = 0,}\end{equation*}
 and the condition at the free surface gives, as in Problem 1, the relation
 \begin{equation*}\archiveformula{\omega^{2} = g k \tanh k h.}\end{equation*}
-
 We take the solution of the equation for \(f\) in the form
 \begin{equation*}\archiveformula{f = \cos p x \cos q y, \quad p^{2} + q^{2} = k^{2}.}\end{equation*}
-
 At the sides of the tank we must have the conditions
 \begin{equation*}\archiveformula{\begin{array}{l l} v_{x} = \partial \phi / \partial x = 0 & \text{ for } \quad x = 0, a; \\ v_{y} = \partial \phi / \partial y = 0 & \text{ for } \quad y = 0, b. \end{array}}\end{equation*}
-
 Hence we find \(p = m\pi / a\), \(q = n\pi / b\), where \(m, n\) are integers. The possible values of \(k^2\) are therefore
-\begin{equation*}\archiveformula{k^{2} = \pi^{2} \left(\frac{m^{2}}{a^{2}} + \frac{n^{2}}{b^{2}}\right).}\end{equation*}
+\begin{equation*}\archiveformula{k^2=\pi^2\left(\frac{m^2}{a^2}+\frac{n^2}{b^2}\right),\qquad (m,n)\ne(0,0).}\end{equation*}

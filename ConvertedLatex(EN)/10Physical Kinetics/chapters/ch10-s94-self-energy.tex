@@ -6,22 +6,20 @@ Like any “reasonable” diagram technique, the Keldysh technique allows the di
 % Source PDF p. 414
 This concept arises (SP 2, §14) in considering Green's function diagrams that cannot be divided into two parts joined only by one continuous line. We can separate the factors \(iG^{(0)}\) corresponding to the two end lines of such a diagram and express it (in the coordinate representation as a function of the two arguments \(X_1\) and \(X_2\) ) in the form
 \begin{equation*}\archiveformula{\int i G_{13}^{(0)} (- i \Sigma_{34}) i G_{42}^{(0)} d^{4} X_{3} d^{4} X_{4}.}\end{equation*}
-
-The function \(-i\Sigma_{u}\), which stands for the whole of the inner part of the diagram, is called a self-energy function. The exact self-energy function, denoted by \(-i\Sigma\), is the sum of all possible diagrams of this type. In accordance with the fact that in this technique each vertex in the diagram has to be given the sign \(+\) or \(-\), there are four exact self-energy functions, corresponding to the signs of their "exit" and "entry" vertices; they are denoted by \(\Sigma\), \(\Sigma'\), \(\Sigma'\) and \(\Sigma'\).
+The function \(-i\Sigma_{34}\), which stands for the whole of the inner part of the diagram, is called a self-energy function. The exact self-energy function, denoted by \(-i\Sigma\), is the sum of all possible diagrams of this type. In accordance with the fact that in this technique each vertex in the diagram has to be given the sign \(+\) or \(-\), there are four exact self-energy functions, corresponding to the signs of their "exit" and "entry" vertices; they are denoted by \(\Sigma^{--}\), \(\Sigma^{-+}\), \(\Sigma^{+-}\) and \(\Sigma^{++}\).
 
 The exact \(G\) functions are expressed in terms of the exact \(\Sigma\) functions by identities which may be written graphically for \(G\) as
 
 \archiveimage{1.000}{p0414-1627.jpg}
 
 (94.1)
-and similarly for the other functions; the thick lines are exact G functions and the ovals \(\Sigma\) functions (cf. SP 2 (14.4)). In analytical form.
+\noindent and similarly for the other functions; the thick lines are exact G functions and the ovals \(\Sigma\) functions (cf. SP 2 (14.4)). In analytical form.
 
-\begin{equation*}\archiveformula{\begin{array}{r l} G_{12}^{- -} = G_{12}^{(0) -} + \int \left\{G_{14}^{(0) -} \Sigma_{43}^{- -} G_{32}^{- -} + G_{14}^{(0) - +} \Sigma_{43}^{+ +} G_{32}^{+} \right. \\ & \left. + G_{14}^{(0) - +} \Sigma_{43}^{+ -} G_{32}^{- -} + G_{14}^{(0) - - } \Sigma_{43}^{- 1} G_{32}^{+ -} \right\} d^{4} X_{3} d^{4} X_{4} \end{array}}\tag{94.2}\label{eq:94.2}\end{equation*}
+\begin{equation*}\archiveformula{\begin{array}{r l} G_{12}^{- -} = G_{12}^{(0)--} + \int \left\{G_{14}^{(0)--} \Sigma_{43}^{- -} G_{32}^{- -} + G_{14}^{(0) - +} \Sigma_{43}^{+ +} G_{32}^{+-} \right. \\ & \left. + G_{14}^{(0) - +} \Sigma_{43}^{+ -} G_{32}^{- -} + G_{14}^{(0) - - } \Sigma_{43}^{-+} G_{32}^{+ -} \right\} d^{4} X_{3} d^{4} X_{4} \end{array}}\tag{94.2}\label{eq:94.2}\end{equation*}
 with three more equations for the other G functions.
 
 These equations may be compactly written by means of the matrices
-\begin{equation*}\archiveformula{G = \left( \begin{array}{c c} G^{-} & G^{- +} \\ G^{+ -} & G^{+ +} \end{array} \right), \quad \Sigma = \left( \begin{array}{c c} \Sigma^{- -} & \Sigma^{- +} \\ \Sigma^{+ -} & \Sigma^{+ +} \end{array} \right).}\tag{94.3}\label{eq:94.3}\end{equation*}
-
+\begin{equation*}\archiveformula{G = \left( \begin{array}{c c} G^{--} & G^{- +} \\ G^{+ -} & G^{+ +} \end{array} \right), \quad \Sigma = \left( \begin{array}{c c} \Sigma^{- -} & \Sigma^{- +} \\ \Sigma^{+ -} & \Sigma^{+ +} \end{array} \right).}\tag{94.3}\label{eq:94.3}\end{equation*}
 Then the four equations such as \eqref{eq:94.2} can be written jointly as one matrix equation
 \begin{equation*}\archiveformula{G_{12} = G_{12}^{(0)} + \int G_{14}^{(0)} \Sigma_{43} G_{32} d^{4} X_{3} d^{4} X_{4},}\tag{94.4}\label{eq:94.4}\end{equation*}
 the factors in the integrand being combined by the rule of matrix multiplication.
@@ -29,13 +27,12 @@ the factors in the integrand being combined by the rule of matrix multiplication
 The equations \eqref{eq:92.14}-\eqref{eq:92.18} satisfied by the ideal-gas \(G\) functions are similarly written jointly as
 \begin{equation*}\archiveformula{\hat{G}_{01}^{- 1} G_{12}^{(0)} = \sigma_{z} \delta(X_{1} - X_{2}),}\tag{94.5}\label{eq:94.5}\end{equation*}
 % Source PDF p. 415
-where†
+where\footnote{The symbol \(\sigma_z\), taken from the standard notation for the Pauli matrices, has of course no reference to spin here.}
 \begin{equation*}\archiveformula{\sigma_{z} = \left( \begin{array}{c c} 1 & 0 \\ 0 & - 1 \end{array} \right).}\end{equation*}
 
 Let us now return to \eqref{eq:94.4} and apply the operator \(\hat{G}_{01}^{-1}\) to each side. Using \eqref{eq:94.5}, we obtain a set of four integro-differential equations written jointly as one matrix equation:
-\begin{equation*}\archiveformula{\hat{G}_{01}^{- 1} G_{12} = \sigma_{r} \delta(X_{1} - X_{2}) + \int \sigma_{r} \Sigma_{13} G_{32} d^{4} X_{3}.}\tag{94.6}\label{eq:94.6}\end{equation*}
-
-This equation may be written in an equivalent alternative way, by noting that in the diagram form (94.1) the thick lines may just as well be on the left instead of on the right. In \eqref{eq:94.2}, therefore, the factors in each term of the integrand may be written in the order \(G_{14}\Sigma_6G_{32}^{(0)}\). By applying the operator \(\hat{G}_{02}^{(1)*}\) (see the last footnote to \hyperref[sec:92]{\S~92}) to the resulting equations, we find
+\begin{equation*}\archiveformula{\hat{G}_{01}^{- 1} G_{12} = \sigma_z \delta(X_{1} - X_{2}) + \int \sigma_z \Sigma_{13} G_{32} d^{4} X_{3}.}\tag{94.6}\label{eq:94.6}\end{equation*}
+This equation may be written in an equivalent alternative way, by noting that in the diagram form (94.1) the thick lines may just as well be on the left instead of on the right. In \eqref{eq:94.2}, therefore, the factors in each term of the integrand may be written in the order \(G_{14}\Sigma_{43}G_{32}^{(0)}\). By applying the operator \(\hat{G}_{02}^{-1*}\) (see the last footnote to \hyperref[sec:92]{\S~92}) to the resulting equations, we find
 \begin{equation*}\archiveformula{\hat{G}_{02}^{- 1 *} G_{12} = \sigma_{z} \delta(X_{1} - X_{2}) + \int G_{13} \Sigma_{32} \sigma_{z} d^{4} X_{3},}\tag{94.7}\label{eq:94.7}\end{equation*}
 
 The self-energy functions themselves can be expressed as a series of skeleton diagrams whose graphical elements are thick continuous lines corresponding to exact \(G\) functions. For example, in a system of particles with pair interaction,
@@ -47,47 +44,40 @@ The self-energy functions themselves can be expressed as a series of skeleton di
 \archiveimage{0.662}{p0415-1651.jpg}
 
 (94.9)
-and similarly for \(\Sigma^{**}\) and \(\Sigma^{+}\); the further terms of the series contain diagrams with a larger number of broken lines. Thus the equation \eqref{eq:94.4} or \eqref{eq:94.7} constitutes a complete (though very complicated) set of equations for the exact \(G\) functions.
+\noindent and similarly for \(\Sigma^{++}\) and \(\Sigma^{+-}\); the further terms of the series contain diagrams with a larger number of broken lines.\footnote{Cf. SP 2 (14.9), (14.10); all the diagrams of the first or second order listed there are among the skeleton diagrams (94.8).} Thus the equation \eqref{eq:94.4} or \eqref{eq:94.7} constitutes a complete (though very complicated) set of equations for the exact \(G\) functions.
 
-Equations \eqref{eq:94.6} do not involve the functions \(G^{(0)}\) which depend on the choice of the “zero” state of a system of non-interacting particles. Thus there is no dependence on that choice.† But the occurrence of differential operators in the equations makes their solutions indefinite. This is manifested by the presence of the functions \(G^{(0)}\) in the integral equations \eqref{eq:94.4}.
-
-\archivenote{†The symbol \(\sigma_{3}\), taken from the standard notation for the Pauli matrices, has of course no reference to spin here.}
-
-\archivenote{‡ Cf. SP 2 (14.9), (14.10); all the diagrams of the first or second order listed there are among the skeleton diagrams (94.8).}
+Equations \eqref{eq:94.6} do not involve the functions \(G^{(0)}\) which depend on the choice of the “zero” state of a system of non-interacting particles. Thus there is no dependence on that choice.\footnote{An important comment is needed here. When there is no external field, the functions \(G_{0}\) depend only on the difference \(X_{1}-X_{2}\), and the functions G given by a series expansion in terms of the \(G_{0}\) would have this property also. After the elimination of \(G_{0}\), however, we can also consider solutions of \eqref{eq:94.6} that depend on \(X_{1}\) and \(X_{2}\) separately.} But the occurrence of differential operators in the equations makes their solutions indefinite. This is manifested by the presence of the functions \(G^{(0)}\) in the integral equations \eqref{eq:94.4}.
+% Note attached at its original reference.
+% Note attached at its original reference.
 
 % Source PDF p. 416
 The set of equations \eqref{eq:94.6} has, however, the disadvantage that it does not explicitly take account of the linear dependence of the \(G\) functions shown by \eqref{eq:92.7}. To avoid this disadvantage we must make a linear transformation of the matrix \(G\) in such a way that we can use \eqref{eq:92.7} to reduce one of its elements to zero. This is done by means of the formula
 \begin{equation*}\archiveformula{G^{\prime} = R^{- 1} G R,}\tag{94.10}\label{eq:94.10}\end{equation*}
 where
 \begin{equation*}\archiveformula{R = \frac{1}{\sqrt{2}} \left( \begin{array}{c c} 1 & 1 \\ - 1 & 1 \end{array} \right), \quad R^{- 1} = \frac{1}{\sqrt{2}} \left( \begin{array}{c c} 1 & - 1 \\ 1 & 1 \end{array} \right).}\end{equation*}
-
 It is easily seen that the transformed matrix is
 \begin{equation*}\archiveformula{G^{\prime} = \left( \begin{array}{c c} 0 & G^{A} \\ G^{R} & F \end{array} \right),}\tag{94.11}\label{eq:94.11}\end{equation*}
 where
 \begin{equation*}\archiveformula{F = G^{+ +} + G^{- -} = G^{+ -} + G^{- +}.}\tag{94.12}\label{eq:94.12}\end{equation*}
-
 When the matrices \(G^{(0)}\) and \(\Sigma\) are transformed in this way, equation \eqref{eq:94.4} remains invariant.
 
 The transformed matrix \(\Sigma\) is
 \begin{equation*}\archiveformula{\Sigma^{\prime} = R^{- 1} \Sigma R = \left( \begin{array}{c c} \Omega & \Sigma^{R} \\ \Sigma^{A} & 0 \end{array} \right),}\tag{94.13}\label{eq:94.13}\end{equation*}
 with the notation
 \begin{equation*}\archiveformula{\Omega = \Sigma^{- -} + \Sigma^{+ +}, \quad \Sigma^{R} = \Sigma^{- -} + \Sigma^{- +}, \quad \Sigma^{A} = \Sigma^{- -} + \Sigma^{+ -}}\tag{94.14}\label{eq:94.14}\end{equation*}
-
 This may be proved by direct calculation, using the equation
 \begin{equation*}\archiveformula{\Sigma^{+ +} + \Sigma^{- -} = - (\Sigma^{+ -} + \Sigma^{- +}),}\tag{94.15}\label{eq:94.15}\end{equation*}
 which follows from \eqref{eq:92.7} and is easily derived by equating to zero the expression \(\hat{G}_{01}^{-1}(G^{--} + G^{++} - G^{-+} - G^{+-})\) formed by means of equations \eqref{eq:94.6}.
-
-\archivenote{\(^{1}\) An important comment is needed here. When there is no external field, the functions \(G_{0}\) depend only on the difference \(X_{1}-X_{2}\), and the functions G given by a series expansion in terms of the \(G_{0}\) would have this property also. After the elimination of \(G_{0}\), however, we can also consider solutions of (94,6) that depend on \(X_{1}\) and \(X_{2}\) separately.}
+% Note attached at its original reference.
 
 % Source PDF p. 417
 Now expanding the transformed matrix equation \eqref{eq:94.4}, we obtain three equations. One of them is
-\begin{equation*}\archiveformula{G_{12}^{A} = G_{12}^{(0) A} + \int G_{14}^{(0) A} \Sigma_{43}^{A} G_{12}^{A} d^{4} X_{3} d^{4} X_{4}.}\tag{94.16}\label{eq:94.16}\end{equation*}
+\begin{equation*}\archiveformula{G_{12}^{A} = G_{12}^{(0) A} + \int G_{14}^{(0) A} \Sigma_{43}^{A} G_{32}^{A} d^{4} X_{3} d^{4} X_{4}.}\tag{94.16}\label{eq:94.16}\end{equation*}
+The corresponding equation for \(G^{R}\) gives nothing new, since it is simply the Hermitian conjugate of \eqref{eq:94.16}. That equation, although it contains the function \(G^{(0)A}\) pertaining to an ideal gas, does not depend on the “zero” state, since \(G^{(0)A}\) does not do so, as noted in \hyperref[sec:92]{\S~92}.
 
-The corresponding equation for \(G^{R}\) gives nothing new, since it is simply the Hermitian conjugate of \eqref{eq:94.16}. That equation, although it contains the function \(G^{01A}\) pertaining to an ideal gas, does not depend on the “zero” state, since \(G^{09A}\) does not do so, as noted in \hyperref[sec:92]{\S~92}.
+Lastly, the third equation derived from \eqref{eq:94.4}, for the function \(F\), contains terms involving the function \(F^{(0)}\), which does depend on the "zero" state. These, however, are reduced to zero by the differential operator \(\hat{G}_{01}^{-1}\), since \(\hat{G}_{01}^{-1}F^{(0)} = 0\). The resulting equation is
+\begin{equation*}\archiveformula{\hat{G}_{01}^{-1} F_{12} = \int \left\{\Omega_{13} G_{32}^{A} + \Sigma_{13}^{R} F_{32} \right\} d^{4} X_{3}.}\tag{94.17}\label{eq:94.17}\end{equation*}
 
-Lastly, the third equation derived from \eqref{eq:94.4}, for the function \(F\), contains terms involving the function \(F^{(0)}\), which does depend on the "zero" state. These, however, are reduced to zero by the differential operator \(\hat{G}_{01}^{1}\), since \(\hat{G}_{01}^{1}F^{(0)} = 0\). The resulting equation is
-\begin{equation*}\archiveformula{\hat{G}_{01}^{1} F_{12} = \int \left\{\Omega_{13} G_{02}^{A} + \Sigma_{13}^{R} F_{v 2} \right\} d^{4} X_{3}.}\tag{94.17}\label{eq:94.17}\end{equation*}
-
-Equations \eqref{eq:94.16} and \eqref{eq:94.17} constitute a complete description in principle of the behaviour of a non-equilibrium system. The second of them is an integro-differential equation, and forms a generalization of the Boltzmann equation; here it should be remembered that by \eqref{eq:92.5} and \eqref{eq:92.6} the functions \(G^{+}\) and \(G^{-}\), and therefore \(F_{*}\) are directly related to the particle distribution function in the system. The solution of \eqref{eq:94.17} is arbitrary to the same extent as that of the transport equation. However, \eqref{eq:94.16} is a purely integral equation and therefore brings no further arbitrariness into the solution.
+Equations \eqref{eq:94.16} and \eqref{eq:94.17} constitute a complete description in principle of the behaviour of a non-equilibrium system. The second of them is an integro-differential equation, and forms a generalization of the Boltzmann equation; here it should be remembered that by \eqref{eq:92.5} and \eqref{eq:92.6} the functions \(G^{+-}\) and \(G^{-+}\), and therefore \(F\) are directly related to the particle distribution function in the system. The solution of \eqref{eq:94.17} is arbitrary to the same extent as that of the transport equation. However, \eqref{eq:94.16} is a purely integral equation and therefore brings no further arbitrariness into the solution.
 
 There is nevertheless a fundamental feature of equations \eqref{eq:94.16} and \eqref{eq:94.17} by which they differ in general from the ordinary transport equation: they contain not one but two time variables, \(t_1\) and \(t_2\). We shall show in \hyperref[sec:95]{\S~95} how this difference is removed in the quasi-classical case.

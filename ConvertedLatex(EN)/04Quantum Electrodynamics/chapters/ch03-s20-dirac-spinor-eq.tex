@@ -1,60 +1,51 @@
 \setcounter{section}{19}\section{Dirac's equation in the spinor representation}\label{sec:20}
 
 % Source PDF p. 87
-A particle with spin \(\frac{1}{2}\) is described, in its rest frame, by a two-component wave function, i.e. a three-dimensional spinor. The “four-dimensional origin” of this may be either an undotted or a dotted 4-spinor. Both these 4-spinors appear in the description of the particle in an arbitrary frame of reference; we shall denote them by \(\xi^{\alpha}\) and \(\eta_{\dot{\alpha}}.\dagger\)
+A particle with spin \(\frac{1}{2}\) is described, in its rest frame, by a two-component wave function, i.e. a three-dimensional spinor. The “four-dimensional origin” of this may be either an undotted or a dotted 4-spinor. Both these 4-spinors appear in the description of the particle in an arbitrary frame of reference; we shall denote them by \(\xi^{\alpha}\) and \(\eta_{\dot\alpha}\).\footnote{A three-dimensional spinor of rank one may also arise from four-dimensional spinors of higher odd rank that become antisymmetric in one or more index pairs in the rest frame. These give higher-order equations (cf. the notes in \hyperref[sec:10]{\S~10}).}
 
-For a free particle, the only operator which can appear in the wave equation is (as shown in \hyperref[sec:10]{\S~10}) the 4-momentum operator \(\hat{p}_{\mu} = i\partial_{\mu}\). In the spinor notation, this 4-vector corresponds to the operator spinor \(\hat{p}_{\alpha \beta}\), with
-\begin{equation*}\archiveformula{\left. \begin{array}{c} \hat{p}^{1 \dot{1}} = \hat{p}_{2 \dot{2}} = \hat{p}_{z} + \hat{p}_{0}, \\ \hat{p}^{1 \dot{2}} = - \hat{p}_{2 \dot{1}} = \hat{p}_{x} - i \hat{p}_{y}, \end{array} \quad \hat{p}^{2 \dot{2}} = \hat{p}_{1 \dot{1}} = \hat{p}_{0} - \hat{p}_{z}, \right\}}\tag{20.1}\label{eq:20.1}\end{equation*}
-
+For a free particle, the only operator which can appear in the wave equation is (as shown in \hyperref[sec:10]{\S~10}) the 4-momentum operator \(\hat{p}_{\mu} = i\partial_{\mu}\). In the spinor notation, this 4-vector corresponds to the operator spinor \(\hat p_{\alpha\dot\beta}\), with
+\begin{equation*}\archiveformula{\left.\begin{aligned}\hat p^{1\dot1}&=\hat p_{2\dot2}=\hat p_0+\hat p_z,&\hat p^{2\dot2}&=\hat p_{1\dot1}=\hat p_0-\hat p_z,\\\hat p^{1\dot2}&=-\hat p_{2\dot1}=\hat p_x-i\hat p_y,&\hat p^{2\dot1}&=-\hat p_{1\dot2}=\hat p_x+i\hat p_y.\end{aligned}\right\}}\tag{20.1}\label{eq:20.1}\end{equation*}
 The wave equation is a linear differential relation between the components of spinors, expressed by the operator \(\hat{p}_{\alpha\dot{\beta}}\). The requirement of relativistic invariance leads to the equations
-\begin{equation*}\archiveformula{\left. \begin{array}{l} \hat{p}^{\alpha \dot{\beta}} \eta_{\dot{\beta}} = m \xi^{\alpha}, \\ \hat{p}_{\dot{\beta} \alpha} \xi^{\alpha} = m \eta_{\dot{\beta}}, \end{array} \right\}}\tag{20.2}\label{eq:20.2}\end{equation*}
-where m is a dimensional constant. There would be no meaning in using different constants \(m_{1}\) and \(m_{2}\) here, or in changing the sign of m, since the equations could still be reduced to the above form by an appropriate transformation of \(\xi^{\alpha}\) or \(\eta_{\dot{\alpha}}\).
+\begin{equation*}\archiveformula{\left. \begin{array}{l} \hat{p}^{\alpha \dot{\beta}} \eta_{\dot{\beta}} = m \xi^{\alpha}, \\ \hat p_{\alpha\dot\beta} \xi^{\alpha} = m \eta_{\dot{\beta}}, \end{array} \right\}}\tag{20.2}\label{eq:20.2}\end{equation*}
+Here \(m\) is a dimensional constant. If the constants on the two right-hand sides are \(m_1\) and \(m_2\) with \(m_1m_2>0\), rescaling one spinor puts the equations in the above form with \(m=\sqrt{m_1m_2}\). Changing the sign of one spinor changes both mass signs.
 
-By substituting \(\eta_{\beta}\) from the second equation \eqref{eq:20.2} in the first, we can eliminate one of the two spinors:
+By substituting \(\eta_{\dot\beta}\) from the second equation \eqref{eq:20.2} in the first, we can eliminate one of the two spinors:
 \begin{equation*}\archiveformula{\hat{p}^{\alpha \dot{\beta}} \eta_{\dot{\beta}} = \frac{1}{m} \hat{p}^{\alpha \dot{\beta}} \hat{p}_{\gamma \dot{\beta}} \xi^{\gamma} = m \xi^{\alpha}.}\end{equation*}
+From \eqref{eq:18.4}, \(\hat{p}^{\alpha \dot{\beta}}\hat{p}_{\gamma \dot{\beta}} = \hat{p}^2\delta_\gamma^\alpha\), and thus we obtain
+\begin{equation*}\archiveformula{(\hat p^2-m^2)\xi^\alpha = 0,}\tag{20.3}\label{eq:20.3}\end{equation*}
+whence it is evident that \(m\) is the mass of the particle.
 
-From \eqref{eq:18.4}, \(\hat{p}^{\alpha \dot{\beta}}\hat{p}_{\gamma \dot{\beta}} = \hat{p}^2\delta_y^\alpha\), and thus we obtain
-\begin{equation*}\archiveformula{(\hat{p}^{2} - m^{2}) \xi^{\gamma} = 0,}\tag{20.3}\label{eq:20.3}\end{equation*}
-whence it is evident that m is the mass of the particle.
-
-It should be noticed that the need to use the mass in the wave equation implies the simultaneous consideration of two spinors ( \(\xi^{\alpha}\) and \(\eta_{\dot{\alpha}}\) ): with only one of these, it would not be possible to construct a relativistically invariant equation containing a dimensional parameter. The wave equation is necessarily invariant under spatial inversion if the transformation of the wave function is defined by
-
-\archivenote{† A three-dimensional spinor of rank one may also “originate” from 4-spinors of higher odd rank which, in the rest frame, become antisymmetric in one or more pairs of indices. These would, however, lead to higher-order equations (cf. the third footnote to \hyperref[sec:10]{\S~10}).}
-
+It should be noticed that the need to use the mass in the wave equation implies the simultaneous consideration of two spinors ( \(\xi^{\alpha}\) and \(\eta_{\dot{\alpha}}\) ): a first-order mass term requires
+% Source PDF p. 88
+a map between the two chiral spinors. The wave equation is necessarily invariant under spatial inversion if the transformation of the wave function is defined by
+% The footnote is attached to the first paragraph.
 % Source PDF p. 88
 \begin{equation*}\archiveformula{P \colon \quad \xi^{\alpha} \to i \eta_{\dot{\alpha}}, \qquad \eta_{\dot{\alpha}} \to i \xi^{\alpha}.}\tag{20.4}\label{eq:20.4}\end{equation*}
+It is easily seen that the two equations \eqref{eq:20.2} are interchanged by this substitution (together with \(\hat p^{\alpha\dot\beta}\leftrightarrow\hat p_{\beta\dot\alpha}\), which is evident from \eqref{eq:20.1}). Two spinors which are interchanged by inversion form a four-component quantity, a bispinor.
 
-It is easily seen that the two equations \eqref{eq:20.2} are interchanged by this substitution (together with \(\hat{p}^{\dot{\alpha}\beta}\rightarrow\hat{p}_{\alpha\dot{\beta}}\), which is evident from \eqref{eq:20.1}). Two spinors which are interchanged by inversion form a four-component quantity, a bispinor.
-
-The relativistic wave equation given by \eqref{eq:20.2} is called Dirac's equation, having been first derived by Dirac in 1928. In order to analyse und apply this equation further, let us consider various ways in which it may be written.
+The relativistic wave equation given by \eqref{eq:20.2} is called Dirac's equation, having been first derived by Dirac in 1928. In order to analyse and apply this equation further, let us consider various ways in which it may be written.
 
 Using \eqref{eq:18.6}, we can rewrite equations \eqref{eq:20.2} as
 \begin{equation*}\archiveformula{\left. \begin{array}{l} (\hat{p}_{0} + \hat{\mathbf{p}} \cdot \boldsymbol{\sigma}) \eta = m \xi , \\ (\hat{p}_{0} - \hat{\mathbf{p}} \cdot \boldsymbol{\sigma}) \xi = m \eta . \end{array} \right\}}\tag{20.5}\label{eq:20.5}\end{equation*}
-
 Here the symbols \(\xi\) and \(\eta\) denote two-component quantities, the spinors
-\begin{equation*}\archiveformula{\xi = \binom{\xi^{1}}{\xi^{2}}, \qquad \eta = \binom{\eta_{i}}{\eta_{2}}}\tag{20.6}\label{eq:20.6}\end{equation*}
-
+\begin{equation*}\archiveformula{\xi = \binom{\xi^{1}}{\xi^{2}}, \qquad \eta = \binom{\eta_{\dot1}}{\eta_{\dot2}}}\tag{20.6}\label{eq:20.6}\end{equation*}
 (the first with upper and the second with lower indices). Here and below, multiplication of the matrices \(\sigma\) by any two-component quantity f means multiplication by the usual matrix rule:
 \begin{equation*}\archiveformula{(\sigma f)_{\alpha} = \sigma_{\alpha \beta} f_{\beta}.}\tag{20.7}\label{eq:20.7}\end{equation*}
-
 The vertical column notation for f is in accordance with the multiplication of each row of \(\sigma\) by the column f.
 
-For subsequent reference, the Pauli matrices may be written once more;
+For subsequent reference, the Pauli matrices may be written once more:
 \begin{equation*}\archiveformula{\sigma_{x} = \left( \begin{array}{c c} 0 & 1 \\ 1 & 0 \end{array} \right), \qquad \sigma_{y} = \left( \begin{array}{c c} 0 & - i \\ i & 0 \end{array} \right), \qquad \sigma_{z} = \left( \begin{array}{c c} 1 & 0 \\ 0 & - 1 \end{array} \right).}\tag{20.8}\label{eq:20.8}\end{equation*}
-
 Their fundamental properties are
 \begin{equation*}\archiveformula{\left. \begin{array}{l} \sigma_{i} \sigma_{k} + \sigma_{k} \sigma_{i} = 2 \delta_{i k}, \\ \sigma_{i} \sigma_{k} = i e_{i k l} \sigma_{l} + \delta_{i k}; \end{array} \right\}}\tag{20.9}\label{eq:20.9}\end{equation*}
 see QM, §55.
 
-We shall also give the wave equation satisfied by the complex-conjugate wave function formed from the spinors
-\begin{equation*}\archiveformula{\xi^{*} = (\xi^{1 *}, \xi^{2 *}), \quad \eta^{*} = (\eta_{i}^{*}, \eta_{2}^{*}).}\tag{20.10}\label{eq:20.10}\end{equation*}
-
-Since all the operators \(\hat{p}_{\mu}\) contain the factor \(i, \hat{p}_{\mu}^{*} = -\hat{p}_{\mu}\). In taking the complex conjugate of both sides of equation \eqref{eq:20.5}, we must also use the fact that, since the matrices \(\sigma\) are Hermitian ( \(\sigma^{*} = \tilde{\sigma}\) ),
+We shall also give the wave equation satisfied by the complex-conjugate wave function, with the conjugate spinors written as rows
+\begin{equation*}\archiveformula{\xi^{*} = (\xi^{1 *}, \xi^{2 *}), \quad \eta^{*} = (\eta_{\dot1}^*,\eta_{\dot2}^*).}\tag{20.10}\label{eq:20.10}\end{equation*}
+Since all the operators \(\hat{p}_{\mu}\) contain the factor \(i, \hat{p}_{\mu}^{*} = -\hat{p}_{\mu}\). In taking the complex conjugate of both sides of equation \eqref{eq:20.5}, we must also use the fact that, since the matrices \(\sigma\) are Hermitian \(\sigma^*=\tilde\sigma\), where the tilde denotes transposition,
 % Source PDF p. 89
 \begin{equation*}\archiveformula{(\sigma f)_{\alpha}^{*} = \sigma_{\alpha \beta}^{*} f_{\beta}^{*} = f_{\beta}^{*} \sigma_{\beta \alpha} = (f^{*} \sigma)_{\alpha};}\end{equation*}
 the resulting equations are
 \begin{equation*}\archiveformula{\left. \begin{array}{l} \eta^{*} (\hat{p}_{0} + \hat{\mathbf{p}} \cdot \boldsymbol{\sigma}) = - m \xi^{*}, \\ \xi^{*} (\hat{p}_{0} - \hat{\mathbf{p}} \cdot \boldsymbol{\sigma}) = - m \eta^{*}. \end{array} \right\}}\tag{20.11}\label{eq:20.11}\end{equation*}
-
 Here it is conventionally implied that the operators \(\hat{p}^{\mu}\) act on the function to the left of them. The writing of \(\xi^{*}\) and \(\eta^{*}\) as horizontal rows is in accordance with the matrix multiplication in these equations: the row f is multiplied by the columns of the matrix \(\sigma\),
 \begin{equation*}\archiveformula{(f^{*} \sigma)_{\alpha} = f_{\beta}^{*} \sigma_{\beta \alpha}.}\tag{20.12}\label{eq:20.12}\end{equation*}
 

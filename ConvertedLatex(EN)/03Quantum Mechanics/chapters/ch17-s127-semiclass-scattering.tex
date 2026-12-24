@@ -3,71 +3,57 @@
 % Source PDF p. 535
 Let us investigate the manner in which the passage occurs from the quantum-mechanical theory of scattering to the limit of the classical theory.
 
-Omitting from consideration a scattering angle \(\theta\) of zero, we can write the scattering amplitude given by the exact theory in the form \eqref{eq:124.4}:
-\begin{equation*}\archiveformula{f (\theta) = (1 / 2 i k) \sum_{l = 0}^{\infty} (2 l + 1)_{l} P_{l} (\cos \theta) e^{2 i \delta_{1}}.}\tag{127.1}\label{eq:127.1}\end{equation*}
-
+Omitting from consideration the exactly forward direction, we can write the scattering amplitude given by the exact theory in the form \eqref{eq:124.4}:
+\begin{equation*}\archiveformula{f (\theta) = (1 / 2 i k) \sum_{l = 0}^{\infty} (2l+1) P_{l} (\cos \theta) e^{2 i \delta_l}.}\tag{127.1}\label{eq:127.1}\end{equation*}
 We know that the quasi-classical wave functions are characterized by having large phases. It is therefore natural to suppose that large phases \(\delta_{l}\) correspond to the passage to the limit of the classical theory of scattering.
-
 % Source PDF p. 536
 The value of the sum \eqref{eq:127.1} is mainly determined by the terms with large l. Hence we can replace \(P_{l}(\cos\theta)\) by the asymptotic expression \eqref{eq:49.7}, which we write in the form
 \begin{equation*}\archiveformula{P_{l} (\cos \theta) \approx - \frac{i}{\sqrt{(2 \pi l \sin \theta)}} [ e^{i (l + 1 / 2) \theta + i \pi / 4} - e^{- i (l + 1 / 2) \theta - i \pi / 4} ].}\end{equation*}
-
 Substituting this expression in \eqref{eq:127.1}, we obtain
 \begin{equation*}\archiveformula{f (\theta) = \frac{1}{k} \sum_{l} \sqrt{\frac{l}{2 \pi \sin \theta}} \{e^{i [ 2 \delta_{l} - (l + 1 / 2) \theta - \pi / 4 ]} - e^{i [ 2 \delta_{l} + (l + 1 / 2) \theta + \pi / 4 ]} \}.}\tag{127.2}\label{eq:127.2}\end{equation*}
 
 The exponential factors, regarded as functions of \(l\), are rapidly oscillating functions, since their phases are large. The majority of the terms in the sum in \eqref{eq:127.2} therefore cancel. The sum is mainly determined by the range of values of \(l\) near that for which one of the exponents has an extremum, i.e. near the root of the equation
 \begin{equation*}\archiveformula{2 \mathrm{d} \delta_{l} / \mathrm{d} l \pm \theta = 0.}\tag{127.3}\label{eq:127.3}\end{equation*}
-
 In this region there are a large number of terms in the series for which the exponential factors have almost the same value (since the exponents vary slowly near the extremum), and which therefore will not cancel.
 
 The phases \(\delta_{l}\) in the quasi-classical case can be written (see \hyperref[sec:124]{\S~124}) as the limit to which the difference between the phase
-\begin{equation*}\archiveformula{\frac{1}{4} \pi + \frac{1}{\hbar} \int_{r_{*}}^{r} \sqrt{\{2 m [ E - U (r) ] - \hbar^{2} (l + \frac{1}{2})^{2} / r^{2} \}} d r}\end{equation*}
+\begin{equation*}\archiveformula{\frac{1}{4} \pi + \frac{1}{\hbar} \int_{r_0}^{r} \sqrt{\{2 m [ E - U (r) ] - \hbar^{2} (l + \frac{1}{2})^{2} / r^{2} \}} d r}\end{equation*}
 of the quasi-classical wave function in the field \(U(r)\) and the phase
 \begin{equation*}\archiveformula{k r - \frac{1}{2} l \pi}\end{equation*}
-
 (see \hyperref[sec:33]{\S~33}) of the wave function of free motion tends as \(r \to \infty\). Thus
-\begin{equation*}\archiveformula{\delta_{l} = \int_{r_{*}}^{\infty} \left\{\frac{1}{\hbar} \sqrt{[ 2 m (E - U) - \hbar^{2} (l + \frac{1}{2})^{2} / r^{2} ] - k} \right\} d r + \frac{1}{2} \pi (l + \frac{1}{2}) - k r_{0}.}\tag{127.4}\label{eq:127.4}\end{equation*}
-
-This expression is to be substituted in equation \eqref{eq:127.3}. In finding the derivative of the integral, it must be remembered that the limit of integration \(r_0\) also depends on \(l\); the term \(k \, dr_0/dl\) arising from this, however, cancels with the derivative of the term \(-kr_0\) in \(\delta_l\).
+\begin{equation*}\archiveformula{\delta_{l} = \int_{r_0}^{\infty} \left\{\frac{1}{\hbar} \sqrt{2m(E-U)-\hbar^2(l+\tfrac12)^2/r^2}-k \right\} d r + \frac{1}{2} \pi (l + \frac{1}{2}) - k r_{0}.}\tag{127.4}\label{eq:127.4}\end{equation*}
+Here \(r_0\) is the outer radial turning point. For a long-range potential the phase is interpreted with the common cutoff of \hyperref[sec:124]{\S~124}. Differentiate with respect to \(l\) and substitute in \eqref{eq:127.3}. In finding the derivative of the integral, it must be remembered that the limit of integration \(r_0\) also depends on \(l\); the term \(k \, dr_0/dl\) arising from this, however, cancels with the derivative of the term \(-kr_0\) in \(\delta_l\).
 
 \(\hbar(l+\frac{1}{2})\) is the angular momentum of the particle. In classical mechanics, it can be written in the form \(m\rho v\), where \(\rho\) is the impact parameter, and v is the velocity of the particle at infinity. We make this substitution; equation \eqref{eq:127.3} then takes the final form
 % Source PDF p. 537
-\begin{equation*}\archiveformula{\int_{r_{*}}^{\infty} \frac{m v \rho \mathrm{d} r}{r^{2} \sqrt{[ 2 m (E - U) - (m v \rho / r)^{2} ]}} = \frac{1}{2} (\pi \mp \theta).}\tag{127.5}\label{eq:127.5}\end{equation*}
-
-In a repulsive field this equation has a root (for \(\rho\) ) only for a minus sign in front of \(\theta\) on the right-hand side, and in an attractive field only for a plus sign.
+\begin{equation*}\archiveformula{\int_{r_0}^{\infty} \frac{m v \rho \mathrm{d} r}{r^{2} \sqrt{[ 2 m (E - U) - (m v \rho / r)^{2} ]}} = \frac{1}{2} (\pi \mp \theta).}\tag{127.5}\label{eq:127.5}\end{equation*}
+The minus sign on the right describes the usual outward deflection of repulsive scattering, and the plus sign the inward deflection of attractive scattering. These formulas describe branches with no additional full revolutions.
 
 Equation \eqref{eq:127.5} is exactly the same as the classical equation which determines the scattering angle from the impact parameter (see Mechanics, §18). It is easy to see that the classical expression for the cross-section is in fact obtained.
 
 To prove this, we expand the exponent in \eqref{eq:127.2} in powers of \(l' = l - l_0(\theta)\), where \(l_0(\theta)\) is determined by equations \eqref{eq:127.3}-\eqref{eq:127.5}. We shall take in particular the first term in \eqref{eq:127.2}, and accordingly the lower sign in \eqref{eq:127.3} (repulsion). According to \eqref{eq:127.3},
-\begin{equation*}\archiveformula{[ \mathrm{d}^{2} \delta_{l} / \mathrm{d} l^{2} ]_{l = l_{s}} = \frac{1}{2} \mathrm{d} \theta / \mathrm{d} l_{0},}\end{equation*}
+\begin{equation*}\archiveformula{[ \mathrm{d}^{2} \delta_{l} / \mathrm{d} l^{2} ]_{l=l_0} = \frac{1}{2} \mathrm{d} \theta / \mathrm{d} l_{0},}\end{equation*}
 and so
-\begin{equation*}\archiveformula{i [ 2 \delta_{l} - (l + \frac{1}{2}) \theta - \frac{1}{4} \pi ] \approx i [ 2 \delta_{l_{*}} - (l_{0} + \frac{1}{2}) \theta - \frac{1}{4} \pi ] + \frac{1}{2} i (\mathrm{d} \theta / \mathrm{d} l_{0}) l^{\prime 2}.}\end{equation*}
-
-The summation over \(l\) in \eqref{eq:127.2} is now replaced by integration over \(l'\) near the point \(l' = 0\). Regarding \(l'\) as a complex variable, we take the path of integration near this point in the direction of steepest decrease of the exponent, i.e. at an angle of \(\frac{1}{2}\pi\) or \(-\frac{1}{2}\pi\) to the real axis, according to the sign of \(d\theta / d\theta_0\). In other words, we put \(l' = \xi \exp(\pm \frac{1}{2}i\pi)\) and integrate over real values of \(\xi\); owing to the rapid convergence of the integral, it can be extended from \(-\infty\) to \(\infty\):
+\begin{equation*}\archiveformula{i [ 2 \delta_{l} - (l + \frac{1}{2}) \theta - \frac{1}{4} \pi ] \approx i [ 2 \delta_{l_0} - (l_{0} + \frac{1}{2}) \theta - \frac{1}{4} \pi ] + \frac{1}{2} i (\mathrm{d} \theta / \mathrm{d} l_{0}) l^{\prime 2}.}\end{equation*}
+The summation over \(l\) in \eqref{eq:127.2} is now replaced by integration over \(l'\) near the point \(l' = 0\). Regarding \(l'\) as a complex variable, we take the path of integration near this point in the direction of steepest decrease of the exponent, i.e. at an angle of \(+\pi/4\) or \(-\pi/4\) to the real axis, according to the sign of \(\mathrm d\theta/\mathrm dl_0\). In other words, we put \(l' = \xi \exp(\pm i\pi/4)\), which supplies the same factor \(\exp(\pm i\pi/4)\) in the Jacobian. The convergent Gaussian integral in \(\xi\) can be extended to the whole real line.
 \begin{equation*}\archiveformula{\int_{- \infty}^{\infty} \exp (- \frac{1}{2} \xi^{2} | \mathrm{d} \theta / \mathrm{d} l_{0} |) \mathrm{d} \xi = (2 \pi | \mathrm{d} l_{0} / \mathrm{d} \theta |)^{1 / 2}.}\end{equation*}
-
 The result is
-\begin{equation*}\archiveformula{f (\theta) = \frac{1}{k} \left(\frac{l_{0}}{\sin \theta} \left| \frac{\mathrm{d} l_{0}}{\mathrm{d} \theta} \right|\right)^{1 / 2} \exp \left\{i [ 2 \delta_{l_{0}} - (l_{0} + \frac{1}{2}) \theta - \frac{1}{4} \pi ] \right\}.}\tag{127.6}\label{eq:127.6}\end{equation*}
-
+\begin{equation*}\archiveformula{f (\theta) = \frac{1}{k} \left(\frac{l_{0}}{\sin \theta} \left| \frac{\mathrm{d} l_{0}}{\mathrm{d} \theta} \right|\right)^{1 / 2} \exp \left\{i [ 2 \delta_{l_{0}} - (l_{0} + \frac{1}{2}) \theta -\tfrac\pi4+\tfrac\pi4\operatorname{sgn}(\mathrm d\theta/\mathrm dl_0)]\right\}.}\tag{127.6}\label{eq:127.6}\end{equation*}
 Hence
 \begin{equation*}\archiveformula{\begin{array}{r l} \mathrm{d} \sigma & = | f |^{2}. 2 \pi \sin \theta \mathrm{d} \theta \\ & = 2 \pi (l_{0} / k^{2}) | \mathrm{d} l_{0} / \mathrm{d} \theta | \mathrm{d} \theta , \end{array}}\tag{127.7}\label{eq:127.7}\end{equation*}
 and with the impact parameter \(\rho = l_0 / k\) we arrive at the classical formula
-
 % Source PDF p. 538
-\(\mathrm{d}\sigma = 2\pi \rho \mathrm{d}\rho.\)
+\(\mathrm d\sigma=2\pi\rho|\mathrm d\rho|\).\footnote{Several impact parameters may give the same \(\theta\). Their amplitudes, with the stationary-phase factors, add coherently. At an extremum of \(\theta(\rho)\), \(|\mathrm d\rho/\mathrm d\theta|\) and the ray cross-section \(\mathrm d\sigma/\mathrm d\Omega\) diverge. The isolated stationary-point approximation fails there. See Problem 2.}
 
-Thus the conditions for classical scattering through a given angle \(\theta\) are that the value of \(l\) for which \eqref{eq:127.3} holds should be large, and that \(\delta_{l}\) should also be large for this value of \(l.\dagger\) This latter condition has a simple interpretation. If we can speak of classical scattering through an angle \(\theta\) when the particle is incident at an impact parameter \(\rho\), it is necessary that the quantum-mechanical indeterminacies of these two quantities should be relatively small: \(\Delta\rho\ll\rho\), \(\Delta\theta\ll\theta\). The indeterminacy in the scattering angle is of the order of magnitude \(\Delta\theta\sim\Delta p/p\), where \(p\) is the momentum of the particle and \(\Delta p\) is the indeterminacy in its transverse component. Since \(\Delta p\sim h/\Delta\rho\gg h/p\), we have \(\Delta\theta\gg h/p\rho\), and thus
+The classical approximation at a given \(\theta\) requires large \(l\) at the stationary point \eqref{eq:127.3} and sufficient angular resolution of the corresponding ray. If we can speak of classical scattering through an angle \(\theta\) when the particle is incident at an impact parameter \(\rho\), it is necessary that the quantum-mechanical indeterminacies of these two quantities should be relatively small: \(\Delta\rho\ll\rho\), \(\Delta\theta\ll\theta\). The indeterminacy in the scattering angle is of the order of magnitude \(\Delta\theta\sim\Delta p/p\), where \(p\) is the momentum of the particle and \(\Delta p\) is the indeterminacy in its transverse component. Since \(\Delta p\sim\hbar/\Delta\rho\gg\hbar/\rho\), we have \(\Delta\theta\gg\hbar/(p\rho)\), and thus
 \begin{equation*}\archiveformula{\theta \gg \hbar / \rho m v.}\tag{127.8}\label{eq:127.8}\end{equation*}
+Replacing the angular momentum \(m\rho v\) by \(\hbar l\), we obtain \(\theta l \gg 1\), which is the same as \(l|\mathrm d\delta_l/\mathrm dl|\gg1\) by \eqref{eq:127.3}. For a power-law short-range tail this is of the same order as \(|\delta_l|\gg1\).
 
-Replacing the angular momentum \(m\rho v\) by \(\hbar l\), we obtain \(\theta l \gg 1\), which is the same as \(\delta_l \gg 1\) (since \(\delta_l \sim l\theta\), as we see from \eqref{eq:127.3}).
-
-The classical angle of deviation of the particle can be estimated as the ratio of the transverse momentum increment \(\Delta p\) during the “collision time” \(\tau \sim \rho / v\) and the original momentum \(mv\). The force acting on the particle at a distance \(\rho\) is \(F = -dU(\rho) / d\rho\); hence \(\Delta p \sim F\rho / v\), so that \(\theta \sim F\rho / mv^{\alpha}\). This estimate is strictly valid only if \(\theta \ll 1\), but it can be applied to give an order of magnitude even if \(\theta \sim 1\). Substitution in \eqref{eq:127.8} gives the condition for quasi-classical scattering in the form
+The classical angle of deviation of the particle can be estimated as the ratio of the transverse momentum increment \(\Delta p\) during the “collision time” \(\tau \sim \rho / v\) and the original momentum \(mv\). The force acting on the particle at a distance \(\rho\) is \(F = -dU(\rho) / d\rho\); hence \(\Delta p \sim F\rho / v\), so that \(\theta\sim |F|\rho/(mv^2)\). This estimate is strictly valid only if \(\theta \ll 1\), but it can be applied to give an order of magnitude even if \(\theta \sim 1\). Substitution in \eqref{eq:127.8} gives the condition for quasi-classical scattering in the form
 \begin{equation*}\archiveformula{| F | \rho^{2} \gg \hbar v.}\tag{127.9}\label{eq:127.9}\end{equation*}
-
 This inequality must hold for all values of \(\rho\) such that \(|U(\rho)| \lesssim E\).
 
 If the field \(U(r)\) decreases more rapidly than 1/r, the condition \eqref{eq:127.9} always ceases to be satisfied for sufficiently large \(\rho\). Small \(\theta\), however, correspond to large \(\rho\); thus scattering through sufficiently small angles is never classical. If, on the other hand, the field decreases less rapidly than 1/r, the scattering through small angles is classical; whether the scattering through large angles is classical in this case depends on the behaviour of the field at small distances.
 
-For a Coulomb field, \(U = \alpha / r\), the condition \eqref{eq:127.9} is satisfied if \(\alpha \gg \hbar v\). This is the opposite condition to that for which the Coulomb field can be regarded as a perturbation. We shall see, however, that the quantum theory of scattering in a Coulomb field leads to a result which, as it happens, is always in agreement with the classical result.
-
-\archivenote{† The relation between \(\theta\) and \(\rho\) given by \eqref{eq:127.5} may not be one-to-one; more than one value of \(\rho\) may correspond to the same value of \(\theta\). In such a case, the amplitude \(f(\theta)\) is given by the sum of \eqref{eq:127.6} with the appropriate values of \(l_{\phi}\). At extrema of \(\theta(\rho)\) the derivative \(d\rho/d\theta\) and therefore the classical differential cross-section \(do/do\) become infinite; near such an angle, the classical approximation is of course invalid (see Problem 2).}
+For a Coulomb field, \(U = \alpha / r\), the condition \eqref{eq:127.9} is satisfied if \(|\alpha|\gg\hbar v\). This is the opposite condition to that for which the Coulomb field can be regarded as a perturbation. We shall see, however, that the quantum theory of scattering in a Coulomb field leads to a result which, as it happens, is always in agreement with the classical result.
+% The note on multiple branches is attached to the classical cross-section.

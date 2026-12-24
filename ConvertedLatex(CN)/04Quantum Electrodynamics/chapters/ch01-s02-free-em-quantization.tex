@@ -5,10 +5,8 @@
 
 设 \(A(r,t)\) 为自由电磁场的矢势, 它满足 “横向条件”
 \begin{equation*}\archiveformula{\operatorname{div} \boldsymbol{A} = 0.}\tag{2.1}\label{eq:2.1}\end{equation*}
-
 这时标势 \(\Phi = 0\) ，而场 \(\pmb{E}\) 和 \(\pmb{H}\) 为
 \begin{equation*}\archiveformula{\boldsymbol{E} = - \dot{\boldsymbol{A}}, \quad \boldsymbol{H} = \operatorname{rot} \boldsymbol{A}.}\tag{2.2}\label{eq:2.2}\end{equation*}
-
 麦克斯韦方程组可化为 A 的波动方程:
 \begin{equation*}\archiveformula{\Delta A - \frac{\partial^{2} A}{\partial t^{2}} = 0.}\tag{2.3}\label{eq:2.3}\end{equation*}
 
@@ -16,48 +14,41 @@
 
 有限区域中的场可以展开成平面行波, 于是其势可以表示成级数
 \begin{equation*}\archiveformula{\boldsymbol{A} = \sum_{\boldsymbol{k}} (\boldsymbol{a}_{\boldsymbol{k}} \mathrm{e}^{\mathrm{i} \boldsymbol{k} \cdot \boldsymbol{r}} + \boldsymbol{a}_{\boldsymbol{k}}^{*} \mathrm{e}^{- \mathrm{i} \boldsymbol{k} \cdot \boldsymbol{r}}),}\tag{2.4}\label{eq:2.4}\end{equation*}
-
 \archivenote{\(V = 1\)}
-
 \archivenote{①为简化公式中的因子,我们取 V = 1.}
-
 % Source PDF p. 27
 其中系数 \(a_{k}\) 为时间的函数:
 \begin{equation*}\archiveformula{\boldsymbol{a}_{\boldsymbol{k}} \sim \mathrm{e}^{- \mathrm{i} \omega t}, \quad \omega = | \boldsymbol{k} |.}\tag{2.5}\label{eq:2.5}\end{equation*}
-
 由于条件 \eqref{eq:2.1}, 复矢量 \(a_{k}\) 与相应的波矢正交: \(a_{k} \cdot k = 0\).
 
 \eqref{eq:2.4} 式中的求和是对波矢 (即它的三个分量 \(k_{1}, k_{2}, k_{3}\) ) 的无限多个离散值进行的. 对连续分布情形, 可利用如下表示式
 \begin{equation*}\archiveformula{\mathrm{d}^{3} k / (2 \pi)^{3}}\end{equation*}
-
 变为对连续分布的积分, 此式表示 k 空间中属于体积元 \(d^{3}k = dk_{x}dk_{y}dk_{z}\) 的 k 值的数目.
 
 给定矢量集合 \(a_{k}\), 该区域内的场就完全确定. 于是, 这些量就可以作为一组离散的经典“场变量”. 但是, 为了阐明向量子理论过渡的方法, 还需要对这些变量进行某种变换, 使得场方程在形式上类似于经典力学中的正则方程 (哈密顿方程). 场的正则变量定义为
 \begin{equation*}\archiveformula{\begin{array}{l} Q_{k} = \frac{1}{\sqrt{4 \pi}} (a_{k} + a_{k}^{*}), \\ P_{k} = - \frac{\mathrm{i} \omega}{\sqrt{4 \pi}} (a_{k} - a_{k}^{*}) = \dot{Q}_{k} \end{array}}\tag{2.6}\label{eq:2.6}\end{equation*}
-
 (这些量显然是实数). 利用正则变量. 矢势可表示成
 \begin{equation*}\archiveformula{\boldsymbol{A} = \sqrt{4 \pi} \sum_{\boldsymbol{k}} \left(\boldsymbol{Q}_{\boldsymbol{k}} \cos \boldsymbol{k} \cdot \boldsymbol{r} - \frac{1}{\omega} \boldsymbol{P}_{\boldsymbol{k}} \sin \boldsymbol{k} \cdot \boldsymbol{r}\right).}\tag{2.7}\label{eq:2.7}\end{equation*}
+
 为了求出哈密顿量 H，必须计算场的总能量
 \begin{equation*}\archiveformula{\frac{1}{8 \pi} \int(\pmb {E}^{2} + \pmb {H}^{2}) \mathrm{d}^{3} x,}\end{equation*}
-
 并且用 \(Q_{k}, P_{k}\) 表示. 将 \(\pmb{A}\) 表示成 \eqref{eq:2.7} 的展开式, 再由 \eqref{eq:2.2} 式求出 \(\pmb{E}\) 与 \(\pmb{H}\) 并进行积分, 就得到
 \begin{equation*}\archiveformula{H = \frac{1}{2} \sum_{\boldsymbol{k}} (\boldsymbol{P}_{\boldsymbol{k}}^{2} + \omega^{2} \boldsymbol{Q}_{\boldsymbol{k}}^{2}).}\end{equation*}
 
 每个矢量 \(P_{k}, Q_{k}\) 都垂直于波矢量 \(\pmb{k}\), 即有两个独立的分量. 这些矢量的方向决定了相应的波的极化 (偏振) 方向. 用 \(Q_{k\alpha}, P_{k\alpha} (\alpha = 1,2)\) 表示矢量 \(Q_{k}, P_{k}\) 的两个分量 (在垂直于 \(\pmb{k}\) 的平面内), 就可将哈密顿量改写成
 \begin{equation*}\archiveformula{H = \sum_{\boldsymbol{k}, \alpha} \frac{1}{2} (P_{\boldsymbol{k} \alpha}^{2} + \omega^{2} Q_{\boldsymbol{k} \alpha}^{2}).}\tag{2.8}\label{eq:2.8}\end{equation*}
+
 % Source PDF p. 28
 由此可见, 哈密顿量可以写成一系列独立项的求和, 其中的每一项只包含一对 \(Q_{k\alpha}\) 与 \(P_{k\alpha}\). 每一个这样的项都对应着一个具有确定波矢量和极化的行波, 其形式和一维谐振子的哈密顿量相同. 所以, 称 \eqref{eq:2.8} 式为场的谐振子展开式.
 
 现在来讨论自由电磁场的量子化. 上述场的经典描述使得过渡到量子理论的方法变得很明显. 现在将正则变量 (广义坐标 \(Q_{k\alpha}\) 与广义动量 \(P_{k\alpha}\) ) 看成满足如下对易关系的算符:
 \begin{equation*}\archiveformula{\widehat {P}_{\boldsymbol{k} \alpha} \widehat {Q}_{\boldsymbol{k} \alpha} - \widehat {Q}_{\boldsymbol{k} \alpha} \widehat {P}_{\boldsymbol{k} \alpha} = - \mathrm{i}}\tag{2.9}\label{eq:2.9}\end{equation*}
-
 具有不同 \(k, \alpha\) 的算符都可互相对易. 势 A 和场 E, H (按 \eqref{eq:2.2} 式) 也都成了 (厄米) 算符.
 
 确定哈密顿量要求计算积分
 \begin{equation*}\archiveformula{\widehat {H} = \frac{1}{8 \pi} \int(\widehat {\pmb {E}}^{2} + \widehat {\pmb {H}}^{2}) \mathrm{d}^{3} x,}\tag{2.10}\label{eq:2.10}\end{equation*}
 其中的 \(\widehat{E}\) 与 \(\widehat{H}\) 是用算符 \(\widehat{P}_{\pmb{k}\alpha},\widehat{Q}_{\pmb{k}\alpha}\) 表示的. 不过, 这时 \(\widehat{P}_{\pmb{k}\alpha}\) 和 \(\widehat{Q}_{\pmb{k}\alpha}\) 不可对易性实际上并不重要, 因为乘积 \(\widehat{Q}_{\pmb{k}\alpha}\widehat{P}_{\pmb{k}\alpha}\) 中有因子 \(\cos (\pmb {k}\cdot \pmb {r})\cdot \sin (\pmb {k}\cdot \pmb {r})\) ，而它对整个区域的积分为零. 所以, 哈密顿量的最后表示式为
 \begin{equation*}\archiveformula{\widehat {H} = \sum_{\boldsymbol{k}, \alpha} \frac{1}{2} \left(\widehat {P}_{\boldsymbol{k} \alpha}^{2} + \omega^{2} \widehat {Q}_{\boldsymbol{k} \alpha}^{2}\right).}\tag{2.11}\label{eq:2.11}\end{equation*}
-
 如我们所期待的, 它和经典哈密顿量的形式完全相同.
 
 确定这个哈密顿算符的本征值不用特别计算, 因为它等同于线性振子的能级问题 (参见第三卷 §23), 因此我们可直接写出场的能级:
@@ -66,18 +57,14 @@
 
 在下一节将对此公式作进一步的讨论; 这里我们写出量 \(Q_{k\alpha}\) 的矩阵元. 它可用熟知的振子的坐标矩阵元 (参见第三卷 §23) 立即写出, 其非零的矩阵元为
 \begin{equation*}\archiveformula{\langle N_{\boldsymbol{k} \alpha} | Q_{\boldsymbol{k} \alpha} | N_{\boldsymbol{k} \alpha} - 1 \rangle = \langle N_{\boldsymbol{k} \alpha} - 1 | Q_{\boldsymbol{k} \alpha} | N_{\boldsymbol{k} \alpha} \rangle = \sqrt{\frac{N_{\boldsymbol{k} \alpha}}{2 \omega}}.}\tag{2.13}\label{eq:2.13}\end{equation*}
-
 量 \(P_{k\alpha} = \dot{Q}_{k\alpha}\) 的矩阵元和 \(Q_{k\alpha}\) 的矩阵元只相差一个因子 \(\pm \mathrm{i}\omega\)
 
 然而, 在下面的计算中, 更为方便的做法是用线性组合 \(\omega Q_{k\alpha} \pm \mathrm{i}P_{k\alpha}\) 代替 \(Q_{k\alpha}\) 与 \(P_{k\alpha}\), 这个线性组合只对 \(N_{k\alpha} \to N_{k\alpha} \pm 1\) 的跃迁有非零的矩阵元. 因此,
-
 % Source PDF p. 29
 我们定义算符
 \begin{equation*}\archiveformula{\widehat {c}_{\boldsymbol{k} \alpha} = \frac{1}{\sqrt{2 \omega}} (\omega \widehat {Q}_{\boldsymbol{k} \alpha} + \mathrm{i} \widehat {P}_{\boldsymbol{k} \alpha}), \quad \widehat {c}_{\boldsymbol{k} \alpha}^{+} = \frac{1}{\sqrt{2 \omega}} (\omega \widehat {Q}_{\boldsymbol{k} \alpha} - \mathrm{i} \widehat {P}_{\boldsymbol{k} \alpha})}\tag{2.14}\label{eq:2.14}\end{equation*}
-
 (经典量 \(c_{\pmb{k}\alpha}, c_{\pmb{k}\alpha}^{*}\) 与展开式 \eqref{eq:2.4} 中的系数 \(a_{\pmb{k}\alpha}, a_{\pmb{k}\alpha}^{*}\) 只相差一个因子 \(\sqrt{2\pi / \omega}\) ). 这些算符的矩阵元为
 \begin{equation*}\archiveformula{\langle N_{\pmb {k} \alpha} - 1 | \widehat {c}_{\pmb {k} \alpha} | N_{\pmb {k} \alpha} \rangle = \langle N_{\pmb {k} \alpha} | \widehat {c}_{\pmb {k} \alpha}^{+} | N_{\pmb {k} \alpha} - 1 \rangle = \sqrt{N_{\pmb {k} \alpha}}.}\tag{2.15}\label{eq:2.15}\end{equation*}
-
 根据定义 \eqref{eq:2.14} 和对易关系 \eqref{eq:2.9}, 可得到 \(\widehat{c}_{\pmb{k}\alpha}\) 和 \(\widehat{c}_{\pmb{k}\alpha}^{+}\) 的对易关系:
 \begin{equation*}\archiveformula{\widehat {c}_{\boldsymbol{k} \alpha} \widehat {c}_{\boldsymbol{k} \alpha}^{+} - \widehat {c}_{\boldsymbol{k} \alpha}^{+} \widehat {c}_{\boldsymbol{k} \alpha} = 1.}\tag{2.16}\label{eq:2.16}\end{equation*}
 
@@ -85,7 +72,6 @@
 \begin{equation*}\archiveformula{\widehat {A} = \sum_{\boldsymbol{k}, \alpha} (\widehat {c}_{\boldsymbol{k} \alpha} A_{\boldsymbol{k} \alpha} + \widehat {c}_{\boldsymbol{k} \alpha}^{+} A_{\boldsymbol{k} \alpha}^{*}),}\tag{2.17}\label{eq:2.17}\end{equation*}
 其中
 \begin{equation*}\archiveformula{A_{k \alpha} = \sqrt{4 \pi} \frac{e^{(\alpha)}}{\sqrt{2 \omega}} e^{i k \cdot r}.}\tag{2.18}\label{eq:2.18}\end{equation*}
-
 符号 \(e^{(\alpha)}\) 是振子极化方向的单位矢量, 与波矢 \(\pmb{k}\) 垂直; 而且对每个 \(\pmb{k}\), 有两个独立的极化方向.
 
 类似地, 我们写出算符 \(\widehat{E}\) 和 \(\widehat{H}\):
@@ -95,22 +81,18 @@
 
 不同下标的矢量 \(A_{k\alpha}\) 在下述意义上是互相正交的:
 \begin{equation*}\archiveformula{\int \boldsymbol{A}_{\boldsymbol{k} \alpha} \cdot \boldsymbol{A}_{\boldsymbol{k^{\prime}} \alpha^{\prime}}^{*} \mathrm{d}^{3} x = \frac{2 \pi}{\omega} \delta_{\alpha \alpha^{\prime}} \delta_{\boldsymbol{k k^{\prime}}}.}\tag{2.21}\label{eq:2.21}\end{equation*}
-
 因为, 如果 \(A_{k\alpha}\) 与 \(A_{k'\alpha'}^*\) 属于不同的波矢, 那么它们的乘积中就包含一个对体积积分为零的因子 \(\mathrm{e}^{\mathrm{i}(k - k')\cdot r}\); 如果它们的差别只是极化不同, 由于两个独立的极化方向互相正交, 则有 \(e^{(\alpha)}\cdot e^{(\alpha')*} = 0\). 类似的论证对矢量 \(E_{k\alpha}\) 与 \(H_{k\alpha}\) 也成立. 它们的归一化可通过加上如下条件而方便地实现:
 \begin{equation*}\archiveformula{\frac{1}{4 \pi} \int(\pmb {E}_{\pmb {k} \alpha} \cdot \pmb {E}_{\pmb {k}^{\prime} \alpha^{\prime}}^{*} + \pmb {H}_{\pmb {k} \alpha} \cdot \pmb {H}_{\pmb {k}^{\prime} \alpha^{\prime}}^{*}) \mathrm{d}^{3} x = \omega \delta_{\pmb {k} \pmb {k}^{\prime}} \delta_{\alpha \alpha^{\prime}}.}\tag{2.22}\label{eq:2.22}\end{equation*}
 
 % Source PDF p. 30
 将算符 \eqref{eq:2.19} 代入 \eqref{eq:2.10} 式, 并利用 \eqref{eq:2.22} 式进行积分, 就得到用算符 \(\widehat{c}, \widehat{c}^{+}\) 表示的场哈密顿量:
 \begin{equation*}\archiveformula{\widehat {H} = \sum_{\boldsymbol{k}, \alpha} \frac{1}{2} \omega (\widehat {c}_{\boldsymbol{k} \alpha} \widehat {c}_{\boldsymbol{k} \alpha}^{+} + \widehat {c}_{\boldsymbol{k} \alpha}^{+} \widehat {c}_{\boldsymbol{k} \alpha}).}\tag{2.23}\label{eq:2.23}\end{equation*}
-
 在所考虑的表象中 (由式 \eqref{eq:2.15} 给出算符 \(\hat{c}\) 与 \(\hat{c}^{+}\) 的矩阵元), 这个算符是对角化的, 其本征值自然与 \eqref{eq:2.12} 一致.
 
 在经典理论中, 场的动量定义为积分
 \begin{equation*}\archiveformula{\boldsymbol{P} = \frac{1}{4 \pi} \int \boldsymbol{E} \times \boldsymbol{H} \mathrm{d}^{3} x.}\end{equation*}
-
 过渡到量子理论时, 我们用算符 \eqref{eq:2.19} 代替 E 与 H, 并且容易求出
 \begin{equation*}\archiveformula{\widehat {P} = \sum_{\boldsymbol{k}, \alpha} \frac{1}{2} (\widehat {P}_{\boldsymbol{k} \alpha}^{2} + \omega^{2} \widehat {Q}_{\boldsymbol{k} \alpha}^{2}) \boldsymbol{n}}\tag{2.24}\label{eq:2.24}\end{equation*}
-
 这和熟知的平面波的能量与动量的经典关系一致. 此算符的本征值为
 \begin{equation*}\archiveformula{\boldsymbol{P} = \sum_{\boldsymbol{k}, \alpha} \boldsymbol{k} \left(N_{\boldsymbol{k} \alpha} + \frac{1}{2}\right).}\tag{2.25}\label{eq:2.25}\end{equation*}
 
@@ -123,7 +105,6 @@
 
 对算符 \(\widehat{A}\) 而言, 向海森伯绘景的过渡归结为将 \eqref{eq:2.17} 式求和中每一个 \(A_{k\alpha}\) 的因子 \(\mathrm{e}^{\mathrm{i}k\cdot r}\) 换成 \(\mathrm{e}^{\mathrm{i}(k\cdot r - \omega t)}\), 即将 \(A_{k\alpha}\) 看成时间的函数:
 \begin{equation*}\archiveformula{\boldsymbol{A}_{\boldsymbol{k} \alpha} = \sqrt{4 \pi} \frac{\boldsymbol{e}^{(\alpha)}}{\sqrt{2 \omega}} \mathrm{e}^{- \mathrm{i} (\omega t - \boldsymbol{k} \cdot \boldsymbol{r})}.}\tag{2.26}\label{eq:2.26}\end{equation*}
-
 % Source PDF p. 31
 这一点容易证明, 注意到海森伯绘景由初态到终态的跃迁 \(i \to f\) 的矩阵元必然包含一个因子 \(\exp\{-\mathrm{i}(E_i - E_f)t\}\), 其中 \(E_i\) 与 \(E_f\) 分别为初态与终态的能量 (参见第三卷 §13). 对于 \(N_k\) 减少或增加 1 的跃迁, 这个因子应分别变为 \(\mathrm{e}^{-\mathrm{i}\omega t}\) 与 \(\mathrm{e}^{\mathrm{i}\omega t}\). 这个条件在进行上述代换后就自动得到满足了.
 

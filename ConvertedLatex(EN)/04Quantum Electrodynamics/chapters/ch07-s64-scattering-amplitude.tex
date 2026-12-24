@@ -1,51 +1,46 @@
 \setcounter{section}{63}\section{The scattering amplitude}\label{sec:64}
 
 % Source PDF p. 261
-THE general problem concerning collisions is to find, for a given initial state of the system (an assembly of free particles), the probabilities of various possible final states (other assemblies of free particles). If \(|i\rangle\) denotes the initial state, the result of the collision can be represented as the superposition
+The general problem concerning collisions is to find, for a given initial state of the system (an assembly of free particles), the probabilities of various possible final states (other assemblies of free particles). If \(|i\rangle\) denotes the initial state, the result of the collision can be represented as the superposition
 \begin{equation*}\archiveformula{\sum_{f} | f \rangle \langle f | S | i \rangle ,}\tag{64.1}\label{eq:64.1}\end{equation*}
-in which the summation is taken over the various possible final states \(|f\rangle\). The coefficients in this expansion \(\langle f|S|i\rangle\) (or, more concisely, \(S_{fi}\) ), form the scattering matrix or S-matrix. The squares \(|S_{fi}|^{2}\) give the probabilities of transitions to particular states \(|f\rangle\).
+in which the summation is taken over the various possible final states \(|f\rangle\). The coefficients in this expansion \(\langle f|S|i\rangle\) (or, more concisely, \(S_{fi}\) ), form the scattering matrix or S-matrix. For normalized states, \(|S_{fi}|^2\) gives the corresponding transition probability. For the plane-wave expressions below we use a finite normalization volume and observation time before taking the continuum limit.
 
 If there were no interaction between the particles, the state of the system would be unchanged, corresponding to a unit S-matrix (absence of scattering). It is convenient to separate this unit matrix in all cases, writing the scattering matrix in the form
 \begin{equation*}\archiveformula{S_{f i} = \delta_{f i} + i (2 \pi)^{4} \delta^{(4)} (P_{f} - P_{i}) T_{f i},}\tag{64.2}\label{eq:64.2}\end{equation*}
 where \(T_{fi}\) is another matrix. In the second term we have written separately the four-dimensional delta function which expresses the law of conservation of the 4-momentum ( \(P_{i}\) and \(P_{f}\) being the sums of the 4-momenta of all the particles in the initial and final states); the other factors are included for subsequent convenience. In the non-diagonal matrix elements, the first term in \eqref{eq:64.2} does not appear, and so, for the transition \(i \rightarrow f\), the elements of the matrices S and T are related by
 \begin{equation*}\archiveformula{S_{f i} = i (2 \pi)^{4} \delta^{(4)} (P_{f} - P_{i}) T_{f i}.}\tag{64.3}\label{eq:64.3}\end{equation*}
-
 The matrix elements \(T_{fi}\) which remain after separation of the delta function will be called the scattering amplitudes.
 
 When the moduli \(|S_{fi}|\) are squared, the square of the delta function appears, and is to be interpreted as follows. The delta function comes from the integral
 \begin{equation*}\archiveformula{\delta^{(4)} (P_{f} - P_{i}) = \frac{1}{(2 \pi)^{4}} \int e^{i (P_{f} - P_{i}) x} d^{4} x.}\tag{64.4}\label{eq:64.4}\end{equation*}
-
-If another such integral is calculated with \(P_{f} = P_{i}\) (since one delta function is already present), and if the integration is taken over some large but finite volume V and a time interval t, the result is \(Vt/(2\pi)^{4}\). Thus we can write
+If another such integral is calculated with \(P_{f} = P_{i}\) (since one delta function is already present), and if the integration is taken over some large but finite volume V and a time interval \(T\), the result is \(VT/(2\pi)^4\).\footnote{Equivalently, cut off each coordinate integral in \eqref{eq:64.4} before taking the limit. The one-coordinate identity is \(\lim_{L\to\infty}\sin^2(\alpha L)/(L\alpha^2)=\pi\delta(\alpha)\) in the distributional sense (QM, equation (42.4)).} Thus we can write
 % Source PDF p. 262
-\begin{equation*}\archiveformula{\left| S_{f i} \right|^{2} = (2 \pi)^{4} \delta^{(4)} (P_{f} - P_{i}) \left| T_{f i} \right|^{2} V t.}\end{equation*}
-
-Dividing by t, we obtain the transition probability per unit time:
+\begin{equation*}\archiveformula{\left| S_{f i} \right|^{2} = (2 \pi)^{4} \delta^{(4)} (P_{f} - P_{i}) \left| T_{f i} \right|^{2} VT.}\end{equation*}
+Dividing by \(T\), we obtain the transition probability per unit time:
 \begin{equation*}\archiveformula{w_{f \leftarrow i} = (2 \pi)^{4} \delta^{(4)} (P_{f} - P_{i}) | T_{f i} |^{2} V.}\tag{64.5}\label{eq:64.5}\end{equation*}
 
 Each of the free particles, initial and final, is described by its own wave function—a plane wave having some amplitude u (a bispinor for an electron, a 4-vector for a photon, and so on). The structure of the scattering amplitude \(T_{fi}\) is of the form
-\begin{equation*}\archiveformula{T_{f i} = u_{1}^{*} u_{2}^{*} \dots Q u_{1} u_{2} \dots ,}\tag{64.6}\label{eq:64.6}\end{equation*}
+\begin{equation*}\archiveformula{T_{f i} = u_1^{\prime *}u_2^{\prime *}\dotsm Q u_1u_2 \dots ,}\tag{64.6}\label{eq:64.6}\end{equation*}
 where on the left we have the amplitudes of wave functions of final particles, and on the right those of initial particles; Q is some matrix relating to the indices of the wave amplitude components of all the particles.
 
 The most important cases are those where the initial state comprises only one or two particles. Then we have respectively the decay of one particle or the collision of two particles.
 
-Let us first consider the decay of a particle into any number of other particles having momenta \(p_{a}^{\prime}\) in an element \(\Pi d^{3}p_{a}^{\prime}\) of momentum space; the suffix a labels the particles in the final state, so that \(\Sigma p_{a}^{\prime}=P_{f}\). The number of states in this element and in the normalization volume‡ V is
+Let us first consider the decay of a particle into any number of other particles having momenta \(p_{a}^{\prime}\) in an element \(\Pi d^{3}p_{a}^{\prime}\) of momentum space; the suffix a labels the particles in the final state, so that \(\Sigma p_{a}^{\prime}=P_{f}\). The number of states in this element and in the normalization volume \(V\)\footnote{We keep the normalization volume \(V\) explicit in this section.} is
 \begin{equation*}\archiveformula{\prod_{a} V d^{3} p_{a}^{\prime} / (2 \pi)^{3}.}\end{equation*}
-
 The expression \eqref{eq:64.5} must be multiplied by this quantity:
 \begin{equation*}\archiveformula{d w = (2 \pi)^{4} \delta^{(4)} (P_{f} - P_{i}) | T_{f i} |^{2} V \prod_{a} \frac{V d^{3} p_{a}^{\prime}}{(2 \pi)^{3}}.}\tag{64.7}\label{eq:64.7}\end{equation*}
 
 The wave functions used in calculating the matrix element must be normalized to “one particle in the volume V”. For an electron, e.g., the wave function is the plane wave \eqref{eq:23.1}; for a particle with spin one it is \eqref{eq:14.12}; for a photon it is \eqref{eq:4.3}. All these functions include the factor \(1/\sqrt{(2\varepsilon V)}\), where \(\varepsilon\) is the energy of the particle. Henceforth, however, it will be convenient to omit such factors in the wave functions, and include them in the expression for the probability. Thus the
+%
+% The finite-interval argument is in the note to (64.4).
+% The delta-function limit is in that note.
 
-† This can be shown in a different way by first calculating the integral over each coordinate in \eqref{eq:64.4} for a finite range and then making the limits tend to infinity by means of \(QM\), \eqref{eq:42.4}:
-\begin{equation*}\archiveformula{\lim_{\xi \rightarrow \infty} \frac{\sin^{2} \alpha \xi}{\xi \alpha^{2}} = \pi \delta(\alpha).}\end{equation*}
-
-‡ For greater clarity, in the calculations in this section, we shall not take V to be unity.
-
+% The volume convention is attached to the phase-space count.
 % Source PDF p. 263
 electron plane wave will be
 \begin{equation*}\archiveformula{\psi = u e^{- i p x}, \quad \bar{u} u = 2 m,}\tag{64.8}\label{eq:64.8}\end{equation*}
 and the photon wave
-\begin{equation*}\archiveformula{A = \sqrt{(4 \pi) e e^{- i k x}}, \quad e e^{*} = - 1, \quad e k = 0.}\tag{64.9}\label{eq:64.9}\end{equation*}
+\begin{equation*}\archiveformula{A^\mu=\sqrt{4\pi}\,e^\mu e^{-ik\cdot x}, \quad e\cdot e^*=-1,\quad e\cdot k=0.}\tag{64.9}\label{eq:64.9}\end{equation*}
 
 The scattering amplitude calculated with these functions will be denoted by \(M_{fi}\) to distinguish it from \(T_{fi}\). Evidently
 \begin{equation*}\archiveformula{T_{f i} = \frac{M_{f i}}{(2 \varepsilon V \dots 2 \varepsilon_{1}^{\prime} V \dots)^{1 / 2}};}\tag{64.10}\label{eq:64.10}\end{equation*}
@@ -55,12 +50,10 @@ In particular, the decay probability is, instead of \eqref{eq:64.7},
 \begin{equation*}\archiveformula{d w = (2 \pi)^{4} \delta^{(4)} (P_{f} - P_{i}) | M_{f i} |^{2} \frac{1}{2 \varepsilon} \prod_{a} \frac{d^{3} p_{a}^{\prime}}{(2 \pi)^{3} 2 \varepsilon_{a}^{\prime}},}\tag{64.11}\label{eq:64.11}\end{equation*}
 where \(\varepsilon\) is the energy of the decaying particle; as we should expect, the normalization volume does not appear in this formula.\footnote{If the final particles include N which are identical, a factor 1/N! must be inserted when integrating over their momenta to obtain the total probability; this factor takes into account the identity of states which differ only by an interchange of the particles.}
 
-Formula \eqref{eq:64.11} can be given a more definite form by eliminating the delta functions, if the decay produces two particles (with momenta \(p_{1}^{\prime}, p_{2}^{\prime}\) and energies \(\varepsilon_{1}^{\prime},\allowbreak \varepsilon_{2}^{\prime}\) ). In the rest frame of the decaying particle \(p_{1}^{\prime} = -p_{2}^{\prime} \equiv p^{\prime},\allowbreak \varepsilon_{1}^{\prime} + \varepsilon_{2}^{\prime} = m\). We have
-\begin{equation*}\archiveformula{d w = \frac{1}{(2 \pi)^{2}} \left| M_{f i} \right|^{2} \frac{1}{2 m} \frac{1}{4 \varepsilon_{1}^{\prime} \varepsilon_{2}^{\prime}} \delta \left(\mathbf{p}_{1}^{\prime} + \mathbf{p}_{2}^{\prime}\right) \delta \left(\varepsilon_{1}^{\prime} + \varepsilon_{2}^{\prime} - m\right) d^{3} p_{1}^{\prime} d^{3} p_{2}^{\prime}.}\end{equation*}
-
+Formula \eqref{eq:64.11} can be given a more definite form by eliminating the delta functions, if the decay produces two particles (with momenta \(p_{1}^{\prime}, p_{2}^{\prime}\) and energies \(\varepsilon_{1}^{\prime},\allowbreak \varepsilon_{2}^{\prime}\) ). In the rest frame of the decaying particle \(\mathbf p_1^{\prime}=-\mathbf p_2^{\prime}\equiv\mathbf p^{\prime},\allowbreak \varepsilon_{1}^{\prime} + \varepsilon_{2}^{\prime} = m\). We have
+\begin{equation*}\archiveformula{d w = \frac{1}{(2 \pi)^{2}} \left| M_{f i} \right|^{2} \frac{1}{2 m} \frac{1}{4 \varepsilon_{1}^{\prime} \varepsilon_{2}^{\prime}} \delta^{(3)}(\mathbf p_1^{\prime}+\mathbf p_2^{\prime}) \delta \left(\varepsilon_{1}^{\prime} + \varepsilon_{2}^{\prime} - m\right) d^{3} p_{1}^{\prime} d^{3} p_{2}^{\prime}.}\end{equation*}
 The first delta function is eliminated by integration over \(d^3 p_2'\); the differential \(d^3 p_1'\) is written as
 \begin{equation*}\archiveformula{\begin{array}{r l} d^{3} p^{\prime} & = \mathbf{p}^{\prime 2} d | \mathbf{p}^{\prime} | d o \\ & = | \mathbf{p}^{\prime} | d o \frac{\varepsilon_{1}^{\prime} \varepsilon_{2}^{\prime} d (\varepsilon_{1}^{\prime} + \varepsilon_{2}^{\prime})}{\varepsilon_{1}^{\prime} + \varepsilon_{2}^{\prime}}. \end{array}}\tag{64.12}\label{eq:64.12}\end{equation*}
-
 The validity of this is easily seen by noting that \(\varepsilon_1'^2 - m_1'^2 = \varepsilon_2'^2 - m_2'^2 = \mathbf{p}'^2\). The integration over \(\varepsilon_1' + \varepsilon_2'\) eliminates the second delta function, and the result is
 \begin{equation*}\archiveformula{d w = \frac{1}{32 \pi^{2} m^{2}} \left| M_{f i} \right|^{2} \left| \mathbf{p}^{\prime} \right| d o^{\prime}.}\tag{64.13}\label{eq:64.13}\end{equation*}
 
@@ -69,27 +62,25 @@ Let us now consider a collision of two particles (having momenta \(p_{1}\) and \
 \begin{equation*}\archiveformula{d w = (2 \pi)^{4} \delta^{(4)} \left(P_{f} - P_{i}\right) \left| M_{f i} \right|^{2} \frac{1}{4 \varepsilon_{1} \varepsilon_{2} V} \prod_{a} \frac{d^{3} p_{a}^{\prime}}{(2 \pi)^{3} 2 \varepsilon_{a}^{\prime}}.}\end{equation*}
 
 The quantity that is of interest in this case is, however, not the probability but the cross-section \(d\sigma\). The cross-section invariant under the Lorentz transformations is obtained from dw on dividing by
-\begin{equation*}\archiveformula{j = I / V \varepsilon_{1} \varepsilon_{2},}\tag{64.14}\label{eq:64.14}\end{equation*}
+\begin{equation*}\archiveformula{j=\frac{I}{V\varepsilon_1\varepsilon_2},}\tag{64.14}\label{eq:64.14}\end{equation*}
 where \(I\) denotes the 4-scalar
-\begin{equation*}\archiveformula{I = \sqrt{\left[ (p_{1} p_{2})^{2} - m_{1}^{2} m_{2}^{2} \right] ;}}\tag{64.15}\label{eq:64.15}\end{equation*}
-see Fields, \hyperref[sec:12]{\S~12}.† In the centre-of-mass system (p₁ = -p₂ \(≡\) p)
+\begin{equation*}\archiveformula{I=\sqrt{(p_1\cdot p_2)^2-m_1^2m_2^2},}\tag{64.15}\label{eq:64.15}\end{equation*}
+see Fields, \S12.\footnote{With \(s=(p_1+p_2)^2\), the same invariant is\begin{equation*}\archiveformula{I^2=\tfrac14[s-(m_1+m_2)^2][s-(m_1-m_2)^2].}\tag{64.15a}\label{eq:64.15a}\end{equation*}} In the centre-of-mass system \(\mathbf p_1=-\mathbf p_2\equiv\mathbf p\)
 \begin{equation*}\archiveformula{I = | \mathbf{p} | (\varepsilon_{1} + \varepsilon_{2}),}\tag{64.16}\label{eq:64.16}\end{equation*}
 so that
 \begin{equation*}\archiveformula{j = \frac{| \mathbf{p} |}{V} \left(\frac{1}{\varepsilon_{1}} + \frac{1}{\varepsilon_{2}}\right) = \frac{v_{1} + v_{2}}{V},}\tag{64.17}\label{eq:64.17}\end{equation*}
-which is the same as the usual definition of the flux density of colliding particles, \(v_{1}\) and \(v_{2}\) being their velocities.‡ Thus the cross-section is
+which is the same as the usual definition of the flux density of colliding particles, \(v_1\) and \(v_2\) being their speeds.\footnote{In any frame, \(Vj=\sqrt{(\mathbf v_1-\mathbf v_2)^2-(\mathbf v_1\times\mathbf v_2)^2}\). For collinear velocities this becomes \(|\mathbf v_1-\mathbf v_2|\).} Thus the cross-section is
 \begin{equation*}\archiveformula{d \sigma = (2 \pi)^{4} \delta^{(4)} (P_{f} - P_{i}) | M_{f i} |^{2} \frac{1}{4 I} \prod_{a} \frac{d^{3} p_{a}^{\prime}}{(2 \pi)^{3} 2 \varepsilon_{a}^{\prime}}.}\tag{64.18}\label{eq:64.18}\end{equation*}
 
 This formula can be put into its final form by eliminating the delta function for the case where in the final state also there are only two particles. Let us consider the process in the centre-of-mass system, and let \(\varepsilon = \varepsilon_{1} + \varepsilon_{2} = \varepsilon_{1}^{\prime} + \varepsilon_{2}^{\prime}\) be the total energy; \(\mathbf{p}_1 = -\mathbf{p}_2 \equiv \mathbf{p}\) and \(\mathbf{p}_1' = -\mathbf{p}_2' \equiv \mathbf{p}'\) be the initial and final momenta. The delta function is eliminated in the same way as in the derivation of \eqref{eq:64.13}, and the result
-
-†For future reference, another form of \(I\) is
-\begin{equation*}\archiveformula{I^{2} = \frac{1}{4} [ s - (m_{1} + m_{2})^{2} ] [ s - (m_{1} - m_{2})^{2} ],}\tag{64.15a}\label{eq:64.15a}\end{equation*}
-where \(s = (p_i + p_2)^2\).
-
-‡ In an arbitrary frame of reference,
-\begin{equation*}\archiveformula{j = \frac{1}{V} \sqrt{\left[ \left(\mathbf{v}_{1} - \mathbf{v}_{2}\right)^{2} - \left(\mathbf{v}_{1} \times \mathbf{v}_{2}\right)^{2} \right]}.}\end{equation*}
-
-This expression is the same as the ordinary flux density whenever \(\mathbf{v}_1\) is parallel to \(\mathbf{v}_2\); then \(j = |\mathbf{v}_1 - \mathbf{v}_2| / V\).
-
+%
+% The invariant form in s is attached to (64.15).
+% Equation (64.15a) is in that note.
+% The definition of s is in that note.
+%
+% The general-frame flux is in the note to (64.17).
+% The flux expression is in that note.
+% The collinear limit is in that note.
 % Source PDF p. 265
 is
 \begin{equation*}\archiveformula{d \sigma = \frac{1}{64 \pi^{2}} \left| M_{f i} \right|^{2} \frac{\left| \mathbf{p}^{\prime} \right|}{\left| \mathbf{p} \right| \varepsilon^{2}} d o^{\prime};}\tag{64.19}\label{eq:64.19}\end{equation*}
@@ -99,26 +90,23 @@ This formula can be written in yet another form by using the invariant quantity
 \begin{equation*}\archiveformula{\begin{array}{r l} t \equiv (p_{1} - p_{1}^{\prime})^{2} & = m_{1}^{2} + m_{1}^{\prime 2} - 2 (p_{1} p_{1}^{\prime}) \\ & = m_{1}^{2} + m_{1}^{\prime 2} - 2 \varepsilon_{1} \varepsilon_{1}^{\prime} + 2 | \mathbf{p}_{1} | | \mathbf{p}_{1}^{\prime} | \cos \theta , \end{array}}\tag{64.20}\label{eq:64.20}\end{equation*}
 where \(\theta\) is the angle between \(\mathbf{p}_1\) and \(\mathbf{p}_1'\). In the centre-of-mass system the momenta \(|\mathbf{p}_1| \equiv |\mathbf{p}|\) and \(|\mathbf{p}_1'| \equiv |\mathbf{p}'|\) are determined only by the total energy \(\varepsilon\), and when \(\varepsilon\) is given we have
 \begin{equation*}\archiveformula{d t = 2 | \mathbf{p} | | \mathbf{p}^{\prime} | d \cos \theta .}\tag{64.21}\label{eq:64.21}\end{equation*}
-
 Hence, in \eqref{eq:64.19},
-\begin{equation*}\archiveformula{d o^{\prime} = - d \phi d \cos \theta = \frac{d \phi d (- t)}{2 | \mathbf{p} | | \mathbf{p}^{\prime} |},}\end{equation*}
-where \(\phi\) is the azimuth of \(p_{1}^{\prime}\) relative to \(p_{1}.\dagger\) Thus
+\begin{equation*}\archiveformula{\mathrm d\Omega^{\prime}=\mathrm d\phi\,|\mathrm d\cos\theta|=\frac{\mathrm d\phi\,|\mathrm dt|}{2|\mathbf p||\mathbf p^{\prime}|},}\end{equation*}
+where \(\phi\) is the azimuth about the incident direction.\footnote{The symbol \(\mathrm dt\) in the cross-section is the positive integration measure in \(t\). If \(t\) decreases along the chosen angular integration, this measure corresponds to \(\mathrm d(-t)\).} Thus
 \begin{equation*}\archiveformula{d \sigma = \frac{1}{64 \pi} \left| M_{f i} \right|^{2} \frac{d t}{I^{2}} \frac{d \phi}{2 \pi},}\tag{64.22}\label{eq:64.22}\end{equation*}
-where I is again the invariant \eqref{eq:64.16}. The azimuth \(\phi\), and therefore the cross-section in the form \eqref{eq:64.22}, are invariant under those Lorentz transformations which do not change the direction of relative motion of the particles. If the cross-section is independent of the azimuth, formula \eqref{eq:64.22} takes the particularly simple form
+where \(I\) is the invariant \eqref{eq:64.15}. The azimuth \(\phi\), and therefore the cross-section in the form \eqref{eq:64.22}, are invariant under boosts along the incident axis. The angle \(\phi\) is measured from a fixed transverse reference direction. If the cross-section is independent of the azimuth, formula \eqref{eq:64.22} takes the particularly simple form
 \begin{equation*}\archiveformula{d \sigma = \frac{1}{64 \pi} \left| M_{f i} \right|^{2} \frac{d t}{I^{2}}.}\tag{64.23}\label{eq:64.23}\end{equation*}
 
 If one of the colliding particles is sufficiently heavy (and its state is unaltered by the collision), it acts only as a fixed source of a constant field in which the other particle is scattered. Since the energy (though not the momentum) of the system is conserved in a constant field, in this treatment of the collision process we can write the S-matrix elements in the form
 \begin{equation*}\archiveformula{S_{f i} = i \cdot 2 \pi \delta(E_{f} - E_{i}) T_{f i}.}\tag{64.24}\label{eq:64.24}\end{equation*}
 
-† Since the correct sign of the differential in such cases is obvious, we shall henceforward write simply dt for \(d(-t)\), and so on.
+% The measure convention is attached to (64.21).
 
 % Source PDF p. 266
 In the expression \(|S_{fi}|^2\), the square of the one-dimensional delta function must be interpreted as
-\begin{equation*}\archiveformula{[ \delta(E_{f} - E_{i}) ]^{2} \rightarrow \frac{1}{2 \pi} \delta(E_{f} - E_{i}) t.}\end{equation*}
-
+\begin{equation*}\archiveformula{[ \delta(E_{f} - E_{i}) ]^{2} \rightarrow \frac{1}{2 \pi} \delta(E_f-E_i)T.}\end{equation*}
 Now, as in the derivation of \eqref{eq:64.11}, we change to the amplitude \(M_{fi}\) instead of \(T_{fi}\), and obtain the following expression for the probability of a process in which one particle is scattered in a constant field and produces in the final state a certain number of other particles:
 \begin{equation*}\archiveformula{d w = 2 \pi \delta(E_{f} - \varepsilon) | M_{f i} |^{2} \frac{1}{2 \varepsilon V} \prod_{a} \frac{d^{3} p_{a}^{\prime}}{(2 \pi)^{3} 2 \varepsilon_{a}^{\prime}}.}\end{equation*}
-
 Here \(\varepsilon (= E_i)\) is again the energy of the initial particle, \(\mathbf{p}_a'\) and \(\varepsilon_a'\) the momenta and energies of the final particles. The scattering cross-section is found by dividing \(dw\) by the flux density \(j = v / V\), where \(v = |\mathbf{p}| / \varepsilon\) is the velocity of the particle that undergoes scattering. The normalization volume again disappears, and the result is
 \begin{equation*}\archiveformula{d \sigma = 2 \pi \delta(E_{f} - \varepsilon) | M_{f i} |^{2} \frac{1}{2 | \mathbf{p} |} \prod_{a} \frac{d^{3} p_{a}^{\prime}}{(2 \pi)^{3} 2 \varepsilon_{a}^{\prime}}.}\tag{64.25}\label{eq:64.25}\end{equation*}
 

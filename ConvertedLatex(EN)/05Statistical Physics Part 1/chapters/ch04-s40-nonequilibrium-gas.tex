@@ -1,51 +1,46 @@
 \setcounter{section}{39}\section{Ideal gases not in equilibrium}\label{sec:40}
 
 % Source PDF p. 136
-The Boltzmann distribution can also be derived, in a quite different manner, directly from the condition of maximum entropy of the gas as a whole, regarded as a closed system. This derivation is of considerable interest in itself, since it is based on a method whereby the entropy of gas in any non-equilibrium macroscopic state may be calculated.
+The Boltzmann distribution can also be derived, in a quite different manner, directly from the condition of maximum entropy of the gas as a whole, regarded as a closed system. This derivation is of considerable interest in itself, since it is based on a method whereby the entropy of a dilute gas can be calculated for a specified coarse distribution of occupation numbers.
 
-Any macroscopic state of an ideal gas may be described as follows. Let us distribute all the quantum states of an individual particle of the gas among groups each containing neighbouring states (which, in particular, have neighbouring energy values), both the number of states in each group and the number of particles in these states being still very large. Let the groups of states be numbered \(j = 1, 2, \ldots\), and let \(G_{j}\) be the number of states in group j, and \(N_{j}\) the number of particles in these states. Then the set of numbers \(N_{j}\) will completely describe the macroscopic state of the gas.
+Any macroscopic state of an ideal gas may be described as follows. Let us distribute all the quantum states of an individual particle of the gas among groups each containing neighbouring states (which, in particular, have neighbouring energy values), both the number of states in each group and the number of particles in these states being still very large. Let the groups of states be numbered \(j = 1, 2, \ldots\), and let \(G_{j}\) be the number of states in group j, and \(N_{j}\) the number of particles in these states. The set of numbers \(N_j\) specifies the macrostate used in this coarse description.
 
 The problem of calculating the entropy of the gas reduces to that of determining the statistical weight \(\Delta\Gamma\) of a given macroscopic state, i.e. the number of microscopic ways in which this state can be realised. Regarding each group of \(N_{j}\) particles as an independent system and denoting its statistical weight by \(\Delta\Gamma_{j}\), we can write
 \begin{equation*}\archiveformula{\Delta \Gamma = \prod_{j} \Delta \Gamma_{j}.}\tag{40.1}\label{eq:40.1}\end{equation*}
-
 Thus the problem reduces to that of calculating the \(\Delta\Gamma_{j}\).
 
-In Boltzmann statistics the mean occupation numbers of all quantum states are small in comparison with unity. This means that the numbers of particles \(N_{j}\) must be small compared with the numbers of states \(G_{j} (N_{j} \ll G_{j})\), but of course themselves still large. As has been explained in \hyperref[sec:37]{\S~37}, the smallness of the mean occupation numbers enables us to suppose that all the particles are entirely independently distributed among the various states. Placing each of the \(N_{j}\) particles in one of the \(G_{j}\) states, we obtain altogether \(G_{j}^{N_{j}}\) possible distributions, but among these the distributions which differ only by a permutation of particles are identical, since the particles themselves are identical. The number of permutations of \(N_{j}\) particles is \(N_{j}!\), and so the statistical weight of the distribution of \(N_{j}\) particles among \(G_{j}\) states is
-\begin{equation*}\archiveformula{\Delta \Gamma_{j} = G_{j}^{N_{j}} / N_{j}!.}\tag{40.2}\label{eq:40.2}\end{equation*}
+In Boltzmann statistics the mean occupation numbers of all quantum states are small in comparison with unity. This means that the numbers of particles \(N_{j}\) must be small compared with the numbers of states \(G_{j} (N_{j} \ll G_{j})\), but of course themselves still large. As has been explained in \hyperref[sec:37]{\S~37}, the smallness of the mean occupation numbers enables us to suppose that all the particles are entirely independently distributed among the various states. Placing each of the \(N_{j}\) particles in one of the \(G_{j}\) states, we obtain altogether \(G_{j}^{N_{j}}\) possible distributions, but among these the distributions which differ only by a permutation of particles are identical, since the particles themselves are identical. The number of permutations of \(N_{j}\) particles is \(N_{j}!\), and the leading dilute-gas count for \(N_j\) particles among \(G_j\) states is
+\begin{equation*}\archiveformula{\Delta\Gamma_j\simeq G_j^{N_j}/N_j!.}\tag{40.2}\label{eq:40.2}\end{equation*}
 
 The entropy of the gas is calculated as the logarithm of the statistical weight:
 \begin{equation*}\archiveformula{S = \log \Delta \Gamma = \Sigma \log \Delta \Gamma_{j}.}\end{equation*}
-
 Substitution of \eqref{eq:40.2} gives
 \begin{equation*}\archiveformula{S = \sum_{j} (N_{j} \log G_{j} - \log N_{j}!).}\end{equation*}
-
 % Source PDF p. 137
-Since the numbers \(N_{f}\) are large, we can use the approximate formula †
+Since the numbers \(N_j\) are large, we can use the approximate formula\footnote{For large \(N\), the leading terms of \(\log N!\) follow by replacing the sum of logarithms with \(\int_0^N\log x\,\mathrm dx=N\log N-N\). The error in this approximation is \(O(\log N)\).}
 \begin{equation*}\archiveformula{\log N! \cong N \log (N / e),}\tag{40.3}\label{eq:40.3}\end{equation*}
 obtaining
 \begin{equation*}\archiveformula{S = \sum_{j} N_{j} \log (e G_{j} / N_{j}).}\tag{40.4}\label{eq:40.4}\end{equation*}
 
-This formula gives the solution of the problem, determining the entropy of an ideal gas in any macroscopic state defined by the set of numbers \(N_{j}\). It may be rewritten by using the mean numbers \(\overline{n}_{j}\) of particles in each of the quantum states in group \(j: \overline{n}_{j} = N_{j} / G_{j}\). Then
+This formula gives the solution of the problem, determining the entropy of an ideal gas in any macroscopic state defined by the set of numbers \(N_{j}\). It may be rewritten by using the mean numbers \(\overline{n}_{j}\) of particles in each of the quantum states in group \(j\), \(\bar n_j=N_j/G_j\). Then
 \begin{equation*}\archiveformula{S = \sum_{j} G_{j} \overline{{n_{j}}} \log (e / \overline{{n_{j}}}).}\tag{40.5}\label{eq:40.5}\end{equation*}
 
 If the motion of the particles is quasi-classical, then in this formula we can change to the particle distribution in phase space. Let the phase space of a particle be divided into regions \(\Delta p^{(j)} \Delta q^{(j)}\), each of which is small but nevertheless contains a large number of particles. The numbers of quantum states belonging to these regions are
-\begin{equation*}\archiveformula{G_{J} = \Delta p^{(J)}   \Delta q^{(J)} / (2 \pi \hbar)^{r} = \Delta \tau^{(J)},}\tag{40.6}\label{eq:40.6}\end{equation*}
+\begin{equation*}\archiveformula{G_j=\Delta p^{(j)}\,\Delta q^{(j)}/(2\pi\hbar)^r=\Delta\tau^{(j)},}\tag{40.6}\label{eq:40.6}\end{equation*}
 where r is the number of degrees of freedom of the particle; the numbers of particles in these states may be written as \(N_{j}=n(p,q)\Delta\tau^{(j)}\), where \(n(p,q)\) is the particle density distribution in phase space. We substitute these expressions in \eqref{eq:40.5}, and use the fact that the regions \(\Delta\tau^{(j)}\) are small in size and large in number to replace the summation over j by integration over the whole phase space of the particle:
 \begin{equation*}\archiveformula{S = \int n \log (e / n) d \tau .}\tag{40.7}\label{eq:40.7}\end{equation*}
 
-In a state of equilibrium, the entropy must be a maximum (as applied to the ideal gas, this statement is sometimes called Boltzmann's H theorem). We shall show how this condition may be used to find the distribution function for the gas particles in a state of statistical equilibrium. The problem is to find \(\overline{n}_{i}\) such that the sum \eqref{eq:40.5} has the maximum value possible under the subsidiary conditions
-\begin{equation*}\archiveformula{\begin{array}{c} \sum_{j} N_{j} = \sum_{j} G_{j} \overline{{n}}_{j} = N, \\ \sum_{j} \varepsilon_{j} N_{j} = \{\sum_{j} \varepsilon_{j} G_{j} \overline{{n}}_{j} = E, \end{array}}\end{equation*}
-
-† When N is large, the sum \(\log N! = \log 1 + \log 2 + \ldots + \log N\) may be approximately replaced by the integral
-\begin{equation*}\archiveformula{\int_{0}^{N} \log x \cdot d x,}\end{equation*}
-which leads to \eqref{eq:40.3}.
-
+In a state of equilibrium, the entropy must be a maximum. This variational argument gives the stationary distribution. The kinetic \(H\) theorem concerns entropy production along the Boltzmann equation under its collision assumptions. We shall show how this condition may be used to find the distribution function for the gas particles in a state of statistical equilibrium. The problem is to find \(\bar n_j\) such that the sum \eqref{eq:40.5} has the maximum value possible under the subsidiary conditions
+\begin{equation*}\archiveformula{\begin{array}{c} \sum_{j} N_{j} = \sum_{j} G_{j} \overline{{n}}_{j} = N, \\ \sum_{j} \varepsilon_{j} N_{j} =\sum_j \varepsilon_{j} G_{j} \overline{{n}}_{j} = E, \end{array}}\end{equation*}
+%
+% The original derivation accompanies Stirling’s formula.
+% The integral is included in the note.
+% The integral is included in the note.
 % Source PDF p. 138
 which express the constancy of the total number of particles N and of the total energy E of the gas. Following the usual method of Lagrange's undetermined multipliers, we have to equate to zero the derivatives
 \begin{equation*}\archiveformula{\partial(S + \alpha N + \beta E) / \partial \overline{{{n_{j}}}} = 0,}\tag{40.8}\label{eq:40.8}\end{equation*}
 where \(\alpha\) and \(\beta\) are constants. Effecting the differentiation, we find
 \begin{equation*}\archiveformula{G_{j} (- \log \overline{{{n}}}_{j} + \alpha + \beta \varepsilon_{j}) = 0,}\end{equation*}
 whence \(\log \overline{n_j} = \alpha +\beta \varepsilon_j\), or
-\begin{equation*}\archiveformula{\overline{{{n_{j}}}} = e^{\alpha + \beta s_{j}}.}\end{equation*}
-
-This is just the Boltzmann distribution, the constants \(\alpha\) and \(\beta\) being given in terms of T and \(\mu\) by \(\alpha = \mu/T\), \(\beta = -1/T\).
+\begin{equation*}\archiveformula{\overline{{{n_{j}}}} = e^{\alpha+\beta\varepsilon_j}.}\end{equation*}
+This is just the Boltzmann distribution, the constants \(\alpha\) and \(\beta\) being given in terms of T and \(\mu\) by \(\alpha = \mu/T\), \(\beta=-1/T\)\footnote{Along equilibrium variations at fixed volume, \(\mathrm dS+\alpha\,\mathrm dN+\beta\,\mathrm dE=0\). Comparison with \(\mathrm dE=T\,\mathrm dS+\mu\,\mathrm dN\) gives these coefficients.}.

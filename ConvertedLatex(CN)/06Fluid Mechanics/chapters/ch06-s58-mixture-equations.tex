@@ -11,9 +11,7 @@
 
 我们用字母 \(\rho\) 表示流体的整体密度. 对于流体的整体质量, 连续性方程保持以前的形式:
 \begin{equation*}\archiveformula{\frac{\partial \rho}{\partial t} + \operatorname{div} (\rho \pmb {v}) = 0.}\tag{58.1}\label{eq:58.1}\end{equation*}
-
 它表示, 某区域中的流体总质量只能因为流体流入或流出该区域而发生变化. 必须强调, 对于混合流体, 严格而言应当重新定义速度这个概念本身. 既然已经写出形如 \eqref{eq:58.1} 连续性方程, 我们其实已经把速度定义为单位质量流体的
-
 % Source PDF p. 269
 总动量, 这与以前的定义一致.
 
@@ -21,24 +19,21 @@
 
 假如没有扩散, 则每一个给定流体微元的组成在其运动过程中保持不变, 这意味着全导数 \(\mathrm{dc} / \mathrm{dt}\) 应当为零, 即成立方程
 \begin{equation*}\archiveformula{\frac{\mathrm{d} c}{\mathrm{d} t} = \frac{\partial c}{\partial t} + \pmb {v} \cdot \nabla c = 0.}\end{equation*}
-
 利用 \eqref{eq:58.1}, 可以把这个方程写为
 \begin{equation*}\archiveformula{\frac{\partial(\rho c)}{\partial t} + \operatorname{div} (\rho c \boldsymbol{v}) = 0,}\end{equation*}
 即写为混合流体中一种组元的连续性方程的形式 ( \(\rho c\) 是单位体积混合流体中该组元的质量). 再写为积分形式:
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} \int \rho c \mathrm{d} V = - \oint \rho c \boldsymbol{v} \cdot \mathrm{d} \boldsymbol{f};}\end{equation*}
-
 这表明，某区域内给定组元质量的变化率等于穿过该区域边界面的运动流体所输运的该组元质量.
 
 存在扩散时, 除了该组元的物质流 \(\rho cv\), 还有另一个物质流也会导致混合流体中的物质输运, 即使流体在整体上没有运动时也是如此. 设 \(i\) 是这种扩散流的密度, 即单位时间内因为扩散而穿过单位面积的上述组元的质量\footnote{两种组元的物质流密度之和应当等于 \(\rho v\). 所以, 如果一种组元的物质流密度是 \(\rho cv + i\), 则另一种组元的物质流密度是 \(\rho(1 - c)v - i\).}. 于是, 对于某区域内这种组元质量的变化率, 我们有
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} \int \rho c \mathrm{d} V = - \oint \rho c \boldsymbol{v} \cdot \mathrm{d} \boldsymbol{f} - \oint \boldsymbol{i} \cdot \mathrm{d} \boldsymbol{f},}\end{equation*}
 或者在微分形式下有
 \begin{equation*}\archiveformula{\frac{\partial(\rho c)}{\partial t} = - \operatorname{div} (\rho c \boldsymbol{v}) - \operatorname{div} \boldsymbol{i}.}\tag{58.2}\label{eq:58.2}\end{equation*}
-
 利用 \eqref{eq:58.1}, 可以把混合流体中一种组元的这个连续性方程写为以下形式:
 \begin{equation*}\archiveformula{\rho \left(\frac{\partial c}{\partial t} + \boldsymbol{v} \cdot \nabla c\right) = - \operatorname{div} \boldsymbol{i}.}\tag{58.3}\label{eq:58.3}\end{equation*}
+
 为了再推导一个方程, 我们重复 \hyperref[sec:49]{\S~49} 中的做法. 我们注意到, 流体的热力学量现在也是浓度的函数. 在通过运动方程计算导数
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} \left(\frac{\rho v^{2}}{2} + \rho \varepsilon\right)}\end{equation*}
-
 % Source PDF p. 270
 时 (\hyperref[sec:49]{\S~49}), 我们必须完成的步骤包括对 \(\rho \partial \varepsilon / \partial t\) 和 \(-\pmb{v} \cdot \nabla p\) 进行变换. 这个变换现在有所不同, 因为内能和焓的热力学关系式包含与浓度的微分有关的附加项:
 \begin{equation*}\archiveformula{\mathrm{d} \varepsilon = T \mathrm{d} s + \frac{p}{\rho^{2}} \mathrm{d} \rho + \mu \mathrm{d} c,}\end{equation*}
@@ -47,39 +42,29 @@
 \begin{equation*}\archiveformula{\mathrm{d} p = \rho \mathrm{d} w - \rho T \mathrm{d} s - \rho \mu \mathrm{d} c}\end{equation*}
 的形式, 我们就看出, 项 \(-\pmb{v} \cdot \nabla p\) 包含一个附加项 \(\rho \mu \pmb{v} \cdot \nabla c\). 所以, 在表达式 \eqref{eq:49.3} 中应当补充
 \begin{equation*}\archiveformula{\rho \mu \left(\frac{\partial c}{\partial t} + \pmb {v} \cdot \nabla c\right) = - \mu \operatorname{div} \pmb {i}.}\end{equation*}
-
 结果得到
-\begin{equation*}\archiveformula{\begin{array}{r l} & {\frac{\partial}{\partial t} \left(\frac{\rho v^{2}}{2} + \rho \varepsilon\right) = - \operatorname{div} \left[ \rho \pmb {v} \left(\frac{v^{2}}{2} + w\right) - \pmb {v} \cdot \pmb {\sigma}^{\prime} + \pmb {q} \right]} \\ & {\qquad + \rho T \left(\frac{\partial s}{\partial t} + \pmb {v} \cdot \nabla s\right) - \sigma_{i k}^{\prime} \frac{\partial v_{i}}{\partial x_{k}} + \operatorname{div} \pmb {q} - \mu \operatorname{div} \pmb {i}.} \end{array}}\tag{58.4}\label{eq:58.4}\end{equation*}
-
+\begin{equation*}\archiveformula{\begin{array}{r l} & {\frac{\partial}{\partial t} \left(\frac{\rho v^{2}}{2} + \rho \varepsilon\right) = - \operatorname{div} \left[ \rho \pmb {v} \left(\frac{v^{2}}{2} + w\right) - \pmb {v} \cdot \pmb {\sigma}^{\prime} + \pmb {q} \right]} \\ & {\qquad + \rho T \left(\frac{\partial s}{\partial t} + \pmb {v} \cdot \nabla s\right) - \sigma_{i k}^{\prime} \frac{\partial v_{i}}{\partial x_{k}} + \operatorname{div} \pmb {q} - \mu \operatorname{div} \pmb {i}.} \end{array}}\tag{58.4}\label{eq:58.4}\end{equation*}\vspace{-3pt}
 我们在这里把 \(-\kappa \nabla T\) 改写为某个热流 \(q\), 它既可以依赖于温度梯度, 也可以依赖于浓度梯度 (见下一节). 我们把等式右边最后两项之和写为
 \begin{equation*}\archiveformula{\operatorname{div} \boldsymbol{q} - \mu \operatorname{div} \boldsymbol{i} = \operatorname{div} (\boldsymbol{q} - \mu \boldsymbol{i}) + \boldsymbol{i} \cdot \nabla \mu .}\end{equation*}
 
 根据 q 的定义, \eqref{eq:58.4} 中散度算子下的表达式
 \begin{equation*}\archiveformula{\rho \pmb {v} \left(\frac{v^{2}}{2} + w\right) - \pmb {v} \cdot \pmb {\sigma}^{\prime} + \pmb {q}}\end{equation*}
 \archivenote{式中 \(n_1, n_2\) 是单位质量混合流体中两种组元的粒子数，而 \(\mu_1, \mu_2\) 是这些组元的化学势。粒子数 \(n_1\) 和 \(n_2\) 满足关系式 \(n_1m_1 + n_2m_2 = 1\) ，式中 \(m_1, m_2\) 是这两种粒子的质量。如果引入浓度 \(c = n_1m_1\) 作为变量，我们就得到}
-
 \archivenote{\(\mathrm{d}\varepsilon = T\mathrm{d}s - p\mathrm{d}V + \mu_1\mathrm{d}n_1 + \mu_2\mathrm{d}n_2,\)}
-
 \archivenote{\(\mathrm{d}\varepsilon = T\mathrm{d}s - p\mathrm{d}V + \left(\frac{\mu_1}{m_1} -\frac{\mu_2}{m_2}\right)\mathrm{d}c,\)}
-
 \archivenote{与正文中的关系式进行比较, 我们看到, 所用化学势 \(\mu\) 与通常的化学势 \(\mu_{1}, \mu_{2}\) 之间的关系为}
-
 \archivenote{\(\mu = \frac{\mu_1}{m_1} - \frac{\mu_2}{m_2}\).}
-
 % Source PDF p. 271
 是流体中的总能流. 第一项是与流体的整体运动有关的可逆能流, 而后两项之和 \(-\pmb{v} \cdot \pmb{\sigma}' + \pmb{q}\) 是不可逆能流. 当不存在宏观运动时, 与黏性项有关的能流 \(\pmb{v} \cdot \pmb{\sigma}'\) 消失, 于是热流就是 \(\pmb{q}\).
 
 能量守恒定律方程为
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} \left(\frac{\rho v^{2}}{2} + \rho \varepsilon\right) = - \operatorname{div} \left[ \rho \pmb {v} \left(\frac{v^{2}}{2} + w\right) - \pmb {v} \cdot \pmb {\sigma}^{\prime} + \pmb {q} \right].}\tag{58.5}\label{eq:58.5}\end{equation*}
-
 从 \eqref{eq:58.4} 减去这个方程, 即得所求的方程
 \begin{equation*}\archiveformula{\rho T \left(\frac{\partial s}{\partial t} + \boldsymbol{v} \cdot \nabla s\right) = \sigma_{i k}^{\prime} \frac{\partial v_{i}}{\partial x_{k}} - \operatorname{div} (\boldsymbol{q} - \mu \boldsymbol{i}) - \boldsymbol{i} \cdot \nabla \mu ,}\tag{58.6}\label{eq:58.6}\end{equation*}
-
 它是前述方程 \eqref{eq:49.4} 的推广.
 
 于是, 对于混合流体, 我们得到了封闭的流体动力学方程组. 此方程组的方程数目比纯流体情形多一个, 因为增加了一个未知函数——浓度. 这些方程是: 连续性方程 \eqref{eq:58.1}, 纳维-斯托克斯方程, 混合流体一种组元的连续性方程 \eqref{eq:58.2}, 以及确定熵变化的方程 \eqref{eq:58.6}. 但是应当注意, 方程 \eqref{eq:58.2} 和 \eqref{eq:58.6} 在本质上暂时只确定了相应流体动力学方程的形式, 因为其中含有未定的量: 物质流 \(i\) 和热流 \(q\). 只有用浓度梯度和温度梯度表示出 \(i\) 和 \(q\), 这些方程才是确定的, 相应表达式将在 \hyperref[sec:59]{\S~59} 中获得.
 
 关于流体总熵变化率的计算完全类似于 \hyperref[sec:49]{\S~49} 中的计算 (用 \eqref{eq:58.6} 代替 \eqref{eq:49.4}), 结果是
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} \int \rho s \mathrm{d} V = - \int \frac{(\boldsymbol{q} - \mu \boldsymbol{i}) \cdot \nabla T}{T^{2}} \mathrm{d} V - \int \frac{\boldsymbol{i} \cdot \nabla \mu}{T} \mathrm{d} V + \dots}\tag{58.7}\label{eq:58.7}\end{equation*}
-
 (为简洁起见, 我们没有写出黏性项).

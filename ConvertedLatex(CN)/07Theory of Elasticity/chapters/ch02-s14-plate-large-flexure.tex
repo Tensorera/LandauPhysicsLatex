@@ -12,14 +12,12 @@
 
 首先要推导的是：当同时受到弯曲和在自身平面内的拉伸作用时，确定拉伸板（作为曲面考虑）的应变张量表达式.设 \(\pmb{u}\) 是纯拉伸时的二维位移矢量（分量为 \(u_{x}, u_{y}\) ），和从前一样， \(\zeta\) 表示弯曲时的横向位移.于是，未形变时板的长度元
 \begin{equation*}\archiveformula{\mathrm{d} l = \sqrt{\mathrm{d} x^{2} + \mathrm{d} y^{2}}}\end{equation*}
-
 形变后变为新长度元 \(\mathrm{d}l'\) ，它的平方为
 \begin{equation*}\archiveformula{\mathrm{d} l^{\prime 2} = \left(\mathrm{d} x + \mathrm{d} u_{x}\right)^{2} + \left(\mathrm{d} y + \mathrm{d} u_{y}\right)^{2} + \mathrm{d} \zeta^{2}.}\end{equation*}
 这里，记 \(\mathrm{du}_x = \frac{\partial u_x}{\partial x}\mathrm{d}x + \frac{\partial u_x}{\partial y}\mathrm{d}y\) ，对于 \(\mathrm{du}_y\) 和 \(\mathrm{d}\zeta\) 采用类似的记法，我们得到含更高阶项的 \(\mathrm{dl}^{\prime 2}\) ：
 \begin{equation*}\archiveformula{\mathrm{d} l^{\prime 2} = \mathrm{d} l^{2} + 2 u_{\alpha \beta} \mathrm{d} x_{\alpha} \mathrm{d} x_{\beta}.}\end{equation*}
 式中的二维应变张量定义为
 \begin{equation*}\archiveformula{u_{\alpha \beta} = \frac{1}{2} \left(\frac{\partial u_{\alpha}}{\partial x_{\beta}} + \frac{\partial u_{\beta}}{\partial x_{\alpha}}\right) + \frac{1}{2} \frac{\partial \zeta}{\partial x_{\alpha}} \frac{\partial \zeta}{\partial x_{\beta}}}\tag{14.1}\label{eq:14.1}\end{equation*}
-
 (本节和下节我们都将用希腊字母表示指标,它总共只取 x 和 y 两个值;两个重复指标照例表示求和).这里忽略了 \(u_{\alpha}\) 导数的平方项.当然,关于 \(\zeta\) 的导数不能作同样的忽略,因为它们一般没有一次项.
 
 由公式\eqref{eq:13.2}可确定与板拉伸有关的应力张量 \(\sigma_{\alpha\beta}\). 式中的 \(u_{\alpha\beta}\) 必须用由公式\eqref{eq:14.1}给出的总应变张量代替. 纯弯曲能由公式\eqref{eq:11.6}确定, 可以写为
@@ -29,17 +27,14 @@
 % Source PDF p. 72
 式中
 \begin{equation*}\archiveformula{\Psi_{2} = h \frac{u_{\alpha \beta} \sigma_{\alpha \beta}}{2}.}\tag{14.2}\label{eq:14.2}\end{equation*}
-
 这样一来，板在大挠度弯曲时的总自由能为
 \begin{equation*}\archiveformula{F_{\mathrm{pl}} = \int \left[ \Psi_{1} (\zeta) + \Psi_{2} (u_{\alpha \beta}) \right] \mathrm{d} f.}\tag{14.3}\label{eq:14.3}\end{equation*}
-
 在推导平衡方程之前,我们先估计一下这两部分能量. \(\zeta\) 的一阶导数是 \(\zeta / l\) 的数量级,其中 \(l\) 为板的尺寸;而二阶导数是 \(\zeta / l^2\) 的数量级.因此,由式\eqref{eq:11.6}可见, \(\Psi_1 \sim Eh^3 \zeta^2 / l^4\).张量 \(u_{\alpha \beta}\) 的数量级是 \(\zeta^2 / l^2\),因此 \(\Psi_2 \sim Eh \zeta^4 / l^4\).比较这两个表达式显见,在板弯曲的近似理论中,只有在 \(\zeta^2 << h^2\) 的条件下,忽略 \(\Psi_2\) 项才是合理的.
 
 能量取极小值的条件是： \(\delta F + \delta U = 0\) ，其中， \(U\) 是外力场的势能。我们将认为，与弯曲力的作用相比较，拉伸外力（如果存在的话）的作用可以忽略（只要拉伸力不是太大总可以作这样的忽略，因为薄板承受弯曲比承受拉伸容易得多）。因此，对于 \(\delta U\) 我们有 \hyperref[sec:12]{\S~12} 中的表达式：
 \begin{equation*}\archiveformula{\delta U = - \int P \delta \zeta \mathrm{d} f,}\end{equation*}
 式中 \(P\) 是单位面积板面所受外力. 积分 \(\int \Psi_{1} \mathrm{d}f\) 的变分已经在 \hyperref[sec:12]{\S~12} 中算过, 为
 \begin{equation*}\archiveformula{\delta \int \Psi_{1} \mathrm{d} f = D \int \Delta^{2} \zeta \delta \zeta \mathrm{d} f.}\end{equation*}
-
 我们没有写出公式\eqref{eq:12.3}中所含的闭合周线积分,因为它所确定的不是平衡方程本身而只是方程的边界条件,但边界条件此时还不是我们所关心的问题.
 
 最后,我们来计算积分 \(\int \Psi_2\mathrm{d}f\) 的变分.这里既要对位移矢量 \(\pmb{u}\) 的分量作变分,也要对 \(\zeta\) 作变分.我们有
@@ -49,7 +44,6 @@
 \begin{equation*}\archiveformula{\delta \int \Psi_{2} \mathrm{d} f = h \int \sigma_{\alpha \beta} \delta u_{\alpha \beta} \mathrm{d} f = \frac{h}{2} \int \sigma_{\alpha \beta} \left\{\frac{\partial \delta u_{\alpha}}{\partial x_{\beta}} + \frac{\partial \delta u_{\beta}}{\partial x_{\alpha}} + \frac{\partial \zeta}{\partial x_{\alpha}} \frac{\partial \delta \zeta}{\partial x_{\beta}} + \frac{\partial \delta \zeta}{\partial x_{\alpha}} \frac{\partial \zeta}{\partial x_{\beta}} \right\} \mathrm{d} f,}\end{equation*}
 或者，由于 \(\sigma_{\alpha \beta}\) 的对称性，
 \begin{equation*}\archiveformula{\delta \int \Psi_{2} \mathrm{d} f = h \int \sigma_{\alpha \beta} \left\{\frac{\partial \delta u_{\alpha}}{\partial x_{\beta}} + \frac{\partial \delta \zeta}{\partial x_{\beta}} \frac{\partial \zeta}{\partial x_{\alpha}} \right\} \mathrm{d} f.}\end{equation*}
-
 利用分部积分,我们得到
 % Source PDF p. 73
 \begin{equation*}\archiveformula{\delta \int \Psi_{2} \mathrm{d} f = - h \int \left[ \frac{\partial \sigma_{\alpha \beta}}{\partial x_{\beta}} \delta u_{\alpha} + \frac{\partial}{\partial x_{\beta}} \left(\sigma_{\alpha \beta} \frac{\partial \zeta}{\partial x_{\alpha}}\right) \delta \zeta \right] \mathrm{d} f.}\end{equation*}
@@ -63,27 +57,21 @@
 
 这组方程包含三个未知函数：位移矢量 \(\pmb{u}\) 的两个分量 \(u_{x}, u_{y}\) 和横向位移 \(\zeta\) 。方程组的解同时给出弯曲板的形状（即函数 \(\zeta(x, y)\) ）和由弯曲引起的伸长。借助于引入以关系式\eqref{eq:13.7}与 \(\sigma_{\alpha \beta}\) 联系的函数 \(\chi\) ，方程\eqref{eq:14.4}和\eqref{eq:14.5}可得到某些简化。将式\eqref{eq:13.7}代入方程\eqref{eq:14.4}后，式\eqref{eq:14.4}变为如下形式：
 \begin{equation*}\archiveformula{D \Delta^{2} \zeta - h \left(\frac{\partial^{2} \chi}{\partial y^{2}} \frac{\partial^{2} \zeta}{\partial x^{2}} + \frac{\partial^{2} \chi}{\partial x^{2}} \frac{\partial^{2} \zeta}{\partial y^{2}} - 2 \frac{\partial^{2} \chi}{\partial x \partial y} \frac{\partial^{2} \zeta}{\partial x \partial y}\right) = P.}\tag{14.6}\label{eq:14.6}\end{equation*}
-
 方程\eqref{eq:14.5}自然满足表达式\eqref{eq:13.7}. 因此必须再引进一个方程, 这个方程可由关系式\eqref{eq:13.7}和\eqref{eq:13.2}消去 \(u_{\alpha}\) 得到.
 
 为此,我们按以下步骤进行.首先通过 \(\sigma_{\alpha\beta}\) 表示 \(u_{\alpha\beta}\) ，由式\eqref{eq:13.2}我们得到
 \begin{equation*}\archiveformula{u_{x x} = \frac{1}{E} \left(\sigma_{x x} - \sigma \sigma_{y y}\right), \quad u_{y y} = \frac{1}{E} \left(\sigma_{y y} - \sigma \sigma_{x x}\right), \quad u_{x y} = \frac{1 + \sigma}{E} \sigma_{x y}.}\end{equation*}
-
 将 \(u_{\alpha \beta}\) 用表达式\eqref{eq:14.1}代入，而 \(\sigma_{\alpha \beta}\) 用表达式\eqref{eq:13.7}代入，即得到以下的等式：
 \begin{equation*}\archiveformula{\frac{\partial u_{x}}{\partial x} + \frac{1}{2} \left(\frac{\partial \zeta}{\partial x}\right)^{2} = \frac{1}{E} \left(\frac{\partial^{2} \chi}{\partial y^{2}} - \sigma \frac{\partial^{2} \chi}{\partial x^{2}}\right),}\end{equation*}
 \begin{equation*}\archiveformula{\frac{\partial u_{y}}{\partial y} + \frac{1}{2} \left(\frac{\partial \zeta}{\partial y}\right)^{2} = \frac{1}{E} \left(\frac{\partial^{2} \chi}{\partial x^{2}} - \sigma \frac{\partial^{2} \chi}{\partial y^{2}}\right),}\end{equation*}
 \begin{equation*}\archiveformula{\frac{\partial u_{x}}{\partial x} + \frac{\partial u_{y}}{\partial y} + \frac{\partial \zeta}{\partial x} \frac{\partial \zeta}{\partial y} = - \frac{2 (1 + \sigma)}{E} \frac{\partial^{2} \chi}{\partial x \partial y}.}\end{equation*}
-
 对第一个等式作用算子 \(\partial^2 / \partial y^2\) ，对第二个等式作用 \(\partial^2 / \partial x^2\) ，对第三个等式作用 \(\partial^2 / \partial x \partial y\) ，然后将第一与第二两个等式相加，并减去第三个等式。这样，含有 \(u_x\) 和 \(u_y\) 的项彼此相消，我们就得到如下的方程：
 \begin{equation*}\archiveformula{\Delta^{2} \chi + E \left\{\frac{\partial^{2} \zeta}{\partial x^{2}} \frac{\partial^{2} \zeta}{\partial y^{2}} - \left(\frac{\partial^{2} \zeta}{\partial x \partial y}\right)^{2} \right\} = 0.}\tag{14.7}\label{eq:14.7}\end{equation*}
-
 方程\eqref{eq:14.6}和\eqref{eq:14.7}是关于大挠度弯曲薄板的完备方程组(佛泊尔(A.
-
 % Source PDF p. 74
 Föppl), 1907). 这组方程极其复杂, 即使在最简单的情形下也无法精确求解. 我们注意到这组方程是非线性的.
 
 这里我们简略地提一下薄板形变的一种特殊情形,即所谓的膜的问题.所谓膜,指的是那些遭受在其边缘上外加强拉伸力拉伸的薄板.在这种情形下,可以忽略由于板弯曲产生的附加纵向应力.因此可以认为应力张量 \(\sigma_{\alpha\beta}\) 的分量就等于不变的外加拉伸应力.此时将方程\eqref{eq:14.4}中的第一项与第二项比较,前者可以忽略,于是我们得到平衡方程
 \begin{equation*}\archiveformula{h \sigma_{\alpha \beta} \frac{\partial^{2} \zeta}{\partial x_{\alpha} \partial x_{\beta}} + P = 0.}\tag{14.8}\label{eq:14.8}\end{equation*}
-
 边界条件为：在薄膜的边缘周线上， \(\zeta = 0\) 。以上方程是线性方程。特别简单的情形是各向均匀拉伸。这时各个方向上的膜应力都是相同的。设 \(T\) 是施加于板边缘单位长度上的拉力的绝对值。于是， \(h\sigma_{\alpha \beta} = T\delta_{\alpha \beta}\) ，我们得到如下形式的平衡方程：
 \begin{equation*}\archiveformula{T \Delta \zeta + P = 0.}\tag{14.9}\label{eq:14.9}\end{equation*}

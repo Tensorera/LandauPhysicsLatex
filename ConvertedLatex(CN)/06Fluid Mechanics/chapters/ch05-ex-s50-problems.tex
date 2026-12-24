@@ -3,32 +3,26 @@
 % Source PDF p. 234
 1. 设两个平行平面之间的物质层内分布着体积强度为 \eqref{eq:50.11} 的热源, 且这两个平面上的温度保持不变. 求可能出现定常温度分布的条件 (Д. А. 弗兰克-卡梅涅茨基, 1939)\footnote{对相关问题的详细讨论，见：Франк-Каменецкий Д. А. Диффузия и теплопередача в химической кинетике. Москва: Hayka, 1967 (Frank-Kamenetskii D. A. Diffusion and Heat Transfer in Chemical Kinetics. New York: Plenum, 1969).}.
 
-\noindent \textbf{解：}在所给情况下，定常的热传导方程为
+\textbf{解：}在所给情况下，定常的热传导方程为
 \begin{equation*}\archiveformula{\varkappa \frac{\mathrm{d}^{2} T}{\mathrm{d} x^{2}} = - Q_{0} \mathrm{e}^{\alpha (T - T_{0})},}\end{equation*}
-
 边界条件为: 在 \(x = 0\) 处和 \(x = 2l\) 处 \(T = T_0\) (2l 是物质层的厚度). 引入无量纲变量
 \begin{equation*}\archiveformula{\tau = \alpha (T - T_{0}), \quad \xi = \frac{x}{l},}\end{equation*}
 则
 \begin{equation*}\archiveformula{\tau^{\prime \prime} + \lambda e^{\tau} = 0, \quad \lambda = \frac{Q_{0} \alpha l^{2}}{\varkappa}.}\end{equation*}
-
 积分一次 (先乘以 \(2\tau'\) ), 从这个方程求出
 \begin{equation*}\archiveformula{\tau^{\prime 2} = 2 \lambda (\mathrm{e}^{\tau_{0}} - \mathrm{e}^{\tau}),}\end{equation*}
 其中 \(\tau_0\) 为常数. 它显然是 \(\tau\) 的最大值, 并且根据问题的对称性, 应当在物质层正中央即 \(\xi = 1\) 处达到这个值. 所以, 利用在 \(\xi = 0\) 处 \(\tau = 0\) 的条件再积分一次, 这就给出
 \begin{equation*}\archiveformula{\frac{1}{\sqrt{2 \lambda}} \int_{0}^{\tau_{0}} \frac{\mathrm{d} \tau}{\sqrt{\left(\mathrm{e}^{\tau_{0}} - \mathrm{e}^{\tau}\right)}} = \int_{0}^{1} \mathrm{d} \xi = 1.}\end{equation*}
-
 计算积分, 我们得到
 \begin{equation*}\archiveformula{\mathrm{e}^{- \tau_{0} / 2} \operatorname{arcosh} \mathrm{e}^{\tau_{0} / 2} = \sqrt{\frac{\lambda}{2}}.}\tag{1}\end{equation*}
-
 % Source PDF p. 235
-由这个方程确定的函数 \(\lambda (\tau_0)\) 在 \(\tau_0\) 等于确定值 \(\tau_{0\mathrm{cr}}\) 时具有最大值 \(\lambda = \lambda_{\mathrm{cr}}\) 如果 \(\lambda >\lambda_{\mathrm{cr}}\) 则不存在满足边界条件的解①.相关数值为： \(\lambda_{\mathrm{cr}} = 0.88,\tau_{0\mathrm{cr}} = 1.2^{②}\)
+由这个方程确定的函数 \(\lambda (\tau_0)\) 在 \(\tau_0\) 等于确定值 \(\tau_{0\mathrm{cr}}\) 时具有最大值 \(\lambda = \lambda_{\mathrm{cr}}\) 如果 \(\lambda >\lambda_{\mathrm{cr}}\) 则不存在满足边界条件的解\footnote{当 \(\lambda < \lambda_{\mathrm{cr}}\) 时, 在方程 (1) 的两个根中, 只有较小的根对应于稳定的温度分布.}.相关数值为： \(\lambda_{\mathrm{cr}} = 0.88,\tau_{0\mathrm{cr}} = 1.2^{②}\)
 
 2. 设静止流体中维持着恒定的温度梯度. 现在向流体中浸入一个球体, 求流体和球体中由此形成的定常温度分布.
 
-\noindent \textbf{解:} 整个空间中的温度分布可由方程 \(\Delta T = 0\) 确定, 在 r = R 处的边界条件为
+\textbf{解:} 整个空间中的温度分布可由方程 \(\Delta T = 0\) 确定, 在 r = R 处的边界条件为
 \begin{equation*}\archiveformula{T_{1} = T_{2}, \quad \varkappa_{1} \frac{\partial T_{1}}{\partial r} = \varkappa_{2} \frac{\partial T_{2}}{\partial r},}\end{equation*}
-
 (R 是球体的半径, 下标 1 和 2 分别指球体和流体), 无穷远条件为 \(\nabla T = A\) ( \(A\) 是给定的温度梯度). 根据问题条件的对称性, \(A\) 是必须用来确定所需解的唯一矢量. 拉普拉斯方程的这样的解为 \(\operatorname{const} A \cdot r\) 和 \(\operatorname{const} A \cdot \nabla(1/r)\). 此外, 注意到解在球心处应当有限, 我们寻求以下形式的温度 \(T_1\) 和 \(T_2\):
 \begin{equation*}\archiveformula{T_{1} = c_{1} \boldsymbol{A} \cdot \boldsymbol{r}, \quad T_{2} = c_{2} \boldsymbol{A} \cdot \frac{\boldsymbol{r}}{r^{3}} + \boldsymbol{A} \cdot \boldsymbol{r};}\end{equation*}
-
 常数 \(c_{1}\) 和 \(c_{2}\) 可由 \(r = R\) 处的条件确定, 结果是
 \begin{equation*}\archiveformula{T_{1} = \frac{3 \varkappa_{2}}{\varkappa_{1} + 2 \varkappa_{2}} \boldsymbol{A} \cdot \boldsymbol{r}, \quad T_{2} = \left[ 1 + \frac{\varkappa_{2} - \varkappa_{1}}{\varkappa_{1} + 2 \varkappa_{2}} \left(\frac{R}{r}\right)^{3} \right] \boldsymbol{A} \cdot \boldsymbol{r}.}\end{equation*}

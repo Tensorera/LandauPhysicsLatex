@@ -3,65 +3,58 @@
 % Source PDF p. 150
 \noindent \textbf{PROBLEM 1.} Determine the correction \(\psi_{n}^{(2)}\) in the second approximation to the eigenfunctions.
 
-\noindent \textbf{SOLUTION.} The coefficients \(c_k^{(1)}\) ( \(k \neq n\) ) are calculated from equations \eqref{eq:38.4} with \(k \neq n\), written out up to terms of the second order, and the coefficient \(c_n^{(2)}\) is chosen so that the function \(\psi_n = \psi_n^{(0)} + \psi_n^{(1)} + \psi_n^{(2)}\) is normalized up to terms of the second order. As a result we find
-\begin{equation*}\archiveformula{\psi_{n}^{(2)} = \sum_{m}^{\prime} \sum_{k}^{\prime} \frac{V_{m k} V_{k n}}{\hbar^{2} \omega_{n k} \omega_{n m}} \psi_{n}^{(0)} - \sum_{m}^{\prime} \frac{V_{n n} V_{m n}}{\hbar^{2} \omega_{n m} {}^{2}} \psi_{n}^{(0)} - \frac{1}{2} \psi_{n}^{(0)} \sum_{m}^{\prime} \frac{| V_{m n} |^{2}}{\hbar^{2} \omega_{n m} {}^{2}},}\end{equation*}
-where we have introduced the frequencies
-\begin{equation*}\archiveformula{\omega_{n m} = (E_{n}^{(0)} - E_{m}^{(0)}) \hbar}\end{equation*}
+\noindent \textbf{SOLUTION.} The coefficients \(c_k^{(2)}\) ( \(k \neq n\) ) are calculated from equations \eqref{eq:38.4} with \(k \neq n\), written out up to terms of the second order, and the coefficient \(c_n^{(2)}\) is chosen so that the function \(\psi_n = \psi_n^{(0)} + \psi_n^{(1)} + \psi_n^{(2)}\) is normalized up to terms of the second order. As a result we find
+\begin{equation*}\archiveformula{\begin{aligned}\psi_n^{(2)}&=\sum_{m,k}^\prime\frac{V_{mk}V_{kn}}{\hbar^2\omega_{nk}\omega_{nm}}\psi_m^{(0)}-\sum_m^\prime\frac{V_{nn}V_{mn}}{\hbar^2\omega_{nm}^2}\psi_m^{(0)}\\&\quad-\frac12\psi_n^{(0)}\sum_m^\prime\frac{|V_{mn}|^2}{\hbar^2\omega_{nm}^2}.\end{aligned}}\end{equation*}
+where the primes omit \(m=n\) or \(k=n\), and the frequencies are
+\begin{equation*}\archiveformula{\omega_{nm}=(E_n^{(0)}-E_m^{(0)})/\hbar.}\end{equation*}
 
 \noindent \textbf{PROBLEM 2.} Determine the correction in the third approximation to the eigenvalues of the energy
 
 \noindent \textbf{SOLUTION.} Writing out the terms of the third order of smallness in equation \eqref{eq:38.4} with \(k = n\), we obtain
-\begin{equation*}\archiveformula{E_{n}^{(2)} = \sum_{k}^{\prime} \sum_{m}^{\prime} \frac{V_{n m} V_{m k} V_{k n}}{\hbar^{2} \omega_{m n} \omega_{k n}} - V_{n n} \sum_{m}^{\prime} \frac{| V_{n m} |^{2}}{\hbar^{2} \omega_{m n} {}^{2}}.}\end{equation*}
+\begin{equation*}\archiveformula{E_n^{(3)} = \sum_{k}^{\prime} \sum_{m}^{\prime} \frac{V_{n m} V_{m k} V_{k n}}{\hbar^{2} \omega_{m n} \omega_{k n}} - V_{n n} \sum_{m}^{\prime} \frac{| V_{n m} |^{2}}{\hbar^{2} \omega_{m n} {}^{2}}.}\end{equation*}
 
 \noindent \textbf{PROBLEM 3.} Determine the energy levels of an anharmonic linear oscillator whose Hamiltonian is
 \begin{equation*}\archiveformula{\hat{H} = \frac{1}{2} \hat{p}^{2} / m + \frac{1}{2} m x^{2} \omega^{2} + \alpha x^{3} + \beta x^{4}.}\end{equation*}
 
 \noindent \textbf{SOLUTION.} The matrix elements of \(x^{3}\) and \(x^{4}\) can be obtained directly according to the rule of matrix multiplication, using the expression \eqref{eq:23.4} for the matrix elements of x. We find for the matrix elements of \(x^{3}\) that are not zero
-\begin{equation*}\archiveformula{\begin{array}{r l} & {(x^{3})_{n - 3, n} = (x^{3})_{n, n - 3} = (\hbar / m \omega)^{3 / 2} \sqrt{[ \frac{1}{2} n (n - 1) (n - 2) ]},} \\ & {(x^{3})_{n - 1, n} = (x^{3})_{n, n - 1} = (\hbar / m \omega)^{3 / 2} \sqrt{(9 n^{3} / 8)}.} \end{array}}\end{equation*}
-
-The diagonal elements in this matrix vanish, so that the correction in the first approximation due to the term \(\alpha x^4\) in the Hamiltonian (regarded as a perturbation of the harmonic oscillator) is zero. The correction in the second approximation due to this term is of the same order as that in the first approximation due to the term \(\beta x^4\). The diagonal matrix elements of \(x^4\) are
-\begin{equation*}\archiveformula{(x^{4})_{n, n} = (\hbar^{\prime} m \omega)^{2}. \frac{1}{4} (2 n^{2} + 2 n + 1).}\end{equation*}
-
+\begin{equation*}\archiveformula{\begin{array}{r l} & {(x^{3})_{n - 3, n} = (x^{3})_{n, n - 3} = (\hbar / m \omega)^{3 / 2} \sqrt{n(n-1)(n-2)/8},} \\ & {(x^{3})_{n - 1, n} = (x^{3})_{n, n - 1} = (\hbar / m \omega)^{3 / 2} \sqrt{(9 n^{3} / 8)}.} \end{array}}\end{equation*}
+The diagonal elements in this matrix vanish, so that the correction in the first approximation due to the term \(\alpha x^3\) in the Hamiltonian (regarded as a perturbation of the harmonic oscillator) is zero. We retain the leading correction from each anharmonic term, of order \(\alpha^2\) from the cubic term and of order \(\beta\) from the quartic term. The diagonal matrix elements of \(x^4\) are
+\begin{equation*}\archiveformula{(x^{4})_{n, n} = (\hbar/(m\omega))^2\,\frac34 (2 n^{2} + 2 n + 1).}\end{equation*}
 Using the general formulae \eqref{eq:38.6} and \eqref{eq:38.10}, we find the following approximate expression for the energy levels of the anharmonic oscillator:
-\begin{equation*}\archiveformula{E_{n} = \hbar \omega (n + \frac{1}{2}) - \frac{15}{4} \frac{\alpha^{2}}{\hbar \omega} \left(\frac{\hbar}{m \omega}\right)^{2} \left(n^{2} + n + \frac{11}{30}\right) + \frac{3}{2} \beta \left(\frac{\hbar}{m \omega}\right)^{2} (n^{2} + n + \frac{1}{2}).}\end{equation*}
+\begin{equation*}\archiveformula{E_{n} = \hbar \omega (n + \frac{1}{2}) - \frac{15}{4} \frac{\alpha^2}{\hbar\omega}\left(\frac{\hbar}{m\omega}\right)^3 \left(n^{2} + n + \frac{11}{30}\right) + \frac{3}{2} \beta \left(\frac{\hbar}{m \omega}\right)^{2} (n^{2} + n + \frac{1}{2}).}\end{equation*}
 
 % Source PDF p. 151
 \noindent \textbf{PROBLEM 4.} A spherical potential well with infinitely high walls is subjected to a small deformation (without change of volume) which gives it the form of a slightly prolate or oblate spheroid with semi-axes \(a = b\) and \(c\). Find the splitting of the energy levels of a particle in the deformed well (A. B. Migdal 1959).
 
 \noindent \textbf{SOLUTION.} The equation of the well boundary is
 \begin{equation*}\archiveformula{\frac{x^{2} + y^{2}}{a^{2}} + \frac{z^{2}}{c^{2}} = 1,}\end{equation*}
-and by the change of variables \(x \to ax / R\), \(y \to ay / R\), \(z \to cz / R\) it is converted into \(x^2 + y^2 + z^2 = R^1\), the equation of a sphere with radius \(R\). The same change of variables converts the Hamiltonian of the particle, \(\hat{H} = \hat{\mathbf{p}}^2 / 2M = -h^2\triangle / 2M\) (where \(M\) is the mass of the particle and the energy is measured from the bottom of the well) into \(\hat{H} = \hat{H}_0 + \hat{V}\), where
-\begin{equation*}\archiveformula{\hat{H}_{0} = - h^{2} \triangle / 2 M,}\end{equation*}
+and by the change of variables \(x \to ax / R\), \(y \to ay / R\), \(z \to cz / R\) it is converted into \(x^2+y^2+z^2=R^2\), the equation of a sphere with radius \(R\). The scaled ball gives a fixed Dirichlet domain. The same change of variables converts the Hamiltonian of the particle, \(\hat{H} = \hat{\mathbf{p}}^2 / 2M = -\hbar^2\triangle/(2M)\) (where \(M\) is the mass of the particle and the energy is measured from the bottom of the well) into \(\hat{H} = \hat{H}_0 + \hat{V}\), where
+\begin{equation*}\archiveformula{\hat{H}_{0} = -\hbar^2\triangle/(2M),}\end{equation*}
 \begin{equation*}\archiveformula{\hat{V} = - \frac{\hbar^{2}}{2 M} \left[ \left(\frac{R^{2}}{a^{2}} - 1\right) \left(\frac{\partial^{2}}{\partial x^{2}} + \frac{\partial^{2}}{\partial y^{2}}\right) + \left(\frac{R^{2}}{c^{2}} - 1\right) \frac{\partial^{2}}{\partial z^{2}} \right].}\end{equation*}
-
 Thus the problem of motion in an ellipsoidal well reduces to that of motion in a spherical well. If the ellipsoid is almost a sphere of radius \(R = (a^2 c)^{1/3}\), \(\hat{V}\) may be regarded as a small perturbation. If the ellipsoidality \(\beta (|\beta| \ll 1)\) is defined by
 \begin{equation*}\archiveformula{a \approx R (1 - \frac{1}{3} \beta), \quad c \approx R (1 + \frac{2}{3} \beta),}\end{equation*}
 the perturbation operator may be written
 \begin{equation*}\archiveformula{\hat{V} = (\beta / 3 M) (\hat{\mathbf{p}}^{2} - 3 \hat{p}_{z}^{2}).}\end{equation*}
 
-In the first order of perturbation theory, the change in the energy levels of the particle from their values in the spherical well is
+Within the degenerate multiplet axial symmetry makes \(\hat V\) diagonal in \(m\). To first order, the change in the energy levels of the particle from their values in the spherical well is
 \begin{equation*}\archiveformula{\begin{array}{r l} \Delta E_{n l m} = & E_{n l m} - E_{n l}^{(0)} \\ = & \langle n l m | V | n l m \rangle , \end{array}}\end{equation*}
-where \(l\) and \(m\) are the angular momentum of the particle and its component along the axis of the spheroid; \(n\) numbers the levels in the spherical well for a given \(l\), which are independent of \(m\). Since \(\mathbf{p}^{1}-3p_{t}^{2}\) is the \(zz\) -component of an irreducible tensor, \(\delta_{isp}^{2}-3pip_{k}\), with zero trace, we find from \eqref{eq:107.2} and \eqref{eq:107.6} that the matrix element \(\langle nlm|V|nlm\rangle\) is proportional to
+where \(l\) and \(m\) are the angular momentum of the particle and its component along the axis of the spheroid; \(n\) numbers the levels in the spherical well for a given \(l\), which are independent of \(m\). Since \(\hat{\mathbf p}^{,2}-3\hat p_z^2\) is the \(zz\) -component of an irreducible tensor, \(\delta_{ik}\hat{\mathbf p}^{,2}-3\hat p_i\hat p_k\), with zero trace, we find from \eqref{eq:107.2} and \eqref{eq:107.6} that the matrix element \(\langle nlm|V|nlm\rangle\) is proportional to
 \begin{equation*}\archiveformula{(- 1)^{m} \biggl( \begin{array}{c c c} l & 2 & l \\ - m & 0 & m \end{array} \biggr),}\end{equation*}
 and therefore
 \begin{equation*}\archiveformula{\langle n l m | V | n l m \rangle = \left(1 - \frac{3 m^{2}}{l (l + 1)}\right) \langle n l 0 | V | n l 0 \rangle .}\end{equation*}
-
-A table of 3j-symbols is given in \hyperref[sec:106]{\S~106}. Next,
-\begin{equation*}\archiveformula{\begin{array}{r l} \langle n l 0 | V | n l 0 \rangle & = \frac{1}{2} \beta E_{n l}^{(0)} + \beta \frac{\hbar^{2}}{M} \langle n l 0 \frac{\partial^{2}}{\partial z^{2}} n l 0 \rangle \\ & = \frac{1}{2} \beta E_{n l}^{(0)} - \beta \frac{\hbar^{2}}{M} \int_{- \infty}^{+ \infty} \frac{\partial \psi_{n 0} r^{2}}{\partial z} r^{2} d r d o, \end{array}}\end{equation*}
+This ratio applies for \(l>0\). At \(l=0\) a rank-two traceless tensor has zero diagonal matrix element. A table of \(3j\)-symbols is given in \hyperref[sec:106]{\S~106}. For \(l>0\), the next step is
+\begin{equation*}\archiveformula{\begin{aligned}\langle nl0|\hat V|nl0\rangle&=\tfrac23\beta E_{nl}^{(0)}+\frac{\beta\hbar^2}{M}\langle nl0|\partial_z^2|nl0\rangle\\&=\tfrac23\beta E_{nl}^{(0)}-\frac{\beta\hbar^2}{M}\int_{r<R}|\partial_z\psi_{nl0}|^2\,dV.\end{aligned}}\end{equation*}
 in the first term we have used Schrödinger's equation \(\hat{H}_0\psi_{nlm} = E_{nl}^{(0)}\psi_{nlm}\) for a spherical well,
 % Source PDF p. 152
-and in the second term integrated by parts. With \(Y_{l0}\) in the form \eqref{eq:28.11}, we find the derivative of \(\psi_{nlc} = R_{nl}(r)Y_{lo}(\theta,\phi)\) to be
-\begin{equation*}\archiveformula{\begin{array}{r l} \frac{\hat{c}}{\hat{c} z} \psi_{n l 0} & = \left(\cos \theta \frac{\hat{c}}{\hat{c} r} - \frac{\sin \theta}{r} \frac{\hat{c}}{\hat{c} \theta}\right) \psi_{n l 0} \\ & = - \frac{i (l + 1)}{[ 4 (l + 1)^{2} - 1 ]^{1 / 2}} \left(R_{n l}^{\prime} - \frac{l}{r} R_{n l}\right) Y_{l - 1, 0} + \\ & + \frac{i l}{[ 4 l^{2} - 1 ]^{1 / 2}} \left(R_{n l}^{\prime} + \frac{l + 1}{r} R_{n l}\right) Y_{l - 1, 0}. \end{array}}\end{equation*}
-
+and in the second term integrated by parts. With \(Y_{l0}\) in the form \eqref{eq:28.11}, we find the derivative of \(\psi_{nl0}=R_{nl}(r)Y_{l0}(\theta,\phi)\) to be
+\begin{equation*}\archiveformula{\begin{aligned}\partial_z\psi_{nl0}&=\left(\cos\theta\,\partial_r-\frac{\sin\theta}{r}\partial_\theta\right)\psi_{nl0}\\&=-\frac{i(l+1)}{\sqrt{4(l+1)^2-1}}\left(R_{nl}^\prime-\frac{l}{r}R_{nl}\right)Y_{l+1,0}\\&\quad+\frac{il}{\sqrt{4l^2-1}}\left(R_{nl}^\prime+\frac{l+1}{r}R_{nl}\right)Y_{l-1,0}.\end{aligned}}\end{equation*}
 The radial integrals are calculated by means of the formulae
-\begin{equation*}\archiveformula{\int_{0}^{\infty} R_{n l} R_{n l^{\prime}} r \mathrm{d} r = - \frac{1}{2} \int_{0}^{\infty} R_{n l^{2}} \mathrm{d} r.}\end{equation*}
-\begin{equation*}\archiveformula{\int_{0}^{\infty} R_{n l}^{\prime 2} r^{2} \mathrm{d} r = \frac{2 M}{\hbar^{2}} E_{n l}^{(0)} - l (l + 1) \int_{0}^{\infty} R_{n l}^{2} \mathrm{d} r,}\end{equation*}
+\begin{equation*}\archiveformula{\int_0^R R_{nl}R_{nl}^\prime r\,dr=-\frac12\int_0^R R_{nl}^2\,dr.}\end{equation*}
+\begin{equation*}\archiveformula{\int_0^R R_{n l}^{\prime 2} r^{2} \mathrm{d} r = \frac{2 M}{\hbar^{2}} E_{n l}^{(0)} - l (l + 1) \int_0^R R_{n l}^{2} \mathrm{d} r,}\end{equation*}
 which are derived by integrating by parts and using the radial Schrödinger's equation \eqref{eq:33.3}
-\begin{equation*}\archiveformula{R_{n l}^{\prime \prime} + \frac{2}{r} R_{n l} - \frac{l (l + 1)}{r^{2}} R_{n l} = - \frac{2 M}{\hbar^{2}} E_{n l}^{(0)}.}\end{equation*}
-
+\begin{equation*}\archiveformula{R_{nl}^{\prime\prime}+\frac2r R_{nl}^\prime-\frac{l(l+1)}{r^2}R_{nl}=-\frac{2ME_{nl}^{(0)}}{\hbar^2}R_{nl}.}\end{equation*}
 The terms containing integrals of \(R_{nl}^{2}\) cancel, and the final result is
-\begin{equation*}\archiveformula{\Delta E_{n l m} = 4 \beta \frac{l (l + 1)}{(2 l - 1) (2 l + 3)} \left[ \frac{m^{2}}{l (l + 1)} - \frac{1}{3} \right] E_{n l}^{(0)}.}\end{equation*}
-
+\begin{equation*}\archiveformula{\Delta E_{n l m} = 4\beta\frac{m^2-l(l+1)/3}{(2l-1)(2l+3)} E_{n l}^{(0)}.}\end{equation*}
 Note that
-\begin{equation*}\archiveformula{\frac{1}{2 l + 1} \sum_{m = - 1}^{l} E_{n l m} = E_{n l}^{(0)},}\end{equation*}
-i.e. the "centre of gravity" of the multiplet is not shifted.
+\begin{equation*}\archiveformula{\frac{1}{2 l + 1} \sum_{m=-l}^l E_{n l m} = E_{n l}^{(0)},}\end{equation*}
+i.e. the mean energy of the multiplet has zero first-order shift.

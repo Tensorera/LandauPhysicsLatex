@@ -5,74 +5,59 @@
 
 晶格的任意振动可以表示成行波平面波的叠加\footnote{完全类似于对自由电磁场所做的那样——参看第二卷 § 52.}. 如果考虑晶格体积很大却有限, 则波矢 k 取一系列彼此很近却是离散的值. 原子的位移 \(u_{s}(t,n)\) 于是表示为离散值的求和形式
 \begin{equation*}\archiveformula{\boldsymbol{u}_{s} (t, \boldsymbol{n}) = \frac{1}{\sqrt{N}} \sum_{\alpha = 1}^{3 \nu} \sum_{k} \left(a_{k \alpha} \boldsymbol{e}_{s}^{(\alpha)} (\boldsymbol{k}) e^{i k \cdot r_{n}} + a_{k \alpha}^{*} \boldsymbol{e}_{s}^{(\alpha) *} (\boldsymbol{k}) e^{- i k \cdot r_{n}}\right)}\tag{72.1}\label{eq:72.1}\end{equation*}
-
 (N 是晶格的单胞数). 求和对所有的(非等价)k 值和所有振动谱支进行, 而其余的记号具有下列含义.
 
 式\eqref{eq:72.1}中的矢量 \(e_{s}^{\alpha}\) 是振动偏振矢量即振幅,但它现在不仅满足方程\eqref{eq:69.7}, 而且还假定以特定的条件归一. 这个条件 (与正交关系 \eqref{eq:69.11} 一起) 可写成
 % Source PDF p. 208
 \begin{equation*}\archiveformula{\sum_{s = 1}^{\nu} \frac{m_{s}}{m} e_{s}^{(\alpha)} (\boldsymbol{k}) [ e_{s}^{(\alpha^{\prime})} (\boldsymbol{k}) ]^{*} = \delta_{\alpha \alpha^{\prime}}}\tag{72.2}\label{eq:72.2}\end{equation*}
-
 \((m = \sum m_{s}\) 是在一个胞中原子的总质量). 条件\eqref{eq:72.2}在各矢量 \(e_{s}^{\alpha}\) 中仍旧留下一个任意的共同相因子(不依赖于 s). 这种任意性使得可对这些矢量另加条件
 \begin{equation*}\archiveformula{\boldsymbol{e}_{s}^{(\alpha)} (- \boldsymbol{k}) = [ \boldsymbol{e}_{s}^{\alpha} (\boldsymbol{k}) ]^{*}.}\tag{72.3}\label{eq:72.3}\end{equation*}
-
 (这种选择的可能性显而易见,因为根据关系式\eqref{eq:69.10},等式\eqref{eq:72.3}两边的矢量满足相同的方程.)
 
 式\eqref{eq:72.1}中的系数 \(a_{k\alpha}\) 是时间的函数，满足方程
 \begin{equation*}\archiveformula{\ddot{a}_{\boldsymbol{k} \alpha} + \omega_{\alpha}^{2} (\boldsymbol{k}) a_{\boldsymbol{k} \alpha} = 0,}\tag{72.4}\label{eq:72.4}\end{equation*}
-
 它可通过把\eqref{eq:72.1}代入方程\eqref{eq:69.4}得到. 假设
 \begin{equation*}\archiveformula{a_{k \alpha} \propto \exp [ - \mathrm{i} \omega_{\alpha} (\boldsymbol{k}) t ];}\tag{72.5}\label{eq:72.5}\end{equation*}
-
 于是和式中的每一项仅依赖于差 \(k \cdot r_{n} - \omega_{\alpha} t\) ，即是 k 方向的行波。
 
 晶格的振动能量用如下公式通过原子的位移和速度表示：
 \begin{equation*}\archiveformula{E = \frac{1}{2} \sum_{n s} m_{s} \dot{\boldsymbol{u}}_{s}^{2} (\boldsymbol{n}) + \frac{1}{2} \sum_{\substack {\boldsymbol{n n}^{\prime} \\ s s^{\prime}}} \Lambda_{i k}^{s s^{\prime}} (\boldsymbol{n} - \boldsymbol{n}^{\prime}) u_{s i} (\boldsymbol{n}) u_{s^{\prime} k} (\boldsymbol{n}^{\prime}).}\tag{72.6}\label{eq:72.6}\end{equation*}
-
 现在把展开式\eqref{eq:72.1}代入. 所得到的和式中包含因子 \(\exp \left[ \pm i (k \pm k') \cdot r_n \right]\) 且有 \(k \pm k' \neq 0\) 的所有各项, 在对 \(n\) 求和后变为零, 因为
 \begin{equation*}\archiveformula{\sum_{n} \mathrm{e}^{\mathrm{i}   q \cdot r_{n}} = \left\{ \begin{array}{l l} N & \text{\text{当}} \quad q = 0, \\ 0 & \text{\text{当}} \quad q \neq 0, \end{array} \right.}\end{equation*}
 式中 q 取所有不等价的值(参看 \hyperref[sec:133]{\S~133}). 再考虑到条件\eqref{eq:72.2}, \eqref{eq:72.3}, 动能可化为形式
 \begin{equation*}\archiveformula{\sum_{\alpha k} m \omega_{\alpha}^{2} \left\{a_{k \alpha} a_{k \alpha}^{*} + \frac{1}{2} \left(a_{k \alpha} a_{- k \alpha} + a_{k \alpha}^{*} a_{- k \alpha}^{*}\right) \right\}.}\end{equation*}
-
 借助于运动方程\eqref{eq:69.4}把\eqref{eq:72.6}中的势能改写成
 \begin{equation*}\archiveformula{- \frac{1}{2} \sum_{n s} m_{s} \ddot{\boldsymbol{u}}_{s} (\boldsymbol{n}) \boldsymbol{u}_{s} (\boldsymbol{n})}\end{equation*}
-
 然后再作类似变换;结果得到的形式与动能的差别仅在于大括号中的第二项变号.两部分能量相加,得
 \begin{equation*}\archiveformula{E = \sum_{\alpha k} 2 m \omega_{\alpha}^{2} (\boldsymbol{k}) | a_{k \alpha} |^{2}.}\tag{72.7}\label{eq:72.7}\end{equation*}
-
 因此，晶格振动的总能量表示成与每个波单独有关的能量之和.
 
 我们现在作变换,将晶格运动方程变为力学正则方程.为此,引入由下式定义的实“正则变量” \(Q_{k\alpha}\) 和 \(P_{k\alpha}\):
 % Source PDF p. 209
 \begin{equation*}\archiveformula{Q_{k \alpha} = \sqrt{m} (a_{k \alpha} + a_{k \alpha}^{*}),}\end{equation*}
 \begin{equation*}\archiveformula{P_{k \alpha} = - \mathrm{i} \omega_{\alpha} (\boldsymbol{k}) \sqrt{m} (a_{k \alpha} - a_{k \alpha}^{*}) = \dot{Q}_{k \alpha}.}\tag{72.8}\label{eq:72.8}\end{equation*}
-
 用它们表示 \(a_{k\alpha}\) 和 \(a_{k\alpha}^{*}\) 并代入\eqref{eq:72.7}，我们得到晶格的哈密顿函数
 \begin{equation*}\archiveformula{H = \frac{1}{2} \sum_{\alpha k} \left[ P_{k \alpha}^{2} + \omega_{\alpha}^{2} (\boldsymbol{k}) Q_{k \alpha}^{2} \right].}\tag{72.9}\label{eq:72.9}\end{equation*}
-
 现在，哈密顿方程 \(\frac{\partial H}{\partial P_{k\alpha}} = \dot{Q}_{k\alpha}\) 就是 \(P_{k\alpha} = \dot{Q}_{k\alpha}\) ，从而由 \(\frac{\partial H}{\partial Q_{k\alpha}} = -\dot{P}_{k\alpha}\) 得到方程
 \begin{equation*}\archiveformula{\ddot{Q}_{\boldsymbol{k} \alpha} + \omega_{\alpha}^{2} (\boldsymbol{k}) Q_{\boldsymbol{k} \alpha} = 0,}\end{equation*}
 与晶格运动方程一致.
 
 于是, 哈密顿函数表示成一些独立项之和, 每项都具有一维谐振子哈密顿函数的形式. 这种描述经典振动的方法使得过渡到量子理论的途径显而易见\footnote{完全类似于从自由电磁场的经典描述过渡到光子量子图像的过渡,参看第四卷§2.}. 现在我们应当把正则变量——广义坐标 \(Q_{k\alpha}\) 和广义动量 \(P_{k\alpha}\) ——看成算符, 它们满足对易规则
 \begin{equation*}\archiveformula{\hat{P}_{k \alpha} \hat{Q}_{k \alpha} - \hat{Q}_{k \alpha} \hat{P}_{k \alpha} = - \mathrm{i} \hbar .}\tag{72.10}\label{eq:72.10}\end{equation*}
-
 哈密顿函数\eqref{eq:72.9}也同样以算符来代替,它的本征值从量子力学已知,为
 \begin{equation*}\archiveformula{E = \sum_{\alpha k} \hbar \omega_{\alpha} (k) \left(n_{k \alpha} + \frac{1}{2}\right), \quad n_{k \alpha} = 0, 1, 2, \dots}\tag{72.11}\label{eq:72.11}\end{equation*}
-
 这个公式使得有可能引入在 \hyperref[sec:71]{\S~71} 中所述意义上的声子概念: 晶格的激发态可以看成元激发(准粒子)的集合, 每个元激发具有能量 \(\hbar\omega_{\alpha}(k)\), 它是参量(准动量) \(k\) 的确定函数. 量子数 \(n_{k\alpha}\) 在这种情形下变成不同准粒子态的占有数\footnote{所有的 \(n_{k\alpha} = 0\) 时仍在\eqref{eq:72.11}中存在的“零点”能 \(\sum \frac{\hbar\omega_{\alpha}}{2}\), 应列入物体的基态能量. 它的值是有限的 (因为和式中项数有限), 在这里它的存在并不导致任何严重困难 (这与量子电动力学不同, 那里的求和 \(\sum \hbar\omega\) 发散).}.
 
 根据量子力学中谐振子的已知性质, \(\omega_{\alpha}(\pmb{k})Q_{k\alpha}\pm iP_{k\alpha}\) 只对 \(n_{k\alpha}\) 的改变为1的跃迁才有非零矩阵元(参看第三卷§23). 就是说, 如果引进算符
 \begin{equation*}\archiveformula{\begin{array}{l} \hat{c}_{\boldsymbol{k} \alpha} = \frac{1}{\sqrt{2 \hbar \omega_{\alpha} (\boldsymbol{k})}} \left[ \omega_{\alpha} (\boldsymbol{k}) \hat{Q}_{\boldsymbol{k} \alpha} + \mathrm{i} \hat{P}_{\boldsymbol{k} \alpha} \right], \\ \hat{c}_{\boldsymbol{k} \alpha}^{+} = \frac{1}{\sqrt{2 \hbar \omega_{\alpha} (\boldsymbol{k})}} \left[ \omega_{\alpha} (\boldsymbol{k}) \hat{Q}_{\boldsymbol{k} \alpha} - \mathrm{i} \hat{P}_{\boldsymbol{k} \alpha} \right], \end{array}}\tag{72.12}\label{eq:72.12}\end{equation*}
 则非零矩阵元为
 \begin{equation*}\archiveformula{\left\langle n_{k \alpha} - 1 \mid \hat{c}_{k \alpha} \mid n_{k \alpha} \right\rangle = \left\langle n_{k \alpha} \mid \hat{c}_{k \alpha}^{+} \mid n_{k \alpha} - 1 \right\rangle = \sqrt{n_{k \alpha}}.}\tag{72.13}\label{eq:72.13}\end{equation*}
-
 这些算符的对易规则从定义\eqref{eq:72.12}和规则\eqref{eq:72.10}得出：
 \begin{equation*}\archiveformula{\hat{c}_{k \alpha} \hat{c}_{k \alpha}^{+} - \hat{c}_{k \alpha}^{+} \hat{c}_{k \alpha} = 1.}\tag{72.14}\label{eq:72.14}\end{equation*}
 
 % Source PDF p. 210
 从\eqref{eq:72.13}可以看出,在作用到占有数的函数时,算符 \(\hat{c}_{k\alpha}\) 和 \(\hat{c}_{k\alpha}^{+}\) 充当声子的湮没和产生算符.这里规则\eqref{eq:72.14}对应于玻色统计,也本该如此.
 
-位移矢量也随 \(c_{k\alpha}\) 一起变成算符（在二次量子化的意义下）①
+位移矢量也随 \(c_{k\alpha}\) 一起变成算符（在二次量子化的意义下）\footnote{从定义\eqref{eq:72.8}和\eqref{eq:72.12}很容易证实,量 \(c_{k\alpha}\) 与 \(a_{k\alpha}\) 只相差一个因子.}
 \begin{equation*}\archiveformula{\hat{\boldsymbol{u}}_{s} (\boldsymbol{n}) = \sqrt{\frac{\hbar}{2 m N}} \sum_{\alpha k} \frac{1}{\sqrt{\omega_{\alpha} (\boldsymbol{k})}} \left[ \hat{c}_{k \alpha} \boldsymbol{e}_{s}^{(\alpha)} (\boldsymbol{k}) e^{i \boldsymbol{k} \cdot r_{n}} + \hat{c}_{k \alpha}^{+} \boldsymbol{e}_{s}^{(\alpha) *} (\boldsymbol{k}) e^{- i \boldsymbol{k} \cdot r_{n}} \right].}\tag{72.15}\label{eq:72.15}\end{equation*}
-
 借助于这个表达式,哈密顿量中的非简谐项(位移的三次和更高次幂的项)可用过不同数目的声子生成算符和湮没算符的乘积表示.这些项是微扰项,引起声子各种散射过程也是声子占有数变化的过程.

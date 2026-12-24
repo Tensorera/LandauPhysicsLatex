@@ -5,19 +5,16 @@ If the non-linear terms in the equations of motion of a viscous fluid do not van
 
 We give below examples of exact solutions of the equations of motion for a viscous fluid.
 
-ENTRAINMENT OF FLUID BY A ROTATING DISK
+\noindent\textbf{Entrainment of fluid by a rotating disk}
 
 An infinite plane disk immersed in a viscous fluid rotates uniformly about its axis. Determine the motion of the fluid caused by this motion of the disk (T. von Kármán 1921).
 
 We take cylindrical polar coordinates, with the plane of the disk as the plane z = 0. Let the disk rotate about the z-axis with angular velocity \(\Omega\). We consider the unbounded volume of fluid on the side z > 0. The boundary conditions are
 \begin{equation*}\archiveformula{\begin{array}{l l} v_{r} = 0, & v_{\phi} = \Omega r, \qquad v_{z} = 0 \quad \text{ for } \quad z = 0, \\ v_{r} = 0, & v_{\phi} = 0 \qquad \qquad \qquad \text{ for } \quad z = \infty . \end{array}}\end{equation*}
-
 The axial velocity \(v_{z}\) does not vanish as \(z \rightarrow \infty\), but tends to a constant negative value determined by the equations of motion. The reason is that, since the fluid moves radially away from the axis of rotation, especially near the disk, there must be a constant vertical flow from infinity in order to satisfy the equation of continuity. We seek a solution of the equations of motion in the form
-\begin{equation*}\archiveformula{\left. \begin{array}{c} v_{r} = r \Omega F (z_{1}); \quad v_{\phi} = r \Omega G (z_{1}); \quad v_{z} = \sqrt{(v \Omega) H (z_{1})}; \\ p = - \rho v \Omega P (z_{1}), \quad \text{ where } \quad z_{1} = \sqrt{(\Omega / v)} z. \end{array} \right\}}\tag{23.1}\label{eq:23.1}\end{equation*}
-
+\begin{equation*}\archiveformula{\left. \begin{array}{c} v_{r} = r \Omega F (z_{1}); \quad v_{\phi} = r \Omega G (z_{1}); \quad v_{z} = \sqrt{\nu\Omega}\,H(z_1); \\ p = -\rho\nu\Omega P(z_1), \quad \text{ where } \quad z_{1} = \sqrt{\Omega/\nu}\,z. \end{array} \right\}}\tag{23.1}\label{eq:23.1}\end{equation*}
 In this velocity distribution, the radial and azimuthal velocities are proportional to the distance from the axis of rotation, while \(v_{z}\) is constant on each horizontal plane.
-
-\archivenote{† In the flow of a suspension of non-spherical particles, the presence of velocity gradients has an orienting effect on them. The simultaneous action of orienting hydrodynamic forces and disorienting rotary Brownian motion gives rise to an anisotropic distribution of the particles as regards their orientation in space. This, however, need not be considered when calculating the correction to the viscosity \(\eta\): the anisotropy of the orientation distribution is itself dependent on the velocity gradients (linearly in the first approximation), and including it would give stress tensor terms non-linear in the gradients.}
+% The spheroid-orientation note is attached to section 22.
 
 % Source PDF p. 88
 \phantomsection\label{fig:7}\archiveimage{0.539}{p0088-1710.jpg}\archivecaption{FIG. 7}
@@ -26,18 +23,16 @@ Substituting in the Navier-Stokes equation and in the equation of continuity, we
 \begin{equation*}\archiveformula{\left. \begin{array}{c c} F^{2} - G^{2} + F^{\prime} H = F^{\prime \prime}, & 2 F G + G^{\prime} H = G^{\prime \prime}, \\ H H^{\prime} = P^{\prime} + H^{\prime \prime}, & 2 F + H^{\prime} = 0; \end{array} \right\}}\tag{23.2}\label{eq:23.2}\end{equation*}
 the prime denotes differentiation with respect to \(z_{1}\). The boundary conditions are
 \begin{equation*}\archiveformula{\left. \begin{array}{l l} F = 0, & G = 1, \\ F = 0, & G = 0 \end{array} \right. \quad \left. \begin{array}{l l} H = 0 & \text{for} z_{1} = 0. \\ & \text{for} z_{1} = \infty . \end{array} \right\}}\tag{23.3}\label{eq:23.3}\end{equation*}
-
-We have therefore reduced the solution of the problem to the integration of a system of ordinary differential equations in one variable; this can be achieved numerically. \hyperref[fig:7]{Figure 7} shows the functions \(F\), \(G\) and \(-H\) thus obtained. The limiting value of \(H\) as \(z_{1} \to \infty\) is \(-0.886\); in other words, the fluid velocity at infinity is \(v_{z}(\infty) = -0.886\sqrt{(\nu\Omega)}\).
+We have therefore reduced the solution of the problem to the integration of a system of ordinary differential equations in one variable; this can be achieved numerically. \hyperref[fig:7]{Figure 7} shows the functions \(F\), \(G\) and \(-H\) thus obtained. The limiting value of \(H\) as \(z_{1} \to \infty\) is \(-0.88447\); in other words, the fluid velocity at infinity is \(v_{z}(\infty) = -0.88447\sqrt{\nu\Omega}\).
 
 The frictional force acting on unit area of the disk perpendicularly to the radius is \(\sigma_{z\phi} = \eta (\partial v_{\phi} / \partial z)_{z = 0}\). Neglecting edge effects, we may write the moment of the frictional forces acting on a disk with large but finite radius \(R\) as
-\begin{equation*}\archiveformula{M = 2 \int_{0}^{R} 2 \pi r^{2} \sigma_{z \phi} d r = \pi R^{4} \rho \sqrt{(v \Omega^{3}) G^{\prime} (0)}.}\end{equation*}
-
+\begin{equation*}\archiveformula{M = 2 \int_{0}^{R} 2 \pi r^{2} \sigma_{z \phi} d r = \pi R^{4} \rho \sqrt{\nu\Omega^3}\,G^\prime(0).}\end{equation*}
 The factor 2 in front of the integral appears because the disk has two sides exposed to the fluid. A numerical calculation of the function \(G\) leads to the formula
-\begin{equation*}\archiveformula{M = - 1 {\cdot} 94   R^{4} \rho   \sqrt{(v \Omega^{3})}.}\tag{23.4}\label{eq:23.4}\end{equation*}
+\begin{equation*}\archiveformula{M \simeq -1.935 R^4\rho\sqrt{\nu\Omega^3}.}\tag{23.4}\label{eq:23.4}\end{equation*}
 
-FLOW IN DIVERGING AND CONVERGING CHANNELS
+\noindent\textbf{Flow in diverging and converging channels}
 
-Determine the steady flow between two plane walls meeting at an angle \(\alpha\) (\hyperref[fig:8]{Fig. 8} shows a cross-section of the two planes); the fluid flows out from the line of intersection of the planes (G. Hamel 1917).
+Determine the steady flow between two plane walls meeting at an angle \(\alpha\) (\hyperref[fig:8]{Fig. 8} shows a cross-section of the two planes); the radial flow is towards or away from the line of intersection (G. Hamel 1917).
 
 We take cylindrical polar coordinates r, z, \(\phi\), with the z-axis along the line of intersection of the planes (the point O in \hyperref[fig:8]{Fig. 8}), and the angle \(\phi\) measured as shown in \hyperref[fig:8]{Fig. 8}. The flow is uniform in the z-direction, and we naturally assume it to be entirely radial, i.e.
 
@@ -45,37 +40,31 @@ We take cylindrical polar coordinates r, z, \(\phi\), with the z-axis along the 
 \phantomsection\label{fig:8}\archiveimage{0.256}{p0089-1726.jpg}\archivecaption{FIG. 8}
 
 \begin{equation*}\archiveformula{v_{\phi} = v_{z} = 0, \quad v_{r} = v (r, \phi).}\end{equation*}
-
 The equations \eqref{eq:15.18} give
-\begin{equation*}\archiveformula{v \frac{\partial v}{\partial r} = - \frac{1}{\rho} \frac{\partial p}{\partial r} + v \left(\frac{\partial^{2} v}{\partial r^{2}} + \frac{1}{r^{2}} \frac{\partial^{2} v}{\partial \phi^{2}} + \frac{1}{r} \frac{\partial v}{\partial r} - \frac{v}{r^{2}}\right),}\tag{23.5}\label{eq:23.5}\end{equation*}
-\begin{equation*}\archiveformula{- \frac{1}{\rho r} \frac{\partial p}{\partial \phi} + \frac{2 v}{r^{2}} \frac{\partial v}{\partial \phi} = 0,}\tag{23.6}\label{eq:23.6}\end{equation*}
+\begin{equation*}\archiveformula{v \frac{\partial v}{\partial r} = - \frac{1}{\rho} \frac{\partial p}{\partial r} +\nu\left(\frac{\partial^{2} v}{\partial r^{2}} + \frac{1}{r^{2}} \frac{\partial^{2} v}{\partial \phi^{2}} + \frac{1}{r} \frac{\partial v}{\partial r} - \frac{v}{r^{2}}\right),}\tag{23.5}\label{eq:23.5}\end{equation*}
+\begin{equation*}\archiveformula{- \frac{1}{\rho r} \frac{\partial p}{\partial \phi} + \frac{2\nu}{r^2} \frac{\partial v}{\partial \phi} = 0,}\tag{23.6}\label{eq:23.6}\end{equation*}
 \begin{equation*}\archiveformula{\partial(r v) / \partial r = 0.}\end{equation*}
-
 It is seen from the last of these that rv is a function of \(\phi\) only. Introducing the function
-\begin{equation*}\archiveformula{u (\phi) = r v / 6 v,}\tag{23.7}\label{eq:23.7}\end{equation*}
+\begin{equation*}\archiveformula{u (\phi) = rv/(6\nu),}\tag{23.7}\label{eq:23.7}\end{equation*}
 we obtain from \eqref{eq:23.6}
-\begin{equation*}\archiveformula{\frac{1}{\rho} \frac{\partial p}{\partial \phi} = \frac{12 v^{2}}{r^{2}} \frac{\mathrm{d} u}{\mathrm{d} \phi},}\end{equation*}
+\begin{equation*}\archiveformula{\frac{1}{\rho} \frac{\partial p}{\partial \phi} = \frac{12\nu^2}{r^{2}} \frac{\mathrm{d} u}{\mathrm{d} \phi},}\end{equation*}
 whence
-\begin{equation*}\archiveformula{\frac{p}{\rho} = \frac{12 v^{2}}{r^{2}} u (\phi) + f (r).}\end{equation*}
-
+\begin{equation*}\archiveformula{\frac{p}{\rho} = \frac{12\nu^2}{r^{2}} u (\phi) + f (r).}\end{equation*}
 Substituting this expression in \eqref{eq:23.5}, we have
-\begin{equation*}\archiveformula{\frac{\mathrm{d}^{2} u}{\mathrm{d} \phi^{2}} + 4 u + 6 u^{2} = \frac{1}{6 v^{2}} r^{3} f^{\prime} (r),}\end{equation*}
+\begin{equation*}\archiveformula{\frac{\mathrm{d}^{2} u}{\mathrm{d} \phi^{2}} + 4 u + 6 u^{2} = \frac{1}{6\nu^2} r^{3} f^{\prime} (r),}\end{equation*}
 from which we see that, since the left-hand side depends only on \(\phi\) and the right-hand side only on \(r\), each must be a constant, which we denote by \(2C_{1}\). Thus \(f'(r) = 12v^{2}C_{1}/r^{3}\), whence \(f(r) = -6v^{2}C_{1}/r^{2} + \text{constant}\), and we have for the pressure
-\begin{equation*}\archiveformula{\frac{p}{\rho} = \frac{6 v^{2}}{r^{2}} (2 u - C_{1}) + \text{ constant }.}\tag{23.8}\label{eq:23.8}\end{equation*}
-
+\begin{equation*}\archiveformula{\frac{p}{\rho} = \frac{6\nu^2}{r^{2}} (2 u - C_{1}) + \text{ constant }.}\tag{23.8}\label{eq:23.8}\end{equation*}
 For \(u(\phi)\) we have the equation
 \begin{equation*}\archiveformula{u^{\prime \prime} + 4 u + 6 u^{2} = 2 C_{1},}\end{equation*}
 which, on multiplication by \(u'\) and one integration, gives
 \begin{equation*}\archiveformula{\frac{1}{2} u^{\prime 2} + 2 u^{2} + 2 u^{3} - 2 C_{1} u - 2 C_{2} = 0.}\end{equation*}
-
 % Source PDF p. 90
 Hence we have
 \begin{equation*}\archiveformula{2 \phi = \pm \int \frac{\mathrm{d} u}{\sqrt{(- u^{3} - u^{2} + C_{1} u + C_{2})}} + C_{3},}\tag{23.9}\label{eq:23.9}\end{equation*}
 which gives the required dependence of the velocity on \(\phi\); the function \(u(\phi)\) can be expressed in terms of elliptic functions. The three constants \(C_{1}, C_{2}, C_{3}\) are determined from the boundary conditions at the walls
 \begin{equation*}\archiveformula{u (\pm \frac{1}{2} \alpha) = 0}\tag{23.10}\label{eq:23.10}\end{equation*}
 and from the condition that the same mass \(Q\) of fluid passes in unit time through any cross-section \(r =\) constant:
-\begin{equation*}\archiveformula{Q = \rho \int_{- \alpha / 2}^{\alpha / 2} v r \mathrm{d} \phi = 6 v \rho \int_{- \alpha / 2}^{\alpha / 2} u \mathrm{d} \phi .}\tag{23.11}\label{eq:23.11}\end{equation*}
-
+\begin{equation*}\archiveformula{Q = \rho \int_{- \alpha / 2}^{\alpha / 2} v r \mathrm{d} \phi = 6\nu\rho \int_{- \alpha / 2}^{\alpha / 2} u \mathrm{d} \phi .}\tag{23.11}\label{eq:23.11}\end{equation*}
 \(Q\) may be either positive or negative. If \(Q > 0\), the line of intersection of the planes is a source, i.e. the fluid emerges from the vertex of the angle: this is called flow in a diverging channel. If \(Q < 0\), the line of intersection is a sink, and we have flow in a converging channel. The ratio \(|Q| / \nu \rho\) is dimensionless and plays the part of the Reynolds number in the problem considered.
 
 Let us first discuss converging flow \((Q < 0)\). To investigate the solution \eqref{eq:23.9}–\eqref{eq:23.11} we make the assumptions, which will be justified later, that the flow is symmetrical about the plane \(\phi = 0\) (i.e. \(u(\phi) = u(-\phi)\) ), and that the function \(u(\phi)\) is everywhere negative (i.e. the velocity is everywhere towards the vertex) and decreases monotonically from u = 0 at \(\phi = \pm\frac{1}{2}\alpha\) to \(u = -u_{0} < 0\) at \(\phi = 0\), so that \(u_{0}\) is the maximum value of \(|u|\). Then for \(u = -u_{0}\) we must have \(du/d\phi = 0\), whence it follows that \(u = -u_{0}\) is a zero of the cubic expression under the radical in the integrand of \eqref{eq:23.9}. We can therefore write
@@ -83,29 +72,25 @@ Let us first discuss converging flow \((Q < 0)\). To investigate the solution \e
 where \(q\) is another constant. Thus
 \begin{equation*}\archiveformula{2 \phi = \pm \int_{- u_{0}}^{u} \frac{\mathrm{d} u}{\sqrt{[ (u + u_{0}) \{- u^{2} - (1 - u_{0}) u + q \} ]}},}\tag{23.12}\label{eq:23.12}\end{equation*}
 the constants \(u_{0}\) and q being determined from the conditions
-\begin{equation*}\archiveformula{\left. \begin{array}{l} \alpha = \int_{- u_{0}}^{0} \frac{\mathrm{d} u}{\sqrt{\left[ (u + u_{0}) \{- u^{2} - (1 - u_{0}) u + q \} \right]}}, \\ \frac{1}{6} R = \int_{- u_{0}}^{0} \frac{u \mathrm{d} u}{\sqrt{\left[ (u + u_{0}) \{- u^{2} - (1 - u_{0}) u + q \} \right]}} \end{array} \right\}}\tag{23.13}\label{eq:23.13}\end{equation*}
-
-\((\mathbf{R}=|Q|/\nu\rho)\); the constant q must be positive, since otherwise these integrals would be complex. The two equations just given may be shown to have solutions \(u_{0}\) and q for any R and \(\alpha<\pi\). In other words, convergent symmetrical flow (\hyperref[fig:9]{Fig. 9}) is possible for any aperture angle \(\alpha < \pi\) and any Reynolds number. Let us consider in more detail the flow for very large R. This corresponds to large \(u_0\). Writing \eqref{eq:23.12} (for \(\phi > 0\) ) as
+\begin{equation*}\archiveformula{\left. \begin{array}{l} \alpha = \int_{- u_{0}}^{0} \frac{\mathrm{d} u}{\sqrt{\left[ (u + u_{0}) \{- u^{2} - (1 - u_{0}) u + q \} \right]}}, \\ \frac{R}{6}=-\int_{-u_0}^0\frac{u\,\mathrm du}{\sqrt{\left[ (u + u_{0}) \{- u^{2} - (1 - u_{0}) u + q \} \right]}} \end{array} \right\}}\tag{23.13}\label{eq:23.13}\end{equation*}
+\((R=|Q|/(\nu\rho))\); the constant q must be positive, since otherwise these integrals would be complex. The two equations just given may be shown to have solutions \(u_{0}\) and q for any R and \(\alpha<\pi\). In other words, convergent symmetrical flow (\hyperref[fig:9]{Fig. 9}) is possible for any aperture angle \(\alpha < \pi\) and any Reynolds number. Let us consider in more detail the flow for very large R. This corresponds to large \(u_0\). Writing \eqref{eq:23.12} (for \(\phi > 0\) ) as
 
 % Source PDF p. 91
 \phantomsection\label{fig:9}\archiveimage{0.296}{p0091-1767.jpg}\archivecaption{FIG. 9}
 
 \begin{equation*}\archiveformula{2 \left(\frac{1}{2} \alpha - \phi\right) = \int_{u}^{0} \frac{\mathrm{d} u}{\sqrt{\left[ (u + u_{0}) \{- u^{2} - (1 - u_{0}) u + q \} \right]}},}\end{equation*}
-we see that the integrand is small throughout the range of integration if \(|u|\) is not close to \(u_{0}\). This means that \(|u|\) can differ appreciably from \(u_{0}\) only for \(\phi\) close to \(\pm\frac{1}{2}\alpha\), i.e. in the immediate neighbourhood of the walls.\footnote{The question may be asked how the integral can cease to be small, even if \(u \cong -u_0\). The answer is that, for \(u_0\) very large, one of the roots of \(-u^2 - (1 - u_0)u + q = 0\) is close to \(-u_0\), so that the radicand has two almost coincident zeros. The whole integral therefore being “almost divergent” at \(u = -u_0\).} In other words, we have \(u \cong constant = -u_{0}\) for almost all angles \(\phi\), and in addition \(u_{0} = R/6\alpha\), as we see from equations \eqref{eq:23.13}. The velocity v itself is \(|Q|/\rho\alpha r\), giving a non-viscous potential flow with velocity independent of angle and inversely proportional to r. Thus, for large Reynolds numbers, the flow in a converging channel differs very little from potential flow of an ideal fluid. The effect of the viscosity appears only in a very narrow layer near the walls, where the velocity falls rapidly to zero from the value corresponding to the potential flow (\hyperref[fig:10]{Fig. 10}).
+we see that the integrand is small throughout the range of integration if \(|u|\) is not close to \(u_{0}\). This means that \(|u|\) can differ appreciably from \(u_{0}\) only for \(\phi\) close to \(\pm\frac{1}{2}\alpha\), i.e. in the immediate neighbourhood of the walls.\footnote{The question may be asked how the integral can cease to be small, even if \(u \cong -u_0\). The answer is that, for \(u_0\) very large, one of the roots of \(-u^2 - (1 - u_0)u + q = 0\) is close to \(-u_0\), so that the radicand has two almost coincident zeros. The whole integral therefore being “almost divergent” at \(u = -u_0\).} In other words, we have \(u \cong constant = -u_{0}\) for almost all angles \(\phi\), and in addition \(u_{0} = R/6\alpha\), as we see from equations \eqref{eq:23.13}. The signed radial velocity is \(v=Q/(\rho\alpha r)\), giving a non-viscous potential flow with velocity independent of angle and inversely proportional to r. Thus, for large Reynolds numbers, the flow in a converging channel differs very little from potential flow of an ideal fluid. The effect of the viscosity appears only in a very narrow layer near the walls, where the velocity falls rapidly to zero from the value corresponding to the potential flow (\hyperref[fig:10]{Fig. 10}).
 
 \phantomsection\label{fig:10}\archiveimage{0.276}{p0091-1771.jpg}\archivecaption{FIG. 10}
 
 Now let Q > 0, so that we have divergent flow. At first we again suppose that the flow is symmetrical about the plane \(\phi = 0\), and that \(u(\phi)\) (where now u > 0) varies monotonically from zero at \(\phi = \pm\frac{1}{2}\alpha\) to \(u_{0} > 0\) at \(\phi = 0\). Instead of \eqref{eq:23.13} we now have
 % Source PDF p. 92
 \begin{equation*}\archiveformula{\left. \begin{array}{l} \alpha = \int_{0}^{u_{0}} \frac{\mathrm{d} u}{\sqrt{\left[ (u_{0} - u) \left\{u^{2} + (1 + u_{0}) u + q \right\} \right]}}, \\ \frac{1}{6} R = \int_{0}^{u_{0}} \frac{u \mathrm{d} u}{\sqrt{\left[ (u_{0} - u) \left\{u^{2} + (1 + u_{0}) u + q \right\} \right]}}. \end{array} \right\}}\tag{23.14}\label{eq:23.14}\end{equation*}
-
 If we regard \(u_0\) as given, then \(\alpha\) increases monotonically as \(q\) decreases, and takes its greatest value for \(q = 0\):
 \begin{equation*}\archiveformula{\alpha_{\max} = \int_{0}^{u_{0}} \frac{\mathrm{d} u}{\sqrt{[ u (u_{0} - u) (u + u_{0} + 1) ]}}.}\end{equation*}
-
-It is easy to see that for given \(q\), on the other hand, \(\alpha\) is a monotonically decreasing function of \(u_0\). Hence it follows that \(u_0\) is a monotonically decreasing function of \(q\) for given \(\alpha\), so that its greatest value is for \(q = 0\) and is given by the above equation. The maximum \(\mathbf{R} = \mathbf{R}_{\max}\) corresponds to the maximum \(u_0\). Using the substitutions \(k^2 = u_0 / (1 + 2u_0)\), \(u = u_0\cos^2 x\), we can write the dependence of \(\mathbf{R}_{\max}\) on \(\alpha\) in the parametric form
+It is easy to see that for given \(q\), on the other hand, \(\alpha\) is a monotonically decreasing function of \(u_0\). Hence it follows that \(u_0\) is a monotonically decreasing function of \(q\) for given \(\alpha\), so that its greatest value is for \(q = 0\) and is given by the above equation. The maximum \(R = R_{\max}\) corresponds to the maximum \(u_0\). Using the substitutions \(k^2 = u_0 / (1 + 2u_0)\), \(u = u_0\cos^2 x\), we can write the dependence of \(R_{\max}\) on \(\alpha\) in the parametric form
 \begin{equation*}\archiveformula{\left. \begin{array}{c} \alpha = 2 \sqrt{(1 - 2 k^{2})} \int_{0}^{\pi / 2} \frac{\mathrm{d} x}{\sqrt{(1 - k^{2} \sin^{2} x)}}, \\ R_{\max} = - 6 \alpha \frac{1 - k^{2}}{1 - 2 k^{2}} + \frac{12}{\sqrt{(1 - 2 k^{2})}} \int_{0}^{\pi / 2} \sqrt{(1 - k^{2} \sin^{2} x) \mathrm{d} x}. \end{array} \right\}}\tag{23.15}\label{eq:23.15}\end{equation*}
-
-Thus symmetrical flow, everywhere divergent (Fig. 11a), is possible for a given aperture angle only for Reynolds numbers not exceeding a definite value. As \(\alpha \to \pi\) ( \(k \to 0\) ), \(\mathbf{R}_{\max} \to 0\); as \(\alpha \to 0\) ( \(k \to 1/\sqrt{2}\) ), \(\mathbf{R}_{\max}\) tends to infinity as \(18\cdot8/\alpha\).
+Thus symmetrical flow, everywhere divergent (Fig. 11a), is possible for a given aperture angle up to the limiting Reynolds number \(R_{\max}\) on this branch. As \(\alpha \to \pi\) ( \(k \to 0\) ), \(R_{\max} \to 0\); as \(\alpha \to 0\) ( \(k \to 1/\sqrt{2}\) ), \(R_{\max}\) tends to infinity as \(18.8/\alpha\).
 
 \phantomsection\label{fig:11}\archiveimage{0.739}{p0092-1789.jpg}\archivecaption{FIG. 11}
 

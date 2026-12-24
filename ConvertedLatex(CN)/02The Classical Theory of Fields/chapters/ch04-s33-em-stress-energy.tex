@@ -3,12 +3,10 @@
 % Source PDF p. 103
 现在我们将前节所得的一般关系应用到电磁场中. 对于电磁场, \eqref{eq:32.1} 式中积分号内的量 \(\Lambda\), 按照 \eqref{eq:27.4} 式, 应该等于
 \begin{equation*}\archiveformula{\Lambda = - \frac{1}{16 \pi} F_{k l} F^{k l}.}\end{equation*}
-
-量 \(q\) 是场的四维势的分量 \(A_{k}\). 于是张量 \(T_{i}^{k}\) 的定义 \eqref{eq:32.5} 变为
+量 \(q\) 是场的四维势\termEN{four-potential of a field}的分量 \(A_{k}\). 于是张量 \(T_{i}^{k}\) 的定义 \eqref{eq:32.5} 变为
 \begin{equation*}\archiveformula{T_{i}^{k} = \frac{\partial A_{l}}{\partial x^{i}} \frac{\partial \Lambda}{\partial \left(\frac{\partial A_{l}}{\partial x^{k}}\right)} - \delta_{i}^{k} \Lambda .}\end{equation*}
 为了计算此处出现的 \(\Lambda\) 的导数，我们来求变分 \(\delta \Lambda\) 。我们有
 \begin{equation*}\archiveformula{\delta \Lambda = - \frac{1}{8 \pi} F^{k l} \delta F_{k l} = - \frac{1}{8 \pi} F^{k l} \left(\delta \frac{\partial A_{l}}{\partial x^{k}} - \delta \frac{\partial A_{k}}{\partial x^{l}}\right)}\end{equation*}
-
 交换指标并利用 \(F_{kl} = -F_{lk}\) ，则得
 \begin{equation*}\archiveformula{\delta \Lambda = - \frac{1}{4 \pi} F^{k l} \delta \frac{\partial A_{l}}{\partial x^{k}}.}\end{equation*}
 由此可见，
@@ -17,13 +15,10 @@
 \begin{equation*}\archiveformula{T_{i}^{k} = - \frac{1}{4 \pi} \frac{\partial A_{l}}{\partial x^{i}} F^{k l} + \frac{1}{16 \pi} \delta_{i}^{k} F_{l m} F^{l m},}\end{equation*}
 或者对逆变分量有
 \begin{equation*}\archiveformula{T^{i k} = - \frac{1}{4 \pi} \frac{\partial A^{l}}{\partial x_{i}} F^{k}_{l} + \frac{1}{16 \pi} g^{i k} F_{l m} F^{l m}.}\end{equation*}
-
 但这个张量是不对称的. 为使它对称化, 我们加上一项
 \begin{equation*}\archiveformula{\frac{1}{4 \pi} \frac{\partial A^{i}}{\partial x_{l}} F^{k}_{l}.}\end{equation*}
-
 按照不存在电荷时的场方程\eqref{eq:30.2}， \(\partial F^{k}{}_{l}/\partial x_{l}=0\) ，因而有
 \begin{equation*}\archiveformula{\frac{1}{4 \pi} \frac{\partial A^{i}}{\partial x_{l}} F^{k}_{l} = \frac{1}{4 \pi} \frac{\partial}{\partial x_{l}} (A^{i} F^{k}_{l}),}\end{equation*}
-
 因此，增加这一项相当于对 \(T^{ik}\) 作了形如\eqref{eq:32.7}的改变，因而是允许的。既然 \(\partial A^l / \partial x_i - \partial A^i / \partial x_l = F^{il}\) ，那么我们最后可求得电磁场能量动量张量的表达式：
 \begin{equation*}\archiveformula{T^{i k} = \frac{1}{4 \pi} \left(- F^{i l} F^{k}_{l} + \frac{1}{4} g^{i k} F_{l m} F^{l m}\right).}\tag{33.1}\label{eq:33.1}\end{equation*}
 
@@ -34,35 +29,29 @@
 
 现在我们用电场和磁场强度来表示张量 \(T^{ik}\) 的分量. 利用 \(F_{ik}\) 分量的表达式 \eqref{eq:23.5}, 很容易容易验证 \(T^{00}\) 同能量密度 \eqref{eq:31.5} 一致, 而分量 \(cT^{0\alpha}\) 与坡印亭矢量 \eqref{eq:31.2} 的分量相同. 空间分量 \(T^{\alpha \beta}\) 构成一个三维张量, 其分量为
 \begin{equation*}\archiveformula{\begin{array}{l} - \sigma_{x x} = \frac{1}{8 \pi} (E_{y}^{2} + E_{z}^{2} - E_{x}^{2} + H_{y}^{2} + H_{z}^{2} - H_{x}^{2}), \\ - \sigma_{x y} = - \frac{1}{4 \pi} (E_{x} E_{y} + H_{x} H_{y}), \end{array}}\end{equation*}
-
 等等，或者
 \begin{equation*}\archiveformula{\sigma_{\alpha \beta} = \frac{1}{4 \pi} \left\{E_{\alpha} E_{\beta} + H_{\alpha} H_{\beta} - \frac{1}{2} \delta_{\alpha \beta} (E^{2} + H^{2}) \right\}.}\tag{33.3}\label{eq:33.3}\end{equation*}
+这个张量称为电磁场应力张量\termEN{Maxwell stress tensor}.
 
-这个张量称为电磁场应力张量.
-
-为了将张量 \(T^{ik}\) 化为对角形式，我们必须变换到这样的参考系，使得其中矢量 \(\pmb{E}\) 和 \(\pmb{H}\) （在给定的空间点和给定时刻）彼此平行，或者使得它们之一为零.如我们所知（\hyperref[sec:25]{\S~25}），除了 \(\pmb{E}\) 和 \(\pmb{H}\) 彼此垂直并且数值相等，这样的变换总是可能的.容易看出，变换之后 \(T^{ik}\) 的非零分量只有
+为了将张量 \(T^{ik}\) 化为对角形式\termEN{diagonal form}，我们必须变换到这样的参考系，使得其中矢量 \(\pmb{E}\) 和 \(\pmb{H}\) （在给定的空间点和给定时刻）彼此平行，或者使得它们之一为零.如我们所知（\hyperref[sec:25]{\S~25}），除了 \(\pmb{E}\) 和 \(\pmb{H}\) 彼此垂直并且数值相等，这样的变换总是可能的.容易看出，变换之后 \(T^{ik}\) 的非零分量只有
 \begin{equation*}\archiveformula{T^{00} = - T^{11} = T^{22} = T^{33} = W}\end{equation*}
-
 (x 轴已经取为沿着场的方向).
 
-假如 E 同 H 相互垂直，且其绝对值相等，那么， \(T^{ik}\) 就不能化为对角形式.\footnote{对称四维张量 \(T^{ik}\) 可能不能化为主轴这一事实，同四维空间的非欧几里得性质有关（参见 \hyperref[sec:94]{\S~94} 习题）.} 在这种情形，不为零的分量是
+假如 E 同 H 相互垂直，且其绝对值相等，那么， \(T^{ik}\) 就不能化为对角形式.\footnote{对称四维张量 \(T^{ik}\) 可能不能化为主轴\termEN{principal axes}这一事实，同四维空间的非欧几里得性质有关（参见 \hyperref[sec:94]{\S~94} 习题）.} 在这种情形，不为零的分量是
 \begin{equation*}\archiveformula{T^{00} = T^{33} = T^{30} = W}\end{equation*}
-
 (取沿着 E 的方向为 x 轴，沿着 H 的方向为 y 轴).
 
 到现在为止，我们只考虑了没有电荷存在的场。在有带电粒子存在时，整个系统的能量动量张量就是电磁场能量动量张量与粒子的能量动量张量之和，在后一种情形下，我们假设了粒子之间不存在相互作用。
 
-为了决定粒子能量动量张量的形式, 我们必须像用电荷密度描述点电荷的分布那样, 用 “质量密度” 描述它们在空间中的质量分布. 与电荷密度的公式 \eqref{eq:28.1} 类似, 我们可以将质量密度写为形式
+为了决定粒子能量动量张量的形式, 我们必须像用电荷密度描述点电荷的分布那样, 用 “质量密度”\termEN{mass density} 描述它们在空间中的质量分布. 与电荷密度的公式 \eqref{eq:28.1} 类似, 我们可以将质量密度写为形式
 \begin{equation*}\archiveformula{\mu = \sum_{a} m_{a} \delta(\boldsymbol{r} - \boldsymbol{r}_{a}),}\tag{33.4}\label{eq:33.4}\end{equation*}
 % Source PDF p. 105
 式中 \(r_{a}\) 是粒子的径矢，求和遍历系统中的所有粒子.
 
 粒子的动量密度由 \(\mu cu^{\alpha}\) 给定. 我们知道, 这个密度是能量动量张量的分量 \(T^{0\alpha} / c\), 即
 \begin{equation*}\archiveformula{T^{0 \alpha} = \mu c^{2} u^{\alpha} \quad (\alpha = 1, 2, 3).}\end{equation*}
-
 但是质量密度是四维矢量 \(\mu/c(\mathrm{d}x^{k}/\mathrm{d}t)\) 的时间分量（类似于电荷密度；见 \hyperref[sec:28]{\S~28}）. 因此非相互作用粒子系统的能量动量张量是
 \begin{equation*}\archiveformula{T^{i k} = \mu c \frac{\mathrm{d} x^{i}}{\mathrm{d} s} \frac{\mathrm{d} x^{k}}{\mathrm{d} t} = \mu c u^{i} u^{k} \frac{\mathrm{d} s}{\mathrm{d} t}.}\tag{33.5}\label{eq:33.5}\end{equation*}
-
 如所预期，这个张量是对称的.
 
 通过直接计算可以验证，系统的能量和动量（定义为场和粒子的能量与动量之和）实际上是守恒的。换言之，我们要来验证表达了这些守恒定律的方程：
@@ -70,35 +59,26 @@
 
 微分\eqref{eq:33.1}，我们写出
 \begin{equation*}\archiveformula{\frac{\partial T_{i}^{(f) k}}{\partial x^{k}} = \frac{1}{4 \pi} \left(\frac{1}{2} F^{l m} \frac{\partial F_{l m}}{\partial x^{i}} - F^{k l} \frac{\partial F_{i l}}{\partial x^{k}} - F_{i l} \frac{\partial F^{k l}}{\partial x^{k}}\right).}\end{equation*}
-
 代入麦克斯韦方程\eqref{eq:26.5}和\eqref{eq:30.2}，即
 \begin{equation*}\archiveformula{\frac{\partial F_{l m}}{\partial x^{i}} = - \frac{\partial F_{m i}}{\partial x^{l}} - \frac{\partial F_{i l}}{\partial x^{m}}, \quad \frac{\partial F^{k l}}{\partial x^{k}} = \frac{4 \pi}{c} j^{l},}\end{equation*}
-
 我们有：
 \begin{equation*}\archiveformula{\frac{\partial T_{i}^{(f) k}}{\partial x^{k}} = \frac{1}{4 \pi} \left(- \frac{1}{2} F^{l m} \frac{\partial F_{m i}}{\partial x^{l}} - \frac{1}{2} F^{l m} \frac{\partial F_{i l}}{\partial x^{m}} - F^{k l} \frac{\partial F_{i l}}{\partial x^{k}} - \frac{4 \pi}{c} F_{i l} j^{l}\right).}\end{equation*}
-
 交换指标很容易证明，右边前三项相互消掉了，因而我们得到了所要求的结果：
 \begin{equation*}\archiveformula{\frac{\partial T_{i}^{(f) k}}{\partial x^{k}} = - \frac{1}{c} F_{i l} j^{l}.}\tag{33.7}\label{eq:33.7}\end{equation*}
 
 对粒子能量动量张量的表达式\eqref{eq:33.5}进行微分给出：
 \begin{equation*}\archiveformula{\frac{\partial T^{(\mathrm{p})} {}_{i}^{k}}{\partial x^{k}} = c u_{i} \frac{\partial}{\partial x^{k}} \left(\mu \frac{\mathrm{d} x^{k}}{\mathrm{d} t}\right) + \mu c \frac{\mathrm{d} x^{k}}{\mathrm{d} t} \frac{\partial u_{i}}{\partial x^{k}}.}\end{equation*}
-
-由于非相互作用粒子的质量守恒，这个表达式的第一项为零。事实上，与四维电流矢量\eqref{eq:28.2}类似， \(\mu (\mathrm{d}x^{k} / \mathrm{d}t)\) 构成四维“质量流”矢量。这个四维矢量的散度等于零：
+由于非相互作用粒子的质量守恒\termEN{conservation of mass}，这个表达式的第一项为零。事实上，与四维电流矢量\eqref{eq:28.2}类似， \(\mu (\mathrm{d}x^{k} / \mathrm{d}t)\) 构成四维“质量流”\termEN{mass current}矢量。这个四维矢量的散度等于零：
 \begin{equation*}\archiveformula{\frac{\partial}{\partial x^{k}} \left(\mu \frac{\mathrm{d} x^{k}}{\mathrm{d} t}\right) = 0,}\tag{33.8}\label{eq:33.8}\end{equation*}
-
 % Source PDF p. 106
 表达了质量守恒，就正如方程\eqref{eq:29.4}表达了电荷守恒一样。因此我们有：
 \begin{equation*}\archiveformula{\frac{\partial T_{i}^{(p)^{k}}}{\partial x^{k}} = \mu c \frac{\mathrm{d} x^{k}}{\mathrm{d} t} \frac{\partial u_{i}}{\partial x^{k}} = \mu c \frac{\mathrm{d} u_{i}}{\mathrm{d} t}.}\end{equation*}
-
 下面我们用（表为四维形式的）电荷在场中的运动方程\eqref{eq:23.4}：
 \begin{equation*}\archiveformula{m c \frac{\mathrm{d} u_{i}}{\mathrm{d} s} = \frac{e}{c} F_{i k} u^{k}.}\end{equation*}
-
 从密度 \(\mu\) 和 \(\rho\) 的定义，变到电荷和质量的连续分布时，我们有： \(\mu/m = \rho/e\) 。因此我们可以将运动方程写成形式
 \begin{equation*}\archiveformula{\mu c \frac{\mathrm{d} u_{i}}{\mathrm{d} s} = \frac{\rho}{c} F_{i k} u^{k}}\end{equation*}
 或
 \begin{equation*}\archiveformula{\mu c \frac{\mathrm{d} u_{i}}{\mathrm{d} t} = \frac{1}{c} F_{i k} \rho u^{k} \frac{\mathrm{d} s}{\mathrm{d} t} = \frac{1}{c} F_{i k} j^{k}.}\end{equation*}
-
 于是，
 \begin{equation*}\archiveformula{\frac{\partial T_{i}^{(p) k}}{\partial x^{k}} = \frac{1}{c} F_{i k} j^{k}.}\tag{33.9}\label{eq:33.9}\end{equation*}
-
 将上式与\eqref{eq:33.7}式联立，我们实际上就得到方程\eqref{eq:33.6}.

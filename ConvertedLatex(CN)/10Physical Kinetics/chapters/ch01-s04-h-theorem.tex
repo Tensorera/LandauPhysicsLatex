@@ -2,24 +2,19 @@
 
 % Source PDF p. 23
 让气体像任何闭合宏观系统那样不受干扰,它将趋向平衡态. 相应地,非平衡分布函数按动理方程的演化,必然伴随气体的熵增加,我们将证明确实如此.
-
-\archivenote{① 这个概念应归于克劳修斯(R. Clausius(1858)).}
-
+% 原注已归入引用处。
 \archivenote{② 玻尔兹曼在1872年引进函数 \(H\) ，其定义是 \(H = \int f\ln f\mathrm{d}\pmb{v}\) 。——译者注.}
 
 % Source PDF p. 24
 理想气体处于宏观非平衡态的熵,由分布函数f描述为
 \begin{equation*}\archiveformula{S = \int f \ln \frac{\mathrm{e}}{f} \mathrm{d} V \mathrm{d} \Gamma}\tag{4.1}\label{eq:4.1}\end{equation*}
-
 (见第五卷, §40). 这个表达式对时间求导数, 我们有
 \begin{equation*}\archiveformula{\frac{\mathrm{d} S}{\mathrm{d} t} = \int \frac{\partial}{\partial t} \left(f \ln \frac{\mathrm{e}}{f}\right) \mathrm{d} V \mathrm{d} \Gamma = - \int \ln f \frac{\partial f}{\partial t} \mathrm{d} V \mathrm{d} \Gamma .}\tag{4.2}\label{eq:4.2}\end{equation*}
 
 因为气体中统计平衡的建立是由分子的碰撞实现的,熵的增加必然是由分布函数变化中的碰撞部分引起的.另一方面,与分子自由运动有关的分布函数变化不能改变气体的熵.因为分布函数中的这部分变化(对处于外场 \(U(r)\) 中的气体)是由方程
 \begin{equation*}\archiveformula{\frac{\partial f}{\partial t} = - \boldsymbol{v} \cdot \nabla f - \boldsymbol{F} \cdot \frac{\partial f}{\partial \boldsymbol{p}} + C (f)}\end{equation*}
-
 右边开头两项给出的．它们对导数 \(\mathrm{d}S / \mathrm{d}t\) 的贡献是
 \begin{equation*}\archiveformula{\begin{array}{l} - \int \ln f \left[ - \boldsymbol{v} \cdot \frac{\partial f}{\partial \boldsymbol{r}} - \boldsymbol{F} \cdot \frac{\partial f}{\partial \boldsymbol{p}} \right] d V d \Gamma = \\ = \int \left[ \boldsymbol{v} \cdot \frac{\partial}{\partial \boldsymbol{r}} + \boldsymbol{F} \cdot \frac{\partial}{\partial \boldsymbol{p}} \right] \left(f \ln \frac{f}{e}\right) d V d \Gamma . \end{array}}\end{equation*}
-
 含有导数 \(\partial / \partial r\) 的项对 \(\mathrm{d}V\) 的积分, 可通过高斯定理变换为面积分; 对气体整个体积的积分为零, 因为在气体所占据区域外 \(f = 0\). 类似地, 含有导数 \(\partial / \partial p\) 的项对 \(\mathrm{d}^3 p\) 的积分, 变成对动量空间中无穷远曲面的积分, 结果同样为零.
 
 因此，熵的变化可表达为
@@ -34,7 +29,6 @@
 % Source PDF p. 25
 这里再作变换 \(\Gamma,\allowbreak \Gamma' \leftrightarrow \Gamma_1,\allowbreak \Gamma'_1\) ，取所得结果与上式之和的一半，并注意到 \(w\) 对两个碰撞粒子的明显对称性，我们得到下列变换公式：
 \begin{equation*}\archiveformula{\int \varphi (\Gamma) C (f) \mathrm{d} \Gamma = \frac{1}{2} \int \left(\varphi + \varphi_{1} - \varphi^{\prime} - \varphi_{1}^{\prime}\right) w^{\prime} f^{\prime} f_{1}^{\prime} \mathrm{d}^{4} \Gamma .}\tag{4.4}\label{eq:4.4}\end{equation*}
-
 特别是， \(\int C(f)\mathrm{d}\Gamma = 0\) ；这里利用 \(C(f)\) 的表达式\eqref{eq:3.7}，我们有
 \begin{equation*}\archiveformula{\int C (f) \mathrm{d} \Gamma = \int w^{\prime} \left(f^{\prime} f_{1}^{\prime} - f f_{1}\right) \mathrm{d}^{4} \Gamma = 0.}\tag{4.5}\label{eq:4.5}\end{equation*}
 
@@ -42,10 +36,8 @@
 \begin{equation*}\archiveformula{\begin{array}{r l} \frac{\mathrm{d} S}{\mathrm{d} t} & = \frac{1}{2} \int w^{\prime} f^{\prime} f_{1}^{\prime} \ln \frac{f^{\prime} f_{1}^{\prime}}{f f_{1}} \mathrm{d}^{4} \Gamma \mathrm{d} V = \\ & = \frac{1}{2} \int w^{\prime} f f_{1} x \ln x \mathrm{d}^{4} \Gamma \mathrm{d} V, \end{array}}\end{equation*}
 其中 \(x = f'f'_1 / ff_1\) 。从这个方程减去等于零的积分\eqref{eq:4.5}的一半，最后变换为
 \begin{equation*}\archiveformula{\frac{\mathrm{d} S}{\mathrm{d} t} = \frac{1}{2} \int w^{\prime} f f_{1} (x \ln x - x + 1) \mathrm{d}^{4} \Gamma \mathrm{d} V.}\tag{4.6}\label{eq:4.6}\end{equation*}
-
 被积函数括号中的函数对所有 \(x > 0\) 都是非负的；当 \(x = 1\) 时它为零，在该点两边都是增加的。根据定义，被积函数中的因子 \(w', f\) 和 \(f_{1}\) 也都是正的。于是我们获得所需结果
 \begin{equation*}\archiveformula{\frac{\mathrm{d} S}{\mathrm{d} t} \geqslant 0,}\tag{4.7}\label{eq:4.7}\end{equation*}
-
-它表达了熵增加定律;等号发生在平衡时①.
+它表达了熵增加定律;等号发生在平衡时\footnote{利用动理方程证明熵增加定律是玻尔兹曼给出的。这是该定律的首次微观证明。当应用于气体时，该定律常被称为 \(H\) 定理，因为玻尔兹曼用符号 \(-H\) 表示熵。}.
 
 我们注意到, 因为\eqref{eq:4.6}中的(从而\eqref{eq:4.3}中的)被积函数是非负的, 所以不仅对 \(\mathrm{d}\Gamma \mathrm{d}V\) 的整个积分\eqref{eq:4.3}是正的, 而且只对 \(\mathrm{d}\Gamma\) 的积分也是正的. 于是, 碰撞使气体每个体积元中的熵都增加. 当然, 这并不意味着在每个体积元中熵本身增加, 因为熵可以由于分子的自由运动而从一个区域传递到另一区域.

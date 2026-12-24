@@ -3,24 +3,19 @@
 % Source PDF p. 115
 按照 \hyperref[sec:10]{\S~10} 中的公式, 总自由能可以表示成对全空间的积分的形式:
 \begin{equation*}\archiveformula{\mathcal{F} = \int F (T, \rho , D) \mathrm{d} V.}\tag{18.1}\label{eq:18.1}\end{equation*}
-
 我们将假定被积函数式内的函数 \(D(\pmb{r})\) 只满足介电体内的方程
 \begin{equation*}\archiveformula{\operatorname{div} \boldsymbol{D} = 0}\tag{18.2}\label{eq:18.2}\end{equation*}
 和在带有给定电荷的导体表面上的条件
 \begin{equation*}\archiveformula{\oint \boldsymbol{D} \cdot \mathrm{d} \boldsymbol{f} = 4 \pi e;}\tag{18.3}\label{eq:18.3}\end{equation*}
-
 % Source PDF p. 116
 这些等式建立了场和场源之间的关系. 此外, 假定函数 \(D(\pmb{r})\) 是任意的, 特别是, 不预先要求它满足第二个场方程 \(\operatorname{rot} E = 0\) (其中 \(E = 4\pi \partial F / \partial D\) ) 和在导体表面上满足 \(\varphi =\) 常数的边界条件. 我们现在证明, 这两个方程可以从积分 \eqref{eq:18.1} 相对于满足方程 \eqref{eq:18.2} 和 \eqref{eq:18.3} 的函数 \(D(\pmb{r})\) 的改变为极小值的条件得到. 应该强调指出, 这种推导的可能性先验上并不显然, 因为求积分 \eqref{eq:18.1} 的极小值时所考虑的场分布, 并不对应于物理上可能的状态 (因为它们并不满足全部场方程); 而在自由能为极小值的热力学条件中, 只有对各种物理上可能的状态才可以相互比较.
 
 在 \eqref{eq:18.2} 和 \eqref{eq:18.3} 式作为附加条件下求积分 \eqref{eq:18.1} 极小值的问题, 可利用拉格朗日乘子法来解决. 依照这种方法, 我们将条件 \eqref{eq:18.2} 的变分乘以某个尚未确定的坐标函数 (用 \(-\varphi/4\pi\) 表示), 而将条件 \eqref{eq:18.3} 的变分乘以一未定的常数因子 (用 \(\varphi_0/4\pi\) 表示), 然后令变分之和等于零:
 \begin{equation*}\archiveformula{\int \delta F \mathrm{d} V - \frac{1}{4 \pi} \int \varphi \operatorname{div} \delta D \mathrm{d} V + \frac{\varphi_{0}}{4 \pi} \oint \delta D \cdot \mathrm{d} f = 0.}\end{equation*}
-
 在第一项中我们写出\footnote{在给定温度情况下自由能有极小值. 变分应该对两个独立量 D 和 \(\rho\) 进行. 但在这里, 我们只对 D 的变分结果感兴趣. 积分 \eqref{eq:18.1} 对密度 \(\rho\) 的变分 (在物体总质量不变的附加条件下) 给出通常的热平衡条件之一, 化学势 \(\zeta\) 为常量.}
 \begin{equation*}\archiveformula{\delta F = \left(\frac{\partial F}{\partial D}\right)_{T, \rho} \cdot \delta D = \frac{1}{4 \pi} E \cdot \delta D,}\end{equation*}
-
 对第二项作分部变换:
 \begin{equation*}\archiveformula{\int \varphi \operatorname{div} \delta D \mathrm{d} V = \oint \varphi \delta D \cdot \mathrm{d} f - \int \delta D \cdot \operatorname{grad} \varphi \mathrm{d} V.}\end{equation*}
-
 结果我们得到
 \begin{equation*}\archiveformula{\int(\boldsymbol{E} + \mathrm{grad} \varphi) \cdot \delta \boldsymbol{D} \mathrm{d} V + \oint (\varphi_{0} - \varphi) \delta \boldsymbol{D} \cdot \mathrm{d} \boldsymbol{f} = 0.}\end{equation*}
 由此得出结论: 在全部体积内, 必须有 \(E = -\operatorname{grad}\varphi\) (因此 rot E = 0), 而在导体表面上, \(\varphi = \varphi_{0} =\) 常数. 这就是对于电场强度的正确方程, 而拉格朗日乘子 \(\varphi\) 则是它的场势.
@@ -28,65 +23,54 @@
 由类似方式可以证明, 对于电感应强度的方程可以从积分
 \begin{equation*}\archiveformula{\widetilde {\mathcal{F}} = \int \widetilde {F} (T, \rho , \pmb {E}) \mathrm{d} V}\end{equation*}
 % Source PDF p. 117
-为极大值的条件得到, 其中函数 \(\boldsymbol{E}(\boldsymbol{r})\) 在 \(E = -\operatorname{grad}\varphi\) 和在导体表面上 \(\varphi =\) 常数两个附加条件下变分 ①. 实际上, 我们有
+为极大值的条件得到, 其中函数 \(\boldsymbol{E}(\boldsymbol{r})\) 在 \(E = -\operatorname{grad}\varphi\) 和在导体表面上 \(\varphi =\) 常数两个附加条件下变分 \footnote{热力学势 \(\widetilde{\mathcal{F}}\) 相对于变量 \(E\) (或 \(D\) ) 有极大值而不是像 \(\mathcal{F}\) 那样有极小值的情况. 具有普遍的特征且可以用以下的推理来解释. 令某一变量 \(x\) 的平衡值 (比如说 \(x = 0\) ) 由热力学平衡条件确定. 此时, 在给定 \(T\) 和 \(V\) 的情况下, 当 \(x = 0\) 时自由能有极小值. 换句话说, 在 \(x = 0\) 点有 \(X \equiv (\partial \mathcal{F} / \partial x)_{V,T} = 0\), 而在这点附近\begin{equation*}\archiveformula{X = \alpha x, \quad \mathcal{F} = \mathcal{F}_{0} + \frac{\alpha}{2} x^{2}, \quad \alpha > 0.}\end{equation*}如果此时引入热力学势 \(\widetilde{\mathcal{F}} = \mathcal{F} - xX\) ，则\begin{equation*}\archiveformula{\tilde{\mathcal{F}} = \mathcal{F}_{0} - \frac{\alpha}{2} x^{2} = \mathcal{F}_{0} - \frac{1}{2 \alpha} X^{2},}\end{equation*}亦即 \(\widetilde{\mathcal{F}}\) 在平衡时相对于 \(x\) 或 \(X\) 有极大值. 但相对于与 \(x\) 无关的任何其他变量 \(y\), \(\widetilde{\mathcal{F}}\) 和 \(\mathcal{F}\) 一样也有极小值.}. 实际上, 我们有
 \begin{equation*}\archiveformula{\begin{array}{r l} & {\delta \widetilde {\mathcal{F}} = \int \frac{\partial \widetilde {F}}{\partial E} \cdot \delta E \mathrm{d} V = \frac{1}{4 \pi} \int D \cdot \nabla \delta \varphi \mathrm{d} V} \\ & {\qquad = \frac{1}{4 \pi} \oint \delta \varphi D \cdot \mathrm{d} f - \frac{1}{4 \pi} \int \delta \varphi \operatorname{div} D \mathrm{d} V = 0.} \end{array}}\end{equation*}
-
 因为在导体表面上 \(\delta \varphi = 0\), 故第一个积分等于零; 由于在导体体积内 \(\delta \varphi\) 是任意的, 从第二个积分可以得到所求方程: \(\operatorname{div} D = 0\).
 
 如果物体没有处在外电场内 (特别是, 不存在带电导体时), 那么可以把热力学平衡条件表述为总自由能 \eqref{eq:18.1} 取绝对 (即无任何条件的) 极小值的条件. 这条件归结为自由能密度 \(F\) 作为独立自变量 \(\pmb{D}\) 的函数取极小值的条件:
 \begin{equation*}\archiveformula{\frac{\partial F}{\partial \pmb {D}} = \frac{\pmb {E}}{4 \pi} = 0,}\end{equation*}
-
-也即是在全部空间内, 电场强度必须等于零. 如果这时能够求出电感应强度分布满足条件 \(\operatorname{div} D = 0\), 则所得到的状态就相应于热力学平衡态②.
+也即是在全部空间内, 电场强度必须等于零. 如果这时能够求出电感应强度分布满足条件 \(\operatorname{div} D = 0\), 则所得到的状态就相应于热力学平衡态\footnote{这里所指的物体是当 E=0 时可能有 \(D\neq0\) (见下一节). 在相反的情况下. 在全部空间内我们直接得到平庸的结果: E=0, D=0.}.
 
 令自由能的一阶变分等于零, 我们只能得到自由能取极小值的必要条件. 而不是充分条件. 要搞清楚充分条件, 必须研究二阶变分. 这些条件具有某些确定的不等式形式 (称为热力学不等式), 众所周知, 它们也是保证物体状态稳定性的条件 (参阅本教程第五卷 §21).
 
 当 \(D = \varepsilon E\) 时, 全部关系式大为简化, 而我们感兴趣的热力学不等式 (与物体的介电性质有关) 变得非常显然. 此时总自由能为
 \begin{equation*}\archiveformula{\mathcal{F}_{0} + \int \frac{D^{2}}{8 \pi \varepsilon} \mathrm{d} V.}\end{equation*}
 
-① 热力学势 \(\widetilde{\mathcal{F}}\) 相对于变量 \(E\) (或 \(D\) ) 有极大值而不是像 \(\mathcal{F}\) 那样有极小值的情况. 具有普遍的特征且可以用以下的推理来解释. 令某一变量 \(x\) 的平衡值 (比如说 \(x = 0\) ) 由热力学平衡条件确定. 此时, 在给定 \(T\) 和 \(V\) 的情况下, 当 \(x = 0\) 时自由能有极小值. 换句话说, 在 \(x = 0\) 点有 \(X \equiv (\partial \mathcal{F} / \partial x)_{V,T} = 0\), 而在这点附近
-\begin{equation*}\archiveformula{X = \alpha x, \quad \mathcal{F} = \mathcal{F}_{0} + \frac{\alpha}{2} x^{2}, \quad \alpha > 0.}\end{equation*}
+% 原注已归入引用处。
+% 原注已归入引用处。
+% 原注已归入引用处。
+% 原注已归入引用处。
+% 原注已归入引用处。
 
-如果此时引入热力学势 \(\widetilde{\mathcal{F}} = \mathcal{F} - xX\) ，则
-\begin{equation*}\archiveformula{\tilde{\mathcal{F}} = \mathcal{F}_{0} - \frac{\alpha}{2} x^{2} = \mathcal{F}_{0} - \frac{1}{2 \alpha} X^{2},}\end{equation*}
-
-亦即 \(\widetilde{\mathcal{F}}\) 在平衡时相对于 \(x\) 或 \(X\) 有极大值. 但相对于与 \(x\) 无关的任何其他变量 \(y\), \(\widetilde{\mathcal{F}}\) 和 \(\mathcal{F}\) 一样也有极小值.
-
-② 这里所指的物体是当 E=0 时可能有 \(D\neq0\) (见下一节). 在相反的情况下. 在全部空间内我们直接得到平庸的结果: E=0, D=0.
-
+% 原注已归入引用处。
 % Source PDF p. 118
 非常清楚, 只有当 \(\varepsilon > 0\) 时它才有极小值; 否则, 使电感应强度 \(D\) 取任意大的值可以使积分无限减小. 因此在这种情况下, 我们实质上没有得到任何新东西, 因为我们已经知道, 介电常量实际上不但必须是正值, 而且还应该大于 1 (参见 \hyperref[sec:14]{\S~14}).
 
 在 D 和 E 的关系为任意的普遍情况下, 必须考虑积分 \eqref{eq:18.1} 的二阶变分, 而且必须同时对 D 和 \(\rho\) 变分 (只保持温度不变). 在各向同性物体内, \(F(T, \rho, D)\) 只与矢量 D 的绝对值有关, 它的三个分量可以独立变分. 选择未变分的矢量 D 的方向为 z 轴. 于是矢量 D 的绝对值的变化可用它的分量的变化表示为 (精确到二次项)
 \begin{equation*}\archiveformula{\delta D = \delta D_{z} + \frac{1}{2 D} [ (\delta D_{x})^{2} + (\delta D_{y})^{2} ].}\end{equation*}
-
 积分 \eqref{eq:18.1} 的一阶变分和二阶变分都包含在表达式
 \begin{equation*}\archiveformula{\int \left\{\frac{\partial F}{\partial D} \delta D + \frac{\partial F}{\partial \rho} \delta \rho + \frac{1}{2} \frac{\partial^{2} F}{\partial D^{2}} (\delta D)^{2} + \frac{\partial^{2} F}{\partial D \delta \rho} \delta D \delta \rho + \frac{1}{2} \frac{\partial^{2} F}{\partial \rho^{2}} (\delta \rho)^{2} \right\} d V}\end{equation*}
-
 之内. 把 \(\delta D\) 代入上式, 归并二阶项后, 得到二阶变分为
 \begin{equation*}\archiveformula{\begin{array}{l} \int \frac{1}{2 D} \frac{\partial F}{\partial D} [ (\delta D_{x})^{2} + (\delta D_{y})^{2} ] \mathrm{d} V + \\ \int \left\{\frac{1}{2} \frac{\partial^{2} F}{\partial D^{2}} (\delta D_{z})^{2} + \frac{\partial^{2} F}{\partial D \delta \rho} \delta D_{z} \delta \rho + \frac{1}{2} \frac{\partial^{2} F}{\partial \rho^{2}} (\delta \rho)^{2} \right\} \mathrm{d} V. \end{array}}\tag{18.4}\label{eq:18.4}\end{equation*}
+
 这里写出的两项是各自独立的．如果 \(\frac{1}{D}\frac{\partial F}{\partial D} >0\) ，则第一项为正．但 \(\frac{\partial F}{\partial D} = \frac{E}{4\pi}\) ，因此视矢量 \(\pmb{D}\) 与矢量 \(\pmb{E}\) 为同向或反向，导数 \(\frac{\partial F}{\partial D}\) 取正值或负值.由此可知，矢量 \(\pmb{D}\) 和 \(\pmb{E}\) 必须是同向的.
 
 \eqref{eq:18.4}式第二项为正值的条件是
 \begin{equation*}\archiveformula{\frac{\partial^{2} F}{\partial \rho^{2}} > 0,}\tag{18.5}\label{eq:18.5}\end{equation*}
 \begin{equation*}\archiveformula{\frac{\partial^{2} F}{\partial \rho^{2}} \frac{\partial^{2} F}{\partial D^{2}} - \left(\frac{\partial^{2} F}{\partial \rho \partial D}\right)^{2} > 0.}\tag{18.6}\label{eq:18.6}\end{equation*}
-
 由于 \(\frac{\partial F}{\partial\rho} = \zeta,\allowbreak \frac{\partial F}{\partial D} = \frac{E}{4\pi}\), 因而其中第一个条件给出
 \begin{equation*}\archiveformula{\left(\frac{\partial \zeta}{\partial \rho}\right)_{D, T} > 0,}\tag{18.7}\label{eq:18.7}\end{equation*}
 而第二个条件可改写成雅可比行列式的形式:
 \begin{equation*}\archiveformula{\frac{\partial \left(\frac{\partial F}{\partial D} , \frac{\partial F}{\partial \rho}\right)}{\partial(D , \rho)} = \frac{1}{4 \pi} \frac{\partial(E , \zeta)}{\partial(D , \rho)} > 0.}\end{equation*}
-
 % Source PDF p. 119
 从自变量 \(D, \rho\) 变换到自变量 \(D, \zeta\), 我们有
 \begin{equation*}\archiveformula{\frac{\partial(E , \zeta)}{\partial(D , \rho)} = \frac{\partial(E , \zeta)}{\partial(D , \zeta)} \frac{\partial(D , \zeta)}{\partial(D , \rho)} = \left(\frac{\partial E}{\partial D}\right)_{\zeta} \left(\frac{\partial \zeta}{\partial \rho}\right)_{D} > 0;}\end{equation*}
-
 鉴于 \eqref{eq:18.7} 式, 这个不等式等价于条件:
 \begin{equation*}\archiveformula{\left(\frac{\partial E}{\partial D}\right)_{\zeta , T} > 0.}\tag{18.8}\label{eq:18.8}\end{equation*}
-
 这样一来, 我们就找到了所寻求的热力学不等式. 电场不存在时, 不等式 \eqref{eq:18.7} 转变为等温压缩率取正值的普通条件 \(\left(\frac{\partial P}{\partial \rho}\right)_T > 0^{①}\). 由不等式 \eqref{eq:18.8} 得出 \(\varepsilon > 0\), 因为 \(E \to 0\) 时电感应强度 \(D \to \varepsilon E\).
 
 不等式 \eqref{eq:18.5} 和 \eqref{eq:18.6} 中第二个不等式是更强的条件: 因为它可以早于第一个不等式被违反, 相反的情况不可能出现. 等式
 \begin{equation*}\archiveformula{\frac{\partial^{2} F}{\partial \rho^{2}} \frac{\partial^{2} F}{\partial D^{2}} - \left(\frac{\partial^{2} F}{\partial \rho \partial D}\right)^{2} = \frac{1}{4 \pi} \frac{\partial(E , \zeta)}{\partial(D , \rho)} = 0}\end{equation*}
-
 对应于所谓的临界态 (参见本教程第五卷 §83). 乘以不为零的因子 \(\frac{\partial(D, \rho)}{\partial(E, \rho)}\) 后, 这一条件可以更方便地写成另一种形式:
 \begin{equation*}\archiveformula{\frac{\partial(E , \zeta)}{\partial(E , \rho)} = \left(\frac{\partial \zeta}{\partial \rho}\right)_{E, T} = 0.}\tag{18.9}\label{eq:18.9}\end{equation*}
 

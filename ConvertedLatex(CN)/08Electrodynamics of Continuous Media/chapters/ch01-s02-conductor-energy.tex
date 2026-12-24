@@ -5,10 +5,8 @@
 \begin{equation*}\archiveformula{\mathcal{U} = \frac{1}{8 \pi} \int \boldsymbol{E}^{2} \mathrm{d} V,}\tag{2.1}\label{eq:2.1}\end{equation*}
 其中积分对导体外的全部空间进行. 用以下方式变换这个积分:
 \begin{equation*}\archiveformula{\mathcal{U} = - \frac{1}{8 \pi} \int \boldsymbol{E} \cdot \mathrm{grad} \varphi \mathrm{d} V = - \frac{1}{8 \pi} \int \mathrm{div} (\varphi \boldsymbol{E}) \mathrm{d} V + \frac{1}{8 \pi} \int \varphi \mathrm{div} \boldsymbol{E} \mathrm{d} V.}\end{equation*}
-
 由于 \eqref{eq:1.4} 式, 右端第二个积分变为零, 而第一个积分可以变换成对包围场的导体表面和对无限远表面的积分. 但是, 由于场在无穷远处衰减得相当快, 因而后一个面积分变成零 (此处假设 \(\varphi\) 中任意常数选择得使无穷远处 \(\varphi = 0\) ). 用下角标 \(a\) 编号导体, 并用 \(\varphi_{a}\) 标记每个导体上恒定电势值, 于是得到\footnote{此处和下面在将体积分变换为面积分时必须注意, \(E_{n}\) 是导体外法线方向的电场分量, 这个方向和进行体积分的区域 (即导体外空间) 的外法线方向相反. 因此, 在变换时积分的正负号改变.}
 \begin{equation*}\archiveformula{\mathcal{U} = \frac{1}{8 \pi} \sum_{a} \oint \varphi E_{n} \mathrm{d} f = \frac{1}{8 \pi} \sum_{a} \varphi_{a} \oint E_{n} \mathrm{d} f.}\end{equation*}
-
 最后, 根据 \eqref{eq:1.10} 式引入导体总电荷 \(e_{a}\), 最终得到表达式
 \begin{equation*}\archiveformula{\mathcal{U} = \frac{1}{2} \sum_{a} e_{a} \varphi_{a}}\tag{2.2}\label{eq:2.2}\end{equation*}
 和点电荷系统的能量表达式类似.
@@ -17,50 +15,40 @@
 \begin{equation*}\archiveformula{e_{a} = \sum_{b} C_{a b} \varphi_{b},}\tag{2.3}\label{eq:2.3}\end{equation*}
 其中量 \(C_{aa}\) 、 \(C_{ab}\) 具有长度量纲并依赖于导体的形状和导体之间的相互位置.量 \(C_{aa}\) 称为电容系数,而量 \(C_{ab}(a\neq b)\) 称为静电感应系数.特别是,如果总共只有一个导体,则 \(e = C\varphi\),其中 \(C\) 是电容;电容的数量级和导体线性尺度相同.用电荷表示电势的逆表达式是
 \begin{equation*}\archiveformula{\varphi_{a} = \sum_{b} C_{a b}^{- 1} e_{b},}\tag{2.4}\label{eq:2.4}\end{equation*}
-
 \archivenote{① 电场平方 \(E^2\) 并不等于导体表面附近以及导体内 (其中 \(\pmb{E} = 0\), 但自然有 \(\overline{\pmb{e}^2} \neq 0\) ) 的实际场的方均值. 在计算积分 \eqref{eq:2.1} 时, 我们因此略去了不感兴趣的导体的内能和电荷与导体表面的亲和能.}
-
 % Source PDF p. 22
 式中系数 \(C_{ab}^{-1}\) 所组成的矩阵是系数 \(C_{ab}\) 所组成的矩阵的逆矩阵.
 
 现在来计算当导体系统中的电荷或电势发生无穷小变化时系统能量的变化. 对初始方程 \eqref{eq:2.1} 作变分, 我们得到
 \begin{equation*}\archiveformula{\delta \mathcal{U} = \frac{\mathbf{1}}{4 \pi} \int \boldsymbol{E} \cdot \delta \boldsymbol{E} \mathrm{d} V.}\end{equation*}
-
 这个表达式可以用两种等价方法进一步变换. 代入 \(E = -\operatorname{grad} \varphi\), 并注意到变分场和初始场一样满足方程 \eqref{eq:1.4} (因而 \(\operatorname{div} \delta E = 0\) ), 于是我们有
 \begin{equation*}\archiveformula{\begin{array}{r l} & {\delta \mathcal{U} = - \frac{1}{4 \pi} \int \mathrm{grad} \varphi \cdot \delta E \mathrm{d} V} \\ & {\qquad = - \frac{1}{4 \pi} \int \mathrm{div} (\varphi \delta E) \mathrm{d} V = \frac{1}{4 \pi} \sum_{a} \varphi_{a} \oint \delta E_{n} \mathrm{d} f,} \end{array}}\end{equation*}
 或者最后写成
 \begin{equation*}\archiveformula{\delta \mathcal{U} = \sum_{a} \varphi_{a} \delta e_{a},}\tag{2.5}\label{eq:2.5}\end{equation*}
-
 也就是我们得到用电荷变化所表示的能量变化. 但是显而易见, 这结果也就是将无穷小电荷 \(\delta e_{a}\) 从无穷远处 (该处电势等于零) 移到给定导体上所必须做的功.
 
 另一方面, 可以写出
 \begin{equation*}\archiveformula{\begin{array}{r l} \delta \mathcal{U} & = - \frac{1}{4 \pi} \int \boldsymbol{E} \cdot \operatorname{grad} \delta \varphi \mathrm{d} V \\ & = - \frac{1}{4 \pi} \int \operatorname{div} (\boldsymbol{E} \delta \varphi) \mathrm{d} V = \frac{1}{4 \pi} \sum_{a} \delta \varphi_{a} \oint E_{n} \mathrm{d} f, \end{array}}\end{equation*}
 或者写成
 \begin{equation*}\archiveformula{\delta \mathcal{U} = \sum_{a} e_{a} \delta \varphi_{a},}\tag{2.6}\label{eq:2.6}\end{equation*}
-
 也就是能量变化可用导体电势变化表示.
 
 公式 \eqref{eq:2.5} 和 \eqref{eq:2.6} 表明, 将能量 \(\mathcal{U}\) 对电荷量求微商, 我们就得到导体的电势, 而 \(\mathcal{U}\) 对电势的导数给出电荷量:
 \begin{equation*}\archiveformula{\frac{\partial \mathcal{U}}{\partial e_{a}} = \varphi_{a}, \quad \frac{\partial \mathcal{U}}{\partial \varphi_{a}} = e_{a}.}\tag{2.7}\label{eq:2.7}\end{equation*}
-
 另一方面, 电势和电荷互为线性函数. 利用 \eqref{eq:2.3} 式, 我们有
 \begin{equation*}\archiveformula{\frac{\partial^{2} \mathcal{U}}{\partial \varphi_{a} \partial \varphi_{b}} = \frac{\partial e_{b}}{\partial \varphi_{a}} = C_{b a},}\end{equation*}
-
 % Source PDF p. 23
 改变微分次序, 我们得到 \(C_{ab}\). 由此可见,
 \begin{equation*}\archiveformula{C_{a b} = C_{b a}}\tag{2.8}\label{eq:2.8}\end{equation*}
-
 (同样地, 有 \(C_{ab}^{-1} = C_{ba}^{-1}\) ). 于是能量 \(\mathcal{U}\) 可以表示成电势或电荷的二次式:
 \begin{equation*}\archiveformula{\mathcal{U} = \frac{1}{2} \sum_{a, b} C_{a b} \varphi_{a} \varphi_{b} = \frac{1}{2} \sum_{a, b} C_{a b}^{- 1} e_{a} e_{b}.}\tag{2.9}\label{eq:2.9}\end{equation*}
 
 这个二次式和初始表达式 \eqref{eq:2.1} 一样, 必须是正定的. 从这一条件可导出系数 \(C_{ab}\) 所满足的各种不等式. 特别是, 全部电容系数都是正的:
 \begin{equation*}\archiveformula{C_{a a} > 0}\tag{2.10}\label{eq:2.10}\end{equation*}
-
 (以及 \(C_{aa}^{-1}>0\) )\footnote{我们也可以证明, 在 \eqref{eq:2.9} 式为正值的条件中还出现不等式: \(C_{aa}C_{bb} > C_{ab}^2\).}.
 
 相反地, 全部静电感应系数都是负的:
 \begin{equation*}\archiveformula{C_{a b} <   0 \quad (a \neq b).}\tag{2.11}\label{eq:2.11}\end{equation*}
-
 从下面简单论证中已可以明显地看出这种情况。假设除其中第 \(a\) 个导体外，全部导体一律接地，也就是说，它们的电势都等于零。于是由第 \(a\) 个带电导体在某一导体 \(b\) 上所感生的电荷等于 \(e_b = C_{ba}\varphi_a\) 。感生电荷的正负号和感应电势的正负号相反，因而 \(C_{ab} < 0\) 。根据静电场电势在导体外不可能达到极大值和极小值，可以更严格地证明这一点。例如，假设唯一未接地的导体的电势为 \(\varphi_a > 0\) 。于是在全部空间内电势也将是正的，只在接地导体上，电势才达到最小值（零值）。由此得出，在接地导体表面，电势的法向导数 \(\frac{\partial\varphi}{\partial n}\) 是正的，而按照\eqref{eq:1.10}式，它们的电荷是负的。
 
 根据类似考虑, 可以确认 \(C_{ab}^{-1} > 0\).
@@ -68,13 +56,11 @@
 导体的静电场能量具有某种极值的性质, 这性质与其说是物理特征, 毋宁说是一种形式性的特征. 为了导出这种性质, 我们想象导体上的电荷分布发生了一无穷小变化 (但每个导体的总电荷不变), 因而电荷也有可能落入导体的内部; 这时我们暂且不管这种电荷分布实际上不可能是稳定的. 现在我们来研究积分
 \begin{equation*}\archiveformula{\mathcal{U} = \frac{1}{8 \pi} \int \boldsymbol{E}^{2} \mathrm{d} V}\end{equation*}
 的相应变化, 这个积分现在必须扩展到全空间, 包括导体本身的体积在内 (因
-
 % Source PDF p. 24
 为电荷移动以后, 电场 E 一般说来在导体内部也不为零). 我们写出
 \begin{equation*}\archiveformula{\begin{array}{r l} \delta \mathcal{U} & = - \frac{1}{4 \pi} \int \mathrm{grad} \varphi \cdot \delta E \mathrm{d} V \\ & = - \frac{1}{4 \pi} \int \mathrm{div} (\varphi \delta E) \mathrm{d} V + \frac{1}{4 \pi} \int \varphi \mathrm{div} \delta E \mathrm{d} V, \end{array}}\end{equation*}
 其中第一个积分变换成对无穷远表面积分以后成为零. 在第二个积分内, 由于\eqref{eq:1.8}式, 我们得到 \(\operatorname{div} \delta E = 4\pi \delta \bar{\rho}\), 因此,
 \begin{equation*}\archiveformula{\delta \mathcal{U} = \int \varphi \delta \overline{{\rho}} \mathrm{d} V}\end{equation*}
-
 但是, 如果 \(\varphi\) 对应于真实的静电场的势, 这个积分为零, 因为在这种情况下在每个导体内部, \(\varphi =\) 常数, 而积分 \(\int \delta \overline{\rho} \mathrm{d}V\) 对导体的全部体积积分后等于零, 因为导体的总电荷保持不变.
 
 由此可见, 和电荷沿导体体积作其他任何分布时所产生的电场能量比较, 真实的静电场能量为极小值\footnote{在此我们就不给出证明我们所指的确是极小值而不是一般的极值的简单论证了.} (汤姆孙定理).
@@ -86,7 +72,6 @@
 用公式 \eqref{eq:2.9} 来计算各个导体彼此分开有限距离的导体系统的能量是非常方便的. 但是, 要计算处于均匀外电场 \(\mathfrak{C}\) (可以想象为由无穷远处电荷所产生的) 中的未带电导体的能量, 则需要作特别研究. 根据 \eqref{eq:2.2} 式, 这一能量等于 \(\mathcal{U} = e\varphi / 2\), 其中 \(e\) 是产生电场的远处电荷, 而 \(\varphi\) 是所研究导体在电荷 \(e\) 所在点处所产生的电势 (从 \(\mathcal{U}\) 内消去了电荷 \(e\) 在其自身产生的场内的能量, 因为它与我们要计算的导体能量无关). 导体的电荷虽然等于零, 但在外电场作用下, 导体得到电偶极矩, 我们用 \(\mathcal{P}\) 表示它. 大家知道, 电偶极子在离其很大距离 r 处的场势是 \(\varphi = P \cdot r / r^{3}\). 因此
 % Source PDF p. 25
 \begin{equation*}\archiveformula{\mathcal{U} = \frac{e}{2 r^{3}} \mathcal{P} \cdot \boldsymbol{r}.}\end{equation*}
-
 但是 \(-e\boldsymbol{r} / r^3\) 正是电荷 \(e\) 所产生的电场强度 \(\mathfrak{C}\). 所以
 \begin{equation*}\archiveformula{\mathcal{U} = - \frac{1}{2} \mathcal{P} \cdot \mathfrak{C}.}\tag{2.12}\label{eq:2.12}\end{equation*}
 

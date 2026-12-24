@@ -4,51 +4,39 @@
 朗道阻尼的热力学可逆性, 在称为等离体回波的一些不寻常非线性现象中显现出来. 这些现象是由分布函数的无阻尼振荡\eqref{eq:34.16}引起, 它们在等离体中密度(和场)微扰的无碰撞弛豫后仍继续存在. 它们的起源本质上是运动学的, 与等离体中自洽电场的存在无关. 我们首先用无碰撞不带电粒子气体的例子来阐明.
 
 设初始瞬间规定了气体中的微扰,使得分布函数沿 x 方向周期性变化
-
-\archivenote{① 如果初始函数 \(g_{k}(p_{x})\) 有一奇点，相竞争的 \(\omega\) 值不仅包括 \(\varepsilon_{1}(\omega, k)\) 的零点，而且还包括由\eqref{eq:34.13}中积分的奇点引起的 \(\varphi_{\omega k}\) 的奇点。尤其是，如果 \(g_{k}\) 在实轴上有一奇点（例如折点），于是 \(\varphi_{\omega k}\) 将有在实值 \(\omega = k\nu_{x}\) 处的一个奇点。这种微扰（无碰撞等离体中！）一般并不受阻尼。}
-
+% 原注已归入引用处。
 \archivenote{② 若“相速” \(\omega_{k}^{\prime} / k\) 位于热速率主要范围以外，可能提出关于大阻尼源自何处的问题。然而，事实上，当 \(\gamma > \omega^{\prime}\) 时，比值 \(\omega^{\prime} / k\) 一般不应称为相速。如果我们再次把形式为 \(e^{-i\omega 't} e^{-\gamma t}\) 的函数展成傅里叶积分，它将包含具有从0至 \(\gamma\) 的全部频率的分量，因此具有从0至 \(\sim \gamma / k\) 的“相速”。}
-
-\archivenote{③ 然而,我们可预先注意到,大 \(t\) 时分布函数的振荡性质导致有效库仑碰撞数的大量增加,从而加速了微扰的最终被阻尼(见 \hyperref[sec:41]{\S~41} 习题).}
-
+% 原注已归入引用处。
 % Source PDF p. 144
 \begin{equation*}\archiveformula{\delta f = A_{1} \cos (k_{1} x) \cdot f_{0} (p), \quad \text{\text{当}} t = 0,}\tag{35.1}\label{eq:35.1}\end{equation*}
 而在空间每一点就速率来说仍是麦克斯韦分布(在本节中, p = mv 表示动量的 x 分量, 而假设分布函数已经对 \(p_{y}\) 和 \(p_{x}\) 积分过了). 气体密度的微扰, 即积分 \(\int \delta f \, dp\) (同一瞬间 t = 0 时) 沿 x 方向按相同方式变化. 随后, 分布函数的微扰将按
-\begin{equation*}\archiveformula{\delta f = A_{1} \cos k_{1} (x - v t) f_{0} (p)}\tag{35.2}\label{eq:35.2}\end{equation*}
-
+\begin{equation*}\archiveformula{\delta f = A_{1} \cos k_{1} (x - v t) f_{0} (p)}\tag{35.2}\label{eq:35.2}\end{equation*}\vspace{-3pt}
 变化, 它相当于每个粒子沿 \(x\) 方向以自身速率 \(v\) 自由运动. 然而, 密度微扰是受阻尼的 (在时间 \(\sim 1 / (k_1 v_T)\) 内), 因为积分 \(\int \delta f \mathrm{d} p\) 靠被积表达式中的速率振荡因子 \(\cos [k_1(x - vt)]\) 而变小. 在时间 \(t >> 1 / (k_1 v_T)\) 时, 这个阻尼的渐近形式为下列表达式:
 \begin{equation*}\archiveformula{\delta N = \int \delta f d p \propto \exp \left(- \frac{1}{2} k_{1}^{2} v_{T}^{2} t^{2}\right)}\tag{35.3}\label{eq:35.3}\end{equation*}
-
 (利用鞍点法对积分进行估计).
 
 现在令分布函数在某时刻 \(t = \tau >> 1 / (k_1 v_T)\) 以振幅 \(A_2\) 和某个新波数 \(k_2 > k_1\) 再次进行调制. 结果所得密度微扰也是受阻尼的（在时间 \(\sim 1 / (k_2 v_T)\) 内），但在时刻
 \begin{equation*}\archiveformula{\tau^{\prime} = \frac{k_{2}}{k_{2} - k_{1}} \tau}\tag{35.4}\label{eq:35.4}\end{equation*}
-
 重新出现.的确,第二次调制在分布函数中 \((t=\tau\) 时刻)产生一个二阶项,形式为
 \begin{equation*}\archiveformula{\delta f^{(2)} = A_{1} A_{2} \cos (k_{1} x - k_{1} v \tau) \cos (k_{2} x) f_{0} (p).}\tag{35.5}\label{eq:35.5}\end{equation*}
-
 这个微扰当 \(t > \tau\) 时的进一步发展使它变成
 \begin{equation*}\archiveformula{\begin{array}{r l} \delta f^{(2)} & = A_{1} A_{2} f_{0} (p) \cos [ k_{1} x - k_{1} v t ] \cos [ k_{2} x - k_{2} v (t - \tau) ] = \\ & = \frac{1}{2} A_{1} A_{2} f_{0} (p) \left\{\cos [ (k_{2} - k_{1}) x - (k_{2} - k_{1}) v t + k_{2} v \tau ] + \right. \\ & \quad \left. + \cos [ (k_{2} + k_{1}) x - (k_{2} + k_{1}) v t + k_{2} v \tau ] \right\}. \end{array}}\end{equation*}
-
 现在我们看到，在 \(t = \tau'\) 时刻，第一项对 \(v\) 的振荡依存性消失了，所以这项对具有波数 \(k_{2} - k_{1}\) 的气体密度微扰给出有限的贡献。因此，结果产生的回波在时间 \(\sim 1 / [v_T(k_2 - k_1)]\) 内是受阻尼的，这个阻尼的最后阶段遵循类似于\eqref{eq:35.3}的形式。
 
 现在让我们转到研究电子等离体中的这个现象（R. W. Gould, T. M. O'Neil, J. H. Malmberg, 1967）。它的机理仍如前所述，但由于自洽场的影响，具体阻尼律改变了。
 
 我们将假定,微扰是由(归因于“外赋”电荷的)某个外势 \(\varphi^{ex}\) 的脉冲产生的,在 t=0 和 \(t=\tau\) 施加于等离体:
 \begin{equation*}\archiveformula{\varphi^{\mathrm{ex}} = \varphi_{1} \delta(t) \cos (k_{1} x) + \varphi_{2} \delta(t - \tau) \cos (k_{2} x),}\tag{35.6}\label{eq:35.6}\end{equation*}
-
 同时假定 \(k_{2} > k_{1}\) 和 \(\tau >> 1 / (k_{1}v_{T}), 1 / \gamma(k_{1})\) （其中 \(\gamma(k)\) 是朗道阻尼率）.
 
 % Source PDF p. 145
 分布函数的微扰 \((f = f_0 + \delta f)\) 满足无碰撞动理方程，至二阶项具有形式
 \begin{equation*}\archiveformula{\frac{\partial \delta f}{\partial t} + v \frac{\partial \delta f}{\partial x} + e \frac{\partial \varphi}{\partial x} \frac{\mathrm{d} f_{0}}{\mathrm{d} p} = - e \frac{\partial \varphi}{\partial x} \frac{\partial \delta f}{\partial p}.}\tag{35.7}\label{eq:35.7}\end{equation*}
-
 同时，等离体中产生的场的势 \(\varphi\) （包括“外赋”部分 \(\varphi^{\mathrm{ex}}\) )满足方程
 \begin{equation*}\archiveformula{\Delta (\varphi - \varphi^{\mathrm{ex}}) = 4 \pi e \int \delta f \mathrm{d} p.}\tag{35.8}\label{eq:35.8}\end{equation*}
 
 我们将寻求这些方程的傅里叶积分形式的解
 \begin{equation*}\archiveformula{\begin{array}{l} \delta f = \int f_{\omega^{\prime} k^{\prime}} \mathrm{e}^{\mathrm{i} (k^{\prime} x - \omega^{\prime} t)} \frac{\mathrm{d} \omega^{\prime} \mathrm{d} k^{\prime}}{(2 \pi)^{2}}, \\ \varphi = \int \varphi_{\omega^{\prime \prime} k^{\prime \prime}} \mathrm{e}^{\mathrm{i} (k^{\prime \prime} x - \omega^{\prime \prime} t)} \frac{\mathrm{d} \omega^{\prime \prime} \mathrm{d} k^{\prime \prime}}{(2 \pi)^{2}}. \end{array}}\end{equation*}
-
 将这些表达式代入,然后用 \(\mathrm{e}^{-\mathrm{i}(kx-\omega t)}\) 乘方程\eqref{eq:35.7}和\eqref{eq:35.8}并对 dxdt 积分,我们得到
 \begin{equation*}\archiveformula{\begin{array}{r l} (k v - \omega) f_{\omega k} + e k \varphi_{\omega k} \frac{\mathrm{d} f_{0}}{\mathrm{d} p} & = \\ & = - e \int(k - k^{\prime}) \varphi_{\omega - \omega^{\prime}, k - k^{\prime}} \frac{\mathrm{d} f_{\omega^{\prime} k^{\prime}}}{\mathrm{d} p} \frac{\mathrm{d} \omega^{\prime} \mathrm{d} k^{\prime}}{(2 \pi)^{2}}, \end{array}}\tag{35.9}\label{eq:35.9}\end{equation*}  \begin{equation*}\archiveformula{- k^{2} \varphi_{\omega k} = 4 \pi e \int f_{\omega k} \mathrm{d} p - k^{2} \varphi_{\omega k}^{\mathrm{ex}},}\tag{35.10}\label{eq:35.10}\end{equation*}
 其中
@@ -63,7 +51,6 @@
 \begin{equation*}\archiveformula{k^{2} \varphi_{\omega k}^{(2)} = - 4 \pi e \int f_{\omega k}^{(2)} \mathrm{d} p,}\tag{35.13}\label{eq:35.13}\end{equation*}
 其中
 \begin{equation*}\archiveformula{I_{\omega k} = - e \int(k - k^{\prime}) \varphi_{\omega - \omega^{\prime}, k - k^{\prime}}^{(1)} f_{\omega^{\prime} k^{\prime}}^{(1)} \frac{\mathrm{d} \omega^{\prime} \mathrm{d} k^{\prime}}{(2 \pi)^{2}}.}\tag{35.14}\label{eq:35.14}\end{equation*}
-
 我们感兴趣的效应,即具有波数为 \(k_{2}-k_{1}\) 的回波,将被包括在\eqref{eq:35.12}右边含有\(\delta[k\pm (k_2 - k_1)]\) 的项中. 让我们将表达式 \(I_{\omega k}\) 中的这些项收集在一起. 在 \(t = \tau\) 时刻, 归因于 \(t = 0\) 时刻所施加的脉冲 \(\varphi_{1}\) 的微扰 \(\varphi^{(1)}\) 早已受阻尼掉. 因此很明显, 在将\eqref{eq:35.11}代入\eqref{eq:35.14}时, 我们仅必须考虑到 \(\varphi_{\omega k}^{(1)}\) 中的 \(\varphi_{2}\) 项, 于是具有形式
 % Source PDF p. 146
 \begin{equation*}\archiveformula{I_{\omega k} = I_{\omega} \left(k_{1}, k_{2}\right) \delta \left(k - k_{2} + k_{1}\right) + I_{\omega} \left(- k_{1}, - k_{2}\right) \delta \left(k + k_{2} - k_{1}\right)}\tag{35.15}\label{eq:35.15}\end{equation*}
@@ -76,12 +63,10 @@
 
 回到方程\eqref{eq:35.12}和\eqref{eq:35.13}，并用由前者得出的 \(f_{\omega k}^{(2)}\) 代入后者，我们求得
 \begin{equation*}\archiveformula{\varphi_{\omega k}^{(2)} = - \frac{4 \pi e}{k^{2} \varepsilon_{1} (\omega , k)} \int_{- \infty}^{\infty} \frac{\mathrm{d} I_{\omega k}}{\mathrm{d} p} \frac{\mathrm{d} p}{k v - \omega - \mathrm{i} 0}.}\tag{35.18}\label{eq:35.18}\end{equation*}
-
 在计算导数 \(dI_{\omega k}/dp\) 时，仅对\eqref{eq:35.17}中的指数因子求导，因为 \(k_{1}v_{T}\tau >>1\).
 
 现在集合所得表达式\eqref{eq:35.15}—\eqref{eq:35.18}，并完成傅里叶逆变换，我们得到所要的具有波数 \(k_{3}=k_{2}-k_{1}\) 的回波势的下列形式
 \begin{equation*}\archiveformula{\varphi^{(2)} (t, x) = \operatorname{Re} \left\{A (t) \mathrm{e}^{\mathrm{i} k_{3} x} \right\}.}\tag{35.19}\label{eq:35.19}\end{equation*}
-
 振幅 \(A(t)\) 将立即写成当 \(t - \tau \to \infty\) 时的渐近极限. 在该极限, 对 \(\omega\) 的积分仅由极点 \(\omega = k_3 v - \mathrm{i}0\) 处被积表达式的残数确定. 最后结果我们求得
 \begin{equation*}\archiveformula{A (t) = - \mathrm{i} \pi e^{3} \varphi_{1} \varphi_{2} \tau \frac{k_{1}^{2} k_{2}}{k_{3}^{2}} \int_{- \infty}^{\infty} \frac{\mathrm{d} f_{0}}{\mathrm{d} p} \frac{\mathrm{e}^{- \mathrm{i} v k_{3} (t - \tau^{\prime})} \mathrm{d} p}{\varepsilon_{1} (k_{3} v , k_{3}) \varepsilon_{1} (- k_{1} v , k_{1}) \varepsilon_{1} (k_{2} v , k_{2})}.}\tag{35.20}\label{eq:35.20}\end{equation*}
 % Source PDF p. 147
@@ -97,8 +82,6 @@
 
 这些计算忽略了碰撞. 因此, 定量公式\eqref{eq:35.20}的适用性条件要求, 在给定时刻 \(t\), 分布函数的振荡尚未被碰撞的影响所阻尼掉. 提前借助于 \hyperref[sec:41]{\S~41} 习题中将要得到的结果, 我们可以将这个条件表述为
 \begin{equation*}\archiveformula{\nu (v_{T}) (k v_{T})^{2} t^{3} <   <   1,}\tag{35.22}\label{eq:35.22}\end{equation*}
-
 \archivenote{① 这意味着所有波数 \(k \ll 1 / a_{\mathrm{e}}\) 。于是 \(\gamma(k)\) 是指数式小量，并随 \(k\) 的增加而减小。因为 \(k_{3} < k_{2}\) ，从而位于使 \(\varepsilon_{1}(k_{2}v, k_{2}) = 0\) 的极点肯定比位于使 \(\varepsilon_{1}(k_{3}v, k_{3}) = 0\) 的极点更远离实轴。}
-
 % Source PDF p. 148
 其中 \(\nu(v_{T})\) 是对于一个电子的库仑碰撞的平均频率.

@@ -1,37 +1,31 @@
 \setcounter{section}{110}\section{The Gaussian distribution for more than one variable}\label{sec:111}
 
 % Source PDF p. 353
-In \hyperref[sec:110]{\S~110} we have discussed the probability of a deviation of any one thermodynamic quantity from its mean value, disregarding the values of other quantities. In a similar manner we can determine the probability of a simultaneous deviation of several thermodynamic quantities from their mean values. Let these deviations be denoted by \(x_{1}, x_{2}, \ldots, x_{n}\).
+In \hyperref[sec:110]{\S~110} we have discussed the probability of a deviation of any one thermodynamic quantity from its mean value, after eliminating the other variables\footnote{At the leading thermodynamic order, omitting the other variables amounts to maximizing the entropy over them at fixed \(x\). The exact marginal distribution integrates over those variables.}. In a similar manner we can determine the probability of a simultaneous deviation of several thermodynamic quantities from their mean values. Let these deviations be denoted by \(x_{1}, x_{2}, \ldots, x_{n}\).
 
 We define the entropy \(S(x_1, \ldots, x_n)\) as a function of the quantities \(x_1, x_2, \ldots, x_n\) and write the probability distribution in the form \(w \, \mathrm{d}x_1 \ldots \mathrm{d}x_n\), with \(w\) given by \eqref{eq:110.1}. Let \(S\) be expanded in powers of the \(x_i\); as far as the second-order terms, the difference \(S - S_0\) is a negative-definite quadratic form:
 \begin{equation*}\archiveformula{S - S_{0} = - \frac{1}{2} \sum_{i, k = 1}^{n} \beta_{i k} x_{i} x_{k}}\end{equation*}
-
-(clearly \(\beta_{ik} = \beta_{kl}\) ). In the rest of this section we shall omit the summation sign, and summation from 1 to \(n\) over all repeated suffixes will be implied. Thus we write
+(clearly \(\beta_{ik}=\beta_{ki}\) ). In the rest of this section we shall omit the summation sign, and summation from 1 to \(n\) over all repeated suffixes will be implied. Thus we write
 \begin{equation*}\archiveformula{S - S_{0} = - \frac{1}{2} \beta_{i k} x_{i} x_{k}.}\tag{111.1}\label{eq:111.1}\end{equation*}
 
-† It is, of course, implied that the function \(\phi(x)\) does not vary greatly for values of \(x \sim \langle x^{2} \rangle^{1/2}\), and that the derivative \(d\phi/dx\) is not zero at x = 0.
+% The linearization assumption belongs to §110.
 
-‡ This means that the function \(S(x)\) used in \hyperref[sec:110]{\S~110} was the greatest possible value of the entropy for the given non-equilibrium value of x.
-
+% The marginal entropy assumption follows the first sentence.
 % Source PDF p. 354
 Substituting this expression in \eqref{eq:110.1}, we obtain for the required probability distribution
 \begin{equation*}\archiveformula{w = A e^{- \frac{1}{2} \beta_{i k} x_{i} x_{k}}.}\tag{111.2}\label{eq:111.2}\end{equation*}
-
 The constant \(A\) is determined from the normalisation condition
 \begin{equation*}\archiveformula{\int w \mathrm{d} x_{1} \dots \mathrm{d} x_{n} = 1.}\end{equation*}
-
 Here, for the same reason as in \hyperref[sec:110]{\S~110}, the integration over each \(x_{i}\) can be taken from \(-\infty\) to \(\infty\). To calculate this integral we proceed as follows. The linear transformation
 \begin{equation*}\archiveformula{x_{i} = a_{i k} x_{k}^{\prime}}\tag{111.3}\label{eq:111.3}\end{equation*}
 of \(x_1, x_2, \ldots, x_n\) converts the quadratic form \(\beta_{lk}x_lx_k\) into a sum of squares \(x_l'x_l'\). In order that
 \begin{equation*}\archiveformula{\beta_{i k} x_{i} x_{k} = x_{i}^{\prime} x_{i}^{\prime} \equiv x_{i}^{\prime} x_{k}^{\prime} \delta_{i k}}\end{equation*}
 should be valid, the transformation coefficients must satisfy the relations
 \begin{equation*}\archiveformula{\beta_{i k} a_{i l} a_{k m} = \delta_{l m}.}\tag{111.4}\label{eq:111.4}\end{equation*}
-
 The determinant of the matrix of quantities on the left of this equation is the product of the determinant \(\beta = |\beta_{ik}|\) and two determinants \(a = |a_{ik}|\). The determinant \(|\delta_{ik}| = 1\). The above relation therefore shows that
 \begin{equation*}\archiveformula{\beta a^{2} = 1.}\tag{111.5}\label{eq:111.5}\end{equation*}
-
-The Jacobian of the linear transformation from the variables \(x_{i}\) to the \(x_{i}'\) is a constant, the determinant \(a\). After the transformation, therefore, the normalisation integral separates into a product of \(n\) identical integrals and, using \eqref{eq:111.5}, we find
-\begin{equation*}\archiveformula{A a \left[ \int_{- \infty}^{\infty} \exp \left(- \frac{1}{2} x^{\prime 2}\right) d x^{\prime} \right]^{n} = \frac{A}{\sqrt{\beta}} (2 \pi)^{n / 2} = 1.}\end{equation*}
+The absolute Jacobian for \(\mathbf x=A\mathbf x^\prime\) from the variables \(x_i^\prime\) to the \(x_i\) is the constant \(|a|\). After the transformation, therefore, the normalisation integral separates into a product of \(n\) identical integrals and, using \eqref{eq:111.5}, we find
+\begin{equation*}\archiveformula{A |a| \left[ \int_{- \infty}^{\infty} \exp \left(- \frac{1}{2} x^{\prime 2}\right) d x^{\prime} \right]^{n} = \frac{A}{\sqrt{\beta}} (2 \pi)^{n / 2} = 1.}\end{equation*}
 
 Thus we obtain finally the Gaussian distribution for more than one variable in the form
 \begin{equation*}\archiveformula{w = \frac{\sqrt{\beta}}{(2 \pi)^{n / 2}} \exp \left(- \frac{1}{2} \beta_{i k} x_{i} x_{k}\right).}\tag{111.6}\label{eq:111.6}\end{equation*}
@@ -39,37 +33,33 @@ Thus we obtain finally the Gaussian distribution for more than one variable in t
 Let us define the quantities
 \begin{equation*}\archiveformula{X_{i} = - \partial S / \partial x_{i} = \beta_{i k} x_{k},}\tag{111.7}\label{eq:111.7}\end{equation*}
 % Source PDF p. 355
-which we refer to as thermodynamically conjugate to the \(x_{i};^{\dagger}\) and let us determine the mean values of the products \(x_{i}X_{k}\):
-\begin{equation*}\archiveformula{\langle x_{l} X_{k} \rangle = \frac{\sqrt{\beta}}{(2 \pi)^{n / 2}} \int \dots \int x_{l} \beta_{k l} x_{l} \exp \left(- \frac{1}{2} \beta_{i k} x_{l} x_{k}\right) d x_{1} \dots d x_{n}.}\end{equation*}
-
+which are thermodynamically conjugate to \(x_i\)\footnote{The linear conjugacy is reciprocal. Regarding \(S\) as a function of \(\mathbf X\) gives\begin{equation*}\archiveformula{x_i=-\partial S/\partial X_i.}\tag{111.7a}\label{eq:111.7a}\end{equation*}Indeed, \(\mathrm dS=-X_i\,\mathrm dx_i=-x_i\,\mathrm dX_i\) by the symmetry of \(\beta\).}. Let us determine the mean values of the products \(x_{i}X_{k}\):
+\begin{equation*}\archiveformula{\langle x_iX_k\rangle = \frac{\sqrt{\beta}}{(2 \pi)^{n / 2}} \int \dots \int x_i\beta_{k\ell}x_\ell \exp\!\left(-\tfrac12\beta_{jm}x_jx_m\right) d x_{1} \dots d x_{n}.}\end{equation*}
 To calculate the integral, let us assume for the moment that the mean values \(\overline{x}_{i}\) are not zero but \(x_{i0}\), say. Then in \eqref{eq:111.6} \(x_{i}\) must be replaced by \(x_{i}-x_{i0}\), and the definition of the mean gives
-\begin{equation*}\archiveformula{\overline{{{x}}}_{i} = \frac{\sqrt{\beta}}{(2 \pi)^{n / 2}} \int \dots \int x_{i} \exp \left[ - \frac{1}{2} \beta_{i k} (x_{i} - x_{i 0}) (x_{k} - x_{k 0}) \right] d x_{1} \dots d x_{n} = x_{i 0}.}\end{equation*}
-
+\begin{equation*}\archiveformula{\overline{{{x}}}_{i} = \frac{\sqrt{\beta}}{(2 \pi)^{n / 2}} \int \dots \int x_{i} \exp \left[ - \frac{1}{2} \beta_{jm}(x_j-x_{j0})(x_m-x_{m0}) \right] d x_{1} \dots d x_{n} = x_{i 0}.}\end{equation*}
 Differentiating this equation with respect to \(x_{k0}\) and then again putting all the \(x_{j0}\) equal to zero, we have \(\delta_{ik}\) on the right and the required integral on the left.
 
 Thus we find
 \begin{equation*}\archiveformula{\langle x_{i} X_{k} \rangle = \delta_{i k}.}\tag{111.8}\label{eq:111.8}\end{equation*}
-
-Substituting \eqref{eq:111.7} gives \(\beta_{kl}\langle x_i x_i\rangle = \delta_{lk}\), whence
+Substituting \eqref{eq:111.7} gives \(\beta_{k\ell}\langle x_i x_\ell\rangle=\delta_{ik}\), whence
 \begin{equation*}\archiveformula{\langle x_{i} x_{k} \rangle = \beta_{i k}^{- 1},}\tag{111.9}\label{eq:111.9}\end{equation*}
 where \(\beta^{-1}_{ik}\) is an element of the matrix inverse to \(\beta_{ik}\).
 
 Lastly, let us determine \(\langle X_{i}X_{k}\rangle\). According to \eqref{eq:111.7} and \eqref{eq:111.8},
-i.e.
+% The following equation gives the contraction.
 
-\begin{equation*}\archiveformula{\begin{array}{c} \langle X_{i} X_{k} \rangle = \beta_{i l} \langle x_{i} X_{k} \rangle = \beta_{i l} \delta_{l k}, \\ \langle X_{i} X_{k} \rangle = \beta_{l k}. \end{array}}\tag{111.10}\label{eq:111.10}\end{equation*}
+\begin{equation*}\archiveformula{\langle X_iX_k\rangle=\beta_{i\ell}\langle x_\ell X_k\rangle=\beta_{i\ell}\delta_{\ell k}=\beta_{ik}.}\tag{111.10}\label{eq:111.10}\end{equation*}
 
 It is easy to determine also the mean square fluctuation of any function \(\phi(x_1, \ldots, x_n)\). Since the deviations from the mean values are small, \(\Delta\phi = (\partial\phi/\partial x_i)\Delta x_i\), where the \(\partial\phi/\partial x_i\) denote the values of the derivatives for \(x_1 = \ldots = x_n = 0\). Hence
 \begin{equation*}\archiveformula{\langle (\varDelta \phi)^{2} \rangle = \frac{\partial \phi}{\partial x_{i}} \frac{\partial \phi}{\partial x_{k}} \langle x_{i} x_{k} \rangle = \frac{\partial \phi}{\partial x_{i}} \frac{\partial \phi}{\partial x_{k}} \beta_{i k}^{- 1}.}\tag{111.11}\label{eq:111.11}\end{equation*}
 
 If the fluctuations of any two of the \(x_{i}\) ( \(x_{1}\) and \(x_{2}\), say) are statistically independent, the mean value \(\langle x_{1}x_{2}\rangle\) is equal to the product of the mean
-
-† Note that, with the linear relation \eqref{eq:111.7}, the conjugacy is reciprocal: if the same entropy is expressed in terms of the quantities \(X_{i}\), then
-\begin{equation*}\archiveformula{x_{i} = - \partial S / \partial X_{i},}\tag{111.7a}\label{eq:111.7a}\end{equation*}
-since, from \eqref{eq:111.7},
-\begin{equation*}\archiveformula{\mathrm{d} S = - X_{k} \mathrm{d} x_{k} = - \beta_{k i} x_{i} \mathrm{d} x_{k} = - x_{i} \mathrm{d} (\beta_{i k} x_{k}) = - x_{i} \mathrm{d} X_{i}.}\end{equation*}
+%
+% The reciprocal conjugacy follows the definition of X.
+%
+%
+%
 % Source PDF p. 356
 values \(\overline{x}_1\) and \(\overline{x}_2\); since each of these is zero, so is \(\langle x_1x_2\rangle\), and from \eqref{eq:111.9} this implies that \(\beta^{-1}_{12} = 0\). It is easy to see that for a Gaussian distribution the converse theorem is also valid: if \(\langle x_1x_2\rangle = 0\) (i.e. \(\beta^{-1}_{12} = 0\) ), the fluctuations of \(x_1\) and \(x_2\) are statistically independent. For the probability distribution \(w_{12}\) of the quantities \(x_1\) and \(x_2\) is obtained by integrating the distribution \eqref{eq:111.6} over all the other \(x_i\); the result is an expression of the form
 \begin{equation*}\archiveformula{w_{12} = \text{ constant } \times \exp \left\{- \frac{1}{2} \beta_{11}^{\prime} x_{1}^{2} - \beta_{12}^{\prime} x_{1} x_{2} - \frac{1}{2} \beta_{22}^{\prime} x_{2}^{2} \right\}}\end{equation*}
-
-(where the coefficients \(\beta_{ik}^{\prime}\) are in general different from the corresponding \(\beta_{ik}\) ). Applying formula \eqref{eq:111.9} to this distribution, we find that \(\langle x_1x_2\rangle = \beta_{12}^{\prime -1}\). If \(\langle x_1x_2\rangle = 0\), then \(\beta_{12}^{\prime -1} = 0\). But for a matrix of order two the vanishing of the inverse matrix element \(\beta_{12}^{\prime -1}\) implies that of the element \(\beta_{12}^{\prime}\). Thus \(w_{12}\) separates into a product of two independent Gaussian distributions for the quantities \(x_{1}\) and \(x_{2}\), which are therefore statistically independent.
+(where the coefficients \(\beta_{ik}^{\prime}\) are in general different from the corresponding \(\beta_{ik}\) ). Applying formula \eqref{eq:111.9} to this distribution, we find that \(\langle x_1x_2\rangle = \beta_{12}^{\prime -1}\). If \(\langle x_1x_2\rangle = 0\), then \(\beta_{12}^{\prime -1} = 0\). But for a matrix of order two the inverse off-diagonal element vanishes precisely when \(\beta^\prime_{12}=0\)\footnote{For a symmetric two-by-two precision matrix, the inverse element is \((\beta^{\prime-1})_{12}=-\beta^\prime_{12}/\det\beta^\prime\).}. Thus \(w_{12}\) separates into a product of two independent Gaussian distributions for the quantities \(x_{1}\) and \(x_{2}\), which are therefore statistically independent.

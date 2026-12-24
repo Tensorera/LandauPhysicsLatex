@@ -7,14 +7,12 @@
 
 为了证明这个结论, 我们利用以下形式的欧拉方程:
 \begin{equation*}\archiveformula{\frac{1}{2} \nabla v^{2} - \pmb {v} \times \mathrm{rot} \pmb {v} = - \frac{1}{\rho} \nabla p}\end{equation*}
-
 (请对比 \eqref{eq:2.10}), 即
 \begin{equation*}\archiveformula{\nabla \left(w + \frac{v^{2}}{2}\right) - \boldsymbol{v} \times \operatorname{rot} \boldsymbol{v} = T \nabla s,}\end{equation*}
 这里已经应用了热力学关系式 \(\mathrm{d}w = T\mathrm{d}s + \mathrm{d}p / \rho\) 但是，在激波前面的势流中 \(w + v^{2} / 2 = \mathrm{const}\) ，而这个量在激波上连续，所以它在激波后面处处相同，于是
 \begin{equation*}\archiveformula{\boldsymbol{v} \times \operatorname{rot} \boldsymbol{v} = - T \nabla s.}\tag{114.1}\label{eq:114.1}\end{equation*}
 
 激波前面的势流是等熵的. 在任意激波的一般情形下, 熵的间断值在整个激波面上是变化的, 在激波后面的区域内, 梯度 \(\nabla s \neq 0\), 所以 \(\operatorname{rot} v\) 也不为零.
-
 % Source PDF p. 502
 但是, 如果激波是等强度的, 则熵的间断值也是常量, 所以激波后面的流动也是等熵的, 即 \(\nabla s = 0\). 由此可知, 或者 \(\operatorname{rot} \pmb{v} = 0\), 或者矢量 \(\pmb{v}\) 与 \(\operatorname{rot} \pmb{v}\) 处处彼此平行. 但后者是不可能的, 因为 \(\pmb{v}\) 在激波上总有非零的法向分量, 而 \(\operatorname{rot} \pmb{v}\) 的法向分量为零 (rot \(\pmb{v}\) 的法向分量是由速度切向分量的切向导数给出的, 而速度的切向分量在间断面上连续).
 
@@ -22,22 +20,17 @@
 
 对于任意的定常有势可压缩气流，我们来推导速度势的一般方程。为此，利用欧拉方程
 \begin{equation*}\archiveformula{(\pmb {v} \cdot \nabla) \pmb {v} = - \frac{\nabla p}{\rho} = - \frac{c^{2}}{\rho} \nabla \rho}\end{equation*}
-
 从连续性方程 \(\operatorname{div}(\rho \pmb{v}) = \rho \operatorname{div} \pmb{v} + \pmb{v} \cdot \nabla \rho = 0\) 中消去密度, 得到
 \begin{equation*}\archiveformula{c^{2} \operatorname{div} \boldsymbol{v} - \boldsymbol{v} \cdot (\boldsymbol{v} \cdot \nabla) \boldsymbol{v} = 0.}\end{equation*}
-
 按照 \(v = \nabla \varphi\) 引入速度势并写出矢量表达式的分量形式, 我们求出所需方程:
 \begin{equation*}\archiveformula{(c^{2} - \varphi_{x}^{2}) \varphi_{x x} + (c^{2} - \varphi_{y}^{2}) \varphi_{y y} + (c^{2} - \varphi_{z}^{2}) \varphi_{z z} - 2 (\varphi_{x} \varphi_{y} \varphi_{x y} + \varphi_{y} \varphi_{z} \varphi_{y z} + \varphi_{z} \varphi_{x} \varphi_{z x}) = 0}\tag{114.2}\label{eq:114.2}\end{equation*}
-
 (这里的下标表示偏导数). 特别地, 对于平面流动,
 \begin{equation*}\archiveformula{(c^{2} - \varphi_{x}^{2}) \varphi_{x x} + (c^{2} - \varphi_{y}^{2}) \varphi_{y y} - 2 \varphi_{x} \varphi_{y} \varphi_{x y} = 0.}\tag{114.3}\label{eq:114.3}\end{equation*}
-
 在这些方程中，声速本身应当表示为速度的函数，这在原则上可以利用伯努利方程 \(w + v^2 / 2 = \mathrm{const}\) 和等熵方程 \(s = \mathrm{const}\) 实现（对于多方气体， \(c\) 对 \(v\) 的依赖关系由公式\eqref{eq:83.18}给出).
 
 如果整个空间中的气体速度在大小和方向上都与无穷远处来流速度相差不大, 则方程 \eqref{eq:114.2} 可以大为简化\footnote{我们在 \hyperref[sec:113]{\S~113} 中已经遇到过这样的情形 (绕细长锥体的流动), 在研究绕任意扁平物体的可压缩流时还将遇到该情形.}. 这还意味着激波较弱 (如果激波存在), 因而不破坏流动的有势性.
 
 从 \(\pmb{v}\) 中分离出保持恒定的来流速度 \(\pmb{v}_1\) ，从而写出 \(\pmb{v} = \pmb{v}_1 + \pmb{v}'\) ，其中 \(\pmb{v}'\) 是小量。引入 \(\pmb{v}'\) 的速度势 \(\varphi'\) ， \(\pmb{v}' = \nabla \varphi'\) ，从而代替总速度的速度势 \(\varphi\) 。该速度势的方程得自 \eqref{eq:114.2}，为此只要利用代换 \(\varphi = \varphi' + x v_1\) （选取指向矢量 \(\pmb{v}_1\) 方向的 \(x\) 轴）。然后，把 \(\varphi'\) 看做小量并忽略所有高于一阶的项，我们得到以下线性
-
 % Source PDF p. 503
 方程:
 \begin{equation*}\archiveformula{(1 - M_{1}^{2}) \frac{\partial^{2} \varphi^{\prime}}{\partial x^{2}} + \frac{\partial^{2} \varphi^{\prime}}{\partial y^{2}} + \frac{\partial^{2} \varphi^{\prime}}{\partial z^{2}} = 0,}\tag{114.4}\label{eq:114.4}\end{equation*}
@@ -49,40 +42,31 @@
 \begin{equation*}\archiveformula{w - w_{1} = - \frac{1}{2} [ (\pmb {v}_{1} + \pmb {v})^{2} - \pmb {v}_{1}^{2} ] \approx - \frac{1}{2} (v_{y}^{2} + v_{z}^{2}) - v_{1} v_{x},}\end{equation*}
 所以
 \begin{equation*}\archiveformula{p - p_{1} = - \rho_{1} v_{1} v_{x} - \frac{\rho_{1}}{2} (v_{y}^{2} + v_{z}^{2}).}\tag{114.5}\label{eq:114.5}\end{equation*}
-
 一般而言，在这个表达式中应当保留横向速度平方项，因为在 \(x\) 轴附近的区域内（特别是在被绕流扁平物体的表面上），导数 \(\partial \varphi' / \partial y\) ， \(\partial \varphi' / \partial z\) 可能远大于 \(\partial \varphi' / \partial x\)
 
 但是, 如果马赫数 \(M_{1}\) 很接近 1 (跨声速流), 使方程 \eqref{eq:114.4} 中第一项的系数变得很小, 则该方程不再适用. 显然, 在这种情况下还应当保留速度势 \(\varphi\) 对坐标 \(x\) 的导数的更高阶项. 为了推导相应的方程, 我们再次回到原方程 \eqref{eq:114.2}, 它在忽略显然很小的一些项以后化为
 \begin{equation*}\archiveformula{\left(1 - \frac{\varphi_{x}^{2}}{c^{2}}\right) \varphi_{x x} + \varphi_{y y} + \varphi_{z z} = 0.}\tag{114.6}\label{eq:114.6}\end{equation*}
-
 在所研究的情况下, 速度 \(v_{x} \approx v\), 声速 \(c\) 接近临界速度 \(c_{*}\), 因而可以写出
 \begin{equation*}\archiveformula{c - c_{*} = (v - c_{*}) \left. \frac{\mathrm{d} c}{\mathrm{d} v} \right|_{v = c_{*}},}\end{equation*}
 即
 \begin{equation*}\archiveformula{c - v = \left(c_{*} - v\right) \left(1 - \left. \frac{\mathrm{d} c}{\mathrm{d} v} \right|_{v = c_{*}}\right).}\end{equation*}
-
 根据 \eqref{eq:83.4}, 当 \(v = c = c_{*}\) 时有 \(\mathrm{d}\rho/\mathrm{d}v = -\rho/c\), 据此写出 (当 \(v = c_{*}\) 时)
 \begin{equation*}\archiveformula{\frac{\mathrm{d} c}{\mathrm{d} v} = \frac{\mathrm{d} c}{\mathrm{d} \rho} \frac{\mathrm{d} \rho}{\mathrm{d} v} = - \frac{\rho}{c} \frac{\mathrm{d} c}{\mathrm{d} \rho},}\end{equation*}
 所以
 \begin{equation*}\archiveformula{c - v = \frac{c_{*} - v}{c} \frac{\mathrm{d} (\rho c)}{\mathrm{d} \rho} = \alpha_{*} (c_{*} - v).}\tag{114.7}\label{eq:114.7}\end{equation*}
-
 % Source PDF p. 504
 我们在这里已经利用了导数 \(\mathrm{d}(\rho c) / \mathrm{d}\rho\) 的表达式\eqref{eq:99.9}，以及 \(\alpha\) 的表达式\eqref{eq:102.2}在 \(v = c_{*}\) 时的值 \(\alpha_{*}\) (对于多方气体， \(\alpha\) 是常数，所以 \(\alpha_{*} = \alpha = (\gamma + 1) / 2\) ). 在同样的精度下，这个等式的形式可以改写为
 \begin{equation*}\archiveformula{\frac{v}{c} - 1 = \alpha_{*} \left(\frac{v}{c_{*}} - 1\right).}\tag{114.8}\label{eq:114.8}\end{equation*}
-
 此式给出跨声速情况下马赫数 M 与 \(M_{*}\) 之间的一般关系.
 
 利用这个公式, 我们有
 \begin{equation*}\archiveformula{1 - \frac{v_{x}^{2}}{c^{2}} \approx 1 - \frac{v^{2}}{c^{2}} \approx 2 \left(1 - \frac{v}{c}\right) \approx 2 \alpha_{*} \left(1 - \frac{v}{c_{*}}\right).}\end{equation*}
-
 最后, 按代换
 \begin{equation*}\archiveformula{\varphi \rightarrow c_{*} (x + \varphi)}\end{equation*}
-
 引入新的速度势, 于是现在有
 \begin{equation*}\archiveformula{\frac{\partial \varphi}{\partial x} = \frac{v_{x}}{c_{*}} - 1, \quad \frac{\partial \varphi}{\partial y} = \frac{v_{y}}{c_{*}}, \quad \frac{\partial \varphi}{\partial z} = \frac{v_{z}}{c_{*}}.}\tag{114.9}\label{eq:114.9}\end{equation*}
-
 把这些表达式全部代入 \eqref{eq:114.6}, 最后得到跨声速流的速度势方程 (各点速度大致平行于 \(x\) 轴):
 \begin{equation*}\archiveformula{2 \alpha_{*} \frac{\partial \varphi}{\partial x} \frac{\partial^{2} \varphi}{\partial x^{2}} = \frac{\partial^{2} \varphi}{\partial y^{2}} + \frac{\partial^{2} \varphi}{\partial z^{2}}.}\tag{114.10}\label{eq:114.10}\end{equation*}
-
 在这里, 气体的性质只通过常数 \(\alpha_{*}\) 表现出来. 我们将在下面看到, 跨声速流的全部性质对气体具体类型的依赖关系完全取决于这个常数.
 
 在 \(M_{1}\) 值非常大的另一种极限情形下, 线性方程 \eqref{eq:114.4} 也不适用, 更何况在这样的 \(M_{1}\) 下, 由于强激波的出现, 根本不能再认为实际流动是势流了 (见 \hyperref[sec:127]{\S~127}).

@@ -5,26 +5,23 @@ The formulas for the dipole radiation were derived by us for the field at distan
 
 The formula \eqref{eq:67.4} for the vector potential
 \begin{equation*}\archiveformula{\mathbf{A} = \frac{1}{c R_{0}} \dot{\mathbf{d}}}\tag{72.1}\label{eq:72.1}\end{equation*}
-is still valid, since in deriving it we used only the fact that \(R_{0}\) was large compared with the dimensions of the system. However, now the field cannot be considered to be a plane wave even over small regions. Therefore the formulas \eqref{eq:67.5} and \eqref{eq:67.6} for the electric and magnetic fields are no longer applicable, so that to calculate them, we must first determine both A and \(\phi\).
+is still valid to leading dipole order, since both \(R_0\) and the wavelength are large compared with the size of the source. However, now the field cannot be considered to be a plane wave even over small regions. Therefore the formulas \eqref{eq:67.5} and \eqref{eq:67.6} for the electric and magnetic fields are no longer applicable, so that to calculate them, we must first determine both A and \(\phi\).
 
 The formula for the scalar potential can be derived directly from that for the vector potential, using the general condition \eqref{eq:62.1},
 \begin{equation*}\archiveformula{\operatorname{div} \mathbf{A} + \frac{1}{c} \frac{\partial \phi}{\partial t} = 0,}\end{equation*}
 imposed on the potentials. Substituting \eqref{eq:72.1} in this, and integrating over the time, we get
 \begin{equation*}\archiveformula{\phi = - \operatorname{div} \frac{\mathbf{d}}{R_{0}}.}\tag{72.2}\label{eq:72.2}\end{equation*}
-
 % Source PDF p. 203
-The integration constant (an arbitrary function of the coordinates) is omitted, since we are interested only in the variable part of the potential. We recall that in the formula \eqref{eq:72.2} as well as in \eqref{eq:72.1} the value of d must be taken at the time \(t' = t - (R_{0}/c).\) †
+The integration constant (an arbitrary function of the coordinates) is omitted, since we are interested only in the variable part of the potential. We recall that in the formula \eqref{eq:72.2} as well as in \eqref{eq:72.1} the value of d must be taken at the time \(t^{\prime}=t-R_0/c\).\footnote{The Hertz vector is sometimes used here. For \(\mathbf Z=-\mathbf d(t-R_0/c)/R_0\), the potentials are \(\mathbf A=-c^{-1}\dot{\mathbf Z}\) and \(\phi=\operatorname{div}\mathbf Z\).}
 
 Now it is no longer difficult to calculate the electric and magnetic field. From the usual formulas, relating E and H to the potentials,
 \begin{equation*}\archiveformula{\mathbf{H} = \frac{1}{c} \operatorname{curl} \frac{\dot{\mathbf{d}}}{R_{0}},}\tag{72.3}\label{eq:72.3}\end{equation*}
 \begin{equation*}\archiveformula{\mathbf{E} = \operatorname{grad} \operatorname{div} \frac{\mathbf{d}}{R_{0}} - \frac{1}{c^{2}} \frac{\ddot{\mathbf{d}}}{R_{0}}.}\tag{72.4}\label{eq:72.4}\end{equation*}
-
-The expression for \(\mathbf{E}\) can be rewritten in another form, noting that \(\mathbf{d}_t / R_0\) [just as any
-function of coordinates and time of the form \(\frac{1}{R_0} f\left(t - \frac{R_0}{c}\right)\) satisfies the wave equation:
-\begin{equation*}\archiveformula{\frac{1}{c^{2}} \frac{\partial^{2}}{\partial t^{2}} \left(\frac{\mathbf{d}}{R_{0}}\right) = \triangle \left(\frac{\mathbf{d}}{R_{0}}\right).}\end{equation*}
-
+The expression for \(\mathbf E\) can be rewritten by noting that \(\mathbf d(t-R_0/c)/R_0\), like any
+outgoing radial function \(f(t-R_0/c)/R_0\), satisfies the wave equation away from the source.
+\begin{equation*}\archiveformula{\frac{1}{c^{2}} \frac{\partial^{2}}{\partial t^{2}} \left(\frac{\mathbf{d}}{R_{0}}\right) = \Delta \left(\frac{\mathbf{d}}{R_{0}}\right).}\end{equation*}
 Also using the formula
-\begin{equation*}\archiveformula{\operatorname{curl} \operatorname{curl} \mathbf{a} = \operatorname{grad} \operatorname{div} \mathbf{a} - \triangle \mathbf{a},}\end{equation*}
+\begin{equation*}\archiveformula{\operatorname{curl} \operatorname{curl} \mathbf{a} = \operatorname{grad} \operatorname{div} \mathbf{a} - \Delta \mathbf{a},}\end{equation*}
 we find that
 \begin{equation*}\archiveformula{\mathbf{E} = \operatorname{curl} \operatorname{curl} \frac{\mathbf{d}}{R_{0}}.}\tag{72.5}\label{eq:72.5}\end{equation*}
 
@@ -32,18 +29,16 @@ The results obtained determine the field at distances of the order of the wavele
 
 Finally, we give the formulas for the Fourier components of the field. To determine \(H_{\omega}\) we substitute in \eqref{eq:72.3} for H and d their monochromatic components \(H_{\omega} e^{-i\omega t}\) and \(d_{\omega} e^{-i\omega t}\), respectively. However, we must remember that the quantities on the right sides of equations \eqref{eq:72.1} to \eqref{eq:72.5} refer to the time \(t' = t - (R_{0}/c)\). Therefore we must substitute in place of d the expression
 \begin{equation*}\archiveformula{\mathbf{d}_{\omega} e^{- i \omega \left(t - \frac{R_{0}}{c}\right)} = \mathbf{d}_{\omega} e^{- i \omega t + i k R_{0}}.}\end{equation*}
-
 Making the substitution and dividing by \(e^{-i\omega t}\), we get
 \begin{equation*}\archiveformula{\mathbf{H}_{\omega} = - i k \operatorname{curl} \left(\mathbf{d}_{\omega} \frac{e^{i k R_{0}}}{R_{0}}\right) = i k \mathbf{d}_{\omega} \times \nabla \frac{e^{i k R_{0}}}{R_{0}}.}\end{equation*}
 or, performing the differentiation,
 \begin{equation*}\archiveformula{\mathbf{H}_{\omega} = i k \mathbf{d}_{\omega} \times \mathbf{n} \left(\frac{i k}{R_{0}} - \frac{1}{R_{0}^{2}}\right) e^{i k R_{0}},}\tag{72.6}\label{eq:72.6}\end{equation*}
 where \(\mathbf{n}\) is a unit vector along \(\mathbf{R}_0\).
 
-† Sometimes one introduces the so-called Hertz vector, defined by
-\begin{equation*}\archiveformula{\mathbf{Z} = - \frac{1}{R_{0}} \mathbf{d} \left(t - \frac{R_{0}}{c}\right).}\end{equation*}
-
-Then
-\begin{equation*}\archiveformula{\mathbf{A} = - \frac{1}{c} \dot{\mathbf{Z}}, \quad \phi = \operatorname{div} \mathbf{Z}.}\end{equation*}
+% The Hertz-vector definition is in the footnote at the retarded time.
+% The Hertz vector is defined in the footnote above.
+% The corresponding potentials appear in the footnote.
+% End of the original footnote.
 
 % Source PDF p. 204
 In similar fashion, we find from \eqref{eq:72.4}:
@@ -51,9 +46,8 @@ In similar fashion, we find from \eqref{eq:72.4}:
 and differentiation gives
 \begin{equation*}\archiveformula{\mathbf{E}_{\omega} = \mathbf{d}_{\omega} \left(\frac{k^{2}}{R_{0}} + \frac{i k}{R_{0}^{2}} - \frac{1}{R_{0}^{3}}\right) e^{i k R_{0}} + \mathbf{n} (\mathbf{n} \cdot \mathbf{d}_{\omega}) \left(- \frac{k^{2}}{R_{0}} - \frac{3 i k}{R_{0}^{2}} + \frac{3}{R_{0}^{3}}\right) e^{i k R_{0}}.}\tag{72.7}\label{eq:72.7}\end{equation*}
 
-At distances large compared to the wave length ( \(kR_0 \gg 1\) ), we can neglect the terms in \(1/R_0^2\) and \(1/R_0^3\) in formulas \eqref{eq:72.5} and \eqref{eq:72.6}, and we arrive at the field in the “wave zone”,
+At distances large compared to the wave length ( \(kR_0 \gg 1\) ), we can neglect the terms in \(1/R_0^2\) and \(1/R_0^3\) in formulas \eqref{eq:72.6} and \eqref{eq:72.7}, and we arrive at the field in the “wave zone”,
 \begin{equation*}\archiveformula{\mathbf{E}_{\omega} = \frac{k^{2}}{R_{0}} \mathbf{n} \times (\mathbf{d}_{\omega} \times \mathbf{n}) e^{i k R_{0}}, \quad \mathbf{H}_{\omega} = - \frac{k^{2}}{R_{0}} \mathbf{d}_{\omega} \times \mathbf{n} e^{i k R_{0}}.}\end{equation*}
-
-At distances which are small compared to the wave length \((kR_0\ll 1)\), we neglect the terms in \(1 / R_0\) and \(1 / R_0^2\) and set \(e^{ikR}\cong 1\); then
+At distances which are small compared to the wave length \((kR_0\ll 1)\), we neglect the terms in \(1 / R_0\) and \(1 / R_0^2\) and set \(e^{ikR_0}\simeq1\); then
 \begin{equation*}\archiveformula{\mathbf{E}_{\omega} = \frac{1}{R_{0}^{3}} \left\{3 \mathbf{n} (\mathbf{d}_{\omega} \cdot \mathbf{n}) - \mathbf{d}_{\omega} \right\},}\end{equation*}
-which corresponds to the static field of an electric dipole ( \(\S\) 40); in this approximation, the magnetic field vanishes.
+which corresponds to the static field of an electric dipole (\hyperref[sec:40]{\S~40}). The magnetic field in \eqref{eq:72.6} is of relative order \(kR_0\) and vanishes in the static limit.

@@ -4,25 +4,23 @@
 \noindent \textbf{PROBLEM 1.} Determine the spin wave function for a neutral particle of spin \(\frac{1}{2}\), in a uniform magnetic field which is constant in direction but varies in absolute magnitude according to an arbitrary law \(H = H(t)\).
 
 \noindent \textbf{SOLUTION.} The wave function is a spinor \(\psi^{\nu}\) satisfying the wave equation
-\begin{equation*}\archiveformula{i \hbar \hat{c} \psi^{*} \hat{c} t = - 2 \mu \mathbf{H}. \S \psi^{*}}\tag{1}\end{equation*}
-
+\begin{equation*}\archiveformula{i\hbar\,\frac{\partial\psi}{\partial t}=-\mu\,\mathbf H\cdot\boldsymbol\sigma\,\psi,}\tag{1}\label{eq:114.ex.1}\end{equation*}
 Taking the direction of the field as the z-axis, we can write this equation in spinor components:
-\begin{equation*}\archiveformula{i \hbar \hat{c} \psi^{1} \partial t = - \mu H \psi^{1}, \quad i \hbar \hat{c} \psi^{2} / \partial t = \mu H \psi^{2}}\end{equation*}
-
+\begin{equation*}\archiveformula{i\hbar\,\frac{\partial\psi^1}{\partial t}=-\mu H(t)\psi^1,\qquad i\hbar\,\frac{\partial\psi^2}{\partial t}=\mu H(t)\psi^2.}\end{equation*}
 Hence
-\begin{equation*}\archiveformula{\psi^{1} = c_{1} e^{(i \mu / \hbar) \int H a t}, \quad \psi^{2} = c_{2} e^{- (i \mu / \hbar) \int H a t}.}\end{equation*}
-
-The constants \(c_{1}, c_{2}\) must be determined from the initial conditions and from the normalization condition \(|\psi^{1}|^{2} + |\psi^{2}|^{2} = 1\)
+\begin{equation*}\archiveformula{\psi^1(t)=c_1\exp\!\left(\frac{i\mu}{\hbar}\int_0^t H(u)\,\mathrm du\right),\qquad\psi^2(t)=c_2\exp\!\left(-\frac{i\mu}{\hbar}\int_0^t H(u)\,\mathrm du\right).}\end{equation*}
+The constants \(c_{1}, c_{2}\) must be determined from the initial conditions and from the normalization condition \(|c_1|^2+|c_2|^2=1\).
 
 \noindent \textbf{PROBLEM 2.} The same as Problem 1, but for a uniform magnetic field constant in absolute magnitude, whose direction rotates uniformly, with angular velocity \(\omega\), around the \(z\) -axis and at an angle \(\theta\) to it.
 
-\noindent \textbf{Solution.} The magnetic field has the components
-\begin{equation*}\archiveformula{H_{t} = H \sin \theta \cos \omega t, \quad H_{y} = H \sin \theta \sin \omega t, \quad H_{z} = H \cos \theta .}\end{equation*}
+\noindent \textbf{SOLUTION.} The magnetic field has the components
+\begin{equation*}\archiveformula{H_x = H \sin \theta \cos \omega t, \quad H_{y} = H \sin \theta \sin \omega t, \quad H_{z} = H \cos \theta .}\end{equation*}
 % Source PDF p. 486
-and from (1) we obtain the equations
-\begin{equation*}\archiveformula{\begin{array}{r l} & {\dot{\psi}^{1} = i \omega_{H} (\psi^{1} \cos \theta + \psi^{2} e^{- t \omega t} \sin \theta),} \\ & {\dot{\psi}^{2} = i \omega_{H} (\psi^{1} e^{t \omega t} \sin \theta - \psi^{2} \cos \theta),} \end{array}}\end{equation*}
-where \(\omega_{H} = \mu H / \hbar\). The substitution \(\psi^{1} = e^{-i\omega t\phi^{1}}\), \(\psi^{2} = e^{i\omega t\phi^{2}}\) converts these equations into linear equations with constant coefficients, whose solution gives
-\begin{equation*}\archiveformula{\psi^{1} = e^{- i \omega t / 2} (c_{1} e^{i \Omega t / 2} + c_{2} e^{- i \Omega t / 2}),}\end{equation*}
-\begin{equation*}\archiveformula{\psi^{2} = 2 \omega_{H} e^{i \omega t / 2} \sin \theta \left[ \frac{c_{1}}{\Omega + \omega + 2 \omega_{H} \cos \theta} e^{i \Omega t / 2} - \frac{c_{2}}{\Omega - \omega - 2 \omega_{H} \cos \theta} e^{- i \Omega t / 2} \right].}\end{equation*}
+and from \eqref{eq:114.ex.1} we obtain the equations
+\begin{equation*}\archiveformula{\begin{aligned} \dot\psi^1&=i\omega_H(\psi^1\cos\theta+\psi^2e^{-i\omega t}\sin\theta),\\ \dot\psi^2&=i\omega_H(\psi^1e^{i\omega t}\sin\theta-\psi^2\cos\theta), \end{aligned}}\end{equation*}
+where \(\omega_H=\mu H/\hbar\), with the sign of \(\mu\). Set \(\psi^1=e^{-i\omega t/2}\varphi^1\) and \(\psi^2=e^{i\omega t/2}\varphi^2\). The rotating-frame spinor \(\varphi\) satisfies \(\dot\varphi=\tfrac i2(\delta\sigma_z+2\omega_H\sin\theta\,\sigma_x)\varphi\), whose solution is
+\begin{equation*}\archiveformula{\varphi(t)=\left[\cos\frac{\Omega t}{2}\,\mathbf 1+i\frac{\sin(\Omega t/2)}{\Omega}(\delta\sigma_z+2\omega_H\sin\theta\,\sigma_x)\right]\varphi(0),}\end{equation*}
+\begin{equation*}\archiveformula{\psi(t)=e^{-i\omega t\sigma_z/2}\,\varphi(t).}\end{equation*}
 where
-\begin{equation*}\archiveformula{\Omega = \sqrt{[ (\omega + 2 \omega_{H} \cos \theta)^{2} + 4 \omega_{H}^{2} \sin^{2} \theta ]}.}\end{equation*}
+\begin{equation*}\archiveformula{\delta=\omega+2\omega_H\cos\theta,\qquad\Omega=\sqrt{\delta^2+4\omega_H^2\sin^2\theta}.}\end{equation*}
+At \(\Omega=0\), the evolution in the rotating frame is the identity.

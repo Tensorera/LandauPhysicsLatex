@@ -7,39 +7,33 @@ Let \(w(r, t) \, dr\) be the probability of finding the particle at a distance b
 \begin{equation*}\archiveformula{w (r, t) \mathrm{d} r = \frac{1}{2 \sqrt{(\pi D^{3} t^{3})}} \exp (- r^{2} / 4 D t) r^{2} \mathrm{d} r.}\tag{60.1}\label{eq:60.1}\end{equation*}
 
 Let us determine the mean square distance from the origin at time \(t\). We have
-\begin{equation*}\archiveformula{\overline{{{{r^{2}}}}} = \int_{0}^{\infty} r^{2} w (r, t) \mathrm{d} r.}\tag{60.2}\label{eq:60.2}\end{equation*}
-
+\begin{equation*}\archiveformula{\langle r^2\rangle = \int_{0}^{\infty} r^{2} w (r, t) \mathrm{d} r.}\tag{60.2}\label{eq:60.2}\end{equation*}
 The result, using \eqref{eq:60.1}, is
-\begin{equation*}\archiveformula{\overline{{{r^{2}}}} = 6 D t.}\tag{60.3}\label{eq:60.3}\end{equation*}
-
-Thus the mean distance travelled by the particle during any time is proportional to the square root of the time.
+\begin{equation*}\archiveformula{\langle r^2\rangle = 6 D t.}\tag{60.3}\label{eq:60.3}\end{equation*}
+Thus the root-mean-square displacement in the diffusion regime is proportional to the square root of the time.
 
 The diffusion coefficient for particles suspended in a fluid can be calculated from what is called their mobility. Let us suppose that some constant external force f (the force of gravity, for example) acts on the particles. In a steady state, the force acting on each particle must be balanced by the drag force exerted by the fluid on a moving particle. When the velocity is small, the drag force is proportional to it and is v/b, say, where b is a constant. Equating this to the external force f, we have
 \begin{equation*}\archiveformula{\mathbf{v} = b \mathbf{f},}\tag{60.4}\label{eq:60.4}\end{equation*}
 i.e. the velocity acquired by the particle under the action of the external force is proportional to that force. The constant b is called the mobility, and can in principle be calculated from the equations of fluid dynamics. For example, for spherical particles with radius R, the drag force is \(6\pi\eta Rv\) (see \eqref{eq:20.14}), and therefore the mobility is
-\begin{equation*}\archiveformula{b = 1 / 6 \pi \eta R.}\tag{60.5}\label{eq:60.5}\end{equation*}
+\begin{equation*}\archiveformula{b=1/(6\pi\eta R).}\tag{60.5}\label{eq:60.5}\end{equation*}
 
-For non-spherical particles, the drag depends on the direction of motion; it can be written in the form \(a_{ik}v_{k}\), where \(a_{ik}\) is a symmetrical tensor (see \eqref{eq:20.15}). To calculate the mobility we have to average over all orientations of the particle; if \(a_{1}\), \(a_{2}\), \(a_{3}\) are the principal values of the symmetrical tensor \(a_{ik}\), then
+For non-spherical particles, the drag depends on the direction of motion; it can be written in the form \(a_{ik}v_{k}\), where \(a_{ik}\) is a symmetrical tensor (see \eqref{eq:20.15}). For an isotropically oriented population we average the mobility over orientations; if \(a_{1}\), \(a_{2}\), \(a_{3}\) are the principal values of the symmetrical tensor \(a_{ik}\), then
 \begin{equation*}\archiveformula{b = \frac{1}{3} \left(\frac{1}{a_{1}} + \frac{1}{a_{2}} + \frac{1}{a_{3}}\right).}\tag{60.6}\label{eq:60.6}\end{equation*}
 
 % Source PDF p. 248
-The mobility \(b\) is simply related to the diffusion coefficient \(D\). To derive this relation, we write down the diffusion flux \(\mathbf{i}\), which contains the usual term \(-\rho D \operatorname{grad} c\) due to the concentration gradient (we suppose the temperature constant), and also a term involving the velocity acquired by the particle owing to the external forces. This latter term is evidently \(\rho cv = \rho cbf\). Thus†
+The mobility \(b\) is simply related to the diffusion coefficient \(D\). To derive this relation, we write down the diffusion flux \(\mathbf{i}\), which contains the usual term \(-\rho D \operatorname{grad} c\) due to the concentration gradient (we suppose the temperature constant), and also a term involving the velocity acquired by the particle owing to the external forces. This latter term is evidently \(\rho cv = \rho cbf\). Thus\footnote{One may also use the number of suspended particles per unit mass of fluid for \(c\). In that convention \(\mathbf i\) is a particle-number flux.}
 \begin{equation*}\archiveformula{\mathbf{i} = - \rho D \operatorname{grad} c + \rho c b \mathbf{f}.}\tag{60.7}\label{eq:60.7}\end{equation*}
-
 This can be rewritten as
 \begin{equation*}\archiveformula{\mathbf{i} = - \frac{\rho D}{(\partial \mu / \partial c)_{T , p}} \operatorname{grad} \mu + \rho c b \mathbf{f},}\end{equation*}
 where \(\mu\) is now the chemical potential of the suspended particles (which act as the solute). The dependence of this potential on the concentration (in a weak solution) is
-\begin{equation*}\archiveformula{\mu = T \log c + \psi (p, T)}\end{equation*}
-
+\begin{equation*}\archiveformula{\mu=k_{\mathrm B}T\log(c/c_{\mathrm{ref}})+\psi(p,T)}\end{equation*}
 (see SP 1, §87), so that
-\begin{equation*}\archiveformula{\mathbf{i} = - (\rho D c / T) \mathbf{g r a d} \mu + \rho c b \mathbf{f}.}\end{equation*}
-
-In thermodynamic equilibrium, there is no diffusion, and i must be zero. On the other hand, when an external field is present, the condition of equilibrium requires \(\mu + U\) to be constant throughout the solution, where U is the potential energy of a suspended particle in that field. Then grad \(\mu = -grad U = -f\), and the equation i = 0 gives
-\begin{equation*}\archiveformula{D = T b.}\tag{60.8}\label{eq:60.8}\end{equation*}
-
+\begin{equation*}\archiveformula{\mathbf{i} = - \frac{\rho Dc}{k_{\mathrm B}T}\operatorname{grad}\mu + \rho c b \mathbf{f}.}\end{equation*}
+In thermodynamic equilibrium, there is no diffusion, and i must be zero. On the other hand, when an external field is present, the condition of equilibrium requires \(\mu + U\) to be constant throughout the solution, where U is the potential energy of a suspended particle in that field. Then \(\operatorname{grad}\mu=-\operatorname{grad}U=\mathbf f\), and the equation i = 0 gives
+\begin{equation*}\archiveformula{D=k_{\mathrm B}Tb.}\tag{60.8}\label{eq:60.8}\end{equation*}
 This is Einstein's relation between the diffusion coefficient and the mobility.
 
 Substituting \eqref{eq:60.5} in \eqref{eq:60.8}, we find the following expression for the diffusion coefficient for spherical particles:
-\begin{equation*}\archiveformula{D = T / 6 \pi \eta R.}\tag{60.9}\label{eq:60.9}\end{equation*}
+\begin{equation*}\archiveformula{D=k_{\mathrm B}T/(6\pi\eta R).}\tag{60.9}\label{eq:60.9}\end{equation*}
 
 Besides the translatory Brownian motion and diffusion of suspended particles, we may consider also their rotary Brownian motion and diffusion. Just as the translatory diffusion coefficient is calculated in terms of the drag force, so the rotary diffusion coefficient can be expressed in terms of the moment of the forces on a particle executing a rotary movement in the fluid.

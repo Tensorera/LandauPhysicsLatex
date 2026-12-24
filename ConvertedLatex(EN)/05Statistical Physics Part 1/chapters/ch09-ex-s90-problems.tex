@@ -8,11 +8,10 @@
 
 Since the volume of the solution is
 \begin{equation*}\archiveformula{\frac{\partial \Phi}{\partial P} = N \frac{\partial \mu_{0}}{\partial P} + n \frac{\partial \psi}{\partial P}}\end{equation*}
-
 (substituting for \(\Phi\) the expression \eqref{eq:87.1}), the quantity \(\partial\psi/\partial P\) may be called the volume \(v'\) per molecule of solute. Hence
 \begin{equation*}\archiveformula{\frac{T}{c} \frac{\mathrm{d} c}{\mathrm{d} z} + m g + v^{\prime} \frac{\mathrm{d} P}{\mathrm{d} z} = 0.}\end{equation*}
 
-In order to find P as a function of z, we use the equilibrium condition for the solvent: ‡
+In order to find P as a function of z, we use the leading equilibrium condition for the solvent\footnote{In the solvent equilibrium condition, the term \(-T\,dc/dz\) from \eqref{eq:87.4} is of order \(c\) and can be neglected. In the solute equation \(dc/dz\) is divided by \(c\).}:
 \begin{equation*}\archiveformula{v \mathrm{d} P / \mathrm{d} z + M g = 0,}\end{equation*}
 where \(v = \partial \mu_{0} / \partial P\) is the molecular volume and M the mass of a solvent molecule. Substituting dP/dz in the previous condition, we find
 \begin{equation*}\archiveformula{\frac{T}{c} \frac{\mathrm{d} c}{\mathrm{d} z} + m g - M g \frac{v^{\prime}}{v} = 0.}\end{equation*}
@@ -21,36 +20,33 @@ If the solution may be regarded as incompressible, i.e. v and \(v'\) are constan
 \begin{equation*}\archiveformula{c = c_{0} e^{- (g z / T) (m - v^{\prime} M / v)},}\end{equation*}
 where \(c_0\) is the concentration of the solution when \(z = 0\), i.e. the usual barometric formula corrected in accordance with Archimedes' principle.
 
-† It is assumed that the molecules dissolve unchanged. If they dissociate (as in the dissolution of hydrogen \(H_{2}\) in certain metals), the dependence of the concentration on the pressure is different; see \hyperref[sec:102]{\S~102}, Problem 3.
+% The note on dissociation belongs to Henry’s law in §90.
 
-‡ In this condition the term involving the concentration \((-T\,dc/dz)\) is small and may be omitted; in the condition for the solute, it contained c in the denominator and was therefore not small.
+% The solvent-composition correction follows the hydrostatic equation’s introduction.
 
 % Source PDF p. 291
 \noindent \textbf{PROBLEM 2.} Find the relation between the changes in the solubilities of two substances simultaneously dissolved in the same solvent.\footnote{The solubility is the concentration of a saturated solution. It is assumed that this concentration is still so small that the formulae of the theory of weak solutions are applicable.}
 
 \noindent \textbf{SOLUTION.} The interaction between the two solutes is taken into account by the quadratic term (proportional to \(n_{1}n_{2}\) ) in the thermodynamic potential \eqref{eq:87.3}. The chemical potentials of the solutes are
 \begin{equation*}\archiveformula{\mu_{1}^{\prime} = \partial \Phi / \partial n_{1} = T \log c_{1} + \psi_{1} + c_{1} \beta_{11} + c_{2} \beta_{12}}\end{equation*}
-and similarly for \(\mu_2'\) (the concentrations are \(c_{1} = n_{1} / N\), \(c_{2} = n_{2} / N\) ). The solubilities \(c_{01}\) and \(c_{02}\) of each substance in the absence of the other are given by t c equilibrium conditions.
+and similarly for \(\mu_2'\) (the concentrations are \(c_{1} = n_{1} / N\), \(c_{2} = n_{2} / N\) ). The solubilities \(c_{01}\) and \(c_{02}\) of each substance in the absence of the other are given by the equilibrium conditions
 
-\begin{equation*}\archiveformula{\begin{array}{l} \mu_{01}^{\prime} = T \log c_{01} + \psi_{1} + c_{01} \beta_{11}, \\ \mu_{02}^{\prime} = T \log c_{02} + \psi_{2} + c_{02} \beta_{22}, \end{array}}\tag{i}\end{equation*}
+\begin{equation*}\archiveformula{\begin{array}{l} \mu_{01}^{\prime} = T \log c_{01} + \psi_{1} + c_{01} \beta_{11}, \\ \mu_{02}^{\prime} = T \log c_{02} + \psi_{2} + c_{02} \beta_{22}, \end{array}}\tag{1}\label{eq:90-problem2-1}\end{equation*}
 where \(\mu_{01}^{\prime}\) and \(\mu_{02}^{\prime}\) are the chemical potentials of the pure solutes. The joint solubilities \(c_{01}^{\prime}\) and \(c_{02}^{\prime}\) are given by
-\begin{equation*}\archiveformula{\begin{array}{l} \mu_{01}^{\prime} = T \log c_{01}^{\prime} + \psi_{1} + c_{01}^{\prime} \beta_{11} + c_{02}^{\prime} \beta_{12}, \\ \mu_{02}^{\prime} = T \log c_{02}^{\prime} + \psi_{2} + c_{02}^{\prime} \beta_{22} + c_{01}^{\prime} \beta_{12}. \end{array}}\tag{2}\end{equation*}
-
-Subtracting (1) from (2) term by term, and using the relative smallness of the changes in the solubilities \((\delta c_{01} = c_{01}' - c_{01} \ll c_{01},\allowbreak \delta c_{02} \ll c_{02})\), we find
+\begin{equation*}\archiveformula{\begin{array}{l} \mu_{01}^{\prime} = T \log c_{01}^{\prime} + \psi_{1} + c_{01}^{\prime} \beta_{11} + c_{02}^{\prime} \beta_{12}, \\ \mu_{02}^{\prime} = T \log c_{02}^{\prime} + \psi_{2} + c_{02}^{\prime} \beta_{22} + c_{01}^{\prime} \beta_{12}. \end{array}}\tag{2}\label{eq:90-problem2-2}\end{equation*}
+Subtracting \eqref{eq:90-problem2-1} from \eqref{eq:90-problem2-2} and expanding to first order in the small changes \(|\delta c_{01}|\ll c_{01}\) and \(|\delta c_{02}|\ll c_{02}\), one can drop \(\beta_{ii}\delta c_{0i}\) relative to \(T\delta c_{0i}/c_{0i}\) in the dilute limit. This gives
 \begin{equation*}\archiveformula{T \delta c_{01} / c_{01} = - c_{02} \beta_{12}, \quad T \delta c_{02} / c_{02} = - c_{01} \beta_{12}.}\end{equation*}
-
 Hence
 \begin{equation*}\archiveformula{\delta c_{01} = \delta c_{02},}\end{equation*}
 i.e. the changes in the solubilities of the two substances are equal.
 
-\noindent \textbf{PROBLEM 3.} Find the relation between the changes of saturated vapour pressure of two solutes when both are present.
+\noindent \textbf{PROBLEM 3.} Find the relation between the changes in the saturated partial pressures of two solutes at fixed concentrations when both are present.
 
 \noindent \textbf{SOLUTION.} The saturated vapour pressures above solutions of each substance separately are given by the equilibrium conditions
 \begin{equation*}\archiveformula{\begin{array}{l} T \log P_{1} + \chi_{1} (T) = T \log c_{1} + \psi_{1} + c_{1} \beta_{11}, \\ T \log P_{2} + \chi_{2} (T) = T \log c_{2} + \psi_{2} + c_{2} \beta_{22}; \end{array}}\end{equation*}
-the expressions on the left-hand side are the chemical potentials of the two substances in the vapour. The pressures \(P_{1}^{\prime}\) and \(P_{2}^{\prime}\) above the solution of both solutes are given by
+the expressions on the left-hand side are the chemical potentials in the ideal vapour, using partial pressures and neglecting the small effect of total pressure changes on the liquid. The pressures \(P_{1}^{\prime}\) and \(P_{2}^{\prime}\) above the solution of both solutes are given by
 \begin{equation*}\archiveformula{T \log P_{1}^{\prime} + \chi_{1} = T \log c_{1} + \psi_{1} + c_{1} \beta_{11} + c_{2} \beta_{12},}\end{equation*}
 \begin{equation*}\archiveformula{T \log P_{2}^{\prime} + \chi_{2} = T \log c_{2} + \psi_{2} + c_{2} \beta_{22} + c_{1} \beta_{12}.}\end{equation*}
-
 Hence, if the changes \(\delta P_{1} = P_{1}^{\prime} - P_{1}\) and \(\delta P_{2}\) are small, we have
 \begin{equation*}\archiveformula{T \delta P_{1} / P_{1} = c_{2} \beta_{12}, \quad T \delta P_{2} / P_{2} = c_{1} \beta_{12}.}\end{equation*}
 and the required relation

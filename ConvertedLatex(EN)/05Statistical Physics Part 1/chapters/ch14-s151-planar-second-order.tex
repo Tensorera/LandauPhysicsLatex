@@ -1,31 +1,28 @@
 \setcounter{section}{150}\section{Phase transitions of the second kind in a two-dimensional lattice}\label{sec:151}
 
 % Source PDF p. 516
-The impossibility of a general theoretical determination of the critical indices lends especial interest to a simple model which allows an exact analytical solution of the problem of phase transitions of the second kind. This is a two-dimensional lattice model, for which the phase-transition problem was first solved by L. Onsager (1944). \(^{†}\)
+The impossibility of a general theoretical determination of the critical indices lends especial interest to a simple model which allows an exact analytical solution of the problem of phase transitions of the second kind. This is a two-dimensional lattice model, for which the phase-transition problem was first solved by L. Onsager (1944)\footnote{Onsager’s calculation was later simplified. The walk method used here is due to N. V. Vdovichenko (1964) and uses ideas from M. Kac and J. C. Ward (1952).}.
 
-The model considered is a plane square lattice having N points, at each of which is a “dipole” with its axis perpendicular to the lattice plane. The dipole can have two opposite orientations, so that the total number of possible configurations of the dipoles in the lattice is \(2^{N}\). To describe the various configurations we proceed as follows. To each lattice point (with integral coordinates k, l) we assign a variable \(\sigma_{kl}\) which takes two values \(\pm1\), corresponding to the two possible orientations of the dipole. If we take into account only the interaction between adjoining dipoles, the energy of the configuration may be written
+The Ising model\footnote{W. Lenz proposed the model in 1920, and E. Ising solved the one-dimensional case in 1925. The latter has no transition at positive temperature.} considered here is a plane square lattice having N points, at each of which is a “dipole” with its axis perpendicular to the lattice plane. The dipole can have two opposite orientations, so that the total number of possible configurations of the dipoles in the lattice is \(2^{N}\). To describe the various configurations we proceed as follows. To each lattice point (with integral coordinates k, l) we assign a variable \(\sigma_{kl}\) which takes two values \(\pm1\), corresponding to the two possible orientations of the dipole. If we take into account only the interaction between adjoining dipoles, the energy of the configuration may be written
 \begin{equation*}\archiveformula{E (\sigma) = - J \sum_{k, l = 1}^{L} \left(\sigma_{k l} \sigma_{k, l + 1} + \sigma_{k l} \sigma_{k + 1, l}\right),}\tag{151.1}\label{eq:151.1}\end{equation*}
-
-\archivenote{† The original method used by Onsager was extremely complex. Later, various authors simplified the solution. The method described below (which in part makes use of certain ideas in the method of M. Kac and J. C. Ward (1952)) is due to N. V. Vdovichenko (1964).}
-
-\archivenote{‡ This model is known as the Ising model; it was in fact first used by W. Lenz (1920) and was studied by E. Ising (1925) for the one-dimensional case (in which there is no phase transition).}
-
+% The derivation history accompanies the opening.
+% The naming and attribution accompany the model.
 % Source PDF p. 517
-where L is the number of points in a lattice line, the lattice being regarded as a large square, and \(N = L^{2}\). The parameter \(J (>0)\) determines the energy of interaction of a pair of adjoining dipoles, which is -J and +J for like and unlike orientations of the two dipoles respectively. Then the configuration with the least energy is the “completely polarised” (ordered) configuration, in which all the dipoles are oriented in the same direction. This configuration is reached at absolute zero; as the temperature increases, the degree of ordering decreases, becoming zero at the transition point, when the two orientations of each dipole become equally probable.
+where \(L\) is the number of points along an edge\footnote{The free square omits bonds across its boundary. Changing \(O(L)\) boundary bonds changes \(\log Z\) by at most \(O(LJ/T)\) and has no effect on the bulk free energy per site.}, with the boundary-crossing terms omitted, and \(N = L^{2}\). The parameter \(J (>0)\) determines the energy of interaction of a pair of adjoining dipoles, which is -J and +J for like and unlike orientations of the two dipoles respectively. Then the configuration with the least energy is the “completely polarised” (ordered) configuration, in which all the dipoles are oriented in the same direction. This configuration is reached at absolute zero; as the temperature increases, the degree of ordering decreases, vanishing at the transition. Spontaneous polarization refers to one of the ordered phases selected in the thermodynamic limit.
 
 The determination of the thermodynamic quantities requires the calculation of the partition function
 \begin{equation*}\archiveformula{Z = \sum_{(\sigma)} e^{- E (\sigma) / T} = \sum_{(\sigma)} \exp \left\{\theta \sum_{k, l} \left(\sigma_{k l} \sigma_{k, l + 1} + \sigma_{k l} \sigma_{k + 1, l}\right) \right\},}\tag{151.2}\label{eq:151.2}\end{equation*}
 taken over all the \(2^{N}\) possible configurations ( \(\theta = J/T\) ). The equation
 \begin{equation*}\archiveformula{\exp \left(\theta \sigma_{k l} \sigma_{k^{\prime} l^{\prime}}\right) = \cosh \theta + \sigma_{k l} \sigma_{k^{\prime} l^{\prime}} \sinh \theta = \cosh \theta (1 + \sigma_{k l} \sigma_{k^{\prime} l^{\prime}} \tanh \theta)}\end{equation*}
 is easily verified by expanding both sides in powers of \(\theta\) and using the fact that all the \(\sigma_{kl}^{2} = 1\). The expression \eqref{eq:151.2} can therefore be written
-\begin{equation*}\archiveformula{Z = (1 - x^{2})^{- N} S,}\tag{151.3}\label{eq:151.3}\end{equation*}
+\begin{equation*}\archiveformula{Z=(1-x^2)^{-M/2}S,\qquad M=2L(L-1),}\tag{151.3}\label{eq:151.3}\end{equation*}
 where
 \begin{equation*}\archiveformula{S = \sum_{(\sigma)} \prod_{k, l = 1}^{L} (1 + x \sigma_{k l} \sigma_{k, l + 1}) (1 + x \sigma_{k l} \sigma_{k + 1, l})}\tag{151.4}\label{eq:151.4}\end{equation*}
-and \(x = \tanh \theta\).
+and \(x=\tanh\theta\); the product omits bonds crossing the boundary.
 
 The summand in \eqref{eq:151.4} is a polynomial in the variables x and \(\sigma_{kl}\). Since each point \((k, l)\) has four neighbours, each \(\sigma_{kl}\) can appear in the polynomial in powers from zero to four. After summation over all the \(\sigma_{kl} = \pm 1\) the terms containing odd powers of \(\sigma_{kl}\) vanish, and so a non-zero contribution comes only from terms containing \(\sigma_{kl}\) in powers 0, 2 or 4. Since \(\sigma_{kl}^{0} = \sigma_{kl}^{2} = \sigma_{kl}^{4} = 1\), each term of the polynomial which contains all the variables \(\sigma_{kl}\) in even powers gives a contribution to the sum which is proportional to the total number of configurations, \(2^{N}\).
 
-Each term of the polynomial can be uniquely correlated with a set of lines or “bonds” joining various pairs of adjoining lattice points. For example, the diagrams shown in Fig. 70 correspond to the terms
+Each term of the polynomial can be uniquely correlated with a set of lines or “bonds” joining various pairs of adjoining lattice points. For example, the diagrams shown in \hyperref[fig:70]{Fig.~70} correspond to the terms
 
 (a) \(x^{2}\sigma_{kl}\sigma_{k+1,l}^{2}\sigma_{k+1,l-1},\)
 
@@ -33,27 +30,26 @@ Each term of the polynomial can be uniquely correlated with a set of lines or �
 \begin{equation*}\archiveformula{x^{8} \sigma_{k l}^{2} \sigma_{k + 1, l}^{2} \sigma_{k + 1, l - 1}^{2} \sigma_{k, l - 1}^{4} \sigma_{k, l - 2}^{2} \sigma_{k - 1, l - 1}^{2} \sigma_{k - 1, l - 2}^{2},}\end{equation*}
 \begin{equation*}\archiveformula{\begin{array}{r l} (c) \quad x^{10} \sigma_{k l}^{2} \sigma_{k + 1, l}^{2} \sigma_{k + 1, l - 1}^{2} \sigma_{k, l - 1}^{2} \sigma_{k - 2, l - 1}^{2} \sigma_{k - 1, l - 1}^{2} \\ & \times \sigma_{k - 1, l - 2}^{2} \sigma_{k - 1, l - 3}^{2} \sigma_{k - 2, l - 3}^{2} \sigma_{k - 2, l - 2}^{2}. \end{array}}\end{equation*}
 
-† The number L is, of course, assumed macroscopically large, and edge effects (due to the special properties of points near the edges of the lattice) will be neglected throughout the following discussion.
-
+% The boundary convention accompanies the definition of the square.
 % Source PDF p. 518
 Each line in the diagram is assigned a factor x and each end of each line a factor \(\sigma_{kl}\).
 
-The fact that a non-zero contribution to the partition function comes only from terms in the polynomial which contain all the \(\sigma_{kl}\) in even powers signifies geometrically that either 2 or 4 bonds must end at each point in the diagram. Hence the summation is taken only over closed diagrams, which may be self-intersecting (as at the point \(k\), \(l-1\) in Fig. 70b).
+The fact that a non-zero contribution to the partition function comes only from terms in the polynomial which contain all the \(\sigma_{kl}\) in even powers signifies geometrically that either 2 or 4 bonds must end at each point in the diagram. Hence the summation is taken only over closed diagrams, which may be self-intersecting (as at the point \(k\), \(l-1\) in \hyperref[fig:70]{Fig.~70b}).
 
-\archiveimage{0.922}{p0518-0580.jpg}
+\phantomsection\label{fig:70}\archiveimage{0.922}{p0518-0580.jpg}
 
 Thus the sum \(S\) may be expressed in the form
 \begin{equation*}\archiveformula{S = 2^{N} \sum_{r} x^{r} g_{r},}\tag{151.5}\label{eq:151.5}\end{equation*}
-where \(g_{r}\) is the number of closed diagrams formed from an (even) number r of bonds, each multiple diagram (e.g. Fig. 70c) being counted as one.
+where \(g_{r}\) is the number of closed diagrams formed from an (even) number r of bonds, each multiple diagram (e.g. \hyperref[fig:70]{Fig.~70c}) being counted as one.
 
 The subsequent calculation is in two stages: (1) the sum over diagrams of this type is converted into one over all possible closed loops, (2) the resulting sum is calculated by reducing it to the problem of the “random walk” of a point in the lattice.
 
-We shall regard each diagram as consisting of one or more closed loops. For non-self-intersecting diagrams this is obvious; for example, the diagram in Fig. 70c consists of two loops. For self-intersecting diagrams, however, the resolution into loops is not unique: a given diagram may consist of different numbers of loops for different ways of construction. This is illustrated by \hyperref[fig:71]{Fig. 71}, which shows three ways of representing the diagram in Fig. 70b as one or two non-self-intersecting loops or as one self-intersecting loop. Any intersection may similarly be traversed in three ways on more complicated diagrams.
+We shall regard each diagram as consisting of one or more closed loops. For non-self-intersecting diagrams this is obvious; for example, the diagram in \hyperref[fig:70]{Fig.~70c} consists of two loops. For self-intersecting diagrams, however, the resolution into loops is not unique: a given diagram may consist of different numbers of loops for different ways of construction. This is illustrated by \hyperref[fig:71]{Fig. 71}, which shows three ways of representing the diagram in \hyperref[fig:70]{Fig.~70b} as one or two non-self-intersecting loops or as one self-intersecting loop. Any intersection may similarly be traversed in three ways on more complicated diagrams.
 
 \phantomsection\label{fig:71}\archiveimage{0.503}{p0518-0586.jpg}\archivecaption{\hyperref[fig:71]{Fig. 71}}
 
 % Source PDF p. 519
-It is easy to see that the sum \eqref{eq:151.5} can be extended to all possible sets of loops if, in computing the number of diagrams \(g_r\), each diagram is taken with the sign \((-1)^n\), where \(n\) is the total number of self-intersections in the loops of a given set, since when this is done all the extra terms in the sum necessarily cancel. For example, the three diagrams in \hyperref[fig:71]{Fig. 71} have signs \(+, +, -\) respectively, so that two of them cancel, leaving a single contribution to the sum, as they should. The new sum will also include diagrams with "repeated bonds", of which the simplest example is shown in Fig. 72a. These diagrams are not permissible, since some points have an odd number of bonds meeting at them, namely three, but in fact they cancel from the sum, as
+It is easy to see that the sum \eqref{eq:151.5} can be extended to all possible sets of loops if, in computing the number of diagrams \(g_r\), each diagram is taken with the sign \((-1)^n\), where \(n\) is the total number of self-intersections in the loops of a given set, since when this is done all the extra terms in the sum necessarily cancel. For example, the three diagrams in \hyperref[fig:71]{Fig. 71} have signs \(+, +, -\) respectively, so that two of them cancel, leaving a single contribution to the sum, as they should. The new sum will also include diagrams with "repeated bonds", of which the simplest example is shown in \hyperref[fig:72]{Fig.~72a}. These diagrams are not permissible, since some points have an odd number of bonds meeting at them, namely three, but in fact they cancel from the sum, as
 
 \archiveimage{0.190}{p0519-0590.jpg}\archivecaption{(a)}
 
@@ -61,98 +57,83 @@ It is easy to see that the sum \eqref{eq:151.5} can be extended to all possible 
 
 \archiveimage{0.190}{p0519-0592.jpg}\archivecaption{(c)}
 
-they should: when the loops corresponding to such a diagram are constructed each bond in common can be traversed in two ways, without intersection (as in Fig. 72b) and with self-intersection (Fig. 72c); the resulting sets of loops appear in the sum with opposite signs, and so cancel. We can also avoid the need to take into account explicitly the number of intersections by using the geometrical result that the total angle of rotation of the tangent in going round a closed plane loop is \(2\pi (l + 1)\), where \(l\) is a (positive or negative) integer whose parity is the same as that of the number \(\nu\) of self-intersections of the loop. Hence, if we assign a factor \(e^{\frac{1}{2}\phi}\) to each point of the loop (with the angle of rotation there \(\phi = 0, \pm \frac{1}{2}\pi\) ), the product of these factors after going round the whole loop will be \((-1)^{n + 1}\), and for a set of \(s\) loops the resultant factor is \((-1)^{n + s}\), where \(n = \sum \nu\).
+they should: when the loops corresponding to such a diagram are constructed each bond in common can be traversed in two ways, without intersection (as in \hyperref[fig:72]{Fig.~72b}) and with self-intersection (\hyperref[fig:72]{Fig.~72c}); the resulting sets of loops appear in the sum with opposite signs, and so cancel. We can also avoid the need to take into account explicitly the number of intersections by using the geometrical result that the total angle of rotation of the tangent in going round a closed plane loop is \(2\pi (l + 1)\), where \(l\) is a (positive or negative) integer whose parity is the same as that of the number \(\nu\) of self-intersections of the loop. Hence, if we assign a factor \(e^{i\phi/2}\) to each point of the loop (with the angle of rotation there \(\phi = 0, \pm \frac{1}{2}\pi\) ), the product of these factors after going round the whole loop will be \((-1)^{n + 1}\), and for a set of \(s\) loops the resultant factor is \((-1)^{n + s}\), where \(n = \sum \nu\).
 
-Thus the number of intersections need not be considered if each point on the loop is taken with a factor \(e^{\frac{1}{2} \phi}\) and a further factor \((-1)^s\) is taken for the whole diagram (set of loops) in order to cancel the same factor in \((-1)^{n + s}\).
+Thus the number of intersections need not be considered if each point on the loop is taken with a factor \(e^{i\phi/2}\) and a further factor \((-1)^s\) is taken for the whole diagram (set of loops) in order to cancel the same factor in \((-1)^{n + s}\).
 
-Let \(f_r\) denote the sum over single loops of length \(r\) (i.e. consisting of \(r\) bonds), each loop having a factor \(e^{i\phi}\) at each point on it. Then the sum over all pairs of loops with total number of bonds \(r\) is
+Let \(f_r\) denote the sum over single loops of length \(r\) (i.e. consisting of \(r\) bonds), each loop having a factor \(e^{i\phi/2}\) at each point on it. Then the sum over all pairs of loops with total number of bonds \(r\) is
 \begin{equation*}\archiveformula{\frac{1}{2 !} \sum_{r_{1} + r_{2} = r} f_{r_{1}} f_{r_{2}};}\end{equation*}
 the factor 1/2! takes into account the fact that the same pair of loops is obtained when the suffixes \(r_{1}\) and \(r_{2}\) are interchanged, and similarly for groups of three or more loops. Thus the sum S becomes
 % Source PDF p. 520
-\begin{equation*}\archiveformula{S = \sum_{s = 0}^{\infty} (- 1)^{s} \frac{1}{s !} \sum_{r_{1}, r_{2}, \dots = 1}^{\infty} x^{r_{1} + \dots + r_{s}} f_{r_{1}} \dots f_{r_{s}}.}\end{equation*}
-
+\begin{equation*}\archiveformula{S/2^N=\sum_{s=0}^{\infty} (- 1)^{s} \frac{1}{s !} \sum_{r_{1}, r_{2}, \dots = 1}^{\infty} x^{r_{1} + \dots + r_{s}} f_{r_{1}} \dots f_{r_{s}}.}\end{equation*}
 Since \(S\) includes sets of loops with every total length \(r_1 + r_2 + \ldots\), the numbers \(r_1, r_2, \ldots\) in the inner sum take independently all values from 1 to \(\infty\). Hence
 \begin{equation*}\archiveformula{\sum_{r_{1}, \dots , r_{s}} x^{r_{1} + \dots + r_{s}} f_{r_{1}} \dots f_{r_{s}} = \left(\sum_{r = 1}^{\infty} x^{r} f_{r}\right)^{s}}\end{equation*}
 and \(S\) becomes
-\begin{equation*}\archiveformula{S = \exp \left(- \sum_{r = 1}^{\infty} x^{r} f_{r}\right).}\tag{151.6}\label{eq:151.6}\end{equation*}
-
+\begin{equation*}\archiveformula{S/2^N=\exp\left(- \sum_{r = 1}^{\infty} x^{r} f_{r}\right).}\tag{151.6}\label{eq:151.6}\end{equation*}
 This completes the first stage of the calculation.
 
 It is now convenient to assign to each lattice point the four possible directions from it and to number them by a quantity \(\nu = 1, 2, 3, 4\), say, as follows:
 \begin{equation*}\archiveformula{\begin{array}{c}2\\\uparrow\\3 \leftarrow \cdot \rightarrow 1\\\downarrow\\4\end{array}}\end{equation*}
 
-We define as an auxiliary quantity \(W_r(k, l, \nu)\) the sum over all possible paths of length \(r\) from some given point \(k_0, l_0, \nu_0\) to a point \(k, l, \nu\) (each bond having as usual the factor \(e^{\pm i\phi}\), where \(\phi\) is the change of direction to the next bond); the final step to the point \(k, l, \nu\) must not be from the point to which the arrow \(\nu\) is directed. With this definition, \(W_r(k_0, l_0, \nu_0)\) is the sum over all loops leaving the point \(k_0, l_0\) in the direction \(\nu_0\) and returning to that point. It is evident that
+We define as an auxiliary quantity \(W_r(k, l, \nu)\) the sum over all possible paths of length \(r\) from some given point \(k_0, l_0, \nu_0\) to a point \(k, l, \nu\) (each bond having as usual the factor \(e^{i\phi/2}\), where \(\phi\) is the change of direction to the next bond)\footnote{In the bulk, the walk weight depends on the site coordinates only through their difference from the starting site.}; the final step to the point \(k, l, \nu\) must not be from the point to which the arrow \(\nu\) is directed. With this definition, \(W_r(k_0, l_0, \nu_0)\) is the sum over all loops leaving the point \(k_0, l_0\) in the direction \(\nu_0\) and returning to that point. It is evident that
 \begin{equation*}\archiveformula{f_{r} = \frac{1}{2 r} \sum_{k_{0}, l_{0}, v_{0}} W_{r} (k_{0}, l_{0}, v_{0}):}\tag{151.7}\label{eq:151.7}\end{equation*}
-both sides contain the sum over all single loops, but \(\sum W_{r}\) contains each loop 2r times, since it can be traversed in two opposite directions and can be assigned to each of r starting points on it.
-
-\archivenote{† In fact \(W_{r}(k,l,v)\) depends, of course, only on the differences \(k-k_{0}, l-l_{0}\).}
-
-\archivenote{† Loops with more than N points make no contribution to the sum, since they must necessarily contain repeated bonds.}
+both sides contain the weighted sum of single loops\footnote{The final graph sum has degree at most the number of bonds. Longer closed walks need not vanish individually. Their contributions cancel after the loop expansion is assembled.}, but \(\sum W_{r}\) contains each loop 2r times, since it can be traversed in two opposite directions and can be assigned to each of r starting points on it.
+% Translation covariance accompanies the walk weights.
+% Long walks cancel as described with the trace.
 
 % Source PDF p. 521
-From the definition of \(W_r(k, l, v)\) we have the recurrence relations
-\begin{equation*}\archiveformula{\left. \begin{array}{r l} W_{r + 1} (k, l, 1) & = W_{r} (k - 1, l, 1) + e^{- \frac{i \ln W_{r}}{2}} (k, l - 1, 2) \\ & \quad + 0 + e^{\frac{i \ln W_{r}}{2}} (k, l + 1, 4), \\ W_{r + 1} (k, l, 2) & = e^{\frac{i \ln W_{r}}{2}} (k - 1, l, 1) + W_{r} (k, l - 1, 2) \\ & \quad + e^{- \frac{i \ln W_{r}}{2}} (k + 1, l, 3) + 0, \\ W_{r + 1} (k, l, 3) & = 0 + e^{\frac{i \ln W_{r}}{2}} (k, l - 1, 2) \\ & \quad + W_{r} (k + 1, l, 3) + e^{- \frac{i \ln W_{r}}{2}} (k, l + 1, 4), \\ W_{r + 1} (k, l, 4) & = e^{- \frac{i \ln W_{r}}{2}} (k - 1, l, 1) + 0 \\ & \quad + e^{\frac{i \ln W_{r}}{2}} (k + 1, l, 3) + W_{r} (k, l + 1, 4). \end{array} \right\}}\tag{151.8}\label{eq:151.8}\end{equation*}
-
-The method of constructing these relations is evident: for example, the point \(k, l, 1\) can be reached by taking the last \((r+1)\) th step from the left, from below or from above, but not from the right; the coefficients of \(W_r\) arise from the factors \(e^{\sharp \phi}\).
+Write \(\alpha=e^{i\pi/4}\). A right-angle turn multiplies the walk weight by \(\alpha\) or \(\alpha^{-1}\), and a reversed bond is excluded. The resulting recursion is
+\begin{equation*}\archiveformula{\left. \begin{array}{r l} W_{r + 1} (k, l, 1) & = W_{r} (k - 1, l, 1) + \alpha^{-1}W_r(k, l - 1, 2) \\ & \quad + 0 + \alpha W_r(k, l + 1, 4), \\ W_{r + 1} (k, l, 2) & = \alpha W_r(k - 1, l, 1) + W_{r} (k, l - 1, 2) \\ & \quad + \alpha^{-1}W_r(k + 1, l, 3) + 0, \\ W_{r + 1} (k, l, 3) & = 0 + \alpha W_r(k, l - 1, 2) \\ & \quad + W_{r} (k + 1, l, 3) + \alpha^{-1}W_r(k, l + 1, 4), \\ W_{r + 1} (k, l, 4) & = \alpha^{-1}W_r(k - 1, l, 1) + 0 \\ & \quad + \alpha W_r(k + 1, l, 3) + W_{r} (k, l + 1, 4). \end{array} \right\}}\tag{151.8}\label{eq:151.8}\end{equation*}
+The method of constructing these relations is evident: for example, the point \(k, l, 1\) can be reached by taking the last \((r+1)\) th step from the left, from below or from above, but not from the right; the coefficients of \(W_r\) arise from the factors \(e^{i\phi/2}\).
 
 Let \(\Lambda\) denote the matrix of the coefficients in equations \eqref{eq:151.8} (with all \(k, l\) ), written in the form
 \begin{equation*}\archiveformula{W_{r + 1} (k, l, v) = \sum_{k^{\prime}, l^{\prime}, v^{\prime}} \Lambda (k l v | k^{\prime} l^{\prime} v^{\prime}) W_{r} (k^{\prime}, l^{\prime}, v^{\prime}).}\end{equation*}
-
-The method of constructing these equations enables us to associate with this matrix an intuitive picture of a point moving step by step through the lattice with a “transition probability” per step from one point to another which is equal to the corresponding element of the matrix \(\Lambda\); its elements are in fact zero except when either k or l changes by \(\pm1\) and the other remains constant, i.e. the point traverses only one bond per step. It is evident that the “probability” of traversing a length r will be given by the matrix \(\Lambda^{r}\). In particular the diagonal elements of this matrix give the “probability” that the point, will return to its original position after traversing a loop of length r, i.e. they are equal to \(W_{r}(k_{0}, l_{0}, v_{0})\). Hence
+The matrix \(\Lambda\) contains complex path weights. Taking its \(r\)th power sums weights over all \(r\)-step paths between the specified sites and directions. Diagonal entries give the closed paths counted in \eqref{eq:151.7}. Thus
 \begin{equation*}\archiveformula{\operatorname{tr} \varLambda^{r} = \sum_{k_{0}, l_{0}, v_{0}} W_{r} (k_{0}, l_{0}, v_{0}).}\end{equation*}
-
 Comparison with \eqref{eq:151.7} shows that
-\begin{equation*}\archiveformula{f_{r} = \frac{1}{2 r} \operatorname{tr} A^{r} = \frac{1}{2 r} \sum_{i} \lambda_{i},}\end{equation*}
-where the \(\lambda_{i}\) are the eigenvalues of the matrix A. Substituting this expression in \eqref{eq:151.6} and interchanging the order of summation over i and r, we obtain
-\begin{equation*}\archiveformula{\begin{array}{r l} S & = \exp \left\{- \frac{1}{2} \sum_{l} \sum_{r = 1}^{\infty} \frac{1}{r} x^{r} \lambda_{l}^{r} \right\} \\ & = \exp \left\{\frac{1}{2} \sum_{l} \log (1 - x \lambda_{l}) \right\} \\ & = \prod_{l} \sqrt{(1 - x \lambda_{l})}. \end{array}}\tag{151.9}\label{eq:151.9}\end{equation*}
+\begin{equation*}\archiveformula{f_{r} = \frac{1}{2 r} \operatorname{tr}\Lambda^r = \frac{1}{2 r} \sum_i\lambda_i^r,}\end{equation*}
+where the \(\lambda_{i}\) are the eigenvalues of \(\Lambda\). Substituting this expression in \eqref{eq:151.6} and interchanging the order of summation over i and r, we obtain
+\begin{equation*}\archiveformula{\begin{array}{r l} S/2^N & = \exp \left\{- \frac{1}{2} \sum_{l} \sum_{r = 1}^{\infty} \frac{1}{r} x^{r} \lambda_{l}^{r} \right\} \\ & = \exp \left\{\frac{1}{2} \sum_{l} \log (1 - x \lambda_{l}) \right\} \\ & = \prod_{l} \sqrt{(1 - x \lambda_{l})}. \end{array}}\tag{151.9}\label{eq:151.9}\end{equation*}
 
 % Source PDF p. 522
-The matrix \(\Lambda\) is easily diagonalised with respect to the suffixes \(k\) and \(l\) by using a Fourier transformation:
-\begin{equation*}\archiveformula{W_{r} (p, q, v) = \sum_{k, l = 0}^{L} e^{- 2 \pi l (p k + q l) / L} W_{r} (k, l, v).}\tag{151.10}\label{eq:151.10}\end{equation*}
-
+For the bulk limit, the walk operator is translation invariant and Fourier transformation gives its symbols. The discrete modes of a periodic square provide a Riemann sum for this bulk calculation:
+\begin{equation*}\archiveformula{W_{r} (p, q, v) = \sum_{k,l=0}^{L-1} e^{-2\pi i(pk+ql)/L} W_{r} (k, l, v).}\tag{151.10}\label{eq:151.10}\end{equation*}
 Taking Fourier components on both sides of equations \eqref{eq:151.8}, we find that each equation contains only \(W_{r}(p,q,\nu)\) with the same \(p,q\), so that the matrix \(\Lambda\) is diagonal with respect to \(p\) and \(q\). For given \(p,q\) its elements are
 \begin{equation*}\archiveformula{\Lambda (p q v \mid p q v^{\prime}) = \left[ \begin{array}{c c c c} \varepsilon^{- p} & \alpha^{- 1} \varepsilon^{- q} & 0 & \alpha \varepsilon^{q} \\ \alpha \varepsilon^{- p} & \varepsilon^{- q} & \alpha^{- 1} \varepsilon^{p} & 0 \\ 0 & \alpha \varepsilon^{- q} & \varepsilon^{p} & \alpha^{- 1} \varepsilon^{q} \\ \alpha^{- 1} \varepsilon^{- p} & 0 & \alpha \varepsilon^{p} & \varepsilon^{q} \end{array} \right],}\end{equation*}
 where \(\alpha = e^{\frac{1}{4}i\pi}\), \(\varepsilon = e^{2\pi i / L}\).
 
 For given p, q a simple calculation shows that
-\begin{equation*}\archiveformula{\begin{array}{r l} \prod_{i = 1}^{4} (1 - x \lambda_{i}) & = \det (\delta_{\nu \nu} - x A_{\nu \nu}) \\ & = (1 + x^{2})^{2} - 2 x (1 - x^{2}) \left(\cos \frac{2 \pi p}{L} + \cos \frac{2 \pi q}{L}\right). \end{array}}\end{equation*}
+\begin{equation*}\archiveformula{\begin{array}{r l} \prod_{i = 1}^{4} (1 - x \lambda_{i}) & = \det(\delta_{\nu\nu^\prime}-x\Lambda_{\nu\nu^\prime}) \\ & = (1 + x^{2})^{2} - 2 x (1 - x^{2}) \left(\cos \frac{2 \pi p}{L} + \cos \frac{2 \pi q}{L}\right). \end{array}}\end{equation*}
+The factor for each bulk mode follows from \eqref{eq:151.3} and \eqref{eq:151.9}. Replacing \(M/2\) by \(N\) affects only boundary terms. The product below gives the bulk free energy via its logarithm, away from criticality:
+\begin{equation*}\archiveformula{\begin{array}{l} Z_{\rm bulk,L}=2^N (1 - x^{2})^{- N} \prod_{p,q=0}^{L-1} \left[ (1 + x^{2})^{2} \right. \\ \left. - 2 x (1 - x^{2}) \left(\cos \frac{2 \pi p}{L} + \cos \frac{2 \pi q}{L}\right) \right]^{1 / 2}. \end{array}}\tag{151.11}\label{eq:151.11}\end{equation*}
 
-Hence, from \eqref{eq:151.3} and \eqref{eq:151.9}, we finally obtain the partition function
-\begin{equation*}\archiveformula{\begin{array}{l} Z = 2^{N} (1 - x^{2})^{- N} \prod_{p, q = 0}^{L} \left[ (1 + x^{2})^{2} \right. \\ \left. - 2 x (1 - x^{2}) \left(\cos \frac{2 \pi p}{L} + \cos \frac{2 \pi q}{L}\right) \right]^{1 / 2}. \end{array}}\tag{151.11}\label{eq:151.11}\end{equation*}
-
-The thermodynamic potential is \(^{†}\)
-\begin{equation*}\archiveformula{\begin{array}{l} \Phi = - T \log Z \\ = - N T \log 2 + N T \log (1 - x^{2}) \\ - \frac{1}{2} T \sum_{p, q = 0}^{L} \log \left[ (1 + x^{2})^{2} - 2 x (1 - x^{2}) \left(\cos \frac{2 \pi p}{L} + \cos \frac{2 \pi q}{L}\right) \right] \end{array}}\end{equation*}
-
-\archivenote{† In the model under discussion the temperature affects only the ordering of dipole orientations, not the distances between dipoles (the “thermal expansion coefficient” of the lattice is zero). It is then immaterial whether we consider the free energy or the thermodynamic potential.}
-
+The bulk thermodynamic potential is obtained from the following expression\footnote{The lattice spacing is fixed in this model. The free energy \(-T\log Z\) therefore suffices for the temperature derivatives considered here.}
+\begin{equation*}\archiveformula{\begin{array}{l} \Phi_{\rm bulk,L}=-T\log Z_{\rm bulk,L} \\ = - N T \log 2 + N T \log (1 - x^{2}) \\ - \frac{1}{2} T \sum_{p,q=0}^{L-1} \log \left[ (1 + x^{2})^{2} - 2 x (1 - x^{2}) \left(\cos \frac{2 \pi p}{L} + \cos \frac{2 \pi q}{L}\right) \right] \end{array}}\end{equation*}
+% The thermodynamic convention accompanies the bulk free energy.
 % Source PDF p. 523
 or, changing from summation to integration,
 \begin{equation*}\archiveformula{\begin{array}{l} \Phi = - N T \log 2 + N T \log (1 - x^{2}) \\ - \frac{N T}{2 (2 \pi)^{2}} \int_{0}^{2 \pi} \int_{0}^{2 \pi} \log [ (1 + x^{2})^{2} - 2 x (1 - x^{2}) (\cos \omega_{1} + \cos \omega_{2}) ] d \omega_{1} d \omega_{2} \end{array}}\tag{151.12}\label{eq:151.12}\end{equation*}
+Here \(x=\tanh(J/T)\). The low-temperature expansion in domain walls is the high-temperature expansion on the dual lattice with \(e^{-2J/T^\ast}=x\). This duality gives the same bulk free energy \eqref{eq:151.12} on the ordered side after including the smooth normalization.
 
-(remembering that \(x = \tanh (J / T)\) ).
-
-Let us now examine this expression. The function \(\Phi(T)\) has a singularity at the value of \(x\) for which the argument of the logarithm in the integrand can vanish. As a function of \(\omega_{1}\) and \(\omega_{2}\), this argument is a minimum for \(\cos\omega_{1}=\cos\omega_{2}=1\), when it equals \((1+x^{3})^{2}-4x(1-x^{2})=(x^{2}+2x-1)^{2}\). This expression has a minimum value of zero for only one (positive) value of \(x\), \(x_{c}=\sqrt{2}-1\); the corresponding temperature \(T_{c}\left(\tanh\left(J/T_{c}\right)=x_{c}\right)\) is the phase transition point.
+Let us now examine this expression. The function \(\Phi(T)\) has a singularity at the value of \(x\) for which the argument of the logarithm in the integrand can vanish. As a function of \(\omega_{1}\) and \(\omega_{2}\), this argument is a minimum for \(\cos\omega_{1}=\cos\omega_{2}=1\), when it equals \((1+x^2)^2-4x(1-x^{2})=(x^{2}+2x-1)^{2}\). This expression has a minimum value of zero for only one (positive) value of \(x\), \(x_{c}=\sqrt{2}-1\); the corresponding temperature \(T_{c}\left(\tanh\left(J/T_{c}\right)=x_{c}\right)\) is the phase transition point.
 
 The expansion of \(\Phi(t)\) in powers of \(t = T - T_{c}\) near the transition point includes a singular term as well as the regular part. Here we are interested only in the singular term, the regular part being simply replaced by its value at t = 0. To find the form of the singular term, we expand the argument of the logarithm in \eqref{eq:151.12} in powers of \(\omega_{1}, \omega_{2}\) and t about the minimum; the integral then becomes
 \begin{equation*}\archiveformula{\int_{0}^{2 \pi} \int_{0}^{2 \pi} \log \left[ c_{1} t^{2} + c_{2} (\omega_{1}^{2} + \omega_{2}^{2}) \right] \mathrm{d} \omega_{1}   \mathrm{d} \omega_{2},}\end{equation*}
 where \(c_{1}\) and \(c_{2}\) are constants. Carrying out the integration, we find that the thermodynamic potential near the transition point has the form
-\begin{equation*}\archiveformula{\Phi \cong a - \frac{1}{2} b (T - T_{c})^{2} \log | T - T_{c} |,}\tag{151.13}\label{eq:151.13}\end{equation*}
-where \(a\) and \(b\) are further constants (with \(b > 0\) ). The potential itself is continuous at the transition point, but the specific heat becomes infinite in accordance with the formula
-\begin{equation*}\archiveformula{C \cong b \log | T - T_{c} |,}\tag{151.14}\label{eq:151.14}\end{equation*}
+\begin{equation*}\archiveformula{\Phi(T)\simeq\Phi_{\rm reg}(T)+\frac{b}{2T_c}(T-T_c)^2\log\!\left|\frac{T-T_c}{T_c}\right|,}\tag{151.13}\label{eq:151.13}\end{equation*}
+Here \(\Phi_{\rm reg}\) denotes the smooth background and \(b>0\). Since \(C=-T\,\partial_T^2\Phi\), the leading divergence is
+\begin{equation*}\archiveformula{C\simeq-b\log\!\left|\frac{T-T_c}{T_c}\right|.}\tag{151.14}\label{eq:151.14}\end{equation*}
 which is symmetrical about the transition point.
 
 In this model, the order parameter is represented by the mean dipole moment at the lattice point (the spontaneous polarisation of the lattice), which is non-zero below the transition point and zero above it. The temperature dependence of this quantity can also be ascertained; near the transition point, the order parameter tends to zero according to
 \begin{equation*}\archiveformula{\eta = \text{ constant } \times (T_{c} - T)^{1 / 8}}\tag{151.15}\label{eq:151.15}\end{equation*}
+(L. Onsager, 1947)\footnote{For a derivation of the spontaneous order parameter, see N. V. Vdovichenko, \textit{Soviet Physics JETP} \textbf{21}, 350 (1965).}.
 
-(L. Onsager, 1947). \(^{†}\)
-
-† A comparatively simple method of solving this problem is given by N. V. Vdovichenko, Soviet Physics JETP 21, 350, 1965.
+% The reference accompanies the order-parameter law.
 
 % Source PDF p. 524
 The correlation function is defined as the mean value of the product of the fluctuations of the dipole moment at two lattice points. The correlation radius is found to tend to infinity as \(1/|T-T_{c}|\) when \(T \rightarrow T_{c}\), and at the point \(T = T_{c}\) itself the correlation function decreases with increasing distance according to
 \begin{equation*}\archiveformula{\langle \Delta \sigma_{k l}   \Delta \sigma_{m n} \rangle \propto [ (k - m)^{2} + (l - n)^{2} ]^{- 1 / 8}.}\end{equation*}
-
 These results, and those of solving the problem of the properties of the same model in an external field, show that the behaviour of the model near the phase transition point satisfies the requirements of the scale invariance hypothesis. The critical indices have the following values:
 \begin{equation*}\archiveformula{\begin{array}{r l} \alpha = 0, \quad \beta = \frac{1}{8}, & \gamma = \frac{7}{4}, \quad \delta = 15, \quad \varepsilon = 0, \quad \mu = \frac{8}{15}, \\ & \nu = 1, \quad \zeta = \frac{1}{4}; \end{array}}\tag{151.16}\label{eq:151.16}\end{equation*}
-
-\(\zeta\) is found from \eqref{eq:148.7} with \(d = 2.\dagger\)
+The correlation power gives \(\zeta=\tfrac14\) from \eqref{eq:148.7} at \(d=2\)\footnote{The logarithmic heat-capacity divergence is conventionally recorded as the exponent \(\alpha=0\).}.

@@ -14,7 +14,6 @@
 第二种波是反射波, 其波阵面是以 \(Q'\) (声源 \(Q\) 对分界平面的镜像) 为球心的球面; 这是同时从点 \(Q\) 出发, 然后沿着按几何声学规律在分界平面上发生反射的各条声线传播的声音在同一个时刻所到达的点 \(P\) 的集合 (在\hyperref[fig:46]{图46}中, 声线 \(QAP\) 的入射角和反射角均为 \(\theta\) ). 反射波的振幅与到点 \(Q'\) (有时称之为虚声源) 的距离 \(r'\) 成反比, 此外还与角 \(\theta\) 有关: 每条声线的反射因子相当于具有给定入射角 \(\theta\) 的平面波的反射因子. 换言之, 反射波在远处可由以下公式描述:
 % Source PDF p. 328
 \begin{equation*}\archiveformula{\varphi_{1}^{\prime} = \frac{\mathrm{e}^{\mathrm{i} k r^{\prime}}}{r^{\prime}} \cdot \frac{\rho_{2} c_{2} \cos \theta - \rho_{1} \sqrt{c_{1}^{2} - c_{2}^{2} \sin^{2} \theta}}{\rho_{2} c_{2} \cos \theta + \rho_{1} \sqrt{c_{1}^{2} - c_{2}^{2} \sin^{2} \theta}}}\tag{73.2}\label{eq:73.2}\end{equation*}
-
 (请对比平面波反射因子公式 \eqref{eq:66.4}). 此公式本身 (对于大的 \(r'\) ) 自然是正确的, 也可以采用下文所述方法给出严格的推导过程.
 
 更有趣的是
@@ -24,7 +23,6 @@
 \phantomsection\label{fig:46}\archiveimage{0.396}{p0328-0136.jpg}\archivecaption{\hyperref[fig:46]{图46}}
 
 普通反射波的声线 QAP (\hyperref[fig:46]{图 46}) 在以
-
 下意义上满足费马原理: 在完全位于介质 1 以内并且只发生一次反射的所有路径中, 声线是声音从点 \(Q\) 传播到点 \(P\) 的最快路径. 然而, 另一条路径 (当 \(c_{1} < c_{2}\) 时) 也满足费马原理: 声线以全内反射角 \(\theta_{0} (\sin \theta_{0} = c_{1} / c_{2})\) 入射到分界面上, 然后在介质 2 中沿分界面延伸, 最后又以角 \(\theta_{0}\) 返回介质 1 (\hyperref[fig:46]{图 46} 中的 \(QBCP\) ). 显然应有 \(\theta > \theta_{0}\). 容易看出, 这样的路径也具有极值性质: 声音沿该路径传播所用的时间, 小于沿其他任何一条从 \(Q\) 到 \(P\) 并部分通过介质 2 的路径所用的时间.
 
 同时从 \(Q\) 出发, 然后沿着通过路径 \(QB\) 并从不同的点 \(C\) 返回介质 1 的各条声线传播的声音在同一时刻所到达的点 \(P\) 的集合, 显然是一个圆锥面, 其母线垂直于通过虚声源 \(Q'\) 且与分界面法线成 \(\theta_0\) 角的直线.
@@ -43,33 +41,26 @@
 按照一般的傅里叶方法, 我们有以下形式的解:
 \begin{equation*}\archiveformula{\varphi = \frac{1}{4 \pi^{2}} \iint_{- \infty}^{+ \infty} \varphi_{\varkappa} (z) \mathrm{e}^{\mathrm{i} (\varkappa_{x} x + \varkappa_{y} y)} \mathrm{d} \varkappa_{x} \mathrm{d} \varkappa_{y},}\tag{73.4}\label{eq:73.4}\end{equation*}
 \begin{equation*}\archiveformula{\varphi_{\varkappa} (z) = \iint_{- \infty}^{+ \infty} \varphi \mathrm{e}^{- \mathrm{i} (\varkappa_{x} x + \varkappa_{y} y)} \mathrm{d} x \mathrm{d} y.}\tag{73.5}\label{eq:73.5}\end{equation*}
-
 根据 \(xy\) 平面上的对称性显然可以预见, \(\varphi_{x}\) 只能依赖于量 \(\kappa^2 = \kappa_x^2 + \kappa_y^2\). 因此, 利用已有的公式
 \begin{equation*}\archiveformula{\mathrm{J}_{0} (u) = \frac{1}{2 \pi} \int_{0}^{2 \pi} \cos (u \sin \varphi) \mathrm{d} \varphi}\end{equation*}
-
 可以把 \eqref{eq:73.4} 写为以下形式:
 \begin{equation*}\archiveformula{\varphi = \frac{1}{2 \pi} \int_{0}^{\infty} \varphi_{\varkappa} (z) J_{0} (\varkappa R) \varkappa d \varkappa ,}\tag{73.6}\label{eq:73.6}\end{equation*}
 其中 \(R = \sqrt{x^2 + y^2}\) 是柱面坐标 (到 \(z\) 轴的距离). 对于此后的计算, 方便的做法是对这个公式进行变换, 使积分极限对应从 \(-\infty\) 到 \(+\infty\), 并用汉克尔函数 \(\mathrm{H}_0^{(1)}(u)\) 表示被积函数. 我们知道, 汉克尔函数在点 \(u = 0\) 有一个对数奇点. 如果我们约定, \(u\) 在从正实数值变到负实数值的过程中 (在复平面 \(u\) 内) 从点 \(u = 0\) 之上绕过, 则成立关系式
 \begin{equation*}\archiveformula{\mathrm{H}_{0}^{(1)} (- u) = \mathrm{H}_{0}^{(1)} (u \mathrm{e}^{\mathrm{i} \pi}) = \mathrm{H}_{0}^{(1)} (u) - 2 \mathrm{J}_{0} (u).}\end{equation*}
-
 利用它可以把 \eqref{eq:73.6} 改写为
 \begin{equation*}\archiveformula{\varphi = \frac{1}{4 \pi} \int_{- \infty}^{+ \infty} \varphi_{\varkappa} (z) \mathrm{H}_{0}^{(1)} (\varkappa R) \varkappa \mathrm{d} \varkappa .}\tag{73.7}\label{eq:73.7}\end{equation*}
 
 从方程 \eqref{eq:73.3} 求出函数 \(\varphi_{\varkappa}\) 的方程
 \begin{equation*}\archiveformula{\frac{\mathrm{d}^{2} \varphi_{\varkappa}}{\mathrm{d} z^{2}} - \left(\varkappa^{2} - \frac{\omega^{2}}{c^{2}}\right) \varphi_{\varkappa} = - 4 \pi \delta(z - l).}\tag{73.8}\label{eq:73.8}\end{equation*}
-
 % Source PDF p. 330
 如果对函数 \(\varphi_{\varkappa}(z)\) (它满足齐次方程) 提出 \(z = l\) 处的边界条件:
 \begin{equation*}\archiveformula{\varphi_{\varkappa} (z) \big |_{l - 0}^{l + 0} = 0, \quad \left. \frac{\mathrm{d} \varphi_{\varkappa}}{\mathrm{d} z} \right|_{l - 0}^{l + 0} = - 4 \pi ,}\tag{73.9}\label{eq:73.9}\end{equation*}
-
 就可以去掉方程 \eqref{eq:73.8} 右边的 \(\delta\) 函数. \(z = 0\) 处的边界条件为
 \begin{equation*}\archiveformula{\rho \varphi_{\varkappa} \big |_{- 0}^{+ 0} = 0, \quad \left. \frac{\mathrm{d} \varphi_{\varkappa}}{\mathrm{d} z} \right|_{- 0}^{+ 0} = 0.}\tag{73.10}\label{eq:73.10}\end{equation*}
-
 我们寻求以下形式的解:
 \begin{equation*}\archiveformula{\varphi_{\varkappa} = \left\{ \begin{array}{l l} A \mathrm{e}^{- \mu_{1} z}, & z > l, \\ B \mathrm{e}^{- \mu_{1} z} + C \mathrm{e}^{\mu_{1} z}, & l > z > 0, \\ D \mathrm{e}^{\mu_{2} z}, & z <   0. \end{array} \right.}\tag{73.11}\label{eq:73.11}\end{equation*}
 这里
 \begin{equation*}\archiveformula{\mu_{1}^{2} = \varkappa^{2} - k_{1}^{2}, \quad \mu_{2}^{2} = \varkappa^{2} - k_{2}^{2}}\end{equation*}
-
 \((k_{1} = \omega /c_{1},k_{2} = \omega /c_{2})\) ，同时应令
 \begin{equation*}\archiveformula{\mu = \left\{ \begin{array}{l l} + \sqrt{\varkappa^{2} - k^{2}}, & \varkappa > k, \\ - \mathrm{i} \sqrt{k^{2} - \varkappa^{2}}, & \varkappa <   k. \end{array} \right.}\tag{73.12}\label{eq:73.12}\end{equation*}
 为了让所求的 \(\varphi\) 在无穷远处不会无限增大, \eqref{eq:73.11} 中的第一个表达式必须这样选取. 至于第二个表达式, 则是为了让 \(\varphi\) 代表一个出射波. 边界条件 \eqref{eq:73.9} 和 \eqref{eq:73.10} 给出四个方程, 它们决定系数 \(A, B, C, D\). 简单的计算给出以下表达式:
@@ -103,13 +94,11 @@
 
 零阶展开项在 \(\kappa = k_{2}\) 处根本没有奇异性, 它沿 \(C''\) 的积分等于零, 所以有
 \begin{equation*}\archiveformula{\varphi_{1}^{\prime \prime} = - \int_{C^{\prime \prime}} \frac{2 \mu_{2} \rho_{1}}{\mu_{1}^{2} \rho_{2}} \left(\frac{\varkappa}{2 \mathrm{i} \pi R}\right)^{1 / 2} \exp [ - \mu_{1} (z + l) + \mathrm{i} \varkappa R ] \mathrm{d} \varkappa .}\tag{73.16}\label{eq:73.16}\end{equation*}
-
 把指数展开为 \(\kappa - k_{2}\) 的幂级数, 并沿包含竖线的 \(C''\) 积分, 经过简单计算就得
-
 % Source PDF p. 332
 到侧面波速度势的以下表达式:
 \begin{equation*}\archiveformula{\varphi_{1}^{\prime \prime} = \frac{2 \mathrm{i} \rho_{1} k_{2} \exp [ \mathrm{i} k_{1} r^{\prime} \cos (\theta_{0} - \theta) ]}{r^{\prime 2} \rho_{2} k_{1}^{2} [ \cos \theta_{0} \sin \theta \sin^{3} (\theta_{0} - \theta) ]^{1 / 2}}.}\tag{73.17}\label{eq:73.17}\end{equation*}
+
 与上述结果一致, 波面应是圆锥面
 \begin{equation*}\archiveformula{r^{\prime} \cos (\theta - \theta_{0}) = R \sin \theta_{0} + (z + l) \cos \theta_{0} = \text{ const }.}\end{equation*}
-
 在给定的方向上, 侧面波的振幅按照与距离 \(r'\) 的平方成反比的规律减小. 我们还看到, 在 \(\lambda \to 0\) 的极限情况下, 侧面波会消失. 当 \(\theta \to \theta_0\) 时, 表达式 \eqref{eq:73.17} 不再成立. 其实, 在这个范围内, 侧面波的振幅按照 \({r'}^{-5/4}\) 的规律随着距离的增大而减小.

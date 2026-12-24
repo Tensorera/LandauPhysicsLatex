@@ -11,28 +11,23 @@
 \begin{equation*}\archiveformula{\frac{\partial f}{\partial t} - e \boldsymbol{E} \cdot \frac{\partial f}{\partial \boldsymbol{p}} = - \frac{1}{p^{2}} \frac{\partial}{\partial p} (p^{2} s) + N v \int[ f (t, p, \theta^{\prime}) - f (t, p, \theta) ] d \sigma ,}\tag{22.1}\label{eq:22.1}\end{equation*}
 其中
 \begin{equation*}\archiveformula{s = - B \left(\frac{v}{T} f + \frac{\partial f}{\partial p}\right), \quad B = \frac{\sum(\Delta p)^{2}}{2 \delta t}.}\end{equation*}
-
 \eqref{eq:22.1}右边第一项相当于福克尔-普朗克方程\eqref{eq:21.12}的右边.第二项是对于动量方向变化的碰撞积分.在这个积分中,可认为分子是不动的(N为分子的数密度);一个电子经受碰撞后动量方向由 \(\theta\) 变为 \(\theta^{\prime}\) (或者由 \(\theta^{\prime}\) 变为 \(\theta\) ),这样每单位时间的碰撞数为 \(Nv\mathrm{d}\sigma\),其中 \(\mathrm{d}\sigma\) 是电子被静止分子所散射的截面,它依赖于p以及p和 \(p^{\prime}\) 之间的夹角 \(\alpha\) (假设截面已经对分子的取向进行过平均).
 
 下面将考虑一个定态,具有与时间无关的分布函数,因此将略去方程\eqref{eq:22.1}中的项 \(\partial f/\partial t\).
 
 为计算 \(B\) ，我们应用等式
 \begin{equation*}\archiveformula{\left(\boldsymbol{v} - \boldsymbol{V}\right)^{2} = \left(\boldsymbol{v}^{\prime} - \boldsymbol{V}^{\prime}\right)^{2},}\end{equation*}
-
 它表达弹性碰撞前后两粒子的相对速度数值保持不变 \((\boldsymbol{v},\boldsymbol{V}\) 与 \(v^{\prime},V^{\prime}\) 分别是电子和分子的初速度与末速度). 分子速度的变化远小于电子速度的变化 \((\Delta V=\) \(-m\Delta v/M)\); 因此, 将上列等式展开后, 我们可令 \(V = V'\). 于是
 % Source PDF p. 100
 \begin{equation*}\archiveformula{2 \boldsymbol{V} \cdot (\boldsymbol{v} - \boldsymbol{v}^{\prime}) = v^{2} - v^{\prime 2} \approx 2 v \Delta v,}\end{equation*}
 其中 \(\Delta v = v - v'\) 是小量. 从而
 \begin{equation*}\archiveformula{\left(\Delta p\right)^{2} = m^{2} \left(\Delta v\right)^{2} = \frac{m^{2}}{v^{2}} \left[ \left(V \cdot v\right)^{2} + \left(V \cdot v^{\prime}\right)^{2} - 2 \left(V \cdot v\right) \left(V \cdot v^{\prime}\right) \right].}\end{equation*}
-
 对这个表达式的求平均分两个阶段实现. 首先, 我们对分子速度 \(V\) 的 (麦克斯韦) 分布求平均. 由于这个分布的各向同性, 我们有 \(\langle V_{\alpha}V_{\beta} \rangle = \frac{1}{3}\delta_{\alpha \beta} \langle V^2 \rangle\), 而 \(\langle V^2 \rangle = 3T / M\). 因此, 我们有
 \begin{equation*}\archiveformula{(\Delta p)^{2} = \frac{m^{2} T}{M v^{2}} (v^{2} + v^{\prime 2} - 2 \boldsymbol{v} \cdot \boldsymbol{v}^{\prime}) \approx \frac{2 m^{2} T}{M} (1 - \cos \alpha).}\tag{22.2}\label{eq:22.2}\end{equation*}
-
 现在我们必须对电子每单位时间所经受的碰撞求平均,这通过对 \(Nvd\sigma\) 求积分而完成.结果是
 \begin{equation*}\archiveformula{B = \frac{N m^{2} v \sigma_{\mathrm{t}} T}{M} = \frac{p m T}{M l},}\tag{22.3}\label{eq:22.3}\end{equation*}
 其中 \(\sigma_{\mathrm{t}} = \int(1 - \cos \alpha)\mathrm{d}\sigma\) 是输运截面， \(l\) 是平均自由程，其定义为
 \begin{equation*}\archiveformula{l = 1 / N \sigma_{t}}\tag{22.4}\label{eq:22.4}\end{equation*}
-
 (一般来说 l 是 p 的函数). 因此\eqref{eq:22.1}中的流 s 是
 \begin{equation*}\archiveformula{s = - \frac{m p}{M l} \left(v f + T \frac{\partial f}{\partial p}\right).}\tag{22.5}\label{eq:22.5}\end{equation*}
 
@@ -43,16 +38,13 @@
 
 这样推导出来的动理方程,可寻求按勒让德多项式展开形式的解:
 \begin{equation*}\archiveformula{f (p, \theta) = \sum_{n = 0}^{\infty} f_{n} (p) \mathrm{P}_{n} (\cos \theta).}\tag{22.7}\label{eq:22.7}\end{equation*}
-
 下面我们将看到这个展开式中递次各项的数量级迅速递减. 因此, 实际上仅取展开式中开头两项
 \begin{equation*}\archiveformula{f (p, \theta) = f_{0} (p) + f_{1} (p) \cos \theta}\tag{22.8}\label{eq:22.8}\end{equation*}
-
 就足够了.
 
 将\eqref{eq:22.8}代入\eqref{eq:22.1}中的积分,给出
 % Source PDF p. 101
 \begin{equation*}\archiveformula{\int \left[ f (p, \theta^{\prime}) - f (p, \theta) \right] \mathrm{d} \sigma = - f_{1} \sigma_{\mathrm{t}} \cos \theta}\end{equation*}
-
 (比较\eqref{eq:11.1}中一个类似积分的变换). 于是动理方程变为
 \begin{equation*}\archiveformula{- e E \left[ f_{0}^{\prime} \cos \theta + f_{1}^{\prime} \cos^{2} \theta + \frac{f_{1}}{p} \sin^{2} \theta \right] + \frac{1}{p^{2}} \left(s_{0} p^{2}\right)^{\prime} + \frac{v}{l} f_{1} \cos \theta = 0,}\end{equation*}
 式中撇号表示对 \(p\) 求导数. 这里已省略 \(p^{-2}(s_1p^2)'\cos \theta\) 项, 因为它显然比 \((vf_1 / l)\cos \theta\) 项小得多 (比值 \(\sim m / M)(s_0\) 和 \(s_1\) 是在表达式\eqref{eq:22.5}中用 \(f_0\) 或 \(f_1\) 代替 \(f\) 的结果). 将这个方程乘以 \(\mathbf{P}_0 = 1\) 或 \(\mathbf{P}_1 = \cos \theta\) 并对 \(d\cos \theta\) 积分, 我们得到两个方程:
@@ -66,20 +58,16 @@
 \begin{equation*}\archiveformula{f_{0} (p) = \text{ const } \cdot \left(\frac{\varepsilon}{T} + \frac{\gamma^{2}}{6}\right)^{\gamma^{2} / 6} \mathrm{e}^{- \varepsilon / T},}\tag{22.12}\label{eq:22.12}\end{equation*}
 其中
 \begin{equation*}\archiveformula{\gamma = \frac{e E l}{T} \sqrt{\frac{M}{m}}.}\tag{22.13}\label{eq:22.13}\end{equation*}
-
 对于函数 \(f_{1}(p)\) ，由\eqref{eq:22.10}和\eqref{eq:22.12}我们有
 \begin{equation*}\archiveformula{f_{1} = - f_{0} \sqrt{\frac{m}{M}} \frac{\gamma \varepsilon / T}{\varepsilon / T + \gamma^{2} / 6}.}\tag{22.14}\label{eq:22.14}\end{equation*}
 
 量 \(\gamma\) 是描述场对电子分布的影响程度的参量. 弱场的极限情况相当于 \(\gamma << 1\). 于是, 一级近似下, \(f_{0}(p)\) 归结为未受扰麦克斯韦分布: \(f_{0} \propto \mathrm{e}^{-\varepsilon / T},\allowbreak \bar{\varepsilon} = 3T / 2\), 而
 \begin{equation*}\archiveformula{f_{1} = - \frac{e E l}{T} f_{0}, \quad \gamma <   <   1.}\tag{22.15}\label{eq:22.15}\end{equation*}
-
 % Source PDF p. 102
 气体中产生的电流由电子迁移率
 \begin{equation*}\archiveformula{b = \frac{\bar{v}_{z}}{- e E} = \frac{1}{- e E N_{e}} \int v \cos \theta \cdot f d^{3} p = - \frac{1}{3 e E N_{e}} \int v f_{1} d^{3} p}\tag{22.16}\label{eq:22.16}\end{equation*}
-
 确定,其中 \(N_{e}\) 是电子数密度\footnote{由于不同勒让德多项式的正交性，展开式\eqref{eq:22.7}的各项中只有 \(f_{0}\) 的项对归一化积分有贡献，而只有 \(f_{1} \cos \theta\) 的项对 \(\bar{v}_{z}\) 有贡献.}. 利用\eqref{eq:22.15}的 \(f_{1}\), 简单计算给出弱场下的迁移率为
 \begin{equation*}\archiveformula{b_{0} = \frac{2^{3 / 2} l}{3 \pi^{1 / 2} (m T)^{1 / 2}}.}\tag{22.17}\label{eq:22.17}\end{equation*}
-
 这个表达式应该满足爱因斯坦关系 D=bT，其中 D 是扩散系数\eqref{eq:11.10}.
 
 作为弱场判据的不等式 \(\gamma << 1\) 的意义, 可以由下列简单论据加以理解. 显然, 只要电子在其平均自由时间内所获得的能量远小于一次碰撞中所丢失给原子的能量, 场对电子分布的影响就很小. 前者的能量是 \(eEl\), 而后者是
@@ -89,7 +77,6 @@
 在强场 \((\gamma >> 1)\) 的相反情况，我们求得\footnote{通过重新求解方程\eqref{eq:22.11}(在其中令 \(T = 0\) )来推导公式\eqref{eq:22.18}，这要比在\eqref{eq:22.12}中取极限更为简单.}
 \begin{equation*}\archiveformula{\left. \begin{array}{l} f_{0} (p) = A \exp \left(- \frac{3 \varepsilon^{2}}{\gamma^{2} T^{2}}\right), \\ A = \frac{3^{3 / 4} N_{\mathrm{e}}}{2^{3 / 2} \pi \Gamma (3 / 4) (m \gamma T)^{3 / 2}}, \end{array} \right\}}\tag{22.18}\label{eq:22.18}\end{equation*}
 \begin{equation*}\archiveformula{f_{1} = - 6 \sqrt{\frac{m}{M}} \frac{\varepsilon}{T \gamma} f_{0}.}\tag{22.19}\label{eq:22.19}\end{equation*}
-
 电子平均能量是
 \begin{equation*}\archiveformula{\bar{\varepsilon} = \frac{2}{\pi} \sqrt{\frac{2 M}{3 m}} \Gamma^{2} \left(\frac{5}{4}\right) e E l = 0. 43 e E l \sqrt{\frac{M}{m}},}\tag{22.20}\label{eq:22.20}\end{equation*}
 而电子迁移率是
@@ -98,11 +85,8 @@
 还需阐明使展开式\eqref{eq:22.7}收敛的判据.为此我们注意到它的递次各项之间在数量级上有下列关系
 % Source PDF p. 103
 \begin{equation*}\archiveformula{\frac{e E}{m v} f_{n - 1} \sim \frac{v}{l} f_{n}}\tag{22.22}\label{eq:22.22}\end{equation*}
-
 (经过\eqref{eq:22.7}的代入,乘以 \(P_{n}(\cos\theta)\),并对 \(d\cos\theta\) 积分后,动理方程左边剩下 \(f_{n-1}\) 的项而在碰撞积分中剩下 \(f_{n}\) 的项).当 \(\gamma<<1\) 时,电子平均能量 \(\bar{\varepsilon}\sim T\),由\eqref{eq:22.22}我们有
 \begin{equation*}\archiveformula{\frac{f_{n}}{f_{n - 1}} \sim \frac{e E l}{T} <   <   \left(\frac{m}{M}\right)^{1 / 2} <   <   1.}\end{equation*}
-
 在强场情况有 \(\gamma \gg 1\) ，平均能量 \(\bar{\varepsilon} \sim eEl(M/m)^{1/2}\) ，所以又有
 \begin{equation*}\archiveformula{f_{n} / f_{n - 1} \sim (m / M)^{1 / 2} <   <   1.}\end{equation*}
-
-因为 m/M 很小, 所以展开式是收敛的①.
+因为 m/M 很小, 所以展开式是收敛的\footnote{然而,我们注意到,校正项 \(f_{2},f_{3},\cdots\) 不能借助于方程\eqref{eq:22.1}来确定.因为这个方程是以福克尔-普朗克近似为基础的,在此近似下按m/M为高阶项的量已经被忽略掉了.}.

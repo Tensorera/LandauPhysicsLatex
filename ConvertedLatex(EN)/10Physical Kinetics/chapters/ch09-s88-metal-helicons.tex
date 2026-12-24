@@ -5,7 +5,7 @@ The fact that an external alternating magnetic field does not penetrate into a m
 
 The position is quite different, however, in the presence of a static magnetic field B. This field alters the motion of the electrons and therefore greatly affects the electromagnetic properties of the metal. It is important that the motion becomes finite in the plane perpendicular to the field. In strong fields, when the Larmor radius \(r_{B} \sim cp_{F}/eB\) of the orbit becomes small in comparison with the mean free path,
 % Source PDF p. 388
-\begin{equation*}\archiveformula{r_{B} \ll 1.}\tag{88.1}\label{eq:88.1}\end{equation*}
+\begin{equation*}\archiveformula{r_{B} \ll l.}\tag{88.1}\label{eq:88.1}\end{equation*}
 or (equivalently) \(\omega_{\mathrm{F}} \gg 1\), where \(\omega_{\mathrm{H}} \sim \upsilon_{\mathrm{F}} / \nu_{\mathrm{H}} - eB / \mathbf{m}^{*}\mathbf{c}\) is the Larmor frequency and \(\tau \sim \upsilon_{\mathrm{H}}\) the mean free time, the electrical conductivity in directions transverse to the field is greatly reduced, tending to zero as \(B = \infty\). We may say that in these directions the metal behaves like an insulator, and so the energy dissipation is reduced in waves whose electric field is polarized in the plane perpendicular to B. The propagation of such waves without damping (in the first approximation) thus becomes possible. The permissible wave frequencies are limited by the condition
 \begin{equation*}\archiveformula{\omega \ll \omega_{B};}\tag{88.2}\label{eq:88.2}\end{equation*}
 only if this is satisfied can the electron trajectories undergo appreciable curvature during the period of the field, thus altering the electromagnetic properties of the metal with regard to these frequencies.
@@ -18,29 +18,23 @@ We again write Maxwell's equations:
 \begin{equation*}\archiveformula{\operatorname{curl} \tilde{\mathbf{B}} = 4 \pi \mathrm{j} / c, \quad \operatorname{curl} \mathbf{E} = - (1 / c) \partial \tilde{\mathbf{B}} / \partial t,}\tag{88.3}\label{eq:88.3}\end{equation*}
 where \(\tilde{\mathbf{B}}\) denotes the weak alternating magnetic field of the wave, in contrast to the constant B. Elimination of \(\tilde{\mathbf{B}}\) from these equations gives
 \begin{equation*}\archiveformula{\begin{array}{r l} \operatorname{curl} \operatorname{curl} \mathbf{E} & = \operatorname{grad} \operatorname{div} \mathbf{E} - \triangle \mathbf{E} \\ & = - (4 \pi / c^{2}) \partial \mathbf{j} / \partial t. \end{array}}\end{equation*}
-
 For a monochromatic plane wave, this becomes
-\begin{equation*}\archiveformula{(- k_{o} k_{\gamma} + k^{2} \delta_{a \gamma}) E_{\gamma} = 4 \pi i \omega \mathbf{j}_{o} / c^{2}.}\tag{88.4}\label{eq:88.4}\end{equation*}
-
+\begin{equation*}\archiveformula{(- k_\alpha k_{\gamma} + k^{2} \delta_{\alpha \gamma}) E_{\gamma} = 4 \pi i \omega \mathbf{j}_\alpha / c^{2}.}\tag{88.4}\label{eq:88.4}\end{equation*}
 % Source PDF p. 389
 The field E is expressed in terms of the current by \(E_{\alpha} = \rho_{\alpha\beta}j_{\beta}\), where \(\rho_{\alpha\beta} = \sigma^{-1}_{\alpha\beta}\) is the resistivity tensor. We then obtain a set of linear homogeneous equations,
 \begin{equation*}\archiveformula{[ k^{2} \rho_{\alpha \beta} - k_{\alpha} k_{\gamma} \rho_{\gamma \beta} - 4 \pi \mathrm{i} \omega \delta_{\alpha \beta} / c^{2} ] j_{\beta} = 0.}\tag{88.5}\label{eq:88.5}\end{equation*}
-
 The determinant of this yields the dispersion relation for the waves.
 
 In §\hyperref[sec:84]{\S~84} and 85 we have derived the conductivity tensor for a metal (in the residual resistance range) in a strong magnetic field, for the stationary case. Let us now see how the results must be modified in the non-stationary case.
 
 The periodicity of the electric field in time and space (and therefore that of the alternating part of the electron distribution function) causes the presence of terms
-\begin{equation*}\archiveformula{\frac{\partial \delta n}{\partial t} + \mathbf{v} \cdot \frac{\partial \delta \bar{n}}{\partial \mathbf{r}} = - i \omega \delta n + i \mathbf{k}. \mathbf{v} \delta \bar{n}}\end{equation*}
+\begin{equation*}\archiveformula{\frac{\partial \delta n}{\partial t} + \mathbf{v} \cdot \frac{\partial \delta \tilde n}{\partial \mathbf{r}} = - i \omega \delta n + i \mathbf{k}\cdot \mathbf{v} \delta \tilde n}\end{equation*}
 on the left of the transport equation; cf. \eqref{eq:74.25}. Similarly to \eqref{eq:84.7}, we put \(\delta n\) and \(\delta \tilde{n}\) in the form
-\begin{equation*}\archiveformula{\delta n = (\partial n_{0} / \partial \epsilon) e \mathbf{E}. h, \quad \delta \bar{n} = (\partial n_{0} / \partial \epsilon) e \mathbf{E}. g.}\end{equation*}
-
+\begin{equation*}\archiveformula{\delta n = (\partial n_{0} / \partial \epsilon) e \mathbf{E}\cdot h, \quad \delta \tilde n = (\partial n_{0} / \partial \epsilon) e \mathbf{E}\cdot g.}\end{equation*}
 According to \eqref{eq:74.21}, the functions \(\mathbf{h}\) and \(\mathbf{g}\) are related by the linear integral expression
 \begin{equation*}\archiveformula{\mathbf{g} = \mathbf{h} + \int f (\mathbf{p}, \mathbf{p}_{F}^{\prime}) \mathbf{h}^{\prime} d S_{F}^{\prime} / v_{F}^{\prime} (2 \pi \hbar)^{3} = \hat{L} \mathbf{h}.}\end{equation*}
-
 The transport equation then becomes
-\begin{equation*}\archiveformula{\partial \mathbf{g} / \partial t - [ I (\mathbf{g}) + i \omega \hat{L}^{- 1} \mathbf{g} - i (\mathbf{k}, \mathbf{v}) \mathbf{g} ] = \mathbf{v}.}\tag{88.6}\label{eq:88.6}\end{equation*}
-
+\begin{equation*}\archiveformula{\partial \mathbf{g} / \partial \tau - [ I (\mathbf{g}) + i \omega \hat{L}^{- 1} \mathbf{g} - i (\mathbf{k}\cdot \mathbf{v}) \mathbf{g} ] = \mathbf{v}.}\tag{88.6}\label{eq:88.6}\end{equation*}
 It differs from \eqref{eq:84.10} in that \(I(\mathbf{g})\) is replaced by the expression in the square brackets, which depends not only on the nature of the electron scattering by impurity atoms but also on the interaction between the electrons.
 
 Because of the condition \(r_B \ll l\), the term \(I(g)\) in \eqref{eq:88.6} is much less than \(\partial g / \partial \tau\), as it was in \eqref{eq:84.10}. Because of the condition \(\omega \ll \omega_B\), the term \(i\omega \hat{L}^{-1}g \sim i\omega g\) is also small. We shall impose also a condition on the wave number, \(kv_F \ll \omega_B\), i.e.,
@@ -56,14 +50,12 @@ this belongs to the non-dissipative (anti-Hermitian) part of the tensor. This co
 
 The description of the medium by means of the resistivity tensor \(\rho_{\alpha\beta}\) (or the conductivity tensor \(\sigma_{\alpha\beta}\) ) is equivalent to the use of the permittivity tensor
 \begin{equation*}\archiveformula{\epsilon_{\alpha \beta} = 4 \pi i \sigma_{\alpha \beta} / \omega , \quad \epsilon_{\alpha \beta}^{- 1} = \omega \rho_{\alpha \beta} / 4 \pi i.}\end{equation*}
-
 The tensor \(\epsilon^{-1}_{\alpha \beta}\) here has only the components
-\begin{equation*}\archiveformula{\epsilon_{x v}^{- 1} = - \epsilon_{v x}^{- 1} = \omega B / 4 \pi i c e (N_{e} - N_{h}).}\end{equation*}
-
-This is the same as that found in \hyperref[sec:56]{\S~56} for waves in plasmas, except that the electron density \(N_{e}\) is replaced by the difference \(N_{e}-N_{b}\). The results of \hyperref[sec:56]{\S~56} may therefore be applied immediately to these waves in metals, which are likewise called helicon waves. †
+\begin{equation*}\archiveformula{\epsilon_{xy}^{- 1} = - \epsilon_{yx}^{- 1} = \omega B / 4 \pi i c e (N_{e} - N_{h}).}\end{equation*}
+This is the same as that found in \hyperref[sec:56]{\S~56} for waves in plasmas, except that the electron density \(N_{e}\) is replaced by the difference \(N_{e}-N_h\). The results of \hyperref[sec:56]{\S~56} may therefore be applied immediately to these waves in metals, which are likewise called helicon waves.\footnote{The possibility of the propagation of such waves in metals was noted by O. V. Konstantinov and V. I. Perel' (1960).}
 
 The dispersion relation for them is
-\begin{equation*}\archiveformula{\omega = c B | \cos \theta | / 4 \pi e | N_{e} - N_{h} |,}\tag{88.9}\label{eq:88.9}\end{equation*}
+\begin{equation*}\archiveformula{\omega = c B k^2 | \cos \theta | / 4 \pi e | N_{e} - N_{h} |,}\tag{88.9}\label{eq:88.9}\end{equation*}
 where \(\theta\) is the angle between k and B. The electric field of the wave is elliptically polarized in the plane perpendicular to the magnetic field B. Taking the direction of B as the z-axis (as in \hyperref[sec:56]{\S~56}), and the plane through k and B as the xz-plane, we find the electric field
 \begin{equation*}\archiveformula{E_{y} = \pm i | \cos \theta | E_{x},}\tag{88.10}\label{eq:88.10}\end{equation*}
 the upper and lower signs relating to the cases \(N_{e} > N_{h}\) and \(N_{e} < N_{h}\) respectively.

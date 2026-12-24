@@ -30,7 +30,10 @@
 \newcommand{\archiveformula}[1]{\adjustbox{max width=.86\linewidth,max totalheight=.75\textheight}{$\displaystyle #1$}}
 \newcommand{\archiveheading}[1]{\chapter*{#1}\phantomsection\addcontentsline{toc}{chapter}{#1}}
 \newcommand{\archiveproblems}[1]{\subsection*{#1}\phantomsection\addcontentsline{toc}{subsection}{#1}}
-\newcommand{\archivenote}[1]{\par\smallskip{\footnotesize\singlespacing\noindent #1\par}\smallskip}
+% Preserve detached notes at the foot of the page without interrupting a paragraph.
+\makeatletter
+\newcommand{\archivenote}[1]{\begingroup\let\@makefnmark\@empty\let\@thefnmark\@empty\H@@footnotetext{#1}\endgroup}
+\makeatother
 \newcommand{\archiveimage}[2]{\par\medskip{\centering\includegraphics[width=#1\linewidth,height=.68\textheight,keepaspectratio]{#2}\par}\smallskip}
 \newcommand{\archivecaption}[1]{\par{\small\centering #1\par}\medskip}
 \newcommand{\archiveindex}[1]{\par\hangindent=1em\noindent #1}
@@ -91,7 +94,7 @@
 \def\maxheight{\ifdim\Gin@nat@height>0.8\textheight 0.8\textheight\else\Gin@nat@height\fi}
 \makeatother
 \graphicspath{{images/}}
-\emergencystretch=3em
+\emergencystretch=6em
 \pagestyle{plain}
 \raggedbottom
 \makeatletter
@@ -106,12 +109,45 @@
 \patchcmd{\section}{\normalfont\Large\bfseries}{\normalfont\Large\bfseries\raggedright}{}{}
 \makeatother
 
-\title{The Classical Theory of Fields}
-\author{L. D. Landau and E. M. Lifshitz}
-\date{Course of Theoretical Physics\\Volume 2}
+% Source PDF p. 5
+\title{The Classical Theory of Fields\\[.55em]\large Third Revised English Edition}
+\author{L. D. Landau and E. M. Lifshitz\\[.3em]\normalsize Institute for Physical Problems, Academy of Sciences of the U.S.S.R.}
+\date{Course of Theoretical Physics, Volume 2\\[.8em]Translated from the Russian by Morton Hamermesh\\University of Minnesota\\[.8em]Pergamon Press\\Oxford \enspace New York \enspace Toronto \enspace Sydney \enspace Braunschweig}
 \begin{document}
 \pagenumbering{gobble}
 \maketitle
+% Source PDF p. 6
+\thispagestyle{empty}
+\begin{singlespace}
+\small
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.55\baselineskip}
+Pergamon Press Ltd., Headington Hill Hall, Oxford\\
+Pergamon Press Inc., Maxwell House, Fairview Park, Elmsford, New York 10523\\
+Pergamon of Canada Ltd., 207 Queen's Quay West, Toronto 1\\
+Pergamon Press (Aust.) Pty. Ltd., 19a Boundary Street, Rushcutters Bay, N.S.W. 2011, Australia\\
+Vieweg \& Sohn GmbH, Burgplatz 1, Braunschweig
+
+Copyright \copyright{} 1971 Pergamon Press Ltd.
+
+All rights reserved. No part of this publication may be reproduced, stored in a
+retrieval system, or transmitted, in any form or by any means, electronic,
+mechanical, photocopying, recording or otherwise, without the prior permission of
+Pergamon Press Ltd.
+
+First English edition 1951\\
+Second English edition 1962\\
+Third English edition 1971
+
+Library of Congress Catalog Card No. 73-140427
+
+Translated from the 5th revised edition of \emph{Teoriya Pola}, Nauka, Moscow, 1967
+
+\vfill
+Printed in Great Britain by\\
+The Whitefriars Press Ltd., London and Tonbridge\\
+08 016019 0
+\end{singlespace}
 \clearpage
 \frontmatter
 \tableofcontents

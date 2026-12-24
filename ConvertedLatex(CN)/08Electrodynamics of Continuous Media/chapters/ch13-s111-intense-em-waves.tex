@@ -4,18 +4,15 @@
 前一节研究的单一谐波产生问题的表述之所以可能, 与色散的存在有关. 现在我们研究相反的情况, 此时在所有的频率区间内可以认为没有色散, 因此介质中每点的电感应强度 \(D(t)\) 均取决于同一时刻的电场强度 \(E(t)\) 之值\footnote{为了本章叙述方式的统一, 我们这里将提及 \(D\) 和 \(E\) 之间的非线性关系, 假定介质是非磁性的. 实际上, 与所研究的现象有关的通常是 \(B\) 对 \(H\) 有非线性依赖关系的介质.}. 我们将假设介质各向同性; 此时 \(\pmb{E}\) 和 \(\pmb{D}\) 的方向相同. 本节中不再假定非线性是小量, 因此 \(D(E)\) 的依赖关系是任意函数.
 
 忽略吸收和色散的根本意义在于, 此后任何频率量纲 (或者等价地, 长度量纲) 的参量都从场方程中消失. 这种情况使得构造一类精确解成为可能, 这种解是通常线性近似下一维平面波的推广 (A. B. 加邦诺夫, \(Γ\). \(Ι\). 弗列德曼, 1959)\footnote{这个解类似于理想可压缩流体的一维流体动力学的所谓简单波解 (参见本教程第六卷 §101).}.
-
-\archivenote{① \(\zeta > \zeta_0\) 时, 相位变量应当记为值 \(\theta = \pi / 2\), 并改变 \(\rho_2(\zeta)\) 中 \(\tanh\) 函数前的正负号.}
+% 原注已归入引用处。
 
 % Source PDF p. 496
 设波在 x 轴方向传播, 电场方向沿 y 轴, 而磁场则沿 z 轴方向 ( \(E_{y}\) 和 \(H_{z}\) 简单地标记为 E 和 H). 麦克斯韦方程
 \begin{equation*}\archiveformula{\operatorname{rot} \boldsymbol{H} = \frac{1}{c} \frac{\partial \boldsymbol{D}}{\partial t}, \quad \operatorname{rot} \boldsymbol{E} = - \frac{1}{c} \frac{\partial \boldsymbol{H}}{\partial t}}\end{equation*}
-
 取
 \begin{equation*}\archiveformula{- \frac{\partial H}{\partial x} = \frac{1}{c} \frac{\partial D}{\partial t} = \frac{\varepsilon}{c} \frac{\partial E}{\partial t}, - \frac{\partial E}{\partial x} = \frac{1}{c} \frac{\partial H}{\partial t},}\tag{111.1}\label{eq:111.1}\end{equation*}
 的形式, 其中依照定义
 \begin{equation*}\archiveformula{\varepsilon (E) = \frac{\mathrm{d} D}{\mathrm{d} E}}\tag{111.2}\label{eq:111.2}\end{equation*}
-
 (当 \(E \rightarrow 0\) 时函数 \(\varepsilon(E)\) 趋于通常的介电常量值 \(\varepsilon_{0}\) ).
 
 我们来寻找这样的解, 使得在解中 \(E(t,x)\) 和 \(H(t,x)\) 两者一个可以表示为另一个的函数: \(H = H(E)\). 这时方程 \eqref{eq:111.1} 可以改写为
@@ -24,12 +21,10 @@
 \begin{equation*}\archiveformula{\left(\frac{\mathrm{d} H}{\mathrm{d} E}\right)^{2} = \varepsilon (E),}\end{equation*}
 由此
 \begin{equation*}\archiveformula{H = \pm \int_{0}^{E} \sqrt{\varepsilon (E)} \mathrm{d} E.}\tag{111.4}\label{eq:111.4}\end{equation*}
-
 从 \eqref{eq:111.4} 将 \(\mathrm{d}H / \mathrm{d}E\) 代入方程 \eqref{eq:111.3} 中的一个, 我们有
 \begin{equation*}\archiveformula{- \frac{(\partial E / \partial t)_{x}}{(\partial E / \partial x)_{t}} = \left(\frac{\partial x}{\partial t}\right)_{E} = \pm \frac{c}{\sqrt{\varepsilon}}.}\end{equation*}
 由此得出
 \begin{equation*}\archiveformula{x \mp \frac{\mathbf{c}}{\sqrt{\varepsilon}} t}\end{equation*}
-
 可以是 \(E\) 的任意函数. 将逆函数标记为 \(f\), 我们有
 \begin{equation*}\archiveformula{E = f \left(x \mp \frac{c}{\sqrt{\varepsilon (E)}} t\right);}\tag{111.5}\label{eq:111.5}\end{equation*}
 这里的正负号分别对应于波传播的两个方向. 选择函数 \(f\) 后公式 \eqref{eq:111.5} 以隐含的方式决定 \(E(t, x)\) 的依赖关系. 在可以令 \(\varepsilon = \varepsilon_0\) 的弱场中, \eqref{eq:111.5} 转变为通常的相速度为 \(c/\sqrt{\varepsilon_{0}}\) 的平面波. 我们注意到, 所得的解仅在 \(\varepsilon > 0\) 时才存在, 这与稳定性条件 \eqref{eq:18.8} 相符合 ①.
@@ -48,15 +43,11 @@
 
 在激波中发生能量耗散. 令 \(Q\) 为相对于间断面单位面积的耗散速度. 为计算这个速度, 我们跨间断面取一柱形体积元, 柱的一个底面在间断面后, 另一个底面在间断面前, 写出适用于介质的柱形体积元的能量守恒律:
 \begin{equation*}\archiveformula{\frac{c}{4 \pi} (E_{2} H_{2} - E_{1} H_{1}) = v (U_{2} - U_{1}) + Q.}\tag{111.8}\label{eq:111.8}\end{equation*}
-
 等式左端为过两个底面的能流之差, 等式右端为因区域 1 和 2 之间边界的移动引起的内能改变速度与在其中能量耗散速度之和. 内能之差 (密度、温度不变时) 为:
 \begin{equation*}\archiveformula{U_{2} - U_{1} = \frac{1}{4 \pi} \int_{D_{1}}^{D_{2}} E \mathrm{d} D + \frac{1}{8 \pi} (H_{2}^{2} - H_{1}^{2}).}\end{equation*}
-
 同样也利用 \eqref{eq:111.6}, \eqref{eq:111.7} 式, 可使 \eqref{eq:111.8} 式达到
 \begin{equation*}\archiveformula{Q = \frac{v}{4 \pi} \left\{\frac{1}{2} (D_{2} - D_{1}) (E_{2} + E_{1}) - \int_{D_{1}}^{D_{2}} E \mathrm{d} D \right\}}\end{equation*}
-
 \archivenote{① 在上述推导中假定了介质的密度、温度等等均不受到场的振动的影响. 这一假设由伸缩效应很小及波传播速度很大(与声速相比)得以证实.}
-
 % Source PDF p. 498
 的形式.
 
@@ -64,10 +55,8 @@
 \begin{equation*}\archiveformula{D (E) = D_{1} + \varepsilon (E_{1}) (E - E_{1}) + \frac{1}{2} \varepsilon^{\prime} (E_{1}) (E - E_{1})^{2}}\end{equation*}
 的形式, 其中 \(\varepsilon'(E)=\mathrm{d}^{2}D/\mathrm{d}E^{2}\). 简单计算后得到结果
 \begin{equation*}\archiveformula{Q = - \frac{1}{48 \pi} v \varepsilon^{\prime} (E_{1}) (E_{2} - E_{1})^{3}.}\tag{111.9}\label{eq:111.9}\end{equation*}
-
 因此, 在弱电磁激波中的能量耗散为其中场强跃变量的三阶量. 因为必须有 \(Q > 0\), 则在 \(\varepsilon' < 0\) 时将有 \(E_2 > E_1\), 这与\hyperref[fig:60]{图60}相符.
 
-激波的出现破坏了所得解的适用性: 场的表达式 \eqref{eq:111.4}, \eqref{eq:111.5} 与边界条件 \eqref{eq:111.6} 相抵触. 不过重要的是, 当激波还可被认为是弱激波时, 波仍然近似地 (准确到包括二阶量在内) 是简单波①. 具有这样的精确度的间断面速度可以表示为
+激波的出现破坏了所得解的适用性: 场的表达式 \eqref{eq:111.4}, \eqref{eq:111.5} 与边界条件 \eqref{eq:111.6} 相抵触. 不过重要的是, 当激波还可被认为是弱激波时, 波仍然近似地 (准确到包括二阶量在内) 是简单波\footnote{这里的情况与通常流体动力学激波在强声波中产生时的情况完全相似 (参见本教程第六卷 §95), 故而我们不再重复相应的讨论.}. 具有这样的精确度的间断面速度可以表示为
 \begin{equation*}\archiveformula{v = c \left[ \varepsilon \left(\frac{E_{1} + E_{2}}{2}\right) \right]^{- 1 / 2}}\tag{111.10}\label{eq:111.10}\end{equation*}
-
 在这种近似下, 间断面在波的剖面中的位置由使\hyperref[fig:60]{图 60} 中的竖直线和虚线之间的两块面积相等的条件确定.

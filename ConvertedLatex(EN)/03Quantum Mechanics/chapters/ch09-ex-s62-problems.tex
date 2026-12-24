@@ -3,39 +3,38 @@
 % Source PDF p. 247
 \noindent \textbf{PROBLEM 1.} Determine the exchange splitting of the energy levels of a system of two electrons, regarding the interaction of the electrons as a perturbation.
 
-\noindent \textbf{SOLUTION.} Let the particles be (when their interaction is neglected) in states with orbital wave functions \(\phi_{1}(\mathbf{r})\) and \(\phi_{2}(\mathbf{r})\). The states of the system with total spin \(S = 0\) and \(S = 1\) correspond to symmetrized and antisymmetrized products respectively:
+\noindent \textbf{SOLUTION.} Let the particles be (when their interaction is neglected) in distinct orthonormal orbitals with wave functions \(\phi_{1}(\mathbf{r})\) and \(\phi_{2}(\mathbf{r})\). The states of the system with total spin \(S = 0\) and \(S = 1\) correspond to symmetrized and antisymmetrized products respectively:
 \begin{equation*}\archiveformula{\phi = \frac{1}{\sqrt{2}} [ \phi_{1} (\mathbf{r}_{1}) \phi_{2} (\mathbf{r}_{2}) \pm \phi_{1} (\mathbf{r}_{2}) \phi_{2} (\mathbf{r}_{1}) ].}\end{equation*}
-
 The mean value of the operator of the interaction \(U(\mathbf{r}_{2}-\mathbf{r}_{1})\) of the particles in these states is \(A \pm J\), where
 \begin{equation*}\archiveformula{A = \int \int U | \phi_{1} (\mathbf{r}_{1}) |^{2} | \phi_{2} (\mathbf{r}_{2}) |^{2} \mathrm{d} V_{1} \mathrm{d} V_{2},}\end{equation*}
-\begin{equation*}\archiveformula{J = \int \int U \phi_{1} (\mathbf{r}_{1}) \phi_{1}^{\bullet} (\mathbf{r}_{2}) \phi_{2} (\mathbf{r}_{2}) \phi_{2}^{\bullet} (\mathbf{r}_{1}) d V_{1} d V_{2},}\end{equation*}
+\begin{equation*}\archiveformula{J = \int \int U \phi_{1} (\mathbf{r}_{1}) \phi_{1}^* (\mathbf{r}_{2}) \phi_{2} (\mathbf{r}_{2}) \phi_{2}^* (\mathbf{r}_{1}) d V_{1} d V_{2},}\end{equation*}
 the latter being called the exchange integral. Omitting the additive constant A, which is not an exchange term, we therefore find the level shifts \(\Delta E_{0} = J\), \(\Delta E_{1} = -J\) (where the suffix indicates the value of S). These quantities can be represented as the eigenvalues of the spin exchange operator\footnote{First used by Dirac.}
-\begin{equation*}\archiveformula{\hat{V}_{\mathrm{exch}} = - \frac{1}{2} J (1 + 4 \hat{s}_{1}, \hat{s}_{2});}\tag{1}\end{equation*}
-the eigenvalues of the product \(s_{1}\). \(s_{2}\) are derived in \hyperref[sec:55]{\S~55}, Problem 2.
+\begin{equation*}\archiveformula{\hat{V}_{\mathrm{exch}} = - \frac{1}{2} J (1 + 4\hat{\mathbf s}_1\cdot\hat{\mathbf s}_2);}\tag{1}\end{equation*}
+the eigenvalues of \(\hat{\mathbf s}_1\cdot\hat{\mathbf s}_2\) are derived in \hyperref[sec:55]{\S~55}, Problem 2.
 
-If the electrons belong to different atoms, for example, the exchange integral decreases exponentially with increasing distance R between the atoms. It is clear from the form of the integrand that this integral is determined by the "overlap" of the wave functions of the states \(\phi_{1}(r_{1})\) and \(\phi_{2}(r_{2})\); using the asymptotic law of decrease of the wave functions of states of a discrete spectrum (cf. \eqref{eq:21.6}), we find that
-\begin{equation*}\archiveformula{J \sim e^{- (\kappa_{1} + \kappa_{2}) R}, \quad \kappa_{1} = \sqrt{(2 m | E_{1} |) / \hbar}, \quad \kappa_{2} = \sqrt{(2 m | E_{2} |) / \hbar},}\end{equation*}
-where \(E_{1}\) and \(E_{2}\) are the energy levels of the electron in the two atoms.
+For localized atomic orbitals, the exchange integral decreases exponentially with separation \(R\). It is controlled by the overlap products \(\phi_1(\mathbf r)\phi_2^*(\mathbf r)\) and their conjugates. The bound-state tails (cf. \eqref{eq:21.6}) have decay constants
+\begin{equation*}\archiveformula{\kappa_1=\frac{\sqrt{2m|E_1|}}{\hbar},\qquad\kappa_2=\frac{\sqrt{2m|E_2|}}{\hbar}.}\end{equation*}
+The energies \(E_1,E_2\) are measured from their atomic continuum thresholds. For equal decay constants, the exchange integral has the exponential scale \(e^{-(\kappa_1+\kappa_2)R}\). For unequal decay constants the spatial overlap integral determines the exponent.
 
 \noindent \textbf{PROBLEM 2.} The same as Problem 1, but for a system of three electrons.
 
 \noindent \textbf{SOLUTION.} Using formula (1), Problem 1, we can write the operator of pairwise exchange interaction in a system of three electrons as
-\begin{equation*}\archiveformula{\hat{V}_{\text{ exch }} = - \Sigma J_{a b} (\frac{1}{2} + 2 \hat{s}_{a}, \hat{s}_{b}),}\tag{1}\end{equation*}
+\begin{equation*}\archiveformula{\hat{V}_{\text{ exch }} = - \Sigma J_{a b} (\frac12+2\hat{\mathbf s}_a\cdot\hat{\mathbf s}_b),}\tag{1}\end{equation*}
 % Source PDF p. 248
-where the summation is over pairs of particles 12, 13 and 23. The matrix elements of the operators \(\hat{\mathbf{s}}_a\). \(\hat{\mathbf{s}}_b\) between states with different values of the pair of numbers \(\sigma_a\), \(\sigma_b\) are given by formulae \eqref{eq:55.6} as
-\begin{equation*}\archiveformula{\langle \frac{1}{2}, \frac{1}{2} | s_{a}. s_{b} | \frac{1}{2}, \frac{1}{2} \rangle = \frac{1}{4}, \quad \langle \frac{1}{2}, - \frac{1}{2} | s_{a}. s_{b} | \frac{1}{2}, - \frac{1}{2} \rangle = - \frac{1}{4}, \quad \langle \frac{1}{2}, - \frac{1}{2} | s_{a}. s_{b} | - \frac{1}{2}, \frac{1}{2} \rangle = \frac{1}{2}.}\end{equation*}
+where the summation is over pairs of particles 12, 13 and 23. The matrix elements of the operators \(\hat{\mathbf s}_a\cdot\hat{\mathbf s}_b\) between states with different values of the pair of numbers \(\sigma_a\), \(\sigma_b\) are given by formulae \eqref{eq:55.6} as
+\begin{equation*}\archiveformula{\langle \frac{1}{2}, \frac{1}{2} | \mathbf s_a\cdot\mathbf s_b | \frac{1}{2}, \frac{1}{2} \rangle = \frac{1}{4}, \quad \langle \frac{1}{2}, - \frac{1}{2} | \mathbf s_a\cdot\mathbf s_b | \frac{1}{2}, - \frac{1}{2} \rangle = - \frac{1}{4}, \quad \langle \frac{1}{2}, - \frac{1}{2} | \mathbf s_a\cdot\mathbf s_b | - \frac{1}{2}, \frac{1}{2} \rangle = \frac{1}{2}.}\end{equation*}
 
-We first determine the energy corresponding to the greatest possible value of the total-spin component \(M_S = o_1 + o_2 + o_3\), viz. \(M_S = 3/2\). This gives the energy of the state with total spin \(S = 3/2\). On calculating the corresponding diagonal matrix element of the operator (1), we find
+We first determine the energy corresponding to the greatest possible value of the total-spin component \(M_S=\sigma_1+\sigma_2+\sigma_3\), viz. \(M_S = 3/2\). This gives the energy of the state with total spin \(S = 3/2\). On calculating the corresponding diagonal matrix element of the operator (1), we find
 \begin{equation*}\archiveformula{\Delta E_{3 / 2} = - (J_{12} + J_{13} + J_{23}).}\end{equation*}
-
-Next we take states with \(M_S = \frac{1}{2}\). This value can occur in three ways, depending on which of the numbers \(a_1, a_2, a_3\) is \(-\frac{1}{2}\) (the other two being 1). Thus for these states we should have a secular equation of the third degree. The calculation can, however, be simplified immediately by noting that one of the roots of this equation must correspond to the energy already found for the state with \(S = \frac{1}{2}\), and the secular equation must therefore have the factor \(\Delta S - \Delta E_{3/2}\). In this way the calculation of the free term in the cubic equation can be avoided.\footnote{This device is particularly useful in similar calculations for systems with a larger number of particles.}
+Next we take states with \(M_S = \frac{1}{2}\). This value can occur in three ways, depending on which of the numbers \(\sigma_1,\sigma_2,\sigma_3\) is \(-\frac{1}{2}\) (the other two being \(\frac12\)). Thus for these states we should have a secular equation of the third degree. The calculation can, however, be simplified immediately by noting that one of the roots of this equation must correspond to the energy already found for the \(S=\frac32\) multiplet, and the secular equation must therefore have the factor \(\Delta E-\Delta E_{3/2}\). In this way the calculation of the free term in the cubic equation can be avoided.\footnote{This device is particularly useful in similar calculations for systems with a larger number of particles.}
 
 The leading terms of the equation are found to be
 \begin{equation*}\archiveformula{\begin{array}{r} (\Delta E)^{3} + (J_{12} + J_{13} + J_{23}) (\Delta E)^{2} + [ J_{12} J_{13} + J_{12} J_{23} + J_{13} J_{23} - \\ - (J_{12}^{2} + J_{13}^{2} + J_{23}^{2}) ] \Delta E + \ldots = 0. \end{array}}\end{equation*}
-
 Dividing by \(\Delta E + J_{12} + J_{13} + J_{23}\), we find the two energy levels corresponding to states with spins \(S = \frac{1}{2}\):
 \begin{equation*}\archiveformula{\Delta E_{1 / 2} = \pm [ (J_{12}^{2} + J_{13}^{2} + J_{23}^{2}) - J_{12} J_{13} - J_{12} J_{23} - J_{13} J_{23} ]^{1 / 2}.}\end{equation*}
 
-Thus there are three energy levels, in accordance with the calculation in \hyperref[sec:63]{\S~63}. Problem 1. PROBLEM 3. In which states can the "Be nucleus decay into two \(\alpha\) -particles?
+There are three exchange multiplets, as in \hyperref[sec:63]{\S~63}, Problem 1. Their energies may coincide for special \(J_{ab}\).
+
+\noindent\textbf{PROBLEM 3.} In which states can the \({}^8\mathrm{Be}\) nucleus decay into two \(\alpha\)-particles?
 
 \noindent \textbf{SOLUTION.} Since the \(\alpha\) -particle has no spin, a system of two \(\alpha\) -particles can only have an even orbital angular momentum (equal to the total angular momentum), and its states are even. The decay in question is therefore possible only from even states of the \(^8\mathrm{Be}\) nucleus with even total angular momentum.

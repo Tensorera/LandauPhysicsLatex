@@ -7,7 +7,6 @@ We first obtain some auxiliary formulae. Let \(\phi(x, y, z, t)\) and \(\psi(x, 
 \begin{equation*}\archiveformula{I = \int(\phi \dot{\psi} - \psi \dot{\phi}) \mathrm{d} V,}\end{equation*}
 taken over all space, and calculate its time derivative. Since \(\phi\) and \(\psi\) satisfy the equations \(\triangle \phi -\ddot{\phi} /c^2 = 0\) and \(\triangle \psi -\ddot{\psi} /c^2 = 0\), we have
 \begin{equation*}\archiveformula{\begin{array}{r l} \mathrm{d} I / \mathrm{d} t & = \int(\phi \ddot{\psi} - \psi \ddot{\phi}) \mathrm{d} V = c^{2} \int(\phi \triangle \psi - \psi \triangle \phi) \mathrm{d} V \\ & = c^{2} \int \operatorname{div} (\phi \operatorname{grad} \psi - \psi \operatorname{grad} \phi) \mathrm{d} V. \end{array}}\end{equation*}
-
 The last integral can be transformed into an integral over an infinitely distant surface, and
 % Source PDF p. 286
 is therefore zero. Thus we conclude that \(dI/dt = 0\), i.e. I is independent of time:
@@ -15,35 +14,29 @@ is therefore zero. Thus we conclude that \(dI/dt = 0\), i.e. I is independent of
 
 Next, let us consider the following particular solution of the wave equation:
 \begin{equation*}\archiveformula{\psi = \delta[ r - c (t_{0} - t) ] / r}\tag{72.2}\label{eq:72.2}\end{equation*}
-
 (where r is the distance from some given point O, \(t_{0}\) is some definite instant, and \(\delta\) denotes the delta function), and calculate the integral of \(\psi\) over all space. We have
 \begin{equation*}\archiveformula{\int \psi \mathrm{d} V = \int_{0}^{\infty} \psi \cdot 4 \pi r^{2} \mathrm{d} r = 4 \pi \int_{0}^{\infty} r \delta[ r - c (t_{0} - t) ] \mathrm{d} r.}\end{equation*}
-
 The argument of the delta function is zero for \(r = c(t_0 - t)\) (we assume that \(t_0 > t\) ). Hence, from the properties of the delta function, we find
 \begin{equation*}\archiveformula{\int \psi \mathrm{d} V = 4 \pi c (t_{0} - t).}\tag{72.3}\label{eq:72.3}\end{equation*}
-
 Differentiating this equation with respect to time, we obtain
 \begin{equation*}\archiveformula{\int \dot{\psi} \mathrm{d} V = - 4 \pi c.}\tag{72.4}\label{eq:72.4}\end{equation*}
 
-We now substitute for \(\psi\), in the integral \eqref{eq:72.1}, the function \eqref{eq:72.2}, and take \(\phi\) to be the required general solution of the wave equation. According to \eqref{eq:72.1}, \(I\) is a constant; using this, we write down the expressions for \(I\) at the instants \(t = 0\) and \(t = t_0\), and equate the two. For \(t = t_0\) the two functions \(\psi\) and \(\dot{\psi}\) are each different from zero only for \(r = 0\). Hence, on integrating, we can put \(r = 0\) in \(\phi\) and \(\dot{\phi}\) (i.e. take their values at the point \(O\) ), and take \(\phi\) and \(\dot{\phi}\) outside the integral:
+We now substitute for \(\psi\), in the integral \eqref{eq:72.1}, the function \eqref{eq:72.2}, and take \(\phi\) to be the required general solution of the wave equation. According to \eqref{eq:72.1}, \(I\) is a constant; using this, we write down the expressions for \(I\) at the instants \(t = 0\) and \(t = t_0\), and equate the two. We take \(t\uparrow t_0\), when the support of \(\psi\) and its time derivative shrinks to \(r=0\). Hence, on integrating, we can put \(r = 0\) in \(\phi\) and \(\dot{\phi}\) (i.e. take their values at the point \(O\) ), and take \(\phi\) and \(\dot{\phi}\) outside the integral:
 \begin{equation*}\archiveformula{I = \phi (x, y, z, t_{0}) \int \dot{\psi} d V - \dot{\phi} (x, y, z, t_{0}) \int \psi d V,}\end{equation*}
 where \(x, y, z\) are the coordinates of \(O\). According to \eqref{eq:72.3} and \eqref{eq:72.4}, the second term is zero for \(t = t_0\), and the first term gives
 \begin{equation*}\archiveformula{I = - 4 \pi c \phi (x, y, z, t_{0}).}\end{equation*}
-
 Let us now calculate \(I\) for \(t = 0\). Putting \(\dot{\psi} = \partial \psi / \partial t = -\partial \psi / \partial t_0\), and denoting by \(\phi_0\) the value of the function \(\phi\) for \(t = 0\), we have
 \begin{equation*}\archiveformula{I = - \int \left(\phi_{0} \frac{\partial \psi}{\partial t_{0}} + \dot{\phi}_{0} \psi\right) d V = - \frac{\partial}{\partial t_{0}} \int \phi_{0} \psi_{t = 0} d V - \int \dot{\phi}_{0} \psi_{t = 0} d V.}\end{equation*}
-
-We write the element of volume as \(\mathrm{d}V = r^2\mathrm{d}r\mathrm{d}o\), where \(do\) is an element of solid angle, and then we obtain, by the properties of the delta function,
-\begin{equation*}\archiveformula{\int \phi_{0} \psi_{t = 0} \mathrm{d} V = \int \phi_{0} r \delta(r - c t_{0}) \mathrm{d} r \mathrm{d} o = c t_{0} \int \phi_{0, r = c t_{0}} \mathrm{d} o;}\end{equation*}
+We write the element of volume as \(\mathrm{d}V = r^2\mathrm{d}r\mathrm d\Omega\), where \(\mathrm d\Omega\) is an element of solid angle, and then we obtain, by the properties of the delta function,
+\begin{equation*}\archiveformula{\int \phi_{0} \psi_{t = 0} \mathrm{d} V = \int \phi_{0} r \delta(r - c t_{0}) \mathrm{d} r \mathrm d\Omega = c t_{0} \int \phi_{0, r = c t_{0}} \mathrm d\Omega;}\end{equation*}
 % Source PDF p. 287
 the integral of \(\dot{\phi}_{0}\psi\) is similar. Thus
-\begin{equation*}\archiveformula{I = - \frac{\partial}{\partial t_{0}} (c t_{0} \int \phi_{0, r = c t_{0}} d o) - c t_{0} \int \dot{\phi}_{0, r = c t_{0}} d o.}\end{equation*}
-
+\begin{equation*}\archiveformula{I = - \frac{\partial}{\partial t_{0}} (c t_{0} \int \phi_{0, r = c t_{0}} \mathrm d\Omega) - c t_{0} \int \dot{\phi}_{0, r = c t_{0}} \mathrm d\Omega.}\end{equation*}
 Finally, equating the two expressions for \(I\) and omitting the suffix zero in \(t_0\), we obtain
-\begin{equation*}\archiveformula{\phi (x, y, z, t) = \frac{1}{4 \pi} \left\{\frac{\partial}{\partial t} \left(t \int \dot{\phi}_{0, r = c t} d o\right) + t \int \phi_{0, r = c t} d o \right\}.}\tag{72.5}\label{eq:72.5}\end{equation*}
+\begin{equation*}\archiveformula{\phi (x, y, z, t) = \frac{1}{4 \pi} \left\{\frac{\partial}{\partial t} \left(t\int \phi_{0,\,r=ct}\,\mathrm d\Omega\right) +t\int\dot\phi_{0,\,r=ct}\,\mathrm d\Omega \right\}.}\tag{72.5}\label{eq:72.5}\end{equation*}
 
-This formula, called Poisson's formula, gives the spatial distribution of the potential at any instant in terms of the distribution of the potential and its time derivative (or, equivalently, in terms of the velocity and pressure distribution) at some initial instant. We see that the value of the potential at time t is determined by the values of \(\phi\) and \(\phi\) at time t = 0 on the surface of a sphere centred at O, with radius ct.
+This formula, called Poisson's formula, gives the spatial distribution of the potential at any instant in terms of the distribution of the potential and its time derivative (or, equivalently, in terms of the velocity and pressure distribution) at some initial instant. We see that the value of the potential at time t is determined by the values of \(\phi_0\) and \(\dot\phi_0\) at time t = 0 on the surface of a sphere centred at O, with radius ct.
 
-Let us suppose that, at the initial instant, \(\phi_{0}\) and \(\phi_{0}\) are different from zero only in some finite region of space, bounded by a closed surface C (\hyperref[fig:44]{Fig. 44}). We consider the values of \(\phi\) at subsequent instants at some point O. These values are determined by the values of \(\phi_{0}\) and \(\dot{\phi}_{0}\) at a distance ct from O. The spheres with radius ct pass through the region within the surface C only for \(d/c \leqslant t \leqslant D/c\), where d and D are the least and greatest distances from the point O to the surface C. At other instants, the integrands in \eqref{eq:72.5} are zero. Thus the motion at O begins at time t = d/c and ceases at time t = D/c. The wave propagated from the region inside C has a forward front and a backward front. The motion begins when the forward front arrives at the point in question, while on the backward front particles previously oscillating come to rest.
+Let us suppose that, at the initial instant, \(\phi_0\) and \(\dot\phi_0\) are different from zero only in some finite region of space, bounded by a closed surface C (\hyperref[fig:44]{Fig. 44}). We consider the values of \(\phi\) at subsequent instants at a point \(O\) outside the initial disturbance. These values are determined by the values of \(\phi_{0}\) and \(\dot{\phi}_{0}\) at a distance ct from O. The spheres with radius ct pass through the region within the surface C only for \(d/c \leqslant t \leqslant D/c\), where d and D are the least and greatest distances from the point O to the surface C. At other instants, the integrands in \eqref{eq:72.5} are zero. Thus the motion at O begins at time t = d/c and ceases at time t = D/c. The wave propagated from the region inside C has a forward front and a backward front. The motion begins when the forward front arrives at the point in question, while on the backward front particles previously oscillating come to rest.
 
 \phantomsection\label{fig:44}\archiveimage{0.232}{p0287-2374.jpg}\archivecaption{FIG. 44}

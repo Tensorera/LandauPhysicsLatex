@@ -9,16 +9,13 @@
 
 推迟格林函数定义为：
 \begin{equation*}\archiveformula{\mathrm{i} G_{\alpha \beta}^{R} (X_{1}, X_{2}) = \left\{ \begin{array}{l l} \langle \hat{\Psi}_{\alpha} (X_{1}) \hat{\Psi}_{\beta}^{+} (X_{2}) + \hat{\Psi}_{\beta}^{+} (X_{2}) \hat{\Psi}_{\alpha} (X_{1}) \rangle , & t_{1} > t_{2}, \\ 0, & t_{1} <   t_{2}. \end{array} \right.}\tag{36.2}\label{eq:36.2}\end{equation*}
-
 对于微观均匀的非铁磁性系统,当没有外场时,这个函数(像通常的 \(G_{\alpha\beta}\) 一样)归结为只与 \(X = X_{1} - X_{2}\) 这个差有关的标量函数:
 \begin{equation*}\archiveformula{G_{\alpha \beta}^{R} (X_{1}, X_{2}) = \delta_{\alpha \beta} G^{R} (X), \quad G^{R} = \frac{1}{2} G_{\alpha \alpha}^{R}.}\tag{36.3}\label{eq:36.3}\end{equation*}
-
 \archivenote{① 在 \hyperref[sec:36]{\S~36}—\hyperref[sec:38]{\S~38} 中我们采用 \(\hbar = 1\) 的单位制.}
 
 % Source PDF p. 148
 现在用通常的方法变到动量表象. 但因为 t<0 时 \(G^{R}(t,r)=0\), 所以在
 \begin{equation*}\archiveformula{G^{R} (\omega , \boldsymbol{p}) = \iint_{0}^{\infty} \mathrm{e}^{\mathrm{i} (\omega t - \boldsymbol{p} \cdot \boldsymbol{r})} G^{R} (t, \boldsymbol{r}) \mathrm{d} t \mathrm{d}^{3} x}\tag{36.4}\label{eq:36.4}\end{equation*}
-
 这一定义式中,实际上只需从0到 \(\infty\) 对t求积分.移动变量 \(\omega\) 到上半平面仅仅是改善这个积分的收敛性.因此\eqref{eq:36.4}式的积分在 \(\omega\) 的上半平面内定义一个不具奇异性的解析函数\footnote{对照一下第五卷 §123 中关于函数 \(\alpha(\omega)\) 的类似讨论. \(G^{R}\) 和 \(\alpha\) 这两个函数具有相同的解析性质当然不是偶然的: 从第五卷的 (126.8) 式来看, 该式就是用相似的方法通过一定的算符对易子表达出来的.}.但在下半平面内,函数 \(G^{R}\) 是借助于解析延拓的方法来定义的,这里该函数有极点(见下文).
 
 对于函数 \(G^R\) ，我们可以得到类似于 \hyperref[sec:8]{\S~8} 中对 \(T = 0\) 时导出函数 \(G(8.7)\) 式那种形式的展开式。
@@ -27,57 +24,45 @@
 \begin{equation*}\archiveformula{\begin{array}{l} \mathrm{i} G^{R} (t, r) = \\ = \frac{1}{2} \sum_{n, m} w_{n} \left\{\mathrm{e}^{- \mathrm{i} (\omega_{m n} t - k_{m n} \cdot r)} \langle n | \hat{\psi}_{\alpha} (0) | m \rangle \langle m | \hat{\psi}_{\alpha}^{+} (0) | n \rangle + \right. \\ + \mathrm{e}^{\mathrm{i} (\omega_{m n} t - k_{m n} \cdot r)} \langle n | \hat{\psi}_{\alpha}^{+} (0) | m \rangle \langle m | \hat{\psi}_{\alpha} (0) | n \rangle \}, \end{array}}\end{equation*}
 式中
 \begin{equation*}\archiveformula{\omega_{m n} = E_{m}^{\prime} - E_{n}^{\prime}, \quad k_{m n} = P_{m} - P_{n}.}\end{equation*}
-
 对于花括号中的两项来说, 对 n 和 m 求和有某些不同的意义: 第一项里, 处于 n 和 m 态的粒子数以关系式 \(N_{m} = N_{n} + 1\) 相联系; 而第二项里, 是以 \(N_{m} = N_{n} - 1\) 相联系. 在第二个求和式中互换下标 m 和 n 便可以消除这个差异. 同时注意到
 \begin{equation*}\archiveformula{\langle n | \hat{\psi}_{\alpha} (0) | m \rangle \langle m | \hat{\psi}_{\alpha}^{+} (0) | n \rangle = | \langle n | \hat{\psi}_{\alpha} (0) | m \rangle |^{2} \equiv A_{m n},}\end{equation*}
-
 我们即得出如下形式的完整表达式：
 \begin{equation*}\archiveformula{\mathrm{i} G^{R} (t, \boldsymbol{r}) = \frac{1}{2} \sum_{n, m} w_{n} \mathrm{e}^{- \mathrm{i} (\omega_{m n} t - k_{m n} \cdot r)} A_{m n} (1 + \mathrm{e}^{- \omega_{m n} / T}), \quad t > 0}\tag{36.5}\label{eq:36.5}\end{equation*}
 
 最后,计算\eqref{eq:36.4}式的积分时应作一下(同\hyperref[sec:8]{\S~8}中一样的)代换: \(\omega\to\omega+i0\),最终求得:
 \begin{equation*}\archiveformula{G^{R} (\omega , \boldsymbol{p}) = \frac{(2 \pi)^{3}}{2} \sum_{m, n} w_{n} \frac{A_{m n} \delta(\boldsymbol{p} - \boldsymbol{k}_{m n})}{\omega - \omega_{m n} + \mathrm{i} 0} (1 + \mathrm{e}^{- \omega_{m n} / T}).}\tag{36.6}\label{eq:36.6}\end{equation*}
-
 应注意: 这个表达式的全部极点(按照上边说的)都分布在实轴下面, 即在 \(\omega\) 的下半平面之内.
 
 上述性质足以用来建立函数的实部和虚部之间的一定的关系,即所谓
-
 % Source PDF p. 149
 Kramers - Kronig 关系,或称作色散关系:
 \begin{equation*}\archiveformula{\mathrm{Re} G^{R} (\omega , \pmb {p}) = \frac{1}{\pi} \int_{- \infty}^{\infty} \frac{\mathrm{Im} G^{R} (u , \pmb {p})}{u - \omega} \mathrm{d} u}\tag{36.7}\label{eq:36.7}\end{equation*}
-
 [见第五卷 §123 中关于 \(\alpha(\omega)\) 同样关系式的推导]. 对于上式, 只要借助公式 \eqref{eq:8.11} 在 \eqref{eq:36.6} 式中分离出实部及虚部来直接检验, 便可确信它的正确性. 还应指出, 考虑到公式 \eqref{eq:8.11} 可以将 \eqref{eq:36.7} 式重写成如下形式:
 \begin{equation*}\archiveformula{G^{R} (\omega , \boldsymbol{p}) = \frac{1}{\pi} \int_{- \infty}^{\infty} \frac{\rho (u , \boldsymbol{p})}{u - \omega - \mathrm{i} 0} \mathrm{d} u,}\tag{36.8}\label{eq:36.8}\end{equation*}
 式中
 \begin{equation*}\archiveformula{\rho (u, \boldsymbol{p}) = - 4 \pi^{4} \sum_{m, n} w_{n} A_{m n} \delta(u - \omega_{m n}) \delta(\boldsymbol{p} - \boldsymbol{k}_{m n}) (1 + e^{- \omega_{m n} / T}).}\end{equation*}
-
 当 \(\omega\) 为实数时, 则有 \(\rho = Im G^{R}\).
 
 表达式\eqref{eq:36.8}，当趋于“宏观极限” \(V\to\infty\) （比值N/V一定）时，具有更深刻的意义。在这个极限下，各极点 \(\omega_{mn}\) 都汇合在一起，因而函数 \(\rho(u)\) 对于一切u值都不等于零（但不简单地等于各离散点上的 \(\delta\) 函数之和）。这时公式\eqref{eq:36.8}可直接确定在 \(\omega\) 上半平面内及实轴上的 \(G^{R}(\omega)\) 。为确定在 \(\omega\) 下半平面内的 \(G^{R}(\omega)\) ，必须进行积分的解析延拓，因而应当改变积分围道的形状，以使围道总是从下面绕过 \(u=\omega\) 这一点。这时 \(G^{R}(\omega)\) 在下半平面内距实轴为有限距离处可以有奇点，积分围道被“夹”于极点 \(u=\omega\) 和分子的奇点之间。
 
 现在用类似的方法引入超前格林函数,按照定义:
 \begin{equation*}\archiveformula{\begin{array}{r l} & \mathrm{i} G_{\alpha \beta}^{A} (X_{1}, X_{2}) = \\ & = \left\{ \begin{array}{l l} 0, & t_{1} > t_{2}; \\ - \langle \hat{\Psi}_{\alpha} (X_{1}) \hat{\Psi}_{\beta}^{+} (X_{2}) + \hat{\Psi}_{\beta}^{+} (X_{2}) \hat{\Psi}_{\alpha} (X_{1}) \rangle , & t_{1} <   t_{2}. \end{array} \right. \end{array}}\tag{36.9}\label{eq:36.9}\end{equation*}
-
 动量表象中的函数 \(G^{A}(\omega, \pmb{p})\) 是变量 \(\omega\) 的解析函数，它在下半平面内没有奇点。它的展开式不同于\eqref{eq:36.6}式的地方在于改变了分母中i0前的符号。这就是说，在实轴上 \(G^{A}(\omega) = G^{R^{*}}(\omega)\) ，而在 \(\omega\) 整个平面内，
 \begin{equation*}\archiveformula{G^{A} \left(\omega^{*}\right) = G^{R^{*}} (\omega).}\tag{36.10}\label{eq:36.10}\end{equation*}
 
 \(\omega\to\infty\) 时,函数 \(G^{R}\) 和 \(G^{A}\) 与G一样都按如下规律趋于零:
 \begin{equation*}\archiveformula{G^{R}, G^{A} \to 1 / \omega , \quad \text{ \text{当} } | \omega | \to \infty \text{ \text{时} }.}\tag{36.11}\label{eq:36.11}\end{equation*}
-
 我们提醒一下[见\eqref{eq:8.15}式的推导], 这个渐近表达式的系数(为1)决定于函数在 \(t_2 = t_1\) 时跃变之值; 这个跃变值与温度无关, 并且对于所有三个函数 \(G^R, G^A, G\) 都是相同的, 根据它们的定义, 这一点是很显然的.
 
 为了建立用上述方法引入的函数 \(G^R, G^A\) 与通常的格林函数
 \begin{equation*}\archiveformula{\mathrm{i} G_{\alpha \beta} (X_{1}, X_{2}) = \left\langle T \hat{\Psi}_{\alpha} (X_{1}) \hat{\Psi}_{\beta}^{+} (X_{2}) \right\rangle}\tag{36.12}\label{eq:36.12}\end{equation*}
-
 % Source PDF p. 150
 之间的关系,我们可获得此格林函数类似于\eqref{eq:36.5}的展开式.经过上面所进行的完全类似的计算,便得出如下结果\footnote{改用动量表象时，对 \(t\) 的积分可分成从 \(-\infty\) 到0和从0到 \(\infty\) 两部分，并且在其中一个积分里交换求和指标 \(m, n\).}:
 \begin{equation*}\archiveformula{\begin{array}{l} G (\omega , \boldsymbol{p}) = - \frac{(2 \pi)^{3}}{2} \sum_{m, n} w_{n} A_{m n} \delta(\boldsymbol{p} - \boldsymbol{k}_{m n}) \times \\ \times \left\{\frac{1}{\omega_{m n} - \omega} (1 + e^{- \omega_{m n} / T}) + i \pi \delta(\omega - \omega_{m n}) (1 - e^{- \omega_{m n} / T}) \right\} \end{array}}\tag{36.13}\label{eq:36.13}\end{equation*}
-
 比较\eqref{eq:36.13}和\eqref{eq:36.6}两式,我们求得:
 \begin{equation*}\archiveformula{\left. \begin{array}{l} G^{R} (\omega , \boldsymbol{p}) \\ G^{A} (\omega , \boldsymbol{p}) \end{array} \right\} = \operatorname{Re} G (\omega , \boldsymbol{p}) \pm \operatorname{icoth} \frac{\omega}{2 T} \operatorname{Im} G (\omega , \boldsymbol{p}).}\tag{36.14}\label{eq:36.14}\end{equation*}
-
 这时,仍从上述的表达式\eqref{eq:36.13}可以看出:
 \begin{equation*}\archiveformula{\operatorname{signIm} G (\omega , p) = - \operatorname{sign} \omega .}\tag{36.15}\label{eq:36.15}\end{equation*}
-
 应当注意, 函数 \(G(\text{\text{与} } G^{R} \text{ \text{和} } G^{A} \text{ \text{不同}})\) 不是 \(\omega\) 的解析函数.
 
 当 \(T \to 0\) 时，有 \(\coth(\omega/2T) \to \operatorname{sign} \omega\) ，因而由\eqref{eq:36.14}式得出：在实轴上
@@ -86,25 +71,19 @@ Kramers - Kronig 关系,或称作色散关系:
 
 现在不难写出理想费米气体的函数 \(G^R, G^A\) 的表达式. 只需要注意: 这两个函数都遵从同一个方程 \eqref{eq:9.6}, 而在推导这个方程的过程中只利用了函数在 \(t_1 = t_2\) 时的跃变值. 由于 \(G^{(0)R}\) 的极点位于实轴下方, 而 \(G^{(0)A}\) 的极点位于实轴上方, 因而绕过极点的方式是熟知的. 由此得出下式:
 \begin{equation*}\archiveformula{G^{(0) R, A} (\omega , \boldsymbol{p}) = \left(\omega - \frac{p^{2}}{2 m} + \mu \pm \mathrm{i} 0\right)^{- 1}.}\tag{36.17}\label{eq:36.17}\end{equation*}
-
 上式在温度等于零时和在有限温度时都成立. 根据\eqref{eq:36.14}式, 我们求得函数 \(G^{(0)}\) 为:
 \begin{equation*}\archiveformula{G^{(0)} (\omega , \boldsymbol{p}) = P \frac{1}{\omega - p^{2} / 2 m + \mu} - \mathrm{i} \pi \tanh \frac{\omega}{2 T} \cdot \delta \left(\omega - \frac{p^{2}}{2 m} + \mu\right).}\tag{36.18}\label{eq:36.18}\end{equation*}
-
 当 \(T \to 0\) 时, 我们又回到了公式\eqref{eq:9.7}, 该式与\eqref{eq:36.17}式的区别就是将 \(\pm \mathrm{i}0\) 换成了 \(\mathrm{i}0 \cdot \mathrm{sign} \omega\).
 
 现在我们对玻色系统引入类似的公式. 推迟格林函数和超前格林函数分别定义为:
 % Source PDF p. 151
 \begin{equation*}\archiveformula{\begin{array}{r l} \mathrm{i} G^{R} (X_{1}, X_{2}) & = \\ & = \left\{ \begin{array}{l l} \langle \hat{\Psi} (X_{1}) \hat{\Psi}^{+} (X_{2}) - \hat{\Psi}^{+} (X_{2}) \hat{\Psi} (X_{1}) \rangle , & t_{1} > t_{2}; \\ 0, & t_{1} <   t_{2}. \end{array} \right. \\ \mathrm{i} G^{A} (X_{1}, X_{2}) & = \\ & = \left\{ \begin{array}{l l} 0, & t_{1} > t_{2}; \\ - \langle \hat{\Psi} (X_{1}) \hat{\Psi}^{+} (X_{2}) - \hat{\Psi}^{+} (X_{2}) \hat{\Psi} (X_{1}) \rangle , & t_{1} <   t_{2}. \end{array} \right. \end{array}}\tag{36.19}\label{eq:36.19}\end{equation*}
-
 假如我们这时所谈的是温度超过 \(\lambda\) 点的情况, 则在这两定义式中将出现全 \(\Psi\) 标符; 当温度低于 \(\lambda\) 点时, 定义式则与非凝聚体算符有关. 代替\eqref{eq:36.6}式, 现在有:
 \begin{equation*}\archiveformula{G^{R} (\omega , \boldsymbol{p}) = (2 \pi)^{3} \sum_{m, n} w_{n} \frac{A_{m n} \delta(\boldsymbol{p} - \boldsymbol{k}_{m n})}{\omega - \omega_{m n} + \mathrm{i} 0} (1 - \mathrm{e}^{- \omega_{m n} / T}),}\tag{36.20}\label{eq:36.20}\end{equation*}
-
 这个函数与 G 的关系,由下列公式给出:
 \begin{equation*}\archiveformula{G^{R} (\omega , \boldsymbol{p}) = \operatorname{Re} G (\omega , \boldsymbol{p}) + \mathrm{i} \tanh \frac{\omega}{2 T} \cdot \operatorname{Im} G (\omega , \boldsymbol{p}),}\tag{36.21}\label{eq:36.21}\end{equation*}
-
 并且在实轴上有
 \begin{equation*}\archiveformula{\operatorname{Im} G (\omega , \boldsymbol{p}) <   0,}\tag{36.22}\label{eq:36.22}\end{equation*}
-
 [函数 \(G\) 由\eqref{eq:31.1}式定义, 并以按吉布斯分布求平均代替按基态求平均]. 对于理想玻色气体来说, 函数 \(G^R\) 由同样的公式\eqref{eq:36.17}给出, 而函数 \(G\) 为:
 \begin{equation*}\archiveformula{G^{(0)} (\omega , \boldsymbol{p}) = P \frac{1}{\omega - p^{2} / 2 m + \mu} - \mathrm{i} \pi \coth \frac{\omega}{2 T} \cdot \delta \left(\omega - \frac{p^{2}}{2 m} + \mu\right).}\tag{36.23}\label{eq:36.23}\end{equation*}
 

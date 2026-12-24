@@ -4,11 +4,10 @@
 The absorption of sound in solids can be calculated in a manner entirely analogous to that used for fluids.\footnote{See Fluid Mechanics, §77.} Here we shall give the calculations for an isotropic body. The thermal-conduction part of the energy dissipation \(\dot{E}_{\mathrm{mech}}\) is given by the integral \(-( \kappa / T) \int(\mathrm{grad} T)^2 \,\allowbreak \mathrm{d}V\). On account of viscosity, an amount of energy \(2\Psi\) is dissipated per unit time and volume, so that the total viscosity part of \(\dot{E}_{\mathrm{mech}}\) is \(-2 \int \Psi \, \mathrm{d}V\). Using the expression \eqref{eq:34.5}, we
 % Source PDF p. 166
 therefore have
-\begin{equation*}\archiveformula{\dot{E}_{\text{ mech }} = - \frac{\kappa}{T} \int(\mathbf{g r a d} T)^{2} \mathrm{d} V - 2 \eta \int(\dot{u}_{i k} - \frac{1}{3} \delta_{i k} \dot{u}_{i l})^{2} \mathrm{d} V - \zeta \int \dot{u}_{i l}^{2} \mathrm{d} V.}\tag{35.1}\label{eq:35.1}\end{equation*}
+\begin{equation*}\archiveformula{\dot{E}_{\text{ mech }} = - \frac{\kappa}{T} \int(\mathbf{g r a d} T)^{2} \mathrm{d} V - 2 \eta \int(\dot{u}_{i k} - \frac{1}{3} \delta_{i k} \dot{u}_{l l})^{2} \mathrm{d} V - \zeta \int \dot{u}_{l l}^{2} \mathrm{d} V.}\tag{35.1}\label{eq:35.1}\end{equation*}
 
 To calculate the temperature gradient, we use the fact that sound oscillations are adiabatic in the first approximation. Using the expression \eqref{eq:6.4} for the entropy, we can write the adiabatic condition as \(S_{0}(T)+K\alpha u_{ii}=S_{0}(T_{0})\), where \(T_{0}\) is the temperature in the undeformed state. Expanding the difference \(S_{0}(T)-S_{0}(T_{0})\) in powers of \(T-T_{0}\), we have as far as the first-order terms \(S_{0}(T)-S_{0}(T_{0})=(T-T_{0})\partial S_{0}/\partial T_{0}=C_{v}(T-T_{0})/T_{0}\). The derivative of the entropy is taken for \(u_{ii}=0\), i.e. at constant volume. Thus
 \begin{equation*}\archiveformula{T - T_{0} = - T \alpha K u_{i i} / C_{v}.}\end{equation*}
-
 Using also the relations \(K \equiv K_{\mathrm{iso}} = C_v K_{\mathrm{ad}} / C_p\) and \(K_{\mathrm{ad}} / \rho = c_l^2 - 4c_t^2 / 3\), we can rewrite this result as
 \begin{equation*}\archiveformula{T - T_{0} = - \frac{T \alpha \rho (c_{l}^{2} - 4 c_{t}^{2} / 3)}{C_{p}} u_{i i}.}\tag{35.2}\label{eq:35.2}\end{equation*}
 
@@ -20,7 +19,7 @@ We shall consider the energy dissipation per unit volume of the body; the (time)
 \begin{equation*}\archiveformula{\dot{\bar{E}}_{\mathrm{mech}} = - \frac{1}{2} \eta \omega^{4} (u_{0 y}^{2} + u_{0 z}^{2}) / c_{t}^{2},}\end{equation*}
 where we have put \(k = \omega/c_{t}\). The total mean energy of the wave is twice the mean kinetic energy, i.e.
 
-\begin{equation*}\archiveformula{\vec{E} = \rho \int \overline{{{u^{2}}}} \mathrm{d} V;}\end{equation*}
+\begin{equation*}\archiveformula{\bar{E} = \rho \int \overline{\dot{\mathbf{u}}^{2}} \mathrm{d} V;}\end{equation*}
 for unit volume we have
 \begin{equation*}\archiveformula{\bar{E} = \frac{1}{2} \rho \omega^{2} (u_{0 y}^{2} + u_{0 z}^{2}).}\end{equation*}
 
@@ -29,8 +28,7 @@ The sound absorption coefficient is defined as the ratio of the mean energy diss
 \begin{equation*}\archiveformula{\gamma_{t} = \frac{1}{2} | \bar{\dot{E}}_{\mathrm{mech}} | / c_{t} \bar{E} = \eta \omega^{2} / 2 \rho c_{t}^{3}.}\tag{35.3}\label{eq:35.3}\end{equation*}
 
 In a longitudinal sound wave \(u_{x}=u_{0}\cos(kx-\omega t)\), \(u_{y}=u_{z}=0\). A similar calculation, using formulae \eqref{eq:35.1} and \eqref{eq:35.2}, gives
-\begin{equation*}\archiveformula{\gamma = \frac{\omega^{2}}{2 \rho c_{l}^{3}} \left[ \left(\frac{4}{3} \eta + \zeta\right) + \frac{\kappa T \alpha^{2} \rho^{2} c_{l}^{2}}{C_{p}^{2}} \left(1 - \frac{4 c_{l}^{2}}{3 c_{l}^{2}}\right)^{2} \right].}\tag{35.4}\label{eq:35.4}\end{equation*}
-
+\begin{equation*}\archiveformula{\gamma = \frac{\omega^{2}}{2 \rho c_{l}^{3}} \left[ \left(\frac{4}{3} \eta + \zeta\right) + \frac{\kappa T \alpha^{2} \rho^{2} c_{l}^{2}}{C_{p}^{2}} \left(1 - \frac{4 c_{t}^{2}}{3 c_{l}^{2}}\right)^{2} \right].}\tag{35.4}\label{eq:35.4}\end{equation*}
 These formulae relate, strictly speaking, only to a completely isotropic and amorphous body. They give, however, the correct order of magnitude for the absorption of sound in anisotropic single crystals also.
 
 The absorption of sound in polycrystalline bodies exhibits peculiar properties. If the wavelength \(\lambda\) of the sound is small in comparison with the dimensions a of the individual crystallites, then the sound is absorbed in each crystallite in the same way as in a large crystal, and the absorption coefficient is proportional to \(\omega^{2}\).
@@ -43,26 +41,20 @@ Let \(T'\) be the temperature difference in a crystallite, and \(T_0'\) the corr
 % Source PDF p. 168
 \begin{equation*}\archiveformula{T_{0}^{\prime} \sim T \alpha \rho c \omega u / C;}\tag{35.5}\label{eq:35.5}\end{equation*}
 in obtaining orders of magnitude, we naturally neglect the difference between the various velocities of sound. Using these results, we can calculate the energy dissipated per unit volume:
-\begin{equation*}\archiveformula{\bar{\dot{E}}_{\max} \sim \frac{\kappa}{T} (\mathbf{g r a d} T)^{2} \sim \frac{\kappa}{T} \left(\frac{T^{\prime}}{a}\right)^{2}.}\end{equation*}
-
-Dividing this by the energy flux \(c\vec{E} \sim c\rho \omega^2 u^2\), we find the damping coefficient to be
+\begin{equation*}\archiveformula{\bar{\dot{E}}_{\mathrm{mech}} \sim \frac{\kappa}{T} (\mathbf{g r a d} T)^{2} \sim \frac{\kappa}{T} \left(\frac{T^{\prime}}{a}\right)^{2}.}\end{equation*}
+Dividing this by the energy flux \(c\bar{E} \sim c\rho \omega^2 u^2\), we find the damping coefficient to be
 \begin{equation*}\archiveformula{\gamma \sim T \alpha^{2} \rho c a^{2} \omega^{2} / \chi C \mathrm{for} \omega \ll \chi / a^{2}}\tag{35.6}\label{eq:35.6}\end{equation*}
-
 (C. ZENER 1938). Comparing this expression with the general expressions \eqref{eq:35.3} and \eqref{eq:35.4}, we can say that, in the case considered, the absorption of sound by a polycrystalline body is the same as if it had a viscosity
 \begin{equation*}\archiveformula{\eta \sim T \alpha^{2} \rho^{2} c^{4} a^{2} / \chi C,}\end{equation*}
 which is much larger than the actual viscosity of the component crystallites.
 
-Next, let us consider the opposite limiting case, where \(\omega \gg \chi / a^2\). In other words, the relaxation time is large compared with the period of oscillations in the wave, and no noticeable equalisation of the temperature differences due to the deformation can occur in one period. It would be incorrect, however, to suppose that the temperature gradients which determine the absorption of sound are of the order of \(T_0' / a\). This assumption would take into account only thermal conduction in each crystallite, whereas heat exchange between neighbouring crystallites must be of importance in the case in question (M. A. ISAKOVICH 1948). If the crystallites were thermally insulated the temperature differences occurring at their boundaries would be of the same order \(T_0'\) as those within each individual crystallite. In reality, however, the boundary conditions require the continuity of the temperature across the surface separating two crystallites. We therefore have “temperature waves” propagated away from the boundary into the crystallite; these are damped at a distance \(\dagger \delta \sim \sqrt{(\chi / \omega)}\). In the case under consideration \(\delta \ll a\), i.e. the main temperature gradient is of the order of \(T_0' / \delta\) and occurs over distances small compared with the total dimension of a crystallite. The corresponding fraction of the volume of the crystallite is \(\sim a^2\delta\); taking the ratio of this to the total volume \(\sim a^3\), we find the mean energy dissipation
-
-\archivenote{† It may be recalled that, if a thermally conducting medium is bounded by the plane x = 0, at which the excess temperature varies periodically according to \(T' = T_{0}' e^{-i\omega t}\), then the temperature distribution in the medium is given by the “temperature wave” \(T' = T_{0}' e^{-i\omega t} e^{-(1+i)x\sqrt{(\omega/2\chi)}}\); see Fluid Mechanics, §52.}
-
+Next, let us consider the opposite limiting case, where \(\omega \gg \chi / a^2\). In other words, the relaxation time is large compared with the period of oscillations in the wave, and no noticeable equalisation of the temperature differences due to the deformation can occur in one period. It would be incorrect, however, to suppose that the temperature gradients which determine the absorption of sound are of the order of \(T_0' / a\). This assumption would take into account only thermal conduction in each crystallite, whereas heat exchange between neighbouring crystallites must be of importance in the case in question (M. A. ISAKOVICH 1948). If the crystallites were thermally insulated the temperature differences occurring at their boundaries would be of the same order \(T_0'\) as those within each individual crystallite. In reality, however, the boundary conditions require the continuity of the temperature across the surface separating two crystallites. We therefore have “temperature waves” propagated away from the boundary into the crystallite; these are damped at a distance\footnote{It may be recalled that, if a thermally conducting medium is bounded by the plane x = 0, at which the excess temperature varies periodically according to \(T' = T_{0}' e^{-i\omega t}\), then the temperature distribution in the medium is given by the “temperature wave” \(T' = T_{0}' e^{-i\omega t} e^{-(1-i)x\sqrt{(\omega/2\chi)}}\); see Fluid Mechanics, §52.} \(\delta \sim \sqrt{(\chi / \omega)}\). In the case under consideration \(\delta \ll a\), i.e. the main temperature gradient is of the order of \(T_0' / \delta\) and occurs over distances small compared with the total dimension of a crystallite. The corresponding fraction of the volume of the crystallite is \(\sim a^2\delta\); taking the ratio of this to the total volume \(\sim a^3\), we find the mean energy dissipation
+% Note attached at its original reference.
 % Source PDF p. 169
 \begin{equation*}\archiveformula{\bar{\dot{E}}_{\mathrm{mech}} \sim \frac{\kappa}{T} \left(\frac{T_{0}^{\prime}}{\delta}\right)^{2} \frac{a^{2} \delta}{a^{3}} \approx \frac{\kappa T_{0}^{\prime 2}}{T a \delta}.}\end{equation*}
-
 Substituting for \(T_{0}'\) the expression \eqref{eq:35.5} and dividing by \(c\bar{E} \sim c\rho\omega^{2}u^{2}\), we obtain the required absorption coefficient:
 \begin{equation*}\archiveformula{\gamma \sim T \alpha^{2} \rho c \sqrt{(\chi \omega)} / a C \text{   for   } \omega \gg \chi / a^{2}.}\tag{35.7}\label{eq:35.7}\end{equation*}
-
-It is proportional to the square root of the frequency.†
+It is proportional to the square root of the frequency.\footnote{The same frequency dependence is found for the absorption of sound propagated in a fluid near a solid wall (in a pipe, for instance); see Fluid Mechanics, §77, Problems.}
 
 Thus the sound absorption coefficient in a polycrystalline body varies as \(\omega^2\) at very low frequencies ( \(\omega \ll \chi / a^2\) ); for \(\chi / a^2 \ll \omega \ll c / a\) it varies as \(\sqrt{\omega}\), and for \(\omega \gg c / a\) it again varies as \(\omega^2\).
 

@@ -5,64 +5,49 @@
 
 我们所研究的均匀介质,其电容率不仅有时间色散而且有空间色散.这就意味着感应强度 \(D(t,r)\) 不仅与以前各时刻的、而且与空间其他点的场强 \(E(t,r)\) 的数值有关.这样的依赖关系可以表为一般形式:
 \begin{equation*}\archiveformula{D_{i} (t, \pmb {r}) = E_{i} (t, \pmb {r}) + \iint_{0}^{\infty} f_{i k} (\tau , \pmb {r}^{\prime}) E_{k} (t - \tau , \pmb {r} - \pmb {r}^{\prime}) \mathrm{d}^{3} x^{\prime} \mathrm{d} \tau .}\tag{84.1}\label{eq:84.1}\end{equation*}
-
 对于 \(E, D \propto \exp[i(k \cdot r - \omega t)]\) 的单色场，这种关系归结为
 \begin{equation*}\archiveformula{D_{i} = \varepsilon_{i k} (\omega , \boldsymbol{k}) E_{k},}\tag{84.2}\label{eq:84.2}\end{equation*}
-
 此处
 \begin{equation*}\archiveformula{\varepsilon_{i k} (\omega , \boldsymbol{k}) = \delta_{i k} + \iint_{0}^{\infty} f_{i k} (\tau , \boldsymbol{r}^{\prime}) e^{i (\omega \tau - \boldsymbol{k} \cdot \boldsymbol{r}^{\prime})} d^{3} x^{\prime} d \tau}\tag{84.3}\label{eq:84.3}\end{equation*}
 
 我们所研究的介质不仅是均匀的、各向同性的而且不具有天然光学活性. 其电容率成为仅由波矢量 k 组成的张量. 这种张量的一般形式为
-\begin{equation*}\archiveformula{I_{\nu} \equiv \lim_{\lambda = + 0} \int \mathrm{e}^{i k \cdot r - \lambda k} k^{\nu} \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}} = - \frac{\Gamma (\nu + 2) \sin (\pi \nu / 2)}{2 \pi^{2} r^{\nu + 3}}.}\end{equation*}
-
-\archivenote{① 在 k 空间的球坐标内, 直接积分可得}
-
-\archivenote{为核对公式\eqref{eq:83.17}所需的积分是 \(I_{3}\). 而为核对公式\eqref{eq:83.19}所需积分的计算则是 \(\nu=4\) 时的 \(\frac{dI_{\nu}}{d\nu}\).}
-
+% 已合并至对应原文。
+% 已合并至对应原文。
+% 已合并至对应原文。
 % Source PDF p. 342
 \begin{equation*}\archiveformula{\varepsilon_{i k} = \varepsilon_{1} (\omega , \boldsymbol{k}) \frac{k_{i} k_{k}}{k^{2}} + \varepsilon_{\mathrm{t}} (\omega , \boldsymbol{k}) \left(\delta_{i k} - \frac{k_{i} k_{k}}{k^{2}}\right).}\tag{84.4}\label{eq:84.4}\end{equation*}
-
 标量函数 \(\varepsilon_{1}\) 和 \(\varepsilon_{t}\) 分别称为纵向电容率和横向电容率. 如果场 \(E\) 是有势的, \(E = -\nabla \varphi\), 则对于平面波, \(E\) 平行于波矢 ( \(E = -\mathrm{i}k\varphi\) ), 因而 \(D = \varepsilon_{1}E\). 如果场是有旋的 ( \(\nabla \cdot E = \mathrm{i}k \cdot E = 0\) ), 则 \(E\) 垂直于波矢, 因而 \(D = \varepsilon_{t}E\).
 
 我们注意到(比较第八卷§103)，这样描述介质的性质时，把微观电流密度的平均值 \(\overline{\rho v}(\rho\) 是电荷密度)分成两部分： \(\frac{\partial P}{\partial t}\) 和 \(c\nabla xM\) 已经失去意义. 此处P是电极化强度，而M是介质的磁化强度. 换句话说，麦克斯韦方程可写成如下形式
 \begin{equation*}\archiveformula{\nabla x \boldsymbol{E} = - \frac{1}{c} \frac{\partial \boldsymbol{B}}{\partial t}, \quad \nabla x \boldsymbol{B} = \frac{1}{c} \frac{\partial \boldsymbol{D}}{\partial t}}\end{equation*}
-
 (在磁感应强度 B —— 微观磁场强度的平均值之外) 不必再引入矢量 H. 微观电流平均结果所出现的各项, 都假定包括在定义 \(D = E + 4\pi P,\allowbreak \overline{\rho v} = \frac{\partial P}{\partial t}\) 之中.
 
 在应用中,更感兴趣的是纵向电容率.我们通过考察系统对(由系统外源产生的)有势电场 \(E_{\text{外}}=-\nabla\varphi_{\text{外}}\) 的响应,来引入纵向电容率的算符表达式.
 
 系统与此场的相互作用算符可写为
 \begin{equation*}\archiveformula{\hat{V} = \int \hat{\rho} (t, \pmb {r}) \varphi_{\text{\text{外}}} (t, \pmb {r}) \mathrm{d}^{3} x.}\tag{84.5}\label{eq:84.5}\end{equation*}
-
 此处 \(\hat{\rho}(t,r)\) 是系统中的电荷密度算符. 将此公式与一般公式\eqref{eq:75.8}相对照, 并将 \(\varphi_{\text{外}}\) 看做“广义力”f. 根据(75.9—75.11), 我们立即得到平均电荷密度按时间的傅里叶分量:
 \begin{equation*}\archiveformula{\overline{{{{\rho}}}}_{\omega} (\textbf {r}) = - \frac{\mathrm{i}}{\hbar} \int_{0}^{\infty} \int \mathrm{e}^{\mathrm{i} \omega t} \big \langle \hat{\rho} (t, \textbf {r}) \hat{\rho} (0, \textbf {r}^{\prime}) - \hat{\rho} (0, \textbf {r}^{\prime}) \hat{\rho} (t, \textbf {r}) \big \rangle \varphi_{\omega}^{\text{\text{外}}} (\textbf {r}^{\prime}) \mathrm{d}^{3} x^{\prime} \mathrm{d} t.}\end{equation*}
 在此,也过渡到按空间的傅里叶分量并考虑到系统的均匀性,因而对易子的平均值仅依赖于差 \(r-r'\),我们得到
 \begin{equation*}\archiveformula{\overline{{{{\rho}}}}_{\omega k} = \alpha (\omega , k) \varphi_{\omega k}^{\text{\text{外}}},}\tag{84.6}\label{eq:84.6}\end{equation*}
-
 此处
 \begin{equation*}\archiveformula{\alpha (\omega , \boldsymbol{k}) = - \frac{\mathrm{i}}{\hbar} \int_{0}^{\infty} \int \mathrm{e}^{\mathrm{i} (\omega t - \boldsymbol{k} \cdot \boldsymbol{r})} \left\langle \hat{\rho} (t, \boldsymbol{r}) \hat{\rho} (0, 0) - \hat{\rho} (0, 0) \hat{\rho} (t, \boldsymbol{r}) \right\rangle \mathrm{d}^{3} x \mathrm{d} t.}\tag{84.7}\label{eq:84.7}\end{equation*}
 
 电荷的平均密度与介质极化矢量的关系为 \(\overline{\rho} = -\nabla \cdot P\) （见第八卷 §6）. 其傅里叶分量由此得出
 \begin{equation*}\archiveformula{\bar{\rho}_{\omega k} = - \mathrm{i} \boldsymbol{k} \cdot \boldsymbol{P}_{\omega k} = - \mathrm{i} \frac{\varepsilon_{1} - 1}{4 \pi} \boldsymbol{k} \cdot \boldsymbol{E}_{\omega k}.}\end{equation*}
-
 另一方面， \(\Delta\varphi_{\text{外}}=-4\pi\rho_{\text{外}}\) ，此处 \(\rho_{\text{外}}\) 是产生外场的电荷密度。感应强度D与此电
-
 % Source PDF p. 343
 荷密度以方程 \(\nabla \cdot D = -4\pi \rho_{\text{\text{外}}}\) 相联系. 从这两个方程得出
 \begin{equation*}\archiveformula{\varphi_{\omega k}^{\mathrm{\text{外}}} = \frac{4 \pi}{k^{2}} \rho_{\omega k}^{\mathrm{\text{外}}} = \frac{\mathrm{i} \varepsilon_{1}}{k^{2}} \pmb {k} \cdot \pmb {E}_{\omega k}.}\end{equation*}
 
 最后,将此表达式代入\eqref{eq:84.6},我们得到待求的纵向电容率的表达式
 \begin{equation*}\archiveformula{\frac{1}{\varepsilon_{1} (\omega , \boldsymbol{k})} = 1 + \frac{4 \pi}{k^{2}} \alpha (\omega , \boldsymbol{k}).}\tag{84.8}\label{eq:84.8}\end{equation*}
-
 严格说来，\eqref{eq:84.7}中的 \(\hat{\rho}(t, r)\) 应理解为系统中所有粒子——电子和核的电荷密度算符。然而，通常在 \(\omega\) 和 \(k\) 值的一切重要区间，对电容率的贡献主要来自电子；因此 \(\hat{\rho}\) 可理解为 \(e(\hat{n} - \bar{n})\) ，此处 \(\hat{n}\) 是电子的密度算符，而 \(\bar{n}\) 是它的平均值。
 
 公式(84.7—84.8)还可以进一步变换,将其通过算符 \(\hat{\rho}\) 的傅里叶分量的矩阵元来表示.为此,预先将\eqref{eq:84.7}改写为下列形式
 \begin{equation*}\archiveformula{\alpha (\omega , \boldsymbol{k}) = - \frac{\mathrm{i}}{\hbar V} \int_{0}^{\infty} \mathrm{e}^{\mathrm{i} \omega t} \left\langle \hat{\rho}_{k} (t) \hat{\rho}_{- k} (0) - \hat{\rho}_{- k} (0) \hat{\rho}_{k} (t) \right\rangle \mathrm{d} t,}\tag{84.9}\label{eq:84.9}\end{equation*}
-
 (V 是系统的体积). 海森伯算符 \(\hat{\rho}_{k}(t)\) 的矩阵元可通过薛定谔算符矩阵元用
 \begin{equation*}\archiveformula{\left(\rho_{k} (t)\right)_{m n} = \mathrm{e}^{\mathrm{i} \omega_{m n} t} \left(\rho_{k}\right)_{m n}}\end{equation*}
-
 来表述. 按矩阵乘积规则将算符之积展开后再根据\eqref{eq:31.21}进行积分, 最后我们得到
 \begin{equation*}\archiveformula{\frac{1}{\varepsilon_{1} (\omega , \boldsymbol{k})} = 1 + \frac{4 \pi}{\hbar k^{2} V} \sum_{n} | (\rho_{\boldsymbol{k}})_{n 0} |^{2} \left\{\frac{1}{\omega - \omega_{n 0} + \mathrm{i} 0} - \frac{1}{\omega + \omega_{n 0} + \mathrm{i} 0} \right\},}\tag{84.10}\label{eq:84.10}\end{equation*}
-
 此处下标 0 表示所求电容率的有关状态.

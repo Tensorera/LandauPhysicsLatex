@@ -5,30 +5,25 @@ Let us choose some volume element fixed in space, and find how the energy of the
 \begin{equation*}\archiveformula{\frac{1}{2} \rho v^{2} + \rho \varepsilon ,}\end{equation*}
 where the first term is the kinetic energy and the second the internal energy, \(\varepsilon\) being the internal energy per unit mass. The change in this energy is given by the partial derivative
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} (\frac{1}{2} \rho v^{2} + \rho \varepsilon).}\end{equation*}
-
 To calculate this quantity, we write
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} \left(\frac{1}{2} \rho v^{2}\right) = \frac{1}{2} v^{2} \frac{\partial \rho}{\partial t} + \rho \mathbf{v} \cdot \frac{\partial \mathbf{v}}{\partial t},}\end{equation*}
 or, using the equation of continuity \eqref{eq:1.2} and the equation of motion \eqref{eq:2.3},
-\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \left(\frac{1}{2} \rho v^{2}\right) = - \frac{1}{2} v^{2} \operatorname{div} (\rho \mathbf{v}) - \mathbf{v} \cdot \mathbf{g r a d} p - \rho \mathbf{v} \cdot (\mathbf{v} \cdot \mathbf{g r a d}) \mathbf{v}.}\end{equation*}
-
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \left(\frac{1}{2} \rho v^{2}\right) = - \frac{1}{2} v^{2} \operatorname{div} (\rho \mathbf{v}) - \mathbf{v} \cdot \operatorname{grad} p - \rho \mathbf{v} \cdot (\mathbf{v} \cdot \operatorname{grad}) \mathbf{v}.}\end{equation*}
 In the last term we replace \(\mathbf{v}\cdot(\mathbf{v}\cdot\mathbf{grad})\mathbf{v}\) by \(\frac{1}{2}\mathbf{v}\cdot\mathbf{grad}v^{2}\), and grad p by \(\rho\operatorname{grad}w-\rho T\operatorname{grad}s\) (using the thermodynamic relation \(dw=Tds+(1/\rho)\mathrm{d}p\) ), obtaining
-\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \left(\frac{1}{2} \rho v^{2}\right) = - \frac{1}{2} v^{2} \operatorname{div} (\rho \mathbf{v}) - \rho \mathbf{v} \cdot \mathbf{g r a d} \left(\frac{1}{2} v^{2} + w\right) + \rho T \mathbf{v} \cdot \mathbf{g r a d} s.}\end{equation*}
-
-\archivenote{† It was derived for an incompressible fluid (\hyperref[sec:10]{\S~10}) by D. Bernoulli in 1738.}
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \left(\frac{1}{2} \rho v^{2}\right) = - \frac{1}{2} v^{2} \operatorname{div} (\rho \mathbf{v}) - \rho \mathbf{v} \cdot \operatorname{grad} \left(\frac{1}{2} v^{2} + w\right) + \rho T \mathbf{v} \cdot \operatorname{grad} s.}\end{equation*}
+% The historical note is attached to Bernoulli’s equation.
 
 % Source PDF p. 22
 In order to transform the derivative \(\partial(\rho\varepsilon)/\partial t\), we use the thermodynamic relation
 \begin{equation*}\archiveformula{\mathrm{d} \varepsilon = T \mathrm{d} s - p \mathrm{d} V = T \mathrm{d} s + (p / \rho^{2}) \mathrm{d} \rho .}\end{equation*}
-
 Since \(\varepsilon + p / \rho = \varepsilon + pV\) is simply the heat function \(w\) per unit mass, we find
 \begin{equation*}\archiveformula{\mathrm{d} (\rho \varepsilon) = \varepsilon \mathrm{d} \rho + \rho \mathrm{d} \varepsilon = w \mathrm{d} \rho + \rho T \mathrm{d} s,}\end{equation*}
 and so
-\begin{equation*}\archiveformula{\frac{\partial(\rho \varepsilon)}{\partial t} = w \frac{\partial \rho}{\partial t} + \rho T \frac{\partial s}{\partial t} = - w \operatorname{div} (\rho \mathbf{v}) - \rho T \mathbf{v} \cdot \mathbf{g r a d} s.}\end{equation*}
-
+\begin{equation*}\archiveformula{\frac{\partial(\rho \varepsilon)}{\partial t} = w \frac{\partial \rho}{\partial t} + \rho T \frac{\partial s}{\partial t} = - w \operatorname{div} (\rho \mathbf{v}) - \rho T \mathbf{v} \cdot \operatorname{grad} s.}\end{equation*}
 Here we have also used the general adiabatic equation \eqref{eq:2.6}.
 
 Combining the above results, we find the change in the energy to be
-\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \left(\frac{1}{2} \rho v^{2} + \rho \varepsilon\right) = - \left(\frac{1}{2} v^{2} + w\right) \operatorname{div} (\rho \mathbf{v}) - \rho \mathbf{v} \cdot \mathbf{g r a d} \left(\frac{1}{2} v^{2} + w\right),}\end{equation*}
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \left(\frac{1}{2} \rho v^{2} + \rho \varepsilon\right) = - \left(\frac{1}{2} v^{2} + w\right) \operatorname{div} (\rho \mathbf{v}) - \rho \mathbf{v} \cdot \operatorname{grad} \left(\frac{1}{2} v^{2} + w\right),}\end{equation*}
 or, finally,
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} \left(\frac{1}{2} \rho v^{2} + \rho \varepsilon\right) = - \operatorname{div} \left[ \rho \mathbf{v} \left(\frac{1}{2} v^{2} + w\right) \right].}\tag{6.1}\label{eq:6.1}\end{equation*}
 
@@ -37,11 +32,10 @@ In order to see the meaning of this equation, let us integrate it over some volu
 or, converting the volume integral on the right into a surface integral,
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} \int(\frac{1}{2} \rho v^{2} + \rho \varepsilon) d V = - \oint \rho \mathbf{v} (\frac{1}{2} v^{2} + w) \cdot d \mathbf{f}.}\tag{6.2}\label{eq:6.2}\end{equation*}
 
-The left-hand side is the rate of change of the energy of the fluid in some given volume. The right-hand side is therefore the amount of energy flowing out of this volume in unit time. Hence we see that the expression
+The left-hand side is the rate of change of the energy of the fluid in some given volume. The right-hand side is the net rate of energy flow into this volume. Hence we see that the expression
 \begin{equation*}\archiveformula{\rho \mathbf{v} (\frac{1}{2} v^{2} + w)}\tag{6.3}\label{eq:6.3}\end{equation*}
 may be called the energy flux density vector. Its magnitude is the amount of energy passing in unit time through unit area perpendicular to the direction of the velocity.
 
-The expression \eqref{eq:6.3} shows that any unit mass of fluid carries with it during its motion an amount of energy \(w + \frac{1}{2}v^{2}\). The fact that the heat function w appears here, and not the internal energy \(\varepsilon\), has a simple physical significance. Putting \(w = \varepsilon + p/\rho\), we can write the flux of energy through a closed surface in the form
+The expression \eqref{eq:6.3} shows that any unit mass of fluid carries with it during its motion an amount of energy \(w + \frac{1}{2}v^{2}\). The fact that the heat function w appears here, and not the internal energy \(\varepsilon\), has a simple physical significance. Putting \(w = \varepsilon + p/\rho\), we can write the net rate of energy flow into the volume in the form
 \begin{equation*}\archiveformula{- \oint \rho \mathbf{v} (\frac{1}{2} v^{2} + \varepsilon) \cdot d \mathbf{f} - \oint p \mathbf{v} \cdot d \mathbf{f}.}\end{equation*}
-
 The first term is the energy (kinetic and internal) transported through the surface in unit time by the mass of fluid. The second term is the work done by pressure forces on the fluid within the surface.

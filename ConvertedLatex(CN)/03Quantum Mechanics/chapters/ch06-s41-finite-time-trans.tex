@@ -4,10 +4,8 @@
 现在假定微扰 \(V(t)\) 只作用于某一有限时间间隔内[或者，当 \(t \to \pm \infty\) 时， \(V(t)\) 消失得足够快].并假定该系统在微扰作用之前（或者在 \(t \to -\infty\) 时）处于(离散谱的)第 n 个态中. 在随后时刻, 系统的态将由 \(\Psi = \sum_{k} a_{kn} \Psi_{k}^{(0)}\) 函数所确定, 一级近似时, 其中的系数为
 % Source PDF p. 148
 \begin{equation*}\archiveformula{\begin{array}{r l} a_{k n} & = a_{k n}^{(1)} = - \frac{\mathrm{i}}{\hbar} \cdot \int_{- \infty}^{t} V_{k n} \mathrm{e}^{\mathrm{i} \omega_{k n} t} \mathrm{d} t, k \neq n, \\ a_{n n} & = 1 + a_{n n}^{(1)} = 1 - \frac{\mathrm{i}}{\hbar} \int_{- \infty}^{t} V_{n n} \mathrm{d} t; \end{array}}\tag{41.1}\label{eq:41.1}\end{equation*}
-
 \eqref{eq:40.5}式中的积分限是这样选取的,使得 \(t\to-\infty\) 时所有的 \(a_{kn}^{(1)}\) 都趋于零.当微扰作用停止以后(或者在 \(t\to+\infty\) 时), \(a_{kn}\) 系数都取定值 \(a_{kn}(\infty)\),该系统则处于下列波函数所描述的态中:
 \begin{equation*}\archiveformula{\symbf{\Psi} = \sum_{k} a_{k n} (\infty) \symbf{\Psi}_{k}^{(0)},}\end{equation*}
-
 这个波函数又满足未受扰的波动方程,但是已不同于原来的 \(\Psi_{n}^{(0)}\) 函数.根据一般规则, \(a_{kn}(\infty)\) 系数的模量平方值确定了该系统具有能量值 \(E_{k}^{(0)}\) 的概率,即该系统处于第 k 个定态的概率.
 
 由此可见，在微扰作用下，该系统有可能从起初的定态过渡到任一其它定态。从初态（第 \(i\) 个定态）跃迁到末态（第 \(f\) 个定态）的概率等于\footnote{为一致起见,今后谈到跃迁概率时,初态和末态一律记作 \(i\) 和 \(f\),这个概率的下标次序为 \(fi\) (不是 \(if\) ),与矩阵元的下标次序相同.}
@@ -15,9 +13,7 @@
 
 现在来考虑一个微扰, 它一经作用之后, 将继续地作用下去 (当然, 它总是保持很小). 换句话说, \(V(t)\) 当 \(t \to -\infty\) 时趋于零, 而当 \(t \to +\infty\) 时趋向不等于零的某一有限值. 这种情形下, \eqref{eq:41.2} 式不能直接应用, 因为式中的积分是发散的. 但是这种发散性从物理上讲来并不重要, 并且很容易把它去掉. 为此目的, 我们进行分部积分:
 \begin{equation*}\archiveformula{\begin{array}{r l} a_{f i} = & - \frac{\mathrm{i}}{\hbar} \int_{- \infty}^{t} V_{f i} \mathrm{e}^{\mathrm{i} \omega_{f i} t} \mathrm{d} t = - \left[ \frac{V_{f i} \mathrm{e}^{\mathrm{i} \omega_{f i} t}}{\hbar \omega_{f i}} \right]_{- \infty}^{t} + \\ & + \int_{- \infty}^{t} \frac{\partial V_{f i}}{\partial t} \frac{\mathrm{e}^{\mathrm{i} \omega_{f i} t}}{\hbar \omega_{f i}} \mathrm{d} t. \end{array}}\end{equation*}
-
 第一项的数值在下限等于零，在上限形式上与\eqref{eq:38.8}式中的展开系数相同；式中多出一个周期因子 \(\mathrm{e}^{\mathrm{i}\omega_{fi}t}\) 的原因，仅仅是由于上式中的 \(a_{fi}\) 是整个（含时）波函数 \(\Psi\) 的展开系数，而 \hyperref[sec:38]{\S~38} 中的 \(c_{fi}\) 是不含时的 \(\psi\) 函数的展开系数。这就很明显， \(t \to \infty\) 时这一项的极限值，不过是原函数 \(\Psi_i^{(0)}\) 在微扰的“恒定部分” \(V(+\infty)\) 作用下所引起的改变，这种改变与跃迁到其它态没有什么关系。跃迁概率是由上式第二
-
 % Source PDF p. 149
 项的模量平方值给出的,并等于
 \begin{equation*}\archiveformula{w_{f i} = \frac{1}{\hbar^{2} \omega_{f i}^{2}} \left| \int_{- \infty}^{\infty} \frac{\partial V_{f i}}{\partial t} \mathrm{e}^{\mathrm{i} \omega_{f i} t} \mathrm{d} t \right|^{2}.}\tag{41.3}\label{eq:41.3}\end{equation*}
@@ -35,7 +31,6 @@
 
 现在来证明,如果哈密顿量的改变量 \(\hat{V} = \hat{H} -\hat{H}_0\) 很小,这个一般公式如何化回到\eqref{eq:41.5}式.以下两式
 \begin{equation*}\archiveformula{\hat{H}_{0} \psi_{i}^{(0)} = E_{i}^{(0)} \psi_{i}^{(0)}, \quad \hat{H}^{*} \psi_{f}^{*} = E_{f} \psi_{f}^{*}}\end{equation*}
-
 % Source PDF p. 150
 分别各乘上 \(\psi_f^*\) 和 \(\psi_i^{(0)}\) 后，对 \(\mathrm{d}q\) 积分，并逐项相减：再利用 \(\hat{H}\) 算符的厄米性，可得
 \begin{equation*}\archiveformula{\left(E_{f} - E_{i}^{(0)}\right) \int \psi_{f}^{*} \psi_{i}^{(0)} \mathrm{d} q = \int \psi_{f}^{*} \hat{V} \psi_{i}^{(0)} \mathrm{d} q.}\end{equation*}

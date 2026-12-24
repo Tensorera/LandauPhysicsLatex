@@ -7,21 +7,17 @@
 \begin{equation*}\archiveformula{\int(\Delta \zeta)^{2} \mathrm{d} f,}\end{equation*}
 式中 \(\mathrm{d}f = \mathrm{d}x\mathrm{d}y\) 为面元，而 \(\Delta = \partial^2 / \partial x^2 + \partial^2 / \partial y^2\) 在这里（以及 \hyperref[sec:12]{\S~12} - \hyperref[sec:14]{\S~14} 各处）表示二维拉普拉斯算子。此一积分的变分为
 \begin{equation*}\archiveformula{\begin{array}{r l} \delta \frac{1}{2} \int(\Delta \zeta)^{2} \mathrm{d} f & = \int \Delta \zeta \Delta \delta \zeta \mathrm{d} f = \int \Delta \zeta \nabla \cdot \nabla \delta \zeta \mathrm{d} f = \\ & = \int \nabla \cdot (\Delta \zeta \nabla \delta \zeta) \mathrm{d} f - \int(\nabla \delta \zeta) \cdot \nabla \Delta \zeta \mathrm{d} f. \end{array}}\end{equation*}
-
 自然,这里所有的矢量运算都是在二维坐标系 \(xy\) 内进行的.将上式右边的第一个积分变换为环绕板面的封闭周线的积分\footnote{二维积分公式的变换与三维公式变换完全类似. 体元 \(\mathrm{d}V\) 现在换成面元 \(\mathrm{d}f\) (看作标量), 而面元 \(\mathrm{d}f\) 换成周线上的长度元 \(\mathrm{d}l\) 乘以周线外法向矢量 \(\pmb{n}\). 把按 \(\mathrm{d}f\) 的积分变换为按 \(\mathrm{d}l\) 的积分是通过用 \(n_i\mathrm{d}l\) 代换 \(\mathrm{d}f\partial/\partial x_i\) 实现的. 这样, 如果 \(\varphi\) 是某个标量, 则 \(\int \nabla \varphi \mathrm{d}f = \oint \varphi n\mathrm{d}l\).}：
 \begin{equation*}\archiveformula{\int \nabla \cdot (\Delta \zeta \nabla \delta \zeta) d f = \oint \Delta \zeta (\boldsymbol{n} \cdot \nabla \delta \zeta) d l = \oint \Delta \zeta \frac{\partial \delta \zeta}{\partial n} d l,}\end{equation*}
 式中 \(\partial / \partial n\) 表示沿边界外法线方向的导数. 对第二个积分作同样的变换, 我们得到
 \begin{equation*}\archiveformula{\begin{array}{l} \int \nabla \delta \zeta \cdot \nabla \Delta \zeta \mathrm{d} f = \int \nabla \cdot (\delta \zeta \nabla \Delta \zeta) \mathrm{d} f - \int \delta \zeta \Delta^{2} \zeta \mathrm{d} f = \\ = \oint \delta \zeta (\boldsymbol{n} \cdot \nabla) \Delta \zeta \mathrm{d} l - \int \delta \zeta \Delta^{2} \zeta \mathrm{d} f = \oint \delta \zeta \frac{\partial \Delta \zeta}{\partial n} \mathrm{d} l - \int \delta \zeta \Delta^{2} \zeta \mathrm{d} f. \end{array}}\end{equation*}
-
 % Source PDF p. 60
 将所得结果代入原式即得到
 \begin{equation*}\archiveformula{\delta \frac{1}{2} \int(\Delta \zeta)^{2} \mathrm{d} f = \int \delta \zeta \Delta^{2} \zeta \mathrm{d} f - \oint \delta \zeta \frac{\partial \Delta \zeta}{\partial n} \mathrm{d} l + \oint \Delta \zeta \frac{\partial \delta \zeta}{\partial n} \mathrm{d} l.}\tag{12.1}\label{eq:12.1}\end{equation*}
-
 式\eqref{eq:11.6}中第二个积分的变分变换颇为冗长.为了方便,我们不用矢量形式而用分量形式来推导这个变换.于是有
 \begin{equation*}\archiveformula{\delta \int \left\{\left(\frac{\partial^{2} \zeta}{\partial x \partial y}\right)^{2} - \frac{\partial^{2} \zeta}{\partial x^{2}} \frac{\partial^{2} \zeta}{\partial y^{2}} \right\} d f = \int \left\{2 \frac{\partial^{2} \zeta}{\partial x \partial y} \frac{\partial^{2} \delta \zeta}{\partial x \partial y} - \frac{\partial^{2} \zeta}{\partial x^{2}} \frac{\partial^{2} \delta \zeta}{\partial y^{2}} - \frac{\partial^{2} \delta \zeta}{\partial x^{2}} \frac{\partial^{2} \zeta}{\partial y^{2}} \right\} d f.}\end{equation*}
 式中被积函数表达式可写为
 \begin{equation*}\archiveformula{\frac{\partial}{\partial x} \left(\frac{\partial \delta \zeta}{\partial y} \frac{\partial^{2} \zeta}{\partial x \partial y} - \frac{\partial \delta \zeta}{\partial x} \frac{\partial^{2} \zeta}{\partial y^{2}}\right) + \frac{\partial}{\partial y} \left(\frac{\partial \delta \zeta}{\partial x} \frac{\partial^{2} \zeta}{\partial x \partial y} - \frac{\partial \delta \zeta}{\partial y} \frac{\partial^{2} \zeta}{\partial x^{2}}\right),}\end{equation*}
-
 此式具有某个矢量的二维散度形式. 因此, 我们能够把变分重新写为封闭回路的积分:
 \begin{equation*}\archiveformula{\begin{array}{r l} \delta \int \left\{\left(\frac{\partial^{2} \zeta}{\partial x \partial y}\right)^{2} - \frac{\partial^{2} \zeta}{\partial x^{2}} \frac{\partial^{2} \zeta}{\partial y^{2}} \right\} \mathrm{d} f & = \oint \mathrm{d} l \sin \theta \left\{\frac{\partial \delta \zeta}{\partial x} \frac{\partial^{2} \zeta}{\partial x \partial y} - \frac{\partial \delta \zeta}{\partial y} \frac{\partial^{2} \zeta}{\partial x^{2}} \right\} + \\ & + \oint \mathrm{d} l \cos \theta \left\{\frac{\partial \delta \zeta}{\partial y} \frac{\partial^{2} \zeta}{\partial x \partial y} - \frac{\partial \delta \zeta}{\partial x} \frac{\partial^{2} \zeta}{\partial y^{2}} \right\}. \end{array}}\tag{12.2}\label{eq:12.2}\end{equation*}
 式中 \(\theta\) 是 x 轴与周线外法线矢量 n 之间的夹角（图 3）.
@@ -35,7 +31,6 @@
 
 图3
 \begin{equation*}\archiveformula{\begin{array}{l} \delta \int \left\{\left(\frac{\partial^{2} \zeta}{\partial x \partial y}\right)^{2} - \frac{\partial^{2} \zeta}{\partial x^{2}} \frac{\partial^{2} \zeta}{\partial y^{2}} \right\} \mathrm{d} f = \\ = \oint \mathrm{d} l \frac{\partial \delta \zeta}{\partial n} \left\{2 \sin \theta \cos \theta \frac{\partial^{2} \zeta}{\partial x \partial y} - \sin^{2} \theta \frac{\partial^{2} \zeta}{\partial x^{2}} - \cos^{2} \theta \frac{\partial^{2} \zeta}{\partial y^{2}} \right\} + \\ + \oint \mathrm{d} l \frac{\partial \delta \zeta}{\partial l} \left\{\sin \theta \cos \theta \left(\frac{\partial^{2} \zeta}{\partial y^{2}} - \frac{\partial^{2} \zeta}{\partial x^{2}}\right) + (\cos^{2} \theta - \sin^{2} \theta) \frac{\partial^{2} \zeta}{\partial x \partial y} \right\}. \end{array}}\end{equation*}
-
 上式右端第二个积分可通过分部积分算出. 因为是沿封闭回路取积分, 积分限在同一点上重合, 因此我们直接得到:
 \begin{equation*}\archiveformula{- \oint d l \delta \zeta \frac{\partial}{\partial l} \left\{\sin \theta \cos \theta \left(\frac{\partial^{2} \zeta}{\partial y^{2}} - \frac{\partial^{2} \zeta}{\partial x^{2}}\right) + (\cos^{2} \theta - \sin^{2} \theta) \frac{\partial^{2} \zeta}{\partial x \partial y} \right\}.}\end{equation*}
 
@@ -44,18 +39,15 @@
 \begin{equation*}\archiveformula{\begin{array}{l}\delta F_{\mathrm{pl}} = D \left(\int \Delta^{2} \zeta \delta \zeta \mathrm{d} f - \right.\\- \oint \delta \zeta d l \left[ \frac{\partial \Delta \zeta}{\partial n} + (1 - \sigma) \frac{\partial}{\partial l} \left\{\sin \theta \cos \theta \left(\frac{\partial^{2} \zeta}{\partial y^{2}} - \frac{\partial^{2} \zeta}{\partial x^{2}}\right) + (\cos^{2} \theta - \sin^{2}) \frac{\partial^{2} \zeta}{\partial x \partial y} \right\} \right] +\\+ \oint \frac{\partial \delta \zeta}{\partial n} \mathrm{d} l \left\{\Delta \zeta + (1 - \sigma) \left(2 \sin \theta \cos \theta \frac{\partial^{2} \zeta}{\partial x \partial y} - \sin^{2} \theta \frac{\partial^{2} \zeta}{\partial x^{2}} - \cos^{2} \theta \frac{\partial^{2} \zeta}{\partial y^{2}}\right)\right\}\left. \right),\end{array}}\tag{12.3}\label{eq:12.3}\end{equation*}
 式中
 \begin{equation*}\archiveformula{D = \frac{E h^{3}}{12 (1 - \sigma^{2})}.}\tag{12.4}\label{eq:12.4}\end{equation*}
+
 为了由此得出板的平衡方程,必须使变分 \(\delta F\) 与板的势能变分 \(\delta U\) 之和等于零,而板的势能与作用在板上的外力有关.后一个变分等于板位移时的外力所作功的负值.设 P 是作用于板表面单位面积上的外力\footnote{这里力 P 可以是体力(如重力)作用的结果, 其值等于体力沿板厚度的积分.},其方向与板面垂直.于是,力所作的功为力乘以板上各点位移 \(\delta\zeta\),等于
 \begin{equation*}\archiveformula{\int P \delta \zeta \mathrm{d} f.}\end{equation*}
-
 这样,便得出板的总自由能为极小值的条件方程:
 \begin{equation*}\archiveformula{\delta F_{\mathrm{pl}} - \int P \delta \zeta \mathrm{d} f = 0.}\end{equation*}
-
 这个等式左端既有面积分又有封闭回路积分. 面积分为
 \begin{equation*}\archiveformula{\int \left\{D \Delta^{2} \zeta - P \right\} \delta \zeta \mathrm{d} f.}\end{equation*}
-
 这个积分中变分 \(\delta \zeta\) 是任意的. 因此要积分等于零, 只有 \(\delta \zeta\) 前面的系数为零, 故
 \begin{equation*}\archiveformula{D \Delta^{2} \zeta = P.}\tag{12.5}\label{eq:12.5}\end{equation*}
-
 这就是在外力作用下弯曲板的平衡方程. 方程左端的系数 \(D\) 称为板的抗弯刚度或柱面刚度.
 
 上面这个方程的边界条件可以由式\eqref{eq:12.3}中的闭路周线积分等于零得出，这里我们来研究几种不同的特殊情况.
@@ -64,7 +56,6 @@
 \begin{equation*}\archiveformula{- \frac{\partial \Delta \zeta}{\partial n} + (1 - \sigma) \frac{\partial}{\partial l} \left\{\cos \theta \sin \theta \left(\frac{\partial^{2} \zeta}{\partial x^{2}} - \frac{\partial^{2} \zeta}{\partial y^{2}}\right) + (\sin^{2} \theta - \cos^{2} \theta) \frac{\partial^{2} \zeta}{\partial x \partial y} \right\} = 0,}\tag{12.6}\label{eq:12.6}\end{equation*}
 % Source PDF p. 62
 \begin{equation*}\archiveformula{\Delta \zeta + (1 - \sigma) \left\{2 \sin \theta \cos \theta \frac{\partial^{2} \zeta}{\partial x \partial y} - \sin^{2} \theta \frac{\partial^{2} \zeta}{\partial x^{2}} - \cos^{2} \theta \frac{\partial^{2} \zeta}{\partial y^{2}} \right\} = 0.}\tag{12.7}\label{eq:12.7}\end{equation*}
-
 在板的所有自由边界上这两个方程都必须成立.
 
 (a)
@@ -78,7 +69,6 @@
 \phantomsection\label{fig:4}\archiveimage{0.372}{p0062-1056.jpg}\archivecaption{\hyperref[fig:4]{图4}}
 
 \begin{equation*}\archiveformula{\zeta = 0, \quad \frac{\partial \zeta}{\partial n} = 0.}\tag{12.8}\label{eq:12.8}\end{equation*}
-
 上面的第一式实际上表示形变时板的边缘根本就不能有垂直位移；而第二式则表示板边缘方向仍保持水平.
 
 不难确定固定支点处支座作用在板上的反作用力. 这些力与板对支座作用力的大小相等, 方向相反. 从力学已知, 某个方向的作用力等于能量沿该方向对坐标的导数. 例如, 板对支座作用的力由能量对板边缘位移 \(\zeta\) 的导数取负号确定; 而反作用力则等于同样的导数取正号. 这个导数不是别的, 正是式\eqref{eq:12.3}中第二个积分 \(\delta \zeta\) 前面的系数. 这样一来, 相对于单位长度边界的反作用力等于方程\eqref{eq:12.6}左面的表达式(现在当然不等于零)乘以 \(D\). 类似的, 反作用力矩由方程\eqref{eq:12.7}左面的表达式乘以同样的系数 \(D\) 确定. 这一结果源于力学中熟知的结论: 力矩等于能量对物体旋转角的导数. 板边缘处的旋转角等于导数 \(\partial \zeta / \partial n\), 于是, 相应的力矩由式\eqref{eq:12.3}内第三个积分中 \(\partial \delta \zeta / \partial n\) 前面的系数确定. 在这种情况下, 力和力矩的这两个表达式由于条件\eqref{eq:12.8}得以极大地简化. 就是说, 由于沿板边缘的整个周线 \(\zeta\) 和 \(\partial \zeta / \partial n\) 处处等于零, 所以沿切线 \(l\) 方向其各阶导数也都恒等于零. 考虑到这一情况, 在式\eqref{eq:12.6}和\eqref{eq:12.7}中, 将关于 \(x\) 和 \(y\) 的导数换成关于 \(n\) 和 \(l\) 方向的导数, 即得到支座的反作用力 \(F\) 和反作用力矩 \(M\) 的如下简单表达式:
@@ -88,9 +78,7 @@
 
 另一个重要的情形就是简支板(\hyperref[fig:4]{图4}(b))，简支板的边缘仅支撑在固定不动的支座上，但是没有被固定。在这样的情形下，板的周边（也就是支座支撑板的那条线）如前述一样没有垂直位移，但方向可变。据此，在式\eqref{eq:12.3}沿闭路周线的积分中
 \begin{equation*}\archiveformula{\delta \zeta = 0,}\end{equation*}
-
 但是
 \begin{equation*}\archiveformula{\frac{\partial \delta \zeta}{\partial n} \neq 0.}\end{equation*}
-
 因此，式\eqref{eq:12.6}和式\eqref{eq:12.7}这两个条件只剩下了第二个。和前面的情形一样，板的支撑点上的反作用力也由式\eqref{eq:12.6}左端的表达式确定（这些力的力矩在平衡时也等于零）。如果把导数化为沿着 \(n\) 和 \(l\) 方向的导数，并考虑到因在整个周边上 \(\zeta = 0\) ，导数 \(\partial \zeta / \partial l\) 和 \(\partial^2\zeta / \partial l^2\) 也等于零，则边界条件\eqref{eq:12.7}将被简化，最后得到如下形式的边界条件：
 \begin{equation*}\archiveformula{\zeta = 0, \quad \frac{\partial^{2} \zeta}{\partial n^{2}} + \sigma \frac{\mathrm{d} \theta}{\mathrm{d} l} \frac{\partial \zeta}{\partial n} = 0.}\tag{12.11}\label{eq:12.11}\end{equation*}

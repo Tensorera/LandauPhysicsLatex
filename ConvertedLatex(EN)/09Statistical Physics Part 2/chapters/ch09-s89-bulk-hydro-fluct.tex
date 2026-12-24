@@ -6,11 +6,10 @@ In this section we shall consider hydrodynamic fluctuations in an infinite liqui
 This other way employs the general theory of quasi-stationary fluctuations in its earlier stage, before the introduction of the random forces. The relevant general formulae are as follows (see Part 1, §122).
 
 Let
-\begin{equation*}\archiveformula{\dot{x}_{a} = - \sum_{q} \lambda_{a b} x_{b}}\tag{89.1}\label{eq:89.1}\end{equation*}
+\begin{equation*}\archiveformula{\dot{x}_{a} = - \sum_{b} \lambda_{a b} x_{b}}\tag{89.1}\label{eq:89.1}\end{equation*}
 be the macroscopic “equations of motion” for the set of quantities \(x_{a}(t)\) which describe the non-equilibrium state of the system (in equilibrium, all the \(x_{a}=0\) ). These equations are valid if the \(x_{a}\) are large compared with their mean fluctuations (but also so small that the equations of motion may be linearized). We can then say that similar equations are satisfied (when t > 0) by the correlation functions of the fluctuations:
 % Source PDF p. 384
 \begin{equation*}\archiveformula{\frac{d}{d t} \langle x_{a} (t) x_{c} (0) \rangle = - \sum_{b} \lambda_{a b} \langle x_{b} (t) x_{c} (0) \rangle , t > 0.}\tag{89.2}\label{eq:89.2}\end{equation*}
-
 The initial condition for these is formed by the equations
 \begin{equation*}\archiveformula{[ \langle x_{a} (t) x_{c} (0) \rangle ]_{t = + 0} = \langle x_{a} x_{c} \rangle ,}\tag{89.3}\label{eq:89.3}\end{equation*}
 where \(\langle x_{a}x_{c}\rangle\) is the one-time correlation function, assumed known. In the range t < 0, the correlation functions are continued by the rule
@@ -18,8 +17,7 @@ where \(\langle x_{a}x_{c}\rangle\) is the one-time correlation function, assume
 the upper sign relating to the case where \(x_{a}\) and \(x_{c}\) are both even or both odd under time reversal, and the lower sign to the case where one is even and the other odd. The solution of equation \eqref{eq:89.2} with the condition \eqref{eq:89.3} is obtained by means of a one-sided Fourier transformation: multiplying the equation by \(e^{i\omega t}\) and integrating with respect to t from 0 to \(\infty\) (with integration by parts on the left-hand side), we obtain the equations
 \begin{equation*}\archiveformula{- i \omega (x_{a} x_{c})_{\omega}^{(+)} = - \sum_{b} \lambda_{a b} (x_{b} x_{c})_{\omega}^{(+)} + \langle x_{a} x_{c} \rangle}\tag{89.5}\label{eq:89.5}\end{equation*}
 for the quantities (functions of frequency)
-\begin{equation*}\archiveformula{(x_{a} x_{b})_{\omega}^{(\div)} = \int_{0}^{\infty} e^{i \omega t} \langle x_{a} (t) x_{b} (0) \rangle d t.}\tag{89.6}\label{eq:89.6}\end{equation*}
-
+\begin{equation*}\archiveformula{(x_{a} x_{b})_{\omega}^{(+)} = \int_{0}^{\infty} e^{i \omega t} \langle x_{a} (t) x_{b} (0) \rangle d t.}\tag{89.6}\label{eq:89.6}\end{equation*}
 The ordinary Fourier components of the correlation function are expressed in terms of the quantities \eqref{eq:89.6} by
 \begin{equation*}\archiveformula{\begin{array}{r l} (x_{a} x_{b})_{\omega} & = \int_{- \infty}^{\infty} e^{i \omega t} \langle x_{a} (t) x_{b} (0) \rangle d t \\ & = (x_{a} x_{b})_{\omega}^{(+)} \pm [ (x_{a} x_{b})_{\omega}^{(+)} ]^{*} \\ & = (x_{a} x_{b})_{\omega}^{(+)} + (x_{b} x_{a})_{- \omega}^{(+)}, \end{array}}\tag{89.7}\label{eq:89.7}\end{equation*}
 where the signs \(\pm\) correspond to those in \eqref{eq:89.4}.
@@ -32,7 +30,6 @@ Proceeding to the stated problem of fluctuations in a liquid at rest, we first l
 the suffix 0 to the constant quantities \(\varrho_{0}\) etc. is omitted after the linearization. In equations \eqref{eq:89.8}-\eqref{eq:89.10} it will be convenient to divide the velocity at once into the potential ("longitudinal") and rotational ("transverse") parts \(\mathbf{v}^{(t)}\) and \(\mathbf{v}^{(t)}\) defined by
 \begin{equation*}\archiveformula{\mathbf{v} = \mathbf{v}^{(l)} + \mathbf{v}^{(t)},}\tag{89.11}\label{eq:89.11}\end{equation*}
 \begin{equation*}\archiveformula{\operatorname{div} \mathbf{v}^{(t)} = 0, \quad \operatorname{curl} \mathbf{v}^{(l)} = 0.}\end{equation*}
-
 In \eqref{eq:89.8} only the longitudinal velocity occurs:
 \begin{equation*}\archiveformula{\frac{\partial \delta \varrho}{\partial t} + \varrho \operatorname{div} \mathbf{v}^{(l)} = 0,}\tag{89.12}\label{eq:89.12}\end{equation*}
 and \eqref{eq:89.9} separates into the two equations
@@ -40,15 +37,13 @@ and \eqref{eq:89.9} separates into the two equations
 \begin{equation*}\archiveformula{\varrho \frac{\partial \mathbf{v}^{(l)}}{\partial t} = - \nabla \delta P + \left(\zeta + \frac{4}{3} \eta\right) \nabla \operatorname{div} \mathbf{v}^{(l)}.}\tag{89.14}\label{eq:89.14}\end{equation*}
 
 The equation for the transverse velocities is independent of the other equations. Accordingly, we also have one equation for the correlation function of its fluctuations:
-\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \langle v_{l}^{(t)} (t, \mathbf{r}) v_{k}^{(t)} (0, 0) \rangle - \nu_{\triangle} \langle v_{l}^{(t)} (t, \mathbf{r}) v_{k}^{(t)} (0, 0) \rangle = 0,}\tag{89.15}\label{eq:89.15}\end{equation*}
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \langle v_{i}^{(t)} (t, \mathbf{r}) v_{k}^{(t)} (0, 0) \rangle - \nu\triangle \langle v_{i}^{(t)} (t, \mathbf{r}) v_{k}^{(t)} (0, 0) \rangle = 0,}\tag{89.15}\label{eq:89.15}\end{equation*}
 where \(\nu = \eta/\varrho\) is the kinematic viscosity. Taking the one-sided Fourier transform, we obtain
-\begin{equation*}\archiveformula{- i \omega (v_{l}^{(t)} (\mathbf{r}) v_{k}^{(t)} (0))_{\omega}^{(+)} - \nu_{\triangle} (v_{l}^{(t)} (\mathbf{r}) v_{k}^{(t)} (0))_{\omega}^{(+)} = \langle v_{i}^{(t)} (\mathbf{r}) v_{k}^{(t)} (0) \rangle ,}\end{equation*}
+\begin{equation*}\archiveformula{- i \omega (v_{i}^{(t)} (\mathbf{r}) v_{k}^{(t)} (0))_{\omega}^{(+)} - \nu\triangle (v_{i}^{(t)} (\mathbf{r}) v_{k}^{(t)} (0))_{\omega}^{(+)} = \langle v_{i}^{(t)} (\mathbf{r}) v_{k}^{(t)} (0) \rangle ,}\end{equation*}
 where the right-hand side is the one-time correlation function; or, with the Fourier components with respect to the coordinates,
-\begin{equation*}\archiveformula{(v_{i}^{(t)} v_{k}^{(t)})_{\omega \mathbf{k}} = (v_{i}^{(t)} v_{k}^{(t)})_{\mathbf{k}} / (\nu k^{2} - i \omega).}\end{equation*}
-
+\begin{equation*}\archiveformula{(v_{i}^{(t)} v_{k}^{(t)})_{\omega \mathbf{k}}^{(+)} = (v_{i}^{(t)} v_{k}^{(t)})_{\mathbf{k}} / (\nu k^{2} - i \omega).}\end{equation*}
 The one-time correlation function of the velocity fluctuations is given by \eqref{eq:88.5}; changing to Fourier components and separating the transverse part, we have
 \begin{equation*}\archiveformula{(v_{i}^{(t)} v_{k}^{(t)})_{\mathbf{k}} = (T / \varrho) (\delta_{i k} - k_{i} k_{k} / k^{2}).}\tag{89.16}\label{eq:89.16}\end{equation*}
-
 Substituting in the preceding formula, we have finally\footnote{It is easy to see that, on integrating \eqref{eq:89.17} with respect to \(\omega/2\pi\), we return to the one-time correlation function, as is to be expected.}
 \begin{equation*}\archiveformula{(v_{i}^{(t)} v_{k}^{(t)})_{\omega \mathbf{k}} = 2 \operatorname{re} (v_{i}^{(t)} v_{k}^{(t)})_{\omega \mathbf{k}}^{(+)} = \frac{2 T}{\varrho} \left(\delta_{i k} - \frac{k_{i} k_{k}}{k^{2}}\right) \frac{\nu k^{2}}{\omega^{2} + \nu^{2} k^{4}}.}\tag{89.17}\label{eq:89.17}\end{equation*}
 
@@ -57,12 +52,12 @@ For the other variables we have a system of coupled equations \eqref{eq:89.10}, 
 \begin{equation*}\archiveformula{\chi k^{2} \ll \omega \sim k u,}\tag{89.18}\label{eq:89.18}\end{equation*}
 we may suppose that only \(\mathbf{v}^{(l)}\) and \(P\) fluctuate at constant entropy. On the other hand, if
 \begin{equation*}\archiveformula{\chi k^{2} \sim \omega \ll k u,}\tag{89.19}\label{eq:89.19}\end{equation*}
-there are isobaric fluctuations of entropy. \(^{†}\)
+there are isobaric fluctuations of entropy.\footnote{The inequality \(\chi k^{2} \ll ku\) is always satisfied in the hydrodynamic region. For example, in gases \(u \sim v_{T}\) and \(\chi \sim v_{T}l\), where \(v_{T}\) is the mean thermal velocity of the particles and l their mean free path. Hence the inequality \(\chi k \ll u\) is equivalent to the necessary condition \(kl \ll 1\).}
 
 Let us first consider the high-frequency range \eqref{eq:89.18} and determine the fluctuations of pressure, for example.
 
 Equation \eqref{eq:89.14}, written for the correlation functions, has the form
-\begin{equation*}\archiveformula{\begin{array}{l} \frac{\partial}{\partial t} \left\langle \mathbf{v}^{(l)} (t, \mathbf{r}) \delta P (0, 0) \right\rangle = - \operatorname{grad} \left\langle \delta P (t, \mathbf{r}) \delta P (0, 0) \right\rangle + \\ \quad + \left(\zeta + \frac{4}{3} \eta\right) \operatorname{grad} \operatorname{div} \left\langle \mathbf{v}^{(l)} (t, \mathbf{r}) \delta P (0, 0) \right\rangle , \end{array}}\end{equation*}
+\begin{equation*}\archiveformula{\begin{array}{l} \varrho \frac{\partial}{\partial t} \left\langle \mathbf{v}^{(l)} (t, \mathbf{r}) \delta P (0, 0) \right\rangle = - \operatorname{grad} \left\langle \delta P (t, \mathbf{r}) \delta P (0, 0) \right\rangle \\ \quad + \left(\zeta + \frac{4}{3} \eta\right) \operatorname{grad} \operatorname{div} \left\langle \mathbf{v}^{(l)} (t, \mathbf{r}) \delta P (0, 0) \right\rangle , \end{array}}\end{equation*}
 and the initial condition for it is the vanishing of the one-time correlation of \(\mathbf{v}^{(l)}\) and \(\delta P\). With a one-sided Fourier transformation with respect to time and a complete transformation with respect to coordinates, we hence have
 \begin{equation*}\archiveformula{- i \omega \varrho (\mathbf{v}^{(l)} \delta P)_{\omega \mathbf{k}}^{(+)} = - i \mathbf{k} (\delta P^{2})_{\omega \mathbf{k}}^{(+)} - (\zeta + \frac{4}{3} \eta) \mathbf{k} (\mathbf{k} \cdot \mathbf{v}^{(l)} \delta P)_{\omega \mathbf{k}}^{(+)}.}\tag{89.20}\label{eq:89.20}\end{equation*}
 
@@ -72,9 +67,7 @@ and \(\partial \delta s / \partial t\) is expressed by means of \eqref{eq:89.10}
 \begin{equation*}\archiveformula{\frac{\partial \delta s}{\partial t} = \frac{\varkappa}{\varrho T} \left(\frac{\partial T}{\partial P}\right)_{s} \triangle \delta P;}\end{equation*}
 the term in \(\triangle\delta s\) on the right is neglected in comparison with \(\partial\delta s/\partial t\), since \(\chi k^{2} \ll \omega\). This leads to the equation
 \begin{equation*}\archiveformula{\frac{1}{u^{2}} \frac{\partial \delta P}{\partial t} - \frac{\varkappa \varrho}{T} \left(\frac{\partial T}{\partial P}\right)_{s}^{2} \triangle \delta P + \varrho \operatorname{div} \mathbf{v}^{(l)} = 0.}\end{equation*}
-
-\archivenote{\(\dagger\) The inequality \(\chi k^{2} \ll ku\) is always satisfied in the hydrodynamic region. For example, in gases \(u \sim v_{T}\) and \(\chi \sim v_{T}l\), where \(v_{T}\) is the mean thermal velocity of the particles and l their mean free path. Hence the inequality \(\chi k \ll u\) is equivalent to the necessary condition \(kl \ll 1\).}
-
+% Note attached at its original reference.
 % Source PDF p. 387
 The corresponding equation for the correlation functions is again obtained by replacing \(\delta P\) and \(\mathbf{v}^{(t)}\) by \(\langle \delta P(t,\mathbf{r})\delta P(0,0)\rangle\) and \(\langle \mathbf{v}^{(t)}(t,\mathbf{r})\delta P(0,0)\rangle\) respectively; the initial condition is \eqref{eq:88.3}. After the Fourier transformations, this equation becomes
 \begin{equation*}\archiveformula{\left[ - \frac{i \omega}{u^{2}} + \frac{k^{2} \varkappa \varrho}{T} \left(\frac{\partial T}{\partial P}\right)_{s}^{2} \right] (\delta P^{2})_{\omega \mathbf{k}}^{(+)} + i \varrho (\mathbf{k} \cdot \mathbf{v}^{(l)} \delta P)_{\omega \mathbf{k}}^{(+)} = \varrho T.}\tag{89.21}\label{eq:89.21}\end{equation*}
@@ -85,7 +78,6 @@ where
 \begin{equation*}\archiveformula{\gamma = \frac{k^{2}}{2 \varrho u} \left[ \zeta + \frac{4}{3} \eta + \frac{\varkappa u^{2} \varrho^{2}}{T} \left(\frac{\partial T}{\partial P}\right)_{s}^{2} \right]}\tag{89.23}\label{eq:89.23}\end{equation*}
 is the coefficient of absorption of sound in the medium (see FM, §77), and \(\gamma_{T}\) is the part of this due to thermal conduction. The final result for frequencies near the values \(\omega = \pm ku\), where the fluctuations are especially great, is
 \begin{equation*}\archiveformula{(\delta P^{2})_{\omega \mathbf{k}} = \varrho T u^{3} \gamma / [ (\omega \mp k u)^{2} + u^{2} \gamma^{2} ].}\tag{89.24}\label{eq:89.24}\end{equation*}
-
 This formula is valid when \(|\omega\mp ku|<u\gamma\).\footnote{It may be recalled (see FM, §77) that the hydrodynamic sound-absorption coefficient is always small in gases (the inequality \(\gamma \ll k\) necessarily follows from the condition \(kl \ll 1\) ), and is small in liquids where there is no significant dispersion of sound.}
 
 In the low-frequency range \eqref{eq:89.19} it is sufficient, as already mentioned, to consider the fluctuations of entropy, neglecting those of pressure. This means that in \eqref{eq:89.10} we can put

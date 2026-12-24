@@ -5,17 +5,13 @@
 
 在数学上研究流动对无穷小扰动的稳定性应当按照以下流程进行。在所讨论的定常解（速度分布，设为 \(\boldsymbol{v}_{0}(\boldsymbol{r})\) ）上叠加一个非定常小扰动 \(\boldsymbol{v}_{1}(\boldsymbol{r}, t)\) ，使复合运动 \(v = v_{0} + v_{1}\) 满足运动方程
 \begin{equation*}\archiveformula{\frac{\partial \boldsymbol{v}}{\partial t} + (\boldsymbol{v} \cdot \nabla) \boldsymbol{v} = - \frac{1}{\rho} \nabla p + \nu \Delta \boldsymbol{v}, \quad \operatorname{div} \boldsymbol{v} = 0.}\tag{26.1}\label{eq:26.1}\end{equation*}
-
 把速度和压强
 \begin{equation*}\archiveformula{\boldsymbol{v} = \boldsymbol{v}_{0} + \boldsymbol{v}_{1}, \quad p = p_{0} + p_{1}}\tag{26.2}\label{eq:26.2}\end{equation*}
-
 代入运动方程, 即可得到用来确定 \(v_{1}\) 的方程, 并且已知的函数 \(v_{0}\) 和 \(p_{0}\) 满足方程
 \begin{equation*}\archiveformula{(\pmb {v}_{0} \cdot \nabla) \pmb {v}_{0} = - \frac{1}{\rho} \nabla p_{0} + \nu \Delta \pmb {v}_{0}, \quad \operatorname{div} \pmb {v}_{0} = 0.}\tag{26.3}\label{eq:26.3}\end{equation*}
-
 % Source PDF p. 122
 忽略小量 \(v_{1}\) 的高阶项, 我们得到
 \begin{equation*}\archiveformula{\frac{\partial \boldsymbol{v}_{1}}{\partial t} + (\boldsymbol{v}_{0} \cdot \nabla) \boldsymbol{v}_{1} + (\boldsymbol{v}_{1} \cdot \nabla) \boldsymbol{v}_{0} = - \frac{1}{\rho} \nabla p_{1} + \nu \Delta \boldsymbol{v}_{1}, \quad \operatorname{div} \boldsymbol{v}_{1} = 0.}\tag{26.4}\label{eq:26.4}\end{equation*}
-
 边界条件为: 在静止壁面上 \(v_{1}\) 为零.
 
 因此, \(\pmb{v}_{1}\) 满足齐次线性微分方程组, 其中的系数只是坐标的函数, 与时间无关. 这些方程的通解可以表示为一些特解之和, 并且 \(\pmb{v}_{1}\) 对时间的依赖关系由形如 \(\mathrm{e}^{-\mathrm{i}\omega t}\) 的因子给出. 扰动频率 \(\omega\) 本身不是任意的, 要在相应边界条件下求解方程 \eqref{eq:26.4} 才能确定. 这些频率一般而言是复数. 如果 \(\omega\) 的虚部是正数, 则 \(\mathrm{e}^{-\mathrm{i}\omega t}\) 将随时间而无限增大. 换言之, 这样的扰动一旦出现, 就会不断增长, 即流动对该扰动是不稳定的. 对于稳定的流动, 所有可能频率 \(\omega\) 的虚部必须都是负数. 这时出现的扰动将随时间按指数规律衰减.
@@ -28,15 +24,12 @@
 \begin{equation*}\archiveformula{\boldsymbol{v}_{1} = A (t) \boldsymbol{f} (x, y, z),}\tag{26.5}\label{eq:26.5}\end{equation*}
 其中 f 是坐标的某个复函数, 而复振幅\footnote{照例要取 \eqref{eq:26.6} 的实部.}
 \begin{equation*}\archiveformula{A (t) = \mathrm{const} \cdot \mathrm{e}^{\gamma_{1} t} \mathrm{e}^{- \mathrm{i} \omega_{1} t}.}\tag{26.6}\label{eq:26.6}\end{equation*}
-
 \archivenote{① 对于给定类型的流动, 由所有可能频率组成的频谱既包括一些离散值 (离散谱), 也包括连续充满某些区间的值 (连续谱). 可以认为, 对于绕有限尺寸物体的流动, \(\gamma_{1} > 0\) 的频率只出现在离散谱中. 其实, 连续谱中的频率所对应的扰动一般而言不会在无穷远处消失, 而与此同时, 基本流在无穷远处显然是稳定的平面均匀流.}
-
 % Source PDF p. 123
 \(A(t)\) 的这个表达式其实仅在定常流动方式被破坏后的短时间内才是成立的: 因子 \(\mathbf{e}^{\gamma_1 t}\) 随时间而迅速增加, 而用来确定 \(\pmb{v}_1\) 并给出 \eqref{eq:26.5} 和 \eqref{eq:25.6} 这类表达式的上述方法仅适用于 \(\pmb{v}_1\) 足够小的情况. 其实, 非定常流的振幅的模 \(|A|\) 当然不会无限增加, 它趋于某个有限的极限值. 当 \(Re\) 接近 \(Re_{\mathrm{cr}}\) 时, 这个有限的极限值仍然很小, 并且可以用以下方法来确定这个值.
 
 我们来确定振幅平方 \(|A|^2\) 对时间的导数. 对于很小的时间, 当 \eqref{eq:26.6} 仍然成立时, 我们有
 \begin{equation*}\archiveformula{\frac{\mathrm{d} | A |^{2}}{\mathrm{d} t} = 2 \gamma_{1} | A |^{2}.}\end{equation*}
-
 这个表达式其实只是对 \(A\) 和 \(A^{*}\) 的幂级数展开式中的第一项. 当模 \(|A|\) 增加 (但仍为小量) 时, 就应当考虑该展开式中后面的项. 接下来的一项为 \(A\) 的三阶项. 不过, 我们所关注的不是上述导数的精确值, 而是它对时间的平均值, 并且用来取平均值的时间间隔远大于周期因子 \(\mathrm{e}^{-\mathrm{i}\omega_1t}\) 的周期 \(2\pi/\omega_1\) (我们知道, 因为 \(\omega_1 \gg \gamma_1\), 所以该周期远小于振幅之模 \(|A|\) 发生显著变化所需的时间 \(1/\gamma_1\) ). 但是三阶项必定包含周期因子, 其平均值为零\footnote{严格地说, 在取平均值时, 三阶项给出的不是零, 而是四阶的量. 我们假设这些量被包含在展开式的四阶项中.}. 四阶项包含正比于 \(A^2 A^{*2} = |A|^4\) 的一项, 它在取平均值时不为零. 于是, 精确到四阶项, 我们有
 \begin{equation*}\archiveformula{\frac{\overline{{\mathrm{d} | A |^{2}}}}{\mathrm{d} t} = 2 \gamma_{1} | A |^{2} - \alpha | A |^{4},}\tag{26.7}\label{eq:26.7}\end{equation*}
 其中 \(\alpha\) 是正或负的常量 (朗道常量).
@@ -50,7 +43,6 @@
 
 量 \(\gamma_{1}\) 依赖于 \(Re\), 函数 \(\gamma_{1}(Re)\) 在 \(Re_{\mathrm{cr}}\) 附近可以展开为 \(Re - Re_{\mathrm{cr}}\) 的幂级数. 但是, 根据临界雷诺数的定义本身, \(\gamma_{1}(Re_{\mathrm{cr}}) = 0\), 所以近似地有
 \begin{equation*}\archiveformula{\gamma_{1} = \text{ const } \cdot (R e - R e_{\text{ cr }}).}\tag{26.9}\label{eq:26.9}\end{equation*}
-
 % Source PDF p. 124
 把这个表达式代入 \eqref{eq:26.8}，我们求出上述扰动振幅对“超临界程度”的以下依赖关系：
 \begin{equation*}\archiveformula{\left| A \right|_{\max} \sim \left(R - R e_{\mathrm{cr}}\right)^{1 / 2}.}\tag{26.10}\label{eq:26.10}\end{equation*}
@@ -58,7 +50,6 @@
 再简单讨论方程 \eqref{eq:26.7} 中 \(\alpha < 0\) 的情形. 为了确定扰动振幅的极限值, 展开式 \eqref{eq:26.7} 中的两项现在已经不够, 所以应当考虑带有负号的高阶项. 设此项为 \(-\beta |A|^6\), 其中 \(\beta > 0\). 于是
 \begin{equation*}\archiveformula{\left| A \right|_{\max}^{2} = \frac{| \alpha |}{2 \beta} \pm \left(\frac{\alpha^{2}}{4 \beta^{2}} + \frac{2 | \alpha |}{\beta} \gamma_{1}\right)^{1 / 2},}\tag{26.11}\label{eq:26.11}\end{equation*}
 其中 \(\gamma_{1}\) 由\eqref{eq:26.9}给出. 这个依赖关系由图13(b)表示(图13(a))对应 \(\alpha > 0\) 的情况, 即公式\eqref{eq:26.10}). 当 \(Re > Re_{\mathrm{cr}}\) 时, 定常流根本不可能存在; 当 \(Re = Re_{\mathrm{cr}}\)
-
 时, 扰动振幅以突跃形式增加到有限值 (当然, 仍假设振幅足够小, 使这里所用的对 \(|A|^2\) 的幂级数展开式仍然成立)\footnote{在力学中, 这样的系统称为刚性自激系统, 以区别于对无穷小扰动不稳定的柔性自激系统.}. 在区间 \(Re_{\mathrm{cr}}' < Re < Re_{\mathrm{cr}}\) 内, 基本流是亚稳定的, 即对无穷小扰动稳定 (实线), 但对有限振幅扰动不稳定 (虚线分支不稳定).
 
 \archiveimage{0.242}{p0124-2236.jpg}
@@ -68,12 +59,10 @@
 现在回到前面的讨论, 考虑当 \(Re > Re_{cr}\) 时因为流动对小扰
 
 图13
-
-动的不稳定性而出现的非定常流. 当 \(Re\) 接近 \(Re_{\mathrm{cr}}\) 时, 这种流动可以表示为定常流 \(\pmb{v}_0(\pmb{r})\) 与周期流 \(\pmb{v}_1(\pmb{r}, t)\) 叠加的形式, 后者的振幅很小但有限, 并且当 \(Re\) 增加时按照规律 \eqref{eq:26.10} 增加. 周期流中的速度分布具有以下形式:
+\noindent 动的不稳定性而出现的非定常流. 当 \(Re\) 接近 \(Re_{\mathrm{cr}}\) 时, 这种流动可以表示为定常流 \(\pmb{v}_0(\pmb{r})\) 与周期流 \(\pmb{v}_1(\pmb{r}, t)\) 叠加的形式, 后者的振幅很小但有限, 并且当 \(Re\) 增加时按照规律 \eqref{eq:26.10} 增加. 周期流中的速度分布具有以下形式:
 \begin{equation*}\archiveformula{\boldsymbol{v}_{1} = \boldsymbol{f} (\boldsymbol{r}) \mathrm{e}^{- \mathrm{i} \left(\omega_{1} t + \beta_{1}\right)},}\tag{26.12}\label{eq:26.12}\end{equation*}
 其中 f 是坐标的复函数, \(\beta_{1}\) 是某个初相. 当差值 \(Re - Re_{cr}\) 很大时, 速度分为 \(v_{0}\) 和 \(v_{1}\) 两部分已经没有意义. 这时, 我们只要考虑某个频率为 \(\omega_{1}\) 的周期流. 如果用相位 \(\varphi_{1} \equiv \omega_{1} t + \beta_{1}\) 代替时间作为自变量, 就可以说, 函数 \(\boldsymbol{v}(\boldsymbol{r}, \varphi_{1})\) 是 \(\varphi_{1}\) 的周期函数, 周期为 \(2\pi\). 不过, 这个函数现在不再是简单的三角函数, 其傅里叶级数展开式
 \begin{equation*}\archiveformula{\boldsymbol{v} = \sum_{p} A_{p} (\boldsymbol{r}) \mathrm{e}^{- \mathrm{i} \varphi_{1} p}}\tag{26.13}\label{eq:26.13}\end{equation*}
-
 % Source PDF p. 125
 (对所有正、负整数 \(p\) 求和) 不仅包括带有基本频率 \(\omega_{1}\) 的项, 而且包括带有频率为 \(\omega_{1}\) 的整数倍的项.
 

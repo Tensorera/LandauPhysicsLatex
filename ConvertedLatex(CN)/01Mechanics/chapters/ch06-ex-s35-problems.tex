@@ -1,11 +1,11 @@
 \archiveproblems{习题}
 
 % Source PDF p. 128
-\noindent \textbf{习题 1} 试将下端点固定的对称重陀螺的运动问题约化为积分问题(\hyperref[fig:48]{图48}).
+\textbf{习题 1} 试将下端点固定的对称重陀螺\termEN{heavy symmetrical top}的运动问题约化为积分问题(\hyperref[fig:48]{图48}).
 
 \phantomsection\label{fig:48}\archiveimage{0.356}{p0128-2122.jpg}\archivecaption{\hyperref[fig:48]{图48}}
 
-\noindent \textbf{解:}取动坐标系和固定坐标系的共同原点位于陀螺的固定点 O, 而 Z 轴沿着竖直方向(\hyperref[fig:48]{图 48}). 重力场中陀螺的拉格朗日函数为
+\textbf{解:}取动坐标系和固定坐标系的共同原点位于陀螺的固定点 O, 而 Z 轴沿着竖直方向(\hyperref[fig:48]{图 48}). 重力场中陀螺的拉格朗日函数为
 \begin{equation*}\archiveformula{\dot{L} = \frac{I_{1} + \mu l^{2}}{2} \left(\dot{\theta}^{2} + \dot{\varphi}^{2} \sin^{2} \theta\right) + \frac{I_{3}}{2} \left(\dot{\psi} + \dot{\varphi} \cos \theta\right)^{2} - \mu g l \cos \theta}\end{equation*}
 % Source PDF p. 129
 其中 \(\mu\) 为陀螺的质量, l 是质心到固定点的距离.
@@ -13,25 +13,22 @@
 \(\psi\) 和 \(\varphi\) 是循环坐标. 所以有两个运动积分:
 \begin{equation*}\archiveformula{p_{\psi} = \frac{\partial L}{\partial \dot{\psi}} = I_{3} (\dot{\psi} + \dot{\varphi} \cos \theta) = \mathrm{const} \equiv M_{3},}\tag{1}\end{equation*}
 \begin{equation*}\archiveformula{p_{\varphi} = \frac{\partial L}{\partial \dot{\varphi}} = \left(I_{1}^{\prime} \sin^{2} \theta + I_{3} \cos^{2} \theta\right) \dot{\varphi} + I_{3} \dot{\psi} \cos \theta = \text{ const } \equiv M_{Z},}\tag{2}\end{equation*}
-其中引入了记号 \(I_1' = I_1 + \mu l^2, p_\psi\) 和 \(p_\varphi\) 是相对 \(O\) 点定义的转动角动量分别在 \(x_3\) 轴和 \(Z\) 轴上的分量. 此外还有能量守恒：
+其中引入了记号 \(I_1' = I_1 + \mu l^2, p_\psi\) 和 \(p_\varphi\) 是相对 \(O\) 点定义的转动角动量\termEN{rotational angular momentum}分别在 \(x_3\) 轴和 \(Z\) 轴上的分量. 此外还有能量守恒：
 \begin{equation*}\archiveformula{E = \frac{I_{1}^{\prime}}{2} \left(\dot{\theta}^{2} + \dot{\varphi}^{2} \sin^{2} \theta\right) + \frac{I_{3}}{2} \left(\dot{\psi} + \dot{\varphi} \cos \theta\right)^{2} + \mu g l \cos \theta .}\tag{3}\end{equation*}
-
 由方程(1)和(2)求得
 \begin{equation*}\archiveformula{\dot{\varphi} = \frac{M_{Z} - M_{3} \cos \theta}{I_{1}^{\prime} \sin^{2} \theta},}\tag{4}\end{equation*}
 \begin{equation*}\archiveformula{\dot{\psi} = \frac{M_{3}}{I_{3}} - \cos \theta \frac{M_{Z} - M_{3} \cos \theta}{I_{1}^{\prime} \sin^{2} \theta}.}\tag{5}\end{equation*}
-
 利用方程(4)和(5)从能量方程(3)中消去 \(\dot{\varphi}\) 和 \(\dot{\psi}\) ，得
 \begin{equation*}\archiveformula{E^{\prime} = \frac{I_{1}^{\prime}}{2} \dot{\theta}^{2} + U_{\mathrm{eff}} (\theta),}\end{equation*}
 其中引入了记号
 \begin{equation*}\archiveformula{E^{\prime} = E - \frac{M_{3}^{2}}{2 I_{3}} - \mu g l, \quad U_{\text{eff}} (\theta) = \frac{(M_{Z} - M_{3} \cos \theta)^{2}}{2 I_{1}^{\prime} \sin^{2} \theta} - \mu g l (1 - \cos \theta).}\tag{6}\end{equation*}
 由此求出 \(\dot{\theta}\) 并分离变量得
 \begin{equation*}\archiveformula{t = \int \frac{\mathrm{d} \theta}{\sqrt{\frac{2}{I_{1}^{\prime}} \left[ E^{\prime} - U_{\text{ eff }} (\theta) \right]}},}\tag{7}\end{equation*}
-
 该积分是椭圆积分. 然后, 利用方程(4)和(5)所得的积分将角 \(\varphi\) 和 \(\psi\) 写成 \(\theta\) 的函数形式.
 
 在运动过程中, 角 \(\theta\) 的变化范围由条件 \(E' \geqslant U_{\mathrm{eff}}(\theta)\) 确定. 当 \(\theta\) 趋于 0 或 \(\pi\) 时, 函数 \(U_{\mathrm{eff}}(\theta)\) (如果 \(M_3 \neq M_Z\) ) 趋于 \(+\infty\), 而当处于 \(0, \pi\) 之间时函数有一个极小值. 所以方程 \(E' = U_{\mathrm{eff}}(\theta)\) 有两个根, 它们确定陀螺轴偏离竖直方向的两个极限值 \(\theta_1\) 和 \(\theta_2\).
 
-当角 \(\theta\) 从 \(\theta_{1}\) 变化到 \(\theta_{2},\dot{\varphi}\) 的符号是否改变取决于 \(M_2 - M_3\cos \theta\) 的符号在 \(\theta\) 角的变化范围内是否改变.如果它不改变符号，陀螺轴绕竖直方向单调进动，同时上下振动(称为章动)(见图49a，曲线是陀螺轴在以固定点为球心的球面上所画的轨迹).如果 \(\dot{\varphi}\) 改变符号下，在两个极限圆上进动方向相反，因此陀螺轴绕竖直方向移动时画出环路(图 49b). 最后, 如果 \(\theta_{1}\) 和 \(\theta_{2}\) 之中有一个与 \(M_{Z} - M_{3}\cos \theta\) 的零点重合, 则在相应的极限圆上 \(\dot{\varphi}\) 和 \(\dot{\theta}\) 同时等于零, 陀螺轴画出图 49c 类型的轨迹.
+当角 \(\theta\) 从 \(\theta_{1}\) 变化到 \(\theta_{2},\dot{\varphi}\) 的符号是否改变取决于 \(M_2 - M_3\cos \theta\) 的符号在 \(\theta\) 角的变化范围内是否改变.如果它不改变符号，陀螺轴绕竖直方向单调进动，同时上下振动(称为章动\termEN{nutation})(见图49a，曲线是陀螺轴在以固定点为球心的球面上所画的轨迹).如果 \(\dot{\varphi}\) 改变符号下，在两个极限圆上进动方向相反，因此陀螺轴绕竖直方向移动时画出环路(图 49b). 最后, 如果 \(\theta_{1}\) 和 \(\theta_{2}\) 之中有一个与 \(M_{Z} - M_{3}\cos \theta\) 的零点重合, 则在相应的极限圆上 \(\dot{\varphi}\) 和 \(\dot{\theta}\) 同时等于零, 陀螺轴画出图 49c 类型的轨迹.
 
 % Source PDF p. 130
 \archiveimage{0.190}{p0130-2147.jpg}
@@ -40,30 +37,27 @@
 
 \archiveimage{0.190}{p0130-2149.jpg}
 
-\noindent \textbf{习题2} 试求陀螺轴绕竖直方向转动稳定的条件.
+\textbf{习题2} 试求陀螺轴绕竖直方向转动稳定的条件.
 
-\noindent \textbf{解:} 当 \(\theta=0\) 时 Z 和 \(x_{3}\) 轴重合, 因此 \(M_{3}=M_{Z}, E'=0\). 如果 \(\theta=0\) 相应于 \(U_{\mathrm{eff}}(\theta)\) 的极小值, 则陀螺绕该轴的转动是稳定的. 当 \(\theta\) 很小时有
+\textbf{解:} 当 \(\theta=0\) 时 Z 和 \(x_{3}\) 轴重合, 因此 \(M_{3}=M_{Z}, E'=0\). 如果 \(\theta=0\) 相应于 \(U_{\mathrm{eff}}(\theta)\) 的极小值, 则陀螺绕该轴的转动是稳定的. 当 \(\theta\) 很小时有
 \begin{equation*}\archiveformula{U_{\text{ eff }} \approx \left(\frac{M_{3}^{2}}{8 I_{1}^{\prime}} - \frac{\mu g l}{2}\right) \theta^{2},}\end{equation*}
 由此可得稳定条件为 \(M_3^2 > 4I_1'\mu gl\) 或者
 \begin{equation*}\archiveformula{\Omega_{3}^{2} > \frac{4 I_{1}^{\prime} \mu g l}{I_{3}^{2}}.}\end{equation*}
 
-\noindent \textbf{习题 3} 试求自转动能远大于重力势能情况下陀螺的运动(称为快陀螺).
+\textbf{习题 3} 试求自转动能远大于重力势能情况下陀螺的运动(称为快陀螺).
 
-\noindent \textbf{解:} 在一阶近似下, 即忽略重力场时, 陀螺轴绕着角动量 M 的方向自由进动. 这种情况对应于陀螺的章动), 根据\eqref{eq:33.5}, 进行角速度为
+\textbf{解:} 在一阶近似下, 即忽略重力场时, 陀螺轴绕着角动量 M 的方向自由进动\termEN{free precession}. 这种情况对应于陀螺的章动), 根据\eqref{eq:33.5}, 进行角速度为
 \begin{equation*}\archiveformula{\Omega_{\mathrm{nut}} = \frac{M}{I_{1}^{\prime}}.}\tag{1}\end{equation*}
 
-在下一级近似中会出现 M 绕竖直方向的慢速进动(\hyperref[fig:50]{图 50}).为了求这种进动的角速度,我们将精确的运动方程\eqref{eq:34.3}
+在下一级近似中会出现 M 绕竖直方向的慢速进动\termEN{slow precession}(\hyperref[fig:50]{图 50}).为了求这种进动的角速度,我们将精确的运动方程\eqref{eq:34.3}
 \begin{equation*}\archiveformula{\frac{\mathrm{d} \boldsymbol{M}}{\mathrm{d} t} = \boldsymbol{K}}\end{equation*}
-
-按章动周期平均. 作用在陀螺上的重力矩等于 \(K = \mu l n_{3} \times g\), 其中 \(n_{3}\) 是沿陀螺轴方向的单位矢量. 很显然, 由对称性, \(K\) 按“章动锥”平均的结果是将矢量 \(n_{3}\) 替换为其在 \(M\) 方向的投影 \(\cos \alpha M / M\) ( \(\alpha\) 是 \(M\) 与陀螺轴之间的夹角). 于是得方程
+按章动周期平均. 作用在陀螺上的重力矩\termEN{moment of the force of gravity}等于 \(K = \mu l n_{3} \times g\), 其中 \(n_{3}\) 是沿陀螺轴方向的单位矢量. 很显然, 由对称性, \(K\) 按“章动锥”\termEN{nutation cone}平均的结果是将矢量 \(n_{3}\) 替换为其在 \(M\) 方向的投影 \(\cos \alpha M / M\) ( \(\alpha\) 是 \(M\) 与陀螺轴之间的夹角). 于是得方程
 \begin{equation*}\archiveformula{\frac{\overline{{\mathrm{d} \boldsymbol{M}}}}{\mathrm{d} t} = - \cos \alpha \frac{\mu l}{M} \boldsymbol{g} \times \boldsymbol{M}.}\end{equation*}
 
 % Source PDF p. 131
 \phantomsection\label{fig:50}\archiveimage{0.315}{p0131-2165.jpg}\archivecaption{\hyperref[fig:50]{图50}}
-
-这表明,矢量 M 以比 \(\Omega_{nut}\) 小得多的平均角速度
+\noindent 这表明,矢量 M 以比 \(\Omega_{nut}\) 小得多的平均角速度
 \begin{equation*}\archiveformula{\overline{{\Omega}}_{\mathrm{pr}} = - \frac{\mu l \cos \alpha}{M} g}\tag{2}\end{equation*}
-
 绕 g 的方向(即竖直方向)进动.
 
 在我们所进行的近似中, 公式(1)和(2)中的量 M 和 \(\cos\alpha\) 都是常数, 尽管严格地说, 它们不是精确的运动积分. 在相同的准确度下, 它们与严格的守恒量 E 和 \(M_{3}\) 之间的关系为

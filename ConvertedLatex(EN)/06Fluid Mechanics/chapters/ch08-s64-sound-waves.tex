@@ -3,42 +3,36 @@
 % Source PDF p. 263
 We proceed now to the study of the flow of compressible fluids, and begin by investigating small oscillations; an oscillatory motion with small amplitude in a compressible fluid is called a sound wave. At each point in the fluid, a sound wave causes alternate compression and rarefaction.
 
-Since the oscillations are small, the velocity v is small also, so that the term \((\mathbf{v} \cdot \mathbf{grad})\mathbf{v}\) in Euler's equation may be neglected. For the same reason, the relative changes in the fluid density and pressure are small. We can write the variables p and \(\rho\) in the form
+Since the oscillations are small, the velocity v is small also, so that the term \((\mathbf{v} \cdot \operatorname{grad})\mathbf{v}\) in Euler's equation may be neglected. For the same reason, the relative changes in the fluid density and pressure are small. We can write the variables p and \(\rho\) in the form
 \begin{equation*}\archiveformula{p = p_{0} + p^{\prime}, \quad \rho = \rho_{0} + \rho^{\prime},}\tag{64.1}\label{eq:64.1}\end{equation*}
-where \(\rho_{0}\) and \(p_{0}\) are the constant equilibrium density and pressure, and \(\rho^{\prime}\) and \(p^{\prime}\) are their variations in the sound wave ( \(\rho^{\prime} \ll \rho_{0},\allowbreak p^{\prime} \ll p_{0}\) ). The equation of continuity \(\partial\rho/\partial t + \text{div}(\rho\nu) = 0\), on substituting \eqref{eq:64.1} and neglecting small quantities of the second order ( \(\rho^{\prime}, p^{\prime}\) and v being of the first order), becomes
+where \(\rho_{0}\) and \(p_{0}\) are the constant equilibrium density and pressure, and \(\rho^{\prime}\) and \(p^{\prime}\) are their variations in the sound wave ( \(\rho^{\prime} \ll \rho_{0},\allowbreak p^{\prime} \ll p_{0}\) ). The equation of continuity \(\partial\rho/\partial t + \operatorname{div}(\rho\mathbf v) = 0\), on substituting \eqref{eq:64.1} and neglecting small quantities of the second order ( \(\rho^{\prime}, p^{\prime}\) and v being of the first order), becomes
 \begin{equation*}\archiveformula{\partial \rho^{\prime} / \partial t + \rho_{0} \operatorname{div} \mathbf{v} = 0.}\tag{64.2}\label{eq:64.2}\end{equation*}
-
 Euler's equation
-\begin{equation*}\archiveformula{\partial \mathbf{v} / \partial t + (\mathbf{v} \cdot \mathbf{g r a d}) \mathbf{v} = - (1 / \rho) \mathbf{g r a d} p}\end{equation*}
+\begin{equation*}\archiveformula{\partial \mathbf{v} / \partial t + (\mathbf{v} \cdot \operatorname{grad}) \mathbf{v} = - (1 / \rho) \operatorname{grad} p}\end{equation*}
 reduces, in the same approximation, to
-\begin{equation*}\archiveformula{\partial \mathbf{v} / \partial t + (1 / \rho_{0}) \mathbf{g r a d} p^{\prime} = 0.}\tag{64.3}\label{eq:64.3}\end{equation*}
+\begin{equation*}\archiveformula{\partial \mathbf{v} / \partial t + (1 / \rho_{0}) \operatorname{grad} p^{\prime} = 0.}\tag{64.3}\label{eq:64.3}\end{equation*}
 
 The condition that the linearized equations of motion \eqref{eq:64.2} and \eqref{eq:64.3} should be applicable to the propagation of sound waves is that the velocity of the fluid particles in the wave should be small compared with the velocity of sound: \(v \ll c\). This condition can be obtained, for example, from the requirement that \(\rho' \ll \rho_{0}\) (see formula \eqref{eq:64.12} below).
 
 Equations \eqref{eq:64.2} and \eqref{eq:64.3} contain the unknown functions v, \(p'\) and \(\rho'\). To eliminate one of these, we notice that a sound wave in an ideal fluid is, like any other motion in an ideal fluid, adiabatic. Hence the small change \(p'\) in the pressure is related to the small change \(\rho'\) in the density by
-\begin{equation*}\archiveformula{p^{\prime} = (\partial p / \partial \rho_{0})_{s} \rho^{\prime}.}\tag{64.4}\label{eq:64.4}\end{equation*}
-
+\begin{equation*}\archiveformula{p^{\prime} = (\partial p/\partial\rho)_{s,0} \rho^{\prime}.}\tag{64.4}\label{eq:64.4}\end{equation*}
 Substituting for \(\rho'\) according to this equation in \eqref{eq:64.2}, we find
-\begin{equation*}\archiveformula{\partial p^{\prime} / \partial t + \rho_{0} (\partial p / \partial \rho_{0})_{s} \mathrm{div} \mathbf{v} = 0.}\tag{64.5}\label{eq:64.5}\end{equation*}
-
+\begin{equation*}\archiveformula{\partial p^{\prime} / \partial t + \rho_{0} (\partial p/\partial\rho)_{s,0} \mathrm{div} \mathbf{v} = 0.}\tag{64.5}\label{eq:64.5}\end{equation*}
 The two equations \eqref{eq:64.3} and \eqref{eq:64.5}, with the unknowns \(\mathbf{v}\) and \(p'\), give a complete description of the sound wave.
 
 % Source PDF p. 264
-In order to express all the unknowns in terms of one of them, it is convenient to introduce the velocity potential by putting \(v = grad \phi\). We have from equation \eqref{eq:64.3}
+In order to express all the unknowns in terms of one of them, it is convenient to introduce the velocity potential of the irrotational sound component, \(\mathbf v=\operatorname{grad}\phi\). We have from equation \eqref{eq:64.3}
 \begin{equation*}\archiveformula{p^{\prime} = - \rho \partial \phi / \partial t,}\tag{64.6}\label{eq:64.6}\end{equation*}
 which relates \(p'\) and \(\phi\) (here, and henceforward, we omit for brevity the suffix in \(p_0\) and \(\rho_0\) ). We then obtain from \eqref{eq:64.5} the equation
 \begin{equation*}\archiveformula{\partial^{2} \phi / \partial t^{2} - c^{2} \triangle \phi = 0,}\tag{64.7}\label{eq:64.7}\end{equation*}
 which the potential \(\phi\) must satisfy; here we have introduced the notation
 \begin{equation*}\archiveformula{c = \sqrt{(\partial p / \partial \rho)_{s}}.}\tag{64.8}\label{eq:64.8}\end{equation*}
-
 An equation having the form \eqref{eq:64.7} is called a wave equation. Applying the gradient operator to \eqref{eq:64.7}, we find that each of the three components of the velocity v satisfies an equation having the same form, and on differentiating \eqref{eq:64.7} with respect to time we see that the pressure \(p'\) (and therefore \(\rho'\) ) also satisfies the wave equation.
 
 Let us consider a sound wave in which all quantities depend on only one coordinate (x, say). That is, the flow is completely homogeneous in the yz-plane. Such a wave is called a plane wave. The wave equation \eqref{eq:64.7} becomes
 \begin{equation*}\archiveformula{\partial^{2} \phi / \partial x^{2} - (1 / c^{2}) \partial^{2} \phi / \partial t^{2} = 0.}\tag{64.9}\label{eq:64.9}\end{equation*}
-
 To solve this equation, we replace x and t by the new variables \(\xi = x - ct\), \(\eta = x + ct\). It is easy to see that in these variables \eqref{eq:64.9} becomes \(\partial^{2}\phi/\partial\eta\partial\xi = 0\). Integrating this equation with respect to \(\xi\), we find \(\partial\phi/\partial\eta = F(\eta)\), where \(F(\eta)\) is an arbitrary function of \(\eta\). Integrating again, we obtain \(\phi = f_{1}(\xi) + f_{2}(\eta)\), where \(f_{1}\) and \(f_{2}\) are arbitrary functions of their arguments. Thus
 \begin{equation*}\archiveformula{\phi = f_{1} (x - c t) + f_{2} (x + c t).}\tag{64.10}\label{eq:64.10}\end{equation*}
-
 The distribution of the other quantities \((p', \rho', \mathbf{v})\) in a plane wave is given by functions having the same form.
 
 To be definite, we shall discuss the density, \(\rho' = f_{1}(x - ct) + f_{2}(x + ct)\). For example, let \(f_{2} = 0\), so that \(\rho' = f_{1}(x - ct)\). The meaning of this solution is evident: in any plane x = constant the density varies with time, and at any given time it is different for different x, but it is the same for coordinates x and times t such that x - ct = constant, or x = constant + ct. This means that, if at some instant t = 0 and at some point the fluid density has a certain value, then after a time t the same value of the density is found at a distance ct along the x-axis from the original point. The same is true of all the other quantities in the wave. Thus the pattern of motion is propagated through the medium in the x-direction with a velocity c; c is called the velocity of sound.
@@ -48,38 +42,35 @@ Thus \(f_{1}(x - ct)\) represents what is called a travelling plane wave propaga
 Of the three components of the velocity \(v = grad \phi\) in a plane wave, only \(v_{x} = \partial \phi / \partial x\) is not zero. Thus the fluid velocity in a sound wave is in the direction of propagation. For this reason sound waves in a fluid are said to be longitudinal.
 
 In a travelling plane wave, the velocity \(v_{x} = v\) is related to the pressure \(p'\) and the density \(\rho'\) in a simple manner. Putting \(\phi = f(x - ct)\), we find \(v = \partial\phi/\partial x = f'(x - ct)\) and \(p' = -\rho\partial\phi/\partial t = \rho c f'(x - ct)\). Comparing the two expressions, we find
-\begin{equation*}\archiveformula{v = p^{\prime} / \rho c.}\tag{64.11}\label{eq:64.11}\end{equation*}
-
+\begin{equation*}\archiveformula{v=p^\prime/(\rho c).}\tag{64.11}\label{eq:64.11}\end{equation*}
 % Source PDF p. 265
 Substituting here from \eqref{eq:64.4} \(p' = c^2 \rho'\), we find the relation between the velocity and the density variation:
 \begin{equation*}\archiveformula{v = c \rho^{\prime} / \rho .}\tag{64.12}\label{eq:64.12}\end{equation*}
 
 We may mention also the relation between the velocity and the temperature oscillations in a sound wave. We have \(T' = (\partial T/\partial p)_{s}p'\) and, using the well-known thermodynamic formula \((\partial T/\partial p)_{s} = (T/c_{p})(\partial V/\partial T)_{p}\) and formula \eqref{eq:64.11}, we obtain
-\begin{equation*}\archiveformula{T^{\prime} = c \beta T v / c_{p},}\tag{64.13}\label{eq:64.13}\end{equation*}
+\begin{equation*}\archiveformula{T^{\prime} = c\beta T v/c_p,}\tag{64.13}\label{eq:64.13}\end{equation*}
 where \(\beta = (1 / V)(\partial V / \partial T)_p\) is the coefficient of thermal expansion.
 
 Formula \eqref{eq:64.8} gives the velocity of sound in terms of the adiabatic compressibility of the fluid. This is related to the isothermal compressibility by the thermodynamic formula
 \begin{equation*}\archiveformula{(\partial p / \partial \rho)_{s} = (c_{p} / c_{v}) (\partial p / \partial \rho)_{T}}\tag{64.14}\label{eq:64.14}\end{equation*}
-
-Let us calculate the velocity of sound in a perfect gas. The equation of state is \(pV = p/\rho = RT/\mu\), where R is the gas constant and \(\mu\) the molecular weight. We obtain for the velocity of sound the expression
+Let us calculate the velocity of sound in a perfect gas. The equation of state is \(pV = p/\rho = RT/\mu\), where \(R\) is the molar gas constant and \(\mu\) the molar mass. We obtain for the velocity of sound the expression
 \begin{equation*}\archiveformula{c = \sqrt{(\gamma R T / \mu)},}\tag{64.15}\label{eq:64.15}\end{equation*}
 where \(\gamma\) denotes the ratio \(c_{p}/c_{v}\). Since \(\gamma\) usually depends only slightly on the temperature, the velocity of sound in the gas may be supposed proportional to the square root of the temperature.\footnote{It is useful to note that the velocity of sound in a gas has the same order of magnitude as the mean thermal velocity of the molecules.} For a given temperature it does not depend on the pressure.\footnote{The expression \(c^{2} = p/\rho\) for the velocity of sound in a gas was first derived by Newton (1687). The need for the factor \(\gamma\) was shown by Laplace.}
 
 What are called monochromatic waves are a very important case. Here all quantities are just periodic (harmonic) functions of the time. It is usually convenient to write such functions as the real part of a complex quantity (see the beginning of \hyperref[sec:24]{\S~24}). For example, we put for the velocity potential
-\begin{equation*}\archiveformula{\phi = \operatorname{re} \left[ \phi_{0} (x, y, z) e^{- i \omega t} \right],}\tag{64.16}\label{eq:64.16}\end{equation*}
+\begin{equation*}\archiveformula{\phi = \Re \left[ \phi_{0} (x, y, z) e^{- i \omega t} \right],}\tag{64.16}\label{eq:64.16}\end{equation*}
 where \(\omega\) is the frequency of the wave. The function \(\phi_{0}\) satisfies the equation
 \begin{equation*}\archiveformula{\triangle \phi_{0} + (\omega^{2} / c^{2}) \phi_{0} = 0,}\tag{64.17}\label{eq:64.17}\end{equation*}
 which is obtained by substituting \eqref{eq:64.16} in \eqref{eq:64.7}.
 
 Let us consider a monochromatic travelling plane wave, propagated in the positive direction of the x-axis. In such a wave, all quantities are functions of x - ct only, and so the potential is of the form
-\begin{equation*}\archiveformula{\phi = \operatorname{re} \left\{A \exp [ - i \omega (t - x / c) ] \right\},}\tag{64.18}\label{eq:64.18}\end{equation*}
+\begin{equation*}\archiveformula{\phi = \Re \left\{A \exp [ - i \omega (t - x / c) ] \right\},}\tag{64.18}\label{eq:64.18}\end{equation*}
 where A is a constant called the complex amplitude. Writing this as \(A = ae^{i\alpha}\) with real constants a and \(\alpha\), we have
 \begin{equation*}\archiveformula{\phi = a \cos (\omega x / c - \omega t + \alpha).}\tag{64.19}\label{eq:64.19}\end{equation*}
-
 The constant a is called the amplitude of the wave, and the argument of the cosine is called the phase. We denote by n a unit vector in the direction of propagation. The vector
 \begin{equation*}\archiveformula{\mathbf{k} = (\omega / c) \mathbf{n} = (2 \pi / \lambda) \mathbf{n}}\tag{64.20}\label{eq:64.20}\end{equation*}
 % Source PDF p. 266
 is called the wave vector, and its magnitude \(k\) the wave number. In terms of this vector \eqref{eq:64.18} can be written
-\begin{equation*}\archiveformula{\phi = \operatorname{re} \left\{A \exp [ i (\mathbf{k} \cdot \mathbf{r} - \omega t) ] \right\}.}\tag{64.21}\label{eq:64.21}\end{equation*}
+\begin{equation*}\archiveformula{\phi = \Re \left\{A \exp [ i (\mathbf{k} \cdot \mathbf{r} - \omega t) ] \right\}.}\tag{64.21}\label{eq:64.21}\end{equation*}
 
 Monochromatic waves are very important, because any wave whatsoever can be represented as a sum of superposed monochromatic plane waves with various wave vectors and frequencies. This decomposition of a wave into monochromatic waves is simply an expansion as a Fourier series or integral (called also spectral resolution). The terms of this expansion are called the monochromatic components or Fourier components of the wave.

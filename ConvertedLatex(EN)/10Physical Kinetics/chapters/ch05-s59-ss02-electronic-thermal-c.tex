@@ -3,10 +3,9 @@
 % Source PDF p. 258
 The heat flux in the plasma consists of electronic and ionic parts; let us first consider the former. It is calculated as
 \begin{equation*}\archiveformula{\mathbf{q}_{e} = \frac{1}{2} m \int v^{2} \mathbf{v}   \delta f_{e}   d^{3} p.}\tag{59.19}\label{eq:59.19}\end{equation*}
-
 % Source PDF p. 259
 In the first approximation with respect to \(1/\omega_{Be}\), substitution of \eqref{eq:59.5} gives
-\begin{equation*}\archiveformula{\begin{array}{r l} \mathbf{q}_{\epsilon}^{(1)} & = - (m / 2 \omega_{\mathrm{Be}}) (\mathbf{b} \times \nabla_{\perp}. \langle \mathbf{v} \rangle \mathbf{v} v^{2}) N_{\epsilon} \\ & = - (m / 6 \omega_{\mathrm{Be}}) \mathbf{b} \times \nabla_{\perp} N_{\epsilon} \langle v^{4} \rangle , \end{array}}\end{equation*}
+\begin{equation*}\archiveformula{\begin{array}{r l} \mathbf{q}_{e}^{(1)} & = - (m / 2 \omega_{\mathrm{Be}})(\mathbf b\times\nabla_\perp)\cdot(N_e\langle\mathbf v\mathbf v v^2\rangle) \\ & = - (m / 6 \omega_{\mathrm{Be}}) \mathbf{b} \times \nabla_{\perp} N_{e} \langle v^{4} \rangle , \end{array}}\end{equation*}
 whence
 \begin{equation*}\archiveformula{\begin{array}{r l} \mathbf{q}_{e}^{(1)} & = - (5 c / 2 e B) \mathbf{b} \times \nabla_{\perp} P_{e} T \\ & = - (w_{e} / e) \mathbf{j}^{(1)} - (5 c P_{e} / 2 e B) \mathbf{b} \times \nabla_{\perp} T, \end{array}}\tag{59.20}\label{eq:59.20}\end{equation*}
 where \(w_{e}=5T/2\) is the electronic heat function per electron. Comparison with the definition of the coefficient L in \eqref{eq:58.14} shows that
@@ -15,12 +14,12 @@ where \(w_{e}=5T/2\) is the electronic heat function per electron. Comparison wi
 In the next approximation, the integral \eqref{eq:59.19} is to be calculated with the distribution function \eqref{eq:59.11}. However, both \(ei\) and \(ee\) collisions contribute to the heat flux. For the former, we again use \eqref{eq:59.11} and \eqref{eq:59.12}, obtaining
 \begin{equation*}\archiveformula{\mathbf{q}_{e}^{(e i)} = - (m N_{e} / 6 \omega_{B e}^{2}) \nabla_{\perp} \langle v^{4} \nu_{e i} (v) \rangle ,}\end{equation*}
 whence
-\begin{equation*}\archiveformula{\mathbf{q}_{e}^{(e)} = - \frac{4 \sqrt{(2 \pi)}}{3} \frac{z e^{4} N_{e} L_{e}}{m^{3 / 2} \omega_{B e}^{2}} \nabla_{\perp} (P_{e} / \sqrt{T}).}\tag{59.22}\label{eq:59.22}\end{equation*}
+\begin{equation*}\archiveformula{\mathbf{q}_{e}^{(ei)} = - \frac{4 \sqrt{(2 \pi)}}{3} \frac{z e^{4} N_{e} L_{e}}{m^{3 / 2} \omega_{B e}^{2}} \nabla_{\perp} (P_{e} / \sqrt{T}).}\tag{59.22}\label{eq:59.22}\end{equation*}
 
 To find from this the corresponding part of the thermal conductivity \(\kappa_{1}\), however, we must also use the condition \(\mathbf{j} = \mathbf{j}^{0} + \mathbf{j}^{\Omega} = 0\), since by \eqref{eq:58.14} \(\kappa_{1}\) is defined in terms of the heat flux in the absence of a current. With \eqref{eq:59.7} and \eqref{eq:59.13}, we find that this condition leads to the following relation between the pressure and temperature gradients:
-\begin{equation*}\archiveformula{(c / B) \mathbf{b} \times \nabla_{\perp} P_{e} = \frac{e N_{e} \nu_{e i}}{\sqrt{(2 \pi) m \omega_{B e}^{2}}} \nabla_{\perp} T;}\end{equation*}
+\begin{equation*}\archiveformula{(c / B) \mathbf{b} \times \nabla_{\perp} P_{e} = \frac{e N_{e} \nu_{e i}}{\sqrt{2 \pi}\,m \omega_{B e}^{2}} \nabla_{\perp} T;}\end{equation*}
 in the calculations, we everywhere neglect terms above the second order in \(1/\omega_{\mathrm{Be}}\). Using this relation to calculate the sum \(\mathbf{q}_{e}^{(1)} + \mathbf{q}_{e}^{(n)}\), we find
-\begin{equation*}\archiveformula{\kappa_{\perp e}^{(e i)} = \frac{13}{6 \sqrt{(2 \pi)}} \frac{N_{e} T \nu_{e}}{m \omega_{B e}^{2}}.}\tag{59.23}\label{eq:59.23}\end{equation*}
+\begin{equation*}\archiveformula{\kappa_{\perp e}^{(e i)} = \frac{13}{6 \sqrt{(2 \pi)}} \frac{N_{e} T \nu_{ei}}{m \omega_{B e}^{2}}.}\tag{59.23}\label{eq:59.23}\end{equation*}
 
 This formula has a simple physical significance. In order of magnitude, the thermal conductivity must be \(\kappa_{1} \sim C_{D_{3}}\), where \(C_{r} - N_{r}\) is the specific heat of the electrons per unit volume, and \(D_{3}\) the electron diffusion coefficient across the magnetic field. The latter in turn is estimated as \(\langle (\Delta x)^{2} \rangle/\delta t\), where \(\langle (\Delta x)^{2} \rangle\) is the mean square displacement in the time \(\delta t\). In a magnetic field, the transverse displacement is due only to collisions, and the electron moves a distance \(\sim r_{Bt}\). Hence \(D_{3} \sim v_{Bt}^{2}/\delta t\), which leads to \eqref{eq:59.23}.
 
@@ -30,25 +29,23 @@ Let us now deal with the contribution from ee collisions. The calculations here 
 In \eqref{eq:59.11}, \(I\) is now to be understood as the linearized Landau collision integral:
 \begin{equation*}\archiveformula{I_{e e} (\delta f_{e}) = - \operatorname{div}_{\mathbf{p}} s^{(e e)},}\end{equation*}
 where
-\begin{equation*}\archiveformula{s_{\alpha}^{(e r)} = 2 \pi e^{4} L_{e} \int \frac{w^{2} \delta_{\alpha \beta} - w_{\alpha} w_{\beta}}{w^{3}} \left\{f_{0 e} \frac{\partial \delta f_{e}^{\prime}}{\partial p_{\beta}^{\prime}} + \delta f_{e} \frac{\partial f_{0 e}^{\prime}}{\partial p_{\beta}^{\prime}} - f_{0 e}^{\prime} \frac{\partial \delta f_{e}}{\partial p_{\beta}} - \delta f_{e}^{\prime} \frac{\partial f_{0 e}}{\partial p_{\beta}} \right\} d^{3} p^{\prime}}\tag{59.24}\label{eq:59.24}\end{equation*}
+\begin{equation*}\archiveformula{s_{\alpha}^{(e e)} = 2 \pi e^{4} L_{e} \int \frac{w^{2} \delta_{\alpha \beta} - w_{\alpha} w_{\beta}}{w^{3}} \left\{f_{0 e} \frac{\partial \delta f_{e}^{\prime}}{\partial p_{\beta}^{\prime}} + \delta f_{e} \frac{\partial f_{0 e}^{\prime}}{\partial p_{\beta}^{\prime}} - f_{0 e}^{\prime} \frac{\partial \delta f_{e}}{\partial p_{\beta}} - \delta f_{e}^{\prime} \frac{\partial f_{0 e}}{\partial p_{\beta}} \right\} d^{3} p^{\prime}}\tag{59.24}\label{eq:59.24}\end{equation*}
 and \(w = v - v'\). The integral \eqref{eq:59.19} with this distribution function becomes, on integrating by parts,
 \begin{equation*}\archiveformula{\mathbf{q}_{e}^{(e e)} = (1 / 2 \omega_{B e}^{2}) \int \left\{v^{2} \mathbf{s}^{(e e)} + 2 \mathbf{v} (\mathbf{v} \cdot \mathbf{s}^{(e e)}) \right\} d^{3} p.}\tag{59.25}\label{eq:59.25}\end{equation*}
-
 The coefficient here is written so that \(\delta f_{e}\) in \eqref{eq:59.24} is to be taken as \((\mathbf{v}.\nabla_{\perp})f_{0e}\). The differentiation \(\nabla_{\perp}\) need only be applied to the temperature \(T\) in the exponent of the Maxwellian function \(f_{0e}\):
 \begin{equation*}\archiveformula{(\mathbf{v} \cdot \nabla_{\perp}) f_{0 e} \rightarrow f_{0 e} (m v^{2} / 2 T^{2}) \mathbf{v} \cdot \nabla_{\perp} T;}\end{equation*}
-the terms arising from differentiation of the coefficient of the exponential cancel.† After a simple though fairly lengthy calculation, the integral \eqref{eq:59.25} is brought to the form \(-\kappa_{1e}^{(er)}\nabla_{A}T\), where‡
-\begin{equation*}\archiveformula{\kappa_{1 e}^{(e)} = \frac{\pi L_{e} e^{4}}{3 T^{2} \omega_{B c}^{2}} \int \left\{w V^{2} + \frac{(w . V)^{2}}{w} + \dots \right\} f_{0 r} (p) f_{0 r} (p^{\prime}) d^{3} p d^{3} p^{\prime},}\end{equation*}
+the terms arising from differentiation of the coefficient of the exponential cancel.\footnote{This is evident from the general property noted in \hyperref[sec:6]{\S~6}: the collision integral for like particles is zero for functions of the form \(\mathbf v f_{0e}\).}
 
+After a simple though fairly lengthy calculation, the integral \eqref{eq:59.25} is brought to the form \(-\kappa_{\perp e}^{(ee)}\nabla_\perp T\), where\footnote{The pressure gradient does not appear here, and so there is no need to eliminate it by means of the condition j = 0.}
+\begin{equation*}\archiveformula{\kappa_{\perp e}^{(ee)} = \frac{\pi L_{e} e^{4}}{3 T^{2} \omega_{B e}^{2}} \int \left\{w V^{2} + \frac{(\mathbf w\cdot\mathbf V)^{2}}{w} + \dots \right\} f_{0 e} (p) f_{0 e} (p^{\prime}) d^{3} p d^{3} p^{\prime},}\end{equation*}
 \(w = v - v', V = \frac{1}{2}(v + v'),\) and the dots in the braces stand for terms containing odd powers of w, V, which vanish on integration. Noting that
 \begin{equation*}\archiveformula{f_{0 e} (p) f_{0 e} \left(p^{\prime}\right) \propto \exp \left(- m V^{2} / T - m w^{2} / 4 T\right),}\end{equation*}
 and carrying out the integration over \(d^{3}p\) \(d^{3}p'\), we have finally
-\begin{equation*}\archiveformula{\kappa_{L e}^{(e e)} = \frac{2}{3 \sqrt{\pi}} \frac{N_{e} T \nu_{e e}}{m \omega_{B e}^{2}},}\tag{59.26}\label{eq:59.26}\end{equation*}
+\begin{equation*}\archiveformula{\kappa_{\perp e}^{(e e)} = \frac{2}{3 \sqrt{\pi}} \frac{N_{e} T \nu_{e e}}{m \omega_{B e}^{2}},}\tag{59.26}\label{eq:59.26}\end{equation*}
 where
 \begin{equation*}\archiveformula{\nu_{e e} = 4 \pi e^{4} N_{e} L_{e} / m^{1 / 2} T^{3 / 2}.}\tag{59.27}\label{eq:59.27}\end{equation*}
 
 Thus the total electronic contribution to the transverse thermal conductivity is
-\begin{equation*}\archiveformula{\kappa_{1 e} = \frac{2 N_{e} T \nu_{e e}}{3 \sqrt{\pi m \omega_{B e}^{2}}} \left(1 + \frac{13}{4} z\right).}\tag{59.28}\label{eq:59.28}\end{equation*}
-
-\archivenote{This is evident from the general property noted in \hyperref[sec:6]{\S~6}: the collision integral for like particles is zero for functions of the form \(v_{f}\).}
-
-\archivenote{=The pressure gradient does not appear here, and so there is no need to eliminate it by means of the condition j = 0.}
+\begin{equation*}\archiveformula{\kappa_{\perp e} = \frac{2 N_{e} T \nu_{e e}}{3 \sqrt{\pi}\,m \omega_{B e}^{2}} \left(1 + \frac{13}{4\sqrt2} z\right).}\tag{59.28}\label{eq:59.28}\end{equation*}
+% Note attached at its original reference.
+% Note attached at its original reference.

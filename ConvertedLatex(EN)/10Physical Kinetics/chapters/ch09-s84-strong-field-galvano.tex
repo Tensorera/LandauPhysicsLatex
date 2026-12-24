@@ -8,11 +8,11 @@ It is known (SP 2, §77) that the motion of a conduction electron in a magnetic 
 and is inversely proportional to the magnetic field. In galvanomagnetic phenomena, therefore, fields are to be regarded as weak for which \(r_{B} \gg l\), and as strong for which
 \begin{equation*}\archiveformula{r_{B} \ll l.}\tag{84.1}\label{eq:84.1}\end{equation*}
 
-For weak magnetic fields, the transport treatment does not (for a general electron dispersion relation) lead to anything beyond the results of the purely phenomenological theory. The nature of the magnetic field dependence of the conductivity tensor components \(\sigma_{q0}\) in this case corresponds simply to an expansion in powers of B, taking account of the requirements imposed by the principle of symmetry of the kinetic coefficients (see ECM, §21).
+For weak magnetic fields, the transport treatment does not (for a general electron dispersion relation) lead to anything beyond the results of the purely phenomenological theory. The nature of the magnetic field dependence of the conductivity tensor components \(\sigma_{\alpha\beta}\) in this case corresponds simply to an expansion in powers of B, taking account of the requirements imposed by the principle of symmetry of the kinetic coefficients (see ECM, §21).
 
-In strong magnetic fields, however, the transport treatment is needed in order to find this dependence. The condition \eqref{eq:84.1} for a strong field is in practice satisfied only at low temperatures, where the mean free path \(l\) is sufficiently long. The metal is then usually in the range of the residual resistance due to electron scattering by impurity atoms, and we shall have this case in mind. The interaction of the conduction electrons with an impurity atom takes place at distances of the order of the lattice constant \(d\). If \(r_n \ll l\) but \(r_n \gg d\), the presence of the magnetic field does not affect this interaction, nor therefore the collision integral. Under these conditions, the magnetic field dependence of the conductivity tensor is not affected by the specific form of the collision integral. It does depend considerably, however, on the structure of the conduction electron energy spectrum, i.e., on the form of the Fermi surface. †
+In strong magnetic fields, however, the transport treatment is needed in order to find this dependence. The condition \eqref{eq:84.1} for a strong field is in practice satisfied only at low temperatures, where the mean free path \(l\) is sufficiently long. The metal is then usually in the range of the residual resistance due to electron scattering by impurity atoms, and we shall have this case in mind. The interaction of the conduction electrons with an impurity atom takes place at distances of the order of the lattice constant \(d\). If \(r_B \ll l\) but \(r_B \gg d\), the presence of the magnetic field does not affect this interaction, nor therefore the collision integral. Under these conditions, the magnetic field dependence of the conductivity tensor is not affected by the specific form of the collision integral. It does depend considerably, however, on the structure of the conduction electron energy spectrum, i.e., on the form of the Fermi surface.\footnote{The theory given below is due to I. M. Lifshitz, M. Ya. Azbel' and M. I. Kaganov (1956).}
 
-†The theory given below is due to I. M. Lifshitz, M. Ya. Azbel' and M. I. Kaganov (1956).
+% Note attached at its original reference.
 
 % Source PDF p. 368
 Let us now construct the transport equation describing galvanomagnetic phenomena.
@@ -20,98 +20,83 @@ Let us now construct the transport equation describing galvanomagnetic phenomena
 The distribution function is here suitably expressed not in terms of the Cartesian components of the quasi-momentum p but in terms of other variables related to the electron trajectory: the energy \(\epsilon\), the quasi-momentum component \(p_{z}\) along the magnetic field (the z-axis) and the “time for the electron to move along the momentum trajectory” from some fixed point to the point in question. This latter variable, which we denote by \(\tau\), is brought in by means of the quasi-classical equation of motion of a conduction electron in a magnetic field,
 \begin{equation*}\archiveformula{d \mathbf{p} / d \tau = - e \mathbf{v} \times \mathbf{B} / c, \quad \mathbf{v} = \partial \epsilon / \partial \mathbf{p};}\end{equation*}
 the \(x\) - and \(y\) -components of this are
-\begin{equation*}\archiveformula{d p_{x} / d \tau = - e v_{v} B / c, \quad d p_{y} / d \tau = e v_{x} B / c.}\tag{84.2}\label{eq:84.2}\end{equation*}
-
+\begin{equation*}\archiveformula{d p_{x} / d \tau = - e v_y B / c, \quad d p_{y} / d \tau = e v_{x} B / c.}\tag{84.2}\label{eq:84.2}\end{equation*}
 Taking the sum of the squares of these equations and using the element of length ds on the momentum trajectory in the xy-plane \((ds^{2}=dp_{x}^{2}+dp_{y}^{2})\), we obtain
-\begin{equation*}\archiveformula{d \tau = (c / e B) d s / v_{1}, \quad v_{1}^{2} = v_{x}^{2} + v_{y}^{2};}\tag{84.3}\label{eq:84.3}\end{equation*}
+\begin{equation*}\archiveformula{d \tau = (c / e B) d s / v_\perp, \quad v_\perp^{2} = v_{x}^{2} + v_{y}^{2};}\tag{84.3}\label{eq:84.3}\end{equation*}
 integration of this equation gives the new variable \(\tau\) in terms of the old variables \(p_{x}, p_{y}, p_{z}\).
 
-The left-hand side of the transport equation † is, in the new variables,
+The left-hand side of the transport equation\footnote{The use of the quasi-classical transport equation implies the neglect of effects due to quantization of energy levels in the magnetic field. These will be discussed in \hyperref[sec:90]{\S~90}.} is, in the new variables,
 \begin{equation*}\archiveformula{\frac{d n}{d t} = \frac{\partial n}{\partial \epsilon} \dot{\epsilon} + \frac{\partial n}{\partial p_{z}} \dot{p}_{z} + \frac{\partial n}{\partial \tau} \dot{\tau}.}\tag{84.4}\label{eq:84.4}\end{equation*}
-
 The distribution function will, as usual, be sought in the form
 \begin{equation*}\archiveformula{n = n_{0} (\epsilon) + \delta \tilde{n} (\epsilon , p_{z}, \tau).}\tag{84.5}\label{eq:84.5}\end{equation*}
-
-It has been shown at the end of \hyperref[sec:74]{\S~74} that, in static electric and magnetic fields, the transport equation, linearized with respect to \(\delta\bar{\eta}\), for quasi-particles in a Fermi liquid has the same form as for particles in a Fermi gas. The derivatives \(\dot{\epsilon}, \dot{p}_{z}\) and \(\dot{\tau}\) are to be expressed by means of the equation of motion of an individual electron in an electromagnetic field:
+It has been shown at the end of \hyperref[sec:74]{\S~74} that, in static electric and magnetic fields, the transport equation, linearized with respect to \(\delta\tilde n\), for quasi-particles in a Fermi liquid has the same form as for particles in a Fermi gas. The derivatives \(\dot{\epsilon}, \dot{p}_{z}\) and \(\dot{\tau}\) are to be expressed by means of the equation of motion of an individual electron in an electromagnetic field:
 \begin{equation*}\archiveformula{\dot{\mathbf{p}} = - e \mathbf{E} - e \mathbf{v} \times \mathbf{B} / c.}\tag{84.6}\label{eq:84.6}\end{equation*}
-
 Hence we have
-\begin{equation*}\archiveformula{\dot{\epsilon} = (\partial \epsilon / \partial p). \dot{p} = - e v. E;}\end{equation*}
+\begin{equation*}\archiveformula{\dot{\epsilon} = (\partial \epsilon / \partial \mathbf p)\cdot \dot{p} = - e \mathbf v\cdot\mathbf E;}\end{equation*}
 
-\(^{1}\) The use of the quasi-classical transport equation implies the neglect of effects due to quantization of energy levels in the magnetic field. These will be discussed in \hyperref[sec:90]{\S~90}.
-
+% Note attached at its original reference.
 % Source PDF p. 369
-the magnetic field does not appear, since it does no work on the charge. For a field \(\mathbf{B}\) in the \(z\) -direction we have \(\beta_{2} = -eE_{z}\). Lastly, a comparison of \eqref{eq:84.2} and \eqref{eq:84.6} shows that the derivative \(d\tau/dt\) differs from unity only because of the field \(\mathbf{E}\); and this difference need not be taken into account.
+the magnetic field does not appear, since it does no work on the charge. For a field \(\mathbf{B}\) in the \(z\) -direction we have \(\dot p_z = -eE_{z}\). Lastly, a comparison of \eqref{eq:84.2} and \eqref{eq:84.6} shows that the derivative \(d\tau/dt\) differs from unity only because of the field \(\mathbf{E}\); and this difference need not be taken into account.
 
 Since the equilibrium distribution function \(n_{0}\) depends only on \(\epsilon\), and \(\epsilon\), \(p_{z}\) and \(\tau\) are independent variables, we have \(\partial n_{0}/\partial p_{z}=0\), \(\partial n_{0}/\partial\tau=0\). The electric field is regarded as being extremely weak, and in linearizing the transport equation the terms which contain both the small quantities \(\delta\bar{n}\) and E are to be omitted. The expression \eqref{eq:84.4} then reduces to
-\begin{equation*}\archiveformula{\frac{d n}{d t} = - \frac{\partial n_{0}}{\partial \epsilon} e \mathbf{v}. \mathbf{E} + \frac{\partial \delta \tilde{n}}{\partial t}.}\end{equation*}
-
+\begin{equation*}\archiveformula{\frac{d n}{d t} = - \frac{\partial n_{0}}{\partial \epsilon} e \mathbf{v}\cdot \mathbf{E} + \frac{\partial \delta \tilde{n}}{\partial \tau}.}\end{equation*}
 We write
-\begin{equation*}\archiveformula{\delta \bar{n} = (\partial n_{0} / \partial \epsilon) e \mathbf{E}. \mathbf{g}, \quad \mathbf{g} = \mathbf{g} (\epsilon , p_{z}, \tau);}\tag{84.7}\label{eq:84.7}\end{equation*}
+\begin{equation*}\archiveformula{\delta \tilde n = (\partial n_{0} / \partial \epsilon) e \mathbf{E}\cdot \mathbf{g}, \quad \mathbf{g} = \mathbf{g} (\epsilon , p_{z}, \tau);}\tag{84.7}\label{eq:84.7}\end{equation*}
 cf. \eqref{eq:78.6}. The left-hand side of the transport equation then becomes finally
 \begin{equation*}\archiveformula{\frac{d n}{d t} = \frac{\partial n_{0}}{\partial \epsilon} e \mathbf{E} \cdot \left(- \mathbf{v} + \frac{\partial \mathbf{g}}{\partial \tau}\right).}\tag{84.8}\label{eq:84.8}\end{equation*}
 
 The collision integral on the right of the transport equation, after linearization, is written in the form
-\begin{equation*}\archiveformula{C (n) = (\partial n_{0} / \partial \epsilon) e \mathbf{E}. I (\mathbf{g});}\tag{84.9}\label{eq:84.9}\end{equation*}
+\begin{equation*}\archiveformula{C (n) = (\partial n_{0} / \partial \epsilon) e \mathbf{E}\cdot I (\mathbf{g});}\tag{84.9}\label{eq:84.9}\end{equation*}
 in the collision integral for elastic scattering by impurity atoms, any factor in \(\delta\bar{n}\) that depends only on \(\epsilon\) can be taken outside the integral. The specific form of the linear integral operator \(I(\mathbf{g})\) need not be stated.
 
 Equating \eqref{eq:84.8} and \eqref{eq:84.9}, we have finally the transport equation determining the function g:
 \begin{equation*}\archiveformula{\partial \mathbf{g} / \partial \tau - I (\mathbf{g}) = \mathbf{v}.}\tag{84.10}\label{eq:84.10}\end{equation*}
 
 The conductivity tensor is given by the integral \eqref{eq:78.9}:
-\begin{equation*}\archiveformula{\sigma_{o \beta} = - e^{2} \int \frac{\partial n_{0}}{\partial \epsilon} v_{o} g_{\beta} \frac{2 d^{3} p}{(2 \pi \hbar)^{3}}.}\end{equation*}
-
-In this integral, the change to the new variables is made by the substitution \(d^{3}p \rightarrow |J| d\epsilon dp_{2} d\tau\), where
+\begin{equation*}\archiveformula{\sigma_{\alpha \beta} = - e^{2} \int \frac{\partial n_{0}}{\partial \epsilon} v_{\alpha} g_{\beta} \frac{2 d^{3} p}{(2 \pi \hbar)^{3}}.}\end{equation*}
+In this integral, the change to the new variables is made by the substitution \(d^{3}p \rightarrow |J| d\epsilon dp_z d\tau\), where
 \begin{equation*}\archiveformula{J = \partial(p_{x}, p_{y}, p_{z}) / \partial(\tau , \epsilon , p_{z})}\end{equation*}
 is the Jacobian of the transformation, which is easily found directly from the equations \eqref{eq:84.2} which define the variable \(\tau\). Writing both sides of the first equation
-
 % Source PDF p. 370
 \eqref{eq:84.2}, for instance, as Jacobians,
-\begin{equation*}\archiveformula{\frac{\partial \left(p_{x} , \epsilon , p_{z}\right)}{\partial(\tau , \epsilon , p_{z})} = - \frac{e B}{c} \frac{\partial(\epsilon , p_{x} , p_{z})}{\partial \left(p_{y} , p_{z} , p_{z}\right)},}\end{equation*}
+\begin{equation*}\archiveformula{\frac{\partial \left(p_{x} , \epsilon , p_{z}\right)}{\partial(\tau , \epsilon , p_{z})} = - \frac{e B}{c} \frac{\partial(\epsilon , p_{x} , p_{z})}{\partial \left(p_{y} , p_{x} , p_{z}\right)},}\end{equation*}
 and multiplying both sides by \(\partial(p_y,\allowbreak p_x,\allowbreak p_z)/\partial(\epsilon,\allowbreak p_x,\allowbreak p_z)\), we find \(|J| = eB/c\). Neglecting the thermal blurring of the distribution \(n_0\), we put as usual \(\partial n_0/\partial\epsilon = -\delta(\epsilon - \epsilon_F)\), obtaining as the final expression
 \begin{equation*}\archiveformula{\sigma_{\alpha \beta} = \frac{2 e^{3} B}{c (2 \pi \hbar)^{3}} \int v_{\alpha} g_{\beta} d \tau d p_{z},}\tag{84.11}\label{eq:84.11}\end{equation*}
 the integration being taken over the Fermi surface.
 
 According to the definition \eqref{eq:84.3}, \(\tau\) is proportional to \(1 / B\). The term \(\partial g / \partial \tau\) in the linear equation \eqref{eq:84.10} is therefore proportional to \(B\), and is thus large compared with the other terms. This makes it possible to solve the equation by successive approximation as a series in powers of \(1 / B\):
 \begin{equation*}\archiveformula{\mathbf{g} = \mathbf{g}^{(0)} + \mathbf{g}^{(1)} + \dots ,}\tag{84.12}\label{eq:84.12}\end{equation*}
-where \(g^{(n)} \propto B^{-n}\).† The terms in this series satisfy the equations
+where \(g^{(n)} \propto B^{-n}\).\footnote{As in \hyperref[sec:59]{\S~59} when calculating the transport coefficients of a plasma in a strong magnetic field.} The terms in this series satisfy the equations
 \begin{equation*}\archiveformula{\left. \begin{array}{l} \partial \mathbf{g}^{(0)} / \partial \tau = 0, \\ \partial \mathbf{g}^{(1)} / \partial \tau = I (\mathbf{g}^{(0)}) + \mathbf{v}, \\ \partial \mathbf{g}^{(2)} / \partial \tau = I (\mathbf{g}^{(1)}), \dots \end{array} \right\}}\tag{84.13}\label{eq:84.13}\end{equation*}
-
 The solution of these equations is
 \begin{equation*}\archiveformula{\left. \begin{array}{l} \mathbf{g}^{(0)} = C^{(0)}, \\ \mathbf{g}^{(1)} = \int_{0}^{\tau} \left[ I (C^{(0)}) + v (\tau) \right] d \tau + C^{(1)}, \\ \mathbf{g}^{(2)} = \int_{0}^{\tau} I (\mathbf{g}^{(1)}) d \tau + C^{(2)}, \dots , \end{array} \right\}}\tag{84.14}\label{eq:84.14}\end{equation*}
-where \(C^{(0)}\), \(C^{(1)}\),... are functions of \(\epsilon\) and \(p_{2}\) only.
+where \(C^{(0)}\), \(C^{(1)}\),... are functions of \(\epsilon\) and \(p_z\) only.
 
-The function g must satisfy certain conditions. If the electron momentum trajectories (i.e. the perimeters of cross-sections of the Fermi surface by planes \(p_{x}=\) constant) are closed, the motion of the electrons is periodic; accordingly, the function \(g(\epsilon, p_{\alpha}, \tau)\) must be periodic in \(\tau\) (the period T depending on \(p_{z}\) ). If the trajectory is open, however, the motion in momentum space is infinite and g need only satisfy the condition of being finite.
+The function g must satisfy certain conditions. If the electron momentum trajectories (i.e. the perimeters of cross-sections of the Fermi surface by planes \(p_z=\) constant) are closed, the motion of the electrons is periodic; accordingly, the function \(g(\epsilon, p_z, \tau)\) must be periodic in \(\tau\) (the period T depending on \(p_{z}\) ). If the trajectory is open, however, the motion in momentum space is infinite and g need only satisfy the condition of being finite.
 
 Let us now average equations \eqref{eq:84.13} with respect to \(\tau\). If the functions \(g\) are
 
-†As in \hyperref[sec:59]{\S~59} when calculating the transport coefficients of a plasma in a strong magnetic field.
+% Note attached at its original reference.
 
 % Source PDF p. 371
 periodic, the mean value over the period,
 \begin{equation*}\archiveformula{\overline{{\frac{\partial \mathbf{g}}{\partial \tau}}} = \frac{1}{T} \int_{0}^{T} \frac{\partial \mathbf{g}}{\partial \tau} d \tau = \frac{\mathbf{g} (T) - \mathbf{g} (0)}{T},}\end{equation*}
 is zero, since \(g(T) = g(0)\). If they are not periodic, the averaging is over an infinite range of \(\tau\), and the mean value is zero since g is finite. In all cases, therefore, averaging the equations gives
-\begin{equation*}\archiveformula{\overline{{{I (\mathbf{g}^{(0)})}}} = \overline{{{I (\mathbf{C}^{(0)})}}} = - \bar{\mathbf{v}}, \quad \overline{{{I (\mathbf{g}^{(0)})}}} = 0, \dots ;}\tag{84.15}\label{eq:84.15}\end{equation*}
+\begin{equation*}\archiveformula{\overline{{{I (\mathbf{g}^{(0)})}}} = \overline{{{I (\mathbf{C}^{(0)})}}} = - \bar{\mathbf{v}}, \quad \overline{{{I (\mathbf{g}^{(1)})}}} = 0, \dots ;}\tag{84.15}\label{eq:84.15}\end{equation*}
 these relations determine in principle the functions \(\mathbf{C}^{(0)},\mathbf{C}^{(1)},\ldots\)
 
 In going on to calculate the conductivity tensor, let us first recall some general properties of it which follow from the phenomenological theory (ECM, §21).
 
 The principle of the symmetry of the kinetic coefficients gives
-\begin{equation*}\archiveformula{\sigma_{\alpha \beta} (\mathbf{B}) = \sigma_{\mu \nu} (- \mathbf{B}).}\tag{84.16}\label{eq:84.16}\end{equation*}
-
+\begin{equation*}\archiveformula{\sigma_{\alpha \beta} (\mathbf{B}) = \sigma_{\beta\alpha} (- \mathbf{B}).}\tag{84.16}\label{eq:84.16}\end{equation*}
 The tensor \(\sigma_{\alpha\beta}\) may be separated into symmetric and antisymmetric parts:
 \begin{equation*}\archiveformula{\sigma_{\alpha \beta} = \sigma_{\alpha \beta}^{(s)} + \sigma_{\alpha \beta}^{(a)}.}\tag{84.17}\label{eq:84.17}\end{equation*}
-
 For these we have, with \eqref{eq:84.16},
-\begin{equation*}\archiveformula{\left. \begin{array}{l} \sigma_{\alpha \beta}^{(s)} (\mathbf{B}) = \sigma_{\beta \alpha}^{(s)} (\mathbf{B}) = \sigma_{\alpha \beta}^{(s)} (- \mathbf{B}), \\ \sigma_{\alpha \beta}^{(a)} (\mathbf{B}) = - \sigma_{\beta a}^{(a)} (\mathbf{B}) = - \sigma_{\alpha \beta}^{(a)} (- \mathbf{B}). \end{array} \right\}}\tag{84.18}\label{eq:84.18}\end{equation*}
-
+\begin{equation*}\archiveformula{\left. \begin{array}{l} \sigma_{\alpha \beta}^{(s)} (\mathbf{B}) = \sigma_{\beta \alpha}^{(s)} (\mathbf{B}) = \sigma_{\alpha \beta}^{(s)} (- \mathbf{B}), \\ \sigma_{\alpha \beta}^{(a)} (\mathbf{B}) = - \sigma_{\beta\alpha}^{(a)} (\mathbf{B}) = - \sigma_{\alpha \beta}^{(a)} (- \mathbf{B}). \end{array} \right\}}\tag{84.18}\label{eq:84.18}\end{equation*}
 The components \(\sigma_{\alpha \beta}^{(s)}\) and \(\sigma_{\alpha \beta}^{(a)}\) are therefore even and odd functions of B respectively. Instead of the antisymmetric tensor \(\sigma_{\alpha \beta}^{(a)}\), we can use its dual axial vector a, defined by
-\begin{equation*}\archiveformula{a_{x x} = a_{z}, \quad a_{z x} = a_{y}, \quad a_{y z} = a_{x}.}\end{equation*}
-
+\begin{equation*}\archiveformula{\sigma_{xy}^{(a)} = a_{z}, \quad \sigma_{zx}^{(a)} = a_{y}, \quad \sigma_{yz}^{(a)} = a_{x}.}\end{equation*}
 The components of the current density vector are then
 \begin{equation*}\archiveformula{j_{\alpha} = \sigma_{\alpha \beta} E_{\beta} = \sigma_{\alpha \beta}^{(s)} E_{\beta} + (\mathbf{E} \times \mathbf{a})_{\alpha}.}\tag{84.19}\label{eq:84.19}\end{equation*}
-
-The dissipation of energy when the current flows is determined only by the symmetric part of the conductivity tensor: j. \(E = \sigma_{\alpha\beta}^{\omega_{1}}E_{\alpha}E_{\beta}\). The inverse tensor \(\rho_{\alpha\beta} = \sigma^{-1}_{\alpha\beta}\) can thus also be separated into symmetric and antisymmetric parts, the latter having a dual axial vector b. Then E is expressed in terms of j by
-\begin{equation*}\archiveformula{E_{\alpha} = \rho_{o \beta}^{(1)} j_{\beta} + (\mathbf{j} \times \mathbf{b})_{o}.}\tag{84.20}\label{eq:84.20}\end{equation*}
-
+The dissipation of energy when the current flows is determined only by the symmetric part of the conductivity tensor: \(\mathbf j\cdot\mathbf E = \sigma_{\alpha\beta}^{(s)}E_{\alpha}E_{\beta}\). The inverse tensor \(\rho_{\alpha\beta} = \sigma^{-1}_{\alpha\beta}\) can thus also be separated into symmetric and antisymmetric parts, the latter having a dual axial vector b. Then E is expressed in terms of j by
+\begin{equation*}\archiveformula{E_{\alpha} = \rho_{\alpha \beta}^{(s)} j_{\beta} + (\mathbf{j} \times \mathbf{b})_{\alpha}.}\tag{84.20}\label{eq:84.20}\end{equation*}
 The terms \(E \times a\) in the current and \(j \times b\) in the field represent the Hall effect.

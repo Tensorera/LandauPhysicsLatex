@@ -3,29 +3,23 @@
 % Source PDF p. 23
 在定常流情况下, 流体动力学方程有明显的简化. 定常流是指流体所占区域的任何一点的速度都不随时间变化的流动. 换言之, v 只是坐标的函数, 因而
 \begin{equation*}\archiveformula{\frac{\partial \boldsymbol{v}}{\partial t} = 0.}\end{equation*}
-
 于是, 方程 \eqref{eq:2.10} 化为
 \begin{equation*}\archiveformula{\frac{1}{2} \operatorname{grad} v^{2} - \boldsymbol{v} \times \operatorname{rot} \boldsymbol{v} = - \operatorname{grad} w.}\tag{5.1}\label{eq:5.1}\end{equation*}
 
 我们引入流线的概念. 流线是这样的一些曲线, 线上任何一点的切线方向给出流体在给定时刻在该点的速度矢量的方向. 流线由以下微分方程组确定:
 \begin{equation*}\archiveformula{\frac{\mathrm{d} x}{v_{x}} = \frac{\mathrm{d} y}{v_{y}} = \frac{\mathrm{d} z}{v_{z}}.}\tag{5.2}\label{eq:5.2}\end{equation*}
-
 在定常流中, 流线不随时间变化, 并且与流体微元的迹线重合. 在非定常流中自然没有这样的一致性: 流线的切线给出位于一系列空间点的不同流体微元在给定时刻的速度方向, 而迹线的切线则给出一个给定流体微元在一系列不同时刻的速度方向.
 
 在流线上的每一点, 我们用 \(l\) 表示单位切向矢量, 并用它与方程 \eqref{eq:5.1} 进行标量乘运算. 众所周知, 梯度矢量在某个方向的投影就是沿那个方向的方向导数. 所以, \(\operatorname{grad} w\) 在流线上的投影为 \(\partial w / \partial l\). 至于矢量 \(v \times \operatorname{rot} v\), 因为它垂直于速度 \(v\), 所以它在 \(l\) 方向的投影为零. 于是, 我们从方程 \eqref{eq:5.1} 得到
-
-\archivenote{① 对于水, \eqref{eq:4.4} 右侧的值在 \(20^{\circ} \mathrm{C}\) 时约为 \(1^{\circ} \mathrm{C} / 6.7 \mathrm{~km}\); 对于空气, \eqref{eq:4.5} 右侧的值约为 \(1^{\circ} \mathrm{C} / 100 \mathrm{~m}\).}
-
+% 原注已归入引用处。
 % Source PDF p. 24
 \begin{equation*}\archiveformula{\frac{\partial}{\partial l} \left(\frac{v^{2}}{2} + w\right) = 0.}\end{equation*}
 由此可知, \(v^{2}/2+w\) 沿流线保持不变:
 \begin{equation*}\archiveformula{\frac{v^{2}}{2} + w = \text{ const }.}\tag{5.3}\label{eq:5.3}\end{equation*}
-
-对于不同的流线, 常量 const 一般取不同的值. 方程 \eqref{eq:5.3} 称为伯努利方程①②.
+对于不同的流线, 常量 const 一般取不同的值. 方程 \eqref{eq:5.3} 称为伯努利方程\footnote{它是由 D. 伯努利在 1738 年对不可压缩流体 (见 \hyperref[sec:10]{\S~10}) 建立起来的.}\footnote{也称为伯努利积分，因为它是欧拉方程沿流线的一个首次积分。对于定常势流也可以得到一个同样形式的首次积分（在整个流场内均成立），见 \hyperref[sec:9]{\S~9} 最后。——译者}.
 
 如果流动发生在重力场内, 在方程 \eqref{eq:5.1} 的右侧就应当补充重力加速度 \(g\). 取重力的相反方向为 \(z\) 轴方向, 即向上是 \(z\) 轴的正方向. 那么, \(\pmb{g}\) 与 \(\pmb{l}\) 方向之间夹角的余弦等于导数 \(-\mathrm{dz} / \mathrm{dl}\), 而 \(\pmb{g}\) 在 \(\pmb{l}\) 上的投影为
 \begin{equation*}\archiveformula{- g \frac{\mathrm{d} z}{\mathrm{d} l}.}\end{equation*}
-
 因此, 现在我们有
 \begin{equation*}\archiveformula{\frac{\partial}{\partial l} \left(\frac{v^{2}}{2} + w + g z\right) = 0,}\end{equation*}
 而相应的伯努利方程表明, 沿流线成立

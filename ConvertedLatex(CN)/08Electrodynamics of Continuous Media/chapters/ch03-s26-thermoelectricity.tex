@@ -4,9 +4,7 @@
 金属内不存在电流的条件是传导电子处于热力学平衡. 大家知道, 这一条件除了要求 (在整个导体上) 温度恒定而外, 还要求 \(e\varphi + \zeta_0\) 之和也恒定不变, 其中 \(\zeta_0\) 是金属内传导电子的化学势 (当 \(\varphi = 0\) 时) ①. 如果导体是组分不均匀的金属, 那么, 即使温度是恒定的, \(\zeta_0\) 也会沿导体发生变化. 因此, 在这种情况下, 电势 \(\varphi\) 恒定并不会导致金属内的电流为零, 虽然场强 \(E = -\operatorname{grad} \varphi\) 也等于零. 如果我们希望把非均匀导体也列入研究范围, 这种情况使得 \(\varphi\) 的通常定义 (作为真实电势平均的结果) 使用起来很不方便.
 
 自然地, 我们取 \(\varphi + \frac{\zeta_0}{\pmb{e}}\) 之和作为电势的新定义, 并将在今后直接地把它标记为 \(\varphi^{②}\). 在均匀金属内, 这种定义的改变导致在电势上添加一个无关紧要的常量. 与此相应, “场强” \(E = -\mathrm{grad} \varphi\) (我们下面也将要使用它) 只在均匀金属内才和真正的平均场强相等, 而在一般情况下, 它们之间相差某一个状态函数的梯度①.
-
 \archivenote{①参见本教程第五卷§25, 我们在这里把 \(\zeta\) 理解为通常意义的单粒子 (电子) 化学势.}
-
 \archivenote{② 这一定义也可表述成另一种形式, 即 \(e\varphi\) 的新值是把一个电子等温地引入金属所引起的自由能变化; 换句话说, \(\varphi = \partial F / \partial \rho\), 式中 \(F\) 为金属的自由能, 而 \(\rho\) 为单位体积内传导电子的电荷.}
 
 % Source PDF p. 144
@@ -18,32 +16,25 @@
 
 \eqref{eq:26.1}式也可写成以下形式:
 \begin{equation*}\archiveformula{\boldsymbol{j} = \sigma (\boldsymbol{E} - \alpha \nabla T),}\tag{26.2}\label{eq:26.2}\end{equation*}
-
 这表明在非均匀受热的金属内, 即使场强 E 为零也可以有电流流过.
 
 除了电流密度 j 外, 我们也可以研究能流密度, 我们用 q 表示它. 首先应从能流内分出量 \(\varphi j\), 这个量与每一个带电粒子 (电子) 本身携带能量 \(e\varphi\) 有关. 但是, \(q - \varphi j\) 之差却与电势本身无关, 因此在普遍情况下, 可以把它表示成梯度 \(\nabla\varphi = -E\) 和 \(\nabla T\) 的线性函数, 和电流密度的公式 \eqref{eq:26.2} 相似. 我们暂且把这个式子写成
 \begin{equation*}\archiveformula{\pmb {q} - \varphi \pmb {j} = \beta \pmb {E} - \gamma \nabla T.}\end{equation*}
-
 由动理学系数对称性原理, 可以得到系数 \(\beta\) 和 \eqref{eq:26.2} 式中系数 \(\alpha\) 的关系式.
 
 为此, 我们计算导体总熵的变化率. 在单位时间内导体单位体积内放出的热量为 \(-\operatorname{div} q\), 因此可以写成
 \begin{equation*}\archiveformula{\frac{\mathrm{d} \mathcal{S}}{\mathrm{d} t} = - \int \frac{\operatorname{div} \boldsymbol{q}}{T} \mathrm{d} V.}\end{equation*}
-
 其次, 利用方程 \(\operatorname{div} j = 0\), 我们写出
 \begin{equation*}\archiveformula{\frac{1}{T} \operatorname{div} \boldsymbol{q} = \frac{1}{T} \left\{\operatorname{div} (\boldsymbol{q} - \varphi \boldsymbol{j}) + \operatorname{div} \varphi \boldsymbol{j} \right\} = \frac{1}{T} \operatorname{div} (\boldsymbol{q} - \varphi \boldsymbol{j}) - \frac{\boldsymbol{E} \cdot \boldsymbol{j}}{T}.}\end{equation*}
-
 \archivenote{① 我们要强调指出, 此时乘积 \(eE\) 已不再是作用在电荷 \(e\) 上的力. 在微观理论中计算动理学系数时, 这一情况使得在唯象理论中相当合理的 \(E\) 的这种定义使用起来很不方便 (参见本教程第十卷 §44)}
-
 % Source PDF p. 145
 上式右端第一项经过分部积分变换后, 我们得到
 \begin{equation*}\archiveformula{\frac{\mathrm{d} \mathcal{S}}{\mathrm{d} t} = \int \frac{\boldsymbol{E} \cdot \boldsymbol{j}}{T} \mathrm{d} V - \int \frac{(\boldsymbol{q} - \varphi \boldsymbol{j}) \cdot \nabla T}{T^{2}} \mathrm{d} V.}\tag{26.3}\label{eq:26.3}\end{equation*}
 
 这个式子表明, 如果选择矢量 j 和 \(q - \varphi j\) 的分量作为量 \(\frac{\partial x_{a}}{\partial t}\) (参阅 \hyperref[sec:21]{\S~21}), 则相应的量 \(X_{a}\) 即为矢量 \(-\frac{E}{T}\) 和 \(\frac{\nabla T}{T^{2}}\) 的分量. 与此相应, 在关系式
 \begin{equation*}\archiveformula{\begin{array}{r} \pmb {j} = \sigma T \frac{\pmb {E}}{T} - \sigma \alpha T^{2} \frac{\nabla T}{T^{2}}, \\ \pmb {q} - \varphi \pmb {j} = \beta T \frac{\pmb {E}}{T} - \gamma T^{2} \frac{\nabla T}{T^{2}} \end{array}}\end{equation*}
-
 中, 系数 \(\sigma \alpha T^2\) 和 \(\beta T\) 必须相等. 因此 \(\beta = \sigma \alpha T\), 我们得到
 \begin{equation*}\archiveformula{\boldsymbol{q} - \varphi \boldsymbol{j} = \sigma \alpha T \boldsymbol{E} - \gamma \nabla T.}\end{equation*}
-
 最后, 按照 \eqref{eq:26.1} 式, 用 j 和 \(\nabla T\) 表示这里的 E, 我们终于得到以下表达式:
 \begin{equation*}\archiveformula{\pmb {q} = (\varphi + \alpha T) \pmb {j} - \varkappa \nabla T,}\tag{26.4}\label{eq:26.4}\end{equation*}
 这里引进了符号 \(\varkappa = \gamma - T\alpha^2\sigma\) 。量 \(\varkappa\) 不是别的, 正是确定电流不存在时的热流量的通常的热导系数.
@@ -58,20 +49,17 @@
 \begin{equation*}\archiveformula{Q = - \operatorname{div} \boldsymbol{q} = \operatorname{div} (\varkappa \nabla T) + \boldsymbol{E} \cdot \boldsymbol{j} - \boldsymbol{j} \cdot \nabla (\alpha T),}\end{equation*}
 或者把 \eqref{eq:26.1} 式代入上式得到
 \begin{equation*}\archiveformula{Q = \operatorname{div} (\varkappa \nabla T) + \frac{j^{2}}{\sigma} - T \pmb {j} \cdot \nabla \alpha .}\tag{26.6}\label{eq:26.6}\end{equation*}
-
 % Source PDF p. 146
 这个公式右侧第一项与纯粹的热导性有关, 而第二项与电流平方成正比, 可以称为焦耳热. 这里我们感兴趣的是第三项, 它包含特殊的温差电效应.
 
 现在假定导体的组分是均匀的,导体上的压强如通常一样保持不变.于是量 \(\alpha\) 的改变只与温度梯度有关并可以写为 \(\nabla\alpha = (\mathrm{d}\alpha/\mathrm{d}T)\nabla T\). 因此,我们感兴趣的放出的热量 (称为汤姆孙效应) 等于
 \begin{equation*}\archiveformula{\rho \pmb {j} \cdot \nabla T, \quad \text{\text{其中}} \rho = - T {\frac{\mathrm{d} \alpha}{\mathrm{d} T}}.}\tag{26.7}\label{eq:26.7}\end{equation*}
-
 量 \(\rho\) 称为汤姆孙系数. 我们注意到, 这种效应与电流的一次幂成正比, 而不像焦耳热那样和电流的二次幂成正比. 因此当电流反向时, 它也变号. 系数 \(\rho\) 既可以是正的, 也可以是负的. 如果 \(\rho > 0\), 则在温度上升方向有电流流过时, 汤姆孙热取正值 (放出热量), 而在反方向流过电流时, 则吸收热量; 当 \(\rho < 0\) 时, 这些关系倒过来.
 
 如果电流通过两种不同金属的接触点(接头), 则发生另一种热效应, 称为佩尔捷效应. 在接触面上, 温度、电势以及电流密度和能流密度矢量的法向分量都是连续的. 我们用下角标1和2分别表示属于两种金属的量, 并令接触面两侧的\eqref{eq:26.4}式中的q的法向分量数值相等, 由于 \(\varphi, T\) 和 \(j_{x}\) 的连续性, 我们得到
 \begin{equation*}\archiveformula{\left(- \varkappa \frac{\partial T}{\partial x}\right) \bigg |_{1}^{2} = - j_{x} T (\alpha_{2} - \alpha_{1});}\end{equation*}
 这里取 \(x\) 轴沿接触面的法线方向. 如果 \(x\) 轴的正方向取为从金属1到金属2的方向, 则等式左端的表达式就是 \(1\mathrm{s}\) 内以热传导方式从单位接触面上传导出的热量. 传导出来的这个热量补偿了由等式右端的表达式表示的接头上所放出的热量. 由此可见, 接头单位面积所放出的热量 (1s内) 等于
 \begin{equation*}\archiveformula{\Pi_{12} j, \text{\text{其中}} \Pi_{12} = - T (\alpha_{2} - \alpha_{1}).}\tag{26.8}\label{eq:26.8}\end{equation*}
-
 量 \(\Pi_{12}\) 称为佩尔捷系数. 和汤姆孙效应一样, 这个效应也和电流的一次幂成正比, 并且当电流反向时变号. 应指出的是, 佩尔捷系数具有等式 \(\Pi_{13} = \Pi_{12} + \Pi_{23}\) 所表示的相加性, 式中的下角标 1, 2, 3 分别指三种不同的金属.
 
 比较 \eqref{eq:26.7} 和 \eqref{eq:26.8} 式表明, 汤姆孙系数和佩尔捷系数间的关系式为
@@ -82,12 +70,10 @@
 \begin{equation*}\archiveformula{\mathcal{E}_{T} = \int_{a}^{d} \alpha \frac{\mathrm{d} T}{\mathrm{d} x} \mathrm{d} x = \int_{a}^{d} \alpha \mathrm{d} T.}\end{equation*}
 
 \phantomsection\label{fig:17}\archiveimage{0.351}{p0147-2489.jpg}\archivecaption{\hyperref[fig:17]{图17}}
-
-从 \(c\) 到 \(d\) 和从 \(a\) 到 \(b\) 的积分表明在第一种金属内从温度 \(T_{2}\) 积分到 \(T_{1}\), 而从 \(b\) 到 \(c\) 的积分是在第二种金属内 \(\mathrm{d}T\) 从积分限 \(T_{1}\) 积到 \(T_{2}\). 因此, 我们求得
+\noindent 从 \(c\) 到 \(d\) 和从 \(a\) 到 \(b\) 的积分表明在第一种金属内从温度 \(T_{2}\) 积分到 \(T_{1}\), 而从 \(b\) 到 \(c\) 的积分是在第二种金属内 \(\mathrm{d}T\) 从积分限 \(T_{1}\) 积到 \(T_{2}\). 因此, 我们求得
 \begin{equation*}\archiveformula{\mathcal{E}_{T} = \int_{T_{1}}^{T_{2}} (\alpha_{2} - \alpha_{1}) \mathrm{d} T.}\tag{26.10}\label{eq:26.10}\end{equation*}
 与 \eqref{eq:26.8} 式比较, 我们看到, 温差电动势和佩尔捷系数有如下的关系:
 \begin{equation*}\archiveformula{\mathcal{E}_{T} = - \int_{T_{1}}^{T_{2}} \frac{\Pi_{12}}{T} \mathrm{d} T.}\tag{26.11}\label{eq:26.11}\end{equation*}
-
 公式 \eqref{eq:26.9} 和 \eqref{eq:26.11} 称为汤姆孙关系式 (W. 汤姆孙, 1854).
 
 最后, 我们写出各向异性异体内的电流和热流量公式. 和推导 \eqref{eq:26.1} 和 \eqref{eq:26.4} 式完全类似, 利用动理学系数的对称性原理, 可推导出这些公式为

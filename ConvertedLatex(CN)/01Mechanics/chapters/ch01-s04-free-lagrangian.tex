@@ -1,14 +1,12 @@
 \setcounter{section}{3}\section{自由质点的拉格朗日函数}\label{sec:4}
 
 % Source PDF p. 19
-下面研究拉格朗日函数的形式,首先研究一个最简单的例子——质点相对惯性参考系的自由运动.我们已经知道,这种情况下拉格朗日函数只能依赖于速度的平方.我们利用伽利略相对性原理来确定这个依赖关系的形式.如果惯性参考系K以无穷小速度 \(\varepsilon\) 相对另一惯性参考系K'运动,则有 \(v'=v+\varepsilon\).拉格朗日函数 \(L(v^{2})\) 经过伽利略变换后得到 \(L'\),由于在所有惯性参考系中运动方程的形式都相同,故如果 \(L'\) 与 \(L(v^{2})\) 存在差异的话,只能相差某个关于时间和坐标的函数的全导数(参见\hyperref[sec:2]{\S~2}末).
+下面研究拉格朗日函数的形式,首先研究一个最简单的例子——质点相对惯性参考系的自由运动.我们已经知道,这种情况下拉格朗日函数只能依赖于速度的平方.我们利用伽利略相对性原理来确定这个依赖关系的形式.如果惯性参考系K以无穷小速度\termEN{infinitesimal velocity} \(\varepsilon\) 相对另一惯性参考系K'运动,则有 \(v'=v+\varepsilon\).拉格朗日函数 \(L(v^{2})\) 经过伽利略变换后得到 \(L'\),由于在所有惯性参考系中运动方程的形式都相同,故如果 \(L'\) 与 \(L(v^{2})\) 存在差异的话,只能相差某个关于时间和坐标的函数的全导数(参见\hyperref[sec:2]{\S~2}末).
 
 于是有
 \begin{equation*}\archiveformula{L^{\prime} = L \left(v^{\prime 2}\right) = L \left(v^{2} + 2 \boldsymbol{v} \cdot \boldsymbol{\varepsilon} + \varepsilon^{2}\right).}\end{equation*}
-
 将这个表达式展开成 \(\varepsilon\) 的幂级数并忽略一阶以上的无穷小量得：
 \begin{equation*}\archiveformula{L \left(v^{\prime 2}\right) = L \left(v^{2}\right) + 2 \frac{\partial L}{\partial v^{2}} \pmb {v} \cdot \pmb {\varepsilon}.}\end{equation*}
-
 只有当该等式右边第二项与速度 \(\pmb{v}\) 呈线性依赖关系时，它才能是时间的全导数.因此 \(\frac{\partial L}{\partial v^2}\) 不依赖于速度，即该情况下拉格朗日函数与速度平方成正比：
 \begin{equation*}\archiveformula{L = \frac{m}{2} v^{2},}\tag{4.1}\label{eq:4.1}\end{equation*}
 其中 \(m\) 为常数.
@@ -17,31 +15,26 @@
 \begin{equation*}\archiveformula{L^{\prime} = \frac{m}{2} v^{\prime 2} = \frac{m}{2} (\boldsymbol{v} + \boldsymbol{V})^{2} = \frac{m}{2} v^{2} + 2 \frac{m}{2} \boldsymbol{v} \cdot \boldsymbol{V} + \frac{m}{2} V^{2}}\end{equation*}
 或者
 \begin{equation*}\archiveformula{L^{\prime} = L + \frac{\mathrm{d}}{\mathrm{d} t} \left(2 \frac{m}{2} \boldsymbol{r} \cdot \boldsymbol{V} + \frac{m}{2} V^{2} t\right).}\end{equation*}
-
 第二项是时间的全导数,可以略去.
 
-出现在自由运动质点的拉格朗日函数\eqref{eq:4.1}中的物理量 m 称为质点的质量. 根据拉格朗日函数的可加性, 对于无相互作用的质点组成的自由质点系, 有\footnote{我们用拉丁字母表中前几个字母表示质点的编号，用 \(i, k, l\) 给坐标编号.}
+出现在自由运动质点的拉格朗日函数\eqref{eq:4.1}中的物理量 m 称为质点的质量\termEN{mass}. 根据拉格朗日函数的可加性\termEN{additivity of the Lagrangian}, 对于无相互作用的质点组成的自由质点\termEN{free particle}系, 有\footnote{我们用拉丁字母表中前几个字母表示质点的编号，用 \(i, k, l\) 给坐标编号.}
 \begin{equation*}\archiveformula{L = \sum_{a} \frac{m_{a} v_{a}^{2}}{2}.}\tag{4.2}\label{eq:4.2}\end{equation*}
 
 必须强调,只有考虑到可加性,给出的质量定义才有实际物理意义.在\hyperref[sec:2]{\S~2}
-
 % Source PDF p. 20
 曾经指出,总是可以将拉格朗日函数乘以常数而不改变方程.对于函数\eqref{eq:4.2},乘以常数就相当于改变了质量的单位,不同质点的质量之间的比例关系却是具有实际物理意义的,不会发生改变.
 
 容易看出,质量不可能是负的.事实上,根据最小作用量原理,质点从空间点1到空间点2的真实运动,使得积分
 \begin{equation*}\archiveformula{S = \int_{1}^{2} \frac{m v^{2}}{2} \mathrm{d} t}\end{equation*}
-
-取最小值. 假如质量是负的, 对于质点快速离开点 1 再快速接近点 2 的轨迹, 作用量可以取绝对值任意大的负值, 不可能有最小值①.
+取最小值. 假如质量是负的, 对于质点快速离开点 1 再快速接近点 2 的轨迹, 作用量可以取绝对值任意大的负值, 不可能有最小值\footnote{在第2页的脚注②中给出的说明不会影响这个结论,因为 \(m<0\) 时积分在轨迹上任意小区间都不可能有最小值.}.
 
 注意到
 \begin{equation*}\archiveformula{v^{2} = \left(\frac{\mathrm{d} l}{\mathrm{d} t}\right)^{2} = \frac{\mathrm{d} l^{2}}{\mathrm{d} t^{2}},}\tag{4.3}\label{eq:4.3}\end{equation*}
-是有用的. 因此为了得到拉格朗日函数只需求出在特定坐标系中弧长微元 \(\mathrm{d}l\) 的平方.
+是有用的. 因此为了得到拉格朗日函数只需求出在特定坐标系\termEN{system of co-ordinates}中弧长微元\termEN{element of arc} \(\mathrm{d}l\) 的平方.
 
 例如，在笛卡儿坐标系中 \(\mathrm{d}l^2 = \mathrm{d}x^2 +\mathrm{d}y^2 +\mathrm{d}z^2\) ，进而有
 \begin{equation*}\archiveformula{L = \frac{m}{2} (\dot{x}^{2} + \dot{y}^{2} + \dot{z}^{2}),}\tag{4.4}\label{eq:4.4}\end{equation*}
-
-在柱坐标系中 \(\mathrm{d}l^2 = \mathrm{d}r^2 + r^2\mathrm{d}\varphi^2 + \mathrm{d}z^2\) ，进而有
+在柱坐标系\termEN{cylindrical co-ordinates}中 \(\mathrm{d}l^2 = \mathrm{d}r^2 + r^2\mathrm{d}\varphi^2 + \mathrm{d}z^2\) ，进而有
 \begin{equation*}\archiveformula{L = \frac{m}{2} (\dot{r}^{2} + r^{2} \dot{\varphi}^{2} + \dot{z}^{2}),}\tag{4.5}\label{eq:4.5}\end{equation*}
-
-在球坐标系中 \(\mathrm{d}l^2 = \mathrm{d}r^2 + r^2\mathrm{d}\theta^2 + r^2\sin^2\theta \mathrm{d}\varphi^2\) ，进而有
+在球坐标系\termEN{spherical co-ordinates}中 \(\mathrm{d}l^2 = \mathrm{d}r^2 + r^2\mathrm{d}\theta^2 + r^2\sin^2\theta \mathrm{d}\varphi^2\) ，进而有
 \begin{equation*}\archiveformula{L = \frac{m}{2} \left(\dot{r}^{2} + r^{2} \dot{\theta}^{2} + r^{2} \sin^{2} \theta \dot{\varphi}^{2}\right).}\tag{4.6}\label{eq:4.6}\end{equation*}

@@ -30,7 +30,10 @@
 \newcommand{\archiveformula}[1]{\adjustbox{max width=.86\linewidth,max totalheight=.75\textheight}{$\displaystyle #1$}}
 \newcommand{\archiveheading}[1]{\chapter*{#1}\phantomsection\addcontentsline{toc}{chapter}{#1}}
 \newcommand{\archiveproblems}[1]{\subsection*{#1}\phantomsection\addcontentsline{toc}{subsection}{#1}}
-\newcommand{\archivenote}[1]{\par\smallskip{\footnotesize\singlespacing\noindent #1\par}\smallskip}
+% Preserve detached notes at the foot of the page without interrupting a paragraph.
+\makeatletter
+\newcommand{\archivenote}[1]{\begingroup\let\@makefnmark\@empty\let\@thefnmark\@empty\H@@footnotetext{#1}\endgroup}
+\makeatother
 \newcommand{\archiveimage}[2]{\par\medskip{\centering\includegraphics[width=#1\linewidth,height=.68\textheight,keepaspectratio]{#2}\par}\smallskip}
 \newcommand{\archivecaption}[1]{\par{\small\centering #1\par}\medskip}
 \newcommand{\archiveindex}[1]{\par\hangindent=1em\noindent #1}
@@ -91,7 +94,7 @@
 \def\maxheight{\ifdim\Gin@nat@height>0.8\textheight 0.8\textheight\else\Gin@nat@height\fi}
 \makeatother
 \graphicspath{{images/}}
-\emergencystretch=3em
+\emergencystretch=6em
 \pagestyle{plain}
 \raggedbottom
 \makeatletter
@@ -106,12 +109,58 @@
 \patchcmd{\section}{\normalfont\Large\bfseries}{\normalfont\Large\bfseries\raggedright}{}{}
 \makeatother
 
+% Source PDF p. 1
 \title{Quantum Electrodynamics}
-\author{V. B. Berestetskii, E. M. Lifshitz and L. P. Pitaevskii}
-\date{Course of Theoretical Physics\\Volume 4}
+\author{\texorpdfstring{\emph{by}\\[.4em]V. B. Berestetskii, E. M. Lifshitz and L. P. Pitaevskii\\[.4em]\normalsize Institute of Physical Problems, U.S.S.R. Academy of Sciences}{V. B. Berestetskii, E. M. Lifshitz and L. P. Pitaevskii}}
+\date{Volume 4 of \emph{Course of Theoretical Physics}\\Second edition\\[1em]\emph{Translated from the Russian by}\\J. B. Sykes and J. S. Bell\\[1em]Pergamon Press\\\small Oxford \enspace New York \enspace Toronto \enspace Sydney \enspace Paris \enspace Frankfurt}
 \begin{document}
 \pagenumbering{gobble}
 \maketitle
+\clearpage
+% Source PDF p. 2
+\thispagestyle{empty}
+\begin{singlespace}
+\small
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.55\baselineskip}
+\begin{tabular}{@{}p{.23\linewidth}p{.73\linewidth}@{}}
+U.K. & Pergamon Press Ltd., Headington Hill Hall, Oxford OX3 0BW, England \\[.45em]
+U.S.A. & Pergamon Press Inc., Maxwell House, Fairview Park, Elmsford, New York 10523, U.S.A. \\[.45em]
+Canada & Pergamon Press Canada Ltd., Suite 104, 150 Consumers Rd., Willowdale, Ontario M2J 1P9, Canada \\[.45em]
+Australia & Pergamon Press (Aust.) Pty. Ltd., P.O. Box 544, Potts Point, N.S.W. 2011, Australia \\[.45em]
+France & Pergamon Press SARL, 24 rue des Ecoles, 75240 Paris, Cedex 05, France \\[.45em]
+\shortstack[l]{Federal Republic\\of Germany} & Pergamon Press GmbH, 6242 Kronberg-Taunus, Hammerweg 6, Federal Republic of Germany
+\end{tabular}
+
+Copyright \copyright{} 1982 Pergamon Press Ltd.
+
+\textit{All Rights Reserved. No part of this publication may be
+reproduced, stored in a retrieval system or transmitted in any form
+or by any means: electronic, electrostatic, magnetic tape, mechanical,
+photocopying, recording or otherwise, without permission in writing
+from the publishers.}
+
+First edition 1971, 1974 (as \textit{Relativistic Quantum Theory})\\
+Second edition 1982
+
+\textbf{British Library Cataloguing in Publication Data}\\
+Berestetskii, V. B.\\
+Quantum electrodynamics.---2nd ed.\\
+---(Course of theoretical physics; V.4)\\
+1. Quantum field theory\\
+I. Title \enspace II. Lifshitz, E. M.\\
+III. Pitaevskii, L. P. \enspace IV. Berestetskii, V. B.\\
+Relativistic quantum theory \enspace V. Series\\
+530.1'2 \enspace QC174.45
+
+ISBN 0-08-026503-0 (Hardcover)\\
+ISBN 0-08-026504-9 (Flexicover)
+
+Translated from \textit{Kvantovaya elektrodinamika}, published by
+Izdatel'stvo “Nauka”, Moscow, 1980.
+
+Printed in Great Britain by A. Wheaton \& Co. Exeter
+\end{singlespace}
 \clearpage
 \frontmatter
 \tableofcontents

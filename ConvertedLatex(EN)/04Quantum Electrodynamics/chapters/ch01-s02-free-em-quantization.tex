@@ -5,25 +5,23 @@ With the purpose of treating the electromagnetic field as a quantum object, it i
 
 Let \(\mathbf{A}(\mathbf{r}, t)\) be the vector potential of the free electromagnetic field, which satisfies the “transversality condition”
 \begin{equation*}\archiveformula{\operatorname{div} \mathbf{A} = 0.}\tag{2.1}\label{eq:2.1}\end{equation*}
-
 The scalar potential \(\Phi = 0\), and the fields E and H are
 \begin{equation*}\archiveformula{\mathbf{E} = - \dot{\mathbf{A}}, \quad \mathbf{H} = \operatorname{curl} \mathbf{A}.}\tag{2.2}\label{eq:2.2}\end{equation*}
-
 Maxwell's equations reduce to the wave equation for A:
 \begin{equation*}\archiveformula{\triangle \mathbf{A} - \partial^{2} \mathbf{A} / \partial t^{2} = 0.}\tag{2.3}\label{eq:2.3}\end{equation*}
 
-In classical electrodynamics (see Fields, \hyperref[sec:52]{\S~52}) the change to the description by means of a discrete set of variables is brought about by considering the field in a large but finite volume V.† The following is a brief résumé of the argument.
+In classical electrodynamics (see Fields, §52) the change to the description by means of a discrete set of variables is brought about by considering the field in a large but finite volume \(V\).\footnote{We shall take \(V=1\), in order to reduce the number of factors in the formulae.} The following is a brief résumé of the argument.
 
 The field in a finite volume can be expanded in terms of travelling plane waves, and its potential is then represented by a series
 \begin{equation*}\archiveformula{\mathbf{A} = \sum_{\mathbf{k}} \left(\mathbf{a}_{\mathbf{k}} e^{i \mathbf{k} \cdot \mathbf{r}} + \mathbf{a}_{\mathbf{k}}^{*} e^{- i \mathbf{k} \cdot \mathbf{r}}\right),}\tag{2.4}\label{eq:2.4}\end{equation*}
 where the coefficients \(a_{k}\) are functions of the time such that
 \begin{equation*}\archiveformula{\mathbf{a}_{\mathbf{k}} \sim e^{- i \omega t}, \quad \omega = | \mathbf{k} |.}\tag{2.5}\label{eq:2.5}\end{equation*}
-
 The condition \eqref{eq:2.1} shows that the complex vectors \(\mathbf{a}_{\mathbf{k}}\) are orthogonal to the corresponding wave vectors: \(\mathbf{a}_{\mathbf{k}} \cdot \mathbf{k} = 0\).
 
-The summation in \eqref{eq:2.4} is taken over an infinite discrete set of values of the wave vector (i.e. of its components \(k_{x}\), \(k_{y}\), \(k_{z}\) ). The change to an integral over a continuous distribution may be made by means of the expression \(d^{3}k/(2\pi)^{3}\) for the number of possible values of k belonging to the volume element \(d^{3}k = dk_{x}dk_{y}dk_{z}\) in k-space.
-
-\archivenote{\(\div\) We shall take V = 1, in order to reduce the number of factors in the formulae.}
+The summation in \eqref{eq:2.4} is taken over an infinite discrete set of values of the
+% Source PDF p. 20
+wave vector (i.e. of its components \(k_{x}\), \(k_{y}\), \(k_{z}\) ). The change to an integral over a continuous distribution may be made by means of the expression \(d^{3}k/(2\pi)^{3}\) for the number of possible values of k belonging to the volume element \(d^{3}k = dk_{x}dk_{y}dk_{z}\) in k-space.
+% The normalization volume is stated at its first use.
 
 % Source PDF p. 20
 If the vectors \(a_{k}\) are specified, the field in the volume considered is completely determined. Thus these quantities may be regarded as a discrete set of classical “field variables”. In order to explain the transition to the quantum theory, however, a further transformation of these variables is needed, whereby the field equations take a form analogous to the canonical equations (Hamilton’s equations) of classical mechanics. The canonical field variables are defined by
@@ -44,7 +42,7 @@ Thus the Hamiltonian is the sum of independent terms, each of which contains onl
 % Source PDF p. 21
 Let us now consider the quantization of the free electromagnetic field. The classical description of the field given above makes the manner of transition to the quantum theory obvious. We have now to use canonical variables (generalized coordinates \(Q_{k\alpha}\) and generalized momenta \(P_{k\alpha}\) ) as operators, with the commutation rule
 \begin{equation*}\archiveformula{\hat{P}_{\mathbf{k} \alpha} \hat{Q}_{\mathbf{k} \alpha} - \hat{Q}_{\mathbf{k} \alpha} \hat{P}_{\mathbf{k} \alpha} = - i;}\tag{2.9}\label{eq:2.9}\end{equation*}
-operators with different values of k and \(\alpha\) always commute. The potential A and, according to \eqref{eq:2.2}, the fields E and H likewise become (Hermitian) operators.
+operators with distinct mode labels \((\mathbf k,\alpha)\) always commute. The potential A and, according to \eqref{eq:2.2}, the fields E and H likewise become (Hermitian) operators.
 
 The consistent determination of the Hamiltonian requires the calculation of the integral
 \begin{equation*}\archiveformula{\hat{H} = \frac{1}{8 \pi} \int(\hat{\mathbf{E}}^{2} + \hat{\mathbf{H}}^{2}) d^{3} x,}\tag{2.10}\label{eq:2.10}\end{equation*}
@@ -54,19 +52,17 @@ which is, as we might have expected, exactly the same in form as the classical H
 
 The determination of the eigenvalues of this Hamiltonian involves no further calculation, since it is equivalent to the familiar problem of the energy levels of linear oscillators (QM, §23). We can therefore immediately write down the field energy levels:
 \begin{equation*}\archiveformula{E = \sum_{\mathbf{k}, \alpha} (N_{\mathbf{k} \alpha} + \frac{1}{2}) \omega ,}\tag{2.12}\label{eq:2.12}\end{equation*}
-where the \(N_{k\alpha}\) are integers.
+where the \(N_{k\alpha}\) are nonnegative integers.
 
 The further discussion of this formula will be left until \hyperref[sec:3]{\S~3}; here we shall write out the matrix elements of the quantities \(Q_{k\alpha}\), which can be done at once by means of the known formulae for the matrix elements of the coordinates of an oscillator (see QM, §23). The non-zero matrix elements are
 \begin{equation*}\archiveformula{\begin{array}{r l} \langle N_{\mathbf{k} \alpha} | Q_{\mathbf{k} \alpha} | N_{\mathbf{k} \alpha} - 1 \rangle & = \langle N_{\mathbf{k} \alpha} - 1 | Q_{\mathbf{k} \alpha} | N_{\mathbf{k} \alpha} \rangle \\ & = \sqrt{(N_{\mathbf{k} \alpha} / 2 \omega)}. \end{array}}\tag{2.13}\label{eq:2.13}\end{equation*}
-
 The matrix elements of the quantities \(P_{k\alpha} = \dot{Q}_{k\alpha}\) differ from those of \(Q_{k\alpha}\) only by a factor \(\pm i\omega\).
 
 In subsequent calculations, however, it will be more convenient to replace the quantities \(Q_{k\alpha}\) and \(P_{k\alpha}\) by the linear combinations \(\omega Q_{k\alpha} \pm iP_{k\alpha}\), which have non-zero matrix elements only for transitions \(N_{\mathbf{k}\alpha} \to N_{\mathbf{k}\alpha} \pm 1\). We therefore define the operators
 % Source PDF p. 22
 \begin{equation*}\archiveformula{\left. \begin{array}{l} \hat{c}_{\mathbf{k} \alpha} = \frac{1}{\sqrt{(2 \omega)}} (\omega \hat{Q}_{\mathbf{k} \alpha} + i \hat{P}_{\mathbf{k} \alpha}), \\ \hat{c}_{\mathbf{k} \alpha}^{+} = \frac{1}{\sqrt{(2 \omega)}} (\omega \hat{Q}_{\mathbf{k} \alpha} - i \hat{P}_{\mathbf{k} \alpha}); \end{array} \right\}}\tag{2.14}\label{eq:2.14}\end{equation*}
-the classical quantities \(c_{k\alpha}\), \(c_{k\alpha}^{*}\) are the same, apart from a factor \(\sqrt{(2\pi/\omega)}\), as the coefficients \(a_{k\alpha}\), \(a_{k\alpha}^{*}\) in the expansion \eqref{eq:2.4}. The matrix elements of these operators are
+the classical quantities obey \(a_{k\alpha}=\sqrt{2\pi/\omega}\,c_{k\alpha}\) and its complex conjugate in the expansion \eqref{eq:2.4}. The matrix elements of these operators are
 \begin{equation*}\archiveformula{\begin{array}{r l} \langle N_{\mathbf{k} \alpha} - 1 | \hat{c}_{\mathbf{k} \alpha} | N_{\mathbf{k} \alpha} \rangle & = \langle N_{\mathbf{k} \alpha} | \hat{c}_{\mathbf{k} \alpha}^{+} | N_{\mathbf{k} \alpha} - 1 \rangle \\ & = \sqrt{N_{\mathbf{k} \alpha}}. \end{array}}\tag{2.15}\label{eq:2.15}\end{equation*}
-
 The commutation rule for \(\hat{c}_{\mathbf{k}\alpha}\) and \(\hat{c}_{\mathbf{k}\alpha}^{+}\) is obtained by using the definitions \eqref{eq:2.14} and the rule \eqref{eq:2.9}:
 \begin{equation*}\archiveformula{\hat{c}_{\mathbf{k} \alpha} \hat{c}_{\mathbf{k} \alpha}^{+} - \hat{c}_{\mathbf{k} \alpha}^{+} \hat{c}_{\mathbf{k} \alpha} = 1.}\tag{2.16}\label{eq:2.16}\end{equation*}
 
@@ -74,7 +70,6 @@ For the vector potential, we return to an expansion of the type \eqref{eq:2.4}, 
 \begin{equation*}\archiveformula{\hat{\mathbf{A}} = \sum_{\mathbf{k}, \alpha} \left(\hat{c}_{\mathbf{k} \alpha} \mathbf{A}_{\mathbf{k} \alpha} + \hat{c}_{\mathbf{k} \alpha}^{+} \mathbf{A}_{\mathbf{k} \alpha}^{*}\right),}\tag{2.17}\label{eq:2.17}\end{equation*}
 where
 \begin{equation*}\archiveformula{\mathbf{A}_{\mathbf{k} \alpha} = \sqrt{(4 \pi)} \frac{\mathbf{e}^{(\alpha)}}{\sqrt{(2 \omega)}} e^{i \mathbf{k} \cdot \mathbf{r}}.}\tag{2.18}\label{eq:2.18}\end{equation*}
-
 The symbol \(\mathbf{e}^{(\alpha)}\) denotes the unit vectors in the direction of polarization of the oscillators; these vectors are perpendicular to the wave vector k, and for every k there are two independent polarizations.
 
 Similarly, for the operators \(\hat{E}\) and \(\hat{H}\) we write
@@ -83,22 +78,19 @@ with
 \begin{equation*}\archiveformula{\mathbf{E}_{\mathbf{k} \alpha} = i \omega \mathbf{A}_{\mathbf{k} \alpha}, \quad \mathbf{H}_{\mathbf{k} \alpha} = \mathbf{n} \times \mathbf{E}_{\mathbf{k} \alpha}, \quad \mathbf{n} = \mathbf{k} / \omega .}\tag{2.20}\label{eq:2.20}\end{equation*}
 
 The vectors \(A_{k\alpha}\) are mutually orthogonal, in the sense that
-\begin{equation*}\archiveformula{\int \mathbf{A}_{\mathbf{k} \alpha} \cdot \mathbf{A}_{\mathbf{k}^{\prime} \alpha^{\prime}}^{*} d^{3} x = \frac{2 \pi}{\omega} \delta_{\alpha \alpha^{\prime}} \delta_{\mathbf{k k}^{\prime}}.}\tag{2.21}\label{eq:2.21}\end{equation*}
-
+\begin{equation*}\archiveformula{\int \mathbf{A}_{\mathbf{k} \alpha} \cdot \mathbf{A}_{\mathbf{k}^{\prime} \alpha^{\prime}}^{*} d^{3} x = \frac{2 \pi}{\omega} \delta_{\alpha \alpha^{\prime}} \delta_{\mathbf{k}\mathbf{k}^\prime}.}\tag{2.21}\label{eq:2.21}\end{equation*}
 % Source PDF p. 23
 For, if \(A_{k\alpha}\) and \(A_{k'\alpha'}^{*}\) belong to different wave vectors, then their product contains a factor \(e^{i(\mathbf{k}-\mathbf{k}')\cdot\mathbf{r}}\), which gives zero on integration over the volume; if they differ only in polarization, \(\mathbf{e}^{(\alpha)}\cdot\mathbf{e}^{(\alpha')*}=0\), since the two independent directions of polarization are mutually orthogonal. Similar arguments apply to the vectors \(E_{k\alpha}\) and \(H_{k\alpha}\). They are conveniently normalized by imposing the condition
-\begin{equation*}\archiveformula{\frac{1}{4 \pi} \int \left(\mathbf{E}_{\mathbf{k} \alpha} \cdot \mathbf{E}_{\mathbf{k}^{\prime} \alpha^{\prime}}^{*} + \mathbf{H}_{\mathbf{k} \alpha} \cdot \mathbf{H}_{\mathbf{k}^{\prime} \alpha^{\prime}}^{*}\right) d^{3} x = \omega \delta_{\mathbf{k k}^{\prime}} \delta_{\alpha \alpha^{\prime}}.}\tag{2.22}\label{eq:2.22}\end{equation*}
+\begin{equation*}\archiveformula{\frac{1}{4 \pi} \int \left(\mathbf{E}_{\mathbf{k} \alpha} \cdot \mathbf{E}_{\mathbf{k}^{\prime} \alpha^{\prime}}^{*} + \mathbf{H}_{\mathbf{k} \alpha} \cdot \mathbf{H}_{\mathbf{k}^{\prime} \alpha^{\prime}}^{*}\right) d^{3} x = \omega \delta_{\mathbf{k}\mathbf{k}^\prime} \delta_{\alpha \alpha^{\prime}}.}\tag{2.22}\label{eq:2.22}\end{equation*}
 
 Substituting the operators \eqref{eq:2.19} in \eqref{eq:2.10}, and carrying out the integration by means of \eqref{eq:2.22}, we obtain the field Hamiltonian expressed in terms of the operators \(\hat{c}\), \(\hat{c}^{+}\):
 \begin{equation*}\archiveformula{\hat{H} = \sum_{\mathbf{k}, \alpha} \frac{1}{2} \omega (\hat{c}_{\mathbf{k} \alpha} \hat{c}_{\mathbf{k} \alpha}^{+} + \hat{c}_{\mathbf{k} \alpha}^{+} \hat{c}_{\mathbf{k} \alpha}).}\tag{2.23}\label{eq:2.23}\end{equation*}
-
 This operator is diagonal in the representation considered (the matrix elements of the operators \(\hat{c}\) and \(\hat{c}^{+}\) being given by \eqref{eq:2.15}), and its eigenvalues are of course \eqref{eq:2.12}.
 
 In the classical theory, the field momentum is defined as the integral
 \begin{equation*}\archiveformula{\mathbf{P} = \frac{1}{4 \pi} \int \mathbf{E} \times \mathbf{H} d^{3} x.}\end{equation*}
-
 In changing to the quantum theory, we replace \(\mathbf{E}\) and \(\mathbf{H}\) by the operators \eqref{eq:2.19}, and thus easily find
-\begin{equation*}\archiveformula{\hat{\mathbf{P}} = \sum_{\mathbf{k}, \alpha} \frac{1}{2} (\hat{\mathbf{P}}_{\mathbf{k} \alpha}^{2} + \omega^{2} \hat{Q}_{\mathbf{k} \alpha}^{2}) \mathbf{n},}\tag{2.24}\label{eq:2.24}\end{equation*}
+\begin{equation*}\archiveformula{\hat{\mathbf{P}} = \sum_{\mathbf{k}, \alpha} \frac{1}{2} (\hat P_{\mathbf{k}\alpha}^2 + \omega^{2} \hat{Q}_{\mathbf{k} \alpha}^{2}) \mathbf{n},}\tag{2.24}\label{eq:2.24}\end{equation*}
 in agreement with the familiar classical relationship between the energy and momentum of plane waves. The eigenvalues of this operator are
 \begin{equation*}\archiveformula{\mathbf{P} = \sum_{\mathbf{k}, \alpha} \mathbf{k} (N_{\mathbf{k} \alpha} + \frac{1}{2}).}\tag{2.25}\label{eq:2.25}\end{equation*}
 
@@ -112,7 +104,6 @@ In relativistic theory, it is convenient to put the description in a form which 
 
 For the operator \(\hat{A}\), the change to the Heisenberg representation amounts to replacing the factor \(e^{ik\cdot r}\) in each term of the sum \eqref{eq:2.17} by \(e^{i(\mathbf{k}\cdot\mathbf{r}-\omega t)}\), i.e. to regarding the \(A_{k\alpha}\) as the time-dependent functions
 \begin{equation*}\archiveformula{\mathbf{A}_{\mathbf{k} \alpha} = \sqrt{(4 \pi)} \frac{\mathbf{e}^{(\alpha)}}{\sqrt{(2 \omega)}} e^{- i (\omega t - \mathbf{k} \cdot \mathbf{r})}.}\tag{2.26}\label{eq:2.26}\end{equation*}
-
 This is easily proved by noticing that the matrix element of the Heisenberg operator for the transition \(i \rightarrow f\) must include a factor \(\exp\{-i(E_{i} - E_{f})t\}\), where \(E_{i}\) and \(E_{f}\) are the energies of the initial and final states (see QM, §13). For a transition in which \(N_{k}\) decreases or increases by 1, this factor becomes \(e^{-i\omega t}\) or \(e^{i\omega t}\) respectively, a condition which is satisfied by effecting the change mentioned above.
 
 Henceforward, in discussing both the electromagnetic field and particle fields, we shall always assume that the Heisenberg representation of operators is used.

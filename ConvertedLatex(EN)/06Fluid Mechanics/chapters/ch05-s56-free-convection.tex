@@ -1,18 +1,17 @@
 \setcounter{section}{55}\section{Free convection}\label{sec:56}
 
 % Source PDF p. 229
-We have seen in \hyperref[sec:3]{\S~3} that, if there is mechanical equilibrium in a fluid in a gravitational field, the temperature distribution can depend only on the altitude z: \(T = T(z)\). If the temperature distribution does not satisfy this condition, but is a function of the other coordinates also, then mechanical equilibrium in the fluid is not possible. Furthermore, even if \(T = T(z)\), mechanical equilibrium may still be impossible if the vertical temperature gradient is directed downwards and its magnitude exceeds a certain value (\hyperref[sec:4]{\S~4}).
+We have seen in \hyperref[sec:3]{\S~3} that, if there is mechanical equilibrium in a fluid in a gravitational field, the temperature distribution can depend only on the altitude z: \(T = T(z)\). If the temperature distribution does not satisfy this condition, but is a function of the other coordinates also, then mechanical equilibrium in the fluid is not possible. Furthermore, even if \(T = T(z)\), the equilibrium may be unstable if the vertical temperature gradient is directed downwards and its magnitude exceeds a certain value (\hyperref[sec:4]{\S~4}).
 
-The absence of mechanical equilibrium results in the appearance of internal currents in the fluid, which tend to mix the fluid and bring it to a constant temperature. Such motion in a gravitational field is called free convection.
+The absence or instability of mechanical equilibrium results in the appearance of internal currents in the fluid, which tend to mix the fluid and bring it to a constant temperature. Such motion in a gravitational field is called free convection.
 
 Let us derive the equations describing this convection. We shall suppose the fluid incompressible. This means that the pressure is supposed to vary only slightly through the fluid, so that the density change due to changes in pressure may be neglected. For example, in the atmosphere, where the pressure varies with height, this assumption means that we shall not consider columns of air of great height, in which the density varies considerably over the height of the column. The density change due to non-uniform heating of the fluid, of course, cannot be neglected; it results in the forces which bring about the convection.
 
 We write the variable temperature in the form \(T = T_{0} + T'\), where \(T_{0}\) is some constant mean temperature from which the variation \(T'\) is reckoned. We shall suppose that \(T'\) is small compared with \(T_{0}\).
 
 We write the fluid density also in the form \(\rho = \rho_0 + \rho'\), with \(\rho_0\) a constant. Since the temperature variation \(T'\) is small, the resulting density change \(\rho'\) is also small, and we can write
-\begin{equation*}\archiveformula{\rho^{\prime} = (\partial \rho_{0} / \partial T)_{p} T^{\prime} = - \rho_{0} \beta T^{\prime}.}\tag{56.1}\label{eq:56.1}\end{equation*}
-
-Here \(\beta = -(1 / \rho)\partial \rho /\partial T\) is the thermal-expansion coefficient of the fluid.\footnote{We shall assume that \(β\) > 0.}
+\begin{equation*}\archiveformula{\rho^{\prime} = (\partial \rho/\partial T)_{p} T^{\prime} = - \rho_{0} \beta T^{\prime}.}\tag{56.1}\label{eq:56.1}\end{equation*}
+Here \(\beta=-\rho_0^{-1}(\partial\rho/\partial T)_{p,0}\) is the thermal-expansion coefficient of the fluid.\footnote{We shall assume that \(β\) > 0.}
 
 In the pressure \(p = p_{0} + p'\), \(p_{0}\) is not constant. It is the pressure corresponding to mechanical equilibrium, when the temperature and density are constant and equal to \(T_{0}\) and \(\rho_{0}\) respectively. It varies with height according to the hydrostatic equation
 % Source PDF p. 230
@@ -24,33 +23,29 @@ In a fluid column with height h, the hydrostatic pressure drop is \(\rho_{0}gh\)
 where \(\Theta\) is a characteristic temperature difference.
 
 We start by transforming the Navier-Stokes equation, which has, in the presence of a gravitational field, the form
-\begin{equation*}\archiveformula{\partial \mathbf{v} / \partial t + (\mathbf{v} \cdot \mathbf{g r a d}) \mathbf{v} = - (1 / \rho) \mathbf{g r a d} p + v \triangle \mathbf{v} + \mathbf{g};}\end{equation*}
+\begin{equation*}\archiveformula{\partial \mathbf{v} / \partial t + (\mathbf{v} \cdot \operatorname{grad}) \mathbf{v} = - (1 / \rho) \operatorname{grad} p +\nu\triangle \mathbf{v} + \mathbf{g};}\end{equation*}
 this is obtained by adding the force g per unit mass to the right-hand side of equation \eqref{eq:15.7}. We now substitute \(p = p_{0} + p'\), \(\rho = \rho_{0} + \rho'\); to the first order of small quantities, we have
 \begin{equation*}\archiveformula{\frac{\operatorname{grad} p}{\rho} = \frac{\operatorname{grad} p_{0}}{\rho_{0}} + \frac{\operatorname{grad} p^{\prime}}{\rho_{0}} - \frac{\operatorname{grad} p_{0}}{\rho_{0}^{2}} \rho^{\prime},}\end{equation*}
 or, substituting \eqref{eq:56.1} and \eqref{eq:56.2},
 \begin{equation*}\archiveformula{\frac{\operatorname{grad} p}{\rho} = \mathbf{g} + \frac{\operatorname{grad} p^{\prime}}{\rho_{0}} + \mathbf{g} T^{\prime} \beta .}\end{equation*}
-
 With this expression, the Navier-Stokes equation gives
-\begin{equation*}\archiveformula{\partial \mathbf{v} / \partial t + (\mathbf{v} \cdot \mathbf{g r a d}) \mathbf{v} = - \mathbf{g r a d} (p^{\prime} / \rho) + v \triangle \mathbf{v} - \beta T^{\prime} \mathbf{g},}\tag{56.4}\label{eq:56.4}\end{equation*}
+\begin{equation*}\archiveformula{\partial \mathbf{v} / \partial t + (\mathbf{v} \cdot \operatorname{grad}) \mathbf{v} = - \operatorname{grad} (p^{\prime} / \rho) +\nu\triangle \mathbf{v} - \beta T^{\prime} \mathbf{g},}\tag{56.4}\label{eq:56.4}\end{equation*}
 where the suffix has been dropped from \(\rho_{0}\). In the thermal conduction equation \eqref{eq:50.2}, the viscosity term can be shown to be small in free convection compared with the other terms, and may therefore be omitted. We thus obtain
-\begin{equation*}\archiveformula{\partial T^{\prime} / \partial t + \mathbf{v} \cdot \mathbf{g r a d} T^{\prime} = \chi \triangle T^{\prime}.}\tag{56.5}\label{eq:56.5}\end{equation*}
-
+\begin{equation*}\archiveformula{\partial T^{\prime} / \partial t + \mathbf{v} \cdot \operatorname{grad} T^{\prime} = \chi \triangle T^{\prime}.}\tag{56.5}\label{eq:56.5}\end{equation*}
 Equations \eqref{eq:56.4} and \eqref{eq:56.5}, together with the equation of continuity div \(\mathbf{v} = 0\), form a complete system of equations governing free convection (A. Oberbeck 1879, J. Boussinesq 1903).
 
 For steady flow, the equations of convection become
-\begin{equation*}\archiveformula{(\mathbf{v} \cdot \mathbf{g r a d}) \mathbf{v} = - \mathbf{g r a d} (p^{\prime} / \rho) - \beta T^{\prime} \mathbf{g} + v \triangle \mathbf{v},}\tag{56.6}\label{eq:56.6}\end{equation*}
-\begin{equation*}\archiveformula{\mathbf{v} \cdot \mathbf{g r a d} T^{\prime} = \chi \triangle T^{\prime},}\tag{56.7}\label{eq:56.7}\end{equation*}
-\begin{equation*}\archiveformula{\mathbf{d i v} \mathbf{v} = 0.}\tag{56.8}\label{eq:56.8}\end{equation*}
-
-This system of five equations for the unknown functions v, \(p^{\prime}/\rho\) and \(T^{\prime}\) contains three parameters, v, \(\chi\) and \(\beta g\). Moreover, the solution will involve the characteristic length h and the temperature difference \(\Theta\). There is here no characteristic velocity, since there is no flow due to external forces, and the whole motion of the fluid is due to its non-uniform heating. From these quantities we can form two independent dimensionless combinations (the temperature is to be regarded as having a dimension of its own; see \hyperref[sec:53]{\S~53}), which are usually taken to be the Prandtl number \(P = v/\chi\) and the Rayleigh number†
+\begin{equation*}\archiveformula{(\mathbf{v} \cdot \operatorname{grad}) \mathbf{v} = - \operatorname{grad} (p^{\prime} / \rho) - \beta T^{\prime} \mathbf{g} +\nu\triangle \mathbf{v},}\tag{56.6}\label{eq:56.6}\end{equation*}
+\begin{equation*}\archiveformula{\mathbf{v} \cdot \operatorname{grad} T^{\prime} = \chi \triangle T^{\prime},}\tag{56.7}\label{eq:56.7}\end{equation*}
+\begin{equation*}\archiveformula{\operatorname{div} \mathbf{v} = 0.}\tag{56.8}\label{eq:56.8}\end{equation*}
+This system of five equations for the unknown functions v, \(p^{\prime}/\rho\) and \(T^{\prime}\) contains three parameters \(\nu\), \(\chi\) and \(\beta g\). Moreover, the solution will involve the characteristic length h and the temperature difference \(\Theta\). There is here no characteristic velocity, since there is no flow due to external forces, and the whole motion of the fluid is due to its non-uniform heating. From these quantities we can form two independent dimensionless combinations (the temperature is to be regarded as having a dimension of its own; see \hyperref[sec:53]{\S~53}), which are usually taken to be the Prandtl number \(P=\nu/\chi\) and the Rayleigh number\footnote{The Grashof number is \(G=\beta g\Theta h^3/\nu^2=\mathcal R/P\).}
 % Source PDF p. 231
-\begin{equation*}\archiveformula{\mathcal{R} = \beta \mathrm{g} \Theta h^{3} / v \chi .}\tag{56.9}\label{eq:56.9}\end{equation*}
+\begin{equation*}\archiveformula{\mathcal{R} = \frac{\beta g\Theta h^3}{\nu\chi} .}\tag{56.9}\label{eq:56.9}\end{equation*}
 
 The Prandtl number depends only on the properties of the fluid; the Rayleigh number is the chief characteristic of the convection as such.
 
 The similarity law for free convection is
-\begin{equation*}\archiveformula{\mathbf{v} = (v / h) \mathbf{f} (\mathbf{r} / h, \mathscr{R}, \mathrm{P}), \quad T = \Theta f (\mathbf{r} / h, \mathscr{R}, \mathrm{P}).}\tag{56.10}\label{eq:56.10}\end{equation*}
-
+\begin{equation*}\archiveformula{\mathbf v=(\nu/h) \mathbf{f} (\mathbf{r} / h, \mathscr{R}, \mathrm{P}), \quad T^\prime=\Theta f (\mathbf{r} / h, \mathscr{R}, \mathrm{P}).}\tag{56.10}\label{eq:56.10}\end{equation*}
 Two flows are similar if their Rayleigh and Prandtl numbers are the same. Convective heat transfer under gravity is again described by the Nusselt number \eqref{eq:53.7}, which is now a function of \(\mathcal{R}\) and P only.
 
-Convective flow may be either laminar or turbulent. The onset of turbulence is governed by the Rayleigh number: the convection becomes turbulent when R is very large.
+Convective flow may be either laminar or turbulent. The onset of turbulence is governed by the Rayleigh number: the convection becomes turbulent in appropriate geometries at sufficiently large \(\mathcal R\).

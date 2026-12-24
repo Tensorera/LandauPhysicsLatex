@@ -3,28 +3,22 @@
 % Source PDF p. 194
 1. 求驻点 (见 \hyperref[sec:10]{\S~10}) 附近的边界层厚度.
 
-\noindent \textbf{解:} 在驻点附近 (边界层以外), 流速是到该点的距离 \(x\) 的线性函数, 所以 \(U = \mathrm{const} \cdot x\). 对方程 \eqref{eq:39.5}, \eqref{eq:39.6} 中的各项进行估计, 得到表达式 \(\delta \sim (\nu / \mathrm{const})^{1/2}\). 因此, 驻点附近的边界层厚度是有限的.
+\textbf{解:} 在驻点附近 (边界层以外), 流速是到该点的距离 \(x\) 的线性函数, 所以 \(U = \mathrm{const} \cdot x\). 对方程 \eqref{eq:39.5}, \eqref{eq:39.6} 中的各项进行估计, 得到表达式 \(\delta \sim (\nu / \mathrm{const})^{1/2}\). 因此, 驻点附近的边界层厚度是有限的.
 
 2. 设两个不平行平板组成收缩渠道 (见 \hyperref[sec:23]{\S~23}), 求该渠道内的边界层流动 (K. 波尔豪森, 1921).
 
-\noindent \textbf{解:} 考虑一个平板上的边界层, 并且沿该平板的坐标 \(x\) 从相应角的顶点 \(O\) 算起 (见\hyperref[fig:8]{图 8}). 对于理想流体的运动, 我们应当有速度公式 \(U = Q / \alpha \rho x\), 它表示流量 \(Q\) 处处相同 ( \(\alpha\) 是两个平板之间的夹角). 因此, 方程 \eqref{eq:39.5} 的右侧应当是
+\textbf{解:} 考虑一个平板上的边界层, 并且沿该平板的坐标 \(x\) 从相应角的顶点 \(O\) 算起 (见\hyperref[fig:8]{图 8}). 对于理想流体的运动, 我们应当有速度公式 \(U = Q / \alpha \rho x\), 它表示流量 \(Q\) 处处相同 ( \(\alpha\) 是两个平板之间的夹角). 因此, 方程 \eqref{eq:39.5} 的右侧应当是
 \begin{equation*}\archiveformula{U \frac{\mathrm{d} U}{\mathrm{d} x} = - \frac{Q^{2}}{\alpha^{2} \rho^{2} x^{3}}.}\end{equation*}
-
 容易看出, 这时的方程 \eqref{eq:39.5}, \eqref{eq:39.6} 在变换 \(x \to ax\), \(y \to ay\), \(v_x \to v_x / a\), \(v_y \to v_y / a\) 下保持不变, 其中 \(a\) 是任意常数. 这表明, 可以寻求以下形式的 \(v_x\) 和 \(v_y\):
 \begin{equation*}\archiveformula{v_{x} = \frac{Q}{\alpha \rho x} f (\xi), \quad v_{y} = \frac{Q}{\alpha \rho x} f_{1} (\xi), \quad \xi = \frac{y}{x},}\end{equation*}
-
 它们在上述变化下也保持不变. 从连续性方程 \eqref{eq:39.6} 求出 \(f_{1} = \xi f\), 然后从 \eqref{eq:39.5} 得到函数 \(f(\xi)\) 的方程
 \begin{equation*}\archiveformula{\frac{\rho \nu \alpha}{Q} f^{\prime \prime} = 1 - f^{2}.}\tag{1}\end{equation*}
-
 边界条件 \eqref{eq:39.8} 表示, 应当成立 \(f(0) = 0\), \(f(\infty) = 1\). 方程 (1) 的首次积分是
 \begin{equation*}\archiveformula{\frac{\rho \nu \alpha}{2 Q} f^{\prime 2} = f - \frac{f^{3}}{3} + \mathrm{const.}}\end{equation*}
-
-\archivenote{① 本书不讨论可压缩流体的边界层理论，该理论要复杂得多，也不那么直观。在速度与声速相当（或超过声速）的情况下，就应当考虑可压缩性。这时，气体和被绕流物体的温度会剧烈上升，所以必须同时研究边界层中的运动方程和热交换方程。还可能有必要考虑气体的黏度和热导率对温度的依赖关系。}
-
+% 原注已归入引用处。
 % Source PDF p. 195
 既然当 \(y \to \infty\) 时函数 \(f\) 趋于1, 我们于是看出 \(f'\) 也趋于一个确定的极限, 并且这个极限只能是零. 由此确定const, 我们求出
 \begin{equation*}\archiveformula{\frac{\rho \nu \alpha}{2 Q} f^{\prime 2} = - \frac{1}{3} (f - 1)^{2} (f + 2).}\tag{2}\end{equation*}
-
 因为右侧在区间 \(0 \leqslant f \leqslant 1\) 上总是负的，所以必定应有 \(Q < 0\) ：所讨论的这种边界层只能出现在收缩渠道中（流动的雷诺数 \(Re = |Q| / \rho \alpha \nu\) 很大），而不能出现在扩散渠道中——这与 \hyperref[sec:23]{\S~23} 的结果一致。再积分一次，最后得到
 \begin{equation*}\archiveformula{f = 3 \tanh^{2} \left[ \ln (\sqrt{2} + \sqrt{3}) + \xi \sqrt{\frac{R e}{2}} \right] - 2.}\tag{3}\end{equation*}
 

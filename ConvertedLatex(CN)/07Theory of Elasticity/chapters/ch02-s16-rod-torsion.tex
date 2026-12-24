@@ -22,39 +22,32 @@
 
 知道了 \(\pmb{u}\) 之后就可以求出应变张量的分量. 因为在所研究的区域内 \(\pmb{u}\) 很小, 所以可以利用公式
 \begin{equation*}\archiveformula{u_{i k} = \frac{1}{2} \left(\frac{\partial u_{i}}{\partial x_{k}} + \frac{\partial u_{k}}{\partial x_{i}}\right),}\end{equation*}
-
 最后得到：
 \begin{equation*}\archiveformula{u_{x x} = u_{y y} = u_{x y} = u_{z z} = 0,}\end{equation*}
 % Source PDF p. 82
 \begin{equation*}\archiveformula{u_{x z} = \frac{\tau}{2} \left(\frac{\partial \psi}{\partial x} - y\right), \quad u_{y z} = \frac{\tau}{2} \left(\frac{\partial \psi}{\partial y} + x\right).}\tag{16.5}\label{eq:16.5}\end{equation*}
-
 我们注意到 \(u_{ll} = 0\) ，换句话说，扭转并不伴随体积的改变，亦即扭转是纯剪切形变.
 
 关于应力张量的分量,我们得到:
 \begin{equation*}\archiveformula{\sigma_{x x} = \sigma_{y y} = \sigma_{z z} = \sigma_{x y} = 0,}\end{equation*}
 \begin{equation*}\archiveformula{\sigma_{x z} = 2 \mu u_{x z} = \mu \tau \left(\frac{\partial \psi}{\partial x} - y\right), \quad \sigma_{y z} = 2 \mu u_{y z} = \mu \tau \left(\frac{\partial \psi}{\partial y} + x\right)}\tag{16.6}\label{eq:16.6}\end{equation*}
-
 (这里利用剪切模量 \(\mu\) 来代替 E 和 \(\sigma\) 比较方便). 因为只有 \(\sigma_{xz}\) 和 \(\sigma_{yz}\) 不为零, 所以一般平衡方程 \(\partial\sigma_{ik}/\partial x_{k}=0\) 现在归结为方程
 \begin{equation*}\archiveformula{\frac{\partial \sigma_{z x}}{\partial x} + \frac{\partial \sigma_{z y}}{\partial y} = 0.}\tag{16.7}\label{eq:16.7}\end{equation*}
-
 将式\eqref{eq:16.6}代入上式,我们得到扭转函数应该满足的方程:
 \begin{equation*}\archiveformula{\Delta \psi = 0,}\tag{16.8}\label{eq:16.8}\end{equation*}
 式中 \(\Delta\) 是二维拉普拉斯算子.
 
 但是,更为方便的是引进另一个辅助函数 \(\chi(x,y)\),其定义由以下等式给出
 \begin{equation*}\archiveformula{\sigma_{x z} = 2 \mu \tau \frac{\partial \chi}{\partial y}, \quad \sigma_{y z} = - 2 \mu \tau \frac{\partial \chi}{\partial x}.}\tag{16.9}\label{eq:16.9}\end{equation*}
-
 在杆截面的周线上这个函数满足更方便的边界条件(详见后述). 比较式\eqref{eq:16.9}和\eqref{eq:16.6}, 得到
 \begin{equation*}\archiveformula{\frac{\partial \psi}{\partial x} = y + 2 \frac{\partial \chi}{\partial y}, \quad \frac{\partial \psi}{\partial y} = - x - 2 \frac{\partial \chi}{\partial x}.}\tag{16.10}\label{eq:16.10}\end{equation*}
-
 将第一个等式对 \(y\) 求导数, 第二个等式对 \(x\) 求导数, 然后相减, 即得到关于函数 \(\chi\) 的方程:
 \begin{equation*}\archiveformula{\Delta \chi = - 1.}\tag{16.11}\label{eq:16.11}\end{equation*}
+
 为了确定杆表面的边界条件,我们注意到,因为杆很细,故作用于其侧表面的外力远小于杆内发生的内应力,因而在求边界条件时可以令外力等于零.这与我们在研究薄板弯曲时的情形完全类似.这样一来,在杆的侧表面上应有 \(\sigma_{ik}n_{k}=0\).由于z轴方向与杆轴一致,所以法向矢量n只有分量 \(n_{x},n_{y}\).因而这个等式归结为如下条件:
 \begin{equation*}\archiveformula{\sigma_{z x} n_{x} + \sigma_{z y} n_{y} = 0.}\end{equation*}
-
 将式\eqref{eq:16.9}代入上式,得到
 \begin{equation*}\archiveformula{\frac{\partial \chi}{\partial y} n_{x} - \frac{\partial \chi}{\partial x} n_{y} = 0.}\end{equation*}
-
 但是,杆的截平面边界线之法向矢量的分量为
 \begin{equation*}\archiveformula{n_{x} = - \frac{\mathrm{d} y}{\mathrm{d} l}, \quad n_{y} = \frac{\mathrm{d} x}{\mathrm{d} l},}\end{equation*}
 % Source PDF p. 83
@@ -62,7 +55,6 @@
 \begin{equation*}\archiveformula{\frac{\partial \chi}{\partial x} \mathrm{d} x + \frac{\partial \chi}{\partial y} \mathrm{d} y = \mathrm{d} \chi = 0,}\end{equation*}
 由此 \(\chi = \mathrm{const}\), 亦即在截面的边界上 \(\chi\) 是常数. 因为在式\eqref{eq:16.9}的定义中只引入了函数 \(\chi\) 的导数, 显然对于这个函数可以附加任意常数. 因而, 如果截面的边界是单连通的, 不失一般性, 可以令
 \begin{equation*}\archiveformula{\chi = 0}\tag{16.12}\label{eq:16.12}\end{equation*}
-
 作为方程\eqref{eq:16.11}的边界条件\footnote{用方程\eqref{eq:16.11}和边界条件\eqref{eq:16.12}确定扭转形变的问题与用方程\eqref{eq:14.9}确定均匀荷载下平面薄膜的弯曲形状问题在形式上是相同的.}.
 
 对于多连通的边界, 在构成截面边界的每一条闭合曲线上, \(\chi\) 具有不同的常数值. 因此, 只能在其中的一条边界曲线上, 例如在外边的边界 (\hyperref[fig:13]{图13}上的 \(C_0\) ) 上, 令 \(\chi\) 等于零. 在其它的边界上, \(\chi\) 的值由作为坐标函数的位移 \(u_z = \tau \psi(x, y)\) 的单值性条件来确定. 正因为扭转函数 \(\psi(x, y)\) 的单值性, 其微分 \(\mathrm{d}\psi\) 在闭路周线上的积分必须等于零. 因此, 借助于关系式\eqref{eq:16.10}, 我们有
@@ -76,32 +68,24 @@
 
 我们现在来确定受扭转杆的自由能. 体积自由能等于
 \begin{equation*}\archiveformula{F = \frac{\sigma_{i k} u_{i k}}{2} = \sigma_{x z} u_{x z} + \sigma_{y z} u_{y z} = \frac{1}{2 \mu} \left(\sigma_{x z}^{2} + \sigma_{y z}^{2}\right).}\end{equation*}
-
 将式\eqref{eq:16.9}代入,得
 \begin{equation*}\archiveformula{F = 2 \mu \tau^{2} \left[ \left(\frac{\partial \chi}{\partial x}\right)^{2} + \left(\frac{\partial \chi}{\partial y}\right)^{2} \right] \equiv 2 \mu \tau^{2} (\nabla \chi)^{2},}\end{equation*}
 式中符号 \(\nabla\) 表示二维梯度. 单位长度杆的扭转能, 可由上式遍及横截面面积的积
-
 \archivenote{指出这一问题的流体力学类比不无裨益:黏性流体在管截面的速度分布 \(v(x,y)\) 是由形如\eqref{eq:16.11}的方程确定的,在静止管壁上 v=0 则相当于边界条件\eqref{eq:16.12}(参看本教程第六卷 §17).}
-
 % Source PDF p. 84
 分求出,结果等于 \(C\tau^{2}/2\), 其中系数 C 为
 \begin{equation*}\archiveformula{C = 4 \mu \int(\nabla \chi)^{2} \mathrm{d} f,}\end{equation*}
-
 我们将 C 称为杆的扭转刚度. 杆的总弹性能等于沿其长度的积分
 \begin{equation*}\archiveformula{F_{\mathrm{rod}} = \frac{1}{2} \int C \tau^{2} \mathrm{d} z.}\tag{16.14}\label{eq:16.14}\end{equation*}
 
 写出
 \begin{equation*}\archiveformula{\left(\nabla \chi\right)^{2} = \nabla \cdot (\chi \nabla \chi) - \chi \Delta \chi = \nabla \cdot (\chi \nabla \chi) + \chi ,}\end{equation*}
-
 并将第一项的积分变换为沿杆截面的周线积分,则得到
 \begin{equation*}\archiveformula{C = 4 \mu \oint \chi \frac{\partial \chi}{\partial n} \mathrm{d} l + 4 \mu \int \chi \mathrm{d} f.}\tag{16.15}\label{eq:16.15}\end{equation*}
-
 如果截面的边界是单连通的,则边界条件 \(\chi=0\) 使第一项为零,上式变为
 \begin{equation*}\archiveformula{C = 4 \mu \int \chi \mathrm{d} x \mathrm{d} y.}\tag{16.16}\label{eq:16.16}\end{equation*}
-
 对于多连通的边界(见\hyperref[fig:13]{图13})，在外边的边界 \(C_{0}\) 上置 \(\chi=0\) ，并通过 \(\chi_{k}\) 表示内部边界 \(C_{k}\) 上 \(\chi\) 的常数值，借助于式\eqref{eq:16.13}我们得到
 \begin{equation*}\archiveformula{C = 4 \mu \sum_{k} \chi_{k} S_{k} + 4 \mu \int \chi \mathrm{d} x \mathrm{d} y}\tag{16.17}\label{eq:16.17}\end{equation*}
-
 (应当记住式\eqref{eq:16.15}中的第一项积分在边界 \(C_{0}\) 上按正向积分, 而在边界 \(C_{k}\) 上按反向积分).
 
 现在我们研究扭转中最通常的情形,亦即杆的一端固定不动而外力仅作用于另一端表面的情形,这些外力只使杆产生扭转,而没有任何其它的形变(例如弯曲形变).换句话说,它们组成了某个环绕固定杆杆轴的力偶,该力偶矩用 M 表示.
@@ -110,16 +94,12 @@
 \begin{equation*}\archiveformula{\delta \frac{1}{2} \int C \left(\frac{\mathrm{d} \varphi}{\mathrm{d} z}\right)^{2} \mathrm{d} z + \delta U = \int C \frac{\mathrm{d} \varphi}{\mathrm{d} z} \frac{\mathrm{d} \delta \varphi}{\mathrm{d} z} \mathrm{d} z + \delta U = 0,}\end{equation*}
 或者进行分部积分,得
 \begin{equation*}\archiveformula{- \int C \frac{\mathrm{d} \tau}{\mathrm{d} z} \delta \varphi \mathrm{d} z + \delta U + C \tau \delta \varphi = 0.}\end{equation*}
-
 上式左端的最后一项是在积分上下限处(即杆的两端面处)的差值.杆的一端,比如说下端固定,因而在那里 \(\delta\varphi=0\). 至于说到势能的变分 \(\delta U\), 将它取相反符号后便是外力转过角 \(\delta\varphi\) 时作的功. 由力学已知,旋转时力偶所作的功等于旋转角与力偶矩之积 \(M\delta\varphi\). 因为没有任何其它的外力,所以 \(\delta U=-M\delta\varphi\), 于是我们得
-
 % Source PDF p. 85
 到
-\begin{equation*}\archiveformula{\int C \frac{\mathrm{d} \tau}{\mathrm{d} z} \delta \varphi \mathrm{d} z + \delta \varphi (- M + C \tau) = 0.}\tag{16.18}\label{eq:16.18}\end{equation*}
-
+\begin{equation*}\archiveformula{-\int C \frac{\mathrm{d} \tau}{\mathrm{d} z} \delta \varphi \mathrm{d} z + \delta \varphi (- M + C \tau) = 0.}\tag{16.18}\label{eq:16.18}\end{equation*}
 上式左端第二项的取值为在积分上限处的值. 在对 \(\mathrm{dz}\) 的积分中, 变分 \(\delta \varphi\) 是任意的, 因而必须使 \(C\mathrm{d}\tau / \mathrm{d}z = 0\), 亦即
 \begin{equation*}\archiveformula{\tau = \mathrm{const.}}\tag{16.19}\label{eq:16.19}\end{equation*}
-
 于是，沿着杆的整个长度，单位长度上的扭转角是一常值。所以上端面相对于下端面的总旋转角等于扭转角 \(\tau\) 与杆长 \(l\) 之积 \(\tau l\) 。
 
 方程\eqref{eq:16.18}中的第二项也必须等于零,由此得到恒定扭转角的表达式:

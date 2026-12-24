@@ -1,7 +1,7 @@
 \setcounter{section}{139}\section{Nematic and cholesteric liquid crystals}\label{sec:140}
 
 % Source PDF p. 458
-The orientational symmetry of nematic liquid crystals is uniaxial: at every point in the liquid there is only one preferred direction of orientation of the molecules, namely that of axial symmetry. The macroscopic state of such a body can therefore be described by specifying one unit vector \(\mathbf{n}(\mathbf{r})\) at each point, having this preferred direction; it is called the director. In a complete equilibrium state the body is homogeneous, i.e. n = constant. Inhomogeneous distributions \(\mathbf{n}(\mathbf{r})\) describe various deformational states of the liquid crystal.
+In a uniaxial nematic, the local preferred orientation is specified by a unit director \(\mathbf n(\mathbf r)\). In the apolar phase \(\mathbf n\) and \(-\mathbf n\) are physically equivalent. Uniform \(\mathbf n\) is the bulk equilibrium in the absence of boundary constraints or a spontaneous twist; slow spatial variations describe elastic deformations.
 
 In a macroscopic deformation, \(\mathbf{n}(\mathbf{r})\) varies slowly through the body; the characteristic dimensions of the deformation are large compared with molecular dimensions. The derivatives of \(\mathbf{n}(\mathbf{r})\) with respect to the coordinates are therefore small quantities of an order that increases with that of the derivative. Representing the total free energy of the deformed liquid crystal (at a given temperature) as an integral \(F_{t} = \int F\mathrm{d}V\), we can expand the free energy density \(F\) in powers of the derivatives of \(\mathbf{n}(\mathbf{r})\) (C. W. Oseen, 1933; F. C. Frank, 1958).
 
@@ -15,12 +15,11 @@ and forming invariants from it by contraction with respect to pairs of suffixes 
 % Source PDF p. 459
 In this way we find the invariants
 \begin{equation*}\archiveformula{[ (\mathbf{n} \cdot \operatorname{grad}) \mathbf{n} ]^{2}, \quad \frac{\partial n_{k}}{\partial x_{i}} \frac{\partial n_{k}}{\partial x_{i}}, \quad (\operatorname{div} \mathbf{n})^{2}, \quad \frac{\partial n_{k}}{\partial x_{i}} \frac{\partial n_{i}}{\partial x_{k}}.}\end{equation*}
-
 The last two, however, differ only by a divergence:
 \begin{equation*}\archiveformula{\frac{\partial n_{i}}{\partial x_{i}} \frac{\partial n_{k}}{\partial x_{k}} - \frac{\partial n_{k}}{\partial x_{i}} \frac{\partial n_{i}}{\partial x_{k}} = \frac{\partial}{\partial x_{i}} \left(n_{i} \frac{\partial n_{k}}{\partial x_{k}} - n_{k} \frac{\partial n_{i}}{\partial x_{k}}\right),}\end{equation*}
-so that their contributions to the total free energy differ only by an integral over the surface of the body, which is of no interest here (J. L. Ericksen, 1962). The invariant \(^{†}\)
-\begin{equation*}\archiveformula{\frac{\partial n_{k}}{\partial x_{i}} \frac{\partial n_{k}}{\partial x_{i}} = (\mathbf{n} \cdot \operatorname{curl} \mathbf{n})^{2} + (\operatorname{div} \mathbf{n})^{2},}\end{equation*}
-and \((\mathbf{n}\cdot\text{curl}\mathbf{n})^{2}\) may therefore be taken as the independent invariant. Lastly, there is a pseudoscalar quadratic in the first derivatives: \((\mathbf{n}\cdot\text{curl}\mathbf{n})\) div n.\footnote{The product \((\mathbf{n}\cdot\text{grad})\mathbf{n}\cdot\text{curl}\mathbf{n}=0\), since from grad \(n^{2}=0\) it follows that \((\mathbf{n}\cdot\text{grad})\mathbf{n}=-\mathbf{n}\times\text{curl}\mathbf{n}\).}
+so that their contributions to the total free energy differ only by an integral over the surface of the body, which is of no interest here (J. L. Ericksen, 1962). The derivative invariant obeys the identity\footnote{The decomposition can be checked in components, with the \(z\) axis chosen along \(\mathbf n\) at the point. Then \(\partial_i n_z=0\) there.}
+\begin{equation*}\archiveformula{\begin{aligned}\partial_i n_k\,\partial_i n_k&=(\mathbf n\cdot\nabla\times\mathbf n)^2+|(\mathbf n\cdot\nabla)\mathbf n|^2+(\nabla\cdot\mathbf n)^2\\&\quad-\nabla\cdot\big[\mathbf n(\nabla\cdot\mathbf n)-(\mathbf n\cdot\nabla)\mathbf n\big].\end{aligned}}\end{equation*}
+Thus splay, twist and bend give three independent quadratic bulk invariants. A quadratic pseudoscalar is \((\mathbf n\cdot\nabla\times\mathbf n)(\nabla\cdot\mathbf n)\).\footnote{The other candidate \((\mathbf n\cdot\nabla)\mathbf n\cdot(\nabla\times\mathbf n)\) vanishes, since a unit director satisfies \((\mathbf n\cdot\nabla)\mathbf n=-\mathbf n\times(\nabla\times\mathbf n)\).}
 
 Scalars linear in the second derivatives are of the same order of smallness as the above, but integration by parts reduces all of them to forms quadratic in the first derivatives.
 
@@ -30,20 +29,17 @@ where \(b, a_{1}, a_{2}, a_{3}\) and \(a_{12}\) are (temperature-dependent) cons
 
 As already mentioned in \hyperref[sec:139]{\S~139}, the directions of n and -n are equivalent in all known liquid crystals of these types; to meet this condition, we must put \(a_{12}=0\). Moreover, if the symmetry elements of the crystal include planes, \(b=0\): since n·curl n is a pseudoscalar and the free energy is a true scalar, the coefficient \(b\) must be a pseudoscalar; but a medium having planes of symmetry cannot have pseudoscalar characteristics, since reflection in the plane would give \(b=-b\). Thus the free energy of a nematic liquid crystal is
 \begin{equation*}\archiveformula{F = F_{0} + \frac{1}{2} a_{1} (\operatorname{div} \mathbf{n})^{2} + \frac{1}{2} a_{2} (\mathbf{n} \cdot \operatorname{curl} \mathbf{n})^{2} + \frac{1}{2} a_{3} [ (\mathbf{n} \cdot \operatorname{grad}) \mathbf{n} ]^{2}.}\tag{140.2}\label{eq:140.2}\end{equation*}
-
 All three coefficients \(a_{1}\), \(a_{2}\), \(a_{3}\) must be positive. Then n = constant corresponds to the equilibrium state.
-
-\archivenote{† This is easily proved by expressing in components and taking the z-axis in the direction of n at the relevant point in space (then \(\partial n_{z}/\partial x_{l}=0\) ).}
+% The component check accompanies the corrected identity.
 
 % Source PDF p. 460
-If the liquid crystal does not have a plane of symmetry, then \(b \neq 0\). We can rewrite \eqref{eq:140.1} (with \(a_{12} = 0\) ) as
+A chiral liquid crystal can have \(b\ne0\)\footnote{An enantiopure chiral substance can have a nonzero \(b\). Opposite enantiomers have opposite signs of this coefficient.}. For \(a_{12}=0\) the free energy \eqref{eq:140.1} can then be written
 \begin{equation*}\archiveformula{F = F_{0} + \frac{1}{2} a_{1} (\operatorname{div} \mathbf{n})^{2} + \frac{1}{2} a_{2} (\mathbf{n} \cdot \operatorname{curl} \mathbf{n} + q_{0})^{2} + \frac{1}{2} a_{3} [ (\mathbf{n} \cdot \operatorname{grad}) \mathbf{n} ]^{2},}\tag{140.3}\label{eq:140.3}\end{equation*}
-where \(q_{0}=b/a_{2}\) (and the constant \(-b^{2}/2a_{2}\) is included in \(F_{0}\) ). The equilibrium state of such a substance corresponds to a distribution of directions of the director such that
+where \(q_0=b/a_2\) (and the constant \(-b^2/(2a_2)\) is included in \(F_{0}\) ). The equilibrium state of such a substance corresponds to a distribution of directions of the director such that
 \begin{equation*}\archiveformula{\operatorname{div} \mathbf{n} = 0, \quad (\mathbf{n} \cdot \text{ grad }) \mathbf{n} = 0, \quad \mathbf{n} \cdot \text{ curl }   \mathbf{n} = - q_{0}.}\end{equation*}
-
 These equations have the solutions
 \begin{equation*}\archiveformula{n_{x} = 0, \quad n_{y} = \cos q_{0} x, \quad n_{z} = \sin q_{0} x.}\tag{140.4}\label{eq:140.4}\end{equation*}
 
-This structure (corresponding to cholesteric liquid crystals) can be imagined as the result of a uniform twisting about the \(x\) -axis of a nematic medium originally oriented with \(\mathbf{n} =\) constant in one direction in the \(yz\) -plane. The orientational symmetry of a cholesteric crystal is periodic in one direction (the \(x\) -axis) in space, so that the correlation function \(\varrho_{12} = \varrho_{12}(x,\allowbreak \mathbf{r}_{12})\). The vector \(\mathbf{n}\) reverts to its original value after each interval of length \(2\pi / q_0\) along the \(x\) -axis; but since the directions of \(\mathbf{n}\) and \(-\mathbf{n}\) are physically equivalent, the actual period of repetition of the structure is \(\pi / q_0\). A structure of this type is usually said to be helicoidal.
+This structure (corresponding to cholesteric liquid crystals) can be imagined as the result of a uniform twisting about the \(x\) -axis of a nematic medium originally oriented with \(\mathbf{n} =\) constant in one direction in the \(yz\) -plane. The orientational symmetry of a cholesteric crystal is periodic in one direction (the \(x\) -axis) in space, so that the correlation function \(\varrho_{12} = \varrho_{12}(x,\allowbreak \mathbf{r}_{12})\). The vector \(\mathbf{n}\) reverts to its original value after each interval of length \(2\pi/|q_0|\) along the \(x\) -axis; but since the directions of \(\mathbf{n}\) and \(-\mathbf{n}\) are physically equivalent, the actual period of repetition of the structure is \(\pi/|q_0|\). A structure of this type is usually said to be helicoidal.
 
-The above theory is, of course, valid only if the period of the helicoidal structure is large in comparison with molecular dimensions. This condition is in fact satisfied in cholesteric liquid crystals (the period \(\pi/q_{0} \sim 10^{-5}\) cm).
+The above theory is, of course, valid only if the period of the helicoidal structure is large in comparison with molecular dimensions. This condition is in fact satisfied in cholesteric liquid crystals (the period \(\pi/|q_0|\sim10^{-5}\) cm).

@@ -9,26 +9,21 @@
 
 % Source PDF p. 145
 \begin{equation*}\archiveformula{m \frac{\mathrm{d} \pmb {v}_{0}}{\mathrm{d} t} = - \frac{\partial U}{\partial \pmb {r}}}\end{equation*}
-
 (我们在本节用下标 0 表示在惯性参考系中的物理量).
 
-现在我们研究在非惯性参考系中质点运动方程将具有的形式. 解决这个问题的出发点仍是最小作用量原理, 它的适用性不受参考系选择的限制, 同时, 拉格朗日方程
+现在我们研究在非惯性参考系\termEN{non-inertial frame of reference}中质点运动方程将具有的形式. 解决这个问题的出发点仍是最小作用量原理, 它的适用性不受参考系选择的限制, 同时, 拉格朗日方程
 \begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} \frac{\partial L}{\partial \boldsymbol{v}} = \frac{\partial L}{\partial \boldsymbol{r}}}\tag{39.2}\label{eq:39.2}\end{equation*}
-
 也同样有效.但拉格朗日函数已经不是\eqref{eq:39.1}的形式,为了求得它,需要对函数 \(L_{0}\) 进行必要的变换.
 
 我们分两步进行这个变换. 我们首先研究以平动速度 \(\mathbf{V}(t)\) 相对惯性参考系 \(K_{0}\) 运动的参考系 \(K'\). 质点相对参考系 \(K_{0}\) 和 \(K'\) 的速度 \(v_{0}\) 和 \(v'\) 之间的关系为
 \begin{equation*}\archiveformula{\boldsymbol{v}_{0} = \boldsymbol{v}^{\prime} + \boldsymbol{V} (t).}\tag{39.3}\label{eq:39.3}\end{equation*}
-
 将这个等式代入\eqref{eq:39.1}，可得在参考系 \(\mathbf{K}^{\prime}\) 中的拉格朗日函数
 \begin{equation*}\archiveformula{L^{\prime} = \frac{m v^{\prime 2}}{2} + m \boldsymbol{v}^{\prime} \cdot \mathbf{V} + \frac{m}{2} \mathbf{V}^{2} - U.}\end{equation*}
-
 但 \(V^{2}(t)\) 是时间的给定函数, 可以当作某个函数对时间的全导数, 所以上式中第3项可以略去. 其次, \(v' = dr' / dt\), 其中 \(r'\) 是质点在参考系 \(K'\) 中的径矢, 所以有
 \begin{equation*}\archiveformula{m \mathbf{V} (t) \cdot \mathbf{v}^{\prime} = m \mathbf{V} \cdot \frac{\mathrm{d} \mathbf{r}^{\prime}}{\mathrm{d} t} = \frac{\mathrm{d}}{\mathrm{d} t} (m \mathbf{V} \cdot \mathbf{r}^{\prime}) - m \mathbf{r}^{\prime} \cdot \frac{\mathrm{d} \mathbf{V}}{\mathrm{d} t}.}\end{equation*}
-
 代入拉格朗日函数并略去对时间的全导数项,最后可得
 \begin{equation*}\archiveformula{L^{\prime} = \frac{m v^{\prime 2}}{2} - m \boldsymbol{W} (t) \cdot \boldsymbol{r}^{\prime} - U,}\tag{39.4}\label{eq:39.4}\end{equation*}
-其中 \(W = dV/dt\) 是参考系 \(K'\) 的平动加速度.
+其中 \(W = dV/dt\) 是参考系 \(K'\) 的平动加速度\termEN{translational acceleration}.
 
 利用\eqref{eq:39.4}可得拉格朗日方程
 \begin{equation*}\archiveformula{m \frac{\mathrm{d} \boldsymbol{v}^{\prime}}{\mathrm{d} t} = - \frac{\partial U}{\partial \boldsymbol{r}^{\prime}} - m \boldsymbol{W} (t).}\tag{39.5}\label{eq:39.5}\end{equation*}
@@ -39,47 +34,36 @@
 
 质点相对参考系 \(K^{\prime}\) 的速度 \(v^{\prime}\) 等于相对参考系 K 的速度 v 加上随同参考系 K 转动的速度 \(\Omega \times r\):
 \begin{equation*}\archiveformula{\boldsymbol{v}^{\prime} = \boldsymbol{v} + \symbf{\Omega} \times \boldsymbol{r}}\end{equation*}
-
 (因为质点在参考系 K 和 \(K'\) 中的径矢 r 和 \(r'\) 相同). 将这个表达式代入拉格朗日
-
 % Source PDF p. 146
 函数\eqref{eq:39.4}，可得
 \begin{equation*}\archiveformula{L = \frac{m v^{2}}{2} + m \boldsymbol{v} \cdot (\symbf{\Omega} \times \boldsymbol{r}) + \frac{m}{2} (\symbf{\Omega} \times \boldsymbol{r})^{2} - m \boldsymbol{W} \cdot \boldsymbol{r} - U.}\tag{39.6}\label{eq:39.6}\end{equation*}
-
 这是在任意参考系(未必是惯性系)中质点的拉格朗日函数的一般形式.我们注意到,参考系转动导致拉格朗日函数中出现一个特别的项,它对质点速度是线性的.
 
 为了计算拉格朗日方程中的导数,我们写出全微分
 \begin{equation*}\archiveformula{\begin{array}{r l} \mathrm{d} L & = m \boldsymbol{v} \cdot \mathrm{d} \boldsymbol{v} + m \mathrm{d} \boldsymbol{v} \cdot (\symbf{\Omega} \times \boldsymbol{r}) + m \boldsymbol{v} \cdot (\symbf{\Omega} \times \mathrm{d} \boldsymbol{r}) + m (\symbf{\Omega} \times \boldsymbol{r}) \cdot (\symbf{\Omega} \times \mathrm{d} \boldsymbol{r}) - \\ & m \boldsymbol{W} \cdot \mathrm{d} \boldsymbol{r} - \frac{\partial U}{\partial \boldsymbol{r}} \cdot \mathrm{d} \boldsymbol{r} = m \boldsymbol{v} \cdot \mathrm{d} \boldsymbol{v} + m \mathrm{d} \boldsymbol{v} \cdot (\symbf{\Omega} \times \boldsymbol{r}) + \\ & m \mathrm{d} \boldsymbol{r} \cdot (\boldsymbol{v} \times \symbf{\Omega}) + m [ (\symbf{\Omega} \times \boldsymbol{r}) \times \symbf{\Omega} ] \cdot \mathrm{d} \boldsymbol{r} - m \boldsymbol{W} \cdot \mathrm{d} \boldsymbol{r} - \frac{\partial U}{\partial \boldsymbol{r}} \cdot \mathrm{d} \boldsymbol{r}. \end{array}}\end{equation*}
-
 合并包含 \(\mathrm{d}\pmb{v}\) 和 \(\mathrm{d}\pmb{r}\) 的项，可得
 \begin{equation*}\archiveformula{\frac{\partial L}{\partial \boldsymbol{v}} = m \boldsymbol{v} + m (\symbf{\Omega} \times \boldsymbol{r}), \quad \frac{\partial L}{\partial \boldsymbol{r}} = m (\boldsymbol{v} \times \symbf{\Omega}) + m [ (\symbf{\Omega} \times \boldsymbol{r}) \times \symbf{\Omega} ] - m \boldsymbol{W} - \frac{\partial U}{\partial \boldsymbol{r}}.}\end{equation*}
-
 将这些表达式代入\eqref{eq:39.2}，可得所要求的方程
 \begin{equation*}\archiveformula{m \frac{\mathrm{d} \boldsymbol{v}}{\mathrm{d} t} = - \frac{\partial U}{\partial \boldsymbol{r}} - m \boldsymbol{W} + m (\boldsymbol{r} \times \dot{\symbf{\Omega}}) + 2 m (\boldsymbol{v} \times \symbf{\Omega}) + m [ \symbf{\Omega} \times (\boldsymbol{r} \times \symbf{\Omega}) ].}\tag{39.7}\label{eq:39.7}\end{equation*}
 
-我们发现, 因参考系转动产生的“惯性力”由 3 部分组成. 力 \(m(\boldsymbol{r} \times \dot{\symbf{\Omega}})\) 与非匀速转动有关, 而其它两个部分即使在匀速转动时也存在. 力 \(2m(\boldsymbol{v} \times \symbf{\Omega})\) 称为科里奥利力, 与以前研究的所有 (非耗散) 力不同, 它依赖于质点的速度. 力 \(m[\symbf{\Omega} \times (\boldsymbol{r} \times \symbf{\Omega})]\) 称为离心力. 它位于过 \(\boldsymbol{r}\) 和 \(\symbf{\Omega}\) 的平面上, 垂直于转动轴 (即 \(\symbf{\Omega}\) 方向), 方向背离转动轴. 离心力的大小等于 \(m\rho\Omega^{2}\), 其中 \(\rho\) 是质点到转动轴的距离.
+我们发现, 因参考系转动产生的“惯性力”\termEN{inertia forces}由 3 部分组成. 力 \(m(\boldsymbol{r} \times \dot{\symbf{\Omega}})\) 与非匀速转动有关, 而其它两个部分即使在匀速转动时也存在. 力 \(2m(\boldsymbol{v} \times \symbf{\Omega})\) 称为科里奥利力\termEN{Coriolis force}, 与以前研究的所有 (非耗散) 力不同, 它依赖于质点的速度. 力 \(m[\symbf{\Omega} \times (\boldsymbol{r} \times \symbf{\Omega})]\) 称为离心力\termEN{centrifugal force}. 它位于过 \(\boldsymbol{r}\) 和 \(\symbf{\Omega}\) 的平面上, 垂直于转动轴 (即 \(\symbf{\Omega}\) 方向), 方向背离转动轴. 离心力的大小等于 \(m\rho\Omega^{2}\), 其中 \(\rho\) 是质点到转动轴的距离.
 
 我们现在考虑参考系没有平动加速度且匀速转动的特殊情况. 在\eqref{eq:39.6}和\eqref{eq:39.7}中令 \(\Omega = \mathrm{const}, W = 0\), 可得拉格朗日函数
 \begin{equation*}\archiveformula{L = \frac{m v^{2}}{2} + m \boldsymbol{v} \cdot (\symbf{\Omega} \times \boldsymbol{r}) + \frac{m}{2} (\symbf{\Omega} \times \boldsymbol{r})^{2} - U}\tag{39.8}\label{eq:39.8}\end{equation*}
-
 以及运动方程
 \begin{equation*}\archiveformula{m \frac{\mathrm{d} \boldsymbol{v}}{\mathrm{d} t} = - \frac{\partial U}{\partial \boldsymbol{r}} + 2 m (\boldsymbol{v} \times \symbf{\Omega}) + m [ \symbf{\Omega} \times (\boldsymbol{r} \times \symbf{\Omega}) ].}\tag{39.9}\label{eq:39.9}\end{equation*}
-
 我们计算这种情况下质点的能量. 将
 \begin{equation*}\archiveformula{\boldsymbol{p} = \frac{\partial L}{\partial \boldsymbol{v}} = m \boldsymbol{v} + m (\symbf{\Omega} \times \boldsymbol{r})}\tag{39.10}\label{eq:39.10}\end{equation*}
-
 代入 \(E = \pmb{p} \cdot \pmb{v} - L\) ，可得
 % Source PDF p. 147
 \begin{equation*}\archiveformula{E = \frac{m v^{2}}{2} - \frac{m}{2} (\pmb {\Omega} \times \pmb {r})^{2} + U.}\tag{39.11}\label{eq:39.11}\end{equation*}
-
 应该注意,能量中没有速度的线性项.参考系的转动导致能量中出现仅依赖于质点坐标且正比于速度平方的附加项.这个附加势能 \(-(m/2)(\Omega \times r)^{2}\) 称为离心势能.
 
-质点相对匀速转动参考系的速度 v 与相对惯性参考系 \(K_{0}\) 的速度 \(v_{0}\) 的关系为
+质点相对匀速转动参考系\termEN{uniformly rotating frame of reference}的速度 v 与相对惯性参考系 \(K_{0}\) 的速度 \(v_{0}\) 的关系为
 \begin{equation*}\archiveformula{\boldsymbol{v}_{0} = \boldsymbol{v} + \symbf{\Omega} \times \boldsymbol{r}.}\tag{39.12}\label{eq:39.12}\end{equation*}
 所以质点在参考系 K 中的动量 p（参见\eqref{eq:39.10}）等于质点在惯性参考系 \(K_{0}\) 中的动量 \(p_{0}=m v_{0}\). 同时相应的角动量 \(M=r\times p\) 和 \(M_{0}=r\times p_{0}\) 也相等. 但质点在参考系 K 和 \(K_{0}\) 中的能量不同. 由\eqref{eq:39.12}求出 v 代入\eqref{eq:39.11}，可得
 \begin{equation*}\archiveformula{E = \frac{m v_{0}^{2}}{2} - m \boldsymbol{v}_{0} \cdot (\symbf{\Omega} \times \boldsymbol{r}) + U = \frac{m v_{0}^{2}}{2} + U - m (\boldsymbol{r} \times \boldsymbol{v}_{0}) \cdot \symbf{\Omega}.}\end{equation*}
-
 前两项是质点在惯性参考系 \(\mathrm{K}_0\) 中的能量 \(E_0\). 在最后一项中代入角动量, 可得
 \begin{equation*}\archiveformula{E = E_{0} - \boldsymbol{M} \cdot \symbf{\Omega}.}\tag{39.13}\label{eq:39.13}\end{equation*}
-
 这个公式确定了转换到匀速转动参考系时的能量的变换规律.虽然推导是对一个质点的情况进行的,但是可以直接推广到任意质点系,并得到相同的公式\eqref{eq:39.13}.

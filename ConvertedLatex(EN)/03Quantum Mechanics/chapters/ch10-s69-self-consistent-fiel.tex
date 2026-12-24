@@ -3,14 +3,14 @@
 % Source PDF p. 271
 Schrödinger's equation for atoms containing more than one electron cannot be solved in an analytical form. Approximate methods of calculating the energies and wave functions of the stationary states of the atoms are therefore important. The most important of these methods is what is called the self-consistent field method. The idea of this method consists in regarding each electron in the atom as being in motion in the "self-consistent field" due to the nucleus together with all the other electrons.
 
-As an example, let us consider the helium atom, restricting ourselves to those terms (with both the electrons are in \(s\) states (with or without the same \(n\) ); the states of the whole atom will then be \(S\) states also. Let \(\psi_{1}(r_{1})\) and \(\psi_{2}(r_{2})\) be the wave functions of the electrons; in the \(s\) states they are functions only of the distances \(r_{1}, r_{2}\) of the electrons from the nuclei. The wave function \(\psi(r_{1}, r_{2})\) of the atom as a whole is a symmetrized
-\begin{equation*}\archiveformula{\psi = \psi_{1} (r_{1}) \psi_{2} (r_{2}) + \psi_{1} (r_{2}) \psi_{2} (r_{1})}\tag{69.1}\label{eq:69.1}\end{equation*}
+As an example, let us consider the helium atom, restricting ourselves to those terms in which both electrons are in \(s\) states (with or without the same \(n\) ); the states of the whole atom will then be \(S\) states also. Let \(\psi_{1}(r_{1})\) and \(\psi_{2}(r_{2})\) be the wave functions of the electrons; in the \(s\) states they are functions only of the distances \(r_{1}, r_{2}\) of the electrons from the nucleus. The wave function \(\psi(r_{1}, r_{2})\) of the atom as a whole is a symmetrized
+\begin{equation*}\archiveformula{\psi\propto\psi_1 (r_{1}) \psi_{2} (r_{2}) + \psi_{1} (r_{2}) \psi_{2} (r_{1})}\tag{69.1}\label{eq:69.1}\end{equation*}
 or antisymmetrized
-\begin{equation*}\archiveformula{\psi = \psi_{1} (r_{1}) \psi_{2} (r_{2}) - \psi_{1} (r_{2}) \psi_{2} (r_{1})}\tag{69.2}\label{eq:69.2}\end{equation*}
-\archivenote{for \(S = 0\): \(\Delta_0 = -0.140\), \(\Delta_1 = +0.012\), \(\Delta_2 = -0.0022\);}
-\archivenote{for \(S = 1: \Delta_0 = -0.296,\allowbreak \Delta_1 = -0.068,\allowbreak \Delta_2 = -0.0029\)}
+\begin{equation*}\archiveformula{\psi\propto\psi_1 (r_{1}) \psi_{2} (r_{2}) - \psi_{1} (r_{2}) \psi_{2} (r_{1})}\tag{69.2}\label{eq:69.2}\end{equation*}
+% The measured singlet correction is in the footnote in § 68.
+% The measured triplet correction is in the footnote in § 68.
 % Source PDF p. 272
-product of the two functions, according as we are concerned with states of total spin\footnote{The states of the helium atom with S = 0 are usually called parahelium states, and those with S = 1 orthohelium states.} S = 0 or S = 1. We shall consider the second of these. The functions \(\psi_{1}\) and \(\psi_{2}\) can then be regarded as orthogonal.‡
+product of the two functions, according as we are concerned with states of total spin\footnote{The states of the helium atom with S = 0 are usually called parahelium states, and those with S = 1 orthohelium states.} S = 0 or S = 1. We shall consider the second of these. The functions \(\psi_{1}\) and \(\psi_{2}\) can then be regarded as orthogonal and normalized.\footnote{Orbitals obtained from different self-consistent equations need not be orthogonal. In \eqref{eq:69.2}, adding a multiple of \(\psi_1\) to \(\psi_2\) leaves the antisymmetrized product unchanged. The orbitals can therefore be orthogonalized and the determinant normalized.}
 
 Let us try to determine the function of the form \eqref{eq:69.2} which is the best approximation to the true wave function of the atom. To do so, it is natural to start from the variational principle, allowing only functions of the form \eqref{eq:69.2} to be considered; this method was proposed by V. A. Fok (1930).
 
@@ -18,27 +18,23 @@ As we know, Schrödinger's equation can be obtained from the variational princip
 \begin{equation*}\archiveformula{\iint \psi^{*} \hat{H} \psi \mathrm{d} V_{1} \mathrm{d} V_{2} = \text{ minimum },}\end{equation*}
 with the additional condition
 \begin{equation*}\archiveformula{\iint | \psi |^{2} \mathrm{d} V_{1} \mathrm{d} V_{2} = 1}\end{equation*}
-
 (the integration is extended over the coordinates of both electrons in the helium atom). The variation gives the equation
 \begin{equation*}\archiveformula{\iint \delta \psi^{*} (\hat{H} - E) \psi \mathrm{d} V_{1} \mathrm{d} V_{2} = 0,}\tag{69.3}\label{eq:69.3}\end{equation*}
-and hence, with an arbitrary variation of the wave function \(\psi\), we obtain the usual Schrödinger's equation. In the self-consistent field method, the expression \eqref{eq:69.2} for \(\psi\) is substituted in \eqref{eq:69.3}, and the variation is effected with respect to the functions \(\psi_1\) and \(\psi_2\) separately. In other words, we seek an extremum of the integral with respect to functions \(\psi\) of the form \eqref{eq:69.2}; as a result we obtain, of course, an inexact eigenvalue of the energy and an inexact wave function, but the best of the functions that can be represented in this form.
+and hence, with an arbitrary variation of the wave function \(\psi\), we obtain the usual Schrödinger's equation. In the self-consistent field method, the expression \eqref{eq:69.2} for \(\psi\) is substituted in \eqref{eq:69.3}, and the variation is effected with respect to the functions \(\psi_1\) and \(\psi_2\) separately. In other words, we seek an extremum of the integral with respect to functions \(\psi\) of the form \eqref{eq:69.2}; the stationary value is an approximation to the energy in the chosen symmetry class. Minimization selects the lowest energy among these trial functions.
 
-The Hamiltonian for the helium atom is of the form||
-\begin{equation*}\archiveformula{\hat{H} = \hat{H}_{1} + \hat{H}_{2} + 1 / r_{12}, \quad \hat{H}_{1} = - \frac{1}{2} \triangle_{1} - 2 / r_{1},}\tag{69.4}\label{eq:69.4}\end{equation*}
-where \(r_{12}\) is the distance between the electrons. Substituting \eqref{eq:69.2} in \eqref{eq:69.3}, carrying out the variation, and equating to zero the coefficients of \(\delta\psi_{1}\) and \(\delta\psi_{2}\) in the integrand, we easily obtain the following equations:
+The Hamiltonian for the helium atom is of the form\footnote{Atomic units are used in this section and its problems.}
+\begin{equation*}\archiveformula{\hat{H} = \hat{H}_{1} + \hat{H}_{2} + 1 / r_{12}, \quad \hat H_a=-\frac12\Delta_a-\frac2{r_a}\quad(a=1,2),}\tag{69.4}\label{eq:69.4}\end{equation*}
+where \(r_{12}\) is the distance between the electrons. Substituting \eqref{eq:69.2} in \eqref{eq:69.3}, carrying out the variation, and equating to zero the coefficients of the variations of the real orbitals \(\psi_1,\psi_2\) in the integrand, we easily obtain the following equations:
 \begin{equation*}\archiveformula{\begin{array}{r l} & {[ \frac{1}{2} \triangle + 2 / r + E - H_{22} - G_{22} (r) ] \psi_{1} (r) + [ H_{12} + G_{12} (r) ] \psi_{2} (r) = 0,} \\ & {[ \frac{1}{2} \triangle + 2 / r + E - H_{11} - G_{11} (r) ] \psi_{2} (r) + [ H_{12} + G_{12} (r) ] \psi_{1} (r) = 0,} \end{array}}\tag{69.5}\label{eq:69.5}\end{equation*}
 where
 \begin{equation*}\archiveformula{G_{a b} (r_{1}) = \int \psi_{a} (r_{2}) \psi_{b} (r_{2}) d V_{2} / r_{12},}\end{equation*}
 \begin{equation*}\archiveformula{H_{a b} = \int \psi_{a} [ - \frac{1}{2} \triangle - 2 / r ] \psi_{b} d V (a, b = 1, 2).}\tag{69.6}\label{eq:69.6}\end{equation*}
-
-\archivenote{The wave functions \(\psi_{1},\psi_{2},\ldots\) of the various states of the electron which are obtained by the self-consistent field method are not in general orthogonal, since they are solutions of different equations, not of the same equation. In \eqref{eq:69.2}, however, without altering the function \(\psi\) of the whole atom, we can replace \(\psi_{2}\) by \(\psi_{2}^{*} = \psi_{4} + \text{constant} \times \psi_{1}\); by an appropriate choice of the constant, we can always ensure that \(\psi_{1}\) and \(\psi_{2}^{*}\) are orthogonal.}
-
-\archivenote{In this section (including the Problems) we use atomic units.}
-
+% Orthogonalization is explained in the footnote to the triplet construction.
+% The units are stated beside (69.4).
 % Source PDF p. 273
-These are the final equations resulting from the self-consistent field method; they can, of course, be solved only numerically.†
+These are the final equations resulting from the self-consistent field method; they can, of course, be solved only numerically.\footnote{Comparison with spectroscopy gives an accuracy of roughly 5 per cent for light atoms in the calculations discussed here, and sometimes better. For more complex atoms the error can be comparable with adjacent level spacings and can change their order.}
 
-The equations are similarly derived in more complex cases. The wave function of the atom to be substituted in the integral in the variational principle is in the form of a linear combination of products of the wave functions of the individual electrons. This combination must be so chosen that, firstly, its permutational symmetry corresponds to the total spin S of the state of the atom considered and, secondly, it corresponds to the given value of the total orbital angular momentum L of the atom.
+The equations are similarly derived in more complex cases. The wave function of the atom to be substituted in the integral in the variational principle is in the form of a linear combination of products of the wave functions of the individual electrons. This combination must be so chosen that, firstly, its permutational symmetry corresponds to the total spin S of the state of the atom considered and, secondly, it corresponds to the given value of the total orbital angular momentum \(L\) of the atom.\footnote{Kaplan’s book, cited in \hyperref[sec:63]{\S~63}, gives general constructions for many-electron states in a central field.}
 
 By using, in the variational principle, the wave function having the necessary permutational symmetry, we automatically take account of the exchange interaction of the electrons in the atom. Simpler equations (though leading to less accurate results) are obtained if we neglect the exchange interaction and also the dependence on L of the energy of the atom for a given electron configuration (D. R. Hartree 1928). As an example, let us again consider the helium atom; we can then write the equations for the wave functions of the electrons immediately in the form of ordinary Schrödinger's equations:
 \begin{equation*}\archiveformula{[ \frac{1}{2} \triangle_{a} + E_{a} - V_{a} (r_{a}) ] \psi_{a} (r_{a}) = 0 \quad (a = 1, 2),}\tag{69.7}\label{eq:69.7}\end{equation*}

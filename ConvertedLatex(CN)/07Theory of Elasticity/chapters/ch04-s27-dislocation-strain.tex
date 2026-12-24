@@ -6,9 +6,7 @@
 设想往\hyperref[fig:22]{图22}所示的晶格截面中插入一个“额外”的晶体半平面，即在此图中的 \(yz\) 平面的上半部分.该半平面的边缘（即与图平面垂直的 \(z\) 轴）在此情况下被称作刃型位错或简称刃位错.在位错近旁，晶格结构的畸变很大，但在几个晶格周期数量级的距离之外，晶格平面之间就已能基本正常地连接.不过，在远离位错的地方仍会存在形变.这一点可以通过在 \(xy\) 平面上沿绕坐标原点所作的经过晶格格点的封闭曲线清楚地看出来：如果用矢量 \(\pmb{u}\) 定义每一格点偏离其理想晶格位置的位移，则在绕封闭曲线一周后，这一矢量的增量并不为零，而是增加了沿 \(x\) 轴的一个晶格周期.
 
 另一类型的位错可以想象为以下操作的结果:先将晶格沿半平面“切开”,然后将切口两侧的两部分晶格平行于切口边线相对移动一个晶格周期,这种类型的位错称作螺型位错或简称螺位错.此类位错的存在将晶格中的晶体平面变成了螺旋面,宛若没有台阶的旋梯.沿绕位错线(螺旋面的轴)的封闭曲线转一圈,格点的位移矢量将会增加平行于轴的一个晶格周期.\hyperref[fig:23]{图23}给出了上述切割
-
 \archivenote{① 本章是与科谢维奇(A. M. Косевич)共同撰写的.}
-
 % Source PDF p. 138
 操作的示意.
 
@@ -31,27 +29,21 @@
 % Source PDF p. 139
 为了今后方便,引入符号
 \begin{equation*}\archiveformula{w_{i k} = \frac{\partial u_{k}}{\partial x_{i}},}\tag{27.2}\label{eq:27.2}\end{equation*}
-
 借助于该符号,条件\eqref{eq:27.1}可写为如下形式:
 \begin{equation*}\archiveformula{\oint_{L} w_{i k} \mathrm{d} x_{i} = - b_{k}.}\tag{27.3}\label{eq:27.3}\end{equation*}
-
 习惯上把非对称张量 \(w_{ik}\) 称作畸变张量, 其对称部分给出通常的应变张量
 \begin{equation*}\archiveformula{u_{i k} = \frac{1}{2} (w_{i k} + w_{k i}).}\tag{27.4}\label{eq:27.4}\end{equation*}
 与多值函数 \(\boldsymbol{u}(\boldsymbol{r})\) 相反, 张量 \(w_{ik}\) 与 \(u_{ik}\) 是坐标的单值函数.
 
 条件\eqref{eq:27.3}可以写作微分形式.为此我们将沿回路 \(L\) 的线积分变换为对张在这个回路上的某一表面的面积分：\footnote{根据斯托克斯定理,变换是通过代换}
 \begin{equation*}\archiveformula{\oint_{L} w_{m k} \mathrm{d} x_{m} = \oint_{S_{L}} e_{i l m} \frac{\partial w_{m k}}{\partial x_{l}} \mathrm{d} f_{i}.}\tag{27.5}\label{eq:27.5}\end{equation*}
-
 由于张量 \(e_{ilm}\) 对指标 \(l, m\) 反对称，而 \(\frac{\partial w_{mk}}{\partial x_l} = \frac{\partial^2 u_k}{\partial x_l \partial x_m}\) 对于这些指标是对称的，故除去表面 \(S_L\) 与曲线 \(D\) 的交点之外，被积函数的表达式处处恒等于零；在奇点连成的曲线——位错线上，将 \(w_{mk}\) 表示为导数\eqref{eq:27.2}的形式失去意义\footnote{如果位错线终止在晶体内部某一点，则可选取表面 \(S_{L}\) 使之将该点包住但又不与位错线 \(D\) 相交.此时积分\eqref{eq:27.5}为零，与给定条件矛盾.}。在这些点上确定量 \(w_{ik}\) 要借助于相应的 \(\delta\) 函数，以使得积分\eqref{eq:27.5}具有所需值 \(b_k\) 。令 \(\pmb{\xi}\) 是在垂直于矢量 \(\pmb{\tau}\) 的平面上从位错轴给定点出发的二维径矢，这一平面的面元可通过表面 \(S_L\) 的面元 \(\mathrm{df}\) 表示为 \(\pmb{\tau} \cdot \mathrm{df}\) 。根据二维 \(\delta\) 函数 \(\delta(\pmb{\xi})\) 的定义，我们有
 \begin{equation*}\archiveformula{\int \delta(\symbf{\xi}) \boldsymbol{\tau} \cdot \mathrm{d} \boldsymbol{f} = \tau_{i} \int_{S_{L}} \delta(\symbf{\xi}) \mathrm{d} f_{i} = 1.}\end{equation*}
-
 因此，十分清楚，为了取得所需结果，应当取
 \begin{equation*}\archiveformula{e_{i l m} \frac{\partial w_{m k}}{\partial x_{l}} = - \tau_{i} b_{k} \delta(\symbf{\xi}).}\tag{27.6}\label{eq:27.6}\end{equation*}
-
 这正是我们所要求的条件\eqref{eq:27.3}的微分表示.
 
 \begin{equation*}\archiveformula{\mathrm{d} x_{m} \rightarrow e_{i l m} \mathrm{d} f_{i} \frac{\partial}{\partial x_{l}}}\end{equation*}
-
 \archivenote{实现的，其中 \(e_{ilm}\) 为单位反对称张量， \(\mathrm{df}\) 为面元.记住形如 \(e_{ilm}a_i b_l\) 的表达式是矢量 \(\pmb{a}\) 与 \(\pmb{b}\) 的矢量积的 \((\pmb {a}\times\) \(\pmb {b})_m\) 分量.}
 
 % Source PDF p. 140
@@ -59,34 +51,30 @@
 
 我们不去求平衡方程的多值解, 而是把 \(\boldsymbol{u}(\boldsymbol{r})\) 看作在位错环 D 所支撑的任意选定曲面 \(S_{D}\) 上具有给定跃变 b 的单值函数. 如果 \(u_{+}\) 和 \(u_{-}\) 分别对应于在 \(S_{D}\) 面间断的位移函数处于上岸与下岸之值, 那么有
 \begin{equation*}\archiveformula{\boldsymbol{u}_{+} - \boldsymbol{u}_{-} = \boldsymbol{b}.}\tag{27.7}\label{eq:27.7}\end{equation*}
+
 这里的上岸和下岸已在\hyperref[fig:24]{图24}中予以定义. \hyperref[fig:24]{图24}给出的与切线 \(\pmb{\tau}\) 成所示指向关系的表面 \(S_{D}\) 的法线 \(\pmb{n}\) 给出了由下岸指向上岸的方向. 沿回路 \(L\) 由上岸至下岸的积分则由具有正确符号的式\eqref{eq:27.3}给出. 依照\eqref{eq:27.3}和\eqref{eq:27.4}形式地确定下来的张量 \(w_{ik}\) 和 \(u_{ik}\) 在间断面上具有 \(\delta\) 函数型的奇异性
 \begin{equation*}\archiveformula{w_{i k}^{(S)} = n_{i} b_{k} \delta(\zeta), u_{i k}^{(S)} = \frac{1}{2} (n_{i} b_{k} + n_{k} b_{i}) \delta(\zeta),}\tag{27.8}\label{eq:27.8}\end{equation*}
 其中 \(\zeta\) 为从表面 \(S_{D}\) 起始的沿法线 \(\pmb{n}\) 的坐标 \((\mathrm{d}\zeta = \pmb{n} \cdot \mathrm{d}\pmb{l},\allowbreak \mathrm{d}\pmb{l}\) 为回路 \(L\) 的长度线元).
 
 由于在位错周围的介质中实际上并不存在任何物理上的奇异性,故如上所述,应力张量 \(\sigma_{ik}\) 应当是处处连续的单值函数.但是,与应变张量\eqref{eq:27.8}存在以下联系的应力张量:
 \begin{equation*}\archiveformula{\sigma_{i k}^{(S)} = \lambda_{i k l m} u_{l m}^{(S)},}\end{equation*}
-
 它在表面 \(S_{D}\) 上也具有奇异性. 为了消除这种奇异性, 应当引入沿表面分布且已知密度为 \(f^{(s)}\) 的虚拟体力. 存在体力时的平衡方程形为
 \begin{equation*}\archiveformula{\frac{\partial \sigma_{i k}}{\partial x_{k}} + f_{i}^{(S)} = 0.}\end{equation*}
 由此十分清楚,应当令
 \begin{equation*}\archiveformula{f_{i}^{(S)} = - \frac{\partial \sigma_{i k}^{(S)}}{\partial x_{k}} = - \lambda_{i k l m} \frac{\partial u_{l m}^{(S)}}{\partial x_{k}}.}\tag{27.9}\label{eq:27.9}\end{equation*}
-
 如此一来,寻求多值函数 \(\boldsymbol{u}(\boldsymbol{r})\) 的问题,就等价于由式\eqref{eq:27.8}和\eqref{eq:28.9}给出的在存在体力情况下寻求单值间断函数的问题.现在可以使用公式
 \begin{equation*}\archiveformula{u_{i} (\boldsymbol{r}) = \int G_{i j} (\boldsymbol{r} - \boldsymbol{r}^{\prime}) f_{j}^{(S)} (\boldsymbol{r}^{\prime}) \mathrm{d} V^{\prime}.}\end{equation*}
-
 将\eqref{eq:27.9}代入上式后,作分部积分;沿无穷远处表面的面积分为零,而剩下的积分中 \(\delta\) 函数很容易被消去.同时也注意到 \(\partial G_{ij}/\partial x_{k}^{\prime} = -\partial G_{ij}/\partial x_{k}\), 最后得到
 \begin{equation*}\archiveformula{u_{i} (\boldsymbol{r}) = - \lambda_{j k l m} b_{m} \int_{S_{D}} n_{l} \frac{\partial}{\partial x_{k}} G_{i j} (\boldsymbol{r} - \boldsymbol{r}^{\prime}) \mathrm{d} f^{\prime}.}\tag{27.10}\label{eq:27.10}\end{equation*}
-
 % Source PDF p. 141
-于是所设定的问题得解 ①.
+于是所设定的问题得解 \footnote{各向异性介质的 \(G_{ij}\) 张量是由 \hyperref[sec:8]{\S~8} 习题脚注所列论文求得的. 一般而言, 这个张量非常复杂. 对于我们这里所涉及的直线位错情况, 相当于处理平面弹性理论问题, 直接解平衡方程求得这个张量可能更简单.}.
 
 在远离位错环处,形变\eqref{eq:27.10}具有最简单的形式.如果假定将位错环放置在坐标原点附近,则在远大于位错环线性尺度的距离处,可令 \(r-r'\approx r\),并将之移至积分号外.这样我们有
 \begin{equation*}\archiveformula{u_{i} (\boldsymbol{r}) = - \lambda_{j k l m} d_{l m} \frac{\partial G_{i j} (\boldsymbol{r})}{\partial x_{k}},}\tag{27.11}\label{eq:27.11}\end{equation*}
 其中
 \begin{equation*}\archiveformula{d_{i k} = S_{i} b_{k}, \quad S_{i} = \int_{S_{D}} n_{i} \mathrm{d} f = \frac{1}{2} e_{i k l} \oint_{D} x_{k} \mathrm{d} x_{l}.}\tag{27.12}\label{eq:27.12}\end{equation*}
-
 轴矢量 \(S\) 的各分量, 分别是位错环 \(D\) 在垂直于相应坐标轴的平面上的投影所圈出的面积; 自然将张量 \(d_{ik}\) 称为位错矩张量. 张量 \(G_{ij}\) 的各分量为坐标 \(x, y, z\) 的一阶齐次函数 (见 \hyperref[sec:8]{\S~8} 习题). 因此, 由 \eqref{eq:27.11} 可见, \(u_i \propto 1 / r^2\), 相应的应力场 \(\sigma_{ik} \propto 1 / r^3\).
 
 不难解释直线位错周围的弹性应力与距离关系的特性. 在柱坐标 \(z, r, \varphi\) 中 ( \(z\) 轴在位错线上), 形变只依赖于 \(r\) 和 \(\varphi\). 特别是, 在 \(xy\) 平面内的任何回路作任意尺度的相似变换时, 积分 \eqref{eq:27.3} 都必须是不变的. 显然, 只有假定所有的 \(w_{ik} \propto 1 / r\) 时, 才有这种可能. 于是, \(u_{ik}\) 张量以及应力张量 \(\sigma_{ik}\) 也都正比于 \(1 / r^{②}\).
 
-虽然直到现在我们一直只在讨论位错,但是,所得到的公式也适用于晶体结构的其它类型缺陷导致的形变.位错是一类线性缺陷.除此而外,还存在使规则的晶体结构在给定表面附近区域内都遭受破坏的缺陷③.从宏观观点来看,可将这种缺陷当作位移矢量 \(\pmb{u}\) 在其上经受跃变的间断面(但由于平衡条件,应力 \(\sigma_{ik}\) 仍然是连续的).如果在表面各处的跃变量 \(\pmb{b}\) 都是一样的,则就它们形成的形变而言,这种间断与位于其边界上的位错毫无区别.唯一的区别仅仅在于,这里矢量 \(\pmb{b}\) 不再等于晶格周期.同时,上述表面 \(S_{D}\) 的位置也不再是任意的,而应与实际的物理间断位置重合.与这种间断面相联系的是一个确定的附加能量,这个能量可通过引入相应的表面张力系数来描述.
+虽然直到现在我们一直只在讨论位错,但是,所得到的公式也适用于晶体结构的其它类型缺陷导致的形变.位错是一类线性缺陷.除此而外,还存在使规则的晶体结构在给定表面附近区域内都遭受破坏的缺陷\footnote{这类缺陷的已知特例是晶体中的一个孪晶薄层.}.从宏观观点来看,可将这种缺陷当作位移矢量 \(\pmb{u}\) 在其上经受跃变的间断面(但由于平衡条件,应力 \(\sigma_{ik}\) 仍然是连续的).如果在表面各处的跃变量 \(\pmb{b}\) 都是一样的,则就它们形成的形变而言,这种间断与位于其边界上的位错毫无区别.唯一的区别仅仅在于,这里矢量 \(\pmb{b}\) 不再等于晶格周期.同时,上述表面 \(S_{D}\) 的位置也不再是任意的,而应与实际的物理间断位置重合.与这种间断面相联系的是一个确定的附加能量,这个能量可通过引入相应的表面张力系数来描述.

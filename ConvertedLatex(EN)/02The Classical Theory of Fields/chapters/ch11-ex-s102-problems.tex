@@ -3,28 +3,24 @@
 % Source PDF p. 325
 1. Determine the curvature tensor in a weak plane gravitational wave.
 
-\noindent \textbf{Solution:} Calculating \(R_{iklm}\) for \eqref{eq:92.4} in the linear approximation in the \(h_{ik}\), we find the following nonzero components:
+\noindent \textbf{Solution:} Calculating \(R_{iklm}\) from \eqref{eq:92.4} in the linear approximation in the \(h_{ik}\), we find the following nonzero components:
 \begin{equation*}\archiveformula{\begin{array}{r l} - R_{0202} & = R_{0303} = - R_{1212} = R_{0212} = R_{0331} = R_{3131} = \sigma , \\ R_{0203} & = - R_{1231} = - R_{0312} = R_{0231} = \mu , \end{array}}\end{equation*}
-where we use the notation
-\begin{equation*}\archiveformula{\sigma = - \frac{1}{2} \ddot{h}_{33} = \frac{1}{2} \ddot{h}_{22}, \quad \mu = - \frac{1}{2} \ddot{h}_{23}.}\end{equation*}
-
+where dots denote derivatives with respect to \(t\) and we use the notation
+\begin{equation*}\archiveformula{\sigma=-\frac{1}{2c^2}\ddot h_{33}=\frac{1}{2c^2}\ddot h_{22},\qquad \mu=-\frac{1}{2c^2}\ddot h_{23}.}\end{equation*}
 % Source PDF p. 326
 In terms of the three-dimensional tensors \(A_{\alpha \beta}\) and \(B_{\alpha \beta}\) introduced in problem 3 of \hyperref[sec:92]{\S~92}, we have:
 \begin{equation*}\archiveformula{A_{\alpha \beta} = \left( \begin{array}{c c c} 0 & 0 & 0 \\ 0 & - \sigma & \mu \\ 0 & \mu & \sigma \end{array} \right), \qquad B_{\alpha \beta} = \left( \begin{array}{c c c} 0 & 0 & 0 \\ 0 & \mu & \sigma \\ 0 & \sigma & - \mu \end{array} \right).}\end{equation*}
-
-By a suitable rotation of the \(x^{2}\), \(x^{3}\) axes, we can make one of the quantities \(\sigma\) or \(\mu\) vanish (at a given point of four-space); if we make \(\sigma\) vanish in this way, we reduce the curvature tensor to the degenerate Petrov type II (type N).
+By a suitable rotation of the \(x^{2}\), \(x^{3}\) axes, we can make one of the quantities \(\sigma\) or \(\mu\) vanish (at a given point of four-space); the resulting curvature has Petrov type N whenever \((\sigma,\mu)\ne(0,0)\). In any transverse basis \((A+iB)^2=0\). If both amplitudes vanish, the curvature is zero at the point.
 
 2. Find the small corrections to the tensor \(R_{ik}\) for an arbitrary “unperturbed” metric \(g_{ik}^{(0)}\).
 
 \noindent \textbf{Solution:} The corrections to the Christoffel symbols are expressed in terms of \(\delta g_{ik} = h_{ik}\) as
-\begin{equation*}\archiveformula{\delta \Gamma_{k l}^{i} = \frac{1}{2} (h_{k: l}^{i} + h_{l: k}^{i} - h_{k l}^{i};^{t}),}\end{equation*}
+\begin{equation*}\archiveformula{\delta\Gamma^i_{kl}=\tfrac12(\nabla_l h^i{}_k+\nabla_k h^i{}_l-\nabla^i h_{kl}),}\end{equation*}
 which can be verified by direct calculation (all operations of raising and lowering indices, and of covariant differentiation, are done with the metric \(g_{ik}^{(0)}\) ). For the corrections to the curvature tensor we find
-\begin{equation*}\archiveformula{\delta R_{k l m}^{i} = \frac{1}{2} (h_{k; m; l}^{i} + h_{m; k; l}^{i} - h_{k m; l}^{i};_{l} - h_{k; l; m}^{i} - h_{l; k; m}^{i} + h_{k l; m}).}\end{equation*}
-
+\begin{equation*}\archiveformula{\delta R^i{}_{klm}=\nabla_l\delta\Gamma^i_{km}-\nabla_m\delta\Gamma^i_{kl}.}\end{equation*}
 The corrections to the Ricci tensor are:
-\begin{equation*}\archiveformula{\delta R_{i k} = \delta R_{i l k}^{l} = \frac{1}{2} (h_{i: k; l}^{l} + h_{k: l; l}^{l} - h_{i k: l}^{l};_{l} - h_{; i: k}).}\tag{1}\end{equation*}
-
+\begin{equation*}\archiveformula{\delta R_{ik}=\delta R^l{}_{ilk}=\tfrac12(\nabla_l\nabla_k h^l{}_i+\nabla_l\nabla_i h^l{}_k-\nabla_l\nabla^l h_{ik}-\nabla_k\nabla_i h).}\tag{1}\end{equation*}
 From the relation
-\begin{equation*}\archiveformula{R_{i}^{(0) k} + \delta R_{i}^{k} = (R_{i l}^{(0)} + \delta R_{l l}) (g^{(0) k l} - h^{k l}),}\end{equation*}
+\begin{equation*}\archiveformula{R_{i}^{(0) k} + \delta R_{i}^{k} = (R_{i l}^{(0)} + \delta R_{i l}) (g^{(0) k l} - h^{k l}),}\end{equation*}
 we have for the corrections to the mixed components \(R_{i}^{k}\):
 \begin{equation*}\archiveformula{\delta R_{i}^{k} = g^{(0) k l} \delta R_{i l} - h^{k l} R_{i l}^{(0)}.}\tag{2}\end{equation*}

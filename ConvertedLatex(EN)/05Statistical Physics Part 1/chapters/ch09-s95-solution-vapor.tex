@@ -2,48 +2,43 @@
 
 % Source PDF p. 301
 Let us consider the equilibrium of a solution with the vapour over it, which in general also contains both substances. The solution may be either weak or strong, i.e. the quantities of the two substances in it are arbitrary. It will be remembered that the results derived in \hyperref[sec:89]{\S~89} apply only to weak solutions.
-
-\archivenote{† We again make use of the fact that small increments to the various thermodynamic potentials, when expressed in terms of the corresponding variables, are equal ( \(\S\) 15).}
+% The free-energy increment note belongs to the isotope calculation in §94.
 
 % Source PDF p. 302
 Since the solution and the vapour are in equilibrium, the chemical potentials \(\mu_{1}\) and \(\mu_{2}\) in the solution and in the vapour are equal. If the numbers of particles of the two substances in the solution are \(N_{1s}\) and \(N_{2s}\), we can write the expression \eqref{eq:24.14} for the solution in the form
 \begin{equation*}\archiveformula{\mathrm{d} \Omega = - N_{1 s} \mathrm{d} \mu_{1} - N_{2 s} \mathrm{d} \mu_{2} - S_{s} \mathrm{d} T - P \mathrm{d} V_{s},}\tag{95.1}\label{eq:95.1}\end{equation*}
-where \(S_{s}\) and \(V_{s}\) are the entropy and volume of the solution; the temperature T and pressure P are the same for the solution and the vapour.
+Here \(S_s,V_s\) refer to the solution. The solution and vapour have the same \(T,P\).
 
-We shall assume that the vapour over the solution is so rarefied that it may be regarded as an ideal gas; its pressure is small. Then we can neglect in \eqref{eq:95.1} the terms proportional to P, viz. P dV and d\(Ω\). Let us first consider all derivatives to be taken at constant temperature. Then \eqref{eq:95.1} gives
+For an ideal dilute vapour, \(P(V_s/N_s)\ll T\), where \(N_s=N_{1s}+N_{2s}\). Using \(\Omega=-PV_s\) in \eqref{eq:95.1}, the exact isothermal Gibbs--Duhem relation is \(N_{1s}\mathrm d\mu_1+N_{2s}\mathrm d\mu_2=V_s\,\mathrm dP\). Neglecting the right-hand side at leading order in \(PV_s/(N_sT)\) gives
 \begin{equation*}\archiveformula{N_{1 s} \mathrm{d} \mu_{1} + N_{2 s} \mathrm{d} \mu_{2} = 0.}\tag{95.2}\label{eq:95.2}\end{equation*}
-
 For the gas phase we have
 \begin{equation*}\archiveformula{\begin{array}{l} \mu_{1 g} = T \log P_{1} + \chi_{1} (T), \\ \mu_{2 g} = T \log P_{2} + \chi_{2} (T), \end{array}}\end{equation*}
 where \(P_{1}\) and \(P_{2}\) are the partial pressures of the two components of the vapour. Differentiating these expressions (with T constant), we find
 \begin{equation*}\archiveformula{\mathrm{d} \mu_{1 g} = T \mathrm{d} \log P_{1}, \quad \mathrm{d} \mu_{2 g} = T \mathrm{d} \log P_{2}.}\end{equation*}
-
 Substitution in \eqref{eq:95.2} gives
 \begin{equation*}\archiveformula{N_{1 s} \mathrm{d} \log P_{1} + N_{2 s} \mathrm{d} \log P_{2} = 0.}\tag{95.3}\label{eq:95.3}\end{equation*}
 
 The concentration \(\xi\) of the solution can be defined as the ratio of the number of particles of the first component to the total number of particles:
 \begin{equation*}\archiveformula{\xi = N_{1 s} / (N_{1 s} + N_{2 s}),}\end{equation*}
 and we can similarly define the concentration \(x\) of the vapour. The partial pressures \(P_{1}\) and \(P_{2}\) are equal to the total pressure \(P\) of the vapour multiplied by the concentrations of the corresponding components, i.e. \(P_{1} = xP\), \(P_{2} = (1 - x)P\). Substituting these values in \eqref{eq:95.3} and dividing this equation by the total number of particles in the solution, \(N = N_{1s} + N_{2s}\), we find
-\begin{equation*}\archiveformula{\xi \mathrm{d} \log P x + (1 - \xi) \mathrm{d} \log P (1 - x) = 0,}\end{equation*}
+\begin{equation*}\archiveformula{\xi\,\mathrm d\log(Px)+(1-\xi)\,\mathrm d\log[P(1-x)] = 0,}\end{equation*}
 whence
-\begin{equation*}\archiveformula{\mathrm{d} \log P = (x - \xi) \mathrm{d} x / x (1 - x),}\end{equation*}
+\begin{equation*}\archiveformula{\mathrm{d} \log P = \frac{(x-\xi)\,\mathrm dx}{x(1-x)},}\end{equation*}
 or
-\begin{equation*}\archiveformula{\xi = x - x (1 - x) \partial \log P / \partial x.}\tag{95.4}\label{eq:95.4}\end{equation*}
-
+\begin{equation*}\archiveformula{\xi = x - x (1 - x) (\partial\log P/\partial x)_T.}\tag{95.4}\label{eq:95.4}\end{equation*}
 This equation relates the solution and vapour concentrations to the dependence of the vapour pressure on the vapour concentration.
 
 % Source PDF p. 303
 One further general relation can be obtained by considering the dependence of quantities on temperature. The condition for equality of the chemical potentials of one component, say the first, in the vapour and in the solution is \(\mu_{1g} = \partial\Phi_{s}/\partial N_{1s}\). Dividing both sides by T and using the fact that the derivative with respect to the number of particles is taken at constant temperature, we write
 \begin{equation*}\archiveformula{\frac{\mu_{1 g}}{T} = \frac{\partial}{\partial N_{1 s}} \frac{\Phi_{s}}{T},}\end{equation*}
-and then take the total derivative of each side with respect to temperature. In doing so we may assume with sufficient accuracy that the thermodynamic potential of the condensed phase (the solution) is independent of pressure. Noting also that the partial derivative with respect to temperature is
+and then take the temperature derivative along coexistence at fixed solution composition \(\xi\). In doing so we may assume with sufficient accuracy that the thermodynamic potential of the condensed phase (the solution) is independent of pressure. Noting also that the partial derivative with respect to temperature is
 \begin{equation*}\archiveformula{\frac{\partial}{\partial T} \frac{\Phi}{T} = - \frac{1}{T^{2}} (\Phi - T \frac{\partial \Phi}{\partial T}) = - \frac{W}{T^{2}},}\end{equation*}
 we obtain the relation
-\begin{equation*}\archiveformula{T^{2} \frac{\partial \log P_{1}}{\partial T} = w_{1 g} - \frac{\partial W_{s}}{\partial N_{1 s}}.}\tag{95.5}\label{eq:95.5}\end{equation*}
-
+\begin{equation*}\archiveformula{T^2\left(\frac{\partial\log P_1}{\partial T}\right)_\xi = w_{1 g} - \frac{\partial W_{s}}{\partial N_{1 s}}.}\tag{95.5}\label{eq:95.5}\end{equation*}
 Here \(w_{1g}\) is the molecular heat function of the first substance as a gas; the derivative \(\partial W_{s}/\partial N_{1s}\) gives the change in the heat function of the solution when one molecule of that substance is added to it. The quantity on the right of \eqref{eq:95.5} is therefore the heat absorbed when one particle of the first substance goes from the solution to the vapour.
 
 For the first substance in the pure state, the relation \eqref{eq:95.5} becomes the ordinary Clapeyron–Clausius equation,
 \begin{equation*}\archiveformula{T^{2} \frac{\partial \log P_{10}}{\partial T} = w_{1 g} - w_{1 l},}\end{equation*}
-where \(P_{10}\) is the vapour pressure of the first substance in the pure state, and \(w_{11}\) its molecular heat function when liquid. Subtracting this equation term by term from \eqref{eq:95.5}, we have finally
-\begin{equation*}\archiveformula{T^{2} \frac{\partial}{\partial T} \log \frac{P_{1}}{P_{10}} = - q_{1},}\tag{95.6}\label{eq:95.6}\end{equation*}
+where \(P_{10}\) is the vapour pressure of the first substance in the pure state, and \(w_{1l}\) its molecular heat function when liquid. Subtracting this equation term by term from \eqref{eq:95.5}, we have finally
+\begin{equation*}\archiveformula{T^2\left(\frac{\partial}{\partial T}\log\frac{P_1}{P_{10}}\right)_\xi = - q_{1},}\tag{95.6}\label{eq:95.6}\end{equation*}
 where \(q_{1}=\partial W_{s}/\partial N_{1s}-w_{1l}\) denotes the molecular heat of dilution, i.e. the quantity of heat absorbed when one particle from the liquid first substance goes into the solution. A similar relation can, of course, be written down for the second substance also.

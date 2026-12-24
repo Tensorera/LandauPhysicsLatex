@@ -5,7 +5,6 @@
 
 在系统的二次量子化描述中, 我们用 \(\Phi\) 标记系统在自由粒子各个状态的占有数“空间”中的波函数. 系统的哈密顿算符为 \(\widehat{H} = \widehat{H}_0 + \widehat{V}\), 其中 \(\widehat{V}\) 为相互作用算符. 设 \(\Phi_n\) 为未扰动哈密顿算符的本征函数, 每一个本征函数对应于某个确定的占有数. 任意函数 \(\Phi\) 可以展开成 \(\Phi = \sum_{n} C_n \Phi_n\). 于是, 精确的波动方程
 \begin{equation*}\archiveformula{\mathrm{i} \frac{\partial \Phi}{\partial t} = (\widehat {H}_{0} + \widehat {V}) \Phi}\tag{72.1}\label{eq:72.1}\end{equation*}
-
 变成对系数 \(C_n\) 的一个方程组：
 \begin{equation*}\archiveformula{\mathrm{i} \dot{C}_{n} = \sum_{m} V_{n m} \exp [ \mathrm{i} (E_{n} - E_{m}) t ] C_{m},}\tag{72.2}\label{eq:72.2}\end{equation*}
 其中 \(V_{nm}\) 为算符 \(\widehat{V}\) 的与时间无关的矩阵元, \(E_n\) 为未扰动系统的能级 (比较第三卷 §40).
@@ -13,31 +12,26 @@
 % Source PDF p. 301
 按照定义, 算符 \(\hat{V}\) 不显含时间. 另一方面, 量
 \begin{equation*}\archiveformula{V_{n m} (t) = V_{n m} \exp [ \mathrm{i} (E_{n} - E_{m}) t ]}\tag{72.3}\label{eq:72.3}\end{equation*}
-
 可以看成与时间有关的算符
 \begin{equation*}\archiveformula{\widehat {V} (t) = \exp (\mathrm{i} \widehat {H}_{0} t) \widehat {V} \exp (- \mathrm{i} \widehat {H}_{0} t)}\tag{72.4}\label{eq:72.4}\end{equation*}
-的矩阵元. 我们称 \(\widehat{V}(t)\) 为相互作用绘景中的算符, 以区别于原来的与时间无关的薛定谔算符 \(\widehat{V}\). ① 我们用同一字母 \(\Phi\) 代表新绘景中的波函数, 就可将方程 \eqref{eq:72.2} 写成如下符号形式:
+的矩阵元. 我们称 \(\widehat{V}(t)\) 为相互作用绘景中的算符, 以区别于原来的与时间无关的薛定谔算符 \(\widehat{V}\). \footnote{必须强调指出, 定义 \eqref{eq:72.4} 用到的 \(\hat{H}_0\) 为非扰动的哈密顿算符, 这一点和算符的海森伯绘景不同. 在海森伯绘景中,\begin{equation*}\archiveformula{\widehat {V}^{\mathrm{H}} (t) = \exp (\mathrm{i} \widehat {H} t) \widehat {V} \exp (- \mathrm{i} \widehat {H} t)}\end{equation*}(参见第三卷 §13 以及本书后面的 \hyperref[sec:102]{\S~102}).} 我们用同一字母 \(\Phi\) 代表新绘景中的波函数, 就可将方程 \eqref{eq:72.2} 写成如下符号形式:
 \begin{equation*}\archiveformula{\mathrm{i} \dot{\Phi} = \widehat {V} (t) \Phi .}\tag{72.5}\label{eq:72.5}\end{equation*}
 在此绘景中, 波函数的变化是完全由于微扰的作用, 即由粒子的相互作用引起的过程.
 
 如果 \(\Phi(t)\) 与 \(\Phi(t + \delta t)\) 是两个相继时刻的 \(\Phi\) 值, 那么, 方程 \eqref{eq:72.5} 表明:
 \begin{equation*}\archiveformula{\Phi (t + \delta t) = [ 1 - \mathrm{i} \delta t \widehat {V} (t) ] \Phi (t) = \exp [ - \mathrm{i} \delta t \cdot \widehat {V} (t) ] \Phi (t).}\end{equation*}
-
 从而, 任一时刻 \(t_f\) 的 \(\Phi\) 值可以用某一初始时刻 \(t_i(t_f > t_i)\) 的 \(\Phi\) 值表示:
 \begin{equation*}\archiveformula{\Phi (t_{f}) = \left\{\prod_{i}^{f} \exp [ - \mathrm{i} \delta t_{\alpha} \cdot \widehat {V} (t_{\alpha}) ] \right\} \Phi (t_{i}),}\tag{72.6}\label{eq:72.6}\end{equation*}
 其中乘积 \(\prod\) 是对 \(t_i\) 和 \(t_f\) 之间所有无穷小间隔 \(\delta t_{\alpha}\) 求积的极限. 如果 \(V(t)\) 是一个普通函数, 这个极限就简化为
 \begin{equation*}\archiveformula{\exp \left\{- \mathrm{i} \int_{t_{i}}^{t_{f}} V (t) \mathrm{d} t \right\}.}\end{equation*}
-
 不过, 这个结果能否成立, 还要看 \eqref{eq:72.6} 式的乘积变为指数上的求和时, 属于不同时刻的因子之间是否可对易. 算符 \(\widehat{V}(t)\) 没有这样的可对易性, 因而不可能化成通常的积分.
 
 我们可以将 \eqref{eq:72.6} 式写成符号形式:
 \begin{equation*}\archiveformula{\Phi (t_{f}) = \mathrm{T} \exp \left\{- \mathrm{i} \int_{t_{i}}^{t_{f}} \widehat {V} (t) \mathrm{d} t \right\} \Phi (t_{i}),}\tag{72.7}\label{eq:72.7}\end{equation*}
 
-① 必须强调指出, 定义 \eqref{eq:72.4} 用到的 \(\hat{H}_0\) 为非扰动的哈密顿算符, 这一点和算符的海森伯绘景不同. 在海森伯绘景中,
-\begin{equation*}\archiveformula{\widehat {V}^{\mathrm{H}} (t) = \exp (\mathrm{i} \widehat {H} t) \widehat {V} \exp (- \mathrm{i} \widehat {H} t)}\end{equation*}
-
-(参见第三卷 §13 以及本书后面的 \hyperref[sec:102]{\S~102}).
-
+% 原注已归入引用处。
+% 原注已归入引用处。
+% 原注已归入引用处。
 % Source PDF p. 302
 其中 \(T\) 为编时符号, 它表示乘积 \eqref{eq:72.6} 中各个相继因子的某个 (“编时的”) 时间顺序. 特别是, 当 \(t_i \to -\infty\), \(t_f \to +\infty\) 时, 我们有
 \begin{equation*}\archiveformula{\Phi (+ \infty) = \widehat {S} \Phi (- \infty),}\tag{72.8}\label{eq:72.8}\end{equation*}
@@ -52,14 +46,11 @@
 
 在 \hyperref[sec:43]{\S~43} 中已经给出了电磁相互作用算符:
 \begin{equation*}\archiveformula{\widehat {V} = e \int(\widehat {j} \widehat {A}) \mathrm{d}^{3} x.}\tag{72.11}\label{eq:72.11}\end{equation*}
-
 将它代入 \eqref{eq:72.9} 式, 我们得到
 \begin{equation*}\archiveformula{\widehat {S} = \mathrm{T} \exp \left\{- \mathrm{i} e \int(\widehat {j} \widehat {A}) \mathrm{d}^{4} x \right\}.}\tag{72.12}\label{eq:72.12}\end{equation*}
-
 值得指出的是, 算符 \eqref{eq:72.12} 是相对论不变的. 这可以从被积函数是标量这个事实看出, 对 \(\mathrm{d}^4 x\) 的积分是相对论不变的, 并且编时运算也是不变的. 然而对最后这点, 需要作进一步的解释.
 
 我们知道, 只要 \(t_1\) 和 \(t_2\) 两个时刻所对应的世界点 \(x_1\) 和 \(x_2\) 是被类时间隔分开的: \((x_2 - x_1)^2 > 0\), 那么, 这两个时刻的先后顺序 (即差 \(t_2 - t_1\) 的符号) 和参考系的选择无关. 在这种情况下, 编时顺序必定是不变的. 但是如果 \((x_2 - x_1)^2 < 0\) (是类空间隔), 那么, 在不同的参考系中, 既可以有 \(t_2 > t_1\), 也可以有 \(t_2 < t_1^{②}\). 但是, 这样的两个点所对应的事件之间不可能有因果关系. 因此, 和这两个点相关的两个物理量的算符显然是可对易的. 这是因为从物理的观点讲, 两个算符的不可对易性意味着相应的两个量不可能同时被测量, 而这一点是以两个测量之间存在物理联系为必要条件的. 因此, 上面谈到的乘积的时序仍然是不变的: 虽然洛伦兹变换可能颠倒两个时刻的顺序, 但由于两个因子是可对易的, 因而它们能够恢复到编时顺序①.
-
 \archivenote{① 利用展开式 \eqref{eq:72.10} 导出相对论性微扰论的规则是戴森的工作 (F. J. Dyson, 1949). ② 为简洁计, 我们常常说光锥以内和光锥以外的区域, 而不说类时间隔和类空间隔: 距 \(x'\) 点的间隔 \((x - x')^{2} > 0\) 的所有点 x 都在以 \(x'\) 为顶点的双光锥以内, 而间隔 \((x - x')^{2} < 0\) 的所有点都在这个光锥以外.}
 
 % Source PDF p. 303

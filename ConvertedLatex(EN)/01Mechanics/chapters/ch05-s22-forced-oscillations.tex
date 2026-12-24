@@ -1,12 +1,12 @@
 \setcounter{section}{21}\section{Forced oscillations}\label{sec:22}
 
 % Source PDF p. 88
-Let us now consider oscillations of a system on which a variable external force acts. These are called forced oscillations, whereas those discussed in \hyperref[sec:21]{\S~21} are free oscillations. Since the oscillations are again supposed small, it is implied that the external field is weak, because otherwise it could cause the displacement x to take too large values.
+Let us now consider oscillations of a system on which a variable external force acts. These are called \emph{forced oscillations}, whereas those discussed in \hyperref[sec:21]{\S~21} are \emph{free oscillations}. Since the oscillations are again supposed small, it is implied that the external field is weak, because otherwise it could cause the displacement x to take too large values.
 
-The system now has, besides the potential energy \(j\delta x^{2}\), the additional potential energy \(U_{e}(x,t)\) resulting from the external field. Expanding this additional term as a series of powers of the small quantity x, we have \(U_{e}(x,t)\cong U_{e}(0,t)+x[\partial U_{e}|\partial x]_{x=0}\). The first term is a function of time only, and may therefore be omitted from the Lagrangian, as being the total time derivative of another function of time. In the second term \(-[\partial U_{e}|\partial x]_{x=0}\) is the external “force” acting on the system in the equilibrium position, and is a given function of time, which we denote by \(F(t)\). Thus the potential energy involves a further term \(-xF(t)\), and the Lagrangian of the system is
+The system now has, besides the potential energy \(\tfrac{1}{2}kx^2\), the additional potential energy \(U_{e}(x,t)\) resulting from the external field. Expanding this additional term as a series of powers of the small quantity x, we have \(U_{e}(x,t)\cong U_{e}(0,t)+x[\partial U_{e}/\partial x]_{x=0}\). The first term is a function of time only, and may therefore be omitted from the Lagrangian, as being the total time derivative of another function of time. In the second term \(-[\partial U_{e}/\partial x]_{x=0}\) is the external “force” acting on the system in the equilibrium position, and is a given function of time, which we denote by \(F(t)\). Thus the potential energy involves a further term \(-xF(t)\), and the Lagrangian of the system is
 \begin{equation*}\archiveformula{{\cal L} = \frac{1}{2} m \dot{x}^{2} - \frac{1}{2} k x^{2} + x F (t).}\tag{22.1}\label{eq:22.1}\end{equation*}
 
-The corresponding equation of motion is \(mx + kx = F(t)\) or
+The corresponding equation of motion is \(m\ddot{x}+kx=F(t)\) or
 \begin{equation*}\archiveformula{\ddot{x} + \omega^{2} x = F (t) / m,}\tag{22.2}\label{eq:22.2}\end{equation*}
 where we have again introduced the frequency \(\omega\) of the free oscillations. The general solution of this inhomogeneous linear differential equation with constant coefficients is \(x = x_0 + x_1\), where \(x_0\) is the general solution of
 % Source PDF p. 89
@@ -14,29 +14,24 @@ the corresponding homogeneous equation and \(x_{1}\) is a particular integral of
 
 Let us consider a case of especial interest, where the external force is itself a simple periodic function of time, of some frequency \(\gamma\):
 \begin{equation*}\archiveformula{F (t) = f \cos (\gamma t + \beta).}\tag{22.3}\label{eq:22.3}\end{equation*}
-
 We seek a particular integral of equation \eqref{eq:22.2} in the form \(x_{1}=b\cos(\gamma t+\beta)\), with the same periodic factor. Substitution in that equation gives \(b=f/m(\omega^{2}-\gamma^{2})\); adding the solution of the homogeneous equation, we obtain the general integral in the form
 \begin{equation*}\archiveformula{x = a \cos (\omega t + \alpha) + [ f / m (\omega^{2} - \gamma^{2}) ] \cos (\gamma t + \beta).}\tag{22.4}\label{eq:22.4}\end{equation*}
-
 The arbitrary constants \(a\) and \(\alpha\) are found from the initial conditions.
 
 Thus a system under the action of a periodic force executes a motion which is a combination of two oscillations, one with the intrinsic frequency \(\omega\) of the system and one with the frequency \(\gamma\) of the force.
 
-The solution \eqref{eq:22.4} is not valid when resonance occurs, i.e. when the frequency \(\gamma\) of the external force is equal to the intrinsic frequency \(\omega\) of the system. To find the general solution of the equation of motion in this case, we rewrite \eqref{eq:22.4} as
+The solution \eqref{eq:22.4} is not valid when \emph{resonance} occurs, i.e. when the frequency \(\gamma\) of the external force is equal to the intrinsic frequency \(\omega\) of the system. To find the general solution of the equation of motion in this case, we rewrite \eqref{eq:22.4} as
 \begin{equation*}\archiveformula{x = a \cos (\omega t + \alpha) + [ f / m (\omega^{2} - \gamma^{2}) ] [ \cos (\gamma t + \beta) - \cos (\omega t + \beta) ],}\end{equation*}
 where \(a\) now has a different value. As \(\gamma \rightarrow \omega\), the second term is indeterminate, of the form 0/0. Resolving the indeterminacy by L'Hospital's rule, we have
 \begin{equation*}\archiveformula{x = a \cos (\omega t + \alpha) + (f / 2 m \omega) t \sin (\omega t + \beta).}\tag{22.5}\label{eq:22.5}\end{equation*}
-
 Thus the amplitude of oscillations in resonance increases linearly with the time (until the oscillations are no longer small and the whole theory given above becomes invalid).
 
 Let us also ascertain the nature of small oscillations near resonance, when \(\gamma = \omega + \epsilon\) with \(\epsilon\) a small quantity. We put the general solution in the complex form
 \begin{equation*}\archiveformula{x = A \exp (i \omega t) + B \exp [ i (\omega + \epsilon) t ] = [ A + B \exp (i \epsilon t) ] \exp (i \omega t).}\tag{22.6}\label{eq:22.6}\end{equation*}
-
-Since the quantity \(A + B\exp (i\varepsilon t)\) varies only slightly over the period \(2\pi /\omega\) of the factor \(\exp (i\omega t)\), the motion near resonance may be regarded as small oscillations of variable amplitude.\footnote{The “constant” term in the phase of the oscillation also varies.} Denoting this amplitude by \(C\), we have \(C = |A + B\exp (i\varepsilon t)|\). Writing \(A\) and \(B\) in the form \(a\exp (i\alpha)\) and \(b\exp (i\beta)\) respectively, we obtain
+Since the quantity \(A + B\exp (i\epsilon t)\) varies only slightly over the period \(2\pi /\omega\) of the factor \(\exp (i\omega t)\), the motion near resonance may be regarded as small oscillations of variable amplitude.\footnote{The “constant” term in the phase of the oscillation also varies.} Denoting this amplitude by \(C\), we have \(C = |A + B\exp (i\epsilon t)|\). Writing \(A\) and \(B\) in the form \(a\exp (i\alpha)\) and \(b\exp (i\beta)\) respectively, we obtain
 \begin{equation*}\archiveformula{C^{2} = a^{2} + b^{2} + 2 a b \cos (\epsilon t + \beta - \alpha).}\tag{22.7}\label{eq:22.7}\end{equation*}
-
 % Source PDF p. 90
-Thus the amplitude varies periodically with frequency \(\epsilon\) between the limits \(|a - b|\leqslant C\leqslant a + b\). This phenomenon is called beats.
+Thus the amplitude varies periodically with frequency \(\epsilon\) between the limits \(|a - b|\leqslant C\leqslant a + b\). This phenomenon is called \emph{beats}.
 
 The equation of motion \eqref{eq:22.2} can be integrated in a general form for an arbitrary external force \(F(t)\). This is easily done by rewriting the equation as
 \begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} (\dot{x} + i \omega x) - i \omega (\dot{x} + i \omega x) = \frac{1}{m} F (t)}\end{equation*}
@@ -44,25 +39,20 @@ or
 \begin{equation*}\archiveformula{\mathrm{d} \xi / \mathrm{d} t - i \omega \xi = F (t) / m,}\tag{22.8}\label{eq:22.8}\end{equation*}
 where
 \begin{equation*}\archiveformula{\xi = \dot{x} + i \omega x}\tag{22.9}\label{eq:22.9}\end{equation*}
-is a complex quantity. Equation \eqref{eq:22.8} is of the first order. Its solution when the right-hand side is replaced by zero is \(\xi = A\exp (i\omega t)\) with constant \(A\). As before, we seek a solution of the inhomogeneous equation in the form \(\xi = A(t)\exp (i\omega t)\), obtaining for the function \(A(t)\) the equation \(\dot{A} (t) = F(t)\exp (-i\omega t) / m\). Integration gives the solution of \eqref{eq:22.9}:
+is a complex quantity. Equation \eqref{eq:22.8} is of the first order. Its solution when the right-hand side is replaced by zero is \(\xi = A\exp (i\omega t)\) with constant \(A\). As before, we seek a solution of the inhomogeneous equation in the form \(\xi = A(t)\exp (i\omega t)\), obtaining for the function \(A(t)\) the equation \(\dot{A} (t) = F(t)\exp (-i\omega t) / m\). Integration gives the solution of \eqref{eq:22.8}:
 \begin{equation*}\archiveformula{\xi = \exp (i \omega t) \left\{\int_{0}^{t} \frac{1}{m} F (t) \exp (- i \omega t) \mathrm{d} t + \xi_{0} \right\},}\tag{22.10}\label{eq:22.10}\end{equation*}
-where the constant of integration \(\xi_0\) is the value of \(\xi\) at the instant \(t = 0\). This is the required general solution; the function \(x(t)\) is given by the imaginary part of \eqref{eq:22.10}, divided by \(\omega_{\star}\).
+where the constant of integration \(\xi_0\) is the value of \(\xi\) at the instant \(t = 0\). This is the required general solution; the function \(x(t)\) is given by the imaginary part of \eqref{eq:22.10}, divided by \(\omega\).\footnote{The force \(F(t)\) must, of course, be written in real form.}
 
 The energy of a system executing forced oscillations is naturally not conserved, since the system gains energy from the source of the external field. Let us determine the total energy transmitted to the system during all time, assuming its initial energy to be zero. According to formula \eqref{eq:22.10}, with the lower limit of integration \(-\infty\) instead of zero and with \(\xi(-\infty)=0\), we have for \(t\to\infty\)
 \begin{equation*}\archiveformula{| \xi (\infty) |^{2} = \frac{1}{m^{2}} \bigg | \int_{- \infty}^{\infty} F (t) \exp (- i \omega t) \mathrm{d} t \bigg |^{2}.}\end{equation*}
-
 The energy of the system is
 \begin{equation*}\archiveformula{E = \frac{1}{2} m (\dot{x}^{2} + \omega^{2} x^{2}) = \frac{1}{2} m | \xi |^{2}.}\tag{22.11}\label{eq:22.11}\end{equation*}
-
 Substituting \(|\xi(\infty)|^{2}\), we obtain the energy transferred:
-\begin{equation*}\archiveformula{E = \left. \frac{1}{2 m} \right| \int_{- \infty}^{\infty} F (t) \exp (- i \omega t) \mathrm{d} t \Bigg |^{2};}\tag{22.12}\label{eq:22.12}\end{equation*}
-
-\archivenote{† The force \(F(t)\) must, of course, be written in real form.}
-
+\begin{equation*}\archiveformula{E=\frac{1}{2m}\Bigg| \int_{- \infty}^{\infty} F (t) \exp (- i \omega t) \mathrm{d} t \Bigg |^{2};}\tag{22.12}\label{eq:22.12}\end{equation*}
+% The note on the source page is attached to the reconstruction of x(t).
 % Source PDF p. 91
 it is determined by the squared modulus of the Fourier component of the force \(F(t)\) whose frequency is the intrinsic frequency of the system.
 
 In particular, if the external force acts only during a time short in comparison with \(1 / \omega\), we can put \(\exp(-i\omega t) \cong 1\). Then
 \begin{equation*}\archiveformula{E = \frac{1}{2 m} \left(\int_{- \infty}^{\infty} F (t) \mathrm{d} t\right)^{2}.}\end{equation*}
-
 This result is obvious: it expresses the fact that a force of short duration gives the system a momentum \(\int F\mathrm{d}t\) without bringing about a perceptible displacement.

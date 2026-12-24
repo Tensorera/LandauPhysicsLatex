@@ -4,41 +4,32 @@
 在某一个体积内的电荷对时间的变化取决于导数
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} \int \rho \mathrm{d} V.}\end{equation*}
 
-另一方面，单位时间内电荷的变化取决于单位时间内离开这个体积而走到外面去的电量，或者反过来，由外面进入这个体积内的电量。在单位时间内经过包围该体积的曲面的面元 \(\mathrm{df}\) 的电荷等于 \(\rho \pmb{v} \cdot \mathrm{df}\) ，此处 \(\pmb{v}\) 是电荷在面元 \(\mathrm{df}\) 所在的空间点的速度。矢量 \(\mathrm{df}\) 如通常一样，沿着曲面的外法线方向，就是说沿着由所考虑的体积指向外面的法线的方向。所以假如电荷离开体积， \(\rho \pmb{v} \cdot \mathrm{df}\) 为正；假如电荷进入体积， \(\rho \pmb{v} \cdot \mathrm{df}\) 就为负。因此，在单位时间内离开给定体积的总电荷是 \(\oint \rho \pmb{v} \cdot \mathrm{df}\) ，此处的积分必须遍及包围这个体积的整个封闭曲面。
+另一方面，单位时间内电荷的变化取决于单位时间内离开这个体积而走到外面去的电量，或者反过来，由外面进入这个体积内的电量。在单位时间内经过包围该体积的曲面的面元 \(\mathrm{df}\) 的电荷等于 \(\rho \pmb{v} \cdot \mathrm{df}\) ，此处 \(\pmb{v}\) 是电荷在面元 \(\mathrm{df}\) 所在的空间点的速度。矢量 \(\mathrm{df}\) 如通常一样，沿着曲面的外法线\termEN{external normal}方向，就是说沿着由所考虑的体积指向外面的法线的方向。所以假如电荷离开体积， \(\rho \pmb{v} \cdot \mathrm{df}\) 为正；假如电荷进入体积， \(\rho \pmb{v} \cdot \mathrm{df}\) 就为负。因此，在单位时间内离开给定体积的总电荷是 \(\oint \rho \pmb{v} \cdot \mathrm{df}\) ，此处的积分必须遍及包围这个体积的整个封闭曲面。
 
 从这两个表达式相等，我们得到
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} \int \rho \mathrm{d} V = - \oint \rho \boldsymbol{v} \cdot \mathrm{d} \boldsymbol{f}.}\tag{29.1}\label{eq:29.1}\end{equation*}
-
-右边出现了负号，因为假如在一个给定体积内总电荷增加的话，左边就是正的。方程\eqref{eq:29.1}称为连续性方程，这个方程是用积分形式来表示电荷守恒的。注意到 \(\rho v\) 是电流密度，我们可以将\eqref{eq:29.1}改写为
+右边出现了负号，因为假如在一个给定体积内总电荷增加的话，左边就是正的。方程\eqref{eq:29.1}称为连续性方程\termEN{equation of continuity}，这个方程是用积分形式来表示电荷守恒\termEN{conservation of charge}的。注意到 \(\rho v\) 是电流密度，我们可以将\eqref{eq:29.1}改写为
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} \int \rho \mathrm{d} V = - \oint \boldsymbol{j} \cdot \mathrm{d} \boldsymbol{f}.}\tag{29.2}\label{eq:29.2}\end{equation*}
 
 我们再来将这个方程写成微分形式. 为此, 在 \eqref{eq:29.2} 式的右边应用高斯定理:
 \begin{equation*}\archiveformula{\oint \boldsymbol{j} \cdot \mathrm{d} \boldsymbol{f} = \int \operatorname{div} \boldsymbol{j} \mathrm{d} V,}\end{equation*}
-
 我们得到
 \begin{equation*}\archiveformula{\int \left(\operatorname{div} \boldsymbol{j} + \frac{\partial \rho}{\partial t}\right) \mathrm{d} V = 0.}\end{equation*}
-
 因为这个方程对于在任意体积上取积分都是有效的，所以被积函数必须为零：
 \begin{equation*}\archiveformula{\operatorname{div} \boldsymbol{j} + \frac{\partial \rho}{\partial t} = 0.}\tag{29.3}\label{eq:29.3}\end{equation*}
-
 这就是连续性方程的微分形式.
 
 很容易验证，以 \(\delta\) 函数形式表达 \(\rho\) 的\eqref{eq:28.1}式自动地满足方程\eqref{eq:29.3}。为简便起见，假设总共只有一个电荷，则
 \begin{equation*}\archiveformula{\rho = e \delta(\boldsymbol{r} - \boldsymbol{r}_{0}).}\end{equation*}
-
 % Source PDF p. 94
 这时电流 \(j\) 是
 \begin{equation*}\archiveformula{\boldsymbol{j} = \mathrm{e} \boldsymbol{v} \delta(\boldsymbol{r} - \boldsymbol{r}_{0}),}\end{equation*}
-
 此处 \(\pmb{v}\) 是电荷的速度. 现在我们来确定导数 \(\partial \rho / \partial t\). 电荷运动时, 它的坐标要改变, 即矢量 \(r_0\) 要改变. 所以
 \begin{equation*}\archiveformula{\frac{\partial \rho}{\partial t} = \frac{\partial \rho}{\partial r_{0}} \cdot \frac{\partial r_{0}}{\partial t}.}\end{equation*}
-
 但是 \(\partial r_0 / \partial t\) 恰是电荷的速度 \(v\). 此外，因为 \(\rho\) 是 \(r - r_0\) 的函数，所以
 \begin{equation*}\archiveformula{\frac{\partial \rho}{\partial r_{0}} = - \frac{\partial \rho}{\partial r}.}\end{equation*}
-
 因此
 \begin{equation*}\archiveformula{\frac{\partial \rho}{\partial t} = - \boldsymbol{v} \cdot \operatorname{grad} \rho = - \operatorname{div} (\rho \boldsymbol{v}).}\end{equation*}
-
 (电荷的速度 v 当然与 r 无关). 因此, 我们得到了方程 \eqref{eq:29.3}.
 
 很容易验证，连续性方程\eqref{eq:29.3}可以用四维形式表述为，四维电流矢量的四维散度等于零：
@@ -46,8 +37,7 @@
 
 在上一节中我们已经看出，全部空间中的总电荷可以写成
 \begin{equation*}\archiveformula{\frac{1}{c} \int j^{i} \mathrm{d} S_{i},}\end{equation*}
-
-这个积分应该遍及超平面 \(x^0 = \mathrm{const}\) 。每一时刻，总电荷都由这样一个遍及与 \(x^0\) 轴垂直的不同超平面的积分给出。很容易验证，方程\eqref{eq:29.4}实际上可导出电荷守恒定律，即不论我们在哪一个超平面 \(x^0 = \mathrm{const}\) 上取积分，积分 \(\int j^i\mathrm{d}S_i\) 都是一样的。在这两个超平面上的积分 \(\int j^i\mathrm{d}S_i\) 之差，可以写成 \(\oint j^i\mathrm{d}S_i\) ，此处的积分是沿整个封闭的超曲面而取的，而这个封闭的超曲面包围着我们所考虑的两个超平面之间的四维体积（这个积分与所求之差的区别是一个沿无穷远的“侧”超曲面的积分，但因在无穷远处没有电荷，所以后面那个积分为零）。利用高斯定理\eqref{eq:6.15}，我们可以将这个积分转换为一个遍及两个超平面之间的四维体积的积分，从而验证
+这个积分应该遍及超平面 \(x^0 = \mathrm{const}\) 。每一时刻，总电荷都由这样一个遍及与 \(x^0\) 轴垂直的不同超平面的积分给出。很容易验证，方程\eqref{eq:29.4}实际上可导出电荷守恒定律\termEN{law of conservation of charge}，即不论我们在哪一个超平面 \(x^0 = \mathrm{const}\) 上取积分，积分 \(\int j^i\mathrm{d}S_i\) 都是一样的。在这两个超平面上的积分 \(\int j^i\mathrm{d}S_i\) 之差，可以写成 \(\oint j^i\mathrm{d}S_i\) ，此处的积分是沿整个封闭的超曲面而取的，而这个封闭的超曲面包围着我们所考虑的两个超平面之间的四维体积（这个积分与所求之差的区别是一个沿无穷远的“侧”超曲面的积分，但因在无穷远处没有电荷，所以后面那个积分为零）。利用高斯定理\eqref{eq:6.15}，我们可以将这个积分转换为一个遍及两个超平面之间的四维体积的积分，从而验证
 \begin{equation*}\archiveformula{\oint j^{i} \mathrm{d} S_{i} = \int \frac{\partial j^{i}}{\partial x^{i}} \mathrm{d} \Omega = 0.}\tag{29.5}\label{eq:29.5}\end{equation*}
 
 上面的证明显然对任意两个积分 \(\int j^i\mathrm{d}S_i\) 都是有效的，此处的积分是遍及任意两个无限超曲面（不仅是超平面 \(x^0 = \mathrm{const}\) ），每个超曲面都包括整个（三维）空间. 由此得到下面的结论, 即积分 \(\frac{1}{c} \int j^i \mathrm{d}S_i\) 不管是沿着哪个这样的超曲面而取的, 其值实际上是相同的 (等于空间中的总电荷).
@@ -55,5 +45,4 @@
 % Source PDF p. 95
 我们已经提到过（见 \hyperref[sec:18]{\S~18} 的脚注），电动力学方程的规范不变性和电荷守恒定律之间存在着密切联系。现在让我们用形如\eqref{eq:28.6}的作用量表达式再次证明这一点。用 \(A_{i} - \partial f / \partial x^{i}\) 替换 \(A_{i}\) ，将积分
 \begin{equation*}\archiveformula{\frac{1}{c^{2}} \int j^{i} \frac{\partial f}{\partial x^{i}} \mathrm{d} \Omega}\end{equation*}
-
 加到这个表达式的第二项. 它正好就是以连续性方程\eqref{eq:29.4}表达的电荷守恒. 它使我们能把被积函数写成四维散度 \(\partial(fj^i) / \partial x^i\) ，然后用高斯定理，沿四维体积的积分就换为沿闭合超曲面的积分；对作用量变分时，这些积分为零，因此对运动方程没有影响.

@@ -4,52 +4,47 @@
 \noindent \textbf{PROBLEM 1.} Determine the probability distribution for various values of the momentum for the normal state of a particle in an infinitely deep square potential well.
 
 \noindent \textbf{SOLUTION.} The coefficients \(a(p)\) in the expansion of the function \(\psi_{1}\) \eqref{eq:22.8} in terms of the eigenfunctions of the momentum are
-\begin{equation*}\archiveformula{a (p) = \int \psi_{p}^{*} \psi_{1} d x = \frac{2}{\sqrt{a}} \int_{0}^{\pi} \sin \left(\frac{\pi}{a} x\right) e^{- i (t / b) p x} d x.}\end{equation*}
-
+\begin{equation*}\archiveformula{a (p) = \int \psi_{p}^{*} \psi_{1} d x = \sqrt{2/a}\int_0^a \sin \left(\frac{\pi}{a} x\right) e^{-ipx/\hbar} d x.}\end{equation*}
 Calculating the integral and squaring its modulus, we obtain the required probability distribution:
-\begin{equation*}\archiveformula{| a (p) |^{2} \frac{\mathrm{d} p}{2 \pi h} = \frac{4 \pi h^{3} a}{(p^{2} a^{2} - \pi^{2} h^{2})^{2}} \cos^{2} \frac{p a}{2 h} \mathrm{d} p.}\end{equation*}
+\begin{equation*}\archiveformula{| a (p) |^{2} \frac{\mathrm{d} p}{2\pi\hbar} = \frac{4\pi\hbar^3 a}{(p^{2} a^{2} - \pi^2\hbar^2)^{2}} \cos^{2} \frac{p a}{2\hbar}\,dp.}\end{equation*}
 
-\noindent \textbf{PROBLEM 2.} Determine the energy levels for the potential well shown in Fig. 2 (p. 66). SOLUTION. The spectrum of energy values \(E < U_{1}\), which we shall consider, is discrete. In the region \(x < 0\) the wave function is
-\begin{equation*}\archiveformula{\psi = c_{1} e^{\alpha_{1} z}, \text{   where   } \kappa_{1} = \sqrt{[ (2 m / \hbar^{2}) (U_{1} - E) ]},}\end{equation*}
+\noindent \textbf{PROBLEM 2.} Determine the energy levels for the potential well shown in \hyperref[fig:2]{Fig. 2} (p. 66).
+
+\noindent \textbf{SOLUTION.} In Fig.~2, \(0<U_1\le U_2\). The spectrum of energy values \(E < U_{1}\), which we shall consider, is discrete. In the region \(x < 0\) the wave function is
+\begin{equation*}\archiveformula{\psi = c_{1} e^{\kappa_1 x}, \text{   where   } \kappa_{1} = \sqrt{[ (2 m / \hbar^{2}) (U_{1} - E) ]},}\end{equation*}
 
 % Source PDF p. 80
-\archiveimage{0.509}{p0080-1265.jpg}
-
-while in the region \(x > a\)
-\begin{equation*}\archiveformula{\psi = c_{2} e^{- \kappa_{1} x}, \text{   where   } \kappa_{2} = \sqrt{[ (2 m_{i} h^{2}) (U_{2} - E) ]}.}\end{equation*}
-
+\phantomsection\label{fig:2}\archiveimage{0.509}{p0080-1265.jpg}
+\noindent while in the region \(x > a\)
+\begin{equation*}\archiveformula{\psi = c_{2} e^{-\kappa_2 x}, \text{   where   } \kappa_{2} = \sqrt{2m(U_2-E)}/\hbar.}\end{equation*}
 Inside the well \((0 < x < a)\) we look for \(\psi\) in the form
-\begin{equation*}\archiveformula{\psi = c \sin (k x + \delta), \quad \text{ where } k = \sqrt[ 3 ]{(2 m E_{i} \hbar^{2})}.}\end{equation*}
-
+\begin{equation*}\archiveformula{\psi = c \sin (k x + \delta), \quad \text{ where } k = \sqrt{2mE}/\hbar.}\end{equation*}
 The condition of the continuity of \(\psi'/\psi\) at the edges of the well gives the equations
-\begin{equation*}\archiveformula{k \cot \delta = \kappa_{1} = \sqrt[ 4 ]{[ (2 m h^{2}) U_{1} - k^{2} ]}, k \cot (k a + \delta) = - \kappa_{2} = - \sqrt[ 4 ]{[ (2 m h^{2}) U_{2} - k^{2} ]},}\end{equation*}
+\begin{equation*}\archiveformula{k\cot\delta=\kappa_1=\sqrt{2mU_1/\hbar^2-k^2},\quad k\cot(ka+\delta)=-\kappa_2=-\sqrt{2mU_2/\hbar^2-k^2}.}\end{equation*}
 or
-\begin{equation*}\archiveformula{\sin \delta = k \hbar \sqrt{(2 m U_{1})}, \sin (k a + \delta) = - k \hbar \sqrt{(2 m U_{2})}.}\end{equation*}
-
+\begin{equation*}\archiveformula{\sin\delta=\frac{k\hbar}{\sqrt{2mU_1}},\quad \sin(ka+\delta)=(-1)^{n+1}\frac{k\hbar}{\sqrt{2mU_2}}.}\end{equation*}
 Eliminating \(\delta\), we obtain the transcendental equation
-\begin{equation*}\archiveformula{k a = n \pi - \sin^{- 1} [ k h_{i}^{\prime} \sqrt{(2 m U_{3})} ] - \sin^{- 1} [ k h_{i} \sqrt{(2 m U_{2})} ]}\tag{1}\end{equation*}
+\begin{equation*}\archiveformula{ka=n\pi-\arcsin\frac{k\hbar}{\sqrt{2mU_1}}-\arcsin\frac{k\hbar}{\sqrt{2mU_2}}.}\tag{1}\end{equation*}
+(where \(n = 1,\allowbreak 2,\allowbreak 3,\allowbreak \ldots\), and the values of the inverse sine are taken between 0 and \(\pi/2\) ), whose roots determine the energy levels \(E = k^2\hbar^2 / 2m\). For each \(n\) there is at most one root in \(0<k<\sqrt{2mU_1}/\hbar\); the values of \(n\) number the levels in order of increasing energy.
 
-(where \(n = 1,\allowbreak 2,\allowbreak 3,\allowbreak \ldots\), and the values of the inverse sine are taken between 0 and \(\frac{1}{2}n\) ), whose roots determine the energy levels \(E = k^2\hbar^2 / 2m\). For each \(n\) there is in general one root; the values of \(n\) number the levels in order of increasing energy.
-
-Since the argument of the inverse sine cannot exceed unity, it is clear that the values of \(k\) can lie only in the range from 0 to \(\sqrt{(2mU_1 / k^2)}\). The left-hand side of equation (1) increases monotonically with \(k\), and the right-hand side decreases monotonically. Hence it is necessary, for a root of equation (1) to exist, that for \(k = \sqrt{(2mU_1 / k^2)}\) the right-hand side should be less than the left-hand side. In particular, the inequality
-\begin{equation*}\archiveformula{a_{\backslash}^{\prime} (2 m U_{1}) \cdot h > \frac{1}{2} n - \sin^{- 1} \backslash^{\prime} (U_{1}, U_{2}),}\tag{2}\end{equation*}
+Since the argument of the inverse sine cannot exceed unity, it is clear that the values of \(k\) can lie only in the range from 0 to \(\sqrt{2mU_1}/\hbar\). The left-hand side of equation (1) increases monotonically with \(k\), and the right-hand side decreases monotonically. Hence it is necessary, for a root of equation (1) to exist, that for \(k = \sqrt{2mU_1}/\hbar\) the right-hand side should be less than the left-hand side. In particular, the inequality
+\begin{equation*}\archiveformula{\frac{a\sqrt{2mU_1}}{\hbar}>\frac{\pi}{2}-\arcsin\sqrt{\frac{U_1}{U_2}}.}\tag{2}\end{equation*}
 which is obtained for \(n = 1\), is the condition that at least one energy level exists in the well. We see that for given and unequal \(U_{1}, U_{2}\) there are always widths \(a\) of the well which are so small that there is no discrete energy level. For \(U_{1} = U_{2}\), the condition (2) is evidently always satisfied.
 
 For \(U_{1} = U_{2} = U_{0}\) (a symmetrical well), equation (1) reduces to
-\begin{equation*}\archiveformula{\sin^{- 1} [ \hbar k \sqrt{(2 m U_{0})} ] = \frac{1}{2} (n \pi - k a).}\tag{3}\end{equation*}
-
+\begin{equation*}\archiveformula{\arcsin\frac{\hbar k}{\sqrt{2mU_0}} = \frac{1}{2} (n \pi - k a).}\tag{3}\end{equation*}
 Introducing the variable \(\xi = \frac{1}{2} ka\), we obtain for odd \(n\) the equation
-\begin{equation*}\archiveformula{\cos \xi = \pm \gamma \xi , \text{   where   } v = (h a) \sqrt{(2 m U_{0})},}\tag{4}\end{equation*}
+\begin{equation*}\archiveformula{\cos \xi = \pm \gamma \xi , \text{   where   } \gamma=\frac{2\hbar}{a\sqrt{2mU_0}},}\tag{4}\end{equation*}
 and those roots of this equation must be taken for which \(\tan \xi > 0\). For even \(n\) we obtain the equation
 \begin{equation*}\archiveformula{\sin \xi = \pm \gamma \xi ,}\tag{5}\end{equation*}
-and we must take those roots for which \(\tan \xi < 0\). The roots of these two equations determine the energy levels \(E = 2\xi^2\hbar^2 ma^2\). The number of levels is finite when \(\gamma \neq 0\).
+and we must take those roots for which \(\tan \xi < 0\). The roots of these two equations determine the energy levels \(E=2\xi^2\hbar^2/(ma^2)\). The number of levels is finite when \(\gamma \neq 0\).
 
-In particular, for a shallow well in which \(U_0 \ll \hbar^2 / ma^2\), we have \(\gamma \gg 1\) and equation (5) has no root. Equation (4) has one root (with the upper sign on the right-hand side), \(\xi \cong 1' \gamma - 1/2\gamma^3\). Thus the well contains only one energy level,
-\begin{equation*}\archiveformula{E_{0} \cong U_{0} - (m a^{2} / 2 h^{2}) U_{0}^{2},}\end{equation*}
+In particular, for a shallow well in which \(U_0 \ll \hbar^2 / ma^2\), we have \(\gamma \gg 1\) and equation (5) has no root. Equation (4) has one root (with the upper sign on the right-hand side), \(\xi\simeq\gamma^{-1}-(2\gamma^3)^{-1}\). Thus the well contains only one energy level,
+\begin{equation*}\archiveformula{E_{0} \cong U_{0} - (ma^2/(2\hbar^2)) U_{0}^{2},}\end{equation*}
 which is near the top of the well.
 
 % Source PDF p. 81
 \noindent \textbf{PROBLEM 3.} Determine the pressure exerted on the walls of a rectangular "potential box" by a particle inside it.
 
-\noindent \textbf{SOLUTION.} The force on the wall perpendicular to the x-axis is the mean value of the derivative \(-\partial H/\partial a\) of the Hamilton's function of the particle with respect to the length of the box in the direction of the x-axis. The pressure is obtained by dividing this force by the area bc of the wall. According to the formula \eqref{eq:11.16}, the required mean value is found by differentiating the eigenvalue \eqref{eq:22.9} of the energy. The result is
-\begin{equation*}\archiveformula{p^{(x)} = \pi^{2} \hbar^{2} n_{1}^{2} / m a^{3} o c.}\end{equation*}
+\noindent \textbf{SOLUTION.} A quasistatic change \(da\) of the length changes the energy of the state by \((\partial E/\partial a)\,da\). The force exerted on the moving wall is \(-\partial E/\partial a\); this derivative accounts for the motion of the Dirichlet boundary. Differentiating \eqref{eq:22.9} and dividing by the area \(bc\) gives
+\begin{equation*}\archiveformula{p^{(x)} = \pi^2\hbar^2 n_1^2/(ma^3bc).}\end{equation*}

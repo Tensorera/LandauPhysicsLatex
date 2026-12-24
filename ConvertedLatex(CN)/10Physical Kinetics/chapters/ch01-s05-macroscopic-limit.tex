@@ -4,9 +4,7 @@
 玻尔兹曼动理方程给出气体状态如何随时间变化的微观描述。我们将说明怎样能把动理方程变换成通常的流体力学方程，它们给出这个时间演化的并不那么详细的宏观描述。当气体的宏观性质（温度、密度、速度等等）在其体积中的变化充分缓慢时，宏观描述是适用的。所谓缓慢指的是：宏观性质发生明显变化的距离尺度 \(L\) 必须远大于分子的平均自由程 \(l\) 。
 
 我们早已提到过,积分
-
-\archivenote{① 利用动理方程证明熵增加定律是玻尔兹曼给出的。这是该定律的首次微观证明。当应用于气体时，该定律常被称为 \(H\) 定理，因为玻尔兹曼用符号 \(-H\) 表示熵。}
-
+% 原注已归入引用处。
 % Source PDF p. 26
 \begin{equation*}\archiveformula{N (t, \boldsymbol{r}) = \int f (t, \boldsymbol{r}, \Gamma) \mathrm{d} \Gamma}\tag{5.1}\label{eq:5.1}\end{equation*}
 是气体分子的空间分布密度；乘积 \(\rho = mN\) 相应地是气体的质量密度。气体的宏观速度用 \(V\) 表示（与分子的微观速度 \(\pmb{v}\) 对比）；它定义为分子微观速度 \(\pmb{v}\) 的平均值
@@ -14,7 +12,6 @@
 
 碰撞既不改变碰撞粒子的数目,也不改变它们的总能量和总动量. 因此很明显,分布函数变化的碰撞部分也不能影响气体每个体积元中的宏观量——它的密度,内能和宏观速度 V: 对于单位体积气体中,分子的总数,总能量和总动量,其变化的碰撞部分由为零的积分给出:
 \begin{equation*}\archiveformula{\int C (f) \mathrm{d} \Gamma = 0, \quad \int \varepsilon C (f) \mathrm{d} \Gamma = 0, \quad \int p C (f) \mathrm{d} \Gamma = 0.}\tag{5.3}\label{eq:5.3}\end{equation*}
-
 通过对积分应用\eqref{eq:4.4}的变换,分别以 \(\varphi=1,\varepsilon\) 和 p 代入,就很容易推导出这些方程;第一个积分恒等地为零,另两个积分为零是由于碰撞中能量和动量的守恒.
 
 现在让我们以动理方程
@@ -23,13 +20,10 @@
 \begin{equation*}\archiveformula{\frac{\partial \rho}{\partial t} + \nabla \cdot \rho \pmb {V} = 0,}\tag{5.5}\label{eq:5.5}\end{equation*}
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} \rho V_{\alpha} + \frac{\partial \Pi_{\alpha \beta}}{\partial x_{\beta}} = 0,}\tag{5.6}\label{eq:5.6}\end{equation*}
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} N \overline{{{{\boldsymbol{\varepsilon}}}}} + \nabla \cdot \boldsymbol{q} = 0.}\tag{5.7}\label{eq:5.7}\end{equation*}
-
 这些式中的第一个方程是流体力学通常的连续性方程,表达气体质量的守恒. 第二个方程表达动量守恒;张量 \(\Pi_{\alpha\beta}\) 定义为
 \begin{equation*}\archiveformula{\Pi_{\alpha \beta} = \int m v_{\alpha} v_{\beta} f \mathrm{d} \Gamma ,}\tag{5.8}\label{eq:5.8}\end{equation*}
-
 它是动量流密度张量；其分量 \(\Pi_{\alpha \beta}\) 是在单位时间内穿过垂直于 \(x_{\beta}\) 轴单位面积的分子所传递动量的 \(\alpha\) 分量．最后，\eqref{eq:5.7}是能量守恒方程；矢量 \(\pmb{q}\) 定义为
 \begin{equation*}\archiveformula{\boldsymbol{q} = \int \varepsilon \boldsymbol{v} f \mathrm{d} \Gamma ,}\tag{5.9}\label{eq:5.9}\end{equation*}
-
 它是气体中的能流密度.
 
 然而，为将\eqref{eq:5.6}和\eqref{eq:5.7}化至通常的流体力学方程，我们还必须将 \(\Pi_{\alpha \beta}\) 和 \(q\) 用宏观量来表达. 前面已经提到过, 对于气体的宏观描述, 先决条件是其宏观性质的梯度充分小. 因此作为一级近似我们可以假设, 在每个个别区域内气体达到平衡, 而气体整体并不处于平衡. 换句话说, 假设每个体积元中的分布函数 \(f\) 为局域平衡的, 等于对该体积元中所呈现的密度、温度和宏观速度的平衡分布函数 \(f_{0}\). 这个近似意味着忽略气体中的所有耗散过程 (黏性和热传导). 因此方程 \eqref{eq:5.6} 和 \eqref{eq:5.7} 自然地化为对于理想流体的方程, 这个可以证明如下.
@@ -37,40 +31,30 @@
 % Source PDF p. 27
 气体整体以速度 V 运动的区域中的平衡分布与静止气体中的分布仅相差一个伽利略变换；当变换至随气体运动的参考系 K' 时，我们得到寻常的玻尔兹曼分布。这个参考系中分子的速度 \(v'\) 与原参考系 K 中的 v 以 \(v = v' + V\) 相联系。我们写出
 \begin{equation*}\archiveformula{\begin{array}{r l} \Pi_{\alpha \beta} & = m N \left\langle v_{\alpha} v_{\beta} \right\rangle = \\ & = m N \left\langle \left(V_{\alpha} + v_{\alpha}^{\prime}\right) \left(V_{\beta} + v_{\beta}^{\prime}\right) \right\rangle = \\ & = m N \left(V_{\alpha} V_{\beta} + \left\langle v_{\alpha}^{\prime} v_{\beta}^{\prime} \right\rangle\right); \end{array}}\end{equation*}
-
 当对 \(\pmb{v}\) 的方向求平均时， \(V_{\alpha}v'_{\beta}\) 和 \(V_{\beta}v'_{\alpha}\) 的项给出结果为零，因为在参考系 \(\mathbf{K}'\) 中分子速度的一切方向都是等概率的。根据同样理由，
 \begin{equation*}\archiveformula{\left\langle v_{\alpha}^{\prime} v_{\beta}^{\prime} \right\rangle = \frac{1}{3} \left\langle v^{\prime 2} \right\rangle \delta_{\alpha \beta},}\tag{5.10}\label{eq:5.10}\end{equation*}
-
 热速度的方均值是 \(\langle {v'}^2\rangle = 3T / m\) ，其中 \(T\) 是气体的温度．最后，因为 \(NT\) 等于气体压强 \(P\) ，我们求得
 \begin{equation*}\archiveformula{\Pi_{\alpha \beta} = \rho V_{\alpha} V_{\beta} + \delta_{\alpha \beta} P,}\tag{5.11}\label{eq:5.11}\end{equation*}
-
 这是理想流体中对于动量流密度张量的熟知表达式;用这个张量,方程\eqref{eq:5.6}相当于流体力学中的欧拉方程(见第六卷,§7).
 
 为了变换积分\eqref{eq:5.9}，我们注意到在参考系K中分子的能量 \(\varepsilon\) 与参考系 \(K'\) 中它的能量 \(\varepsilon'\) 之间的联系是
 \begin{equation*}\archiveformula{\varepsilon = \varepsilon^{\prime} + m V \cdot \boldsymbol{v}^{\prime} + \frac{1}{2} m V^{2}.}\end{equation*}
-
 将这个表达式和 \(v=v'+V\) 代入 \(q=N\overline{\varepsilon v}\) 中，在求乘积 \(v'(V\cdot v')\) 的平均时应用\eqref{eq:5.10}，我们有
 \begin{equation*}\archiveformula{\begin{array}{r l} \boldsymbol{q} & = N V \left[ \frac{m V^{2}}{2} + \frac{m}{3} \overline{{v^{\prime 2}}} + \overline{{\varepsilon^{\prime}}} \right] = \\ & = V \left(\frac{\rho V^{2}}{2} + P + N \overline{{\varepsilon^{\prime}}}\right). \end{array}}\end{equation*}
-
 但是 \(N\varepsilon^{\prime}\) 是每单位体积气体的热力学内能；而 \(N\varepsilon^{\prime} + P\) 是每单位体积气体的热力学焓 \(W①\) 因此，
-
 \archivenote{① 焓的标准符号为 H. ——译者注.}
-
 % Source PDF p. 28
 \begin{equation*}\archiveformula{\boldsymbol{q} = \boldsymbol{V} \left(\frac{\rho V^{2}}{2} + W\right),}\tag{5.12}\label{eq:5.12}\end{equation*}
 与流体力学中对于理想流体的能流密度的已知表达式一致(见第六卷, §6).
 
 最后,让我们考虑动理方程中的角动量守恒定律. 这个定律仅严格适用于气体的总角动量,它由分子在其平动运动中的轨道角动量和其内禀转动角动量 M 所组成;总角动量密度由两个积分之和给出:
 \begin{equation*}\archiveformula{\int[ \boldsymbol{r} \times \boldsymbol{p} ] f \mathrm{d} \Gamma + \int M f \mathrm{d} \Gamma .}\tag{5.13}\label{eq:5.13}\end{equation*}
-
 然而, 这两项具有不同数量级. 处于平均距离为 \(\bar{r}\) 的两个分子, 其相对运动的轨道角动量是 \(m\bar{v}\bar{r}\) 的量级, 但内禀角动量 \(M \sim m\bar{v}d\), 后者远小于前者, 因为我们总有 \(d \ll \bar{r}\).
 
 因此, 自然地, 玻尔兹曼动理方程相当于就小量 \(d / \bar{r}\) 来说, 一级量不为零的近似, 不能考虑到由于总角动量 \eqref{eq:5.13} 两部分之间的交换所引起的轨道角动量的小变化. 结果是玻尔兹曼方程使气体的总轨道角动量守恒: 表达动量守恒的方程 \(\int pC(f)\mathrm{d}\Gamma = 0\) 必然意味着
 \begin{equation*}\archiveformula{\int \boldsymbol{r} \times \boldsymbol{p} C (f) \mathrm{d} \Gamma = \boldsymbol{r} \times \int \boldsymbol{p} C (f) \mathrm{d} \Gamma = 0.}\tag{5.14}\label{eq:5.14}\end{equation*}
-
 这个性质的理由是显然的: 因为, 在玻尔兹曼方程中, 认为碰撞是在一点发生的, 互相碰撞粒子的轨道角动量之和像其动量之和一样也是守恒的. 为了推导关于轨道角动量变化的方程, 有必要考虑到在碰撞时刻分子相互处于有限距离这样的事实所引起的 \(d / \bar{r}\) 的高一级项.
 
 然而,平动和转动自由度之间角动量交换的实际过程可以用
 \begin{equation*}\archiveformula{\frac{\mathrm{d} \mathcal{M}}{\mathrm{d} t} = \int M C (f) \mathrm{d} \Gamma}\tag{5.15}\label{eq:5.15}\end{equation*}
-
 形式的关系通过玻尔兹曼方程来描述, 其中 \(\mathcal{M}\) 是分子的内禀角动量密度. 因为两个分子的内禀角动量之和在碰撞中不需要守恒, \eqref{eq:5.15} 右边一般不为零, 而给出 \(\mathcal{M}\) 的变化率. 如果通过某种方法在气体中产生不为零的角动量密度, 它随后的弛豫将用 \eqref{eq:5.15} 来描述.

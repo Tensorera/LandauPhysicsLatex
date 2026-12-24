@@ -5,40 +5,32 @@
 
 真空中电场内的动量流密度由熟知的麦克斯韦应力张量\footnote{参见本教程第二卷 §33. 我们提醒大家, 应力张量 \(\sigma_{ik}\) 等于带负号的三维动量流密度张量.}
 \begin{equation*}\archiveformula{- \sigma_{i k} = \frac{1}{4 \pi} \left(\frac{E^{2}}{2} \delta_{i k} - E_{i} E_{k}\right)}\end{equation*}
-
 给出. 作用在导体表面元 df 上的力恰好就是从外面 “流入” 导体内的动量流, 即等于 \(\sigma_{ik}df_{k} = \sigma_{ik}n_{k}df\) (由于法向矢量 n 指向导体外面, 而不是指向导体内部, 所以正负号改变). 因此, 量 \(\sigma_{ik}n_{k}\) 为导体表面单位面积上所受的力 \(F_{s}\). 考虑到在金属表面上场强 E 只有法向分量, 我们得到
 \begin{equation*}\archiveformula{\pmb {F}_{\mathrm{s}} = \pmb {n} \frac{E^{2}}{8 \pi},}\tag{5.1}\label{eq:5.1}\end{equation*}
 或者引进面电荷密度 \(\sigma,\)
 \begin{equation*}\archiveformula{\pmb {F}_{\mathrm{s}} = 2 \pi \sigma^{2} \pmb {n} = \frac{1}{2} \sigma \pmb {E}.}\end{equation*}
-
 因此, 导体表面受到 “负压力” 的作用, 这个力指向导体表面的外法线方向, 其数值等于电场的能量密度.
 
 % Source PDF p. 56
 作用在导体上的总力 F, 可由将 \eqref{eq:5.1} 式的力对导体的全部表面进行积分而求出\footnote{在这些情况下, 我们不将这个公式应用于物体的真实表面, 而是应用于略微离开它一点距离的表面上, 以便排除物体表面近旁场结构的影响 (参见 \hyperref[sec:1]{\S~1}).}:
 \begin{equation*}\archiveformula{\boldsymbol{F} = \oint \frac{E^{2}}{8 \pi} \mathrm{d} \boldsymbol{f}.}\tag{5.2}\label{eq:5.2}\end{equation*}
-
 但是, 通常更方便的是按照力学的普遍规则, 对能量 \(\mathcal{U}\) 求微商来算出这个量. 因此, 沿坐标轴 \(q\) 方向作用在导体上的力为 \(-\partial \mathcal{U} / \partial q\), 这里的导数应当理解为导体整体地沿 \(q\) 轴方向平行移动时的能量变化. 这时能量必须用导体的电荷 (场源) 来表示, 并在保持电荷不变的条件下求微商. 用下角标 \(e\) 来标记这种情况, 我们写出
 \begin{equation*}\archiveformula{F_{q} = - \left(\frac{\partial \mathcal{U}}{\partial q}\right)_{e}.}\tag{5.3}\label{eq:5.3}\end{equation*}
-
 类似地, 作用在导体上的总力矩在任何一个坐标轴上的投影等于
 \begin{equation*}\archiveformula{K = - \left(\frac{\partial \mathcal{U}}{\partial \psi}\right)_{e},}\tag{5.4}\label{eq:5.4}\end{equation*}
 其中 \(\psi\) 为导体整体地绕该轴转动的角度.
 
 如果将能量表示为电势的函数, 而不是表示为导体电荷的函数, 则对利用这种函数来计算总作用力的问题需要作特别的研究. 问题在于, 要使运动导体上的电势维持不变, 必须求助于另外的物体. 例如, 把这个导体连接到另一个电容非常大的导体上 (“电荷库”), 可以保持该导体的电势不变. 当导体带电荷 \(e_a\) 时, 即从 “电荷库” 里取出这些电荷, 而这时 “电荷库” 由于电容很大, 电势 \(\varphi_a\) 并不会改变. 但是, 电荷库的能量减小了 \(e_a \varphi_a\). 当整个导体系统都带上电荷 \(e_a\) 时, 与导体系统连接的 “库” 的能量总共改变了 \(-\sum_{a} e_a \varphi_a\). 量 \(\mathcal{U}\) 内只包含所研究导体的能量, 而不包含 “库” 的能量. 在这种意义上可以说, \(\mathcal{U}\) 属于能量非闭合系统. 因此, 对电势保持不变的导体系统而言, 起机械能作用的量不是 \(\mathcal{U}\), 而是量
 \begin{equation*}\archiveformula{\widetilde {\mathcal{U}} = \mathcal{U} - \sum_{a} e_{a} \varphi_{a}.}\tag{5.5}\label{eq:5.5}\end{equation*}
-
 把 \eqref{eq:2.2} 式代入上式, 我们发现 \(\widetilde{\mathcal{U}}\) 与 \(\mathcal{U}\) 只相差一个正负号:
 \begin{equation*}\archiveformula{\widetilde {\mathcal{U}} = - \mathcal{U}.}\tag{5.6}\label{eq:5.6}\end{equation*}
-
 保持电势不变条件下将 \(\widetilde{\mathcal{U}}\) 对 \(q\) 求微商就得到力 \(F_{q}\), 也就是
 \begin{equation*}\archiveformula{F_{q} = - \left(\frac{\partial \widetilde {\mathcal{U}}}{\partial q}\right)_{\varphi} = \left(\frac{\partial \mathcal{U}}{\partial q}\right)_{\varphi},}\tag{5.7}\label{eq:5.7}\end{equation*}
-
 % Source PDF p. 57
 因此, 作用于导体的力既可以在保持电荷不变条件下, 也可以在保持电势不变条件下对 \(\mathcal{U}\) 取微商而得到, 唯一的差别是, 在第一种情况下导数必须取负号, 而在第二种情况下应取正号.
 
 这一结果其实可以通过更为形式化的途径得到, 从微分恒等式
 \begin{equation*}\archiveformula{\mathrm{d} \mathcal{U} = \sum_{a} \varphi_{a} \mathrm{d} e_{a} - F_{q} \mathrm{d} q}\tag{5.8}\label{eq:5.8}\end{equation*}
-
 出发, 把 \(\mathcal{U}\) 看作是导体电荷和坐标 \(q\) 的函数; 这个恒等式反映了这样一个事实, 即 \(\mathcal{U}\) 的偏导数 \(\partial \mathcal{U} / \partial e_a = \varphi_a,\allowbreak \partial \mathcal{U} / \partial q = -F_q\). 把变量由 \(e_a\) 转换为 \(\varphi_a\) 后, 我们得到
 \begin{equation*}\archiveformula{\mathrm{d} \widetilde {\mathcal{U}} = - \sum_{a} e_{a} \mathrm{d} \varphi_{a} - F_{q} \mathrm{d} q,}\tag{5.9}\label{eq:5.9}\end{equation*}
 由此得到 \eqref{eq:5.7} 式.
@@ -48,20 +40,17 @@
 
 至于总力矩 K, 一般说来, 这个量甚至在均匀的外电场中也不为零. 根据力学的普遍法则, 通过研究导体的无穷小虚转动可以确定 K. 在这种转动下, 能量变化与 K 的关系为 \(\delta U = -K \cdot \delta \psi\), 式中 \(\delta \psi\) 为转动角. 导体在均匀场内转动 \(\delta \psi\) 角相当于电场相对于导体转动 \(-\delta \psi\) 角. 此时场的变化为 \(\delta C = -\delta \psi \times C\), 而能量变化为
 \begin{equation*}\archiveformula{\delta \mathcal{U} = \frac{\partial \mathcal{U}}{\partial \mathfrak{C}} \cdot \delta \mathfrak{C} = - \delta \psi \cdot \mathfrak{C} \times \frac{\partial \mathcal{U}}{\partial \mathfrak{C}}.}\end{equation*}
-
 但从比较 \eqref{eq:2.13} 式和 \eqref{eq:2.14} 式可以看出, \(\partial \mathcal{U} / \partial \mathfrak{C} = -\mathcal{P}\). 因此 \(\delta \mathcal{U} = -\mathcal{P} \times \mathfrak{C} \cdot \delta \psi\), 由此得
 \begin{equation*}\archiveformula{\boldsymbol{K} = \boldsymbol{\mathcal{P}} \times \boldsymbol{\mathfrak{C}},}\tag{5.11}\label{eq:5.11}\end{equation*}
-
 这和从真空中场论所得到的通常表达式一致.
 
 如果作用在导体上的总力和总力矩等于零, 则导体在电场内保持静止, 于是与导体形变有关的效应 (称为电致伸缩) 提到首要地位. 作用在导体表面上的力 \eqref{eq:5.1} 引起导体的形状和体积改变. 这时由于力的拉伸特性, 导体的体积增大. 但要完全确定形变, 必须在导体表面力的分布由 \eqref{eq:5.1} 式给定条件下解弹性理论方程. 不过, 如果只对体积变化感兴趣, 问题的解法就要简单得多.
 
 % Source PDF p. 58
-为此必须考虑到, 如果形变很小 (实际上电致伸缩就是这种情况), 则形状变化对体积变化所产生的影响是二级小量效应. 因此, 在初级近似下可以把体积变化看作形状不发生变化的形变, 亦即可以把它看成由某种有效剩余压强 \(\Delta P\) 作用下的体膨胀, 这种有效剩余压强均匀分布于物体的表面, 代替了 \eqref{eq:5.1} 式那样的精确分布. 将 \(\Delta P\) 乘上物体的各向伸长系数 (均匀膨胀系数), 就得到体积的相对变化. 按照熟知的公式, 压强 \(\Delta P\) 由导体的电能 \(\mathcal{U}\) 对其体积的导数 \(\Delta P = -\partial \mathcal{U} / \partial V\) 确定①.
+为此必须考虑到, 如果形变很小 (实际上电致伸缩就是这种情况), 则形状变化对体积变化所产生的影响是二级小量效应. 因此, 在初级近似下可以把体积变化看作形状不发生变化的形变, 亦即可以把它看成由某种有效剩余压强 \(\Delta P\) 作用下的体膨胀, 这种有效剩余压强均匀分布于物体的表面, 代替了 \eqref{eq:5.1} 式那样的精确分布. 将 \(\Delta P\) 乘上物体的各向伸长系数 (均匀膨胀系数), 就得到体积的相对变化. 按照熟知的公式, 压强 \(\Delta P\) 由导体的电能 \(\mathcal{U}\) 对其体积的导数 \(\Delta P = -\partial \mathcal{U} / \partial V\) 确定\footnote{这样确定的量为导体本身作用于表面上的压强, 外部作用在表面的压强可由改变正负号得到.}.
 
 假设引起形变的电场是由带电导体本身所产生的. 此时能量 \(\mathcal{U}=e^{2}/(2C)\) ，而压强为
 \begin{equation*}\archiveformula{\Delta P = - \frac{e^{2}}{2} \frac{\partial}{\partial V} \left(\frac{1}{C}\right).}\end{equation*}
-
 当导体形状不变时, 导体的电容 (具有长度量纲的量) 与其线度成正比, 亦即正比于 \(V^{1/3}\). 因此我们得到
 \begin{equation*}\archiveformula{\Delta P = \frac{e^{2}}{6 C V} = \frac{e \varphi}{6 V}.}\tag{5.12}\label{eq:5.12}\end{equation*}
 

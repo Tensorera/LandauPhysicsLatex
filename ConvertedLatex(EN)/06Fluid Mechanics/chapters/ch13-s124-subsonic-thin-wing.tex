@@ -8,51 +8,42 @@ The gas velocity nowhere\footnote{Except in a small region near the leading edge
 
 At the surface of the wing (which we call C), the velocity must be tangential; introducing a unit vector n along the normal to the surface, we can write this condition as
 \begin{equation*}\archiveformula{\left(v_{1} + \frac{\partial \phi}{\partial x}\right) n_{x} + \frac{\partial \phi}{\partial y} n_{y} + \frac{\partial \phi}{\partial z} n_{z} = 0.}\end{equation*}
-
 Since the wing is flattened and the angle of attack is small, the normal n is almost parallel to the y-axis, so that \(|n_{y}|\) is almost unity, while \(n_{x}\) and \(n_{z}\) are small. We can therefore neglect the second-order terms \(n_{x}\partial\phi/\partial x\) and \(n_{z}\partial\phi/\partial z\), and replace \(n_{y}\) by \(\pm1\) (+1 on the upper surface of the wing and -1 on the lower surface). Thus the boundary condition on equation \eqref{eq:124.1} is
 \begin{equation*}\archiveformula{v_{1} n_{x} \pm \partial \phi / \partial y = 0.}\tag{124.2}\label{eq:124.2}\end{equation*}
-
 Since the wing is assumed thin, \(\partial \phi / \partial y\) on its surface can be taken as the limiting value for \(y \to 0\).
 
 The solution of equation \eqref{eq:124.1} with the condition \eqref{eq:124.2} can easily be reduced to the solution of a problem of incompressible flow. To do so, we use instead of the coordinates x, y, z the variables
 \begin{equation*}\archiveformula{x^{\prime} = x, \quad y^{\prime} = y \sqrt{(1 - \mathbf{M}_{1}^{2})}, \quad z^{\prime} = z \sqrt{(1 - \mathbf{M}_{1}^{2})}.}\tag{124.3}\label{eq:124.3}\end{equation*}
-
 In these variables, equation \eqref{eq:124.1} becomes
 \begin{equation*}\archiveformula{\frac{\partial^{2} \phi}{\partial x^{\prime 2}} + \frac{\partial^{2} \phi}{\partial y^{\prime 2}} + \frac{\partial^{2} \phi}{\partial z^{\prime 2}} = 0,}\tag{124.4}\label{eq:124.4}\end{equation*}
 i.e. Laplace's equation. The surface of the body is replaced by another, \(C'\), obtained by leaving unchanged the profiles of cross-sections by planes parallel to the \(xy\) -plane, but reducing in the ratio \(\sqrt{(1 - M_1^2)}\) all dimensions in the direction of the span (the \(z\) -direction).
-
-\archivenote{† Although \(R(x)\) vanishes at the ends of the body, \(R'(x)\) becomes infinite, i.e. the body is not pointed; the approximation underlying the method is therefore not strictly applicable near the ends.}
+% The original endpoint qualification belongs to the previous exercise.
 
 % Source PDF p. 487
 The boundary condition \eqref{eq:124.2} then becomes
 \begin{equation*}\archiveformula{v_{1} n_{x} \pm \frac{\partial \phi}{\partial y^{\prime}} \sqrt{(1 - \mathbf{M}_{1} {}^{2})} = 0,}\end{equation*}
 and it can be reduced to the previous form by introducing in place of \(\phi\) a new potential \(\phi'\):
 \begin{equation*}\archiveformula{\phi^{\prime} = \phi \sqrt{(1 - \mathbf{M_{1}}^{2})}.}\tag{124.5}\label{eq:124.5}\end{equation*}
-
 We then have for \(\phi'\) Laplace's equation with the boundary condition
 \begin{equation*}\archiveformula{v_{1} n_{x} \pm \partial \phi^{\prime} / \partial y^{\prime} = 0,}\tag{124.6}\label{eq:124.6}\end{equation*}
 which must be satisfied for \(y' = 0\).
 
 Equation \eqref{eq:124.4} with the boundary condition \eqref{eq:124.6}, is, however, the equation which must be satisfied by the velocity potential of an incompressible fluid flowing past the surface \(C'\). Thus the problem of determining the velocity distribution in compressible flow past a wing with surface C is equivalent to that of finding the velocity distribution in incompressible flow past a wing with surface \(C'\).
 
-Next, let us consider the lift force \(F_{\gamma}\) acting on the wing. First of all, we note that the derivation of Zhukovski's formula \eqref{eq:38.4} given in \hyperref[sec:38]{\S~38} is entirely valid for a compressible fluid, since the variable density \(\rho\) of the fluid can be replaced in that approximation by a constant \(\rho_{1}\). Thus
+Next, let us consider the lift force \(F_y\) acting on the wing. First of all, we note that the derivation of Zhukovski's formula \eqref{eq:38.4} given in \hyperref[sec:38]{\S~38} is entirely valid for a compressible fluid, since the variable density \(\rho\) of the fluid can be replaced in that approximation by a constant \(\rho_{1}\). Thus
 \begin{equation*}\archiveformula{F_{y} = - \rho_{1} v_{1} \int \Gamma d z,}\tag{124.7}\label{eq:124.7}\end{equation*}
 where the integration is taken along the span \(l_{e}\) of the wing. From the relation \eqref{eq:124.5} and the equality of the transverse profiles of the wings C and \(C'\) it follows that the velocity circulation \(\Gamma\) in compressible flow past the wing C is related to the circulation \(\Gamma'\) in incompressible flow past the wing \(C'\) by
 \begin{equation*}\archiveformula{\Gamma^{\prime} = \Gamma \sqrt{(1 - \mathbf{M}_{1}^{2})}.}\tag{124.8}\label{eq:124.8}\end{equation*}
-
 Substituting this in \eqref{eq:124.7} and changing to an integration over \(z'\), we obtain
 \begin{equation*}\archiveformula{F_{y} = - \rho_{1} v_{1} \int \Gamma^{\prime} d z^{\prime} / (1 - M_{1}^{2}).}\end{equation*}
-
 The numerator is the lift force on the wing \(C'\) in an incompressible fluid. Denoting it by \(F'_y\), we have
 \begin{equation*}\archiveformula{F_{y} = F_{y}^{\prime} / (1 - \mathbf{M}_{1}^{2}).}\tag{124.9}\label{eq:124.9}\end{equation*}
-
 Introducing the lift coefficients
-\begin{equation*}\archiveformula{C_{y} = F_{y} / \frac{1}{2} \rho_{1} v_{1}^{2} l_{x} l_{z}, \quad C_{y}^{\prime} = F_{y}^{\prime} / \frac{1}{2} \rho_{1} v_{1}^{2} l_{x} l_{z}^{\prime}}\end{equation*}
-
+\begin{equation*}\archiveformula{C_{y} = \frac{F_y}{\tfrac12\rho_1v_1^2 l_x l_z}, \quad C_{y}^{\prime} = \frac{F_y'}{\tfrac12\rho_1v_1^2 l_x l_z'}}\end{equation*}
 (where \(l_x, l_z\) and \(l_x, l_z' = l_z\sqrt{(1 - \mathbf{M}_1^2)}\) are the lengths of the wings \(C\) and \(C'\) in the \(x\) and \(z\) directions), we can rewrite this equation as
 \begin{equation*}\archiveformula{C_{y} = C_{y}^{\prime} / \sqrt{(1 - \mathbf{M}_{1}^{2})}.}\tag{124.10}\label{eq:124.10}\end{equation*}
 
-For wings with large span (and constant profile), the lift coefficient in an incompressible fluid is proportional to the angle of attack, and does not depend on the length or width of the wing:
+For wings with large span (and constant profile), the lift coefficient in an incompressible fluid is proportional to the angle of attack measured from zero lift, and does not depend on the length or width of the wing:
 \begin{equation*}\archiveformula{C_{y}^{\prime} = \text{ constant } \times \alpha ,}\tag{124.11}\label{eq:124.11}\end{equation*}
 % Source PDF p. 488
 where the constant depends only on the shape of the profile (see \hyperref[sec:46]{\S~46}). In this case, therefore, \eqref{eq:124.10} can be replaced by
@@ -63,7 +54,6 @@ Similar relations can be obtained for the drag force. Together with Zhukovskii's
 \begin{equation*}\archiveformula{F_{x} = F_{x}^{\prime} / (1 - \mathbf{M}_{1}^{2}),}\tag{124.13}\label{eq:124.13}\end{equation*}
 where \(F_{x}^{\prime}\) is the drag on the wing \(C^{\prime}\) in an incompressible fluid. When the span increases, the induced drag tends to a constant limit (\hyperref[sec:47]{\S~47}). For sufficiently long wings we can therefore replace \(F_{x}^{\prime}\) by \(F_{x}^{(0)}\) (the drag in an incompressible fluid for the wing \(C\) ). Then the drag coefficient is
 \begin{equation*}\archiveformula{C_{x} = C_{x}^{(0)} / (1 - \mathbf{M}_{1}^{2}).}\tag{124.14}\label{eq:124.14}\end{equation*}
-
 Comparing this with \eqref{eq:124.12}, we see that the ratio \(C_y^2 / C_x\) is the same for compressible and incompressible fluids.
 
 All the results given here are, of course, invalid for values of \(M_{1}\) close to unity, since the linearized theory then becomes inapplicable.

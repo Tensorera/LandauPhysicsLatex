@@ -3,25 +3,23 @@
 % Source PDF p. 52
 Another kind of internal wave can be propagated in an incompressible fluid uniformly rotating as a whole. These waves are due to the Coriolis forces which occur in rotation.
 
-We shall consider the fluid in coordinates rotating with it. With this treatment, the mechanical equations of motion must include additional (centrifugal and Coriolis) terms. Correspondingly, forces (per unit mass of fluid) must be added on the right of Euler's equation. The centrifugal force can be written as \(\text{grad}\frac{1}{2}(\Omega \times r)^{2}\), where \(\Omega\) is the angular velocity vector of the fluid rotation. This term can be combined with the force \(-(1/\rho)\text{grad } p\) by using an effective pressure
+We shall consider the fluid in coordinates rotating with it. With this treatment, the mechanical equations of motion must include additional (centrifugal and Coriolis) terms. Correspondingly, forces (per unit mass of fluid) must be added on the right of Euler's equation. The centrifugal force can be written as \(\operatorname{grad}\tfrac12|\boldsymbol\Omega\times\mathbf r|^2\), where \(\boldsymbol\Omega\) is the angular velocity vector of the fluid rotation. This term can be combined with the force \(-(1/\rho)\text{grad } p\) by using an effective pressure
 \begin{equation*}\archiveformula{P = p - \frac{1}{2} \rho (\symbf{\Omega} \times \mathbf{r})^{2}.}\tag{14.1}\label{eq:14.1}\end{equation*}
+The Coriolis force is \(2\mathbf v\times\boldsymbol\Omega\), and occurs only when the fluid has a motion relative to the rotating coordinates, v being the velocity in those coordinates. We can transfer this term to the left-hand side of Euler's equation, writing the equation as
+\begin{equation*}\archiveformula{\partial \mathbf{v} / \partial t + (\mathbf{v} \cdot \operatorname{grad}) \mathbf{v} + 2 \boldsymbol{\Omega} \times \mathbf{v} = - (1 / \rho) \operatorname{grad} P.}\tag{14.2}\label{eq:14.2}\end{equation*}
+The equation of continuity is unchanged; for an incompressible fluid, it is simply div \(\mathbf{v} = 0\).
 
-The Coriolis force is \(2v \times \Omega\), and occurs only when the fluid has a motion relative to the rotating coordinates, v being the velocity in those coordinates. We can transfer this term to the left-hand side of Euler's equation, writing the equation as
-\begin{equation*}\archiveformula{\partial \mathbf{v} / \partial t + (\mathbf{v} \cdot \mathbf{g r a d}) \mathbf{v} + 2 \boldsymbol{\Omega} \times \mathbf{v} = - (1 / \rho) \mathbf{g r a d} P.}\tag{14.2}\label{eq:14.2}\end{equation*}
-
-The equation of continuity is unchanged; for an incompressible fluid, it is simply div \(\mathbf{v} = 0\). We shall again assume the wave amplitude to be small, and neglect the term quadratic in the velocity in \eqref{eq:14.2}, which becomes
+We shall again assume the wave amplitude to be small, and neglect the term quadratic in the velocity in \eqref{eq:14.2}, which becomes
 \begin{equation*}\archiveformula{\partial \mathbf{v} / \partial t + 2 \boldsymbol{\Omega} \times \mathbf{v} = - (1 / \rho) \operatorname{grad} p^{\prime},}\tag{14.3}\label{eq:14.3}\end{equation*}
 where \(p'\) is the variable part of the pressure in the wave, and \(\rho\) is a constant. The pressure can be eliminated by taking the curl of both sides. The right-hand side gives zero, and on the left-hand side, since the fluid is incompressible,
-\begin{equation*}\archiveformula{\begin{array}{r l} \operatorname{curl} (\Omega \times \mathbf{v}) & = \Omega \operatorname{div} \mathbf{v} - (\Omega \cdot \operatorname{grad}) \mathbf{v} \\ & = - (\Omega \cdot \operatorname{grad}) \mathbf{v}. \end{array}}\end{equation*}
-
+\begin{equation*}\archiveformula{\begin{array}{r l} \operatorname{curl}(\boldsymbol\Omega\times\mathbf v) & = \boldsymbol\Omega\operatorname{div} \mathbf{v} - (\boldsymbol\Omega\cdot\operatorname{grad}) \mathbf{v} \\ & = - (\boldsymbol\Omega\cdot\operatorname{grad}) \mathbf{v}. \end{array}}\end{equation*}
 Taking the direction of \(\Omega\) as the \(z\) -axis, we write the resulting equation as
-\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \mathbf{c u r l} \mathbf{v} = 2 \Omega \frac{\partial \mathbf{v}}{\partial z}.}\tag{14.4}\label{eq:14.4}\end{equation*}
+\begin{equation*}\archiveformula{\frac{\partial}{\partial t} \operatorname{curl} \mathbf{v} = 2 \Omega \frac{\partial \mathbf{v}}{\partial z}.}\tag{14.4}\label{eq:14.4}\end{equation*}
 
 We seek the solution as a plane wave
 \begin{equation*}\archiveformula{\mathbf{v} = \mathbf{A} e^{i (\mathbf{k} \cdot \mathbf{r} - \omega t)},}\tag{14.5}\label{eq:14.5}\end{equation*}
 which, since div v = 0, satisfies the transversality condition
 \begin{equation*}\archiveformula{\mathbf{k} \cdot \mathbf{A} = 0.}\tag{14.6}\label{eq:14.6}\end{equation*}
-
 % Source PDF p. 53
 Substitution of \eqref{eq:14.5} in \eqref{eq:14.4} gives
 \begin{equation*}\archiveformula{\omega \mathbf{k} \times \mathbf{v} = 2 i \Omega k_{z} \mathbf{v}.}\tag{14.7}\label{eq:14.7}\end{equation*}
@@ -29,19 +27,18 @@ Substitution of \eqref{eq:14.5} in \eqref{eq:14.4} gives
 The dispersion relation for these waves is found by eliminating v from this vector equation. Vector multiplication on both sides by k gives
 \begin{equation*}\archiveformula{- \omega k^{2} \mathbf{v} = 2 i \Omega k_{z} \mathbf{k} \times \mathbf{v}}\end{equation*}
 and a comparison of the two equations yields the dependence of \(\omega\) on \(\mathbf{k}\):
-\begin{equation*}\archiveformula{\omega = 2 \Omega k_{z} / k = 2 \Omega \cos \theta ,}\tag{14.8}\label{eq:14.8}\end{equation*}
-where \(\theta\) is the angle between \(\mathbf{k}\) and \(\Omega\).
+\begin{equation*}\archiveformula{\omega=2\Omega k_z/k=2\Omega\cos\theta,}\tag{14.8}\label{eq:14.8}\end{equation*}
+where \(\theta\) is the angle between \(\mathbf k\) and \(\boldsymbol\Omega\). We have chosen one of the two signed frequency branches. The opposite branch has the opposite circular polarization.
 
-With \eqref{eq:14.4}, \eqref{eq:14.7} takes the form
+Using \eqref{eq:14.8} in \eqref{eq:14.7} for \(k_z\ne0\), we find
 \begin{equation*}\archiveformula{\mathbf{n} \times \mathbf{v} = i \mathbf{v},}\end{equation*}
-where \(n = \mathbf{k} / k\). If we use the complex wave amplitude in the form \(\mathbf{A} = \mathbf{a} + i\mathbf{b}\) with real vectors \(\mathbf{a}\) and \(\mathbf{b}\), it follows that \(\mathbf{n} \times \mathbf{b} = \mathbf{a}\): the vectors \(\mathbf{a}\) and \(\mathbf{b}\) (both lying in the plane perpendicular to \(\mathbf{k}\) ) are at right angles and equal in magnitude. By taking their directions as the \(x\) and \(y\) axes, and separating real and imaginary parts in \eqref{eq:14.5}, we find
+where \(\mathbf n=\mathbf k/k\). If we use the complex wave amplitude in the form \(\mathbf{A} = \mathbf{a} + i\mathbf{b}\) with real vectors \(\mathbf{a}\) and \(\mathbf{b}\), it follows that \(\mathbf{n} \times \mathbf{b} = \mathbf{a}\): the vectors \(\mathbf{a}\) and \(\mathbf{b}\) (both lying in the plane perpendicular to \(\mathbf{k}\) ) are at right angles and equal in magnitude. Choosing \(x\) along \(\mathbf a\) and \(y\) along \(-\mathbf b=\mathbf n\times\mathbf a\), and separating real and imaginary parts in \eqref{eq:14.5}, we find
 \begin{equation*}\archiveformula{v_{x} = a \cos (\omega t - \mathbf{k} \cdot \mathbf{r}), \quad v_{y} = - a \sin (\omega t - \mathbf{k} \cdot \mathbf{r}).}\end{equation*}
+The wave is thus circularly polarized: at each point in space, the vector v rotates in the course of time, remaining constant in magnitude.\footnote{In an inertial frame this motion combines with the rotation of the fluid as a whole.}
 
-The wave is thus circularly polarized: at each point in space, the vector v rotates in the course of time, remaining constant in magnitude.\footnote{This motion is relative to rotating coordinates. For fixed coordinates, it is combined with the rotation of the whole fluid.}
-
-The wave propagation velocity is
-\begin{equation*}\archiveformula{\mathbf{U} = \partial \omega / \partial \mathbf{k} = (2 \Omega / k) [ \nu - \mathbf{n} (\mathbf{n} \cdot \nu) ],}\tag{14.9}\label{eq:14.9}\end{equation*}
-where v is a unit vector along \(\Omega\); as with internal gravity waves, it is perpendicular to the wave vector. Its magnitude and its component along \(\Omega\) are
+The group velocity on the selected branch is
+\begin{equation*}\archiveformula{\mathbf{U} = \frac{\partial\omega}{\partial\mathbf k}=\frac{2\Omega}{k}\bigl[\boldsymbol\nu-\mathbf n(\mathbf n\cdot\boldsymbol\nu)\bigr],}\tag{14.9}\label{eq:14.9}\end{equation*}
+where \(\boldsymbol\nu\) is the unit vector along \(\boldsymbol\Omega\); as with internal gravity waves, it is perpendicular to the wave vector. Its magnitude and its component along \(\Omega\) are
 \begin{equation*}\archiveformula{U = (2 \Omega / k) \sin \theta , \quad \mathbf{U} \cdot \boldsymbol{\nu} = (2 \Omega / k) \sin^{2} \theta = U \sin \theta .}\end{equation*}
 
 These are called inertial waves. Since the Coriolis forces do no work on the moving fluid, the energy in the waves is entirely kinetic energy.
@@ -50,11 +47,11 @@ One particular form of axially symmetrical (not plane) inertial waves can be pro
 
 There is one more comment to be made, regarding steady motions in a rotating fluid rather than wave propagation in it.
 
-Let \(l\) be a characteristic length for such motion, and \(u\) a characteristic velocity. In order of magnitude, the term \((\mathbf{v} \cdot \mathbf{grad})\mathbf{v}\) in \eqref{eq:14.2} is \(u^2 / l\), and \(2\Omega \times \mathbf{v}\) is \(\Omega u\). The former can be neglected in comparison with the latter if \(u / l\Omega \ll 1\), and the equation of steady motion then reduces to
-\begin{equation*}\archiveformula{2 \Omega \times \mathbf{v} = - (1 / \rho) \operatorname{grad} P}\tag{14.10}\label{eq:14.10}\end{equation*}
+Let \(l\) be a characteristic length for such motion, and \(u\) a characteristic velocity. In order of magnitude, the term \((\mathbf{v} \cdot \mathbf{grad})\mathbf{v}\) in \eqref{eq:14.2} is \(u^2 / l\), and \(2\boldsymbol\Omega\times\mathbf v\) is \(\Omega u\). The former can be neglected in comparison with the latter if \(u / l\Omega \ll 1\), and the equation of steady motion then reduces to
+\begin{equation*}\archiveformula{2\boldsymbol\Omega\times\mathbf v=- (1 / \rho) \operatorname{grad} P}\tag{14.10}\label{eq:14.10}\end{equation*}
 or
 \begin{equation*}\archiveformula{2 \Omega v_{y} = (1 / \rho) \partial P / \partial x, \quad 2 \Omega v_{x} = - (1 / \rho) \partial P / \partial y, \quad \partial P / \partial z = 0,}\end{equation*}
 % Source PDF p. 54
 where x and y are Cartesian coordinates in the plane perpendicular to the axis of rotation. Hence we see that P, and therefore \(v_{x}\) and \(v_{y}\), are independent of the longitudinal coordinate z. Next, eliminating P from the first two equations, we get
 \begin{equation*}\archiveformula{\frac{\partial v_{x}}{\partial x} + \frac{\partial v_{y}}{\partial y} = 0,}\end{equation*}
-and the equation div v = 0 then shows that \(\partial v_{z}/\partial z = 0\). Thus steady motion (in rotating coordinates) in a rapidly rotating fluid is a superposition of two independent motions: two-dimensional flow in the transverse plane and axial flow independent of z (J. Proudman 1916).
+Incompressibility then gives \(\partial v_z/\partial z=0\). In the rotating frame, the steady flow is a two-dimensional transverse flow plus an axial flow independent of \(z\) (J. Proudman, 1916).

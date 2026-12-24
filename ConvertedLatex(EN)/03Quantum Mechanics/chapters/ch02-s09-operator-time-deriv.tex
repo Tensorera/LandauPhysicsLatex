@@ -3,27 +3,25 @@
 % Source PDF p. 40
 The concept of the derivative of a physical quantity with respect to time cannot be defined in quantum mechanics in the same way as in classical mechanics. For the definition of the derivative in classical mechanics involves the consideration of the values of the quantity at two neighbouring but distinct instants of time. In quantum mechanics, however, a quantity which at some instant has a definite value does not in general have definite values at subsequent instants; this was discussed in detail in \hyperref[sec:1]{\S~1}.
 
-Hence the idea of the derivative with respect to time must be differently defined in quantum mechanics. It is natural to define the derivative \(f\) of a quantity \(f\) as the quantity whose mean value is equal to the derivative, with respect to time, of the mean value \(f\). Thus we have the definition
-\begin{equation*}\archiveformula{\vec{f} = \vec{f}.}\tag{9.1}\label{eq:9.1}\end{equation*}
+Hence the idea of the derivative with respect to time must be differently defined in quantum mechanics. It is natural to define the total derivative \(\dot f\) of the quantity \(f\) as the quantity whose mean value is equal to the derivative, with respect to time, of the mean value \(\overline f\). Thus we have the definition
+\begin{equation*}\archiveformula{\overline{\dot f}=d\overline f/dt.}\tag{9.1}\label{eq:9.1}\end{equation*}
 
-Starting from this definition, it is easy to obtain an expression for the quantum-mechanical operator f corresponding to the quantity f:
-\begin{equation*}\archiveformula{\vec{f} = \vec{f} = \frac{\mathrm{d}}{\mathrm{d} t} \int \Psi^{*} \vec{f} \Psi \mathrm{d} q = \int \Psi^{*} \frac{\partial \vec{f}}{\partial t} \Psi \mathrm{d} q + \int \frac{\partial \Psi^{*}}{\partial t} \vec{f} \Psi \mathrm{d} q + \int \Psi^{*} f \frac{\partial \Psi}{\partial t} \mathrm{d} q.}\end{equation*}
-
-Here \(\partial f / \partial t\) is the operator obtained by differentiating the operator \(f\) with respect to time; \(f\) may depend on the time as a parameter. Substituting for \(\partial \Psi / \partial t\), \(\partial \Psi^{\bullet} / \partial t\) their expressions according to \eqref{eq:8.1}, we obtain
-\begin{equation*}\archiveformula{\vec{f} = \int \Psi^{*} \frac{\partial f}{\partial t} \Psi   \mathrm{d} q + \frac{i}{\hbar} \int(\hat{H}^{*} \Psi^{*}) f \Psi   \mathrm{d} q - \frac{i}{\hbar} \int \Psi^{*} f (\hat{H} \Psi)   \mathrm{d} q.}\end{equation*}
-
+Starting from this definition, it is easy to obtain an expression for the operator \(\widehat{\dot f}\) corresponding to \(\dot f\)
+\begin{equation*}\archiveformula{\begin{aligned}\overline{\dot f}=\frac{d\overline f}{dt}&=\int\Psi^*\frac{\partial\hat f}{\partial t}\Psi\,dq+\int\frac{\partial\Psi^*}{\partial t}(\hat f\Psi)\,dq\\&\quad+\int\Psi^*\hat f\frac{\partial\Psi}{\partial t}\,dq.\end{aligned}}\end{equation*}
+Here \(\partial\hat f/\partial t\) is the explicit time derivative of the operator. Substituting for \(\partial \Psi / \partial t\), \(\partial\Psi^*/\partial t\) their expressions according to \eqref{eq:8.1}, we obtain
+\begin{equation*}\archiveformula{\begin{aligned}\overline{\dot f}&=\int\Psi^*\frac{\partial\hat f}{\partial t}\Psi\,dq+\frac i\hbar\int(\hat H^*\Psi^*)(\hat f\Psi)\,dq\\&\quad-\frac i\hbar\int\Psi^*\hat f(\hat H\Psi)\,dq.\end{aligned}}\end{equation*}
 Since the operator \(\hat{H}\) is Hermitian, we have
 \begin{equation*}\archiveformula{\int(\hat{H}^{*} \Psi^{*}) (\hat{f} \Psi) d q = \int \Psi^{*} \hat{H} \hat{f} \Psi d q:}\end{equation*}
 thus
-\begin{equation*}\archiveformula{f = \int \Psi^{*} \left(\frac{\partial f}{\partial t} + \frac{i}{\hbar} H f - \frac{i}{\hbar} f H\right) \Psi d q.}\end{equation*}
+\begin{equation*}\archiveformula{\overline{\dot f}=\int\Psi^*\left[\frac{\partial\hat f}{\partial t}+\frac i\hbar(\hat H\hat f-\hat f\hat H)\right]\Psi\,dq.}\end{equation*}
 
-Since, on the other hand, we must have, by the definition of mean values, \(\bar{f} = \int \Psi^{*}\hat{f}\Psi^{\prime}\mathrm{d}q\), it is seen that the expression in parentheses in the inte-
+Since, on the other hand, we must have, by the definition of mean values, \(\overline{\dot f}=\int\Psi^*\widehat{\dot f}\Psi\,dq\), it is seen that the expression in parentheses in the
 % Source PDF p. 41
-grand is the required operator \(\hat{f}:\dagger\)
-\begin{equation*}\archiveformula{\hat{f} = \frac{\partial f}{\partial t} + \frac{i}{\hbar} (\hat{H} f - f \hat{H}).}\tag{9.2}\label{eq:9.2}\end{equation*}
+integrand is the required operator.\footnote{In classical mechanics the chain rule and Hamilton\textquotesingle{}s equations \(\dot q_i=\partial H/\partial p_i\), \(\dot p_i=-\partial H/\partial q_i\) give \(df/dt=\partial f/\partial t+[H,f]\). The bracket convention used here is \([f,g]=\sum_i(g_{q_i}f_{p_i}-g_{p_i}f_{q_i})\) (see Mechanics, § 42). To leading semiclassical order \(i(\hat f\hat g-\hat g\hat f)\) has symbol \(\hbar[f,g]\), with the same convention. In particular this gives the classical limit of \eqref{eq:9.2}.}
+\begin{equation*}\archiveformula{\widehat{\dot f}=\frac{\partial\hat f}{\partial t}+\frac i\hbar(\hat H\hat f-\hat f\hat H).}\tag{9.2}\label{eq:9.2}\end{equation*}
 
-If the operator \(\hat{f}\) is independent of time, \(\hat{f}\) reduces, apart from a constant factor, to the commutator of the operator \(\hat{f}\) and the Hamiltonian.
+If \(\hat f\) is independent of time, \(\widehat{\dot f}\) reduces, apart from a constant factor, to the commutator of the operator \(\hat{f}\) and the Hamiltonian.
 
-A very important class of physical quantities is formed by those whose operators do not depend explicitly on time, and also commute with the Hamiltonian, so that \(\hat{f} = 0\). Such quantities are said to be conserved. For these \(\hat{f} = \hat{f} = 0\), that is, \(\hat{f}\) is constant. In other words, the mean value of the quantity remains constant in time. We can also assert that, if in a given state the quantity \(\hat{f}\) has a definite value (i.e. the wave function is an eigenfunction of the operator \(\hat{f}\) ), then it will have a definite value (the same one) at subsequent instants also.
+A very important class of physical quantities is formed by those whose operators do not depend explicitly on time, and also commute with the Hamiltonian, so that \(\widehat{\dot f}=0\). Such quantities are said to be conserved. For these observables \(d\overline f/dt=0\). In other words, the mean value of the quantity remains constant in time. We can also assert that, when the evolution preserves the eigenspaces of \(\hat f\), if the quantity \(f\) has a definite value in a given state (i.e. the wave function is an eigenfunction of the operator \(\hat{f}\) ), then it will have a definite value (the same one) at subsequent instants also.
 
-† In classical mechanics we have for the total derivative, with respect to time, of a quantity f which is a function of the generalized coordinates \(q_{i}\) and momenta \(p_{i}\) of the system
+% Classical comparison attached to equation (9.2).

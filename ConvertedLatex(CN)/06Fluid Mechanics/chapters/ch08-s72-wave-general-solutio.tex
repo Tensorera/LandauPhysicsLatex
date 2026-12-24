@@ -5,12 +5,10 @@
 
 首先得到某些辅助公式. 设 \(\varphi(x, y, z, t)\) 和 \(\psi(x, y, z, t)\) 是波动方程的任何两个解, 它们在无穷远处为零. 考虑整个空间上的积分
 \begin{equation*}\archiveformula{I = \int(\varphi \dot{\psi} - \psi \dot{\varphi}) \mathrm{d} V}\end{equation*}
-
 并计算它对时间的导数. 因为 \(\varphi\) 和 \(\psi\) 满足方程
 \begin{equation*}\archiveformula{\Delta \varphi - \frac{1}{c^{2}} \ddot{\varphi} = 0, \quad \Delta \psi - \frac{1}{c^{2}} \ddot{\psi} = 0,}\end{equation*}
 所以有
 \begin{equation*}\archiveformula{\frac{\mathrm{d} I}{\mathrm{d} t} = \int(\varphi \ddot{\psi} - \psi \ddot{\varphi}) \mathrm{d} V = c^{2} \int(\varphi \Delta \psi - \psi \Delta \varphi) \mathrm{d} V = c^{2} \int \operatorname{div} (\varphi \nabla \psi - \psi \nabla \varphi) \mathrm{d} V.}\end{equation*}
-
 最后的积分可以变换为无穷远处的曲面上的积分, 所以该积分为零. 因此, 我们得到 \(\mathrm{d}I / \mathrm{d}t = 0\) 的结果, 即 \(I\) 是与时间无关的常量:
 \begin{equation*}\archiveformula{I \equiv \int(\varphi \dot{\psi} - \psi \dot{\varphi}) \mathrm{d} V = \mathrm{const}.}\tag{72.1}\label{eq:72.1}\end{equation*}
 
@@ -19,38 +17,30 @@
 % Source PDF p. 325
 其中 \(r\) 是到空间中某个给定点 \(O\) 的距离, \(t_0\) 是某个确定的时刻, \(\delta\) 表示 \(\delta\) 函数. 我们来计算 \(\psi\) 对整个空间的积分:
 \begin{equation*}\archiveformula{\int \psi \mathrm{d} V = \int_{0}^{\infty} 4 \pi \psi r^{2} \mathrm{d} r = 4 \pi \int_{0}^{\infty} r \delta[ r - c (t_{0} - t) ] \mathrm{d} r.}\end{equation*}
-
 当 \(r = c(t_0 - t)\) 时 (假设 \(t_0 > t\) ), \(\delta\) 函数的自变量为零. 所以, 根据 \(\delta\) 函数的性质, 有
 \begin{equation*}\archiveformula{\int \psi \mathrm{d} V = 4 \pi c (t_{0} - t).}\tag{72.3}\label{eq:72.3}\end{equation*}
-
 求此等式对时间的导数, 得到
 \begin{equation*}\archiveformula{\int \dot{\psi} \mathrm{d} V = - 4 \pi c.}\tag{72.4}\label{eq:72.4}\end{equation*}
 
 现在, 把函数 \eqref{eq:72.2} 代入积分 \eqref{eq:72.1}, 并把 \(\varphi\) 理解为待求的波动方程的通解. 按照 \eqref{eq:72.1}, \(I\) 是常量. 据此, 我们写出 \(I\) 在时刻 \(t = 0\) 和 \(t = t_0\) 的表达式, 并令两式相等. 当 \(t = t_0\) 时, \(\psi\) 和 \(\dot{\psi}\) 这两个函数仅在 \(r = 0\) 时才不等于零. 所以, 在计算积分时, 可以令 \(\varphi\) 和 \(\dot{\varphi}\) 中的 \(r\) 为零 (即可以取它们在点 \(O\) 的值), 从而可以把 \(\varphi\) 和 \(\dot{\varphi}\) 移到积分号之外:
 \begin{equation*}\archiveformula{I = \varphi (x, y, z, t_{0}) \int \dot{\psi} \mathrm{d} V - \dot{\varphi} (x, y, z, t_{0}) \int \psi \mathrm{d} V}\end{equation*}
-
 \((x, y, z\) 是点 \(O\) 的坐标). 根据 \eqref{eq:72.3} 和 \eqref{eq:72.4}, 当 \(t = t_0\) 时, 这里的第二项为零, 而第一项给出
 \begin{equation*}\archiveformula{I = - 4 \pi c \varphi (x, y, z, t_{0}).}\end{equation*}
 
 现在计算 \(t = 0\) 时的 \(I\). 我们写出 \(\dot{\psi} = \partial \psi / \partial t = -\partial \psi / \partial t_0\), 并用 \(\varphi_0\) 表示函数 \(\varphi\) 在 \(t = 0\) 时的值\footnote{\(\dot{\varphi}_0\) 表示函数 \(\dot{\varphi}\) 在 \(t = 0\) 时的值. ——译者}, 则有
 \begin{equation*}\archiveformula{I = - \int \left(\varphi_{0} \frac{\partial \psi}{\partial t_{0}} + \dot{\varphi}_{0} \psi\right) d V = - \frac{\partial}{\partial t_{0}} \int \varphi_{0} \psi |_{t = 0} d V - \int \dot{\varphi}_{0} \psi |_{t = 0} d V.}\end{equation*}
-
 将体积微元写为 \(\mathrm{d}V = r^2\mathrm{d}r\mathrm{d}o\) 的形式 (do 为立体角微元), 根据 \(\delta\) 函数的性质即得
 \begin{equation*}\archiveformula{\int \varphi_{0} \psi \big |_{t = 0} \mathrm{d} V = \int \varphi_{0} r \delta(r - c t_{0}) \mathrm{d} r \mathrm{d} o = c t_{0} \int \varphi_{0} \big |_{r = c t_{0}} \mathrm{d} o}\end{equation*}
-
 (类似地也可处理 \(\dot{\varphi}_{0}\psi\) 的积分). 因此,
 \begin{equation*}\archiveformula{I = - \frac{\partial}{\partial t_{0}} \left(c t_{0} \int \varphi_{0} |_{r = c t_{0}} \mathrm{d} o\right) - c t_{0} \int \dot{\varphi}_{0} |_{r = c t_{0}} \mathrm{d} o.}\end{equation*}
-
 % Source PDF p. 326
 最后, 让 \(I\) 的两个表达式相等并省略 \(t_0\) 的下标 0, 我们得到最终的结果:
 \begin{equation*}\archiveformula{\varphi (x, y, z, t) = \frac{1}{4 \pi} \left[ \frac{\partial}{\partial t} \left(t \int \varphi_{0} |_{r = c t} d o\right) + t \int \dot{\varphi}_{0} |_{r = c t} d o \right].}\tag{72.5}\label{eq:72.5}\end{equation*}
 
 这就是泊松公式. 如果速度势和它对时间的导数在某个初始时刻的空间分布是给定的 (这等价于给定速度和压强的分布), 则此公式给出速度势在任
-
 何时刻的分布. 我们看到, 速度势在 \(t\) 时刻的值取决于 \(\varphi\) 和 \(\dot{\varphi}\) 在 \(t = 0\) 时刻在一个球面上的值, 该球面的半径为 \(ct\), 球心位于点 \(O\).
 
 假设 \(\varphi\) 和 \(\dot{\varphi}\) 在初始时刻仅在某个有限的空间区域中不为零，该区域的边界是封闭曲面 \(C\) (\hyperref[fig:44]{图44}). 我们来研究 \(\varphi\) 在后续时刻在某点 \(O\) 的值. 这些值取决于 \(\varphi\) 和 \(\dot{\varphi}\) 在距离点 \(O\) 为 \(r = ct\) 的点的值. 然而，半径为 \(ct\) 的球面仅在 \(d / c \leqslant t \leqslant D / c\) 时才能穿过曲面 \(C\) 内部的区域，其
 
 \phantomsection\label{fig:44}\archiveimage{0.229}{p0326-0105.jpg}\archivecaption{\hyperref[fig:44]{图44}}
-
-中 \(d\) 和 \(D\) 是点 \(O\) 到曲面 \(C\) 上的点的最小和最大距离。在其他时刻，\eqref{eq:72.5}中的被积函数等于零。因此，点 \(O\) 处的运动开始于时刻 \(t = d / c\) 并终止于时刻 \(t = D / c\) 。来自区域 \(C\) 的声波具有一前一后两个波阵面。当前波阵面达到流体中的给定点时，运动随即开始；当后波阵面到达时，原来振动的各点就转入静止状态。
+\noindent 中 \(d\) 和 \(D\) 是点 \(O\) 到曲面 \(C\) 上的点的最小和最大距离。在其他时刻，\eqref{eq:72.5}中的被积函数等于零。因此，点 \(O\) 处的运动开始于时刻 \(t = d / c\) 并终止于时刻 \(t = D / c\) 。来自区域 \(C\) 的声波具有一前一后两个波阵面。当前波阵面达到流体中的给定点时，运动随即开始；当后波阵面到达时，原来振动的各点就转入静止状态。

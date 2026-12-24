@@ -29,16 +29,14 @@ where s is the entropy per unit mass of the fluid and \(d/dt \equiv \partial/\pa
 
 The Navier-Stokes equation can be written (using the equation of continuity) in a form expressing the law of conservation of momentum:
 \begin{equation*}\archiveformula{\partial(\rho v_{i}) / \partial t = - \partial \Pi_{i k} / \partial x_{k}}\tag{65.7}\label{eq:65.7}\end{equation*}
-where \(\Pi_{ik}\) is the momentum flux density tensor (see FM, §7). In the absence of external forces, \(\Pi_{ik} = \rho v_i\hat{v}_k + P\delta_{ik}\). Transforming the last term in \eqref{eq:65.4} by means of H × curlH = \(\frac{1}{2}\) grad H \(^2\) - (H · grad)H, and div H \(≡\) \(∂\)H \(_k\) /\(∂\)x \(_k\) = 0, we have in magnetohydrodynamics
+where \(\Pi_{ik}\) is the momentum flux density tensor (see FM, §7). In the absence of external forces, \(\Pi_{ik} = \rho v_iv_k + P\delta_{ik}\). Transforming the last term in \eqref{eq:65.4} by means of \(\mathbf H\times\operatorname{curl}\mathbf H=\frac12\operatorname{grad}H^2-(\mathbf H\cdot\operatorname{grad})\mathbf H\), and \(\operatorname{div}\mathbf H\equiv\partial H_k/\partial x_k=0\), we have in magnetohydrodynamics
 \begin{equation*}\archiveformula{\Pi_{i k} = \rho v_{i} v_{k} + P \delta_{i k} - (H_{i} H_{k} - \frac{1}{2} H^{2} \delta_{i k}) / 4 \pi .}\tag{65.8}\label{eq:65.8}\end{equation*}
-
 The added term is the Maxwell stress tensor, as it should be.
 
 The equation of conservation of energy in ordinary fluid dynamics is
-\begin{equation*}\archiveformula{\hat{c} (\frac{1}{2} \rho v^{2} + \rho \varepsilon) / \partial t = - \mathrm{div} {\bf q},}\end{equation*}
+\begin{equation*}\archiveformula{\partial (\frac{1}{2} \rho v^{2} + \rho \varepsilon) / \partial t = - \mathrm{div} {\bf q},}\end{equation*}
 where
 \begin{equation*}\archiveformula{\mathbf{q} = \rho \mathbf{v} (\frac{1}{2} v^{2} + w);}\end{equation*}
-
 \(\varepsilon\) and \(w = \varepsilon + P / \rho\) are respectively the internal energy and heat function per unit mass of fluid; this necessarily follows from the equation of motion (see FM, §6). When a magnetic field is present in the conducting medium, the energy density includes also the magnetic energy \(H^2 / 8\pi\), and the energy flux density includes also the Poynting vector \(\mathbf{S} = c\mathbf{E} \times \mathbf{H} / 4\pi\). Expressing \(\mathbf{E}\) in the latter in terms of \(\mathbf{H}\) by
 \begin{equation*}\archiveformula{\mathbf{E} = - \mathbf{v} \times \mathbf{H} / c,}\tag{65.9}\label{eq:65.9}\end{equation*}
 which follows from \eqref{eq:63.2} when \(\sigma \to \infty\) and \(\mathbf{j}\) is finite\footnote{This expression corresponds to a zero field E' \eqref{eq:63.1} in a frame of reference moving with the fluid volume element concerned: in a perfectly conducting medium, the electric field is completely screened.}, we find that the equation of conservation of energy in magnetohydrodynamics is
@@ -47,12 +45,10 @@ which follows from \eqref{eq:63.2} when \(\sigma \to \infty\) and \(\mathbf{j}\)
 \begin{equation*}\archiveformula{\$ 65}\end{equation*}
 where the energy flux density is
 \begin{equation*}\archiveformula{\mathbf{q} = \rho \mathbf{v} (\frac{1}{2} v^{2} + w) + \mathbf{H} \times (\mathbf{v} \times \mathbf{H}) / 4 \pi .}\tag{65.11}\label{eq:65.11}\end{equation*}
-
 It is not difficult to verify this by direct calculation.
 
 The above equations of magnetohydrodynamics are based on neglecting the displacement current in Maxwell's equations. We thus assume that
 \begin{equation*}\archiveformula{(1 / c) | \partial \mathbf{E} / \partial t | \ll | \operatorname{curl} \mathbf{H} |.}\tag{65.12}\label{eq:65.12}\end{equation*}
-
 Expressing E in terms of H by \eqref{eq:65.9} then gives
 \begin{equation*}\archiveformula{v l / c^{2} \tau \ll 1,}\tag{65.13}\label{eq:65.13}\end{equation*}
 where \(l\) and \(\tau\) are length and time parameters characteristic of the motion concerned. From \eqref{eq:65.2}, \(l / \tau \sim v\), and we then find from \eqref{eq:65.13} the condition \(v \ll c\): the motion must be non-relativistic (as we have assumed from the start). Equation \eqref{eq:65.4} gives \(pv / \tau \sim H^2 / l\); in combination with \eqref{eq:65.13}, this yields a condition on the magnetic field:
@@ -62,13 +58,11 @@ It should be noted that the left-hand side of \eqref{eq:65.10} does not include 
 
 Let us return to the equation \eqref{eq:65.2}, which has an important physical interpretation (H. Alfvén, 1942). We expand the right-hand side, using the fact that div H = 0:
 \begin{equation*}\archiveformula{\partial \mathbf{H} / \partial t = (\mathbf{H} \cdot \operatorname{grad}) \mathbf{v} - (\mathbf{v} \cdot \operatorname{grad}) \mathbf{H} - \mathbf{H} \operatorname{div} \mathbf{v}.}\end{equation*}
-
 Substituting from the equation of continuity \eqref{eq:65.3}
 \begin{equation*}\archiveformula{\operatorname{div} \mathbf{v} = - \frac{1}{\rho} \frac{\partial \rho}{\partial t} - \frac{\mathbf{v} \cdot \operatorname{grad} \rho}{\rho},}\end{equation*}
 we obtain after a simple rearrangement of terms
 \begin{equation*}\archiveformula{\left(\frac{\partial}{\partial t} + \mathbf{v} \cdot \mathbf{g r a d}\right) \frac{\mathbf{H}}{\rho} \equiv \frac{\mathrm{d}}{\mathrm{d} t} \frac{\mathbf{H}}{\rho} = \left(\frac{\mathbf{H}}{\rho} \cdot \mathbf{g r a d}\right) \mathbf{v}.}\tag{65.15}\label{eq:65.15}\end{equation*}
-
-Let us now consider some “fluid line”, i.e. a line which moves with the fluid particles composing it. Let \(\delta1\) be an element of length of this line; we shall determine how \(\delta1\) varies with time. If v is the fluid velocity at one end of the element \(\delta1\), then the fluid velocity at the other end is \(v + (\delta1 \cdot grad)v\). During a time interval dt, the length of \(\delta1\) therefore changes by \(dt(\delta1 \cdot grad)v\), i.e. \(d(\delta1)/dt = (\delta1 \cdot grad)v\). We see that the rates of change of the vectors \(\delta1\) and H/ \(\rho\) are given by identical formulae. Hence it follows that, if these vectors are initially in the same direction, they will remain parallel, and their lengths will remain in the same ratio. In other words, if two infinitely close fluid particles are on the same line of force at any time, then they will always be on the same line of force, and the value of H/ \(\rho\) will be proportional to the distance between the particles.
+Let us now consider some “fluid line”, i.e. a line which moves with the fluid particles composing it. Let \(\delta\mathbf l\) be an element of length of this line; we shall determine how \(\delta\mathbf l\) varies with time. If v is the fluid velocity at one end of the element \(\delta\mathbf l\), then the fluid velocity at the other end is \(v + (\delta\mathbf l \cdot grad)v\). During a time interval dt, the length of \(\delta\mathbf l\) therefore changes by \(dt(\delta\mathbf l \cdot grad)v\), i.e. \(d(\delta\mathbf l)/dt = (\delta\mathbf l \cdot grad)v\). We see that the rates of change of the vectors \(\delta\mathbf l\) and H/ \(\rho\) are given by identical formulae. Hence it follows that, if these vectors are initially in the same direction, they will remain parallel, and their lengths will remain in the same ratio. In other words, if two infinitely close fluid particles are on the same line of force at any time, then they will always be on the same line of force, and the value of H/ \(\rho\) will be proportional to the distance between the particles.
 
 Passing now from particles at an infinitesimal distance apart to those at any distance apart, we conclude that every line of force moves with the fluid particles which lie on it. We can picture this by saying that (in the limit \(\sigma \to \infty\) ) the lines of magnetic force are "frozen" in the fluid and move with it. The quantity \(H / \rho\) varies at every point proportionally to the extension of the corresponding "fluid line". If the fluid may be supposed incompressible \(\rho = \text{constant}\), and the field \(H\) varies as the extension of the lines of force.
 

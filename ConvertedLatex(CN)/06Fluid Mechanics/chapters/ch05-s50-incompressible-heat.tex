@@ -5,25 +5,17 @@
 
 如果流动速度远小于声速, 则由流动导致的压强变化很小, 使得由此引起的密度变化 (和其他一些热力学量的变化) 可以忽略不计. 但是, 非均匀加热的流体在上述意义下并不是完全不可压缩的. 问题在于, 密度还受温度变化的影响. 密度的这种变化一般而言不能忽略不计, 所以即使速度相当小, 也不能认为非均匀加热流体的密度是不变的. 因此, 在这种情形下确定各热力学量的导数时, 应当认为压强保持不变, 而不是密度不变. 这样, 我们有
 \begin{equation*}\archiveformula{\frac{\partial s}{\partial t} = \left(\frac{\partial s}{\partial T}\right)_{p} \frac{\partial T}{\partial t}, \quad \nabla s = \left(\frac{\partial s}{\partial T}\right)_{p} \nabla T,}\end{equation*}
-
 又因为 \(T(\partial s / \partial T)_p\) 是定压热容 \(c_{p}\), 所以
 \begin{equation*}\archiveformula{T \frac{\partial s}{\partial t} = c_{p} \frac{\partial T}{\partial t}, \quad T \nabla s = c_{p} \nabla T.}\end{equation*}
-
 方程 \eqref{eq:49.4} 的形式化为
 \begin{equation*}\archiveformula{\rho c_{p} \left(\frac{\partial T}{\partial t} + \boldsymbol{v} \cdot \nabla T\right) = \operatorname{div} (\varkappa \nabla T) + \sigma_{i k}^{\prime} \frac{\partial v_{i}}{\partial x_{k}}.}\tag{50.1}\label{eq:50.1}\end{equation*}
 
 对于非均匀加热的流体, 如果可以认为运动方程中的密度保持不变, 则必须要求 (除了流速与声速之比很小) 流体中的温度差足够小. 我们强调, 这里恰恰是在讨论温度差的实际值, 而不是温度梯度. 这样就可以认为流体是如前所述的那种通常意义上的不可压缩流体. 特别是, 连续性方程将简单地表示为\(\operatorname{div} \pmb{v} = 0\). 既然认为温度差很小, 我们还将忽略量 \(\eta, \varkappa, c_p\) 随温度的变化, 即认为它们是常量. 把 \(\sigma_{ik}' \partial v_i / \partial x_k\) 写为 \eqref{eq:49.5} 中的形式, 我们得到不可压缩流体的传热方程, 它具有以下比较简单的形式:
-
 \archivenote{① 在更坏的情形下, 引入这样的项可以完全破坏一些必要的守恒定律. 必须注意, 无论采用何种定义, 质量流密度 \(j\) 必须始终是单位体积流体的动量. 其实, 质量流密度 \(j\) 是由连续性方程}
-
 \archivenote{\(\frac{\partial\rho}{\partial t} +\operatorname{div}\boldsymbol{j} = 0\)}
-
 \archivenote{\(\frac{\partial}{\partial t}\int \rho r\mathrm{d}V = \int j\mathrm{d}V,\)}
-
 \archivenote{定义出来的; 乘以 r 并在流体所占整个区域上积分, 我们得到}
-
 \archivenote{又因为积分 \(\int \rho r\mathrm{d}V\) 确定这部分流体质心的位置，所以积分 \(\int j\mathrm{d}V\) 显然就是流体的动量.}
-
 % Source PDF p. 232
 \begin{equation*}\archiveformula{\frac{\partial T}{\partial t} + \pmb {v} \cdot \nabla T = \chi \Delta T + \frac{\nu}{2 c_{p}} \left(\frac{\partial v_{i}}{\partial x_{k}} + \frac{\partial v_{k}}{\partial x_{i}}\right)^{2},}\tag{50.2}\label{eq:50.2}\end{equation*}
 其中 \(\nu=\eta/\rho\) 是运动黏度, 并且引入了温导率 \(\chi\) 来代替 \(\varkappa^{①}\):
@@ -31,18 +23,14 @@
 
 静止流体中的传热方程特别简单, 能量输运这时完全是通过热传导方式进行的. 在 \eqref{eq:50.2} 中去掉包含速度的项, 我们得到
 \begin{equation*}\archiveformula{\frac{\partial T}{\partial t} = \chi \Delta T.}\tag{50.4}\label{eq:50.4}\end{equation*}
-
 这个方程在数学物理中称为热传导方程或傅里叶方程. 当然, 可以用简单得多的方法推导这个方程, 而不必利用运动流体中的一般传热方程. 按照能量守恒定律, 单位时间内某区域所吸收的热量应当等于通过该区域边界进入的总热流. 我们知道, 这样的守恒定律可以表示为热量的连续性方程. 让单位时间内单位体积区域所吸收的热量等于带有负号的热流密度的散度, 就可以得到这个方程. 前者等于 \(\rho c_{p} \partial T / \partial t\); 这里应取热容 \(c_{p}\), 因为压强在静止流体中自然应当保持不变. 只要让这个表达式等于 \(-\nabla q = \varkappa \nabla T\), 就正好得到方程 \eqref{eq:50.4}.
 
 必须指出, 热传导方程 \eqref{eq:50.4} 对流体的实际适用范围是非常有限的. 问题在于, 对于实际位于重力场中的流体, 很小的温度梯度在大部分情况下就已经会导致明显的流动 (称为对流, 见 \hyperref[sec:56]{\S~56}). 所以, 只有当温度梯度方向与重力方向相反或者流体黏性极大时, 非均匀的温度分布才会真正出现在静止流体中. 尽管如此, 研究形如 \eqref{eq:50.4} 的热传导方程还是非常重要的, 因为固体中的热传导过程也是由这种形式的方程描述的. 注意到这一点, 我们将在这里和 \hyperref[sec:51]{\S~51}, \hyperref[sec:52]{\S~52} 中更详细地研究它.
 
 如果非均匀加热静止介质中的温度分布不随时间变化 (依靠某些外部热源的维持), 则热传导方程的形式变为
 \begin{equation*}\archiveformula{\Delta T = 0.}\tag{50.5}\label{eq:50.5}\end{equation*}
-
 因此, 静止介质中的定常温度分布可由拉普拉斯方程描述. 在不能认为系数 \(\pmb{x}\)
-
 \archivenote{① 温导率也称为热扩散率, 但后者在字面上容易与“热扩散”(见 \hyperref[sec:59]{\S~59}) 的概念联系在一起. “温导率”的译法与原文 (темперatyropropovodность) 是完全对应的. ——译者}
-
 % Source PDF p. 233
 是常量的更一般的情形下, 代替 \eqref{eq:50.5} 的是方程
 \begin{equation*}\archiveformula{\operatorname{div} (\varkappa \nabla T) = 0.}\tag{50.6}\label{eq:50.6}\end{equation*}
@@ -52,10 +40,8 @@
 
 我们来写出热传导方程的边界条件，即在两种介质分界面上必须成立的条件. 首先, 两种介质的温度在分界面上必须相等:
 \begin{equation*}\archiveformula{T_{1} = T_{2}.}\tag{50.8}\label{eq:50.8}\end{equation*}
-
 此外, 来自一种介质的热流必须等于进入第二种介质的热流. 选取这样的坐标系, 使所讨论的这部分分界面是静止的, 则对于每一个分界面微元 \(df\) 都可以把这个条件写为
 \begin{equation*}\archiveformula{\varkappa_{1} \nabla T_{1} \cdot \mathrm{d} \boldsymbol{f} = \varkappa_{2} \nabla T_{2} \cdot \mathrm{d} \boldsymbol{f}.}\end{equation*}
-
 再写出
 \begin{equation*}\archiveformula{\nabla T \cdot \mathrm{d} \boldsymbol{f} = \frac{\partial T}{\partial n} \mathrm{d} f,}\end{equation*}
 其中 \(\partial T/\partial n\) 是 T 沿分界面法向的导数, 就得到以下形式的边界条件:

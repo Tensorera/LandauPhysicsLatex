@@ -5,63 +5,49 @@
 
 任何一维流动 (只依赖于一个空间坐标的流动) 必定有势, 因为任何函数 \(v(x, t)\) 都可以写为导数的形式: \(v(x,\allowbreak t) = \partial \varphi(x,\allowbreak t) / \partial x\). 所以, 我们可以利用作为欧拉方程首次积分的伯努利方程 \eqref{eq:9.3}:
 \begin{equation*}\archiveformula{\frac{\partial \varphi}{\partial t} + \frac{v^{2}}{2} + w = 0.}\end{equation*}
-
 对于微分 \(\mathrm{d}\varphi\) ，由此得到
 \begin{equation*}\archiveformula{\mathrm{d} \varphi = \frac{\partial \varphi}{\partial x} \mathrm{d} x + \frac{\partial \varphi}{\partial t} \mathrm{d} t = v \mathrm{d} x - \left(\frac{v^{2}}{2} + w\right) \mathrm{d} t.}\end{equation*}
 这里的自变量为 \(x\) 和 \(t\). 现在, 我们选取 \(v\) 和 \(w\) 作为新的自变量, 并为此进行勒让德变换. 我们写出
 \begin{equation*}\archiveformula{\mathrm{d} \varphi = \mathrm{d} (x v) - x \mathrm{d} v - \mathrm{d} \left[ t \left(w + \frac{v^{2}}{2}\right) \right] + t \mathrm{d} \left(w + \frac{v^{2}}{2}\right),}\end{equation*}
-
 并引入新的辅助函数
 \begin{equation*}\archiveformula{\chi = \varphi - x v + t \left(w + \frac{v^{2}}{2}\right)}\end{equation*}
-
 来代替 \(\varphi\) ，则得到
 \begin{equation*}\archiveformula{\mathrm{d} \chi = - x \mathrm{d} v + t \mathrm{d} \left(w + \frac{v^{2}}{2}\right) = t \mathrm{d} w + (v t - x) \mathrm{d} v,}\end{equation*}
 % Source PDF p. 465
 这里把 \(\chi\) 看做 \(v\) 和 \(w\) 的函数. 把这个关系式与等式
 \begin{equation*}\archiveformula{\mathrm{d} \chi = \frac{\partial \chi}{\partial w} \mathrm{d} w + \frac{\partial \chi}{\partial v} \mathrm{d} v}\end{equation*}
-
 进行对比, 我们有
 \begin{equation*}\archiveformula{t = \frac{\partial \chi}{\partial w}, v t - x = \frac{\partial \chi}{\partial v},}\end{equation*}
 即
 \begin{equation*}\archiveformula{t = \frac{\partial \chi}{\partial w}, \quad x = v \frac{\partial \chi}{\partial w} - \frac{\partial \chi}{\partial v}.}\tag{105.1}\label{eq:105.1}\end{equation*}
-
 如果函数 \(\chi(v, w)\) 已知, 根据这些公式就可以确定 \(v\) 和 \(w\) 对坐标 \(x\) 和时间 \(t\) 的依赖关系.
 
 现在推导用来确定 \(\chi\) 的方程. 为此, 我们考虑尚未利用的连续性方程
 \begin{equation*}\archiveformula{\frac{\partial \rho}{\partial t} + \frac{\partial}{\partial x} (\rho v) = \frac{\partial \rho}{\partial t} + v \frac{\partial \rho}{\partial x} + \rho \frac{\partial v}{\partial x} = 0,}\end{equation*}
-
 并对这个方程进行变换, 以便用变量 \(v, w\) 来表示. 把偏导数写为雅可比行列式的形式, 则有
 \begin{equation*}\archiveformula{\frac{\partial(\rho , x)}{\partial(t , x)} + v \frac{\partial(t , \rho)}{\partial(t , x)} + \rho \frac{\partial(t , v)}{\partial(t , x)} = 0,}\end{equation*}
 或再乘以 \(\partial(t,x) / \partial(w,v)\) ，即得
 \begin{equation*}\archiveformula{\frac{\partial(\rho , x)}{\partial(w , v)} + v \frac{\partial(t , \rho)}{\partial(w , v)} + \rho \frac{\partial(t , v)}{\partial(w , v)} = 0.}\end{equation*}
-
 在展开这些雅可比行列式的时候, 应当注意下述结果. 根据气体的状态方程, 密度 \(\rho\) 是其他任何两个独立热力学量的函数. 例如, 可以把 \(\rho\) 看做 \(w\) 和 \(s\) 的函数, 并且当 \(s = \mathrm{const}\) 时有 \(\rho = \rho(w)\). 这时重要的是, 在自变量 \(v, w\) 下, 密度不依赖于 \(v\). 展开雅可比行列式, 我们于是得到
 \begin{equation*}\archiveformula{\frac{\mathrm{d} \rho}{\mathrm{d} w} \frac{\partial x}{\partial v} - v \frac{\mathrm{d} \rho}{\mathrm{d} w} \frac{\partial t}{\partial v} + \rho \frac{\partial t}{\partial w} = 0.}\end{equation*}
-
 把 \(t\) 和 \(x\) 的表达式 \eqref{eq:105.1} 代入此式, 化简后得到
 \begin{equation*}\archiveformula{\frac{1}{\rho} \frac{\mathrm{d} \rho}{\mathrm{d} w} \left(\frac{\partial \chi}{\partial w} - \frac{\partial^{2} \chi}{\partial v^{2}}\right) + \frac{\partial^{2} \chi}{\partial w^{2}} = 0.}\end{equation*}
-
 在 \(s = \mathrm{const}\) 的条件下有 \(\mathrm{d}w = \mathrm{d}p / \rho\) ，于是可以写出
 \begin{equation*}\archiveformula{\frac{\mathrm{d} \rho}{\mathrm{d} w} = \frac{\mathrm{d} \rho}{\mathrm{d} p} \frac{\mathrm{d} p}{\mathrm{d} w} = \frac{\rho}{c^{2}}.}\end{equation*}
-
 最后得到 \(\chi\) 的以下方程:
 \begin{equation*}\archiveformula{c^{2} \frac{\partial^{2} \chi}{\partial w^{2}} - \frac{\partial^{2} \chi}{\partial v^{2}} + \frac{\partial \chi}{\partial w} = 0}\tag{105.2}\label{eq:105.2}\end{equation*}
-
 % Source PDF p. 466
 (这里应把声速 \(c\) 看做 \(\pmb{w}\) 的函数). 于是, 求解非线性运动方程的问题已经化为求解线性方程的问题.
 
 我们对多方气体应用这个方程. 这时 \(c^2 = (\gamma - 1)w\), 所以基本方程 \eqref{eq:105.2} 的形式变为
 \begin{equation*}\archiveformula{(\gamma - 1) w \frac{\partial^{2} \chi}{\partial w^{2}} - \frac{\partial^{2} \chi}{\partial v^{2}} + \frac{\partial \chi}{\partial w} = 0.}\tag{105.3}\label{eq:105.3}\end{equation*}
-
 如果 \((3 - \gamma) / (\gamma - 1)\) 是偶数, 即
 \begin{equation*}\archiveformula{\frac{3 - \gamma}{\gamma - 1} = 2 n, \quad \gamma = \frac{3 + 2 n}{2 n + 1}, \quad n = 0, 1, 2, \dots ,}\tag{105.4}\label{eq:105.4}\end{equation*}
-
 就可以用初等方法求出这个方程的通解. 单原子气体 \((\gamma = 5 / 3, n = 1)\) 和双原子气体 \((\gamma = 7 / 5, n = 2)\) 恰好满足这个条件. 用 \(n\) 来表示 \(\gamma\), 我们把方程 \eqref{eq:105.3} 改写为
 \begin{equation*}\archiveformula{\frac{2}{2 n + 1} w \frac{\partial^{2} \chi}{\partial w^{2}} - \frac{\partial^{2} \chi}{\partial v^{2}} + \frac{\partial \chi}{\partial w} = 0.}\tag{105.5}\label{eq:105.5}\end{equation*}
 
 对于给定的 \(n\), 我们把满足这个方程的函数记为 \(\chi_n\). 对于函数 \(\chi_0\), 我们有
 \begin{equation*}\archiveformula{2 w \frac{\partial^{2} \chi_{0}}{\partial w^{2}} - \frac{\partial^{2} \chi_{0}}{\partial v^{2}} + \frac{\partial^{2} \chi_{0}}{\partial w} = 0.}\end{equation*}
-
 引入变量 \(u = \sqrt{2w}\) 来代替 \(w\), 得到
 \begin{equation*}\archiveformula{\frac{\partial^{2} \chi_{0}}{\partial u^{2}} - \frac{\partial^{2} \chi_{0}}{\partial v^{2}} = 0,}\end{equation*}
 而这是通常的波动方程, 其通解为 \(\chi_0 = f_1(u + v) + f_2(u - v)\), 其中 \(f_1, f_2\) 为任意函数. 因此,
@@ -69,17 +55,13 @@
 
 现在证明, 如果函数 \(\chi_{n}\) 已知, 则通过简单的微分运算即可得到函数 \(\chi_{n+1}\). 其实, 计算方程 \eqref{eq:105.5} 对 \(w\) 的导数, 整理后得到
 \begin{equation*}\archiveformula{\frac{2}{2 n + 1} w \frac{\partial^{2}}{\partial w^{2}} \left(\frac{\partial \chi_{n}}{\partial w}\right) + \frac{2 n + 3}{2 n + 1} \frac{\partial}{\partial w} \left(\frac{\partial \chi_{n}}{\partial w}\right) - \frac{\partial^{2}}{\partial v^{2}} \left(\frac{\partial \chi_{n}}{\partial w}\right) = 0.}\end{equation*}
-
 如果引入变量
 \begin{equation*}\archiveformula{v^{\prime} = v \sqrt{\frac{2 n + 3}{2 n + 1}}}\end{equation*}
-
 来代替 \(v\), 就得到 \(\partial \chi_{n} / \partial w\) 的方程
 \begin{equation*}\archiveformula{\frac{2}{2 (n + 1) + 1} w \frac{\partial^{2}}{\partial w^{2}} \left(\frac{\partial \chi_{n}}{\partial w}\right) + \frac{\partial}{\partial w} \left(\frac{\partial \chi_{n}}{\partial w}\right) - \frac{\partial^{2}}{\partial v^{\prime 2}} \left(\frac{\partial \chi_{n}}{\partial w}\right) = 0,}\end{equation*}
-
 % Source PDF p. 467
 这就是关于函数 \(\chi_{n + 1}(w, v')\) 的方程 \eqref{eq:105.5}. 因此, 我们的结果是
 \begin{equation*}\archiveformula{\chi_{n + 1} (w, v^{\prime}) = \frac{\partial}{\partial w} \chi_{n} (w, v) = \frac{\partial}{\partial w} \chi_{n} \left(w, \sqrt{\frac{2 n + 1}{2 n + 3}} v^{\prime}\right).}\tag{105.7}\label{eq:105.7}\end{equation*}
-
 对函数 \(\chi_0\) \eqref{eq:105.6} 使用这个公式 \(n\) 次, 就得到方程 \eqref{eq:105.5} 的所需通解
 \begin{equation*}\archiveformula{\chi = \frac{\partial^{n}}{\partial w^{n}} \left[ f_{1} (\sqrt{2 (2 n + 1) w} + v) + f_{2} (\sqrt{2 (2 n + 1) w} - v) \right],}\end{equation*}
 即
@@ -88,34 +70,25 @@
 
 如果按照
 \begin{equation*}\archiveformula{w = \frac{c^{2}}{\gamma - 1} = \frac{2 n + 1}{2} c^{2}}\end{equation*}
-
 引入声速来代替 w，则解 \eqref{eq:105.8} 的形式变为
 \begin{equation*}\archiveformula{\chi = \left(\frac{1}{c} \frac{\partial}{\partial c}\right)^{n - 1} \left[ \frac{1}{c} F_{1} \left(c + \frac{v}{2 n + 1}\right) + \frac{1}{c} F_{2} \left(c - \frac{v}{2 n + 1}\right) \right].}\tag{105.9}\label{eq:105.9}\end{equation*}
-
 作为任意函数自变量的表达式
 \begin{equation*}\archiveformula{c \pm \frac{v}{2 n + 1} = c \pm \frac{\gamma - 1}{2} v}\end{equation*}
-
 就是沿特征线保持不变的黎曼不变量 \eqref{eq:104.3}.
 
-在实际应用中常常需要计算函数 \(\chi(v, c)\) 在特征线上的值, 这时可以应用以下公式\footnote{推导这个公式的最简单方法是应用复变函数论中的柯西定理. 对于任意函数 \(F(c + u)\), 我们有}:
+在实际应用中常常需要计算函数 \(\chi(v, c)\) 在特征线上的值, 这时可以应用以下公式\footnote{推导这个公式的最简单方法是应用复变函数论中的柯西定理. 对于任意函数 \(F(c + u)\), 我们有\(\left(\frac{1}{c}\frac{\partial}{\partial c}\right)^{n - 1}\frac{F(c + u)}{c} = 2^{n - 1}\left(\frac{\partial}{\partial c^2}\right)^{n - 1}\frac{F(c + u)}{c} = 2^{n - 1}\frac{(n - 1)!}{2\pi\mathrm{i}}\oint \frac{F(\sqrt{z} + u)}{\sqrt{z}(z - c^2)^n}\mathrm{d}z,\)这里的积分是沿复平面 \(z\) 上围绕点 \(z = c^2\) 的封闭曲线进行的。现在令 \(u = c + a\) ，并在积分中作代换 \(\sqrt{z} = 2\zeta - c\) ，我们得到\(\frac{1}{2^{n - 1}}\frac{(n - 1)!}{2\pi\mathrm{i}}\oint \frac{F(2\zeta + a)}{\zeta^n(\zeta - c)^n}\mathrm{d}\zeta,\)积分域现在是围绕点 \(\zeta = c\) 的封闭曲线. 再次应用柯西定理即可求出, 这个积分就是在正文中写出的表达式.}:
 \begin{equation*}\archiveformula{\left(\frac{1}{c} \frac{\partial}{\partial c}\right)^{n - 1} \left[ \frac{1}{c} F \left(c \pm \frac{v}{2 n + 1}\right) \right] = \frac{1}{2^{n - 1}} \frac{\partial^{n - 1}}{\partial c^{n - 1}} \frac{F (2 c + a)}{c^{n}},}\tag{105.10}\label{eq:105.10}\end{equation*}
 其中
 \begin{equation*}\archiveformula{\pm \frac{v}{2 n + 1} = c + a}\end{equation*}
-
 (a 是任意常量).
-
-\archivenote{\(\left(\frac{1}{c}\frac{\partial}{\partial c}\right)^{n - 1}\frac{F(c + u)}{c} = 2^{n - 1}\left(\frac{\partial}{\partial c^2}\right)^{n - 1}\frac{F(c + u)}{c} = 2^{n - 1}\frac{(n - 1)!}{2\pi\mathrm{i}}\oint \frac{F(\sqrt{z} + u)}{\sqrt{z}(z - c^2)^n}\mathrm{d}z,\)}
-
-\archivenote{这里的积分是沿复平面 \(z\) 上围绕点 \(z = c^2\) 的封闭曲线进行的。现在令 \(u = c + a\) ，并在积分中作代换 \(\sqrt{z} = 2\zeta - c\) ，我们得到}
-
-\archivenote{\(\frac{1}{2^{n - 1}}\frac{(n - 1)!}{2\pi\mathrm{i}}\oint \frac{F(2\zeta + a)}{\zeta^n(\zeta - c)^n}\mathrm{d}\zeta,\)}
-
-\archivenote{积分域现在是围绕点 \(\zeta = c\) 的封闭曲线. 再次应用柯西定理即可求出, 这个积分就是在正文中写出的表达式.}
+% 原注续文已归入引用处。
+% 原注续文已归入引用处。
+% 原注续文已归入引用处。
+% 原注续文已归入引用处。
 
 % Source PDF p. 468
 现在, 我们来说明这里求出的气体动力学方程通解与描述简单波的解之间的关系. 后者的特性在于, \(v\) 与 \(w\) 之间有一定的函数关系, \(v = v(w)\), 所以雅可比行列式
 \begin{equation*}\archiveformula{\Delta = \frac{\partial(v , w)}{\partial(x , t)}}\end{equation*}
-
 恒等于零. 但是, 我们在变换到变量 \(v, w\) 时必须让运动方程除以该雅可比行列式, \(\Delta \equiv 0\) 的解因而消失.
 
 因此，简单波并不直接包含在运动方程的通解中，而是运动方程的一个特解.
@@ -126,14 +99,12 @@
 \begin{equation*}\archiveformula{\frac{\mathrm{d} J_{-}}{\mathrm{d} v} = 1 - \frac{1}{\rho c} \frac{\mathrm{d} p}{\mathrm{d} w} \frac{\mathrm{d} w}{\mathrm{d} v} = 1 - \frac{1}{c} \frac{\mathrm{d} w}{\mathrm{d} v} = 0,}\end{equation*}
 所以 \(\chi\) 沿特征线对 \(v\) 的导数（记为 \(-f(v)\) ）为
 \begin{equation*}\archiveformula{\frac{\mathrm{d} \chi}{\mathrm{d} v} = \frac{\partial \chi}{\partial v} + \frac{\partial \chi}{\partial w} \frac{\partial w}{\partial v} = \frac{\partial \chi}{\partial v} + c \frac{\partial \chi}{\partial w} = - f (v).}\end{equation*}
-
 把 \(\chi\) 的偏导数按照 \eqref{eq:105.1} 通过 \(x\) 和 \(t\) 表示, 由此得到关系式 \(x = (v + c)t + f(v)\), 这正好是简单波方程 \eqref{eq:105.5}. 因为 \(J_{-}\) 沿特征线 \(\Gamma_{-}\) 保持不变, 所以给出简单波中 \(v\) 与 \(c\) 之间关系的表达式 \eqref{eq:101.4} 自动成立.
 
 在 \hyperref[sec:104]{\S~104} 中已经证明, 如果运动方程的解在 \(xt\) 平面的某个部分归结为均匀流, 则在其相邻区域内必定有简单波. 所以, 由通解 \eqref{eq:105.8} 描述的运动, 只有通过中间的简单波区域才能过渡到均匀流 (包括静止区域). 像任何两个不同解析解区域之间的分界线一样, 简单波与通解之间的分界线也是一条特征线. 在求解各种具体问题时, 必须确定函数 \(\chi(w, v)\) 在边界特征线上的值.
 
 把 \(x\) 和 \(t\) 的表达式 \eqref{eq:105.1} 代入简单波方程 \(x = (v \pm c)t + f(v)\), 可以得到把简单波和通解在边界特征线上连接起来的条件, 该条件给出
 \begin{equation*}\archiveformula{\frac{\partial \chi}{\partial v} \pm c \frac{\partial \chi}{\partial w} + f (v) = 0.}\end{equation*}
-
 % Source PDF p. 469
 此外, 在简单波中 (以及边界特征线上) 有
 \begin{equation*}\archiveformula{\mathrm{d} v = \pm \frac{\mathrm{d} p}{\rho c} = \pm \frac{\mathrm{d} w}{c},}\end{equation*}
@@ -141,5 +112,4 @@
 \begin{equation*}\archiveformula{\frac{\partial \chi}{\partial v} + \frac{\partial \chi}{\partial w} \frac{\mathrm{d} w}{\mathrm{d} v} + f (v) = \frac{\mathrm{d} \chi}{\mathrm{d} v} + f (v) = 0,}\end{equation*}
 由此最后得到
 \begin{equation*}\archiveformula{\chi = - \int f (v) \mathrm{d} v,}\tag{105.11}\label{eq:105.11}\end{equation*}
-
 这样就确定出 \(\chi\) 的所需边界值. 例如, 如果简单波中心位于坐标原点, 即如果 \(f(v) \equiv 0\), 则 \(\chi = \mathrm{const}\). 因为函数 \(\chi\) 只能确定到相差一个附加常量, 所以在这种情况下可以在边界特征线上令 \(\chi = 0\) 而不失一般性.

@@ -8,7 +8,6 @@
 \begin{equation*}\archiveformula{E (p, q) = \frac{1}{2} \sum_{\alpha} \left(p_{\alpha}^{2} + \omega_{\alpha}^{2} q_{\alpha}^{2}\right),}\end{equation*}
 式中 \(q_{\alpha}\) 是振动的简正坐标（在平衡点 \(q_{\alpha} = 0\) ）， \(p_{\alpha} = \dot{q}_{\alpha}\) 是与它们相对应的广义动量，而 \(\omega_{\alpha}\) 是振动频率。换句话说， \(E(p, q)\) 分解为许多独立项之和，其中每一项对应于一个单独的简正振动（或称为“振子”）。在量子力学中，对于系统的哈密顿算符情况也同样，因此每一个振子都独立地量子化，并且系统的能级由和式表示：
 \begin{equation*}\archiveformula{\sum_{\alpha} \hbar w_{\alpha} \left(n_{\alpha} + \frac{1}{2}\right),}\end{equation*}
-
 \(n_{\alpha}\) 是整数.
 
 由于这些情况,整个系统的吉布斯分布分为许多独立因子的乘积,其中的每一个因子各自确定一个振子的统计分布.根据这一点,下面我们考虑一个单独的振子.
@@ -17,14 +16,12 @@
 \begin{equation*}\archiveformula{\mathrm{d} w_{q} = A \mathrm{e}^{- \frac{\omega^{2} q^{2}}{2 T}} \mathrm{d} q,}\end{equation*}
 或者由归一化条件确定 A 以后,为
 \begin{equation*}\archiveformula{\mathrm{d} w_{q} = \frac{\omega}{\sqrt{2 \pi T}} \mathrm{e}^{- \frac{\omega^{2} q^{2}}{2 T}} \mathrm{d} q}\tag{30.1}\label{eq:30.1}\end{equation*}
-
 (由于积分收敛得很快,所以对 dq 的积分可以在积分限 \(-\infty\) 到 \(+\infty\) 中进行).
 
 现在我们在量子情形下解决这个问题. 设 \(\psi_{n}(q)\) 是振子的定态波函数, 相应的能级为
 \begin{equation*}\archiveformula{\varepsilon_{n} = \hbar \omega \left(n + \frac{1}{2}\right).}\end{equation*}
 
 如果振子处于第 \(n\) 个状态, 则它的坐标的量子力学概率分布取决于 \(\psi_{n}^{2}\) (在振子的情形下, 函数 \(\psi_{n}\) 是实数, 所以我们可以直接写成 \(\psi_{n}^{2}\) 去代替模平方\(\left|\psi_n\right|^2\) ).如果用振子处于第 \(n\) 个状态的概率 \(w_{n}\) 去乘 \(\psi_n^2\) ，然后对所有可能的状态求和，就得到所求的概率的统计分布.
-
 \archivenote{\(\left[\mathbf{cm}\cdot \mathbf{g}^{1 / 2}\right]\)}
 
 % Source PDF p. 91
@@ -32,27 +29,20 @@
 \begin{equation*}\archiveformula{w_{n} = a \mathrm{e}^{- \frac{\varepsilon_{n}}{T}},}\end{equation*}
 式中 \(a\) 是常数. 因此, 我们得到公式
 \begin{equation*}\archiveformula{\mathrm{d} w_{q} = a \mathrm{d} q \sum_{n = 0}^{\infty} \mathrm{e}^{- \frac{\varepsilon_{n}}{T}} \psi_{n}^{2},}\tag{30.2}\label{eq:30.2}\end{equation*}
-
 当然,这个公式是与普遍公式\eqref{eq:5.8}完全相符合的.
 
 为了计算上式中的和式,可以应用如下方法.引入符号 \(dw_{q} = \rho_{q} dq\) 并求导数:
 \begin{equation*}\archiveformula{\frac{\mathrm{d} \rho_{q}}{\mathrm{d} q} = 2 a \sum_{n = 0}^{\infty} \mathrm{e}^{- \frac{\varepsilon_{n}}{T}} \psi_{n} \frac{\mathrm{d} \psi_{n}}{\mathrm{d} q}.}\end{equation*}
-
 引入动量算符 \(\hat{p} = -\mathrm{i}\hbar \frac{\mathrm{d}}{\mathrm{d}q}\), 并且考虑到振子的动量只在 \(n \to n \pm 1\) 的跃迁中才有不等于零的矩阵元 (参看本教程第三卷 §23), 可以写出:
 \begin{equation*}\archiveformula{\begin{array}{r l} \frac{\mathrm{d} \psi_{n}}{\mathrm{d} q} & = \frac{\mathrm{i}}{\hbar} \hat{p} \psi_{n} = \frac{\mathrm{i}}{\hbar} (p_{n - 1, n} \psi_{n - 1} + p_{n + 1, n} \psi_{n + 1}) \\ & = \frac{\omega}{\hbar} (q_{n - 1, n} \psi_{n - 1} - q_{n + 1, n} \psi_{n + 1}) \end{array}}\end{equation*}
-
 (式中利用了动量矩阵元和坐标矩阵元之间的关系式 \(p_{n-1,n} = -i\omega q_{n-1,n},\allowbreak p_{n+1,n} = i\omega q_{n+1,n}\) ). 因此, 我们有
 \begin{equation*}\archiveformula{\frac{\mathrm{d} \rho_{q}}{\mathrm{d} q} = \frac{2 a \omega}{\hbar} \left\{\sum_{n = 0}^{\infty} q_{n - 1, n} \psi_{n} \psi_{n - 1} \mathrm{e}^{- \varepsilon_{n} / T} - \sum_{n = 0}^{\infty} q_{n + 1, n} \psi_{n} \psi_{n + 1} \mathrm{e}^{- \varepsilon_{n} / T} \right\}.}\end{equation*}
-
 在第一个和式中作求和角标的变换 \((n\to n + 1)\) ，并注意到关系式
 \begin{equation*}\archiveformula{\varepsilon_{n + 1} = \varepsilon_{n} + \hbar \omega , q_{n + 1, n} = q_{n, n + 1}, q_{- 1, 0} = 0,}\end{equation*}
-
 求出
 \begin{equation*}\archiveformula{\frac{\mathrm{d} \rho_{q}}{\mathrm{d} q} = - \frac{2 a \omega}{\hbar} (1 - \mathrm{e}^{- \hbar \omega / T}) \sum_{n = 0}^{\infty} q_{n, n + 1} \psi_{n} \psi_{n + 1} \mathrm{e}^{- \varepsilon_{n} / T}.}\end{equation*}
-
 用类似的方法我们求出等式
 \begin{equation*}\archiveformula{q \rho_{q} = a (1 + e^{- \hbar \omega / T}) \sum_{n = 0}^{\infty} q_{n, n + 1} \psi_{n} \psi_{n + 1} e^{- \varepsilon_{n} / T}.}\end{equation*}
-
 比较这两个等式后,我们得到方程式
 \begin{equation*}\archiveformula{\frac{\mathrm{d} \rho_{q}}{\mathrm{d} q} = - \left(\frac{2 \omega}{\hbar} \tanh \frac{\hbar \omega}{2 T}\right) q \rho_{q},}\end{equation*}
 由此得出
@@ -65,10 +55,9 @@
 
 在相反的极限情形 \(\hbar \omega \gg T\) 下，公式\eqref{eq:30.3}变成
 \begin{equation*}\archiveformula{\mathrm{d} w_{q} = \sqrt{\frac{\omega}{\pi \hbar}} \mathrm{e}^{- q^{2 \frac{\omega}{\hbar}}} \mathrm{d} q,}\end{equation*}
-即振子处于基态中,其坐标的概率分布是纯量子分布 ①. 这相当于在 \(T \ll \hbar\omega\) 时,振子的振动实际上未被激发.
+即振子处于基态中,其坐标的概率分布是纯量子分布 \footnote{这是振子基态波函数的模平方.}. 这相当于在 \(T \ll \hbar\omega\) 时,振子的振动实际上未被激发.
 
 振子动量的概率分布可按类似于\eqref{eq:30.3}的方式写出来,无需重新计算.这是因为:振子量子化的问题相对于坐标和相对于动量是完全对称的,因而振子在p表象中的波函数与它通常的坐标波函数完全一样(用 \(\frac{p}{\omega}\) 代替q;参看本教程第三卷§23习题1).因此所求的分布为
 \begin{equation*}\archiveformula{\mathrm{d} w_{p} = \left(\frac{1}{\pi \hbar \omega} \tanh \frac{\hbar \omega}{2 T}\right)^{1 / 2} \exp \left(- \frac{p^{2}}{\hbar \omega} \tanh \frac{\hbar \omega}{2 T}\right) \mathrm{d} p.}\tag{30.4}\label{eq:30.4}\end{equation*}
-
 在经典的极限情形下 \((\hbar\omega \ll T)\) ，它变为通常的麦克斯韦分布
 \begin{equation*}\archiveformula{\mathrm{d} w_{p} = (2 \pi T)^{- 1 / 2} \mathrm{e}^{- \frac{p^{2}}{2 T}} \mathrm{d} p.}\tag{30.5}\label{eq:30.5}\end{equation*}

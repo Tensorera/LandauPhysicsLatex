@@ -3,23 +3,20 @@
 % Source PDF p. 73
 The problem of calculating the forces (called ponderomotive forces) which act on a dielectric in an arbitrary non-uniform electric field is fairly complicated and requires separate consideration for fluids (liquids or gases) and for solids. We shall take first the simpler case, that of fluid dielectrics. We denote by fdV the force on a volume element dV, and call the vector f the force density.
 
-It is well known that the forces acting on any finite volume in a body can be reduced to forces applied to the surface of that volume (see TE, §2). This is a consequence of the law of conservation of momentum. The force acting on the matter in a volume d' is the change in its momentum per unit time. This change must be equal to the amount of momentum entering the volume through its surface per unit time. If we denote the momentum flux
-
-\archivenote{† The change proportional to the square of the field is meant. It may be recalled that, in pyroelectric bodies, the change in the free energy contains also a term linear in the field, which is of no interest here.}
-
+It is well known that the forces acting on any finite volume in a body can be reduced to forces applied to the surface of that volume (see TE, §2). This is a consequence of the law of conservation of momentum. The force acting on the matter in a volume \(V\) is the change in its momentum per unit time. This change must be equal to the amount of momentum entering the volume through its surface per unit time. If we denote the momentum flux
+% Note attached at its original reference.
 % Source PDF p. 74
 tensor by \(-\sigma_{ik}\), then\footnote{The force component \(f_{i}\) is not to be confused with the surface area component \(\mathrm{d}f_{k}\).}
 \begin{equation*}\archiveformula{\int f_{i} \mathrm{d} V = \oint \sigma_{i k} \mathrm{d} f_{k},}\tag{15.1}\label{eq:15.1}\end{equation*}
 where the integration on the right is over the surface of the volume \(V\). The tensor \(\sigma_{ik}\) is called the stress tensor. It is evident that \(\sigma_{ik} \mathrm{d}f_k = \sigma_{ik} n_k \mathrm{d}f\) is the ith component of the force on a surface element \(\mathrm{d}f\) (n being a unit vector along the normal to the surface outwards from the volume under consideration).
 
-Similarly, the total torque acting on a given volume also reduces to a surface integral, by virtue of the law of conservation of angular momentum. This reduction is possible because of the symmetry of the stress tensor ( \(\sigma_{ik} = \sigma_{kl}\) ), which thus expresses the conservation law mentioned.
+Similarly, the total torque acting on a given volume also reduces to a surface integral, by virtue of the law of conservation of angular momentum. This reduction is possible because of the symmetry of the stress tensor ( \(\sigma_{ik} = \sigma_{ki}\) ), which thus expresses the conservation law mentioned.
 
 On transforming the surface integral in \eqref{eq:15.1} into a volume integral, we obtain \(\int f_i\mathrm{d}V = \int(\partial \sigma_{ik} / \partial x_k)\mathrm{d}V\) whence, since the volume of integration is arbitrary,
 \begin{equation*}\archiveformula{f_{i} = \partial \sigma_{i k} / \partial x_{k}.}\tag{15.2}\label{eq:15.2}\end{equation*}
-
 This is a well-known formula giving the body forces in terms of the stress tensor.
 
-Let us now calculate the stress tensor. Any small region of the surface may be regarded as plane, and the properties of the body and the electric field near it as uniform. Hence, to simplify the derivation, we can with no loss of generality consider a plane-parallel layer of material (with thickness \(h\) and uniform composition, density and temperature) in an electric field which is uniform. This field may be imagined to be due to conducting planes, such as the plates of a capacitor, applied to the surfaces of the layer.
+Let us now calculate the stress tensor. Any small region of the surface may be regarded as plane, and the properties of the body and the electric field near it as uniform.\footnote{We thus ignore any terms in the stress tensor depending on the gradients of temperature, field, etc. These terms, however, are vanishingly small in comparison with terms which do not contain derivatives, in the same way as any terms containing derivatives which might appear in the relation between D and E.} Hence, to simplify the derivation, we can with no loss of generality consider a plane-parallel layer of material (with thickness \(h\) and uniform composition, density and temperature) in an electric field which is uniform. This field may be imagined to be due to conducting planes, such as the plates of a capacitor, applied to the surfaces of the layer.
 
 Following the general method for determining forces, we subject one of the plates (the upper one, say) to a virtual translation over an infinitesimal distance \(\xi\), whose direction is arbitrary and need not be that of the normal n. We shall suppose that the potential of the conductor remains unchanged at every point, and that the homogeneous deformation of the dielectric layer, resulting from the translation, is isothermal.
 
@@ -28,8 +25,7 @@ A force \(-\sigma_{ik}n_k\) is exerted by the layer on unit area of the surface.
 
 The thermodynamic quantities for the fluid depend (for given temperature and field) only on its density; deformations which do not change the density (i.e. pure shears) do not affect the thermodynamic state. We can therefore write for an isothermal variation \(\delta \tilde{F}\) in a fluid
 \begin{equation*}\archiveformula{\begin{array}{c} \delta \widetilde {F} = \left(\frac{\partial \widetilde {F}}{\partial \mathbf{E}}\right)_{T, \rho} \cdot \delta \mathbf{E} + \left(\frac{\partial \widetilde {F}}{\partial \rho}\right)_{\mathbf{E}, T} \delta \rho \\ = - \frac{\mathbf{D} \cdot \delta \mathbf{E}}{4 \pi} + \left(\frac{\partial \widetilde {F}}{\partial \rho}\right)_{\mathbf{E}, T} \delta \rho . \end{array}}\tag{15.4}\label{eq:15.4}\end{equation*}
-
-\archivenote{† The force component \(f_{i}\) is not to be confused with the surface area component of \(f_{i}\). ‡ We thus ignore any terms in the stress tensor depending on the gradients of temperature, field, etc. These terms, however, are vanishingly small in comparison with terms which do not contain derivatives, in the same way as any terms containing derivatives which might appear in the relation between D and E.}
+% Note attached at its original reference.
 
 % Source PDF p. 75
 The change in the density of the layer is related to the change in its thickness by \(\delta \rho = -\rho \delta h / h\). The variation of the field is calculated as follows. At a given point in space (with position vector \(\mathbf{r}\) ) there appears matter which was originally at \(\mathbf{r} - \mathbf{u}\), where \(\mathbf{u}\) is the particle displacement vector in the layer. Since, under the conditions stated (homogeneous deformation, and constant potential on the plates), each particle carries its potential with it, the change in the potential at a given point in space is \(\delta \phi = \phi (\mathbf{r} - \mathbf{u}) - \phi (\mathbf{r}) = -\mathbf{u} \cdot \mathrm{grad} \phi = \mathbf{u} \cdot \mathbf{E}\), where \(\mathbf{E}\) is the uniform field in the undeformed layer. Since the deformation is homogeneous, however, we have
@@ -39,39 +35,31 @@ where \(z\) is the distance from the lower surface. Hence the variation of the f
 
 Substituting the above expressions in \eqref{eq:15.4} and using also the fact that \(\delta h = \xi_z = \xi \cdot n\), we obtain
 \begin{equation*}\archiveformula{\begin{array}{r l} \sigma_{i k} \xi_{i} n_{k} & = \frac{1}{4 \pi} (\mathbf{n} \cdot \mathbf{D}) (\boldsymbol{\xi} \cdot \mathbf{E}) - \boldsymbol{\xi} \cdot \mathbf{n} \rho \frac{\partial \widetilde {F}}{\partial \rho} + \boldsymbol{\xi} \cdot \mathbf{n} \widetilde {F} \\ & = \left\{\frac{E_{i} D_{k}}{4 \pi} - \rho \frac{\partial \widetilde {F}}{\partial \rho} \delta_{i k} + \widetilde {F} \delta_{i k} \right\} \xi_{i} n_{k}. \end{array}}\end{equation*}
-
 Hence we have finally the following expression for the stress tensor:
-\begin{equation*}\archiveformula{\sigma_{i k} = [ \tilde{F} - \rho (\partial \tilde{F} / \partial \rho)_{\mathbb{E}, T} ] \delta_{i k} + E_{i} D_{k} / 4 \pi .}\tag{15.7}\label{eq:15.7}\end{equation*}
-
+\begin{equation*}\archiveformula{\sigma_{i k} = [ \tilde{F} - \rho (\partial \tilde{F} / \partial \rho)_{\mathbf{E}, T} ] \delta_{i k} + E_{i} D_{k} / 4 \pi .}\tag{15.7}\label{eq:15.7}\end{equation*}
 In isotropic media, which are those here considered, E and D are parallel. Hence \(E_{i}D_{k}=E_{k}D_{i}\), and the tensor \eqref{eq:15.7} is symmetrical, as it should be.\footnote{It is not important that in this derivation E is parallel to n, since \(\sigma_{tk}\) can obviously depend only on the direction of E, not on that of n.}
 
 If the linear relation \(\mathbf{D} = \varepsilon \mathbf{E}\) holds, then
 \begin{equation*}\archiveformula{\tilde{F} = F_{0} (\rho , T) - \varepsilon E^{2} / 8 \pi ;}\tag{15.8}\label{eq:15.8}\end{equation*}
 see \eqref{eq:10.17}. \(F_{0}\) is the free energy per unit volume in the absence of the field. According to a well-known thermodynamic relation, the derivative of the free energy per unit mass with respect to the specific volume is the pressure:
 \begin{equation*}\archiveformula{\left[ \frac{\partial}{\partial(1 / \rho)} \left(\frac{F_{0}}{\rho}\right) \right]_{T} = F_{0} - \rho \left(\frac{\partial F_{0}}{\partial \rho}\right)_{T} = - P_{0};}\end{equation*}
-
 \(P_{0} = P_{0}(\rho,T)\) is the pressure which would be found in the medium in the absence of a field and for given values of \(\rho\) and \(T\). Hence, substituting \eqref{eq:15.8} in \eqref{eq:15.7}, we have
 \begin{equation*}\archiveformula{\sigma_{i k} = - P_{0} (\rho , T) \delta_{i k} - \frac{E^{2}}{8 \pi} \bigg[ \varepsilon - \rho \bigg(\frac{\partial \varepsilon}{\partial \rho} \bigg)_{T} \bigg ] \delta_{i k} + \frac{\varepsilon E_{i} E_{k}}{4 \pi}.}\tag{15.9}\label{eq:15.9}\end{equation*}
-
 In a vacuum, this expression becomes the familiar Maxwell stress tensor of the electric field.\footnote{See the first footnote to \hyperref[sec:5]{\S~5}.}
 
 % Source PDF p. 76
 The forces exerted on the surface of separation by two adjoining media must be equal and opposite: \(\sigma_{ik}n_k = -\sigma'_{ik}n'_k\), where the quantities with and without the prime refer to the two media. The normal vectors \(\mathbf{n}\) and \(\mathbf{n}'\) are in opposite directions, so that
 \begin{equation*}\archiveformula{\sigma_{i k} n_{k} = \sigma_{i k}^{\prime} n_{k}.}\tag{15.10}\label{eq:15.10}\end{equation*}
-
 At the boundary of two isotropic media the condition of equality of the tangential forces is satisfied identically. For, substituting \eqref{eq:15.7} in \eqref{eq:15.10} and taking the tangential component, we obtain \(\mathbf{E}_tD_n = \mathbf{E}_t' D_n'\). This equation is satisfied by virtue of the boundary conditions of continuity on \(\mathbf{E}_t\) and \(D_n\). The condition of equality of the normal forces is, however, a nontrivial condition on the pressure difference between the two media.
 
 For example, let us consider a boundary between a liquid and the atmosphere (for which we can put \(\varepsilon = 1\) ). Denoting by a prime quantities pertaining to the atmosphere, and using formula \eqref{eq:15.9} for \(\sigma_{ik}\), we have
 \begin{equation*}\archiveformula{- P_{0} (\rho , T) + \frac{E^{2}}{8 \pi} \rho \left(\frac{\partial \varepsilon}{\partial \rho}\right)_{T} + \frac{\varepsilon}{8 \pi} (E_{n}^{2} - E_{t}^{2}) = - P_{\mathrm{atm}} + \frac{1}{8 \pi} (E_{n}^{\prime 2} - E_{t}^{\prime 2}).}\end{equation*}
-
 Using the boundary conditions \(E_{t} = E_{t}^{\prime},\allowbreak D_{n} = \varepsilon E_{n} = D_{n}^{\prime} = E_{n}^{\prime}\), we can rewrite this equation as
 \begin{equation*}\archiveformula{P_{0} (\rho , T) - P_{\mathrm{atm}} = \frac{\rho E^{2}}{8 \pi} \left(\frac{\partial \varepsilon}{\partial \rho}\right)_{T} - \frac{\varepsilon - 1}{8 \pi} \left(\varepsilon E_{n}^{2} + E_{t}^{2}\right).}\tag{15.11}\label{eq:15.11}\end{equation*}
-
 This relation is to be taken as determining the density \(\rho\) of the liquid near its surface from the electric field in it.
 
 Let us now determine the body forces acting in a dielectric medium. Differentiating \eqref{eq:15.9} in accordance with \eqref{eq:15.2} gives
 \begin{equation*}\archiveformula{f_{i} = \frac{\partial}{\partial x_{i}} \left[ - P_{0} + \frac{E^{2}}{8 \pi} \rho \left(\frac{\partial \varepsilon}{\partial \rho}\right)_{T} \right] - \frac{E^{2}}{8 \pi} \frac{\partial \varepsilon}{\partial x_{i}} + \frac{1}{4 \pi} \left[ - \frac{1}{2} \varepsilon \frac{\partial}{\partial x_{i}} E^{2} + \frac{\partial}{\partial x_{k}} (E_{i} D_{k}) \right].}\end{equation*}
-
 On using the equation \(\mathrm{div} \mathbf{D} \equiv \partial D_k / \partial x_k = 0\), the expression in the brackets in the last term can be reduced to
 \begin{equation*}\archiveformula{- \varepsilon E_{k} \frac{\partial E_{k}}{\partial x_{i}} + D_{k} \frac{\partial E_{i}}{\partial x_{k}} = - D_{k} \left(\frac{\partial E_{k}}{\partial x_{i}} - \frac{\partial E_{i}}{\partial x_{k}}\right),}\end{equation*}
 which is zero, since curl E = 0. Thus we have
@@ -79,21 +67,19 @@ which is zero, since curl E = 0. Thus we have
 
 (H. Helmholtz, 1881).
 
-(H. Helmholtz, 1881). If the dielectric contains extraneous charges with density \(\rho_{\mathrm{ex}}\), the force \(\mathbf{f}\) contains a further term \(\mathbf{E}\) div \(\mathbf{D} / 4\pi\), or, since \(\operatorname{div} \mathbf{D} = 4\pi \rho_{\mathrm{ex}}\),
+If the dielectric contains extraneous charges with density \(\rho_{\mathrm{ex}}\), the force \(\mathbf{f}\) contains a further term \(\mathbf{E}\) div \(\mathbf{D} / 4\pi\), or, since \(\operatorname{div} \mathbf{D} = 4\pi \rho_{\mathrm{ex}}\),
 \begin{equation*}\archiveformula{\rho_{\mathrm{ex}} \mathbf{E}:}\tag{15.13}\label{eq:15.13}\end{equation*}
 however, it should not be supposed that this result is obvious (cf. \hyperref[sec:16]{\S~16}, Problem 3).
 
-however, it should not be supposed that this result is \(\varepsilon - 1\). In a gas, as already mentioned in \hyperref[sec:7]{\S~7}, we can assume the difference \(\varepsilon - 1\) to be proportional to the density. Then \(\rho \partial \varepsilon / \partial \rho = \varepsilon - 1\), and formula \eqref{eq:15.12} takes the simpler form \(\varepsilon - 1 = \varepsilon - 2\).
+In a gas, as already mentioned in \hyperref[sec:7]{\S~7}, we can assume the difference \(\varepsilon - 1\) to be proportional to the density. Then \(\rho \partial \varepsilon / \partial \rho = \varepsilon - 1\), and formula \eqref{eq:15.12} takes the simpler form
 
 \begin{equation*}\archiveformula{\mathbf{f} = - \operatorname{grad} P_{0} + \frac{\varepsilon - 1}{8 \pi} \operatorname{grad} E^{2}.}\tag{15.14}\label{eq:15.14}\end{equation*}
 
 % Source PDF p. 77
 Formula \eqref{eq:15.12} is valid for media of both uniform and non-uniform composition. In the latter case \(\varepsilon\) is a function not only of \(\rho\) and \(T\) but also of the concentration of the mixture, which varies through the medium. In a body of uniform composition, on the other hand, \(\varepsilon\) is a function only of \(\rho\) and \(T\), and \(\mathrm{grad}\varepsilon\) can be written as
 \begin{equation*}\archiveformula{\operatorname{grad} \varepsilon = (\partial \varepsilon / \partial T)_{\rho} \operatorname{grad} T + (\partial \varepsilon / \partial \rho)_{T} \operatorname{grad} \rho .}\end{equation*}
-
 Then \eqref{eq:15.12} becomes
 \begin{equation*}\archiveformula{\mathbf{f} = - \operatorname{grad} P_{0} (\rho , T) + \frac{\rho}{8 \pi} \operatorname{grad} \left[ E^{2} \left(\frac{\partial \varepsilon}{\partial \rho}\right)_{T} \right] - \frac{E^{2}}{8 \pi} \left(\frac{\partial \varepsilon}{\partial T}\right)_{\rho} \operatorname{grad} T.}\tag{15.15}\label{eq:15.15}\end{equation*}
-
 If the temperature also is constant throughout the body, the third term on the right is zero, and in the first term \(\mathrm{grad}P_0\) can be replaced by \(\rho \mathrm{grad}\zeta_0\), in accordance with the thermodynamic identity for the chemical potential in the absence of a field, \(\rho \mathrm{d}\zeta_0 = \mathrm{d}P_0 - S_0\mathrm{d}T\). Thus
 \begin{equation*}\archiveformula{\begin{array}{l} \mathbf{f} = - \rho \operatorname{grad} \left[ \zeta_{0} - \frac{E^{2}}{8 \pi} \left(\frac{\partial \varepsilon}{\partial \rho}\right)_{T} \right] \\ = - \rho \operatorname{grad} \zeta , \end{array}}\tag{15.16}\label{eq:15.16}\end{equation*}
 where \(\zeta\) is the chemical potential in an electric field (see \eqref{eq:10.19}).
@@ -108,7 +94,7 @@ To close this section, we shall show how the expression \eqref{eq:15.12} for the
 
 Let us consider an infinite inhomogeneous dielectric medium subjected to a small isothermal deformation that is zero at infinity. The variation \(\delta \varepsilon\) is made up of two parts: (1) the change
 \begin{equation*}\archiveformula{\varepsilon (\mathbf{r} - \mathbf{u}) - \varepsilon (\mathbf{r}) = - \mathbf{u} \cdot \operatorname{grad} \varepsilon}\end{equation*}
-due to the fact that a particle is brought by the deformation from \(\mathbf{r} - \mathbf{u}\) to \(\mathbf{r}\), and (2) the change \(-(c\varepsilon / c\rho)r\rho\) div \(\mathbf{u}\), due to the change in the density of the substance at the point \(\mathbf{r}\); it is known (see TE, §1) that div \(\mathbf{u}\) is the relative change in the volume element, so that the change in the density is \(\delta \rho = -\rho\) div \(\mathbf{u}\). The variation in the free energy is therefore
+due to the fact that a particle is brought by the deformation from \(\mathbf{r} - \mathbf{u}\) to \(\mathbf{r}\), and (2) the change \(-(\partial\varepsilon/\partial\rho)_T\rho\) div \(\mathbf{u}\), due to the change in the density of the substance at the point \(\mathbf{r}\); it is known (see TE, §1) that div \(\mathbf{u}\) is the relative change in the volume element, so that the change in the density is \(\delta \rho = -\rho\) div \(\mathbf{u}\). The variation in the free energy is therefore
 \begin{equation*}\archiveformula{\begin{array}{r l} \delta \mathcal{F} & = \delta \mathcal{F}_{0} - \int \delta \varepsilon (E^{2} / 8 \pi) \mathrm{d} V \\ & = - \int P_{0} \operatorname{div} \mathbf{u} \mathrm{d} V + \int(E^{2} / 8 \pi) [ \mathbf{u} \cdot \mathbf{g r a d} \varepsilon + (\partial \varepsilon / \partial \rho)_{T} \rho \operatorname{div} \mathbf{u} ] \mathrm{d} V; \end{array}}\tag{15.19}\label{eq:15.19}\end{equation*}
 % Source PDF p. 78
 the first term is the variation in the free energy when the field is absent. Integrating by parts the div u terms in \eqref{eq:15.19} and comparing the result with the expression \(\delta\mathcal{F} = -\int u \cdot f \, dV\) for the free energy variation in terms of the work done by the forces f, we arrive at \eqref{eq:15.12}.

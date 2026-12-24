@@ -8,19 +8,14 @@
 
 在机翼表面 (称为曲面 \(C\) ) 上, 速度必须是切向的. 引入机翼表面上的单位法向矢量 \(\pmb{n}\), 我们把这个条件写为以下形式:
 \begin{equation*}\archiveformula{\left(v_{1} + \frac{\partial \varphi}{\partial x}\right) n_{x} + \frac{\partial \varphi}{\partial y} n_{y} + \frac{\partial \varphi}{\partial z} n_{z} = 0.}\end{equation*}
-
 因为机翼具有扁平形状并且攻角很小, 所以法向矢量 \(n\) 几乎平行于 \(y\) 轴, 于是 \(|n_y|\) 接近 1, 而 \(n_x, n_z\) 都很小. 因此, 在上述条件下可以忽略二阶小量 \(n_x \partial \varphi / \partial x\) 和 \(n_z \partial \varphi / \partial z\), 并可以把 \(n_y\) 改为 \(\pm 1\) (在机翼的上表面为 \(+1\), 在下表面为 \(-1\) ). 于是, 方程 \eqref{eq:124.1} 的边界条件具有以下形式:
-
-\archivenote{① 虽然 \(R(x)\) 在物体两端为零, 但导数 \(R'(x)\) 为无穷大, 即物体不是尖头体. 所以, 严格地说, 所用近似作为上述方法的基础不适用于物体两端附近.}
-
+% 原注已归入引用处。
 % Source PDF p. 543
 \begin{equation*}\archiveformula{v_{1} n_{x} \pm \frac{\partial \varphi}{\partial y} = 0.}\tag{124.2}\label{eq:124.2}\end{equation*}
-
 根据机翼很薄的假设, 在计算 \(\partial \varphi / \partial y\) 在机翼表面的值时, 可以简单地把它取为 \(y \to 0\) 时的极限值.
 
 在条件 \eqref{eq:124.2} 下求解方程 \eqref{eq:124.1} 的问题容易化为不可压缩气流的绕流问题. 为此, 我们引入下列变量来代替坐标 \(x, y, z\):
 \begin{equation*}\archiveformula{x^{\prime} = x, \quad y^{\prime} = y \sqrt{1 - M_{1}^{2}}, \quad z^{\prime} = z \sqrt{1 - M_{1}^{2}}.}\tag{124.3}\label{eq:124.3}\end{equation*}
-
 在这些变量下, 方程 \eqref{eq:124.1} 的形式变为
 \begin{equation*}\archiveformula{\frac{\partial^{2} \varphi}{\partial x^{\prime 2}} + \frac{\partial^{2} \varphi}{\partial y^{\prime 2}} + \frac{\partial^{2} \varphi}{\partial z^{\prime 2}} = 0,}\tag{124.4}\label{eq:124.4}\end{equation*}
 即化为拉普拉斯方程. 至于被绕流物体表面的形状, 则需要引入另一个曲面 \(C'\) 来代替 \(C\). 为此, 让平行于 \(xy\) 平面的机翼剖面保持不变, 但沿翼展方向 \((z\) 轴)的所有尺度均按比例 \(\sqrt{1 - M_1^2}\) 缩小.
@@ -29,7 +24,6 @@
 \begin{equation*}\archiveformula{v_{1} n_{x} \pm \frac{\partial \varphi}{\partial y^{\prime}} \sqrt{1 - M_{1}^{2}} = 0,}\end{equation*}
 而为了把它化为通常的形式, 我们引入新的速度势 \(\varphi'\) 来代替 \(\varphi\):
 \begin{equation*}\archiveformula{\varphi^{\prime} = \varphi \sqrt{1 - M_{1}^{2}}.}\tag{124.5}\label{eq:124.5}\end{equation*}
-
 对于 \(\varphi'\), 我们有同样的拉普拉斯方程, 它应在 \(y' = 0\) 处满足边界条件
 \begin{equation*}\archiveformula{v_{1} n_{x} \pm \frac{\partial \varphi^{\prime}}{\partial y^{\prime}} = 0.}\tag{124.6}\label{eq:124.6}\end{equation*}
 
@@ -37,20 +31,15 @@
 
 我们来进一步研究作用在机翼上的升力 \(F_{y}\). 我们首先指出, 在 \hyperref[sec:38]{\S~38} 中推导茹科夫斯基公式 \eqref{eq:38.4} 的过程完全适用于可压缩气流的情形, 因为在所用近似下, 可变的流体密度 \(\rho\) 反正也应替换为常量 \(\rho_{1}\). 于是,
 \begin{equation*}\archiveformula{F_{y} = - \rho_{1} v_{1} \int \Gamma \mathrm{d} z,}\tag{124.7}\label{eq:124.7}\end{equation*}
-
 % Source PDF p. 544
 积分是沿整个翼展 \(l_{z}\) 进行的. 根据关系式 \eqref{eq:124.5} 以及机翼 \(C\) 和 \(C'\) 的横剖面相同, 可知绕机翼 \(C\) 的可压缩气流的速度环量 \(\Gamma\) 与绕机翼 \(C'\) 的不可压缩气流的速度环量 \(\Gamma'\) 之间的关系为
 \begin{equation*}\archiveformula{\Gamma^{\prime} = \Gamma \sqrt{1 - M_{1}^{2}}.}\tag{124.8}\label{eq:124.8}\end{equation*}
-
 把它代入 \eqref{eq:124.7}, 并把对 \(z\) 积分变换为对 \(z'\) 积分, 我们得到
 \begin{equation*}\archiveformula{F_{y} = \frac{- \rho_{1} v_{1} \int \Gamma^{\prime} \mathrm{d} z^{\prime}}{1 - M_{1}^{2}}.}\end{equation*}
-
 分子中的量是不可压缩气流中作用于机翼 \(C'\) 的升力. 用 \(F_y'\) 表示该升力, 则有
 \begin{equation*}\archiveformula{F_{y} = \frac{F_{y}^{\prime}}{1 - M_{1}^{2}}.}\tag{124.9}\label{eq:124.9}\end{equation*}
-
 引入升力因子
 \begin{equation*}\archiveformula{C_{y} = \frac{F_{y}}{\rho_{1} v_{1}^{2} l_{x} l_{z} / 2}, \quad C_{y}^{\prime} = \frac{F_{y}^{\prime}}{\rho_{1} v_{1}^{2} l_{x} l_{z}^{\prime} / 2}}\end{equation*}
-
 \((l_x, l_z\) 和 \(l_x, l'_z = l_z \sqrt{1 - M_1^2}\) 分别是机翼 \(C\) 和 \(C'\) 沿 \(x\) 轴和 \(z\) 轴的长度), 我们把这个等式改写为
 \begin{equation*}\archiveformula{C_{y} = \frac{C_{y}^{\prime}}{\sqrt{1 - M_{1}^{2}}}.}\tag{124.10}\label{eq:124.10}\end{equation*}
 
@@ -58,7 +47,6 @@
 \begin{equation*}\archiveformula{C_{y}^{\prime} = \mathrm{const} \cdot \alpha ,}\tag{124.11}\label{eq:124.11}\end{equation*}
 式中 const 只依赖于剖面的形状 (见 \hyperref[sec:46]{\S~46}). 所以, 在这种情况下可以写出
 \begin{equation*}\archiveformula{C_{y} = \frac{C_{y}^{(0)}}{\sqrt{1 - M_{1}^{2}}}}\tag{124.12}\label{eq:124.12}\end{equation*}
-
 来代替 \eqref{eq:124.10}, 这里 \(C_y\) 和 \(C_y^{(0)}\) 是同一个机翼分别在可压缩气流和不可压缩气流中的升力系数. 于是, 我们得到一条法则: 可压缩气流中作用于大翼展机翼的升力是不可压缩气流中作用于同样机翼 (攻角等参数均相同) 的升力的 \(1 / \sqrt{1 - M_1^2}\) 倍 (L. 普朗特, 1922; H. 格劳特, 1928).
 
 对于阻力, 也可以得到类似的关系式. 和升力的茹科夫斯基公式一样, 作用于机翼的诱导阻力公式 \eqref{eq:47.4} 也完全可以照搬到可压缩气流理论. 作同样的变换 \eqref{eq:124.3} 和 \eqref{eq:124.8}, 我们得到
@@ -66,7 +54,6 @@
 % Source PDF p. 545
 式中 \(F_{x}^{\prime}\) 是不可压缩气流中作用于 \(C^{\prime}\) 的阻力. 当翼展增加时, 诱导阻力趋于一个不变的极限值 (\hyperref[sec:47]{\S~47}). 所以, 对于足够长的机翼, 可以把 \(F_{x}^{\prime}\) 替换为 \(F_{x}^{(0)}\) (后者是同样的机翼 \(C\) 在不可压缩气流中的阻力), 对阻力因子则有
 \begin{equation*}\archiveformula{C_{x} = \frac{C_{x}^{(0)}}{1 - M_{1}^{2}}.}\tag{124.14}\label{eq:124.14}\end{equation*}
-
 通过与 \eqref{eq:124.12} 的比较, 我们看出, 如果把不可压缩气流改为可压缩气流, 则比值 \(C_y^2 / C_x\) 保持不变.
 
 当然, 如果 \(M_{1}\) 的值非常接近 1, 则线性化理论不再成立, 所有上述结果也就不再适用.

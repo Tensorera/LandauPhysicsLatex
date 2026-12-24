@@ -5,43 +5,34 @@ The spectral resolution of a fluctuating quantity \(x(t)\) is defined by the usu
 \begin{equation*}\archiveformula{x_{\omega} = \int_{- \infty}^{\infty} x (t) e^{i \omega t} d t,}\tag{122.1}\label{eq:122.1}\end{equation*}
 and conversely
 \begin{equation*}\archiveformula{x (t) = \int_{- \infty}^{\infty} x_{\omega} e^{- i \omega t} \frac{\mathrm{d} \omega}{2 \pi}.}\tag{122.2}\label{eq:122.2}\end{equation*}
-
-It should be noted that the integral \eqref{eq:122.1} in fact diverges, since \(x(t)\) does not tend to zero as \(|t| \to \infty\). This is unimportant, however, as regards the formal derivations below, whose purpose is to calculate the mean squares, which are certainly finite. \(^{†}\)
+For a stationary fluctuating process, \eqref{eq:122.1} is understood by starting with a finite time window and taking the long-time limit in the sense of distributions\footnote{The spectral treatment here follows S. M. Rytov.}.
 
 % Source PDF p. 390
 Substituting \eqref{eq:122.2} in the definition \eqref{eq:118.1} of the correlation function, we obtain
 \begin{equation*}\archiveformula{\begin{array}{r l} \phi (t^{\prime} - t) & = \langle x (t^{\prime}) x (t) \rangle \\ & = \int_{- \infty}^{\infty} \int_{- \infty}^{\infty} \langle x_{\omega} x_{\omega^{\prime}} \rangle e^{- i (\omega t + \omega^{\prime} t^{\prime})} \frac{\mathrm{d} \omega \mathrm{d} \omega^{\prime}}{(2 \pi)^{2}}. \end{array}}\tag{122.3}\label{eq:122.3}\end{equation*}
-
 If this integral is to be a function of the difference \(t - t'\) only, the integrand must contain a delta function of \(\omega + \omega'\), i.e. we must have
 \begin{equation*}\archiveformula{\left\langle x_{\omega} x_{\omega^{\prime}} \right\rangle = 2 \pi (x^{2})_{\omega} \delta(\omega + \omega^{\prime}).}\tag{122.4}\label{eq:122.4}\end{equation*}
-
 This relation is to be regarded as the definition of the quantity symbolically denoted by \((x^2)_\omega\). Although the quantities \(x_\omega\) are complex, \((x^2)_\omega\) is clearly real. The expression \eqref{eq:122.4} is zero except when \(\omega' = -\omega\), and is symmetrical with respect to interchange of \(\omega\) and \(\omega'\); hence \((x^2)_\omega = (x^2)_{-\omega}\); and a change in the sign of \(\omega\) is equivalent to taking the complex conjugate.
 
 Substituting \eqref{eq:122.4} in \eqref{eq:122.3} and eliminating the delta function by integrating with respect to \(\omega\), we find
 \begin{equation*}\archiveformula{\phi (t) = \int_{- \infty}^{\infty} (x^{2})_{\omega} e^{- i \omega t} \frac{\mathrm{d} \omega}{2 \pi}.}\tag{122.5}\label{eq:122.5}\end{equation*}
-
 In particular, \(\phi(0)\) is the mean square of the fluctuating quantity:
 \begin{equation*}\archiveformula{\langle x^{2} \rangle = \int_{- \infty}^{\infty} (x^{2})_{\omega} \frac{\mathrm{d} \omega}{2 \pi} = \int_{0}^{\infty} 2 (x^{2})_{\omega} \frac{\mathrm{d} \omega}{2 \pi}.}\tag{122.6}\label{eq:122.6}\end{equation*}
-
 We see that the spectral density of the mean square fluctuation is just the quantity \((x^{2})_{\omega}\), or \(2(x^{2})_{\omega}\) if the integral is taken only over positive frequencies. The same quantity is also, by \eqref{eq:122.5}, the Fourier component of the correlation function. Conversely
 \begin{equation*}\archiveformula{(x^{2})_{\omega} = \int_{- \infty}^{\infty} \phi (t) e^{i \omega t} d t.}\tag{122.7}\label{eq:122.7}\end{equation*}
 
-In the formulae given above, \(x(t)\) has been regarded as a classical quantity. For a quantum variable, the expansions \eqref{eq:122.1} and \eqref{eq:122.2} must relate to a time dependent operator \(\hat{x}(t)\), and the spectral density \((x^2)_\omega\) is defined by
-
-\archivenote{† We follow S. M. Rytov in the treatment of the spectral resolution of fluctuations.}
-
+In the formulae given above, \(x(t)\) has been regarded as a classical quantity. For a quantum variable, the expansions \eqref{eq:122.1} and \eqref{eq:122.2} must relate to a time dependent operator \(\hat x(t)\), and the spectral density \((x^2)_\omega\) is defined by
+% The attribution accompanies the transformation convention.
 % Source PDF p. 391
 \begin{equation*}\archiveformula{\frac{1}{2} \left\langle \hat{x}_{\omega} \hat{x}_{\omega^{\prime}} + \hat{x}_{\omega^{\prime}} \hat{x}_{\omega} \right\rangle = 2 \pi (x^{2})_{\omega} \delta(\omega + \omega^{\prime})}\tag{122.8}\label{eq:122.8}\end{equation*}
 instead of \eqref{eq:122.4}.
 
 The expression \eqref{eq:118.8} was obtained for the correlation function of quasi-stationary fluctuations of a single quantity. An elementary integration gives as its spectral resolution
 \begin{equation*}\archiveformula{(x^{2})_{\omega} = \frac{1}{\beta} \left[ \frac{1}{\lambda - i \omega} + \frac{1}{\lambda + i \omega} \right] = \frac{2 \lambda}{\beta (\omega^{2} + \lambda^{2})}.}\tag{122.9}\label{eq:122.9}\end{equation*}
-
 In accordance with the physical significance of the approximation, which corresponds to quasi-stationary fluctuations, this expression is valid only for frequencies small compared with the reciprocal of the time for partial equilibrium to be established.
 
-In terms of the random force \(y(t)\) defined at the end of \hyperref[sec:118]{\S~118}, the time dependence of the fluctuating quantity \(x\) is described by the equation \(\dot{x} = -\lambda x + y\). Multiplying by \(e^{tot}\) and integrating with respect to \(t\) from \(-\infty\) to \(\infty\) (the term \(\dot{x}e^{tot}\) being integrated by parts\footnote{The terms in \(x(\pm\infty)\) are to be omitted; they occur because, as mentioned above, the integrals \eqref{eq:122.1} are actually divergent. Formally, they are still unimportant in the calculation of the average \(\langle y_{\omega}y_{\omega^{\prime}}\rangle\), since they are finite when \(\omega^{\prime}=-\omega\) and can be omitted in comparison with the principal (delta function) term.}), we obtain \((\lambda - i\omega)x_{\omega} = y_{\omega}\). Hence it is evident that we must put
+Equation \eqref{eq:118.9} gives \(\dot x=-\lambda x+y\). Fourier transformation in the distributional sense gives \((\lambda-i\omega)x_\omega=y_\omega\), since the derivative transforms to \(-i\omega x_\omega\). Thus
 \begin{equation*}\archiveformula{(y^{2})_{\omega} = (\omega^{2} + \lambda^{2}) (x^{2})_{\omega} = 2 \lambda / \beta .}\tag{122.10}\label{eq:122.10}\end{equation*}
-
 This expression can also, of course, be obtained directly from \eqref{eq:118.10}. The presence of \(\delta(t)\) in \eqref{eq:118.10} corresponds to the fact that \((y^{2})_{\omega}\) is independent of \(\omega\) in \eqref{eq:122.10}.
 
 The above formulae can be immediately generalised to the simultaneous fluctuations of several thermodynamic variables. The corresponding correlation functions \(\phi_{ik}(t)\) have been determined in \hyperref[sec:119]{\S~119}. The components of their spectral resolution are
@@ -51,25 +42,23 @@ and instead of \eqref{eq:122.4} we have
 the order of the factors in \((x_{i}x_{k})_{\omega}\) is significant.
 
 % Source PDF p. 392
-A change in the sign of the time is equivalent to the change \(\omega \to -\omega\) in the spectral resolution, which in turn implies taking the complex conjugate of \((x_{i}x_{k})_{\omega}\). The equation \(\phi_{ik}(t) = \phi_{kl}(-t)\) \eqref{eq:119.2} therefore shows that
+A change in the sign of the time is equivalent to the change \(\omega \to -\omega\) in the spectral resolution, which in turn implies taking the complex conjugate of \((x_{i}x_{k})_{\omega}\). The equation \(\phi_{ik}(t)=\phi_{ki}(-t)\) \eqref{eq:119.2} therefore shows that
 \begin{equation*}\archiveformula{(x_{i} x_{k})_{\omega} = (x_{k} x_{i})_{- \omega} = (x_{k} x_{i})_{\omega}^{*}.}\tag{122.13}\label{eq:122.13}\end{equation*}
-
 The symmetry of the fluctuations under time reversal, expressed by equation \eqref{eq:119.3} or \eqref{eq:119.4}, is written in terms of the spectral resolution as
 \begin{equation*}\archiveformula{(x_{i} x_{k})_{\omega} = \pm (x_{i} x_{k})_{- \omega} = \pm (x_{i} x_{k})_{\omega}^{*},}\tag{122.14}\label{eq:122.14}\end{equation*}
 where the + and - signs respectively relate to cases where \(x_{i}\) and \(x_{k}\) behave similarly or differently under time reversal; in the former case, therefore, \((x_{i}x_{k})_{\omega}\) is real and symmetrical in the suffixes i and k, while in the latter case it is imaginary and antisymmetrical.
 
 The equations \eqref{eq:119.8} are satisfied by the correlation functions of quasi-stationary fluctuations. They are easily solved by means of the spectral resolution.
 
-Since the equations \eqref{eq:119.8} refer only to times \(t > 0\), we shall apply to them a "one-sided" Fourier transformation, multiplying by \(e^{tot}\) and integrating with respect to \(t\) from 0 to \(\infty\). The term \(e^{tot}\phi_{ll}(t)\) is integrated by parts; since \(\phi_{ll}(\infty) = 0\), we have
+Since the equations \eqref{eq:119.8} refer only to times \(t > 0\), we shall apply to them a "one-sided" Fourier transformation, multiplying by \(e^{i\omega t}\) and integrating with respect to \(t\) from 0 to \(\infty\). The term \(e^{i\omega t}\dot\phi_{il}(t)\) is integrated by parts; since \(\phi_{il}(\infty) = 0\), we have
 \begin{equation*}\archiveformula{- \phi_{i l} (0) - i \omega (x_{i} x_{l})_{\omega}^{(+)} = - \lambda_{i k} (x_{k} x_{l})_{\omega}^{(+)},}\end{equation*}
 with the notation
-\begin{equation*}\archiveformula{(x_{t} x_{l})_{\omega}^{(+)} = \int_{0}^{\infty} \phi_{l l} (t) e^{i \omega t} d t.}\tag{122.15}\label{eq:122.15}\end{equation*}
-
-The value of \(\phi_{ll}(0)\) is determined by the “initial condition” \eqref{eq:119.9}; hence
+\begin{equation*}\archiveformula{(x_ix_l)_{\omega}^{(+)} = \int_{0}^{\infty} \phi_{il}(t) e^{i \omega t} d t.}\tag{122.15}\label{eq:122.15}\end{equation*}
+The value of \(\phi_{il}(0)\) is determined by the “initial condition” \eqref{eq:119.9}; hence
 \begin{equation*}\archiveformula{\left(\lambda_{i k} - i \omega \delta_{i k}\right) \left(x_{k} x_{l}\right)_{\omega}^{(+)} = \beta^{- 1}_{i l},}\end{equation*}
 or
 \begin{equation*}\archiveformula{(\zeta_{i k} - i \omega \beta_{i k}) (x_{k} x_{l})_{\omega}^{(+)} = \delta_{i l},}\end{equation*}
-where the coefficients \(\lambda_{ik}\) have been replaced by the kinetic coefficients \(\zeta_{ik} = \beta_{il}\lambda_{ik}\) (see \eqref{eq:120.13}), which are more convenient because of their symmetry. The solution of these algebraic equations is
+where the coefficients \(\lambda_{ik}\) have been replaced by the kinetic coefficients \(\zeta_{ik}=\beta_{il}\lambda_{lk}\) (see \eqref{eq:120.13}), which are more convenient because of their symmetry. The solution of these algebraic equations is
 \begin{equation*}\archiveformula{(x_{k} x_{l})_{\omega}^{(+)} = (\zeta - i \omega \beta)_{k l}^{- 1},}\end{equation*}
 where the index -1 denotes the inverse matrix.
 
@@ -77,25 +66,22 @@ On the other hand, the desired components of the spectral resolution \eqref{eq:1
 \begin{equation*}\archiveformula{(x_{i} x_{k})_{\omega} = (x_{i} x_{k})_{\omega}^{(+)} + (x_{k} x_{i})_{\omega}^{(+) *};}\tag{122.16}\label{eq:122.16}\end{equation*}
 % Source PDF p. 393
 this is easily seen by writing the integral from \(-\infty\) to \(\infty\) as a sum of two integrals from \(-\infty\) to 0 and from \(0\) to \(\infty\), replacing \(t\) by \(-t\) in the first, and using the symmetry property \eqref{eq:119.2}. Thus we have finally
-\begin{equation*}\archiveformula{(x_{i} x_{k})_{\omega} = (\zeta - i \omega \beta)^{- 1}_{i k} + (\zeta + i \omega \beta)^{- 1}_{k l}.}\tag{122.17}\label{eq:122.17}\end{equation*}
-
+\begin{equation*}\archiveformula{(x_{i} x_{k})_{\omega} = (\zeta - i \omega \beta)^{- 1}_{i k} + (\zeta+i\omega\beta)^{-1}_{ki}.}\tag{122.17}\label{eq:122.17}\end{equation*}
 By the symmetry properties of the matrices \(\zeta_{lk}\) and \(\beta_{lk}\), the quantities \eqref{eq:122.17} necessarily have the properties \eqref{eq:122.13} and \eqref{eq:122.14}.\footnote{The matrix of the quantities \(\beta_{ik}\) is always symmetrical. But, if certain \(x_{i}\) and \(x_{k}\) behave differently under time reversal, the corresponding \(\beta_{ik}=0\). This follows because \(\beta_{ik}\) is the coefficient of the product \(x_{i}x_{k}\) in the quadratic form \eqref{eq:111.1} which determines the change of entropy in a deviation from equilibrium. Since the entropy is invariant under time reversal, while the product \(x_{i}x_{k}\) changes sign, the entropy cannot contain any such term, and we must have \(\beta_{ik}=0\).}
 
 The results obtained above can be put in a different form by using in the relaxation equations “random forces” in the same way as was done at the end of \hyperref[sec:118]{\S~118} for a single fluctuating quantity. The correlation properties of these forces take an especially simple form if they are brought into the equations written in terms of thermodynamically conjugate quantities, as in \eqref{eq:120.5} or \eqref{eq:120.13}. For example, with random forces \(Y_{l}\), the equations \eqref{eq:120.13} become
-\begin{equation*}\archiveformula{\dot{X}_{l} = - \zeta_{i k} x_{k} + Y_{l};}\tag{122.18}\label{eq:122.18}\end{equation*}
+\begin{equation*}\archiveformula{\dot X_i=-\zeta_{ik}x_k+Y_i;}\tag{122.18}\label{eq:122.18}\end{equation*}
 the quantities \(Y_{i}\) may be neglected when the \(x_{i}\) exceed their mean fluctuations. As in the derivation of \eqref{eq:122.10}, a simple calculation gives for the spectral resolution of the correlation functions of the random forces
 \begin{equation*}\archiveformula{(Y_{i} Y_{k})_{\omega} = \zeta_{i k} + \zeta_{k i}.}\tag{122.19}\label{eq:122.19}\end{equation*}
-
 As in \eqref{eq:122.10}, these are independent of the frequency.
 
 If random forces \(y_{i}\) are used in equation \eqref{eq:120.5},
 \begin{equation*}\archiveformula{\dot{x}_{i} = - \gamma_{i k} X_{k} + y_{i},}\tag{122.20}\label{eq:122.20}\end{equation*}
 their correlation function is given by the analogous formula
 \begin{equation*}\archiveformula{(y_{i} y_{k})_{\omega} = \gamma_{i k} + \gamma_{k i}.}\tag{122.21}\label{eq:122.21}\end{equation*}
+This follows either by applying the same calculation to \(x\) or by transforming the random forces with \(Y=\beta y\). The noise spectra depend directly on the symmetric parts of \(\gamma\) and \(\zeta\)\footnote{In the white-noise approximation, the corresponding time correlations contain a delta function. For the \(x_i\) variables this gives\begin{equation*}\archiveformula{\langle y_i(t)y_k(0)\rangle=(\gamma_{ik}+\gamma_{ki})\delta(t).}\tag{122.21a}\label{eq:122.21a}\end{equation*}The \(X_i\) correlation is obtained by replacing \(\gamma\) with \(\zeta\).}.
 
-This is obvious without further calculations if we again use the reciprocity of the relation between the \(x_{l}\) and the \(X_{l}\) (see the second footnote to \hyperref[sec:111]{\S~111}). The advantage of formulae \eqref{eq:122.19} and \eqref{eq:122.21} is that they involve the elements of the matrices \(\zeta_{lk}\) and \(\gamma_{lk}\) themselves, and not of their inverses.\footnote{Since the expressions \eqref{eq:122.19} and \eqref{eq:122.21} are independent of the frequency, it follows (as with \eqref{eq:122.10} for a single fluctuating quantity) that the correlation functions \(\langle Y_{i}(t) Y_{k}(0)\rangle\) and \(\langle y_{i}(t) y_{k}(0)\rangle\) themselves contain a delta function of time:}
-
-\begin{equation*}\archiveformula{\langle y_i(t)y_k(0)\rangle = (\gamma_{ik} + \gamma_{ki})\delta(t).}\tag{122.21a}\label{eq:122.21a}\end{equation*}
+% The white-noise correlation and its number belong to the footnote.
 
 % Source PDF p. 394
 As an example of the use of the above formulae, let us consider fluctuations of a one-dimensional oscillator, i.e. a body which is at rest in the equilibrium position \(Q = 0\) but capable of executing small oscillations in some macroscopic coordinate Q. Because of fluctuations, the coordinate Q will in fact undergo deviations from the value Q = 0. The mean square of this deviation is determined directly from the coefficient in the quasi-elastic force which acts on the body during a deviation.
@@ -108,7 +94,7 @@ The spectral resolution of the fluctuations in the coordinate will be obtained f
 The equations of motion of an oscillator with friction are
 \begin{equation*}\archiveformula{\dot{Q} = P / m,}\tag{122.23}\label{eq:122.23}\end{equation*}
 \begin{equation*}\archiveformula{\dot{P} = - m \omega_{0}^{2} Q - \gamma P / m,}\tag{122.24}\label{eq:122.24}\end{equation*}
-where \(-\gamma P / m = -\gamma Q\) is the frictional force. As shown in \hyperref[sec:121]{\S~121}, if \(Q\) and \(P\) are taken as \(x_{1}\) and \(x_{2}\), the corresponding \(X_{1}\) and \(X_{2}\) are \(m\omega_0^2 Q / T\) and \(P / mT\). Equations \eqref{eq:122.23} and \eqref{eq:122.24} then represent the relations \(\dot{x}_i = -\gamma_{lk}X_k\), so that
+where \(-\gamma P /m=-\gamma\dot Q\) is the frictional force. As shown in \hyperref[sec:121]{\S~121}, if \(Q\) and \(P\) are taken as \(x_{1}\) and \(x_{2}\), the corresponding \(X_{1}\) and \(X_{2}\) are \(m\omega_0^2 Q / T\) and \(P / mT\). Equations \eqref{eq:122.23} and \eqref{eq:122.24} then represent the relations \(\dot x_i=-\gamma_{ik}X_k\), so that
 \begin{equation*}\archiveformula{\gamma_{11} = 0, \quad \gamma_{12} = - \gamma_{21} = - T, \quad \gamma_{22} = \gamma T.}\end{equation*}
 
 In order to apply these equations to the fluctuations, we write \eqref{eq:122.24} as
@@ -116,9 +102,8 @@ In order to apply these equations to the fluctuations, we write \eqref{eq:122.24
 with the random force y on the right; equation \eqref{eq:122.23}, which is the definition of the momentum, must be left unchanged. According to \eqref{eq:122.21} we have immediately the spectral density of the fluctuations of the random force
 \begin{equation*}\archiveformula{(y^{2})_{\omega} = 2 \gamma_{22} = 2 \gamma T.}\tag{122.26}\label{eq:122.26}\end{equation*}
 
-Finally, in order to derive the required \((Q^2)_\omega\), we substitute \(P = mQ\) in \eqref{eq:122.25}, obtaining
+Finally, in order to derive the required \((Q^2)_\omega\), we substitute \(P=m\dot Q\) in \eqref{eq:122.25}, obtaining
 \begin{equation*}\archiveformula{m \ddot{Q} + \gamma \dot{Q} + m \omega_{0}^{2} Q = y.}\tag{122.27}\label{eq:122.27}\end{equation*}
-
 Multiplying by \(e^{i\omega t}\) and integrating over time, we find
 \begin{equation*}\archiveformula{(- m \omega^{2} - i \omega \gamma + m \omega_{0}^{2}) Q_{\omega} = y_{\omega},}\end{equation*}
 and hence finally

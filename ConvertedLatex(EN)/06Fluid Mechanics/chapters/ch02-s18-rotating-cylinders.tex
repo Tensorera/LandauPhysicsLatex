@@ -1,33 +1,25 @@
 \setcounter{section}{17}\section{Flow between rotating cylinders}\label{sec:18}
 
 % Source PDF p. 67
-Let us now consider the motion of a fluid between two infinite coaxial cylinders with radii \(R_{1}, R_{2}\) ( \(R_{2} > R_{1}\) ), rotating about their axis with angular velocities \(\Omega_{1}, \Omega_{2}\). We take cylindrical polar coordinates r, \(\phi\), z, with the z-axis along the axis of the cylinders. It is evident from symmetry that
+Let us now consider the motion of a fluid between two infinite coaxial cylinders with radii \(R_{1}, R_{2}\) ( \(R_{2} > R_{1}\) ), rotating about their axis with angular velocities \(\Omega_{1}, \Omega_{2}\). We take cylindrical polar coordinates r, \(\phi\), z, with the z-axis along the axis of the cylinders. For the steady, axisymmetric, purely azimuthal laminar solution\footnote{This is called circular Couette flow (M. Couette, 1890). For a narrow gap its velocity relative to one cylinder approaches the plane Couette profile \eqref{eq:17.1}.}, independent of \(z\),
 \begin{equation*}\archiveformula{v_{z} = v_{r} = 0, \quad v_{\phi} = v (r), \quad p = p (r).}\end{equation*}
-
 The Navier-Stokes equation in cylindrical polar coordinates gives in this case two equations:
 \begin{equation*}\archiveformula{\mathrm{d} p / \mathrm{d} r = \rho v^{2} / r,}\tag{18.1}\label{eq:18.1}\end{equation*}
 \begin{equation*}\archiveformula{\frac{\mathrm{d}^{2} v}{\mathrm{d} r^{2}} + \frac{1}{r} \frac{\mathrm{d} v}{\mathrm{d} r} - \frac{v}{r^{2}} = 0.}\tag{18.2}\label{eq:18.2}\end{equation*}
-
 The latter equation has solutions of the form \(r^{n}\); substitution gives \(n = \pm 1\), so that
 \begin{equation*}\archiveformula{v = a r + \frac{b}{r}.}\end{equation*}
-
 The constants a and b are found from the boundary conditions, according to which the fluid velocity at the inner and outer cylindrical surfaces must be equal to that of the corresponding cylinder: \(v = R_{1}\Omega_{1}\) for \(r = R_{1}, v = R_{2}\Omega_{2}\) for \(r = R_{2}\). As a result we find the velocity distribution to be
-
-\archivenote{\(\dagger\) Flow between rotating cylinders is often called Couette flow in the literature (M. Couette 1890). In the limit \(R_{1} \rightarrow R_{2}\), it becomes the flow \eqref{eq:17.1} between moving parallel planes, referred to as two-dimensional Couette flow.}
-
+% The Couette note is attached to the azimuthal-flow assumption.
 % Source PDF p. 68
 \begin{equation*}\archiveformula{v = \frac{\Omega_{2} R_{2}^{2} - \Omega_{1} R_{1}^{2}}{R_{2}^{2} - R_{1}^{2}} r + \frac{\left(\Omega_{1} - \Omega_{2}\right) R_{1}^{2} R_{2}^{2}}{R_{2}^{2} - R_{1}^{2}} \frac{1}{r}.}\tag{18.3}\label{eq:18.3}\end{equation*}
-
 The pressure distribution is then found from \eqref{eq:18.1} by straightforward integration. For \(\Omega_1 = \Omega_2 = \Omega\) we have simply \(v = \Omega r\), i.e. the fluid rotates rigidly with the cylinders. When the outer cylinder is absent ( \(\Omega_2 = 0, R_2 = \infty\) ) we have \(v = \Omega_1 R_1^2 / r\).
 
 Let us also determine the moment of the frictional forces acting on the cylinders. The frictional force acting on unit area of the inner cylinder is along the tangent to the surface and, from \eqref{eq:15.14}, is equal to the component \(\sigma_{r\phi}^{\prime}\) of the stress tensor. Using formulae \eqref{eq:15.17}, we find
 \begin{equation*}\archiveformula{\begin{array}{r l} \left[ \sigma_{r \phi}^{\prime} \right]_{r = R_{1}} & = \eta \left[ \left(\frac{\partial v}{\partial r} - \frac{v}{r}\right) \right]_{r = R_{1}} \\ & = - 2 \eta \frac{\left(\Omega_{1} - \Omega_{2}\right) R_{2}^{2}}{R_{2}^{2} - R_{1}^{2}}. \end{array}}\end{equation*}
-
 The moment of this force is found by multiplying by \(R_{1}\), and the total moment \(M_{1}\) acting on unit length of the cylinder by multiplying the result by \(2\pi R_{1}\). We thus have
 \begin{equation*}\archiveformula{M_{1} = - \frac{4 \pi \eta (\Omega_{1} - \Omega_{2}) R_{1}^{2} R_{2}^{2}}{R_{2}^{2} - R_{1}^{2}}.}\tag{18.4}\label{eq:18.4}\end{equation*}
-
 The moment of the forces acting on the outer cylinder is \(M_2 = -M_1\). When \(\Omega_2 = 0\) and the gap between the cylinders is small ( \(\delta \equiv R_2 - R_1 \ll R_2\) ), \eqref{eq:18.4} becomes
 \begin{equation*}\archiveformula{M_{2} = \eta R S u / \delta ,}\tag{18.5}\label{eq:18.5}\end{equation*}
-where \(S \cong 2\pi R\) is the surface area of the cylinder per unit length, and \(u = \Omega_1 R\) is its peripheral velocity.†
+where \(S \cong 2\pi R\) is the surface area of the cylinder per unit length, and \(u = \Omega_1 R\) is its peripheral velocity\footnote{For two cylinders with parallel noncoincident axes, see N. E. Kochin, I. A. Kibel' and N. V. Roze, \textit{Theoretical Hydromechanics}, Part 2, p. 534, Moscow 1963, or A. Sommerfeld, \textit{Mechanics of Deformable Bodies}, \S~36, New York 1950.}.
 
-The following general remark may be made concerning the solutions of the equations of motion of a viscous fluid which we have obtained in §\hyperref[sec:17]{\S~17} and 18. In all these cases the nonlinear term (v·grad)v in the equations which determine the velocity distribution is identically zero, so that we are actually solving linear equations, a fact which very much simplifies the problem. For this reason all the solutions also satisfy the equations of motion for an incompressible ideal fluid, say in the form \eqref{eq:10.2} and \eqref{eq:10.3}. This is why formulae \eqref{eq:17.1} and \eqref{eq:18.3} do not contain the viscosity coefficient at all. This coefficient appears only in formulae, such as \eqref{eq:17.9}, which relate the velocity to the pressure gradient in the fluid, since the presence of a pressure gradient is due to the viscosity; an ideal fluid could flow in a pipe even if there were no pressure gradient.
+The following general remark may be made concerning the solutions of the equations of motion of a viscous fluid which we have obtained in \hyperref[sec:17]{\S~17} and this section. The convective derivative vanishes in the axial flows. In circular Couette flow it supplies the radial acceleration \(-v_\phi^2/r\) in the pressure balance, while its azimuthal component vanishes. In all cases the equation determining the velocity profile is linear. The velocity profiles also satisfy the incompressible Euler vorticity equation \eqref{eq:10.3}. For the axial flows the ideal-fluid pressure has no axial gradient. This is why formulae \eqref{eq:17.1} and \eqref{eq:18.3} do not contain the viscosity coefficient at all. This coefficient appears only in formulae, such as \eqref{eq:17.9}, which relate the velocity to the pressure gradient in the fluid, since the presence of a pressure gradient is due to the viscosity; an ideal fluid could flow in a pipe even if there were no pressure gradient.

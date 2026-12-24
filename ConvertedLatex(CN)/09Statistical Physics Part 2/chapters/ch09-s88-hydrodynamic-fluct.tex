@@ -7,19 +7,15 @@
 
 根据这个独立性,可以立刻将热力学量在空间给定点的涨落均方值的著名公式(见第五卷§112),改写成关联函数公式的形式.例如,根据体积V中温度涨落公式
 \begin{equation*}\archiveformula{\left\langle (\delta T)^{2} \right\rangle = \frac{T^{2}}{\rho c_{v} V}}\end{equation*}
-
 \((\rho \text{ \text{是密度}}; c_{v} \text{ \text{是介质单位质量的热容量}})\) ，首先写出
 \begin{equation*}\archiveformula{\left\langle \delta T (\boldsymbol{r}_{a}) \delta T (\boldsymbol{r}_{b}) \right\rangle = \frac{T^{2}}{\rho c_{v} V_{a}} \delta_{a b},}\end{equation*}
-
 此处涨落分属两个小体积 \(V_{a}\) 和 \(V_{b}\) ，然后当体积趋于零时，我们得到\footnote{此式以及气体情况下同时关联的以下公式，对于波长仅大于分子间距离，但不一定大于自由程的涨落是正确的。但是，后一个条件，在流体动力学近似中对于不同时关联函数是不可缺少的（因为在气体中微扰传播的微观机制恰好由粒子的自由程所决定）。}
 \begin{equation*}\archiveformula{\left\langle \delta T (\boldsymbol{r}_{1}) \delta T (\boldsymbol{r}_{2}) \right\rangle = \frac{T^{2}}{\rho c_{v}} \delta(\boldsymbol{r}_{1} - \boldsymbol{r}_{2})}\tag{88.1}\label{eq:88.1}\end{equation*}
-
 另外的热力学量的涨落,用类似的方法可以写出公式:
 \begin{equation*}\archiveformula{\left\langle \delta \rho \left(\boldsymbol{r}_{1}\right) \delta \rho \left(\boldsymbol{r}_{2}\right) \right\rangle = \rho T \left(\frac{\partial \rho}{\partial P}\right)_{T} \delta \left(\boldsymbol{r}_{1} - \boldsymbol{r}_{2}\right),}\tag{88.2}\label{eq:88.2}\end{equation*}
 % Source PDF p. 360
 \begin{equation*}\archiveformula{\begin{array}{r l} \left\langle \delta P (\boldsymbol{r}_{1}) \delta P (\boldsymbol{r}_{2}) \right\rangle & = \rho T \left(\frac{\partial P}{\partial \rho}\right)_{S} \delta(\boldsymbol{r}_{1} - \boldsymbol{r}_{2}) = \\ & = \rho T u^{2} \delta(\boldsymbol{r}_{1} - \boldsymbol{r}_{2}), \end{array}}\tag{88.3}\label{eq:88.3}\end{equation*}
 \begin{equation*}\archiveformula{\left\langle \delta s \left(\boldsymbol{r}_{1}\right) \delta s \left(\boldsymbol{r}_{2}\right) \right\rangle = \frac{c_{p}}{\rho} \delta \left(\boldsymbol{r}_{1} - \boldsymbol{r}_{2}\right).}\tag{88.4}\label{eq:88.4}\end{equation*}
-
 (P 是压强; s 是介质单位质量的熵); 此时, 一对量 \(\rho, T\) 的涨落是相互独立的 (P, s 也是如此). 还可以写出液体宏观速度 v (平衡时等于零) 的涨落公式:
 \begin{equation*}\archiveformula{\left\langle \delta v_{i} (\boldsymbol{r}_{1}) \delta v_{k} (\boldsymbol{r}_{2}) \right\rangle = \frac{T}{\rho} \delta_{i k} \delta(\boldsymbol{r}_{1} - \boldsymbol{r}_{2}).}\tag{88.5}\label{eq:88.5}\end{equation*}
 
@@ -31,13 +27,11 @@
 \begin{equation*}\archiveformula{\frac{\partial \rho}{\partial t} + \nabla \cdot (\rho \boldsymbol{v}) = 0,}\tag{88.6}\label{eq:88.6}\end{equation*}
 \begin{equation*}\archiveformula{\rho \frac{\partial v_{i}}{\partial t} + \rho v_{k} \frac{\partial v_{i}}{\partial x_{k}} = - \frac{\partial P}{\partial x_{i}} + \frac{\partial \sigma_{i k}^{\prime}}{\partial x_{k}},}\tag{88.7}\label{eq:88.7}\end{equation*}
 \begin{equation*}\archiveformula{\rho T \left(\frac{\partial s}{\partial t} + \boldsymbol{v} \nabla s\right) = \frac{1}{2} \sigma_{i k}^{\prime} \left(\frac{\partial v_{i}}{\partial x_{k}} + \frac{\partial v_{k}}{\partial x_{i}}\right) - \nabla \cdot \boldsymbol{q}.}\tag{88.8}\label{eq:88.8}\end{equation*}
-
 对于应力张量 \(\sigma^{\prime}_{ik}\) 和热流矢量 q 的形式, 没有特定的要求, 这些方程不过表示质量守恒、动量守恒和能量守恒而已. 因此, 此形式的方程对任何运动, 其中包括液体状态的涨落变化, 都是正确的. 此时 \(\rho, P, v\) 应理解为基本运动的量值 \(\rho_{0}, P_{0}, v_{0}, \cdots\) 与其涨落振荡 \(\delta\rho, \delta P, \delta v, \cdots\) 之和 (当然, 对后者的方程总可以线性化).
 
 相应地将应力张量和热流通常的表达式与速度梯度及温度梯度联系起来. 在液体的涨落中, 也会发生与上述梯度无关的局域自发应力和热流; 用 \(s_{ik}\) 和 \(\pmb{g}\) 表示它们并称之为“随机”量. 这样一来, 我们写出
 \begin{equation*}\archiveformula{\sigma_{i k}^{\prime} = \eta \left(\frac{\partial v_{i}}{\partial x_{k}} + \frac{\partial v_{k}}{\partial x_{i}} - \frac{2}{3} \delta_{i k} \nabla \cdot \boldsymbol{v}\right) + \zeta \delta_{i k} \nabla \cdot \boldsymbol{v} + s_{i k},}\tag{88.9}\label{eq:88.9}\end{equation*}
 \begin{equation*}\archiveformula{\boldsymbol{q} = - \kappa \nabla T + \boldsymbol{g}}\tag{88.10}\label{eq:88.10}\end{equation*}
-
 \((\eta,\zeta\) 是粘滞系数; \(\kappa\) 是导热系数).
 
 现在的问题是在定义 \(s_{ik}\) 和 \(\pmb{g}\) 的关联函数时确定它们的性质. 为简单计, 一切讨论都是对流体动力学非量子涨落的自然情况进行的; 这意味着, 假设涨落振荡频率满足条件 \(\hbar \omega << T\). 此时粘滞系数和导热系数将不认为是色散的, 亦即不依赖于振荡频率.
@@ -47,22 +41,17 @@
 
 我们要把公式（88.9—88.10）作为准定态涨落普遍理论[见第五卷(122.20)]的方程
 \begin{equation*}\archiveformula{\dot{x}_{a} = - \sum_{b} \gamma_{a b} X_{b} + y_{a}}\tag{88.11}\label{eq:88.11}\end{equation*}
-
 来研究,此时选取每一区域 \(\Delta V\) 中的张量 \(\sigma'_{ik}\) 和矢量 q 的分量值,作为 \(\dot{x}_{a}\);于是 \(s_{ik}\) 和 g 便是量 \(y_{a}\):
 \begin{equation*}\archiveformula{\begin{array}{l}\dot{x}_{a} \rightarrow \sigma_{i k}^{\prime}, \quad q_{i},\\y_{a} \rightarrow s_{i k}, \quad g_{i}.\end{array}}\tag{88.12}\label{eq:88.12}\end{equation*}
-
 热力学共轭量 \(X_{a}\) 的意义可用引入液体总熵 \(S\) 变化速度公式的方法来解释. 借助于方程(88.8—88.10), 用普通方法(对比第六卷 §49)我们得到
 \begin{equation*}\archiveformula{\dot{S} = \int \left\{\frac{\sigma_{i k}^{\prime}}{2 T} \left(\frac{\partial v_{i}}{\partial x_{k}} + \frac{\partial v_{k}}{\partial x_{i}}\right) - \frac{\boldsymbol{q} \cdot \nabla T}{T^{2}} \right\} d V.}\tag{88.13}\label{eq:88.13}\end{equation*}
-
 按小区 \(\Delta V\) 求和来代替此积分, 然后将其与公式
 \begin{equation*}\archiveformula{\dot{S} = - \sum_{a} \dot{x}_{a} X_{a}}\end{equation*}
-
 比较,我们得到
 \begin{equation*}\archiveformula{X_{a} \rightarrow - \frac{1}{2 T} \left(\frac{\partial v_{i}}{\partial x_{k}} + \frac{\partial v_{k}}{\partial x_{i}}\right) \Delta V, \quad \frac{1}{T^{2}} \frac{\partial T}{\partial x_{i}} \Delta V.}\tag{88.14}\label{eq:88.14}\end{equation*}
 
 现在容易求出系数 \(\gamma_{ab}\) ，根据公式
 \begin{equation*}\archiveformula{\left\langle \gamma_{a} (t_{1}) \gamma_{b} (t_{2}) \right\rangle = (\gamma_{a b} + \gamma_{b a}) \delta(t_{1} - t_{2})}\tag{88.15}\label{eq:88.15}\end{equation*}
-
 [见第五卷(122.21a)]，这些系数便可直接确定待求的关联.
 
 我们首先注意到，在公式(88.9—88.10)中没有 \(\sigma'_{ik}\) 与温度梯度相联系的项，也没有 \(q\) 与速度梯度相联系的项。这就意味着相应的系数 \(\gamma_{ab} = 0\) ，因而根据\eqref{eq:88.15}有

@@ -1,63 +1,56 @@
 \setcounter{section}{51}\section{Radiation from atoms: the hydrogen atom}\label{sec:52}
 
 % Source PDF p. 206
-The hydrogen atom is the only one for which the transition matrix elements can be completely calculated in an analytical form (W. Gordon, 1929).
+The transition matrix elements for the hydrogen atom can be calculated analytically (W. Gordon, 1929).
 
-The parity of a state of the hydrogen atom is \((-1)^{l}\), i.e. is uniquely determined by the orbital angular momentum of the electron (the number l, which defines the parity of the state, retains its significance for the exact relativistic wave functions, i.e. when the spin-orbit interaction is taken into account). The parity selection rule therefore strictly forbids electric dipole transitions without change of l; only transitions with \(l \rightarrow l \pm 1\) are possible. There is, however, no restriction on the change in the principal quantum number n.
+The parity of a state of the hydrogen atom is \((-1)^{l}\), i.e. is uniquely determined by the orbital angular momentum of the electron (the number l, which defines the parity of the state, retains its significance for the exact relativistic wave functions, i.e. when the spin-orbit interaction is taken into account). The parity rule requires opposite parities, and the rank-one angular-momentum rule for the one-electron states restricts the allowed orbital change to \(l\to l\pm1\). There is, however, no restriction on the change in the principal quantum number n.
 
-The dipole moment of the hydrogen atom is equivalent to the position vector of the electron: d = er. Since the electron wave function in the hydrogen atom is the product of an angular part and the radial function \(R_{nl}\), the reduced matrix elements of the position vector can also be written as the product
+The dipole moment of the hydrogen atom is \(\mathbf d=e\mathbf r\), with \(e\) the signed electron charge. Since the electron wave function in the hydrogen atom is the product of an angular part and the radial function \(R_{nl}\), the reduced matrix elements of the position vector can also be written as the product
 \begin{equation*}\archiveformula{\langle n^{\prime}, l - 1 \| r \| n l \rangle = \langle l - 1 \| \nu \| l \rangle \int_{0}^{\infty} R_{n^{\prime}, l - 1} r R_{n l} r^{2} d r,}\end{equation*}
-where \(\langle l-1\|\nu\|l\rangle\) are the reduced matrix elements of the unit vector v in the direction of r. These are
+where \(\langle l-1\|\nu\|l\rangle\) are the reduced matrix elements of the unit vector \(\boldsymbol\nu=\mathbf r/r\). These are
 \begin{equation*}\archiveformula{\langle l - 1 \| \nu \| l \rangle = \langle l \| \nu \| l - 1 \rangle^{*} = i \sqrt{l};}\end{equation*}
 see QM, (29.14). Thus
 \begin{equation*}\archiveformula{\langle n^{\prime}, l - 1 \| r \| n l \rangle = - \langle n l \| r \| n^{\prime}, l - 1 \rangle = i \sqrt{l} \int_{0}^{\infty} R_{n^{\prime}, l - 1} R_{n l} r^{3} d r.}\tag{52.1}\label{eq:52.1}\end{equation*}
 
 The non-relativistic radial functions of the discrete spectrum of the hydrogen atom are given in QM, (36.13):\footnote{In the present section, atomic units are used. In ordinary units, the expressions given below for the matrix elements of the coordinate are multiplied by \(\hbar^{2}/me^{2}\) (or by \(\hbar^{2}/mZe^{2}\) for a hydrogen-like ion with atomic number Z).}
 \begin{equation*}\archiveformula{R_{n l} = \frac{2}{n^{l + 2} (2 l + 1) !} \sqrt{\frac{(n + l) !}{(n - l - 1) !}} (2 r)^{l} e^{- r / n} F (- n + l + 1, 2 l + 2, 2 r / n).}\tag{52.2}\label{eq:52.2}\end{equation*}
-
 % Source PDF p. 207
-The integral in \eqref{eq:52.1}, containing the product of two confluent hypergeometric functions, is calculated by means of the formulae in QM, §f.† The result is
-\begin{equation*}\archiveformula{\begin{array}{l} \langle n^{\prime}, l - 1 \| r \| n l \rangle = i \sqrt{l} \frac{(- 1)^{n^{\prime} - 1}}{4 (2 l - 1) !} \sqrt{\frac{(n + l) ! (n^{\prime} + l - 1) !}{(n - l - 1) ! (n^{\prime} - l) !}} \frac{(4 n n^{\prime})^{l + 1} (n - n^{\prime})^{n + n^{\prime} - 2 l - 2}}{(n + n^{\prime})^{n + n^{\prime}}} \times \\ \qquad \times \left\{F (- n + l + 1, - n^{\prime} + l, 2 l, - 4 n n^{\prime} / (n - n^{\prime})^{2}) - \right. \\ \qquad \left. - \left(\frac{n - n^{\prime}}{n + n^{\prime}}\right)^{2} F (- n + l - 1, - n^{\prime} + l, 2 l, - 4 n n^{\prime} / (n - n^{\prime})^{2}) \right\}, \end{array}}\tag{52.3}\label{eq:52.3}\end{equation*}
+The integral in \eqref{eq:52.1}, containing the product of two confluent hypergeometric functions, is calculated by means of the formulae in QM, Appendix f.\footnote{In the notation of QM, Appendix f, the required integral is \(J_{2l+2}^{12}(-n+l+1,-n^\prime+l)\). Equations (f.12)–(f.16) evaluate it.} For \(n\ne n^\prime\) the result is
+\begin{equation*}\archiveformula{\begin{array}{l} \langle n^{\prime}, l - 1 \| r \| n l \rangle = i \sqrt{l} \frac{(-1)^{n^\prime-l}}{4 (2 l - 1) !} \sqrt{\frac{(n + l) ! (n^{\prime} + l - 1) !}{(n - l - 1) ! (n^{\prime} - l) !}} \frac{(4 n n^{\prime})^{l + 1} (n - n^{\prime})^{n + n^{\prime} - 2 l - 2}}{(n + n^{\prime})^{n + n^{\prime}}} \times \\ \qquad \times \left\{F (- n + l + 1, - n^{\prime} + l, 2 l, - 4 n n^{\prime} / (n - n^{\prime})^{2}) - \right. \\ \qquad \left. - \left(\frac{n - n^{\prime}}{n + n^{\prime}}\right)^{2} F (- n + l - 1, - n^{\prime} + l, 2 l, - 4 n n^{\prime} / (n - n^{\prime})^{2}) \right\}, \end{array}}\tag{52.3}\label{eq:52.3}\end{equation*}
 where the \(F(\alpha, \beta, \gamma, z)\) are hypergeometric functions. Since the parameters \(\alpha\) and \(\beta\) in this case are negative integers or zero, these functions reduce to polynomials.\footnote{Numerical tabulations of the matrix elements and transition probabilities for hydrogen are given by H. A. Bethe and E. E. Salpeter, Handbuch der Physik 35, 88–436, Springer, Berlin, 1957.}
 
 For reference, the following are the expressions obtained from \eqref{eq:52.3} in some particular cases (the values of l being indicated by the spectroscopic symbols \(s, p, d, \ldots\) ):
-\begin{equation*}\archiveformula{\left. \begin{array}{l} | \langle 1 s \| r \| n p \rangle |^{2} = \frac{2^{8} n^{7} (n - 1)^{2 n - 5}}{(n + 1)^{2 n + 5}}, \\ | \langle 2 s \| r \| n p \rangle |^{2} = \frac{2^{17} n^{7} (n^{2} - 1) (n - 2)^{2 n - 6}}{(n + 2)^{2 n + 6}}, \\ | \langle 2 p \| r \| n d \rangle |^{2} = \frac{2^{19} n^{9} (n^{2} - 1) (n - 2)^{2 n - 7}}{3 (n + 2)^{2 n + 7}}, \\ | \langle 2 p \| r \| n s \rangle |^{2} = \frac{2^{15} n^{9} (n - 2)^{2 n - 6}}{3 (n + 2)^{2 n + 6}}. \end{array} \right\}}\tag{52.4}\label{eq:52.4}\end{equation*}
+\begin{equation*}\archiveformula{\left. \begin{array}{l} | \langle 1 s \| r \| n p \rangle |^{2} = \frac{2^{8} n^{7} (n - 1)^{2 n - 5}}{(n + 1)^{2 n + 5}}, \\ | \langle 2 s \| r \| n p \rangle |^{2} = \frac{2^{17} n^{7} (n^{2} - 1) (n - 2)^{2 n - 6}}{(n + 2)^{2 n + 6}}, \\ | \langle 2 p \| r \| n d \rangle |^{2} = \frac{2^{20} n^{9} (n^{2} - 1) (n - 2)^{2 n - 7}}{3 (n + 2)^{2 n + 7}}, \\ | \langle 2 p \| r \| n s \rangle |^{2} = \frac{2^{15} n^{9} (n - 2)^{2 n - 6}}{3 (n + 2)^{2 n + 6}}. \end{array} \right\}}\tag{52.4}\label{eq:52.4}\end{equation*}
 
-Formula \eqref{eq:52.3} is not applicable to transitions with no change in the principal quantum number n (transitions between the fine structure components of a level). In this case \((n = n')\), the integration is carried out by expressing the radial functions in terms of generalized Laguerre polynomials:
+Formula \eqref{eq:52.3} is not applicable to transitions with no change in the principal quantum number \(n\), as for transitions between fine-structure components. In this case \((n = n')\), the integration is carried out by expressing the radial functions in terms of generalized Laguerre polynomials:
 \begin{equation*}\archiveformula{R_{n l} = - \frac{2}{n^{2}} \sqrt{\frac{(n - l - 1) !}{[ (n + l) ! ]^{3}}} e^{- r / n} \left(\frac{2 r}{n}\right)^{l} L_{n + l}^{2 l + 1} \left(\frac{2 r}{n}\right).}\tag{52.5}\label{eq:52.5}\end{equation*}
-
 In the integral
 \begin{equation*}\archiveformula{\int_{0}^{\infty} R_{n, l - 1} R_{n l} r^{3} d r \propto \int_{0}^{\infty} e^{- \rho} \rho^{2 l + 2} L_{n + l}^{2 l + 1} (\rho) L_{n + l - 1}^{2 l - 1} (\rho) d \rho ,}\end{equation*}
 we replace one of the polynomials by its expression in terms of a generating function (see QM, §d):
 \begin{equation*}\archiveformula{L_{n + l}^{2 l + 1} (\rho) = - \frac{(n + l) !}{(n - l - 1) !} e^{\rho} \rho^{- 2 l - 1} \left(\frac{d}{d \rho}\right)^{n - l - 1} \left(e^{- \rho} \rho^{n + l}\right).}\end{equation*}
-
-\archivenote{\(\dagger\) In the notation used there, we have to calculate the integral \(J_{2l+2}^{12}(-n+l+1,-n'+l)\). This is done by means of formulae (f.12)-(f.16).}
-
+% The integral reference is at its marker above.
 % Source PDF p. 208
 After \(n - l - 1\) integrations by parts, we obtain an integral of the form
 \begin{equation*}\archiveformula{\int_{0}^{\infty} e^{- \rho} \rho^{n + l} \left(\frac{d}{d \rho}\right)^{n - l - 1} (\rho L_{n + l - 1}^{2 l - 1} (\rho)) d \rho ,}\end{equation*}
 in which we replace the Laguerre polynomial by its explicit form:
 \begin{equation*}\archiveformula{L_{n}^{m} (\rho) = (- 1)^{m} n! \sum_{k = 0}^{n - m} \binom {n} {m + k} \frac{(- \rho)^{k}}{k !}.}\end{equation*}
-
 After the differentiation in the sum, only three terms remain, and the integration is then elementary. The result is simply
-\begin{equation*}\archiveformula{\langle n, l - 1 \| r \| n l \rangle = i \sqrt{l} \cdot \frac{3}{2} n \sqrt{(n^{2} - l^{2})}.}\tag{52.6}\label{eq:52.6}\end{equation*}
+\begin{equation*}\archiveformula{\langle n, l - 1 \| r \| n l \rangle=-\frac32 i n\sqrt{l} \sqrt{(n^{2} - l^{2})}.}\tag{52.6}\label{eq:52.6}\end{equation*}
 
 The integral
 \begin{equation*}\archiveformula{\int_{0}^{\infty} R_{n^{\prime}, l - 1} R_{n l} r^{3} d r = \int_{0}^{\infty} \chi_{n^{\prime}, l - 1} (r \chi_{n l}) d r,}\end{equation*}
-where \(\chi_{nl}=rR_{nl}\), is the coefficient in the expansion of the function \(r\chi_{nl}\) in terms of the orthogonal functions \(\chi_{n',l-1}(n'=1,2,\ldots)\). The sum of the squared moduli of these coefficients is equal to the integral of the square of the expanded function.\footnote{The summation is over states of both the discrete spectrum and the continuous spectrum.} Hence
+where \(\chi_{nl}=rR_{nl}\), is the coefficient in the expansion of the function \(r\chi_{nl}\) in terms of the orthogonal functions \(\chi_{n^\prime,l-1}\). The sum of the squared moduli of these coefficients is equal to the integral of the square of the expanded function.\footnote{The summation is over states of both the discrete spectrum and the continuous spectrum.} Hence
 \begin{equation*}\archiveformula{\sum_{n^{\prime}} | \langle n^{\prime}, l - 1 \| r \| n l \rangle |^{2} = l \int_{0}^{\infty} r^{2} \chi_{n l}^{2} d r.}\tag{52.7}\label{eq:52.7}\end{equation*}
-
 Using the known expression for the mean square of r in the state nl (see QM, (36.16)), we obtain the sum rule
 \begin{equation*}\archiveformula{\sum_{n^{\prime}} | \langle n^{\prime}, l - 1 \| r \| n l \rangle |^{2} = \frac{1}{2} l n^{2} [ 5 n^{2} + 1 - 3 l (l + 1) ].}\tag{52.8}\label{eq:52.8}\end{equation*}
 
 For given \(n, l\) and large \(n'\), the matrix element of the transition \(nl \to n'l'\) decreases according to
-\begin{equation*}\archiveformula{\left| \langle n^{\prime} l^{\prime} \| r \| n l \rangle \right|^{2} \propto 3 / n^{\prime 3},}\tag{52.9}\label{eq:52.9}\end{equation*}
-as can be seen both from the particular expressions \eqref{eq:52.4} and from the general formula \eqref{eq:52.3}. This result is to be expected: the Coulomb levels of energy \(E' = -1/2{n'}^2\) have an almost continuous distribution when \(n'\) is large, and the probability of a transition to a level in the interval \(dE'\) is proportional to the density of these levels, which in turn is proportional to \({n'}^{-3}\).
+\begin{equation*}\archiveformula{\left| \langle n^{\prime} l^{\prime} \| r \| n l \rangle \right|^{2} \propto (n^\prime)^{-3},}\tag{52.9}\label{eq:52.9}\end{equation*}
+as can be seen both from the particular expressions \eqref{eq:52.4} and from the general formula \eqref{eq:52.3}. For fixed \(l^\prime\), the energies \(E_{n^\prime}=-1/(2n^{\prime2})\) approach the continuum with spacing \(E_{n^\prime+1}-E_{n^\prime}\sim(n^\prime)^{-3}\). An individual line carries the transition strength per unit energy multiplied by this spacing, which gives \eqref{eq:52.9} when the strength per unit energy has a finite threshold limit.
 
 % Source PDF p. 209
 The Stark effect in hydrogen has the peculiarity that the splitting is proportional to the first power of the electric field (QM, §77). Here the field is assumed to be both weak enough for perturbation theory to be applicable and such that the level splitting is large compared with the fine structure of the levels. Under these conditions, the magnitude of the angular momentum is not conserved, and the levels have to be classified by the parabolic quantum numbers \(n_{1}\), \(n_{2}\), m. The last of these, the magnetic quantum number m, again determines the component of the orbital angular momentum along the z-axis (the direction of the field), which is conserved under the conditions stated (neglecting the spin–orbit interaction). It is therefore governed by the ordinary selection rule
 \begin{equation*}\archiveformula{m^{\prime} - m = 0, \pm 1.}\tag{52.10}\label{eq:52.10}\end{equation*}
+There is no further dipole selection rule on \(n_{1}\) and \(n_{2}\).
 
-There is no restriction on the changes in \(n_{1}\) and \(n_{2}\).
-
-The matrix elements of the dipole moment in parabolic coordinates can also be calculated analytically. The resulting formulae, however, are very lengthy, and will not be given here. †
+The matrix elements of the dipole moment in parabolic coordinates can also be calculated analytically. The resulting formulae, however, are very lengthy, and will not be given here.\footnote{The formulas and numerical tables are given by Bethe and Salpeter, cited above.}

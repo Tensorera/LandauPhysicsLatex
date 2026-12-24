@@ -14,49 +14,46 @@ Dirac's equation in the standard representation yields the following equations f
 where \(U(r) = e\Phi(r)\) is the potential energy of the electron in the field. The result of substituting the expressions \eqref{eq:35.1} is calculated by evaluating the right-hand sides of these equations.
 
 Expressing the spherical harmonic spinor \(\Omega_{jl'm}\) in terms of \(\Omega_{jlm}\) by
-\begin{equation*}\archiveformula{\Omega_{j l^{\prime} m} = i^{i - l^{\prime}} \left(\boldsymbol{\sigma} \cdot \frac{\mathbf{r}}{r}\right) \Omega_{j l m}}\end{equation*}
-
+\begin{equation*}\archiveformula{\Omega_{j l^{\prime} m} = i^{l-l^\prime} \left(\boldsymbol{\sigma} \cdot \frac{\mathbf{r}}{r}\right) \Omega_{j l m}}\end{equation*}
 (see \eqref{eq:24.8}), we can write
 \begin{equation*}\archiveformula{(\boldsymbol{\sigma} \cdot \hat{\mathbf{p}}) \chi = - i (\boldsymbol{\sigma} \cdot \hat{\mathbf{p}}) (\boldsymbol{\sigma} \cdot \mathbf{r}) \frac{g}{r} \Omega_{j l m}.}\end{equation*}
-
 Now transforming the product \((\sigma \cdot \hat{\mathbf{p}})(\sigma \cdot \mathbf{r})\) by means of the formula \eqref{eq:33.5}, and expanding the vector operators, we have
 \begin{equation*}\archiveformula{\begin{array}{l} (\boldsymbol{\sigma} \cdot \hat{\mathbf{p}}) \chi = - i \{\hat{\mathbf{p}} \cdot \mathbf{r} + i \boldsymbol{\sigma} \cdot \hat{\mathbf{p}} \times \mathbf{r} \} \frac{g}{r} \Omega_{j l m} \\ = \{- \operatorname{div} \mathbf{r} - (\mathbf{r} \cdot \nabla) - \boldsymbol{\sigma} \cdot \mathbf{r} \times \hat{\mathbf{p}} \} \frac{g}{r} \Omega_{j l m} \\ = - \left\{g^{\prime} + \frac{2}{r} g + \frac{g}{r} \boldsymbol{\sigma} \cdot \hat{\mathbf{l}} \right\} \Omega_{j l m}, \end{array}}\end{equation*}
-where \(\hat{I}=r\times\hat{p}\) is the orbital angular momentum operator; the prime denotes differentiation with respect to r. The eigenvalues of the product \(\sigma\cdot\hat{I}=2\hat{I}\cdot\hat{s}\) are
+where \(\hat{\mathbf l}=\mathbf r\times\hat{\mathbf p}\) is the orbital angular momentum operator; the prime denotes differentiation with respect to r. The eigenvalues of the product \(\boldsymbol\sigma\cdot\hat{\mathbf l}=2\hat{\mathbf l}\cdot\hat{\mathbf s}\) are
 \begin{equation*}\archiveformula{\begin{array}{r l} 2 \mathbf{l} \cdot \mathbf{s} & = \mathbf{j}^{2} - \mathbf{l}^{2} - \mathbf{s}^{2} \\ & = j (j + 1) - l (l + 1) - \frac{3}{4} \\ & = \left\{ \begin{array}{l l} j - \frac{1}{2} & \text{ if } l = j - \frac{1}{2}, \\ - j - \frac{3}{2} & \text{ if } l = j + \frac{1}{2}. \end{array} \right. \end{array}}\end{equation*}
-
 In order to be able to use the same formulae for both cases \((l = j \pm \frac{1}{2})\), it is
 % Source PDF p. 144
 convenient to write
 \begin{equation*}\archiveformula{\left. \begin{array}{l l} \kappa = - (j + \frac{1}{2}) = - (l + 1) & \text{ for } j = l + \frac{1}{2}, \\ = + (j + \frac{1}{2}) = l & \text{ for } j = l - \frac{1}{2}. \end{array} \right\}}\tag{35.3}\label{eq:35.3}\end{equation*}
-
 The number \(\kappa\) takes all integral values except zero, the positive numbers corresponding to the case \(j = l - \frac{1}{2}\), and the negative numbers to the case \(j = l + \frac{1}{2}\). Then \(\mathbf{l} \cdot \boldsymbol{\sigma} = -(1 + \kappa)\), and
 \begin{equation*}\archiveformula{(\boldsymbol{\sigma} \cdot \hat{\mathbf{p}}) \chi = - \left(g^{\prime} + \frac{1 - \kappa}{r} g\right) \Omega_{j l m}.}\end{equation*}
 
 When this expression is substituted in the first equation \eqref{eq:35.2}, the spherical harmonic spinor \(\Omega_{jlm}\) cancels from the two sides. Proceeding similarly with the second equation, we finally obtain the following equations for the radial functions:
 \begin{equation*}\archiveformula{\left. \begin{array}{l} f^{\prime} + \frac{1 + \kappa}{r} f - (\varepsilon + m - U) g = 0, \\ g^{\prime} + \frac{1 - \kappa}{r} g + (\varepsilon - m - U) f = 0, \end{array} \right\}}\tag{35.4}\label{eq:35.4}\end{equation*}
 or
-\begin{equation*}\archiveformula{\left. \begin{array}{l} (f r)^{\prime} + \frac{\kappa}{r} (f r) - (\varepsilon + m - U) g r \doteq 0, \\ (g r)^{\prime} - \frac{\kappa}{r} (g r) + (\varepsilon - m - U) f r = 0. \end{array} \right\}}\tag{35.5}\label{eq:35.5}\end{equation*}
+\begin{equation*}\archiveformula{\left. \begin{array}{l} (f r)^{\prime} + \frac{\kappa}{r} (f r) - (\varepsilon + m - U) g r = 0, \\ (g r)^{\prime} - \frac{\kappa}{r} (g r) + (\varepsilon - m - U) f r = 0. \end{array} \right\}}\tag{35.5}\label{eq:35.5}\end{equation*}
 
-Let us examine the behaviour of \(f\) and \(g\) at small distances, assuming that the field \(U(r)\) increases more rapidly than \(1 / r\) as \(r \to 0\). Then, for small \(r\), equations \eqref{eq:35.4} become
-\begin{equation*}\archiveformula{f^{\prime} + U g = 0, \quad g^{\prime} - U f = 0.}\end{equation*}
-
+Consider the short-distance limit \(r|U(r)|\to\infty\). For the leading rapid oscillations, let \(F=rf\) and \(G=rg\) and keep the dominant terms of \eqref{eq:35.5}. These give
+\begin{equation*}\archiveformula{F^\prime+UG=0,\qquad G^\prime-UF=0.}\end{equation*}
 These have real solutions, of the form
-\begin{equation*}\archiveformula{\left. \begin{array}{l} f = \text{ constant } \times \sin \Big(\int U   d r + \delta \Big), \\ g = \text{ constant } \times \cos \Big(\int U   d r + \delta \Big), \end{array} \right\}}\tag{35.6}\label{eq:35.6}\end{equation*}
-where \(\delta\) is an arbitrary constant. These functions oscillate as \(r\to0\), but tend to no limit. It is easy to see that this situation corresponds, in the non-relativistic theory, to the “fall” of a particle to the centre.
+\begin{equation*}\archiveformula{F=C\sin\vartheta,\qquad G=-C\cos\vartheta,\qquad \vartheta=\int U\,\mathrm dr+\delta.}\tag{35.6}\label{eq:35.6}\end{equation*}
+Here \(C\) and \(\delta\) are constants. The reduced functions oscillate as \(r\to0\). The leading oscillatory solutions are square integrable with the radial measure \(\mathrm dr\), so that this condition leaves the phase undetermined.
 
-First of all, we note that the smallness of \(r\) here places no restrictions on the choice of solution, since there is no condition at r=0 for the oscillatory function, and so the choice of \(\delta\) remains arbitrary (the correct behaviour of the wave function for large r can be ensured by an appropriate choice of \(\delta\), for any value of \(\varepsilon\) ). This indeterminacy can be eliminated by regarding the potential with a singularity (at r=0) as the limit, when \(r_{0}\rightarrow0\), of a potential cut off at some \(r_{0}\), i.e. equal to \(U(r)\) for \(r>r_{0}\) and \(U(r_{0})\) for \(r<r_{0}\). With \(r_{0}\) finite, we of course obtain a definite set of energy levels, but the energy of the ground state tends to \(-\infty\) as \(r_{0}\rightarrow0\).
+To fix the boundary condition one may specify a regularization of the
+% Source PDF p. 145
+potential near the origin. For instance, retain \(U(r)\) for \(r>r_0\) and set it equal to \(U(r_0)\) for \(r<r_0\). At finite \(r_0\), matching to the regular inner solution fixes the phase for the outer solution.
 
 % Source PDF p. 145
-In the non-relativistic theory, this signifies a “fall” to the centre, since a particle at a deep level is localized in a small region near r=0. In the relativistic theory, such a situation is impossible, since it would imply that the system was unstable with respect to the spontaneous generation of electron–positron pairs. For, whereas an energy exceeding 2m is needed to create such a pair in a vacuum, a smaller energy is sufficient in a field. In the presence of an electron bound state with energy \(\varepsilon<m\), a pair can be formed by expending an energy \(\varepsilon+m<2m\), the result being a free positron and an electron in a bound state. If, on the other hand, the bound state energy is \(\varepsilon<-m\), such a field can create positrons (with energy \(-\varepsilon>m\) ) spontaneously, without taking energy from an external source. In the field under consideration, as \(r_{0}\rightarrow0\), there is an infinity of such “anomalous” levels with \(\varepsilon<-m\). Thus fields whose potential \(\Phi(r)\) increases more rapidly than 1/r as \(r\rightarrow0\) cannot be dealt with by means of Dirac’s theory. This applies to potentials of either sign. Although a “fall” can occur, of course, only with attraction, the sign of \(U=e\Phi\) depends also on that of the charge, so that electron levels behave anomalously in one case and positron levels in the other; in the latter case, the field generates free electrons.
+In non-relativistic quantum mechanics, an attraction stronger than \(1/r^2\) makes the energy unbounded below as the cutoff is removed. Localization on a length scale \(r\) has kinetic energy of order \(r^{-2}\). In the relativistic theory, a bound electron level at \(\varepsilon\) reduces the energy needed to create an electron in that level and a free positron to \(m+\varepsilon\). If an initially empty level reaches the negative continuum, pair creation can become energetically allowed. The one-particle spectrum and boundary conditions alone do not describe this process. Reversing the sign of the potential interchanges the roles of electrons and positrons.
 
-Let us next consider the behaviour of the wave functions at large distances. If the field \(U(r)\) decreases sufficiently rapidly as \(r \to \infty\), it may be entirely neglected in the equations when determining the asymptotic form of the wave functions at large distances. When \(\varepsilon > m\), i.e. in the continuous spectrum, we then return to the equation of free motion, so that the asymptotic form of the wave functions (spherical waves) differs from that for a free particle only by the presence of additional “phase shifts”, whose values are determined by the form of the field at short distances.\footnote{Cf. QM, §33. As in the non-relativistic theory, \(U(r)\) must decrease more rapidly than \(1/r\). The case \(U \sim 1/r\) will be discussed separately in \hyperref[sec:36]{\S~36}.} These shifts depend on the values of j and l; that is, on the number \(\kappa\) defined above (and also, of course, on the energy \(\varepsilon\) ). Denoting the phase shifts by \(\delta_{\kappa}\) and using the expression \eqref{eq:24.7} for a free spherical wave, we can therefore immediately write down the required asymptotic formula:
-\begin{equation*}\archiveformula{\psi \approx \frac{2}{r} \frac{1}{\sqrt{(2 \varepsilon)}} \left( \begin{array}{l} \sqrt{(\varepsilon + m) \Omega_{j l m}} \sin \left(p r - \frac{1}{2} l \pi + \delta_{\kappa}\right) \\ - \sqrt{(\varepsilon - m) \Omega_{j l^{\prime} m}} \sin \left(p r - \frac{1}{2} l^{\prime} \pi + \delta_{\kappa}\right) \end{array} \right),}\tag{35.7}\label{eq:35.7}\end{equation*}
+Let us next consider the behaviour of the wave functions at large distances. If the field \(U(r)\) decreases sufficiently rapidly as \(r \to \infty\), it may be entirely neglected in the equations when determining the asymptotic form of the wave functions at large distances. When \(\varepsilon > m\), i.e. in the continuous spectrum, we then return to the equation of free motion, so that the asymptotic form of the wave functions (spherical waves) differs from that for a free particle only by the presence of additional “phase shifts”, whose values are determined by the form of the field at the radial potential.\footnote{Cf. QM, §33. A sufficient short-range condition is \(U(r)=O(r^{-1-\eta})\) for some \(\eta>0\). The case \(U \sim 1/r\) will be discussed separately in \hyperref[sec:36]{\S~36}.} These shifts depend on the values of j and l; that is, on the number \(\kappa\) defined above (and also, of course, on the energy \(\varepsilon\) ). Denoting the phase shifts by \(\delta_{\kappa}\) and using the expression \eqref{eq:24.7} for a free spherical wave, we can therefore immediately write down the required asymptotic formula:
+\begin{equation*}\archiveformula{\psi\sim\frac{2}{r\sqrt{2\varepsilon}}\binom{\sqrt{\varepsilon+m}\,\Omega_{jlm}\sin(pr-l\pi/2+\delta_\kappa)}{-\sqrt{\varepsilon-m}\,\Omega_{jl^\prime m}\sin(pr-l^\prime\pi/2+\delta_\kappa)}.}\tag{35.7}\label{eq:35.7}\end{equation*}
 or, with the definition \eqref{eq:35.1},
-\begin{equation*}\archiveformula{\left. \begin{array}{l} f \\ g \end{array} \right\} = \frac{\sqrt{2}}{r} \sqrt{\frac{\varepsilon \pm m}{\varepsilon}} \sin (\text{ cos } (p r - \frac{1}{2} l \pi + \delta_{\kappa}),}\tag{35.8}\label{eq:35.8}\end{equation*}
+\begin{equation*}\archiveformula{\binom{f}{g}\sim\frac{\sqrt2}{r}\binom{\sqrt{(\varepsilon+m)/\varepsilon}\sin(pr-l\pi/2+\delta_\kappa)}{\sqrt{(\varepsilon-m)/\varepsilon}\cos(pr-l\pi/2+\delta_\kappa)}.}\tag{35.8}\label{eq:35.8}\end{equation*}
 % Source PDF p. 146
 where \(p = \sqrt{(\varepsilon^2 - m^2)}\). The common coefficient here corresponds to the normalization of the radial functions by \eqref{eq:24.5}.
 
-The wave functions of the discrete spectrum ( \(\varepsilon < m\) ) decrease exponentially as \(r \to \infty\):
+The bound states in the gap \(-m<\varepsilon<m\) decrease exponentially as \(r \to \infty\):
 \begin{equation*}\archiveformula{f = - \sqrt{\frac{m + \varepsilon}{m - \varepsilon}} g = \frac{A_{0}}{r} \exp [ - r \sqrt{(m^{2} - \varepsilon^{2})} ],}\tag{35.9}\label{eq:35.9}\end{equation*}
 where \(A_{0}\) is a constant.
 
@@ -65,18 +62,17 @@ As in the non-relativistic theory, the phase shifts \(\delta_{\kappa}\) (more pr
 Differentiation of equations \eqref{eq:35.5} with respect to the energy gives
 \begin{equation*}\archiveformula{\left(\frac{\partial(r f)}{\partial \varepsilon}\right)^{\prime} + \frac{\kappa}{r} \frac{\partial(r f)}{\partial \varepsilon} - (\varepsilon + m - U) \frac{\partial(r g)}{\partial \varepsilon} = r g,}\end{equation*}
 \begin{equation*}\archiveformula{\left(\frac{\partial(r g)}{\partial \varepsilon}\right)^{\prime} - \frac{\kappa}{r} \frac{\partial(r g)}{\partial \varepsilon} + (\varepsilon - m - U) \frac{\partial(r f)}{\partial \varepsilon} = - r f.}\end{equation*}
-
 We multiply these two equations by rg and -rf respectively, and the two equations \eqref{eq:35.5} by -rg and rf, and add all four term-by-term. After simplification, we have
 \begin{equation*}\archiveformula{\frac{\partial}{\partial r} \left[ r^{2} \left(g \frac{\partial f}{\partial \varepsilon} - f \frac{\partial g}{\partial \varepsilon}\right) \right] = r^{2} (f^{2} + g^{2}).}\end{equation*}
-
 We now integrate with respect to r:
-\begin{equation*}\archiveformula{r^{2} \left(g \frac{\partial f}{\partial \varepsilon} - f \frac{\partial g}{\partial \varepsilon}\right) = \int_{0}^{r} (f^{2} + g^{2}) r^{2} d r,}\end{equation*}
+\begin{equation*}\archiveformula{r^{2} \left(g \frac{\partial f}{\partial \varepsilon} - f \frac{\partial g}{\partial \varepsilon}\right) = \int_0^r [f(s)^2+g(s)^2]s^2\,\mathrm ds,}\end{equation*}
 and take the limit as \(r \to \infty\). The integral on the right tends to unity, by the normalization condition. On the left-hand side, we use the fact that in the asymptotic region the functions f and g are related by
 \begin{equation*}\archiveformula{r g = \frac{(r f)^{\prime}}{\varepsilon + m},}\end{equation*}
 % Source PDF p. 147
-which is derived from \eqref{eq:35.5} by neglecting terms in U and in 1/r. The result is
-\begin{equation*}\archiveformula{\frac{1}{\varepsilon + m} \left[ (r f)^{\prime} \frac{\partial(r f)}{\partial \varepsilon} - r f \left(\frac{\partial(r f)}{\partial \varepsilon}\right)^{\prime} \right] = 1.}\tag{35.10}\label{eq:35.10}\end{equation*}
+% Source PDF p. 147
+by neglecting \(U\) and the terms proportional to \(1/r\) in \eqref{eq:35.5}. In the limit at \(\varepsilon=\varepsilon_0\), the derivative of \((\varepsilon+m)^{-1}\) multiplies a product of two decaying functions and gives no contribution. The result is
+\begin{equation*}\archiveformula{\lim_{r\to\infty}\frac{1}{\varepsilon_0+m}\left[(rf)^\prime \frac{\partial(r f)}{\partial \varepsilon} - r f \left(\frac{\partial(r f)}{\partial \varepsilon}\right)^{\prime} \right] = 1.}\tag{35.10}\label{eq:35.10}\end{equation*}
 
 This formula differs only in the coefficient \((\varepsilon + m \text{ replacing } 2m)\) from the corresponding non-relativistic formula (for the function \(\chi\) ). There is therefore no need to repeat the subsequent calculations; the final formula, valid near the point \(\varepsilon = \varepsilon_{0}\) (where \(\varepsilon_{0}\) is the energy level), is
-\begin{equation*}\archiveformula{e^{2 i \delta_{\kappa}} = (- 1)^{l} \frac{2 A_{0}^{2}}{\varepsilon - \varepsilon_{0}} \sqrt{\frac{m - \varepsilon_{0}}{m + \varepsilon_{0}}},}\tag{35.11}\label{eq:35.11}\end{equation*}
+\begin{equation*}\archiveformula{e^{2i\delta_\kappa}\sim(-1)^l \frac{2 A_{0}^{2}}{\varepsilon - \varepsilon_{0}} \sqrt{\frac{m - \varepsilon_{0}}{m + \varepsilon_{0}}},}\tag{35.11}\label{eq:35.11}\end{equation*}
 where \(A_{0}\) is the coefficient in the asymptotic expression \eqref{eq:35.9}.

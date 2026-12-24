@@ -7,7 +7,6 @@
 \begin{equation*}\archiveformula{\overline{{\rho v_{i}}} = - \mathrm{i} \omega [ \varepsilon_{i k} (\omega , \mathbf{k}) - \delta_{i k} ] E_{k} / 4 \pi ,}\end{equation*}
 and in the second case
 \begin{equation*}\archiveformula{\overline{{\rho \mathbf{v}}} = - i \omega [ \varepsilon (\omega) - 1 ] \mathbf{E} / 4 \pi + i c [ \mu (\omega) - 1 ] \mathbf{k} \times \mathbf{H} / 4 \pi .}\end{equation*}
-
 Substituting in the first \(\varepsilon_{ik}(\omega, \mathbf{k})\) from \eqref{eq:103.12}, and in the second \(\mathbf{H} = ck \times \mathbf{E}/\omega\mu\) in accordance with Maxwell's equation, and equating the two expressions (for \(k \to 0\) ), we find
 \begin{equation*}\archiveformula{1 - \frac{1}{\mu (\omega)} = \frac{\omega^{2}}{c^{2}} \lim_{k \rightarrow 0} \frac{\varepsilon_{t} (\omega , k) - \varepsilon_{t} (\omega , k)}{k^{2}}}\end{equation*}
 by comparing the terms in \(\mathbf{k}(\mathbf{k}\cdot\mathbf{E})\). Together with \eqref{eq:101.13}, this gives the required relation
@@ -17,22 +16,18 @@ by comparing the terms in \(\mathbf{k}(\mathbf{k}\cdot\mathbf{E})\). Together wi
 
 \noindent \textbf{SOLUTION.} We start, as in \hyperref[sec:80]{\S~80}, from formula \eqref{eq:80.2}, putting there \(\mathbf{H} = \mathbf{B}\) in accordance with the description of the field by equations \eqref{eq:103.3} and \eqref{eq:103.4}, expressing all quantities in complex form and averaging over time:
 \begin{equation*}\archiveformula{- \operatorname{div} \frac{c}{8 \pi} \operatorname{re} (\mathbf{E} \times \mathbf{H}^{*}) = \frac{1}{8 \pi} \operatorname{re} \left(\mathbf{E}^{*} \cdot \frac{\partial \mathbf{D}}{\partial t} + \mathbf{B}^{*} \cdot \frac{\partial \mathbf{B}}{\partial t}\right).}\tag{1}\end{equation*}
-
 Let us consider an almost monochromatic plane wave with
 \begin{equation*}\archiveformula{\mathbf{E} = \mathbf{E}_{0} (t, \mathbf{r}) e^{i (\mathbf{k}_{0} \cdot \mathbf{r} - \omega_{0} t)},}\end{equation*}
 where \(\mathbf{E}_0(t,\mathbf{r})\) is a function varying slowly in space and time. The derivative \(\partial D_i / \partial t\) is written as \(\hat{f}_{ik}E_k\), with the operator
 \begin{equation*}\archiveformula{\hat{f}_{i k} = \frac{\partial}{\partial t} \hat{\varepsilon}_{i k};}\tag{2}\end{equation*}
 for a strictly monochromatic wave,
 \begin{equation*}\archiveformula{\hat{f}_{i k} E_{k} = f_{i k} E_{k} = - i \omega \varepsilon_{i k} (\omega , \mathbf{k}) E_{k}.}\end{equation*}
-
 Expanding \(\mathbf{E}_{0}(t,\mathbf{r})\) as a Fourier integral with respect to time and coordinates, we can express it as a superposition of components \(E_{\alpha\alpha q}e^{i(\mathbf{q}\cdot\mathbf{r}-\alpha t)}\), with \(\alpha\ll\omega_{0}\) and \(q\ll k_{0}\). We then proceed as in the derivation of \eqref{eq:80.10}. Applying the operator (2) to the function
 \begin{equation*}\archiveformula{\mathbf{E}_{\omega_{0} + \alpha , \mathbf{k}_{0} + \mathbf{q}} = \mathbf{E}_{0 \alpha \mathbf{q}} \exp [ i (\mathbf{k}_{0} + \mathbf{q}) \cdot \mathbf{r} - i (\omega_{0} + \alpha) t ]}\end{equation*}
 gives
 \begin{equation*}\archiveformula{\begin{array}{r l} & {\widehat {f}_{i k} \mathbf{E}_{\omega_{0} + \alpha , \mathbf{k}_{0} + \mathbf{q}} = f_{i k} (\omega_{0} + \alpha , \mathbf{k}_{0} + \mathbf{q}) \mathbf{E}_{\omega_{0} + \alpha , \mathbf{k}_{0} + \mathbf{q}}} \\ & {\quad \cong \left[ f_{i k} (\omega_{0}, \mathbf{k}_{0}) + \alpha \frac{\partial f_{i k} (\omega_{0} , \mathbf{k}_{0})}{\partial \omega_{0}} + \mathbf{q} \cdot \frac{\partial f_{i k} (\omega_{0} , \mathbf{k}_{0})}{\partial \mathbf{k}_{0}} \right] \mathbf{E}_{\omega_{0} + \alpha , \mathbf{k}_{0} + \mathbf{q}}.} \end{array}}\end{equation*}
-
 Now carrying out the inverse summation of the Fourier components, substituting \(f_{ik}(\omega,\allowbreak \mathbf{k}) = -i\omega \varepsilon_{ik}(\omega,\allowbreak \mathbf{k})\) and omitting the suffix 0 from \(\omega_0\) and \(\mathbf{k}_0\), we find
-\begin{equation*}\archiveformula{\frac{\partial D_{i}}{\partial t} = - i \omega \varepsilon_{i k} E_{k} + \left[ \frac{\partial(\omega \varepsilon_{i k})}{\partial \omega} \frac{\partial E_{0 k}}{\partial t} - \omega \frac{\partial \varepsilon_{i k}}{\partial \mathbf{k}} \cdot \mathbf{g r a d} E_{0 k} \right] e^{i (\mathbf{k} \cdot \mathbf{r} - \omega t)}.}\tag{3}\end{equation*}
-
+\begin{equation*}\archiveformula{\frac{\partial D_{i}}{\partial t} = - i \omega \varepsilon_{i k} E_{k} + \left[ \frac{\partial(\omega \varepsilon_{i k})}{\partial \omega} \frac{\partial E_{0 k}}{\partial t} - \omega \frac{\partial \varepsilon_{i k}}{\partial \mathbf{k}} \cdot \operatorname{grad} E_{0 k} \right] e^{i (\mathbf{k} \cdot \mathbf{r} - \omega t)}.}\tag{3}\end{equation*}
 The second term in the square brackets is the difference between this expression and \eqref{eq:80.10}. Substitution of (3) in (1) brings the latter to the energy conservation equation:
 \begin{equation*}\archiveformula{\partial \overline{{U}} / \partial t = - \mathrm{div}   \overline{{S}},}\end{equation*}
 with \(\overline{U}\) and \(\overline{S}\) given by \eqref{eq:103.14}, \eqref{eq:103.15}.

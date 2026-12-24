@@ -30,7 +30,10 @@
 \newcommand{\archiveformula}[1]{\adjustbox{max width=.86\linewidth,max totalheight=.75\textheight}{$\displaystyle #1$}}
 \newcommand{\archiveheading}[1]{\chapter*{#1}\phantomsection\addcontentsline{toc}{chapter}{#1}}
 \newcommand{\archiveproblems}[1]{\subsection*{#1}\phantomsection\addcontentsline{toc}{subsection}{#1}}
-\newcommand{\archivenote}[1]{\par\smallskip{\footnotesize\singlespacing\noindent #1\par}\smallskip}
+% Preserve detached notes at the foot of the page without interrupting a paragraph.
+\makeatletter
+\newcommand{\archivenote}[1]{\begingroup\let\@makefnmark\@empty\let\@thefnmark\@empty\H@@footnotetext{#1}\endgroup}
+\makeatother
 \newcommand{\archiveimage}[2]{\par\medskip{\centering\includegraphics[width=#1\linewidth,height=.68\textheight,keepaspectratio]{#2}\par}\smallskip}
 \newcommand{\archivecaption}[1]{\par{\small\centering #1\par}\medskip}
 \newcommand{\archiveindex}[1]{\par\hangindent=1em\noindent #1}
@@ -91,7 +94,7 @@
 \def\maxheight{\ifdim\Gin@nat@height>0.8\textheight 0.8\textheight\else\Gin@nat@height\fi}
 \makeatother
 \graphicspath{{images/}}
-\emergencystretch=3em
+\emergencystretch=6em
 \pagestyle{plain}
 \raggedbottom
 \makeatletter
@@ -106,12 +109,62 @@
 \patchcmd{\section}{\normalfont\Large\bfseries}{\normalfont\Large\bfseries\raggedright}{}{}
 \makeatother
 
-\title{Mechanics}
-\author{L. D. Landau and E. M. Lifshitz}
-\date{Course of Theoretical Physics\\Volume 1}
+% Source PDF p. 2
+\title{Mechanics\\[.55em]\large Third edition}
+\author{\emph{by}\\[.4em]L. D. Landau and E. M. Lifshitz\\[.25em]\normalsize Institute of Physical Problems, U.S.S.R. Academy of Sciences}
+\date{Volume 1 of \emph{Course of Theoretical Physics}\\[1em]\emph{Translated from the Russian by}\\J. B. Sykes and J. S. Bell}
 \begin{document}
 \pagenumbering{gobble}
 \maketitle
+% Source PDF p. 3
+\thispagestyle{empty}
+\begin{singlespace}
+\small
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.55\baselineskip}
+Butterworth-Heinemann\\
+Linacre House, Jordan Hill, Oxford OX2 8DP\\
+A division of Reed Educational and Professional Publishing Ltd\\
+A member of the Reed Elsevier plc group
+
+Oxford \enspace Boston \enspace Johannesburg\\
+Melbourne \enspace New Delhi \enspace Singapore
+
+Translated from the 3rd revised and enlarged edition of \emph{Mekhanika}\\
+by L. D. Landau and E. M. Lifshitz, Nauka, Moscow 1993
+
+First published by Pergamon Press plc 1960\\
+Second edition 1969\\
+Third edition 1976\\
+Reprinted 1978, 1982, 1984, 1986, 1987, 1987, 1988, 1989, 1991,\\
+1996, 1997, 1998, 1999, 2000
+
+\copyright{} Reed Educational and Professional Publishing Ltd 1981
+
+All rights reserved. No part of this publication may be reproduced in any material form
+(including photocopying or storing in any medium by electronic means and whether or not
+transiently or incidentally to some other use of this publication) without the written
+permission of the copyright holder except in accordance with the provisions of the
+Copyright, Designs and Patents Act 1988 or under the terms of a licence issued by the
+Copyright Licensing Agency Ltd, 90 Tottenham Court Road, London, England W1P 9HE.
+Applications for the copyright holder's written permission to reproduce any part of this
+publication should be addressed to the publishers.
+
+\textbf{British Library Cataloguing in Publication Data}\\
+A catalogue record for this title is available from the British Library
+
+\textbf{Library of Congress Cataloguing in Publication Data}\\
+Landau, Lev Davidovich, 1908--68\\
+Mechanics (Course of theoretical physics; v. 1) Translation of Mekhanika by E. M.
+Lifshitz. Lifshitz: p.\\
+Includes bibliographical references and index\\
+1. Mechanics. Analytic \enspace I. Lifshitz, Evgenii Mikhailovich, joint author \enspace II. Title\\
+QA805:L283 \enspace 1976 \enspace 531.01'515 \enspace 76-18997
+
+ISBN 0 7506 2896 0
+
+Printed and bound in India by Gopsons Papers Ltd. NOIDA
+\end{singlespace}
 \clearpage
 \frontmatter
 \tableofcontents

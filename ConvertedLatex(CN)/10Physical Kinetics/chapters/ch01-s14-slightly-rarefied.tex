@@ -4,15 +4,11 @@
 气体的动力学运动方程, 考虑到热传导和内摩擦过程, 包含热流 \(q'\) (能流 \(q\) 的耗散部分) 和黏性应力张量 \(\sigma'_{\alpha\beta}\) (动量流 \(\Pi_{\alpha\beta}\) 的耗散部分). 当 \(q'\) 和 \(\sigma'_{\alpha\beta}\) 已经用气体中的温度梯度和速度梯度表达时, 这些方程获得实际意义. 然而, 通常的表达式对这些梯度是线性的, 因此只是按小比值 \(l/L\) (平均自由程对问题的特征尺度之比值, 称为克努森数 \(Kn\) ) 作幂展开时, 展开式中的第一项. 如果这个比值不是很小, 考虑到 \(l/L\) 的高一级小量的项作校正也许是适当的. 这样的校正不但在运动方程本身中出现, 而且在气体流动中物体表面处对这些方程的边界条件中出现.
 
 流 \(q^{\prime}\) 和 \(\sigma^{\prime}_{\alpha\beta}\) 展开式中递次各项，用温度，压强和速度的各阶空间导数及其各幂次来表达。这些项原则上必须通过动理方程解的高一级近似来计算。“零级”
-
-\archivenote{① 双原子分子在垂直于 \(M\) 的平面内转动；因此对于有极双原子分子 \(\sigma = 0\) 。在这种情况动理方程中电场对分子运动的影响，仅在场的二次近似下才出现。}
-
-\archivenote{② 对于非立体异构分子构成的气体，在电场中没有 \(\kappa_{2}, \eta_{3}, \eta_{4}\) 的项也是反演不变性条件所要求的.}
-
+% 原注已归入引用处。
+% 原注已归入引用处。
 % Source PDF p. 57
 近似相当于局域平衡分布函数 \(f_{0}\), 和理想流体的动力学方程相适应. 一级近似相当于 \hyperref[sec:6]{\S~6}—\hyperref[sec:8]{\S~8} 中所考虑的分布函数 \(f = f_{0}(1 + \chi^{(1)} / T)\), 和流体力学的纳维-斯托克斯方程及热传导方程相适应. 二级近似中, 要寻求分布函数的下列形式:
-\begin{equation*}\archiveformula{f = f_{0} \left[ 1 + \frac{1}{T} \chi^{(1)} + \frac{1}{T} \chi^{(2)} \right],}\tag{14.1}\label{eq:14.1}\end{equation*}
-
+\begin{equation*}\archiveformula{f = f_{0} \left[ 1 + \frac{1}{T} \chi^{(1)} + \frac{1}{T} \chi^{(2)} \right],}\tag{14.1}\label{eq:14.1}\end{equation*}\vspace{-3pt}
 并且要将动理方程相对于二级校正 \(X^{(2)}\) 线性化. 获得的方程具有下列形式：
 \begin{equation*}\archiveformula{\begin{array}{c} \frac{T}{f_{0}} \left(\frac{\partial_{0}}{\partial t} + \boldsymbol{v} \cdot \nabla\right) \frac{f_{0} \chi^{(1)}}{T} + \frac{T}{f_{0}} \left(\frac{\partial_{1}}{\partial t}\right) f_{0} - \\ - \frac{1}{T^{2}} \int w^{\prime} f_{01} \left[ {\chi^{(1)}}^{\prime} {\chi^{(1)}}^{\prime}_{1} - \chi^{(1)} \chi_{1}^{(1)} \right] d \Gamma_{1} d \Gamma^{\prime} d \Gamma_{1}^{\prime} = \frac{1}{T} I (\chi^{(2)}) , \end{array}}\tag{14.2}\label{eq:14.2}\end{equation*}
 其中 \(I\) 是以前引进的线性积分算符\eqref{eq:6.5}. 符号 \(\partial_0 / \partial t\) 表示宏观量的那种时间导数, 它们表现为对 \(f_{0} \chi^{(1)} / T\) 的求导结果要借助于一级近似的流体力学方程 (欧拉方程) 通过空间导数来表达. 左边第二项中符号 \((\partial_1 / \partial t)\) 表示时间导数要借助于纳维-斯托克斯方程或热传导方程中的一阶项 (含有 \(\eta, \zeta\) 或 \(\kappa\) 的项) 来消去.
@@ -21,42 +17,34 @@
 
 首先, 让我们注意到小参量 \(Kn = l / L\) 以某种方式与描述流体运动的两个参量, 即雷诺数 \(Re\) 和马赫数 \(Ma\) 相联系. 雷诺数定义为 \(Re \sim VL / \nu\), 其中 \(V\) 是流速的特征尺度而 \(\nu\) 是运动黏度; 马赫数定义为 \(Ma \sim V / u\), 其中 \(u\) 是声速. 在气体中, 声速与分子的平均热速率 \(\bar{v}\) 是相同数量级, 而运动黏度 \(\nu \sim l\bar{v}\). 因此 \(Re \sim VL / l\bar{v}\), \(Ma \sim V / \bar{v}\) 而克努森数
 \begin{equation*}\archiveformula{K n \sim M a / R e.}\tag{14.3}\label{eq:14.3}\end{equation*}
-
 因此很明显,运动的流体力学性的条件 Kn << 1, 对 Re 和 Ma 的相对数量级强加一个限制. 让我们首先考虑“慢”运动, 具有
 \begin{equation*}\archiveformula{R e \lesssim 1, \quad M a <   <   1.}\tag{14.4}\label{eq:14.4}\end{equation*}
 
 让我们考虑黏性应力张量中含有两个速度一阶导数乘积的任何伯内特项，例如
 \begin{equation*}\archiveformula{\rho l^{2} \frac{\partial V_{\alpha}}{\partial x_{\gamma}} \frac{\partial V_{\beta}}{\partial x_{\gamma}};}\tag{14.5}\label{eq:14.5}\end{equation*}
-
 系数 \(\rho l^2\) （其中 \(\pmb{\rho}\) 是气体密度）是数量级估计．这项对 \(\sigma_{\alpha \beta}^{\prime}\) 给出贡献 \(\sigma^{(2)}\sim \rho l^2 V^2 /L^2\) ：黏性应力中主要项（纳维-斯托克斯项）的数量级是
 % Source PDF p. 58
 \begin{equation*}\archiveformula{\sigma^{(1)} \sim \eta \frac{\partial V}{\partial x} \sim \frac{\rho l \bar{v} V}{L},}\end{equation*}
 而比值
 \begin{equation*}\archiveformula{\frac{\sigma^{(2)}}{\sigma^{(1)}} \sim \frac{l V}{L \bar{v}} \sim \frac{l^{2}}{L^{2}} R e.}\end{equation*}
-
 因为 \(Re \lesssim 1\) ，我们看到项\eqref{eq:14.5}给出对黏性应力的改正，其相对量级是 \(\lesssim (l / L)^2\) ；然而边界条件中的改正（见下面）对运动给出远大得多的改正（ \(\sim l / L\) ）.
 
 如果温度梯度起因于运动本身,由下列形式的项\footnote{黏性应力中的这类项是麦克斯韦(Maxwell(1879))首先讨论的.}
 \begin{equation*}\archiveformula{\frac{\rho l^{2}}{m^{2} \bar{v}^{2}} \frac{\partial T}{\partial x_{\alpha}} \frac{\partial T}{\partial x_{\beta}}}\tag{14.6}\label{eq:14.6}\end{equation*}
-
 引起的校正甚至更小；这是因为特征温度差 \(\Delta T \sim TV^2 / u^2\) 。然而，如果温度差是“由外界”（例如，浸于气体中的加热物体）强加的，\eqref{eq:14.6}形式的伯内特项可能引起定常运动，其特征速度由平衡方程
 \begin{equation*}\archiveformula{\frac{\partial}{\partial x_{\beta}} \left(\sigma_{\alpha \beta}^{(1)} + \sigma_{\alpha \beta}^{(2)}\right) = \frac{\partial P}{\partial x_{\alpha}}}\end{equation*}
-
 确定,这个运动的速率的估计量是
 \begin{equation*}\archiveformula{V \sim \frac{l}{L} \frac{\left(\Delta T\right)^{3}}{m \bar{v} T^{2}}.}\tag{14.7}\label{eq:14.7}\end{equation*}
-
 (M. H. Kogan, B. C. Галкин 和 О. Г. Фридлендер, 1970.)
 
 在作估计时, 必须记住 \(\Delta T\) (这里 \(\Delta\) 是有限增量符号\footnote{俄文版(和英文版)将此处的 \(\Delta\) 称为拉普拉斯符号(Laplacian)，而将下面的 \(\Delta\) 称为拉普拉斯算符(Laplacian operator)，易混淆。为了区别，后者有时也常用 \(\nabla^2\) 这一符号表示。——译者注。} ) 可借助于热传导方程 \(\nabla \cdot (\kappa \nabla T) = 0\) 利用温度梯度的平方来估计, 以及记住运动仅是由力的无势部分 \(\partial \sigma_{\alpha\beta}^{(2)} / \partial x_{\beta}\) 引起的; 有势部分被压强所平衡.
 
 类似考虑适用于热流 \(q'\) 中的校正项。不可能仅从温度的导数构造二级校正项； \((- \kappa \nabla T\) 之后）第一个这种校正项是 \(\mathrm{const} \times \nabla (\Delta T)\) （这里 \(\Delta\) 是拉普拉斯算符），因此是三级项。除温度的导数之外还包括速度的导数的项，例如
 \begin{equation*}\archiveformula{\frac{\rho l^{2}}{m} (\nabla \cdot \boldsymbol{V}) \nabla T,}\end{equation*}
-
 又是给出相对量级为 \(l^2 / L^2\) 的校正.
 
 现在让我们接着考虑“快”运动,具有
 \begin{equation*}\archiveformula{R e > > 1, \quad M a \lesssim 1.}\tag{14.8}\label{eq:14.8}\end{equation*}
-
 在这种情况,气体运动发生在两个区域内:主要体积,这里运动方程中的黏性项不重要;和一个薄边界层,这里气体速度迅速减小.
 
 % Source PDF p. 59
@@ -64,7 +52,6 @@
 \begin{equation*}\archiveformula{\delta \sim \left(\frac{x \nu}{V}\right)^{1 / 2} \sim \left(\frac{x l \bar{v}}{V}\right)^{1 / 2},}\end{equation*}
 其中 \(x\) 是离前缘的距离，见第六卷，§39. 对于速度沿 \(x\) 方向变化的特征尺度由坐标 \(x\) 本身给出，而沿 \(y\) 方向（垂直于平板）的由边界层的厚度 \(\delta\) 给出。这里，按连续性方程， \(V_y \sim V_x \delta / x\) 。纳维-斯托克斯黏性应力张量中的主要项是
 \begin{equation*}\archiveformula{\sigma_{x y}^{\prime} \sim \rho \nu \frac{\partial V_{x}}{\partial y} \sim \rho \frac{\bar{v} l V}{\delta}.}\end{equation*}
-
 然而， \(\sigma_{xy}^{\prime}\) 的伯内特项中没有一个含有 \((\partial V_x / \partial y)^2\) ；容易看出导数 \(\partial V_{\alpha} / \partial x_{\beta}\) 并不能以其二次项构成这样的二阶张量，其 \(xy\) 分量会包含该平方项。 \(\sigma_{xy}^{(2)}\) 中的最大项只能是形式为
 \begin{equation*}\archiveformula{\rho l^{2} \frac{\partial V_{x}}{\partial y} \nabla \cdot \boldsymbol{V} \sim \frac{\rho l^{2} V^{2}}{x \delta}}\end{equation*}
 的那些项. 它们对 \(\sigma_{xy}^{(1)}\) 的比值是 \(\sigma^{(2)} / \sigma^{(1)} \sim lV / x\bar{v} \sim (l / \delta)^2\), 它又是二级项.
@@ -80,13 +67,11 @@
 然而,当考虑整个气体的温度分布时,在器壁邻近可与平均自由程相比的有关距离内,温度的
 
 图1
-
-确切形式是不重要的. 至于靠近固壁的温度分布, 我们主要关心的仅是图 1 中曲线的直线部分, 它延伸至远大于自由程的距离. 这个直线的方程由其斜率和在纵坐标轴上的截距来确定. 因而我们涉及的不是器壁处温度的实际间断, 而是当温度梯度接近器壁所有距离直至零都假设为常量时导致的间断, 如图 1 中虚线所示. 设 \(\delta T\) 表示这个外推的温度间断, 定义为气体温度减器壁温度 (后者在图 1 中任意地取为零).
+\noindent 确切形式是不重要的. 至于靠近固壁的温度分布, 我们主要关心的仅是图 1 中曲线的直线部分, 它延伸至远大于自由程的距离. 这个直线的方程由其斜率和在纵坐标轴上的截距来确定. 因而我们涉及的不是器壁处温度的实际间断, 而是当温度梯度接近器壁所有距离直至零都假设为常量时导致的间断, 如图 1 中虚线所示. 设 \(\delta T\) 表示这个外推的温度间断, 定义为气体温度减器壁温度 (后者在图 1 中任意地取为零).
 
 % Source PDF p. 60
 当温度梯度为零时,间断 \(\delta T\) 也为零. 因此,对于不太大的温度梯度,
 \begin{equation*}\archiveformula{\delta T = g \frac{\partial T}{\partial n},}\tag{14.9}\label{eq:14.9}\end{equation*}
-
 导数是沿进入气体表面的法线取的。系数 \(g\) 可称为温度间断系数。如果进入气体体积内时其温度增加 \((\partial T / \partial n > 0)\) ，我们也必须有 \(\delta T > 0\) ，所以系数 \(g\) 是正的。
 
 固体器壁与运动气体之间的边界处出现类似效应。稀薄气体不是完全“黏附”于表面，而是在其附近维持一个小而有限的速度，并沿表面滑移。如在\eqref{eq:14.9}中那样，我们有滑移速率为
@@ -95,7 +80,6 @@
 
 系数 g 和 \(\xi\) 具有长度量纲,与平均自由程为相同数量级:
 \begin{equation*}\archiveformula{g \sim l, \quad \xi \sim l.}\tag{14.11}\label{eq:14.11}\end{equation*}
-
 温度间断和滑移速率本身因而是 \(l / L\) 的一级量．为计算 \(\pmb{g}\) 和 \(\xi\) ，必须求解关于表面附近气体分子分布函数的动理方程，这个方程必须考虑到气体分子与器壁之间的碰撞，因而了解决定这种碰撞中分子散射的规律是必要的.
 
 如果图1中的虚线延伸至与横坐标轴相交，造成长为 \(g\) 的截距。因而我们可以说存在温度间断时的温度分布与下列情况相同，好像没有间断而器壁移后一段距离 \(g\) 那样。对气体滑移的情况同样也适用，这时器壁移后一段距离 \(\xi\) 。当然，对于这些改变，意味着在流体力学问题的解中应该仅保留 \(g\) 或 \(\xi\) 的一级项。因为考虑到温度或速度的间断，等效于移动边界 \(l\) 量级的距离，解中引起的校正，量级为 \(l\partial/\partial x \sim l/L\) ，即为 \(l/L\) 的一级项。
@@ -107,20 +91,16 @@
 % Source PDF p. 61
 设 \(V_{t}\) 表示器壁附近气体由于热滑移所获得的切向速度, \(\nabla_{t}T\) 表示温度梯度的切向分量. 一级近似中, 我们可以假定 \(V_{t}\) 正比于 \(\nabla_{t}T\), 即, 对于各向同性表面,
 \begin{equation*}\archiveformula{V_{t} = \mu \nabla_{t} T.}\tag{14.12}\label{eq:14.12}\end{equation*}
-
 系数 \(\mu\) 必须正比于平均自由程 \(l\), 因为它与厚度为 \(l\) 的气体层中的粒子有关. 因此很明显, 按照量纲论据, \(\mu \sim l / (m\bar{v})\). 用碰撞截面和气体密度来表达平均自由程, 我们有 \(l \sim 1 / (N\sigma) \sim T / (\sigma P)\), 而最后得到
 \begin{equation*}\archiveformula{\mu \sim \frac{1}{\sigma P} \sqrt{\frac{T}{m}}.}\tag{14.13}\label{eq:14.13}\end{equation*}
-
 \(\mu\) 的正负号不是由热力学条件确定;实验结果表明通常 \(\mu > 0\).
 
 最后还有一种一级效应是运动气体中存在附加的表面热流(即局限于器壁附近厚度\textbackslash{}\textasciitilde{}l的层内的热流) \(q'_{surf}\) ，正比于切向速度的法向梯度：
-\begin{equation*}\archiveformula{\boldsymbol{q}_{\text{ surf }}^{\prime} = \varphi \frac{\partial \boldsymbol{V}_{1}}{\partial n},}\tag{14.14}\label{eq:14.14}\end{equation*}
-
+\begin{equation*}\archiveformula{\boldsymbol{q}_{\text{ surf }}^{\prime} = \varphi \frac{\partial \boldsymbol{V}_{t}}{\partial n},}\tag{14.14}\label{eq:14.14}\end{equation*}
 具有量纲为[能量/长度×时间].
 
 系数 \(\mu\) 和 \(\varphi\) 由根据昂萨格原理得出的一个关系式相联系。为推导这个关系式，让我们考虑熵增加率的“表面”部分 \(\dot{S}_{\mathrm{surf}}\) ，这归因于器壁处气体的运动并取为器壁表面每单位面积的量。这个增量包括两部分。首先，存在热流 \(q_{\mathrm{surf}}\) 给出对 \(\dot{S}_{\mathrm{surf}}\) 的贡献为
 \begin{equation*}\archiveformula{- T^{- 2} \boldsymbol{q}_{\text{ surf }}^{\prime} \cdot \nabla T,}\end{equation*}
-
 参看归因于体积热流的熵增加率的对应表达式(第六卷, §49;第九卷, §88). 其次, 气体流过器壁时每单位面积经受的摩擦力为 \(-\eta\partial V_{1}/\partial n\). 每单位时间耗散的能量等于这个力所作功
 \begin{equation*}\archiveformula{- \eta \frac{\partial V_{t}}{\partial n} \cdot V_{t},}\end{equation*}
 而除以 \(T\) 后给出对熵增加率的贡献．因此我们有
@@ -128,15 +108,11 @@
 
 在昂萨格原理的一般表述中(\hyperref[sec:9]{\S~9})，现在我们取作 \(X_{a}\) 的量是矢量：
 \begin{equation*}\archiveformula{\boldsymbol{X}_{1} = \frac{1}{T^{2}} \nabla_{t} T, \quad \boldsymbol{X}_{2} = \frac{1}{T} \frac{\partial \boldsymbol{V}_{t}}{\partial n}.}\end{equation*}
-
 将\eqref{eq:14.15}与表达式\eqref{eq:9.3}进行比较,表明对应量 \(\dot{x}_{a}\) 是矢量:
 \begin{equation*}\archiveformula{\dot{\boldsymbol{x}}_{1} = \boldsymbol{q}_{\text{ surf }}^{\prime}, \quad \dot{\boldsymbol{x}}_{2} = \eta \boldsymbol{V}_{t}.}\end{equation*}
-
 起“运动方程”\eqref{eq:9.1}的作用的是关系式\eqref{eq:14.12}和\eqref{eq:14.14};把这些写作
 \begin{equation*}\archiveformula{\dot{\boldsymbol{x}}_{1} = T \varphi \boldsymbol{X}_{2}, \quad \dot{\boldsymbol{x}}_{2} = \eta \mu T^{2} \boldsymbol{X}_{1},}\end{equation*}
-
 我们获得所要寻求的关系式
 % Source PDF p. 62
 \begin{equation*}\archiveformula{\varphi = T \eta \mu}\tag{14.16}\label{eq:14.16}\end{equation*}
-
 (L. Waldmann, 1967).

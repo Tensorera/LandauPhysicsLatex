@@ -15,13 +15,10 @@
 
 取统计权重的对数,就算出气体的熵:
 \begin{equation*}\archiveformula{S = \ln \Delta \Gamma = \sum_{j} \ln \Delta \Gamma_{j}.}\end{equation*}
-
 把\eqref{eq:40.2}代入,我们有:
 \begin{equation*}\archiveformula{S = \sum_{j} (N_{j} \ln G_{j} - \ln N_{j}!).}\end{equation*}
-
 注意到 \(N_{j}\) 这些数都很大, 对 \(\ln N_{j}!\) 可以运用近似公式\footnote{当 N 很大时, 可以近似地用积分 \(\int_{0}^{N}\ln x dx\) 代替和式 \(\ln N! = \ln 1 + \ln 2 + \cdots + \ln N\), 由此得到 \eqref{eq:40.3}.}
 \begin{equation*}\archiveformula{\ln N! \approx N \ln \left(\frac{N}{e}\right)}\tag{40.3}\label{eq:40.3}\end{equation*}
-
 得到
 \begin{equation*}\archiveformula{S = \sum_{j} N_{j} \ln \frac{\mathrm{e} G_{j}}{N_{j}}}\tag{40.4}\label{eq:40.4}\end{equation*}
 
@@ -30,19 +27,16 @@
 
 如果粒子的运动是准经典的,则在这个公式中可以变换到粒子在相空间内的分布.我们把粒子的相空间分成许多个区域 \(\Delta p^{(j)}\Delta q^{(j)}\),每一个区域都很小,但是仍旧包含着很多粒子.“包含”在这些区域中的量子态的数目等于
 \begin{equation*}\archiveformula{G_{j} = \frac{\Delta p^{(j)} \Delta q^{(j)}}{(2 \pi \hbar)^{r}} = \Delta \tau^{(j)}}\tag{40.6}\label{eq:40.6}\end{equation*}
-
 (r 是粒子的自由度数目), 而在这些状态中的粒子数可以写成形式 \(N_{j} = n(p, q) \Delta \tau^{(j)}\), 其中 \(n(p, q)\) 是粒子在相空间中的分布密度. 我们把这些表达式代入 \eqref{eq:40.5}, 注意到 \(\Delta \tau^{(j)}\) 这些区域都很小而它们的数目很大, 我们就可以把对 \(j\) 的求和用遍及粒子的整个相空间的积分来代替:
 \begin{equation*}\archiveformula{S = \int n \ln \frac{e}{n} d \tau .}\tag{40.7}\label{eq:40.7}\end{equation*}
 
 在平衡状态,熵应该具有极大值(在应用于理想气体时,这个论断有时称为玻尔兹曼 H 定理). 我们来表明: 从这个要求出发怎样来求出气体粒子在统计平衡状态的分布函数. 问题在于寻求这样的 \(\bar{n}_{j}\) 值: 在这种 \(\bar{n}_{j}\) 值下, 和式 \eqref{eq:40.5} 具有在
 % Source PDF p. 119
 \begin{equation*}\archiveformula{\begin{array}{r l} \sum_{j} N_{j} & = \sum_{j} G_{j} \bar{n}_{j} = N, \\ \sum_{j} \varepsilon_{j} N_{j} & = \sum_{j} \varepsilon_{j} G_{j} \bar{n}_{j} = E \end{array}}\end{equation*}
-
 这两个附加条件下所可能的极大值, 这两个附加条件表示粒子总数 N 和气体的总能量 E 都是常数. 根据熟知的拉格朗日不定乘子法, 我们应该令如下导数等于零:
 \begin{equation*}\archiveformula{\frac{\partial}{\partial \bar{n}_{j}} (S + \alpha N + \beta E) = 0,}\tag{40.8}\label{eq:40.8}\end{equation*}
 式中 \(\alpha, \beta\) 是常数. 进行微分后我们求得
 \begin{equation*}\archiveformula{G_{j} (- \ln \bar{n}_{j} + \alpha + \beta \varepsilon_{j}) = 0,}\end{equation*}
 由此得出 \(\ln \bar{n}_j = \alpha +\beta \varepsilon_j\) ，即
 \begin{equation*}\archiveformula{\overline{{{n}}}_{j} = \mathrm{e}^{\alpha + \beta \varepsilon_{j}}.}\end{equation*}
-
-这不是别的,而就是我们熟知的玻尔兹曼分布,并且常数 \(\alpha\) 和 \(\beta\) 通过关系式 \(\alpha = \frac{\mu}{T}\) 和 \(\beta = -\frac{1}{T}\) ①同 T 和 \(\mu\) 联系着.
+这不是别的,而就是我们熟知的玻尔兹曼分布,并且常数 \(\alpha\) 和 \(\beta\) 通过关系式 \(\alpha = \frac{\mu}{T}\) 和 \(\beta = -\frac{1}{T}\) \footnote{\(\alpha\) 和 \(\beta\) 这两个值的意义可以预先看出来：方程\eqref{eq:40.8}可以写成几个微分之间的关系式的形式：\(\mathrm{d}S + \alpha \mathrm{d}N + \beta \mathrm{d}E = 0\)而它应该同(在给定体积下的)内能的微分式 \(\mathrm{d}E = T\mathrm{d}S + \mu \mathrm{d}N\) 一致.}同 T 和 \(\mu\) 联系着.

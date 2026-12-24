@@ -3,19 +3,14 @@
 % Source PDF p. 76
 我们来研究两个无穷长同轴圆柱面之间的流动, 圆柱面分别以角速度 \(\Omega_{1}\) 和 \(\Omega_{2}\) 绕其轴旋转. 设圆柱面的半径为 \(R_{1}\) 和 \(R_{2}\), 并且 \(R_{2} > R_{1}^{①}\). 取柱面坐标 \(r, \varphi, z\), 其 \(z\) 轴沿圆柱面的轴线. 根据对称性, 显然有
 \begin{equation*}\archiveformula{v_{z} = v_{r} = 0, \quad v_{\varphi} = v (r); \quad p = p (r).}\end{equation*}
-
 在这种情况下, 柱面坐标下的纳维-斯托克斯方程给出两个方程:
 \begin{equation*}\archiveformula{\frac{\mathrm{d} p}{\mathrm{d} r} = \rho \frac{v^{2}}{r},}\tag{18.1}\label{eq:18.1}\end{equation*}
 \begin{equation*}\archiveformula{\frac{\mathrm{d}^{2} v}{\mathrm{d} r^{2}} + \frac{1}{r} \frac{\mathrm{d} v}{\mathrm{d} r} - \frac{v}{r^{2}} = 0.}\tag{18.2}\label{eq:18.2}\end{equation*}
-
 第二个方程具有形如 \(r^n\) 的解. 把这样的解代入方程, 得到 \(n = \pm 1\), 所以
 \begin{equation*}\archiveformula{v = a r + \frac{b}{r}.}\end{equation*}
-
 常量 \(a\) 和 \(b\) 可以从边界条件求出. 根据边界条件, 内、外柱面上的流速必须等于相应柱面的速度: 当 \(r = R_{1}\) 时 \(v = R_{1} \Omega_{1}\), 当 \(r = R_{2}\) 时 \(v = R_{2} \Omega_{2}\). 结果得到以下形式的速度分布:
 \begin{equation*}\archiveformula{v = \frac{\Omega_{2} R_{2}^{2} - \Omega_{1} R_{1}^{2}}{R_{2}^{2} - R_{1}^{2}} r + \frac{(\Omega_{1} - \Omega_{2}) R_{1}^{2} R_{2}^{2}}{R_{2}^{2} - R_{1}^{2}} \frac{1}{r}.}\tag{18.3}\label{eq:18.3}\end{equation*}
-
 \archivenote{① 在文献中, 两个旋转圆柱面之间的流动经常称为库埃特流 (M. 库埃特, 1890). 在 \(R_{1} \to R_{2}\) 的极限下, 它变为两块运动的平行平板之间的流动 \eqref{eq:17.1}, 这样的流动称为平面库埃特流.}
-
 % Source PDF p. 77
 于是, 再根据 \eqref{eq:18.1} 通过直接积分即可得到压强分布.
 
@@ -23,14 +18,12 @@
 
 我们再来确定作用于圆柱面的摩擦力矩. 单位面积内柱面上的摩擦力指向柱面的切线方向, 并且根据 \eqref{eq:15.14}, 它等于应力张量的分量 \(\sigma_{r\varphi}'\). 利用公式 \eqref{eq:15.17} 求出
 \begin{equation*}\archiveformula{\left. \sigma_{r \varphi}^{\prime} \right|_{r = R_{1}} = \eta \left(\frac{\partial v}{\partial r} - \frac{v}{r}\right) \Bigg |_{r = R_{1}} = - 2 \eta \frac{\left(\Omega_{1} - \Omega_{2}\right) R_{2}^{2}}{R_{2}^{2} - R_{1}^{2}}.}\end{equation*}
-
 再乘以 \(R_{1}\), 由此即得这个力的力矩; 进一步再乘以 \(2\pi R_{1}\), 即得作用于单位长度柱面的总力矩 \(M_{1}\). 于是, 我们有
 \begin{equation*}\archiveformula{M_{1} = - \frac{4 \pi \eta (\Omega_{1} - \Omega_{2}) R_{1}^{2} R_{2}^{2}}{R_{2}^{2} - R_{1}^{2}}.}\tag{18.4}\label{eq:18.4}\end{equation*}
-
 作用于外柱面的力矩 \(M_{2} = -M_{1}\).
 
 当 \(\Omega_2 = 0\) 且圆柱面之间距离很小时 \((\delta \equiv R_2 - R_1 \ll R_2)\), 公式 \eqref{eq:18.4} 化为
 \begin{equation*}\archiveformula{M_{2} = \frac{\eta R S u}{\delta},}\tag{18.5}\label{eq:18.5}\end{equation*}
-其中 \(S \approx 2\pi R\) 是单位长度柱面的面积, 而 \(u = \Omega_1 R\) 是柱面的速度①.
+其中 \(S \approx 2\pi R\) 是单位长度柱面的面积, 而 \(u = \Omega_1 R\) 是柱面的速度\footnote{在圆柱面之间距离很小并且圆柱面的轴平行但不重合的情况下，关于黏性流体在这样两个圆柱面之间狭窄区域内的流动这种更复杂的问题，可以在以下专著中找到解答：Кочин Н. Е., Ки-бель И. А., Розе Н. В. Теоретическая гидромеханика. Ч. 2. Москва: Физматгиз, 1963. 534页.}.
 
 关于在本节和前一节中得到的黏性流体运动方程的解, 可以作出以下一般说明. 在所有这些情况下, 在用来确定速度分布的方程中, 非线性项 \((\pmb{v} \cdot \nabla) \pmb{v}\) 恒等于零, 所以实际必须求解线性方程, 这大大简化了问题. 因此, 所有这些解还恒满足不可压缩理想流体的运动方程, 例如形如 \eqref{eq:10.2}, \eqref{eq:10.3} 的方程. 公式 \eqref{eq:17.1} 和 \eqref{eq:18.3} 完全不包含黏度, 原因也在于此. 因为压强梯度的存在与流体的黏性有关, 所以黏度只出现在类似于 \eqref{eq:17.9} 的公式中, 这些公式把流体中的速度和压强梯度联系起来. 理想流体在没有压强梯度时也能在管道内流动.

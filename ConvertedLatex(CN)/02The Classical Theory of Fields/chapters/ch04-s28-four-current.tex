@@ -1,57 +1,48 @@
 \setcounter{section}{27}\section{四维电流矢量}\label{sec:28}
 
 % Source PDF p. 90
-为了数学上的便利，我们时常不把电荷看做为点，而设想它们是在空间中连续分布的。这时我们可以引入电荷密度 \(\rho\) ，使 \(\rho \mathrm{d}V\) 等于体积 \(\mathrm{d}V\) 所包含的电荷. 密度 \(\rho\) 一般是坐标和时间的函数. 在某一个体积内取的体积分 \(\int \rho \mathrm{d}V\) 等于该体积内的电荷.
-
-\archivenote{① 除高斯单位制外，还有赫维赛德单位制，其中 \(a = -1 / 4\) 。在这个单位制中，场方程将有比较便利的形式（ \(4\pi\) 不出现），但是另一方面， \(4\pi\) 却出现在库仑定律内。反之，在高斯单位制中，场方程包含着 \(4\pi\) ，但是库仑定律却有简单的形式。}
+为了数学上的便利，我们时常不把电荷看做为点，而设想它们是在空间中连续分布的。这时我们可以引入电荷密度\termEN{charge density} \(\rho\) ，使 \(\rho \mathrm{d}V\) 等于体积 \(\mathrm{d}V\) 所包含的电荷. 密度 \(\rho\) 一般是坐标和时间的函数. 在某一个体积内取的体积分 \(\int \rho \mathrm{d}V\) 等于该体积内的电荷.
+% 原注已归入引用处。
 
 % Source PDF p. 91
-这里，我们必须记得，电荷实际上是点状的，因而除了点电荷所在点以外密度 \(\rho\) 都是零，而积分 \(\int \rho \mathrm{d}V\) 必须等于在给定体积内的所有电荷之和. 因而 \(\rho\) 可以利用 \(\delta\) 函数写成下面的形式①：
+这里，我们必须记得，电荷实际上是点状的，因而除了点电荷\termEN{point charges}所在点以外密度 \(\rho\) 都是零，而积分 \(\int \rho \mathrm{d}V\) 必须等于在给定体积内的所有电荷之和. 因而 \(\rho\) 可以利用 \(\delta\) 函数写成下面的形式\footnote{ \(\delta\) 函数 \(\delta(x)\) 可定义如下：当 \(x \neq 0\) 时， \(\delta(x) = 0\) ；当 \(x = 0\) 时， \(\delta(0) = \infty\) ，且使得积分\begin{equation*}\archiveformula{\int_{- \infty}^{+ \infty} \delta(x) d x = 1.}\tag{1}\end{equation*}从这个定义，可以推断出下面的特性：假如 \(f(x)\) 是任意的一个连续函数，那么\begin{equation*}\archiveformula{\int_{- \infty}^{+ \infty} f (x) \delta(x - a) \mathrm{d} x = f (a);}\tag{2}\end{equation*}其中一个特殊情况是\begin{equation*}\archiveformula{\int_{- \infty}^{+ \infty} f (x) \delta(x) \mathrm{d} x = f (0)}\tag{3}\end{equation*}（自然，积分限不一定是 \(\pm \infty\) ，积分的区间可以是任何包含 \(\delta\) 函数不为零的点的范围）.我们再写出两个 \(\delta\) 函数的等式. 这两个等式的意思是, 它们的左右两边在积分号内作因子时给出同样的结果:\begin{equation*}\archiveformula{\delta(- x) = \delta(x), \quad \delta(a x) = \frac{1}{| a |} \delta(x).}\tag{4}\end{equation*}最后那个等式是如下更普遍关系的特例：\begin{equation*}\archiveformula{\delta[ \varphi (x) ] = \sum_{i} \frac{1}{| \varphi^{\prime} (a_{i}) |} \delta(x - a_{i}),}\tag{5}\end{equation*}式中 \(\varphi(x)\) 是单值函数\termEN{single-valued function}（其逆并不单值）而 \(a_{i}\) 是方程 \(\varphi(x)=0\) 的根.类似于定义一个变量 \(x\) 的 \(\delta(x)\) ，我们可以引入三维 \(\delta\) 函数 \(\delta(r)\) ，这个函数除了在三维空间坐标的原点外，都是零，而其遍及全部空间的积分值是 1。显然我们可以用乘积 \(\delta(x)\delta(y)\delta(z)\) 来表示这样的一个函数。}：
 \begin{equation*}\archiveformula{\rho = \sum_{a} e_{a} \delta(\boldsymbol{r} - \boldsymbol{r}_{a}),}\tag{28.1}\label{eq:28.1}\end{equation*}
-
 此式对所有电荷求和，而 \(r_{a}\) 是电荷 \(e_{a}\) 的径矢.
 
 从电荷的定义可以知道，粒子的电荷是一个不变量，即是说，电荷与参考系的选择无关。另一方面，密度 \(\rho\) 一般来说并不是不变量，不变的仅仅是乘积 \(\rho dV\) 。
 
 用 \(\mathrm{d}x^{i}\) 乘等式 \(\mathrm{d}e = \rho \mathrm{d}V\) 的两边得
 \begin{equation*}\archiveformula{\mathrm{d} e \mathrm{d} x^{i} = \rho \mathrm{d} V \mathrm{d} x^{i} = \rho \mathrm{d} V \mathrm{d} t \frac{\mathrm{d} x^{i}}{\mathrm{d} t}.}\end{equation*}
+左边是一个四维矢量（因为 \(de\) 是一个标量，而 \(\mathrm{d}x^{i}\) 是一个四维矢量）。这就意味着右边也是一个四维矢量。但 \(\mathrm{d}V\mathrm{d}t\) 应当是一个标量，所以 \(\rho (\mathrm{d}x^{i} / \mathrm{d}t)\) 是一个四维矢量. 这个矢量（我们用 \(j^{i}\) 来表示）称为四维电流矢量\termEN{current four-vector}：
 
-左边是一个四维矢量（因为 \(de\) 是一个标量，而 \(\mathrm{d}x^{i}\) 是一个四维矢量）。这就意味着右边也是一个四维矢量。但 \(\mathrm{d}V\mathrm{d}t\) 应当是一个标量，所以 \(\rho (\mathrm{d}x^{i} / \mathrm{d}t)\) 是
+% 已合并至对应原文。
+% 已合并至对应原文。
 
-① \(\delta\) 函数 \(\delta(x)\) 可定义如下：当 \(x \neq 0\) 时， \(\delta(x) = 0\) ；当 \(x = 0\) 时， \(\delta(0) = \infty\) ，且使得积分
-\begin{equation*}\archiveformula{\int_{- \infty}^{+ \infty} \delta(x) d x = 1.}\tag{1}\end{equation*}
+% 已合并至对应原文。
+% 已合并至对应原文。
+% 已合并至对应原文。
+% 已合并至对应原文。
+% 已合并至对应原文。
 
-从这个定义，可以推断出下面的特性：假如 \(f(x)\) 是任意的一个连续函数，那么
-\begin{equation*}\archiveformula{\int_{- \infty}^{+ \infty} f (x) \delta(x - a) \mathrm{d} x = f (a);}\tag{2}\end{equation*}
-其中一个特殊情况是
-\begin{equation*}\archiveformula{\int_{- \infty}^{+ \infty} f (x) \delta(x) \mathrm{d} x = f (0)}\tag{3}\end{equation*}
+% 已合并至对应原文。
+% 已合并至对应原文。
+% 已合并至对应原文。
+% 已合并至对应原文。
 
-（自然，积分限不一定是 \(\pm \infty\) ，积分的区间可以是任何包含 \(\delta\) 函数不为零的点的范围）.
-
-我们再写出两个 \(\delta\) 函数的等式. 这两个等式的意思是, 它们的左右两边在积分号内作因子时给出同样的结果:
-\begin{equation*}\archiveformula{\delta(- x) = \delta(x), \quad \delta(a x) = \frac{1}{| a |} \delta(x).}\tag{4}\end{equation*}
-\begin{equation*}\archiveformula{\delta[ \varphi (x) ] = \sum_{i} \frac{1}{| \varphi^{\prime} (a_{i}) |} \delta(x - a_{i}),}\tag{5}\end{equation*}
-式中 \(\varphi(x)\) 是单值函数（其逆并不单值）而 \(a_{i}\) 是方程 \(\varphi(x)=0\) 的根.
-
-类似于定义一个变量 \(x\) 的 \(\delta(x)\) ，我们可以引入三维 \(\delta\) 函数 \(\delta(r)\) ，这个函数除了在三维空间坐标的原点外，都是零，而其遍及全部空间的积分值是 1。显然我们可以用乘积 \(\delta(x)\delta(y)\delta(z)\) 来表示这样的一个函数。
-
-\archivenote{\(\varphi (x)\)}
-\archivenote{x}
-
-\archivenote{\(\delta(x)\)}
-
-\archivenote{最后那个等式是如下更普遍关系的特例：}
-
+% 已合并至对应原文。
+% 已合并至对应原文。
+% 已合并至对应原文。
+% 已合并至对应原文。
+% 已合并至对应原文。
 % Source PDF p. 92
-一个四维矢量. 这个矢量（我们用 \(j^{i}\) 来表示）称为四维电流矢量：
+% 已合并至对应原文。
 \begin{equation*}\archiveformula{j^{i} = \rho \frac{\mathrm{d} x^{i}}{\mathrm{d} t}.}\tag{28.2}\label{eq:28.2}\end{equation*}
-
-这个矢量的空间分量构成电流密度矢量，
+这个矢量的空间分量构成电流密度\termEN{current density}矢量，
 \begin{equation*}\archiveformula{\boldsymbol{j} = \rho \boldsymbol{v},}\tag{28.3}\label{eq:28.3}\end{equation*}
 其中 \(\pmb{v}\) 是处于给定点的电荷的速度. 四维矢量 \eqref{eq:28.2} 的时间分量是 \(c\rho\). 因此,
 \begin{equation*}\archiveformula{j^{i} = (c \rho , j).}\tag{28.4}\label{eq:28.4}\end{equation*}
 
-全部空间中的总电荷等于遍及全部空间的积分 \(\int \rho \mathrm{d}V\).我们可以将这个积分写成四维形式：
+全部空间中的总电荷\termEN{total charge}等于遍及全部空间的积分 \(\int \rho \mathrm{d}V\).我们可以将这个积分写成四维形式：
 \begin{equation*}\archiveformula{\int \rho \mathrm{d} V = \frac{1}{c} \int j^{0} \mathrm{d} V = \frac{1}{c} \int j^{i} \mathrm{d} S_{i},}\tag{28.5}\label{eq:28.5}\end{equation*}
 其中积分应该遍及整个与 \(x^0\) 轴垂直的四维空间的超平面（这个积分显然就是遍及整个三维空间的积分）。一般说来，遍及一个任意超曲面取的积分
 \begin{equation*}\archiveformula{\frac{1}{c} \int j^{i} \mathrm{d} S_{i}}\end{equation*}
@@ -59,12 +50,9 @@
 
 我们将四维电流矢量引入作用量的表达式\eqref{eq:27.7}，并对该式中的第二项进行变换。引入以密度 \(\rho\) 连续分布的电荷来代替点电荷 e，我们必须将该项写成
 \begin{equation*}\archiveformula{- \frac{1}{c} \int \rho A_{i} \mathrm{d} x^{i} \mathrm{d} V,}\end{equation*}
-
 用遍及整个体积的积分来代替电荷之和. 将其改写成形式
 \begin{equation*}\archiveformula{- \frac{1}{c} \int \rho \frac{\mathrm{d} x^{i}}{\mathrm{d} t} A_{i} \mathrm{d} V \mathrm{d} t,}\end{equation*}
-
 我们看出这一项等于
 \begin{equation*}\archiveformula{- \frac{1}{c^{2}} \int A_{i} j^{i} \mathrm{d} \Omega .}\end{equation*}
-
 因此作用量 \(S\) 取下面的形式：
 \begin{equation*}\archiveformula{S = - \sum \int m c \mathrm{d} s - \frac{1}{c^{2}} \int A_{i} j^{i} \mathrm{d} \Omega - \frac{1}{16 \pi c} \int F_{i k} F^{i k} \mathrm{d} \Omega .}\tag{28.6}\label{eq:28.6}\end{equation*}

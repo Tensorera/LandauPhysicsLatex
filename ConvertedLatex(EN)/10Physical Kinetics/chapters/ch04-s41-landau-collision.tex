@@ -4,7 +4,7 @@
 THE study of the properties of plasmas, with collisions between particles taken into account, must start with the derivation of the transport equation for the electron and ion distribution functions.
 
 The specific feature of this case is the slow decrease of the Coulomb interaction forces between charged particles. If the Boltzmann collision integral is used as it stands, the result is that the integrals diverge for large distances between the colliding particles. This means that distant encounters are important. At large distances, the particles are deflected with only a slight change in their momenta. The collision integral can consequently be put in a form similar to that which it has in the Fokker-Planck equation. In contrast to this, however, the collision integral is no longer linear in the required distribution functions. But the relative smallness of the changes of momentum in collisions certainly means that the process described by the collision integral may be treated as diffusion in momentum space. Accordingly, it may be written as
-\begin{equation*}\archiveformula{C (f) = - \operatorname{div}_{p} s = - \partial s_{0} / \partial p_{a},}\end{equation*}
+\begin{equation*}\archiveformula{C (f) = - \operatorname{div}_{p} s = - \partial s_{\alpha} / \partial p_{\alpha},}\end{equation*}
 where s is the particle flux in momentum space. The problem is to express this flux in terms of the distribution functions.
 
 We write as
@@ -14,24 +14,20 @@ the number of collisions occurring per unit time between a particle with momentu
 it depends, of course, also on the types of particle involved. By virtue of the principle of detailed balancing \eqref{eq:2.8}, the function w is symmetrical with regard to the interchange of the initial and final particles:
 % Source PDF p. 178
 \begin{equation*}\archiveformula{w (\mathbf{p} + \frac{1}{2} \mathbf{q}, \mathbf{p}^{\prime} - \frac{1}{2} \mathbf{q}; \mathbf{q}) = w (\mathbf{p} + \frac{1}{2} \mathbf{q}, \mathbf{p}^{\prime} - \frac{1}{2} \mathbf{q}; - \mathbf{q}).}\tag{41.1}\label{eq:41.1}\end{equation*}
-
 The function w contains a delta-function factor which expresses the conservation of energy in collisions (the conservation of momentum has already been taken into account).
 
-Let us consider a unit area at some point p in momentum space (of particles of a given kind), perpendicular to the \(p_{e}\) -axis. By definition, the flux component \(s_{e}\) is the excess of particles (of that kind) crossing this area from left to right per unit time over those crossing it from right to left. The movement in momentum space is due to collisions. If a particle receives in a collision an \(\alpha\) -component of momentum equal to \(q_{e} (>0)\), the result of such collisions will be for those particles to cross the area from left to right whose values of this component before the collision were from \(p_{e} - q_{e}\) to \(p_{w}\). Hence the total number of particles crossing the area from left to right is
-\begin{equation*}\archiveformula{\sum \int_{q_{n} > 0} d^{3} q \int d^{3} p^{\prime} \int_{p_{n} - q_{n}}^{p_{n}} w (\mathbf{p} + \frac{1}{2} \mathbf{q}, \mathbf{p}^{\prime} - \frac{1}{2} \mathbf{q}; \mathbf{q}) f (\mathbf{p}) f^{\prime} (\mathbf{p}^{\prime}) d p_{n}.}\end{equation*}
-
+Let us consider a unit area at some point p in momentum space (of particles of a given kind), perpendicular to the \(p_{\alpha}\) -axis. By definition, the flux component \(s_{\alpha}\) is the excess of particles (of that kind) crossing this area from left to right per unit time over those crossing it from right to left. The movement in momentum space is due to collisions. If a particle receives in a collision an \(\alpha\) -component of momentum equal to \(q_{\alpha} (>0)\), the result of such collisions will be for those particles to cross the area from left to right whose values of this component before the collision were from \(p_{\alpha} - q_{\alpha}\) to \(p_{\alpha}\). Hence the total number of particles crossing the area from left to right is
+\begin{equation*}\archiveformula{\sum \int_{q_{\alpha} > 0} d^{3} q \int d^{3} p^{\prime} \int_{p_{\alpha} - q_{\alpha}}^{p_{\alpha}} w (\mathbf{p} + \frac{1}{2} \mathbf{q}, \mathbf{p}^{\prime} - \frac{1}{2} \mathbf{q}; \mathbf{q}) f (\mathbf{p}) f^{\prime} (\mathbf{p}^{\prime}) d p_{\alpha}.}\end{equation*}
 The summation is taken over all types of particle to which the primed quantities refer (including, of course, the given type to which the unprimed quantities refer). Similarly, the number of particles crossing that area from right to left may be written
 \begin{equation*}\archiveformula{\sum \int_{q_{\alpha} > 0} d^{3} q \int d^{3} p^{\prime} \int_{p_{\alpha} - q_{\alpha}}^{p_{\alpha}} w (\mathbf{p} + \frac{1}{2} \mathbf{q}, \mathbf{p}^{\prime} - \frac{1}{2} \mathbf{q}; - \mathbf{q}) f (\mathbf{p} + \mathbf{q}) f^{\prime} (\mathbf{p}^{\prime} - \mathbf{q}) d p_{\alpha}.}\end{equation*}
 
 Because of \eqref{eq:41.1}, the functions \(w\) in the two integrals are the same. The difference of these integrals therefore has in the integrand the difference
-\begin{equation*}\archiveformula{f (\mathbf{p}) f^{\prime} \left(\mathbf{p}^{\prime}\right) - f (\mathbf{p} + \mathbf{q}) f^{\prime} \left(\mathbf{p}^{\prime} - \mathbf{q}^{\prime}\right).}\end{equation*}
+\begin{equation*}\archiveformula{f (\mathbf{p}) f^{\prime} \left(\mathbf{p}^{\prime}\right) - f (\mathbf{p} + \mathbf{q}) f^{\prime} \left(\mathbf{p}^{\prime} - \mathbf{q}\right).}\end{equation*}
 
 We now use the fact that the momentum transfer q is small (more precisely, that the values of q important in the integrals are small in comparison with p and \(p'\) ). Expanding the above difference in powers of q, we find as far as the first-order terms
 \begin{equation*}\archiveformula{\left[ - \frac{\partial f (\mathbf{p})}{\partial p_{\beta}} f^{\prime} (\mathbf{p}^{\prime}) + f (\mathbf{p}) \frac{\partial f^{\prime} (\mathbf{p}^{\prime})}{\partial p_{\beta}^{\prime}} \right] q_{\beta}.}\end{equation*}
-
 We can then, to the same accuracy, put in the integrands
 \begin{equation*}\archiveformula{w (\mathbf{p} + \frac{1}{2} \mathbf{q}, \mathbf{p}^{\prime} - \frac{1}{2} \mathbf{q}; \mathbf{q}) \approx w (\mathbf{p}, \mathbf{p}^{\prime}; \mathbf{q}).}\end{equation*}
-
 The integration over \(dp_{\alpha}\), which covers the short range from \(p_{\alpha} - q_{\alpha}\) to \(p_{\alpha}\), may be replaced by a simple multiplication by the length \(q_{\alpha}\) of this range. The result is
 \begin{equation*}\archiveformula{s_{\alpha} = \sum \int_{q_{\alpha} > 0} d^{3} q \int w (\mathbf{p}, \mathbf{p}^{\prime}; \mathbf{q}) \left[ f (\mathbf{p}) \frac{\partial f^{\prime} (\mathbf{p}^{\prime})}{\partial p_{\beta}^{\prime}} - f^{\prime} (\mathbf{p}^{\prime}) \frac{\partial f (\mathbf{p})}{\partial p_{\beta}} \right] q_{\alpha} q_{\beta} d^{3} p^{\prime}.}\tag{41.2}\label{eq:41.2}\end{equation*}
 
@@ -40,19 +36,16 @@ Because of \eqref{eq:41.1}, \(w(\mathbf{p}, \mathbf{p}'; \mathbf{q})\) is an eve
 
 In rewriting \eqref{eq:41.2} we also express w in terms of the collision cross-section by
 \begin{equation*}\archiveformula{w d^{3} q = | \mathbf{v} - \mathbf{v}^{\prime} | d \sigma .}\end{equation*}
-
 As already explained in connection with the form \eqref{eq:3.9} for the collision integral, we can then suppose that the number of independent integrations has already been decreased by using the law of conservation of energy. Thus the momentum flux in the momentum space of particles of each type is
 \begin{equation*}\archiveformula{s_{\alpha} = \sum \int \left[ f (\mathbf{p}) \frac{\partial f^{\prime} (\mathbf{p}^{\prime})}{\partial p_{\beta}^{\prime}} - f^{\prime} (\mathbf{p}^{\prime}) \frac{\partial f (\mathbf{p})}{\partial p_{\beta}} \right] B_{\alpha \beta} d^{3} p^{\prime},}\tag{41.3}\label{eq:41.3}\end{equation*}
 where
 \begin{equation*}\archiveformula{B_{\alpha \beta} = \frac{1}{2} \int q_{\alpha} q_{\beta} | \mathbf{v} - \mathbf{v}^{\prime} | d \sigma .}\tag{41.4}\label{eq:41.4}\end{equation*}
-
 It remains to calculate the quantities \(B_{\alpha \beta}\) for collisions of particles with Coulomb interaction.
 
 For a deviation through a small angle, the change q in the momentum of the colliding particles is perpendicular to their relative velocity \(v-v'\). The tensor \(B_{\alpha\beta}\) also is therefore transverse to this vector:
 \begin{equation*}\archiveformula{B_{\alpha \beta} (v_{\beta} - v_{\beta}^{\prime}) = 0.}\tag{41.5}\label{eq:41.5}\end{equation*}
-
 It may be noted at once that this automatically ensures the vanishing of the fluxes \eqref{eq:41.3} for an equilibrium distribution of all the particles. With Maxwellian distributions \(f\) and \(f'\) (having the same temperature \(T\) ), the integrand in \eqref{eq:41.3} becomes
-\begin{equation*}\archiveformula{(f f^{\prime} / T) (v_{\beta}^{\prime} - v_{\beta}) B_{e \beta} = 0.}\end{equation*}
+\begin{equation*}\archiveformula{(f f^{\prime} / T) (v_{\beta}^{\prime} - v_{\beta}) B_{\alpha \beta} = 0.}\end{equation*}
 
 The vector \(v-v'\) is also the only vector on which the tensor \(B_{\alpha\beta}\) can depend. Such a tensor, transverse to \(v-v'\), must have the form
 \begin{equation*}\archiveformula{B_{\alpha \beta} = \frac{1}{2} B \left[ \delta_{\alpha \beta} - \frac{(v_{\alpha} - v_{\alpha}^{\prime}) (v_{\beta} - v_{\beta}^{\prime})}{(\mathbf{v} - \mathbf{v}^{\prime})^{2}} \right],}\end{equation*}
@@ -68,43 +61,36 @@ is the transport cross-section. The differential cross-section for small-angle s
 \begin{equation*}\archiveformula{d \sigma \approx \frac{4 (e e^{\prime})^{2} d o}{\mu^{2} (\mathbf{v} - \mathbf{v}^{\prime})^{4} \chi^{4}} \approx \frac{8 \pi (e e^{\prime})^{2}}{\mu^{2} (\mathbf{v} - \mathbf{v}^{\prime})^{4}} \frac{d \chi}{\chi^{3}},}\tag{41.6}\label{eq:41.6}\end{equation*}
 where \(e\) and \(e'\) are the charges on the colliding particles. Hence the transport cross-section is
 \begin{equation*}\archiveformula{\sigma_{t} = \frac{4 \pi (e e^{\prime})^{2}}{\mu^{2} (\mathbf{v} - \mathbf{v}^{\prime})^{4}} L, \quad L = \int d \chi / \chi .}\tag{41.7}\label{eq:41.7}\end{equation*}
-
 The value of \(B_{\alpha\beta}\) is consequently
 \begin{equation*}\archiveformula{B_{\alpha \beta} = \frac{2 \pi (e e^{\prime})^{2}}{| \mathbf{v} - \mathbf{v}^{\prime} |} L \left[ \delta_{\alpha \beta} - \frac{(v_{\alpha} - v_{\alpha}^{\prime}) (v_{\beta} - v_{\beta}^{\prime})}{(\mathbf{v} - \mathbf{v}^{\prime})^{2}} \right].}\tag{41.8}\label{eq:41.8}\end{equation*}
 
-The integral \(L\) is logarithmically divergent. The divergence at the lower limit has a physical cause—the slowness of the decrease of the Coulomb forces, which leads to a high probability of small-angle scattering. In reality, however, in an electrically neutral plasma the Coulomb field of a particle at sufficiently large distances is screened by other charges; let \(\chi_{\text{non}}\) denote the order of magnitude of the smallest angles for which the scattering can still be regarded as Coulomb scattering. The divergence at the upper limit arises simply because all formulae have been written on the assumption of small angles, and cease to be valid when \(\chi = 1\). Since a logarithm of a large argument is fairly insensitive to small changes in that argument, we can take the limits of integration from estimates of their orders of magnitude, writing
+The integral \(L\) is logarithmically divergent. The divergence at the lower limit has a physical cause—the slowness of the decrease of the Coulomb forces, which leads to a high probability of small-angle scattering. In reality, however, in an electrically neutral plasma the Coulomb field of a particle at sufficiently large distances is screened by other charges; let \(\chi_{\min}\) denote the order of magnitude of the smallest angles for which the scattering can still be regarded as Coulomb scattering. The divergence at the upper limit arises simply because all formulae have been written on the assumption of small angles, and cease to be valid when \(\chi = 1\). Since a logarithm of a large argument is fairly insensitive to small changes in that argument, we can take the limits of integration from estimates of their orders of magnitude, writing
 \begin{equation*}\archiveformula{L = \log (1 / \chi_{\min}).}\tag{41.9}\label{eq:41.9}\end{equation*}
-
 This quantity is called the Coulomb logarithm. It must be stressed at once that such a method of determining it restricts the whole discussion to what is called logarithmic accuracy, which neglects quantities small compared not only with the large quantity \(1/\chi_{min}\) but also with its logarithm.
 
-A practical estimate of \(\chi_{min}\) depends on whether the scattering of particles is to be described in classical or quantum-mechanical terms; the expression \eqref{eq:41.8} itself is valid in either case, since purely Coulomb scattering is described by the Rutherford formula in both classical and quantum mechanics. †
+A practical estimate of \(\chi_{min}\) depends on whether the scattering of particles is to be described in classical or quantum-mechanical terms; the expression \eqref{eq:41.8} itself is valid in either case, since purely Coulomb scattering is described by the Rutherford formula in both classical and quantum mechanics.\footnote{Here, and in all analogous places below, \(\bar{v}_{rel}\) is the mean relative velocity \(|\mathbf v-\mathbf v'|\) of the two particles. If they are of the same type it is the mean value \(\bar{v}\); if they are of different types, it is the larger of \(\bar{v}\) and \(\bar{v}'\).}
 
 In the quantum case, the exchange effect has to be taken into account in the scattering of like particles (electrons). This effect does not, however, alter the limiting form \eqref{eq:41.6} of the cross-section at small angles.
 
 % Source PDF p. 181
-The Coulomb field of a particle in a plasma is screened at distances of the order of the Debye length \(a\). In the classical case, \(\chi_{min}\) is defined as the scattering angle for a passage at impact parameter \(\sim a\). The corresponding momentum change \(q \sim |ee'|\big| / a\bar{v}_{\mathrm{rel}}\) the product of the force \(\sim |ee'|\big| / a^2\) and the transit time \(\sim a / \bar{v}_{\mathrm{rel}}\). Dividing \(q\) by the momentum \(\sim \mu \bar{v}_{\mathrm{rel}}\), we have \(\chi_{min} \sim |ee'|\big| / a\mu \bar{v}_r^2\). The condition for classical scattering is \(|ee'| / \bar{h}_{\mathrm{rel}} > 1\); see QM, § 127. Thus we have
+The Coulomb field of a particle in a plasma is screened at distances of the order of the Debye length \(a\). In the classical case, \(\chi_{min}\) is defined as the scattering angle for a passage at impact parameter \(\sim a\). The corresponding momentum change \(q \sim |ee'| / a\bar{v}_{\mathrm{rel}}\) the product of the force \(\sim |ee'| / a^2\) and the transit time \(\sim a / \bar{v}_{\mathrm{rel}}\). Dividing \(q\) by the momentum \(\sim \mu \bar{v}_{\mathrm{rel}}\), we have \(\chi_{min} \sim |ee'| / a\mu \bar{v}_r^2\). The condition for classical scattering is \(|ee'| / \hbar \bar{v}_{\mathrm{rel}} \gg 1\); see QM, § 127. Thus we have
 \begin{equation*}\archiveformula{L = \log (a \mu \bar{v}_{\text{ rel }}^{2} / | e e^{\prime} |) \quad \text{ with } \quad | e e^{\prime} | / \hbar \bar{v}_{\text{ rel }} \geqslant 1.}\tag{41.10}\label{eq:41.10}\end{equation*}
 
 In the opposite limiting case \([ee^{\prime}||\hbar|_{rel}\leq1]\), the scattering must be treated quantum-mechanically, using the Born approximation. The scattering cross-section in this case is expressed in terms of the Fourier component of the scattering potential with wave vector q/h. The contribution to this component from the screening charge “cloud” (with dimensions \(\sim a\) ) becomes small when \(q\hbar\geq1\); this is then the condition for purely Coulomb scattering. The angle \(\chi_{mn}\) is therefore found from the condition
-\begin{equation*}\archiveformula{q_{\min} a / \hbar \sim \mu \tilde{c} \chi_{\min} a / \hbar \sim 1.}\end{equation*}
-
+\begin{equation*}\archiveformula{q_{\min} a / \hbar \sim \mu \bar v_{\mathrm{rel}} \chi_{\min} a / \hbar \sim 1.}\end{equation*}
 In this case, then,
-\begin{equation*}\archiveformula{L = \log (\mu a \bar{e}_{\text{ rel }} / \hbar) \quad \text{ with } \quad | e e^{\prime} | / \hbar \bar{v}_{\text{ rel }} \ll 1.}\tag{41.11}\label{eq:41.11}\end{equation*}
-
+\begin{equation*}\archiveformula{L = \log (\mu a \bar{v}_{\text{ rel }} / \hbar) \quad \text{ with } \quad | e e^{\prime} | / \hbar \bar{v}_{\text{ rel }} \ll 1.}\tag{41.11}\label{eq:41.11}\end{equation*}
 When \(|ee'| \sim \hbar \bar{v}_{\text{rel}}\), the expressions \eqref{eq:41.10} and \eqref{eq:41.11} coincide, of course.
 
 Let us now write the final expression for the fluxes in momentum space by substituting \eqref{eq:41.8} in \eqref{eq:41.3}:
 \begin{equation*}\archiveformula{s_{\alpha} = \sum 2 \pi (e e^{\prime})^{2} L \int \left(f \frac{\partial f^{\prime}}{\partial p_{\beta}^{\prime}} - f^{\prime} \frac{\partial f}{\partial p_{\beta}}\right) \frac{(\mathbf{v} - \mathbf{v}^{\prime})^{2} \delta_{\alpha \beta} - (v_{\alpha} - v_{\alpha}^{\prime}) (v_{\beta} - v_{\beta}^{\prime})}{| \mathbf{v} - \mathbf{v}^{\prime} |^{3}} d^{3} p^{\prime}.}\tag{41.12}\label{eq:41.12}\end{equation*}
-
 The corresponding transport equations are
 \begin{equation*}\archiveformula{\frac{\partial f}{\partial t} + \mathbf{v} \cdot \frac{\partial f}{\partial \mathbf{r}} + e (\mathbf{E} + \mathbf{v} \times \mathbf{B} / c) \cdot \frac{\partial f}{\partial \mathbf{p}} = - \operatorname{div}_{\mathbf{p}} s,}\tag{41.13}\label{eq:41.13}\end{equation*}
 where e is the charge on the particles to which f relates, i.e. - e for electrons and ze for ions. The collision integral in the logarithmic approximation for a gas with Coulomb interaction between the particles was determined by L. D. Landau (1936).
 
-The validity of the Landau collision integral depends on the fulfilment of certain conditions. The characteristic lengths \(1 / k\) over which the distribution function varies significantly must be large compared with the screening radius \(a\), and the characteristic times \(1 / \omega\) must be large compared with \(a / \theta_{rel}\); in the logarithmic approximation, however, it is sufficient in practice if these conditions are satisfied
-
-\archivenote{† Here, and in all analogous places below, \(\tilde{e}_{rel}\) is the mean relative velocity \(|v-v|\) of the two particles. If they are of the same type it is the mean value \(\tilde{e}\); if they are of different types, it is the larger of \(\tilde{e}\) and \(\tilde{e}'\).}
-
+The validity of the Landau collision integral depends on the fulfilment of certain conditions. The characteristic lengths \(1 / k\) over which the distribution function varies significantly must be large compared with the screening radius \(a\), and the characteristic times \(1 / \omega\) must be large compared with \(a / \bar v_{\mathrm{rel}}\); in the logarithmic approximation, however, it is sufficient in practice if these conditions are satisfied
+% Note attached at its original reference.
 % Source PDF p. 182
-in the weak form
+\phantomsection\label{eq:landau-validity}in the weak form
 \begin{equation*}\archiveformula{k a <   1, \quad \omega <   \bar{v}_{\text{ rel }} / a,}\end{equation*}
 with < in place of \(\ll\).

@@ -3,18 +3,16 @@
 % Source PDF p. 237
 如果运动等离体中特征空间尺度 L 远大于平均自由程
 \begin{equation*}\archiveformula{L > > l,}\tag{58.1}\label{eq:58.1}\end{equation*}
-
 我们可以认为，在等离体的任何小区域内，由于碰撞建立起了具有（对于电子和离子为相同的）温度、压强等局域值的热力学平衡。在这种情况下，等离体的运动可以用宏观流体力学方程描述。
 
 磁流力学方程已经在第八卷，§51中给出，但是那里曾经假设介质的动理系数(黏度和热导率)不依赖于磁场。在等离体中要使这点为正确，下列条件是必要的：
 \begin{equation*}\archiveformula{\nu_{\mathrm{i}} > > \omega_{B \mathrm{i}}, \quad \nu_{\mathrm{e}} > > \omega_{B \mathrm{e}}}\end{equation*}
-
 (其中第二个可从第一个得出). 这些条件经常是太苛刻, 因此必须推导不受上述限制的流体力学方程\footnote{而且, 第八卷, §51 的方程中省略了代表温差电效应的项.}.
 
 关于质量密度 \(\rho\) 的连续性方程, 当然, 照常保持不变
 \begin{equation*}\archiveformula{\frac{\partial \rho}{\partial t} + \nabla \cdot \rho \boldsymbol{V} = 0,}\tag{58.2}\label{eq:58.2}\end{equation*}
 其中 V 是宏观速度. 关于纳维 - 斯托克斯方程:
-\begin{equation*}\archiveformula{\rho \left[ \frac{\partial V_{\alpha}}{\partial t} + (\boldsymbol{V} \cdot \nabla) V_{\alpha} \right] + \frac{\partial P}{\partial x_{\alpha}} - \frac{1}{c} (\boldsymbol{j} \times \boldsymbol{B})_{\alpha} = - \frac{\partial \sigma^{\prime} {}_{\alpha \beta}}{\partial x_{\beta}},}\tag{58.3}\label{eq:58.3}\end{equation*}
+\begin{equation*}\archiveformula{\rho \left[ \frac{\partial V_{\alpha}}{\partial t} + (\boldsymbol{V} \cdot \nabla) V_{\alpha} \right] + \frac{\partial P}{\partial x_{\alpha}} - \frac{1}{c} (\boldsymbol{j} \times \boldsymbol{B})_{\alpha} =  \frac{\partial \sigma^{\prime} {}_{\alpha \beta}}{\partial x_{\beta}},}\tag{58.3}\label{eq:58.3}\end{equation*}
 和关于能量守恒方程：
 \begin{equation*}\archiveformula{\begin{array}{l} \frac{\partial}{\partial t} \left(\frac{\rho V^{2}}{2} + \rho U + \frac{B^{2}}{8 \pi}\right) = \\ = - \nabla \cdot \left[ \rho V \left(\frac{V^{2}}{2} + W\right) - \symbf{\sigma}^{\prime} \cdot V + \frac{c}{4 \pi} E \times B + q \right], \end{array}}\tag{58.4}\label{eq:58.4}\end{equation*}
 
@@ -23,12 +21,10 @@
 % Source PDF p. 238
 关于方程\eqref{eq:58.3}应该作出下列评注．这个方程考虑到磁场对等离体所施加的力(左边最后一项)，但是没有考虑电场所施加的力
 \begin{equation*}\archiveformula{e (z N_{i} - N_{c}) E.}\end{equation*}
-
 这种处理在这里证明是正确的,因为由条件\eqref{eq:58.1}可见,更有 \(L >> a\),从而等离体是准中性的,以致我们可以令 \(zN_{i} = N_{e}\),等离体中没有任何未补偿电荷\footnote{这个论证是以不等式 \(l >> a\) 为基础的。应注意我们处处考虑的是全电离等离体。在部分电离等离体中，不等式 \(l >> a\) 不必要满足，因为平均自由程由于与中性原子的碰撞而减小。于是 \(l >> a\) 被认为是关于要使彻体电场力可忽略的附加必要条件。}.
 
 方程\eqref{eq:58.2}—\eqref{eq:58.4}必须补充以麦克斯韦方程组,对于准定常电磁场(因此位移电流可省略)它们是
 \begin{equation*}\archiveformula{\nabla \times \boldsymbol{E} = - \frac{1}{c} \frac{\partial \boldsymbol{B}}{\partial t}, \quad \nabla \cdot \boldsymbol{B} = 0, \nabla \times \boldsymbol{B} = \frac{4 \pi}{c} \boldsymbol{j}.}\tag{58.5}\label{eq:58.5}\end{equation*}
-
 应注意所谓准定常场意味着其变化频率 \(\omega << c / L\) 。同时，可变磁场所感生的电场是 \(E \sim \omega LB / c << B\) ；因此之故，在\eqref{eq:58.4}中我们只需包括磁场能密度而无需包括电场的。而且，忽略位移电流是与等离体的准中性假设一致的：\eqref{eq:58.5}的最后一个方程蕴含 \(\nabla \cdot j = 0\) 。
 
 最后,需要表达“广义欧姆定律”的方程:
@@ -38,14 +34,12 @@
 在准中性等离体中, 电子和离子组分的相对浓度是给定常数 \((N_{\mathrm{e}} / N_{\mathrm{i}} = z)\). 因此只有温度和压强是独立热力学变量; 将 \(F\) 和 \(q\) 用这些变量的梯度 (和电流 \(j\) ) 表达的问题形式上与金属中磁场电流热流效应\footnote{英文为 thermogalvanomagnetic effects, 指同时存在电场和磁场以及温度梯度情况下, 电流和热流的流动引起的各种效应, 通常分别称为磁场电流效应 (galvanomagnetic effects) 和磁场热流效应 (thermomagnetic effects). ——译者注.}理论中的同样问题是相同的 (见第八卷, §25)\footnote{我们再次提醒, 讨论涉及的是全电离等离体. 存在几种类型重粒子(各种离子, 中性原子)的情况下, 会使得必须考虑相应的扩散过程.}.
 
 一方面，j 和 q，以及另一方面，场和热力学量的梯度，它们之间的关系，写成
-
 % Source PDF p. 239
 \eqref{eq:44.12} 和 \eqref{eq:44.13} 的推广形式是：
 \begin{equation*}\archiveformula{F_{\alpha} + \frac{1}{e} \frac{\partial \mu_{e}}{\partial x_{\alpha}} = \sigma_{\alpha \beta}^{- 1} j_{\beta} + \alpha_{\alpha \beta} \frac{\partial T}{\partial x_{\beta}},}\tag{58.7}\label{eq:58.7}\end{equation*}
 \begin{equation*}\archiveformula{q_{\alpha} = - \frac{\mu_{e}}{e} j_{\alpha} + \beta_{\alpha \beta} j_{\beta} - \kappa_{\alpha \beta} \frac{\partial T}{\partial x_{\beta}}.}\tag{58.8}\label{eq:58.8}\end{equation*}
 这里 \(\mu_{\mathrm{e}}\) 是电子化学势，张量 \(\sigma'_{\alpha \beta},\allowbreak \alpha_{\alpha \beta},\allowbreak \beta_{\alpha \beta}\) 依赖于磁场 \(B\) 作为参量。\eqref{eq:58.8}左边没有 \(-\varphi j\) 项（比较\eqref{eq:44.13})归因于这样的事实，这早已通过能流密度中的坡印亭矢量而包括在\eqref{eq:58.4}中，通过利用麦克斯韦方程组\eqref{eq:58.5}来变换其散度就可很容易得到确认。在定态情况（\hyperref[sec:44]{\S~44}），我们有
 \begin{equation*}\archiveformula{- \nabla \cdot \frac{c}{4 \pi} \boldsymbol{E} \times \boldsymbol{B} = \frac{\partial}{\partial t} \frac{B^{2}}{8 \pi} + \boldsymbol{j} \cdot \boldsymbol{E} = \frac{\partial}{\partial t} \frac{B^{2}}{8 \pi} - \nabla \cdot (\varphi \boldsymbol{j}).}\end{equation*}
-
 因此，\eqref{eq:58.8}中能流 \(\pmb{q}\) 早已把通过粒子的能量传递 \(-e\varphi\) 排除在外.
 
 根据昂萨格原理,关系式\eqref{eq:58.7}和\eqref{eq:58.8}中的系数满足下列关系:
@@ -54,7 +48,6 @@
 
 因为 B 是唯一可资用矢量参量, 张量对方向 b = B / B 的依存关系可写成一般形式
 \begin{equation*}\archiveformula{\alpha_{\alpha \beta} (\boldsymbol{B}) = \alpha_{1} \delta_{\alpha \beta} + \alpha_{2} b_{\alpha} b_{\beta} + \alpha_{3} e_{\alpha \beta \gamma} b_{\gamma}}\tag{58.11}\label{eq:58.11}\end{equation*}
-
 (对于其它张量有类似结果), 其中标量系数 \(\alpha_{1}, \alpha_{2}, \alpha_{3}\) 是场 \(B\) 的函数; 这样的依存关系满足反演对称性条件 ( \(B\) 是一个轴矢量而其分量不受反演的影响, 像对真张量 \(\alpha_{\alpha\beta}\), 等的分量所要求的那样). 注意到 \eqref{eq:58.11} 形式的表达式自动满足关系式 \eqref{eq:58.9}, 而 \eqref{eq:58.10} 变成
 \begin{equation*}\archiveformula{\beta_{\alpha \beta} (\boldsymbol{B}) = T \alpha_{\alpha \beta} (\boldsymbol{B}).}\tag{58.12}\label{eq:58.12}\end{equation*}
 
@@ -64,14 +57,12 @@
 \begin{equation*}\archiveformula{\begin{array}{l} \boldsymbol{E} + \frac{1}{c} \boldsymbol{V} \times \boldsymbol{B} + \frac{1}{e N_{e}} \nabla P_{e} = \\ = \frac{\boldsymbol{j}_{\parallel}}{\sigma_{\parallel}} + \frac{\boldsymbol{j}_{\perp}}{\sigma_{\perp}} + \mathcal{R} (\boldsymbol{B} \times \boldsymbol{j}) + \alpha_{\parallel} (\nabla T)_{\parallel} + \alpha_{\perp} (\nabla T)_{\perp} + \mathcal{N} (\boldsymbol{B} \times \nabla T), \end{array}}\tag{58.13}\label{eq:58.13}\end{equation*}
 % Source PDF p. 240
 \begin{equation*}\archiveformula{\begin{array}{r l} & \boldsymbol{q} + \frac{w_{e}}{e} \boldsymbol{j} = \\ & = \alpha_{\parallel} T \boldsymbol{j}_{\parallel} + \alpha_{\perp} T \boldsymbol{j}_{\perp} + \mathcal{N} T (\boldsymbol{B} \times \boldsymbol{j}) - \kappa_{\parallel} (\nabla T)_{\parallel} - \kappa_{\perp} (\nabla T)_{\perp} + \mathcal{L} (\boldsymbol{B} \times \nabla T), \end{array}}\tag{58.14}\label{eq:58.14}\end{equation*}
-
 对系数(全都是 B 的函数)用了新记号,而下标 \(\parallel\) 和 \(\perp\) 表示相对于 B 为纵向和横向的矢量分量. \eqref{eq:58.13} 中系数 \(\alpha_{\parallel}\) 的定义与 \eqref{eq:58.7} 中的相差是这里包括了 \(s_{e}/e\). 系数 R, N 和 L 分别描述霍尔效应,能斯特效应和勒迪克-里吉效应. 还应注意, \eqref{eq:58.13} 中的 \(\mathcal{R}(B \times j)\) 项和 \eqref{eq:58.14} 中的 \(\mathcal{L}(B \times \nabla T)\) 项是非耗散动理效应, 它们并不出现在乘积 \(E \cdot j\) 和 \(q \cdot \nabla T\) 中, 因而并不引致熵的增加.
 
 至于黏性应力张量 \(\sigma'_{\alpha\beta}\), 则其通过宏观速度梯度表示的一般表达式早已在 \hyperref[sec:13]{\S~13} 中给出. 当应用于等离体时, 这个表达式由于两个第二黏度系数 \(\zeta\) 和 \(\zeta_1\) 变为零而稍微简化. 系数 \(\zeta\) 为零是所有单原子气体的一般性质, 等离体也属于这种气体. 没有 \(\zeta_1\) 项的原因将在下节中解释.
 
 为应用于等离体，\eqref{eq:13.18}中的余留项可方便地重新整理，考虑到在等离体中磁场一般对黏性有强烈影响（而不像在中性气体中那样只有弱影响）；从而区分寻常黏度系数 \(\eta\) 没有任何意义。这里我们用不同于\eqref{eq:13.18}的形式表述 \(\sigma'_{\alpha\beta}\) 仅在于用
 \begin{equation*}\archiveformula{\eta_{0} \left(3 b_{\alpha} b_{\beta} - \delta_{\alpha \beta}\right) \left(b_{\gamma} b_{\delta} V_{\gamma \delta} - \frac{1}{3} \nabla \cdot \boldsymbol{V}\right)}\tag{58.15}\label{eq:58.15}\end{equation*}
-
 代替带 \(\pmb{\eta}\) 的项, 其中 \(b = B / B\) (代替 \(\pmb{h}\) ); 见236页关于 \(\pmb{\eta}_0\) 的这个定义的适宜性的脚注.
 
 如果取 z 轴平行于 b，应力张量分量是

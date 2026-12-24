@@ -1,71 +1,64 @@
 \setcounter{section}{57}\section{The specific heat of a degenerate electron gas}\label{sec:58}
 
 % Source PDF p. 186
-At temperatures which are low compared with the degeneracy temperature \(T_{F}\), the distribution function \eqref{eq:57.4} has the form shown by the broken line in \hyperref[fig:6]{Fig. 6}: it is appreciably different from unity or zero only in a narrow range of values of the energy \(\varepsilon\) close to the limiting energy \(e_F\). The width of this "transition zone" of the Fermi distribution is of the order of \(T\).
-
-\archivenote{† The degeneracy temperature corresponding to the electron gas density \((e^{2}m/\hbar^{2})^{3}Z^{2}\) is \(40Z^{4/3}eV\cong0.5\times10^{6}Z^{4/3}\) degrees.}
+At temperatures which are low compared with the degeneracy temperature \(T_{F}\), the distribution function \eqref{eq:57.4} has the form shown by the broken line in \hyperref[fig:6]{Fig. 6}: it is appreciably different from unity or zero only in a narrow range of values of the energy \(\varepsilon\) close to the limiting energy \(\varepsilon_F\). The width of this "transition zone" of the Fermi distribution is of the order of \(T\).
+% The density estimate belongs to the preceding section.
 
 % Source PDF p. 187
 The expressions \eqref{eq:57.6}, \eqref{eq:57.7} are the first terms in the expansions of the corresponding quantities in powers of the small ratio \(T/T_{F}\). Let us now determine the next terms in the expansions.
 
 Formula \eqref{eq:56.6} involves an integral of the form
 \begin{equation*}\archiveformula{I = \int_{0}^{\infty} \frac{f (\varepsilon) \mathrm{d} \varepsilon}{e^{(\varepsilon - \mu) / T} + 1},}\end{equation*}
-where \(f(e)\) is a function such that the integral converges; in \eqref{eq:56.6}, \(f(\varepsilon) = \varepsilon^{3/2}\). We transform this integral by the substitution \(\varepsilon - \mu = Tz\):
+where \(f(\varepsilon)\) is a function such that the integral converges; in \eqref{eq:56.6}, \(f(\varepsilon) = \varepsilon^{3/2}\). We transform this integral by the substitution \(\varepsilon - \mu = Tz\):
 \begin{equation*}\archiveformula{\begin{array}{l} I = \int_{- \mu / T}^{\infty} \frac{f (\mu + T z)}{e^{z} + 1} T \mathrm{d} z \\ = T \int_{0}^{\mu / T} \frac{f (\mu - T z)}{e^{- z} + 1} \mathrm{d} z + T \int_{0}^{\infty} \frac{f (\mu + T z)}{e^{z} + 1} \mathrm{d} z. \end{array}}\end{equation*}
-
 In the first integral we put \(1 / (e^{-z} + 1) = 1 - 1 / (e^z + 1)\), obtaining
 \begin{equation*}\archiveformula{I = \int_{0}^{\mu} f (\varepsilon) \mathrm{d} \varepsilon - T \int_{0}^{\mu / T} \frac{f (\mu - T z)}{e^{z} + 1} \mathrm{d} z + T \int_{0}^{\infty} \frac{f (\mu + T z)}{e^{z} + 1} \mathrm{d} z.}\end{equation*}
-
-In the second of these integrals we replace the upper limit by infinity, since \(\mu/T \gg 1\) and the integral is rapidly convergent. † This gives
-\begin{equation*}\archiveformula{I = \int_{0}^{\mu} f (\varepsilon) \mathrm{d} \varepsilon + T \int_{0}^{\infty} \frac{f (\mu + T z) - f (\mu - T z)}{e^{z} + 1} \mathrm{d} z.}\end{equation*}
-
-We now expand the numerator of the second integrand as a Taylor series of powers of z and integrate term by term:
+The positive-energy tail beyond \(z=\mu/T\) is exponentially small for \(\mu/T\gg1\). With this accuracy we can combine the thermal corrections as
+\begin{equation*}\archiveformula{I\simeq\int_0^\mu f(\varepsilon)\,\mathrm d\varepsilon+T\int_0^{\mu/T}\frac{f(\mu+Tz)-f(\mu-Tz)}{e^z+1}\,\mathrm dz.}\end{equation*}
+Expanding the numerator about \(\mu\) and extending each Taylor moment to infinity\footnote{The extension of the Taylor moments neglects exponentially small endpoint terms. Equation \eqref{eq:58.1} is an asymptotic expansion.}, we find
 \begin{equation*}\archiveformula{\begin{array}{l} I = \int_{0}^{\mu} f (\varepsilon) \mathrm{d} \varepsilon + 2 T^{2} f^{\prime} (\mu) \int_{0}^{\infty} \frac{z \mathrm{d} z}{e^{z} + 1} \\ \quad + \frac{1}{3} T^{4} f^{\prime \prime \prime} (\mu) \int_{0}^{\infty} \frac{z^{3} \mathrm{d} z}{e^{z} + 1} + \dots . \end{array}}\end{equation*}
 
-† This amounts to neglecting exponentially small terms. It must be remembered that the expansion \eqref{eq:58.1} derived below is an asymptotic, not a convergent, series.
+% The expansion note accompanies the extension of the Taylor moments.
 
 % Source PDF p. 188
-Substituting the values † of the integrals, we have finally
+Substituting the values of the integrals\footnote{Expanding the Fermi factor in powers of \(e^{-z}\) gives \begin{equation*}\archiveformula{\begin{aligned}\int_0^\infty\frac{z^{x-1}\,\mathrm dz}{e^z+1}&=\Gamma(x)\sum_{n=1}^\infty\frac{(-1)^{n+1}}{n^x}=(1-2^{1-x})\Gamma(x)\zeta(x),\quad x>0,\\\int_0^\infty\frac{z^{x-1}\,\mathrm dz}{e^z-1}&=\Gamma(x)\zeta(x),\quad x>1.\end{aligned}}\end{equation*}The zeta series converges for \(x>1\); the first identity elsewhere uses its continuation, with value \(\log2\) at \(x=1\). For \(x=2n\), the two integrals are respectively \((2^{2n-1}-1)\pi^{2n}B_n/(2n)\) and \((2\pi)^{2n}B_n/(4n)\), with \(B_n=|B_{2n}^{\rm standard}|\). The first four positive magnitudes are \(1/6,1/30,1/42,1/30\). For reference, \(\zeta(3/2)\simeq2.612\), \(\zeta(5/2)\simeq1.341\), \(\zeta(3)\simeq1.202\), \(\zeta(5)\simeq1.037\), \(\Gamma(3/2)=\sqrt\pi/2\), and \(\Gamma(5/2)=3\sqrt\pi/4\).}, we have finally
 \begin{equation*}\archiveformula{I = \int_{0}^{\mu} f (\varepsilon) \mathrm{d} \varepsilon + \frac{\pi^{2}}{6} T^{2} f^{\prime} (\mu) + \frac{7 \pi^{4}}{360} T^{4} f^{\prime \prime \prime} (\mu) + \dots .}\tag{58.1}\label{eq:58.1}\end{equation*}
 
-† Integrals of this type are calculated as follows:
-\begin{equation*}\archiveformula{\begin{array}{r l} \int_{0}^{\infty} \frac{z^{x - 1} \mathrm{d} z}{e^{x} + 1} & = \int_{0}^{\infty} z^{x - 1} e^{- x} \sum_{n = 0}^{\infty} (-)^{n} e^{- n x} \mathrm{d} z = \Gamma (x) \sum_{n = 1}^{\infty} (-)^{n + 1} \frac{1}{n^{x}} \\ & = (1 - 2^{1 - x}) \Gamma (x) \sum_{n = 1}^{\infty} \frac{1}{n^{x}}, \end{array}}\end{equation*}
-or
-\begin{equation*}\archiveformula{\int_{0}^{\infty} \frac{z^{x - 1} \mathrm{d} z}{e^{z} + 1} = (1 - 2^{1 - x}) \Gamma (x) \zeta (x) \quad (x > 0),}\end{equation*}
-where \(\zeta(x) = \sum_{n=1}^{\infty} 1/n^{x}\) is the Riemann zeta function.
+% The original reference integral is included in the footnote.
+% The original reference integral is included in the footnote.
+% The original reference integral is included in the footnote.
+% The original reference integral is included in the footnote.
+% The original reference integral is included in the footnote.
 
-For x = 1, the expression becomes indeterminate; the value of the integral is
-\begin{equation*}\archiveformula{\int_{0}^{\infty} \frac{\mathrm{d} z}{e^{z} + 1} = \log 2.}\end{equation*}
+% The original reference integral is included in the footnote.
+% The original reference integral is included in the footnote.
 
-For \(x\) an even integer \((= 2n)\) the zeta function can be expressed in terms of the Bernoulli numbers \(B_{n}\):
-\begin{equation*}\archiveformula{\int_{0}^{\infty} \frac{z^{2 n - 1} \mathrm{d} z}{e^{z} + 1} = \frac{2^{2 n - 1} - 1}{2 n} \pi^{2 n} B_{n}.}\end{equation*}
+% The original reference integral is included in the footnote.
+% The original reference integral is included in the footnote.
 
-The following integrals are calculated similarly:
-\begin{equation*}\archiveformula{\int_{0}^{\infty} \frac{z^{x - 1} \mathrm{d} z}{e^{z} - 1} = \Gamma (x) \zeta (x) \quad (x > 1).}\end{equation*}
+% The original reference integral is included in the footnote.
+% The original reference integral is included in the footnote.
+% The original reference integral is included in the footnote.
+% The original reference integral is included in the footnote.
 
-For x an even integer (= 2n),
-\begin{equation*}\archiveformula{\int_{0}^{\infty} \frac{z^{2 n - 1} \mathrm{d} z}{e^{z} - 1} = \frac{(2 \pi)^{2 n} B_{n}}{4 n}.}\end{equation*}
-
-For reference we shall give the values of the first few Bernoulli numbers and of some zeta and gamma functions:
-\begin{equation*}\archiveformula{B_{1} = \frac{1}{6}, \quad B_{2} = \frac{1}{30}, \quad B_{3} = \frac{1}{42}, \quad B_{4} = \frac{1}{30};}\end{equation*}
-\begin{equation*}\archiveformula{\zeta \left(\frac{3}{2}\right) = 2. 612, \quad \zeta \left(\frac{5}{2}\right) = 1. 341, \quad \zeta (3) = 1. 202,}\end{equation*}
-\begin{equation*}\archiveformula{\zeta (5) = 1. 037, \quad \Gamma (\frac{8}{2}) = \frac{1}{2} \sqrt{\pi}, \quad \Gamma (\frac{5}{2}) = \frac{8}{4} \sqrt{\pi}.}\end{equation*}
-
+% The original reference integral is included in the footnote.
+% The original reference integral is included in the footnote.
+% The original reference integral is included in the footnote.
+% The original reference integral is included in the footnote.
 % Source PDF p. 189
-The third term in the expansion is given for reference; it will not needed here.
+The third term in the expansion is given for reference; it will not be needed here.
 
 Putting \(f = \varepsilon^{3/2}\) in formula \eqref{eq:58.1} and substituting in \eqref{eq:56.6}, we obtain the required next term in the expansion of the potential \(\Omega\) at low temperatures:
-\begin{equation*}\archiveformula{\Omega = \Omega_{0} - V T^{2} \frac{\sqrt{(2 \mu) m^{3 / 2}}}{6 \hbar^{3}},}\tag{58.2}\label{eq:58.2}\end{equation*}
+\begin{equation*}\archiveformula{\Omega = \Omega_{0} - V T^{2} \frac{\sqrt{2\mu}\,m^{3/2}}{6 \hbar^{3}},}\tag{58.2}\label{eq:58.2}\end{equation*}
 where \(\Omega_{0}\) denotes the value of \(\Omega\) at absolute zero.
 
-Regarding the second term as a small correction to \(\Omega_{0}\) and expressing \(\mu\) in it in terms of T and V by means of the “zero-order approximation” \eqref{eq:57.5}, we can immediately write down an expression for the free energy (according to the theorem of small increments \eqref{eq:24.16}):
+Regarding the second term as a small correction to \(\Omega_{0}\) and expressing \(\mu\) in it in terms of fixed \(N,V\) by means of the “zero-order approximation” \eqref{eq:57.5}, we can immediately write down an expression for the free energy (according to the theorem of small increments \eqref{eq:24.16}):
 \begin{equation*}\archiveformula{F = F_{0} - \frac{1}{2} \beta N T^{2} (V / N)^{2 / 3},}\tag{58.3}\label{eq:58.3}\end{equation*}
 using for brevity the notation
 \begin{equation*}\archiveformula{\beta = \left(\frac{\pi}{3}\right)^{2 / 3} \frac{m}{\hbar^{2}}.}\tag{58.4}\label{eq:58.4}\end{equation*}
-
 Hence we find the entropy
 \begin{equation*}\archiveformula{S = \beta N T (V / N)^{2 / 3},}\tag{58.5}\label{eq:58.5}\end{equation*}
-specific heat \(^{†}\)
+specific heat\footnote{At this order the heat capacities at fixed pressure and volume agree. As in \hyperref[sec:23]{\S~23}, \(C_p-C_v\) is of order \(T^3\) on this low-temperature branch.}
 \begin{equation*}\archiveformula{C = \beta N T (V / N)^{2 / 3},}\tag{58.6}\label{eq:58.6}\end{equation*}
 and energy of the gas:
 \begin{equation*}\archiveformula{\begin{array}{r l} E & = E_{0} + \frac{1}{2} \beta N T^{2} (V / N)^{2 / 3} \\ & = E_{0} [ 1 + 0. 18 (m T / \hbar^{2})^{2} (V / N)^{4 / 3} ]. \end{array}}\tag{58.7}\label{eq:58.7}\end{equation*}

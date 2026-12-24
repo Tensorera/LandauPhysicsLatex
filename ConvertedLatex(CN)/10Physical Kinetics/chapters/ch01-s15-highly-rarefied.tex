@@ -5,15 +5,12 @@
 
 对任何 \(l / L\) 值的一般情况，原则上必须在与气体接触的固体表面上的特定边界条件下来求解动理方程。这些条件依赖于气体分子与表面之间的相互作用，并且将入射到表面上的粒子分布函数与离开表面的粒子的分布函数联系起来。如果这个相互作用相当于分子散射而没有诸如化学变化、电离，或被表面吸收这些过程，则可用概率 \(w(\Gamma', \Gamma) \mathrm{d}\Gamma'\) 来描述，它表示一个具有给定 \(\Gamma\) 值的分子碰撞表面后反射进入给定范围 \(\mathrm{d}\Gamma'\) ；函数 \(w\) 的归一化条件是
 \begin{equation*}\archiveformula{\int w (\Gamma^{\prime}, \Gamma) \mathrm{d} \Gamma^{\prime} = 1.}\tag{15.1}\label{eq:15.1}\end{equation*}
-
 用这个函数,对分布函数 \(f(\Gamma)\) 的边界条件变成
 \begin{equation*}\archiveformula{\int_{\boldsymbol{n} \cdot \boldsymbol{v} <   0} w (\Gamma^{\prime}, \Gamma) \boldsymbol{n} \cdot \boldsymbol{v} f (\Gamma) \mathrm{d} \Gamma = - \boldsymbol{n} \cdot \boldsymbol{v}^{\prime} f (\Gamma^{\prime}), \boldsymbol{n} \cdot \boldsymbol{v}^{\prime} > 0.}\tag{15.2}\label{eq:15.2}\end{equation*}
-
 左边的积分乘以 \(\mathrm{d}\Gamma'\) 是每单位时间入射到表面的单位面积上并被散射进入给定范围 \(\mathrm{d}\Gamma'\) 内的分子数；对这样的 \(\Gamma\) 值范围积分，它们对应于分子向表面运动（ \(\pmb{n}\) 为物体表面外向法线的单位矢量）。\eqref{eq:15.2}右边的表达式是每单位时间离开表面单位面积的分子数。方程两边 \(\Gamma'\) 的值必须对应于离开表面运动的分子。
 
 平衡时,气体温度与物体温度相同,对于入射和反射粒子,它们的分布函数必须都是玻尔兹曼分布形式.因此函数 w 必须恒等地满足下列方程:
 \begin{equation*}\archiveformula{\int_{\boldsymbol{n} \cdot \boldsymbol{v} <   0} w (\Gamma^{\prime}, \Gamma) \boldsymbol{n} \cdot \boldsymbol{v} e^{- \varepsilon / T_{1}} d \Gamma = - \boldsymbol{n} \cdot \boldsymbol{v}^{\prime} e^{- \varepsilon^{\prime} / T_{1}},}\tag{15.3}\label{eq:15.3}\end{equation*}
-
 它是通过用 \(f(\Gamma) = \mathrm{const} \times \exp(-\varepsilon / T_1)\) (这里 \(T_1\) 是物体的温度) 代入 \eqref{eq:15.2} 得到的.
 
 在所描述的一般表述中,对于高度稀薄气体流动的问题,其求解当然是很困难的.然而,当气体稀薄到如此程度,以致达到 \(l/L>>1\) 这样的极限情况,该问题可很简单地予以陈述.
@@ -35,46 +32,39 @@
 
 为了计算气体的熵增加,我们采取使气体在物体位置处为静止的坐标系;于是在表面上每一点的速度是-V.为了阐明所要求的关系式,我们将假定在运动期间物体的形状可能变化;于是在其表面上各点的速度V是任意独立变量.根据热力学关系式 \(dE=TdS-PdV\),每单位时间气体的熵的变化是
 \begin{equation*}\archiveformula{\dot{S}_{2} = \frac{1}{T_{2}} (\dot{E}_{2} + P_{2} \dot{\mathcal{V}}_{2}),}\end{equation*}
-
 % Source PDF p. 66
 具有下标2的量属于气体. 根据系统的总能量守恒, 导数 \(\dot{E}_2\) 是物体能量变化的负值. 这个变化由热量 \(\oint q\mathrm{d}f\) 和对物体所作功 \(\oint (-V) \cdot (F - Pn)\mathrm{d}f\) 两部分组成. 因此我们求得气体能量的变化为
 \begin{equation*}\archiveformula{\dot{E}_{2} = \oint (- q + F_{\mathrm{n}} V_{\mathrm{n}} + F_{\mathrm{t}} \cdot V_{\mathrm{t}} - P_{2} V_{\mathrm{n}}). \mathrm{d} f.}\end{equation*}
-
 气体体积的变化等于物体体积变化的负值：
 \begin{equation*}\archiveformula{\dot{\mathcal{V}}_{2} = \oint V_{n} d f.}\end{equation*}
 所以气体熵的变化是
 \begin{equation*}\archiveformula{\dot{S}_{2} = \frac{1}{T_{2}} \oint (- q + F_{\mathrm{n}} V_{\mathrm{n}} + F_{\mathrm{t}} \cdot V_{\mathrm{t}}) \mathrm{d} f.}\end{equation*}
-
 将 \(S_{1}\) 和 \(S_{2}\) 的导数相加，然后令（对于 \(\pmb{\tau}\) 很小） \(T_{1} \approx T_{2} \equiv T\) ，我们最后有系统总熵的变率为
 \begin{equation*}\archiveformula{\dot{S} = \int \left[ \frac{q \tau}{T^{2}} + \frac{F_{\mathrm{n}} V_{\mathrm{n}}}{T} + \frac{F_{\mathrm{t}} \cdot V_{\mathrm{t}}}{T} \right] \mathrm{d} f.}\tag{15.5}\label{eq:15.5}\end{equation*}
 
 对于昂萨格原理一般表述(\hyperref[sec:9]{\S~9})中的量 \(\dot{x}_1, \dot{x}_2, \dot{x}_3, \dot{x}_4\) ，我们分别取为物体表面上任意给定点的 \(q, F_n\) 和矢量 \(F_t\) 的两个分量。为求得对应量 \(X_a\) ，我们将\eqref{eq:15.5}与关于熵的变率的一般表达式\eqref{eq:9.3}相比较，结果看到 \(X_1, X_2, X_3, X_4\) 分别是在同一点的 \(-\tau / T^2, -V_n / T\) 以及矢量 \(-V_t / T\) 的两个分量。（关系式\eqref{eq:9.1}中的那些）动理系数是
 \begin{equation*}\archiveformula{\begin{array}{r l} \gamma_{11} & = \alpha T^{2}, \quad \gamma_{22} = \delta T, \quad \gamma_{33} = \gamma_{44} = \theta T, \\ & \gamma_{12} = \beta T, \quad \gamma_{21} = \gamma T^{2}. \end{array}}\end{equation*}
-
 于是对称性 \(\gamma_{12} = \gamma_{21}\) 给出所要求的关系式：
 \begin{equation*}\archiveformula{\beta = \gamma T.}\tag{15.6}\label{eq:15.6}\end{equation*}
 
 此外,根据二次型\eqref{eq:9.3}为正 \((\dot{S}>0)\) 的条件,我们有早已提到的不等式 \(\alpha,\beta,\theta>0\),并且还有不等式
 \begin{equation*}\archiveformula{T \alpha \delta > \beta^{2}.}\end{equation*}
+
 为了计算\eqref{eq:15.4}中的系数,我们需要知道气体分子受物体表面散射时,由前面所定义的函数 \(w(\Gamma',\Gamma)\) 所表达的散射定律的特定形式.作为例子,让我们推导一个原则上能用来计算 \(\alpha\) 的公式.
 
 因为一个分子与壁的每次碰撞传递给壁的能量是 \(\varepsilon - \varepsilon'\) ，于是气体传递给物体的能流密度由下列积分给出：
 \begin{equation*}\archiveformula{q = \int(\varepsilon - \varepsilon^{\prime}) | v_{x} | w (\Gamma^{\prime}, \Gamma) f (\Gamma) \mathrm{d} \Gamma \mathrm{d} \Gamma^{\prime},}\tag{15.7}\label{eq:15.7}\end{equation*}
-
 积分是对 \(v_{x}<0, v'_{x}>0\) 的范围进行的.
 
 % Source PDF p. 67
 让我们将这个表达式利用细致平衡原理进行变换。根据细致平衡原理，平衡时，分子受壁散射中 \(\Gamma \to \Gamma'\) 跃迁的数目等于 \({\Gamma'}^{\mathrm{T}} \to \Gamma^{\mathrm{T}}\) 跃迁的数目。这意味着
 \begin{equation*}\archiveformula{w \left(\Gamma^{\prime}, \Gamma\right) \mid v_{x} \mid \exp \left(\frac{\mu - \varepsilon}{T_{1}}\right) = w \left(\Gamma^{\mathrm{T}}, \Gamma^{\prime \mathrm{T}}\right) \mid v_{x}^{\prime} \mid \exp \left(\frac{\mu - \varepsilon^{\prime}}{T_{1}}\right);}\tag{15.8}\label{eq:15.8}\end{equation*}
-
 平衡时,气体和壁的温度相等.
 
 让我们对\eqref{eq:15.7}中的积分变量重新命名: \(\Gamma \to \Gamma^{\prime \mathrm{T}},\allowbreak \Gamma' \to \Gamma^{\mathrm{T}}\). 将得到的两个表达式相加, 然后用2除, 结果给出
 \begin{equation*}\archiveformula{\begin{array}{r l} q & = \frac{1}{2} \int(\varepsilon - \varepsilon^{\prime}) e^{\mu / T_{2}} \times \\ & \times [ w (\Gamma^{\prime}, \Gamma) | v_{x} | e^{- \varepsilon / T_{2}} - w (\Gamma^{T}, \Gamma^{\prime T}) | v_{x}^{\prime} | e^{- \varepsilon^{\prime} / T_{2}} ] d \Gamma d \Gamma^{\prime}. \end{array}}\end{equation*}
-
 最后，将\eqref{eq:15.8}的 \(w(\Gamma', \Gamma)\) 代入，然后将被积函数用小差值 \(\tau = T_2 - T_1\) 的幂展开，我们求得 \(q = \alpha \tau\) ，其中
 \begin{equation*}\archiveformula{\alpha = \frac{1}{2 T^{2}} \int \left(\varepsilon - \varepsilon^{\prime}\right)^{2} \left| v_{x} \right| w (\Gamma^{\prime}, \Gamma) \exp \left(\frac{\mu - \varepsilon (\Gamma)}{T}\right) d \Gamma d \Gamma^{\prime}}\tag{15.9}\label{eq:15.9}\end{equation*}
-
 \((v_{x}<0,v^{\prime}_{x}>0;\text{温度}T_{1}\approx T_{2}\text{的下标已经省略}).\)
 
 关于从壁散射的分子的分布函数,依赖于它们与壁相互作用的特定性质.有所谓完全适应,如果从物体每个面元所反射的分子(不管其碰撞前速度的大小和方向如何),具有这样的分布,它与离开容器上小孔径的分子束中的分布相同,而容器中气体温度等于物体温度.换句话说,对于完全适应,受壁散射的气体达到与壁热平衡.有意义的是将\eqref{eq:15.4}中系数的值与完全适应情况的系数相比较.特别是,气体分子和固体壁之间的能量交换通常用适应系数来描述,它定义为比值 \(\alpha/\alpha_{0}\),其中 \(\alpha_{0}\) 对应于完全适应的情况.在实际情况下,通常不能达到完全适应,因而适应系数小于1.
@@ -90,7 +80,6 @@
 
 如果含有气体的两个容器由一小孔相连通，对 \(l \ll L\) 的情况，在力学平衡时两个容器中气体的压强 \(P_{1}\) 和 \(P_{2}\) 相等，不管它们的温度 \(T_{1}\) 和 \(T_{2}\) 如何。如果 \(l \gg L\) ，力学平衡条件是每个方向通过小孔的分子数相等。根据\eqref{eq:15.11}，这个条件给出
 \begin{equation*}\archiveformula{\frac{P_{1}}{\sqrt{T_{1}}} = \frac{P_{2}}{\sqrt{T_{2}}}.}\tag{15.12}\label{eq:15.12}\end{equation*}
-
 因此两个相连通容器中稀薄气体的压强是不同的,它们分别正比于温度的平方根(克努森效应).
 
 迄今为止我们已经讨论的是独自处于平衡的大量高度稀薄气体中的现象。现在让我们扼要考虑另一类型的现象，其中气体本身不是处于平衡态。例如，对于两个加热至不同温度并浸没于稀薄气体中的两个固体平板之间的热量传递，板间距离远小于平均自由程。在两板间运动的分子，相互之间几乎不经受任何碰撞，从一个平板反射后，它们自由地运动直至撞到另一板上。当被较热的板散射时，分子从板上获得一些能量，然后当它们达到较冷板时将一些能量传递给冷板。因而这个情况下的热传递机理与非稀薄气体中的寻常热传导机理本质上不同。它可用一个传热系数 \(\kappa\) 来描述，（按寻常热导率类推）它可以这样定义，使得
@@ -98,7 +87,6 @@
 其中 \(q\) 是每单位时间每单位面积平板所传递的热量， \(T_{1}\) 和 \(T_{2}\) 是两平板的温度， \(L\) 是它们间的距离。 \(\kappa\) 的值可利用\eqref{eq:7.10}作数量级估计。因为分子间的碰撞现在是用分子与板的碰撞代替，平均自由程 \(l\) 必须用两板间的距离 \(L\) 来代替。因此
 % Source PDF p. 69
 \begin{equation*}\archiveformula{\kappa \sim L \bar{v} N \sim \frac{P L}{\sqrt{m T}}.}\tag{15.14}\label{eq:15.14}\end{equation*}
-
 高度稀薄气体中的传热系数正比于压强，和非稀薄气体中的热导率大不相同，后者不依赖于压强。然而，应该强调，这里的 \(\kappa\) 不仅仅是气体本身的性质：它还依赖于问题的特定条件，也就是板间距离 \(L\) 。
 
 一个类似效应是高度稀薄气体中的“黏性”，例如，气体中两块平板的相对运动下（再次具有 \(L << l\) ）会出现。这里的黏度 \(\eta\) 必须这样来定义，使得

@@ -7,21 +7,17 @@
 
 设 \(f\) 是这个子系统的某个物理量. 它的算符只作用在坐标组 \(x\) 上, 不作用在 \(q\) 上. 这个量在 \(\Psi(q, x)\) 态中的平均值为
 \begin{equation*}\archiveformula{\bar{f} = \iint \Psi^{*} (q, x) \hat{f} \Psi (q, x) d q d x.}\tag{14.1}\label{eq:14.1}\end{equation*}
-
 引进 \(\rho(x', x)\) 函数, 其定义为
 \begin{equation*}\archiveformula{\rho (x^{\prime}, x) = \int \Psi^{*} (q, x^{\prime}) \Psi (q, x) d q.}\tag{14.2}\label{eq:14.2}\end{equation*}
 式中只对坐标组 \(q\) 进行积分；这个 \(\rho\) 函数称为子系统的密度矩阵. 根据\eqref{eq:14.2}式的定义，这个函数显然是“厄米”的，即
 \begin{equation*}\archiveformula{\rho^{*} (x, x^{\prime}) = \rho (x^{\prime}, x).}\tag{14.3}\label{eq:14.3}\end{equation*}
-
 这个密度矩阵的“对角元”为
 \begin{equation*}\archiveformula{\rho (x, x) = \int | \Psi (q, x) |^{2} d q.}\end{equation*}
-
 上式确定了子系统坐标组的概率分布.
 
 应用密度矩阵, 平均值 \(\bar{f}\) 可以写成以下的形式:
 \begin{equation*}\archiveformula{\bar{f} = \int[ \hat{f} \rho (x^{\prime}, x) ]_{x^{\prime} = x} d x.}\tag{14.4}\label{eq:14.4}\end{equation*}
 其中的 \(\hat{f}\) 只作用在函数 \(\rho(x', x)\) 中的 \(x\) 变量上；算出其作用结果后，再令 \(x' = x\) 。由此可见，知道了密度矩阵后，就可以算出描述 \(x\) 系统的任一物理量的平均值。根据这一点，我们还可以通过 \(\rho(x', x)\) 算出该系统中每一个物理量取各种可能值的概率。因此，对一个不具备波函数的系统讲来，它的状态可以通过密度矩阵来描述。这个密度矩阵不包含不属于该系统的 \(q\) 坐标组，当然，它实质上还是依
-
 % Source PDF p. 49
 赖于整个封闭系统所处的态.
 
@@ -29,7 +25,6 @@
 
 现在假定所考虑的系统是封闭的,或在某一时刻成为封闭的.那么,我们可以导出密度矩阵的一个时间变化式,它类似于 \(\Psi\) 函数所满足的波动方程式.我们注意到, \(\rho(x',x,t)\) 所应满足的那个线性微分方程式,在特殊情形下,当 x 系统具有波函数时,即当
 \begin{equation*}\archiveformula{\rho (x, x^{\prime}, t) = \Psi (x, t) \Psi^{*} (x^{\prime}, t)}\end{equation*}
-
 也应该成立,考虑这一点后,就可以使推导过程简化.上式对时间求微商并应用波动方程\eqref{eq:8.1},可得
 \begin{equation*}\archiveformula{\begin{array}{r l} \mathrm{i} \hbar \frac{\partial \rho}{\partial t} & = \mathrm{i} \hbar \Psi^{*} (x^{\prime}, t) \frac{\partial \Psi (x , t)}{\partial t} + \mathrm{i} \hbar \Psi (x, t) \frac{\partial \Psi^{*} (x^{\prime} , t)}{\partial t} = \\ & = \Psi^{*} (x^{\prime}, t) \hat{H} \Psi (x, t) - \Psi (x, t) \hat{H}^{\prime *} \Psi^{*} (x^{\prime}, t), \end{array}}\end{equation*}
 式中的 \(\hat{H}\) 是子系统的哈密顿量，只作用在 \(x\) 的函数上， \(\hat{H}'\) 是同一算符，只作用在 \(x'\) 的函数上。式中的函数 \(\Psi^{*}(x', t)\) 和 \(\Psi(x, t)\) 显然能分别移到 \(\hat{H}\) 和 \(\hat{H}'\) 算符的后面，从而得出欲求的方程式：
@@ -37,20 +32,17 @@
 
 假定 \(\Psi_{n}(x,t)\) 是子系统的定态波函数组，也就是子系统哈密顿量的本征函数组.我们把密度矩阵按这组函数展开；这个展开式是 \(\Psi_{n}(x,t)\) 和 \(\Psi_{n}(x^{\prime},t)\) 两函数的一个双重级数，它的形式是
 \begin{equation*}\archiveformula{\begin{array}{r l} \rho (x, x^{\prime}, t) = & \sum_{m} \sum_{n} a_{m n} \Psi_{n}^{*} (x^{\prime}, t) \Psi_{m} (x, t) = \\ = & \sum_{m} \sum_{n} a_{m n} \psi_{n}^{*} (x^{\prime}) \psi_{m} (x) e^{(i / \hbar) (E_{n} - E_{m}) t}, \end{array}}\tag{14.6}\label{eq:14.6}\end{equation*}
-
 对密度矩阵讲来, 这个式子的作用, 相当于波函数的展开式\eqref{eq:10.3}, 原来的单组系数 \(a_{n}\) 现在被双组系数 \(a_{mn}\) 所代替. \(a_{mn}\) 系数和密度矩阵本身一样显然是“厄米”的:
 % Source PDF p. 50
 \begin{equation*}\archiveformula{a_{n m}^{*} = a_{m n},}\tag{14.7}\label{eq:14.7}\end{equation*}
-
 把\eqref{eq:14.6}式代入\eqref{eq:14.4}式,物理量f的平均值就可以表成
 \begin{equation*}\archiveformula{\bar{f} = \sum_{m} \sum_{n} a_{m n} \int \Psi_{n}^{*} (x, t) \hat{f} \Psi_{m} (x, t) d x}\end{equation*}
 或
 \begin{equation*}\archiveformula{\bar{f} = \sum_{m} \sum_{n} a_{m n} f_{n m} (t) = \sum_{m} \sum_{n} a_{m n} f_{n m} e^{(i / \hbar) (E_{n} - E_{m}) t}.}\tag{14.8}\label{eq:14.8}\end{equation*}
-式中的 \(f_{nm}\) 就是物理量f的矩阵元.这个式子和\eqref{eq:11.1}式相类似①.
+式中的 \(f_{nm}\) 就是物理量f的矩阵元.这个式子和\eqref{eq:11.1}式相类似\footnote{\(a_{mn}\) 组成能量表象中的密度矩阵，用此矩阵描述系统的态是由 \(\pmb{\Pi}\) 朗道和F.布洛赫于1927年各自独立地提出的.}.
 
 \(a_{mn}\) 这组量必须满足某些不等式. 密度矩阵的“对角元” \(\rho(x,x)\) 确定坐标组的概率分布, 显然必须是一些正量. 故按\eqref{eq:14.6}式(令其中 \(x'=x\) ), 由系数 \(a_{mn}\) 所组成的下列二次型
 \begin{equation*}\archiveformula{\sum_{n} \sum_{m} a_{m n} \xi_{n}^{*} \xi_{m}}\end{equation*}
-
 (其中的 \(\xi_{n}\) 是一些任意复量) 必须为正量. 根据二次型的理论可以知道, 此时系数 \(a_{mn}\) 就必须满足某些条件. 例如, 所有的“对角”量显然必须是正量:
 \begin{equation*}\archiveformula{a_{n n} \geqslant 0,}\tag{14.9}\label{eq:14.9}\end{equation*}
 而 \(a_{nn}, a_{mm}\) 和 \(a_{mn}\) 任意三量必须满足以下的不等式：
@@ -58,10 +50,8 @@
 
 “纯态”情形下，密度矩阵变成两个函数的乘积，相应的 \(a_{mn}\) 矩阵显然呈下列形式：
 \begin{equation*}\archiveformula{a_{m n} = a_{m} a_{n}^{*}.}\tag{14.11}\label{eq:14.11}\end{equation*}
-
 现在来指出一个简单的判据,使我们能够根据 \(a_{mn}\) 矩阵来判断所考虑的态究竟是“纯态”还是“混合”态.在纯态下,我们有:
 \begin{equation*}\archiveformula{\begin{array}{r l} \left(a^{2}\right)_{m n} & = \sum_{k} a_{m k} a_{k n} = \sum_{k} a_{k}^{*} a_{m} a_{n}^{*} a_{k} = \\ & = a_{m} a_{n}^{*} \sum_{k} | a_{k} |^{2} = a_{m} a_{n}^{*} \end{array}}\end{equation*}
 或
 \begin{equation*}\archiveformula{\left(a^{2}\right)_{m n} = a_{m n}.}\tag{14.12}\label{eq:14.12}\end{equation*}
-
 也就是说纯态的密度矩阵等于它自身的平方.

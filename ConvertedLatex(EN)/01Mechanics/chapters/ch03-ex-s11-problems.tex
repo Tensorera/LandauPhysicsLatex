@@ -1,30 +1,26 @@
 \archiveproblems{Problems}
 
 % Source PDF p. 53
-\noindent \textbf{PROBLEM 1.} Determine the period of oscillations of a simple pendulum (a particle of mass m suspended by a string of length l in a gravitational field) as a function of the amplitude of the oscillations.
+\noindent \textbf{PROBLEM 1.} Determine the period of oscillations of a simple pendulum (a particle of mass \(m\) suspended by a string of length \(l\) in a gravitational field) as a function of the amplitude of the oscillations.
 
-\noindent \textbf{SOLUTION.} The energy of the pendulum is \(E = \frac{1}{2}ml^{2}\phi^{2} - mgl \cos \phi = -mgl \cos \phi_{0}\), where \(\phi\) is the angle between the string and the vertical, and \(\phi_{0}\) the maximum value of \(\phi\). Calculating the period as the time required to go from \(\phi = 0\) to \(\phi = \phi_{0}\), multiplied by four, we find
-\begin{equation*}\archiveformula{\begin{array}{l} T = 4 \sqrt{\frac{l}{2 g}} \int_{0}^{\phi_{0}} \frac{\mathrm{d} \phi}{\sqrt{(\cos \phi - \cos \phi_{0})}} \\ = 2 \sqrt{\frac{l}{g}} \int_{0}^{\phi_{0}} \frac{\mathrm{d} \phi}{\sqrt{(\sin^{2} \frac{l}{2} \phi_{0} - \sin^{2} \frac{l}{2} \phi)}}. \end{array}}\end{equation*}
-
+\noindent \textbf{SOLUTION.} The energy of the pendulum is \(E = \frac{1}{2}ml^{2}\dot{\phi}^{2} - mgl \cos \phi = -mgl \cos \phi_{0}\), where \(\phi\) is the angle between the string and the vertical, and \(\phi_{0}\) the maximum value of \(\phi\). Calculating the period as the time required to go from \(\phi = 0\) to \(\phi = \phi_{0}\), multiplied by four, we find
+\begin{equation*}\archiveformula{\begin{array}{l} T = 4 \sqrt{\frac{l}{2 g}} \int_{0}^{\phi_{0}} \frac{\mathrm{d} \phi}{\sqrt{(\cos \phi - \cos \phi_{0})}} \\ = 2 \sqrt{\frac{l}{g}} \int_{0}^{\phi_{0}} \frac{\mathrm{d} \phi}{\sqrt{(\sin^{2} \tfrac{1}{2} \phi_{0} - \sin^{2} \tfrac{1}{2} \phi)}}. \end{array}}\end{equation*}
 The substitution \(\sin \xi = \sin \frac{1}{2}\phi /\sin \frac{1}{2}\phi_0\) converts this to \(T = 4\sqrt{(l / g)} K(\sin \frac{1}{2}\phi_0)\), where
 \begin{equation*}\archiveformula{K (k) = \int_{0}^{\frac{1}{2} \pi} \frac{\mathrm{d} \xi}{\sqrt{(1 - k^{2} \sin^{2} \xi)}}}\end{equation*}
-is the complete elliptic integral of the first kind. For \(\sin \frac{1}{2}\phi_0\approx \frac{1}{2}\phi_0\leqslant 1\) (small oscillations), an expansion of the function \(K\) gives
+is the \emph{complete elliptic integral of the first kind}. For \(\sin \frac{1}{2}\phi_0\approx \frac{1}{2}\phi_0\ll 1\) (small oscillations), an expansion of the function \(K\) gives
 \begin{equation*}\archiveformula{T = 2 \pi \sqrt{(l / g)} (1 + \frac{1}{16} \phi_{0}^{2} + \dots).}\end{equation*}
-
 % Source PDF p. 54
 The first term corresponds to the familiar formula.
 
-\noindent \textbf{PROBLEM 2.} Determine the period of oscillation, as a function of the energy, when a particle of mass m moves in fields for which the potential energy is
+\noindent \textbf{PROBLEM 2.} Determine the period of oscillation, as a function of the energy, when a particle of mass \(m\) moves in fields for which the potential energy is
 
 (a) \(U = A|x|^{n}\), (b) \(U = -U_{0}/\cosh^{2}\alpha x, -U_{0} < E < 0\), (c) \(U = U_{0} \tan^{2}\alpha x\).
 
 \noindent \textbf{SOLUTION.} (a):
-\begin{equation*}\archiveformula{T = 2 \sqrt{(2 m)} \int_{0}^{(E / A)^{1 / n}} \frac{\mathrm{d} x}{\sqrt{(E - A x^{n})}}}\end{equation*}
-\begin{equation*}\archiveformula{= 2 \sqrt{\frac{2 m}{E}} \cdot \left(\frac{E}{A}\right)^{1 / n} \int_{0}^{1} \frac{\mathrm{d} y}{\sqrt{(1 - y^{n})}}.}\end{equation*}
-
+\begin{equation*}\archiveformula{\begin{aligned}T &= 2 \sqrt{(2 m)} \int_{0}^{(E / A)^{1 / n}} \frac{\mathrm{d} x}{\sqrt{(E - A x^{n})}} \\
+&= 2 \sqrt{\frac{2 m}{E}} \cdot \left(\frac{E}{A}\right)^{1 / n} \int_{0}^{1} \frac{\mathrm{d} y}{\sqrt{(1 - y^{n})}}.\end{aligned}}\end{equation*}
 By the substitution \(y^n = u\) the integral is reduced to a beta function, which can be expressed in terms of gamma functions:
 \begin{equation*}\archiveformula{T = \frac{2}{n} \sqrt{\frac{2 \pi m}{E}} \cdot \left(\frac{E}{A}\right)^{1 / n} \frac{\Gamma (1 / n)}{\Gamma (\frac{1}{2} + 1 / n)}.}\end{equation*}
-
 The dependence of \(T\) on \(E\) is in accordance with the law of mechanical similarity \eqref{eq:10.2}, \eqref{eq:10.3}.
 
 (b) \(T = (\pi/\alpha)\sqrt{(2m/|E|)}\).

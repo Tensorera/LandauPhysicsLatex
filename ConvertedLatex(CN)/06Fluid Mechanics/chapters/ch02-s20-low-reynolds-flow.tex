@@ -3,14 +3,11 @@
 % Source PDF p. 79
 对于低雷诺数流, 纳维-斯托克斯方程可显著简化. 对于不可压缩流体的定常流, 此方程的形式为
 \begin{equation*}\archiveformula{(\pmb {v} \cdot \nabla) \pmb {v} = - \frac{1}{\rho} \operatorname{grad} p + \frac{\eta}{\rho} \Delta \pmb {v}.}\end{equation*}
-
 项 \((\pmb{v} \cdot \nabla) \pmb{v}\) 的量级为 \(u^2 / l\), 其中 \(u\) 和 \(l\) 的含义与 \hyperref[sec:19]{\S~19} 中的用法相同. 项 \((\eta / \rho) \Delta \pmb{v}\) 的量级为 \(\eta u / \rho l^2\). 第一个量与第二个量的比值恰好就是雷诺数, 所以在 \(Re \ll 1\) 时可以忽略项 \((\pmb{v} \cdot \nabla) \pmb{v}\), 从而可以把运动方程化为线性方程①
 % Source PDF p. 80
 \begin{equation*}\archiveformula{\eta \Delta \boldsymbol{v} - \operatorname{grad} p = 0.}\tag{20.1}\label{eq:20.1}\end{equation*}
-
 它与连续性方程
 \begin{equation*}\archiveformula{\operatorname{div} \boldsymbol{v} = 0}\tag{20.2}\label{eq:20.2}\end{equation*}
-
 一起完全确定了流动. 此外, 不无裨益指出, 对方程 \eqref{eq:20.1} 取旋度, 还得到方程
 \begin{equation*}\archiveformula{\Delta \operatorname{rot} v = 0.}\tag{20.3}\label{eq:20.3}\end{equation*}
 
@@ -18,19 +15,15 @@
 
 因为 \(\operatorname{div}(\pmb{v} - \pmb{u}) = \operatorname{div}\pmb{v} = 0\) ，所以 \(\pmb{v} - \pmb{u}\) 可以表示为某矢量 \(\pmb{A}\) 的旋度：
 \begin{equation*}\archiveformula{\boldsymbol{v} - \boldsymbol{u} = \operatorname{rot} \boldsymbol{A},}\end{equation*}
-
 并且 \(\operatorname{rot} A\) 在无穷远处等于零. 矢量 \(A\) 应当是轴矢量, 这样其旋度才能像速度那样是极矢量. 球体是完全对称的物体, 在其绕流问题中, 除了 \(u\) 的方向, 再也没有任何特别的方向. 这个参量 \(u\) 应当以线性形式出现在 \(A\) 中, 因为运动方程和相应边界条件都是线性的. 满足所有这些要求的矢量函数 \(A(r)\) 的一般形式为 \(A = f'(r)n \times u\), 其中 \(n\) 是径矢 \(r\) 方向上的单位矢量 (坐标原点选在球心), 而 \(f'(r)\) 是 \(r\) 的标量函数. 乘积 \(f'(r)n\) 可以表示为另外某一个函数 \(f(r)\) 的梯度. 于是, 我们将寻求以下形式的速度:
 \begin{equation*}\archiveformula{\boldsymbol{v} = \boldsymbol{u} + \operatorname{rot} (\nabla f \times \boldsymbol{u}) = \boldsymbol{u} + \operatorname{rot} \operatorname{rot} (f \boldsymbol{u})}\tag{20.4}\label{eq:20.4}\end{equation*}
-
 (在最后一个等式中利用了 u = const).
 
 下面利用方程 \eqref{eq:20.3} 来确定函数 \(f\). 我们有
 \begin{equation*}\archiveformula{\operatorname{rot} \boldsymbol{v} = \operatorname{rot} \operatorname{rot} \operatorname{rot} (f \boldsymbol{u}) = (\operatorname{grad} \operatorname{div} - \Delta) \operatorname{rot} (f \boldsymbol{u}) = - \Delta \operatorname{rot} (f \boldsymbol{u}),}\end{equation*}
 所以 \eqref{eq:20.3} 成为
 \begin{equation*}\archiveformula{\Delta^{2} \operatorname{rot} (f \boldsymbol{u}) = \Delta^{2} (\nabla f \times \boldsymbol{u}) = \Delta^{2} \operatorname{grad} f \times \boldsymbol{u} = 0.}\end{equation*}
-
 \archivenote{① 方程 \eqref{eq:20.1} 称为斯托克斯方程, 完全忽略对流项 \((\pmb{v} \cdot \nabla) \pmb{v}\) 的近似称为斯托克斯近似. ——译者}
-
 % Source PDF p. 81
 由此可知，应有
 \begin{equation*}\archiveformula{\Delta^{2} \operatorname{grad} f = 0.}\tag{20.5}\label{eq:20.5}\end{equation*}
@@ -39,60 +32,46 @@
 
 因此, 我们有
 \begin{equation*}\archiveformula{\Delta^{2} f \equiv \frac{1}{r^{2}} \frac{\mathrm{d}}{\mathrm{d} r} \left(r^{2} \frac{\mathrm{d}}{\mathrm{d} r}\right) \Delta f = 0,}\end{equation*}
-
 从而
 \begin{equation*}\archiveformula{\Delta f = \frac{2 a}{r} + c.}\end{equation*}
-
 常量 \(c\) 应当取为零, 这样才能让速度 \(\pmb{v} - \pmb{u}\) 在无穷远处为零. 求解最终的方程, 得到
 \begin{equation*}\archiveformula{f = a r + \frac{b}{r}}\tag{20.6}\label{eq:20.6}\end{equation*}
-
 (这里省略了 f 中的可加常量, 因为它无关紧要——速度由 f 的导数给出).
 
 把它代入 \eqref{eq:20.4}, 经简单计算得到
 \begin{equation*}\archiveformula{\boldsymbol{v} = \boldsymbol{u} - a \frac{\boldsymbol{u} + \boldsymbol{n} (\boldsymbol{u} \cdot \boldsymbol{n})}{r} + b \frac{3 \boldsymbol{n} (\boldsymbol{u} \cdot \boldsymbol{n}) - \boldsymbol{u}}{r^{3}}.}\tag{20.7}\label{eq:20.7}\end{equation*}
-
 常量 \(a\) 和 \(b\) 应由边界条件确定：当 \(r = R\) 时（在球体表面上） \(\pmb{v} = 0\) ，即
 \begin{equation*}\archiveformula{\boldsymbol{u} \left(1 - \frac{a}{R} - \frac{b}{R^{3}}\right) + \boldsymbol{n} (\boldsymbol{u} \cdot \boldsymbol{n}) \left(- \frac{a}{R} + \frac{3 b}{R^{3}}\right) = 0.}\end{equation*}
-
 因为这个等式对任意的 \(\pmb{n}\) 都应成立, 所以 \(\pmb{u}\) 和 \(\pmb{n}(\pmb{u} \cdot \pmb{n})\) 的系数应当都等于零. 由此求出 \(a = 3R / 4\), \(b = R^3 / 4\), 而最后的结果是:
 \begin{equation*}\archiveformula{f = \frac{3}{4} R r + \frac{R^{3}}{4 r}}\tag{20.8}\label{eq:20.8}\end{equation*}  \begin{equation*}\archiveformula{\boldsymbol{v} = - \frac{3 R}{4} \frac{\boldsymbol{u} + \boldsymbol{n} (\boldsymbol{u} \cdot \boldsymbol{n})}{r} - \frac{R^{3}}{4} \frac{\boldsymbol{u} - 3 \boldsymbol{n} (\boldsymbol{u} \cdot \boldsymbol{n})}{r^{3}} + \boldsymbol{u}.}\tag{20.9}\label{eq:20.9}\end{equation*}
-
 球面坐标下 (极轴指向 u 的方向) 的速度分量为:
 \begin{equation*}\archiveformula{\begin{array}{l} v_{r} = u \cos \theta \left(1 - \frac{3 R}{2 r} + \frac{R^{3}}{2 r^{3}}\right), \\ v_{\theta} = - u \sin \theta \left(1 - \frac{3 R}{4 r} - \frac{R^{3}}{4 r^{3}}\right). \end{array}}\tag{20.10}\label{eq:20.10}\end{equation*}
-
 这给出了运动球体之外的速度分布.
 
 % Source PDF p. 82
 为了确定压强, 把 \eqref{eq:20.4} 代入 \eqref{eq:20.1}:
 \begin{equation*}\archiveformula{\operatorname{grad} p = \eta \Delta \boldsymbol{v} = \eta \Delta \operatorname{rot} \operatorname{rot} (f \boldsymbol{u}) = \eta \Delta [ \operatorname{grad} \operatorname{div} (f \boldsymbol{u}) - \boldsymbol{u} \Delta f ].}\end{equation*}
-
 但 \(\Delta^2 f = 0\) ，所以
 \begin{equation*}\archiveformula{\operatorname{grad} p = \operatorname{grad} [ \eta \Delta \operatorname{div} (f u) ] = \operatorname{grad} (\eta u \cdot \operatorname{grad} \Delta f),}\end{equation*}
-
 从而
 \begin{equation*}\archiveformula{p = \eta u \cdot \operatorname{grad} \Delta f + p_{0}}\tag{20.11}\label{eq:20.11}\end{equation*}
-
 \((p_0\) 是无穷远处的流体压强). 把 \(f\) 代入此式, 得到最终的表达式
 \begin{equation*}\archiveformula{p = p_{0} - \frac{3}{2} \eta \frac{\boldsymbol{u} \cdot \boldsymbol{n}}{r^{2}} R.}\tag{20.12}\label{eq:20.12}\end{equation*}
 
 利用以上公式可以计算运动流体对球体的作用力 \(\pmb{F}\) (或者, 同样地, 在流体中运动的球体所受到的阻力). 为此, 我们引入球面坐标, 并让极轴沿速度 \(\pmb{u}\) 的方向. 根据对称性, 所有的量只是 \(r\) 和极角 \(\theta\) 的函数. 显然, 力 \(\pmb{F}\) 指向速度 \(\pmb{u}\) 的方向. 这个力的大小可由公式 \eqref{eq:15.14} 确定. 由此公式计算球面微元上的作用力的 (法向和切向) 分量, 并把这些分量投影在 \(\pmb{u}\) 的方向上, 我们得到
 \begin{equation*}\archiveformula{F = \int(- p \cos \theta + \sigma_{r r}^{\prime} \cos \theta - \sigma_{r \theta}^{\prime} \sin \theta) d f,}\tag{20.13}\label{eq:20.13}\end{equation*}
-
 积分域是整个球面.
 
 把表达式 \eqref{eq:20.10} 代入公式
 \begin{equation*}\archiveformula{\sigma_{r r}^{\prime} = 2 \eta \frac{\partial v_{r}}{\partial r}, \quad \sigma_{r \theta}^{\prime} = \eta \left(\frac{1}{r} \frac{\partial v_{r}}{\partial \theta} + \frac{\partial v_{\theta}}{\partial r} - \frac{v_{\theta}}{r}\right)}\end{equation*}
-
 (见 \eqref{eq:15.20}), 我们得到, 在球面上
 \begin{equation*}\archiveformula{\sigma_{r r}^{\prime} = 0, \quad \sigma_{r \theta}^{\prime} = - \frac{3 \eta}{2 R} u \sin \theta ,}\end{equation*}
 而压强 \eqref{eq:20.12} 是
 \begin{equation*}\archiveformula{p = p_{0} - \frac{3 \eta u}{2 R} \cos \theta .}\end{equation*}
-
 于是, 积分 \eqref{eq:20.13} 化为表达式
 \begin{equation*}\archiveformula{F = \frac{3 \eta u}{2 R} \int \mathrm{d} f.}\end{equation*}
-
 % Source PDF p. 83
-最终, 对于在流体中缓慢运动的球体所受的阻力, 我们得到斯托克斯公式\footnote{为了此后的某些应用, 我们指出, 如果使用含待定常量 \(a\) 和 \(b\) 的速度公式 \eqref{eq:20.7} 进行计算, 就可以得到}:
+最终, 对于在流体中缓慢运动的球体所受的阻力, 我们得到斯托克斯公式\footnote{为了此后的某些应用, 我们指出, 如果使用含待定常量 \(a\) 和 \(b\) 的速度公式 \eqref{eq:20.7} 进行计算, 就可以得到\(F = 8\pi a\eta u.\)(20.14a)还可以计算缓慢运动的任意形状椭球的阻力，相应公式可在以下专著中找到：Lamb H. Hydrodynamics. 6th ed. Cambridge: Cambridge Univ. Press, 1932 (H. 兰姆. 理论流体动力学. 下册. 游镇雄译. 北京：科学出版社, 1992). §339. 这里给出极限情况下平面圆盘的阻力公式 (R 为半径): 当圆盘沿垂直于自身所在平面的方向运动时\(F = 16\eta Ru,\)而当圆盘在自身所在平面内运动时\(F = \frac{32}{3}\eta Ru.\)}:
 \begin{equation*}\archiveformula{F = 6 \pi R \eta u.}\tag{20.14}\label{eq:20.14}\end{equation*}
 
 我们注意到，阻力与速度的一次方成正比，与物体尺寸的一次方成正比。用量纲分析方法也能得到这样的依赖关系。其实，在近似的运动方程\eqref{eq:20.1}，\eqref{eq:20.2}中没有参量 \(\rho\) ——流体的密度。所以，由这些方程确定的力 \(F\) 只能通过量 \(\eta, u, R\) 表示，从这些量只能组成一个具有力的量纲的组合——乘积 \(\eta u R\) 。
@@ -106,21 +85,14 @@
 的距离上才成立. 在更大的距离上, 这样的近似不再合理, 所得速度分布因而是不正确的.
 
 为了得到远离被绕流物体处的速度分布, 我们必须考虑 \eqref{eq:20.1} 中被忽略的一项 \((\boldsymbol{v} \cdot \nabla) \boldsymbol{v}\). 因为速度 v 在这样的距离上与 u 相差甚微, 所以可以近似地用\(\pmb{u} \cdot \nabla\) 代替 \(\pmb{v} \cdot \nabla\). 于是, 在远离物体处, 我们得到关于速度的线性方程 (C.W. 奥森, 1910)
-
-\archivenote{(20.14a)}
-
-\archivenote{\(F = 8\pi a\eta u.\)}
-
-\archivenote{还可以计算缓慢运动的任意形状椭球的阻力，相应公式可在以下专著中找到：Lamb H. Hydrodynamics. 6th ed. Cambridge: Cambridge Univ. Press, 1932 (H. 兰姆. 理论流体动力学. 下册. 游镇雄译. 北京：科学出版社, 1992). §339. 这里给出极限情况下平面圆盘的阻力公式 (R 为半径): 当圆盘沿垂直于自身所在平面的方向运动时}
-
-\archivenote{\(F = 16\eta Ru,\)}
-
-\archivenote{\(F = \frac{32}{3}\eta Ru.\)}
-
-\archivenote{而当圆盘在自身所在平面内运动时}
+% 原注续文已归入引用处。
+% 原注续文已归入引用处。
+% 原注续文已归入引用处。
+% 原注续文已归入引用处。
+% 原注续文已归入引用处。
+% 原注续文已归入引用处。
 % Source PDF p. 84
 \begin{equation*}\archiveformula{(\boldsymbol{u} \cdot \nabla) \boldsymbol{v} = - \frac{1}{\rho} \nabla p + \nu \Delta \boldsymbol{v}.}\tag{20.17}\label{eq:20.17}\end{equation*}
-
 对于球体和圆柱体绕流的问题, 我们不打算在此给出该方程的求解过程\footnote{可在以下专著中找到求解过程：Кочин Н. Е., Кибель И. А., Розе Н. В. Теоретическая гидромеханика. Ч. 2. Москва: Физматгиз, 1963 (Kochin N. Е., Kibel I. А., Roze N. V. Theoretical Hydrodynamics. Vol. 2. New York: Wiley, 1964). 第二章 \hyperref[sec:25]{\S~25}, \hyperref[sec:26]{\S~26}; Lamb H. Hydrodynamics. 6th ed. Cambridge: Cambridge Univ. Press, 1932 (Н. 兰姆. 理论流体动力学. 下册. 游镇雄译. 北京: 科学出版社, 1992). § 342, § 343.}. 我们仅仅指出, 利用这样求出的速度分布可以推导球体所受阻力的更精确的公式 (阻力按雷诺数 \(Re = uR / \nu\) 的展开式中的下一项):
 \begin{equation*}\archiveformula{F = 6 \pi \eta u R \left(1 + \frac{3 R u}{8 \nu}\right).}\tag{20.18}\label{eq:20.18}\end{equation*}
 
@@ -131,7 +103,7 @@
 再回到球体绕流问题, 必须作出以下说明. 在方程 \eqref{eq:20.17} 中, 原来的非线性项中的 \(v\) 被代换为 \(u\), 这样的代换在 \(r \gg R\) 的远离球体的地方才成立. 所以, 很自然地, 奥森方程虽然能在远离被绕流物体处给出更精确的流动图像, 却不能在近处给出这样的修正 (这表现在: 方程 \eqref{eq:20.17} 的解若满足无穷远处的必要条件, 就无法满足球面上速度为零的精确条件; 在速度按雷诺数的幂级数展开式中, 只有零阶项满足球面上速度为零的条件, 一阶项已经不再满足这个条件). 于是, 初看起来, 似乎奥森方程的解不能用来正确地计算阻力的修正项. 不过, 情况并非如此, 原因如下. 球体附近 (这里 \(u \ll \nu / r\) ) 的流动对阻力 \(F\) 的贡献应当可按矢量 \(u\) 的幂展开, 于是矢量 \(F\) 中与此有关的第一个非零修正项正比于 \(u^2 u\), 它是雷诺数的二次方修正项. 因此, 它不影响公式 \eqref{eq:20.18} 中的一次方修正项.
 
 % Source PDF p. 85
-要想进一步修正斯托克斯公式并更精确地描述球体附近的流动, 采用直接求解方程 \eqref{eq:20.17} 的方法是不可能成功的. 尽管该修正问题本身并不那么重要, 但阐明用于求解黏性流体低雷诺数绕流问题的逐级摄动理论的特别之处, 在方法学上却有显著的意义 (S. 卡普伦, P. A. 拉格斯特伦, 1957; I. 普劳德曼, J. R. 皮尔逊, 1957). 为了解释清楚这里的情况, 我们给出全部所需公式, 但并不关注计算细节\footnote{可在以下专著中找到计算细节：Van Dyke M. Perturbation Methods in Fluid Mechanics. New York: Acad. Press, 1964. 那里没有用速度 \(\pmb{v}(\tau)\) 进行计算，计算是通过流函数在更简洁的形式下完成的，尽管这样不太直观。对于轴对称流（球体绕流属于这种流动），可以按照定义}.
+要想进一步修正斯托克斯公式并更精确地描述球体附近的流动, 采用直接求解方程 \eqref{eq:20.17} 的方法是不可能成功的. 尽管该修正问题本身并不那么重要, 但阐明用于求解黏性流体低雷诺数绕流问题的逐级摄动理论的特别之处, 在方法学上却有显著的意义 (S. 卡普伦, P. A. 拉格斯特伦, 1957; I. 普劳德曼, J. R. 皮尔逊, 1957). 为了解释清楚这里的情况, 我们给出全部所需公式, 但并不关注计算细节\footnote{可在以下专著中找到计算细节：Van Dyke M. Perturbation Methods in Fluid Mechanics. New York: Acad. Press, 1964. 那里没有用速度 \(\pmb{v}(\tau)\) 进行计算，计算是通过流函数在更简洁的形式下完成的，尽管这样不太直观。对于轴对称流（球体绕流属于这种流动），可以按照定义\(v_{r} = \frac{1}{r^{2}\sin\theta}\frac{\partial\psi}{\partial\theta},\quad v_{\theta} = -\frac{1}{r\sin\theta}\frac{\partial\psi}{\partial r},\quad v_{\varphi} = 0\)引入球面坐标下的流函数 \(\psi(r, \theta)\). 这时, 连续性方程 \eqref{eq:15.22} 恒成立.}.
 
 为了明确显示小参数 \(Re\) (雷诺数) 的作用, 我们引入无量纲速度 \(\pmb{v}' = \pmb{v} / u\) 和无量纲径矢 \(\pmb{r}' = \pmb{r} / R\), 并在本节此后的讨论中仍然用不带撇号的字母 \(\pmb{v}\) 和 \(\pmb{r}\) 来表示它们. 于是, 精确的运动方程 (见消去压强项的形式 \eqref{eq:15.10}) 可写为
 \begin{equation*}\archiveformula{R e \operatorname{rot} (\boldsymbol{v} \times \operatorname{rot} \boldsymbol{v}) + \Delta \operatorname{rot} \boldsymbol{v} = 0.}\tag{20.20}\label{eq:20.20}\end{equation*}
@@ -141,43 +113,32 @@
 
 在应用逐级摄动理论时, 近场区中的初始近似就是斯托克斯近似——忽略方程 \eqref{eq:20.20} 中含因子 \(Re\) 的项所得到的方程 \(\Delta \operatorname{rot} v = 0\) 的解. 这个解由公式 \eqref{eq:20.10} 给出, 它在无量纲变量下的形式为
 \begin{equation*}\archiveformula{v_{r}^{(1)} = \left(1 - \frac{3}{2 r} + \frac{1}{2 r^{3}}\right) \cos \theta , v_{\theta}^{(1)} = - \left(1 - \frac{3}{4 r} - \frac{1}{4 r^{3}}\right) \sin \theta , r \ll \frac{1}{R e}}\tag{20.22}\label{eq:20.22}\end{equation*}
-
 (上标 (1) 表示一级近似).
 
 远场区中的一级近似是没有受到扰动的均匀来流所对应的常速度 \(\boldsymbol{v}^{(1)}=\boldsymbol{\nu}\) ( \(\nu\) 是流动方向上的单位矢量). 把 \(v=\nu+v^{(2)}\) 代入 \eqref{eq:20.20}, 对 \(v^{(2)}\) 得到奥森方程
 \begin{equation*}\archiveformula{R e \operatorname{rot} (\boldsymbol{\nu} \times \operatorname{rot} \boldsymbol{v}^{(2)}) + \Delta \operatorname{rot} \boldsymbol{v}^{(2)} = 0.}\tag{20.23}\label{eq:20.23}\end{equation*}
-
 解应当满足速度 \(v^{(2)}\) 在无穷远处为零的条件和在过渡区与解 \eqref{eq:20.22} 相匹配的条件. 后一个条件的作用是, 例如, 它排除了在 r 减小时过快增长的解\footnote{为了确定解中的系数值，还应考虑通过把被绕流球体包含在内的任何封闭曲面的总流量皆为零的条件.}. 这
-
-\archivenote{\(v_{r} = \frac{1}{r^{2}\sin\theta}\frac{\partial\psi}{\partial\theta},\quad v_{\theta} = -\frac{1}{r\sin\theta}\frac{\partial\psi}{\partial r},\quad v_{\varphi} = 0\)}
-
-\archivenote{引入球面坐标下的流函数 \(\psi(r, \theta)\). 这时, 连续性方程 \eqref{eq:15.22} 恒成立.}
-
+% 原注续文已归入引用处。
+% 原注续文已归入引用处。
 % Source PDF p. 86
 样的解是:
 \begin{equation*}\archiveformula{\begin{array}{l} v_{r}^{(1)} + v_{r}^{(2)} = \cos \theta + \frac{3}{2 R e r^{2}} \left\{1 - \left[ 1 + \frac{R e r}{2} (1 + \cos \theta) \right] \mathrm{e}^{- r R e (1 - \cos \theta) / 2} \right\}, \\ v_{\theta}^{(1)} + v_{\theta}^{(2)} = - \sin \theta + \frac{3}{4 r} \sin \theta \mathrm{e}^{- r R e (1 - \cos \theta) / 2}, \quad r \gg 1. \end{array}}\tag{20.24}\label{eq:20.24}\end{equation*}
-
 我们指出, 对远场区而言, 自然的变量不是径向坐标 \(r\) 本身, 而是乘积 \(\rho = rRe\). 在引入这个变量时, 方程 \eqref{eq:20.20} 不再包含数 \(Re\), 因为在 \(r \gtrsim 1 / Re\) 时方程中的黏性项和惯性项在量级上相当. 这时, 数 \(Re\) 只能通过与近场区中的解相匹配的边界条件才出现在解中. 所以, 函数 \(\pmb{v}(\pmb{r})\) 在远场区中的展开式是当乘积 \(\rho = rRe\) 取给定值时关于 \(Re\) 的幂级数. 其实, \eqref{eq:20.24} 中的第二项包含 \(\rho\), 从而也就包含因子 \(Re\).
 
 为了检验 \eqref{eq:20.22} 与 \eqref{eq:20.24} 这两个解是否正确地互相匹配, 我们注意到, 在过渡区 \eqref{eq:20.21} 内 \(rRe \ll 1\), 于是可以按这个变量展开表达式 \eqref{eq:20.24}. 精确到展开式中的前两项 (均匀流项之后), 我们得到
 \begin{equation*}\archiveformula{\begin{array}{l} v_{r} = \left(1 - \frac{3}{2 r}\right) \cos \theta + \frac{3 R e}{16} (1 - \cos \theta) (1 + 3 \cos \theta), \\ v_{\theta} = - \left(1 - \frac{3}{4 r}\right) \sin \theta - \frac{3 R e}{8} \sin \theta (1 - \cos \theta). \end{array}}\tag{20.25}\label{eq:20.25}\end{equation*}
-
 另一方面, 在该区域内 \(r \gg 1\), 所以在 \eqref{eq:20.22} 中可以忽略量级为 \(1 / r^3\) 的项, 而余者确实与 \eqref{eq:20.25} 中前面的项一致 (\eqref{eq:20.25} 中后面那些项在下面另有用处).
 
 为了获得下一级近似, 在近场区内写出 \(\pmb{v} = \pmb{v}^{(1)} + \pmb{v}^{(2)}\), 然后从 \eqref{eq:20.20} 得到二级修正项方程:
 \begin{equation*}\archiveformula{\Delta \operatorname{rot} \boldsymbol{v}^{(2)} = - R e \operatorname{rot} (\boldsymbol{v}^{(1)} \times \operatorname{rot} \boldsymbol{v}^{(1)}).}\tag{20.26}\label{eq:20.26}\end{equation*}
-
 这个方程的解应当满足在球面处为零的条件和与远场区中的解相匹配的条件. 后一个条件表明, 函数 \(\boldsymbol{v}^{(2)}(\boldsymbol{r})\) 在 \(r \gg 1\) 时的主项应当等于 \eqref{eq:20.25} 中的第二项. 这样的解为
 \begin{equation*}\archiveformula{\begin{array}{l} v_{r}^{(2)} = \frac{3 R e}{8} v_{r}^{(1)} + \frac{3 R e}{32} \left(1 - \frac{1}{r}\right)^{2} \left(2 + \frac{1}{r} + \frac{1}{r^{2}}\right) (1 - 3 \cos^{2} \theta), \\ v_{\theta}^{(2)} = \frac{3 R e}{8} v_{\theta}^{(1)} + \frac{3 R e}{32} \left(1 - \frac{1}{r}\right) \left(4 + \frac{1}{r} + \frac{1}{r^{2}} + \frac{2}{r^{3}}\right) \sin \theta \cos \theta , r \ll \frac{1}{R e}. \end{array}}\tag{20.27}\label{eq:20.27}\end{equation*}
-
 在过渡区内, 在这些表达式中只剩下不含因子 \(1 / r\) 的项, 这些项确实与 \eqref{eq:20.25} 中的第二项一致.
 
 按照速度分布 \eqref{eq:20.27} 可以计算斯托克斯阻力公式中的修正项. 因为对角度的相应依赖关系, \eqref{eq:20.27} 中的第二项对阻力没有贡献; 第一项恰好给出含
-
 % Source PDF p. 87
 3Re/8 的修正项, 这一项已经在 \eqref{eq:20.18} 中列出. 根据上述讨论, 球体附近的正确的速度分布 (在所研究的近似下) 给出与奥森方程的解相符的阻力公式.
 
-继续重复上述过程, 即可得到下一级近似. 这时, 在速度分布中出现对数项, 而在阻力表达式 \eqref{eq:20.18} 中应把括号中的那些项改为①
+继续重复上述过程, 即可得到下一级近似. 这时, 在速度分布中出现对数项, 而在阻力表达式 \eqref{eq:20.18} 中应把括号中的那些项改为\footnote{见: Proudman I., Pearson J. R. J. Fluid Mech., 1957, 2: 237.}
 \begin{equation*}\archiveformula{\left(1 + \frac{3}{8} R e - \frac{9}{40} R e^{2} \ln \frac{1}{R e}\right)}\end{equation*}
-
-(并且假设对数 \(\ln(1/Re)\) 很大) ②.
+(并且假设对数 \(\ln(1/Re)\) 很大) \footnote{理论上, 上述阻力公式仅在 \(Re \ll 1\) 时成立. 实验表明, 斯托克斯公式 \eqref{eq:20.14} 直到 \(Re = 1\) 时仍有不错的表现, 奥森公式 \eqref{eq:20.18} 的适用范围更大一些, 但上面提到的下一级近似公式反而不如前者. 值得指出的是, 廖世俊利用由他提出的同伦分析方法成功解决了球体定常绕流问题 (不局限于低雷诺数情况), 所得 10 级近似阻力公式直到 \(Re = 15\) 时仍符合实验结果. 参阅: Liao S.J. Int. J. Non-Linear Mech., 2002, 37: 1; Liao S.J. Beyond Perturbation: Introduction to the Homotopy Analysis Method. Boca Raton: Chapman \& Hall/CRC, 2003 (廖世俊. 超越摄动: 同伦分析方法导论. 陈晨, 徐航译. 北京: 科学出版社, 2006). ——译者}.

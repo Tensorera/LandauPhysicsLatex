@@ -1,11 +1,10 @@
 \setcounter{section}{30}\section{The free energy in the Gibbs distribution}\label{sec:31}
 
 % Source PDF p. 109
-According to formula \eqref{eq:7.9} the entropy of a body can be calculated as the mean logarithm of its distribution function:
+According to formula \eqref{eq:7.9} the entropy of a body can be calculated as the negative mean logarithm of its distribution function:
 \begin{equation*}\archiveformula{S = - \langle \log w_{n} \rangle .}\end{equation*}
-
 Substituting the Gibbs distribution \eqref{eq:28.3} gives
-\begin{equation*}\archiveformula{S = - \log A + E / T,}\end{equation*}
+\begin{equation*}\archiveformula{S=-\log A+\bar E/T,}\end{equation*}
 whence \(\log A = (\overline{E} - TS)/T\). But the mean energy E is just what is meant by the term “energy” in thermodynamics; hence E-TS = F and \(\log A = F/T\), i.e. the normalisation constant of the distribution is directly related to the free energy of the body.
 
 Thus the Gibbs distribution may be written in the form
@@ -17,32 +16,26 @@ The normalisation condition for the distribution \eqref{eq:31.1} is
 \begin{equation*}\archiveformula{\sum_{n} w_{n} = e^{F / T} \sum_{n} e^{- E_{n} / T} = 1,}\end{equation*}
 or
 \begin{equation*}\archiveformula{F = - T \log \sum_{n} e^{- E_{n} / T}.}\tag{31.3}\label{eq:31.3}\end{equation*}
-
 This formula is fundamental in thermodynamic applications of the Gibbs distribution. It affords, in principle, the possibility of calculating the thermodynamic functions for any body whose energy spectrum is known.
 
-The sum in the logarithm in \eqref{eq:31.3} is usually called the partition function (or sum over states). It is just the trace of the operator exp \((-\hat{H}/T)\), where \(\hat{H}\) is the Hamiltonian of the body: †
+The sum in the logarithm in \eqref{eq:31.3} is usually called the partition function (or sum over states). It is just the trace of the operator exp \((-\hat{H}/T)\), where \(\hat H\) is the Hamiltonian of the body\footnote{The operator \(\exp(-\hat H/T)\) has the same eigenfunctions as \(\hat H\) and eigenvalues \(e^{-E_n/T}\).}:
 \begin{equation*}\archiveformula{Z \equiv \sum_{n} e^{- E_{n} / T} = \operatorname{tr} \exp (- \hat{H} / T).}\tag{31.4}\label{eq:31.4}\end{equation*}
 
-† In accordance with the general rules, \(\exp\left(-\hat{H}/T\right)\) denotes an operator whose eigenfunctions are the same as those of the operator \(\hat{H}\) and whose eigenvalues are \(e^{-E_{w}/T}\).
-
+% The original note accompanies the definition of the trace.
 % Source PDF p. 110
 This notation has the advantage that any complete set of wave functions may be used in order to calculate the trace.
 
-A similar formula in classical statistics is obtained from the normalisation condition for the distribution \eqref{eq:31.2}. First of all, however, we must take account of the following fact, which was unimportant so long as we were discussing the distribution function as such and not relating the normalisation coefficient to a particular quantitative property of the body, viz. its free energy. If, for example, two identical atoms change places, then afterwards the microstate of the body is represented by a different phase point, obtained from the original one by replacing the coordinates and momenta of one atom by those of the other. On the other hand, since the interchanged atoms are identical, the two states of the body are physically identical. Thus a number of points in phase space correspond to one physical microstate of the body. In integrating the distribution \eqref{eq:31.2}, however, each state must of course be taken only once. \(^{†}\) In other words, we must integrate only over those regions of phase space which correspond to physically different states of the body. This will be denoted by a prime to the integral sign.
+A similar formula in classical statistics is obtained from the normalisation condition for the distribution \eqref{eq:31.2}. First of all, however, we must take account of the following fact, which was unimportant so long as we were discussing the distribution function as such and not relating the normalisation coefficient to a particular quantitative property of the body, viz. its free energy. If, for example, two identical atoms change places, then afterwards the microstate of the body is represented by a different phase point, obtained from the original one by replacing the coordinates and momenta of one atom by those of the other. On the other hand, since the interchanged atoms are identical, the two states of the body are physically identical. Thus a number of points in phase space correspond to one physical microstate of the body. In integrating the distribution \eqref{eq:31.2}, however, each state must of course be taken only once\footnote{The quantum trace counts each physical state once in the appropriate symmetric or antisymmetric state space. In the classical phase-space limit, permutations of identical particles represent the same physical state. Counting each physical state once gives extensive thermodynamic functions in the bulk limit.}. In other words, we must integrate only over those regions of phase space which correspond to physically different states of the body. This will be denoted by a prime to the integral sign.
 
 Thus we have the formula
 \begin{equation*}\archiveformula{F = - T \log \int^{\prime} e^{- E (p, q) / T} d \Gamma ;}\tag{31.5}\label{eq:31.5}\end{equation*}
 here and in all similar cases below, \(d\Gamma\) denotes the volume element in phase space divided by \((2\pi\hbar)^{s}\):
 \begin{equation*}\archiveformula{\mathrm{d} \Gamma = \mathrm{d} p \mathrm{d} q / (2 \pi \hbar)^{s}.}\tag{31.6}\label{eq:31.6}\end{equation*}
-
-Thus the partition function in the quantum formula \eqref{eq:31.3} becomes an integral over states. As already mentioned in \hyperref[sec:29]{\S~29}, the classical energy \(E(p, q)\) can always be written as the sum of the kinetic energy \(K(p)\) and the potential energy \(U(q)\). The kinetic energy is a quadratic function of the momenta, and the integration with respect to the latter can be effected in a general form. The problem of calculating the partition function therefore actually reduces to that of integrating the function \(e^{-U(q)/T}\) with respect to the coordinates.
+Thus the partition function in the quantum formula \eqref{eq:31.3} becomes an integral over states. As already mentioned in \hyperref[sec:29]{\S~29}, the classical energy \(E(p,q)\) for separable kinetic and potential terms can be written as the sum of the kinetic energy \(K(p)\) and the potential energy \(U(q)\). The kinetic energy is a quadratic function of the momenta, and the integration with respect to the latter can be effected in a general form. The problem of calculating the partition function therefore actually reduces to that of integrating the function \(e^{-U(q)/T}\) with respect to the coordinates.
 
 In the practical calculation of the partition function it is usually convenient to extend the region of integration and include an appropriate correction factor. For example, let us consider a gas of \(N\) identical atoms. Then we can integrate with respect to the coordinates of each atom separately, extending the integration over the whole volume occupied by the gas; but the result must be divided by the number of possible permutations of \(N\) atoms, which is \(N!\). In other words, the integral \(\int'\) can be replaced by the integral over all phase space, divided by \(N!\):
-
-\archivenote{† This becomes particularly evident if we consider the classical partition function (integral over states) as the limit of the quantum partition function. In the latter the summation is over all the different quantum states, and there is no problem (remembering that, because of the principle of symmetry of wave functions in quantum mechanics, the quantum state is unaffected by interchanges of identical particles).}
-
-\archivenote{From the purely classical viewpoint the need for this interpretation of the statistical integration arises because otherwise the statistical weight would no longer be multiplicative, and so the entropy and the other thermodynamic quantities would no longer be additive.}
-
+% The symmetry discussion accompanies the restriction on phase space.
+% The extensivity remark accompanies the restriction on phase space.
 % Source PDF p. 111
 \begin{equation*}\archiveformula{\int^{\prime} \dots \mathrm{d} \Gamma = \frac{1}{N !} \int \dots \mathrm{d} \Gamma .}\tag{31.7}\label{eq:31.7}\end{equation*}
 

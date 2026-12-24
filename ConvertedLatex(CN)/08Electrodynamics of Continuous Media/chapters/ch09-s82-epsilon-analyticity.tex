@@ -2,7 +2,6 @@
 
 % Source PDF p. 362
 \eqref{eq:77.3} 式中的函数 \(f(\tau)\) 对于其所有宗量值包括 \(\tau = 0^{①}\) 都是有限的. 在介电体中这个函数在 \(\tau \to \infty\) 时趋于零. 这种情况直接表述了一个事实, 即非常早时刻的 \(E(t)\) 值不可能显著地影响当下时刻的 \(D(t)\) 值. 作为形为 \eqref{eq:73.3} 式的积分函数关系基础的物理机制是电极化建立的过程. 因此函数 \(f(\tau)\) 的值显著地不同于零的取值区间具有弛豫时间的数量级, 弛豫时间表征这些过程的速度.
-
 \archivenote{① 正是为了这一目的, 在 \eqref{eq:77.3} 的积分函数关系中分出了 \(E(t)\) 项; 在相反的情况下, 函数 \(f(\tau)\) 在 \(\tau = 0\) 时将会有 \(\delta\) 函数型的奇点.}
 
 % Source PDF p. 363
@@ -10,12 +9,10 @@
 \begin{equation*}\archiveformula{\frac{1}{c} \frac{\partial D}{\partial t} = \frac{4 \pi}{c} \sigma E}\end{equation*}
 或
 \begin{equation*}\archiveformula{\boldsymbol{D} (t) = \int_{- \infty}^{t} 4 \pi \sigma \boldsymbol{E} (\tau) \mathrm{d} \tau = 4 \pi \sigma \int_{0}^{\infty} \boldsymbol{E} (t - \tau) \mathrm{d} \tau}\end{equation*}
-
 形式地表明了电感应强度 D 的出现.
 
 按照 \eqref{eq:77.5} 式, 函数 \(\varepsilon(\omega)\) 的定义为:
 \begin{equation*}\archiveformula{\varepsilon (\omega) = 1 + \int_{0}^{\infty} \mathrm{e}^{\mathrm{i} \omega \tau} f (\tau) \mathrm{d} \tau .}\tag{82.1}\label{eq:82.1}\end{equation*}
-
 将 \(\omega\) 看作复变数 \((\omega = \omega' + \mathrm{i}\omega')\), 有可能阐明这个函数的某些非常普遍的性质. 注意到介电极化率 \([\varepsilon (\omega) - 1] / (4\pi)\) 属于已在本教程第五卷 §123 研究过的一类量 (广义响应率), 这些性质本可以在此立即表述出来. 然而, 抱着方便阅读以及强调介电体与金属之间的某些差别的目的, 我们在此还是要部分地重复相应的论断和结果.
 
 从定义 \eqref{eq:82.1} 和上述 \(f(\tau)\) 的性质可得出, \(\varepsilon(\omega)\) 在整个上半平面是单值函数, 不会在任一点趋于无穷, 亦即没有任何奇点. 实际上当 \(\omega'' > 0\) 时, 公式 \eqref{eq:82.1} 的被积函数表达式中有指数衰减因子 \(\mathrm{e}^{-\omega''\tau}\), 而因为函数 \(f(\tau)\) 在整个积分区间有限, 故积分收敛. 除了坐标原点有可能是仅有的例外 (对于金属 \(\varepsilon(\omega)\) 在这点有一个单极点), 函数 \(\varepsilon(\omega)\) 在实轴 \((\omega'' = 0)\) 本身也没有奇点.
@@ -27,31 +24,25 @@
 % Source PDF p. 364
 其次, 由 \eqref{eq:82.1} 的定义, 显然有
 \begin{equation*}\archiveformula{\varepsilon (- \omega^{*}) = \varepsilon^{*} (\omega).}\tag{82.2}\label{eq:82.2}\end{equation*}
-
 这是 \(\omega\) 为实数时的关系式 \eqref{eq:77.7} 的推广. 特别是, 对于 \(\omega\) 为纯虚数值我们有
 \begin{equation*}\archiveformula{\varepsilon (\mathrm{i} \omega^{\prime \prime}) = \varepsilon^{*} (\mathrm{i} \omega^{\prime \prime}).}\tag{82.3}\label{eq:82.3}\end{equation*}
-
-这表明在上半虚轴函数 \(\varepsilon(\omega)\) 是实的 ①.
+这表明在上半虚轴函数 \(\varepsilon(\omega)\) 是实的 \footnote{对于下半虚轴, 一般而言, 这个结论是不正确的. 在下半虚轴上, 函数 \(\varepsilon(\omega)\) 可能有分支点, 而为了在下半平面定义 \(\varepsilon(\omega)\) 为解析函数, 有可能必须沿负虚轴作割线. 此时等式 \eqref{eq:82.2} 仅表示 \(\varepsilon(\omega)\) 在割线两侧的复共轭值.}.
 
 我们在此强调，\eqref{eq:82.2}式的性质所表达的是这样一个事实，即算符关系 \(D=\hat{\varepsilon}E\) 必须在E为实数时保证D为实数。如果用实数表达式
 \begin{equation*}\archiveformula{\boldsymbol{E} = \boldsymbol{E}_{0} \mathrm{e}^{- \mathrm{i} \omega t} + \boldsymbol{E}_{0}^{*} \mathrm{e}^{\mathrm{i} \omega^{*} t}}\tag{82.4}\label{eq:82.4}\end{equation*}
-
 给出函数 \(E(t)\) ，则在将算符 \(\hat{\varepsilon}\) 作用于两项中的每一项后，得到
 \begin{equation*}\archiveformula{\pmb {D} = \varepsilon (\omega) \pmb {E}_{0} \mathrm{e}^{- \mathrm{i} \omega t} + \varepsilon (- \omega^{*}) \pmb {E}_{0}^{*} \mathrm{e}^{\mathrm{i} \omega^{*} t},}\end{equation*}
-
 这个量为实数的条件与 \eqref{eq:82.2} 相同.
 
 根据 \hyperref[sec:80]{\S~80} 的结果, 在 \(\omega = \omega'\) 为正实数值 (亦即在实轴的右半部分) 时, \(\varepsilon(\omega)\) 的虚部为正. 由于按照 \eqref{eq:82.2} 式, \(\operatorname{Im} \varepsilon(-\omega') = -\operatorname{Im} \varepsilon(\omega')\), 则在实轴的左半部分 \(\varepsilon(\omega)\) 的虚部为负. 因此
 \begin{equation*}\archiveformula{\begin{array}{r l} & {\mathrm{Im}   \varepsilon > 0    \text{\text{当}}    \omega = \omega^{\prime} > 0   \text{\text{时}},} \\ & {\mathrm{Im}   \varepsilon <   0    \text{\text{当}}    \omega = \omega^{\prime} <   0   \text{\text{时}}.} \end{array}}\tag{82.5}\label{eq:82.5}\end{equation*}
-
 在 \(\omega = 0\) 点, 函数 \(\operatorname{Im} \varepsilon\) 通过零 (在介电体中) 或无穷大 (在金属中) 后变号. 这是在实轴上 \(\operatorname{Im} \varepsilon(\omega)\) 可以为零的唯一的一点.
 
 当 \(\omega\) 在上半平面沿任何路径趋于无穷大时, 函数 \(\varepsilon(\omega)\) 趋于 1. 这种情况已在 \hyperref[sec:78]{\S~78} 中对于 \(\omega\) 沿实轴趋于无穷时指出过. 在普遍情况下这也可由公式 \eqref{eq:82.1} 看出: 如果 \(\omega \to \infty\) 的方式是 \(\omega'' \to \infty\), 则由于被积函数表达式中存在 \(\exp(-\tau\omega'')\) 因子, \eqref{eq:82.1} 式中的积分等于零; 如果 \(\omega''\) 保持有限, 而是 \(|\omega'| \to \infty\), 则由于存在振荡因子 \(\mathrm{e}^{\mathrm{i}\omega'\tau}\) 而使得积分等于零.
 
 以上列举的函数 \(\varepsilon(\omega)\) 的性质已足够证明以下定理: 除了虚轴上的点之外, 函数 \(\varepsilon(\omega)\) 在上半平面的任何有限点上都不取实数值; 在虚轴上, \(\varepsilon(\omega)\) 从 \(\omega = \mathrm{i}0\) 时的 \(\varepsilon_0 > 1\) (对于介电体) 或 \(+\infty\) (对于金属) 单调衰减至 \(\omega = \mathrm{i}\infty\) 时的 1. 特别
 
-① 对于下半虚轴, 一般而言, 这个结论是不正确的. 在下半虚轴上, 函数 \(\varepsilon(\omega)\) 可能有分支点, 而为了在下半平面定义 \(\varepsilon(\omega)\) 为解析函数, 有可能必须沿负虚轴作割线. 此时等式 \eqref{eq:82.2} 仅表示 \(\varepsilon(\omega)\) 在割线两侧的复共轭值.
-
+% 原注已归入引用处。
 % Source PDF p. 365
 是由此得出, 函数 \(\varepsilon(\omega)\) 在上半平面没有零点. 我们不在此重复在本教程第五卷 §123 进行过的这些论断的证明. 需要记住的是, 起广义响应率作用的不是函数 \(\varepsilon(\omega)\) 本身, 而是差值 \(\varepsilon(\omega) - 1\).
 
@@ -76,22 +67,18 @@
 \begin{equation*}\archiveformula{\varepsilon^{\prime} (\omega) - 1 = - \frac{4 \pi e^{2}}{m} \int_{0}^{\infty} \frac{f (x)}{\omega^{2} - x^{2}} \mathrm{d} x,}\tag{82.10}\label{eq:82.10}\end{equation*}
 其中 \(e\) 和 \(m\) 为电子电荷和质量, 而 \(f(\omega) / \mathrm{d}\omega\) 称为在频率区间 \(\mathrm{d}\omega\) 的振子强度. 按照 \eqref{eq:82.8} 式, 这个量与 \(\varepsilon''(\omega)\) 之间的关系为
 \begin{equation*}\archiveformula{f (\omega) = \frac{m}{2 \pi^{2} e^{2}} \omega \varepsilon^{\prime \prime} (\omega).}\tag{82.11}\label{eq:82.11}\end{equation*}
-
 在金属中, 当 \(\omega \to 0\) 时 \(f(\omega)\) 趋向有限极限.
 
 当 \(\omega\) 之值足够大时，\eqref{eq:82.8}式的被积函数表达式中与 \(\omega^2\) 相比可以略去 \(x^{2}\). 于是
 \begin{equation*}\archiveformula{\varepsilon^{\prime} (\omega) - 1 = - \frac{2}{\pi \omega^{2}} \int_{0}^{\infty} x \varepsilon^{\prime \prime} (x) \mathrm{d} x.}\end{equation*}
-
 另一方面, 对于高频下的介电常量, 我们有公式 \eqref{eq:78.1}. 将两个表达式进行比较, 导致求和规则
 \begin{equation*}\archiveformula{\frac{m}{2 \pi^{2} e^{2}} \int_{0}^{\infty} \omega \varepsilon^{\prime \prime} (\omega) \mathrm{d} \omega = \int_{0}^{\infty} f (\omega) \mathrm{d} \omega = N,}\tag{82.12}\label{eq:82.12}\end{equation*}
 其中 N 为物质单位体积中的电子总数.
 
 如果 \(\varepsilon''(\omega)\) 在 \(\omega = 0\) 时无奇点, 则在公式 \eqref{eq:82.8} 中可取 \(\omega \to 0\) 时的极限, 我们得到
 \begin{equation*}\archiveformula{\varepsilon^{\prime} (0) - 1 = \frac{2}{\pi} \int_{0}^{\infty} \frac{\varepsilon^{\prime \prime} (x)}{x} \mathrm{d} x.}\tag{82.13}\label{eq:82.13}\end{equation*}
-
 如果 \(\omega = 0\) 是函数 \(\varepsilon''(\omega)\) 的奇点 (金属), 则在 \(\omega \to 0\) 时, 积分 \eqref{eq:82.8} 的极限与在积分中简单地删除 \(\omega\) 项后所得的值不同. 为了计算上述极限, 必须事先在被积函数表达式中将 \(\varepsilon''(\omega)\) 换作
 \begin{equation*}\archiveformula{\varepsilon^{\prime \prime} (x) - \frac{4 \pi \sigma}{x};}\end{equation*}
-
 因为有恒等式
 \begin{equation*}\archiveformula{\int_{0}^{\infty} \frac{\mathbf{d} x}{x^{2} - \omega^{2}} = 0,}\end{equation*}
 % Source PDF p. 367
@@ -101,12 +88,10 @@
 \begin{equation*}\archiveformula{\varepsilon_{0} - 1 = \frac{4 \pi e^{2} N}{m} \overline{{\omega^{- 2}}},}\tag{82.14}\label{eq:82.14}\end{equation*}
 其中横杠标记对振子强度的平均
 \begin{equation*}\archiveformula{\overline{{\omega^{- 2}}} = \frac{1}{N} \int_{0}^{\infty} \frac{f (x)}{\omega^{2}} \mathrm{d} \omega .}\end{equation*}
-
 这个表达式对 \(\varepsilon_{0}\) 的各种估值可能有用.
 
 最后, 可以得到通过在实轴上的 \(\varepsilon''(\omega)\) 值表示上半虚轴上 \(\varepsilon(\omega)\) 值的公式 (相应的计算也已在本教程第五卷 §123 中进行过). 这个公式的形式为
 \begin{equation*}\archiveformula{\varepsilon (\mathrm{i} \omega) - 1 = \frac{2}{\pi} \int_{0}^{\infty} \frac{x \varepsilon^{\prime \prime} (x)}{x^{2} + \omega^{2}} \mathrm{d} x.}\tag{82.15}\label{eq:82.15}\end{equation*}
-
 如果将这个关系式的两边对 \(\omega\) 积分, 则得到
 \begin{equation*}\archiveformula{\int_{0}^{\infty} [ \varepsilon (\mathrm{i} \omega) - 1 ] \mathrm{d} \omega = \int_{0}^{\infty} \varepsilon^{\prime \prime} (\omega) \mathrm{d} \omega .}\tag{82.16}\label{eq:82.16}\end{equation*}
 

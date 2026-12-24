@@ -7,33 +7,25 @@
 
 计及黏度和电导率后, 方程 \eqref{eq:65.2} 被完整方程 \eqref{eq:63.7} 所替换:
 \begin{equation*}\archiveformula{\frac{\partial \pmb {H}}{\partial t} = \mathrm{rot} (\pmb {v} \times \pmb {H}) + \frac{c^{2}}{4 \pi \sigma} \Delta \pmb {H},}\tag{66.1}\label{eq:66.1}\end{equation*}
-
 磁流体动力学欧拉方程则被替换为纳维-斯托克斯方程
 \begin{equation*}\archiveformula{\frac{\partial \boldsymbol{v}}{\partial t} + (\boldsymbol{v} \cdot \nabla) \boldsymbol{v} = - \frac{1}{\rho} \nabla P + \frac{\eta}{\rho} \Delta \boldsymbol{v} + \frac{1}{\rho} \left(\zeta + \frac{\eta}{3}\right) \nabla \operatorname{div} \boldsymbol{v} - \frac{1}{4 \pi \rho} \boldsymbol{H} \times \operatorname{rot} \boldsymbol{H}.}\tag{66.2}\label{eq:66.2}\end{equation*}
-
 我们注意到, 方程 \eqref{eq:66.1} 不含黏度; 因此当 \(\sigma \to \infty\) 时磁力线冻结的性质在黏性理想导电介质中依然保留.
 
 绝热方程 \eqref{eq:65.6} 现在换成了传热方程. 在普通流体中, 其形式为
 \begin{equation*}\archiveformula{\rho T \left(\frac{\partial s}{\partial t} + \boldsymbol{v} \cdot \nabla s\right) = \sigma_{i k}^{\prime} \frac{\partial v_{i}}{\partial x_{k}} + \operatorname{div} (\varkappa \nabla T)}\end{equation*}
-
 \archivenote{① 在热力学非均匀但处处各向同性的介质中, 电流与电场的联系还包括温差电系数 \(\alpha\) (\hyperref[sec:26]{\S~26}). 但如果这个系数为常数, 它将不在运动方程中出现.}
-
 % Source PDF p. 302
 (见本教程第六卷 §49). 方程左端的表达式代表流动流体元在单位时间内生成的热量 (相对于单位体积), 而右端的表达式则是在相同时间内同一体积中被耗散的能量. 其中第一项与黏度有关, \(\sigma_{ik}^{\prime}\) 为黏性应力张量
 \begin{equation*}\archiveformula{\sigma_{i k}^{\prime} = \eta \left(\frac{\partial v_{i}}{\partial x_{k}} + \frac{\partial v_{k}}{\partial x_{i}} - \frac{2}{3} \delta_{i k} \operatorname{div} \boldsymbol{v}\right) + \zeta \delta_{i k} \operatorname{div} \boldsymbol{v},}\end{equation*}
-
 第二项给出与热传导有关的耗散. 在导电流体中, 这里必须加上焦耳热. 相对于单位体积的焦耳热等于
 \begin{equation*}\archiveformula{\frac{\boldsymbol{j}^{2}}{\sigma} = \frac{c^{2}}{16 \pi^{2} \sigma} (\mathrm{rot} \boldsymbol{H})^{2}.}\end{equation*}
-
 因此, 磁流体动力学中的传热方程为
 \begin{equation*}\archiveformula{\rho T \left(\frac{\partial s}{\partial t} + \boldsymbol{v} \cdot \nabla s\right) = \sigma_{i k}^{\prime} \frac{\partial v_{i}}{\partial x_{k}} + \varkappa \Delta T + \frac{c^{2}}{16 \pi^{2} \sigma} (\mathrm{rot}   \boldsymbol{H})^{2}.}\tag{66.3}\label{eq:66.3}\end{equation*}
 
 在动量流密度张量中加上黏性应力张量:
 \begin{equation*}\archiveformula{\Pi_{i k} = \rho v_{i} v_{k} + P \delta_{i k} - \sigma_{i k}^{\prime} - \frac{1}{4 \pi} \left(H_{i} H_{k} - \frac{1}{2} H^{2} \delta_{i k}\right).}\tag{66.4}\label{eq:66.4}\end{equation*}
-
 热流密度现在由表达式
 \begin{equation*}\archiveformula{\boldsymbol{q} = \rho \boldsymbol{v} \left(\frac{v^{2}}{2} + w\right) - (\boldsymbol{v} \sigma^{\prime}) - \varkappa \nabla T + \frac{1}{4 \pi} \boldsymbol{H} \times (\boldsymbol{v} \times \boldsymbol{H}) - \frac{c^{2}}{16 \pi^{2} \sigma} \boldsymbol{H} \times \operatorname{rot} \boldsymbol{H}}\tag{66.5}\label{eq:66.5}\end{equation*}
-
 给出 (其中 \((\pmb{v}\sigma')\) 是分量为 \(\sigma_{ik}'v_k\) 的矢量). 这里增加了既与黏性和热传导有关, 又与导电性有关的项. 后一项是将 \eqref{eq:63.2} 式中的电场强度 \(\pmb{E}\) 代入坡印亭矢量后得到的:
 \begin{equation*}\archiveformula{\boldsymbol{E} = \frac{\boldsymbol{j}}{\sigma} - \frac{1}{c} \boldsymbol{v} \times \boldsymbol{H} = \frac{c}{4 \pi \sigma} \operatorname{rot} \boldsymbol{H} - \frac{1}{c} \boldsymbol{v} \times \boldsymbol{H}.}\tag{66.6}\label{eq:66.6}\end{equation*}
 
@@ -41,13 +33,11 @@
 \begin{equation*}\archiveformula{\operatorname{div} \boldsymbol{H} = 0, \quad \operatorname{div} \boldsymbol{v} = 0,}\tag{66.7}\label{eq:66.7}\end{equation*}
 \begin{equation*}\archiveformula{\frac{\partial \pmb {H}}{\partial t} + (\pmb {v} \cdot \nabla) \pmb {H} = (\pmb {H} \cdot \nabla) \pmb {v} + \frac{c^{2}}{4 \pi \sigma} \Delta \pmb {H},}\tag{66.8}\label{eq:66.8}\end{equation*}
 \begin{equation*}\archiveformula{\frac{\partial \pmb {v}}{\partial t} + (\pmb {v} \cdot \nabla) \pmb {v} = - \frac{1}{\rho} \nabla \left(P + \frac{H^{2}}{8 \pi}\right) + \frac{1}{4 \pi \rho} (\pmb {H} \cdot \nabla) \pmb {H} + \nu \Delta \pmb {v}}\tag{66.9}\label{eq:66.9}\end{equation*}
-
 (其中 \(\nu = \eta / \rho\) 为运动学黏度). 至于方程 \eqref{eq:66.3}, 如果我们不是专门对流体内温度分布有兴趣的话, 则解不可压缩流体的问题时完全用不着它.
 
 % Source PDF p. 303
 众所周知, 在普通流体动力学中引入了表征与对流项相比黏性项在运动方程中作用的雷诺数: \(R = ul / \nu\), 其中 \(l\) 和 \(u \sim l / \tau\) 为流体在给定运动中的特征长度和特征速度. 与这个数类似, 在磁流体动力学可引进磁雷诺数
 \begin{equation*}\archiveformula{R_{\mathrm{m}} = \frac{u l}{\nu_{\mathrm{m}}}, \quad \nu_{\mathrm{m}} = \frac{c^{2}}{4 \pi \sigma},}\tag{66.10}\label{eq:66.10}\end{equation*}
-
 以表征方程 \eqref{eq:66.1} 中电导项的作用; 这一项与纳维-斯托克斯方程中的 \(\nu \Delta v\) 项类似, 物理量 \(\nu_{\mathrm{m}}\) 扮演磁场的“扩散系数”的角色. 当 \(R_{\mathrm{m}} \gg 1\) 时, 这一项看起来可以忽略不计. 但是, 对于究竟在哪些情况下才可以忽略流体中的耗散过程这个问题, 并没有一般的答案, 因为相应的条件极大地依赖于运动的具体特征; 例如, 对于定常和非定常运动条件就完全不一样.
 
 在导电性很差的流体这个相反极限下, \(R_{\mathrm{m}} \ll 1\), 磁流体动力学方程组可极大地简化 (C. И. 布拉金斯基, 1959).
@@ -56,14 +46,10 @@
 \begin{equation*}\archiveformula{\operatorname{rot} (\boldsymbol{v} \times \boldsymbol{\mathfrak{H}}) \sim \nu_{\mathrm{m}} \Delta \boldsymbol{H}^{\prime},}\end{equation*}
 由此可得 \(H' \sim R_{\mathrm{m}} \mathfrak{H}\), 并且在 \(R_{\mathrm{m}} \ll 1\) 时确有 \(H' \ll \mathfrak{H}\). 忽略这一改变, 可以认为磁场 \(\pmb{H}\) 与外源在真空中建立的磁场 \(\mathfrak{H}\) 相同. 此时, 鉴于 \(\mathfrak{H}\) 为常量, 我们有 \(\operatorname{rot} \pmb{E} = -c^{-1} \partial \mathfrak{H} / \partial t \equiv 0\), 即电场为势场: \(\pmb{E} = -\nabla \varphi\). 电势的方程可由在略去位移电流情况下一致满足的等式 \(\operatorname{div} \pmb{j} = 0\) (也就是借助于方程 \(\operatorname{rot} \pmb{H} = 4\pi \pmb{j} / c\) ) 得到. 代入电流密度
 \begin{equation*}\archiveformula{\boldsymbol{j} = \sigma \left(- \nabla \varphi + \frac{1}{c} \boldsymbol{v} \times \mathfrak{H}\right),}\end{equation*}
-
 并注意到对于未扰动磁场 \(\operatorname{rot} \mathfrak{H} = 0\) ，在 \(\sigma = \mathrm{const}\) 的情况下我们得到方程
 \begin{equation*}\archiveformula{\Delta \varphi = \frac{1}{c} \mathfrak{H} \cdot \operatorname{rot} v.}\tag{66.11}\label{eq:66.11}\end{equation*}
-
 第二个方程是纳维-斯托克斯方程
 \begin{equation*}\archiveformula{\frac{\partial \boldsymbol{v}}{\partial t} + (\boldsymbol{v} \cdot \nabla) \boldsymbol{v} = - \frac{1}{\rho} \nabla P + \nu \Delta \boldsymbol{v} + \boldsymbol{f}}\tag{66.12}\label{eq:66.12}\end{equation*}
-
 (我们将它写成针对不可压缩流体的形式), 其中外力的体密度为
 \begin{equation*}\archiveformula{\boldsymbol{f} = \frac{1}{c} \boldsymbol{j} \times \boldsymbol{\mathfrak{H}} = \frac{\sigma}{c} \left[ \boldsymbol{\mathfrak{H}} \times \nabla \varphi + \frac{1}{c} \boldsymbol{\mathfrak{H}} \times (\boldsymbol{\mathfrak{H}} \times \boldsymbol{v}) \right].}\tag{66.13}\label{eq:66.13}\end{equation*}
-
 方程 \eqref{eq:66.11}—\eqref{eq:66.13} 便是所要寻求的方程组.

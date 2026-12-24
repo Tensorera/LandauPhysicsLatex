@@ -1,12 +1,12 @@
 \archiveproblems{Problem}
 
 % Source PDF p. 110
-Average the tensor \(n_{i}n_{k}-\frac{1}{2}\delta_{ik}\) (where n is a unit vector along the radius vector of a particle) over a state where the magnitude but not the direction of the vector 1 is given (i.e. \(l_{z}\) is indeterminate).
+Project the traceless tensor \(n_i n_k-\tfrac13\delta_{ik}\), with \(\mathbf n=\mathbf r/r\), onto the subspace of fixed orbital angular momentum \(l\).
 
-\noindent \textbf{SOLUTION.} The required mean value is an operator which can be expressed in terms of the operator 1 alone. We seek it in the form
-\begin{equation*}\archiveformula{\overline{{n_{i} n_{k}}} - \frac{1}{2} \delta_{i k} = a [ l_{i} l_{k} + l_{k} l_{i} - \frac{3}{2} \delta_{i k} l (l + 1) ];}\end{equation*}
-this is the most general symmetrical tens. of rank two with zero trace that can be formed from the components of \(l_{i}\). To determine the constant \(a\) we multiply this equation on the left by \(l_{i}\) and on the right by \(l_{k}\) (summing over \(i\) and \(k\) ). Since the vector \(n\) is perpendicular to the vector \(h1 = 2 \times \hat{\mathbf{p}}\), we have \(n u_{i} = 0\). The product \(l_{i}^{1}u_{i}l_{k} = (l^{2})^{2}\) is replaced by its eigenvalue \(l^{2}(l + 1)^{2}\), and the product \(l_{i}^{1}u_{i}l_{k}l_{k}\) is transformed by means of the commutation relations \eqref{eq:26.7} as follows:
-\begin{equation*}\archiveformula{\begin{array}{r l} {l_{i} l_{k} l_{l} l_{k}} & {= l_{i} l_{i} l_{k} l_{k} - i e_{i k l} l_{i} l_{l} l_{k}} \\ & {= (\mathbf{\hat{l}}^{2})^{2} - \frac{1}{2} i e_{i k l} l_{i} (l_{i} l_{k} - l_{k} l_{l})} \\ & {= (\mathbf{\hat{l}}^{2})^{2} + \frac{1}{2} e_{i k l} e_{i k m} l_{i} l_{m}} \\ & {= (\mathbf{\hat{l}}^{2})^{2} - \mathbf{\hat{l}}^{2}} \\ & {= l^{2} (l + 1)^{2} - l (l + 1)} \end{array}}\end{equation*}
-
-(using the fact that \(e_{ikl}e_{mkl} = 2\delta_{im}\) ). After a simple reduction we obtain the result
-\begin{equation*}\archiveformula{a = - 1 / (2 l - 1) (2 l + 3).}\end{equation*}
+\noindent \textbf{SOLUTION.} Let \(\Pi_l\) project onto that angular multiplet. A symmetric traceless rank-two operator within a fixed \(l\) multiplet has the form
+\begin{equation*}\archiveformula{\Pi_l(n_i n_k-\tfrac13\delta_{ik})\Pi_l=a\left[\hat l_i\hat l_k+\hat l_k\hat l_i-\tfrac23\delta_{ik}l(l+1)\right].}\end{equation*}
+Contract with \(\hat l_i\) on the left and \(\hat l_k\) on the right. The term containing \(n_i n_k\) vanishes because \(\mathbf n\cdot\hat{\mathbf l}=\hat{\mathbf l}\cdot\mathbf n=0\). Write \(Q=l(l+1)\). The contraction on the left is \(-Q/3\). On the right, \(\sum_{ik}\hat l_i^2\hat l_k^2=Q^2\), and \eqref{eq:26.7} gives
+\begin{equation*}\archiveformula{\begin{aligned}\sum_{ik}\hat l_i\hat l_k\hat l_i\hat l_k&=Q^2-i\epsilon_{ikl}\hat l_i\hat l_l\hat l_k\\&=Q^2-\tfrac12\epsilon_{ikl}\epsilon_{mkl}\hat l_i\hat l_m=Q^2-Q.\end{aligned}}\end{equation*}
+Thus \(-Q/3=a(4Q^2/3-Q)\), so for \(l>0\)
+\begin{equation*}\archiveformula{a=-\frac{1}{(2l-1)(2l+3)}.}\end{equation*}
+For \(l=0\) the projected tensor vanishes by rotational invariance.

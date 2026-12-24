@@ -1,108 +1,89 @@
 \archiveproblems{Problems}
 
 % Source PDF p. 92
-\noindent \textbf{PROBLEM 1.} Determine the reflection coefficient of a particle from a rectangular potential wall (Fig. 6); the energy of the particle \(E > U_0\).
+\noindent \textbf{PROBLEM 1.} Determine the reflection coefficient of a particle from a rectangular potential wall (\hyperref[fig:6]{Fig. 6}); the energy of the particle \(E > U_0\).
 
-\archiveimage{0.333}{p0092-1547.jpg}
+\phantomsection\label{fig:6}\archiveimage{0.333}{p0092-1547.jpg}
 
 \noindent \textbf{SOLUTION.} Throughout the region x > 0, the wave function has the form \eqref{eq:25.1}, while in the region x < 0 its form is \eqref{eq:25.2}. The constants A and B are determined from the condition that \(\psi\) and \(d\psi/dx\) are continuous at x = 0:
-whence
+% The following display gives the matching system and its solution.
 \begin{equation*}\archiveformula{\begin{array}{c} 1 + B = A, k_{1} (1 - B) = k_{2} A, \\ A = 2 k_{1} / (k_{1} + k_{2}), B = (k_{1} - k_{2}) / (k_{1} + k_{2}). \end{array}}\end{equation*}
-
-The reflection coefficient\footnote{In the limiting case of classical mechanics, the reflection coefficient must become zero. The expression obtained here, however, does not contain the quantum constant at all. This apparent contradiction is explained as follows. The classical limiting case is that in which} is \eqref{eq:25.4}
+The reflection coefficient is then\footnote{The smooth-wall classical limit requires the de Broglie wavelength to be small compared with the distance over which the potential changes. For a discontinuous step that distance is zero, and the reflection coefficient can remain nonzero as \(\hbar\to0\).}
 \begin{equation*}\archiveformula{R = \left(\frac{k_{1} - k_{2}}{k_{1} + k_{2}}\right)^{2} = \left(\frac{p_{1} - p_{2}}{p_{1} + p_{2}}\right)^{2}.}\end{equation*}
-
 For \(E = U_{0}(k_{2} = 0)\), \(R\) becomes unity, while for \(E \to \infty\) it tends to zero as \((U_{0}/4E)^{2}\).
 
 % Source PDF p. 93
-\noindent \textbf{PROBLEM 2.} Determine the transmission coefficient for a rectangular potential barrier (Fig. 7).
+\noindent \textbf{PROBLEM 2.} Determine the transmission coefficient for a rectangular potential barrier (\hyperref[fig:7]{Fig. 7}).
 
-\archiveimage{0.386}{p0093-1559.jpg}
+\phantomsection\label{fig:7}\archiveimage{0.386}{p0093-1559.jpg}
 
 \noindent \textbf{SOLUTION.} Let E be greater than \(U_{0}\), and suppose that the incident particle is moving from left to right. Then we have for the wave function in the different regions expressions of the form
-\begin{equation*}\archiveformula{\begin{array}{r l} & {\mathrm{for} x <   0, \qquad \psi = e^{i k_{x}} + A e^{- i k_{x}},} \\ & {\mathrm{for} 0 <   x <   a, \psi = B e^{i k_{x}} + B^{\prime} e^{- i k_{x}} x,} \\ & {\mathrm{for} x > a, \qquad \psi = C e^{i k_{x}}.} \end{array}}\end{equation*}
+\begin{equation*}\archiveformula{\begin{aligned}x<0:&\quad\psi=e^{ik_1x}+Ae^{-ik_1x},\\0<x<a:&\quad\psi=Be^{ik_2x}+B^\prime e^{-ik_2x},\\x>a:&\quad\psi=Ce^{ik_1x}.\end{aligned}}\end{equation*}
+(on the side \(x > a\) there can be only the transmitted wave, propagated in the positive direction of \(x\) ). The constants \(A, B, B'\) and \(C\) are determined from the conditions of continuity of \(\psi\) and \(d\psi / dx\) at the points \(x = 0\) and \(a\). The transmission coefficient is determined as \(D=|C|^2\). On calculating this, we obtain
+\begin{equation*}\archiveformula{D = \frac{4 k_{1}^{2} k_{2}^{2}}{(k_{1}^{2} - k_{2}^{2})^{2} \sin^2(ak_2) + 4 k_{1}^{2} k_{2}^{2}}.}\end{equation*}
 
-(on the side \(x > a\) there can be only the transmitted wave, propagated in the positive direction of \(x\) ). The constants \(A, B, B'\) and \(C\) are determined from the conditions of continuity of \(\psi\) and \(d\psi / dx\) at the points \(x = 0\) and \(a\). The transmission coefficient is determined as \(D = k_1 |C|^2 / k_2 = |C|^2\). On calculating this, we obtain
-\begin{equation*}\archiveformula{D = \frac{4 k_{1}^{2} k_{2}^{2}}{(k_{1}^{2} - k_{2}^{2})^{2} \sin^{2} u k_{2} + 4 k_{1}^{2} k_{2}^{2}}.}\end{equation*}
-
-For \(E < U_0\), \(k_1\) is a purely imaginary quantity; the corresponding expression for \(D\) is obtained by replacing \(k_1\) by \(i\kappa_1\), where \(\hbar \kappa_1 = \sqrt{[2m(U_0 - E)]}\):
+For \(0<E<U_0\), analytically continue the interior wave number \(k_2\) to \(i\kappa_2\), with \(\hbar\kappa_2=\sqrt{2m(U_0-E)}\). This gives
 \begin{equation*}\archiveformula{D = \frac{4 k_{1}^{2} \kappa_{2}^{2}}{(k_{1}^{2} + \kappa_{2}^{2})^{2} \sinh^{2} a \kappa_{2} + 4 k_{1}^{2} \kappa_{2}^{2}}.}\end{equation*}
 
-\noindent \textbf{PROBLEM 3.} Determine the reflection coefficient for a potential wall defined by the formula \(U(x) = U_0 / (1 + e^{-\alpha x})\) (Fig. 5); the energy of the particle is \(E > U_0\).
+\noindent \textbf{PROBLEM 3.} Determine the reflection coefficient for a potential wall defined by the formula \(U(x) = U_0 / (1 + e^{-\alpha x})\) (\hyperref[fig:5]{Fig. 5}); the energy of the particle is \(E > U_0\).
 
 \noindent \textbf{SOLUTION.} Schrödinger's equation is
-\begin{equation*}\archiveformula{\frac{\mathrm{d}^{2} \psi}{\mathrm{d} x^{2}} + \frac{2 m}{\hbar^{2}} \bigg(E - \frac{U_{0}}{1 + \varepsilon^{- a c}} \bigg) \psi = 0.}\end{equation*}
-
+\begin{equation*}\archiveformula{\frac{\mathrm{d}^{2} \psi}{\mathrm{d} x^{2}} + \frac{2 m}{\hbar^{2}} \bigg(E - \frac{U_{0}}{1 + e^{-\alpha x}} \bigg) \psi = 0.}\end{equation*}
 We have to find a solution which, as \(x \rightarrow +\infty\), has the form
-\begin{equation*}\archiveformula{\psi = \text{ constant } \times e^{i k_{s} x}}\end{equation*}
-
+\begin{equation*}\archiveformula{\psi = \text{ constant } \times e^{ik_2x}}\end{equation*}
 We introduce a new variable
-\begin{equation*}\archiveformula{\xi = - e^{- x \bar{x}}}\end{equation*}
-
+\begin{equation*}\archiveformula{\xi=-e^{-\alpha x}}\end{equation*}
 (which takes values from \(-\infty\) to 0), and seek a solution of the form
-\begin{equation*}\archiveformula{\psi = \xi^{- i k, / a} w (\xi),}\end{equation*}
-\archivenote{the de Broglie wavelength of the particle \(\lambda\sim\hbar/p\) is small in comparison with the characteristic dimensions of the problem, i.e. the distances over which the field \(U(x)\) changes noticeably. In the schematic example considered, however, this distance is zero (at the point \(x=0\) ), so that the passage to the limit cannot be effected.}
-
+\begin{equation*}\archiveformula{\psi = (-\xi)^{-ik_2/\alpha} w (\xi),}\end{equation*}
+% The step-limit qualification is attached to Problem 1.
 % Source PDF p. 94
 where \(w(\xi)\) tends to a constant as \(\xi \to 0\) (i.e. as \(x \to \infty\) ). For \(w(\xi)\) we find an equation of hypergeometric type:
-\begin{equation*}\archiveformula{\xi (1 - \xi) w^{\prime \prime} + (1 - 2 i k_{2}^{\prime} x) (1 - \xi) w^{\prime} + (k_{2}^{2} - k_{1}^{2}) w x^{2} = 0,}\end{equation*}
+\begin{equation*}\archiveformula{\xi (1 - \xi) w^{\prime \prime} + (1-2ik_2/\alpha) (1 - \xi) w^{\prime} + (k_2^2-k_1^2)w/\alpha^2 = 0,}\end{equation*}
 which has as its solution the hypergeometric function
 \begin{equation*}\archiveformula{w = F (i [ k_{1} - k_{2} ] / \alpha , - i [ k_{1} + k_{2} ] / \alpha , - 2 i k_{2} / \alpha + 1, \xi)}\end{equation*}
-
 (we omit a constant factor). As \(\xi \to 0\), this function tends to 1, i.e. it satisfies the condition imposed.
 
-The asymptotic form of the function \(\psi\) as \(\xi \to -\infty\) (i.e. \(x \to -\infty\) ) is \(\uparrow\)
-\begin{equation*}\archiveformula{\psi \approx \xi^{- i k_{s} / a} [ C_{1} (- \xi)^{i (k_{s} - k_{v}) / a} + C_{2} (- \xi)^{i (k_{s} + k_{v}) / a} ] = (- 1)^{- i k_{s} / c} [ C_{1} e^{i k_{s} x} + C_{2} e^{- i k_{s} x} ],}\end{equation*}
+The asymptotic form of the function \(\psi\) as \(\xi \to -\infty\) (i.e. \(x \to -\infty\) ) is\footnote{In \eqref{eq:e.6}, keep the leading term of each solution expanded in \(1/\xi\).}
+\begin{equation*}\archiveformula{\begin{aligned}\psi&\simeq(-\xi)^{-ik_2/\alpha}\left[C_1(-\xi)^{i(k_2-k_1)/\alpha}+C_2(-\xi)^{i(k_2+k_1)/\alpha}\right]\\&=C_1e^{ik_1x}+C_2e^{-ik_1x}.\end{aligned}}\end{equation*}
 where
 \begin{equation*}\archiveformula{\begin{array}{l} C_{1} = \frac{\Gamma (- 2 i k_{1} / \alpha) \Gamma (- 2 i k_{2} / \alpha + 1)}{\Gamma (- i (k_{1} + k_{2}) / \alpha) \Gamma (- i (k_{1} + k_{2}) / \alpha + 1)}, \\ C_{2} = \frac{\Gamma (2 i k_{1} / \alpha) \Gamma (- 2 i k_{2} / \alpha + 1)}{\Gamma (i (k_{1} - k_{2}) / \alpha) \Gamma (i (k_{1} - k_{2}) / \alpha + 1)}. \end{array}}\end{equation*}
-
 The required reflection coefficient is \(R = |C_{2}/C_{1}|^{2}\); on calculating it by means of the well known formula
 \begin{equation*}\archiveformula{\Gamma (x) \Gamma (1 - x) = \pi / \sin \pi x,}\end{equation*}
 we have
 \begin{equation*}\archiveformula{R = \left(\frac{\sinh [ \pi (k_{1} - k_{2}) / \alpha ]}{\sinh [ \pi (k_{1} + k_{2}) / \alpha ]}\right)^{2}.}\end{equation*}
-
-For \(E = U_0 (k_t = 0)\), \(R\) becomes unity, while for \(E \to \infty\) it tends to zero as
-\begin{equation*}\archiveformula{\left(\frac{\pi U_{0}}{\alpha \hbar}\right)^{2} \frac{2 m}{E} e^{- 4 \pi \sqrt{(2 m E) / a \hbar}}.}\end{equation*}
-
+For \(E = U_0 (k_2=0)\), \(R\) becomes unity, while for \(E \to \infty\) it tends to zero as
+\begin{equation*}\archiveformula{\left(\frac{\pi U_{0}}{\alpha \hbar}\right)^{2} \frac{2 m}{E} e^{- 4 \pi \sqrt{2mE}/(\alpha\hbar)}.}\end{equation*}
 In the limiting case of classical mechanics, R becomes zero, as it should.
 
 \noindent \textbf{PROBLEM 4.} Determine the transmission coefficient for a potential barrier defined by the formula
-\begin{equation*}\archiveformula{U (x) = U_{0} / \cosh^{2} \alpha x}\end{equation*}
+\begin{equation*}\archiveformula{U (x) = U_0/\cosh^2(\alpha x)}\end{equation*}
+(\hyperref[fig:8]{Fig. 8}); the energy of the particle is \(E < U_{0}\).
 
-(Fig. 8); the energy of the particle is \(E < U_{0}\).
-
-\archiveimage{0.470}{p0094-1601.jpg}
-
-\archivenote{† See formula (e.6), in each of whose two terms we must take only the first term of the expansion, i.e. replace the hypergeometric functions of 1/z by unity.}
+\phantomsection\label{fig:8}\archiveimage{0.470}{p0094-1601.jpg}
+% The continuation note is attached to Problem 3.
 
 % Source PDF p. 95
 \noindent \textbf{SOLUTION.} The Schrödinger's equation is the same as that obtained in the solution of Problem 5, \hyperref[sec:23]{\S~23}; it is necessary merely to alter the sign of \(U_{0}\) and to regard the energy \(E\) now as positive. A similar calculation gives the solution
 \begin{equation*}\archiveformula{\psi = (1 - \xi^{2})^{- i k / 2 \alpha} F [ - i k / \alpha - s, - i k / \alpha + s + 1, - i k / \alpha + 1, \frac{1}{2} (1 - \xi) ],}\end{equation*}
 where
-\begin{equation*}\archiveformula{\begin{array}{l} \xi = \tanh \alpha x, \quad k = \sqrt{(2 m E) / \hbar}, \\ s = \frac{1}{2} \left(- 1 + \sqrt{\left[ 1 - \frac{8 m U_{0}}{x^{2} \hbar^{2}} \right]}\right). \end{array}}\end{equation*}
-
-This solution satisfies the condition that, as \(x \to \infty\) (i.e. as \(\xi \to 1\), \((1 - \xi) \approx 2e^{-2ax}\) ), the wave function should include only the transmitted wave ( \(\sim e^{ikx}\) ). The asymptotic form of the wave function as \(x \to -\infty\) ( \(\xi \to -1\) ) is found by transforming the hypergeometric function with the aid of formula (e.7):
-\begin{equation*}\archiveformula{\psi \sim e^{- i k z} \frac{\Gamma (i k ; \alpha) \Gamma (1 - i k ; \alpha)}{\Gamma (- s) \Gamma (1 + s)} + e^{i k z} \frac{\Gamma (- i k / \alpha) \Gamma (1 - i k / \alpha)}{\Gamma (- i k / \alpha - s) \Gamma (- i k / \alpha + s + 1)}}\tag{2}\end{equation*}
-
+\begin{equation*}\archiveformula{\begin{array}{l} \xi = \tanh \alpha x, \quad k = \sqrt{2mE}/\hbar, \\ s = \frac{1}{2} \left(- 1 + \sqrt{\left[ 1 - \frac{8 m U_{0}}{\alpha^2\hbar^2} \right]}\right). \end{array}}\end{equation*}
+This solution satisfies the condition that, as \(x \to \infty\) (i.e. as \(\xi \to 1\), \((1 - \xi) \approx 2e^{-2\alpha x}\) ), the wave function should include only the transmitted wave ( \(\sim e^{ikx}\) ). The asymptotic form of the wave function as \(x \to -\infty\) ( \(\xi \to -1\) ) is found by transforming the hypergeometric function with the aid of \eqref{eq:e.7}
+\begin{equation*}\archiveformula{\psi \sim e^{-ikx} \frac{\Gamma (ik/\alpha) \Gamma (1 - ik/\alpha)}{\Gamma (- s) \Gamma (1 + s)} + e^{ikx} \frac{\Gamma (- i k / \alpha) \Gamma (1 - i k / \alpha)}{\Gamma (- i k / \alpha - s) \Gamma (- i k / \alpha + s + 1)}}\tag{2}\end{equation*}
 Taking the squared modulus of the ratio of coefficients in this function, we obtain the following expression for the transmission coefficient D = 1 - R:
-\begin{equation*}\archiveformula{D = \frac{\sinh^{2} (\pi k_{i} \alpha)}{\sinh^{2} (\pi k_{i} \alpha) + \cos^{2} [ \frac{1}{2} \pi \sqrt{(1 - 8 m U_{0} / h^{2} x^{2})} ]}}\end{equation*}
+\begin{equation*}\archiveformula{D = \frac{\sinh^2(\pi k/\alpha)}{\sinh^2(\pi k/\alpha) + \cos^{2} [ \frac{1}{2} \pi \sqrt{(1 - 8 m U_{0} /(\hbar^2\alpha^2))} ]}}\end{equation*}
+(if \(8mU_0/(\hbar^2\alpha^2)\le1\) ), or
+\begin{equation*}\archiveformula{D = \frac{\sinh^{2} (\pi k / \alpha)}{\sinh^{2} (\pi k / \alpha) + \cosh^{2} [ \frac{1}{2} \pi \sqrt{(8 m U_{0} /(\hbar^2\alpha^2) - 1)} ]}}\end{equation*}
+(if \(8mU_0 /(\hbar^2\alpha^2) > 1\) ). The first of these formulae also applies to \(U_0 < 0\), i.e. when the particle is passing over a potential well instead of a potential barrier. It is interesting to note that in that case \(D = 1\) if \(1 + 8m|U_0| /(\hbar^2\alpha^2) = (2n + 1)^2\); thus, for certain values of the depth \(|U_0|\) of the well, particles passing over it are not reflected. This is evident from equation (2), where the term in \(e^{-ikx}\) vanishes for positive integral \(s\).
 
-(if \(8mU_0 / \hbar^2\alpha^2 < 1\) ), or
-\begin{equation*}\archiveformula{D = \frac{\sinh^{2} (\pi k / \alpha)}{\sinh^{2} (\pi k / \alpha) + \cosh^{2} [ \frac{1}{2} \pi \sqrt{(8 m U_{0} / h^{2} \alpha^{2} - 1)} ]}}\end{equation*}
-
-(if \(8mU_0 / h^2\alpha^2 > 1\) ). The first of these formulae holds for the case \(U_0 < 0\), i.e. when the particle is passing over a potential well instead of a potential barrier. It is interesting to note that in that case \(D = 1\) if \(1 + 8m|U_0| / h^2\alpha^2 = (2n + 1)^2\); thus, for certain values of the depth \(|U_0|\) of the well, particles passing over it are not reflected. This is evident from equation (2), where the term in \(e^{-ikx}\) vanishes for positive integral \(s\).
-
-\noindent \textbf{PROBLEM 5.} Determine how the transmission coefficient tends to zero as \(E \to 0\), assuming that the potential energy \(U^* v\) decreases rapidly at distances \(|x| \gg a\), where \(a\) is the dimension of the interaction region.
+\noindent \textbf{PROBLEM 5.} Find the small-energy transmission coefficient for a real potential tending rapidly to zero outside an interaction region of size \(a\).
 
 \noindent \textbf{SOLUTION.} For distances \(k|x| \ll 1\), \(E\) can be neglected in Schrodinger's equation. If also \(|x| \gg a\), the potential energy can also be neglected. and the equation becomes \(-(\hbar^2 / 2m)\mathrm{d}^2\psi /\mathrm{d}x^2 = 0\); the solution of this may be written as
-\begin{equation*}\archiveformula{\psi = a_{1} + b_{1} x \quad \mathrm{for} x <   0, \qquad \psi = a_{2} + b_{2} x \quad \mathrm{for} x > 0.}\end{equation*}
+\begin{equation*}\archiveformula{\psi=a_1+b_1x\quad(x<0),\qquad\psi=a_2+b_2x\quad(x>0),}\tag{1}\label{eq:25.prob5.1}\end{equation*}
 
 The relation between \(a_1, b_1\) and \(a_2, b_2\) can be found by solving the equation at distances \(|x| \sim a\). It is linear:
-\begin{equation*}\archiveformula{a_{1} = \rho a_{2} + \mu b_{2}, \quad b_{1} = v a_{2} + \tau b_{2}.}\tag{2}\end{equation*}
+\begin{equation*}\archiveformula{a_{1} = \rho a_{2} + \mu b_{2}, \quad b_{1} = \nu a_2+\tau b_2.}\tag{2}\end{equation*}
+The coefficients \(\rho,\mu,\nu,\tau\) are real at zero energy.\footnote{Conservation of the Wronskian gives \(\rho\tau-\mu\nu=1\).} Matching \eqref{eq:25.prob5.1} to the incident, reflected and transmitted waves expanded to first order in the common wave number \(k=\sqrt{2mE}/\hbar\) gives
+\begin{equation*}\archiveformula{a_1=1+B,\quad b_1=ik(1-B),\qquad a_2=A,\quad b_2=ikA.}\end{equation*}
 
-The coefficients \(\rho, \mu, \nu\) and \(\tau\) are real and independent of the energy, which does not appear in the equation.* The solution 1 must be the same as the first two terms in the expansion of \eqref{eq:25.1} and 25.2' in powers of \(\tau\), so that
-\begin{equation*}\archiveformula{a_{1} = 1 + B, \quad b_{1} = i k_{1} 1 - B \quad a_{2} = A, \quad b_{2} = i k A.}\end{equation*}
-
-Substituting these in.2) and solving for.4, we get, for small \(k\), \(A \approx 2ik / v\), whence \(D \approx 4k^2 / v^2 \sim E\). The transmission coefficient thus tends to zero in proportion to the particle energy. This is of course true for the examples in Problems 2 and 4.
-
-\archivenote{† Since the flux is constant, \(\rho\tau - \mu\nu = 1\).}
+Substitution in (2) gives the leading expression \(A\simeq2ik/[\nu+ik(\rho+\tau)-k^2\mu]\). For \(\nu\ne0\), the transmission probability is \(D\simeq4k^2/\nu^2\) and vanishes linearly with \(E\). When \(\nu=0\), a bounded zero-energy solution exists. Then \(\rho\tau=1\) and, for short-range matching with corrections of higher order in \(k\), \(D\to4/(\rho+\tau)^2\). This exception includes the reflectionless well in Problem 4.
+% The matching determinant is explained in the attached footnote.

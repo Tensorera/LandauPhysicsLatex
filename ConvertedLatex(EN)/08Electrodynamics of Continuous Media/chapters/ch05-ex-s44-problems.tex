@@ -6,23 +6,18 @@ Determine the energy of the magnetic field near the surface of a ferromagnet at 
 \noindent \textbf{SOLUTION.} The problem of determining the magnetic field near such a surface is equivalent to the electrostatic problem of the field due to a plane divided into strips charged alternately positively and negatively with surface charge density \(\sigma = \pm M\).
 
 Let the surface of the body be the plane \(z = 0\), and let the \(x\) -axis be perpendicular to the plane of the domains. The "surface charge density" \(\sigma(x)\) is a periodic function with period \(2a\) ( \(a\) being the width of the domains), and its value in a typical period is \(\sigma = -M\) for \(-a < x < 0\), \(\sigma = +M\) for \(0 < x < a\). Its expansion in Fourier series is
-
-\archivenote{† The idea of domain branching and the result that in the limit \(a \propto l^{2/3}\) were first put forward by L. D. Landau for the intermediate state of superconductors (\hyperref[sec:57]{\S~57}).}
-
-\archivenote{\(\ddagger\) This statement is justified in a similar way to the derivation of the ordinary condition of phase equilibrium, the equality of the chemical potentials of the two phases, in which the independent variables are the temperature and the pressure, these being equal in the two phases; see SP 1, §81.}
-
+% Note attached at its original reference.
+% Note attached at its original reference.
 % Source PDF p. 171
 \begin{equation*}\archiveformula{\sigma (x) = \sum_{n = 0}^{\infty} c_{n} \sin \frac{(2 n + 1) \pi x}{a}, \quad c_{n} = 4 M / (2 n + 1) \pi .}\end{equation*}
-
 The field potential satisfies Laplace's equation
 \begin{equation*}\archiveformula{\frac{\partial^{2} \phi}{\partial x^{2}} + \frac{\partial^{2} \phi}{\partial z^{2}} = 0;}\end{equation*}
 we seek \(\phi\) as a series
-\begin{equation*}\archiveformula{\phi (x, z) = \sum_{n = 0}^{\infty} b_{n} \sin \frac{(2 n + 1) \pi x}{a} e^{- \bar{+} (2 n + 1) \pi x / a},}\end{equation*}
+\begin{equation*}\archiveformula{\phi (x, z) = \sum_{n = 0}^{\infty} b_{n} \sin \frac{(2 n + 1) \pi x}{a} e^{\mp (2 n + 1) \pi z / a},}\end{equation*}
 where the two signs in the exponent relate to the half-spaces \(z > 0\) and \(z < 0\). The coefficients \(b_{n}\) are given by the boundary condition
 \begin{equation*}\archiveformula{- [ \partial \phi / \partial z ]_{z = 0 +} + [ \partial \phi / \partial z ]_{z = 0 -} = 4 \pi \sigma .}\end{equation*}
 whence \(b_{n} = 2ac_{n} / (2n + 1)\).
 
 The required field energy can be calculated as the integral \(\frac{1}{2}\int \sigma \phi \mathrm{d}f\) over the "charged surface". The energy per unit area is
 \begin{equation*}\archiveformula{\begin{array}{r l} \frac{1}{2} \frac{1}{2 a} \int_{- a}^{a} [ \sigma \phi ]_{z = 0} \mathrm{d} x & = \frac{1}{4} \sum_{n = 0}^{\infty} c_{n} b_{n} \\ & = \frac{8 a M^{2}}{\pi^{2}} \sum_{n = 0}^{\infty} \frac{1}{(2 n + 1)^{3}} = \frac{7 a M^{2}}{\pi^{2}} \zeta (3). \end{array}}\end{equation*}
-
 With the zeta function \(\zeta(3) = 1.202\), the result is equal to \(0.852aM^2\). The width of the domains in the plate is found by minimizing the sum \(1.7aM^2 + M^2\Delta l / a\), the first term being the energy of emergence of domains on both sides of the plate, and the second term the surface energy. Hence \(a = 0.8\sqrt{(\Delta l)}\) (C. Kittel, 1946).

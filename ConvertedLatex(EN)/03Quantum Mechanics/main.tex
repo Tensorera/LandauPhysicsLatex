@@ -30,7 +30,10 @@
 \newcommand{\archiveformula}[1]{\adjustbox{max width=.86\linewidth,max totalheight=.75\textheight}{$\displaystyle #1$}}
 \newcommand{\archiveheading}[1]{\chapter*{#1}\phantomsection\addcontentsline{toc}{chapter}{#1}}
 \newcommand{\archiveproblems}[1]{\subsection*{#1}\phantomsection\addcontentsline{toc}{subsection}{#1}}
-\newcommand{\archivenote}[1]{\par\smallskip{\footnotesize\singlespacing\noindent #1\par}\smallskip}
+% Preserve detached notes at the foot of the page without interrupting a paragraph.
+\makeatletter
+\newcommand{\archivenote}[1]{\begingroup\let\@makefnmark\@empty\let\@thefnmark\@empty\H@@footnotetext{#1}\endgroup}
+\makeatother
 \newcommand{\archiveimage}[2]{\par\medskip{\centering\includegraphics[width=#1\linewidth,height=.68\textheight,keepaspectratio]{#2}\par}\smallskip}
 \newcommand{\archivecaption}[1]{\par{\small\centering #1\par}\medskip}
 \newcommand{\archiveindex}[1]{\par\hangindent=1em\noindent #1}
@@ -91,7 +94,7 @@
 \def\maxheight{\ifdim\Gin@nat@height>0.8\textheight 0.8\textheight\else\Gin@nat@height\fi}
 \makeatother
 \graphicspath{{images/}}
-\emergencystretch=3em
+\emergencystretch=6em
 \pagestyle{plain}
 \raggedbottom
 \makeatletter
@@ -108,10 +111,47 @@
 
 \title{Quantum Mechanics: Non-relativistic Theory}
 \author{L. D. Landau and E. M. Lifshitz}
-\date{Course of Theoretical Physics\\Volume 3}
+\date{Course of Theoretical Physics, Volume 3\\\small Institute of Physical Problems, U.S.S.R. Academy of Sciences\\Translated from the Russian by J. B. Sykes and J. S. Bell\\Third edition, revised and enlarged\\Pergamon Press}
 \begin{document}
 \pagenumbering{gobble}
 \maketitle
+\clearpage
+% Source PDF p. 4
+\thispagestyle{empty}
+\begin{center}
+\textbf{Publication information}
+\end{center}
+
+Copyright \copyright{} 1977 Pergamon Press Ltd.
+
+\textit{All Rights Reserved. No part of this publication may be reproduced,
+stored in a retrieval system or transmitted in any form or by any means:
+electronic, electrostatic, magnetic tape, mechanical, photocopying,
+recording or otherwise, without permission in writing from the publishers.}
+
+\noindent First published in English in 1958\\
+Reprinted 1959, 1962\\
+Second revised edition 1965\\
+Third revised edition 1977\\
+Reprinted 1981, 1985, 1987\\
+Reprinted 1989 (with corrections)\\
+Reprinted 1991 (with corrections)
+
+Translated from the fourth edition of \textit{Kvantovaya mekhanika:
+nerelyativistskaya teoriya}, Izdatel'stvo “Nauka”, Moscow, 1989.
+
+\noindent\textbf{Library of Congress Cataloging in Publication Data}\\
+Landau, Lev Davidovich, 1908--1968.\\
+Quantum mechanics.\\
+(Course of theoretical physics: v. 3)\\
+Translation of Kvantovaia mekhanika.\\
+Includes bibliographical references and index.\\
+1. Quantum theory. I. Lifshitz, Evgenii Mikhailovich, joint author. II. Title.\\
+QC174.12.L3513 1976\quad 530.1'2\quad 76--18223\\
+ISBN 0-08-020940-8 (Hardcover)\\
+ISBN 0-08-029140-6 (Flexicover)
+
+Printed in Great Britain by BPCC Wheatons Ltd, Exeter.
 \clearpage
 \frontmatter
 \tableofcontents

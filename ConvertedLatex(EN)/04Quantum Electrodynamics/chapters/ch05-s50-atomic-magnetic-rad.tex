@@ -4,7 +4,7 @@
 The magnetic moment of an atom is equal, in order of magnitude, to the Bohr magneton: \(\mu \sim e\hbar/mc\). This differs by a factor \(\alpha\) from the order of magnitude of the electric dipole moment, \(d \sim ea \sim \hbar^{2}/me\) (since \(v/c \sim \alpha\), we have \(\mu \sim dv/c\), as is to be expected). Hence it follows that the probability of magnetic dipole (M1) radiation from the atom is about \(\alpha^{2}\) times less than that of electric dipole radiation at the same frequency. The magnetic radiation is therefore important in practice only for transitions forbidden by the selection rules for the electric case.
 
 The ratio of the probability of electric quadrupole (E2) radiation to that of M1 radiation is, in order of magnitude,
-\begin{equation*}\archiveformula{\frac{E 2}{M 1} \sim \frac{(e a^{2})^{2} \omega^{2} / c^{2}}{\mu^{2}} \sim \frac{a^{4} m^{2} \omega^{2}}{\hbar^{2}} \sim \left(\frac{\Delta E}{E}\right)^{2};}\tag{50.1}\label{eq:50.1}\end{equation*}
+\begin{equation*}\archiveformula{\frac{w(E2)}{w(M1)} \sim \frac{(e a^{2})^{2} \omega^{2} / c^{2}}{\mu^{2}} \sim \frac{a^{4} m^{2} \omega^{2}}{\hbar^{2}} \sim \left(\frac{\Delta E}{E}\right)^{2};}\tag{50.1}\label{eq:50.1}\end{equation*}
 the quadrupole moment \(\sim ea^{2}\), \(E \sim \hbar^{2}/ma^{2}\) is the energy of the atom, and \(\Delta E\) the change in energy in the transition. We see that, for medium atomic frequencies (i.e. when \(\Delta E \sim E\) ), the probabilities of E2 and M1 radiation are of the same order of magnitude (assuming, of course, that both are allowed by the selection rules). If, however, \(\Delta E \ll E\) (as for transitions between fine structure components of the same term), then M1 radiation is more probable than E2.
 
 The magnetic dipole transitions are subject to the rigorous selection rules
@@ -13,24 +13,23 @@ The magnetic dipole transitions are subject to the rigorous selection rules
 
 % Source PDF p. 201
 For LS coupling, there are additional selection rules, which are even more restrictive than in the electric case. This is because of a particular property of the magnetic moment of the atom, which arises from the fact that all the particles (electrons) in the system are identical: the magnetic moment operator of the atom can be expressed in terms of the total orbital and spin angular momentum operators:
-\begin{equation*}\archiveformula{\hat{\boldsymbol{\mu}} = \mu_{0} (\hat{\mathbf{L}} + 2 \hat{\mathbf{S}}) = - \mu_{0} (\hat{\mathbf{J}} + \hat{\mathbf{S}}),}\tag{50.4}\label{eq:50.4}\end{equation*}
-where \(\mu_0 = |e|\hbar /2mc\) is the Bohr magneton (see QM, §113). Owing to the conservation of total angular momentum, the operator \(\hat{\mathbf{J}}\) has only matrix elements which are diagonal with respect to the energy, and in considering radiative transitions it is therefore sufficient to put \(\hat{\pmb{\mu}} = -\mu_0\hat{\mathbf{S}}.\dagger\)
+\begin{equation*}\archiveformula{\hat{\boldsymbol{\mu}} = -\mu_0 (\hat{\mathbf{L}} + 2 \hat{\mathbf{S}}) = - \mu_{0} (\hat{\mathbf{J}} + \hat{\mathbf{S}}),}\tag{50.4}\label{eq:50.4}\end{equation*}
+where \(\mu_0 = |e|\hbar /2mc\) is the Bohr magneton (see QM, §113). Owing to the conservation of total angular momentum, the operator \(\hat{\mathbf{J}}\) has only matrix elements which are diagonal with respect to the energy, and in considering radiative transitions it is therefore sufficient to put \(\hat{\boldsymbol\mu}=-\mu_0\hat{\mathbf S}\).\footnote{Hyperfine coupling and external fields can make the electronic angular momentum \(\hat{\mathbf J}\) nonconserved. Its contribution can then enter the transition, as in the problems.}
 
 The angular momenta L and S are separately conserved when the spin-orbit interaction is neglected. The spin operator is therefore diagonal in all the quantum numbers n, S, L which belong to the unsplit term. In order for a transition to occur at all, the number J must change. The selection rules are consequently
 \begin{equation*}\archiveformula{n^{\prime} = n, \quad S^{\prime} = S, \quad L^{\prime} = L, \quad J^{\prime} - J = \pm 1,}\tag{50.5}\label{eq:50.5}\end{equation*}
 i.e. transitions are possible only between fine structure components of a single term.
 
-The emission probability can be calculated exactly in this case. By an appropriate change of notation in formula \eqref{eq:49.10}, we obtain
+The emission rate follows from the spin-vector matrix element in this approximation. By an appropriate change of notation in formula \eqref{eq:49.10}, we obtain
 \begin{equation*}\archiveformula{w (n L S J \rightarrow n L S J^{\prime}) = \frac{4 \omega^{3} \mu_{0}^{2}}{3 \hbar c^{3}} (2 J^{\prime} + 1) \left\{\begin{array}{c c c}S&J^{\prime}&L\\J&S&1\end{array}\right\}^{2} | \langle S \| S \| S \rangle |^{2}.}\end{equation*}
-
 The reduced spin matrix element with respect to the spin eigenfunctions is
 \begin{equation*}\archiveformula{\langle S \| S \| S \rangle = \sqrt{[ S (S + 1) (2 S + 1) ]};}\tag{50.6}\label{eq:50.6}\end{equation*}
 see QM, (29.13). The 6j-symbol is
 \begin{equation*}\archiveformula{\left\{ \begin{array}{c c c} S & J - 1 & L \\ J & S & 1 \end{array} \right\}^{2} = \frac{(L + S + J + 1) (L + S - J + 1) (L - S + J) (S - L + J)}{S (2 S + 1) (2 S + 2) (2 J - 1) 2 J (2 J + 1)};}\tag{50.7}\label{eq:50.7}\end{equation*}
-see QM, §108, Table 10. The result is then
-\begin{equation*}\archiveformula{\begin{array}{r l}w (n L S J \rightarrow n L S, J - 1)&= \frac{2 J + 1}{2 J - 1} w (n L S, J - 1 \rightarrow n L S J)\\&= \frac{\omega^{3} \mu_{0}^{2}}{3 \hbar c^{3} (2 J + 1) J} (L + S + J + 1) (L + S - J + 1) \times\\&\times (J + S - L) (J + L - S).\end{array}}\tag{50.8}\label{eq:50.8}\end{equation*}
+see QM, \S108, Table 10. The two rate coefficients below are evaluated at the same positive transition frequency \(\omega\). Spontaneous emission is from the upper level.
+\begin{equation*}\archiveformula{\begin{array}{r l}w (n L S J \rightarrow n L S, J - 1)&= \frac{2J-1}{2J+1}w (n L S, J - 1 \rightarrow n L S J)\\&= \frac{\omega^{3} \mu_{0}^{2}}{3 \hbar c^{3} (2 J + 1) J} (L + S + J + 1) (L + S - J + 1) \times\\&\times (J + S - L) (J + L - S).\end{array}}\tag{50.8}\label{eq:50.8}\end{equation*}
 
-† An exception occurs in cases where the electronic angular momentum J of the atom is not conserved: when the hyperfine structure is taken into account, when an external field is present, and so on (see the Problems).
+% The scope of electronic angular-momentum conservation is noted above.
 
 % Source PDF p. 202
 Transitions between hyperfine structure components of one level (whose frequencies are in the radio wave range) cannot occur as electric dipole transitions, since all the components have the same parity. E2 and M1 transitions involve no change of parity. But, owing to the relatively very small intervals in the hyperfine structure, E2 radiation has a low probability compared with M1 (cf. \eqref{eq:50.1}), so that these transitions occur as magnetic dipole transitions.

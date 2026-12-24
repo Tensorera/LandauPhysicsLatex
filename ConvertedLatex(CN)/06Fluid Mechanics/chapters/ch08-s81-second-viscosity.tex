@@ -14,7 +14,6 @@
 
 如果物体不处于平衡态, 量 \(\xi\) 就会随时间而变化, 并趋于值 \(\xi_0\). 在近平衡态下, 差值 \(\xi - \xi_0\) 很小, 于是可以把 \(\xi\) 的变化率 \(\dot{\xi}\) 按此差值展开为级数. 在这个展开式中没有零阶项, 因为在平衡态下, 即当 \(\xi = \xi_0\) 时, \(\xi\) 应为零. 所以, 准确到一阶项, 有
 \begin{equation*}\archiveformula{\dot{\xi} = - \frac{1}{\tau} (\xi - \xi_{0}).}\tag{81.1}\label{eq:81.1}\end{equation*}
-
 \(\dot{\xi}\) 与 \(\xi - \xi_0\) 之间的比例系数必须为负值, 否则 \(\xi\) 将不趋于有限的极限值. 正值常量 \(\tau\) 具有时间的量纲, 因而可以视为该过程的弛豫时间; \(\tau\) 越大, 趋于平衡的过程进行得越慢.
 
 下面, 我们来研究流体的周期性绝热\footnote{熵的变化 (在近平衡态下) 是二阶小量. 因此, 准确到一阶小量时可以讨论绝热过程.} 压缩和膨胀过程, 并且密度 (和其他热力学量) 的变化部分对时间的依赖关系可以通过因子 \(e^{-i\omega t}\) 来表示. 这里讨论流体中的声波. 平衡位置也与密度以及其他物理量一起变化, 所以 \(\xi_0\) 可以写为 \(\xi_0 = \xi_{00} + \xi_0'\) 的形式, 其中 \(\xi_{00}\) 是 \(\xi_0\) 的不变部分, 它对应着密度的平均值, 而 \(\xi_0'\) 是正比于 \(e^{-i\omega t}\) 的周期性变化部分. 把 \(\xi\) 的真实值写为
@@ -25,16 +24,12 @@
 
 我们来计算该过程中压强对密度的导数. 现在, 压强应当视为密度和量 \(\xi\) 在所讨论状态下的值的函数. 它也是熵的函数, 但为简单起见, 我们省略掉这个参量, 因为已经假设熵为常量. 我们有
 \begin{equation*}\archiveformula{\frac{\partial p}{\partial \rho} = \left(\frac{\partial p}{\partial \rho}\right)_{\xi} + \left(\frac{\partial p}{\partial \xi}\right)_{\rho} \frac{\partial \xi}{\partial \rho}.}\end{equation*}
-
 按照 \eqref{eq:81.2}, 把
 \begin{equation*}\archiveformula{\frac{\partial \xi}{\partial \rho} = \frac{\partial \xi^{\prime}}{\partial \rho} = \frac{1}{1 - \mathrm{i} \omega \tau} \frac{\partial \xi_{0}^{\prime}}{\partial \rho} = \frac{1}{1 - \mathrm{i} \omega \tau} \frac{\partial \xi_{0}}{\partial \rho}}\end{equation*}
-
 代入此式, 得到
 \begin{equation*}\archiveformula{\frac{\partial p}{\partial \rho} = \frac{1}{1 - \mathrm{i} \omega \tau} \left[ \left(\frac{\partial p}{\partial \rho}\right)_{\xi} + \left(\frac{\partial p}{\partial \xi}\right)_{\rho} \frac{\partial \xi_{0}}{\partial \rho} - \mathrm{i} \omega \tau \left(\frac{\partial p}{\partial \rho}\right)_{\xi} \right].}\end{equation*}
-
 如果过程进行得足够慢, 以至于流体始终处于平衡态, 则表达式
 \begin{equation*}\archiveformula{\left(\frac{\partial p}{\partial \rho}\right)_{\xi} + \left(\frac{\partial p}{\partial \xi}\right)_{\rho} \frac{\partial \xi_{0}}{\partial \rho}}\end{equation*}
-
 正好是 \(p\) 对 \(\rho\) 的导数. 把该导数记为 \((\partial p / \partial \rho)_{\mathrm{eq}}\), 最后得到
 \begin{equation*}\archiveformula{\frac{\partial p}{\partial \rho} = \frac{1}{1 - \mathrm{i} \omega \tau} \left[ \left(\frac{\partial p}{\partial \rho}\right)_{\mathrm{eq}} - \mathrm{i} \omega \tau \left(\frac{\partial p}{\partial \rho}\right)_{\xi} \right].}\tag{81.3}\label{eq:81.3}\end{equation*}
 
@@ -48,22 +43,18 @@
 \begin{equation*}\archiveformula{\frac{\mathrm{d} \delta \rho}{\mathrm{d} t} + \rho \operatorname{div} \boldsymbol{v} = 0,}\end{equation*}
 其中 \(\mathrm{d} / \mathrm{d}t\) 表示对时间的全导数. 在周期运动中, 我们有 \(\mathrm{d}\delta \rho / \mathrm{d}t = -\mathrm{i}\omega \delta \rho\), 所以
 \begin{equation*}\archiveformula{\delta \rho = \frac{\rho}{\mathrm{i} \omega} \operatorname{div} \boldsymbol{v}.}\end{equation*}
-
 把此式代入 \(p - p_0\) 的表达式, 得到
 \begin{equation*}\archiveformula{p - p_{0} = \frac{\tau \rho}{1 - \mathrm{i} \omega \tau} (c_{0}^{2} - c_{\infty}^{2}) \operatorname{div} \boldsymbol{v},}\tag{81.4}\label{eq:81.4}\end{equation*}
 其中已经引入记号
 \begin{equation*}\archiveformula{c_{0}^{2} = \left(\frac{\partial p}{\partial \rho}\right)_{\mathrm{eq}}, \quad c_{\infty}^{2} = \left(\frac{\partial p}{\partial \rho}\right)_{\xi},}\tag{81.5}\label{eq:81.5}\end{equation*}
-
 其意义将在下面解释.
 
 为了找到这些表达式与流体黏度之间的关系, 我们写出应力张量 \(\sigma_{ik}\). 在这个张量中, 压强是以 \(-p\delta_{ik}\) 的形式出现的. 由此减去由状态方程确定的压强 \(p_0\), 我们发现, 在非平衡状态下, \(\sigma_{ik}\) 含有一个附加项
 \begin{equation*}\archiveformula{- (p - p_{0}) \delta_{i k} = \frac{\tau \rho}{1 - \mathrm{i} \omega \tau} (c_{\infty}^{2} - c_{0}^{2}) \delta_{i k} \operatorname{div} \boldsymbol{v}.}\end{equation*}
-
 另一方面, 在应力张量的一般表达式 \eqref{eq:15.2} 和 \eqref{eq:15.3} 中, \(\operatorname{div} \pmb{v}\) 以 \(\zeta \operatorname{div} \pmb{v}\) 的形式出现. 通过对比, 我们得出结论: 为建立平衡而出现慢过程, 在宏观上等价于存在值为
 \begin{equation*}\archiveformula{\zeta = \frac{\tau \rho}{1 - \mathrm{i} \omega \tau} (c_{\infty}^{2} - c_{0}^{2})}\tag{81.6}\label{eq:81.6}\end{equation*}
 的第二黏度. 这些过程不影响普通黏度 \(\eta\). 当过程慢到使 \(\omega \tau \ll 1\) 时, \(\zeta\) 等于
 \begin{equation*}\archiveformula{\zeta_{0} = \tau \rho (c_{\infty}^{2} - c_{0}^{2}).}\tag{81.7}\label{eq:81.7}\end{equation*}
-
 \(\zeta\) 随弛豫时间 \(\tau\) 的增大而增大, 这与上述结果一致. 当频率很大时, \(\xi\) 是频率的函数, 即此时出现色散.
 
 % Source PDF p. 370
@@ -76,18 +67,15 @@
 
 在低频极限下 \((\omega \tau \ll 1)\), 公式 \eqref{eq:81.8} 在一级近似下给出 \(k = \omega / c_0\), 即声音以速度 \(c_0\) 传播. 这是理所应当的: 条件 \(\omega \tau \ll 1\) 表明, 声波的周期 \(1 / \omega\) 远大于弛豫时间, 换言之, 在声波中, 化学平衡能够随着密度的变化而几乎立刻建立起来. 所以, 声速应当由导数平衡值 \((\partial p / \partial \rho)_{\mathrm{eq}}\) 确定. 在下一级近似下, 我们有
 \begin{equation*}\archiveformula{k = \frac{\omega}{c_{0}} + \mathrm{i} \frac{\omega^{2} \tau}{2 c_{0}^{3}} (c_{\infty}^{2} - c_{0}^{2}),}\tag{81.9}\label{eq:81.9}\end{equation*}
-
 这时出现衰减, 相应系数正比于频率的平方. 利用 \eqref{eq:81.7}, 我们可以把 \(k\) 的虚部写为 \(k_{2} = \omega^{2}\zeta_{0} / 2\rho c_{0}^{3}\) 的形式, 这与吸收系数 \(\gamma\) 的公式 \eqref{eq:79.6} 中与 \(\zeta\) 有关的部分一致, 而在得到此公式时并未考虑色散.
 
 在相反的高频极限下 \((\omega \tau \gg 1)\), 在一级近似下有 \(k = \omega / c_{\infty}\), 即声音以速度 \(c_{\infty}\) 传播. 这也是一个自然的结果, 因为当 \(\omega \tau \gg 1\) 时可以认为, 在一个周期的时间内根本来不及发生化学反应. 所以, 声音的传播速度应当由浓度不变时所取的导数 \((\partial p / \partial \rho)_{\xi}\) 来确定. 在下一级近似下, 我们有
 \begin{equation*}\archiveformula{k = \frac{\omega}{c_{\infty}} + \mathrm{i} \frac{c_{\infty}^{2} - c_{0}^{2}}{2 \tau c_{\infty}^{3}}.}\tag{81.10}\label{eq:81.10}\end{equation*}
-
 % Source PDF p. 371
 吸收系数与频率无关. 当 \(\omega\) 从 \(\omega \ll 1 / \tau\) 变化到 \(\omega \gg 1 / \tau\) 时, 吸收系数单调增大到由公式 \eqref{eq:81.10} 给出的常量值. 我们指出, 量 \(k_{2} / k_{1}\) 表征一个波长距离上的声吸收, 此量在上述两种极限下都是小量 \((k_{2} / k_{1} \ll 1)\); 它在某个中间频率下有最大值 (此时 \(\omega \tau = \sqrt{c_0 / c_\infty}\) ).
 
 例如, 仅由公式 \eqref{eq:81.7} 即可看出
 \begin{equation*}\archiveformula{c_{\infty} > c_{0}}\tag{81.11}\label{eq:81.11}\end{equation*}
-
 (因为必有 \(\zeta > 0\) ). 利用基于勒夏忒列原理\footnote{见第五卷 §22. ——译者}的一些简单推理也可得到同样的结果.
 
 假设在某种外部作用的影响下系统的体积减小 (密度则增大). 系统因此偏离平衡态, 但根据勒夏忒列原理, 在系统中应当出现使压强趋于减小的过程. 这表示, 量 \(\partial p / \partial \rho\) 将减小, 并且当系统重新回到平衡态时, \(\partial p / \partial \rho = c^2\) 的值将小于它在非平衡态下的值.
@@ -98,5 +86,4 @@
 \begin{equation*}\archiveformula{c^{2} = c_{\infty}^{2} + \sum_{n} \frac{a_{n}}{1 - \mathrm{i} \omega \tau_{n}},}\tag{81.13}\label{eq:81.13}\end{equation*}
 其中 \(c_{\infty}^{2} = (\partial p / \partial \rho)_{\xi}\), 而常量 \(a_{n}\) 等于
 \begin{equation*}\archiveformula{a_{n} = \frac{\partial p}{\partial \xi_{n}} \left(\frac{\partial \xi_{n}}{\partial \rho}\right)_{\mathrm{eq}}.}\tag{81.14}\label{eq:81.14}\end{equation*}
-
 如果只有一个量 \(\xi\), 此公式当然就变为公式 \eqref{eq:81.3}.

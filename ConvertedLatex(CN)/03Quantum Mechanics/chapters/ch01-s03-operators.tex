@@ -23,20 +23,16 @@
 
 另一方面，如果我们用 \(\Psi\) 去乘 \(\Psi^{*}\) （ \(\Psi\) 的共轭复函数）的展开式 \(\Psi^{*} = \sum_{n} a_{n}^{*} \Psi_{n}^{*}\) ，积分之，可得
 \begin{equation*}\archiveformula{\int \Psi \Psi^{*} \mathrm{d} q = \sum_{n} a_{n}^{*} \int \Psi_{n}^{*} \Psi \mathrm{d} q,}\end{equation*}
-
 将此式和\eqref{eq:3.4}式比较,我们有
 \begin{equation*}\archiveformula{\sum_{n} a_{n} a_{n}^{*} = \sum_{n} a_{n}^{*} \int \Psi_{n}^{*} \Psi \mathrm{d} q,}\end{equation*}
 由此可以导出下列公式：
 \begin{equation*}\archiveformula{a_{n} = \int \Psi \Psi_{n}^{*} \mathrm{d} q,}\tag{3.5}\label{eq:3.5}\end{equation*}
-
 这个公式确定了 \(\Psi\) 函数对 \(\Psi_{n}\) 本征函数组展开时的系数 \(a_{n}\).
 
 如果把\eqref{eq:3.2}式代入上式,可得
 \begin{equation*}\archiveformula{a_{n} = \sum_{m} a_{m} \int \Psi_{m} \Psi_{n}^{*} \mathrm{d} q,}\end{equation*}
-
 由上式显然可知,本征函数组必须满足以下条件:
 \begin{equation*}\archiveformula{\int \Psi_{m} \Psi_{n}^{*} \mathrm{d} q = \delta_{n m},}\tag{3.6}\label{eq:3.6}\end{equation*}
-
 \(n = m\) 时其中的 \(\delta_{nm} = 1, n \neq m\) 时 \(\delta_{nm} = 0. m \neq n\) 时乘积 \(\Psi_{m} \Psi_{n}^{*}\) 的积分等于零，这一事实称为 \(\Psi_{n}\) 函数组的正交性。因此， \(\Psi_{n}\) 本征函数组构成一套正交的归一化的完备函数组（或简称为正交归一系）。
 
 现在来引入物理量 \(f\) 在某一给定态中的平均值 \(\bar{f}\) 的概念. 根据通常的平均值定义, 我们把平均值 \(\bar{f}\) 定义为该量的所有本征值 \(f_{n}\) 分别乘以相应的概率值 \(|a_{n}|^{2}\) 后相加所得的总和, 即
@@ -46,11 +42,10 @@
 % Source PDF p. 22
 \begin{equation*}\archiveformula{\bar{f} = \int \Psi^{*} (\hat{f} \Psi) d q.}\tag{3.8}\label{eq:3.8}\end{equation*}
 
-很易证明, \(\hat{f}\) 在一般情形下是一个线性\footnote{一个算符具有以下性质时,称为线性的:}积分算符.实际上,应用 \(a_{n}\) 的表式\eqref{eq:3.5},可以把\eqref{eq:3.7}式的平均值定义改写成
+很易证明, \(\hat{f}\) 在一般情形下是一个线性\footnote{一个算符具有以下性质时,称为线性的:\begin{equation*}\archiveformula{\hat{f} \left(\Psi_{1} + \Psi_{2}\right) = \hat{f} \Psi_{1} + \hat{f} \Psi_{2} \text{\text{及}} \hat{f} (a \Psi) = a \hat{f} \Psi ,}\end{equation*}其中 \(\Psi_{1}\) 和 \(\Psi_{2}\) 为任意函数, a 为任意常数.}积分算符.实际上,应用 \(a_{n}\) 的表式\eqref{eq:3.5},可以把\eqref{eq:3.7}式的平均值定义改写成
 \begin{equation*}\archiveformula{\bar{f} = \sum_{n} f_{n} a_{n} a_{n}^{*} = \int \Psi^{*} \left(\sum_{n} a_{n} f_{n} \Psi_{n}\right) d q,}\end{equation*}
 和\eqref{eq:3.8}式比较,可以看出算符 \(\hat{f}\) 作用于函数 \(\Psi\) 的结果呈以下形式:
 \begin{equation*}\archiveformula{(\hat{f} \Psi) = \sum_{n} a_{n} f_{n} \Psi_{n},}\tag{3.9}\label{eq:3.9}\end{equation*}
-
 如果把\eqref{eq:3.5}式的 \(a_{n}\) 代入上式，我们就发现 \(\hat{f}\) 是一个以下形式的积分算符：
 \begin{equation*}\archiveformula{(\hat{f} \Psi) = \int K (q, q^{\prime}) \Psi (q^{\prime}) \mathrm{d} q^{\prime},}\tag{3.10}\label{eq:3.10}\end{equation*}
 其中的函数 \(K(q, q')\) （称为该算符的核）为
@@ -60,16 +55,12 @@
 
 由\eqref{eq:3.9}式可知,如果函数 \(\Psi\) 就是本征函数 \(\Psi_{n}\) 之一(此时所有的 \(a_{n}\) 除了一个以外都等于零),那么,用算符 \(\hat{f}\) 作用之后,就等于这个函数乘上它的相应本征值 \(f_{n}\):
 \begin{equation*}\archiveformula{\hat{f} \Psi_{n} = f_{n} \Psi_{n}}\tag{3.12}\label{eq:3.12}\end{equation*}
-
 [此后凡不会发生混淆之处, 常把 \((\hat{f}\Psi)\) 表式中的括号略去; 将该算符视为作用在它后面所跟的表式上]. 因此我们可以说, 所给物理量 \(f\) 的诸本征函数均为下列方程的解:
 \begin{equation*}\archiveformula{\hat{f} \Psi = f \Psi ,}\end{equation*}
 其中的 \(f\) 是一个常数，当上述方程具有满足所需条件的解答时，这个常数所能采取的诸数值即为本征值。以后将会看到，许多物理量的算符形状可以通过直接的
-\begin{equation*}\archiveformula{\hat{f} \left(\Psi_{1} + \Psi_{2}\right) = \hat{f} \Psi_{1} + \hat{f} \Psi_{2} \text{\text{及}} \hat{f} (a \Psi) = a \hat{f} \Psi ,}\end{equation*}
-
+% 原注续文已归入引用处。
 \archivenote{① 我们约定, 凡在字母上加一符号“\textasciicircum{}”的都代表算符.}
-
-\archivenote{其中 \(\Psi_{1}\) 和 \(\Psi_{2}\) 为任意函数, a 为任意常数.}
-
+% 原注续文已归入引用处。
 % Source PDF p. 23
 物理考虑确定出来,上面所讲的算符性质,使我们有可能通过解 \(\hat{f}\Psi=f\Psi\) 方程而求出其本征函数及本征值.
 
@@ -79,24 +70,19 @@
 \begin{equation*}\archiveformula{\int \Phi (\hat{f} \Psi) \mathrm{d} q = \int \Psi (\tilde{\hat{f}} \Phi) \mathrm{d} q,}\tag{3.14}\label{eq:3.14}\end{equation*}
 式中的 \(\pmb{\Psi}\) 和 \(\pmb{\Phi}\) 是两个不同的函数. 如果令 \(\pmb{\Phi}\) 等于 \(\pmb{\Psi}\) 的共轭复函数 \(\pmb{\Psi}^{*}\), 再和 \eqref{eq:3.13} 式比较, 我们就有
 \begin{equation*}\archiveformula{\tilde{\hat{f}} = \hat{f}^{*},}\tag{3.15}\label{eq:3.15}\end{equation*}
-
 满足这个条件的算符称为厄米算符\footnote{对\eqref{eq:3.10}形式的线性积分算符而言,厄米条件相当于该算符的核必须满足 \(K(q,q') = K^{*}(q', q)\).}. 这样一来, 在量子力学的数学表述中, 和实物理量相对应的算符就必须是厄米算符.
 
 我们还可以纯形式地考虑复物理量, 即其本征值为复数的物理量. 假定 \(f\) 是这样一个量. 则可引进其共轭复量 \(f^{*}\), 它的本征值和 \(f\) 的本征值成共轭复数关系. 我们用 \(\hat{f}^{+}\) 代表 \(f^{*}\) 所对应的算符. \(\hat{f}^{+}\) 称为算符 \(\hat{f}\) 的厄米共轭算符, 一般讲来它不同于复共轭算符 \(\hat{f}^{*}: f^{*}\) 在 \(\Psi\) 态中的平均值为
 \begin{equation*}\archiveformula{\bar{f}^{*} = \int \Psi^{*} \hat{f}^{+} \Psi \mathrm{d} q.}\end{equation*}
-
 另一方面,我们有
 \begin{equation*}\archiveformula{(\bar{f})^{*} = \left[ \int \Psi^{*} \hat{f} \Psi \mathrm{d} q \right]^{*} = \int \Psi \hat{f}^{*} \Psi^{*} \mathrm{d} q = \int \Psi^{*} \tilde{\hat{f}}^{*} \Psi \mathrm{d} q}\end{equation*}
-
 以上两式相等,得
 \begin{equation*}\archiveformula{\hat{f}^{+} = \tilde{\hat{f}}^{*}}\tag{3.16}\label{eq:3.16}\end{equation*}
-
 显然, \(\hat{f}^{+}\) 一般讲来并不等于 \(\hat{f}^{*}\).
 
 条件\eqref{eq:3.15}现在可写成
 % Source PDF p. 24
 \begin{equation*}\archiveformula{\hat{f} = \hat{f}^{+}}\tag{3.17}\label{eq:3.17}\end{equation*}
-
 因此,一个实物理量的算符等于它的厄米共轭算符(厄米算符也称为自轭算符).
 
 对一个厄米算符讲来,属于不同本征值的本征函数彼此正交,现在来讲一下如何直接证明这种正交性.设 \(f_{n}\) 和 \(f_{m}\) 为 \(\hat{f}\) 的两个不同本征值, \(\Psi_{n}\) 和 \(\Psi_{m}\) 为其相应的本征函数:
@@ -104,10 +90,8 @@
 
 第一式两边各乘以 \(\Psi_{m}^{*}\), 第二式经过复共轭后再在两边各乘以 \(\Psi_{n}\), 然后两式相减, 得
 \begin{equation*}\archiveformula{\symbf{\Psi}_{m}^{*} \hat{f} \symbf{\Psi}_{n} - \symbf{\Psi}_{n} \hat{f}^{*} \symbf{\Psi}_{m}^{*} = (f_{n} - f_{m}) \symbf{\Psi}_{n} \symbf{\Psi}_{m}^{*},}\end{equation*}
-
 上式两边对 \(\mathrm{dq}\) 积分. 由于 \(\hat{f}^{*} = \hat{f}\), 按 \eqref{eq:3.14} 上式左边的积分等于零, 故得
 \begin{equation*}\archiveformula{\left(f_{n} - f_{m}\right) \int \Psi_{n} \Psi_{m}^{*} \mathrm{d} q = 0,}\end{equation*}
-
 由于 \(f_{n} \neq f_{m}\), 得证 \(\Psi_{n}\) 和 \(\Psi_{m}\) 两个函数的正交性.
 
 我们在这里只讲了一个物理量 \(f\) ，但在本节之初早已说明过，对一组同时可测的物理量的完全集合也可以同样讲。此时完全集合中的每一个量 \(f, g, \cdots\) 均有其对应的算符 \(\hat{f}, \hat{g}, \cdots\) 。本征函数 \(\Psi_n\) 则对应于上述诸量同时具有定值的态，即对应于具有一组确定的本征值 \(f_n, g_n, \cdots\) 的态，且为下列方程组的共同解：

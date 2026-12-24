@@ -5,7 +5,6 @@
 
 其中一个规则的导出是基于算符 \(\hat{n}_k(t)\) 和 \(\hat{n}_k(t)\) 的对易关系. 同一时刻海森伯算符的对易关系和薛定谔算符 \(\hat{n}_k\) 和 \(\hat{n}_k\) 的对易关系是相同的. 算符 \(\hat{n}_k\) 由公式 \eqref{eq:86.9} 定义, 并且所需的对易关系由下式给出
 \begin{equation*}\archiveformula{\hat{n}_{k} \hat{n}_{k}^{+} - \hat{n}_{k}^{+} \hat{\bar{n}}_{k} = - \frac{\mathrm{i} \hbar}{m} k^{2} N,}\tag{87.1}\label{eq:87.1}\end{equation*}
-
 此处 m 是液体粒子的质量\footnote{这个对易关系的计算与在第三卷 §149 中为导出求和规则 (149.5) 所进行的计算一致; 现在用液体总粒子数 \(N\) 来代替电子数 \(Z\).}.
 
 函数 \(\sigma(t,r)\) 只按坐标展开的傅里叶分量具有表达式
@@ -16,26 +15,19 @@
 
 我们计算 \(t = 0\) 时的微商值 \(\frac{\mathrm{d}\sigma(t,k)}{\mathrm{d}t}\). 因为 \(\sigma(t,k)\) 仅依赖于差 \(t = t_1 - t_2\), 所以
 \begin{equation*}\archiveformula{\frac{\partial \sigma (t , k)}{\partial t} = \frac{1}{2} \left(\frac{\partial \sigma}{\partial t_{1}} - \frac{\partial \sigma}{\partial t_{2}}\right),}\end{equation*}
-
 因而将\eqref{eq:87.2}代入此式后得
 \begin{equation*}\archiveformula{\frac{\partial \sigma (t , k)}{\partial t} = \frac{1}{2 N} \left\langle \delta \hat{n}_{k} (t_{1}) \delta \hat{n}_{- k} (t_{2}) - \delta \hat{n}_{k} (t_{1}) \delta \hat{n}_{- k} (t_{2}) \right\rangle .}\end{equation*}
-
 此式两项中的每一项都仅依赖于矢量 \(\pmb{k}\) 的绝对值；据此在第二项中以 \(-\pmb{k}\) 代替 \(\pmb{k}\).然后取 \(t_1 = t_2\) ，并考虑到 \(\hat{n}_{-k} = \hat{n}_k^+\) ，我们发现角括号中的两项差与\eqref{eq:87.1}中的对易关系一致.这样一来，我们得到
 \begin{equation*}\archiveformula{\left. \frac{\partial \sigma (t , k)}{\partial t} \right|_{t = 0} = - \frac{\mathrm{i} \hbar}{2 m} k^{2}.}\end{equation*}
-
 另一方面，将 \(\sigma(t,k)\) 表为对频率的傅里叶积分，我们得出
 \begin{equation*}\archiveformula{\left. \frac{\partial \sigma (t , k)}{\partial t} \right|_{t = 0} = \frac{\partial}{\partial t} \int_{- \infty}^{\infty} \mathrm{e}^{- \mathrm{i} \omega t} \sigma (\omega , k) \frac{\mathrm{d} \omega}{2 \pi} \Bigg |_{t = 0} = - \mathrm{i} \int_{- \infty}^{\infty} \omega \sigma (\omega , k) \frac{\mathrm{d} \omega}{2 \pi}.}\end{equation*}
-
 对比两个微商表达式,便得出待求关系式.
 
 \begin{equation*}\archiveformula{\int_{- \infty}^{\infty} \omega \sigma (\omega , k) \frac{\mathrm{d} \omega}{2 \pi} = \frac{\hbar k^{2}}{2 m}}\tag{87.3}\label{eq:87.3}\end{equation*}
-
 (G. Placzek, 1952). 我们强调指出, 对于任何 \(k\) 此式都是正确的. 为了将这关系式过渡到经典极限 \((\hbar \rightarrow 0)\), 应当将它左边的积分写成
 \begin{equation*}\archiveformula{\int_{0}^{\infty} \omega [ \sigma (\omega , k) - \sigma (- \omega , k) ] \frac{\mathrm{d} \omega}{2 \pi},}\end{equation*}
-
 根据\eqref{eq:86.14}，其中再代入
 \begin{equation*}\archiveformula{\sigma (\omega , k) - \sigma (- \omega , k) \approx \frac{\hbar \omega}{T} \sigma (\omega , k).}\end{equation*}
-
 然后等式两侧的 \(\hbar\) 因子便相消,于是留下
 \begin{equation*}\archiveformula{\int_{0}^{\infty} \omega^{2} \sigma (\omega , k) \frac{\mathrm{d} \omega}{2 \pi} = T \frac{k^{2}}{2 m}.}\end{equation*}
 
@@ -45,10 +37,8 @@
 
 按\eqref{eq:86.7}积分此式,给出静力学形状因子
 \begin{equation*}\archiveformula{\sigma (k) = \frac{\hbar k}{2 m u}}\tag{87.5}\label{eq:87.5}\end{equation*}
-
 (R. P. Feynman, 1954)\footnote{写成 \(\sigma = \hbar^2 k^2 / 2m\varepsilon(k)\) 形式 \([\varepsilon(k)\) 是准粒子能量]的公式\eqref{eq:87.5}，仅在 \(k \to 0\) 时才是严格正确的。在 \(k\) 值增加时产生几个准粒子的跃迁，对 \(\sigma(k)\) 的贡献起着越来越大的作用。如果忽略这些贡献，可以认为，这个公式给出了形状因子与玻色液体中准粒子能量之间的关系。并且当 \(k \sim 1/a\) 时（ \(a\) 是液体中原子间的距离） \(\sigma\) 具有极大值，这对应于曲线 \(\varepsilon(k)\) 上“旋子”的极小值。}. 因为这个公式是关于 k 的小值区域的, 所以它的傅里叶反演给出在大 r 时关联函数的渐近公式
 \begin{equation*}\archiveformula{\nu (r) = - \frac{\hbar}{2 \pi^{2} m u r^{4}}}\tag{87.6}\label{eq:87.6}\end{equation*}
-
 (为了检验这个公式,参阅330页注释中引用的积分). 在 \(T = 0\) 时公式\eqref{eq:87.6}在任意大的距离都是正确的. 在低而有限的温度时, 直至 \(r \sim \hbar u / T\) 的距离它都是对的, 在此距离的涨落已经不再是纯量子的了. 在更大的距离上规律\eqref{eq:87.6}为指数衰减律所代替(如果忽略范德瓦尔斯力的贡献, 见 \hyperref[sec:83]{\S~83})\footnote{关联函数\eqref{eq:87.6}与取正值的理想玻色气体的相反(见第五卷§117)，是负值(与粒子间的斥力相对应).与此有关，我们记得(\hyperref[sec:25]{\S~25})，弱非理想玻色气体能谱仅在 \(k \ll mu / \hbar\) (并且 \(\hbar /mu >> a\) ) 时才有声子型.相应的距离 \(r \sim \frac{1}{k} >> \hbar /mu\) ，所以过渡到理想气体 \((u\to 0)\) 时，公式\eqref{eq:87.6}的应用范围推延到无限远.}.
 
 还有一个求和规则, 可以从 \hyperref[sec:86]{\S~86} 中建立的形状因子与某个广义感应率 \(\alpha(\omega, k)\) 的关系中得到. 这个关系由公式 \eqref{eq:86.20} 给出, 它在 \(T = 0\) 时归结为 (对 \(\omega > 0\) )
@@ -58,16 +48,13 @@
 \begin{equation*}\archiveformula{\operatorname{Re} \alpha (\omega , k) = \frac{1}{\pi} P \int_{- \infty}^{\infty} \frac{\operatorname{Im} \alpha (\omega^{\prime} , k)}{\omega^{\prime} - \omega} \mathrm{d} \omega^{\prime}.}\end{equation*}
 在此，取 \(\omega = 0\) 并计及 \(\alpha(0, k)\) 是实量\footnote{由广义感应率的一般性质可知 \(\alpha (\omega = 0,r)\) 是实的. 因此傅里叶分量 \(\alpha (\omega = 0,k)\) 的实数性可由 \(\alpha (\omega,r)\) 对 \(r\) 是偶函数中得出.}，我们写出
 \begin{equation*}\archiveformula{\alpha (0, k) = \frac{2}{\pi} \int_{0}^{\infty} \frac{1}{\omega} \mathrm{Im} \alpha (\omega , k) \frac{\mathrm{d} \omega}{2 \pi}}\tag{87.8}\label{eq:87.8}\end{equation*}
-
 % Source PDF p. 357
 在 \(k \to 0\) 的极限有下列关系
 \begin{equation*}\archiveformula{\alpha (0, k \rightarrow 0) = \left(\frac{\partial \bar{n}}{\partial \mu}\right)_{T = 0} = \bar{n} \left(\frac{\partial \bar{n}}{\partial P}\right)_{T = 0}.}\tag{87.9}\label{eq:87.9}\end{equation*}
-
 它的得出, 是由于在空间做慢变的静弱场中发生 \(\mu + U = \text{const}\) 的平衡条件. 所以施加外场等价于化学势变化 - \(U\). 因此, 在极限 \(k \to 0\) 时, 从 \eqref{eq:86.18} 我们有
 \begin{equation*}\archiveformula{\delta \bar{n} = - \frac{\partial \bar{n}}{\partial \mu} U \approx - U \int \alpha (0, r_{1} - r_{2}) d^{3} (x_{1} - x_{2}) = - U \alpha (0, k = 0),}\end{equation*}
 由此得到\eqref{eq:87.9}.
 
 将得到的公式(87.7—87.9)汇集起来,我们便得到 T=0 时液体形状因子的如下求和规则:
 \begin{equation*}\archiveformula{\frac{1}{\pi \hbar} \int_{0}^{\infty} \sigma (\omega , k \rightarrow 0) \frac{\mathrm{d} \omega}{\omega} = \frac{\partial \overline{{{n}}}}{\partial P}}\tag{87.10}\label{eq:87.10}\end{equation*}
-
 (D. Pines, Ph. Nozières, 1958).

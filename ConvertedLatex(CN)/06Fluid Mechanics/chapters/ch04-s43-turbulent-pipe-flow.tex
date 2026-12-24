@@ -3,25 +3,19 @@
 % Source PDF p. 209
 现在, 我们把上述结果应用于管道中的湍流. 在管壁附近 (在远小于管道半径 \(a\) 的距离上) 可以把管壁近似看做平面, 于是速度分布应当由公式 \eqref{eq:42.7} 或 \eqref{eq:42.8} 描述. 但是, 因为函数 \(\ln y\) 的变化很慢, 所以如果在公式 \eqref{eq:42.7} 中用 \(a\) 代替 \(y\), 就可以在对数精度下应用这个公式来描述管内流动的平均速度 \(U\):
 \begin{equation*}\archiveformula{U = \frac{v_{*}}{\varkappa} \ln \frac{a v_{*}}{\nu}.}\tag{43.1}\label{eq:43.1}\end{equation*}
-
 我们将把平均速度 U 理解为单位时间内流过管道横截面的流体总量 (体积) 除以该横截面的面积: \(U = Q / \rho \pi a^{2}\).
 
 为了建立平均速度 \(U\) 与用来维持流动的压强梯度 \(\Delta p / l\) 之间的关系 ( \(\Delta p\) 是长度为 \(l\) 的管道两端的压强差), 我们注意到, 推动流体在管道中流动的力作用在横截面上并等于 \(\pi a^2\Delta p\), 这个力要克服管壁上的摩擦力. 因为单位面积管壁上的摩擦力是 \(\sigma = \rho v_*^2\), 所以总摩擦力等于 \(2\pi al\rho v_*^2\). 使这两个表达式相等, 我们求出
 \begin{equation*}\archiveformula{\frac{\Delta p}{l} = \frac{2}{a} \rho v_{*}^{2}.}\tag{43.2}\label{eq:43.2}\end{equation*}
-
 方程 \eqref{eq:43.1} 和 \eqref{eq:43.2} 用参数方程的形式 (参数是 \(v_{*}\) ) 给出了管道中的流速与压强梯度之间的关系. 这个关系通常称为管道的阻力定律. 根据 \eqref{eq:43.2} 用 \(\Delta p / l\) 表示 \(v_{*}\), 然后代入 \eqref{eq:43.1}, 就得到用一个方程的形式表示出来的阻力定律:
 \begin{equation*}\archiveformula{U = \sqrt{\frac{a \Delta p}{2 \varkappa^{2} \rho l}} \ln \left(\frac{a}{\nu} \sqrt{\frac{a \Delta p}{2 \rho l}}\right).}\tag{43.3}\label{eq:43.3}\end{equation*}
-
 % Source PDF p. 210
 通常在这个公式中引入一个被称为管道阻力因子的无量纲量, 其定义为比值
 \begin{equation*}\archiveformula{\lambda = \frac{2 a \Delta p / l}{\rho U^{2} / 2}.}\tag{43.4}\label{eq:43.4}\end{equation*}
-
 \(\lambda\) 对无量纲的雷诺数 \(Re = 2aU / \nu\) 的依赖关系, 可以用隐函数的形式由以下方程给出:
 \begin{equation*}\archiveformula{\frac{1}{\sqrt{\lambda}} = 0. 88 \ln (R e \sqrt{\lambda}) - 0. 85.}\tag{43.5}\label{eq:43.5}\end{equation*}
-
 我们在这里认为 \(\varkappa\) 的值由 \eqref{eq:42.3} 给出, 并在对数项以外加上了一个经验常数\footnote{在这个公式中，对数前的因子对应于对数速度剖面公式 \eqref{eq:42.8} 中的因子。只有在这样的条件下，描述湍流的这个公式作为足够大雷诺数时的极限公式才有理论意义。如果任意选取公式 \eqref{eq:43.5} 中的两个常数值，它的作用就只能是关于 \(\lambda\) 对 \(Re\) 的依赖关系的纯经验公式。但是这样一来，就没有任何理由认为它好于其他任何一种足够好地描述了实验结果并且更为简单的经验公式。}. 由这个公式确定的阻力因子是雷诺数的缓慢递减函数. 为了比较, 我们给出圆管内的层流阻力定律. 在公式 \eqref{eq:17.10} 中引入阻力因子, 得到
 \begin{equation*}\archiveformula{\lambda = \frac{64}{R e}.}\tag{43.6}\label{eq:43.6}\end{equation*}
-
 随着雷诺数的增大, 层流情况下的阻力因子比湍流情况减小得更快.
 
 \hyperref[fig:32]{图 32} 画出了 \(\lambda\) 对 Re 的依赖关系图像 (在对数尺度下). 快速下降的直线对应于层流 (公式 \eqref{eq:43.6}), 而较平缓的曲线 (几乎也是直线) 对应于湍流. 随着雷诺数的增大, 流动变为湍流, 同时发生第一条线向第二条线的过渡. 这种过渡可以发生于不同的 Re 值, 这取决于具体的流动条件 (流动受扰动的程度). 发生过渡时, 阻力因子急剧增大.
@@ -31,7 +25,6 @@
 % Source PDF p. 211
 上述公式适用于壁面光滑的管道. 对于壁面极端粗糙的管道, 只要把 \(\nu / v_{*}\) 改为 \(d\) (对比 \eqref{eq:42.13}), 就可以得到类似的公式. 现在, 阻力规律公式不是 \eqref{eq:43.3}, 而是
 \begin{equation*}\archiveformula{U = \sqrt{\frac{a \Delta p}{2 \varkappa^{2} \rho l}} \ln \frac{a}{d}.}\tag{43.7}\label{eq:43.7}\end{equation*}
-
 对数函数的自变量现在是常数，而不像 \eqref{eq:43.3} 那样含有压强梯度。我们看到，平均速度现在只是正比于管道内压强梯度的平方根。如果引入阻力因子，则 \eqref{eq:43.7} 的形式化为
 \begin{equation*}\archiveformula{\lambda = \frac{8 \varkappa^{2}}{\ln^{2} (a / d)} = \frac{1 . 3}{\ln^{2} (a / d)},}\tag{43.8}\label{eq:43.8}\end{equation*}
 即 \(\lambda\) 是一个常数, 与雷诺数无关.

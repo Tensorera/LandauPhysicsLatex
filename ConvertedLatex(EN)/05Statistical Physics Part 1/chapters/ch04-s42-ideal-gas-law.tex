@@ -1,20 +1,17 @@
 \setcounter{section}{41}\section{The equation of state of an ideal gas}\label{sec:42}
 
 % Source PDF p. 139
-It has already been mentioned in \hyperref[sec:38]{\S~38} that the translational motion of the molecules in a gas is always quasi-classical; the energy of a molecule may be written in the form
-\begin{equation*}\archiveformula{\varepsilon_{k} (p_{x}, p_{y}, p_{z}) = (p_{x}^{2} + p_{y}^{2} + p_{z}^{2}) / 2 m + \varepsilon_{k}^{\prime},}\tag{42.1}\label{eq:42.1}\end{equation*}
+It has already been mentioned in \hyperref[sec:38]{\S~38} that we use the quasiclassical translational limit; the energy of a molecule may be written in the form
+\begin{equation*}\archiveformula{\varepsilon_{k} (p_{x}, p_{y}, p_{z}) = (p_x^2+p_y^2+p_z^2)/(2m) + \varepsilon_{k}^{\prime},}\tag{42.1}\label{eq:42.1}\end{equation*}
 where the first term is the kinetic energy of the translational motion, and \(\varepsilon_{k}^{\prime}\) denotes the energy levels corresponding to the rotation and internal state of the molecule; \(\varepsilon_{k}^{\prime}\) is independent of the velocities and coordinates of the centre of mass of the molecule (assuming that there is no external field).
 
 The partition function in the logarithm in formula \eqref{eq:41.4} must now be replaced by the expression
-\begin{equation*}\archiveformula{\sum_{k} \frac{1}{(2 \pi \hbar)^{3}} \iint \exp [ - \varepsilon_{k} (\mathbf{p}) / T ] d^{3} p d V = V (m T / 2 \pi \hbar^{2})^{3 / 2} \sum_{k} e^{- s_{k} / T};}\tag{42.2}\label{eq:42.2}\end{equation*}
-
-\archivenote{† See the second footnote to \hyperref[sec:31]{\S~31}.}
-
-\archivenote{‡ Here it is important that in Boltzmann statistics the terms containing the same \(\varepsilon_{k}\) in \eqref{eq:41.2} are of negligible significance.}
-
+\begin{equation*}\archiveformula{\sum_{k} \frac{1}{(2 \pi \hbar)^{3}} \iint \exp [ - \varepsilon_{k} (\mathbf{p}) / T ] d^{3} p d V = V (m T / 2 \pi \hbar^{2})^{3 / 2} \sum_{k} e^{-\varepsilon_k^\prime/T};}\tag{42.2}\label{eq:42.2}\end{equation*}
+% The original reference accompanies the preceding section.
+% The dilute-count qualification accompanies the preceding section.
 % Source PDF p. 140
 the integration over \(V(\mathrm{d}V = \mathrm{d}x \,\allowbreak \mathrm{d}y \,\allowbreak \mathrm{d}z)\) is over the whole volume of the gas. For the free energy we obtain
-\begin{equation*}\archiveformula{F = - N T \log \left[ \frac{e V}{N} \left(\frac{m T}{2 \pi \hbar^{2}}\right)^{3 / 2} \sum_{k} e^{- s_{k}^{\prime} / T} \right].}\tag{42.3}\label{eq:42.3}\end{equation*}
+\begin{equation*}\archiveformula{F = - N T \log \left[ \frac{e V}{N} \left(\frac{m T}{2 \pi \hbar^{2}}\right)^{3 / 2} \sum_{k} e^{-\varepsilon_k^\prime/T} \right].}\tag{42.3}\label{eq:42.3}\end{equation*}
 
 The sum in \eqref{eq:42.3} cannot, of course, be calculated in a general form without any assumptions as to the properties of the molecules, but an important fact is that it depends only on the temperature. The dependence of the free energy on the volume is therefore entirely determined by formula \eqref{eq:42.3}, and so we can derive from it various important general results concerning the properties of an ideal gas (which is not in an external field).
 
@@ -22,13 +19,11 @@ Separating in \eqref{eq:42.3} the term containing the volume, we may write this 
 \begin{equation*}\archiveformula{F = - N T \log (e V / N) + N f (T),}\tag{42.4}\label{eq:42.4}\end{equation*}
 where \(f(T)\) is some function of the temperature. Hence the pressure of the gas is \(P = -\partial F/\partial V = NT/V\), or
 \begin{equation*}\archiveformula{P V = N T.}\tag{42.5}\label{eq:42.5}\end{equation*}
-
-Thus we have the familiar equation of state of an ideal gas (Clapeyron's equation). If the temperature is measured in degrees, then \(^{1}\)
+Thus we have the familiar equation of state of an ideal gas (Clapeyron's equation). If the temperature is expressed in kelvins, then\footnote{For one mole, \(R=N_{\mathrm A}k\simeq8.314\times10^7\,\mathrm{erg\,K^{-1}\,mol^{-1}}\), with \(N_{\mathrm A}\) Avogadro\textquotesingle{}s constant.}
 \begin{equation*}\archiveformula{P V = N k T.}\tag{42.5a}\label{eq:42.5a}\end{equation*}
 
 Knowing F, we can find the other thermodynamic quantities also. For example, the thermodynamic potential is
 \begin{equation*}\archiveformula{\Phi = - N T \log (e V / N) + N f (T) + P V.}\end{equation*}
-
 Substituting V = NT/P according to \eqref{eq:42.5} (since \(\Phi\) must be expressed as a function of P and T) and using a new function of temperature \(\chi(T) = f(T) - T \log T\), we obtain
 \begin{equation*}\archiveformula{\Phi = N T \log P + N \chi (T).}\tag{42.6}\label{eq:42.6}\end{equation*}
 
@@ -36,17 +31,14 @@ The entropy is defined as
 \begin{equation*}\archiveformula{S = - \partial F / \partial T = N \log (e V / N) - N f^{\prime} (T),}\tag{42.7}\label{eq:42.7}\end{equation*}
 or, as a function of P and T,
 \begin{equation*}\archiveformula{S = - \partial \Phi / \partial T = - N \log P - N \chi^{\prime} (T).}\tag{42.8}\label{eq:42.8}\end{equation*}
-
-\archivenote{† For a gram-molecule of gas ( \(N = 6.023 \times 10^{23} = Avogadro's number\) ), the product R = Nk is called the gas constant; \(R = 8.314 \times 10^{7} erg/deg\).}
+% The gas constant is given with the kelvin form of the equation.
 
 % Source PDF p. 141
 Finally, the energy is
 \begin{equation*}\archiveformula{E = F + T S = N f (T) - N T f^{\prime} (T).}\tag{42.9}\label{eq:42.9}\end{equation*}
-
 We see that the energy is a function only of the temperature of the gas (and the same is true of the heat function \(W = E + PV = E + NT\) ). This is evident a priori: since the molecules of an ideal gas are assumed not to interact, the change in their mean distance apart when the total volume of the gas varies cannot affect its energy.
 
 As well as E and W, the specific heats \(C_{v} = (\partial E/\partial T)_{V}\) and \(C_{p} = (\partial W/\partial T)_{P}\) are functions only of the temperature. In what follows it will be convenient to use the specific heats per molecule, denoted by lower-case letter c:
 \begin{equation*}\archiveformula{C_{v} = N c_{v}, \quad C_{p} = N c_{p}.}\tag{42.10}\label{eq:42.10}\end{equation*}
-
-Since for an ideal gas W-E = NT, the difference \(c_{p}-c_{v}\) has a fixed value: †
+Since for an ideal gas W-E = NT, the difference \(c_{p}-c_{v}\) has a fixed value\footnote{In conventional units, divide the heat capacity expressed per kelvin by \(k\) to use these formulae with dimensionless entropy and energy-valued temperature. In particular, the conventional difference is \(c_p-c_v=k\) per molecule.}:
 \begin{equation*}\archiveformula{c_{p} - c_{v} = 1.}\tag{42.11}\label{eq:42.11}\end{equation*}

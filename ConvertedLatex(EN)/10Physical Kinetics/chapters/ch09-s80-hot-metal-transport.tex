@@ -9,22 +9,17 @@ At high temperatures, when the phonon state occupation numbers are large, the es
 
 It may be noted at once that, in an approximation which assumes the electron scattering elastic, the results of \hyperref[sec:78]{\S~78} remain valid that were based only on this approximation, including the Wiedemann-Franz law \eqref{eq:78.13} which gives the ratio \(\sigma/\kappa\). To determine the temperature dependence of \(\sigma\) and \(\kappa\) separately, however, it is necessary to examine in more detail the electron-phonon collision integral \eqref{eq:79.9}.
 
-Under the conditions in question, this integral is greatly simplified. Because the phonon energy \(\omega = \pm (\epsilon' - \epsilon)\) is small, we can expand the difference \(n_0' - n_0\) in powers of \(\omega: \dagger\)
+Under the conditions in question, this integral is greatly simplified. Because the phonon energy \(\omega = \pm (\epsilon' - \epsilon)\) is small, we can expand the difference \(n_0' - n_0\) in powers of \(\omega\):\footnote{The presence of \(\omega\) in this difference is consistent with the approximation that the electron scattering is elastic. It is necessary because, in bringing the collision integral to the form \eqref{eq:79.9}, we used equation \eqref{eq:79.8}, the right-hand side of which becomes indeterminate when \(\epsilon = \epsilon'\).}
 \begin{equation*}\archiveformula{n_{0}^{\prime} - n_{0} \approx \pm \omega \partial n_{0} / \partial \epsilon .}\end{equation*}
-
 We can then put \(\omega = 0\) in the arguments of the delta functions, obtaining
-\begin{equation*}\archiveformula{I_{\epsilon , \mathrm{ph}} (\varphi) = 2 \int w \frac{\partial N_{0}}{\partial \omega} \frac{\partial n_{0}}{\partial \epsilon} \delta(\epsilon^{\prime} - \epsilon) (\varphi^{\prime} - \varphi) \omega \frac{d^{3} k}{(2 \pi)^{3}}.}\end{equation*}
-
-When \(\omega\ll T\) the phonon distribution function \(N_{0}\approx T/\omega\), so that \(\partial N_{0}/\partial\omega\approx-T/\omega^{2}\). The derivative \(\partial n_{0}/\partial\omega\sim-1/T\). The integral is governed by the range \(k\sim k_{\max}\) in which \(\omega\sim\Theta\). When the delta functions are taken into account, the integration over \(d^{3}k\) adds a factor \(k_{\max}^{2}/v_{F}\) to the estimate of the integral:
-\begin{equation*}\archiveformula{I_{\epsilon , \mathrm{ph}} (\varphi) \sim - w (T / \Theta) (k_{\max}^{2} / v_{F}) \varphi / T.}\end{equation*}
-
+\begin{equation*}\archiveformula{I_{e , \mathrm{ph}} (\varphi) = 2 \int w \frac{\partial N_{0}}{\partial \omega} \frac{\partial n_{0}}{\partial \epsilon} \delta(\epsilon^{\prime} - \epsilon) (\varphi^{\prime} - \varphi) \omega \frac{d^{3} k}{(2 \pi)^{3}}.}\end{equation*}
+When \(\omega\ll T\) the phonon distribution function \(N_{0}\approx T/\omega\), so that \(\partial N_{0}/\partial\omega\approx-T/\omega^{2}\). The derivative \(\partial n_{0}/\partial\epsilon\sim-1/T\). The integral is governed by the range \(k\sim k_{\max}\) in which \(\omega\sim\Theta\). When the delta functions are taken into account, the integration over \(d^{3}k\) adds a factor \(k_{\max}^{2}/v_{F}\) to the estimate of the integral:
+\begin{equation*}\archiveformula{I_{e , \mathrm{ph}} (\varphi) \sim - w (T / \Theta) (k_{\max}^{2} / v_{F}) \varphi / T.}\end{equation*}
 With \eqref{eq:79.17} this gives
-\begin{equation*}\archiveformula{I_{\varepsilon , \mathrm{ph}} (\varphi) \sim - \varphi \sim - T \delta \bar{n}.}\tag{80.1}\label{eq:80.1}\end{equation*}
-
-\archivenote{\(^{+}\) The presence of \(\omega\) in this difference is consistent with the approximation that the electron scattering is elastic. It is necessary because, in bringing the collision integral to the form \eqref{eq:79.9}, we used equation \eqref{eq:79.8}, the right-hand side of which becomes indeterminate when \(\epsilon = \epsilon'\).}
-
+\begin{equation*}\archiveformula{I_{e , \mathrm{ph}} (\varphi) \sim - \varphi \sim - T \delta \tilde n.}\tag{80.1}\label{eq:80.1}\end{equation*}
+% Note attached at its original reference.
 % Source PDF p. 349
-This means that the electron–phonon collision frequency \(\nu_{\epsilon,\mathrm{ph}} \sim T\) (T/h in ordinary units), the mean free path \(l \sim v_{F}/T\), and \eqref{eq:78.16} gives for the electrical conductivity (in ordinary units) †
+This means that the electron–phonon collision frequency \(\nu_{e,\mathrm{ph}} \sim T\) (\(T/\hbar\) in ordinary units), the mean free path \(l \sim v_{F}/T\), and \eqref{eq:78.16} gives for the electrical conductivity (in ordinary units)\footnote{Note that the quantum uncertainty of the electron energy, \(\sim\hbar\nu_{e,\mathrm{ph}}\sim T\), is of the order of the width of the blurred region in the electron distribution. This fact, however, does not make the results inapplicable, for a reason similar to that given at the end of \hyperref[sec:78]{\S~78} in connection with scattering by impurities. Because of the relative slowness of the vibrations of atoms in the lattice, and the elasticity of electron scattering, the problem can in principle be formulated as that of electrons moving in the given potential field of the deformed lattice.}
 \begin{equation*}\archiveformula{\sigma \sim N e^{2} \hbar / m^{*} T.}\tag{80.2}\label{eq:80.2}\end{equation*}
 
 The electrical conductivity of the metal is thus inversely proportional to the temperature when \(T \gg \Theta\). The Wiedemann-Franz law then shows that the thermal conductivity is constant:
@@ -36,22 +31,20 @@ Since the electric field does not affect the motion of the phonons, the left-han
 \begin{equation*}\archiveformula{I_{\mathrm{ph}, e}^{(1)} (\varphi) + I_{\mathrm{ph}, e}^{(2)} (\chi) + I_{\mathrm{ph}, \mathrm{ph}} (\chi) = 0;}\tag{80.4}\label{eq:80.4}\end{equation*}
 the superscripts (1) and (2) distinguish the two parts of the integral \eqref{eq:79.10} in the same way as was done in \eqref{eq:79.11}.
 
-The integral \(I_{\mathrm{ph},r}\) is estimated similarly to \(I_{\epsilon \mathrm{ph}}\) above. Here, however, we must take into account that the integration over the electron quasi-momenta \(\mathbf{p}\) is in practice taken only near the Fermi surface, over the volume of a layer with thickness \(\sim T / v_F\) and area \(\sim p_F^2\). The delta function adds a factor \(1 / \epsilon_F\) to the estimate of the integral. The result is
-\begin{equation*}\archiveformula{I_{\mathrm{ph}, \varepsilon}^{(2)} (\chi) \sim - w \frac{\chi}{T} \frac{T}{\Theta} \frac{T p_{F} {}^{2}}{v_{F} \epsilon_{F}} \sim - \chi T / \epsilon_{F}, I_{\mathrm{ph}, \varepsilon}^{(1)} (\varphi) \sim - \varphi T / \epsilon_{F}.}\tag{80.5}\label{eq:80.5}\end{equation*}
+The integral \(I_{\mathrm{ph},e}\) is estimated similarly to \(I_{e \mathrm{ph}}\) above. Here, however, we must take into account that the integration over the electron quasi-momenta \(\mathbf{p}\) is in practice taken only near the Fermi surface, over the volume of a layer with thickness \(\sim T / v_F\) and area \(\sim p_F^2\). The delta function adds a factor \(1 / \epsilon_F\) to the estimate of the integral. The result is
+\begin{equation*}\archiveformula{I_{\mathrm{ph}, e}^{(2)} (\chi) \sim - w \frac{\chi}{T} \frac{T}{\Theta} \frac{T p_{F} {}^{2}}{v_{F} \epsilon_{F}} \sim - \chi T / \epsilon_{F}, I_{\mathrm{ph}, e}^{(1)} (\varphi) \sim - \varphi T / \epsilon_{F}.}\tag{80.5}\label{eq:80.5}\end{equation*}
 
 The phonon-phonon collision integral is estimated as
 \begin{equation*}\archiveformula{I_{\mathrm{ph,ph}} (\chi) \sim - \nu_{\mathrm{ph,ph}} \delta N \sim - \nu_{\mathrm{ph,ph}} (T / \Theta^{2}) \chi ,}\end{equation*}
 with the effective collision frequency from \eqref{eq:68.3}:
-\begin{equation*}\archiveformula{\nu_{\mathrm{ph,gh}} \sim T / M u d \sim T \sqrt{(m^{*} / M)}.}\end{equation*}
-
-\archivenote{\(^{†}\) Note that the quantum uncertainty of the electron energy, \(-h_{v_{e}} - T\), is of the order of the width of the blurred region in the electron distribution. This fact, however, does not make the results inapplicable, for a reason similar to that given at the end of \hyperref[sec:78]{\S~78} in connection with scattering by impurities. Because of the relative slowness of the vibrations of atoms in the lattice, and the elasticity of electron scattering, the problem can in principle be formulated as that of electrons moving in the given potential field of the deformed lattice.}
-
+\begin{equation*}\archiveformula{\nu_{\mathrm{ph,ph}} \sim T / M u d \sim T \sqrt{(m^{*} / M)}.}\end{equation*}
+% Note attached at its original reference.
 % Source PDF p. 350
 Thus
-\begin{equation*}\archiveformula{I_{\mathrm{ph,ph}} (\chi) \sim - (T^{2} / \Theta^{2}) \sqrt{(m^{*} / M)} \chi \sim T^{2} \chi / \Theta \epsilon_{F}.}\tag{80.6}\label{eq:80.6}\end{equation*}
+\begin{equation*}\archiveformula{I_{\mathrm{ph,ph}} (\chi) \sim - (T^{2} / \Theta^{2}) \sqrt{(m^{*} / M)} \chi \sim -T^{2} \chi / \Theta \epsilon_{F}.}\tag{80.6}\label{eq:80.6}\end{equation*}
 
 Comparison of \eqref{eq:80.5} and \eqref{eq:80.6} shows, first of all, that
-\begin{equation*}\archiveformula{I_{\mathrm{ph}, e}^{(2)} (\chi) / I_{\mathrm{ph}, \phi \mathrm{h}} (\chi) \sim \Theta / T \ll 1:}\end{equation*}
+\begin{equation*}\archiveformula{I_{\mathrm{ph}, e}^{(2)} (\chi) / I_{\mathrm{ph}, \mathrm{ph}} (\chi) \sim \Theta / T \ll 1:}\end{equation*}
 the effective frequency of phonon-electron collisions (for equilibrium electrons, i.e. with \(\varphi = 0\) ) is small relative to the phonon-phonon collision frequency. We can therefore neglect the second term in \eqref{eq:80.4}. Comparison of the two remaining terms gives
 \begin{equation*}\archiveformula{\chi / \varphi \sim \Theta / T \ll 1,}\tag{80.7}\label{eq:80.7}\end{equation*}
 and this justifies neglecting \(\chi\) in the electron-phonon collision integral. It is easily seen that the same result \eqref{eq:80.7} is obtained when a temperature gradient is present.
@@ -59,23 +52,20 @@ and this justifies neglecting \(\chi\) in the electron-phonon collision integral
 The neglect of the function \(\chi\) in the electron transport equation may, however, be impermissible in the treatment of thermoelectric phenomena.
 
 According to \eqref{eq:78.12}, the derivation of which was based only on the assumption of elastic scattering of electrons, the thermoelectric coefficient is
-\begin{equation*}\archiveformula{\alpha^{1} \sim T / e \epsilon_{F};}\tag{80.8}\label{eq:80.8}\end{equation*}
+\begin{equation*}\archiveformula{\alpha^{I} \sim T / e \epsilon_{F};}\tag{80.8}\label{eq:80.8}\end{equation*}
 the meaning of the superscript 1 will be explained later. This quantity is “anomalously” small in the sense that the order of magnitude of the integral in \eqref{eq:78.8} (the second term) was reduced in the ratio \(T/\epsilon_{F}\) because
-\begin{equation*}\archiveformula{\varphi^{1} = - (\eta / T) 1. \nabla T}\tag{80.9}\label{eq:80.9}\end{equation*}
+\begin{equation*}\archiveformula{\varphi^{I} = - (\eta / T) \mathbf l\cdot\nabla T}\tag{80.9}\label{eq:80.9}\end{equation*}
 is an odd function of \(\eta = \epsilon - \mu\). This property is in a sense accidental, and may have the result that a comparatively small addition to \(\varphi\) due to the non-equilibrium of the phonons yields a contribution to \(\alpha\) that is comparable with \eqref{eq:80.8}.
 
 We shall seek the solution of the electron transport equation
-\begin{equation*}\archiveformula{\frac{\partial n_{0}}{\partial T} \mathbf{v}. \nabla T = - \frac{\partial n_{0}}{\partial \epsilon} \frac{\eta}{T} \mathbf{v}. \nabla T = I_{\epsilon , \mathrm{ph}}^{(1)} (\varphi) + I_{\epsilon , \mathrm{ph}}^{(2)} (\chi)}\tag{80.10}\label{eq:80.10}\end{equation*}
+\begin{equation*}\archiveformula{\frac{\partial n_{0}}{\partial T} \mathbf{v}\cdot \nabla T = - \frac{\partial n_{0}}{\partial \epsilon} \frac{\eta}{T} \mathbf{v}\cdot \nabla T = I_{e , \mathrm{ph}}^{(1)} (\varphi) + I_{e , \mathrm{ph}}^{(2)} (\chi)}\tag{80.10}\label{eq:80.10}\end{equation*}
 as a sum \(\varphi = \varphi^{\mathrm{I}} + \varphi^{\mathrm{II}}\), where \(\varphi^{\mathrm{I}}\) is the solution of the equation without the second term on the right, and \(\varphi^{\mathrm{II}}\) is the solution of the equation
-\begin{equation*}\archiveformula{I_{\epsilon , \mathrm{ph}}^{(1)} (\varphi) + I_{\epsilon , \mathrm{ph}}^{(2)} (\chi) = 0.}\tag{80.11}\label{eq:80.11}\end{equation*}
-
-Here \(\varphi^1\) is the "major" part of \(\varphi\); because the operator \(I_{\epsilon,\mathrm{ph}}^{\mathrm{D}}\) is even with respect to the variable \(\eta\) (\hyperref[sec:79]{\S~79}), this part has the form \eqref{eq:80.9} and is an odd function of \(\eta\). Equation \eqref{eq:80.11} shows that \(\varphi^{\mathrm{II}} \sim \chi\), and therefore
-\begin{equation*}\archiveformula{\varphi^{11} / \varphi^{1} \sim \chi / \varphi^{1} \sim \Theta / T \ll 1.}\end{equation*}
-
+\begin{equation*}\archiveformula{I_{e , \mathrm{ph}}^{(1)} (\varphi^{II}) + I_{e , \mathrm{ph}}^{(2)} (\chi) = 0.}\tag{80.11}\label{eq:80.11}\end{equation*}
+Here \(\varphi^{I}\) is the "major" part of \(\varphi\); because the operator \(I_{e,\mathrm{ph}}^{(1)}\) is even with respect to the variable \(\eta\) (\hyperref[sec:79]{\S~79}), this part has the form \eqref{eq:80.9} and is an odd function of \(\eta\). Equation \eqref{eq:80.11} shows that \(\varphi^{\mathrm{II}} \sim \chi\), and therefore
+\begin{equation*}\archiveformula{\varphi^{II} / \varphi^{I} \sim \chi / \varphi^{I} \sim \Theta / T \ll 1.}\end{equation*}
 % Source PDF p. 351
 Unlike \(\varphi^{\mathrm{I}}\), however, \(\varphi^{\mathrm{II}}\) is not zero when \(\epsilon = \mu\). In the calculation of the corresponding contribution to the current density, therefore, the leading term is not cancelled, and the result is small only in the sense that \(\varphi^{\mathrm{II}}\) is relatively small. This means that the latter's contribution to the thermoelectric coefficient is
-\begin{equation*}\archiveformula{\alpha^{11} \sim \alpha^{1} (\epsilon_{F} / T) (\Theta / T) \sim \Theta / e T.}\tag{80.12}\label{eq:80.12}\end{equation*}
+\begin{equation*}\archiveformula{\alpha^{II} \sim \alpha^{I} (\epsilon_{F} / T) (\Theta / T) \sim \Theta / e T.}\tag{80.12}\label{eq:80.12}\end{equation*}
+At the lower end of the temperature range considered, where \(T \sim \Theta\), we have \(e\alpha^{\mathrm{II}} \sim 1\) in place of the small quantity \(e\alpha^{I} \sim \Theta / \epsilon_{\mathrm{F}}\).
 
-At the lower end of the temperature range considered, where \(T \sim \Theta\), we have \(e\alpha^{\mathrm{II}} \sim 1\) in place of the small quantity \(e\alpha^{1} \sim \Theta / \epsilon_{\mathrm{F}}\).
-
-The thermoelectric coefficient is thus composed of two additive parts. These may be of the same order of magnitude, but they vary differently with the temperature. The physical origin of the second term in \(\alpha\) is that heat transfer in the crystal causes a flux of phonons (a “phonon wind”), which carries the electrons with it.
+The thermoelectric coefficient is thus composed of two additive parts. These may be of the same order of magnitude, but they vary differently with the temperature. The physical origin of the second term in \(\alpha\) is that heat transfer in the crystal causes a flux of phonons (a “phonon wind”), which carries the electrons with it.\footnote{The role of phonon drag on electrons as regards transport effects in metals was elucidated by L. É. Gurevich (1946).}

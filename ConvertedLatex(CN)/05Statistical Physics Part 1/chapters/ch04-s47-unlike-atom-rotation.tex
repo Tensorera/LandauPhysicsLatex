@@ -4,8 +4,7 @@
 现在我们来计算双原子气体的热力学量,首先应当指出:正像单原子气体只有在 T 远小于电离能的温度下研究才有意义一样,双原子气体也只有在 T 远小于分子离解能的条件下才可以这样考虑\footnote{举例来说,某些双原子分子的温度 \(I_{\text{diss}} / k\) 为: \(\mathrm{H}_{2}\) 52 000K, \(\mathrm{N}_{2}\) 113 000K, \(\mathrm{O}_{2}\) 59 000K, \(\mathrm{Cl}_{2}\) 29 000K, NO 61 000K, CO 98 000K.}.这种情况也就使得我们在配分函数中只需要考虑分子的电子基态谱项.
 
 我们从研究一种最重要的情形开始,此时气体分子在其电子基态上既没有自旋,也没有绕轴转动的轨道角动量 \((S=0,\Lambda=0)\);当然,这样的电子谱项不会具有精细结构.此外,必须区别由不同原子所构成的分子(包括由同一种元素的不同同位素所构成的情形在内)和由相同原子所构成的分子这两种情形,因为后一种情形具有某些特点. 在本节中我们将认为分子是由不同原子所构成的.
-
-\archivenote{① 各种原子的超精细结构间距相应的温度范围是从 0.1K 到 1.5K.}
+% 原注已归入引用处。
 
 % Source PDF p. 136
 大家知道,双原子分子的能级在通常的近似下由三个独立部分组成——电子能(其中也包括两个原子核在它们的平衡位置上的库仑相互作用能量,并且我们以两个孤立原子的能量之和作为计算电子能的起点)、转动能和原子核在分子内的振动能.对于单重态的电子谱项而言,可以把这些能级写成形式(参看第三卷§82)
@@ -17,16 +16,12 @@
 式中“转动的”和“振动的”配分函数决定于
 \begin{equation*}\archiveformula{Z_{\text{ rot }} = \sum_{K = 0}^{\infty} (2 K + 1) \exp \left[ - \frac{\hbar^{2}}{2 T I} K (K + 1) \right],}\tag{47.3}\label{eq:47.3}\end{equation*}
 \begin{equation*}\archiveformula{Z_{\mathrm{vib}} = \sum_{v = 0}^{\infty} \exp \left[ - \frac{\hbar \omega}{T} \left(v + \frac{1}{2}\right) \right],}\tag{47.4}\label{eq:47.4}\end{equation*}
-
 在 \(Z_{rot}\) 中的因子 \((2K+1)\) 是由于考虑到转动能级按角动量 K 的不同取向的简并化. 相应地, 自由能被表示为三部分之和的形式:
 \begin{equation*}\archiveformula{F = - N T \ln \left[ \frac{\mathrm{e} V}{N} \left(\frac{m T}{2 \pi \hbar^{2}}\right)^{3 / 2} \right] + F_{\text{ rot }} + F_{\text{ vib }} + N \varepsilon_{0}}\tag{47.5}\label{eq:47.5}\end{equation*}
-
 \((m=m_{1}+m_{2}\) 是分子的质量). 第一项可以称为“平动”部分 \(F_{tr}\) （因为它是由于分子的平动自由度而引起的），而
 \begin{equation*}\archiveformula{F_{\mathrm{rot}} = - N T \ln Z_{\mathrm{rot}}, \quad F_{\mathrm{vib}} = - N T \ln Z_{\mathrm{vib}}}\tag{47.6}\label{eq:47.6}\end{equation*}
-
 可以称为“转动”部分和“振动”部分. 平动部分总是可以表示为\eqref{eq:43.1}型的公式, 其常数热容为 \(c_{tr} = \frac{3}{2}\), 而化学常数为
 \begin{equation*}\archiveformula{\zeta_{\mathrm{tr}} = \frac{3}{2} \ln \frac{m}{2 \pi \hbar^{2}}.}\tag{47.7}\label{eq:47.7}\end{equation*}
-
 气体的总热容可以写成几项之和的形式：
 \begin{equation*}\archiveformula{c_{v} = c_{\mathrm{tr}} + c_{\mathrm{rot}} + c_{\mathrm{vib}}, \quad c_{p} = c_{\mathrm{tr}} + c_{\mathrm{rot}} + c_{\mathrm{vib}} + 1,}\tag{47.8}\label{eq:47.8}\end{equation*}
 其中的每一项分别相当于分子的平动的、转动的和原子在分子内振动的热激发.
@@ -34,22 +29,18 @@
 % Source PDF p. 137
 我们来计算自由能的转动部分. 如果温度是如此之高, 以至
 \begin{equation*}\archiveformula{T \gg \frac{\hbar^{2}}{2 I}}\end{equation*}
-
 (“转动量子” \(\frac{\hbar^{2}}{2I}\) 比T小得多\footnote{事实上，除了氢的两种同位素之外，这个条件对于所有的气体来说都是满足的。举例来说，几种分子的 \(\frac{\hbar^2}{2kl}\) 值为： \(\mathrm{H}_2\) \(85.4\mathrm{K}, \mathrm{D}_2\) \(43\mathrm{K}, \mathrm{HD}\) \(64\mathrm{K}, \mathrm{N}_2\) \(2.9\mathrm{K}, \mathrm{O}_2\) \(2.1\mathrm{K}, \mathrm{Cl}_2\) \(0.36\mathrm{K}, \mathrm{NO}\) \(2.4\mathrm{K}, \mathrm{HCl}\) \(15.2\mathrm{K}\)} ),那么在配分函数\eqref{eq:47.3}中只有K很大的那些项才起主要的作用.但是,当K值很大时,分子的转动是准经典的.因此在这种情形下,配分函数 \(Z_{rot}\) 可以用相应的经典积分来代替:
 \begin{equation*}\archiveformula{Z_{\mathrm{rot}} = \int \mathrm{e}^{- \frac{\varepsilon (M)}{T}} \mathrm{d} \tau_{\mathrm{rot}},}\tag{47.9}\label{eq:47.9}\end{equation*}
 式中 \(\varepsilon(M)\) 是转动动能的经典表达式, 它是角动量 \(M\) 的函数. 引入与分子一起转动的坐标系 \(\xi, \eta, \zeta\) ( \(\zeta\) 轴沿着分子的轴的方向), 并且注意到: 双原子分子具有两个转动自由度, 而直线型力学系统的转动角动量是与它的轴垂直的, 我们就可以写出:
 \begin{equation*}\archiveformula{\varepsilon (M) = \frac{1}{2 I} (M_{\xi}^{2} + M_{\eta}^{2}).}\end{equation*}
-
-体积元 \(\mathrm{d}\tau_{\mathrm{rot}}\) 是微分 \(\mathrm{d}M_{\xi}\mathrm{d}M_{\eta}\) 和对应于 \(M_{\xi}, M_{\eta}\) 的“广义坐标”微分（即绕 \(\xi\) 和 \(\eta\) 轴旋转的无限小角度） \(\mathrm{d}\varphi_{\xi}\mathrm{d}\varphi_{\eta}^{②}\) 的乘积再除以 \((2\pi \hbar)^{2}\). 但是绕 \(\xi\) 和 \(\eta\) 轴旋转的两个无限小角度的乘积不是别的，而就是第三个轴 \(\zeta\) 方向的立体角元 \(\mathrm{d}\sigma_{\zeta}\); 对立体角进行积分后得到 \(4\pi\). 因此，我们得到\footnote{\(Z_{\mathrm{rot}}\) 的这个值也可以用另一种方法来求得：考虑到配分函数\eqref{eq:47.3}中的 \(K\) 值很大，从而把对 \(K\) 的求和用对 \(K\) 的积分来代替，我们就求得：}：
+体积元 \(\mathrm{d}\tau_{\mathrm{rot}}\) 是微分 \(\mathrm{d}M_{\xi}\mathrm{d}M_{\eta}\) 和对应于 \(M_{\xi}, M_{\eta}\) 的“广义坐标”微分（即绕 \(\xi\) 和 \(\eta\) 轴旋转的无限小角度） \(\mathrm{d}\varphi_{\xi}\mathrm{d}\varphi_{\eta}^{②}\) 的乘积再除以 \((2\pi \hbar)^{2}\). 但是绕 \(\xi\) 和 \(\eta\) 轴旋转的两个无限小角度的乘积不是别的，而就是第三个轴 \(\zeta\) 方向的立体角元 \(\mathrm{d}\sigma_{\zeta}\); 对立体角进行积分后得到 \(4\pi\). 因此，我们得到\footnote{\(Z_{\mathrm{rot}}\) 的这个值也可以用另一种方法来求得：考虑到配分函数\eqref{eq:47.3}中的 \(K\) 值很大，从而把对 \(K\) 的求和用对 \(K\) 的积分来代替，我们就求得：\(Z_{\mathrm{rot}} \approx \int_0^\infty 2K\exp \left(-\frac{K^2\hbar^2}{2JT}\right)\mathrm{d}K = \frac{2TI}{\hbar^2}.\)}：
 \begin{equation*}\archiveformula{Z_{\mathrm{rot}} = \frac{4 \pi}{(2 \pi \hbar)^{2}} \iint_{- \infty}^{+ \infty} \exp \left[ - \frac{1}{2 T I} (M_{\xi}^{2} + M_{\eta}^{2}) \right] \mathrm{d} M_{\xi} \mathrm{d} M_{\eta} = \frac{2 I}{\hbar^{2}} T.}\end{equation*}
 由此得出自由能为
 \begin{equation*}\archiveformula{F_{\text{ rot }} = - N T \ln T - N T \ln \frac{2 I}{\hbar^{2}}.}\tag{47.10}\label{eq:47.10}\end{equation*}
+
 由此可见，当所考虑的温度不太低时，热容的转动部分是常数，并且等于 \(c_{\mathrm{rot}} = 1\) ，这同 \hyperref[sec:44]{\S~44} 中经典考虑所得到的普遍结果相符（每个转动自由度的贡献为 \(\frac{1}{2}\) ）。化学常数的转动部分等于 \(\zeta_{\mathrm{rot}} = \ln \frac{2I}{\hbar^2}\) 。在下面我们将看到：一个相当大的温度范围内， \(T >> \frac{\hbar^2}{2I}\) 的条件是满足的，而同时自由能的振动部分因而热容的振动部分都不出现. 在这个范围内, 双原子气体的热容等于 \(c_{v} = c_{\mathrm{tr}} + c_{\mathrm{rot}}\), 即
-
-\archivenote{\(Z_{\mathrm{rot}} \approx \int_0^\infty 2K\exp \left(-\frac{K^2\hbar^2}{2JT}\right)\mathrm{d}K = \frac{2TI}{\hbar^2}.\)}
-
+% 原注续文已归入引用处。
 \archivenote{② 必须注意:这种写法在某种意义下是有条件的,因为 \(d\varphi_{\xi}\) 和 \(d\varphi_{\eta}\) 不是任何轴位置函数的全微分.}
-
 % Source PDF p. 138
 \begin{equation*}\archiveformula{c_{v} = \frac{5}{2}, \quad c_{p} = \frac{7}{2}}\tag{47.11}\label{eq:47.11}\end{equation*}
 而化学常数 \(\zeta = \zeta_{\mathrm{tr}} + \zeta_{\mathrm{rot}}\) 为
@@ -57,15 +48,12 @@
 
 在相反的低温极限情形下，
 \begin{equation*}\archiveformula{T \ll \frac{\hbar^{2}}{2 I},}\end{equation*}
-
 保留和式中的头两项就足够了：
 \begin{equation*}\archiveformula{Z_{\text{ rot }} = 1 + 3 e^{- \frac{\hbar^{2}}{I T}},}\end{equation*}
-
 在这样的近似下我们得到的自由能为：
 \begin{equation*}\archiveformula{F_{\text{ rot }} = - 3 N T e^{- \frac{\hbar^{2}}{I T}}.}\tag{47.13}\label{eq:47.13}\end{equation*}
 由此得到熵为
 \begin{equation*}\archiveformula{S_{\text{ rot }} = \frac{3 N \hbar^{2}}{I T} e^{- \frac{\hbar^{2}}{I T}} \left(1 + \frac{I T}{\hbar^{2}}\right),}\tag{47.14}\label{eq:47.14}\end{equation*}
-
 比热为
 \begin{equation*}\archiveformula{c_{\mathrm{rot}} = 3 N \left(\frac{\hbar^{2}}{I T}\right)^{2} \mathrm{e}^{- \frac{\hbar^{2}}{I T}}.}\tag{47.15}\label{eq:47.15}\end{equation*}
 由此可见，气体转动部分的熵和比热在 \(T \to 0\) 时基本上按指数规律趋向于零。因此，在低温下双原子气体的行为就像单原子气体的行为一样；无论是它的比热的值还是它的化学常数的值都与粒子质量为 \(m\) 的单原子气体所具有的值一样。

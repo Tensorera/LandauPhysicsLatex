@@ -2,22 +2,18 @@
 
 % Source PDF p. 79
 为了求得对玻尔兹曼方程的第一校正项, 我们必须回到 \hyperref[sec:16]{\S~16} 中这些项被忽略之处, 并通过计及气态参量的高一阶项以增加计算准确度. 首先, \eqref{eq:16.9} 中曾经省略了含有三粒子关联 \(f^{(3)}\) 的项, 因此三粒子碰撞不在考虑之列. 而且, 在将碰撞积分 \eqref{eq:16.12} 变换至最终形式 \eqref{eq:16.16} 时, 我们忽略了分布函数超过距离 \(\sim d\) 和时间 \(\sim d / \bar{v}\) 范围以外的变化; 对碰撞从而被认为是发生在单一点上的“局域”事件. 现在我们必须考虑到这两种本源的校正: 三粒子碰撞以及对碰撞的
-
-\archivenote{① 极限 \(z = \pm \infty\) 要理解为距离远大于 \(d\) 但远小于平均自由程 \(l\) (如果照字义来看待. 结果会为零，因为在气体所占据区域之外 \(f \equiv 0\) ). 出现这种情况是由于从\eqref{eq:16.12}变为\eqref{eq:16.14}时应用了方程\eqref{eq:16.13}，而该方程仅在粒子经历下一次碰撞前才是正确的.}
-
+% 原注已归入引用处。
 % Source PDF p. 80
 “非局域性”.
 
 在一级近似下，方程级列终止在第二个方程，它把 \(f^{(2)}\) 和 \(f^{(3)}\) 联系起来。在二级近似下，我们必须探究第三个方程，它把 \(f^{(3)}\) 和 \(f^{(4)}\) 联系起来，以类似于一级近似在\eqref{eq:16.9}中省略 \(f^{(3)}\) 项的方式省略掉 \(f^{(4)}\) 项。于是方程变为
 \begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} f^{(3)} \left(t, \tau_{1}, \tau_{2}, \tau_{3}\right) = 0,}\tag{17.1}\label{eq:17.1}\end{equation*}
-
 相当于早先对 \(f^{(2)}\) 的方程\eqref{eq:16.10}; 假设\eqref{eq:17.1}中的变量 \(\tau_{1}, \tau_{2}, \tau_{3}\) 在三体问题中按照运动方程随时间而变化; 再次假设粒子间的对相互作用\footnote{与一级近似大不相同(比较63页的脚注①)，这个假设对处理方法的一般性设置了一些限制，因为在三体碰撞中可能有三体相互作用效应(即在哈密顿函数中形式为 \(U(r_{2}-r_{1},r_{3}-r_{1})\) 的项的效应)它并不能简化为对相互作用.}. 利用碰撞前粒子的统计独立性, \eqref{eq:17.1}的解是
 \begin{equation*}\archiveformula{f^{(3)} \left(t, \tau_{1}, \tau_{2}, \tau_{3}\right) = f^{(1)} \left(t_{0}, \tau_{10}\right) f^{(1)} \left(t_{0}, \tau_{20}\right) f^{(1)} \left(t_{0}, \tau_{30}\right).}\tag{17.2}\label{eq:17.2}\end{equation*}
 这里的量 \(t_0, \tau_{a0} (a = 1,2,3)\) 具有像\eqref{eq:16.11}中那样相同的意义， \(\tau_{a0} = \tau_{a0} (t,\allowbreak t_0,\allowbreak \tau_1,\allowbreak \tau_2,\allowbreak \tau_3)\) 是粒子在时刻 \(t_0\) 必须具有的坐标和动量值，以便在时刻 \(t\) 达到相空间中特定点 \(\tau_1, \tau_2, \tau_3\) 。与\eqref{eq:16.11}的唯一差别是，现在 \(\tau_{a0} = (\boldsymbol{r}_{a0},\allowbreak \boldsymbol{p}_{a0})\) 是三体（而非二体）问题中的初始坐标和动量，假定这个问题原则上已解出\footnote{当然,实际上对于三体问题,仅在例如硬球的少数情况才能给出解析解.}。
 
 为了写下和变换后继的公式,方便的是定义一个算符 \(\hat{S}_{123}\), 它作用于变量为 \(\tau_{1}, \tau_{2}, \tau_{3}\) (属于三体问题中三个粒子) 的函数, 其结果是使这些变量按照下列方式
 \begin{equation*}\archiveformula{\begin{array}{r l}\boldsymbol{r}_{a}&\rightarrow \tilde{\boldsymbol{r}}_{a} = \boldsymbol{r}_{a 0} + \frac{\boldsymbol{p}_{a 0}}{m} (t - t_{0}),\\\boldsymbol{p}_{a}&\rightarrow \tilde{\boldsymbol{p}}_{a} = \boldsymbol{p}_{a 0}\end{array}}\tag{17.3}\label{eq:17.3}\end{equation*}
-
 变换. 类似地, 算符 \(\hat{S}_{12}\) 将作用于变量 \(\tau_{1}, \tau_{2}\) (属于二体问题中的两个粒子) 的函数而导致这种变换. 变换 \eqref{eq:17.3} 的一个重要性质是, 对于时间 \(t - t_{0} >> d / \bar{v}\), 它不再与时间有关. 的确, 对于这种 \(t - t_{0}\), 粒子相离很远, 以恒定速度 \(\boldsymbol{v}_{a0} = \boldsymbol{p}_{a0} / m\) 自由运动, \(\boldsymbol{r}_{a0}\) 的值随时间的变化为 \(\mathrm{const} - \boldsymbol{v}_{a0}(t - t_{0})\), 在 \eqref{eq:17.3} 中失去了对时间的依存性. 而且, 如果粒子间没有相互作用, 变换 \eqref{eq:17.3} 会化为恒等式: 在不论何时总是自由运动的情况下, 右边恒等于左边. 根据同样理由, 如果粒子中的一个, 例如粒子 1, 并不与粒子 2 和 3 发生相互作用, 则 \(\hat{S}_{123} \equiv \hat{S}_{23}\); 算符 \(\hat{S}_{12}\) 和 \(\hat{S}_{13}\) 于是简化为 1. 因此, 很显然, 如果三个粒子中任何一个并不与其余两个发生相互作用, 算符
 % Source PDF p. 81
 \begin{equation*}\archiveformula{\hat{G}_{123} = \hat{S}_{123} - \hat{S}_{12} - \hat{S}_{13} - \hat{S}_{23} + 2}\tag{17.4}\label{eq:17.4}\end{equation*}
@@ -27,30 +23,24 @@
 \begin{equation*}\archiveformula{\begin{array}{r l} f^{(3)} (t, \tau_{1}, \tau_{2}, \tau_{3}) & = \hat{S}_{123} \widetilde {f}^{(1)} (t, t_{0}, \tau_{1}) \times \\ & \times \widetilde {f}^{(1)} (t, t_{0}, \tau_{2}) \widetilde {f}^{(1)} (t, t_{0}, \tau_{3}), \end{array}}\tag{17.5}\label{eq:17.5}\end{equation*}
 其中
 \begin{equation*}\archiveformula{\widetilde {f}^{(1)} (t, t_{0}, \tau) = f^{(1)} \left(t_{0}, r - \frac{\boldsymbol{p}}{m} (t - t_{0}), \boldsymbol{p}\right)}\tag{17.6}\label{eq:17.6}\end{equation*}
-
 \((f^{(1)}\) 中自变量 r 的移动补偿了归因于算符 \(\hat{S}_{123}\) 的相应移动).
 
 双粒子分布函数 \(f^{(2)}\) 通过将函数 \(f^{(3)}\) 对变量 \(\tau_{3}\) 积分求得，而 \(f^{(3)}\) 对 \(\tau_{2}\) 和 \(\tau_{3}\) 的积分给出分布函数 \(f^{(1)}\) ：
 \begin{equation*}\archiveformula{f^{(2)} (t, \tau_{1}, \tau_{2}) = \int f^{(3)} (t, \tau_{1}, \tau_{2}, \tau_{3}) \mathrm{d} \tau_{3},}\tag{17.7}\label{eq:17.7}\end{equation*}
 \begin{equation*}\archiveformula{f^{(1)} (t, \tau_{1}) = \int f^{(3)} (t, \tau_{1}, \tau_{2}, \tau_{3}) \mathrm{d} \tau_{2} \mathrm{d} \tau_{3}.}\tag{17.8}\label{eq:17.8}\end{equation*}
-
 随后计算的目的是要通过从这两个方程(用\eqref{eq:17.5}的 \(f^{(3)}\) )消去 \(\tilde{f}^{(1)}\) ，从而以所需准确度将 \(f^{(2)}\) 用 \(f^{(1)}\) 来表达。然后，将这个表达式代入\eqref{eq:16.7}，它本身是严格的，我们得出所寻求的动理方程。
 
 为实现这个程序,我们首先对积分\eqref{eq:17.8}进行变换,用\eqref{eq:17.4}的算符 \(\hat{G}_{123}\) 来表达\eqref{eq:17.5}中的算符 \(\hat{S}_{123}\). 注意到(基于分子总数守恒的)显然等式:
 \begin{equation*}\archiveformula{\begin{array}{c} \int \widetilde {f}^{(1)} (t, t_{0}, \tau) \mathrm{d} \tau = \int f^{(1)} (t_{0}, \tau) \mathrm{d} \tau = 1, \\ \int \widehat {S}_{12} \widetilde {f}^{(1)} (t, t_{0}, \tau_{1}) \widetilde {f}^{(1)} (t, t_{0}, \tau_{2}) \mathrm{d} \tau_{1} \mathrm{d} \tau_{2} = 1, \end{array}}\end{equation*}
-
 我们得到
 \begin{equation*}\archiveformula{\begin{array}{l} f^{(1)} (t, \tau_{1}) = \widetilde {f}^{(1)} (t, t_{0}, \tau_{1}) + 2 \int \left\{\left(\hat{S}_{12} - 1\right) \widetilde {f}^{(1)} (t, t_{0}, \tau_{1}) \widetilde {f}^{(1)} (t, t_{0}, \tau_{2}) \right\} d \tau_{2} + \\ + \int \left\{\hat{G}_{123} \widetilde {f}^{(1)} (t, t_{0}, \tau_{1}) \widetilde {f}^{(1)} (t, t_{0}, \tau_{2}) \widetilde {f}^{(1)} (t, t_{0}, \tau_{3}) \right\} d \tau_{2} d \tau_{3}. \end{array}}\tag{17.9}\label{eq:17.9}\end{equation*}
-
 这个方程可以用逐步求近法进行求解，记住 \(\hat{S}_{12} - 1\) 是一阶小而 \(\hat{G}_{123}\) 是二阶小；与\eqref{eq:16.9}右边的估计进行比较。在零级近似， \(\tilde{f}^{(1)}(t,\allowbreak t_0,\allowbreak \tau_1) = f_1^{(1)}(t,\allowbreak \tau_1)\) 。在其次两组近似，
 % Source PDF p. 82
 \begin{equation*}\archiveformula{\begin{array}{l} \tilde{f}^{(1)} (t, t_{0}, \tau_{1}) = f^{(1)} (t, \tau_{1}) - 2 \int \left\{\left(\hat{S}_{12} - 1\right) f^{(1)} (t, \tau_{1}) f^{(1)} (t, \tau_{2}) \right\} d \tau_{2} - \\ - \int \left\{\left[ \hat{G}_{123} - 4 (\hat{S}_{12} - 1) (\hat{S}_{13} + \hat{S}_{23} - 2) \right] f^{(1)} (t, \tau_{1}) f^{(1)} (t, \tau_{2}) f^{(1)} (t, \tau_{3}) \right\} d \tau_{2} d \tau_{3}. \end{array}}\end{equation*}
-
 现在还需把这个表达式代入\eqref{eq:17.5}，然后代入\eqref{eq:17.7}，并且仅保留不高于二阶小 \(\sim (\hat{S}_{12} - 1)^2\) 和 \(\sim \hat{G}_{123}\) 的项．最后结果是
 \begin{equation*}\archiveformula{\begin{array}{c} f^{(2)} (t, \tau_{1}, \tau_{2}) = \hat{S}_{12} f^{(1)} (t, \tau_{1}) f^{(1)} (t, \tau_{2}) + \\ + \int \{\hat{R}_{123} f^{(1)} (t, \tau_{1}) f^{(1)} (t, \tau_{2}) f^{(1)} (t, \tau_{3}) \} \mathrm{d} \tau_{3}, \end{array}}\tag{17.10}\label{eq:17.10}\end{equation*}
 其中
 \begin{equation*}\archiveformula{\hat{R}_{123} = \hat{S}_{123} - \hat{S}_{12} \hat{S}_{13} - \hat{S}_{12} \hat{S}_{23} + \hat{S}_{12}.}\tag{17.11}\label{eq:17.11}\end{equation*}
-
 必须强调 \(S\) 算符在其乘积中的次序是值得注意的。例如，算符 \(\hat{S}_{12}\hat{S}_{23}\) 首先作变量变换 \(\tau_{1},\tau_{2},\tau_{3}\rightarrow \tau_{1},\tilde{\tau}_{2}(\tau_{2},\tau_{3})\tilde{\tau}_{3}(\tau_{2},\tau_{3})\) ，函数 \(\tilde{\tau}_{2,3}(\tau_2,\tau_3)\) 应由相互作用着的粒子2和3的运动方程确定；然后变量再经受变换 \(\tau_{1},\tau_{2},\tau_{3}\rightarrow \tilde{\tau}_{1}(\tau_{1},\tau_{2})\) \(\tilde{\tau}_2(\tau_1,\tau_2),\tau_3\) ，现在其中函数 \(\tilde{\tau}_{1,2}(\tau_1,\tau_2)\) 由一对相互作用着的粒子1和2的运动问题来确定。
 
 现在将\eqref{eq:17.10}代入\eqref{eq:16.7}并到处将函数 \(f^{(1)}\) 变换至 \(f = \mathcal{N}f^{(1)}\) ，我们求得下列形式的动理方程\footnote{推导对玻尔兹曼方程的校正项的方法，早已由博戈留波夫（H. H. Богoloubov(1946)）指出。后来格林(M. S. Green(1956))首先给出这些项的最终形式。}
@@ -66,7 +56,6 @@
 % Source PDF p. 83
 \begin{equation*}\archiveformula{\hat{S}_{12} \boldsymbol{r}_{1} = \hat{S}_{12} \left(\frac{\boldsymbol{r}_{1} + \boldsymbol{r}_{2}}{2} + \frac{\boldsymbol{r}_{1} - \boldsymbol{r}_{2}}{2}\right) = \boldsymbol{r}_{1} + \frac{\boldsymbol{r}_{2} - \boldsymbol{r}_{1}}{2} - \frac{1}{2} \hat{S}_{12} (\boldsymbol{r}_{2} - \boldsymbol{r}_{1}),}\end{equation*}
 \begin{equation*}\archiveformula{\hat{S}_{12} \boldsymbol{r}_{2} = \boldsymbol{r}_{1} + \frac{\boldsymbol{r}_{2} - \boldsymbol{r}_{1}}{2} + \frac{1}{2} \hat{S}_{12} (\boldsymbol{r}_{2} - \boldsymbol{r}_{1}).}\end{equation*}
-
 现在,展开函数
 \begin{equation*}\archiveformula{\begin{array}{r l} & \hat{S}_{12} f (t, \boldsymbol{r}_{1}, \boldsymbol{p}_{1}) = f (t, \hat{S}_{12} \boldsymbol{r}_{1}, \boldsymbol{p}_{10}), \\ & \hat{S}_{12} f (t, \boldsymbol{r}_{2}, \boldsymbol{p}_{2}) = f (t, \hat{S}_{12} \boldsymbol{r}_{2}, \boldsymbol{p}_{20}) \end{array}}\end{equation*}
 为 \(r_2 - r_1\) 的幂直至一阶项，我们得到
@@ -74,14 +63,12 @@
 其中
 \begin{equation*}\archiveformula{C_{0}^{(2)} \left(f (t, \boldsymbol{r}_{1}, \boldsymbol{p}_{1})\right) = \int \frac{\partial U_{12}}{\partial \boldsymbol{r}_{1}} \cdot \frac{\partial}{\partial \boldsymbol{p}_{1}} \{f (t, \boldsymbol{r}_{1}, \boldsymbol{p}_{10}) f (t, \boldsymbol{r}_{2}, \boldsymbol{p}_{20}) \} \mathrm{d} \tau_{2},}\tag{17.16}\label{eq:17.16}\end{equation*}
 \begin{equation*}\archiveformula{\begin{array}{r l} C_{1}^{(2)} \left(f (t, \boldsymbol{r}_{1}, \boldsymbol{p}_{1})\right) & = \frac{1}{2} \int \frac{\partial U_{12}}{\partial \boldsymbol{r}_{1}} \cdot \frac{\partial}{\partial \boldsymbol{p}_{1}} \left\{\left(\boldsymbol{r}_{2} - \boldsymbol{r}_{1}\right) \frac{\partial}{\partial \boldsymbol{r}_{1}} f (t, \boldsymbol{r}_{1}, \boldsymbol{p}_{10}) f (t, \boldsymbol{r}_{2}, \boldsymbol{p}_{20}) + \right. \\ & \left. + \left[ f (t, \boldsymbol{r}_{1}, \boldsymbol{p}_{10}) \frac{\partial}{\partial \boldsymbol{r}_{1}} f (t, \boldsymbol{r}_{1}, \boldsymbol{p}_{20}) - f (t, \boldsymbol{r}_{1}, \boldsymbol{p}_{20}) \frac{\partial}{\partial \boldsymbol{r}_{1}} f (t, \boldsymbol{r}_{1}, \boldsymbol{p}_{10}) \right] \cdot \hat{S}_{12} (\boldsymbol{r}_{2} - \boldsymbol{r}_{1}) \right\} d \tau_{2}, \end{array}}\tag{17.17}\label{eq:17.17}\end{equation*}
-
 对 \(r_{1}\) 的导数是在恒定 \(p_{10}\) 或 \(p_{20}\) 下取值.
 
 积分\eqref{eq:17.16}与\eqref{eq:16.12}相同\footnote{表达式\eqref{eq:17.16}与\eqref{eq:16.12}的差别在于函数 \(f\) 的自变量中的 \(t_0\) 用 \(t\) 来替换。然而，替换后反正一样有\eqref{eq:16.13}右边的等式，因为对 \(\pmb{r}_1, \pmb{r}_2, \pmb{p}_1, \pmb{p}_2\) 的依赖性仅通过 \(\pmb{p}_{10}\) 和 \(\pmb{p}_{20}\) 而进入，而后者是运动积分。};在\hyperref[sec:16]{\S~16}中曾经阐明,怎样(通过完成对空间坐标的三个积分之中的一个而)将这个积分化至寻常的玻尔兹曼形式.
 
 现在让我们考虑三体碰撞积分\eqref{eq:17.14}. 为了使这个积分中包括“非局域性”, 应该要超过所假设的准确度, 因为积分本身是小校正. 因此, 在三个函数 \(f\) 的自变量中, 所有径矢 \(\pmb{r}_1, \pmb{r}_2, \pmb{r}_3\) 都被取作为相同的 \(\pmb{r}_1\), 而且我们必须假设算符 \(\hat{R}_{123}\) 并不作用于这些变量上\footnote{为了避免误解必须强调, 这些简化并不意味着被积表达式不再依赖于 \(r_2\) 和 \(r_3\), 对这些变量的依存性通过 \(S\) 算符仍然出现, \(S\) 算符将动量 \(\pmb{p}_a\) 变换成函数 \(\pmb{p}_a(\pmb{r}_1,\allowbreak \pmb{r}_2,\allowbreak \pmb{r}_3,\allowbreak \pmb{p}_1,\allowbreak \pmb{p}_2,\allowbreak \pmb{p}_3)\).}:
 \begin{equation*}\archiveformula{\begin{array}{r l} & C^{(3)} \left(f (t, \boldsymbol{r}_{1}, \boldsymbol{p}_{1})\right) = \\ & = \frac{1}{\mathcal{N}} \int \frac{\partial U_{12}}{\partial \boldsymbol{r}_{1}} \cdot \frac{\partial}{\partial \boldsymbol{p}_{1}} \{\hat{R}_{123} f (t, \boldsymbol{r}_{1}, \boldsymbol{p}_{1}) f (t, \boldsymbol{r}_{1}, \boldsymbol{p}_{2}) f (t, \boldsymbol{r}_{1}, \boldsymbol{p}_{3}) \} \mathrm{d} \tau_{2} \mathrm{d} \tau_{3}. \end{array}}\tag{17.18}\label{eq:17.18}\end{equation*}
-
 % Source PDF p. 84
 其次让我们稍微详细地来考察算符 \(\hat{R}_{123}\) 的结构，以便阐明积分\eqref{eq:17.18}所考虑到的碰撞过程的性质.
 
@@ -96,5 +83,4 @@
 \archiveimage{0.197}{p0084-1476.jpg}\archivecaption{(c)}
 
 如同在 \hyperref[sec:16]{\S~16} 中对积分 \(C_0^{(2)}\) 进行变换那样, 三体碰撞积分中同样能完成对坐标的六重积分之一, 因此经变换后, 相互作用势 \(U_{12}\) 不再显式地在公式中出现\footnote{格林的一篇文章(M. S. Green, Phys. Rev., 136A(1964), 905)中完成了这种变换.}.
-
 \archivenote{① 同时，算符 \(\hat{R}_{123}\) （与算符 \(\hat{G}_{123}\) 不同！）对所有两个对碰撞的序列为零。例如，对于由碰撞 \(2 - 3\) 和 \(1 - 2\) 组成的过程，我们应该有 \(\hat{S}_{123} = \hat{S}_{12}\hat{S}_{23},\hat{S}_{13} = 1\) ，所以 \(\hat{R}_{123} = 0\)}

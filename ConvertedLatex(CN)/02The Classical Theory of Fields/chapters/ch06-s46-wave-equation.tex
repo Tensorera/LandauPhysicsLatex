@@ -4,7 +4,6 @@
 真空中的电磁场可由 \(\rho = 0, j = 0\) 的麦克斯韦方程来决定，我们将这些方程再写一次：
 \begin{equation*}\archiveformula{\operatorname{rot} \boldsymbol{E} = - \frac{1}{c} \frac{\partial \boldsymbol{H}}{\partial t}, \quad \operatorname{div} \boldsymbol{H} = 0,}\tag{46.1}\label{eq:46.1}\end{equation*}
 \begin{equation*}\archiveformula{\operatorname{rot} \boldsymbol{H} = \frac{1}{c} \frac{\partial \boldsymbol{E}}{\partial t}, \quad \operatorname{div} \boldsymbol{E} = 0.}\tag{46.2}\label{eq:46.2}\end{equation*}
-
 这些方程具有不为零的解. 这就是说, 即使没有任何电荷, 电磁场也能存在.
 
 在没有电荷存在的真空中所出现的电磁场称为电磁波. 我们现在来研究这种场的特性.
@@ -13,55 +12,44 @@
 
 我们现在来推导决定电磁波势的方程.
 
-我们已经知道，由于势的非单值性，我们总可以使之满足某一附加条件。根据这点，我们可以这样来选择电磁波的势，使标势满足方程：
+我们已经知道，由于势的非单值性\termEN{ambiguity}，我们总可以使之满足某一附加条件。根据这点，我们可以这样来选择电磁波的势，使标势满足方程：
 \begin{equation*}\archiveformula{\varphi = 0.}\tag{46.3}\label{eq:46.3}\end{equation*}
-
 这时，
 \begin{equation*}\archiveformula{\boldsymbol{E} = - \frac{1}{c} \frac{\partial \boldsymbol{A}}{\partial t}, \quad \boldsymbol{H} = \operatorname{rot} \boldsymbol{A}.}\tag{46.4}\label{eq:46.4}\end{equation*}
-
 将这两个式子代入方程\eqref{eq:46.2}的第一个，得到
 \begin{equation*}\archiveformula{\operatorname{rot} \operatorname{rot} \boldsymbol{A} = - \Delta \boldsymbol{A} + \operatorname{grad} \operatorname{div} \boldsymbol{A} = - \frac{1}{c^{2}} \frac{\partial^{2} \boldsymbol{A}}{\partial t^{2}}.}\tag{46.5}\label{eq:46.5}\end{equation*}
 
 % Source PDF p. 135
 虽然我们已经对势加上了一个附加条件，矢势 \(\pmb{A}\) 却仍未被完全唯一地确定。就是说，我们可以将一个与时间无关的任意函数的梯度加在 \(\pmb{A}\) 上（这时不改变 \(\varphi\) ）。就特例言之，我们可以这样选择电磁波的势，使
 \begin{equation*}\archiveformula{\operatorname{div} \boldsymbol{A} = 0.}\tag{46.6}\label{eq:46.6}\end{equation*}
-
 实际上，将\eqref{eq:46.4}代入 \(\operatorname{div} E = 0\) 内，得到
 \begin{equation*}\archiveformula{\operatorname{div} \frac{\partial \boldsymbol{A}}{\partial t} = \frac{\partial}{\partial t} \operatorname{div} \boldsymbol{A} = 0,}\end{equation*}
-
 这就是说， \(\operatorname{div} \mathbf{A}\) 与时间无关，而仅是坐标的函数。将一个适当的、与时间无关的函数的梯度加到 \(\mathbf{A}\) 上，我们总可以使 \(\operatorname{div} \mathbf{A} = 0\) 。
 
 方程\eqref{eq:46.5}现在变为
 \begin{equation*}\archiveformula{\Delta \boldsymbol{A} - \frac{1}{c^{2}} \frac{\partial^{2} \boldsymbol{A}}{\partial t^{2}} = 0.}\tag{46.7}\label{eq:46.7}\end{equation*}
-
-这就是确定电磁波的势的方程. 这个方程称为达朗贝尔方程或波动方程 ①.
+这就是确定电磁波的势的方程. 这个方程称为达朗贝尔方程\termEN{d'Alembert equation}或波动方程\termEN{wave equation} \footnote{波动方程有时可以写成 \(\square A = 0\) ，式中\begin{equation*}\archiveformula{\square = - \frac{\partial^{2}}{\partial x_{i} \partial x^{i}} = \Delta - \frac{1}{c^{2}} \frac{\partial^{2}}{\partial t^{2}}}\end{equation*}称为达朗贝尔算符\termEN{d'Alembertian operator}.}.
 
 将算符 rot 及 \(\partial/\partial t\) 应用于 \eqref{eq:46.7}，我们可以证明电场 E 及磁场 H 满足同一个波动方程.
 
 我们来用四维形式将波动方程再推导一遍. 对于不存在电荷的场, 第二对麦克斯韦方程可以写成形式
 \begin{equation*}\archiveformula{\frac{\partial F^{i k}}{\partial x^{k}} = 0}\end{equation*}
-
 （这就是 \(j^i = 0\) 的方程\eqref{eq:30.2}），代入用势表达的 \(F^{ik}\)
 \begin{equation*}\archiveformula{F^{i k} = \frac{\partial A^{k}}{\partial x_{i}} - \frac{\partial A^{i}}{\partial x_{k}},}\end{equation*}
-
 我们得到
 \begin{equation*}\archiveformula{\frac{\partial^{2} A^{k}}{\partial x_{i} \partial x^{k}} - \frac{\partial^{2} A^{i}}{\partial x_{k} \partial x^{k}} = 0.}\tag{46.8}\label{eq:46.8}\end{equation*}
 
 给势加上附加条件：
 \begin{equation*}\archiveformula{\frac{\partial A^{k}}{\partial x^{k}} = 0}\tag{46.9}\label{eq:46.9}\end{equation*}
-
-（这个条件称为洛伦兹条件，选取满足这个条件的势就说是取洛伦兹规范）. 于是\eqref{eq:46.8}式第一项为零，留下
+（这个条件称为洛伦兹条件\termEN{Lorentz condition}，选取满足这个条件的势就说是取洛伦兹规范\termEN{Lorentz gauge}）. 于是\eqref{eq:46.8}式第一项为零，留下
 \begin{equation*}\archiveformula{\frac{\partial^{2} A^{i}}{\partial x_{k} \partial x^{k}} \equiv g^{k l} \frac{\partial^{2} A^{i}}{\partial x^{k} \partial x^{l}} = 0.}\tag{46.10}\label{eq:46.10}\end{equation*}
 
-① 波动方程有时可以写成 \(\square A = 0\) ，式中
-\begin{equation*}\archiveformula{\square = - \frac{\partial^{2}}{\partial x_{i} \partial x^{i}} = \Delta - \frac{1}{c^{2}} \frac{\partial^{2}}{\partial t^{2}}}\end{equation*}
-
-称为达朗贝尔算符.
-
+% 原注已归入引用处。
+% 原注已归入引用处。
+% 原注已归入引用处。
 % Source PDF p. 136
-这就是写成四维形式的波动方程①.
+这就是写成四维形式的波动方程\footnote{应当提及，条件\eqref{eq:46.9}还是没有唯一决定势的选择。我们可以给 \(\pmb{A}\) 加上一项 \(\operatorname{grad} f\) 再从 \(\varphi\) 减去一项 \(\frac{1}{c} \frac{\partial f}{\partial t}\) ，这里函数 \(f\) 不是任意的，但必须满足方程 \(\square f = 0\) 。}.
 
 条件\eqref{eq:46.9}的三维形式是：
 \begin{equation*}\archiveformula{\frac{1}{c} \frac{\partial \varphi}{\partial t} + \operatorname{div} \mathbf{A} = 0.}\tag{46.11}\label{eq:46.11}\end{equation*}
-
 它比早先使用的条件 \(\varphi = 0\) 和 \(\operatorname{div} A = 0\) 更为一般；满足这些条件的势也满足\eqref{eq:46.11}。但与它们不同，洛伦兹条件具有相对论不变的特性：在一个参考系中满足它的势在任何其他参考系也满足它（而如果变换参考系，条件\eqref{eq:46.6}一般说来就破坏了）。

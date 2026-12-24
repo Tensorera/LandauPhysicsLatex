@@ -8,26 +8,20 @@ If this condition holds, we can introduce the idea of rays, these being lines su
 
 Let us derive the basic equation of geometrical acoustics, which determines the direction of the rays. We write the wave velocity potential as
 \begin{equation*}\archiveformula{\phi = a e^{i \psi}.}\tag{67.1}\label{eq:67.1}\end{equation*}
-
 In the case where the wave is not plane but geometrical acoustics can be applied, the amplitude a is a slowly varying function of the coordinates and the time, while the wave phase \(\psi\) is “almost linear” (we recall that in a plane wave \(\psi = k \cdot r - \omega t + \alpha\), with constant k and \(\omega\) ). Over small regions of space and short intervals of time, the phase \(\psi\) may be expanded in series; up to terms of the first order we have
-\begin{equation*}\archiveformula{\psi = \psi_{0} + \mathbf{r} \cdot \mathbf{g r a d} \psi + t \partial \psi / \partial t.}\end{equation*}
-
+\begin{equation*}\archiveformula{\psi = \psi_{0} + \mathbf{r} \cdot \operatorname{grad} \psi + t \partial \psi / \partial t.}\end{equation*}
 In accordance with the fact that, in any small region of space (and during short intervals of time), the wave may be regarded as plane, we define the wave vector and the frequency at each point as
 \begin{equation*}\archiveformula{\mathbf{k} = \partial \psi / \partial \mathbf{r} \equiv \operatorname{grad} \psi , \quad \omega = - \partial \psi / \partial t.}\tag{67.2}\label{eq:67.2}\end{equation*}
-
 The quantity \(\psi\) is called the eikonal.
 
 In a sound wave we have \(\omega^2 / c^2 = k^2 = k_x^2 + k_y^2 + k_z^2\). Substituting \eqref{eq:67.2}, we obtain the basic equation of geometrical acoustics:
 \begin{equation*}\archiveformula{\left(\frac{\partial \psi}{\partial x}\right)^{2} + \left(\frac{\partial \psi}{\partial y}\right)^{2} + \left(\frac{\partial \psi}{\partial z}\right)^{2} - \frac{1}{c^{2}} \left(\frac{\partial \psi}{\partial t}\right)^{2} = 0.}\tag{67.3}\label{eq:67.3}\end{equation*}
-
 If the fluid is not homogeneous, the coefficient \(1 / c^2\) is a function of the coordinates.
 
 As we know from mechanics, the motion of material particles can be determined by means of the Hamilton–Jacobi equation, which, like \eqref{eq:67.3}, is a first-order partial differential equation. The quantity analogous to \(\psi\) is the action S of the particle, and the derivatives of the action determine the momentum \(p = \partial S/\partial r\) and the Hamilton's function (the energy) \(H = -\partial S/\partial t\) of the particle; these formulae are similar to \eqref{eq:67.2}. We know, also, that the Hamilton–Jacobi equation is equivalent to Hamilton's equations
 \begin{equation*}\archiveformula{\dot{\mathbf{p}} = - \partial H / \partial \mathbf{r}, \quad \mathbf{v} \equiv \dot{\mathbf{r}} = \partial H / \partial \mathbf{p}.}\end{equation*}
-
 From the above analogy between the mechanics of a material particle and geometrical acoustics, we can write down similar equations for rays:
 \begin{equation*}\archiveformula{\dot{\mathbf{k}} = - \partial \omega / \partial \mathbf{r}, \quad \dot{\mathbf{r}} = \partial \omega / \partial \mathbf{k}.}\tag{67.4}\label{eq:67.4}\end{equation*}
-
 In a homogeneous isotropic medium \(\omega = ck\) with c constant, so that \(\dot{k} = 0, \dot{r} = cn\) (n being a unit vector in the direction of k), i.e. the rays are propagated in straight lines with a constant frequency \(\omega\), as we should expect.
 
 % Source PDF p. 274
@@ -35,24 +29,21 @@ The frequency, of course, remains constant along a ray in all cases where the pr
 
 In steady propagation of sound in an inhomogeneous medium at rest \(\omega = ck\), where \(c\) is a given function of the coordinates. The equations \eqref{eq:67.4} give
 \begin{equation*}\archiveformula{\dot{\mathbf{r}} = c \mathbf{n}, \quad \dot{\mathbf{k}} = - k \operatorname{grad} c.}\tag{67.5}\label{eq:67.5}\end{equation*}
-
-The magnitude of the vector k varies along a ray simply according to \(k = \omega/c\) (with \(\omega\) constant). To determine the change in direction of n we put \(k = \omega n/c\) in the second of \eqref{eq:67.5}: \(\omega n/c - (\omega n/c^{2})(\mathbf{r} \cdot \mathbf{grad} c) = -k \,\allowbreak \mathbf{grad} c\), whence dn/dt = -grad c + n(n·grad c). Introducing the element of length along the ray dl = c dt, we can rewrite this equation
+The magnitude of the vector k varies along a ray simply according to \(k = \omega/c\) (with \(\omega\) constant). To determine the change in direction of n we put \(k = \omega n/c\) in the second of \eqref{eq:67.5}: \((\omega/c)\dot{\mathbf n}-(\omega/c^2)\mathbf n(\dot{\mathbf r}\cdot\operatorname{grad}c)=-k\operatorname{grad}c\), whence dn/dt = -grad c + n(n·grad c). Introducing the element of length along the ray dl = c dt, we can rewrite this equation
 \begin{equation*}\archiveformula{\mathrm{dn} / \mathrm{dl} = - (1 / c) \operatorname{grad} c + \mathbf{n} (\mathbf{n} \cdot \operatorname{grad} c) / c.}\tag{67.6}\label{eq:67.6}\end{equation*}
+This equation determines the form of the rays, with \(\mathbf n\) the unit tangent\footnote{If \(\mathbf N\) is the principal normal and \(R\) the curvature radius, then \(1/R=-\mathbf N\cdot\operatorname{grad}c/c\). The rays bend toward smaller \(c\).}.
 
-This equation determines the form of the rays; n is a unit vector tangential to a ray. † If equation \eqref{eq:67.3} is solved, and the eikonal \(\psi\) is a known function of coordinates and time, we can then find also the distribution of sound intensity in space. In steady conditions, it is given by the equation div q = 0 (q being the sound energy flux density), which must hold in all space except at sources of sound. Putting q = cEn, where E is the sound energy density (see \eqref{eq:65.6}), and remembering that n is a unit vector in the direction of k = grad \(\psi\), we obtain the equation
+If equation \eqref{eq:67.3} is solved, and the eikonal \(\psi\) is a known function of coordinates and time, we can then find also the distribution of sound intensity in space. In steady conditions, it is given by the equation div q = 0 (q being the sound energy flux density), which must hold in all space except at sources of sound. Putting q = cEn, where E is the sound energy density (see \eqref{eq:65.6}), and remembering that n is a unit vector in the direction of k = grad \(\psi\), we obtain the equation
 \begin{equation*}\archiveformula{\operatorname{div} (c E \operatorname{grad} \psi / | \operatorname{grad} \psi |) = 0,}\tag{67.7}\label{eq:67.7}\end{equation*}
 which determines the distribution of E in space.
 
 The second formula \eqref{eq:67.4} gives the velocity of propagation of the waves from the known dependence of the frequency on the components of the wave vector. This is an important formula, which holds not only for sound waves, but for all waves (for example, we have already applied it to gravity waves in \hyperref[sec:12]{\S~12}). We shall give here another derivation of this formula, which puts in evidence the meaning of the velocity which it defines. Let us consider a wave packet, which occupies some finite region of space. We assume that its spectral composition includes monochromatic components whose frequencies lie in only a small range; the same is true of the components of their wave vectors. Let \(\omega\) be some mean frequency of the wave, and k a mean wave vector. Then, at some initial instant, the wave is described by a function having the form
 \begin{equation*}\archiveformula{\phi = \exp (i \mathbf{k} \cdot \mathbf{r}) f (\mathbf{r}).}\tag{67.8}\label{eq:67.8}\end{equation*}
-
-The function \(f(\mathbf{r})\) is appreciably different from zero only in a region which is small (though it is large compared with the wavelength \(1 / k\) ). Its expansion as a Fourier integral contains, by the above assumptions, components having the form \(\exp (\mathbf{i}\mathbf{r}\cdot \Delta \mathbf{k})\), where \(\Delta \mathbf{k}\) is small. Thus each mesenchromatic component is at the initial instant proportional to
+The function \(f(\mathbf{r})\) is appreciably different from zero only in a region which is small (though it is large compared with the wavelength \(1 / k\) ). Its expansion as a Fourier integral contains, by the above assumptions, components having the form \(\exp(i\mathbf r\cdot\Delta\mathbf k)\), where \(\Delta \mathbf{k}\) is small.
 
 Thus each monochromatic component is, at the initial instant, proportional to
 \begin{equation*}\archiveformula{\phi_{\mathbf{k}} = \text{ constant } \times \exp [ i (\mathbf{k} + \Delta \mathbf{k}) \cdot \mathbf{r} ].}\tag{67.9}\label{eq:67.9}\end{equation*}
-
-\archivenote{\(\dagger\) As we know from differential geometry, the derivative dn/dl along the ray is equal to N/R, where N is a unit vector along the principal normal and R is the radius of curvature of the ray. The expression on the right-hand side of \eqref{eq:67.6} is, apart from a factor 1/c, the derivative of the velocity of sound along the principal normal; hence we can write the equation as \(1/R = -(1/c)\mathbf{N} \cdot \text{grad } c\). The rays bend towards the region where c is smaller.}
-
+% The original note is attached to its passage.
 % Source PDF p. 275
 The corresponding frequency is \(\omega(\mathbf{k} + \Delta\mathbf{k})\) (we recall that the frequency is a function of the wave vector). Hence the same component at time t has the form
 \begin{equation*}\archiveformula{\phi_{\mathbf{k}} = \text{ constant } \times \exp [ i (\mathbf{k} + \Delta \mathbf{k}) \cdot \mathbf{r} - i \omega (\mathbf{k} + \Delta \mathbf{k}) t ].}\end{equation*}
@@ -67,6 +58,6 @@ where f is the same function as in \eqref{eq:67.8}. A comparison with \eqref{eq:
 
 This formula gives the velocity of propagation for any dependence of \(\omega\) on k. When \(\omega = ck\), with c constant, it of course gives the usual result \(U = \omega/k = c\). In general, when \(\omega(\mathbf{k})\) is an arbitrary function, the velocity of propagation is a function of the frequency, and the direction of propagation may not be the same as that of the wave vector.
 
-The velocity defined by \eqref{eq:67.12} is called the group velocity of the wave, and the ratio \(\omega/k\) the phase velocity. However, it must be borne in mind that the phase velocity does not correspond to any actual physical propagation.
+The velocity defined by \eqref{eq:67.12} is called the group velocity of the wave, and the ratio \(\omega/k\) the phase velocity. The phase velocity describes the motion of a surface of constant phase. The envelope of a narrowband packet moves at the group velocity to leading order.
 
-Regarding the derivation given here it should be noted that the motion of the wave packet without change of form, expressed by \eqref{eq:67.11}, is approximate, and results from the assumption that the range \(\Delta k\) is small. In general, when U depends on \(\omega\), a wave packet is “smoothed out” during its propagation, and the region of space which it occupies increases in size. It can be shown that the amount of this smoothing out is proportional to the squared magnitude of the range \(\Delta k\) of the wave vectors which occur in the composition of the wave packet.
+Regarding the derivation given here it should be noted that the motion of the wave packet without change of form, expressed by \eqref{eq:67.11}, is approximate, and results from the assumption that the range \(\Delta k\) is small. In general, when U depends on \(\omega\), a wave packet is “smoothed out” during its propagation, and the region of space which it occupies increases in size. The first dispersive correction to the phase is quadratic in \(\Delta\mathbf k\), and is governed by the second derivatives of \(\omega(\mathbf k)\).

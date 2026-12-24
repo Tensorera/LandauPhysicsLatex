@@ -11,15 +11,12 @@
 例如，绕 \(z\) 轴转动时，
 % Source PDF p. 213
 \begin{equation*}\archiveformula{\hat{U}_{z} (\varphi) = \cos \frac{1}{2} \varphi + \mathrm{i} \hat{\sigma}_{z} \sin \frac{1}{2} \varphi = \left( \begin{array}{c c} \mathrm{e}^{\mathrm{i} \varphi / 2} & 0 \\ 0 & \mathrm{e}^{- \mathrm{i} \varphi / 2} \end{array} \right).}\tag{58.3}\label{eq:58.3}\end{equation*}
-
 这意味着旋量的两个分量在这样的转动下按下式变换：
 \begin{equation*}\archiveformula{\psi^{1^{\prime}} = \psi^{1} e^{i \varphi / 2}, \quad \psi^{2^{\prime}} = \psi^{2} e^{- i \varphi / 2},}\end{equation*}
-
 特别是,转动 \(2\pi\) 角,旋量的分量都变号;任意奇数秩的旋量因而也有这个性质(参考\hyperref[sec:55]{\S~55}末尾).
 
 同样,我们也能求出绕 x 轴或 y 轴转动 \(\varphi\) 角的变换矩阵:
 \begin{equation*}\archiveformula{\left. \begin{array}{l} \hat{U}_{x} (\varphi) = \left( \begin{array}{c c} \cos \frac{1}{2} \varphi & \mathrm{isin} \frac{1}{2} \varphi \\ \mathrm{isin} \frac{1}{2} \varphi & \cos \frac{1}{2} \varphi \end{array} \right), \\ \hat{U}_{y} (\varphi) = \left( \begin{array}{c c} \cos \frac{1}{2} \varphi & \sin \frac{1}{2} \varphi \\ - \sin \frac{1}{2} \varphi & \cos \frac{1}{2} \varphi \end{array} \right). \end{array} \right\}}\tag{58.4}\label{eq:58.4}\end{equation*}
-
 我们可注意绕 y 轴转 \(\pi\) 角的特例, 对此, 有
 \begin{equation*}\archiveformula{\psi^{1^{\prime}} = \psi^{2}, \quad \psi^{2^{\prime}} = - \psi^{1},}\end{equation*}
 即
@@ -36,11 +33,9 @@
 与坐标轴的上述转动相应,整个变换矩阵等于\eqref{eq:58.3}和\eqref{eq:58.4}式的三个矩阵的乘积:
 
 图20
-
 \archivenote{此处的欧拉角(量子力学中常用)与第一卷《力学》§35定义的不同之处,在于第二次转动现在不是绕x轴,而是绕y轴. \(\alpha,\beta,\gamma\) 角和第一卷《力学》中采用的 \(\varphi,\theta,\psi\) 角( \(\varphi,\theta\) 不代表球极角)间的关系为 \(\varphi=\alpha+\frac{1}{2}\pi,\theta=\beta,\psi=\gamma-\frac{1}{2}\pi.\)}
 % Source PDF p. 214
 \begin{equation*}\archiveformula{\hat{U} (\alpha , \beta , \gamma) = \hat{U}_{z} (\gamma) \hat{U}_{\gamma} (\beta) \hat{U}_{z} (\alpha),}\end{equation*}
-
 这些矩阵相乘后,我们最后得
 \begin{equation*}\archiveformula{\hat{U} (\alpha , \beta , \gamma) = \left( \begin{array}{l l} \cos \frac{\beta}{2} \cdot e^{i (\alpha + \gamma) / 2}, & \sin \frac{\beta}{2} \cdot e^{- i (\alpha - \gamma) / 2} \\ - \sin \frac{\beta}{2} \cdot e^{i (\alpha - \gamma) / 2}, & \cos \frac{\beta}{2} \cdot e^{- i (\alpha + \gamma) / 2} \end{array} \right).}\tag{58.6}\label{eq:58.6}\end{equation*}
 
@@ -48,7 +43,6 @@
 
 令函数组 \(\psi_{jm}(m=j,j-1,\cdots,-j)\) 描述角动量具有定值 j 的一个态，用的是 xyz 坐标系，并令 \(\psi_{jm'}\) 描述同一个态但用 \(x'y'z'\) 轴；前者的 m 是 \(j_{z}\) 的值，后者的 \(m'\) 是 \(j_{z'}\) 的值。这两组函数呈线性关系，我们把它写成下列形式：
 \begin{equation*}\archiveformula{\psi_{j m} = \sum_{m^{\prime}} D_{m^{\prime} m}^{(j)} (\alpha , \beta , \gamma) \psi_{j m^{\prime}}.}\tag{58.7}\label{eq:58.7}\end{equation*}
-
 系数 \(D_{m^{\prime}m}^{(j)}\) 对 \(m^{\prime}\) 和 \(m\) 而言组成一个 \(2j + 1\) 维矩阵，称为有限转动矩阵 \(\hat{D}^{(j)}\) ，它的矩阵元是 \(x^{\prime}y^{\prime}z^{\prime}\) 轴相对于xyz轴转动的欧拉角 \(\alpha, \beta, \gamma\) 的函数.
 
 有限转动矩阵可以通过函数 \(\psi_{jm}\) 的旋量表示构造出来. \(j = \frac{1}{2}\) 时，两个函数 \(\psi_{\frac{1}{2}m}\left(m = \pm \frac{1}{2}\right)\) 构成一秩协变旋量. 按\eqref{eq:56.13}，从 \(x'y'z'\) 到 \(xyz\) 的变换是由\eqref{eq:58.6}式的矩阵 \(\hat{U}\) 实现，故 \(\hat{D}\left(\frac{1}{2}\right) = \hat{U}\).\footnote{注意\eqref{eq:58.7}中的矩阵指标,它相当于用 \(\psi_{jm}\) 排成的行去乘矩阵 \(\hat{D}^{(j)}\) 的列\eqref{eq:58.7}可写成 \(\psi_{jm} = (\psi'_{j}\hat{D}^{(j)})_{m}\),与\eqref{eq:56.13}式一致.}其矩阵元可写成
@@ -59,12 +53,10 @@
 对任意的 \(j\) 值，函数组 \(\psi_{jm}\) 与 \(2j\) 秩对称协变旋量分量的关系见\eqref{eq:57.6}式. \(2j\) 秩旋量分量的变换矩阵就是 \(2j\) 个 \(\hat{D}^{\left(\frac{1}{2}\right)}\) 矩阵的乘积，其中的每个矩阵作用在一个旋量指标上. 把这个乘积乘出来，并写回到 \(\psi_{jm}\) ，得到下列变换矩阵：
 % Source PDF p. 215
 \begin{equation*}\archiveformula{D_{m^{\prime} m}^{(j)} (\alpha , \beta , \gamma) = \mathrm{e}^{\mathrm{i} m^{\prime} \gamma} d_{m^{\prime} m}^{(j)} (\beta) \mathrm{e}^{\mathrm{i} m \alpha},}\tag{58.9}\label{eq:58.9}\end{equation*}
-
 函数 \(d_{m'm}^{(j)}(\beta)\) 为\footnote{计算见 A. R. Edmonds, Angular Momentum in Quantum Mechanics Princeton, 1957. \eqref{eq:58.9} 的 \(D_{m'm}^{(j)}\) 定义和 Edmonds 书上采用的不同之处, 在于对换了 \(\alpha\) 和 \(\gamma\). 本书的定义在处理过程中显得更自然一些.}
 \begin{equation*}\archiveformula{\begin{array}{r l} d_{m^{\prime} m}^{(j)} (\beta) & = \left[ \frac{(j + m^{\prime}) !}{(j + m) !} \frac{(j - m^{\prime}) !}{(j - m) !} \right]^{\frac{1}{2}} \left(\cos \frac{\beta}{2}\right)^{m^{\prime} + m} \times \\ & \quad \times \left(\sin \frac{\beta}{2}\right)^{m^{\prime} - m} P_{j - m^{\prime}}^{(m^{\prime} - m, m^{\prime} + m)} (\cos \beta), \end{array}}\tag{58.10}\label{eq:58.10}\end{equation*}
 其中
 \begin{equation*}\archiveformula{\begin{array}{r l} \mathrm{P}_{n}^{(a, b)} (\cos \beta) & = \frac{(- 1)^{n}}{2^{n} n !} (1 - \cos \beta)^{- a} (1 + \cos \beta)^{- b} \times \\ & \quad \times \left(\frac{\mathrm{d}}{\mathrm{d} \cos \beta}\right)^{n} [ (1 - \cos \beta)^{a + n} (1 + \cos \beta)^{b + n} ] \end{array}}\tag{58.11}\label{eq:58.11}\end{equation*}
-
 称为雅可比多项式\footnote{关于这种多项式和超几何级数的关系. 见数学附录 §e 的 (e.11) 式.}. 我们注意到
 \begin{equation*}\archiveformula{\mathrm{P}_{n}^{(a, b)} (- \cos \beta) = (- 1)^{n} \mathrm{P}_{n}^{(b, a)} (\cos \beta).}\tag{58.12}\label{eq:58.12}\end{equation*}
 
@@ -72,10 +64,8 @@
 
 矩阵 \(\hat{D}^{(j)}\) 是么正的，它是转动变换矩阵，由于 \((\alpha, \beta, \gamma)\) 转动的逆变换是 \((- \gamma, -\beta, -\alpha)\) ，对实矩阵 \(d^{(j)}\) 就有下列关系：
 \begin{equation*}\archiveformula{d_{m^{\prime} m}^{(j)} (- \beta) = d_{m m^{\prime}}^{(j)} (\beta).}\tag{58.13}\label{eq:58.13}\end{equation*}
-
 下列各式也都成立：
 \begin{equation*}\archiveformula{d_{m^{\prime} m}^{(j)} (\beta) = d_{- m, - m^{\prime}}^{(j)} (\beta),}\tag{58.14}\label{eq:58.14}\end{equation*}  \begin{equation*}\archiveformula{\left. \begin{array}{c} d_{m^{\prime} m}^{(j)} (\pi) = (- 1)^{j + m} \delta_{m^{\prime}, - m}, \\ d_{m^{\prime} m}^{(j)} (- \pi) = (- 1)^{j - m} \delta_{m^{\prime}, - m}, \\ d_{m^{\prime} m}^{(j)} (0) = \delta_{m^{\prime} m}. \end{array} \right\}}\tag{58.15}\label{eq:58.15}\end{equation*}
-
 \(j=\frac{1}{2}\) 时，由\eqref{eq:58.8}式可知以上诸式显然成立；推广到任意的j时，根据变换矩阵的上述构造方法，可知以上诸式成立.
 
 转动 \(\pi-\beta\) 角, 可用 \(\pi\) 角和 \(-\beta\) 角两个相继转动来完成:
@@ -83,7 +73,6 @@
 % Source PDF p. 216
 或利用\eqref{eq:58.13}式可得
 \begin{equation*}\archiveformula{d_{m^{\prime} m}^{(j)} (\pi - \beta) = (- 1)^{j - m^{\prime}} d_{m, - m^{\prime}}^{(j)} (\beta).}\tag{58.16}\label{eq:58.16}\end{equation*}
-
 绕同一轴转动两次,与转角的先后次序无关.先转- \(\beta\) 角再转 \(\pi\) 角,将得同一结果.把此结果与\eqref{eq:58.16}式比较,得到
 \begin{equation*}\archiveformula{d_{m^{\prime} m}^{(j)} (\beta) = (- 1)^{m^{\prime} - m} d_{- m^{\prime}, - m}^{(j)} (\beta).}\tag{58.17}\label{eq:58.17}\end{equation*}
 
@@ -105,14 +94,11 @@
 
 对整数 \(j = l\) 和 \(m' = 0\) ，由\eqref{eq:58.10}和\eqref{eq:58.11}式得
 \begin{equation*}\archiveformula{d_{0 m}^{(l)} (\beta) = (- 1)^{m} d_{m 0}^{(l)} (\beta) = (- 1)^{m} \sqrt{\frac{(l - m) !}{(l + m) !}} \mathrm{P}_{l}^{m} (\cos \beta).}\tag{58.23}\label{eq:58.23}\end{equation*}
-
 % Source PDF p. 217
 此式的推导容易从原定义\eqref{eq:58.7}式看出. 我们把\eqref{eq:58.7}右边的 \(\psi_{jm'}\) 的值指定给 \(z\) 轴, 此轴上有 (对 \(j = l\) )
 \begin{equation*}\archiveformula{\mathrm{Y}_{l m^{\prime}} \left(n_{z^{\prime}}\right) = \mathrm{i}^{l} \sqrt{\frac{2 l + 1}{4 \pi}} \delta_{m^{\prime} 0}.}\tag{58.24}\label{eq:58.24}\end{equation*}
-
 式左的 \(\psi_{jm}\) 就是球谐函数 \(\mathbf{Y}_{lm}(\beta, \alpha)\) ，其球极角 \(\varphi \equiv \alpha, \theta \equiv \beta\) 给出 \(z'\) 轴的方向，将 \eqref{eq:58.24} 代入 \eqref{eq:58.7} 式，得
 \begin{equation*}\archiveformula{\mathrm{Y}_{l m} (\beta , \alpha) = \mathrm{i}^{l} \sqrt{\frac{2 l + 1}{4 \pi}} D_{0 m}^{(l)} (\alpha , \beta , \gamma),}\tag{58.25}\label{eq:58.25}\end{equation*}
-
 上式等同于\eqref{eq:58.23}式.
 
 最后,列出 m 或 \(m'\) 具有最大可能值时的函数表式:

@@ -9,7 +9,6 @@
 \begin{equation*}\archiveformula{E (p, q) = E_{0} (p, q) + V (p, q),}\tag{32.1}\label{eq:32.1}\end{equation*}
 式中 \(V\) 是微小的项. 为了计算物体的自由能我们写出
 \begin{equation*}\archiveformula{\mathrm{e}^{- \frac{F}{T}} = \int^{\prime} \mathrm{e}^{- \frac{E_{0} (p , q) + V (p , q)}{T}} \mathrm{d} \Gamma \approx \int^{\prime} \mathrm{e}^{- \frac{E_{0}}{T}} \left(1 - \frac{V}{T} + \frac{V^{2}}{2 T^{2}}\right) \mathrm{d} \Gamma ,}\tag{32.2}\label{eq:32.2}\end{equation*}
-
 并且在按 \(V\) 的幂次的展开式中, 在这里和以后我们都只限于取到二次项, 因为我们的目的只在于计算一级近似和二级近似的修正. 取对数并把对数也展开成级数, 在同样的精确度下我们有
 \begin{equation*}\archiveformula{F = F_{0} + \int^{\prime} \left(V - \frac{V^{2}}{2 T}\right) \mathrm{e}^{\frac{F_{0} - E_{0} (p , q)}{T}} \mathrm{d} \Gamma + \frac{1}{2 T} \left[ \int^{\prime} V \mathrm{e}^{\frac{F_{0} - E_{0} (p , q)}{T}} \mathrm{d} \Gamma \right]^{2},}\end{equation*}
 式中 \(F_{0}\) 表示在 V=0 时计算出来的“未微扰”的自由能.
@@ -23,16 +22,14 @@
 % Source PDF p. 98
 现在我们对量子的情形作类似的计算. 代替\eqref{eq:32.1}式, 在这里必须写出相应的哈密顿算符表达式
 \begin{equation*}\archiveformula{\hat{H} = \hat{H}_{0} + \hat{V}.}\end{equation*}
-
 根据量子微扰理论(参看第三卷 §38)，微扰系统的能级在精确到二级近似修正时的表达式为
 \begin{equation*}\archiveformula{E_{n} = E_{n}^{(0)} + V_{n n} + \sum_{m}^{\prime} \frac{\left| V_{n m} \right|^{2}}{E_{n}^{(0)} - E_{m}^{(0)}},}\tag{32.4}\label{eq:32.4}\end{equation*}
 式中 \(E_{n}^{(0)}\) 是未微扰的能级（假定是非简并的）；求和号上的一撇表示应该把 \(m = n\) 的项去掉.
 
 必须把该表达式代入公式
 \begin{equation*}\archiveformula{\mathrm{e}^{- \frac{F}{T}} = \sum_{n} \mathrm{e}^{- \frac{E_{n}}{T}},}\end{equation*}
-
 并且像上面已进行的那样把它展开. 经过简单的计算得到下面结果:
-\begin{equation*}\archiveformula{\begin{array}{r l} F & = F_{0} + \sum_{n} V_{n n} w_{n} + \sum_{n} \sum_{m}^{\prime} \frac{\left| V_{n m} \right|^{2} w_{n}}{E_{n}^{(0)} - E_{m}^{(0)}} - \\ & - \frac{1}{2 T} \sum_{n} V_{n n}^{2} w_{n} + \frac{1}{2 T} \left(\sum_{n} V_{n n} w_{n}\right)^{2}, \end{array}}\tag{32.5}\label{eq:32.5}\end{equation*}
+\begin{equation*}\archiveformula{\begin{array}{r l} F & = F_{0} + \sum_{n} V_{n n} w_{n} + \sum_{n} \sum_{m}^{\prime} \frac{\left| V_{n m} \right|^{2} w_{n}}{E_{n}^{(0)} - E_{m}^{(0)}} \\ & - \frac{1}{2 T} \sum_{n} V_{n n}^{2} w_{n} + \frac{1}{2 T} \left(\sum_{n} V_{n n} w_{n}\right)^{2}, \end{array}}\tag{32.5}\label{eq:32.5}\end{equation*}
 式中 \(w_{n} = \mathrm{e}^{\frac{F_{0} - E_{n}^{(0)}}{T}}\) 是“未微扰”的吉布斯分布.
 
 对角矩阵元 \(V_{nn}\) 不是别的, 而是微扰能量 V 在该(第 n 个)量子态的平均值. 因此和式
@@ -41,13 +38,11 @@
 
 可以把公式\eqref{eq:32.5}改写成
 \begin{equation*}\archiveformula{F = F_{0} + \bar{V}_{n n} - \frac{1}{2} \sum_{n} \sum_{m}^{\prime} \frac{\left| V_{n m} \right|^{2} \left(w_{m} - w_{n}\right)}{E_{n}^{(0)} - E_{m}^{(0)}} - \frac{1}{2 T} \left\langle \left(V_{n n} - \bar{V}_{n n}\right)^{2} \right\rangle .}\tag{32.6}\label{eq:32.6}\end{equation*}
-
 \archivenote{① 在把\eqref{eq:32.2}中的被积式展开时, 我们是按 \(\frac{V}{T}\) 这个量来展开的, 它与粒子数成正比, 严格地讲, 绝非很小. 但是取对数并把对数再次展开后, 导致大项相消, 结果就得到按小量展开的幂级数.}
-
 % Source PDF p. 99
 在这个表达式中, 所有的二次项都是负的 (因为 \(w_{m} - w_{n}\) 与 \(E_{n}^{(0)} - E_{m}^{(0)}\) 同号). 因此在量子的情形下, 对自由能的二级近似修正也是负的.
 
-正如经典的情形一样,这个方法适用的条件也是要求(属于一个粒子的)微扰能量比 T 小得多.然而众所周知,通常的量子力学微扰理论(给出 \(E_{n}\) 的表达式\eqref{eq:32.4})能够适用的条件是要求微扰矩阵元比相应的能级之差小得多;粗略地说,微扰能量应该比那些彼此之间允许发生跃迁 ① 的能级之差小得多.
+正如经典的情形一样,这个方法适用的条件也是要求(属于一个粒子的)微扰能量比 T 小得多.然而众所周知,通常的量子力学微扰理论(给出 \(E_{n}\) 的表达式\eqref{eq:32.4})能够适用的条件是要求微扰矩阵元比相应的能级之差小得多;粗略地说,微扰能量应该比那些彼此之间允许发生跃迁 \footnote{一般来讲, 这是一些使得物体中只有少数粒子的状态发生变化的跃迁.} 的能级之差小得多.
 
 这两个条件绝非彼此一致的——温度与物体的能级没有任何关系。可能出现这种情况：微扰能量比 \(T\) 是小得多，但同时比几个起主要作用的能级之差却并非很小，甚至还大得多。在这种情况下，热力学量的微扰理论（即公式\eqref{eq:32.6}）可以应用，然而作为能级本身的微扰理论（即公式\eqref{eq:32.4}）却不能应用了；换句话说，由公式\eqref{eq:32.6}所表示的展开式的收敛范围可能比推导\eqref{eq:32.6}所根据的展开式\eqref{eq:32.4}的收敛范围还宽。
 
@@ -55,8 +50,6 @@
 
 如果不仅微扰能量比 \(T\) 小得多, 而且连能级之差也比 \(T\) 小很多, 则公式 \eqref{eq:32.6} 就可以大大简化. 把 \eqref{eq:32.6} 中的 \(w_{m} - w_{n}\) 按 \(\frac{E_{n}^{(0)} - E_{m}^{(0)}}{T}\) 的幂次展开, 在这种情形下我们求得
 \begin{equation*}\archiveformula{F = F_{0} + \bar{V}_{n n} - \frac{1}{2 T} \left[ \sum_{m}^{\prime} \left\langle | V_{n m} |^{2} \right\rangle + \left\langle \left(V_{n n} - \bar{V}_{n n}\right)^{2} \right\rangle \right].}\end{equation*}
-
 但是根据矩阵乘法规则,有
 \begin{equation*}\archiveformula{\sum_{m}^{\prime} \left| V_{n m} \right|^{2} + V_{n n}^{2} = \sum_{m} \left| V_{n m} \right|^{2} = \sum_{m} V_{n m} V_{m n} = (V^{2})_{n n},}\end{equation*}
-
-因而我们得到在形式上与公式\eqref{eq:32.3}完全一致的表达式. 于是, 在这种情形下, 量子力学的公式在形式上转变为经典的公式②.
+因而我们得到在形式上与公式\eqref{eq:32.3}完全一致的表达式. 于是, 在这种情形下, 量子力学的公式在形式上转变为经典的公式\footnote{更强的方法是所谓图技术,它能考虑热力学量的整个微扰论级数,将在本教程的第九卷叙述.}.

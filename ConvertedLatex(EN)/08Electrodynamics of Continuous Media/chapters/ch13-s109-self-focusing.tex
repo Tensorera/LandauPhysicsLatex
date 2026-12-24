@@ -10,10 +10,8 @@ they involve two independent coefficients, which in a transparent medium are rea
 
 The expression \eqref{eq:109.1} can be simplified in the case of a linearly polarized field \(\mathbf{E}\). With this polarization, the complex vector \(\mathbf{E}\) reduces to a real vector multiplied by a common phase factor; the expressions \(|\mathbf{E}|^2\mathbf{E}\) and \(\mathbf{E}^2\mathbf{E}^*\) then become
 \begin{equation*}\archiveformula{\mathbf{D}^{(3)} = (\alpha + \beta) | \mathbf{E} |^{2} \mathbf{E}.}\tag{109.3}\label{eq:109.3}\end{equation*}
-
 A similar simplification occurs when the field \(\mathbf{E}\) is circularly polarized; then \(\mathbf{E}^2 = 0\), and \eqref{eq:109.1} reduces to
 \begin{equation*}\archiveformula{\mathbf{D}^{(3)} = \alpha | \mathbf{E} |^{2} \mathbf{E}.}\tag{109.4}\label{eq:109.4}\end{equation*}
-
 In either case, the induction is polarized in the same way as E. In the general case of elliptical polarization, however, the directions and ratios of the principal axes of the ellipses are not the same for E and \(D^{(3)}\).
 
 The relation \(\mathbf{D}=\mathbf{D}^{(1)}+\mathbf{D}^{(3)}=\varepsilon\mathbf{E}+\mathbf{D}^{(3)}\), where \(\varepsilon(\omega)\) is the ordinary linear permittivity, must be substituted in Maxwell's equations, which are to be written (eliminating the magnetic field H) as
@@ -29,7 +27,7 @@ with linear or circular polarization: for such waves \(|\mathbf{E}|^2 = |\mathbf
 with the notation (which will later be convenient) \(\eta = \omega^{2}(\alpha + \beta)/2c^{2}\) for a linearly polarized wave or \(\eta = \omega^{2}\alpha/2c^{2}\) for a circularly polarized one.
 
 Substitution of \eqref{eq:109.8} in \eqref{eq:109.6} gives \(\mathrm{div}\mathbf{E} = 0\), the field remaining transverse as in the linear theory. When this is taken into account, the substitution of \eqref{eq:109.7} in \eqref{eq:109.5} yields the dispersion relation
-\begin{equation*}\archiveformula{k^{2} = \omega^{2} \varepsilon / c^{2} + 2 \eta | \mathbb{E}_{0} |^{2}.}\tag{109.9}\label{eq:109.9}\end{equation*}
+\begin{equation*}\archiveformula{k^{2} = \omega^{2} \varepsilon / c^{2} + 2 \eta | \mathbf{E}_{0} |^{2}.}\tag{109.9}\label{eq:109.9}\end{equation*}
 
 The phase velocity \(\omega / k\) now depends on the wave amplitude as well as on the frequency. If \(\eta > 0\), the phase velocity decreases with increasing amplitude, and we have a focusing medium (the significance of this term will be explained later). If \(\eta < 0\), the phase velocity increases with the amplitude, and this is a defocusing medium.
 
@@ -46,35 +44,30 @@ it is therefore non-zero only through the derivatives of the slowly varying func
 where \(\triangle_{\perp} = \partial^{2} / \partial y^{2} + \partial^{2} / \partial z^{2}\); the term in the second derivative \(\partial^2\mathbf{E}_0 / \partial x^2\) is omitted, since it does not contain the large factor \(k_{0}\). The transverse derivatives, however, may be large in comparison with the longitudinal ones.
 
 % Source PDF p. 394
-The calculation of \(\partial^2\mathbf{D}^{(1)} / \partial t^2\) is similar to the derivation of \eqref{eq:80.10} and gives
-\begin{equation*}\archiveformula{\begin{array}{l} \frac{1}{c^{2}} \frac{\partial^{2} \mathbf{D}^{(1)}}{\partial t^{2}} \cong - \frac{1}{c^{2}} \left[ \omega^{2} \varepsilon (\omega) \mathbb{E}_{0} + i \frac{\partial(\omega^{2} \varepsilon)}{\partial \omega} \frac{\partial \mathbb{E}_{0}}{\partial t} \right] e^{i (\mathbf{k}_{0} \cdot \mathbf{r} - \omega t)} \\ = - \left(k_{0}^{2} \mathbb{E}_{0} + 2 i \frac{k_{0}}{u} \frac{\partial \mathbb{E}_{0}}{\partial t}\right) e^{i (\mathbf{k}_{0} \cdot \mathbf{r} - \omega t)}, \end{array}}\end{equation*}
+The calculation of \(\partial^2\mathbf{D}^{(1)} / \partial t^2\) is similar to the derivation of \eqref{eq:80.10}\footnote{The only difference is that here \(\hat{f} = \partial^2\hat{\varepsilon} / \partial t^2\), \(f(\omega) = -\omega^2\varepsilon (\omega)\).} and gives
+\begin{equation*}\archiveformula{\begin{array}{l} \frac{1}{c^{2}} \frac{\partial^{2} \mathbf{D}^{(1)}}{\partial t^{2}} \cong - \frac{1}{c^{2}} \left[ \omega^{2} \varepsilon (\omega) \mathbf{E}_{0} + i \frac{\partial(\omega^{2} \varepsilon)}{\partial \omega} \frac{\partial \mathbf{E}_{0}}{\partial t} \right] e^{i (\mathbf{k}_{0} \cdot \mathbf{r} - \omega t)} \\ = - \left(k_{0}^{2} \mathbf{E}_{0} + 2 i \frac{k_{0}}{u} \frac{\partial \mathbf{E}_{0}}{\partial t}\right) e^{i (\mathbf{k}_{0} \cdot \mathbf{r} - \omega t)}, \end{array}}\end{equation*}
 with the group velocity u defined by
 \begin{equation*}\archiveformula{\frac{1}{u} = \frac{\mathrm{d} k_{0}}{\mathrm{d} \omega} = \frac{1}{c} \frac{\partial(\omega \sqrt{\varepsilon})}{\partial \omega}.}\tag{109.12}\label{eq:109.12}\end{equation*}
-
 In the derivative of \(\mathbf{D}^{(3)}\), it is sufficient to retain the term
 \begin{equation*}\archiveformula{\frac{1}{c^{2}} \frac{\partial^{2} \mathbf{D}^{(3)}}{\partial t^{2}} = - 2 \eta (\omega) | \mathbf{E}_{0} |^{2} \mathbf{E},}\end{equation*}
 neglecting the term in the small derivative \(\partial E_{0}/\partial t\).
 
 Substituting these expressions in \eqref{eq:109.5}, we have finally
 \begin{equation*}\archiveformula{i k_{0} \left(\frac{\partial}{\partial x} + \frac{1}{u} \frac{\partial}{\partial t}\right) \mathbf{E}_{0} = - \frac{1}{2} \triangle_{\perp} \mathbf{E}_{0} - \eta (\omega) | \mathbf{E}_{0} |^{2} \mathbf{E}_{0}.}\tag{109.13}\label{eq:109.13}\end{equation*}
-
 The combination of derivatives on the left expresses the fact that the amplitude perturbations are transmitted in the direction of propagation of the wave, at the group velocity.
 
 With this equation, we can examine the stability of an infinite plane wave described by the exact solution \eqref{eq:109.7}, \eqref{eq:109.8} (V. I. Bespalov and V. I. Talanov, 1966). We shall see that the wave is unstable in a focusing medium.\footnote{This was earlier noted by R. V. Khokhlov (1965).}
 
-According to \eqref{eq:109.9}, in the exact solution \eqref{eq:109.7} \(k \cong k_0 + \eta E_0^2 / k_0\), with \(k_0\) from \eqref{eq:109.11}; in a linearly polarized wave, the amplitude \(E_0\) may be defined as a real vector. Hence, if we write the wave \eqref{eq:109.7} in the form \eqref{eq:109.10}, we must put in the latter \(E_0(x) = E_0 \exp(ixy E_0^2 / k_0)\). This acts as the amplitude of the unperturbed wave. We shall consider the steady-state problem of the spatial evolution of perturbations along the direction of propagation of the wave. Accordingly, the amplitude of a wave subject to a small perturbation is written
+According to \eqref{eq:109.9}, in the exact solution \eqref{eq:109.7} \(k \cong k_0 + \eta E_0^2 / k_0\), with \(k_0\) from \eqref{eq:109.11}; in a linearly polarized wave, the amplitude \(E_0\) may be defined as a real vector. Hence, if we write the wave \eqref{eq:109.7} in the form \eqref{eq:109.10}, we must put in the latter \(E_0(x) = E_0 \exp(ix\eta E_0^2 / k_0)\). This acts as the amplitude of the unperturbed wave. We shall consider the steady-state problem of the spatial evolution of perturbations along the direction of propagation of the wave. Accordingly, the amplitude of a wave subject to a small perturbation is written
 \begin{equation*}\archiveformula{\mathbf{E}_{0} (\mathbf{r}) = \left\{\mathbf{E}_{0} + \delta \mathbf{E} (\mathbf{r}) \right\} \exp (i x \eta E_{0}^{2} / k_{0}).}\tag{109.14}\label{eq:109.14}\end{equation*}
-
 We shall assume that \(\delta E\) is parallel to \(E_{0}\).
 
 Substitution of \eqref{eq:109.14} in \eqref{eq:109.13} gives
 \begin{equation*}\archiveformula{i k_{0} \partial \delta E / \partial x = - \frac{1}{2} \triangle_{\perp} \delta E - \eta E_{0}^{2} (\delta E + \delta E^{*}).}\tag{109.15}\label{eq:109.15}\end{equation*}
-
 We put
 \begin{equation*}\archiveformula{\delta E = A e^{i (\mathbf{q} \cdot \mathbf{r} + \gamma x)} + B^{*} e^{- i (\mathbf{q} \cdot \mathbf{r} + \gamma x)}}\tag{109.16}\label{eq:109.16}\end{equation*}
 where \(\mathbf{q}\) is a vector in the yz-plane. Substituting this expression in \eqref{eq:109.15} and collecting
-
-\archivenote{† The only difference is that here \(\hat{f} = \partial^2\hat{\varepsilon} / \partial t^2\), \(f(\omega) = -\omega^2\varepsilon (\omega)\).}
+% Note attached at its original reference.
 
 % Source PDF p. 395
 the groups of terms in \(\exp\{\pm i(\mathbf{q}\cdot\mathbf{r}+\gamma x)\}\), we obtain the two equations
@@ -90,45 +83,38 @@ When \(\eta > 0\) and
 
 One manifestation of this instability is the self-focusing of a light beam of finite width propagated in a focusing medium. The phenomenon occurs because, if the field amplitude decreases from the axis to the periphery of the beam, the permittivity of the medium (which depends on the amplitude) also decreases in that direction (if \(\eta >0\) ), and the medium behaves as a focusing lens (G. A. Askar'yan, 1962). The behaviour of the beam is determined by the interplay of two opposing tendencies, namely this focusing and the broadening due to diffraction.
 
-We shall show, first of all, that these tendencies may cancel out, in the sense that (if \(\eta > 0\) ) equation \eqref{eq:109.13} has a solution in the form of a steady beam that undergoes no broadening. This self-channelling is a specifically non-linear effect. In the linear theory, any beam with a finite cross-section is broadened by diffraction. We shall take only the one-dimensional case where the field E depends only on one transverse coordinate y and is polarized in the z-direction and propagated in the x-direction. † An analytical solution can then be obtained (V. I. Talanov, 1965). We here ignore the fact that a beam of infinite width (in the z-direction) is certainly unstable, because perturbations with small \(q_{z}\) can occur in it, which are unstable by \eqref{eq:109.17}.
+We shall show, first of all, that these tendencies may cancel out, in the sense that (if \(\eta > 0\) ) equation \eqref{eq:109.13} has a solution in the form of a steady beam that undergoes no broadening. This self-channelling is a specifically non-linear effect. In the linear theory, any beam with a finite cross-section is broadened by diffraction. We shall take only the one-dimensional case where the field E depends only on one transverse coordinate y and is polarized in the z-direction and propagated in the x-direction.\footnote{Under these conditions, the term grad div E, neglected previously as being small, is identically zero.} An analytical solution can then be obtained (V. I. Talanov, 1965). We here ignore the fact that a beam of infinite width (in the z-direction) is certainly unstable, because perturbations with small \(q_{z}\) can occur in it, which are unstable by \eqref{eq:109.17}.
 
 We write
 \begin{equation*}\archiveformula{E_{0 z} = F (y) e^{i \kappa x}}\tag{109.18}\label{eq:109.18}\end{equation*}
 with a small quantity \(\kappa\) which acts as a correction to the wave number \(k_{0}\). The function \(F(y)\) is real. Substitution in \eqref{eq:109.13} gives for it the equation
 \begin{equation*}\archiveformula{\frac{1}{2} \mathrm{d}^{2} F / \mathrm{d} y^{2} = k_{0} \kappa F - \eta F^{3}.}\tag{109.19}\label{eq:109.19}\end{equation*}
-
 The first integral is
 \begin{equation*}\archiveformula{\frac{1}{2} (\mathrm{d} F / \mathrm{d} y)^{2} - k_{0} \kappa F^{2} + \frac{1}{2} \eta F^{4} = \mathrm{constant}.}\end{equation*}
-
 We are interested in the solution for which \(F\) and \(\mathrm{d}F / \mathrm{dy}\) tend to zero as \(|y| \to \infty\). Accordingly, we take the constant to be zero, and a straightforward integration then gives
 \begin{equation*}\archiveformula{F = (2 k_{0} \kappa / \eta)^{1 / 2} \operatorname{sech} [ (2 k_{0} \kappa)^{1 / 2} y ],}\tag{109.20}\label{eq:109.20}\end{equation*}
 y being measured from the centre of the beam. The width of the beam in the y-direction is
-\begin{equation*}\archiveformula{\delta \sim (k_{0} \kappa)^{- 1 / 2} \sim 1 / \sqrt{\eta F (0)}.}\end{equation*}
-
-\archivenote{\(\dagger\) Under these conditions, the term grad div E, neglected previously as being small, is identically zero.}
-
+\begin{equation*}\archiveformula{\delta \sim (k_{0} \kappa)^{- 1 / 2} \sim 1 / (\sqrt{\eta} F (0)).}\end{equation*}
+% Note attached at its original reference.
 % Source PDF p. 396
-Since the energy flux along the beam is \(W \sim E^{2}(0)\delta\), \(\delta\) is proportional to 1/W and the beam becomes narrower as the power carried by it increases.
+Since the energy flux along the beam is \(W \sim F^{2}(0)\delta\), \(\delta\) is proportional to 1/W and the beam becomes narrower as the power carried by it increases.
 
 A self-channelled beam of this kind is a special case where the focusing properties of the medium are exactly balanced by diffraction. Other beams may either diverge or converge. First, let us derive a qualitative criterion for self-focusing of an actual beam with a finite cross-section (R. Y. Chiao, E. M. Garmire, and C. H. Townes, 1964). This can be done immediately by using the instability condition \eqref{eq:109.17}. In a beam with characteristic radius R, perturbations can occur whose wavelengths transverse to the beam axis are less than R, i.e. for which \(q \gtrsim 1/R\). The condition \eqref{eq:109.17} gives the upper limit of q values which lead to instability. The beam will therefore be unstable with respect to focusing if
 \begin{equation*}\archiveformula{E_{0}^{2} R^{2} \eta \gtrsim 1.}\tag{109.21}\label{eq:109.21}\end{equation*}
-
 The power carried by the beam is the product \(E_{0}^{2}R^{2}\). The critical value of this power beyond which self-focusing begins is independent of the cross-sectional area of the beam.
 
 It is also possible to establish an exact (not just order-of-magnitude) sufficient condition for self-focusing of a beam (S. N. Vlasov, V. A. Petrishchev, and V. I. Talanov, 1971).
 
 For a steady linearly polarized light beam, but with no initial assumptions about the dependence on x, the equation for the function \(E_{0}(x,\rho)\) is
 \begin{equation*}\archiveformula{i k_{0} \partial E_{0} / \partial x = - \frac{1}{2} \triangle_{\perp} E_{0} - \eta | E_{0}^{2} | E_{0},}\tag{109.22}\label{eq:109.22}\end{equation*}
-
 \(\rho\) being the two-dimensional position vector in the yz-plane, in which the differential operators \(\triangle_{\perp}\) and \(grad_{\perp}\) act. It is easy to verify that this equation gives
 \begin{equation*}\archiveformula{\partial | E_{0} |^{2} / \partial x + \mathrm{div}_{\perp} \mathbf{j} = 0,}\tag{109.23}\label{eq:109.23}\end{equation*}
 where
 \begin{equation*}\archiveformula{\mathbf{j} = (i / 2 k_{0}) \left(E_{0} \operatorname{grad}_{\perp} E_{0}^{*} - E_{0}^{*} \operatorname{grad}_{\perp} E_{0}\right).}\end{equation*}
-
 Hence, in turn, it follows that the integral
 \begin{equation*}\archiveformula{N = \int_{- \infty}^{\infty} | E_{0} |^{2} \mathrm{d}^{2} \rho}\tag{109.24}\label{eq:109.24}\end{equation*}
 is "conserved" (i.e. independent of \(x\) ), as is
-\begin{equation*}\archiveformula{\mathcal{E} = \frac{1}{2 k^{2}} \int_{- \infty}^{\infty} \left\{\left| \operatorname{grad}_{\perp} E_{0} \right|^{2} - \eta \left| E_{0} \right|^{4} \right\} d^{2} \rho ,}\tag{109.25}\label{eq:109.25}\end{equation*}
+\begin{equation*}\archiveformula{\mathcal{E} = \frac{1}{2 k_0^{2}} \int_{- \infty}^{\infty} \left\{\left| \operatorname{grad}_{\perp} E_{0} \right|^{2} - \eta \left| E_{0} \right|^{4} \right\} d^{2} \rho ,}\tag{109.25}\label{eq:109.25}\end{equation*}
 a result which is derived immediately by differentiating with respect to \(x\) and using \eqref{eq:109.22}. We assume, of course, that \(E_0\) decreases sufficiently rapidly as \(\rho \to \infty\), so that both integrals, as well as \eqref{eq:109.26} below, converge.\footnote{As regards the derivatives present, equation \eqref{eq:109.22} is similar to the two-dimensional Schrödinger's equation, with x in place of the time. In this analogy, N and \(\delta\) act as the particle number and the energy. The non-linearity of this equation does not affect the derivation of these conservation laws.}
 
 We will show that the behaviour of the beam is determined by the sign of the integral \(\delta\). When \(\mathcal{E} > 0\) the beam is divergent on average; when \(\mathcal{E} < 0\) it is focused. The proof is based on a simple equation that can be derived for the mean beam radius R defined by
@@ -137,9 +123,8 @@ We will show that the behaviour of the beam is determined by the sign of the int
 
 To derive this, we write, using \eqref{eq:109.23},
 \begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} x} \int | E_{0} |^{2} \rho^{2} \mathrm{d}^{2} \rho = - \int \mathrm{div}_{\perp} \mathbf{j} \cdot \rho^{2} \mathrm{d}^{2} \rho = 2 \int \mathbf{j} \cdot \rho \mathrm{d}^{2} \rho .}\end{equation*}
-
 Differentiating again with respect to \(x\), we substitute \(\partial E_0 / \partial x\) from \eqref{eq:109.22} and integrate twice by parts, obtaining \(Nd^2 R^2 / dx^2 = 4\mathcal{E}\). Hence
 \begin{equation*}\archiveformula{R^{2} (x) = 2 \mathcal{E} (x - x_{0})^{2} / N + R_{0}^{2},}\tag{109.27}\label{eq:109.27}\end{equation*}
-where \(x_0\) and \(R_0\) are constants. We see that, when \(\mathcal{E} < 0\), complete focusing of the beam is attained at a finite distance in the direction of propagation, its radius \(R\) becoming zero.
+where \(x_0\) and \(R_0\) are constants. We see that, when \(\mathcal{E} < 0\), complete focusing of the beam is attained at a finite distance in the direction of propagation, its radius \(R\) becoming zero.\footnote{If the distribution of \(|E_0|^2\) over the beam cross-section is unchanged along the beam, then \(R^2 =\) constant and \(\mathcal{E} = 0\). The converse is not necessarily true, however; there may exist solutions with \(\mathcal{E} = 0\), so that \(R =\) constant, but with the distribution depending on \(x\).}
 
 This result, derived with the approximate equation \eqref{eq:109.13}, cannot have a literal physical significance near the focus itself, where the assumptions made in obtaining that equation are invalid. We need only mention that, when the field energy density increases without limit in exact focusing, there is no justification for retaining only the lowest (the third) power of the non-linearity. However, the possibility of self-focusing of the beam, to such an extent that the non-linearity is no longer small, is important. It should be emphasized that the condition derived is sufficient but not necessary. A beam with \(\mathcal{E} < 0\) certainly undergoes complete focusing, but the divergence on average of a beam with \(\mathcal{E} \geqslant 0\) is not inconsistent with the focusing of some internal part of it.

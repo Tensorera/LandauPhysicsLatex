@@ -9,20 +9,15 @@
 
 取 \eqref{eq:141.1} 对时间的导数, 然后把 \eqref{eq:141.3} 代入, 我们得到
 \begin{equation*}\archiveformula{\frac{\partial^{2} \rho}{\partial t^{2}} = \Delta p.}\tag{141.5}\label{eq:141.5}\end{equation*}
-
 根据热力学关系式 \(\mathrm{d}\mu = -s\mathrm{d}T + \mathrm{d}p / \rho\) ，我们有
 \begin{equation*}\archiveformula{\nabla p = \rho s \nabla T + \rho \nabla \mu .}\end{equation*}
-
 % Source PDF p. 604
 从 \eqref{eq:141.3} 和 \eqref{eq:141.4} 得到 \(\nabla p\) 和 \(\nabla \mu\) 的表达式, 把它们代入上式, 得到
 \begin{equation*}\archiveformula{\rho_{\mathrm{n}} \frac{\partial}{\partial t} (\boldsymbol{v}_{\mathrm{n}} - \boldsymbol{v}_{\mathrm{s}}) + \rho s \nabla T = 0.}\end{equation*}
-
 对这个方程应用算子 div, 并根据等式
 \begin{equation*}\archiveformula{\frac{\partial s}{\partial t} = \frac{1}{\rho} \frac{\partial(\rho s)}{\partial t} - \frac{s}{\rho} \frac{\partial \rho}{\partial t} = - s \operatorname{div} \boldsymbol{v}_{\mathrm{n}} + \frac{s}{\rho} \operatorname{div} \boldsymbol{j} = \frac{s \rho_{\mathrm{s}}}{\rho} \operatorname{div} (\boldsymbol{v}_{\mathrm{s}} - \boldsymbol{v}_{\mathrm{n}})}\end{equation*}
-
 对 \(\operatorname{div}(\pmb{v}_{\mathrm{s}} - \pmb{v}_{\mathrm{n}})\) 作代换
 \begin{equation*}\archiveformula{\operatorname{div} \left(\boldsymbol{v}_{\mathrm{s}} - \boldsymbol{v}_{\mathrm{n}}\right) = \frac{\rho}{\rho_{\mathrm{s}} s} \frac{\partial s}{\partial t},}\end{equation*}
-
 就得到方程
 \begin{equation*}\archiveformula{\frac{\partial^{2} s}{\partial t^{2}} = \frac{\rho_{\mathrm{s}} s^{2}}{\rho_{\mathrm{n}}} \Delta T.}\tag{141.6}\label{eq:141.6}\end{equation*}
 
@@ -32,29 +27,24 @@
 \begin{equation*}\archiveformula{s = s_{0} + s^{\prime}, \quad p = p_{0} + p^{\prime}, \dots ,}\end{equation*}
 其中带撇号的字母表示相应的量在声波中的微小变化, 而带下标 0 的量表示这些量的固定平衡值 (为简洁起见, 我们在下面省略下标 0). 于是可以写出
 \begin{equation*}\archiveformula{\rho^{\prime} = \frac{\partial \rho}{\partial p} p^{\prime} + \frac{\partial \rho}{\partial T} T^{\prime}, s^{\prime} = \frac{\partial s}{\partial p} p^{\prime} + \frac{\partial s}{\partial T} T^{\prime},}\end{equation*}
-
 方程 \eqref{eq:141.5} 和 \eqref{eq:141.6} 则化为
 \begin{equation*}\archiveformula{\begin{array}{r l} & {\frac{\partial \rho}{\partial p} \frac{\partial^{2} p^{\prime}}{\partial t^{2}} - \Delta p^{\prime} + \frac{\partial \rho}{\partial T} \frac{\partial^{2} T^{\prime}}{\partial t^{2}} = 0,} \\ & {\frac{\partial s}{\partial p} \frac{\partial^{2} p^{\prime}}{\partial t^{2}} + \frac{\partial s}{\partial T} \frac{\partial^{2} T^{\prime}}{\partial t^{2}} - \frac{\rho_{\mathrm{s}} s^{2}}{\rho_{\mathrm{n}}} \Delta T^{\prime} = 0.} \end{array}}\end{equation*}
 
 我们来寻求这些方程的平面波解, 其中 \(p'\) 和 \(T'\) 都正比于因子 \(\mathrm{e}^{-\mathrm{i}\omega(t - x / u)}\) (这里用字母 \(u\) 表示声速). 作为两个方程的相容条件, 我们得到方程
 \begin{equation*}\archiveformula{u^{4} \frac{\partial(s , \rho)}{\partial(T , p)} - u^{2} \left(\frac{\partial s}{\partial T} + \frac{\rho_{\mathrm{s}} s^{2}}{\rho_{\mathrm{n}}} \frac{\partial \rho}{\partial p}\right) + \frac{\rho_{\mathrm{s}} s^{2}}{\rho_{\mathrm{n}}} = 0}\end{equation*}
-
 (式中 \(\partial(s, \rho)/\partial(T, p)\) 表示从 \(s, \rho\) 变换到 \(T, p\) 的雅可比行列式). 利用热力学关系式进行简单的变换, 可以把上述方程的形式化为
 \begin{equation*}\archiveformula{u^{4} - u^{2} \left[ \left(\frac{\partial p}{\partial \rho}\right)_{s} + \frac{\rho_{\mathrm{s}} T s^{2}}{\rho_{\mathrm{n}} c_{v}} \right] + \frac{\rho_{\mathrm{s}} T s^{2}}{\rho_{\mathrm{n}} c_{v}} \left(\frac{\partial p}{\partial \rho}\right)_{T} = 0}\tag{141.7}\label{eq:141.7}\end{equation*}
-
 % Source PDF p. 605
 \((c_{v}\) 是质量热容). 关于 \(u^{2}\) 的这个二次方程给出氦 II 中声波的两个传播速度. 当 \(\rho_{s} = 0\) 时, 该方程的一个根为零, 于是只得到一个普通的声速 \(u = \sqrt{(\partial p / \partial \rho)_s}\), 而这是理所当然的.
 
 当温度不是过于接近 \(\lambda\) 点时, 氦 II 的热容 \(c_{p}\) 和 \(c_{v}\) 几乎在所有温度下都相同 (因为热膨胀系数很小). 在这些条件下, 根据众所周知的热力学公式, 等温压缩系数和绝热压缩系数也互相接近:
 \begin{equation*}\archiveformula{\left(\frac{\partial p}{\partial \rho}\right)_{T} = \left(\frac{\partial p}{\partial \rho}\right)_{s} \frac{c_{v}}{c_{p}} \approx \left(\frac{\partial p}{\partial \rho}\right)_{s}.}\end{equation*}
-
 用 \(c\) 表示 \(c_{p}\) 和 \(c_{v}\) 的共同值, 用 \(\partial p / \partial \rho\) 表示 \((\partial p / \partial \rho)_T\) 和 \((\partial p / \partial \rho)_s\) 的共同值, 则从方程 \eqref{eq:141.7} 得到声速的以下表达式:
 \begin{equation*}\archiveformula{u_{1} = \sqrt{\frac{\partial p}{\partial \rho}}, \quad u_{2} = \sqrt{\frac{T s^{2} \rho_{\mathrm{s}}}{c \rho_{\mathrm{n}}}},}\tag{141.8}\label{eq:141.8}\end{equation*}
 其中一个声速 \(u_{1}\) 几乎不变, 另一个声速 \(u_{2}\) 显著依赖于温度, 并且在 \(\lambda\) 点处与 \(\rho_{\mathrm{s}}\) 同时变为零\footnote{关于液氦 \({}^{4}He\) 与 \({}^{3}He\) 混合流体中的声波传播，可以参阅 587 页上提到的 H.M. 哈拉特尼科夫的专著.}.
 
 不过, 在 \(\lambda\) 点附近, 热膨胀系数不是小量, 所以不能忽略 \(c_{p}\) 与 \(c_{v}\) 之间的差别. 为了得到这种情况下的 \(u_{2}\) 公式, 必须忽略 \eqref{eq:141.7} 中方括号内的第二项 (含有 \(\rho_{s}\) ), 以及现在已是小量的 \(u^{4}\) (因为 \(u_{2}\) 趋于零). 此外, 还可以取 \(\rho_{\mathrm{n}} \approx \rho\). 结果得到
 \begin{equation*}\archiveformula{u_{2} = \sqrt{\frac{T s^{2} \rho_{\mathrm{s}}}{c_{p} \rho}}.}\tag{141.9}\label{eq:141.9}\end{equation*}
-
 对于声速 \(u_{1}\) 仍然得到公式 \eqref{eq:141.8}, 但应把 \(\partial p / \partial \rho\) 理解为 \((\partial p / \partial \rho)_s\), 即得到通常的声速公式.
 
 关于公式 \eqref{eq:141.9}, 必须指出, 它仅适用于频率足够低的情况, 并且流体状态越接近 \(\lambda\) 点, 频率就越低. 其实 (就像在 585 页的脚注中所指出的那样), 序参量的弛豫时间 \(\tau\) 在 \(\lambda\) 点附近无限增加; 公式 \eqref{eq:141.9} 没有考虑声波的色散和吸收, 仅在 \(\omega \tau \ll 1\) 的条件下才成立. 至于声速 \(u_{1}\), 由于序参量的弛豫, 在 \(\lambda\) 点附近会出现额外的衰减, 这与 \hyperref[sec:81]{\S~81} 中的一般结果一致.
@@ -64,12 +54,10 @@
 % Source PDF p. 606
 而 \(\rho_{\mathrm{s}} \approx \rho\) 。把这些表达式代入 \(u_{2}\) 的公式 \eqref{eq:141.8}，我们求出
 \begin{equation*}\archiveformula{u_{2} = \frac{u_{1}}{\sqrt{3}}.}\end{equation*}
-
 因此, 当温度趋于零时, 声速 \(u_{1}\) 和 \(u_{2}\) 趋于常极限值, 其比值趋于 \(\sqrt{3}\).
 
 为了更清楚地揭示氦 II 中两种声波的物理本质，我们来研究平面声波 (E.M. 栗弗席兹, 1944). 在这样的声波中，速度 \(v_{\mathrm{n}}, v_{\mathrm{s}}\) 以及温度和压强的变化部分 \(T'\), \(p'\) 彼此成正比. 按照
 \begin{equation*}\archiveformula{\pmb {v}_{\mathrm{n}} = a \pmb {v}_{\mathrm{s}}, \quad p^{\prime} = b v_{\mathrm{s}}, \quad T^{\prime} = c v_{\mathrm{s}}}\tag{141.10}\label{eq:141.10}\end{equation*}
-
 引入比例系数. 根据方程 \eqref{eq:141.1}—\eqref{eq:141.6}, 在所需精度下的简单计算给出
 \begin{equation*}\archiveformula{\begin{array}{l} a_{1} = 1 + \frac{\beta \rho u_{1}^{2} u_{2}^{2}}{\rho_{\mathrm{s}} s (u_{1}^{2} - u_{2}^{2})}, \quad b_{1} = \rho u_{1}, \quad c_{1} = \frac{\beta T u_{1}^{3}}{c (u_{1}^{2} - u_{2}^{2})}, \\ a_{2} = - \frac{\rho_{\mathrm{s}}}{\rho_{\mathrm{n}}} + \frac{\beta \rho u_{1}^{2} u_{2}^{2}}{\rho_{\mathrm{n}} s (u_{1}^{2} - u_{2}^{2})}, \quad b_{2} = \frac{\beta \rho u_{1}^{2} u_{2}^{3}}{s (u_{1}^{2} - u_{2}^{2})}, \quad c_{2} = - \frac{u_{2}}{s}, \end{array}}\tag{141.11}\label{eq:141.11}\end{equation*}
 其中 \(\beta = -(1 / \rho)\partial \rho /\partial T\) 是热膨胀系数.因为 \(\beta\) 很小，所以包含 \(\beta\) 的量远小于不包含 \(\beta\) 的量.
@@ -78,7 +66,6 @@
 
 而在第二类声波 (第二声) 中有 \(v_{n} \approx -\rho_{s} v_{s} / \rho_{n}\) ，即总的质量流密度为
 \begin{equation*}\archiveformula{\pmb {j} = \rho_{\mathrm{s}} \pmb {v}_{\mathrm{s}} + \rho_{\mathrm{n}} \pmb {v}_{\mathrm{n}} \approx 0.}\end{equation*}
-
 因此, 在第二声中, 超流部分和正常部分沿彼此相反的方向振动, 每一个体微元中的流体质心在一级近似下都保持静止, 而且总的质量流为零. 显然, 这类声波是超流体所特有的.
 
 从公式 \eqref{eq:141.11} 中可以看出这两类声波之间的另一个重要差别. 在普通的声波中, 压强的振幅相对较大, 而温度的振幅很小. 相反, 在第二声中, 温度的相对振幅远大于压强的相对振幅. 在这个意义上可以说, 第二声是一种独特的无衰减温度波\footnote{当然, 它们与普通导热介质中的衰减“温度波” (\hyperref[sec:52]{\S~52}) 没有任何共同之处.}.
@@ -103,7 +90,6 @@
 这里忽略了所有高于二阶的小量以及所有包含热膨胀系数的项，撇号处处表示对上述参量的导数\footnote{而不是像本节前面那样表示振荡量的变化部分!}.
 
 在第二声波中, \(p\) 和 \(\pmb{v}\) 的相对振幅远小于 \(T\) 和 \(\pmb{w}\) 的相对振幅, 所以还可以忽略包含 \(wp'\), \(wv'\) 的项. 为了确定 \(U\), 只要考虑方程 \eqref{eq:141.16} 以及方程 \eqref{eq:141.15}
-
 % Source PDF p. 608
 与 \eqref{eq:141.17} 之差即可. 这样得到的 \(T'\) 和 \(\pmb{w}'\) 的两个线性方程的相容条件给出二次方程
 \begin{equation*}\archiveformula{\rho_{\mathrm{n}} U^{2} \frac{\partial s}{\partial t} - U w \left(\frac{4 \rho_{s} \rho_{n}}{\rho} \frac{\partial s}{\partial T} - 2 s \frac{\partial \rho_{\mathrm{n}}}{\partial T}\right) - \rho_{\mathrm{s}} s^{2} = 0,}\end{equation*}

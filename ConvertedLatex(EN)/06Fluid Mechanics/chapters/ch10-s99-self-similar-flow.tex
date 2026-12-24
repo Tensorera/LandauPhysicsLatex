@@ -5,10 +5,8 @@ An important class of one-dimensional non-steady gas flows is formed by flows oc
 
 Such a flow is defined by the velocity parameter and by parameters which give, say, the gas pressure and density at the initial instant. We can, however, form no combination of these parameters which has the dimensions of length or time. It therefore follows that the distributions of all quantities can depend on the coordinate x and the time t only through the ratio x/t, which has the dimensions of velocity. In other words, these distributions at various instants will be similar, differing only in the scale along the x-axis, which increases proportionally to the time. We can say that, if lengths are measured in a unit which increases proportionally to t, then the flow pattern does not change. This is called a similarity flow.
 
-The equation of conservation of entropy for a flow which depends on only one coordinate, \(x\), is \(\partial s / \partial t + v_x \partial s / \partial x = 0\). Assuming that all quantities depend only on \(\xi = x / t\), and noticing that in this case \(\partial / \partial x = (1 / t)\mathrm{d} / \mathrm{d}\xi\), \(\partial / \partial t = -(\xi /t)\mathrm{d} / \mathrm{d}\xi\), we obtain \((v_{x} - \xi)s' = 0\) (the prime denoting differentiation with respect to \(\xi\) ). Hence \(s' = 0\), i.e. \(s = \text{constant}^\dagger\); thus similarity flow in one dimension must be isentropic as well as adiabatic.
-
-\archivenote{† The assumption that \(v_{x} - \xi = 0\) would contradict the other equations of motion; from \eqref{eq:99.3} we should have \(v_{x} = \text{constant}\), contrary to hypothesis.}
-
+The equation of conservation of entropy for a flow which depends on only one coordinate, \(x\), is \(\partial s / \partial t + v_x \partial s / \partial x = 0\). Assuming that all quantities depend only on \(\xi = x / t\), and noticing that in this case \(\partial / \partial x = (1 / t)\mathrm{d} / \mathrm{d}\xi\), \(\partial / \partial t = -(\xi /t)\mathrm{d} / \mathrm{d}\xi\), we obtain \((v_{x} - \xi)s' = 0\) (the prime denoting differentiation with respect to \(\xi\) ). Hence \(s^\prime=0\) on each smooth region of positive density\footnote{On an interval with \(v_x=\xi\), equation \eqref{eq:99.3} would give \(v_x^\prime=0\) for positive density, which contradicts \(v_x^\prime=1\).}. The entropy can jump across a shock or contact discontinuity.
+% The original smooth-flow argument is attached above.
 % Source PDF p. 379
 Likewise, from the \(y\) and \(z\) components of Euler's equation: \(\partial v_y / \partial t + v_x\partial v_y / \partial x = 0\), \(\partial v_z / \partial t + v_x\partial v_z / \partial x = 0\), we find that \(v_y\) and \(v_z\) are constants, which we can take as zero without loss of generality.
 
@@ -18,59 +16,52 @@ Next, the equation of continuity and the \(x\) -component of Euler's equation ar
 here and henceforward we write \(v_{x}\) as \(v\) simply. In terms of the variable \(\xi\), these equations become
 \begin{equation*}\archiveformula{(v - \xi) \rho^{\prime} + \rho v^{\prime} = 0,}\tag{99.3}\label{eq:99.3}\end{equation*}
 \begin{equation*}\archiveformula{(v - \xi) v^{\prime} = - p^{\prime} / \rho = - c^{2} \rho^{\prime} / \rho .}\tag{99.4}\label{eq:99.4}\end{equation*}
-
 In the second equation we have put \(p' = (\partial p / \partial \rho)_s \rho' = c^2 \rho'\), since the entropy is constant.
 
 These equations have, first of all, the trivial solution v = constant, \(\rho = constant\), i.e. a uniform flow with constant velocity. To find a non-trivial solution, we eliminate \(\rho'\) and \(v'\) from the equations, obtaining \((v - \xi)^{2} = c^{2}\), whence \(\xi = v \pm c\). We shall take the plus sign:
 \begin{equation*}\archiveformula{x / t = v + c;}\tag{99.5}\label{eq:99.5}\end{equation*}
-this choice of sign means that we take the positive x-axis in a definite direction, selected in a manner shown later. Finally, putting \(v - \xi = -c\) in \eqref{eq:99.3}, we obtain \(cp' = pv'\), or \(\rho dv = cd\rho\). The velocity of sound is a function of the thermodynamic state of the gas; taking as the fundamental thermodynamic quantities the entropy s and the density \(\rho\), we can represent the velocity of sound as a function \(c(\rho)\) of the density, for any given value of the constant entropy. With c understood as such a function, we can write
-\begin{equation*}\archiveformula{v = \int \mathrm{cd} \rho / \rho = \int \mathrm{d} p / c \rho .}\tag{99.6}\label{eq:99.6}\end{equation*}
-
+this choice of sign means that we take the positive x-axis in a definite direction, selected in a manner shown later. Finally, putting \(v - \xi = -c\) in \eqref{eq:99.3}, we obtain \(c\rho^\prime=\rho v^\prime\), or \(\rho\,\mathrm dv=c\,\mathrm d\rho\). The velocity of sound is a function of the thermodynamic state of the gas; taking as the fundamental thermodynamic quantities the entropy s and the density \(\rho\), we can represent the velocity of sound as a function \(c(\rho)\) of the density, for any given value of the constant entropy. With c understood as such a function, we can write
+\begin{equation*}\archiveformula{v = \int c\,\mathrm d\rho/\rho = \int \mathrm{d} p / c \rho .}\tag{99.6}\label{eq:99.6}\end{equation*}
 This formula can also be written
-\begin{equation*}\archiveformula{v = \int \sqrt{(- d p d V)},}\tag{99.7}\label{eq:99.7}\end{equation*}
+\begin{equation*}\archiveformula{v=\int \sqrt{-\left(\frac{\partial V}{\partial p}\right)_s}\,\mathrm dp,}\tag{99.7}\label{eq:99.7}\end{equation*}
 in which the choice of independent variable remains open.
 
 Formulae \eqref{eq:99.5} and \eqref{eq:99.6} give the required solution of the equations of motion. If the function \(c(\rho)\) is known, then the velocity \(v\) can be calculated as a function of density from \eqref{eq:99.6}. Equation \eqref{eq:99.5} then determines the density as an implicit function of \(x / t\), and so the dependence of all the other quantities on \(x / t\) is determined also.
 
 We can derive some general properties of the solution thus obtained. Differentiating equation \eqref{eq:99.5} with respect to \(x\), we have
 \begin{equation*}\archiveformula{t \frac{\partial \rho}{\partial x} \frac{\mathrm{d} (v + c)}{\mathrm{d} \rho} = 1.}\tag{99.8}\label{eq:99.8}\end{equation*}
-
 For the derivative of \(v + c\) we have, by \eqref{eq:99.6},
 \begin{equation*}\archiveformula{\frac{\mathrm{d} (v + c)}{\mathrm{d} \rho} = \frac{c}{\rho} + \frac{\mathrm{d} c}{\mathrm{d} \rho} = \frac{1}{\rho} \frac{\mathrm{d} (\rho c)}{\mathrm{d} \rho}.}\end{equation*}
-
 % Source PDF p. 380
 But
-\begin{equation*}\archiveformula{\rho c = \rho \sqrt{(\partial p / \partial \rho)} = 1 / \sqrt{(- \partial V / \partial p)};}\end{equation*}
+\begin{equation*}\archiveformula{\rho c = \rho \sqrt{(\partial p/\partial\rho)_s} = 1 / \sqrt{-(\partial V/\partial p)_s};}\end{equation*}
 differentiating, we have
 \begin{equation*}\archiveformula{\mathrm{d} (\rho c) / \mathrm{d} \rho = c^{2} \mathrm{d} (\rho c) / \mathrm{d} p = \frac{1}{2} \rho^{3} c^{5} (\partial^{2} V / \partial p^{2})_{s}.}\tag{99.9}\label{eq:99.9}\end{equation*}
-
 Thus
 \begin{equation*}\archiveformula{\mathrm{d} (v + c) / \mathrm{d} \rho = \frac{1}{2} \rho^{2} c^{5} (\partial^{2} V / \partial p^{2})_{s} > 0.}\tag{99.10}\label{eq:99.10}\end{equation*}
-
 It therefore follows from \eqref{eq:99.8} that \(\partial \rho / \partial x > 0\) for \(t > 0\). Since \(\partial p / \partial x = c^2 \partial \rho / \partial x\), we conclude that \(\partial p / \partial x > 0\) also. Finally, we have \(\partial v / \partial x = (c / \rho) \partial \rho / \partial x\), so that \(\partial v / \partial x > 0\). The inequalities
 \begin{equation*}\archiveformula{\partial \rho / \partial x > 0, \quad \partial p / \partial x > 0, \quad \partial v / \partial x > 0}\tag{99.11}\label{eq:99.11}\end{equation*}
 therefore hold.
 
-The meaning of these inequalities becomes clearer if we follow the variation of quantities, not along the x-axis for given t, but with time for a given gas element as it moves about. This variation is given by the total time derivative; for the density, for example, we have, using the equation of continuity, \(dp/dt = \partial\rho/\partial t + v\partial\rho/\partial x = -\rho\partial v/\partial x\). By the third inequality \eqref{eq:99.11}, this quantity is negative, and therefore so is dp/dt:
+The meaning of these inequalities becomes clearer if we follow the variation of quantities, not along the x-axis for given t, but with time for a given gas element as it moves about. This variation is given by the total time derivative; for the density, the continuity equation gives \(\mathrm d\rho/\mathrm dt= \partial\rho/\partial t + v\partial\rho/\partial x = -\rho\partial v/\partial x\). By the third inequality \eqref{eq:99.11}, this quantity is negative, and therefore so is \(\mathrm dp/\mathrm dt\):
 \begin{equation*}\archiveformula{\mathrm{d} \rho / \mathrm{d} t <   0, \quad \mathrm{d} p / \mathrm{d} t <   0.}\tag{99.12}\label{eq:99.12}\end{equation*}
 
 Similarly (using Euler's equation \eqref{eq:99.2}) we can see that \(\mathrm{d}v / \mathrm{d}t < 0\); this, however, does not mean that the magnitude of the velocity diminishes with time, since \(v\) may be negative.
 
-The inequalities \eqref{eq:99.12} show that the density and pressure of any gas element decrease as it moves. In other words, the gas is continually rarefied as it moves. Such a flow may therefore be called a non-steady rarefaction wave.\footnote{This flow can occur only as the result of the presence of a singularity in the initial conditions (for example, the piston velocity changes discontinuously at t = 0). The opposite flow could occur only by the action of a compressive piston moving a particular manner.}
+The inequalities \eqref{eq:99.12} show that the density and pressure of any gas element decrease as it moves. In other words, the gas is continually rarefied as it moves. Such a flow may therefore be called a non-steady rarefaction wave.\footnote{This flow can occur only as the result of the presence of a singularity in the initial conditions (for example, the piston velocity changes discontinuously at t = 0). The opposite flow could occur only by the action of a compressive piston moving in a particular manner.}
 
-A rarefaction wave can be propagated only a finite distance along the \(x\) -axis; this is seen from the fact that formula \eqref{eq:99.5} would give an infinite velocity for \(x \to \pm \infty\), which is impossible.
+With bounded velocity and sound speed, \eqref{eq:99.5} confines the rarefaction fan at any finite time to a finite interval of the \(x\)-axis.
 
-Let us apply formula \eqref{eq:99.5} to a plane bounding the region of space occupied by the rarefaction wave. Here x/t is the velocity of this boundary relative to the fixed coordinate system chosen. Its velocity relative to the gas itself is \((x/t)-v\) and is, by \eqref{eq:99.5}, equal to the local velocity of sound. This means that the boundaries of a rarefaction wave are weak discontinuities. The similarity flow in different cases is therefore made up of rarefaction waves and regions of constant flow, separated by surfaces of weak discontinuity. There may also, of course, be regions of constant flow separated by shock waves.
+Let us apply formula \eqref{eq:99.5} to a plane bounding the region of space occupied by the rarefaction wave. Here x/t is the velocity of this boundary relative to the fixed coordinate system chosen. Its velocity relative to the gas itself is \((x/t)-v\) and is, by \eqref{eq:99.5}, equal to the local velocity of sound. This means that the boundaries of a rarefaction wave are weak discontinuities. The similarity flow in different cases is therefore made up of rarefaction waves and regions of constant flow, separated by surfaces of weak discontinuity. There may also, of course, be regions of constant flow separated by shock waves or contacts.
 
 The choice of sign in \eqref{eq:99.5} is now seen to correspond to the fact that these weak discontinuities are assumed to move in the positive x-direction relative to the gas. The inequalities \eqref{eq:99.11} arise from this choice, but the inequalities \eqref{eq:99.12}, of course, do not depend on the direction of the x-axis.
 
-We are usually concerned, in actual problems, with a rarefaction wave bounded on one side by a region where the gas is at rest. Let this region (I in \hyperref[fig:74]{Fig. 74}) be to the right of the rarefaction wave. Region II is the rarefaction wave, and region III contains gas moving with constant velocity. The arrows in the figure show the direction of motion of the gas, and of the weak discontinuities bounding the rarefaction wave; the discontinuity \(a\) always moves into the gas at rest, but the discontinuity \(b\) may move in either direction, depending on the velocity reached in the rarefaction wave (see Problem 2). We may give explicitly the relations between the various quantities in such a rarefaction wave, assuming that we have a polytropic gas. For an adiabatic process \(\rho T^{1/(1-y)} = \text{constant}\). Since the velocity of sound is proportional to \(\sqrt{T}\), we can write this relation as
+We are usually concerned, in actual problems, with a rarefaction wave bounded on one side by a region where the gas is at rest. Let this region (I in \hyperref[fig:74]{Fig. 74}) be to the right of the rarefaction wave. Region II is the rarefaction wave, and region III contains gas moving with constant velocity. The arrows in the figure show the direction of motion of the gas, and of the weak discontinuities bounding the rarefaction wave; the discontinuity \(a\) always moves into the gas at rest, but the discontinuity \(b\) may move in either direction, depending on the velocity reached in the rarefaction wave (see Problem 2). We may give explicitly the relations between the various quantities in such a rarefaction wave, assuming that we have a polytropic gas. For an adiabatic process \(\rho T^{-1/(\gamma-1)}=\text{constant}\). Since the velocity of sound is proportional to \(\sqrt{T}\), we can write this relation as
 
 % Source PDF p. 381
 \phantomsection\label{fig:74}\archiveimage{0.346}{p0381-1079.jpg}\archivecaption{FIG. 74}
 
 \begin{equation*}\archiveformula{\rho = \rho_{0} (c / c_{0})^{2 / (\gamma - 1)}.}\tag{99.13}\label{eq:99.13}\end{equation*}
-
 Substituting this expression in the integral \eqref{eq:99.6}, we obtain
 \begin{equation*}\archiveformula{v = \frac{2}{\gamma - 1} \int \mathrm{d} c = \frac{2}{\gamma - 1} (c - c_{0});}\end{equation*}
 the constant of integration is chosen so that \(c = c_0\) for \(v = 0\) (we use the suffix 0 to refer to the point where the gas is at rest). We shall express all quantities in terms of \(v\), bearing in mind that, with the above situation of the various regions, the gas velocity is in the negative \(x\) -direction, i.e. \(v < 0\). Thus
@@ -79,7 +70,6 @@ which determines the local velocity of sound in terms of the gas velocity. Subst
 \begin{equation*}\archiveformula{\rho = \rho_{0} \left[ 1 - \frac{1}{2} (\gamma - 1) | v | / c_{0} \right]^{2 / (\gamma - 1)},}\tag{99.15}\label{eq:99.15}\end{equation*}
 and similarly the pressure is
 \begin{equation*}\archiveformula{p = p_{0} \left[ 1 - \frac{1}{2} (\gamma - 1) | v | / c_{0} \right]^{2 \gamma / (\gamma - 1)}.}\tag{99.16}\label{eq:99.16}\end{equation*}
-
 Finally, substituting \eqref{eq:99.14} in formula \eqref{eq:99.5}, we obtain
 \begin{equation*}\archiveformula{| v | = \frac{2}{\gamma + 1} \left(c_{0} - \frac{x}{t}\right),}\tag{99.17}\label{eq:99.17}\end{equation*}
 which gives v as a function of x and t.
@@ -88,4 +78,4 @@ The quantity \(c\) cannot be negative, by definition. We can therefore draw from
 \begin{equation*}\archiveformula{| v | \leqslant 2 c_{0} / (\gamma - 1);}\tag{99.18}\label{eq:99.18}\end{equation*}
 when the velocity reaches this limiting value, the gas density (and also p and c) becomes zero. Thus a gas originally at rest and expanding non-steadily in a rarefaction wave can be accelerated only to velocities not exceeding \(2c_{0}/(\gamma-1)\).
 
-We have already mentioned, at the beginning of this section, a simple example of similarity flow, namely that which occurs in a cylindrical pipe in which a piston begins to move with constant velocity. If the piston moves out of the pipe, it creates a rarefaction, and a rarefaction wave of the kind described above is formed. If, however, the piston moves inwards, it compresses the gas in front of it, and the transition to the original lower pressure can occur only in a shock wave, which is in fact formed in front of a piston moving forward in a pipe (see the following Problems).†
+We have already mentioned, at the beginning of this section, a simple example of similarity flow, namely that which occurs in a cylindrical pipe in which a piston begins to move with constant velocity. If the piston moves out of the pipe, it creates a rarefaction, and a rarefaction wave of the kind described above is formed. If, however, the piston moves inwards, it compresses the gas in front of it, and the transition to the original lower pressure can occur only in a shock wave, which is in fact formed in front of a piston moving forward in a pipe (see the following Problems).\footnote{The analogous spherically symmetric flow from a uniformly expanding sphere has a spherical shock moving at constant speed. The gas velocity between the sphere and the shock varies with \(r/t\). The similarity equation generally needs numerical integration. See L. I. Sedov (1945), \textit{Similarity and Dimensional Methods in Mechanics}, London 1959, and G. I. Taylor, \textit{Proceedings of the Royal Society A} 186, 273 (1946).}

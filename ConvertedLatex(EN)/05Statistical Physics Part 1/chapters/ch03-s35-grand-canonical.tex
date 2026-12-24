@@ -1,16 +1,15 @@
 \setcounter{section}{34}\section{The Gibbs distribution for a variable number of particles}\label{sec:35}
 
 % Source PDF p. 124
-So far we have always tacitly assumed that the number of particles in a body is some given constant, and have deliberately passed over the fact that in reality particles may be exchanged between different subsystems. In other words, the number N of particles in a subsystem will necessarily fluctuate about its mean value. In order to formulate precisely what we mean by the number of particles, we shall use the term subsystem to refer to a part of the system which is enclosed in a fixed volume. Then N will denote the number of particles within that volume. \(^{†}\)
+So far we have always tacitly assumed that the number of particles in a body is some given constant, and have deliberately passed over the fact that in reality particles may be exchanged between different subsystems. In other words, the number N of particles in a subsystem will necessarily fluctuate about its mean value. In order to formulate precisely what we mean by the number of particles, we shall use the term subsystem to refer to a part of the system which is enclosed in a fixed volume. Then N will denote the number of particles within that volume\footnote{The derivation in \hyperref[sec:28]{\S~28} also holds the volumes of the subsystem and of the medium fixed.}.
 
 Thus the problem arises of generalising the Gibbs distribution to bodies with a variable number of particles. Here we shall write the formulae for bodies consisting of identical particles; the further generalisation to systems containing different particles is obvious (\hyperref[sec:85]{\S~85}).
-
-\archivenote{† In deriving the Gibbs distribution in \hyperref[sec:28]{\S~28} we have in essence already understood subsystems in this sense; in going from \eqref{eq:28.2} to \eqref{eq:28.3} we differentiated the entropy whilst regarding the volume of the body (and therefore of the medium) as constant.}
+% The original note accompanies the definition of the subsystem.
 
 % Source PDF p. 125
 The distribution function now depends not only on the energy of the quantum state but also on the number N of particles in the body, and the energy levels \(E_{nN}\) are of course themselves different for different N (as indicated by the suffix N). The probability that the body contains N particles and is in the nth state will be denoted by \(w_{nN}\).
 
-The form of this function can be determined in exactly the same way as the function \(w_{n}\) in \hyperref[sec:28]{\S~28}. The only difference is that the entropy of the medium is now a function not only of its energy \(E'\) but also of the number \(N'\) of particles in it: \(S' = S'(E', N')\). Writing \(E' = E^{(0)} - E_{nN'}\) and \(N' = N^{(0)} - N\) (where \(N\) is the number of particles in the body, and \(N^{(0)}\) the given total number of particles in the entire closed system, which is large compared with \(N\) ), we have in accordance with \eqref{eq:28.2}
+The form of this function can be determined in exactly the same way as the function \(w_{n}\) in \hyperref[sec:28]{\S~28}. The only difference is that the entropy of the medium is now a function not only of its energy \(E'\) but also of the number \(N'\) of particles in it: \(S' = S'(E', N')\). Writing \(E' = E^{(0)} - E_{nN}\) and \(N' = N^{(0)} - N\) (where \(N\) is the number of particles in the body, and \(N^{(0)}\) the given total number of particles in the entire closed system, which is large compared with \(N\) ), we have in accordance with \eqref{eq:28.2}
 \begin{equation*}\archiveformula{w_{n N} = \text{ constant } \times \exp \left\{S^{\prime} (E^{(0)} - E_{n N}, N^{(0)} - N) \right\};}\end{equation*}
 the quantity \(\Delta E'\) is regarded as constant, as in \hyperref[sec:28]{\S~28}.
 
@@ -24,35 +23,30 @@ Thus we obtain for the distribution function the expression
 \begin{equation*}\archiveformula{w_{n N} = A e^{(\mu N - E_{n N}) / T}.}\tag{35.1}\label{eq:35.1}\end{equation*}
 
 The normalisation constant \(A\) can be expressed in terms of the thermodynamic quantities in the same way as in \hyperref[sec:31]{\S~31}. The entropy of the body is
-\begin{equation*}\archiveformula{S = - \left\langle \log w_{n N} \right\rangle = - \log A - \frac{\mu \bar{N}}{T} + \frac{E}{T},}\end{equation*}
+\begin{equation*}\archiveformula{S = - \left\langle \log w_{n N} \right\rangle = - \log A - \frac{\mu \bar{N}}{T} +\frac{\bar E}{T},}\end{equation*}
 and so
-\begin{equation*}\archiveformula{T \log A = E - T S - \mu N.}\end{equation*}
-
+\begin{equation*}\archiveformula{T\log A=\bar E-TS-\mu\bar N.}\end{equation*}
 But \(\bar{E}-TS=F\), and the difference \(F-\mu\bar{N}\) is the thermodynamic potential \(\Omega\). Thus \(T\log A=\Omega\), and \eqref{eq:35.1} may be rewritten as
 \begin{equation*}\archiveformula{w_{n N} = e^{(\Omega + \mu N - E_{n N}) / T}.}\tag{35.2}\label{eq:35.2}\end{equation*}
-
 % Source PDF p. 126
 This is the final formula for the Gibbs distribution for a variable number of particles.\footnote{This distribution is sometimes called the grand canonical ensemble.}
 
 The normalisation condition for the distribution \eqref{eq:35.2} requires that the result of summing the \(w_{nN}\) first over all quantum states (for a given N) and then over all values of N should be equal to unity:
 \begin{equation*}\archiveformula{\sum_{N} \sum_{n} w_{n N} = e^{\Omega / T} \sum_{N} \left(e^{\mu N / T} \sum_{n} e^{- E_{n N} / T}\right) = 1.}\end{equation*}
-
 Hence we obtain the following expression for the thermodynamic potential \(\Omega\):
 \begin{equation*}\archiveformula{\Omega = - T \log \sum_{N} \left[ e^{\mu N / T} \sum_{n} e^{- E_{n N} / T} \right].}\tag{35.3}\label{eq:35.3}\end{equation*}
-
 This formula together with \eqref{eq:31.3} can be used to calculate the thermodynamic quantities for specific bodies. Formula \eqref{eq:31.3} gives the free energy of the body as a function of T, N and V, and \eqref{eq:35.3} gives the potential \(\Omega\) as a function of T, \(\mu\) and V.
 
 In classical statistics the probability distribution has the form
 \begin{equation*}\archiveformula{\mathrm{d} w_{N} = \varrho_{N} \mathrm{d} p^{(N)} \mathrm{d} q^{(N)},}\end{equation*}
 where
-\begin{equation*}\archiveformula{\varrho_{N} = (2 \pi \hbar)^{- s} e^{[ \Omega + \mu N - E_{N} (p, q) ] / T}.}\tag{35.4}\label{eq:35.4}\end{equation*}
-
-The variable N is written as a subscript to the distribution function, and the same letter is written as a superscript to the element of phase volume in order to emphasise that a different phase space (of 2s dimensions) corresponds to each value of N. The formula for \(\Omega\) correspondingly becomes
+\begin{equation*}\archiveformula{\varrho_N=(2\pi\hbar)^{-s_N} e^{[ \Omega + \mu N - E_{N} (p, q) ] / T}.}\tag{35.4}\label{eq:35.4}\end{equation*}
+The variable N is written as a subscript to the distribution function, and the same letter is written as a superscript to the element of phase volume in order to emphasise that a different phase space (of \(2s_N\) dimensions) corresponds to each value of N. The formula for \(\Omega\) correspondingly becomes
 \begin{equation*}\archiveformula{\Omega = - T \log \left\{\sum_{N} e^{\mu N / T} \int^{\prime} e^{- E_{N} (p, q) / T} \mathrm{d} \Gamma_{N} \right\}.}\tag{35.5}\label{eq:35.5}\end{equation*}
 
-Finally, we may say a few words concerning the relation between the Gibbs distribution \eqref{eq:35.2} for a variable number of particles derived here and the previous distribution \eqref{eq:31.1}. First of all, it is clear that, for the determination of all the statistical properties of the body except the fluctuations of the total number of particles in it, these two distributions are entirely equivalent. On neglecting the fluctuations of the number N, we obtain \(\Omega + \mu N = F\), and the distribution \eqref{eq:35.2} is identical with \eqref{eq:31.1}.
+Finally, we may say a few words concerning the relation between the Gibbs distribution \eqref{eq:35.2} for a variable number of particles derived here and the previous distribution \eqref{eq:31.1}. Conditioning \eqref{eq:35.2} on a given \(N\) cancels the common factor \(e^{(\Omega+\mu N)/T}\). The resulting conditional distribution is exactly \eqref{eq:31.1} at that \(N\). For a regular additive phase the equilibrium thermodynamic densities agree in the thermodynamic limit. Fluctuations involving total particle number can differ.
 
 The relation between the distributions \eqref{eq:31.1} and \eqref{eq:35.2} is to a certain extent analogous to that between the microcanonical and canonical distributions. The description of a subsystem by means of the microcanonical distribution is equivalent to neglecting the fluctuations of its total energy; the canonical distribution in its usual form \eqref{eq:31.1} takes into account these fluctuations. The latter form in turn neglects the fluctuations in the number of particles, and may be said to be “microcanonical with respect to the number of particles”; the distribution \eqref{eq:35.2} is “canonical” with respect to both the energy and the number of particles.
 
 % Source PDF p. 127
-Thus all three distributions, the microcanonical and the two forms of the Gibbs distribution, are in principle suitable for determining the thermodynamic properties of the body. The only difference from this point of view lies in the degree of mathematical convenience. In practice the microcanonical distribution is the least convenient and is never used for this purpose. The Gibbs distribution for a variable number of particles is usually the most convenient.
+Thus all three distributions, the microcanonical and the two forms of the Gibbs distribution, are in principle suitable for determining the thermodynamic properties of the body. The only difference from this point of view lies in the degree of mathematical convenience. The microcanonical distribution is usually less convenient for evaluating ordinary bulk equilibrium quantities. The Gibbs distribution for a variable number of particles is usually the most convenient.

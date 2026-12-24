@@ -5,10 +5,8 @@
 
 关于离子的动理方程类似于方程\eqref{eq:59.2};
 \begin{equation*}\archiveformula{\frac{\partial f_{0 i}}{\partial t} + \boldsymbol{v} \cdot \frac{\partial f_{0 i}}{\partial \boldsymbol{r}} + z e \boldsymbol{E} \cdot \frac{\partial f_{0 i}}{\partial \boldsymbol{p}} = - \frac{z e}{c} (\boldsymbol{v} \times \boldsymbol{B}) \cdot \frac{\partial \delta f_{i}}{\partial \boldsymbol{p}} + I (\delta f_{i}).}\tag{59.29}\label{eq:59.29}\end{equation*}
-
 然而，在其左边的变换方面与电子情况有一点差别。用
 \begin{equation*}\archiveformula{f_{0 \mathrm{i}} = \frac{N_{\mathrm{i}}}{(2 \pi T M)^{3 / 2}} \exp \left\{- \frac{M}{2 T} (\boldsymbol{v} - \boldsymbol{V})^{2} \right\}}\end{equation*}
-
 代入, 现在我们必须求 V 对 t 的导数(然后再次假设这样选择参考系使 V=0). 在 V=0 情况下, 按流体力学的运动方程, 我们有
 \begin{equation*}\archiveformula{\frac{\partial \boldsymbol{V}}{\partial t} = - \frac{1}{\rho} \nabla P + \frac{1}{\rho c} (\boldsymbol{j} \times \boldsymbol{B}),}\end{equation*}
 其中压强 \(P = P_{\mathrm{e}} + P_{\mathrm{i}}\) ，而密度 \(\rho = N_{\mathrm{i}}M\) 于是动理方程变成
@@ -17,19 +15,16 @@
 
 我们可以利用对于 \(1 / \omega_{Bi}\) 的逐步近似法来求解方程\eqref{eq:59.30}. 在一级近似下, 类似于\eqref{eq:59.5}, 我们有
 \begin{equation*}\archiveformula{\delta f_{i}^{(1)} = \frac{1}{\omega_{B i}} \left\{\boldsymbol{v} \cdot \boldsymbol{b} \times \left[ \nabla_{\perp} f_{0 i} - \frac{f_{0 i}}{N_{i} T} \nabla_{\perp} P + \frac{f_{0 i}}{c N_{i} T} (\boldsymbol{j} \times \boldsymbol{B}) \right] \right\}.}\end{equation*}
-
 但在这个近似下，由\eqref{eq:59.7}有 \(\nabla_{\perp}P_{\mathrm{e}} = j\times B / c\) ，由此
 \begin{equation*}\archiveformula{\delta f_{i}^{(1)} = \frac{1}{\omega_{B i}} \left\{\boldsymbol{v} \cdot \boldsymbol{b} \times \left[ \nabla_{\perp} f_{0 i} - \frac{f_{0 i}}{P_{i}} \nabla_{\perp} P_{i} \right] \right\}.}\tag{59.31}\label{eq:59.31}\end{equation*}
-
 当然，这个分布函数对电流不能给出任何贡献， \(\int \delta f_{i}^{(1)}\pmb {v}\mathrm{d}^{3}p = 0\) ，这是在等离体中离子组分为静止的参考系中我们应该预期的．于是热流为
-
 \archivenote{① 对于电子, 左边第二项该包含的不是 \(M / \rho\) 而是 \(m / \rho = m / (MN_{i})\), 因此可以忽略.}
-
 % Source PDF p. 248
 \begin{equation*}\archiveformula{\begin{array}{r l} \boldsymbol{q}_{\mathrm{i}}^{(1)} & = \frac{M}{2} \int v^{2} \boldsymbol{v} \delta f_{\mathrm{i}}^{(1)} \mathrm{d}^{3} p = \\ & = \frac{M}{6 \omega_{B \mathrm{i}}} \boldsymbol{b} \times \left[ \nabla_{\perp} (N_{\mathrm{i}} \langle v^{4} \rangle) - \frac{\langle v^{4} \rangle}{T} \nabla_{\perp} P_{\mathrm{i}} \right] = \\ & = \frac{5 c P_{\mathrm{i}}}{2 z e B} (\boldsymbol{B} \times \nabla T), \end{array}}\end{equation*}
 由此
 \begin{equation*}\archiveformula{\mathcal{L}_{\mathrm{i}} = \frac{5 c N_{\mathrm{i}} T}{2 z e B^{2}} = - \frac{\mathcal{L}_{\mathrm{e}}}{z^{2}}.}\tag{59.32}\label{eq:59.32}\end{equation*}
-为计算高一级近似的热流, 只有 ii 碰撞是重要的: ei 碰撞作出的贡献要小一个因数 \(\sim (m/M)^{1/2}\), 因为与电子碰撞时离子的动量改变很小. 计算完全类似于上面所给关于 ee 碰撞的计算①. 因而热导率的离子贡献部分是由\eqref{eq:59.26}将电子量用相应离子量代替而得:
+
+为计算高一级近似的热流, 只有 ii 碰撞是重要的: ei 碰撞作出的贡献要小一个因数 \(\sim (m/M)^{1/2}\), 因为与电子碰撞时离子的动量改变很小. 计算完全类似于上面所给关于 ee 碰撞的计算\footnote{把\eqref{eq:59.31}和\eqref{eq:59.5}区别开来的带 \(\nabla P_{i}\) 的项在这里是不重要的: 分布函数的这个部分 \(\propto v f_{0i}\) 具有碰撞积分为零; 比较233页脚注①.}. 因而热导率的离子贡献部分是由\eqref{eq:59.26}将电子量用相应离子量代替而得:
 \begin{equation*}\archiveformula{\begin{array}{l} \kappa_{\perp i} = \frac{2 N_{i} T \nu_{i i}}{3 \sqrt{\pi} M \omega_{B i}^{2}}, \\ \nu_{i i} = \frac{4 \pi z^{2} e^{4} L_{i} N_{i}}{M^{1 / 2} T^{3 / 2}}. \end{array}}\tag{59.33}\label{eq:59.33}\end{equation*}
 
 \eqref{eq:59.33}与\eqref{eq:59.23}的比较表明(当 \(z \sim 1\) 时) \(\kappa_{\perp i} \sim \kappa_{\perp e}(M / m)^{1/2}\). 因此, 在磁场如此强使得 \(\omega_{Bi} >> \nu_{ii}\) 时, 横向热导率几乎完全是离子的. 电子热导率当 \(\omega_{Bi} \propto (m / M)^{1/4} \nu_{ii}\) 时变成与之可比较的(在作比较时要考虑到这种场中磁场对 \(\kappa_i\) 的影响是可忽略的). 在更弱的场中, 对 \(\kappa_{\perp}\) 的离子贡献变得不重要; 在那种情况下, 如果 \(\omega_{Be} >> \nu_{ee}\), 则 \(\kappa_{\perp}\) 由公式\eqref{eq:59.28}给出.

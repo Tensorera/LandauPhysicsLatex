@@ -3,112 +3,95 @@
 % Source PDF p. 263
 In the theory given in \hyperref[sec:78]{\S~78}, it was assumed that the plasma is far from degeneracy, i.e. obeys Boltzmann statistics. Let us now consider a situation where the plasma temperature is so low that its electron component is degenerate:
 \begin{equation*}\archiveformula{T \lesssim \frac{\hbar^{2}}{m} n^{2 / 3},}\tag{80.1}\label{eq:80.1}\end{equation*}
-where m is the electron mass (cf. \eqref{eq:57.8}); the ion component may still be far from degeneracy, because of the large mass of the ions. It will be recalled that the condition for the plasma to be only slightly non-ideal is
+where \(m\) is the electron mass and \(n\) is the electron number density (cf. \eqref{eq:57.8}); the ion component may still be far from degeneracy, because of the large mass of the ions. It will be recalled that the condition for the plasma to be only slightly non-ideal is
 \begin{equation*}\archiveformula{m z^{2 / 3} e^{2} / \hbar^{2} n^{1 / 3} \ll 1}\tag{80.2}\label{eq:80.2}\end{equation*}
-
 (see \eqref{eq:57.9}); this is better satisfied at high plasma densities.
 
-For a degenerate gas, convenient variables are (together with the temperature T and the volume V) its chemical potentials \(\mu_{a}\) instead of the particle numbers \(N_{a}\). Accordingly, we shall calculate \(\Omega\), the thermodynamic potential with respect to these variables. Note that the chemical potentials are not all independent variables here: they are connected by a relation that follows from the electrical neutrality of the plasma,
-
-\archivenote{† The terms of next higher order in the thermodynamic quantities for a plasma have in fact been calculated (using a different method) by A. A. Vedenov and A. I. Larkin, Soviet Physics JETP (36) 9, 806, 1959.}
-
+For a degenerate gas the chemical potentials \(\mu_a\)\footnote{See \hyperref[sec:85]{\S~85} for the chemical potentials of components of a mixture.} are convenient variables alongside \(T\) and \(V\). Accordingly, we shall calculate \(\Omega\), the thermodynamic potential with respect to these variables. Note that the chemical potentials are not all independent variables here: they are connected by a relation that follows from the electrical neutrality of the plasma,
+% The note belongs to the last paragraph of §79.
 % Source PDF p. 264
-\begin{equation*}\archiveformula{\sum_{a} z_{a} N_{a} = \sum_{a} z_{a} \partial \Omega / \partial \mu_{a} = 0.}\tag{80.3}\label{eq:80.3}\end{equation*}
+\begin{equation*}\archiveformula{\sum_a z_a N_a=-\sum_a z_a\left(\frac{\partial\Omega}{\partial\mu_a}\right)_{T,V,\mu_{b\ne a}} = 0.}\tag{80.3}\label{eq:80.3}\end{equation*}
 
 The formula
 \begin{equation*}\archiveformula{\left(\frac{\partial \Omega}{\partial \lambda}\right)_{T, V, \mu_{a}} = \left\langle \frac{\partial H}{\partial \lambda} \right\rangle}\end{equation*}
 expresses the derivative of \(\Omega\) with respect to a parameter \(\lambda\) in terms of the mean value of the corresponding derivative of the Hamiltonian of the system; cf. the analogous formulae \eqref{eq:11.4}, \eqref{eq:15.11}. In the present case, we take as the parameter \(\lambda\) the squared charge \(e^2\). The plasma Hamiltonian contains \(e^2\) as a common coefficient in the operator \(\hat{U}\) of the Coulomb interaction of the particles. Hence
 \begin{equation*}\archiveformula{\left(\frac{\partial \Omega}{\partial e^{2}}\right)_{T, V, \mu_{a}} = \left\langle \frac{\partial \hat{H}}{\partial e^{2}} \right\rangle = \frac{1}{e^{2}} \langle \hat{U} \rangle ,}\tag{80.4}\label{eq:80.4}\end{equation*}
-so that the calculation of \(\Omega\) is equivalent to that of the mean value \(\langle \hat{U} \rangle\). We shall see that, in a degenerate slightly non-ideal plasma, the main contribution to the corrections to the thermodynamic quantities for an ideal gas comes from the exchange part of the electrical interaction of the electrons (which in the classical case is unimportant and was ignored in \hyperref[sec:78]{\S~78}). We therefore retain in the operator \(\hat{U}\) only the terms that describe the Coulomb interaction of the electrons.
+so that the calculation of \(\Omega\) is equivalent to that of the mean value \(\langle \hat{U} \rangle\).
 
-The calculation of \(\langle \hat{U} \rangle\) is most simply carried out by the second quantisation method. According to this (see Quantum Mechanics, §\hyperref[sec:64]{\S~64}, 65), we define a set of normalised wave functions \(\psi_{\mathfrak{p}\sigma}\) which describe the states of free electrons moving in a volume \(V\) with momenta \(\mathbf{p}\) and spin components \(\sigma (= \pm \frac{1}{2})\). The momentum \(\mathbf{p}\) takes an infinity of discrete values, the intervals between which tend to zero as \(V \to \infty\). We also define the operators \(\hat{a}_{\mathfrak{p}\sigma}\) and \(\hat{a}_{\mathfrak{p}\sigma}^{+}\) of annihilation and creation of electrons in the state \(\psi_{\mathfrak{p}\sigma}\), and use them to construct the \(\psi\) -operators
-\begin{equation*}\archiveformula{\hat{\psi} = \sum_{p, \sigma} \psi_{p \sigma} \hat{a}_{p \sigma}, \quad \hat{\psi}^{+} = \sum_{p, \sigma} \psi_{p \sigma}^{*} \hat{a}_{p \sigma}^{+}.}\tag{80.5}\label{eq:80.5}\end{equation*}
+We shall see that, in a degenerate slightly non-ideal plasma, the main contribution to the corrections to the thermodynamic quantities for an ideal gas comes from the exchange part of the electrical interaction of the electrons (which in the classical case is unimportant and was ignored in \hyperref[sec:78]{\S~78}). We therefore retain in the operator \(\hat{U}\) only the terms that describe the Coulomb interaction of the electrons.
 
+The calculation of \(\langle \hat{U} \rangle\) is most simply carried out by the second quantisation method. According to this (see Quantum Mechanics, \S\S64–65), we define a set of normalised wave functions \(\psi_{\mathbf p\sigma}\) which describe the states of free electrons moving in a volume \(V\) with momenta \(\mathbf{p}\) and spin components \(\sigma (= \pm \frac{1}{2})\). The momentum \(\mathbf{p}\) takes an infinity of discrete values, the intervals between which tend to zero as \(V \to \infty\). We also define the operators \(\hat a_{\mathbf p\sigma}\) and \(\hat a_{\mathbf p\sigma}^{+}\) of annihilation and creation of electrons in the state \(\psi_{\mathbf p\sigma}\), and use them to construct the spin-resolved field operators
+\begin{equation*}\archiveformula{\hat\psi_\sigma=\sum_{\mathbf p}\psi_{\mathbf p}\hat a_{\mathbf p\sigma},\qquad \hat\psi_\sigma^+=\sum_{\mathbf p}\psi_{\mathbf p}^*\hat a_{\mathbf p\sigma}^+.}\tag{80.5}\label{eq:80.5}\end{equation*}
 The Coulomb interaction of the particles is a binary interaction; the operator of such an interaction in the second quantisation method is written as the
-
-\archivenote{† See \hyperref[sec:85]{\S~85} for the definition of the chemical potentials of components of a mixture.}
-
+% The reference on the chemical potentials accompanies their introduction.
 % Source PDF p. 265
 integral
-\begin{equation*}\archiveformula{\hat{U} = \frac{1}{2} \iint \hat{\psi}^{+} (\mathbf{r}_{1}) \hat{\psi}^{+} (\mathbf{r}_{2}) \frac{e}{| \mathbf{r}_{1} - \mathbf{r}_{2} |} \hat{\psi} (\mathbf{r}_{2}) \hat{\psi} (\mathbf{r}_{1}) d V_{1} d V_{2}.}\tag{80.6}\label{eq:80.6}\end{equation*}
+\begin{equation*}\archiveformula{\hat U=\frac12\sum_{\sigma_1,\sigma_2}\iint\hat\psi_{\sigma_1}^+(\mathbf r_1)\hat\psi_{\sigma_2}^+(\mathbf r_2)\frac{e^2}{|\mathbf r_1-\mathbf r_2|}\hat\psi_{\sigma_2}(\mathbf r_2)\hat\psi_{\sigma_1}(\mathbf r_1)\,\mathrm dV_1\,\mathrm dV_2.}\tag{80.6}\label{eq:80.6}\end{equation*}
 
 The required averaging of this operator is done in two stages: first an averaging for a specified quantum state of the system and then an averaging over the equilibrium statistical distribution among the various quantum states. In a slightly non-ideal plasma, \(\hat{U}\) acts as a small perturbation. We shall calculate the mean value of this quantity in the first approximation of perturbation theory, i.e. with respect to the states of a system of non-interacting particles (an ideal gas).
 
-The quantum averaging amounts to taking the appropriate diagonal matrix element. After substitution of the \(\psi\) -operators \eqref{eq:80.5}, the operator \eqref{eq:80.6} is a sum of terms containing various products of four creation and annihilation operators:
-\begin{equation*}\archiveformula{\hat{U} = \frac{1}{2} \Sigma \langle \mathbf{p}_{1}^{\prime} \mathbf{p}_{2}^{\prime} | U_{12} | \mathbf{p}_{1} \mathbf{p}_{2} \rangle \hat{a}_{\mathbf{p}_{1}^{\prime} \sigma_{1}}^{+} \hat{a}_{\mathbf{p}_{2}^{\prime} \sigma_{2}}^{+} \hat{a}_{\mathbf{p}_{2} \sigma_{3}} \hat{a}_{\mathbf{p}_{1} \sigma_{1}},}\tag{80.7}\label{eq:80.7}\end{equation*}
+The quantum averaging amounts to taking the appropriate diagonal matrix element. After substitution of the field operators \eqref{eq:80.5}, the operator \eqref{eq:80.6} is a sum of terms containing various products of four creation and annihilation operators:
+\begin{equation*}\archiveformula{\hat U=\frac12\sum_{\substack{\mathbf p_1,\mathbf p_2,\mathbf p_1^\prime,\mathbf p_2^\prime\\\sigma_1,\sigma_2}}\langle\mathbf p_1^\prime\mathbf p_2^\prime|U_{12}|\mathbf p_1\mathbf p_2\rangle\,\hat a_{\mathbf p_1^\prime\sigma_1}^+\hat a_{\mathbf p_2^\prime\sigma_2}^+\hat a_{\mathbf p_2\sigma_2}\hat a_{\mathbf p_1\sigma_1}.}\tag{80.7}\label{eq:80.7}\end{equation*}
 where the summation is taken over all momenta and spin components, and the \(\langle p_{1}^{\prime}p_{2}^{\prime}|U_{12}|p_{1}p_{2}\rangle\) are the matrix elements of the interaction energy of two electrons, \(U_{12}=e^{2}/|r_{1}-r_{2}|\); since the Coulomb interaction is independent of the spins, these matrix elements are taken for transitions without change of the electron spin component, i.e. can be calculated from the purely orbital functions
-\begin{equation*}\archiveformula{\psi_{\mathrm{p}} = \frac{1}{\sqrt{V}} e^{i \mathrm{p} \cdot \mathrm{r} / \hbar}.}\end{equation*}
+\begin{equation*}\archiveformula{\psi_{\mathbf p} = \frac{1}{\sqrt{V}} e^{i \mathbf p\cdot\mathbf r / \hbar}.}\end{equation*}
 
-Of all the terms in the sum \eqref{eq:80.7}, the only ones that have non-zero diagonal matrix elements are those which contain two pairs of operators \(\hat{a}_{\mathfrak{p}\sigma}\), \(\hat{a}_{\mathfrak{p}\sigma}^{+}\) with the same suffixes, and the product \(\hat{a}_{\mathfrak{p}\sigma}^{+}\hat{a}_{\mathfrak{p}\sigma}\) is replaced simply by the occupation number of the relevant quantum state of the electrons.\footnote{The number of terms containing products of four operators with the same suffixes is infinitesimal compared with the number having two pairs of like suffixes, and they may therefore be omitted (the contribution of such terms to \(\Omega\) would contain an extra factor 1/V).} Putting \(\mathbf{p}_1 = \mathbf{p}_1'\), \(\mathbf{p}_2 = \mathbf{p}_2'\), we have the terms
+Of all the terms in the sum \eqref{eq:80.7}, the only ones that have non-zero diagonal matrix elements are those which contain two pairs of operators \(\hat{a}_{\mathfrak{p}\sigma}\), \(\hat{a}_{\mathfrak{p}\sigma}^{+}\) with the same suffixes, and the product \(\hat{a}_{\mathfrak{p}\sigma}^{+}\hat{a}_{\mathfrak{p}\sigma}\) is replaced simply by the occupation number of the relevant quantum state of the electrons.\footnote{Two identical fermion labels give zero by anticommutation. Pairs with the same momenta and distinct spins contribute only to the direct term and do not affect its thermodynamic-limit value.} Putting \(\mathbf{p}_1 = \mathbf{p}_1'\), \(\mathbf{p}_2 = \mathbf{p}_2'\), we have the terms
 \begin{equation*}\archiveformula{\frac{e^{2}}{2 V^{2}} \sum_{\mathbf{p}_{1} \neq \mathbf{p}_{2}} \sum_{\sigma_{1}, \sigma_{2}} n_{\mathbf{p}_{1} \sigma_{1}} n_{\mathbf{p}_{2} \sigma_{2}} \int \frac{\mathrm{d} V_{1} \mathrm{d} V_{2}}{| \mathbf{r}_{1} - \mathbf{r}_{2} |},}\tag{80.8}\label{eq:80.8}\end{equation*}
 and putting \(\mathbf{p}_1' = \mathbf{p}_2,\allowbreak \mathbf{p}_2' = \mathbf{p}_1,\allowbreak \sigma_1 = \sigma_2\), the terms
 \begin{equation*}\archiveformula{- \frac{e^{2}}{2 V^{2}} \sum_{\mathbf{p}_{1} \neq \mathbf{p}_{2}} \sum_{\sigma} n_{\mathbf{p}_{1} \sigma} n_{\mathbf{p}_{2} \sigma} \int e^{i (\mathbf{p}_{1} - \mathbf{p}_{2}) \cdot (\mathbf{r}_{1} - \mathbf{r}_{2}) / \hbar} \frac{\mathrm{d} V_{1} \mathrm{d} V_{2}}{| \mathbf{r}_{1} - \mathbf{r}_{2} |};}\tag{80.9}\label{eq:80.9}\end{equation*}
 % Source PDF p. 266
-the minus sign arises from the interchange of the operators \(\hat{a}_{\mathfrak{p}_1\sigma}^+\) and \(\hat{a}_{\mathfrak{p}_2\sigma}\) that is needed to bring the product \(\hat{a}_{\mathfrak{p}_2\sigma}^+ \hat{a}_{\mathfrak{p}_1\sigma}^+ \hat{a}_{\mathfrak{p}_2\sigma} \hat{a}_{\mathfrak{p}_1\sigma}\) to the form \(\hat{a}_{\mathfrak{p}_1\sigma}^+ \hat{a}_{\mathfrak{p}_2\sigma}^+ \hat{a}_{\mathfrak{p}_1\sigma}^+ \hat{a}_{\mathfrak{p}_2\sigma}\) (for fermions, these operators anticommute).
+the minus sign follows from anticommuting the two annihilation operators into the order that pairs them with the corresponding creation operators. Their resulting expectation value is the negative product of the two occupation numbers.
 
-The terms \eqref{eq:80.8} give just the energy of the direct Coulomb interaction of electrons uniformly distributed in space. As already noted in \hyperref[sec:78]{\S~78}, because of the electrical neutrality of the plasma these terms in fact cancel exactly the corresponding terms giving the energy of interaction of the other particles (ions) with one another and with the electrons (and for this reason the divergence of the integral in \eqref{eq:80.8} is unimportant). The terms \eqref{eq:80.9}, which contain non-diagonal matrix elements of the Coulomb potential, express the required exchange effect. \(^{†}\)
+The terms \eqref{eq:80.8} give just the energy of the direct Coulomb interaction of electrons uniformly distributed in space. As already noted in \hyperref[sec:78]{\S~78}, because of the electrical neutrality of the plasma these terms in fact cancel exactly the corresponding terms giving the energy of interaction of the other particles (ions) with one another and with the electrons (and for this reason the divergence of the integral in \eqref{eq:80.8} is unimportant). The terms \eqref{eq:80.9}, which contain non-diagonal matrix elements of the Coulomb potential, express the required exchange effect\footnote{In \eqref{eq:80.8} the matching creation and annihilation operators come from fields at the same spatial point. In \eqref{eq:80.9} they come from fields at different points.}.
 
-Bearing in mind that with a macroscopic volume \(V\) the electron momenta have an almost continuous sequence of values, we can change from summation over \(\mathbf{p}_1\) and \(\mathbf{p}_2\) to integration over \(V^2\mathrm{d}^3 p_1\mathrm{d}^3 p_2 / (2\pi \hbar)^6\); the limitation \(\mathbf{p}_1 \neq \mathbf{p}_2\) then becomes unimportant. The integral in \eqref{eq:80.9} is
-\begin{equation*}\archiveformula{V \int e^{i (\mathbf{p}_{1} - \mathbf{p}_{2}) \cdot r / \hbar}   \mathrm{d} V / r = V \cdot 4 \pi \hbar^{2} / (\mathbf{p}_{1} - \mathbf{p}_{2})^{2}.}\end{equation*}
-
+Bearing in mind that with a macroscopic volume \(V\) the electron momenta have an almost continuous sequence of values, we can change from summation over \(\mathbf{p}_1\) and \(\mathbf{p}_2\) to integration over \(V^2\mathrm{d}^3 p_1\mathrm{d}^3 p_2 / (2\pi \hbar)^6\); the limitation \(\mathbf{p}_1 \neq \mathbf{p}_2\) then becomes unimportant. The integral in \eqref{eq:80.9} uses the Coulomb Fourier transform\footnote{For \(\mathbf k\ne0\), the Coulomb transform is \(\int e^{i\mathbf k\cdot\mathbf r}\,\mathrm d^3r/r=4\pi/k^2\), understood as the limit with a convergence factor. See \hyperref[sec:117]{\S~117}, Problem 3.}
+\begin{equation*}\archiveformula{V \int e^{i (\mathbf{p}_{1} - \mathbf{p}_{2}) \cdot\mathbf r/\hbar}   \mathrm{d} V / r = V \cdot 4 \pi \hbar^{2} / (\mathbf{p}_{1} - \mathbf{p}_{2})^{2}.}\end{equation*}
 The expression \eqref{eq:80.9} then becomes
 \begin{equation*}\archiveformula{- 2 \pi e^{2} V \sum_{\sigma} \iint \frac{n_{\mathbf{p}_{1} \sigma} n_{\mathbf{p}_{2} \sigma}}{(\mathbf{p}_{1} - \mathbf{p}_{2})^{2}} \frac{\mathrm{d}^{3} p_{1} \mathrm{d}^{3} p_{2}}{(2 \pi)^{6} \hbar^{4}}.}\end{equation*}
 
 The statistical averaging of this expression is taken (in the approximation considered) over the equilibrium distribution for an ideal gas. Because the particles of an ideal gas in different quantum states are statistically independent, we then have
 \begin{equation*}\archiveformula{\left\langle n_{p_{1} \sigma} n_{p_{2} \sigma} \right\rangle = \overline{{{n_{p_{1} \sigma}}}} \overline{{{n_{p_{2} \sigma}}}};}\end{equation*}
 the mean values on the right are given by the Fermi distribution
-\begin{equation*}\archiveformula{\overline{{{n_{\mathrm{p} \sigma}}}} = [ e^{(s - \mu_{0}) / T} + 1 ]^{- 1},}\end{equation*}
+\begin{equation*}\archiveformula{\bar n_{\mathbf p\sigma}=[e^{(p^2/(2m)-\mu_e)/T}+1]^{-1},}\end{equation*}
 where \(\mu_{e}\) is the chemical potential of the electrons. Lastly, since the resulting expression is simply proportional to \(e^{2}\), according to \eqref{eq:80.4} it gives immediately the required correction to the thermodynamic potential of the plasma:
-
-\archivenote{† For a better understanding of the structure of the terms \eqref{eq:80.8} and \eqref{eq:80.9}, it may be noted that in the former the pairs of operators \(\hat{a}_{po}\) and \(\hat{a}_{po}^{+}\) with the same indices come from \(\psi\) -operators taken at the same point in space ( \(r_{1}\) or \(r_{2}\) ); in \eqref{eq:80.9} they come from \(\psi\) -operators taken at different points.}
-
-\archivenote{‡ Here we make use of the familiar expression for the Fourier component of the Coulomb potential:}
-
-\archivenote{\(\int e^{ik \cdot r} \,\allowbreak \mathrm{d}V/r = 4\pi/k^2;\)}
-\archivenote{see the footnote to \hyperref[sec:117]{\S~117}, Problem 3.}
-
+% The note comparing the contractions follows the direct and exchange terms.
+% The Coulomb transform is given where it enters the calculation.
+%
+%
 % Source PDF p. 267
 \begin{equation*}\archiveformula{\Omega_{\mathrm{exch}} = - \frac{4 \pi e^{2}}{\hbar^{4}} V \iint \frac{\overline{{n_{\mathrm{p}_{1}}}} \overline{{n_{\mathrm{p}_{2}}}}}{(\mathbf{p}_{1} - \mathbf{p}_{2})^{2}} \frac{\mathrm{d}^{3} p_{1} \mathrm{d}^{3} p_{2}}{(2 \pi)^{6}}}\tag{80.10}\label{eq:80.10}\end{equation*}
-
 (E. Wigner and F. Seitz, 1934).
 
-In the limit of a highly degenerate electron gas ( \(T \ll \hbar^2 n^{2/3}/m\) ), the distribution \(\overline{n_{\mathfrak{p}}}\) becomes a step function ( \(\overline{n_{\mathfrak{p}}}=1\) for \(p < p_F\), = 0 for \(p > p_F\) ). The calculation of the integral then gives †
-\begin{equation*}\archiveformula{\Omega_{\mathrm{exch}} = - V e^{2} p_{F}^{4} / 4 \pi^{3} \hbar^{4} = - V e^{2} m^{2} \mu_{e}^{2} / \pi^{3} \hbar^{4}.}\tag{80.11}\label{eq:80.11}\end{equation*}
-
+In the limit of a highly degenerate electron gas ( \(T \ll \hbar^2 n^{2/3}/m\) ), the distribution \(\overline{n_{\mathfrak{p}}}\) becomes a step function ( \(\overline{n_{\mathfrak{p}}}=1\) for \(p < p_F\), = 0 for \(p > p_F\) ). The integral then gives\footnote{Set \(\mathbf q=\mathbf p_1-\mathbf p_2\) and \(\mathbf s=(\mathbf p_1+\mathbf p_2)/2\). The domain in \(\mathbf s\) at fixed \(0\le q\le2p_F\) is the intersection of two spheres of radius \(p_F\), centred a distance \(q\) apart. It consists of two caps of height \(h=p_F-q/2\). Its volume is \((2\pi/3)h^2(3p_F-h)\). The angular integral in \(\mathbf q\) cancels the \(q^{-2}\) weight, giving \(I=4\pi\int_0^{2p_F}(2\pi/3)h^2(3p_F-h)\,\mathrm dq=4\pi^2p_F^4\).}
+\begin{equation*}\archiveformula{\Omega_{\mathrm{exch}} = -\frac{Ve^2p_F^4}{4\pi^3\hbar^4}=-\frac{Ve^2m^2\mu_e^2}{\pi^3\hbar^4}.}\tag{80.11}\label{eq:80.11}\end{equation*}
 This quantity, if the chemical potential in it is expressed in terms of the number density of electrons \(n_{e} = N_{e}/V\) according to \eqref{eq:57.3}, gives the correction to the free energy:
 \begin{equation*}\archiveformula{F_{\mathrm{exch}} = - N_{e} \frac{3^{4 / 3}}{4 \pi^{1 / 3}} e^{2} n_{e}^{1 / 3}.}\tag{80.12}\label{eq:80.12}\end{equation*}
 
-In the opposite limiting case of a Boltzmann gas ( \(\mu_e < 0\), \(|\mu_e| \gg T\) ), a calculation from formula \eqref{eq:80.10} gives‡
-\begin{equation*}\archiveformula{\Omega_{\mathrm{exch}} = - V \frac{e^{2} m^{2} T^{2}}{4 \pi^{2} \hbar^{4}} e^{2 \mu_{s} / T}}\tag{80.13}\label{eq:80.13}\end{equation*}
+In the opposite limiting case of a Boltzmann gas ( \(\mu_e < 0\), \(|\mu_e| \gg T\) ), evaluation of \eqref{eq:80.10} gives\footnote{In the variables \(\mathbf q,\mathbf s\) of the preceding note the product of the two occupations is \(\exp[2\mu_e/T-(4s^2+q^2)/(4mT)]\). Both \(\mathbf q\) and \(\mathbf s\) range over all space. The momentum integral with the weight \(q^{-2}\) is \(4\pi^3(mT)^2e^{2\mu_e/T}\).}
+\begin{equation*}\archiveformula{\Omega_{\mathrm{exch}} = - V \frac{e^{2} m^{2} T^{2}}{4 \pi^{2} \hbar^{4}} e^{2\mu_e/T}}\tag{80.13}\label{eq:80.13}\end{equation*}
 or, expressing \(\mu_{e}\) in terms of \(n_e\) according to \eqref{eq:46.1a},
-\begin{equation*}\archiveformula{F_{\mathrm{exch}} = - V \frac{\pi e^{2} h^{2} n_{e}^{2}}{2 m T}.}\tag{80.14}\label{eq:80.14}\end{equation*}
+\begin{equation*}\archiveformula{F_{\mathrm{exch}} = - V \frac{\pi e^2\hbar^2n_e^2}{2 m T}.}\tag{80.14}\label{eq:80.14}\end{equation*}
 
-† The integral
-\begin{equation*}\archiveformula{I = \iint \frac{\mathrm{d}^{3} p_{1} \mathrm{d}^{3} p_{2}}{(\mathbf{p}_{1} - \mathbf{p}_{2})^{2}}, \quad p_{1}, p_{2} \leqslant p_{F},}\end{equation*}
-is converted by the substitutions \(\mathbf{p}_1 - \mathbf{p}_2 = \mathbf{q},\allowbreak \frac{1}{2} (\mathbf{p}_1 + \mathbf{p}_2) = \mathbf{s}\) into \(I = \iint q^{-2} \,\allowbreak \mathrm{d}^3 q \,\allowbreak \mathrm{d}^3 s\), taken over the range \(|\mathbf{s} \pm \frac{1}{2} \mathbf{q}| < p_F\). The integral \(\int \mathrm{d}^3 s\) (for a given \(\mathbf{q}\) ) is the volume between two spheres of radius \(p_F\) whose centres are at a distance \(q\) apart:
-\begin{equation*}\archiveformula{\int \mathrm{d}^{3} s = \frac{4 \pi}{3} h^{2} (3 p_{F} - h), \quad h = p_{F} - \frac{1}{2} q.}\end{equation*}
+% The Fermi-sphere overlap is evaluated in the footnote to (80.11).
+%
+%
+%
+%
 
-Integrating over q from 0 to \(2p_{F}\), we get \(I = 4\pi^{2}p_{F}^{4}\).
-
-‡ In this case
-\begin{equation*}\archiveformula{\begin{array}{r l} \overline{{n_{\mathrm{p}_{1}}}} \overline{{n_{\mathrm{p}_{2}}}} & = \exp \left\{\frac{2 \mu_{e}}{T} - \frac{p_{1}^{2} + p_{2}^{2}}{2 m T} \right\} \\ & = \exp \left\{\frac{2 \mu_{e}}{T} - \frac{4 s^{2} + q^{2}}{4 m T} \right\} \end{array}}\end{equation*}
-and the integration over \(d^{3}s\) \(d^{3}q\) extends to the whole of q-space and s-space.
-
+% The Gaussian integral accompanies (80.13).
+%
+%
 % Source PDF p. 268
-When \(T \sim \mu_e\), the exchange correction \(F_{\mathrm{exch}} \sim Ve^2 n^{4/3}\), whereas the correlation correction found in \hyperref[sec:78]{\S~78} is \(F_{\mathrm{corr}} \sim Ve^3 n^{3/3} / T^{1/2}\); from the condition for slight non-ideality,
+When \(T \sim \mu_e\), the exchange correction \(F_{\mathrm{exch}} \sim Ve^2 n^{4/3}\), whereas the correlation correction found in \hyperref[sec:78]{\S~78} is \(F_{\mathrm{corr}} \sim Ve^3n^{3/2} / T^{1/2}\); from the condition for slight non-ideality,
 \begin{equation*}\archiveformula{F_{\text{ corr }} / F_{\text{ exch }} \sim (e^{2} n^{1 / 3} / T)^{1 / 2} \ll 1,}\end{equation*}
-i.e. the electron exchange correction is in fact the principal one. As the temperature increases, however, \(F_{exch}\) decreases more rapidly than \(F_{corr}\) (for \(T \gg \mu_{e}\), \(F_{exch} \propto T^{-1}\), but \(F_{corr} \propto T^{-1/2}\) ). There is consequently a region in which the two contributions are of the same order of magnitude, but in this region the degeneracy of the plasma is already slight and the classical formulae \eqref{eq:78.11}–\eqref{eq:78.14} are therefore applicable for the correlation correction.\footnote{The question of calculating the correlation correction for any degree of degeneracy of the electrons has some methodological interest, nevertheless. This will be discussed in Part 2.}
+i.e. the electron exchange correction is in fact the principal one. As the temperature increases, however, \(F_{exch}\) decreases more rapidly than \(F_{corr}\) (in the nondegenerate limit at fixed density, \(F_{exch} \propto T^{-1}\), but \(F_{corr} \propto T^{-1/2}\) ). There is consequently a region in which the two contributions are of the same order of magnitude, but in this region the degeneracy of the plasma is already slight and the classical formulae \eqref{eq:78.11}–\eqref{eq:78.14} are therefore applicable for the correlation correction.\footnote{The question of calculating the correlation correction for any degree of degeneracy of the electrons has some methodological interest, nevertheless. This will be discussed in Part 2.}
 
-In the foregoing discussion we have assumed that the ion component of the plasma is not degenerate and also that it is nearly ideal, i.e. that the ion interaction energy is small in comparison with the ion thermal energy: \(n^{1/8}e^2 \ll T\). If the plasma density is not too large,
+In the foregoing discussion we have assumed that the ion component of the plasma is not degenerate and also that it is nearly ideal, i.e. that the ion interaction energy is small in comparison with the ion thermal energy: \(n^{1/3}e^2\ll T\)\footnote{The following estimates use unit ion charge, as in a fully ionised hydrogen plasma.}. If the plasma density is not too large,
 \begin{equation*}\archiveformula{m e^{2} / \hbar^{2} \ll n^{1 / 3} \ll e^{2} M / \hbar^{2},}\tag{80.15}\label{eq:80.15}\end{equation*}
 where M is the ion mass, the temperature \(T \sim n^{1/3}e^{2}\) exceeds the ion degeneracy temperature:
 \begin{equation*}\archiveformula{T \sim e^{2} n^{1 / 3} \gg \hbar^{2} n^{2 / 3} / M}\tag{80.16}\label{eq:80.16}\end{equation*}
-
-(and \(T \ll e^{4}M / h^{2}\) ). Under these conditions, the ion component forms a non-degenerate but far from ideal system. Then an ordered configuration of the nuclei corresponds to the minimum interaction energy of the ions with one another and with the electrons, i.e. the nuclei form a crystal lattice (A. A. Abrikosov, 1960). This leads to the result that the energies of the direct Coulomb interaction of various particles do not completely balance. In each lattice cell, the ion field is balanced by the electrons in the cell, but the interaction energy of the particles within one cell (dimensions \(\sim n^{-1/3}\) ) is not zero. A rough estimate of this energy is \(\sim e^{2}n^{1/3}\), and for the whole lattice (with \(N \sim Vn\) cells) the binding energy is
-\begin{equation*}\archiveformula{\left| E_{\text{ l   a   t   t }} \right| \sim N e^{2} n^{1 / 3} \sim V e^{2} n^{4 / 3}.}\tag{80.17}\label{eq:80.17}\end{equation*}
-
-This agrees in order of magnitude with the exchange energy of the degenerate electron component of the plasma. For a stable lattice the binding energy is, of course, negative.§
-
-\archivenote{‡ In this and the following estimates we put for simplicity z = 1 (a hydrogen plasma).}
-
-\archivenote{§ For a quantitative calculation of the lattice binding energy see A. A. Abrikosov, Soviet Physics JETP 12, 1254, 1961.}
+and \(T\ll e^4M/\hbar^2\) on the Coulomb temperature scale. The ion degeneracy temperature can therefore be well below the scale of the Coulomb interaction. At temperatures sufficiently far below the latter, the classical ions can form an ordered lattice (A. A. Abrikosov, 1960). Neutrality cancels the uniform Coulomb contribution, while the individual cells retain a finite interaction energy. Each cell has a linear size of order \(n^{-1/3}\) and an energy of order \(e^2n^{1/3}\). For \(N\sim Vn\) cells the resulting binding energy is
+\begin{equation*}\archiveformula{\left| E_{\rm latt} \right| \sim N e^{2} n^{1 / 3} \sim V e^{2} n^{4 / 3}.}\tag{80.17}\label{eq:80.17}\end{equation*}
+The lattice contribution has the same order of magnitude as the exchange energy of the degenerate electrons. For a bound lattice the contribution is negative\footnote{For a quantitative calculation of the lattice binding energy, see A. A. Abrikosov, Soviet Physics JETP 12, 1254, 1961.}.
+% The choice of ion charge is attached to the estimates.
+% The reference follows the binding-energy estimate.

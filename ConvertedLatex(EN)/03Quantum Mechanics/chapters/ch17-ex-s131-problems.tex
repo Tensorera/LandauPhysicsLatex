@@ -1,69 +1,59 @@
 \archiveproblems{Problems}
 
 % Source PDF p. 557
-\noindent \textbf{PROBLEM 1.} Determine the total scattering cross-section for a spherical square potential well of radius \(a\) and depth \(U_{0}\) with the condition \eqref{eq:131.1}: \(U_{0} \ll h^{2}k^{2}/m\).
+\noindent \textbf{PROBLEM 1.} Determine the total scattering cross-section for a spherical square potential well of radius \(a\) and depth \(U_{0}\) with the condition \eqref{eq:131.1}: \(U_0\ll\hbar^2 k^2/m\).
 
 \noindent \textbf{SOLUTION.} We have
-\begin{equation*}\archiveformula{\int_{- \infty}^{\infty} U d z = - 2 U_{0} \sqrt{(a^{2} - \rho^{2})}.}\end{equation*}
-
+\begin{equation*}\archiveformula{\int_{- \infty}^{\infty} U d z = - 2 U_{0} \sqrt{a^2-\rho^2},\quad \rho<a.}\end{equation*}
 According to \eqref{eq:131.7}, the forward-scattering amplitude \((\mathbf{q} = 0)\) is
-\begin{equation*}\archiveformula{\begin{array}{r l} f (0) = & - \frac{i k}{2 \pi} \int_{0}^{\pi} \left[ \exp \left(\frac{2 i U_{0}}{\hbar v} \sqrt{(a^{2} - \rho^{2})}\right) - 1 \right] \cdot 2 \pi \rho d \rho \\ = & - i k a^{2} \int_{0}^{\frac{1}{2}} (e^{2 i x} - 1) x d x \\ = & + k a^{2} \left[ i - \frac{e^{2 i x}}{\nu} - \frac{i}{2 L^{2}} (e^{2 i x} - 1) \right], \end{array}}\end{equation*}
-where \(\nu = U_{0}a/\hbar\nu\) is the “Born parameter”. By means of the optical theorem \eqref{eq:125.9}, we hence find the total cross-section:
+\begin{equation*}\archiveformula{\begin{array}{r l} f (0) = & - \frac{i k}{2 \pi} \int_0^a \left[ \exp \left(\frac{2 i U_{0}}{\hbar v} \sqrt{(a^{2} - \rho^{2})}\right) - 1 \right] \cdot 2 \pi \rho d \rho \\ = & -\frac{ika^2}{\nu^2}\int_0^\nu (e^{2 i x} - 1) x d x \\ = & \frac{ka^2}{2}\left[i-\frac{e^{2i\nu}}{\nu}-\frac{i}{2\nu^2}(e^{2i\nu}-1)\right], \end{array}}\end{equation*}
+where \(\nu=U_0a/(\hbar v)\) is the “Born parameter”. By means of the optical theorem \eqref{eq:125.9}, we hence find the total cross-section:
 \begin{equation*}\archiveformula{\sigma = 2 \pi a^{2} \left[ 1 + \frac{1}{2 \nu^{2}} - \frac{\sin 2 \nu}{\nu} - \frac{\cos 2 \nu}{2 \nu^{2}} \right]}\end{equation*}
 
-In the limiting (Born) case \(\nu \ll 1\), this gives \(o = 2\pi a^{2}\nu^{3}\), in agreement with \hyperref[sec:126]{\S~126}, Problem 1. In the opposite limiting case \(\nu \gg 1\), we have simply \(o = 2\pi a^{2}\), i.e. twice the geometrical cross-section. The latter result has a simple significance. For \(\nu \gg 1\), all particles with impact parameter p < a are scattered, i.e. are removed from the incident beam. In this sense the well behaves as an “absorbing” sphere; and, according to Babinet’s principle (see Fields, end of \hyperref[sec:61]{\S~61}), the total cross-section is twice the “absorption” cross-section.
+In the limiting (Born) case \(\nu \ll 1\), this gives \(\sigma\simeq2\pi a^2\nu^2\), in agreement with \hyperref[sec:126]{\S~126}, Problem 1. In the opposite limiting case \(\nu \gg 1\), we have simply \(\sigma\simeq2\pi a^2\), i.e. twice the geometrical cross-section. The latter result has a simple significance. For \(\nu \gg 1\), all particles with impact parameter p < a are scattered, i.e. are removed from the incident beam. In this sense the well behaves as an “absorbing” sphere; and, according to Babinet’s principle (see \textit{Fields}, end of §61), the total cross-section is twice the “absorption” cross-section.
 
 \noindent \textbf{PROBLEM 2.} The same as Problem 1, but for a field \(U = U_0 \exp(-r^2 / a^2)\).
 
 \noindent \textbf{SOLUTION.} In this case
 \begin{equation*}\archiveformula{\int_{- \infty}^{\infty} U   \mathrm{d} z = a \sqrt{\pi} U_{0} \exp (- \rho^{2} / a^{2}).}\end{equation*}
-
 % Source PDF p. 558
 Substituting in \eqref{eq:131.7} and making an obvious change of variable in the integral, we obtain for the scattering amplitude at zero angle
-\begin{equation*}\archiveformula{f (0) = - \frac{1}{2} i k a^{2} \int_{0}^{\sqrt{n}} \left(e^{- i u} - 1\right) d u / u,}\end{equation*}
-where again \(\nu = U_0a / \hbar v\). Hence the total cross-section is
-\begin{equation*}\archiveformula{\sigma = 2 \pi a^{2} \int_{0}^{\sqrt{x}} (1 - \cos u) d u / u.}\end{equation*}
+\begin{equation*}\archiveformula{f (0) = - \frac{1}{2} i k a^{2} \int_{0}^{|\nu|\sqrt\pi} \left(e^{- i u} - 1\right) d u / u,}\end{equation*}
+Here \(\nu=U_0a/(\hbar v)>0\) for the displayed phase. For \(U_0<0\), \(\nu\) in the integration limit is replaced by \(|\nu|\) and the sign of the phase reverses. Hence the total cross-section is
+\begin{equation*}\archiveformula{\sigma = 2 \pi a^{2} \int_{0}^{|\nu|\sqrt\pi} (1 - \cos u) d u / u.}\end{equation*}
 
-For \(\nu \ll 1\) the integrand is \(\frac{1}{2} u\) and the cross-section \(c = \frac{1}{2}\pi a^2\nu^2\), in accordance with the result of \hyperref[sec:126]{\S~126}, Problem 2 (for \(ka \gg 1\) ). For \(\nu \gg 1\), we write the integrand as \((1 - e^{-\lambda u}\cos u)/u\) with a small parameter \(\lambda\), which afterwards is made to tend to zero. Integration by parts then gives
+For \(\nu \ll 1\) the integrand is \(\frac{1}{2} u\) and the cross-section \(\sigma\simeq\tfrac12\pi^2a^2\nu^2\), in accordance with the result of \hyperref[sec:126]{\S~126}, Problem 2 (for \(ka \gg 1\) ). For \(\nu \gg 1\), we write the integrand as \((1 - e^{-\lambda u}\cos u)/u\) with a small parameter \(\lambda\), which afterwards is made to tend to zero. Integration by parts then gives
 \begin{equation*}\archiveformula{\begin{array}{r l} \int_{0}^{\nu \sqrt{\pi}} (1 - \cos u) \mathrm{d} u / u & \approx \log (\nu \sqrt{\pi}) - \int_{0}^{\infty} \log u \sin u \mathrm{d} u \\ & = \log (\nu \sqrt{\pi}) + C, \end{array}}\end{equation*}
-where \(C\) is Euler's constant Thus
-\begin{equation*}\archiveformula{\sigma = 2 \pi a^{2} \log (\nu \sqrt{\pi e^{C}}) \text{   for   } \nu \gg 1.}\end{equation*}
+where \(C\) is Euler’s constant. Thus
+\begin{equation*}\archiveformula{\sigma = 2 \pi a^{2} [\log(|\nu|\sqrt\pi)+C] \text{   for   } \nu \gg 1.}\end{equation*}
 
 \noindent \textbf{PROBLEM 3.} Determine the cross-section for small-angle scattering of electrons in a magnetic field concentrated in a cylindrical region of radius \(a\) (Y. Aharonov and D. Bohm 1959).
 
-\noindent \textbf{SOLUTION.} Let the magnetic field be along the y-axis, which is also the axis of the cylindrical region, and let the direction of incidence of the electrons be taken as the z-axis. Then the scattering is independent of the coordinate y, and we can consider a two-dimensional problem in the xx-plane.
+\noindent \textbf{SOLUTION.} Let the magnetic field be along the y-axis, which is also the axis of the cylindrical region, and let the direction of incidence of the electrons be taken as the z-axis. Then the scattering is independent of the coordinate y, and we can consider a two-dimensional problem in the xz-plane.
 
 Outside the cylindrical region, the field H = 0, but the vector potential is not zero:
 \begin{equation*}\archiveformula{\mathbf{A} = (\Phi / 2 \pi) \nabla \phi ,}\tag{1}\end{equation*}
 where \(\phi\) is the polar angle in the xz-plane and \(\Phi\) the magnetic flux; for, integrating over the area of a circle (with radius r > a) in this plane, we have
 \begin{equation*}\archiveformula{\int H \mathrm{d} x \mathrm{d} z = \oint \mathbf{A}. \mathrm{d} l = [ \Phi \phi / 2 \pi ]_{0}^{2 \pi} = \Phi .}\end{equation*}
-
 The potential (1) changes the phase of the electron wave function (plane wave); according to \eqref{eq:111.9}, we have
 \begin{equation*}\archiveformula{\psi = e^{i k z} \exp (i e \Phi \phi / 2 \pi \hbar c).}\tag{2}\end{equation*}
+This expression is inapplicable in a narrow region along the half-axis \(z>0\), where the particles that passed through the field region are deflected. The phase formula (2) is used on the two sides of this region with angles differing by \(2\pi\), for instance \(\mp\pi\).
+% The momentum-transfer restriction appears in the following paragraph.
 
-\archivenote{This expression, however, is inapplicable in a narrow region along the half-axis z>0, since the motion of the particles that have passed through the field region is perturbed by the field. This explains the apparent non-uniqueness of the function (2) when the angle \(\phi\) increases by \(2\pi\) as we pass round the origin. In reality, there is a cut (of finite width) near the half-axis z>0, resulting from the invalidity of formula (2); on the two sides of the cut, \(\phi\) has values differing by \(2\pi\), for example \(\mp\pi\).}
-
-\archivenote{\(q \approx k\theta (qa \ll 1, \theta \ll 1)\)}
-
-\archivenote{For scattering at small angles \(\theta\) with a small momentum transfer \(q \approx k\theta\) ( \(qa \ll 1\), \(\theta \ll 1\) ), transverse distances \(x \sim 1/q \gg a\) are important, and the width of the cut may be neglected.}
-
+For \(\theta\ll1\) and \(qa\ll1\), with \(q\simeq k\theta\), transverse distances \(x\sim1/q\gg a\) dominate. The finite width of the region may then be neglected.
 % Source PDF p. 559
-Considering the region \(z \gg |x|\), we can also neglect the dependence of \(\psi\) on \(x\) on either side of the \(z\) -axis, obtaining†
-\begin{equation*}\archiveformula{\left.\begin{array}{r l} \psi = e^{ikz} F(x), & F(x) = \exp(-ie\Phi/(2\hbar c)),\quad x > 0, \\ & \phantom{F(x)} = \exp(ie\Phi/(2\hbar c)),\quad x < 0. \end{array}\right\}}\end{equation*}
+Considering the region \(z \gg |x|\), we can also neglect the dependence of \(\psi\) on \(x\) on either side of the \(z\) -axis, obtaining\footnote{At sufficiently large \(z\), diffraction modifies the step profile, as with \eqref{eq:131.4}.}
+\begin{equation*}\archiveformula{\left.\begin{array}{r l} \psi = e^{ikz} F(x), & F(x) = \exp(-ie\Phi/(2\hbar c)),\quad x > 0, \\ & \phantom{F(x)} = \exp(ie\Phi/(2\hbar c)),\quad x < 0. \end{array}\right\}}\tag{3}\end{equation*}
 
-(3)
-
-The "two-dimensional" scattering amplitude is calculated from formula \eqref{eq:131.7a}. For \(q \neq 0\) we have
-\begin{equation*}\archiveformula{f = \frac{1}{i} \sqrt{\frac{k}{2 \pi}} \left\{\exp \left(- \frac{i e \Phi}{2 \hbar c}\right) \int_{0}^{\infty} e^{- i \varphi} d x + \text{ complex   conjugate } \right\}.}\end{equation*}
-
+% The printed equation number (3) is restored to the step profile.
+\noindent The "two-dimensional" scattering amplitude is calculated from \eqref{eq:131.7a}.\footnote{The transverse Fourier formula at \(q\ne0\) can also be derived by the diffraction argument above.} For \(q \neq 0\) we have
+\begin{equation*}\archiveformula{f = \frac{1}{i} \sqrt{\frac{k}{2 \pi}} \left\{\exp \left(- \frac{i e \Phi}{2 \hbar c}\right) \int_0^\infty e^{-iqx}\,\mathrm dx + \text{ complex   conjugate } \right\}.}\end{equation*}
 The integral is calculated by including a factor \(e^{-\lambda x}\) and then taking the limit \(\lambda \to 0\). The result is
 \begin{equation*}\archiveformula{f = \frac{i}{q} \sqrt{\frac{2 k}{\pi}} \sin \frac{e \Phi}{2 \hbar c}.}\end{equation*}
-
 Hence the scattering cross-section is
-\begin{equation*}\archiveformula{\mathrm{d} \sigma = | f |^{2} \mathrm{d} \theta = \frac{2}{\pi k} \sin^{2} \frac{\epsilon \Phi}{2 \hbar c}. \mathrm{d} \theta / \theta^{2}.}\tag{4}\end{equation*}
-
-For \(e\Phi/\hbar c \ll 1\), we obtain
-\begin{equation*}\archiveformula{\mathrm{d} \sigma = \frac{e^{2} \Phi^{2}}{2 \pi k h^{2} c^{2}} \frac{\mathrm{d} \theta}{\theta^{2}},}\end{equation*}
+\begin{equation*}\archiveformula{\mathrm{d} \sigma = | f |^{2} \mathrm{d} \theta = \frac{2}{\pi k} \sin^{2} \frac{e\Phi}{2 \hbar c}. \mathrm{d} \theta / \theta^{2}.}\tag{4}\end{equation*}
+For \(|e\Phi|/(\hbar c)\ll1\), we obtain
+\begin{equation*}\archiveformula{\mathrm{d} \sigma = \frac{e^{2} \Phi^{2}}{2 \pi k\hbar^2c^2} \frac{\mathrm{d} \theta}{\theta^{2}},}\end{equation*}
 which corresponds to the case where perturbation theory is applicable.
 
-Note the periodic dependence of the cross-section (4) on the magnetic field strength, and the divergence of the total cross-section when \(\theta\to0\), although the field is concentrated in a finite region of space. These are both specifically quantum effects.
+Note the periodic dependence of the cross-section (4) on the magnetic field strength, and the forward divergence for nonzero \(\sin[e\Phi/(2\hbar c)]\) as \(\theta\to0\), although the field is concentrated in a finite region of space. These are both specifically quantum effects.

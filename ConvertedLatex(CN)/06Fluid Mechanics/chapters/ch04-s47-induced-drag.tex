@@ -7,20 +7,17 @@
 
 类似于 \hyperref[sec:21]{\S~21} 的做法, 设平面 \(x = x_{1}\) 和平面 \(x = x_{2}\) 分别位于物体后方和前方很远处, 我们把力 \(F_{x}\) 写为通过这两个平面的总动量流的 \(x\) 分量之差. 如果把速度的三个分量写为 \(U + v_{x}, v_{y}, v_{z}\) 的形式, 对于动量流密度的分量 \(\Pi_{xx}\) 就有表达式
 \begin{equation*}\archiveformula{\Pi_{x x} = p + \rho (U + v_{x})^{2},}\end{equation*}
-
-\archivenote{① 在中文文献中, 这个条件通常称为库塔-茹科夫斯基条件. ——译者}
-
+% 原注已归入引用处。
 % Source PDF p. 219
 于是阻力为
 \begin{equation*}\archiveformula{F_{x} = \left(\iint_{x = x_{2}} - \iint_{x = x_{1}}\right) \left[ p + \rho (U + v_{x})^{2} \right] \mathrm{d} y \mathrm{d} z.}\tag{47.1}\label{eq:47.1}\end{equation*}
-
 因为尾迹很薄, 所以 (在沿平面 \(x = x_{1}\) 的积分中) 可以忽略沿尾迹横截面的积分, 于是处处仅对尾迹以外的区域进行积分即可. 但是, 尾迹以外的流动是势流, 并且成立伯努利公式
 \begin{equation*}\archiveformula{p + \frac{\rho}{2} | \boldsymbol{U} + \boldsymbol{v} |^{2} = p_{0} + \frac{\rho U^{2}}{2},}\end{equation*}
 所以
 \begin{equation*}\archiveformula{p = p_{0} - \rho U v_{x} - \frac{\rho}{2} \rho (v_{x}^{2} + v_{y}^{2} + v_{z}^{2}).}\tag{47.2}\label{eq:47.2}\end{equation*}
+
 这里不能 (像 \hyperref[sec:21]{\S~21} 那样) 忽略二次项, 因为待求的阻力在所研究的情况下正是由它们决定的. 把 \eqref{eq:47.2} 代入 \eqref{eq:47.1}, 得到
 \begin{equation*}\archiveformula{F_{x} = \left(\iint_{x = x_{2}} - \iint_{x = x_{1}}\right) \left[ p_{0} + \rho U^{2} + \rho U v_{x} + \frac{\rho}{2} (v_{x}^{2} - v_{y}^{2} - v_{z}^{2}) \right] \mathrm{d} y \mathrm{d} z.}\end{equation*}
-
 常量 \(p_0 + \rho U^2\) 的积分之差等于零, \(\rho U v_x\) 的积分之差也等于零, 因为通过前后两个平面的流量 \(\iint \rho v_x \,\allowbreak \mathrm{d}y \,\allowbreak \mathrm{d}z\) 应当相同 (在所考虑的近似下可以忽略通过尾迹横截面的流量). 其次, 如果把平面 \(x = x_2\) 移动到物体前方足够远的地方, 则该平面上的速度 \(\pmb{v}\) 将有非常小的值, 于是可以忽略 \(\rho(v_x^2 - v_y^2 - v_z^2)\) 沿该平面的积分. 最后, 在绕流线型机翼的流动中, 尾迹外的速度 \(v_x\) 远小于 \(v_y\) 和 \(v_z\). 所以, 在沿平面 \(x = x_1\) 的积分中, \(v_x^2\) 与 \(v_y^2 + v_z^2\) 相比可以忽略不计. 因此, 我们得到
 \begin{equation*}\archiveformula{F_{x} = \frac{\rho}{2} \iint (v_{y}^{2} + v_{z}^{2}) d y d z,}\tag{47.3}\label{eq:47.3}\end{equation*}
 这里沿位于物体后方远处的一个平面 \(x = \mathrm{const}\) 进行积分, 并且积分域不包括尾迹的横截面\footnote{公式 \eqref{eq:47.3} 可能造成这样的印象: 当距离 \(x\) 增大时, 速度 \(v_y, v_z\) 的量级根本不会减小. 的确, 只要尾迹的厚度远小于其宽度, 正如我们在推导公式 \eqref{eq:47.3} 时所假设的那样, 上述想法就是正确的. 在机翼后方非常远的地方, 尾迹最终仍会变厚, 以至于其横截面大致上变为圆形. 公式 \eqref{eq:47.3} 在这里不再成立, 而 \(v_y, v_z\) 则随距离的增大而迅速减小.}.
@@ -30,7 +27,6 @@
 \begin{equation*}\archiveformula{F_{x} = \frac{\rho}{2} \iint \left[ \left(\frac{\partial \psi}{\partial y}\right)^{2} + \left(\frac{\partial \psi}{\partial z}\right)^{2} \right] \mathrm{d} y \mathrm{d} z,}\end{equation*}
 其中沿竖直坐标 \(y\) 的积分是从 \(+\infty\) 到 \(y_{1}\), 又从 \(y_{2}\) 到 \(-\infty (y_{1}, y_{2}\) 是尾迹上下边界的坐标, 见\hyperref[fig:26]{图26}). 因为尾迹以外为势流 \((\operatorname{rot} v = 0)\), 所以有
 \begin{equation*}\archiveformula{\frac{\partial^{2} \psi}{\partial y^{2}} + \frac{\partial^{2} \psi}{\partial z^{2}} = 0.}\end{equation*}
-
 对上述积分应用二维格林公式, 得到
 \begin{equation*}\archiveformula{F_{x} = - \frac{\rho}{2} \oint \psi \frac{\partial \psi}{\partial n} d l,}\end{equation*}
 这里的积分沿原来面积分的积分域边界线进行 \((\partial / \partial n\) 表示沿边界线外法向的导数). 在无穷远处 \(\psi = 0\), 所以积分应当沿尾迹横截面 (在 \(yz\) 平面上的截面) 的边界进行, 于是得到
@@ -39,41 +35,32 @@
 \begin{equation*}\archiveformula{\left(\frac{\partial \psi}{\partial y}\right)_{2} - \left(\frac{\partial \psi}{\partial y}\right)_{1} = \left(\frac{\partial \varphi}{\partial z}\right)_{2} - \left(\frac{\partial \varphi}{\partial z}\right)_{1} = \frac{\mathrm{d} \Gamma}{\mathrm{d} z},}\end{equation*}
 所以
 \begin{equation*}\archiveformula{F_{x} = \frac{\rho}{2} \int \psi \frac{\mathrm{d} \Gamma}{\mathrm{d} z} \mathrm{d} z.}\end{equation*}
-
 最后, 我们使用一个已知的势论公式
 \begin{equation*}\archiveformula{\psi = - \frac{1}{2 \pi} \int \left[ \left(\frac{\partial \psi}{\partial n}\right)_{2} - \left(\frac{\partial \psi}{\partial n}\right)_{1} \right] \ln r d l,}\end{equation*}
-其中积分是沿某条平面封闭曲线进行的, \(r\) 是从 \(\mathrm{d}l\) 到需要计算出 \(\psi\) 的那一点的距离, 而方括号中的表达式就是 \(\psi\) 在封闭曲线上的法向导数的间断值\footnote{在二维势论中, 这个公式给出了电荷密度为}. 在
-\begin{equation*}\archiveformula{\frac{1}{2 \pi} \left[ \left(\frac{\partial \psi}{\partial n}\right)_{2} - \left(\frac{\partial \psi}{\partial n}\right)_{1} \right]}\end{equation*}
-\archivenote{的带电平面封闭曲线所产生的电势.}
-
+其中积分是沿某条平面封闭曲线进行的, \(r\) 是从 \(\mathrm{d}l\) 到需要计算出 \(\psi\) 的那一点的距离, 而方括号中的表达式就是 \(\psi\) 在封闭曲线上的法向导数的间断值\footnote{在二维势论中, 这个公式给出了电荷密度为\begin{equation*}\archiveformula{\frac{1}{2 \pi} \left[ \left(\frac{\partial \psi}{\partial n}\right)_{2} - \left(\frac{\partial \psi}{\partial n}\right)_{1} \right]}\end{equation*}的带电平面封闭曲线所产生的电势.}. 在
+% 原注续文已归入引用处。
+% 原注续文已归入引用处。
 % Source PDF p. 221
 上述情况下, 积分曲线是 \(z\) 轴的一段, 所以对于函数 \(\psi(y, z)\) 在 \(z\) 轴上的值可以写出:
 \begin{equation*}\archiveformula{\psi (0, z) = \frac{1}{2 \pi} \int \left[ \left(\frac{\partial \psi}{\partial y}\right)_{1} - \left(\frac{\partial \psi}{\partial y}\right)_{2} \right] \ln | z - z^{\prime} | d z^{\prime} = - \frac{1}{2 \pi} \int \frac{d \Gamma (z^{\prime})}{d z^{\prime}} \ln | z - z^{\prime} | d z^{\prime}.}\end{equation*}
-
 最后, 把它代入 \(F_{x}\), 就得到诱导阻力的下列公式:
 \begin{equation*}\archiveformula{F_{x} = - \frac{\rho}{4 \pi} \int_{0}^{l} \int_{0}^{l} \frac{\mathrm{d} \Gamma (z)}{\mathrm{d} z} \cdot \frac{\mathrm{d} \Gamma (z^{\prime})}{\mathrm{d} z^{\prime}} \ln | z - z^{\prime} | \mathrm{d} z \mathrm{d} z^{\prime}}\tag{47.4}\label{eq:47.4}\end{equation*}
-
 (L. 普朗特, 1918). 这里已经把翼展表示为 \(l_{z} = l\), 并把 \(z\) 的原点取在机翼一端.
 
-如果 \(z\) 轴方向上的所有长度都增加某个倍数 ( \(\Gamma\) 保持不变), 则积分 \eqref{eq:47.4} 将保持不变\footnote{为了避免误解，我们指出，当长度单位变化时，被积函数中的对数将增加一个常数，但这是无关紧要的。其实，如果把上述积分中的 \(\ln |z - z'|\) 替换为一个常数，则相应积分必定为零，因为}. 这表明, 当翼展增大时, 机翼总诱导阻力的量级保持不变. 换言之, 单位长度机翼的诱导阻力随翼展增大而减小\footnote{在无穷大翼展的极限下，单位长度机翼的诱导阻力为零。其实，这时仍然还有不大的阻力，它取决于尾迹中的流量（即积分 \(\iint v_x \, \mathrm{d}y \, \mathrm{d}z\) ），我们在推导公式 \eqref{eq:47.3} 时忽略了这部分流量。该阻力既包括摩擦阻力，也包括起因于尾迹耗散的其余部分阻力。}. 与阻力不同, 总升力
+如果 \(z\) 轴方向上的所有长度都增加某个倍数 ( \(\Gamma\) 保持不变), 则积分 \eqref{eq:47.4} 将保持不变\footnote{为了避免误解，我们指出，当长度单位变化时，被积函数中的对数将增加一个常数，但这是无关紧要的。其实，如果把上述积分中的 \(\ln |z - z'|\) 替换为一个常数，则相应积分必定为零，因为\(\int \frac{\mathrm{d}\Gamma}{\mathrm{d}z}\mathrm{d}z = \Gamma | = 0\)(\(Γ\) 在尾迹边界上等于零).}. 这表明, 当翼展增大时, 机翼总诱导阻力的量级保持不变. 换言之, 单位长度机翼的诱导阻力随翼展增大而减小\footnote{在无穷大翼展的极限下，单位长度机翼的诱导阻力为零。其实，这时仍然还有不大的阻力，它取决于尾迹中的流量（即积分 \(\iint v_x \, \mathrm{d}y \, \mathrm{d}z\) ），我们在推导公式 \eqref{eq:47.3} 时忽略了这部分流量。该阻力既包括摩擦阻力，也包括起因于尾迹耗散的其余部分阻力。}. 与阻力不同, 总升力
 \begin{equation*}\archiveformula{F_{y} = - \rho U \int \Gamma \mathrm{d} z}\tag{47.5}\label{eq:47.5}\end{equation*}
-
 几乎按照正比关系随翼展的增大而增大, 而单位长度机翼的升力保持不变.
 
 为了实际计算积分 \eqref{eq:47.4} 和 \eqref{eq:47.5}, 下述方法颇为方便. 我们按照表达式
 \begin{equation*}\archiveformula{z = \frac{l}{2} (1 - \cos \theta), \quad 0 \leqslant \theta \leqslant \pi}\tag{47.6}\label{eq:47.6}\end{equation*}
-
 引入新变量 \(\theta\) 来代替坐标 z. 速度环量分布可以写为三角级数的形式:
 \begin{equation*}\archiveformula{\Gamma = - 2 U l \sum_{n = 1}^{\infty} A_{n} \sin n \theta .}\tag{47.7}\label{eq:47.7}\end{equation*}
 这里, \(\Gamma = 0\) 的条件在机翼两端 (即在 \(z = 0\), \(l\) 或 \(\theta = 0\), \(\pi\) 处) 是成立的.
 
 把这个表达式代入公式 \eqref{eq:47.5} 并计算积分 (并且利用函数 \(\sin \theta\) 和 \(\sin n\theta\) 在 \(n \neq 1\) 时的正交性), 我们得到
 \begin{equation*}\archiveformula{F_{y} = \frac{\rho U^{2}}{2} \pi l^{2} A_{1}.}\end{equation*}
-
-\archivenote{(\(Γ\) 在尾迹边界上等于零).}
-
-\archivenote{\(\int \frac{\mathrm{d}\Gamma}{\mathrm{d}z}\mathrm{d}z = \Gamma | = 0\)}
-
+% 原注续文已归入引用处。
+% 原注续文已归入引用处。
 % Source PDF p. 222
 因此, 升力仅依赖于展开式 \eqref{eq:47.7} 中的第一个系数. 对于升力因子 \eqref{eq:46.2}, 我们有
 \begin{equation*}\archiveformula{C_{y} = \pi \lambda A_{1},}\tag{47.8}\label{eq:47.8}\end{equation*}
@@ -81,10 +68,8 @@
 
 为了计算阻力, 我们对公式 \eqref{eq:47.4} 进行一次分部积分, 从而把它改写为
 \begin{equation*}\archiveformula{F_{x} = \frac{\rho}{4 \pi} \int_{0}^{l} \int_{0}^{l} \Gamma (z) \frac{\mathrm{d} \Gamma (z^{\prime})}{\mathrm{d} z^{\prime}} \frac{\mathrm{d} z \mathrm{d} z^{\prime}}{z - z^{\prime}}.}\tag{47.9}\label{eq:47.9}\end{equation*}
-
-容易看出, 这里对 \(z'\) 的积分必须取其主值. 把 \eqref{eq:47.7} 代入, 经过初等运算①即可得到以下诱导阻力因子公式:
+容易看出, 这里对 \(z'\) 的积分必须取其主值. 把 \eqref{eq:47.7} 代入, 经过初等运算\footnote{在对 \(z'\) 积分时，必须计算积分 (主值)}即可得到以下诱导阻力因子公式:
 \begin{equation*}\archiveformula{C_{x} = \pi \lambda \sum_{n = 1}^{\infty} n A_{n}^{2}.}\tag{47.10}\label{eq:47.10}\end{equation*}
-
 就像升力因子那样, 我们定义机翼的阻力因子为
 \begin{equation*}\archiveformula{C_{x} = \frac{F_{x}}{l_{x} l_{z} \rho U^{2} / 2},}\tag{47.11}\label{eq:47.11}\end{equation*}
 这里的阻力也是指 \(xz\) 平面单位面积上的阻力.

@@ -5,12 +5,10 @@
 
 第一个这样的特征量是二阶关联张量
 \begin{equation*}\archiveformula{B_{i k} = \langle (v_{2 i} - v_{1 i}) (v_{2 k} - v_{1 k}) \rangle .}\tag{34.1}\label{eq:34.1}\end{equation*}
-
 在这里， \(v_{2}\) 和 \(v_{1}\) 是两个邻近点处的流体速度，而尖括号表示对时间的平均。我们用 \(r = r_{2} - r_{1}\) 表示从点 1 到点 2 的径矢。在研究局部湍流时，我们认为距离远小于基本尺度 l，但是不一定远大于湍流的内尺度 \(\lambda_{0}\) 。
 
 小距离上的速度变化是由小尺度涨落引起的. 另一方面, 局部湍流的性质与平均运动无关. 因此, 如果考虑湍流的一种理想化情形, 这时各向同性和均匀性假设不仅在小尺度上成立 (就像局部湍流的情形那样), 而且在所有尺度上都成立, 就可以在研究局部湍流的关联函数时作出简化; 在这种情形下, 平均速度等于零. 可以把这样的完全均匀各向同性湍流\footnote{这个概念是由 G.I. 泰勒 (1935) 引入的.}想象为流体被强烈搅拌后任其自由运动的情形. 这样的运动当然一定会随时间而衰减, 所以关联张量的分量也是时间的函数\footnote{严格地说, 这时不应把定义 \eqref{eq:34.1} 中的平均理解为对时间的平均, 而应把它理解为在同一个时刻对点 1 和点 2 (当两点之间的距离给定时) 的所有可能位置的平均.}. 各种关联函数之间的下述关系式对于均匀各向同性湍流在所有尺度上均成立, 对于局部湍流则仅在 \(r \ll l\) 的尺度上成立.
-
-\archivenote{① 这些结果可以应用于悬浮流体中的固体颗粒, 它们被动地随流体一起运动.}
+% 原注已归入引用处。
 
 % Source PDF p. 165
 因为流动是各向同性的, 张量 \(B_{ik}\) 不可能依赖于空间中的任何指定方向. 径矢 \(\pmb{r}\) 是能够出现在 \(B_{ik}\) 表达式中的唯一的矢量. 这样的二阶对称张量的一般形式为
@@ -19,31 +17,24 @@
 
 为了解释函数 \(A\) 和 \(B\) 的意义, 我们这样选取坐标轴, 使其中之一指向 \(\pmb{n}\) 的方向. 设 \(v_{r}\) 表示沿这条坐标轴的速度分量, \(v_{t}\) 表示垂直于 \(\pmb{n}\) 的速度分量, 于是分量 \(B_{rr}\) 是上述两个流体微元沿其连线方向运动时的相对速度的方均值, 而 \(B_{tt}\) 是一个流体微元相对于另一个转动时的速度的方均值. 因为 \(n_{r} = 1\), \(n_{t} = 0\), 所以从 \eqref{eq:34.2} 有
 \begin{equation*}\archiveformula{B_{r r} = A + B, \quad B_{t t} = A, \quad B_{t r} = 0.}\end{equation*}
-
 表达式 \eqref{eq:34.2} 现在可以表示为
 \begin{equation*}\archiveformula{B_{i k} = B_{t t} (r) \left(\delta_{i k} - n_{i} n_{k}\right) + B_{r r} (r) n_{i} n_{k}.}\tag{34.3}\label{eq:34.3}\end{equation*}
 
 打开定义式 \eqref{eq:34.1} 中的括号, 我们有
 \begin{equation*}\archiveformula{B_{i k} = \left\langle v_{1 i} v_{1 k} \right\rangle + \left\langle v_{2 i} v_{2 k} \right\rangle - \left\langle v_{1 i} v_{2 k} \right\rangle - \left\langle v_{1 k} v_{2 i} \right\rangle .}\end{equation*}
-
 因为流动是均匀的, 所以乘积 \(v_{i}v_{k}\) 的平均值在点 1 和点 2 相同; 因为流动是各向同性的, 所以平均值 \(\langle v_{1i}v_{2k} \rangle\) 在点 1 与点 2 交换位置后 (即在 \(\pmb{r} = \pmb{r}_2 - \pmb{r}_1\) 改变符号后) 保持不变. 因此,
 \begin{equation*}\archiveformula{\langle v_{1 i} v_{1 k} \rangle = \langle v_{2 i} v_{2 k} \rangle = \frac{1}{3} \langle v^{2} \rangle \delta_{i k}, \quad \langle v_{1 i} v_{2 k} \rangle = \langle v_{1 k} v_{2 i} \rangle ,}\end{equation*}
-
 从而
 \begin{equation*}\archiveformula{B_{i k} = \frac{2}{3} \langle v^{2} \rangle \delta_{i k} - 2 b_{i k}, \quad b_{i k} = \langle v_{1 i} v_{2 k} \rangle .}\tag{34.4}\label{eq:34.4}\end{equation*}
-
 当 \(r \to \infty\) 时, 对称的辅助张量 \(b_{ik}\) 等于零. 其实, 可以认为无穷远处各点的湍流速度在统计意义上是独立的, 所以它们的乘积的平均值化为单独每一个因子的平均值的乘积, 而后一种平均值按照条件等于零.
 
 求表达式 \eqref{eq:34.4} 对点 2 的坐标的导数:
 \begin{equation*}\archiveformula{\frac{\partial B_{i k}}{\partial x_{2 k}} = - 2 \frac{\partial b_{i k}}{\partial x_{2 k}} = - 2 \left<   v_{1 i} \frac{\partial v_{2 k}}{\partial x_{2 k}} \right > .}\end{equation*}
-
 但是, 根据连续性方程, 我们有 \(\partial v_{2k} / \partial x_{2k} = 0\), 所以
 \begin{equation*}\archiveformula{\frac{\partial B_{i k}}{\partial x_{2 k}} = 0.}\end{equation*}
-
 % Source PDF p. 166
 因为 \(B_{ik}\) 只是 \(\pmb {r} = \pmb{r}_2 - \pmb{r}_1\) 的函数, 所以对 \(x_{2k}\) 的导数等于对 \(x_{k}\) 的导数. 把 \(B_{ik}\) 的表达式\eqref{eq:34.3}代入上面的等式, 经过简单的计算就得到
 \begin{equation*}\archiveformula{B_{r r}^{\prime} + \frac{2}{r} (B_{r r} - B_{t t}) = 0}\end{equation*}
-
 (撇号表示对 r 求导). 因此, 纵向关联函数 \(B_{rr}\) 与横向关联函数 \(B_{tt}\) 之间的关系为
 \begin{equation*}\archiveformula{B_{t t} = \frac{1}{2 r} \frac{\mathrm{d}}{\mathrm{d} r} (r^{2} B_{r r}).}\tag{34.5}\label{eq:34.5}\end{equation*}
 
@@ -52,23 +43,17 @@
 
 当距离 \(r \ll \lambda_0\) 时, 速度差与 \(r\) 成正比, 所以 \(B_{rr}\) 和 \(B_{tt}\) 与 \(r^2\) 成正比. 公式 \eqref{eq:34.5} 现在化为关系式
 \begin{equation*}\archiveformula{B_{t t} = 2 B_{r r} \quad (r \ll \lambda_{0}).}\tag{34.7}\label{eq:34.7}\end{equation*}
-
 在这样的距离上, 还可以通过平均能量耗散率 \(\varepsilon\) 表示 \(B_{tt}\) 和 \(B_{rr}\). 我们写出 \(B_{rr} = ar^2\) (其中 \(a\) 是常量), 再综合 \eqref{eq:34.3}, \eqref{eq:34.4} 和 \eqref{eq:34.7}, 就求出
 \begin{equation*}\archiveformula{b_{i k} = \frac{1}{3} \langle v^{2} \rangle \delta_{i k} - a r^{2} \delta_{i k} + \frac{a}{2} x_{i} x_{k}.}\end{equation*}
-
 利用微分运算, 从这个关系式得到
 \begin{equation*}\archiveformula{\left\langle \frac{\partial v_{1 i}}{\partial x_{1 l}} \frac{\partial v_{2 i}}{\partial x_{2 l}} \right\rangle = 15 a, \quad \left\langle \frac{\partial v_{1 i}}{\partial x_{1 l}} \frac{\partial v_{2 l}}{\partial x_{2 i}} \right\rangle = 0.}\end{equation*}
-
 因为这些关系式对任意小的 \(r\) 都成立, 所以可以取 \(\pmb{r}_1 = \pmb{r}_2\), 于是
 \begin{equation*}\archiveformula{\left\langle \left(\frac{\partial v_{i}}{\partial x_{l}}\right)^{2} \right\rangle = 15 a, \quad \left\langle \frac{\partial v_{i}}{\partial x_{l}} \frac{\partial v_{l}}{\partial x_{i}} \right\rangle = 0.}\end{equation*}
-
 另一方面, 根据 \eqref{eq:16.3}, 对于平均能量耗散率有
 \begin{equation*}\archiveformula{\varepsilon = \frac{\nu}{2} \left\langle \left(\frac{\partial v_{i}}{\partial x_{k}} + \frac{\partial v_{k}}{\partial x_{i}}\right)^{2} \right\rangle = \nu \left[ \left\langle \left(\frac{\partial v_{i}}{\partial x_{k}}\right)^{2} \right\rangle + \left\langle \frac{\partial v_{i}}{\partial x_{k}} \frac{\partial v_{k}}{\partial x_{i}} \right\rangle \right] = 15 a \nu ,}\end{equation*}
 所以 \(a = \varepsilon / 15\nu^{①}\). 这样, 我们最终得到用平均能量耗散率 \(\varepsilon\) 表示关联函数的下列公式 (A.H. 科尔莫戈罗夫, 1941):
 \begin{equation*}\archiveformula{B_{t t} = \frac{2 \varepsilon}{15 \nu} r^{2}, B_{r r} = \frac{\varepsilon}{15 \nu} r^{2}.}\tag{34.8}\label{eq:34.8}\end{equation*}
-
 \archivenote{\(\langle (\operatorname{rot} \boldsymbol{v})^2 \rangle = \frac{1}{2} \left\langle \left( \frac{\partial v_i}{\partial x_k} - \frac{\partial v_k}{\partial x_i} \right)^2 \right\rangle = \frac{\varepsilon}{\nu}\).}
-
 \archivenote{① 我们指出, 对于各向同性湍流, 平均能量耗散率与涡量的方均值之间有简单的关系:}
 
 % Source PDF p. 167
@@ -76,30 +61,23 @@
 \begin{equation*}\archiveformula{B_{i k l} = \left\langle \left(v_{2 i} - v_{1 i}\right) \left(v_{2 k} - v_{1 k}\right) \left(v_{2 l} - v_{1 l}\right) \right\rangle}\tag{34.9}\label{eq:34.9}\end{equation*}
 和辅助张量
 \begin{equation*}\archiveformula{b_{i k, l} = \langle v_{1 i} v_{1 k} v_{2 l} \rangle = - \langle v_{2 i} v_{2 k} v_{1 l} \rangle .}\tag{34.10}\label{eq:34.10}\end{equation*}
-
 后者对前两个下标对称 (定义式 \eqref{eq:34.10} 中的第二个等式之所以成立, 是因为点 1 与点 2 互换等价于改变 \(r\) 的符号, 即坐标发生反演, 而这会改变三阶张量的符号). 当 \(r = 0\) 时, 即当点 1 与点 2 重合时, 张量 \(b_{ik,l}(0) = 0\), 即奇数个发生涨落的速度分量的乘积的平均值等于零. 打开定义式 \eqref{eq:34.9} 中的括号, 我们用 \(b_{ik,l}\) 来表示 \(B_{ikl}\):
 \begin{equation*}\archiveformula{B_{i k l} = 2 (b_{i k, l} + b_{i l, k} + b_{l k, i}).}\tag{34.11}\label{eq:34.11}\end{equation*}
-
 当 \(r \to \infty\) 时, 张量 \(b_{ik,l}\) 和 \(B_{ikl}\) 一起趋于零.
 
 根据各向同性, 张量 \(b_{ik,l}\) 应当可以通过单位矢量 \(\pmb{n}\) 的分量和单位张量 \(\delta_{ik}\) 表示出来. 既然这个张量对前两个下标对称, 其一般形式为
 \begin{equation*}\archiveformula{b_{i k, l} = C (r) \delta_{i k} n_{l} + D (r) (\delta_{i l} n_{k} + \delta_{k l} n_{i}) + F (r) n_{i} n_{k} n_{l}.}\tag{34.12}\label{eq:34.12}\end{equation*}
-
 对点 2 的坐标求导, 再利用连续性方程, 我们得到
 \begin{equation*}\archiveformula{\frac{\partial b_{i k , l}}{\partial x_{2 l}} = \left\langle v_{1 i} v_{1 k} \frac{\partial v_{2 l}}{\partial x_{2 l}} \right\rangle = 0.}\end{equation*}
-
 把表达式 \eqref{eq:34.12} 代入此式, 经过简单的计算就得到两个方程
 \begin{equation*}\archiveformula{[ r^{2} (3 C + 2 D + F) ]^{\prime} = 0, \quad C^{\prime} + \frac{2}{r} (C + D) = 0.}\end{equation*}
-
 前者的积分给出
 \begin{equation*}\archiveformula{3 C + 2 D + F = \frac{\mathrm{const}}{r^{2}}.}\end{equation*}
-
 当 \(r = 0\) 时, 函数 \(C, D, F\) 必须为零, 所以应取 \(\mathrm{const} = 0\), 从而 \(3C + 2D + F = 0\). 从这样得到的两个方程求出
 \begin{equation*}\archiveformula{D = - C - \frac{1}{2} r C^{\prime}, \quad F = r C^{\prime} - C.}\tag{34.13}\label{eq:34.13}\end{equation*}
 
 把 \eqref{eq:34.13} 代入 \eqref{eq:34.12}, 再把所得结果代入 \eqref{eq:34.11}, 我们得到表达式
 \begin{equation*}\archiveformula{B_{i k l} = - 2 (r C^{\prime} + C) (\delta_{i k} n_{l} + \delta_{i l} n_{k} + \delta_{k l} n_{i}) + 6 (r C^{\prime} - C) n_{i} n_{k} n_{l}.}\end{equation*}
-
 仍然让一个坐标轴指向矢量 n 的方向, 我们得到张量分量 \(B_{ikl}\) 如下:
 \begin{equation*}\archiveformula{B_{r r r} = - 12 C, \quad B_{r t t} = - 2 (C + r C^{\prime}), \quad B_{r r t} = B_{t t t} = 0.}\tag{34.14}\label{eq:34.14}\end{equation*}
 % Source PDF p. 168
@@ -116,28 +94,22 @@
 
 压强与速度的关联函数等于零:
 \begin{equation*}\archiveformula{\left\langle p_{1} \boldsymbol{v}_{2} \right\rangle = 0.}\tag{34.18}\label{eq:34.18}\end{equation*}
-
 其实, 根据各向同性, 这个函数本来应当具有 \(f(r)\pmb{n}\) 的形式. 另一方面, 根据连续性方程,
 \begin{equation*}\archiveformula{\operatorname{div}_{2} \left\langle p_{1} \boldsymbol{v}_{2} \right\rangle = \left\langle p_{1} \operatorname{div}_{2} \boldsymbol{v}_{2} \right\rangle = 0.}\end{equation*}
-
 但是, 矢量 \(\operatorname{const} \cdot n / r^2\) 是形如 \(f(r) n\) 并且散度为零的唯一矢量, 这样的矢量不满足在 \(r = 0\) 处有限的条件, 所以必有 \(\operatorname{const} = 0\).
 
 现在, 把 \eqref{eq:34.17} 中对 \(x_{1i}\) 和 \(x_{2i}\) 的导数分别替换为对 \(-x_i\) 和 \(x_i\) 的导数, 就得到方程
 \begin{equation*}\archiveformula{\frac{\partial b_{i k}}{\partial t} = \frac{\partial}{\partial x_{l}} (b_{i l, k} + b_{k l, i}) + 2 \nu \Delta b_{i k}.}\tag{34.19}\label{eq:34.19}\end{equation*}
-
 应当把 \eqref{eq:34.4} 和 \eqref{eq:34.16} 中的 \(b_{ik}\) 和 \(b_{ik,l}\) 代入此式. 质量动能 \(\langle v^2\rangle / 2\) 对时间的导数正好与能量耗散率 \(\varepsilon\) 只相差一个负号, 所以
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} \frac{\langle v^{2} \rangle}{3} = - \frac{2}{3} \varepsilon .}\end{equation*}
-
 % Source PDF p. 169
 简单却相当冗长的计算给出以下方程①：
 \begin{equation*}\archiveformula{- \frac{2}{3} \varepsilon - \frac{1}{2} \frac{\partial B_{r r}}{\partial t} = \frac{1}{6 r^{4}} \frac{\partial}{\partial r} (r^{4} B_{r r r}) - \frac{\nu}{r^{4}} \frac{\partial}{\partial r} \left(r^{4} \frac{\partial B_{r r}}{\partial r}\right).}\tag{34.20}\label{eq:34.20}\end{equation*}
 
 量 \(B_{rr}\) 作为时间的函数仅在与湍流基本尺度相对应的时间 \((\sim l / u)\) 内才有显著变化. 对局部湍流而言, 基本流动可以视为定常的 (\hyperref[sec:33]{\S~33} 已经指出这一点). 这意味着, 在用来描述局部湍流的方程 \eqref{eq:34.20} 中, 左侧的导数 \(\partial B_{rr} / \partial t\) 远小于 \(\varepsilon\), 从而可以在足够的精度下忽略前者. 在此之后, 用 \(r^4\) 乘以这个方程, 再对 \(r\) 积分 (并考虑到关联函数在 \(r = 0\) 处为零), 我们得到 \(B_{rr}\) 和 \(B_{rrr}\) 之间的以下关系式:
 \begin{equation*}\archiveformula{B_{r r r} = - \frac{4}{5} \varepsilon r + 6 \nu \frac{\mathrm{d} B_{r r}}{\mathrm{d} r}}\tag{34.21}\label{eq:34.21}\end{equation*}
-
 (A.H. 科尔莫戈罗夫, 1941). 无论 \(r\) 远大于或远小于 \(\lambda_0\), 这个关系式都成立. 当 \(r \gg \lambda_0\) 时, 黏性项很小, 该式简化为②
 \begin{equation*}\archiveformula{B_{r r r} = - \frac{4}{5} \varepsilon r.}\tag{34.22}\label{eq:34.22}\end{equation*}
-
 当 \(r \ll \lambda_0\) 时, 把 \(B_{rr}\) 的表达式 \eqref{eq:34.8} 代入 \eqref{eq:34.21}, 结果为零. 这是因为, 在这种情况下 \(B_{rrr}\) 应当与 \(r^3\) 成正比, 于是一次项必须为零.
 
 两个独立的函数 \(B_{rr}\) 和 \(B_{rrr}\) 通过一个方程 \eqref{eq:34.20} 联系起来, 所以仅从这个方程本身出发不可能求出这些函数. 在一个方程中同时出现阶数不同的两个关联函数, 这与纳维-斯托克斯方程的非线性性质有关. 根据同样的原因, 计算三阶关联张量对时间的导数, 就会导致还包含四阶关联张量的方程, 并且类似情况一直如此, 从而出现无穷多个方程. 如果不提出某些附加假设, 用这种方法不可能得到包含有限个方程的封闭方程组.
@@ -145,38 +117,29 @@
 我们再作出以下一般性说明\footnote{这是由 Л. Д. 朗道 (1944) 提出的.}. 似乎可以设想, 在原则上有可能得到一个普适公式 (适用于任何湍流), 从而在所有远小于 \(l\) 的距离 \(r\) 上给出量 \(B_{rr}\) 和 \(B_{tt}\). 但是, 下述讨论表明, 这样的公式其实根本不可能存在. 量
 \begin{equation*}\archiveformula{(v_{2 i} - v_{1 i}) (v_{2 k} - v_{1 k})}\end{equation*}
 的瞬时值在原则上可以用普适形式通过同一时刻的能量耗散率 \(\varepsilon\) 表示出来. 但是, 在取这些表达式的平均值时, \(\varepsilon\) 在 (量级为 \(\sim l\) 的) 大尺度运动的若干周期内的变化规律将起重要作用，而这种规律对于流动的不同具体情况是不同的。因此，取平均值的结果也不可能是普适的①②。
-
 \archivenote{① 在计算过程中要在方程两侧应用算子 \(\left(1 + \frac{r}{2} \frac{\partial}{\partial r}\right)\) 才能得到这个方程. 但是, 因为在 \(r = 0\) 处有限并且满足方程 \(f + \frac{r}{2} \frac{\partial f}{\partial r} = 0\) 的唯一函数为 \(f = 0\), 所以可以忽略这个算子.}
-
 \archivenote{② 关系式 \eqref{eq:34.22} 称为科尔莫戈罗夫 4/5 定律. ——译者}
 
 % Source PDF p. 170
 洛强斯基积分. 我们把函数 \(B_{rr}\) 和 \(B_{rrr}\) 通过函数 \(b_{rr}\) 和 \(b_{rr,r}\) 表示出来, 从而把方程 \eqref{eq:34.20} 改写为
 \begin{equation*}\archiveformula{\frac{\partial b_{r r}}{\partial t} = \frac{1}{r^{4}} \frac{\partial}{\partial r} \left[ 2 \nu r^{4} \frac{\partial b_{r r}}{\partial r} + r^{4} b_{r r, r} \right].}\tag{34.23}\label{eq:34.23}\end{equation*}
-
 用 \(r^4\) 乘这个方程, 然后对 \(r\) 从 0 到 \(\infty\) 进行积分. 方括号内的表达式在 \(r = 0\) 时等于零, 再假设它在 \(r \to \infty\) 时也等于零, 我们求出
 \begin{equation*}\archiveformula{\Lambda \equiv \int_{0}^{\infty} b_{r r} r^{4} \mathrm{d} r = \text{ const }}\tag{34.24}\label{eq:34.24}\end{equation*}
-
 (JI.\(Γ\).洛强斯基, 1939). 如果函数 \(b_{rr}\) 在无穷远处的下降速度快于 \(r^{-5}\), 则这个积分收敛, 而为了让它确实保持不变, 函数 \(b_{rr,r}\) 的下降速度应当快于 \(r^{-4}\).
 
 函数 \(B_{rr}\) 与 \(B_{tt}\) 之间的关系式 \eqref{eq:34.5} 同时也是函数 \(b_{rr}\) 与 \(b_{tt}\) 之间的关系式, 所以有 (在同样条件下)
 \begin{equation*}\archiveformula{\int_{0}^{\infty} b_{t t} r^{4} \mathrm{d} r = - \frac{3}{2} \int_{0}^{\infty} b_{r r} r^{4} \mathrm{d} r.}\end{equation*}
-
 因为 \(b_{rr} + 2b_{tt} = \langle \pmb{v}_1\cdot \pmb{v}_2\rangle\) ，所以积分\eqref{eq:34.24}可以表示为
 \begin{equation*}\archiveformula{\Lambda = - \frac{1}{4 \pi} \int r^{2} \langle \pmb {v}_{1} \cdot \pmb {v}_{2} \rangle \mathrm{d} V}\tag{34.25}\label{eq:34.25}\end{equation*}
-
 (式中 \(\mathrm{d}V = \mathrm{d}^3 (x_1 - x_2)\) ). 这个积分与处于均匀各向同性湍流状态的流体的动量矩有密切关系. 可以证明 (这里略去), 对于体积为 \(V\) 的某个较大区域中的流体 (即流体所在无界区域中的给定部分), 总动量矩 \(\pmb{M}\) 的平方为 \(M^2 = 4\pi \rho^2\Lambda V\). 总动量矩 \(\pmb{M}\) 按照正比于 \(V^{1 / 2}\) (而不是 \(V\) ) 的规律增加, 因为 \(\pmb{M}\) 是大量在统计意义上独立的项 (单独流体微元的动量矩) 之和, 而这些项的平均值为零.
 
 对于具有给定体积 V 的区域中的流体, \(M^{2}\) 的值可以因为与周围流体的相互作用而变化. 假如这种相互作用随距离的增加而足够快地衰减, 它对所考虑的那部分流体来说就表现为表面效应. 于是, 使 \(M^2\) 能够发生显著变化的时间间隔, 就会与体积 \(V\) 一起增加; 这样的时间间隔和体积必须看做是任意大的, 正是在这样的意义上认为 \(M^2\) 保持不变.
-
 \archivenote{① 在惯性区中 \(\varepsilon\) 的涨落是否也应当在关联函数的形式中有所体现，这个问题在建立起合理的湍流理论之前不太可能得到可靠的解决（这个问题是由A.H.科尔莫戈罗夫(Kolmogorov A.N.J.Fluid Mech.1962,13(1):82—85)和A.M.奥布霍夫(Oboukhov A.M.J.Fluid Mech.1962,13(1):77—81)提出的）。已经有人尝试在科尔莫戈罗夫-奥布霍夫定律中引入与这个因素有关的修正项，其出发点是关于能量耗散率统计性质的一些假设，但很难估计这些假设的可信度。}
-
 \archivenote{② 实验观测表明, 在有限的雷诺数下, 科尔莫戈罗夫-奥布霍夫定律中的指数略微偏离 1/3, 这被认为是由该条件下湍流的间歇性 (见 164 页的脚注) 导致的. 见: Frisch U. Turbulence: The Legacy of A. N. Kolmogorov. Cambridge: Cambridge Univ. Press, 1995. ——译者}
 
 % Source PDF p. 171
 上述条件与关联函数足够快衰减的条件有密切关系, 后者是在从 \eqref{eq:34.23} 推导 \eqref{eq:34.24} 时表述出来的. 但是在不可压缩流体理论的范围内, 有理由怀疑它们是否成立. 从物理上讲, 扰动在不可压缩流体中具有无穷大的传播速度. 这个性质在数学上的表现是, 流体中的压强传播与速度传播满足一个积分关系式: 如果认为方程 \eqref{eq:15.11} 的右侧是给定的, 则该方程的解为
 \begin{equation*}\archiveformula{p (\boldsymbol{r}) = \frac{\rho}{4 \pi} \int \frac{\partial^{2} v_{i} \left(\boldsymbol{r}^{\prime}\right) v_{k} \left(\boldsymbol{r}^{\prime}\right)}{\partial x_{i}^{\prime} \partial x_{k}^{\prime}} \frac{\mathrm{d} V^{\prime}}{\left| \boldsymbol{r} - \boldsymbol{r}^{\prime} \right|}.}\end{equation*}
-
 结果是, 速度的任何局部扰动在瞬间就会影响到全部空间中的压强; 压强则影响流体的加速度, 从而影响速度的进一步变化.
 
 为了解释清楚这个问题, 可以用以下方法自然地提出问题. 设在初始时刻 \((t = 0)\) 产生了各向同性湍流, 并且函数 \(b_{ik}(r, t)\) 和 \(b_{ik,l}(r, t)\) 随距离按指数规律衰减. 根据上述公式用速度表示出压强, 然后就可以尝试利用流体运动方程来确定关联函数对时间的导数 (在时刻 \(t = 0\) ) 对距离的依赖关系在 \(r \to \infty\) 时的特性. 用这种方法还可以确定关联函数本身对 \(r\) 的依赖关系在 \(t > 0\) 时的特性. 这样的研究给出以下结果\footnote{见: Proudman I., Reid W.H. Phil. Trans. Roy. Soc. A. 1954, 247: 163; Batchelor G.K., Proudman I. Phil. Trans. Roy. Soc. A. 1956, 248: 369. 以下专著也介绍了这些研究: Монин А.С., Яглом А.М. Статистическая гидромеханика. Т. 2. Москва: Наука, 1967 (Monin A.S., Yaglom A.M. Statistical Fluid Mechanics: Mechanics of Turbulence. Vol. 2. Cambridge, MA: MIT Press, 1975). \hyperref[sec:15]{\S~15}.5, \hyperref[sec:15]{\S~15}.6.}.
@@ -186,38 +149,31 @@
 对于最后这个阶段, 这样就可以确定湍流的基本尺度 \(l\) 和它的特征速度 \(v\). 对积分 \eqref{eq:34.25} 的估计给出 \(\Lambda \sim v^2 t^5 = \text{const}\). 对黏性所导致的能量耗散率进行估计, 还能够得到一个关系式. 能量耗散率 \(\varepsilon\) 与速度梯度的平方成正比; 估计速度梯度的量级为 \(v / l\), 我们有 \(\varepsilon \sim \nu(v / l)^2\). 让它等于导数 \(\partial(v^2) / \partial t \sim v^2 / t\) ( \(t\) 从最后衰减阶段的开始算起), 我们得到 \(l \sim (\nu t)^{1/2}\), 从而有
 % Source PDF p. 172
 \begin{equation*}\archiveformula{v = \mathrm{const} \cdot t^{- 5 / 4}}\tag{34.26}\label{eq:34.26}\end{equation*}
-
 (M.Д.米利翁希科夫, 1939).
 
 关联函数的谱表示法. 对于关联函数, 除了如上所述的坐标表示法, 谱表示法 (按波矢展开) 在方法论和物理上也有意义. 它来自三维空间中的傅里叶积分展开式:
 \begin{equation*}\archiveformula{B_{i k} (\boldsymbol{r}) = \int B_{i k} (\boldsymbol{k}) \mathrm{e}^{\mathrm{i} \boldsymbol{k} \cdot \boldsymbol{r}} \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}}, \quad B_{i k} (\boldsymbol{k}) = \int B_{i k} (\boldsymbol{r}) \mathrm{e}^{- \mathrm{i} \boldsymbol{k} \cdot \boldsymbol{r}} \mathrm{d}^{3} x}\end{equation*}
-
 (我们用带有不同自变量的同一个记号 \(B_{ik}\) 表示谱关联函数 \(B_{ik}(\pmb{k})\), 其中 \(\pmb{k}\) 为波矢). 在各向同性湍流中 \(B_{ik}(-\pmb{r}) = B_{ik}(\pmb{r})\), 所以 \(B_{ik}(\pmb{k}) = B_{ik}(-\pmb{k}) = B_{ik}^{*}(\pmb{k})\), 即谱函数 \(B_{ik}(\pmb{k})\) 是实函数.
 
 当 \(r \to \infty\) 时, 函数 \(B_{ik}(\pmb{r})\) 趋于一个有限的极限值, 该值由 \eqref{eq:34.4} 中的第一项给出. 与此相应, 它们的傅里叶分量含有 \(\delta\) 函数项:
 \begin{equation*}\archiveformula{B_{i k} (\boldsymbol{k}) = \frac{2}{3} (2 \pi)^{3} \delta(\boldsymbol{k}) \langle v^{2} \rangle - 2 b_{i k} (\boldsymbol{k}).}\tag{34.27}\label{eq:34.27}\end{equation*}
-
 当 \(k \neq 0\) 时, 函数 \(B_{ik}\) 和 \(-2b_{ik}\) 具有相同的傅里叶分量.
 
 在坐标表示法中对坐标 \(x_{l}\) 求导，这在谱表示法中等价于乘以 \(\mathbf{i}k_{l}\) 。所以，连续性方程 \(\partial b_{ik}(\pmb{r}) / \partial x_{i} = 0\) 在谱表示法中化为张量 \(b_{ik}(\pmb{k})\) 与波矢之间的以下条件：
 \begin{equation*}\archiveformula{k_{i} b_{i k} (\boldsymbol{k}) = 0.}\tag{34.28}\label{eq:34.28}\end{equation*}
-
 根据各向同性, 张量 \(b_{ik}(\pmb{k})\) 应当仅仅通过波矢 \(\pmb{k}\) 和单位张量 \(\delta_{ik}\) 就能表示出来. 满足条件 \eqref{eq:34.28} 的这样的对称张量具有以下一般形式:
 \begin{equation*}\archiveformula{b_{i k} (\boldsymbol{k}) = F^{(2)} (k) \left(\delta_{i k} - \frac{k_{i} k_{k}}{k^{2}}\right),}\tag{34.29}\label{eq:34.29}\end{equation*}
 其中 \(F^{(2)}(k)\) 是波矢大小的实函数.
 
 用类似方法可以给出三阶关联张量的谱表示法，并且张量 \(B_{ikl}(\pmb{k})\) 可以按照公式\eqref{eq:34.11}通过 \(b_{ik,l}(\pmb{k})\) 表示，这些张量不包含 \(\delta\) 函数项。连续性方程 \(\partial b_{ik,l}(\pmb{r}) / \partial x_l = 0\) 化为谱张量 \(b_{ik,l}(\pmb{k})\) 对其第三个角标的以下条件：
 \begin{equation*}\archiveformula{k_{l} b_{i k, l} (\boldsymbol{k}) = 0.}\tag{34.30}\label{eq:34.30}\end{equation*}
-
 这种张量的一般形式为
 \begin{equation*}\archiveformula{b_{i k, l} (\boldsymbol{k}) = \mathrm{i} F^{(3)} (k) \left(\delta_{i l} \frac{k_{k}}{k} + \delta_{k l} \frac{k_{i}}{k} - 2 \frac{k_{i} k_{k} k_{l}}{k^{3}}\right).}\tag{34.31}\label{eq:34.31}\end{equation*}
-
 % Source PDF p. 173
 因为 \(b_{ik,l}(-r) = -b_{ik,l}(r)\), 所以谱函数 \(b_{ik,l}(k)\) 是虚函数. 在 \eqref{eq:34.31} 中引入了因子 i, 这是为了让函数 \(F^{(3)}(k)\) 是实函数.
 
 在谱表示法中, 方程 \eqref{eq:34.19} 的写法是
 \begin{equation*}\archiveformula{\frac{\partial b_{i k} (\boldsymbol{k})}{\partial t} = \mathrm{i} k_{l} [ b_{i l, k} (\boldsymbol{k}) + b_{k l, i} (\boldsymbol{k}) ] - 2 \nu k^{2} b_{i k} (\boldsymbol{k}).}\end{equation*}
-
 把 \eqref{eq:34.29} 和 \eqref{eq:34.31} 代入其中, 得到
 \begin{equation*}\archiveformula{\frac{\partial F^{(2)} (k , t)}{\partial t} = - 2 k F^{(3)} (k, t) - 2 \nu k^{2} F^{(2)} (k, t).}\tag{34.32}\label{eq:34.32}\end{equation*}
 
@@ -225,14 +181,12 @@
 
 根据通常的傅里叶展开公式, 我们引入具有涨落的速度 \(v(r)\) 本身的谱展开形式:
 \begin{equation*}\archiveformula{\boldsymbol{v} (\boldsymbol{r}) = \int \boldsymbol{v}_{\boldsymbol{k}} \mathrm{e}^{\mathrm{i} \boldsymbol{k} \cdot \boldsymbol{r}} \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}}, \quad \boldsymbol{v}_{\boldsymbol{k}} = \int \boldsymbol{v} (\boldsymbol{r}) \mathrm{e}^{- \mathrm{i} \boldsymbol{k} \cdot \boldsymbol{r}} \mathrm{d}^{3} x.}\end{equation*}
-
 后一个积分实际上是发散的, 因为 \(\pmb{v}(\pmb{r})\) 在无穷远处不趋于零. 不过, 鉴于以下论述的目的是计算完全有限的方均值, 所以积分发散的情况在形式上对此并不重要.
 
 关联张量 \(b_{ik}(r)\) 可以通过速度的傅里叶分量表示为积分的形式:
 \begin{equation*}\archiveformula{b_{i l} (\boldsymbol{r}) = \iint \left\langle v_{i k} v_{l k^{\prime}} \right\rangle \mathrm{e}^{\mathrm{i} \left(\boldsymbol{k} \cdot \boldsymbol{r}_{2} + \boldsymbol{k}^{\prime} \cdot \boldsymbol{r}_{1}\right)} \frac{\mathrm{d}^{3} k \mathrm{d}^{3} k^{\prime}}{(2 \pi)^{6}}.}\tag{34.33}\label{eq:34.33}\end{equation*}
 为了让这个积分只是 \(r = r_{2} - r_{1}\) 的函数, 被积函数应包含 \(k + k'\) 的 \(\delta\) 函数, 即应有
 \begin{equation*}\archiveformula{\left\langle v_{i k} v_{l k^{\prime}} \right\rangle = (2 \pi)^{3} \left(v_{i} v_{l}\right)_{k} \delta \left(k + k^{\prime}\right).}\tag{34.34}\label{eq:34.34}\end{equation*}
-
 应当把这个表达式看做这里用记号 \((v_{i}v_{l})_{k}\) 表示的量的定义. 把 \eqref{eq:34.34} 代入 \eqref{eq:34.33} 并通过对 \(\mathrm{d}^3 k'\) 的积分消去 \(\delta\) 函数, 我们求出
 \begin{equation*}\archiveformula{b_{i l} (\boldsymbol{r}) = \int(v_{i} v_{l})_{\boldsymbol{k}} \mathrm{e}^{\mathrm{i} \boldsymbol{k} \cdot \boldsymbol{r}} \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}},}\end{equation*}
 即量 \((v_{i}v_{l})_{k}\) 是关联函数 \(b_{il}(r)\) 的傅里叶分量. 于是, 它们对角标 \(i, l\) 对称, 并且是实函数. 特别地, \(b_{ii}(k) = (v^2)_k\), 并且我们现在可以断言, 这个量显然是正的, 因为它与速度的傅里叶分量大小的方均值 \(\langle v_k \cdot v_{k'} \rangle = \langle |v_k|^2 \rangle\) 这个正的量之间的关系可由 \eqref{eq:34.34} 给出.
@@ -242,16 +196,13 @@
 \begin{equation*}\archiveformula{\langle \pmb {v}^{2} \rangle = b_{i i} (\pmb {r} = 0) = \int b_{i i} (\pmb {k}) \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}},}\end{equation*}
 或者, 根据 \eqref{eq:34.29} 把 \(b_{ii}(\pmb{k})\) 的表达式代入此式,
 \begin{equation*}\archiveformula{\frac{1}{2} \langle \pmb {v}^{2} \rangle = \int F^{(2)} (k) \frac{\mathrm{d}^{3} k}{(2 \pi)^{3}} = \int_{0}^{\infty} F^{(2)} (k) \frac{4 \pi k^{2} \mathrm{d} k}{(2 \pi)^{3}}.}\tag{34.35}\label{eq:34.35}\end{equation*}
-
 经过上面的讨论, 这个公式的意义已经非常明显: 正的量 \(F^{(2)}(k)/(2\pi)^{3}\) 是 (单位质量) 流体的动能在 \(\pmb{k}\) 空间中的谱密度. 波矢大小为 \(\pmb{k}\) 且间隔为 \(\mathrm{d}k\) 的涨落所包含的能量等于 \(E(k)\mathrm{d}k\), 其中
 \begin{equation*}\archiveformula{E (k) = \frac{k^{2}}{2 \pi^{2}} F^{(2)} (k).}\tag{34.36}\label{eq:34.36}\end{equation*}
 
 方程 \eqref{eq:34.32} 右侧第一项是作为方程 \eqref{eq:34.19} 右侧第一项的傅里叶分量而出现的. 当 \(r \to 0\) 时, 后者化为导数
 \begin{equation*}\archiveformula{\left\langle v_{1 k} \frac{\partial}{\partial x_{1 l}} v_{1 i} v_{1 l} \right\rangle + \left\langle v_{1 i} \frac{\partial}{\partial x_{1 l}} v_{1 k} v_{1 l} \right\rangle = \frac{\partial}{\partial x_{1 l}} \left\langle v_{1 i} v_{1 k} v_{1 l} \right\rangle ,}\end{equation*}
-
 根据均匀性, 该导数等于零. 这在谱表示法中意味着
 \begin{equation*}\archiveformula{\int k F^{(3)} (k) \mathrm{d}^{3} k = 0,}\tag{34.37}\label{eq:34.37}\end{equation*}
-
 于是 \(F^{(3)}(k)\) 是变号函数.
 
 方程 \eqref{eq:34.32} 具有简单的意义: 它表示湍流的各种谱分量之间的能量平衡. 右侧第二项是负的, 它确定与耗散有关的能量损失. 第一项 (与纳维-斯托克斯方程中的非线性项有关) 描述能量按谱的再分配——能量从 \(k\) 值较小的谱分量向 \(k\) 值较大的谱分量转移. 能谱密度 \(E(k)\) 在 \(k \sim 1 / l\) 时有最大值, 湍流总能量的大部分集中于最大值附近的区域 (含能区, 见 \hyperref[sec:33]{\S~33}). 被耗散能量的谱密度 \(2\nu k^2 E(k)\) 在 \(k \sim 1 / \lambda_0\) 时有最大值, 总耗散的大部分集中于耗散区. 当雷诺数非常大时, 这两个区域相距很远, 惯性区位于二者之间.
@@ -264,5 +215,4 @@
 % Source PDF p. 175
 其中 \(C_1\) 是常因子. 该因子与关联函数
 \begin{equation*}\archiveformula{B_{r r} (r) = C (\varepsilon r)^{2 / 3}}\tag{34.40}\label{eq:34.40}\end{equation*}
-
 中的因子 C 之间的关系为 \(C_{1}=0.76C\) (参阅习题). 经验值为 \(C\approx2, C_{1}\approx1.5^{①}\) ，相应比值 \(\left|B_{rrr}\right|/B_{rr}^{3/2}=4C^{3/2}/5\approx0.3\).

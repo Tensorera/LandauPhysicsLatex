@@ -5,60 +5,55 @@ The description of a system by means of a wave function is the most complete des
 
 States that do not allow such a description are encountered if we consider a system that is part of a larger closed system. We suppose that the closed system as a whole is in some state described by the wave function \(\Psi(q, x)\), where \(x\) denotes the set of coordinates of the system considered, and \(q\) the remaining coordinates of the closed system. This function in general does
 % Source PDF p. 53
-not fall into a product of functions of x and of q alone, so that the system does not have its own wave function.\footnote{In order that \(\Psi(q, x)\) should (at a given instant) fall into such a product, the measurement as a result of which this state was brought about must completely describe the system considered and the remainder of the closed system separately. In order that \(\Psi(q, x)\) should continue to have this form at subsequent instants, it is necessary in addition that these parts of the closed system should not interact (see \hyperref[sec:2]{\S~2}). Neither of these conditions is now assumed. ‡ States having a wave function are called “pure” states, as distinct from “mixed” states, which are described by a density matrix.}
+not fall into a product of functions of x and of q alone, so that the system has a mixed state.\footnote{A preparation which specifies pure states of the two parts separately gives a product state. Independent time evolutions preserve that form (see \hyperref[sec:2]{\S~2}).}
 
-Let f be some physical quantity pertaining to the system considered. Its operator therefore acts only on the coordinates x, and not on q. The mean value of this quantity in the state considered is
-\begin{equation*}\archiveformula{f = \iint \Psi^{*} (q, x) f \Psi (q, x) d q d x.}\tag{14.1}\label{eq:14.1}\end{equation*}
-
+Let \(f\) be some physical quantity pertaining to the system considered. Its operator therefore acts only on the coordinates x, and not on q. The mean value of this quantity in the state considered is
+\begin{equation*}\archiveformula{\overline f=\iint\Psi^*(q,x)\hat f \Psi (q, x) d q d x.}\tag{14.1}\label{eq:14.1}\end{equation*}
 We introduce the function \(\rho(x, x')\) defined by
-\begin{equation*}\archiveformula{\rho (x, x^{\prime}) = \int \Psi^{*} (q, x) \Psi^{*} (q, x^{\prime}) \mathrm{d} q,}\tag{14.2}\label{eq:14.2}\end{equation*}
+\begin{equation*}\archiveformula{\rho (x, x^{\prime}) = \int \Psi(q,x)\Psi^*(q,x^\prime) \mathrm{d} q,}\tag{14.2}\label{eq:14.2}\end{equation*}
 where the integration is extended only over the coordinates q; this function is called the density matrix of the system. From the definition \eqref{eq:14.2} it is evident that the function is “Hermitian”:
 \begin{equation*}\archiveformula{\rho^{*} (x, x^{\prime}) = \rho (x^{\prime}, x).}\tag{14.3}\label{eq:14.3}\end{equation*}
-
 The “diagonal elements” of the density matrix
 \begin{equation*}\archiveformula{\rho (x, x) = \int | \Psi (q, x) |^{2} d q}\end{equation*}
-determine the probability distribution for the coordinates of the system. Using the density matrix, we can write the mean value f in the form
-\begin{equation*}\archiveformula{\hat{f} = \int[ \hat{f} \rho (x, x^{\prime}) ]_{x^{\prime} = x} d x.}\tag{14.4}\label{eq:14.4}\end{equation*}
+determine the probability distribution for the coordinates of the system.
 
-Here \(f\) acts only on the variables \(x\) in the function \(\rho(x, x')\); after calculating the result of its action, we put \(x' = x\). We see that, if we know the density matrix, we can calculate the mean value of any quantity characterizing the system. It follows from this that, by means of \(\rho(x, x')\), we can also determine the probabilities of various values of the physical quantities in the system. Thus the state of a system which does not have a wave function can be described by means of a density matrix. This does not contain the coordinates \(q\) which do not belong to the system concerned, though, of course, it depends essentially on the state of the closed system as a whole.
+Using the density matrix, we can write the mean value f in the form
+\begin{equation*}\archiveformula{\overline f=\int[ \hat{f} \rho (x, x^{\prime}) ]_{x^{\prime} = x} d x.}\tag{14.4}\label{eq:14.4}\end{equation*}
+Here \(\hat f\) acts on the variables \(x\) in the function \(\rho(x, x')\); after calculating the result of its action, we put \(x' = x\). We see that, if we know the density matrix, we can calculate the mean value of any quantity characterizing the system. It follows from this that, by means of \(\rho(x, x')\), we can also determine the probabilities of various values of the physical quantities in the system. Thus the state of a system which does not have a wave function can be described by means of a density matrix. This does not contain the coordinates \(q\) which do not belong to the system concerned, though, of course, it depends essentially on the state of the closed system as a whole.
 
-The description by means of the density matrix is the most general form of quantum-mechanical description of the system. The description by means of the wave function, on the other hand, is a particular case of this, corresponding to a density matrix of the form \(\rho(x, x') = \Psi(x)\Psi'(x')\). The following important difference exists between this particular case and the general one: For a state having a wave function there is always a complete
+The description by means of the density matrix is the most general form of quantum-mechanical description of the system. The description by means of the wave function, on the other hand, is a particular case of this, corresponding to a density matrix of the form \(\rho(x, x') = \Psi(x)\Psi^*(x^\prime)\). The following important difference exists between this particular case and the general one.\footnote{States specified by a single wave function are called pure states. Mixed states require a density matrix of rank greater than one.} For a state having a wave function there is always a complete
 % Source PDF p. 54
-set of measuring processes such that they lead with certainty to definite results (mathematically, this means that \(\Psi\) is an eigenfunction of some operator). For states having only a density matrix, on the other hand, there is no complete set of measuring processes whose result can be uniquely predicted.
+set of measuring processes such that they lead with certainty to definite results (mathematically, this means that \(\Psi\) is an eigenfunction of some operator). A mixed state cannot give a definite result for a complete set of commuting observables whose joint eigenspaces are one-dimensional.
 
 Let us now suppose that the system is closed, or became so at some instant. Then we can derive an equation giving the change in the density matrix with time, similar to the wave equation for the \(\Psi\) function. The derivation can be simplified by noticing that the required linear differential equation for \(\rho(x, x', t)\) must be satisfied in the particular case where the system has a wave function, i.e.
 
-\begin{equation*}\archiveformula{\rho (x, x^{\prime}, t) = \Psi^{*} (x, t) \Psi^{*} (x^{\prime}, t).}\end{equation*}
-
+\begin{equation*}\archiveformula{\rho (x, x^{\prime}, t) = \Psi(x,t)\Psi^*(x^\prime,t).}\end{equation*}
 Differentiating with respect to time and using the wave equation \eqref{eq:8.1}, we have
 \begin{equation*}\archiveformula{\begin{array}{l} i \hbar \frac{\partial \rho}{\partial t} = i \hbar \Psi^{*} (x^{\prime}, t) \frac{\partial \Psi (x , t)}{\partial t} + i \hbar \Psi (x, t) \frac{\partial \Psi^{*} (x^{\prime} , t)}{\partial t} \\ = \Psi^{*} (x^{\prime}, t) \hat{H} \Psi (x, t) - \Psi (x, t) \hat{H}^{\prime *} \Psi^{*} (x^{\prime}, t), \end{array}}\end{equation*}
-where \(\hat{H}\) is the Hamiltonian of the system, acting on a function of \(x\), and \(\hat{H}'\) is the same operator acting on a function of \(x'\). The functions \(\Psi^{*}(x', t)\) and \(\Psi(x, t)\) can obviously be placed behind the respective operators \(\hat{H}\) and \(\hat{H}'\), and we thus obtain the required equation:
+where \(\hat{H}\) is the Hamiltonian of the system, acting on a function of \(x\), and \(\hat H^\prime\) is the same operator acting on a function of \(x'\). The functions \(\Psi^{*}(x', t)\) and \(\Psi(x, t)\) can obviously be placed behind the respective operators \(\hat H\) and \(\hat H^{\prime *}\), and we thus obtain the required equation:
 \begin{equation*}\archiveformula{i \hbar \partial \rho (x, x^{\prime}, t) / \partial t = (\hat{H} - \hat{H}^{\prime *}) \rho (x, x^{\prime}, t).}\tag{14.5}\label{eq:14.5}\end{equation*}
 
 Let \(\Psi_{n}(x,t)\) be the wave functions of the stationary states of the system, i.e. the eigenfunctions of its Hamiltonian. We expand the density matrix in terms of these functions; the expansion consists of a double series in the form
 \begin{equation*}\archiveformula{\begin{array}{r l} \rho (x, x^{\prime}, t) & = \sum_{m} \sum_{n} a_{m n} \Psi_{n}^{*} (x^{\prime}, t) \Psi_{m} (x, t) \\ & = \sum_{m} \sum_{n} a_{m n} \psi_{n}^{*} (x^{\prime}) \psi_{m} (x) e^{(i / \hbar) (E_{n} - E_{m}) t}. \end{array}}\tag{14.6}\label{eq:14.6}\end{equation*}
-
 For the density matrix, this expansion plays a part analogous to that of the expansion \eqref{eq:10.3} for wave functions. Instead of the set of coefficients \(a_{n}\), we have here the double set of coefficients \(a_{mn}\). These clearly have the property of being “Hermitian”, like the density matrix itself:
 \begin{equation*}\archiveformula{a_{n m}^{*} = a_{m n}.}\tag{14.7}\label{eq:14.7}\end{equation*}
-
 For the mean value of some quantity \(f\) we have, substituting \eqref{eq:14.6} in \eqref{eq:14.4},
-\begin{equation*}\archiveformula{\bar{f} = \sum_{m} \sum_{n} a_{m n} \int \Psi_{n}^{*} (x, t) f \Psi_{m} (x, t) d x,}\end{equation*}
+\begin{equation*}\archiveformula{\bar{f} = \sum_{m} \sum_{n} a_{m n} \int \Psi_n^*(x,t)\hat f\Psi_m (x, t) d x,}\end{equation*}
 or
-\begin{equation*}\archiveformula{\tilde{f} = \sum_{m} \sum_{n} a_{m n} f_{n m} (t) = \sum_{m} \sum_{n} a_{m n} f_{n m} e^{(i / \hbar) (E_{n} - E_{m}) t},}\tag{14.8}\label{eq:14.8}\end{equation*}
+\begin{equation*}\archiveformula{\overline f = \sum_{m} \sum_{n} a_{m n} f_{n m} (t) = \sum_{m} \sum_{n} a_{m n} f_{n m} e^{(i / \hbar) (E_{n} - E_{m}) t},}\tag{14.8}\label{eq:14.8}\end{equation*}
 % Source PDF p. 55
 where \(f_{nm}\) are the matrix elements of the quantity \(f\). This expression is similar to formula \eqref{eq:11.1}.\footnote{The quantities \(a_{mn}\) form the density matrix in the energy representation. The description of the states of a system by means of this matrix was introduced independently by L. Landau and F. Bloch in 1927.}
 
-The quantities \(a_{mn}\) must satisfy certain inequalities. The “diagonal elements” \(\rho(x,x)\) of the density matrix, which determine the probability distribution for the coordinates, must obviously be positive quantities. It therefore follows from the expression \eqref{eq:14.6} (with \(x' = x\) ) that the quadratic form
+The coefficients \(a_{mn}\) form a positive semidefinite matrix of trace one. In fact, integrating \(u^*(x)\rho(x,x^\prime)u(x^\prime)\) over both arguments in \eqref{eq:14.2} gives the integral over \(q\) of a squared modulus. By taking \(u=\sum_m\xi_m^*\Psi_m(x,t)\) and using orthonormality in \eqref{eq:14.6}, we obtain the quadratic form
 \begin{equation*}\archiveformula{\sum_{n} \sum_{m} a_{m n} \xi_{n}^{*} \xi_{m}}\end{equation*}
-constructed with the coefficients \(a_{mn}\) (where the \(\xi_{n}\) are arbitrary complex quantities) must be positive. This places certain conditions, known from the theory of quadratic forms, on the quantities \(a_{nm}\). In particular, all the “diagonal” quantities must clearly be positive:
+is nonnegative for arbitrary complex \(\xi_n\). This places certain conditions, known from the theory of quadratic forms, on the quantities \(a_{nm}\). In particular, all the diagonal quantities are nonnegative
 \begin{equation*}\archiveformula{a_{n n} \geqslant 0,}\tag{14.9}\label{eq:14.9}\end{equation*}
 and any three quantities \(a_{nn}\), \(a_{mm}\) and \(a_{mn}\) must satisfy the inequality
 \begin{equation*}\archiveformula{a_{n n} a_{m m} \geqslant | a_{m n} |^{2}.}\tag{14.10}\label{eq:14.10}\end{equation*}
 
 To the “pure” case, where the density matrix reduces to a product of functions, there evidently corresponds a matrix \(a_{mn}\) of the form
 \begin{equation*}\archiveformula{a_{m n} = a_{m} a_{n}^{*}.}\tag{14.11}\label{eq:14.11}\end{equation*}
-
-We shall indicate a simple criterion which enables us to decide, from the form of the matrix \(a_{mn}\), whether we are concerned with a “pure” or a “mixed” state. In the pure case we have
-or
+We shall indicate a simple criterion which enables us to decide, from the form of the matrix \(a_{mn}\), whether we are concerned with a “pure” or a “mixed” state. In the pure case, using the normalization \(\sum_k|a_k|^2=1\), we have
+% The last line gives the idempotence criterion.
 \begin{equation*}\archiveformula{\begin{array}{r l} (a^{2})_{m n} & = \sum_{k} a_{m k} a_{k n} \\ & = \sum_{k} a_{k}^{*} a_{m} a_{n}^{*} a_{k} \\ & = a_{m} a_{n}^{*} \sum_{k} | a_{k} |^{2} \\ & = a_{m} a_{n}^{*}, \\ (a^{2})_{m n} & = a_{m n}, \end{array}}\tag{14.12}\label{eq:14.12}\end{equation*}
-i.e. the density matrix is equal to its own square.
+i.e. the density matrix is equal to its own square. Conversely, a positive trace-one matrix equal to its square has eigenvalues 0 and 1 with precisely one eigenvalue 1, so the state is pure.

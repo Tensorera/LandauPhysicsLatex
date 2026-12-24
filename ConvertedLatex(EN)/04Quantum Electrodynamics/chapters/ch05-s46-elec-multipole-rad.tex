@@ -1,93 +1,82 @@
 \setcounter{section}{45}\section{Electric multipole radiation}\label{sec:46}
 
 % Source PDF p. 180
-Instead of considering the emission of a photon in a given direction (i.e. with a given momentum), let us now consider the emission of a photon with definite values of the angular momentum j and its component m in some chosen direction z. We have seen in \hyperref[sec:6]{\S~6} that such photons can be of two kinds, electric and magnetic. Let us take first the emission of electric photons, and again assume that the dimensions of the radiating system are small in comparison with the wavelength.
+Instead of considering the emission of a photon in a given direction (i.e. with a given momentum), let us now consider the emission of a photon with definite values of the angular momentum \(j\ge1\) and its component \(m\) in some chosen direction z. We have seen in \hyperref[sec:6]{\S~6} that such photons can be of two kinds, electric and magnetic. Let us take first the emission of electric photons, and again assume that the dimensions of the radiating system are small in comparison with the wavelength.
 
 The calculations are conveniently carried out by means of the photon wave functions in the momentum representation, i.e. by expressing the 4-vector \(A^{\mu}(\mathbf{r})\) as a Fourier integral. Then the matrix element is
-\begin{equation*}\archiveformula{\begin{array}{l} V_{f i} = e \int j_{f i}^{\mu} (\mathbf{r}) A_{\mu}^{*} (\mathbf{r}) d^{3} x \\ = e \int d^{3} x \cdot j_{f i}^{\mu} (\mathbf{r}) \int \frac{d^{3} k}{(2 \pi)^{3}} A_{\mu}^{*} (\mathbf{k}) e^{- i \mathbf{k} \cdot \mathbf{r}}; \end{array}}\tag{46.1}\label{eq:46.1}\end{equation*}
+\begin{equation*}\archiveformula{\begin{array}{l} V_{f i} = e \int j_{f i}^{\mu} (\mathbf{r}) A_{\mu}^{*} (\mathbf{r}) d^{3} x \\ = e \int \mathrm d^3r\,j_{fi}^\mu(\mathbf r) \int \frac{d^{3} k}{(2 \pi)^{3}} A_{\mu}^{*} (\mathbf{k}) e^{- i \mathbf{k} \cdot \mathbf{r}}; \end{array}}\tag{46.1}\label{eq:46.1}\end{equation*}
 for simplicity, we omit the suffixes \(\omega jm\) to the photon wave functions.
 
 % Source PDF p. 181
 For an \(Ej\) photon we take the wave function from \eqref{eq:7.10}, with the arbitrary constant \(C\) having the value
 \begin{equation*}\archiveformula{C = - \sqrt{\frac{j + 1}{j}}.}\end{equation*}
-
 The reason for this choice is to ensure that, in the spatial components of the wave function (A), the terms containing spherical harmonics of order \(j - 1\) cancel (as is seen from formulae \eqref{eq:7.16}). Then A will include only spherical harmonics of order \(j + 1\), and therefore the corresponding contribution to \(V_{fi}\) is (as will be clear from the subsequent calculation) of a higher order of smallness (in \(a / \lambda\) ) than the contribution from the component \(A^0 \equiv \Phi\), which includes spherical harmonics of the lower order \(j\).
 
-Thus we put
+To leading order in the long-wavelength expansion we put
 \begin{equation*}\archiveformula{A^{\mu} = (\Phi , 0), \quad \Phi = - \sqrt{\frac{j + 1}{j}} \frac{4 \pi^{2}}{\omega^{3 / 2}} \delta(| \mathbf{k} | - \omega) Y_{j m} (\mathbf{n})}\end{equation*}
-
 \((\mathbf{n} = \mathbf{k} / \omega)\). Substituting this expression in \eqref{eq:46.1} and carrying out the integration over \(d|\mathbf{k}|\), we obtain
-\begin{equation*}\archiveformula{V_{f i} = - e \sqrt{\frac{j + 1}{j}} \frac{\sqrt{\omega}}{2 \pi} \int d^{3} x \cdot \rho_{f i} (\mathbf{r}) \int d o_{\mathrm{n}} e^{- \mathrm{i} \mathbf{k} \cdot \mathbf{r}} Y_{j m}^{*} (\mathbf{n}).}\tag{46.2}\label{eq:46.2}\end{equation*}
-
+\begin{equation*}\archiveformula{V_{f i} = - e \sqrt{\frac{j + 1}{j}} \frac{\sqrt{\omega}}{2 \pi} \int \mathrm d^3r\,\rho_{fi}(\mathbf r)\int \mathrm d\Omega_{\mathbf n}\, e^{- \mathrm{i} \mathbf{k} \cdot \mathbf{r}} Y_{j m}^{*} (\mathbf{n}).}\tag{46.2}\label{eq:46.2}\end{equation*}
 To calculate the inner integral, we use the expansion \eqref{eq:24.12}, written in the form
 \begin{equation*}\archiveformula{e^{i \mathbf{k} \cdot \mathbf{r}} = 4 \pi \sum_{l = 0}^{\infty} \sum_{m = - l}^{l} i^{l} g_{l} (k r) Y_{l m}^{*} (\mathbf{k} / k) Y_{l m} (\mathbf{r} / r),}\tag{46.3}\label{eq:46.3}\end{equation*}
 where
 \begin{equation*}\archiveformula{g_{l} (k r) = \sqrt{\frac{\pi}{2 k r}} J_{l + \frac{1}{2}} (k r);}\tag{46.4}\label{eq:46.4}\end{equation*}
-see QM, (34.3).†
+see QM, equation (34.3).\footnote{The normalization of \(g_l\) gives the large-argument form\begin{equation*}\archiveformula{g_l(kr)\sim (kr)^{-1}\sin(kr-l\pi/2).}\tag{46.4a}\label{eq:46.4a}\end{equation*}}
 
 Substitution of this expansion in \eqref{eq:46.2} gives
-\begin{equation*}\archiveformula{\int e^{- i \mathbf{k} \cdot \mathbf{r}} Y_{j m}^{*} (\mathbf{n}) d o_{\mathbf{n}} = 4 \pi i^{- j} g_{j} (k r) Y_{j m}^{*} (\mathbf{r} / r);}\end{equation*}
+\begin{equation*}\archiveformula{\int e^{- i \mathbf{k} \cdot \mathbf{r}} Y_{j m}^{*} (\mathbf{n}) \mathrm d\Omega_{\mathbf n}= 4 \pi i^{- j} g_{j} (k r) Y_{j m}^{*} (\mathbf{r} / r);}\end{equation*}
 the remaining terms are zero because of the orthogonality of the spherical harmonics. On account of the condition \(a/\lambda \ll 1\), only distances such that \(kr \ll 1\) will be important in the integral with respect to \(d^{3}x\). We can therefore replace the
-
-\archivenote{\(\dagger\) The normalization of the functions \(g_{l}\) is such that their asymptotic form as \(kr \to \infty\) is}
-
-\begin{equation*}\archiveformula{g_{l}(kr)\approx (1 / kr)\sin (kr - \frac{1}{2} l\pi).}\tag{46.4a}\label{eq:46.4a}\end{equation*}
+% The normalization note is attached at its marker above.
+% Equation (46.4a) is in the normalization note above.
 % Source PDF p. 182
-functions \(g_{j}(kr)\) by the first terms of their expansions in powers of \(kr:\dagger\)
+functions \(g_{j}(kr)\) by the first terms of their expansions in powers of \(kr\).\footnote{The power of \(kr\) equals the order of the accompanying harmonic. This is why the terms in \(\mathbf A\) of order \(j+1\) are of higher order.}
 \begin{equation*}\archiveformula{g_{j} (k r) \approx (k r)^{j} / (2 j + 1)!!.}\tag{46.5}\label{eq:46.5}\end{equation*}
 
 The result is
 \begin{equation*}\archiveformula{V_{f i} = (- 1)^{m + 1} i^{j} \sqrt{\frac{(2 j + 1) (j + 1)}{\pi j}} \frac{\omega^{j + \frac{1}{2}}}{(2 j + 1) ! !} e (Q_{j, - m}^{(e)})_{f i},}\tag{46.6}\label{eq:46.6}\end{equation*}
 with the notation
 \begin{equation*}\archiveformula{(Q_{j m}^{(e)})_{f i} = \sqrt{\frac{4 \pi}{2 j + 1}} \int \rho_{f i} (\mathbf{r}) r^{j} Y_{j m} (\mathbf{r} / r) d^{3} x}\tag{46.7}\label{eq:46.7}\end{equation*}
-
-\((Y_{j,-m}=(-1)^{j-m}Y_{jm}^{*})\). The quantities \eqref{eq:46.7} are called the \(2^{j}\) -pole electric transition moments of the system, by analogy with the corresponding classical quantities (Fields, \hyperref[sec:41]{\S~41}).‡
+\((Y_{j,-m}=(-1)^{j-m}Y_{jm}^{*})\). The quantities \eqref{eq:46.7} are called the \(2^{j}\) -pole electric transition moments of the system, by analogy with the corresponding classical quantities (Fields, \S41).\footnote{The moments are defined without the overall charge factor \(e\), in keeping with the definition of the current.}
 
 For an electron in an external field, \(\rho_{fi} = \psi_{f}^{*}\psi_{i}\), and the quantities \eqref{eq:46.7} are then calculated as the matrix elements of the classical quantity
 \begin{equation*}\archiveformula{Q_{j m}^{(e)} = \sqrt{\frac{4 \pi}{2 j + 1}} r^{j} Y_{j m}.}\end{equation*}
 
-In the non-relativistic case (as regards the particle velocities), the transition moment can in principle be calculated similarly for any system of N interacting particles. The transition density is expressed in terms of the wave functions of the system by
+In the non-relativistic case (as regards the particle velocities), the transition moment can in principle be calculated similarly for a system of \(N\) interacting particles each of charge \(e\). The transition density is expressed in terms of the wave functions of the system by
 \begin{equation*}\archiveformula{\rho_{f i} (\mathbf{r}) = \int \psi_{f}^{*} \left(\mathbf{r}_{1}, \dots \mathbf{r}_{N}\right) \psi_{i} \left(\mathbf{r}_{1}, \dots , \mathbf{r}_{N}\right) \sum_{n = 1}^{N} \delta \left(\mathbf{r} - \mathbf{r}_{n}\right) d^{3} x_{1} \dots d^{3} x_{N},}\tag{46.8}\label{eq:46.8}\end{equation*}
-where the integral is taken over the whole of configuration space.§
+The integral is over all of configuration space. For particles with different charges \(e_n\), weight the \(n\)th delta function by \(e_n/e\).\footnote{Some approximate selection rules neglect spin–orbit interaction. If the transition is forbidden in that approximation, the spin–orbit corrections to the wave functions can give a nonzero matrix element.}
 
 The photon wave function used here corresponds (in the coordinate representation) to normalization by the delta function on the \(\omega\) scale, as assumed in formula \eqref{eq:44.2}. Substituting \eqref{eq:46.6}, we find the probability of Ej radiation:
 \begin{equation*}\archiveformula{w_{j m}^{(e)} = \frac{2 (2 j + 1) (j + 1)}{j [ (2 j + 1) ! ! ]^{2}} \omega^{2 j + 1} e^{2} \left| \left(Q_{j, - m}^{(e)}\right)_{f i} \right|^{2}.}\tag{46.9}\label{eq:46.9}\end{equation*}
 
-† The power of kr is equal to the order of the function \(Y_{jm}\) by which \(g_{j}\) is multiplied. This justifies the neglect of the terms in A which contain higher-order spherical harmonics.
+% The power-counting note is attached above.
 
-‡ The multipole moments are defined without the factor e, since in this book the currents also are defined without the charge factor.
+% The charge convention is noted above.
 
-§ A situation can occur where the transition probability vanishes according to the approximate selection rules, valid only when the spin-orbit interaction of the electrons is neglected. Then, to obtain a non-zero result, we must use the wave functions with the relativistic correction which takes account of this interaction.
+% The spin–orbit note is attached above.
 
 It might appear at first sight that, owing to the isotropy of space, the total probability of photon emission ought not to depend on the value of m. The incorrectness of this conclusion is easily seen if we notice that different final states of the system (for a given initial state) correspond to the emission of photons with different values of m; cf. the rule \eqref{eq:46.16} below.
 
 % Source PDF p. 183
 In particular, for \(j = 1\) we have
 \begin{equation*}\archiveformula{w_{1 m}^{(e)} = \frac{4 \omega^{3}}{3} e^{2} \left| \left(Q_{1, - m}^{(e)}\right)_{f i} \right|^{2}.}\tag{46.10}\label{eq:46.10}\end{equation*}
-
 The quantities \(Q_{1m}^{(e)}\) are related to the components of the electric dipole moment vector by
 \begin{equation*}\archiveformula{e Q_{10}^{(e)} = i d_{z}, \quad e Q_{1, \pm 1}^{(e)} = \mp \frac{i}{\sqrt{2}} (d_{x} \pm i d_{y}).}\tag{46.11}\label{eq:46.11}\end{equation*}
-
 Summing \eqref{eq:46.10} with respect to \(m\), we naturally obtain the earlier formula \eqref{eq:45.7} for the total probability of dipole radiation.
 
 The angular distribution of multipole radiation is given by formula \eqref{eq:7.11}. When this is normalized to the total emission probability \(w_{jm}\), we have
-\begin{equation*}\archiveformula{\begin{array}{r l} d w_{j m} & = | \mathbf{Y}_{j m}^{(e)} (\mathbf{n}) |^{2} w_{j m} d o \\ & = \frac{w_{j m}}{j (j + 1)} | \nabla_{\mathbf{n}} Y_{j m} |^{2} d o. \end{array}}\tag{46.12}\label{eq:46.12}\end{equation*}
-
+\begin{equation*}\archiveformula{\begin{array}{r l} d w_{j m} & = | \mathbf{Y}_{j m}^{(e)} (\mathbf{n}) |^{2} w_{jm}\,\mathrm d\Omega \\ & = \frac{w_{j m}}{j (j + 1)} | \nabla_{\mathbf{n}} Y_{j m} |^{2}\,\mathrm d\Omega. \end{array}}\tag{46.12}\label{eq:46.12}\end{equation*}
 In particular, for j = 1,
 \begin{equation*}\archiveformula{Y_{10} = i \sqrt{\frac{3}{4 \pi}} \cos \theta , \quad Y_{1, \pm 1} = \mp i \sqrt{\frac{3}{8 \pi}} \sin \theta \cdot e^{\pm i \phi},}\end{equation*}
 where \(\theta\) and \(\phi\) are the polar angle and azimuth of the direction n relative to the z-axis. On calculating the gradient, we find that the angular distribution of dipole radiation with a definite value of m is given by
-\begin{equation*}\archiveformula{d w_{10} = w_{10} \frac{3}{8 \pi} \sin^{2} \theta d o, \quad d w_{1, \pm 1} = w_{1, \pm 1} \frac{3}{8 \pi} \frac{1 + \cos^{2} \theta}{2} d o.}\tag{46.13}\label{eq:46.13}\end{equation*}
-
-These expressions could also, of course, be obtained from formula \eqref{eq:45.6} by putting firstly (for m = 0) \(d_{x} = d_{y} = 0\), \(d_{z} = d\), secondly (for \(m = \pm 1\) ) \(d_{y} = \mp id_{x} = d/\sqrt{2}\), \(d_{z} = 0\).
+\begin{equation*}\archiveformula{d w_{10} = w_{10} \frac{3}{8 \pi} \sin^2\theta\,\mathrm d\Omega, \quad d w_{1, \pm 1} = w_{1, \pm 1} \frac{3}{8 \pi} \frac{1 + \cos^{2} \theta}{2}\,\mathrm d\Omega.}\tag{46.13}\label{eq:46.13}\end{equation*}
+These expressions could also, of course, be obtained from formula \eqref{eq:45.6} by putting firstly (for m = 0) \(d_{x} = d_{y} = 0\), \(d_{z} = d\), secondly (for \(m = \pm 1\) ) \(d_x=d/\sqrt2\), \(d_y=im\,d/\sqrt2\), \(d_z=0\).
 
 If the order of magnitude of the dimensions of the system (atom or nucleus) is a, then that of the electric multipole moments is, in general, \(Q_{jm}^{(e)} \sim a^{j}\). The probability of multipole radiation is
 \begin{equation*}\archiveformula{w_{j m}^{(e)} \sim \alpha k (k a)^{2 j}.}\tag{46.14}\label{eq:46.14}\end{equation*}
-
 When the multipole order increases by one, the probability decreases by a factor \(\sim(ka)^{2}\).
 
 The laws of conservation of angular momentum and parity imply certain selection rules which restrict the possible changes in the state of the radiating system. If the initial angular momentum of the system is \(J_{i}\), then, after emission of a photon with angular momentum j, the angular momentum of the system can have only those values \(J_{f}\) which are in accordance with the angular momentum addition rule \((\mathbf{J}_i - \mathbf{J}_f = \mathbf{j})\):
 % Source PDF p. 184
-\begin{equation*}\archiveformula{\left| J_{i} - J_{f} \right| \leqslant j \leqslant J_{I} + J_{f}.}\tag{46.15}\label{eq:46.15}\end{equation*}
+\begin{equation*}\archiveformula{\left| J_{i} - J_{f} \right| \leqslant j \leqslant J_i+J_f.}\tag{46.15}\label{eq:46.15}\end{equation*}
 
 For given values of \(J_{i}\) and \(J_{f}\), the same rule \eqref{eq:46.15} specifies the possible values of the photon angular momentum j. But, since the probability of emission decreases rapidly with increasing j, the emission occurs principally with the lowest possible multipole order.
 
@@ -97,7 +86,6 @@ which is obvious from the same law of addition of angular momenta.
 
 The parities \(P_{i}\) and \(P_{f}\) of the initial and final states of the radiating system must be such that \(P_{f}P_{ph}=P_{i}\), where \(P_{ph}\) is the parity of the emitted photon. Since the parities can have only the values \(\pm1\), this condition may also be written
 \begin{equation*}\archiveformula{P_{i} P_{f} = P_{\mathrm{ph}}.}\tag{46.17}\label{eq:46.17}\end{equation*}
-
 For an electric photon \(P_{\mathrm{ph}} = (-1)^j\), and the parity selection rule for electric multipole radiation is therefore
 \begin{equation*}\archiveformula{P_{i} P_{f} = (- 1)^{j}.}\tag{46.18}\label{eq:46.18}\end{equation*}
 
@@ -105,13 +93,11 @@ The selection rules for total angular momentum and for parity are entirely rigor
 
 The dependence of the emission probability on the quantum numbers \(m\), \(M_i\) and \(M_f\) is entirely determined by the tensor character of the multipole moments. The quantities \(Q_{jm}\) with a given \(j\) form a spherical tensor of rank \(j\). The dependence of its matrix elements on these quantum numbers is given by the formula
 \begin{equation*}\archiveformula{| \langle n_{f} J_{f} M_{f} | Q_{j, - m} | n_{i} J_{i} M_{i} \rangle |^{2} = \left( \begin{array}{c c c} J_{f} & j & J_{i} \\ M_{f} & m & - M_{i} \end{array} \right)^{2} | \langle n_{f} J_{f} \| Q_{j} \| n_{i} J_{i} \rangle |^{2}}\tag{46.19}\label{eq:46.19}\end{equation*}
-
 (see QM, (107.6)), where n conventionally denotes all the quantum numbers specifying the state of the system, other than J and M. The reduced matrix elements on the right of \eqref{eq:46.19} do not depend on m, \(M_{i}\), \(M_{f}\). On substituting this formula in \eqref{eq:46.9}, we obtain the required dependence, which is proportional to
 \begin{equation*}\archiveformula{\left( \begin{array}{c c c} J_{f} & j & J_{i} \\ M_{f} & m & - M_{i} \end{array} \right)^{2};}\end{equation*}
 % Source PDF p. 185
 here it is, of course, assumed that the emitter is not in an external field, and that the transition frequency \(\omega\) is thus independent of \(M_{i}\) and \(M_{f}\).
 
-Summing the probability over all values of \(M_{f}\) (for a given \(M_{i}\) ), we have the total probability of emission of a photon of a given frequency from the initial level \(n_{i}, J_{i}\) of the system. It is obvious from the isotropy of space that this quantity must also be independent of the initial value \(M_{i}\). The summation is carried out by means of the formula
+Summing the probability over all final \(M_f\) at fixed \(M_i\), with \(m=M_i-M_f\) in each term, we have the total probability of emission of a photon of a given frequency from the initial level \(n_{i}, J_{i}\) of the system. It is obvious from the isotropy of space that this quantity must also be independent of the initial value \(M_{i}\). The summation is carried out by means of the formula
 \begin{equation*}\archiveformula{\sum_{M_{f}} \left| \langle n_{f} J_{f} M_{f} | Q_{j, - m} | n_{i} J_{i} M_{i} \rangle \right|^{2} = \frac{1}{2 J_{i} + 1} \left| \langle n_{f} J_{f} \| Q_{j} \| n_{i} J_{i} \rangle \right|^{2}}\tag{46.20}\label{eq:46.20}\end{equation*}
-
 (see QM, (107.11)).

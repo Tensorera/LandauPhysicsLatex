@@ -3,26 +3,23 @@
 % Source PDF p. 119
 1. 求在等截面渠道中传播的长重力波的阻尼系数, 假设其频率很高, 以致于 \(\sqrt{\nu/\omega}\) 远小于渠道中的液体深度和渠道宽度.
 
-\noindent \textbf{解：}能量耗散主要发生在紧靠壁面的一层液体内，这里的速度由壁面本身的零值变为重力波里的值 \(v = v_{0} e^{-i\omega t}\). 按照 \eqref{eq:24.14}，(单位长度渠道中的) 平均能量耗散率等于
+\textbf{解：}能量耗散主要发生在紧靠壁面的一层液体内，这里的速度由壁面本身的零值变为重力波里的值 \(v = v_{0} e^{-i\omega t}\). 按照 \eqref{eq:24.14}，(单位长度渠道中的) 平均能量耗散率等于
 \begin{equation*}\archiveformula{l \frac{| v_{0} |^{2}}{2 \sqrt{2}} \sqrt{\eta \rho \omega},}\end{equation*}
 其中 \(l\) 是渠道横截面的边界在液体自由面之下部分的长度. (单位长度渠道中的) 液体平均能量等于 \(S\rho \overline{v^2} = S\rho |v_0|^2 / 2\) ( \(S\) 是渠道中液体的横截面积). 阻尼系数等于
 \begin{equation*}\archiveformula{\gamma = \frac{l}{2 \sqrt{2} S} \sqrt{\nu \omega}.}\end{equation*}
-
 这样, 对于矩形截面渠道 (宽度为 \(a\), 流体深度为 \(h\) ),
 \begin{equation*}\archiveformula{\gamma = \frac{2 h + a}{2 \sqrt{2} a h} \sqrt{\nu \omega}.}\end{equation*}
 
 2. 求高黏度液体表面的重力波中的流动 \((\nu \gtrsim \omega \lambda^{2})\).
 
-\noindent \textbf{解:} 正文中对阻尼系数的计算仅适用于该系数很小的情况 \((\gamma \ll \omega)\), 这时可以在一阶近似下把流动看做理想流体的运动. 对于任意黏度的液体, 我们寻求运动方程
+\textbf{解:} 正文中对阻尼系数的计算仅适用于该系数很小的情况 \((\gamma \ll \omega)\), 这时可以在一阶近似下把流动看做理想流体的运动. 对于任意黏度的液体, 我们寻求运动方程
 \begin{equation*}\archiveformula{\begin{array}{c} \frac{\partial v_{x}}{\partial t} = \nu \left(\frac{\partial^{2} v_{x}}{\partial x^{2}} + \frac{\partial^{2} v_{x}}{\partial z^{2}}\right) - \frac{1}{\rho} \frac{\partial p}{\partial x}, \\ \frac{\partial v_{z}}{\partial t} = \nu \left(\frac{\partial^{2} v_{z}}{\partial x^{2}} + \frac{\partial^{2} v_{z}}{\partial z^{2}}\right) - \frac{1}{\rho} \frac{\partial p}{\partial z} - g, \\ \frac{\partial v_{x}}{\partial x} + \frac{\partial v_{z}}{\partial z} = 0 \end{array}}\end{equation*}
 的解, 使它对 \(t\) 和 \(x\) 的依赖关系由 \(\mathrm{e}^{-\mathrm{i}\omega t + \mathrm{i}kx}\) 给出, 并且在深入液体内部 \((z < 0)\) 时发生衰减. 我们得到
 \begin{equation*}\archiveformula{\begin{array}{l} v_{x} = \mathrm{e}^{- \mathrm{i} \omega t + \mathrm{i} k x} (A \mathrm{e}^{k z} + B \mathrm{e}^{m z}), \\ v_{z} = \mathrm{e}^{- \mathrm{i} \omega t + \mathrm{i} k x} \left(- \mathrm{i} A \mathrm{e}^{k z} - \frac{\mathrm{i} k}{m} B \mathrm{e}^{m z}\right), \\ \frac{p}{\rho} = \mathrm{e}^{- \mathrm{i} \omega t + \mathrm{i} k x} \frac{\omega}{k} A \mathrm{e}^{k z} - g z, \end{array}}\end{equation*}
 其中 \(m = \sqrt{k^2 - \mathrm{i}\omega / \nu}\). 液体表面上 \((z = \zeta\) 处) 的边界条件是
 \begin{equation*}\archiveformula{\sigma_{z z} = - p + 2 \eta \frac{\partial v_{z}}{\partial z} = 0, \quad \sigma_{z z} = \eta \left(\frac{\partial v_{x}}{\partial z} + \frac{\partial v_{z}}{\partial x}\right) = 0.}\end{equation*}
-
 在第二个条件中, 可以直接用 \(z = 0\) 代替 \(z = \zeta\). 对于第一个条件, 可以先对 \(t\) 求导, 并用 \(gv_{z}\) 代替 \(g\partial \zeta / \partial t\), 然后再令 \(z = 0\). 这样得到关于 \(A\) 和 \(B\) 的两个齐次方程, 而从它们的相容性条件就得到
 \begin{equation*}\archiveformula{\left(2 - \frac{\mathrm{i} \omega}{\nu k^{2}}\right)^{2} + \frac{g}{\nu^{2} k^{3}} = 4 \sqrt{1 - \frac{\mathrm{i} \omega}{\nu k^{2}}}.}\tag{1}\end{equation*}
-
 % Source PDF p. 120
 这个方程给出 \(\omega\) 对波数 \(k\) 的依赖关系，并且 \(\omega\) 是复数，它的实部给出振动频率，而虚部给出阻尼系数。在方程 (1) 的解中，有物理意义的是虚部为负数的解（这对应于波的衰减）。方程 (1) 只有两个根满足这个要求。如果 \(\nu k^2 \ll \sqrt{g k}\) （条件 \eqref{eq:25.1})，则阻尼系数较小，且方程 (1) 近似地给出 \(\omega = \pm \sqrt{g k} - i 2 \nu k^2\) ，这是我们已经知道的结果。在相反的极限下 \(\nu k^2 \gg \sqrt{g k}\) ，方程 (1) 有两个纯虚数根，它们对应着衰减的非周期流。一个根是
 \begin{equation*}\archiveformula{\omega = - \frac{\mathrm{i} g}{2 \nu k},}\end{equation*}

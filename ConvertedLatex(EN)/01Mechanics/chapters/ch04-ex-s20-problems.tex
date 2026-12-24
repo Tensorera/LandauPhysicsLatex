@@ -4,24 +4,20 @@
 \noindent \textbf{PROBLEM 1.} Derive formula \eqref{eq:20.3} from \eqref{eq:18.4}.
 
 \noindent \textbf{SOLUTION.} In order to avoid spurious divergences, we write \eqref{eq:18.4} in the form
-\begin{equation*}\archiveformula{\phi_{0} = - \frac{\partial}{\partial \rho} \int_{r_{\mathrm{min}}}^{R} \sqrt{\left[ 1 - \frac{\rho^{2}}{r^{2}} - \frac{2 U}{m v_{\infty} {}^{2}} \right]} \mathrm{d} r,}\end{equation*}
-and take as the upper limit some large finite quantity R, afterwards taking the value as \(R \rightarrow \infty\). Since U is small, we expand the square root in powers of U, and approximately replace \(r_{min}\) by \(\rho\):
+\begin{equation*}\archiveformula{\phi_{0} = - \frac{\partial}{\partial \rho} \int_{r_{\mathrm{min}}}^{R} \sqrt{\left[ 1 - \frac{\rho^{2}}{r^{2}} - \frac{2 U}{m v_{\infty}^{2}} \right]} \mathrm{d} r,}\end{equation*}
+and take as the upper limit some large finite quantity \(R\), afterwards taking the value as \(R \rightarrow \infty\). Since \(U\) is small, we expand the square root in powers of \(U\), and approximately replace \(r_{\min}\) by \(\rho\):
 \begin{equation*}\archiveformula{\phi_{0} = \int_{\rho}^{R} \frac{\rho \mathrm{d} r}{r^{2} \sqrt{(1 - \rho^{2} / r^{2})}} + \frac{\partial}{\partial \rho} \int_{\rho}^{\infty} \frac{U (r) \mathrm{d} r}{m v_{\infty}^{2} \sqrt{(1 - \rho^{2} / r^{2})}}.}\end{equation*}
-
 The first integral tends to \(\frac{1}{2}\pi\) as \(R\to\infty\). The second integral is integrated by parts, giving
-\begin{equation*}\archiveformula{= \pi - 2 \phi_{0} = 2 \frac{\partial}{\partial \rho} \int_{\rho}^{\infty} \frac{\sqrt{(r^{2} - \rho^{2})}}{m v_{\infty} {}^{2}} \frac{\mathrm{d} U}{\mathrm{d} r} \mathrm{d} r}\end{equation*}
-\begin{equation*}\archiveformula{= - \frac{2 \rho}{m v_{\infty} {}^{2}} \int_{\rho}^{\infty} \frac{\mathrm{d} U}{\mathrm{d} r} \frac{\mathrm{d} r}{\sqrt{(r^{2} - \rho^{2})}}.}\end{equation*}
-
+\begin{equation*}\archiveformula{\pi-2\phi_0= 2 \frac{\partial}{\partial \rho} \int_{\rho}^{\infty} \frac{\sqrt{(r^{2} - \rho^{2})}}{m v_{\infty}^{2}} \frac{\mathrm{d} U}{\mathrm{d} r} \mathrm{d} r}\end{equation*}
+\begin{equation*}\archiveformula{= - \frac{2 \rho}{m v_{\infty}^{2}} \int_{\rho}^{\infty} \frac{\mathrm{d} U}{\mathrm{d} r} \frac{\mathrm{d} r}{\sqrt{(r^{2} - \rho^{2})}}.}\end{equation*}
 This is equivalent to \eqref{eq:20.3}.
 
 \noindent \textbf{PROBLEM 2.} Determine the effective cross-section for small-angle scattering in a field \(U = \alpha / r^{n} (n > 0)\).
 
 % Source PDF p. 84
 \noindent \textbf{SOLUTION.} From \eqref{eq:20.3} we have
-\begin{equation*}\archiveformula{\theta_{1} = \frac{2 \rho x n}{m_{1} v_{\infty}^{3}} \int_{\rho}^{\infty} \frac{\mathrm{d} r}{r^{n + 1} \sqrt{(r^{2} - \rho^{2})}}.}\end{equation*}
-
+\begin{equation*}\archiveformula{\theta_{1} = \frac{2\rho\alpha n}{m_{1}v_{\infty}^{2}} \int_{\rho}^{\infty} \frac{\mathrm{d} r}{r^{n + 1} \sqrt{(r^{2} - \rho^{2})}}.}\end{equation*}
 The substitution \(\rho^2 / r^2 = u\) converts the integral to a beta function, which can be expressed in terms of gamma functions:
-\begin{equation*}\archiveformula{\theta_{1} = \frac{2 \pi \sqrt{\pi}}{m_{1} v_{x}^{2} \rho^{n}} \cdot \frac{\Gamma (\frac{1}{2} n + \frac{1}{2})}{\Gamma (\frac{1}{2} n)}.}\end{equation*}
-
+\begin{equation*}\archiveformula{\theta_{1} = \frac{2\alpha\sqrt{\pi}}{m_{1} v_{\infty}^{2} \rho^{n}} \cdot \frac{\Gamma (\frac{1}{2} n + \frac{1}{2})}{\Gamma (\frac{1}{2} n)}.}\end{equation*}
 Expressing \(\rho\) in terms of \(\theta_{1}\) and substituting in \eqref{eq:20.4}, we obtain
-\begin{equation*}\archiveformula{d \sigma = \frac{1}{n} \left[ \frac{2 \sqrt{\pi} \Gamma (\frac{1}{2} n + \frac{1}{2})}{\Gamma (\frac{1}{2} n)} \cdot \frac{\alpha}{m_{1} v_{\infty}^{2}} \right]^{2 / n} \theta_{1}^{- 2 - 2 / n} d o_{1}.}\end{equation*}
+\begin{equation*}\archiveformula{\mathrm{d}\sigma = \frac{1}{n} \left[ \frac{2 \sqrt{\pi} \Gamma (\frac{1}{2} n + \frac{1}{2})}{\Gamma (\frac{1}{2} n)} \cdot \frac{\alpha}{m_{1} v_{\infty}^{2}} \right]^{2 / n} \theta_{1}^{- 2 - 2 / n} \mathrm{d}o_{1}.}\end{equation*}

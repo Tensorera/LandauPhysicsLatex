@@ -4,7 +4,7 @@
 The theory of free oscillations of systems with \(s\) degrees of freedom is analogous to that given in \hyperref[sec:21]{\S~21} for the case \(s = 1\).
 
 % Source PDF p. 93
-Let the potential energy of the system U as a function of the generalised co-ordinates \(q_{i}\) ( \(i = 1, 2,..., s\) ) have a minimum for \(q_{i} = q_{i0}\). Putting
+Let the potential energy of the system \(U\) as a function of the generalised co-ordinates \(q_{i}\) ( \(i = 1, 2,..., s\) ) have a minimum for \(q_{i} = q_{i0}\). Putting
 \begin{equation*}\archiveformula{x_{i} = q_{i} - q_{i 0}}\tag{23.1}\label{eq:23.1}\end{equation*}
 for the small displacements from equilibrium and expanding U as a function of the \(x_{i}\) as far as the quadratic terms, we obtain the potential energy as a positive definite quadratic form
 \begin{equation*}\archiveformula{U = \frac{1}{2} \sum_{i, k} k_{i k} x_{i} x_{k},}\tag{23.2}\label{eq:23.2}\end{equation*}
@@ -12,22 +12,18 @@ where we again take the minimum value of the potential energy as zero. Since the
 
 In the kinetic energy, which has the general form \(\frac{1}{2}\sum a_{ik}(q)\dot{q}_{i}\dot{q}_{k}\) (see \eqref{eq:5.5}), we put \(q_{i}=q_{i0}\) in the coefficients \(a_{ik}\) and, denoting \(a_{ik}(q_{0})\) by \(m_{ik}\), obtain the kinetic energy as a positive definite quadratic form
 \begin{equation*}\archiveformula{\frac{1}{2} \sum_{i, k} m_{i k} \dot{x}_{i} \dot{x}_{k}.}\tag{23.3}\label{eq:23.3}\end{equation*}
-
-The coefficients \(m_{ik}\) also may always be regarded as symmetrical: \(m_{ik} = m_{kl}\). Thus the Lagrangian of a system executing small free oscillations is
+The coefficients \(m_{ik}\) also may always be regarded as symmetrical: \(m_{ik}=m_{ki}\). Thus the Lagrangian of a system executing small free oscillations is
 \begin{equation*}\archiveformula{L = \frac{1}{2} \sum_{i, k} (m_{i k} \dot{x}_{i} \dot{x}_{k} - k_{i k} x_{i} x_{k}).}\tag{23.4}\label{eq:23.4}\end{equation*}
 
 Let us now derive the equations of motion. To determine the derivatives involved, we write the total differential of the Lagrangian:
 \begin{equation*}\archiveformula{\mathrm{d} L = \frac{1}{2} \sum_{i, k} (m_{i k} \dot{x}_{i} \mathrm{d} \dot{x}_{k} + m_{i k} \dot{x}_{k} \mathrm{d} \dot{x}_{i} - k_{i k} x_{i} \mathrm{d} x_{k} - k_{i k} x_{k} \mathrm{d} x_{i}).}\end{equation*}
-
-Since the value of the sum is obviously independent of the naming of the suffixes, we can interchange i and k in the first and third terms in the parentheses. Using the symmetry of \(m_{ik}\) and \(k_{ik}\), we have
+Since the value of the sum is obviously independent of the naming of the suffixes, we can interchange \(i\) and \(k\) in the first and third terms in the parentheses. Using the symmetry of \(m_{ik}\) and \(k_{ik}\), we have
 \begin{equation*}\archiveformula{\mathrm{d} L = \sum(m_{i k} \dot{x}_{k} \mathrm{d} \dot{x}_{i} - k_{i k} x_{k} \mathrm{d} x_{i}).}\end{equation*}
-
 Hence
 \begin{equation*}\archiveformula{\partial L / \partial \dot{x}_{i} = \sum_{k} m_{i k} \dot{x}_{k}, \quad \partial L / \partial x_{i} = - \sum_{k} k_{i k} x_{k}.}\end{equation*}
-
 Lagrange's equations are therefore
 \begin{equation*}\archiveformula{\sum_{k} m_{i k} \ddot{x}_{k} + \sum_{k} k_{i k} x_{k} = 0 (i = 1, 2, \dots , s);}\tag{23.5}\label{eq:23.5}\end{equation*}
-they form a set of s linear homogeneous differential equations with constant coefficients.
+they form a set of \(s\) linear homogeneous differential equations with constant coefficients.
 
 As usual, we seek the \(s\) unknown functions \(x_{k}(t)\) in the form
 \begin{equation*}\archiveformula{x_{k} = A_{k} \exp (i \omega t),}\tag{23.6}\label{eq:23.6}\end{equation*}
@@ -38,48 +34,44 @@ equations \eqref{eq:23.5} and cancelling \(\exp(i\omega t)\), we obtain a set of
 
 If this system has non-zero solutions, the determinant of the coefficients must vanish:
 \begin{equation*}\archiveformula{\left| k_{i k} - \omega^{2} m_{i k} \right| = 0.}\tag{23.8}\label{eq:23.8}\end{equation*}
+This is the \emph{characteristic equation} and is of degree \(s\) in \(\omega^2\). In general, it has \(s\) different real positive roots \(\omega_{\alpha}^{2} (\alpha = 1,\allowbreak 2,\allowbreak \dots,\allowbreak s)\); in particular cases, some of these roots may coincide. The quantities \(\omega_{\alpha}\) thus determined are the \emph{characteristic frequencies} or \emph{eigenfrequencies} of the system.
 
-This is the characteristic equation and is of degree \(s\) in \(\omega^2\). In general, it has \(s\) different real positive roots \(\omega_{\alpha}^{2} (\alpha = 1,\allowbreak 2,\allowbreak \dots,\allowbreak s)\); in particular cases, some of these roots may coincide. The quantities \(\omega_{\alpha}\) thus determined are the characteristic frequencies or eigenfrequencies of the system.
+It is evident from physical arguments that the roots of equation \eqref{eq:23.8} are real and positive. For the existence of an imaginary part of \(\omega\) would mean the presence, in the time dependence of the co-ordinates \(x_{k}\) \eqref{eq:23.6}, and so of the velocities \(\dot{x}_k\), of an exponentially decreasing or increasing factor. Such a factor is inadmissible, since it would lead to a time variation of the total energy \(E = U + T\) of the system, which would therefore not be conserved.
 
-It is evident from physical arguments that the roots of equation \eqref{eq:23.8} are real and positive. For the existence of an imaginary part of \(\omega\) would mean the presence, in the time dependence of the co-ordinates \(x_{k}\) \eqref{eq:23.6}, and so of the velocities \(x_{k}\), of an exponentially decreasing or increasing factor. Such a factor is inadmissible, since it would lead to a time variation of the total energy \(E = U + T\) of the system, which would therefore not be conserved.
+The same result may also be derived mathematically. Multiplying equation \eqref{eq:23.7} by \(A_{i}^{*}\) and summing over \(i\), we have \(\sum(-\omega^{2}m_{ik} + k_{ik})A_{i}^{*}A_{k} = 0\), whence \(\omega^{2} = \sum k_{ik}A_{i}^{*}A_{k} / \sum m_{ik}A_{i}^{*}A_{k}\). The quadratic forms in the numerator and denominator of this expression are real, since the coefficients \(k_{ik}\) and \(m_{ik}\) are real and symmetrical: \((\sum k_{ik}A_{i}^{*}A_{k})^{*} =\sum k_{ik}A_i A_k^{*}=\sum k_{ki}A_i A_k^{*} = \sum k_{ik}A_{k}A_{i}^{*}\). They are also positive, and therefore \(\omega^2\) is positive.\footnote{The fact that a quadratic form with the coefficients \(k_{ik}\) is positive definite is seen from their definition \eqref{eq:23.2} for real values of the variables. If the complex quantities \(A_{k}\) are written explicitly as \(a_{k} + ib_{k}\), we have, again using the symmetry of \(k_{ik}\), \(\sum k_{ik}A_i^{*}A_k = \sum k_{ik}(a_i-ib_i)\times (a_{k} + ib_{k}) = \sum k_{ik}a_i a_k+\sum k_{ik}b_i b_k\), which is the sum of two positive definite forms.}
 
-The same result may also be derived mathematically. Multiplying equation \eqref{eq:23.7} by \(A_{i}^{*}\) and summing over \(i\), we have \(\sum(-\omega^{2}m_{ik} + k_{ik})A_{i}^{*}A_{k} = 0\), whence \(\omega^{2} = \sum k_{ik}A_{i}^{*}A_{k} / \sum m_{ik}A_{i}^{*}A_{k}\). The quadratic forms in the numerator and denominator of this expression are real, since the coefficients \(k_{ik}\) and \(m_{ik}\) are real and symmetrical: \((\sum k_{ik}A_{i}^{*}A_{k})^{*} = \sum k_{ik}A_{i}^{*}A_{k}^{*} = \sum k_{i}A_{i}A_{i}^{*}A_{k} = \sum k_{ik}A_{k}A_{i}^{*}\). They are also positive, and therefore \(\omega^{2}\) is positive,
-
-The frequencies \(\omega_{\alpha}\) having been found, we substitute each of them in equations \eqref{eq:23.7} and find the corresponding coefficients \(A_{k}\). If all the roots \(\omega_{\alpha}\) of the characteristic equation are different, the coefficients \(A_{k}\) are proportional to the minors of the determinant \eqref{eq:23.8} with \(\omega = \omega_{\alpha}\). Let these minors be \(\Delta_{k\alpha}\). A particular solution of the differential equations \eqref{eq:23.5} is therefore \(x_{k} = \Delta_{k\alpha}C_{\alpha}\exp (\mathrm{i}\omega_{\alpha})\), where \(C_{\alpha}\) is an arbitrary complex constant.
+The frequencies \(\omega_{\alpha}\) having been found, we substitute each of them in equations \eqref{eq:23.7} and find the corresponding coefficients \(A_{k}\). If all the roots \(\omega_{\alpha}\) of the characteristic equation are different, the coefficients \(A_{k}\) are proportional to the minors of the determinant \eqref{eq:23.8} with \(\omega = \omega_{\alpha}\). Let these minors be \(\Delta_{k\alpha}\). A particular solution of the differential equations \eqref{eq:23.5} is therefore \(x_{k} = \Delta_{k\alpha}C_{\alpha}\exp(i\omega_{\alpha}t)\), where \(C_{\alpha}\) is an arbitrary complex constant.
 
 The general solution is the sum of \(s\) particular solutions. Taking the real part, we write
 \begin{equation*}\archiveformula{x_{k} = \mathrm{re} \sum_{\alpha = 1}^{s} \Delta_{k \alpha} C_{\alpha} \exp (i \omega_{\alpha} t) \equiv \sum_{\alpha} \Delta_{k \alpha} \Theta_{\alpha},}\tag{23.9}\label{eq:23.9}\end{equation*}
 where
 \begin{equation*}\archiveformula{\Theta_{\alpha} = \mathrm{re} [ C_{\alpha} \exp (i \omega_{\alpha} t) ].}\tag{23.10}\label{eq:23.10}\end{equation*}
 
-Thus the time variation of each co-ordinate of the system is a superposition of s simple periodic oscillations \(\Theta_{1}, \Theta_{2}, \ldots, \Theta_{s}\) with arbitrary amplitudes and phases but definite frequencies.
-
-\archivenote{† The fact that a quadratic form with the coefficients \(k_{ik}\) is positive definite is seen from their definition \eqref{eq:23.2} for real values of the variables. If the complex quantities \(A_{k}\) are written explicitly as \(a_{k} + ib_{k}\), we have, again using the symmetry of \(k_{ik}\), \(\Sigma k_{ik}A_{i}*A_{k} = \Sigma k_{ik}(a_{i} - ib_{i})\times (a_{k} + ib_{k}) = \Sigma k_{ik}a_{ik} + \Sigma k_{ik}b_{ik}\), which is the sum of two positive definite forms.}
+Thus the time variation of each co-ordinate of the system is a superposition of \(s\) simple periodic oscillations \(\Theta_{1}, \Theta_{2}, \ldots, \Theta_{s}\) with arbitrary amplitudes and phases but definite frequencies.
+% The original footnote is attached to the positivity argument.
 
 % Source PDF p. 95
-The question naturally arises whether the generalised co-ordinates can be chosen in such a way that each of them executes only one simple oscillation. The form of the general integral \eqref{eq:23.9} points to the answer. For, regarding the \(s\) equations \eqref{eq:23.9} as a set of equations for \(s\) unknowns \(\Theta_{a}\), we can express \(\Theta_{1}, \Theta_{2},..., \Theta_{s}\) in terms of the co-ordinates \(x_{1}, x_{2},..., x_{s}\). The quantities \(\Theta_{a}\) may therefore be regarded as new generalised co-ordinates, called normal co-ordinates, and they execute simple periodic oscillations, called normal oscillations of the system.
+The question naturally arises whether the generalised co-ordinates can be chosen in such a way that each of them executes only one simple oscillation. The form of the general integral \eqref{eq:23.9} points to the answer. For, regarding the \(s\) equations \eqref{eq:23.9} as a set of equations for \(s\) unknowns \(\Theta_{\alpha}\), we can express \(\Theta_{1}, \Theta_{2},..., \Theta_{s}\) in terms of the co-ordinates \(x_{1}, x_{2},..., x_{s}\). The quantities \(\Theta_{\alpha}\) may therefore be regarded as new generalised co-ordinates, called \emph{normal co-ordinates}, and they execute simple periodic oscillations, called \emph{normal oscillations} of the system.
 
 The normal co-ordinates \(\Theta_{\alpha}\) are seen from their definition to satisfy the equations
-\begin{equation*}\archiveformula{\vec{\Theta}_{\alpha} + \omega_{\alpha}^{2} \Theta_{\alpha} = 0.}\tag{23.11}\label{eq:23.11}\end{equation*}
+\begin{equation*}\archiveformula{\ddot{\Theta}_{\alpha} + \omega_{\alpha}^{2} \Theta_{\alpha} = 0.}\tag{23.11}\label{eq:23.11}\end{equation*}
+This means that in normal co-ordinates the equations of motion become \(s\) independent equations. The acceleration in each normal co-ordinate depends only on the value of that co-ordinate, and its time dependence is entirely determined by the initial values of the co-ordinate and of the corresponding velocity. In other words, the normal oscillations of the system are completely independent.
 
-This means that in normal co-ordinates the equations of motion become s independent equations. The acceleration in each normal co-ordinate depends only on the value of that co-ordinate, and its time dependence is entirely determined by the initial values of the co-ordinate and of the corresponding velocity. In other words, the normal oscillations of the system are completely independent.
-
-It is evident that the Lagrangian expressed in terms of normal co-ordinates is a sum of expressions each of which corresponds to oscillation in one dimension with one of the frequencies \(\omega_{a}\), i.e. it is of the form
+It is evident that the Lagrangian expressed in terms of normal co-ordinates is a sum of expressions each of which corresponds to oscillation in one dimension with one of the frequencies \(\omega_{\alpha}\), i.e. it is of the form
 \begin{equation*}\archiveformula{{\cal L} = \sum_{\alpha} \tfrac12 m_{\alpha} (\dot{\Theta}_{\alpha}^{2} - \omega_{\alpha}^{2} \Theta_{\alpha}^{2}),}\tag{23.12}\label{eq:23.12}\end{equation*}
 where the \(m_{\alpha}\) are positive constants. Mathematically, this means that the transformation \eqref{eq:23.9} simultaneously puts both quadratic forms—the kinetic energy \eqref{eq:23.3} and the potential energy \eqref{eq:23.2}—in diagonal form.
 
-The normal co-ordinates are usually chosen so as to make the coefficients of the squared velocities in the Lagrangian equal to one-half. This can be achieved by simply defining new normal co-ordinates \(Q_{x}\) by
-\begin{equation*}\archiveformula{Q_{\alpha} = \sqrt{m_{\alpha}^{\prime}} \Theta_{\alpha}.}\tag{23.13}\label{eq:23.13}\end{equation*}
-
+The normal co-ordinates are usually chosen so as to make the coefficients of the squared velocities in the Lagrangian equal to one-half. This can be achieved by simply defining new normal co-ordinates \(Q_{\alpha}\) by
+\begin{equation*}\archiveformula{Q_{\alpha} = \sqrt{m_{\alpha}} \Theta_{\alpha}.}\tag{23.13}\label{eq:23.13}\end{equation*}
 Then
 \begin{equation*}\archiveformula{{\cal L} = \frac{1}{2} \sum_{\alpha} (\dot{Q}_{\alpha}^{2} - \omega_{\alpha}^{2} Q_{\alpha}^{2}).}\end{equation*}
 
-The above discussion needs little alteration when some roots of the characteristic equation coincide. The general form \eqref{eq:23.9}, \eqref{eq:23.10} of the integral of the equations of motion remains unchanged, with the same number s of terms, and the only difference is that the coefficients \(\Delta_{kx}\) corresponding to multiple roots are not the minors of the determinant, which in this case vanish.\footnote{The impossibility of terms in the general integral which contain powers of the time as well as the exponential factors is seen from the same argument as that which shows that the frequencies are real: such terms would violate the law of conservation of energy}
+The above discussion needs little alteration when some roots of the characteristic equation coincide. The general form \eqref{eq:23.9}, \eqref{eq:23.10} of the integral of the equations of motion remains unchanged, with the same number \(s\) of terms, and the only difference is that the coefficients \(\Delta_{k\alpha}\) corresponding to multiple roots are not the minors of the determinant, which in this case vanish.\footnote{The impossibility of terms in the general integral which contain powers of the time as well as the exponential factors is seen from the same argument as that which shows that the frequencies are real: such terms would violate the law of conservation of energy}
 
 % Source PDF p. 96
-Each multiple (or, as we say, degenerate) frequency corresponds to a number of normal co-ordinates equal to its multiplicity, but the choice of these coordinates is not unique. The normal co-ordinates with equal \(\omega_{\alpha}\) enter the kinetic and potential energies as sums \(\Sigma Q_{\alpha}^{2}\) and \(\Sigma Q_{\alpha}^{2}\) which are transformed in the same way, and they can be linearly transformed in any manner which does not alter these sums of squares.
+Each multiple (or, as we say, \emph{degenerate}) frequency corresponds to a number of normal co-ordinates equal to its multiplicity, but the choice of these co-ordinates is not unique. The normal co-ordinates with equal \(\omega_{\alpha}\) enter the kinetic and potential energies as sums \(\sum \dot{Q}_{\alpha}^{2}\) and \(\sum Q_{\alpha}^{2}\) which are transformed in the same way, and they can be linearly transformed in any manner which does not alter these sums of squares.
 
-The normal co-ordinates are very easily found for three-dimensional oscillations of a single particle in a constant external field. Taking the origin of Cartesian co-ordinates at the point where the potential energy \(U(x, y, z)\) is a minimum, we obtain this energy as a quadratic form in the variables \(x, y, z\), and the kinetic energy \(T = \frac{1}{2} m(x^2 + y^2 + z^2)\) (where \(m\) is the mass of the particle) does not depend on the orientation of the co-ordinate axes. We therefore have only to reduce the potential energy to diagonal form by an appropriate choice of axes. Then
+The normal co-ordinates are very easily found for three-dimensional oscillations of a single particle in a constant external field. Taking the origin of Cartesian co-ordinates at the point where the potential energy \(U(x, y, z)\) is a minimum, we obtain this energy as a quadratic form in the variables \(x, y, z\), and the kinetic energy \(T=\frac{1}{2}m(\dot{x}^2+\dot{y}^2+\dot{z}^2)\) (where \(m\) is the mass of the particle) does not depend on the orientation of the co-ordinate axes. We therefore have only to reduce the potential energy to diagonal form by an appropriate choice of axes. Then
 \begin{equation*}\archiveformula{{\cal L} = \frac{1}{2} m (\dot{x}^{2} + \dot{y}^{2} + \dot{z}^{2}) - \frac{1}{2} (k_{1} x^{2} + k_{2} y^{2} + k_{3} z^{2}),}\tag{23.14}\label{eq:23.14}\end{equation*}
 and the normal oscillations take place in the \(x, y\) and \(z\) directions with frequencies \(\omega_1 = \sqrt{(k_1/m)},\allowbreak \omega_2 = \sqrt{(k_2/m)},\allowbreak \omega_3 = \sqrt{(k_3/m)}\). In the particular case of a central field ( \(k_1 = k_2 = k_3 \equiv k,\allowbreak U = \frac{1}{2}kr^2\) ) the three frequencies are equal (see Problem 3).
 
@@ -89,7 +81,6 @@ where \(L_{0}\) is the Lagrangian for free oscillations. Replacing the co-ordina
 \begin{equation*}\archiveformula{{\cal L} = \frac{1}{2} \sum_{\alpha} (\dot{Q}_{\alpha}^{2} - \omega_{\alpha}^{2} Q_{\alpha}^{2}) + \sum_{\alpha} f_{\alpha} (t) Q_{\alpha},}\tag{23.16}\label{eq:23.16}\end{equation*}
 where we have put
 \begin{equation*}\archiveformula{f_{\alpha} (t) = \sum_{k} F_{k} (t) \Delta_{k \alpha} / \sqrt{m_{\alpha}}.}\end{equation*}
-
 The corresponding equations of motion
 \begin{equation*}\archiveformula{\ddot{Q}_{\alpha} + \omega_{\alpha}^{2} Q_{\alpha} = f_{\alpha} (t)}\tag{23.17}\label{eq:23.17}\end{equation*}
 each involve only one unknown function \(Q_{\alpha}(t)\).

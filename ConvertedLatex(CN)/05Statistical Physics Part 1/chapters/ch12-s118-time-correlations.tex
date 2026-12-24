@@ -6,16 +6,13 @@
 在不同时刻的 \(x(t)\) 值之间存在着某种关联；这意味着： \(x\) 在某一时刻 \(t\) 的值将影响它在另一时刻 \(t'\) 具有各值的概率。正像在前几节中讨论空间关联时一样，我们用乘积的平均值 \(\langle x(t)x(t')\rangle\) 来表征时间关联。在这里，仍旧像通常一样是在统计的意义上来理解求平均，即对于量 \(x\) 在时刻 \(t\) 和 \(t'\) 的一切可能取值的概率求平均. 在 \hyperref[sec:1]{\S~1} 中已经指出, 这样的统计平均等价于时间平均: 在这里, 在给定的差值 \(t' - t\) 下对时间 \(t\) 和 \(t'\) 之一求平均. 这种方式得到的量
 % Source PDF p. 333
 \begin{equation*}\archiveformula{\varphi (t^{\prime} - t) = \langle x (t) x (t^{\prime}) \rangle}\tag{118.1}\label{eq:118.1}\end{equation*}
-
 只依赖于差值 \(t' - t\) ；所以，该定义也可以写成形式
 \begin{equation*}\archiveformula{\varphi (t) = \langle x (0) x (t) \rangle .}\tag{118.2}\label{eq:118.2}\end{equation*}
-
 当时差无限增大时,关联显然消失,与此相应函数 \(\varphi(t)\) 趋于零. 我们还应该注意,由于定义\eqref{eq:118.1}对于 t 和 \(t'\) 的交换明显对称,函数 \(\varphi(t)\) 是偶的:
 \begin{equation*}\archiveformula{\varphi (t) = \varphi (- t).}\tag{118.3}\label{eq:118.3}\end{equation*}
 
 我们把 \(x(t)\) 当成时间的函数，同时也就暗指它自身按经典方式行事。然而，所述的定义也可以表达成适用于量子力学量的形式。为此， \(x\) 这个量必须代之以量子力学的含时(海森伯)算符 \(\hat{x}(t)\) 。属于不同时刻的算符 \(\hat{x}(t)\) 和 \(\hat{x}(t')\) 通常不可对易，因此现在关联函数必须定义为
 \begin{equation*}\archiveformula{\varphi (t^{\prime} - t) = \frac{1}{2} \left\langle \hat{x} (t) \hat{x} (t^{\prime}) + \hat{x} (t^{\prime}) \hat{x} (t) \right\rangle ,}\tag{118.4}\label{eq:118.4}\end{equation*}
-
 此处的平均对精确的量子力学状态求\footnote{这里必须再提醒一下:根据统计物理基本原理,无论是用系统定态精确波函数以力学的方式,还是用吉布斯分布以统计的方式,求平均所得的结果不受影响.不同之处只在于:在前一种情形下结果用物体的能量表示,而在后一种情形下表示成温度的函数.}.
 
 假设 \(x\) 是这样一个量, 对它指定一个确定值 (比它的平均涨落 \(\langle x^2 \rangle^{1/2}\) 大得多), 我们就能描述一个不完全平衡的确定状态. 换句话说, 在给定 \(x\) 值下建立不完全平衡所需的弛豫时间, 假设比 \(x\) 本身达到平衡值所需的时间小许多. 这个条件对于很宽的一类有物理意义的量都满足. 这类量的涨落称为是准定态的\footnote{也称为热力学的.}. 本节下面将考虑这种类型的涨落, 另外还假设 \(x\) 是经典量\footnote{量子力学量准定态涨落的公式,最后可通过 \hyperref[sec:124]{\S~124} 中所述的简单修正(参看\eqref{eq:124.19})从经典量的公式得到.}.
@@ -24,7 +21,6 @@
 
 设 \(x\) 这个量在某个时刻 \(t\) 具有比平均涨落大得多的值，即系统远离平衡。那么可以断言：在以后的时刻，系统将力图趋于平衡状态，与此相应 \(x\) 将减小。同时，由于所作的假设， \(x\) 的变化率在每个时刻完全取决于 \(x\) 本身在该时刻的值：
 \begin{equation*}\archiveformula{\dot{x} = \dot{x} (x).}\end{equation*}
-
 如果 \(x\) 还是相当小, 则可以把 \(\dot{x}(x)\) 按 \(x\) 的幂次展开, 并只保留线性项:
 \begin{equation*}\archiveformula{\frac{\mathrm{d} x}{\mathrm{d} t} = - \lambda x,}\tag{118.5}\label{eq:118.5}\end{equation*}
 % Source PDF p. 334
@@ -36,30 +32,24 @@
 
 对于 \(\xi_{x}\) 比平均涨落大得多的值,从方程\eqref{eq:118.5}另外有
 \begin{equation*}\archiveformula{\frac{\mathrm{d} \xi_{x} (t)}{\mathrm{d} t} = - \lambda \xi_{x} (t), \quad t > 0.}\tag{118.7}\label{eq:118.7}\end{equation*}
-
 考虑到 \(\xi_{x}(t)\) 这个量为平均值，应该认为这个方程对于任意小的 \(\xi_{x}(t)\) 也同样成立. 把方程积分并记住根据定义有 \(\xi_{x}(0) = x\) ，我们求得
 \begin{equation*}\archiveformula{\xi_{x} (t) = x \mathrm{e}^{- \lambda t},}\end{equation*}
-
 最后,把它代入\eqref{eq:118.6},我们就得到确定时间关联函数的公式
 \begin{equation*}\archiveformula{\varphi (t) = \langle x^{2} \rangle e^{- \lambda t}.}\end{equation*}
 
 然而,该公式当前的形式仅适用于 t > 0,因为在推导中(方程\eqref{eq:118.7})实质上假设了时刻 t 在 t = 0 之后.另一方面,考虑到函数 \(\varphi(t)\) 是偶函数,可以写出最后的公式:
 \begin{equation*}\archiveformula{\varphi (t) = \left\langle x^{2} \right\rangle \mathrm{e}^{- \lambda | t |} = \frac{1}{\beta} \mathrm{e}^{- \lambda | t |}}\tag{118.8}\label{eq:118.8}\end{equation*}
-
 \((\langle x^2\rangle\) 由\eqref{eq:110.5}给出), 它适用于无论正负的所有 \(t\) 值. 这个函数在 \(t = 0\) 时具有两个不同的导数. 这种情况起因于我们考虑的时间间隔比建立非完全平衡 (在给定 \(x\) 值下的平衡) 的所需时间大得多. 考虑不在“准定态”理论可能范围内的较短时间间隔, 当然在 \(t = 0\) 时会有等式 \(\frac{\mathrm{d}\varphi}{\mathrm{d}t} = 0\), 正如 \(t\) 的导数连续的任何偶函数所应该的那样.
 
 上述理论还可以表述成另一形式,它可能更有利.
 
 如前所述, 量 \(x\) (而非其平均值 \(\xi_x\) ) 的方程式 \(\dot{x} = -\lambda x\), 只是在 \(x\) 的值比平均涨落大得多的情况下成立. 在任意的 \(x\) 值下, 我们写
 \begin{equation*}\archiveformula{\dot{x} = - \lambda x + y,}\tag{118.9}\label{eq:118.9}\end{equation*}
-
 这定义了新量 \(y\). 虽然 \(y\) 这个量的振幅绝对值绝不随时间改变, 但是如果 \(x\) 足够大 (在上述的意义下), 则 \(y\) 相对较小, 在方程 \eqref{eq:118.9} 中可略. 用这种方式引入方程\eqref{eq:118.9}中的量 \(y\) (通常称为“随机力”), 应该看成是 \(x\) 这个量涨落的起源. 这里的随机力关联函数 \(\langle y(0)y(t)\rangle\) 应当适当限定, 以使得可导出 \(\langle x(0)x(t)\rangle\) 的正确结果\eqref{eq:118.8}. 为此必须设定
 % Source PDF p. 335
 \begin{equation*}\archiveformula{\langle y (0) y (t) \rangle = 2 \lambda \left\langle x^{2} \right\rangle \delta(t) = \frac{2 \lambda}{\beta} \delta(t).}\tag{118.10}\label{eq:118.10}\end{equation*}
-
 很容易证实这一点,只要把方程\eqref{eq:118.9}的解写成
 \begin{equation*}\archiveformula{x (t) = \mathrm{e}^{- \lambda t} \int_{- \infty}^{t} y (\tau) \mathrm{e}^{\lambda \tau} \mathrm{d} \tau ,}\end{equation*}
-
 并对乘积 \(x(0)x(t)\) 写下二重积分然后求平均.
 
 表达式\eqref{eq:118.10}在 \(t\neq0\) 时变为零,这一事实意味着: \(y(t)\) 在不同的时刻的值不相关.实际上,这个说法自然是近似的,并且只是表明: \(y(t)\) 的值只在与建立非完全平衡(在给定的x下的平衡)所需时间同数量级的时间间隔内才是相关的,正如已经指出的,在上述理论中它是可略小量.

@@ -5,21 +5,16 @@
 
 一维系统的拉格朗日函数\eqref{eq:21.3}中的参数是 m 和 k，如果它们依赖于时间，则运动方程为
 \begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} (m \dot{x}) + k x = 0.}\tag{27.1}\label{eq:27.1}\end{equation*}
-
 用新的独立变量 \(\tau\) 代替 \(t\) ，使得 \(\mathrm{d}\tau = \mathrm{d}t / m(t)\) ，则方程变为
 \begin{equation*}\archiveformula{\frac{\mathrm{d}^{2} x}{\mathrm{d} \tau^{2}} + m k x = 0.}\end{equation*}
-
 因此,不失一般性,研究下面形式的方程就足够了
 \begin{equation*}\archiveformula{\frac{\mathrm{d}^{2} x}{\mathrm{d} t^{2}} + \omega^{2} (t) x = 0.}\tag{27.2}\label{eq:27.2}\end{equation*}
-
 这个方程可以由\eqref{eq:27.1}中令 \(m = \mathrm{const}\) 得到.
 
 函数 \(\omega(t)\) 的形式由问题的条件决定. 假设这个函数是频率为 \(\gamma\), 周期为 \(T = 2\pi/\gamma\) 的周期函数, 这就是说,
 \begin{equation*}\archiveformula{\omega (t + T) = \omega (t),}\end{equation*}
-
 因而方程\eqref{eq:27.2}在变换 \(t \to t + T\) 下保持不变. 由此可知, 如果 \(x(t)\) 是方程的解, 则函数 \(x(t + T)\) 也是解. 换句话说, 如果 \(x_1(t)\) 和 \(x_2(t)\) 是方程\eqref{eq:27.2}的两个独立的解, 则变量替换 \(t \to t + T\) 后这两个函数必定变换为它们自身的线性叠加. 这种情况下可以选择 \(x_1\) 和 \(x_2\) 使得变量替换 \(t \to t + T\) 的结果仅是原函数乘以常数\footnote{这种选择等价于将 \(x_{1}(t)\) 和 \(x_{2}(t)\) 的线性变换矩阵化为对角化的形式，这需要求解相应的二次特征方程.我们假设这个方程没有重根.}
 \begin{equation*}\archiveformula{x_{1} (t + T) = \mu_{1} x_{1} (t), \quad x_{2} (t + T) = \mu_{2} x_{2} (t).}\end{equation*}
-
 具有这种性质的函数的一般形式为
 \begin{equation*}\archiveformula{x_{1} (t) = \mu_{1}^{t / T} \Pi_{1} (t), x_{2} (t) = \mu_{2}^{t / T} \Pi_{2} (t).}\tag{27.3}\label{eq:27.3}\end{equation*}
 % Source PDF p. 97
@@ -27,21 +22,18 @@
 
 这些函数中的常数 \(\mu_{1}\) 和 \(\mu_{2}\) 应该满足确定的关系. 事实上, 将方程
 \begin{equation*}\archiveformula{\ddot{x}_{1} + \omega^{2} (t) x_{1} = 0, \quad \ddot{x}_{2} + \omega^{2} (t) x_{2} = 0}\end{equation*}
-
 分别乘以 \(x_{2}\) 和 \(x_{1}\) ，相减后可得
 \begin{equation*}\archiveformula{\ddot{x}_{1} x_{2} - \ddot{x}_{2} x_{1} = \frac{\mathrm{d}}{\mathrm{d} t} (\dot{x}_{1} x_{2} - \dot{x}_{2} x_{1}) = 0}\end{equation*}
 或者
 \begin{equation*}\archiveformula{\dot{x}_{1} x_{2} - \dot{x}_{2} x_{1} = \text{ const }.}\tag{27.4}\label{eq:27.4}\end{equation*}
-
 然而，对任何形如\eqref{eq:27.3}的函数 \(x_{1}(t)\) 和 \(x_{2}(t)\) ，在 \(t\) 变为 \(t + T\) 时，\eqref{eq:27.4}左边的表达式乘以 \(\mu_{1}\mu_{2}\). 所以很清楚，为了使等式\eqref{eq:27.4}在任何条件下成立，必须有
 \begin{equation*}\archiveformula{\mu_{1} \mu_{2} = 1.}\tag{27.5}\label{eq:27.5}\end{equation*}
 
-从方程\eqref{eq:27.2}的系数为实数的事实出发,可以得到关于常数 \(\mu_{1}, \mu_{2}\) 的其它结论.如果 \(x(t)\) 是方程\eqref{eq:27.2}的某个解,则其复共轭函数 \(x^{*}(t)\) 也满足该方程.由此可知,常数 \(\mu_{1}, \mu_{2}\) 应该与另一对常数 \(\mu_{1}^{*}, \mu_{2}^{*}\) 相同,即 \(\mu_{1} = \mu_{2}^{*}\) 或者 \(\mu_{1}, \mu_{2}\) 都是实数.在第一种情况下,考虑到\eqref{eq:27.5},有 \(\mu_{1} = 1 / \mu_{1}^{*}\),即 \(|\mu_{1}|^{2} = |\mu_{2}|^{2} = 1\).常数 \(\mu_{1}\) 和 \(\mu_{2}\) 的模都等于1.
+从方程\eqref{eq:27.2}的系数为实数的事实出发,可以得到关于常数 \(\mu_{1}, \mu_{2}\) 的其它结论.如果 \(x(t)\) 是方程\eqref{eq:27.2}的某个解,则其复共轭函数\termEN{complex conjugate function} \(x^{*}(t)\) 也满足该方程.由此可知,常数 \(\mu_{1}, \mu_{2}\) 应该与另一对常数 \(\mu_{1}^{*}, \mu_{2}^{*}\) 相同,即 \(\mu_{1} = \mu_{2}^{*}\) 或者 \(\mu_{1}, \mu_{2}\) 都是实数.在第一种情况下,考虑到\eqref{eq:27.5},有 \(\mu_{1} = 1 / \mu_{1}^{*}\),即 \(|\mu_{1}|^{2} = |\mu_{2}|^{2} = 1\).常数 \(\mu_{1}\) 和 \(\mu_{2}\) 的模都等于1.
 
 在第二种情况下,方程\eqref{eq:27.2}的两个独立解的形式为
 \begin{equation*}\archiveformula{x_{1} (t) = \mu^{t / T} \Pi_{1} (t), \quad x_{2} (t) = \mu^{- t / T} \Pi_{2} (t),}\tag{27.6}\label{eq:27.6}\end{equation*}
-
-并且 \(\mu\) 是模 \(|\mu|\) 不为1的正实数或者负实数. 这些函数之一(视 \(|\mu| > 1\) 或 \(|\mu| < 1\) 而为函数 \(x_{1}(t)\) 或 \(x_{2}(t)\) ) 随时间指数增长. 这就是说, 系统在平衡位置 \(x = 0\) 的静止状态不稳定: 偏离这个状态任意小量, 都会使出现的位移 \(x\) 随时间快速增长. 这种现象称为参变共振.
+并且 \(\mu\) 是模 \(|\mu|\) 不为1的正实数或者负实数. 这些函数之一(视 \(|\mu| > 1\) 或 \(|\mu| < 1\) 而为函数 \(x_{1}(t)\) 或 \(x_{2}(t)\) ) 随时间指数增长. 这就是说, 系统在平衡位置 \(x = 0\) 的静止状态不稳定: 偏离这个状态任意小量, 都会使出现的位移 \(x\) 随时间快速增长. 这种现象称为参变共振\termEN{parametric resonance}.
 
 应该注意的是, 当 \(x\) 和 \(\dot{x}\) 的初值严格等于零时, 它们以后也等于零, 这不同于通常的共振 (\hyperref[sec:22]{\S~22}). 在通常共振情况下, 即使从零初始值出发位移也会随时间增长 (正比于 \(t\) ).
 
@@ -54,38 +46,31 @@
 % Source PDF p. 98
 求解运动方程\footnote{这种形式的方程( \(\gamma\) 和 h 是任意的)在数学物理中称为马蒂厄(Mathieu)方程.}
 \begin{equation*}\archiveformula{\ddot{x} + \omega_{0}^{2} [ 1 + h \cos (2 \omega_{0} + \varepsilon) t ] x = 0}\tag{27.8}\label{eq:27.8}\end{equation*}
-
 时,我们假设解的形式为
 \begin{equation*}\archiveformula{x = a (t) \cos \left(\omega_{0} + \frac{\varepsilon}{2}\right) t + b (t) \sin \left(\omega_{0} + \frac{\varepsilon}{2}\right) t,}\tag{27.9}\label{eq:27.9}\end{equation*}
-其中 \(a(t)\) 和 \(b(t)\) 是随时间变化很慢（与 \(\cos\) 和 \(\sin\) 相比）的函数. 解的这个形式自然不是精确的. 事实上, 函数 \(x(t)\) 也包括与 \(\omega_0 + \varepsilon / 2\) 相差为 \(2\omega_0 + \varepsilon\) 的整数倍这样的频率项. 然而, 这些项是 \(h\) 的高阶小量, 在一阶近似中可以忽略(参见习题1).
+其中 \(a(t)\) 和 \(b(t)\) 是随时间变化很慢（与 \(\cos\) 和 \(\sin\) 相比）的函数. 解的这个形式自然不是精确的. 事实上, 函数 \(x(t)\) 也包括与 \(\omega_0 + \varepsilon / 2\) 相差为 \(2\omega_0 + \varepsilon\) 的整数倍这样的频率项. 然而, 这些项是 \(h\) 的高阶小量, 在一阶近似\termEN{first approximation}中可以忽略(参见习题1).
 
 将\eqref{eq:27.9}代入\eqref{eq:27.8}，仅保留 \(\varepsilon\) 的一阶项，这时假设 \(\dot{a} \sim \varepsilon a\) ， \(\dot{b} \sim \varepsilon b\) ，这个假设在共振条件下的正确性由结果得到确证。将三角函数的乘积展开为三角函数之和，如
 \begin{equation*}\archiveformula{\cos \left(\omega_{0} + \frac{\varepsilon}{2}\right) t \cdot \cos (2 \omega_{0} + \varepsilon) t = \frac{1}{2} \cos \left(3 \omega_{0} + \frac{3 \varepsilon}{2}\right) t + \frac{1}{2} \cos \left(\omega_{0} + \frac{\varepsilon}{2}\right) t}\end{equation*}
-
 等等,按照上面所述,我们略去频率为 \(3\left(\omega_{0}+\frac{\varepsilon}{2}\right)\) 的项,结果可得
 \begin{equation*}\archiveformula{- \left(2 \dot{a} + b \varepsilon + \frac{h \omega_{0}}{2} b\right) \omega_{0} \sin \left(\omega_{0} + \frac{\varepsilon}{2}\right) t + \left(2 \dot{b} - a \varepsilon + \frac{h \omega_{0}}{2} a\right) \omega_{0} \cos \left(\omega_{0} + \frac{\varepsilon}{2}\right) t = 0.}\end{equation*}
-
 这个等式成立要求 \(\sin\) 和 \(\cos\) 的系数都等于零. 由此可得函数 \(a(t)\) 和 \(b(t)\) 的两个线性微分方程. 通常, 我们来求这两个方程的正比于 \(\mathrm{e}^{st}\) 的解. 于是有
 \begin{equation*}\archiveformula{s a + \frac{1}{2} \left(\varepsilon + \frac{h \omega_{0}}{2}\right) b = 0,}\end{equation*}
 \begin{equation*}\archiveformula{\frac{1}{2} \left(\varepsilon - \frac{h \omega_{0}}{2}\right) a - s b = 0,}\end{equation*}
-
 这两个代数方程的相容条件给出
 \begin{equation*}\archiveformula{s^{2} = \frac{1}{4} \left[ \left(\frac{h \omega_{0}}{2}\right)^{2} - \varepsilon^{2} \right].}\tag{27.10}\label{eq:27.10}\end{equation*}
 
-发生参变共振的条件是 s 为实数, 即 \(s^{2} > 0^{②}\). 可见, 参变共振发生在频率 \(2\omega_{0}\) 两侧的区间\footnote{如果只对共振的区间感兴趣,而对区间内 s 的值不感兴趣,则计算可以简化,只要注意到在区间的边界上 s=0,即\eqref{eq:27.9}中系数 a 和 b 为常数,这立即给出\eqref{eq:27.11}中的边界 \(\varepsilon=\pm h\omega_{0}/2\).}
+发生参变共振的条件是 s 为实数, 即 \(s^{2} > 0\)\footnote{在\eqref{eq:27.6}中的常数 \(\mu\) 与 \(s\) 的关系是 \(\mu = -\mathrm{e}^{s\pi / \omega_0}\) （当 \(t\) 替换为 \(t + 2\pi / 2\omega_0\) 时，在\eqref{eq:27.9}中的sin和cos改变符号）.}. 可见, 参变共振发生在频率 \(2\omega_{0}\) 两侧的区间\footnote{如果只对共振的区间感兴趣,而对区间内 s 的值不感兴趣,则计算可以简化,只要注意到在区间的边界上 s=0,即\eqref{eq:27.9}中系数 a 和 b 为常数,这立即给出\eqref{eq:27.11}中的边界 \(\varepsilon=\pm h\omega_{0}/2\).}
 \begin{equation*}\archiveformula{- \frac{h \omega_{0}}{2} <   \varepsilon <   \frac{h \omega_{0}}{2}.}\tag{27.11}\label{eq:27.11}\end{equation*}
-
-这个区间的宽度与 h 成正比, 振动放大系数 s 在该区间的值也是 h 量级的.
-
-\archivenote{② 在\eqref{eq:27.6}中的常数 \(\mu\) 与 \(s\) 的关系是 \(\mu = -\mathrm{e}^{5\pi / \omega_0}\) （当 \(t\) 替换为 \(t + 2\pi / 2\omega_0\) 时，在\eqref{eq:27.9}中的sin和cos改变符号）.}
+这个区间的宽度与 h 成正比, 振动放大系数\termEN{amplification coefficient} s 在该区间的值也是 h 量级的.
+% 原注已归入引用处。
 
 % Source PDF p. 99
-在系统参量变化,频率 \(\gamma\) 接近 \(2\omega_{0}/n\) (n 为任意整数)情况下,也会发生参变共振.但共振区间(不稳定区间)的宽度随 n 的增加像 \(h^{n}\) 那样迅速减小(见习题 2 的脚注).振动的放大系数也同样减小.
+在系统参量变化,频率 \(\gamma\) 接近 \(2\omega_{0}/n\) (n 为任意整数)情况下,也会发生参变共振.但共振区间(不稳定区间\termEN{region of instability})的宽度随 n 的增加像 \(h^{n}\) 那样迅速减小(见习题 2 的脚注).振动的放大系数也同样减小.
 
 在系统存在微弱摩擦时，也存在参变共振现象，但不稳定区间变得有点更窄。在 \hyperref[sec:25]{\S~25} 中我们已经看到，摩擦使振幅按 \(e^{-\lambda t}\) 的规律减小。所以参变共振时振动像 \(\mathrm{e}^{(s-\lambda)t}\) 一样放大（正数 s 由无摩擦情况的解给定），不稳定区间的边界由等式 \(s-\lambda=0\) 确定。于是，利用 \eqref{eq:27.10} 中的 s，代替 \eqref{eq:27.11} 我们可得共振区间
 \begin{equation*}\archiveformula{- \sqrt{(h \omega_{0} / 2)^{2} - 4 \lambda^{2}} <   \varepsilon <   \sqrt{(h \omega_{0} / 2)^{2} - 4 \lambda^{2}}.}\tag{27.12}\label{eq:27.12}\end{equation*}
 
 注意到,这时不是对于任意小的振幅 h 都能发生共振,而是必须大于一个确定的“阈值” \(h_{k}\),当\eqref{eq:27.12}成立时,
 \begin{equation*}\archiveformula{h_{k} = \frac{4 \lambda}{\omega_{0}}.}\end{equation*}
-
 可以证明,对于接近频率 \(2\omega_{0}/n\) 的共振,阈值 \(h_{k}\) 正比于 \(\lambda^{1/n}\), 即随着 n 增加.

@@ -5,16 +5,13 @@
 
 扩散方程具有对于电子(e)和离子(i)的连续性方程的形式：
 \begin{equation*}\archiveformula{\frac{\partial N_{e}}{\partial t} + \nabla \cdot \boldsymbol{i}_{e} = 0, \quad \frac{\partial N_{i}}{\partial t} + \nabla \cdot \boldsymbol{i}_{i} = 0,}\tag{25.1}\label{eq:25.1}\end{equation*}
-
 粒子流密度利用粒子数密度及其梯度表达为
 \begin{equation*}\archiveformula{\begin{array}{l} \boldsymbol{i}_{\mathrm{e}} = - N_{\mathrm{e}} b_{\mathrm{e}} e \boldsymbol{E} - D_{\mathrm{e}} \nabla N_{\mathrm{e}}, \\ \boldsymbol{i}_{\mathrm{i}} = N_{\mathrm{i}} b_{\mathrm{i}} e \boldsymbol{E} - D_{\mathrm{i}} \nabla N_{\mathrm{i}}, \end{array}}\tag{25.2}\label{eq:25.2}\end{equation*}
 其中 \(D_{\mathrm{e}}\) 和 \(D_{\mathrm{i}}\) 是电子和离子的扩散系数，而 \(b_{\mathrm{e}}\) 和 \(b_{\mathrm{i}}\) 是相应的迁移率\footnote{离子电荷取为 \(z_{i} = 1\) ，当气体的电离度很小时，这通常是正确的.}.这些量由爱因斯坦公式相联系：
 \begin{equation*}\archiveformula{D_{\mathrm{e}} = T b_{\mathrm{e}}, \quad D_{\mathrm{i}} = T b_{\mathrm{i}},}\tag{25.3}\label{eq:25.3}\end{equation*}
-
 它们表达平衡时流\eqref{eq:25.2}为零的条件. 利用这些关系式并通过电势来表达电场 \(E = -\nabla \varphi\) ，我们可将方程\eqref{eq:25.1}重写成
 \begin{equation*}\archiveformula{\frac{\partial N_{e}}{\partial t} = D_{e} \nabla \cdot \left[ \nabla N_{e} - \frac{e N_{e}}{T} \nabla \varphi \right],}\tag{25.4}\label{eq:25.4}\end{equation*}
 \begin{equation*}\archiveformula{\frac{\partial N_{i}}{\partial t} = D_{i} \nabla \cdot \left[ \nabla N_{i} + \frac{e N_{i}}{T} \nabla \varphi \right].}\tag{25.5}\label{eq:25.5}\end{equation*}
-
 此外,我们必须增加对于电势的泊松方程:
 \begin{equation*}\archiveformula{\Delta \varphi = - 4 \pi e \left(N_{\mathrm{i}} - N_{\mathrm{e}}\right).}\tag{25.6}\label{eq:25.6}\end{equation*}
 
@@ -26,37 +23,28 @@
 虽然电子和离子散射截面一般是相同数量级,由于它们的平均热运动速率 \((v_{T})\) 的差异,它们的扩散系数有很大差别
 % Source PDF p. 112
 \begin{equation*}\archiveformula{\frac{D_{\mathrm{e}}}{D_{\mathrm{i}}} \sim \frac{v_{T \mathrm{e}}}{v_{T \mathrm{i}}} \sim \sqrt{\frac{M}{m}},}\tag{25.9}\label{eq:25.9}\end{equation*}
-
 因此 \(D_{\mathrm{e}} >> D_{\mathrm{i}}\) 。这种状况导致扩散过程的某些异常特点。
 
 让我们考虑电子和离子密度的微扰随时间的变化,微扰的特征尺度 \(L \gg a^{①}\). 在过程的初始阶段,直至密度的变化部分
 \begin{equation*}\archiveformula{\left| \delta N_{\mathrm{e}} \right| \sim \left| \delta N_{\mathrm{i}} \right| \sim \left| \delta N_{\mathrm{e}} - \delta N_{\mathrm{i}} \right|,}\end{equation*}
-
 方程\eqref{eq:25.7}和\eqref{eq:25.8}右边第一项远小于第二项：
 \begin{equation*}\archiveformula{\Delta N_{e} \sim \delta N_{e} / L^{2} <   <   (\delta N_{e} - \delta N_{i}) / a^{2}.}\tag{25.10}\label{eq:25.10}\end{equation*}
-
 还注意到由于\eqref{eq:25.9}得 \(\left|\partial N_{i}/\partial t\right|<<\left|\partial N_{e}/\partial t\right|\) ，我们有
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} \left(\delta N_{\mathrm{e}} - \delta N_{\mathrm{i}}\right) = - \frac{D_{\mathrm{e}}}{a^{2}} \left(\delta N_{\mathrm{e}} - \delta N_{\mathrm{i}}\right),}\end{equation*}
-
 因而
 \begin{equation*}\archiveformula{\delta N_{\mathrm{e}} - \delta N_{\mathrm{i}} = (\delta N_{\mathrm{e}} - \delta N_{\mathrm{i}})_{0} \exp \left(- \frac{D_{\mathrm{e}}}{a^{2}} t\right).}\tag{25.11}\label{eq:25.11}\end{equation*}
 由此我们看到，在时间 \(\tau_{\mathrm{e1}} \sim a^2 / D_{\mathrm{e}}\) 后，差值 \(|\delta N_{\mathrm{e}} - \delta N_{\mathrm{i}}|\) 变成远小于 \(\delta N_{\mathrm{e}}\) 和 \(\delta N_{\mathrm{i}}\) 本身，即，气体变成准中性的.
 
 过程的下一阶段是(对于给定离子分布下)电子分布的发展达到平衡形式，由\eqref{eq:25.7}右边变为零的条件确定：
 \begin{equation*}\archiveformula{\delta N_{\mathrm{e}} - \delta N_{\mathrm{i}} = a^{2} \Delta N_{\mathrm{e}} \approx a^{2} \Delta N_{\mathrm{i}} \sim \frac{a^{2}}{L^{2}} \delta N_{\mathrm{i}}.}\tag{25.12}\label{eq:25.12}\end{equation*}
-
 这个阶段遵循扩散方程\eqref{eq:25.7}，具有特征时间 \(\tau_{e2} \sim L^{2}/D_{e}\). 此时间远小于离子扩散特征时间 \(\tau_{i} \sim L^{2}/D_{i}\); 因此离子分布仍可认为未改变.
 
 电子和离子密度微扰的最后弛豫按照方程\eqref{eq:25.8}发生,在以\eqref{eq:25.12}代入后它变成
 \begin{equation*}\archiveformula{\frac{\partial N_{i}}{\partial t} = 2 D_{i} \Delta N_{i}.}\tag{25.13}\label{eq:25.13}\end{equation*}
-
 因此，在时间 \(\sim \tau_{\mathrm{i}}\) 期间，电子和离子 \((\delta N_{\mathrm{e}} \approx \delta N_{\mathrm{i}})\) 以二倍于离子的扩散系数一起扩散；这个过程称为双极扩散。扩散系数的一半归因于离子的内禀扩散，而另一半起因于加速电子引起的电场。
 
 最后,让我们注意到方程\eqref{eq:25.13}具有比所引推导过程得出的要更为广泛的适用性.即使扰动不是微弱的,电子的运动迅速导致建立起它们在场中的玻尔兹曼分布,并使电子和离子密度相等,即导致准中性.于是
-
 \archivenote{① 为了扩散方程本身的适用性. 在所有情况下 \(L\) 必须远大于离子和电子的自由程 \(l\). 因此仅当 \(a > l\) 时, 条件 \(L >> a\) 是附加限制.}
-
 % Source PDF p. 113
 \begin{equation*}\archiveformula{N_{\mathrm{e}} = N_{\mathrm{i}} = N_{0} \mathrm{e}^{e \varphi / T}, \quad e \varphi = T \ln \frac{N_{\mathrm{i}}}{N_{0}}.}\tag{25.14}\label{eq:25.14}\end{equation*}
-
 将\eqref{eq:25.14}代入\eqref{eq:25.5}再次得出方程\eqref{eq:25.13}，但是已经不用扰动很小的假设.

@@ -2,74 +2,63 @@
 
 % Source PDF p. 479
 In order to examine further the analytical properties of the photon propagator, it is useful to define, as well as the polarization operator, another auxiliary function \(\Pi_{\mu\nu}(k)\), called the self-energy function of the photon: \(i\Pi_{\mu\nu}/4\pi\) is defined as the sum of all self-energy photon parts (not only the compact ones). If this sum is represented in the diagram by a square, we can write the exact propagator as the sum
-\begin{equation*}\archiveformula{- \overline{{k}} - = - \overline{{k}} - + - \overline{{k}} - \boxed {} - \overline{{k}} -}\end{equation*}
+\archiveimage{0.65}{p0479-s104-self-energy.png}
 i.e.
 
 \begin{equation*}\archiveformula{\mathcal{D}_{\mu \nu} = D_{\mu \nu} + D_{\mu \lambda} \frac{\Pi^{\lambda \rho}}{4 \pi} D_{\rho \nu}.}\tag{104.1}\label{eq:104.1}\end{equation*}
-
 Hence, expressing \(\Pi_{\mu \nu}\) as
 \begin{equation*}\archiveformula{\frac{1}{4 \pi} \Pi_{\mu \nu} = D_{\mu \lambda}^{- 1} \mathcal{D}^{\lambda \rho} D_{\rho \nu}^{- 1} - D_{\mu \nu}^{- 1}}\end{equation*}
 and substituting \eqref{eq:103.16} and \eqref{eq:103.19} followed by \eqref{eq:103.21}, we get
 \begin{equation*}\archiveformula{\Pi_{\mu \nu} = \Pi (k^{2}) \left(g_{\mu \nu} - \frac{k_{\mu} k_{\nu}}{k^{2}}\right), \quad \Pi = \frac{\mathcal{P}}{1 - \mathcal{P} / k^{2}}.}\tag{104.2}\label{eq:104.2}\end{equation*}
-
 Thus \(\Pi_{\mu\nu}\), like \(\mathcal{P}_{\mu\nu}\), is a gauge-invariant tensor.
 
 The usefulness of \(\Pi_{\mu \nu}\) arises from the expression for it in the coordinate representation. This is easily found by noting that the equation
-\begin{equation*}\archiveformula{\frac{1}{4 \pi} \Pi_{\mu \nu} (k) = D_{\quad \mu \lambda}^{- 1} D_{\quad \rho \nu}^{- 1} \{\mathscr{D}^{\lambda \rho} (k) - D^{\lambda \rho} (k) \},}\end{equation*}
+\begin{equation*}\archiveformula{\frac{1}{4 \pi} \Pi_{\mu \nu} (k) = D_{\quad \mu \lambda}^{- 1} D_{\quad \rho \nu}^{- 1} \{\mathcal D^{\lambda\rho} (k) - D^{\lambda \rho} (k) \},}\end{equation*}
 % Source PDF p. 480
 in which the tensor \(\mathcal{D}^{\lambda \rho} - D^{\lambda \rho}\) is transverse by \eqref{eq:103.18}, can be written in the coordinate representation
 \begin{equation*}\archiveformula{\Pi_{\mu \nu} (x - x^{\prime}) = \frac{1}{4 \pi} (\partial_{\mu} \partial_{\lambda} - g_{\mu \lambda} \partial_{\sigma} \partial^{\sigma}) (\partial_{\nu}^{\prime} \partial_{\rho}^{\prime} - g_{\nu \rho} \partial_{\sigma}^{\prime} \partial^{\prime \sigma}) \{\mathcal{D}^{\lambda \rho} (x - x^{\prime}) - D^{\lambda \rho} (x - x^{\prime}) \}.}\end{equation*}
-
-In order to carry out the differentiation, we must substitute
-\begin{equation*}\archiveformula{\mathscr{D}^{\lambda \rho} (x - x^{\prime}) - D^{\lambda \rho} (x - x^{\prime}) = i \langle 0 | \mathrm{TA}^{\lambda} (x) A^{\rho} (x^{\prime}) - \mathrm{TA}_{\text{ int }}^{\lambda} (x) A_{\text{ int }}^{\rho} (x^{\prime}) | 0 \rangle .}\tag{104.3}\label{eq:104.3}\end{equation*}
-
-In \hyperref[sec:75]{\S~75} we have seen that the differentiation of a \(T\) product generally demands caution, because the product has discontinuities. But the difference that is to be averaged in \eqref{eq:104.3} is continuous, and so are its first derivatives, since the commutation rules are the same for the components of the operators \(\hat{A}^{\lambda}(x)\) and \(\hat{A}_{\mathrm{int}}^{\lambda}(x)\) for a given time, and the corresponding discontinuities cancel out (cf. \hyperref[sec:75]{\S~75}). The difference in \eqref{eq:104.3} may therefore be differentiated under the symbol T. According to \eqref{eq:102.6} and the corresponding equation with zero on the right for the free electromagnetic field operators \(\hat{A}_{\mathrm{int}}^{\mu}(x)\), the result is
-\begin{equation*}\archiveformula{\Pi_{\mu \nu} (x - x^{\prime}) = 4 \pi i e^{2} \langle 0 | \mathrm{Tj}_{\mu} (x) j_{\nu} (x^{\prime}) | 0 \rangle .}\tag{104.4}\label{eq:104.4}\end{equation*}
-
-This shows explicitly the gauge-invariance of \(\Pi_{\mu\nu}\), since the current operators are gauge-invariant.
+The propagator difference to be differentiated is
+\begin{equation*}\archiveformula{\begin{aligned}\mathcal D^{\lambda\rho}(x-x^\prime)-D^{\lambda\rho}(x-x^\prime)={}&i\langle\Omega|\mathrm T[\hat A^\lambda(x)\hat A^\rho(x^\prime)]|\Omega\rangle\\&-i\langle0|\mathrm T[\hat A^\lambda_{\mathrm{int}}(x)\hat A^\rho_{\mathrm{int}}(x^\prime)]|0\rangle.\end{aligned}}\tag{104.3}\label{eq:104.3}\end{equation*}
+As in \hyperref[sec:75]{\S~75}, differentiation of a time-ordered product can give equal-time commutator terms. The canonical photon terms cancel in \eqref{eq:104.3} between the interacting and free propagators. Away from contact terms the two Maxwell operators act on the fields inside the time ordering. By \eqref{eq:102.6}, each produces \(-4\pi e\hat j\) for the interacting field and zero for the free field, giving
+\begin{equation*}\archiveformula{\Pi_{\mu\nu}(x-x^\prime)=4\pi i e^2\langle\Omega| \mathrm T[\hat j_\mu(x)\hat j_\nu(x^\prime)]|\Omega\rangle .}\tag{104.4}\label{eq:104.4}\end{equation*}
+At separated points this shows explicitly the gauge invariance of \(\Pi_{\mu\nu}\), since the current operators are gauge-invariant.
 
 From \eqref{eq:104.4} we can derive an important integral form of this function. According to \eqref{eq:104.2}, it is sufficient to consider the scalar function \(\Pi = \frac{1}{3}\Pi_{\mu}^{\mu}\). In the coordinate representation,
-\begin{equation*}\archiveformula{\begin{array}{l} \Pi (x - x^{\prime}) = \frac{4 \pi}{3} i e^{2} \langle 0 | \mathrm{T} j_{\mu} (x) j^{\mu} (x^{\prime}) | 0 \rangle \\ = \frac{4 \pi}{3} i e^{2} \left\{ \begin{array}{l l} \sum_{n} \langle 0 | j_{\mu} (x) | n \rangle \langle n | j^{\mu} (x^{\prime}) | 0 \rangle & \text{ for } \quad t > t^{\prime}, \\ \sum_{n} \langle 0 | j_{\mu} (x^{\prime}) | n \rangle \langle n | j^{\mu} (x) | 0 \rangle & \text{ for } \quad t <   t^{\prime}, \end{array} \right. \end{array}}\tag{104.5}\label{eq:104.5}\end{equation*}
-where n labels the states of the system electromagnetic field + electron–positron field.\footnote{The current operator conserves charge; hence the states \(|n\rangle\) in \eqref{eq:104.5} can contain only the same numbers of electrons and positrons.} Since the current operator \(\hat{j}(x)\) depends on \(x^{\mu} = (t, \mathbf{r})\), its matrix elements also depend on x. The relationship can be found explicitly by taking as the states \(|n\rangle\) states which have definite values of the total 4-momentum.
+\begin{equation*}\archiveformula{\begin{array}{l} \Pi (x - x^{\prime}) = \frac{4 \pi}{3} i e^{2} \langle \Omega | \mathrm T j_\mu (x) j^\mu(x^\prime)|\Omega\rangle \\ = \frac{4 \pi}{3} i e^{2} \left\{ \begin{array}{l l} \sum_{n} \langle \Omega | j_\mu (x) | n \rangle \langle n | j^\mu(x^\prime)|\Omega\rangle & \text{ for } \quad t > t^{\prime}, \\ \sum_{n} \langle \Omega | j_\mu (x^{\prime}) | n \rangle \langle n | j^\mu(x)|\Omega\rangle & \text{ for } \quad t <   t^{\prime}, \end{array} \right. \end{array}}\tag{104.5}\label{eq:104.5}\end{equation*}
+where n labels the states of the system electromagnetic field + electron–positron field.\footnote{The current operator conserves charge. Only states with zero total charge contribute.} Since the current operator \(\hat{j}(x)\) depends on \(x^{\mu} = (t, \mathbf{r})\), its matrix elements also depend on x. The relationship can be found explicitly by taking as the states \(|n\rangle\) states which have definite values of the total 4-momentum.
 
 The time dependence of the current matrix elements, like that of any Heisenberg operator, is given by
 \begin{equation*}\archiveformula{\langle n | j^{\mu} (t, \mathbf{r}) | m \rangle = \langle n | j^{\mu} (\mathbf{r}) | m \rangle e^{- i (E_{m} - E_{n}) t},}\end{equation*}
 where \(E_{n}\) and \(E_{m}\) are the energies of the states \(|n\rangle\) and \(|m\rangle\), and \(\hat{j}(\mathbf{r})\) is the Schrödinger operator.
 
 % Source PDF p. 481
-To determine the coordinate dependence of the matrix elements, we consider the operator \(\hat{j}(\mathbf{r})\) as being the result of transforming the operator \(\hat{j}(0)\) by a parallel translation over the distance \(\mathbf{r}\). The operator of this translation is \(\exp(ir \cdot \hat{\mathbf{P}})\), where \(\hat{\mathbf{P}}\) is the total momentum operator of the system (see \(QM\), (15.15)). Using the general rule for the transformation of the matrix elements (see \(QM\), \eqref{eq:12.7}), we therefore have
+To determine the coordinate dependence of the matrix elements, we consider the operator \(\hat{j}(\mathbf{r})\) as being the result of transforming the operator \(\hat{j}(0)\) by a parallel translation over the distance \(\mathbf{r}\). The operator of this translation is \(\exp(ir \cdot \hat{\mathbf{P}})\), where \(\hat{\mathbf{P}}\) is the total momentum operator of the system (see \(QM\), (15.15)). Using the general rule for the transformation of the matrix elements (QM (12.7)), we therefore have
 \begin{equation*}\archiveformula{\begin{array}{r l} \langle n | j^{\mu} (\mathbf{r}) | m \rangle & = \langle n | e^{- i \mathbf{r} \cdot \mathbf{P}} j^{\mu} (0) e^{i \mathbf{r} \cdot \mathbf{P}} | m \rangle \\ & = \langle n | j^{\mu} (0) | m \rangle e^{i (\mathbf{P}_{m} - \mathbf{P}_{n}) \cdot \mathbf{r}}. \end{array}}\end{equation*}
-
 Together with the previous formula, this gives finally
 \begin{equation*}\archiveformula{\langle n | j^{\mu} (t, \mathbf{r}) | m \rangle = \langle n | j^{\mu} (0) | m \rangle e^{- i (P_{m} - P_{n}) x}.}\tag{104.6}\label{eq:104.6}\end{equation*}
-
 The matrix \(\langle n|j^{\mu}(0)|m\rangle\) is Hermitian, like the matrix \eqref{eq:104.6} of the entire operator \(\hat{j}^{\mu}(t,\mathbf{r})\), and according to the equation of continuity \eqref{eq:102.7} it satisfies the transversality condition
 \begin{equation*}\archiveformula{(P_{n} - P_{m})^{\mu} \langle n | j_{\mu} (0) | m \rangle = 0.}\tag{104.7}\label{eq:104.7}\end{equation*}
 
 Let us now calculate the function \(\Pi(x - x')\). Substitution of \eqref{eq:104.6} in \eqref{eq:104.5} gives
-\begin{equation*}\archiveformula{\Pi (\xi) = \frac{4 \pi i e^{2}}{3} \sum_{n} \langle 0 | j_{\mu} (0) | n \rangle \langle n | j^{\mu} (0) | 0 \rangle e^{\mp i P_{n} \xi} \quad \text{ for } \quad \tau \gtrless 0,}\tag{104.8}\label{eq:104.8}\end{equation*}
-where \(x - x' = \xi = (\tau, \xi)\). We use the notation
-\begin{equation*}\archiveformula{\rho (k^{2}) = - \frac{4 \pi e^{2}}{3} (2 \pi)^{3} \sum_{n} \langle 0 | j_{\mu} (0) | n \rangle \langle 0 | j^{\mu} (0) | n \rangle^{*} \delta^{(4)} (k - P_{n}).}\tag{104.9}\label{eq:104.9}\end{equation*}
-
-The sum is taken over all systems of real electron–positron pairs and photons that can be generated by a virtual photon having 4-momentum \(k = (\omega, \mathbf{k}) (\omega > 0)\), and for each such system there is summation over the internal variables (the polarizations and momenta of the particles in the centre-of-mass system).† After this summation, the function \(\rho\) can depend only on k, and since it is a scalar it can depend only on \(k^{2}\). In particular, it does not depend on the direction of k. Using these properties of \(\rho\), we can rewrite \eqref{eq:104.8} as
+\begin{equation*}\archiveformula{\Pi (\xi) = \frac{4 \pi i e^{2}}{3} \sum_{n} \langle \Omega | j_{\mu} (0) | n \rangle \langle n | j^{\mu} (0) | \Omega \rangle e^{\mp i P_{n} \xi} \quad \text{ for } \quad \tau \gtrless 0,}\tag{104.8}\label{eq:104.8}\end{equation*}
+where \(x-x^\prime=\xi=(\tau,\boldsymbol\xi)\). We use the notation
+\begin{equation*}\archiveformula{\rho (k^{2}) = - \frac{4 \pi e^{2}}{3} (2 \pi)^{3} \sum_{n} \langle \Omega | j_{\mu} (0) | n \rangle \langle \Omega | j^{\mu} (0) | n \rangle^{*} \delta^{(4)} (k - P_{n}).}\tag{104.9}\label{eq:104.9}\end{equation*}
+The sum is taken over all systems of real electron–positron pairs and photons that can be generated by a virtual photon having 4-momentum \(k = (\omega, \mathbf{k}) (\omega > 0)\), and for each such system there is summation over the internal variables (the polarizations and momenta of the particles in the centre-of-mass system).\footnote{The vacuum is even under charge conjugation and the current is odd. Only states in the charge-odd channel contribute when that symmetry is used to classify the states.} After this summation, the function \(\rho\) can depend only on k, and since it is a scalar it can depend only on \(k^{2}\). In particular, it does not depend on the direction of k. Using these properties of \(\rho\), we can rewrite \eqref{eq:104.8} as
 \begin{equation*}\archiveformula{\begin{array}{l} \Pi (\xi) = - i \int_{0}^{\infty} d \omega \int \frac{d^{3} k}{(2 \pi)^{3}} \rho (k^{2}) e^{i \mathbf{k} \cdot \boldsymbol{\xi} - i \omega | \tau |} \\ = - i \int \frac{d^{3} k}{(2 \pi)^{3}} \int_{0}^{\infty} \int_{0}^{\infty} d \omega d (\mu^{2}) \delta(\mu^{2} - k^{2}) \rho (\mu^{2}) e^{i \mathbf{k} \cdot \boldsymbol{\xi} - i \omega | \tau |}. \end{array}}\end{equation*}
 
-† This definition of the states \(|n\rangle\) is evidently identical with their definition as states for which the matrix elements \(\langle 0|j|n\rangle\) of a charge-odd operator are non-zero.
-
+% The charge-conjugation note accompanies the state sum.
 % Source PDF p. 482
 The momentum representation is obtained by substituting
 \begin{equation*}\archiveformula{e^{- i \omega | \tau |} = 2 i \omega \int_{- \infty}^{\infty} e^{- i k_{0} \tau} \frac{1}{k_{0}^{2} - \omega^{2} + i 0} \frac{d k_{0}}{2 \pi}}\tag{104.10}\label{eq:104.10}\end{equation*}
-
 (see \hyperref[sec:76]{\S~76}); the result is
 \begin{equation*}\archiveformula{\Pi (k^{2}) = \int_{0}^{\infty} d (\mu^{2}) \int_{0}^{\infty} d (\omega^{2}) \delta(\mu^{2} + \mathbf{k}^{2} - \omega^{2}) \frac{\rho (\mu^{2})}{k_{0}^{2} - \omega^{2} + i 0},}\end{equation*}
-or, finally,†
+or, for the spectral part,\footnote{This is the formal spectral part. The time-ordered current product can also have local terms, including Schwinger terms in the equal-time commutators. A regulator and the subtractions discussed in \hyperref[sec:110]{\S~110} are needed before using the dispersion integral.}
 \begin{equation*}\archiveformula{\Pi (k^{2}) = \int_{0}^{\infty} \frac{\rho (\mu^{2}) d \mu^{2}}{k^{2} - \mu^{2} + i 0}.}\tag{104.11}\label{eq:104.11}\end{equation*}
 
 The coefficient \(\rho\) in this integral form is called the spectral density of the function \(\Pi(k^{2})\), and has the properties
-\begin{equation*}\archiveformula{\left. \begin{array}{l l} \rho (k^{2}) = 0 & \text{ for } \quad k^{2} <   0, \\ \rho (k^{2}) > 0 & \text{ for } \quad k^{2} > 0, \end{array} \right\}}\tag{104.12}\label{eq:104.12}\end{equation*}
+\begin{equation*}\archiveformula{\left. \begin{array}{l l} \rho (k^{2}) = 0 & \text{ for } \quad k^{2} <   0, \\ \rho(k^2)\geqslant0 & \text{ for } \quad k^{2} > 0, \end{array} \right\}}\tag{104.12}\label{eq:104.12}\end{equation*}
 since the 4-momentum k of a virtual photon which can generate a system of real particles must necessarily be time-like; \(k^{2}\) is equal to the square of the total energy of the particles in their centre-of-mass system. The transversality condition \eqref{eq:104.7} gives
-\begin{equation*}\archiveformula{P_{n}^{\mu} \langle 0 | j_{\mu} (0) | n \rangle = 0.}\end{equation*}
-
+\begin{equation*}\archiveformula{P_{n}^{\mu} \langle \Omega | j_{\mu} (0) | n \rangle = 0.}\end{equation*}
 The 4-vector \(\langle 0|j|n\rangle\) is orthogonal to the time-like 4-vector \(P_{n}\) and must be space-like:
-\begin{equation*}\archiveformula{\langle 0 | j_{\mu} (0) | n \rangle \langle 0 | j^{\mu} (0) | n \rangle^{*} <   0;}\end{equation*}
-thus, from the definition \eqref{eq:104.9}, \(\rho > 0\).
+\begin{equation*}\archiveformula{\langle \Omega | j_{\mu} (0) | n \rangle \langle \Omega | j^{\mu} (0) | n \rangle^{*} \leqslant 0;}\end{equation*}
+thus, from the definition \eqref{eq:104.9}, \(\rho\geqslant0\), with weight only where the current has nonzero matrix elements.

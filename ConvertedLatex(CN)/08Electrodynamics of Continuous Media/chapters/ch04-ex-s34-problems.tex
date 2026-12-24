@@ -2,15 +2,12 @@
 
 % Source PDF p. 174
 1. 试求具有圆截面的闭合细导线的自感.
-
-\archivenote{① 前面正文中所指出的自感不依赖于电流分布的论断,实际上不但适用于近似式\eqref{eq:34.1},也适用于不包含大对数项的后续近似(这相当于在对数的宗量中计及了 \(l / a\) 前面的系数);参见本节的习题.}
-
+% 原注已归入引用处。
 \archivenote{② 习题1—6中均假定介质磁化率为 \(\mu_{e} = 1\).}
 
 % Source PDF p. 175
-\noindent \textbf{解：}可以认为导线内的磁场和无限长直柱体内的磁场一样，即
+\textbf{解：}可以认为导线内的磁场和无限长直柱体内的磁场一样，即
 \begin{equation*}\archiveformula{H = \frac{2 J r}{c a^{2}}}\end{equation*}
-
 (r 是至导线轴的距离, a 是导线的半径). 由此求得自感的 “体内” 部分为
 \begin{equation*}\archiveformula{L_{i} = \frac{2 c^{2}}{J^{2}} \frac{\mu_{i}}{8 \pi} \int H^{2} \mathrm{d} V = \frac{l \mu_{i}}{2},}\tag{1}\end{equation*}
 式中 l 为闭合导线的长度.
@@ -25,7 +22,6 @@
 \begin{equation*}\archiveformula{\left. \boldsymbol{A} \right|_{r = a} = \frac{J}{c} \oint \frac{\mathrm{d} \boldsymbol{l}}{R} \bigg |_{r = a},}\end{equation*}
 其中 \(R\) 是从导线轴线的线元 \(\mathrm{d}l\) 至其表面给定点的距离. 把积分分为两部分, 分别相应于 \(R > \Delta\) 和 \(R < \Delta\), 其中 \(\Delta\) 为小于电流回路尺度而大于导线半径 \(a\) 的某一长度\footnote{类似方法曾在 \hyperref[sec:2]{\S~2} 习题 4 中计算细圆环的电容时用过.}. 在 \(R > \Delta\) 区域的积分中, 可以略去 \(a\), 并把 \(R\) 简单地理解为电流回路上两点间的距离. 而在 \(R < \Delta\) 区域的积分可以认为是沿回路某一点处的切线方向. 用 \(t\) 表示这一方向上的单位矢量, 我们写出
 \begin{equation*}\archiveformula{\int_{R <   \Delta} \left. \frac{\mathrm{d} \boldsymbol{l}}{R} \right|_{r = a} \approx \boldsymbol{t} \int_{- \Delta}^{\Delta} \frac{\mathrm{d} \boldsymbol{l}}{\sqrt{a^{2} + l^{2}}} = 2 \boldsymbol{t} \mathrm{arsinh} \frac{\Delta}{a} \approx 2 \boldsymbol{t} \ln \frac{2 \Delta}{a}.}\end{equation*}
-
 这个表达式可以重新改写成形式为
 \begin{equation*}\archiveformula{2 t \ln {\frac{2 \Delta}{a}} \approx \int_{\Delta > R > a / 2} {\frac{\mathrm{d} l}{R}}}\end{equation*}
 % Source PDF p. 176
@@ -39,21 +35,18 @@
 
 2. 试确定圆截面 (半径为 \(a\) ) 导线的细圆环 (半径为 \(b\) ) 的自感.
 
-\noindent \textbf{解：}习题1公式(2)中的被积函数只与圆环上的弦 \(R\) 所张的中心角 \(\varphi\) 有关，而且 \(R = 2b\sin (\varphi /2)\) 但 \(\mathrm{d}\pmb {l}\cdot \mathrm{d}\pmb{l}' = \mathrm{d}\pmb {l}\cdot \mathrm{d}\pmb{l}'\cos \varphi.\) 因此我们有
+\textbf{解：}习题1公式(2)中的被积函数只与圆环上的弦 \(R\) 所张的中心角 \(\varphi\) 有关，而且 \(R = 2b\sin (\varphi /2)\) 但 \(\mathrm{d}\pmb {l}\cdot \mathrm{d}\pmb{l}' = \mathrm{d}\pmb {l}\cdot \mathrm{d}\pmb{l}'\cos \varphi.\) 因此我们有
 \begin{equation*}\archiveformula{L_{e} = 2 \int_{\varphi_{0}}^{\pi} \frac{\cos \varphi \cdot 2 \pi b \cdot b d \varphi}{2 b \sin \frac{\varphi}{2}} = 4 \pi b \left(- \ln \tan \frac{\varphi_{0}}{4} - 2 \cos \frac{\varphi_{0}}{2}\right).}\end{equation*}
-
 积分下限由 \(2b\sin (\varphi_0 / 2) = a / 2\) 定出，由此得 \(\varphi_0\approx a / 2b.\) 将此值代入上式并与 \(L_{i} = \pi b\mu_{i}\) 相加，就得到满足所需精确度的 \(L = 4\pi b\left(\ln \frac{8b}{a} -2 + \frac{\mu_i}{4}\right)\).特别是当 \(\mu_{i} = 1\) 时， \(L = 4\pi b\left(\ln \frac{8b}{a} -\frac{7}{4}\right).\)
 
 3. 导线圆环 \((\mu_{i} = 1)\) 中有电流流过，试确定在此电流产生的磁场作用下圆环的伸长.
 
-\noindent \textbf{解：}根据\eqref{eq:33.16}式，沿导线的轴线以及垂直于导线的轴线作用的内应力，分别由以下公式给出：
+\textbf{解：}根据\eqref{eq:33.16}式，沿导线的轴线以及垂直于导线的轴线作用的内应力，分别由以下公式给出：
 \begin{equation*}\archiveformula{\pi a^{2} \sigma_{\parallel} = \frac{J^{2}}{2 c^{2}} \frac{\partial L}{\partial(2 \pi b)}, \quad 2 \pi a b \sigma_{\perp} = \frac{J^{2}}{2 c^{2}} \frac{\partial L}{\partial a}.}\end{equation*}
-
 代入前一题内的 \(L\) 值，我们得到
 \begin{equation*}\archiveformula{\sigma_{\parallel} = \frac{J^{2}}{\pi a^{2} c^{2}} \left(\ln \frac{8 b}{a} - \frac{3}{4}\right), \quad \sigma_{\perp} = - \frac{J^{2}}{a^{2} c^{2}}.}\end{equation*}
 由此求得圆环的相对伸长为
 \begin{equation*}\archiveformula{\frac{\Delta b}{b} = \frac{1}{E} (\sigma_{\parallel} - 2 \sigma \sigma_{\perp}) = \frac{J^{2}}{\pi a^{2} c^{2} E} \left(\ln \frac{8 b}{a} - \frac{3}{4} + 2 \pi \sigma\right)}\end{equation*}
-
 (E 为杨氏模量, \(σ\) 为导线材料的泊松系数, 参阅本教程第七卷 §5).
 
 % Source PDF p. 177
@@ -61,51 +54,43 @@
 
 \phantomsection\label{fig:19}\archiveimage{0.441}{p0177-0292.jpg}\archivecaption{\hyperref[fig:19]{图19}}
 
-\noindent \textbf{解：}每一根导线上电流产生的磁场的矢势方向与导线轴平行，因此两个磁场的矢势可以简单地代数相加。具有均匀分布电流 \(+J\) 的导线1的磁场矢势(用柱面坐标表示)为
+\textbf{解：}每一根导线上电流产生的磁场的矢势方向与导线轴平行，因此两个磁场的矢势可以简单地代数相加。具有均匀分布电流 \(+J\) 的导线1的磁场矢势(用柱面坐标表示)为
 \begin{equation*}\archiveformula{\begin{array}{l} {{A_{z} =  \frac{J}{c} \left(C -  \frac{r^{2}}{a^{2}}\right), \quad \text{\text{当}} r <   a,}} \\ {{A_{z} =  \frac{J}{c} \left(C - 1 - 2 \ln  \frac{r}{a}\right), \quad \text{\text{当}} r > a}} \end{array}}\end{equation*}
 式中 \(C\) 是任意常数; 在导线边界上, \(A_{z}\) 是连续的. 用 \(b\) 代替 \(a\), 并改变 \(J\) 的符号, 就得到导线2所产生磁场的相似公式. 在\eqref{eq:33.2}式中, 对导线1截面面积进行积分, 得到
 \begin{equation*}\archiveformula{\begin{array}{l} \frac{J^{2}}{2 c^{2} \pi a^{2}} \int \left\{\left(C - \frac{r_{1}^{2}}{a^{2}}\right) - \left(C - 1 - 2 \ln \frac{r_{2}}{b}\right) \right\} \mathrm{d} f_{1} = \\ = \frac{J^{2}}{2 c^{2} \pi a^{2}} \int_{0}^{a} \int_{0}^{2 \pi} \left\{1 - \frac{r_{1}^{2}}{a^{2}} + \ln \frac{h^{2} + r_{1}^{2} - 2 h r_{1} \cos \varphi}{b^{2}} \right\} r_{1} \mathrm{d} \varphi \mathrm{d} r_{1} = \\ = \frac{J^{2}}{2 c^{2}} \left(\frac{1}{2} + 2 \ln \frac{h}{b}\right). \end{array}}\end{equation*}
-
 对导线 2 的截面进行积分, 得到相同的表达式, 只是其中用 a 代换了 b. 因此. 所求双导线单位长度的自感为
 \begin{equation*}\archiveformula{L = 1 + 2 \ln {\frac{h^{2}}{a b}}.}\end{equation*}
 
 5. 试确定环形螺旋管的自感.
 
-\noindent \textbf{解:} 我们把螺旋管看作环形的导电表面, 表面上流过的面电流密度为
+\textbf{解:} 我们把螺旋管看作环形的导电表面, 表面上流过的面电流密度为
 \begin{equation*}\archiveformula{g = \frac{N J}{2 \pi r}}\end{equation*}
-
 % Source PDF p. 178
 (N 为导线的总匝数, J 是其中的电流, 所取坐标和螺旋管尺度如\hyperref[fig:20]{图 20} 所示). 螺旋管外的磁场为 \(H_{e}=0\),
 
 \phantomsection\label{fig:20}\archiveimage{0.384}{p0178-0305.jpg}\archivecaption{\hyperref[fig:20]{图20}}
-
-而螺旋管内的磁场为
+\noindent 而螺旋管内的磁场为
 \begin{equation*}\archiveformula{H_{i r} = H_{i z} = 0, \quad H_{i \varphi} = \frac{2 N J}{c r}}\end{equation*}
-
 \((r, z, \varphi\) 为柱面坐标). 实际上, 这个解满足方程 \(\operatorname{div} H = 0,\allowbreak \operatorname{rot} H = 0\) 以及边界条件 \eqref{eq:34.2}\footnote{这个表达式对任意的非圆形截面的环形螺旋管也是适用的.}. 螺旋管内的磁场能为
 \begin{equation*}\archiveformula{\int \frac{H_{i}^{2}}{8 \pi} \mathrm{d} V = \frac{N^{2} J^{2}}{c^{2}} \oint \frac{z \mathrm{d} r}{r};}\end{equation*}
-
 积分对圆环截面的周界进行, 按照 \(z = a\sin \theta, r = b + a\cos \theta\) 引入 \(\theta\) 角后, 积分很容易积出. 结果得到自感为
 \begin{equation*}\archiveformula{L = 2 \pi N^{2} (b - \sqrt{b^{2} - a^{2}}).}\end{equation*}
 
 6. 试求柱形螺旋管两端附近场的畸变所引起的对柱形螺旋管自感 \eqref{eq:34.3} 式的 \(l / h\) 一阶修正值 \((\mu_{e} = 1)\).
 
-\noindent \textbf{解：}螺旋管的自感是通过对其表面的双重积分
+\textbf{解：}螺旋管的自感是通过对其表面的双重积分
 \begin{equation*}\archiveformula{L = \frac{1}{J^{2}} \iint \frac{\pmb {g}_{1} \cdot \pmb {g}_{2}}{R} \mathrm{d} f_{1} \mathrm{d} f_{2}}\end{equation*}
-
 计算的, 式中 g 是面电流密度 \((g = nJ)\). 在柱面坐标中表示为
 \begin{equation*}\archiveformula{\begin{array}{l} L = 2 \pi b^{2} n^{2} \int_{0}^{h} \int_{0}^{h} \int_{0}^{2 \pi} \frac{\cos \varphi \mathrm{d} \varphi \mathrm{d} z_{1} \mathrm{d} z_{2}}{\sqrt{(z_{2} - z_{1})^{2} + 4 b^{2} \sin^{2} \frac{\varphi}{2}}} \\ = 8 \pi b^{2} n^{2} \int_{0}^{h} \int_{0}^{\pi} \frac{(h - \zeta) \cos \varphi \mathrm{d} \varphi \mathrm{d} \zeta}{\sqrt{\zeta^{2} + 4 b^{2} \sin^{2} \frac{\varphi}{2}}}. \end{array}}\end{equation*}
-
 \((\varphi \text{ \text{为通过} } df_{1} \text{ \text{和} } df_{2} \text{ \text{的直径平面之间的夹角}, \text{而且} } \zeta = z_{2} - z_{1})\).
 
 % Source PDF p. 179
 对 \(\mathrm{d}\zeta\) 进行积分, 当 \(h \gg b\) 时, 我们得到
 \begin{equation*}\archiveformula{L \approx 8 \pi b^{2} n^{2} \int_{0}^{\pi} \left[ h \ln \frac{h}{b \sin (\varphi / 2)} - h + 2 b \sin \frac{\varphi}{2} \right] \cos \varphi \mathrm{d} \varphi}\end{equation*}
-
 且最后有
 \begin{equation*}\archiveformula{L = 4 \pi^{2} b^{2} n^{2} \left(h - \frac{8}{3 \pi} b\right).}\end{equation*}
 
 7. 如果将平面回路放在磁导率为 \(\mu_{e}\) 的半无限介质表面上, 试求平面电路自感改变的倍数. 我们略去导线自感的体内部分.
 
-\noindent \textbf{解:} 从对称性考虑容易看出, 介质不存在时, 电流的磁场对回路平面是对称的, 而磁力线与此平面垂直相交. 令该磁场为 \(H_0\). 如果在真空的半空间内我们令 \(H = \frac{2\mu_e}{\mu_e + 1} H_0\), 而在介质内令 \(B = \mu_e H = \frac{2\mu_e}{\mu_e + 1} H_0\), 我们就可使半无限介质表面上的磁场方程和边界条件得到满足. 实际上, 因此保证了 \(B_n\) 和 \(H_t\) 在边界面上的连续性, 而 \(H\) 沿任何力线的环量, 将等于 \(H_0\) 沿相同路线的环量. 由此容易得出结论, 在引入介质后, 场的总能量, 因而线路的自感都乘上倍数
+\textbf{解:} 从对称性考虑容易看出, 介质不存在时, 电流的磁场对回路平面是对称的, 而磁力线与此平面垂直相交. 令该磁场为 \(H_0\). 如果在真空的半空间内我们令 \(H = \frac{2\mu_e}{\mu_e + 1} H_0\), 而在介质内令 \(B = \mu_e H = \frac{2\mu_e}{\mu_e + 1} H_0\), 我们就可使半无限介质表面上的磁场方程和边界条件得到满足. 实际上, 因此保证了 \(B_n\) 和 \(H_t\) 在边界面上的连续性, 而 \(H\) 沿任何力线的环量, 将等于 \(H_0\) 沿相同路线的环量. 由此容易得出结论, 在引入介质后, 场的总能量, 因而线路的自感都乘上倍数
 \begin{equation*}\archiveformula{\frac{2 \mu_{e}}{\mu_{e} + 1}.}\end{equation*}

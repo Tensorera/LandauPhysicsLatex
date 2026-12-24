@@ -1,45 +1,40 @@
 \setcounter{section}{89}\section{The equations of electrodynamics in the presence of a gravitational field}\label{sec:90}
 
 % Source PDF p. 266
-The electromagnetic field equations of the special theory of relativity can be easily generalized so that they are applicable in an arbitrary four-dimensional curvilinear system of coordinates, i.e., in the presence of a gravitational field.
+The electromagnetic field equations of the special theory of relativity can be easily generalized so that they are applicable in arbitrary four-dimensional coordinates, including in a curved spacetime.
 
 % Source PDF p. 267
 The electromagnetic field tensor in the special theory of relativity is defined as \(F_{ik} = (\partial A_k / \partial x^i) - (\partial A_i / \partial x^k)\). Clearly it must now be defined correspondingly as \(F_{ik} = A_{k;i} - A_{i;k}\). But because of \eqref{eq:86.12},
 \begin{equation*}\archiveformula{F_{i k} = A_{k; i} - A_{i; k} = \frac{\partial A_{k}}{\partial x^{i}} - \frac{\partial A_{i}}{\partial x^{k}},}\tag{90.1}\label{eq:90.1}\end{equation*}
-and therefore the relation of \(F_{ik}\) to the potential \(A_{i}\) does not change. Consequently the first pair of Maxwell equations \eqref{eq:26.5} also does not change its form†
+and therefore the relation of \(F_{ik}\) to the potential \(A_{i}\) does not change. Consequently the first pair of Maxwell equations retains the form of \eqref{eq:26.5}\footnote{The covariant form is \(F_{ik;l}+F_{li;k}+F_{kl;i}=0\). The connection terms cancel because the connection is torsion-free and \(F\) is antisymmetric.}
 \begin{equation*}\archiveformula{\frac{\partial F_{i k}}{\partial x^{l}} + \frac{\partial F_{l i}}{\partial x^{k}} + \frac{\partial F_{k l}}{\partial x^{i}} = 0.}\tag{90.2}\label{eq:90.2}\end{equation*}
 
-In order to write the second pair of Maxwell equations, we must first determine the current four-vector in curvilinear coordinates. We do this in a fashion completely analogous to that which we followed in \hyperref[sec:28]{\S~28}. The spatial volume element, constructed on the space coordinate elements \(dx^1, dx^2\), and \(dx^3\), is \(\sqrt{\gamma} dV\), where \(\gamma\) is the determinant of the spatial metric tensor \eqref{eq:84.7} and \(dV = dx^1 dx^2 dx^3\) (see the footnote on p. 232). We introduce the charge density \(\varrho\) according to the definition \(de = \varrho \sqrt{\gamma} dV\), where \(de\) is the charge located within the volume element \(\sqrt{\gamma} dV\). Multiplying this equation on both sides by \(dx^i\), we have:
+In order to write the second pair of Maxwell equations, we must first determine the current four-vector in curvilinear coordinates. We do this in a fashion completely analogous to that which we followed in \hyperref[sec:28]{\S~28}. The spatial volume element, constructed on the space coordinate elements \(dx^1, dx^2\), and \(dx^3\), is \(\sqrt{\gamma} dV\), where \(\gamma\) is the determinant of the spatial metric tensor \eqref{eq:84.7} and \(\mathrm{d}V=\mathrm{d}x^1\,\mathrm{d}x^2\,\mathrm{d}x^3\) (\hyperref[sec:83]{§~83}, printed p. 232). On a spacelike surface \(x^0=\mathrm{const}\), define \(\varrho\) by \(\mathrm{d}e=\varrho\sqrt\gamma\,\mathrm{d}V\) for the charge crossing that coordinate cell. For a single stream of charges, multiply by the displacement \(\mathrm{d}x^i\) along its world lines.
 \begin{equation*}\archiveformula{d e d x^{i} = \varrho d x^{i} \sqrt{\gamma} d x^{1} d x^{2} d x^{3} = \frac{\varrho}{\sqrt{g_{00}}} \sqrt{- g} d \Omega \frac{d x^{i}}{d x^{0}}}\end{equation*}
-
 [where we have used the formula \(-g = \gamma g_{00}\) \eqref{eq:84.10}]. The product \(\sqrt{-g} d\Omega\) is the invariant element of four-volume, so that the current four-vector is defined by the expression
 \begin{equation*}\archiveformula{j^{i} = \frac{\varrho c}{\sqrt{g_{00}}} \frac{d x^{i}}{d x^{0}}}\tag{90.3}\label{eq:90.3}\end{equation*}
-
-(the quantities \(dx^{i}/dx^{0}\) are the rates of change of the coordinates with the “time” \(x^{0}\), and do not constitute a four-vector). The component \(j^{0}\) of the current four-vector, multiplied by \(\sqrt{g_{00}}/c\), is the spatial density of charge.
+(the quantities \(dx^{i}/dx^{0}\) are the rates of change of the coordinates with the “time” \(x^{0}\), and do not constitute a four-vector). For several streams the contributions to \(j^i\) add. The density defined above is \(\varrho=\sqrt{g_{00}}\,j^0/c\). The local density measured by a fixed-coordinate observer is \(j_i w^i/c\) for \(w^i=(1/\sqrt{g_{00}},0,0,0)\). It equals \(\varrho\) on slices orthogonal to these observers.
 
 For point charges the density \(\varrho\) is expressed as a sum of \(\delta\) -functions, as in formula \eqref{eq:28.1}. We must, however, correct the definition of these functions for the case of curvilinear coordinates. By \(\delta(\mathbf{r})\) we shall again mean the product \(\delta(x^{1})\delta(x^{2})\delta(x^{3})\), regardless of the geometrical meaning of the coordinates \(x^{1}, x^{2}, x^{3}\); then the integral over dV (and not over \(\sqrt{\gamma}dV\) ) is unity: \(\int\delta(\mathbf{r})dV=1\). With this same definition of the \(\delta\) -functions, the charge density is
 \begin{equation*}\archiveformula{\varrho = \sum_{a} \frac{e_{a}}{\sqrt{\gamma}} \delta(\mathbf{r} - \mathbf{r}_{a}),}\end{equation*}
 and the current four-vector is
-\begin{equation*}\archiveformula{j^{i} = \sum_{a} \frac{e_{a} c}{\sqrt{- g}} \delta(\mathbf{r} - \mathbf{r}_{a}) \frac{d x^{i}}{d x^{0}}.}\tag{90.4}\label{eq:90.4}\end{equation*}
+\begin{equation*}\archiveformula{j^{i} = \sum_{a} \frac{e_{a} c}{\sqrt{- g}} \delta(\mathbf r-\mathbf r_a)\frac{\mathrm{d}x_a^i}{\mathrm{d}x_a^0}.}\tag{90.4}\label{eq:90.4}\end{equation*}
 
-Conservation of charge is expressed by the equation of continuity, which differs from
-
-† It is easily seen that the equation can also be written in the form
-\begin{equation*}\archiveformula{F_{i k; i} + F_{l i; k} + F_{k l; i} = 0,}\end{equation*}
-from which its covariance is obvious.
-
+Charge conservation has the form of \eqref{eq:29.4}, with
+%
+% The original covariance footnote is attached to the first Maxwell pair.
+%
+%
+%
 % Source PDF p. 268
-\hyperref[sec:90]{\S~90}
-
-\eqref{eq:29.4} only in replacement of the ordinary derivatives by covariant derivatives:
+% The running section number is outside the text.
+the ordinary derivatives replaced by covariant derivatives.
 \begin{equation*}\archiveformula{j_{; i}^{i} = \frac{1}{\sqrt{- g}} \frac{\partial}{\partial x^{i}} (\sqrt{- g} j^{i}) = 0}\tag{90.5}\label{eq:90.5}\end{equation*}
-
-(using formula \eqref{eq:86.9}].
+[using \eqref{eq:86.9}].
 
 The second pair of Maxwell equations \eqref{eq:30.2} is generalized similarly; replacing the ordinary derivatives by covariant derivatives, we find:
 \begin{equation*}\archiveformula{F_{; k}^{i k} = \frac{1}{\sqrt{- g}} \frac{\partial}{\partial x^{k}} (\sqrt{- g} F^{i k}) = - \frac{4 \pi}{c} j^{i}}\tag{90.6}\label{eq:90.6}\end{equation*}
-
 [using formula \eqref{eq:86.10}].
 
-Finally the equations of motion of a charged particle in gravitational and electromagnetic fields is obtained by replacing the four-acceleration \(du^{i}/ds\) in \eqref{eq:23.4} by \(Du^{i}/ds\):
+Finally the equation of motion of a charged particle in gravitational and electromagnetic fields is obtained by replacing the four-acceleration \(du^{i}/ds\) in \eqref{eq:23.4} by \(Du^{i}/ds\):
 \begin{equation*}\archiveformula{m c \frac{D u^{i}}{d s} = m c \left(\frac{d u^{i}}{d s} + \Gamma_{k l}^{i} u^{k} u^{l}\right) = \frac{e}{c} F^{i k} u_{k}.}\tag{90.7}\label{eq:90.7}\end{equation*}

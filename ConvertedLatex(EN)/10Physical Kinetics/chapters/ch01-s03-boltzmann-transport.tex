@@ -1,38 +1,33 @@
 \setcounter{section}{2}\section{The Boltzmann transport equation}\label{sec:3}
 
 % Source PDF p. 16
-Let us now go on to derive the basic equation in the kinetic theory of gases, which is satisfied by the distribution function \(f(t, \mathbf{r}, \Gamma)\). If collinearly,
+Let us now go on to derive the basic equation in the kinetic theory of gases, which is satisfied by the distribution function \(f(t, \mathbf{r}, \Gamma)\).
 
 If collisions between molecules were entirely negligible, each gas molecule would constitute a closed subsystem, and the distribution function of the molecules would obey Liouville's theorem, according to which
 \begin{equation*}\archiveformula{d f / d t = 0;}\tag{3.1}\label{eq:3.1}\end{equation*}
-
-\archivenote{† For large values of the time t, \(|S_{w}|^{2}\) is proportional to t, and division by t gives the transition probability per unit time; cf. RQT, §64. If the wave functions of the initial and final particles are normalized to one particle per unit volume, this “probability” has the same dimensions (volume/time) as the quantity w dT dT defined by \eqref{eq:2.1}.}
-
+% Note attached at its original reference.
 % Source PDF p. 17
 see SP 1, §3. The total derivative here corresponds to differentiation along the phase path of the molecule, which is determined by its equations of motion. Liouville's theorem applies to a distribution function defined as the density in phase space (i.e. in the space of variables that are canonically conjugate generalized coordinates and momenta). This of course does not prevent \(f\) itself from being subsequently expressed in terms of any other variables.
 
 In the absence of an external field, the quantities \(\Gamma\) for a freely moving molecule remain constant, and only its coordinates \(\mathbf{r}\) vary; then
-\begin{equation*}\archiveformula{d f / d t = \partial f / \partial t + \mathbf{v}. \nabla f.}\tag{3.2}\label{eq:3.2}\end{equation*}
-
+\begin{equation*}\archiveformula{d f / d t = \partial f / \partial t + \mathbf{v}\cdot \nabla f.}\tag{3.2}\label{eq:3.2}\end{equation*}
 If, on the other hand, the gas is in, for example, an external field \(U(\mathbf{r})\) acting on the coordinates of the centre of mass of the molecule (a gravitational field, say), then
-\begin{equation*}\archiveformula{d f / d t = \partial f / \partial t + \mathbf{v}. \nabla f + \mathbf{F}. \partial f / \partial \mathbf{p},}\tag{3.3}\label{eq:3.3}\end{equation*}
+\begin{equation*}\archiveformula{d f / d t = \partial f / \partial t + \mathbf{v}\cdot \nabla f + \mathbf{F}\cdot \partial f / \partial \mathbf{p},}\tag{3.3}\label{eq:3.3}\end{equation*}
 where \(F = -\nabla U\) is the force exerted on the molecule by the field.
 
 When collisions are taken into account, \eqref{eq:3.1} is no longer valid, and the distribution function is no longer constant along the phase paths. Instead of \eqref{eq:3.1}, we have
 \begin{equation*}\archiveformula{d f / d t = C (f),}\tag{3.4}\label{eq:3.4}\end{equation*}
 where \(C(f)\) denotes the rate of change of the distribution function by virtue of collisions: \(dV\,d\Gamma\,C(f)\) is the change due to collisions, per unit time, in the number of molecules in the phase volume \(dV\,d\Gamma\). Equation \eqref{eq:3.4}, in the form
-\begin{equation*}\archiveformula{\partial f / \partial t = - \mathbf{v}. \nabla f + C (f),}\end{equation*}
+\begin{equation*}\archiveformula{\partial f / \partial t = - \mathbf{v}\cdot \nabla f + C (f),}\end{equation*}
 with \(df/dt\) taken from \eqref{eq:3.2}, gives the total change in the distribution function at a given point in phase space; the term \(dVd\Gamma v.\nabla f\) is the decrease per unit time in the number of molecules in this phase space element because of their free motion.
 
 The quantity \(C(f)\) is called the collision integral, and equations of the form \eqref{eq:3.4} go by the general name of transport equations. Of course, the transport equation becomes meaningful only when the form of the collision integral has been established. We shall now discuss this topic.
 
 When two molecules collide, their values of \(\Gamma\) are changed. Hence every collision undergone by a molecule transfers it out of a particular range \(d\Gamma\); such collisions are referred to as “losses”. The total number of collisions \(\Gamma,\allowbreak \Gamma_{1} \rightarrow \Gamma',\allowbreak \Gamma_{1}'\) with all possible values of \(\Gamma_{1}, \Gamma', \Gamma_{1}'\) and given \(\Gamma\), occurring in a volume dV per unit time, is equal to the integral
 \begin{equation*}\archiveformula{d V d \Gamma \int w (\Gamma^{\prime}, \Gamma_{1}^{\prime}; \Gamma , \Gamma_{1}) f f_{1} d \Gamma_{1} d \Gamma^{\prime} d \Gamma_{1}^{\prime}.}\end{equation*}
-
 There are also collisions ("gains") which bring into the range \(d\Gamma\) molecules which originally had values outside that range. These are collisions \(\Gamma', \Gamma'_1 \to \Gamma, \Gamma_1\), again with all possible \(\Gamma_1, \Gamma', \Gamma'_1\) and given \(\Gamma\). The total number of such collisions in the volume \(dV\) per unit time is
 % Source PDF p. 18
 \begin{equation*}\archiveformula{d V d \Gamma \int w (\Gamma , \Gamma_{1}; \Gamma^{\prime}, \Gamma_{1}^{\prime}) f^{\prime} f_{1}^{\prime} d \Gamma_{1} d \Gamma^{\prime} d \Gamma_{1}^{\prime}.}\end{equation*}
-
 Subtracting the losses from the gains, we thus find that as a result of all collisions the relevant number of molecules is increased, per unit time, by
 \begin{equation*}\archiveformula{d V d \Gamma \int(w^{\prime} f^{\prime} f_{1}^{\prime} - w f f_{1}) d \Gamma_{1} d \Gamma^{\prime} d \Gamma_{1}^{\prime},}\end{equation*}
 where for brevity
@@ -40,42 +35,35 @@ where for brevity
 
 We therefore have the following expression for the collision integral:
 \begin{equation*}\archiveformula{C (f) = \int \left(w^{\prime} f^{\prime} f_{1}^{\prime} - w f f_{1}\right) d \Gamma_{1} d \Gamma^{\prime} d \Gamma_{1}^{\prime}.}\tag{3.6}\label{eq:3.6}\end{equation*}
-
 In the second term in the integrand, the integration over \(d\Gamma^{\prime}d\Gamma_{i}^{\prime}\) relates only to w, since f and \(f_{i}\) do not depend on these variables. This part of the integral can therefore be transformed by means of the unitarity relation \eqref{eq:2.9}. The collision integral then becomes
 \begin{equation*}\archiveformula{C (f) = \int w^{\prime} (f^{\prime} f_{1}^{\prime} - f f_{1}) d \Gamma_{1} d \Gamma^{\prime} d \Gamma_{1}^{\prime},}\tag{3.7}\label{eq:3.7}\end{equation*}
-in which both terms have the factor \(w'\).†
+in which both terms have the factor \(w'\).\footnote{The possibility of transforming the collision integral by means of \eqref{eq:2.9} was noted by E. C. G. Stueckelberg (1952).}
 
 Having established the form of the collision integral, we can write the transport equation as
-\begin{equation*}\archiveformula{\partial f / \partial t + \mathbf{v}. \nabla f = \int w^{\prime} (f^{\prime} f_{1}^{\prime} - f f_{1}) d \Gamma_{1} d \Gamma^{\prime} d \Gamma_{1}^{\prime}.}\tag{3.8}\label{eq:3.8}\end{equation*}
-
+\begin{equation*}\archiveformula{\partial f / \partial t + \mathbf{v}\cdot \nabla f = \int w^{\prime} (f^{\prime} f_{1}^{\prime} - f f_{1}) d \Gamma_{1} d \Gamma^{\prime} d \Gamma_{1}^{\prime}.}\tag{3.8}\label{eq:3.8}\end{equation*}
 This integro-differential equation is also called the Boltzmann equation; it was first derived by Ludwig Boltzmann, the founder of the kinetic theory, in 1872.
 
 The equilibrium statistical distribution must satisfy the transport equation identically. This condition is in fact fulfilled. The equilibrium distribution is stationary and (in the absence of an external field) uniform; the left-hand side of \eqref{eq:3.8} is therefore identically zero. The collision integral also is zero, since the integrand vanishes by virtue of \eqref{eq:2.5}. The equilibrium distribution for a gas in an external field also satisfies the transport equation, of course. We need only recall that the left-hand side of the transport equation is the total derivative \(df/dt\), which is identically zero for any function \(f\) that depends only on integrals of the motion; and the equilibrium distribution is expressed solely in terms of the total energy \(\epsilon(\Gamma)\) of the molecule, which is an integral of the motion.
-
-\archivenote{\(^{1}\) The possibility of transforming the collision integral by means of \eqref{eq:2.9} was noted by E. C. G. Stueckelberg (1952).}
+% Note attached at its original reference.
 
 % Source PDF p. 19
 In the above derivation of the transport equation, collisions were regarded as essentially instantaneous and occurring at a particular point in space. It is therefore clear that the equation allows us in principle to follow the variation of the distribution function only over times long compared with the duration of collisions, and over distances large compared with the size of the region in which a collision takes place. These distances are of the order of the range of action d of the molecular forces (and for neutral molecules, this is equal to their dimensions); the collision time is of the order of \(d/\bar{v}\). Such values give the lower limit of distances and times that can be dealt with by means of the transport equation; the origin of these limitations will be considered in \hyperref[sec:16]{\S~16}. In practice, however, there is usually no need (and no possibility) for such a detailed account of the behaviour of the system, which would require, in particular, the specification of the initial conditions (coordinates and velocities of the gas molecules) with the same accuracy, which is impracticable. In actual physical problems, there are characteristic lengths L and times T imposed on the system by the conditions of the problem (characteristic gradient lengths for the macroscopic properties of the gas, wavelengths and periods of sound waves propagated in it, and so on). It is then sufficient to follow the behaviour of the system over distances and times small compared with these L and T. That is, the physically infinitesimal volume and time elements need be small only in comparison with L and T. The initial conditions of the problem are also averaged over such elements.
 
-For a monatomic gas, the quantities \(\Gamma\) reduce to the three components of the momentum \(\mathbf{p}\), and from \eqref{eq:2.8} the functions \(w'\) in the collision integral can be replaced by \(w = w'(\mathbf{p}',\allowbreak \mathbf{p}_1'; \mathbf{p},\allowbreak \mathbf{p}_1)\). Then, expressing this function in terms of the differential collision cross-section \(d\sigma\) by \(wd^3 p' d^3 p_1' = v_{\text{rel}} d\sigma\) (where \(v_{\text{rel}} = |\mathbf{v} - \mathbf{v}_1|\); see \eqref{eq:2.2}), we find
+For a monatomic gas, the quantities \(\Gamma\) reduce to the three components of the momentum \(\mathbf{p}\), and from \eqref{eq:2.8} the functions \(w'\) in the collision integral can be replaced by \(w = w(\mathbf{p}',\allowbreak \mathbf{p}_1'; \mathbf{p},\allowbreak \mathbf{p}_1)\). Then, expressing this function in terms of the differential collision cross-section \(d\sigma\) by \(wd^3 p' d^3 p_1' = v_{\text{rel}} d\sigma\) (where \(v_{\text{rel}} = |\mathbf{v} - \mathbf{v}_1|\); see \eqref{eq:2.2}), we find
 \begin{equation*}\archiveformula{C (f) = \int v_{\mathrm{rel}} (f^{\prime} f_{1}^{\prime} - f f_{1}) d \sigma d^{3} p_{1}.}\tag{3.9}\label{eq:3.9}\end{equation*}
-
 The function \(w\), and therefore the cross-section \(d\sigma\) defined by \eqref{eq:2.2}, contain delta-function factors which express the conservation laws for momentum and energy, as a result of which the variables \(\mathbf{p}_1, \mathbf{p}'\) and \(\mathbf{p}_1'\) (for a given \(\mathbf{p}\) ) are not in fact independent. However, when the collision integral is expressed in the form \eqref{eq:3.9}, we can suppose that these delta functions have been removed by appropriate integrations; then \(d\sigma\) will be the ordinary scattering cross-section, depending (for a given \(v_{\mathrm{rel}}\) ) only on the scattering angle.
 
-For a qualitative treatment of transport phenomena in gases, the collision integral is roughly estimated by means of the mean free path l, an average distance traversed by a molecule between two successive collisions. † It has, of course, only qualitative significance; even its definition varies according to which transport phenomenon is under consideration.
+For a qualitative treatment of transport phenomena in gases, the collision integral is roughly estimated by means of the mean free path \(l\), an average distance traversed by a molecule between two successive collisions.\footnote{This concept is due to R. Clausius (1858).} It has, of course, only qualitative significance; even its definition varies according to which transport phenomenon is under consideration.
 
-†This concept is due to R. Clausius (1858).
+% Attached to mean free path.
 
 % Source PDF p. 20
 The mean free path can be expressed in terms of the collision cross-section \(\sigma\) and the number density \(N\) of molecules in the gas. If a molecule travels a unit distance in its path, it collides with the molecules present in a volume \(\sigma\) (that of a cylinder with cross-sectional area \(\sigma\) and unit length), the number of which is \(\sigma N\). Hence
 \begin{equation*}\archiveformula{l \sim 1 / N \sigma .}\tag{3.10}\label{eq:3.10}\end{equation*}
-
 The collision cross-section \(\sigma \sim d^2\), where \(d\) is the dimension of the molecule. With \(N \sim 1 / \bar{r}^3\), \(\bar{r}\) being the mean distance between molecules, we find
 \begin{equation*}\archiveformula{l \sim \bar{r} (\bar{r} / d)^{2} = d (\bar{r} / d)^{3}.}\tag{3.11}\label{eq:3.11}\end{equation*}
-
 Since in a gas \(\bar{r} \gg d\), the mean free path \(l \gg \bar{r}\).
 
 The ratio \(\tau \sim l / \bar{v}\) is called the mean free time. For a rough estimate of the collision integral, we can put
 \begin{equation*}\archiveformula{C (f) \sim - (f - f_{0}) / \tau \sim - (\bar{v} / l) (f - f_{0}).}\tag{3.12}\label{eq:3.12}\end{equation*}
-
 By writing the difference \(f - f_0\) in the numerator we have taken account of the fact that the collision integral is zero for the equilibrium distribution function. The minus sign in \eqref{eq:3.12} expresses the fact that collisions are the mechanism for reaching statistical equilibrium, i.e. they tend to reduce the deviation of the distribution function from its equilibrium form. In this sense, \(\tau\) acts as a relaxation time for the establishment of equilibrium in each volume element of the gas.

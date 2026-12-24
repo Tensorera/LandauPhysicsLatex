@@ -3,34 +3,33 @@
 % Source PDF p. 24
 The integral
 \begin{equation*}\archiveformula{\Gamma = \oint \mathbf{v} \cdot d \mathbf{l},}\end{equation*}
-taken along some closed contour, is called the velocity circulation round that contour. Let us consider a closed contour drawn in the fluid at some instant. We suppose it to be a "fluid contour", i.e. composed of the fluid particles that lie on it. In the course of time these particles move about, and the contour moves with them. Let us investigate what happens to the velocity circulation. In other words, let us calculate the time derivative
-\begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} \oint \mathbf{v} \cdot \mathrm{d} \mathbf{l}.}\end{equation*}
+taken along some closed contour, is called the velocity circulation round that contour.
 
+Let us consider a closed contour drawn in the fluid at some instant. We suppose it to be a "fluid contour", i.e. composed of the fluid particles that lie on it. In the course of time these particles move about, and the contour moves with them. Let us investigate what happens to the velocity circulation. In other words, let us calculate the time derivative
+\begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} \oint \mathbf{v} \cdot \mathrm{d} \mathbf{l}.}\end{equation*}
 We have written here the total derivative with respect to time, since we are seeking the change in the circulation round a “fluid contour” as it moves about, and not round a contour fixed in space.
 
-To avoid confusion, we shall temporarily denote differentiation with respect to the coordinates by the symbol \(\delta\), retaining the symbol \(d\) for differentiation with respect to time. Next, we notice that an element \(dl\) of the length of the contour can be written as the difference \(\delta r\) between the position vectors \(r\) of the points at the ends of the element. Thus we write the velocity circulation as \(\oint v \cdot \delta r\). In differentiating this integral with respect to time, it must be borne in mind that not only the velocity but also the contour itself (i.e. its shape) changes. Hence, on taking the time differentiation under the integral sign, we must differentiate not only \(v\) but also \(\delta r\):
+To avoid confusion, we shall temporarily denote differentiation with respect to the coordinates by the symbol \(\delta\), retaining the symbol \(d\) for differentiation with respect to time. Next, we notice that an element \(\mathrm d\mathbf l\) of the length of the contour can be written as the difference \(\delta\mathbf r\) between the position vectors \(\mathbf r\) of the points at the ends of the element. Thus we write the velocity circulation as \(\oint\mathbf v\cdot\delta\mathbf r\). In differentiating this integral with respect to time, it must be borne in mind that not only the velocity but also the contour itself (i.e. its shape) changes. Hence, on taking the time differentiation under the integral sign, we must differentiate not only \(\mathbf v\) but also \(\delta\mathbf r\):
 \begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} \oint \mathbf{v} \cdot \delta \mathbf{r} = \oint \frac{\mathrm{d} \mathbf{v}}{\mathrm{d} t} \cdot \delta \mathbf{r} + \oint \mathbf{v} \cdot \frac{\mathrm{d} \delta \mathbf{r}}{\mathrm{d} t}.}\end{equation*}
 
 % Source PDF p. 25
 Since the velocity v is just the time derivative of the position vector r, we have
 \begin{equation*}\archiveformula{\mathbf{v} \cdot \frac{\mathrm{d} \delta \mathbf{r}}{\mathrm{d} t} = \mathbf{v} \cdot \delta \frac{\mathrm{d} \mathbf{r}}{\mathrm{d} t} = \mathbf{v} \cdot \delta \mathbf{v} = \delta(\frac{1}{2} v^{2}).}\end{equation*}
-
 The integral of a total differential along a closed contour, however, is zero. The second integral therefore vanishes, leaving
 \begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} \oint \mathbf{v} \cdot \delta \mathbf{r} = \oint \frac{\mathrm{d} \mathbf{v}}{\mathrm{d} t} \cdot \delta \mathbf{r}.}\end{equation*}
 
 It now remains to substitute for the acceleration dv/dt its expression from \eqref{eq:2.9}:
 \begin{equation*}\archiveformula{\mathrm{d} \mathbf{v} / \mathrm{d} t = - \operatorname{grad} w.}\end{equation*}
-
 Using Stokes' formula, we then have
-\begin{equation*}\archiveformula{\oint \frac{\mathrm{d} \mathbf{v}}{\mathrm{d} t} \cdot \delta \mathbf{r} = \oint \operatorname{curl} \left(\frac{\mathrm{d} \mathbf{v}}{\mathrm{d} t}\right), \delta \mathbf{f} = 0,}\end{equation*}
-since curl grad \(w \equiv 0\). Thus, going back to our previous notation, we find†
+\begin{equation*}\archiveformula{\oint \frac{\mathrm{d} \mathbf{v}}{\mathrm{d} t} \cdot \delta \mathbf{r} = \int_{S}\operatorname{curl}\left(\frac{\mathrm d\mathbf v}{\mathrm dt}\right)\cdot\mathrm d\mathbf f = 0,}\end{equation*}
+where \(S\) spans the contour, and \(\operatorname{curl}\operatorname{grad}w=0\). Thus, going back to our previous notation, we find\footnote{This result also holds in a uniform gravitational field. The acceleration is the gradient of a single-valued potential with a minus sign.}
 \begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} \oint \mathbf{v} \cdot \mathrm{d} \mathbf{l} = 0,}\end{equation*}
 or
 \begin{equation*}\archiveformula{\oint \mathbf{v} \cdot d \mathbf{l} = \text{ constant }.}\tag{8.1}\label{eq:8.1}\end{equation*}
 
 We have therefore reached the conclusion that, in an ideal fluid, the velocity circulation round a closed “fluid” contour is constant in time (Kelvin's theorem (1869) or the law of conservation of circulation).
 
-It should be emphasized that this result has been obtained by using Euler's equation in the form \eqref{eq:2.9}, and therefore involves the assumption that the flow is isentropic. The theorem does not hold for flows which are not isentropic. ‡
+It should be emphasized that this result has been obtained by using Euler's equation in the form \eqref{eq:2.9}, and therefore involves the assumption that the flow is isentropic. In a general non-isentropic flow, pressure and density gradients need not be parallel and circulation can change\footnote{More generally, the circulation is conserved if \(p=p(\rho)\) and the body force per unit mass derives from a single-valued potential. The pressure term then has the form \(-\operatorname{grad}\int^{\rho}(\mathrm dp/\mathrm d\tilde\rho)\,\mathrm d\tilde\rho/\tilde\rho\).}.
 
 By applying Kelvin's theorem to an infinitesimal closed contour \(\delta C\) and transforming the integral according to Stokes' theorem, we get
 \begin{equation*}\archiveformula{\oint \mathbf{v} \cdot d \mathbf{l} = \int \operatorname{curl} \mathbf{v} \cdot d \mathbf{f} \cong \delta \mathbf{f} \cdot \operatorname{curl} \mathbf{v} = \text{ constant },}\tag{8.2}\label{eq:8.2}\end{equation*}

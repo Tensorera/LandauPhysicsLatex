@@ -10,23 +10,17 @@
 
 因为 \(\delta F = \frac{1}{4\pi}\pmb {E}\cdot \delta \pmb {D},\) 因此我们有
 \begin{equation*}\archiveformula{\delta \mathcal{F} = \frac{1}{4 \pi} \int(\boldsymbol{E} \cdot \delta \boldsymbol{D} - \mathfrak{C} \cdot \delta \mathfrak{C}) \mathrm{d} V.}\end{equation*}
-
 这个表达式可以恒等地改写成以下形式:
 \begin{equation*}\archiveformula{\begin{array}{r l} & {\delta \mathcal{F} = \frac{1}{4 \pi} \int(\boldsymbol{D} - \boldsymbol{\mathfrak{C}}) \cdot \delta \boldsymbol{\mathfrak{C}} \mathrm{d} V +} \\ & {\qquad \frac{1}{4 \pi} \int \boldsymbol{E} \cdot (\delta \boldsymbol{D} - \delta \boldsymbol{\mathfrak{C}}) \mathrm{d} V - \frac{1}{4 \pi} \int(\boldsymbol{D} - \boldsymbol{E}) \cdot \delta \boldsymbol{\mathfrak{C}} \mathrm{d} V.} \end{array}}\tag{11.2}\label{eq:11.2}\end{equation*}
-
 在上式右端的第一个积分内, 我们写出 \(\delta \mathfrak{C} = -\operatorname{grad} \delta \varphi_0\) ( \(\varphi_0\) 是电场 \(\mathfrak{C}\) 的电势), 并对它作分部积分;
 \begin{equation*}\archiveformula{\int \mathrm{grad} \delta \varphi_{0} \cdot (\boldsymbol{D} - \mathfrak{C}) \mathrm{d} V = \oint \delta \varphi_{0} (\boldsymbol{D} - \mathfrak{C}) \cdot \mathrm{d} \boldsymbol{f} - \int \delta \varphi_{0} \mathrm{div} (\boldsymbol{D} - \mathfrak{C}) \mathrm{d} V.}\end{equation*}
-
 容易看出, 等式右端的两个积分变成零. 对于体积分, 可以从方程 \(\operatorname{div} D = 0\) 和 \(\operatorname{div} \mathfrak{C} = 0\) 直接得到, 介电体内的场和真空内的场分别满足这些方程. 第一个积分对产生场的导体表面和无穷远表面进行. 如通常一样, 后一积分变成零, 而在每一导体上, \(\delta \varphi_0 =\) 常数, 于是
 \begin{equation*}\archiveformula{\oint \delta \varphi_{0} (\boldsymbol{D} - \boldsymbol{\mathfrak{C}}) \cdot \mathrm{d} \boldsymbol{f} = \delta \varphi_{0} \oint (\boldsymbol{D} - \boldsymbol{\mathfrak{C}}) \cdot \mathrm{d} \boldsymbol{f}.}\end{equation*}
-
 但是, 按照定义, 场 \(\mathfrak{C}\) 和电感应强度为 \(D\) 的电场 \(\pmb{E}\) 是由同一场源产生的 (也就是由总电荷为 \(e\) 的同一类导体所产生的). 因此, 两个积分 \(\oint D_n\mathrm{d}f\) 和 \(\oint \mathfrak{C}_n\mathrm{d}f\) 都等于同一数值 \(4\pi e\), 因而它们的差值等于零.
 
 由类似的方式可以证明，\eqref{eq:11.2}式的右端的第二项也等于零(为此，在第二项内代入 \(E = -\mathrm{grad}\varphi\) ，并进行相同的变换).最后得到
 \begin{equation*}\archiveformula{\delta \mathcal{F} = - \frac{1}{4 \pi} \int(\boldsymbol{D} - \boldsymbol{E}) \delta \mathfrak{C} \mathrm{d} V = - \int \boldsymbol{P} \cdot \delta \mathfrak{C} \mathrm{d} V.}\tag{11.3}\label{eq:11.3}\end{equation*}
-
 值得注意的是, 在这个表达式里, 积分只对介电体所占据的体积进行, 因为在介电体外, P = 0.
-
 \archivenote{① 我们注意到, 从 \(F\) 内减去 \(E^2 / 8\pi\) 是没有意义的, 因为电场 \(\pmb{E}\) 由于介电体的出现发生了变化, 因此, 根本不能把差值 \(F - (E^2 / 8\pi)\) 看作是这种介电体的自由能密度.}
 
 % Source PDF p. 82
@@ -41,34 +35,27 @@
 
 我们注意到, 上面的式子也可以从普遍的统计力学公式
 \begin{equation*}\archiveformula{\overline{{\frac{\partial \hat{\mathcal{H}}}{\partial \lambda}}} = \left(\frac{\partial \mathcal{F}}{\partial \lambda}\right)_{T}}\end{equation*}
-
 直接得到, 其中 \(\hat{\mathcal{H}}\) 是组成物体的粒子系统的哈密顿量, 而 \(\lambda\) 是表征物体外部条件的某一参量 (参见本教程第五卷中的 (11.4), \eqref{eq:15.11} 式). 对于处在均匀外电场 \(\mathfrak{C}\) 中的物体, 哈密顿量包含 \(-\mathfrak{C} \cdot \hat{\mathcal{P}}\) 项, 其中 \(\hat{\mathcal{P}}\) 是偶极矩算符, 选择 \(\mathfrak{C}\) 作为参量 \(\lambda\), 我们就得到所求的公式.
 
 如果 \(\pmb{D}\) 和 \(\pmb{E}\) 的关系是线性的, 即 \(D = \varepsilon E\), 则以相似的方式, 不但可以显式地算出变分 \(\delta \mathcal{F}\), 而且也可以算出 \(\mathcal{F}\) 本身. 我们有
 \begin{equation*}\archiveformula{\mathcal{F} - \mathcal{F}_{0} = \int \frac{\boldsymbol{E} \cdot \boldsymbol{D} - \mathfrak{C}^{2}}{8 \pi} \mathrm{d} V.}\end{equation*}
-
 这个表达式可以恒等地改写成以下形式:
 \begin{equation*}\archiveformula{\mathcal{F} - \mathcal{F}_{0} = \frac{1}{8 \pi} \int(\boldsymbol{E} + \mathfrak{C}) \cdot (\boldsymbol{D} - \mathfrak{C}) \mathrm{d} V - \frac{1}{8 \pi} \int \mathfrak{C} \cdot (\boldsymbol{D} - \boldsymbol{E}) \mathrm{d} V.}\end{equation*}
-
 令等式右端第一项内的 \(E + C = -\text{grad}(\varphi + \varphi_{0})\) 并进行和上面完全相似的变换, 可以证明这一项等于零. 因此, 我们得到
 \begin{equation*}\archiveformula{\mathcal{F} - \mathcal{F}_{0} (V, T) = - \frac{1}{2} \int \mathfrak{C} \cdot P \mathrm{d} V.}\tag{11.7}\label{eq:11.7}\end{equation*}
-
 % Source PDF p. 83
 特别是, 在均匀外电场内
 \begin{equation*}\archiveformula{\mathcal{F} - \mathcal{F}_{0} (V, T) = - \frac{1}{2} \mathfrak{C} \cdot \mathcal{P}.}\tag{11.8}\label{eq:11.8}\end{equation*}
-
 如果注意到由于全部的场方程均是线性的 (当 \(D = \varepsilon E\) 时), 因而电偶极矩 \(\mathcal{P}\) 也应当是 \(\mathfrak{C}\) 的线性函数, 则直接积分关系式 \eqref{eq:11.3} 也可以得到上面的等式.
 
 \(\mathcal{P}\) 和 \(\mathfrak{c}\) 的分量间的线性关系, 可以写成下面的形式:
 \begin{equation*}\archiveformula{\mathcal{P}_{i} = V \alpha_{i k} \mathfrak{C}_{k},}\tag{11.9}\label{eq:11.9}\end{equation*}
-
 同我们对导体所做过的相似 (\hyperref[sec:2]{\S~2}). 不过与导体不同的是, 介电体的 “极化率” 不仅与它的形状有关, 而且也与它的介电常量有关. 从关系式 \eqref{eq:11.6} 可以直接得出张量 \(\alpha_{ik}\) 的对称性 (\hyperref[sec:2]{\S~2} 中已提到过); 只需注意到二阶导数
 \begin{equation*}\archiveformula{\frac{\partial^{2} \mathcal{F}}{\partial \mathfrak{C}_{k} \partial \mathfrak{C}_{i}} = - \frac{\partial \mathcal{P}_{i}}{\partial \mathfrak{C}_{k}} = - V \alpha_{i k}}\end{equation*}
 和取微商的顺序无关.
 
 \eqref{eq:11.7} 式还可以在 \(\varepsilon\) 近于 1, 也就是介电常量 \(\varkappa = (\varepsilon - 1) / (4\pi)\) 很小的重要情况下进一步简化. 在这种情况下, 计算能量时可以略去由于介电体的出现所引起的场畸变, 即可令
 \begin{equation*}\archiveformula{\boldsymbol{P} = \varkappa \boldsymbol{E} \approx \varkappa \mathfrak{C}.}\end{equation*}
-
 于是
 \begin{equation*}\archiveformula{\mathcal{F} - \mathcal{F}_{0} = - \frac{\varkappa}{2} \int \mathfrak{C}^{2} \mathrm{d} V.}\tag{11.10}\label{eq:11.10}\end{equation*}
 其中积分对介电体的体积进行. 在均匀电场内, 偶极矩 \(\mathcal{P} = V\kappa \mathfrak{C}\), 而自由能为
@@ -76,8 +63,6 @@
 
 在 D 对 E 为任意关系的普遍情况下, 得不到 \eqref{eq:11.7} 和 \eqref{eq:11.8} 那样的简单表达式. 于是, 为了算出 F, 可利用下面的公式:
 \begin{equation*}\archiveformula{\mathcal{F} = \int \left(F - \frac{\widetilde {\mathbf{C}}^{2}}{8 \pi}\right) \mathrm{d} V = \int \left[ F - \frac{\pmb {E} \cdot \pmb {D}}{8 \pi} - \frac{1}{2} \pmb {P} \cdot \widetilde {\mathbf{C}} \right] \mathrm{d} V,}\tag{11.12}\label{eq:11.12}\end{equation*}
-
 这个公式的推导, 在进行了前面的计算以后已很明显. 实际上, 上式中前后两个积分的被积函数表达式相差一个量
 \begin{equation*}\archiveformula{- \frac{\boldsymbol{E} \cdot \boldsymbol{D}}{8 \pi} - \frac{\mathfrak{C} \cdot \boldsymbol{P}}{2} + \frac{\mathfrak{C}^{2}}{8 \pi} = - \frac{1}{8 \pi} (\boldsymbol{D} - \mathfrak{C}) \cdot (\boldsymbol{E} + \mathfrak{C});}\end{equation*}
-
 在作了代换 \(E = -\nabla \varphi,\allowbreak C = -\nabla \varphi_{0}\) 并对全空间积分后，结果为零。我们注意到，在 \eqref{eq:11.12} 式中，如同在 \eqref{eq:11.7} 式中一样，第二个积分中被积函数的表达式在介电体之外为零（该处 \(P = 0, F = \frac{E^{2}}{8\pi}\) ），因此积分只对物体的体积进行。

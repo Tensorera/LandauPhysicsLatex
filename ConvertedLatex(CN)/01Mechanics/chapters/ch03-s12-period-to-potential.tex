@@ -2,9 +2,8 @@
 
 % Source PDF p. 40
 现在让我们来研究这样的问题,当一个质点在场中振动时,通过振动周期
-
 % Source PDF p. 41
-\(T\) 与能量 \(E\) 的关系在多大程度上可以确定该场的势能 \(U(x)\) 的形式. 从数学的角度看, 这是求解积分方程\eqref{eq:11.5}, 其中 \(U(x)\) 是未知函数, 而 \(T(E)\) 是已知函数.
+\(T\) 与能量 \(E\) 的关系在多大程度上可以确定该场的势能 \(U(x)\) 的形式. 从数学的角度看, 这是求解积分方程\termEN{integral equation}\eqref{eq:11.5}, 其中 \(U(x)\) 是未知函数, 而 \(T(E)\) 是已知函数.
 
 我们先不考虑积分方程是否存在不符合下述条件的解的问题,假定所求函数 \(U(x)\) 在所考虑的空间区域中只有一个极小值.为了方便起见,我们假设势能极小值等于零,并将坐标原点选在势能极小值处(\hyperref[fig:7]{图7}).
 
@@ -17,12 +16,11 @@
 
 将这个方程两边除以 \(\sqrt{\alpha-E}\) ，其中 \(\alpha\) 是参数，然后对E从零到 \(\alpha\) 积分：
 \begin{equation*}\archiveformula{\int_{0}^{\alpha} \frac{T (E) \mathrm{d} E}{\sqrt{\alpha - E}} = \sqrt{2 m} \int_{0}^{\alpha} \int_{0}^{E} \left(\frac{\mathrm{d} x_{2} (U)}{\mathrm{d} U} - \frac{\mathrm{d} x_{1} (U)}{\mathrm{d} U}\right) \frac{\mathrm{d} U \mathrm{d} E}{\sqrt{(\alpha - E) (E - U)}},}\end{equation*}
-或者改变积分顺序写成
+或者改变积分顺序\termEN{order of integration}写成
 \begin{equation*}\archiveformula{\int_{0}^{\alpha} \frac{T (E) \mathrm{d} E}{\sqrt{\alpha - E}} = \sqrt{2 m} \int_{0}^{\alpha} \left(\frac{\mathrm{d} x_{2} (U)}{\mathrm{d} U} - \frac{\mathrm{d} x_{1} (U)}{\mathrm{d} U}\right) \mathrm{d} U \int_{U}^{\alpha} \frac{\mathrm{d} E}{\sqrt{(\alpha - E) (E - U)}}.}\end{equation*}
 
 对 E 的积分是初等积分, 其值等于 \(\pi\). 而对 U 的积分是平凡的, 则有
 \begin{equation*}\archiveformula{\int_{0}^{\alpha} \frac{T (E) \mathrm{d} E}{\sqrt{\alpha - E}} = \pi \sqrt{2 m} [ x_{2} (\alpha) - x_{1} (\alpha) ]}\end{equation*}
-
 (计算中已考虑到 \(x_{2}(0)=x_{1}(0)=0\) ). 将 \(\alpha\) 替换为 U, 最终得
 % Source PDF p. 42
 \begin{equation*}\archiveformula{x_{2} (U) - x_{1} (U) = \frac{1}{\pi \sqrt{2 m}} \int_{0}^{U} \frac{T (E) \mathrm{d} E}{\sqrt{U - E}}.}\tag{12.1}\label{eq:12.1}\end{equation*}

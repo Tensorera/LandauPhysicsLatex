@@ -6,31 +6,27 @@
 
 应用众所周知的矢量分析公式
 \begin{equation*}\archiveformula{\operatorname{div} (\boldsymbol{a} \times \boldsymbol{b}) = \boldsymbol{b} \cdot \operatorname{rot} \boldsymbol{a} - \boldsymbol{a} \cdot \operatorname{rot} \boldsymbol{b},}\end{equation*}
-
 我们改写这个方程如下：
 \begin{equation*}\archiveformula{\frac{1}{2 c} \frac{\partial}{\partial t} (E^{2} + H^{2}) = - \frac{4 \pi}{c} \pmb {j} \cdot \pmb {E} - \operatorname{div} (\pmb {E} \times \pmb {H}),}\end{equation*}
 % Source PDF p. 98
 或
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} \left(\frac{E^{2} + H^{2}}{8 \pi}\right) = - \boldsymbol{j} \cdot \boldsymbol{E} - \operatorname{div} \boldsymbol{S}.}\tag{31.1}\label{eq:31.1}\end{equation*}
-
 矢量
 \begin{equation*}\archiveformula{\pmb {S} = \frac{c}{4 \pi} \pmb {E} \times \pmb {H}}\tag{31.2}\label{eq:31.2}\end{equation*}
-
-称为坡印亭矢量.
+称为坡印亭矢量\termEN{Poynting vector}.
 
 将\eqref{eq:31.1}在一个体积上积分，并对右边第二项应用高斯定理，则我们得到
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} \int \frac{E^{2} + H^{2}}{8 \pi} \mathrm{d} V = - \int \boldsymbol{j} \cdot \boldsymbol{E} \mathrm{d} V - \oint \boldsymbol{S} \cdot \mathrm{d} \boldsymbol{f}.}\tag{31.3}\label{eq:31.3}\end{equation*}
 
 假如积分遍及整个空间，那么，面积分就等于零（因为在无穷远处场为零）。此外，我们可以用对所有电荷求和的式子 \(\sum e\pmb{v}\cdot \pmb{E}\) 来表示积分 \(\int j\cdot E\mathrm{d}V\) 并按\eqref{eq:17.7}式，将
 \begin{equation*}\archiveformula{e \pmb {v} \cdot \pmb {E} = \frac{\mathrm{d}}{\mathrm{d} t} \mathcal{E}_{\mathrm{kin}}}\end{equation*}
-
 代入，那么\eqref{eq:31.3}式化为
 \begin{equation*}\archiveformula{\frac{\mathrm{d}}{\mathrm{d} t} \left\{\int \frac{E^{2} + H^{2}}{8 \pi} \mathrm{d} V + \sum \mathcal{E}_{\mathrm{kin}} \right\} = 0.}\tag{31.4}\label{eq:31.4}\end{equation*}
 
 因此，对于一个包括电磁场及场内粒子的封闭系统，上面方程括号内的量是守恒的。括号内的第二项是全部粒子的动能（还包括静能；见 \hyperref[sec:17]{\S~17} 的脚注），因而第一项就是场本身的能量。因此，我们称
 \begin{equation*}\archiveformula{W = \frac{E^{2} + H^{2}}{8 \pi}}\tag{31.5}\label{eq:31.5}\end{equation*}
-为电磁场的能量密度；它是场在每单位体积内的能量.
+为电磁场的能量密度\termEN{energy density}；它是场在每单位体积内的能量.
 
 假如我们在任何一个有限体积上积分，那么，\eqref{eq:31.3}式中的面积分一般不等于零，因而我们可以将这个方程写成下面的形式：
 \begin{equation*}\archiveformula{\frac{\partial}{\partial t} \left\{\int \frac{E^{2} + H^{2}}{8 \pi} \mathrm{d} V + \sum \mathcal{E}_{\mathrm{kin}} \right\} = - \oint \boldsymbol{S} \cdot \mathrm{d} \boldsymbol{f},}\tag{31.6}\label{eq:31.6}\end{equation*}
-其中括号内的第二项的求和仅涉及所考虑的体积内的各粒子. 上式的左边是场与粒子的总能量在单位时间内的变化. 因此, 积分 \(\oint S \cdot \mathrm{d}f\) 必须认为是经过包围给定体积的曲面的场的能流, 因而坡印亭矢量 \(S\) 就是这个能流密度——在单位时间内流过曲面的单位面积的场能量\footnote{我们假定，在那一时刻，所研究体积之表面本身上无粒子，如果不是这样，那么，在右边应当包括穿过曲面的粒子输运的能流.}.
+其中括号内的第二项的求和仅涉及所考虑的体积内的各粒子. 上式的左边是场与粒子的总能量在单位时间内的变化. 因此, 积分 \(\oint S \cdot \mathrm{d}f\) 必须认为是经过包围给定体积的曲面的场的能流\termEN{energy flux}, 因而坡印亭矢量 \(S\) 就是这个能流密度\termEN{energy flux density}——在单位时间内流过曲面的单位面积的场能量\footnote{我们假定，在那一时刻，所研究体积之表面本身上无粒子，如果不是这样，那么，在右边应当包括穿过曲面的粒子输运的能流.}.

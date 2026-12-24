@@ -7,10 +7,9 @@ According to the formulas for the retarded potentials, the field at the point of
 % Source PDF p. 173
 time. Then the time \(t'\) is determined by the equation
 \begin{equation*}\archiveformula{t^{\prime} + \frac{R (t^{\prime})}{c} = t.}\tag{63.1}\label{eq:63.1}\end{equation*}
+Whenever an emission event exists, its retarded time \(t^{\prime}\) is unique.\footnote{The roots are intersections of the charge’s world line with the past light cone of the observation event (\hyperref[sec:2]{\S~2}). More explicitly, the derivative of \(t^{\prime}+R(t^{\prime})/c\) with respect to \(t^{\prime}\) is \(1-\mathbf n\cdot\mathbf v/c>0\), where \(\mathbf n=\mathbf R/R\). Hence two distinct retarded times cannot reach the same event. Existence requires the past light cone to meet the source trajectory.}
 
-For each value of t this equation has just one root \(t'\).\footnote{This point is obvious but it can be verified directly. To do this we choose the field point P and the time of observation t as the origin O of the four-dimensional coordinate system and construct the light cone (\hyperref[sec:2]{\S~2}) with its vertex at O. The lower half of the cone, containing the absolute past (with respect to the event O), is the geometrical locus of world points such that signals sent from them reach O. The points in which this hypersurface intersects the world line of the charge are precisely the roots of \eqref{eq:63.1}. But since the velocity of a particle is always less than the velocity of light, the inclination of its world line relative to the time axis is everywhere less than the slope of the light cone. It then follows that the world line of the particle can intersect the lower half of the light cone in only one point.}
-
-In the system of reference in which the particle is at rest at time \(t'\), the potential at the point of observation at time t is just the Coulomb potential,
+In the instantaneous rest frame at the retarded event, the point-source integration described in the problem below gives a unit retardation Jacobian and zero current at that event. The potentials there are
 \begin{equation*}\archiveformula{\phi = \frac{e}{R (t^{\prime})}, \quad \mathbf{A} = 0.}\tag{63.2}\label{eq:63.2}\end{equation*}
 
 The expressions for the potentials in an arbitrary reference system can be found directly by finding a four-vector which for v = 0 coincides with the expressions just given for \(\phi\) and A. Noting that, according to \eqref{eq:63.1}, \(\phi\) in \eqref{eq:63.2} can also be written in the form
@@ -19,23 +18,20 @@ we find that the required four-vector is:
 \begin{equation*}\archiveformula{A^{i} = e \frac{u^{i}}{R_{k} u^{k}},}\tag{63.3}\label{eq:63.3}\end{equation*}
 where \(u^{k}\) is the four-velocity of the charge, \(R^{k} = [c(t - t'),\allowbreak \mathbf{r} - \mathbf{r}']\), where \(x', y', z', t'\) are related by the equation \eqref{eq:63.1}, which in four-dimensional form is
 \begin{equation*}\archiveformula{R_{k} R^{k} = 0.}\tag{63.4}\label{eq:63.4}\end{equation*}
-
 Now once more transforming to three-dimensional notation, we obtain, for the potentials of the field produced by an arbitrarily moving point charge, the following expressions:
 \begin{equation*}\archiveformula{\phi = \frac{e}{\left(R - \frac{\mathbf{v} \cdot \mathbf{R}}{c}\right)}, \quad \mathbf{A} = \frac{e \mathbf{v}}{c \left(R - \frac{\mathbf{v} \cdot \mathbf{R}}{c}\right)},}\tag{63.5}\label{eq:63.5}\end{equation*}
 where R is the radius vector, taken from the point where the charge is located to the point of observation P, and all the quantities on the right sides of the equations must be evaluated at the time \(t'\), determined from \eqref{eq:63.1}. The potentials of the field, in the form \eqref{eq:63.5}, are called the Lienard–Wiechert potentials.
 
 To calculate the intensities of the electric and magnetic fields from the formulas
 \begin{equation*}\archiveformula{\mathbf{E} = - \frac{1}{c} \frac{\partial \mathbf{A}}{\partial t} - \operatorname{grad} \phi , \quad \mathbf{H} = \operatorname{curl} \mathbf{A},}\end{equation*}
-we must differentiate \(\phi\) and A with respect to the coordinates x, y, z of the point, and the time t of observation. But the formulas \eqref{eq:63.5} express the potentials as functions of \(t'\), and only through the relation \eqref{eq:63.1} as implicit functions of x, y, z, t. Therefore to calculate the
+we must differentiate \(\phi\) and A with respect to the coordinates x, y, z of the point, and the time t of observation. In \eqref{eq:63.5}, the observation coordinates occur explicitly through \(\mathbf R\) and implicitly through the retarded time in \eqref{eq:63.1}. Therefore to calculate the
 % Source PDF p. 174
 required derivatives we must first calculate the derivatives of \(t'\). Differentiating the relation \(R(t') = c(t - t')\) with respect to t, we get
 \begin{equation*}\archiveformula{\frac{\partial R}{\partial t} = \frac{\partial R}{\partial t^{\prime}} \frac{\partial t^{\prime}}{\partial t} = - \frac{\mathbf{R} \cdot \mathbf{v}}{R} \frac{\partial t^{\prime}}{\partial t} = c \left(1 - \frac{\partial t^{\prime}}{\partial t}\right).}\end{equation*}
-
 (The value of \(\partial R / \partial t'\) is obtained by differentiating the identity \(R^2 = \mathbf{R}^2\) and substituting \(\partial \mathbf{R}(t') / \partial t' = -\mathbf{v}(t')\). The minus sign is present because \(\mathbf{R}\) is the radius vector from the charge \(e\) to the point \(P\), and not the reverse.)
 
 Thus,
 \begin{equation*}\archiveformula{\frac{\partial t^{\prime}}{\partial t} = \frac{1}{1 - \frac{\mathbf{v} \cdot \mathbf{R}}{R c}}.}\tag{63.6}\label{eq:63.6}\end{equation*}
-
 Similarly, differentiating the same relation with respect to the coordinates, we find
 \begin{equation*}\archiveformula{\operatorname{grad} t^{\prime} = - \frac{1}{c} \operatorname{grad} R (t^{\prime}) = - \frac{1}{c} \left(\frac{\partial R}{\partial t^{\prime}} \operatorname{grad} t^{\prime} + \frac{\mathbf{R}}{R}\right),}\end{equation*}
 so that
@@ -44,14 +40,13 @@ so that
 With the aid of these formulas, there is no difficulty in carrying out the calculation of the fields E and H. Omitting the intermediate calculations, we give the final results:
 \begin{equation*}\archiveformula{\mathbf{E} = e \frac{1 - \frac{v^{2}}{c^{2}}}{\left(R - \frac{\mathbf{R} \cdot \mathbf{v}}{c}\right)^{3}} \left(\mathbf{R} - \frac{\mathbf{v}}{c} R\right) + \frac{e}{c^{2} \left(R - \frac{\mathbf{R} \cdot \mathbf{v}}{c}\right)^{3}} \mathbf{R} \times \left\{\left(\mathbf{R} - \frac{\mathbf{v}}{c} R\right) \times \dot{\mathbf{v}} \right\},}\tag{63.8}\label{eq:63.8}\end{equation*}
 \begin{equation*}\archiveformula{\mathbf{H} = \frac{1}{R} \mathbf{R} \times \mathbf{E}.}\tag{63.9}\label{eq:63.9}\end{equation*}
+Here, \(\dot{\mathbf v}=\mathrm{d}\mathbf v/\mathrm{d}t^{\prime}\); all quantities on the right sides of the equations refer to the time \(t'\). It is interesting to note that the magnetic field turns out to be everywhere perpendicular to the electric.
 
-Here, \(\dot{v} = \partial v / \partial t'\); all quantities on the right sides of the equations refer to the time \(t'\). It is interesting to note that the magnetic field turns out to be everywhere perpendicular to the electric.
-
-The electric field \eqref{eq:63.8} consists of two parts of different type. The first term depends only on the velocity of the particle (and not on its acceleration) and varies at large distances like \(1/R^{2}\). The second term depends on the acceleration, and for large R it varies like 1/R. Later ( \(\S\) 66) we shall see that this latter term is related to the electromagnetic waves radiated by the particle.
+The electric field \eqref{eq:63.8} consists of two parts of different type. The first term depends only on the velocity of the particle (and not on its acceleration) and varies at large distances like \(1/R^{2}\). The second term depends on the acceleration, and for large R it varies like 1/R. In \hyperref[sec:66]{\S~66} we shall see that this latter term is related to the electromagnetic waves radiated by the particle.
 
 As for the first term, since it is independent of the acceleration it must correspond to the field produced by a uniformly moving charge. In fact, for constant velocity the difference
 \begin{equation*}\archiveformula{\mathbf{R}_{t^{\prime}} - \frac{\mathbf{v}}{c} R_{t^{\prime}} = \mathbf{R}_{t^{\prime}} - \mathbf{v} (t - t^{\prime})}\end{equation*}
-is the distance \(R_{t}\) from the charge to the point of observation at precisely the moment of observation. It is also easy to show directly that
+is the displacement vector \(\mathbf R_t\) from the position of the charge at observation time to the observation point. It is also easy to show directly that
 \begin{equation*}\archiveformula{R_{t^{\prime}} - \frac{1}{c} \mathbf{R}_{t^{\prime}} \cdot \mathbf{v} = \sqrt{R_{t}^{2} - \frac{1}{c^{2}} (\mathbf{v} \times \mathbf{R}_{t})^{2}} = R_{t} \sqrt{1 - \frac{v^{2}}{c^{2}} \sin^{2} \theta_{t}},}\end{equation*}
 % Source PDF p. 175
 where \(\theta_{t}\) is the angle between \(\mathbf{R}_t\) and \(\mathbf{v}\). Consequently the first term in \eqref{eq:63.8} is identical with the expression \eqref{eq:38.8}.

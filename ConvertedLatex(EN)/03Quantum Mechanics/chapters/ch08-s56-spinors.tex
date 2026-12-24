@@ -1,7 +1,7 @@
 \setcounter{section}{55}\section{Spinors}\label{sec:56}
 
 % Source PDF p. 220
-When the spin is zero, the wave function has only one component, \(\psi(0)\). The effect of the spin operator is to reduce it to zero: \(\mathbf{s}\psi = 0\). The relation between \(\mathbf{s}\) and the operator of an infinitesimal rotation implies that the wave function of a particle with zero spin is invariant under rotation of the coordinate system, i.e. it is a scalar.
+When the spin is zero, the wave function has only one component, \(\psi(0)\). The effect of the spin operator is to reduce it to zero: \(\mathbf{s}\psi = 0\). The relation between \(\mathbf{s}\) and the operator of an infinitesimal rotation implies that the spin part of the wave function of a particle with zero spin is invariant under rotation of the coordinate system, i.e. it is a scalar.
 
 The wave function of a particle with spin \(\frac{1}{2}\) has two components, \(\psi(\frac{1}{2})\) and \(\psi(-\frac{1}{2})\). For convenience in later generalizations, we shall distinguish these components by the superscripts 1 and 2 respectively. The two-component quantity
 \begin{equation*}\archiveformula{\psi = \binom{\psi^{1}}{\psi^{2}} \equiv \binom{\psi (\frac{1}{2})}{\psi (- \frac{1}{2})}}\tag{56.1}\label{eq:56.1}\end{equation*}
@@ -9,7 +9,6 @@ is called a spinor.
 
 In any rotation of the coordinate system, the components of the spinor undergo a linear transformation:
 \begin{equation*}\archiveformula{\psi^{1^{\prime}} = a \psi^{1} + b \psi^{2}, \quad \psi^{2^{\prime}} = c \psi^{1} + d \psi^{2}.}\tag{56.2}\label{eq:56.2}\end{equation*}
-
 This may be written
 \begin{equation*}\archiveformula{\psi^{\lambda^{\prime}} = (\hat{U} \psi)^{\lambda}, \quad \hat{U} = \left( \begin{array}{c c} a & b \\ c & d \end{array} \right),}\tag{56.3}\label{eq:56.3}\end{equation*}
 where \(\hat{U}\) is the transformation matrix.\footnote{The notation \(\hat{U}\psi\) implies that the rows of the matrix \(\hat{U}\) are multiplied by the column \(\psi\).} Its elements are in general complex functions of the angles of rotation of the coordinate axes. They are connected by relations which follow directly from the physical conditions imposed on the spinor as the wave function of a particle.
@@ -19,51 +18,44 @@ Let us consider the bilinear form
 % Source PDF p. 221
 where \(\psi\) and \(\phi\) are two spinors. A simple calculation gives
 \begin{equation*}\archiveformula{\psi^{1^{\prime}} \phi^{2^{\prime}} - \psi^{2^{\prime}} \phi^{1^{\prime}} = (a d - b c) (\psi^{1} \phi^{2} - \psi^{2} \phi^{1}),}\end{equation*}
-i.e. \eqref{eq:56.4} is transformed into itself when the coordinate system is rotated. If, however, there is only one function which is transformed into itself, it can be regarded as corresponding to zero spin, and therefore must be a scalar, i.e. must remain unchanged when the coordinate system is rotated in any manner. Hence we have
+Thus the bilinear form \eqref{eq:56.4} spans a one-dimensional representation. In one dimension all rotation generators commute. Their angular momentum commutation rules therefore make every generator zero, and the continuous rotations leave the bilinear form unchanged. Hence
 \begin{equation*}\archiveformula{a d - b c = 1:}\tag{56.5}\label{eq:56.5}\end{equation*}
 the determinant of the transformation matrix is unity.\footnote{Such a transformation of two quantities is called a binary transformation.}
 
 Further relations follow from the requirement that the expression
 \begin{equation*}\archiveformula{\psi^{1} \psi^{1 *} + \psi^{2} \psi^{2 *},}\tag{56.6}\label{eq:56.6}\end{equation*}
-which determines the probability of finding the particle at a given point in space, should be a scalar. A transformation which leaves unchanged the sum of the squared moduli of the quantities is a unitary transformation, i.e. we must have \(\dot{U}^{+} = \dot{U}^{-1}\) (see \hyperref[sec:12]{\S~12}). With the condition \eqref{eq:56.5} the inverse matrix is
+which gives the position probability density, should be a scalar. A transformation which leaves unchanged the sum of the squared moduli of the quantities is a unitary transformation, i.e. we must have \(\hat U^\dagger=\hat U^{-1}\) (see \hyperref[sec:12]{\S~12}). With the condition \eqref{eq:56.5} the inverse matrix is
 \begin{equation*}\archiveformula{\hat{U}^{- 1} = \left( \begin{array}{c c} d & - b \\ - c & a \end{array} \right).}\end{equation*}
-
 Equating this to the Hermitian conjugate matrix
-\begin{equation*}\archiveformula{\hat{U}^{+} = \left( \begin{array}{c c} a^{*} & c^{*} \\ b^{*} & d^{*} \end{array} \right),}\end{equation*}
+\begin{equation*}\archiveformula{\hat U^\dagger = \left( \begin{array}{c c} a^{*} & c^{*} \\ b^{*} & d^{*} \end{array} \right),}\end{equation*}
 we find
 \begin{equation*}\archiveformula{a = d^{*}, \quad b = - c^{*}.}\tag{56.7}\label{eq:56.7}\end{equation*}
 
-By virtue of the relations \eqref{eq:56.5} and \eqref{eq:56.7}, the four complex quantities a, b, c, d actually contain only three independent real parameters, corresponding to the three angles which define a rotation of a three-dimensional system of coordinates.
+By virtue of the relations \eqref{eq:56.5} and \eqref{eq:56.7}, the four complex quantities a, b, c, d actually contain only three independent real parameters, corresponding locally to the three angles of a rotation in three dimensions.
 
-Comparison of the expressions for the scalars \eqref{eq:56.4} and \eqref{eq:56.6} shows that \(\psi^{1*}\) and \(\psi^{2*}\) must be transformed as \(\psi^2\) and \(-\psi^1\) respectively. It is easy to verify that this is in fact so, using \eqref{eq:56.5} and \eqref{eq:56.7}.
+Comparison of the expressions for the scalars \eqref{eq:56.4} and \eqref{eq:56.6} shows that \(\psi^{1*}\) and \(\psi^{2*}\) must be transformed as \(\psi^2\) and \(-\psi^1\) respectively. It is easy to verify that this is in fact so, using \eqref{eq:56.5} and \eqref{eq:56.7}.\footnote{This property is related to time reversal (see \hyperref[sec:60]{\S~60}). It reverses spin and conjugates the expansion coefficients. For spin \(\frac12\) the conjugate components \(\psi^{1*},\psi^{2*}\) transform as \(\psi^2,-\psi^1\), respectively.}
 
 It is possible to put the algebra of spinors in a form analogous to that of tensor algebra. This is done by introducing, in addition to contravariant
-
-\archivenote{\(\ddagger\) This property is closely associated with symmetry under time reversal. The latter (see \hyperref[sec:18]{\S~18}) involves the replacement of the wave function by its complex conjugate. Under time reversal, the angular momentum components also change sign. Hence the functions that are the complex conjugates of the components \(\psi^1 = \psi(\frac{1}{2})\) and \(\psi^2 = \psi(-\frac{1}{2})\) must have properties equivalent to those of the components corresponding to spin projections \(-\frac{1}{2}\) and \(\frac{1}{2}\) respectively.}
-
+% Time reversal is discussed in the footnote to the transformation law.
 % Source PDF p. 222
 spinor components \(\psi^{1}\), \(\psi^{2}\) (with superscripts), the covariant components (with subscripts), defined by
 \begin{equation*}\archiveformula{\psi_{1} = \psi^{2}, \quad \psi_{2} = - \psi^{1}.}\tag{56.8}\label{eq:56.8}\end{equation*}
-
 The invariant combination \eqref{eq:56.4} of the two spinors may also be written as a scalar product
 \begin{equation*}\archiveformula{\psi^{\lambda} \phi_{\lambda} = \psi^{1} \phi_{1} + \psi^{2} \phi_{2} = \psi^{1} \phi^{2} - \psi^{2} \phi^{1};}\tag{56.9}\label{eq:56.9}\end{equation*}
 here and below, summation over repeated (dummy) indices is implied, as in tensor algebra. We may note the following rule which has to be borne in mind in spinor algebra. We have
 \begin{equation*}\archiveformula{\psi^{\lambda} \phi_{\lambda} = \psi^{1} \phi_{1} + \psi^{2} \phi_{2} = - \psi_{2} \phi^{2} - \psi_{1} \phi^{1}.}\end{equation*}
-
 Thus
 \begin{equation*}\archiveformula{\psi^{\lambda} \phi_{\lambda} = - \psi_{\lambda} \phi^{\lambda}.}\tag{56.10}\label{eq:56.10}\end{equation*}
-
 Hence it is evident that the scalar product of any spinor with itself is zero:
 \begin{equation*}\archiveformula{\psi^{\lambda} \psi_{\lambda} = 0.}\tag{56.11}\label{eq:56.11}\end{equation*}
 
 According to the foregoing discussion, the quantities \(\psi_{1}\) and \(\psi_{2}\) are transformed as \(\psi^{1*}\) and \(\psi^{2*}\), i.e.
-
+%
 \begin{equation*}\archiveformula{\psi_{\lambda}^{\prime} = (\hat{U}^{*} \psi)_{\lambda}.}\tag{56.12}\label{eq:56.12}\end{equation*}
-
 The product \(\hat{U}^{*}\psi\) may also be written as \(\psi\tilde{U}^{*}\), with the transposed matrix \(\tilde{U}^{*}\). Since \(\hat{U}\) is unitary, we have \(\tilde{U}^{*}=\hat{U}^{-1}\), so that \(\psi^{\prime}_{\lambda}=(\psi\hat{U}^{-1})_{\lambda}\) or\footnote{The notation \(\psi\hat{U}\) (with \(\psi\) to the left of \(\hat{U}\) ) denotes that the components \((\psi_{1}\psi_{2})\) as a row are multiplied by the columns of the matrix \(\hat{U}\).}
 \begin{equation*}\archiveformula{\psi_{\lambda} = (\psi^{\prime} \hat{U})_{\lambda}.}\tag{56.13}\label{eq:56.13}\end{equation*}
 
-Analogously to the transition from vectors to tensors in ordinary tensor algebra, we can introduce the idea of spinors of higher rank. Thus, a quantity \(\psi_{\lambda u}\), having four components which are transformed as the products \(\psi^{\lambda}\psi^{\mu}\) of the components of two spinors of rank one, is called a spinor of rank two. Besides the contravariant components \(\psi^{\lambda u}\) we can consider the covariant components \(\psi_{\lambda u}\) and the mixed components \(\psi_{\lambda}^{\mu}\) which are transformed as the products \(\psi_{\lambda}\phi_{u}\) and \(\psi_{\lambda}\phi^{\mu}\) respectively. Spinors of any rank are similarly defined.
+Analogously to the transition from vectors to tensors, we can introduce spinors of higher rank. The four components \(\psi^{\lambda\mu}\) of a rank-two spinor transform as products \(\chi^\lambda\phi^\mu\) of components of two rank-one spinors. The covariant components \(\psi_{\lambda\mu}\) transform as \(\chi_\lambda\phi_\mu\), and the mixed components \(\psi_\lambda{}^\mu\) as \(\chi_\lambda\phi^\mu\). Spinors of any rank are defined in the same way.
 
 The transition from contravariant to covariant spinor components and vice versa may be written
 \begin{equation*}\archiveformula{\psi_{\lambda} = g_{\lambda \mu} \psi^{\mu}, \quad \psi^{\lambda} = g^{\mu \lambda} \psi_{\mu},}\tag{56.14}\label{eq:56.14}\end{equation*}
@@ -78,21 +70,19 @@ The quantities \(g_{\lambda \mu}\) themselves form an antisymmetric unit spinor 
 \begin{equation*}\archiveformula{g_{\lambda \nu} g^{\mu \nu} = \delta_{\lambda}^{\mu},}\tag{56.16}\label{eq:56.16}\end{equation*}
 where \(\delta_1^1 = \delta_2^2 = 1,\allowbreak \delta_2^1 = \delta_1^2 = 0\).
 
-As in ordinary tensor algebra, there are two fundamental operations in spinor algebra: multiplication, and contraction with respect to a pair of indices. The multiplication of two spinors gives a spinor of higher rank; thus, from two spinors of ranks two and three, \(\psi_{\lambda \mu}\) and \(\psi^{\nu \rho \sigma}\), we can form a spinor of rank five, \(\psi_{\lambda \mu} \psi^{\nu \rho \sigma}\). Contraction with respect to a pair of indices (i.e. summation of the components over corresponding values of one covariant and one contravariant index) decreases the rank of a spinor by two. Thus, a contraction of the spinor \(\psi_{\lambda \mu}^{\nu \rho \sigma}\) with respect to the indices \(\mu\) and \(\nu\) gives the spinor \(\psi_{\lambda \mu}^{\nu \rho \sigma}\) of rank three; the contraction of the spinor \(\psi_{\lambda \mu}^{\nu \sigma}\) gives the scalar \(\psi_{\lambda}^{\lambda}\). Here there is a rule similar to that expressed by formula \eqref{eq:56.10}: if we interchange the upper and lower indices with respect to which the contraction is effected, the sign is changed (i.e. \(\psi_{\lambda}^{\lambda} = -\psi^{\lambda}_{\lambda}\) ). Hence, in particular, it follows that, if a spinor is symmetrical with respect to any two of its indices, the result of a contraction with respect to these indices is zero. Thus, for a symmetrical spinor \(\psi_{\lambda \mu}\) of rank two, we have \(\psi_{\lambda}^{\lambda} = 0\).
+As in ordinary tensor algebra, there are two fundamental operations in spinor algebra: multiplication, and contraction with respect to a pair of indices. The multiplication of two spinors gives a spinor of higher rank; thus, from two spinors of ranks two and three, \(\psi_{\lambda \mu}\) and \(\psi^{\nu \rho \sigma}\), we can form a spinor of rank five, \(\psi_{\lambda \mu} \psi^{\nu \rho \sigma}\). Contraction with respect to a pair of indices (i.e. summation of the components over corresponding values of one covariant and one contravariant index) decreases the rank of a spinor by two. Thus, a contraction of the spinor \(\psi_{\lambda \mu}^{\nu \rho \sigma}\) with respect to the indices \(\mu\) and \(\nu\) gives the spinor \(\sum_\mu \psi_{\lambda\mu}{}^{\mu\rho\sigma}\) of rank three; the contraction of the rank-two spinor \(\psi_\lambda{}^\nu\) gives the scalar \(\psi_{\lambda}^{\lambda}\). Here there is a rule similar to that expressed by formula \eqref{eq:56.10}: if we interchange the upper and lower indices with respect to which the contraction is effected, the sign is changed (i.e. \({\psi_\lambda}^\lambda=-{\psi^\lambda}_\lambda\) ). Hence, in particular, it follows that, if a spinor is symmetrical with respect to any two of its indices, the result of a contraction with respect to these indices is zero. Thus, for a symmetrical spinor \(\psi_{\lambda \mu}\) of rank two, we have \(\psi_{\lambda}^{\lambda} = 0\).
 
 A spinor of rank n symmetrical with respect to all its indices is called a symmetrical spinor of rank n. From an asymmetrical spinor we can construct a symmetrical one by the process of symmetrization, i.e. summation of the components obtained by all possible interchanges of the indices. From what has been said above, it is impossible to construct (by contraction) a spinor of lower rank from the components of a symmetrical spinor.
 
-Only a spinor of rank two can be antisymmetrical with respect to all its indices. For, since each index can take only two values, at least two out of three or more indices must have the same value, and therefore the components of the spinor are zero identically. Any antisymmetrical spinor of rank two is a scalar multiple of the unit spinor \(g_{\lambda \mu}\). We may notice here the following relation:
+Among spinors of rank two or higher, only rank two permits a nonzero spinor that is antisymmetrical in every pair of indices. For, since each index can take only two values, at least two out of three or more indices must have the same value, and therefore the components of the spinor are zero identically. Any antisymmetrical spinor of rank two is a scalar multiple of the unit spinor \(g_{\lambda \mu}\). We may notice here the following relation:
 \begin{equation*}\archiveformula{g_{\lambda \mu} \psi_{\nu} + g_{\mu \nu} \psi_{\lambda} + g_{\nu \lambda} \psi_{\mu} = 0}\tag{56.17}\label{eq:56.17}\end{equation*}
-
 (where \(\psi_{\lambda}\) is any spinor), which follows from the above; this rule is simply a consequence of the fact that the expression on the left is (as we may easily verify) an antisymmetrical spinor of rank three.
 
 The spinor which is the product of a spinor \(\psi_{\lambda \mu}\) with itself, on contraction
 % Source PDF p. 224
 with respect to one pair of indices, becomes antisymmetrical with respect to the other pair:
 \begin{equation*}\archiveformula{\psi_{\lambda \nu} \psi_{\mu}^{\nu} = - \psi_{\lambda}^{\nu} \psi_{\mu \nu}.}\end{equation*}
-
 Hence, from what was said above, this spinor must be a scalar multiple of the spinor \(g_{\lambda\mu}\). Defining the scalar factor so that contraction with respect to the second pair of indices gives the correct result, we find
 \begin{equation*}\archiveformula{\psi_{\lambda \nu} \psi_{\mu}^{\nu} = - \frac{1}{2} \psi_{\rho \sigma} \psi^{\rho \sigma} g_{\lambda \mu}.}\tag{56.18}\label{eq:56.18}\end{equation*}
 
-The components of the spinor \(\psi_{\lambda \mu}\) * which is the complex conjugate of \(\psi_{\lambda \mu}\), are transformed as the components of a contravariant spinor \(\phi^{\lambda \mu}\cdots\), and conversely. The sum of the squared moduli of the components of any spinor is consequently invariant.
+The conjugate components \((\psi_{\lambda\mu\cdots})^*\) transform as a contravariant spinor, and the conjugates of contravariant components transform as a covariant spinor. The sum of the squared moduli of the components of a spinor is consequently invariant.

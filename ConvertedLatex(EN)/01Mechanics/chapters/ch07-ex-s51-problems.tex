@@ -2,26 +2,22 @@
 
 % Source PDF p. 189
 \noindent \textbf{PROBLEM 1.} Estimate \(\Delta I\) for a harmonic oscillator with a frequency that varies slowly according to
-\begin{equation*}\archiveformula{\omega^{2} = \omega_{0}^{2} \frac{1 + a e^{m}}{1 + e^{m}}}\end{equation*}
-\begin{equation*}\archiveformula{\mathrm{from} \omega_{-} = \omega_{0} \mathrm{for} t = - \infty \mathrm{to} \omega_{+} = \sqrt{a} \omega_{0} \mathrm{for} t = \infty (a > 0, \alpha \ll \omega_{0}). \dagger}\end{equation*}
+\begin{equation*}\archiveformula{\omega^{2} = \omega_{0}^{2} \frac{1+ae^{\alpha t}}{1+e^{\alpha t}}}\end{equation*}
+from \(\omega_-=\omega_0\) for \(t=-\infty\) to \(\omega_+=\sqrt{a}\omega_0\) for \(t=\infty\) (\(a>0,\ \alpha\ll\omega_0\)).\footnote{The harmonic nature of the oscillator is shown by the fact that the oscillation frequency is independent of the energy.}
 
 \noindent \textbf{SOLUTION.} Taking as the parameter \(\lambda\) the frequency \(\omega\) itself, we have
 \begin{equation*}\archiveformula{\frac{\dot{\lambda}}{\omega}=\frac12\alpha\left(\frac{a}{e^{-\alpha t}+a}-\frac{1}{e^{-\alpha t}+1}\right).}\end{equation*}
-
 This function has poles for \(e^{-\alpha t} = -1\) and \(e^{-\alpha t} = -a\). Calculating the integral \(\int\omega dt\), we find that the smallest value of im \(w_{0}\) comes from one of the poles \(\alpha t_{0} = -\log(-a)\), and is
-\begin{equation*}\archiveformula{\begin{array}{r} \mathrm{im} w_{0} = \omega_{0} \pi_{i} \alpha \mathrm{for} a > 1, \\ = \omega_{0} \pi \vee a \alpha \mathrm{for} a <   1. \end{array}}\end{equation*}
-
+\begin{equation*}\archiveformula{\begin{array}{r} \mathrm{im} w_{0} = \omega_0\pi/\alpha\quad\text{for }a>1, \\ = \omega_0\pi\sqrt a/\alpha\quad\text{for }a<1. \end{array}}\end{equation*}
 For a harmonic oscillator, \(\Lambda \sim \sin 2w\) (see \hyperref[sec:50]{\S~50}, Problem), so that the series \eqref{eq:51.3} reduces to two terms (with \(l = \pm 2\) ). Thus, for a harmonic oscillator,
 \begin{equation*}\archiveformula{\Delta I \sim \exp (- 2 \mathrm{im} w_{0}).}\end{equation*}
 
-\noindent \textbf{PROBLEM 2.} A particle oscillates in a potential well. Determine how its energy varies under a frictional force \(f_{\mathrm{b}} = -\alpha \dot{x}\) with a small coefficient \(\alpha\) ( \(x\) being a Cartesian co-ordinate).
+\noindent \textbf{PROBLEM 2.} A particle oscillates in a potential well. Determine how its energy varies under a frictional force \(f_{\mathrm{fr}} = -\alpha \dot{x}\) with a small coefficient \(\alpha\) ( \(x\) being a Cartesian co-ordinate).
 
 \noindent \textbf{SOLUTION.} We average \eqref{eq:25.13} over the oscillation period, neglecting damping in the first approximation. Then
 \begin{equation*}\archiveformula{\frac{\mathrm{d} \overline{{E}}}{\mathrm{d} t} = - \alpha \overline{\dot{x}^{2}} = - \frac{\alpha}{T} \int_{0}^{T} \dot{x}^{2} \mathrm{d} t = - \frac{\alpha}{T} \oint \dot{x} \mathrm{d} x = - \frac{2 \pi \alpha}{m T} I (\overline{{E}}),}\end{equation*}
 where \(I(E)\) is the adiabatic invariant and \(m\) the mass of the particle. Expressing the oscillation period \(T\) in terms of \(I\) by \eqref{eq:49.8} gives
 \begin{equation*}\archiveformula{\frac{\mathrm{d}I}{\mathrm{d}\overline E}\frac{\mathrm{d}\overline E}{\mathrm{d}t}=-\alpha I/m.}\end{equation*}
-
 Integrating, we have
 \begin{equation*}\archiveformula{I (\overline{{E}}) = I (E_{0}) \exp (- \alpha t / m).}\tag{1}\end{equation*}
-
 This formula implicitly determines \(\overline{E}(t)\). For a harmonic oscillator, it becomes \eqref{eq:25.5}. The solution is valid if \(\alpha T / m \ll 1\).

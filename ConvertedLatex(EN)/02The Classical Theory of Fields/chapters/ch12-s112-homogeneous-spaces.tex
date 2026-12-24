@@ -1,7 +1,7 @@
 \setcounter{section}{111}\section{Homogeneous spaces}\label{sec:112}
 
 % Source PDF p. 367
-The assumption of homogeneity and isotropy of space determines the metric completely (leaving free only the sign of the curvature). Considerably more freedom is left if one assumes only homogeneity of space, with no additional symmetry. Let us see what metric properties a homogeneous space can have.
+The assumption of homogeneity and isotropy of space determines the local spatial metric up to its constant curvature. Considerably more freedom is left if one assumes only homogeneity of space, with no additional symmetry. Let us see what metric properties a homogeneous space can have.
 
 We shall be discussing the metric of a space at a given instant of time t. We assume that the space-time reference system is chosen to be synchronous, so that t is the same synchronized time for the whole space.
 
@@ -10,33 +10,30 @@ Homogeneity implies identical metric properties at all points of the space. An e
 \begin{equation*}\archiveformula{d l^{2} = \gamma_{\alpha \beta} (x^{1}, x^{2}, x^{3}) d x^{\alpha} d x^{\beta},}\end{equation*}
 then after transformation the same line element is
 \begin{equation*}\archiveformula{d l^{2} = \gamma_{\alpha \beta} (x^{\prime 1}, x^{\prime 2}, x^{\prime 3}) d x^{\prime \alpha} d x^{\prime \beta},}\end{equation*}
-with the same functional dependence of the \(\gamma_{\alpha\beta}\) on the new coordinates. A space is homogeneous if it admits a set of transformations (a group of motions) that enables us to bring any given point to the position of any other point. Since space is three-dimensional the different transformations of the group are labelled by three independent parameters.
+with the same functional dependence of the \(\gamma_{\alpha\beta}\) on the new coordinates. A space is homogeneous if it admits a set of transformations (a group of motions) that enables us to bring any given point to the position of any other point. We consider spaces admitting a three-dimensional group of motions acting simply transitively. A group element then maps a fixed point to each other point uniquely, and is locally labeled by three parameters.
 
 Thus, in euclidean space the homogeneity of space is expressed by the invariance of the metric under parallel displacements (translations) of the cartesian coordinate system. Each translation is determined by three parameters—the components of the displacement vector of the coordinate origin. All these transformations leave invariant the three independent differentials \(dx, dy, dz\) from which the line element is constructed.
 
-In the general case of a noneuclidean homogeneous space, the transformations of its group of motions again leave invariant three independent linear differential forms, which do not, however, reduce to total differentials of any coordinate functions. We write these forms as
+In the general case of a noneuclidean homogeneous space, the simply transitive group leaves invariant a basis of three differential one-forms. These forms need not be exact differentials. We write these forms as
 \begin{equation*}\archiveformula{e_{\alpha}^{a} d x^{\alpha},}\tag{112.1}\label{eq:112.1}\end{equation*}
-where the Latin index \(a\) labels three independent vectors (coordinate functions); we call these vectors a frame.
+where the Latin index \(a\) labels the three one-forms of the coframe.
 
 Using the forms \eqref{eq:112.1} we construct a spatial metric invariant under the given group of motions:
 \begin{equation*}\archiveformula{d l^{2} = \gamma_{a b} (e_{\alpha}^{a} d x^{\alpha}) (e_{\beta}^{b} d x^{\beta}),}\end{equation*}
 i.e. the metric tensor is
 \begin{equation*}\archiveformula{\gamma_{\alpha \beta} = \gamma_{a b} e_{\alpha}^{a} e_{\beta}^{b}.}\tag{112.2}\label{eq:112.2}\end{equation*}
-where the coefficients \(\gamma_{ab}\), which are symmetric in the indices a and b, are functions of the time. † The contravariant components of the metric tensor are written as
+where the coefficients \(\gamma_{ab}\), which are symmetric in the indices a and b, are functions of time.\footnote{Repeated Greek and Latin spatial indices are summed. The Latin indices label the frame and coframe.} The contravariant components of the metric tensor are written as
 \begin{equation*}\archiveformula{\gamma^{\alpha \beta} = \gamma^{a b} e_{a}^{\alpha} e_{b}^{\beta},}\tag{112.3}\label{eq:112.3}\end{equation*}
 where the coefficients \(\gamma^{ab}\) form a matrix reciprocal to the matrix \(\gamma_{ab}\) ( \(\gamma_{ac}\gamma^{cb}=\delta_{a}^{b}\) ), while the quantities \(e_{a}^{\alpha}\) form three vectors, “reciprocal” to the vectors \(e_{\alpha}^{a}\):
-\begin{equation*}\archiveformula{e_{a}^{\alpha} e_{\alpha}^{b} = \delta_{a}^{b}, \quad e_{a}^{\alpha} e_{\beta}^{a} = \delta_{\alpha}^{\beta}}\tag{112.4}\label{eq:112.4}\end{equation*}
-
+\begin{equation*}\archiveformula{e_{a}^{\alpha} e_{\alpha}^{b} = \delta_{a}^{b}, \quad e_a^\alpha e_\beta^a=\delta_\beta^\alpha}\tag{112.4}\label{eq:112.4}\end{equation*}
 (each of these equations following automatically from the other). We note that the relation between \(e_a^\alpha\) and \(e_\alpha^a\) can be written explicitly as
 \begin{equation*}\archiveformula{\mathbf{e}_{1} = \frac{1}{v} \mathbf{e}^{2} \times \mathbf{e}^{3}, \quad \mathbf{e}_{2} = \frac{1}{v} \mathbf{e}^{3} \times \mathbf{e}^{1}, \quad \mathbf{e}_{3} = \frac{1}{v} \mathbf{e}^{1} \times \mathbf{e}^{2},}\tag{112.5}\label{eq:112.5}\end{equation*}
-where \(v = \mathbf{e}^1 \cdot \mathbf{e}^2 \times \mathbf{e}^3\), while \(\mathbf{e}_a\) and \(\mathbf{e}^a\) are to be regarded as cartesian vectors with com-
-
-\archivenote{\(\dagger\) Throughout this section we sum over repeated indices, both Greek indices and the Latin indices \((a, b, c, \ldots)\) that label the frame vectors.}
-
+where \(v = \mathbf{e}^1 \cdot \mathbf{e}^2 \times \mathbf{e}^3\), while \(\mathbf{e}_a\) and \(\mathbf{e}^a\) are to be regarded as Cartesian triples with
+% Index summation note attached at its callout.
 % Source PDF p. 369
-ponents \(e_a^\alpha\) and \(e_\alpha^a\) respectively.† The determinant of the metric tensor \eqref{eq:112.2} is
-\begin{equation*}\archiveformula{\gamma = \left| \gamma_{\alpha \beta} \right| \left| e_{\alpha}^{a} \right|^{2} = \left| \gamma_{\alpha \beta} \right| v^{2},}\tag{112.6}\label{eq:112.6}\end{equation*}
-where \(|\gamma_{\alpha \beta}|\) is the determinant of the matrix \(\gamma_{\alpha \beta}\).
+components \(e_a^\alpha\) and \(e_\alpha^a\), respectively.\footnote{Raising the coordinate index of a coframe component gives \(e^{a\alpha}=\gamma^{\alpha\beta}e_\beta^a=\gamma^{ab}e_b^\alpha\). The dual frame is \(e_a^\alpha\).} The determinant of the metric tensor \eqref{eq:112.2} is
+\begin{equation*}\archiveformula{\gamma=|\gamma_{ab}|\,|e_\alpha^a|^2=|\gamma_{ab}|\,v^2,}\tag{112.6}\label{eq:112.6}\end{equation*}
+where \(\gamma=\det(\gamma_{\alpha\beta})\) and \(|\gamma_{ab}|=\det(\gamma_{ab})\).
 
 The invariance of the differential forms \eqref{eq:112.1} means that
 \begin{equation*}\archiveformula{e_{\alpha}^{a} (x) d x^{\alpha} = e_{\alpha}^{a} (x^{\prime}) d x^{\prime \alpha},}\tag{112.7}\label{eq:112.7}\end{equation*}
@@ -44,40 +41,33 @@ where the \(e_{\alpha}^{a}\) on the two sides of the equation are the same funct
 \begin{equation*}\archiveformula{d x^{\prime \beta} = \frac{\partial x^{\prime \beta}}{\partial x^{\alpha}} d x^{\alpha},}\end{equation*}
 and comparing coefficients of the same differentials \(dx^{\alpha}\), we find
 \begin{equation*}\archiveformula{\frac{\partial x^{\prime \beta}}{\partial x^{\alpha}} = e_{a}^{\beta} (x^{\prime}) e_{\alpha}^{a} (x).}\tag{112.8}\label{eq:112.8}\end{equation*}
-
-These equations are a system of differential equations that determine the functions \({x'}^{\beta}(x)\) for a given frame.‡ In order to be integrable, the equations \eqref{eq:112.8} must satisfy identically the conditions
+These equations are a system of differential equations that determine the functions \({x'}^{\beta}(x)\) for a given frame.\footnotemark In order to be integrable, the equations \eqref{eq:112.8} must satisfy identically the conditions
 \begin{equation*}\archiveformula{\frac{\partial^{2} x^{\prime \beta}}{\partial x^{\alpha} \partial x^{\gamma}} = \frac{\partial^{2} x^{\prime \beta}}{\partial x^{\gamma} \partial x^{\alpha}}.}\end{equation*}
-
 Calculating the derivatives, we find
 \begin{equation*}\archiveformula{\left[ \frac{\partial e_{a}^{\beta} (x^{\prime})}{\partial x^{\prime \delta}} e_{b}^{\delta} (x^{\prime}) - \frac{\partial e_{b}^{\beta} (x^{\prime})}{\partial x^{\prime \delta}} e_{a}^{\delta} (x^{\prime}) \right] e_{\gamma}^{b} (x) e_{\alpha}^{a} (x) = e_{a}^{\beta} (x^{\prime}) \left(\frac{\partial e_{\gamma}^{a} (x)}{\partial x^{\alpha}} - \frac{\partial e_{\alpha}^{a} (x)}{\partial x^{\gamma}}\right).}\end{equation*}
-
 Multiplying both sides of the equations by \(e_{d}^{\alpha}(x)e_{c}^{\gamma}(x)e_{\beta}^{f}(x')\) and shifting the differentiation from one factor to the other by using \eqref{eq:112.4}, we get for the left side:
 \begin{equation*}\archiveformula{e_{\beta}^{f} \left(x^{\prime}\right) \left[ \frac{\partial e_{d}^{\beta} \left(x^{\prime}\right)}{\partial x^{\prime \delta}} e_{c}^{\delta} \left(x^{\prime}\right) - \frac{\partial e_{c}^{\beta} \left(x^{\prime}\right)}{\partial x^{\prime \delta}} e_{d}^{\delta} \left(x^{\prime}\right) \right] = e_{c}^{\beta} \left(x^{\prime}\right) e_{d}^{\delta} \left(x^{\prime}\right) \left[ \frac{\partial e_{\beta}^{f} \left(x^{\prime}\right)}{\partial x^{\prime \delta}} - \frac{\partial e_{\delta}^{f} \left(x^{\prime}\right)}{\partial x^{\prime \beta}} \right],}\end{equation*}
 and for the right, the same expression in the variable \(x\). Since \(x\) and \(x'\) are arbitrary, these expressions must reduce to constants:
 \begin{equation*}\archiveformula{\left(\frac{\partial e_{\alpha}^{c}}{\partial x^{\beta}} - \frac{\partial e_{\beta}^{c}}{\partial x^{\alpha}}\right) e_{a}^{\alpha} e_{b}^{\beta} = C_{a b}^{c}.}\tag{112.9}\label{eq:112.9}\end{equation*}
-
 The constants \(C_{ab}^{c}\) are called the structure constants of the group. Multiplying by \(e_c^\gamma\), we can rewrite \eqref{eq:112.9} in the form
 \begin{equation*}\archiveformula{e_{a}^{\alpha} \frac{\partial e_{b}^{\gamma}}{\partial x^{\alpha}} - e_{b}^{\beta} \frac{\partial e_{a}^{\gamma}}{\partial x^{\beta}} = C_{a b}^{c} e_{c}^{\gamma}.}\tag{112.10}\label{eq:112.10}\end{equation*}
 
-† Do not confuse the \(e_a^\alpha\) with the contravariant components of the vectors \(e_\alpha^a\)! The latter are equal to: \(e^{a\alpha} = \gamma^{\alpha\beta}e_{\beta}^a = \gamma^{ab}e_b^\alpha\).
+% Raising and dual-frame relation moved to its callout.
 
-‡ For a transformation of the form \(x^{\beta} = x^{\beta} + \xi^{\beta}\), where the \(\xi^{\beta}\) are small quantities, we obtain from \eqref{eq:112.8} the equations
+\footnotetext{For a transformation of the form \(x^{\prime\beta}=x^\beta+\xi^\beta\), where the \(\xi^{\beta}\) are small quantities, we obtain from \eqref{eq:112.8} the equations
 \begin{equation*}\archiveformula{\frac{\partial \xi^{\beta}}{\partial x^{\alpha}} = \xi^{\gamma} \frac{\partial e_{a}^{\beta}}{\partial x^{\gamma}} e_{\alpha}^{a}.}\tag{112.8a}\label{eq:112.8a}\end{equation*}
-
-The three linearly independent solutions of these equations, \(\xi_{b}^{\beta}(b=1,2,3)\), determine the infinitesimal transformations of the group of motions of the space. The vectors \(\xi_{b}^{\beta}\) are called the Killing vectors.
+The three linearly independent solutions of these equations, \(\xi_{b}^{\beta}(b=1,2,3)\), determine the infinitesimal transformations of the group of motions of the space. The vectors \(\xi_{b}^{\beta}\) are Killing vector fields.}
 
 % Source PDF p. 370
 As we see from their definition, the structure constants are antisymmetric in their lower indices:
 \begin{equation*}\archiveformula{C_{a b}^{c} = - C_{b a}^{c}.}\tag{112.11}\label{eq:112.11}\end{equation*}
-
 We can obtain still another condition on them by noting that \eqref{eq:112.10} can be written in the form of commutation relations
 \begin{equation*}\archiveformula{\left[ X_{a}, X_{b} \right] \equiv X_{a} X_{b} - X_{b} X_{a} = C_{a b}^{c} X_{c}}\tag{112.12}\label{eq:112.12}\end{equation*}
-or the linear differential operators\footnote{The results presented belong to the mathematical theory of continuous groups (Lie groups). In this theory the operators \(X_{a}\) satisfying conditions of the form \eqref{eq:112.12} are called the generators of the group. We mention, however (to avoid confusion when comparing with other presentations), that the systematic theory usually starts from operators defined using the Killing vectors:}
+of the linear differential operators\footnote{The \(X_a\) are the invariant frame fields. The infinitesimal isometries have generators \(\xi_a^\alpha\partial/\partial x^\alpha\). The two triples are related to the two sides of the Lie-group action.}
 \begin{equation*}\archiveformula{X_{a} = e_{a}^{\alpha} \frac{\partial}{\partial x^{\alpha}}.}\tag{112.13}\label{eq:112.13}\end{equation*}
 
 Then the condition mentioned above follows from the identity
 \begin{equation*}\archiveformula{[ [ X_{a}, X_{b} ], X_{c} ] + [ [ X_{b}, X_{c} ], X_{a} ] + [ [ X_{c}, X_{a} ], X_{b} ] = 0}\end{equation*}
-
 (the Jacobi identity), and has the form:
 \begin{equation*}\archiveformula{C_{a b}^{e} C_{e c}^{d} + C_{b c}^{e} C_{e a}^{d} + C_{c a}^{e} C_{e b}^{d} = 0.}\tag{112.14}\label{eq:112.14}\end{equation*}
 
@@ -89,44 +79,58 @@ and six other equations, obtained by cyclic permutation of the indices 1, 2, 3.
 
 The Einstein equations for a universe with a homogeneous space can be written as a system of ordinary differential equations containing only functions of the time. To do this all three-dimensional vectors and tensors must be expanded in the triple of frame vectors of the given space. Denoting the components of this expansion by indices \(a, b, \ldots\), we have, by definition:
 \begin{equation*}\archiveformula{R_{a b} = R_{\alpha \beta} e_{a}^{\alpha} e_{b}^{\beta}, \qquad R_{0 a} = R_{0 \alpha} e_{a}^{\alpha}, \qquad u^{a} = u^{\alpha} e_{\alpha}^{a},}\end{equation*}
-where all these quantities are functions only of \(t\) (as are the scalar quantities \(\varepsilon\) and \(p\) ). Any further raising or lowering of indices is done using the \(\gamma^{ab}\): \(R_{a}^{b} = \gamma^{bc}R_{ac}\), \(u_{a} = \gamma_{ab}u^{b}\) etc.
+where all these quantities are functions only of \(t\) (as are the scalar quantities \(\varepsilon\) and \(p\) ). For spatial tensors use \(\gamma_{ab}\) and its inverse. A spatial index of a spacetime tensor is raised with the spacetime inverse metric, whose spatial block in this frame is \(-\gamma^{ab}\).
 
-According to (99.11–13) the Einstein equations in the synchronous reference system are given in terms of the three-dimensional tensors \(\varkappa_{\alpha\beta}\) and \(P_{\alpha\beta}\). For the first of these we have simply
+According to \eqref{eq:99.11}--\eqref{eq:99.13} the Einstein equations in the synchronous reference system are given in terms of the three-dimensional tensors \(\varkappa_{\alpha\beta}\) and \(P_{\alpha\beta}\). For the first of these we have simply
 \begin{equation*}\archiveformula{\varkappa_{a b} = \dot{\gamma}_{a b}}\tag{112.16}\label{eq:112.16}\end{equation*}
-
-(the dot denoting differentiation with respect to t). The components \(P_{ab}\) can be expressed in terms of the quantities \(\gamma_{ab}\) and the structure constants of the group:
+(here the dot denotes differentiation with respect to \(ct\)). The components \(P_{ab}\) can be expressed in terms of the quantities \(\gamma_{ab}\) and the structure constants, with \(a_{ab}^{c}\) the negative of the coefficient of \(X_c\) in \(\nabla_{X_b}X_a\)
 \begin{equation*}\archiveformula{\begin{array}{r l} & P_{a b} = - a_{a d}^{c} a_{b c}^{d} - C_{d c}^{d} a_{a b}^{c}, \\ & a_{a b}^{c} = \frac{1}{2} (C_{a b}^{c} + C_{b d}^{e} \gamma_{e a} \gamma^{d c} - C_{d a}^{e} \gamma_{e b} \gamma^{d c}). \end{array}}\tag{112.17}\label{eq:112.17}\end{equation*}
-
-\archivenote{\(X_{a} = \xi_{a}^{\alpha}\frac{\partial}{\partial X^{\alpha}}.\)}
-
+% Killing operator restored in the note on invariant frame fields.
 % Source PDF p. 371
-The covariant derivatives \(\kappa_{\alpha;\gamma}^{\beta}\) [which appear in \eqref{eq:99.12}] are also expressed in terms of these quantities, and we find for \(R_{a}^{0}\):
+The covariant derivatives \(\varkappa_{\alpha;\gamma}^{\beta}\) [which appear in \eqref{eq:99.12}] are also expressed in terms of these quantities, and we find for \(R_{a}^{0}\):
 \begin{equation*}\archiveformula{R_{a}^{0} = - \frac{1}{2} \dot{\gamma}_{b c} \gamma^{b d} (C_{d a}^{c} - \delta_{a}^{c} C_{e d}^{e}).}\tag{112.18}\label{eq:112.18}\end{equation*}
-
 We emphasize that, in forming the Einstein equations, there is thus no need to use explicit expressions for the frame vectors as functions of the coordinates.\footnote{The derivation of formulas (112.17–18) can be found in the paper of E. Schücking in the book Gravitation: an Introduction to Current Research, ed. L. Witten, J. Wiley, New York, 1962, p. 454.}
 
-The choice of the three frame vectors in the differential forms \eqref{eq:112.1} and, with them, of the operators \eqref{eq:112.13}, is clearly not unique. They can be subjected to any linear transformation with constant (real) coefficients:
+The choice of the three frame vectors in the differential forms \eqref{eq:112.1} and, with them, of the operators \eqref{eq:112.13}, is clearly not unique. They can be subjected to any invertible linear transformation with constant real coefficients
 \begin{equation*}\archiveformula{e_{a}^{\prime \alpha} = A_{a}^{b} e_{b}^{\alpha}.}\tag{112.19}\label{eq:112.19}\end{equation*}
-
 Relative to such transformations the quantities \(\gamma_{ab}\) behave like a covariant tensor, and the constants \(C_{ab}^{c}\) like a tensor covariant in the indices \(a, b\) and contravariant in the index \(c\).
 
-The conditions \eqref{eq:112.11} and \eqref{eq:112.14} are the only ones that the structure constants must satisfy. But among the sets of constants admissible under these conditions there are equivalent ones, in the sense that their difference is caused only by a transformation \eqref{eq:112.19}. The problem of the classification of homogeneous spaces reduces to the determination of all nonequivalent sets of structure constants.
+The conditions \eqref{eq:112.11} and \eqref{eq:112.14} are the only ones that the structure constants must satisfy. But among the sets of constants admissible under these conditions there are equivalent ones, in the sense that their difference is caused only by a transformation \eqref{eq:112.19}. The classification of the simply transitive group actions reduces to the determination of all nonequivalent sets of structure constants.
 
 A simple procedure for doing this is to make use of the “tensor” properties of the constants \(C_{ab}^{c}\), expressing these nine quantities in terms of the six components of a symmetric “tensor” \(n^{ab}\) and the three components of a “vector” \(a_{c}\) as
 \begin{equation*}\archiveformula{C_{a b}^{c} = e_{a b d} n^{d c} + \delta_{b}^{c} a_{a} - \delta_{a}^{c} a_{b}.}\tag{112.20}\label{eq:112.20}\end{equation*}
 where \(e_{abd}\) is the unit antisymmetric “tensor” (C. G. Behr, 1962). The condition for antisymmetry of \eqref{eq:112.11} has already been met, while the Jacobi identity \eqref{eq:112.14} gives the condition
 \begin{equation*}\archiveformula{n^{a b} a_{b} = 0.}\tag{112.21}\label{eq:112.21}\end{equation*}
-
 By means of the transformations \eqref{eq:112.19} the symmetric “tensor” \(n^{ab}\) can be brought to diagonal form: let \(n^{(1)}, n^{(2)}, n^{(3)}\) be its eigenvalues. Equation \eqref{eq:112.21} shows that the “vector” \(a_{b}\) (if it exists) lies along one of the principal directions of the “tensor” \(n^{ab}\), the one corresponding to the eigenvalue zero. Without loss of generality we can therefore set \(a_{b} = (a, 0, 0)\). Then \eqref{eq:112.21} reduces to \(an^{(1)} = 0\), i.e. one of the quantities a or \(n^{(1)}\) must be zero. The commutation relations \eqref{eq:112.12} take the form:
 \begin{equation*}\archiveformula{\begin{array}{l} \left[ X_{1}, X_{2} \right] = a X_{2} + n^{(3)} X_{3}, \\ \left[ X_{2}, X_{3} \right] = n^{(1)} X_{1}, \\ \left[ X_{3}, X_{1} \right] = n^{(2)} X_{2} - a X_{3}. \end{array}}\tag{112.22}\label{eq:112.22}\end{equation*}
-
-The only remaining freedom is a change of sign of the operators \(X_{a}\) and arbitrary scale transformations of them (multiplication by constants). This permits us simultaneously to change the sign of all the \(n^{(a)}\) and also to make the quantity a positive (if it is different from zero). We can also make all the structure constants equal to \(\pm1\), if at least one of the quantities \(a, n^{(2)}, n^{(3)}\) vanishes. But if all three of these quantities differ from zero, the scale transformations leave invariant the ratio \(a^{2}/n^{(2)}n^{(3)}\).
+The only remaining freedom is a change of sign of the operators \(X_{a}\) and arbitrary scale transformations of them (multiplication by constants). This permits us simultaneously to change the sign of all the \(n^{(a)}\) and also to make the quantity a positive (if it is different from zero). We can also make all the nonzero structure constants equal to \(\pm1\), if at least one of the quantities \(a, n^{(2)}, n^{(3)}\) vanishes. But if all three of these quantities differ from zero, the scale transformations leave invariant the ratio \(a^{2}/n^{(2)}n^{(3)}\).
 
 % Source PDF p. 372
-\archiveimage{0.541}{p0372-1140.jpg}\archivecaption{Thus we arrive at the following list of possible types of homogeneous spaces; in the first column of the table we give the roman numeral by which the type is labelled according to the Bianchi classification (L. Bianchi, 1918):† Type I is euclidean space (all components of the spatial curvature tensor vanish). In addition to the trivial case of a galilean metric, the metric \eqref{eq:103.9} belongs to this type.}
+
+The following table lists the Bianchi types in the conventions of \eqref{eq:112.22}.\footnote{The parameter \(a\) runs through positive values. Each parameterized row represents a family of Lie algebras. Frame fields and corresponding Killing vectors are given by A. H. Taub, Ann. Math. 53, 472 (1951).}\begin{center}
+\begin{tabular}{lrrrr}
+\hline
+Type & \(a\) & \(n^{(1)}\) & \(n^{(2)}\) & \(n^{(3)}\) \\
+\hline
+I & 0 & 0 & 0 & 0 \\
+II & 0 & 1 & 0 & 0 \\
+VII & 0 & 1 & 1 & 0 \\
+VI & 0 & 1 & \(-1\) & 0 \\
+IX & 0 & 1 & 1 & 1 \\
+VIII & 0 & 1 & 1 & \(-1\) \\
+V & 1 & 0 & 0 & 0 \\
+IV & 1 & 0 & 0 & 1 \\
+VII & \(a\) & 0 & 1 & 1 \\
+III \((a=1)\) & 1 & 0 & 1 & \(-1\) \\
+VI \((a\ne1)\) & \(a\) & 0 & 1 & \(-1\) \\
+\hline
+\end{tabular}
+\end{center}
+
+Type I has flat spatial slices. The Minkowski metric and the Kasner metric \eqref{eq:103.9} give spacetime examples with such slices.
 
 If for the space of type IX one puts \(\gamma_{ab} = (a^2 /4)\delta_{ab}\), one finds for the Ricci tensor \(P_{ab} = \frac{1}{2}\delta_{ab}\) and hence:
 \begin{equation*}\archiveformula{P_{\alpha \beta} = P_{a b} e_{\alpha}^{a} e_{\beta}^{b} = \frac{2}{a^{2}} \gamma_{\alpha \beta},}\end{equation*}
 which corresponds to a space of constant positive curvature [cf. \eqref{eq:107.3}, \eqref{eq:107.6}]; this space is thus contained in type IX as a special case.
 
-Similarly the space of constant negative curvature is contained as a special case in type V. This is easily seen by transforming the structure constants of this group by the substitution \(X_2 + X_3 = X_2'\), \(X_2 - X_3 = X_3'\), \(X_1 = X_1'\). Then \([X_1', X_2'] = X_2'\), \([X_2', X_3'] = 0\), \([X_3', X_1'] = -X_3'\), and if one puts \(\gamma_{ab} = a^2\delta_{ab}\), the Ricci tensor becomes \(P_{ab} = -2\delta_{ab}\), \(P_{\alpha\beta} = -(2/a^2)\gamma_{\alpha\beta}\) which corresponds to a space of constant negative curvature.
+Similarly the space of constant negative curvature is contained as a special case in type V. The type V row gives these commutators directly: \([X_1,X_2]=X_2\), \([X_2,X_3]=0\), and \([X_3,X_1]=-X_3\). If one puts \(\gamma_{ab} = a^2\delta_{ab}\), the Ricci tensor becomes \(P_{ab} = -2\delta_{ab}\), \(P_{\alpha\beta} = -(2/a^2)\gamma_{\alpha\beta}\) which corresponds to a space of constant negative curvature.

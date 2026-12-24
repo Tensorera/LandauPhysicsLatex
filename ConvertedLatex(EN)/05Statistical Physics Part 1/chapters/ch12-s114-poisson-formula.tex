@@ -2,44 +2,38 @@
 
 % Source PDF p. 365
 Knowing the mean square fluctuation of the number of particles in a given volume of gas \eqref{eq:113.1}, we can write down the corresponding Gaussian probability distribution for fluctuations in this number of particles:
-\begin{equation*}\archiveformula{w (N) \mathrm{d} N = \frac{1}{\sqrt{(2 \pi N)}} \exp \left\{- \frac{(N - N)^{2}}{2 N} \right\} \mathrm{d} N.}\tag{114.1}\label{eq:114.1}\end{equation*}
+\begin{equation*}\archiveformula{w (N) \mathrm{d} N = \frac{1}{\sqrt{2\pi\bar N}} \exp \left\{- \frac{(N-\bar N)^2}{2\bar N} \right\} \mathrm{d} N.}\tag{114.1}\label{eq:114.1}\end{equation*}
+This is the central Gaussian approximation at large \(\bar N\). Its variance is the leading term when the selected volume is a small fraction of the full system.
 
-This formula is, however, valid only for small fluctuations: the deviation \(N - \bar{N}\) must be small compared with the number \(\bar{N}\) itself.
-
-If the volume selected in the gas is sufficiently small, the number of particles in it is small, and we may also consider large fluctuations, where N-N becomes comparable with N. This problem is meaningful only for a Boltzmann gas, since in a Fermi or Bose gas the probability of such fluctuations can become appreciable only in volumes so small that quantum fluctuations become important.
+If the selected volume is small enough that \(\bar N\) is small, deviations comparable to \(\bar N\) also occur. The following calculation uses the independent positions of a classical ideal gas.
 
 The solution of this problem is most simply found as follows. Let \(V_{0}\) and \(N_{0}\) be the total volume of the gas and the number of particles in it, and V a part of the volume, small compared with \(V_{0}\). Since the gas is uniform, the probability that any given particle is in the volume V is obviously just the ratio \(V/V_{0}\), and the probability that N given particles are simultaneously present in it is \((V/V_{0})^{N}\). Similarly, the probability that a particle is not in the volume V is \((V_{0}-V)/V_{0}\), and the same probability for \(N_{0}-N\) given particles simultaneously is \([(V_{0}-V)/V_{0}]^{N_{0}-N}\). The probability \(w_{N}\) that the volume V contains N molecules in all is therefore given by
 \begin{equation*}\archiveformula{w_{N} = \frac{N_{0} !}{N ! (N_{0} - N) !} \left(\frac{V}{V_{0}}\right)^{N} \left(1 - \frac{V}{V_{0}}\right)^{N_{0} - N},}\tag{114.2}\label{eq:114.2}\end{equation*}
 where a factor has been included which gives the number of possible ways of choosing \(N\) out of \(N_0\) particles.
 
-In the case under consideration, \(V \ll V_{0}\), and the number N, though it may differ considerably from its mean value N, is of course assumed small compared with the total number \(N_{0}\) of particles in the gas. Then we may put \(N_{0}! \cong (N_{0}-N)!N_{0}^{N}\) and neglect N in the exponent \(N_{0}-N\), obtaining
+Take \(N_0\to\infty\) with \(N_0V/V_0=\bar N\) and \(N\) fixed. Then \(N_0!/(N_0-N)!\sim N_0^N\), and changing the exponent \(N_0-N\) to \(N_0\) has vanishing relative effect. Thus, to leading order,
 \begin{equation*}\archiveformula{w_{N} = \frac{1}{N !} \left(\frac{N_{0} V}{V_{0}}\right)^{N} \left(1 - \frac{V}{V_{0}}\right)^{N_{0}}.}\end{equation*}
-
-But \(N_{0}V/V_{0}\) is just the mean number N of particles in the volume V. Hence
+But \(N_0V/V_0\) is just the mean number \(\bar N\) of particles in the volume V. Hence
 \begin{equation*}\archiveformula{w_{N} = \frac{\bar{N}^{N}}{N !} \left(1 - \frac{\bar{N}}{N_{0}}\right)^{N_{0}}.}\end{equation*}
-
 % Source PDF p. 366
 Finally, using the well-known formula
 \begin{equation*}\archiveformula{\lim_{n \rightarrow \infty} \left(1 - \frac{x}{n}\right)^{n} = e^{- x},}\end{equation*}
-we replace \((1-\bar{N}/N_{0})^{N_{0}}\) with \(N_{0}\) large by \(e^{-\bar{N}}\) and obtain the required probability distribution in the form †
+we replace \((1-\bar{N}/N_{0})^{N_{0}}\) with \(N_{0}\) large by \(e^{-\bar{N}}\) and obtain the required probability distribution\footnote{For large \(\bar N\), Stirling’s approximation \(N!\sim\sqrt{2\pi N}\,N^N e^{-N}\) gives \eqref{eq:114.1} for central fluctuations of order \(\sqrt{\bar N}\).}
 \begin{equation*}\archiveformula{w_{N} = \frac{\bar{N}^{N} e^{- \bar{N}}}{N !}.}\tag{114.3}\label{eq:114.3}\end{equation*}
-
 This is called Poisson's formula. It is easily seen to satisfy the normalisation condition
 \begin{equation*}\archiveformula{\sum_{N = 0}^{\infty} w_{N} = 1.}\end{equation*}
 
 From this distribution we can calculate the mean square fluctuation of the number of particles:
 \begin{equation*}\archiveformula{\begin{array}{l} \langle N^{2} \rangle = \sum_{N = 0}^{\infty} N^{2} w_{N} = e^{- \bar{N}} \sum_{N = 1}^{\infty} \frac{\bar{N}^{N} N}{(N - 1) !} \\ \qquad = e^{- \bar{N}} \sum_{N = 2}^{\infty} \frac{\bar{N}^{N}}{(N - 2) !} + e^{- \bar{N}} \sum_{N = 1}^{\infty} \frac{\bar{N}^{N}}{(N - 1) !} = \bar{N}^{2} + \bar{N}. \end{array}}\end{equation*}
-
 Hence we find as before
 \begin{equation*}\archiveformula{\langle (\Delta N)^{2} \rangle = \langle N^{2} \rangle - \bar{N}^{2} = \bar{N},}\tag{114.4}\label{eq:114.4}\end{equation*}
-and the mean square fluctuation of the number of particles is equal to N for any value of N, and not only for large values.
+The Poisson variance equals \(\bar N\) for every \(\bar N\).
 
 We may note that formula \eqref{eq:114.3} can also be derived directly from the Gibbs distribution. According to the latter, the distribution of N gas particles, considered simultaneously, among various quantum states is given by the expression \(\exp\{(\Omega+\mu N-\Sigma\varepsilon_{k})/T\}\), where \(\Sigma\varepsilon_{k}\) is the sum of the energies of the individual particles. To derive the required probability \(w_{N}\) we must sum this expression over all particle states belonging to a given volume V. If we sum over the states of each particle independently, the result must be divided by \(N!\) (cf. \hyperref[sec:41]{\S~41}), giving
-\begin{equation*}\archiveformula{w_{N} = \frac{e^{\Omega / T}}{N !} \left(\sum_{k} e^{(\mu - \varepsilon_{k}) / T}\right)^{N} = \frac{e^{\Omega / T}}{N !} \left(\sum_{k} n_{k}\right)^{N}.}\end{equation*}
-
-† For small fluctuations ( \(|N-N|\ll N\) with N large), this formula naturally becomes \eqref{eq:114.1}. This is easily seen by using Stirling's asymptotic expression for the factorial of a large number N, \(N!=\sqrt{(2\pi N)\cdot N^{N}e^{-N}}\), and expanding \(\log w_{n}\) in powers of N-N.
-
+\begin{equation*}\archiveformula{w_{N} = \frac{e^{\Omega / T}}{N !} \left(\sum_{k} e^{(\mu - \varepsilon_{k}) / T}\right)^{N} = \frac{e^{\Omega / T}}{N !} \left(\sum_k\bar n_k\right)^N.}\end{equation*}
+%
+% Stirling’s approximation accompanies the Poisson result.
 % Source PDF p. 367
-The sum is just the mean number N of particles in the volume considered. Thus we find
+The sum is just the mean number \(\bar N\) of particles in the volume considered. Thus we find
 \begin{equation*}\archiveformula{w_{N} = \text{ constant } \times \bar{N}^{N} / N!,}\end{equation*}
-and the normalisation condition then shows that the constant is \(e^{-\bar{N}},^{\dagger}\) giving again formula \eqref{eq:114.3}.
+and the normalisation condition then shows that the constant is \(e^{-\bar N}\)\footnote{The resulting grand potential is \(\Omega=-PV=-\bar NT\).}, giving again formula \eqref{eq:114.3}.

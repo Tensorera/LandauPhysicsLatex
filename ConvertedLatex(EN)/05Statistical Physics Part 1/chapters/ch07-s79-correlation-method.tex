@@ -3,9 +3,9 @@
 % Source PDF p. 261
 The advantage of the Debye-Hückel method described in \hyperref[sec:78]{\S~78} lies in its simplicity and physical clarity. Its basic drawback, however, is that it cannot be generalised to calculate further approximations with respect to the concentration. We shall therefore also give a brief description of another method (proposed by N. N. Bogolyubov, 1946), which, though more complicated, allows in principle the calculation of further terms in the expansion of the thermodynamic quantities.
 
-This method is based on a consideration of what are called correlation functions between the simultaneous positions of several particles at given points in space. The simplest and most important of these is the binary correlation function \(w_{ab}\), which is proportional to the probability of finding two particles (ions) simultaneously at given points \(r_{a}\) and \(r_{b}\); the ions a and b may be of either the same or different kinds. Because the gas is isotropic and homogeneous, this function of course depends only on \(r = |r_{a} - r_{b}|\). We choose the normalisation coefficient in the function \(w_{ab}\) such that this function tends to unity as \(r \to \infty\).
+This method is based on a consideration of what are called correlation functions between the simultaneous positions of several particles at given points in space. The simplest and most important of these is the binary correlation function \(w_{ab}\), which is proportional to the probability of finding two distinct particles simultaneously at \(\mathbf r_a\) and \(\mathbf r_b\); the ions a and b may be of either the same or different kinds. Because the gas is isotropic and homogeneous, this function of course depends only on \(r=|\mathbf r_a-\mathbf r_b|\). We choose the normalisation coefficient in the function \(w_{ab}\) such that this function tends to unity as \(r \to \infty\).
 
-If the function \(w_{ab}\) is known, the required energy \(E_{corr}\) can be obtained by integration, using the obvious formula\footnote{This formula itself is, of course, independent of the Coulomb nature of the interaction between the particles, and assumes only a binary interaction.}
+If the function \(w_{ab}\) is known, the required energy \(E_{corr}\) can be obtained by integration, using the obvious formula\footnote{This pair-energy formula uses distinct particles and applies to any pair interaction in the thermodynamic limit.}
 \begin{equation*}\archiveformula{E_{\text{ corr }} = \frac{1}{2 V^{2}} \sum_{a, b} N_{a} N_{b} \iint u_{a b} w_{a b} \mathrm{d} V_{a} \mathrm{d} V_{b},}\tag{79.1}\label{eq:79.1}\end{equation*}
 where the summation is over all the kinds of ions, and \(u_{ab}\) is the Coulomb interaction energy of a pair of ions at distance r.
 
@@ -20,7 +20,7 @@ where the summation in the last term is over all the kinds of ions, and \(w_{abc
 \begin{equation*}\archiveformula{w_{a b c} = \frac{1}{V^{N - 3}} \int \exp \left\{\frac{F - F_{\mathrm{id}} - U}{T} \right\} \mathrm{d} V_{1} \mathrm{d} V_{2} \dots \mathrm{d} V_{N - 3}}\end{equation*}
 analogously to \eqref{eq:79.2}.
 
-Assuming the gas sufficiently rarefied and considering only the first-order terms, we can express the ternary correlation function in terms of binary correlations: neglecting the possibility that all three ions are close together, we have \(w_{abc} = w_{ab}w_{bc}w_{ac}\). In the same approximation we can suppose that even the pairs of particles are not so close together that the \(w_{ab}\) are appreciably different from unity. We define the small quantities
+In the weak-coupling limit the leading collective screening term comes from separations where \(|w_{ab}-1|\ll1\). At this order the three-particle correlation is approximated by the product of the three pair factors. Expanding this product, define
 \begin{equation*}\archiveformula{\omega_{a b} = w_{a b} - 1}\tag{79.4}\label{eq:79.4}\end{equation*}
 and write
 \begin{equation*}\archiveformula{w_{a b c} = \omega_{a b} + \omega_{b c} + \omega_{a c} + 1,}\tag{79.5}\label{eq:79.5}\end{equation*}
@@ -29,9 +29,8 @@ neglecting the higher powers of the \(\omega_{ab}\).
 When this expression is substituted in the integral on the right-hand side of \eqref{eq:79.3}, only the term in \(\omega_{ac}\) remains; the others give zero identically, because of the isotropy of the gas. In the first term on the right of \eqref{eq:79.3} it is sufficient to put \(w_{ab} = 1\). Thus
 \begin{equation*}\archiveformula{\frac{\partial \omega_{a b}}{\partial \mathbf{r}_{b}} = - \frac{1}{T} \frac{\partial u_{a b}}{\partial \mathbf{r}_{b}} - \frac{1}{T V} \sum_{c} N_{c} \int \omega_{a c} \frac{\partial u_{b c}}{\partial \mathbf{r}_{b}} d V_{c}.}\end{equation*}
 
-We now take the divergence of both sides of this equation, using the facts that \(u_{ab} = z_{a}z_{b}e^{2}/r\), \(r = r_{b} - r_{a}\), and the well-known formula \(\triangle(1/r) = -4\pi\delta(\mathbf{r})\). The integration is then trivial because of the presence of the delta function, and we have
+We now take the divergence of both sides of this equation, using the facts that \(u_{ab} = z_{a}z_{b}e^{2}/r\), \(\mathbf r=\mathbf r_b-\mathbf r_a\), and the well-known formula \(\triangle(1/r) = -4\pi\delta(\mathbf{r})\). The integration is then trivial because of the presence of the delta function, and we have
 \begin{equation*}\archiveformula{\triangle \omega_{a b} (\mathbf{r}) = \frac{4 \pi z_{a} z_{b} e^{2}}{T} \delta(\mathbf{r}) + \frac{4 \pi e^{2} z_{b}}{T V} \sum_{c} N_{c} z_{c} \omega_{a c} (\mathbf{r}).}\tag{79.6}\label{eq:79.6}\end{equation*}
-
 The solution of this system of equations can be sought in the form
 \begin{equation*}\archiveformula{\omega_{a b} (\mathbf{r}) = z_{a} z_{b} \omega (\mathbf{r}),}\tag{79.7}\label{eq:79.7}\end{equation*}
 whereby they are reduced to a single equation
@@ -39,11 +38,11 @@ whereby they are reduced to a single equation
 
 This final equation has the same form as equation \eqref{eq:78.7} in Debye and Hückel's method; the term containing the delta function in \eqref{eq:79.8} corresponds to the boundary condition as \(r \to 0\) imposed on the function \(\phi(r)\) in \eqref{eq:78.7}. The solution of equation \eqref{eq:79.8} is
 % Source PDF p. 263
-\begin{equation*}\archiveformula{\omega (r) = - \frac{e^{2}}{T} \frac{e^{- x r}}{r},}\tag{79.9}\label{eq:79.9}\end{equation*}
+\begin{equation*}\archiveformula{\omega (r) = - \frac{e^{2}}{T} \frac{e^{-\varkappa r}}{r},}\tag{79.9}\label{eq:79.9}\end{equation*}
 and this determines the binary correlation functions in the plasma.
 
 To calculate the energy, it is now sufficient to substitute \(w_{ab}\) from \eqref{eq:79.4}, \eqref{eq:79.7} and \eqref{eq:79.9} in \eqref{eq:79.1}. Changing to integration with respect to the relative coordinates of the two particles, we find
-\begin{equation*}\archiveformula{E_{\mathrm{corr}} = - \frac{1}{2} V \sum_{a, b} n_{a} n_{b} \int_{0}^{\infty} \frac{z_{a} z_{b} e^{2}}{r} \frac{z_{a} z_{b} e^{2}}{T r} e^{- \kappa r} \cdot 4 \pi r^{2} \mathrm{d} r;}\end{equation*}
+\begin{equation*}\archiveformula{E_{\mathrm{corr}} = - \frac{1}{2} V \sum_{a, b} n_{a0}n_{b0} \int_{0}^{\infty} \frac{z_{a} z_{b} e^{2}}{r} \frac{z_{a} z_{b} e^{2}}{T r} e^{-\varkappa r} \cdot 4 \pi r^{2} \mathrm{d} r;}\end{equation*}
 the term 1 in \(w_{ab}\) makes no contribution to the energy because of the electrical neutrality of the plasma. On carrying out the integration, we return to the previous result \eqref{eq:78.11}.
 
-In the next approximation the calculations become more laborious. In particular, the assumption \eqref{eq:79.5} is now insufficient, and ternary correlations which do not reduce to binary ones must be introduced. For these we obtain an equation analogous to \eqref{eq:79.3} but involving quaternary correlations; in this (the second) approximation the latter reduce to ternary ones. †
+In the next approximation the calculations become more laborious. In particular, the assumption \eqref{eq:79.5} is now insufficient, and ternary correlations which do not reduce to binary ones must be introduced. For these we obtain an equation analogous to \eqref{eq:79.3} but involving quaternary correlations; in this (the second) approximation the latter reduce to ternary ones\footnote{The terms of the next order were calculated by a different method by A. A. Vedenov and A. I. Larkin, Soviet Physics JETP 9, 806, 1959.}.

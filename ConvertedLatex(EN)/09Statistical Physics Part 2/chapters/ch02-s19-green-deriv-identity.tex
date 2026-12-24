@@ -2,8 +2,7 @@
 
 % Source PDF p. 81
 In the mathematical formalism of Green's functions, an important part is played by certain identical relations between the derivatives of these functions and the quasi-particle scattering amplitude. These relations are all derived in the same way by calculating the change in the Green's functions caused by some fictitious "external field" for which the result of its action on the system is already known.
-
-\archivenote{† See N. D. Mermin, Physical Review 159, 161, 1967.}
+% Note attached at its original reference.
 
 % Source PDF p. 82
 First of all, then, let us calculate the change \(\delta G\) in the Green's function caused by an arbitrary "external field", for which the corresponding term in the Hamiltonian is
@@ -13,17 +12,16 @@ where \(\delta\hat{U}\) is some operator acting on functions of r (and possibly 
 When the external field is present, the Green's function depends on the two 4-momenta \(P_{1}\) and \(P_{2}\). In the diagram technique, such a field is represented by a new graphical feature, an external broken line:
 
 \archiveimage{0.268}{p0082-1360.jpg}
-
-and this line is associated with a factor
+\noindent and this line is associated with a factor
 \begin{equation*}\archiveformula{- i \delta U (P_{2}, P_{1}) = - i \int e^{i P_{2} X} \delta \hat{U} e^{- i P_{1} X} d^{4} X.}\tag{19.2}\label{eq:19.2}\end{equation*}
 
 In the first order with respect to the external field, the correction to the exact Green's function is represented by a sum of two skeleton diagrams:
 
-\archiveimage{0.633}{p0082-1364.jpg}
+\begin{equation*}\archiveformula{\vcenter{\hbox{\includegraphics[width=0.633\linewidth]{p0082-1364.jpg}}}}\tag{19.3}\label{eq:19.3}\end{equation*}
 
-(19.3)
-where all the continuous lines are thick (exact G functions) and the circle is an exact vertex function \((i\Gamma)\). In analytical form, this equation is
-\begin{equation*}\archiveformula{\begin{array}{r l} \mathcal{S} G_{\beta \alpha} (P_{2}, P_{1}) & = G_{\beta \gamma} (P_{2}) \delta U (P_{2}, P_{1}) G_{\gamma \alpha} (P_{1}) - \\ & - i G_{\beta \gamma} (P_{2}) G_{\varepsilon \alpha} (P_{1}) \int \Gamma_{\gamma \partial , \varepsilon \zeta} (P_{2}, Q_{1}; P_{1}, Q_{2}) \times \\ & \times \delta U (Q_{2}, Q_{1}) G_{\zeta \alpha} (Q_{2}) G_{\kappa \partial} (Q_{1}) d^{4} Q_{1} / (2 \pi)^{4}, \end{array}}\tag{19.4}\label{eq:19.4}\end{equation*}
+% Number attached to diagram 19.3.
+\noindent where all the continuous lines are thick (exact G functions) and the circle is an exact vertex function \((i\Gamma)\). In analytical form, this equation is
+\begin{equation*}\archiveformula{\begin{array}{r l} \delta G_{\beta \alpha} (P_{2}, P_{1}) & = G_{\beta \gamma} (P_{2}) \delta U (P_{2}, P_{1}) G_{\gamma \alpha} (P_{1}) \\ & - i G_{\beta \gamma} (P_{2}) G_{\varepsilon \alpha} (P_{1}) \int \Gamma_{\gamma \delta , \varepsilon \zeta} (P_{2}, Q_{1}; P_{1}, Q_{2}) \\ & \times \delta U (Q_{2}, Q_{1}) G_{\zeta \kappa} (Q_{2}) G_{\kappa \delta} (Q_{1}) d^{4} Q_{1} / (2 \pi)^{4}, \end{array}}\tag{19.4}\label{eq:19.4}\end{equation*}
 with \(Q_{2} + P_{1} = P_{2} + Q_{1}\).
 
 The first two identities to be considered are due to the conservation of the number of particles in the system. In the Hamiltonian of the system, this property is expressed by the appearance of the \(\psi\) operators in pairs: one \(\Psi^{+}(X)\) and one \(\Psi(X)\) for each argument \(X\).
@@ -31,14 +29,11 @@ The first two identities to be considered are due to the conservation of the num
 We apply a gauge transformation to the \(\psi\) operators:
 \begin{equation*}\archiveformula{\hat{\Psi}_{\alpha} (X) = \hat{\Psi}_{\alpha}^{\prime} (X) e^{- i \chi (X)}, \quad \hat{\Psi}_{\alpha}^{+} = \hat{\Psi}_{\alpha}^{\prime +} e^{i \chi (X)},}\tag{19.5}\label{eq:19.5}\end{equation*}
 where \(\chi(X)\) is a real function.\footnote{This is analogous to the gauge transformation in quantum electrodynamics; cf. QM (111.2)–(111.9).} From the above-mentioned property of the
-
 % Source PDF p. 83
 Hamiltonian, if \(\Psi\) satisfies the “Schrödinger equation” \eqref{eq:7.8}, \(\Psi'\) satisfies a similar equation with the changes
 \begin{equation*}\archiveformula{\triangle \rightarrow (\nabla - i \nabla \chi)^{2}, \quad \frac{\partial}{\partial t} \rightarrow \frac{\partial}{\partial t} - i \frac{\partial \chi}{\partial t}.}\end{equation*}
-
 For an infinitesimal \(\chi = \delta\chi\), this change in the equation is equivalent to adding to the Hamiltonian an “external field”
-\begin{equation*}\archiveformula{\delta \hat{U} = - \frac{\partial \delta \chi}{\partial t} + \frac{i}{2 m} (\triangle \delta \chi + 2 \nabla \delta \chi . \nabla).}\end{equation*}
-
+\begin{equation*}\archiveformula{\delta \hat{U} = - \frac{\partial \delta \chi}{\partial t} + \frac{i}{2 m} (\triangle \delta \chi + 2 \nabla \delta \chi \cdot \nabla).}\end{equation*}
 In particular, if
 \begin{equation*}\archiveformula{\delta \chi (X) = \operatorname{re} \chi_{0} e^{- i K X}, \quad K = (\omega , \mathbf{k}),}\end{equation*}
 where the symbol re can in fact be omitted, since the subsequent operations are linear, we have
@@ -54,7 +49,7 @@ where
 \begin{equation*}\archiveformula{\delta \chi (P) = \int \delta \chi (X) e^{i P X} d^{4} X = (2 \pi)^{4} \chi_{0} \delta^{(4)} (P - K).}\end{equation*}
 
 Thus the same change \(\delta G_{\alpha\beta}\) has been expressed in the two forms \eqref{eq:19.7} and \eqref{eq:19.4}, where \(\delta U\) is to be substituted from \eqref{eq:19.6}. Equating these two expressions, we get, after putting \(G_{\alpha\beta} = G\delta_{\alpha\beta}\) and renaming some of the variables,
-\begin{equation*}\archiveformula{\begin{array}{l} \delta_{\alpha \beta} [ G (P + K) - G (P) ] = G (P + K) G (P) \left\{\left[ - \omega + \frac{\mathbf{k} \cdot (2 \mathbf{p} + \mathbf{k})}{2 m} \right] \delta_{\alpha \beta} + \right. \\ \left. + i \int \Gamma_{\beta \delta , \alpha \delta} (K; P, Q) G (Q) G (Q - K) \left[ \omega - \frac{\mathbf{k} \cdot (2 \mathbf{q} - \mathbf{k})}{2 m} \right] \frac{d^{4} Q}{(2 \pi)^{4}} \right\}. \end{array}}\end{equation*}
+\begin{equation*}\archiveformula{\begin{array}{l} \delta_{\alpha \beta} [ G (P + K) - G (P) ] = G (P + K) G (P) \left\{\left[ - \omega + \frac{\mathbf{k} \cdot (2 \mathbf{p} + \mathbf{k})}{2 m} \right] \delta_{\alpha \beta} \right. \\ \left. + i \int \Gamma_{\beta \delta , \alpha \delta} (K; P, Q) G (Q) G (Q - K) \left[ \omega - \frac{\mathbf{k} \cdot (2 \mathbf{q} - \mathbf{k})}{2 m} \right] \frac{d^{4} Q}{(2 \pi)^{4}} \right\}. \end{array}}\end{equation*}
 
 The required identities are obtained by taking the limit of this equation as \(\omega \rightarrow 0,\allowbreak \mathbf{k} \rightarrow 0\); then
 \begin{equation*}\archiveformula{G (P + K) - G (P) \rightarrow \omega \frac{\partial G}{\partial p_{0}} + \mathbf{k} \cdot \frac{\partial G}{\partial \mathbf{p}},}\tag{19.8}\label{eq:19.8}\end{equation*}
@@ -73,23 +68,21 @@ Next, let us consider the change in the Green's function when a constant field
 is applied to the system. When \(\mathbf{k} \to 0\), this field varies slowly in space, and so its influence on the system can be treated macroscopically. According to the thermodynamic condition of equilibrium in an external field, we must have \(\mu + \delta U = \text{constant}\) (see Part 1, \hyperref[sec:25]{\S~25}); when \(\mathbf{k} \to 0\), this means that the chemical potential \(\mu\) changes by the small amount \(-U_0\). The corresponding change in the Green's function is
 \begin{equation*}\archiveformula{\delta G_{\alpha \beta} (X_{1}, X_{2}) = - U_{0} \delta_{\alpha \beta} \partial G (X_{1} - X_{2}) / \partial \mu ,}\end{equation*}
 and its Fourier component, defined as in \eqref{eq:19.7}, is
-\begin{equation*}\archiveformula{\delta G_{\alpha \beta} (P_{2}, P_{1}) = - (2 \pi)^{(4)} \delta^{(4)} (P_{2} - P_{1}) U_{0} \delta_{\alpha \beta} \partial G (P_{1}) / \partial \mu .}\end{equation*}
+\begin{equation*}\archiveformula{\delta G_{\alpha \beta} (P_{2}, P_{1}) = - (2 \pi)^{4} \delta^{4} (P_{2} - P_{1}) U_{0} \delta_{\alpha \beta} \partial G (P_{1}) / \partial \mu .}\end{equation*}
 
 The same change in the Green's function can also be calculated from equation \eqref{eq:19.4}, this time with
 \begin{equation*}\archiveformula{\delta U (P_{2}, P_{1}) = (2 \pi)^{4}   U_{0} \delta^{(4)} (P_{2} - P_{1} - K) \quad (K = 0, \mathbf{k}).}\end{equation*}
-
 The passage to the limit \(\mathbf{k} \to 0\) in this case (constant field, \(\omega \equiv 0\) ) corresponds to the case \(\omega / k \to 0\). This gives the identity
 \begin{equation*}\archiveformula{\delta_{\alpha \beta} \frac{\partial G (P)}{\partial \mu} = - \{G^{2} (P) \}_{k} \left[ \delta_{\alpha \beta} - i \int \Gamma_{\beta \delta , \alpha \delta}^{k} (P, Q) \{G^{2} (Q) \}_{k} \frac{d^{4} Q}{(2 \pi)^{4}} \right].}\tag{19.13}\label{eq:19.13}\end{equation*}
 
-Lastly, one more identity results from the Galilean invariance of the system. To derive it, let us consider the liquid in a system of coordinates moving with a small velocity \(\delta\mathbf{w}(t)=\mathbf{w}_{0}e^{-i\omega t}\) that varies slowly with time. The change to such coordinates is equivalent to the imposition of an external field whose operator is †
+Lastly, one more identity results from the Galilean invariance of the system. To derive it, let us consider the liquid in a system of coordinates moving with a small velocity \(\delta\mathbf{w}(t)=\mathbf{w}_{0}e^{-i\omega t}\) that varies slowly with time. The change to such coordinates is equivalent to the imposition of an external field whose operator is\footnote{In the classical Lagrangian of a free particle, \(L = \frac{1}{2}mv^{2}\), the change to moving coordinates is effected by substituting \(\mathbf v \to \mathbf v + \delta \mathbf w\), and gives an increment \(\delta L = m\mathbf v \cdot \delta \mathbf w\) which is small if \(\delta \mathbf w\) is small. Accordingly (cf. Mechanics (40.7)) the increment of the Hamilton's function is \(\delta H = -\mathbf p \cdot \delta \mathbf w\), and in quantum mechanics this corresponds to the operator \eqref{eq:19.14}.}
 % Source PDF p. 85
-\begin{equation*}\archiveformula{\delta \hat{U} = - \delta \mathbf{w}. \hat{\mathbf{p}} = i \delta \mathbf{w}. \nabla}\tag{19.14}\label{eq:19.14}\end{equation*}
+\begin{equation*}\archiveformula{\delta \hat{U} = - \delta \mathbf{w}\cdot \hat{\mathbf{p}} = i \delta \mathbf{w}\cdot \nabla}\tag{19.14}\label{eq:19.14}\end{equation*}
 or, in the momentum representation,
 \begin{equation*}\archiveformula{\delta U (P_{2}, P_{1}) = - \mathbf{p}_{1} \cdot \mathbf{w}_{0} (2 \pi)^{4}   \delta^{(4)} (P_{2} - P_{1} - K), \qquad K = (\omega , 0).}\end{equation*}
-
 This expression is to be substituted in \eqref{eq:19.4}, and then the limit \(\omega \to 0\) is to be taken.
 
-When \(\omega \to 0\), we have a Galilean transformation from one inertial frame of reference to another moving with constant velocity \(\delta \mathbf{w}\). If there is in the liquid an elementary excitation with energy \(\varepsilon(\mathbf{p})\), its energy in the frame moving relative to the liquid with velocity \(\delta \mathbf{w}\) is \(\varepsilon - \mathbf{p} \cdot \delta \mathbf{w}\). Hence, in the new frame, the frequency \(p_0\) must appear in the function \(G(P)\) as \(p_0 + \mathbf{p} \cdot \delta \mathbf{w}\) (so that the pole of the function is shifted by \(-\mathbf{p} \cdot \delta \mathbf{w}\) ). Then
+When \(\omega \to 0\), we have a Galilean transformation from one inertial frame of reference to another moving with constant velocity \(\delta \mathbf{w}\). If there is in the liquid an elementary excitation with energy \(\varepsilon(\mathbf{p})\), its energy in the frame moving relative to the liquid with velocity \(\delta \mathbf{w}\) is \(\varepsilon - \mathbf{p} \cdot \delta \mathbf{w}\).\footnote{See the more detailed discussion in \hyperref[sec:23]{\S~23}.} Hence, in the new frame, the frequency \(p_0\) must appear in the function \(G(P)\) as \(p_0 + \mathbf{p} \cdot \delta \mathbf{w}\) (so that the pole of the function is shifted by \(-\mathbf{p} \cdot \delta \mathbf{w}\) ). Then
 \begin{equation*}\archiveformula{\delta G = \mathbf{p} \cdot \delta \mathbf{w} \partial G / \partial p_{0},}\end{equation*}
 and we arrive at the identity
 \begin{equation*}\archiveformula{\delta_{\alpha \beta} \mathbf{p} \frac{\partial G (P)}{\partial p_{0}} = - \{G^{2} (P) \}_{\omega} \left\{\delta_{\alpha \beta} \mathbf{p} - i \int \Gamma_{\beta \delta , \alpha \delta}^{\omega} (P, Q) \mathbf{q} \{G^{2} (Q) \}_{\omega} \frac{d^{4} Q}{(2 \pi)^{4}} \right\}.}\tag{19.15}\label{eq:19.15}\end{equation*}
@@ -98,15 +91,11 @@ We shall need to use these identities, in particular, for values of the free var
 
 Near the Fermi surface, the Green's function is determined by the pole term, so that
 \begin{equation*}\archiveformula{G^{- 1} (P) = \frac{1}{Z} [ p_{0} - v_{F} (p - p_{F}) ].}\end{equation*}
-
 Hence, on the surface itself,
 \begin{equation*}\archiveformula{\frac{\partial G^{- 1}}{\partial p_{0}} = \frac{1}{Z}, \quad \frac{\partial G^{- 1}}{\partial \mu} = \frac{v_{F}}{Z} \frac{d p_{F}}{d \mu}.}\end{equation*}
-
-\archivenote{† In the classical Lagrangian of a free particle, \(L = \frac{1}{2}mv^{2}\), the change to moving coordinates is effected by substituting \(v - v + \delta w\), and gives an increment \(\delta L = mv \cdot \delta w\) which is small if \(\delta w\) is small. Accordingly (cf. Mechanics (40.7)) the increment of the Hamilton's function is \(\delta H = -p \cdot \delta w\), and in quantum mechanics this corresponds to the operator \eqref{eq:19.14}.}
-
-\archivenote{* See the more detailed discussion in \hyperref[sec:23]{\S~23}.}
-
+% Note attached at its original reference.
+% Note attached at its original reference.
 % Source PDF p. 86
 Consequently, for example, the identities \eqref{eq:19.9} and \eqref{eq:19.13}, on the Fermi surface, take the form
-\begin{equation*}\archiveformula{i \int \Gamma_{\beta \theta , \alpha \theta}^{\omega} (P_{F}, Q) \{G^{2} (Q) \}_{\infty} \frac{d^{4} Q}{(2 \pi)^{4}} = \left(1 - \frac{1}{Z}\right) \delta_{\alpha \beta},}\tag{19.16}\label{eq:19.16}\end{equation*}
+\begin{equation*}\archiveformula{i \int \Gamma_{\beta \delta , \alpha \delta}^{\omega} (P_{F}, Q) \{G^{2} (Q) \}_{\omega} \frac{d^{4} Q}{(2 \pi)^{4}} = \left(1 - \frac{1}{Z}\right) \delta_{\alpha \beta},}\tag{19.16}\label{eq:19.16}\end{equation*}
 \begin{equation*}\archiveformula{i \int \Gamma_{\beta \delta , \alpha \delta}^{k} (P_{F}, Q) \{G^{2} (Q) \}_{k} \frac{d^{4} Q}{(2 \pi)^{4}} = \left(1 - \frac{v_{F}}{Z} \frac{d p_{F}}{d \mu}\right) \delta_{\alpha \beta}.}\tag{19.17}\label{eq:19.17}\end{equation*}

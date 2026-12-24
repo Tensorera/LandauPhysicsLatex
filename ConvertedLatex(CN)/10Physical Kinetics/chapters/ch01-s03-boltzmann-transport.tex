@@ -5,17 +5,13 @@
 
 如果分子间的碰撞可以完全忽略,则每个气体分子会构成一个闭合子系统,而刘维尔定理对于分子分布函数会是正确的,根据此定理
 \begin{equation*}\archiveformula{\frac{\mathrm{d} f}{\mathrm{d} t} = 0}\tag{3.1}\label{eq:3.1}\end{equation*}
-
 (见第五卷, §3), 这里全导数对应于沿分子的相轨道所取的导数, 分子的相轨道由分子的运动方程确定. 我们注意到, 刘维尔定理适用于定义为相空间 (即正则共轭变量——广义坐标和广义动量的空间) 中密度的分布函数. 当然, 这并不妨碍 \(f\) 本身在以后用任何其它变量来表达.
 
 在没有外场的情况下,自由运动分子的量 \(\Gamma\) 保持为常量,而只有其坐标 r 改变,于是
 \begin{equation*}\archiveformula{\frac{\mathrm{d} f}{\mathrm{d} t} = \frac{\partial f}{\partial t} + \boldsymbol{v} \cdot \nabla f.}\tag{3.2}\label{eq:3.2}\end{equation*}
-
 另一方面,如果气体处于例如作用于分子质心的外场 \(U(\boldsymbol{r})\) 中(譬如说重力场中),则
 \begin{equation*}\archiveformula{\frac{\mathrm{d} f}{\mathrm{d} t} = \frac{\partial f}{\partial t} + \boldsymbol{v} \cdot \nabla f + \boldsymbol{F} \cdot \frac{\partial f}{\partial p},}\tag{3.3}\label{eq:3.3}\end{equation*}
-
-\archivenote{① 对于较长的时间 \(t\). 平方 \(\left|S_{ni}\right|^2\) 正比于 \(t\), 而当除以 \(t\) 之后给出单位时间的跃迁概率（比较第四卷, §64）. 如果初态粒子和终态粒子的波函数归一化为“每单位体积中1个粒子”, 那么, 这个“概率”应与由\eqref{eq:2.1}所定义的量 \(wd\Gamma d\Gamma_1\) 具有相同的量纲（体积/时间）.}
-
+% 原注已归入引用处。
 % Source PDF p. 21
 其中 \(F = -\nabla U\) 是外场作用于分子上的力.
 
@@ -23,17 +19,14 @@
 \begin{equation*}\archiveformula{\frac{\mathrm{d} f}{\mathrm{d} t} = C (f),}\tag{3.4}\label{eq:3.4}\end{equation*}
 其中符号 \(C(f)\) 表示分布函数由于碰撞引起的变化率: \(\mathrm{d}V\mathrm{d}\Gamma \cdot C(f)\) 是相空间体积元 \(\mathrm{d}V\mathrm{d}\Gamma\) 中单位时间内由于碰撞引起的分子数的改变量. 利用式\eqref{eq:3.2}, 方程\eqref{eq:3.4}可写成下列形式:
 \begin{equation*}\archiveformula{\frac{\partial f}{\partial t} = - \boldsymbol{v} \cdot \nabla f + C (f),}\end{equation*}
-
 这个方程给出相空间中给定点分布函数中的总改变量, 项 \(\mathrm{d}V\mathrm{d}\Gamma(\boldsymbol{v} \cdot \nabla f)\) 是给定相空间体积元中与分子自由运动有关的单位时间内减少的分子数.
 
 量 \(C(f)\) 称为碰撞积分, 而\eqref{eq:3.4}形式的方程一般称为动理方程\footnote{亦有称为输运方程的, 不过似乎更恰当的是, 将任意物理量通过此方程(的具体形式)求平均后所得宏观方程称为输运方程. 然而本书据俄文版将一律译为动理方程. ——译者注.}. 当然, 只有确立了碰撞积分的形式之后, 动理方程才开始具有实际意义. 现在我们转而讨论这个问题.
 
 当两个分子碰撞时, 其 \(\Gamma\) 值发生变化. 因此, 一个分子所经受的每次碰撞都使它转移出给定区间 \(\mathrm{d}\Gamma\); 这类碰撞称为“损失”. 单位时间内发生于体积 \(\mathrm{d}V\) 中, 具有一切可能 \(\Gamma_{1}, \Gamma', \Gamma'_{1}\) 值和给定 \(\Gamma\) 值的碰撞 \(\Gamma,\allowbreak \Gamma_{1} \rightarrow \Gamma',\allowbreak \Gamma'_{1}\), 碰撞总数等于下列积分
 \begin{equation*}\archiveformula{\mathrm{d} V \mathrm{d} \Gamma \int w (\Gamma^{\prime}, \Gamma_{1}^{\prime}; \Gamma , \Gamma_{1}) f f_{1} \mathrm{d} \Gamma_{1} \mathrm{d} \Gamma^{\prime} \mathrm{d} \Gamma_{1}^{\prime}.}\end{equation*}
-
 然而，同时还有这样一些碰撞（“增益”），其结果使原来具有初值位于给定区间 \(\mathrm{d}\Gamma\) 外的分子最后进入该区间。这些是碰撞 \(\Gamma', \Gamma'_1 \to \Gamma, \Gamma_1\) ，依然是具有一切可能 \(\Gamma_1, \Gamma', \Gamma'_1\) 值和给定 \(\Gamma\) 值。单位时间内发生于体积 \(\mathrm{d}V\) 中的这类碰撞的总数等于
 \begin{equation*}\archiveformula{\mathrm{d} V \mathrm{d} \Gamma \int w (\Gamma , \Gamma_{1}; \Gamma^{\prime}, \Gamma_{1}^{\prime}) f^{\prime} f_{1}^{\prime} \mathrm{d} \Gamma_{1} \mathrm{d} \Gamma^{\prime} \mathrm{d} \Gamma_{1}^{\prime}.}\end{equation*}
-
 从增益减去损失,因而我们求得,由于所有各种碰撞的结果,单位时间内有关分子数的增加量是
 \begin{equation*}\archiveformula{\mathrm{d} V \mathrm{d} \Gamma \int \left(w^{\prime} f^{\prime} f_{1}^{\prime} - w f f_{1}\right) \mathrm{d} \Gamma_{1} \mathrm{d} \Gamma^{\prime} \mathrm{d} \Gamma_{1}^{\prime},}\end{equation*}
 这里为简洁起见，令
@@ -42,14 +35,12 @@
 % Source PDF p. 22
 因此，对碰撞积分我们有下列表达式：
 \begin{equation*}\archiveformula{C (f) = \int \left(w^{\prime} f^{\prime} f_{1}^{\prime} - w f f_{1}\right) \mathrm{d} \Gamma_{1} \mathrm{d} \Gamma^{\prime} \mathrm{d} \Gamma_{1}^{\prime}.}\tag{3.6}\label{eq:3.6}\end{equation*}
-
 在被积函数的第二项中，对 \(\mathrm{d}\Gamma^{\prime}\mathrm{d}\Gamma_{1}^{\prime}\) 的积分只与 \(w\) 有关；因为因子 \(f, f_{1}\) 并不依赖于这些变量。因此，这部分积分可以借助于么正性关系\eqref{eq:2.9}进行变换。从而碰撞积分变成下列形式：
 \begin{equation*}\archiveformula{C (f) = \int w^{\prime} (f^{\prime} f_{1}^{\prime} - f f_{1}) \mathrm{d} \Gamma_{1} \mathrm{d} \Gamma^{\prime} \mathrm{d} \Gamma_{1}^{\prime},}\tag{3.7}\label{eq:3.7}\end{equation*}
 其中两项都含有同样的因子 \(w'\)\footnote{借助于\eqref{eq:2.9}将碰撞积分进行变换的可能性曾由斯图克尔伯格(E. C. G. Stückelberg(1952))指出过.}.
 
 确立了碰撞积分的形式后,我们也就可以将动理方程写成
 \begin{equation*}\archiveformula{\frac{\partial f}{\partial t} + \boldsymbol{v} \cdot \nabla f = \int w^{\prime} \left(f^{\prime} f_{1}^{\prime} - f f_{1}\right) d \Gamma_{1} d \Gamma^{\prime} d \Gamma_{1}^{\prime}.}\tag{3.8}\label{eq:3.8}\end{equation*}
-
 这个积分微分方程也称为玻尔兹曼方程,它是动理学理论的奠基者路德维希·玻尔兹曼于1872年首先推导出来的.
 
 平衡统计分布应该同样满足动理方程。这个条件事实上是满足的。平衡分布是稳定的和(在没有外场下是)均匀的；因此，方程\eqref{eq:3.8}左边恒为零。碰撞积分也等于零，因为根据\eqref{eq:2.5}被积函数为零。当然，对于外场中气体的平衡分布也满足动理方程。我们只需回想起动理方程的左边是全导数 \(df/dt\) ，对于仅依赖于运动积分的所有函数f都恒为零，而平衡分布仅通过运动积分——分子的总能 \(\varepsilon(\Gamma)\) 来表达。
@@ -59,20 +50,16 @@
 % Source PDF p. 23
 对于单原子气体，量 \(\Gamma\) 归结为动量 \(\pmb{p}\) 的三个分量，碰撞积分中的函数 \(w'\) 由\eqref{eq:2.8}可以用 \(w = w(p', p'_1; p, p_1)\) 代替。然后，由 \(wd^3 p' d^3 p'_1 = v_r d\sigma\) 利用微分碰撞截面 \(\mathrm{d}\sigma\) （其中 \(v_r = |v - v_1|\) ；见\eqref{eq:2.2}）来表达这个函数，我们求得
 \begin{equation*}\archiveformula{C (f) = \int v_{r} \left(f^{\prime} f^{\prime}_{1} - f f_{1}\right) d \sigma d^{3} p_{1}.}\tag{3.9}\label{eq:3.9}\end{equation*}
-
 由于函数 \(w\) ，从而由\eqref{eq:2.2}所定义的截面 \(\mathrm{d}\sigma\) ，包含表达动量和能量守恒定律的\(δ\)函数的因数，所以（对于给定 \(\pmb{p}\) )变量 \(\pmb{p}_1,\pmb{p}'\) 和 \(\pmb{p}_{1}^{\prime}\) 事实上不是独立的．然而，当碰撞积分用\eqref{eq:3.9}的形式表达时，我们可以假设这些\(δ\)函数已经通过适当积分而消除了，于是 \(\mathrm{d}\sigma\) 将是寻常散射截面，（对于给定的 \(v_{\mathrm{r}}\) )仅依赖于散射角.
 
-对于气体中动理现象的定性处理,碰撞积分可利用平均自由程 l 来粗略地估计,平均自由程是分子在连续两次碰撞之间所经过的平均距离 ①. 当然,即使它的定义按照所考虑的动理现象而变化,它也是仅具有定性意义.
+对于气体中动理现象的定性处理,碰撞积分可利用平均自由程 l 来粗略地估计,平均自由程是分子在连续两次碰撞之间所经过的平均距离 \footnote{这个概念应归于克劳修斯(R. Clausius(1858)).}. 当然,即使它的定义按照所考虑的动理现象而变化,它也是仅具有定性意义.
 
 平均自由程可以用气体中分子的碰撞截面 \(\sigma\) 和数密度 \(N\) 来表达。如果一个分子在其路径上移动单位距离，它与体积 \(\sigma\) （截面积为 \(\sigma\) 的单位长度的柱体的体积）内存在的分子碰撞，这个碰撞数是 \(\sigma N\) 。因此
 \begin{equation*}\archiveformula{l \sim 1 / N \sigma .}\tag{3.10}\label{eq:3.10}\end{equation*}
-
 碰撞截面 \(\sigma \sim d^2\) ，其中 \(d\) 是分子的尺度。分子数密度 \(N \sim \bar{r}^{-3}\) ， \(\bar{r}\) 为分子间的平均距离，我们求得
 \begin{equation*}\archiveformula{l \sim \bar{r} \left(\frac{\bar{r}}{d}\right)^{2} = d \left(\frac{\bar{r}}{d}\right)^{3}.}\tag{3.11}\label{eq:3.11}\end{equation*}
-
 因为气体中 \(\bar{r} >> d\) ，所以平均自由程 \(l >> \bar{r}\).
 
 比值 \(\tau \sim l/\bar{v}\) 称为平均自由时间。对于碰撞积分的粗略估计，我们可以令
 \begin{equation*}\archiveformula{C (f) \sim - \frac{f - f_{0}}{\tau} \sim - \frac{\bar{v}}{l} (f - f_{0}).}\tag{3.12}\label{eq:3.12}\end{equation*}
-
 上式分子中所写差值 \(f - f_0\) ，是我们考虑到对平衡分布函数碰撞积分为零的事实．\eqref{eq:3.12}中的负号表达了碰撞是建立统计平衡的机理，即它们趋于使分布函数对其平衡形式的偏差减少．在这个意义上，对于在气体每个体积元中建立平衡， \(\tau\) 起弛豫时间的作用.

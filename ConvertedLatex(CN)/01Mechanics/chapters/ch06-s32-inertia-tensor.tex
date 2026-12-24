@@ -7,63 +7,56 @@
 
 将公式\eqref{eq:31.2}代入得
 \begin{equation*}\archiveformula{T = \sum \frac{m}{2} (\mathbf{V} + \symbf{\Omega} \times \mathbf{r})^{2} = \sum \frac{m}{2} V^{2} + \sum m \mathbf{V} \cdot (\symbf{\Omega} \times \mathbf{r}) + \sum \frac{m}{2} (\symbf{\Omega} \times \mathbf{r})^{2}.}\end{equation*}
-
 对刚体的所有质点 \(\mathbf{V}\) 和 \(\Omega\) 都相同. 所以在第一项中 \(V^2 / 2\) 可以移到求和号之外, \(\sum m\) 是刚体的质量, 我们用 \(\mu\) 表示. 第二项写成
 \begin{equation*}\archiveformula{\sum m \mathbf{V} \cdot (\symbf{\Omega} \times \mathbf{r}) = \sum m \mathbf{r} \cdot (\mathbf{V} \times \symbf{\Omega}) = \mathbf{V} \times \symbf{\Omega} \cdot \sum m \mathbf{r}.}\end{equation*}
-由此可见，如果坐标原点选在刚体质心，则由于 \(\sum mr = 0\) ，故这一项等于零.最后，我们展开第3项中矢量积的平方，结果得
+由此可见，如果坐标原点选在刚体质心，则由于 \(\sum mr = 0\) ，故这一项等于零.最后，我们展开第3项中矢量积\termEN{vector product}的平方，结果得
 \begin{equation*}\archiveformula{T = \frac{\mu V^{2}}{2} + \frac{1}{2} \sum m [ \Omega^{2} r^{2} - (\symbf{\Omega} \cdot \boldsymbol{r})^{2} ].}\tag{32.1}\label{eq:32.1}\end{equation*}
 
 于是，刚体动能可以写成两个部分之和。\eqref{eq:32.1}的第一项是平动的动能，其形式如同整个刚体质量集中在质心。第二项是刚体以角速度 \(\Omega\) 绕通过质心的轴转动的动能。需要强调指出，正是由于固定在刚体上的坐标系的坐标原点选在质心上，才有动能分解为两部分的可能性。
 
-我们将转动动能改写成张量形式，用 \(r, \Omega\) 的分量 \(x_{i}, \Omega_{i}\) 表示为\footnote{在本章字母 \(i, j, k\) 表示张量的下标，可取值1,2,3.总是采用求和规则，按此规则省略求和号，在任何表示式中两次重复出现的下标(也称“哑”下标)就意味着对值1,2,3求和，例如 \(A_{t}B_{t} = A \cdot B,\allowbreak A_{l}^{2} = A_{t}A_{l} = A^{2}\) 等等.显然“哑”下标的表示可以任意改变(只要它不与该式子中使用的其它下标相同).}
+我们将转动动能\termEN{kinetic energy of rotation}改写成张量形式，用 \(r, \Omega\) 的分量 \(x_{i}, \Omega_{i}\) 表示为\footnote{在本章字母 \(i, j, k\) 表示张量的下标\termEN{tensor suffixes}，可取值1,2,3.总是采用求和规则\termEN{summation rule}，按此规则省略求和号，在任何表示式中两次重复出现的下标(也称“哑”下标)就意味着对值1,2,3求和，例如 \(A_{i}B_{i} = A \cdot B,\allowbreak A_{i}^{2} = A_{i}A_{i} = A^{2}\) 等等.显然“哑”下标的表示可以任意改变(只要它不与该式子中使用的其它下标相同).}
 \begin{equation*}\archiveformula{\begin{array}{r l} T_{\mathrm{rot}} & = \frac{1}{2} \sum m \left[ \Omega_{i}^{2} x_{l}^{2} - \Omega_{i} x_{i} \Omega_{k} x_{k} \right] = \frac{1}{2} \sum m \left[ \Omega_{i} \Omega_{k} \delta_{i k} x_{l}^{2} - \Omega_{i} \Omega_{k} x_{i} x_{k} \right] \\ & = \frac{1}{2} \Omega_{i} \Omega_{k} \sum m (x_{l}^{2} \delta_{i k} - x_{i} x_{k}). \end{array}}\end{equation*}
-
-\archivenote{① 当然,它可以选在刚体之外.}
-
-\archivenote{② 在 V 与 \(\Omega\) 不垂直的一般情况下, 可以选择坐标原点使 V 与 \(\Omega\) 平行, 即运动(在给定时刻)是绕某个轴的转动与沿该轴的平动之和.}
-
+% 原注已归入引用处。
+% 原注已归入引用处。
 % Source PDF p. 115
 这里用到了恒等式 \(\Omega_{i} = \delta_{ik}\Omega_{k}\) ，其中 \(\delta_{ik}\) 是单位张量（其分量在 \(i = k\) 时等于1，在 \(i\neq k\) 时等于零）。引入张量
 \begin{equation*}\archiveformula{I_{i k} = \sum m \left(x_{l}^{2} \delta_{i k} - x_{i} x_{k}\right),}\tag{32.2}\label{eq:32.2}\end{equation*}
-
 最终可得刚体动能表达式为
 \begin{equation*}\archiveformula{T = \frac{\mu V^{2}}{2} + \frac{1}{2} I_{i k} \Omega_{i} \Omega_{k}.}\tag{32.3}\label{eq:32.3}\end{equation*}
 
 将\eqref{eq:32.3}减去势能可得刚体的拉格朗日函数
 \begin{equation*}\archiveformula{L = \frac{\mu V^{2}}{2} + \frac{1}{2} I_{i k} \Omega_{i} \Omega_{k} - U.}\tag{32.4}\label{eq:32.4}\end{equation*}
-
 一般情况下势能是确定刚体位置的6个变量的函数,例如质心的3个坐标X,Y,Z和确定动坐标轴相对固定坐标轴方向的3个角.
 
-张量 \(I_{ik}\) 称为刚体惯量矩张量, 或者简称刚体惯量张量. 由定义\eqref{eq:32.2}显见, 它是对称的, 即
-\begin{equation*}\archiveformula{\dot{I_{i k}} = I_{k \imath}.}\tag{32.5}\label{eq:32.5}\end{equation*}
-为了清楚起见,我们将惯量张量的分量写成显式
-\begin{equation*}\archiveformula{I_{t k} = \left( \begin{array}{c c c} \sum m (y^{2} + z^{2}) & - \sum m x y & \stackrel {{\text{\text{一}}}} {{=}} \sum m x z \\ - \sum m y x & \sum m (x^{2} + z^{2}) & - \sum m y z \\ - \sum m z x & - \sum m z y & \sum m (x^{2} + y^{2}) \end{array} \right).}\tag{32.6}\label{eq:32.6}\end{equation*}
+张量 \(I_{ik}\) 称为刚体惯量矩张量, 或者简称刚体惯量张量\termEN{inertia tensor}. 由定义\eqref{eq:32.2}显见, 它是对称的, 即
+\begin{equation*}\archiveformula{I_{ik} = I_{ki}.}\tag{32.5}\label{eq:32.5}\end{equation*}
 
-分量 \(I_{xx}, I_{yy}, I_{zz}\) 称为对相应坐标轴的转动惯量.
+为了清楚起见,我们将惯量张量的分量写成显式
+\begin{equation*}\archiveformula{I_{ik} = \left( \begin{array}{c c c} \sum m (y^{2} + z^{2}) & - \sum m x y & - \sum m x z \\ - \sum m y x & \sum m (x^{2} + z^{2}) & - \sum m y z \\ - \sum m z x & - \sum m z y & \sum m (x^{2} + y^{2}) \end{array} \right).}\tag{32.6}\label{eq:32.6}\end{equation*}
+分量 \(I_{xx}, I_{yy}, I_{zz}\) 称为对相应坐标轴的转动惯量\termEN{moments of inertia}.
 
 显然，惯量张量可以相加，即刚体转动惯量等于其各部分转动惯量之和.
 
 如果将刚体当作连续体,则在定义\eqref{eq:32.2}中的求和改为对刚体体积的积分:
-\begin{equation*}\archiveformula{I_{\imath k} = \int \rho (x_{l}^{2} \delta_{\imath k} - x_{\imath} x_{k}) \mathrm{d} V.}\tag{32.7}\label{eq:32.7}\end{equation*}
+\begin{equation*}\archiveformula{I_{i k} = \int \rho (x_{l}^{2} \delta_{i k} - x_{i} x_{k}) \mathrm{d} V.}\tag{32.7}\label{eq:32.7}\end{equation*}
 
-像任何二阶对称张量一样，惯量张量可以通过适当选择坐标轴 \(x_{1}, x_{2}, x_{3}\) 的方向约化为对角的形式。这些方向称为惯量主轴，而惯量张量相应的对角分量称为主转动惯量，用 \(I_{1}, I_{2}, I_{3}\) 表示。在这样选择坐标轴 \(x_{1}, x_{2}, x_{3}\) 时，转动动能表示为特别简单的形式：
+像任何二阶对称张量一样，惯量张量可以通过适当选择坐标轴 \(x_{1}, x_{2}, x_{3}\) 的方向约化为对角的形式。这些方向称为惯量主轴\termEN{principal axes of inertia}，而惯量张量相应的对角分量称为主转动惯量\termEN{principal moments of inertia}，用 \(I_{1}, I_{2}, I_{3}\) 表示。在这样选择坐标轴 \(x_{1}, x_{2}, x_{3}\) 时，转动动能表示为特别简单的形式：
 \begin{equation*}\archiveformula{T_{\text{ rot }} = \frac{1}{2} (I_{1} \Omega_{1}^{2} + I_{2} \Omega_{2}^{2} + I_{3} \Omega_{3}^{2}).}\tag{32.8}\label{eq:32.8}\end{equation*}
 
 我们发现,3个主转动惯量中的每一个都不会大于另外两个之和.例如
 \begin{equation*}\archiveformula{I_{1} + I_{2} = \sum m \left(x_{1}^{2} + x_{2}^{2} + 2 x_{3}^{2}\right) \geqslant \sum m \left(x_{1}^{2} + x_{2}^{2}\right) = I_{3}.}\tag{32.9}\label{eq:32.9}\end{equation*}
 
-3个主转动惯量各不相等的刚体称为非对称陀螺.
+3个主转动惯量各不相等的刚体称为非对称陀螺\termEN{asymmetrical top}.
 
-如果两个主转动惯量相等, \(I_{1}=I_{2}\neq I_{3}\) ，则刚体称为对称陀螺。在这种情况下，在平面 \(x_{1}x_{2}\) 内有一个主轴方向可任意选取。
+如果两个主转动惯量相等, \(I_{1}=I_{2}\neq I_{3}\) ，则刚体称为对称陀螺\termEN{symmetrical top}。在这种情况下，在平面 \(x_{1}x_{2}\) 内有一个主轴方向可任意选取。
 
-如果所有 3 个主转动惯量都相等,则刚体称为球陀螺.在这种情况下 3 个主轴可以任意选为任何 3 个相互垂直的轴.
+如果所有 3 个主转动惯量都相等,则刚体称为球陀螺\termEN{spherical top}.在这种情况下 3 个主轴可以任意选为任何 3 个相互垂直的轴.
 
 % Source PDF p. 116
 如果刚体具有某种对称性,确定惯量主轴就容易得多.显然,质心位置和惯量主轴的方向应该具有与刚体相同的对称性.
 
-例如,如果刚体有对称面,则质心应该在该平面内.两个惯量主轴也应该位于该平面内,而第3个主轴垂直该平面.对于这种情况,最明显的例子是平面质点系.这种情况下3个主转动惯量之间存在简单的关系.如果以系统所在平面为 \(x_{1}x_{2}\) 平面,则由于对所有质点 \(x_{3}=0\),故
+例如,如果刚体有对称面,则质心应该在该平面内.两个惯量主轴也应该位于该平面内,而第3个主轴垂直该平面.对于这种情况,最明显的例子是平面质点系\termEN{coplanar system of particles}.这种情况下3个主转动惯量之间存在简单的关系.如果以系统所在平面为 \(x_{1}x_{2}\) 平面,则由于对所有质点 \(x_{3}=0\),故
 \begin{equation*}\archiveformula{I_{1} = \sum m x_{2}^{2}, \quad I_{2} = \sum m x_{1}^{2}, \quad I_{3} = \sum m \left(x_{1}^{2} + x_{2}^{2}\right),}\end{equation*}
-
 因此
 \begin{equation*}\archiveformula{I_{3} = I_{1} + I_{2}.}\tag{32.10}\label{eq:32.10}\end{equation*}
 
@@ -71,13 +64,10 @@
 
 位于一条直线上的质点系是一个特殊情况. 如果选择这个直线为 \(x_{3}\) 轴, 则对于所有质点 \(x_{1} = x_{2} = 0\), 因此两个主转动惯量相等, 第3个为零:
 \begin{equation*}\archiveformula{I_{1} = I_{2} = \sum m x_{3}^{2}, \quad I_{3} = 0.}\tag{32.11}\label{eq:32.11}\end{equation*}
-
-这种系统称为转子.区别于其它刚体的特性是,转子仅有两个(不是3个)转动自由度,相应于绕 \(x_{1}\) 和 \(x_{2}\) 的转动,显然,论及直线绕自身的转动是没有意义的.
+这种系统称为转子\termEN{rotator}.区别于其它刚体的特性是,转子仅有两个(不是3个)转动自由度,相应于绕 \(x_{1}\) 和 \(x_{2}\) 的转动,显然,论及直线绕自身的转动是没有意义的.
 
 最后,再做一个关于惯量张量计算的说明.虽然我们是在原点为质心的坐标系中定义这个张量的(只有在这个定义下基本公式\eqref{eq:32.3}才成立),但是对于这个张量的计算,有时可能更为方便的是先计算相对另一个坐标原点 \(O'\) 定义的类似张量
 \begin{equation*}\archiveformula{I_{i k}^{\prime} = \sum m \left(x_{l}^{\prime 2} \delta_{i k} - x_{i}^{\prime} x_{k}^{\prime}\right).}\end{equation*}
-
 如果距离 \(OO'\) 由矢量 \(\pmb{a}\) 表示，则 \(\pmb {r} = \pmb{r}' + \pmb{a},\allowbreak x_i = x_i' + a_i\) ，考虑到按照 \(O\) 点的定义， \(\sum m\pmb{r} = 0\) ，我们得
 \begin{equation*}\archiveformula{I_{i k}^{\prime} = I_{i k} + \mu \left(a^{2} \delta_{i k} - a_{i} a_{k}\right).}\tag{32.12}\label{eq:32.12}\end{equation*}
-
 按这个公式,知道 \(I_{ik}^{\prime}\) 就很容易计算出 \(I_{ik}\).

@@ -4,7 +4,6 @@
 要直接计算任一物理量 \(f\) 对准经典波函数而言的矩阵元, 存在着很大的困难. 我们假定, 所求矩阵元中的那两个跃迁态的能量值并不十分靠近, 使得该矩阵元不能化成 \(f\) 的傅里叶分量 (\hyperref[sec:48]{\S~48}). 困难的产生, 在于这样的波函数都呈指数形式 (指数幂是一个很大的虚量), 被积函数呈现急剧的振荡.
 
 我们来考虑一维的情形[在势场 \(U(x)\) 中运动],为简单计,假定该物理量的
-
 算符只是一个坐标函数 \(f(x)\). 设 \(\psi_{1}\) 和 \(\psi_{2}\) 为对应于粒子能量值 \(E_{1}\) 和 \(E_{2}\) (且 \(E_{2} > E_{1}\), 图17) 的两个波函数; 我们假定 \(\psi_{1}\) 和 \(\psi_{2}\) 都取为实函数. 现在要计算下列积分:
 \begin{equation*}\archiveformula{f_{12} = \int_{- \infty}^{\infty} \psi_{1} f \psi_{2} d x.}\tag{51.1}\label{eq:51.1}\end{equation*}
 
@@ -15,22 +14,18 @@
 图17
 \begin{equation*}\archiveformula{x <   a_{1}, \quad \psi_{1} = \frac{C_{1}}{2 \sqrt{| p_{1} |}} \exp \left(- \frac{1}{\hbar} \left| \int_{a_{1}}^{x} p_{1} \mathrm{d} x \right|\right),}\tag{51.2}\label{eq:51.2}\end{equation*}
 \begin{equation*}\archiveformula{x > a_{1}, \quad \psi_{1} = \frac{C_{1}}{\sqrt{p_{1}}} \cos \left(\frac{1}{\hbar} \int_{a_{1}}^{x} p_{1} \mathrm{d} x - \frac{1}{4} \pi\right),}\end{equation*}
-
 对 \(\psi_{2}\) 也有同样的式子(下标 1 改成 2).
 
 可是,如果把波函数的这些渐近式代入\eqref{eq:51.1}式中进行积分计算,并不能得到正确的结果. 我们将在下面看到, 原因在于这个积分是一个指数式的小量, 而被积函数本身却并不很小. 因此被积函数只要相对地作出很小的改变, 它的积分值一般讲来就会有成数量级的变化. 这种困难可以用以下的方法加以避免.
-
-\archivenote{① 通过下半平面求 \(A\) 是不恰当的，因为在与终端[端点处的 \(\psi\) 值由(2)式给出]相联的路段 \(\left(-\pi < \phi < -\frac{1}{2}\pi\right)\) 上， \(e^{i\xi^2/2}\) 项与 \(e^{-i\xi^2/2}\) 项相比是一个指数式小量.}
+% 原注已归入引用处。
 
 % Source PDF p. 185
 我们把 \(\psi_{2}\) 函数表成 \(\psi_{2} = \psi_{2}^{+} + \psi_{2}^{-}\) ，也就是把余弦函数（在 \(x > a_{2}\) 的区域内）表成两个指数式之和。按照\eqref{eq:50.2}式，我们有
 \begin{equation*}\archiveformula{\begin{array}{l} x <   a_{2}, \quad \psi_{2}^{+} = \frac{- \mathrm{i} C_{2}}{2 \sqrt{| p_{2} |}} \exp \left(\frac{1}{\hbar} \left| \int_{a_{2}}^{x} p_{2} \mathrm{d} x \right|\right), \\ x > a_{2}, \quad \psi_{2}^{+} = \frac{C_{2}}{2 \sqrt{p_{2}}} \exp \left[ \frac{\mathrm{i}}{\hbar} \int_{a_{2}}^{x} p_{2} \mathrm{d} x - \frac{1}{4} \mathrm{i} \pi \right]; \end{array}}\tag{51.3}\label{eq:51.3}\end{equation*}
-
 \(\psi_{2}^{-}\) 函数是 \(\psi_{2}^{+}\) 的共轭复函数 \(\left[\psi_{2}^{-}=\left(\psi_{2}^{+}\right)^{*}\right]\).
 
 积分式\eqref{eq:51.1}也被分为两个复共轭积分之和 \(f_{12}=f_{12}^{+}+f_{12}^{-}\) ，这是我们想要计算的。首先，我们注意到下列积分是收敛的：
 \begin{equation*}\archiveformula{f_{12}^{+} = \int_{- \infty}^{\infty} \psi_{1} f \psi_{2}^{+} \mathrm{d} x,}\end{equation*}
-
 实际上，尽管 \(\psi_2^+\) 函数在 \(x < a_2\) 区域内指数式地增长，但是 \(\psi_1\) 函数在 \(x < a_1\) 区域内按指数形式更快地趋于零（由于在 \(x < a_2\) 区域内到处都有 \(|p_1| > |p_2|\) ）.
 
 我们把坐标 \(x\) 看作一个复变量，并把积分路线从实轴移到上半平面。当 \(x\) 多出一个正的虚增量时， \(\psi_{1}\) 函数（在 \(x > a_{1}\) 区域内）中出现一个递增项，但是 \(\psi_{2}^{+}\) 函数仍递减得更快，因为在 \(x > a_{1}\) 区域内到处都有 \(p_{2} > p_{1}\) 。结果使被积函数衰减。
@@ -41,7 +36,6 @@
 
 在下列积分式中：
 \begin{equation*}\archiveformula{\begin{array}{r l} f_{12}^{+} & = \frac{- \mathrm{i} C_{1} C_{2}}{4 \sqrt{2 m}} \int \exp \left(\frac{1}{\hbar} \int_{a_{1}}^{x} \sqrt{2 m (U - E_{1})} \mathrm{d} x - \right. \\ & \left. - \frac{1}{\hbar} \int_{a_{2}}^{x} \sqrt{2 m (U - E_{2})} \mathrm{d} x\right) \times \frac{f (x) \mathrm{d} x}{[ (U - E_{1}) (U - E_{2}) ]^{1 / 4}}, \end{array}}\tag{51.5}\label{eq:51.5}\end{equation*}
-
 我们希望改变积分路径,使得指数因子尽可能减小.上式中的指数幂只在 \(U(x)=\infty\) 的点具有一个极值(因为 \(E_{1}\neq E_{2}\) 时,指数幂对x的微商在其它点都不等于零). 因此积分路径改变到上半平面内的唯一限制是, 该路径必须绕过 \(U(x)\) 函数的奇点; 按照线性微分方程的一般理论, 这些奇点也就是 \(\psi(x)\) 波函数的奇点. 积分路径的具体选择依赖于 \(U(x)\) 场的实际形状. 如果 \(U(x)\) 函数在上半平面只有 \(x = x_0\) 的一个奇点, 那么该积分可取\hyperref[fig:18]{图18}所示的那种路径进行. 这个奇点的邻域在该积分中占有重要地位, 使得欲求的矩阵元 \(f_{12} = 2\mathrm{Re}f_{12}^{+}\) 实际上和下列指数幂很小的表式成正比:
 
 % Source PDF p. 186
@@ -53,26 +47,20 @@
 
 当两个能量 \(E_{1}\) 和 \(E_{2}\) 相差不多的时候, 公式\eqref{eq:51.6}可以简化. 这时, 根据 \hyperref[sec:48]{\S~48} 的结果, 矩阵元简化为经典量 \(f[x(t)]\) 对时间的傅里叶积分. 令 \(E_{2,1} = E \pm \frac{\hbar \omega_{21}}{2}\) 并按 \(\hbar \omega_{21}\) 展开, 得
 \begin{equation*}\archiveformula{f_{12} \sim \exp \left(- \omega_{21} \operatorname{Im} \int^{x_{0}} \sqrt{\frac{m}{2 (E - U)}} \mathrm{d} x\right) = \exp (- \omega_{21} \operatorname{Im} \tau).}\tag{51.6a}\label{eq:51.6a}\end{equation*}
-
 下列这个量
 \begin{equation*}\archiveformula{\tau = \int^{x_{0}} \sqrt{\frac{m}{2 (E - U)}} \mathrm{d} x = \int^{x_{0}} \frac{\mathrm{d} x}{v (x)}}\end{equation*}
-
 可以看成是复时间，即在 \(x\) 的复平面上粒子到 \(x_0\) 点所用的时间（而 \(v(x) = \sqrt{[2(U - E(x))] / m}\) 是相应的“复速度”）. 不难看出，\eqref{eq:51.6a}实际上给出的是，在条件 \(\operatorname{Im} \tau >> 1\) 之下 \(f[x(t)]\) 的复傅里叶展开的拆迁式.
 
 用同一方法,可计算有心力场运动中的准经典矩阵元.但是 \(U(r)\) 现在必须理解成为有效势能(势能与离心能之和),对l值不同的态而言,有效势能是不同的. 为了在以后的问题中进一步应用这个方法起见, 我们把两个不同态中的有效势能写成 \(U_{1}(r)\) 和 \(U_{2}(r)\) 的一般形式. 此时, \eqref{eq:51.5} 被积函数中的指数幂不但在 \(U_{1}(r)\) 或 \(U_{2}(r)\) 等于无穷大那些点具有极值, 并且还在满足下列方程那些点具有极值:
-
 \archivenote{① 在\eqref{eq:51.5}和\eqref{eq:51.6}式的推导中,我们把波函数改成了它们的渐近式,由于采用了\hyperref[fig:18]{图18}所示的积分路径,这个积分式的数量级就决定于被积函数的数量级;因此被积函数的很小改变对积分值不会有很大影响.}
-
 % Source PDF p. 187
 \begin{equation*}\archiveformula{U_{2} (r) - U_{1} (r) = E_{2} - E_{1}.}\tag{51.7}\label{eq:51.7}\end{equation*}
-
 因此在以下公式内
 \begin{equation*}\archiveformula{\begin{array}{l} f_{12} \sim \exp \left(- \frac{1}{\hbar} \mathrm{Im} \left[ \int^{r_{0}} \sqrt{2 m (E_{2} - U_{2})} \mathrm{d} r - \right. \right. \\ \left. - \int^{r_{0}} \sqrt{2 m (E_{1} - U_{1})} \mathrm{d} r \right]) \end{array}}\tag{51.8}\label{eq:51.8}\end{equation*}
-
 \(r_{0}\) 的可能值中不只包括 \(U_{1}(r)\) 和 \(U_{2}(r)\) 的各个奇点，并且还包括\eqref{eq:51.7}式的各个根.
 
 有心力场情形还有一个不同之处, 在\eqref{eq:51.1}式中它对 \(dr\) 的积分是从 0 (不是从 \(-\infty\) ) 到 \(\infty\) 的:
 \begin{equation*}\archiveformula{f_{12} = \int_{0}^{\infty} \chi_{1} f \chi_{2} \mathrm{d} r.}\end{equation*}
-这里有两种情况必须区别, 如果被积函数是 \(r\) 的偶函数, 那么这个积分式可以在形式上延伸到从 \(-\infty\) 到 \(+\infty\) 的整个区间, 从而和以前的情形毫无区别. 如果 \(U_{1}(r)\) 和 \(U_{2}(r)\) 都是 \(r\) 的偶函数 \([U(-r)=U(r)]\), 上述情况就有可能发生. 此时的波函数 \(\chi_{1}(r)\) 和 \(\chi_{2}(r)\) 或者是偶函数或者是奇函数①(见 \hyperref[sec:21]{\S~21}), 假若 \(f(r)\) 函数也是偶的或奇的, 乘积 \(\chi_{1}f\chi_{2}\) 就有可能是偶函数.
+这里有两种情况必须区别, 如果被积函数是 \(r\) 的偶函数, 那么这个积分式可以在形式上延伸到从 \(-\infty\) 到 \(+\infty\) 的整个区间, 从而和以前的情形毫无区别. 如果 \(U_{1}(r)\) 和 \(U_{2}(r)\) 都是 \(r\) 的偶函数 \([U(-r)=U(r)]\), 上述情况就有可能发生. 此时的波函数 \(\chi_{1}(r)\) 和 \(\chi_{2}(r)\) 或者是偶函数或者是奇函数\footnote{\(U(r)\) 为偶函数时，径向波函数 \(R(r)\) 的奇偶决定于 \(l\) 的奇偶. 这可从 \(r\) 很小时的 \(R(r)\) 看出来（此时有 \(R \sim r^l\) ).}(见 \hyperref[sec:21]{\S~21}), 假若 \(f(r)\) 函数也是偶的或奇的, 乘积 \(\chi_{1}f\chi_{2}\) 就有可能是偶函数.
 
 另一方面, 如果被积函数不是偶函数 [如果 \(U(r)\) 不是偶函数, 就有这种情况], 那么积分路径的起点就不能从 \(r = 0\) 点移开, 而且 \(r_0 = 0\) 点的值就应包含在 \eqref{eq:51.8} 式的 \(r_0\) 的各种可能值中.

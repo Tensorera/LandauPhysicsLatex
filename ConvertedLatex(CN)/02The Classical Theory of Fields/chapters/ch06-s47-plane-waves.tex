@@ -1,65 +1,53 @@
 \setcounter{section}{46}\section{平面波}\label{sec:47}
 
 % Source PDF p. 136
-我们来研究电磁波的一个特例，这种电磁波的场仅依赖于一个坐标，假定是 \(x\) （同时也依赖于时间）。这样的波称为平面波。在这种情形下，场的方程为
+我们来研究电磁波的一个特例，这种电磁波的场仅依赖于一个坐标，假定是 \(x\) （同时也依赖于时间）。这样的波称为平面波\termEN{plane wave}。在这种情形下，场的方程为
 \begin{equation*}\archiveformula{\frac{\partial^{2} f}{\partial t^{2}} - c^{2} \frac{\partial^{2} f}{\partial x^{2}} = 0,}\tag{47.1}\label{eq:47.1}\end{equation*}
 式中， \(f\) 代表矢量 \(\pmb{E}\) 或 \(\pmb{H}\) 的任意一个分量.
 
 为了解这个方程，我们将它改写为下面的形式：
 \begin{equation*}\archiveformula{\left(\frac{\partial}{\partial t} - c \frac{\partial}{\partial x}\right) \left(\frac{\partial}{\partial t} + c \frac{\partial}{\partial x}\right) f = 0}\end{equation*}
-
 并且引入新变数
 \begin{equation*}\archiveformula{\xi = t - \frac{x}{c}, \quad \eta = t + \frac{x}{c},}\end{equation*}
 所以
 \begin{equation*}\archiveformula{t = \frac{1}{2} (\eta + \xi), x = \frac{c}{2} (\eta - \xi).}\end{equation*}
-
 很容易证明，
 \begin{equation*}\archiveformula{{\frac{\partial}{\partial \xi}} = {\frac{1}{2}} \left({\frac{\partial}{\partial t}} - c {\frac{\partial}{\partial x}}\right), \quad {\frac{\partial}{\partial \eta}} = {\frac{1}{2}} \left({\frac{\partial}{\partial t}} + c {\frac{\partial}{\partial x}}\right),}\end{equation*}
-
 因而 \(f\) 的方程变为
 \begin{equation*}\archiveformula{\frac{\partial^{2} f}{\partial \xi \partial \eta} = 0.}\end{equation*}
-
 这个方程的解显然具有形式
 \begin{equation*}\archiveformula{f = f_{1} (\xi) + f_{2} (\eta),}\end{equation*}
-
-\archivenote{① 应当提及，条件\eqref{eq:46.9}还是没有唯一决定势的选择。我们可以给 \(\pmb{A}\) 加上一项 \(\operatorname{grad} f\) 再从 \(\varphi\) 减去一项 \(\frac{1}{c} \frac{\partial f}{\partial t}\) ，这里函数 \(f\) 不是任意的，但必须满足方程 \(\square f = 0\) 。}
-
+% 原注已归入引用处。
 % Source PDF p. 137
 这里的 \(f_{1}\) 及 \(f_{2}\) 是任意函数. 因此，
 \begin{equation*}\archiveformula{f = f_{1} \left(t - \frac{x}{c}\right) + f_{2} \left(t + \frac{x}{c}\right).}\tag{47.2}\label{eq:47.2}\end{equation*}
 
 例如，设 \(f_{2} = 0\) ，则 \(f = f_{1}(t - x / c)\).现在让我们来说明这个解的意义.在每一 \(x = \mathrm{const}\) 的平面内，场随时间而变化；在给定的时刻，场因不同的 \(x\) 而不同.显然，对于满足 \(t - x / c = \mathrm{const}\) 的坐标 \(x\) 及时间 \(t\) ，即
 \begin{equation*}\archiveformula{x = \text{ const } + c t,}\end{equation*}
-
 场有相同的值. 这就是说, 如果在某一时刻 \(t = 0\), 场在空间某点 \(x\) 有个一定的值, 那么, 在一段时间 \(t\) 以后, 场在沿 \(x\) 轴与原来点相距 \(ct\) 处有同样的值. 我们可以说, 所有电磁场的值都以光速 \(c\) 在空间沿 \(x\) 轴传播.
 
 因此， \(f_{1}(t - x / c)\) 是向 \(x\) 轴正方向行进的平面波。很容易判断， \(f_{2}(t + x / c)\) 是沿着相反的方向，即沿着 \(x\) 轴的负方向行进的平面波。
 
 在 \hyperref[sec:46]{\S~46} 中我们已经证明, 电磁波的势可以如此地选择, 使 \(\varphi = 0\), \(\operatorname{div} A = 0\). 我们也可以同样地选择我们现在研究的平面波的势. 因为所有的量都与 \(y\) 及 \(z\) 无关, 所以 \(\operatorname{div} A = 0\) 这个条件, 在现在的情况下给出
 \begin{equation*}\archiveformula{\frac{\partial A_{x}}{\partial x} = 0,}\end{equation*}
-
-按照\eqref{eq:47.1}式，我们也就有 \(\partial^2 A_x / \partial t^2 = 0\) 即 \(\partial A_x / \partial t = \mathrm{const}\) 。但是导数 \(\partial A / \partial t\) 决定电场，而且我们可以看出，在现在的情形下，分量 \(A_x\) 不为零就意味着有一个纵向恒定电场存在。因为这样的电场与电磁波无关，我们可以令 \(A_x = 0\) 。
+按照\eqref{eq:47.1}式，我们也就有 \(\partial^2 A_x / \partial t^2 = 0\) 即 \(\partial A_x / \partial t = \mathrm{const}\) 。但是导数 \(\partial A / \partial t\) 决定电场，而且我们可以看出，在现在的情形下，分量 \(A_x\) 不为零就意味着有一个纵向恒定电场\termEN{constant longitudinal electric field}存在。因为这样的电场与电磁波无关，我们可以令 \(A_x = 0\) 。
 
 因此，平面波的矢势总可以被选择为垂直于 \(x\) 轴，即垂直于这个波的传播方向.
 
 我们来考虑一个沿着 \(x\) 轴的正方向行进的平面波；在这个波里，所有的量，特别是 \(\pmb{A}\) ，仅仅是 \(t - x / c\) 的函数。从公式
 \begin{equation*}\archiveformula{\pmb {E} = - \frac{1}{c} \frac{\partial \pmb {A}}{\partial t}, \quad \pmb {H} = \mathrm{rot} \pmb {A},}\end{equation*}
-
 我们得到
 \begin{equation*}\archiveformula{\pmb {E} = - \frac{1}{c} \pmb {A}^{\prime}, \quad \pmb {H} = \nabla \times \pmb {A} = \nabla \left(t - \frac{x}{c}\right) \times \pmb {A}^{\prime} = - \frac{1}{c} \pmb {n} \times \pmb {A}^{\prime},}\tag{47.3}\label{eq:47.3}\end{equation*}
-
 此处的一撇，表示对 \(t - x / c\) 微分， \(\pmb{n}\) 则代表沿着波的传播方向的单位矢量。将第一个方程代入第二个，得到
 \begin{equation*}\archiveformula{\boldsymbol{H} = \boldsymbol{n} \times \boldsymbol{E}.}\tag{47.4}\label{eq:47.4}\end{equation*}
 
 % Source PDF p. 138
-我们可以看出，平面波的电场 E 及磁场 H 都垂直于波的传播方向。根据这个理由，电磁波被称为横波。此外，从\eqref{eq:47.4}式显然可见，平面波的电场和磁场相互垂直，并且绝对值彼此相等。
+我们可以看出，平面波的电场 E 及磁场 H 都垂直于波的传播方向。根据这个理由，电磁波被称为横波\termEN{transverse waves}。此外，从\eqref{eq:47.4}式显然可见，平面波的电场和磁场相互垂直，并且绝对值彼此相等。
 
 平面波内的能流，即坡印亭矢量是
 \begin{equation*}\archiveformula{\boldsymbol{S} = \frac{c}{4 \pi} \boldsymbol{E} \times \boldsymbol{H} = \frac{c}{4 \pi} \boldsymbol{E} \times (\boldsymbol{n} \times \boldsymbol{E}),}\end{equation*}
-
 因为 \(E \cdot n = 0\) ，所以
 \begin{equation*}\archiveformula{\boldsymbol{S} = \frac{c}{4 \pi} E^{2} \boldsymbol{n} = \frac{c}{4 \pi} H^{2} \boldsymbol{n}.}\end{equation*}
-
 因此能流是沿着波的传播方向. 因为
 \begin{equation*}\archiveformula{W = \frac{1}{8 \pi} (E^{2} + H^{2}) = \frac{E^{2}}{4 \pi}}\end{equation*}
 是波的能量密度，按照场以光速传播的事实，我们就可以写出
@@ -69,15 +57,12 @@
 
 场的动量流是由电磁场应力张量的分量 \(\sigma_{\alpha\beta}\) \eqref{eq:33.3} 所决定的. 如果选择波的传播方向为 x 轴的方向, 我们求出 \(T^{\alpha\beta}\) 的唯一非零分量是
 \begin{equation*}\archiveformula{T^{x x} = - \sigma_{x x} = W.}\tag{47.6}\label{eq:47.6}\end{equation*}
-
 正如应当的那样，动量流沿着波的传播方向，而且其绝对值等于能量密度.
 
 我们来求平面电磁波的能量密度在从一个惯性系变到另一个惯性系时的变换规律. 为此我们从如下公式出发
 \begin{equation*}\archiveformula{W = \frac{1}{1 - \frac{V^{2}}{c^{2}}} \left(W^{\prime} + 2 \frac{V}{c^{2}} S_{x}^{\prime} - \frac{V^{2}}{c^{2}} \sigma_{x x}^{\prime}\right)}\end{equation*}
-
 (见 \hyperref[sec:33]{\S~33} 习题) 并须作代换
 \begin{equation*}\archiveformula{S_{x}^{\prime} = c W^{\prime} \cos \alpha^{\prime}, \quad \sigma_{x x}^{\prime} = - W^{\prime} \cos^{2} \alpha^{\prime},}\end{equation*}
 式中 \(\alpha'\) 是 \(x'\) 轴（速度 \(V\) 沿该轴指向）同波传播方向之间的夹角（在 \(K'\) 系中）。我们得到：
 \begin{equation*}\archiveformula{W = W^{\prime} \frac{\left(1 + \frac{V}{c} \cos \alpha^{\prime}\right)^{2}}{1 - \frac{V^{2}}{c^{2}}}.}\tag{47.7}\label{eq:47.7}\end{equation*}
-
 因为 \(W = E^2 / 4\pi = H^2 / 4\pi\) ，所以波内场强的绝对值像 \(\sqrt{W}\) 那样变换.

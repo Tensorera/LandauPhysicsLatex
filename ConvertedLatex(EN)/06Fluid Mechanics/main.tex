@@ -30,7 +30,10 @@
 \newcommand{\archiveformula}[1]{\adjustbox{max width=.86\linewidth,max totalheight=.75\textheight}{$\displaystyle #1$}}
 \newcommand{\archiveheading}[1]{\chapter*{#1}\phantomsection\addcontentsline{toc}{chapter}{#1}}
 \newcommand{\archiveproblems}[1]{\subsection*{#1}\phantomsection\addcontentsline{toc}{subsection}{#1}}
-\newcommand{\archivenote}[1]{\par\smallskip{\footnotesize\singlespacing\noindent #1\par}\smallskip}
+% Preserve detached notes at the foot of the page without interrupting a paragraph.
+\makeatletter
+\newcommand{\archivenote}[1]{\begingroup\let\@makefnmark\@empty\let\@thefnmark\@empty\H@@footnotetext{#1}\endgroup}
+\makeatother
 \newcommand{\archiveimage}[2]{\par\medskip{\centering\includegraphics[width=#1\linewidth,height=.68\textheight,keepaspectratio]{#2}\par}\smallskip}
 \newcommand{\archivecaption}[1]{\par{\small\centering #1\par}\medskip}
 \newcommand{\archiveindex}[1]{\par\hangindent=1em\noindent #1}
@@ -91,7 +94,7 @@
 \def\maxheight{\ifdim\Gin@nat@height>0.8\textheight 0.8\textheight\else\Gin@nat@height\fi}
 \makeatother
 \graphicspath{{images/}}
-\emergencystretch=3em
+\emergencystretch=6em
 \pagestyle{plain}
 \raggedbottom
 \makeatletter
@@ -108,7 +111,7 @@
 
 \title{Fluid Mechanics}
 \author{L. D. Landau and E. M. Lifshitz}
-\date{Course of Theoretical Physics\\Volume 6}
+\date{Course of Theoretical Physics\\Volume 6\\[1em]Second English Edition, Revised\\[1em]Translated from the Russian by J. B. Sykes and W. H. Reid\\[1em]Pergamon Press, 1987}
 \begin{document}
 \pagenumbering{gobble}
 \maketitle
